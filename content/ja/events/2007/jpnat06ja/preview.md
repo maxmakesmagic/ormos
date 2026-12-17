@@ -67,7 +67,7 @@ render_recovery:
 
 **■日本の覇者から世界のチャンピオンへ** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/worlds05/teamjapan.jpg">&#10;      <i>世界王者となった昨年度日本代表</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c4/31/c4314c34a869362e09d2fc43850101401c785f5c8905cdb7798397e1755cac80.jpg">&#10;      <i>世界王者となった昨年度日本代表</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 その事がもっとも体現されたのが、他でもない昨年度の日本選手権である。
 
@@ -87,7 +87,7 @@ render_recovery:
 
 **■直前予選とライジングスター** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat04/fin1_1.jpg">&#10;      <i>2004年度日本選手権のシンデレラボーイとなった津村 健志</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/fd/77/fd77cafbec2028e95e5eab4c24cc8deafb65b38b88ccb1eb275609553cd90454.jpg">&#10;      <i>2004年度日本選手権のシンデレラボーイとなった津村 健志</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 また、日本選手権のもつ役割は、日本代表を選ぶことだけではない。
 

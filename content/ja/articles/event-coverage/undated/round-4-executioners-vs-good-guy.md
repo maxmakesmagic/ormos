@@ -37,7 +37,7 @@ archive_source:
   sha256: c1f26fddbee8e9d07cfb93bf3780eef87f83a0150277c049885952525163ac38
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a929.jpg)
+![](https://i.ormos.uk/51/fa/51fa1195f389443e15fc85e252fdae4dcb4c85f1efe0c84a9e95f5d473e7a851.jpg)
 
 これぞ和製 Big Name 詰め合わせといった感のある Executioners。  
  Invitational 経験者である真木孝一郎、Grandprix を 2 度制覇している藤田憲一、Apac 1998 Champion ほか多数のタイトルで知られる"Hatman"こと中村聡というそうそうたる陣容である。
@@ -46,7 +46,7 @@ render_recovery: []
 
 藤田憲一 vs. Tim Rivera
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a928.jpg)
+![](https://i.ormos.uk/1f/f0/1ff00d65caa9853f5ad78b0afc559a2e44307c1967545424ff07e6c2b0af9c77.jpg)
 
 ### Game 1
 
@@ -63,7 +63,7 @@ Rivera が召還した Coastal Drake を Foul Presence をエンチャントし�
 
 藤田憲一 1-0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a927.jpg)
+![](https://i.ormos.uk/91/62/916207af37dac145fce98110272fb777c6e17cf485f7bbe1b9152010044b92fa.jpg)
 
 ### Game 2
 

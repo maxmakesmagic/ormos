@@ -445,7 +445,7 @@ render_recovery:
   - Pure/Simple
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R5_Komuro.jpg">&#10;      <i>小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/0d/c1/0dc14a7b3d19aa9acd467783156904a1e5e0adafb23f5204b02b17f1d75206cb.jpg">&#10;      <i>小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 「華麗なる天才」小室 修  
  「不遇の王者」大澤 拓也
@@ -488,7 +488,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R5_Takuya.jpg">&#10;      <i>大澤 拓也</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/fa/b9/fab9815026ba53d2d4ee545b3f16281ac12b3ffaa2a9913cddd30ba43c468243.jpg">&#10;      <i>大澤 拓也</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 先手は小室。
 

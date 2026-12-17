@@ -669,7 +669,7 @@ render_recovery:
   - Withering Hex
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/pthou02/a967.jpg">&#10;        <i>岡本尋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/f3/30/f3306e2a3e5500bd11645c00cc119f6fe3f6ab4eadec501f7f8a5824420b2646.jpg">&#10;        <i>岡本尋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Jonsson**: ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)  
 **岡本**:![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)
@@ -704,7 +704,7 @@ render_recovery:
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/pthou02/a983.jpg">&#10;        <i>Anton Jonsson vs. Jin Okamoto</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/65/7c/657c6c782c5387f6c8e629cd05af23f631aeaf05d345fd95be21019a4e55fb81.jpg">&#10;        <i>Anton Jonsson vs. Jin Okamoto</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　今度こそはマナトラブルを回避したい岡本、しかしながら、今度はマナばかりをドローするという一戦を送ることとなってしまう。
 

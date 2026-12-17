@@ -39,7 +39,7 @@ render_recovery: []
 ---
 *by Yohann*
 
-La premiere serie de booster Invasion fut tres indecise pour Karim, en effet il fut incapable de se fixer sur une combinaison de couleurs il recupera un Plague Spore en premier pick mais fut incapable de poursuivre dans ces couleurs n'obtenant q'un Agonizing Demise et un Mourning de valable en noir. Cependant il put recuperer un Recoil qui lui permettra sans dout de switcher sur Bleu a la premiere occasion. ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/976.jpg)
+La premiere serie de booster Invasion fut tres indecise pour Karim, en effet il fut incapable de se fixer sur une combinaison de couleurs il recupera un Plague Spore en premier pick mais fut incapable de poursuivre dans ces couleurs n'obtenant q'un Agonizing Demise et un Mourning de valable en noir. Cependant il put recuperer un Recoil qui lui permettra sans dout de switcher sur Bleu a la premiere occasion. ![](https://i.ormos.uk/c5/10/c510937b9af4125a7330bc6df38c5266777bda7245bf4145fc38d532b3cdc43d.jpg)
 
 La seconde serie de boosters Invasion lui permettra de recuperer plus de cartes et surtout de creatures, chose dont il manquait cruellement, dans les couleurs souhaitées. Il recuperera en effet un Urborg Drake, Cinder Shade et un Poucing Kavru. Les sorts recuperees sur cette serie furent par contre assez bons, notamment Probe, Hypnotic Cloud, Prohibit. La combinaison tres appreciee B/U/R semblaint se dessinner. 
 

@@ -375,7 +375,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Komuro.jpg"><br><i>小室 修</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e1/05/e1053eaa72067b83ba55e898b4c32f004d4057b012061e89aab4e0342191f759.jpg"><br><i>小室 修</i></td></tr></tbody></table>
 
 日本人初のプロツアーチャンピオンが誕生した土地、神戸。
 
@@ -443,7 +443,7 @@ Osypはこれのブロッカーとして《マナを間引くもの/Mana Skimmer
 
 **小室　1-1　Osyp**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Osyp.jpg"><br><i>I'm Bluff Master! Like Terry Soh!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9e/3c/9e3c6304d548e96c44c46322f9bc3d593b03bc52d7c2ba87a6537bf5af8f84f2.jpg"><br><i>I'm Bluff Master! Like Terry Soh!</i></td></tr></tbody></table>
 
 ### Game3
 

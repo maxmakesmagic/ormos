@@ -213,7 +213,7 @@ render_recovery:
   - Honden of Seeing Winds
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpyoko04/t81.jpg) **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
+![](https://i.ormos.uk/38/3e/383e3d14465d3eabd3d44016690bc2da6f7ccbcf2d22603794e5617861629e62.jpg) **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
  **秋山 貴志**　18歳　千葉在住
 
 **2:予選ラウンドでの戦績を教えてください。**  
@@ -243,7 +243,7 @@ render_recovery:
 **7:決勝ラウンドで狙いたいアーキタイプと抱負をお願いします。**  
  喧嘩上等、黒白テンポ。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/t82.jpg)
+![](https://i.ormos.uk/d6/33/d63328d293154f6a24dfda15830e9bf24dee2a284982e60dedcda5dbd1bc055d.jpg)
 
 **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
  **浅原 晃**　26歳　神奈川在住
@@ -273,7 +273,7 @@ render_recovery:
 **7:決勝ラウンドで狙いたいアーキタイプと抱負をお願いします。**  
  5cG
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/t83.jpg) **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
+![](https://i.ormos.uk/a6/78/a67854171d3d67af0b402a0d3a07f28dcefca59928a1346defa8b236bbab95b0.jpg) **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
  **加藤 一貴**　今年19歳　愛知在住
 
 **2:予選ラウンドでの戦績を教えてください。**  
@@ -304,7 +304,7 @@ render_recovery:
 
 青白。がんばる。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/t84.jpg) **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
+![](https://i.ormos.uk/14/e9/14e93bfaa7bfcbc53e756f05559b532269bb4f0aae18d819d7d854b3643a80e5.jpg) **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
  **大塚 高太郎**　21歳　愛知在住
 
 **2:予選ラウンドでの戦績を教えてください。**  
@@ -333,7 +333,7 @@ render_recovery:
 **7:決勝ラウンドで狙いたいアーキタイプと抱負をお願いします。**  
  回してて楽しければなんでも。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/t85.jpg) **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
+![](https://i.ormos.uk/71/3a/713afee898cb0e6027b3ad4aef99fa364a6d84dd546737411b2d286d52de6ce5.jpg) **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
  **鍛冶 友浩**　今年20歳　埼玉在住
 
 **2:予選ラウンドでの戦績を教えてください。**  
@@ -363,7 +363,7 @@ render_recovery:
 **7:決勝ラウンドで狙いたいアーキタイプと抱負をお願いします。**  
  とくになし。てきとうに。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/t86.jpg) **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
+![](https://i.ormos.uk/96/d8/96d8a2df1bfafd92d698bbf3a8c676e6b7b30a7857863dad7d6ef36c56d78722.jpg) **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
  **橋本 玲**　28歳　東京在住
 
 **2:予選ラウンドでの戦績を教えてください。**  
@@ -391,7 +391,7 @@ render_recovery:
 **7:決勝ラウンドで狙いたいアーキタイプと抱負をお願いします。**  
  緑黒ヘビ。ドラフトが3回も出来るのは嬉しい。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/t87.jpg) **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
+![](https://i.ormos.uk/76/12/7612b0c400a9d51bb45f2be97ec21bbe0951ec860c330dd86c53b180546f5208.jpg) **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
  **森田 雅彦**　22歳　大阪在住
 
 **2:予選ラウンドでの戦績を教えてください。**  
@@ -420,7 +420,7 @@ render_recovery:
 **7:決勝ラウンドで狙いたいアーキタイプと抱負をお願いします。**  
  勝ちたい！　ながれで。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/t88.jpg) **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
+![](https://i.ormos.uk/63/8e/638ea90db928ae927e86108c0e67216399ee1a132981f80fc58b2be0f715a9fa.jpg) **1:お名前、ご年齢、お住まいの都道府県を教えてください。**  
  **石川 錬**　19歳　神奈川在住
 
 **2:予選ラウンドでの戦績を教えてください。**  

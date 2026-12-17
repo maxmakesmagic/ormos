@@ -53,7 +53,7 @@ render_recovery:
 ---
 ドリームカードというものがあるとしたら、まさにそれがこの組み合わせだった。多くの人間が「二強」とあげた二つのチームが、160チームによる10回戦の戦いの末に、決勝戦という大きな大きな舞台で実際に向き合うことになったからだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/fin3.jpg) *PS2の黒田 正城*
+![](https://i.ormos.uk/5a/44/5a441b2211964f7ece201ee5b3802f6fb42f9f0fa6b85065e0526eef70b1a841.jpg) *PS2の黒田 正城*
 
 長すぎるプロフィールの紹介は[こちらの記事](https://web.archive.org/web/20050109000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gposaka05ja/t4profs)を参照していただくこととして、日本ではじめてのプロツアーチャンピオンと「日本で最もチームフォーマットに通じている男」との一戦をお届けしよう。
 
@@ -144,7 +144,7 @@ render_recovery:
 
 となる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/fin4.jpg) *Fireballproの石田 格*
+![](https://i.ormos.uk/97/52/9752a27d358ea07a440a3c3f78e13c4675810e4bbc3b09962f714eaa45cc2635.jpg) *Fireballproの石田 格*
 
 石田はここで《百爪の神/[Hundred-Talon Kami](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundred-Talon+Kami)》にブロックされた《粗暴な詐欺師/[Brutal Deceiver](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brutal+Deceiver)》の能力起動を試みてライブラリーをめくるが、成就せず。戦闘の結果として黒田のライフが3点削られて9となった。
 

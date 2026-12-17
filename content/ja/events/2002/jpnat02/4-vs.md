@@ -394,7 +394,7 @@ render_recovery:
 
 **Game 1**
 
-![](http://www.wizards.com/sideboard/images/jpnat02/971.jpg)
+![](https://i.ormos.uk/65/b1/65b1d80205dba4f757de6c0c34729e64075ce972c6c0e0a01c116bb501895f23.jpg)
 
 東野先手、横山の《野生の雑種犬/Wild Mongrel》を東野が《魔力の乱れ/Force Spike》の乱れでカウンターするところからゲームが始まった。 
 
@@ -412,7 +412,7 @@ render_recovery:
 
 そしてお互いが苦しい我慢比べの状況を打ち破ったのは東野の 2 枚目の《綿密な分析》であった。
 
-![](http://www.wizards.com/sideboard/images/jpnat02/970.jpg)
+![](https://i.ormos.uk/73/64/7364636a9c3da3e34f391ab22ea091345b4a3d2e355fd0537b53469db4b99c88.jpg)
 
 《綿密な分析》から《夜景学院の使い魔》 2 体につなぎ《ロボトミー/Lobotomy》を食らわせる東野。だが横山のライフを削るにはあと少し足りない《サイカトグ/Psychatog》のパワー。そしてそこで再び炸裂したのが東野の 2 枚目の《激動/Upheaval》であった。
 

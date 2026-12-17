@@ -253,7 +253,7 @@ render_recovery:
   - Echoing Truth
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/qf2_1.jpg)
+![](https://i.ormos.uk/d1/2f/d12f9e96a64b15d484a8fe00b9986b5676a19fcc6111052df3f2e0199267f1b3.jpg)
 
 ここ杜の都仙台の覇者を決める、最後の戦いが始まった。まずはこのラウンドで8人が4人に絞られる。
 
@@ -292,7 +292,7 @@ render_recovery:
 
 しかし。森田の唯一の手札から《残響する真実/Echoing Truth》が現れ、《ゴブリンの修繕屋スロバッド/Slobad, Goblin Tinkerer》は救われることになった。この予想外の交換で痛手を被ってしまった安富は、このあとひたすら先細りアタックを強いられることになってしまうことになる。
 
-![](https://www.wizards.com/sideboard/images/gpsen04/qf2_2.jpg)
+![](https://i.ormos.uk/ea/d7/ead73a9a99098ce3e5b3d467e7f3946786fe0e70ef16b96ed08930c871acd64e.jpg)
 
 《水銀のビヒモス/Quicksilver Behemoth》こそ《エイトグ/Atog》と《薄黒爪のコウモリ/Grimclaw Bats》の全力ブロックで何とか対処するものの、確実にクリーチャーを引き続ける森田に対し、パーマネントのほとんどを失ってしまった安富は、実に残念そうに投了を宣言したのだった。
 

@@ -237,7 +237,7 @@ render_recovery:
   - Haunted Cadaver
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a378.jpg)**Phoenix Foundation**  
+![](https://i.ormos.uk/cf/65/cf65f26e4cd09c6a8bdeb72a7de1323eea5af4f814e0fe963b65a25fbf3eb17d.jpg)**Phoenix Foundation**  
  A:Marco Blume ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)  
  B:Dirk Baberowski ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  C:Kai Budde ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)
@@ -304,7 +304,7 @@ Blumeもすぐさま《霧衣のウミツバメ/Mistform Seaswift》によって
 
 フルタップの石田、すなわち《残酷な蘇生/Cruel Revival》の可能性がないことを確認したBlumeは、悠々とライブラリートップから《溶岩使いの技》を《エイヴンの賢人》にまとわせた。満面の笑顔を浮かべながら石田の《変異/Morph》クリーチャーをあっさりとPingし、地上にも《尾根の頂の猛禽/Ridgetop Raptor》を展開。明らかに、Blumeは盤面上の支配を確立しようとしはじめているわけで、Mark Ziegner、Christoph Lippart、David Bruckerといったドイツ勢のギャラリーは安心しきったかのように談笑しはじめたほどだった。
 
-![](http://www.wizards.com/sideboard/images/ptven03/a377.jpg)しかし、勝負はまだ終わっていない。まだ間に合うのだ。  
+![](https://i.ormos.uk/28/dc/28dc130aff9cffea57a5be6ec58f9c29c5044c3a64f4b6ee5272e328619344c9.jpg)しかし、勝負はまだ終わっていない。まだ間に合うのだ。  
  石田は祈るようにして数秒間目を瞑った。
 
 第7ターン。  

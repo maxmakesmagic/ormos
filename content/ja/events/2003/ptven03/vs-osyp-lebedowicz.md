@@ -369,7 +369,7 @@ render_recovery:
 
 **Game 1**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/a809.jpg"><br><i>2nd of Japanese on Sunday!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/45/94/4594b0052ce7c51fcd7d4d5108dbd0a807d98de66adcbe9494f980fbdb68444f.jpg"><br><i>2nd of Japanese on Sunday!</i></td></tr></tbody></table>
 
 ダイスロールで Lebedowicz が先攻のスタート。
 

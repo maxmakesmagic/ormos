@@ -365,7 +365,7 @@ render_recovery:
   - Strength in Numbers
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/R%2014%20JPN.jpg">&#10;      <i>齋藤 vs. 射場本</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/4d/6e/4d6e470d1165384de1b68e11781a4051a2b5f1556e711ec0612d689c85da8a31.jpg">&#10;      <i>齋藤 vs. 射場本</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 「あれ、この光景さっき見た」
 
@@ -383,7 +383,7 @@ render_recovery:
 
 齋藤 vs. 射場本。神戸における「名勝負数え歌」最終章が始まる。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/R%2014%20Ibamoto.jpg">&#10;      <i>射場本</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/fe/f1/fef164cbb96c9c1cfdab63238289d78a5091c5c9b488c8247d89bce3c14c27f9.jpg">&#10;      <i>射場本</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 1
 
@@ -413,7 +413,7 @@ render_recovery:
 
 **齋藤 1-1 射場本** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/R%2014%20Saito.jpg">&#10;      <i>齋藤</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/89/fe/89fea1f991af5c30422eaf39ee6ac1196c7cda3901436c01af5ede282a0ecd08.jpg">&#10;      <i>齋藤</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 3
 

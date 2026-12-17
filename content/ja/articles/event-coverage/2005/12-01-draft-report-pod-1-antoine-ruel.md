@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/dr3_kj.jpg)*鍛冶 友浩*
+![](https://i.ormos.uk/ce/8f/ce8f1a2f793b425f2741cba00f0fb7ee555058591e0b3a95246d1e83e4dc35d8.jpg)*鍛冶 友浩*
 
 ### ■鍛冶 友浩サイド
 
@@ -170,7 +170,7 @@ render_recovery:
 
 1－2.《ヴィーアシーノの牙尾/[Viashino Fangtail](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Fangtail)》
 
-![Flame-Kin Zealot](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flame-Kin+Zealot)
+![Flame-Kin Zealot](https://i.ormos.uk/47/0a/470a00cb39f229da42871ccd3ab6a62f0f945150d48a9599c0e5a3eec3bee96e.jpg)
 
 1－3.《議事会の乗馬兵/[Conclave Equenaut](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conclave+Equenaut)》
 
@@ -190,7 +190,7 @@ render_recovery:
 
 自分の色を一環して続けていたため、《稲妻のらせん/[Lightning Helix](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)》を５手目で入手した他、遅い順手でも優良カードを入手し、かなり強いデッキを作る事ができそうだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/dr3_ruel.jpg)*鍛冶 友浩*
+![](https://i.ormos.uk/82/d6/82d6f3cd12c918e6b4951b55005f2a5abce97071bdfec0273feacb7d4db519de.jpg)*鍛冶 友浩*
 
 ３パック目を開封する前にAntoineが後ろに座っていた**浅原 晃**にちょっかいをかけるという場面があった。Antoineは日本人とも交流が深い陽気なプレイヤーで、浅原とのやりとりも日本人との仲の良さが伺える行動だ。
 

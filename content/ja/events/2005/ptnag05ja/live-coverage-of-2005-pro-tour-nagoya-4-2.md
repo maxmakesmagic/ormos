@@ -193,7 +193,7 @@ render_recovery:
 
 日本勢の全体的な苦戦が伝えられる中、2連勝と上々の滑り出しをみせたのが**石田 格**である。対するは**Timothy Aten**。アメリカのプレイヤーで、昨年末に行われたGPシカゴ（フォーマットはチームリミテッド）**をGadiel Szleifer**らとともに制覇している、今旬のプレイヤーである。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/jfm3_2.jpg"><br><i> Timothy Aten </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/bd/44/bd449594d5a02dd9639fb78d7ff01c68fc0d50d2d3d80e575f7f71d147e983ee.jpg"><br><i> Timothy Aten </i></td></tr></tbody></table>
 
 白黒の同色対決、デッキパワーには多少の差があるというが、日本の古豪はアメリカの新鋭を跳ね返せるか。
 
@@ -217,7 +217,7 @@ Atenは4マナたまればこっちのもの、と《夜の華、切苦/Kiku, Ni
 
 気を取りなおして第2ゲームに臨む石田だが、初手が重く芳しくない上に土地が《沼/Swamp》3枚で止まってしまう。そしてきっちり第4ターンに設置される《浄火の本殿/Honden of Cleansing Fire》。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/jfm3_1.jpg"><br><i>石田 格</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1f/c1/1fc1bc2f3f10032eee9faad57557f41ae312771435d62d4e1621f02cba31d07f.jpg"><br><i>石田 格</i></td></tr></tbody></table>
 
 《灰色肌のずべら/Ashen-Skin Zubera》しか展開できず、目ざといAtenに《沼/Swamp》を《汚れ/Befoul》されると、石田はディスカードを繰り返す羽目になってしまう。
 

@@ -189,7 +189,7 @@ render_recovery:
   - Sulfur Elemental
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R11_Andre.jpg">&#10;      <i>アンドレ・コインブラ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/4d/9d/4d9df80f0c1dd26a0c45e0d24d3d98ebb758ca53019f047a08662375b7d275d4.jpg">&#10;      <i>アンドレ・コインブラ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 2005年世界選手権で、共にトップ8へと勝ち上がった2人のフィーチャーマッチをお届けしよう。当時は反対ブロックで、直接対決は無かった2人だが同じ横浜の地でプロツアーサンデーを賭けて戦う。
 
@@ -213,7 +213,7 @@ Coimbra、浅原共に、《影魔道士の浸透者》の鏡打ち。マリガ�
 
 Coimbraの思惑通り、浅原のマナは「6」でストップし、《塩水の精霊》はフェイスアップを迎える事無く、残ライフが我慢の限界を超えた浅原自らの手によって《滅び》と共に墓地へ塩漬けに。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R11_AAAndre.jpg">&#10;      <i>アンドレ・コインブラ対浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c5/03/c5031863128e7e692f7233455e7b7b0b8506b385585f73e088eb98550842e642.jpg">&#10;      <i>アンドレ・コインブラ対浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 浅原はフルタップ。返しにCoimbraが変異クリーチャーを送り込み、ライフが危険水域の浅原は連打となる《滅び》。Coimbraの変異クリーチャーを葬るが、依然ピンチは続く。
 
@@ -249,7 +249,7 @@ Coimbraの手札には、《憤怒の天使アクローマ/Akroma, Angel of Fury
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R11_AA.jpg">&#10;      <i>浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/1f/02/1f02a44d8a77e65e689f48aa98d1d401faeef8f25e5c030be19c9d4f436e7f8e.jpg">&#10;      <i>浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Coimbraが《激浪のこそ泥/Riptide Pilferer》からの手札破壊戦法を試みる。が、変異クリーチャーをプレイして冷静に対処し、《虹色のレンズ》から伸ばしたマナで早くも《永劫の年代史家》を待機させる浅原。
 

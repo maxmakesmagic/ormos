@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *di Davide Tolle Bonati*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/Makuz.JPG)**Nome**: Marco
+![](https://i.ormos.uk/5e/4a/5e4a2a057d5a48f1879513273d8dcad39daac84002b1b5b293e375b6d25cd495.jpg)**Nome**: Marco
 
 **Cognome**: Makuz
 

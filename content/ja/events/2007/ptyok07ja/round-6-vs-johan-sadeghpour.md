@@ -189,7 +189,7 @@ render_recovery:
   - Aeon Chronicler
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R6_Sadeghpour.jpg">&#10;      <i>ヨハン・セデプアー</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/65/bc/65bcd5cf3fa714027765e84fcc0dfe57658708a2bdeb0b142ffc4f8ae68801a2.jpg">&#10;      <i>ヨハン・セデプアー</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 間違いなく今回のデックテックのひとつのトピックとなるであろう青黒タッチ赤の「ベイビースター」。デックのポテンシャルはもちろん、使用している面子の豪華さもあり、ここまでの観戦記事でもすでに数回取り上げているので、概要についてはあえてはここで触れない。ここで、ついにビルダーである「帝王」**森 勝洋**(東京)がフィーチャリングエリアへと呼び出されることとなった。
 
@@ -233,7 +233,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R6_Mori.jpg">&#10;      <i>森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/53/43/534373d6c6309b5bf45e8b574cce8c916ba30cc157980728dbc46e293747c42e.jpg">&#10;      <i>森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 より広く、多くのデックに勝てる可能性を広げる構築がされている「ベイビースター」に対して、コントロールにメタを絞って対策されているJohanのデック。単純な相性で考えれば、Round 3の大澤の例を持ち出すまでもなく森が不利である。
 
@@ -261,7 +261,7 @@ render_recovery:
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R6_Mori_Sadeghpour.jpg">&#10;      <i> コントロール対決となった森とセデプアー</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e2/ff/e2ffad462105888521b91d0f4914214dfc287c89c36c363378a1ebf539c5b070.jpg">&#10;      <i> コントロール対決となった森とセデプアー</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 森はノータイムでキープを宣言。完全にトップスピードに入った感じだ。
 

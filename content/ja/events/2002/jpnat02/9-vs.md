@@ -576,7 +576,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/jpnat02/944.jpg) 森の先行でスタート。
+![](https://i.ormos.uk/e6/68/e668e759bdca4b4cf8adc71111dd6746e1b2dbf4bd853524091e32dd99706241.jpg) 森の先行でスタート。
 
 鷲見、 1 ターン目に《日を浴びるルートワラ/Basking Rootwalla》を召還。非常に軽快な立ち上がり。
 
@@ -606,7 +606,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/jpnat02/943.jpg) 森はデッキに黒を追加、ダブルシンボルながらも強力なエンドカードである《罪を与えるもの/Guiltfeeder》と《臓器をすり砕く者/Organ Grinder》を入れ、軸をずらそうと試みる。鷲見は《義務の領域/Sphere of Duty》を追加し、森の主力クリーチャー陣を封じようとしている。
+![](https://i.ormos.uk/91/31/913107ab23193ce6a95913780a3d934adde37f04e671b052ce995888dc1d6dbd.jpg) 森はデッキに黒を追加、ダブルシンボルながらも強力なエンドカードである《罪を与えるもの/Guiltfeeder》と《臓器をすり砕く者/Organ Grinder》を入れ、軸をずらそうと試みる。鷲見は《義務の領域/Sphere of Duty》を追加し、森の主力クリーチャー陣を封じようとしている。
 
 先行は森。鷲見の 1 マリガンの後にスタート。
 

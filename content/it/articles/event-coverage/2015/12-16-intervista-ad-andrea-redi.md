@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *di Davide Tolle Bonati*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/Redi.JPG)**Nome**: Andrea
+![](https://i.ormos.uk/11/3c/113cfc48d1974f1a089cb7b20a6ba0f7e902b401f382b6baa4551e41aff0f549.jpg)**Nome**: Andrea
 
 **Cognome**: Redi
 

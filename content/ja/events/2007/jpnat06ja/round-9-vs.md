@@ -76,7 +76,7 @@ render_recovery:
   - Wandering Ones
   occurrences: 55
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/jpnat06/R9_Ishimaru.jpg">&#10;      </div>&#10;      <div>&#10;        <i>石丸 健</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/87/13/8713bcf002d8f31b878c0f4833e63f54e314145fb9b4f29ee935b547ec809499.jpg">&#10;      </div>&#10;      <div>&#10;        <i>石丸 健</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 当然のことではあるけれど、この日本選手権は「日本の」選手権大会なのである。  
  日本各地で予選大会が行われ、そこで好成績を残したプレイヤーには旅費を支給され、この日本選手権に招かれる。そうして、この152名の大会は成り立っているのだ。
@@ -117,7 +117,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="http://www.wizards.com/sideboard/images/jpnat06/R9_Kim.jpg">&#10;      </div>&#10;      <div>&#10;        <i>金 民守</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <img src="https://i.ormos.uk/6c/3e/6c3e71186b184ac9ef37785efc78debecbee9d410ad8d8fa761c4936b9f82dd8.jpg">&#10;      </div>&#10;      <div>&#10;        <i>金 民守</i>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 金の《ストロームガルドの十字軍/Stromgald Crusader》を石丸が《肉体の饗宴/Feast of Flesh》で退ける立ち上がり。しかし、石丸の《ゴブリンの霧氷走り/Goblin Rimerunner》も金の《肉体の饗宴》で除去され、金の《臆病なグール/Gutless Ghoul》、遅れて《クロヴの悪漢/Krovikan Scoundrel》が殴り始める。
 

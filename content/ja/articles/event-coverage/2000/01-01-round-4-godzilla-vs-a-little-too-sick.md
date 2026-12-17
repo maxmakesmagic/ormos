@@ -44,7 +44,7 @@ archive_source:
   sha256: 03a78e1ba83edb468a833c071bda6a5c9116ef6b1922e7b7034da4cfc96415a7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a931.jpg)
+![](https://i.ormos.uk/9d/a2/9da206da2bdc710390c28f46b3c95ffdf747506abe7db790b3e8c781e9cc60fa.jpg)
 
 Godzilla  
  Pleyre A:Ben Ronaldson  
@@ -73,7 +73,7 @@ Rose 先攻。
 
 Rose 1 - 0 Ronaldson
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a932.jpg)
+![](https://i.ormos.uk/a7/06/a7063e94b0ee5829900cd47b76f297471ecf5c145e36d67b3b1fa6635ad9afa9.jpg)
 
 ### Game 2
 
@@ -92,7 +92,7 @@ Ronaldson 先手で、 2 ターン目に Fertile Ground から、 3 ターン目
 
 Ronaldson 1 - 1 Rose
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a933.jpg)
+![](https://i.ormos.uk/14/93/149359e4c8fa9a911a6fbf211924387220eefec4f05b3e6dd624b07f2bdd6e5b.jpg)
 
 ### Game 3
 

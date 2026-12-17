@@ -53,7 +53,7 @@ archive_source:
   sha256: ac4418c05c7f5056f6b8d8a5139022b44d9c586f1de53b7e4abedb84e4b00abc
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/939.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Semifinals action between Antoine Ruel and Gabriel Caligaris.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/aa/6a/aa6ac647cc2a3f07a86776f49461e71ce4a4c5941d3fa188612beffde620ff7a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Semifinals action between Antoine Ruel and Gabriel Caligaris.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Ao chegar na mesa, Caligaris descontraiu o clima, perguntando se Antoine Ruel concederia por um booster de Julgamento. Após pensar um pouco, Ruel resolve recusar a tentadora oferta. Rindo, Caligaris avisou que teria que tentar o plano B.
 
@@ -65,7 +65,7 @@ Ruel força, com a ajuda de duas Circular Logic, um Fact or Fiction no seu turno
 
 Caligaris 1x0 Ruel
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/938.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Argentineans literally crawling over their countryman Caligaris.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/35/31/3531ee75576220db21f5b4356927908d267be5d46a8d53984eed41bbcb45da36.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Argentineans literally crawling over their countryman Caligaris.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Ruel começa com uma mão com apenas dois terrenos, mas com 3 counters, Fact or Fitem e Repulse, enquanto Caligaris opta por fazer mulligan. Caligaris tenta um Nightscape Familiar, mas Ruel manda para o topo do baralho com um Memory Lapse, e toma um Repulse na seqüência.
 

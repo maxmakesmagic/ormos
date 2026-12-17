@@ -379,7 +379,7 @@ render_recovery:
 
 **Game 1**
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a875.jpg) 序盤から《ワイアウッドのエルフ/Wirewood Elf》や《森林守りのエルフ/Timberwatch Elf》でシステムを固めて、ゆっくりと進攻を始める日高。
+![](https://i.ormos.uk/b0/0b/b00bdf0567b4882c2e0fc96442c8e1ea953cb42aa94f616db4f107d467172e72.jpg) 序盤から《ワイアウッドのエルフ/Wirewood Elf》や《森林守りのエルフ/Timberwatch Elf》でシステムを固めて、ゆっくりと進攻を始める日高。
 
 関口も《死を刻む僧院長/Deathmark Prelate》《復讐に燃えた死者/Vengeful Dead》と 5 ターン目までは順調だったのだが...それ以降何もクリーチャーを引かず終了。土地を引きすぎて全くデュエルにならない関口だった。
 

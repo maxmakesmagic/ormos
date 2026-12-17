@@ -251,7 +251,7 @@ C席でチームメイトの池田が苦杯を舐めさせられたその頃、A
 
 なんとかマナこそ伸びてはいるものの、ハンドの枚数で大きく水をあけられてしまったしまった津村に対して、岡本はさらに手札破壊を継続。《Hymn to Tourach》よろしく《隆盛+下落/[Rise/Fall](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise%2FFall)》を詠唱した。
 
-![Giant Solifuge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Solifuge)
+![Giant Solifuge](https://i.ormos.uk/44/f6/44f6692f06d3fb6eb3fca463b627d6ec578c3ed113b8ba2443c35d6a4ca785bb.jpg)
 
 この《下落/Fall》にレスポンスして津村が《研究+開発/[Research/Development](https://web.archive.org/web/20060617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Research%2FDevelopment)》の《開発/Development》を使用して来たのだが、冷静にここまでの試合運びを見守っていたチームメイトから的確な助言がもたらされる。
 

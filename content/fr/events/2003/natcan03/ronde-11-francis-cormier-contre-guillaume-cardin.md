@@ -79,7 +79,7 @@ render_recovery:
   - Ghastly Demise
   occurrences: 47
 ---
-![](http://www.wizards.com/sideboard/images/natcan03/a924.jpg)
+![](https://i.ormos.uk/bc/69/bc6944d7bfd5ca59b9134323f691f2303d76dc26266386396222b56decbcb065.jpg)
 
 Cette ronde voit l'affrontement de deux joueurs québécois qui cherchent une place dans le Top 8. Guillaume joue bleu vert et prédisait un miroir match mais le deck de Cormier contient des choses inattendus. 
 

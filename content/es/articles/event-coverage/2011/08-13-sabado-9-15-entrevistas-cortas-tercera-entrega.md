@@ -59,7 +59,7 @@ render_recovery: []
 3) ¿Qué te parece el actual formato Estándar tras las prohibiciones y el lanzamiento de *M12*?
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/pere%20gracia.jpg)
+![](https://i.ormos.uk/e6/40/e640fd6b2866fa8b33f43e736e747121f9bd375a452eed21cce8708aa9971a38.jpg)
 
  
 
@@ -74,7 +74,7 @@ render_recovery: []
 3) Los Tier 1 siguen siendo los mismos
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/alain%20simon.jpg)
+![](https://i.ormos.uk/52/c6/52c6f9a529de066b8950c9d17f6f63e3d211af70e1e9b2e15c8861b47dbba5db.jpg)
 
  
 
@@ -89,7 +89,7 @@ render_recovery: []
 3) Los cambios han sido bien recibidos, menos mal, aunque [Caw](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=208279) sigue ganando de todas formas. Han hecho un buen apaño para equilibrar el formato, aunque si pudiera jugaría con Jace.
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/anibal%20carbonero.jpg)
+![](https://i.ormos.uk/f6/b9/f6b9634217609295f80ca129d44426008009558a830a65c160c5281e1df1bb77.jpg)
 
  
 

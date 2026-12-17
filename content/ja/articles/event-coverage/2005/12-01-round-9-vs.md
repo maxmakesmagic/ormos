@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r9_kj.jpg)*フィールド上でただひとりの全勝者となったKJ*
+![](https://i.ormos.uk/cc/d9/ccd978596998559301d08d4a68771dfd992fc1272d2c7543ebf29348c111eb23.jpg)*フィールド上でただひとりの全勝者となったKJ*
 
 全勝と１敗。ここまで圧倒的なパフォーマンスを残し日本勢を引っ張る二人が、ついに激突した。二人は調整を共に行うことが多く、謂わば同じ船に乗る運命共同体。グランプリ北九州でも、二人は同じデッキを使用し、鍛冶が初戴冠している。
 
@@ -119,7 +119,7 @@ render_recovery:
 
 森は、１点ずつライフを削りにくる《臭い草のインプ/[Stinkweed Imp](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp)》に対して、《感電の弧炎/[Galvanic Arc](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Arc)》を《鐘塔のスフィンクス/[Belltower Sphinx](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belltower+Sphinx)》に装着。先制攻撃による防衛拠点とする。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r9_mori.jpg)*KJついに鍛冶に初黒星をつけた森*
+![](https://i.ormos.uk/69/01/69017976a103ce7b66236ebcf83b2377683d432b20d7747004bb34a6df46e8f2.jpg)*KJついに鍛冶に初黒星をつけた森*
 
 鍛冶は、ここに2./2の《叫び回るバンシー/[Keening Banshee](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keening+Banshee)》と1/2の《臭い草のインプ/[Stinkweed Imp](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp)》を刺客として送り込んだ。待ち構える謎かけ怪獣は、2/5先制攻撃だ。  
  インプがブロックされた場合は、《よろめく殻/[Shambling Shell](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell)》の能力で+1/+1され、先制攻撃ダメージを乗り越えたインプの毒攻撃が炸裂する。では、バンシーが攻撃された場合は？　きっと何かあるはずだ。何故なら鍛冶が動いたからだ。

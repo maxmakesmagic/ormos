@@ -892,7 +892,7 @@ Harald Stein 2 - 0 Jörg Unfried
 
 ### Game 3
 
-![Pacifism](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pacifism)
+![Pacifism](https://i.ormos.uk/f6/11/f6118a92ed4a78f30036310b685ae52ce386088139b4ffd1d4ebf1e1dbf96c1b.jpg)
 
 Im dritten Spiel versucht Jörg sein Glück noch einmal, obwohl Fortuna ihm bislang nicht hold gewesen ist. Tatsächlich nimmt Harald diesmal seine Karten noch mal auf, um sechs neue Karten zu ziehen.
 

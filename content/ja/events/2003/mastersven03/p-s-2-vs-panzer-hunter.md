@@ -213,7 +213,7 @@ render_recovery:
   - Clone
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a369.jpg)**P.S.2**  
+![](https://i.ormos.uk/43/9c/439cabf333fd9f5d842e1160bd90f2011228442103ce0299add74a49c7d8b653.jpg)**P.S.2**  
  A:黒田正城 ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)  
  B:森勝洋 ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)  
  C:森田雅彦 ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)
@@ -298,7 +298,7 @@ Rare matters
 
 続く黒田の《幽体スリヴァー/Spectral Sliver》をマナの無いうちに《虫つぶし/Swat》で除去してみせ、その上で地上に《変異/Morph》を配備し、なんとか石田も形勢の挽回をはかった。ここで踏みとどまれないと、Panzer Hunterの三大会連続決勝進出という大記録は潰えてしまうのだから。
 
-![](http://www.wizards.com/sideboard/images/ptven03/a368.jpg)...ただ、黒田が凄い。本当に凄い。
+![](https://i.ormos.uk/84/d9/84d9912bbe657e7e7b1c652820c701847981d791d674f04365839ca78d19224c.jpg)...ただ、黒田が凄い。本当に凄い。
 
 素晴らしいタイミングでトップデッキした《死体の収穫者/Corpse Harvester》をすぐさまここで展開し、これによって次々と《煙吐く発動者/Smokespew Invoker》を呼び出してくるのである。
 

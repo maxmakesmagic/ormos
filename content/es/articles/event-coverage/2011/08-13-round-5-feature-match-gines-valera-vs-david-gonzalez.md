@@ -54,7 +54,7 @@ render_recovery: []
 ---
 El ilicitano Ginés Valera se enfrenta a David González, de Móstoles (Madrid). Ambos van 4-0 y buscan seguir con su "perfect". En esta ocasión, ninguno de los dos ha podido o querido draftear azul, ambos quedándose con el que es para muchos el color menos apreciado: el verde. Claro que, cuando hay pocos drafteadores, las barajas de este color suelen estar repletas de buenas criaturas y con alguna bomba de regalo. Ginés lo acompaña de rojo, buscando sacar partido a la sed de sangre, y David de blanco.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1878.jpg"></div>&#10;&#10;			<div><i>David González está haciendo un gran torneo</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/7e/f1/7ef1317266d63ea7707ba429541c8c9c36d9391eeb926a0a5c88f37bdfe96dc9.jpg"></div>&#10;&#10;			<div><i>David González está haciendo un gran torneo</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -64,13 +64,13 @@ El mero hecho de tener enfrente un 5/3 regenerable que no puede ser objetivo pod
 
 Gines 0 – 1 David
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1880.jpg"></div>&#10;&#10;			<div><i>Ginés Valera y su mazo verde-rojo</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/b9/ff/b9ff2e76f44d2141c21ffecee6a16dbf0ee0d9ab8a31224cda5f77d39030309f.jpg"></div>&#10;&#10;			<div><i>Ginés Valera y su mazo verde-rojo</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
 La segunda partida empieza muy interesante, porque Ginés juega unos [Llanowar Elves](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) de primer turno y un [Quicksilver Amulet](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Amulet) de tercero. En el cuarto, cede el turno a David con el artefacto y cuatro tierras enderezadas, ¿qué caerá? De momento, poca cosa, un [Fiery Hellhound](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Hellhound). El cual no tarda en morir en un bloqueo, apoyado por magia blanca de su controlador.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1877.jpg"></div>&#10;&#10;			<div><i>La GW parece superar a la GR</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/27/73/2773e8ca257e4c33418405f0b812562f95ce654394c95972259445e2d92522ee.jpg"></div>&#10;&#10;			<div><i>La GW parece superar a la GR</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

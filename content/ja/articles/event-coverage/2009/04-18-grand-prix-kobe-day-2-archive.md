@@ -426,7 +426,7 @@ Extendedは強力なカードをプレイするためにマナベースが高く
 
 **Game 2**
 
-![Isochron Scepter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron+Scepter)
+![Isochron Scepter](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)
 
 先行の彌永は、とても珍しくライフを20のままの《密林の猿人》でゲームが始まる。  
  浜本は、ライフシートに17と書き込みながらの《野生のナカティル》【2/2】で牽制するも、すぐに《密林の猿人》は【2/3】に膨れ上がり、規格外の1マナクリーチャーの殴り合いが始まる。
@@ -526,7 +526,7 @@ X=3での《召喚の調べ》によって《ヴィリジアンのシャーマ�
 
 **Game 2**
 
-![Wirewood Symbiote](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Symbiote)
+![Wirewood Symbiote](https://i.ormos.uk/c8/58/c858c3bda4dd3aebfafbe0f1541ac69e25b67e585d71727085ffafc3c5086323.jpg)
 
 お互いの第1ターンは、斎藤が《モグの狂信者》、中野が《イラクサの歩哨》というクリーチャー展開。
 
@@ -610,7 +610,7 @@ X=3での《召喚の調べ》によって《ヴィリジアンのシャーマ�
 
 **Game 2**
 
-![Umezawa's Jitte](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
+![Umezawa's Jitte](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)
 
 1ターン目《ペンデルヘイヴン/[Pendelhaven](https://web.archive.org/web/20090418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pendelhaven)》からの《ラノワールのエルフ/[Llanowar Elves](https://web.archive.org/web/20090418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)》と展開する岡本に対して、マリガンをしている中村は、またも1ター目のアクション無し。
 
@@ -720,7 +720,7 @@ X=3での《召喚の調べ》によって《ヴィリジアンのシャーマ�
 
 **Game 3**
 
-![Lotus Bloom](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Bloom)
+![Lotus Bloom](https://i.ormos.uk/52/20/5220e336f37f0e177c9a2b42bcdc1129eec8d6b4ef53e44ece23e0e8e9582515.jpg)
 
 1ターン目に《水蓮の花/[Lotus Bloom](https://web.archive.org/web/20090418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom)》待機に《思案》という、マナ加速的にも手札充実的にも、そして運気の向上的にももっとも恵まれたスタートを決める渡辺。
 
@@ -853,7 +853,7 @@ X=3での《召喚の調べ》によって《ヴィリジアンのシャーマ�
 
 その時、すでに森田は6枚のランドをコントロールしており、手札もたくさんある状態だったが、高橋はタップアウトして《貪欲なるベイロス》を『本当に』祈りながらプレイした。
 
-![Ravenous Baloth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Baloth)
+![Ravenous Baloth](https://i.ormos.uk/15/24/15244dae93ddaf6eeebb19e7de5bbac8e146d8c2d34983ceb195a52643dd48f6.jpg)
 
 このままゲームには負けないようにプレイしていたとしても、いつかは勝負に行かなければならないので、それが今すぐにダメージクロックを用意するという判断だったのだろう。
 

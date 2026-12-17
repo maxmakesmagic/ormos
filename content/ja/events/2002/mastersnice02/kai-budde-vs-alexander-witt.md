@@ -55,7 +55,7 @@ render_recovery: []
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/mastersnice02/a290.jpg) Budde が先攻マリガン。
+![](https://i.ormos.uk/d8/91/d8915ca5d61ed492e92197eb23b31e44331f51a2a9e46f5d3a262145643b8e2c.jpg) Budde が先攻マリガン。
 
 Budde が《Marchant Scroll》で《直観/Intuition》を持ってくるという Trix の基本行動の返しで、早くも Witt が《冬の宝珠/Winter Orb》。  
  この Trix キラーがあっさり通ってしまう。
@@ -93,7 +93,7 @@ Witt の《剣を鋤に/Swords to Ploshares》を《Force of Will》で防ぎ、
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/mastersnice02/a295.jpg) 再びマリガンする Budde 。ついてない。  
+![](https://i.ormos.uk/f7/64/f764a9731a340876997e11ebd9dd57b40548a72e489c8e15b4b65e5a9d2eb25d.jpg) 再びマリガンする Budde 。ついてない。  
  しかもさらにダブルマリガン。デッキ相性も悪いということであきらめムードが漂った。
 
 だが Budde はあきらめはしない。  
@@ -117,7 +117,7 @@ Witt は《翻弄する魔道士》で《火+氷》を禁止するもすぐに�
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/mastersnice02/a297.jpg) 今度はマリガンも無く健全にスタートした Budde 。
+![](https://i.ormos.uk/ea/bb/eabb1179b64b7c730cca84bc4c9395aec0e8edeefa184f7efa0048510287610c.jpg) 今度はマリガンも無く健全にスタートした Budde 。
 
 Witt が《翻弄する魔道士》で《火薬樽》を禁止するスタート。
 

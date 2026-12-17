@@ -53,7 +53,7 @@ archive_source:
   sha256: 8ebfa7bf0c5afd4fa9c20a617530a2210d9d816f6e16c969f337ccbf8c839feb
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/567.jpg)
+![](https://i.ormos.uk/ad/8e/ad8e38844fb3d8d72a21c97c4e562be032d1dfe661041cc9abbc3c035b404723.jpg)
 
 12 回戦に敗れたことで正真正銘の崖っ淵に立たされてしまった吉井。  
  これを含めたラスト 2 戦を連取することが望みを繋ぐためのラストチャンスとなるわけだった。  
@@ -81,7 +81,7 @@ Game 2
  吉井は 5 ターン目に Obsidian Acolyte を召喚し、Tomcani が召喚してきた Yavimaya Barbarian は通さざるを得なかったものの、 Benaish Trapper を Prohibit することで場の均衡が崩されることのないように尽力し、第 6 ターンには Cloud Cover でもって除去への耐性をつけたのだった。
 
 しかし、勢いに勝る Tomcani はまたしても Halam Djinn をトップデックし、猛烈な勢いでのビートダウンを開始した。この 6 ターン目の奇襲作戦によって Disciple で Barbarian だけはなんとか相打ちにしたものの、吉井はライフを一気に 6 点も削られてしまったのだった。  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/565.jpg) Stone Kavu 、Kavu Recluse と頭数を増やしながらの突撃を繰り返してくる Tomcani に対して Probe で対抗策を模索するも、時間稼ぎとなる Wash Out が見つかったくらいのもので、状況は好転しない。Acolyte が Scuta を封殺していることと Stratadon と Halam Djin が相殺されたことは救いといえなくもなかったが、確実にライフはゼロに向かって減少していった。ともかく Stone Kavu が止まらないのだ。  
+![](https://i.ormos.uk/df/89/df898260171559384a7f6bb87f03b43705e81e17d1ecbbc5343c99e5e92d1aea.jpg) Stone Kavu 、Kavu Recluse と頭数を増やしながらの突撃を繰り返してくる Tomcani に対して Probe で対抗策を模索するも、時間稼ぎとなる Wash Out が見つかったくらいのもので、状況は好転しない。Acolyte が Scuta を封殺していることと Stratadon と Halam Djin が相殺されたことは救いといえなくもなかったが、確実にライフはゼロに向かって減少していった。ともかく Stone Kavu が止まらないのだ。  
  結局、14 ターン目までのドローで March or Souls がトップデッキできなかった吉井は敗北を認めざるを得なかったのだった。
 
 Tomcani 2-0

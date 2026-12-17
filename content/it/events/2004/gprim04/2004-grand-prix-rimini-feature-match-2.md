@@ -93,7 +93,7 @@ Da notare l'infinita serie di abbocchi che Otto propone a Cialini con dei Condes
 
 L'inerzia della partita passa saldamente nelle mani di Otto nel momento in cui questi riesce a risolvere il suo Asceta Troll, da affiancare alla Viridian Shaman castata tempo prima per gestire una Crystal Shard.
 
-![](http://www.wizards.com/sideboard/images/gprim04/qf3_2.jpg)
+![](https://i.ormos.uk/e0/83/e0838b3c5b567ebddd5c0ab22c1c05ba5f19b82a9ef24c425fc794727edaeff2.jpg)
 
 Il side di Luca fa la sua comparsa: il Vex punisce una Rude Awakening di Otto che l'aveva castato con 7 terre stappate scegliendo solamente l'animazione.
 

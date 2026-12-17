@@ -115,7 +115,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gputs02/982.jpg">&#10;        <i>石田格</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/43/d9/43d9ee81e6a8fc73d9c73f8720271df4f2b4a5ae8152d259ac7a61d03fb73446.jpg">&#10;        <i>石田格</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 白赤デッキの中嶋が先手を取り、序盤からビートダウンを開始し、それを赤黒の石田が、がっちり耐えるところからゲームスタート。
 

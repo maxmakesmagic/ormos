@@ -413,7 +413,7 @@ render_recovery:
   - Lava Dart
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a796.jpg">&#10;        <i>John Larkin vs. Cole Swannack</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/a7/ce/a7ce690beabbc3f3198942800630287ec09e6005c37474fd31115fbfe5abb163.jpg">&#10;        <i>John Larkin vs. Cole Swannack</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　今年の世界選手権で誰もが表情をゆるめる瞬間、それは話題が若きニュージーランド王者のことにおよんだときだ。初日スタンダードを 5-1 という素晴らしいスコアで飾った13歳の若者がフューチャーマッチエリアに招待されると、観客席には決勝ラウンドを髣髴とさせるくらいの人だかりできる。ちなみに、Albertus Law に Gary Wise と、すでに幾人か有名プレイヤーを今大会で撃退してきている彼は、さながら「時代の寵児」といったところなのだろうか。
 

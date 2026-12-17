@@ -47,7 +47,7 @@ archive_source:
   sha256: 2110602b05e569c5f5521f74bfa1eedfb626f172193fa3d999d9faa9d425e98c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/worlds07/qfMori.jpg)*森 勝洋*
+![](https://i.ormos.uk/68/6a/686a3465855af3b67792a93cd90650f2ded5f7135947951a355d0fe5e6a6a8d8.jpg)*森 勝洋*
 
 *森：黒緑エルフ*  
 *Peleg：黒緑白《包囲の搭、ドラン/[Doran, the Siege Tower](https://web.archive.org/web/19691231000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doran%2C+the+Siege+Tower)》*
@@ -118,7 +118,7 @@ Player of the Yearを決めた直後、斎藤 友晴(東京)はこう語った�
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/worlds07/qfPeleg.jpg)*Uri Peleg*
+![](https://i.ormos.uk/9a/cc/9accb642ee590e82595c0481c2b803ea951e20fc945ce8e4995f0d42574cc27a.jpg)*Uri Peleg*
 
 Hall of Fameセレモニーの為に、久方ぶりにトーナメント会場に姿をあらわした元祖「帝王」Kai Budde(ドイツ)は、こう語った。
 

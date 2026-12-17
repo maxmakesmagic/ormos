@@ -253,7 +253,7 @@ render_recovery:
   - Lightning Helix
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/fm19_shimura.jpg">&#10;      <i>日本代表の志村 一郎</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/39/51/3951a36ce5c0c1fc5f062b884c26ad5af8bdfe9d876f89f119f00be62be4809d.jpg">&#10;      <i>日本代表の志村 一郎</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 さて本日の緒戦、日本代表はフィーチャーマッチエリアに呼ばれた。
 
@@ -309,7 +309,7 @@ Zhang（ライフ7）：《空騎士の軍団兵/Skyknight Legionnaire》《議�
 
 諸藤が引いたのは《信仰の足枷/Faith's Fetters》。土地を置いて、悩みながらも2体で攻撃、Zhangのライフを3とする。そして彼は…自分の土地に《信仰の足枷》をつけた。エンチャント(パーマネント)であるところのこのカードの効果でライフ4点を得て残り6、次の攻撃をしのげるということなのだ。満面の笑みを浮かべる諸藤、Zhangもこれには苦笑。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/fm19_morofuji.jpg">&#10;      <i>日本代表の諸藤 拓馬</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/85/6a/856ac5412343653ecd0f535f5d29477eacc7f1a4baa9b848c6912cb5a6f827cc.jpg">&#10;      <i>日本代表の諸藤 拓馬</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Zhangは《議事会の乗馬兵》を残して《空騎士の軍団兵》のみで攻撃するが、ターンが帰ってくればこれは諸藤のプランどおり。
 

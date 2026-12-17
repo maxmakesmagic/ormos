@@ -63,7 +63,7 @@ render_recovery:
   - Chrome Mox
   occurrences: 8
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm18_1.jpg)
+![](https://i.ormos.uk/f4/e3/f4e353a3cd46c5177f21d8b0e3fbbd19544a2f405d3040acfc542b43346ce015.jpg)
 
 Inizia Mario.  
  Sbiru riflette un attimo e poi decide di tenere la mano.  
@@ -95,7 +95,7 @@ Secondo game, parte Sbiru.
  Mario pesca terra, la cala e gioca Ravager, seguito da Chrome Mox non imprintata (per aumentare affinity) e da Enforcer.  
  Game praticamente deciso.
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm18_2.jpg)
+![](https://i.ormos.uk/50/6f/506faf8627d230d81e63b257447ae7ed90186b15e5e25d3524bac94fb824eb28.jpg)
 
 Sbiru pesca Glimmervoid e prova a remare giocando detonate su Skullclamp, Mario sacrifica in risposta al Ravager.  
  Mario attacca con Enforcer e Ravager, sacrificando Mox a quest'ultimo.  

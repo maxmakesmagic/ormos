@@ -167,7 +167,7 @@ render_recovery:
 ---
 日本を代表するプレイヤーの 1 人である石田格とプロツアー準優勝経験を 2 回もつ Kamiel の 2 敗ラインでの崖っぷちの激突である。石田は赤黒、対するKamie lは緑黒でお互いかなり良質のデッキなので高勝負が期待できる。
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a892.jpg)果たしてどちらのプレイヤーが明日への希望をつなぐことが出来るのであろうか。
+![](https://i.ormos.uk/59/cd/59cd7ce4102541694c40b0c33e53976250f803077e378ab874d4d8c743ef2137.jpg)果たしてどちらのプレイヤーが明日への希望をつなぐことが出来るのであろうか。
 
 **Game 1**
 
@@ -183,7 +183,7 @@ render_recovery:
  　  
  これを除去できない Kamiel はアドバンテージが決定的になる前にと（石田の場には《煙吐く発動者》がいるため）、変異クリーチャーともども全軍突撃。
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a891.jpg)そしてこの猛攻をとりあえずチャンプブロックで凌いだ石田は、《卑劣なアヌーリッド/Wretched Anurid》と《ナントゥーコの鞘虫/Nantuko Husk》を続けて召喚し落ち着いて《魂無き者/Soulless One》のチャンプブロックをしつつ《死体の収穫者》の能力を起動し、まず《腐れ肺の再生術師/Rotlung Reanimator》をもってくる。  
+![](https://i.ormos.uk/29/fe/29feb866b73541f57a1f27b0e972446d7973f648450fbad8ea7474651aad7cfd.jpg)そしてこの猛攻をとりあえずチャンプブロックで凌いだ石田は、《卑劣なアヌーリッド/Wretched Anurid》と《ナントゥーコの鞘虫/Nantuko Husk》を続けて召喚し落ち着いて《魂無き者/Soulless One》のチャンプブロックをしつつ《死体の収穫者》の能力を起動し、まず《腐れ肺の再生術師/Rotlung Reanimator》をもってくる。  
  　  
  しかしさすがは Kamiel。
 
@@ -201,7 +201,7 @@ render_recovery:
  　  
  そして5ターン目。なんと Kamiel からも《死体の収穫者/Corpse Harvester》が登場するのだが石田はあっさりと《ショック/Shock》→《燃えさし魔道ゴブリン》能力起動、で危険を排除する。
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a893.jpg)
+![](https://i.ormos.uk/f6/87/f687eee1630ff1208dd7e0105f0da33f24c6f4d54f5a1e83b1eed0aa728e2895.jpg)
 
 その返しのターンでKamielは3ターン目に召喚していた変異（《皮を剥ぐ者/Skinthinner》）を表返し《燃えさし魔道ゴブリン》が2体並ぶのを阻止する。
 

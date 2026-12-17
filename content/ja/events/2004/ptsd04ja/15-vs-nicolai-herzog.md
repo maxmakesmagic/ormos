@@ -421,7 +421,7 @@ render_recovery:
   - War Elemental
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptsd04/fm26_1.jpg)
+![](https://i.ormos.uk/78/82/7882b837670a5f235a94697530f2c2d775ceac9a61b5db713766508d69cde581.jpg)
 
 本来的には合意による引き分け(ID)であっさりと両者が決勝ラウンドに進めてしまうマッチアップなのだが、ここでIDが成立してしまうとAnton JonssonとAntoine Ruelという二人の友人がタイブレイカーで不利になってしまうため
 
@@ -460,7 +460,7 @@ render_recovery:
 
 大礒はここで《ドロスのゴーレム/Dross Golem》に対して《ゴブリンの模造品/Goblin Replica》でブロック宣言し、ダメージスタック後に能力を起動して《ウィザードの模造品/Wizard Replica》を破壊した。盤上にはもはやたった1枚の《屍賊のシャンブラー/Nim Shambler》だけが残される。
 
-![](https://www.wizards.com/sideboard/images/ptsd04/fm26_2.jpg)
+![](https://i.ormos.uk/f8/b4/f8b47a3ff877e4474eb4948c14de7cf553f344af0c89fd573e5233689b7a25d5.jpg)
 
 ･･･しかしながら、この戦闘で大礒のライフは2点にまで減少してしまっており、Herzogの《死の雲/Death Cloud》が無常のゴングということになってしまったのだった。
 

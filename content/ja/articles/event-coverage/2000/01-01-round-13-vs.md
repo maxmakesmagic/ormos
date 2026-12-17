@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/899.jpg)
+![](https://i.ormos.uk/1b/70/1b70a921a776c664b3b32ed05d9c04a37b1ab06ccb8eb3ccfde9cecb64c50b11.jpg)
 
 あと一つである。  
  ここを勝った方がベスト 8 確定となる。  
@@ -65,7 +65,7 @@ render_recovery:
  森のデッキは黒青タッチ赤なのだが、島がなく、少し展開に支障があるようだ。  
  一方安藤は 3 ターン目に《 Seton, Krosan Protector 》、続いて《 Nantuko Mentor 》を呼ぶと、展開はそんなに悪くない。  
  これらをキャストしていくと、森も負けじと《 Firebotl 》、《 Ghastly Demise 》と除去を連発。  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/900.jpg) 待望の島も引き、クリーチャーを立て並べている森にのに対し、安藤は土地を大量に引いている様子。  
+![](https://i.ormos.uk/61/bd/61bd473d57a374c78d6505f51ce9a574d513fccd5e8369d4a1ce0b9c38035fdd.jpg) 待望の島も引き、クリーチャーを立て並べている森にのに対し、安藤は土地を大量に引いている様子。  
  細かく森のクリーチャーにこづかれ、ライフも残りが少なくなってきた頃に《 Beast Attack 》をキャストして展開を変えようとするが、森はこれに対し《 Syncopde 》と、落ち着いて対応。  
  クリーチャーを対処する方法を持たない安藤はとりあえずこの場を《 Moment's Peace 》で凌ぐが、《 Fog 》はクリーチャーを殺してはくれない。
 
@@ -75,7 +75,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/901.jpg)
+![](https://i.ormos.uk/b8/1a/b81ab731027e274b8fb63a76ed7cd29991dc8fd61064e0e89b67c0edac7de388.jpg)
 
 代わって安藤の先手。  
  サイドボードから白を足したらしく、 2 ターン目に《 Angelic Wall 》、そして《 hallowed Healer 》と場を固めて行く。

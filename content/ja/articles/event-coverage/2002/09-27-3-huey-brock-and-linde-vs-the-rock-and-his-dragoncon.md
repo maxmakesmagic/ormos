@@ -44,7 +44,7 @@ archive_source:
   sha256: cd850346946bacd5ed9254df31b79db3b0baaf45b91d5e54e3a1c76b42428539
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a953.jpg)*Huey, Brock and Linde***Huey, Brock and Linde**  
+![](https://i.ormos.uk/e8/78/e878a6b1baef79f273d4895045ac6019666b5210cc5768fdb863dd475dd5c7dd.jpg)*Huey, Brock and Linde***Huey, Brock and Linde**  
  A:Brock Parker(RG)  
  B:William "Baby Huey" Jensen(UW)  
  C:Matt Linde(UB)
@@ -68,7 +68,7 @@ render_recovery: []
 
 ともあれ、Jens Thoren + Tomi Walamies という双璧はネームヴァリューという点でも申し分ない存在であり、Johan Sadeghpour もツアー常連として結構知られた顔である。ツアー二大会連続 Top 4 入賞という記録を打ち立てたばかりの Thoren にプロツアー・ニューオリンズの決勝で Kai Budde との伝説的なマッチを展開した Tomi Walamies が組んだチームであるというだけで、これまたフューチャーマッチに招待されるに相応しい存在であろう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a952.jpg)*The Rock and his DragonCon*ちなみに、OBCの《物静かな思索/[Quiet Speculation](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation)》+《金切るときの声/[Battle Screech](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Screech)》コンボを内包した青白ビートダウンを構築したのは Tomi Walamies を中心とした Team Punisher だったわけだから...つまりは彼らのことを指すわけだ。
+![](https://i.ormos.uk/33/fa/33fa73fcfc0be08b4a781c6c36888adb1983ef665bef0b6bf016a85cb516ef4f.jpg)*The Rock and his DragonCon*ちなみに、OBCの《物静かな思索/[Quiet Speculation](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Speculation)》+《金切るときの声/[Battle Screech](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Screech)》コンボを内包した青白ビートダウンを構築したのは Tomi Walamies を中心とした Team Punisher だったわけだから...つまりは彼らのことを指すわけだ。
 
 **Table A**  
 **A:Johan Sadeghpour vs. Brock Parker**
@@ -100,7 +100,7 @@ render_recovery: []
 **Sadeghpour Turn 6**:  
  《グレイブディガー/[Gravedigger](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger)》召喚（《ネズミ人間》回収）。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a951.jpg)*:好勝負を期待したいところだったのだが...***Parker Turn 5**:4 マナを生み出してから 6 枚のランドをすべて《リサトグ/[Lithatog](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lithatog)》のパンプアップのコストに。ここでスレッショルド達成。《酷暑/[Swelter](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swelter)》で Sadeghpour の《グレイブディガー》と自身の7/8 の《リサトグ》を対象にとる。そしてフルアタック。(Sadeghpour 11⇒-1)
+![](https://i.ormos.uk/91/f7/91f7b0675b5b3975ae5a2bbc92dce343808098ca1f9910ec903b63af8db2dff6.jpg)*:好勝負を期待したいところだったのだが...***Parker Turn 5**:4 マナを生み出してから 6 枚のランドをすべて《リサトグ/[Lithatog](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lithatog)》のパンプアップのコストに。ここでスレッショルド達成。《酷暑/[Swelter](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swelter)》で Sadeghpour の《グレイブディガー》と自身の7/8 の《リサトグ》を対象にとる。そしてフルアタック。(Sadeghpour 11⇒-1)
 
 　《リサトグ/[Lithatog](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lithatog)》がからむと赤緑は非常に早くマッチを終えてしまうケースがあるわけだが、それにしてもドローの内容に差がありすぎたのではないだろうか。
 

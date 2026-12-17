@@ -48,7 +48,7 @@ render_recovery: []
 
 　紹介するのは9戦全勝で1500人をリードする先頭集団のマッチアップだ。様々なアーキタイプがまばらに混在する環境において珍しくジャンド同士であることは興味深い。
 
-![Treetop Village](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treetop+Village)
+![Treetop Village](https://i.ormos.uk/da/9a/da9afaaa00beb5a9a51b710660bc6b7259170d236599582ee2ccc5579bd51b18.jpg)
 
 ![è¡€ç·¨ã¿é«ªã®ã‚¨ãƒ«ãƒ•](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E8%A1%80%E7%B7%A8%E3%81%BF%E9%AB%AA%E3%81%AE%E3%82%A8%E3%83%AB%E3%83%95)
 
@@ -56,9 +56,9 @@ render_recovery: []
 
 　そんなコンセプト同士がぶつかれば、最序盤には《タルモゴイフ/[Tarmogoyf](https://web.archive.org/web/20120623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf+) 》と《闇の腹心/[Dark Confidant](https://web.archive.org/web/20120623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)》の生死をめぐる妨害合戦、そこで決着がつかなければ待ち受けるは泥沼のトップデッキ合戦、という非常にわかりやすい流れでゲームが進行する。
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
-![Tarmogoyf](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
+![Tarmogoyf](https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg)
 
 　《闇の腹心/[Dark Confidant](https://web.archive.org/web/20120623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)》と《タルモゴイフ/[Tarmogoyf](https://web.archive.org/web/20120623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf+) 》の生存率。
 

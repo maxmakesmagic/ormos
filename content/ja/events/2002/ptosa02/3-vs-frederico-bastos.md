@@ -138,7 +138,7 @@ render_recovery:
 ---
 ### 
 
-　![](http://www.wizards.com/sideboard/images/ptosa02/a911.jpg)この大会に向け、この大阪の地で並々ならぬ努力と精進を重ねた藤田が選択したのは青緑。対しては昨年の東京そして San Diego におけるベスト 8 を始め安定した成績を残す Bastos。使用するのは黒青《 Upheaval / 激動 》。
+　![](https://i.ormos.uk/1b/39/1b396e0116006984122bdfc10ffa0db7736d15b57691bc78c5fed20c353b12a0.jpg)この大会に向け、この大阪の地で並々ならぬ努力と精進を重ねた藤田が選択したのは青緑。対しては昨年の東京そして San Diego におけるベスト 8 を始め安定した成績を残す Bastos。使用するのは黒青《 Upheaval / 激動 》。
 
 ### Game 1
 

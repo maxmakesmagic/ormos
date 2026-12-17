@@ -189,7 +189,7 @@ render_recovery:
   - Havoc Demon
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a821.jpg"><br><i>Finkel</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/84/59/84591cf02e229e48ca700948dcb9de534f97129e723dc9b6d57b705148b3c9a8.jpg"><br><i>Finkel</i></td></tr></tbody></table>
 
 　ここまで3 敗していてベスト 8 に残るためにはもうあとがない田代の前に立ちはだかるのは、ここまで2敗で勝ち抜いてきているあの Jon Finkel 。
 
@@ -205,7 +205,7 @@ render_recovery:
 
 田代が《樹を跳ねるロリアン/Treespring Lorian》を召喚するとJonは《霧衣の夢幻/Mistform Dreamer》《萎縮した卑劣漢/Withered Wretch》とならべチャンプブロックしつつ先に田代のライフを削りきろうとする。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a820.jpg"><br><i>Tashiro</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ce/48/ce48231c48f9dc30a2ddcf20b4e6fed9676d2b2174fdf4cd9264fefa9795260e.jpg"><br><i>Tashiro</i></td></tr></tbody></table>
 
 　ここで田代は小考した後にエルフ以外でアタックをする。Jonはアタッカーのうち《樹を跳ねるロリアン》を《萎縮した卑劣漢》でチャンプする。そして田代は変異を召喚して終了。
 
@@ -231,7 +231,7 @@ render_recovery:
 
 　田代は攻撃の手絶やさずに更に変異を召喚する。返すターンでジョンは《切り刻まれた軍勢/》アタックしつつ→《霧衣の夢幻》を召喚。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a819.jpg"><br><i>Round 11 Feature Match</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/42/0c/420c32143e797c8947b665979461d42ed3d36564fa3d9f0eec29d7953b198856.jpg"><br><i>Round 11 Feature Match</i></td></tr></tbody></table>
 
 　田代はさらに戦線に変異を送り出しこのまま一気に決めようとするが、次ターンJonはついに《墓所スリヴァー》を《ただれたゴブリン/Festering Goblin》とあわせて場に送り出す。霧衣＋再生コンボで田代のクリーチャーを完全に封殺したかに見えたが、田代はここで満を持して《無頓着の波／Wave of Indifference》をキャストし、全軍突撃。これによってJonの残りライフは4になり田代の手札には《プラズマの連鎖／Chain of Plasma》があるため事実上Jonのライフは1。田代的には削りきれる算段だったのだろう。
 

@@ -351,7 +351,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/r20j.jpg"><br><i>日本代表、左から志村、諸藤、大礒</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/59/0c/590c3020823ed9a67fc09745f84a1c92ed8156bc37d96429f2dd8b4e319aaee2.jpg"><br><i>日本代表、左から志村、諸藤、大礒</i></td></tr></tbody></table>
 
 今年の各国選手権でベスト３に入ったメンバーが国を代表し、名誉をかけて戦うのが今日の国別対抗戦だ。
 
@@ -451,7 +451,7 @@ Andreにマナは一つも残されていなく、Andreが攻撃に参加させ�
 
 チームの勝敗がかかった大事な選択だが、志村はじっくり考えた跡に《ケンタウルスの護衛兵/Centaur Safeguard》以外のクリーチャーをすべてブロックした。戦闘が終了し、志村がAndreのエンドステップにAndreのライフと同じ数の飛行トークンを用意すると、Andreはカードを片付け始めた。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/r20_2.jpg"><br><i>志村 一郎の勝利によって日本代表は連勝！</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b2/70/b27030f23df92535c8175e4306e4e597b2b7ccfbcdcae3abbd3c458733434933.jpg"><br><i>志村 一郎の勝利によって日本代表は連勝！</i></td></tr></tbody></table>
 
 **志村 2-1 Andre**
 

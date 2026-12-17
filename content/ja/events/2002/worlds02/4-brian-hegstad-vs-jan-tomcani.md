@@ -429,7 +429,7 @@ render_recovery:
   - Thunderscape Battlemage
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a922.jpg)　Mini-Colony 四番目の男、Brian Hegstad。ちなみにこの四番目は参加順番である。昨年のアメリカ選手権準優勝の経歴を持つ。対して Jan Tomcani は前年度の世界選手権初日を無敗で突き抜けた男。  
+![](https://i.ormos.uk/df/c6/dfc68ce4810bc9d3e0f87b962b1b42c211ad9ee2a31a3a3ed45d1bac5dd87d05.jpg)　Mini-Colony 四番目の男、Brian Hegstad。ちなみにこの四番目は参加順番である。昨年のアメリカ選手権準優勝の経歴を持つ。対して Jan Tomcani は前年度の世界選手権初日を無敗で突き抜けた男。  
  　Brian が緑赤白の変形ステロ、Jan は青緑の変形 Deep Dog。
 
 ### Game 1
@@ -451,7 +451,7 @@ render_recovery:
 
 　だが、Brian にも隠しもった一打が。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a921.jpg">&#10;        <i>Brian Hegstad</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/4d/2d/4d2d0cc4a3fa1c11dbd5a85c87be8498cbf154ffe9fff9a8f0c38d2bbb0d0bb7.jpg">&#10;        <i>Brian Hegstad</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　ブロック宣言前に犬の能力を起動する。  
  　捨てるのは《栄光/Glory(JU)》、３マナをタップし宣言するは緑。Jan の 6 マナ目を封じつつダメージを重ねる絶妙かつ完璧な一打。術の無い Jan のライフが 3 へとごそり。
@@ -516,7 +516,7 @@ render_recovery:
 
 　これで二体を止めねばならなくなった Jan。プロテクションの指定は既に二体いる青に決まっているので、二体を用意しなければならない。次の攻撃までに用意は間に合うのだろうか!?
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a923.jpg">&#10;        <i>Jan Tomcani</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/76/58/7658f23dd5ad0993bc806d7c5ffae6b69e569cc6262fca2ee5010869e14bb667.jpg">&#10;        <i>Jan Tomcani</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　カードを引き、雑種犬を召喚。やりよる、まずは第一関門突破。だが、もう一体を場に送れなければ水泡にしておじゃん。
 

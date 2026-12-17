@@ -66,7 +66,7 @@ render_recovery:
   - Skullclamp
   occurrences: 19
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fin1.jpg)
+![](https://i.ormos.uk/3e/e4/3ee48f9fe4f571a966eae56dbf6ad97e3749b385b5dac196af2acde3ad24c02d.jpg)
 
 Un anno di speranze, di impegno agonistico... l'atto finale, la sublimazione del meglio del meglio del Magic Italiano è tutta qui, su questo tavolo.
 

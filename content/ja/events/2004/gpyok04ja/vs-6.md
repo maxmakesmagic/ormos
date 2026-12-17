@@ -277,7 +277,7 @@ render_recovery:
   - Lure
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpyoko04/sf2_1.jpg)
+![](https://i.ormos.uk/b5/f4/b5f4a3a11500ff6f27fadd2305aa28ec28c2d66e62945e8b33374e048cdf2cdb.jpg)
 
 準々決勝を順調に勝ち上がって来た両者。特に、鍛冶は「卓最強」の呼び声も高かった橋本を破っての準決勝進出である。先程の戦いぶりからも勢いを感じる。大塚も、秋山の強力なデッキを打ち破っての準決勝進出であり、失礼ながらギャラリーの予想を裏切った2人が準決勝のテーブルに着いている。
 
@@ -345,7 +345,7 @@ render_recovery:
 
 《武道家の庭師/Budoka Gardener》の能力で、戻した土地もどんどん再プレイし、《聖鈴の僧団/Order of the Sacred Bell》を召喚。大塚は2枚目の《小走りの死神/Scuttling Death》を加えるが、《木霊の手の内/Kodama's Reach》で土地を増やしてドローを続ける鍛冶に止まる気配が感じられない。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/sf2_2.jpg)
+![](https://i.ormos.uk/d9/b7/d9b7227d5b2f16fffac9f700de106ab51d0df35e962ef6f9dfd5bc541f74dc21.jpg)
 
 それでも《小走りの死神/Scuttling Death》で《空民の雲乗り/Soratami Cloudskater》を除去して来ないのは、大塚は「あのカード」の一発逆転に賭けているからだ。第1ゲームの再現を目論んで、鍛冶のデッキの循環を静かに眺める。《過酷な詐欺師/Harsh Deceiver》を追加して、まだまだ静観を続ける。大塚の場にはスピリットが6体。鍛冶のライフは18だ。
 

@@ -53,7 +53,7 @@ render_recovery:
 ---
 Tras las tres primeras rondas de Estándar son varios los jugadores que lucen un record perfecto. Uno de los que disfruta de una privilegiada posición en los Standings es David García Copete. David es uno de esos jugadores que peinan canas desde hace un tiempo, aunque a estas alturas de la vida uno agradece tener algo que peinar. Él ha sido el escogido como objetivo de nuestros focos para hacerle un seguimiento durante su primer draft del día.
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1882.jpg)
+![](https://i.ormos.uk/a0/bf/a0bfa1a4d6f6f7d28334a7511ec53f01c50ed3ff2f85b68095206d6a94370bfa.jpg)
 
 Según nos cuenta sus intenciones son las de montar una baraja tan agresiva como pueda con indiferencia por cualquier color. Veamos qué tal le va.
 

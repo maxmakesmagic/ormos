@@ -807,7 +807,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/ptsd04/ja_fm8_1.jpg)
+![](https://i.ormos.uk/c7/a9/c7a93dd6c130cbc8694d8068711e26af3cf91fd35ee0e5be41fc7b9648f0d20d.jpg)
 
 「孤高のデッキビルダー」平林和哉。
 

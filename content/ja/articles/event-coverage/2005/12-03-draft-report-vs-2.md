@@ -85,7 +85,7 @@ render_recovery: []
 **中国代表**：Hua Chao Song 、Hui Zhang 、Zhou Long  
 **日本代表**：大礒、諸藤、志村
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/draft_japan.jpg)*2005年度日本代表、（左から）志村、諸藤、大礒*
+![](https://i.ormos.uk/4a/cf/4acf708a05785ccc574dc1738c1805fb62626d8abda211b61ba8b80c7256bd21.jpg)*2005年度日本代表、（左から）志村、諸藤、大礒*
 
 ### ■Pack 1　ラヴニカ：ギルドの都
 
@@ -124,7 +124,7 @@ render_recovery: []
 
 ### 諸藤 vs. Hui
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/draft_china.jpg)*2005年度中国代表*
+![](https://i.ormos.uk/b9/b7/b9b7399a341390d2accf5bfb07bea1462653f6123edfd3e769c62286bd9bcaf4.jpg)*2005年度中国代表*
 
 ほぼ似たようなカードプールで構成される。違いは呪文だ。諸藤のデッキは除去能力に優れ、対する Hui は《ボロスの怒りの盾/[Boros Fury-Shield](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Fury-Shield)》２枚や《航海者の杖/[Voyager Staff](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyager+Staff)》のようにテクニカルなカードが多い。共に低マナ域のカードが充実しているだけに、展開のタイトな好ゲームが期待される。ほぼ五分五分か。
 

@@ -104,7 +104,7 @@ render_recovery:
 
 ### Question from SBJ:今日のMVPカードは？
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/bigcup02/958.jpg"><br> 《現実の修正/<a>Alter Reality</a>》と《たい肥/<a>Compost</a>》コンボ。<br><i>-大塚高太郎/7-0-1</i></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/bigcup02/957.jpg"><br> マジゴッド。《激動/<a>Upheaval</a>》マジゴッド!! <i>-森勝洋/7-1</i></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/bigcup02/959.jpg"><br> ワンパン大成功。《好機/<a>Opportunity</a>》万歳！ <i>-藤田剛史/7-1</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d4/98/d49881809e411c18f0335d5556aef8b790bcf5f01289fa47fa73a33ac7e158f3.jpg"><br> 《現実の修正/<a>Alter Reality</a>》と《たい肥/<a>Compost</a>》コンボ。<br><i>-大塚高太郎/7-0-1</i></td>&#10;<td><img src="https://i.ormos.uk/97/3e/973e518604ef941c6a4edfdf34c5e6a1f9caa6b878e3adf7ba56fae01bec41e8.jpg"><br> マジゴッド。《激動/<a>Upheaval</a>》マジゴッド!! <i>-森勝洋/7-1</i></td>&#10;<td><img src="https://i.ormos.uk/46/28/4628fcab417f2343c49c75bae407b395f2c95e73e20fb6d20d412cbca9c734e8.jpg"><br> ワンパン大成功。《好機/<a>Opportunity</a>》万歳！ <i>-藤田剛史/7-1</i></td>&#10;</tr>&#10;</tbody></table>
 
   
 

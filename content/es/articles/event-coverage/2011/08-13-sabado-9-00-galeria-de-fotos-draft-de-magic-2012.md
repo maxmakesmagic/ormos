@@ -54,30 +54,30 @@ render_recovery: []
 ---
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1900.jpg"></div>&#10;&#10;			<div><i>Azul y blanco es una de las combinaciones más populares en draft</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/45/cd/45cd6367586caaf34a471ce63db9d65ac86b11e1d6fc7b111255bbc5272263f6.jpg"></div>&#10;&#10;			<div><i>Azul y blanco es una de las combinaciones más populares en draft</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
   
  :
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1901.jpg"></div>&#10;&#10;			<div><i>La concentración y memorizar las cartas es esencial en el draft</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/c5/63/c5635a579f7ecfea35b509842503c97dcac8d099ba57dedcc367b592664f3f24.jpg"></div>&#10;&#10;			<div><i>La concentración y memorizar las cartas es esencial en el draft</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1902.jpg"></div>&#10;&#10;			<div><i>¿Para qué quieres un cuaderno si puedes grabar el draft directamente?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/e1/6f/e16fcd80f3403ce3cd95de7db87d16048f24b1ab0bb1838fe85003bb6a637845.jpg"></div>&#10;&#10;			<div><i>¿Para qué quieres un cuaderno si puedes grabar el draft directamente?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1904.jpg"></div>&#10;&#10;			<div><i>Ferrero y Copete han coincidido en ambas mesas de drafteo</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/96/59/965922edea43e4bd89d8d420391160797f9e0e9fa4a618e1819246c0a4b4fa38.jpg"></div>&#10;&#10;			<div><i>Ferrero y Copete han coincidido en ambas mesas de drafteo</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1911.jpg"></div>&#10;&#10;			<div><i>Conviene comprobar dos veces la lista que entregas </i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ab/da/abdae234a7903188514eb56f61ca5da9de67fa45fd4fc73f8939d4b891946f8e.jpg"></div>&#10;&#10;			<div><i>Conviene comprobar dos veces la lista que entregas </i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1912.jpg"></div>&#10;&#10;			<div><i>¿Qué última carta tiro del mazo? Draftear Magic 2012 tiene miga</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/82/45/82456482a8100168c40a8cea35c113ee59d222684d5d055dec951137d5353ebd.jpg"></div>&#10;&#10;			<div><i>¿Qué última carta tiro del mazo? Draftear Magic 2012 tiene miga</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
   
  :
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1915.jpg"></div>&#10;&#10;			<div><i>Los jugadores apuntan sus barajas tras el segundo draft</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/17/a0/17a01fc6e27a0bbda86390edb1544754b385622c550cd5fb4891e1b5421a7c28.jpg"></div>&#10;&#10;			<div><i>Los jugadores apuntan sus barajas tras el segundo draft</i></div>&#10;			</td>&#10;		</tr></tbody></table>

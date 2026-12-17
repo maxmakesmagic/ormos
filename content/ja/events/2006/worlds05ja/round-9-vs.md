@@ -357,7 +357,7 @@ render_recovery:
   - Psychic Drain
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r9_kj.jpg">&#10;      <i>フィールド上でただひとりの全勝者となったKJ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/cc/d9/ccd978596998559301d08d4a68771dfd992fc1272d2c7543ebf29348c111eb23.jpg">&#10;      <i>フィールド上でただひとりの全勝者となったKJ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 全勝と１敗。ここまで圧倒的なパフォーマンスを残し日本勢を引っ張る二人が、ついに激突した。二人は調整を共に行うことが多く、謂わば同じ船に乗る運命共同体。グランプリ北九州でも、二人は同じデッキを使用し、鍛冶が初戴冠している。
 
@@ -425,7 +425,7 @@ render_recovery:
 
 森は、１点ずつライフを削りにくる《臭い草のインプ/Stinkweed Imp》に対して、《感電の弧炎/Galvanic Arc》を《鐘塔のスフィンクス/Belltower Sphinx》に装着。先制攻撃による防衛拠点とする。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r9_mori.jpg">&#10;      <i>KJついに鍛冶に初黒星をつけた森</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/69/01/69017976a103ce7b66236ebcf83b2377683d432b20d7747004bb34a6df46e8f2.jpg">&#10;      <i>KJついに鍛冶に初黒星をつけた森</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 鍛冶は、ここに2./2の《叫び回るバンシー/Keening Banshee》と1/2の《臭い草のインプ/Stinkweed Imp》を刺客として送り込んだ。待ち構える謎かけ怪獣は、2/5先制攻撃だ。  
  インプがブロックされた場合は、《よろめく殻/Shambling Shell》の能力で+1/+1され、先制攻撃ダメージを乗り越えたインプの毒攻撃が炸裂する。では、バンシーが攻撃された場合は？　きっと何かあるはずだ。何故なら鍛冶が動いたからだ。

@@ -530,7 +530,7 @@ Murray Evansなどはブロック構築で6連勝したことによって決勝�
 
 **小倉 陵 vs. Manuel Bevand(フランス)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog36.jpg)
+![](https://i.ormos.uk/50/03/5003ff3235621672d1546236bde6ab6b82e193c48872c03888970aa5f51284da.jpg)
 
 [Fireball](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) Proと浅原連合のアライアンスを中核とする連合軍で調整した赤緑のビートダウンをプレイするのが小倉。他方、MD5ドラフトでおなじみのとあるアーキタイプをプレイするフランスのBevand。どのようなアーキタイプかというと、
 
@@ -556,7 +556,7 @@ Murray Evansなどはブロック構築で6連勝したことによって決勝�
 
 それでも、なんとかBevandも7ターン目に4枚目の土地を引き当て、ここで《粗石の魔道士/[Trinket Mage](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage)》を召喚。ライブラリーから《上天の呪文爆弾/Aether Spellbomb》をサーチしてプレイ。小倉は力強く《弧炎撒き/[Arc-Slogger](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger)》をプレイマットへと送り出し、このモンスターが吐き出した炎があわれな《魔道士》を吹き飛ばした。2体の《永遠の証人》がアタック宣言。ライフ10。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog37.jpg)
+![](https://i.ormos.uk/a6/f9/a6f9236ef0fb76f8f4793d6070d68c21ee2841706b855ea09f1203e42efbeef0.jpg)
 
 Bevandは力なく第8ターンをドロー・ゴー。小倉は2体の2/1クリーチャーでのアタックと《弧炎撒き/[Arc-Slogger](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger)》の能力起動3回とでフランス勢をしとめようとしたが、対戦相手も最後の抵抗として《原野の脈動/[Pulse of the Fields](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Fields)》をプレイしつつ、《上天の呪文爆弾/Aether Spellbomb》にて《弧炎撒き/[Arc-Slogger](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc-Slogger)》をバウンス。
 
@@ -586,7 +586,7 @@ Bevandは力なく第8ターンをドロー・ゴー。小倉は2体の2/1クリ
 
 それでも、返す11ターン目になんとか《清純な天使/[Pristine Angel](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel)》を引き当て、これを展開できたManuel Bevand。ただ、実質的なタップアウト。ここでBevandは小倉の顔をじっと見つめながらターンを返してきたのだが、明らかに視線がこう尋ねてきている。「…もってるかな？」と
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog38.jpg)
+![](https://i.ormos.uk/56/bb/56bbbf21051f8795ef5d1d6038ef0d1092aaba5036334c1696d8e16e51ca3f26.jpg)
 
 そして、小倉はその決定的一枚を持っていた。
 
@@ -606,7 +606,7 @@ Bevandは力なく第8ターンをドロー・ゴー。小倉は2体の2/1クリ
 
 このラウンドを含めて残すところ3つ。最終局面を迎えつつあるトーナメントにおいて現在日本勢の首位に位置している小倉の動向を見てみたい。赤緑デッキの彼は2番テーブルでKamiel CornelissenのAffinityとマッチアップされており、まだ開始数分だというのに小倉先手での2本目がはじまろうという局面だった。そう、電光石火でConelissenにやられてしまっているのだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog35.jpg)
+![](https://i.ormos.uk/29/5a/295a97f1291a6e41ff0f107672bf45ecfa17798e534a23a09ee3f1ccad36959f.jpg)
 
 ともあれ、気を取り直して小倉は開幕ターンにセット《山/[Mountain](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)》。Cornelissenは《ダークスティールの城塞/[Darksteel Citadel](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Citadel)》から《霊気の薬瓶/Aether Vial》を出してきた。小倉は2ターン目もセット《山/[Mountain](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)》でターンエンド。一方でCornelissenはセット《空僻地/[Glimmervoid](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmervoid)》から《電結の働き手/[Arcbound Worker](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker)》を召喚し、その上で《金属ガエル/[Frogmite](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)》をプレイしてエンド宣言。小倉がここで《マグマの噴流/[Magma Jet](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet)》を《カエル》へと発射すると、そこにレスポンスで《薬瓶》が起動され、降り立ったのは《大霊堂の信奉者/[Disciple of the Vault](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault)》。チクリと小倉のライフが減り、占術が解決される。
 
@@ -630,7 +630,7 @@ Bevandは力なく第8ターンをドロー・ゴー。小倉は2体の2/1クリ
 
 まずは日本勢勝ち頭の小倉 陵。赤緑デッキを操る彼はオランダ代表チームのメンバーでもあるJulien Nujiten少年のAffinityデッキとマッチアップされ、2戦目をたたかっていた。どうやら緒戦は無事に白星で飾れていたようで、後手スタートだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog34.jpg)
+![](https://i.ormos.uk/26/2b/262b33680176d66c37fc33adfc1853fb72fab42794cbca1281ed2bee68dda1e0.jpg)
 
 そんな後手の小倉は2ターン目に《テル＝ジラードの正義/[Tel-Jilad Justice](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Justice)》をNujitenの《威圧のタリスマン/[Talisman of Dominance](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Dominance)》に叩き込む。Nujitenも2ターン目の《電結の働き手/[Arcbound Worker](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker)》に続けるかたちで3ターン目にも2マナでストップしてしまいながらも《電結の荒廃者/[Arcbound Ravager](https://web.archive.org/web/20040904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)》をプレイした。
 
@@ -674,7 +674,7 @@ Affinityデッキの日本代表、中村 修平はフューチャーマッチ�
 
 試合開始からわずか5分。新人王レースを戦っている鍛冶 友浩が、浅原 晃とBrock ParkerのAffinity（親和）ミラーマッチの取材をしている私のところにやってきた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog33.jpg)
+![](https://i.ormos.uk/a0/80/a08084c7e4e0f066cd7d51226f72af8251bfe6c50ff662990a4b6a7488e96dcb.jpg)
 
 **森 慶太**「…お。デッキチェックか何かですか？」  
 **鍛冶 友浩**「いえ。もう勝ってきました。今日は『親和』には全然負ける気がしないですね」
@@ -725,7 +725,7 @@ Parkerは数分にわたってここでの《電結の荒廃者/[Arcbound Ravage
 
 さあ、運命のターン。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog32.jpg)
+![](https://i.ormos.uk/41/d1/41d1db4afc044003d1eeaf5d524f665ddcf3c48c82e53fd71f8e86abffc5b494.jpg)
 
 アンタップ。アップキープ。浅原はライブラリーのトップのカードを伏せたまま手札に加えてシャッフル。ゆっくりとそれを表にすると…
 
@@ -755,7 +755,7 @@ Team Fireball Proと浅原連合のアライアンスから選択者が多いこ
 
 ## Friday, September 3: 9:11 am - Contenders
 
-![æš«å®š2ä½ã® Aeo Paquetteï¼‰](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog31.jpg)
+![æš«å®š2ä½ã® Aeo Paquetteï¼‰](https://i.ormos.uk/34/53/34534fa044a316bd5bdd152d19808e2d05900041876cf7b389aecef10f0adbce.jpg)
 
 二日目の戦いを終えての、2大タイトル争いの行方を整理しておこう。
 

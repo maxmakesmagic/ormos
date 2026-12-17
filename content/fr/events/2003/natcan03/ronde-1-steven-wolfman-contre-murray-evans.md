@@ -70,13 +70,13 @@ render_recovery:
   - Memory Lapse
   occurrences: 20
 ---
-![](http://www.wizards.com/sideboard/images/natcan03/a997.jpg)
+![](https://i.ormos.uk/e3/55/e35509e57291859aae21793d33cb255b7caa22e97f2a7e117708ab63374853df.jpg)
 
 La première ronde du championnat national voit l'affrontement de deux joueurs très reconnus au Canada. Steven Wolfman est membre de l'équipe 2020 qui a fini deuxième au Pro Tour Boston et au Masters de Venise. Murray Evans a connu du succès au Nationaux dans le passé, il était deuxième en 1999. Evans a choisi de jouer mono-noir, deck consistant de sorts anti-créatures et de cartes puissantes comme Visara et Mirari joués à l'aide de Cabal Coffers. Steven joue Cunning Wake, un deck de contrôle que certains considèrent le meilleur du format standard. 
 
 Première Partie
 
-![](http://www.wizards.com/sideboard/images/natcan03/a998.jpg)
+![](https://i.ormos.uk/1b/cd/1bcd4882b037aeea8e2fcd04fcaa4e22aa9361d2f37f3f676ac7be09024c8e74.jpg)
 
 La partie débute avec des lands des deux joueurs pour quelques tours. Wolfman active un Krosan Verge, mais n'a pas la Compulsion dangereuse pour le suivre. Evans joue le premier sort, c'est un Diabolic Tutor qui est Lapsé. Evans réessaye au tour suivant, mais cette fois il rencontre un contresort. Wolfman trouve finalement sa Compulsion après un Deep Analysis. Evans semble ne plus avoir de gaz tandis que Wolfman réussit un Cunning Wish sur Opportunité, qu'il joue suivi d'un deuxième Deep Analysis. Evans sait qu'il n'a plus de chance, et décide de concéder.
 

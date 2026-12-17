@@ -132,7 +132,7 @@ render_recovery:
 
 　大量にカードを入れ替えた Thoren 。そこにはどんなシークレットテクが隠されているのだろう。しかしリアルでも仲の良い二人はシャッフルの間も談笑を。
 
-![](http://www.wizards.com/sideboard/images/worlds03/a750.jpg)　勝たねばならない場面で Thoren に与えられた手札は
+![](https://i.ormos.uk/05/01/0501ede7390c46e915ff42f89e9a914b3dd2aaa66eb7b99b9cfd73ff54711697.jpg)　勝たねばならない場面で Thoren に与えられた手札は
 
 　《不毛の大地/Wasteland》一枚とゴブリン大勢。いや赤マナ無いし。選択の余地無くマリガンすると、
 

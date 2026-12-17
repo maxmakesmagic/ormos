@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Tom.jpg)*Tom van de logt*
+![](https://i.ormos.uk/89/4b/894bc53de3b3836b7176d153440981d55db6b9aa27dbb7162bb547cdedf81347.jpg)*Tom van de logt*
 
 さて、さすがはプロツアーというわけで、やはり会場中には有名プレイヤーたちがごろごろしている。今回フィーチャーされたTom Van de Logt（オランダ）もそのひとりで、01年に、キーカードである《虚空/[Void](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void)》がタイムシフトしてきたことでも懐かしい「マシーンヘッド」によって、世界選手権を制している世界チャンピオンのひとりである。
 
@@ -117,7 +117,7 @@ render_recovery:
 
 **中村　1-0　Tom**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Nac.jpg)*中村 修平*
+![](https://i.ormos.uk/a7/c5/a7c574bb47605865a113e6257206821168f3f25853f206ad722fe0fdbcfee996.jpg)*中村 修平*
 
 ### Game 2
 
@@ -143,7 +143,7 @@ Tomが追加してきた《コーの先導/[Outrider en-Kor](https://web.archive
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Nac%20and%20Tom.jpg)*中村 修平とTom van de Logt*
+![](https://i.ormos.uk/f8/ff/f8fff3e6c822fbc6cf795583081f8bf16cb91e8746400f497a289be7bf83b1be.jpg)*中村 修平とTom van de Logt*
 
 先手は中村。今度は、お互い仲良くマリガン。
 

@@ -717,7 +717,7 @@ render_recovery:
   - Defiant Elf
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a355.jpg)恐らくマジックを知る誰もがチームマスターズの決勝でプレイするのは「フェニックスとそこの負けるどこかのチーム」という予想を立てていたはずだろう。
+![](https://i.ormos.uk/86/29/86299b59a8fe8ac881f643a5655924e740e3bad485a3820bbda1dd7dc2f3b1a3.jpg)恐らくマジックを知る誰もがチームマスターズの決勝でプレイするのは「フェニックスとそこの負けるどこかのチーム」という予想を立てていたはずだろう。
 
 ワイズが去年の暮れ載せた文章の中に「フェニックス・ファウンデーションがチームロチェスターで負ける」という来年の予想があったが...正直誰も信用しなかったはずだ。  
  　  
@@ -735,7 +735,7 @@ render_recovery:
 
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/ptven03/a357.jpg)初手の土地が《山/Mountain》二枚のところに《未来予知/Future Sight》に《運命をかたどるエイヴン/Aven Fateshaper》、さらには《つつき這い虫/Clickslither》とまさに重い重いゾーンの初手に顔をしかめている森に対してWolfmanは三ターン目から《腐れざる喧嘩屋/Embalmed Brawler》(増幅２点)、さらに《煙吐く発動者/Smokespew Invoker》《ただれたゴブリン/Festering Goblin》と配置して《山/Mountain》と変異しか置けない森を容赦なく攻め立てる。  
+![](https://i.ormos.uk/cf/80/cf802087e02d7fdcfff14667b58dcfe5807716b11a11a7302a766f7187df3009.jpg)初手の土地が《山/Mountain》二枚のところに《未来予知/Future Sight》に《運命をかたどるエイヴン/Aven Fateshaper》、さらには《つつき這い虫/Clickslither》とまさに重い重いゾーンの初手に顔をしかめている森に対してWolfmanは三ターン目から《腐れざる喧嘩屋/Embalmed Brawler》(増幅２点)、さらに《煙吐く発動者/Smokespew Invoker》《ただれたゴブリン/Festering Goblin》と配置して《山/Mountain》と変異しか置けない森を容赦なく攻め立てる。  
  　  
  その後にWolfmanが召還した《急降下爆撃兵/Dive Bomber》に攻撃されつつもなんとか地上の守りを固めた森だったが無情にもWolfmanが手から見せたものは《戦慄の葬送歌/Dirge of Dread》だった・・・。
 
@@ -753,7 +753,7 @@ render_recovery:
 
 結果的に言えばこの行為は二点のダメージを稼いだだけで、次のターン森の手札にある《スカークの匪賊/Skirk Marauder》によってあっさり《エイヴンの救い手/Aven Redeemer》は除去されてしまう。  
  　  
-![](http://www.wizards.com/sideboard/images/ptven03/a359.jpg)その後森の戦線には《つつき這い虫/Clickslither》まで加わってWolfmanのライフを8まで削り落とした。
+![](https://i.ormos.uk/e5/b4/e5b4ecae641d27a5a313269cb097761cc41bd1e615fb744f5e6b2b708cf6683e.jpg)その後森の戦線には《つつき這い虫/Clickslither》まで加わってWolfmanのライフを8まで削り落とした。
 
 しかしその状況をなんとか《草原の十字軍/Grassland Crusader》で押し留めてWolfmanはどうにか一息ついた・・・かに思えた。
 

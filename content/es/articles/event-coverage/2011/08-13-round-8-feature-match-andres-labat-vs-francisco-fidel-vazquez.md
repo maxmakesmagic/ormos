@@ -56,7 +56,7 @@ Por si acaso Fidel ha jugado un [Sun Titan](https://web.archive.org/web/20110813
 
 Andrés 0 – Francisco Fidel 1
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1948.jpg"></div>&#10;&#10;			<div><i>Andrés Labat es uno de los mejores jugadores de levante</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/43/32/43325d125e9023db9da5794aec4e94e7eb1ea29c56e1b90434d23d0789831135.jpg"></div>&#10;&#10;			<div><i>Andrés Labat es uno de los mejores jugadores de levante</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -64,7 +64,7 @@ Andrés 0 – Francisco Fidel 1
 
 [Phantasmal Dragon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Dragon) hace la partida todavía aún más lenta durante unos turnos, pero Fidel juega un doble [Sorin's Thirst](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorin%27s+Thirst) sobre [Lord of the Unreal](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Unreal) y su amigo el fantasma. [Sun Titan](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan) da con sus huesos en el cementerio a causa de [Mana Leak](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), y es que la ventaja de cartas que Andrés está obteniendo gracias a su [Azure Mage](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage) es abismal.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1949.jpg"></div>&#10;&#10;			<div><i>No importa lo que te estés jugando, siempre hay que divertirse</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/ed/55/ed554baf17b320fe9439d0be6734e1d3cfc3098fdff29f9b561afbcccd4d6310.jpg"></div>&#10;&#10;			<div><i>No importa lo que te estés jugando, siempre hay que divertirse</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

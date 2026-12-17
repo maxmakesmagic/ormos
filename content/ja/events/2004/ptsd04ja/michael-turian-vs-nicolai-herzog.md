@@ -749,7 +749,7 @@ render_recovery:
   - Tel-Jilad Stylus
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptsd04/sf1_1.jpg)
+![](https://i.ormos.uk/80/6d/806dbe36ec21fa1a2e26f661a9c48e1cd7d6cf559f8fc09a0fa12457e316fe6f.jpg)
 
 リミテッドの分野では世界最高峰に数えられる二人。Turian は今シーズン限りの引退というタイムリミットから今まで以上に結果を残しつつあるし、Herzog は何しろプロツアーシカゴ準優勝から 1 年越しのプロツアーアムステルダム優勝を成し遂げたばかりだ。その二人がプロツアー 2 勝目を賭けて準決勝で対決する。
 

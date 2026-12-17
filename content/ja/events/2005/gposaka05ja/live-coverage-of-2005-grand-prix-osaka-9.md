@@ -295,7 +295,7 @@ render_recovery:
 ---
 [Top 4 Teams Profile](/ja/events/2005/gposaka05ja/live-coverage-of-2005-grand-prix-osaka-12) 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/jsf4.jpg">&#10;      <i>森 vs. 津村</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/8a/19/8a193342e6414e8048cb8eaf8257e67bb0e26823c495c898071bf8b8c7c19ed5.jpg">&#10;      <i>森 vs. 津村</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **One Spin**  
  **Player A** ：斉藤 友晴：The Finals優勝。  
@@ -361,7 +361,7 @@ render_recovery:
 
 ※
 
-<table><tbody><tr><td><img src="https://www.wizards.com/sideboard/images/gposaka05/jsf5.jpg"><i>斉藤 vs. 黒田</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d3/ec/d3ec723eaa9303af3a97c020780984a414d81d27590e550caf0f29f8e745fd8c.jpg"><i>斉藤 vs. 黒田</i></td></tr></tbody></table>
 
 ※
 
@@ -405,7 +405,7 @@ render_recovery:
 
 流れが切れたのか、鍛冶の回りもイマイチで7ターン目まで殴られる一方。《蔦の神/Vine Kami》で出て地上は落ち着いたが飛行は止まらない。
 
-<table><tbody><tr><td><img src="https://www.wizards.com/sideboard/images/gposaka05/jsf6.jpg"><i>鍛冶 vs.　森田</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/58/75/58757178d4df66b884763221a67b83eeec457bf39991743421d3cd371884e0a7.jpg"><i>鍛冶 vs.　森田</i></td></tr></tbody></table>
 
 なんとか除去を引きたい鍛冶が次のターンに引いてきたのは、待望とも言える《半弓/Hankyu》。土地は毎ターンセットしているために、マナは潤沢にある鍛冶。手間隙がかかるものの、恒久的なクリーチャー除去を手に入れた。
 

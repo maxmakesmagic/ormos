@@ -181,7 +181,7 @@ render_recovery:
   - Circular Logic
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a801.jpg">&#10;        <i>The Last Feature Match of Saturday</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/75/87/7587c4e5fdadd73de432491eab36a973b68f131c22041c7cd4aa71a31fc3e0ed.jpg">&#10;        <i>The Last Feature Match of Saturday</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **\[Phoenix Foundation\]**  
  A:Dirk Babrowski  
@@ -206,7 +206,7 @@ render_recovery:
 
 　まさしく王者のドラフトとでもいうべき堂々たるロチェスターであったものだ。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a811.jpg">&#10;        <i>Phoenix Foundation are...Dirk Babrowski ,Kai Budde and Marco Blume(from Left)</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/4e/df/4edf8307757d42c220ee0ec9445e4f482c1213003de96a21c17924b7f3a2f7cd.jpg">&#10;        <i>Phoenix Foundation are...Dirk Babrowski ,Kai Budde and Marco Blume(from Left)</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Game 1**
 
@@ -240,7 +240,7 @@ render_recovery:
 
 **Game 3** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a802.jpg">&#10;        <i>「...何かキャストしてみてよ</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/50/64/50642889d06b47e6d28edf5aa97befa302ec636ea9f57e1fbf48d9acbbc223f6.jpg">&#10;        <i>「...何かキャストしてみてよ</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　Blume が Game 3 をはじめて間もなく、場内に物凄い歓声が、あるいは悲鳴があがった。Babrowski が圧倒的な勢いで Daniel Mandel を撃破して Foundation が王手をかけた直後、Kai Budde が額に一枚のカードを貼り付けたからだ。そう、あの Kai Budde がいわゆるインディアンマジックをしてみせたのである。
 

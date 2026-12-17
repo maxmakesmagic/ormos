@@ -90,7 +90,7 @@ render_recovery:
   - Clockwork Condor
   occurrences: 52
 ---
-![](https://www.wizards.com/sideboard/images/spnat04/dr1_1.jpg)
+![](https://i.ormos.uk/81/11/811100acddc3d3fe34f5f8da44552ee4d055f7776bf4625a6354fb5825f7c0b1.jpg)
 
 Adriano Rohner, el pequeño de los hermanos suizos afincados en España, que ya el año pasado despunto haciendo top 8 como amateur en el Gp de sevilla, nos vuelve a sorprender con un 6-0 en el construido del Nacional, a los mandos de una afinidad de viales y atog. Analicemos el draft con el que intentara llegar a lo mas alto, en San Francisco.
 

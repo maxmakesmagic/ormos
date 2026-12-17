@@ -1411,7 +1411,7 @@ Nicolai Herzog が青緑マッドネスで欧州選手権を制してから一�
 
 後一月弱の世界選手権、日本勢の活躍が楽しみです。
 
-![](http://www.wizards.com/sideboard/images/gpban03/Top2.jpg)**2003 GrandPrix Bangkok Final Standing**
+![](https://i.ormos.uk/e4/13/e4132e18aafe3cadace9cf4c6fa3d7b72c2c63f001e9947aba202ad51ca2f45e.jpg)**2003 GrandPrix Bangkok Final Standing**
 
 1\. Tsuyoshi Fujita (Japan) - Goblin Bidding  
  2. Itaru Ishida (Japan) - RG Steroid  

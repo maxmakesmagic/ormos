@@ -53,7 +53,7 @@ archive_source:
   sha256: cf22606c04f78c24f324da57f4b57ed714fc34f0b6a2be292066b1724d9f5557
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/659.jpg)*Dan Clegg vs. Kai Budde*
+![](https://i.ormos.uk/32/50/325029d9fd2ac3ac37959a7e7e6a5e75ef447841ba1ba8e74e3825045df0976d.jpg)*Dan Clegg vs. Kai Budde*
 
 　共にここまでを全勝で突き抜けた剛の者同士の対決である。面白い事に使用するDeckは共に青白黒のドロマーカラー。
 
@@ -79,7 +79,7 @@ Kai 1 - Clegg 0
 
 　先に現れたのは Clegg の Spirit Weaver 。序盤の動きに恵まれない Kai をほくそえむように攻撃をしかける。全く動けないまま、相手が　Prison Barricade をKickで召還したところで、Kaiはたまらじと Repulse を使用する。同時に Weaver には Soul Burn の制裁を。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/660.jpg)*Dan Clegg*
+![](https://i.ormos.uk/71/97/7197ccf416c73a425ec52d43c0be5d9eb6e3657116cdd6ff994919bdc815dfd6.jpg)*Dan Clegg*
 
 　空虚となった場に、Cleggは Sea Snidd を、Kai は Darigaaz's Attendant を送る。そのまま相討つかと思えたこの両者であるが、Cleggは Lashknife Barrier を護衛につけ攻撃をしかける。そして同時に Garina's Knight も。
 
@@ -106,7 +106,7 @@ Kai 1 - Clegg 1
 
 　Barrier に続きでてきた Barricade はKaiの Recoil により手札に。この隙を利用し Allied Strategy を使用する。そして、再びでてきた Barricade を見ながら、今度はKickでの Bog Down を叩き込む。早くも合計して４枚のカードがCleggの手札から失われた計算だ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/658.jpg)*Kai Budde*
+![](https://i.ormos.uk/89/d8/89d8e10823e515bda3b362a45c862ff1ad7042d4c1821f428c85cca6c6995a7b.jpg)*Kai Budde*
 
 　だが、手札と場は直結しない。その隙に実直に場を構築したCleggが攻撃を開始する。更には三度 Master が。一旦は Repulse によって手札に戻るも、場に戻ると思う存分にその能力を発揮する。
 

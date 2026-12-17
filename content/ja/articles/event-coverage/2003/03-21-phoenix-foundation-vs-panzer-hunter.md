@@ -44,7 +44,7 @@ archive_source:
   sha256: 9764b35a0a7fe10e8a239ca9497d25e0f9067910ba30b6d4e617920ae331feff
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a378.jpg)**Phoenix Foundation**  
+![](https://i.ormos.uk/cf/65/cf65f26e4cd09c6a8bdeb72a7de1323eea5af4f814e0fe963b65a25fbf3eb17d.jpg)**Phoenix Foundation**  
  A:Marco Blume ![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)  
  B:Dirk Baberowski ![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
  C:Kai Budde ![Red mana](/assets/mana/red.svg)![Green mana](/assets/mana/green.svg)
@@ -111,7 +111,7 @@ Blumeもすぐさま《霧衣のウミツバメ/[Mistform Seaswift](https://web.
 
 フルタップの石田、すなわち《残酷な蘇生/[Cruel Revival](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival)》の可能性がないことを確認したBlumeは、悠々とライブラリートップから《溶岩使いの技》を《エイヴンの賢人》にまとわせた。満面の笑顔を浮かべながら石田の《変異/Morph》クリーチャーをあっさりとPingし、地上にも《尾根の頂の猛禽/[Ridgetop Raptor](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ridgetop+Raptor)》を展開。明らかに、Blumeは盤面上の支配を確立しようとしはじめているわけで、Mark Ziegner、Christoph Lippart、David Bruckerといったドイツ勢のギャラリーは安心しきったかのように談笑しはじめたほどだった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptven03/a377.jpg)しかし、勝負はまだ終わっていない。まだ間に合うのだ。  
+![](https://i.ormos.uk/28/dc/28dc130aff9cffea57a5be6ec58f9c29c5044c3a64f4b6ee5272e328619344c9.jpg)しかし、勝負はまだ終わっていない。まだ間に合うのだ。  
  石田は祈るようにして数秒間目を瞑った。
 
 第7ターン。  

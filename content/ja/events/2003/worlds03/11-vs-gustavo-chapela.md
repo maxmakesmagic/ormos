@@ -141,7 +141,7 @@ render_recovery:
   - Deathmark Prelate
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a780.jpg)
+![](https://i.ormos.uk/9a/4e/9a4e859d6a44e56a317ffe4651f1591b00456c5aacdc246007052b00c0b35b6f.jpg)
 
 実はすでに4敗してしまっているラインでの二人なのだが、*「世界選手権っていうのはアレさ。国際色豊かじゃないといけないだろ！」*...ということでMark RosewaterによってFeature Matchに選出されたのだった。
 
@@ -153,7 +153,7 @@ render_recovery:
 
 好勝負を期待したいところだったが、残念ながら石田のドローが芳しくなく、対照的にChapelaの引きが尋常ではなかった。第4ターンに出てきた《黄金化/Aurification》を破壊することは青黒の石田には困難で、それこそサイドボードから《時間の亀裂/Temporal Fissure》を搭載するしかない。そして、第5ターンにChapelaは《流れ込む知識/Rush of Knowledge》でハンドを膨れ上がらせ、それを第6ターンの《エイヴンの戦鷹/Aven Warhawk 》に還元するという完璧な周りだった。増幅＝4。
 
-![](http://www.wizards.com/sideboard/images/worlds03/a783.jpg)6/6フライヤーを除去できないということは、つまるところ投了するしかない。
+![](https://i.ormos.uk/94/cf/94cf8a1a42bc46571ae45f95987a8fdb3a686b922139860ea742cd3ac07d99e5.jpg)6/6フライヤーを除去できないということは、つまるところ投了するしかない。
 
 **Chapela-1 石田-0**
 
@@ -165,7 +165,7 @@ render_recovery:
 
 膨れ上がったハンドが《秘密調査員/Covert Operative》、《白騎士/White Knight》、《変異/Morph》2体と変換されるにおよんで...石田はようやっと4マナに到達。《死を刻む僧院長/Deathmark Prelate》が《秘密調査員/Covert Operative》との相打ちをとれたわけだが...もはや勝敗の行方をくつがえすのは難しいといわざるを得ない。
 
-![](http://www.wizards.com/sideboard/images/worlds03/a781.jpg)
+![](https://i.ormos.uk/51/0c/510cfffb2bef3630a32f54071345a883019a15fbb467346df73ad81e940b6b03.jpg)
 
 Chapelaはさらに増幅＝1の《エイヴンの戦鷹/Aven Warhawk 》と《エイヴンの救い手/Aven Redeemer》を召喚。これで圧倒的だった盤面はさらに決定的となった。...そして、石田はをスコアボードのChapelaの勝ち星をあらわす部分のプレートを自ら「2」にかえたのだった。
 

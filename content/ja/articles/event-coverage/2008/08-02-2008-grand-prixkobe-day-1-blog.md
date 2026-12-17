@@ -123,7 +123,7 @@ Coverage: [Kobe 2001](https://web.archive.org/web/20080802000000/http://www.wiza
 
 マジックのトーナメント史における神戸というのは、様々な記憶と記録とが刻み込まれている由緒ある土地だ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/820.jpg)*石田 格は《ゴブリンの塹壕/Goblin Trenches》コントロールで初タイトルを手にした*
+![](https://i.ormos.uk/1c/48/1c483ceb7682160fedfffa04af236b607d8bb50db84a8fe76eab985c8e641af1.jpg)*石田 格は《ゴブリンの塹壕/Goblin Trenches》コントロールで初タイトルを手にした*
 
 神戸伝説の序章、それは日本のマジックがもっとも熱をもっていた時代へと遡ることになる。
 
@@ -287,7 +287,7 @@ Coverage: [Kobe 2004](/ja/articles/event-coverage/2004/02-23-live-coverage-of-20
 
 Coverage:[Kobe 2006](https://web.archive.org/web/20220128034005/https://magic.wizards.com/en/node/541861)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/PTKobe2006.jpg)*齋藤 友晴、鈴木 貴大、津村 健志と日本勢からは3名がプロツアー神戸2006の決勝プレイオフに勝ち進んだ*
+![](https://i.ormos.uk/42/d1/42d1d70f8a6f6fe499d876a2975faeaff168679ed66910dd4b8248c721ce0c55.jpg)*齋藤 友晴、鈴木 貴大、津村 健志と日本勢からは3名がプロツアー神戸2006の決勝プレイオフに勝ち進んだ*
 
 神戸で二度目のプロツアーが開催されたのは2006年10月のこと。もはや日本が世界を代表するマジック大国のひとつとしての地位を確立し、言うなれば安定期に突入した時期のことだった。過去のカードが大量に「タイムシフト」して復活したことで話題をあつめた時のらせん（Time Spiral）によるブースタードラフトがフォーマットだ。
 

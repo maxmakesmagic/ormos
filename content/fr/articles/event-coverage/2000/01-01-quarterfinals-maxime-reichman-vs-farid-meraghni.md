@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by kipik*
 
-Jouant un Blue Sky hyper classique, Farid ne devrait pas avoir trop de probleme a battre le Nether-Go de Maxime. Reste que, sous la pression d'un 1/4 de finale, tout peut arriver.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/874.jpg)
+Jouant un Blue Sky hyper classique, Farid ne devrait pas avoir trop de probleme a battre le Nether-Go de Maxime. Reste que, sous la pression d'un 1/4 de finale, tout peut arriver.![](https://i.ormos.uk/c3/72/c37254ce6d00ebca1ce9be37204295ed8f0a728fe2a809069e638f9cfa63a1f3.jpg)
 
 Maxime choisit une option tres agressive pour la premiere manche, decidant de contrer avec un Evitement (en defaussant un Esprit Infernal) le Jeune Dracodard que Farid tente de poser tour 2. Farid multiplie alors les invocations de " creatures " au fur et a mesure de ses pioches. Maxime parvient a contrer l'essentiel mais finit par laisser passer un Esprit Penible. Il joue a son tour son second Esprit Infernal, forçant Farid, a 12 points de vie, a garder son 3/4 en defense. Farid tente de se sortir de cette mauvaise situtation en invoquant un Grand Nettoyage que Maxime tente de contrer a la Sape. Mais Farid peut l'assurer avec une Contrariete. Farid aura beau piocher creature sur creature, Maxime parvient a les contrer ou a les gerer entre ses Decret de Tsabo, ses deux Nether (puis 3) sur table et un Confins de Rajh actif. 
 

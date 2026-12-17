@@ -51,19 +51,19 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/944.jpg)
+![](https://i.ormos.uk/bc/d1/bcd14ddf61568ec4102d981eec43e471515649be764e372c610546452b82f044.jpg)
 
 日本チャンプ対ルーキーと、非常に楽しみな対戦。同時に、全勝同士のトップ対決でもある。両者とも緑の大型クリーチャーに白の補助スペル、青のフライングクリーチャーとバウンスという似たデッキ構成になっている。
 
 ### Game 1
 
 両者土地と青いクリーチャーという、非常に似た初手でスタート。堂山の≪ Aven Smokeweaver ≫を森がカウンターするところからゲームが始まった。堂山のハンドは土地がやや多めで、マナが余りがちなのに対して、森は毎ターンすべてのマナを使い切り、≪ Hallowed Healer ≫、≪ Puppeteer ≫、≪ Treetop Sentinel ≫、≪ Aven Windreader ≫と並べたてた。一方堂山は≪ Puppeteer ≫を≪ Rapel ≫でバウンスし、さらに≪ Scrivener ≫で回収して時間を稼いだうえで≪ Curtural Exchange ≫をキャスト。≪ Puppeteer ≫と≪ Aven Windreader ≫を手に入れ、一瞬で場を逆転させた。さらに自分の≪ Aven Windreader ≫も召還し、お互いの場にクリーチャーが 4 体ずつ並びあう膠着状態となった。この状況を打破したのは森の≪ Thaumatog ≫で、奪われていた≪ Aven Windreader ≫を≪ Rapel ≫でバウンスした後に攻撃して膨れ上がり、堂山の戦線を崩壊させたのだった。  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/945.jpg) しかし堂山もここであっさりとは倒れず、森が≪ Diligent Farmhand ≫を生け贄にしたのにレスポンスして再び≪ Rapel ≫をキャストして、悩みの種だった≪ Hallowed Healer ≫をライブラリーの奥深くに追いやった。ここからの堂山のドローは素晴らしいもので、 ≪Elephant Ambush ≫、≪ Rabid Elephant ≫、≪ Concentrate ≫と連続で引き、 3 枚ドローすると≪ Leef Dancer ≫、≪ Mystic Zealot ≫、とかなりのアドバンテージを得た。  
+![](https://i.ormos.uk/0e/da/0eda6048f61908e09195b5e7988a0ed3348fe2b110a5078f6abbb0af4ba11040.jpg) しかし堂山もここであっさりとは倒れず、森が≪ Diligent Farmhand ≫を生け贄にしたのにレスポンスして再び≪ Rapel ≫をキャストして、悩みの種だった≪ Hallowed Healer ≫をライブラリーの奥深くに追いやった。ここからの堂山のドローは素晴らしいもので、 ≪Elephant Ambush ≫、≪ Rabid Elephant ≫、≪ Concentrate ≫と連続で引き、 3 枚ドローすると≪ Leef Dancer ≫、≪ Mystic Zealot ≫、とかなりのアドバンテージを得た。  
  しかしこの勝負は大変おもしろいもので、ここから再び森が反撃に出る。≪ Thaumatog ≫に森を全部食わせて堂山の≪ Leef Dancer ≫を除去すると、≪ Nantuko Disciple ≫、≪ Springing Tiger ≫、さらには≪ Hallowed Healer ≫も場に戻し、堂山の残りわずかなライフを削りにかかった。なんとかあと 5 点削りたいところだが、≪ Nomad Decoy ≫に、≪ Embolden ≫までキャストされて粘りきられてしまう。勝負を決めたのはやはり 2 種類のタッパーで、森のフライングクリーチャーを寝かしきって堂山が勝利した。ここまででおよそ 45 分の大勝負。
 
 堂山 1 - 0 森
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/946.jpg)
+![](https://i.ormos.uk/6f/ca/6fca49eafac1243356d91001b2775eeea56796acf21f1596ac3952267c730c2f.jpg)
 
 ### Game 2
 

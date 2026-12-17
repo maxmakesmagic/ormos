@@ -79,7 +79,7 @@ render_recovery:
   - Corrupt
   occurrences: 25
 ---
-![](http://www.wizards.com/sideboard/images/natcan03/a928.jpg)
+![](https://i.ormos.uk/d8/5d/d85dc614c7f4f5fda1583bc78c080c63fb0ce85c98b2ba7e7165f1aa3bf42dba.jpg)
 
 Jordan et David sont des joueurs peu connus, ils soupçonnent que leur match a été choisi au hasard. Les deux ont la possibilité de faire Top 8 mais ils ne peuvent perdre un autre match. 
 
@@ -89,7 +89,7 @@ David joue un Careful Study discartant 2 lands au premier tour révélant son de
 
 David ne joue rien pour 4 tours de suite et un Visara the Dreadful le fait bientôt chercher son sideboard. 
 
-![](http://www.wizards.com/sideboard/images/natcan03/a930.jpg)
+![](https://i.ormos.uk/9c/54/9c54035a5d54525198e9e92b226c3257ae98398b842f0b7ac7b2fcf0583d83e5.jpg)
 
 Et quel sideboard ! David a 13 cartes dédiées au match contre mono-noir. Il savait que ce style de deck serai populaire et il s'est donc préparé.
 
@@ -97,7 +97,7 @@ Et quel sideboard ! David a 13 cartes dédiées au match contre mono-noir. Il sa
 
 David a une meilleure main cette fois. Il commence fort avec Rootwalla, Aquamoeba et Wild Mongrel. Jordan répond avec Innocent Blood et deux Smother. Il a cependant de la difficulté a trouver un troisième swamp pour accompagner son Cabal Coffers. David joue une deuxième Mongrel et 2 Looter. Un Looter est enlevée par Smother numéro 3 mais le Mutilate de Christensen qui arrive à la suite de swamp numéro 3 est Circular Logicé.
 
-![](http://www.wizards.com/sideboard/images/natcan03/a929.jpg) Deep Analysis et Skeletal Scrying font des remplissages de main pendant que Jordan tombe à huit par des coups de Mongrel. Une Visara décime l'équipe de David et le force à jouer un Upheaval défensivement. Le Phantom Centaur de David est édicté, le Visara de Jordan rencontre Logic. Un deuxième Visara arrive au prochain tour et combiné avec Corrupt finira la partie.
+![](https://i.ormos.uk/13/19/13196c399388de2b8a3fe3077905e6d8e51847050aada1789ec53ec4e582bdb3.jpg) Deep Analysis et Skeletal Scrying font des remplissages de main pendant que Jordan tombe à huit par des coups de Mongrel. Une Visara décime l'équipe de David et le force à jouer un Upheaval défensivement. Le Phantom Centaur de David est édicté, le Visara de Jordan rencontre Logic. Un deuxième Visara arrive au prochain tour et combiné avec Corrupt finira la partie.
 
 **Résultat Finale**  
  David Monast 0, Jordan Christensen 2

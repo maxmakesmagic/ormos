@@ -60,7 +60,7 @@ render_recovery: []
 
 **2004年1月**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptams04/fujita2.jpg) *PTアムステルダム準優勝、藤田 修*
+![](https://i.ormos.uk/bb/ff/bbffa8ea3d220626d6ea76051e6c608a42353ac02baed8bf21a7d8a08424f13d.jpg) *PTアムステルダム準優勝、藤田 修*
 
 昨年、2004年という年の**マジック**・カレンダーは1月の16日から18日にかけて開催された [プロツアー・アムステルダム](https://web.archive.org/web/20050108000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptams04ja) からスタートした。これは***ミラディン***を使用したロチェスタードラフトがフォーマットで、大阪の**藤田 修**が見事に決勝ラウンドへと勝ちあがった。調和を旨としたロチェスターで成功をおさめてきた藤田は [決勝ドラフト](https://web.archive.org/web/20050108000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/top8decks) でも協調ドラフトを徹底し、青黒で「親和(Affinity)」システムを組みこんだアーキタイプを完成させた。《水晶の破片/Crystal Shard》や《肉体の裏切り/Betrayal of Flesh》といったパワーカードを搭載した藤田は、準々決勝で**カミール・コーネリセン**(オランダ)を、準決勝では**アントン・ヤンスン**（スウェーデン）を、と世界でも有数の強豪を討ち取り、決勝へと駒を進める。
 
@@ -112,7 +112,7 @@ render_recovery: []
 
 **2004年9月**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog46.jpg)*2004年度日本代表チーム*
+![](https://i.ormos.uk/aa/19/aa192a306eaaa75da52cb2229bbc5c8048fbfb39120b6bf3a543a3d7e6d844e3.jpg)*2004年度日本代表チーム*
 
 [昨年度の世界選手権ベルリン大会での **岡本 尋**](https://web.archive.org/web/20050108000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/worlds03) に続き、岡本の愛弟子の一人でもある愛知の若虎、**小倉 陵**が見事に決勝ラウンドへと勝ち進んだ。無念にも**小倉 陵**は準決勝で下馬評を覆せず、この**ジュリエン・ヌイテン**少年との試合に2勝3敗で敗退。それでも堂々のベスト4（最終順位は3位）入賞という最終結果となった。
 
@@ -120,7 +120,7 @@ render_recovery: []
 
 **2004年10月**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb36.jpg)*日本勢から3名が決勝に進出したPTコロンバス*
+![](https://i.ormos.uk/4d/90/4d90b1b613785bc8537da9c2bbfc51e619233129c0e862ce67813bbccd41d565.jpg)*日本勢から3名が決勝に進出したPTコロンバス*
 
 日本をテーマとしたエキスパンションである***神河物語***の加わった新しいエクステンデッドで、[プロツアー・コロンバス](/ja/articles/uncategorised/2004/10-29-canali-crushes-columbus) が開催された。そして、なんと3名もの日本人が日曜日へ勝ち進むことになったのだった。広島の**大礒 正嗣**（《精神の願望/Mind's Desire》）はなんとエクステンデッド・プロツアー2大会連続、通算4度目のプロツアー・サンデー。東京の**有田 隆一**（無限ライフ）もプロツアー・シアトルでチーム**S.A.I.**としてのベスト4入賞に続く二回目の日曜日進出だ。ちなみに、今でこそ東京勢として関東一円のトーナメントで活躍する有田だが、彼も**マジック**プレイヤーとしてのルーツを辿ると、大阪の聖地**Adept**に帰り着くことになるプレイヤーである。そして、決勝ラウンドでの主役となったのが最後の一人、大阪の**中村 修平**（レッドデックウィンズ）だった。
 
@@ -150,7 +150,7 @@ render_recovery: []
 
 急病に倒れた**Dave Dorman**氏にかわって、急遽このイベントへと駆けつけてくださった日本人アーティストが**Nottsuo（ノッツォ）**氏だ。彼のプロフィールや作品などは [こちらのWebsite](http://homepage3.nifty.com/nottsuo/htm/frame_menu_j.htm)で参照することができるわけだが、氏は**マジック・ザ・ギャザリング**をはじめ、多数のカードゲームのアートワークを手がけている職人だ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/jpb1.jpg)*Great Artwork of Nottsuo*
+![](https://i.ormos.uk/ba/dd/baddf4641fb0adf8502d14a14030182ddea84d298f346195e25a38d1c804d7e6.jpg)*Great Artwork of Nottsuo*
 
 **Nottsuo**氏が**マジック**のイラストの世界でデビューを遂げたのは***ダークスティール***からで、《ダークスティールの粗暴者像/Darksteel Brute》、《双子エンジン/Gemini Engine》、《針金バエの巣/Wirefly Hive》という三枚が処女作と言うことになる。氏はマジックに作品を提供する前からタカラ社の**デュエル・マスターズ**のカードアートを手がけており、ご存知のとおり、その**デュエル・マスターズ**を開発しているのが**マジック**でおなじみのウィザーズ・オヴ・ザ・コースト社というわけだ。
 

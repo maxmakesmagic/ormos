@@ -245,7 +245,7 @@ render_recovery:
   - Aeon Chronicler
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/SF2_Mitamura.jpg">&#10;      <i>三田村 和弥</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/77/e8/77e866189ff903783809b39820d757382e61f5ab1f5817fcb141710a03efa426.jpg">&#10;      <i>三田村 和弥</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 出来れば、この対戦は決勝戦で実現して欲しかった。どちらにとっても、個人戦初となるビッグタイトル奪取の大チャンスだ。準々決勝までに、彼らのエピソードの多くは語られていると思うので、ここでは割愛させて頂くとする。
 
@@ -272,7 +272,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/SF2_Saito.jpg">&#10;      <i>齋藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e3/65/e365d9612fe90a52ca6c010b20b921102496befdfca277edfd5af17f82494f7b.jpg">&#10;      <i>齋藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 齋藤が再び「儀式」をとり行う。ここで2本連取すれば、完全に三田村を呑んで戦える。メンタル面での強化を施して、齋藤は兜の緒を締めなおす。
 
@@ -292,7 +292,7 @@ render_recovery:
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/SF2_Mitamura_Saito.jpg">&#10;      <i>齋藤 vs. 三田村</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/60/db/60db0e25ba6e96d79bc9fa30ea0c0843941f817a3bfc6366eedb57ddd115379a.jpg">&#10;      <i>齋藤 vs. 三田村</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **三田村**　「マリガン多いなー」
 

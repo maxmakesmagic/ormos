@@ -213,7 +213,7 @@ render_recovery:
   - Desert
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R15_Morita.jpg">&#10;      <i>森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/f0/56/f0568116904b9cbfef571028cc4366d8e6e364945bd035d430cb6f6ee0159c1e.jpg">&#10;      <i>森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 「ポルトガル語を話すプレイヤーは強い」
 
@@ -249,7 +249,7 @@ Pauloが、変異をプレイする。おそらく、その正体は先ほど森
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R15_Morita.jpg">&#10;      <i>森田 vs. カルバルホ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/f0/56/f0568116904b9cbfef571028cc4366d8e6e364945bd035d430cb6f6ee0159c1e.jpg">&#10;      <i>森田 vs. カルバルホ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 序盤から、《明日への探索/Search for Tomorrow》《根の壁/Wall of Roots》で爆発的にマナが伸びるPaulo。森田は、静かに《裂け目翼の雲間を泳ぐもの》を待機させるのみ。
 

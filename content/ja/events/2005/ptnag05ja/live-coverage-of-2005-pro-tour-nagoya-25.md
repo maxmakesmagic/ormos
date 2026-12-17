@@ -632,7 +632,7 @@ render_recovery:
 2日目のラウンドが終了する直前、ベスト8入りを決めた小室。  
  当日のジャッジに、小室に関する話を聞く事が出来たのだが、「この名古屋でのコムシュウはヤヴァい！」という、実にわかりやすい感想を頂けた。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jqf3_1.jpg">&#10;      <i>Vasilis Fatouros</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b9/ec/b9ec5936734f974849e6d28f5a28e47877b53a1d1feb23d13d1ad2331028abcb.jpg">&#10;      <i>Vasilis Fatouros</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 言うなれば、「ノリにノってる」プレイヤーである当の小室は、初めて迎えるプロツアーサンデーでもそのパフォーマンスは変わらなかった。3枚の《桜族の長老/Sakura-Tribe Elder》にサポートされた、青緑＋《氷河の光線/Glacial Ray》の強烈な連繋デッキをドラフトしており、本人も「かなり手応えがあります」と、自信を深めている。
 
@@ -681,7 +681,7 @@ Fatourosのハンドが気になるところだが、待つ・動くの選択肢
 
 それもそのはず、2枚の《森/Forest》、《密の反抗/Hisoka's Defiance》《氷河の光線/Glacial Ray》《伝承の語り部/Teller of Tales》《木霊の力/Kodama's Might》。このハンドをキープしなければならなかったのだから。
 
-![](https://www.wizards.com/sideboard/images/ptnag05/qff2.jpg)
+![](https://i.ormos.uk/0d/ed/0ded9f2c9494f4b4401474e3393ae4c67e3b6b625973d3cd671ff77a7db44de7.jpg)
 
 Fatourosの《狩猟の神/Kami of the Hunt》を、引き込んできた《島/Island》を置けて《密の反抗/Hisoka's Defiance》出来たものの、続く《刻みを継ぐもの/Burr Grafter》、《残酷な蘇生/Cruel Revival》からの《狩猟の神/Kami of the Hunt》、《小走りの死神/Scuttling Death》と連打の前に、ブロッカーとして召喚した《根走り/Rootrunner》が《汚れ/Befoul》されてしまうと、一気にライフを削られて非常に厳しい展開の小室。
 
@@ -706,7 +706,7 @@ Fatourosがダブルマリガンを宣言。
 
 《小走りの死神/Scuttling Death》の攻撃を2体の《桜族の長老/Sakura-Tribe Elder》が食い止め、バウンスを駆使してダメージを最小限に食い止める。だが、Fatourosも《つぶやく神/Gibbering Kami》《謙虚な武道家/Humble Budoka》とプレイして戦線を維持し、小室への攻撃の手を緩めない。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jqf3_2.jpg">&#10;      <i>小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/09/00/09006e625a43bbec42edf5124c04c07b8121fa0cd194072669895b7207b8ed6e.jpg">&#10;      <i>小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 空から少しずつFatourosのライフを削る小室。  
  先ほどバウンスした《小走りの死神/Scuttling Death》をカウンターし、《空民の学者/Soratami Savant》をプレイ。さらに《空民の雨刻み/Soratami Rainshaper》を追加すると、土地を引き過ぎている感のあるFatourosは、またまたいい顔をし始めている。

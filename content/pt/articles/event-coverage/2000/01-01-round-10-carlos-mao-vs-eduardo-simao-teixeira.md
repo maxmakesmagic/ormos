@@ -44,7 +44,7 @@ archive_source:
   sha256: a02796549d59902cadfa8912301495aa35ee4e51ad5591a806a5f4031eb34a9d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/940.jpg)*Eduardo Simao Teixeira*
+![](https://i.ormos.uk/33/ce/33cea972e3d66f7aa50d8f9827af19956b088759d4e36372c9b7333f7d1a35b1.jpg)*Eduardo Simao Teixeira*
 
 Dois dos mais brilhantes jogadores brasileiros sentaram-se na mesa do Feature Match na décima ronda para decidir quem iria para a primeira mesa no próximo draft.
 
@@ -64,7 +64,7 @@ Eduardo 1 - 0 Carlos
 
 Carlos começa com um perigoso Hate Weaver enquando Eduardo demora muito tempo a resolver um Opt. Isso parece indicar problemas de mana. O próximo bicho de Carlos é um Slimy Kavu. Um Bog Down força Carlos a descartar mas nem assim abranda: lança um Lava Zombie, devolvendo o Hate Weaver para a mão.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/938.jpg)*Carlos Mao vs. Eduardo Simao Teixeira*
+![](https://i.ormos.uk/f7/80/f780ce8e5ef49d9bdd1fc99ab942b1a3e8bd0ff1478d97c8c2ded19d77975daf.jpg)*Carlos Mao vs. Eduardo Simao Teixeira*
 
 Eduardo precisa de alguma coisa que pare o ataque e o Angel of Mercy é a resposta perfeita. Três pontos de vida e um bloqueador que voa. O proximo bloqueador e ainda maior: Vodalian Serpent. Em duas jogadas Teixeira passou de vítima indefesa para dono duma muralha inpenetrável. No entanto um Flametongue Kavu de Carlos mata o Angel of Mercy e ataca no proximo turno sendo bloqueado pela Serpent. Depois de aumentar, via Hate Weaver, parece que o Kavu vai matar a Serpent mas um Orim's Cure salva-o.
 
@@ -84,7 +84,7 @@ Os dois jogadores discutem o desenrolar dos últimos turnos do jogo anterior enq
 
 Finalmente Eduardo comeca a reagir matando o Hate Weaver com um Exotic Curse mas Carlos responde imediatamente com um Zap no Battleflies. Mais uma vez e o Angel of Mercy que vem salvar Eduardo, dando-lhe ao mesmo tempo pontos de vida extra e um bloqueador enorme. A proxima criatura de Carlos e um Firescreamer depois de Eduardo nao ter bloqueado o Caldera Kavu, talvez adivinhando o segundo Zap na mao de Carlos.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gprio01/939.jpg)*Carlos Mao*
+![](https://i.ormos.uk/1b/8c/1b8c9df551cec6ee2b7322e902a42ada87c532f0847aac1339f9a0626f1563e9.jpg)*Carlos Mao*
 
 Muito mais eficiente é o Shoreline Raider que Eduardo lança a seguir. Protecção contra Kavu obriga os atacantes de Maoa ficarem quietos. Carlos não desanima e lança um Lava Zombie, dando um tiro com o Apprentice que devolve para a mão e volta a lançar. Os dois jogadores tem que parar para repensar o jogo e o Lava Zombie ganha um Keldon Mantle que lhe permite regenerar e inchar. Confiante na sua nova roupa o Zombie passa então ao ataque.
 

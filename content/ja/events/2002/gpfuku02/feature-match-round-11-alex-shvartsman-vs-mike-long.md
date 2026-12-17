@@ -184,7 +184,7 @@ Mike はビートダウン系の赤黒緑を使用し《蛮族ののけ者/Barba
 
 Alex は Mike に《秘教の盲信者/Mystic Zealot》を上手く除去されそうになるが《追い返し/Repel》を使いなんとか回避したが、まだまだ押され気味で攻めてである《魂の災い魔/Soul Scourge》も除去され展開が思わしくない。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/918.jpg"><br><i>Mike Long</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0a/2e/0a2e3a13fd1d1e8c8e8acf79119926beaf9aaf04df4126ccf830daa474caef21.jpg"><br><i>Mike Long</i></td></tr></tbody></table>
 
 だが Mike の《陰謀団の拷問者/Cabal Torturer》を除去したところで流れが変わり今度は Alex が《陰謀団の拷問者/Cabal Torturer》を出して状況を有利に進めていく。 Mike が《モルグの窃盗/Morgue Theft》を引いたことによりまた状況が Mike 側に傾くが場に出てるクリーチャーは Alex の方が強力なのでなんとか持ちこたえている、ライフが 6 しかない事がかなり苦しそうだ。
 
@@ -198,7 +198,7 @@ Alex 1 - 0 Mike
 
 その上に土地事故を起こしてしまった Mike はかなり苦しい展開だ、攻撃も《励まし/Embolden》で回避されてきつい展開かと思われたが《薄暗がりを漂うもの/Gloomdrifter》が出て何とか攻撃の維持は続いていた。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/917.jpg"><br><i>Alex Shvartsman</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0e/91/0e91c9b7d094d48370e3f2fe57b411560df587181fcd40486e97ea2eb2aa1cac.jpg"><br><i>Alex Shvartsman</i></td></tr></tbody></table>
 
 Mike は Alex の邪魔な《戦闘的な修道士/Militant Monk》を除去しようと 3 度《蛮族の狂人/Barbarian Lunatic》で試みるが 2 枚の《励まし/Embolden》で回避され驚きの表情を浮かべ、その後《エイヴンの群れ/Aven Flock》が少しずつ削り Mike のライフも 8 まで減ったところで Mike はようやく 2 体目の《くすぶり獣/Ember Beast》と《薄汚いネズミ人間/Dirty Wererat》を引いて攻勢に移れたが時すでに遅く 2 枚の《無視/Pay No Heed》でいなされた Mike は《エイヴンの群れ/Aven Flock》にとどめを刺された。
 

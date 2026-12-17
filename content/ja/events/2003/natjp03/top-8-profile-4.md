@@ -285,7 +285,7 @@ render_recovery:
   - Ray of Revelation
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/natjp03/a948.jpg)この日本選手権で彗星のように登場した前川。
+![](https://i.ormos.uk/38/5f/385f3abe45f0bd1f1da809f47aa51ad45b738ec4a165c77666cb17a0f4ddd46c.jpg)この日本選手権で彗星のように登場した前川。
 
 マジック歴は長く第四版の日本語が発売した時から始めたとのことであり、今までこれといった成績は上げてはいないが長年に蓄積された実力がこの大舞台にて花開いたのであろう。ちなみに23歳の学生とのことで、やはり時間を多く使える学生であることも実力の向上に影響しているのだろう。
 

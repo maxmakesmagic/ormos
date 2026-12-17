@@ -131,7 +131,7 @@ render_recovery:
 
 **大礒：**正直なとこ、*フィフス・ドーン*には「これだ！」という感じの強さは感じていません。そうですね、《ヴァルショクの魔術師/Vulshok Sorcerer》あたりがとれたら満足すると思います。
 
-![](https://www.wizards.com/sideboard/images/jpnat04/feat2_1.jpg)
+![](https://i.ormos.uk/3c/cb/3ccbee86b145f56443ea082e5587a3cba3e8446bbb05688f64efce284f8b0636.jpg)
 
 ### 真木 孝一郎
 

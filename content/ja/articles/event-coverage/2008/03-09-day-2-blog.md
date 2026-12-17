@@ -121,7 +121,7 @@ render_recovery:
 
 ### Q4.　初日全勝おめでとうございます。ご使用のデッキと勝因を教えてください。
 
-<table><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/QQ_fujimoto.jpg"></td>&#10;				<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/QQ_kenji2.jpg"></td>&#10;				<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/QQ_imagawa.jpg"></td>&#10;			</tr><tr><td><b>藤本 太一(東京):</b></td>&#10;				<td><b>津村 健志(広島):</b></td>&#10;				<td><b>今川 浩匡(大阪):</b></td>&#10;			</tr><tr><td>エルフです。勝因は《不敬の命令/<a href="https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command">Profane Command</a>》を綺麗にゲーム後半に引けたことですね！</td>&#10;				<td>ヒバリです。勝因は…苦手なミラーマッチが少なかったからですかね（笑）　ラッキー！</td>&#10;				<td>赤単です。ローリー（藤田 剛史）さん、いつもありがとうございます！</td>&#10;			</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/99/b4/99b40507b2fa20d100e36f5501ef1738246fedba0808afbbdfff3c515debe331.jpg"></td>&#10;				<td><img src="https://i.ormos.uk/1d/02/1d02098ee57814606393ffd7d44b72b64784326ce7e9363430830737c498acd2.jpg"></td>&#10;				<td><img src="https://i.ormos.uk/e7/23/e723680c5193a510dab364c78ae723f7f5fbb16e3389a3d7cc6fe742c348f402.jpg"></td>&#10;			</tr><tr><td><b>藤本 太一(東京):</b></td>&#10;				<td><b>津村 健志(広島):</b></td>&#10;				<td><b>今川 浩匡(大阪):</b></td>&#10;			</tr><tr><td>エルフです。勝因は《不敬の命令/<a href="https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command">Profane Command</a>》を綺麗にゲーム後半に引けたことですね！</td>&#10;				<td>ヒバリです。勝因は…苦手なミラーマッチが少なかったからですかね（笑）　ラッキー！</td>&#10;				<td>赤単です。ローリー（藤田 剛史）さん、いつもありがとうございます！</td>&#10;			</tr></tbody></table>
 
 ## Blog 9:30 - Day 1 Undefeated Standard Decklists
 
@@ -322,7 +322,7 @@ render_recovery:
 
 *By Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/judges.jpg)*グランプリ静岡を支えるジャッジスタッフたち*
+![](https://i.ormos.uk/a8/15/a815301a2f30706c39c553daba5c2854ad1b2cb923c939a374829148d240ca99.jpg)*グランプリ静岡を支えるジャッジスタッフたち*
 
 800名を超える参加者を集めてグランプリ静岡。春休みに開催されるスタンダードの祭典と言うことで、イベント運営をささえるジャッジも重厚な布陣となっている。全国から集まった数多くのジャッジを代表して、今大会ヘッドジャッジの宮坂 健（神奈川）氏にイベントにまつわる様々な話を聞いてみよう。
 
@@ -338,7 +338,7 @@ render_recovery:
 
 **宮坂**　「そうですね。やはり《目覚ましヒバリ/[Reveillark](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)》はよく使われているカードなのですが、いわゆる無限（※厳密にはマジックに無限はないが、論理上ほとんどそれに等しい動きを見せる）コンボを決めようとして、その手順を間違えてしまう方というのは多かったですね。なんとなくわかっている、というのでも普段遊んでもらう分にはかまわないのですが、こういった公式戦の舞台では、その仕組みを対戦相手にきちんとロジカルに説明できるようになっているのが望ましいです」
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/head_judge.jpg)*ヘッドジャッジ宮坂 健（DCI認定レベル3ジャッジ）*――今大会、しきりとシャッフルの仕方について啓蒙されているのも印象的です。
+![](https://i.ormos.uk/e2/06/e206690a443431cc503707fc179687d0078ee891273a12ecfb6f21bade9bc2b6.jpg)*ヘッドジャッジ宮坂 健（DCI認定レベル3ジャッジ）*――今大会、しきりとシャッフルの仕方について啓蒙されているのも印象的です。
 
 **宮坂**　「はい。実は、国際的に指摘されることが多い問題として、日本人はデッキのシャッフルが甘いと言う一般的な傾向があります。デッキはランダムにシャッフルされた状態でなければ適正ではない、という、グローバルスタンダードを皆さんにちゃんと知っていただきたいという思いがあります。ちょっと難しいことを言うと、懲罰方針という世界的な規定で、この項目がより厳しくチェックされるようになったという背景もあります」
 
@@ -386,7 +386,7 @@ render_recovery:
 
 *By Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/R10_takahashi.jpg)*高橋 優太*昨シーズン、日本勢は惜しくもプロツアーチャンピオンを輩出することはできなかったが、しかし、多くの新しい才能たちがプロツアーサンデーに進出し、その能力を世界にアピールした。
+![](https://i.ormos.uk/de/f8/def88ae6d9e79eded9e90ba6c5a4faea6005148065150f6270eb85160c8b3be8.jpg)*高橋 優太*昨シーズン、日本勢は惜しくもプロツアーチャンピオンを輩出することはできなかったが、しかし、多くの新しい才能たちがプロツアーサンデーに進出し、その能力を世界にアピールした。
 
 個人的な話で申し訳ないのだが、その中から、特に際だった才能を挙げろと言われれば、栗原 伸豪(東京)や「神」金子 真実(埼玉)といったプレイヤーも捨てがたいのだが、やはりこのふたりの名前を挙げたいと思う。
 
@@ -440,7 +440,7 @@ PTサンディエゴファイナリスト　**高橋 優太**(東京)
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/R10_mitamura.jpg)*三田村 和弥*高橋は《祖先の幻視/[Ancestral Vision](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)》を待機させるものの、《思考囲い/[Thoughtseize](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)》《苦花》と続けて《ルーンのほつれ》で打ち消される。
+![](https://i.ormos.uk/e5/f3/e5f3ec84453c4a3559d6ea0483399b11e5874e6d876202d31a7173af7599f28b.jpg)*三田村 和弥*高橋は《祖先の幻視/[Ancestral Vision](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)》を待機させるものの、《思考囲い/[Thoughtseize](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)》《苦花》と続けて《ルーンのほつれ》で打ち消される。
 
 そして、三田村は《目覚ましヒバリ》をキャスト。更に《冷鉄の心臓》をキャストする。が、これを高橋は《謎めいた命令/[Cryptic Command](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)》でカウンター、さらに《目覚ましヒバリ》を手札に戻し、場の構築を許さない。
 
@@ -514,7 +514,7 @@ PTサンディエゴファイナリスト　**高橋 優太**(東京)
 
 *By Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/R10_imagawa.jpg)*浩匡(大阪)*GP静岡も二日目に突入。昨日は9回戦という長丁場を戦い抜いたプレイヤーたちだが、今日もまだ、7回という長期決戦が待っている。
+![](https://i.ormos.uk/0e/73/0e73aa5b403be81ec026c9ed85462ec8aa0cc0428f98dde0405c7ff443c2705f.jpg)*浩匡(大阪)*GP静岡も二日目に突入。昨日は9回戦という長丁場を戦い抜いたプレイヤーたちだが、今日もまだ、7回という長期決戦が待っている。
 
 長い長い道のりの第一歩。ここでは、全勝対決となった**今川 浩匡**(大阪)と**津村 健志**(広島)の対戦をフィーチャリングしよう。
 
@@ -546,7 +546,7 @@ PTサンディエゴファイナリスト　**高橋 優太**(東京)
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/R10_kenji.jpg)*津村 健志(広島)*先手の今川は、土地が多めのハンドをマリガン。
+![](https://i.ormos.uk/e4/8e/e48e2e039e11402d716c05e94ec65d5ea1fadd3fb0dbc315f36e1acd59e420a7.jpg)*津村 健志(広島)*先手の今川は、土地が多めのハンドをマリガン。
 
 2ターン目に《ケルドの匪賊》から、3ターン目には必殺の《田舎の破壊者/[Countryside Crusher](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countryside+Crusher)》！手の中の《硫黄破》のマナ域にはもはや届かなくなったが、しかし、このクリーチャーの破壊力はさすがに半端ではない。
 
@@ -571,7 +571,7 @@ PTサンディエゴファイナリスト　**高橋 優太**(東京)
 
 *By Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/R11_shingai_sara.jpg)*真貝さら*さて、今回のグランプリでは二日目に女性プレイヤーがふたりも進出している。しかも、そのうちのひとりがいまだ2敗ラインで奮闘しているという。
+![](https://i.ormos.uk/e0/58/e0580a7577b57489b5db24f46698830b6bd0918602c95ce50214ea9db312e4ed.jpg)*真貝さら*さて、今回のグランプリでは二日目に女性プレイヤーがふたりも進出している。しかも、そのうちのひとりがいまだ2敗ラインで奮闘しているという。
 
 真貝 さら(神奈川)は、昨年度Rookie of the Yearである渡辺 雄也(神奈川)を輩出したことでも有名なPWCという神奈川草の根イベントを中心に活動するプレイヤーであり、2005年には日本選手権出場の実績もあるプレイヤーである。
 
@@ -609,7 +609,7 @@ PTサンディエゴファイナリスト　**高橋 優太**(東京)
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/R11_asahara_akira.jpg)*浅原 晃*お互いにマリガン無しのゲームは、真貝の《思考囲い/[Thoughtseize](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)》からスタートする。
+![](https://i.ormos.uk/9e/ac/9eacc20b857a370e8d8465977b6b1acd587e8346333dda1b2e1e33e6c17c71dd.jpg)*浅原 晃*お互いにマリガン無しのゲームは、真貝の《思考囲い/[Thoughtseize](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)》からスタートする。
 
 2枚あった《エイヴンの裂け目追い》の片方をディスカードさせた真貝は、《モグの戦争司令官/[Mogg War Marshal](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+War+Marshal)》から《氷結地獄》へとつなぐ。
 
@@ -639,7 +639,7 @@ PTサンディエゴファイナリスト　**高橋 優太**(東京)
 
 *By Naoaki Umesaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/R12_Okamoto.jpg)*岡本 尋***・岡本 尋(愛知)**
+![](https://i.ormos.uk/70/e5/70e5cfc0c566316296bd612241dafafa66fd747ca25afbd7585881514657eb7a.jpg)*岡本 尋***・岡本 尋(愛知)**
 
 数年前にプロマジックの世界から引退を表明している岡本。 現在はカードショップ『ファイアーボール名古屋店』の店長さんとして頑張る毎日で、調整を積み重ねてイントに挑んでいたプロ時代とは違い、今回の事前練習はほぼなしだという。
 
@@ -672,7 +672,7 @@ PTサンディエゴファイナリスト　**高橋 優太**(東京)
 
 **Game 2** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/R12_Iyanaga.jpg)*彌永 淳也*1ゲーム目を取られた彌永、手札にある《ルーンのほつれ》を構えるかどうか迷うようなモーションを一瞬見せるも、2ターン目《裂け目翼の雲間を泳ぐもの》待機、3ターン目に《変異》と積極的に動く。
+![](https://i.ormos.uk/cc/2b/cc2b357fdf870aa438ef1b92f4c25268fbd0644afbbfd2f455d3a5efc93d5079.jpg)*彌永 淳也*1ゲーム目を取られた彌永、手札にある《ルーンのほつれ》を構えるかどうか迷うようなモーションを一瞬見せるも、2ターン目《裂け目翼の雲間を泳ぐもの》待機、3ターン目に《変異》と積極的に動く。
 
 対する岡本、2ターン目《裂け目翼の雲間を泳ぐもの》待機までは良かったのだが、土地が止まってしまい3ターン目のアクションは《祖先の幻視/[Ancestral Vision](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)》を待機するのみとなってしまう。
 
@@ -700,7 +700,7 @@ PTサンディエゴファイナリスト　**高橋 優太**(東京)
 
 *By Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/R13_Ishimura.jpg)*石村 信太朗(埼玉)*やはり、下馬評に揺らぎはなく、会場ではどこを見てもヒバリデックの対戦がおこなわれている。実際に、これまでのフィーチャーマッチもそのほとんどの対戦でヒバリデックが登場している。
+![](https://i.ormos.uk/f0/33/f03384ce470708740ae12fd887e6760a9ba792e83b41af1e750a11f5f6af1a8c.jpg)*石村 信太朗(埼玉)*やはり、下馬評に揺らぎはなく、会場ではどこを見てもヒバリデックの対戦がおこなわれている。実際に、これまでのフィーチャーマッチもそのほとんどの対戦でヒバリデックが登場している。
 
 と言うわけで、ここでは、上位でのヒバリデック以外の対戦をフィーチャーしてみよう。
 
@@ -726,7 +726,7 @@ PTサンディエゴファイナリスト　**高橋 優太**(東京)
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/R13_Hamada.jpg)*浜田 亮(埼玉)*浜田は、土地の枚数と黒マナの供給に不安のあるハンドをキープ。一方で石村はマリガンを選択する。
+![](https://i.ormos.uk/14/9f/149f55b1a4eff524707337b4ee3f3db4a50eef506010057792aa19b604b37b19.jpg)*浜田 亮(埼玉)*浜田は、土地の枚数と黒マナの供給に不安のあるハンドをキープ。一方で石村はマリガンを選択する。
 
 浜田は懸念材料であった黒マナを《婆のあばら家/[Auntie's Hovel](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auntie%27s+Hovel)》のドローで解決させ、《苦花》を場に送り出す。一方の石村も鏡打ちのように《苦花》キャスト。
 
@@ -768,7 +768,7 @@ X＝3の《不敬の命令》で《湿地の飛び回り》を除去しつつ《
 
 *By Naoaki Umesaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/R14-Tomii.jpg)*富井 翼(東京)*大会開始前、「誰が優勝しそう？」というクイックインタビューに対して『グランプリ京都』優勝の渡辺 雄也(神奈川)はこう答えた。
+![](https://i.ormos.uk/27/e4/27e40bfd99115aee63e781514bdd21a3edad2bc32d121a8db836500da82d86a2.jpg)*富井 翼(東京)*大会開始前、「誰が優勝しそう？」というクイックインタビューに対して『グランプリ京都』優勝の渡辺 雄也(神奈川)はこう答えた。
 
 「願望としては僕か、同じデッキを使うトモハル君・長島君ですけど、ここ最近のグランプリは僕・彌永といった関東第3世代のやり込み系が優勝してきているので、そういう流れで関東第3世代のやり込み系の誰かが台頭してくるかもくるかもしれませんね」
 
@@ -802,7 +802,7 @@ X＝3の《不敬の命令》で《湿地の飛び回り》を除去しつつ《
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/R14-Mitamura.jpg)*終始笑顔でディスカードする三田村*富井が《思考囲い/[Thoughtseize](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)》で三田村の手札を確認。
+![](https://i.ormos.uk/83/43/8343009ab1a1c825549cb1779e5757492ee759ed589e7a521d84d44bbdd8e982.jpg)*終始笑顔でディスカードする三田村*富井が《思考囲い/[Thoughtseize](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize)》で三田村の手札を確認。
 
 三田村：《熟考漂い/[Mulldrifter](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)》《冠雪の島/[Snow-Covered Island](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Island)》《冠雪の平地/[Snow-Covered Plains](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snow-Covered+Plains)》《精神石/[Mind Stone](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone)》《糾弾/[Condemn](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Condemn)》《ルーンのほつれ/[Rune Snag](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune+Snag)》  
  富井は、この中から《熟考漂い/[Mulldrifter](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mulldrifter)》のディスカードを選択。
@@ -839,7 +839,7 @@ X＝3の《不敬の命令》で《湿地の飛び回り》を除去しつつ《
 
 *By Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/R15-Ueda.jpg)*植田 勝也(愛知)*850人越えという大人数の参加者に恵まれることとなったグランプリ静岡だが、過去の日本のグランプリでは1000人を超える超大規模イベントも存在した。
+![](https://i.ormos.uk/12/83/1283c30231a9f0bb55887691e7447c055581a74fc1c72c984df7679beef0f15e.jpg)*植田 勝也(愛知)*850人越えという大人数の参加者に恵まれることとなったグランプリ静岡だが、過去の日本のグランプリでは1000人を超える超大規模イベントも存在した。
 
 それが、石田 格(東京)が初戴冠を果たしたGP神戸である。
 
@@ -899,7 +899,7 @@ The Limitsでは苦渋をなめた植田だが、ここでまたしても巨人�
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/R15-Nagaoka.jpg)*長岡 崇之(大阪)*先手は長岡。《樹上の村/[Treetop Village](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)》《変わり谷》とクリーチャー化する土地をならべ、《雄牛のやっかいもの/[Taurean Mauler](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taurean+Mauler)》をバッターボックスに送り出す。
+![](https://i.ormos.uk/bf/4e/bf4e1a3dbf113d1c21bf5547dfae1bb0d915342f95f1c8e0839606b9d19f1ed0.jpg)*長岡 崇之(大阪)*先手は長岡。《樹上の村/[Treetop Village](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)》《変わり谷》とクリーチャー化する土地をならべ、《雄牛のやっかいもの/[Taurean Mauler](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taurean+Mauler)》をバッターボックスに送り出す。
 
 一方の植田は2ターン目に《苦花/[Bitterblossom](https://web.archive.org/web/20080309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom)》キャストというフェアリーの理想パターンであったにも関わらず、この《雄牛のやっかいもの》に頭を悩ませる。長岡は更に追加の《雄牛のやっかいもの》。
 
@@ -941,7 +941,7 @@ The Limitsでは苦渋をなめた植田だが、ここでまたしても巨人�
 
 *By Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/Tsuyoshi.jpg)*藤田 剛史*さて、すでに二日目進出デックのDeck Breakdownも公開され、現在のスタンダード環境がだんだんと明らかになってきた。
+![](https://i.ormos.uk/23/73/23739fa95b55d045a19ef4e75307d04139d7e2b99fecd66c193b44227ccccfcb.jpg)*藤田 剛史*さて、すでに二日目進出デックのDeck Breakdownも公開され、現在のスタンダード環境がだんだんと明らかになってきた。
 
 青白ヒバリを筆頭に、黒緑エルフと青黒フェアリーが続くという、上位3デックについては予想通りであり、その後が、赤単と赤緑ビッグマナというのも大方の予想の通りであっただろう。
 

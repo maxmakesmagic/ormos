@@ -62,7 +62,7 @@ render_recovery: []
 
 「鳳凰財団」Phoenix Foundationが結成して以来すべてのプロツアーでこれらのジンクスはいきているわけで、つけ加えるなら「無名のチームに準決勝でやられてしまう役」というのがGary WiseやAlex Shvartsmanといった著名なライターのいるチームであるということも言及しておいたほうがいいかもしれない。ともあれ、今大会のベスト4にもこの方程式がピタリとあてはまってしまいそうなところがまた面白い...というかそらおそろしい。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a812.jpg)**-Zabutan Nemonaut(International)**  
+![](https://i.ormos.uk/bf/c2/bfc2ed68226ef5db5c4cabea4bc152455668f02f1722d26417103d901ca44777.jpg)**-Zabutan Nemonaut(International)**  
  A:Mike Turian  
  B:Gary Wise  
  C:Eugene Harvey
@@ -73,7 +73,7 @@ render_recovery: []
 
 たしかに、昨年のWiseはCourtney's Boysの一員としてボストンで決勝ラウンドに進出していたわけだが、基本的にはNeil ReevesとBob Maherが出場停止中だったDave Williamsの代わりとなる三人目として「臨時に」Wiseを起用しただけと考えられていた。すなわち、Gary WiseがWilliamsのマジック復帰に伴って再びフリーランサー（チーム戦浪人）となることは想定範囲内のことだったのだ。そして、懐かしのチームへとWiseは戻ることとなる。今ではScott Johnsが（子供が生まれたのを機に）プロ・マジックの最前線から退いているためにPotato Nationの完全復活とはならなかったが、全米王者にも輝いたHarveyという強力なチームメイトとともに...Potato Nationの生き残りたちは優勝を狙っている。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a810.jpg)**-Phoenix Foundation(Germany)**  
+![](https://i.ormos.uk/cd/55/cd55cb72f42049f3055129952594bf8080a8992f0b61d2d07653870c51acc66f.jpg)**-Phoenix Foundation(Germany)**  
  A:Marco Blume  
  B:Kai Budde  
  C:Dirk Baberowski
@@ -86,7 +86,7 @@ render_recovery: []
 
 鳳凰が挑戦しているのは比類なきツアー三連勝という大記録である。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a813.jpg)**-The Brockafellers(USA)**  
+![](https://i.ormos.uk/60/05/6005d716b905fce544592761a2748f0a432f9c3711119eaeba32362a22a50ba2.jpg)**-The Brockafellers(USA)**  
  A:Brock Parker  
  B:William Jensen  
  C:Matt Linde
@@ -95,7 +95,7 @@ render_recovery: []
 
 そんなJensenのチームは「ウマのあう仲間と組む」という基本的なスタイルを一貫している。その場かぎりのユニットも少なくないプロツアーにおいて、「いつもの面々」がならぬというのはそれだけでちょっとしたことなのだ。LindeやParkerはプロツアーやグランプリでも活躍している強豪たちで...その潜在能力には疑う余地がない。三人仲良く《機知の戦い/Battle of Wits》デッキでグランプリに出場していたりもする仲良し三人組である。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a814.jpg)**-Original Slackers(International)**  
+![](https://i.ormos.uk/45/12/4512160a286b6828e1a0c7314501828065d8771ce6f46d39a62183dd2e755914.jpg)**-Original Slackers(International)**  
  A:Lovre Crnobori  
  B:Jake Smith  
  C:Rickard Osterberg

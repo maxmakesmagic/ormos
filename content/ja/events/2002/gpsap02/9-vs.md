@@ -341,7 +341,7 @@ render_recovery:
   - Sylvan Safekeeper
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a963.jpg">&#10;        <i>独自路線の白緑を選択した森勝洋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/e7/a2/e7a2d9ab4cda3e02603c73c79890d93a24d1c506e35e662971a1934b9c436ccb.jpg">&#10;        <i>独自路線の白緑を選択した森勝洋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **共にシドニーからの札幌参戦となった両者。
 
@@ -367,7 +367,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a964.jpg">&#10;        <i>淡々とプレイする湯浅謙太郎</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/5c/18/5c18b630100ea034d31126c06d6dbb3c8257e4cf5210387ff031781ccff2268d.jpg">&#10;        <i>淡々とプレイする湯浅謙太郎</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 きちんと白青もメタってある森が《真理の領域/Sphere of Truth》《一瞬の平和/Moment's Peace》を投入し、湯浅は《ねじれの光/Ray of Distortion》、追加の《虹色の断片/Prismatic Strands》、どうしようもない《栄光/Glory》を処理するために《蒸気爪/Steamclaw》と大量にサイドボード。
 

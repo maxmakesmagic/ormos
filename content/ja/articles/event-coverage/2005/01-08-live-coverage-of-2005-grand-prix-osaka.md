@@ -46,7 +46,7 @@ render_recovery: []
 ---
 　本日二度目のデッキ構築を終え、気分を一新して残り3ラウンドをプレイヤー各位に過ごしていただく事となる。ここで今大会の 2 日目へのボーダーを予想してみた所、どうやら 2 敗では 2 日目に残るのは難しそう、とのこと。160チーム中の上位20位、なかなかに厳しい現実である。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat7_1.jpg) *Hana Takkadaka、左から東野 将幸、藤田 剛史、藤田 修*
+![](https://i.ormos.uk/97/2f/972f9c4e4bb38fdcdb5506f3d1003fcc76f560541de6dd3db2a1bca30390050b.jpg) *Hana Takkadaka、左から東野 将幸、藤田 剛史、藤田 修*
 
 　そんな状況の中、 3 - 1 ラインで当たるのは別の記事でもお伝えした **AAbeam** の面々と、関西の重鎮である藤田剛史、修、東野将幸の 3 名が組む **Hanatakkadaka** だ。
 
@@ -100,7 +100,7 @@ render_recovery: []
 
 　注目の三本目。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat7_2.jpg) *AABeam、左から浅原 晃、大礒 正嗣、上野 一樹*
+![](https://i.ormos.uk/4a/39/4a397de4ff055f418fc18fdc82aceb7b0fc76658ec75ee32606fb34981dfc6ab.jpg) *AABeam、左から浅原 晃、大礒 正嗣、上野 一樹*
 
 　先手の浅原は 4 ターン目に《狐の刃遣い/[Kitsune Blademaster](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Blademaster)》、5 ターン目に《無垢の神/[Innocence Kami](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocence+Kami)》と展開する所へ、修は《大蛇の支援者/[Orochi Sustainer](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Sustainer)》、《桜族の長老/[Sakura-Tribe Elder](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)》と並べ、 4 ターン目に《義理に縛られし者、長雄/[Nagao, Bound by Honor](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nagao%2C+Bound+by+Honor)》をキャストし、続けて《せし郎の息子、そう介/[Sosuke, Son of Seshiro](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sosuke%2C+Son+of+Seshiro)》、《大蛇の卵張り/[Orochi Eggwatcher](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Eggwatcher)》と並べる。
 

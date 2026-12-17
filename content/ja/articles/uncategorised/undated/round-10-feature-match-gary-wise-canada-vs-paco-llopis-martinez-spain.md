@@ -53,7 +53,7 @@ archive_source:
   sha256: 2f518ca16df557b39c8490403a9cfa0ffbe542fdadf06c906a13070b237d3a77
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/616.jpg)*Gary Wise vs. Paco Llopis Martinez*
+![](https://i.ormos.uk/73/3f/733f9c748b4af266e43b00a600fc02ee59bd9c45833962a610096630d2bffdf6.jpg)*Gary Wise vs. Paco Llopis Martinez*
 
 　日本にもファンの多い陽気なカナディアン Gary と地元の剛 Llopis との一戦。
 
@@ -111,7 +111,7 @@ render_recovery: []
 
 　あ、Demise だ。えーProtectionは黒ですね…ビンゴ！？　エスパー！？！？
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/618.jpg)*Gary Wise*
+![](https://i.ormos.uk/29/4f/294f34586472760e8b526d92c165522eba8d82fff6fa957e526ef9703df13697.jpg)*Gary Wise*
 
 　投了した後に会話が興味深い。
 

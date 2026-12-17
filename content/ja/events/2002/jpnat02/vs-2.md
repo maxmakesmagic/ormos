@@ -330,7 +330,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/jpnat02/914.jpg)
+![](https://i.ormos.uk/45/fc/45fc6de7e3fb83fb4a05b1646e24a4ce4e8d7077cae5acc14c2faf92f76d94dd.jpg)
 
 先手東野は手札に 島が 2 枚と《夜景学院の使い魔/Nightscape Familiar》 2 枚あるが、 2 ターン以内に黒マナを引かなければ苦しい展開になってしまうためじっくり考えた後、マリガンを選択。
 
@@ -430,7 +430,7 @@ render_recovery:
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/jpnat02/913.jpg)
+![](https://i.ormos.uk/a5/0c/a50cb87cc111499a09c01357eedb85fa38e5f209f109fad82e9dcc3ed4aa2722.jpg)
 
 先手三津家。今回はお互い土地に恵まれた静かな立ち上がりとなった。
 

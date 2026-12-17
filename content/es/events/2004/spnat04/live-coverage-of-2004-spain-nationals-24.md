@@ -113,7 +113,7 @@ render_recovery:
   - Grimclaw Bats
   occurrences: 78
 ---
-![](http://www.wizards.com/sideboard/images/spnat04/dr3_1.jpg)
+![](https://i.ormos.uk/be/d4/bed425a4a3b632cdb5537afaba549a64854bc6f1ae7a478dd35bfdeef564eafb.jpg)
 
 *MIRRODIN*  
  Skyhunter Patrol sobre Shatter, Great Furnace, Myr Rojo  

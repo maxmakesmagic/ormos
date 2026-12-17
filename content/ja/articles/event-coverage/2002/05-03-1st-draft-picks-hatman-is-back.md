@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnice02/a992.jpg)*Drafting Hatman*　ちょうど一年前ほど時を遡ると、中村聡は日本勢の旗手たるポジションに君臨していた。
+![](https://i.ormos.uk/4d/6f/4d6f06b4ec4f776dec056e3b9f6dc5ffc6f873e57b24650e5a05f20de4ac5fc8.jpg)*Drafting Hatman*　ちょうど一年前ほど時を遡ると、中村聡は日本勢の旗手たるポジションに君臨していた。
 
 　PT 東京準優勝によって藤田剛史が競技者としては頭ひとつ抜け出した存在になっていたものの、やはり黎明期から日本を牽引してきた中村だけは別格だった。そういった意味では、ツアーを遠のいて久しい塚本もまた永遠の"Japanese Legend"である。中村は日本におけるマジックのメディア展開にも大きく貢献した人物であり、海外勢も日本の重鎮として彼を認めていた。Masters に初参戦した日本人こそが"Hatman"であり、過酷な Masters Gateway の関門をはじめて突破したのもまた彼だった。そして、森雅也、岡本尋へと受け継がれていったアジア王座を日本にはじめてもたらしたのも中村聡なのである。
 

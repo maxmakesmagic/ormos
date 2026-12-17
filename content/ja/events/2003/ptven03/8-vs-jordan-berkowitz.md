@@ -285,7 +285,7 @@ render_recovery:
   - Broodhatch Nantuko
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/a888.jpg"><br><i>Jordan Berkowitz</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/bc/07/bc074233f4c83a14850caa32aa3dd9b54ee4aff9be9eb925ade501f3363e243c.jpg"><br><i>Jordan Berkowitz</i></td></tr></tbody></table>
 
 初日を終えて全勝を記録しているのはこの二人の若人だけだ。そして、一般的に初日を無敗で終えたプレイヤーが土曜日の緒戦を白星で飾った場合...それは決勝ラウンド進出がかなり現実味を帯びたものとなる。そう、二人にとってはまさしく正念場といえそうな一戦なのだ。
 
@@ -311,7 +311,7 @@ X=#3の《梢を這うもの/Canopy Crawler》！
 
 ここで《つつき這い虫/Clickslither》と《スカークの探鉱者/Skirk Prospector》を召喚した森田は《這い虫》と《群衆追い》でアタック。現在の《鍛冶》の火力はX=3だから、素直に4点をBerkowitzはスルー。ここまでのライフトータルは森田が9、フェッチランドを使用しているBerkowitzが15となった。コンバットを終え、森田は《プライモック》を《鍛冶》の火力で除去し、その代償としてライフトータルを6まで落としてしまうことになる。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/a890.jpg"><br><i>Masahiko Morita</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ed/dd/eddde0575807f495f6d86c0aded40efe09626832672af1892c8fae5cb74b7c8f.jpg"><br><i>Masahiko Morita</i></td></tr></tbody></table>
 
 続く6ターン目。もちろんBerkowitzの4/4でのアタックを森田が《スカークの探鉱者》でチャンプブロック。そして、Berkowitzは戦闘終了後に《テフラダーム》を召喚してターンを終えた。一方の森田は、《つつき這い虫》と《火花鍛冶》のそれぞれ二体目を召喚し、コンバットステップに突入。2体の《這い虫》+《鍛冶》+《群集追い》がレッドゾーンに送り出さ、Berkowitzは3/2となった《群集追い》を《テフラダーム》でブロックした。これで、ライフトータル上は6対6ということになる。
 

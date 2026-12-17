@@ -37,7 +37,7 @@ archive_source:
   sha256: 2e0ac39115a6ff5d27f9dddfda30a1e340fb2f4bcb3a3e40dd82b7e007f1ee10
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a883.jpg)
+![](https://i.ormos.uk/78/bb/78bb25b1f147caeafc3868f4635f048202a04d7e1d1fffe243149570e3f38a25.jpg)
 
 CMD  
  Player A:星野裕亮  
@@ -64,7 +64,7 @@ A little too sick
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a884.jpg)
+![](https://i.ormos.uk/4d/93/4d9339f9c619955b9ee9d36da675b3c09f5e344c4dd5f2a1ad96296e12e02407.jpg)
 
 先手 Froehlich 。  
  後手の 2 ターン目に、相手から何も出てこない事を良い事に、hate Weaber で攻撃を仕掛けようとするが、 Froehlich の Pinser Spider が行く手を阻む。
@@ -80,7 +80,7 @@ Froehlich 1 - 1 平林
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a885.jpg)
+![](https://i.ormos.uk/73/aa/73aa8c7269c7f979fe655d3ee7d8e6bdfb371625472456454e244a1e5cb9a1b1.jpg)
 
 平林の先手。  
  Phyrexian Infiltrator を 3 ターン目に出す間に Froehlich は Nomadic Elf 、 Might Weaber と呼び、アタックしてきたところを、Infiltrator トリックで、Weaber を除去し、Elf をゲット。  

@@ -44,7 +44,7 @@ archive_source:
   sha256: 112b7622853bf071d84ff29f78a738b52c96d51dd79c53f440738236d7748eac
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a657.jpg)
+![](https://i.ormos.uk/d5/36/d5367b5aca027cd7300fa446f0d60046cadf69352e5c3c753b87a3a078c8f9bc.jpg)
 
 ボスキャラ 2 連戦。  
  Jon Finkel に続き、AlphaBetaUnlimited.com のドン、悪そうなキャラがすっかり定着した Ryan Fuller の赤緑が対戦相手だ。
@@ -60,7 +60,7 @@ render_recovery: []
 
 《狂犬/Mad Dog》、《くすぶり獣/Ember Beast》2 連発、《パーディック山の火猫/Pardic Firecat》2 連発、《凶暴象/Rabid Elephant》とアタッカーに恵まれた Fuller。檜垣にチャンプブロックを強要しつつ、《無謀なる突撃/Reckless Assault》を要所で仕掛けるだけの詰めマジックなのだった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a658.jpg)
+![](https://i.ormos.uk/9c/cb/9ccb58d4197f7d7908cf216c661de168243360731de4e7751b998153d9b43042.jpg)
 
 「いいねえ。こんなドローをMasters でもしてみたいもんだ。」  
  -Ryan Fuller
@@ -76,7 +76,7 @@ render_recovery: []
 
 一方、《天使の壁/Angelic Wall》でなんとか被害を最小限にとどめつつ《セファリッドの斥候/Cephalid Scout》でデッキを掘り進もうというのが檜垣の戦略。なんとか《獣の墓場/Animal Boneyard》を出して赤緑を完封する一撃必殺コンボの完成を目指したのだった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a659.jpg)
+![](https://i.ormos.uk/a2/34/a2340963682544ec1da348109d693ccbb1632ca01189bbda7afef683e9d44493.jpg)
 
 ...目指したのだったが、皮肉にも《ドルイドの抒情詩人/Druid Lyrist》をトップデッキされ、しかも召喚酔いが解けた直後のライブラリートップに《操作室/Chamber of Manipulation》が乗っかっているという有様。すべてが Fuller にオイシすぎるストーリーラインなのだ。
 

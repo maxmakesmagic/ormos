@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/942.jpg)
+![](https://i.ormos.uk/89/15/8915937bef1fb18a70ec187e9389a795a47581b807a007728d0ed4ae96ad4fc9.jpg)
 
 本日の最終戦は台湾の Tobey 対、今年のデュエリストインビテーショナルにも招待された、日本最強の呼び声も高い、藤田との対決。  
  藤田はこの一日を通して自分のシールドデッキへの不運を嘆いており、ここで負ければ 2 日目の目のない所まで落ちてしまった。  
@@ -69,7 +69,7 @@ Tobey 1 - 0 藤田
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/943.jpg)
+![](https://i.ormos.uk/b8/30/b830484c98e76e4517387c8d39424779bf14d1ef5f10a64279df08ba5035dd8e.jpg)
 
 藤田先手、序盤に平地が 2 枚続き、先ほどの藤田の展開から見て、相当つらいのであろう。  
  その予感は当り、藤田は 3 ターン目に土地を置くことはなかった。

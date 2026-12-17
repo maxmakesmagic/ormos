@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Draft%203%20Saito.jpg)*プロツアー・チャールストン王者、斉藤 友晴*
+![](https://i.ormos.uk/51/a2/51a208e1cdf0baee797a2f51a166306eb1ec13ad3906277130dd9673bf938964.jpg)*プロツアー・チャールストン王者、斉藤 友晴*
 
 予選2日目への切符をかけた第一関門、2回のブースタードラフトを終えて6連勝を記録したプレイヤーはわずかに6人。そこには今季のプロツアーで優勝を飾っている2人のチャンピオンの名前もリストアップされている。
 
@@ -296,7 +296,7 @@ render_recovery:
 
 **■3rd Draft －Pack 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob06/Draft%203%20Saito%201.jpg)*開封！*
+![](https://i.ormos.uk/48/f6/48f6c35fc8ec54e32be5b154c3d4cb2e275fe3b3f4d8344679eff78fbd92463a.jpg)*開封！*
 
 1.《ヴェズーヴァの多相の戦士/[Vesuvan Shapeshifter](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter)》  
  2.《鋸刃の矢/[Serrated Arrows](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serrated+Arrows)》  
@@ -328,7 +328,7 @@ render_recovery:
 
 **■3rd Draft －Pack 2**
 
-![Call of the Herd](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+of+the+Herd)
+![Call of the Herd](https://i.ormos.uk/e5/7a/e57afb2e089a41e99b656eb1f17cea8ce6ad66831d626e53aea2f6fc0d42eb09.jpg)
 
 1.《獣群の呼び声/[Call of the Herd](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Call+of+the+Herd)》  
  2.《不安定性突然変異/[Unstable Mutation](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unstable+Mutation)》  
@@ -351,7 +351,7 @@ render_recovery:
 
 **■3rd Draft －Pack 3**
 
-![Errant Ephemeron](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Errant+Ephemeron)
+![Errant Ephemeron](https://i.ormos.uk/2c/d8/2cd80c001c3b311f67f296664f8c13ff249dd1b752d43ef5767e2430fc7deabf.jpg)
 
 1.《遍歴のカゲロウ獣/[Errant Ephemeron](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Errant+Ephemeron)》  
  2.《裂け目翼の雲間を泳ぐもの/[Riftwing Cloudskate](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftwing+Cloudskate)》  

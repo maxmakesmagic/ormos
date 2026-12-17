@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *por Alejandro Raggio* 
 
-Este jugador de 18 años, que recién termino el colegio secundario, es uno los buenos jugadores de Latinoamerica, ubicado primero en los rankings de Chile con un puntaje de 1840 para Limited y 1890 para Constructed.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPba00/922.jpg)
+Este jugador de 18 años, que recién termino el colegio secundario, es uno los buenos jugadores de Latinoamerica, ubicado primero en los rankings de Chile con un puntaje de 1840 para Limited y 1890 para Constructed.![](https://i.ormos.uk/d7/fe/d7fe3e76298a7671a622b6833bef20def89571b887e419d74d5d26471cfe48db.jpg)
 
 Jugó en varios torneos importantes, pero solo estuvo entre los primeros en el Torneo Latinoamericano 2000, donde termino segundo, llevándose un premio de $7000. 
 

@@ -68,7 +68,7 @@ render_recovery:
   - Pyroclasm
   occurrences: 11
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm1_1.jpg) Il primo turno dei Nazionali 2004 ci regala un interessante Feature Match tra il campione italiano 2002 Stefano Fiore (Roma) e Claudio Negrini, il Coach, noto deckbuilder di Bologna e forte giocatore con numerose partecipazioni ai Pro-Tour.
+![](https://i.ormos.uk/b0/7b/b07b4f523248e91d1600b12d82f495c9fe0487c1c507b28a12d061b618eae23a.jpg) Il primo turno dei Nazionali 2004 ci regala un interessante Feature Match tra il campione italiano 2002 Stefano Fiore (Roma) e Claudio Negrini, il Coach, noto deckbuilder di Bologna e forte giocatore con numerose partecipazioni ai Pro-Tour.
 
 Fiore gioca March of the Machine (MoM), un mazzo di controllo bianco blu, con una combo in grado di privare l'avversario del mana, grazie all'interazione di MoM e Mycosinth Lattice.  
  Il Coach gioca Elf and Nail, mazzo scelto da molti per la giornata di oggi.
@@ -77,7 +77,7 @@ Prima Partita - Fiore vince il sorteggio e decide di iniziare, il coach prende u
  Dopo tre turni di preparazione al quarto scendono gli incantesimi chiave dei mazzi: Vernal Bloom e March of the Machine.  
  Pochi turni dopo la svolta: Fiore decide di tapparsi per pescare 3 carte con Concentrate, lasciandosi solo un mana bianco e uno blu liberi. Negrini coglie l'occasione per risolvere un Tooth and Nail con entwine mettendo in gioco un Darksteel Colossus e Kamahl, Fist of Krosa, che il turno dopo gli regalano la vittoria.
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm1_2.jpg)
+![](https://i.ormos.uk/46/d9/46d966bba0b865da738ed69244a8702f9a9b76631e7c3bf8b4e21f18331f9596.jpg)
 
 Seconda Partita - Entrambi i giocatori tengono la mano iniziale. Il Coach inizia subito ad abusare del suo Skullclamp, pescando moltissime carte. Fiore può solo guardare e guardare qualche carta in piu' per il Thirst for Knowledge.  
  Come nella partita precedente al quarto turno scendono MoM e Vernal Bloom.  

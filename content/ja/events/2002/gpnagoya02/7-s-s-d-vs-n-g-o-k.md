@@ -125,7 +125,7 @@ render_recovery:
   - Narcissism
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpnagoya02/a966.jpg)A : 窪内直樹(青緑) vs. 長岡崇之(青緑タッチ白)  
+![](https://i.ormos.uk/92/fc/92fc630d61af87fe499d187a2f077cf0b721933c090aa5cb48c58654447dea25.jpg)A : 窪内直樹(青緑) vs. 長岡崇之(青緑タッチ白)  
  B : 中村修平(赤黒) vs. 藤田剛史(白赤タッチ青)  
  C : 今井公雄(白青) vs. 東野将幸(赤黒)
 
@@ -145,7 +145,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpnagoya02/a965.jpg)
+![](https://i.ormos.uk/c5/93/c593c73319534da7fa216be769108009e701eb9d2e7e37d5cace8950f8e3a4ef.jpg)
 
 　先手の藤田は 3 ターン目に出した《尊い癒し手/Hallowed Healer》が除去去れずに生き残った事が幸運と、そのまま《祝福された語り部/Blessed Orator》、《正義の巡礼者/Pilgrim of Justice》と赤黒に対して非常に固い戦線を築き上げたところで、中村は 4 ターン目まで何も行動できていない。
 

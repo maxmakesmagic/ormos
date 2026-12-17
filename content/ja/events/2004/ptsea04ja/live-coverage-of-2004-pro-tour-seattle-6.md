@@ -349,7 +349,7 @@ render_recovery:
   - Nim Shambler
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptsea04/jafm7_1.jpg)
+![](https://i.ormos.uk/55/0f/550f1ca418dfeade8a1d96261128a95728c204cc3bb7ef302ebe861521d7d3ca.jpg)
 
 初日を全勝という最高の形で折り返したのが日本の「S.A.I.」。
 
@@ -383,7 +383,7 @@ render_recovery:
 
 そして、対するCuneoはチームCMUのお家芸である赤白ビートダウン。《星界の幼生/Cosmic Larva》や《溶鉱炉の脈動/Pulse of the Forge》がはたして火をふいてしまうかどうかが気になるところだ。
 
-![](https://www.wizards.com/sideboard/images/ptsea04/jafm7_2.jpg)
+![](https://i.ormos.uk/37/22/37224385819833c2084dee0987fc3239233620852b04fa9d2dcaf9ff9e97d62c.jpg)
 
 **Matchup C**:有田 vs. Wise
 
@@ -411,7 +411,7 @@ render_recovery:
 
 **志村 1-0 Eugene Harvey** 
 
-![](https://www.wizards.com/sideboard/images/ptsea04/jafm7_3.jpg)
+![](https://i.ormos.uk/c3/f3/c3f36532462eb7368f326559bfcc36ac06c88a3965fd7c570bc1d1dbb296a84e.jpg)
 
 一方その頃、中央の席でAndrew Cuneoと対峙した射場本は圧倒的な強さを見せ付けていた。
 
@@ -435,7 +435,7 @@ Harveyは4ターン目に《大笑いのインプ/Cackling Imp》を展開して
 
 Harveyは5ターン目に《インプ》と《肉体を継ぐ者》でアタック宣言。志村は《粗石の魔道士》で《肉体を継ぐ者》との相打ちを打診するが、Harveyは《電結の混種/Arcbound Hybrid》をディスカードしてこの戦闘で一方的な勝利をおさめることを望んだ。その戦闘終了後にHarveyは航空戦の追加戦力として《ニューロックの神童/Neurok Prodigy》を召喚。しかし、続くターンに志村が《インプ》を《残響する衰微/Echoing Decay》で除去しつつ《屍賊の模造品/Nim Replica》を召喚し、戦況は一方的なものにはならない。
 
-![](https://www.wizards.com/sideboard/images/ptsea04/jafm7_4.jpg)
+![](https://i.ormos.uk/9f/c0/9fc06d7cc87f05826233cb621c0431718a0c952b4c91aa589cb9089785385755.jpg)
 
 なんとかここでビートダウンを継続したいEugene Harveyは《襲い掛かる恐怖/Fill with Fright》をここでキャスト。志村はここで自分の4枚のハンドのなかからどれをディスカードすべきかを長く考え込むことになった。
 

@@ -205,7 +205,7 @@ render_recovery:
   - Searing Flesh
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a987.jpg"><br><i>鹿島彰浩</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d3/88/d3886faa60c796e7e03764f587e11a52545644d3dd602cf22d90ce5e6463985a.jpg"><br><i>鹿島彰浩</i></td></tr></tbody></table>
 
 　Venice Top 8 プレイヤー鹿島がいよいよ出陣。彼のデッキ構築内容については、別記事で取り上げているのでそちらを参照下さい。
 
@@ -251,7 +251,7 @@ render_recovery:
 
 　「色変わってるし（笑）」
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a986.jpg"><br><i>中村裕輔</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1b/ae/1baeffbd1d993abf6861290597904fb67e5fa60ef60c5c1d45d431139eea8d51.jpg"><br><i>中村裕輔</i></td></tr></tbody></table>
 
 　場慣れレベルは確実に上がっている鹿島。これをゲーム内容にも反映させたいところだが...。
 

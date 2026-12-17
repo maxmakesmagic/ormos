@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *por Sideboard Staff* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBA00/879.jpg)
+![](https://i.ormos.uk/f7/fd/f7fd0611ed88582f6eea46c1c65c5f5cfffe54c06d75f1a8c50f7520dcfc4828.jpg)
 
 El primer juego el Winie de Emanuel fue implacable, y aunque el Turbo Black Jack de Hugo solo necesita de pocas cartas para hacer el combo, sin mná esta maniatado; las Guardianas del Alma y los Soltari Priest atacaron cada turno, llevando a este juego a un pronto final. 
 

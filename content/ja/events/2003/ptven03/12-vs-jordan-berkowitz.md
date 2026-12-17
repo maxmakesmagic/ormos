@@ -378,7 +378,7 @@ render_recovery:
 
 《爆発的植生/Explosive Vegetation》によって第4ターンにして![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)とマナベースを整備し、続く5ターン目には《悪辣な精霊シルヴォス/Silvos, Rogue Elemental》を悠々と召喚。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/a835.jpg"><br><i>Jordan Berkowitz</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/06/47/0647bfbd623bdf4678b65e6db42b0313ba3692cb33278517941375069d3bd2bc.jpg"><br><i>Jordan Berkowitz</i></td></tr></tbody></table>
 
 Berkowitzが対抗して《テフラダーム/Tephraderm》と《貪欲なるベイロス/Ravenous Baloth》を戦線に送り込んできたのを確認して、第8ターンに《アクローマの復讐/Akroma's Vengeance》でこれを一掃し、もちろん《シルヴォス》だけが悪辣に生き延びている。
 

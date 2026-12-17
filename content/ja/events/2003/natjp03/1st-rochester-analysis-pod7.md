@@ -1005,7 +1005,7 @@ render_recovery:
   - Death's-Head Buzzard
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/natjp03/a983.jpg)今年の日本選手権は初日スタンダード３ラウンド終了後にロチェスターが行われる。つまり、例年と違い少なくともスタンダードでは同レベルのプレイヤー同士がリミテッドで卓を囲むことになるのだ。
+![](https://i.ormos.uk/e8/c1/e8c1cfb2b15e566438eee99c8e33bf6411234c456d31d35f74028aaa7ad2060a.jpg)今年の日本選手権は初日スタンダード３ラウンド終了後にロチェスターが行われる。つまり、例年と違い少なくともスタンダードでは同レベルのプレイヤー同士がリミテッドで卓を囲むことになるのだ。
 
 真木・東野・藤田（修）。日本を代表するプレイヤーが同じ卓についた。  
  練習段階で青白で行くと表明していた真木のドラフトはどうなるのか？  
@@ -1059,7 +1059,7 @@ render_recovery:
 
 畠は上のプレイヤーと協調すべく、赤か黒のカードを取りたい所だったが、黒に丁度良いカードが無いために《焦熱の火猫/Blistering Firecat》で赤緑に。
 
-![](https://www.wizards.com/sideboard/images/natjp03/a980.jpg)
+![](https://i.ormos.uk/cd/8a/cd8a621a64df8160173623dc968cc78e4728e8e576ab582e0e4f6dc5764288cc.jpg)
 
 藤野はあくまで点数重視。《急降下爆撃兵/Dive Bomber》で緑白になるよりはと《アヴァラックス/Avarax》をとって上との抗争を予感させる。
 

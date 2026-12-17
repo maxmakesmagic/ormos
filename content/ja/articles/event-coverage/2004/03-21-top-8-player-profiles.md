@@ -44,7 +44,7 @@ archive_source:
   sha256: 9f0ddc7b1092ea6f7e00c5017ba2f99e501bef8c1adc27449338fc1c3ec00911
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen04/okamoto.jpg)
+![](https://i.ormos.uk/67/6f/676fb8f52e8c16d6ab1039b0158481a8bca4308ee83228e8df2eedc9fd05e81e.jpg)
 
 ### 岡本 尋
 
@@ -56,7 +56,7 @@ render_recovery: []
 
 マジック以外の趣味：食べ歩き。映画鑑賞。旅行。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen04/sasaki.jpg)
+![](https://i.ormos.uk/8b/01/8b018cb5656d4ef019da73832fba14145d4c559837209e56a9c43f7a98f9e7c7.jpg)
 
 ### 佐々木 裕介
 
@@ -68,7 +68,7 @@ render_recovery: []
 
 マジック以外の趣味：麻雀。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen04/shimura.jpg)
+![](https://i.ormos.uk/21/05/21058a72369598a5cb742a930d4b72e580842c029ebd546400d4250cd2fcc211.jpg)
 
 ### 志村 一郎
 
@@ -80,7 +80,7 @@ render_recovery: []
 
 マジック以外の趣味：バスケットボール。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen04/ruel.jpg)
+![](https://i.ormos.uk/07/6b/076b6b89352d2f4366d152a740861404ffa7b9ff3585595c5981461c659274c6.jpg)
 
 ### Antoine Ruel
 
@@ -90,7 +90,7 @@ render_recovery: []
 
 マジック以外の趣味：マジックオンライン（大真面目に「これはマジック外だ！」と力説）、日本の漫画
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen04/yasutomi.jpg)
+![](https://i.ormos.uk/10/4d/104d31ebbce74efbc2b0df972da2612d3da0fa325c9d8bdcbd50a20943e24990.jpg)
 
 ### 安富 浩人
 
@@ -100,7 +100,7 @@ render_recovery: []
 
 マジック以外の趣味：麻雀
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen04/yamanaka.jpg)
+![](https://i.ormos.uk/79/4d/794dda67908a369fe38f8f0b487008d9fa819fabdc5c59bd6f9d060576d970c7.jpg)
 
 ### 山中 稔久
 
@@ -110,7 +110,7 @@ render_recovery: []
 
 マジック以外の趣味：競馬
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen04/sogabe.jpg)
+![](https://i.ormos.uk/1b/12/1b125725aa2ca969e992817f0435ab0bc63b701c7b4910d1adbb58bfc9aa0532.jpg)
 
 ### 曽我部 一平
 
@@ -122,7 +122,7 @@ render_recovery: []
 
 マジック以外の趣味：麻雀
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen04/morita.jpg)
+![](https://i.ormos.uk/ec/28/ec28439f4bba84c237b3c177cf24e3f3ccd7d0b671b3338ac9b5d195ff6d4710.jpg)
 
 ### 森田 雅彦
 

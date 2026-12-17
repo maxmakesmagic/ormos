@@ -46,7 +46,7 @@ render_recovery: []
 ---
 [Top 4 Teams Profile](https://web.archive.org/web/20050109000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gposaka05ja/t4profs)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/jsf4.jpg)*森 vs. 津村*
+![](https://i.ormos.uk/8a/19/8a193342e6414e8048cb8eaf8257e67bb0e26823c495c898071bf8b8c7c19ed5.jpg)*森 vs. 津村*
 
 **One Spin**  
 **Player A** ：斉藤 友晴：The Finals優勝。  
@@ -110,7 +110,7 @@ render_recovery: []
 
 その後4ターンほど両者ともにドローゴーが続いて、森田側にようやく新たなアタッカーである《百爪の神/[Hundred-Talon Kami](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundred-Talon+Kami)》が登場する。
 
-※ ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/jsf5.jpg)*斉藤 vs. 黒田* ※
+※ ![](https://i.ormos.uk/d3/ec/d3ec723eaa9303af3a97c020780984a414d81d27590e550caf0f29f8e745fd8c.jpg)*斉藤 vs. 黒田* ※
 
 そこからようやく鍛冶も動き始め、《返礼/[Reciprocate](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reciprocate)》されるのは分かっているが、とりあえず《樫族の肉裂き/[Kashi-Tribe Reaver](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kashi-Tribe+Reaver)》でアタック。《桜族の長老/[Sakura-Tribe Elder](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)》を追加してエンドを宣言すると、当然《返礼/[Reciprocate](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reciprocate)》が《樫族の肉裂き/[Kashi-Tribe Reaver](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kashi-Tribe+Reaver)》にキャストされた。
 
@@ -152,7 +152,7 @@ render_recovery: []
 
 流れが切れたのか、鍛冶の回りもイマイチで7ターン目まで殴られる一方。《蔦の神/[Vine Kami](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vine+Kami)》で出て地上は落ち着いたが飛行は止まらない。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/jsf6.jpg)*鍛冶 vs.　森田*
+![](https://i.ormos.uk/58/75/58757178d4df66b884763221a67b83eeec457bf39991743421d3cd371884e0a7.jpg)*鍛冶 vs.　森田*
 
 なんとか除去を引きたい鍛冶が次のターンに引いてきたのは、待望とも言える《半弓/[Hankyu](https://web.archive.org/web/20050109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hankyu)》。土地は毎ターンセットしているために、マナは潤沢にある鍛冶。手間隙がかかるものの、恒久的なクリーチャー除去を手に入れた。
 

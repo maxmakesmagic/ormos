@@ -371,7 +371,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a986.jpg">&#10;        <i>桧垣貴生</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/63/9d/639d64a6de8c08bd969ae6577733452e46fdb587827460699f9117062aaff48b.jpg">&#10;        <i>桧垣貴生</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　黒を強く意識した WG Beatdown を駆使する原田と、オーソドックスな UG Madness をプレイする桧垣。
 
@@ -409,7 +409,7 @@ render_recovery:
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a987.jpg">&#10;        <i>原田洋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/10/e5/10e5e25ed25c11ff659ac38edb6d7e1bd93c791ab52e299d995ed2b02504b562.jpg">&#10;        <i>原田洋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　 3 本目、《島/Island》一枚のみの手で始めた桧垣は《入念な研究/Careful Study》、《行き詰まり/Standstill》で一気に事故を解消し、《アクアミーバ》、《尊大なワーム》で攻撃を始め、攻撃時に常にスイッチをする《アクアミーバ》から零れてくるカードは《不可思議》。
 

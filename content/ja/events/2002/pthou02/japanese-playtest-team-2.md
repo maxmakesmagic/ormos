@@ -813,7 +813,7 @@ render_recovery:
   - Seal of Removal
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/pthou02/a556.jpg">&#10;        <i>岡本尋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/5b/b1/5bb11aec979f4a485405af433dcb347b1e4f5b6bc3e0dd576bacd9d132fa48aa.jpg">&#10;        <i>岡本尋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　Ken Krouner の [Pro Tour Houston : Preview](https://web.archive.org/web/20090604063310/https://www.wizards.com/Magic/Magazine/Article.aspx?x=x=sideboard/feature/20021105b)（翻訳版掲載予定）は非常に興味深い試みだったといえるだろう。正直なところ、現在の構築シーンにおけるもっとも重要な要素のひとつがこのPlaytest Teamであるわけであり、「チームから成功者を出そう！」･･･というのが現在の構築戦の目標ラインなのである。そう、個人競技とはいいながらも、もはやこれは団体競技であり、政治的な駆け引きなども日常茶飯事なのである。
 
@@ -984,7 +984,7 @@ Pro Tour Bostonでも堂々の首位をおさめたFireball。藤田剛史の参
 
 **■Hatmans** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/pthou02/a535.jpg">&#10;        <i>中村聡 a.k.a. Hatman</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/ed/25/ed25142cddfbed215939041f39da1fa0d80ccefe0b4e5d99745c56eec9679695.jpg">&#10;        <i>中村聡 a.k.a. Hatman</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　世界の"Hatman"、中村聡はその面倒見のよさで知られる日本ツアーの元締めである。今回も多くの初出場者、地方勢が中村の世話になっているという。もちろん、調整段階ではそれぞれが独自のデッキを練り上げている例が多いわけだが、このグループはそれぞれが最終調整のパートナーとして相互扶助しあっているわけである。たしかに、厳密な意味でのチームではないわけだが、それに準ずる集団であることは間違いない。
 
@@ -1086,7 +1086,7 @@ Pro Tour Bostonでも堂々の首位をおさめたFireball。藤田剛史の参
 
 **■Hato Beam** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/pthou02/a536.jpg">&#10;        <i>檜垣貴生</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/61/68/6168d82517ccf011b5886c6bd2bb142dadbcbd9825027dc6e71cacc4d2354fe7.jpg">&#10;        <i>檜垣貴生</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　Bostonで見事初日突破を果たしたTeam Hato Beamからは大礒正嗣と檜垣貴生がエントリー。ちなみに、上野一樹はPTQ決勝ラウンドまで二回勝ち残っているのだが、ともに涙を呑まされてしまったのだとか。彼らは「青茶」というよりは「Turbo Upheaval」ともいうべきデッキを持ち込んでおり、
 

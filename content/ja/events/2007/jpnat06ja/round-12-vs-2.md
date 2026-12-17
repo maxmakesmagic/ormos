@@ -413,7 +413,7 @@ render_recovery:
 
 ジッと待ってドローゴーを繰り返す三田村。八十岡が出した《闇の腹心/Dark Confidant》は《電解/Electrolyze》。手札を抱えてプレッシャーをかける三田村だが、トロンが揃わずに2アクション以上の展開が出来ない。その間に八十岡は2枚の《ファイレクシアの鉄足/Phyrexian Ironfoot》で攻撃に転じており、三田村は時間制限をかけられた。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R12_Mitamura.jpg">&#10;      <i>プロツアーチャールストンでベスト4、三田村 和弥</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/58/66/5866e87a0ee175339508cd6d4fad52803cb5caf2ae3027541faa6407ac636819.jpg">&#10;      <i>プロツアーチャールストンでベスト4、三田村 和弥</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 しかし、ついに最後のウルザ地形である《ウルザの鉱山/Urza's Mine》が揃った事で、三田村は反撃に転じる。《連絡/Tidings》をカウンターされるも、《潮の星、京河/Keiga, the Tide Star》に対しての《巻き直し/Rewind》で自身の《潮の星、京河》を対象に《差し戻し/Remand》するなど、マナの差を見せ付けて繊細かつ豪快に動き続ける。
 

@@ -638,7 +638,7 @@ render_recovery:
 
 二日目に生き残った3チームの日本人たちが続々と会場に戻ってきた。そんな中で、日本のプロプレイヤーの次代を担う人材たちと期待されている**「One Spin」**に私はロチェスター戦略を尋ねてみることにした。金曜日の戦いで、**Kai Budde**（ドイツ）、**Murray Evans**（カナダ）、**Antonio De Rosa**（アメリカ）、**Eugene Harvey**（アメリカ）といったビッグネームたちと彼らは戦って、そして勝ち抜いてきているのだ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptatl05/jb_onespin.jpg">&#10;      <i> One Spin、左から鍛冶 友浩、津村 健志、斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/0c/83/0c83cea1614bda8156a5904a58f46f69d6b8dd2cf8f7be41aea1e69be2533fda.jpg">&#10;      <i> One Spin、左から鍛冶 友浩、津村 健志、斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 残念ながら**津村 健志**（広島）はまだ会場に来ていなかったが、その津村が北米遠征しているあいだに日本で神河ブロックを研究していたという埼玉勢コンビ――**斉藤 友晴**と**鍛冶 友浩**――から貴重な話を聞かせてもらった。はたして、**神河謀叛**がはいったチーム・フォーマットを彼らはどのように料理するのだろうか。
 
@@ -710,7 +710,7 @@ render_recovery:
 
 ### Player C Match: 森田 雅彦（白黒） vs. Kamiel Cornelissen（白青）
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptatl05/jb_pon.jpg">&#10;      <i>初日でポン、手前から森田 雅彦、森勝洋、大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/94/c0/94c0e908cbdf9eb55e6186ce370af06e1ebc4bf706ea704485431c4c46ae6687.jpg">&#10;      <i>初日でポン、手前から森田 雅彦、森勝洋、大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **中村 修平**のアドバイスに従って、C卓のゴージャス対決に着目してみよう。
 
@@ -746,7 +746,7 @@ render_recovery:
 
 どうしたものかと森田の手札をのぞいて見たら、そこにはバウンスされたぶんとあわせて2枚の《百爪の神/Hundred-Talon Kami》と「黒バク」こと《骨鬣の獏/Skullmane Baku》といった5マナ圏のカードばかりだ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptatl05/jb_kc.jpg">&#10;      <i>チーム名のもとになったブランドのTシャツに身を包むKamiel Cornelissen </i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/17/31/173197d72d2d4fc6b660f76f33c7b82c862c43f82b8fb7b3844a95a5ec3ed5ab.jpg">&#10;      <i>チーム名のもとになったブランドのTシャツに身を包むKamiel Cornelissen </i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 そして、対する**Kamiel Cornelissen**はご丁寧に《密の反抗/Hisoka's Defiance》というカウンター呪文まで握っていて、マナをしっかりと残しながら盤面に《古の法の神/Kami of Ancient Law》を呼び出してくる始末だ。
 
@@ -764,27 +764,27 @@ render_recovery:
 
     *by Keita Mori*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/ptatl05/jb_site.jpg">&#10;        <i>今回のイベント会場となった、ジョージア州アトランタのガレリア・センター</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/39/d0/39d092985ca39b461bf08d4f993bdd0c9794d138659a138f1a6fee7295c35b2e.jpg">&#10;        <i>今回のイベント会場となった、ジョージア州アトランタのガレリア・センター</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/ptatl05/jb_lounge.jpg">&#10;        <i>名古屋から実施されているプロツアーラウンジ・サービス。今回も軽食や飲み物、高速回線に接続されたインターネット環境、大きなソファといった設備が整った特設エリアとしてプレイヤーたちを迎えている。</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/89/cd/89cd4905595287d044f642ef64c5b0e3d4ba2dc305a0f18bd259716168a07351.jpg">&#10;        <i>名古屋から実施されているプロツアーラウンジ・サービス。今回も軽食や飲み物、高速回線に接続されたインターネット環境、大きなソファといった設備が整った特設エリアとしてプレイヤーたちを迎えている。</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/ptatl05/jb_gametable.jpg">&#10;        <i>今大会のラウンジにはビリヤード台が新設されていて、これがなかなか好評のようだ。</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/9a/9e/9a9e5f65ee21338d158af7c4e9d21689554038d57c353f0885ce8d7d03fbe249.jpg">&#10;        <i>今大会のラウンジにはビリヤード台が新設されていて、これがなかなか好評のようだ。</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/ptatl05/jb_pizza.jpg">&#10;        <i>プレイヤーたちを一番喜ばせたのが、今回からケータリングサービスに暖かいピザを提供されるようになったことだ。間違いなく、ラウンドの合間に気軽にラウンジに立ち寄るプレイヤーたちは名古屋よりも増えたようだ。</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/e1/f0/e1f00669d56d27d40e0248afe9434dff538a623ff0d7cb1048a84a5cd4dc797c.jpg">&#10;        <i>プレイヤーたちを一番喜ばせたのが、今回からケータリングサービスに暖かいピザを提供されるようになったことだ。間違いなく、ラウンドの合間に気軽にラウンジに立ち寄るプレイヤーたちは名古屋よりも増えたようだ。</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
   
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/ptatl05/jb_scoreboard.jpg">&#10;        <i>観客にもイベントの進行状況が一目瞭然。ここで掲載したスコアボードは初日が終了した時点のものだ。</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/e0/ab/e0abb0f01b480bb6ea46b8f77717ef0ffd77bfed017bd25ad43327b47ffd4f0f.jpg">&#10;        <i>観客にもイベントの進行状況が一目瞭然。ここで掲載したスコアボードは初日が終了した時点のものだ。</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
   
@@ -796,7 +796,7 @@ render_recovery:
 
 二日目に勝ち残った三つの日本チームは揃って第7回戦を白星で飾ることになった。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptatl05/jb_komuro.jpg">&#10;      <i> Gatas Brilhantesの小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/f2/6a/f26abf7b63b9f72ce401af458cfe48564963b1e6ce41e6e59bae8cca0ee84d88.jpg">&#10;      <i> Gatas Brilhantesの小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 本日の最初のBlogで**「One Spin」**を、先ほどの第7回戦では**「初日でポン」**を取り上げたので、この第8回戦では残る**「Gatas Brilhantes」**を紹介しよう。
 
@@ -856,7 +856,7 @@ render_recovery:
 
 もちろん、それだけの大人数が毎回同じテーブルについていたというわけではなく、数箇所に分かれての練習会というのが多かったようだ。たとえば、PTQ会場に集まって、ツアー参戦権を持ったものたちが集まって練習はじめるとか、場合によっては誰かの自宅に集合することもあったようだ。また、石田は仕事の関係で週末にしか参加できない場合がほとんどだったという。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptatl05/jb_itaru.jpg">&#10;      <i>石田 格</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/fe/ca/feca60ce6304fdff500de701f502546df06fbdaab4b39149074273652be60a0b.jpg">&#10;      <i>石田 格</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 「でも、うちのチーム（**「Stardust Boys」浅原 晃**、**大澤 拓也**、**八十岡 翔太**）なんかは権利取ったのも遅かったし、格さんにはかなり教えてもらった感じがしますよ。いつもこのメンバーでっていうのはなかったですけど、今は関東に（トーナメント・マジックに対する）やる気が多いのが集まってますから、チーム戦なんて練習できる環境があるだけでも恵まれてるとは思いますけどね。格さんとかがいてくれるんで、ホント底上げされてきた感じですね」と**八十岡 翔太**。
 
@@ -876,7 +876,7 @@ render_recovery:
 
 り、順位表では第2位。最終ラウンドを前にして、いわゆる「勝てばベスト4進出確定」という2チームがマッチアップされたのだ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptatl05/jb6_1.jpg">&#10;      <i> LES BALTRINGUES DE LUDIPI </i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/27/63/2763a3809ca7979a488f573363b067229370d298d81d531f9a4af3be33fc2346.jpg">&#10;      <i> LES BALTRINGUES DE LUDIPI </i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ちなみに**、「LES BALTRINGUES DE LUDIPI」**はここまでを8勝1分であるため、すでに「引き分けても決勝ラウンド進出」という状態である。当然**「One Spin」**にIntentional Drawを申し込んできたのだが、日本勢は固い意思でこれを断った。
 
@@ -918,7 +918,7 @@ Nicolasはそこから《深遠の覗き見/Peer Through Depths》→《深遠�
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptatl05/jb6_2.jpg">&#10;      <i>One Spin</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/7c/7f/7c7fdd9050f5eb7aad18883a711263f38434ab56b16a77c742fad1a484d2d0c1.jpg">&#10;      <i>One Spin</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ここでNicolasが後手を選んできたため、津村は3本連続しての先攻スタートとなった。そして、2ターン目と3ターン目に《浮き夢のずべら/Floating-Dream Zubera》を、4ターン目には《空民の鏡守り/Soratami Mirror-Guard》を召喚するというスタートを迎えた。
 
@@ -948,7 +948,7 @@ Nicolasはそこから《深遠の覗き見/Peer Through Depths》→《深遠�
 
 ### Player B: 津村 健志（青白） vs. Roel Heeswijk（黒白）
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptatl05/jb_r11.jpg">&#10;      <i>「One Spin」の津村 健志（左）はチームの運命をかけた戦いに挑む。</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c6/70/c670a24d84a05241374c58af042759319a9d3a2a2054db0b40373711984d914b.jpg">&#10;      <i>「One Spin」の津村 健志（左）はチームの運命をかけた戦いに挑む。</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 A席の**鍛冶 友浩**が敗れ、C席の**斉藤 友晴**が勝利し、このB席はここまで1勝1敗。
 

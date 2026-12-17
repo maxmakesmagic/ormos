@@ -1199,7 +1199,7 @@ render_recovery:
   - 《占骨術/Skeletal Scrying》
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/euro03/a832.jpg) 各国選手権も終わり、いよいよ投入されたスカージ。
+![](https://i.ormos.uk/4f/71/4f71b3db50c1bcce5c50414134579b86c78132195b26abbaa6eb4efbe24d2c4d.jpg) 各国選手権も終わり、いよいよ投入されたスカージ。
 
 世界選手権では第 8 版が使用されるということもあり、この結果がそれほど重要というわけではありませんが、それでも最新のエキスパンションであるスカージがどう使われるかという点では注目されました。
 

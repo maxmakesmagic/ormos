@@ -37,7 +37,7 @@ archive_source:
   sha256: 010db487eb9744a4e28cbe4d6f0b3f4e3909815d2f7adf5c5fb9ff325f72cc0a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/868.jpg)
+![](https://i.ormos.uk/3a/21/3a21d494503fe7102f477fdb240bbcefd02c4b1c10188d38d7d5868b8a0025d0.jpg)
 
 これに勝てばいよいよ決勝、気合の入る対戦である。両者共に緑主体の多色デッキであり、山田屋のとんでもないクリーチャー陣を Olivier が《 Cultural Exchange / 文化交流 》で奪い取れるか、そこに注目したいところだ｡
 
@@ -45,12 +45,12 @@ render_recovery: []
 
 先手の山田屋は土地 5 枚に《 Chatter of the Squirrel / リスのお喋り 》、《 Shelter / 避難 》と言うまずまずの手札でスタート。一方 Olivier はマリガン後に《 Diligent Farmhand / 精励する農場労働者 》とともに《 Zombie Assassin / ゾンビの暗殺者 》などのクリーチャーをかかえてひとまず安心のスタートとなった｡  
  リストークンは《 Diligent Farmhand / 精励する農場労働者 》と相打ちになり、序盤のクリーチャーはひとまず全滅、中盤の中～大型クリーチャーが現れ始める｡  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/869.jpg) 山田屋が《 Ivy Elemental / キヅタの精霊 》を 4 / 4 で召喚、これを Olivier は《 Krosan Archer / クローサの射手 》と《 Zombie Assassin / ゾンビの暗殺者 》でダブルブロック｡《 Second Thoughts / 考え直し 》でうまく山田屋の《 Shelter / 避難 》を誘い出してからゾンビで葬った｡そのあと山田屋の場には《 Cephalid Scout / セファリッドの斥候 》、《 Shelter / 避難 》を拾った《 Scrivener / 公証人 》が、 Olivier の場には《 Rabid Elephant / 凶暴象 》と《 Krosan Archer / クローサの射手 》が並ぶことになる｡ここへ飛び込もうとした《 Aboshan， Cephalid Emperor / セファリッドの皇帝アボシャン 》は待ち構えていたように《 Syncopate / 中略 》でカウンターされ、長期戦になることが予想された。  
+![](https://i.ormos.uk/46/3a/463a2f0d1ecac5b176ca9d58bc480f949eebf5b07e0b46a7a65d30a6094649e9.jpg) 山田屋が《 Ivy Elemental / キヅタの精霊 》を 4 / 4 で召喚、これを Olivier は《 Krosan Archer / クローサの射手 》と《 Zombie Assassin / ゾンビの暗殺者 》でダブルブロック｡《 Second Thoughts / 考え直し 》でうまく山田屋の《 Shelter / 避難 》を誘い出してからゾンビで葬った｡そのあと山田屋の場には《 Cephalid Scout / セファリッドの斥候 》、《 Shelter / 避難 》を拾った《 Scrivener / 公証人 》が、 Olivier の場には《 Rabid Elephant / 凶暴象 》と《 Krosan Archer / クローサの射手 》が並ぶことになる｡ここへ飛び込もうとした《 Aboshan， Cephalid Emperor / セファリッドの皇帝アボシャン 》は待ち構えていたように《 Syncopate / 中略 》でカウンターされ、長期戦になることが予想された。  
  ランドを次々とつぶしてドローを続けた山田屋は待望の《 Iridescent Angel / 玉虫色の天使 》を手に入れ、これを場に出すことに成功した｡ Olivier にとっては、というよりもあらゆるデッキにとってとんでもない脅威であるこの天使は着実にダメージを与えつづける｡ Olivier にとって最後の望みは《 Cultural Exchange / 文化交流 》だけであるが、残念ながら最後までライブラリーのトップに来ることは無かった｡
 
 山田屋 1 - 0 Olivier
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/870.jpg)
+![](https://i.ormos.uk/d9/ed/d9edec17cc823822a134ee12e0b6c7d1356642aa32700200b542850882130f39.jpg)
 
 ### Game 2
 

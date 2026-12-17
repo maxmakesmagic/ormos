@@ -45,7 +45,7 @@ archive_source:
   sha256: 43d15ce099aba797124372a25913351df1c5c6d0b8b45b5aa9ab451519b68750
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpant02/a911.jpg)
+![](https://i.ormos.uk/a4/4e/a44e7b3714a8d0bc7aeb1f12778e87eb1079cd05973891440109a55ffe3f97b7.jpg)
 
 Beide spelers behoeven geen introductie. Kamiel wordt vaak in een zin genoemd met 's werelds beste spelers en Alexander behoort ook tot de top van de Nederlandse spelers, hetgeen dezer dagen steeds meer betekenis begint te krijgen op grond van de goede prestaties van de Nederlanders.
 

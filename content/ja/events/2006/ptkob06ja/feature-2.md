@@ -211,16 +211,16 @@ render_recovery:
 
 せっかくの機会なので、「時のらせん」という製品の何が革新的なのか、どんな特徴があるのかをここでご紹介しておこう。
 
-![](https://www.wizards.com/sideboard/images/ptkob06/TSP1.jpg) 
+![](https://i.ormos.uk/e9/39/e939dd35853f7d5e1b56164e910cbeacb59dc9ba75f95c122bd289efe8840580.jpg) 
 
 まずは15枚いりのブースターパックを手に取ってみよう。  
  ちなみに、昔は1パック500円だったが、現在は420円。
 
-![](https://www.wizards.com/sideboard/images/ptkob06/tsp2.jpg) 
+![](https://i.ormos.uk/ae/4c/ae4cae234b7e5ee605cfcd4f13151e94d4fa2c76d633989e660b50612e9f4466.jpg) 
 
 いざ開封！　バリバリバリッ
 
-![](https://www.wizards.com/sideboard/images/ptkob06/tsp3.jpg) 
+![](https://i.ormos.uk/2a/51/2a515133343b45ff5d140986b2f79b419e6a26edf07c8e093a42b711c5615c43.jpg) 
 
 ここで出てきたカードはプレミアカード1枚を含む、以下の15枚だった。
 
@@ -240,7 +240,7 @@ render_recovery:
  ・《円盤の大魔術師/Magus of the Disk》　レア／プレミア（フォイル）  
  ・《稲妻の天使/Lightning Angel》　タイムシフト
 
-![](https://www.wizards.com/sideboard/images/ptkob06/tsp4.jpg) 
+![](https://i.ormos.uk/cc/2b/cc2b7f7f31133f488a5971f9a11ee28c5c0ff274630334803efed77cccb2f48c.jpg) 
 
 まず注目してもらいたいのが《稲妻の天使/Lightning Angel》。
 
@@ -263,7 +263,7 @@ render_recovery:
 [時のらせんカードリスト](https://web.archive.org/web/20090603183702/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://mtg.takaratomy.co.jp/product/tsp/tsp/list.html&origin=)  
  [時のらせん「タイムシフト」カードリスト](https://web.archive.org/web/20090603183702/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://mtg.takaratomy.co.jp/product/tsp/tsb/list.html&origin=) 
 
-![](https://www.wizards.com/sideboard/images/ptkob06/tsp5.jpg) 
+![](https://i.ormos.uk/fb/f6/fbf6aefe2732fd68026edf35ceb5c26c0f3fe42bf96c94e3315d075458140f0a.jpg) 
 
 さらに、今回は《円盤の大魔術師/Magus of the Disk》のプレミア（フォイル）と《クロノサヴァント/Chronosavant》の通常版という2枚のレアカードが封入されていたことにもご注目あれ。
 

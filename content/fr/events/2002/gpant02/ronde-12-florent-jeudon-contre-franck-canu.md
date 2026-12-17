@@ -53,7 +53,7 @@ archive_source:
   sha256: d314bc206ef5696c1c1e717fa7e1398c14a3d6ac7bf24ad3e7b6fdc0ac6d7843
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a896.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Florent Jeudon contre Franck Canu</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/5b/3d/5b3de177ed0f8568f8f3890935588e08d88e83108ae7a2f8418b3c02028d54b0.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Florent Jeudon contre Franck Canu</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Tous les deux sont à une défaite et un draw et peuvent donc largement prétendre au top 8 en cas de victoire, sans pour autant perdre tout espoir en cas de défaite. L'ambiance est néanmoins assez détendue puisque les deux joueurs se connaissent bien. Après ses deux top 8 et sa neuvieme place lors de ses trois derniers QT, Florent espère enfin décrocher une invitation pour Nice, avec les reports de qualifications, une dixième ou douzième place devraient suffire...
 
@@ -65,7 +65,7 @@ En posant son Pardic Collaborator, Franck prend l'avantage, surtout que sa Shade
 
 Ce dernier utilise ensuite une crippling Fatigue à deux reprises pour se débarasser de l'éléphant. Pas grave, Florent en pose un autre. Même cause, mêmes effets, une second Crippling Fatigue vient tuer le second éléphant. Florent va ensuite chercher deux montagnes tout en se donnant le seuil avec Spring Rites, et active son Chainflinger pour tuer le Collaborator. Franck n'a plus rien sur la table et ne semble pas exactement satisfait de ce qu'il pioche.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a899.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Florent Jeudon</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/64/cc/64cc5add01f8ea6396efde59e9f9ea1ead2d000ff828cc67ef0c66cb2bef0140.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Florent Jeudon</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Florent en rajoute une couche avec un Possesed Barbarian, qui conduit Franck à jouer Afflict sur Chainflinger, juste pour piocher. Finalement, ça marche et il pioche un Frebolt, qui lui permet de se débarasser du Chainflinger. Il tente un Ghastly Demise sur le Barbarian, mais pas de chance, avec le seuil, il est noir. Franck promet à ce moment d'arréter de jouer à Magic online, car quand il joue en vrai il ne pense pas à colorier les Possédés en noir quand ils ont le seuil...
 
@@ -79,7 +79,7 @@ Florent Jeudon 1 – Franck Canu 0
 
 ### Partie 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://www.wizards.com/sideboard/images/gpant02/a897.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Franck Canu</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/d6/2e/d62e5a0b4dc1de29b1b7abc313c608f7fcd7514791b84bb61c6af5126020ca9e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Franck Canu</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Pour la seconde partie, Franck laisse Florent commencer et, après une longue hésitation dépitée, il choisit de garder sa main. Florent pose un Millikin au second tour qui lui permet de poser dès le troisième tour un Krosian Constrictor, alors que Franck reste bloqué à deux marais. Tour 4, Florent sort rabid Elephant alors que Franck n'a qu'un Filthy Cur sur table. Il pioche une carte avec Skeletal Scrying puis se défausse, le visage sombre. Florent, à son tour pioche deux cartes avec son Deep Analysis et attaque. Franck pioche un Firebolt et concede la partie sous l'air désolé de Florent.
 

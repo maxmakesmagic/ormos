@@ -237,7 +237,7 @@ render_recovery:
   - Leonin Skyhunter
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/qf1_1.jpg)
+![](https://i.ormos.uk/81/a1/81a11e66565a74da91d28df9cb1cdff07f3dac8b8226220c33b98b95bd928293.jpg)
 
 今回のイベントを「幸運グッズ」パワーで一気に駆け抜けた岡本と、実力はあれど、これまではベスト 8 に今まで残るに至らなかった志村との対決。
 
@@ -305,7 +305,7 @@ render_recovery:
 
 だが志村の場には、既に《急報》のトークン 2 個、《トゲ撃ちゴブリン》、それに合わせて《ロクソドンの戦槌/Loxodon Warhammer》が準備されているではないか。
 
-![](https://www.wizards.com/sideboard/images/gpsen04/qf1_2.jpg)
+![](https://i.ormos.uk/03/de/03de3467893f98e1279790707f2a163093fc18d24709892a51bbafd7a30794e5.jpg)
 
 先程の自分を見る目で岡本は志村の場をじっと見る。
 

@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/955.jpg)
+![](https://i.ormos.uk/4b/07/4b07c2924b5665382db9b006cdbf2a5a0c4affbc7f8687dd6cac95319621eac6.jpg)
 
 同年代の対決となった塩津 vs 佐々木  
  塩津は横浜グランプリ 5 位等、後一歩が惜しいプレイヤー　今回は 2 日目、決勝と抜けることは出来るだろうか？  
@@ -54,13 +54,13 @@ render_recovery:
 
 先攻塩津マリガンなし、後攻佐々木マリガンなし  
  1 ターン目から《 Diligent Farmhand ／ 精励する農場労働者 》をサモンしマナブーストの用意をする塩津、目論見どおり 3 ターン目に《 Nantuko Disciple ／ ナントゥーコの信奉者 》 4 ターン目に《 Spellbane Centaur ／ 呪文散らしのケンタウルス 》となかなかの滑り出しを見せる。  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/954.jpg) 対する佐々木は 4 ターン目まで何もできず《 Nantuko Disciple ／ ナントゥーコの信奉者 》を出しターンを返す、返しのターンで塩津はフルアタックをし《 Gorilla Titan ／ ゴリラのタイタン 》をサモンするといった、明らかな塩津ペースでゲームは進んでいった。  
+![](https://i.ormos.uk/2d/ba/2dba5955196b841becf1fa6a82558fdf9e469b7eecc41d5e3756c4b8b6f70391.jpg) 対する佐々木は 4 ターン目まで何もできず《 Nantuko Disciple ／ ナントゥーコの信奉者 》を出しターンを返す、返しのターンで塩津はフルアタックをし《 Gorilla Titan ／ ゴリラのタイタン 》をサモンするといった、明らかな塩津ペースでゲームは進んでいった。  
  佐々木も《 Nantuko Disciple ／ ナントゥーコの信奉者 》と後から出した《 Twigwalker ／ 小枝を歩くもの 》で《 Spellbane Centaur ／ 呪文散らしのケンタウルス 》と相打ちを取りなんとか盛り返そうとしていた。  
  8 ターン目なんとか《 Gorilla Titan ／ ゴリラのタイタン 》を除去したい佐々木は《 Nantuko Disciple ／ ナントゥーコの信奉者 》でブロックの後《 Muscle Burst ／ 筋力急伸 》を使うが《 Syncopate ／ 中略 》によりカウンターされ《 Nantuko Disciple ／ ナントゥーコの信奉者 》は死んでしまい、場には塩津のクリーチャーだけとなり耐え切れなくなった佐々木は投了を宣言した。
 
 塩津 1 - 0 佐々木
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/953.jpg)
+![](https://i.ormos.uk/a1/9e/a19e9e2ff375f118f9af22de96c2299973b63ed1e0a519822673de9dbcecfb08.jpg)
 
 ### Game 2
 

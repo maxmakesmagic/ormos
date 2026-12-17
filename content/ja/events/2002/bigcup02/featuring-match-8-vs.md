@@ -158,7 +158,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/bigcup02/963.jpg)
+![](https://i.ormos.uk/b6/e6/b6e6ab119a4ec2cb07797e4fec7b1937daf3274a78ca00561aa917df6ed52f95.jpg)
 
 藤田が第 2 ターン《夜景学院の使い魔》から、遅れて大塚 4 ターン目に《マーフォークの物あさり》。
 

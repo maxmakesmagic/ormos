@@ -114,7 +114,7 @@ Evans先行。互いにキープ
 
 先手津村は中々の好ハンドをキープし、《ラノワールのエルフ/[Llanowar Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)》、《セレズニアのギルド魔道士/[Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage)》と展開していく。返すEvansも《桜族の長老/[Sakura-Tribe Elder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)》、《ウッド・エルフ/[Wood Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves)》でマナベースを整えていく。
 
-![Umezawa's Jitte](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
+![Umezawa's Jitte](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)
 
 ゲームが動いたのはEvans４ターン目。Evansが《真髄の針/[Pithing Needle](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle)》をキャストし、津村はスタックで《セレズニアのギルド魔道士/[Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage)》から苗木トークンを生産。《真髄の針/[Pithing Needle](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle)》の指定は勿論《セレズニアのギルド魔道士/[Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage)》。そこまでは普通の流れだが、Evansは《真髄の針/[Pithing Needle](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle)》が割られる事を考慮し、２枚目の《真髄の針/[Pithing Needle](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle)》をキャストして２重で《セレズニアのギルド魔道士/[Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage)》の起動を防いだ。
 
@@ -130,7 +130,7 @@ Evansは《ウッド・エルフ/[Wood Elves](https://web.archive.org/web/200511
 
 Evansは２体目の《潮の星、京河/[Keiga, the Tide Star](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga%2C+the+Tide+Star)》を出した。津村は《北の樹の木霊/Koda[Kodama of the North Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree)》１体で攻撃を加え、Evansはそれをブロックせず、ライフは９。津村は更に《空を引き裂くもの、閼螺示/[Arashi, the Sky Asunder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashi%2C+the+Sky+Asunder)》をキャストした。
 
-![Glare of Subdual](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glare+of+Subdual)
+![Glare of Subdual](https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg)
 
 Evansの《潮の星、京河/[Keiga, the Tide Star](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga%2C+the+Tide+Star)》は《制圧の輝き/[Glare of Subdual](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glare+of+Subdual)》に寝かされ、メロクを追加してターンを津村に渡した。
 

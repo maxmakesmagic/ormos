@@ -53,7 +53,7 @@ archive_source:
   sha256: 06c2ad9a9e7359984995252b0688f0ed8d15c4726b001173b3450ec11fe80f15
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/natfra03/a998.jpg)
+![](https://i.ormos.uk/86/86/868664db1b1b2b9393dd850eeb711a734ef951689d7692e38ddeca2361a738d0.jpg)
 
 C'est dans la capitale de la Savoie que se déroule le Championnat de France 2003. Dans le cadre de la salle du Manège, à proximité de la vieille ville, près de 234 joueurs qualifiés se sont donnés rendez vous pour en découdre. Hier, sous un soleil de plomb, la salle a été décorée aux couleurs de Magic, et un des prochains dragons de Fléau accueille les concurrents. 
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 0a8f82541f41ed18d70683461335ea0acc1ccf6f377729c900ca309d2902dcc5
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a945.jpg)
+![](https://i.ormos.uk/66/bd/66bd19ca55f2674b46c1e7905d5e77f7fdbf23605531c4e3558dedd394c62dbc.jpg)
 
 崖っぷち 3-2 ラインにしか日本勢は残っておらず、Circle Money Draft あらため CMD 、Anchans、Executioners だけが 3rd Sealed 全勝というわずかな可能性にすがることとなったのだ。
 

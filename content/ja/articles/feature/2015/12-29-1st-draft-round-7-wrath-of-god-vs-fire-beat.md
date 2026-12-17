@@ -65,7 +65,7 @@ render_recovery:
 
 ### *Invasion*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/949.jpg)　信下→塚本→Yeung→Kung→Ip→池田の順でピック。 　肝心要のファーストパック。先手 Fire Beat の信下が開封すると、そこには Harrow 、 Yawgmoth's Agenda 、 Faerie Squadron 、 Samite Archer 、 Yavimaya Barbarian 、 Sparring Golem 、Cursed Flesh 、Explosive Growth 、Urborg Phantom といったカード達が出現した。信下が Harrow 、塚本が Agenda 、Yeung が Faerie 、Kung が Samite Archer 、Ip が Yavimaya Barbarian 、池田が Sparring Golem と Cursed Flesh とピックすることとなり、信下のもとまで Explosive Growth がきちんと戻ってくるという Fire Beat としては満足のいく立ち上がりとなった。  
+![](https://i.ormos.uk/b3/d7/b3d7872a1f451c3b0add0c43fbc5050b6c93a5e7857c937f0d296a0e35bb333a.jpg)　信下→塚本→Yeung→Kung→Ip→池田の順でピック。 　肝心要のファーストパック。先手 Fire Beat の信下が開封すると、そこには Harrow 、 Yawgmoth's Agenda 、 Faerie Squadron 、 Samite Archer 、 Yavimaya Barbarian 、 Sparring Golem 、Cursed Flesh 、Explosive Growth 、Urborg Phantom といったカード達が出現した。信下が Harrow 、塚本が Agenda 、Yeung が Faerie 、Kung が Samite Archer 、Ip が Yavimaya Barbarian 、池田が Sparring Golem と Cursed Flesh とピックすることとなり、信下のもとまで Explosive Growth がきちんと戻ってくるという Fire Beat としては満足のいく立ち上がりとなった。  
  　雑感としては、明らかに Fire Beat の方が卓を支配していた感があり、Wrath of God の 3 名が Agonizing Demise を「お見合い」の末にとり損ねてしまう(！)･･･といった酷いミスを犯してしまったことも印象的であった。
 
 ＜ピックしたカードの一例＞
@@ -96,7 +96,7 @@ Angel of Mercy 、Kavu Climber 、Pincer Spider 、Ancient Kavu 、Yavimaya Barb
 
 ### *Planeshift*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/948.jpg)
+![](https://i.ormos.uk/de/91/de917d6be628df9b67072b8ee264f6beb8af9a2628c4598694f9d66d11330e59.jpg)
 
 　Flametongue Kavu 不在、Tahngarth, Talruum Hero と Magma Burst は一枚ずつしか出現しておらず、ともに Fire Beat がゲットというちょっと偏りすぎな Planeshift。果たして、Questing Phelddagrif が Wrath of God の救世主足り得るか？ 　正直、パックのカロリーは低めだった。
 
@@ -128,7 +128,7 @@ Fleetfoot Panther \*2 、Root Greevil、Gerrard's Command 、Rith's Charm
 
 ### *Apocalypse*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/947.jpg)
+![](https://i.ormos.uk/77/c0/77c0566b9b557d47668ff799096d749c508df5dd6885f4a59bc8b339c421372d.jpg)
 
 果たして、対抗色のカード達は噛み合っていただろうか？ ちなみに、池田の対戦相手となる Yeung が 2 枚の Gerrard's Verdict をピックしていたところに、Dodecapod が池田自身のパックかた出現するというなかなかアツイ展開も見ることが出来たものだった。
 

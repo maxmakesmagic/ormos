@@ -56,7 +56,7 @@ render_recovery: []
  2) ¿Cuál es tu estrategia de draft preferida en *Magic 2012*?  
  3) ¿Qué te parece el actual formato Estandar tras las prohibiciones y el lanzamiento de *M12*?
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/qqricardo%20vicente.jpg)
+![](https://i.ormos.uk/cf/ed/cfedc4b01d55a4c2fc76ace154828ade9e254c9f7314be0d713b376d461942f8.jpg)
 
  
 
@@ -69,7 +69,7 @@ render_recovery: []
  3) El formato está mucho más abierto, es más variado y es más difícil, cambios que benefician a todos.
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/qqjoel%20calafell.jpg)
+![](https://i.ormos.uk/a2/36/a2360a8205117583d25b42b9464b85a5dcddf4dd2378aa6a2b675c21724de284.jpg)
 
  
 
@@ -82,7 +82,7 @@ render_recovery: []
  3) Me parece muy buen trabajo el que han realizado con las prohibiciones. De todas formas [Caw](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=208279) sigue siendo buenísima, es posible que se dejaran el halcón por el camino.
 
   
-![](http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/qqsergio%20garcia.jpg)
+![](https://i.ormos.uk/bf/67/bf679201790d283dd7445d0b3a9257c55a3269daa39ac52e997d3cdba8278a08.jpg)
 
  
 

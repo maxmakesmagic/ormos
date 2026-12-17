@@ -287,7 +287,7 @@ render_recovery:
 ---
 「南北揃い踏み」の強力な緑黒を構築した黒田。対するはここまで全勝、前回のロチェスタードラフトPTでベスト4に入っている**Anton Jonsson**である。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm10_3.jpg">&#10;      <i>黒田 正城</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e0/f4/e0f4a73b51303a9855543d40bd19979bbff3737e86eebbb349d8392add73bf21.jpg">&#10;      <i>黒田 正城</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 日本勢がひしめく1番ポッドにあって、すっかりボスキャラ然としているJonssonだが、今回は一風変わった赤青デッキを操る。2枚の《地揺すり/Earthshaker》が強力な印象だ。  
  果たして、黒田は電車道を突き進めるか。
@@ -369,7 +369,7 @@ Jonssonは奪った《悪逆な大峨/Villainous Ogre》で攻撃、黒田はノ
 
 《鼠の墓荒らし/Nezumi Graverobber》がJonssonの墓地を一掃すると、そこには戦場を支配する《冒涜する者、夜目/Nighteyes the Desecrator》がいた。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm10_4.jpg">&#10;      <i>世界三大ドラフターの一人、アントン・ヨンスン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/40/07/400738dc514376c1021ea6c5c25068a1b2322528ff19ccf5b7a32b2426bcdc38.jpg">&#10;      <i>世界三大ドラフターの一人、アントン・ヨンスン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 てこずらされた《空民の鏡守り/Soratami Mirror-Guard》をも支配下に入れ、《南の樹の木霊/Kodama of the South Tree》を出してダメ押しとする黒田。  
  間もなく、Jonssonは今大会初めてであろう、投了の意味をなす握手を求めた。

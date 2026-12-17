@@ -45,7 +45,7 @@ archive_source:
   sha256: 138008be59ebc58793c8d655d8a894f2768ee2dec0bd55b66d7b5c7e515ef244
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/judges.jpg)
+![](https://i.ormos.uk/02/fa/02fac995ec4f96a291d799804c08f169f375e8b258bc4c5fdb657f4adbf552a3.jpg)
 
   
  Left to right:  

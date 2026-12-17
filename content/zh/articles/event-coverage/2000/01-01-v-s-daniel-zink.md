@@ -44,7 +44,7 @@ archive_source:
   sha256: 8a091cc1e6cd590d28ef56438464940021ae10491b76a6135b1d9a12cb4e49cc
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/687.jpg)
+![](https://i.ormos.uk/cd/40/cd4086e00ffa9f890095dded28543e33965357f7dacd190afda12faaca8ee88b.jpg)
 
 去年世界大赛时，陈望治由于签证来不及办理而错失了参与盛会的良机；而今年他终于再度拿到世界大赛的席位，并参与了吉隆坡的亚洲大赛与本届世界大赛。他希望自己的绿快套牌能够高速将对手击倒；而他相当年轻的对手，德国冠军Daniel Zink则使用所有快攻牌的梦魇：纯蓝捐赠。到底是绿色的惊人爆发力能够胜出，或者是蓝色的戏法能够迅速揭幕？
 

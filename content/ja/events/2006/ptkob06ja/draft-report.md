@@ -880,7 +880,7 @@ render_recovery:
 
 三田村(緑白)→Ripple(白赤)→Gundersen(緑赤)→北山(黒赤)→Martin(青赤)→栗原(黒青)→Galbiati(黒赤)→津村(青黒）
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/5th%20Tsumura%20Mitamura.jpg"><br><i>津村(右) vs. 三田村(左)</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e2/12/e212d9a3c972071a67a50b227aa562f8fc168221ab6a4fa7fd29aac95b5672ed.jpg"><br><i>津村(右) vs. 三田村(左)</i></td></tr></tbody></table>
 
 **試合経過**
 

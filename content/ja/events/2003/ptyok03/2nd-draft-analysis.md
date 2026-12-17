@@ -449,7 +449,7 @@ render_recovery:
 
 下にいたVerdenが青赤ということは、つまり逆順となる2パック目では池田の欲しいカードがことごとく上家にせきとめられてしまうことになる。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a901.jpg"><br><i>Krempelsと池田は終始友好的なドラフトを展開</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9f/45/9f4567ff4e2e37cb88a8fbef1ec4f0dd30ee9c049c62edc112bc0bb22a366686.jpg"><br><i>Krempelsと池田は終始友好的なドラフトを展開</i></td></tr></tbody></table>
 
 **池田**：逆まわりだけは我慢のときでしたね。とくに、開封したパックにあまりに何も無くて泣けました。
 

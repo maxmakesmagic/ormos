@@ -239,7 +239,7 @@ render_recovery:
   - Naturalize
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a905.jpg"><br><i>Akihiro Takakuwa in his quarterfinals</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/cd/e4/cde4a2919f18b73712d4833bc0c2bede89bfb77439c66da3d0bf2ba08abab0ff.jpg"><br><i>Akihiro Takakuwa in his quarterfinals</i></td></tr></tbody></table>
 
 《溶岩使いの技/Lavamancer's Skill》を 3 枚有する超強力な青赤をドラフトした高桑。  
  文句無しに優勝候補と言っても過言では無いだろう。
@@ -305,7 +305,7 @@ render_recovery:
 
 軸をずらしての《上昇するエイヴン》も異常に大きい石田のビースト群ではとてもダメージレースになりようが無く、出してある変異は《焦熱の火猫》なのだが石田もそれを読んで《うなるアンドラック》は動かず《超大なベイロス》だけが殴ってくる。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a960.jpg"><br><i>Itaru Ishida in his quarterfinals</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c3/ea/c3ea92195f2ac367f8e0577149fbc7f86300d6bb1ca477228f09540ac4cee130.jpg"><br><i>Itaru Ishida in his quarterfinals</i></td></tr></tbody></table>
 
 どうにも困った高桑。  
  しかしこの状況で一番困っているのは実は石田だったり。  

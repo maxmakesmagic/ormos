@@ -44,7 +44,7 @@ archive_source:
   sha256: 43958cab716bae23481df3accdf7c7ce4bce02348fa01e4d3b74649264b99455
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a705.jpg)*Quaterfinals*獲得プロポイント22 点で新人王争いのトップをひた走る大礒。デッキの方も好調で、強力な赤青をこの大舞台においてドラフトすることに成功した。
+![](https://i.ormos.uk/db/1b/db1b8a8552463651c6489eb0cbe316214561fa0ff026274a985f5e76902d9deb.jpg)*Quaterfinals*獲得プロポイント22 点で新人王争いのトップをひた走る大礒。デッキの方も好調で、強力な赤青をこの大舞台においてドラフトすることに成功した。
 
 Jose Barbero の青黒も卓の黒で一番上の位置に居た為に、レギオンにおいて《皮を剥ぐ者/[Skinthinner](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinthinner)》や《煙吐く発動者/[Smokespew Invoker](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokespew+Invoker)》を取れている。...がはっきり言ってデッキの分では大礒に有ると言って良いだろう。
 
@@ -74,7 +74,7 @@ Jose Barbero の青黒も卓の黒で一番上の位置に居た為に、レギ�
 
 根本的にタフネスが低い青黒ではどうしようもなく、ただただターンを返して行く Jose。 7 ターン目までキャスト出来たのは《変異/Morph》（《激浪の生物学者/[Riptide Biologist](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Biologist)》）とタップのサイクリングが 2 回だけ...と、サンドバックになってしまう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a714.jpg)*Masashi Ooiso*8 ターン目に Jose も小考するが顔をしかめるばかり、《溶岩使いの技》の着いた《アフェットの錬金術師》こそ《燻し/[Smother](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother)》で殺したが、《上昇するエイヴン/[Ascending Aven](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ascending+Aven)》と《秘密調査員》の攻撃を止める事が出来ずに、大礒が《陽光の突風/[Solar Blast](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast)》と《霧衣の天空裂き》を見せないまま Jose は投了を宣言。
+![](https://i.ormos.uk/ae/66/ae66225760b43e762f3e96c4fce27af4200ad566e11ba34c3dee3e24ee4bd6df.jpg)*Masashi Ooiso*8 ターン目に Jose も小考するが顔をしかめるばかり、《溶岩使いの技》の着いた《アフェットの錬金術師》こそ《燻し/[Smother](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother)》で殺したが、《上昇するエイヴン/[Ascending Aven](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ascending+Aven)》と《秘密調査員》の攻撃を止める事が出来ずに、大礒が《陽光の突風/[Solar Blast](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast)》と《霧衣の天空裂き》を見せないまま Jose は投了を宣言。
 
 **大礒 2 - 0 Jose**
 
@@ -88,7 +88,7 @@ Jose Barbero の青黒も卓の黒で一番上の位置に居た為に、レギ�
 
 だがそこで《アフェットの禿鷹/[Aphetto Vulture](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphetto+Vulture)》を持ってこられてちょっと辛い展開。初手の土地が多いハンドに加えて序盤以降は土地を引き続けている大礒は稼いだライフアドバンテージも追いつかれて流石にピンチ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a708.jpg)*Jose Barbero*Jose の場に《変異/Morph》が3 体 + 《アフェットの禿鷹》 でライフが 6 手札が 1 枚、大礒の場は《霧衣のウミツバメ》《上昇するエイヴン》《ゴブリンのそり乗り》となり Jose が《皮を剥ぐ者》を表返し、《ゴブリンのそり乗り》を燻して大礒に一矢報いた。
+![](https://i.ormos.uk/3a/7c/3a7c7d5a86d165ca7905542703270d64dba7c0551b28f06c5ed812b615cd288e.jpg)*Jose Barbero*Jose の場に《変異/Morph》が3 体 + 《アフェットの禿鷹》 でライフが 6 手札が 1 枚、大礒の場は《霧衣のウミツバメ》《上昇するエイヴン》《ゴブリンのそり乗り》となり Jose が《皮を剥ぐ者》を表返し、《ゴブリンのそり乗り》を燻して大礒に一矢報いた。
 
 **大礒 2 - 1 Jose**
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a991.jpg)　日本を代表する理論派リミテッダーである真木孝一郎。
+![](https://i.ormos.uk/00/e4/00e4701f516c6a5a3d454c9b36788c8dd22eb12f487065d5398f6ca6751b27e9.jpg)　日本を代表する理論派リミテッダーである真木孝一郎。
 
 　*「個人で戦えない構築には興味ないです」*
 
@@ -110,7 +110,7 @@ Rosalesの開封したオープニングパックは中々に強力で、当人�
 
 **2nd Pack**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a964.jpg)①**Ken Krouner**（青赤）：《陽光の突風》  
+![](https://i.ormos.uk/b8/9f/b89fb8d5f6c4e154dd1e4b1ff104ce59dc7de441ea2657b051918316b9692afa.jpg)①**Ken Krouner**（青赤）：《陽光の突風》  
  真木のピック：《テフラダーム/[Tephraderm](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tephraderm)》・ゴミ
 
 ②**真木孝一郎**（緑黒+赤）：《陽光の突風》  
@@ -142,7 +142,7 @@ Rosalesの開封したオープニングパックは中々に強力で、当人�
 
 **3rd Pack**
 
-**1) ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a981.jpg)Randy Rosales**（赤白）：《エイヴンの兵団長/[Aven Brigadier](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Brigadier)》  
+**1) ![](https://i.ormos.uk/5c/15/5c15f433b8ea23ddc0b47f51179186eb9b7bfee626f5849552add9ae9c5f5c04.jpg)Randy Rosales**（赤白）：《エイヴンの兵団長/[Aven Brigadier](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Brigadier)》  
  真木のピック：《ワイアウッドのエルフ》・《ただれたゴブリン》
 
 **2) 黛慎一**（緑黒）：《溶岩使いの技/[Lavamancer's Skill](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill)》  

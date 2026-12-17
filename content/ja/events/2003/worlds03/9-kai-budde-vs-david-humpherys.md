@@ -197,7 +197,7 @@ render_recovery:
   - Scattershot
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a806.jpg)
+![](https://i.ormos.uk/ee/e2/eee2037c3f49d674b262ee35146c3f3ea02c8badde04b264b6c83dc76b5182b7.jpg)
 
 　片や YMG の誇る世界の頭脳。片や説明無用の現在最強。だが、二人の得点は現在共に 18 点。18点ということは 6-2 。このラウンドがようやく折り返しという長丁場の世界選手権。まだまだ三敗目など頂戴したくない両者がぶつかった。
 
@@ -210,7 +210,7 @@ render_recovery:
 
 　だが、Kai が先ほど増幅に見せた《腐敗を導く者/Shepherd of Rot》を召還し、Humpherys が《魂を養うエルフ/Elvish Soultiller》を召還し返したところで少しゲームが止まった。Kai の手には《消耗の軟体/Consumptive Goo》が有りこの状況を打開するにはもってこいな所だが、召還する黒マナが足りないのだ。その間に Humpherys は《クーガドン/Kurgadon》を召還し、更なるがっちり感を。
 
-![](http://www.wizards.com/sideboard/images/worlds03/a804.jpg)
+![](https://i.ormos.uk/22/b3/22b331e84b7f0a7b817ca96539255b3724684f80906ac27903d8c3f165d3df33.jpg)
 
 　しかし Kai の次のドローがあっさりとこれを覆した。《熱狂の猛禽/Frenetic Raptor》を引き当て《クーガドン/Kurgadon》でのブロックを許さない。これにはせっかく手札に《運命をかたどるエイヴン/Aven Fateshaper》を抱えていた Humpherys も大弱り。他にする事が無いので召還し、山札を覗き、育てた《クーガドン/Kurgadon》で攻撃するのものの、既にライフは切実ライン。
 
@@ -233,7 +233,7 @@ Kai Budde -1, David Humpherys -0
 
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/worlds03/a805.jpg)　先手の Humpherys は苦笑しながらのマリガン。  
+![](https://i.ormos.uk/49/cb/49cb6ea46eb7ec8bf81d600b0cb3f09f7d73a7446154400a69a12d0cc786388a.jpg)　先手の Humpherys は苦笑しながらのマリガン。  
  　ファーストアクションは後手の Kai から。《ゴブリンの闘士/Goblin Grappler》を出すと  
  　  
  　**Humpherys** 「ジーザス...」  
@@ -253,7 +253,7 @@ Kai Budde -1, David Humpherys -0
 
 Humpherysもここで《ペミンのオーラ/Pemmin's Aura》の力を借り《よじれた嫌悪者/Twisted Abomination》の除去には成功。これでとりあえず攻撃ダメージは無くなった。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/global/images/magic/general/Skirk_Volcanist.jpg"><br><i>じゃぁこっちで</i>&#10;</td></tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/65/08/65085bdca7afc568586a6485b7663c339bce7fe9d336be275332d596090fe307.jpg"><br><i>じゃぁこっちで</i>&#10;</td></tr>&#10;</tbody></table>
 
 　と思いきや。
 

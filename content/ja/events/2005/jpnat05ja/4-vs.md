@@ -68,7 +68,7 @@ archive_source:
   sha256: 9e3f260eefba7eab053a59ba17eb2f83c80987994ad0f98c0046824986862bc0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jfm4_maki.jpg)*第1ドラフトの4番卓より真木 孝一郎*
+![](https://i.ormos.uk/77/b2/77b2231426d423254d631bdd19cc5f16256094229e339c5f728e11b734c4a383.jpg)*第1ドラフトの4番卓より真木 孝一郎*
 
 注目のPod 4からフューチャーマッチに選ばれた第4回戦の試合をお届けしよう。白黒デッキの有田と赤青デッキの真木の対戦を、第3ゲームにフォーカスする。
 
@@ -96,7 +96,7 @@ render_recovery: []
 
 だがそれには、目の前に待ち構える4枚のアンタップ状態の土地が気になる。相手が真木ほどのプレイヤーである以上、それに意味がないとは考えにくい――ならば、《霜剣山の逆落とし/[Barrel Down Sokenzan](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrel+Down+Sokenzan)》だ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jfm4_arita.jpg)*第1ドラフトの4番卓より有田 隆一*
+![](https://i.ormos.uk/fb/e3/fbe36b74f0645e307babcf9cec816d558c2207714b7c302640cb749afedaecc8.jpg)*第1ドラフトの4番卓より有田 隆一*
 
 そこで有田は《狐の裂け目歩き/[Kitsune Riftwalker](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Riftwalker)》で1ターン待ち、相手の手札の枚数を確認した上で《竹沼への沈み込み/[Sink into Takenuma](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sink+into+Takenuma)》をプレイすることを選んだ。4枚の《沼/[Swamp](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)》が戻され、真木の手札は《霜剣山の逆落とし/[Barrel Down Sokenzan](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrel+Down+Sokenzan)》も含めて全て薙ぎ払われた。
 

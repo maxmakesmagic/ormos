@@ -93,7 +93,7 @@ render_recovery:
   - Cruel Revival
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gputs02/984.jpg">&#10;        <i>桧垣貴生</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/85/91/8591e728f4e6b8814a07e4a9b2cf0b905eefbb235497089de1a796daa5c84810.jpg">&#10;        <i>桧垣貴生</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 PT ボストンも無事に 2 日目に進出した桧垣と、2000 年 APAC で準優勝経験のある渡辺との対戦。
 
@@ -111,7 +111,7 @@ PT ボストンも無事に 2 日目に進出した桧垣と、2000 年 APAC で
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gputs02/987.jpg">&#10;        <i>渡辺仁人</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/36/1a/361a369e4d99d01a80864cc5656dbbc49f220b9aeff3b1dd2358d18224491283.jpg">&#10;        <i>渡辺仁人</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 後手の桧垣の猛攻は止まらない。
 

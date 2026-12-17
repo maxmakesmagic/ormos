@@ -60,7 +60,7 @@ Amiel は Phyrexian Bloodstock を召還しつつアタックして Marco のラ
 Amiel はこの後 Summon Shivan Zombie。  
  Marco は 手札に戻ってきた Goblin Legionair と Flowstone Charger を展開し、ダメージレースに一縷の望みをかけた。
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptny01/a758.jpg)
+![](https://i.ormos.uk/5d/58/5d589c3770c8f83d0cea75be2ca7baba30a0fc9352009586bd1bddcf8e111f12.jpg)
 
 しかし、Amiel の Captain's Maneuver によって Marco は Goblin Legionair を 2 点のダメージを Prevent するという方の能力で Scrifice せざるを得なくさせられてしまったのだった。  
  Marco Blume は秘策 Death or Glory をキャストし、Goblin Legionair と Tundra Kavu を場に取り戻した。 . . . しかし、その矢先に。
@@ -80,7 +80,7 @@ Amiel に先攻させることを Marco は選択。
 ここで Amiel は奇策である Dwarven Landslide によって 1 枚ずつしかなかった Marco の島と山を破壊してみせた。  
  . . . が、マナベースを破壊したところで盤上に出てしまった脅威に対してはさしたる効果をもたらしたわけではなかったのだった。
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/ptny01/a757.jpg)
+![](https://i.ormos.uk/41/60/41609ca4beb0f9fcf46fa05cca4e4811b28c771a07e7aa0bd467f69d3c629030.jpg)
 
 Marco Blume 1-1
 

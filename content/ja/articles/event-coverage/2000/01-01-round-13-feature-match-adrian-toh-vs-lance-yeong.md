@@ -58,7 +58,7 @@ R-W-U 同士のマッチアップ。
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/931.jpg)Adrian Toh はマナの不足に頭を悩ませるばかりであった。  
+![](https://i.ormos.uk/7b/9a/7b9a283ba0d17f0049a27d02cff16d159f91a49a355ec9f10eca5c7e59db0653.jpg)Adrian Toh はマナの不足に頭を悩ませるばかりであった。  
 [Lightning Angel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel) を [Evasive Action](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evasive+Action) し、[Galina's Knight](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galina%27s+Knight) を [Exclude](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude) し、さらなる Angel を [Absorb](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb) してみせたのだったが、それでもマナが 4 マナから先に進まない。
 
 印象的だったのは「Discard するくらいなら・・・」と投げやりに [Scorching Lava](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorching+Lava) を唱えた Toh にレスポンスして 2 発の [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) が飛んできたシーンであった。アドバンテージ云々を語る気力も萎えようというものではないか・・・
@@ -72,7 +72,7 @@ Lance Yeong 1-0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/930.jpg)後手 Yeong の [Meddling Mage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) が [Gainsay](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay) されるというスタート。  
+![](https://i.ormos.uk/ec/0c/ec0c50caa5b2b350e10ddde9cfd017540b68895cc56fde9531351b68a85acd73.jpg)後手 Yeong の [Meddling Mage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) が [Gainsay](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay) されるというスタート。  
  さっきはマナがまったくこなかった Toh にも今回は潤沢なマナが。・・・というか、マナしか引いてこれない雰囲気。
 
 Yeong が [Meddling Mage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) で [Rout](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rout) を禁止しつつ [Lightning Angel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel) を 2 体展開した Yeong とマナと [Powerstone Minefield](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Powerstone+Minefield) しか引けない Toh という圧倒的な構図に見えたのだったが、しかしここで Toh は [Obliterate](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate) をトップデッキ!

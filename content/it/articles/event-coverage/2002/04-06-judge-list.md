@@ -44,6 +44,6 @@ archive_source:
   sha256: 313a86d13a84ef4080145eb0b2e9f017a99e16c8d050106f1b46d648021fc11d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnap02/a982.jpg)
+![](https://i.ormos.uk/81/95/81952c9f0e5d965e5d42df43ac89f3a9e4387c081bce54104f9db092d0cf2522.jpg)
 
 <table><thead><tr><th colspan="2"></th></tr></thead><tbody><tr><td colspan="2"><b>Head Judge</b></td>&#10;		</tr><tr><td>Bitetto</td>&#10;			<td>Davide</td>&#10;		</tr><tr><td colspan="2"><b>Judges</b></td>&#10;		</tr><tr><td>Boccabianca</td>&#10;			<td>Enrico</td>&#10;		</tr><tr><td>Calò</td>&#10;			<td>Federico</td>&#10;		</tr><tr><td>Corrado</td>&#10;			<td>Giancarlo</td>&#10;		</tr><tr><td>Fasciolo</td>&#10;			<td>Diego</td>&#10;		</tr><tr><td>Genestreti</td>&#10;			<td>Stefano</td>&#10;		</tr><tr><td>Horvik</td>&#10;			<td>Rune</td>&#10;		</tr><tr><td>Lami</td>&#10;			<td>Lorenzo</td>&#10;		</tr><tr><td>Ludisco</td>&#10;			<td>Paolo</td>&#10;		</tr><tr><td>Murgia</td>&#10;			<td>Simone</td>&#10;		</tr><tr><td>Negrini</td>&#10;			<td>Matteo</td>&#10;		</tr><tr><td>Scialpi</td>&#10;			<td>Francesco</td>&#10;		</tr><tr><td>Serafini</td>&#10;			<td>Caterina</td>&#10;		</tr><tr><td>Tessitori</td>&#10;			<td>Riccardo</td>&#10;		</tr><tr><td>Valmori</td>&#10;			<td>Riccardo</td>&#10;		</tr><tr><td>Vitali</td>&#10;			<td>Silvio</td>&#10;		</tr><tr><td>Vogin</td>&#10;			<td>David</td>&#10;		</tr><tr><td colspan="2"><b>Scorekeeper</b></td>&#10;		</tr><tr><td>Hoogendijk</td>&#10;			<td>Gijsbert</td>&#10;		</tr></tbody></table>

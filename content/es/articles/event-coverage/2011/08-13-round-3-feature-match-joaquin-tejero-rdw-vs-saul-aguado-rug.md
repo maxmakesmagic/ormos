@@ -46,7 +46,7 @@ render_recovery: []
 ---
 Este emparejamiento se presenta como un duelo por todo lo bajo, y no sólo por la escasa altura de ambos contendientes, sino por su record: 0-2. Ciertamente inmaculado. Al menos el buen humor reina a pesar de los resultados negativos, algo sobre lo que muchos con más centímetros y puntos deberían aprender.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1849.jpg"></div>&#10;&#10;			<div><i>El cordobés afincado en Madrid, Joaquín Tejero</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/73/53/7353b7ee15292d110121a5f70d08c734585ba4b0f06a1aa2621e897dcfacba06.jpg"></div>&#10;&#10;			<div><i>El cordobés afincado en Madrid, Joaquín Tejero</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Esto no se parece en nada a las partidas que he comentado hoy. [Forest](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) – [Birds of Paradise](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)/ [Mountain](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) – [Dismember](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember). [Searing Blaze](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blaze) finiquita a [Llanowar Elves](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) dejando las fuentes de mana del catalán en un único bosque. Una pareja traviesa de Gobin Guide reducen las vidas de Saúl a velocidad de vértigo, sin que por ello obtenga ninguna tierra a cambio. Un par de turnos más tarde Aguado decide que ya es suficiente y concede resignado.
 
@@ -56,7 +56,7 @@ Sigue la racha de manos 'buenas' ya que los Mulligan brillan por su ausencia. Sa
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1850.jpg"></div>&#10;&#10;			<div><i>Siempre risueño, Saúl Aguado, de Terrassa</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/db/c9/dbc92aebae057cfff55f8824d0e9f5c7e9ac0328a80cae96d303673fde7ce4be.jpg"></div>&#10;&#10;			<div><i>Siempre risueño, Saúl Aguado, de Terrassa</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

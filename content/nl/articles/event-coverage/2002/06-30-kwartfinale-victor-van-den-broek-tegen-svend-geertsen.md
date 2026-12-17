@@ -44,7 +44,7 @@ archive_source:
   sha256: 7e42a3ecb3d0025c706420fe8398a38218d9eeec8df865667768f02bd761f1d9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a826.jpg) Victor heeft als Nederlander duidelijk het thuisvoordeel en heeft ook zeker het publiek achter zich aangezien hij de enige Nederlander in de Top 8 is. Dit is tevens zijn eerste keer voor de camera. Aan de andere kant van de tafel zit de veteraan van het gezelschap. Svend Geertsen weet alles van optreden in de spotlights sinds hij op zijn veertiende al een WK Top 8 speelde.
+![](https://i.ormos.uk/0b/84/0b84e9d89c9b0d84722533d249d5807e4b7be538ed73d0ae1a7d7fa9c2f6e61d.jpg) Victor heeft als Nederlander duidelijk het thuisvoordeel en heeft ook zeker het publiek achter zich aangezien hij de enige Nederlander in de Top 8 is. Dit is tevens zijn eerste keer voor de camera. Aan de andere kant van de tafel zit de veteraan van het gezelschap. Svend Geertsen weet alles van optreden in de spotlights sinds hij op zijn veertiende al een WK Top 8 speelde.
 
 De decks die hier gespeeld worden zijn Rood-Groen Beatdown en Blauw-Groen Madness. Volgens Victor leken zijn kansen aanvankelijk zeer slecht, maar na een avondje testen met vrienden is gebleken dat het er eigenlijk wel goed voor hem uitzag.
 
@@ -115,7 +115,7 @@ Victor 2 – Svend 0
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/euro02/a823.jpg) De Deen moest nu drie keer op rij winnen of ook zijn EK was voorbij. De Nederlandse supporters waren al helemaal lyrisch, mede door het commentaar van Gary Wise en Ben Ronaldson, en later ook van Jeroen Remie. Toch was Victor nog aardig nerveus en pakte hij nog maar wat water.
+![](https://i.ormos.uk/8e/b6/8eb6497ab2250861c69ad400cecb6b65767000ae46b6409c601ad188bef94a39.jpg) De Deen moest nu drie keer op rij winnen of ook zijn EK was voorbij. De Nederlandse supporters waren al helemaal lyrisch, mede door het commentaar van Gary Wise en Ben Ronaldson, en later ook van Jeroen Remie. Toch was Victor nog aardig nerveus en pakte hij nog maar wat water.
 
 Geertsen begon met een Rootwalla en een Aquamoeba terwijl Victor begon met Grim Lavamancer en een Wild Mongrel. Svend pompte een tweede Rootwalla in het spel en viel met beide aan om er een te ruilen tegen Victor´s Mongrel.
 

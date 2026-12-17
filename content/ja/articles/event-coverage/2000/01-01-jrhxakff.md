@@ -50,7 +50,7 @@ render_recovery: []
 
 ### 日本勢チーム紹介
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a979.jpg)*Anchans*
+![](https://i.ormos.uk/0a/d5/0ad5b6b1cd69683295989c14c86e53c6ed0298ffa8df86c63245a947913de32a.jpg)*Anchans*
 
 **Anchans**  
  Player A:藤田修  

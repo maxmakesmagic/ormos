@@ -631,7 +631,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/ptkob06/4th%20Draft%20Suzuki.jpg)
+![](https://i.ormos.uk/b0/4c/b04c0224c5bb0be155e327202a24c380b385688d00195bc9d1fae49fff400fb7.jpg)
 
 長丁場のPT神戸。Round 9を終えた今現在ですら、まだまだあと、6回戦も残っている。
 

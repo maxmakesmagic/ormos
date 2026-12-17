@@ -221,7 +221,7 @@ Standings
 
 *By Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/R10Ikeda.jpg)*初日全勝の池田*「グランプリ神戸、第10ラウンドを開始してください」
+![](https://i.ormos.uk/15/09/1509c4ebe504fe507e7d9d7da6c3915cefc618cc58f7b1a2fb6a51c74a4c0ab0.jpg)*初日全勝の池田*「グランプリ神戸、第10ラウンドを開始してください」
 
 と、ヘッドジャッジのアナウンス。
 
@@ -263,7 +263,7 @@ Standings
 
 池田　「激突2連続で負けたのが痛かった...どっちかでも勝ってればまだ全然勝てたのにね。《憤怒の鍛冶工》積んでて負けるとは思わなかったよ、このラインまでくると、対戦相手の運も帝王クラスやね」
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/R10Ueda.jpg)*初日全勝の植田***Game 2**
+![](https://i.ormos.uk/6b/89/6b89b5e01f32cf5a0063acacda61740dc9572395527efa43c2818242e99df9b8.jpg)*初日全勝の植田***Game 2**
 
 続いて先手の池田。曰く、先手で負けたのははじめてだという。
 
@@ -513,7 +513,7 @@ Standings
 
 *By Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/R11%20Shiozu.jpg)*赤単色の塩津 龍馬*構築・リミテッドを問わず数多くのトップ8経験を持つ「自称元リミテッダー」塩津 龍馬(愛知)と、「神」金子 真実(埼玉)や、「鬼神」八十岡 翔太(神奈川)を擁するIR四天王を率いる石川 錬(神奈川)による重量級な戦いを感じさせる一戦。
+![](https://i.ormos.uk/9e/50/9e508ce949d40b4b53311b3a17e0f5a9b0cb3cb772035e927e322918b80a48e3.jpg)*赤単色の塩津 龍馬*構築・リミテッドを問わず数多くのトップ8経験を持つ「自称元リミテッダー」塩津 龍馬(愛知)と、「神」金子 真実(埼玉)や、「鬼神」八十岡 翔太(神奈川)を擁するIR四天王を率いる石川 錬(神奈川)による重量級な戦いを感じさせる一戦。
 
 といっても、この二人が重量級というわけでなく、お互いがお互い別々の色ながらも、この環境では珍しい単色コントロールでの対決という話だ。
 
@@ -549,7 +549,7 @@ Standings
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/R11%20Ishikawa.jpg)*IRこと石川 錬*1ターン目にいきなり赤単殺しの《ブレンタンの炉の世話人/[Burrenton Forge-Tender](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burrenton+Forge-Tender)》でゲームをスタートする石川。
+![](https://i.ormos.uk/3b/6e/3b6e305161b19388ec7b9d2930eef0cce0b2c96acfdbec1c7b69152c16f8f7b5.jpg)*IRこと石川 錬*1ターン目にいきなり赤単殺しの《ブレンタンの炉の世話人/[Burrenton Forge-Tender](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burrenton+Forge-Tender)》でゲームをスタートする石川。
 
 続く《メドウグレインの騎士》は《タール火/[Tarfire](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarfire)》で除去するものの、ここで土地が止まってしまう塩津。
 
@@ -567,7 +567,7 @@ Standings
 
 *By Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/wotc_maki.jpg)*Wizards of the Coast社の真木 孝一郎*
+![](https://i.ormos.uk/8a/a0/8aa0c1148b8f181dcb19be5b0b644a130bfb2b3aa556746cf8e6c5bc8c33b4ff.jpg)*Wizards of the Coast社の真木 孝一郎*
 
 かつてトーナメントプレイヤーとして名を馳せた二人の日本人がWizards of the Coast社に入社した。おそらく最近のマジック関連ニュースの話題の中でも、もっとも皆さんに関心を持っていただけるトピックではないだろうか。
 
@@ -587,7 +587,7 @@ Standings
 
 **真木**　「もちろん私一人で実現できたわけではなく、時間がないなかで色々なスタッフが頑張ってくれたからなのですが、こういった仕掛けがあった方が楽しいですよね。お祭りですし。このように色々な提案していくのが私の仕事ですね。今回も反省点や改善点が色々見つかっていますので、それを次回に活かしたいと思っています。これからもマジックをよろしくお願いします！」
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/wotc_ibamoto.jpg)*Wizards of the Coast社の射場本 正巳*
+![](https://i.ormos.uk/03/f3/03f3b897d612375d3ffce20f3a7c00d288679a69a8f589f90e5a8fd6e2a4fd6d.jpg)*Wizards of the Coast社の射場本 正巳*
 
 続いて射場本氏。
 
@@ -613,7 +613,7 @@ Standings
 
 **■三原 槙仁(千葉) vs. 大塚 高太郎(神奈川)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/R13%20Ohtsuka%20Mihara.jpg)*大塚 vs. 三原*まずは2006年世界王者の三原と、2007年世界選手権トップ4の大塚のマッチアップ。
+![](https://i.ormos.uk/32/c6/32c6d4d83f60baacab3915c869664f3b65c96d5fcfb6c9dab96e514ec4266b3f.jpg)*大塚 vs. 三原*まずは2006年世界王者の三原と、2007年世界選手権トップ4の大塚のマッチアップ。
 
 さて、ともに世界選手権での日曜日経験をもつ、この二人だが、実は大塚がトップ8入りを決めたその対戦相手が、なんと三原だったのである。
 
@@ -663,7 +663,7 @@ Standings
 
 **■中島 主税(神奈川) VS 小室 修(東京)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/R13%20Nakajima%20Komuro.jpg)さて、隣のテーブルで、三原が大塚との対戦相性のわるさを声高に語るなか、中島と小室はお互いの対戦成績を確認する。
+![](https://i.ormos.uk/82/8a/828a1a1ee67daaebba9f1adeec8bee22e41fde722fa6d21031ed02923e511b4c.jpg)さて、隣のテーブルで、三原が大塚との対戦相性のわるさを声高に語るなか、中島と小室はお互いの対戦成績を確認する。
 
 **中島**　「あれ？もしかしたら、2-0でオレ勝ってない？」
 
@@ -741,7 +741,7 @@ Standings
 
 *By Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/R13%20Ikeda%20Shimizu.jpg)*池田 剛（右） vs. 清水 直樹*環境における先手後手の重要性を熱く語り合う二人。
+![](https://i.ormos.uk/a2/c8/a2c8776237e20fbcc7accba9e84750692a935d7a2f28987779e1ab16067d7a0d.jpg)*池田 剛（右） vs. 清水 直樹*環境における先手後手の重要性を熱く語り合う二人。
 
 **池田**　「先手だったら勝ってたっていう展開、逆に、後手じゃなければ負けないのにっていう展開とかあるからね。ダイスロールは本当に重要だよ」
 
@@ -771,7 +771,7 @@ Standings
 
 **池田 1-0 清水**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/R13%20Ikeda.jpg)*池田 剛は第1ゲームを見事なビートダウンとバーンで勝利した***Game 2**
+![](https://i.ormos.uk/05/e4/05e4e3c6ab16434c0eca64af10d58c7e4e73ea800b542a67f0a87f05988c04f8.jpg)*池田 剛は第1ゲームを見事なビートダウンとバーンで勝利した***Game 2**
 
 **清水**　「さっきの先手だったらな...」
 
@@ -791,7 +791,7 @@ Standings
 
 **池田 1-1 清水**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/R13%20Shimizu.jpg)*自分のデッキを青緑入りエレメンタルと言い張る清水 直樹***Game 3**
+![](https://i.ormos.uk/3a/aa/3aaa21ccafcada3bf1a70dfe722193cd51a404b26b181dbeb934fcb6e4839842.jpg)*自分のデッキを青緑入りエレメンタルと言い張る清水 直樹***Game 3**
 
 先手池田勝利、先手清水勝利、とくれば、やはり先手の池田が第3ゲームの主導権を握る可能性は大きなものだったかもしれない。しかし、池田の潜在的優位性を覆してしまう別の要素がマジックには存在した。そう、マリガンだ。
 
@@ -819,7 +819,7 @@ Standings
 
 **■長岡 崇之(京都) VS 鈴木 延佳(愛知)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/R15Nagaoka.jpg)*長岡 崇之(京都) VS 鈴木 延佳(愛知)*
+![](https://i.ormos.uk/bd/47/bd47de7d0e39cdc44da7a9ff264626e3895318cccd317ab5a173c656c5559720.jpg)*長岡 崇之(京都) VS 鈴木 延佳(愛知)*
 
 マッチの準備をしている最中に、後ろで観戦していた信下 淳(岐阜)が声をかけてくる。
 
@@ -845,7 +845,7 @@ Standings
 
 **■棚橋 雅康(新潟) VS 小室 修(東京)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/R15Tanahashi.jpg)*棚橋 雅康(新潟) VS 小室 修(東京)*
+![](https://i.ormos.uk/82/0c/820ca83e2e8790947b9941e302a3c592f5009caf3a86535970f1372579a5d46e.jpg)*棚橋 雅康(新潟) VS 小室 修(東京)*
 
 そう、この環境は、不思議と土地事故とブン回りで決着がつくゲームが多いのだ。
 
@@ -857,7 +857,7 @@ Standings
 
 **■長島 誠(山梨)　vs　栗原 伸豪(東京)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/R15Nagashima.jpg)*長島 誠(山梨)　vs　栗原 伸豪(東京)*
+![](https://i.ormos.uk/2d/99/2d995c87c7cfe0f0016797b02a149e78394ae5a4b818cb09878dcd6c16c06c8d.jpg)*長島 誠(山梨)　vs　栗原 伸豪(東京)*
 
 破竹の進撃を繰り広げていた栗原も、気づけば勢いを失ってこの順位。
 
@@ -897,7 +897,7 @@ Standings
 
 **■竹林 友(大阪) VS 清水 直樹(東京)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/R15Shimizu.jpg)*竹林 友(大阪) VS 清水 直樹(東京)*
+![](https://i.ormos.uk/16/45/164596754edeb1e0290d351c6353fc786f4c6c18a90ea1ab7eaf4b8113ca37d9.jpg)*竹林 友(大阪) VS 清水 直樹(東京)*
 
 最後に取り上げるこの清水と竹林のエレメンタルとフェアリーの対戦も、またGame 1とGame 2ともに、事故によって、お互いが星を分け合うゲームだった。
 
@@ -917,7 +917,7 @@ Standings
 
 *By Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/QF%20Ikeda.jpg)*Shop Fireball総帥、池田 剛*この神戸の地での対戦を記すときに、日本のトーナメントマジックの歴史について触れる機会が多かったと思う。
+![](https://i.ormos.uk/8a/41/8a415fb803b25a44a868c999b347517dd14eaee72290b3753e2166de43873334.jpg)*Shop Fireball総帥、池田 剛*この神戸の地での対戦を記すときに、日本のトーナメントマジックの歴史について触れる機会が多かったと思う。
 
 そこで、この準々決勝の観戦記事を記す前に、もうひとつ日本のトーナメントマジックの歴史について触れることを許していただきたい。
 
@@ -969,7 +969,7 @@ Standings
 
 **池田　1-1　棚橋**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/QF%20Tanahashi.jpg)*棚橋 雅康***Game 3**
+![](https://i.ormos.uk/76/bf/76bfa576662411756e208ce42756dcd68ca3905446eb1c2648657660619ca1a1.jpg)*棚橋 雅康***Game 3**
 
 池田は1ターン目に《炎族の先触れ/[Flamekin Harbinger](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamekin+Harbinger)》で《煙束ね》を積み込み、即キャスト。
 
@@ -1009,7 +1009,7 @@ Standings
 
 *By Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/SF%20Tanahashi.jpg)*新潟組の対決、まずは棚橋 雅康***棚橋**　「僕と高橋、同郷なんですよ。なんか、因縁めいてません？」
+![](https://i.ormos.uk/7c/98/7c982a6d452521a42b3d6f3210bfaac4b5abf709e076ea8c240668256b295ed9.jpg)*新潟組の対決、まずは棚橋 雅康***棚橋**　「僕と高橋、同郷なんですよ。なんか、因縁めいてません？」
 
 準決勝に向けての心意気を尋ねると、棚橋 雅康(新潟)は、はにかみながらこう答えた、かどうかは定かではないが、同じようなニュアンスのことを伝えてきた。本人ではなく、棚橋のまわりにいるプレイヤーたちが。
 
@@ -1069,7 +1069,7 @@ Standings
 
 ひとつのデックを使い続けてきた人間が、そのデックのポテンシャルを最大限に引き出せるということは、歴史が証明してきている。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/SF%20Takahashi.jpg)*新潟組の対決、今は東京在住の高橋 優太***Game 2**
+![](https://i.ormos.uk/9f/db/9fdb9a9fd55cb2ef7f35ec41aaf14647655f1ca2d655bd7b3033d34ddb4a458a.jpg)*新潟組の対決、今は東京在住の高橋 優太***Game 2**
 
 お互い2枚の土地というオープニングハンド。
 
@@ -1119,7 +1119,7 @@ Standings
 
 *By Masashiro Kuroda*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/Final_Match.jpg)*決勝 : 高橋 優太（東京） vs. 高木 隆之（千葉）*最強の座を争うのはフェアリーとドラン。
+![](https://i.ormos.uk/4e/a4/4ea46f61f555102ff0e9549acd330d9b8ed26d0907ad34c8c5ed75ed3dca6e2c.jpg)*決勝 : 高橋 優太（東京） vs. 高木 隆之（千葉）*最強の座を争うのはフェアリーとドラン。
 
 フェアリーはもはや説明不要なほど有名なデッキであり、その力も各地のPTQやGPTで実証されている。イーブンタイドで強化された点はあまり無いのだが、それでもこれだけの実績を残すことができるあたりはさすがの一言だ。
 
@@ -1150,7 +1150,7 @@ Standings
 
 高木は《雲打ち/[Cloudthresher](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudthresher)》3枚、《外身の交換/[Crib Swap](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crib+Swap)》2枚、《薄れ馬/[Wispmare](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wispmare)》2枚を投入し、《叫び大口》1枚、《不敬の命令/[Profane Command](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Profane+Command)》3枚、《ツリーフォークの先触れ/[Treefolk Harbinger](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treefolk+Harbinger)》1枚、《包囲の搭、ドラン》1枚、《カメレオンの巨像》1枚をサイドアウト。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/Final_Takahashi.jpg)*高橋 優太はグランプリ二大会連続連続優勝という快挙へと挑む***Game 2**
+![](https://i.ormos.uk/c3/f8/c3f8ed53b2ab62f9bc4ade5e51893787421b53ce0b90615b1f095672fd8a2ec3.jpg)*高橋 優太はグランプリ二大会連続連続優勝という快挙へと挑む***Game 2**
 
 高橋は初手に《妖精の女王、ウーナ/[Oona, Queen of the Fae](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oona%2C+Queen+of+the+Fae)》が2枚現れた上に、色マナの出る土地もなくマリガン。先ほどの土地事故もあり非常にいやなムードが漂う。  
  マリガン後のハンドは《島》3枚、《沼》1枚、《名も無き転置》、《謎めいた命令/[Cryptic Command](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command)》。可もなく不可もなくと言ったところだが、やむなくこれをキープ。
@@ -1185,7 +1185,7 @@ Standings
 
 **高橋　1-1　高木**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/Final_Takagi.jpg)*高木 隆之は思わず天を仰ぐ。***Game　3**
+![](https://i.ormos.uk/7c/57/7c570804a91547148197efe8ea4bbbe571868cab7f4a0bc1149f28e34f0da94f.jpg)*高木 隆之は思わず天を仰ぐ。***Game　3**
 
 後手に回る高橋は《呪文づまりのスプライト/[Spellstutter Sprite](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite)》を減らすか悩むも、最終的には変更なし。  
  高木は1ターン目の行動を増やすべく《ツリーフォークの先触れ》をメインデッキに戻し、《萎れ葉の騎兵》をサイドアウトした。
@@ -1200,7 +1200,7 @@ Standings
 
 そして、女王が光臨した。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/Shake.jpg)
+![](https://i.ormos.uk/b5/19/b51942673b91e3f093ffa5ec06e9aa733c2f3d8f8f050661620357c95ef016ae.jpg)
 
 高木には初手から抱えていた《炎渦竜巻》があるため、《雲打ち》か2枚目の《炎渦竜巻》を引ければ大逆転もありえたが...願いはかなわず。  
  高橋は最後のターンにオーバーキル気味の《霧縛りの徒党》を引きあて、その力を十二分に見せ付けたのであった。
@@ -1219,7 +1219,7 @@ Standings
 
 *－ライフが７のあの場で、《苦花》を出さずに《誘惑蒔き》を立ててエンドし、《レンの地の克服者》を《ドラン》で、《萎れ葉の騎兵》を《誘惑蒔き》でブロックします。《萎れ葉の騎兵》に《名も無き転置》を打てば6/1になりますから一方的に《誘惑蒔き》が勝ち、場をリセットして《妖精の女王、ウーナ》を引くまでこらえることができたと思います－*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/OurLegendaryChampion.jpg)*Grandprix Kobe 2008 Champion !*
+![](https://i.ormos.uk/4c/85/4c857ae257a0acce2b16b2a38c0cb95d6b2b3a30319027bdeab12e2dbb3ca363.jpg)*Grandprix Kobe 2008 Champion !*
 
 800人超の大会を制した直後に、これだけの検討ができる。  
  彼がグランプリ連覇という大偉業をなしとげたのも、なんら不思議はない。

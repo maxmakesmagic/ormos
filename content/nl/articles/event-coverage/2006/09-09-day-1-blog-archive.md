@@ -106,7 +106,7 @@ Mathijs boards in 3 [Hideous Laughter](https://web.archive.org/web/2006090900000
 
 Mathijs asks Arsjaad if he tested for the nationals, Arsjaad replies by saying he tested against a limited deck he drafted a few days ago.
 
-![Hideous Laughter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hideous+Laughter)
+![Hideous Laughter](https://i.ormos.uk/e2/2f/e22f53914ed2cb97075620671392632949a9782b98eaefd5ade881c145f3f2ec.jpg)
 
 Mathijs starts with a turn 1 Isemaru, Arsjaad has a Birds Of Paradise, a use for Mathijs' [Deathmark](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark) on turn 2. Luckily, Arsjaad has another Birds, and a [Seal of Fire](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire) for the Isemaru. Mathijs hits nicely when he plays his Ravenous rats, Arsjaad has to discard a Meloku, The Clouded Mirror, and something tells me flyers are pretty good in this matchup, Mathijs only has 4 flyers in his entire deck. Mathijs keeps removing the Birds, he has [Darkblast](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast) for the second one. Arsjaad takes a little time out when He receives a phone call, I'm not sure if that's legal, but luckily for him, the judges didn't notice him. He laughingly tells his friend on the other side of the line that he and Mathijs are the only minorities at the tournament today (people always think they are brothers), and they got paired against each other. Surely the judges must be racists… Mathijs plays a Grotesque, making Arsjaad discard his [Kird Ape](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape). Mathijs keeps playing the beats, he now has a Ghost Councel Of The Orzhova, a Rats and a Grotesque, while Arsjaad only has a Llanowar elves and Predator. He needs to topdeck something fast, because he's only at 6 life at the moment. Luckely, he finds a [Rumbling Slum](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Slum). Mathijs dredges his [Darkblast](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast), an awful dredge if you ask me, he has to put 2 [Mortify](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortify) and a land to the grave. He attacks with his Ghost Councel, arsjaad blocks with the slum, Mathijs [Darkblast](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast)s it and removes his Shost Councel from the game. Arsjaad playsa second Predator. Mathijs topdecks a [Hideous Laughter](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter), and attacks with the Ghost Councel. Arsjaad tries to kill it with 2 Predators, not a very good play, because Mathijs still has a [Ravenous Rats](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats) and all his mana open. Mathijs does the right thing, he deals 2 damage to each of the Predators, removes his Ghost Councel from the game and uses his [Hideous Laughter](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter) to clear Arsjaad's side of the board.
 
@@ -194,7 +194,7 @@ Julien leads 1-0.
 
 ### Game 2
 
-![Trygon Predator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trygon+Predator)
+![Trygon Predator](https://i.ormos.uk/6f/5a/6f5a6036a4ed25bd235eb553a6bb0f00e19b4a33ab62000631a0dfd1ac4f1edf.jpg)
 
 Douwe starts the second game and takes some time thinking to keep or mull his hand. He chooses to take a new hand while Julien is pretty confident with his. Douwe keeps his initial 6 and starts things off with an untapped foundry and a kird ape. Julien, already having more lands in his hand then he saw the previous game, takes 2 for an untapped [Breeding Pool](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool) and casts a Llaowar Elf. Douwe [Seal of Fire](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire)'s it and deals some damage with the ape. Julien plays a land, [Birds of Paradise](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) before passing the turn. Douwe's [Isamaru, Hound of Konda](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda) gets countered by a mana leak and Julien instantly plays an plaxmanta at the end of Douwe's turn. The next few turns Julien doesn't find any answers to Douwe's stream of creatures.
 
@@ -214,7 +214,7 @@ Jelger Wiegersma is one of the most famous Dutch pro's, and he is known for bein
 
 *Ravnica*:
 
-![Lightning Helix](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Helix)
+![Lightning Helix](https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg)
 
 [Lightning Helix](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) over [Auratouched Mage](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auratouched+Mage)  
  Peel From Reality over skyknight legionnaire, [Greater Mossdog](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Mossdog)  
@@ -252,7 +252,7 @@ Jelger Wiegersma is one of the most famous Dutch pro's, and he is known for bein
 
 *Dissension*
 
-![Windreaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windreaver)
+![Windreaver](https://i.ormos.uk/cb/a5/cba5222e6a64c814feaf5d51e14043e6554e05af91663fbbdb5b71f76e1cae2b.jpg)
 
 [Windreaver](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windreaver) (Obvious!!!)  
 [Aurora Eidolon](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aurora+Eidolon) over [Rakdos Carnarium](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Carnarium),l [Enigma Eidolon](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enigma+Eidolon), Aethemage's Touch  
@@ -290,7 +290,7 @@ The first card is the card Rogier picked, the other cards are the most important
  10: (Selesnia Evangel); Seads of Strength  
  11-15: not worth mentioning
 
-![Streetbreaker Wurm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Streetbreaker+Wurm)
+![Streetbreaker Wurm](https://i.ormos.uk/c9/63/c963e054ef896206f088b37f17c81b08856f1a934e282f3dc961c2004252d4be.jpg)
 
 1: [Streetbreaker Wurm](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Streetbreaker+Wurm); [Dryad Sophisticate](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Sophisticate); [Ghor-Clan Savage](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Savage)  
  2: [Izzet Boilerworks](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Izzet+Boilerworks); [Ghor-Clan Savage](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghor-Clan+Savage); [Ogre Savant](https://web.archive.org/web/20060909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Savant)  

@@ -165,7 +165,7 @@ render_recovery:
   - Stifle
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a880.jpg)*「初日最後のフューチャーマッチに選ばれたのは、現時点で無敗のプレイヤーたちです」*
+![](https://i.ormos.uk/b6/77/b6774e60fcf9c986f641e46a79d1d9bc075dacc5b1fe98722723afb3369fb00f.jpg)*「初日最後のフューチャーマッチに選ばれたのは、現時点で無敗のプレイヤーたちです」*
 
 そんなわけで、Mark Rosewaterに先導されて岡本は再度フューチャーマッチエリアへと呼び出された。対戦相手はチーム戦の雄として知られるSlay-Pillage-GerardのJonathan Sonne。岡本は本日すでにJustin Gary、Jon Finkelとアメリカンビッグネームを立て続けに食い物にしてきているわけだが...はたして、「二度あることは三度ある」だろうか？　
 
@@ -177,7 +177,7 @@ render_recovery:
 
 しかし、このまま膠着してしまった段階で...岡本尋の優勢は確固たるものだったのかもしれない。たしかに岡本もSonneも対戦相手のターンエンドにひたすらサイクリングを繰り返して自ターンはドロー・ゴーという作業を繰り返しているだけなのだが、ともかく作業効率がまったく違うのである。すなわち、Sonneはサイクリング専用カードしか使用できないのに対して、岡本の側は不要牌すべてをすきなように交換できるのだから。
 
-![](http://www.wizards.com/sideboard/images/worlds03/a881.jpg)
+![](https://i.ormos.uk/85/18/851870d52a126ae6f843bfdf15889e440b10aa82035755b365a63e7e6b6ccda4.jpg)
 
 《行き詰まり/Standstill》状況下でX=4の《正義の命令/Decree of Justice》サイクリングでダメージクロックを作り出そうとSonneが動きを見せた瞬間に、岡本は3枚のカードを引かれてしまうことも厭わず《狡猾な願い/Cunning Wish》でサイドボードから《堂々巡り/Circular Logic》を調達。そして、《ミラーリの目覚め/Mirari's Wake》が二回の《マナ漏出/Mana Leak》で阻害されたものの...6マナを支払ったことでこれがあっさりと通ってしまい、実質的なマナの絶対量に大きな差が開いてしまったのだった。
 
@@ -189,7 +189,7 @@ render_recovery:
 
 2戦目のSonneは一戦目が嘘のように手ごわかった。というのも、先手2ターン目に彼がプレイした《石臼/Millstone》がなかなかに対処できなかったからである。それでも、2ターン目に素直に《強制/Compulsion》を張らせてもらえたことは大きな助けとなった。
 
-![](http://www.wizards.com/sideboard/images/worlds03/a882.jpg)
+![](https://i.ormos.uk/c1/99/c1991b40ee3c53e61764efaabc81dbba04e06cf5368765b107cada393c1c721f.jpg)
 
 Sonneのすることといったら、ターン終了ステップの《石臼/Millstone》起動くらいのもので、《ミラーリ/Mirari》を《マナ漏出/Mana Leak》のおとりに使ったつかったことで《ねじれの光/Ray of Distortion》を通すこともかなった。タイミングをまったために岡本のライブラリーは相当に磨耗してしまったが...実のところ《狡猾な願い/Cunning Wish》から《クローサ流再利用/Krosan Reclamation》という手段もオプションとして存在しているわけだ。
 

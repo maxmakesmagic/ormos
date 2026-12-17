@@ -173,7 +173,7 @@ render_recovery:
   - Shadowmage Infiltrator
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R5_komuro.jpg">&#10;      <i>「華麗なる天才」小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/7d/be/7dbe6fc21481c60569acf998f29e92be7efe99f616a129db12613027ccd6d1f8.jpg">&#10;      <i>「華麗なる天才」小室 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 今回のプロツアーが行われている会場である、パシフィコ横浜。
 
@@ -219,7 +219,7 @@ Julienの《ワイルドファイアの密使/Wildfire Emissary》を《滅び�
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R5_nuijten.jpg">&#10;      <i>ジュリアン・ナウテン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b1/b8/b1b8a9fecb50eee80086712e3ad8cd39ff1a56f14652aa973ed9b17f1f8ecacb.jpg">&#10;      <i>ジュリアン・ナウテン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 3ターン目に至るまで脅威を展開できないJulienに対して、小室は3ターン目4ターン目と場に《影魔道士の浸透者/Shadowmage Infiltrator》を展開する。この2枚の「ジョニー」によって手札が除去で溢れた小室は、Julienの展開するクリーチャーを続々と除去し、地道にダメージを重ねていく。
 

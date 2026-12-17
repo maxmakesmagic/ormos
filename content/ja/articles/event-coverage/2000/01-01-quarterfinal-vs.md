@@ -44,7 +44,7 @@ archive_source:
   sha256: 4ee4f9b6313abd7c567280385c13115232b7984110f2176152140094fe32b96e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/876.jpg)
+![](https://i.ormos.uk/46/67/46679c3249b23155571c1110fa75d51f7297351a15d95981bd1ac2e10ce99eb7.jpg)
 
 長かった二日に渡る予選ラウンドも終わり、とうとう決勝ラウンドまでやってきた 8 人のプレイヤー達。  
  私はその中の二人、安藤と塩津の記事を取りたいと思う。
@@ -58,7 +58,7 @@ render_recovery: []
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/875.jpg)
+![](https://i.ormos.uk/6d/1e/6d1ea062597c68f67a61bebbbb0109f6d8aa7d1b5818ed8daa3f032d91521f7c.jpg)
 
 先手の塩津。  
  《 Peek 》からののんびりした立ち上がりに対し、安藤は《 Diligent Farmhand 》、《 Wild Mongrel 》と、緑のス晴らしクリーチャー達を順にキャストして行く。  
@@ -83,7 +83,7 @@ render_recovery: []
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/874.jpg)
+![](https://i.ormos.uk/dc/42/dc42a361f27acd3bb21412f1accadfa47f787b1b3641926ce3e00e8db6e0a60a.jpg)
 
 再び塩津の先手でゲームは始まり、 2 ターン目の安藤のキャストする《 Wild Mongrel 》を《 Innocent Blood 》で綺麗に除去し、《 Filthy Cur 》、《 Aven Windreaer 》、《 Zombie Assasin 》と素晴らしい展開を見せつける。
 

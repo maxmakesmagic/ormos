@@ -44,7 +44,7 @@ archive_source:
   sha256: d990a93725f06e8450f896fcdc83ad2222d89fc5ae73f3d7a7784bf0b74bd74b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a754.jpg)　マスターズ最後の舞台となった横浜では、オリジナル風味のエンチャントレスデッキを使用し準優勝している Nassif。先のヨーロッパ選手権でも白黒の命令デッキを作成し見事 Top 8 に入賞している。  
+![](https://i.ormos.uk/23/83/23838ae5525b2c277fd98644a73a03d2ddfaedaa7ec079b70bd1d2fd57258ed0.jpg)　マスターズ最後の舞台となった横浜では、オリジナル風味のエンチャントレスデッキを使用し準優勝している Nassif。先のヨーロッパ選手権でも白黒の命令デッキを作成し見事 Top 8 に入賞している。  
  　Kai は、説明いいっすね。
 
 **Game 1**
@@ -55,7 +55,7 @@ render_recovery: []
 
 　Nassif が二体目の《ナントゥーコの影/[Nantuko Shade](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade)》を召還したところで Kai が動き出す。ターン終了時に《納墓/[Entomb](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb)》を使用し、落としたのは、《のたうつウンパス/[Thrashing Wumpus](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrashing+Wumpus)》。それがすぐさま《死体発掘/[Exhume](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume)》で出現すると、二体並んだ《ナントゥーコの影/[Nantuko Shade](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shade)》を一気にその呪われた爪で蹂躙する。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a760.jpg)
+![](https://i.ormos.uk/c4/7e/c47e660d1ceba3f8d68de03396c6fad8093c84bc86c60c59cff1777ba86c0872.jpg)
 
 　こうなると Nassif は苦しい。元々のクリーチャーサイズの線が細く、更には唯一手札に残った太いクリーチャーは《ファイレクシアの抹殺者/[Phyrexian Negator](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Negator)》。とても出せる状況では無い。なんとか《呪われた巻物/[Cursed Scroll](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)》で《不可思議/[Wonder](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wonder)》を殺し《腐れ肺の再生術師/[Rotlung Reanimator](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator)》での攻撃を行う。
 
@@ -75,7 +75,7 @@ render_recovery: []
 
 　マリガンした Kai が《陰謀団式療法/[Cabal Therapy](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)》を使用する。宣言は《強迫/[Duress](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)》。しかし、明かされた手札は Kai にとって最悪ともいえるものだった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a762.jpg)　《陰謀団式療法/[Cabal Therapy](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)》《萎縮した卑劣漢/[Withered Wretch](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withered+Wretch)》《催眠の悪鬼/[Mesmeric Fiend](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend)》  
+![](https://i.ormos.uk/ac/88/ac88b96f72622751512de683159af242c5a85c2e6d8fce8bcd5ea6b590cd59f8.jpg)　《陰謀団式療法/[Cabal Therapy](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)》《萎縮した卑劣漢/[Withered Wretch](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withered+Wretch)》《催眠の悪鬼/[Mesmeric Fiend](https://web.archive.org/web/20030808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend)》  
  　  
  　捨てるわ墓地掃除するわ。リアニにとって最悪のハンドだ。更に今度は Nassif が宣言する番だ。だが指定してカードは Kai の手札には無く、見えたものは
 

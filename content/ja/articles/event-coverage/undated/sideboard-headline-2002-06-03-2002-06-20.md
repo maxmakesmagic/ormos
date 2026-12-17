@@ -69,7 +69,7 @@ Invitational は大会の前日に参加者全員で観光を行ったりしま�
 
 「[コナン・ザ・グレート](https://web.archive.org/web/20040919222406/http://www.wizards.com/leaving.asp?url=http://cinema.media.iis.u-tokyo.ac.jp/movie.cgi?mid=315&origin=sideboard_jpfeature_20020703a)」はやばいね。毎日見てたよ！
 
-![](http://www.wizards.com/sideboard/images/MI00/988.jpg)…さすがです。
+![](https://i.ormos.uk/54/f3/54f30c5a2afc795607cd87c3d7dd3ce454526cd8168b11d8d91b7bad8d1c2fca.jpg)…さすがです。
 
 よりによって、なんでこの映画なのか**若干気になりますが**、本文でも熱く語**られてしまっているのできっと何かあるのでしょう**。あるのかなぁ。 
 

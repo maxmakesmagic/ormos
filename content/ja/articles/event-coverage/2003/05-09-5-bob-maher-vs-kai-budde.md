@@ -44,7 +44,7 @@ archive_source:
   sha256: 3cca09e7126d567c5b72bce65bf11ee95a971f996f70e07232d801238189bf6a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a907.jpg)*Budde*ファーストドラフトを 2 - 2 で終え、始まる 5 Round 。  
+![](https://i.ormos.uk/b3/7c/b37c273855bc96febd1bb5e937d0801fdf56ed4177b5f6f3e89c9e40ba20ed1f.jpg)*Budde*ファーストドラフトを 2 - 2 で終え、始まる 5 Round 。  
  　  
  ここで負けると確実に初日落ちが確定し、負けることの出来ない所で当たったこの 2 人はなんと、 Budde と Maher 。今季のプロプレイヤーレースで首位と五位という二人である。
 
@@ -71,7 +71,7 @@ Maher の《幸運を祈る》が寿命を延ばし、何時まで経っても�
 
 突然の 2 対 0 取引で Budde のクリーチャーが一方的に死に、そのサイクリングで引いたカードがこれまたなんと《森林守りのエルフ/[Timberwatch Elf](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf)》と、極上のドロー。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a905.jpg)*Maher*細やかな 1 対 1 取引を続け、なんとか優位を保っていた Budde もこれには勝てない。  
+![](https://i.ormos.uk/07/f2/07f26d771fa77ac7eb242c258506e9effd71f3f38a053ca879e77e0b610f7a24.jpg)*Maher*細やかな 1 対 1 取引を続け、なんとか優位を保っていた Budde もこれには勝てない。  
  そのまま《森林守りのエルフ》の力を借り、 Maher が 1 本目を先取。
 
 **Maher 1 - 0 Budde** 

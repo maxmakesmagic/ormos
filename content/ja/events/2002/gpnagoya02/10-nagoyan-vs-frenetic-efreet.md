@@ -166,7 +166,7 @@ render_recovery:
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/gpnagoya02/a950.jpg)A : 小倉陵　(赤緑) 　　　　vs. 藤田修　(赤緑)  
+![](https://i.ormos.uk/50/2e/502e9e2f542850726d92f08849ec329d07438a0a509c413027e7351977aa1644.jpg)A : 小倉陵　(赤緑) 　　　　vs. 藤田修　(赤緑)  
  B : 塩津龍馬(白青タッチ緑) vs. 小宮忠義(白青黒)  
  C : 野瀬恒二(赤緑) 　　　　vs. 堂山剛志(緑黒)
 
@@ -206,7 +206,7 @@ C : 野瀬 vs. 堂山
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpnagoya02/a949.jpg)
+![](https://i.ormos.uk/a7/32/a732a8244967f900bc78d420ea6a7510a89c404c1b570ba1d139cdf4d54506d8.jpg)
 
 　後手の野瀬は 2 ターン目に《墓所を歩くもの/Crypt Creeper》、《巣立つインプ/Fledgling Imp》と展開し、堂山の出すクリーチャーを《ひどい憔悴/Crippling Fatigue》、で除去し、一方的に攻める展開。
 

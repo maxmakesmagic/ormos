@@ -55,7 +55,7 @@ Tras las tres primeras rondas de Estándar son varios los jugadores que lucen un
 
  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1882.jpg)
+![](https://i.ormos.uk/a0/bf/a0bfa1a4d6f6f7d28334a7511ec53f01c50ed3ff2f85b68095206d6a94370bfa.jpg)
 
  
 

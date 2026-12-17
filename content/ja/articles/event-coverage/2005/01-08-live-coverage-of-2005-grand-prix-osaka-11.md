@@ -45,7 +45,7 @@ archive_source:
 render_recovery: []
 ---
 **[www.shop-Fireballpros.com](http://www.shop-fireballpros.com/)**と共にプロツアー・シアトルのサンデーに残った **S.A.I**.のメンバーである**有田 隆一**。今回チームリーダーの射場本が私事で大阪に来られないために、彼の恋人である**下地 愛**とグランプリ・横浜でベスト８入賞を果たしたばかりの**秋山 貴志**を引き連れるというユニットでの参加となった。  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat10_1.jpg) *Triple Mulligan、左から、秋山、有田、下地*  
+![](https://i.ormos.uk/47/ce/47ce1b9c9c4d40a8d51f8cdd3185a1087a6240d5174061930289aaf1613f8fa3.jpg) *Triple Mulligan、左から、秋山、有田、下地*  
  プロツアー・シアトルでもベスト4となった有田が**S.A.I.**で出場すれば注目チームだったわけだが、今回出られなくなった為に正直な話今まで注目していなかった。だが、あれよあれよという間にこのトリプルマリガンは初日全勝にリーチというところにまできたのだ。
 
 **Triple Mulligan**  
@@ -99,7 +99,7 @@ A卓がスタートしたので見てみると、大澤が山2枚の初手をキ
 そうなると今度は有田側が非常に有利となるのだが、この《鼠の墓荒らし/[Nezumi Graverobber](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Graverobber)》の抑止力で有田も5ターン目までクリーチャーを出さずに《風見の本殿/[Honden of Seeing Winds](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Seeing+Winds)》を場におくところからスタートした。
 
 有田が《風見の本殿/[Honden of Seeing Winds](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Seeing+Winds)》を出したことで、次のターン土地を引かないとさすがに不味い状況となった小倉。待望のランドを引けたのは6ターン目で、《浪人の犬師/[Ronin Houndmaster](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Houndmaster)》から本格的にゲームがスタートした。  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat10_2.jpg) *ASAYAN、左から大澤、小倉、高桑*  
+![](https://i.ormos.uk/e1/0c/e10cf7e38046adbfe9ffa4b3d619a6648dcb7d4ca6527324aad80e44167d3809.jpg) *ASAYAN、左から大澤、小倉、高桑*  
  ライフが10ながらも毎ターン2枚ドローの有田と、クリーチャーとライフ面では圧勝だが、十分な土地の無い小倉。どちらに軍配が上がるか注目されたが、場を有利にすすめたのは有田だった。毎ターンの2枚ドローを活かし、潤沢にあるマナから常にブロッカーを召喚。常に確実な相打ちを取りながら、《思考縛り/[Thoughtbind](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtbind)》を握る余裕を見せている。
 
 小倉の天敵である《川の水神/[River Kaijin](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Kaijin)》を場に残して、アタッカーである《空民の鏡術士/[Soratami Mirror-Mage](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Mirror-Mage)》が順調にライフを削る。そこに更に《伝承の語り部/[Teller of Tales](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales)》を展開、と完全に有田のペースになっている。

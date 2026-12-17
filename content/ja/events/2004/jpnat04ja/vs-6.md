@@ -381,7 +381,7 @@ render_recovery:
   - March of the Machines
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/jpnat04/sf1_1.jpg)
+![](https://i.ormos.uk/e0/22/e022411855f2c169edbfac9166f8d93e84b07a3bfbbdfa1e67a03900de97fbcc.jpg)
 
 　今回戴冠すると GP 京都以来の栄冠となる藤田剛史。日本選手権とは相性が悪く、これまでは全然結果の残せない大会だったジンクスを見事破っての準決勝進出となった。
 
@@ -455,7 +455,7 @@ render_recovery:
 
 亀井も 2 枚引かれるのを厭わずに、もう一度《神の怒り/Wrath of God》をキャストして、藤田のドローは《山/Mountain》と《スカークの探鉱者/Skirk Prospector》。そろそろ普通なら落ち着くはずなのだが。
 
-![](https://www.wizards.com/sideboard/images/jpnat04/sf1_2.jpg)
+![](https://i.ormos.uk/5c/56/5c56735bf38a6209620f928ad125b98295065b79f49518bf858e993050044053.jpg)
 
 続く藤田のターンのドローは《ゴブリンの戦長/Goblin Warchief》。  
  …この異常なまでのドローで《頭蓋骨絞め/Skullclamp》をつけてアタック。亀井ライフ 2 。ここで亀井が何もせずに返してきた次ターンにもアタックをしかけると、亀井が《正義の命令/Decree of Justice》をサイクリングしてブロック。しかし、全力で兵士を生み出したためにここでフルタップだ。

@@ -99,7 +99,7 @@ render_recovery: []
 [Stuttgart](/en/events/2007/gpstu07/shuhei-takes-early-lead) (December 15-16, 2007) - *Lorwyn* Sealed with Booster Draft
 
   
- ![](http://www.wizards.com/sideboard/images/EN2007season.jpg)
+ ![](https://i.ormos.uk/21/2a/212a3858f463c86607ce7783450b2bcbbe8811f5c10a1a2f030040a37a323e42.jpg)
 
 **Championships** 
 
@@ -171,7 +171,7 @@ render_recovery: []
 
 [Dallas](/en/events/2007/gpdal07/hall-of-famer-lone-star-in-dallas) (February 24-25, 2007) - Extended
 
- ![](http://www.wizards.com/sideboard/images/EN2006season.jpg)
+ ![](https://i.ormos.uk/6a/6a/6a6a7cf434f86f88556bfb2696c39779f4274994beed3b12bf9368f10ffe87e4.jpg)
 
 **Championships** 
 
@@ -260,7 +260,7 @@ render_recovery: []
 [Lille, France](/en/events/2006/gplill05/forgotten-pros-resurface) (December 18-19, 2005) - Legacy
 
   
- ![](http://www.wizards.com/sideboard/images/EN2005season.jpg)
+ ![](https://i.ormos.uk/55/e2/55e2bf89e790ada82c42520fb762d3e6b92850aec5b77c646a03e63e49f47ef1.jpg)
 
 **Championships** 
 
@@ -370,7 +370,7 @@ render_recovery: []
 
 [Rimini, Italy](/en/events/2004/gprim04/domingo-ottati-gives-rimini-a-rude-awakening) (Sept. 10-11, 2004) - Standard
 
- ![](http://www.wizards.com/sideboard/images/EN2003_2004season.jpg)
+ ![](https://i.ormos.uk/74/76/7476590616d0384dd9ebac0e7bc921eab66e5e540f50367e9d3dd60a0c0dacca.jpg)
 
 **Championships** 
 
@@ -464,7 +464,7 @@ render_recovery: []
 
 [Yokohama, Japan](/en/articles/event-coverage/2003/08-22-live-coverage-of-2003-grand-prix-yokohama) (August 22-24, 2003) - Block Constructed
 
- ![](http://www.wizards.com/sideboard/images/EN2002_2003season.jpg)
+ ![](https://i.ormos.uk/08/08/08087fdc4f3bc8b5c14245fe1a8fa569930cc0384ae2db946ecbab2d3727d620.jpg)
 
 **Championships** 
 
@@ -560,7 +560,7 @@ render_recovery: []
 
 [Sapporo, Japan](/en/articles/event-coverage/2002/08-23-2002-grand-prix-sapporo-coverage) (Aug. 24-25, 2002) - Block Constructed
 
- ![](http://www.wizards.com/sideboard/images/EN2001_2002_season.jpg)
+ ![](https://i.ormos.uk/c9/19/c9199997ec7450363d72c6e19dc0bd71a89f4ec457b85cdb67da5b2c6c5cb52f.jpg)
 
 **Championships** 
 
@@ -674,7 +674,7 @@ render_recovery: []
 
 [Kobe, Japan](https://web.archive.org/web/20080904014216/http://www.wizards.com/sideboard/event.asp?event=GPKOB01) (Aug. 18-19, 2001)
 
- ![](http://www.wizards.com/sideboard/images/EN2000_2001_season.jpg)
+ ![](https://i.ormos.uk/76/3b/763b130103cb0d41165f91e3a7ed4c9f598f2954d5b453faf050a7708961db9d.jpg)
 
 **Championships** 
 
@@ -790,7 +790,7 @@ render_recovery: []
 
 [Porto, Portugal](https://web.archive.org/web/20080904014216/http://www.wizards.com/sideboard/article.asp?x=GPPORTO00/welcome) (Sep. 23-24, 2000)
 
- ![](http://www.wizards.com/sideboard/images/EN1999_2000_season.jpg)
+ ![](https://i.ormos.uk/10/0e/100e2c7a0d056641418aa5583b9bb6c6adf6d0c5915b411483c1e841cf7d14b5.jpg)
 
 **Championships** 
 
@@ -872,7 +872,7 @@ Tours, France (Nov. 26-27, 1999)
 
 [Tohoku, Japan](https://web.archive.org/web/20080904014216/http://www.wizards.com/sideboard/article.asp?x=results/GPTOHOKU99) (Sep. 11-12, 1999)
 
- ![](http://www.wizards.com/sideboard/images/EN1998_1999_season.jpg)
+ ![](https://i.ormos.uk/21/09/2109c6f00787fc59ab89835036722c00a1526038452b8bd266c982bc7ba38901.jpg)
 
 **Championships** 
 
@@ -928,7 +928,7 @@ Chicago (Sep. 25-27, 1998)
 
 [Boston, USA](https://web.archive.org/web/20080904014216/http://www.wizards.com/sideboard/article.asp?x=results/GPBOSTON98) (Sep. 5-6, 1998)
 
- ![](http://www.wizards.com/sideboard/images/EN1997_1998_season.jpg)
+ ![](https://i.ormos.uk/55/96/559638035e87b2660bfc218b9abdd21c9c6b42c0029a8e898a757d89a0c9ae46.jpg)
 
 **Championships** 
 
@@ -978,7 +978,7 @@ Chicago (Sep. 25-27, 1998)
 
 [Toronto, Canada](https://web.archive.org/web/20080904014216/http://www.wizards.com/sideboard/article.asp?x=results/GPTORONTO97) (Aug. 30-31, 1997)
 
- ![](http://www.wizards.com/sideboard/images/EN1996_1997season.jpg)
+ ![](https://i.ormos.uk/c8/5e/c85e9840f5678b6052624869623394578e6cc788197428a7b986b3437206c421.jpg)
 
 **Championships** 
 
@@ -1012,7 +1012,7 @@ Chicago (Sep. 25-27, 1998)
 
 [Amsterdam, Netherlands](https://web.archive.org/web/20080904014216/http://www.wizards.com/sideboard/article.asp?x=results/GPAMSTERDAM97) (Mar. 22-23, 1997)
 
- ![](http://www.wizards.com/sideboard/images/EN1995_1996season.jpg)
+ ![](https://i.ormos.uk/ce/a7/cea7f5b60c60edf7d78a530c2c93b20b45da96c99a02924e0d317637e4558418.jpg)
 
 **Championships** 
 

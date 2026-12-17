@@ -114,7 +114,7 @@ Cavern Harpy,Sea Snidd,Phyrexian Bloodstock,Caldera Kavu,Nightscape Familiar,Pla
 
 ### *Apocalypse*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/928.jpg)Anchans Player A:藤田修
+![](https://i.ormos.uk/aa/53/aa53a19388dcc3c3a48a7bd968e8b7397c79a60e89c39264af448e6c2bfa2e8e.jpg)Anchans Player A:藤田修
 
 Tundra Kavu \*2,Mournful Zombie,Coastal Drake,Dead Ringers,Evasive Action,Bloodfire Infusion \*2
 

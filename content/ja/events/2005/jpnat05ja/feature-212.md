@@ -591,7 +591,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpnat05/jpd2_osaka.jpg"><br><i>崖っぷちの12番卓で奮闘する逢坂</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b6/10/b610f245ba05283283241e6a808f58089084f3eee52afffc2a33034c6e57d582.jpg"><br><i>崖っぷちの12番卓で奮闘する逢坂</i></td></tr></tbody></table>
 
 第12ポッド。どうしてこのラインのポッドがフィーチャーされているかと問われれば、それは「崖っぷちである」というストレートな回答を以って、会話を成立させる事が出来る。
 

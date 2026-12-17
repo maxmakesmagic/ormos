@@ -65,7 +65,7 @@ render_recovery:
 
 　マッチの前、プレイヤーたちは他のプレイヤーのデッキリストの情報を知る機会を与えられた。ヘインの黒緑デッキが《[適者生存](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E9%81%A9%E8%80%85%E7%94%9F%E5%AD%98)》《[繰り返す悪夢](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E7%B9%B0%E3%82%8A%E8%BF%94%E3%81%99%E6%82%AA%E5%A4%A2)》《[グリセルブランド](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E3%82%B0%E3%83%AA%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89)》そして《[台所の嫌がらせ屋](https://web.archive.org/web/20120831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=%E5%8F%B0%E6%89%80%E3%81%AE%E5%AB%8C%E3%81%8C%E3%82%89%E3%81%9B%E5%B1%8B)》をフィーチャーしたものであると知ると、LSVはこのマッチを取るためには彼の赤単バーンデッキで速やかなスタートを切る必要があることを理解した。
 
-![Recurring Nightmare](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recurring+Nightmare)
+![Recurring Nightmare](https://i.ormos.uk/c1/c1/c1c1fa2ca4896d1aa4dce8e18b6757fa701b53c4a501f0b0e031f5c3e4eb25cb.jpg)
 
 ![ã‚°ãƒªã‚»ãƒ«ãƒ–ãƒ©ãƒ³ãƒ‰](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E3%82%B0%E3%83%AA%E3%82%BB%E3%83%AB%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89)
 

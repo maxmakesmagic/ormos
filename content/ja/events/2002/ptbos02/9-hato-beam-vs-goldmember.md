@@ -285,7 +285,7 @@ render_recovery:
   - Centaur Chieftain
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a846.jpg">&#10;        <i>Hato Beam vs. Goldmember</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/c0/8d/c08db9b6e1fe8a31c20a870e515a7dc54d668a250f0404634061b81493de54de.jpg">&#10;        <i>Hato Beam vs. Goldmember</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Hato Beam**  
  A:桧垣貴生(UW+g)  
@@ -309,7 +309,7 @@ Rade といえば《森を護る者/Sylvan Safekeeper》をデザインした人
 
 ドラフトでは後手に回ってしまった Goldmember としては、とりあえず《司令官イーシャ/Commander Eesha》+《栄光/Glory》デッキである Olle Rade が勝利することが大前提。その上で Osterberg と Karlssen が「鬼まわり」することに期待する...といったところだろうか。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a845.jpg">&#10;        <i>(左から)桧垣貴生、大磯正嗣、上野一樹</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/c4/35/c4353236265aee52db6e1a27fea5f15fd35a1720f482d02211a344165e84a987.jpg">&#10;        <i>(左から)桧垣貴生、大磯正嗣、上野一樹</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **■Table:B**  
  **大磯正嗣 vs. Olle Rade** 
@@ -340,7 +340,7 @@ Rade といえば《森を護る者/Sylvan Safekeeper》をデザインした人
 
 ただ、そのときの大磯のハンド内容は実に充実したものだった。そう、《モルグの窃盗/Morgue Theft》、《燃えさしの火弾/Ember Shot》、《グレイブディガー/Gravedigger》、《取り憑かれたエイヴン/Possessed Aven》、《ゾンビの暗殺者/Zombie Assassin》といったカードたちがひしめいていたのである。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a844.jpg">&#10;        <i>Olle Rade(中央)率いる Goldmember</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/50/a0/50a0cf76bba80b33c89873a71d45ce8708618a60cd1605adaf1c0555fa1f8430.jpg">&#10;        <i>Olle Rade(中央)率いる Goldmember</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 結局、除去しても除去しても《取り憑かれたエイヴン/Possessed Aven》と《屍肉ワーム/Carrion Wurm》が戻ってくるという状態になってしまい、みるみるうちに Rade のライフは減少していった。そして、大磯はなんとも残酷なカードでとどめをさすのである。
 

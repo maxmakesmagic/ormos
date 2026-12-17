@@ -120,13 +120,13 @@ render_recovery:
 　Alex 先手。  
  　だが先に動くのは OMS 。《日を浴びるルートワラ/Basking Rootwalla》で攻撃を始めるが、 OMS が 2 ターン目に置いた土地が《さびれた寺院/Deserted Temple》だったので、ここは賭けと、森を《腐臭の地/Rancid Earth》で破壊。  
  　OMS の3 ターン目、結局森をセットされるが、次のターンの Alex のドローはなんと 2 枚目の《腐臭の地》！  
-![](http://www.wizards.com/sideboard/images/ptosa02/a861.jpg)　これにより動きが完全に停止した所で、OMS の引いてくるのは更なる《さびれた寺院》。  
+![](https://i.ormos.uk/cd/a8/cda85f2eadd0757bced009c3a18af0f8bc22af73979f99a44eac33741cbc46f3.jpg)　これにより動きが完全に停止した所で、OMS の引いてくるのは更なる《さびれた寺院》。  
  　完全にカラーレス地獄に嵌ってしまい、そこにとどめと Alex が放つ《精神ヘドロ/Mind Sludge》！
 
 　場も手札も腐り果てた OMS に未来は無いと思ったのだが、Alex にも続く攻めてを発見できずに、攻めあぐねいていると、OMS はやっとの思いで森を引き当て、一気に展開。  
  　これを 2 回の《もぎとり/Mutilate》によってクリーチャーを流すが、溜まり溜まった物を一気に放出し、最後にはしっかりと《踏み荒らし/Overrun》にまで繋げてしまい、まさかの 1 勝を手に入れる事となった。
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a860.jpg)Alex 0 - 1 OMS
+![](https://i.ormos.uk/4e/e8/4ee88a7865137d87226498af712ff5adb229c874ff0a7c9b26f67ff33e02e58d.jpg)Alex 0 - 1 OMS
 
 ### Game 2
 

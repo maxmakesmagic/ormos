@@ -357,7 +357,7 @@ render_recovery:
   - Mesmeric Fiend
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a714.jpg)
+![](https://i.ormos.uk/e4/9c/e49c6870a1a461337386b3840e3557747e469f1d41b683db82f8ca5f9b511e97.jpg)
 
 　決勝進出を賭けた大一番。一昨年の世界選手権ベスト８、昨年優勝者と世界選手権で異様な強さを誇る Tom 。対するはマジック界最高の頭脳の持ち主と噂される YMG の David 。Tom が王道を行く黒コントロールを、David は青緑の高速ウイニー形態。プロツアー大阪の決勝を思わせる勝負だ。
 
@@ -414,7 +414,7 @@ render_recovery:
 
 　Tom は腹をくくる、いや開始前からくくり終わっている。ミラーリを起動し、腐臭の地で David に残された唯一の島と、森を破壊する。一枚毎に臭気が二人を襲い、そのライフを抉る。Tom 3。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a715.jpg">&#10;        <i>David Humpherys 「現在、世界一周中」</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/ed/de/eddeb580b887747e9b4a764d549de77be684c737d03a03b24a4b49ff089ccbb8.jpg">&#10;        <i>David Humpherys 「現在、世界一周中」</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　0 と 1 の差。
 

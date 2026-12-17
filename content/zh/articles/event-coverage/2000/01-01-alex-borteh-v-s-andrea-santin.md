@@ -44,7 +44,7 @@ archive_source:
   sha256: 5c8a91e068b226398269fdbf045591519c23781abcaa74625f646968b9d41f2c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/501.jpg)*Alex Borteh vs. Andrea Santin*
+![](https://i.ormos.uk/5c/0b/5c0b7cad4b976dc1b599bb96a75776ff99413ec56020571f4abf184cec5771f0.jpg)*Alex Borteh vs. Andrea Santin*
 
 首先，为各位中文读者报导决赛第一轮之结果：  
  Antoine Ruel以3-2击败Tommi Hovi  
@@ -56,7 +56,7 @@ render_recovery: []
 
 Alex Borteh 1 - Andrea Santin 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/498.jpg)*Andrea Santin*
+![](https://i.ormos.uk/42/0a/420ad4082ca41dccb9f38981e9959959eb3b1a76c05973f13fbc2adbc4e16e25.jpg)*Andrea Santin*
 
 Alex在第二盘中仍试图以快攻击败对手。双方均于第二回合下保镳，但Andrea的保镳从未激活过，反而是后手的Alex不停地将对方生物回手，并在《亚特兰提斯领主》领军下不断发动攻势。但Andrea的魔法力一直非常充裕，而Alex虽一路将Andrea打到剩4，但资源已逐渐用尽。Andrea在四回合《唱反调》，第七回合定下求，并于之后将《亚特兰提斯领主》回手，暂时稳住局势。  
  此时只剩1点生命的Andrea一直仅有两个生物以进行防御与横置自己的球；有三个生物的Alex则受求牵制，局面进入「多一个生物就赢」的惊险状况。在许多次反击战争之后，Alex终于在第十七回合打出第四张《珍珠三叉戟人鱼》，在两波攻击后赢得这场精采的对局。  
@@ -68,7 +68,7 @@ Alex Borteh 2 - Andrea Santin 0
 
 Alex Borteh 2 - Andre Santin 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/530.jpg)*Alex Borteh*
+![](https://i.ormos.uk/61/85/6185256e0f75e0555176e95bf2d1f420ef29e9919787d5a13330dc74bd579d1a.jpg)*Alex Borteh*
 
 第四盘则相当的有意思。Andrea决定再调度，因其起手是五张地，《横阻》与《反击咒语》，基本上完全无法成事。调度后的六张牌中仅有一张地，而他确实也在之后的几回合中完全抓不到第二张地。同时Alex二回下《掠夺人鱼》开始滤牌，三回下《伏特里亚商人》，四回定《唱反调》，大致掌握了初盘的优势。  
  此时Andrea急需地牌，Alex则急需生物以趁此优势获胜。商人一点点地削减Andrea的生命，而Andrea终于先一步抓到了第二张海岛，并于下回合打出港，之后终于在一场反击大战后有了两个生物：《掠夺人鱼》与《根潭盗贼》。  

@@ -44,7 +44,7 @@ archive_source:
   sha256: a7bca4f38e87e9510ef7f3f22a08517764d98d0157142bbef9b66f7725ee6e35
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JPNAT01/231F.jpg)*Japanese Legend*歴戦の勇士たる塚本俊樹。  
+![](https://i.ormos.uk/d8/1e/d81e02c63ec46afcfc3075887d035886d5745519c83d96a9ce521552fba65a46.jpg)*Japanese Legend*歴戦の勇士たる塚本俊樹。  
  ご紹介するのは、いつものように偵察の意味を兼ねて、彼が強豪とよばれる面々に最新のデッキ情報を尋ねているときの一コマだ。お相手は「日本マジック界のカリスマ」こと森雅也。  
  ご存知の様に、塚本は「大会直前に仕入れた」松尾悟郎制作の 5cG や信下淳制作の Rising Waters でタイトルを獲得したりしてきているわけである。  
  あまりにも有名になってしまったエピソードなので、ご披露しよう。

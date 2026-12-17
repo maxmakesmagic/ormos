@@ -53,7 +53,7 @@ archive_source:
   sha256: f5606a031662a33ee423725449dcaef4eeb131ec9ddeb39d7445892b38f32672
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/598.jpg)
+![](https://i.ormos.uk/7f/88/7f888a99c7200b902c57d8f9eb1e4e13a070b2535590c9221c8841965e9cc97e.jpg)
 
 **Game 1**
 

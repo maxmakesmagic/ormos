@@ -359,7 +359,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/R10%20Ibamoto.jpg"><br><i>射場本 正巳</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/09/2a/092a8a31a90be16ab800768cce0ae7a6b9218dbb03553b4724a3109db6f068c3.jpg"><br><i>射場本 正巳</i></td></tr></tbody></table>
 
 射場本がトーナメントシーンに帰ってきた。
 
@@ -389,7 +389,7 @@ render_recovery:
 
 **射場本 1-0 齋藤**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/R10%20Saito.jpg"><br><i>齋藤 友晴</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/43/8a/438ad628fbacd21923f53f0d3b13033d1f6dacd3957fab3cbb76e097871efd9b.jpg"><br><i>齋藤 友晴</i></td></tr></tbody></table>
 
 ### Game 2
 
@@ -410,7 +410,7 @@ render_recovery:
 
 **射場本 1-1 齋藤**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/R10%20Both.jpg"><br><i>齋藤 vs. 射場本</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2a/1d/2a1df8163e43a2bd169dd9dbc26de969713253cea02eaa25ce262ac70da73c3c.jpg"><br><i>齋藤 vs. 射場本</i></td></tr></tbody></table>
 
 ### Game 3
 

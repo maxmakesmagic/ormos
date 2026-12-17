@@ -445,7 +445,7 @@ render_recovery:
   - Spell Snare
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R12_Ymaguchi.jpg">&#10;      <i>山口 祐一</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/65/07/650782102d08018cfa9a2acfed9f0e68c87e1eecf85b001ac09357ec23357bc0.jpg">&#10;      <i>山口 祐一</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 昨年末のThe Finalsで初日を全勝しTop 8入賞、その年の「登竜門」をくぐったプレイヤーとして華々しく紹介された山口 祐一。スタンダードでは「歴伝」エクステンデッドでは「ハートビート」と非常にパワフルなデックを操った構築屋の彼は、まだ、ギリギリTop 8の目を残すこのラインで、構築の維持を見せるべくパワフルな連勝からの日本代表入りを虎視眈々と狙っている。
 
@@ -508,7 +508,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R12_Morita.jpg">&#10;      <i>森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d3/a8/d3a88ad720d420f591601cbdbbb43b0ede51c96a6017e756ca0c76a2896d2f1a.jpg">&#10;      <i>森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 気を取り直して先攻の森田。
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a998.jpg)
+![](https://i.ormos.uk/c8/09/c8096da0137e0a00010748a020e486620b365c5151b31aa697d4e2774d5b10e3.jpg)
 
 　言うなれば日英デッキビルダー対決。
 
@@ -72,7 +72,7 @@ render_recovery:
 
 　ここからOrmerod は《予言の稲妻/Prophetic Bolt》連発での除去を試みたのだったが、これはもちろん《サイカトグ/Psychatog》ならではのパンプアップで交わされてしまい、なんとダブルマリガンノーランドスタートの石田がダメージレースで先行することとなる。続く《火炎舌のカヴー/Flametongue Kavu》も、もちろんこの変幻自在のファッティをストップすることはかなわない。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a993.jpg)
+![](https://i.ormos.uk/ab/2e/ab2e5c5f17c0ebcffce460df8285194263276a2106c833af17bc5f9450f8685d.jpg)
 
 ...あがく Ormerod という開幕数ターンからは考えられない展開となり、そこに石田は《影魔道士の浸透者/Shadowmage Infiltrator》までを加えたのだった。これは即座に除去されてしまったのだが、《サイカトグ/Psychatog》というエイトグらしからぬエイトグが薄ら笑いを浮かべつつ居座ったままである。  
  　  
@@ -92,7 +92,7 @@ render_recovery:
 
 　結局、やはり石田が着々と状況をコントロールしつつ、ついにはビートダウンを開始するに到るわけだった。万能ブロッカーである《夜景学院の使い魔/Nightscape Familiar》を召喚して万全の状況とし、あとはエイトグで確実に時計の針を進めていくのみだ...。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/masterssd02/a992.jpg)
+![](https://i.ormos.uk/d5/b0/d5b0ef6065821e74a3e5e1ec098faecb4e90ed44f34e61fdac0cb6dde2a7bd85.jpg)
 
 死期を悟ったOrmerod は左手でボサボサの頭髪を掻きながら、子供のような笑顔を浮かべながら右手を差し出してきた。そう、ノーサイドの握手を求めてきたのだった。
 

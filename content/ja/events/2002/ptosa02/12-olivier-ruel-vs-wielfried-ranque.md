@@ -185,7 +185,7 @@ Ruel 1 - 1 Wielfried
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a741.jpg)　再び先手を取った Wielfried はマリガンをするも、 1 ターン目に《敏捷なマングース/Nimble Mongoose》を出してくる。  
+![](https://i.ormos.uk/5f/cd/5fcd2a5be931fed480d969bd83c145d06bdc775e3d7d9e450ce2db767390605c.jpg)　再び先手を取った Wielfried はマリガンをするも、 1 ターン目に《敏捷なマングース/Nimble Mongoose》を出してくる。  
  　対する Ruel はまたまた 2 ターン目に《ナントゥーコの影》、 3 ターン目にも《ナントゥーコの影》と、このマッチでいったいどれだけの初手率なのだろうか。  
  　  
  　なんとか 1 匹に《麻痺の感触/Stupefying Touch》を引いて《敏捷なマングース》と相打ちにするが、どうしてももう一匹が止まらない。

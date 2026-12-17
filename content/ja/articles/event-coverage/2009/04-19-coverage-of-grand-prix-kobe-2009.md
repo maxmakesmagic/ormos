@@ -138,7 +138,7 @@ Yuuya Watanabe, 2-1
 
 [.](https://www.youtube.com/watch?v=cLwe4NY2NYs)
 
-[![](https://media.magic.wizards.com/image_legacy_migration/vi/cLwe4NY2NYs/0.jpg)](#)
+[![](https://i.ormos.uk/08/90/08907cf816efa08dedf7cecfe5c4f02236b1c5fcc67a626d393fc98ecceefe7e.jpg)](#)
 
 ## EVENT COVERAGE
 
@@ -1145,7 +1145,7 @@ GP　Top 8に6回
 
 **Game 2**
 
-![Kird Ape](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kird+Ape)
+![Kird Ape](https://i.ormos.uk/a7/8c/a78c87a271e1495cc050e5d0c1b9dd3b16ae64d47ee79adbc5bc631d4336abdc.jpg)
 
 先手の塩津は、《思案/[Ponder](https://web.archive.org/web/20090419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder)》《魔力変/[Manamorphose](https://web.archive.org/web/20090419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manamorphose)》《差し戻し》《仕組まれた爆薬/[Engineered Explosives](https://web.archive.org/web/20090419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives)》そして《精神の願望/[Mind’s Desire](https://web.archive.org/web/20090419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%E2%80%99s+Desire)》と内容は充実しているものの、土地が《戦慄艦の浅瀬》という、色マナの供給に苦労しそうな手札を小考の後にキープ。
 
@@ -1934,7 +1934,7 @@ Kuoは、そのアタック宣言を確認すると、握手によって斎藤�
 
 **Game 3**
 
-![Ponder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
+![Ponder](https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg)
 
 先手の渡辺はマリガンのチェックをおこなう。
 

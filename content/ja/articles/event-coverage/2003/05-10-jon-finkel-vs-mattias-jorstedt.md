@@ -44,7 +44,7 @@ archive_source:
   sha256: 1702e9832ebc6f669301e8e3996bc36bf6069a9bfa9337e87baad54007e5f5b9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a697.jpg)*Jon Finkel*　今季三回目の決勝ラウンド進出を果たしているMattias Jorstedtと、こちらも二度の決勝ラウンド進出となったJon Finkel。ともにONS-ONS-ONSフォーマットのリミテッドであったPT Chicagoで勝ち残っているわけだから、この環境への理解の深さは世界有数といって過言でないだろう。
+![](https://i.ormos.uk/05/4b/054baf8d30a4965e74626a82668ae9d10f3baaa6b08af5a236894adf2a34d5d0.jpg)*Jon Finkel*　今季三回目の決勝ラウンド進出を果たしているMattias Jorstedtと、こちらも二度の決勝ラウンド進出となったJon Finkel。ともにONS-ONS-ONSフォーマットのリミテッドであったPT Chicagoで勝ち残っているわけだから、この環境への理解の深さは世界有数といって過言でないだろう。
 
 **Game 1**
 
@@ -66,7 +66,7 @@ render_recovery: []
 
 　再び先手 Finkel 。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a698.jpg)*Mattias Jorstedt*　お互いクリーチャーの相打ちを続け、Finkel の場に《森林守りのエルフ/[Timberwatch Elf](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf)》が残る。
+![](https://i.ormos.uk/91/b0/91b05bf77deceecadebb207c1f856a8427f31cfd695b5b28c85e0234f71f13fa.jpg)*Mattias Jorstedt*　お互いクリーチャーの相打ちを続け、Finkel の場に《森林守りのエルフ/[Timberwatch Elf](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf)》が残る。
 
 　さて、ここからと言う所で一旦土地がストップする Finkel 。
 
@@ -83,7 +83,7 @@ render_recovery: []
 
 　初手に 2 枚の森しかないが、《火花鍛冶/[Sparksmith](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith)》がある事を確認すると、Finkel が keep と宣言し、ゲームを開始。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a692.jpg)*Pro Tour Semifinals*　だが無常にも土地自体が止まってしまい、にっちもさっちも行かない所で、 Mattias  
+![](https://i.ormos.uk/5b/0f/5b0f53e7a915de526c3b711d9d99fb57815bc01cab8f52bc65fa6dfd4b66e37c.jpg)*Pro Tour Semifinals*　だが無常にも土地自体が止まってしまい、にっちもさっちも行かない所で、 Mattias  
  はこれ以上ないぐらいのデッキ展開でゲームを進める。
 
 　 1,2,3 ターンと場を展開し、Finkel がやっと引いてきた 3 枚の土地から出す《変異/Morph》をすぐさまショックで除去。

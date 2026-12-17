@@ -44,7 +44,7 @@ archive_source:
   sha256: c27cf069ad2eb0d67fcd9f18c18ede691586c87a769c24b3a50dff938e06c467
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/EURO01/777.jpg)
+![](https://i.ormos.uk/a9/95/a9958199697c7b252dcd8734186fe0c0b99dd93401e80f027115a35b4db68803.jpg)
 
 La finale vient de s'achever, et comme prévu, Eivind Nitter l'a emporté sans grande difficulté. Bon, ce n'était peut-être pas entièrement "comme prévu", puisque le match-up était assez mauvais, mais qui pouvait penser que Dave Montreuil parviendrait à arrêter l'homme en rouge?
 

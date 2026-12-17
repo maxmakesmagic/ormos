@@ -241,7 +241,7 @@ Thalerは、ドイツで車を販売するセールスマンとして忙しく�
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/QF1_Mitamura_Thaler.jpg">&#10;      <i>三田村</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/01/1c/011c84cddea1a003c6fd43adb8dc1f223179844c19826d88b1955f9e7aedb4bf.jpg">&#10;      <i>三田村</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 先手の三田村が1マリガンからキープ。土地が2枚だけと、土地破壊デッキであるThalerに対して苦しく映ったが、無事に3枚目を引き当てて《影魔道士の浸透者/Shadowmage Infiltrator》をプレイ。順調に土地を引き当てる三田村は、さらに変異を追加する。
 
@@ -271,7 +271,7 @@ Thalerも、2枚の《明日への探索/Search for Tomorrow》待機から《�
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/QF1_Mitamura.jpg">&#10;      <i>三田村はセイラーと固い握手を交わした</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d5/f2/d5f2e97113fdaa4bfde246cfa35fdeead279018d5a41a6c12e2a56f6672406c5.jpg">&#10;      <i>三田村はセイラーと固い握手を交わした</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Thalerが《明日への探索》から《ムウォンヴーリーの酸苔》という理想的な立ち上がり。一時的に、土地の枚数は5対1まで差がついてしまう。
 

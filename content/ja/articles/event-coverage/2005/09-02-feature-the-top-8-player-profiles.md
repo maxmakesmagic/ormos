@@ -110,7 +110,7 @@ render_recovery: []
 **今回の日本選手権にむけて一緒に練習した相手やチーム**：福岡で、林さん、重原さん、諸藤さん  
 **日本選手権が10年目ですが、選手権関連で何か思い出があったら教えてください**：毎年ベスト8止まり。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/t8_morofuji.jpg)*■諸藤 拓馬* 
+![](https://i.ormos.uk/44/5d/445d5f72e0b1975219d663afbf0d3195d578e6ba429e0c854def90586a5c13ac.jpg)*■諸藤 拓馬* 
 
 ### ■諸藤 拓馬/Takuma Morofuji
 
@@ -126,7 +126,7 @@ render_recovery: []
 **今回の日本選手権にむけて一緒に練習した相手やチーム**：練習してません。  
 **日本選手権が10年目ですが、選手権関連で何か思い出があったら教えてください**：初めて予選に出た時に通過して東京で出場した時マジックって規模がでかいなぁと思いました。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/t8_nobushita.jpg)*■信下 淳/* 
+![](https://i.ormos.uk/34/e3/34e3ce5564605fcd677e166f0d22cbf568cfe4eedc8b91cebf2c456d2929e728.jpg)*■信下 淳/* 
 
 ### ■信下 淳/Jun Nobushita
 
@@ -144,7 +144,7 @@ render_recovery: []
 **今回の日本選手権にむけて一緒に練習した相手やチーム**：森 勝洋＆FIRE BALLの人たち  
 **日本選手権が10年目ですが、選手権関連で何か思い出があったら教えてください**：長く出てると勝てるときもあるのね。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/t8_shimura.jpg)*■志村 一郎* 
+![](https://i.ormos.uk/a0/68/a068fcd2e7e66a7eb696f70854a10a7cbdb249ecbf1a4bc2252620c2df931763.jpg)*■志村 一郎* 
 
 ### ■志村 一郎/Ichiro Shimura
 
@@ -162,7 +162,7 @@ render_recovery: []
 **今回の日本選手権にむけて一緒に練習した相手やチーム**：斉藤 友晴・鍛冶 友浩  
 **日本選手権が10年目ですが、選手権関連で何か思い出があったら教えてください**：スタンダードでいつも勝てない。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/t8_iyanaga.jpg)*■彌永 淳也* 
+![](https://i.ormos.uk/16/b5/16b5972522c7d86c65e1938b56794f89ab577562912eaf9e4698f8d5f29fa2b1.jpg)*■彌永 淳也* 
 
 ### ■彌永 淳也/Jun'ya Iyanaga
 

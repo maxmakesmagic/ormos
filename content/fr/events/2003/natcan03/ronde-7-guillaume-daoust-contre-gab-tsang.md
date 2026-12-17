@@ -77,7 +77,7 @@ render_recovery:
   - Barkhide Mauler
   occurrences: 25
 ---
-![](http://www.wizards.com/sideboard/images/natcan03/a946.jpg)
+![](https://i.ormos.uk/e8/9a/e89a53301c992863bbca21b11bb8d7a7917276d6191a7bcb94cb4b0267995bb5.jpg)
 
 Gab et Guillaume sont les seuls joueurs sans défaites après les six premières rondes. Gab a drafté un deck bleu blanc avec 3 Dragon Scales, Guillaume a un deck rouge vert avec des grosses bêtes et 3 Goblin Clearcutter. Guillaume admet qu'il connaît mal *Scourge*, et qu'il n'a pas réaliser assez que vite que Decree of Savagery serait bon dans son deck. 
 

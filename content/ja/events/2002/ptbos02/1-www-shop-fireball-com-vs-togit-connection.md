@@ -261,7 +261,7 @@ render_recovery:
   - Resilient Wanderer
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a968.jpg">&#10;        <i>TOGIT(左) vs. Fireball</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/2d/e3/2de34be51218b62bb269497fde58e983d0a33f97d673a4adb39295eddff53355.jpg">&#10;        <i>TOGIT(左) vs. Fireball</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 [**Fireball**](http://www.shop-fireball.com/)  
  A:岡本尋(RG)  
@@ -301,7 +301,7 @@ render_recovery:
 
 **Game 1** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a975.jpg">&#10;        <i>www.shop-fireball.com</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/d0/5d/d05dc3d1be73ef41c469c94690538eff69627c3a23dd4200c7e8ca4e9485f07e.jpg">&#10;        <i>www.shop-fireball.com</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　Gary Wise や Scott Johns が Mike Turian とともにトロフィーを掲げたのが一昨年のニューヨーク大会だったわけだが、そのチームは間違いなく Turian を中心としたものだった。そもそも、"Potato Nation"を強引に和訳すると「Mike Turian 王国」というわけなのであって、それくらい Turian は強い。
 
@@ -330,7 +330,7 @@ render_recovery:
 
 **Game 1 and 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a969.jpg">&#10;        <i>左から Osyp Lebedowizc , Eugene Harvey , Michael 'Potato' Turian</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/93/f2/93f2aa86444b9d940e99e39d72cf3960b2065bddab1ec74fa6d5dc4f20f6695c.jpg">&#10;        <i>左から Osyp Lebedowizc , Eugene Harvey , Michael 'Potato' Turian</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　今年度のアメリカ王者という強敵を前に必勝を義務付けられた池田剛。そして、彼はここ一番での勝負強さをわれわれに見せ付けてくれる。
 

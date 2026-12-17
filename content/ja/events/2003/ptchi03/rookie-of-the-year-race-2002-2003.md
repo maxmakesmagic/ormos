@@ -53,7 +53,7 @@ archive_source:
   sha256: b1c04c2058e79df2e0e0c6aa1ba4e3b3adf0f0558d51674d9857a828ef0f6931
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/ptchi03/a940.jpg) 　*「...今年は有望なのがいないね」* 
+![](https://i.ormos.uk/05/52/0552a7cf6e45534833b5708a7399e43cabada94b9ebbf057a2f357a828b4b878.jpg) 　*「...今年は有望なのがいないね」* 
 
 　と、なんとも失礼な話が関係者の間で飛びかっていた。
 

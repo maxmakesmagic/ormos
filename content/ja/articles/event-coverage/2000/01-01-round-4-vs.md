@@ -44,7 +44,7 @@ archive_source:
   sha256: c9f5304c853b178cc515fe75f4ccbca491719f9bc26759bb30db3d92872ec89a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/975.JPG)
+![](https://i.ormos.uk/6b/53/6b53031eee6d2e72c95e73a62e6a164fdb319d1330e2e49da7c504177f7ff28d.jpg)
 
 　昨年度 APAC Champion 岡本　尋、最近は今ひとつ調子が悪く Feature されていなかたっと言うがやはり日本トップの一人であることは間違いないだろう。  
  　対する黒田も負けてはいない GP Finalist 日本代表経験有り等、こちらも岡本も負けていない。  
@@ -66,7 +66,7 @@ render_recovery: []
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/976.JPG)
+![](https://i.ormos.uk/74/6b/746b59a55f4920d75ceff3b662196ed124c4680175d484e03094995d9ae6f3f5.jpg)
 
 　先攻岡本は何も無かったが、黒田は 1 ランドでマリガンを選択 illusion - Donate Deck 相手に 1 枚のロスはでかいが運は黒田を見放しておらず、1 ターン目エルフ 2 ターン目《 Spike Feeder / スパイクの飼育係 》とマリガンしてもデッキは回っていった。
 
@@ -75,7 +75,7 @@ render_recovery: []
 
 　だが APAC Champion は動じず《 Accumulated Knowledge / 蓄積した知識 》をキャストし comes into play you win とまで言われた《 Morphling / 変異種 》を引き青マナを残した状態で場に投入、今度は逆に黒田が苦い表情をしていた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/974.JPG)
+![](https://i.ormos.uk/67/8f/678fe2504329209a458ad7d87acd752da815dbbff74d7a21f5235f6f7034db14.jpg)
 
 　黒田も対抗しようとするが 3 枚打たれた《 Accumulated Knowledge / 蓄積した知識 》の力は凄まじく 3 枚の《 Force of Will 》と 2 枚の《 Counterspell / 対抗呪文 》を入手していた岡本は駄目押しとばかりに《 Merchant Scroll 》で 4 枚目の《 Accumulated Knowledge / 蓄積した知識 》を持ってきて磐石なものとするが、《 Volrath's Stronghold / ヴォルラスの要塞 》を置き残り時間 10 分　黒田は凄まじい粘りを見せていた ( この時点で岡本 10 黒田 14 )。
 

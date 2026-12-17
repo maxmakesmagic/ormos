@@ -49,7 +49,7 @@ render_recovery: []
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a841.jpg)*吉川*　先手の Herms は幸先悪く、ダブルマリガンからのゲーム開始。  
+![](https://i.ormos.uk/c5/32/c5328d07fca20cdb5ff65ffdb3fac09b5acf56ab4db11400a45d9f500226ec4f.jpg)*吉川*　先手の Herms は幸先悪く、ダブルマリガンからのゲーム開始。  
  　土地を 2 枚並べて《ワイアウッドのエルフ/[Wirewood Elf](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf)》を呼び、なんとかゲームを展開できている所は悪くないと言った所。
 
 　対する吉川の展開は悪い。  

@@ -71,7 +71,7 @@ render_recovery: []
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a924.jpg)*Krempels*これがルーキーを狙うものの勢いなのか！
+![](https://i.ormos.uk/66/18/6618bb532697436efb538e3afe1b9fac2c5e9db74304d5e88260de7383e569f7.jpg)*Krempels*これがルーキーを狙うものの勢いなのか！
 
 先手を取った Ruel が顔をしかめながら 2 本目を開始すると、なんと 2 枚で土地が止まってしまった。
 

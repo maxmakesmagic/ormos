@@ -173,7 +173,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a949.jpg)　先手を取った Kibler はマリガンを宣言した後に 6 枚になった手札とにらめっこを始める。  
+![](https://i.ormos.uk/12/88/128887fd88a6fde989c1947aea6cfeed0519abf63b94eb76e31fb350b4aca7f0.jpg)　先手を取った Kibler はマリガンを宣言した後に 6 枚になった手札とにらめっこを始める。  
  　初手に島が 1 枚あるだけならマリガンのしようもあるのだが、このまま土地を 2 枚引くことが出来たなら、《セファリッドの物あさり/Cephalid Looter》をキャストできる。  
  　どうにかここまで繋げればゲームは出来るのだが。
 
@@ -199,7 +199,7 @@ Kibler 0 - 1 Baberowski
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a948.jpg)　後手の Baberowski は 2 ターン目に《セファリッドの斥候》を出し、 5 ターン目に早速、 Bibler の《セファリッドの物あさり》を《説得》でゲット。  
+![](https://i.ormos.uk/8f/d9/8fd98635016e68daea154df0824a145e0299633400906ccf7a22dead4f5fd0fb.jpg)　後手の Baberowski は 2 ターン目に《セファリッドの斥候》を出し、 5 ターン目に早速、 Bibler の《セファリッドの物あさり》を《説得》でゲット。  
  　Bibler は虎の子である《セファリッドの物あさり》を取られ、不安な顔でドローを続けるが、自力でタッチカラーである森を引き当て、こちらもレアパワーだと言わんばかりに《獣群の呼び声/Call of the Herd》をキャストし、次ターンには《秘教の盲信者/Mystic Zealot》、《エイヴンの風読み/Aven Windreader》、フラッシュバックで《獣群の呼び声》と、猛攻をかける。
 
 　Baberowski は少し動きを止めて考え出す。  
@@ -211,7 +211,7 @@ Kibler 1 - 1 Baberowski
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a953.jpg)
+![](https://i.ormos.uk/e9/e1/e9e16eb2644d424032b08c61ac651a97178284645c49294310551eff4e0f449c.jpg)
 
 　3 度先手を取った Kibler は 《秘教の幻想家/Mystic Visionary》、《セファリッドの物あさり》、《巡視犬/Patrol Hound》と並べて軽量ビートダウンを開始。
 

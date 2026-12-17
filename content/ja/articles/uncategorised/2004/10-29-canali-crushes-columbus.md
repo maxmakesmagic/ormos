@@ -202,7 +202,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb40.jpg)
+![](https://i.ormos.uk/ba/17/ba1741f308503ca6a2c19ece80a5c3b84f43ea63a3014b405e94e214fa24d7aa.jpg)
 
 ところで、本日は二人のライターで三つの準々決勝の試合を追いかけることになるため、**浅原 晃**が「事実上の決勝戦」とまで言われている**大礒 正嗣**（広島）vs. **Olivier Ruel**（フランス）の一戦をじっくりと、私が有田（vs. West）の試合と中村（vs. Szleifer）の試合をダイジェスト気味に、という具合でお届けすることになる。
 
@@ -212,7 +212,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
 ここで後手の有田が2ターン目に白緑のペインランドである《低木林地/[Brushland](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brushland)》をおいて、フルタップでの《ダールの降霊者/[Daru Spiritualist](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Spiritualist)》を召喚する。そこへ突き刺さるWestの《魔力の乱れ/[Force Spike](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike)》。ともかく速度勝負となるエクステンデッド環境だけに、この青いインスタント魔法の見せる強さは相当なものだ。ここでコンボパーツの2枚目をカウンターしたWestは、フェッチランド起動から2枚目の《島》を調達し、3ターン目にメインステップを《平地/[Plains](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains)》セットのみで終えた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb41.jpg)
+![](https://i.ormos.uk/66/f6/66f6a41894f33b07f8ed04679300d141445b37346a94d4b971f4635af64e607e.jpg)
 
 じっと我慢の時間となってしまった有田は、静かに1/1の《遊牧民》でアタックを続け、機をうかがう。そして、第4ターンにWestが《島》2枚を残して《翻弄する魔道士/[Meddling Mage](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)》を召喚し、そこで《特別工作班/[Task Force](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Task+Force)》が禁止指定されたところで、有田は《エラダムリーの呼び声/[Eladamri's Call](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eladamri%27s+Call)》。このサーチ呪文で《ダールの降霊者/[Daru Spiritualist](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Spiritualist)》をハンドに加え、続くメインステップにこれを召喚した。しかし、危機管理への十分な備えをにおわせる2枚の《島》からは、やはり《対抗呪文/[Counterspell](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)》が飛び出してくる。
 
@@ -231,7 +231,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
 早ければ1ターン目に《刃の翼ロリックス/[Rorix Bladewing](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix+Bladewing)》や《怒りの天使アクローマ/[Akroma, Angel of Wrath](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)》を墓地から釣り上げてアタック開始。そんな「超」のつく高速デッキが「[Reanimate](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate)r」で、これをプレイする**Gadiel Szleifer**少年（15歳）は世代交代の進むアメリカのホープだ。発音は**ゲイディエル・スライファー**（BDM準拠）。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb42.jpg)
+![](https://i.ormos.uk/45/d8/45d8e673291fa4a2b1f95cf9843759ac66ba3920010ae629abac4b196370eaf2.jpg)
 
 対するは、今大会絶好調だった**藤田 剛史**謹製の「Red Deck Wins」をプレイするナカシューこと**中村 修平**。それにしても、この「RDW」をプレイした関西勢の躍進振りは実に凄まじいもので、ベスト8（**中村 修平**）、9位（**藤田 剛史**）、17位（**藤田 修**）という具合に、今大会では総員マネー・フィニッシュ。
 
@@ -257,7 +257,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
 開幕ターンに《朽ちゆくインプ/[Putrid Imp](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Imp)》、2ターン目に《インプ》の特殊能力で《刃の翼ロリックス/[Rorix Bladewing](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix+Bladewing)》を捨てて、これを《死体発掘/[Exhume](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume)》！
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb43.jpg)
+![](https://i.ormos.uk/52/a0/52a0b8cf82578c85e657551d6db6d320065cc54cd41e17b05af396397b83c29a.jpg)
 
 中村は制限時間内で《罠の橋/[Ensnaring Bridge](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge)》を引けず（…ちなみにSzleifer少年のハンドには《残響する真実/[Echoing Truth](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth)》も完備されていた）、これまたすごい速度で勝負の決まってしまう一本となった。
 
@@ -281,7 +281,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
 ともあれ、このままゲームを決めてしまいたい4ターン目の中村は、ハンドから一気に2枚の《呪われた巻物/[Cursed Scroll](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)》を展開。《罠の橋/[Ensnaring Bridge](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge)》ロックからの火力連打と《呪われた巻物/[Cursed Scroll](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)》、という明確なダメージ・プランをここに明らかにする。しかし、Gadiel Szleiferも《吸血の教示者/[Vampiric Tutor](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor)》をキャストして《残響する真実/[Echoing Truth](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth)》をライブラリーに積み込んで対抗した。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb44.jpg)
+![](https://i.ormos.uk/bf/7f/bf7fa30170f74f6bdebd32752880a6c67e4758fe4d3c38e53c8dfe98e169aac7.jpg)
 
 中村は5ターン目に3枚目の《呪われた巻物/[Cursed Scroll](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)》と2匹目の《モグの狂信者/[Mogg Fanatic](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic)》をプレイしてターンエンド。そこで、Szleifer少年の狙い済ませた一撃、《残響する真実/[Echoing Truth](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth)》からの《陰謀団式療法/[Cabal Therapy](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)》が炸裂する。ちなみに、中村に残されたもう1枚のハンドも《罠の橋/[Ensnaring Bridge](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge)》だったために、ここで墓地に叩き落されたのは2枚の《橋》だった。そんなわけで、呪縛から解き放たれた《天使》が強烈なビートダウンをアピールするのだが、ときすでに遅しの感が否めない。
 
@@ -301,7 +301,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb45.jpg)
+![](https://i.ormos.uk/f4/11/f4118f4d0f8c0ef4042baffe50a74de16a234dda80c3655ec7f7fe6147c0f70a.jpg)
 
 大礒の先行。《精神の願望/[Mind's Desire](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)》２枚、《金属モックス/[Chrome Mox](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)》、《渦まく知識/[Brainstorm](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)》、《断絶/[Snap](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap)》、《苦悶の触手/[Tendrils of Agony](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony)》、《島/[Island](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)》の手札を悩んだもののキープ。
 
@@ -313,7 +313,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
 返しのターンドロー後にOliverがよしっというポーズを取ると、《硫黄泉/[Sulfurous Springs](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfurous+Springs)》をセット。どうやら黒マナを引いたらしい。そこから、勢いよく《陰謀団式療法/[Cabal Therapy](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)》をキャスト。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb46.jpg)
+![](https://i.ormos.uk/58/93/5893c5c13451cf45446b486acde384f52567f2e1121b87e4f8c1edf6fea13508.jpg)
 
 マインドデザイア対ゴブリン。この対戦は基本的に速度勝負だが、キーカードが２つゴブリン側にある。一つが速度を飛躍的に高める《ゴブリンの群衆追い》で、もう一つが相手の速度を遅らせる手札破壊《陰謀団式療法/[Cabal Therapy](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)》だ。
 
@@ -333,7 +333,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
 3ターン目、大礒は《地底の大河》を置いてエンド。返しにOliverは《ゴブリンの戦長》を走らせる。大礒は対応して《渦まく知識》、《吸血の教示者》を見つけると、土地2枚をライブラリーに戻して《吸血の教示者》。《サファイアの大メダル》を積む。ライフは12。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb47.jpg)
+![](https://i.ormos.uk/6f/b1/6fb178ae9b274b87010570678893ae6868bea4ddddd53ac1f31b801cb9f6a9a5.jpg)
 
 《サファイアの大メダル》をドローすると、即キャストし、《フェアリーの大群/[Cloud of Faeries](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+of+Faeries)》でマナを起こす。この時の手札は、《直観》、《蓄積した知識/[Accumulated Knowledge](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge)》の2枚。土地は3枚がアンタップ。
 
@@ -357,7 +357,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
 手札も土地だけになってしまった大礒で、独特の動きにも心なしか精彩が無くなってきたかに思えたが、《渦まく知識》をトップデッキすると、3枚目の《蓄積した知識》、《金属モックス》、《綿密な分析/[Deep Analysis](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis)》と引き当て、メインで《綿密な分析》、相手のターンに《蓄積した知識》と打ち、一気にアドヴァンテージを回復する。動きも軽やかになってきたか。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb48.jpg)
+![](https://i.ormos.uk/9b/32/9b32ddc2fa22f27922d2a85a5cc9766c5aefa4297ef82c56d5b4a9d94743d401.jpg)
 
 対してOlivierも《ゴブリンの首謀者》から《ゴブリンの戦長》と《ゴブリンの首謀者》のおかわりを手札に加えしクロックを緩めない。この時大礒のライフは13。
 
@@ -387,7 +387,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
 中村と同じ「Red Deck Wins」をプレイし、今大会では9位入賞を果たした**藤田 剛史**と17位入賞の**藤田 修**が観客席から中村の準決勝を観戦（応援）するようなので、そこにいって話を聞いてみた。そう、彼らこそが中村とともに昨晩のプレイテストやらをともにしたはずだからだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb49.jpg)
+![](https://i.ormos.uk/36/0b/360ba07b1df2ddf5572fa9b33e45c7f08fac1301771d0c56e0d2e97201fcdc29.jpg)
 
 **森 慶太**「RDWとこの青白とのマッチアップはどうでしょう？」  
 **藤田 剛史**「正直、そろそろ（決勝ラウンドから）退場かな（笑）」  
@@ -405,7 +405,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
 2ターン目の中村は《溶岩使い》アタックからセット《リシャーダの港/[Rishadan Port](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port)》。これを受けてWestはフェッチランドを起動せずにアンタップステップを迎え、2枚目の《溢れかえる岸辺》を置いてターン終了。中村はエンドステップに《港》の能力で《岸辺》の一枚をタップしようとし、そこにレスポンスでWestはこれを起動して《島/[Island](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)》をフェッチしてきた。
 
-![Mana Leak](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
+![Mana Leak](https://i.ormos.uk/38/cb/38cb7428df35152b8518324f01225a5ae719f6696fb92b7810d4627ea5d64b76.jpg)
 
 さて、中村の3ターン目は《樹木茂る山麓》から《山》をもたらして《渋面の溶岩使い》プレイ。その《港》でWestのアップキープに《島》をタップさせた。それを受けて、Westは《アダーカー荒原/[Adarkar Wastes](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adarkar+Wastes)》を置いただけでターンを返した。
 
@@ -425,7 +425,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
 しかし、Westが先手2ターン目に《等時の王笏/[Isochron Scepter](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)》へ《火+氷/[Fire](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire)/[Ice](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice)》を刻印し、一気に中村サイドには重苦しいムードが漂ってしまう。しかし、中村にとって幸いだったのは、この《等時の王笏》が、第2ゲームを通じて《氷/[Ice](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice)》以外での使われ方をただの一度もしなかったことである。もっとも、《氷/[Ice](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice)》しか使えない《等時の王笏》でも十分に強いパーマネントであることはかわりないのだが、結果論的には、生き残った《溶岩使い》こそがWestにとっての癌となった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb50.jpg)
+![](https://i.ormos.uk/96/be/96bef0db8bf63c9750594729f814b642c2d7cad1a60f6bde876d6859760fb095.jpg)
 
 2ターン目の**中村 修平**は《リシャーダの港/[Rishadan Port](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port)》を置いての《呪われた巻物/[Cursed Scroll](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)》プレイ。3ターン目にはその《港》を《氷》でタップされてしまのだが、ここでは新たに2枚目の《港》を引き当てて展開し、逆にWestのマナベースを攻撃した。
 
@@ -455,7 +455,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
 中村は2ターン目を《リシャーダの港/[Rishadan Port](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port)》セットとアタック1点のみで終了。しかしながら、Westのエンドステップに《マグマの噴流/[Magma Jet](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet)》で《マナ漏出/[Mana Leak](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)》をあぶりだし、カウンターがうたれない状態にして迎えた3ターン目に、《モグの狂信者/[Mogg Fanatic](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic)》と《呪われた巻物/[Cursed Scroll](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)》を追加。順調に盤面を整えていく。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb51.jpg)
+![](https://i.ormos.uk/0c/73/0c7387ae0971fc9be37baf6a35a8d117221994186dcb03b78cfed0b247adee02.jpg)
 
 他方、4ターン目に![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)を出せないマナベースのWestはこのターンも、ドロー・セット・ゴー。中村は2体の1/1クリーチャーでアタック後に、2匹目の《モグの狂信者》を召喚。しかしながら、これは《マナ漏出/[Mana Leak](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)》で阻まれてしまった。
 
@@ -494,7 +494,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
 コイントスで先行はPierre。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb52.jpg)
+![](https://i.ormos.uk/53/3d/533da92b58a5db963333d7d0c527b4e6aac1c30eb0b6013a45a0700866d09c2f.jpg)
 
 Pierreは１ターン目に《霊気の薬瓶/[Aether Vial](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Vial)》と、親和としては最高の立ち上がりを見せる。エクステンドであってももちろん、親和の大部分はほとんど変わらない。ただ、《霊気の薬瓶》から出るクリーチャーに関しては本来の《エイトグ/[Atog](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog)》や《マイアの回収者/[Myr Retriever](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever)》の部分に、《翻弄する魔道士/[Meddling Mage](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)》が入っているのがPierreの親和の特徴になっている。
 
@@ -510,7 +510,7 @@ Pierreは《霊気の薬瓶》に2個目のカウンターを乗せると、《�
 
 守りに入ったら終わりとばかりに、ナカシューも《ジャッカルの仔》2体でアタックするが、《霊気の薬瓶》から2体目の《電結の荒廃者》が出てきてしまい、《ちらつき蛾の生息地》と共にブロック、ダメージスタックで《ちらつき蛾の生息地》と《霊気の薬瓶》を食べ3/3に。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb53.jpg)
+![](https://i.ormos.uk/a2/68/a268d8e81f4be050f61204042faa6db10fbc437b71089be70ca5526f8974e0e3.jpg)
 
 ナカシューもこうなったら《電結の荒廃者/[Arcbound Ravager](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager)》だけは生かしてはおけないと、《マグマの噴流/[Magma Jet](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet)》、《炎の稲妻/[Firebolt](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt)》と連射してみるが、
 
@@ -540,7 +540,7 @@ Pierreは《霊気の薬瓶》に2個目のカウンターを乗せると、《�
 
 ちなみにナカシューの引いたカードは《ジャッカルの仔》2枚。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb54.jpg)
+![](https://i.ormos.uk/85/8b/858b54653f0a57418917af3406286f31a111132db8791cc6e5d730e008746acd.jpg)
 
 **中村 修平 0 – 2 Pierre**
 
@@ -558,7 +558,7 @@ Pierreは《霊気の薬瓶》に2個目のカウンターを乗せると、《�
 
 そして、待望の《囁きの大霊堂/[Vault of Whispers](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+of+Whispers)》を引き当てると、１ターン１アクションのナカシューとは対照的に、手札の使えなかったカード達を全て場にキャストする。１ターン前まではナカシュー優勢だった場が、絶望的なまでにPierre有利に。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb55.jpg)
+![](https://i.ormos.uk/c7/87/c7876e91a6054881cd06e5b5a9e3ef8c368ec647adf797a4ebfc6d2d5d0fbcfc.jpg)
 
 そして、次のターン《電結の荒廃者》2体、《マイアの処罰者/[Myr Enforcer](https://web.archive.org/web/20041029000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer)》２体で総攻撃された所で、ナカシュー無念の投了。
 

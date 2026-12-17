@@ -437,7 +437,7 @@ render_recovery:
   - Monk Realist
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gphir03/a937.jpg) **GB Reanimate Control vs. UBG Aluren** 
+![](https://i.ormos.uk/42/f7/42f767ea72ef4c501ce37c6339f726474574ca37580c6f686c96611838465824.jpg) **GB Reanimate Control vs. UBG Aluren** 
 
 はるばる広島までやってきた韓国人軍団の中から Lee Ji-Hoon と Kang Jisang が Feature された 14 回戦。勝てばどちらかが抜ける状態でマッチアップされてしまうのは不運とよぶべきか。あるいは、片方は必ず決勝へ通るので...これは幸運なのだろうか？
 
@@ -458,7 +458,7 @@ Lee は《ラノワールの荒原/Llanowar Wastes》 1 枚だけだが《納墓
 またも3 ターン目に《戦慄をなす者ヴィザラ》降臨。  
  Kang も全く同じ行動で返した...様に見えたが今度は違った。
 
-![](http://www.wizards.com/sideboard/images/gphir03/a938.jpg)
+![](https://i.ormos.uk/76/1e/761ed8b58acd17cdce0abbd70831256f4d6183489cb0f1451e4a09511664186f.jpg)
 
 《金粉のドレイク》が場に出ると同時に《燻し/Smother》がキャストされて交換不成立となり... 5 / 5 Flying の凶悪なクリーチャーが無事に生き延びたのである。
 

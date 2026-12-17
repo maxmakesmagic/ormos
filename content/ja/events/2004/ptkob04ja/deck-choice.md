@@ -137,7 +137,7 @@ render_recovery:
 ### 列島連合　赤緑コントロール
 
   
- ![](https://www.wizards.com/sideboard/images/ptkob04/jf1_2.jpg)　  
+ ![](https://i.ormos.uk/c8/fc/c8fcf7b0c7a533a692e3b4fdc4b8554ccaca8b6906c873fee499ea25d4c3135b.jpg)　  
  石田格、岡本尋、池田剛、平林和哉、西脇、野瀬、甲斐、逢坂  
  　  
  北は北海道から南は九州まで最も広範囲の調整グループとなったのがこのコロニーだ。石田が最終調整に持ち込んだ赤単のアンチ親和デッキを原型に、緑をタッチしている。
@@ -173,7 +173,7 @@ render_recovery:
 ### ヤソコン愛好チーム　ヤソコン
 
   
- ![](https://www.wizards.com/sideboard/images/ptkob04/jf1_1.jpg)  
+ ![](https://i.ormos.uk/3d/cb/3dcbd2b75b1e14e51dfe8e414b0fe80f904b33fd6661b0974a005ef4bfc32115.jpg)  
  　  
  八十岡翔太、田中久也  
  　  
@@ -218,7 +218,7 @@ Brian Kibler、Darwin Kastle、Michael Turian、Eugene Harvey、Ben Rubin、Gary
 ### 赤バーン
 
   
- ![](https://www.wizards.com/sideboard/images/ptkob04/jf1_3.jpg)
+ ![](https://i.ormos.uk/75/2a/752ae8da75dffb0a1662d2b2389fd0d4a40d86eb26d03976d5ae918d346f67f3.jpg)
 
 大阪勢のデッキと非常によく似たデッキ。ドイツ勢の多くがこれを採用している。
 

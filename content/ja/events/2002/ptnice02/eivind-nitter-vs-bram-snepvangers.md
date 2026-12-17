@@ -698,7 +698,7 @@ render_recovery:
 
 **Game 1**
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a663.jpg)
+![](https://i.ormos.uk/50/38/50385ceaf2aea90a1b38fb038fe635af66ec0f790325617a08f9da2452c13883.jpg)
 
 昨年度欧州王者の底力とでも言うべきか、『ノルウェーのパンク野郎』Eivind Nitter が鮮やかな 5 Turn Kill を見せ付ける。
 
@@ -720,7 +720,7 @@ Eivind Nitter 1-0
 
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a665.jpg)
+![](https://i.ormos.uk/d2/12/d212bcdbc4eec01a64c469cf34220cf373b099da21ef53b466108b9beafa2be7.jpg)
 
 最序盤から《天使の壁/Angelic Wall》、《空翼のエイヴン/Skywing Aven》と展開する Snepvangers。今度はやや手の遅い Nitter はこの《エイヴン》に即《炎の稲妻/Firebolt》をキャスト。Snepvangers はハンドの《綿密な分析/Deep Analysis》をコストにこの 2/1 Flyer をハンドにバウンスして火力をフィズらせたのだった。その返しで Snepvangers がサモン《雲を追うエイヴン/Aven Cloudchaser》すれば、Nitter も先ほどのコンボを髣髴とさせる《ドングリの収穫/Acorn Harvest》を展開。
 
@@ -764,7 +764,7 @@ Eivind Nitter は二連続で《ドングリの収穫/Acorn Harvest》をトッ�
 
 Eivind Nitter 3-0
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnice02/a661.jpg"><br><i> Draft Squirrels=30000$</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/fc/f1/fcf1d6687af4e81f0e64d8288c1ace91ec91ebe112cd5b44c7e13d921479ad33.jpg"><br><i> Draft Squirrels=30000$</i></td></tr></tbody></table>
 
 かくて、『リス使い』としてのイメージがすっかり定着した Nitter が Pro Tour Nice Champion としてその名を刻むことになった。
 

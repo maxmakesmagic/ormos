@@ -421,7 +421,7 @@ render_recovery:
   - Search for Tomorrow
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/Round%2010%20Suzuki.jpg">&#10;      <i>鈴木 貴大</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/9a/03/9a03ea0800c5df62a41475fa88a5af15ca9a41c702910a8ef9c40083aee9466c.jpg">&#10;      <i>鈴木 貴大</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 GP広島・日本選手権と連続してトップ8入賞。また、先日行われた「関東最大の草の根トーナメント」LoMでも優勝と、今期は「プレイヤーとして」も絶好調の鈴木 貴大。
 
@@ -457,7 +457,7 @@ Edelがサイズと火力で鈴木を圧倒する展開となるのか。それ�
 
 **Edel　1-0　鈴木** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/Round%2010%20Edel.jpg">&#10;      <i>Willy Edel</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/a7/b0/a7b0bd286733b987f4361f35232f61b40daa7b30bfd8b56abb410fc9571b01a5.jpg">&#10;      <i>Willy Edel</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 

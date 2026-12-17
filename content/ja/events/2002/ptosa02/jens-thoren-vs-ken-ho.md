@@ -189,7 +189,7 @@ render_recovery:
   - Cabal Coffers
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptosa02/a676.jpg)　Thorne と Ho 。  
+![](https://i.ormos.uk/5b/de/5bdec39c9b4e50498d324d9bd3583d4aa4b433f990fe0f9bd53f8456407c6269.jpg)　Thorne と Ho 。  
  　この試合に到るまでに他の記事でもういろいろと書かれて来ている筈なので、もうここで語る事ももう無いだろう。
 
 　Ho は準々決勝を 4 時間以上かけて戦い、そして勝利してこの場にいるのだが、その裏で既に別ブロックの準決勝が終わっており、 Olivier Ruel が決勝戦へと、駒を進めている。

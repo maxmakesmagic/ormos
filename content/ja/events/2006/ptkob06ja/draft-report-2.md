@@ -727,7 +727,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/top8_saito.jpg"><br><i>齋藤 友晴</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/dc/07/dc07e1b99450e5be4356d8260825627a3a23554697b54154dc798323901a2cdf.jpg"><br><i>齋藤 友晴</i></td></tr></tbody></table>
 
 勝つべくして勝つ。
 
@@ -762,7 +762,7 @@ render_recovery:
 その後、微妙に《ぶどう弾/Grapeshot》と《地の底のシャンブラー/Subterranean Shambler》  
  の評価に関して討論になったりもしたわけだが…それはまた別の話。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Final%20Draft%201.jpg"><br><i>決勝ドラフト</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/65/76/65761ee329e1161a64d4ef38d670d5cd0e1d6d688f3f429f652d292e3027001b.jpg"><br><i>決勝ドラフト</i></td></tr></tbody></table>
 
 **■決勝ドラフト**
 

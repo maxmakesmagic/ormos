@@ -109,7 +109,7 @@ render_recovery:
   - Crested Craghorn
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a697.jpg"><br><i>Jon Finkel</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/05/4b/054baf8d30a4965e74626a82668ae9d10f3baaa6b08af5a236894adf2a34d5d0.jpg"><br><i>Jon Finkel</i></td></tr></tbody></table>
 
 　今季三回目の決勝ラウンド進出を果たしているMattias Jorstedtと、こちらも二度の決勝ラウンド進出となったJon Finkel。ともにONS-ONS-ONSフォーマットのリミテッドであったPT Chicagoで勝ち残っているわけだから、この環境への理解の深さは世界有数といって過言でないだろう。
 
@@ -133,7 +133,7 @@ render_recovery:
 
 　再び先手 Finkel 。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a698.jpg"><br><i>Mattias Jorstedt</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/91/b0/91b05bf77deceecadebb207c1f856a8427f31cfd695b5b28c85e0234f71f13fa.jpg"><br><i>Mattias Jorstedt</i></td></tr></tbody></table>
 
 　お互いクリーチャーの相打ちを続け、Finkel の場に《森林守りのエルフ/Timberwatch Elf》が残る。
 
@@ -152,7 +152,7 @@ render_recovery:
 
 　初手に 2 枚の森しかないが、《火花鍛冶/Sparksmith》がある事を確認すると、Finkel が keep と宣言し、ゲームを開始。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a692.jpg"><br><i>Pro Tour Semifinals</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5b/0f/5b0f53e7a915de526c3b711d9d99fb57815bc01cab8f52bc65fa6dfd4b66e37c.jpg"><br><i>Pro Tour Semifinals</i></td></tr></tbody></table>
 
 　だが無常にも土地自体が止まってしまい、にっちもさっちも行かない所で、 Mattias  
  はこれ以上ないぐらいのデッキ展開でゲームを進める。

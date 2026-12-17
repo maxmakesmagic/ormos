@@ -565,7 +565,7 @@ render_recovery:
   - Wilderness Elemental
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/Nakamura.jpg">&#10;      <i>スノーマスター、中村 修平 </i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/62/38/62380ae632b130440a68365a3bb1ba84594216d5b0bc9111f83f8daa0e10c050.jpg">&#10;      <i>スノーマスター、中村 修平 </i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 コールドスナップ発売後のリミテッドグランプリを連覇し、なおかつコールドスナップドラフト不敗伝説を更新中と、もはや、この環境の第一人者であることは疑う余地のない「スノーマスター」中村 修平。
 
@@ -614,7 +614,7 @@ GP広島で来邦したJulien Nuijten（オランダ）に強く勧められた�
 
 **■Pack 2 : *Coldsnap*** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/Nakamura2.jpg">&#10;      <i>その真摯な姿勢はプロプレイヤーの範たるもの</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/8c/d8/8cd822ac246ca53593875011fe68c0fcc79cba54644f110e50869c739ff99707.jpg">&#10;      <i>その真摯な姿勢はプロプレイヤーの範たるもの</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **1《ヨツンの梟匠/Jotun Owl Keeper》**  
  **2《ボリアルの氷棚/Boreal Shelf》**  

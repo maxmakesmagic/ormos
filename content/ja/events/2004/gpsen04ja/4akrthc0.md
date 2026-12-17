@@ -237,7 +237,7 @@ render_recovery:
   - Rustspore Ram
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/sasaki.jpg)
+![](https://i.ormos.uk/8b/01/8b018cb5656d4ef019da73832fba14145d4c559837209e56a9c43f7a98f9e7c7.jpg)
 
 まずは勝利への階段を 1 歩進んだ 2 人。
 
@@ -312,7 +312,7 @@ render_recovery:
 次は《錆口のオーガ/Rustmouth Ogre》を出して佐々木に「どうだ！？」と問い掛ける。  
  そこへ佐々木は《血の壁/Wall of Blood》をもって応える。
 
-![](https://www.wizards.com/sideboard/images/gpsen04/shimura.jpg)
+![](https://i.ormos.uk/21/05/21058a72369598a5cb742a930d4b72e580842c029ebd546400d4250cd2fcc211.jpg)
 
 佐々木を支えているのは 1 枚の鎧のみ。
 

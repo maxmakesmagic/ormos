@@ -205,7 +205,7 @@ render_recovery:
   - Draining Whelk
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R3_Osawa.jpg">&#10;      <i>大澤 拓也</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ee/e5/eee543e1b4db88e9e7deb5fb44fe1f784129c84dde9f5163876054f18cdc65fe.jpg">&#10;      <i>大澤 拓也</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 今シーズンの開幕戦であったPTジュネーブにおいて、「伝説的な」準優勝を飾り、世界的なリミテッドプレイヤーとしての名声と、その「武勇伝」に新たな1ページを加えた、「不遇の王者」**大澤 拓也**(神奈川)。
 
@@ -241,7 +241,7 @@ Tiagoの希望である2連続の《虚空》を、2枚の《取り消し/Cancel
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R3_Tiago.jpg">&#10;      <i>Tiago Chan</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c0/12/c01255d83880b62ead92e64d88dd7c8856934e52102c1471f1b0a9d446e43289.jpg">&#10;      <i>Tiago Chan</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 今度はワンマリガンスタートとなる大澤。マリガン後のハンドは、十分な枚数の土地と《ザルファーの魔道士、テフェリー》というそれなりのもの。一方のTiagoは、《突然の死》以外は全てマナソースという手札をキープ。
 

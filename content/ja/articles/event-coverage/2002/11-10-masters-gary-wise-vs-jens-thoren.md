@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a892.jpg)*「Onslaughtは4色しかない」*
+![](https://i.ormos.uk/25/44/2544b390217c3567cc72dcc28ef94045c646673624e2824e7367e05ac164e266.jpg)*「Onslaughtは4色しかない」*
 
 そんな過激な声さえあるほどに･･･ONS-ONS-ONSフォーマットでの青はたしかに弱い色である。事実、世の論調はいかに青くないデッキをドラフトするか･･･という方向へ大きく傾いている。
 
@@ -78,7 +78,7 @@ render_recovery:
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a891.jpg)
+![](https://i.ormos.uk/c6/e3/c6e3d8be0c829d0091ad61afcb7ec1d0fa70375558e9cfbd3631b8583b381d73.jpg)
 
 先攻Wise《島》2枚というハンドをキープ。ちなみにスペルは真っ白な初手であり、最初に展開できたのは《変異/Morph》クリーチャーだった。
 
@@ -104,7 +104,7 @@ Wiseは《霧衣の金切り魔/Mistform Shrieker》を召喚するも、ここ�
 
 そして、このあと両者がともに《変異/Morph》のクリーチャーを1体ずつ展開するのだが、Thorenのそれは《物怖じするヴァレスク/Skittish Valesk》であり、直接戦闘で圧勝することに。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a895.jpg)
+![](https://i.ormos.uk/bb/16/bb164bcb4642764d6ad85aaf51720efa04cd8e3be65d2d8af996b087929ff663.jpg)
 
 ･･･しかもThorenはコインフリップにもなかなか負けない（つまり《ヴァレスク》が裏返らない）という"Broken"ぶりであった。
 

@@ -309,7 +309,7 @@ render_recovery:
   - Swamp
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/PTTOK01/714.jpg">&#10;        <i>Everyone said, 'I miss you.'</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/76/b3/76b30121e85659793ab993113a042de4e53e62987b4741960ddcbc6462e3c1f6.jpg">&#10;        <i>Everyone said, 'I miss you.'</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 今週末、私は様々なプレイヤーやスタッフからこんな言葉を投げかけられたものだった。
 

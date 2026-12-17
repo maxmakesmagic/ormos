@@ -44,7 +44,7 @@ archive_source:
   sha256: 86959bd44693d7fdb259150df0767f574900024427762af9086aab74e4feb1f2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a798.jpg)
+![](https://i.ormos.uk/4c/32/4c326036dce2458ec5688b156712f463602676849a39ed8d2de26fa9e606ba5e.jpg)
 
 -**Phoenix Fondation(PF)**  
  A:Marco Blume  
@@ -63,7 +63,7 @@ render_recovery: []
  昨年度大会に続いての 2 大会連続での決勝進出という快挙は純粋にそのチーム力の高さを証明するものであり、この最終日に勝ち進んだ 4 チームの中で Team Work に関しては一日の長があるはずであった。  
  　
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a801.jpg)
+![](https://i.ormos.uk/eb/a1/eba12837a1de0ad533eabfc44b7767ef9a5b83b893a7c570abb997201e77fbfc.jpg)
 
 ### Invasion
 
@@ -82,7 +82,7 @@ CAT が先攻で Cuneo のパックがこの準決勝で最初に開封された
 
 この Invasion 終了時点では Forsythe vs. Blume が赤黒白のミラーマッチ、Cuneo vs. Barberowski は青黒と 5cG 系というマッチアップ、Budde vs. Johnson はまだ未知数といったところか。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a797.jpg)
+![](https://i.ormos.uk/60/0a/600a66478af6504f8b2b4dc7dab0ad1e31c6bbc7a037ae012957312736c3ded5.jpg)
 
 ### Planeshift
 

@@ -65,7 +65,7 @@ ABU と Team T.T.T. の ID によって Featuring Draft も変更となってこ
 
 ### *Invasion*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/937.jpg)Anchans が先攻で、ピックは 石田→森→ Yang → Huang → Tzeng →藤田という順である。  
+![](https://i.ormos.uk/39/8d/398d38268576d77d6ee92842ef0e33835728ed9e768561933829e989cba9e1a9.jpg)Anchans が先攻で、ピックは 石田→森→ Yang → Huang → Tzeng →藤田という順である。  
  赤緑を選択していた Huang が何故か Own Pack から出現した Ghitu Fire をスルーして Voracious Cobra をピックし、藤田修がゴッツァンでこれを 4th ピックするといった例に代表される「美味しい局面」が連発。  
  Win-Hong Tzeng （APAC:Player C）がスーパーゴッドデッキを構築できる可能性があったのだが、何故かそうはしなかった。
 
@@ -95,7 +95,7 @@ Shoreline Raider,Ruham Djinn,Faerie Squadron,Metathran Zombie,Wash Out,Tsabo's D
 
 ### *Planeshift*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/936.jpg)藤田修のパック引きの悪さには定評があったはずなのだが･･･
+![](https://i.ormos.uk/89/79/8979852b3d836c8636a71bb4aa5234201e1d7dd9a43d918fabac65e42f9f8a2f.jpg)藤田修のパック引きの悪さには定評があったはずなのだが･･･
 
 Anchans Player A:藤田修
 

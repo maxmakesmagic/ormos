@@ -573,7 +573,7 @@ render_recovery:
   - Stand Firm
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/jpnat04/dr2_2.jpg)
+![](https://i.ormos.uk/c4/73/c473830f9fc0b0bba07d84ddc4b74e2bd3a13750dbf862ca241333e38d523758.jpg)
 
 皆様ご存知、藤田憲一様のドラフトのお時間です。
 

@@ -70,7 +70,7 @@ render_recovery:
   - Frogmite
   occurrences: 11
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/dr3.jpg)
+![](https://i.ormos.uk/d9/8c/d98cd29ec35d51a3cf16fa6900f280f5104b98f43789dc6663c5d65384acbc11.jpg)
 
 Nel tavolo 1 dei Nazionali Italiani abbiamo uno dei giocatori più skilled in limited a punteggio pieno. 
 

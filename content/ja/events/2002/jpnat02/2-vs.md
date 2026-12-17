@@ -394,7 +394,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/jpnat02/979.jpg)
+![](https://i.ormos.uk/4a/da/4adaa96f055707a0240a9e9bd334370974bc2c2f3afc3fa878db2a27ce14baaa.jpg)
 
 　先手の中村は 1 ターン目から《思考をかじるもの/Thought Nibbler》、《ガイアの空の民/Gaea's Skyfolk》、《空翼のエイヴン/Skywing Aven》と大胆に展開。
 
@@ -420,7 +420,7 @@ render_recovery:
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/jpnat02/978.jpg)
+![](https://i.ormos.uk/0b/96/0b96568274b4ad4e46d0ce22a33a08cd36cdb80af03fa330157ce955f9ca9998.jpg)
 
 　再び先手を取った中村は、 1 マリガンの後にゲームを開始。　調子良く序盤からクリーチャーを展開し、それを片っ端から除去する信下。
 

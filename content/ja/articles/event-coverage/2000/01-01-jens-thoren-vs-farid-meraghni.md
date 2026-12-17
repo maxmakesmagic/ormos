@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a466.jpg)プロツアーの決勝にしては珍しい事だがThorenとMeraghniはほぼ全くといっていいほど無名のプレイヤーである。 Thorenは多少 Grandprix 、欧州選手権等で戦績があるがMeraghniは正真正銘のルーキーで、どちらが勝っても新しい世代のプロツアーチャンピオンが誕生する事は間違いない。
+![](https://i.ormos.uk/1b/cc/1bccece0e42036827ac562abcd4fb3eec742d64b07a01dc55a8e81f158b62694.jpg)プロツアーの決勝にしては珍しい事だがThorenとMeraghniはほぼ全くといっていいほど無名のプレイヤーである。 Thorenは多少 Grandprix 、欧州選手権等で戦績があるがMeraghniは正真正銘のルーキーで、どちらが勝っても新しい世代のプロツアーチャンピオンが誕生する事は間違いない。
 
 ### Game 1
 
@@ -67,7 +67,7 @@ Meranghni 1-0
 
 一本目を先制したMeraghniはその勢いに乗って《[Diligent Farmhand](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diligent+Farmhand)/ 精励する農場労働者 》でのマナ加速から《[Springing Tiger](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springing+Tiger) / 飛びかかる虎 》と後手の出遅れを完全に消し去る展開速度でThorenのライフを削りにかかる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a465.jpg)
+![](https://i.ormos.uk/7b/65/7b65935f9f8fa56516655c9ee968c1254cf874e56cdd1a476d08315ea88cb98a.jpg)
 
 Thorenも《葉の踊り手/[Leaf Dancer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaf+Dancer)》でMeraghniのライフを削りながら《 [Mystic Zealot](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Zealot) / 秘教の盲信者 》での防衛網を築きこうとする。しかしMeraghniはエンドステップにプレイした《[Elephant Ambush](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elephant+Ambush) / 象の待ち伏せ 》のトークンと《 [Springing Tiger](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springing+Tiger) / 飛びかかる虎 》を《無謀なる突進/[Reckless Charge](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reckless+Charge)》で強化してThorenのライフを一気に削りとろうとする。
 
@@ -89,7 +89,7 @@ Meraghni 2-1
 
 もはや後が無いThorenは鬼気迫る形相で《葉の踊り手/[Leaf Dancer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaf+Dancer)》を召喚してターンクロックをかけつつ《獣の襲撃/[Beast Attack](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Attack)》のトークンや《遊牧の民のおとり/[Nomad Decoy](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomad+Decoy)》を駆使してMeraghniの《呪文散らしのケンタウルス/[Spellbane Centaur](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellbane+Centaur)》や《 [Springing Tiger](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springing+Tiger) / 飛びかかる虎 》、さらには《 [Nantuko Disciple](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Disciple) / ナントゥーコの信奉者》までも完全に封殺することに成功する。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a467.jpg)
+![](https://i.ormos.uk/12/9b/129b05b57f42b4d0f01f519252fa1630ce5074115f210b6dd87d3fed64ac4b75.jpg)
 
 勝負どころで冴えないドローを繰り返すMeraghniを尻目にThorenは《石舌のバジリスク/[Stone-Tongue Basilisk](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone-Tongue+Basilisk)》と《[Thaumatog](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thaumatog)/ ソーマトグ》を場に出し隙あらばいつでもMeraghniを倒せる状態にして油断なく《葉の踊り手/[Leaf Dancer](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaf+Dancer)》で攻め続ける、《大洪水/[Deluge](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deluge)》さえ引ければMeraghniにもまだ勝機があるのだがMeraghniが土地以外のカードを引くことは無かった…。
 
@@ -103,7 +103,7 @@ Thoren 2-2
 
 戦前から言われていた事だがThorenのデッキは《 [Kamahl, Pit Fighter](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kamahl%2C+Pit+Fighter) / ピット・ファイター、カマール 》に対する耐性は無いに等しい。完全に無敵の戦士と化した《 [Kamahl, Pit Fighter](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kamahl%2C+Pit+Fighter) / ピット・ファイター、カマール 》はThorenのクリーチャーを端から真っ二つに切り刻んでいく。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a461.jpg)
+![](https://i.ormos.uk/6f/d9/6fd9b36e71e7e28bd9966ea48e374eacf547841896b597a355bd0d941544ce17.jpg)
 
 完全に進退窮まったThorenはクリーチャーが全滅する前に《踏み荒らし/Overrun》＋《 [Thaumatog](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thaumatog) / ソーマトグ 》で最期の攻勢に出る。
 

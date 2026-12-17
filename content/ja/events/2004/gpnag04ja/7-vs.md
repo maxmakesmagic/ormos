@@ -197,7 +197,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpnag04/r7_Ibamoto.JPG)ダイスロールで岡本先攻。お互い礼儀正しく挨拶をした後、ゲームが開始される。
+![](https://i.ormos.uk/9c/cc/9ccc1c9b2b6419c04571d873c37ba23dbd9c43ef7a2e67474b3b384b54aca712.jpg)ダイスロールで岡本先攻。お互い礼儀正しく挨拶をした後、ゲームが開始される。
 
 《霊気の薬瓶/Aether Vial》発進の岡本に対し、射場本は静かに《沼/Swamp》を。この環境ではなかなか置かれることのない基本地形なだけに、ギャラリーに期待と不安を抱かせる。ここから、射場本は丁寧な対処。《金属ガエル/Frogmite》には《残響する衰微/Echoing Decay》、続いて《頭蓋囲い/Cranial Plating》から《電結の荒廃者/Arcbound Ravager》の攻撃には《騒がしいネズミ/Chittering Rats》で時間を稼ぐ。《夜の囁き/Night's Whisper》で補充して、チャンプブロック用に《首を狩る者/Headhunter》。《沼/Swamp》があまり見ないカードだというなら、それに続くカードも見慣れないものだ。だが、親和には一発もらえば大事に至るだけに、一時たりとも気が抜けない。
 
@@ -213,7 +213,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpnag04/r7_Okamoto.JPG)
+![](https://i.ormos.uk/15/24/1524cef8193709a3e12fedce49cf79a46dc3fa1a69c2b65a5a506891e2a18b52.jpg)
 
 代わって射場本先攻。再び《沼/Swamp》と《霊気の薬瓶/Aether Vial》が向かい合う展開。しかし今回は岡本の《霊気の薬瓶/Aether Vial》が何も生み出すことがなく、逆に《金属モックス/Chrome Mox》(《残響する真実/Echoing Truth》を刻印)　経由の《真面目な身代わり/Solemn Simulacrum》をプレイした射場本が一手先じる格好になる。
 

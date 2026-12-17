@@ -145,7 +145,7 @@ render_recovery:
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a791.jpg)
+![](https://i.ormos.uk/9b/c7/9bc774be2db0f3cb4ce5ae6ff4e9248716634f9000dffa7f9b9e5db31c4fdcea.jpg)
 
 　ラウンド 9 の組み合わせは、 我らがアイドル Olivier Ruel と、サンディエゴでベスト 8 に残った Eric Froehlich の対戦。
 
@@ -159,7 +159,7 @@ render_recovery:
  　さて、こうなると《強制》を張っている Eric が一気に有利となり、土地が安定して供給されるようになり、デッキは回転を始める。  
  　《日を浴びるルートワラ/Basking Rootwalla》、《ワームの咆哮/Roar of the Wurm》、《野生の雑種犬/Wild Mongrel》と、どんどん場にクリーチャーが現れるが、土地を引いていない変わりにスペルを引きまくっている Ruel は片っ端から《無垢の血/Innocent Blood》や《チェイナーの布告/Chainer's Edict》で除去して行く。
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a790.jpg)　《強制》を張っているとは言え、リソースは無限ではなく、あまりの Ruel の除去の多さに Eric のクリーチャーが全滅する頃には、 Ruel は土地を引き出し、《魔性の教示者/Diabolic Tutor》から《占骨術/Skeletal Scrying》を手に入れ、一気に手札を回復。  
+![](https://i.ormos.uk/84/32/84323ef00b9c86813aec97f351d0a7f6a664cca0f4b751091b17bb008b05b949.jpg)　《強制》を張っているとは言え、リソースは無限ではなく、あまりの Ruel の除去の多さに Eric のクリーチャーが全滅する頃には、 Ruel は土地を引き出し、《魔性の教示者/Diabolic Tutor》から《占骨術/Skeletal Scrying》を手に入れ、一気に手札を回復。  
  　引けども引けども後続が手に入らない Eric は、なんとしても《激動/Upheaval》を手に入れないといけないと気づいたのか、《強制》でクリーチャーを捨てながらどんどんライブラリを回すが、目的の物は手に入らない上に、 Ruel は《消えないこだま/Haunting Echoes》をキャスト！  
  　この《消えないこだま》は通ってしまい、 Ruel はライブラリを検め始め、もう中に残っているのは 2 枚の《激動》のみと言う情報も露呈してしまう事となる。
 
@@ -172,7 +172,7 @@ Eric 0 - 1 Ruel
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a789.jpg)
+![](https://i.ormos.uk/87/73/8773a4fcb7edb231677fbfaaa4a6aa246389f1d799f1c9812ca305c5ee92e3fd.jpg)
 
 　1 本目が終了したのが残り試合時間 23 分頃で、もう他のフィーチャーマッチは終わっていると言うのに、ここはこれから 2 本目が開始されようとしている。
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: ee698645005483bf88c830c0e6c3226614df9bf165eae7cb36ec41ec5e00506f
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/953a.jpg)*Matias Bollati vs. Rodrigo Sanchez*
+![](https://i.ormos.uk/b5/bf/b5bfeb85e6026ec11d840b07a8f506565119b1b342e737ffd55252b422687602.jpg)*Matias Bollati vs. Rodrigo Sanchez*
 
 Se enfrentan unos de los pocos invictos que quedan en el torneo, el chileno Rodrigo Sánchez con su Rod-Mar (la variante "Rodriguence" del No Mar) que ganó sus 8 partidos, contra el argentino Matías Bollati, que no ganó todos los partidos ya que empató en la último ronda de ayer con su UGr apodado cariñosamente Mr. Wilson
 
@@ -78,7 +78,7 @@ Beatdown made in Chile, con el Lince y el Caballero Galina . Después, para acen
 
 Bollati anunció su ataque, pero después decididió quedarse con su solitario Kavu Titan para bloquear, ya que solo le quedaban 8 vidas.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/950a.jpg)*Matias Bollati vs. Rodrigo Sanchez*
+![](https://i.ormos.uk/ff/24/ff2497500377f0a3799733451c768cb46cc6ca2c37af84485b7159ec24ffe624.jpg)*Matias Bollati vs. Rodrigo Sanchez*
 
 En el mantenimineto de Sánchez, Bollati juega Fire, haciendole un daño al Lince, y otro al Aprendiz. El Aprendiz es girado para que el oponente pierda una vida, y el Lince recibe un escudo regenerativo. Atacan el Mage y el Galinas, mandando a Bollati a 2.
 

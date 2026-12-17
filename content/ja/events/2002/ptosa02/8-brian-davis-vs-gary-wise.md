@@ -159,7 +159,7 @@ render_recovery:
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a814.jpg)　見事 2 日目へと進出したプレイヤー達の中から、今日もフィーチャーマッチが組まれる。  
+![](https://i.ormos.uk/f9/e8/f9e803a9e05b2370c57ce7c1df84c989aa392517365b88bbd7c34b54f8921cf5.jpg)　見事 2 日目へと進出したプレイヤー達の中から、今日もフィーチャーマッチが組まれる。  
  　その中でも、目を引いたのが Brian Davis と Gary Wise の対戦。
 
 　 Brian は 森勝洋の 1 つ前の世代のルーキーオブジイヤーに輝いているプレイヤーである。  
@@ -182,7 +182,7 @@ Brian 0 - 1 Gary
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a813.jpg)
+![](https://i.ormos.uk/58/3b/583b1d9cd39a717ed0b02fc7e7ce823e43fc103cdc40a34b019e177c9a9ad82b.jpg)
 
 　2 本目開始前のサイドボードで Brian のサイドインするカードを見せてもらったら、《ゾンビの横行/Zombie Infestation》 \* 4 、《激動》 \* 1 、《占骨術》 \* 3 と投入しており、黒単相手には「ゾンビヒーバル」のパーツを追加しているようであった。
 
@@ -197,7 +197,7 @@ Brian 1 - 1 Gary
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a812.jpg)　再び先手の Gary はマリガンをすると、対する Brian までマリガンするところから 3 本目は開始する。  
+![](https://i.ormos.uk/81/27/81271aceeba3d862627f4153532db032e2254a3daa870c4c9e1d3316da5a1323.jpg)　再び先手の Gary はマリガンをすると、対する Brian までマリガンするところから 3 本目は開始する。  
  　2 ターン目に《催眠の悪鬼/Mesmeric Fiend》で《予報/Predict》を Gary は 3 ターン目に《腐臭の地》、 4 ターン目に《ナントゥーコの影》を一気に 2 枚キャストし、マリガン後とは思えない素晴らしい展開。
 
 　なんとか《ゾンビの横行》を張ることの出来た Brian だが、なんとも、土地が 2 枚で止まってしまい、そこへ、 Gary は自分の 5 ターン目に《精神ヘドロ/Mind Sludge》を決め、 なんと Brian の場は島、《ダークウォーターの地下墓地/Darkwater Catacombs》、《ゾンビの横行》で、手札が 0 と言う悲惨な状況に追い込まれてしまった。

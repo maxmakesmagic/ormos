@@ -97,35 +97,35 @@ render_recovery:
 
 参加者は少なかったものの、Top 8 の顔ぶれはそんなことをまったく感じさせない陣容となった。 Magic の世界で先んじているメンバーが顔をそろえた、今回の上位勢を覗いてみようか。 
 
-![](http://wizards.com/sideboard/images/GPNAP02/878.jpg)
+![](https://i.ormos.uk/ef/71/ef71c588998198eaff68477d23837536d63817628a2aa09320f537efdc33f7e1.jpg)
 
 **8 位: Christoph Lippert** － これで 3 回連続 4 度目の Top 8 となる Lippert は、まだプロツアーで印象的な結果を残していないものの、要注目のプレイヤーである。 次のドイツの神童は Lippert かもしれないのだ。 Fantasy Pro Tour-Nice で私が選ぶチームには、彼が入ってくる可能性が高そうだ。 
 
-![](http://wizards.com/sideboard/images/GPNAP02/874.jpg)
+![](https://i.ormos.uk/a1/9b/a19b1c40fa8ba91ed753e4ad7e64ff4be9b833b4d6f28e141d744a710e78a0bf.jpg)
 
 **7 位: Raphael Levy** － シングルエリミネーションラウンドに勝ちあがってきた 3 人のフランス人のうちの一人である Levy は、今回の Top 8 メンバーの中で、一番昔から広く名前が通っている。 トーナメントシーンを支配し続けているフランスのことを書こうかなんて思ってたんだけど、ドイツ勢が 4 人も Top 8 入りしてちゃねえ……。 
 
-![](http://wizards.com/sideboard/images/GPNAP02/882.jpg)
+![](https://i.ormos.uk/9b/4b/9b4b20f93b1e301a629131b7e0a2206ddbfd19880e4da1d3335f3cf30ba99dd5.jpg)
 
 **6 位: Iwan Tan** － 今回の Top 8 メンバーの中で一番知名度が低いことは間違いない Tan だが、ヨーロッパのグランプリサーキットでは常連だったりする。 ここ 2 年間で 1 回も欠かしていないかどうかについては確信はないんだけどね。 Tan はグランプリ－モスクワで準優勝しているので、今回が 2 度目の Top 8 ということになる。 まだグランプリシーンで勝ち続けるほどではないだろうけど、少なくともロシアで出した結果がまぐれじゃなかったってことの証明にはなるハズだ。 
 
-![](http://wizards.com/sideboard/images/GPNAP02/920.jpg)
+![](https://i.ormos.uk/c7/fb/c7fb9cad7f7f3ad3d9ca9cf65964a3d64c6aa686c9109475bb0c2efaf00900e1.jpg)
 
 **5 位: Patrick Mello** － Budde の親友の一人であり、彼自身すばらしいプレイヤーでもある。 実際 Mello と Baberowski の実力が高かったからこそ Budde は勝つことができただろう？ Mello は最近けっこう Top 8 入りしているのだが、彼がグランプリで負けた大部分は Kai の手によることが多いようだ。 
 
-![](http://wizards.com/sideboard/images/GPNAP02/948.jpg)
+![](https://i.ormos.uk/95/5d/955dc10dfbd41307eca0deb03673f4cff5f34ed6a40c653330af3e260f951310.jpg)
 
 **4 位: Olivier Ruel** － 多くのグランプリで成功を収めている Ruel は燃えていた。 プロツアー大阪で Top 8 入りしたあと、バルセロナとナポリでも Top 8 を獲得しているのだ。 Player of the Year レースでは、Kai と Jens Thoren につぐ 3 位の座を Ruel と私で争っている。 ナポリで 4 位になった Ruel は 2 ポイント私に差をつけ、この先グランプリがないこともあって、少なくともプロツアーニースまではそのリードを保つことになった。 
 
-![](http://wizards.com/sideboard/images/GPNAP02/917.jpg)
+![](https://i.ormos.uk/78/31/783163ce21b624f5752a7c0de7d3110d19da38036285b3baa1b2982df0e64469.jpg)
 
 **3 位: Kai Budde** － Budde が Top 8 入りしたのに優勝しなかったってのは、ちょっとめずらしい出来事だね。 Juggernaut はスイスラウンド中ずっとトップを守り続けたし、今回のチャンピオン Pierre Malhaebaud に敗れただけである。 プロポイントをさらに増やした Budde は、プロツアーニースを待たずして Player of the Year のタイトルを手中に収めた。 世界選手権の数ヶ月前にタイトル確定するのは史上初だが、もはや誰も彼を捕まえられるなんて本気で考えてない以上は仕方ないことだ。 
 
-![](http://wizards.com/sideboard/images/GPNAP02/879.jpg)
+![](https://i.ormos.uk/5b/4f/5b4fc73ebeffb436467c0ca73b9ef4dca803d95bdf82232946d551cab442ed8f.jpg)
 
 **2 位: Jelger Wiegersma** － ドイツ勢でもフランス勢でもないプレイヤーは Wiegersma ただ一人だけだった。 彼はヨーロッパで Magic が 3 番目に強い国オランダ出身。 ブレイクをはたした Wiegersma の今シーズンの成績を追ってみると、最初のプロツアー Top 8 をニューオーリンズの 3 位で獲得、ここ数ヶ月で 2 度グランプリ Top 8 入りして今回は準優勝。 プロツアー常連の座を確保し、PoY レースでは Meraghni と並んで 7 位タイ、今後 2 回のマスターズトーナメント参加権獲得と文句なしだ。 
 
-![](http://wizards.com/sideboard/images/GPNAP02/956.jpg)
+![](https://i.ormos.uk/d5/5e/d55ed6752f10e80febd79af6f488a632f2fa0d0ffaffc438f0aa39a9fe309d35.jpg)
 
 **1 位: Pierre Malherbaud** － プロツアーベテランでグランプリの常連だったが、なぜか何年も Top 8 に縁がなかったのが Malherbaud。 彼がようやくその壁を乗り越えたのが昨年のグランプリ－ロンドン。 プロポイントが必要ならナポリへ行くべきだという友人の忠告に従ったのは間違いではなかった。 今回の優勝で獲得した 6 ポイントを加えて今シーズンのプロポイントを 21 とした Malherbaud は、来年グレイビートレインに乗れることが確定した。 名声と賞金に加えて、さらにトーナメントでサイン会をしていた Arnie Swekel から《ゴブリンの略奪者/Goblin Raider(7E)》の原画をプレゼントされた。 
 
@@ -133,7 +133,7 @@ render_recovery:
 
 ### 今週末: U.S. and Canadian Regionals
 
-![](http://wizards.com/regionals/images/regionals.gif)ナポリは、プロツアーニースに行くための最後のグランプリだった。 これからニースが終わるまでの 1 ヶ月間は、グランプリはお休みとなり、そのあいだに世界中で地区選手権―Regionals と国別選手権―Nationals が開催される。 今週末のイベントで一番注目度が高いのは、国中で同時に開催される U.S. Regionals だろう。 このシリーズで使われたデッキリストが来週には公開され、Judgment のリリースまで Standard のメタゲームを左右することになるだろう。 
+![](https://i.ormos.uk/d2/7f/d27f5368c08878c0274dd30aef983092bec46c30e5c324c47337fb83c4ca4941.gif)ナポリは、プロツアーニースに行くための最後のグランプリだった。 これからニースが終わるまでの 1 ヶ月間は、グランプリはお休みとなり、そのあいだに世界中で地区選手権―Regionals と国別選手権―Nationals が開催される。 今週末のイベントで一番注目度が高いのは、国中で同時に開催される U.S. Regionals だろう。 このシリーズで使われたデッキリストが来週には公開され、Judgment のリリースまで Standard のメタゲームを左右することになるだろう。 
 
 同じく今週末に開催されるのがノルウェー選手権。 Nicolai Herzog にとっては最悪な年で、Sigurd Eskeland はプロツアーから離れるといった感じで、最近のノルウェーは Magic シーンの表舞台に姿を見せていない。 それでもノルウェー選手権は、ヨーロッパでは重要な位置を占め、さまざまなおもしろいテクニックが明らかとなる可能性を秘めているのだ。 
 
@@ -145,7 +145,7 @@ render_recovery:
 
 *テレビ番組 "Win Ben Stein's Money" に出演者したプロプレイヤーはだれ？*
 
-<table><tbody><tr><td><img src="http://wizards.com/sideboard/images/GPNAP02/929.jpg"><br><i>Fear T.V.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/85/3f/853fd774a653d36cc9512f7bdbe30437ed0f21c2bb1cf8fc416bd9ee0a6ea5a9.jpg"><br><i>Fear T.V.</i></td></tr></tbody></table>
 
 Ed Fear だ。 実はちょっとズルをしてる。 なにしろ、彼の出演した回はまだオンエアされていないのだから。 とにかく、数ヶ月以内にオンエアされるハズなので、放映日がわかり次第ココで発表しよう。 間違いなく Stein との対決は見ものだからね！
 

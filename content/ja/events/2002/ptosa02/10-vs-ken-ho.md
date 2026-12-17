@@ -197,7 +197,7 @@ render_recovery:
   - Moment's Peace
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptosa02/a775.jpg)
+![](https://i.ormos.uk/1c/65/1c654bdcd18fa186bf71c8085d7c16823a133d10feb56f4ab89d9ef74993bc79.jpg)
 
 　自信の青緑デッキを使用し、初日を全勝で折り返した藤田。だが、その後今ひとつ波に乗れず今日の二戦を連敗してしまっている。現時点での順位は八位。まだまだトップ８入りしておかしくないとうか絶好の位置である。「ここで勝ってなんとか戻したい」本人もそう試合前に方っていた。
 
@@ -243,7 +243,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a776.jpg)
+![](https://i.ormos.uk/a3/61/a3610d8066fdd45a2452130d8b8adc3ef624392e0cb272fe98bd4407a605040d.jpg)
 
 　二本目も Ken はマリガン。藤田はなんとかこれを取りイーブンに戻したいところであるが、今ひとつその初手が芳しくない。呪文散らし、《尊大なワーム/Arrogant Wurm(TO)》を除けば全て土地という手札だ。先手であることを考えればキープせざるを得ない微妙な手札。
 

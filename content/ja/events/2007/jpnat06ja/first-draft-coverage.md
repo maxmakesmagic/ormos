@@ -1101,7 +1101,7 @@ render_recovery:
   - Pillory of the Sleepless
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/Osawa1.jpg">&#10;      <i>プロツアー・プラハ王者、大澤 拓也</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/a5/c5/a5c54194ac5830490dba39006a67b78091a435e5280f84cd0e6c602f111a6cbc.jpg">&#10;      <i>プロツアー・プラハ王者、大澤 拓也</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 直前のイベント・[グランプリ広島](/ja/events/2006/gphiro06ja/live-coverage-of-2006-grand-prix-hiroshima)で採用されたのはラヴニカブロックのシールド戦とコールドスナップのドラフトという組み合わせであったが、本大会で採用されているのはラヴニカブロックとコールドスナップ双方のドラフトである。
 
@@ -1139,7 +1139,7 @@ render_recovery:
 
 **■第1パック(ラヴニカ：ギルドの都)** 
 
-![](https://www.wizards.com/sideboard/images/jpnat06/Osawa2.jpg)
+![](https://i.ormos.uk/4d/d6/4dd6cc1ee28fa8cda0c36d2e63b5b722a5252c4112e934ef82edbc5078b0199f.jpg)
 
 **初手　《ヴィーアシーノの牙尾/Viashino Fangtail》**  
  他の候補　《番狼/Watchwolf》《エルフの空掃き/Elvish Skysweeper》《ボロスの駐屯地/Boros Garrison》
@@ -1247,7 +1247,7 @@ render_recovery:
 
 ■**第3パック（ディセンション）**
 
-![](https://www.wizards.com/sideboard/images/jpnat06/Osawa3.jpg)
+![](https://i.ormos.uk/8f/2a/8f2a0ed7d92d34e4969056f338da4e27edec005318e0a9a100015ab258babae8.jpg)
 
 **初手　《粘体マンタ/Plaxmanta》**  
  他の候補　《破壊の宴/Wrecking Ball》《暴動のとげ/Riot Spikes》《シミックの成長室/Simic Growth Chamber》

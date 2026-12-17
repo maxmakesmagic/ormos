@@ -62,7 +62,7 @@ render_recovery: []
 
 何とか森も《聴罪司祭/Confessor》《オーラ術師/Auramancer》《巡視犬/Patrol Hound》と並び立てて、一気に総崩れになるのを防ごうとする。
 
-![](http://www.wizards.com/sideboard/images/gpnagoya02/a977.jpg) まず《勇敢な行為/Gallantry》で《飛びかかる虎/Springing Tiger》を止めるのだが、池田はそこでも攻撃の手が止まることなく 2 体目の《飛びかかる虎/Springing Tiger》。  
+![](https://i.ormos.uk/73/74/7374a7c686a34876da1ba23a33ae00851fe8ff5b8ab8e90e98f3b006772008ab.jpg) まず《勇敢な行為/Gallantry》で《飛びかかる虎/Springing Tiger》を止めるのだが、池田はそこでも攻撃の手が止まることなく 2 体目の《飛びかかる虎/Springing Tiger》。  
  森はダブルブロックで《日を浴びるルートワラ/Basking Rootwalla》を除去して《飛びかかる虎/Springing Tiger》に《追い返し/Repel》で一旦は池田の猛攻を食い止める。
 
 すぐに池田は戦線を再構築する－しかし森が展開する《尊い癒し手/Hallowed Healer》《敬愛される司祭/Beloved Chaplain》－こいつらは《放火狂/Pyromania》の餌食、しかし続く《樹上の歩哨/Treetop Sentinel》は如何ともしがたい。  
@@ -88,7 +88,7 @@ render_recovery: []
 
 まだ生きているとはいえ戦線をずたずたにされてしまった森、ここで必殺の《激動/Upheaval》！
 
-![](http://www.wizards.com/sideboard/images/gpnagoya02/a998.jpg) 浮いたマナでは《尊い癒し手/Hallowed Healer》ぐらいしか出せなかったものの、池田の《熊人間/Werebear》は《拒絶の儀式/Rites of Refusal》、すぐに《樹上の歩哨/Treetop Sentinel》が姿を現して、速攻に耐えた森が勝利をもぎとった。
+![](https://i.ormos.uk/c2/d2/c2d23508e64c72037aa1870958d881b34b5ba81d5e8e7f16c0f65c1cc04b979f.jpg) 浮いたマナでは《尊い癒し手/Hallowed Healer》ぐらいしか出せなかったものの、池田の《熊人間/Werebear》は《拒絶の儀式/Rites of Refusal》、すぐに《樹上の歩哨/Treetop Sentinel》が姿を現して、速攻に耐えた森が勝利をもぎとった。
 
 赤緑速攻である池田のスペルが薄かったこと（そのために《巡視犬/Patrol Hound》がいるだけで、 2 体の《長角火獣/Longhorn Firebeast》にペイライフさせることができなかった）、そして森が赤緑と同じだけの勢いで展開できたことがゲームを決めてしまったようだ。
 

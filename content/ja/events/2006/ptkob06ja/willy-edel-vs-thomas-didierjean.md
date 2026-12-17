@@ -285,7 +285,7 @@ render_recovery:
   - Smallpox
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/SF_Edel_Didierjean.jpg">&#10;      <i>Didierjean(左) vs. Edel(右)</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/bd/e1/bde1f1ea0d8c9ac500db8cecad73680c9fe4a0e29c68a1c766397d5b9e8356d5.jpg">&#10;      <i>Didierjean(左) vs. Edel(右)</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 トーナメントというのは、基本的に実力を競い合うものである。
 
@@ -347,7 +347,7 @@ Thomasは、ダメージレースを互角にするためにと、《鉄爪の�
 
 会場でテレビ観戦をしていた逢坂 有祐（東京）は、冗談交じりにこう語った。それぐらいに不可解なこのアタック。Thomasは、《暗影の蜘蛛/Penumbra Spider》の、文字通り「蜘蛛能力」を完全に失念していた。Edelは当然《暗影の蜘蛛/Penumbra Spider》でブロック。ここにきて自身のミスに気がついたThomasは"oh..."と小さくつぶやく。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/Banner7.jpg">&#10;      <i>Thomas Didierjean.</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d8/a3/d8a3ec1fff9deaf698d7e2e828e90a231c283654e3b2cc7d9b1d3d4d1cf40085.jpg">&#10;      <i>Thomas Didierjean.</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
   
   

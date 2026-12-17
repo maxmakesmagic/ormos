@@ -60,7 +60,7 @@ archive_source:
   sha256: 974ed514918b4a8a3254a93a4851b66adb5ea9ecbf16e22a8593a2ade6e260dc
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/913.jpg)
+![](https://i.ormos.uk/5b/d7/5bd77f3968e177a81af24c4227a5d48ec33c5491926181dc33b312f841771295.jpg)
 
 もはや「マジック界のカリスマ」として知らない人はいないであろう APAC2 連覇の森雅也と愛知の強豪として活躍する塩津とのマッチアップ。2 日目の席を賭けたマッチなだけにギャラリーにも緊張感があったものだった。
 
@@ -70,7 +70,7 @@ render_recovery: []
 
 森 0-1 塩津
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/912.jpg)
+![](https://i.ormos.uk/3f/43/3f43c09a11b06dd992e60ec76adaf132c79cf53e49def466f4ffc57ff5cd2ab0.jpg)
 
 ### Game 2
 
@@ -78,7 +78,7 @@ render_recovery: []
 
 森 1-1 塩津
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/911.jpg)
+![](https://i.ormos.uk/cb/98/cb98488e841044da2d2bba92bbce8434ae6624c1daa31508ba1486e85fd0c0ac.jpg)
 
 ### Game 3
 

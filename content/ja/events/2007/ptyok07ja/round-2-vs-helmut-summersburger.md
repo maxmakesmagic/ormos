@@ -444,7 +444,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R2_Helmut.jpg">&#10;      <i>エルムート・ズマースバーガー</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/90/4b/904bdb84178eda402c233fcfa933dd6147a809262ef9983882438cc2a0f4b467.jpg">&#10;      <i>エルムート・ズマースバーガー</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 緑色のマナブーストカードとマナ補正カードを活かして多色化した緑赤を使っているのがHelmutだ。スプラッシュされている主なカードを挙げると、それは《虚空/Void》や《永劫の年代史家/Aeon Chronicler》といったラインナップである。
 
@@ -460,7 +460,7 @@ Helmutはなんとかこの《テフェリー》を《分解/Disintegrate》に�
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R2_Fujita.jpg">&#10;      <i>藤田 剛史</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/bc/23/bc23561e275b5bf329cd9238f4baab09117cd340f2c745c96a6bcc40330b342b.jpg">&#10;      <i>藤田 剛史</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 第2ゲームでも藤田が序盤に「待機」を続け、Helmutがマナ加速を連発するという流れでゲームがスタートした。
 

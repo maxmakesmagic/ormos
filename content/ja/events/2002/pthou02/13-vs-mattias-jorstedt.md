@@ -421,7 +421,7 @@ render_recovery:
   - Orim's Chant
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/pthou02/a450.jpg">&#10;        <i>浅原晃</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/75/2c/752cb4f7ee5f1a67b83352a353fad26248b4d9c96051a329f8c2497bd3c6c08c.jpg">&#10;        <i>浅原晃</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 新鋭・石原だけでなく、デッキビルダー浅原晃も決勝ラウンドへの希望を残したポジションで奮闘していたのだった。
 
@@ -463,7 +463,7 @@ render_recovery:
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/pthou02/a449.jpg">&#10;        <i>Mattias Jorstedt</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/c5/44/c544bde5c526bedda2630adecf5f0b0370c3eefaf3ab25a110185d537586a9b8.jpg">&#10;        <i>Mattias Jorstedt</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　そして、運命はなおも浅原に試練を課した。
 

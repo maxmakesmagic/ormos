@@ -44,7 +44,7 @@ archive_source:
   sha256: 9af137fdb96a9ccfea13721d0360359229b8183e3e5b77c42ef967de8e5735c7
 render_recovery: []
 ---
-![Aluren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aluren)
+![Aluren](https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg)
 
 Sylvain joue [Aluren](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren), dans une version assez personnelle, associant nombre de "techs" ayant, soit fait leurs preuves, soit donné des résultats assez intéressants en tests. Bram joue lui une version de Rock des plus classiques.
 
@@ -59,7 +59,7 @@ Sylvain, lui, ne change pas une stratégie qui semble ne pas vouloir gagner : [B
 
 Il parvient enfin à piocher son [Aluren](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren). La troisième. Il doit hélas la poser tout de suite, même s'il n'a aucun des autres elements de la combo. Bram a compris la force de [Cabal Therapy](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) (comme tout le monde) et ne se serait pas privé d'aller voir ce que le [Brainstorm](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) avait donné... Il ne fera lui non plus rien pendant son tour.
 
-![Cabal Therapy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Therapy)
+![Cabal Therapy](https://i.ormos.uk/87/f0/87f067a89986c9431f4634e95cf1ce3154eade117ae2ebec0b63730c53fd7066.jpg)
 
 Ne pas partir en combo ne veut pourtant pas dire ne rien faire. Sylvain joue une nouvelle [Cabal Therapy](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy) et nomme... [Living Wish](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish). Comme le fait remarquer Bram, "Je pense que j'aurais joué ça si je l'avais eue en main...". Il n'a en effet qu'un [Diabolic Edict](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Edict) et... une [Cabal Therapy](https://web.archive.org/web/20021130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy).
 

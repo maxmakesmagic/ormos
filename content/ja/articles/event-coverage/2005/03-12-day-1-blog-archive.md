@@ -79,7 +79,7 @@ render_recovery: []
 
 本日最初のチーム・シールド構築にプレイヤーたちが取り組んでいるところだが、ここではプレビュー記事の段階では詳細を紹介できなかった海外の強豪チームたちをいくつか取り上げさせてもらおう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/cardshark.jpg) *[www.Cardshark.com](http://www.cardshark.com/)、左からJorstedt、Da Costa Cabral、Budde*
+![](https://i.ormos.uk/7d/0e/7d0ead6b3419c76dbffcea534fcfc4ce9f9e81f246375260c66111097a4581a0.jpg) *[www.Cardshark.com](http://www.cardshark.com/)、左からJorstedt、Da Costa Cabral、Budde*
 
 ### [www.cardshark.com](http://www.cardshark.com/) (International)
 
@@ -91,7 +91,7 @@ render_recovery: []
 
 **Kai Budde**は7度のプロツアー優勝で知られる「ジャーマン・ジャガーノート」で、最前線からは距離を置いた今でも依然として世界最強との声は揺るがない。**Mattias Jorstedt**もプロツアー横浜で優勝と言う実績をほこるリミテッダーで、**Bernardo Da Costa Cabral**は「もうすぐ活躍することになる時代のスター候補」として欧州勢の誰もが推している逸材だ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/nobushita.jpg) *Jun Nobushita Fan Club、左からAntoine Ruel、Florent Jeudon、Olivier Ruel*
+![](https://i.ormos.uk/5a/52/5a529c14c69ec0b197227719eefe1c7af685772eb5995225c0a8cf5fafe97ab5.jpg) *Jun Nobushita Fan Club、左からAntoine Ruel、Florent Jeudon、Olivier Ruel*
 
 ### Jun Nobushita Fan Club (France)
 
@@ -103,7 +103,7 @@ render_recovery: []
 
 Ruel兄弟は今まさに世界の本当の頂点といって差し支えの無いパフォーマンスを見せ付けているところで、過去12ヶ月間という区切りでのプロポイント獲得量では全世界トータルで首位と2位につけている。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/illuminati.jpg) *Illuminati、左からAlex Shvartsman、Zvi Mowshowitz、Justin Gary*
+![](https://i.ormos.uk/58/d0/58d077d99147ad0896a9530c92618c7fc618520f84657f40eaa14615ca860141.jpg) *Illuminati、左からAlex Shvartsman、Zvi Mowshowitz、Justin Gary*
 
 ### Illuminati (USA)
 
@@ -115,7 +115,7 @@ Ruel兄弟は今まさに世界の本当の頂点といって差し支えの無�
 
 **Alex Shvartsman**は全世界のグランプリをサーキットして表彰台のあがり続けたことで一時代を築いた「ミスター・グランプリ」として知られており、MowshowitzとGaryはそれぞれ構築フォーマットのプロツアーでチャンピオンに輝いたことのある逸材だ。そんな、シングル・プレイヤーとしても侮ることの出来ない彼らは、「Illuminati」としてもチーム戦プロツアーの表彰台を踏みしめたことがある実力派だ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/nova.jpg) *Nova、左からNassif、Rood、Tsang*
+![](https://i.ormos.uk/7b/31/7b31b9a98962de135a97d69772ccb881301aa53b0d444b65b5c968dc5afc0ae2.jpg) *Nova、左からNassif、Rood、Tsang*
 
 ### Nova (International)
 
@@ -132,7 +132,7 @@ Ruel兄弟は今まさに世界の本当の頂点といって差し支えの無�
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/realdeal.jpg) *The Real Deal、左からZajdner、Cunningham、Paquette*
+![](https://i.ormos.uk/c5/94/c5947c53c698e2afc1ff6d65b85d6a1fb10091a4c7302f5303b5869d15182e4f.jpg) *The Real Deal、左からZajdner、Cunningham、Paquette*
 
 ### The Real Deal （Canada）
 
@@ -142,7 +142,7 @@ Ruel兄弟は今まさに世界の本当の頂点といって差し支えの無�
 
 **「The Real Deal」**はカナダの強豪トリオで、このチームでもっとも注目すべきは**Aeo Paquette**（イーオ・パケット）だ。彼のプロプレイヤーとしてのキャリアは決して長くは無いのだが、なんと、プロツアー参戦回数2回にして、ベスト8進出回数も2回と言うモンスターぶりなのだ。もしも、このPaquetteのジンクスが続くなら…このチームはアトランタでも決勝ラウンドへと勝ちあがることになるだろう。そして、そのときそれはジンクスから神話になるのかもしれない。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/geebees.jpg) *The Gee Bees、左からSadeghpour、Jonsson、Rosholm*
+![](https://i.ormos.uk/74/f2/74f207398ad8b29ccf70636e0c13c176e449ce05095dab30d78835b2032db7b0.jpg) *The Gee Bees、左からSadeghpour、Jonsson、Rosholm*
 
 ### The Gee Bees （Sweden）
 
@@ -154,7 +154,7 @@ Ruel兄弟は今まさに世界の本当の頂点といって差し支えの無�
 
 ちなみに、**Kai Budde**（ドイツ）と分かれて**Nick West**（イングランド）と組むことになっていた「旧・鳳凰財団」の**Dirk Baberowski**（ドイツ）も土壇場まで三人目が見つからず、チームが決まらなかったそうだ。そのためプロツアーには参加できず、アトランタ旅行を純粋なバケーションにあてることになったとか。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/topset.jpg) *Top Set、左からWilliams、Reeves、Maher*
+![](https://i.ormos.uk/f3/01/f30160c79aa0947a93784ba2d13436be40bf1bab525b0455767ceeeb967a1cc7.jpg) *Top Set、左からWilliams、Reeves、Maher*
 
 ### Top Set (USA)
 
@@ -174,7 +174,7 @@ Ruel兄弟は今まさに世界の本当の頂点といって差し支えの無�
 
 アメリカを代表する悪友ギャンブラートリオである**「Top Set」**とオランダの強豪がラインナップされた**「Snert」**の対決がフューチャーマッチに選ばれた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb_kw.jpg) *Williams(Top Set/左側) vs. Frank Karsten(Snert)*
+![](https://i.ormos.uk/30/c6/30c65e08f0682cce8aa46f2732eb634bb2aec2b41c8123e1ec6cd799b7f3cfb3.jpg) *Williams(Top Set/左側) vs. Frank Karsten(Snert)*
 
 **「Snert」**には国際的に名前が知られた二人のプレイヤーが参加していて、一人が先日のプロツアー名古屋でベスト8に入賞したばかりの**Frank Karsten**、もう一人が「Budde-Slayer」と呼ばれた**Bram Snepvangers**だ。
 
@@ -192,7 +192,7 @@ Karstenは神河ブロックのすべてのカードを網羅したドラフト�
 
 先攻プレイヤーである青黒のMaher（Top Set）が《鼠の浪人/[Nezumi Ronin](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Ronin)》一体でアタック宣言し、《空民の鏡守り/[Soratami Mirror-Guard](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Mirror-Guard)》と《刃鬣の獏/[Blademane Baku](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blademane+Baku)》をコントロールしていたフルタップのSnepvangers（Snert）はこれを本体にスルー。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb_ms.jpg) *Robert Maher(Top Set/左側) vs. Bram Snepvangers(Snert)*
+![](https://i.ormos.uk/52/e5/52e5591042327ba8fb41654acd0292878a08b208ba66826cb50262c7840b8ee7.jpg) *Robert Maher(Top Set/左側) vs. Bram Snepvangers(Snert)*
 
 すると、Maherはここで「忍術」能力を使用して《霧刃の忍び/[Mistblade Shinobi](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistblade+Shinobi)》を登場させてダメージを与え、相手方に登場したばかりの《空民の鏡術士/[Soratami Mirror-Mage](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Mirror-Mage)》をバウンスした。さらに、Maherは戦闘終了前に《霧刃の忍び/[Mistblade Shinobi](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistblade+Shinobi)》を黒い忍者である《骨奪い/[Skullsnatcher](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullsnatcher)》へと「忍術」で交換する。
 
@@ -240,7 +240,7 @@ Maherは3ターン目に《浪人の戦棍/[Ronin Warclub](https://web.archive.o
 
 アメリカを代表する若手トリオである**「:B」**と日本からやってきた**「初日でポン」**がマッチアップされた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb3_oiso.jpg)*大礒 正嗣(初日でポン、左側) vs. Timothy Aten( コロン・ビー)*
+![](https://i.ormos.uk/3a/76/3a7682e85b8c5166722b4de0f22a8ed9a319beb634b745aba8c61f0bb889f694.jpg)*大礒 正嗣(初日でポン、左側) vs. Timothy Aten( コロン・ビー)*
 
 **「:B」**というのは実際のところ顔文字の類で、「コロン・ビー」と発音する。このチームは今シーズンのチームグランプリにも優勝していて、中でも**Gadiel Szleifer**はプロツアー・コロンバスでも見事ベスト8に入賞しているという有望株だ。
 
@@ -284,7 +284,7 @@ Atenはインターネットにおける戦略記事の執筆者としても評�
 
 鮮やかな二連勝で森がマッチに勝利した頃、**森田 雅彦**は1本リードした状態で2本目のゲームを行っており、一方の**大礒 正嗣**の方はAtenに1ゲーム取り返されて1-1というスコアになっていた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb3_katsu.jpg)*森 勝洋(初日でポン、左側) vs. Gadiel Szleifer( コロン・ビー)*
+![](https://i.ormos.uk/01/e3/01e30fc25e77344480e233310b4b1c4d5b7b967d89272f9b10e34296dca149c0.jpg)*森 勝洋(初日でポン、左側) vs. Gadiel Szleifer( コロン・ビー)*
 
 ### Game 3
 
@@ -307,7 +307,7 @@ Atenはインターネットにおける戦略記事の執筆者としても評�
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/jb_nai.jpg)*N.A.I.*
+![](https://i.ormos.uk/fb/d9/fbd9aa0b6cc949a6b2e4f7ad3a003aaf2a4f0e1fba2ad16cf28585886e17d410.jpg)*N.A.I.*
 
 取材間隔がここ数ラウンドあいてしまったことをお詫びさせていただきたい。
 
@@ -343,7 +343,7 @@ Player B Match: Kai Budde（赤緑） vs. Mike Thompson（白青）
 
 ちょっとした通訳を終えた私がフューチャーマッチエリアに到着すると、盤面は中盤から終盤といった様相だった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm6_budde_thompson.jpg)*Mike Thompson, left, and Kai Budde each faced elimination.*
+![](https://i.ormos.uk/e5/b5/e5b58326cbb5961ae5b0b1d9969cae9c4dfb0dcbaefdce630ce5eff4de165ca7.jpg)*Mike Thompson, left, and Kai Budde each faced elimination.*
 
 具体的には、青白のMike Thomsonが3/3飛行の《伝承の語り部/[Teller of Tales](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales)》をコントロールしていて、これがタップ状態。対して、1/1《茨の子/[Child of Thorns](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Thorns)》と2/1《大蛇の守護神/[Patron of the Orochi](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Orochi)》をコントロールしているBuddeが考え込んでいる。
 
@@ -359,7 +359,7 @@ Kai Budde 1-0 Mike Thompson
 
 緒戦では鮮やかなるフィニッシュブローを決めたBuddeだったが、2戦目ではThompsonの果敢なる抵抗に辟易させられてしまうことになる。具体的には、
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm6_budde.jpg)*Kai's steely eyes lock on his opponent.* T2：《空民の雲乗り/[Soratami Cloudskater](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Cloudskater)》  
+![](https://i.ormos.uk/6b/e8/6be85d4dd8833e44de1d1691ead02b61c997d51fdfaa800a97b846e2a428e99c.jpg)*Kai's steely eyes lock on his opponent.* T2：《空民の雲乗り/[Soratami Cloudskater](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soratami+Cloudskater)》  
  T3：《蝋鬣の獏/[Waxmane Baku](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku)》  
  T4：《秘教の抑制/[Mystic Restraints](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Restraints)》をBuddeの《節くれ塊/[Gnarled Mass](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnarled+Mass)》に  
  T5：《黄昏の守護者、秘加理/[Hikari, Twilight Guardian](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hikari%2C+Twilight+Guardian)》  
@@ -381,7 +381,7 @@ Mike Thompson 1-1 Kai Budde
 
 5ターン目に白マナをたてて《義理に縛られし者、長雄/[Nagao, Bound by Honor](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nagao%2C+Bound+by+Honor)》を。6ターン目にも同じ要領で《黄昏の守護者、秘加理/[Hikari, Twilight Guardian](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hikari%2C+Twilight+Guardian)》を。7ターン目にも《無垢の神/[Innocence Kami](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocence+Kami)》を。さらに、8ターン目にも《蝋鬣の獏/[Waxmane Baku](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku)》を召喚してきたのだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/fm6_thompson.jpg)*Thompson could only smile at the thought of his deck.* そして、残念ながら、Buddeはここで第1ゲームでの《杉の力/[Strength of Cedars](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+of+Cedars)》のような会心のドローには恵まれなかった。Buddeは《苔の神/[Moss Kami](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moss+Kami)》を追加してから全軍突撃を試みたのだが、そこでは無情にもThompsonに《祝福の息吹/[Blessed Breath](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Breath)》が使われてしまったのだ。
+![](https://i.ormos.uk/77/f5/77f55ec18e792ab3bb576f9b4efa7e481991f510b6cc7ed4d67692a737f78482.jpg)*Thompson could only smile at the thought of his deck.* そして、残念ながら、Buddeはここで第1ゲームでの《杉の力/[Strength of Cedars](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strength+of+Cedars)》のような会心のドローには恵まれなかった。Buddeは《苔の神/[Moss Kami](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moss+Kami)》を追加してから全軍突撃を試みたのだが、そこでは無情にもThompsonに《祝福の息吹/[Blessed Breath](https://web.archive.org/web/20050312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Breath)》が使われてしまったのだ。
 
 それにしても、《義理に縛られし者、長雄》に《黄昏の守護者、秘加理》に《伝承の語り部》。Thompsonのデッキは実に強力なカードが満載されたデッキだったと言ってよいだろう。
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a598.jpg)
+![](https://i.ormos.uk/53/17/5317d4ef1459cc5ffc82c4563c3992c7fb1187856ec18432088354417fd6ce5d.jpg)
 
 最終の第 4 ドラフトを目前にしての 日本勢最高位は 2001 Asia Pacific Champion である岡本尋。崖っぷちの足切りラインである 4-2-1 (13 point)で初日を折り返した彼だったが、二日目こそが彼の本領発揮だったわけだ。
 
@@ -72,7 +72,7 @@ render_recovery:
 **SBJ**：今回のプロツアーは一貫して決めうちなのですか？  
 **岡本**：いや。開幕で上の上の オリヴァーさん（Olivieri Ruel）さんが《獣の襲撃/[Beast Attack](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Attack)》ツモって大喜びしててさ、そんならオレの上は緑は無いなあ...ってことでもう滅茶苦茶主張。まわりも軍人さんたちは協調志向だから合わせて青黒に走ってくれて万歳！
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a597.jpg)
+![](https://i.ormos.uk/bd/35/bd35e8487a15dd6061c3e7966ab0f8881d0920022a5f39545163773fcb3c132c.jpg)
 
 **SBJ**：ちなみに Ruel 開封パックのファーストピックは？  
 **岡本**：《投鎖獣/[Chainflinger](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainflinger)》でした。まあ、妥当なトコかと。

@@ -1864,7 +1864,7 @@ render_recovery:
 スピードと除去、そして赤に勝るサイズで圧倒するステロイド。  
  しかしここまでメタゲームの表舞台に上るに至らなかったエンチャントレスが《気流の言葉/Words of Wind》というエンジンを得た時、その速度は狂気ともいえる領域に達していたのです。
 
-![](http://www.wizards.com/sideboard/images/gphir03/917.jpg)
+![](https://i.ormos.uk/ab/5c/ab5c166c2be75d993081de8183162e525e15e2a7d8701ce67ab6aa22472e511b.jpg)
 
 ### GrandPrix Hiroshima Final Standing
 

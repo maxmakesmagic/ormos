@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/956.jpg)
+![](https://i.ormos.uk/b0/b0/b0b0613eb3e6887d64aa232411d4c4c885f6d1cb11928e83527c198d7b1efca6.jpg)
 
 6 会戦のフィーチャリングマッチは APAC 2000 で準優勝を飾った渡辺と、関西では「おやかた」と慣れ親しまれる、住田の対戦。  
  住田は大阪の GP 静岡トライアルで優勝し、バイ 3 からのスタートである。
@@ -64,7 +64,7 @@ render_recovery:
  だが場には赤マナは 1 枚。  
  手札には赤マナがなく、これは赤マナを引かないと思ったのか、住田は返すターンに平地を置き、《 Aven Flock 》をキャスト。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/951.jpg)
+![](https://i.ormos.uk/60/89/6089705af082c1d0eaaf8275aebddf69e441e9a5d0f655c5d2900cbea18ffa8c.jpg)
 
 非常に軽はずみなセットランドと思われるこの土地。
 
@@ -82,7 +82,7 @@ render_recovery:
  ここで Tiger を使ったと言うことは次はもっと大きいのが出てくるかと思えば、出てくるのは《 Mystic Visionary 》。  
  あまり良い手札ではないようだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/952.jpg)
+![](https://i.ormos.uk/67/1e/671efb54640a86c6803a4649959f18e94ce18836dcc1c9d5294819f3c5e2439f.jpg)
 
 返す渡辺のターンにまたまた《 Graceful Antelope 》をキャスト。  
  今回も住田の場にはばっちり平地がある。  

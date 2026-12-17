@@ -334,7 +334,7 @@ render_recovery:
 ---
 ### 大礒 正嗣 vs. Hans Joachim Hoh
 
-![](http://www.wizards.com/sideboard/images/ptno03/817.jpg)
+![](https://i.ormos.uk/72/ee/72ee09f54795df9dfb247b9498b26d99c5f06fca06217fd244ed272e3d44df2a.jpg)
 
 2度目のプロツアー準々決勝まで駒を進めた大礒正嗣は果たして今回も準決勝に駒を進められるのか？
 
@@ -363,7 +363,7 @@ Hohは3ターン目に自ら動くことを選択し、《裏切り者の都/Cit
 
 結局大礒は《からみつく鉄線/Tangle Wire》で普通に寝かせて《精神隷属器/Mindslaver》を置くことを選択する。
 
-![](http://www.wizards.com/sideboard/images/ptno03/805.jpg)
+![](https://i.ormos.uk/08/a5/08a571288ef7017c0e3649c7111a57b4b97c835892fe502f55005ab5cfe54822.jpg)
 
 第5ターン。  
  次ターン《精神隷属器/Mindslaver》を起動されるHohはアップキープ《からみつく鉄線/Tangle Wire》スタックでX=１６の《天才のひらめき/Stroke of Genius》を撃ちこのターンに決める画策を練る。
@@ -422,7 +422,7 @@ Hohは1マナ余らせて《激動/Upheaval》、《裏切り者の都/City of T
 
 それを見た大礒は投了した。
 
-![](http://www.wizards.com/sideboard/images/ptno03/816.jpg)
+![](https://i.ormos.uk/f6/e8/f6e83c1f761fed7a07f4dcfbdb48e2811337bde3f8f6200130c3664e8a45ce7d.jpg)
 
 **Game 3**
 

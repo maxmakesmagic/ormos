@@ -495,7 +495,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/R14%20Kitayama.jpg"><br><i>北山 雅也</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/49/87/4987441c750e1f7045b9265d912d51b531bac2f65d26db76409e08540bf3f43e.jpg"><br><i>北山 雅也</i></td></tr></tbody></table>
 
 残す試合はあと2回。このマッチでトップ8を決める試合もあれば、逆に「あと2勝」という枷の中でのデュエルもある。そして、ここでフィーチャリングされたのは後者だった。
 
@@ -543,7 +543,7 @@ render_recovery:
 
 **津村　1-0　北山**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/R14%20Kenji.jpg"><br><i>津村 健志</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/97/52/975297d68317ad84c75b6b9bb630011c30bc55ba86bc4d17bc132cb1c34764f5.jpg"><br><i>津村 健志</i></td></tr></tbody></table>
 
 ### Game 2
 

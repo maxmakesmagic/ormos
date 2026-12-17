@@ -58,7 +58,7 @@ David Rood 1 Jingpeng Zhang 0
 
 ### Deuxième Partie
 
-![Cranial Plating](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)
+![Cranial Plating](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)
 
 Zhang commence le match avec trois terrains de suite, David a un bon départ avec [Arcbound Worker](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Worker) et [Arcbound Ravager](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager). Son [Cranial Plating](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) est reçu par [Mana Leak](https://web.archive.org/web/20040704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) au troisième tour suivi par un deuxième Worker. Il attaque et sacrifie le nouveau worker pour 4 dégâts.
 

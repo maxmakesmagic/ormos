@@ -44,7 +44,7 @@ archive_source:
   sha256: 3d5a197f428d14c92face731cb33dc5af7e5fb00f5c29a58c64700ba668c4d80
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a944.jpg)
+![](https://i.ormos.uk/ea/45/ea459a4a566fad1907f66d8a306391c6b4e20f8174d89f2cd0d53ecef926444a.jpg)
 
 Anchans  
  Pleyre A:藤田修  
@@ -60,7 +60,7 @@ Team $20 Dalla Billz
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a945.jpg)
+![](https://i.ormos.uk/66/bd/66bd19ca55f2674b46c1e7905d5e77f7fdbf23605531c4e3558dedd394c62dbc.jpg)
 
 先攻の Eric 、 Island 、 Mountain と出たところで、後手の森が Rouge Kavu をキャスト。  
  返すターンに Shoreline Raider で硬く対応。  
@@ -98,7 +98,7 @@ Gobline Trenches である。
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a946.jpg)
+![](https://i.ormos.uk/55/1d/551d86e37d5a6e855452f1aef3f752e27729d2a43f684283f1c1b1034c9e597d.jpg)
 
 再び先手の Eric は 2 ターン目の Stormscape Familire から 3 ターン目に Banalish Trapper と硬い出だしに森は Quagmire Druid 、Volcano Imp とこちらも快調。  
  森が Cinder Shade を出したところで、 Eric の hunting Drake を喰らってしまうが、場は変わらず森が優勢である。

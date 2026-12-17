@@ -1253,7 +1253,7 @@ In: 3《血染めの月/[Blood Moon](https://web.archive.org/web/20070316000000/
 
 続いて岩崎の《闇の腹心》でめくれたのは《墓所の勇者/[Crypt Champion](https://web.archive.org/web/20070316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Champion)》。これでライフは9となり、そろそろ残りが気になってくる。
 
-![Loxodon Hierarch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Hierarch)
+![Loxodon Hierarch](https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg)
 
 しかしその後のドローで待望の白マナ源である《寺院の庭/[Temple Garden](https://web.archive.org/web/20070316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+Garden)》を引き当てると、《ロクソドンの教主/[Loxodon Hierarch](https://web.archive.org/web/20070316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch)》をプレイしてライフを11に（《寺院の庭》のコストで2点）に引き上げて危険域を脱する。
 

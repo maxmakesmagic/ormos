@@ -364,7 +364,7 @@ render_recovery:
   - Mana Short
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/jpnat02/910.jpg)
+![](https://i.ormos.uk/e0/3c/e03cec211bb8e58e62dce5507045460bb4cd833b4a168e98cba12d44847f8650.jpg)
 
 村上のデッキは「サイカトグ」に《火炎舌のカヴー/Flametongue Kavu》と《火+氷/Fire+Ice》を加えたバージョン。さらには 2 枚の《反論/Gainsay》をメインに投入。現在のメタの中心に照準を合わせている。
 
@@ -459,7 +459,7 @@ render_recovery:
 
 ### Game 4
 
-![](http://www.wizards.com/sideboard/images/jpnat02/909.jpg)
+![](https://i.ormos.uk/0e/ce/0ece2b71e5fef1fd36f8765a1a2aee43f17f3ba1ef1b7897a7a2c5354271c07e.jpg)
 
 先攻大塚。村上、またもやマリガン。大塚が《綿密な分析/Deep Analysis》連打で手札を拡大する隙を突いて村上が《サイカトグ/Psychatog》を召還。そのまま殴りつづける立ち上がり。
 

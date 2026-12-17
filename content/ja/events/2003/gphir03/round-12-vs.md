@@ -141,7 +141,7 @@ render_recovery:
   - Masticore
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gphir03/a947.jpg)Tinker vs. Psychatog(![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif))
+![](https://i.ormos.uk/81/ea/81eab779673026eec648fef084deb726441190f45d3d9a668cda54e6eb6ac2cd.jpg)Tinker vs. Psychatog(![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif))
 
 昨日今日と合わせて 4 回目の Feature Match となった檜垣貴生、対戦相手の森勝洋とも調整した事が有るらしく相性的には檜垣が圧倒的に有利なのだそうだ。
 
@@ -156,7 +156,7 @@ render_recovery:
  >《厳かなモノリス/Grim Monolith》  
  >《金属細工師/Metalworker》
 
-![](http://www.wizards.com/sideboard/images/gphir03/a948.jpg)と一気に展開。この鬼回りに森も渋い表情となる。
+![](https://i.ormos.uk/47/ea/47ea7e2fa094a57a44ead960e17a2e926bd93befe686ce284e2e67f84e37eaba.jpg)と一気に展開。この鬼回りに森も渋い表情となる。
 
 その後も 4 ターン目には《スランの発電機/Thran Dynamo》 > 《からみつく鉄線/Tangle Wire》と貼られて、マナが無い所に《修繕/Tinker》を打たれ《ミシュラのらせん/Mishra's Helix》が出た所で森が投了した。森が出来たことは《火+氷/Fire+Ice》を一回キャストするだけだった...。
 

@@ -63,7 +63,7 @@ render_recovery:
 
 　この半年の経験から私は、強いチームを持つことの重要性をさらに痛感した。確かにマジック・オンラインは、強力なツールだ。これを使えば、世界最高のプレイヤーの何人かと一緒に練習することができる。だが私のように、大金がかかっていないと燃えないタイプの人間は、このプログラムで満足することなどできない。このプログラムは、なんでもやってくれる。アップキープを忘れないように指示してくれるし、墓地にあるカードが使える局面では、それも指示してくれる。要するに、メイドつきでマジックをやっているようなものだ。だが、もしトーナメントでプレイしようと思うのなら、誰かに頼ったプレイを学ぼうなどとは思わないはずだ。自分の面倒を自分で見られないようなら、家に帰った方がいい。
 
-![](http://www.wizards.com/sideboard/images/ptbos02/911.jpg)
+![](https://i.ormos.uk/91/ff/91fff95585ab9fac412cb5039e2919881e6d9948ab0da863b2f72335ce40e802.jpg)
 
 　過去半年、私はBudde、Baberowski、Blume、Mello、Larkinのチームと一緒に練習してきた。彼らは世界最高のプレイヤー・グループであるとともに、良き友人でもある。彼らと一緒にゲームをすれば、素晴らしい時間を快適に過ごすことができるからだ。彼らがみんな、私の住む街にチームメイトとして住んでいてくれればと思う。とはいえ、私が実際にトーナメントでゲームをプレイする場合、彼らにできることはほとんどない。彼らは現実には大洋を隔てたところに住んでいるわけだし、私は彼らの負担となりたいわけではないのだから。つまり、このゲームをプロフェッショナル・レベルでプレイしたいなら、牧場へ行けということだ。牧場とはつまり、素晴らしい友人と素晴らしいプレイヤーがいて、家賃が安く、蠅がおらず、平和で静かなところのこと。私がピッツバーグへ移動しようと決心したのは、そういう理由からなのだ。
 
@@ -73,7 +73,7 @@ render_recovery:
 
 **Kai Budde、Dirk Baberowski、Marco Blume** - 特筆すべきことはない。連勝がストップしたのは確かだが、だからといってこのチームが、世界最高のチームでなくなってしまった、などということはない。他のチームがどうなろうと、本命はこのチームだ。
 
-![](http://www.wizards.com/sideboard/images/gpcle02/920.jpg)
+![](https://i.ormos.uk/36/cb/36cbe79b03ffe42fa971942bc863f65dfa1a677cf5edf4e15ea209bc141230c0.jpg)
 
 **Osyp Lebedowicz、Antonino De Rosa、Morgan Douglass** - OsypとMorganは、Nick Eiselとチームを組もうとしていたが、Nickが出場停止になってしまったため、駄目になってしまった。彼らは今度は、Antoninoを選んだ。Nickよりは、遥かにマシだろう。
 
@@ -95,7 +95,7 @@ render_recovery:
 
 **Jelger Wiegersma、Frank Karsten、Victor van den Broek** - 地球上で2番目に優れたチームか? Karstenは「ヨーロッパのTurian」と呼ばれ、名声を博している。彼らは非常に長い間ともに活動し、現在はランキングで第3位につけている。だが実は、昔はもっと上にランクされていたのだ。
 
-![](http://www.wizards.com/sideboard/images/usnat02/925.jpg)
+![](https://i.ormos.uk/7e/a8/7ea80944ec986d4f0749773e8a706c90dee23e7fea7d473277ebeb27634f7510.jpg)
 
 **Gary Wise、Mike Turian、Eugene Harvey** - へい、Mikeと私は、昔チーム・プロツアーを勝ったことがあるんだぜ。もう1回やってみるさ。ピッツバーグに引っ越したため、私は彼らと日常的に練習できるようになった。これはチャンスだ。ところでこのチームは、私がシカゴでNeil Reevesに当たる遥か前に、組まれていたんだよ。
 
@@ -109,7 +109,7 @@ render_recovery:
 
 **Gabriel Nassif、Amiel Tenenbaum、Farid Meraghni** - フランスの恐るべき子供たち。このチームは、まだ完全ではない。特にFaridは。とはいえ、Canu、Haim、Levyが組んでしまったら、もうほとんど選択の余地は残されていない。
 
-![](http://www.wizards.com/sideboard/images/mi02/986.jpg)
+![](https://i.ormos.uk/a3/99/a399412da5621f6fe1442e3aef56b2fd9397737a78b0ce8e3e72d6e09b09ed0d.jpg)
 
 **Diego Ostrovich、Carlos Romao** - ラテン・アメリカの2人の有名人が組むのは当然だが、3人目が誰になるのかまるでわからない。幸いDiegoは、昨年世界選手権で素晴らしい結果を残して以来、ずっと好調を維持しているため、3人目が誰になろうと、必要なポイント要件は満たすことができるだろう。
 
@@ -121,7 +121,7 @@ render_recovery:
 
 **Florent Jeudon、Olivier Ruel、Antoine Ruel** - 今はもうBlack-Opsという名前ではないが、名前はまったく重要ではない。チーム・マスターズの最初のチャンピオンである彼らは、非常に長い間ともにプレイし、そして成功してきた。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/usnat02/842.jpg"><br><i>性格の不一致: MikeyとEd Fearは、うまくやっていくことができるか? </i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/27/e9/27e9520929e721d3674858b84cb736fc6d48149761b286711add657be4553555.jpg"><br><i>性格の不一致: MikeyとEd Fearは、うまくやっていくことができるか? </i></td>&#10;</tr>&#10;</tbody></table>
 
 **Ken Krouner、Ed Fear、Mike Pustilnik** - 現在判明している中では、最も奇妙なチーム。FearとMikey Pustilnikほど、性格が異なる2人はそうはいるまい。Mikeyはついに、Gary KrakowerとMatt Vienneauの2人と縁を切った。
 
@@ -133,13 +133,13 @@ render_recovery:
 
 ### 一匹狼
 
-![](http://www.wizards.com/sideboard/images/PTNOR01/712.jpg)
+![](https://i.ormos.uk/c9/6c/c96c35a54d4e72bdf97fd08c4ecb0580ed7856857f6c4b6ececefc198b5d4ca1.jpg)
 
 **Tomi Walamies** - このカテゴリーでは最も優秀なプレイヤー。Walamiesはマジックをやめるつもりだったが、ヴェニスで準優勝したため、引退をやめる方向に向かいつつある。だが、ことチーム戦に関しては、あまり選択の余地はない。どんなチームを組もうと、そのチームの中では、彼が最も優秀なプレイヤーであるのは間違いないだろう。
 
 **Brian Davis** - Brian Davisは最近、マスターズの参加資格を失った。世界選手権に参加するにも、あと3点必要だ。とはいえ、彼が優秀なプレイヤーであるのは間違いない。彼のチームメイト (OMS兄弟) は1年前に引退してしまったため、彼は新しいチームを必要としている。
 
-![](http://www.wizards.com/sideboard/images/gpphi02/856.jpg)
+![](https://i.ormos.uk/d3/47/d34763133263f5a46542a00e6bcf1d0bfafb85f8d45b7af0f7511a3488919373.jpg)
 
 **Jeff Cunningham** - CunninghamとShearsは、チームを組もうとたくさんの人に声をかけたが、ことごとく断られてしまった。破綻が目に見えていると言うのだ。チームメイトだったBrian Hackerが、1年前テーブルで寝こけた時、Cunninghamはあまり喜ばなかった。彼とGab Tsangが、何らかの合意に達することができるのか、非常に興味がある。
 
@@ -149,7 +149,7 @@ render_recovery:
 
 **Markus Joebstl** - Brucker/Lippertチームの3人目候補の1人。Ben Klauserがプロツアー・シーンからいなくなってしまったため、Joebstlはオーストリア最高プレイヤーの地位に登った。
 
-![](http://www.wizards.com/sideboard/WORLDS2000/images/126.jpg)
+![](https://i.ormos.uk/cd/78/cd78888d0a3658396c96de378a0853d2952475d3ab08d4d34d9f0bedf046790a.jpg)
 
 **Gab Tsang** - オリジナルのジャガーノートであるGab Tsangは、椅子取りゲームで座り損ねたようだ。彼はHackerと、長くチームを組み過ぎた。私が推測するに、彼はトロントのRichard Hoaen、そしておそらくはCunninghamと、チームを組むだろう。
 

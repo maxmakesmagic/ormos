@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/dr_japan.jpg)*日本代表、（左から）志村、諸藤、大礒*
+![](https://i.ormos.uk/8a/4f/8a4f3694ff62f4d4053fee5c9a2faf1769ea23759c2a3dbaa69fc1f9156640af.jpg)*日本代表、（左から）志村、諸藤、大礒*
 
 [→決勝ロチェスター、ドラフトピック](/en/articles/event-coverage/2005/12-03-final-draft-packs-skew-to-japan)  
 [→決勝ロチェスター、ドラフトデッキ](/en/articles/event-coverage/2005/12-03-decklists-final-team-decklists)  
@@ -434,7 +434,7 @@ render_recovery:
 
 はたして日本チームは悲願達成となるのだろうか？
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/dr_usa.jpg)*アメリカ代表、（左から）ソンヌ、デローサ、リーヴズ*
+![](https://i.ormos.uk/18/2e/182e9d9159b04182417f748ac6535c4cc296dee7419619e86ef631f05e689aee.jpg)*アメリカ代表、（左から）ソンヌ、デローサ、リーヴズ*
 
 **■アメリカチーム**
 

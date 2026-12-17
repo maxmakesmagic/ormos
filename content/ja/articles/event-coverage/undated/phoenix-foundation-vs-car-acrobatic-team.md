@@ -37,7 +37,7 @@ archive_source:
   sha256: 7ae13ac0d56c745589e4d3723cf609b8275088143f37eba6f41ab32671fd917e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a793.jpg)
+![](https://i.ormos.uk/1a/cb/1acb3bdd6ac36af3c396cb269dc3047bfa299f5d45d902e3ec37a81d83839eda.jpg)
 
 Phoenix Fondation  
  Player A:Marco Blume  
@@ -64,7 +64,7 @@ Car Arcobatic Team
 
 Kai Budde ( 5cG ) vs. Andrew Johnson ( Crosis Color )
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a781.jpg)
+![](https://i.ormos.uk/90/fe/90fed995abb3e73c5897c44cfbfbdf0caf328a27916a5adfb1cf5b62c4a64d93.jpg)
 
 ### Game 1
 
@@ -85,7 +85,7 @@ Kai Budde ( 5cG ) vs. Andrew Johnson ( Crosis Color )
 
 Budde 1 - 0 Johnson
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a778.jpg)
+![](https://i.ormos.uk/47/76/4776c49cd1db71d68518519a3ae6f09e880a42fd7c14a009bd308a50bfe80205.jpg)
 
 ### Game 2
 
@@ -107,7 +107,7 @@ Johnson 1 - 1 Budde
  後のない Johnson 。  
  この大きなデッキの差の中くぐり抜け、何としても勝利に結び付けなければならない。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a773.jpg)
+![](https://i.ormos.uk/e1/f4/e1f4b57fcb591fd6976f9cd4cb43f83812c2d8f979bfc24326ee8d2c4f8d7074.jpg)
 
 ### Game 3
 

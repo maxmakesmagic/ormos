@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r2_comer.jpg)*殿堂入りしたアラン・カマー*
+![](https://i.ormos.uk/9c/93/9c93a5b76a84508805648b4a4768b34b3b6d778d9e64052cb4902634024e7c91.jpg)*殿堂入りしたアラン・カマー*
 
 90年代が歴史の壁を飛び越えて、今ここに復活する！　
 
@@ -77,7 +77,7 @@ Darwin の場には、《師範の占い独楽/[Sensei's Divining Top](https://w
 
 ここで、Alan の《頭蓋の摘出/[Cranial Extraction](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction)》がDarwin に。宣言は、《頭蓋の摘出/[Cranial Extraction](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction)》。残念ながら、もしくは幸いなことに、Darwin のデッキにはこのカードが投入されていなかったが、デッキの全情報が Alan の頭脳へと注入されていく。Darwin は《空を引き裂くもの、閼螺示/[Arashi, the Sky Asunder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashi%2C+the+Sky+Asunder)》を追加すると、教主で４点をAlan に叩き込む。
 
-![Eye of the Storm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eye+of+the+Storm)
+![Eye of the Storm](https://i.ormos.uk/3b/f0/3bf0b51c5d235de4178ce84c6647a0fb5217e86c5357bd9a788a494b2deb3849.jpg)
 
 そして、Alan の場に７枚目の土地がセットされた。ついに、スタートから続く15分の眠りを終え、《嵐の目/[Eye of the Storm](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm)》が登場だ！　　ただし、残りマナはまだ無いので、ターンは一度Darwin に戻る。だが、Darwin には具体的な対抗手段が無く、ただ攻撃を行っただけでターンを終えた。
 
@@ -97,7 +97,7 @@ Darwin の場には、《師範の占い独楽/[Sensei's Divining Top](https://w
 
 通りかかった **Randy Buehler** （マジック開発部ディレクター）が二つ並んだ殿堂リングを見ながら戯けた。このマッチには、古いプレイヤーの心を捕らえて放さない何かが確かにある。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r2_rings.jpg)*純金に大粒のダイヤをあしらった「殿堂記念リング」*
+![](https://i.ormos.uk/7d/d3/7dd33cdf99f292768693ba0d60a6f57e9a0e76ffdf86e2a18821113b1b155936.jpg)*純金に大粒のダイヤをあしらった「殿堂記念リング」*
 
 Dawrin は《冒涜する者､夜目/[Night](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night)eyes the Desecrator》を連続で召喚し、ビートダウンを仕掛けるが、Alan はペアの《最後の喘ぎ/[Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp)》でこれを退け、続く《ロクソドンの教主/[Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch)》にも《処刑/[Execute](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Execute)》と完璧な対処を。
 
@@ -121,7 +121,7 @@ Alan が取った手段はこうだった。《差し戻し/[Remand](https://web
 
 そう、４マナ残して《嵐の目/[Eye of the Storm](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm)》を設置するまでの。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r2_fan.jpg)
+![](https://i.ormos.uk/61/e3/61e3b5ea62d09d05779445341c62bb08158130b164e9e3bb4b60311315d3cb21.jpg)
 
 Darwin は困惑した表情を浮かべながら、アンタップする。何だ、何が起きるんだ。Alan がわざわざここまで耐えた以上、きっと《帰化/[Naturalize](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)》一枚では終わらない何かしらの仕掛けが内包されているはずだ。
 
@@ -139,7 +139,7 @@ Darwin 大混乱。え、何、どうすれば、どうなるの。ちょっと�
 
 Darwin を最も混乱させていた原因の最も大きな理由は、Alan に残されたアンタップしている１枚の土地だ。もし、そこから何か呪文を唱えられるならば、Darwin が対抗手段を唱えたとしても、それを《差し戻し/[Remand](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)》つきの一連コピーで封じ込めてしまう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r2_kastle.jpg)
+![](https://i.ormos.uk/eb/8e/eb8eee30a35a3ab5b68b4166d47d1986ca162aa30acc1e8f8c19c5c2079b8ad2.jpg)
 
 しばしの混乱の後、Darwin は理解した。なるほど、何かあったらそれはそれだ。構造からいって、これはマナが増えれば増えるほど悪化するわけで、今この場で処理が無理ならば、きっとこの後も無理なのだと。それは、デッキのソーサリー・インスタント比率を考えればわかる。Darwin は《帰化/[Naturalize](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)》を《嵐の目/[Eye of the Storm](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm)》に唱えた。コピーが次々と作成される。
 

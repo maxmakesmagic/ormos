@@ -141,7 +141,7 @@ render_recovery:
   - Laquatus's Champion
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptosa02/a749.jpg) もう後が無い両者。ここからは全勝縛りである。
+![](https://i.ormos.uk/0a/3d/0a3d29553df955da73cfe8fef48e49096b3ebcbab9704a4f7e9be47ec8d13aea.jpg) もう後が無い両者。ここからは全勝縛りである。
 
 岡本は黒単。上位に多数残っているデッキタイプで、比較的スタンダードなタイプの構成になっている。
 
@@ -158,14 +158,14 @@ Snepvangers wins
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a750.jpg) またもマリガンスタートの Snepvangers に襲い掛かる、岡本の土地破壊攻撃。なんと 3 ターン連続で《腐臭の地》をキャストしたのだ。  
+![](https://i.ormos.uk/42/fe/42fe71e002e28423e40c6512f50e28bdd0967da9096232ac728ec260c171032d.jpg) またもマリガンスタートの Snepvangers に襲い掛かる、岡本の土地破壊攻撃。なんと 3 ターン連続で《腐臭の地》をキャストしたのだ。  
  Snepvangers もなんとか《占骨術/Skeletal Scrying》などで踏みとどまるも、そこへ岡本の《精神ヘドロ》。そして定番《ナントゥーコの影/Nantuko Shade》と繋がって、投了を宣言した。
 
 岡本 wins
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a751.jpg) 今度は岡本が長考の末マリガン。
+![](https://i.ormos.uk/12/5c/125c43478b27e08a714a20e319a372c006f1b28591299a30f1426df32a6d576b.jpg) 今度は岡本が長考の末マリガン。
 
 岡本が《催眠の悪鬼/Mesmeric Fiend》で Snepvangers の手札を見てみると...除去が 3 枚。適当にリムーブするも、やっぱり返しで除去られてもとの木阿弥。ここが《催眠の悪鬼》の寂しいところ。
 

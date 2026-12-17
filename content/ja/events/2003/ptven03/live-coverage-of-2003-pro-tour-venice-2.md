@@ -56,7 +56,7 @@ render_recovery: []
 
 ともあれ、最後を決めたのはピットファイター・レジェンドのハードパンチであったし、オンスロートブロック構築は白赤サイクリングの勝利で幕を閉じたのである。
 
-### ![](http://www.wizards.com/sideboard/images/ptven03/a809.jpg)Japanese Breakthrough
+### ![](https://i.ormos.uk/45/94/4594b0052ce7c51fcd7d4d5108dbd0a807d98de66adcbe9494f980fbdb68444f.jpg)Japanese Breakthrough
 
 藤田剛史の快挙以来、何度となくTop 16にプレイヤーを送り込んできた日本勢だったが、それでもやはり「最後の一勝」は高い高い壁だった。しかし、そのハードルをRookie資格保持者であった[鹿島彰浩](https://web.archive.org/web/20040406055739/http://www.wizards.com/default.asp?x=x=sideboard/ptven03/int2ja)の独創性が打ち破り、日本勢は記録的な第二歩目を記すこととなった。マスターズではPS2が待望の世界タイトルをもたらしてくれたわけでもあり、水の都は日本マジック史を語る上では忘れられない場所になりそうだ。
 

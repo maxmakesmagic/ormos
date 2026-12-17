@@ -261,7 +261,7 @@ render_recovery:
   - Aphetto Dredging
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a719.jpg"><br><i>Tsuyoshi Ikeda</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9e/bf/9ebf05920b8a60509a9e5b98fabb3ed67b600f1a9e7119c942fe9ce7c5796f38.jpg"><br><i>Tsuyoshi Ikeda</i></td></tr></tbody></table>
 
 　念願のプロツアーBest 8に進出をはたした池田剛。相対するのはオーストラリアの古豪 Ben Seck 、GPケープタウンの覇者である。お互いデッキは白黒のクレリックである同系対決である。デッキの質的には Ben のほうが上だろうが池田には同系必殺の《風土病/Endemic Plague》があるためほぼ5分と思われる。
 
@@ -289,7 +289,7 @@ render_recovery:
 
 　Benは 3 ターン目に《陰謀団の執政官》を召喚するがその返しで池田は、《虚ろの死霊/Hollow Specter》をキャストする。しかしBenも負けじと《風生まれの詩神/Windborn Muse》をキャストしお互いの場に強力なレアが睨み合う形となった。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a718.jpg"><br><i>Ben Seck</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/16/d1/16d19fe082c2e2d462ad51ab239a1d2e2e8bec412d84249d2636add482f984f0.jpg"><br><i>Ben Seck</i></td></tr></tbody></table>
 
 　手札に《風生まれの詩神》を除去できるカードがない池田は《アクローマに仕える者/Akroma's Devoted》を召喚してターンを返す。しかしこのカードの効果は場すべてに反映されるためデッキの生物ほとんどがクレリックであるBenにとって支援になってしまう可能性がある。
 
@@ -322,7 +322,7 @@ render_recovery:
 
 **Game 5**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a716.jpg"><br><i>オセアニア対日本</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d2/6a/d26acb080448724ed5eec98c97c30c37744886d1ffad3da17b8176dfb809de33.jpg"><br><i>オセアニア対日本</i></td></tr></tbody></table>
 
 　泣いても笑ってもこれで負けると終わってしまう 5 ゲーム目。もう一人の日本人プレイヤー大磯は既にベスト 4 を決めており、これで勝った方とぶつかり合うためぜひとも池田には日本人対決を実現して欲しいものだ。
 

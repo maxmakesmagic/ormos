@@ -167,7 +167,7 @@ Ruel 2 - 0 Robert
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a683.jpg)　再び先手は Robert 。  
+![](https://i.ormos.uk/1c/e0/1ce0e774eac2a2ab175dc77ff8f668041d868d902de1aa31df6413eb002b824f.jpg)　再び先手は Robert 。  
  　初手にしっかりと《陰謀団の先手ブレイズ》と《チェイナーの布告》を持ち、ゲームを開始するが、またも後手 2 ターン目に Ruel の《催眠の悪鬼/Mesmeric Fiend》が Robert を襲う。  
  　それにより、 Robert が除去を警戒して 2 ターン目に呼ばなかった《ナントゥーコの影》を捕まられたが、これを《チェイナーの布告》で除去するまでは良かった。
 

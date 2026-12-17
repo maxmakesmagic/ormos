@@ -53,7 +53,7 @@ render_recovery: []
 
 **Game 1**
 
-![](http://www.wizards.com/sideboard/images/gpnagoya02/a946.jpg) 先攻にもかかわらず土地が 2 枚で止まってしまった黒田。
+![](https://i.ormos.uk/14/33/143397dc7a36fde740c8c9a785fef9af5a18d8a00406866ce9c1f22d2144f1e8.jpg) 先攻にもかかわらず土地が 2 枚で止まってしまった黒田。
 
 小倉はその間に《戦闘的な修道士/Militant Monk》《エイヴンの魚捕り/Aven Fisher》《気力あふれる放浪者/Resilient Wanderer》《遊牧の民のおとり/Nomad Decoy》と畳み掛けていく。
 

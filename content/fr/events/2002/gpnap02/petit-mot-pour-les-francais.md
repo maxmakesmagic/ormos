@@ -47,7 +47,7 @@ render_recovery: []
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/gpnap02/a956.jpg)
+![](https://i.ormos.uk/c7/56/c75694ae0674a06ae2cecc38d84091fff28a8b8d6caeb307a2fb94cc8f0949ed.jpg)
 
 Il est huit heures et quart, le premier jour touche à sa fin. Ce prodige est certainement le résultat d'une organisation irréprochable, mais hélas également du faible nombre d'inscrits. Non pas que l'Italie ait à rougir du nombre de participants (296 dont 218 locaux), mais plutôt que les derniers Grand Prix (Heidelberg en particulier) nous avaient habitués à mieux.
 

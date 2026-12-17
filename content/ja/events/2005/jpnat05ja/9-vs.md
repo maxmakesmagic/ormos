@@ -236,7 +236,7 @@ render_recovery:
   - Rushing-Tide Zubera
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat05/jfm9_nonaka.jpg">&#10;      <i>野中 健太郎</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/25/3f/253f32eb05142c388103ca1d932589fdfbfe40de80110ff464e18112ca006010.jpg">&#10;      <i>野中 健太郎</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 素晴らしい成績で前半戦を折り返した二人だが、強豪ひしめく1番ポッドにあって最初の星を落としてしまった。ここは是が非でもものにしておきたいところである。
 
@@ -277,7 +277,7 @@ render_recovery:
 続くターン。もうダメかな、と思える場面だが、志村は通常ドローで《消耗の渦/Consuming Vortex》をトップデッキしてみせる。《水面院の視線曲げ》で《霧刃の忍び》を通し、攻撃終了後に《秘密の帷/Veil of Secrecy》連繋で《消耗の渦》を《死面の鼠》に放ち、ギリギリのところで命をつなぐ。（もっともこれはミスで、使うのなら戦闘前にしておけば《水面院の視線曲げ》を使う必要もなくダメージが1点増え、勝つのも1ターン早まっていた。）  
  野中も《死面の鼠》2体を並べてターンを返すが、志村は《水面院の視線曲げ》＋《霧刃の忍び》で1体を、もう1体を《消耗の渦》プレイで退ける。だが、さすがにもう攻撃をさばく方法はない。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat05/jfm9_shimura.jpg">&#10;      <i>志村 一郎</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/70/17/7017574bea4aff9bd866af5a075f4080e8dc7904e8dc88813ce68be6820badbe.jpg">&#10;      <i>志村 一郎</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 この時点でライフは野中7、志村4。野中のコントロール下にクリーチャーはなく、志村は《飛行の翼の思念/Shinen of Flight's Wings》《霧刃の忍び/Mistblade Shinobi》《水面院の視線曲げ/Minamo Sightbender》と、このターンに出した《寄せる潮のずべら/Rushing-Tide Zubera》をコントロールしている。
 

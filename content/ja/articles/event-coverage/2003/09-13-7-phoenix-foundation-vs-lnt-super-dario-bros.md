@@ -59,7 +59,7 @@ render_recovery: []
 **Marco Blume vs. Dario Minieri**  
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a883.jpg)
+![](https://i.ormos.uk/4c/ec/4cec6fc425e71b7a43902e91cdc2822d16f8174a6499b4bccdecc02ece214995.jpg)
 
 　対戦相手のデッキを一枚一枚見ながら構築していくチームロチェスターでは、どれだけ相手のデッキをメタったカードを仕込めるかがゲームの鍵を握る事が多い。その点で、Marco のデッキは相当のものだった。初めに登場した三種の生物を見て欲しい。
 
@@ -85,7 +85,7 @@ render_recovery: []
 
 **Game 2** 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a891.jpg)
+![](https://i.ormos.uk/56/a0/56a0321c27313a236f0c6ec62c541ab62369229ead5de01c9ddaf0a4d3a5a725.jpg)
 
 　今度は Mirieni の場に《ワイアウッドの養虫人/[Wirewood Hivemaster](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Hivemaster)》が、そして Marco の場には《エルフの先兵/[Elvish Vanguard](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Vanguard)》。ゲームは A 席の対決によくみられるエルフ大戦争モードへと。
 
@@ -123,7 +123,7 @@ render_recovery: []
 
 　これで互いに一勝。マッチの結果は最後に残った Labarre vs Baberowski の三本目次第となる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a890.jpg)　見ると、場には既に収拾のつかない量の軍勢が並んでいた。  
+![](https://i.ormos.uk/22/56/2256c55f540d2090b0b1d67d0b52872a6f5541c805936b177c903f1d48227374.jpg)　見ると、場には既に収拾のつかない量の軍勢が並んでいた。  
  　  
  　■　Labbare の場  
  　  

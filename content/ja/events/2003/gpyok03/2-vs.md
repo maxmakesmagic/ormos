@@ -108,7 +108,7 @@ render_recovery:
 
 **Game 1**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpyok03/a986.jpg"><br><i>小宮vs.新国</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b1/18/b118335fbb3a198a804420a3518783b9b4d2e0e46ddee8b04f6083ed6fc71109.jpg"><br><i>小宮vs.新国</i></td></tr></tbody></table>
 
 　今回、小宮が選んだデッキは真性の赤単ゴブリン。  
  　対する新国は Goblin Bidding と、相性的には小宮側有利と見えるマッチアップである。

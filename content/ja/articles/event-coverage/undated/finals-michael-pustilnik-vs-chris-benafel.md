@@ -37,13 +37,13 @@ archive_source:
   sha256: 2f03498c9c45d9ad98629b95126e85704a6bbe58fea45b8d65fc5d330d2f546a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a681.jpg)
+![](https://i.ormos.uk/78/db/78dbce46ab1bd8fcba13f332e5606cee0a2382d6b66e77b83cb799df6cc7471b.jpg)
 
 　開始される前に、Benafel が「デッキを置く位置がいつもと逆だから、場所を替えてほしい」とジャッジに頼む。このマッチはテレビマッチのため、デッキの置く位置があらかじめ決めれているのだが、Benafel の座った側はデッキを右に置かなければならず、いつも左に置いている Benafel としてはやりづらいのだ。  
  　この事自体はすぐに認められたのだが、最初に場所を選んだのは Benafel である。この事実に関して彼は「俺、なんでこっち選んだんだろ？酔っ払ってるのかな？」となかなか楽しいコメント。  
  　決勝戦は大丈夫なのだろうか。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a680.jpg)
+![](https://i.ormos.uk/ff/07/ff07ba092f4db6328a76dafb9ff4f497c5f7d983d43d0a06339a50c747fbdacb.jpg)
 
 ### Game 1
 
@@ -53,13 +53,13 @@ render_recovery: []
 
 Pustilnik 1 - 0 Benafel
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a674.jpg)
+![](https://i.ormos.uk/a7/77/a7779ec8814f094830633408ddbd1506d188a3769cd337a04d7855c71417d8d1.jpg)
 
 ### Game 2
 
 　初手を見た Benafel が「さっきよりは全然ましだぜ」とご機嫌。Pustilnik の《葉の踊り手/Leaf Dancer》を《炎の稲妻/Firebolt》で、《ナントゥーコの信奉者/Nantuko Disciple》を《無垢の血/Innocent Blood》で殺してみせたあたり、確かに《蛮族の狂人》しか出せなかった1ゲームめより、はるかにましだろう。さらにそこから《パーディック山の火猫/Pardic Firecat》をキャストし、 Benafel が攻勢のままゲームが進むかのように思われた。  
  　だが、ここで Pustilnik の場に《パーディク山の火猫》より一回り大きい《飛びかかる虎/Springing Tiger》が登場。 Benafel は《火猫》のアタックと《炎の稲妻》のフラッシュバックの複合技で除去するが、さらにその直後に Pustilnik が、お馴染みの《ワームの咆哮》で巨大ワームを呼び出し、場を支配しようとする。  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a672.jpg) 　これに対し Benafel は《埋め合わせ/Recoup》というマニアックカードで《無垢の血》を使いまわし、なんとか除去する。だが、しょせん一時凌ぎ。 Pustilnik が《ゾンビ化/Zombify》をキャストし、今や5/5となっている《飛びかかる虎》を釣り上げ、さらに4/4の《熊人間/Werebear》を手札から出し猛攻を始める。  
+![](https://i.ormos.uk/b1/0c/b10cd4d7d8e8a3924157c17d5556f3604192210703ccb6d99365e20e5c91a185.jpg) 　これに対し Benafel は《埋め合わせ/Recoup》というマニアックカードで《無垢の血》を使いまわし、なんとか除去する。だが、しょせん一時凌ぎ。 Pustilnik が《ゾンビ化/Zombify》をキャストし、今や5/5となっている《飛びかかる虎》を釣り上げ、さらに4/4の《熊人間/Werebear》を手札から出し猛攻を始める。  
  　追い詰められた Benafel は、ドローのたびに「いいもん引いて来い！」と叫び、それが駄目なカードだと、「No!」とさらに叫ぶ。観衆は彼の言動の前に爆笑。というか、 Benafel、本当に酔っ払ってるんじゃないか？  
  　閑話休題。話を元に戻そう。その後、Pustilnik はフラッシュバックでさらにワームを追加し、《溶岩の飛散》で Benafel のブロッククリーチャーを除去してゲームにけりをつけた。この瞬間 Pustilnik はマスターズ・ウィナーに輝いたのだ。おめでとう Michael Pustilnik ！
 

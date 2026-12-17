@@ -50,7 +50,7 @@ Flavio vince il tiro del dado, ed entrambi prendono un mulligan, e poi Flavio sc
 
 **Ausilio 0-1 Santopadre**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/fm9-ausilio.jpg"></div>&#10;&#10;			<div><i>Flavio Ausilio</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/b5/95/b595eb01795bc73c0f11ba031db5bd7d610720b77ae0abd992e15ade52cf3afe.jpg"></div>&#10;&#10;			<div><i>Flavio Ausilio</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game 2
 
@@ -58,4 +58,4 @@ Nuovo doppio mulligan per Flavio, che apre la mano a 7 senza terre, mentre Marco
 
 **Ausilio 0-2 Santopadre**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/fm9-santopadre.jpg"></div>&#10;&#10;			<div><i>Marco Santopadre</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/db/ba/dbba6abe21c15d5bd8a8710b3a071236357ffaecec734e62ecf552e287292c96.jpg"></div>&#10;&#10;			<div><i>Marco Santopadre</i></div>&#10;			</td>&#10;		</tr></tbody></table>

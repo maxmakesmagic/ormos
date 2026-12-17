@@ -69,7 +69,7 @@ render_recovery:
 　まずは入念にシャッフル。  
  　心ゆくまでシャッフルし、渾身の手札を期待しつつ、ゲームは平林先手で開始する。
 
-![Akroma, Angel of Wrath](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%2C+Angel+of+Wrath)
+![Akroma, Angel of Wrath](https://i.ormos.uk/36/aa/36aa028be364dfd24f908fb71982ec654c255f720a1db6a3cd5ef69eb0ee4021.jpg)
 
 　まずは《モックス・ダイアモンド/[Mox Diamond](https://web.archive.org/web/20040125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Diamond)》をセットし、《圧服/[Overmaster](https://web.archive.org/web/20040125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overmaster)》を使ってキャントリップ。  
  　そのまま《真鍮の都/[City of Brass](https://web.archive.org/web/20040125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass)》をセットし、石田に対して《強迫/[Duress](https://web.archive.org/web/20040125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)》をプレイ。

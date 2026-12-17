@@ -277,7 +277,7 @@ render_recovery:
   - Morgue Theft
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptbos02/a933.jpg) **Unchain**  
+![](https://i.ormos.uk/a9/e5/a9e5f22eee4e56a85e1e8a33b5aa1dbb5b78fe2b3508cac08a9cdfe7205e99ef.jpg) **Unchain**  
  A:藤枝勇（RG）  
  B:藤田憲一(UB)  
  C:真木孝一郎(UW)
@@ -306,7 +306,7 @@ render_recovery:
 
 　ともあれ、Raw Dogs と Unchain というカードそれ自体にはフューチャーされてしかるべき魅力があるわけだから、彼らの奮闘に期待したいものだ。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a930.jpg">&#10;        <i>元祖イイ男」Brian Hacker</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/a8/4a/a84a055db0bfefacfbe573a84670470ecb90d593d800e79a3d80b4ec3ea7e918.jpg">&#10;        <i>元祖イイ男」Brian Hacker</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **■Table A**  
  **藤枝勇 vs. Brian Hacker**
@@ -336,7 +336,7 @@ render_recovery:
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a931.jpg">&#10;        <i>'Unchain'こと藤枝勇</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/78/a9/78a9d7be79078e71ba31e19a05b32a83259f3627709efc728eed3b07b8383dbb.jpg">&#10;        <i>'Unchain'こと藤枝勇</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　今度は《墓所を歩くもの/Crypt Creeper》に《巣立つインプ/Fledgling Imp》と最序盤から順調に戦線を構築していく Hacker。しかし、藤枝勇の怒涛の勢いは止まらない。
 
@@ -364,7 +364,7 @@ render_recovery:
 
 　そんなこんなで青黒の藤田と青白のTsangとによるマッチがチームとしての勝敗を左右することとなったわけだが、一戦目は藤田憲一のやりたい放題そのものだった。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a932.jpg">&#10;        <i>Raw Dogs</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/4d/f0/4df04c2a251e46afa7551bcbaed092dbf8092eee8eb41960e32e71776608dcb0.jpg">&#10;        <i>Raw Dogs</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　そう、最速で展開される《苦痛をもたらす者/Painbringer》と《屍肉ワーム/Carrion Wurm》が、文字通りにTsangをズタズタにしたのである。Tsang のデッキは青白という構成上、対戦相手のシステムクリーチャーには干渉しづらく、同時に自陣の重要なシステムクリーチャーをピンポイントで除去されてしまうと非常につらい。そして、《苦痛をもたらす者》が睨みをきかせることによって《屍肉ワーム》は実質的アンブロッカブル、ないし死なないクリーチャーとして大暴れというわけだった。
 

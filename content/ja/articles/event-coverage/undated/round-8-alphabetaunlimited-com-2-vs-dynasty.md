@@ -37,7 +37,7 @@ archive_source:
   sha256: b8dda15af026c3d9122feff9cadc5d1709ccc0be9674e0cd792593316837d9f9
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a871.jpg)
+![](https://i.ormos.uk/04/08/0408ac7e1814063993497309fcd6bbde28e8ebcd94a2b8733ea21c988b0b35e6.jpg)
 
 AlphaBetaUnlimited.com/2  
  Player A:Freneau Philip  
@@ -107,7 +107,7 @@ Ben 0 - Philip 1
 
 Ben 1 - Philip 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a875.jpg)
+![](https://i.ormos.uk/8f/f3/8ff35ffcbd09f3c61e01ab1fe3d37d657b8291060b287c14ade2824d4683d49d.jpg)
 
 ### Game 3
 

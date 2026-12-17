@@ -68,7 +68,7 @@ archive_source:
   sha256: edbc905116c90ef12618de5beb407d1af7be1ad0d12513387abeb5797ce028b4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jpd2_shimura.jpg)*志村 一郎*
+![](https://i.ormos.uk/6d/a3/6da333d6d8056027921198734b028b8bb994e1ce77b3b4d959c362cd4ddec8d0.jpg)*志村 一郎*
 
 初日で素晴らしいスタートを見せた猛者たちが集う第2ドラフト1番ポッド。その中から、今大会での飛躍を狙う志村のドラフトに注目して、ピックの流れを彼のコメントとともに振り返ってみたい。
 

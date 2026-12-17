@@ -50,7 +50,7 @@ Joel gana el dado tras dos empates, pero por desgracia para él ha de cambiar su
 
 A todo esto David ya ha atacado una vez con [Squadron Hawk](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) y tiene en mesa [Sword of Feast and Famine](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine), toda una declaración de intenciones. A falta de tierras Joel decide jugar [Into the Roil](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) sobre la espada parra evitar una hecatombe, aunque la ésta vuelve a la mesa de inmediato en el siguiente turno de David.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1978.jpg"></div>&#10;&#10;			<div><i>David García Copete ya ha hecho Top 8 en algún nacional...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/1e/da/1edae2d920732e9b9c5b017bf8af67e1c39424ee60572f05fe9ecedd72ea1221.jpg"></div>&#10;&#10;			<div><i>David García Copete ya ha hecho Top 8 en algún nacional...</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -66,7 +66,7 @@ No creo que me equivoque por mucho si afirmo que el número de minutos que han e
 
 2 vidas por [Gitaxian Probe](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe) se antojan totalmente necesarias dadas las urgencias de mana que tiene Calafell. En esta ocasión encuentra una [Arid Mesa](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arid+Mesa), lo que le permite jugar [Deceiver Exarch](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) y enderezar una isla con la que jugar [Preordain](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain). Al menos [Grand Abolisher](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Abolisher) no es una amenaza tan grande. 11- 17 para David.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1977.jpg"></div>&#10;&#10;			<div><i>... Para Joel, sería el primero</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/11/56/11560d630bebbc76240f9b1a377b5938806967a9ee9b52005e5522e74f8b2175.jpg"></div>&#10;&#10;			<div><i>... Para Joel, sería el primero</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -82,7 +82,7 @@ Después de innumerables decisiones durante doce rondas de juego todo se decide 
 
 David intenta arreglar su mano de seis cartas con [Ponder](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder), algo casi óptimo si has hecho Mulligan 'on the play'. Para seguir con las optimizaciones de mano [Squadron Hawk](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) asalta el campo de juego, trayendo consigo a sus queridos hermanos voladores. Le sigue [Sword of Feast and Famine](https://web.archive.org/web/20110814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) al tercero. No está nada mal para haber hecho Mulligan.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1973.jpg"></div>&#10;&#10;			<div><i>¿Quién conseguirá colar su Splinter Twin?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/9a/59/9a5967108fc2f088274db33467269e2e1ed74e0758f9e905ad41a7a910e98830.jpg"></div>&#10;&#10;			<div><i>¿Quién conseguirá colar su Splinter Twin?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

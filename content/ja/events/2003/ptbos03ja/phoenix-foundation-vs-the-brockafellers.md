@@ -2103,7 +2103,7 @@ A:Marco Blume vs Brock Parker
  B:Kai Budde vs Wiliam Jensen  
  C:Dirk Baberowski vs Matt Linde
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a803.jpg)
+![](https://i.ormos.uk/a2/5a/a25a68fd8ccd1fc32a0dcfdcdf72683d5b5fb21e9cefb71224d6db6e89860aa1.jpg)
 
 　Pro Tour 、Masters を通して実質的な敗北が僅か一敗。昨年の Boston 、一昨年の New York と二年連続 Team Pro Tour を優勝している現在世界最高峰のチームがドイツの Phoenix Foundation 。今回も初日のシールドを六戦全勝し、二日目も初めの三戦を全勝し一番手でトップ４入りを決めている。その後の二戦こそ敗北しているが、これは何れも勝者だからこそ可能な対戦チームへのトスだった。その恩恵を受けたのが、この準決勝の対戦相手 The Brockafellers と、もう片方の準決勝に残った Zabutan Nemonaut。つまり、Phoenix Foundation は自身が最終日に残っただけでは無く、残り三つのチームのうち二つの進出をも決めているのだ。
 
@@ -2114,7 +2114,7 @@ A:Marco Blume vs Brock Parker
 **Dirk Baberowski vs Matt Linde**  
 **Game 1**
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a804.jpg)　Dirk の黒赤に対して Matt は白青。同じ C 席に座る二人だが、二つのチームは完全に異なるデッキを作り上げた。  
+![](https://i.ormos.uk/61/ad/61ad6908c1319df8c9061fa9ccad644cd5d4d95606bd85b112d9c2c0c0477295.jpg)　Dirk の黒赤に対して Matt は白青。同じ C 席に座る二人だが、二つのチームは完全に異なるデッキを作り上げた。  
  　Dirk のデッキには二枚の《火炎流/Torrent of Fire》に加え《狙いすましたなだれ/Pinpoint Avalanche》《ショック/Shock》《皮を剥ぐ者/Skinthinner》など除去満載。ただし、若干五マナ域のカードが多いのが気に掛かる。  
  　一方、Matt は《魔道士の悪知恵/Mage's Guile》や《まごつき/Discombobulate》《意志を曲げる者/Willbender》といった相手の除去を受け流すカードを初めに、最後には《怒りの天使アクローマ/Akroma, Angel of Wrath》か《全能なる者アルカニス/Arcanis the Omnipotent》でフィニッシュという味のあるデッキだ。
 
@@ -2140,7 +2140,7 @@ A:Marco Blume vs Brock Parker
 
 　先手の Dirk は３ターン目に引いた《卑劣なアヌーリッド/Wretched Anurid》から。ここで Matt は相当に悩んでから変異を出した。手札には《平和な心/Pacifism》が有り、装着させれば絶好のダメージソースとする事も出来る。しかし、他に対処手段がある以上無理する事は無いと変異を出した。
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a797.jpg)
+![](https://i.ormos.uk/83/33/8333c9c740071ae86ef11a2328bf8f2b8f066493a4a32ad0c8ca0d5ca56ef2c0.jpg)
 
 　そう《ゾンビの殺し屋/Zombie Cutthroat》だ。Dirk はこのトリックによって《卑劣なアヌーリッド/Wretched Anurid》を失うが、ダメージ解決後には《陽光の突風/Solar Blast》のサイクリングでトリック返し。
 
@@ -2171,7 +2171,7 @@ A:Marco Blume vs Brock Parker
 
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a796.jpg)
+![](https://i.ormos.uk/6f/d6/6fd6c6486612b9b4f97f991e52c28950f4bccd94fc17d0b3e87e4faed2fa4000.jpg)
 
 　青緑の両者にとって、Marco がピックした二枚の《ワイアウッドの共生虫/Wirewood Symbiote》が持つ意味は大きい。一本目を先取している Marco 、Brock はイーブンに戻す事が出来るのだろうか。
 
@@ -2208,7 +2208,7 @@ A:Marco Blume vs Brock Parker
 **Kai Budde vs William Jensen**  
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a795.jpg)
+![](https://i.ormos.uk/09/69/09694bce831c974389a68d1226b9c0252e06d2e6d39cd20cef5be45586f5b74f.jpg)
 
 　一本目を落としてしまい必勝の体勢で臨んだ Game 2 、先手の Kai は対黒赤の秘密兵器《ダールの降霊者/Daru Spiritualist》から。対象に取られる度にクレリックのタフネスをパンプするこれは除去側から見て相当にうざい存在だ。
 

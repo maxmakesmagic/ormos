@@ -333,7 +333,7 @@ render_recovery:
   - Mind Stone
   occurrences: 2
 ---
-![](http://www.wizards.com/sideboard/images/worlds07/sf2_otsuka.jpg) *大塚: UBマネキン*  
+![](https://i.ormos.uk/39/69/3969ce7352ae4c44ac9b26a4e6a05d76bf733ddae1b6b97c46beee2ebaa9d794.jpg) *大塚: UBマネキン*  
  *ユーリ(Uri): GBWドラン* 
 
 準々決勝を見事に制した大塚高太郎、次なる対戦相手となるのはユーリ・ペレグ（Uri Peleg）。スイスがチーム戦の台風の目であったとするならば、個人戦ラウンドでの一番のサプライズであったイスラエル選抜チームのメンバーである。

@@ -70,7 +70,7 @@ render_recovery:
   - Elvish Warrior
   occurrences: 13
 ---
-![](http://www.wizards.com/sideboard/images/gpcop02/a881.jpg)
+![](https://i.ormos.uk/84/46/8446e7d0853eb9c9c42e48d94a52485fdb99c5206d55a4743c4c0c4c95f793c3.jpg)
 
 Begge spillere havde ikke længere chancen for at nå top 8, men de spillede stadigvæk om en del penge og muligvis om en kvalifikation til Chicago. 
 

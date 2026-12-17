@@ -317,7 +317,7 @@ render_recovery:
   - Tangle Wire
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gphir03/a933.jpg)ついに3連続でトップ8入りした木下。
+![](https://i.ormos.uk/2e/6b/2e6bbd6a366c7625cd5be43493bbd1c423844519f78e1ba85ee8e59f1523add4.jpg)ついに3連続でトップ8入りした木下。
 
 これはルーキーを取った年の森勝洋ににているといえる。今年度ルーキーレースは石原準と大礒正嗣が激しい争いをしているのだが、これにグランプリ3連続トップ8入りした木下が絡んで行くのは間違いが無い。
 
@@ -358,7 +358,7 @@ render_recovery:
 
 **Game 2** 
 
-![](http://www.wizards.com/sideboard/images/gphir03/a934.jpg)今度は木下の先攻でスタート。
+![](https://i.ormos.uk/64/09/6409bb8e24273c9a7ad97d76725322ab2ca31f8b25947645e8e5f8137c8b12cf.jpg)今度は木下の先攻でスタート。
 
 木下が《渋面の溶岩使い/Grim Lavamancer》《火花鍛冶》と出せば、藤田は《モグの狂信者》×2でそれを除去する。さらに木下が《モグの狂信者》《ゴブリンの群衆追い/Goblin Piledriver》と召喚すれば、返す藤田は《呪われた巻物》《リバー・ボア/River Boa》《渋面の溶岩使い》と展開する。
 

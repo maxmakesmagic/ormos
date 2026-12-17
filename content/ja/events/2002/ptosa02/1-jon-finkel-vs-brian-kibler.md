@@ -136,7 +136,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a946.jpg)
+![](https://i.ormos.uk/bf/88/bf88fbdf665d956402dd0309ee1ac9c070c664dbc06d9b86f17db91ba8d413aa.jpg)
 
 Finkel 序盤から《日を浴びるルートワラ/Basking Rootwalla》《野生の雑種犬/Wild Mongrel》と展開し体制の整っていない Kibler を攻め立てる。
 

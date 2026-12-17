@@ -102,7 +102,7 @@ Dominguesは続くターン、《起源》を使わずにマナを温存し、�
 
 **津村 –0 Domingues –1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r18_domi.jpg)*Domingues*
+![](https://i.ormos.uk/f2/39/f2397532bc49fc9d360d22068bed2a00bb083979ade7f087bcdf5f813f67ae3b.jpg)*Domingues*
 
 ### Game 2
 

@@ -181,7 +181,7 @@ k Trix 12 人(Include Oath-Trix:5 ) Aluren 4 人
 
 ### ■Super Gro の時代
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/GPHOU02/919.jpg"><br><i>Well-known Brian Kibler</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/68/58/685816713fa83cc1721856e7ea234c3ec0430539a1241df46efb9a2405f65059.jpg"><br><i>Well-known Brian Kibler</i></td></tr></tbody></table>
 
 Brian Kibler 。  
  Invitational に投票枠で送り込まれるまでに論客・デッキビルダーとして認知されたマジック Media のホープである。デビューが昨シーズンの PT Chicago で「RED ZONE」（No Fires の原型）を使っての Top 8 入賞だったわけだから、異例のスピード出世であることは否めないだろう。Gravy Trainers の間では Randy Buehler の新しい相棒として PT 最終日のコメンテーターを務めていることでも御馴染みかもしれない。もちろん、彼にはそれだけの才覚があるというだけの話であろう。

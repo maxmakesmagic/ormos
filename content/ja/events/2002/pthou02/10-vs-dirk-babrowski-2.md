@@ -469,7 +469,7 @@ render_recovery:
   - Stroke of Genius
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/pthou02/a490.jpg">&#10;        <i>Babrowski vs. 石田</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/38/95/38954e21f00ec1ac349676191de0166b48bcbdd9648d62af683b0b9caf8a8c98.jpg">&#10;        <i>Babrowski vs. 石田</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　9戦終えて6勝2敗1分け。いわゆる崖っぷちラインで因縁の対決が実現した。石田格とDirk Babrowski･･･すなわちPanzer HunterとPhoenix Foundationである。
 
@@ -495,7 +495,7 @@ render_recovery:
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/pthou02/a492.jpg">&#10;        <i>石田格 from Panzer Hunter</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/ee/11/ee116607b706ca8fe4deb5a8d4f485f35b31cd78928be0db7dcb0bf04145f4d6.jpg">&#10;        <i>石田格 from Panzer Hunter</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　基本的にBabrowskiとしてはゲームを長引かせるわけにはいかない。一方の石田は盤面をなんとかコントロールしたい。ちなみに、昨日の最終戦でチームメイトのBuddeがBen Rubinに敗れ去ってしまっているのだが、そのRubinのデッキも《サイカトグ/Psychatog》だったのだ。
 
@@ -517,7 +517,7 @@ render_recovery:
 
 　ワンマリガンでゲームをスタートさせたDirk Babrowski。セット《地底の大河/Underground River》から石田のエンドステップに《渦巻く知識/Brainstorm》をプレイした。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/pthou02/a491.jpg">&#10;        <i>Babrowski from Phoenix Foundation</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/08/5d/085d464cba101a5eeb456bb36d1892176c07723086ec70a23408d347f0028794.jpg">&#10;        <i>Babrowski from Phoenix Foundation</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 ちなみに、実はこのスペルが《魔力の乱れ/Force Spike》されてしまっていたとしたら･･･Babrowskiはこの段階でゲームの敗北が濃厚だったはずだ。そう、めくりだされた最後の一枚まで2枚目のランドがなかったのである。
 

@@ -74,7 +74,7 @@ GP新潟と同じく、デッキをシェアし合っている2人は、メイ�
 
 ### Game 1
 
-![Memnarch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memnarch)
+![Memnarch](https://i.ormos.uk/3a/18/3a182ff85bb4ce2bce6879638dff8c982effeebc67457038b00af7fb48b075ba.jpg)
 
 4ターン目に、ウルザ地形をナチュラルに揃えた大礒。沸き返るギャラリーと呆れ返る森を尻目に、大礒の表情は真剣そのもの。そのまま《トリスケリオン/Triskelion》を連続してプレイするが、マナで劣る森は手札は失っても場のバランスは崩すまいと《マナ漏出/Mana Leak》《無効/Annul》を連発して必死に抵抗する。
 

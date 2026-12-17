@@ -60,7 +60,7 @@ archive_source:
   sha256: 5e717c3df35f52e16d1f80b505241272324ae4bc1bac55854132ea23da17c5e4
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/841.jpg)
+![](https://i.ormos.uk/26/5f/265fce96fa38c377c98193f0ac8e33f77583bda61479ae2ed818e29502211038.jpg)
 
 先ほどの激闘の興奮冷め遣らぬまま、決勝が始まった、 石田格 対 川崎。  
  この 2 人は予選ラウンドで当たっており、そのとき勝利を収めたのは川崎である。  
@@ -68,7 +68,7 @@ render_recovery: []
 
 ### Game 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/840.jpg)
+![](https://i.ormos.uk/a4/4f/a44f079e128bc4718e1a076c14aa5007f354a764a74ae1e6f08659d1f863de32.jpg)
 
 先手の石田は、後手の川崎の 2 ターン目のにキャストする Shivan Zombie を Fire / Ice で焼き、 Crept Angel を Exclude し、川崎の動きを緩慢にしていく。  
  Void タッチ青の川崎のデッキは、序盤の軽いクリーチャーも結構入っているのだが、今回は Shivan Zombie しか引いていないようで、デッキの持ち味を発揮できないでいる。  
@@ -98,7 +98,7 @@ render_recovery: []
  青と宣言していたので、とりあえずここは Absorb を落とし、石田のエンドに Fact をキャストすると、これを Gainsay で石田はかわし、石田のマナの無いところで、 Void を 3 と宣言。  
  これにより、石田の手札に残るカードは Fire / Ice のみとなったが、川崎のライフは風前の灯火である。
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/839.jpg)
+![](https://i.ormos.uk/a6/df/a6df393e3f57fc4916b4b2e3fed894a7dfb5c879c655967102af66fcfbf843c1.jpg)
 
 Fire として、川崎の本体に打った時点で、川崎のライフは残り 6 。  
  Mage に殴られ 4 になり、川崎はもう一度 Void を撃った所で、石田は今引いた Fire / Ice を川崎の本体に撃ち、やっとの事で Mage を除去したが、それはもう自身のライフが 2 なった後の事であった。  

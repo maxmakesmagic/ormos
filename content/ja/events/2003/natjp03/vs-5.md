@@ -203,7 +203,7 @@ render_recovery:
 
 ### Game 1
 
-![](https://www.wizards.com/sideboard/images/natjp03/a943.jpg)
+![](https://i.ormos.uk/e5/0d/e50d946e7f5cc5262b3a62d5d386e3db12bafbc30f81ca7e79a054c4cac68bba.jpg)
 
 まずは三原の《強迫/Duress》が藤田の《強迫》を手札から抜き去る所からスタート。
 
@@ -256,7 +256,7 @@ render_recovery:
 
 1 ターン目の《強迫》で三原の手から《チェイナーの布告》を抜くと、次ターンに続けて《ナントゥーコの影》で押す作戦を決行。
 
-![](https://www.wizards.com/sideboard/images/natjp03/a949.jpg)
+![](https://i.ormos.uk/d5/bb/d5bbf999951ab60a9b463bb4dc436187044f61307a0c83e6dd957a01e3f92655.jpg)
 
 まずは +3 パンプアップで 5 点を叩きだすが、三原は返すターンにブロッカーとして《サイカトグ》をキャスト。
 

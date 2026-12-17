@@ -53,7 +53,7 @@ archive_source:
   sha256: a87fcd3bb656d32758e665bcddbf61cefbc4ad017a5eb8d21a8babfce7cc46fb
 render_recovery: []
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpant02/a859.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dirk Baberowski</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/b8/88/b888d4d900e617446cb83daaeca39956d47d2f087afea06c9c06515ceedf3175.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Dirk Baberowski</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Ca fait des années qu'on ne l'avait pas vu à pareille fête. Quand il y a deux ans, Florent remportait au sein de l'équipe Black Ops et le Grand Prix Cannes, le Team Challenge de New York et terminait sixième du Pro Tour par équipe, on prédissait à Florent Jeudon un avenir doré. Lui, reconnu comme le meilleur joueur français à ne pas avoir participé à un Pro Tour se qualifiait même pour Chicago il y a de ça un an et demi.
 

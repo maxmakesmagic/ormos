@@ -81,7 +81,7 @@ render_recovery:
 
 ### The Germans +
 
-![](https://www.wizards.com/sideboard/images/PTNOR01/662.jpg) Kai Budde, Patrick Mello, Dirk Baberowski, Marco Blume, Gary Wise, John Larkin。名前を挙げていくだけで、この集団から素晴らしい戦果があがることは間違いなさそうですよね。
+![](https://i.ormos.uk/ef/54/ef54bf530d8da31e0d84d337391fa1379227077bfe8d608191c10a9aaca144d7.jpg) Kai Budde, Patrick Mello, Dirk Baberowski, Marco Blume, Gary Wise, John Larkin。名前を挙げていくだけで、この集団から素晴らしい戦果があがることは間違いなさそうですよね。
 
 John Larkinは構築のスペシャリストとして知られる人物ですし、Gary Wiseもイングランドに移住してからは構築戦で絶好調です。Garyは北米に戻ってきたわけですが、このわずかな期間の間で彼の構築の腕前が落ちてしまったということもないでしょう。現在のマジックシーンを席巻するドイツ勢が彼ら二人を迎え入れたわけですが、これはさほど驚くべきことではありません。
 
@@ -91,7 +91,7 @@ John Larkinは構築のスペシャリストとして知られる人物ですし
 
 ### Punisher
 
-![](https://www.wizards.com/sideboard/images/PTOSA02/856.jpg)
+![](https://i.ormos.uk/f3/80/f380f2246be63fe950d57538a1100008f74daf6826ec32111e35573b0bb7fb79.jpg)
 
 　Jens Thoren, Anton Jonsson, Tomi Walamies, Johan Sadeghpour, Mattias Kettil, Mattias Jorstedt。こちらも現在の構築戦線では素晴らしい戦果を挙げているグループですね。
 
@@ -109,7 +109,7 @@ John Larkinは構築のスペシャリストとして知られる人物ですし
 
 ### TOGIT, CMU
 
-![](https://www.wizards.com/sideboard/images/STC01/976.jpg)
+![](https://i.ormos.uk/2f/3e/2f3e87023dad26ee57eb1d4b6ca98a48bf52f1e374e46fedf8a256dbe9451f81.jpg)
 
 　Osyp Lebedowicz, Mike Turian, Brian Davis, Eugene Harvey, Gerrard Fabiano, Antonino Derosa, Ben Stark, Peter Szigeti, Ken Krouner, Ed Fear, Adam Fischer, Craig Kremples, Adam Horvath, Patrick Sullivan, Franck Canu, Christophe Haim, Tom Martel, Andrew Cuneo, Carlos Chada, Jeff Magid, Jon Sonne, Andy Stokinger, Chris Leather, Brett Shears。 もうちょっといるのかもしれませんが、私は把握していません。このグループは大所帯がすぎて身動きがとりにくそうに見えるかもしれませんが、居並ぶ面々はそうそうたるものです。
 
@@ -123,7 +123,7 @@ John Larkinは構築のスペシャリストとして知られる人物ですし
 
 ### The Usual Suspects
 
-![](https://www.wizards.com/sideboard/images/MASTERSBAR01/543.jpg)
+![](https://i.ormos.uk/17/a0/17a06505d1f48599ead2adb144b5e90450cecd225aae5fb5e10f993e0dff2170.jpg)
 
 　Brian Kibler, Ben Rubin, Baby Huey（William Jensen）, Matt Linde, Zack Parker, Brock Parker, Eric Froelich。いうなれば、かつてのMini-Colonyの生き残りです。Huey、Brock、Lindeといったメンバーを勘定しないなら、もはや存続していないも同然のチームかもしれません。
 
@@ -135,7 +135,7 @@ Hueyの話では、彼らのプレイテストはだいぶ進んでいるよう�
 
   
 
-![](https://www.wizards.com/sideboard/images/Worlds2001/713.jpg)
+![](https://i.ormos.uk/6d/f7/6df7c327e8d64de108f9db4b5228a4b699353e94b81ebbf381d13a71e2e03525.jpg)
 
 　Noah Boeken, Jelger Wiegersma, Kamiel Cornelissen, Victor van den Broek, Frank Karsten。
 
@@ -147,7 +147,7 @@ Hueyの話では、彼らのプレイテストはだいぶ進んでいるよう�
 
   
 
-![](https://www.wizards.com/sideboard/images/ptnor01/a897.jpg)
+![](https://i.ormos.uk/f7/fe/f7fe14984f72c350791dab4d75a500b142aa458583c9d67f708d0964bdee234c.jpg)
 
 　中村聡、岡本尋、石田格、森勝洋、藤田剛史。彼らは世界最高水準のプレイスキルを持つプレイヤーではないものの、常にゲームのテクノロジーという意味では一歩先を行く存在です。
 
@@ -159,7 +159,7 @@ OBCのグランプリ・シーズン終盤を彩った二つのデッキタイ�
 
   
 
-![](https://www.wizards.com/sideboard/images/GPMOS01/944.jpg)
+![](https://i.ormos.uk/ec/98/ec98c3441b7093d8f0839bed91e87f1be1eddc0fa5185f72e88fe05441c50f0e.jpg)
 
 Bob Maher, Neil Reeves, Dave Williams。
 
@@ -169,7 +169,7 @@ Bob Maher, Neil Reeves, Dave Williams。
 
   
 
-![](https://www.wizards.com/sideboard/images/ptnor01/a740.jpg)
+![](https://i.ormos.uk/d6/9c/d69c43f57c6ef4dd2eb4e7caf0229a095b45e23e2a7584cff14d52ab58137c84.jpg)
 
 　Chris Pikula, Dave Price, Tony Tsai, Jon Finkel, Steve OMS。ほかにもNeutral Groundを根城とするプレイヤーが何名か合流しているそうですが、彼らの名前までは把握できておりません。
 
@@ -191,7 +191,7 @@ Bob Maher, Neil Reeves, Dave Williams。
 
   
 
-![](https://www.wizards.com/sideboard/WORLDS2000/images/126.jpg)
+![](https://i.ormos.uk/cd/78/cd78888d0a3658396c96de378a0853d2952475d3ab08d4d34d9f0bedf046790a.jpg)
 
 　David Rood, Elijah Pollack, Gab Tsang, Jason Howden, Jon Stern。彼らもまたリミテッド・フォーマットにおける腕前で知られる強豪プレイヤーということになるでしょうか。
 
@@ -201,7 +201,7 @@ Bob Maher, Neil Reeves, Dave Williams。
 
   
 
-![](https://www.wizards.com/sideboard/images/Worlds2001/719.jpg)
+![](https://i.ormos.uk/c1/ad/c1adab35e34d8b2db8c0e203440d6ee684c5ddfb87258aa9007e4249182a7143.jpg)
 
 　Gabriel Nassif, Raphael Levy, Pierre Malherbaud, Amiel Tannenbaum, Olivier Ruel, Antoine Ruel。
 
@@ -213,7 +213,7 @@ ChristopheとFranckが北米勢に取り込まれてしまった状況でも、�
 
   
 
-![](https://www.wizards.com/sideboard/images/gphou02/978.jpg)　Eric TaylorとPat Chapinのコンビです。結局、彼らは二人ぼっちとなってしまいました。
+![](https://i.ormos.uk/2d/f5/2df5cf164415810829babcf0f7067de8e47b435b7485415f4bf40ccfa0c7fd02.jpg)　Eric TaylorとPat Chapinのコンビです。結局、彼らは二人ぼっちとなってしまいました。
 
 しかしながら、彼らにはこの新しいフォーマットに関して相当な自信をもっているようです。グランプリ・ミルウォーキーで見せ付けられた、あの嵐のような強さでトーナメントを席巻していく彼らの勇姿は･･･正直なところ見たくありませんね。
 

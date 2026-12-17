@@ -62,7 +62,7 @@ render_recovery:
   - Great Furnace
   occurrences: 3
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/dr1.jpg)
+![](https://i.ormos.uk/4e/37/4e37f254fb0838ac2c38b6c2513a17a009971b650404b09f30af5f6495ad9c96.jpg)
 
 Malgrado il numero non elevatissimo (9), è un tavolo molto interessante, data la presenza di Emanuele Canavesi, Luca Chiera, Marco Lombardi, Dario MInieri e Manuel Alvisi.  
  L'altro tavolo "caldo" è quello che vede presenti Lo Moro, Torresan, Santin, Cavaglieri e De Rosa, nell'ordine, da destra a sinitra e tutti vicini, e che viene seguito da PK (notare la posizione del solito "forunello" Santin, blindato sia a destra che a sinistra).  

@@ -205,7 +205,7 @@ render_recovery:
   - Tenza, Godo's Maul
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpyoko04/sf1_1.jpg)
+![](https://i.ormos.uk/a4/b7/a4b713dc17598b4d2159a0c5618dfbd2952eb18ca740ce5dd2be36c9a6944738.jpg)
 
 今大会も残すところあと 2 戦。  
  ゲームをプレイできる者も 4 名まで減り、今大会覇者への道はもう目前である。
@@ -257,7 +257,7 @@ render_recovery:
 
 一気に 6/6 トランプルと化した怪物が場にセットされ、ターンは浅原に戻る。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/sf1_2.jpg)
+![](https://i.ormos.uk/6a/96/6a96a250ad1799b9fa67e48c639ea9e356f2125d8e38c8a724a04468f5f982f1.jpg)
 
 なんとも、攻めるにも守るにも引いてくるカードが土地ばかりと反撃の目が見つからない浅原。
 

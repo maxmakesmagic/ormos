@@ -50,7 +50,7 @@ El enfrentamiento argentino-chileno, el duelo entre el pequeño Psyduck Witt (15
 
 Game 1 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPBA00/862.jpg)
+![](https://i.ormos.uk/ee/13/ee1350f0a2f58d0a9d03120406052158e477f5d6e877cfc0c23c098eb6b3d8ed.jpg)
 
 Comienzo a toda orquesta: Witt baja Montaña y Jackal Pup, al final del turno Ostrovich juega Tutor Místico por Intuición. Witt sabe que tiene pocas cosas por hacer: golpear rápido y retardar el combo. Luego de que Ostrovich juega City of Traitors , Witt juega su Erial para destruir la Ciudad, en respuesta el argentino juega Intuición por Saproling Burst, y dos encantamientos con muchos bichos amenazantes van al cementerio, quedan al acecho. 
 

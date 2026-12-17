@@ -257,7 +257,7 @@ render_recovery:
 とてもステロとは思えない展開だが、ビーストに対してはまたとないクリーチャーだろう。  
  しかし前川も2匹目の《貪欲なるベイロス/Ravenous Baloth》を召還!
 
-![](https://www.wizards.com/sideboard/images/natjp03/a953.jpg)一気に苦しくなる熱田。がんばって計算してみるも、なかなか答えが見出せない。
+![](https://i.ormos.uk/8e/8b/8e8b33a0b58b11c20dc051eb4a71a4a0327e01b7d25b0a850973cdf3f55f6a85.jpg)一気に苦しくなる熱田。がんばって計算してみるも、なかなか答えが見出せない。
 
 ライフの苦しい熱田は何とか殺されないようにとブロッカーを並べるので手一杯。
 
@@ -289,7 +289,7 @@ render_recovery:
 
 しかしその後は《貪欲なるベイロス/Ravenous Baloth》、《ワイアウッドの野人/Wirewood Savage》となかなかの展開。
 
-![](https://www.wizards.com/sideboard/images/natjp03/a948.jpg)
+![](https://i.ormos.uk/38/5f/385f3abe45f0bd1f1da809f47aa51ad45b738ec4a165c77666cb17a0f4ddd46c.jpg)
 
 一方熱田は《ラノワールのエルフ/Llanowar Elves》、《野生の雑種犬/Wild Mongrel》、《幻影のケンタウロス/Phantom Centaur》と並べたて、《脅しつけ/Threaten》で《貪欲なるベイロス/Ravenous Baloth》を除去しつつアタックを試みる。
 

@@ -126,7 +126,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 [昨年度のプロツアー・ニューオリンズでのデータ](https://web.archive.org/web/20041031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptno03/stand16)を参考にすると、16回戦での決勝進出想定ラインは37点。つまりは12勝3敗1分が当確で、4敗組からはオポーネント・マッチパーセンテージの上位者がタイ・ブレーカーで勝ち残れるかも知れない、といったあたりだ。そう考えると、7勝1敗ラインの三名は決勝ラウンド進出を考えた上で、実に良いポジションを確保しているといって良いだろう。せっかくの機会なので、彼ら3人の使用しているデッキについて軽くおさらいしておこう。
 
-![Snap](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snap)
+![Snap](https://i.ormos.uk/9b/34/9b347fae0d94ece6c8a2243dc2dc70a0b78ff712e33cb85ac295ffc1d2e5c0f6.jpg)
 
 ### Mind Desire/大礒 正嗣（広島）
 
@@ -138,7 +138,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 今回の大礒がプレイしている《精神の願望/[Mind's Desire](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)》は、**森 勝洋**のデザインを共同で調整したもので、デザイナーの森自身や、大礒と同郷の**津村 健志**（2004年度日本代表）もこのデッキをプレイしている。このデッキはメインボードから《商人の巻物/[Merchant Scroll](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merchant+Scroll)》などでアクセスできる《断絶/[Snap](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap)》によって、一発芸的な側面の強い「リアニメイター」を完封できることが大きな特徴。付け加えるなら《狡猾な願い/[Cunning Wish](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish)》から《棺の追放/[Coffin Purge](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coffin+Purge)》や《残響する真実/[Echoing Truth](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth)》というオプションもある。また、フィールド最大勢力となった緑黒コントロールの「The Rock」とのマッチアップも「ほかの人たちが言うほど悪いものじゃなく、むしろこちらが有利」であるということで、そういったメタゲーム的な観点からのデッキセレクトが功を奏しているようだ。
 
-![Kiki-Jiki, Mirror Breaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki%2C+Mirror+Breaker)
+![Kiki-Jiki, Mirror Breaker](https://i.ormos.uk/de/92/de92e9a71dc10ab3f574e1adfd0497060ff8ecec57469c5c87478fd8fb66b892.jpg)
 
 ### Goblins/鍛冶 友浩（埼玉）
 
@@ -148,7 +148,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 **鍛冶**「最初は大礒君の《精神の願望/[Mind's Desire](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)》と、どちらを使うかですごく迷っていました。でも、結局こっちにきて現地のメタゲームを見た感じでゴブリンにしました。正解だったかもしれませんね」
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb21.jpg)
+![](https://i.ormos.uk/7f/b6/7fb6adc9fe35476c87b033b3cd266828b890fea24b21d751a6755eb4c355ea10.jpg)
 
 ### Loop Junktion/有田 隆一（東京）
 
@@ -164,7 +164,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 **石田 格**とほとんど同じような「The Rock」をプレイしているという**池田 剛**。彼はこのプロツアー・コロンバスでの開幕3連戦を0勝2敗1分けという惨憺たるスコアでスタートしてしまったのだが、持ち前の粘り腰でそこから驚異的な追い上げを見せた。そして、とうとうフューチャーマッチの対象となるようなラインまで勝ち上がったのだ。ちなみに、**池田 剛**というのは九州を中心に展開するShop-[Fire](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire)ballフランチャイズのオーナーで、自身もプロツアー横浜とプロツアー・シアトルでベスト4に勝ち上がっているというトッププレイヤーだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb22.jpg)
+![](https://i.ormos.uk/7b/5d/7b5d2e39de8c651fe5897479ede96886ed23f816580d44225d65cba8c04e3303.jpg)
 
 対する**Julien Nuijten**は2004年度の世界王者にしてシーズン新人王という、マジックの世界ではもっとも新しいスタープレイヤーだ。彼は典型的な三色《サイカトグ/[Psychatog](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)》である。
 
@@ -180,7 +180,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 ### Game 2 and 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb23.jpg)
+![](https://i.ormos.uk/d7/aa/d7aa871338f1cc62e4e11c78cf5703aafdd38aca00212d90b11507bcc3fd9195.jpg)
 
 一本目こそ落としてしまったNuijten少年だが、2本目3本目は順調に《直観/[Intuition](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)》からの《蓄積した知識/[Accumulated Knowledge](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge)》でしっかりとハンドを肥やして《激動/[Upheaval](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)》から《サイカトグ/[Psychatog](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)》。
 
@@ -200,7 +200,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb24.jpg)
+![](https://i.ormos.uk/e5/86/e586a4dd4cceef850feb1a3d3403849b96c9e4e40a2c9e8eea620767326be21c.jpg)
 
 **-Turn 1**  
 **有田**：《平地/[Plains](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains)》から《コーの遊牧民/[Nomads en-Kor](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomads+en-Kor)》。
@@ -224,7 +224,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 **-Turn 2**  
 **鍛冶**：《山》セットから《ゴブリンの群衆追い/[Goblin Piledriver](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver)》。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb25.jpg)
+![](https://i.ormos.uk/50/09/5009abc773244e3b834a730187bfd1b6322646ea550eee738ddc28e04f13d96e.jpg)
 
 **有田**：《低木林地/[Brushland](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brushland)》から《生ける願い》で、ハンドに《ダールの降霊者》を。
 
@@ -250,7 +250,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 ここまでを7勝3敗という成績で進んできているラインから、大阪の**中村 修平**とアメリカの**Gabe Walls**がマッチアップ。中村のデッキは**藤田 剛史**のデザインした「Red Deck Wins」で、対するWallsは…驚くなかれ、「白単色ウィニー」だ！　
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb26.jpg)
+![](https://i.ormos.uk/cc/19/cc19092926e4f52df9093021d9a4d2c7f3803e57c4569a1a4f92351e8bddcd4c.jpg)
 
 そう、《サバンナ・ライオン/[Savannah Lions](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions)》や《今田家の猟犬、勇丸/[Isamaru, Hound of Konda](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda)》を並べてアタックするのだ。情景を想像しただけで心が温かくなりそうなアーキタイプだが、はたしてヘビーな火力デッキである中村のRDW」に太刀打ちできるのだろうか？
 
@@ -262,7 +262,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 中村は《血染めのぬかるみ/[Bloodstained Mire](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstained+Mire)》から《山》をフェッチして《炎の印章/[Seal of Fire](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire)》を設置。Wallsは《今田家の猟犬、勇丸/[Isamaru, Hound of Konda](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda)》。
 
-![Grim Lavamancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Lavamancer)
+![Grim Lavamancer](https://i.ormos.uk/95/ad/95adf2b8e8ce61ec8853986b91befd0cbdeac4e363ba4ff16ac8bca3c020c4dc.jpg)
 
 続くターンも、中村は4ターン連続となるフェッチランドの《樹木茂る山麓》セットから《山》をプレイ。2匹目の《モグの狂信者/[Mogg Fanatic](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic)》を置いた。一方のWallsは4ターン目に特にアクションを起こせず、そのエンドステップに中村は《溶岩使い》の能力を起動して《ボディガード》をなぎ払う。
 
@@ -282,7 +282,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 しかし、中村もサイドボードから投入した、抜群の対策カードを引き当てた。そう、《罠の橋/[Ensnaring Bridge](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge)》だ。このアーティファクトによって白い大軍を食い止めることに成功した中村は、《呪われた巻物/[Cursed Scroll](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)》を設置して緩やかに攻撃を開始する。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb27.jpg)
+![](https://i.ormos.uk/ec/7a/ec7a5df4f409bfce20074fe189ee10770861ae090e12b98f97a8e5e3a7368633.jpg)
 
 それでも、Wallsも《呪われた巻物/[Cursed Scroll](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)》を引き当てて起動し、中村 修平のライフを残り1まで削り落とした。
 
@@ -306,7 +306,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 **有田 隆一（東京） vs. Gadiel Szleifer（アメリカ）**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb28.jpg)
+![](https://i.ormos.uk/d9/77/d9774fa33470c7a4291929b65825525ab32665ce8ef22d855d49b228dfb91b95.jpg)
 
 「無限ライフ」こと"Loop Junktion"の有田と、墓地一本釣りコンボ「リアニメイター」のSzleifer少年の対決をまずは見てみよう。このSzleifer少年というのは、プロツアー・シアトルでマネーフィニッシュを飾った15歳のヤングアメリカン、将来有望株だ。そして、このマッチアップではその若い力がレッドゾーンを駆け抜けることになる。
 
@@ -330,7 +330,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 しかし、実質的なラストチャンスといえる第4ターン目に、中村はキッチリと反撃の狼煙をあげた。《不毛の大地/[Wasteland](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland)》セットから･･･そう、《罠の橋/[Ensnaring Bridge](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge)》だ！　さきほどのフューチャーマッチでも中村に勝ち星をプレゼントしてくれたこのアーティファクトは、つまるところクリーチャー戦でのダメージレースをシャットアウトするためのものだ。中村としては《呪われた巻物/[Cursed Scroll](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)》や豊富な火力魔法であとはゲームを終わらせてやるだけだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb30.jpg)
+![](https://i.ormos.uk/90/52/90522a851eefa6a2e2aa929bdd0e933c0b654b084115249159ea1a5e9ea09ad7.jpg)
 
 しかし、敵もさるもので、ここで《吸血の教示者/[Vampiric Tutor](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor)》から《急流/[Rushing River](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rushing+River)》をチューターしてくる。そう、バウンスからの《アクローマ》でアタック宣言という仕掛けを画策するGarzaだ。しかしながら、中村の残りライフは7。《アクローマ》が殴っても1点残ってしまう計算だ。つまり、Garzaとしては、手札破壊をトップデッキした上で《罠の橋/[Ensnaring Bridge](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge)》をバウンスし、狙いすませて《罠の橋/[Ensnaring Bridge](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge)》をディスカードさせた上で、《アクローマ》で2回アタックするしかない。
 
@@ -362,7 +362,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 14回戦を終えて12勝2敗だった**大礒 正嗣**は11勝3敗ラインの**Olivier Ruel**（フランス）と対戦することになった。そして、「ここで勝ち星をオレに譲ってくれても、95%そっちのTop 8進出はゆるぎないって！」というOlivierの言葉に説得されて、ここで大礒はマッチに投了することとした。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb31.jpg)
+![](https://i.ormos.uk/77/ef/77efa4f5e23ef7794cf7fd48dac718601886940ca47a8b101a59233a7dac63b5.jpg)
 
 他方、こちらでも11勝3敗の**中村 修平**が12勝2敗ラインの**Geoffrey Siron**（ベルギー）に上の例と同じような「･･･よかったら、投了してくれない？」的な申し出をしていた。Sironと中村は世界選手権の団体戦ラウンドで直接対決して以来の知り合い同士なのだそうだ。しかし、こちらの交渉はうまくまとまらなかったようだ。
 
@@ -378,7 +378,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 一方のSironは2ターン目に《野生の雑種犬/[Wild Mongrel](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)》を展開してターンエンド。この厄介なクリーチャーを除去すべく、中村は第3ターンに大きなアクションを起こした。まずは《モグ》でアタック宣言。これはスルー。そして、戦闘後に
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb32.jpg)
+![](https://i.ormos.uk/ef/e2/efe251562c430b0b9b967c3db4d288c3c81f5c97abac795df3dd11abbea7af43.jpg)
 
 ・**中村**：《炎の稲妻/[Firebolt](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt)》  
  ・**スタックSiron**：マッドネスで《日を浴びるルートワラ/[Basking Rootwalla](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla)》をプレイ  
@@ -403,7 +403,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 そして、この二本目でも一本目同様に《野生の雑種犬/[Wild Mongrel](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)》をめぐる駆け引きが発生し、両者はリソースを消耗しあいながらスタック合戦。気合でこの《犬》を除去した中村だったのだが、除去をうちつくしたところで《マスティコア/[Masticore](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore)》を呼び出されてしまうことになる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb33.jpg)
+![](https://i.ormos.uk/8a/70/8a701936dcb2df18ff090cf43f221244c99f38437db59c07f0cb9ef93eb8a0a6.jpg)
 
 しかし、今日の中村は一味もニ味も違った。
 
@@ -425,7 +425,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb34.jpg)
+![](https://i.ormos.uk/2a/aa/2aaa688ffad9dc64f50da2b5319b1b189c38255b759a394c7952e74da8b4c370.jpg)
 
 さて、有田が「無限ライフ」であることは会場中が知っている事実であり、Sironとしては最悪のマッチアップのひとつと言えただろう。それでも、開幕ターンに《入念な研究/[Careful Study](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Study)》から2枚の《日を浴びるルートワラ/[Basking Rootwalla](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla)》をマッドネスでプレイするという、悪くないたちあがりをむかえる後手のSiron。対する先手の有田は2ターン目に《生ける願い/[Living Wish](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish)》から《ダールの降霊者/[Daru Spiritualist](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Spiritualist)》にアクセスする。はやくもカウントダウンだ。
 
@@ -447,7 +447,7 @@ Sironはファーストアクションで《入念な研究/[Careful Study](http
 
 Sironは《野生の雑種犬/[Wild Mongrel](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel)》を戦列に加えつつアタック宣言。有田は《吹きさらしの荒野/[Windswept Heath](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windswept+Heath)》から《平地/[Plains](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains)》をフェッチして《ダールの降霊者/[Daru Spiritualist](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Spiritualist)》を召喚した。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb35.jpg)
+![](https://i.ormos.uk/7c/63/7c6341ded263451676b2f495a3b1748a5b28379edd69a494c43759dc433120a9.jpg)
 
 ともかく愚直にビートダウンを追及するしかないSironは3ターン目も全軍突撃を敢行しつつ、マッドネスで《日を浴びるルートワラ/[Basking Rootwalla](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla)》を呼び出して《野生の雑種犬》を+1/+1。さらに2匹目の《野生の雑種犬》を戦列に加える。対する有田は《真鍮の都/[City of Brass](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass)》を置いて《エラダムリーの呼び声/[Eladamri's Call](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eladamri%27s+Call)》。ここで《コーの遊牧民/[Nomads en-Kor](https://web.archive.org/web/20041031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomads+en-Kor)》を手札に加えた。
 
@@ -467,7 +467,7 @@ Sironは《野生の雑種犬/[Wild Mongrel](https://web.archive.org/web/2004103
 
 スイス最終戦を終え、栄光のトップ8進出者たちが発表された。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb36.jpg)
+![](https://i.ormos.uk/4d/90/4d90b1b613785bc8537da9c2bbfc51e619233129c0e862ce67813bbccd41d565.jpg)
 
 ・**大礒 正嗣/Mind Desire**（四度目）  
  ・**中村 修平/Red Deck Wins**（初の決勝ラウンド）  

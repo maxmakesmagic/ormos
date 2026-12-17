@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a439.jpg)気がつけば暫定3位。
+![](https://i.ormos.uk/27/31/2731c33da2e83f071e632abdb2cedd7417aaf816b4c8ad1258a03e1ee499f7d8.jpg)気がつけば暫定3位。
 
 　初出場となるツアーでの決勝ラウンド進出をかけ、絶好調のJustin Garyに挑む石原準がFeature Match に選ばれた。
 

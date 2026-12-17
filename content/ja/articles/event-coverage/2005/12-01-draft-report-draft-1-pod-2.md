@@ -182,7 +182,7 @@ render_recovery:
 
 志村のピック
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
 １　《瓶詰めの回廊/[Bottled Cloister](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottled+Cloister)》  
  ２　《信仰の足枷/[Faith's Fetters](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters)》  

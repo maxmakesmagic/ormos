@@ -99,7 +99,7 @@ render_recovery: []
 
 背中をあずけた森田雅彦が 2 枚の《踏み荒らし/Overrun》と《獣群の呼び声/Call of the Herd》プラス《ナルシシズム/Narcissism》という爆弾デッキで圧勝し、タイトロープを渡りきった黒田正城が雄叫びとともに 2-1でマッチを獲得したのだから。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpnagoya02/939.jpg"><br><i>P.S.2 is our GP Nagoya Champion !!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/59/89/598991f814a178177aee0ca6215f01e32cab35da343ec51c5bba899506dd31b7.jpg"><br><i>P.S.2 is our GP Nagoya Champion !!</i></td></tr></tbody></table>
 
 個人としての圧倒的な力を背景に Rookie of the Year の称号までを獲得した 19 歳の若者だったのだが、彼自身がはじめて手に入れた王冠は仲間たちの手によってもたらされることになった。
 

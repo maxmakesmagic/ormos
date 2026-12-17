@@ -111,7 +111,7 @@ render_recovery:
 
 ### 迎春
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/JPFIN01/930.jpg"><br><i> Finals 2001 王者、石田格</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c0/15/c015db3f5c5ef9b9d07d14420ca4e5aefd97a30b38b3155d3d8b2db21c74916b.jpg"><br><i> Finals 2001 王者、石田格</i></td></tr></tbody></table>
 
 新年明けましておめでとうございます。今年も楽しく Magic ができるような一年になるといいですなあ。  
  かく言う俺は、年末にひいた風邪が完治しない寝正月。徹夜麻雀なんかしてたからかな…。  
@@ -164,7 +164,7 @@ B「ダメージがスタックに乗った後で墓地に土地が落ちたん�
 
 2.貪欲なるが故に
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/JPFIN01/953.jpg"><br><i> Hatman in the Feature </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a5/1f/a51f08033dfb3b871dd02dd103aa9d78f9379c6c5de2c3d2d0a53bed8c2b91d7.jpg"><br><i> Hatman in the Feature </i></td></tr></tbody></table>
 
 それは二日目第四回戦のフューチャリングテーブルでのこと。 一方はターボランドを操る NAC こと中村聡、対するは the Rock and his millions を使用する田中久也。千葉方面とかでよく見る人かな。  
  んで、1-0 で迎えた二本目。まあ、デッキ性質的に時間かかっちゃうデッキってこともあって、この時点でエクストラターン突入。  

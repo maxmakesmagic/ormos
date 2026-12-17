@@ -421,7 +421,7 @@ render_recovery:
   - Phthisis
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/Round%2012%20KJ%202.jpg">&#10;      <i>試合前に乾杯！</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/70/ce/70ce050fd73a626bca01114139e5fede3cd009990992904b14e4987bdd6061de.jpg">&#10;      <i>試合前に乾杯！</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 斎藤 友晴が初日全勝から、トータル9連勝と話題をかっさらっているその裏で、盟友である鍛冶もまた、二度目のプロツアーチャンピオンに向けてもがいていた。
 
@@ -455,7 +455,7 @@ Oomensの《ケルドの矛槍兵/Keldon Halberdier》「待機」がファー�
 
 **鍛冶　1-0　Oomens** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/Round%2012%20KJ.jpg">&#10;      <i>鍛冶 友浩</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e8/62/e86226d3b7e9a01410b65cd783ba7f724eff67d231106ce8e8414afaf3bfe13a.jpg">&#10;      <i>鍛冶 友浩</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 

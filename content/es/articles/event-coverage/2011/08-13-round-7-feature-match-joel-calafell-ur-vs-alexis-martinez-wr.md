@@ -50,7 +50,7 @@ Duelo entre el que por resultados es el mejor jugador español de todos los tiem
 
 A continuación, en su turno, activa la habilidad del archivista. Esto va rápido, pero nunca sabes qué puede robar tu rival. Y Alexis roba lo que era de esperar: más criaturas rápidas: [Elite Vanguard](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Vanguard) y [Assault Griffin](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Griffin) se unen al ataque. Claro que una [Belltower Sphinx](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belltower+Sphinx) llega al lado de Joel para frenar el asalto y permitirle seguir "deckeando" de dos en dos cartas. Y es que Alexis se cuida mucho de tener más cartas en la mano.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1940.jpg"></div>&#10;&#10;			<div><i>Alexis ha construido una potente y rápida blanca/roja</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/6d/1b/6d1b7ad36478addae7ddc9bf0d47e71743c2297a2278fc69b5cd3e6526975105.jpg"></div>&#10;&#10;			<div><i>Alexis ha construido una potente y rápida blanca/roja</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -62,7 +62,7 @@ En esta ocasión son ambos jugadores los que hacen mulligan. Alexis sale especta
 
 [Jace's Archivist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Archivist) llega cuando ambos jugadores tienen tan solo 1 carta en la mano, pero una [Belltower Sphinx](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Belltower+Sphinx) parece ayudar un poco más. Alexis se ha quedado con el [Griffin Rider](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Rider) y el trasgo que, poco a poco, va limando las vidas de Joel. Tanto que se ve obligado a lanzarle un [Unsummon](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon) con la poco sana intención de obligárselo a descartar con el archivista.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1941.jpg"></div>&#10;&#10;			<div><i>Joel Calafell empezó mal el torneo, pero en draft está barriendo</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/1c/d2/1cd2fa2427d9e1cc4bc1e13e8fa51375b5e3b20a69e879002cf5f654c488a25b.jpg"></div>&#10;&#10;			<div><i>Joel Calafell empezó mal el torneo, pero en draft está barriendo</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -74,7 +74,7 @@ Joel 1 – Alexis 1
 
 Esta vez Joel comienza con [Phantasmal Bear](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantasmal+Bear), pero Alexis también añade su dosis de 2/X por un maná y juega [Elite Vanguard](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elite+Vanguard). A lo que Joel responde con [Goblin Arsonist](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Arsonist), que fastidia bastante. Martínez decide lanzar unas Swiftfeet Boots, que darán prisa y antimaleficio a quien él quiera por tan solo un maná.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1942.jpg"></div>&#10;&#10;			<div><i>Uno va a por las vidas, ¡y el otro a por el mazo!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/04/02/040299d0c2f4a1e9b210e2d8c23f314798ba669d36ea901fdb697f3fc6f7a8f6.jpg"></div>&#10;&#10;			<div><i>Uno va a por las vidas, ¡y el otro a por el mazo!</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

@@ -76,7 +76,7 @@ render_recovery:
   - Skullclamp
   occurrences: 47
 ---
-![](http://www.wizards.com/sideboard/images/canat04/qf2_1.jpg) Ce match voit l'affrontement de Sacha Bakht et David Rood. David et l'unique joueur québécois dans les rondes éliminatoires. Dave a eu du succès dans le Pro Tour en Équipe et a fait un top 8 au championnat national en 2002. Sacha Bakht est le gagnant des régionaux en Ontario et membre de l'équipe DGE. Ces deux joueurs ont choisi Affinity pour ce tournoi, un match miroir que est vu et revu depuis longtemps.
+![](https://i.ormos.uk/95/89/9589e7bf4936760a8a5630acef2d24a92d7f2abc47037968cf09a3661b480bdd.jpg) Ce match voit l'affrontement de Sacha Bakht et David Rood. David et l'unique joueur québécois dans les rondes éliminatoires. Dave a eu du succès dans le Pro Tour en Équipe et a fait un top 8 au championnat national en 2002. Sacha Bakht est le gagnant des régionaux en Ontario et membre de l'équipe DGE. Ces deux joueurs ont choisi Affinity pour ce tournoi, un match miroir que est vu et revu depuis longtemps.
 
 ### Première Partie
 
@@ -118,7 +118,7 @@ David choisi de piocher dans ce pour cette partie, résultat de sa pratique hier
 
 Sacha débute donc avec deux terrains et un Ornithopter, tandis que David sort bien avec Chromatic Sphere au premier tour suivi de deux Ornithopter, un Thoughtcast qui lui trouve son deuxième terrain et ensuite un autre Frogmite. Sacha développe avec un Welding Jar et un Enforcer. 
 
-![](http://www.wizards.com/sideboard/images/canat04/qf2_2.jpg)
+![](https://i.ormos.uk/c9/03/c903b2dbab1cd2235159183153383865343f5e77f837d8788e60059c40215d14.jpg)
 
 David équipe un de ses Ornithopters d'un Cranial Plating et vol vers Sacha qui choisi de bloquer avec son Ornithopter et de le sauver avec le Jar. Sacha continue bien avec un Thoughtcast et un Arcbound Ravager et attaque avec son Myr, mais demeure en danger car le Plating rend le 'thopter géant. Dave Joue deux Thoughtcast, pose un land, et joue un Sphere et un Worker, preuve que Affinity ne meurt comme deck après que Skullclamp soit banni. L'Ornithopter fait 10 dégâts et 9 au prochain tour. Pendant le upkeep de Sacha, David joue deux Shrapnel Blast qui sont contrés, mais ne pourras éviter les Ornithopters pour un autre tour, et concède. 
 

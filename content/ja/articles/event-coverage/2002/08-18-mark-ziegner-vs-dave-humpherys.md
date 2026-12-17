@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-　![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a547.jpg)*「1 Duel にかかった時間の長さ」でプロツアー記録を更新することになった事実上の決勝戦*何故かプロツアータイトルには縁遠い YMG の Humpherys。得意の《サイカトグ/Psychatog》を相棒に、なんとかここで悲願のタイトルをとりたいところだった。
+　![](https://i.ormos.uk/90/e0/90e0620e34e435be5d7c2d3957ddc8956356ae544c215365d657ff8da2c77182.jpg)*「1 Duel にかかった時間の長さ」でプロツアー記録を更新することになった事実上の決勝戦*何故かプロツアータイトルには縁遠い YMG の Humpherys。得意の《サイカトグ/Psychatog》を相棒に、なんとかここで悲願のタイトルをとりたいところだった。
 
 　対する Ziegner、超のつく激戦区であるドイツ選手権で準優勝をおさめた剛の者であり、この個人戦準決勝のあとにチーム戦決勝を控えている身である。そう、2 年前に Jon Finkel が成し遂げて以来となる「二冠王」を狙えるポジションまで勝ちあがってきているのだ。
 
@@ -159,7 +159,7 @@ Ziegnerもこの《サイカトグ》を《排撃/[Repulse](https://web.archive.
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a553.jpg)*ドイツ選手権準優勝、個人戦・団体戦の二冠をも視野に闘う Mark Ziegner*　《狡猾な願い/[Cunning Wish](https://web.archive.org/web/20020818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish)》から《嘘か真か/[Fact or Fiction](https://web.archive.org/web/20020818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)》調達、とHumpherys が順調なたちあがり。Ziegner も《燃え立つ願い/[Burning Wish](https://web.archive.org/web/20020818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish)》で《綿密な分析/[Deep Analysis](https://web.archive.org/web/20020818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis)》を入手しようとしたが、David Humpherys はこれを《記憶の欠落/[Memory Lapse](https://web.archive.org/web/20020818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse)》。  
+![](https://i.ormos.uk/09/26/0926446b8403e25001c420f5319d2f6a44dd243dc5f05274f445e2fb27d5b26c.jpg)*ドイツ選手権準優勝、個人戦・団体戦の二冠をも視野に闘う Mark Ziegner*　《狡猾な願い/[Cunning Wish](https://web.archive.org/web/20020818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish)》から《嘘か真か/[Fact or Fiction](https://web.archive.org/web/20020818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)》調達、とHumpherys が順調なたちあがり。Ziegner も《燃え立つ願い/[Burning Wish](https://web.archive.org/web/20020818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish)》で《綿密な分析/[Deep Analysis](https://web.archive.org/web/20020818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis)》を入手しようとしたが、David Humpherys はこれを《記憶の欠落/[Memory Lapse](https://web.archive.org/web/20020818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse)》。  
  　  
  　ここで Humpherys 博士が《記憶の欠落/[Memory Lapse](https://web.archive.org/web/20020818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Lapse)》を打ちたかったのには理由があって、それは土地の展開枚数が 3 枚でとまってしまっていたためである。このスペルによって Humpherys の事故が解消するというわけではないのだが、Ziegner のドローが一瞬とまるということは間違いない。
 

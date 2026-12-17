@@ -79,7 +79,7 @@ render_recovery:
   - Razor Barrier
   occurrences: 34
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/fm11_1.jpg)
+![](https://i.ormos.uk/d6/6b/d66b7b16c9accf5127cbda98f6eed3227aba083156f29cbdd29f0294312774e1.jpg)
 
 Der Draft verlief auf der Seite der Suspects etwas unglücklich, und es gab böses Blut einige der Picks betreffend; so hat David Brucker seinem Kollegen Wenzel Krautmann ein Sun Droplet weggedraftet, was in seinem Deck eine sehr große Bereicherung gewesen wäre, in Davids Match aber nicht ganz so berauschend ist.  
  Trotzdem stehen die Chancen gut für die Suspects – Dirk Hein hat ein sehr starkes Deck mit einigen mächtigen Karten bekommen, und auch die Chancen für David stehen gut: Er spielt ein aggressives schwarz/rotes Deck mit drei Grimclaw Bats und Shrapnel Blast, Wenzel hingegen ein langsames, kontroll-orientiertes grün/weißes Deck mit Stand Together und vielen fetten Viechern.
@@ -98,7 +98,7 @@ Wenzel beginnt mit einer Soldier Replica, während David mit einem Dross Golem d
 
 Wenzel spielt Replik Nummer drei, während David mit dem Drill Skimmer ein wenig Schaden in der Luft machen kann. Schließlich erwischen die Scales die Wall of Blood, und der Weg wird für einen Angriff frei: Der 6/6 Fangren Hunter und die 3/5 Replica begeben sich in die rote Zone. Der Hunter fängt sich prompt ein Spoils of War, und David nimmt nur 3 Schaden. Im Gegenzug geht der Pewter Golem mit dem Drill Skimmer in die Offensive, und Wenzel kauft sich mit einer blockenden Replik etwas Zeit. Die Scales haben kein besseres Ziel und metzeln sich selbst, während eine weitere Replik mit Davids Dross Golem abtauscht. In der Zwischenzeit bohrt der Drill Skimmer immer weiter in Wenzels Lebenspunkten. 
 
-![](https://www.wizards.com/sideboard/images/gpboc04/fm11_2.jpg)
+![](https://i.ormos.uk/9b/7c/9b7c5766e09ff806e180f87c8da219d4b7c7be810ffec99607c5e4c0b27a884c.jpg)
 
 Schließlich versucht David, das Spiel mit Betrayal of Flesh auf die dicke Replik zu gewinnen: zwar kann Wenzel die Replik mit einer Razor Barrier retten aber nicht verhindern, dass durch den Entwine-Teil des Zaubers die Grimclaw Bats wiederkommen, die das Spiel dann auch prompt gewinnen. 
 

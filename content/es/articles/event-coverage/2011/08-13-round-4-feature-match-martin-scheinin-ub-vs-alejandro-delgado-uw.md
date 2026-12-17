@@ -54,7 +54,7 @@ Martín 1 – 0 Alejandro
 
  
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1864.jpg"></div>&#10;&#10;			<div><i>Martín Scheinin, ganador del GP Barcelona 2011</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/09/14/0914fa35f5fa9fb3a78553931bd65b93d3e61af69d6d6976538a92b65335b9ed.jpg"></div>&#10;&#10;			<div><i>Martín Scheinin, ganador del GP Barcelona 2011</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -62,7 +62,7 @@ La segunda partida empieza un poco más rápida: el [Armored Warhorse](https://w
 
 [Benalish Veteran](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benalish+Veteran) es la siguiente amenaza de Alejandro. Martín no tiene una respuesta espectacular, solo un [Aven Fleetwing](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Fleetwing). El intercambio de golpes se avecina. Delgado deja su [Arbalest Elite](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbalest+Elite) enderezada y cede turno. Martín lanza [Mind Unbound](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Unbound), que le asegura un flujo de cartas enorme: no tendrá que preocuparse ya de la ventaja de cartas. Alejandro sigue atacando.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1875.jpg"></div>&#10;&#10;			<div><i>De Legacy a Draft, el todoterreno Alejandro Delgado</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/0a/92/0a92f2c77ba8ecdc664e5298b13c060c978272de8ea9f6d500c7500975635814.jpg"></div>&#10;&#10;			<div><i>De Legacy a Draft, el todoterreno Alejandro Delgado</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 
@@ -74,7 +74,7 @@ Llega el momento clave de la partida: Martín empieza a atacar aprovechando el v
 
 Pierde.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/spnat11/cimg1861.jpg"></div>&#10;&#10;			<div><i>¿Acaso es una baraja temática de zombies?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/c2/d9/c2d9ab3e935a8db6d1b1bcdab71e94cb7ec64391901e28d77156de8c68a74c99.jpg"></div>&#10;&#10;			<div><i>¿Acaso es una baraja temática de zombies?</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
  
 

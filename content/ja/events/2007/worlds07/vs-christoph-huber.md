@@ -245,7 +245,7 @@ render_recovery:
   - Treetop Village
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds07/qfHuber.jpg">&#10;        <i>クリストフ・フーバー</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/f2/4a/f24a03003e10f9d92839528ff8717109d4686bcda11937268a5f48e547151027.jpg">&#10;        <i>クリストフ・フーバー</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
   
 

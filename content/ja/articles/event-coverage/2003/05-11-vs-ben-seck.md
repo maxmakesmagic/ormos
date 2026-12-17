@@ -44,7 +44,7 @@ archive_source:
   sha256: 38954336221a31137e3da1e785ecb0cd5092591bedffd20205c6f3d1eda0fe3c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a719.jpg)*Tsuyoshi Ikeda*　念願のプロツアーBest 8に進出をはたした池田剛。相対するのはオーストラリアの古豪 Ben Seck 、GPケープタウンの覇者である。お互いデッキは白黒のクレリックである同系対決である。デッキの質的には Ben のほうが上だろうが池田には同系必殺の《風土病/[Endemic Plague](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endemic+Plague)》があるためほぼ5分と思われる。
+![](https://i.ormos.uk/9e/bf/9ebf05920b8a60509a9e5b98fabb3ed67b600f1a9e7119c942fe9ce7c5796f38.jpg)*Tsuyoshi Ikeda*　念願のプロツアーBest 8に進出をはたした池田剛。相対するのはオーストラリアの古豪 Ben Seck 、GPケープタウンの覇者である。お互いデッキは白黒のクレリックである同系対決である。デッキの質的には Ben のほうが上だろうが池田には同系必殺の《風土病/[Endemic Plague](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endemic+Plague)》があるためほぼ5分と思われる。
 
 はたして、晴れある準決勝の舞台に上がるプレイヤーはどちらだろうか。日本人初のプロツアーチャンピオンの期待が池田にのしかかる。
 
@@ -70,7 +70,7 @@ render_recovery: []
 
 　Benは 3 ターン目に《陰謀団の執政官》を召喚するがその返しで池田は、《虚ろの死霊/[Hollow Specter](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hollow+Specter)》をキャストする。しかしBenも負けじと《風生まれの詩神/[Windborn Muse](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windborn+Muse)》をキャストしお互いの場に強力なレアが睨み合う形となった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a718.jpg)*Ben Seck*　手札に《風生まれの詩神》を除去できるカードがない池田は《アクローマに仕える者/[Akroma's Devoted](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Devoted)》を召喚してターンを返す。しかしこのカードの効果は場すべてに反映されるためデッキの生物ほとんどがクレリックであるBenにとって支援になってしまう可能性がある。
+![](https://i.ormos.uk/16/d1/16d19fe082c2e2d462ad51ab239a1d2e2e8bec412d84249d2636add482f984f0.jpg)*Ben Seck*　手札に《風生まれの詩神》を除去できるカードがない池田は《アクローマに仕える者/[Akroma's Devoted](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Devoted)》を召喚してターンを返す。しかしこのカードの効果は場すべてに反映されるためデッキの生物ほとんどがクレリックであるBenにとって支援になってしまう可能性がある。
 
 　案の定Benは「Nice Combo」といいながら《エイヴンの救い手/[Aven Redeemer](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Redeemer)》を召喚しさらに次ターンにはもう一枚《エイヴンの救い手》を場に出す。池田はかなり苦しい状況に追い込まれたかに見えた。  
  　  
@@ -101,7 +101,7 @@ render_recovery: []
 
 **Game 5**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a716.jpg)*オセアニア対日本*　泣いても笑ってもこれで負けると終わってしまう 5 ゲーム目。もう一人の日本人プレイヤー大磯は既にベスト 4 を決めており、これで勝った方とぶつかり合うためぜひとも池田には日本人対決を実現して欲しいものだ。
+![](https://i.ormos.uk/d2/6a/d26acb080448724ed5eec98c97c30c37744886d1ffad3da17b8176dfb809de33.jpg)*オセアニア対日本*　泣いても笑ってもこれで負けると終わってしまう 5 ゲーム目。もう一人の日本人プレイヤー大磯は既にベスト 4 を決めており、これで勝った方とぶつかり合うためぜひとも池田には日本人対決を実現して欲しいものだ。
 
 　Ben が先手で始まったのだが、先に展開したのは池田だった。Ben が展開できずに返された 3ターン目に、池田が《虚ろの死霊》を召喚し一気に優勢に立ったかと思いきや、今度は池田の土地もストップ。思うように能力が起動できずなかなかアドバンテージが稼げない。
 

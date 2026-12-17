@@ -1365,7 +1365,7 @@ render_recovery:
   - Telling Time
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/dr_japan.jpg">&#10;      <i>日本代表、（左から）志村、諸藤、大礒</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/8a/4f/8a4f3694ff62f4d4053fee5c9a2faf1769ea23759c2a3dbaa69fc1f9156640af.jpg">&#10;      <i>日本代表、（左から）志村、諸藤、大礒</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 [→決勝ロチェスター、ドラフトピック](/en/events/2005/worlds05/final-draft-packs-skew-to-japan)  
  [→決勝ロチェスター、ドラフトデッキ](/en/events/2005/worlds05/decklists-final-team-decklists)  
@@ -1721,7 +1721,7 @@ render_recovery:
 
 はたして日本チームは悲願達成となるのだろうか？
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/dr_usa.jpg">&#10;      <i>アメリカ代表、（左から）ソンヌ、デローサ、リーヴズ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/18/2e/182e9d9159b04182417f748ac6535c4cc296dee7419619e86ef631f05e689aee.jpg">&#10;      <i>アメリカ代表、（左から）ソンヌ、デローサ、リーヴズ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **■アメリカチーム** 
 

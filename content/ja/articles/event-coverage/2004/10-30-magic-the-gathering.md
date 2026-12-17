@@ -87,7 +87,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 プロツアーシアトルで優勝を果たしたチーム**Von Dutch**の**Kamiel Cornelissen**の《魔の魅惑/[Aluren](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)》デッキと、**石田 格**の現代版"The Rock"が対峙するフューチャーマッチ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb1.jpg)
+![](https://i.ormos.uk/1a/f8/1af8310457df1ef8a6ecd11de4df3edf4dca15a9e71296ed67822cbb7d05e28f.jpg)
 
 《魔の魅惑/[Aluren](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)》というのはテンペストに収録されたエンチャントメントで、コスト無しでプレイできるようになったクリーチャーたちでやりたい放題の悪さをするデッキだ。**浅原 晃**が二年前のプロツアー・ヒューストンで発表した《アカデミーの学長/[Academy Rector](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Rector)》活用型が最近では一般的で、Kornelissenもこの手のバージョンであるようだ。もちろん、勝ち手段や細部の調整での時代的な違いはあるのだが、具体的にどんなことをするデッキであるかをわかっていただくために、2年前のレシピをご紹介しておこう。
 
@@ -192,7 +192,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb2.jpg)
+![](https://i.ormos.uk/f1/e0/f1e046c77b7b1de52706079a21ffc04051a2d304a2545161f1d0820b337b183b.jpg)
 
 第1ゲームは《頭蓋の摘出/[Cranial Extraction](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction)》から散々な目にあったCornelissen。今度は《極楽鳥》、《花の壁》という先ほど同様のスタートながらも、きっちり《陰謀団式療法/[Cabal Therapy](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)》で石田の《強迫/[Duress](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)》を叩き落し（的中）、即座にフラッシュバックで《吸血の教示者/[Vampiric Tutor](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor)》をもディスカードさせるという完璧さだ。
 
@@ -234,7 +234,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 それでも、石田は《ヤヴィマヤの古老/[Yavimaya Elder](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Elder)》を生贄にささげて、デッキを掘り進み、《永遠の証人/[Eternal Witness](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness)》から《再誕のパターン/[Pattern of Rebirth](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pattern+of+Rebirth)》を回収して次なる一手に備えた。しかし、Cornelissenは《直観/[Intuition](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)》を詠唱して2枚の《破滅的な行為/[Pernicious Deed](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed)》と《陰謀団式療法/[Cabal Therapy](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)》を指定。石田は泣く泣く《陰謀団式療法》が対戦相手のハンドに加わることを選択し、当然この黒魔法が石田の反撃の刃である緑色のエンチャントをディスカードさせる。その上でCornelissenは《生ける願い/[Living Wish](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish)》から《起源/[Genesis](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis)》を入手する、という具合に大きく流れを引き寄せた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb3.jpg)
+![](https://i.ormos.uk/9f/ad/9fad415ed2d43489b78bfaec96a46ca9dc542a4a62eaf7799b3c8fe4af3698e0.jpg)
 
 ただ、チャンプブロックを繰り返しながらも、石田は"The Rock"の主戦力である《破滅的な行為/[Pernicious Deed](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed)》へのアクセスに成功。場を一掃して時間的な猶予を得ることに成功する。しかしながら墓地に送り込まれた《起源/[Genesis](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis)》が確実にCornelissenの側に脅威となるカードを供給してくれるわけで、石田はじりじりと削られては《破滅的な行為/[Pernicious Deed](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed)》で再度リセットボタン、という悪い流れを断ち切れない。
 
@@ -286,7 +286,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 しかしながら、ぼやく有田がここですばらしい展開を見せ付ける。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/fm2_4.jpg)
+![](https://i.ormos.uk/4d/51/4d513c53ca9a48f8283e7a471501266eddad5bc82b98466e6cef60274aace8ec.jpg)
 
 開幕こそテイクマリガンとなってしまい、《低木林地/[Brushland](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brushland)》から《コーの遊牧民/[Nomads en-Kor](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomads+en-Kor)》。ただ、2ターン目には《星明りの聖域/[Starlit Sanctum](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starlit+Sanctum)》セットからの《ダールの降霊者/[Daru Spiritualist](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Spiritualist)》と展開できたのだった。そう、2枚目のランドがクレリックを生贄にささげる能力をもった《星明りの聖域》だったために、すでに無限ライフの要素が第2ターンにして揃ってしまったのである。
 
@@ -304,7 +304,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 今やプロツアー・サーキットの一大勢力として認知されるようになった日本勢。現在ではほとんどのプロツアーの決勝ラウンドに日本人が勝ち残れるようになったわけだが、重かった扉を最初に開いて見せた男がこの**藤田 剛史だ**。それにしても、実に多くのプレイヤーたちがこのゲームの表舞台から（一時的であるにせよ）姿を消していく中で、**藤田 剛史**は**石田 格**らとともに第一線ですっと奮闘しつづけてきた。ここでは、そんな2004年度日本王者のフューチャーマッチを見てみよう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb4.jpg)
+![](https://i.ormos.uk/c4/e1/c4e11d871676b6b84887ddd7f4febcd95dbf7b5086f7129ef19a659eeaecc7b9.jpg)
 
 対戦相手のLebedowiczは現在のアメリカ勢の中でもっとも大きな勢力といえるCMU-TOGITアライアンスの主要メンバーで、**オンスロート**･ブロック構築フォーマットではプロツアーチャンピオンに輝いたこともある強豪だ。
 
@@ -314,7 +314,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 ここで藤田は2ターン目に土地をセットできなかったものの、ハンドから《渋面の溶岩使い/[Grim Lavamancer](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer)》を召喚。Lededowiczは2ターン目を《島/[Island](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)》プレイのみで終え、藤田のターンに《氷/[Ice](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice)》で藤田の赤マナをタップアウトさせてキャントリップ。続く3ターン目にも土地を引けなかった藤田は、しかめ面でのアタック宣言のみのターンエンド。しかし、Lebedowiczも3枚目の土地が置けずにディスカードステップを迎えるというご愛嬌だ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb5.jpg)
+![](https://i.ormos.uk/d2/9a/d29ab0f207ffea6116895beb04e6ac9808318f5f791f465bcb68dfcfd91fd83a.jpg)
 
 ただ、本当に深刻なマナ事故を起こしてしまったのは藤田のほうで、4ターン目も《山/[Mountain](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)》1枚のままのアタック宣言から《ジャッカルの仔/Jackal Pup》を召喚するというアクションしか起こせない。もちろん、この《ジャッカル》は当然のように《対抗呪文/[Counterspell](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)》で打ち消されてしまう。一方のOsyp Lebedowiczは「Wooooooooooooo!」と大きな歓声をあげながら《沼/[Swamp](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)》をセットして《サイカトグ/[Psychatog](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)》を召喚。かつてのスタンダードシーンを文字通りに制圧した異形の生物がプレイマットに睨みをきかせることとなった。
 
@@ -322,7 +322,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 6ターン目。藤田はここでも土地にアクセスできず、2枚目の《炎の印章》を置いてターンエンド。苦しい苦しい時間帯だ。対するLebedowczは1体の《サイカトグ》をアタッカーに指定し、悠々と《島/[Island](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)》をプレイ。こちらはマナ事故を完全に抜け出しているようだった。
 
-![Fling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fling)
+![Fling](https://i.ormos.uk/2f/83/2f8384260d530733aa5c72e07720bbcaeb05822505fdcb38074004428962d490.jpg)
 
 第7ターンに**藤田 剛史**はようやっと2枚目の土地、《血染めのぬかるみ/[Bloodstained Mire](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstained+Mire)》を引き当てて、そこから2枚の《炎の稲妻/[Firebolt](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebolt)》を連続してLebedowiczの本体にめがけてプレイ。ライフレースはこれにて16対11という具合になり、その観点では藤田が押しているかたちとなった。場には《モグの狂信者/[Mogg Fanatic](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic)》と《渋面の溶岩使い/[Grim Lavamancer](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer)》、さらには2枚の《炎の印章/[Seal of Fire](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire)》が出ているわけだから、たしかに**Osyp Lebedowicz**もあまり余裕ある状況とは言えないわけである。
 
@@ -342,7 +342,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 **中村**「フューチャーマッチに呼んでもらえるくらいの成績で進んでるのは久々だなぁ」
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb6.jpg)
+![](https://i.ormos.uk/fc/5a/fc5ae6ffaed4a0cfa3319326dcca14f553b0affa1e9b0dccbf6ffbc714b5bcf8.jpg)
 
 こんな風に苦笑する中村だが、彼は日本のマジック界の黎明期を知る古豪であり、おそらく日本人としては初めてDCIに禁止カードを制定させる要因を作った人物だ。そう、《嵐の大釜/[Storm Cauldron](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Cauldron)》と恐ろしいシナジーをみせつけた《Fastbond》をタイプ1.5環境での禁止カードに追いやったのは、彼の"Storm Drain"デッキだったのだ。
 
@@ -360,7 +360,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 4ターン目に**Frank Karsten**はトップデッキしてきたキーカード、《魔の魅惑/[Aluren](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)》をプレイしてターンを返した。実はKarstenはコンボをはじめるためのクリーチャー・パーツを何も持っていないのだが、クリーチャーをインスタントのタイミングで、しかもコストを支払わずにプレイできるようになる《魔の魅惑/[Aluren](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)》を出しておけば、万が一（トップデッキされて）《対立/[Opposition](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opposition)》ロックを決められても対抗できるだろう、というわけだ。
 
-![Aluren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aluren)
+![Aluren](https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg)
 
 ここでターンを渡された中村は、土地をプレイしただけですぐにエンド宣言。Karstenも土地を場に置いただけで続くターンを渡すことになる。すると、そこで中村がX=3の《天才のひらめき/[Stroke of Genius](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stroke+of+Genius)》を唱えて手札を補充。《魔の魅惑/[Aluren](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)》の恩恵で、そのままKarstenのエンドステップに《ぶどう棚/[Vine Trellis](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vine+Trellis)》と《花の壁/[Wall of Blossoms](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms)》をプレイしたのだった。そして、迎える自ターンに、クリーチャー化させた3/3の《樹上の村/[Treetop Village](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)》と1/1《エルフ》でKarstenに4点のダメージを与える中村。
 
@@ -378,7 +378,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb7.jpg)
+![](https://i.ormos.uk/9a/ba/9abae05e68ad1464ef09d892e256ec51d21c199ee92926ada6280541557d18d2.jpg)
 
 なんとか星を取り戻したい先手の中村。ここでは《森》から《極楽鳥》召喚という合格点の立ち上がりを迎えてターンを渡すことになった。対するKarstenは《ヤヴィマヤの沿岸/[Yavimaya Coast](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Coast)》を設置したのみで、それを受けて中村も2ターン目は《樹上の村/[Treetop Village](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)》を置くだけにとどまる。すると、そのエンドステップにKarstenは《渦まく知識/[Brainstorm](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)》をプレイし、自ターンには《汚染された三角州/[Polluted Delta](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta)》で《島/[Island](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)》をフェッチしてから《生ける願い/[Living Wish](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish)》をプレイ。ハンドには《永遠の証人/[Eternal Witness](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness)》を加えたのだった。
 
@@ -392,7 +392,7 @@ International man of leisure Keita Mori is on the scene at 2005 Pro Tour Columbu
 
 なんとか動きを見せたい中村は、3/3に起動した《樹上の村/[Treetop Village](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)》と1/1の《錯乱した隠遁者》でアタック宣言。これによってライフレースは6対20という状況になるが、Karstenは《渦まく知識/[Brainstorm](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)》から《生ける願い/[Living Wish](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish)》をキャストし、そこから調達した《アカデミーの学長/[Academy Rector](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Rector)》をプレイするという具合だ。まさしくコンボへのカウントダウンがはじまったかの様な印象が漂いはじめる。
 
-![Opposition](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opposition)
+![Opposition](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)
 
 しかし、なんとか一矢報いたい中村もここで《生ける願い/[Living Wish](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish)》から《金粉のドレイク/[Gilded Drake](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Drake)》をチューター。これでKarstenの《アカデミーの学長》を奪い取る（交換する）というプレイを実現させた。その上で、中村は《樹上の村/[Treetop Village](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)》のみでアタック宣言。Karstenの側に押し付けられた3/3の《金粉のドレイク》はここでの相打ち要員となった。
 
@@ -421,7 +421,7 @@ Karstenは先ほどバウンスした《ワタリガラスの使い魔/[Raven Fa
 
 かつて、エクステンデッドというフォーマットを思うがままに支配していたYour Move Gamesの若大将、プロツアーヒューストンでは《ドルイドの誓い/[Oath of Druids](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids)》デッキで王座を掴み取ったこともある**Justin Gary**が「リアニメイト」デッキでフューチャーマッチエリアに招待された。見たところ、グランプリ岡山で**石田 格**がプレイしていたときのレシピが原型といえそうな内容だ
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb8.jpg)
+![](https://i.ormos.uk/6c/9a/6c9a75d16a8581fd9e6179f4a84d3546da146f475620d9d9806829df4da7d98d.jpg)
 
 そんなGaryを迎え撃つのが、日本人ながら三度の決勝ラウンド進出経験をもつ広島の強豪、**大礒 正嗣**だ。大礒がプレイするのは青黒の《精神の願望/[Mind's Desire](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)》デッキで、最近は意外な文才でも注目を集めている**森 勝洋**のベースデザインを共同で調整したものだとか。そう、日本が誇るRookie of the Yearのタッグのプロデュースだ。
 
@@ -462,7 +462,7 @@ Karstenは先ほどバウンスした《ワタリガラスの使い魔/[Raven Fa
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb9.jpg)
+![](https://i.ormos.uk/57/5a/575a3626f755e858668aaafeaada8b5657a96a80d2daa3857ec9e1d6b2cefad1.jpg)
 
 さて、なんとか挽回したい**Justin Gary**は先手開幕ターンに《沼/[Swamp](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)》から《朽ちゆくインプ/[Putrid Imp](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Imp)》。2ターン目のアップキープには《吸血の教示者/[Vampiric Tutor](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor)》を使用してパーツを整え、鮮やかに《怒りの天使アクローマ/[Akroma, Angel of Wrath](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)》を《再活性/[Reanimate](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate)》で釣り上げて《インプ》とともにアタックさせた。
 
@@ -486,7 +486,7 @@ Karstenは先ほどバウンスした《ワタリガラスの使い魔/[Raven Fa
 
 **大礒 正嗣**(Mind Desire) **vs.** **Pierre Canali**(Affinity)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb10.jpg)
+![](https://i.ormos.uk/fd/8d/fd8d7020e8e4a2db9706d3f6f98e8a35ae321f32b76dc48b48f6133e528bae34.jpg)
 
 ダイスロールに勝利したCanaliは緒戦の先手をとることができた。彼は《教議会の座席/[Seat of the Synod](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod)》から《霊気の薬瓶/[Aether Vial](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Vial)》という立ち上がりを見せ、2ターン目に《囁きの大霊堂/[Vault of Whispers](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+of+Whispers)》セットからの《物読み/[Thoughtcast](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast)》詠唱。対する大礒も、第2ターンに《金属モックス/[Chrome Mox](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)》に《フェアリーの大群/[Cloud of Faeries](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloud+of+Faeries)》を刻印して3マナ域に到達、と悪くない動きだ。
 
@@ -498,7 +498,7 @@ Karstenは先ほどバウンスした《ワタリガラスの使い魔/[Raven Fa
 
 とりあえず盤面に静寂を取り戻した大礒は《地底の大河/[Underground River](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underground+River)》設置から《金属モックス/[Chrome Mox](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)》に《狡猾な願い/[Cunning Wish](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish)》を刻印。さらに《商人の巻物/[Merchant Scroll](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merchant+Scroll)》から《直観/[Intuition](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)》をサーチしてくるという第4ターンを送った。
 
-![Meddling Mage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)
+![Meddling Mage](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)
 
 Pierre Canaliは《教議会の座席/[Seat of the Synod](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod)》セットからただちに《電結の荒廃者》を召喚。しかし、ここでアタックにむかった《大霊堂の信奉者》にはフリースペルの《送還/[Unsummon](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unsummon)》、《断絶/[Snap](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap)》がキャストされる。さらに大礒は《直観/[Intuition](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)》からの《蓄積した知識/[Accumulated Knowledge](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge)》を詠唱。続く自ターンメインステップには3枚ドローの《蓄積した知識》から《渦まく知識》をプレイし、手札にあまり気味の土地2枚をライブラリーのトップに戻した。その上で、フェッチランドの《汚染された三角州/[Polluted Delta](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Delta)》を置き、《サファイアの大メダル/[Sapphire Medallion](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sapphire+Medallion)》をプレイ。一気にゲームの流れを掌握しにかかるアクションだ。
 
@@ -514,7 +514,7 @@ Canaliは《囁きの大霊堂/[Vault of Whispers](https://web.archive.org/web/2
 
 もちろん、先手をとっている大礒は、スタックでの《直観/[Intuition](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)》から《蓄積した知識/[Accumulated Knowledge](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge)》を3枚指定、そのまま3枚ドローの《蓄積した知識》を詠唱というレスポンスを見せたわけだが、ともかく、この段階で2枚抱えている《断絶/[Snap](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap)》が死に札となってしまったのだった。それにしても、ダメージレースを狂わせる上でのキーカードとして期待していた《断絶/[Snap](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snap)》が禁止されてしまったのは、文字通り計算外の要素だった。言われてみれば、《霊気の薬瓶/[Aether Vial](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Vial)》から《翻弄する魔道士/[Meddling Mage](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)》が出てくるところなど、たしかに想像しただけで冷や汗ものかもしれない。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptcol05/jb11.jpg)
+![](https://i.ormos.uk/8c/ac/8cac3361f75ce349f7018ec2e957afe141f8d2667f4618b778f449c4f456e70b.jpg)
 
 結局、なんとか《直観/[Intuition](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)》から《狡猾な願い/[Cunning Wish](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish)》をチューターし、そこからの《残響する真実/[Echoing Truth](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth)》で《翻弄する魔道士/[Meddling Mage](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)》をバウンスした大礒は、第7ターンに見切り発車で《精神の願望/[Mind's Desire](https://web.archive.org/web/20041030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)》をコンボ始動。しかしながら、X=8となる2発目の《精神の願望》で7枚の土地がめくれてしまい、夢やぶれる。
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/906.JPG)
+![](https://i.ormos.uk/a8/6a/a86a7259217f30ef8290d703f9857f484a416bd39773a2873e626c460f2befad.jpg)
 
 　事前に荒堀に一つ尋ねてみた。  
  　「Miracle Grow との勝負ってどんな感じ？」  
@@ -89,7 +89,7 @@ render_recovery:
 
 　戻さないと引かれるんだけど、戻さないと殺されちゃう。Long に残された対抗手段は？
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/907.JPG)
+![](https://i.ormos.uk/48/13/4813e4d1ad703ecb422826f6995f9065b112d0167568b24b65c28eaf91db1290.jpg)
 
 　サイズにはサイズでの対処を。Long は《 Qurion Dryad / クーリィオンのドライアド 》を召喚。すると、ここで荒堀はレスポンスで《 Gush / 噴出 》をキャストする。よほどこのクリーチャーを通したくなかったのであろうか。はたまた、仮にカウンター合戦に発展するなら、ドライアドに＋１カウンターが乗る前にということなのか。だが、そのコストに荒堀は島を二枚戻してしまっている。残された土地は共にタップしている沼と《 Undiscovered Paradise / 知られざる楽園 》...そして場には Bouncer だ。これでは、仮に Long が Masticore を戻したとすると、次のキャストまで最低でも３ターンが必要となってしまう。
 
@@ -120,7 +120,7 @@ render_recovery:
 
 　Dryad には Shadowmage、犬には Masticore。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/908.JPG)
+![](https://i.ormos.uk/37/20/37201ad82a6fe9e8c4c14abfbe08cb6bfa053e98e0e3dda90cd2ff2bcf4914ef.jpg)
 
 　荒堀は Dryad により Shadowmage を、Long は Masticore により三枚の手札を失う。とりあえずこのターンを無事凌ぐことには成功したが、何かを引かねば未来が無い。
 

@@ -157,7 +157,7 @@ render_recovery:
   - Gloomdrifter
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpfuku02/915.jpg)
+![](https://i.ormos.uk/1f/27/1f27676db53e6377c7bea60c1928a2cb4a7e639e774a93e943cdfa4cf2bb357d.jpg)
 
 前回の仙台 GP は惜しくも Best 8 止まりだったが予選ラウンドでの強さは他を圧倒するものがあり、依然としてその勢いは落ちていないと思われる石田格。
 
@@ -171,7 +171,7 @@ render_recovery:
 
 両方ともマリガンから始まる。両方とも色から見ると速攻では無さそうなので一気に勝負が決まるようなことは無いだろう。
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/916.jpg)
+![](https://i.ormos.uk/33/28/33288a11600501247ea4fe489068d094cfda38918a5aae0cb6b8ab4189f25843.jpg)
 
 《くぐつ師/Puppeteer》は《無垢の血/Innocent Blood》で除去されたものの《秘教の盲信者/Mystic Zealot》と《優雅なアンテロープ/Graceful Antelope》で攻める中島、対する石田は《セファリッドの仲介人/Cephalid Broker》でデッキを回すことに専念しながらゆっくりと守りから固めていく。 石田は場に《精神を刻むもの/Mindslicer》が出ると 2 枚の《霊気の噴出/Aether Burst》でブロッカーを排除し《苛性タール/Caustic Tar》を張り、止めは《精神ヘドロ/Mind Sludge》で手札を空にして中島を殴りきった。
 

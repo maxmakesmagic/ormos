@@ -175,7 +175,7 @@ render_recovery:
 
 **Game 1** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gphir03/a987.jpg">&#10;        <i>熊谷 vs. 岡本</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/ce/bb/cebb13feceae779d8e3ca82afe809d06e742123f36b71f3ac5b71d1bbfb5f14d.jpg">&#10;        <i>熊谷 vs. 岡本</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 熊谷先手から始まる 1 ゲーム目。
 

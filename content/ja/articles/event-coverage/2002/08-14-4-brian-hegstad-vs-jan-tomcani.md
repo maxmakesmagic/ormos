@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a922.jpg)　Mini-Colony 四番目の男、Brian Hegstad。ちなみにこの四番目は参加順番である。昨年のアメリカ選手権準優勝の経歴を持つ。対して Jan Tomcani は前年度の世界選手権初日を無敗で突き抜けた男。  
+![](https://i.ormos.uk/df/c6/dfc68ce4810bc9d3e0f87b962b1b42c211ad9ee2a31a3a3ed45d1bac5dd87d05.jpg)　Mini-Colony 四番目の男、Brian Hegstad。ちなみにこの四番目は参加順番である。昨年のアメリカ選手権準優勝の経歴を持つ。対して Jan Tomcani は前年度の世界選手権初日を無敗で突き抜けた男。  
  　Brian が緑赤白の変形ステロ、Jan は青緑の変形 Deep Dog。
 
 ### Game 1
@@ -73,7 +73,7 @@ render_recovery:
 
 　だが、Brian にも隠しもった一打が。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a921.jpg)*Brian Hegstad*　ブロック宣言前に犬の能力を起動する。  
+![](https://i.ormos.uk/4d/2d/4d2d0cc4a3fa1c11dbd5a85c87be8498cbf154ffe9fff9a8f0c38d2bbb0d0bb7.jpg)*Brian Hegstad*　ブロック宣言前に犬の能力を起動する。  
  　捨てるのは《栄光/Glory(JU)》、３マナをタップし宣言するは緑。Jan の 6 マナ目を封じつつダメージを重ねる絶妙かつ完璧な一打。術の無い Jan のライフが 3 へとごそり。
 
 　返しのターン。既に極楽鳥とエルフを加えれば 7 マナを持つ Brian に対して、Jan も必死の抵抗。手札を二枚余した状態で、雑種犬を召喚する。これで仮に二度起動されようとも、犬の色変えでなんとかブロックは可能となる。
@@ -136,7 +136,7 @@ render_recovery:
 
 　これで二体を止めねばならなくなった Jan。プロテクションの指定は既に二体いる青に決まっているので、二体を用意しなければならない。次の攻撃までに用意は間に合うのだろうか!?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a923.jpg)*Jan Tomcani*　カードを引き、雑種犬を召喚。やりよる、まずは第一関門突破。だが、もう一体を場に送れなければ水泡にしておじゃん。
+![](https://i.ormos.uk/76/58/7658f23dd5ad0993bc806d7c5ffae6b69e569cc6262fca2ee5010869e14bb667.jpg)*Jan Tomcani*　カードを引き、雑種犬を召喚。やりよる、まずは第一関門突破。だが、もう一体を場に送れなければ水泡にしておじゃん。
 
 　Brian は自分のターン、他に選択肢が無いことを確認してから、マナをタップし青を宣言する。全軍突撃！
 
@@ -171,7 +171,7 @@ render_recovery:
 
 　現状で、Brian の場には土地が 5 枚。内一枚だけが白マナを。もし、これで残りの手札なり、引いてきた土地から白マナが出てしまったりすると、栄光が青と緑両方のプロテクションを宣言可能で、手も脚も出ないまま残りライフを削られてしまう。
 
-![Aquamoeba](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aquamoeba)
+![Aquamoeba](https://i.ormos.uk/83/36/8336d5b10c98a9c7d8de1152b00700bfbc16fcd49fc21cf96b8212d0765eb7c9.jpg)
 
 　だが、もし白マナが一つであれば、犬一体、もしくは青緑それぞれ二体を用意できれば、逆にトークンが Brian の全生命力をのこそぎ。ごそっと。
 

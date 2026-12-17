@@ -56,7 +56,7 @@ Nel turno successivo uno [Squadron Hawk](https://web.archive.org/web/20110731000
 
 Rocco Di Cola
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/qf-santopadre.jpg"></div>&#10;&#10;			<div><i>Marco Santopadre</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/e0/7c/e07cb5299c4d4f06a160d801fc8d0a2484b09892ab265d0545f2f1997821ce29.jpg"></div>&#10;&#10;			<div><i>Marco Santopadre</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Sideboard
 
@@ -81,7 +81,7 @@ Questa volta sarà Marco ad aprire le ostilità, ed entrambi i giocatori cominci
 
 Mattia Montanari 2 – 1 Marco Santopadre
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/qf-montanari.jpg"></div>&#10;&#10;			<div><i>Mattia Montanari</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/55/41/5541aff4257242dfdb1fd35cbb5a158194c49825d3c60d5579875638bd3ed3ba.jpg"></div>&#10;&#10;			<div><i>Mattia Montanari</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game 4
 

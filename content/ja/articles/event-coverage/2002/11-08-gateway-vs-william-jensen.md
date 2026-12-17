@@ -44,7 +44,7 @@ archive_source:
   sha256: 064fa7fdd6d585de12e4d8c985ead8ff3ba843bdce3ec072787dbea85794d026
 render_recovery: []
 ---
-![Dragon Roost](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Roost)
+![Dragon Roost](https://i.ormos.uk/7d/ad/7dada845b94eceb3b307c74334e97399f02caef6219031f44e37a01ed8be8d7d.jpg)
 
 　*「･･･またHueyさんすかぁ」*
 

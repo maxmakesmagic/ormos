@@ -429,7 +429,7 @@ render_recovery:
   - Voyager Staff
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r12_aakj.jpg">&#10;      <i>浅原と鍛冶による注目の一戦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/33/3f/333f8e76d7dfdcad72aa00051973a54baffc9631b42c5a3e78d201ead4ad3cee.jpg">&#10;      <i>浅原と鍛冶による注目の一戦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 浅原　「今大会初のフィーチャリングですよ」
 

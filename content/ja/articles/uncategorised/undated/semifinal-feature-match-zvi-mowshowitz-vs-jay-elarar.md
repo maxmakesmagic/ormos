@@ -53,7 +53,7 @@ archive_source:
   sha256: 9a81ba278bdfce2f4948b7f7e9a8d3f3a43fa44e2f89bb33743c1e7332a8c6d5
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/MASTERSBAR01/541.jpg)*Jay Elarar*
+![](https://i.ormos.uk/71/ed/71ed30c7c0eec05f10d5c97762ec9259ff9e77fe72cdee3fa7c50baaf8725bd6.jpg)*Jay Elarar*
 
 **Game 1**
 
@@ -73,7 +73,7 @@ render_recovery: []
 
 **Game 2**
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/MASTERSBAR01/539.jpg)*Zvi Mowshowitz vs. Jay Elarar*
+![](https://i.ormos.uk/13/a8/13a877c48eea14d930148560fdc8a4a5f85bedde903c78ac163dbff475f5b998.jpg)*Zvi Mowshowitz vs. Jay Elarar*
 
 　Zvi はノーランドの初手を勿論マリガンする。 　どころか、再びのマリガン。先手で５枚スタート。これは、序盤でのマナブースト用カードを必死とする Zvi のデッキには極度の負担を強いる事は間違いない。
 
@@ -86,7 +86,7 @@ render_recovery: []
  　Mongoose 二号　Zvi 14　Scorching Lava Zvi 12  
  　フルアタックで Zvi 6 Gitsu Fire (3) Zvi 3
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/MASTERSBAR01/544.jpg)*Zvi Mowshowitz*
+![](https://i.ormos.uk/8d/69/8d69b33e27d20401a7d093e4b2d3620fa806b1e122ca1908a1fb25eaa7f30edb.jpg)*Zvi Mowshowitz*
 
 　そしてようやく張られた Collective Restraint は Rage の前にあまりにも無力。
 

@@ -1180,7 +1180,7 @@ render_recovery:
 
 ### 2003 ProTour Venice Final Standing
 
-![](http://www.wizards.com/sideboard/images/ptven03/761.jpg)**1\. Osyp Lebedowicz (USA) -WR Cycling  
+![](https://i.ormos.uk/16/4a/164a04cabe0a3f3911405ca1e459f46fcb22d0886980123bf926e3a095f9c6dc.jpg)**1\. Osyp Lebedowicz (USA) -WR Cycling  
  2. Tomi Walamies (Finland) -MonoRed Goblin  
  3. Jordan Berkowitz (USA) -RG Beast  
  4. William Jensen (USA) -WG Vegetation  

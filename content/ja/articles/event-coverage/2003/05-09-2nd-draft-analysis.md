@@ -117,7 +117,7 @@ render_recovery:
 
 下にいたVerdenが青赤ということは、つまり逆順となる2パック目では池田の欲しいカードがことごとく上家にせきとめられてしまうことになる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a901.jpg)*Krempelsと池田は終始友好的なドラフトを展開***池田**：逆まわりだけは我慢のときでしたね。とくに、開封したパックにあまりに何も無くて泣けました。
+![](https://i.ormos.uk/9f/45/9f4567ff4e2e37cb88a8fbef1ec4f0dd30ee9c049c62edc112bc0bb22a366686.jpg)*Krempelsと池田は終始友好的なドラフトを展開***池田**：逆まわりだけは我慢のときでしたね。とくに、開封したパックにあまりに何も無くて泣けました。
 
 **1st Pick**：《毒噴きブラッカス/[Venomspout Brackus](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venomspout+Brackus)》  
 **2nd Pick**：《うつろう爆発/[Erratic Explosion](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion)》  

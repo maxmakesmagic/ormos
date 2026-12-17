@@ -333,7 +333,7 @@ render_recovery:
   - Undermine
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a576.jpg)　長く厳しい 18 ラウンドの激闘。選ばれし八名の勇士。YMG の誇る世界の頭脳、David Humpherys 、現在博士課程終了記念で世界一周の最中。対するは三度アイルランド選手権を制している John Larkin。  
+![](https://i.ormos.uk/4e/4a/4e4a0aa24baaa19e8d920d6f1d2d664865953c568048eb5d6b7ee9f23740020a.jpg)　長く厳しい 18 ラウンドの激闘。選ばれし八名の勇士。YMG の誇る世界の頭脳、David Humpherys 、現在博士課程終了記念で世界一周の最中。対するは三度アイルランド選手権を制している John Larkin。  
  　同じサイカトグ同士の対決。
 
 **Game 1** 
@@ -398,7 +398,7 @@ render_recovery:
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a566.jpg">&#10;        <i>John Larkin</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/a1/c4/a1c42f5bbb464e7c90eea6d88e1900d0cdff36888a6cfa2c35101ed03206a627.jpg">&#10;        <i>John Larkin</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　David が始めて召喚した使い魔は、チェイナーにより余りにも短い生涯を。  
  　返しで　David がメインで願いを撃てば、John もメインで嘘か真か。この一枚が中々厳しい五枚を。
@@ -423,7 +423,7 @@ render_recovery:
 
 **Game 3** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a567.jpg">&#10;        <i>Dave Humpherys</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/98/be/98be4026bdb61194ebb9113e3317a428739994d023188ced3c7f2750e685a69a.jpg">&#10;        <i>Dave Humpherys</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　静寂の中、二人のシャッフルが続く。二戦目のよう土地事故は、それだけでゲームが終わってしまう。それだけは。
 

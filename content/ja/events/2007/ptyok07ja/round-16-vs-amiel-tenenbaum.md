@@ -195,7 +195,7 @@ render_recovery:
   - Brine Elemental
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R16_Morita.jpg">&#10;      <i>悲願達成なるか、森田</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ad/8e/ad8e646bd2d7eb25dcd38f9d0fb4b8a019fd3aab7cb3ca05d7184b54d5869971.jpg">&#10;      <i>悲願達成なるか、森田</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ついに、二日間にわたったプロツアーの予選ラウンドも最終戦。すでに、日本人としては、三田村がトップ8入りを決めているが、残り何人の日本人がトップ8に入れるかは、このラウンドの結果次第という事になった。そして、フィーチャリングエリアには、このラウンドにトップ8入りをかける4敗ラインの日本人3人が呼ばれることになった。
 
@@ -221,7 +221,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R16_Amiel.jpg">&#10;      <i>アミエル・テネンバウム</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/39/6d/396dc67165e55c5271e22f548784b675116552606ff34a87e4331539a6523d75.jpg">&#10;      <i>アミエル・テネンバウム</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 2ターン目に《裂け目翼の雲間を泳ぐもの/Riftwing Cloudskate》、3ターン目に《祖先の幻視》と順々に待機する森田。一方のAmielは、黙々と《戦慄艦の浅瀬》の上にカウンターを貯めていく。
 
@@ -245,7 +245,7 @@ Amielは叫びながら、ライブラリーに手をかけた。しかし、そ
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R16_Morita2.jpg">&#10;      <i>森田とテネンバウムの死闘は第三ゲームへともつれこんだ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/7d/42/7d42a3fc0aaf4f701d0d2895b1c96bbe48c8fdeb5273e97ccb8bfe419042254d.jpg">&#10;      <i>森田とテネンバウムの死闘は第三ゲームへともつれこんだ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ここで、IDを主張するAmielだったが、森田はゲームを続ける。
 

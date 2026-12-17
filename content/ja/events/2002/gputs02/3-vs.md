@@ -125,7 +125,7 @@ render_recovery:
 
 ### Game 1
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gputs02/989.jpg">&#10;        <i>藤田憲一</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/99/fb/99fb6f8ed20fd3f102416e4ad42e2eaa71e20f94770de8520f02700a667814ea.jpg">&#10;        <i>藤田憲一</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 ゲームを始めてみると、結局 2 人のデッキはあまり強く無く、コモンのみが充実している藤枝側が序盤から中盤を押さえ込み、普段の練習相手である藤田相手だからこそ、藤田お得意のブラフ変異をすぐさま看破し、場をがっちり固めたところで《戦慄の葬送歌/Dirge of Dread》を撃ち、一気にゲームエンド。
 
@@ -145,7 +145,7 @@ render_recovery:
 
 ### Game 3
 
-<table><tbody><tr><td><img src="https://www.wizards.com/sideboard/images/gputs02/988.jpg"><i>藤枝勇</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/01/5f/015f9af36bc2a7999f2d49cb544b4b368056d38f2abddb5e286e9e79f7001a7a.jpg"><i>藤枝勇</i></td></tr></tbody></table>
 
 再び 2/2 軍勢の並べあいから始まり、《暴食するゾンビ/Gluttonous Zombie》を出すことが出来た藤枝が、試合の主導権を奪う。
 

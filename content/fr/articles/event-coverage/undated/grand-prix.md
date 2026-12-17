@@ -51,7 +51,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td><div><img alt="Magic: the Gathering Grand Prix" src="http://www.wizards.com/grandprix/images/NEW_GP.jpg"></div>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><div><img alt="Magic: the Gathering Grand Prix" src="https://i.ormos.uk/41/ec/41eca202de4e516b06754ce34fd4d4dcf551260fd3dedaf603f6585fafc3bbf2.jpg"></div>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 * * *
 

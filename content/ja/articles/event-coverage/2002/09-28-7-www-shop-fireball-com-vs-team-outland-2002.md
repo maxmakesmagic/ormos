@@ -44,7 +44,7 @@ archive_source:
   sha256: 4c98a9e6e45475accfb722fa450f8e9bfd6f090ad2abfa9d9f4165d7646ffe11
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a881.jpg)*Team Outland 2002 vs. [www.shop-fireball.com](http://www.shop-fireball.com/)***Fireball**  
+![](https://i.ormos.uk/d1/fc/d1fcede4195c8208d2214f86d9bd0c5d14a0e895b53687578eaf11ece98ee9a8.jpg)*Team Outland 2002 vs. [www.shop-fireball.com](http://www.shop-fireball.com/)***Fireball**  
  A:岡本尋(RG)  
  B:池田剛(UW)  
  C:信下淳(BG+u)
@@ -74,7 +74,7 @@ render_recovery: []
 
 ...と信下は語っているわけなのだが、はたして実際のマッチ運びも彼の予言どおりとなるのだった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a895.jpg)*(左から)Nicolai Herzog , Eivind Nitter , Lovre Crnobori***■Table A:**  
+![](https://i.ormos.uk/f7/27/f727381e31df224319ff6bb5e532b6863092eace06529a65973fc17f1f31042d.jpg)*(左から)Nicolai Herzog , Eivind Nitter , Lovre Crnobori***■Table A:**  
 **岡本尋 vs. Nicolai Herzog**
 
 **Game 1**
@@ -138,7 +138,7 @@ Lovre はもう勝ったようなつもりで意気揚々と《修道士》で�
 
 　ここでLovre 《渦巻く砂嵐/[Swirling Sandstorm](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swirling+Sandstorm)》をトップデッキ!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a896.jpg)*[www.shop-fireball.com](http://www.shop-fireball.com/)*　思わぬ落とし穴。青白系のデッキがこのカードをタッチするというパターンは結構あるわけなのだが、それにしても実に効果的な一発だった。
+![](https://i.ormos.uk/7b/c7/7bc76fda5d91f028262e5f8e3981914fbd028d2ff077a10d5b94fb9b23628e04.jpg)*[www.shop-fireball.com](http://www.shop-fireball.com/)*　思わぬ落とし穴。青白系のデッキがこのカードをタッチするというパターンは結構あるわけなのだが、それにしても実に効果的な一発だった。
 
 　文字通りに場はリセットされ、その後、お互いにクリーチャーを展開するものの睨み合いともいうべき展開となってしまうのだった。そうなると、ライフが火力の射程圏内まで落ち込んでしまっている信下に残された時間はない...。  
  　  

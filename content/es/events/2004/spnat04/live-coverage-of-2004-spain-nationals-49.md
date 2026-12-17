@@ -55,7 +55,7 @@ render_recovery: []
 ---
 David llega aquí tras un par de días compensados: su azul blanca de control le hizo llegar con 12 puntos al final de las 6 rondas de Standard, y un 5-1 en los dos drafts le ha llevado a estos ansiados cuartos. Mientras, la roja negra de control salida de los afamados laboratorios de Ferran y Javier Espejo reportó al veterano catalán 13 puntos, los mismos que necesitó en el draft para hacer su cuarto top 8 en un Nacional. 
 
-![](http://www.wizards.com/sideboard/images/spnat04/qf1_1.jpg)
+![](https://i.ormos.uk/ef/a7/efa71c0f2fa741a70076d7ca5d7f3d1fd7c831375c87dd5eec3613ea78dda7d0.jpg)
 
 Tras varios minutos de barajar intensamente sus mazos, la tirada de un dado amablemente prestado decide que David será el primero en jugar. Ambos jugadores se quedan con sus manos iniciales de 7 cartas. Tras los primeros turnos de draw-go, David es el primero en reaccionar, sacrificando dos Playas para buscarse dos islas y jugar una Sed de Conocimiento, descartándose de una Baratija del Caminante. Su cuarta tierra es un Templo de la Diosa Falsa (!). Ferran baja una Ciudadela, e intenta jugar un Simulacro, que es Condescendido. A David sólo le gusta una de las dos, otra Playa que le viene muy bien para activar su Templo. Ferran intenta jugar un Susurro Nocturno, que se encuentra una Fuga de Maná. David no roba más tierras, pero Ferran no aplica demasiada presión, únicamente ciclando una *Torment*a de Estrellas. pero su siguiente jugada es un Pasolento que no es contrarrestado, aunque no dura mucho al jugar David su segunda llanura y una Ira de Dios. Ferran insiste con otro Pasolento, aún con cinco cartas (no muy útiles) en la mano, pero David lo Condescende de dos. 
 

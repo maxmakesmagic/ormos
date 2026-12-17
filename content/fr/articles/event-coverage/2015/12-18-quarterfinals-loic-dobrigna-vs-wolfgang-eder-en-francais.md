@@ -44,7 +44,7 @@ archive_source:
   sha256: 648b9716bb077ee9da8a78a440a84e662fa62c1fefcf2e7f3c8ad1614aba0d7d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/371.JPG)
+![](https://i.ormos.uk/83/20/8320f0a69f2ea0a791ef44bb80094c59bf685d43e460dc7eb84402efaf01ea78.jpg)
 
 Et au autre Français de plus dans le top 4 !
 

@@ -60,7 +60,7 @@ Günther - 0 Massaro - 1
 
 ### 2º Game
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpsp02/930.jpg)*Gunther tries to peak at the other tables while Massaro shuffles.*Nesse jogo Günther começa mais rápido, usando um Estudo Cuidadoso no primeiro turno, que faz ele descartar uma Deep Analysis e um Basking Rootwalla, que entra em jogo graças à loucura.  
+![](https://i.ormos.uk/18/e4/18e48d55a558b8c7c4fdfc971952b7432d36ac9b634aedbe0958b8783ff730ae.jpg)*Gunther tries to peak at the other tables while Massaro shuffles.*Nesse jogo Günther começa mais rápido, usando um Estudo Cuidadoso no primeiro turno, que faz ele descartar uma Deep Analysis e um Basking Rootwalla, que entra em jogo graças à loucura.  
  Massaro baixa sua primeira carta apenas no 3º turno - um Meddling Mage, que nomeia Deep Analysis.
 
 No próximo turno do Günther ele continua a atacar com o Rootwalla, e baixa um Wild Mongrel e uma Aquameba para se juntarem ao Rootwalla.

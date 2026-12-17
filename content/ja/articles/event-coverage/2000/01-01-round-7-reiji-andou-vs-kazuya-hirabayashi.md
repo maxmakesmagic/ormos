@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/949.jpg)
+![](https://i.ormos.uk/a3/37/a337639b3e825d97eabd778f41cbb52408f40404b87a62a3b7641cfbf316d85d.jpg)
 
 安藤玲二には一つの悩みがあった  
  それは Featuer Match に全く勝てないことだった、 3 年前の日本選手権で行われた兄弟対決に勝って以来 1 勝しかしてないらしい。  
@@ -60,7 +60,7 @@ render_recovery:
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/948.jpg)
+![](https://i.ormos.uk/1e/8d/1e8dc2a8618a52b04a7ac81e730aac85b86af31460e3531d1ec3544778b2bb6d.jpg)
 
 先手は安藤マリガン無し、後手は平林こちらもマリガン無し。  
  先に動いたのは平林 2 ターン目に《 Werebear ／ 熊人間 》をだしマナ加速を開始、  
@@ -78,7 +78,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/947.jpg)
+![](https://i.ormos.uk/ef/8d/ef8d5deb6efa713bcc26255b2930f80fef0a3ebd1e0ef44345dda3a434a821e9.jpg)
 
 双方ともマリガンは無く順調な滑り出しが予想される。  
  平林は Game 1 と変わらず 2 ターン目に《 Werebear / 熊人間 》をキャスト。  

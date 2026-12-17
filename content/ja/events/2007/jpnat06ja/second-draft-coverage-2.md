@@ -461,7 +461,7 @@ render_recovery:
   - Swamp
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/Saitou_Draft2.jpg">&#10;      <i>斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/40/aa/40aab4f7094954164296c495f1d0600948d25d46df99c281d8a6e2e9575b3da9.jpg">&#10;      <i>斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 斎藤 友晴の、この日本選手権にかける意気込みは相当なものがある。
 
@@ -572,7 +572,7 @@ render_recovery:
 
 **■第3パック：コールドスナップ** 
 
-![](https://www.wizards.com/sideboard/images/jpnat06/Saitou_Draft.jpg)
+![](https://i.ormos.uk/c2/d2/c2d2e05fa3cc361556ba8207490aea68fe902f1852b06ed22c527f4f512a0d4c.jpg)
 
 **初手　《ロノムの大男/Ronom Hulk》**  
  他の候補　《ボリアルのケンタウルス/Boreal Centaur》  

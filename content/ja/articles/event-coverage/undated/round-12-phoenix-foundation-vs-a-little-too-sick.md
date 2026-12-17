@@ -37,7 +37,7 @@ archive_source:
   sha256: 7509e4b53dea371e3acea7b50adfa7df10be433d6edd5a6b6e7e955c8572b96d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a807.jpg)
+![](https://i.ormos.uk/52/22/5222fac0b78a2ae9ad81234e58820d7a01ba5f7b21cb700aa1ed72daaad60cd0.jpg)
 
 Phoenix Foundation  
  Player A:Marco Blume  
@@ -66,7 +66,7 @@ Cornelisse の先手でゲームは開始。
 
 Budde 1 - 0 Cornelissen
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a808.jpg)
+![](https://i.ormos.uk/cb/db/cbdbb814b51630f889d29caf8b57c3da89cee5294c4428672068833e986b4ea4.jpg)
 
 ### Game 2
 

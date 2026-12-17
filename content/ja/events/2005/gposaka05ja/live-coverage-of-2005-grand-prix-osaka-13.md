@@ -171,7 +171,7 @@ render_recovery:
  　  
  　そして、その MO の中で、普段同じクランに在籍するものや、調整をするプレイヤー同士でチームを組み、リアルのグランプリへ一緒に参加しようとする動きが見られるようになった。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/feat3_1.jpg">&#10;      <i>Uhawwwwwwwwwwokwwwwwwwwww、左から安藤、内藤、鹿田</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/2f/db/2fdb6bb9067f01f88474be59933468061198b1d51b83014f49d87acff5da548d.jpg">&#10;      <i>Uhawwwwwwwwwwokwwwwwwwwww、左から安藤、内藤、鹿田</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　そんな、普段はインターネットによって連絡を取り合っている彼らが作ったチームが Uhawwwwwwwwwwokwwwwwwwwww(以下ok)。  
  　鹿田と内藤が大阪在住で、安藤が東京在住。リアルワールドでの距離があるこのチームだが、彼らはネットによって毎日コミュニケーションをとっている者同士である。
@@ -214,7 +214,7 @@ render_recovery:
 
 **内藤 1 - 1 甲斐** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/feat3_2.jpg">&#10;      <i>kkb、左から久保田、甲斐、坂東</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/63/31/633199836482d0b396be14d50476e18a3edc29af62346ff47075b8ace519c417.jpg">&#10;      <i>kkb、左から久保田、甲斐、坂東</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 さて、 B 卓の 2 本目が終わったところで他を見ると、鹿田(白青)と久保田(赤黒)の対決は、鹿田の《曇り鏡のメロク/Meloku the Clouded Mirror》パワーによって一気に押し切り 2 - 0 で ok の一歩リード。
 

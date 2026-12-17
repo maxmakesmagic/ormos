@@ -293,7 +293,7 @@ render_recovery:
   - Transcendence
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a454.jpg)
+![](https://i.ormos.uk/e9/a2/e9a262a5afa9a4e7564d2c752f1526966d1f9eb47c7892d610719871fa57a08d.jpg)
 
 　初めての世界選手権 Top 8 。初めての世界選手権ファイナリスト。ここまで来れば初めての世界王者を望むなというのが酷。日本のファンの期待を一身に受け、「ラストエンペラー」岡本尋が世界制覇に向けて最後の試合に臨む。
 

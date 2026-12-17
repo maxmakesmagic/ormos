@@ -59,7 +59,7 @@ C'est un record cette année, il y a 3 représentantes du beau sexe qualifiée !
 
 ### Marina Miori
 
-![](https://www.wizards.com/sideboard/images/frnat04/feat5_1.jpg)
+![](https://i.ormos.uk/3b/4b/3b4bb1c5b8a66fdf31125fc99a911620d0ae8d4175291418b80681fd541fd1d1.jpg)
 
 Elle s'est qualifiée en faisant 4e au CR PACA en jouant une version d'affinity assez contrôle avec beaucoup de bleu, c'était avant la « folie ravager ». Nous la connaissions déjà pour ses qualifications à des Pro Tour mais elle n'avait jamais fait de championnat de France avant, elle est donc très contente et fière d'être là.  
  Elle a connu ce jeu par un copain lorsqu'elle était en vacances. Elle jouait simplement pour le fun à cette époque. Puis elle s'est installée à Paris, à côté d'une boutique, ce qui lui a donné envie de mieux jouer. Son premier tournoi est la preview Odyssée. A ce tournoi elle jouait atog atog mais avait laissé son argousin mystique en réserve, depuis elle s'est bien améliorée !  
@@ -67,7 +67,7 @@ Elle s'est qualifiée en faisant 4e au CR PACA en jouant une version d'affinity 
 
 ### Delphine Griffe
 
-![](https://www.wizards.com/sideboard/images/frnat04/feat5_2.jpg)
+![](https://i.ormos.uk/82/7b/827b80f5b6e59efb27a402cecad7bb2e18b2565fc706b74dd33160a91803c2ac.jpg)
 
 C'est à la base une joueuse d'échec, mais également de beaucoup d'autres jeux de stratégie. Il y a 4 ans, lorsqu'elle est arrivée à la fac de Reims, elle a rencontré un important nombre de joueurs qui lui ont appris. Au début, elle a trouvé assez dur d'être la seule fille dans un univers de garçons. Bien qu'elle y soit un peu habituée en raison des tournois d'échecs, elle trouvait cet univers très macho. Un certain nombre de joueurs n'aiment pas du tout perdre contre des filles, et se sentent même humilié quand ça arrive. Mais elle a vite découvert qu'il y a aussi le phénomène inverse : certains joueurs sont très contents de joueur contre une fille, parce que ça n'arrive pas souvent et qu'une présence féminine n'est pas de trop dans ce monde ! Finalement elle a décidé de ne s'intéresser qu'aux non-macho et s'est aperçut que ça faisait quand même un bon pool de joueurs ! Elle a maintenant un vrai groupe de test (qui sont aussi des amis) avec de bons coachs.  
  Elle n'aurait jamais pensé être un jour au championnat de France mais grâce à son bon résultat au CR Champagne Ardenne elle y est ! Elle aussi est très contente d'être là évidemment. En plus elle a affronté Olivier Ruel en deuxième ronde, ce qui lui a fait très plaisir.

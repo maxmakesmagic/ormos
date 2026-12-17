@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/940.JPG)
+![](https://i.ormos.uk/5a/48/5a48cf18fa1b149e32ac420ae7d65c74b4e9b9039091b17630c6e01c3738f8a0.jpg)
 
 　World Championship Finalist vs. USA National Team Member。  
  　日本では滅多に観られない好カードが組まれたものだ。
@@ -68,7 +68,7 @@ render_recovery:
 　これを Hegstad《 Counterspell / 対抗呪文 》、Alex ピッチ《 Force of Will 》 ( Remove 《 Man-o･-War / 大クラゲ 》 ) 、Hegstad ピッチ 《 Force of Will 》 ( Remove 《 Counterspell / 対抗呪文 》 )というカウンター合戦の末に Hegstad がカウンターに成功する。  
  　ここで波に乗れたのか、返しのターンで Hegstad か《 Exploration / 踏査 》をトップデッキし、強力なドローエンジンを完成させた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/939.JPG)
+![](https://i.ormos.uk/b7/9f/b79f296c4b254b8456f56232ddcd54e53dffd10b24f3459a4aae216dd1dcbed7.jpg)
 
 　Alex は《 Raven Familiar / ワタリガラスの使い魔 》をキャストし、そこにはなんと 2 枚目の《 Aluren / 魔の魅惑 》が有ったのだった！ 《 Spike Feeder / スパイクの飼育係 》を場に出し Alex エンド。
 
@@ -82,7 +82,7 @@ Alex 1 - 0 Hegstad
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/938.JPG)
+![](https://i.ormos.uk/b8/10/b810d82e76f836dff82a3dd7b35f60a69f0a9e72ae483a22f88b77b9883f81f8.jpg)
 
 　Hegstad Alex 両者共に序盤は《 Brainstorm / 渦まく知識 》や《 Accumulated Knowledge / 蓄積した知識 》で引いてはエンド引いてはエンドを繰り返す。  
  　Alex アップキープに《 Vampiric Tutor / 吸血の教示者 》で《 Raven Familiar / ワタリガラスの使い魔 》。ここでコンボパーツの核を手に入れる。  

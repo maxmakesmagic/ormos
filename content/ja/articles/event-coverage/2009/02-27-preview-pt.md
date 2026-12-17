@@ -270,7 +270,7 @@ render_recovery:
 </div>
 </section>
 
-![Shriekmaw](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shriekmaw)
+![Shriekmaw](https://i.ormos.uk/5f/38/5f38fa50ea4b5be0e49cb5d7de77a33887262f0e21041236ec6cb8abebc44704.jpg)
 
 **川崎**　「高橋君が妖精王の名に恥じない、1デュエルも落とさない完全勝利したデックレシピですね。たしかに、非常に特徴的なレシピですね」
 

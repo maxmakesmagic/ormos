@@ -207,7 +207,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok07/SF1_Wafo-Tapa.jpg"><br><i>ギヨーム・ワフォ＝タパ</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6d/e0/6de0cf3a52a00eb062939c2ef456c8d0b546be9f07b68fc9c6524b2af76d265c.jpg"><br><i>ギヨーム・ワフォ＝タパ</i></td></tr></tbody></table>
 
 青黒対決。このマッチアップは今大会あらゆる場所で起こり、そして多数の引き分けを生み出してきた。つまりスイスラウンドにおいて、引き分けは「青黒ゾーン」への突入を意味し、青黒に弱いデッキを使っているプレイヤーは「どうせ引き分けるなら投了すべき」とまで言われる様だった。
 
@@ -250,7 +250,7 @@ Wafo-Tapaは《消えない賛歌》は受けたものの、《神秘の指導�
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok07/SF1_Herberholz_Wafo-Tapa.jpg"><br><i>ギヨーム vs. マーク</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/49/6f/496f1f4ab84c36e444ab34cfda6c8ac6d113d1f84310b79d8bc4a6992f63e962.jpg"><br><i>ギヨーム vs. マーク</i></td></tr></tbody></table>
 
 Herberholzがテイクマリガン。一方初手をキープしたWafo-Tapaだったが、両者土地が序盤に停止してしまう。だがWafo-Tapaは《戦慄艦の浅瀬》でマナを伸ばしている。
 
@@ -274,7 +274,7 @@ Wafo-Tapaはタイミングを見計らいながら《アカデミーの廃墟�
 
 Game 3 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok07/SF1_Herberholz.jpg"><br><i>マーク・ハーバーホルツ</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4b/5a/4b5a0ddda68b5fa1208069e23ba884eb672daf67d8d26a49f8133edf0b7cebdf.jpg"><br><i>マーク・ハーバーホルツ</i></td></tr></tbody></table>
 
 Herberholzがまたもマリガン。今回は互いに順調にマナを伸ばし、４ターン目に《入念な考慮》を打ち合う展開。Herberholzは先ほど辛酸を嘗めさせられた《トリスケラバス》を《根絶/Extirpate》する。
 

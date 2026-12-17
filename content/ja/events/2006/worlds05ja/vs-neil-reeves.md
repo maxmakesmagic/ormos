@@ -629,7 +629,7 @@ render_recovery:
   - Stone-Seeder Hierophant
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/team_oiso.jpg">&#10;      <i>大礒 正嗣(広島)</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/2b/1a/2b1a1b9e1f09798ae4b85ee5d030f200eca5b0f6cf5628d7c48404e4343045ce.jpg">&#10;      <i>大礒 正嗣(広島)</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 日本チームのエースの大礒。今回の国別対抗戦において、ピック部門で一番の活躍をした大礒正嗣が決勝戦の舞台に上がる。
 
@@ -651,7 +651,7 @@ Neilのプレイングはとにかく遅い。最近活躍する日本人プレ�
 
 **Reeves 1-0 大礒** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/team_reeves.jpg">&#10;      <i>Neil Reeves(アメリカ)</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/df/02/df02532740e4a0a330567ecdcfb746fac3ca765eb64e2886ef6db290dfbeedff.jpg">&#10;      <i>Neil Reeves(アメリカ)</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 

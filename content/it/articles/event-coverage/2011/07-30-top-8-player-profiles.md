@@ -44,7 +44,7 @@ archive_source:
   sha256: df53640a0004917ba5527a3914eb3348a857e80a7d9f47224589a3919b06a220
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/profiles-dal-farra.jpg)**Nome:** Gionata   
+![](https://i.ormos.uk/d9/0c/d90c33b08dcdd87610279ae7052ceec00051fd1a081e04b48ab8da5016dddb06.jpg)**Nome:** Gionata   
 **Cognome:** Dal Farra   
 **Età:** 34   
 **Professione:** Commerciante   
@@ -61,7 +61,7 @@ render_recovery: []
 **Eventuali Piazzamenti di Prestigio:** 1 PT Top8, 1 GP Top8   
 **Migliore Carta di *M12*:**[Berseker](https://web.archive.org/web/20110730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=220277)  
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/profiles-calvetto.jpg)**Nome:** Marcello   
+![](https://i.ormos.uk/15/58/1558bf17ad022e0e093bba59892cceb4e2f712790293a97ee5d07f8604ada45e.jpg)**Nome:** Marcello   
 **Cognome:** Calvetto   
 **Età:** 19   
 **Professione:** Studente   
@@ -79,7 +79,7 @@ render_recovery: []
 **Migliore Carta di *M12*:**[Overrun](https://web.archive.org/web/20110730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun)  
     
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/profiles-cortesi.jpg)**Nome:** Luca   
+![](https://i.ormos.uk/1e/dc/1edccd37ac1b284071ec525f8d6a71477ad3ea430f2e02c820796794914b351d.jpg)**Nome:** Luca   
 **Cognome:** Cortesi   
 **Età:** 19   
 **Professione:** Praticante in uno studio tecnico   
@@ -97,7 +97,7 @@ render_recovery: []
 **Migliore Carta di *M12*:**[Pyroclasm](https://web.archive.org/web/20110730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)  
     
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/profiles-santopadre.jpg)**Nome:** Marco   
+![](https://i.ormos.uk/e0/54/e0546b79561124573e4e323d29ab679cc9c7f58b1b0294937860e6e984cd01a7.jpg)**Nome:** Marco   
 **Cognome:** Santopadre   
 **Età:** 26   
 **Professione:** Studente   
@@ -115,7 +115,7 @@ render_recovery: []
 **Migliore Carta di *M12*:**[Titano Primitivo](https://web.archive.org/web/20110730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titano+Primitivo)  
     
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/profiles-santinelli.jpg)**Nome:** Enrico   
+![](https://i.ormos.uk/15/da/15da5090402e9d09bfe3b26337e4cd876856e362e09886aebb2f974dab9e60ad.jpg)**Nome:** Enrico   
 **Cognome:** Santinelli   
 **Età:** 21   
 **Professione:** Bomberteam Pro   
@@ -133,7 +133,7 @@ render_recovery: []
 **Migliore Carta di *M12*:**[Goblin Fireslinger](https://web.archive.org/web/20110730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Fireslinger)  
     
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/profiles-montanari.jpg)**Nome:** Mattia   
+![](https://i.ormos.uk/d3/4a/d34a262a8fad88e40e5ec86322837acced382614ad7432ddb322287272986bb5.jpg)**Nome:** Mattia   
 **Cognome:** Montanari   
 **Età:** 24   
 **Professione:** Assistente al montaggio cinematografico   
@@ -151,7 +151,7 @@ render_recovery: []
 **Migliore Carta di *M12*:**[Tritona Mesmerica](https://web.archive.org/web/20110730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=+220106)  
     
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/profiles-bartollini.jpg)**Nome:** Jacopo   
+![](https://i.ormos.uk/dc/06/dc06a7cc0101de21bfba7764127ce4a9b3df8b6d2bea0f29127ff3b9dd998c57.jpg)**Nome:** Jacopo   
 **Cognome:** Bartolini   
 **Età:** 25   
 **Professione:** Studente   
@@ -169,7 +169,7 @@ render_recovery: []
 **Migliore Carta di *M12*:**[Gigadrowse](https://web.archive.org/web/20110730000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse)  
     
 
-![](http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/profiles-moscato.jpg)**Nome:** Adriano "Il Nano"   
+![](https://i.ormos.uk/df/88/df88be7272c5588ecfc5cf6eb4639776269e4943b7a9e62d503add3e7c265831.jpg)**Nome:** Adriano "Il Nano"   
 **Cognome:** Moscato   
 **Età:** 15   
 **Professione:** Studente   

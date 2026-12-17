@@ -83,7 +83,7 @@ render_recovery:
 
 ### ■Returning Legend
 
-![](http://www.wizards.com/sideboard/images/jpnat02/959.jpg)
+![](https://i.ormos.uk/03/b5/03b58e551b6f46735ca390b50de3913503e989d9faf3ad49625101abb066b696.jpg)
 
 《サイカトグ》が猛威を振るった一日であったわけだが、この日一番の観衆を集めたフューチャーマッチは二人の Legend 同士による《対立/Opposition》対決であった。
 

@@ -189,7 +189,7 @@ render_recovery:
   - Ghastly Demise
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a839.jpg">&#10;        <i>[Courtney's Boys] Gary Wise,Neil Reeves,Maher Robert</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/8a/f6/8af67568d3d65c72a6632a6bc76954585caf253d0cd3c18a66729f67afb91c57.jpg">&#10;        <i>[Courtney's Boys] Gary Wise,Neil Reeves,Maher Robert</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **\[Courtney's Boys\]**  
  A:Gary Wise  
@@ -249,7 +249,7 @@ render_recovery:
  　  
  　**Gary Wise 0 - Wolfman Steven 1**
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a838.jpg">&#10;        <i>[2020] Wolfman Steven ,Rood David,Pollock,Elijah A</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/bf/89/bf893faabe11d4f04c1a74301de9e3763e4e57acc67ed838b01a881a14324ed8.jpg">&#10;        <i>[2020] Wolfman Steven ,Rood David,Pollock,Elijah A</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **■Table C**  
  **Gary Wise vs Wolfman Steven**

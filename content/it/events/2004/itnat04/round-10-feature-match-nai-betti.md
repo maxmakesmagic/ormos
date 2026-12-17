@@ -75,7 +75,7 @@ render_recovery:
   - Oxidize
   occurrences: 32
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm13_1.jpg)
+![](https://i.ormos.uk/35/a3/35a32e9de05a9569a5be10ce7bcffbae3f7a2abb3f4d2fa7100abd95ed806dac.jpg)
 
 Ricomincia il constructed, e si scontrano l'alessandrino Nai e il bolognese Betti, entrambi a 7-2. Enrico gioca un Elf&Nail, Alessandro si oppone con Affinity.
 
@@ -91,7 +91,7 @@ Alex la mostra, il suo avversario è di parola e si va alla terza con sedici min
 
 Nai 1-1 Betti
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm13_2.jpg)
+![](https://i.ormos.uk/6b/53/6b538d3396ad83eaa611b7b613d5866bda7e2bb071cc9f3482025ad29281a6f9.jpg)
 
 Enrico decide di partire nella terza, ma il dio del Mulligan si accanisce contro di lui e riparte con 6. Alex parte nuovamente con terra-clamp, rispondendo all'analoga entrata di Enrico, che comincia a costruire il mana con una Rampant Growth. Il bolognese, invece è inchiodato ad una terra, mette una seconda clamp e passa, Enrico spara Oxidize su landa e mette un muro, Alex si inchioda a 0 mana e il suo avversario abusa della Skullclamp, Ossidando anche la seguende Seat of the Synod, proseguendo nella sua opera facendo Triskelion al turno 4 e attaccando il turno dopo, sempre con Alex fermo a zero terre. Vernal Bloom per Enrico, ancora niente terra per il bolognese: come da copione subito dopo Tooth&Nail che arriva e con esso la stretta di mano del bolognese che sancisce la fine del match.
 

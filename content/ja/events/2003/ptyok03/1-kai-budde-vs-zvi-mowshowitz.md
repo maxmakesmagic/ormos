@@ -181,7 +181,7 @@ render_recovery:
   - Anurid Murkdiver
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a970.jpg"><br><i>Brainburstご意見番対決</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c9/7f/c97ffc94b2f5c644296858a4f65703fbe3b24240de023accc9190aee4a13f500.jpg"><br><i>Brainburstご意見番対決</i></td></tr></tbody></table>
 
 説明も要らないであろう超有名プロプレイヤー 2 人が初戦から相まみえることになった。こういう対決が毎ラウンド繰り広げられるのもプロツアーの醍醐味である。
 
@@ -197,7 +197,7 @@ Zvi は返すターンで 《詮索好きなゴブリン/Nosy Goblin》を生贄
 
 ここで Zvi は引いてきた《火花鍛冶/Sparksmith》を召喚。もともとデッキに除去の乏しい Kai はこれに対処できず...《針撃ちゴルナ/Needleshot Gourna》を出し場のクリーチャーで攻撃を仕掛けライフを削りにかかる。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a969.jpg"><br><i>ダイエット大成功のZvi Mowshowitz</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b4/d1/b4d19b3dce220b6d2ca3921f960abc726360250448e6d9385f75f14d22ee0390.jpg"><br><i>ダイエット大成功のZvi Mowshowitz</i></td></tr></tbody></table>
 
 しかし Zvi はこれに対して《死を刻む僧院長/Deathmark Prelate》と《ゴブリンのそり乗り/Goblin Sledder》を召喚し 2 点火力となった《火花鍛冶》と《死を刻む僧院長》がKai の場を掃除していく。
 
@@ -211,7 +211,7 @@ Kai は手札のクリーチャーをどんどん場に送り出しこれに対�
 
 しかし何とか 5 ターン目に 4 枚目の土地を引いた Kai はサイドインしていた《共生するエルフ/Symbiotic Elf》エルフを召喚し場を立て直してほっと一息。変異同士が相打ちになり《ゴブリンの闘士》＋《ゴブリンの穴ぐら/Goblin Burrows》で《共生するエルフ》もトークンに変化。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a968.jpg"><br><i>帝王Kai Budde</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6e/e7/6ee74e92fbaf83eb6f048570c56b1874873dfef86d04a51045260b782335a9be.jpg"><br><i>帝王Kai Budde</i></td></tr></tbody></table>
 
 場の状態は  
  Kai;土地 4 枚+トークン 2 体  

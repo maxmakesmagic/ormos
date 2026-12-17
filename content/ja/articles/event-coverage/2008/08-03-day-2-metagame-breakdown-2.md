@@ -64,7 +64,7 @@ render_recovery: []
 
 **キスキン**
 
-![Ajani Goldmane](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani+Goldmane)
+![Ajani Goldmane](https://i.ormos.uk/ef/b1/efb1d86d3740ca9fde052540a8ba027bc37c44c3061cee80209af882ff3203ac.jpg)
 
 事前情報から最大勢力候補として噂され、結果的にもその隆盛をフェアリーと分け合う形で2日目の半分を占めることになった。その基本的なコンセプトとしては、《幽体の行列/[Spectral Procession](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession)》、《雲山羊のレインジャー/[Cloudgoat Ranger](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger)》によるトークンの展開を《鏡編み/[Mirrorweave](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave)》とロード（プラス修正を与えるクリーチャー）でバックアップするデッキだ。この環境のメタゲームを語る上で常に槍玉に上げられるデッキタイプなので、《静月の騎兵/[Stillmoon Cavalier](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stillmoon+Cavalier)》や《黄金のたてがみのアジャニ/[Ajani Goldmane](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Goldmane)》による同系勝負を意識した構成が多く見られた。当然なことではあるが他のデッキからも強く意識されており、《魂を吹き消すもの/[Soul Snuffers](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Snuffers)》、《炎渦竜巻/[Firespout](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firespout)》、《雷雲のシャーマン/[Thundercloud Shaman](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundercloud+Shaman)》、《神聖なる埋葬/[Hallowed Burial](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hallowed+Burial)》等による対策がされているためメタゲーム上は不利な印象は受けたが、それを跳ね除けるほどの力を持っていることはこの人数が証明している。
 
@@ -80,7 +80,7 @@ render_recovery: []
 
 リセットスペルが豊富なためキスキンには有利な一面を見せるが、動きがとても大振りなおかげでフェアリーに対しては《雲打ち/[Cloudthresher](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudthresher)》と《その場しのぎの人形/[Makeshift Mannequin](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Makeshift+Mannequin)》によるピンポイント戦略しか残されていないため不利とされている。しかし、GPのような大規模トーナメントにおいてはメタゲーム外のデッキとマッチアップされることも考慮して、カードパワーの高いデッキを選択することは唯それだけでメリットとなる。
 
-![Stonybrook Banneret](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stonybrook+Banneret)
+![Stonybrook Banneret](https://i.ormos.uk/c9/68/c9684bb4864ea5b9f45b31bf53aff7ecd33f9a9fa1bda8f7bee88488f0f57dfe.jpg)
 
 **ウィザード**
 
@@ -122,7 +122,7 @@ GP直前の週のGPTで一般的になったデッキタイプ。《包囲の搭
 
 「親和エルフ」という名前で親しまれており、《遺産のドルイド/[Heritage Druid](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heritage+Druid)》と《エルフの行列/[Elvish Promenade](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Promenade)》による大量マナによる展開を狙うデッキ。キスキンに対する対策がそのまま効いてしまう為向かい風を受けているものの、爆発力には凄まじいものがあり、メタの２大巨頭にはスピードで勝っている。先ほどからの紹介でお気づきの方も多いとは思うが、スピードを得るために捨てているものがあるのだ。その「カード単体の力と安定性」は長いラウンドのGPではとても重要なファクターだ。デッキを作るとき、使うときにはそのバランスにも注意してみて欲しい。
 
-![Leaf-Crowned Elder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leaf-Crowned+Elder)
+![Leaf-Crowned Elder](https://i.ormos.uk/9c/ed/9cedbe919e8b36094121ed4eb52b540ae1c11db059c180199c6dc0c32c67b4f4.jpg)
 
 **多色シャーマン**
 

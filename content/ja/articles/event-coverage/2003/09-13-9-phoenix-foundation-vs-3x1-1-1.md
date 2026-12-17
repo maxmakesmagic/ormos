@@ -110,7 +110,7 @@ render_recovery: []
 **A:Marco Blume vs Schneider**  
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a847.jpg)　大量のクリーチャーを並べに並べた Schneider だが、Marco が擁するたった一枚のエンチャントの前に苦悶の表情を浮かべていた。
+![](https://i.ormos.uk/d9/dd/d9dd2bb3d4d6801cf628d60809f00eb64330135184c94d9e9c67b8a869ff7a93.jpg)　大量のクリーチャーを並べに並べた Schneider だが、Marco が擁するたった一枚のエンチャントの前に苦悶の表情を浮かべていた。
 
 　《ケンタウルスの庭園/[Centaur Garden](https://web.archive.org/web/20030913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Garden)》  
  　  

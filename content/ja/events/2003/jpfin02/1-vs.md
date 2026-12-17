@@ -423,7 +423,7 @@ render_recovery:
 
 　
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpfin02/996.jpg"><br><i>木下</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1e/51/1e51441442776676fd6af0b0fbba9ba3321d283997b9244e95c95e0e26f2a980.jpg"><br><i>木下</i></td></tr></tbody></table>
 
 先手木下が、山、森から《野生の雑種犬/Wild Mongrel》、後手廣澤が同じく、山、森《稲妻の裂け目/Lightning Rift》を展開。
 
@@ -434,7 +434,7 @@ render_recovery:
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpfin02/997.jpg"><br><i>廣澤</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/13/98/1398ceb8cee0e9c6c53bfaaaab1c5aa5d878bf452e88752bdf60ff95abe3eb8f.jpg"><br><i>廣澤</i></td></tr></tbody></table>
 
 　クリーチャーデッキ対メタクリーチャーデッキ。  
  　語るまでもない相性の悪さを木下は覆せるのか？

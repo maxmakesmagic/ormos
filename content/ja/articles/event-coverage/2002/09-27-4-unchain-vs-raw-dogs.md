@@ -44,7 +44,7 @@ archive_source:
   sha256: a50acb4e19a8c3644137c7e5604249bdfead74fb57fb3f21df99aae383d1b933
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a933.jpg)**Unchain**  
+![](https://i.ormos.uk/a9/e5/a9e5f22eee4e56a85e1e8a33b5aa1dbb5b78fe2b3508cac08a9cdfe7205e99ef.jpg)**Unchain**  
  A:藤枝勇（RG）  
  B:藤田憲一(UB)  
  C:真木孝一郎(UW)
@@ -73,7 +73,7 @@ render_recovery: []
 
 　ともあれ、Raw Dogs と Unchain というカードそれ自体にはフューチャーされてしかるべき魅力があるわけだから、彼らの奮闘に期待したいものだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a930.jpg)*元祖イイ男」Brian Hacker***■Table A**  
+![](https://i.ormos.uk/a8/4a/a84a055db0bfefacfbe573a84670470ecb90d593d800e79a3d80b4ec3ea7e918.jpg)*元祖イイ男」Brian Hacker***■Table A**  
 **藤枝勇 vs. Brian Hacker**
 
 　チーム紹介の記事でも触れたことだが、このチームは"Unchain"。すなわち藤枝勇のためのチームなのである。プロツアー・ボストンは藤枝にとってデビュー戦であり、一方の Brian Hacker にしてみれば復帰戦ということになるわけで、なんとも興味深い対比といえるだろう。
@@ -101,7 +101,7 @@ render_recovery: []
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a931.jpg)*'Unchain'こと藤枝勇*　今度は《墓所を歩くもの/[Crypt Creeper](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Creeper)》に《巣立つインプ/[Fledgling Imp](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fledgling+Imp)》と最序盤から順調に戦線を構築していく Hacker。しかし、藤枝勇の怒涛の勢いは止まらない。
+![](https://i.ormos.uk/78/a9/78a9d7be79078e71ba31e19a05b32a83259f3627709efc728eed3b07b8383dbb.jpg)*'Unchain'こと藤枝勇*　今度は《墓所を歩くもの/[Crypt Creeper](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Creeper)》に《巣立つインプ/[Fledgling Imp](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fledgling+Imp)》と最序盤から順調に戦線を構築していく Hacker。しかし、藤枝勇の怒涛の勢いは止まらない。
 
 　《虚無魔道士の代言者/[Nullmage Advocate](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Advocate)》。そして、それに続くのが《幻影のケンタウロス/[Phantom Centaur](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phantom+Centaur)》!!!
 
@@ -127,7 +127,7 @@ render_recovery: []
 
 　そんなこんなで青黒の藤田と青白のTsangとによるマッチがチームとしての勝敗を左右することとなったわけだが、一戦目は藤田憲一のやりたい放題そのものだった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a932.jpg)*Raw Dogs*　そう、最速で展開される《苦痛をもたらす者/[Painbringer](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painbringer)》と《屍肉ワーム/[Carrion Wurm](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm)》が、文字通りにTsangをズタズタにしたのである。Tsang のデッキは青白という構成上、対戦相手のシステムクリーチャーには干渉しづらく、同時に自陣の重要なシステムクリーチャーをピンポイントで除去されてしまうと非常につらい。そして、《苦痛をもたらす者》が睨みをきかせることによって《屍肉ワーム》は実質的アンブロッカブル、ないし死なないクリーチャーとして大暴れというわけだった。
+![](https://i.ormos.uk/4d/f0/4df04c2a251e46afa7551bcbaed092dbf8092eee8eb41960e32e71776608dcb0.jpg)*Raw Dogs*　そう、最速で展開される《苦痛をもたらす者/[Painbringer](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painbringer)》と《屍肉ワーム/[Carrion Wurm](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm)》が、文字通りにTsangをズタズタにしたのである。Tsang のデッキは青白という構成上、対戦相手のシステムクリーチャーには干渉しづらく、同時に自陣の重要なシステムクリーチャーをピンポイントで除去されてしまうと非常につらい。そして、《苦痛をもたらす者》が睨みをきかせることによって《屍肉ワーム》は実質的アンブロッカブル、ないし死なないクリーチャーとして大暴れというわけだった。
 
 　しかし、続く 2 戦目と 3 戦目にはその肝心のところで《苦痛をもたらす者/[Painbringer](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painbringer)》も《屍肉ワーム/[Carrion Wurm](https://web.archive.org/web/20020927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm)》もまったく引いてくることができない。
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: 32ec49028e0eca00b5662053af877739d9944ba6410cafa3d3a020326df08c15
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/spnat04/fm6_1.jpg)
+![](https://i.ormos.uk/4d/3b/4d3bb734c94680bb175e87e1ba9806fbf7d6da89e36078574a68c242d8383fb3.jpg)
 
 Empieza la última ronda de Standard con 4 jugadores imbatidos, Antonio Vila, Adriano Rohner, y los dos del Feature: Raúl Pérez y Germán Francisco (con 13 puntos ambos)
 
@@ -73,7 +73,7 @@ Germán hace mulligan de nuevo, quedándose la de seis con una sola tierra (un C
 
 1 a 1 y quedan 20 minutos de ronda
 
-![](https://www.wizards.com/sideboard/images/spnat04/fm6_2.jpg)
+![](https://i.ormos.uk/a7/39/a73990ad20465d399b4455f41ef1b9dd657dc931edfe9b166f09f4e4213d6386.jpg)
 
 Raúl toma precauciones a la hora de barajar, tanto su mazo como el de su oponente y decide arriesgar quedándose la mano inicial de 7. En su primer turno baja una Baratija del Caminante, y Germán juega tierra y Jarra. Raúl piensa y acaba Oxidando la tierra de Germán, dando turno sin tierra que jugar. Germán reemplaza su tierra por un Nexo, y juega una Esfera, y Raúl vuelve a pasar turno, guardando un maná para Oxidar el Devastador que juega Germán. Pero este tiene más cosas que jugar: un Ranácaro, un Discípulo y un Blindaje, que amenazan con acabar con Raúl antes de que robe su segunda tierra. En el primer turno en que pega, Germán hace 9 daños a su oponente, pero en el segundo Raúl Oxida el Blindaje. Pero las dos ráfagas de su rival y el Discípulo acaban con él igualmente, aún atrancado con una tierra y su baratija...
 

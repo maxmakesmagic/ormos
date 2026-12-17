@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r16_okamoto.jpg)*ラストエンペラー岡本 尋*
+![](https://i.ormos.uk/3b/42/3b4269e119a05f7fa0b85c03a5a8a5ce8fcb31c32e61c3b97d33f86dc857f3f6.jpg)*ラストエンペラー岡本 尋*
 
 １０勝４敗２分けという成績の二人には、ベスト８に進出する可能性は残されていないが、残りすべてに勝利するとベスト１６に入る事ができる。２００３世界選手権で準優勝した**岡本 尋**（愛知）と２００４世界選手権で６位だった**Terry Soh**(マレーシア)の熱い試合だ。
 
@@ -118,7 +118,7 @@ Sohが《嘘か真か/[Fact or Fiction](https://web.archive.org/web/200512020000
 
 Sohはアップキープに《永遠のドラゴン/[Eternal Dragon](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon)》を回収し、《陰謀団式療法/[Cabal Therapy](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)》を岡本に向けてキャストする。指定は先ほど確認した《ウルザの激怒/[Urza's Rage](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage)》で、岡本の手札は《火+氷/[Fire](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire)+[Ice](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ice)》と《金属モックス/[Chrome Mox](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)》２枚という寂しい状態になる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r16_soh.jpg)*Terry Soh*
+![](https://i.ormos.uk/16/4f/164fae5fd1e4cbc23c3c9da78166984ef46909376359c7fa3420142a8d11d4b8.jpg)*Terry Soh*
 
 そして、Sohが次のターンに《永遠のドラゴン/[Eternal Dragon](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Dragon)》をキャストしたところで時間切れ。岡本のターンを１とした延長追加５ターンに入る。一本取られている岡本は勝利しても引き分けにしかならないが、既に２回の引き分けをしているために、ここで３回目の引き分けをすると１回勝利した分のポイントを手に入れることとなる。
 

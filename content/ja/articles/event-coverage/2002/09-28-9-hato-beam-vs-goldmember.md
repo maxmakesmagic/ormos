@@ -44,7 +44,7 @@ archive_source:
   sha256: ad16c1d6d2ba029fe76fcf90c3057e998ca2ce981974a61aff7c99f1656968cd
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a846.jpg)*Hato Beam vs. Goldmember***Hato Beam**  
+![](https://i.ormos.uk/c0/8d/c08db9b6e1fe8a31c20a870e515a7dc54d668a250f0404634061b81493de54de.jpg)*Hato Beam vs. Goldmember***Hato Beam**  
  A:桧垣貴生(UW+g)  
  B:大磯正嗣(RB+u)  
  C:上野一樹(RG)
@@ -66,7 +66,7 @@ Rade といえば《森を護る者/[Sylvan Safekeeper](https://web.archive.org/
 
 ドラフトでは後手に回ってしまった Goldmember としては、とりあえず《司令官イーシャ/[Commander Eesha](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commander+Eesha)》+《栄光/[Glory](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory)》デッキである Olle Rade が勝利することが大前提。その上で Osterberg と Karlssen が「鬼まわり」することに期待する...といったところだろうか。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a845.jpg)*(左から)桧垣貴生、大磯正嗣、上野一樹*
+![](https://i.ormos.uk/c4/35/c4353236265aee52db6e1a27fea5f15fd35a1720f482d02211a344165e84a987.jpg)*(左から)桧垣貴生、大磯正嗣、上野一樹*
 
 **■Table:B**  
 **大磯正嗣 vs. Olle Rade**
@@ -97,7 +97,7 @@ Rade といえば《森を護る者/[Sylvan Safekeeper](https://web.archive.org/
 
 ただ、そのときの大磯のハンド内容は実に充実したものだった。そう、《モルグの窃盗/[Morgue Theft](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morgue+Theft)》、《燃えさしの火弾/[Ember Shot](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Shot)》、《グレイブディガー/[Gravedigger](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger)》、《取り憑かれたエイヴン/[Possessed Aven](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Aven)》、《ゾンビの暗殺者/[Zombie Assassin](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Assassin)》といったカードたちがひしめいていたのである。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a844.jpg)*Olle Rade(中央)率いる Goldmember*結局、除去しても除去しても《取り憑かれたエイヴン/[Possessed Aven](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Aven)》と《屍肉ワーム/[Carrion Wurm](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm)》が戻ってくるという状態になってしまい、みるみるうちに Rade のライフは減少していった。そして、大磯はなんとも残酷なカードでとどめをさすのである。
+![](https://i.ormos.uk/50/a0/50a0cf76bba80b33c89873a71d45ce8708618a60cd1605adaf1c0555fa1f8430.jpg)*Olle Rade(中央)率いる Goldmember*結局、除去しても除去しても《取り憑かれたエイヴン/[Possessed Aven](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Aven)》と《屍肉ワーム/[Carrion Wurm](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Wurm)》が戻ってくるという状態になってしまい、みるみるうちに Rade のライフは減少していった。そして、大磯はなんとも残酷なカードでとどめをさすのである。
 
 《ネズミの饗宴/[Rats' Feast](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rats%27+Feast)》!!
 

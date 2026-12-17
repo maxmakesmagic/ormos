@@ -44,7 +44,7 @@ archive_source:
   sha256: 2270dd079709fc127c452d680da890fcdfeb7e6b5b8df1802a39e58678ea3e21
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration//sideboard/images/worlds07/PoY.jpg) 2005年度受賞の津村 健志(広島)と2006年度受賞の八十岡 翔太(神奈川)。チーム戦においてトリオを組んだ仲間たちが次々と栄光のタイトルを獲得していったことが、23歳の若者の心に火をつけた。
+![](https://i.ormos.uk/01/a0/01a02b1ff39cbd5682085f1080c8c947d296aebf7c077809fbb8da3eb4cc72ab.jpg) 2005年度受賞の津村 健志(広島)と2006年度受賞の八十岡 翔太(神奈川)。チーム戦においてトリオを組んだ仲間たちが次々と栄光のタイトルを獲得していったことが、23歳の若者の心に火をつけた。
 
 **斎藤**　「この2007年は、最初から自分がPOY(※Player of the Year)になるんだって、シーズンがはじまる前から決めていました。一緒にプロツアーで戦った仲間にできて、自分にできないことはないだろうって」
 

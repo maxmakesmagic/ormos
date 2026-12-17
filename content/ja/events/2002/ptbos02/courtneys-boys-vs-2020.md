@@ -1605,7 +1605,7 @@ render_recovery:
   - Web of Inertia
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a777.jpg">&#10;        <i>Courtney's Boys</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/e5/96/e5969371b7ebe89c36e91af5cff9143c6c67402cc23b2975a73723c627d5a0c1.jpg">&#10;        <i>Courtney's Boys</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **\[Courtney's Boys\]**  
  A:Gary Wise  
@@ -1657,7 +1657,7 @@ render_recovery:
 **■Table:B**  
  **Neil Reeves vs. David Rood** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a778.jpg">&#10;        <i>ダークホース、2020</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/ca/71/ca710fdfccef0187f2c42c777b29cb9bdc6aae5c0737799042a61cb0b887a0d4.jpg">&#10;        <i>ダークホース、2020</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　はっきり言って、2020 というチームはダークホースそのものだ。そんな中にあって、カナダ選手権 Top 8 入賞という戦歴を誇っている David Rood はエース格と考えてさしつかえないだろう。《栄光/Glory》が印象的な素晴らしい青白デッキをドラフトした Rood にとって、このマッチアップは必勝を課されたものだった。しかしながら、テクニカルな青黒を縦横無尽にあやつる Reeves を前に苦戦を強いられ、スコアカウントは 1-1 となっていた。
 
@@ -1671,7 +1671,7 @@ render_recovery:
 
 　《エイヴンの魚捕り/Aven Fisher》までが航空戦力に加わってしまうにおよんで、Reeves は手札に温存していた...というか《避難/Shelter》のにおいを感じてなかなか打てずじまいという状態だった《病的な飢え/Morbid Hunger》をプレイせざるを得なくなった。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a784.jpg">&#10;        <i>準決勝 Courtney's Boys vs. 2020</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/c5/5d/c55d574576e285fd63c1f05f0b61ba5e7052966f007ed456d426748271fadb2f.jpg">&#10;        <i>準決勝 Courtney's Boys vs. 2020</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　...そして、これはやはり《避難/Shelter》されてしまう。  
  　さらに、ここでキャントリップの1 ドローをめくった David Rood はここで「YES!!!」と雄叫びをあげた。そう、とどめとなる一枚へとアクセスするキーがライブラリーのトップに眠っていたのだ。

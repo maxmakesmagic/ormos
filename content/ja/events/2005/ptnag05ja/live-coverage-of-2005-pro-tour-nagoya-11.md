@@ -287,7 +287,7 @@ render_recovery:
 ---
 プレビューでも取り上げられた通り、フランス、オランダ、日本は現在のプロ・マジックにおける三大勢力といわれる国々である。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jd2.jpg">&#10;      <i>第1ロチェスター24番ポッド</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/2e/0a/2e0ad88dbfaedb636c5f3261077a8bb12d809cc4b595b75ed365af09df5713ee.jpg">&#10;      <i>第1ロチェスター24番ポッド</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 この第24ポッドは、フランスの**Olivier Ruel**とオランダの**Jelger Wiegersma**という強豪に、日本の**大澤 拓也**と**栗栖 崇**が挑むという図式である。
 

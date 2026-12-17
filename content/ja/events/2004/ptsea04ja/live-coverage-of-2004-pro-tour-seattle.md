@@ -285,7 +285,7 @@ render_recovery:
   - Cackling Imp
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptsea04/fm8_1.jpg)
+![](https://i.ormos.uk/99/4a/994abfd2b6b59ece5b636900a6765f3d994728e41c3247e9f73651636f4abdc3.jpg)
 
 **S.A.I.**  
  **Player A**:志村 一郎 UB  
@@ -357,7 +357,7 @@ T1：《電結の働き手/Arcbound Worker》
 
 有田が素晴らしいビートダウンを果たしてくれた頃、志村は3本目の真っ最中で、2体の《水銀のビヒモス/Quicksilver Behemoth》展開から攻勢にでているところだった。なんとかクリーチャーの頭数をそろえたことでAtenも総崩れにはならなかったが、《鉄ムカデ/Ferropede》だけはどうにもならない様子だ。
 
-![](https://www.wizards.com/sideboard/images/ptsea04/fm8_2.jpg)
+![](https://i.ormos.uk/eb/01/eb017c1de5de400a20755ddfb904af4f7f090b067a043963b1fbcc2df6563e00.jpg)
 
 しかし、《溶鉱炉の脈動/Pulse of the Forge》が2枚入っているAtenのデッキだから、ライフレースはいついかなるときにひっくり返ってしまうやもしれぬ状態だ。双方がこれまた1点クロックである《大笑いのインプ/Cackling Imp》を場に追加し、状況はさらに緊迫する。
 

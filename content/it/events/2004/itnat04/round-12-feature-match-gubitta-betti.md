@@ -73,7 +73,7 @@ render_recovery:
   - Pyrite Spellbomb
   occurrences: 31
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm19_1.jpg)
+![](https://i.ormos.uk/8a/ff/8aff279f4d4502d16f8c62b38c302a50de759aca8f79dd9d6840b0f6875e16ae.jpg)
 
 Per giocarsi l'accesso al Top8 c'è un derby Emiliano tra il parmigiano Gubitta, detto "Gubi", e il bolognese Betti. Il curriculum dei due è molto diverso, per Gubitta si tratta dell'exploit più grande della carriera, Alex ha dalla sua una decina di partecipazioni ai Pro Tour. Ora si giocano l'ultimo turno in un mirror-match di affinity.
 
@@ -81,7 +81,7 @@ Alex vince il dado e decide di partire. Chiama un mulligan dopo aver pensato qua
 
 Gubitta 1-0 Betti
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm19_2.jpg)
+![](https://i.ormos.uk/ae/f5/aef559530137bd9d244c39682b5a860b0dac0292f23d8274df0386a843597adf.jpg)
 
 Entrambi tengono la mano e partono con terra-Worker. Alex nel suo secondo turno mette il primo Arcbound Ravager del match e aggiunge Frogmite al party, ben imitato dal parmigiano che fa seconda landa, Ravager e Worker. Poi, per Alex, Sfera cromatica e Thoughtcast per poi mettere una seconda Ranella e, sempre fermo a quota due terre, cedere la mano. Gubitta dal canto suo, fa pure lui Thoughtcast, anche se due volte, facendo poi Glimmervoid e Detonate sulla Vault of the Whispers di Alex. Ma il bolognese pesca la seconda Darksteel Citadel e droppa un Myr Enforcer per la serie: a terra non si passa. Gubi stappa e dopo aver giocato la quarta terra, mette una spellbomb e la sacrifica oer pescare, trovando finalmente una Skullclamp ed equippando la Frogmite. Tocca di nuovo ad Alex, sempre inchiodato a due mana incolori, che pesca la Skullclamp e lascia sul campo un Worker, per trovare una Great Furnace e una nuova Frogmite, subito equippata. Il board vede andarsene il gubittesco Worker, che fa Ranella-Enforcer-Enforcer e continua a pescare come un matto sacrificando le creature deboli e portando il Ravager fino al 4/4. Anche Alex immola una Ranella per pescare due carte, trovando a sua volta il secondo Enforcer e proseguendo a sfruttare la morsa per ingrossare il Ravager e pescare. Arriva pure un Thoughtcast, a cui segue Pyrite Spellbomb e il "passo" del bolognese. Il primo omino nero della partita arriva infine a Gubitta, che ricomincia ad abusare di Skullclamp, trovando pure il secondo. Due Discepoli e dieci artefatti in campo per Gubitta, Alex realizza che per lui è game over.
 

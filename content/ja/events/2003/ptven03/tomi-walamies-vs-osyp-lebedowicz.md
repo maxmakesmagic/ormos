@@ -510,7 +510,7 @@ Lebedowicz もひたすらに土地を引き続けるが、それでも最低限
 
 -Sideboarding
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/a763.jpg"><br><i>余裕？</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/fa/24/fa24b354111afb40f4203fc104516ce8fe6e461878c3437cf8ac4f4e14ee5ecb.jpg"><br><i>余裕？</i></td></tr></tbody></table>
 
 Walamies  
  in  
@@ -561,7 +561,7 @@ Lebedowicz
 序盤用のゴブリンが豊富なものの《山》が 1 枚の Walamies はマリガン。  
  Lebedowicz も公平に 1 マリガン。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/a761.jpg"><br><i>Yep!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/50/b6/50b65c94051dbc37287fc4b77cac9f650f56962f31aa9633230cfc5b172d8031.jpg"><br><i>Yep!</i></td></tr></tbody></table>
 
 《スカークの探鉱者》スタートの Walamies 、淡々と《ゴブリンの穴ぐら/Goblin Burrows》でパンプして殴り続ける。
 

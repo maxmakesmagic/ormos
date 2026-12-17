@@ -182,7 +182,7 @@ render_recovery:
 
 そう、互いに今大会の優勝候補にあるチームが、このラウンド 4 で対戦する事になったのだ。では本日のハイライトとなるであろう一戦を追ってみよう。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/feat5_1.jpg">&#10;      <i> AABeam、左から 上野 一樹、大礒 正嗣、浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/30/6d/306d44cca5c6d384e8afec1eca3e89f5ef2e55f288c57e6408d4c669317f0305.jpg">&#10;      <i> AABeam、左から 上野 一樹、大礒 正嗣、浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **AAbeam**  
  Player A : 浅原 晃  
@@ -211,7 +211,7 @@ render_recovery:
 
 　ゲームを長引かせてこっちのペースに持ち込まないといけないのが森田のデッキであるが、勝負に出る為のカードを引かず、場を膠着させるだけに。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/feat5_2.jpg">&#10;      <i> PS2、左から黒田 正城、森 勝洋、森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/08/a7/08a7fd59d1b2a63bb3b8beb2fe20776a075a4878d463f0a4d22d64626daaf32f.jpg">&#10;      <i> PS2、左から黒田 正城、森 勝洋、森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　そこへ上野、《血の儀式/Blood Rites》を設置し、更にクリーチャーを並べてターンエンドを繰り返す。そして、森田がやっとの事で引いた《昇る星、珠眼/Jugan, the Rising Star》を土地フルタップで出したところへ、上野が森田へ一気に切りかかる。
 

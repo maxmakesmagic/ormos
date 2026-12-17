@@ -81,7 +81,7 @@ render_recovery:
 ---
 Guillaume Wafo-Tapa est considéré comme l'un des meilleurs constructeurs de *decks* mondiaux et ses nouvelles créations suscitent toujours l'intérêt. Nous lui avons donc demandé de nous expliquer son dernier *deck*.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/frnat08/dt_wafotapa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Guillaume Wafo-Tapa</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/94/d2/94d2a4d38f457e38fe93034038ed6f03ad49898081699736d9e2da9fb61ffff5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Guillaume Wafo-Tapa</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Il s'agit d'un jeu contrôle bleu et noir, basé sur un solide mur de contre-sorts, dont Crypic Command (Commandement Cryptique), un moteur de tuteur via Mystical Teaching (Enseignements mystiques) et une importante boîte à outils destinés à maîtriser la partie quelle que soit la situation.
 

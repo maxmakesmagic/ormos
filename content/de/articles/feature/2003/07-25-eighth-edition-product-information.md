@@ -69,11 +69,11 @@ render_recovery: []
   
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/global/images/magic_products_8eSKU_pic1_en.jpg"></td>&#10;<td><b>Die Booster</b><br>Jedes Booster Pack enthält 15 Karten aus der <i>Achten Edition</i> mit zufällig einsortierten schwarzrandigen Premium-Karten.<br></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e5/c1/e5c1312640b97f7d866d64eb1546e37de0277f2a757856d630e0d19f4c38e396.jpg"></td>&#10;<td><b>Die Booster</b><br>Jedes Booster Pack enthält 15 Karten aus der <i>Achten Edition</i> mit zufällig einsortierten schwarzrandigen Premium-Karten.<br></td>&#10;</tr>&#10;</tbody></table>
 
   
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/global/images/magic_products_8eSKU_pic3_en.jpg"></td>&#10;<td><b>Die Themendecks</b><br>Jedes Themendeck enthält ein vorkonstruiertes 40 Karten starkes Deck mit Karten aus der <i> Achten Edition </i> und eine Strategiehilfe wie man mit dem Deck erfolgreich spielt und es mit weiteren Karten verbessert.<br></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/88/32/88320a8ef5340132f2d949fa7a3df040401cd7c211f7ed323f3d4a72349ce08f.jpg"></td>&#10;<td><b>Die Themendecks</b><br>Jedes Themendeck enthält ein vorkonstruiertes 40 Karten starkes Deck mit Karten aus der <i> Achten Edition </i> und eine Strategiehilfe wie man mit dem Deck erfolgreich spielt und es mit weiteren Karten verbessert.<br></td>&#10;</tr>&#10;</tbody></table>
 
 [Zurück zur *Achten Edition* Home Page](https://web.archive.org/web/20050207120125/http://www.wizards.com/default.asp?x=magic/expansion/8e)

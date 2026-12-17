@@ -54,7 +54,7 @@ render_recovery: []
 
 まず、この分類は、青単色と青黒二色の二つを足した数字であることにご留意願いたい。
 
-![Jushi Apprentice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jushi+Apprentice)
+![Jushi Apprentice](https://i.ormos.uk/34/79/347993f36e3eeb033430920c17718a08faf9039cd3b4d25c3141b09be659b67b.jpg)
 
 とにかく、参加者の約２０％が《呪師の弟子／[Jushi Apprentice](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice)》をドローエンジンとした青系コントロールを選択しており、世界選手権のスタンダードメタゲームの最大勢力となった。ちなみに日本でヤソコンと呼ばれるタイプのデックもこのカテゴリーに含まれている。
 
@@ -98,7 +98,7 @@ render_recovery: []
 
 日本人の過半数が選択し、また、選択者全体の過半数を日本人が占めている白緑対立型コントロールデックがこのカテゴリーである。
 
-![Greater Good](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Good)
+![Greater Good](https://i.ormos.uk/43/67/4367d9e8e90536ac8693da668d61ac21b2b358613caea5fceae90e2f6df8304a.jpg)
 
 日本勢の大半がこのデックを選択した背景には、「GP北京への遠征でトッププレイヤーの大半がエクステンデッド中心の調整を行なっていた」事と、「日本国内では都道府県選手権をはじめ、スタンダードが行なわれる土壌があった」事とが見事にコラボレーションされたという事実がある。
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/968.jpg)これまた発表とともに大歓声となった Nick vs. Albertus。  
+![](https://i.ormos.uk/ed/69/ed6990d4459746c3d718db96fcf22e1672c9b51f9c32da927f1635b01a9f1dc0.jpg)これまた発表とともに大歓声となった Nick vs. Albertus。  
  ・・・ともあれ、Nick の大人気ぶりには舌を巻くばかりである。  
  もはや語るまでも無いが、Albertus とは PT Barcelona で Top 8 入賞したあの Albertus Law である。
 
@@ -66,7 +66,7 @@ Mirror Match。
 
 優位を築き上げた Nick は Albertus が [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) どで何とかアドバンテージを稼ぎ出そうとするのに対して一度は [Evasive Action](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evasive+Action) でカウンターし、二度目はレスポンスで [Prophetic Bolt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt) を見舞ったものの、これを通したのだった。これによって Albertus は [Absorb](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb) と [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) という素晴らしい 2 枚のカードを手に入れた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/967.jpg)
+![](https://i.ormos.uk/17/ed/17edcafe9f21e339c6f958adf846fa24ba94587449d053e9afa291dfa2f9a464.jpg)
 
 さらに、[Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) で掘り進んだ次のドローで待望の [Goblin Trenches](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches) を引当てた Albertus はこれをカウンターされぬよう囮の [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) をプレイ。まんまと Nick にこれでカウンターを使わせた。この緩急をつけた巧みなプレイで Alberus Law の [Goblin Trenches](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches) も成就。慌てた Nick は急遽 Token 量産体制となった。
 
@@ -80,7 +80,7 @@ Nick Wong 1-0
 
 Albertus が先攻であったのだが、後手 Nick は Albertus 3 ターン目のアップキープにやはり Ice で青マナをタップ。ブラフか、あるいは単にキャントリップしたいのか・・・。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/966.jpg)Nick の 5 ターン目のエンドに、今度は Albertus が Ice で Nick の青マナを拘束。  
+![](https://i.ormos.uk/d6/6a/d66afe789dab82b15a3a819101ff377ca485502245e6fc26ea58a1a6c2123aaa.jpg)Nick の 5 ターン目のエンドに、今度は Albertus が Ice で Nick の青マナを拘束。  
  続く 6 ターン目にもサイドインした [Lightning Angel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel) をキャストし、Nick の [Exclude](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude) を [Disrupt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupt) でもってカウンターしてみせたのであった。Albertus はさらに [Rakavolver](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakavolver)-Non-Kicker をも召喚。これは Nick の [Urza's Rage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) に即応されてしまったのだが、いかんせん Angel がとまらないことに変わりは無い。
 
 駄目押しの [Goblin Trenches](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches) をも通してみせた Albertus Law が Nick Wong のブロッカーである [Lightning Angel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel) を 2 枚の [Gainsay](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay) でもってカウンターしてみせ、星を取り戻したのだった。
@@ -92,7 +92,7 @@ Albertus Law 1-1
 Nick Wong のマナ基盤が思わしくない序盤となった。  
  Albertus は[Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) を 1 マナ残してキャスト。3 マナしかない Nick にしてみれば [Disrupt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupt) の影に怯えながらのことになってのだろうが、彼はこれを [Absorb](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb)。Albertus は頷くのみであった。その後しばらくは静かなターン進行が続く。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/965.jpg)・・・それにしてもマナの格差は深刻であり、Nick がようやっと 5 マナを用意できた段階で、Albertus は 9 マナにも達していたものであった。Albertus はここで [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)。3 枚のランドと [Goblin Trenches](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches) を手に入れたことで [Urza's Rage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) を逃してしまったのだったが、ここで大量のマナに裏打ちされた [Goblin Trenches](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches) を通し、さらに Nick が [Urza's Rage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) を封じるべく召喚してきた [Meddling Mage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) もカウンターしてみせた。・・・Albertus のハンドにはすでに一枚の [Urza's Rage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) が控えてもいたのである。  
+![](https://i.ormos.uk/c4/60/c460b4c8e052e0f8fd02e4ecf5f844bf6291b0bb8b1d3279f224d032a4cc94cb.jpg)・・・それにしてもマナの格差は深刻であり、Nick がようやっと 5 マナを用意できた段階で、Albertus は 9 マナにも達していたものであった。Albertus はここで [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)。3 枚のランドと [Goblin Trenches](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches) を手に入れたことで [Urza's Rage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) を逃してしまったのだったが、ここで大量のマナに裏打ちされた [Goblin Trenches](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Trenches) を通し、さらに Nick が [Urza's Rage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) を封じるべく召喚してきた [Meddling Mage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) もカウンターしてみせた。・・・Albertus のハンドにはすでに一枚の [Urza's Rage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) が控えてもいたのである。  
  Nick Wong はハンドから 2 体の [Lightning Angel](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel) を召喚してアタック。ささやかな反攻を試みた。
 
 Albertus は Rage Kicker ! をはさんでから 大量のトークン生産を開始。  

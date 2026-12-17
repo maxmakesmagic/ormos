@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r15_mori.jpg)*森 勝洋*
+![](https://i.ormos.uk/59/58/59582a1eb5970b3de0eb8ff7932b781815b5857f8b1c6dfd50713f0a84bdfe2b.jpg)*森 勝洋*
 
 もはやフィーチャリング席の常連となった感のある森であり、椅子の上でのデュエルの回数を畳の上でのデュエルが追い越してしまってもおかしくない勢いだ。現時点で昨日のドラフト６連勝を含む８試合連続で負けなしと絶好調である。
 
@@ -100,7 +100,7 @@ CALに限らず、《壌土からの生命》をアドバンテージエンジ�
 
 **Game 2**
 
-![Hull Breach](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hull+Breach)
+![Hull Breach](https://i.ormos.uk/3f/43/3f439b9d35d81a40be92299ca05996f1b03ac8ed9b9eb9ac8da0269de08655f2.jpg)
 
 さて、ゲーム１からも明らかなように、このマッチアップでキーとなるのは何といってもエクステンデッドの黒を代表する２枚の１マナ手札破壊である。メタの中心であるCALとの戦略のポイントである手札破壊をめぐる攻防に対して森が何の対策も講じていないわけが無く、当然のように必殺カードが炸裂する。
 
@@ -112,7 +112,7 @@ CALに限らず、《壌土からの生命》をアドバンテージエンジ�
 
 森　「かー、ちくしょー！」
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r15_karsten.jpg)*フランク・カーステン*
+![](https://i.ormos.uk/40/71/4071202adba748be531cec81183bae1fd0c0c478802710a3836c5245581be134.jpg)*フランク・カーステン*
 
 そして予想通りの《外殻貫通/[Hull Breach](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hull+Breach)》によって《象牙の仮面》と《金属モックス》が破壊される。刻印したカードも含めて３：１交換だ。まだドローエンジンも獲得していない森にとってこれは手痛いダメージだ。そして、手札が２枚となった森に追い討ちをかけるように、Karstenの手札破壊が突き刺さる。１枚目の《陰謀団式療法/[Cabal Therapy](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Therapy)》（宣言《嘘か真か/[Fact or Fiction](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)》）は森の手札には無かったものの、それによって２枚の手札である《等時の王笏》と《金属モックス》があらわになる。それらは２枚目の《陰謀団式療法》とそのフラッシュバックによってディスカードさせられ、ついには森の手札は０に。
 

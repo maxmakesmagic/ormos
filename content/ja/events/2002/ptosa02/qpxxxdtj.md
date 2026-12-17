@@ -868,7 +868,7 @@ OBC で争われた Pro Tour 大阪のメタゲームは、つきつめれば「
 </div>
 </section>
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a830.jpg)　そして、関西勢が使用した Cycling-Madness は限定構築のスペシャリスト、藤田剛史の手によるものだった。サイドの《全面否定/Fervent Denial》、メインからの《説得/Persuasion》がメタ的にも大ヒットの快心作である。藤田はこのデッキによって初日 7 Round 終了時点での暫定ポールポジションを獲得したわけだから、その判断の精確さが窺い知れようものである。  
+![](https://i.ormos.uk/97/0f/970f6c55ac6097e66df400a85d2f037783a0764549b8ec8d891c90860853fce6.jpg)　そして、関西勢が使用した Cycling-Madness は限定構築のスペシャリスト、藤田剛史の手によるものだった。サイドの《全面否定/Fervent Denial》、メインからの《説得/Persuasion》がメタ的にも大ヒットの快心作である。藤田はこのデッキによって初日 7 Round 終了時点での暫定ポールポジションを獲得したわけだから、その判断の精確さが窺い知れようものである。  
  　ともかく、「ゴジラのチューニングとまったく同じレシピに到達した上で、それをメタった」というわけなのだから、もはや藤田の慧眼は世界的に認められるものとなった。
 
 **Mono Black Control** 
@@ -1216,5 +1216,5 @@ OBC で争われた Pro Tour 大阪のメタゲームは、つきつめれば「
 </div>
 </section>
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a946.jpg)　土曜日にコマを進められなかったプレイヤーといえば、Jon Finkel もそうだった。  
+![](https://i.ormos.uk/bf/88/bf88fbdf665d956402dd0309ee1ac9c070c664dbc06d9b86f17db91ba8d413aa.jpg)　土曜日にコマを進められなかったプレイヤーといえば、Jon Finkel もそうだった。  
  　《踏み荒らし/Overrun》デッキは上位にもたしかに存在したが...、誰もが彼は自分の分身をプレイするだろうと信じて疑わなかったのに。

@@ -239,7 +239,7 @@ render_recovery:
 
 **Game 1**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a893.jpg"><br><i>石田格</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f6/87/f687eee1630ff1208dd7e0105f0da33f24c6f4d54f5a1e83b1eed0aa728e2895.jpg"><br><i>石田格</i></td></tr></tbody></table>
 
 先手石田は 2 ターン目《ゴブリンの裏切り者／Goblin Turncoat》⇒ 3 ターン目《腐れ肺の再生術師／Rotlung Reanimator》といい展開。一方の田中は 3 ターン目に変異をキャスト。返すターンで石田は攻撃した後に《燃えさし魔道ゴブリン/Embermage Goblin》をキャストし...なんとライブラリから 2 体目をもってくる！
 

@@ -1213,7 +1213,7 @@ render_recovery:
 
 ですが爆発力の源だった《嘘か真か/Fact or Fiction》を失い、《野生の雑種犬/Wild Mongrel》の横行する時代となりサイカトグが独壇場だった時代は終わりを告げました。
 
-### ![](http://www.wizards.com/sideboard/images/jpfin02/931.jpg)Finals'02 Final Standing
+### ![](https://i.ormos.uk/ba/34/ba3449ea4f9b2461468d21843fb9583c61704a584af694006a93d2700176c13d.jpg)Finals'02 Final Standing
 
 1.  **中村　修平 （大阪） -MonoBlack Control**
 2.  **桧垣　貴生 （広島） -BRG Reanimate Beatdown**

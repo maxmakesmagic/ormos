@@ -101,7 +101,7 @@ render_recovery:
   - Shrapnel Blast
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/day1wrja.jpg)
+![](https://i.ormos.uk/c7/b3/c7b30b4a34b88835e3a795c33262cc1771d3c596ba97226e94c775a4adff1d84.jpg)
 
 藤田剛史デザインの赤単色デッキにパイロットした黒田正城。彼は239人もの強豪たちの中でたった一人きりの栄誉を勝ち取ることになった。そう、8連勝による初日全勝である。
 

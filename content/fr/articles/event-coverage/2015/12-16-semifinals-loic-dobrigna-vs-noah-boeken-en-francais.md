@@ -45,7 +45,7 @@ archive_source:
 render_recovery:
 - code: damaged_text_encoding
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/395.JPG)Et un Français en moins :(...
+![](https://i.ormos.uk/0b/55/0b553a026bcfdd7f949bc0e87d533dce0203afd15ac4aadfd5a7e196f13a824d.jpg)Et un Français en moins :(...
 
 Voici le résumé de la demi finale entre Loic Dobrigna et Noah Boeken. Les deux joueurs sont assez jeune mais il est vrai que l'on sentait peut être moins de pression chez le Hollandais. Quoique�
 
@@ -53,7 +53,7 @@ Dans la première partie, ce sont les Powder Keg qui auront aidés Loic a gérer
 
 Avant le deuxième duel, pendant que les deux joueurs utilisent leur sideboard, Noah va commencer un petit numéro de trash talking un peu� inutile dans le but de déstabiliser un Loic Dobrigna qui, de toute façon, ne comprend pas beaucoup l'anglais. Bref, le deuxième duel va de toute façon être remporté par Noah qui va tuer Loic à coup de Boa aidés par un Orang Outang qui se débarassait d'un Keg de Loic. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/400.JPG)
+![](https://i.ormos.uk/ac/03/ac03c5090e1da7cd970c92639e41a5b360bdf7e4a5f58b46b4e1a6ea72fbabe6.jpg)
 
 La troisième va être gagnée grâce aux topdeck insolents de Noah qui va par deux fois sortir des Orang Outangs dans des moments difficiles. Loic va être tout au long de la partie sur la défensive, tentant de se prémunir des assauts du Jaguar, du Troll et du Légat de Noah. Le coup final va être porté sur un double Giant Growth sur une des deux créatures attaquantes. 
 

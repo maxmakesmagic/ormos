@@ -231,7 +231,7 @@ render_recovery: []
  7) Frank Karsten  
  8) Akira Asahara
 
-![](http://www.wizards.com/sideboard/images/EN2007season.jpg)
+![](https://i.ormos.uk/21/2a/212a3858f463c86607ce7783450b2bcbbe8811f5c10a1a2f030040a37a323e42.jpg)
 
  **[2007 Pro Tour-Geneva](/en/events/2007/ptgen07/hrons-victory-years-in-the-making)**  
  1) Mike Hron  
@@ -279,7 +279,7 @@ render_recovery: []
  7) Katsuhiro Mori  
  8) Roel van Heeswijk
 
-![](http://www.wizards.com/sideboard/images/EN2006season.jpg)
+![](https://i.ormos.uk/6a/6a/6a6a7cf434f86f88556bfb2696c39779f4274994beed3b12bf9368f10ffe87e4.jpg)
 
  **[2006 Pro Tour-Honolulu](/en/events/2006/pthon06/living-on-heezy-street)**  
  1) Mark Herberholz  
@@ -327,7 +327,7 @@ render_recovery: []
  7) Tiago Chan  
  8) Katsuhiro Mori
 
-![](http://www.wizards.com/sideboard/images/EN2005season.jpg)
+![](https://i.ormos.uk/55/e2/55e2bf89e790ada82c42520fb762d3e6b92850aec5b77c646a03e63e49f47ef1.jpg)
 
  **[2005 Pro Tour-Columbus](/en/events/2004/ptcol05/canali-crushes-columbus)**  
  1) Pierre Canali  
@@ -395,7 +395,7 @@ render_recovery: []
  7) Shuhei Nakamura  
  8) André Coimbra
 
-![](http://www.wizards.com/sideboard/images/EN2003_2004season.jpg)
+![](https://i.ormos.uk/74/76/7476590616d0384dd9ebac0e7bc921eab66e5e540f50367e9d3dd60a0c0dacca.jpg)
 
  **[2003 Pro Tour-Boston](/en/articles/event-coverage/2003/09-12-live-coverage-of-2003-pro-tour-boston)**  
  1) The Brockafellars (Brock Parker, William Jensen, Matt Linde)  
@@ -459,7 +459,7 @@ render_recovery: []
  7) Gabriel Nassif  
  8) Murray Evans
 
-![](http://www.wizards.com/sideboard/images/EN2002_2003season.jpg)
+![](https://i.ormos.uk/08/08/08087fdc4f3bc8b5c14245fe1a8fa569930cc0384ae2db946ecbab2d3727d620.jpg)
 
  **[2002 Pro Tour-Boston](/en/articles/event-coverage/2002/09-27-live-coverage-of-2002-pro-tour-boston)**  
  1) Phoenix Foundation (Kai Budde, Dirk Baberowski, Marco Blume)  
@@ -517,7 +517,7 @@ render_recovery: []
  7) Wolfgang Eder  
  8) Gabe Walls
 
-![](http://www.wizards.com/sideboard/images/EN2001_2002_season.jpg)
+![](https://i.ormos.uk/c9/19/c9199997ec7450363d72c6e19dc0bd71a89f4ec457b85cdb67da5b2c6c5cb52f.jpg)
 
  **[2001 Pro Tour-New York](https://web.archive.org/web/20120216131728/http://www.wizards.com/sideboard/event.asp?event=PTNY01)**  
  1) Phoenix Foundation (Kai Budde, Dirk Baberowski, Marco Blume)  
@@ -575,7 +575,7 @@ render_recovery: []
  7) Tuomas Kotiranta  
  8) Ken Krouner
 
-![](http://www.wizards.com/sideboard/images/EN2000_2001_season.jpg)
+![](https://i.ormos.uk/76/3b/763b130103cb0d41165f91e3a7ed4c9f598f2954d5b453faf050a7708961db9d.jpg)
 
  **[Pro Tour-New York 00-01](https://web.archive.org/web/20120216131728/http://www.wizards.com/sideboard/article.asp?x=PTNY0001/welcome)**  
  1) Potato Nation (Scott Johns, Gary Wise, Michael Turian)  
@@ -633,7 +633,7 @@ render_recovery: []
  7) Tommi Hovi (Finland)  
  8) John Ormerod (England)
 
-![](http://www.wizards.com/sideboard/images/EN1999_2000_season.jpg)
+![](https://i.ormos.uk/10/0e/100e2c7a0d056641418aa5583b9bb6c6adf6d0c5915b411483c1e841cf7d14b5.jpg)
 
  **[Pro Tour-Washington DC 99-00](https://web.archive.org/web/20120216131728/http://www.wizards.com/sideboard/article.asp?x=PTDC9900/welcome)**  
  1) Team Your Move Game (Rob Dougherty, Dave Humpherys, Darwin Kastle)  
@@ -691,7 +691,7 @@ render_recovery: []
  7) Janosch Kuhn (GER)  
  8) Nicolas Labarre (FRA)
 
-![](http://www.wizards.com/sideboard/images/EN1998_1999_season.jpg)
+![](https://i.ormos.uk/21/09/2109c6f00787fc59ab89835036722c00a1526038452b8bd266c982bc7ba38901.jpg)
 
 **Pro Tour-Chicago 98-99**  
  1) Dirk Baberowski  
@@ -743,7 +743,7 @@ render_recovery: []
  7) Gary Wise  
  8) Nicolai Herzog
 
-![](http://www.wizards.com/sideboard/images/EN1997_1998_season.jpg)
+![](https://i.ormos.uk/55/96/559638035e87b2660bfc218b9abdd21c9c6b42c0029a8e898a757d89a0c9ae46.jpg)
 
  **[Pro Tour-Chicago 97-98](https://web.archive.org/web/20120216131728/http://www.wizards.com/sideboard/article.asp?x=results/PTCHICAGO98)**  
  1) Randy Buehler  
@@ -795,7 +795,7 @@ render_recovery: []
  7) Brian Hacker  
  8) Alan Comer
 
-![](http://www.wizards.com/sideboard/images/EN1996_1997season.jpg)
+![](https://i.ormos.uk/c8/5e/c85e9840f5678b6052624869623394578e6cc788197428a7b986b3437206c421.jpg)
 
  **[Pro Tour-Atlanta 96-97](https://web.archive.org/web/20120216131728/http://www.wizards.com/sideboard/article.asp?x=results/PTATLANTA97)**  
  1) Frank Adler  
@@ -857,7 +857,7 @@ render_recovery: []
  7) Nate Clarke  
  8) John Chinnock 
 
-![](http://www.wizards.com/sideboard/images/EN1995_1996season.jpg)
+![](https://i.ormos.uk/ce/a7/cea7f5b60c60edf7d78a530c2c93b20b45da96c99a02924e0d317637e4558418.jpg)
 
  **[Pro Tour-New York 95-96](https://web.archive.org/web/20120216131728/http://www.wizards.com/sideboard/article.asp?x=results/PTNY96)**  
  1) Michael Loconto  

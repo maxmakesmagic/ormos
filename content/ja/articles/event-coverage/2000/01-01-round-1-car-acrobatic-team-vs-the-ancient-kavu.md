@@ -71,7 +71,7 @@ Johnson 1 - 0 Pustilnik
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a971.jpg)
+![](https://i.ormos.uk/6b/97/6b97076478aed608eecd6082fa7d3a08c38e0e99410bc1e2c35b88c33eb7e3ca.jpg)
 
 Pustlunik　先攻。  
  Bloodfire Dwarf 、 Ravenous Rats 、 Lava Zombie と良い展開で場を圧倒し始める Pustilnik に対して、 Johnson は土地を並べる事しか出来ていない。  
@@ -85,7 +85,7 @@ Pustilnik 1 - 1 Johnson
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a970.jpg)
+![](https://i.ormos.uk/03/9a/039ae2e322207b77261451940169e4811e4f99ef5cc77f4475b51cd342462319.jpg)
 
 Johnson 先攻。  
  後手 Pustilnik が Nightscape Familier しかキャストできていない頃に、 Johnson は Pincer Spiter 、 Slimy Kavu 、 Hunted Kavu 、と Glay Orge 達を並べて、ひたすらに前に進む。  

@@ -104,7 +104,7 @@ render_recovery: []
 
 日本勢で5勝1敗以上の成績をあげた6人の中でも2人のプレイヤーがこのアーキタイプをセレクトしており、彼らはベスト8を確実に視界にとらえたポジションからスイスラウンドを折り返すことになる。ここでは、昨日ほとんどふれられなかったビートダウンプレイヤーたちの声をお届けしよう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb2.jpg)*初日を白ウィニーで勝ち上がった志村（左）と海老江*
+![](https://i.ormos.uk/8e/b9/8eb972fae9cd32f3a3425d205c9ea8740fd84b0f3d2750765815402d627e30a3.jpg)*初日を白ウィニーで勝ち上がった志村（左）と海老江*
 
 まずは、初日全勝という完璧なパフォーマンスを遂げた志村一郎（茨城）。すでにプロツアーシーンでも活躍をおさめている彼は、石田格が製作した"KDW"の出来栄えにかなり魅かれていたというものの、結局は自分のキャラクターでもある「突破力」を重視して白ウィニーに決めたということだ。
 
@@ -138,7 +138,7 @@ render_recovery: []
 
 しかし、何事にも動じない堂々たるプレイスタイルが売り物である池田は《明けの星、陽星》をレッドゾーンに送り込んで森田のライフに5点のダメージを与え（残り10）、盤面を《最後の裁き/[Final *Judgment*](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment)》で文字通りに一掃した。ここで《春の鼓動/[Heartbeat of Spring](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring)》の悪魔的な爆発力を活かして、池田は無人の荒野へと《風見明神/[Myojin of Seeing Winds](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Seeing+Winds)》を放つ。こうしてみるとこの緑色のエンチャントメントは実に強力で、あわせて16マナをたった8枚の土地から供給してくれるのだ。この『屑レア』の評価もこのイベントを境に一変してしまうのかもしれない。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb_ikeda.jpg)*盟友・信下淳のデッキを駆って快進撃を続ける池田剛*
+![](https://i.ormos.uk/49/3c/493cd1f80317c43b72bfddcc185ed0b63c7d7576ea38e0a8b903aa8483bced7c.jpg)*盟友・信下淳のデッキを駆って快進撃を続ける池田剛*
 
 池田は《風見明神/[Myojin of Seeing Winds](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Seeing+Winds)》から12枚のカードをドローし、2枚目の《春の鼓動/[Heartbeat of Spring](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring)》をおいてから森田の次なる《潮の星、京河/[Keiga, the Tide Star](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keiga%2C+the+Tide+Star)》を《最後の裁き/[Final *Judgment*](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment)》で凪ぎ払う。そこへ《浄火明神/[Myojin of Cleansing Fire](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Cleansing+Fire)》を召喚してから《緊急時/[Time of Need](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need)》をプレイ。サーチしてくるのはもちろん…2枚目の《風見明神/[Myojin of Seeing Winds](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Seeing+Winds)》だ。
 
@@ -161,7 +161,7 @@ render_recovery: []
  《邪魔/[Hinder](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hinder)》  
  《水面院の翻弄/[Minamo's Meddling](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Minamo%27s+Meddling)》
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb_morita.jpg)*いつもどおりに師匠のデッキを相棒に選択した森田雅彦*
+![](https://i.ormos.uk/5e/7a/5e7affbc8040001d2efcfa9bdc320b8625ea6c9efac573738a24ddc49f6e058f.jpg)*いつもどおりに師匠のデッキを相棒に選択した森田雅彦*
 
 と4枚の青いカードを《直観/Intuition》よろしく森田の前に提示する。
 
@@ -177,7 +177,7 @@ render_recovery: []
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb3_cornelissen.jpg)*Kamiel Cornelissen*
+![](https://i.ormos.uk/c7/be/c7bedd0ad5ddfc41b0d7467a1e9d9f94be4f36d8a12c42b38398bcb4d4f20af5.jpg)*Kamiel Cornelissen*
 
 TOGIT＝オランダ連合軍としてこのプロツアーに挑戦しているプロツアー・シアトル王者（チームVon Dutchとして）のKamiel Cornelissenの白単色デッキと、プロツアー・アムステルダム準優勝者である藤田修の3色レジェンドデッキがフューチャーマッチへと招待された。もちろん、藤田修のデッキは盟友・藤田剛史がデザインしたマスターピースである。
 
@@ -195,7 +195,7 @@ Kamiel Cornelissenは《山賊の頭、伍堂/[Godo, Bandit Warlord](https://web
 
 ### Game 2
 
-![Konda's Banner](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Konda%27s+Banner)
+![Konda's Banner](https://i.ormos.uk/bf/15/bf15b1c82b3435674cae38ec255c20cf5e8e48e0850dda3beb1d0146e798903a.jpg)
 
 勝負師Kamiel Cornelisenは《今田家の猟犬、勇丸/[Isamaru, Hound of Konda](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda)》と《灯籠の神/[Lantern Kami](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+Kami)》、さらには《輝く群れ/[Shining Shoal](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shining+Shoal)》が入った《平地/[Plains](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains)》1枚っきりのハンドをキープして序盤攻勢にすべてをかける。
 
@@ -209,7 +209,7 @@ Cornelissenは5ターン目に《今田家の猟犬、勇丸/[Isamaru, Hound of 
 
 第6ターンにCornelissenが出来たのは《薄青幕の侍/[Samurai of the Pale Curtain](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samurai+of+the+Pale+Curtain)》を追加することだけで、対して藤田は《曇り鏡のメロク/[Meloku the Clouded Mirror](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror)》を召喚してさっそくトークンを生産し始めたのだった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb3_fujita.jpg)*藤田修*
+![](https://i.ormos.uk/37/84/37848f97027cd5f6ad3aa40667fbb8943f8ead67e6cfa272338575cf3b9d6ac8.jpg)*藤田修*
 
 藤田は《曇り鏡のメロク/[Meloku the Clouded Mirror](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror)》に《今田の旗印/[Konda's Banner](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Konda%27s+Banner)》と《梅澤の十手/[Umezawa's Jitte](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)》を装着してアタック宣言。Conelissenはなんとここで《解呪/Disenchant》感覚で《梅澤の十手》を《天羅至の掌握/[Terashi's Grasp](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terashi%27s+Grasp)》で破壊しようと試みるが、藤田やジャッジから即座に「それソ－サリーだから」とツッコミが入る。
 
@@ -229,7 +229,7 @@ Cornelissenは第8ターンメインステップに恥ずかしそうな顔を�
 
 これを含めて残り三回戦。昼休み明けの一戦で中村修平はフューチャーマッチへと招待された。…そして、対戦相手のSmithはこの大事な一戦に遅刻してしまう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb4_smith.jpg)*中村修平はDon Smithに快勝*
+![](https://i.ormos.uk/f9/3f/f93f477faa580fef90cf80276e5aa96351a81e8b242773397829e7b2532a16aa.jpg)*中村修平はDon Smithに快勝*
 
 **中村 1-0 Smith**
 
@@ -249,7 +249,7 @@ Cornelissenは第8ターンメインステップに恥ずかしそうな顔を�
 
 *by Akira Asahara*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb11_mueller.jpg)*豪快な初手キープを行ったAnfre Mueller*
+![](https://i.ormos.uk/17/d2/17d2e4998b0c0b22634e7e15fc7dcfa02bcda6f557c2beff1d333858ca228b5e.jpg)*豪快な初手キープを行ったAnfre Mueller*
 
 ### Game 1
 
@@ -273,7 +273,7 @@ Andreの土地0、墓地3枚。
 
 気を取り直して2本目、両者マリガン無しでスタート。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb11_tsumura.jpg)*津村健志*
+![](https://i.ormos.uk/45/ad/45ad4ddcc9b6203f666bcff9be66b55586938c3b7123fe1f2d9acbebecaf2acb.jpg)*津村健志*
 
 先攻のAndreは《大蛇の支援者/[Orochi Sustainer](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Sustainer)》から《頭蓋の摘出/[Cranial Extraction](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction)》と順調な立ち上がり、に見えたが指定は《風見明神/[Myojin of Seeing Winds](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Seeing+Winds)》。津村は《春の鼓動/[Heartbeat of Spring](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring)》をサイドアウトする形を採っていた為、もちろん《風見明神/[Myojin of Seeing Winds](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Seeing+Winds)》も無くスカ。
 
@@ -292,7 +292,7 @@ Andreの土地0、墓地3枚。
 
 *by Shu Komuro*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb11_nakamura.jpg)*藤田剛史デッキを使う最後の生き残りとなった中村修平*
+![](https://i.ormos.uk/f2/a5/f2a53e8782f6f9eeae5d96a0c70c6b1249001038ba5fcccf0d2d6a950a214902.jpg)*藤田剛史デッキを使う最後の生き残りとなった中村修平*
 
 残る日本勢は3人、そして志村と中村の同士討ちが始まる。  
  志村のデッキはコントロールメタの白ウィニー。中村のデッキはドラゴンいっぱいレジェンドデッキ。
@@ -320,7 +320,7 @@ Andreの土地0、墓地3枚。
  中村は初手こそ《曇り鏡のメロク/[Meloku the Clouded Mirror](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror)》が2枚あったりマナブーストなかったりで苦しいハンド。がそこから《木霊の手の内/[Kodama's Reach](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach)》を引いたりしてマナを伸ばす。  
  中村が土地基盤を整えている中、志村は《梅澤の十手/[Umezawa's Jitte](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)》を装備した《灯籠の神/[Lantern Kami](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lantern+Kami)》でアタック中。中村が出したメロクも《梅澤の十手/[Umezawa's Jitte](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)》の能力で除去。しかしまた土地が2枚で止まったまま。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb11_shimura.jpg)*茨城の星、志村一郎*
+![](https://i.ormos.uk/80/f7/80f7488ae11424c79f0c1fe390911d096a04c57f6572a0ad7c721ddbfaf8d509.jpg)*茨城の星、志村一郎*
 
 しかし十手がつらい中村。2枚目のメロクこそ《今田の旗印/[Konda's Banner](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Konda%27s+Banner)》で守るも《手の檻/[Cage of Hands](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cage+of+Hands)》をつけられ後手にまわらざるをえない状況。十手にカウンターを載せないようにとトークンを出してはそれに《氷河の光線/[Glacial Ray](https://web.archive.org/web/20050508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray)》を打ったり、とにかく《梅澤の十手》のカウンターを使わせるプレイングだ。
 
@@ -342,7 +342,7 @@ Andreの土地0、墓地3枚。
 
 本日最終戦に生き残ったプレイヤーは9名で、特に2敗ラインの人間たちは文字通りに天国と地獄とを分かたれる最終試練を迎えることになった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/t8_szleifer.jpg)*トリプルエリミネーションの寵児、「今日のヒト」となったGadiel Szleifer*
+![](https://i.ormos.uk/8a/b7/8ab7d50e6ae23b0b48c24224e39ad52da054849fc209c084e0bb95375b2d692c.jpg)*トリプルエリミネーションの寵児、「今日のヒト」となったGadiel Szleifer*
 
 そんな中、日本勢の中村修平と津村健志は血で血を洗う「日本人つぶしあい対決」を強いられてしまうことになったわけだが、彼らを尻目に「Bye（不戦勝）で最終戦に勝利した」プレイヤーがいる。それこそが「本日の勝ち組」弱冠15歳のアメリカ人、プロツアーコロンバスでベスト8に入賞したGadiel Szleifer（ガディエル・シュライファー）少年である。
 
@@ -356,7 +356,7 @@ How Lucky!
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb12_tsumura.jpg)*チョッパー津村*
+![](https://i.ormos.uk/cf/c4/cfc4a58a8a0f8cc6abd2877eea44ef6c2bdccd59db86fd5ae87e24172a1b4cf8.jpg)*チョッパー津村*
 
 試合が始まる前、すでにベスト8入りを確実にしているOlivier Ruel（フランス）がテーブルへとやってきて、これまで彼らフランス勢がかぶっていたピンク色の帽子を津村に手渡した。この帽子は某少年誌に連載されている漫画に出てくるキャラクターのトレードマークとなっているもので、そもそもは笹川知秀（山梨）が「罰ゲームとしてかぶる予定」で持参したものだそうだ。Ruel兄弟が一目見るなりこの帽子を気に入ったとのことで、結局、笹川の代わりにフランス人たちが交代でこの帽子をかぶってフューチャーマッチに登場することになっていたわけだった。
 
@@ -405,7 +405,7 @@ How Lucky!
 
 **津村 1-0 中村**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb12_nakamura.jpg)*スイス最終戦に臨む中村修平*
+![](https://i.ormos.uk/35/b2/35b23340d398d636d874e0ecdb73ee957b31f8df2346cbcfee998ecfc93dd61c.jpg)*スイス最終戦に臨む中村修平*
 
 ### Game 2
 
@@ -431,6 +431,6 @@ How Lucky!
 
 **津村 2-0 中村**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jb12_tsumura_nakamura.jpg)*熾烈な最終戦*
+![](https://i.ormos.uk/5a/11/5a11dd2acbd2dc26b9ef26613b8f9672deabd36f066319024ba0cf24aede8fc7.jpg)*熾烈な最終戦*
 
 津村健志は12ラウンドの懸賞金1500ドルを獲得するとともに、2大会連続してのプロツアーサンデー進出という快挙を達成した！

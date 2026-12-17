@@ -44,7 +44,7 @@ archive_source:
   sha256: dcc64f1085871a045c2408c28a9f09deb6203112d29c373ea01e055afd29abc8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a839.jpg)*\[Courtney's Boys\] Gary Wise,Neil Reeves,Maher Robert***\[Courtney's Boys\]**  
+![](https://i.ormos.uk/8a/f6/8af67568d3d65c72a6632a6bc76954585caf253d0cd3c18a66729f67afb91c57.jpg)*\[Courtney's Boys\] Gary Wise,Neil Reeves,Maher Robert***\[Courtney's Boys\]**  
  A:Gary Wise  
  B:Neil Reeves  
  C:Maher Robert 
@@ -102,7 +102,7 @@ render_recovery: []
  　  
  　**Gary Wise 0 - Wolfman Steven 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a838.jpg)*\[2020\] Wolfman Steven ,Rood David,Pollock,Elijah A***■Table C**  
+![](https://i.ormos.uk/bf/89/bf893faabe11d4f04c1a74301de9e3763e4e57acc67ed838b01a881a14324ed8.jpg)*\[2020\] Wolfman Steven ,Rood David,Pollock,Elijah A***■Table C**  
 **Gary Wise vs Wolfman Steven**
 
 **Game 2**

@@ -209,7 +209,7 @@ Round 6を全勝という最高の成績で折り返した斎藤。この斎藤�
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/Round%207%20Andre.jpg">&#10;      <i>Andre Coimbra</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/39/35/3935697d85db2a8d19261df28ea5de8caa3baf0a20eca7aa1e34725bc5af5556.jpg">&#10;      <i>Andre Coimbra</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 しかし、ここでCoimbraがマリガンスタート。一概に斎藤不利とは言い切れない流れ。
 
@@ -241,7 +241,7 @@ Round 6を全勝という最高の成績で折り返した斎藤。この斎藤�
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/Round%207%20Saito%20Andre.jpg">&#10;      <i>斉藤 友晴 vs. Andre Coimbra</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d4/9c/d49c9c5dfc85c684cee4343d1644e45a8285b1269928ced5e830b3b6d887045e.jpg">&#10;      <i>斉藤 友晴 vs. Andre Coimbra</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 苦手の後手スタートを克服し、そのまま勢いに乗りたい斎藤。
 

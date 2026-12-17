@@ -1328,7 +1328,7 @@ render_recovery:
 
 ### 2003 Yokohama Masters Final Standing
 
-![](http://www.wizards.com/sideboard/images/ptyok03/358.jpg)1\. **Bob Maher** (USA)-Tinker  
+![](https://i.ormos.uk/c1/f0/c1f0ed300f60e745e40677442e947ec2ba28dfc7b919510dcfe7368b10edc908.jpg)1\. **Bob Maher** (USA)-Tinker  
  2. **Gabriel Nassif** (FRA)-Enchantress  
  4. **Tomi Walamies** (FIN)-Pattern of Rebirth  
  4. **Darwin Kastle** (USA)-Malka-Death  

@@ -58,7 +58,7 @@ render_recovery: []
 
 **A 卓、森田 vs. 岡本**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat11_1.jpg)*左から、石田 格、池田 剛、岡本 尋*
+![](https://i.ormos.uk/ee/51/ee5191383212feac5c1685469dc7de52e9cd0953103ece94fc98f8e65c0a1249.jpg)*左から、石田 格、池田 剛、岡本 尋*
 
 　先手岡本が 2 ターン目の《大蛇の支援者/[Orochi Sustainer](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Sustainer)》を経由して 3 ターン目に《聖鐘の僧団/[Order of the Sacred Bell](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+the+Sacred+Bell)》を出せば、森田は《師範の占い独楽/[Sensei's Divining Top](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)》から《桜族の長老/[Sakura-Tribe Elder](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)》。ライブラリを《師範の占い独楽》で確認した後、ライブラリの一番上独楽を交換すると、そのまま《木霊の手の内/[Kodama's Reach](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach)》と、一気にマナ環境を整える。
 
@@ -98,7 +98,7 @@ render_recovery: []
 
 　さて、接戦を繰り広げていた C 卓だが、石田が《風見の本殿/[Honden of Seeing Winds](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Seeing+Winds)》と《激憤の本殿/[Honden of Infinite Rage](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Infinite+Rage)》の 2 枚を並べ、ゆっくりと黒田を追い詰めて、 C 卓の勝者は石田となる。よって、この勝負の行方は A 卓の二人にゆだねられた。**(黒田 1 - 2 石田)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat11_2.jpg)*左から森田 雅彦、森 勝洋、黒田 正城*
+![](https://i.ormos.uk/d7/76/d776d67f31b8db5aca411d803ad2c99322cf2ae37b38ec34e6ebca5bb1daad6e.jpg)*左から森田 雅彦、森 勝洋、黒田 正城*
 
 　残り試合時間が 5 分を切った運命の三本目。
 

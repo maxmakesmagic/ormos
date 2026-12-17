@@ -53,7 +53,7 @@ archive_source:
   sha256: cd3b6c03b54ce6447ce191088acd404f5d15c487dbe26ba7d6adbeab455e7780
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/spnat04/sf1_1.jpg)
+![](https://i.ormos.uk/b6/11/b6113a27d3be94933697bfbd464a56658b7362a2b7e305d81b2238893bb264a5.jpg)
 
 Los jugadores, ya clasificados para el Mundial, conversan animadamente mientras ojean la baraja del rival, el ambiente es mucho más distendido que en la ronda anterior, donde se lo jugaban todo a cara o cruz. En este enfrentamiento, el menor de los Rohner, miembro del Rebellion Team, es claramente favorito, pues Affinity es el talón de Aquiles del original diseño de Ferran, quien lo tiene muy difícil para alzarse con el título de Campeón Nacional porque en la otra semifinal se enfrentan dos Affinitys. En la tirada de dado Adriano tiene un 19, pero Ferran demuestra que sabe superar las adversidades, y tira un bonito 20 que le permite jugar primero.
 
@@ -67,7 +67,7 @@ El Blindaje y la Fuga ganan la partida para Adriano, y Ferran intentará con sus
 
 Ambos jugadores se quedan sus manos, Ferran empieza con un Volcán y Adriano con un Vial. Un Susurro proporciona el Dragón del Horno al catalán, mientras que Adriano no necesita girar sus tierras para bajar un Trabajador y un Ranácaro. Ferran solo juega otro volcán, y Adriano ataca y da turno, momento en el que su Ranácaro se come un Romper. Ferran roba la Canción y baja un templo, y ya está contando los turnos para el Dragón. Adriano baja un Trabajador con el Vial, al que pone un contador en su turno antes de bajar un Discípulo. Ferran baja OTRO templo (su quinta tierra, ya tiene 7 manás disponibles) y da turno con una *Torment*a en la mano. Adriano baja un Ranácaro y ataca, y Ferran baja hasta 10 vidas. Al final del turno, la *Torment*a de 2 limpia la mesa y deja a Ferran a 7. 
 
-![](http://www.wizards.com/sideboard/images/spnat04/sf1_2.jpg)
+![](https://i.ormos.uk/3e/25/3e25fb1478262a56c8a63ba2e60d1c9ec18894f86fbebe20d55f0b7c0ab9f8c8.jpg)
 
 Este baja un Pasolento, pero al final del turno Adriano juega una Ráfaga, y en su turno otra Ráfaga acaba con las 2 vidas que le quedan a Ferran. Además de estas dos Ráfagas, Adriano tenía en la mano la Fuga, así que jugar el Dragón no era una buena opción. 
 

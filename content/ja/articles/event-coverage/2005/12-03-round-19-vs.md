@@ -44,7 +44,7 @@ archive_source:
   sha256: 95dcd63ac1bd2fe0f8cdc46c7725ad695f844fd5eae8ec5705283d678ca4d638
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm19_shimura.jpg)*日本代表の志村 一郎*
+![](https://i.ormos.uk/39/51/3951a36ce5c0c1fc5f062b884c26ad5af8bdfe9d876f89f119f00be62be4809d.jpg)*日本代表の志村 一郎*
 
 さて本日の緒戦、日本代表はフィーチャーマッチエリアに呼ばれた。
 
@@ -100,7 +100,7 @@ Zhang（ライフ7）：《空騎士の軍団兵/[Skyknight Legionnaire](https:/
 
 諸藤が引いたのは《信仰の足枷/[Faith's Fetters](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters)》。土地を置いて、悩みながらも2体で攻撃、Zhangのライフを3とする。そして彼は…自分の土地に《信仰の足枷》をつけた。エンチャント(パーマネント)であるところのこのカードの効果でライフ4点を得て残り6、次の攻撃をしのげるということなのだ。満面の笑みを浮かべる諸藤、Zhangもこれには苦笑。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/fm19_morofuji.jpg)*日本代表の諸藤 拓馬*
+![](https://i.ormos.uk/85/6a/856ac5412343653ecd0f535f5d29477eacc7f1a4baa9b848c6912cb5a6f827cc.jpg)*日本代表の諸藤 拓馬*
 
 Zhangは《議事会の乗馬兵》を残して《空騎士の軍団兵》のみで攻撃するが、ターンが帰ってくればこれは諸藤のプランどおり。
 

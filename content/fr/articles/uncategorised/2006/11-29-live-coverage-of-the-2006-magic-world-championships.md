@@ -327,7 +327,7 @@ Un excellent exemple est le draft Pays de Galle/ Portugal. En troisième booster
 
 Mais d'un autre côté, s'ils avaient laissé la Suie étrangleuse, le deck de Jimmy et sa horde de gros monstres ne seraient pas *aussi* inquiets, et prendre Kærvek aurait été faisable pour Nick Lovett, qui jouant contre Joao Martins, pourrait en avoir besoin contre du vert/noir.
 
-![Sulfurous Blast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Blast)
+![Sulfurous Blast](https://i.ormos.uk/f0/df/f0dff917138dcaaad4d466e3aae4a00574f3990047b40a7f3891681f01018cd7.jpg)
 
  
 

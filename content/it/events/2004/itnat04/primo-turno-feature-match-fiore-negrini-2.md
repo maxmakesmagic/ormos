@@ -77,7 +77,7 @@ render_recovery:
   - Shrapnel Blast
   occurrences: 36
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm4_1.jpg)
+![](https://i.ormos.uk/85/e8/85e82b5e7979578cd044a06d149f196d6bdaabd58a94cc8c9d6d722e8b2e93b3.jpg)
 
 Andrea vince il lancio e decide di partire, e dopo un mulligan sofferto, apre con Great Furnace e Arcbound Worker. La risposta di Alex è Fornace, Welding Jar e Pyrite Spellbomb. Al secondo turno si parono le ostilità: all'attacco dell'operaio fanno seguito Glimmervoid e Arcobound Ravager, a cui Alex risponde per le rime con una seconda fornace e un Ravager a sua volta. Andrea imprinta un Chrome Mox con un Disciple of the Vault, poi tenta un Thoughtcast che gli fornisce Glimmervoid + Skullclamp e alla fine dopo un tentennamento, passa senza attaccare. Alex pesca meglio però e mette a sua volta un Glimmervoid, al quale seguono Thoughtcast e un secondo Ravager. Andrea fa scendere una Vault of the Whispers e un Myr Enfocer, equippa con la clamp prima il Worker poi il Ravager, che diventa 3/1 e spedisce Alex a 14. Ma Alex ha i Ravager dalla sua, ne mette un terzo, condito da una Darksteel Citadel e un Discepolo, pensa a lungo al da farsi per non sbagliare a contare i danni sul più bello, e la cosa va per le lunghe…
 
@@ -101,7 +101,7 @@ Andrea "Ora tocca a lui mulligare però…"
  PK " Che fai, gufi?"  
  Andrea "No, tanto non mulliga nessuno con me, credo sia una sorta di forma di educazione."
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm4_2.jpg)
+![](https://i.ormos.uk/17/90/1790a7e6bad5b1ef43fa404c195260214f1f26c44bdc3e326bb77a71f73cd018.jpg)
 
 Detto, fatto, mulligan per Alex,e mano a 6 abbastanza fiacca: Cittadella e sfera per lui, alla quale Andrea risponde con Cittadella e Worker. Alex ha la seconda terra, una Vault of Whispers, ma nient'altro, Andrea mette fornace e detona via il mana nero ad Alex, che pesca Fornace, la cala e passa di nuovo. Andrea mette una Seat of the Synod, fa Thoughtcast, Mox senza imprint e cala un Enforcer, cosa imitiata da Alex dopo un altro drop di terra artefatto rossa. Ma il vantaggio di Andrea è inequivocabile: Skullclamp, equip di Worker, cittadella, equip di Enforcer e attacco per 5 danni (20-13). Arriva un secondo Enforcer e per Alex ora sono dolori: equippa il suo ma una Electrostatic Bolt glielo impedisce, poi spacca la sfera e mette un Discepolo. Andrea approffitta dei problemi dell'avversario, due Myr Enforcer vanno a trovare Alex, e su uno si immola l'eroico discepolo (20-8). Alex pesca, scuote la testa e mette spellbomb, e sull'attacco dei due Myr ne fa secco uno con una Shrapnel Blast, ma non è sufficiente perché, spedito a 3 dall'Enforcer superstite, si vede calare Citadel, Enforcer e Discepolo. Per il Bolognese, tappato out, è game over.
 

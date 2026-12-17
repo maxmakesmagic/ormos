@@ -79,7 +79,7 @@ Antoine 1 - 0 Rodrigo
 
 ### Jogo 2:
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpsp02/929.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antoine Ruel and Rodrigo Castro.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3c/10/3c101f64ba881370b94f2c8243cbc4d5c7d07257cb063ac47086316178d171b9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Antoine Ruel and Rodrigo Castro.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Os primeiros turnos são parados, a única coisa marcante é a troca de idiomas feita por Rodrigo que começou a falar português. No quarto turno Antoine faz um Familiar de Nightscape que é recebido com um Fire. Sem manas pretas a criatura é morta.
 

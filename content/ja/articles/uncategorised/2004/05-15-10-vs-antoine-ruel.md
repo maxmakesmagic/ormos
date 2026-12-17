@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/ja_fm7_1.jpg)
+![](https://i.ormos.uk/9d/7b/9d7be9f2b31d2a2057ef86911933918aa5d927d3b1c72f5bae5e49533d38f0f7.jpg)
 
 ここまで唯一9戦全勝を果たしているAntoine Ruelが8勝1敗の大礒正嗣とここでマッチアップされた。Ruelは何度となく日本のグランプリにも参戦しているプレイヤーだから、もちろんお互いに旧知の仲。プロツアーの1番テーブルらしからぬ和やかな雰囲気の中で試合がはじまった。
 
@@ -95,7 +95,7 @@ Ruelは《老いざる精体/[Ageless Entity](https://web.archive.org/web/200405
 
 一瞬の静寂が盤面を覆ったかのようだったが、大礒正嗣は《空狩人の若人/[Skyhunter Cub](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub)》、《レオニンのボーラ/[Leonin Bola](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola)》、《真珠の破片/[Pearl Shard](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pearl+Shard)》と一気に展開する。Ruelは憮然とした顔で《粉砕/[Shatter](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)》を《レオニンのボーラ/[Leonin Bola](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Bola)》へとプレイ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/ja_fm7_2.jpg)
+![](https://i.ormos.uk/0b/f3/0bf32bab99c5b0fa77caa5cc6c28230afae99c94b31eba8cff5a379ecbacc028.jpg)
 
 しかし、一年前のあの強さを彷彿とさせる大礒はここで《炎叫びの杖/[Fireshrieker](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireshrieker)》を展開し、さらに《急報/[Raise the Alarm](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm)》。これが決定打となった。  
  Ruelはハンドから《残響する勇気/[Echoing Courage](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Courage)》と《十二の瞳/[One Dozen Eyes](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+Dozen+Eyes)》を公開しながら右手を差し出した。

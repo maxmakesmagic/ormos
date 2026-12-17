@@ -285,7 +285,7 @@ render_recovery:
   - Spellbane Centaur
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a932.jpg">&#10;        <i>青緑対青緑の回った物勝ち</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/14/83/14830327910ca3430ff48da6fd863fc4c0a840519fba4dd9c63aef3ae956354b.jpg">&#10;        <i>青緑対青緑の回った物勝ち</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　前回、行われたグランプリ札幌の覇者である中村と、日本人で 3 人目のルーキー優勝を狙う熊谷との対戦。
 

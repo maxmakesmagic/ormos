@@ -413,7 +413,7 @@ render_recovery:
   - Chromatic Sphere
   occurrences: 1
 ---
-![Masashi Ooiso](https://www.wizards.com/sideboard/images/ptsd04/fm4_1.jpg "Masashi Ooiso")
+![Masashi Ooiso](https://i.ormos.uk/6f/46/6f469031f49ba7772cc88ed6011cd243823572ec5258ebd45954330780ea0ee7.jpg "Masashi Ooiso")
 
 インビテーショナルからの連戦となった大礒正嗣がご当地アメリカのBen Rubinとのマッチアップで特別席に招待された。両者ともにここまで2連勝である。
 
@@ -482,7 +482,7 @@ Rubinの想定どおり、大礒は《ゴーレム》アタックで《とげ刺
 そして、ここで大礒は動きを見せた。  
  《解体/Deconstruct》で2/5となった《ヘマタイトのゴーレム/Hematite Golem》を破壊し、2体目の《絡み森のゴーレム/Tangle Golem》を召喚。戦況に大きなインパクトをもたらしたのちに《ゴーレム》1号機でアタックを行った。
 
-![Ben Rubin](https://www.wizards.com/sideboard/images/ptsd04/fm4_2.jpg "Ben Rubin")
+![Ben Rubin](https://i.ormos.uk/b4/49/b449e64ed715d6f6ba6ba45a77fc413e9faa78eaa92ad344b54ea1d233b74e49.jpg "Ben Rubin")
 
 そんなこんなで戦線をズタズタにされてしまったRubinも、なんとか《厳粛な空護り/Somber Hoverguard》や《チス＝ゴリアの鱗/Scale of Chiss-Goria》を展開して抵抗を試みた。
 

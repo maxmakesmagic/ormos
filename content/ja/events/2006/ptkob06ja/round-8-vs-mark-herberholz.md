@@ -349,7 +349,7 @@ render_recovery:
   - Grapeshot
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/Round%208%20PT%20Champs.jpg">&#10;      <i>Herberholz vs. 斉藤</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/0d/7e/0d7e68180d775a63a5cbd101d91800ed180cdd2de3e4cb7bf03dded54af702ae.jpg">&#10;      <i>Herberholz vs. 斉藤</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 2日目の開幕は、今年度のプロツアーチャンプ同士の対戦で迎えた。PTホノルルでのスタンダード、PTチャールストンでのチームブロック構築、ジャンルは違うが、両者とも今シーズンは構築戦で結果を残してきた。つまり、このPT神戸では自らの総合力を示す場となるはずだ。
 
@@ -383,7 +383,7 @@ Herberholzは今度は手を変え、《玄武岩のガーゴイル/Basalt Gargo
 
 **齋藤 1-0 Herberholz** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/Round%208%20PT%20Saito.jpg">&#10;      <i>斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/dd/c4/ddc436d911d1e411020ae8f91a6cde349ab68f0be56dd2d03a0d7e9d7bfd1659.jpg">&#10;      <i>斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 
@@ -397,7 +397,7 @@ Herberholzは今度は手を変え、《玄武岩のガーゴイル/Basalt Gargo
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/Round%208%20PT%20Herberholz.jpg">&#10;      <i>Mark Herberholz</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/1b/cb/1bcb5bb4d96d53b9600467052f1987dfd5c47b962b3c40b3c48abbe2cd171260.jpg">&#10;      <i>Mark Herberholz</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 第2ターンにして、早くもHerberholzの場には《巻物の大魔術師》が降臨した。青緑の斉藤にとってはこの上なく厄介なクリーチャーであり、ゲームの流れを決めかねない1枚。その流れを《放蕩魔術師/Prodigal Sorcerer》プレイで変えて見せようとしたが、手札4枚の状態からHerberholzは思い切って《巻物の大魔術師》の能力を起動した。
 

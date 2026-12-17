@@ -44,7 +44,7 @@ archive_source:
   sha256: aee7a29c2908c7c1455741ac4f5a04ef8da33d1efea1b16a76dc4eefcbe17742
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a794.jpg)*Zvi*　Raphael , Zvi の並びで座った一番テーブル。Raphael が赤緑なら、Zvi は青白。Raphael が火力偏重なら Zvi は飛行過多。はたしてどちらのテーマが勝利するのか。
+![](https://i.ormos.uk/2d/1c/2d1c6a4cdbe8a98704ed7aac1d2c2884dc942f4463b4589fb769cf7dbf449fc3.jpg)*Zvi*　Raphael , Zvi の並びで座った一番テーブル。Raphael が赤緑なら、Zvi は青白。Raphael が火力偏重なら Zvi は飛行過多。はたしてどちらのテーマが勝利するのか。
 
 ### Game 1
 

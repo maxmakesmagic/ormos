@@ -696,7 +696,7 @@ Budde は白青タッチ黒、 Snepvangers も同様の白青タッチ黒。
 
 **Game 1**
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a690.jpg) 後攻の Snepvangers は島 1 枚でテイクマリガン。 次なる手札は島が無いものの問題ない手札だ。
+![](https://i.ormos.uk/ae/10/ae1016cb19e29ca437c0245292c7af531a5338ea1c654da46b94da572cf26cfc.jpg) 後攻の Snepvangers は島 1 枚でテイクマリガン。 次なる手札は島が無いものの問題ない手札だ。
 
 Snepvangers は《雲を追うエイヴン/Aven Cloudchaser》《魂の災い魔/Soul Scourge》と展開し、デッキが総じて重い Budde は《綿密な分析/Deep Analysis》後に《エイヴンの群れ/Aven Flock》と後手に回ることに。
 
@@ -729,7 +729,7 @@ Budde のデッキが重いのを確認した Snepvangers は、防御的な《�
 
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a693.jpg) 青系同士ということで先攻をもらった Snepvangers は《アクアミーバ/Aquamoeba》《病的な飢え/Morbid Hunger》土地 5 枚という微妙な初手をキープ。
+![](https://i.ormos.uk/56/89/5689833db6a170d4c2b98df59da19c7b86958659f6609a33dcf93e58785cefe7.jpg) 青系同士ということで先攻をもらった Snepvangers は《アクアミーバ/Aquamoeba》《病的な飢え/Morbid Hunger》土地 5 枚という微妙な初手をキープ。
 
 だが開始から《天使の壁/Angelic Wall》《陰謀団の拷問者/Cabal Torturer》《霊力/Psionic Gift》とドロー！
 
@@ -744,7 +744,7 @@ Budde も何とか土地を引いてきて《遊牧の民のおとり/Nomad Deco
 
 **Game 3**
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a703.jpg) ついに 0-2 と追い詰められてしまった Budde 。  
+![](https://i.ormos.uk/44/56/4456fd0908f5f3e2a33dbb559f47e9f1ec914bc6669d065466f9c9db9ad413d3.jpg) ついに 0-2 と追い詰められてしまった Budde 。  
  はたしてここからの逆転はあるのだろうか？
 
 Snepvangers は土地に一抹の不安があったのだが、都合よく島と沼をドローしてきて《エイヴンの魚捕り/Aven Fisher》《雲を追うエイヴン/Aven Cloudchaser》を展開し、手札に《非物質化/Dematerialize》《やつれ/Waste Away》《病的な飢え/Morbid Hunger》を抱えて Budde の動きを待つ。  

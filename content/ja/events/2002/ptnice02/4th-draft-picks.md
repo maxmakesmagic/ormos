@@ -55,7 +55,7 @@ render_recovery: []
 
 ### 1st Pack:*Odyssey*
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a769.jpg)1st Pick:《霊気の噴出/AEther Burst》  
+![](https://i.ormos.uk/a5/74/a574e423f0821997e6d8a15d93280fefa3cd3ef89e2762a15c3e9e9dc0a3270d.jpg)1st Pick:《霊気の噴出/AEther Burst》  
  2nd Pick:《エイヴンの風読み/Aven Windreader》  
  3rd Pick:《夢繰り/Dreamwinder》  
  4 th Pick:《霊気の噴出/AEther Burst》  

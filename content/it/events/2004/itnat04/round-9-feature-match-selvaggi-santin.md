@@ -64,7 +64,7 @@ render_recovery:
   - Irradiate
   occurrences: 6
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm12_1.jpg)
+![](https://i.ormos.uk/69/ed/69ede008c340c3df5fd389f2b4e1c6b90930981d012c8d303cca5b749a7579ff.jpg)
 
 Andrea è 6-2 e Alessandro 7-1 in questi nazionali e si scontrano per vincere il tavolo 3 e "allungare" nella marcia ai Top8. Si scontrano la "vecchia guardia" del Magic nostrano e una forza emergente che ha dimostrato ampiamente di meritarsi la posizione che occupa in classifica.
 
@@ -81,7 +81,7 @@ Alessandro blocca il suino con Worker pompato da Mani dell'incudine, e sul Navig
 
 Santin 1-0 Selvaggi
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm12_2.jpg)
+![](https://i.ormos.uk/04/19/041992b9e709bcc4204a7838408865ab46c50fd4692b0405aae8e3c6a21b147c.jpg)
 
 Alessandro opta per partire e tiene, Andrea prende un mulligan senza pensarci più di un secondo. Scarabeo Sciacallo al turno 3 per Alessandro, seguito dal "solito" Myr Eliotinto 3/3, e le due creature vanno a scontrarsi, con lo sciacallo che ne esce vincitore grazie all'Abbandonare la Speranza del catanese. Board pulito per Andrea che non si perde d'animo e ri-schiera il Cinghialone dalla su parte, mangiandosi una terra. Lo scarabeo attacca di nuovo ed una Fist of anvil lo aiuta ad avere ragione persino del boar, immolandosi alla causa del giocatore siciliano, il quale il turno dopo piazza la sua Slitta da Assedio Auriok in campo, fronteggiata all'istante da Arc-Slogger che però non la blocca per rimore di un nuovo sparo, mentre Alessandro ingrossa le fila con Scarabeo Sciacallo e Strisciante Cieco. Andrea fa Echoing Ruin sulla Slitta e attacca con lo Slogger, portando il parziale dei punti vita a 17-16 in suo favore, rimuovendo poi lo strisciante con la shock-ability dell'Arcopode. Attacco no-fear di Alessandro con Sciacallo e i due mana-myr che aveva messo precedentemente, mettendo la race in suo favore. Alessandro opta per la non-belligeranza e passa la mano, con Andrea che mette pure Cumulipo e passa. Alessandro pesca una terra e scuote la testa, decidendo un attacco ma poi ripensandoci all'istante e passa nuovamente. Andrea manda il Cumulipo all'attacco e spedisce a 11 il catanese, mettendo un Fuochista come blocco aggiuntivo. Attacco di Sciacallo e blocco di Arc-Slogger, con un Irradiate che va a minacciare la vita dell'Arcopode. Andrea manda il suo grimorio a quota tre carte e spara su un myr, nullificando la mossa di Alessandro e costringendolo a concedere per manifesta inferiorità di board.
 

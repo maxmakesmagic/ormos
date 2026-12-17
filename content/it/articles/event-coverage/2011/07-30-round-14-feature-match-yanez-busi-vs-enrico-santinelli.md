@@ -50,7 +50,7 @@ In corsa per i Top8 l'esperto Yanez Busi e il giovane Enrico, in un mirror di UB
 
 Enrico vince il dado e parte, con Yanez che risponde subito con [Duress](https://web.archive.org/web/20110730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress) portandosi via una [Inquisition of Kozilek](https://web.archive.org/web/20110730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inquisition+of+Kozilek), poi a parte un paio di [Preordain](https://web.archive.org/web/20110730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) di Enrico non succede nulla fino al turno 4 dove Yanez prova a forzare un [Jace Beleren](https://web.archive.org/web/20110730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) trovando però un Mana Leak. Parte di conseguenza un [Despise](https://web.archive.org/web/20110730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Despise) sullo scoperto romano che si vede scartare il [Solemn Simulacrum](https://web.archive.org/web/20110730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum), e che poi droppa un [Vampire Nighthawk](https://web.archive.org/web/20110730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Nighthawk) per iniziare a mettere pressione, "strippando” via poi a Yanez la [Creeping Tar Pit](https://web.archive.org/web/20110730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Tar+Pit) da poco calata. Il vampiro prosegue il beatdown mentre una seconda [Tectonic Edge](https://web.archive.org/web/20110730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tectonic+Edge) leva un'altra terra doppia al suo avversario, fino a far calare i punti vita del piemontese a 10, che prova a forzare anche [Liliana Vess](https://web.archive.org/web/20110730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess), inchiodata però da [Stoic Rebuttal](https://web.archive.org/web/20110730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoic+Rebuttal). Enrico vuole chiudere il game giocando [Grave Titan](https://web.archive.org/web/20110730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Titan) andando un po' all-in. Niente risposte per Yanez che pesca e concede.
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/fm14-santinelli.jpg"></div>&#10;&#10;			<div><i>Enrico Santinelli</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/9d/08/9d080dacc36b3b48b1e566de2fe560ae980e2a604e0be956478abec19367c8b8.jpg"></div>&#10;&#10;			<div><i>Enrico Santinelli</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game 1
 
@@ -58,7 +58,7 @@ Parte Yanez che fa [Ratchet Bomb](https://web.archive.org/web/20110730000000/htt
 
 by Andrea "Pikappa" Panebianco
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/fm14-busi.jpg"></div>&#10;&#10;			<div><i>Yanez Busi</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/8a/be/8abea478486dc2b005a5cf40f6cdd0c64c11f41557cd5de3a26634fc5d42e61b.jpg"></div>&#10;&#10;			<div><i>Yanez Busi</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game 2
 

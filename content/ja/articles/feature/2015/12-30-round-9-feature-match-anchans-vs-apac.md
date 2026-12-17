@@ -89,7 +89,7 @@ render_recovery:
 ---
 *森慶太*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/935.jpg)Draft を参照していただいた方が早そうなこのマッチアップ。  
+![](https://i.ormos.uk/cb/ea/cbea0f5e78758f1a4d3abb3b8966c2d23da00d261fe344fa1ef7a2fdc03a7060.jpg)Draft を参照していただいた方が早そうなこのマッチアップ。  
  まさしく「Draft の段階で勝敗は明らかだった」というわけか。
 
 ### 森勝洋 VS Win-Hong Tzeng
@@ -173,6 +173,6 @@ Anchans 2-0
 </div>
 </section>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gptaipei01/934.jpg)石田格もあっさりと消化試合の星を獲得し、まさしく快勝を遂げた Anchans。
+![](https://i.ormos.uk/73/1e/731ee144e281f69636a8b6636c3ea5b1b5da32d50b555ad600ae67ecd9be78fe.jpg)石田格もあっさりと消化試合の星を獲得し、まさしく快勝を遂げた Anchans。
 
 通算 8 勝 1 敗というリーディングスコアで決勝ラウンドへと進出することとなった。 果たして、森勝洋の RoY 計画は思惑通りに進んでいくのであろうか？

@@ -56,7 +56,7 @@ Phoenix Foundation。もう紹介の必要も無いだろう。ただ、今回�
 対するThe Brockafellers。実は自分達のチームも予選ラウンドで対戦しているのだが、そのマッチが終わった段階でThe Brockafellersの成績が３－２。驚くことに、ここからロチェスターラウンド５連勝を含む、６連勝で決勝まで勝ち上がってきた。その勢いのままに  
  Phoenix Foundationに土を付けることができるだろうか。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a803.jpg)**-Phoenix Foundation(Germany)**  
+![](https://i.ormos.uk/a2/5a/a25a68fd8ccd1fc32a0dcfdcdf72683d5b5fb21e9cefb71224d6db6e89860aa1.jpg)**-Phoenix Foundation(Germany)**  
  A:Marco Blume  
  B:Kai Budde  
  C:Dirk Baberowski
@@ -255,7 +255,7 @@ Blumeはスカージの緑では最高のアンコモンの一つである《ワ
 
 Blumeは《ペミンのオーラ/Pemmin's Aura》を確保し、《待ち伏せ司令官/Ambush Commander》も除去できるように。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a804.jpg)これでドラフト終了。最終的には
+![](https://i.ormos.uk/61/ad/61ad6908c1319df8c9061fa9ccad644cd5d4d95606bd85b112d9c2c0c0477295.jpg)これでドラフト終了。最終的には
 
 A:Marco Blume（緑青）ＶＳ　A:Brock Parker（緑青）  
  B:Kai Budde（白黒）ＶＳ　B:Wiliam Jensen（赤黒）  

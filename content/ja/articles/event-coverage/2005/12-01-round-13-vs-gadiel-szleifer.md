@@ -109,7 +109,7 @@ CALが環境に与えたインパクトは凄まじく、PTLAで固まりかけ�
 
 《金属ガエル/[Frogmite](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)》を犠牲にしつつ、維持マナの必要ない《ちらつき蛾の生息地/[Blinkmoth Nexus](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinkmoth+Nexus)》で黒マナの維持を可能にした（Szleiferのデックには《戦争の報い、禍汰奇/Kataki， War's Wage》対策として《暗黒破/[Darkblast](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darkblast)》が入っている）ものの、やはり驚愕した表情は隠しきれない。
 
-![Tooth and Nail](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tooth+and+Nail)
+![Tooth and Nail](https://i.ormos.uk/35/00/3500d372a667565b86d9cca1215bf0493eb404a7334f7a21a97f2e78c97890ea.jpg)
 
 浅原は更なる攻撃手段として《藪跳ねアヌーリッド/[Anurid Brushhopper](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anurid+Brushhopper)》を追加し、全く動くことの出来ないSzleiferへの一方的なビートダウンを続ける。
 

@@ -253,7 +253,7 @@ render_recovery:
   - Commando Raid
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a926.jpg"><br><i>大礒正嗣</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4d/7a/4d7a0d1d293ce532052d5cabb24cd527a6809b49180e998d36e41484eda5e2d0.jpg"><br><i>大礒正嗣</i></td></tr></tbody></table>
 
 大礒は3ラウンドに引き続きフューチャーされた。彼自身が新人王暫定首位という話題性を持っており、しかも今度の対戦相手が帝王Buddeだからだろうか。
 
@@ -277,7 +277,7 @@ Budde 先行で始まるが先に動いたのは大礒の《火花鍛冶/Sparksm
 
 Budde は《針撃ちゴルナ/Needleshot Gourna》で防衛網を築こうとするが、大礒は《溶岩スリヴァー/Magma Sliver》、《神経スリヴァー/Synapse Sliver》とプレイ。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a927.jpg"><br><i>King vs. Rookie</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ef/73/ef73f5fd7d6ac12a3690139644ec08a3884820883a7d020426a6b9b803ab5910.jpg"><br><i>King vs. Rookie</i></td></tr></tbody></table>
 
 大礒は《霧衣の壁/Mistform Wall》を出して《溶岩スリヴァー》でアタックして《針撃ちゴルナ》を殺そうとするが《原初の支援/Primal Boost》が逆に《溶岩スリヴァー》を返り討ち。
 
@@ -305,7 +305,7 @@ Budde は《針撃ちゴルナ/Needleshot Gourna》で防衛網を築こうと�
 
 しかしここからの攻防がすさまじかった。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a928.jpg"><br><i>Kai Budde</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5f/9e/5f9ee38ef9dbb887b7753891f6f9738643809b12a637c9298979ff097f1b55ed.jpg"><br><i>Kai Budde</i></td></tr></tbody></table>
 
 返しのターン Budde はエルフ2体でアタックし、すでに砲台が完成した大礒は少し考えた後二体ともノンブロック。すると Budde は全開で《部族の団結/Tribal Unity》を打ち込み大礒のライフを一気に1まで削ってみせた。大礒は《変異/Morph》の《泥岩皮の根こそぎ獣/Shaleskin Plower》を表にしてエンドすると、なんと次のターンに Budde は《暴食するゾンビ/Gluttonous Zombie》をトップデック！　3/3 Fearである。
 

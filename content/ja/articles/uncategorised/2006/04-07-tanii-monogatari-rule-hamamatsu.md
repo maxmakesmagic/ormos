@@ -539,7 +539,7 @@ Seat AのGame１が終了するのと前後する形で、浅原がコンボパ�
 
 ### Game 3
 
-![Gifts Ungiven](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)
+![Gifts Ungiven](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)
 
 既に谷井が勝利しているので、Tanii Monogatari は斎藤か片山どちらかが勝利すればいい。逆に Kiosk は石原と伊東の両方が勝たなければいけない。
 
@@ -572,7 +572,7 @@ Seat AのGame１が終了するのと前後する形で、浅原がコンボパ�
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gphama06/f_yasooka.jpg)*八十岡 翔太*
+![](https://i.ormos.uk/c8/2c/c82cf2879cfdbb5f85ebde68270db7aa3cc984e1c84b8ccc8ccb169033d9e358.jpg)*八十岡 翔太*
 
 **八十岡**　「《梅澤の十手/[Umezawa's Jitte](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte)》も《差し戻し/[Remand](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)》もとられちゃったんで、しょうがないからいつもの感じのは見送ったんだよね…」
 
@@ -797,7 +797,7 @@ Game 1
 
 しかし、浅原にも最後の奥義が待っていた。
 
-![Meloku the Clouded Mirror](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
+![Meloku the Clouded Mirror](https://i.ormos.uk/54/ee/54ee744c22e724fe42bf275099eb6ec62f2cc4259a4ae0c8e6205f31b81f4bbf.jpg)
 
 その名も《曇り鏡のメロク/[Meloku the Clouded Mirror](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror)》。《桜族の長老/[Sakura-Tribe Elder](https://web.archive.org/web/20060407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)》もキャストし、十分にブロッカーを用意した浅原。形勢逆転とまでは言わないが、五分弱くらいまでは持ち直しそうだ。いや、浅原連合では、「持ち直しそう」等という言葉を使ってはいけない。使っていい言葉はただ一つ、「持ち直した」だけだ。
 

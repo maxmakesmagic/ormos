@@ -208,7 +208,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/bigcup02/989.jpg)東野が 1 回マリガンの後、黒田先攻によるスタート。  
+![](https://i.ormos.uk/7f/37/7f370bc819f93297694af61cf4390d46f66f656924350d2b36b6eba7ab7cca37.jpg)東野が 1 回マリガンの後、黒田先攻によるスタート。  
  黒田お約束のマナクリーチャー《極楽鳥/Birds of Paradise》から《破滅的な行為/Pernicious Deed》と展開し、東野の《チェイナーの布告/Chainer's Edict》《腐肉戦士》に続く《ジェラードの評決/Gerrard's Verdict》にも《嘘か真か/Fact or Fiction》で対応と好調なすべり出しだ。
 
 マリガン後とはいえ東野も《嘘か真か》《ジェラードの評決》に裏打ちされた《(死を食うもの/Mortivore》（ 4/4 から）を出し、《影魔道士の浸透者/Shadowmage Infiltrator》をものともせず突撃を繰り返す。

@@ -247,7 +247,7 @@ render_recovery:
 ---
 ### ・若い世代
 
-![](https://www.wizards.com/sideboard/images/natjp03/a953.jpg)熱田直央。  
+![](https://i.ormos.uk/8e/8b/8e8b33a0b58b11c20dc051eb4a71a4a0327e01b7d25b0a850973cdf3f55f6a85.jpg)熱田直央。  
  16歳。  
  高校生。  
  若い！

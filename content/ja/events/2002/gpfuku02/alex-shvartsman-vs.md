@@ -137,7 +137,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/893.jpg) 中村先手。  
+![](https://i.ormos.uk/34/91/3491ac3ab2baaa95fe296c9b8779024f1d0b64eee91f6c6daecdb7e63178f01f.jpg) 中村先手。  
  序盤を《墓所を歩くもの/Crypt Creeper》から入り、安定した攻撃を続ける。  
  Alex は軽いクリーチャーで止めつつ、《エイヴンの風読み/Aven Windreader》へと続ける。  
  軽いデッキにしている中村は、持ち味を生かしてクリーチャーの相打ちを行いながら《恐ろしい死/Ghastly Demise》で《エイヴンの風読み/Aven Windreader》を除去し、休むことなく攻撃をするが、《ボールシャンの協力者/Balshan Collaborator》、《魂の災い魔/Soul Scourge》と、クリーチャーの質では Alex が一歩先を行っている。  
@@ -147,7 +147,7 @@ Alex 1 - 0 中村
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/894.jpg) 初手に 2 枚の森で始めた中村。その手札を Alex の《のぞき見/Peek》によって、中村の事故をさらしてしまう所から 2 戦目は始まる。  
+![](https://i.ormos.uk/4c/e2/4ce20b83475dabb94bcf4a4684b8f194a0a134ce8edce45b4285fb6dd39483ee.jpg) 初手に 2 枚の森で始めた中村。その手札を Alex の《のぞき見/Peek》によって、中村の事故をさらしてしまう所から 2 戦目は始まる。  
  次のドローで森を引いた中村は《葉の踊り手/Leaf Dancer》を出すが、これを《中略/Syncopate》されてしまい、もう中村は完全に Alex の手のひらで踊っているようなものである。
 
 そんな Alex は、《サイカトグ/Psychatog》、《セファリッドの斥候/Cephalid Scout》、《エイヴンの風読み/Aven Windreader》、その上に《ラクァタスのチャンピオン/Laquatus's Champion》と、もうこれ以上無いくらいに展開。

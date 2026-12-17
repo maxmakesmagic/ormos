@@ -44,9 +44,9 @@ archive_source:
   sha256: 4bf0696d1cf414752b47248d48135a124f81013074c8f68631e3fd27a4bd220b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat08/Top-8.jpg)
+![](https://i.ormos.uk/32/45/32455090a531c0b13c2faea810ee45011a864369adb69e3101455143aa164466.jpg)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat08/top8_Canonici.jpg)
+![](https://i.ormos.uk/55/6c/556cefa63d4f71b6170adb18e2292e20c20f4649c0e02c7e8bce6fa9024e03d0.jpg)
 
 **Nom et Prénom : Jean Baptiste Canonici**  
  Age: 20 ans  
@@ -56,7 +56,7 @@ render_recovery: []
  Votre carte du week-end ? Pacte de la Tombe  
  Vos chances pour le top 8 ? Si je gagnais mon quart, je pense que j'avais bien mes chances pour la suite   
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat08/top8_Alexandre-Riviere.jpg)
+![](https://i.ormos.uk/5d/6a/5d6a78f2ee9772f5d19f4e8b925ce933ff8030d94a338c9e25257b54d896cbc3.jpg)
 
 **Nom et Prenom : Alexandre River, alias Biverboat**  
  Age: 23  
@@ -66,7 +66,7 @@ render_recovery: []
  Votre carte du week-end ? [Bitterblossom](https://web.archive.org/web/20080803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom)  
  Vos chances pour le top 8 ? J'ai un bon matchup en quart   
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat08/top8_Frederic-Courtois.jpg)
+![](https://i.ormos.uk/ca/72/ca7206aaf93047ae502e5379aafab2eb6c07ec2272a96fc5accac5b55a2eb701.jpg)
 
 **Nom et Prénom : Fréderic Courtois**  
  Age: 34  
@@ -77,7 +77,7 @@ render_recovery: []
  Vos chances pour le top 8 ? pas terrible  
  Nombre de championnat de France? 11   
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat08/top8_Pierre-Malherbaud.jpg)
+![](https://i.ormos.uk/d6/e9/d6e995d0b9f474aa6ba44e13631b9fa7b4aa9358ee1382c7f077b8a4782b56f5.jpg)
 
 **Nom et Prénom : Pierre Malherbaud**  
  Age: 33  
@@ -88,7 +88,7 @@ render_recovery: []
  Vos chances pour le top 8 ? Pas brillantes, mauvais match-up en quart, même si j'ai déjà battu ce deck dans les rondes.  
  Nombre de championnat de France? 11   
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat08/top8_Peyronnel.jpg)
+![](https://i.ormos.uk/e2/84/e28477a948d5fde778edb4630f9d289924646f3bbcd2041a78201f828cabddea.jpg)
 
 **Nom et Prénom : Christophe Peyronnel**  
  Age: 30  
@@ -99,7 +99,7 @@ render_recovery: []
  Vos chances pour le top 8 ? 55/45 en quart, mon deck est plutôt pas mal pour le mirror  
  Nombre de championnat de France? 6   
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat08/top8_Olivier-Ruel.jpg)
+![](https://i.ormos.uk/f3/40/f340fa043d6df59d666df2efa873f6cfe1fb7b9f04d8deebc566b76a3126d3e2.jpg)
 
 **Nom et Prénom : Olivier Ruel**  
  Age:27  

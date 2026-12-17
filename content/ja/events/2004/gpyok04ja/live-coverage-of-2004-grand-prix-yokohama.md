@@ -462,7 +462,7 @@ render_recovery:
 
 結局《鼠の短牙/Nezumi Shortfang》《鼠の墓荒らし/Nezumi Graverobber》など何かをしながらマナを伸ばす必要があるために緑を選択。クリーチャーのサイズが何をどうやっても足りないため、除去は足りているという判断から《霜投げ/Frostwielder》を《蛇の皮/Serpent Skin》にチェンジしてデッキ構築を終えた。
 
-![](https://www.wizards.com/sideboard/images/gpyoko04/jf1.jpg)
+![](https://i.ormos.uk/d8/38/d838b8f51565e6820f13b4a112eaa23bb382f3080e32e45c386c36af8c886427.jpg)
 
 マナ加速は多量にあるのだがタッチカラーのダブルシンボルはデッキの癌になるために賢明な選択だといえるだろう。
 

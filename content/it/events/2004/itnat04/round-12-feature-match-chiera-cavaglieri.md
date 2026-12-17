@@ -77,7 +77,7 @@ render_recovery:
   - Blinkmoth Nexus
   occurrences: 20
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm17_1.jpg)
+![](https://i.ormos.uk/f4/7c/f47c379f08b1ea7aaab055908210a48c3cf7751958ce1a8ac9fac6ac6cd791f9.jpg)
 
 Arrivo purtroppo a partita già iniziata e trovo la seguente situazione: Cavaglieri (Affinity) con in gioco Chrome Mox, Seat of Synod e Skullclamp; Chiera (Big Red) con due Darksteel Citadel, 4 Montagne, Damping Matrix e Solemn Simulacrum.  
  Cavaglieri tenta di risalire la china pescando con 2 Thoughtcast ed una Thirst for Knowledge e calando 1 Myr Enforcer ed 1 Frogmite.  

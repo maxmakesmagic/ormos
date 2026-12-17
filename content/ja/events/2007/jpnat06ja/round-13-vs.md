@@ -397,7 +397,7 @@ render_recovery:
   - Shard Phoenix
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R13_Katayama.jpg">&#10;      <i>片山 英典（大阪</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/85/26/8526ff776b16a3f555e7ab39f2476aec6416d29856621e33b2d65d7f0a72109f.jpg">&#10;      <i>片山 英典（大阪</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 日本選手権のスイスラウンドも、残すところあと2つ。栄光の日本代表入りを賭けて、Top8入りへの勝負駆けが増えてきた。この一戦も、その位置づけのマッチのひとつである。
 
@@ -439,7 +439,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R13_Yamamoto.jpg">&#10;      <i>山本（大阪）</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/06/ec/06ec6ba1c5e6e3b1cbf37044b9a9118e455f013d457f8260b875c5c0021f9ae6.jpg">&#10;      <i>山本（大阪）</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 山本 昇平は最初の7枚をじっと見てプランを練るも、マリガンを選択。6枚対7枚のスタートとなった。
 

@@ -172,7 +172,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/914.jpg)信下先手。  
+![](https://i.ormos.uk/6a/61/6a61fe31d8bd64b50748085246f76415a998afaa7943be0b0702b6c76927930c.jpg)信下先手。  
  残念ながら土地が 2 枚で止まってしまい、その間に《リスのお喋り/Chatter of the Squirrel》から《ナントゥーコの信奉者/Nantuko Disciple》を呼び、攻撃を始める。  
  4 ターン程達、やっと待望の土地を引いた信下は《遊牧の民のおとり/Nomad Decoy》を出すが、これを森田は《やつれ/Waste Away》で丁寧に除去。
 
@@ -199,7 +199,7 @@ render_recovery:
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/913.jpg)信下のワンマリガンで始まる 3 本目。  
+![](https://i.ormos.uk/ef/1e/ef1e184d4d26b34906fa247342e1fa1a207e3e8c3fe2e64bd76dde7539edf0c6.jpg)信下のワンマリガンで始まる 3 本目。  
  信下はなんとかデッキは回り始めた様だが、森田の《陰謀団の拷問者/Cabal Torturer》が信下の《尊い癒し手/Hallowed Healer》などのシステムクリーチャーを片っ端から除去して行く。  
  その上に重ねて《ナルシシズム/Narcissism》を張り、《リスのお喋り/Chatter of the Squirrel》達がバリバリ攻撃を通して行く。
 

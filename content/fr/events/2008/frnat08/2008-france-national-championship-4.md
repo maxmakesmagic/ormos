@@ -64,7 +64,7 @@ render_recovery:
   - Firespout
   occurrences: 5
 ---
-![](http://www.wizards.com/sideboard/images/frnat08/Top-8.jpg) 
+![](https://i.ormos.uk/32/45/32455090a531c0b13c2faea810ee45011a864369adb69e3101455143aa164466.jpg) 
 
   
 
@@ -72,7 +72,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/frnat08/top8_Canonici.jpg) **Nom et Prénom : Jean Baptiste Canonici**  
+![](https://i.ormos.uk/55/6c/556cefa63d4f71b6170adb18e2292e20c20f4649c0e02c7e8bce6fa9024e03d0.jpg) **Nom et Prénom : Jean Baptiste Canonici**  
  Age: 20 ans  
  Vous faites quoi dans la vie ? : Etudiant en hôtellerie  
  Où habitez vous ? : Montpellier  
@@ -86,7 +86,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/frnat08/top8_Alexandre-Riviere.jpg) **Nom et Prenom : Alexandre River, alias Biverboat**  
+![](https://i.ormos.uk/5d/6a/5d6a78f2ee9772f5d19f4e8b925ce933ff8030d94a338c9e25257b54d896cbc3.jpg) **Nom et Prenom : Alexandre River, alias Biverboat**  
  Age: 23  
  Vous faites quoi dans la vie ? : Commerce de jeux de cartes à collectionner  
  Où habitez vous ? : Paris  
@@ -100,7 +100,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/frnat08/top8_Frederic-Courtois.jpg) **Nom et Prénom : Fréderic Courtois**  
+![](https://i.ormos.uk/ca/72/ca7206aaf93047ae502e5379aafab2eb6c07ec2272a96fc5accac5b55a2eb701.jpg) **Nom et Prénom : Fréderic Courtois**  
  Age: 34  
  Vous faites quoi dans la vie ? : gère www.laboiteacartes.com  
  Où habitez vous ? : Paris  
@@ -115,7 +115,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/frnat08/top8_Pierre-Malherbaud.jpg) **Nom et Prénom : Pierre Malherbaud**  
+![](https://i.ormos.uk/d6/e9/d6e995d0b9f474aa6ba44e13631b9fa7b4aa9358ee1382c7f077b8a4782b56f5.jpg) **Nom et Prénom : Pierre Malherbaud**  
  Age: 33  
  Vous faites quoi dans la vie ? : Rédacteur en chef de Lotus Noir  
  Où habitez vous ? : Paris  
@@ -130,7 +130,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/frnat08/top8_Peyronnel.jpg) **Nom et Prénom : Christophe Peyronnel**  
+![](https://i.ormos.uk/e2/84/e28477a948d5fde778edb4630f9d289924646f3bbcd2041a78201f828cabddea.jpg) **Nom et Prénom : Christophe Peyronnel**  
  Age: 30  
  Vous faites quoi dans la vie ? : J'ai un magasin de jeu (Overgrown à Clermont Ferrand)  
  Où habitez vous ? : Clermont-Fermond  
@@ -145,7 +145,7 @@ render_recovery:
 
   
 
-![](http://www.wizards.com/sideboard/images/frnat08/top8_Olivier-Ruel.jpg) **Nom et Prénom : Olivier Ruel**  
+![](https://i.ormos.uk/f3/40/f340fa043d6df59d666df2efa873f6cfe1fb7b9f04d8deebc566b76a3126d3e2.jpg) **Nom et Prénom : Olivier Ruel**  
  Age:27  
  Vous faites quoi dans la vie ? : Etudiant en Japonais  
  Où habitez vous ? : Paris/Lille  

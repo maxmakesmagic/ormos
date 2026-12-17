@@ -243,7 +243,7 @@ render_recovery:
 
 * * *
 
-![](http://www.wizards.com/sideboard/images/jpnat04/sf2_1.jpg)
+![](https://i.ormos.uk/d5/b6/d5b6304bb4a0d3a772f7782d957a2c5a55c3a0948f024d3c6b0ae6ffe2f7f3bc.jpg)
 
 　まずは一勝を重ね、世界選手権の権利を手にいれた二人、中村と津村。
 
@@ -309,7 +309,7 @@ render_recovery:
 
 　先手が津村に戻り、 1 ターン目《教議会の座席》セットから《彩色の宝球》。
 
-![](http://www.wizards.com/sideboard/images/jpnat04/sf2_2.jpg)
+![](https://i.ormos.uk/67/27/672787c08831b20f5bfa84a16e113e824ebfdd8b225d96764ae008837ca974c1.jpg)
 
 　そのまま 2 ターン目に《ダークスティールの城塞》を置き、《金属ガエル》を 2 枚並べ、《彩色の宝球》から黒マナを出し、《大霊堂の信奉者》まできっちり展開。
 

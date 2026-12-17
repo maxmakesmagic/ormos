@@ -325,7 +325,7 @@ render_recovery:
   - Mountain
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptsea04/fin1_1.jpg)
+![](https://i.ormos.uk/1d/15/1d151a51ad732dfef85e83371cf5cc56e3b7516cea12b8e07c1c3aeb7025636a.jpg)
 
 今もって現役で最前線に立ち続けている日本のプレイヤーの中で、石田格はもっとも長くて重いキャリアをクレジットしていることになる。彼がはじめて参戦したのは当時「ジュニア・プロツアー」と呼ばれていたイベントで、そのころは才能ある若手であっても一定の年齢になるまではツー本戦には参加できないという次第だったのだ。
 
@@ -367,7 +367,7 @@ Remieは続くターンも5/3と2/2でのアタック。石田は5/3《戦車》
 
 それでもやはりアタックするしかないRemieの《巨大戦車/Juggernaut》は《マイアの処罰者/Myr Enforcer》で相打ちにとられてしまい、戦闘後に《オキシダのゴーレム/Oxidda Golem》をRemieはブロッカーとして召喚した。
 
-![](https://www.wizards.com/sideboard/images/ptsea04/fin1_2.jpg)
+![](https://i.ormos.uk/20/48/20485f1900c0b2eb1f9c713ce5b0f28c6f9cf79ed5ec7a7208a6b5fbebcbae95.jpg)
 
 もはや石田格は《上位の空護り/Advanced Hoverguard》だけでなく《四足マイア/Myr Quadropod》をもアタッカーにまわせるようになり、Remieは《オキシダのゴーレム》を《四足マイア/Myr Quadropod》のブロックによって失った。そして、万策尽きたRemieはここで投了したのだった。
 
@@ -412,7 +412,7 @@ Remieは続く攻撃陣として《巨大戦車/Juggernaut》を召喚してき�
  そして石田の手札には《卑下/Condescend》。  
  かくて解決される《等時の王笏》。
 
-![](https://www.wizards.com/sideboard/images/ptsea04/fin1_3.jpg)
+![](https://i.ormos.uk/54/9c/549c739a8b26d164bb8d5b4aef311cb69864c2416a3bbc4a6420ef34fa3953fe.jpg)
 
 …ここでJeroen Remieは実は刻印するスペルをもっていないことを明かし、右手を石田へとさしだした。手札は《山/Mountain》だったのだ。
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: 20aace4ec22e1d2e9fc30f2d44a5b5c4545293699a370c62594a41b4273cd9aa
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/605.jpg)
+![](https://i.ormos.uk/25/6b/256bb09c672848844c3c7126096153f815765f33cfa3fa73cd9b5ba4d0b6b67c.jpg)
 
 2000 年世界選手権でベスト 4 を果たしている Klauser と、O'Mahoney-Shwartz 兄弟に次いで有名な兄弟 Duelist である Oliver。Team Challenge 2000 において世界の頂点をとった Black Ops の Ruel あの兄弟の兄貴のほうである。  
  これだけの顔ぶれとなると 3-0 ないし 2-1 ラインからの 4 戦目かと思えてしまうものだが、実際は 1-2 というライン。通算で 7-3 ということは、まさしく崖っ淵そのものであった。

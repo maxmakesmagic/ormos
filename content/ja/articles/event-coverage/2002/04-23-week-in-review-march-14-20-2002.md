@@ -138,7 +138,7 @@ render_recovery:
 ---
 ### プロツアー大阪
 
-![](http://www.wizards.com/sideboard/images/PTOSA02/677.jpg)前回アメリカ人がプロツアーに勝ってからちょうど一年。  
+![](https://i.ormos.uk/e2/e0/e2e066c73270a657b8fe10ae8f7270286525f0f430901f1da100756410707a06.jpg)前回アメリカ人がプロツアーに勝ってからちょうど一年。  
  その間にも Kai はあちこちでプロツアーに勝っていたりするのだが。  
  ともあれ、昨シーズンにデビューし、シーズン最後まで 2000-2001 ルーキー争いの最中にいた Ken Ho が、トロフィーを持ち帰ることになったのだ。  
  Ho は、今回のプロツアーに備えて Magic Colony でプレイテストしていたが、カナダ勢がバンクーバーを離れるときに彼らについていくことにした。  
@@ -159,7 +159,7 @@ render_recovery:
  これまで家族の中で最高のプレイヤーは、世界選手権で Top 8 入賞した兄 Antoine だった。  
  現在彼ら兄弟はふたたび同じスタートラインに立っている。
 
-![](http://www.wizards.com/sideboard/images/PTOSA02/699.jpg)Antoine、Olivier の Ruel 兄弟がそろって Magic Invitational に参加したのは半年前のことだったが、トーナメントは惨敗――兄弟そろって最下位の 16 位に終わった。  
+![](https://i.ormos.uk/2c/a2/2ca2b178545eab3d013d0ee8a6a253530bcd946443aa91b238b729685847aa5a.jpg)Antoine、Olivier の Ruel 兄弟がそろって Magic Invitational に参加したのは半年前のことだったが、トーナメントは惨敗――兄弟そろって最下位の 16 位に終わった。  
  しかし、それを嘆くこともないだろう。  
  ここ数年間、Invitational でビリになったプレイヤーは、翌シーズンのプロツアーで勝ってきている。  
  Ken Ho はこの流れを止めたのだろうか？  
@@ -175,7 +175,7 @@ Haim と同じく Top 8 入りを果たしたもう一人の新人が Osyp Lebed
  ちなみに純正 CMU の最高位は Brian Davis の 18 位である。  
  Lebedowicz は今シーズンからプロツアーに参加し始めたが、今回のマネーフィニッシュが強力な追い風となって、ルーキー争いに名乗りを挙げることになった。
 
-![](http://www.wizards.com/sideboard/images/PTOSA02/714.jpg)Top 8 の残りの枠を埋めたのは、ベテランの Jens Thoren と Rob Dougherty で、二人とも Top 4 に入賞した。  
+![](https://i.ormos.uk/92/74/9274491880d60354892653943ca7a07693a5cdeb94d193e0f03b1f8dd7c9f4ed.jpg)Top 8 の残りの枠を埋めたのは、ベテランの Jens Thoren と Rob Dougherty で、二人とも Top 4 に入賞した。  
  Thoren はサンディエゴに引き続き 2 度目の入賞という素晴らしい結果で、Player of the Year レースで 2 位に躍り出る。  
  彼は私に 10 点の差をつけて 2 位、私が 3 位をキープしているものの、以下差はほとんどないようなものだ。  
  それでも Kai は Thoren のはるか上なのだ。  
@@ -194,7 +194,7 @@ Haim と同じく Top 8 入りを果たしたもう一人の新人が Osyp Lebed
  しかしさすがは Kai、そこからすべてのラウンドを勝ち取って最終成績 24 位とまずまず。  
  Player of the Year レースでも 2 位以下をなかなか寄せ付けない。
 
-![](http://www.wizards.com/sideboard/images/MASTERSOSA02/477.jpg)Budde と 2 人のチームメイト Baberowski と Blume は、決勝で Panzer Hunters を倒してマスターズを制覇した。  
+![](https://i.ormos.uk/37/8a/378ade030eca3f92cd1f3931eae7c513a5bdcc2589e68d20cf4fe8dc36b9c51b.jpg)Budde と 2 人のチームメイト Baberowski と Blume は、決勝で Panzer Hunters を倒してマスターズを制覇した。  
  ほとんどマスターズに出場していない Hunters のメンバーだが、昨年の決勝までの長い道のりを今年も再現してみせた。  
  ここで彼らがゲットした DCI ポイントは、来年のマスターズに招待してくれるだろうか。
 
@@ -206,7 +206,7 @@ Haim と同じく Top 8 入りを果たしたもう一人の新人が Osyp Lebed
 
 <table><tbody><tr><td>Kai Budde</td>&#10;<td>Germany</td>&#10;<td>90 </td>&#10;</tr>&#10;<tr><td>Jens Thoren</td>&#10;<td>Sweden</td>&#10;<td>58 </td>&#10;</tr>&#10;<tr><td>Alex Shvartsman</td>&#10;<td>United States</td>&#10;<td>48 </td>&#10;</tr>&#10;<tr><td>Olivier Ruel</td>&#10;<td>France</td>&#10;<td>45 </td>&#10;</tr>&#10;<tr><td>Ken Ho</td>&#10;<td>United States</td>&#10;<td>43 </td>&#10;</tr>&#10;<tr><td>Gabriel Nassif</td>&#10;<td>France</td>&#10;<td>42 </td>&#10;</tr>&#10;<tr><td>Farid Meraghni</td>&#10;<td>France</td>&#10;<td>39 </td>&#10;</tr>&#10;<tr><td>Dirk Baberowski</td>&#10;<td>Germany</td>&#10;<td>38 </td>&#10;</tr>&#10;<tr><td>Marco Blume</td>&#10;<td>Germany</td>&#10;<td>37 </td>&#10;</tr>&#10;<tr><td>Robert Dougherty</td>&#10;<td>United States</td>&#10;<td>36</td>&#10;</tr>&#10;</tbody></table>
 
-![](http://www.wizards.com/sideboard/images/PTOSA02/821.jpg)Top 24 入賞で 2 位以下との差をさらに広げた Budde。  
+![](https://i.ormos.uk/58/0a/580a203b9f0de6d451e78affba1b38474d4a3a960c926279a39a739b1a7a2a16.jpg)Top 24 入賞で 2 位以下との差をさらに広げた Budde。  
  ランキング上位陣で彼との差を縮めることができたのは Jens Thoren ただ一人である。  
  大阪で Top 4 入賞した Jens は、ランキング 2 位に浮上した。  
  同じく大阪で結果を残した Ruel と Ho が上位に上がってきたことで、下位のランキングもかなり入れ替わっている。
@@ -216,7 +216,7 @@ Haim と同じく Top 8 入りを果たしたもう一人の新人が Osyp Lebed
 
 ### Rookie of the Year Race
 
-![](http://www.wizards.com/sideboard/images/PTSD02/460.jpg)
+![](https://i.ormos.uk/d0/ac/d0ac6d77246997ebbdb3e44475a7ffd9cc2a599db821d3548139cc068efc4196.jpg)
 
 <table><tbody><tr><td>Farid Meraghni</td>&#10;<td>France</td>&#10;<td>39 </td>&#10;</tr>&#10;<tr><td>Amiel Tenenbaum</td>&#10;<td>France</td>&#10;<td>28 </td>&#10;</tr>&#10;<tr><td>Osyp Lebedowicz</td>&#10;<td>United States</td>&#10;<td>24 </td>&#10;</tr>&#10;<tr><td>Shuuhei Nakamura</td>&#10;<td>Japan</td>&#10;<td>16 </td>&#10;</tr>&#10;<tr><td>Gerard Fabiano</td>&#10;<td>United States</td>&#10;<td>14 </td>&#10;</tr>&#10;<tr><td>Takayuki Nagaoka</td>&#10;<td>Japan</td>&#10;<td>14 </td>&#10;</tr>&#10;<tr><td>Christophe Haim</td>&#10;<td>France</td>&#10;<td>13 </td>&#10;</tr>&#10;<tr><td>David Kuykendall</td>&#10;<td>United States</td>&#10;<td>12 </td>&#10;</tr>&#10;<tr><td>Nikolaj Wolkoff</td>&#10;<td>Denmark</td>&#10;<td>12 </td>&#10;</tr>&#10;<tr><td>Giulio Barra</td>&#10;<td>Italy</td>&#10;<td>11</td>&#10;</tr>&#10;</tbody></table>
 

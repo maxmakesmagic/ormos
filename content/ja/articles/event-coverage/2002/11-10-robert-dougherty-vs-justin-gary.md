@@ -76,7 +76,7 @@ render_recovery:
 
 **Dougherty:**･･･いったいどんなスペルを隠したっていうのさ
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a366.jpg)
+![](https://i.ormos.uk/71/1f/711f8e631c243bbf7321f3fdf77f5958877d6a72a8af28ee4fd07f1f80e90a0c.jpg)
 
 苦笑しながらDoughertyは《嘘か真か/[Fact or Fiction](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)》を選択。そしてDoughertyは続くターンにも《強迫》をプレイ。ここでもGaryはレスポンスで《蓄積した知識》をプレイしてデッキを掘り進み、Doughertyは《対抗呪文/Counterspell》をさらに墓地に送り込んだ。
 
@@ -185,7 +185,7 @@ Doughertyはまず《スピリット》でアタック。ライフトータル�
 
 そして、とうとうJustin Garyは《渦巻く知識》をプレイしてパンプアップした7/7の《食うもの》と3/3《村》の村でアタックを開始。ブロッカーの存在しないDoughertyのライフトータルは一気に20⇒10と激減。ちなみにフェッチランド使用でGaryはライフが3点しか残っていないが、速攻つきクリーチャーに殴られでもしない限りは安泰なのである。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a365.jpg)ここで、Doughertyのラストターン。
+![](https://i.ormos.uk/53/60/5360eb137fc03c266da6187774bd28361a2a81ed61dc8b5952a35c11f78af88e.jpg)ここで、Doughertyのラストターン。
 
 彼がライブラリーからめくりだしたのは･･･
 
@@ -309,7 +309,7 @@ Doughertyも《陰謀団式療法/[Cabal Therapy](https://web.archive.org/web/20
 
 まずは指定された《ドルイドの誓い》が、そしてフラッシュバックで《対抗呪文/[Counterspell](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)》が墓地に送りこまれた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a363.jpg)そして、ここでGaryは腹を括った。
+![](https://i.ormos.uk/35/d8/35d8c8ec71a26e28f6a566bc2e7a21836c44d91642683ccee2d7163737c09932.jpg)そして、ここでGaryは腹を括った。
 
 《認識を食うもの/[Cognivore](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cognivore)》を『プレイ」してセット《樹上の村/[Treetop Village](https://web.archive.org/web/20021110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)》。･･･かくて8マナ12/12クリーチャーがエクステンデッドフォーマットの決勝戦でプレイされたのである。それも･･･普通に召喚されて、だ。
 

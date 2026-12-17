@@ -647,7 +647,7 @@ render_recovery:
 ---
 ### 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a903.jpg"><br><i>Akira Asahara in his quarterfinals</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/77/83/778386376ee6bea7a76a52b9cb705e33ed68afc5c1c27497b5ba7083fe1ab480.jpg"><br><i>Akira Asahara in his quarterfinals</i></td></tr></tbody></table>
 
 まずは準々決勝。  
  白青鳥デッキの浅原と、赤緑の塩津。
@@ -681,7 +681,7 @@ render_recovery:
 
 一方の浅原は、土地を多く引いて場に放つクリーチャーもいいとこ相打ちになっていくのだが、サイズ勝負を始めると勿論緑のデカ差が目立ってくるので、損な取引もいたしかたない。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a902.jpg"><br><i>Ryoma Shiozu in his quarterfinals</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/04/15/0415d0b297544d0c26453bdbeb7299e75eea11d3328b8aafe5fccccc6d369248.jpg"><br><i>Ryoma Shiozu in his quarterfinals</i></td></tr></tbody></table>
 
 だがそれを続けると、確実に手札が減っていって、最終的には守るものがいなくなった砦を、塩津はあっさり開放しにむった。
 

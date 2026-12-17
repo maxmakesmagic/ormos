@@ -122,7 +122,7 @@ render_recovery:
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpfin02/964.jpg"><br><i>中村 vs 森</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0b/6c/0b6cefa87b0af0883f61ed6fc99e05ea714cf6539f11ac9baf3c5f72c3b39e4c.jpg"><br><i>中村 vs 森</i></td></tr></tbody></table>
 
 　順調にお互い土地を並べ、先に動いたのは森。  
  　《渦巻く知識/Brainstorm》から《汚染された三角州/Polluted Delta》で手札のリフレッシュを行い、そこから《嘘か真か/Fact or Fiction》を連打しアドバンテージを広げていく。

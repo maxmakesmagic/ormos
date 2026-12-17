@@ -44,7 +44,7 @@ archive_source:
   sha256: c242f57a6b9a17643c31ef35701ab0033067333a8e9ec310592b499ff4fcf46e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a687.jpg)合計17ラウンドの長丁場も、いよいよ最終決戦。
+![](https://i.ormos.uk/3d/1c/3d1ca804a873b2038bd8d06b837b277bc3dab2087a3cfc828a26e596c6f0ab78.jpg)合計17ラウンドの長丁場も、いよいよ最終決戦。
 
 日本人初優勝、そして、ルーキーオブザイヤーどころかプロプレイヤーオブザイヤーまでも視野に入ってきた大礒。  
  今シーズン、Best 8に2回進出しながらも敗れ、三度目の正直に臨むJorstedet。
@@ -79,7 +79,7 @@ Jorstedet（手札3枚）
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a682.jpg)
+![](https://i.ormos.uk/37/c1/37c1ff028f40009355a0d1cd8921d0d716e3b47df65923177a17b4df6ad82379.jpg)
 
 2本入っている《溶岩使いの技/[Lavamancer's Skill](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill)》を引けなかった大礒、ここは気を取り直して行きたいところだが、あいかわらずパンチ力に欠ける初手。しかも、2ターン目に《ゴブリンのそり乗り/[Goblin Sledder](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder)》を引いてくるというチグハグさ。準決勝まではうまく噛み合っていた歯車が、微妙に狂いだしたかのようだ。
 
@@ -93,7 +93,7 @@ Jorstedet、そのまま悲願の初優勝に王手。
 
 **Game 3**
 
-![Sparksmith](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparksmith)
+![Sparksmith](https://i.ormos.uk/b7/14/b71403b9d189ab647e55dafdb8a9b0e601375cda3ca8b0376be4effaa78135a1.jpg)
 
 後がない大礒、またしても、除去も《溶岩使いの技/[Lavamancer's Skill](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill)》もない初手。しかも土地は2枚で、クリーチャーも微妙。そして、《ゴブリンのそり乗り/[Goblin Sledder](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sledder)》《激浪の生物学者/[Riptide Biologist](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Biologist)》と展開する大礒に対し、Jorstedetの２ターン目のアクションは、またもや《火花鍛冶/[Sparksmith](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith)》。これで大礒に《溶岩使いの技/[Lavamancer's Skill](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill)》があればまだまだゲームはわからないのだが、悲しいかな何もなし。
 

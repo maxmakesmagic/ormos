@@ -53,7 +53,7 @@ archive_source:
   sha256: d5ee1a0cc83e6d5108239d74068ca020c573f37297a517f6b10c1e978b3b4e42
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/euro02/a938.jpg)
+![](https://i.ormos.uk/8d/ea/8deae4de4b5fd161ec92649e47a5624e06c048b936d64d904d459ba3f27c5e3f.jpg)
 
 Stan van der Velden, wie kent hem niet? Wanneer hij op een toernooi aanwezig is, dan is hij ook aanwezig! Samen met zijn sidekick, Jan Doise zorgen zij voor veel spektakel. Indien Ruud Warmenhoven en Frank Karsten er ook zijn, is de gein compleet. Als laatste van deze Montley Crew moet een deel van het 'zwaar gestoorde Vlaamse semi professioneel' team genoemd worden: Luis, Peter, Gert en Swap.
 

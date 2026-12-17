@@ -44,7 +44,7 @@ archive_source:
   sha256: 0a7a05cbccce2f5f861a75f0e420da3c4699ffe19275de9207a119b897653545
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/469.jpg)
+![](https://i.ormos.uk/15/83/15831d6e280add0dbe38f1faa954689475652cbeaa583d370fc1db91eb38b777.jpg)
 
 之前的六屆世界大賽中，有三屆由歐洲人奪冠，另三屆則是由美國人稱霸。到底何方勢力能夠先搶下四屆冠軍？
 
@@ -53,14 +53,14 @@ Alex在第一盤以海島開局，並於二回下《掠奪人魚》；而Tom在�
 
 Tom van de Logt 1- Alex Borteh 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/465.jpg)
+![](https://i.ormos.uk/12/bf/12bf426741f65b5a0f39d5c9c748bbee4cf0f9c98cbd415ba6bf4ff81f47004e.jpg)
 
 Alex在第二盤一開局，便以猛攻表達出急欲奪回一城的決心。一回《珍珠三叉戟人魚》，二回《伏特里亞商人》，三回在《橫阻》之保護下打出《亞特蘭提斯領主》與《珍珠三叉戟人魚》，並以人魚大軍展開猛攻；在四回合結束時，已將對手的生命打到12。  
  雖然場上除地之外空空如也，Tom並不打算繼續保持沉默。由於對手於上回合回地發《橫阻》，他於此空檔中在四回合打出《烈火斷層》，一口氣將對手的四個人魚清光，觀眾立刻報以熱烈掌聲。之後Tom分別打出《火光幽靈》，以《焰舌卡甫》擊落Alex場上僅餘的生物，使得Alex不由得長嘆：「這樣要我怎麼贏？」。他於下回合立刻豎起白旗。
 
 Tom van de Logt 2- Alex Borteh 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/462.jpg)
+![](https://i.ormos.uk/aa/4d/aa4d3b52f807a6c89cc43193c2b8be9fa01d25b088ef6b74dbdfbb414cc1e661.jpg)
 
 和火速結束的另兩盤相比，為時十二回合的第三盤算是較長的一盤。Tom在對手的回合中終結《亞特蘭提斯領主》，第三回合定下《瘟疫噴獸》，搶下初期的優勢。Alex於四回合定下的《靜態球》雖使得局面略緩，但Tom不但有《黑暗祭禮》加速魔法力，並且由於套牌之魔法力曲線不高，所受之影響不多。七回合Tom打出增幅的《非瑞克西亞盾甲隊》，開始與噴獸搭配攻擊；Alex則在下回合定下《唱反調》，但啟動組合技之另一要件：生物，卻總是一下場便被殺掉。「這真是場夢魘啊 . . . 」確定自己無法應付場上這對生物後，Alex於第十二回合認輸。
 

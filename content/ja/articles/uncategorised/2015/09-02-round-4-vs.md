@@ -60,7 +60,7 @@ archive_source:
   sha256: a0a40f41c88ff52f06cbf4305714f6687131ddf1d09d5166db6ad3847b4a933a
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/962.jpg)
+![](https://i.ormos.uk/11/d6/11d63dc0cb278b7f074c800b76c2b151f077a02ed6c684a8945835a7e3462d26.jpg)
 
 Bye の貯金も解ける第 4 ラウンド。  
  勿論有名プレイヤーも全員ここから参加となるわけだが、今回のフィーチャリングマッチはかなりの豪華さである。
@@ -83,7 +83,7 @@ Bye の貯金も解ける第 4 ラウンド。
  そこまでは 2 人ともの計算の中にあった出来事なのだが、森にはもう 1 枚の未来あるカードを手にしていた。  
  これもまたドメインといえば必ず入っているであろうカード、Allied Strategy である。基本地形 5 種類を操り、対戦相手を絡めとって勝つこのデッキの強固な壁を作り上げる要素の一つである Allied Strategy 。
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/963.jpg)
+![](https://i.ormos.uk/24/eb/24eb74ea9791044bf45128870f113b6b33b308baae618c77f4a5ab7a10aa2791.jpg)
 
 森がこれをキャストした時点で Mountain は場に出ていなかったので 4 枚ドローに落ち着いたが、この 4 枚の中に更なる Strategy と、待望の Mountain が眠っていた。  
  次のターンの藤田の行動は先ほどと同じ Thunderscape Battlemageの赤キックを、同じくEvasive Action で返す。  
@@ -106,7 +106,7 @@ Bye の貯金も解ける第 4 ラウンド。
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/964.jpg)
+![](https://i.ormos.uk/3d/5c/3d5c71165733576bdb980272eab15e67a3f349685c304164793040a138873eff.jpg)
 
 先攻の森は Firest 、 Plains から Fertile Ground 、後手の藤田も Shivan Oasis 、 Forest から Thornscape Familiar と、お互い軽快な立ち上がり。  
  後に Kavu Titan を並べた藤田は Thornscape Familiar と一緒にビートダウンを開始する。  

@@ -44,7 +44,7 @@ archive_source:
   sha256: 35bf830cc5d6c49268777b36a197397434174346ab6464a3de21c840a18511f6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a619.jpg)
+![](https://i.ormos.uk/b4/07/b407664318ff8e97793dd24db27ac87f427845820dbb0af430d63b0a1a123587.jpg)
 
 ドイツの誇るデッキビルダー、Lippert（青白）と再開した岡本（赤緑タッチ白）。  
  昨日の最終戦を I.D. してから3 連勝し、現在日本勢首位である岡本は 8-2-1 の 25 point。ここを勝てばトップ 8 入賞が現実味を帯びてくるだけに、是非ともこれはモノにしたい一戦だ。対するのはドイツの強豪 Christoph Lippert。
@@ -91,7 +91,7 @@ Lippert も《秘教の十字軍/Mystic Crusader》を展開するが、岡本�
 
 《モスファイアの卵/Mossfire Egg》、《ミリキン人形/Millikin》と続く先行岡本。一方、悩んだ末に後手を選択したLippert は《のぞき見/Peek》で《容認される損失/Acceptable Losses》と《蛮族の狂人/Barbarian Lunatic》という岡本のハンド内容を確認してから、サモン《秘教の幻想家/Mystic Visionary》。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a620.jpg)
+![](https://i.ormos.uk/4b/a7/4ba74ed2ff3f90c229949d92abb128f7b582eb594f61054cf683e0d98c10e715.jpg)
 
 岡本は《卵》をキャントリップさせて（ここで《凶暴象/Rabid Elephant》を見事トップデッキ！）からサモン《蛮族の狂人/Barbarian Lunatic》。もちろん、続くターンに《凶暴象/Rabid Elephant》！
 
@@ -119,7 +119,7 @@ Lippert は次ターンに《雲を追うエイヴン/Aven Cloudchaser》で《�
 
 ここで一気に岡本が最終攻撃態勢に突入したかに思われた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd02/a621.jpg)
+![](https://i.ormos.uk/32/56/325624388972980d70e8f0d8a93726fce8d5372244cfddf6b39d998a71e939f1.jpg)
 
 しかし、Lippert は致命傷を負う前に《エイヴンの風読み/Aven Windreader》と《秘教の十字軍/Mystic Crusader》を展開し、しかも《十字軍》には次ターンに《霊力/Psionic Gift》がつくという充実振りであった。この段階でライフ差が13 vs. 8。
 

@@ -61,7 +61,7 @@ render_recovery:
 
 *「実はOnslaughtのカードを完璧には理解していない」*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a670.jpg)
+![](https://i.ormos.uk/cf/78/cf7854e6c931ecea74fa50645c67c7aebd198eadcaa4b3a6e4c0e42b93822195.jpg)
 
 というJonny Magicなのだそうだが、天性の才能と勝負勘とで見事に決勝ラウンド進出。通算10度目というのは大記録そのものであろう。はたして、このまま完全復活なるのだろうか？
 
@@ -105,7 +105,7 @@ Finkelのランドがしばらくストップしてしまうというアクシ�
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a671.jpg)
+![](https://i.ormos.uk/e7/0c/e70cbcf915fc3ff14d0c57947c8b04e4e6e5b0e08a520b16f3240763e2533ab0.jpg)
 
 Finkelは《非凡な虚空魔道士/[Voidmage Prodigy](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidmage+Prodigy)》を2ターン目に召喚するという立ち上がり。一方のReinhardは《変異/Morph》を連続展開。Finkelは《魔道士》でアタックし、ブロックされなかったところを見計らっての《猛士の襲撃/[Commando Raid](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commando+Raid)》をプレイして2匹目の《変異/Morph》を除去。
 
@@ -144,7 +144,7 @@ Fabio Reinhardt：《理由なき暴力/[Gratuitous Violence](https://web.archiv
 
 軽快に2枚のカードをサイクリングしつつ、先手Finkelは裏向きに《上昇するエイヴン》を召喚。これに対してReinhardtは《霧衣の壁》展開。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a673.jpg)
+![](https://i.ormos.uk/9f/35/9f355eed417eb081930db25f532382913606b206236b981f25c0ebb45ad6eb9e.jpg)
 
 Finkelは表返らせた《エイヴン》でのアタックでダメージレースを先行。Fabioは《不毛化/[Lay Waste](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+Waste)》でFinkelのマナベースを攻撃するも、すぐに青マナを引き当てたFinkelは淡々と次なる《変異/Morph》を場に送り出す。
 

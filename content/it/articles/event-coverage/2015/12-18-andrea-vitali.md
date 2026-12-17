@@ -44,7 +44,7 @@ archive_source:
   sha256: 7efdaa635733c3b8a304fdd6f31d894b159557dfdac1687413ee2f8cdb27acc3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/Vitali.jpg)Nome: Andrea
+![](https://i.ormos.uk/64/55/64553932994ae5deb84672f5ed616b4d9757b8a949b2a6694c48b74296648b86.jpg)Nome: Andrea
 
 Cognome: Vitali
 

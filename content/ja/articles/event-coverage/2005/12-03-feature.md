@@ -44,7 +44,7 @@ archive_source:
   sha256: e58c96d8c37b9e20919675754dac023472c0db020e1c10710ab4b0ca94ae66f4
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/tjapan.jpg)*王者諸藤率いる日本代表チーム*
+![](https://i.ormos.uk/45/5c/455c6dac2f71769146f48a64f8d4d5fbaa35468c4463ff76062536d9e63cc478.jpg)*王者諸藤率いる日本代表チーム*
 
 初日一位。二日目七位。三日目八位。一位のアメリカとの点差は12点。二位のポルトガルとの点差も10点。個人戦では華々しい結果を残したものの、さすがにチーム戦までは無理だ。だが、高望みはやめよう。十分じゃないか。既にもう日本はトップ８進出４人という前代未聞の成功に加え、プレイヤー・オブ・ジ・イヤーの栄冠までも手に入れているのだ。チーム戦王者の座を逃したぐらいどうってことない。それは、また次の機会の楽しみにとっておこう。
 
@@ -86,4 +86,4 @@ render_recovery: []
 
 ついに、日本チーム決勝進出である。豪腕の王者に導かれて。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/wrap.jpg)*明日の団体戦決勝は、アメリカ対日本！*
+![](https://i.ormos.uk/e3/be/e3be650e0ee76bc4c2bc1211258b8a8997a9546e03cb007d59e8ebaafcf3a11b.jpg)*明日の団体戦決勝は、アメリカ対日本！*

@@ -44,7 +44,7 @@ archive_source:
   sha256: 159f21f792bfc9542ee29c2b776d5d775f2a325fd05e4d38a6c2ab6197b7c826
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a706.jpg)*American Hero, Jonny Magic*　非常に興奮する日曜日を迎えることなった。
+![](https://i.ormos.uk/36/75/3675585a0f9c0a67d85d13fe9113ba1da002245670f10b6b9127e8a2ffa6a995.jpg)*American Hero, Jonny Magic*　非常に興奮する日曜日を迎えることなった。
 
 　日本プレイヤーからPT ベスト 8 がなんと一気に 2 人も生まれたと言うニュース。  
  　そして、あのFinkel が今シーズン 2 回目のベスト 8 入りを決めたのだ。
@@ -77,7 +77,7 @@ render_recovery: []
 
 　やることなすこと上手くいかず、 Finkel にやりたい放題やられ、とりあえずブロッカーをと《毒吐きゴルナ/[Spitting Gourna](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitting+Gourna)》を出してエンド。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a707.jpg)*Benjamin Caumes*　返す Finkel のターン。
+![](https://i.ormos.uk/8e/0a/8e0a3db00260088463fd4294524e34bad8da1a6a0b01511024e5ce3fcc0559d9.jpg)*Benjamin Caumes*　返す Finkel のターン。
 
 　ダブルストライカーを表がえし、唯一のブロッカーである《毒吐きゴルナ》を《無頓着の波/[Wave of Indifference](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wave+of+Indifference)》でかわして 2 本目を奪取。
 
@@ -103,7 +103,7 @@ render_recovery: []
 
 　さて、ライフ面で大きな損害を被ってしまったものの、《幸運を祈る者》が Caumes を癒しつづけ、状況は五分と五分。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a704.jpg)
+![](https://i.ormos.uk/f2/aa/f2aab69e5afcfc56fcfc8e6619be5dcdc10f178f3753a64162a4f704670dc391.jpg)
 
 　《クローサのむさぼり獣》と《うなるアンドラック》のコンボで Finkel の場を細かく削っていったり、《森林守りのエルフ》で攻めも守りも十分なはずだが、 Finkel の大きなクリーチャー軍団が、かまわず突き進んでくるではないか。
 

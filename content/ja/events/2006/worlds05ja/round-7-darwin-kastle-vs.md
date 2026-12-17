@@ -389,7 +389,7 @@ render_recovery:
   - Sundering Vitae
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r7_kastle.jpg">&#10;      <i>キャスル対森田。「伝説」対「現在進行形」</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/45/86/45865680740668644682384419a369764f11200f9127c502692c1c916af58d09.jpg">&#10;      <i>キャスル対森田。「伝説」対「現在進行形」</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 私の個人的な所見だが、アメリカの有名プロプレイヤーを（かなり大雑把に）大別すると、二つのタイプにカテゴライズされていくことになる。「ギャンブラー」と「ゲーマー」だ。
 
@@ -413,7 +413,7 @@ render_recovery:
 
 Kastleは豪奢な指輪をはずしてから、デッキを手に取った。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r7_ring.jpg">&#10;      <i>殿堂リングと、キャスル愛用のYMGダイス</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/3f/a3/3fa3d0c4c6ecf010f5eec17cc8060c54b95e1baacf7ebda8c699d5687246bf5f.jpg">&#10;      <i>殿堂リングと、キャスル愛用のYMGダイス</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 その正確な額面は（Wizardsいわく）企業秘密だということだが、伝え聞いたところによると時価200万円強。栄光の「殿堂リング」は純金製で、ダイヤをはじめとした宝石がちりばめられている。
 
@@ -449,7 +449,7 @@ Boros Deck Wins。
 
 **Darwin Kastle 1-0 森田 雅彦** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r7_morita.jpg">&#10;      <i>大阪の森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/08/d8/08d814caa0318838777564e7281e61c4d74c5e39adfa67cbc0564018eeb2ae3e.jpg">&#10;      <i>大阪の森田 雅彦</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 

@@ -87,7 +87,7 @@ render_recovery: []
 
 ### ■　木下　純一
 
-![](http://www.wizards.com/sideboard/images/gphir03/a968.jpg)　木下といえば蟹。蟹といえば木下で有名？な関西出身のプレイヤー。
+![](https://i.ormos.uk/05/0a/050a4578271ccdc8d4bda4b2e63f24283962601ac080eab39d15813db0ee6bfd.jpg)　木下といえば蟹。蟹といえば木下で有名？な関西出身のプレイヤー。
 
 　
 
@@ -97,7 +97,7 @@ render_recovery: []
 
 ### ■　石原　隼
 
-![](http://www.wizards.com/sideboard/images/ptchi03/a765.jpg)
+![](https://i.ormos.uk/57/6c/576cf93705406b399c7f2e5589d5f8f6400fdf9bafe62bef446fcccf36e4cdf2.jpg)
 
 　福岡期待のルーキー候補である石原　隼。彼は自分の確固たるプレイスタイルを身に着けており、それは世界にも通用することをすでに証明している。普段の練習は福岡のファイヤーボールで行っていて、池田　剛と共に練習をさせてもらっている効果が現れているのではないだろうか？　そう考えるとやはり人材が集まることによってより良い結果が生まれるのではないかと思う。
 

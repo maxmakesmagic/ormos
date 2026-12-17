@@ -229,7 +229,7 @@ render_recovery:
   - Draining Whelk
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptyok07/F_Mitamura.jpg)
+![](https://i.ormos.uk/7d/5c/7d5c1b8e48ef2b0eec423d8479fde88a1b99ae7b3b0f9d763c932f3802175d57.jpg)
 
 準々決勝が始まる前。ふと思いついて、大礒 正嗣(広島)に聞いてみたことがある。
 
@@ -261,7 +261,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/ptyok07/F_Wafo-Tapa.jpg)
+![](https://i.ormos.uk/83/94/8394db53f5676b1942f5586b116dbf81d8ee2fae89f4fc7e17c5e32ea196bebf.jpg)
 
 2ターン目に《ウルザの工廠/Urza's Factory》をセットという、なにやらきな臭いWafo-tapaに対して、三田村は序盤から順調にマナベースを伸ばしていき、3ターン目に《入念な考慮》。
 
@@ -321,10 +321,10 @@ render_recovery:
 
 惜しくも決勝は敗れた三田村だったが、自身の敗北を運などのランダム要素ではなく、自身のプレイの中に見つけ出し、真摯に受け止めた三田村の姿勢は、賞賛されるべきものでは無いだろうか。
 
-![](https://www.wizards.com/sideboard/images/ptyok07/F_Handshake.jpg) 
+![](https://i.ormos.uk/10/08/10082706c6c3ecd75e616d0765cdf042f9d6db27329e8ffdd028ca5ddffb5aa3.jpg) 
 
 このつみかさねこそが、プレイヤーを強くしていく。明日の自分は今日の自分よりきっと強い。
 
 ひとりひとりの歴史がひとりひとりの力となる、誰もが皆、自分自身の《永劫の年代史家》なのだ。
 
-![](https://www.wizards.com/sideboard/images/ptyok07/F_Trophy_Wafo-Tapa.jpg)
+![](https://i.ormos.uk/96/d0/96d04d96da5ce7649279d4d3865d7d30bd07941e9eda6b7515ea66dd872a26c0.jpg)

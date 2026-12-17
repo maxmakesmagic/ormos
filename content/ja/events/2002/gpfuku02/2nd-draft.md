@@ -109,7 +109,7 @@ render_recovery:
   - Obsessive Search
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpfuku02/922.jpg)APACを優勝して以来勝ち続けてる岡本尋だが GP はどうも巡りあわせが悪いらしくなようで今一つ戦績が良くない。  
+![](https://i.ormos.uk/5e/3b/5e3b6424b1598cda63de940eb2e322b35c030642d568fcf52499c019f3caa95f.jpg)APACを優勝して以来勝ち続けてる岡本尋だが GP はどうも巡りあわせが悪いらしくなようで今一つ戦績が良くない。  
  今回も 2 日目までは来たがこのドラフトで全勝しなければ Best 8 の目は無くきつい所だ。 同卓には石田格もおり、全勝するためにはかなりのデッキを作らなければならなそうだが、果たしてどうなるだろうか？
 
 初手は《思考を貪るもの/Thought Devourer》を取りなかなかのスタート。 6 手目までに《追い返し/Repel》、《霊気の噴出/Aether Burst》 2 枚と一気にバウンスを入手した。

@@ -146,7 +146,7 @@ render_recovery:
 
 **Game 2**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a924.jpg"><br><i>Krempels</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/66/18/6618bb532697436efb538e3afe1b9fac2c5e9db74304d5e88260de7383e569f7.jpg"><br><i>Krempels</i></td></tr></tbody></table>
 
 これがルーキーを狙うものの勢いなのか！
 

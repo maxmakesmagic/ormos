@@ -60,7 +60,7 @@ archive_source:
   sha256: ac2e7669b68d1f54e56894a923343fc95a85b999aaa7a663a03cbfd6ee67763b
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/872.jpg)
+![](https://i.ormos.uk/69/fc/69fcdc322ac4fe6a30388694b86d7171c3d5a49fbed95f3ac089d32d92b37bc0.jpg)
 
 「大会当日の早朝にひらめいた」というノークリーチャーデッキを駆りながら、ここまで 2 敗と好成績の石田格。対するはおなじみ「ボウズ」こと深田崇聖。  
  2人の対戦はときに冗談も飛び交う和やかな雰囲気の中、行われた。  
@@ -85,7 +85,7 @@ render_recovery: []
 
 石田格 1 - 0 深田崇聖
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/871.jpg)
+![](https://i.ormos.uk/13/8c/138cb6f6972a9ea4cb8984c0d6f6e7a48bb980f01c58522d0dbadd80c8dcd1d8.jpg)
 
 ### Game 2
 

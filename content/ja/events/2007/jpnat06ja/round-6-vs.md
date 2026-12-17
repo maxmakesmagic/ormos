@@ -229,7 +229,7 @@ render_recovery:
   - Wee Dragonauts
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R6_Kubota.jpg">&#10;      <i>久保田 健太</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/61/60/6160a3ee204e27c49814a808fd59bdcdbf4f81d4316042b25022de4745048071.jpg">&#10;      <i>久保田 健太</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 [Round 2に続いてのフィーチャーマッチ](/ja/events/2007/jpnat06ja/round-2-vs)となった清水。先ほどは「ソーラーフレア」絡みのでのフィーチャーだったのだが、このラウンドでは堂々の全勝対決としてお届けする。
 
@@ -271,7 +271,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R6_Shimuzu.jpg">&#10;      <i>清水 直樹</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/5d/3a/5d3a06ac1ab0836dd3743116a9fce2559630da64981a6be4a8c8eb17bf1d5a7f.jpg">&#10;      <i>清水 直樹</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 《屋根伝いのワイト》《羽虫小路の忍び寄る者/Gnat Alley Creeper》でビートダウンする久保田。清水は青マナが無くて一瞬手が止まるが、4ターン目には無事に《島/Island》を引き当てて事なきを得て、《宮廷の軽騎兵/Court Hussar》《小柄な竜装者/Wee Dragonauts》と召喚して、アタッカーのことごとくがタフネス1の久保田に、パワー1の《宮廷の軽騎兵》が斬りかかる。
 

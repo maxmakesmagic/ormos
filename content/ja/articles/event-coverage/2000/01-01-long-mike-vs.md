@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/904.JPG)
+![](https://i.ormos.uk/5d/cb/5dcbbb41b4a9338a90fcaedb8712651bb780fbf2b35c8491e24451ef8723b9a0.jpg)
 
 　ベスト 8 に残った Donate 5 人衆の一人が本年度アジア選手権優勝者でもある岡本尋。  
  　だが、さすがに今回は相手が悪いか。

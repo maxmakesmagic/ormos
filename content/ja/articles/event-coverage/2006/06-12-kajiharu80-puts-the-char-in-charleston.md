@@ -541,7 +541,7 @@ D-25の面々のもつ精神力の強さ、勝負強さがホンモノである�
 
 次なる一手を模索したい八十岡は《強迫的な研究》と《宮廷の軽騎兵》を同じターンに連打して手札を拡充。《天使》で攻撃を加えてからターンを渡すが、ここでWillyは《槌》をはずしての《稲妻のらせん/ [Lightning Helix](https://web.archive.org/web/20060612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) 》をプレイ。八十岡はこれをX=2の《棄却/ [Overrule](https://web.archive.org/web/20060612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrule) 》で退けてライフレースを18対9とリードした。
 
-![Sunforger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunforger)
+![Sunforger](https://i.ormos.uk/c6/f2/c6f2c3732ccd813f88fa3f08a68d01cf952eb844ccf8f42268f96341b2d9f4d8.jpg)
 
 しかし八十岡はタップアウトという隙を見せざるをえなくなっており、ここで《太陽打ちの槌》を纏わせた《セレズニアのギルド魔道士》がアタックを宣言すると…八十岡は1/3の《軽い騎兵》2体でブロック宣言。Willyは《ギルド魔道士》自身のパンプアップ能力を起動して一方的に敵陣の2体を葬った。その上でWillyはギルドランドをアンタップでプレイして（2点ダメージ）の《稲妻のらせん》を八十岡本体へと撃ちこみ、ライフレースを15対10というところまで押し戻した。
 

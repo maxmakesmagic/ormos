@@ -253,7 +253,7 @@ render_recovery:
   - Goblin Dynamo
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a717.jpg"><br><i>Mattias Jorstedt</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e4/d0/e4d043f72886fffa2824e294f72cdcb73368bb3985c7c1c68c6708d09eb8da99.jpg"><br><i>Mattias Jorstedt</i></td></tr></tbody></table>
 
 　今シーズン3回目のベスト8と圧倒的な実力を見せ付けている Jorstedt Mattias。対する Richard Hoaen はプロチームTOGITに所属するプレイヤーである。ちなみにTOGITはベニスで優勝した Lebedowicz Osypやルーキー暫定二位のCraig Krempelsなどがいるチームである。
 
@@ -282,7 +282,7 @@ Mattias はサイドボードから《ゴブリンの闘士/Goblin Grappler》�
 
 **Game 2**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a720.jpg"><br><i>Richard Hoaen</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f4/7d/f47d8e39a444ed1acebdebe223b46e9c65ba3646dec56c402f07b78b129f2030.jpg"><br><i>Richard Hoaen</i></td></tr></tbody></table>
 
 　2本目の Mattias は黒赤らしく序盤からテンポよく動き出す。《卑劣なアヌーリッド/Wretched Anurid》《刀刃スリヴァー/Blade Sliver》《不快な助祭》と展開していく。 Hoaen のほうは《刀刃スリヴァー》を変異で、《不快な助祭》は《死の脈動》で除去する。
 
@@ -302,7 +302,7 @@ Mattias はサイドボードから《ゴブリンの闘士/Goblin Grappler》�
 
 **Game 4**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a716.jpg"><br><i>Pro Tour Quarterfinals</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d2/6a/d26acb080448724ed5eec98c97c30c37744886d1ffad3da17b8176dfb809de33.jpg"><br><i>Pro Tour Quarterfinals</i></td></tr></tbody></table>
 
 Hoean は《ただれたゴブリン》、《新たな信仰》を2枚サイクリングして《鞭草の絡め手/Whipgrass Entangler》《臓物にかぶりつく者》と展開する。
 

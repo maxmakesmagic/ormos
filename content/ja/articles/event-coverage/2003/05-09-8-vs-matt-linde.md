@@ -46,7 +46,7 @@ render_recovery: []
 ---
 日本勢最上位で 2 日目を迎えた池田の初戦の相手は Matt Linde最近の成績はパッとしないものの世界選手権ベスト 8 などの戦績をもつれっきとした強豪プレイヤーである。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a864.jpg)*池田剛*池田のデッキは《溶岩使いの技/[Lavamancer's Skill](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill)》2 枚搭載の赤青、 Matt は赤白。ベスト 8に向かって幸先良くスタートを切れるのはどちらのプレイヤーであろうか。
+![](https://i.ormos.uk/45/26/4526a0286942717e5431d3bbccf097a3cb23a62b98fb452aaf83e49d9553b8fa.jpg)*池田剛*池田のデッキは《溶岩使いの技/[Lavamancer's Skill](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill)》2 枚搭載の赤青、 Matt は赤白。ベスト 8に向かって幸先良くスタートを切れるのはどちらのプレイヤーであろうか。
 
 **Game 1**
 
@@ -64,7 +64,7 @@ Mattは返すターンでまず《エイヴンの救い手》を場に出して�
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a865.jpg)*Matt Linde*先手池田は《映像の造形者/[Imagecrafter](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imagecrafter)》→変異と展開。Matt は変異を《プラズマの連鎖》でしとめた後に、 3ターン目《疾風衣の侵略者/[Gustcloak Harrier](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Harrier)》召喚する。これを池田は《うつろう爆発/[Erratic Explosion](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion)》でしとめ、さらに次ターンMattが召喚した《エイヴンの救い手》も《陽光の突風/[Solar Blast](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast)》を使用して討ち取った。
+![](https://i.ormos.uk/95/b2/95b283f9db06ecd4360a488dfc587026cc29f1c55a1ac4f2a18c706c54563515.jpg)*Matt Linde*先手池田は《映像の造形者/[Imagecrafter](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imagecrafter)》→変異と展開。Matt は変異を《プラズマの連鎖》でしとめた後に、 3ターン目《疾風衣の侵略者/[Gustcloak Harrier](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Harrier)》召喚する。これを池田は《うつろう爆発/[Erratic Explosion](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Explosion)》でしとめ、さらに次ターンMattが召喚した《エイヴンの救い手》も《陽光の突風/[Solar Blast](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solar+Blast)》を使用して討ち取った。
 
 《映像の造形者》で少しずつ Matt のライフを削る池田の前に 5ターン目に現れたのは《アヴァラックス/[Avarax](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarax)》。しかもライブラリからもう 1 枚もってくるおまけ付きである。これに対して池田は、変異クリーチャーをだして対応。Matt側もまた変異クリーチャー、《炎波の発動者》と召喚しお互いの場に 3 対ずつクリーチャーが並ぶこととなった。  
  　  

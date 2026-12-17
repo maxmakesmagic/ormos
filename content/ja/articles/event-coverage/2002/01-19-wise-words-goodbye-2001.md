@@ -74,7 +74,7 @@ render_recovery:
   - Rith, the Awakener
   occurrences: 1
 ---
-![](http://wizards.com/sideboard/images/PTNY01/902.jpg)
+![](https://i.ormos.uk/6b/ee/6bee5c80f8ec4c5109116b02430e90489979a1642b5c722f7f51ad90df4f482f.jpg)
 
 9 月 11 日(テロの日)のせいで、私は 2001 年が多くの人にとって最良の年ではなかっただろうと思う。しかし、2002 年は個人的には生まれて初めてカナダ国外で迎える新年でもあるし、変化や繁栄の可能性がある年だと楽しみに思っている。そして同時に、マジック社会についても、同じようにいい年であれと祈っている。あけましておめでとう、新年がいい年でありますように。
 
@@ -94,7 +94,7 @@ render_recovery:
 
 ### 最高のプレイヤー
 
-<table><tbody><tr><td><img src="http://wizards.com/sideboard/images/MI00/818.jpg"><br><i>Many people believe Kai's powers come from his magic sweater.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/74/df/74df2aaf40308182dc9d9072ae50671a1eb5a900c87b5e473ce9dfeb05b3177b.jpg"><br><i>Many people believe Kai's powers come from his magic sweater.</i></td></tr></tbody></table>
 
 多くの人々は、Kai Budde の力が彼の魔法のセーターから来ていると信じている。
 
@@ -112,7 +112,7 @@ Kai はマジックにおける将来のチャンピオン像の標準を書き�
 
 ### 最高の瞬間
 
-<table><tbody><tr><td><img src="http://wizards.com/sideboard/images/GPBIA01/892.jpg"><br><i>Ruel receives some beats from Ronaldson, his Patriarch lurking at the bottom of his deck.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a4/d7/a4d789cbd902d5a655a142615d857d92f1a762c17923626baffe5551bd2d4a1b.jpg"><br><i>Ruel receives some beats from Ronaldson, his Patriarch lurking at the bottom of his deck.</i></td></tr></tbody></table>
 
 Ruel は Ronaldson に殴られ、彼の《陰謀団の総帥/Cabal Patriarch》は彼のデッキの一番下に潜んでいた。
 
@@ -127,7 +127,7 @@ Ruel は Ronaldson に殴られ、彼の《陰謀団の総帥/Cabal Patriarch》
 
 ### 最高のパフォーマンス：プレイヤー
 
-<table><tbody><tr><td><img src="http://wizards.com/sideboard/images/PTNY01/912.jpg"><br><i>Mikey P, from Brooklyn, New York, had a red letter year.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/74/c4/74c44b468f01a531d26c7237e00e09de3dc8d1890e3f44e4b44524bf413e61e3.jpg"><br><i>Mikey P, from Brooklyn, New York, had a red letter year.</i></td></tr></tbody></table>
 
 ニューヨーク州ブルックリンの Mikey P にとって、去年は喜ばしい年だった。  
  Kai が最強だったのは間違い無いにせよ、去年は Mike Pustilnik にとっても忘れがたいシーズンであった。2001 年以前は、Mikey P はNeutral Ground でプレイしていて、かつて一度たまたまグランプリを抜けただけの好青年に過ぎなかった。これまでに逢ったことのないほどのナイスガイであり、彼のプレイは尊敬に価するものではあったけれど、彼の友人たちほどの尊敬を集めてはいなかった。
@@ -146,7 +146,7 @@ Ruel は Ronaldson に殴られ、彼の《陰謀団の総帥/Cabal Patriarch》
 
 最高のジャッジ
 
-<table><tbody><tr><td><img src="http://wizards.com/sideboard/images/USNAT01/883.jpg"><br><i>The next time you see Collin Jackson, shoot him... a smile!</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ca/c1/cac1f115b22d5b7a114387b35176f8fc54f685da3d4337de4c952168d4c642e7.jpg"><br><i>The next time you see Collin Jackson, shoot him... a smile!</i></td></tr></tbody></table>
 
 Collin Jackson に次に会う時に、彼に笑顔を！
 
@@ -173,7 +173,7 @@ US ナショナルズは過去三年間に出されてきた合計よりも多�
 
 2001 年は、日本のプレイヤーが躍進した年だった。プロツアーでトップ 8 に入り、個人戦でもすばらしい成績を残しながら団体戦マスターズでも決勝に残っていた。大阪の 27 才、藤田剛史。彼は日本人の最初のトップ 8 に、しかも日本国内開催のプロツアーで入賞し、最終的に Zvi Mowshowitz に決勝で敗れるまで勝ちのこり、マジック・インビテーショナルへも出場を果たすことになった。同じ週末に、プロプレイヤー石田格に率いられた Panzer Hunters は、決勝で AlphaBetaUnlimited.com に敗れるまで勝ちのこったのだ。そして、これはただの始まりにしか過ぎない。
 
-<table><tbody><tr><td><img src="http://wizards.com/sideboard/images/gpkob01/889.jpg"><br><i>Mori, one of Japan's finest players, is probably best described as 'frenetic.'</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ef/82/ef829b66f2f7d86dbb65b6138f8b1ba91ec9f99d4e717abb750ff87f86edc8a0.jpg"><br><i>Mori, one of Japan's finest players, is probably best described as 'frenetic.'</i></td></tr></tbody></table>
 
 森勝洋は日本最高のプレイヤーの一人であり、もっとも「熱狂的・情熱的」と言えるだろう。  
  　彼は、新人賞を取るために、2000～2001 年のシーズンの終わりまで森勝洋はプロ競技に参加していなかった。しかし、彼はその刺激的なプレイスタイルでそのルーキーシーズンの業績を印象づけたのだ。それまで、日本人プレイヤーは英語が使えないために、静かで礼儀正しいプレイに徹していると思われていた。しかし、森勝洋はその姿勢をはっきりと感じさせてくれた。そして、その彼の姿勢は、彼のゲーム・プレイの方法に現れていた。つまり、速いのだ。

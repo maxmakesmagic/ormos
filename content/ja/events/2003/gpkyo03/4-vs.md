@@ -109,7 +109,7 @@ render_recovery:
   - Anurid Murkdiver
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a973.jpg"><br><i>しゃみ修</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ef/ca/efcaae968f7b22fd429961a162bd70808c833a514761077c7eb4f7a728904cef.jpg"><br><i>しゃみ修</i></td></tr></tbody></table>
 
 まるで歪んだ鏡打ち。  
  2 人とも「シルバーコレクター」の異名を取り、そして 2 人ともその名を返上し、もう関西若手軍団とは呼ばせないぞと言う勢いをもった彼らの対戦が行われる。
@@ -132,7 +132,7 @@ render_recovery:
  　この隙にマナと布陣をじっくり固めた森田が 6 枚目の土地と共に《熱狂の猛禽/Frenetic Raptor》をキャスト。  
  　これを機に《熱狂の猛禽》と《乱打する岩角獣》で攻撃を始め、それを止めねばならない中村は大きく戦線を崩しつつその攻撃を止める。
 
-![](http://www.wizards.com/sideboard/images/gpkyo03/a974.jpg)　中村が劣勢に追い込まれる。  
+![](https://i.ormos.uk/b8/d2/b8d27ba443e270fc26a1c80384b4436e0f5168102f64403a821319ec49c6639c.jpg)　中村が劣勢に追い込まれる。  
  　だが、序盤に稼いだダメージのおかげで、森田のライフは 5 。  
  　  
  　いっきにたたみかけたい所で《冥府の世話人/Infernal Caretaker》を裏、表と返して、先程逃したアドバンテージを取り戻し、これで戦線を建て直す計画に出るが、次に森田が提示してきたのは《アヌーリッドの濁り水潜り/Anurid Murkdiver》。

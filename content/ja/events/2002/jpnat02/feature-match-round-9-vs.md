@@ -407,7 +407,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/jpnat02/942.jpg)
+![](https://i.ormos.uk/03/08/0308df810884be3385d649d3d908931c3615dc1e4879a34a0c3608153695617b.jpg)
 
 　後手の小野田はマリガンスタート。
 
@@ -439,7 +439,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/jpnat02/941.jpg)
+![](https://i.ormos.uk/c0/1e/c01e979177da1778db3646c2c92b80ff3cfaaa620e47935bd7782eb1615c73fc.jpg)
 
 　2 ターン目まで動かない浅原に対し、小野田は《ドルイドの抒情詩人/Druid Lyrist》に《はじけるこん棒/Crackling Club》をエンチャントし、ビートダウン開始。
 

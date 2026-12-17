@@ -735,7 +735,7 @@ render_recovery:
 ---
 お互いの経歴をざっと紹介しておくと、23歳フィンランド人のJarno Harkonenは今回でプロツアーの参加が5回目となる、中堅プレイヤーといったところ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jqf4_1.jpg">&#10;      <i>Jarno Harkonen</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e0/b2/e0b28a7a53211f6ac702a320da382cae226d49dfed1a36cb813a87c07b3d9164.jpg">&#10;      <i>Jarno Harkonen</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 この環境は赤黒のテンポデッキが好きで、なかでも《鼠の殺し屋/Nezumi Cutthroat》は大好きだそうだ。プレミアイベントでこれといった成績は残していないために、新鋭というくくりでいいだろう。
 
@@ -820,7 +820,7 @@ Harkonenの出した2種類に追加して《浄火の本殿/Honden of Cleansing
 
 ここまで激しい殴り合いをしていた両者とは思えないくらい6ターン目まで淡々とクリーチャーを並べるのみ。6ターン目になってやっとEvansの《空民の予見者/Soratami Seer》が初ダメージを与えた。そして《風見の本殿/Honden of Seeing Winds》を出してエンドと、1本目と同じような展開に。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jqf4_2.jpg">&#10;      <i>Murray Evans</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e2/19/e219bca98837653cf6378206cdb9671e7c7679b274e8407aae38e36eeddfc811.jpg">&#10;      <i>Murray Evans</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 だが今度は《松族のおとり/Matsu-Tribe Decoy》＋《野太刀/No-Dachi》というハメコンボがあり、相当辛いがEvansの大好きカードである《精神のくぐつ/Psychic Puppetry》が頑張った。
 

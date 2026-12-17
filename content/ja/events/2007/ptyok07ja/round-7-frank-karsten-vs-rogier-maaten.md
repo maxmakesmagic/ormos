@@ -165,7 +165,7 @@ render_recovery:
   - Mindstab
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R7_Karsten.jpg">&#10;      <i>フランク・カースティン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/08/23/08239e1e3caedde26464dc4f7f48f3730ea8bd574e1bb9a8ab9432c061ccdd57.jpg">&#10;      <i>フランク・カースティン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 このラウンドは、オランダ勢同士の対戦に注目した。今回はプロツアーだけあって海外勢同士のマッチアップを取る機会が多いのだが、日本にまつわるエピソードには事欠かない。
 
@@ -218,7 +218,7 @@ Karstenが手札破壊攻勢に打って出た。
 
 ### Game 3
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R7_Maaten.jpg">&#10;      <i>ロジャー・マーテン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/f4/3e/f43e2f91d04e9b2166b4c1076ee884e60d6fa20a358914f1d4ee4dedc8277f79.jpg">&#10;      <i>ロジャー・マーテン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 マナを並べあう展開から、Kartenが《精神攪乱》を、Maatenが《永劫の年代史家》をそれぞれ待機。Karstenの《虚空》が空振りに終わると、待機の明けた《永劫の年代史家》と共に、《疫病スリヴァー》をプレイ。これは2発目の《虚空》で手札のもう1枚と共に失うが、《永劫の年代史家》は残った。
 

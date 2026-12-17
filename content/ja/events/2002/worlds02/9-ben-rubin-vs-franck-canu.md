@@ -207,7 +207,7 @@ render_recovery:
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds02/a851.jpg"><br><i>Superman Ben Rubin</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/60/e5/60e5901bf850256b499ee724b5fc0bd35bcfddc2b123a9baad22a1b13dd02bd7.jpg"><br><i>Superman Ben Rubin</i></td></tr></tbody></table>
 
 　「Oh, so lucky!」
 
@@ -277,7 +277,7 @@ render_recovery:
 　うぉぉぉぉ。必死に方策を探す Franck 。何か何かないのかよぉ。きらりん。  
  　そして彼はただ一つの可能性を発見する。非常にか細く虚ろな蜘蛛の糸。
 
-![](http://www.wizards.com/sideboard/images/worlds02/a852.jpg)　慎重にマナを計算した後、決して間に合う事の無い《遊牧の民のおとり/Nomad Decoy(OD)》をキャストし、それを
+![](https://i.ormos.uk/bd/8a/bd8a937a37d252ae50c6d45af128128574f527cfc975050e6120c23638069b40.jpg)　慎重にマナを計算した後、決して間に合う事の無い《遊牧の民のおとり/Nomad Decoy(OD)》をキャストし、それを
 
 　《忘却の掌握/Grip of Amnesia(JU)》
 

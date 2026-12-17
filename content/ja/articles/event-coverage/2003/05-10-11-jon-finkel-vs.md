@@ -44,7 +44,7 @@ archive_source:
   sha256: 6df37209139c94730335e897758d0f15f0f1e18d29d81011b8eaef4b3876edaf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a821.jpg)*Finkel*　ここまで3 敗していてベスト 8 に残るためにはもうあとがない田代の前に立ちはだかるのは、ここまで2敗で勝ち抜いてきているあの Jon Finkel 。
+![](https://i.ormos.uk/84/59/84591cf02e229e48ca700948dcb9de534f97129e723dc9b6d57b705148b3c9a8.jpg)*Finkel*　ここまで3 敗していてベスト 8 に残るためにはもうあとがない田代の前に立ちはだかるのは、ここまで2敗で勝ち抜いてきているあの Jon Finkel 。
 
 　田代のデッキは赤緑、Jon のデッキは青黒。デッキ相性的には赤緑が有利だが、ジョンのデッキに搭載されている《墓所スリヴァー／[Crypt Sliver](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Sliver)》＋霧衣のコンボが決まれば勝負はどちらにころぶか分からない。
 
@@ -58,7 +58,7 @@ render_recovery: []
 
 田代が《樹を跳ねるロリアン/[Treespring Lorian](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treespring+Lorian)》を召喚するとJonは《霧衣の夢幻/[Mistform Dreamer](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Dreamer)》《萎縮した卑劣漢/[Withered Wretch](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withered+Wretch)》とならべチャンプブロックしつつ先に田代のライフを削りきろうとする。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a820.jpg)*Tashiro*　ここで田代は小考した後にエルフ以外でアタックをする。Jonはアタッカーのうち《樹を跳ねるロリアン》を《萎縮した卑劣漢》でチャンプする。そして田代は変異を召喚して終了。
+![](https://i.ormos.uk/ce/48/ce48231c48f9dc30a2ddcf20b4e6fed9676d2b2174fdf4cd9264fefa9795260e.jpg)*Tashiro*　ここで田代は小考した後にエルフ以外でアタックをする。Jonはアタッカーのうち《樹を跳ねるロリアン》を《萎縮した卑劣漢》でチャンプする。そして田代は変異を召喚して終了。
 
 　Jon はのこり 13 である田代のライフをあと 2 ターン以内に削りきるべく飛行戦力全員で攻撃を仕掛け残り6 まで追い詰め、チャンプブロッカーを2体並べた。が、次ターンの田代の攻撃でブロックし切れなかった変異《突進する石背獣/[Charging Slateback](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charging+Slateback)》が表がえりこれによりJonのライフが1歩はやく尽きることとなった。
 
@@ -82,7 +82,7 @@ render_recovery: []
 
 　田代は攻撃の手絶やさずに更に変異を召喚する。返すターンでジョンは《切り刻まれた軍勢/》アタックしつつ→《霧衣の夢幻》を召喚。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a819.jpg)*Round 11 Feature Match*　田代はさらに戦線に変異を送り出しこのまま一気に決めようとするが、次ターンJonはついに《墓所スリヴァー》を《ただれたゴブリン/[Festering Goblin](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin)》とあわせて場に送り出す。霧衣＋再生コンボで田代のクリーチャーを完全に封殺したかに見えたが、田代はここで満を持して《無頓着の波／[Wave of Indifference](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wave+of+Indifference)》をキャストし、全軍突撃。これによってJonの残りライフは4になり田代の手札には《プラズマの連鎖／[Chain of Plasma](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+of+Plasma)》があるため事実上Jonのライフは1。田代的には削りきれる算段だったのだろう。
+![](https://i.ormos.uk/42/0c/420c32143e797c8947b665979461d42ed3d36564fa3d9f0eec29d7953b198856.jpg)*Round 11 Feature Match*　田代はさらに戦線に変異を送り出しこのまま一気に決めようとするが、次ターンJonはついに《墓所スリヴァー》を《ただれたゴブリン/[Festering Goblin](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin)》とあわせて場に送り出す。霧衣＋再生コンボで田代のクリーチャーを完全に封殺したかに見えたが、田代はここで満を持して《無頓着の波／[Wave of Indifference](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wave+of+Indifference)》をキャストし、全軍突撃。これによってJonの残りライフは4になり田代の手札には《プラズマの連鎖／[Chain of Plasma](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+of+Plasma)》があるため事実上Jonのライフは1。田代的には削りきれる算段だったのだろう。
 
 しかしそこは世界に名をはせるJon Finkel 。
 

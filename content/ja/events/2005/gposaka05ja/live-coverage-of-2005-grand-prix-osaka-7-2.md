@@ -903,7 +903,7 @@ render_recovery:
 ---
 勝率90%と豪語する森勝だが、この大会を最後にしての引退をほのめかしており「池田さんと当たるのもこれで最後かもなー」とらしくないことを言っている。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/fin1.jpg">&#10;      <i>PS2の森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d1/8c/d18cdbf7b0ef14ccc9c9a904a7662a08982cffd04dbe58a47f94414780e72d09.jpg">&#10;      <i>PS2の森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 そんなトラッシュトークに池田は全く応えずに、完全に集中している決勝モード。いい状態になっている。
 
@@ -943,7 +943,7 @@ render_recovery:
 
 序盤から動いたのはやはり池田。2ターン目から《残酷な詐欺師/Cruel Deceiver》《鼠の殺し屋/Nezumi Cutthroat》と展開して森勝を攻め立てる。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/gposaka05/fin2.jpg">&#10;      <i> Shop-fireballproの池田 剛</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/a6/64/a664d25c28355f18a7a07476535945213279dfc03be2bccfa9712e01e5d16358.jpg">&#10;      <i> Shop-fireballproの池田 剛</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 森勝も《鼠の殺し屋/Nezumi Cutthroat》を《鼠の浪人/Nezumi Ronin》でブロックして4ターン目には《夜陰の本殿/Honden of Night's Reach》を設置。さっきと同じ展開にもっていこうとする。
 

@@ -733,7 +733,7 @@ The Finals 2004以来スタンダードをプレイしていないのでわか�
 
 それでは、忘れてるかも知れない人も多いかと思うが、気を取り直してGame1のひとコマを思い出して、ルール確認のコーナー。
 
-![Uyo, Silent Prophet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uyo%2C+Silent+Prophet)
+![Uyo, Silent Prophet](https://i.ormos.uk/b4/1c/b41c6a246f35fc82415d30fe80ad4ec50269a29b56367ca13345d1341f836542.jpg)
 
 大礒「あれは、《未熟な呪士/[Callow Jushi](https://web.archive.org/web/20050513000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Callow+Jushi)》のカウンターが《沈黙の預見者、ウヨウ/[Uyo, Silent Prophet](https://web.archive.org/web/20050513000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uyo%2C+Silent+Prophet)》のコピーで乗るかどうかを確認したんです」
 

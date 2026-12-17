@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *di Davide Tolle Bonati*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/Cavaglieri.JPG)**Nome**: William
+![](https://i.ormos.uk/e2/b2/e2b21ca1a9d40ce6c23994d38ce76672223d279ad7f2ce2e62f44212a7b1813a.jpg)**Nome**: William
 
 **Cognome**: Cavaglieri
 

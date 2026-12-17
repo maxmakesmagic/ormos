@@ -141,7 +141,7 @@ render_recovery:
   - Screeching Buzzard
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a907.jpg"><br><i>Budde</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b3/7c/b37c273855bc96febd1bb5e937d0801fdf56ed4177b5f6f3e89c9e40ba20ed1f.jpg"><br><i>Budde</i></td></tr></tbody></table>
 
 ファーストドラフトを 2 - 2 で終え、始まる 5 Round 。  
  　  
@@ -170,7 +170,7 @@ Maher の《幸運を祈る》が寿命を延ばし、何時まで経っても�
 
 突然の 2 対 0 取引で Budde のクリーチャーが一方的に死に、そのサイクリングで引いたカードがこれまたなんと《森林守りのエルフ/Timberwatch Elf》と、極上のドロー。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a905.jpg"><br><i>Maher</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/07/f2/07f26d771fa77ac7eb242c258506e9effd71f3f38a053ca879e77e0b610f7a24.jpg"><br><i>Maher</i></td></tr></tbody></table>
 
 細やかな 1 対 1 取引を続け、なんとか優位を保っていた Budde もこれには勝てない。  
  そのまま《森林守りのエルフ》の力を借り、 Maher が 1 本目を先取。

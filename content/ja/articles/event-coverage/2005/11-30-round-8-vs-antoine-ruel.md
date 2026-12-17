@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r8_kj.jpg)*会場内ただ一人の全勝をかけて戦う鍛冶 友浩*
+![](https://i.ormos.uk/b2/ac/b2acca84da917c3534504134feca120f3e88591da8af51851391e50d659e30c0.jpg)*会場内ただ一人の全勝をかけて戦う鍛冶 友浩*
 
 全勝でぶつかりあうのは先日行われたPTロサンゼルス優勝者で、世界最強Ruel兄弟の兄Antoine Ruelと、ベスト８が史上最も濃いと言われたGP北九州優勝で絶好調の鍛冶だ。
 
@@ -112,7 +112,7 @@ Antoineは《急使の鷹/[Courier Hawk](https://web.archive.org/web/20051130000
 
 Antoineは不機嫌にライブラリーを強く叩いてドロー。土地は引けず。鍛冶は《霊廟の牢番/[Mausoleum Turnkey](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mausoleum+Turnkey)》をキャストするが何も回収せず。土地が止まったAntoineを畳みかけるために攻撃力を持ったクリーチャーをキャストしたという感じだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r8_ruel.jpg)*プロツアーロサンゼルスで戴冠をはたしたばかりのルーエル兄*
+![](https://i.ormos.uk/79/58/7958207f864c05f91ec28b228d5e1c9dc4068a66562065c74df470903d909e86.jpg)*プロツアーロサンゼルスで戴冠をはたしたばかりのルーエル兄*
 
 Antoineは６ターン目にようやく４枚目の土地を見つける事ができ、《ヴィーアシーノの牙尾/[Viashino Fangtail](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Fangtail)》をキャスト。鍛冶は《遥か見/[Farseek](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek)》と《臭い草のインプ/[Stinkweed Imp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp)》を展開し、Antoineは深いため息をついた後に力無くドロー。
 

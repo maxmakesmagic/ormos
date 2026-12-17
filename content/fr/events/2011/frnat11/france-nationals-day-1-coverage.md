@@ -1162,42 +1162,42 @@ Louis ne pioche plus que des sorts bleus, incapable de les jouer avec une base d
 
 ### Quelle est selon toi la carte M12 la plus influente pour le standard?
 
-![](https://www.wizards.com/mtg/images/daily/events/frnat11/qq1%20Antoine%20Ruel.JPG) 
+![](https://i.ormos.uk/1b/c8/1bc8189c7eb1ce0bc233ebfdf858bbafe23202d848015aa9b7385cf68133657a.jpg) 
 
   
  Antoine Ruel: "Lightning Elemental"
 
   
 
-![](https://www.wizards.com/mtg/images/daily/events/frnat11/qq1%20Lucas%20Florent.JPG) 
+![](https://i.ormos.uk/83/16/8316516362bbd6cd68a716615e125eb41c75a480f32cd2b1656da73cb2abbf41.jpg) 
 
   
  Lucas "Coluche" Florent: "Rampant Growth"
 
   
 
-![](https://www.wizards.com/mtg/images/daily/events/frnat11/qq1%20Sylvain%20Lauriol.JPG) 
+![](https://i.ormos.uk/01/11/01114cbfee2f64b97160b80b93b29b1225934ea8baf464224eb9a4b2499d49cc.jpg) 
 
   
  Sylvain Lauriol: "Grim Lavamancer"
 
   
 
-![](https://www.wizards.com/mtg/images/daily/events/frnat11/qq1%20Julien%20Parez.JPG) 
+![](https://i.ormos.uk/22/38/2238e3e65ec3090465a0da7435d6efcbc02a4e42de942c279462eb547ae07817.jpg) 
 
   
  Julien Parez: "Timely Reinforcements"
 
   
 
-![](https://www.wizards.com/mtg/images/daily/events/frnat11/qq1%20Jonathan%20Rispal.JPG) 
+![](https://i.ormos.uk/5b/bc/5bbc9ab457a0d460bc2d5ee2dd16b0b36eb947ab71f60d1ae228978bd438be74.jpg) 
 
   
  Jonathan Rispal: "Primeval Titan"
 
   
 
-![](https://www.wizards.com/mtg/images/daily/events/frnat11/qq1%20Gonzague%20Allouchery.JPG) 
+![](https://i.ormos.uk/9f/5f/9f5fe328d053686b7d92262b62dd434cca854d9f66b0ce7c36390ad2fe733644.jpg) 
 
   
  Gonzague Allouchery: "Solemn Simulacrum"

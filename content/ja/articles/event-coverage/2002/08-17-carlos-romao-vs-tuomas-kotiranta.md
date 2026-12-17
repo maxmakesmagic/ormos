@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a575.jpg)*ブラジル vs. フィンランド*ともに大舞台を踏むのははじめてとなった "Brazilian Huey"こと Carlos Romao とフィンランド王者の Tuomos Kotiranta。ともにサイカトグを駆って栄光の舞台まで駆け上がってきた猛者同士の対決である。
+![](https://i.ormos.uk/1a/49/1a49bfb71071c5fce8904d7d3e2df94631dae57b0e2104a60df33e4d11fc5b97.jpg)*ブラジル vs. フィンランド*ともに大舞台を踏むのははじめてとなった "Brazilian Huey"こと Carlos Romao とフィンランド王者の Tuomos Kotiranta。ともにサイカトグを駆って栄光の舞台まで駆け上がってきた猛者同士の対決である。
 
 　双方、狙うは一撃必殺。お互いが小細工を弄するデッキ同士であるだけに、まさしく《激動/Upheaval》からの《サイカトグ/[Psychatog](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)》によるワンブローだけで決着をつけようという試合展開が予想される。  
  ちなみに、Romao が典型的な青黒《狡猾な願い/[Cunning Wish](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish)》型で、Kotiranta が赤をタッチした《燃え立つ願い/[Burning Wish](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish)》型だ。
@@ -75,7 +75,7 @@ render_recovery:
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a577.jpg)*フィンランド王者 Tuomas Kotiranta*後手ながら 1 マリガンを強いられてしまった Romao。しかし、そのあとのドローには文句のつけようがなかっただろう。序盤こそ Tuomas Kotiranta が展開した《サイカトグ/[Psychatog](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)》によっていくらかライフレースで先行されてしまったものの、肝心のカードアドバンテージ獲得合戦で大きな勝利をおさめることができたのだから。もちろん、大事に至る前に《サイカトグ/[Psychatog](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)》も《チェイナーの布告/[Chainer's Edict](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict)》されてしまっている。
+![](https://i.ormos.uk/3d/73/3d739a944146c04ba4c7a72aeeda7fef48e8886073e673ba396edbf02e1ca254.jpg)*フィンランド王者 Tuomas Kotiranta*後手ながら 1 マリガンを強いられてしまった Romao。しかし、そのあとのドローには文句のつけようがなかっただろう。序盤こそ Tuomas Kotiranta が展開した《サイカトグ/[Psychatog](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)》によっていくらかライフレースで先行されてしまったものの、肝心のカードアドバンテージ獲得合戦で大きな勝利をおさめることができたのだから。もちろん、大事に至る前に《サイカトグ/[Psychatog](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)》も《チェイナーの布告/[Chainer's Edict](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict)》されてしまっている。
 
 結局、3 発の《嘘か真か/[Fact or Fiction](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)》、2 枚の《綿密な分析/[Deep Analysis](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis)》を Calros Romao がキャストした段階で、対するTuomas Kotiranta にはその類のドローサポートはゼロ。墓地の枚数もマナの展開量にも倍近い差がついてしまい、勝敗の行方は明らかだった。あまりにもドローの内容に差がありすぎるのだ。
 
@@ -87,7 +87,7 @@ Tuomas Kotiranta は《嘘か真か/[Fact or Fiction](https://web.archive.org/we
 
 　しかし、この捨て身の戦法が意味するところ...つまり Carlos Romao のドロー加速を素通ししてしまったということでもある。《嘘か真か/[Fact or Fiction](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)》、《綿密な分析/[Deep Analysis](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis)》といったスペルを面白いように連鎖させはじめた"Brazilian Huey"は、ライフが 0 にならなければいいだけのことだ、と言わんばかりに悠然と《綿密な分析/[Deep Analysis](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis)》のフラッシュバックコストの 3 点のライフを支払い、ライブラリ－を掘り続ける。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds02/a578.jpg)*'Brazilian Huey' Carlos Romao*　自棄気味に特攻を繰り返す Tuomas Kotiranta ではあったが、とうとう頼みの綱である《サイカトグ/Psychatog》のアタックも《夜景学院の使い魔/Nightscape Familiar》によって阻まれてしまうこととなった。そして、Carlos Romao は悠々と《強迫/[Duress](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)》を打ち、Kotiranta には反撃の手段がまったく残されていないことを確認してから、《サイカトグ/[Psychatog](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)》をとうとう展開したのだった。  
+![](https://i.ormos.uk/98/3b/983b177f0be333133a369b8718efb86911af1662dab71fc1d9f3fa131874097c.jpg)*'Brazilian Huey' Carlos Romao*　自棄気味に特攻を繰り返す Tuomas Kotiranta ではあったが、とうとう頼みの綱である《サイカトグ/Psychatog》のアタックも《夜景学院の使い魔/Nightscape Familiar》によって阻まれてしまうこととなった。そして、Carlos Romao は悠々と《強迫/[Duress](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)》を打ち、Kotiranta には反撃の手段がまったく残されていないことを確認してから、《サイカトグ/[Psychatog](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)》をとうとう展開したのだった。  
  　  
  　追い詰められたフィンランド王者は「お願い神様!」と、ライブラリーを勢いよくドロー。その《強迫/[Duress](https://web.archive.org/web/20020817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)》をすぐさまキャストした。すると、"Brazilian Huey"は淡々とハンドをプレイマットの上にならべていった。
 

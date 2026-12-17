@@ -165,7 +165,7 @@ render_recovery:
   - Centaur Garden
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds03/a933.jpg)
+![](https://i.ormos.uk/75/7c/757cc7c94814d3ab6be07f125f57eeeff7ace8c12c67f002f6a72602b98a07c8.jpg)
 
 　Wise Words のライターとして、プレミアイベントの喧騒屋として今更紹介する必要の無い Gary Wise。しかし、単なる人気者に終わらないのは彼が残した幾つもの成績が証明している。対する Tomi Walamies、Team Punishers の一員としてPro Tour New Orleans での準優勝以来サーキットの重要な一員となっていたが、それ以降の成果に恵まれずグレイビートレインの乗車券をも失い一時は引退さえ囁かれていた。しかし、Pro Tour Venice の準優勝で劇的なカムバックを成し遂げ引退宣言も撤回している。
 
@@ -182,7 +182,7 @@ render_recovery:
 
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/worlds03/a932.jpg)
+![](https://i.ormos.uk/6a/b5/6ab5b05a4b77a7eb900fe238911d5aeba64b65ddd63706375b17771c6f835bd6.jpg)
 
 　手札を確認してちょっと嫌な表情を浮かべる Gary。しかし、ゲームは既に始まっている。この表情を素直に信じる者はマジックでは大成しないだろう。全てのシグナルには何かしらの意味があるはずだ。
 
@@ -204,7 +204,7 @@ render_recovery:
 
 **Game 3**
 
-![](http://www.wizards.com/sideboard/images/worlds03/a934.jpg)
+![](https://i.ormos.uk/30/65/306504660c0ba4350f8941705a3809c4275f2805821283ecf2069de32e3ef3a5.jpg)
 
 　再び微妙な表情を浮かべる Gary だが、今回はどんなブラフが隠されているのだろうか。対する Walamies は対照的に手札を見ても全くシグナルを発しない。Wise が動なら Walamies は静のプレイヤーだ。沈黙は金、雄弁は銀という言葉もあるが、それはマジックでも同じなのだろうか。
 

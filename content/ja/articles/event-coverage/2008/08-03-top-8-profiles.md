@@ -44,7 +44,7 @@ archive_source:
   sha256: 4001b41bc420fdb48ff0e771aad1089f17b94210be81ccf28e8296f30dbd3ec0
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/T8Tanahashi.jpg)*■棚橋 雅康／Tanahashi Masayasu* 
+![](https://i.ormos.uk/40/96/409676a6213268475ae6e7cf748bd66b4b2d2c578c727b22f022c19cf23f03fb.jpg)*■棚橋 雅康／Tanahashi Masayasu* 
 
 **ホームタウン**：新潟  
 **年齢**：24  
@@ -70,7 +70,7 @@ render_recovery: []
 **マジック以外での主な業績を教えてください：**  
  なし
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/T8Yoshimori.jpg)*■吉森 奨／Yoshimori Sho* 
+![](https://i.ormos.uk/f8/cf/f8cfad6fabb34a074cc8e6a396c470993822f70e3c7ea7ad919304cff81c82cf.jpg)*■吉森 奨／Yoshimori Sho* 
 
 **ホームタウン**：千葉LMC　ホビーステーション川崎店　CC  
 **年齢**：24  
@@ -97,7 +97,7 @@ render_recovery: []
 **マジック以外での主な業績を教えてください：**  
  大学時代はずっとアカペラしてました。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/T8Yoshida.jpg)*■吉田 宏史／Yoshida Hiroshi* 
+![](https://i.ormos.uk/c8/c7/c8c758d6e1a88bd34f928af0ec30fe04457321337046dd039547161b11fdb848.jpg)*■吉田 宏史／Yoshida Hiroshi* 
 
 **ホームタウン**：水島  
 **年齢**：20  
@@ -124,7 +124,7 @@ render_recovery: []
 **マジック以外での主な業績を教えてください：**  
  （※記入なし）
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/T8Ueda.jpg)*■植田 勝也／Ueda Katsuya* 
+![](https://i.ormos.uk/fd/4b/fd4b7506aa189ee382e6ce89daa45844e7f13f04e1d4b73e0483b9f3cb4812d2.jpg)*■植田 勝也／Ueda Katsuya* 
 
 **ホームタウン**：名古屋らへん  
 **年齢**：29  
@@ -152,7 +152,7 @@ render_recovery: []
 **マジック以外での主な業績を教えてください：**  
  なし
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/T8Takahashi.jpg)*Takahashi Yuuta* 
+![](https://i.ormos.uk/0e/7a/0e7adaee6711a47870387fae57dcc737d0209aaa862021e23971a79be4fbe6d4.jpg)*Takahashi Yuuta* 
 
 **ホームタウン**：東京  
 **年齢**：22  
@@ -208,7 +208,7 @@ render_recovery: []
 **マジック以外での主な業績を教えてください：**  
  なし
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/T8Otsuka.jpg)*■大塚 高太郎／Otsuka Koutaro* 
+![](https://i.ormos.uk/c5/d0/c5d02abd6c174584aae8fb59a8a4795ac2315d2bd0d52b6dc8bf1dcfb40759d3.jpg)*■大塚 高太郎／Otsuka Koutaro* 
 
 **ホームタウン**：神奈川県相模原市  
 **年齢**：25  
@@ -235,7 +235,7 @@ render_recovery: []
 **マジック以外での主な業績を教えてください：**  
  （記入なし）
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpkob08/T8Ikeda.jpg)*■池田 剛／Ikeda Tsuyoshi* 
+![](https://i.ormos.uk/35/0c/350ce96abe31e17929ed5592fb03a128ed7967b9705508e8ca17efe79752e3b2.jpg)*■池田 剛／Ikeda Tsuyoshi* 
 
 **ホームタウン**：福岡市  
 **年齢**：35  

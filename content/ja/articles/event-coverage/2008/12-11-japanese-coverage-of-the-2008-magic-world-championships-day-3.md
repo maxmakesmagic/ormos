@@ -200,7 +200,7 @@ Randleのマリガン後の手札は1ターン目からは動けないものの�
 
 **高桑**　「2本目勝ちました」
 
-![Crucible of Worlds](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crucible+of+Worlds)
+![Crucible of Worlds](https://i.ormos.uk/f5/d1/f5d12a4f00fe866f4338ec51b17c40566bf1e26935625b0e4f122a2cbfdd89f3.jpg)
 
 高桑は、1ターン目の《三なる宝球/Trinisphere》こそ《Force of Will》でカウンターされるものの、土地が止まり気味な対戦相手に、X=1の《虚空の杯》からの《世界のるつぼ/[Crucible of Worlds](https://web.archive.org/web/20081211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds)》《不毛の大地/Wasteland》コンボで完全に動きを封じ込め、《賛美されし天使/Exalted Angel》でのビートダウンを決めていた。
 
@@ -401,7 +401,7 @@ Randleの手札のうちの一枚《炎の投げ槍/[Flame Javelin](https://web.
 
 無事？
 
-![Chrome Mox](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chrome+Mox)
+![Chrome Mox](https://i.ormos.uk/d7/02/d702d789dcce6ff9bd109d667b1758e8a953a274195f538c9ac2891c7b0b3e52.jpg)
 
 **渡辺**　「雨ざらしで荷物びしょびしょでしたよ...《金属モックス/[Chrome Mox](https://web.archive.org/web/20081211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)》が金属じゃなくてただの紙のカードだって思い出しました...」
 
@@ -1562,7 +1562,7 @@ Michielliはマナを残してターンを終了する。
 
  
 
-![Cranial Plating](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)
+![Cranial Plating](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)
 
 ***川崎**　「次に、親和ですけど...直接池田さんにきいてみましょう。池田さん、親和はどうでしたか？」*
 

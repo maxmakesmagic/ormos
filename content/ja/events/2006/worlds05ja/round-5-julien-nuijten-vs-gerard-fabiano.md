@@ -437,7 +437,7 @@ render_recovery:
   - Shadow of Doubt
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r5_nuijten.jpg">&#10;      <i>昨年度世界王者、ジュリエン・ヌイテン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/26/01/26014a7ec94a466dc14553a83f7eec1d7f2f6928d63bb655bb9c2a3a3ab6ddb4.jpg">&#10;      <i>昨年度世界王者、ジュリエン・ヌイテン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 さて、「歴史と伝説」が１つのキーワードとなっている今回の世界選手権であるが、せっかくなので昨年度の王者についても見てみたいと思う。
 
@@ -458,7 +458,7 @@ render_recovery:
 丁度、フィーチャリングテーブルの話題になったので、今回のフィーチャリングテーブルについて軽く触れておこう。  
  世界選手権におけるフィーチャリングテーブルは、開催国の伝統的な様式をオマージュするというのがここ数年の通例となっている。例えばシドニーでの世界選手権の場合にはアボリジニーの生活様式をオマージュする…といった具合だ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r6_area.jpg">&#10;      <i>和風フューチャリングエリア、あなたも観戦にいらしては？</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/a5/59/a5595e2c631362042c95b8daaf6cb23bb33b2f11b1dc34f11bbb4b1a0c3ce4a1.jpg">&#10;      <i>和風フューチャリングエリア、あなたも観戦にいらしては？</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 当然、それは今年の世界選手権についてもいえるわけで、開催国がどこかと言えば、それは当然日本であり、日本といえば何かといわれれば…われわれ日本人からすれば意見は色々あるだろうとは思うが、今回選択された物は畳と日本庭園、そして竹だったのである。今年のフィーチャリングテーブルは畳敷きなのである。
 
@@ -490,7 +490,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r5_fabiano.jpg">&#10;      <i>アメリカのジェラード・ファビアノ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/1b/8d/1b8d626da0e3f9733760be9e19a64be3312af7897868bd71619961e66d3deef7.jpg">&#10;      <i>アメリカのジェラード・ファビアノ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 後攻のGerardが１ターン目からギルドランド経由で《深き闇のエルフ/Elves of Deep Shadow》をキャストしたのを見て、Julienが長考する。手札には《島/Island》も《沼/Swamp》もあり、《マナ漏出/Mana Leak》も《闇の腹心/Dark Confidant》もある。できればこのターンに《闇の腹心/Dark Confidant》をだしてアドバンテージシステムを完成させたい所ではあるが、やはり２ターン目の《惑乱の死霊/Hypnotic Specter》は怖い。Julienが本当にそんなことを考えていたかどうかは定かではないが、長考の末に《闇の腹心/Dark Confidant》キャスト。当然返しのターンには《惑乱の死霊/Hypnotic Specter》が登場。
 

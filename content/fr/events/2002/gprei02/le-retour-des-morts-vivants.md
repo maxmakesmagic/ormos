@@ -53,7 +53,7 @@ archive_source:
   sha256: 4033ae156dbafce41a890174493dda57ad06ec392a0b9d8f537b8bcdc2d3c1a9
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gprei02/a981.jpg)
+![](https://i.ormos.uk/0d/c9/0dc905fd6d4d66497f1194a8e322874e4c5878aec7bfeeb87a7ce2a0455b4516.jpg)
 
 Je vous l'avais bien dit qu'on trouverait des dinosaures sur ce tournoi. 
 

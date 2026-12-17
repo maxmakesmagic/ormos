@@ -565,7 +565,7 @@ render_recovery:
   - Wing Shards
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r15_mori.jpg">&#10;      <i>森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/59/58/59582a1eb5970b3de0eb8ff7932b781815b5857f8b1c6dfd50713f0a84bdfe2b.jpg">&#10;      <i>森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 もはやフィーチャリング席の常連となった感のある森であり、椅子の上でのデュエルの回数を畳の上でのデュエルが追い越してしまってもおかしくない勢いだ。現時点で昨日のドラフト６連勝を含む８試合連続で負けなしと絶好調である。
 
@@ -626,7 +626,7 @@ CALに限らず、《壌土からの生命》をアドバンテージエンジ�
 
 森　「かー、ちくしょー！」
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/r15_karsten.jpg">&#10;      <i>フランク・カーステン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/40/71/4071202adba748be531cec81183bae1fd0c0c478802710a3836c5245581be134.jpg">&#10;      <i>フランク・カーステン</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 そして予想通りの《外殻貫通/Hull Breach》によって《象牙の仮面》と《金属モックス》が破壊される。刻印したカードも含めて３：１交換だ。まだドローエンジンも獲得していない森にとってこれは手痛いダメージだ。そして、手札が２枚となった森に追い討ちをかけるように、Karstenの手札破壊が突き刺さる。１枚目の《陰謀団式療法/Cabal Therapy》（宣言《嘘か真か/Fact or Fiction》）は森の手札には無かったものの、それによって２枚の手札である《等時の王笏》と《金属モックス》があらわになる。それらは２枚目の《陰謀団式療法》とそのフラッシュバックによってディスカードさせられ、ついには森の手札は０に。
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/918.jpg)
+![](https://i.ormos.uk/93/78/9378423c80d2c88d789b76af184bf49f4c7936d935c74fbd764a4056f7935201.jpg)
 
 日本選手権 2 連覇、Final's 2 度の優勝という日本人最強プレイヤーの一人である塚本俊樹。  
  最近の戦跡は今ひとつだがやはり実力は頭一つ上の所に位置するだろう。昔の強さが戻ってくれば優勝候補の一人なのだが . . . はたしてどうか？
@@ -73,7 +73,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/920.jpg)
+![](https://i.ormos.uk/cc/de/ccdeec9b701ac303eb7d61eda0ca927debf49d8504a45dd97337c243bf819729.jpg)
 
 両者ともマリガンは無かったが安藤のマナが 2 マナで止まっている間に塚本の《 Balshan Griffin / ボールシャンのグリフィン 》《 Cephalid Retainer / セファリッドの家来 》が展開され、ようやく 3 マナ目を引いて安藤もブロッカーを展開するものの《 Cephalid Retainer / セファリッドの家来 》の強力な能力によって、排除されてしまい押される一方となる。  
  《 Repel / 追い返し 》、《 Ghastly Demise / 恐ろしい死 》《 Ather Burst / 霊気の噴出 》等を使い善戦するものの、やはり序盤の事故がきつく安藤は投了を宣言した。
@@ -82,7 +82,7 @@ render_recovery:
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/919.jpg)
+![](https://i.ormos.uk/61/6f/616f3b5d5a602eb2c10236045e5e782b2416688d71656c04e6d90af7a72a0490.jpg)
 
 事故さえなければ勝ちきれると判断したのか安藤後手を選択、これが吉と出るか凶と出るか。  
  こんども双方ともマリガン無し、塚本のハンドは土地ばかりで苦い顔だがスタートした。《 Thought Eater / 思考を食うもの 》を場に出し攻撃態勢に入る安藤、塚本のブロッカーとして用意した《 Aven Fisher / エイヴンの魚捕り 》をバウンスしながら殴り続けたいところだが塚本の場に《 Hallowed Healer / 尊い癒し手 》が登場してしまい殴れない状態に。  

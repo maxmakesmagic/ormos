@@ -474,7 +474,7 @@ render_recovery:
 
 1st Pack:*Odyssey*
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a778.jpg)1st Pick:《セファリッドの家来/Cephalid Retainer》
+![](https://i.ormos.uk/90/21/9021d349410c6797f64b88ca6951da58dcc83e0080fa01ed464399aee8178a55.jpg)1st Pick:《セファリッドの家来/Cephalid Retainer》
 
 2nd Pick:《エイヴンの煙の紡ぎ手/Aven Smokeweaver》
 

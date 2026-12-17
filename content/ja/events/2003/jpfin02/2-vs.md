@@ -339,7 +339,7 @@ render_recovery:
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpfin02/993.jpg"><br><i>中村</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/bb/da/bbdae7ef8c4ffb710ad9a97e146e1533ed7108d2473301c9c330851e62839ca9.jpg"><br><i>中村</i></td></tr></tbody></table>
 
 　1 本目、まず中村の土地が沼 2 枚でストップ。  
  　その隙に小野田が《アンデッドの剣闘士/Undead Gladiator》で中村をこつこつ殴り始めるが、中村がこれを《チェイナーの布告/Chainer's Edict》で何とか除去。
@@ -353,7 +353,7 @@ render_recovery:
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpfin02/992.jpg"><br><i>小野田</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7b/7c/7b7c3063177d458898263f80f913c9ab1708c45376742dc1dc2ed166204f4683.jpg"><br><i>小野田</i></td></tr></tbody></table>
 
 　小野田のマリガンからゲーム開始。
 

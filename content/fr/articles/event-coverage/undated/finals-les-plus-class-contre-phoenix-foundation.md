@@ -45,7 +45,7 @@ Les Allemands ont pris l'habitude de mettre un jeu bleu noir contrôle entre les
 
 Pour le troisième paquet, Les Plus Class ont pris un Shivan Zombie pour le deck noir-rouge, laissant Agonizing Demise à Gabriel et Fertile Ground pour Nicolas, qui se dirigeait doucement vers un jeu cinq couleurs, ce qui s'est confirmé lors du paquet suivant avec son choix pour Scorching Lava, la meilleure carte du paquet. En ouvrant son propre paquet, il a tout de suite pris Harrow, histoire de ne pas laisser de doutes. Les Allemands ont fait trois picks assez solides, dont Faerie Squadron pour Dirk et se sont ensuite gavés avec le paquet de Marco, qui ne contenait "que" Repulse, Agonizing demise et Kavu Titan, ils ont néanmoins choisi de laisser le Titan, donnant le Demise a Kai et le Vodalian Zombie à Dirk. Ceci a laissé le Kavu Chameleon et le Titan à Olivieri; qui s'en est trouvé assez content.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a756.jpg)*Dirk Baberowski vs. Gabriel Nassif*
+![](https://i.ormos.uk/61/42/61426f88d10c5362a0b196e8b7741a297c7e2116c6e27244f72fc43ee1a3f496.jpg)*Dirk Baberowski vs. Gabriel Nassif*
 
 Après Invasion, Amiel semblait largement avantagé par rapport à son adversaire, malgré la bonne combinaison de couleurs de Marco, tandis que Dirk semblait avoir un léger avantage pour sa partie en miroir bleu-noir et Kai un léger désavantage grâce à la diversité de sources de mana de Nicolas et à ses deux grosses bestioles.
 

@@ -413,7 +413,7 @@ render_recovery:
   - Seedborn Muse
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/qf_kaji.jpg">&#10;      <i>準々決勝を戦う鍛冶 友浩</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/64/e3/64e3a3f4a9b0905b48906e53bc28964f519ce589f0fc0c65565a5f6e391812ec.jpg">&#10;      <i>準々決勝を戦う鍛冶 友浩</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **鍛冶 友浩**：使用デッキ・白緑　スタンダード成績・6-0  
 **Andre Coimbra**：使用デッキ・緑黒青8 Specter　スタンダード成績・3-3
@@ -504,7 +504,7 @@ Coimbraは2枚の手札を見やり、そして…静かにうなずいてこれ
 
 **鍛冶 –2 Coimbra -1** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/qf_andre.jpg">&#10;      <i>アンドレ・コインブラ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/41/c4/41c4927227457f94b051f6b7c35eeb10724437936562a2e4338129aaec4fa9a2.jpg">&#10;      <i>アンドレ・コインブラ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 4
 

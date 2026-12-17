@@ -49,7 +49,7 @@ archive_source:
   sha256: abb911adca0c1ea99243c3ab5ad4c5769559f5f4c19d78a0341403e094f4ddb8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a525.jpg)世界最高のプレイヤーが新エクステンデッドというフォーマットについてコメントしてくれるというのだから、誰もが耳をそばだてていることだろう。
+![](https://i.ormos.uk/a8/59/a85912b49d9b3a3bc458d928c000fd9c9deffd5809601546b477a40b1c94f309.jpg)世界最高のプレイヤーが新エクステンデッドというフォーマットについてコメントしてくれるというのだから、誰もが耳をそばだてていることだろう。
 
 Kai Buddeとその仲間たちがメタゲームを分析したうえでこの週末に持ちこむベストのデッキと考えたのが･･･黒青の「リアニメイト」（墓地再生）デッキだった。
 

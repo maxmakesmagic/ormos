@@ -301,7 +301,7 @@ render_recovery:
   - Swamp
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/qf_saitomerkel.jpg">&#10;      <i>齋藤 vs. Merkel</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e3/1c/e31cf5b8b6d3e629db42ee35ca4ee0cf2e1a7ad3642b68ce0fb76fac517e7e56.jpg">&#10;      <i>齋藤 vs. Merkel</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ドラフト終了後、取材をしつつ各自の構築を見て回っていた。齋藤とMerkel、両者のデッキを見比べた時に、どちらが有利になるのか全く見当がつかなかった。わかっていたのは、この決勝ドラフトが若干協調性に欠けていたことと、齋藤のデッキが黒単であること、そしてMerkelのデッキが《彩色の星/Chromatic Star》《時間の渦/Temporal Eddy》以外の「スペル」を有しない青緑であることだ。
 
@@ -343,7 +343,7 @@ Merkelの《珊瑚のペテン師/Coral Trickster》を《蠢く肉裂き/Drudge
 
 **齋藤 1-1 Merkel** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/qf_saito.jpg">&#10;      <i>齋藤</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/29/1a/291a1a7ffddbf441b8b675b6cf2b68e1667d634e530878ec8a4b0329e3346a13.jpg">&#10;      <i>齋藤</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 3
 
@@ -388,7 +388,7 @@ Merkelの《珊瑚のペテン師/Coral Trickster》を《蠢く肉裂き/Drudge
 
 **齋藤 2-2 Merkel** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/qf_merkel.jpg">&#10;      <i>Merkel</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/02/4d/024ddd7800e0c8f7a686b7e7328780a2195576bd67ad40cae35da2638eac4450.jpg">&#10;      <i>Merkel</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 5
 

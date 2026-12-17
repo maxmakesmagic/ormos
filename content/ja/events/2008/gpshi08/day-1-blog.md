@@ -1150,7 +1150,7 @@ render_recovery:
 
 Winner – 山田屋 耕平
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/864.jpg"><br><i>グランプリ静岡2001王者、山田屋 耕平</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2a/25/2a253817ab77b59a1c4ce870a02057fbbcb9bad6795470bbc4610e5681596614.jpg"><br><i>グランプリ静岡2001王者、山田屋 耕平</i></td></tr></tbody></table>
 
 トップレアの圧倒的なクオリティに、チープなコモンカードのシナジーが挑む戦い。
 
@@ -1470,7 +1470,7 @@ GP静岡前日のことだが、中村 修平(大阪)はこんな事を言って
 
 <table><tbody><tr><td>&#10;<h3>Q1. 現在のスタンダードで一番強いデッキはなんだと思いますか？</h3>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/QQ_Watanabe.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/gpshi08/QQ_Yasooka.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/gpshi08/QQ_Ruel.jpg"></td>&#10;</tr>&#10;<tr><td><b>渡辺 雄也(東京):</b></td>&#10;<td><b>八十岡 翔太(神奈川):</b></td>&#10;<td><b>Olivier Ruel(フランス):</b></td>&#10;</tr>&#10;<tr><td>赤単です。他のデッキがアドバンテージを稼いでいる中、軸が違うんで。</td>&#10;<td>エレメンタルですね。(「…それはどういう？」) そりゃエレメンタルっていったら《目覚ましヒバリ/<a>Reveillark</a>》にきまってるでしょ。 </td>&#10;<td>スタンダードほとんど練習してないけど…フェアリーだったらいいなと、思ってるよ。なぜかって？Wafo-tapaにもらったこのデッキがフェアリーだからだよ！</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a4/f1/a4f1ecc529b42fb6cbd39a0a12614705ff937b2384ca4f03cebda53f3a9e777d.jpg"></td>&#10;<td><img src="https://i.ormos.uk/15/a8/15a81b2c86780f42b096c7e81d5c89181503d23ecff26dd7ada7ce8838c18566.jpg"></td>&#10;<td><img src="https://i.ormos.uk/b3/2a/b32aac2b47b221c47250838c938b8477f8120247e2e70e4f5b15156dfab765cb.jpg"></td>&#10;</tr>&#10;<tr><td><b>渡辺 雄也(東京):</b></td>&#10;<td><b>八十岡 翔太(神奈川):</b></td>&#10;<td><b>Olivier Ruel(フランス):</b></td>&#10;</tr>&#10;<tr><td>赤単です。他のデッキがアドバンテージを稼いでいる中、軸が違うんで。</td>&#10;<td>エレメンタルですね。(「…それはどういう？」) そりゃエレメンタルっていったら《目覚ましヒバリ/<a>Reveillark</a>》にきまってるでしょ。 </td>&#10;<td>スタンダードほとんど練習してないけど…フェアリーだったらいいなと、思ってるよ。なぜかって？Wafo-tapaにもらったこのデッキがフェアリーだからだよ！</td>&#10;</tr>&#10;</tbody></table>
 
   
 
@@ -1478,7 +1478,7 @@ GP静岡前日のことだが、中村 修平(大阪)はこんな事を言って
 
 *By Keita Mori*
 
-![](http://www.wizards.com/sideboard/images/gpshi08/artist0.jpg)
+![](https://i.ormos.uk/b7/bc/b7bc7443745774789d1386a52ec35c3cbafad7907f147fb04fc4dd4b73694c69.jpg)
 
 会場直後から決して途切れることのない長蛇の列。
 
@@ -1486,13 +1486,13 @@ GP静岡前日のことだが、中村 修平(大阪)はこんな事を言って
 
 百聞は一見にしかず。この《野生語りのガラク/Garruk Wildspeaker》を見よ！
 
-![](http://www.wizards.com/sideboard/images/gpshi08/artist1.jpg)
+![](https://i.ormos.uk/a3/13/a313b175a904fd0055f5d80c26e629744c15c20f4bd920c98cd389f0df1fd378.jpg)
 
 ちなみに、先ほどの《野生語りのガラク》の「目から怪光線」エフェクトは、フォイル（箔押し）カードの表層部を丁寧にカッターナイフで削って紋様をつけるという匠の業だ。
 
 とにかく仕事が丁寧なアレクシー。
 
-![](http://www.wizards.com/sideboard/images/gpshi08/Aleksi.jpg)
+![](https://i.ormos.uk/e0/57/e05795108c9261aefa58933507e03872b1cc778678e47071747288b82540e5e1.jpg)
 
 はっとするような端正な顔立ちで、ドレッド気味のブロンドヘアが印象的なアレクシー。彼は数々の作品にビジュアルを提供している29歳のアーティストで、パリ在住。
 
@@ -1500,7 +1500,7 @@ GP静岡前日のことだが、中村 修平(大阪)はこんな事を言って
 
 **アレクシー**　「海のむこうに私のアートを愛してくれているファンがこれだけいてくれるなんて、感無量です！」
 
-![](http://www.wizards.com/sideboard/images/gpshi08/kenji.jpg)
+![](https://i.ormos.uk/15/10/15105119b7908958cd36586a2542b39bf1909bd84db5b849cf925e658e004da9.jpg)
 
 日本を、いや、世界を代表するトッププロである**津村 健志**（広島）も三時間かけてサイン会に並んでいる。カードにサインをもらうためだけに来場された方も多いようだ。
 
@@ -1508,7 +1508,7 @@ GP静岡前日のことだが、中村 修平(大阪)はこんな事を言って
 
 ちなみに、冒頭の《野生語りのガラク》は津村がサインしてもらった一枚だ。
 
-![](http://www.wizards.com/sideboard/images/gpshi08/proof.jpg)
+![](https://i.ormos.uk/38/3f/383f3042ddd048e5b6b23b7d16f17b9c6cc800dae783fd9efd0baf4d654bffd9.jpg)
 
 カードを忘れてしまった方、ほしいけどまだ持っていないという方もご安心あれ。ウィザーズ社公認の原画プリントやカードプルーフ（写真）のようなグッズも販売されている。
 
@@ -1520,7 +1520,7 @@ GP静岡前日のことだが、中村 修平(大阪)はこんな事を言って
 
     *By Naoaki Umesaki*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R3_Yamaoka.jpg"><br><i>山岡 直記</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/38/08/3808b2ad30a878ee06365d9f12a72d4e9ed6fe84627001a5392214631aef23db.jpg"><br><i>山岡 直記</i></td></tr></tbody></table>
 
 さて、いよいよ始まった『グランプリ静岡』。この第3ラウンドからフィーチャーマッチの試合の様子を記事でお届けしていきます。
 
@@ -1542,7 +1542,7 @@ GP静岡前日のことだが、中村 修平(大阪)はこんな事を言って
 
 先攻の中野、《遺産のドルイド/Heritage Druid》《ボリアルのドルイド/Boreal Druid》とマナクリーチャーを展開する流れから3ターン目に《茨森の模範/Bramblewood Paragon》を場に追加して、《遺産のドルイド》によるマナ能力から《エルフのチャンピオン/Elvish Champion》をプレイとテンポよく展開する立ち上がり。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R3_Nakano.jpg"><br><i>中野 圭貴</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/87/e5/87e5e4c0d6e16fc205ee0d3ccf98102efc4bd2a1b8e5b66ff4b606349955ee27.jpg"><br><i>中野 圭貴</i></td></tr></tbody></table>
 
 対する山岡も2ターン目は《苦花/Bitterblossom》、3ターン目には《やっかい児/Pestermite》で中野の動きを妨害したりと悪くない動きないのだが...。
 
@@ -1586,7 +1586,7 @@ GP静岡前日のことだが、中村 修平(大阪)はこんな事を言って
 
 <table><tbody><tr><td>&#10;<h3>Q2. モーニングタイドのカードで環境にもっとも影響を与えているのはなんでしょう？</h3>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/QQ_Mitamura.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/gpshi08/QQ_Kuroda.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/gpshi08/QQ_Ruel2.jpg"></td>&#10;</tr>&#10;<tr><td><b>三田村 和哉(千葉):</b></td>&#10;<td><b>黒田 正城(大阪):</b></td>&#10;<td><b>Olivier Ruel(フランス):</b></td>&#10;</tr>&#10;<tr><td>《変わり谷/<a>Mutavault</a>》</td>&#10;<td>《目覚ましヒバリ/<a>Reveillark</a>》か《変わり谷/<a>Mutavault</a>》といいたいところだけど…キャラ的には《欠片の飛来/<a>Shard Volley</a>》かな。</td>&#10;<td>《苦花/<a>Bitterblossom</a>》だね。《変わり谷/<a>Mutavault</a>》？　たしかに強いよ。でも、このデッキで一番強いのは《苦花/<a>Bitterblossom</a>》だね。《変わり谷/<a>Mutavault</a>》は…そこそこだよ。</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/cc/bc/ccbcaaac1811e84b546d5f5e0ec19cb2a31f90313535256a30197420e19fa732.jpg"></td>&#10;<td><img src="https://i.ormos.uk/ea/83/ea8375cd0eb9246593245e5305b5df942719a8dc790cb330e0ae313250f9a7ab.jpg"></td>&#10;<td><img src="https://i.ormos.uk/d8/2d/d82d8003f18771e0b219abad235b7313536037f3b07e10a7917eef50acf8364d.jpg"></td>&#10;</tr>&#10;<tr><td><b>三田村 和哉(千葉):</b></td>&#10;<td><b>黒田 正城(大阪):</b></td>&#10;<td><b>Olivier Ruel(フランス):</b></td>&#10;</tr>&#10;<tr><td>《変わり谷/<a>Mutavault</a>》</td>&#10;<td>《目覚ましヒバリ/<a>Reveillark</a>》か《変わり谷/<a>Mutavault</a>》といいたいところだけど…キャラ的には《欠片の飛来/<a>Shard Volley</a>》かな。</td>&#10;<td>《苦花/<a>Bitterblossom</a>》だね。《変わり谷/<a>Mutavault</a>》？　たしかに強いよ。でも、このデッキで一番強いのは《苦花/<a>Bitterblossom</a>》だね。《変わり谷/<a>Mutavault</a>》は…そこそこだよ。</td>&#10;</tr>&#10;</tbody></table>
 
   
 
@@ -1594,7 +1594,7 @@ GP静岡前日のことだが、中村 修平(大阪)はこんな事を言って
 
     *By Daisuke Kawasaki*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R4_Kozakai.jpg"><br><i>小堺 透雄</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/cf/56/cf56770e31944b43cf8db9c9fdc2d01f7eee62b924fa95065b6111eadfb3359c.jpg"><br><i>小堺 透雄</i></td></tr></tbody></table>
 
 850人を超える大人数でおこなわれるGP静岡も、ついにBye持ちプレイヤーがすべて登場するRound 4となった。
 
@@ -1628,7 +1628,7 @@ GP静岡前日のことだが、中村 修平(大阪)はこんな事を言って
 
 だが、一方の小堺は、《変わり谷》をセットし、一方的なクロックを防ぐと共に、三田村の土地をさらに《裂け目翼の雲間を泳ぐもの》でバウンスする。この時点で、マナソースの枚数は、小堺が7枚にたいして、三田村が4枚と大きく水をあけられている。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R4_Mitamura.jpg"><br><i>三田村 和弥</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9a/bd/9abdef5ccb0871de2b17b6a25a4e4f553b6abe3f29d36afe6e3a9b59fd52e7e0.jpg"><br><i>三田村 和弥</i></td></tr></tbody></table>
 
 しかし、一方の三田村の手札はあふれんばかりにあり、小堺は0枚とわかりやすい対比状態となった。果たして、どちらが自分のアドバンテージを活かせるのか。
 
@@ -1724,7 +1724,7 @@ Byeがないため、多くのアーキタイプへの対応を求められて�
 
 **■秋山 貴志(千葉)vs.岡本 尋(愛知)**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R4_Okamoto.jpg"><br><i>岡本　尋</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6f/73/6f73d216a8fd735530705844238d4ee5565a45eb83b7a7aaa8f257e7c3bb2251.jpg"><br><i>岡本　尋</i></td></tr></tbody></table>
 
 昨年度日本代表である秋山の対戦相手は、「ラストエンペラー」の二つ名で知られる**岡本 尋**(愛知)。すでに引退を表明し、多忙な日々を送っている岡本だが、今回、地元に近い静岡でのプレミアイベントということで、久々に会場に姿を現した。
 
@@ -1766,7 +1766,7 @@ Byeがないため、多くのアーキタイプへの対応を求められて�
 
 <table><tbody><tr><td>&#10;<h3>Q3. 今大会は誰が優勝すると思いますか？</h3>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/QQ_Saitou.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/gpshi08/QQ_kenji.jpg"></td>&#10;<td><img src="http://www.wizards.com/sideboard/images/gpshi08/QQ_Ruel3.jpg"></td>&#10;</tr>&#10;<tr><td><b>斎藤 友晴(東京):</b></td>&#10;<td><b>津村 健志(広島):</b></td>&#10;<td><b>Olivier Ruel(フランス):</b></td>&#10;</tr>&#10;<tr><td>オレかナベ(渡辺)ですね。内容はまだ内緒なんですけど、僕たちのデッキが一番強いと思うので。</td>&#10;<td>中野（圭貴）さんですね。</td>&#10;<td>Jun Nobushita! Everytime good player. Japanese Raphael Levy!</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/59/24/592492dca6598892b469344fe78adb54668cf4991ebd8295a6149d972e12a74c.jpg"></td>&#10;<td><img src="https://i.ormos.uk/7f/e8/7fe8de245149e103c1960428cf9c37811d0bf62d5f65faa6083c9d229e7159bf.jpg"></td>&#10;<td><img src="https://i.ormos.uk/3e/e1/3ee106de5332058da8ce9a4877f8f973a3bba433114c31e38bfe0fb9ef57637a.jpg"></td>&#10;</tr>&#10;<tr><td><b>斎藤 友晴(東京):</b></td>&#10;<td><b>津村 健志(広島):</b></td>&#10;<td><b>Olivier Ruel(フランス):</b></td>&#10;</tr>&#10;<tr><td>オレかナベ(渡辺)ですね。内容はまだ内緒なんですけど、僕たちのデッキが一番強いと思うので。</td>&#10;<td>中野（圭貴）さんですね。</td>&#10;<td>Jun Nobushita! Everytime good player. Japanese Raphael Levy!</td>&#10;</tr>&#10;</tbody></table>
 
   
 
@@ -1774,7 +1774,7 @@ Byeがないため、多くのアーキタイプへの対応を求められて�
 
     *By Naoaki Umesaki*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R5_Kenji.jpg"><br><i>津村 健志</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d8/ba/d8bace29515d8a9c43c955e8adb8f2f85ee9fceb3255570ff688be801a227995.jpg"><br><i>津村 健志</i></td></tr></tbody></table>
 
 「サイン貰っちゃった。」
 
@@ -1819,7 +1819,7 @@ Byeがないため、多くのアーキタイプへの対応を求められて�
 
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/gpshi08/R5_shimizu.jpg)先攻の清水、2ターン目と4ターン目に《苦花/Bitterblossom》を繰り出し、猛烈に津村を攻め立てる。  
+![](https://i.ormos.uk/3b/b2/3bb2effc2a583618fdd48458fb15cab0f74a3335ee12ea533eb5d0b5a7024d94.jpg)先攻の清水、2ターン目と4ターン目に《苦花/Bitterblossom》を繰り出し、猛烈に津村を攻め立てる。  
  津村も《入念な考慮/Careful Consideration》で解決案を探しに行くが、返しのターンに清水は《ムウォンヴーリーの酸苔/Mwonvuli Acid-Moss》で津村の《島》を破壊。マナとライフを同時に攻められ、津村は厳しい状況へと追い詰められた。
 
 さて、先ほど津村がプレイした《入念な考慮》でのディスカードの中に《鏡の精体/Mirror Entity》があることを確認されている。 よって、津村のデッキが《影武者》+《鏡の精体》+《造物の学者、ヴェンセール》or《裂け目翼の雲間を泳ぐもの》による"無限バウンスコンボ"を搭載しているバージョンのデッキであることが判明したわけだが、これを受けて清水が小考に入る。
@@ -1868,7 +1868,7 @@ Byeがないため、多くのアーキタイプへの対応を求められて�
 
     *By Daisuke Kawasaki*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R6-arita-takahashi.jpg"><br><i>有田 vs. 高橋</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5b/a5/5ba5379bb6dba367dd1d1ffb9eaf846e1b602087c500597600e159af9c311bbc.jpg"><br><i>有田 vs. 高橋</i></td></tr></tbody></table>
 
 さて、この静岡では、すでに紹介した**岡本　尋**(愛知)や、その盟友である**信下 淳**(岐阜)をはじめ、久しぶりにトーナメント会場で顔を見るようなメンバーが、数多く集まっているというのがトピックのひとつとしてあげられるだろう。
 
@@ -1918,7 +1918,7 @@ Byeがないため、多くのアーキタイプへの対応を求められて�
 
 **Game 2**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R6-takahashi.jpg"><br><i>高橋 雄太</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d3/23/d3232f1a3ee2ef31d5a1a3988d92db914e6da8c15e50c46b8048c3fb96d127d5.jpg"><br><i>高橋 雄太</i></td></tr></tbody></table>
 
 先攻の高橋はまたもマリガン。
 
@@ -1948,7 +1948,7 @@ Byeがないため、多くのアーキタイプへの対応を求められて�
 
 **■樽 元気(神奈川) vs. 長島 誠(山梨)**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R6-taru-nagashima.jpg"><br><i>樽 vs. 長島</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/39/50/395092cb24038bb0eb13162742fe44a95f09e60d6b1efac16c471138fc9a0870.jpg"><br><i>樽 vs. 長島</i></td></tr></tbody></table>
 
 さて、隣のテーブルでは社会人プレイヤーでありながら、昨シーズンに日本選手権・The Finalsと続けてトップ8入賞と好成績を残してきた**長島 誠**(山梨)が、同じく昨シーズンにカルト的なブレイクを果たした**樽 元気**(神奈川)と対戦している。
 
@@ -2006,7 +2006,7 @@ Byeがないため、多くのアーキタイプへの対応を求められて�
 
     *By Daisuke Kawasaki*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R7-Hirashima.jpg"><br><i>平島 祐太朗</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/94/94/94946c0f7694dbf93d760319b1504cc1fb26a467253d07ff90436847927d5641.jpg"><br><i>平島 祐太朗</i></td></tr></tbody></table>
 
 そこで、ここでは、昨日、みごと3 Byeを獲得したプレイヤーの対戦をフィーチャリングしよう。すべての勝負事には、「勢い」という漠然とした要素が存在する。過去、日本選手権で前日予選からみごと準優勝に輝いた**津村 健志**(広島)の例を持ち出すまでもなく、それが、大きなきっかけとなることだって少なくないのだ。
 
@@ -2028,7 +2028,7 @@ Byeがないため、多くのアーキタイプへの対応を求められて�
 
 **Game 1**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R7-Bandou.jpg"><br><i>板東 潤一郎</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/22/83/22832969e6f3f62a575ff99e04bd4bf6722c09e44eedb6ca0a732381df29e9a4.jpg"><br><i>板東 潤一郎</i></td></tr></tbody></table>
 
 先攻は板東。
 
@@ -2094,7 +2094,7 @@ Byeがないため、多くのアーキタイプへの対応を求められて�
 
     *By Daisuke Kawasaki*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R9_imagawa.jpg"><br><i>今川 浩正</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5f/ae/5fae10ec5b06c5c0f2307466bd33012fc03259a40d5301d967767e6c42729ce0.jpg"><br><i>今川 浩正</i></td></tr></tbody></table>
 
 時計の針は21時を大きくまわって、ついに最終戦であるRound 9をむかえた。
 
@@ -2131,7 +2131,7 @@ Byeがないため、多くのアーキタイプへの対応を求められて�
 
 **Game 2**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R9_arita.jpg"><br><i>有田 隆一</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9c/ba/9cba1a86907f8f929fa49e9dcb226f6b2fa1ea509b6d1385bff959c539f5d26b.jpg"><br><i>有田 隆一</i></td></tr></tbody></table>
 
 マリガン後に、土地が《ギトゥの宿営地》2枚のみという手札を悩んだ末にキープする今川。
 
@@ -2183,7 +2183,7 @@ Byeがないため、多くのアーキタイプへの対応を求められて�
 
     *By Naoaki Umesaki*
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R9_kanazawa.jpg"><br><i>金澤 浩靖(東京)</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9f/66/9f66feec3bed22a4cb482e4959cfe287f970ebf54e2babb5ef56a60848be320d.jpg"><br><i>金澤 浩靖(東京)</i></td></tr></tbody></table>
 
 第9ラウンドのフィーチャーマッチは、関東圏で開催される大会でよく見る顔同士の対決となった。
 
@@ -2220,7 +2220,7 @@ Byeがないため、多くのアーキタイプへの対応を求められて�
 
 **Game 2** 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpshi08/R9_fujimoto.jpg"><br><i>藤本 太一(東京)</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/17/b7/17b7d50ed7a12d2e8640f70710d49b61f5860554d4203cb8aea7e7b8ff67cbd5.jpg"><br><i>藤本 太一(東京)</i></td></tr></tbody></table>
 
 藤本は《ラノワールのエルフ》スタートから、2ターン目に《思考囲い》で金澤の手札を確認する。
 

@@ -413,7 +413,7 @@ render_recovery:
   - Shard Phoenix
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/SF_Yamamoto.jpg">&#10;      <i>山本 昇平</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d0/66/d066423b995149e09f2423f5815b916fada8e0577353757599d42388a094d8d9.jpg">&#10;      <i>山本 昇平</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **片山**　「そうですねー、昔、舞台やっていたんで、今は観劇ですかね。」
 
@@ -472,7 +472,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/SF_Katayama.jpg">&#10;      <i>片山 </i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/5a/f7/5af791dc8070b5a18b36123f0b1cb4bb8ba447f264d88ba75ab2e7b396f44c42.jpg">&#10;      <i>片山 </i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 片山のデックが主導権を握り続けたGame 1だったが、このゲームで主導権を握ったのは山本のほうだった。
 

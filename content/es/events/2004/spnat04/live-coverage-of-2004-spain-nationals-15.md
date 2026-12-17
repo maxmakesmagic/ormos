@@ -59,7 +59,7 @@ La primera partida acaba antes de empezar por un error en la inscripción del ma
 
 1 a 0 para Javi Perez
 
-![](http://www.wizards.com/sideboard/images/spnat04/fm11_1.jpg)
+![](https://i.ormos.uk/52/45/5245dc1aad1b283e12f4992d6a38cc37dd54ff7dc106a4612d7d88adcfea848c.jpg)
 
 ### Partida 2
 
@@ -69,7 +69,7 @@ Raúl empieza con sendas bombahechizos de eter y las necesarias islas. Una abomi
 
 ### Partida 3:
 
-![](http://www.wizards.com/sideboard/images/spnat04/fm11_2.jpg)
+![](https://i.ormos.uk/3f/7b/3f7b005721aef04b54e5462e13e61c3d0828931a1f3e7490d6105e99a3cedbb6.jpg)
 
 Raul empieza con Myr de plata, al que siguen un mentre maestra vedalken e idolo guardian, por un diablillo de Javi. Es un comienzo avasallador de Raul, sobretodo cuando un fragmento de cristal de Raul se carga al diablillo de Javi. Raul se planta en el turno cinco con un myr de plata, un mente maestra y tres artefactos que le permiten controlar la mesa bastante eficientemente (bola, fragmento de cristal e idolo guardian). Javi persevera, bajando un segundo diablillo, que ataca por alto a Raul, junto a una abominación nim (que lo intenta pero que no lo logra gracias a la bola leonina). Asi hace durante unos turnos, hasta que el diabillo se va al cementerio merced a a una descomposición reflejada. La partida continua por los mismos derroteros, javi atacando con sus criaturas y raul parando dichos ataques con la bola. Hasta que una jugada aparentemente ganadora como es bajar golem de la espiral se vuelve en su contra cuando Raul juega un ruina de la reliquia que le empieza a quitar vida hasta dejarle a cero con un ataque final de las criaturas de Raul.
 

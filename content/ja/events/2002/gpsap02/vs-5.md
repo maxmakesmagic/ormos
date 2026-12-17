@@ -325,7 +325,7 @@ render_recovery:
   - Upheaval
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a936.jpg">&#10;        <i>木元健児</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/9c/52/9c5203a7bb37a8a552e581152719a9e046f760106deabbf3c96b86e87cbd4c00.jpg">&#10;        <i>木元健児</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 いまや押しも押されぬ強豪となった森田雅彦と、日本選手権で初日全勝の木元健児。スイスラウンド10回戦でも一度対戦している両雄。そのときはデッキ相性のよさもあり木元が勝利を飾っている。「決勝トーナメントの常連」である森田がこの大一番でリベンジを果たすか、はたまた「構築の雄」木元が返り討ちにするか。注目の一戦。
 
@@ -346,7 +346,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a937.jpg">&#10;        <i>森田雅彦</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/3c/c6/3cc6651f0db26636f2e6188213acc31217708c5782fd9aafa06121de6469c2eb.jpg">&#10;        <i>森田雅彦</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 再び先攻の木元だが、ここでまたもマリガン。一応《入念な研究／Careful Study (OD)》、《アクアミーバ／Aquamoeba (TO)》とキャストしなんとか場を作るが、なかなか緑マナを生み出す土地を引いてこず、後続が展開できない。
 

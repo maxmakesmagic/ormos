@@ -1563,7 +1563,7 @@ render_recovery:
   - 《クローサの大牙獣/Krosan Tusker》
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/natjp03/937.jpg) サイカトグの海を三津家和彦が制した去年。
+![](https://i.ormos.uk/e4/34/e4346d640f9800542268926607958872a2bb52508ed151999f869c0a2320a09a.jpg) サイカトグの海を三津家和彦が制した去年。
 
 最強のデッキとしてサイカトグがあり、それを中心としたメタゲームの中でも勝ち残ったのはサイカトグでした。
 

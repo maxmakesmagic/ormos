@@ -232,7 +232,7 @@ render_recovery:
 
 ### ■ [*Onslaught* Limited Review: Soldiers](/en/articles/event-coverage/undated/onslaught-limited-review-soldiers)
 
-![](http://www.wizards.com/global/images/magic/general/soldier_token.jpg)
+![](https://i.ormos.uk/60/3b/603b2e6a44f8b709a1d76043fa65c606e9602e87303c2cee1b1d20f289740838.jpg)
 
 　右の画像は、マジック・プレイヤー報奨プログラムに新しく追加されたソルジャートークン。オンスロートの導入により、これとドラゴントークンが追加されています。ソルジャーは《動員令/Mobilization》とドラゴンは《ドラゴンの休息地/Dragon Roost》。あれ。
 

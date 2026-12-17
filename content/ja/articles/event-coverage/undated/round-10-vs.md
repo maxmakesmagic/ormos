@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/922.jpg)
+![](https://i.ormos.uk/68/76/68764462ce0e0275404b9abe9fd74f59412386ee643d15856d132a93363e9902.jpg)
 
 ### Game 1
 
@@ -60,7 +60,7 @@ render_recovery:
 　平林はなすがままに次々と生物を葬りさられていく。このアドバンテージは正直きつい。  
  　なんとか数枚の除去を引いた平林も森のを数体除去に成功するが、既にライフは２。しかもプロ黒が全くどうにもならない。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/921.jpg)
+![](https://i.ormos.uk/12/0c/120c7e73427e9700ffed1ab214274635491c96bb0f31f6251d713d4eaf707de6.jpg)
 
 　思わず苦笑。
 
@@ -80,7 +80,7 @@ render_recovery:
 
 　仕方なく、《 Innocent Blood / 無垢の血 》を使用しマニアックに白犬を除去する平林。どのみちPingで死ぬimpを墓地に送り、次なる《 Psychatog / サイカトグ 》のために墓地を肥やす。そして、《 Puppeteer / くぐつ師 》。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/923.jpg)
+![](https://i.ormos.uk/74/ce/74ce04ad9518b2432bbd184136274f79f2d27518ee3d4c1d4cfc2793da50dead.jpg)
 
 　場が膠着したところで、平林19、森14。  
  　  

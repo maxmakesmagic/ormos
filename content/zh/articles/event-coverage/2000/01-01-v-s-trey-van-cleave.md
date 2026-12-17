@@ -44,7 +44,7 @@ archive_source:
   sha256: 05a9e9764717b79e022269eab116b2fe89414941c05831c9aab1d0f1c6d08422
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/909.jpg)*Liang Zhang*
+![](https://i.ormos.uk/f3/91/f391a93b21a6b833ebf3842422ee8832ce293d60f69fe78513b90ee927cbf939.jpg)*Liang Zhang*
 
 上屆的世界大賽中，來自上海的張良原本也列名於代表隊中，卻因簽證問題而無法成行；今年張良藉著全國第二名的地位再度進入代表隊，並且在前三局一口氣獲得三連勝。而這副讓他獲得第二名的火套牌，是否能勝過PT常客Trey Van Cleave的純藍套牌？
 

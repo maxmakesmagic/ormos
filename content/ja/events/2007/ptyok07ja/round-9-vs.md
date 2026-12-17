@@ -181,7 +181,7 @@ render_recovery:
   - Tendrils of Corruption
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R9_Mori.jpg">&#10;      <i>森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/93/27/932779732cfcbbfa8190656204124c5d41253ab35544f992557c1b6a377e8723.jpg">&#10;      <i>森 勝洋</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 互いに2敗で迎えたPT横浜の2日目初戦、フィーチャーマッチに招待されたわけではないが、緒戦のペアリングを見渡したところで見つけた世界チャンピオンとPTサンデー常連の戦いをご紹介しよう。
 
@@ -205,7 +205,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R9_Arita.jpg">&#10;      <i>有田 隆一</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e9/45/e9456c05d6dc718e24ce615c86ce8a4cf602e9299a095224500b479d78672842.jpg">&#10;      <i>有田 隆一</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 「負け先」をもらった有田の初手は《戦慄艦の浅瀬/Dreadship Reef》2枚しかマナソースしかないが《影魔道士の浸透者/Shadowmage Infiltrator》があるというハンド。運が悪ければ序盤まったく動けない危険性があるが、コントロール対決であることから有田は少考してこれをキープした。
 

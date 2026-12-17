@@ -44,7 +44,7 @@ archive_source:
   sha256: 24ca733faeb51e86713e0f091638573d1bc63cc21a5c67cdd441fc6bf9539bf6
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/spnat04/fm9_1.jpg)
+![](https://i.ormos.uk/73/2c/732c1b351d0026f29cac184b137feb881cd44968c9b29619759828b1f2c44372.jpg)
 
 La novena ronda comienza bien entrada la noche, son las 21:53, y continua el incesante calor que ha afectado a todos los jugadores y jueces durante todo el día. Tanto Josep como Raúl llevan un draft en el que cuentan partidas por victorias. Sin duda vamos a asistir a un match espectacular. Que se retrasará unos minutos porque hay revisión de mazos a cargo de los jueces.
 
@@ -58,7 +58,7 @@ Poco despues, un hibrido arcoligado de josep es fulminado por un detonar. Las cr
 
 1 a 0 para Raul
 
-![Arcbound Crusher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Crusher)
+![Arcbound Crusher](https://i.ormos.uk/d7/17/d7172aac9dc3cd26dc4c8960e14312ad066d7685bdb51db9c34c2743931c063d.jpg)
 
 ### PARTIDA 2 :
 

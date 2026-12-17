@@ -292,7 +292,7 @@ render_recovery:
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gputs02/929.jpg"><br><i>プロツアー経験者だがグランプリベスト 8 は初となる両者</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/bd/d3/bdd3994378be3f964109e7dbe6a8a5f054038866206216d01059c33b662d6bfc.jpg"><br><i>プロツアー経験者だがグランプリベスト 8 は初となる両者</i></td></tr></tbody></table>
 
 小林が先攻から《敵意の信奉者/Disciple of Malice》の切り出しスタート。  
  返す橋本が《優雅の信奉者/Disciple of Grace》を出したところで小林の土地がピタリと止まる。

@@ -325,7 +325,7 @@ render_recovery:
   - Conflagrate
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/R13%20Coimbra.jpg">&#10;      <i>Andre Coimbra</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/fb/9a/fb9a282ab07d0cba1175607ff92fcc816179785607c01014c6b3d73e87ba7d54.jpg">&#10;      <i>Andre Coimbra</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 第5ドラフトが終わり、いよいよ終盤戦に突入だ。このラウンドでは、10勝2敗の2人をフィーチャーエリアへ招待した。
 
@@ -349,7 +349,7 @@ Coimbraも《城の猛禽/Castle Raptors》《雨ざらしのボディガード/
 
 **Coimbra 0-1 Edel** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/R13%20Edel.jpg">&#10;      <i>Willy Edel</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d7/98/d7982e1adea39563f939eea214c7b1e252c24942338b1d66ceb7307e509375ef.jpg">&#10;      <i>Willy Edel</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 

@@ -143,7 +143,7 @@ render_recovery:
 
 ### Osyp
 
-![](http://wizards.com/sideboard/images/ptven03/763.jpg)
+![](https://i.ormos.uk/d6/92/d692cf86432d8e73dca3253b7e419627b4f39beb9aded5182f86a624d03920dd.jpg)
 
 「Osyp Lebidowitzと初めて対戦した時」とDirk Baberowskiは、日曜の夜に冷たいラザニアとスパゲッティを食べながら言った。「私はこう言ったよ。彼はいつかプロツアーを勝つだろう、とね」Baberowskiは責任感のある男であり、このようなことを安易に言う男ではない。つまり彼は、Joe Blackと呼ばれている男が、ただの男ではないことに気がついたのだ。
 
@@ -155,7 +155,7 @@ render_recovery:
 
 ### Fuller失格
 
-![](http://wizards.com/sideboard/images/ptven03/974.jpg)
+![](https://i.ormos.uk/77/78/7778d7021ede84c44205e4dbca38d86dd5a2c5bcf39da57e62f397a5033a438b.jpg)
 
 　第1ラウンドと第2ラウンドの間に、そのニュースは燎原の火のように広まった。Ryan Fullerが失格となったのだ。ジャッジが誰かをいかさまで捕まえると、私はいつでも拳を振り上げる。Ryanのように、数奇な過去を持つ者ならなおさらだ。但し、このいかさまが故意によるものかどうかの判決は、まだ下されていない。Fullerはトーナメント開始前に、50枚パックになった日本のスリーブを100枚購入した。そして最初のマッチの前に、カードをスリーブに入れた。第1ラウンドでランダム・デッキ・チェックを受けたが、プロツアーの記録係であるGord Culpは「Fullerは、これがランダムだとは絶対に思わないだろう」と言った。そしてジャッジは、50枚 (サイドボードも含む) の呪文がある一種類のスリーブに入れられており、1枚の呪文と24枚の土地が、別の種類のスリーブに入れられていることを発見した。
 
@@ -163,7 +163,7 @@ render_recovery:
 
 ### 帰ってきたフィンランド人
 
-![](http://wizards.com/sideboard/images/ptven03/811.jpg)
+![](https://i.ormos.uk/21/c9/21c93d09b1bdf24355d4af03d34233db07752f2169e3890ea6fedd939f8a5714.jpg)
 
 　今回のイベントで最高の笑顔を見せたのは、Tomi Walamiesだった。今年のインビテーショナルで準優勝して以来、「Jelly (『イーレー』と発音する)」はプロツアーに顔を見せていなかった。Tomiは、通常ほとんど表情らしきものを見せないが、ラウンド11が終了し、トップ8の目が見えた時、他の人と同様に喜んだ。彼の母親であるミセスKiblerが、息子の成功を見るためにやってきていた (お母さん、彼は横浜に行きますよ!)。彼女は彼が、チームメイトであるMattias Jorstedt (長い雌伏期間の後、構築戦のプロツアーで2回続けてトップ8になった。パニッシャーの調子はどうだい?) とのミラー・マッチを制し、Jordan Berkowitz (このコラムで名前を出してくれと彼は言った。8-0スタートの男に、どうしてノーと言える?) を超速攻で下すのを見た。WalamiesはMark Justice、David Mills、Kamiel Coenelissenに続き、プロツアーの決勝で2回負けたが1回も勝っていない、史上4人目のプレイヤーとなった。パニッシャーのハートとソウルは帰ってきた。そして彼は、今後もプレイし続けると私に言った。
 
@@ -171,7 +171,7 @@ render_recovery:
 
 　私は長い間、Bill Jensenは能力があると言い続けてきた。長年の間彼は、Kai Buddeを彷彿とさせる速くてクリーンなゲームをプレイし続けてきたが、他にやるべきことが多々あったため、プロツアーで成功するには至っていなかった。
 
-![](http://wizards.com/sideboard/images/ptven03/803.jpg)
+![](https://i.ormos.uk/28/6e/286ef3cbb39d4f270bbdcf5128b2cc4859616aa830e4e43664688486be8a54f7.jpg)
 
 　彼は、1999年のプロツアー・ロンドンでトップ8に入った時に比べ、少し年を取り、少し賢くなった。Jensenは、マジック・オンラインを狂ったようにプレイし始めた。毎週3対3のブースター・ドラフトを、10回以上こなしたのだ。リミテッドのゲームを手軽にプレイできる新しい場ができたのは、ありがたい。彼のゲーム・プレイは、これまでなかったくらい鋭くなった。シカゴではトップ8に入ったが、ドイツのジャガーノートに敗れてしまった。そしてヴェニスで準決勝に残り、リミテッドと構築のプロツアーで2回連続でトップ8に入った。これはJens Thoren以来の快挙である。
 
@@ -187,7 +187,7 @@ render_recovery:
 
 ### 日本のチャンピオン
 
-![](http://wizards.com/sideboard/images/ptven03/349.jpg)
+![](https://i.ormos.uk/0d/eb/0debb3422e9b9db0d4ff7d987056b6f31b18e884bea9da9689cbf8ee0287c6fa.jpg)
 
 　日本は、アメリカに次いで世界第2のマジック大国だが、この週末までは、プレミア・イベントを勝った日本人は1人もいなかった。だが、ついにPS2がヴェニスで、マスターズ・チャンピオンとなった。PS2を構成するのは森田雅彦、黒田正城と、昨年のルーキー・オブ・ザ・イヤーである森勝洋の3人だ。
 
@@ -197,7 +197,7 @@ render_recovery:
 
 ### チーム
 
-<table><tbody><tr><td><img src="http://wizards.com/sideboard/images/ptven03/877.jpg"><br><i>3人目を探す。</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/53/31/533131a4b23f5a03e276d9f1ac1c6d2882857e8f92b8761b8d31feda9c3073b2.jpg"><br><i>3人目を探す。</i></td>&#10;</tr>&#10;</tbody></table>
 
 　この週末、ボストンのチームのうちのいくつかが結束を固めたため、働かなくても食っていけるプレイヤーの中で、フリーなプレイヤーの数は、相対的に少なくなった。Ken Hoはついに、Brian Kibler、Ben Rubinとチームを組むことに決めた。このためJeff CunninghamとBrett Shearsは、3人目を探す羽目になった。この3人目は、Ben Starkになる可能性があるが、彼はBrian HegstadとPeter Szigetiのチームからも声をかけられている。2週間前、Jon FinkelはEric Froehlich、Kemiel Cornelissenとチームを組むと宣言した。EricとKemielの2人は、昨年はNoah Boekenとチームを組み、その前の年はKyle Roseと組んでいた。現在誰ともチームを組んでいないBoekenは、引退を考えている。Gab TsangとChris Benafelも、現在誰ともチームを組んでいない。Chris Benafelは、Fullerと組んで3人目を探していると噂されていたが、上に書いた通り、Fullerは出場停止処分になる可能性がある。ともあれ今後数週間のうちには、もう少し状況が固まってくるだろう。そうしたら、またリポートする。
 

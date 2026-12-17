@@ -351,7 +351,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/QF_kenji.jpg"><br><i>津村 健志</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/95/0f/950f2afd7df21b3655195204d140ab756f5872610e0c4469bc808fe5e369c6d9.jpg"><br><i>津村 健志</i></td></tr></tbody></table>
 
 プロツアー決勝ラウンド、「栄光の日曜日」へようこそ。まずは最初を飾る一戦、まずは"Player of the Year"津村 健志と、フランスのBastien Perezのマッチをご覧いただこう。
 
@@ -405,7 +405,7 @@ render_recovery:
 
 **津村 –0 Perez -2**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/QF_Perez.jpg"><br><i>Bastien Perez</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d0/0c/d00ca5205f7ddd6393dbed7cca62edb9193907c7691c79fadc80dd2124698450.jpg"><br><i>Bastien Perez</i></td></tr></tbody></table>
 
 ### Game 3
 
@@ -447,7 +447,7 @@ Perezが手を止めて《幻影のワーム/Phantom Wurm》をプレイする�
 この動きに対しPerezは《鉄爪のノスリ乗り/Ironclaw Buzzardiers》をプレイするのみで終了した。だが、何故か不気味な雰囲気をかもし出している。  
  津村のアンタップを迎えたところで、盤面の状況を整理しよう。
 
-![](http://www.wizards.com/sideboard/images/ptkob06/Qf_kenji_perez.jpg)
+![](https://i.ormos.uk/16/80/16805cbab0483df2b07735e718d1548b5eda09b512bbc0bcf39bc9c680ef3b2e.jpg)
 
 津村（ライフ12）：《ベナリアの騎兵/Benalish Cavalry》《聖なる後光の騎士/Knight of the Holy Nimbus》《雲を追うケストレル/Cloudchaser Kestrel》《城の猛禽/Castle Raptors》、《天界の十字軍/Celestial Crusader》、土地は《平地/Plains》《島/Island》計6枚
 

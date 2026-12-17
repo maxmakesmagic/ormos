@@ -438,7 +438,7 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/53/12/5312ffae830f21e9a4afa3c7718c5f67063035a467ec4b780ce5e346a88b46fc.jpg)「オンスロート談義」第6回　アーティファクト・土地残されたカードもあとわずか、アーティファクトと土地を見ていくことにしましょう。
 
-![](http://www.wizards.com/sideboard/images/gpsap02/q967.jpg)![](http://www.wizards.com/sideboard/images/gpsap02/a928.jpg)
+![](https://i.ormos.uk/40/94/4094c0d44d6ef664f792984260c489f5b46f8886df3e09e12dc7f2adfd7841ab.jpg)![](https://i.ormos.uk/40/52/4052241bb8707bf4ae238f7453747953a8ac4ecaae9bf8f05240708e87fefdd7.jpg)
 
 ### ―――――　アーティファクト　―――――
 

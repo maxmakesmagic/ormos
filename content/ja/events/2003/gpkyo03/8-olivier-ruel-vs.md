@@ -149,7 +149,7 @@ render_recovery:
   - Nantuko Vigilante
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a957.jpg"><br><i>Olivier Ruel</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6a/11/6a111d9d0ea2662a9043770038dec1b608c22a580f4ad0e4f54de2b5b1ab745b.jpg"><br><i>Olivier Ruel</i></td></tr></tbody></table>
 
 本日最終戦のフィーチャーマッチは、 5 勝 2 敗ラインの勝てば明日の目があるかも知れない所で対峙するのは Ruel と田村。
 

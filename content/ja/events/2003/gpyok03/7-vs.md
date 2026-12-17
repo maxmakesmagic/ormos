@@ -151,7 +151,7 @@ render_recovery:
 ---
 　1 敗ラインで迎えるラウンド 7 。
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a965.jpg)
+![](https://i.ormos.uk/d3/31/d33164bae71cf5abc69a6643da0941acc911bb63e326e16881a8a9b39a3b4b59.jpg)
 
 　赤白 Slide を駆使する長岡と、Goblin Bidding の林との対決。
 
@@ -177,7 +177,7 @@ render_recovery:
 
 　この時点で林の場に 4 枚の土地と、手札に《総帥の召集/Patriarch's Bidding》と《刃の翼ロリックス》があり、引いてくる《ゴブリンの名手/Goblin Sharpshooter》などを出していくが、片っ端から《稲妻の裂け目》の餌食に。
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a964.jpg)　そろそろ 5 枚目の土地を引いて、反撃へと移りたい林だが、無常にもドローは追加の《総帥の召集》。林がまごつき、展開の遅れている間に《賛美されし天使/Exalted Angel》を 2 連打でキャスト。  
+![](https://i.ormos.uk/2a/d0/2ad0b74567cc26c9beab32b532482b8fa54b3281ce09871754db425009039a50.jpg)　そろそろ 5 枚目の土地を引いて、反撃へと移りたい林だが、無常にもドローは追加の《総帥の召集》。林がまごつき、展開の遅れている間に《賛美されし天使/Exalted Angel》を 2 連打でキャスト。  
  　  
  　そろそろ命運尽きたかと言った所で、林は待望の 5 枚目の土地をドロー。
 

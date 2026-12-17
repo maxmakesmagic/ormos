@@ -47,7 +47,7 @@ render_recovery: []
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/gpkyo03/a936.jpg)
+![](https://i.ormos.uk/59/b2/59b22a2443f02f58229fc77d30c5eb07de8cf0834caff5971500a132ae2238dc.jpg)
 
 　　680人による椅子取りゲーム。八回戦という長丁場の激闘を通して、参加者は皆それぞれが自分のドラマを作りあげる。素晴らしいプレイに酔い、愚かな失策に愕然とし、偶然めくれた一枚に雄叫びを上げ、予期せぬ死に涙する。
 

@@ -252,7 +252,7 @@ render_recovery:
   - Sickening Dreams
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/jpnat02/919.jpg)
+![](https://i.ormos.uk/d7/b3/d7b36d180a17fa5b2c806a4e5b18ddfcfd853ef4e143cf9f9260e7a8b2e55623.jpg)
 
 　おっちゃん。
 

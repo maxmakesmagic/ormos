@@ -37,7 +37,7 @@ archive_source:
   sha256: c08e4d6417268a50927e79668ef40470e2e072dc9cc33cebeabe8c324da2ee2d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/878a.jpg)*Matias Gabrenja vs. Gerardo Godinez*
+![](https://i.ormos.uk/9f/0c/9f0c9f50af590c02fc03cc2addd685cca324ca553ff109e3e6d1194f25b08a02.jpg)*Matias Gabrenja vs. Gerardo Godinez*
 
 Finalmente ninguno de los cinco chilenos que hicieron Top 8 llegó a la final, ya que la estrella mejicana dejó en el camino a Jorge Rodriguez, y la revelación argentina, Matías Gabrenja, hizo lo propio con Jose Luis Echeverria, ambos en las semifinales.
 
@@ -57,7 +57,7 @@ En el mantenimiento del Mejicano, Gabrenja jugó Ice sobre una de las tierras de
 
 A pesar de estar en 15 vidas, el Mejicano parecía tener la situación bajo control, jugando un Fact or Fiction al final del turno de Matías, elijiendo pantano y Prophetic Bolt por sobre dos islas y un Terminate. Matías suguió pegando con su Mangosta asesina, bajando las vidas del mejicano a 13, y tratando de ponerlo a tiro de una Urza´s Rage con kicker, la manera preferida de terminar un partido para el Argentino.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/892a.jpg)*Gerardo Godinez*
+![](https://i.ormos.uk/b6/87/b687ba93b5842b9ae8727724e91917cdd608e6f37ccaa4be0c1601683f8c7e2d.jpg)*Gerardo Godinez*
 
 Al final del turno de Godinez, Gabrenja intentó un Fact or Fiction, pero antes tuvo que esperar a que resolviera el Prohpetic Bolt que su oponente jugó en respuesta. 4 vidas menos más tarde, Matías elige las cartas de su Fact or Fiction: Prophetic Bolt y Exclude que eligió por sobre bosque, isla y Kavu Titan. Gabrenja siguió pegando con su Mangosta, y aprovechó que llegó a la quinta tierra para tirarle a Godinez un Prophetic Bolt y dejarlo con solo 7 vidas.
 
@@ -79,7 +79,7 @@ Godinez siguió jugando con usa sola fuente azul, y perdió su quinto land drop 
 
 Matías está "on fire", ya que en su turno volvió a robar un bosque, justo para bajar un Kavu Titan con kicker, pero quedándose sin cartas en la mano.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/879a.jpg)*Matias Gabrenja and Head Judge Pedro Ceriotti*
+![](https://i.ormos.uk/ea/e5/eae5e5fe242b6435ba82d2530efa0ad59356d2d8c169f7f99be0933404376fcd.jpg)*Matias Gabrenja and Head Judge Pedro Ceriotti*
 
 En su turno, robó una Urza´s Rage, y después de pensar un poco la jugó sobre las Ratas, y atacó por 7 con la Mangosta y el Titán, mandándo a Godinez a 10. Este respondió en su turno con una Familiar, y dos tierras disponibles para regenerarlo.
 

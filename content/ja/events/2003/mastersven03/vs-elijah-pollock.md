@@ -685,7 +685,7 @@ render_recovery:
   - Root Sliver
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a351.jpg)**森田**：*「正直、いい勝負やと思いますよ」*
+![](https://i.ormos.uk/de/1b/de1b5db00846ae4e878c55b9beb575a863beda8fcf7dcf097ecb7bd8bc02f3e9.jpg)**森田**：*「正直、いい勝負やと思いますよ」*
 
 黒緑の森田と赤緑のPollock。[ドラフトを終えて](/ja/events/2003/mastersven03/8jjm31vr)まさにがっぷり四つのマッチアップとしか言えないだろう。  
  周知の通り、決勝戦ではある意味驚異的な勝率を誇る森田だけに、彼のジンクスがいい意味でやぶられることに期待したいものだ。
@@ -706,7 +706,7 @@ render_recovery:
 
 **Game 2**
 
-![](http://www.wizards.com/sideboard/images/ptven03/a352.jpg)一戦目の勢いもそのままに、森田雅彦が鮮やかな二連勝を飾りそうな雰囲気が漂う展開だった。  
+![](https://i.ormos.uk/b8/75/b8752759ca9df8537abacaf7e34af79217d53eabc81d47810bed29706e8968e3.jpg)一戦目の勢いもそのままに、森田雅彦が鮮やかな二連勝を飾りそうな雰囲気が漂う展開だった。  
  ...序盤までは。
 
 先手Pollockのマナ展開量が2マナのまま1ターンほど止まってしまい、そこに森田の《卑劣なアヌーリッド/Wretched Anurid》と《ナントゥーコの鞘虫/Nantuko Husk》が襲い掛かったからだ。
@@ -725,7 +725,7 @@ render_recovery:
 
 **Game 3**
 
-![](http://www.wizards.com/sideboard/images/ptven03/a356.jpg)
+![](https://i.ormos.uk/41/20/412060c26f52ad36845033f29e6dc13d4c177a92fe5e6f1fba79a55c0ce17cac.jpg)
 
 森勝洋が2-1でタイトなダメージレースを制したことにより、森田雅彦の勝利はとても大きな意味をもつものということになった。安藤玲二よろしく、無意識に自分ビンタする森田。...筆者もはじめてみる光景である。
 

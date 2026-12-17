@@ -383,7 +383,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/KJ%20Morita.jpg"><br><i>鍛冶（左） vs. 森田(右)</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4d/de/4dde80ff217e1b50fe9261187bf0f1281b9a8751fa2da11503726411f40c112f.jpg"><br><i>鍛冶（左） vs. 森田(右)</i></td></tr></tbody></table>
 
 もはや若手と呼ぶべくもない。日本を代表するプレイヤーが、早くも激突する第1回戦となった。
 
@@ -436,7 +436,7 @@ render_recovery:
 
 鍛冶は考えつつ、これを《正義の凝視/Gaze of Justice》で除去して、待機を終えた《象牙の巨人/Ivory Giant》がレッドゾーンを駆ける。森田は変異を場へ。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/KJ.jpg"><br><i>鍛冶 友浩</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/28/44/2844de0a3131cb1b1974cb2725a6b2a84e14ea43fc62baed26e8e25627a91fe2.jpg"><br><i>鍛冶 友浩</i></td></tr></tbody></table>
 
 鍛冶は《象牙の巨人》《聖なる後光の騎士》2体で攻撃、《象牙の巨人》が変異と《水深の予見者》でブロックされ、この変異が《ヴェズーヴァの多相の戦士/Vesuvan Shapeshifter》（《象牙の巨人》をコピー）であることが明らかになって《象牙の巨人》と《水深の予見者/Fathom Seer》の交換になった。サイドインした《極楽の羽飾り/Paradise Plume》がプレイされ、鍛冶の宣言は「赤」。
 
@@ -464,7 +464,7 @@ render_recovery:
 
 ### Game 3
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptkob06/Morita.jpg"><br><i>森田 雅彦</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/16/01/16017860a034a63f2e9e65eb968f9f04e09de9feb1280ce5a615397694a98702.jpg"><br><i>森田 雅彦</i></td></tr></tbody></table>
 
 この時点での引き分けはあまり望ましくない2人は、大急ぎで第3ゲームへ。
 

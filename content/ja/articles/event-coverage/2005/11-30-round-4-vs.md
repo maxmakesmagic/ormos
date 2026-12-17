@@ -83,7 +83,7 @@ render_recovery:
 
 中村３度目のフルアタックを命からがら凌いだ斉藤だが、追加された《明けの星、陽星/[Yosei, the Morning Star](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yosei%2C+the+Morning+Star)》を見て斉藤はカードを片付け始めた。
 
-![Yosei, the Morning Star](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yosei%2C+the+Morning+Star)
+![Yosei, the Morning Star](https://i.ormos.uk/a5/f0/a5f0617b267ad2176883b73bc50fa43270aabffff6c5090f686c4967a84958e7.jpg)
 
 **中村 1-0 斉藤**
 
@@ -129,7 +129,7 @@ render_recovery:
 
 中村は３ターン目に《セレズニアのギルド魔道士/[Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage)》で攻撃を加え、斉藤はブロック。戦闘後に《セレズニアの聖域/[Selesnya Sanctuary](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sanctuary)》を出してターン終了。斉藤も同じように《セレズニアの聖域/[Selesnya Sanctuary](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sanctuary)》を出すのみ。
 
-![Greater Good](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Good)
+![Greater Good](https://i.ormos.uk/43/67/4367d9e8e90536ac8693da668d61ac21b2b358613caea5fceae90e2f6df8304a.jpg)
 
 出る土地までが全て同じ展開なので、引き分けを予感した。
 

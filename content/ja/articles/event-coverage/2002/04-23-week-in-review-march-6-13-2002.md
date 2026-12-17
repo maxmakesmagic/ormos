@@ -100,7 +100,7 @@ render_recovery:
 
 今年で 2 回目となる日本でのプロツアー。 今年ブロック構築の舞台となったのは大阪。 飛行機で東京から南へ 2 時間半の大都市だ。 主要チームがプロツアー大阪のためにどんなことになっているのか緊急速報してみようか。 
 
-*   ![](http://wizards.com/sideboard/images/Worlds2001/801.jpg)Team Godzilla は Zvi のテストパートナーとして、プロツアーサンディエゴ Top 8 入賞の Eric Froehlich を選んだ。
+*   ![](https://i.ormos.uk/4a/2d/4a2d0dae9e3fef500ed9bc1d5e167e6bc34f6d109d83b6c2b1f8762c3d57c21e.jpg)Team Godzilla は Zvi のテストパートナーとして、プロツアーサンディエゴ Top 8 入賞の Eric Froehlich を選んだ。
 *   Team CMU は Ken Krouner と Brian Davis をメンバーに加えた。Davis は実際に生で練習するために、プロツアー前の数日間をピッツバーグで過ごしている。
 *   過去最高人数の本戦出場を獲得した Your Move Games。15 人を超える大所帯のプレイテストグループから、たぶん 10 人以上が大阪に参加することになる。
 *   AlphaBetaUnlimited の元メンバーは、西海岸の友人たちと手を組んで Sideboard など各所で PR 作戦を展開、 "Magic Colony" を立ち上げるにいたった。 彼らは The Jumble とパートナーシップ契約を結んだ。 つまり Brian Kibler と Ben Rubin からシークレットテクを譲り受けられるようになったのだ。 Colony は自身でデッキを作り出すのか、はたまた Jumble の手によるものを使うのだろうか？
@@ -113,7 +113,7 @@ render_recovery:
 
 そして、もちろん彼らも要チェック。 
 
-*   ![](http://wizards.com/sideboard/images/GPAMS01/975.jpg)**Dirk Baberowski** － Magic をプレイした回数でトーナメント結果を評価した場合、たぶん Baberowski は世界第 2 位のハイスコアを記録しているハズだ。 今回はどんなハイスコアを記録するだろうか？
+*   ![](https://i.ormos.uk/f9/58/f958a18357ce3c7f1a8b17dcf29841445b997d47ed33f23527244a34987a4de8.jpg)**Dirk Baberowski** － Magic をプレイした回数でトーナメント結果を評価した場合、たぶん Baberowski は世界第 2 位のハイスコアを記録しているハズだ。 今回はどんなハイスコアを記録するだろうか？
 *   **Kai Budde** － Juggernaut は今回どんな記録を打ち立てるだろうか？
 *   **Patrick Chapin** － いつも謎に満ちていて、オリジナルデッキビルダーとして紹介される Chapin だが、今回はどんな気違いじみた強力なデッキを持ち込んでくるのだろうか？
 *   **Jon Finkel** － だいぶ Magic から遠ざかってしまっている Finkel だが、彼の伝説はこれからも続くのだろうか？ それとも輝かしい過去に押しつぶされてしまうのだろうか？
@@ -127,7 +127,7 @@ render_recovery:
 
 8 チームが 2 度目のチームマスターズに挑むことになった。 昨年の優勝チームとして出場が確定していた AlphaBetaUnlimited は、メンバーの一人 Ryan Fuller が出場停止処分となっているため、今回参加することができなくなった。 よって、ABU の枠には昨年の準優勝チーム Panzer Hunber が入ることになった。 参加チームは次の通り： 
 
-![](http://wizards.com/sideboard/images/PTNY01/935.jpg)**Phoenix Foundation: Kai Budde, Marco Blume, Dirk Baberowski**  
+![](https://i.ormos.uk/a3/9c/a39c7835a12755d7e7239433d4c1de08741bda50e28c349fcc98c21271c55f66.jpg)**Phoenix Foundation: Kai Budde, Marco Blume, Dirk Baberowski**  
  間違いなく、優勝争いの大本命だろう。 しばらくトーナメントから遠ざかっていた友人 2 人をチームメイトに選ぶという賭けに Budde が挑んだのは、半年前のことだ。 プロツアーニューヨーク優勝という、最高の払い戻しを受けた 3 人は、その後もトーナメントで勝ち続けている。 
 
 **Les Plus Class: Nicolas Oliveri, Gabriel Nassif, Amiel Tenenbaum**  
@@ -139,7 +139,7 @@ render_recovery:
 **www.star-maker.nl/lap: Jelger Wiegersma, Victor van den Broek, Frank Karsten**  
  このオランダチームは、レーティング招待枠トップを獲得するために招待確定時期寸前まで大会に参加し続けた結果、狂ったようなレーティングを勝ち得ることになった。 一筋縄ではいかない連中ばかりのマスターズで、地元の大会でやってきたように勝ちあがることができるだろうか？ 
 
-![](http://wizards.com/sideboard/images/PTNY01/984.jpg)**Your Move Games: Darwin Kastle, Robert Dougherty, David Humphreys**  
+![](https://i.ormos.uk/9d/66/9d663e762cd77562e37fa20ccf22d5df964157078d8d6e1477bbcb2ebf628362.jpg)**Your Move Games: Darwin Kastle, Robert Dougherty, David Humphreys**  
  お互いにお互いのことを気に入っている彼ら Your Move Games は、チームプロツアーが始まって以来メンバーはいつも一緒で、入れ替わったこともない。 彼らは、まるでよく手入れされているマシンのように、昔から一緒に働いている。 Phoenix Foundation を倒すことができるチームを一つ挙げるとすれば、彼らのほかにはいないだろう。 
 
 Team Outland: Nicolai Herzog, Bjørn Jocumsen, Eivind Nitter  

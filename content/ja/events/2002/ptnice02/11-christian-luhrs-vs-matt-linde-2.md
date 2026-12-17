@@ -186,7 +186,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a784.jpg)
+![](https://i.ormos.uk/43/91/43912985ccb580e0cb0a31554c84107398f8977cf53bb683bd17da3612ba0ddd.jpg)
 
 　先手の Linde は《巡視犬/Patrol Hound》、《ハイドロモルフの守護者/Hydromorph Guardian》、《ナントゥーコの信奉者》と 3 色のクリーチャーを綺麗に展開し、ビートダウンを開始。
 
@@ -198,7 +198,7 @@ Luhrs 0 - 1 Linde
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a785.jpg)
+![](https://i.ormos.uk/bd/c0/bdc03f4bcd87fc20e44e5b662af8341705bc85c1b44813a4c63d52c93eab13d6.jpg)
 
 　Luhrs が後手を選んだ事により、先手で始める Linde は素早い手つきで《献身的な世話人/Devoted Caretaker》、《ファンタトグ/Phantatog》と並て攻撃するが、 Luhrs が呼んだ 1 体の《日を浴びるルートワラ》で攻撃がガッチリ止められてしまう。
 
@@ -215,7 +215,7 @@ Luhrs 1 - 1 Linde
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a786.jpg)
+![](https://i.ormos.uk/8c/a3/8ca3af43c7af070167b72a9dcdc7edb0953583303ad829719d646962d74364e8.jpg)
 
 　お互い《のぞき見/Peek》を撃ち、手札がばればれの状態でゲームは始まるが、 Linde は《巡視犬》から《尊大なワーム/Arrogant Wurm》と続け、《幻影の仔/Phantom Whelp》しか呼べない Luhrs を踏み潰して行く。
 

@@ -168,7 +168,7 @@ render_recovery:
 </div>
 </section>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/978.jpg)
+![](https://i.ormos.uk/bd/3b/bd3b11770a0401393fae852aa24608dedcf8009c6a3386ed855dd766c3a28e36.jpg)
 
 ### Game 1
 

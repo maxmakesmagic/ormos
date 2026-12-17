@@ -45,7 +45,7 @@ archive_source:
   sha256: 28fb8b1da3945dd8f839a157304c1dc50fc3ef7a4e66c35599643304f91bbb12
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/ptosa02/a802.jpg) 通算 8 回戦目、二日目の緒戦となるこのラウンド。果たして BEST 8 に残るのは誰か。注目のラウンドだ。
+![](https://i.ormos.uk/20/8c/208c3b5a3d028c996f40b8c0be3efbee01ff73109ebdc627867af8e364ea8c87.jpg) 通算 8 回戦目、二日目の緒戦となるこのラウンド。果たして BEST 8 に残るのは誰か。注目のラウンドだ。
 
 「坊主」こと深田は、いわゆる「黒単」だが、他の物よりもより《イチョリッド/Ichorid》による攻撃に主眼を置いている。《凍血鬼/Bloodcurdler》《生き埋め/Buried Alive》などが搭載されている所からもそれが伺える。
 

@@ -547,7 +547,7 @@ render_recovery:
 
 * * *
 
-![](http://www.wizards.com/sideboard/images/jpnat04/nt1.jpg)
+![](https://i.ormos.uk/e7/e1/e7e11bf3144a6fc39e2806bd37d5e789d6c07702efd96f486532fc1d83836032.jpg)
 
 厳しい14回戦の予選を勝ち抜き、その上で身を削るような思いで決勝ラウンドに臨んだ8名のツワモノたちの中から、日本の国旗を掲げて世界選手権を戦うことになる3名の精鋭と補欠選手１名が選び出された。
 
@@ -559,7 +559,7 @@ render_recovery:
 
 嗚呼、我等がチャンピオン。
 
-![](http://www.wizards.com/sideboard/images/jpnat04/fujita.jpg)
+![](https://i.ormos.uk/26/76/26765da7d65ddca49bf01af2c2f7d0d180eea7d8315483c4cc6c2adbe1a6c9a0.jpg)
 
 大阪マジック界の重鎮である藤田剛史は、今大会を振り返って「久々にトーナメント全体を通じて高い集中力を保つ事が出来た」と語っている。そんな風に彼を奮い立たせたのは、このマジック業界唯一の専門誌であるゲームぎゃざの読者による優勝者予想投票でTop 10圏内に名前があがらなかったことを聞かされたことだそうだ。つまり、それだけ勝ち星から遠のいてしまっている自分に気づいて愕然としたのだという。
 
@@ -628,7 +628,7 @@ render_recovery:
 
 **National Team Member**
 
-![](http://www.wizards.com/sideboard/images/jpnat04/tsumura.jpg)
+![](https://i.ormos.uk/39/8e/398e68d82b0882f1d5ffb1fd994b8a2696f27124b615289310053a5903338ce7.jpg)
 
 「コガモ」こと津村は今大会におけるシンデレラボーイそのものだ。いつもベースボールハットを斜にかぶっているスタイルも印象的な彼は、なんと直前最終予選を勝ちあがり、その勢いのままに栄光の日本代表入りを果たしてしまったのだ。そう、前日予選に参加する誰もが夢想することを、そして、これまでは誰もが果たせなかったその大偉業を･･･津村はなしとげた。
 
@@ -699,7 +699,7 @@ render_recovery:
 
 **National Team Member**
 
-![](http://www.wizards.com/sideboard/images/jpnat04/kamei.jpg)
+![](https://i.ormos.uk/07/0a/070a8f251af9a9ff022f3b4bcf7e9d874fd43d8db800476079c62cac5d9e2c9f.jpg)
 
 今大会のトップ4を見渡して、もっとも無名の存在といえそうなのがこの亀井だろう。亀井は《頭蓋骨絞め/Skullclamp》時代の反逆児そのもので、青白のコントロールデッキを巧みに操っての日本代表いりを果たした。グランプリブリュッセルの結果をうけて「にわか青白」が世にはびこりだしたわけだが、亀井は地区予選突破したときからの、いわば筋金入りの青白プレイヤーである。それだけに、対同系や《歯と爪/Tooth and Nail》で素晴らしい威力を見せ付けたというサイドボードの《静寂の命令/Decree of Silence》など、使い込んできた亀井ならではの工夫が随所にこらされている。
 
@@ -769,7 +769,7 @@ render_recovery:
 
 **National Team Reserver** 
 
-![](http://www.wizards.com/sideboard/images/jpnat04/nakamura.jpg)
+![](https://i.ormos.uk/da/75/da75bfb0f20b73ba66c2339c54d678714c4261810bbb45f38b928974deb214f3.jpg)
 
 3位入賞の亀井が世界戦主家参加辞退をほのめかしており、つまるところ「補欠選手」の起用は現実味を帯びている。そんなわけで、最後に中村修平をご紹介しよう。
 

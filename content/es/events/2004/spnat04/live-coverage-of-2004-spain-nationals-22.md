@@ -53,7 +53,7 @@ archive_source:
   sha256: 159e20835ae2429488a1455ae7049962affe0a1942130652e1eeedf7c21dd26a
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/spnat04/3po1.jpg)
+![](https://i.ormos.uk/0c/6f/0c6fe3707075e3da0d06e87dd35cde49140079462cc32448496d2a87ce0c2b73.jpg)
 
 Se enfrentan por representar a España en el Mundial dos clásicos del Magic de nuestro país, en un duelo madrileño-catalán, igual que en la final. 
 
@@ -67,7 +67,7 @@ Ambos jugadores se quedan con sus manos de 7, y Sagol sale fuerte con Esfera, Bl
 
 1 a 1
 
-![](https://www.wizards.com/sideboard/images/spnat04/3po2.jpg)
+![](https://i.ormos.uk/41/8b/418beb105eb44ea05e8db22dcce07809b62dd812e10b16daee248f170f09fc92.jpg)
 
 En la partida definitiva, Omar sale con un trabajador y un Ornitóptero, más 2 Romper en la mano. Ferran Rompe la tierra negra de Omar, y este responde bajando un Atog.Este le ayuda a modular el Trabajador al Ornitóptero ante la Detonación Ígnea que juega Ferran que continúa jugando un Susurro. Sagol necesita una tierra negra para ganar este turno, la roba y baja un Discípulo, haciendo 3 por cada uno de los artefactos que sacrifica y ganando la partida.
 

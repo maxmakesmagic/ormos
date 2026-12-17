@@ -79,7 +79,7 @@ PT東京において藤田 剛史がプロツアーの決勝が行なわれる�
 
 **■小室 修　「華麗なる天才」** 
 
-![](https://www.wizards.com/sideboard/images/jpnat06/ptnag05.jpg)
+![](https://i.ormos.uk/73/84/7384003ef6e7efe587eb13bcb459c6e80df21c443911bfcca0aae1ff601ece51.jpg)
 
 小室がはじめてトーナメントシーンに登場したGP横浜。そこで優勝し、一躍シンデレラボーイとなった小室であったが、その活躍をフロックとみる人間も少なくなかった。当時の小室は、ただ運のよかっただけの「凡人」、Random Guyの１人でしかなかったのだ。
 
@@ -95,7 +95,7 @@ PT東京において藤田 剛史がプロツアーの決勝が行なわれる�
 
 **■森 勝洋　「世界最速最強」** 
 
-![](https://www.wizards.com/sideboard/images/worlds05/mori_trophy.jpg)
+![](https://i.ormos.uk/07/99/0799c9648db4f0859b17ff26d280b823eb68a39afb7d57a898337dd59b6f336d.jpg)
 
 **「ジョニーマジック」Jon Finkel**  
  **「ジャーマンジャガーノート」Kai Budde** 
@@ -110,7 +110,7 @@ PT東京において藤田 剛史がプロツアーの決勝が行なわれる�
 
 **■大澤 拓也　「不遇の王者」** 
 
-![](https://www.wizards.com/sideboard/images/jpnat06/prague.jpg)
+![](https://i.ormos.uk/3a/fe/3afea630947c30206ec168c133dc42b43769c09be7a38711612270925f9fbb06.jpg)
 
 「大澤の様に努力しているプレイヤーが勝てないのならば、それはゲーム自体が間違っている」
 

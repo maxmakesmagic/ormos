@@ -53,7 +53,7 @@ render_recovery:
 ---
 Guillaume Wafo-Tapa est considéré comme l'un des meilleurs constructeurs de *decks* mondiaux et ses nouvelles créations suscitent toujours l'intérêt. Nous lui avons donc demandé de nous expliquer son dernier *deck*.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/frnat08/dt_wafotapa.jpg)*Guillaume Wafo-Tapa*Il s'agit d'un jeu contrôle bleu et noir, basé sur un solide mur de contre-sorts, dont Crypic Command (Commandement Cryptique), un moteur de tuteur via Mystical Teaching (Enseignements mystiques) et une importante boîte à outils destinés à maîtriser la partie quelle que soit la situation.
+![](https://i.ormos.uk/94/d2/94d2a4d38f457e38fe93034038ed6f03ad49898081699736d9e2da9fb61ffff5.jpg)*Guillaume Wafo-Tapa*Il s'agit d'un jeu contrôle bleu et noir, basé sur un solide mur de contre-sorts, dont Crypic Command (Commandement Cryptique), un moteur de tuteur via Mystical Teaching (Enseignements mystiques) et une importante boîte à outils destinés à maîtriser la partie quelle que soit la situation.
 
 Il est très similaire au *deck* Dralnu qu'il avait créé l'année dernière et qui avait alors formidablement dominé le format, si ce n'est qu'il ne joue plus le fameux nécromancien : [Dralnu, Lich Lord](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dralnu%2C+Lich+Lord) (Dralnu, seigneur liche) est trop fragile face aux sorts rouges omniprésents, surtout depuis le départ de Remand (Déférence) du format.
 

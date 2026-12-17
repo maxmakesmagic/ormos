@@ -362,7 +362,7 @@ render_recovery:
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpfin02/986.jpg"><br><i>森勝洋</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ba/ea/baea089a37e9f23919aa39dbeb8abd89c0d73215162835ea515aa7bb29079db4.jpg"><br><i>森勝洋</i></td></tr></tbody></table>
 
 　先攻は今澤。森、1 回マリガンからのスタート。  
  　お互いに《マーフォークの物あさり/Merfolk Looter》から《尊大なワーム/Arrogant Wurm》をマッドネス召還、と快調に飛ばす。
@@ -386,7 +386,7 @@ render_recovery:
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpfin02/987.jpg"><br><i>今澤良彦</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/06/ca/06ca7be824d8dcfe517ab6222b25c3bd46e6aac2cb1e96d811f897d52eb507bf.jpg"><br><i>今澤良彦</i></td></tr></tbody></table>
 
 　今澤先攻でゲーム開始。両者共にマリガンなし。
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: ec328162f7e3963eeadda0ebfe35695b2065338ce8ad55a0a792f1202de6a83c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a926.jpg)*大礒正嗣*大礒は3ラウンドに引き続きフューチャーされた。彼自身が新人王暫定首位という話題性を持っており、しかも今度の対戦相手が帝王Buddeだからだろうか。
+![](https://i.ormos.uk/4d/7a/4d7a0d1d293ce532052d5cabb24cd527a6809b49180e998d36e41484eda5e2d0.jpg)*大礒正嗣*大礒は3ラウンドに引き続きフューチャーされた。彼自身が新人王暫定首位という話題性を持っており、しかも今度の対戦相手が帝王Buddeだからだろうか。
 
 プロツアーレースぶっちぎりの帝王に対し、果たしてBuddeはどのような戦いをみせてくれるのだろうか？　大礒は《火花鍛冶/[Sparksmith](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith)》を持っており、除去の少ない Budde のデッキに対し火を噴く予感もするのだが...
 
@@ -66,7 +66,7 @@ Budde 先行で始まるが先に動いたのは大礒の《火花鍛冶/[Sparks
 
 Budde は《針撃ちゴルナ/[Needleshot Gourna](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needleshot+Gourna)》で防衛網を築こうとするが、大礒は《溶岩スリヴァー/[Magma Sliver](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Sliver)》、《神経スリヴァー/[Synapse Sliver](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Synapse+Sliver)》とプレイ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a927.jpg)*King vs. Rookie*大礒は《霧衣の壁/[Mistform Wall](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Wall)》を出して《溶岩スリヴァー》でアタックして《針撃ちゴルナ》を殺そうとするが《原初の支援/[Primal Boost](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Boost)》が逆に《溶岩スリヴァー》を返り討ち。
+![](https://i.ormos.uk/ef/73/ef73f5fd7d6ac12a3690139644ec08a3884820883a7d020426a6b9b803ab5910.jpg)*King vs. Rookie*大礒は《霧衣の壁/[Mistform Wall](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Wall)》を出して《溶岩スリヴァー》でアタックして《針撃ちゴルナ》を殺そうとするが《原初の支援/[Primal Boost](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Boost)》が逆に《溶岩スリヴァー》を返り討ち。
 
 《神経スリヴァー》アタックから、戦闘後に《火花鍛冶》X=3点するも《部族の団結/[Tribal Unity](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Unity)》でかわされてしまい、《針撃ちゴルナ》を倒すことが出来ない。
 
@@ -92,7 +92,7 @@ Budde は《針撃ちゴルナ/[Needleshot Gourna](https://web.archive.org/web/2
 
 しかしここからの攻防がすさまじかった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a928.jpg)*Kai Budde*返しのターン Budde はエルフ2体でアタックし、すでに砲台が完成した大礒は少し考えた後二体ともノンブロック。すると Budde は全開で《部族の団結/[Tribal Unity](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Unity)》を打ち込み大礒のライフを一気に1まで削ってみせた。大礒は《変異/Morph》の《泥岩皮の根こそぎ獣/[Shaleskin Plower](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaleskin+Plower)》を表にしてエンドすると、なんと次のターンに Budde は《暴食するゾンビ/[Gluttonous Zombie](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gluttonous+Zombie)》をトップデック！　3/3 [Fear](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fear)である。
+![](https://i.ormos.uk/5f/9e/5f9ee38ef9dbb887b7753891f6f9738643809b12a637c9298979ff097f1b55ed.jpg)*Kai Budde*返しのターン Budde はエルフ2体でアタックし、すでに砲台が完成した大礒は少し考えた後二体ともノンブロック。すると Budde は全開で《部族の団結/[Tribal Unity](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Unity)》を打ち込み大礒のライフを一気に1まで削ってみせた。大礒は《変異/Morph》の《泥岩皮の根こそぎ獣/[Shaleskin Plower](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaleskin+Plower)》を表にしてエンドすると、なんと次のターンに Budde は《暴食するゾンビ/[Gluttonous Zombie](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gluttonous+Zombie)》をトップデック！　3/3 [Fear](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fear)である。
 
 大礒もさすがにあきらめ顔だったのだが...とりあえず《泥岩皮の根こそぎ獣/[Shaleskin Plower](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaleskin+Plower)》でアタック。なんと《猛士の襲撃/[Commando Raid](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commando+Raid)》をトップデックし返しており《暴食するゾンビ/Gluttonous Zombie》を除去！
 

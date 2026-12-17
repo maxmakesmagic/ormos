@@ -64,7 +64,7 @@ render_recovery: []
  「社長」と親しみを込めて呼ばれる渡辺は、自他共に認めるリミテッダーであり、今回の試合が始まる前に渡辺が山部に対して、「私、初心者なんでよろしくお願いします。」などと、フューチャーマッチ特有の緊張を解くかのような冗談を飛ばしたりしている。  
  実際、試合中でも緊張をしているかのようなプレイを連発するが、それは本文でお話しましょう。
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/989.jpg)
+![](https://i.ormos.uk/04/88/048865610cd5ee366cd6697acd34fdc55fe40eec8fe25485582c279d85190c55.jpg)
 
 ### Game 1
 

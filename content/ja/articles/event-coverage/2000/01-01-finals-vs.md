@@ -44,7 +44,7 @@ archive_source:
   sha256: fe859458b6929c6fcb304cc8f5511a1b19b42ee1eab923a268a66a17ffa0327c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/865.jpg)
+![](https://i.ormos.uk/00/f7/00f748a4d9c51b80d66bb665d0a4752b5920897e41a68b9711be964e4d1dfab8.jpg)
 
 オデッセイ初のリミテッドグランプリを制するのは赤緑の森田か、それともレアクリーチャー満載の山田屋か、非常に楽しみな対戦になった。
 
@@ -58,7 +58,7 @@ by 黒田正城
 
 森田 0 - 1 山田屋
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/866.jpg)
+![](https://i.ormos.uk/71/14/711479d2ad8a1b62c4d072b3bc50565d944fcc6e344b0b2a4f1503b90610843d.jpg)
 
 ### Game 2
 
@@ -68,7 +68,7 @@ by 黒田正城
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/867.jpg)
+![](https://i.ormos.uk/f7/d7/f7d7fb52bf16db73c80a82cbbe8450c35cc2aa15249fab18e3129a15e5abe92a.jpg)
 
 今度こそ順調なマナを引き当てた山田屋は 3 ターン目に《 Twigwalker / 小枝を歩くもの 》を召喚し、森田の除去を誘う。次に召喚したのは《 Cephalid Looter / セファリッドの物あさり 》で、なんとか 3 枚で止まった土地を増やしたいところなのだが、ここでも土地は見つからず、《 Chainflinger / 投鎖獣 》によって除去されてしまう。仕方なく今回も《 Ivy Elemental / キヅタの精霊 》を 2 / 2 で召喚し、 4 枚目の土地を引くなり《 Springing Tiger / 飛びかかる虎 》を召喚した。一方の森田はスペルが重く、 1 ターンに 1 枚ずつしかスペルをキャストできない苦しい状態が続いた。  
  山田屋は 5 マナそろえると《 Second Thoughts / 考え直し 》待ちに入る。森田もそれは十分承知しており、アタックを控える膠着状態に入ったが、またしても《 Aboshan, Cephalid Emperor / セファリッドの皇帝アボシャン 》が場に現れ、アタックを通すのが非常に困難な状況になった。このため、森田は《 Chainflinger / 投鎖獣 》を早急にスレッショルド状態にし、本体への砲撃でダメージを与える路線を考慮に入れ始めた。しかし山田屋は《 Diligent Farmhand / 精励する農場労働者 》で 3 枚目の青マナを手に入れることが出来るようになったため、その計画では先に自分が死んでしまう計算になる。このため仕方なくフルアタックを仕掛け、 1 ターンでも長く青マナを出させないようにしたのだが、ここで山田屋が最後の島をトップデック!これで森田のアタックは全く通らなくなり、最後は山田屋の全軍アタックが止めを刺し、初のアマチュアプレイヤーグランプリチャンピオンが決定した。おめでとう！

@@ -421,7 +421,7 @@ render_recovery:
   - Transluminant
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/dr20_1.jpg">&#10;      <i>日本対ポルトガル</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/a7/fc/a7fcd1688ede49f6fc1f69b14cc6bf4d190dbdd889f39e99923662fab545b8f4.jpg">&#10;      <i>日本対ポルトガル</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 さて、現在２位についているポルトガルチームだが、こんなに点数が高いのも当たり前で、ナショナルチームのうちの２名が今回の世界選手権のトップ８入りを果たしているのだ。
 
@@ -482,7 +482,7 @@ render_recovery:
 
 諸藤のデックはある程度まとまったボロスデックとなっており、必要最低限のクリーチャーベースは整っている。途中のファーストピックで《破れ翼のドレイク/Tattered Drake》をカットしたりなどの余裕もあったくらいだ（もっとも、その時は赤白のカードが殆んど無かったのだが）。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/worlds05/dr20_2.jpg">&#10;      <i>日本対ポルトガル</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/9c/ef/9cef3677a53ed4326f6c31de50c1982ec2a28d1e65ce61175f5487d9a864d0d1.jpg">&#10;      <i>日本対ポルトガル</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 だが、対戦相手のIgorのデックは上記を逸している。《感電の弧炎/Galvanic Arc》が４枚《火花魔道士の弟子/Sparkmage Apprentice》が３枚と言うこの環境の赤を代表するダメージカードたちが、igorしか取れないタイミングで出続け全てをピックされてしまっているのだ。諸藤も《ヴィーアシーノの牙尾/Viashino Fangtail》など幾つかの優良除去があるものの相手の側には《古参兵の武具師/Veteran Armorer》もありかなり厳しい。
 

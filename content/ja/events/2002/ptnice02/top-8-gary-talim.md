@@ -68,7 +68,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a727.jpg)
+![](https://i.ormos.uk/1a/7d/1a7dfcac76aa1bf51425c7082c13cededec72adc59d9396d9b1e7955f0e4b1df.jpg)
 
 プロツアーニースで Top 8 に入賞したということの意味合いは、8 人ともそれぞれに異なるわけだ。Kai Budde にとっては、いつもどおりの仕事をこなしただけ、といったあたりだろう。Bram Snepvangers は数年来のツアーにおける苦闘の日々がようやく報われた歓喜の瞬間であるはずだ。それでは、Gary Talim にとってはどのような意味合いを持つのだろうか？
 

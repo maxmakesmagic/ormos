@@ -59,7 +59,7 @@ render_recovery:
 
 プロツアーボストン'02 では新進の 2020 に負けてしまった Wise 、この悪いジンクスを覆せるか？
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a806.jpg)**-Zebutan Nemonaut (International)**  
+![](https://i.ormos.uk/cb/3f/cb3f6db6b559d018b971afabad6de84f76f35f215820390a28d50cb93df97893.jpg)**-Zebutan Nemonaut (International)**  
 **Player A Mike Turian**  
 **Player B Gary Wise**  
 **Player C Eugene Harvey**
@@ -182,7 +182,7 @@ Original Slackers は通常通り A 席の Crnobori が緑で、強力な《毒�
  Smith 《激浪の刻み獣/[Riptide Mangler](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Mangler)》《不快な助祭/[Vile Deacon](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vile+Deacon)》  
  Osterberg《冠毛の岩角獣/[Crested Craghorn](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crested+Craghorn)》《ダールの修理人/[Daru Mender](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Mender)》
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos03/a805.jpg)**#6**  
+![](https://i.ormos.uk/b7/ce/b7cedf44e33dc7ceb856253d73f0fd24eda96dd4fb2d382c7d83f4812949941d.jpg)**#6**  
  Turian 《風生まれの詩神/[Windborn Muse](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windborn+Muse)》  
 **Wise 《森林守りのエルフ/[Timberwatch Elf](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf)》《ワイアウッドの媒介者/[Wirewood Channeler](https://web.archive.org/web/20030914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Channeler)》**  
  Harvey  

@@ -44,7 +44,7 @@ archive_source:
   sha256: 846f66f30fef5449bba7cdda00848c6974ba7cf5118a70c5080f81c6a27e1860
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/810.jpg)
+![](https://i.ormos.uk/68/d9/68d9463ad76e552553503586de6eaa51c792f6c4afaaa97b59c4a0380fd52f00.jpg)
 
 「来たぁ、ファーストポッドのトリにオリヴァーさんや」と東野がペアリングを見ながら一言。間髪いれずに Mark Rosewater から Feature Match とのアナウンスがあった。
 
@@ -66,7 +66,7 @@ Oliver Ruel 1-0
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/809.jpg)
+![](https://i.ormos.uk/90/a3/90a3c3f2fd289a0a2b2e7b762eac9882aa8c2005e7be6b5cf1c8e409198e2f78.jpg)
 
 2 ターン目に Ruel が展開した Samite Pilgrim がビートダウンを開始するという最序盤を迎えることになった Game 2。先攻を選んだ東野が一番最初に展開できたのは Phyrexian Bloodstock であった。
 
@@ -76,7 +76,7 @@ Ruel は航空戦力となる Silver Drake を展開しつつ、Pilgrim を出�
 
 こうなってしまうと、さすがにもうだめか･･･？
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/808.jpg)
+![](https://i.ormos.uk/7c/d0/7cd01a67c6ab80e6b24683fa77bd810e4a04725ad6647431b9b6b3618f2029eb.jpg)
 
 しかし、ここで東野も隠し玉をトップデッキしてみせた。  
  そう、Pernicious Deed だ。  

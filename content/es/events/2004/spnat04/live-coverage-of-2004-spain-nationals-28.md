@@ -64,7 +64,7 @@ render_recovery:
   - Unforge
   occurrences: 7
 ---
-![](http://www.wizards.com/sideboard/images/spnat04/dr2_1.jpg)
+![](https://i.ormos.uk/89/a4/89a408c9a6a38354f5bf5153a5e25a113aea50c11755bdb72b12e5353d6028da.jpg)
 
 Primer sobre de *Mirrodin*; Ferran elige Thoughtcast sobre Fangren hunter, Soul nova, Lightning greaves y Vúlshok berserker. Esta elección denota una clara predilección por unos colores y desprecio hacia otros, ya que el hunter és claramente superior en cuanto a power level. De todos modos manda una clara señal a su vecino de que el verde va a circular sin problemas.
 

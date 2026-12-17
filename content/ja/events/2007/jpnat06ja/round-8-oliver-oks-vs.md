@@ -221,7 +221,7 @@ render_recovery:
   - Krovikan Whispers
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R8_Oks.jpg">&#10;      <i>Oliver Oks</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/10/c1/10c1333cba49ddd1ec2c181640d8cb6e25311a5e9c6c23c6adb1601f0d5fc3e4.jpg">&#10;      <i>Oliver Oks</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 熱戦繰り広げられる日本選手権の2日目が始まった。
 
@@ -241,7 +241,7 @@ Oliver Oksは日本在住の英会話教師、国内のプレミアイベント�
 
 ### Game 1
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R8_Nakamura.jpg">&#10;      <i>スノーマスター中村 修平</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b2/7d/b27ddbf6604c5d6c175a7718eaf56dd9b4c155bfad3fa7d049a657357f382816.jpg">&#10;      <i>スノーマスター中村 修平</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 先攻は中村。ノってる男のダイスロールは6ゾロの12。
 

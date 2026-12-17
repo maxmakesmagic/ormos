@@ -93,7 +93,7 @@ render_recovery:
   - Silklash Spider
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a959.jpg"><br><i>Hatman</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/f1/c2/f1c22919328e1cdfe34c2daa5d04db1d2b35e2eaa380c172b4072e2b9bc82e28.jpg"><br><i>Hatman</i></td></tr></tbody></table>
 
 この対戦でピンと来た方もいらっしゃると思う。  
  02 年 GP 札幌のベスト 8 での事である。

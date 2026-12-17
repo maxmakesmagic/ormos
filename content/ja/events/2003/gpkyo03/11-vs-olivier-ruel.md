@@ -90,7 +90,7 @@ render_recovery:
   - Kamahl, Fist of Krosa
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a935.jpg"><br><i>Shinsuke Hayashi in his Round 11</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/33/14/33148a555f094c596fb305ee532b760be6c1dc777f3b9ffe32ed1a0b976bbfad.jpg"><br><i>Shinsuke Hayashi in his Round 11</i></td></tr></tbody></table>
 
 4 敗。ベスト8へ目の無いラインでの試合ではあるが、日本の若年層第一人者の林と世界のRuel兄が対決することとなった。
 

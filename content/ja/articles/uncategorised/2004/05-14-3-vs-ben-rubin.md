@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![Masashi Ooiso](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm4_1.jpg)
+![Masashi Ooiso](https://i.ormos.uk/6f/46/6f469031f49ba7772cc88ed6011cd243823572ec5258ebd45954330780ea0ee7.jpg)
 
 インビテーショナルからの連戦となった大礒正嗣がご当地アメリカのBen Rubinとのマッチアップで特別席に招待された。両者ともにここまで2連勝である。
 
@@ -136,7 +136,7 @@ Rubinの想定どおり、大礒は《ゴーレム》アタックで《とげ刺
 そして、ここで大礒は動きを見せた。  
  《解体/[Deconstruct](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deconstruct)》で2/5となった《ヘマタイトのゴーレム/[Hematite Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hematite+Golem)》を破壊し、2体目の《絡み森のゴーレム/[Tangle Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Golem)》を召喚。戦況に大きなインパクトをもたらしたのちに《ゴーレム》1号機でアタックを行った。
 
-![Ben Rubin](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm4_2.jpg)
+![Ben Rubin](https://i.ormos.uk/b4/49/b449e64ed715d6f6ba6ba45a77fc413e9faa78eaa92ad344b54ea1d233b74e49.jpg)
 
 そんなこんなで戦線をズタズタにされてしまったRubinも、なんとか《厳粛な空護り/[Somber Hoverguard](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard)》や《チス＝ゴリアの鱗/[Scale of Chiss-Goria](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scale+of+Chiss-Goria)》を展開して抵抗を試みた。
 

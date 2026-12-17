@@ -174,7 +174,7 @@ render_recovery:
 
 5枚のカードを引くためには、《占骨術/Skeletal Scrying》では6マナが必要であるが、一方で《力の確約/Promise of Power》はたった5マナで済む。よってマナの量だけで考えると《力の確約/Promise of Power》の方が優れていることになる（5ライフ支払うという点は同じである）。だが《占骨術/Skeletal Scrying》の方が魅力的な点は、それがインスタントである所である。黒単コントロールデックのプレイヤーは、対戦相手のエンドででかい《占骨術/Skeletal Scrying》を打ち、《対抗呪文/Counterspell》を使わせる事ができる。《対抗呪文/Counterspell》を使わせ、2マナを寝かすことができれば、黒コン側は自分のターンに手札破壊やゲームを決めるカードをキャストできるのだ。またもし《占骨術/Skeletal Scrying》が通るようであれば、対戦相手は更なる窮地に立つ羽目になるわけだ。《力の確約/Promise of Power》にはこういった柔軟性は無い、だが最近のスタンダードではパーミッションデックはあまり姿を見ないし、《占骨術/Skeletal Scrying》を５点で打つ時と違って《力の確約/Promise of Power》は黒使いに墓地のカードをどけろ等とは要求して来ないのだ。
 
-![](http://www.wizards.com/sideboard/images/Mir_Promise_jp.jpg)
+![](https://i.ormos.uk/07/d2/07d2151d84d5b7240d2a01f25e6e3b22f4ad474edb2072db2200013e175a9f6e.jpg)
 
 既に述べてきたまでで、純粋なカードドロー呪文として総合的に比べると《力の確約/Promise of Power》は《占骨術/Skeletal Scrying》に劣っていると言えるだろう。もしこのカードにできることがカードを引くことだけだったならば、このカードが構築で使われるかどうかちょっと私には自信が無い・・・だがこいつにできることはこれだけじゃあないのだ。
 

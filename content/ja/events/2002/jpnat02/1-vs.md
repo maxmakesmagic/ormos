@@ -380,7 +380,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/jpnat02/991.jpg)
+![](https://i.ormos.uk/d8/3e/d83e92d5e87e42cd6ccbfc5437f9244d54640f2f063bfd80a7b6933b5c8128b5.jpg)
 
 　青緑対立対赤緑バーン。
 
@@ -408,7 +408,7 @@ render_recovery:
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/jpnat02/990.jpg)
+![](https://i.ormos.uk/e5/20/e520e1f370cf2ae09394f768b96c4ab41bcc4f558597b4115da55e3df69463d3.jpg)
 
 　不幸にも 1 マリガンの後にゲームを始めた畠は、 1 ターン目に《渋面の溶岩使い》をキャストした所で土地がストップ。　せめて緑マナを引ければ《野生の雑種犬》を呼べたのでどうにかなったのだが、何も展開出来ない間に、石田が《獣群の呼び声》、《リスの巣》、《さびれた寺院》と並べたところで投了。
 

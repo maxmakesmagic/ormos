@@ -53,7 +53,7 @@ archive_source:
   sha256: e4480b1afc0db27e870a2d0b3fa529fe99fb5a0fb11b8383e46759487fc73e9e
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/feat2_1.jpg)
+![](https://i.ormos.uk/1f/01/1f01d91238b766efede8e2617f7f16d707ab9e174346512b862ff7bc3d0261c6.jpg)
 
 つい先日に行われたグランプリ香港のベスト8進出者リストの中には2人の日本人の名前があった。一人は世界的にも名前の通用するという日本屈指の強豪、大礒正嗣。大礒はプロツアー横浜準優勝という堂々たるパフォーマンスを見せつけて昨シーズンの新人王に輝いた人物で、アジア勢の中で唯一プロツアー決勝ラウンドを二回経験しているという非凡なプレイヤーでもある。
 

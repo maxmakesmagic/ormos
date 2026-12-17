@@ -60,7 +60,7 @@ render_recovery:
   - Torrent of Souls
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/itnat08/top8_Cavaglieri.jpg) **Nome:** William Cavaglieri  
+![](https://i.ormos.uk/b9/af/b9af608ed76b37dd96bdd1eeb7db6d37de5d8294028852bbf1fa1c0fae1f5f1d.jpg) **Nome:** William Cavaglieri  
 **Città:** Brescia  
 **Anni:** 26
 
@@ -79,7 +79,7 @@ render_recovery:
   
   
 
-![](https://www.wizards.com/sideboard/images/itnat08/top8_Cammilluzzi.jpg) **Nome:** Marco Cammilluzzi  
+![](https://i.ormos.uk/70/a4/70a4a61ac9409b59f09e631caec8ab33d3b09901c8b86b72f6323f3cdd9543ae.jpg) **Nome:** Marco Cammilluzzi  
 **Città:** Roma  
 **Anni:** 22
 
@@ -98,7 +98,7 @@ render_recovery:
   
   
 
-![](https://www.wizards.com/sideboard/images/itnat08/top8_Albarelli.jpg) **Nome:** Nicola Albarelli  
+![](https://i.ormos.uk/23/25/23258c57345b05bdb0d620534b4c863b7a564166e54e635782a66533da2e7326.jpg) **Nome:** Nicola Albarelli  
 **Città:** Brescia  
 **Anni:** 30
 
@@ -117,7 +117,7 @@ render_recovery:
   
   
 
-![](https://www.wizards.com/sideboard/images/itnat08/top8_Gorghetto.jpg) **Nome:** Alvise Gorghetto  
+![](https://i.ormos.uk/72/6f/726f7f10487e4388e1bce16be8a1f4a10ea551f981b3a2d5d70d49ea63b0d1ca.jpg) **Nome:** Alvise Gorghetto  
 **Città:** Mestre (VE)  
 **Anni:** 18
 
@@ -136,7 +136,7 @@ render_recovery:
   
   
 
-![](https://www.wizards.com/sideboard/images/itnat08/top8_Estratti.jpg) **Nome:** Samuele Estratti  
+![](https://i.ormos.uk/6c/45/6c4556d9f790c9aeac95dea12fca7ed3b01cbb84fc7e075a9771e9196e08ff90.jpg) **Nome:** Samuele Estratti  
 **Città:** Pistoia  
 **Anni:** 22
 
@@ -155,7 +155,7 @@ render_recovery:
   
   
 
-![](https://www.wizards.com/sideboard/images/itnat08/top8_Puoti.jpg) **Nome:** Armando Puoti  
+![](https://i.ormos.uk/82/15/8215cbe394a7b10d9a2ae624953e214220d4461e9b03c6c7d9a49ed9f3bd2ae1.jpg) **Nome:** Armando Puoti  
 **Città:** Pescara  
 **Anni:** 26
 
@@ -174,7 +174,7 @@ render_recovery:
   
   
 
-![](https://www.wizards.com/sideboard/images/itnat08/top8_Kratter.jpg) **Nome:** Filippo Kratter  
+![](https://i.ormos.uk/4c/6f/4c6f4806a73f83bfa40dc7a43c074b550e8d2ba9248cc6cebb14206cb2bd8848.jpg) **Nome:** Filippo Kratter  
 **Città:** Sappada (BL)  
 **Anni:** 27
 
@@ -193,7 +193,7 @@ render_recovery:
   
   
 
-![](https://www.wizards.com/sideboard/images/itnat08/top8_Chiodi.jpg) **Nome:** Tommaso Chiodi  
+![](https://i.ormos.uk/0e/13/0e137976b3f3cafe1d07e02afc8ee7bc817369baef19361475a15de62d02fb82.jpg) **Nome:** Tommaso Chiodi  
 **Città:** Bologna  
 **Anni:** 23
 

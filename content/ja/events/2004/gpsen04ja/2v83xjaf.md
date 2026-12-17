@@ -677,7 +677,7 @@ render_recovery:
   - Whispersilk Cloak
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/gpsen04/db1_1.jpg)
+![](https://i.ormos.uk/d4/53/d45315678e3b97296d47229dd09c5c28604afdc4d98f22dff5932a461104786c.jpg)
 
 恒例となったシールドデッキ構築解説。
 

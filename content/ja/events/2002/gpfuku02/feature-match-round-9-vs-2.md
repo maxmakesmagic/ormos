@@ -116,7 +116,7 @@ render_recovery:
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/936.jpg"><br><i>Satashi Nakamura</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/fd/87/fd87d9e2b1506d1d429ea1a276d0da648b44194695f67896ef17d426cc1dc23e.jpg"><br><i>Satashi Nakamura</i></td></tr></tbody></table>
 
 藤田先手。オールランドである。  
  早速マリガン。  
@@ -131,7 +131,7 @@ render_recovery:
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/935.jpg"><br><i>Kenichi Fujita</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6a/8a/6a8a73c6a2654b6cfcf22d034b66705ffcb9741b3075bc94b3639967c93da442.jpg"><br><i>Kenichi Fujita</i></td></tr></tbody></table>
 
 中村先手。ノーランドによりマリガン。  
  再び、島が 2 枚の初手をキープす中村。  

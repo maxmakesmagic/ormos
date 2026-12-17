@@ -270,7 +270,7 @@ render_recovery:
 ---
 **■ 3 Bye Players**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpsap02/a979.jpg"><br><i>世界最先端の技術に触れた 2 人</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/76/47/7647cddf30a41ebe202ac38e95dc4735b766fd3f31947f6e5f8fd1c2db406beb.jpg"><br><i>世界最先端の技術に触れた 2 人</i></td></tr></tbody></table>
 
 Asahara Akira : UG Threshold  
  Endo Tadashi : UG Quiet-Roar  

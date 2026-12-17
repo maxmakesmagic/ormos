@@ -331,7 +331,7 @@ render_recovery:
   - 《ルーンの解読/Read the Runes》
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptven03/a809.jpg)こんにちは。今回PTヴェニスのレポートを書かせてもらうことになった鹿島彰浩です。よろしくお願いします。
+![](https://i.ormos.uk/45/94/4594b0052ce7c51fcd7d4d5108dbd0a807d98de66adcbe9494f980fbdb68444f.jpg)こんにちは。今回PTヴェニスのレポートを書かせてもらうことになった鹿島彰浩です。よろしくお願いします。
 
 ### 出発前
 
@@ -528,7 +528,7 @@ render_recovery:
 
 2本目　なんと相手がトリプルマリガン。こちらはマリガン無し、その差は大きく、圧殺。これで次は握手でいいのかと思ったのですが、聞いてみるとそれでは危険らしい。最終戦もガチることに。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gphir03/a929.jpg"><br><i>「ここは俺にまかせて先に行け！」</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4e/cd/4ecd14b4f0ad74b2a50bf584bf7a9cec33cce02e77999e4de40dacacd7dc99c6.jpg"><br><i>「ここは俺にまかせて先に行け！」</i></td>&#10;</tr>&#10;</tbody></table>
 
 最終戦　田淵さん  
  2-0　（通算 11-3）

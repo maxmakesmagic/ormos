@@ -293,7 +293,7 @@ render_recovery:
   - Viridian Shaman
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/jpnat04/qf4_1.jpg)
+![](https://i.ormos.uk/e7/07/e7070ccd6ba4c8cebb1e1be463a04b968a7b4aa8de01b84b01ff43a63ceb6040.jpg)
 
 　ゴブリンVSゴブリン。緑と《酸化/Oxidize》。黒と《総帥の召集/Patriarch's Bidding》。選択肢と、その結果によるデッキ性質は違えどその本質は変わらない。ほぼ同系対決であり、３本先取のため、非常に重要となるのがサイドボード後のマッチアップ。
 
@@ -415,7 +415,7 @@ OUT
 
 　ただし、藤田のライフはもう２だ。三原には７マナがあり、《包囲攻撃の司令官》を引ければ更なる逆転が可能である。祈りながらゆっくりとドローをする三原だが、メインフェイズ行動すらできない。
 
-![](https://www.wizards.com/sideboard/images/jpnat04/qf4_2.jpg)
+![](https://i.ormos.uk/35/91/35918346cc5e508085fcad246e1c55cf1121f5432a8e868cfb1b7685ccaa0a0f.jpg)
 
 そしてもう一度訪れた藤田のターン。《つつき這い虫》を活用し、このターンで決着をつけようと、攻撃前にゴブリンを連続で「絞め」るも、ここで引くのは土地と《星の嵐》ばかり、そして結果、このターンの攻撃、そして次ターンの攻撃でも三原は生き残ったのだが、三原も《ゴブリンの戦長》を走らせて《ゴブリンの名手》と相打ちに取ることしかできない。
 

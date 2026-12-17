@@ -503,7 +503,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fin1.jpg"><br><i>伝説の戦いは、さわやかな握手から！</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/30/ef/30ef2c2a7c01ee5fa3f40b3d3b9ddc090a4cc3b036380fc38d2b3bc8e33b3997.jpg"><br><i>伝説の戦いは、さわやかな握手から！</i></td></tr></tbody></table>
 
 団体戦初優勝にわきかえったその直後、またひとりの男が、偉業に挑もうとしていた。  
  彼の名は**森 勝洋(東京)**。
@@ -543,7 +543,7 @@ Karstenが《師範の占い独楽/Sensei's Divining Top》、森が《梅澤の
 
 Karstenが5マナ全てを残してターンを返すと、森のドローは《セレズニアのギルド魔道士/Selesnya Guildmage》。《梅澤の十手》の全力パンプ攻撃ののち、これを出すかと思われたが、森はそのまま終了宣言。
 
-<figure class="card-frame"><a><img alt="Goryo's Vengeance" src="http://www.wizards.com/global/images/magic/general/Goryos_Vengeance.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Goryo's Vengeance" src="https://i.ormos.uk/62/e7/62e74bec1e6c53e9635510f8ce6a55af7694a8d2f3a8b820cbc941445e4e44cc.jpg"></a></figure>
 
 この終了フェイズ、Karstenは《師範の占い独楽/Sensei's Divining Top》起動(ライブラリを見る)にスタックしての《けちな贈り物/Gifts Ungiven》をプレイしてきた。
 
@@ -577,7 +577,7 @@ Karstenはこれまた当然とばかりに、《よりよい品物》をプレ�
  －1《ロクソドンの教主/Loxodon Hierarch》  
  －2《セレズニアのギルド魔道士/Selesnya Guildmage》
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/f_mori.jpg"><br><i>森 勝洋</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4b/48/4b48cdc1cb7afa684a816b698dffeb2bdd38eb12145a4833c519421fac498865.jpg"><br><i>森 勝洋</i></td></tr></tbody></table>
 
 ### Game 2
 
@@ -623,7 +623,7 @@ Karstenは残したマナで《魂無き蘇生/Soulless Revival》から《陽�
 
 森はここからサイドボーディングなし。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fin_karsten.jpg"><br><i>オランダのカーステン</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/cc/2b/cc2b31faeb5dc7822dad171e84de705d9f9238cf9c41a36e96ae21a0dbf33e34.jpg"><br><i>オランダのカーステン</i></td></tr></tbody></table>
 
 ### Game 3
 
@@ -671,7 +671,7 @@ Karstenの《師範の占い独楽/Sensei's Divining Top》に、森は《真髄
 俺らがこれからいい試合にするのだから。  
  そう続くように思えた。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fin_morikatsu.jpg"><br><i>森 勝洋</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0f/f9/0ff95105cee387869a15200d027eda36884f5393ae1fd873ddc1f3e9f8e744ed.jpg"><br><i>森 勝洋</i></td></tr></tbody></table>
 
 ### Game 4
 
@@ -734,7 +734,7 @@ Karstenは満面の笑みを浮かべ、
  　  
 **森 –3 Karsten -1**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds05/fin_champ.jpg"><br><i>452</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/13/f7/13f7e828b43e0011a36576e614d55e7b9c8ff10753c25708b7ab66e8b2e4b772.jpg"><br><i>452</i></td></tr></tbody></table>
 
 栄光を手にした森のもとに、ここまでの練習をともにした無二の盟友・"Player of the Year"**津村 健志**と、**大礒 正嗣**・**志村 一郎**が駆け寄る。**諸藤 拓馬**も、あの満面の笑みで彼らを見つめている。
 

@@ -165,7 +165,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/bigcup02/965.jpg)
+![](https://i.ormos.uk/c9/9f/c99f772a6fdcd319c2d5b3730c84ee7d3762c95aa152afd97c0aebf546b9680d.jpg)
 
 変わって先手は村上に移り、お互い対した事故も無く淡々とゲームが進む。サイドボードで無駄なカードを《反論/Gainsay》などに変え、意気揚揚と土地を並べ始め、土地を 8 枚並べたところで村上は《魂売り/Spiritmonger》をキャスト。
 
@@ -182,7 +182,7 @@ render_recovery:
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/bigcup02/964.jpg) 3 本目。  
+![](https://i.ormos.uk/0a/03/0a03a5a4963594ef40acde1769706e57f62a8cdad5023dec12c4e2e326802551.jpg) 3 本目。  
  ここまで順調に序盤を展開してきた 2 人だが、とうとう村上の土地が 4 枚で止まってしまい、林の独壇場となる。  
  林は 6 枚土地を並べ、確実に《嘘か真か》を通し、更に土地を並べて《サイカトグ》をキャストし、攻撃を始める。
 

@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/ja_fm6_1.jpg)
+![](https://i.ormos.uk/70/e9/70e968ccb0e4598147f714e7490b20ee25575402dc239d59a34f9d8ddbacd1da.jpg)
 
 ここまで7勝1敗同士という素晴らしい成績で勝ち上がっている大礒とFabiano。
 
@@ -152,7 +152,7 @@ Fabianoはこの機を逃してはならじ、と《解体/[Deconstruct](https:/
 
 大礒はここで残りライフ6のFabianoへ《カエル》のみでアタック宣言。ノーブロック。残りライフが4に。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptsd04/fm16_2.jpg)
+![](https://i.ormos.uk/1d/cb/1dcbbe76a7ba1100bfc3fa3ae1a4f2f9a2275d9966628fc28d0e5b19f444d57e.jpg)
 
 Fabiano、《戦槌》と《矛槍》を《テル＝ジラードの流刑者/[Tel-Jilad Exile](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Exile)》に装着してアタック宣言。大礒はこれに《静電気の稲妻/[Electrostatic Bolt](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt)》をプレイし、そこに《弓》の1点を追加。3マナしか残っていないFabianoはこれを再生できなかった。そしてFabianoは《ゴブリンの放火砲/[Goblin Charbelcher](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher)》を本体へ。
 

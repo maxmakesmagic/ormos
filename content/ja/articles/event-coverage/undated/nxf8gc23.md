@@ -162,7 +162,7 @@ render_recovery:
 ということに致したく存じ候。  
  SBJ へのメールにも要望が多いらしいので、まあいいかな、と。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpsen01/913.jpg"><br><i>「さすがにゴッド。超ゴッド。」</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/36/30/3630b75cb2e24b0c152d8744bbcae6d17e4903a07fbced63ebea550d8cad2e09.jpg"><br><i>「さすがにゴッド。超ゴッド。」</i></td></tr></tbody></table>
 
 **1.土地事故？**
 
@@ -213,7 +213,7 @@ PTQ に出場するのは実に数年ぶりという大田あきらは、Wild Zo
 
 二本目に《エメラルドの魔除け/Emerald Charm》さえ入れておけばねえ･･･。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gphk01/980.jpg"><br><i>「オレとジョン。仲よさそうだろ？」</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d3/b6/d3b6b2052fb8a0cc6cf7428544862a55e2798474499c20638df59ac18b467dce.jpg"><br><i>「オレとジョン。仲よさそうだろ？」</i></td></tr></tbody></table>
 
 **3.勝利への道は？**
 
@@ -258,7 +258,7 @@ Super Grow の練習（ちょうど PTQ 前だったしな）の為に出場し�
 
 冷やかしは許可だがウイルス等は無しで。
 
-### <table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkob01/855.jpg"><br><i>「Magic を守ろう、PTC !!」</i></td></tr></tbody></table>
+### <table><tbody><tr><td><img src="https://i.ormos.uk/67/17/6717181d38693b54423f8633fa9ccfd6566dc58a4209e5ef627f743b51fa62f6.jpg"><br><i>「Magic を守ろう、PTC !!」</i></td></tr></tbody></table>
 
 ■Punish the Cheater (PTC) !!
 

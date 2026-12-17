@@ -65,7 +65,7 @@ render_recovery:
   - Neurok Spy
   occurrences: 7
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm5_1.jpg)
+![](https://i.ormos.uk/7b/00/7b001352d8717cc74130939f615cc9a79f9dff5cbc506e843ca40a6dc6778e1d.jpg)
 
 Mario Pascoli di Roma è uno dei gravy trainers italiani, Luigi Sbrozzi è una stella nascente dello scenario italiano, con un recente Top8 al PT Kobe.
 
@@ -74,7 +74,7 @@ Prima partita - Pascoli vince il sorteggio e decide di iniziare. Sbrozzi prende 
  A metà partita la situazione sembra favorevole a Sbrozzi che ha in terra un Tangle Golem, 1 Tel-jilad Choosen e 1 Fangren Pathcutter, contro le piccole creature di Pascoli.  
  Lavorando preziosamente con 2 Echoing Truth, uno ripreso dal cimitero grazie ad un Eternal Witness, Mario tenta di resistere, ma deve soccombere ad un attacco di massa, condito da un Predator Strike.
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm5_2.jpg)
+![](https://i.ormos.uk/75/3d/753d2e8295635eeba91cbbe5ccb61309b312a2a7257334efb01dac964cb63acb.jpg)
 
 Seconda Partita – Per la seconda volta Sbrozzi è costretto a mulliganare, rispedendo al mittente una mano composta da 5 terre, 1 Predator Strike ed 1 One dozen Eyes.  
  Purtroppo per Mario anche questa volta la sua mano non sembra essere delle migliori: poche creature -1 Arcbound Stinger ed 1 Battered Golem – si trovano a fronteggiare 1 Plasma Elemental, 1 Neurok Spy ed 1 Tel-Jilad Lifebreather di Sbrozzi.  

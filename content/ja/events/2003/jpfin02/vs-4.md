@@ -380,7 +380,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/jpfin02/936.jpg) 中村は黒コンの基本通りに除去の多い手札をマリガン。  
+![](https://i.ormos.uk/dc/4c/dc4ce6306c551bc11c470b200d7d8b91c543557f880b1e6e9fa60301a8781d0a.jpg) 中村は黒コンの基本通りに除去の多い手札をマリガン。  
  浅原のデッキも黒コンに準拠するコントロールデッキのため、過剰な除去は無駄手札でマリガンとほぼ変わらないのだ。
 
 浅原は浅原で決め手の《消えないこだま/Haunting Echoes》、アドバンテージ：《クローサの大牙獣/Krosan Tusker》を 2 枚の手札を土地 1 枚ゆえにマリガンせざるを得なかった。

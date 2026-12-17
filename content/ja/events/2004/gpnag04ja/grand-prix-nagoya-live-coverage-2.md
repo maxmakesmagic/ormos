@@ -1215,7 +1215,7 @@ render_recovery:
 
 ### Saturday 8/28/04, 22:39 End of the Day
 
-![](https://www.wizards.com/sideboard/images/gpnag04/Day1Undefeated.JPG)20時に空調の電源が落とされ、にわかに蒸し風呂を思わせる空気が支配するホール。そんな中で、グランプリ名古屋初日9回戦の戦いは静かにその幕切れを迎えた。
+![](https://i.ormos.uk/68/a0/68a0ddbbf2a7f23ddd685748cea3e828d2e50db33f2e3080637c1492de3a6bd2.jpg)20時に空調の電源が落とされ、にわかに蒸し風呂を思わせる空気が支配するホール。そんな中で、グランプリ名古屋初日9回戦の戦いは静かにその幕切れを迎えた。
 
 栄光の初日9連勝を飾った”Undefeated Players”は3名。しかも、そのうちの二名がアマチュア資格の保持者であるというのだから驚きだ。順位表の最上段を勝ち取った竹下は大阪のプロジェクトコアでマジックのスキルを磨いているという「親和」使いで、彼のチームメイトには今年度日本選手権で3位入賞をはたしたばかりである亀井がいる。
 
@@ -1240,7 +1240,7 @@ render_recovery:
 
 **ストライプシャツを脱いで** 
 
-![](https://www.wizards.com/sideboard/images/gpnag04/nakajima.jpg)
+![](https://i.ormos.uk/e8/13/e813fcedbb7c56f1722673073dc4931862fe86e7887fef653f6b1b428f3dfaef.jpg)
 
 神奈川でPlains Walker Cupという老舗トーナメントを主催するコーディネーターであり、レベル2ジャッジとしてプレミアイベントでもおなじみの中嶋智也。実は、彼はここまで一敗という好位置で最終戦を迎えている。
 
@@ -1264,7 +1264,7 @@ render_recovery:
 
 **Block Deck Wins** 
 
-![](https://www.wizards.com/sideboard/images/gpnag04/r7_okamoto.jpg)
+![](https://i.ormos.uk/15/24/1524cef8193709a3e12fedce49cf79a46dc3fa1a69c2b65a5a506891e2a18b52.jpg)
 
 これは[吉川祐輔の記録した観戦記事](https://web.archive.org/web/20090604034256/https://www.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/gpnag04ja/fm7)を参照していただければわかることなのだが、なんと現段階で全勝をひた走るうちの一人が「ブロック構築デッキ」なのである。
 
@@ -1362,7 +1362,7 @@ render_recovery:
 
 ### 8/28 (Sat) 14:50 pm :アーティスト一家
 
-![](http://www.wizards.com/sideboard/images/gpnag04/gelon.jpg)
+![](https://i.ormos.uk/f2/15/f215eba2fcf649aeb2d8b834952156aa39b123c500e3d219582d3f8d768cd611.jpg)
 
 マジックのプレミア・イベントの大きな楽しみの一つがアーティストサイン会だ。マジックのカードの原画を描いたアーティストに実際に会うことが出来て、しかもサインをしてもらえるのだ。ちょっと値段は張るが、直接彼らから原画を買うことも出来るのだ。ところで、今回のグランプリにやってき二人のアーティストは、実に変り種といえるコンビである。
 
@@ -1371,7 +1371,7 @@ render_recovery:
   
   
 
-![](http://www.wizards.com/sideboard/images/gpnag04/hudson.jpg)
+![](https://i.ormos.uk/5b/59/5b590a5f3ca651ece9656eb5995f6e620313e1dcf6d660d7238b8fc96d465d63.jpg)
 
 夫のDanielはマジックの最初のバージョンであるアルファ版からそのイラストを提供しているという古参で、《Wheel of Fortune》、《Savannah Lions》や《Orgg》といった代表作で知られている。ただ、Wizards of the Coast社におけるシニア・ニューメディアデザイナーというポジションについてからは、残念ながらDanielの力作を実際のカードとして見かけることは少なくってしまった。しかし、Magic OnlineのVersion 3.0では彼の作品をみつける。
 
@@ -2181,7 +2181,7 @@ render_recovery:
 
 ### 8/28 (Sat) 12:58 pm :Magic;the Gathering in Nagoya
 
-![](http://www.wizards.com/sideboard/images/gpnag04/blog5_nagoya.jpg)今回のグランプリをホストしている名古屋というのは、日本におけるマジックの一大拠点といえるだろう。今年度の世界選手権にも、
+![](https://i.ormos.uk/75/45/7545e59d3858f00d62a5859c8799217deac63f36397da415d91b2f253432d1b2.jpg)今回のグランプリをホストしている名古屋というのは、日本におけるマジックの一大拠点といえるだろう。今年度の世界選手権にも、
 
 **昨年度の世界選手権Best8**  
  岡本 尋 / 愛知
@@ -2574,7 +2574,7 @@ render_recovery:
 **昨年度の世界選手権Best8**  
  岡本 尋 / 愛知
 
-![](http://www.wizards.com/sideboard/images/gpnag04/Blog3_946players.jpg) **今年度日本代表**  
+![](https://i.ormos.uk/86/8d/868d02b1cf7459b1fb877aca40d7cae56f1804c156a8cfd982e3066b21759aee.jpg) **今年度日本代表**  
  藤田 剛史 / 大阪  
  津村 健志 / 広島  
  中村 修平 / 大阪  
@@ -2639,7 +2639,7 @@ Wizards of the Coast社の日本組織下プレイ部門の責任者、Ron Foste
 
 **重原**：プロツアーは初めてです。今まで何回かプロツアー予選に参加してますが、抜けたことはありませんでした。
 
-![](http://www.wizards.com/sideboard/images/gpnag04/Blog2_Shigehara.jpg) **BDM**：普段、一緒にプレイをしている人（チーム）いますか？オンライン予選に向けて、  
+![](https://i.ormos.uk/87/11/87118fb780bef5866287d3ad5e393b019f06f82e9cdc92df465561f3fd353c7f.jpg) **BDM**：普段、一緒にプレイをしている人（チーム）いますか？オンライン予選に向けて、  
  どんな準備をなさいましたか？
 
 **重原**：普段は友達とＭＴＧを楽しんでいます。マジックオンラインではシリアスルームで調整したりしてますね。
@@ -2741,7 +2741,7 @@ Out
 
 そして、一際大きな輪の中心にプロツアー神戸チャンピオン黒田正城の姿があった。あるものは冷やかし、あるものは大声で笑う。ただ、彼のもとへとやってきたすべてのものたちが「おめでとう！と一言つけくわえることを決して忘れなかった。なぜなら、
 
-![](http://www.wizards.com/sideboard/images/gpnag04/Blog1_Kuroda.jpg) *黒田正城はつい数日前、父親になった！* 
+![](https://i.ormos.uk/0e/d7/0ed7a533aa4360864733b270e4aa4f2e1649048f087b28e174ba5965da1a5719.jpg) *黒田正城はつい数日前、父親になった！* 
 
 からだ。  
  そんなわけで、産後まもない夫人と娘さんは当然自宅で御留守番。とりあえず今大会は黒田ひとりでの出産報告となった。予定では出産予定日がちょうど時期的に重なっていたそうで、黒田自身もこのグランプリ名古屋と世界選手権の参戦は見送るつもりだったそうだが、無事に長女が産まれ、夫人の産後の肥立ちも良好ということで急遽遠征を決めたとのこと。
@@ -2753,7 +2753,7 @@ Out
 
 ### 8/28 (Sat) 8:00 am :日本語版Blogの船出
 
-![](http://www.wizards.com/sideboard/images/gpnag04/sitepicture.jpg)
+![](https://i.ormos.uk/e0/4e/e04ecb3235e40f2a8c8e00ca8ffde734e6dde847d330d6cae94cfb80b0433ca9.jpg)
 
 本家英語版MagicTheGathering.Comに倣って、このグランプリ名古屋からは日本語版取材班もBlogスタイルでのライヴ取材をお届けすることになった。もっとも、今大会での日本語版Blogは通常のMatch Coverage（試合の取材）と並行してのものとなり、ここでは主にゲーム外の様々なトピックを扱わせていただくつもりだ。デッキビルダたちのぼれ話だとか、有名プレイヤーたちの動向といった興味深いストーリーをお楽しみに。
 

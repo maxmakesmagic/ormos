@@ -181,7 +181,7 @@ render_recovery:
   - Elvish Warrior
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a706.jpg"><br><i>American Hero, Jonny Magic</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/36/75/3675585a0f9c0a67d85d13fe9113ba1da002245670f10b6b9127e8a2ffa6a995.jpg"><br><i>American Hero, Jonny Magic</i></td></tr></tbody></table>
 
 　非常に興奮する日曜日を迎えることなった。
 
@@ -216,7 +216,7 @@ render_recovery:
 
 　やることなすこと上手くいかず、 Finkel にやりたい放題やられ、とりあえずブロッカーをと《毒吐きゴルナ/Spitting Gourna》を出してエンド。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a707.jpg"><br><i>Benjamin Caumes</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8e/0a/8e0a3db00260088463fd4294524e34bad8da1a6a0b01511024e5ce3fcc0559d9.jpg"><br><i>Benjamin Caumes</i></td></tr></tbody></table>
 
 　返す Finkel のターン。
 
@@ -244,7 +244,7 @@ render_recovery:
 
 　さて、ライフ面で大きな損害を被ってしまったものの、《幸運を祈る者》が Caumes を癒しつづけ、状況は五分と五分。
 
-![](http://www.wizards.com/sideboard/images/ptyok03/a704.jpg)
+![](https://i.ormos.uk/f2/aa/f2aab69e5afcfc56fcfc8e6619be5dcdc10f178f3753a64162a4f704670dc391.jpg)
 
 　《クローサのむさぼり獣》と《うなるアンドラック》のコンボで Finkel の場を細かく削っていったり、《森林守りのエルフ》で攻めも守りも十分なはずだが、 Finkel の大きなクリーチャー軍団が、かまわず突き進んでくるではないか。
 

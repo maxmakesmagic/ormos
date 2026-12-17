@@ -200,7 +200,7 @@ render_recovery:
 栄光の日曜日に向けての最終戦。泣いても笑っても、これが最後となる。  
  そんな状況でフィーチャーマッチの席についた猪野健太郎は、意外にもこの席が初めてだという。普段は地元・千葉の大会で腕を磨く彼だが、チャンスを見事に活かしこの席までたどり着いた。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm15_1.jpg">&#10;      <i>猪野 健太郎</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/2a/81/2a810572848040ba358982fd462540fbc149544a645971525bd07a2662c33038.jpg">&#10;      <i>猪野 健太郎</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 立ちはばかるのは、この大会で日本勢の壁となった感のあるAnton Jonsson。8連勝からスタートした彼も、今日は不調でこの試合に勝ってオポーネント％勝負となってしまった。  
  果たして、猪野はこの大きな壁を乗り越えることができるか。
@@ -240,7 +240,7 @@ render_recovery:
 
 **猪野 –0 Jonsson –2** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm15_2.jpg">&#10;      <i>Anton Jonsson</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/7b/67/7b676df617cfb1b53ec71d32a406a4eff827b76faa4445c8e01c1e2bab9ec6c3.jpg">&#10;      <i>Anton Jonsson</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 フィーチャーマッチ初挑戦が残念な結果に終わった猪野。第1ゲームのマリガンの選択やドラフト時点でのカード選択など、反省材料となる点は多いと思うが、見方を変えれば素晴らしい経験なのだから、今後のさらなる活躍を期待したい。
 

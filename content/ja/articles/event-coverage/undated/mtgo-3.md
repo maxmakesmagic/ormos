@@ -191,7 +191,7 @@ render_recovery:
   - Lightning Rift
   occurrences: 1
 ---
-![](http://www.wizards.com/global/images/sideboard_jpstrategy_20030108a_picMain_ja.jpg)
+![](https://i.ormos.uk/f6/d1/f6d1707f3fb6cf2164f1a7b7abe4c97028b52a5a76be4f722cc83afbb16a1b5b.jpg)
 
 「**Japanがなくてショップ使えね～**」などと書いた原稿が**掲載された瞬間にFIX**される今日この頃、みなさまいかがお過ごしでしょうか。…ええ、泣きませんとも。
 

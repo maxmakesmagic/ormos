@@ -277,7 +277,7 @@ render_recovery:
   - Skeletal Vampire
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R2_Fujita.jpg">&#10;      <i>藤田 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/80/97/8097ab549ad6484e1bb6edebf849ccd8a2be6026eab1fb4bad7c9aa91a413c7a.jpg">&#10;      <i>藤田 修</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 藤田 修というプレイヤーは、この会場に並み居る強豪の中でも、とりわけ古豪に分類される人物である。
 

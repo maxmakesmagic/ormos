@@ -118,7 +118,7 @@ render_recovery:
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/938.jpg"><br><i>Masahiro Kuroda</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6f/18/6f186c74d486d3874a44b39d866b17436da6a8689c85ac4a2ddc1f9f4e4e8999.jpg"><br><i>Masahiro Kuroda</i></td></tr></tbody></table>
 
 黒田先行。　初手に沼が 1 枚しかなくマリガンを選択。  
  すると、先ほどの手札からカードが 1 枚無くなったような手札が舞い戻ってきてしまい、再度マリガン。  
@@ -136,7 +136,7 @@ render_recovery:
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/937.jpg"><br><i>Takao Higaki</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/51/0c/510c0d7afdb400237889415a79b914ecfc974db52d867bb612c6420ee3b68e46.jpg"><br><i>Takao Higaki</i></td></tr></tbody></table>
 
 今度は桧垣の先手。  
  先ほど黒田がやられたように、今度は桧垣が 2 ターン目に《蛮族ののけ者/Barbarian Outcast》をキャスト。  

@@ -277,7 +277,7 @@ render_recovery:
 
 石原はマリガンの影響は若干有るもののランドも並び悪くないスタートだ、 2 回相打ちを繰り返し《魂の災い魔/Soul Scourge》を出したところで黒田長考の末《尊大なワーム/Arrogant Wurm》を出してエンド。
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/892.jpg)  
+![](https://i.ormos.uk/29/f3/29f327faf811f040e3bbc647e58dd27d85267a88fe92fdc65714296835adb330.jpg)  
  石原が《投鎖獣/Chainflinger》を出し黒田は《操作室/Chamber of Manipulation》を使い石原の攻撃を止める、だが緑青の黒田デッキでは《投鎖獣/Chainflinger》がどうしようもないため黒田に少し焦りを感じる。  
  《投鎖獣/Chainflinger》が居るために《木の実拾い/Nut Collector》も《クローサの報復者/Krosan Avenger》も出せない黒田に更なる脅威が出現する。
 
@@ -296,7 +296,7 @@ render_recovery:
 
 2 戦目は共にマリガンなく順調な滑り出し、《液化/Liquify》から《飛びかかる虎/Springing Tiger》と行けた黒田の方が有利だと思われる。
 
-![](http://www.wizards.com/sideboard/images/gpfuku02/891.jpg)
+![](https://i.ormos.uk/74/11/7411fe080a5c82f859665dfc85951bb54e6a9a61a6291da2aeba350cf9143399.jpg)
 
 更に《魂の災い魔/Soul Scourge》を出したところで《沼の漂流物/Bog Wreckage》と共に《逆巻く渦/Churning Eddy》で返されてまた出しても《追い返し/Repel》で戻す完全に黒田ペースで進む。
 

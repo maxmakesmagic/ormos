@@ -50,7 +50,7 @@ Gabriele se la sente fortissimo e parte con una mano con cinque lande e [Rampant
 
 **Montresor 1-0 Ausilio**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/fm7-ausilio.jpg"></div>&#10;&#10;			<div><i>Flavio Ausilio</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/f9/10/f9103bb2adbb59ea6621b5d4f3f2c9595e8ac7467c91bd6d8a58bb0937c041e2.jpg"></div>&#10;&#10;			<div><i>Flavio Ausilio</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game 2
 
@@ -58,7 +58,7 @@ La seconda si apre con Llanowar elves e [Jade Mage](https://web.archive.org/web/
 
 **Montresor 1-1 Ausilio**
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/fm7-montresor.jpg"></div>&#10;&#10;			<div><i>Gabriele Montresor</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/96/9c/969c652aaad5c0e53f33af39b5549775c3949563de0b72b22efa892960b5dc94.jpg"></div>&#10;&#10;			<div><i>Gabriele Montresor</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 ### Game 3
 

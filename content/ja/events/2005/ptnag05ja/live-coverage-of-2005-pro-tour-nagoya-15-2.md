@@ -679,7 +679,7 @@ render_recovery:
 ---
 　本日のアナウンスで、これがビックイベントで行われる最後のロチェスタードラフトと明らかにされた。さまざまな思いを持ってデッキを作り終えたプレイヤー達は、ライトが燦然と輝くフィーチャーエリアに腰を下ろす。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jqf1_2.jpg">&#10;      <i>Frank Karsten</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/72/e2/72e29c1b262a49ab318ff829f741eae6bfdc1dca10cf72b94ddf45b8831d9455.jpg">&#10;      <i>Frank Karsten</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　この記事ではオランダの英雄 Karsten と、マレーシアの若き知将 Soh の試合をお送りしようと思う。
 
@@ -801,7 +801,7 @@ render_recovery:
 　Karsten 本人にはこの状況をどう捉えているのだろうか。  
  　この Soh の行動はかなり怪しくあり、踏み込んではいけないと、 Karsten を一度は踏みとどまる。だが、これほど Karsten が悩んで躊躇するのは、 Karsten も手札に自信ないのだろうか。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jqf1_1.jpg">&#10;      <i>Terry Soh</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/03/68/036893c4274a76f7a3e98f7162c7057d3669637b0c7e108023dd3db4890234f5.jpg">&#10;      <i>Terry Soh</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 　長い苦悩の末、ここでアクセルを思い切り踏み込んで《過酷な詐欺師》を 2/5 とし、《兜蛾》の能力を《苔の神》に使用。ダメージをスタックに積む。
 

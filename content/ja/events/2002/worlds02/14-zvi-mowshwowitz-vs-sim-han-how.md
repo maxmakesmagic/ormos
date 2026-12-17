@@ -373,7 +373,7 @@ render_recovery:
   - Mesmeric Fiend
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/worlds02/a772.jpg)　33点、一位の Sim（マレーシア王者）。31点、三位の Zvi。  
+![](https://i.ormos.uk/4b/3f/4b3fc866255cca73417ff0821c8caf08888206ab97854535be23decfe05f698d.jpg)　33点、一位の Sim（マレーシア王者）。31点、三位の Zvi。  
  　共に最終日入りを十分に狙える絶好の位置。この Sim、中々のキャラクターの持ち主で、ラウンド 13 の対戦相手、Raphael Levy をつかまえて次の会話を。
 
 　Han 「今までプロツアーに出たことあるの？」  
@@ -397,7 +397,7 @@ render_recovery:
 
 　Thx。嬉しそうにカードを引く Sim。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a774.jpg">&#10;        <i>Sim Han How</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/19/36/1936a11477ae3e9310161514538089ed51edb86b1c810b9f4537cc5f32b070d3.jpg">&#10;        <i>Sim Han How</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　もう複数枚、せめてあと一枚バウンスがあれば展開も解らなかったが、Zvi の手札で出番を待っていたのは、破壊された緑マナを恨めしそうに見る緑の生物群。
 
@@ -426,7 +426,7 @@ render_recovery:
  　  
  　二体の影がしゅたたたたと走り、Zvi 14、Sim 16。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a773.jpg">&#10;        <i>Zvi</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/d1/c7/d1c7c97c84e6ea5196de42ef0d83e3954080da59c75c14b0f068eb35a892f7ad.jpg">&#10;        <i>Zvi</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　ようやく生物を引き当てた Zvi がルートワラを召喚するも、Sim には《陰謀団の貴重品室/Cabal Coffers(TO)》が。またもや生み出される凄いマナ。
 

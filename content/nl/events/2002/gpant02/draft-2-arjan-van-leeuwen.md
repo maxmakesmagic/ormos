@@ -293,7 +293,7 @@ render_recovery:
   - Dwell on the Past
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpant02/a904.jpg"><br><i>Arjan van Leeuwen</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6e/f3/6ef3dc0fbb0ab27fdff2f9c02593d3edf8b55a9e64224a0200f7997d4d450328.jpg"><br><i>Arjan van Leeuwen</i></td></tr></tbody></table>
 
 Arjan heeft een 1-1-1 record nodig voor top 8. Rechts naast hem zit Frank Karsten die al verzekerd is van een plaats in de top 8 met zijn 11-0 record. Links van hem zit Dirk Baberowski, best bekend als teamgenoot van Kai Budde, alhoewel hij zelf ook wel een individuele Pro Tour overwinning op zijn naam heeft staan.
 

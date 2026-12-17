@@ -60,7 +60,7 @@ archive_source:
   sha256: b7380d34ffa5f053edb0091e71d24335d01048a943a8877e244438ded6033db3
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/875.jpg)
+![](https://i.ormos.uk/5a/07/5a078aedf6ea4dff07b7224e1772c5a4c168d906d260f9954eecde3df83d9b44.jpg)
 
 9 勝 3 負ラインの負けるとベスト 8 の目が完全になくなるところで対峙するのは、大阪の「王子」こと、能西圭一郎と、最近では APAC 準優勝で知られる、信下淳の対決。  
  能西は今年の日本選手権で、 Opp - Orb を操り 16 位の成績を収めたりしている、関西の強豪である。  
@@ -68,7 +68,7 @@ render_recovery: []
 
 ### Game 1
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/878.jpg)
+![](https://i.ormos.uk/73/bf/73bf1a77ab85b9feafdac834bc6d0041e4216dbf0209e66a2053e1f74f57f014.jpg)
 
 信下、先攻 2 ターン目に Galina's Knight から 能西の Thornscape Familiar に Urza's Rage と、出足抜群の動き。  
  対する能西は、 Galina's Knight が殴ってくる隙を見て、こちらも負けじと Raging Kavu で対抗。  
@@ -80,7 +80,7 @@ render_recovery: []
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/879.jpg)
+![](https://i.ormos.uk/cb/b7/cbb7d803051e950760a7ab3bd5e8e7b5263967f7cf79ebb8c58a113953e7e741.jpg)
 
 先手の能西は 5 ターン目に Kavu Chameleon からの立ち上がりと、赤緑ステロイドにとっては非常に宜しくない遅い展開の中、信下は先ほどと同じく、 2 ターン目 Galina's Knight と波に乗った滑り出し。  
  能西が Chameleon をキャストした返しのターンに、 Fact or Fiction を打つがこれが非常濃い内容。  

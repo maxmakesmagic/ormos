@@ -78,7 +78,7 @@ render_recovery: []
 
 桧垣いわく「練習はシールドに絞って重点的にやってきました。やっぱり、二日に残らんことにはドラフト技術もへったくれもないんでね」
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a945.jpg">&#10;        <i>N.G.O.K.</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/bd/52/bd529e2390dc859d567f5afd050223cf2afdd11c834f063245a39cfd987474b8.jpg">&#10;        <i>N.G.O.K.</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **■N.G.O.K.**  
  A:東野将幸  
@@ -116,7 +116,7 @@ render_recovery: []
 
 　一年前に無念の涙を呑んだ中村が率いるチームであるだけに、「今回はシールドを重点的に...というか、ほとんどシールドしかやっていない」とのことだ。それだけに、何が何でも初日を5-1以上で切り抜けた上で...決勝ラウンド進出に繋げたいところだ。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a958.jpg">&#10;        <i>Panzer Hunter</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/9a/16/9a1637adfbfe8cc005b7a23e927702787faa6f6b49cdd087cdd5619c4cb6ae51.jpg">&#10;        <i>Panzer Hunter</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **■Panzer Hunter**  
  A:安藤玲二  
@@ -157,7 +157,7 @@ render_recovery: []
 
 そうなれば、狙うは大金星。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a957.jpg">&#10;        <i>Unchain</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/ac/45/ac45e16874ee04bf8b37f75e984f4b5d3188b550052c1f12da10b4f0d525b2b2.jpg">&#10;        <i>Unchain</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **■Unchain**  
  A:藤枝勇  
@@ -174,7 +174,7 @@ render_recovery: []
 　同じ関東勢であるPanzer Huntersとかなりの練習をつんできたというUnchainであるだけに、このフォーマットに対する不安はないようだ。はたして、老獪な真木・藤田のコンビの期待に藤枝はどれだけこたえることができるだろうか。　  
  また、真木の「引き分け癖」が悪い方向で発揮されないことを願いたいものだ。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptbos02/a975.jpg">&#10;        <i>www.shop-fireball.com</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/d0/5d/d05dc3d1be73ef41c469c94690538eff69627c3a23dd4200c7e8ca4e9485f07e.jpg">&#10;        <i>www.shop-fireball.com</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **■** [**www.shop-fireball.com**](https://web.archive.org/web/20090604032804/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.shop-fireball.com&origin=)  
  A:岡本尋  

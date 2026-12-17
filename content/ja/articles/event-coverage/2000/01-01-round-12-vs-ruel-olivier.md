@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/906.jpg)
+![](https://i.ormos.uk/20/fa/20fa9cfe66472a537abc310931b46085dec8ca9f059334ac72103192333044f1.jpg)
 
 ### Game 1
 
@@ -84,7 +84,7 @@ render_recovery:
 
 　東野 0 - Ruel 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/905.jpg)
+![](https://i.ormos.uk/f0/fc/f0fc01b3f8cb61095a24499547926f110d8959691f2e1e979738595483cd79bc.jpg)
 
 ### Game 2
 
@@ -96,7 +96,7 @@ render_recovery:
 
 　２ターン続けたこの《 Werebear / 熊人間 》と《 Ember Beast / くすぶり獣 》の攻撃により Ruel のライフが９。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/904.jpg)
+![](https://i.ormos.uk/6a/03/6a03402a193b449dda1f12ced56d345559dd2b395c86f223522f4c8373adaf22.jpg)
 
 　だが、更に Ruel は《 Puppeteer / くぐつ師 》までをも召喚。同時に東野の《 Halberdier / 矛槍兵 》に《 Kirtar's Desire / カーターの願望 》を。東野は攻撃に行くことすらできない。
 

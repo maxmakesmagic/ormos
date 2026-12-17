@@ -608,7 +608,7 @@ render_recovery:
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/jpfin02/935.jpg"><br><i>桧垣 vs 八朔</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/bc/af/bcaf42dea0b3329a8f94011f205254454e416a910628107aea6354772001dfcc.jpg"><br><i>桧垣 vs 八朔</i></td></tr></tbody></table>
 
 　後手桧垣の 1 ターン目に出した《極楽鳥/Birds of Paradise》を《燻し/Smother》で除去する八朔だが、返すターンに桧垣の《定員過剰の墓地/Oversold Cemetery》を通してしまう事となってしまった。
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/sf_asahara.jpg)*準決勝を戦った浅原 晃*
+![](https://i.ormos.uk/b7/68/b768bf76351969032e5de5a25c8a766f0c4b25da1cdce1163f69195b4dabb782.jpg)*準決勝を戦った浅原 晃*
 
 さて、ここ数回のプレミアイベントにおいて浅原が自分のデックに冠しているG.o.D.。もはや言うまでもないだろうがデックの神、God of the Deckの頭文字をとったダブルミーニングである。
 
@@ -103,7 +103,7 @@ render_recovery:
 
 仕方なく《信仰の足枷/[Faith's Fetters](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters)》を相手の《沼/[Swamp](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)》にエンチャントしてライフをゲインする。
 
-![Gifts Ungiven](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)
+![Gifts Ungiven](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)
 
 そしてそのターンのエンド、ついにKarstenが動き出す。《けちな贈り物/[Gifts Ungiven](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)》のキャスト。ここでKarstenの選んだカードは《喚起/[Recollect](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recollect)》《回収/[Reclaim](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reclaim)》《木霊の手の内/[Kodama's Reach](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach)》《御霊の足跡/[Footsteps of the Goryo](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Footsteps+of+the+Goryo)》。
 
@@ -117,7 +117,7 @@ render_recovery:
 
 **Karsten 1-0 浅原**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/sf_asahara2.jpg)*浅原 晃*
+![](https://i.ormos.uk/b7/97/b797325c7ba43414492b710ac63aa140019a5e58a8e5a8228e80a98f52f68454.jpg)*浅原 晃*
 
 ### Game 2
 
@@ -151,7 +151,7 @@ render_recovery:
 
 **Karsten 2-0 浅原**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/sf_karsten.jpg)*Frank Karsten*
+![](https://i.ormos.uk/8c/f8/8cf8b77cf4e118b1368a5ad3faa51444b1b1bd0a898e35e70d54ea36435ee6d4.jpg)*Frank Karsten*
 
 ### Game 3
 
@@ -189,7 +189,7 @@ render_recovery:
 
 **Karsten 2-2 浅原**
 
-![Enduring Ideal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enduring+Ideal)
+![Enduring Ideal](https://i.ormos.uk/c9/43/c943eaab66c88be220436aff3ecab87e7b4bde97ec806e163dea1f7a5077351d.jpg)
 
 ### Game 5
 
@@ -213,7 +213,7 @@ Karstenは１ターン目に《師範の占い独楽/[Sensei's Divining Top](htt
 
 浅原は、なんども《象牙の仮面/[Ivory Mask](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Mask)》と《ドラゴン変化/[Form of the Dragon](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon)》で悩みぬいた結果、相手の手札に《明けの星、陽星/[Yosei, the Morning Star](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yosei%2C+the+Morning+Star)》を墓地に落とす手段、具体的には《けちな贈り物/[Gifts Ungiven](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)》は無いと判断。《ドラゴン変化/[Form of the Dragon](https://web.archive.org/web/20051204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon)》を場に出して自らの姿を龍へと変化させる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/sf_akira.jpg)*浅原 晃*
+![](https://i.ormos.uk/ee/62/ee62e1d62fe65c0ae4029708e9c4f57a962645ebceee6f862d642f5001b3a0bb.jpg)*浅原 晃*
 
 そして祈るように迎えたKarstenのターン。
 

@@ -67,7 +67,7 @@ render_recovery:
 
 **1st**:Smoldering Tar
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/924.jpg)
+![](https://i.ormos.uk/fb/11/fb11e0568c48128394222825a6f963393818654f652a8e32ff9e7c11025c19db.jpg)
 
 肝心要の初っ端のブースター。 ファーストピックに値するような選択肢はほかに Plague Spores か Shoreline Raider くらいしか存在しなかった。  
  Shoreline Raider はその段階で「決め打ち」がほぼ確定してしまうし、赤黒の 2 枚よりはやはり見劣りしてしまうから、これは妥当か。  
@@ -171,7 +171,7 @@ render_recovery:
 
 ### Last Pack:Planeshift
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/923.jpg)
+![](https://i.ormos.uk/c9/36/c93676c609d38dfa0dec9897256d87283eea5b851dbe184e1ca5b717911be09d.jpg)
 
 **1st**:Hunting Drake
 

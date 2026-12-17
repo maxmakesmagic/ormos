@@ -116,7 +116,7 @@ render_recovery: []
 
 ご覧の通り、28名ものプレイヤーが見事に初日の関門を突破しているわけだが、藤田 剛史、森 勝洋、石田 格といったビッグネームが苦杯を舐めていることも同時にわかる。突破者の数は多いものの、いわゆる上位者が少ないというのも今大会の日本勢の特徴だろうか。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/jb_tomoharu.jpg)*独創的なデッキの製作者として斉藤 友晴は注目を集めている*
+![](https://i.ormos.uk/36/f3/36f3d9b6edc3aa533828398c899802bf2467e277c1dc4dfa60f2542216de69cd.jpg)*独創的なデッキの製作者として斉藤 友晴は注目を集めている*
 
 そんな中で世界的にも特に注目を集めているのが斉藤 友晴の「シー・ストンピィ」だ。海外では"Ninja Stompy"として紹介されているこの赤緑タッチ青は、なんと75%（4人のうち3人）という高い初日突破率を誇っている。
 
@@ -140,7 +140,7 @@ render_recovery: []
 
 *by Kenji Suzuki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/jfm9_saito.jpg)*Craig Krempels vs. 斉藤 友晴*
+![](https://i.ormos.uk/80/8d/808d72e7a623085c8b9c21fd0bec25b8e4ec037e3a906085fa415d5a51627dcb.jpg)*Craig Krempels vs. 斉藤 友晴*
 
 さあいよいよ2日目のスタート、斉藤は幸先の良いスタートを切ることができるか。斉藤のデッキはMike Floresが称するところの「忍者入りZoo」。火力はあまり入っておらず、そのかわりに《マナ漏出/[Mana Leak](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)》や《差し戻し/[Remand](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)》などのカウンターが搭載されているちょっと変わったデッキである。対する元全米王者のCraigはオルゾフコントロール。
 
@@ -170,7 +170,7 @@ Craigのスリーブに若干に問題があったが警告が出るにとどま
 
 ### Game 2
 
-![Ninja of the Deep Hours](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ninja+of+the+Deep+Hours)
+![Ninja of the Deep Hours](https://i.ormos.uk/fb/b3/fbb30a0319159e505ef72334a41b01c428bceb2e625f082485837d59ffa25ad7.jpg)
 
 斉藤は《脳髄の渦/[Cerebral Vortex](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cerebral+Vortex)》3枚と《帰化/[Naturalize](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)》2枚をサイドから投入。自らに気合いを入れて、逆転勝利を目指す。
 
@@ -192,7 +192,7 @@ Craigのスリーブに若干に問題があったが警告が出るにとどま
 
 斉藤の手札には《差し戻し/[Remand](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)》2枚、忍者、《脳髄の渦》。場には土地2枚、《極楽鳥》2枚。相手のエンドに《脳髄の渦》でなんとか良いカードを引いてこようとするも、引いてきたのは土地2枚。通常ドローもやはり土地で、ちょっと厳しい顔。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/jfm9_krempels.jpg)*Craig Krempels*
+![](https://i.ormos.uk/66/2b/662b6dea4009694de997545e47730c044d35323adb2d5b4713a9e5b0e97979c8.jpg)*Craig Krempels*
 
 Craigは《極楽鳥》2枚を流そうと、《神の怒り》。これを斉藤が《差し戻し》。再び《神の怒り》そしてこれも《差し戻し》。さすがに3回目を打つマナは残っていない。
 
@@ -224,7 +224,7 @@ Craigは《極楽鳥》2枚を流そうと、《神の怒り》。これを斉�
 
 **■攻撃的なオルゾフ**
 
-![Descendant of Kiyomaro](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Descendant+of+Kiyomaro)
+![Descendant of Kiyomaro](https://i.ormos.uk/72/49/7249c2c4db1a78c4d67c02221f0e1e34b29e3e5f462b2389c8fa65445253f86c.jpg)
 
 今回のデッキ分布における集計では、この系統のデッキを《清麻呂の末裔/[Descendant of Kiyomaro](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Descendant+of+Kiyomaro)》の有無によって「末裔型オルゾフ（Orzov Descent）」と「オルゾフ・アグロ(Orzov Aggro)」に分類してある。これは、このカードの有無で攻撃的なデッキに対する勝率が大きく異なっているためだ。
 
@@ -272,7 +272,7 @@ Craigは《極楽鳥》2枚を流そうと、《神の怒り》。これを斉�
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/jfm11_taniguchi.jpg)*谷口 雄亮*
+![](https://i.ormos.uk/6a/c6/6ac636aea9ffaf90a438d207b1615150fa0128ccd199bcdc57c9b0f93a281f9e.jpg)*谷口 雄亮*
 
 10戦終えての8勝2敗という好位置で相対する二人の日本人の戦いをご紹介しよう。注目の対戦（Feature Match）ではないのだが、今大会やや低迷気味の日本勢の中で奮闘する両者の戦いだ。
 
@@ -302,7 +302,7 @@ Craigは《極楽鳥》2枚を流そうと、《神の怒り》。これを斉�
 
 か、完璧だ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/jfm11_komuro.jpg)*小室 修*
+![](https://i.ormos.uk/b2/3a/b23af41e7edec51972843a440cca6be22ef03eb3cb07433f570d3a62fe22dfba.jpg)*小室 修*
 
 そしてそのまま豪腕は《よりよい品物/[Greater Good](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good)》による《明けの星、陽星/[Yosei, the Morning Star](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yosei%2C+the+Morning+Star)》へとまっすぐにアプローチ。
 
@@ -322,7 +322,7 @@ Craigは《極楽鳥》2枚を流そうと、《神の怒り》。これを斉�
 
 *translated by Kenji Suzuki*
 
-![Debtors' Knell](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Debtors%27+Knell)
+![Debtors' Knell](https://i.ormos.uk/db/c0/dbc0d9e3768570c0f3e75e3744650386bcd3581e196682e281c0699d6ea72a57.jpg)
 
 すでにお聞き及びかもしれないが、このトーナメントは本当に多様性にあふれている。どのように分類するかにもよるのだが、プロツアー・ホノルルには実に12種類以上のデッキが存在するのだ。単に色の組み合わせだけを見て、黒白が一番人気だ、というのは簡単だ－黒白およびその発展型のデッキは、おそらく今週出てきたデッキの約4分の1を占めている－しかし、実際の話を聞けば、このホノルルにおけるスタンダードが実に興味深い環境になっているということが分かるだろう。  
   
@@ -336,7 +336,7 @@ Craigは《極楽鳥》2枚を流そうと、《神の怒り》。これを斉�
 
 ここでクイズ。《希望の盗人/[Thief of Hope](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope)》、《病に倒れたルサルカ/[Plagued Rusalka](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagued+Rusalka)》、《オルゾヴァの幽霊議員》の共通点は？　彼らはみんなスピリットなのだ！　神河ブロックのスピリットメカニズムを利用して、Benjamin Peebles-Mundyを含めた少数のプレイヤーは、興味深い武器をいくつか搭載した、黒白《脂火玉/[Tallowisp](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tallowisp)》デッキを使用している。このデッキには黒と白の《群れ》8枚と、《不眠の晒し台/[Pillory of the Sleepless](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pillory+of+the+Sleepless)》、《弱体化/[Enfeeblement](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enfeeblement)》、《不退転の意志/[Indomitable Will](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indomitable+Will)》、そして《不死の断片/[Strands of Undeath](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strands+of+Undeath)》が入っている。《不死の断片》は古典的な2対1交換をするためだと私は思っていたのだが、Ben曰くこのカードは《不快な群れ/[Sickening Shoal](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sickening+Shoal)》で「相手の《曇り鏡のメロク》を殺すため」に入っているのだそうだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/ff_saitou.jpg)*Saitou combined Zoo with Ninjas for a ticket to Day Two*
+![](https://i.ormos.uk/b0/89/b0894045c4d65a6c3b733d1a9c8b0ebd655615d3fd3e48e51230e172fcf8c765.jpg)*Saitou combined Zoo with Ninjas for a ticket to Day Two*
 
 《神無き祭殿》の次に最もプレイされているショック・ランドは、《踏み鳴らされる地/[Stomping Ground](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground)》である。第9版における《密林の猿人/[Kird Ape](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape)》の復活とグルールの登場によって戦うための武器を手に入れた結果、緑赤や3色（もしくは4色）のZoo（動物園）デッキは、一大勢力となっている。去年のResident Geniusであり、そしておそらく世界最高のデッキデザイナーである藤田剛史は、違った形のアグレッシブな赤いデッキを持ち込んでいる。今回彼が導き出した回答は、クリーチャー20枚、火力20枚、そして土地20枚だ。藤田は《喧騒の貧霊/[Rumbling Slum](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Slum)》や《炎樹族のシャーマン/[Burning-Tree Shaman](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning-Tree+Shaman)》などの派手な新勢力ではなく、1マナクリーチャー16枚と、《番狼/[Watchwolf](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf)》4枚という選択をした。《火山の鎚/Volcanic Hammer》は《稲妻のらせん/[Lightning Helix](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)》には疑問の余地を挟むことなく、彼はその両方を投入しているのだ！他のアグレッシブなデッキには、《血の手の炎/[Flames of the Blood Hand](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flames+of+the+Blood+Hand)》、《腐れ蔦の外套/[Moldervine Cloak](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak)》、そして《照らす光/[Bathe in Light](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bathe+in+Light)》などが搭載されている。最初に言ったように、このフォーマットはまさに多様性に満ちているのである。《都市の樹、ヴィトゥ＝ガジー》を入れるか否か？《瘡蓋族のやっかい者/[Scab-Clan Mauler](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler)》は？《梅澤の十手》はメインかサイドか？ここホノルルでは、もし同じタイプのデッキと複数回対戦したとしても、その相手が全く同じようなデッキだとは限らないし、その勝ち手段ですら同じとは限らないのである。
 
@@ -346,7 +346,7 @@ Craigは《極楽鳥》2枚を流そうと、《神の怒り》。これを斉�
 
 かなりコントロール寄りになっている環境の中で、多くのトップ・プレイヤーたちは《吠えたける鉱山/[Howling Mine](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine)》＋直接火力という戦術を選択している。レベル6魔法使いである中村修平は、《三日月の神/[Kami of the Crescent Moon](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+the+Crescent+Moon)》、《突然の衝撃/[Sudden Impact](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Impact)》、そして《双つ術/[Twincast](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twincast)》を使用し、うしろの2つを組み合わせて、古典的な「あなたに16ダメージ」となるわけである。このタイプのデッキで興味深いのは、プレイヤーがどの程度ビートダウンを想定しているかということである。あるものはどうせzooデッキには勝てないだろうということで、完全にそれを無視している；しかしある者はコントロール相手であればメインだけでも3ゲームにわたって有利に戦えると判断し、15枚のサイドボード全てをこのデッキの対策に充て、1：9の不利をなんとか6：4とかにしようとしている。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/ff_osyp.jpg)*Osyp was the only player to go 8-0 on Day One*
+![](https://i.ormos.uk/d3/56/d356309b3fe2548bf8ad59f056e546982395503509e0e9f2fba1b08004ac9864.jpg)*Osyp was the only player to go 8-0 on Day One*
 
 既存のデッキについても、ちょっとした変更がなされている。たとえば多くの日本人プレイヤーは世界選手権でKarstenが使用していた《よりよい品物/[Greater Good](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good)》《けちな贈り物/[Gifts Ungiven](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)》デッキに《セレズニアの聖域/[Selesnya Sanctuary](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sanctuary)》を入れている。なぜそうするのか？もちろん2ターン目に《明けの星、陽星》を捨てるためだ！
 
@@ -362,7 +362,7 @@ Craigは《極楽鳥》2枚を流そうと、《神の怒り》。これを斉�
 
 *by Kenji Suzuki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/jfm12_yokoi.jpg)*横井 正樹*
+![](https://i.ormos.uk/92/3c/923cba8f9bff8a53062ef816f6797c394710d4886a4b5e47462a625fce61faad.jpg)*横井 正樹*
 
 現時点で3敗しているものの、タイブレーカーではかなり上位に位置しており、まだまだ希望がもてる横井。デッキはセレズニア・カラーの《よりよい品物/[Greater Good](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good)》デッキであり、対するJelgerはオルゾフに緑をタッチしたタイプのコントロールデッキ。
 
@@ -388,7 +388,7 @@ Jelgerは《ファイレクシアの闘技場/[Phyrexian Arena](https://web.arch
 
 この膠着状態を打開したのはやはり横井。2体目の《ロクソドンの教主》を場に送り込む。大量ドローされてはかなわない、とそれに対応してJelgerは《よりよい品物》に《帰化/[Naturalize](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)》。そして自らも《ロクソドンの教主》を出して横井と相打ちを取った後、ついにその豊富なマナを利用して、《絶望の天使/[Angel of Despair](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair)》を登場させる。横井はこれで土地を1枚破壊されるが、しかしクリーチャーの有能さでいけばセレズニアは負けていない。《空を引き裂くもの、閼螺示/[Arashi, the Sky Asunder](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arashi%2C+the+Sky+Asunder)》が天使を討ち取るべく登場し、そして絶望の天使が嵐の中に消えていったところで、再び《神の怒り》によって場はきれいになる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/jfm12_jelger.jpg)*Jelger Wiegersma*
+![](https://i.ormos.uk/6f/93/6f93f4b753c66b2e7548a399b58a055039a6a95b1f7cee7643b4fd02332629c8.jpg)*Jelger Wiegersma*
 
 さて、実は初手に《都市の樹、ヴィトゥ＝ガジー/[Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitu-Ghazi%2C+the+City-Tree)》が2枚あった横井、序盤の《魂の裏切りの夜》によって事実上この能力はシャットアウトされていたわけだが、ようやく横井も《帰化》をゲット。これをついに除去して、気付けばきれいになった戦場を胞子の群れが埋め尽くしていく。
 
@@ -408,7 +408,7 @@ Jelgerはしばらくしてようやく《信仰の足枷/[Faith's Fetters](http
 
 どうあれ、一部のプロプレイヤーたちが実際に行っている「一風変わった方法」をここでご紹介しよう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/jb_cards.jpg)
+![](https://i.ormos.uk/42/a7/42a7554bbfe0f5c14d28885ffe69fd3fb08bf0af9dd09216d2fb88af1e987d85.jpg)
 
 写真の左上から右下までに並べられたのは、ラヴニカ・ブロック以降のトーナメントパックやテーマデッキに封入されている「プロプレイヤーカード」。これを強さ順に並べた図というわけである。これを裏向きでシャッフルしてお互いに1枚ずつを選び、それを見せ合う。当然、強いカードを引き当てた方が勝ちだ。
 
@@ -430,7 +430,7 @@ Jelgerはしばらくしてようやく《信仰の足枷/[Faith's Fetters](http
 
 *by Kenji Suzuki*
 
-![Scorched Rusalka](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scorched+Rusalka)
+![Scorched Rusalka](https://i.ormos.uk/28/90/2890b56b229d00a6d5eaf45c4f9fac98a407a7e72b6da3aa5e68241c5aa52bcc.jpg)
 
 現在日本人の中では堂々の勝ち頭、5位に位置している小室 修。再びプロツアー・サンデーへと歩を進めることができるか。デッキはいわゆる「Greater Gift」で、対するMark Herberholzのデッキはグルール（赤緑）の超軽量ビートダウンである。
 
@@ -460,7 +460,7 @@ Markは《飢えたルサルカ》から、血に飢えた3/3の《瘡蓋族の�
 
 ### Game 3
 
-![Giant Solifuge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Solifuge)
+![Giant Solifuge](https://i.ormos.uk/44/f6/44f6692f06d3fb6eb3fca463b627d6ec578c3ed113b8ba2443c35d6a4ca785bb.jpg)
 
 ビートダウン相手だと先手と後手の違いがかなり大きい。もちろん小室は先手を選択する。
 
@@ -480,7 +480,7 @@ Markは《飢えたルサルカ》から、血に飢えた3/3の《瘡蓋族の�
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/jfm15_komuro.jpg)*小室 修*
+![](https://i.ormos.uk/7f/de/7fde2c6c8854ba8676c6efa4256eb42542261f0048bdf305a8305d769a2ca1bd.jpg)*小室 修*
 
 今大会は28名ものプレイヤーを二日目に送り込んでいる日本勢。しかし、ベストエイト入賞を狙うという意味では…ここ数年来でもっとも苦しい展開と言えそうな実情だ。
 
@@ -520,7 +520,7 @@ Markは《飢えたルサルカ》から、血に飢えた3/3の《瘡蓋族の�
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/jfm15_morita.jpg)*森田 雅彦*
+![](https://i.ormos.uk/95/eb/95eb5b5042359ef810aa60dae0e276714333975657219e3cbf51624f6ca02234.jpg)*森田 雅彦*
 
 先手を取り戻し、動物園は最高のかたちでオープンする。《今田家の猟犬、勇丸/[Isamaru, Hound of Konda](https://web.archive.org/web/20060305000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda)》スタートから《サバンナ・ライオン》。そして何より、小室は後手テイクマリガン。
 
@@ -542,7 +542,7 @@ Markは《飢えたルサルカ》から、血に飢えた3/3の《瘡蓋族の�
 
 *by Kenji Suzuki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/jfm16_spec.jpg)*実質的な「ラスト・コンテンダー」である小室に日本勢が注目する*
+![](https://i.ormos.uk/e6/7b/e67bea5a86994d75b65e350b02aee0b8073bd78938de37bcfee05933bd8ef3e6.jpg)*実質的な「ラスト・コンテンダー」である小室に日本勢が注目する*
 
 泣いても笑ってもこれがベスト8を決める最後の戦い。現在9位の小室はこれに勝てば日曜日への道が開ける。Ruel（兄）は小室よりもタイブレーカーが下なのだが、これに勝てばわずかながら日曜日の希望がもてるだけに・・・
 
@@ -572,7 +572,7 @@ Markは《飢えたルサルカ》から、血に飢えた3/3の《瘡蓋族の�
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/jfm16_ruel.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/36/bb/36bb9ed39c3180d598a2cebe2e919dfe2f7b17b976f8500d69f1c6d37cdd24a1.jpg)*Antoine Ruel*
 
 今回の小室は初手をキープ。しかしAntoineは今回もマリガン。
 
@@ -610,7 +610,7 @@ Markは《飢えたルサルカ》から、血に飢えた3/3の《瘡蓋族の�
 
 さあ、ここで《よりよい品物》が通れば！
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthon06/jfm16_komuro.jpg)*小室 修*
+![](https://i.ormos.uk/6f/0c/6f0cf4c492ea6dfa0145d1d57ec425ad097d99b868e1724cc2c51226d7899d71.jpg)*小室 修*
 
 通るわけもなく。
 

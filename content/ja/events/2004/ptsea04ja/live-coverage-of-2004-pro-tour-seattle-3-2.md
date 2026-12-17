@@ -271,7 +271,7 @@ render_recovery:
 ---
 ### ラウンド 2: www.shop-fireball.com2 vs. The Brockafellers
 
-![](http://www.wizards.com/sideboard/images/ptsea04/jafm2_1.jpg)
+![](https://i.ormos.uk/26/bd/26bd3b2f25786b8634b1c501c3b011a91d5c2bd68f821327c1ea8f67cdda5396.jpg)
 
 **www.shop-fireball.com2 (Japan)**  
 **Player A:**石田 格 ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)  
@@ -343,7 +343,7 @@ render_recovery:
 
 Jensenが特にこれといったファッティや対抗策を引けない間に池田は《ペンタバス/Pentavus》をトップデッキ。ここは攻めどころ、と意気込む池田は続くターンにも都合よく《癒し手の頭飾り/Healer's Headdress》対策の《残響する破滅/Echoing Ruin》をドロー。
 
-![](http://www.wizards.com/sideboard/images/ptsea04/jafm2_2.jpg)
+![](https://i.ormos.uk/d2/8f/d28f63017b9f480c9a3382ef73ee6de8ea517a2c05075a5d31e71261a2ddd96e.jpg)
 
 というわけで、池田ががっちりとかみ合ったドローに後押しされての勝利を掴み取ったのだった。
 

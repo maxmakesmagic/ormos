@@ -48,7 +48,7 @@ render_recovery: []
 
 それに対するは、関東ローカルとも言える2人に世界3位の小倉を加えた**ASAYAN**。個人的には高桑、大澤両者ともに実力はよく知っているため、今大会の台風の目となるチームだと思っている。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat6_1.jpg) *Miso Soup、左からBernaldo Cabral、Olivier Ruel、加藤 一貴*
+![](https://i.ormos.uk/41/21/41214a2b4a84feff0017e568bd546dabb568dd9576748cef317b2bcc83a2907b.jpg) *Miso Soup、左からBernaldo Cabral、Olivier Ruel、加藤 一貴*
 
 両チームともここまで全勝。2日目のロチェスターが3回しかないことを考えると全勝しておきたいところだろう。だが**ASAYAN**のデッキ構築をみていたらちょっとカードプールが弱い……。不利を覆して**ASAYAN**全勝となるだろうか？注目したい。
 
@@ -85,7 +85,7 @@ B卓では後の無いRuelが果敢に攻めてお互いノーガードの殴り
 
 案の定、殴っては《百爪の神/[Hundred-Talon Kami](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundred-Talon+Kami)》や《燃えさし拳のずべら/[Ember-Fist Zubera](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember-Fist+Zubera)》でアンタップしてくる《黄昏の守護者、秘加理/[Hikari, Twilight Guardian](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hikari%2C+Twilight+Guardian)》でCabralが1本取り返す展開になるかと思われた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gposaka05/feat6_2.jpg) *ASAYAN、左から大澤 拓也、小倉 陵、高桑 祥広*
+![](https://i.ormos.uk/70/9f/709f58ab0d8753ead61ca7d14f3d8ab1ffb86934777befea435a82eeec03d562.jpg) *ASAYAN、左から大澤 拓也、小倉 陵、高桑 祥広*
 
 《百爪の神/[Hundred-Talon Kami](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundred-Talon+Kami)》には《秘教の抑制/[Mystic Restraints](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Restraints)》をつけてなんとかダメージを抑える高桑。だが《黄昏の守護者、秘加理/[Hikari, Twilight Guardian](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hikari%2C+Twilight+Guardian)》はどうしようもなく、アタッカーである《義理に縛られし者、長雄/[Nagao, Bound by Honor](https://web.archive.org/web/20050108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nagao%2C+Bound+by+Honor)》はどんな地上クリーチャーにも止められてしまう。
 

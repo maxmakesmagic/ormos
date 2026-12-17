@@ -44,7 +44,7 @@ archive_source:
   sha256: 2357392c43127018d5c22bd888f25e1b393b3fce4ea1a58b415756e1296f7a9e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a828.jpg)
+![](https://i.ormos.uk/5e/bd/5ebd845ac5c492de8f431ddbd1519779d4e606fa13ff592899cfe2e1560c5eff.jpg)
 
 Monkey Dog  
  Player A:Brian David-Marshall  
@@ -66,7 +66,7 @@ Johnson が 2 ターン目に Vodalian Zombie を呼び、次のターンには 
 
 Johnson 1 - 0 Kesselman
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a829.jpg)
+![](https://i.ormos.uk/54/50/54501bbd84337490b472bbc81f1826341adeada006d8b34abd159f6268a3ef63.jpg)
 
 ### Game 2
 

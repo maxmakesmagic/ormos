@@ -671,7 +671,7 @@ render_recovery:
 ---
 パックから登場したパワーカード、《沈黙の死霊/Silent Specter》により白黒になったLinde と兵士中心で教科書のような青白を構築したOsterberg の一戦。
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a782.jpg)Osterberg はかなり緊張しているらしくこちらにも伝わってくるものがある。対するLinde はいつも通り余裕そうな感じというかどこ吹く風というか。
+![](https://i.ormos.uk/61/88/6188b24d434c071f2955012efc2fbcefaa9dc155e25cde35e82cf8e851539153.jpg)Osterberg はかなり緊張しているらしくこちらにも伝わってくるものがある。対するLinde はいつも通り余裕そうな感じというかどこ吹く風というか。
 
 **Game 1**
 
@@ -695,7 +695,7 @@ Osterberg の1 マリガンスタート。
 
 対するLinde は変異、変異と順調に展開していくが5 ターン目に《沈黙の死霊》をフェイスアップして起きている《エイヴンの遠見》がいる場に対してアタックする。実はここでフェイスアップさせずに2体とも変異状態でアタックしていた場合、Osterberg に対して2 択を迫らせることができていたはずである。これによりOsterberg は《沈黙の死霊》をブロック、《篤信の魔除け/Piety Charm》を使い相打ちにする。
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a780.jpg)
+![](https://i.ormos.uk/d8/a7/d8a7564f164161d64ce39387d5311cf91735ec3704910a26fbf8657d2f7a890b.jpg)
 
 こんなことでくじけないとばかりにLinde は次の大型フライングクリーチャーを製作する。《煤羽の群れ》＋《間に合わせの鎧/Improvised Armor》＋《ドラゴンの鱗》の6 /9 飛行の完成である。
 

@@ -365,7 +365,7 @@ render_recovery:
   - Threads of Disloyalty
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R11_Oiso.jpg">&#10;      <i>大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ef/5e/ef5e092a55b0b3240596528a6c70ce8726d30473142b1e7f6eebc919349a3177.jpg">&#10;      <i>大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 昨年の日本代表の大礒 正嗣。そして、「今年こそはナショナルチーム入りを」と日本選手権に並々ならぬ意欲を見せている斎藤 友晴。最後のスタンダードラウンド開幕戦は、この両者のマッチアップをお届けしよう。
 
@@ -389,7 +389,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/R11_Saito.jpg">&#10;      <i>斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/39/e0/39e0e24ab5e7e4c0ad987ff3aa935b2cd0f03f7d63821402d2a4ed4e811bd50c.jpg">&#10;      <i>斉藤 友晴</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **斉藤**　「シャッフルのやり方変えても意味無かったよ！」
 

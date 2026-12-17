@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/937.JPG)
+![](https://i.ormos.uk/1e/07/1e075e10b140dcab77ba3595a37f05780f0538c41f43ffdedeead97a1ce86d6c.jpg)
 
 2 日目第 1 回戦は 99 年日本チャンプ東野将幸と、 00 年日本代表の小野田倫久との対決。 最近は 2 人ともあまり大きな成績を残していないが、昨日は 2 人とも 7 - 0 - 1 と、素晴らしい結果を残して、本日に望んでいる。  
  だが、全勝から決勝ラウンドに残れないことも十分ありえるだけに、 2 日目の 1 戦目ぐらいは勝っておきたいものである。
@@ -70,7 +70,7 @@ render_recovery:
  1 枚目こそカウンターすることが出来た小野田だが、 2 枚目が通り、象トークンが消え去ってしまう。  
  そこにもう 1 押しと、《Morphling / 変異種》をキャストするが、これも 3 枚目の《Pernicious Deed》によって破壊されてしまう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/942.JPG)
+![](https://i.ormos.uk/1f/2b/1f2b826536f0036bc9d258fb41c955f56f4b0328b9609d213728d54e03f85d22.jpg)
 
 この間に《River Boa / リバー・ボア》でこつこつ削り、それをなんとか《Wrath of God / 神の怒り》で除去するのだが、その返す東野のターンに当然スレッショルドしている《Mystic Enforcer / 秘教の処罰者》が通り、攻撃を始めようとすると、小野田の手札にこれを処理するカードはなにも用意されていなかったのだが、《Fire + Ice / 火 + 氷》でタップし、《Swords to Plowshares / 剣か鋤か》をトップデッキし、なんとか除去に成功。  
  だが、東野もまだまだ攻め手を失ってはいない。  
@@ -91,7 +91,7 @@ render_recovery:
 返す東野のメインで《Vindicte》を《Orth of Druids》に撃ち、ロック解除に成功。  
  このまま勝負がつくかと思われたが、《Spike Weaver》で 3 ターン耐えている内に《Wrath of God》を小野田が引き当て、そこから《Call of the herd》と《Morphling》で強引に押し切ろうとするが、東野がブロッカーとして用意した《Mystic Enforcer》をカウンターすると、次に《Pernicious Deed》が通ってしまい、これでまた場にクリーチャーが 0 に戻る。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/941.JPG)
+![](https://i.ormos.uk/a7/4a/a74add0a690677607b8e86606efc3a808b7d805d5366f6be726ddd6da1d894fb.jpg)
 
 そこから、小野田は手札から続々と《Call of the herd》や《Spike Weaver》を呼ぶのだが、東野も《Mystic Enforcer》、《Call of the herd》と、その上に《Diabolic Edice》を撃ち、小野田に反撃を許さない。
 

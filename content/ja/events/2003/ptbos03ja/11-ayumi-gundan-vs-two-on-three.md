@@ -263,7 +263,7 @@ render_recovery:
 ---
 破竹の 9 連勝で 1 敗ラインすらも全滅させた Phoenix Foundation が 2 連続でトスしたことによって、トップ4 入りは絶望的になってしまった Ayumi Gundan 。
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a815.jpg) とはいえこのラウンドの勝利如何ではかなりの賞金とプロポイントが変わってくるため、是非とも勝ちたいところだ。
+![](https://i.ormos.uk/8b/d5/8bd56165b09fc48b63e6e2065b02c24abfedd1a557e6756920a8ee4a99cf598b.jpg) とはいえこのラウンドの勝利如何ではかなりの賞金とプロポイントが変わってくるため、是非とも勝ちたいところだ。
 
 対する Two on Three は最近絶好調の Jordan Berkowitz がかなりのワンマンっぷりを誇るチームで、 Mike Hron に至っては置物感すら漂ってくる始末。
 
@@ -293,7 +293,7 @@ render_recovery:
 
 長岡の手札は《熱狂の猛禽/Frenetic Raptor》《よじれた嫌悪者/Twisted Abomination》と《蔓延/Infest》と相性の良いものだったのだが、《冷静なチャンピオン/Stoic Champion》に減らされたライフはあまりに心もとなくなってしまっていたのだ。
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a823.jpg) 長岡の危惧したとおり、《エイヴンの戦鷹/Aven Warhawk 》についで《獅子面のタイタン、ジャレス/Jareth， Leonine Titan》が姿を現し、無駄な《蔓延/Infest》を抱えながら敗北することとなった。
+![](https://i.ormos.uk/11/5d/115d12ddcbd6d52f529b82d2c54c87c2e6496242d3474f5fe834ab577636bdb9.jpg) 長岡の危惧したとおり、《エイヴンの戦鷹/Aven Warhawk 》についで《獅子面のタイタン、ジャレス/Jareth， Leonine Titan》が姿を現し、無駄な《蔓延/Infest》を抱えながら敗北することとなった。
 
 **Berkowitz 1-0 長岡** 
 
@@ -325,7 +325,7 @@ Berkowitz も《陽光弾の軍団兵/Sunstrike Legionnaire》《冷静なチャ
 
 土地は 2 枚ある。決め手となる《残忍な先祖返り/Feral Throwback》もある。
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a824.jpg) もちろん増幅するためのビーストも十分あるのだが、問題はその他のスペルにほとんど意味が無いこと。
+![](https://i.ormos.uk/4a/cb/4acb535aa20f5f843bfd7eef87fb3a11bc85a5b606147e9a829206906fdaf6a9.jpg) もちろん増幅するためのビーストも十分あるのだが、問題はその他のスペルにほとんど意味が無いこと。
 
 だが藤田は腹をくくってこれをキープし、これに藤田のデッキが応え土地を引き続ける。
 

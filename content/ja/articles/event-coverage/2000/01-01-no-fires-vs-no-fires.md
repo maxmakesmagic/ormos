@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JPNAT01/297F.jpg)先攻原田で始まった Game 1。  
+![](https://i.ormos.uk/cf/10/cf10645be2c459878db81c9731acd267ab6a835a22e50519cb183ef5525f9f3e.jpg)先攻原田で始まった Game 1。  
  原田が森を置いてエンドすると、黒田は後手ながら [Llanowar Elves](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) 、[Thornscape Familiar](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornscape+Familiar)、と奇麗につなぐ。原田も負けじと [Noble Panther](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Panther) を置くが、返しの黒田は Familiar から Flametongue という天和。  
  その後原田もブロッカーを展開するものの、黒田の 187 クリーチャーでサポートされたウィニ－を止めることはできなかった。
 
@@ -54,7 +54,7 @@ render_recovery: []
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/JPNAT01/298F.jpg)またも先手の原田。  
+![](https://i.ormos.uk/30/f5/30f5bec9cfd87614077b9524aa3acd40fb26c32f2ec4ca2ab62bc8214aa43412.jpg)またも先手の原田。  
  1 戦目とは打って変わって Elves、Familiar と理想的な形。黒田は 2 枚の [Seal of Fire](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire) でこの 2 体を除去するが、返しのターンに原田は [Samite Elder](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samite+Elder) をキャスト。マナクリーチャーを焼ききった黒田のハンドには除去は残っておらず、原田は一歩リードする。
 
 しかし、その数ターン後、場が硬直した場面で原田は [Armadillo Cloak](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armadillo+Cloak) が付いた Panther にプロテクションを与えてアタックを仕掛ける。結局このアタックにより [Ghitu Fire](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Fire) で Panther を除去された原田に場を持ち直す術はなかった。

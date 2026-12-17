@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a558.jpg)*Christoph Haim*　《魔の魅惑/[Aluren](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)》コンボデッキのミラーマッチを戦うこととなったHaimと岡本。ちなみに、
+![](https://i.ormos.uk/2c/fb/2cfb2ffc4992fe81fc2dd878c8b4177ef6a2e10d637cda8e4235fa5194bff614.jpg)*Christoph Haim*　《魔の魅惑/[Aluren](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)》コンボデッキのミラーマッチを戦うこととなったHaimと岡本。ちなみに、
 
 **岡本**:このヒトってすごいんだっけ？
 
@@ -74,7 +74,7 @@ render_recovery:
 
 　結局、このスペルのコピー合戦によってHaimの《魔の魅惑/[Aluren](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)》までがバウンスされてしまい、それを岡本が《強迫/[Duress](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)》でたたき落としたことによって･･･双方が決めてなしのまま睨みあう事となってしまう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a556.jpg)*岡本尋*･･･そうなると、最終的には3枚ならんでしまった《エラダムリーのぶどう園/[Eladamri's Vineyard](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eladamri%27s+Vineyard)》のマナバーンをいかにおさえるかという勝負となった。
+![](https://i.ormos.uk/5b/b1/5bb11aec979f4a485405af433dcb347b1e4f5b6bc3e0dd576bacd9d132fa48aa.jpg)*岡本尋*･･･そうなると、最終的には3枚ならんでしまった《エラダムリーのぶどう園/[Eladamri's Vineyard](https://web.archive.org/web/20021108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eladamri%27s+Vineyard)》のマナバーンをいかにおさえるかという勝負となった。
 
 　そして、Haimの残りライフが6点のマナバーンによって1となったとき、岡本の残りライフはたった6、手札は土地だけという状況だった。ということは、ここで岡本はなんでもいいからスペルを引ければ勝ちである。というか、緑マナを消費する手段を引けないと負けだ。
 

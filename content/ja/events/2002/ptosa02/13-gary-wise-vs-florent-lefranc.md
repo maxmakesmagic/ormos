@@ -144,7 +144,7 @@ Gary 1 - 0 Florent
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a729.jpg)　Florent の初手は 6 枚の沼と、 1 枚の《精神ヘドロ/Mind Sludge》。  
+![](https://i.ormos.uk/74/3b/743b3c6cf61280a11b17d0829a286782877f6372eb488dbb4c54db275bda9ddc.jpg)　Florent の初手は 6 枚の沼と、 1 枚の《精神ヘドロ/Mind Sludge》。  
  　先手なので、これを先に撃てたら勝てる気がしないでもないが、ここは普通にマリガン。  
  　すると今度は土地が初手に全く存在せずマリガン。  
  　5 枚になった手札を了承し、プレイを開始すると、まるで今までのマリガンが嘘のように、3 ターン目に《腐臭の地/Rancid Earth》、4 ターン目に《陰謀団の先手ブレイズ/Braids, Cabal Minion》、 5 ターン目に《占骨術》、 6 ターン目には Gary が生贄に捧げる用に用意した《ナントゥーコの影》を《チェイナーの布告》で除去し、Gary の土地を締め上げて行く。
@@ -158,7 +158,7 @@ Gary 1 - 1 Florent
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a728.jpg)
+![](https://i.ormos.uk/7f/d3/7fd3f459125075288a2a3abc9241a4f61200251d5022b72b242b5b79f6153c82.jpg)
 
 　なんとかここまで辿り着いた Florent だが、再びマリガンを迫られた後の 6 枚の手札は 5 枚の沼と、 1 枚の《占骨術》。
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/917.jpg)
+![](https://i.ormos.uk/c0/9d/c09d02b60d7a911ca97c3b960558426c0b1bfffa4b80aa2766d951ca64dc0e54.jpg)
 
 9 名もの遠征者があった日本勢の中で、唯一のトップ 8 フィニッシュを果たしている小野田倫久。 使用しているのは独自色の強い Void デッキであり、ネットのどこかしらの Copy デッキばかりであった今回の Top 8 の中では異色の存在であるかもしれない。完全自作デッキとのことである。 今や Mana Source 専属契約を果たしている現役高校生にして Professional Magic Player として大きく成長を遂げたといっていいだろう。弱冠 16 歳とは思えぬプレイヤーになりおおせたものである。
 
@@ -70,7 +70,7 @@ Yeong の次なるアクションはサモン Meddling Mage。禁止カードに
 そして、次なるアクションも小野田倫久サイドからのものであった。  
  まさしく Recuuring Nightmare とでもいうべき Pyre Zombie を召喚したのだ。 Yeong はやや考え込んでからこれを Absorb。ちなみに、小野田には 7 枚の土地が並んでいた。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/916.jpg)
+![](https://i.ormos.uk/60/ac/60acd4d5f2bc6dc583713f5b68f038118826bc851cd5e29be6071712bfbb0a71.jpg)
 
 Yeong は次なる布陣として Goblin Legionair を召喚し、小野田は Battlemage。小野田はさらに Pyre Zombie を回収しつつ Regenerater である Nightscape Familiar までを戦線に加えた。Zombie で Skizzik を禁止していた"Meddler"を葬りさってから突撃を繰り返した。
 

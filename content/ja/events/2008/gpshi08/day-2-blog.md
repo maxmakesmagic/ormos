@@ -964,7 +964,7 @@ render_recovery:
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <h3>Q4.　初日全勝おめでとうございます。ご使用のデッキと勝因を教えてください。</h3>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpshi08/QQ_fujimoto.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpshi08/QQ_kenji2.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="http://www.wizards.com/sideboard/images/gpshi08/QQ_imagawa.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>藤本 太一(東京):</b>&#10;    </td>&#10;    <td>&#10;      <b>津村 健志(広島):</b>&#10;    </td>&#10;    <td>&#10;      <b>今川 浩匡(大阪):</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>エルフです。勝因は《不敬の命令/<a>Profane Command</a>》を綺麗にゲーム後半に引けたことですね！</td>&#10;    <td>ヒバリです。勝因は…苦手なミラーマッチが少なかったからですかね（笑）　ラッキー！</td>&#10;    <td>赤単です。ローリー（藤田 剛史）さん、いつもありがとうございます！</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/99/b4/99b40507b2fa20d100e36f5501ef1738246fedba0808afbbdfff3c515debe331.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/1d/02/1d02098ee57814606393ffd7d44b72b64784326ce7e9363430830737c498acd2.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e7/23/e723680c5193a510dab364c78ae723f7f5fbb16e3389a3d7cc6fe742c348f402.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <b>藤本 太一(東京):</b>&#10;    </td>&#10;    <td>&#10;      <b>津村 健志(広島):</b>&#10;    </td>&#10;    <td>&#10;      <b>今川 浩匡(大阪):</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>エルフです。勝因は《不敬の命令/<a>Profane Command</a>》を綺麗にゲーム後半に引けたことですね！</td>&#10;    <td>ヒバリです。勝因は…苦手なミラーマッチが少なかったからですかね（笑）　ラッキー！</td>&#10;    <td>赤単です。ローリー（藤田 剛史）さん、いつもありがとうございます！</td>&#10;  </tr>&#10;</tbody></table>
 
   
  
@@ -1144,7 +1144,7 @@ render_recovery:
 
 *By Keita Mori* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/judges.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>グランプリ静岡を支えるジャッジスタッフたち</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/a8/15/a815301a2f30706c39c553daba5c2854ad1b2cb923c939a374829148d240ca99.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>グランプリ静岡を支えるジャッジスタッフたち</td>&#10;    </tr>&#10;  </tbody></table>
 
 800名を超える参加者を集めてグランプリ静岡。春休みに開催されるスタンダードの祭典と言うことで、イベント運営をささえるジャッジも重厚な布陣となっている。全国から集まった数多くのジャッジを代表して、今大会ヘッドジャッジの宮坂 健（神奈川）氏にイベントにまつわる様々な話を聞いてみよう。
 
@@ -1160,7 +1160,7 @@ render_recovery:
 
  **宮坂**　「そうですね。やはり《目覚ましヒバリ/Reveillark》はよく使われているカードなのですが、いわゆる無限（※厳密にはマジックに無限はないが、論理上ほとんどそれに等しい動きを見せる）コンボを決めようとして、その手順を間違えてしまう方というのは多かったですね。なんとなくわかっている、というのでも普段遊んでもらう分にはかまわないのですが、こういった公式戦の舞台では、その仕組みを対戦相手にきちんとロジカルに説明できるようになっているのが望ましいです」
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/head_judge.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>ヘッドジャッジ宮坂 健（DCI認定レベル3ジャッジ）</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/e2/06/e206690a443431cc503707fc179687d0078ee891273a12ecfb6f21bade9bc2b6.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>ヘッドジャッジ宮坂 健（DCI認定レベル3ジャッジ）</td>&#10;    </tr>&#10;  </tbody></table>
 
 ――今大会、しきりとシャッフルの仕方について啓蒙されているのも印象的です。
 
@@ -1212,7 +1212,7 @@ render_recovery:
 
 *By Daisuke Kawasaki* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/R10_takahashi.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>高橋 優太</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/de/f8/def88ae6d9e79eded9e90ba6c5a4faea6005148065150f6270eb85160c8b3be8.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>高橋 優太</td>&#10;    </tr>&#10;  </tbody></table>
 
 昨シーズン、日本勢は惜しくもプロツアーチャンピオンを輩出することはできなかったが、しかし、多くの新しい才能たちがプロツアーサンデーに進出し、その能力を世界にアピールした。
 
@@ -1268,7 +1268,7 @@ PTサンディエゴファイナリスト　**高橋 優太**(東京)
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/R10_mitamura.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>三田村 和弥</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/e5/f3/e5f3ec84453c4a3559d6ea0483399b11e5874e6d876202d31a7173af7599f28b.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>三田村 和弥</td>&#10;    </tr>&#10;  </tbody></table>
 
 高橋は《祖先の幻視/Ancestral Vision》を待機させるものの、《思考囲い/Thoughtseize》《苦花》と続けて《ルーンのほつれ》で打ち消される。
 
@@ -1346,7 +1346,7 @@ PTサンディエゴファイナリスト　**高橋 優太**(東京)
 
 *By Daisuke Kawasaki* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/R10_imagawa.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>浩匡(大阪)</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/0e/73/0e73aa5b403be81ec026c9ed85462ec8aa0cc0428f98dde0405c7ff443c2705f.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>浩匡(大阪)</td>&#10;    </tr>&#10;  </tbody></table>
 
 GP静岡も二日目に突入。昨日は9回戦という長丁場を戦い抜いたプレイヤーたちだが、今日もまだ、7回という長期決戦が待っている。
 
@@ -1380,7 +1380,7 @@ GP静岡も二日目に突入。昨日は9回戦という長丁場を戦い抜�
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/R10_kenji.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>津村 健志(広島)</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/e4/8e/e48e2e039e11402d716c05e94ec65d5ea1fadd3fb0dbc315f36e1acd59e420a7.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>津村 健志(広島)</td>&#10;    </tr>&#10;  </tbody></table>
 
 先手の今川は、土地が多めのハンドをマリガン。
 
@@ -1407,7 +1407,7 @@ GP静岡も二日目に突入。昨日は9回戦という長丁場を戦い抜�
 
 *By Daisuke Kawasaki* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/R11_shingai_sara.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>真貝さら</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/e0/58/e0580a7577b57489b5db24f46698830b6bd0918602c95ce50214ea9db312e4ed.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>真貝さら</td>&#10;    </tr>&#10;  </tbody></table>
 
 さて、今回のグランプリでは二日目に女性プレイヤーがふたりも進出している。しかも、そのうちのひとりがいまだ2敗ラインで奮闘しているという。
 
@@ -1447,7 +1447,7 @@ GP静岡も二日目に突入。昨日は9回戦という長丁場を戦い抜�
 
 **Game 3** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/R11_asahara_akira.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>浅原 晃</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/9e/ac/9eacc20b857a370e8d8465977b6b1acd587e8346333dda1b2e1e33e6c17c71dd.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>浅原 晃</td>&#10;    </tr>&#10;  </tbody></table>
 
 お互いにマリガン無しのゲームは、真貝の《思考囲い/Thoughtseize》からスタートする。
 
@@ -1481,7 +1481,7 @@ GP静岡も二日目に突入。昨日は9回戦という長丁場を戦い抜�
 
 *By Naoaki Umesaki* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/R12_Okamoto.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>岡本 尋</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/70/e5/70e5cfc0c566316296bd612241dafafa66fd747ca25afbd7585881514657eb7a.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>岡本 尋</td>&#10;    </tr>&#10;  </tbody></table>
 
 **・岡本 尋(愛知)**
 
@@ -1516,7 +1516,7 @@ GP静岡も二日目に突入。昨日は9回戦という長丁場を戦い抜�
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/R12_Iyanaga.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>彌永 淳也</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/cc/2b/cc2b357fdf870aa438ef1b92f4c25268fbd0644afbbfd2f455d3a5efc93d5079.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>彌永 淳也</td>&#10;    </tr>&#10;  </tbody></table>
 
 1ゲーム目を取られた彌永、手札にある《ルーンのほつれ》を構えるかどうか迷うようなモーションを一瞬見せるも、2ターン目《裂け目翼の雲間を泳ぐもの》待機、3ターン目に《変異》と積極的に動く。
 
@@ -1548,7 +1548,7 @@ GP静岡も二日目に突入。昨日は9回戦という長丁場を戦い抜�
 
 *By Daisuke Kawasaki* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/R13_Ishimura.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>石村 信太朗(埼玉)</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/f0/33/f03384ce470708740ae12fd887e6760a9ba792e83b41af1e750a11f5f6af1a8c.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>石村 信太朗(埼玉)</td>&#10;    </tr>&#10;  </tbody></table>
 
 やはり、下馬評に揺らぎはなく、会場ではどこを見てもヒバリデックの対戦がおこなわれている。実際に、これまでのフィーチャーマッチもそのほとんどの対戦でヒバリデックが登場している。
 
@@ -1576,7 +1576,7 @@ GP静岡も二日目に突入。昨日は9回戦という長丁場を戦い抜�
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/R13_Hamada.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>浜田 亮(埼玉)</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/14/9f/149f55b1a4eff524707337b4ee3f3db4a50eef506010057792aa19b604b37b19.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>浜田 亮(埼玉)</td>&#10;    </tr>&#10;  </tbody></table>
 
 浜田は、土地の枚数と黒マナの供給に不安のあるハンドをキープ。一方で石村はマリガンを選択する。
 
@@ -1622,7 +1622,7 @@ X＝3の《不敬の命令》で《湿地の飛び回り》を除去しつつ《
 
 *By Naoaki Umesaki* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/R14-Tomii.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>富井 翼(東京)</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/27/e4/27e40bfd99115aee63e781514bdd21a3edad2bc32d121a8db836500da82d86a2.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>富井 翼(東京)</td>&#10;    </tr>&#10;  </tbody></table>
 
 大会開始前、「誰が優勝しそう？」というクイックインタビューに対して『グランプリ京都』優勝の渡辺 雄也(神奈川)はこう答えた。
 
@@ -1658,7 +1658,7 @@ X＝3の《不敬の命令》で《湿地の飛び回り》を除去しつつ《
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/R14-Mitamura.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>終始笑顔でディスカードする三田村</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/83/43/8343009ab1a1c825549cb1779e5757492ee759ed589e7a521d84d44bbdd8e982.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>終始笑顔でディスカードする三田村</td>&#10;    </tr>&#10;  </tbody></table>
 
 富井が《思考囲い/Thoughtseize》で三田村の手札を確認。
 
@@ -1699,7 +1699,7 @@ X＝3の《不敬の命令》で《湿地の飛び回り》を除去しつつ《
 
 *By Daisuke Kawasaki* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/R15-Ueda.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>植田 勝也(愛知)</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/12/83/1283c30231a9f0bb55887691e7447c055581a74fc1c72c984df7679beef0f15e.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>植田 勝也(愛知)</td>&#10;    </tr>&#10;  </tbody></table>
 
 850人越えという大人数の参加者に恵まれることとなったグランプリ静岡だが、過去の日本のグランプリでは1000人を超える超大規模イベントも存在した。
 
@@ -1761,7 +1761,7 @@ The Limitsでは苦渋をなめた植田だが、ここでまたしても巨人�
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/R15-Nagaoka.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>長岡 崇之(大阪)</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/bf/4e/bf4e1a3dbf113d1c21bf5547dfae1bb0d915342f95f1c8e0839606b9d19f1ed0.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>長岡 崇之(大阪)</td>&#10;    </tr>&#10;  </tbody></table>
 
 先手は長岡。《樹上の村/Treetop Village》《変わり谷》とクリーチャー化する土地をならべ、《雄牛のやっかいもの/Taurean Mauler》をバッターボックスに送り出す。
 
@@ -1807,7 +1807,7 @@ The Limitsでは苦渋をなめた植田だが、ここでまたしても巨人�
 
 *By Daisuke Kawasaki* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpshi08/Tsuyoshi.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>藤田 剛史</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/23/73/23739fa95b55d045a19ef4e75307d04139d7e2b99fecd66c193b44227ccccfcb.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>藤田 剛史</td>&#10;    </tr>&#10;  </tbody></table>
 
 さて、すでに二日目進出デックのDeck Breakdownも公開され、現在のスタンダード環境がだんだんと明らかになってきた。
 

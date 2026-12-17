@@ -60,11 +60,11 @@ archive_source:
   sha256: 149c5f34d9252b33d1d3e719fdce3499b5c91af0ffaa9cae2e3f0ddcf5376d92
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/845.jpg)
+![](https://i.ormos.uk/ce/f7/cef77dea32043ad0ab8f41c4ac24a1cd2e34933b7f49ea841411bc4e7ddd0145.jpg)
 
 コントロールウィニーであるトリコロールを使う小倉と、純粋なステロイドの中村というマッチアップ。基本的には小倉が有利だと思われるが唯一気がかりなのはペインランドの痛さだろう。中村に勝機があるとすればそこが大きなポイントとなるのではないだろうか？
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/846.jpg)
+![](https://i.ormos.uk/76/41/7641e0482cbc09a9b2d1632ad6ef3e20e9a34faa91157ac93c7085abe77c2e1a.jpg)
 
 ### Game 1
 
@@ -73,7 +73,7 @@ render_recovery: []
 
 小倉 0-1 中村
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/847.jpg)
+![](https://i.ormos.uk/45/4b/454bd0c43d85aa87f82740ea0aa9d7e779107fd6097718d58d9cacc6dac56447.jpg)
 
 ### Game 2
 

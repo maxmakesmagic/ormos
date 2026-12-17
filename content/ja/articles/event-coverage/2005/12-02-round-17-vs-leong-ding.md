@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r17_mori.jpg)*あと一つ、が遠い森 勝洋(東京)*
+![](https://i.ormos.uk/cf/f8/cff89dd1a9001674659f371f0b65451322e5b970ffa3d1ca9b94f2e03f5c2b33.jpg)*あと一つ、が遠い森 勝洋(東京)*
 
 リーチがかかったものの、なかなかゴールに到達できない森。あと一勝、ただあと一勝でトップ８が確定するのに。おそらくは本人が一番やきもきしていることだろうが、見ている側応援する側もそれは一緒。可能ならこの辺りですっきりさせて欲しいものだが…
 
@@ -119,7 +119,7 @@ Leong はフェッチランドをセット。これを起動してライブラ�
 
 気合いを込め、叩き付けるようにドローする森。だが、行ったアクションは、《金属モックス/[Chrome Mox](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)》に《対抗呪文/[Counterspell](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)》を刻印だ。土地・除去、その何れも引けていないのである。
 
-![Magma Jet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
+![Magma Jet](https://i.ormos.uk/6d/13/6d13d968baad085fa70295d258e171f0e31d4238f2b80468d352cb6101a5625a.jpg)
 
 そこから、《稲妻のらせん/[Lightning Helix](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)》や《吸収/[Absorb](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb)》、《対抗呪文/[Counterspell](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)》といったカードで必死の防戦を続ける森だが、いかんせん相手の動きが細かい。１マナのカードに２マナ以上のカードで対処をしているわけで、ついつい隙が出来てしまうのだ。それをまとめて流す《神の怒り/[Wrath of God](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)》でも引ければ違うのだが、そうはならず、森の前には、二体の《渋面の溶岩使い/[Grim Lavamancer](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Lavamancer)》と《ゴブリンの軍団兵/[Goblin Legionnaire](https://web.archive.org/web/20051202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Legionnaire)》が並んでしまった。
 

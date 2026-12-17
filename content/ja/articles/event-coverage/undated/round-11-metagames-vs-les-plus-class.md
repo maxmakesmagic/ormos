@@ -37,7 +37,7 @@ archive_source:
   sha256: 1aa7e6ad03ba031ce381a5bae992d28f238cfbdd9e133cce5e5426b193b865ce
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a822.jpg)
+![](https://i.ormos.uk/39/62/3962ae230ea1c0e58cebecb583bbeaf1a5e1e7c465280845825d4eb9a069ecb0.jpg)
 
 Metagames  
  Player A: Ranque , Wielfried  
@@ -74,7 +74,7 @@ Les Plus Class
 
 Nicolas 1 - Canu 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a825.jpg)
+![](https://i.ormos.uk/a8/1c/a81c23e0a7336f82ee578789f1b6f5613702c3bf95e3c2ebd7a483b66918d83e.jpg)
 
 ### Game 2
 

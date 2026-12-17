@@ -165,7 +165,7 @@ render_recovery:
   - Cancel
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R12_Oiso.jpg">&#10;      <i>「世界のISO」大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d3/aa/d3aaa565a75f184a9e9b94a5ec01fde218f65378491aab5091635540a65ed0a1.jpg">&#10;      <i>「世界のISO」大礒 正嗣</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 さて、このパシフィコ横浜といえば、2年前の世界選手権で日本勢が大躍進を遂げた地である。
 
@@ -190,7 +190,7 @@ render_recovery:
 
 図らずも「青黒へのアンチデック」である赤緑の重量系デックのミラーマッチとなったこの対戦。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R12_Ben.jpg">&#10;      <i>ベンジャミン・ペイジ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/2a/15/2a15e1791e60ad3ff00a99e53023b1b95ce347969c524160bc10790635b2a767.jpg">&#10;      <i>ベンジャミン・ペイジ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 簡単にストラテジーを説明すると、《根の壁/Wall of Roots》《明日への探索/Search for Tomorrow》などのマナ加速から、《幽体の魔力/Spectral Force》《憤怒の天使アクローマ/Akroma, Angel of Fury》などの重量クリーチャーを高速キャストするという単純明快なシステムと、《嵐の束縛/Stormbind》の存在が環境にあまた存在する青黒へのアンチテーゼとなっている。
 

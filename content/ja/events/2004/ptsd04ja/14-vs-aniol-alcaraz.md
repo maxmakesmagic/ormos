@@ -413,7 +413,7 @@ render_recovery:
   - Vex
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptsd04/ja_fm9_1.jpg)
+![](https://i.ormos.uk/0b/dc/0bdcd9839c740eab7fa31c81a6dbf7c8e80cb9ac216acc0ab055c8a2b0741e55.jpg)
 
 決勝ラウンド進出のためには、とにもかくにも必勝。おそらくニ連勝がノルマであろう。  
  そんな位置取りでマッチアップされた二人がフューチャーマッチへと招待された。国際的にはどちらも「まだ見ぬ強豪」というカテゴリーの二人だ。
@@ -454,7 +454,7 @@ Aniolの陣容が整いはじめたのを受けて、平林は《厳粛な空護
 
 その返してAniolは《水晶の破片/Crystal Shard》を展開してプレイグラウンドにプレッシャーを与える。そしてAniolは3体の2/2でアタック宣言し、平林はそのうち1体を《ウィザードの模造品/Wizard Replica》でブロックし、4点をスルー。対する平林は《ウィザードの模造品/Wizard Replica》以外の4体で突撃し、ライフレースは9（Aniol）対12（平林）となった。
 
-![](https://www.wizards.com/sideboard/images/ptsd04/ja_fm9_2.jpg)
+![](https://i.ormos.uk/a8/fa/a8fa867907f520ce0cc363144f612b217a28542ed8578f7b2195a8a5af6057eb.jpg)
 
 続くターンもAniolは3体の2/2でアタックし、平林は前のターンと同様のブロックでライフが8に。この戦闘の終了後にAniolは《ヴィダルケンの技術者/Vedalken Engineer》を召喚。
 

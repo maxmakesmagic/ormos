@@ -237,7 +237,7 @@ render_recovery:
   - Living Death
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gphir03/a992.jpg)
+![](https://i.ormos.uk/51/ff/51fff5ef2f4e7662169307e2fb68d46a3d9b4aacf53b3d0bfdbf932da76205b0.jpg)
 
 先日行われた PT シカゴにおいて、日本人最高の 13 位となった田中久也。シカゴでリミテッドの強さは証明されたわけだが、はたして構築戦の腕前はどうだろうか？
 

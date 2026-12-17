@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/890.jpg)
+![](https://i.ormos.uk/18/13/1813f219c6a82849cf7c58c35b8001ec85472c9a5e50b9e63b71b16f56ab276c.jpg)
 
 星野、山田屋は共に DCI Japan でマネードラフトに勤しむ仲間同士である。  
  星野においては Team CMD として PT NY にも参加、後一歩で 2 日目に残れる所までいったなかなかのやり手だ。  
@@ -59,7 +59,7 @@ render_recovery:
 
 山田屋 1 - 0 星野
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/891.jpg)
+![](https://i.ormos.uk/a8/5d/a85d12128d4d609a65c0358c7ee5c099650decce325d25b9a7490a5ecb2eb97f.jpg)
 
 ### Game 2
 
@@ -71,7 +71,7 @@ Side Board で星野は山田屋の飛行戦隊を除去するために赤を加
 
 山田屋 1 - 1 星野
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/892.jpg)
+![](https://i.ormos.uk/48/10/4810bc279d5fd9c4765e2c0dd92d283158a50451b20b960d849de83c38628b61.jpg)
 
 ### Game 3
 

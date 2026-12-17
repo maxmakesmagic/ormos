@@ -44,7 +44,7 @@ archive_source:
   sha256: 756155885ee8fce785e4cf37a56d9149b8d893b0ad6fbd8a9403970baaeb85c3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/908a.jpg)*Gerardo Godinez vs. Andres Hojman*
+![](https://i.ormos.uk/02/76/02763ea1750b186744b03d829cc23e27f6df74edf5c45f171538ff49fa89f083.jpg)*Gerardo Godinez vs. Andres Hojman*
 
 La super estrella latina, Gerardo Godinez Estrada, se quiere quedar con el títulode campeón de Chile, pero para eso va a tener que vencer con su mazo, el Crosis-Go, a uno de los mejores jugadores de este país, Andrés Hojman, que está jugando su Hoj-Mar, una variante de The Solution.
 

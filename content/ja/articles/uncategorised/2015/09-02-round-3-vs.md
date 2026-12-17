@@ -60,11 +60,11 @@ archive_source:
   sha256: 78b552c1d756e60037be8d15d175065a3eeed670ba4b48a9b5c56f0aea0b8525
 render_recovery: []
 ---
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/977.jpg)
+![](https://i.ormos.uk/33/cf/33cfe2577e10b1dbc6c59313c730f189e5ce29d2002136e794ba11d98f6c2c6c.jpg)
 
 2000年日本選手権の覇者、堂山剛志は無類の青好きとしても知られるが、デッキはやはりと言うかカウンターバーンだ。対する長尾もカウンターバーン。青の同デッキ対決となると堂山の有利が囁かれたものだった。
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/976.jpg)
+![](https://i.ormos.uk/18/fc/18fc95a55ccf379a740bc9130b990740b75bba597c41c8e63fadd604af9b753e.jpg)
 
 ### Game 1
 
@@ -75,7 +75,7 @@ render_recovery: []
 
 ### Game 2
 
-![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/gpkob01/975.jpg)
+![](https://i.ormos.uk/c6/96/c69688c278e322567fc9231f3b9a1ce78d4929f897a65d347a89f957f92611ae.jpg)
 
 Vodalian Zombie と Nightscape Familire が殴り合う中、エンドに Fact or Fiction をキャストする堂山。次のメインフェイズでロボトミーを打ち長尾の Undermine をリムーブする。堂山がエンドに Fact or Fiction をキャストした時に長尾は全開で Githu Fire をキャスト。しかし、堂山はこれを Disrupt でかわす。結局、これが勝負を決める一手となりそのまま長尾を押し切った。
 

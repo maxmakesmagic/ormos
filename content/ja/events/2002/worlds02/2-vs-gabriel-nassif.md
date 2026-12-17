@@ -455,7 +455,7 @@ render_recovery:
   - Upheaval
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a961.jpg">&#10;        <i>Round 2 Feature Match</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/72/45/7245840e6588abe1b631469d3e2d347c6e83bf7905e6d7e22266c07403a29c63.jpg">&#10;        <i>Round 2 Feature Match</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　Les Plus Club で昨年の Pro Tour New York 準優勝という成績を残したフランスの若手 Gabriel Nassif。一方の藤田、通称ローリーは Pro Tour 東京 で日本勢初の Pro Tour Best 8 入りを果たした日本の代表格。  
  　Gabriel が基本形である青黒二色の純血型サイカトグを使用すれば、藤田は先日のグランプリ台北優勝デッキとなった《狩猟場/Hunting Grounds(JU)》を独自に改良したものを用いている。
@@ -477,7 +477,7 @@ render_recovery:
 
 　青マナを二つだけ残す藤田を見ながら、Gabriel が必殺の計画を練る。というか何かを為さねば。場にある土地は八枚。逆襲となる《嘘か真か/Fact or Fiction(IN)》、藤田が残りの土地全てを使用し《記憶の欠落/Memory Lapse(MI)》を唱えると、《魔力の乱れ/Force Spike(7E)》。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a965.jpg">&#10;        <i>ローリー)</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/aa/59/aa59283ddafc57f73119b180b995d7196c39c08cb0f9c3b51e2cbe1e0b7d5202.jpg">&#10;        <i>ローリー)</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　満を持して現れる《サイカトグ/Psychatog(OD)》。これまで使い道の無かった《排撃/Repulse(IN)》を藤田が使うと、同じく使い道の無い《霊気の噴出/AEther Burst(OD)》で先に手札へ戻す Gabriel。何しろ、今後出てくるかもしれない《神秘の蛇/Mystic Snake(AP)》を戻しても全く旨味が無いし。
 
@@ -529,7 +529,7 @@ render_recovery:
 　藤田はその返しで《綿密な分析/Deep Analysis(TO)》を使用し手札を拡充。  
  　Gabriel も同じく分析から、続けてフラッシュバックにチャレンジすると、これには藤田の欠落が。しかも、藤田のそれは成功。手札の量と質に差が出始める。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a963.jpg">&#10;        <i>Gabriel Nassif</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/93/df/93df4f53d4a4cbe7d6b38b22bc87fa12cd6dbe9ae9c09ef6e303f730df99caef.jpg">&#10;        <i>Gabriel Nassif</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 最早、お前を使うことはないな。そう考えたのか、藤田は蛇を普通に召喚。せっかく築き上げたアドバンテージを利用しライフを攻めにかかり、そしてこれが通る。
 

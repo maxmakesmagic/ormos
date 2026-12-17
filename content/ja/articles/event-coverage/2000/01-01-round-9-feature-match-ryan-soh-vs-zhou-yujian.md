@@ -55,12 +55,12 @@ render_recovery:
 
 Steroid touch White の Ryan Soh と Neo-Solution の Zhou Yujian。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/955.jpg)Yujian が先攻。 Exclude を警戒して早仕掛けしない Soh。  
+![](https://i.ormos.uk/0c/c0/0cc0de4ed07c0a83e3936cb54e676965c0b4e7ba19d2719be1087781ce0dfe44.jpg)Yujian が先攻。 Exclude を警戒して早仕掛けしない Soh。  
  Ragin Kavu を Yujian の 4 ターン目のエンドステップに召喚し、Yujian もこれを通し。カウンターできなかった かわりに Fact or Fiction をキャストした。Fact or Fiction \*2 と Vindicate \*2 Exclude という強烈な 5 枚のカードプールから 2 枚の Exclude と Vindicate を手に入れた Yujian であった。手札のあふれた Yujian は Galina's Knight を Discard せざるをなかったのだったが Day/Night の Night で Galina's Knight を場に取り戻し、Spectral Lynx を召喚して布陣を整えた。Soh はこれに Scorching Lava with Kicker と Thornscape Battlemage with Kicker で即応。続く Galina's Knight の 2 号機も Thornscape Battlemage with Kicker で除去したのだった。
 
 戦線を根こそぎにされていく Yujian だったが、その直後に 2 体目の Spectral Lynx を展開。Soh はここで Skizzik Kicker なしを召喚し、Yujian はこれを Undermine。純粋に戦線を厚くするために Battlemage 3 号機、Kavu Titan with Kicker と連打した Soh。さすがに Titan は当然のごとく Dromar's Charm でカウンターされてしまったのだったが、Soh の攻勢は続く。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/954.jpg)
+![](https://i.ormos.uk/80/ae/80ae5af8ef5e1e878cb486c6a2bb25acba4f4cf5a7b3c9f1a32276e99394f476.jpg)
 
 Yujian はここで Fact or Fiction から Meddling Mage と Stormscape Aprentice を入手し、反撃の狼煙をあげるかにも見えた。しかし、ここで Soh はニヤリと笑みをもらしつつ Keldon Necropolis セット! そこからフルアタックを敢行したのだった。Yujian はこれを Dromar's Charm の Gain 5 Life で実質的に無効化してから Stormscape Apprentice の召喚に繋げてクリーチャー戦線は万全とした。
 
@@ -82,7 +82,7 @@ Yujian もこれを受けて Stormscape Apprentice と Galina's Knight を召喚
  ・・・が、Soh はここで Sideboarding した 1 枚である Jade Leech をトップデッキ。ツモ切りで召喚しつつ、「カウンターあるよね？」と微笑をたたえた。  
  しかし、Yujian は黙ってこれを通して Fact or Fiction。Soh はこれを Meddling Mage と Crimson Acolyte + 3 Lands という風にこの F o F を二つの山に分け、Yujian は後者をピックしたのだった。Soh はそれを見てから・・・「Acolyte とそれ以外が正解だったかなあ」と自嘲気味にさみしげな微笑をたたえる。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPSING01/953.jpg)ここで Soh はSkizzik を Kicker つきで召喚してアタック。  
+![](https://i.ormos.uk/5d/f6/5df62396965d55e7368ac58e7e4a1c58793be7af59b5e8c7f77104bf64454b46.jpg)ここで Soh はSkizzik を Kicker つきで召喚してアタック。  
  Jade Leech が Apprentice のコントロール下にあるとはいえ、 正直 Yujian には辛いところだ。ここで Yujian は Lobotomy を撃ちこんで、絶望の表情となった。
 
 Soh のハンドの内容は Ghitu Fire \*2、Skizzik、Scorching Lava という内容であり、Yujian にはカウンター呪文の類が一切無かったからだ。

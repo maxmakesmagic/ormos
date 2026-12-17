@@ -565,7 +565,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/jpnat02/912.jpg)
+![](https://i.ormos.uk/9f/3b/9f3b968450875ffdd255cd78509c2a2ce11764fb2bc600cbb209165f50515465.jpg)
 
 　赤緑 vs. サイカトグ。　重要な先手後手を決めるジャンケンを中野が制し、その上佐々木は 1 マリガンスタート。
 
@@ -595,7 +595,7 @@ render_recovery:
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/jpnat02/911.jpg) 　
+![](https://i.ormos.uk/4e/93/4e9344613cd6304f24ba1b47094a80f7f1f87113fb3352e93d7302ac546dc340.jpg) 　
 
 再び先手は中野に移り、《日を浴びるルートワラ》、《野生の雑種犬/Wild Mongrel》からもう一匹《日を浴びるルートワラ》を呼び、最速のビートダウンモードで佐々木を圧倒。 
 

@@ -1683,7 +1683,7 @@ render_recovery:
 
 その《未来予知》のアドバンテージを最大限に生かすため《のぞき見/Peek》が使われており、《孤立した砂州/Lonely Sandbar》（これは《未来予知》とシナジーはありませんが）との組み合わせはまさにゼロックスライクな動きを見せます（ Zerox - 低マナキャントリップを大量に詰め込んだデッキのこと。土地を切り詰めている場合が多い。代表例： Miracle Grow ）。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/PTNY01/840.jpg"><br><i>中央が Andrew Cuneo(2001 PT NY)</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6e/cf/6ecf73c0fab4e355e03a2414a05c385a1e76ebc8b8f168da54cab35ba10733f6.jpg"><br><i>中央が Andrew Cuneo(2001 PT NY)</i></td>&#10;</tr>&#10;</tbody></table>
 
 そもそもが墓地を飼料とする《サイカトグ/Psychatog》にとって墓地が急速に肥えていくゼロックスは相性がいいわけで、《集中/Concentrate》などと組み合わせれば速やかに《サイカトグ》が致死量に達することでしょう。
 

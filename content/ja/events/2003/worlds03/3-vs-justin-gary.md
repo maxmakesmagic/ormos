@@ -245,7 +245,7 @@ render_recovery:
   - Krosan Reclamation
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds03/a919.jpg"><br><i>Jin Okamoto vs. Justin Gary</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b9/d2/b9d2746ca78cb1870ac44682a7d69c6d29729fab3f903628d0ded755e4bbbc4b.jpg"><br><i>Jin Okamoto vs. Justin Gary</i></td></tr></tbody></table>
 
 初っ端の二戦を終えて、岡本尋はここまで1勝1分けという成績である。一般的に引き分けゾーンにたむろしているのは冗長なコントロールデッキの類ばかりであり、やはり岡本もGaryもそのカテゴリーにピタリと当てはまるデッキをこの日の相棒としていたのだった。ちなみに、岡本尋のそれが《正義の命令/Decree of Justice》を搭載したいわゆるJutice型《ミラーリの目覚め/Mirari's Wake》デッキで、一方のJustin Garyは黒白のコントロールデッキだ。
 
@@ -257,7 +257,7 @@ Justin Garyというのは構築のスペシャリスト集団として名高い
 
 お互いのターンエンドにひたすらサイクリングという仕込み作業の時間が淡々と続いていく中、白黒のJustin Garyがついに能動的なアクションを起こすこととなった。ここで彼はX=3でのサイクリングで《正義の命令/Decree of Justice》をプレイ。はじめて盤面にゲームの行方を左右する可能性が秘められたパーマネントが登場したのである。さらにGaryは秘蔵の《陰謀団式療法/Cabal Therapy》で岡本のハンドを丸裸にし、二枚の《正義の命令/Decree of Justice》、《マナ漏出/Mana Leak》と《一瞬の平和/Moment's Peace》という中から《マナ漏出/Mana Leak》をドンピシャで的中させて安全確認。そこでX=4の《占骨術/Skeletal Scrying》をプレイして大きくアドバンテージの面でも前進することとなった。もっとも、せっかくのダメージクロックも仕事らしい仕事をさせてもらえないうちに岡本のハンドであぶれていた《神の怒り/Wrath of God》の格好の餌食となってしまう。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds03/a918.jpg"><br><i>Jin Okamoto</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/3c/c6/3cc6c694c7c6b378b497abd5a3a391c4b5ca21e2b1709e8d2e737314072658b9.jpg"><br><i>Jin Okamoto</i></td></tr></tbody></table>
 
 ともかくアドバンテージ獲得合戦で遅れを取るわけにはいかない岡本は、返す第8ターンに《強制/Compulsion》を引き当てることに成功。そこから《正義の命令/Decree of Justice》サイクリングで4体のトークンを生み出して反転攻勢。Justin Garyも傷口が大きくなってしまう前に、と《アクローマの復讐/Akroma's Vengeance》。禍根を断つことに成功するが、岡本はその解決にスタックして不要牌をめいっぱいまでサイクリングし、ハンドを充実させた。
 
@@ -285,7 +285,7 @@ Justinがもう一匹《変異/Morph》状態で召喚した《賛美されし�
 
 岡本はひたすら《綿密な分析/Deep Analysis》と《強制/Compulsion》の起動によってライブラリーを掘り進み、次々に第二第三の《ミラーリの目覚め/Mirari's Wake》をエンチャントしてデッキを加速させていった。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds03/a917.jpg"><br><i>Justin Gary</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/d0/01/d0014c401d7015f633215481be7e8582436cb8eb068a3006cfb02547e46e41e2.jpg"><br><i>Justin Gary</i></td></tr></tbody></table>
 
 Justin Garyは召喚した《アンデッドの剣闘士/Undead Gladiator》をコストに《陰謀団式療法/Cabal Therapy》をプレイしようと試みたが、これは《堂々巡り/Circular Logic》。続く《動員令/Mobilization》も同様にこれまた《堂々巡り/Circular Logic》。そして、岡本はひたすらサイクリングを続け、Garyにとどめをさすためのカードを探し続けた。
 

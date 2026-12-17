@@ -109,7 +109,7 @@ render_recovery:
   - Roar of the Wurm
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/ptnice02/a741.jpg)　本日の最終戦。  
+![](https://i.ormos.uk/dc/14/dc1464ba14e65bc6cea33374789fac2ca70bf68a58619358e1886d85c1a10fa5.jpg)　本日の最終戦。  
  　日本の森勝洋と同じ卓にいた 2 人、 Jeroen Remie と Zev Gurwitz が フィーチャーマッチで対峙する。  
  　Remie は、まだプロツアーではあまり知られていない Netherlands 出身のプレイヤーで、今回のプロツアーには同郷の Tom Van de Logt や Kamiel Cornelissen らと登場した。  
  　対する Zev に関してのプロフィールとしては、 US Regionals で席巻した「Zevatog」をデザインしたプレイヤーと言ったほうが解り易いだろうか。
@@ -129,7 +129,7 @@ render_recovery:
 　呆然と並ぶクリーチャーを見る Zev 。  
  　とにかく《セファリッドの物あさり》を使い、この事態をどうにかするカードを引きたいのだが、何も引かない。
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a742.jpg)　次の Remie のターン。  
+![](https://i.ormos.uk/37/26/3726e9088606684bad165c79f95eff48bea7dc4a01c04a060471c822700b9a45.jpg)　次の Remie のターン。  
  　Remie は 3 体で攻撃を始め、《野生の雑種犬》を 2 パンプすると、丁度墓地が 7 枚に。  
  　《熊人間》が 4/4 、《野生の雑種犬》 4/4 、ワームが 6/6 と一気に 14 点叩き込むと、 Zev はカードを片付け始めた。
 

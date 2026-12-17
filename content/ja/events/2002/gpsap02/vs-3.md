@@ -357,7 +357,7 @@ render_recovery:
   - Upheaval
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a938.jpg">&#10;        <i>決勝前に対峙する優勝候補</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/b5/f5/b5f5774e8deeb72dc8e7541393824a400d6233e06192186dae1478c723186f3e.jpg">&#10;        <i>決勝前に対峙する優勝候補</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 グランプリ神戸に続いての優勝を狙う石田は白青 Quiet Screech。
 
@@ -416,7 +416,7 @@ Sideboarding
  2 《一瞬の平和/Moment's Peace》  
  1 《吠えたける強風/Howling Gale》
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a938.jpg">&#10;        <i>東の石田格</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/b5/f5/b5f5774e8deeb72dc8e7541393824a400d6233e06192186dae1478c723186f3e.jpg">&#10;        <i>東の石田格</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 森田がマリガンから《留意/Mental Note》から 2 体の《熊人間/Werebear》スタート。  
  対する石田は 2 体の《不屈の部族/Tireless Tribe》と芳しくない切り出しになった。
@@ -442,7 +442,7 @@ Sideboarding
 《物静かな思索/Quiet Speculation》があるが青マナが無い手札をキープした石田。  
  森田は《島/Island》しか無いが《留意/Mental Note》《野生の雑種犬/Wild Mongrel》 2 体に《灰毛の定め/Grizzly Fate》を悩んだ末にマリガンしないことにする。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/gpsap02/a937.jpg">&#10;        <i>西の森田雅彦</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/3c/c6/3cc6651f0db26636f2e6188213acc31217708c5782fd9aafa06121de6469c2eb.jpg">&#10;        <i>西の森田雅彦</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 森田は 2 ターン目には無事《森/Forest》を確保しての《野生の雑種犬/Wild Mongrel》 2 体、《ワームの咆哮/Roar of the Wurm》フラッシュバックとつなぎ、石田も遅れて 3 ターン目には《物静かな思索/Quiet Speculation》から 2 枚の《虹色の断片/Prismatic Strands》、《綿密な分析/Deep Analysis》とセットすることに成功し、まあ立ち上がりは五分五分といったところだろう。
 

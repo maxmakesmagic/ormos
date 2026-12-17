@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *Por Alejo Zagalsky*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/LAC00/images/sat146.jpg)
+![](https://i.ormos.uk/09/52/0952f4d377892508daab78fc2426c019fda038b01b6977bd7ea1343958aa9550.jpg)
 
 Gerardo "Chicklick" Godinez estuvo todo el torneo en las primeras posiciones, y entro primero, con su mazo el Chicklick Trinity.
 

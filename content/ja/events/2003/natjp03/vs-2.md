@@ -247,7 +247,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/natjp03/a939.jpg)先行は田中。  
+![](https://i.ormos.uk/0e/f8/0ef8f2876fed121c0222fd889282116ee9e5e609dabef5f0a7ff8cf6dadf1799.jpg)先行は田中。  
  7 枚の手札をみて、田中は考えをめぐらせる。  
  ランドは 1 枚だが好展開が予想される手札の為、これをキープする。
 

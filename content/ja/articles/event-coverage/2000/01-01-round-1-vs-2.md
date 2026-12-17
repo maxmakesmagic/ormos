@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/997.JPG)
+![](https://i.ormos.uk/24/7c/247c5ff7bbcafdf4588abec7a0b7dd4e4a61cfcd931df4fdb5e94d26af583edc.jpg)
 
 　個人的にはそれなりの数のイベントをこなしてきたものだが、不思議なことにこの佐野文彦の Duel を記事にした覚えがまるでない。本人談では「Grandprix での Feature Match は初体験だよ」とのことで、なるほど、確かに Grandprix 九州で Top 4 に入った以来は派手な活躍はないかもしれない。
 
@@ -156,7 +156,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/996.JPG)
+![](https://i.ormos.uk/e9/b5/e9b5eeaae803da4758decb676a4ed1a6972b87c824d0d27346413a48516fdaed.jpg)
 
 　「負け先」の佐野は、どんな気持ちで初手を見つめていたのだろうか ?  
  やたらと重いスペル、わずかなライブラリーサーチ、そしてマナソースは《Savannah》と《不毛の大地/Waste Lands》のみ。もちろん、《税収/Tithe》はない。初手に 1 枚光り輝く《剣を鍬に/Swords to Plowshares》を信頼するしかない。
@@ -189,7 +189,7 @@ render_recovery:
 
 　手始めに、《不毛の大地/Waste Lands》で和賀の《樹上の村/Treetop Village》を叩き割る。それでも、さらなる《樹上の村/Treetop Village》を引き当てて展開したものの、先ほどまでの圧倒的な勢いはどうやら失ってしまったようだ。そんな矢先に佐野はピンポイントでほしかった《Tundra》、《Tropical Island》と 2 枚のデュアルランドを引き当て、頭痛の種であった《マスティコア/Masticore》を《剣を鍬に/Swords to Plowshares》で《繰り返す悪夢/Recurring Nightmare》の支配も及ばない世界へと葬り去った。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/995.JPG)
+![](https://i.ormos.uk/7b/89/7b894c053761f3a88d70ee556636eb0e044ea84541d85a17949eea28caa093f3.jpg)
 
 　さらに、《渦巻く知識/Brainstorm》、《蓄積された知識/Accumulated Knowledge》でデッキを掘り進みはじめ、《総体の知識/Holistic Wisdom》をハンドにかかえつつ状況をコントロールし始めた。
 

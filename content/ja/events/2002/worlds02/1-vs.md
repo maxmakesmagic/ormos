@@ -253,7 +253,7 @@ render_recovery:
   - Aven Flock
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a675.jpg">&#10;        <i>小野田倫久 vs. Christian Kreher</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/18/6b/186bcbabad94dbd9c5204f4bb4beb2017178ef84d49a125a072d080f7158cfc2.jpg">&#10;        <i>小野田倫久 vs. Christian Kreher</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　苦戦続きとなってしまった今年の日本代表チーム。この 4 日目の国別対抗戦を迎えた段階での総合成績は 38 国中で 24 位という今ひとつ奮わないポジションである。今大会は国際舞台の経験も豊富な小野田倫久がコンダクターとなり、三津家和彦と佐々木佑介に指示を出すかたちでのドラフティングとなった。ともあれ、巻き返しに期待したいものだ。
 
@@ -275,7 +275,7 @@ render_recovery:
 
 　ところで、いまだに関東勢のササキユウスケと勘違いされてしまうことが多いという彼。だったが、森勝洋などに言わせるとこうなる。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a676.jpg">&#10;        <i>佐々木佑介 vs. Raphael Gennari</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/15/94/1594121bb3c6efa7b6f6ef969ae3aa5e153ee84420f8ba90568030276877a5d6.jpg">&#10;        <i>佐々木佑介 vs. Raphael Gennari</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 *「東京のはガチャピン（呼び捨て）だけど、仙台はガチャさん（敬語つき）だから ! 」*  
  　  
@@ -297,7 +297,7 @@ render_recovery:
 
 **■一方そのころ...** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds02/a677.jpg">&#10;        <i>三津家和彦 vs. Michael Mayer</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/07/f5/07f5e92be71e74621b6f55af39d074ac8ae99dd31f6d27769f46442529159b6b.jpg">&#10;        <i>三津家和彦 vs. Michael Mayer</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 　勝って兜の緒をしめたい佐々木だったが、ここでチームメイトたちが次々と吉報を運んでくる。
 

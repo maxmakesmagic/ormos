@@ -242,7 +242,7 @@ render_recovery:
   - Keeper of the Nine Gales
   occurrences: 1
 ---
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a897.jpg"><br><i>Finals: Akira Asahara vs. Hisaya Tanaka</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a1/54/a154746b746c1311e60d22ff44d7e730f28074a316195277110a0bc37b04758d.jpg"><br><i>Finals: Akira Asahara vs. Hisaya Tanaka</i></td></tr></tbody></table>
 
 　日本トップランクのデッキビルダー浅原晃。  
  　Pro Tour Chicago 日本人最高位の田中久也。
@@ -302,7 +302,7 @@ render_recovery:
 
 　しかし田中も黙ってはいない。相手のダメージクロックはたかだか 2 点。ならばこっちは大胆に。《脅迫するオーガ/Menacing Ogre》だ。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a896.jpg"><br><i>Akira Asahara</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4d/be/4dbeacf14cd56737d01f7869f4f244ca2133353dca3236e4339428d7062d6393.jpg"><br><i>Akira Asahara</i></td></tr></tbody></table>
 
 　ビッドの結果は？
 
@@ -328,7 +328,7 @@ render_recovery:
 
 　浅原はたった一枚《鞭草の絡め手/Whipgrass Entangler》を投入するに止めた。この変更は吉とでるか凶とでるか。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpkyo03/a960.jpg"><br><i>Hisaya Tanaka</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c3/ea/c3ea92195f2ac367f8e0577149fbc7f86300d6bb1ca477228f09540ac4cee130.jpg"><br><i>Hisaya Tanaka</i></td></tr></tbody></table>
 
 星勘定をイーブンに戻したばかりの田中が今度はマリガン。
 

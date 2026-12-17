@@ -245,7 +245,7 @@ render_recovery:
 
 ### Game 1
 
-![](https://www.wizards.com/sideboard/images/natjp03/a986.jpg)　修のダブルマリガンからゲームが開始。
+![](https://i.ormos.uk/ca/22/ca221b0fc1a8d1279ce6d2f1a06c167948aae13fc70dd85f3db20acb861eb8ad.jpg)　修のダブルマリガンからゲームが開始。
 
 　
 

@@ -143,7 +143,7 @@ render_recovery:
 
 ### 墓穴深く
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/GPCOPENHAGEN00/images/sturla.bingen.gif"><br><i>シュトゥーラ・ビンゲン、ＧＰコペンハーゲン（2000）</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4f/87/4f87eb5644a476f43a0b37c59d165b0381817b632a21861e19ac0447e79d76ba.gif"><br><i>シュトゥーラ・ビンゲン、ＧＰコペンハーゲン（2000）</i></td></tr></tbody></table>
 
 　インスタントを墓地に送り込む方法は、三つのカテゴリーに分かれる。自然型、加速型、積極型だ。
 

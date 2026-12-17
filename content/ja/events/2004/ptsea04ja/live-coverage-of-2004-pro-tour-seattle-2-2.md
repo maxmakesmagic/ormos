@@ -381,7 +381,7 @@ render_recovery:
   - Culling Scales
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptsea04/sfdr1_1.jpg)
+![](https://i.ormos.uk/5d/55/5d554efdf77fb582320323a756373e67d3b74f3e6f1c48f72aaafeb85bfd859c.jpg)
 
 Fireball側が泰然自若と「パックを見てから考えましょう」と戦前にかたっているのに対して、S.A.I.は綿密な打ち合わせをしてきているようだ。
 
@@ -529,7 +529,7 @@ By 石田格
 
 By 藤田修＆大礒正嗣
 
-![](https://www.wizards.com/sideboard/images/ptsea04/sfdr1_2.jpg)
+![](https://i.ormos.uk/c7/43/c743031abc5088ba905f9e13706fb3a4d2c524b405531d8eb007bc7ff66bd3fe.jpg)
 
 池田vs.射場本は池田の色付き飛行クリーチャーを《ヴァルショクの鉄球/Vulshok Morningstar》と《勇気のバトン/Baton of Courage》がサポート、射場本の防御網を池田が突破して池田有利と見る。  
  岡本vs.有田は「尋さんデッキ弱そうー」大磯談。  

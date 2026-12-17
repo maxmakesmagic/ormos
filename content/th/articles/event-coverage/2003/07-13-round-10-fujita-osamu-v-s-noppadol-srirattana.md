@@ -44,7 +44,7 @@ archive_source:
   sha256: fb8a099a357d47c47d3102f5805b298466ffa7fe4c9b037f70960d148ef4370b
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpban03/afujitanop2.jpg)Fujita เริ่มเล่นก่อนด้วยการลง mountain แล้วร่าย Skirk Prospecter เมื่อผ่านเข้าสู่เทิร์นของนพดล นพดลลง Krosan Verge แล้วผ่านเทิร์นให้กับ Fujita  
+![](https://i.ormos.uk/50/ae/50aec55be2d9a3cca3cd388b263f4d66ee1403185ee3c9208666dbba4ac70091.jpg)Fujita เริ่มเล่นก่อนด้วยการลง mountain แล้วร่าย Skirk Prospecter เมื่อผ่านเข้าสู่เทิร์นของนพดล นพดลลง Krosan Verge แล้วผ่านเทิร์นให้กับ Fujita  
  เข้าสู่เทิร์นของFujita ลง Mountain แล้ว Sacrifice Skirk Prospecter แล้วลง Goblin Warchief ส่วนทางนพดลลง Krosan Verge อีกใบ  
  Fujita ลง Bloodstain Mire แล้ว Sacrifice หา Swamp ลง Goblin Matron หา Goblin Pilediver มาลง แล้วแห่ตีหมด ได้ไป 8 Damage นพดลลงforest แต่ทำอะไรไม่ได้ ผ่านไป  
  Fujita ลง mountain อีกใบแล้วลง Goblin Warchief ตีหมด ได้อีก12 Damage  

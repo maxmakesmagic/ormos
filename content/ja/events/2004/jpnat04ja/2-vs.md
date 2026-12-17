@@ -173,7 +173,7 @@ render_recovery:
   - Thoughtcast
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/jpnat04/fm3_1.jpg)
+![](https://i.ormos.uk/de/71/de71e2ec02512422e04e8a06eb0ddb2e862e344b816f4fc4e8c9006e5ebdbe35.jpg)
 
 　またも同郷の茨城対決となったフィーチャーマッチ。グランプリ仙台のベスト 8 メンバー同士でもある志村と中島だ。
 
@@ -223,7 +223,7 @@ render_recovery:
 
 　《教議会の座席》、《彩色の宝球》と並べ、次ターンに《ダークスティールの城塞》を出して《物読み/Thoughtcast》をキャスト。
 
-![](https://www.wizards.com/sideboard/images/jpnat04/fm3_2.jpg)
+![](https://i.ormos.uk/96/2a/962a63aaeb04dc59788bb59fc7c22744012683df0e1fadf0e92db522117f3c4c.jpg)
 
 　続けてもう 1 枚《物読み》を撃ってドローを伸ばし、《大霊堂の信奉者》、《電結の働き手》、《金属ガエル》と連打し、《頭蓋骨絞め》で更にアドバンテージ差をつけて行く。
 

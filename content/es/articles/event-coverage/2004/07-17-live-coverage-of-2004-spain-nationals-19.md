@@ -44,7 +44,7 @@ archive_source:
   sha256: 1cc205849c8584f8993e457876ffec64d4f2f980f863b52e1a067bc8ca5b355a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/spnat04/fm2_1.jpg)
+![](https://i.ormos.uk/de/15/de1510253fc354eb3ad87a97a1f2b939fc3b0d48b0e429867f3794a2b55b08ab.jpg)
 
 Se enfrentan en la segunda ronda un jugador habitual de Pro Tours que ha logrado buenos resultados últimamente, Javier Pérez, contra Ángel Perez, reciente TOP8 del PT San Diego. 
 
@@ -60,7 +60,7 @@ Angel pone tres anulares y Javi pone un anular, un destierro sombrio y un shatte
 
 ### Segunda partida :
 
-![Cranial Plating](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cranial+Plating)
+![Cranial Plating](https://i.ormos.uk/d5/42/d54258e9b2b7ad81222f901620a89e89c6c5349bcd4ea5e74b9bfcc311bf954a.jpg)
 
 Angel se mira detenidamente la mano, una sola tierra, pero tres artefactos de coste uno. Acaba quedandose con la mano porque puede ciclar la mitad de las cartas pero en el turno tres Angel no ha podido robar la segunda tierra y Javi le destroza con un coaccionador, un devastador, un ranácaro, un discipulo y nada más porque no le ha dado tiempo a bajarlo.
 

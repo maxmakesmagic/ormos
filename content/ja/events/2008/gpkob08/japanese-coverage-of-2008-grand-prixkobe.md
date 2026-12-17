@@ -193,7 +193,7 @@ render_recovery:
 
     *By Daisuke Kawasaki*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/R10Ikeda.jpg">&#10;        </div>&#10;        <div>&#10;          <i>初日全勝の池田</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/15/09/1509c4ebe504fe507e7d9d7da6c3915cefc618cc58f7b1a2fb6a51c74a4c0ab0.jpg">&#10;        </div>&#10;        <div>&#10;          <i>初日全勝の池田</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 「グランプリ神戸、第10ラウンドを開始してください」
 
@@ -237,7 +237,7 @@ render_recovery:
 
 池田　「激突2連続で負けたのが痛かった...どっちかでも勝ってればまだ全然勝てたのにね。《憤怒の鍛冶工》積んでて負けるとは思わなかったよ、このラインまでくると、対戦相手の運も帝王クラスやね」
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/R10Ueda.jpg">&#10;        </div>&#10;        <div>&#10;          <i>初日全勝の植田</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6b/89/6b89b5e01f32cf5a0063acacda61740dc9572395527efa43c2818242e99df9b8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>初日全勝の植田</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Game 2**
 
@@ -465,7 +465,7 @@ render_recovery:
 
     *By Daisuke Kawasaki*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/R11%20Shiozu.jpg">&#10;        </div>&#10;        <div>&#10;          <i>赤単色の塩津 龍馬</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/9e/50/9e508ce949d40b4b53311b3a17e0f5a9b0cb3cb772035e927e322918b80a48e3.jpg">&#10;        </div>&#10;        <div>&#10;          <i>赤単色の塩津 龍馬</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 構築・リミテッドを問わず数多くのトップ8経験を持つ「自称元リミテッダー」塩津 龍馬(愛知)と、「神」金子 真実(埼玉)や、「鬼神」八十岡 翔太(神奈川)を擁するIR四天王を率いる石川 錬(神奈川)による重量級な戦いを感じさせる一戦。
 
@@ -503,7 +503,7 @@ render_recovery:
 
 **Game 2** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/R11%20Ishikawa.jpg">&#10;        </div>&#10;        <div>&#10;          <i>IRこと石川 錬</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3b/6e/3b6e305161b19388ec7b9d2930eef0cce0b2c96acfdbec1c7b69152c16f8f7b5.jpg">&#10;        </div>&#10;        <div>&#10;          <i>IRこと石川 錬</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 1ターン目にいきなり赤単殺しの《ブレンタンの炉の世話人/Burrenton Forge-Tender》でゲームをスタートする石川。
 
@@ -524,7 +524,7 @@ render_recovery:
 
     *By Keita Mori*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/wotc_maki.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Wizards of the Coast社の真木 孝一郎</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/8a/a0/8aa0c1148b8f181dcb19be5b0b644a130bfb2b3aa556746cf8e6c5bc8c33b4ff.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Wizards of the Coast社の真木 孝一郎</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 かつてトーナメントプレイヤーとして名を馳せた二人の日本人がWizards of the Coast社に入社した。おそらく最近のマジック関連ニュースの話題の中でも、もっとも皆さんに関心を持っていただけるトピックではないだろうか。
 
@@ -544,7 +544,7 @@ render_recovery:
 
 **真木**　「もちろん私一人で実現できたわけではなく、時間がないなかで色々なスタッフが頑張ってくれたからなのですが、こういった仕掛けがあった方が楽しいですよね。お祭りですし。このように色々な提案していくのが私の仕事ですね。今回も反省点や改善点が色々見つかっていますので、それを次回に活かしたいと思っています。これからもマジックをよろしくお願いします！」
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/wotc_ibamoto.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Wizards of the Coast社の射場本 正巳</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/03/f3/03f3b897d612375d3ffce20f3a7c00d288679a69a8f589f90e5a8fd6e2a4fd6d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Wizards of the Coast社の射場本 正巳</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 続いて射場本氏。
 
@@ -571,7 +571,7 @@ render_recovery:
 
 **■三原 槙仁(千葉) vs. 大塚 高太郎(神奈川)** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/R13%20Ohtsuka%20Mihara.jpg">&#10;        </div>&#10;        <div>&#10;          <i>大塚 vs. 三原</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/32/c6/32c6d4d83f60baacab3915c869664f3b65c96d5fcfb6c9dab96e514ec4266b3f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>大塚 vs. 三原</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 まずは2006年世界王者の三原と、2007年世界選手権トップ4の大塚のマッチアップ。
 
@@ -623,7 +623,7 @@ render_recovery:
 
 **■中島 主税(神奈川) VS 小室 修(東京)** 
 
-![](http://www.wizards.com/sideboard/images/gpkob08/R13%20Nakajima%20Komuro.jpg)さて、隣のテーブルで、三原が大塚との対戦相性のわるさを声高に語るなか、中島と小室はお互いの対戦成績を確認する。
+![](https://i.ormos.uk/82/8a/828a1a1ee67daaebba9f1adeec8bee22e41fde722fa6d21031ed02923e511b4c.jpg)さて、隣のテーブルで、三原が大塚との対戦相性のわるさを声高に語るなか、中島と小室はお互いの対戦成績を確認する。
 
 **中島**　「あれ？もしかしたら、2-0でオレ勝ってない？」
 
@@ -702,7 +702,7 @@ render_recovery:
 
     *By Keita Mori*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/R13%20Ikeda%20Shimizu.jpg">&#10;        </div>&#10;        <div>&#10;          <i>池田 剛（右） vs. 清水 直樹</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/a2/c8/a2c8776237e20fbcc7accba9e84750692a935d7a2f28987779e1ab16067d7a0d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>池田 剛（右） vs. 清水 直樹</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 環境における先手後手の重要性を熱く語り合う二人。
 
@@ -734,7 +734,7 @@ render_recovery:
 
 **池田 1-0 清水** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/R13%20Ikeda.jpg">&#10;        </div>&#10;        <div>&#10;          <i>池田 剛は第1ゲームを見事なビートダウンとバーンで勝利した</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/05/e4/05e4e3c6ab16434c0eca64af10d58c7e4e73ea800b542a67f0a87f05988c04f8.jpg">&#10;        </div>&#10;        <div>&#10;          <i>池田 剛は第1ゲームを見事なビートダウンとバーンで勝利した</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Game 2**
 
@@ -756,7 +756,7 @@ render_recovery:
 
 **池田 1-1 清水** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/R13%20Shimizu.jpg">&#10;        </div>&#10;        <div>&#10;          <i>自分のデッキを青緑入りエレメンタルと言い張る清水 直樹</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/3a/aa/3aaa21ccafcada3bf1a70dfe722193cd51a404b26b181dbeb934fcb6e4839842.jpg">&#10;        </div>&#10;        <div>&#10;          <i>自分のデッキを青緑入りエレメンタルと言い張る清水 直樹</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Game 3**
 
@@ -787,7 +787,7 @@ render_recovery:
 
 **■長岡 崇之(京都) VS 鈴木 延佳(愛知)** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/R15Nagaoka.jpg">&#10;        </div>&#10;        <div>&#10;          <i>長岡 崇之(京都) VS 鈴木 延佳(愛知)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/bd/47/bd47de7d0e39cdc44da7a9ff264626e3895318cccd317ab5a173c656c5559720.jpg">&#10;        </div>&#10;        <div>&#10;          <i>長岡 崇之(京都) VS 鈴木 延佳(愛知)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 マッチの準備をしている最中に、後ろで観戦していた信下 淳(岐阜)が声をかけてくる。
 
@@ -813,7 +813,7 @@ render_recovery:
 
 **■棚橋 雅康(新潟) VS 小室 修(東京)** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/R15Tanahashi.jpg">&#10;        </div>&#10;        <div>&#10;          <i>棚橋 雅康(新潟) VS 小室 修(東京)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/82/0c/820ca83e2e8790947b9941e302a3c592f5009caf3a86535970f1372579a5d46e.jpg">&#10;        </div>&#10;        <div>&#10;          <i>棚橋 雅康(新潟) VS 小室 修(東京)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 そう、この環境は、不思議と土地事故とブン回りで決着がつくゲームが多いのだ。
 
@@ -825,7 +825,7 @@ render_recovery:
 
 **■長島 誠(山梨)　vs　栗原 伸豪(東京)** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/R15Nagashima.jpg">&#10;        </div>&#10;        <div>&#10;          <i>長島 誠(山梨)　vs　栗原 伸豪(東京)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/2d/99/2d995c87c7cfe0f0016797b02a149e78394ae5a4b818cb09878dcd6c16c06c8d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>長島 誠(山梨)　vs　栗原 伸豪(東京)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 破竹の進撃を繰り広げていた栗原も、気づけば勢いを失ってこの順位。
 
@@ -865,7 +865,7 @@ render_recovery:
 
 **■竹林 友(大阪) VS 清水 直樹(東京)** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/R15Shimizu.jpg">&#10;        </div>&#10;        <div>&#10;          <i>竹林 友(大阪) VS 清水 直樹(東京)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/16/45/164596754edeb1e0290d351c6353fc786f4c6c18a90ea1ab7eaf4b8113ca37d9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>竹林 友(大阪) VS 清水 直樹(東京)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 最後に取り上げるこの清水と竹林のエレメンタルとフェアリーの対戦も、またGame 1とGame 2ともに、事故によって、お互いが星を分け合うゲームだった。
 
@@ -886,7 +886,7 @@ render_recovery:
 
     *By Daisuke Kawasaki*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/QF%20Ikeda.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shop Fireball総帥、池田 剛</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/8a/41/8a415fb803b25a44a868c999b347517dd14eaee72290b3753e2166de43873334.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Shop Fireball総帥、池田 剛</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 この神戸の地での対戦を記すときに、日本のトーナメントマジックの歴史について触れる機会が多かったと思う。
 
@@ -940,7 +940,7 @@ render_recovery:
 
 **池田　1-1　棚橋** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/QF%20Tanahashi.jpg">&#10;        </div>&#10;        <div>&#10;          <i>棚橋 雅康</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/76/bf/76bfa576662411756e208ce42756dcd68ca3905446eb1c2648657660619ca1a1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>棚橋 雅康</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Game 3**
 
@@ -983,7 +983,7 @@ render_recovery:
 
     *By Daisuke Kawasaki*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/SF%20Tanahashi.jpg">&#10;        </div>&#10;        <div>&#10;          <i>新潟組の対決、まずは棚橋 雅康</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7c/98/7c982a6d452521a42b3d6f3210bfaac4b5abf709e076ea8c240668256b295ed9.jpg">&#10;        </div>&#10;        <div>&#10;          <i>新潟組の対決、まずは棚橋 雅康</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **棚橋**　「僕と高橋、同郷なんですよ。なんか、因縁めいてません？」
 
@@ -1045,7 +1045,7 @@ render_recovery:
 
 ひとつのデックを使い続けてきた人間が、そのデックのポテンシャルを最大限に引き出せるということは、歴史が証明してきている。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/SF%20Takahashi.jpg">&#10;        </div>&#10;        <div>&#10;          <i>新潟組の対決、今は東京在住の高橋 優太</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/9f/db/9fdb9a9fd55cb2ef7f35ec41aaf14647655f1ca2d655bd7b3033d34ddb4a458a.jpg">&#10;        </div>&#10;        <div>&#10;          <i>新潟組の対決、今は東京在住の高橋 優太</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Game 2**
 
@@ -1098,7 +1098,7 @@ render_recovery:
 
     *By Masashiro Kuroda*
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/Final_Match.jpg">&#10;        </div>&#10;        <div>&#10;          <i>決勝 : 高橋 優太（東京） vs. 高木 隆之（千葉）</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4e/a4/4ea46f61f555102ff0e9549acd330d9b8ed26d0907ad34c8c5ed75ed3dca6e2c.jpg">&#10;        </div>&#10;        <div>&#10;          <i>決勝 : 高橋 優太（東京） vs. 高木 隆之（千葉）</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 最強の座を争うのはフェアリーとドラン。
 
@@ -1131,7 +1131,7 @@ render_recovery:
 
 高木は《雲打ち/Cloudthresher》3枚、《外身の交換/Crib Swap》2枚、《薄れ馬/Wispmare》2枚を投入し、《叫び大口》1枚、《不敬の命令/Profane Command》3枚、《ツリーフォークの先触れ/Treefolk Harbinger》1枚、《包囲の搭、ドラン》1枚、《カメレオンの巨像》1枚をサイドアウト。
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/Final_Takahashi.jpg">&#10;        </div>&#10;        <div>&#10;          <i>高橋 優太はグランプリ二大会連続連続優勝という快挙へと挑む</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/c3/f8/c3f8ed53b2ab62f9bc4ade5e51893787421b53ce0b90615b1f095672fd8a2ec3.jpg">&#10;        </div>&#10;        <div>&#10;          <i>高橋 優太はグランプリ二大会連続連続優勝という快挙へと挑む</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Game 2**
 
@@ -1168,7 +1168,7 @@ render_recovery:
 
 **高橋　1-1　高木** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/Final_Takagi.jpg">&#10;        </div>&#10;        <div>&#10;          <i>高木 隆之は思わず天を仰ぐ。</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7c/57/7c570804a91547148197efe8ea4bbbe571868cab7f4a0bc1149f28e34f0da94f.jpg">&#10;        </div>&#10;        <div>&#10;          <i>高木 隆之は思わず天を仰ぐ。</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 **Game　3**
 
@@ -1185,7 +1185,7 @@ render_recovery:
 
 そして、女王が光臨した。
 
-![](http://www.wizards.com/sideboard/images/gpkob08/Shake.jpg) 
+![](https://i.ormos.uk/b5/19/b51942673b91e3f093ffa5ec06e9aa733c2f3d8f8f050661620357c95ef016ae.jpg) 
 
 高木には初手から抱えていた《炎渦竜巻》があるため、《雲打ち》か2枚目の《炎渦竜巻》を引ければ大逆転もありえたが...願いはかなわず。  
  高橋は最後のターンにオーバーキル気味の《霧縛りの徒党》を引きあて、その力を十二分に見せ付けたのであった。
@@ -1204,7 +1204,7 @@ render_recovery:
 
 *－ライフが７のあの場で、《苦花》を出さずに《誘惑蒔き》を立ててエンドし、《レンの地の克服者》を《ドラン》で、《萎れ葉の騎兵》を《誘惑蒔き》でブロックします。《萎れ葉の騎兵》に《名も無き転置》を打てば6/1になりますから一方的に《誘惑蒔き》が勝ち、場をリセットして《妖精の女王、ウーナ》を引くまでこらえることができたと思います－* 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpkob08/OurLegendaryChampion.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Grandprix Kobe 2008 Champion !</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/4c/85/4c857ae257a0acce2b16b2a38c0cb95d6b2b3a30319027bdeab12e2dbb3ca363.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Grandprix Kobe 2008 Champion !</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 800人超の大会を制した直後に、これだけの検討ができる。  
  彼がグランプリ連覇という大偉業をなしとげたのも、なんら不思議はない。

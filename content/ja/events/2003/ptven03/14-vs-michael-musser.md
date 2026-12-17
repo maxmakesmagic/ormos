@@ -343,7 +343,7 @@ render_recovery:
 ---
 構築のスペシャリスト、三津家和彦。コツコツと勝ち星を積み重ねてきた彼も、気がついてみれば勝ち点28pts。上位のID状況次第だが、決勝ラウンド進出の可能性を秘めたポジションまで勝ち上がっているのである。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptven03/a819.jpg"><br><i>日本王者、三津家和彦</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/52/14/521451a4521a0d2ce3cf5e749932b743d8b91f5425d6af0d41787f38ef5ecc1c.jpg"><br><i>日本王者、三津家和彦</i></td></tr></tbody></table>
 
 ここでマッチアップされたのは緑白デッキをプレイするMusser。正直なところ、対戦候補の中ではもっとも扱いやすい相手とめぐりあったと言っても過言ではないだろう。
 

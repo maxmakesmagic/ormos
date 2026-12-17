@@ -189,7 +189,7 @@ render_recovery:
   - Mistform Mask
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gputs02/965.jpg">&#10;        <i>大磯正嗣</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/0f/cc/0fccb76ba911a76879df071273b1cc9a4dd418766167a399470d0052d3e875ce.jpg">&#10;        <i>大磯正嗣</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 ともに初日を全勝で折り返した両者。
 
@@ -227,7 +227,7 @@ render_recovery:
 
 ### Game 3
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/sideboard/images/gputs02/966.jpg">&#10;        <i>野村英司</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/5c/c0/5cc03196226a180370971604c987da6287d1ed131e10abf501b05e0fc18d8f62.jpg">&#10;        <i>野村英司</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 野村は先手3ターン目に《首を狩る者/Headhunter》を裏向きで展開。手の中では《金切り声のノスリ》と《悪辣な精霊シルヴォス》が爪を研ぐ。
 

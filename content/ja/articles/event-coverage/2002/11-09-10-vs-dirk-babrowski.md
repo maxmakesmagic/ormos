@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a490.jpg)*Babrowski vs. 石田*　9戦終えて6勝2敗1分け。いわゆる崖っぷちラインで因縁の対決が実現した。石田格とDirk Babrowski･･･すなわちPanzer HunterとPhoenix Foundationである。
+![](https://i.ormos.uk/38/95/38954e21f00ec1ac349676191de0166b48bcbdd9648d62af683b0b9caf8a8c98.jpg)*Babrowski vs. 石田*　9戦終えて6勝2敗1分け。いわゆる崖っぷちラインで因縁の対決が実現した。石田格とDirk Babrowski･･･すなわちPanzer HunterとPhoenix Foundationである。
 
 　しかも、昨シーズンの[Masters大阪の決勝戦](https://web.archive.org/web/20021109000000/http://archive.wizards.com/default.asp?x=sideboard/events/mastersosa02/finals,,ja)において、石田とBabrowskiはスコアカウント1-1という状態での優勝決定戦を戦った間柄である。そして、Dirk Babrowskiが石田を撃破し･･･タイトルをドイツに持ち帰っている。
 
@@ -75,7 +75,7 @@ render_recovery:
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a492.jpg)*石田格 from Panzer Hunter*　基本的にBabrowskiとしてはゲームを長引かせるわけにはいかない。一方の石田は盤面をなんとかコントロールしたい。ちなみに、昨日の最終戦でチームメイトのBuddeがBen Rubinに敗れ去ってしまっているのだが、そのRubinのデッキも《サイカトグ/[Psychatog](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)》だったのだ。
+![](https://i.ormos.uk/ee/11/ee116607b706ca8fe4deb5a8d4f485f35b31cd78928be0db7dcb0bf04145f4d6.jpg)*石田格 from Panzer Hunter*　基本的にBabrowskiとしてはゲームを長引かせるわけにはいかない。一方の石田は盤面をなんとかコントロールしたい。ちなみに、昨日の最終戦でチームメイトのBuddeがBen Rubinに敗れ去ってしまっているのだが、そのRubinのデッキも《サイカトグ/[Psychatog](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)》だったのだ。
 
 　先攻の石田。彼は順調に2枚の《サファイアの大メダル/[Sapphire Medallion](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sapphire+Medallion)》を展開し、《催眠の悪鬼/Mesmeric Fiend》によって《蓄積した知識/[Accumulated Knowledge](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge)》を奪われてしまうものの、高速でのファッティ・リアニメイトという最悪の事態を回避していた。
 
@@ -95,7 +95,7 @@ render_recovery:
 
 　ワンマリガンでゲームをスタートさせたDirk Babrowski。セット《地底の大河/[Underground River](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underground+River)》から石田のエンドステップに《渦巻く知識/[Brainstorm](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)》をプレイした。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pthou02/a491.jpg)*Babrowski from Phoenix Foundation*ちなみに、実はこのスペルが《魔力の乱れ/[Force Spike](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike)》されてしまっていたとしたら･･･Babrowskiはこの段階でゲームの敗北が濃厚だったはずだ。そう、めくりだされた最後の一枚まで2枚目のランドがなかったのである。
+![](https://i.ormos.uk/08/5d/085d464cba101a5eeb456bb36d1892176c07723086ec70a23408d347f0028794.jpg)*Babrowski from Phoenix Foundation*ちなみに、実はこのスペルが《魔力の乱れ/[Force Spike](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike)》されてしまっていたとしたら･･･Babrowskiはこの段階でゲームの敗北が濃厚だったはずだ。そう、めくりだされた最後の一枚まで2枚目のランドがなかったのである。
 
 　ともかく、ここで2枚目のランドを手に入れたBabrowskiは《催眠の悪鬼/[Mesmeric Fiend](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Fiend)》をファーストアクションに選択した。石田のハンドのスペルは《サファイアの大メダル/[Sapphire Medallion](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sapphire+Medallion)》、《直観/[Intuition](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition)》、《悪魔の布告/[Diabolic Edict](https://web.archive.org/web/20021109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Edict)》という内容で、ここでBabrowskiは《布告》を選択したのだった。
 

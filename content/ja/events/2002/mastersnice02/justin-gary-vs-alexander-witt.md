@@ -45,7 +45,7 @@ archive_source:
   sha256: 6c95974f1471c299ad43349d0bb902f8454188c53086ee22866792dfc4ab6e7a
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/mastersnice02/a252.jpg) ニースマスターズ決勝はともにマスターズ初参加となるプレイヤー同士の対決だ。
+![](https://i.ormos.uk/c6/39/c639c208e6fed3eb2b4ad82972db8674b7e2064f047d2928dfd443f405f95c6e.jpg) ニースマスターズ決勝はともにマスターズ初参加となるプレイヤー同士の対決だ。
 
 YMG の Justin Gary は、チームプロツアーニューヨークで Illuminati （ Alex Shvartsman 、 Zvi Mowshowitz ）でのベスト 4 入賞、さらに大阪での活躍により得たプロポイントでのマスターズ出場である。
 
@@ -61,7 +61,7 @@ Gary はカウンターオースで、現在のエクステンデッドのメタ
 
 **Game 1**
 
-![](http://www.wizards.com/sideboard/images/mastersnice02/a249.jpg) 互いに《渦巻く知識/Brainstorm》で手札を整頓していく立ち上がり。
+![](https://i.ormos.uk/5a/08/5a087c97395e40a18d66f88416c71e83665e70cd56ece5bb5d3379359e63ae3c.jpg) 互いに《渦巻く知識/Brainstorm》で手札を整頓していく立ち上がり。
 
 まずは Witt が《翻弄する魔道士/Meddling Mage》（《ドルイドの誓い/Oath of Druids》を禁止）で仕掛ける。
 
@@ -141,7 +141,7 @@ Gary 「白マナはどこだ？」
 
 **Game 3**
 
-![](http://www.wizards.com/sideboard/images/mastersnice02/a259.jpg)
+![](https://i.ormos.uk/66/1c/661c5e345323a4db48b24fdf2d6ce82d0c5b5936f9c8a89430641a720f0c29b1.jpg)
 
 2 戦目のように手札が悪く《ドルイドの誓い/Oath of Druids》《火薬樽/Powder Keg》のどちらも引いていない Gary は、開始早々の《熊人間/Werebear》を《Force of Will》（《変異種/Morphling》をリムーブ）するスタート。
 
@@ -163,7 +163,7 @@ Gary 「白マナはどこだ？」
 
 待ってましたとばかり《剣を鋤に/Swords to Ploshares》を撃つが、これは《撃退/Foil》で防がれてしまい、またもや追い詰められる Gary 。
 
-![](http://www.wizards.com/sideboard/images/mastersnice02/a260.jpg)この瀬戸際で Gary はまたも《剣を鋤に/Swords to Ploshares》をトップデッキした！  
+![](https://i.ormos.uk/74/69/7469d98004e209e856a7c431d38794b415a9210092e2f9de7f0718467d92cf4a.jpg)この瀬戸際で Gary はまたも《剣を鋤に/Swords to Ploshares》をトップデッキした！  
   
  だが抵抗できたのもここまで。  
  さすがに《冬の宝珠/Winter Orb》が出ている状況で手札が無ければどうしようもない。

@@ -83,7 +83,7 @@ Nathon a un problème mineur avec ses plastiques, et ensuite il conte mal ses ca
 
 Nathon joue un Chainer's Edict sur rien, qui lui permet de jouer Skeletal Scrying pour un. Guillaume manque de land, il Diabolic Tutor pour un swamp au tour Quatre pour accompagner son Cabal Coffers. Daoust fera lui aussi un Edict pour donner un boni à son propre Scrying. Braymore aura la première grosse carte : une Mirari.
 
-![](http://www.wizards.com/sideboard/images/natcan03/a899.jpg)
+![](https://i.ormos.uk/14/61/1461fa40796d553ceb955717b7ed1c6f03b15b50e20494249c3dcf6f755af212.jpg)
 
 Daoust utilise un deuxième Tutor pour trouver Mind Sludge, mais Braymore l'enlève avec Duress. Nathon tente un Haunting Echoes et Guillaume le neutralise avec Scrying pour 6. Cependant, ce Scrying rabaisse beaucoup ses points de vie, et un CorruptMirari le finira deux tours plus tard.
 
@@ -95,7 +95,7 @@ Pendant que Guillaume joue que des lands, Nathon cherche Undead Gladiator avec D
 
 ### Troisième Partie
 
-![](http://www.wizards.com/sideboard/images/natcan03/a900.jpg)
+![](https://i.ormos.uk/78/d2/78d2aa63deae4cb87eef12e6b183124c74e9700522459e4f2fb3a35c75d751e4.jpg)
 
 Guillaume et Nathon gardent toutes les deux des mains d'ouverture des 6 land, Corrupt. Guillaume agit en premier avec un Tainted Pact, pour Diabolic Tutor, pour Persecute. Persecute lui révèle 6 land et Corrupt.
 

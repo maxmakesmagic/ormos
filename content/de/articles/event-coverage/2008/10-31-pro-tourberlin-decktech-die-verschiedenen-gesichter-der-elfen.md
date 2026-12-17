@@ -68,7 +68,7 @@ In dieselbe Kerbe schlägt [Cloudstone Curio](https://web.archive.org/web/200810
 
  
 
-![Cloudstone Curio](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudstone+Curio)
+![Cloudstone Curio](https://i.ormos.uk/f8/69/f869a8798bbec894e20c357dff89fca4e6fae2122d2cb6d0608df428b0bb1519.jpg)
 
 ![Elvish Visionary](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Visionary)
 

@@ -48,7 +48,7 @@ render_recovery: []
 
 　君なら何を取る？
 
-![Catapult Squad](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Catapult+Squad)
+![Catapult Squad](https://i.ormos.uk/ac/56/ac56f264a892df7f231dd1577263eb7527c48388f4a42423e2d8536e2f2c4f94.jpg)
 
 　《残酷な蘇生/[Cruel Revival](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival)》  
  　《沈黙の死霊/[Silent Specter](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Specter)》  

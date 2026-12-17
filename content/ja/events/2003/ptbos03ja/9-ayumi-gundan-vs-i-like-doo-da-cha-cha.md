@@ -297,7 +297,7 @@ A 藤田　修　vs. Terry tsang
  B 東野　将幸 vs. Jason Adams  
  C 長岡　教祖 vs. Michael Guarney
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a845.jpg)まだまだ日曜を狙える位置でラウンド9を迎えた（日高）あゆみ軍団。  
+![](https://i.ormos.uk/cb/30/cb3096341b35b065496a905f9ed804c625d93c30b367fda12e6bb7d6e8f58405.jpg)まだまだ日曜を狙える位置でラウンド9を迎えた（日高）あゆみ軍団。  
  ここを勝って日曜に王手をかけられるか？ 今回も縁起を担いで長岡を中心にレポートを。
 
 **Drafting** 
@@ -317,7 +317,7 @@ mikeの初手が《切り刻まれた軍勢/Severed Legion》、長岡の初手�
 
 Mike先攻ではじまったものの長岡が２ターン目に《墓所スリヴァー/Crypt Sliver》召喚と先手を打ってはじまった。mikeは３ターン目に《切り刻まれた軍勢/Severed Legion》と召喚し、返す長岡も《煙吐く発動者/Smokespew Invoker》を出して応戦する。
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a846.jpg)
+![](https://i.ormos.uk/32/58/325821a8f6c84dfffe9c0a3588492b8997d8dcb9bbcb1f2797b03e8ce38ec032.jpg)
 
 しかし、４ターン目にmikeは《ダールのとげ刺し/Daru Stinger》を召喚することに成功、しかも増幅２のために見せたカードに《熟達の刃の精鋭/Deftblade Elite》が含まれていたのである。
 
@@ -343,7 +343,7 @@ Mike先攻ではじまったものの長岡が２ターン目に《墓所スリ�
 
 ４ターン目のmikeは《鞭草の絡め手/Whipgrass Entangler》を召喚とちょっと地味めなのに対し、長岡は何とか攻撃を止めようと《慧眼のエイヴン/Keeneye Aven》を召喚した。
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a843.jpg)
+![](https://i.ormos.uk/a8/e4/a8e4231f7e575045acc7d669df7273c602494fd3ca1398e4404785f6518b5217.jpg)
 
 がmikeは次ターン《変異/Morph》《鞭草の絡め手/Whipgrass Entangler》で攻撃、長岡はおおいに悩んで結局《鞭草の絡め手/Whipgrass Entangler》の方を《慧眼のエイヴン/Keeneye Aven》でブロックする。Mikeは更に《変異/Morph》を自陣に加えエンド、長岡は《金切り声のノスリ/Screeching Buzzard》を戦線に加える。
 

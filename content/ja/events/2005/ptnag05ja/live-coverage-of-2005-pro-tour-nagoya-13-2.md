@@ -287,7 +287,7 @@ render_recovery:
 ---
 どこかで見た光景。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm8_3.jpg">&#10;      <i>プロツアーシアトル王者、チームVon Dutchのイェルガー・ヴィーガーズマ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/d2/e0/d2e01bdeec1942d27b50a9bb0931f4907030f2f08ed7d129a08caa386f7b385c.jpg">&#10;      <i>プロツアーシアトル王者、チームVon Dutchのイェルガー・ヴィーガーズマ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 あの歓喜の神戸から、まだ1年も経っていない。その再現に向け走る黒田が相対するは、神戸2日目の緒戦と同じ**Jelger Wiegersma**。オランダの強豪プレイヤーである。
 
@@ -343,7 +343,7 @@ Wiegersma先攻、すぐさまキープの宣言を。
 適度に《呪われた浪人》をパンプアップして先制攻撃ダメージをやり過ごしたWiegersmaは、黒田をちらりと見やるともう一つ起動し、6/6に。残るマナは赤、黒だ。  
  《空民の雨刻み/Soratami Rainshaper》に1点、《狐の刃遣い/Kitsune Blademaster》に5点のダメージが割り振られるのを見届けると、黒田は落ち着いて最も効果的な対処を考え、《蝋燭の輝き/Candles' Glow》(→《狐の刃遣い/Kitsune Blademaster》)に連繋で《祝福の息吹/Blessed Breath》(→《空民の雨刻み/Soratami Rainshaper》)。落ち着いた切り返しで優位を保つ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptnag05/jfm8_4.jpg">&#10;      <i>プロツアー神戸王者、黒田 正城</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/8e/b3/8eb344f11282ce90df98d1bef2c6fb54183a83ef1ae9c2188d59a2b838b937cb.jpg">&#10;      <i>プロツアー神戸王者、黒田 正城</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 脅威が去ればあとは黒田の時間だ。《粗暴な詐欺師/Brutal Deceiver》でライブラリを確認するくらいしかすることのないWiegersmaに対し、2体に増えた《空民の雨刻み/Soratami Rainshaper》が文字通りクロックを刻んでくれる。
 

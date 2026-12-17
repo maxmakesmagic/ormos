@@ -39,7 +39,7 @@ render_recovery: []
 ---
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a848.jpg)
+![](https://i.ormos.uk/ef/7d/ef7ddc1c658d40c255de93882eac80543538bc907e25d0f5c8ddd709fe5c4376.jpg)
 
 　Maher 先攻でスタート。だが Maher の初手には土地が１枚しかなく、マリガンスタート。しかもマリガンごの手札にも土地が1枚しかない。さすがにダブルマリガンするわけにもいかず、 Maher は仕方なくスタート。案の定それからしばらく Maher は土地を引かず、ほとんどクリーチャーを展開できない。その一方 Fuller のほうは明らかに土地を引きすぎ。《飛びかかる虎/Springing Tiger》を4ターン目に出すまで何もできず、また《飛びかかる虎》を出してからもしばらく何もできない。両者ともにあまり満足できない立ち上がりである。  
  　その後しばらくは、お互いが召還した中堅どころのクリーチャーどうしでチョコチョコ殴りあうも、そんなに激しい動きは見せない。だが、Maher がスレッショルドに達したあたりから状況が動き始める。 Maher の《カーターの願望/Kirtar's Desire》をつけられた Fuller のクリーチャーがブロックに参加できなくなり、 Maher の攻撃が本格的になってきたのだ。だが、やや遅れながらも Fuller もスレッショルドに達し、《クローサの報復者/Krosan Avenger》が猛攻を開始する。スレッショルドさえしていなければ、適当なクリーチャーで相打ちをとれるのだが、スレッショルドしてしまったため再生されてしまう。相打ちすらとれないのだ。  
@@ -49,7 +49,7 @@ Fuller 1 - 0 Maher
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a844.jpg)
+![](https://i.ormos.uk/5c/1d/5c1d897c831b54dcaf5b3eecb0193fb0dbd3431dd7739f994ba992f22dde6e43.jpg)
 
 　一戦目とは違い、どちらも2ターン目からクリーチャーを召還する、アグレッシブな展開。特に Maher は《獣群の呼び声/Call of the Herd》で3ターン目に3/3のクリーチャーを召還するという(厳密には召還ではないが）理想的な展開を見せる。一方 Maher も2、3ターン目によどみなくクリーチャーを召還。さらに Fuller の象トークンを《カーターの願望》で無力化し、状況を五分にする。  
  　だが、ゲームが進むにつれジリジリと均衡が崩れはじめる。一戦目と同じく Fuller が《セファリッドの物あさり》を引当て、それを使ってドローを進める。さらにそれと平行してブロックされない《縄抜け名人/Escape Artist》でチクチクと Maher のライフを削っていく。ゲーム全体の流れは徐々に Fuller のほうに向かっていった。  
@@ -61,7 +61,7 @@ Maher 1 - 1 Fuller
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mastersnor01/a841.jpg)
+![](https://i.ormos.uk/9a/6f/9a6ff76061de29ecb69fb1b90dcda8799b71581fe3bf749a7667e99fad1de98c.jpg)
 
 　Fuller はマリガンスタートだが、今回も早い段階から《獣群の呼び声》を使うことができ、かなりいい感じで立ち上がる。一方の Maher もやや遅れながらも、《エイヴンの群れ》、《むら気な天使》などの強力な航空戦力をもって、場の制圧を図る。Fuller の地上クリーチャーと、Maher の飛行クリーチャーとの、軸をずらした殴り合いが繰り広げられる。  
  　今までの2ゲームではこういう展開になると明らかに Fuller の引きが Maher のそれを上回っていたのだが、土壇場の3ゲームめだけは違った。リーチャーを次々と補充しながら、なおかつ《中略/Syncopate》を手札に抱え、Fuller の動きに備える。結局 Maher の《むら気の天使》を始めとするクリーチャー群が場を支配し続け、最終戦は危なげなく Maher が勝利。見事に準決勝進出を決めた。

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/930.JPG)
+![](https://i.ormos.uk/36/9e/369eb6d1f6e4eedbe119c4cb0db9505531f8bdb6e3f95d8dc16b012d384b5a99.jpg)
 
 　新進気鋭の八王子グループの中核である荒堀和明と、名古屋の古豪足立崇嗣の対戦。  
  　ほぼオリジナルの青黒 Zombie と、直前の GP ラスベガスで一台旋風を巻き起こした Wild Zombie の《 Zombie Infestation / ゾンビの横行 》を中核とした Zombie Deck 同士の対決だ。
@@ -77,7 +77,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/929.JPG)
+![](https://i.ormos.uk/44/d1/44d1f8d098558de587a13a97c5c712ab9b118b262ef9231c6ee66800eba51117.jpg)
 
 　足立は何度除去しても出てくるため効果が薄い《 Firestorm / 炎の嵐 》等の除去スペルを抜き《 Ebony Charm / 黒檀の魔除け 》を入れ荒堀は同じタイプのデッキには効果が薄い《 Winter Orb / 冬の宝珠 》を抜いた。
 

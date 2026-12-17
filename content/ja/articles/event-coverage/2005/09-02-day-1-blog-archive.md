@@ -95,7 +95,7 @@ render_recovery:
 
 ## BLOG
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jb_fujiken.jpg)*ただ一人の「十年選手」藤田 憲一*
+![](https://i.ormos.uk/e3/6a/e36add429d20503b1b11ff58e9bc0b82dc1da943129a42e91f59b56b3f41e707.jpg)*ただ一人の「十年選手」藤田 憲一*
 
 マジック生誕から12年の月日が流れ、日本選手権もついに10大会目を迎えることとなった。そして、ひしめきあうヒトゴミの中に、ただ一人だけ、すべての選手権大会を踏みしめてきたという鉄人の姿がある。たった一人の生き残りだ。
 
@@ -109,7 +109,7 @@ render_recovery:
 
 「今年のスタンダードのデッキは、第9版のリストを見たときから心に決めてたよ。もちろん、アレを使うさ。」
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jb_99jteam.jpg)*藤田は1999年の日本代表選手である*
+![](https://i.ormos.uk/db/bf/dbbf9be22515583a26b13087fec1dae1f1c0038a788df00bc14ff0bf224a616f.jpg)*藤田は1999年の日本代表選手である*
 
 多くの人が知るように、藤田は名うての黒使いだ。つまり、彼のスタンダードデッキはそういうことなのだろう。日本代表メンバーに輝いた1999年日本選手権も、彼は黒い《繰り返す悪夢/[Recurring Nightmare](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare)》デッキだった。それに、いつだって彼のコラムでは手札破壊魔法の魅力について言及されてきた。
 
@@ -127,7 +127,7 @@ render_recovery:
 
 ジグザグフォーマットで争われるこの日本選手権、緒戦から黒田 正城（大阪）と小室 修（東京）によるプロツアーチャンピオン対決がフューチャーマッチとして実現するなど、いきなりのアクセル全開といった様相である。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jb_b2.jpg)*津村 'International Boy' 健志*
+![](https://i.ormos.uk/9c/30/9c30e1781b2f163eb5ee79fb01d492b83cf2e3a1f35c108ef543838a129a5041.jpg)*津村 'International Boy' 健志*
 
 そんな中、津村 健志（広島）はわずか10分足らずで最初の白星をあげた。今大会では相棒の大礒 正嗣（広島）が森 勝洋（東京）のデッキをプレイする中、津村がこの選手権でセレクトしたのは藤田 剛史（大阪）によるデッキである。
 
@@ -169,7 +169,7 @@ render_recovery:
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jp_d1pod4.jpg)*第1ドラフトの4番卓より*
+![](https://i.ormos.uk/30/42/30427ab34cccbd4567c0aa074e969718c6a97268f24d0ac2b516134d00dc561e.jpg)*第1ドラフトの4番卓より*
 
 今大会の金曜日でのドラフトについては、このBlogでは4番卓（=Pod）に焦点をあててお伝えする。ドラフトというのは8人のプレイヤーが揃ってこそのものであり、出来るだけ読者の皆さんにその詳細が伝わるように努力してみよう。
 
@@ -208,7 +208,7 @@ Seat 1： 射場本 正巳 （プロツアーベスト4入賞経験者）
 
 *by Keita Mori*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jb_p1.jpg)*日本初のプロツアー・チャンピオンである黒田 正城を支えているのは、愛する家族たちだ。* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jb_p2.jpg)*横浜在住の真貝 さら。彼女は見事に前日直前予選を勝ち抜き、赤単色デッキで日本選手権に出場した。今大会出場選手における紅一点。*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jb_p3.jpg)*今大会のヘッドジャッジをつとめる宮坂 健（レベル3）。プレミアイベントの主催として関東の、日本のマジックを支えてきた功労者だ。*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jb_p4.jpg)*販売ブースでは伝説の「ブルーハリケーン」や「β版のブースターパック」、さらには「パワーナイン」たちが陳列されている。すべて売り物！*![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jb_p5.jpg)*記念すべき第10回日本選手権。参加者総数は184名。*  
+![](https://i.ormos.uk/ff/3b/ff3bce7dced521f3f6d0d8434ea52750df470f9a3756074f0d040f6d91abf496.jpg)*日本初のプロツアー・チャンピオンである黒田 正城を支えているのは、愛する家族たちだ。* ![](https://i.ormos.uk/8a/ff/8aff553d262c09369af9f6c5425278c13674b0d9b96035a1d2e7eb0166b36035.jpg)*横浜在住の真貝 さら。彼女は見事に前日直前予選を勝ち抜き、赤単色デッキで日本選手権に出場した。今大会出場選手における紅一点。*![](https://i.ormos.uk/1f/e4/1fe4d726d2f8ff707a3dd3878f7cba1615757eab81ba7b03095c6540533fa9ff.jpg)*今大会のヘッドジャッジをつとめる宮坂 健（レベル3）。プレミアイベントの主催として関東の、日本のマジックを支えてきた功労者だ。*![](https://i.ormos.uk/cf/3e/cf3e320c1287335c9d465930e77f206322b4f54d04a4369cf0af13672f11f7ed.jpg)*販売ブースでは伝説の「ブルーハリケーン」や「β版のブースターパック」、さらには「パワーナイン」たちが陳列されている。すべて売り物！*![](https://i.ormos.uk/fb/a5/fba559f4140bb515834b721ad7afd5ab98f271e3f0dfa62b4b98a6776f86e63c.jpg)*記念すべき第10回日本選手権。参加者総数は184名。*  
 
 ## Friday, September 2: 3:30 pm - 第1ドラフト4番卓の考察、その参
 
@@ -281,7 +281,7 @@ Seat 1： 射場本 正巳 （プロツアーベスト4入賞経験者）
 
 ところで、初手《伝承の語り部/[Teller of Tales](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales)》→2手目《桜族の長老/[Sakura-Tribe Elder](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)》→3手目《霜投げ/[Frostwielder](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostwielder)》と取っていた射場本が、4手目の《小走りの死神/[Scuttling Death](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scuttling+Death)》に手をだしている。しかし、これは射場本的に言うとヘイトでも偏向でもなんでもないそうだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/j_ibamoto.jpg)*第1ドラフトの4番卓より射場本 正巳（左）と阪上 靖久*
+![](https://i.ormos.uk/ce/1a/ce1ae548e5408298e31e134a760aaaa5b7749f82bb23197c5b791f9c72a27a2e.jpg)*第1ドラフトの4番卓より射場本 正巳（左）と阪上 靖久*
 
 「緑系なら4色くらいは想定内だし、タッチで死神つよいしね」
 
@@ -377,7 +377,7 @@ Seat 1： 射場本 正巳 （プロツアーベスト4入賞経験者）
 
 *by Daisuke Kawasaki* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/j_p4saito.jpg)*第1ドラフトの4番卓より高木（左）と斉藤*
+![](https://i.ormos.uk/e0/c6/e0c60b58e889b909cb6c36887e423fffbcd85e67d7ead83f46fe40f99e72e62c.jpg)*第1ドラフトの4番卓より高木（左）と斉藤*
 
 ■高木 仁編
 
@@ -594,7 +594,7 @@ Seat 1： 射場本 正巳 （プロツアーベスト4入賞経験者）
 
 *by Yusuke Yoshikawa* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/j_p4maki.jpg)*第1ドラフトの4番卓より真木（左）と小沢*
+![](https://i.ormos.uk/52/4a/524a069076b17d8db7b0c5e6ea5303c627099d0b89fe10bf1e11eea8ab95c321.jpg)*第1ドラフトの4番卓より真木（左）と小沢*
 
 一連のドラフト考察記事の続き。
 
@@ -757,7 +757,7 @@ Seat 1： 射場本 正巳 （プロツアーベスト4入賞経験者）
 
 *by Yukio Kozakai* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat05/jp4_asahara.jpg)*第1ドラフトの4番卓より浅原（左）と有田*
+![](https://i.ormos.uk/6e/7a/6e7ac8034f04847790f16f283187e2edded8222bf18b1bcfdf06ae9156915902.jpg)*第1ドラフトの4番卓より浅原（左）と有田*
 
 第1ドラフトの4番ポッドは、いわゆる「会場全体でもっとも濃い」という理由でフィーチャーが決まった。その中で、3番4番に指定された浅原 晃（神奈川）と有田 隆一（千葉）のピックと、今回は新たな試みとして、ドラフトしたその後も追いかけたドキュメント形式でお届けしよう。
 

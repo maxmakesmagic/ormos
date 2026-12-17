@@ -87,7 +87,7 @@ Karstenのデッキは青黒タッチ赤で、森勝洋のデッキは青黒タ�
 
 モリカツは独特の口調や行動で、相手を自分の世界に取り込み、「モリカツワールド」という世界に引き込み、森勝洋の手のひらの上でプレイさせられるという状態があるのだが、Karstenは既に「モリカツワールド」に取りこまれているようにも感じられる。
 
-![Induce Paranoia](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Induce+Paranoia)
+![Induce Paranoia](https://i.ormos.uk/34/ac/34ac6ca141eef6b7e3862c5d243fbd31946aeadc8d9f3c9ede3b765fcbbc75f9.jpg)
 
 《妄想の誘導/[Induce Paranoia](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Induce+Paranoia)》を持つ森は一瞬考えた上で、《ヴィダルケンの幻惑者/[Vedalken Entrancer](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Entrancer)》をキャスト。Karstenは《天上の案内者/[Ethereal Usher](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Usher)》を変成し、《紺碧のスフィンクス/[Cerulean Sphinx](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cerulean+Sphinx)》を手札に入れる。
 

@@ -50,7 +50,7 @@ Nessun mulligan per i nostri giocatori, e mentre Adriano parte accelerando con [
 
 Marcello Calvetto 1 – Adriano Moscato 0
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/qf-moscato.jpg"></div>&#10;&#10;			<div><i>Adriano Moscato</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/db/c9/dbc95fc1123ec7bd43713ee12a9271b101990500b960e20c6b2a086c4c2f88da.jpg"></div>&#10;&#10;			<div><i>Adriano Moscato</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Marcello Calvetto   
  Out: 2 [Gideon Jura](https://web.archive.org/web/20110731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon+Jura) 2 [Into the Roil](https://web.archive.org/web/20110731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) 2 [Timely Reinforcements](https://web.archive.org/web/20110731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timely+Reinforcements)  
@@ -70,7 +70,7 @@ Adriano decide che é il momento di agire e prova [Nature's Claim](https://web.a
 
 Marcello Calvetto 2 – Adriano Moscato 1
 
-<table><tbody><tr><td>&#10;			<div><img src="http://media.wizards.com/legacy/mtg/images/daily/events/itnat11/qf-calvetto.jpg"></div>&#10;&#10;			<div><i>Marcello Calvetto</i></div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/1d/2f/1d2f810a394ff669d057f15b2c8af2b727ab09877bfc7b1d4ca028f36e2c3e26.jpg"></div>&#10;&#10;			<div><i>Marcello Calvetto</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
 Piccoli cambi di side: Marcello mette un Day of Judgement per uno [Squadron Hawk](https://web.archive.org/web/20110731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk), mentre Adriano mette un [Overgrown Battlement](https://web.archive.org/web/20110731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Battlement) per un [Explore](https://web.archive.org/web/20110731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explore)
 

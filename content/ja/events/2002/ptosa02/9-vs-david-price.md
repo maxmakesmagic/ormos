@@ -174,7 +174,7 @@ render_recovery:
   occurrences: 1
 ---
   
-![](http://www.wizards.com/sideboard/images/ptosa02/a795.jpg) 黒青ブレイズコントロールの長岡と、黒単の Price の対戦。ここで負けてしまうとあとが全勝縛りになってしまう為、両者、どうしても負けられないところだろう。
+![](https://i.ormos.uk/c0/b0/c0b00f7aad273a5efd033c45191c02f5c35e18bfbcedbf8ee32c103f22990379.jpg) 黒青ブレイズコントロールの長岡と、黒単の Price の対戦。ここで負けてしまうとあとが全勝縛りになってしまう為、両者、どうしても負けられないところだろう。
 
 ### Game 1
 
@@ -189,7 +189,7 @@ Price wins
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a793.jpg) 長岡が貼った 3 ターン目の《墓所の嵐/Gravestorm》。これが Price にとって重い足枷となった。  
+![](https://i.ormos.uk/35/a1/35a1c9d192908e3ecd30f45a8b6a6049585662e02ed13388fc63610e140270d4.jpg) 長岡が貼った 3 ターン目の《墓所の嵐/Gravestorm》。これが Price にとって重い足枷となった。  
  そもそも Price の黒単は勝ち手段の《ナントゥーコの影》《苛性タール/Caustic Tar》以外は多くがリアクションカードであり、長岡が動かないことにはカードがあまり墓地に落ちない。
 
 しばらくは《腐臭の地/Rancid Earth》などで凌ぐが、《陰謀団の先手ブレイズ/Braids, Cabal Minion》を出さずに温存する長岡に対して、とうとう Price の墓地は底を尽き、長岡が 2 枚ドロー体制に入った。
@@ -205,7 +205,7 @@ Price wins
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a794.jpg) 先手の Price、3 ターン目に《腐臭の地》キャストする。候補は《沼》と《ダークウォーターの地下墓地/Darkwater Catacombs》。ここで悩んだ末に後者を壊すことに。  
+![](https://i.ormos.uk/92/f6/92f69ac37dab7f03421122c0dbc06b3bd0074d6b6e1ff25e3d867f126a2cc622.jpg) 先手の Price、3 ターン目に《腐臭の地》キャストする。候補は《沼》と《ダークウォーターの地下墓地/Darkwater Catacombs》。ここで悩んだ末に後者を壊すことに。  
  実は長岡、この時のハンドに土地は《ダークウォーターの地下墓地》しかなかったのだ。
 
 次ターン、それをセットする長岡。歪む Price の顔。

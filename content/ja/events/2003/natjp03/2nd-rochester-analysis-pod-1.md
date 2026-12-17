@@ -901,7 +901,7 @@ render_recovery:
   - Spitting Gourna
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/natjp03/a969.jpg)　日本選手権２日目。変則レギュレーションの２日目はロチェスタードラフトよりスタート。  
+![](https://i.ormos.uk/1b/8f/1b8f53dac56ec429a2f9a2885255c27e6d92f1550b6efbd36893017c61a07c42.jpg)　日本選手権２日目。変則レギュレーションの２日目はロチェスタードラフトよりスタート。  
  今回は、おなじみフジケン。組長こと、藤田憲一を中心に、昨日好成績を収めた  
  ２番テーブルを、ドラフト終了後にとったインタビューを交えて実況しようと思う。
 

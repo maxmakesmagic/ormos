@@ -37,7 +37,7 @@ archive_source:
   sha256: 532fb162b87206a57579e7acc074bbee1d5365631ecb847fb74632fbdd342a66
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/871.jpg)
+![](https://i.ormos.uk/2c/1d/2c1d212f46e887f2b8d6e4c05705b5b39a84f64c3b28b14b8ba1c5215c79469c.jpg)
 
 準決勝。  
  森田は赤緑、塩津は青黒と、お互いその色の持ち味をしっかり生かしたデッキになっており、その力を十分に振り絞って準決勝へ進んできた。
@@ -49,7 +49,7 @@ render_recovery: []
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/872.jpg)
+![](https://i.ormos.uk/b1/0a/b10a31b0a476cf66bd787e3cfeb0b4e16f7cb586b9b719a4c1917f7d02a69b99.jpg)
 
 先手森田。  
  1 ターン目に《 Diligent Farmhand 》を出し、それをサクって 3 ターン目に《 halberdier 》をプレイし、立ち上がりは上場。  
@@ -79,7 +79,7 @@ render_recovery: []
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/873.jpg)
+![](https://i.ormos.uk/2b/8a/2b8ac90840884d27df9ab74805eb5bc4f0ab2a046537d46a5aeefaba3a25b138.jpg)
 
 先手は変わって塩津になり、森田のスピードを少しでも緩和しようとするが、 1 ターン目に《 Chatter of the Squirrel 》、《 Warebear 》、《 Chainflinger 》と、先ほどに近い素晴らしいマナカーブでカードを展開。  
  そのまま《 Lithatog 》まで呼び、もうこのまま勝負のつきそうな勢いである。

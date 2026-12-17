@@ -101,7 +101,7 @@ render_recovery:
 **Joe Crosby**  
  -ゴシップ好きのKen Krounerの誇大表現には全く無頓着の彼。Crosbyはしっかりとしたゲーム理論を持ち、ここ数年このWebサイト上で素晴らしいリミテッド理論を展開している。Crosbyはつい最近になってゲームをとても真面目に語るようになった。そして今年のシカゴで最終成績10位をというような目に見える成果を現し始めている。Krounerとの友好関係が、CMUと彼自身のチームをいくぶんか後押しをしているのだろう。
 
-![](http://www.wizards.com/sideboard/PTNY0001/images/509.jpg)**Andrew Cuneo**  
+![](https://i.ormos.uk/35/54/35542dcb74f93cfdea8201458ffcdf76b382f67df8eaddae7a7850571dac607c.jpg)**Andrew Cuneo**  
  -ほとんど引退プレイヤーだが、Cuneoは今でもゲームについて熟考し、結局は遠征に二の足を踏む。Car Acrobaticというチームのメンバーで、ドイツの大会以外では2回ほど3日目まで勝ち続けた。Cuneoが最も得意とするのはデッキ構築であり、どうやら眠っている間にそれをやっているようなのだ。
 
 **Antonino DeRosa**  
@@ -110,7 +110,7 @@ render_recovery:
 **Morgan Douglass**  
  - 今年アメリカグランプリにおいて、リミテッドでも構築でも8位入賞を果たしている。もっともDouglassはプロツアーでさらなる上位を狙っている。よくマジックオンライン上に姿を現している。
 
-![](http://www.wizards.com/sideboard/images/ptbos02/774.jpg)**Gerard Fabiano**  
+![](https://i.ormos.uk/9a/9d/9a9dd44789e3cd363cc035e955b5bd1d2d166ffc627394218747ffcb2c81d95a.jpg)**Gerard Fabiano**  
  -感情豊かで、表情に富み、並外れてすごい直観力を持っている。しかしこんな言葉では到底彼を表現しきれない。Slay, Pillage, Gerardというチームのメンバーであり、今年のボストンでの戦績は4位だった。GFabsが彼から習ったことは、一般的な戦法とは程遠いものであったが、Fabianoは彼らを勝たせた。TOGITの中心メンバーの1人である。
 
 **Adam Fischer**  
@@ -122,7 +122,7 @@ render_recovery:
 **Adam Horvath**  
  -ルーキー。HorvathはPat SullivanとCraig Krempalsといっしょにチームを組み、今年ボストンで9位入賞を果たした。今やTOGITの中心を担っている。
 
-![](http://www.wizards.com/sideboard/images/usnat02/827.jpg)**Bill Jensen**  
+![](https://i.ormos.uk/7d/52/7d52e493a027dc9b1b1dd2a2552146e26d4f9fe52e22fac25bba0ef6e2e4821d.jpg)**Bill Jensen**  
  -このリストの中で最高のプレイヤーだと断言できる。JensenとKrounerは昔からの友人関係であり、最近親しくなったBerkowitzとは頻繁にドラフトをする仲である。Jensenは前回2回のプロツアーで両方とも8位以上の成績を収めている。1999年のプロツアーロンドンで初めて日曜に駒を進めて以来、現在に至るまで上位をキープし続けている。
 
 **Paul Jordan**  
@@ -134,7 +134,7 @@ render_recovery:
 **Ken Krouner**  
  -ライターであり、ゲーマーであり、異常なまでのゴシップ好きである。KKはこのチーム内でもっとも影響力を持つ人物の1人である。この1年、CMUと良好な関係を維持し成果を上げた。KrounerはCrosby/Ranksチームに参加し、またHueyの会員として長い間プレイした。今年のワールドで8位、GPでも強さを見せつけた。彼は単にベラベラ喋るうるさい奴ではないのである・・・。
 
-![](http://www.wizards.com/sideboard/images/gpcle02/920.jpg)**Osyp Lebedowicz**  
+![](https://i.ormos.uk/36/cb/36cbe79b03ffe42fa971942bc863f65dfa1a677cf5edf4e15ea209bc141230c0.jpg)**Osyp Lebedowicz**  
  -もし1ヶ月前に彼を知らなかったとしたら、今すぐにでも知って欲しい。Osypは昨シーズンよりマジックシーンに新風を巻き起こした。プロツアー大阪のベスト8をはじめとする上位入賞を3回果たし、着実にキャリアを積んでいる。しかしプロツアーで彼自身が勝ちを望むようになってから、まださほど時間は経っていない。TOGITの1番の有望株といえよう｡またチームの代表格になる日も遠くないだろう。
 
 **Matt Ranks**  
@@ -152,7 +152,7 @@ render_recovery:
 **Pat Sullivan**  
  -半年前、彼が残りライフ2で召喚したクリーチャーにびっくりしたことがある。今や我々はチームメイトである。一体誰がそうなると予測できただろうか。SullivanはずっとCraig KrempalsとAdam Horvathとチームを組んでいた。その絆の強さは昨年のグランプリニュージャージーでの5位入賞で見事に証明されている。彼はたまたまTOGITの一翼のリーダーとなった。彼の元にいる会員同士は、討論をしない。
 
-![](http://www.wizards.com/sideboard/images/gpphi02/a895.jpg)**Mike Turian**  
+![](https://i.ormos.uk/6c/43/6c43253c6b6a07c1377eb8042215bd5ee3b0265d4fba1ff8764fd50e50c197b2.jpg)**Mike Turian**  
  -偉大なるCMUのPotato。Mikeは1番最近になって入会した正規のメンバーだ。2000年のチームプロツアー優勝者であり、1番最近のワールド大会で8位に入賞した。Mikeはもうずっとまえから"gravy train"の乗車資格を持っている。世界有数のチームロチェスターのドラフト達人であり、それは自他ともに認めるところだ。
 
 **Gary Wise**  

@@ -168,7 +168,7 @@ render_recovery:
 先攻東野　青緑白  
  後攻森　　赤緑黒
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/940.jpg"><br><i>Katsu Mori</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/11/3e/113edf16440742632daa6bf50dd9e42bf4fdf10ca997125cab6b36f766eec2b0.jpg"><br><i>Katsu Mori</i></td></tr></tbody></table>
 
 序盤は森が《クローサの報復者/Krosan Avenger》《飛びかかる虎/Springing Tiger》で押す展開となり、東野が出した《凶暴象/Rabid Elephant》を《飛びかかる虎/Springing Tiger》のアタックと《大音響攻撃/Sonic Seizure》で 1 対 3 交換で除去し攻勢を維持する。森は、もう一体《クローサの報復者/Krosan Avenger》を並べブロックされても《筋力急伸/Muscle Burst》でこれを無理矢理通し、東野のライフを 4 まで削る。
 
@@ -180,7 +180,7 @@ render_recovery:
 
 ### Game 2
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/939.jpg"><br><i>Masayuki Higashino</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/82/72/8272e1922690cb9b3c8f5ad78c9f978ff4434ca4b970e5bb19e658677aa7c55a.jpg"><br><i>Masayuki Higashino</i></td></tr></tbody></table>
 
 多少の事故は有ったものの決め手となる森の《飛びかかる虎/Springing Tiger》を《中略/Syncopate》でカウンターしながらじっくりと待つ東野。場には《凶暴象/Rabid Elephant》手には《説得/Persuasion》《霊気の噴出/Aether Burst》が握られ完璧な状況になった。 ( ライフ 9 )  
  攻めたい森だが 20 枚のドローの内 14 枚までもランドではどうしようも無いが、ただランドを並べるだけでなく何かを有るかのように手札に貯め東野に攻撃させようとしない。 引いてきた《リサトグ/Lithatog》は《説得/Persuasion》されてピンチに見えるが《パーディック山の火つけ/Pardic Arsonist》を本体に撃ち東野のライフを着実に削っていった。

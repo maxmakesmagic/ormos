@@ -44,7 +44,7 @@ archive_source:
   sha256: 054396249b6c550ecaf20fdc66cff1ce73e40cdfdff592e04789aeacd6186c08
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/926a.jpg)*Andres Hojman vs. Juan Eduardo Escobar* En la última ronda del suizo, se enfrentan dos chilenos con mazos muy similares, por un lugar en el Top 8: Andrés Hojman, con su No-Mar bautizado Hoj-Mar, y Juan Eduardo Escobar con su propia versión del No Mar, también llamado Solution.
+![](https://i.ormos.uk/b1/f6/b1f646f88819990b98cddda3322a8a6d36299114b16d9e00e046c72fd31210a1.jpg)*Andres Hojman vs. Juan Eduardo Escobar* En la última ronda del suizo, se enfrentan dos chilenos con mazos muy similares, por un lugar en el Top 8: Andrés Hojman, con su No-Mar bautizado Hoj-Mar, y Juan Eduardo Escobar con su propia versión del No Mar, también llamado Solution.
 
 Junto a Rodrigo Sánchez que ya está en el Top 8, estos jugadores fueron los únicos en estar dos veces en el Equipo Nacional Chileno.
 
@@ -60,7 +60,7 @@ En su turno casteó otro Meedling Mage, nombrando Dromar´s Charm, y Escobar con
 
 Hojman 1 - Escobar 0
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/924a.jpg)*Andres Hojman* El segundo partido lo empezó Juan Eduardo, y Hojman de nuevo hizo mulligan a 6.
+![](https://i.ormos.uk/8a/77/8a77d743e2f0de326957fdbbf4b3bc2bb04b4899b520e98ee32814fd03ecf0b7.jpg)*Andres Hojman* El segundo partido lo empezó Juan Eduardo, y Hojman de nuevo hizo mulligan a 6.
 
 En su tercer turno, Escobar jugó un Lince que empezó el beatdown. Después intentó jugar un Addle, pero fué contrarrestado con un Undermine.
 
@@ -72,7 +72,7 @@ No sirvió de mucho, ya que no encontró soluciones para las otras criaturas y c
 
 Hojaman 1- Escobar 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpstg01/925a.jpg)*Juan Eduardo Escobar* Comenzó Hojman, jugando un Lince en su segundo turno,al que Escobar respondió con Galina´s Knight.
+![](https://i.ormos.uk/ec/61/ec61091416758803dd7fffe195b1d1195f26524ed22efb8b4a0f44be0c507b96.jpg)*Juan Eduardo Escobar* Comenzó Hojman, jugando un Lince en su segundo turno,al que Escobar respondió con Galina´s Knight.
 
 Andrés atacó, y le jugó Vindicate a la Torre Costera de Juan Eduardo, tratando que el partido se vuelva a definir por mana screw. Al siguiente turno, jugó un Galina´s Knight que fue contrarrestado por un Gainsay. Sin darle descanso a su oponente, quien encontró en el tope de su biblioteca una Coastal Tower, Hojman jugó un Meedling Mage nombrando Absorb, para después pegar de nuevo con su Lince y dejar a Escobar con 14 vidas. Este en su turno robó la cuarta isla, y aprovechando que su oponente estaba girado jugó un Fact or Fiction, agarrando Salt Marsh, Rout y Dromar´s Cavern por sobre Meedling Mage y Plain.
 

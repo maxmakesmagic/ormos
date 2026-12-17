@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a676.jpg)**Harvey：黒緑**　  
+![](https://i.ormos.uk/45/0c/450cba3be6ad478f97c18ba5e78a1568353d5af720a5d6852118e80683350aef.jpg)**Harvey：黒緑**　  
  主なカード：《神話的体形/[Mythic Proportions](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mythic+Proportions)》《蔓延/[Infest](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest)》《残酷な蘇生/[Cruel Revival](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival)》《虫つぶし/[Swat](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swat)》
 
 Harveyのデッキは比較的まとまっているが、肝心要の《ナントゥーコの鞘虫/[Nantuko Husk](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk)》がドラフトできなかったのが痛い。《神話的体形》か除去が上手く決まるかが勝負所だろう。
@@ -65,7 +65,7 @@ Sternのデッキはソルジャーやゾンビによる良くできているビ
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a672.jpg)
+![](https://i.ormos.uk/7c/8a/7c8a1614a7920a38ee3963e2c9929e236986fde8579c94beedb0d3d903d3a3d9.jpg)
 
 Harveyの先手で始まった準々決勝。先に動いたのはHarvey、《エルフの戦士/[Elvish Warrior](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Warrior)》を2ターン目に召還と幸先いい動きを見せる。Sternも負けじと返しで《栄光の探求者/[Glory Seeker](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker)》を召還して対抗する。ところがHarveyは3枚目のランドが引けない。
 
@@ -85,7 +85,7 @@ Harveyはここで1枚サイドボードを交換した。入れたのは《疑�
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptchi03/a679.jpg)すでにリーチを掛けたSternは表情に余裕の笑みが見え隠れする。対するHarveyはややうつむき加減で表情は硬い。辛いところだが、こんな時こそ前を向いて頑張って欲しいと思う。
+![](https://i.ormos.uk/35/fa/35faf39941b5e11751b419bb5082cc2d4f93b5e7d2e382359075bf428c29e4d0.jpg)すでにリーチを掛けたSternは表情に余裕の笑みが見え隠れする。対するHarveyはややうつむき加減で表情は硬い。辛いところだが、こんな時こそ前を向いて頑張って欲しいと思う。
 
 三度Harveyの先行で始まったGame 3。ところが、もう絶望感しか感じられないダブルマリガンがHarveyを襲う。なんとか《残酷な蘇生》までストレートにランドは揃うが、その後もランドを引き続けてしまう。仕方なく《圧倒する防衛者/[Daunting Defender](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daunting+Defender)》に《残酷な蘇生》を打った返しで《間に合わせの鎧》をエンチャントされて勝負あり。気力ではどうにもならない展開にHarveyは完全にうつむいてしまった。
 

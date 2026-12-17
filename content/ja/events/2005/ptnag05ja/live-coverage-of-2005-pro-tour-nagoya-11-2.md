@@ -547,7 +547,7 @@ render_recovery:
 
 彼に対するは、これでリミテッド・プロツアー3大会連続のTop8と入りとなる**Anton Jonsson** である。**Kai Budde**や**Nicolai Herzog**といったビッグネームが顔を見せていない今大会にあって、トーナメント・シーンの中心を担っている感がある。早くも注目の一戦と言えるだろう。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/qf1_1.jpg"><br><i>黒田 正城</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/60/b4/60b4d9a036dac0ef30f345f008bb0940860d5833189fd0fda396e64234e6374e.jpg"><br><i>黒田 正城</i></td></tr></tbody></table>
 
 デッキは黒田が白赤。優秀な小型クリーチャーが4枚もの《不退転の意志/Indomitable Will》を背景にビートダウンするデッキとなっていて、《山/Mountain》を使う相手には3枚の《霜剣山の暴れ者/Sokenzan Bruiser》が道を切り開く。
 
@@ -689,7 +689,7 @@ Jonssonは引いたカードをゆっくりと確認すると、《地揺すり/
 
 **黒田 –1 Jonsson –3**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptnag05/qf1_3.jpg"><br><i>Anton Jonsson</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/97/d0/97d02e6bd10388632c56157d4f6a64094e8ab1e858a339aec45ab36a8e43330c.jpg"><br><i>Anton Jonsson</i></td></tr></tbody></table>
 
 Jonssonは終了後にようやく笑顔を見せ、開口一番に「第3ゲームが厳しかった。ラッキーだったよ」と話した。  
  戦前は黒田有利を言われていたマッチアップではあったが、実のところその差はわずかでしかなく、Jonssonは終始確実なプレイングで幸運を逃さなかった。

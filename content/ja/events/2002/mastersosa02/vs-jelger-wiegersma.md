@@ -187,7 +187,7 @@ render_recovery:
 
 * * *
 
-![](http://www.wizards.com/sideboard/images/mastersosa02/a444.jpg)破竹の快進撃を見せる Panzer Hunters の次の相手は Rating で招待されたオランダの強豪チーム www.star-maker.nl/lap 。  
+![](https://i.ormos.uk/57/b0/57b04a3a2a9c49941a887e36266ac95f259fbcd78f109a405d9fedfd37ceda5c.jpg)破竹の快進撃を見せる Panzer Hunters の次の相手は Rating で招待されたオランダの強豪チーム www.star-maker.nl/lap 。  
  安藤が当たるのはこのチームを率いる Jelger Wiegersma は PT New Orleans(best 4) GP Lisbon(best 8) 共に Oath で入賞した強者だ。  
  ドラフトで Jelger が《陰謀団の総帥/Cabal Patriarch》を安藤が対 YMG 戦で苦しめられた《忍び寄る吸血者/Stalking Bloodsucker》を持っており、 Jelger は他に《顔なしの解体者/Faceless Butcher》 2 体等ドラフトの時点では Jelger 有利に見えたが果たしてどんな結果になるだろうか。
 
@@ -209,7 +209,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/mastersosa02/a454.jpg)安藤ランド 2 枚しかないが開始 3 枚目までは引けたのだが 4 枚目は引けず...  
+![](https://i.ormos.uk/d0/a4/d0a429663d67eaf81deecfb3713f008eef8ba3e22749cd89ad578fa8fcbedb75.jpg)安藤ランド 2 枚しかないが開始 3 枚目までは引けたのだが 4 枚目は引けず...  
  そして Jelger もランドストップ、事故対事故どちらが先に 4 枚目が引けるかが勝負の分かれ目か。  
  先に引いたのは安藤、対する Jelger は《予報/Predict》《のぞき見/Peek》と打ちようやく引いてくるがここで少し差が出て Jelger とても苦しい展開に。
 

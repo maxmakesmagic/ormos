@@ -157,7 +157,7 @@ render_recovery:
   - Urborg, Tomb of Yawgmoth
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R6_Arita.jpg">&#10;      <i>有田 隆一</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/eb/73/eb737a61864830e0052579181b6782697581b6efd0c9eddf41fc7c9a8d10c825.jpg">&#10;      <i>有田 隆一</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 **有田 隆一**といえば、プロツアーサンデー4回の記録を持つ、日本の古豪である事はすでにおなじみである。しかし、こと「日本で開催されるイベント」に限って語るならば、その戦績はなぜか芳しくないという、究極の「外弁慶」なのである。
 
@@ -183,7 +183,7 @@ render_recovery:
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R6_Mark.jpg">&#10;      <i>マーク・ハーバーホルツ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e3/30/e3304748cfaf1015f519ccffa134b6c903157dbcab8a665fe50ac61e0370d031.jpg">&#10;      <i>マーク・ハーバーホルツ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Herberholzが《虹色のレンズ/Prismatic Lens》、有田が変異スタートという第2ゲーム。変異は即座に《突然の死》を浴び、しばらく土地と《虹色のレンズ》を並べあう。
 

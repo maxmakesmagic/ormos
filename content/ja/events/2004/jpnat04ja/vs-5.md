@@ -317,7 +317,7 @@ render_recovery:
   - Molten Rain
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/jpnat04/qf2_1.jpg)
+![](https://i.ormos.uk/c1/d0/c1d07514fab4fe7919d65958f2ab988c9812fe24a9cae3a22e2b5200d8fb7dab.jpg)
 
 　予選ラウンド 14 回戦を終え、見事日曜日に参加する事が出来たのは 8 人。
 
@@ -416,7 +416,7 @@ render_recovery:
 
 　ここで覚前の動きが凍る。
 
-![](https://www.wizards.com/sideboard/images/jpnat04/qf2_2.jpg)
+![](https://i.ormos.uk/4a/37/4a37b350ab68d776750dea9aa5b67fde8828ab28def8d6d78a2aa153a9e51922.jpg)
 
 　そのまま勢いにまかせて中村は攻撃を開始。  
  　覚前のブロック宣言がない事を確認した上で、《電結の荒廃者》の能力で土地を 4 枚と《電結の働き手》を食いちらかし、《大霊堂の信奉者》の能力で 5 点と、《電結の荒廃者》の攻撃のダメージで一気に覚前のライフは満タンから半分以上減る。

@@ -44,7 +44,7 @@ archive_source:
   sha256: 5b87a33b4d122548ad6623edb54e72c779dfecff6f11cb6fbcfa79f91d832e2c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/675.jpg)
+![](https://i.ormos.uk/78/ea/78ea285ba6585ad0e06c36e5c224d67fb848cb4533c70a72b11c71cb7485a2c5.jpg)
 
 「お、いいトコであたったねえ。プロツアー東京ではボコボコにいわされたけど、今日はそうもいかないってコトで」  
  ･･･と滑らかなトークの Ruel 弟。こちらも白ウィニータッチ青だ。
@@ -82,7 +82,7 @@ Antoine Ruel 1-0
 
 Sideboarding 後、森勝洋の「秘密兵器」である Samite Archer は火を噴けるのか ?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/674.jpg)
+![](https://i.ormos.uk/58/9a/589aa60fd688e8ad4189652de2b078b0b6cfb282caabb812bbaf6100c26636ba.jpg)
 
 ### Game 2
 
@@ -100,7 +100,7 @@ Sideboarding 後、森勝洋の「秘密兵器」である Samite Archer は火�
 森は Tithe 経由でさらなる Empyrial Armor をエンチャントして続けてアタックしたが、これは Seal of Cleansing と Cursed Scroll のあわせ一本であっさりと除去されてしまった。  
  とにもかくにも 3 枚の Cursed Scroll が辛い。何とか 2 枚は Seal で破壊するも、最後の 1 枚がどうにも割れない。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/673.jpg)
+![](https://i.ormos.uk/bf/ec/bfec2a4672ac0370b8351ed75fe051ada3d2666dfe6615b6b496ef5e9adb1d53.jpg)
 
 6 点までライフが減らされてしまってから、森はようやっと Enlightened Tutor をドロー。Meddling Mage（:Swords to Plowshares）を召喚するも Cursed Scroll が当たってしまって即死。それでも避雷針としての役目は果たしてくれたわけで、Seal of Cleansing を Tutor して Scroll を割ることができた。
 

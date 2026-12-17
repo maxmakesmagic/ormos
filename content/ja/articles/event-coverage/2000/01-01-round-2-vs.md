@@ -51,7 +51,7 @@ render_recovery: []
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/989.JPG)
+![](https://i.ormos.uk/d8/7a/d87a35c2619eb9fcaca65bda902352c890480fba28678dd8ca4dc61e11415a8e.jpg)
 
 　先手林、手札には１枚しかランドがないが 2 枚の《 Tithe ／ 税収 》があるためにスタート。  
  　後手の松崎は《不毛の大地/Waste Lands》によって《 Savannah 》を破壊するが、林は《 Tithe ／ 税収 》をキャスト。これで《Scrubland》を持ってきて《 Duress / 強迫 》をキャストし松崎の《 Pernicious Deed / 破滅的な行為 》を落とす。そして、その返しで《 Gerrard's Verdict ／ ジェラードの評決 》を打たれるのにスタックし《 Tithe ／ 税収 》 2 枚の《 Tundra 》を入手。《 Meddling Mage / 翻弄する魔道士 》で《 River Boa / リバー･ボア 》を封じるも《 Vindicate ／ 名誉回復 》されてしまう。
@@ -68,7 +68,7 @@ render_recovery: []
 
 松崎 1 - 0 林
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/990.JPG)
+![](https://i.ormos.uk/a9/d5/a9d5595dcd0b733115d6f8ea362d263a3eead5cfb09b78fddc904c406dc920eb.jpg)
 
 ### Game 2
 

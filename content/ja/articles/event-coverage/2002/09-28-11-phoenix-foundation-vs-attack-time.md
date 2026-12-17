@@ -44,7 +44,7 @@ archive_source:
   sha256: e405e518992294224e13482077d4812501bebea4341e456588a8565ad3b9c18c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a801.jpg)*The Last Feature Match of Saturday***\[Phoenix Foundation\]**  
+![](https://i.ormos.uk/75/87/7587c4e5fdadd73de432491eab36a973b68f131c22041c7cd4aa71a31fc3e0ed.jpg)*The Last Feature Match of Saturday***\[Phoenix Foundation\]**  
  A:Dirk Babrowski  
  B:Kai Budde  
  C:Marco Blume 
@@ -67,7 +67,7 @@ render_recovery: []
 
 　まさしく王者のドラフトとでもいうべき堂々たるロチェスターであったものだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a811.jpg)*Phoenix Foundation are...Dirk Babrowski ,Kai Budde and Marco Blume(from Left)***Game 1**
+![](https://i.ormos.uk/4e/df/4edf8307757d42c220ee0ec9445e4f482c1213003de96a21c17924b7f3a2f7cd.jpg)*Phoenix Foundation are...Dirk Babrowski ,Kai Budde and Marco Blume(from Left)***Game 1**
 
 　赤白という天敵ともいうべきカラーコンビネーションを選んできた Blume に対して、Peter Guevin はデッキをとことん「コンボデッキ」とすることで活路を見出そうとした。そう、長期戦に持ち込むことができたなら《激動/[Upheaval](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)》というプランを持っているのである。
 
@@ -99,7 +99,7 @@ render_recovery: []
 
 **Game 3**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptbos02/a802.jpg)*「...何かキャストしてみてよ*　Blume が Game 3 をはじめて間もなく、場内に物凄い歓声が、あるいは悲鳴があがった。Babrowski が圧倒的な勢いで Daniel Mandel を撃破して Foundation が王手をかけた直後、Kai Budde が額に一枚のカードを貼り付けたからだ。そう、あの Kai Budde がいわゆるインディアンマジックをしてみせたのである。
+![](https://i.ormos.uk/50/64/50642889d06b47e6d28edf5aa97befa302ec636ea9f57e1fbf48d9acbbc223f6.jpg)*「...何かキャストしてみてよ*　Blume が Game 3 をはじめて間もなく、場内に物凄い歓声が、あるいは悲鳴があがった。Babrowski が圧倒的な勢いで Daniel Mandel を撃破して Foundation が王手をかけた直後、Kai Budde が額に一枚のカードを貼り付けたからだ。そう、あの Kai Budde がいわゆるインディアンマジックをしてみせたのである。
 
 　なぜそのようなことを Budde がしたのかというと...その《堂々巡り/[Circular Logic](https://web.archive.org/web/20020928000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circular+Logic)》によって Tomas Guevin が逆転する可能性はそれこそ万分の一ほどもなくなってしまうからだった。
 

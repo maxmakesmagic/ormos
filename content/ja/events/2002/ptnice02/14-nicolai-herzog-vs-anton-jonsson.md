@@ -52,7 +52,7 @@ render_recovery: []
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a738.jpg) 初手《狂犬/Mad Dog》《飛びかかる虎/Springing Tiger》《入門の儀式/Rites of Initiation》《激発/Violent Eruption》と非常に好感触な手札の Jonson。  
+![](https://i.ormos.uk/0f/e0/0fe021ec7182820185324fb20783c876c4516b143dbd2534a815fd66f7ce6e98.jpg) 初手《狂犬/Mad Dog》《飛びかかる虎/Springing Tiger》《入門の儀式/Rites of Initiation》《激発/Violent Eruption》と非常に好感触な手札の Jonson。  
  Heｒzog が初めて出したクリーチャーが 4 ターン目に《遊牧の民のおとり/Nomad Decoy》ということで、赤緑を使う Jonsson のペースでのスタートとなった。
 
 そのまま《アヌーリッドのゴミあさり/Anurid Scavenger》を戦線に追加し、《大音響攻撃/Sonic Seizure》で《遊牧の民のおとり》を除去しようとするがこれは《無視/Pay No Heed》されてしまう。
@@ -107,7 +107,7 @@ Jonsson は《秘教の幻想家》を《狂犬》でブロックさせた後の
 《はじけるこん棒/Crackling Club》で《尊い癒し手》を除去し、さらに《精励する農場労働者》を出す Jonsson 。  
  さすがに赤緑だけあって《陰謀団の先手ブレイズ》がそれ程苦しいわけでもない。
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a740.jpg) 《陰謀団の先手ブレイズ》を展開している Herzog だが、白黒の Herzog にとって Jonsson の《アヌーリッドのゴミあさり》は非常にやっかいだし、それが《ナントゥーコの信奉者》によって強化されるとなると《遊牧の民のおとり》で防ぐくらいしかできないのだ。  
+![](https://i.ormos.uk/80/d1/80d135acc7fd2dc0e6b4a4eceea22ed0069b62f45e31f5691258590285eb93b6.jpg) 《陰謀団の先手ブレイズ》を展開している Herzog だが、白黒の Herzog にとって Jonsson の《アヌーリッドのゴミあさり》は非常にやっかいだし、それが《ナントゥーコの信奉者》によって強化されるとなると《遊牧の民のおとり》で防ぐくらいしかできないのだ。  
  しかもついてないことに Herzog の防御の要である《信仰の証》と《陰謀団の先手ブレイズ》が噛み合わない事この上ない。
 
 ほとんど自分から動けない Herzog が《陰謀団の先手ブレイズ》に《影の形態》をつけるところで Jonsson が《大音響攻撃》－それは一応《避難/Shelter》で回避される。その隙に《アヌーリッドのゴミあさり》がワンパンチ。

@@ -140,7 +140,7 @@ In addition to our text coverage, **magicthegathering.com** is taking you inside
 
 <table><tbody><tr><td><b>Name</b></td>&#10;			<td><b>Day 1</b></td>&#10;			<td><b>Day 2</b></td>&#10;			<td><b>Total</b></td>&#10;		</tr><tr><td>浅原 晃</td>&#10;			<td>12pts</td>&#10;			<td>15pts</td>&#10;			<td>27pts</td>&#10;		</tr><tr><td>小倉 陵</td>&#10;			<td>12pts</td>&#10;			<td>15pts</td>&#10;			<td>27pts</td>&#10;		</tr><tr><td>鍛冶 友浩</td>&#10;			<td>9pts</td>&#10;			<td>15pts</td>&#10;			<td>24pts</td>&#10;		</tr><tr><td>藤田 剛史</td>&#10;			<td>15pts</td>&#10;			<td>9pts</td>&#10;			<td>24pts</td>&#10;		</tr><tr><td>森 勝洋</td>&#10;			<td>15pts</td>&#10;			<td>9pts</td>&#10;			<td>24pts</td>&#10;		</tr><tr><td>大澤 拓也</td>&#10;			<td>9pts</td>&#10;			<td>13pts</td>&#10;			<td>22pts</td>&#10;		</tr><tr><td>加藤 英宝</td>&#10;			<td>10pts</td>&#10;			<td>12pts</td>&#10;			<td>22pts</td>&#10;		</tr><tr><td>志村 一郎</td>&#10;			<td>10pts</td>&#10;			<td>12pts</td>&#10;			<td>22pts</td>&#10;		</tr><tr><td>池田 剛</td>&#10;			<td>15pts</td>&#10;			<td>6pts</td>&#10;			<td>21pts</td>&#10;		</tr><tr><td>石田 格</td>&#10;			<td>9pts</td>&#10;			<td>12pts</td>&#10;			<td>21pts</td>&#10;		</tr><tr><td>射場本 正巳</td>&#10;			<td>9pts</td>&#10;			<td>12pts</td>&#10;			<td>21pts</td>&#10;		</tr><tr><td>大礒 正嗣</td>&#10;			<td>9pts</td>&#10;			<td>12pts</td>&#10;			<td>21pts</td>&#10;		</tr><tr><td>齋藤 友晴</td>&#10;			<td>9pts</td>&#10;			<td>12pts</td>&#10;			<td>21pts</td>&#10;		</tr><tr><td>田中 久也</td>&#10;			<td>12pts</td>&#10;			<td>9pts</td>&#10;			<td>21pts</td>&#10;		</tr><tr><td>岡本 尋</td>&#10;			<td>9pts</td>&#10;			<td>9pts</td>&#10;			<td>18pts</td>&#10;		</tr><tr><td>津村 健志</td>&#10;			<td>6pts</td>&#10;			<td>12ts</td>&#10;			<td>18pts</td>&#10;		</tr><tr><td>水谷 直生</td>&#10;			<td>9pts</td>&#10;			<td>9pts</td>&#10;			<td>18pts</td>&#10;		</tr><tr><td>森田 雅彦</td>&#10;			<td>12pts</td>&#10;			<td>4pts</td>&#10;			<td>16pts</td>&#10;		</tr><tr><td>中野 圭貴</td>&#10;			<td>0pts</td>&#10;			<td>15pts</td>&#10;			<td>15pts</td>&#10;		</tr><tr><td>藤田 修</td>&#10;			<td>6pts</td>&#10;			<td>9pts</td>&#10;			<td>15pts</td>&#10;		</tr><tr><td>重原 聡紀</td>&#10;			<td>6pts</td>&#10;			<td>6pts</td>&#10;			<td>12pts</td>&#10;		</tr></tbody></table>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog214.jpg)
+![](https://i.ormos.uk/fe/8c/fe8c9b472ce69c5967ac4eefc2a84e60af5cb1f3b33773fcbd8ca6ac6ec70ae0.jpg)
 
 まずは現段階での星取表をご覧あれ。
 
@@ -158,7 +158,7 @@ In addition to our text coverage, **magicthegathering.com** is taking you inside
 
 二日目ここまでを4-1と勝ち越している浅原 晃が、"[Slay](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slay) Pillage Gerard"のGerard Fabianoとマッチアップされている。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog213.jpg)
+![](https://i.ormos.uk/54/aa/54aab14655156f8dd8c97bd6b1f570c3dde5f9d7cc1406cb450430616363afaa.jpg)
 
 プレイグラウンドを見渡すと、やや事故気味、もとい、とてもとても事故気味のFabiano。なんせ場に3マナと《ゴブリンの喧嘩屋/[Goblin Brawler](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Brawler)》しかいないのである。対して、浅原の陣容は実に豪華絢爛なのだった。
 
@@ -185,7 +185,7 @@ Round 10 vs. Raffael Lo Moro（イタリア）：敗戦
 
 さて、まずは暫定首位と好調の日本チームの主将、藤田 剛史の様子を見てみよう。どうやら相手はウクライナ代表の選手との試合のようだ。勝負はまだ序盤のようだが、
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog212.jpg)
+![](https://i.ormos.uk/4b/03/4b036e9b7311c9f3af7737ead28d1acfb27a31f03e26ea37042aac0fb4605add.jpg)
 
 **（相手）T4**：《血のやりとり/[Barter in Blood](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood)》  
 **（相手）T5**：《腐食ナメクジ/[Molder Slug](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Slug)》
@@ -211,7 +211,7 @@ Round 10 vs. Raffael Lo Moro（イタリア）：敗戦
 
 ## Thursday, September 2: 5:30 pm - Team Standing after Round 11 !!!!
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog29.jpg)
+![](https://i.ormos.uk/19/95/1995bd8014671b37d92fa258f60ee1c7a15ed2ae16b3ad4449723bdab1bc1c5f.jpg)
 
 写真参照。なんと11回戦終了後の代表チームの順位では日韓でワンツー。
 
@@ -220,7 +220,7 @@ Round 10 vs. Raffael Lo Moro（イタリア）：敗戦
 
 ## Thursday, September 2: 5:05 pm - Entering Round 11 Match
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog210.jpg)
+![](https://i.ormos.uk/b3/aa/b3aa9263a606d1cdec504b989ee5d4a71dbee2c7a698e3766485d0efa2d173d9.jpg)
 
 10回戦を終えた段階で、今季のMVP争いでデッドヒートを演じている両者の明暗はくっきりと分かたれている。暫定首位、二つのリミテッド・プロツアーに連続優勝したことで知られる"Number 1 Limited Player" Nicolai Herzog(ノルウェー)が…なんとここまでですでに6勝4敗と崖っぷち。対する"Number 1 Constructed Player" Gabriel Nassif（フランス）は先頭集団の9勝1敗だ。
 
@@ -254,7 +254,7 @@ Herzogのターン。アンタップ、アップキープ、田中は忘れず�
 
 劣勢のHerzogは《円月刀》と《矛》で二刀流を決め込んだ《ニューロックの神童/[Neurok Prodigy](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Prodigy)》でアタック宣言。戦闘後に《円月刀》を《思考の急使/[Thought Courier](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Courier)》につけかえてターンを渡す。すると田中は2/2《魔道士》、1/1《とげ刺し》、3/3《オーガ》でアタック。ここでの2/6《急使》のブロックによって《魔道士》のお勤めはここまでとなってしまうが、ライフトータルは12（田中）対5（Herzog）という有様に。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog211.jpg)
+![](https://i.ormos.uk/7f/d0/7fd08ee0368cd9d8f93bf2871999c5b05e8f37112afdd0a44f808b674b327e2d.jpg)
 
 戦闘後に、田中 久也はここぞと《精霊のワンド/[Wand of the Elements](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wand+of+the+Elements)》、《魂込めの円月刀/[Ensouled Scimitar](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensouled+Scimitar)》、《鋼の壁/[Steel Wall](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall)》と連打して…勢いよくターンエンド宣言。ここでこわもてのHerzogを睨みつけるあたり、さすがの強心臓といえるだろうか。
 
@@ -280,7 +280,7 @@ Nicolai Herzog…沈没。
 
 そんなピックに関して。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog27.jpg)
+![](https://i.ormos.uk/35/a5/35a5f14fbfea7848067fca7a724ba5bdd06d816f12503eda8080256edc1351a8.jpg)
 
 まず小倉にとって最初の選択となったのが1st pack。《恐怖/[Terror](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror)》、《立ちはだかる空護り/[Looming Hoverguard](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looming+Hoverguard)》、《ゴブリンの戦闘車/[Goblin War Wagon](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+War+Wagon)》、《バンシーの刃/[Banshee's Blade](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banshee%27s+Blade)》、白と黒のマナマイアといったカード群から《恐怖/[Terror](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror)》をピックしているのだが、
 
@@ -290,7 +290,7 @@ Nicolai Herzog…沈没。
 
 小倉が真剣に考え込んでいたのは*Fifth Dawn*での二手目。ちなみに初手では《ロクソドンの世捨て人/[Loxodon Anchorite](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Anchorite)》をピックしているのだが、ここで2枚目の《世捨て人》をとるのか《頭蓋囲い/[Cranial Plating](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)》を取るかという選択をせまられたのだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog28.jpg)
+![](https://i.ormos.uk/c7/b3/c7b313d43b1fd96fe8c4d03eb7d8a7111316f20fff8f9e9913e7ec2896a591ca.jpg)
 
 **小倉**「あの段階ではフライヤーもあまりいませんでしたからね。実際につけて殴るための対象があんまいないな、と。それでも実際《頭蓋囲い/[Cranial Plating](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating)》をかなり考えたんですけど、デッキにアーティファクトが少ない分、いつものような強さは期待できないかな、とか。」
 
@@ -317,7 +317,7 @@ Nicolai Herzog…沈没。
 **Peset**：![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg)  
 **鍛冶**：![White mana](/assets/mana/white.svg)![Red mana](/assets/mana/red.svg)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog26.jpg)
+![](https://i.ormos.uk/4b/c1/4bc1e490f0a49902edd90d31c9784817d0ec57483e93490d549466a02397be49.jpg)
 
 肝心の緒戦を鍛冶がトリプルマリガン、しかしながら意趣返しに二戦目をダブル《ヴァルショクの魔術師/[Vulshok Sorcerer](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulshok+Sorcerer)》で完封。そんな具合で二人の新鋭対決は1勝1敗のタイとなっており、私がフューチャーマッチ・エリアに到着したときにはすでに3戦目がはじまっていた。どうやら、後手鍛冶が第5ターン目を迎えたところだった、
 
@@ -356,7 +356,7 @@ Nicolai Herzog…沈没。
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog23.jpg)
+![](https://i.ormos.uk/60/62/60623e9d0c3045c537f623261b6c34ef1a363d8292ae2923fcfe4717004fd7d4.jpg)
 
 先手Cornelisenは緑ベースにタッチ赤白という「リース」カラー。しかしながらハンドにあるのは《山/[Mountain](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)》と《平地/[Plains](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains)》のみという状態での発進。なんと、頼みは《霊気の薬瓶/Aether Vial》だ！
 
@@ -394,7 +394,7 @@ Cornelissenも目をパチクリし、「ナイスプレイ」と観戦してい
 
 ### Game 3
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog25.jpg)
+![](https://i.ormos.uk/30/81/3081483867d5ae41f4efcd8a04b1694ba23af267d4d8f7b37cbbc697aff622ce.jpg)
 
 藤田とCornelissenの戦いが三本目に移ろうというころ、オンライン覇者である重原はDirk Baberoskiへのチャレンジマッチの最終戦に突入していた。白緑が重原、Baberowskiが緑赤黒だ。脱線だが、代名詞でもあるスタンダードの「ウルザトロン」といい今回のドラフトデッキといい、重原 聡紀はいわゆる「緑使い」というキャラクターなのだろうか。
 
@@ -422,7 +422,7 @@ Cornelissenはここで《狼》でアタック宣言し、藤田はこれを《
 
 しかしながら、ここで藤田はスーパーアタッカー、《鉄棘の乱暴者/[Iron-Barb Hellion](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron-Barb+Hellion)》を引き当ててアタック宣言。場に緊張感が走るわけだが、なんとここでConelissenは…ドロー《光明の天使/[Luminous Angel](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminous+Angel)》！
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog24.jpg)
+![](https://i.ormos.uk/eb/19/eb19dc82ece1baa52c7f136a90d0d8b8499e9317cd256dd7def524492864d7e5.jpg)
 
 それでも殴り続けるしかない藤田は《角兜/[Horned Helm](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horned+Helm)》を纏わせてアタック宣言。これが通ってライフレースは一時的に藤田先行と言う具合になり、《本質の吸収/[Essence Drain](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Drain)》を《テル＝ジラードの狼/[Tel-Jilad Wolf](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Wolf)》に叩き込む。ライフは9対13となり、予断を許さない。
 
@@ -445,7 +445,7 @@ Cornelissenはここで《狼》でアタック宣言し、藤田はこれを《
 
 そう、プロツアー・チャンプ3名というポッドなのだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog21.jpg)
+![](https://i.ormos.uk/70/9b/709b072a9b34aa9a87e56c572e621cb724832ac91811d48ca1ee37464f551fec.jpg)
 
 無名の二人に挟まれてラッキーチャンスの気配を感じ取っている森 勝洋と対照的に、実に藤田 剛史のおかれたポジションは興味深い。なんせその3人のプロツアー・チャンプにはさまれており、しかも藤田の上家二人が**"The Brockafellers"**の名コンビ、《機知の戦い/Battle of Wits》大好きなJensenとParkerなのである。そう、日本で言うならば岡本 尋と石田 格が隣り合っているようなものだ。当然、彼らはピックに関して事前に示し合わせてきていることだろう。
 
@@ -461,7 +461,7 @@ Cornelissenはここで《狼》でアタック宣言し、藤田はこれを《
 
 *ミラディン*に関しての話では、藤田 剛史は《ドロスをうろつくもの/[Dross Prowler](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Prowler)》や《悲哀を持つもの/[Woebearer](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woebearer)》といった[Fear](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fear)（畏怖）軍団を早めにピックすることを心がけたという。そう、MD5という環境になって、以前よりもこの回避能力の有効性が際立つようになったと彼は言いたいのだ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog22.jpg)
+![](https://i.ormos.uk/0a/d1/0ad107878bf532cdf823b62c45b236bf29ee991f930ee53630e13655724366d6.jpg)
 
 一方のモリカツの初手は、いわゆる二択。《粉砕/[Shatter](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)》と《空狩人の巡回兵/[Skyhunter Patrol](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Patrol)》との択一で「これはきめうち白が決定でしょ！」ということで後者をピックしている。3手目で《まばゆい光線/[Blinding Beam](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Beam)》を見つけた森は、久々にあのフレーズを。
 

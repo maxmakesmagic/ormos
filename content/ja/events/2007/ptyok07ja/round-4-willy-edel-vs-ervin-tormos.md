@@ -157,7 +157,7 @@ render_recovery:
   - Sunlance
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R4_Edel.jpg">&#10;      <i>ウィリー・エデル</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/9c/10/9c10e9b6ac91b9193c5fce71b0589012a338f1c68e0714cf66bc5bb1ecd0e045.jpg">&#10;      <i>ウィリー・エデル</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 PTジュネーブで、共にトップ8フィニッシュを果たした2人が、横浜の地で再び戦いの火花を散らす。
 
@@ -183,7 +183,7 @@ Edelは、限定構築版白ウィニーの定番である《トロウケアの�
 
 ### Game 2
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R4_Tormos.jpg">&#10;      <i>アーウィン・トーモス</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/1f/cf/1fcf526b09f02c8e552cbdb0937748936a29c307184c4e8e688e5134875aac62.jpg">&#10;      <i>アーウィン・トーモス</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Tormosはマリガンスタートとなってしまうが、Edelも《トロウケアの影》を待機するのみで2ターン目にクリーチャーの召喚は無し。《聖なる後光の騎士》がプレイされたのはその次のターン。ちょっと噛み合ってない。
 

@@ -205,7 +205,7 @@ render_recovery:
   - Sudden Death
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R13_Canali.jpg">&#10;      <i>ピエール・カナーリ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/2d/69/2d69508e3cba89ffafcf18a9755ae88d60974ebd8bba7c1bb4edb967df0367ff.jpg">&#10;      <i>ピエール・カナーリ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 浅原のメガネが壊れたのは、4月1日の事だった。新しいメガネを買わないのか、という筆者の質問に、浅原はこう答えた。
 
@@ -229,7 +229,7 @@ render_recovery:
 
 《特務魔道士ヤヤ・バラード/Jaya Ballard, Task Mage》をキャストすると、土地のほとんどをサクリファイスして、無理やり《大いなるガルガドン》の待機を終わらせ、2体の《硫黄の精霊/Sulfur Elemental》とフルアタックしてきたのだ。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R13_AA.jpg">&#10;      <i>壊れたメガネの浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/6c/47/6c47452719311111499f77d24f160ff9b644134156c67032b0c3d7ca668809e9.jpg">&#10;      <i>壊れたメガネの浅原 晃</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 《取り消し/Cancel》をリムーブしながらの《応じ返し/Snapback》でなんとかこの難を逃れる浅原だが、しかし、青メインの浅原のデックにとって、《特務魔道士ヤヤ・バラード》はあまりにも脅威である。浅原は、《永劫の年代史家》をブロッカーとして残しつつ、《虹色のレンズ/Prismatic Lens》をキャスト。次のターンには《滅び/Damnation》でリセットする構えを作る。
 
@@ -253,7 +253,7 @@ render_recovery:
 
 浅原は2体の変異(両方とも《水深の予見者》)を場に送り出すが、《裂け目の稲妻/Rift Bolt》と《捕縛の言葉/Word of Seizing》がこれを除去する。Pierreの場に追加される《特務魔道士ヤヤ・バラード》。
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptyok07/R13_AA2.jpg">&#10;      <i>浅原 vs. カナーリ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/84/61/8461f4091288ed1d649fb43aa970fed5f483fa57e43edf963e2c2ffb7f061497.jpg">&#10;      <i>浅原 vs. カナーリ</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 詰め将棋のように、Pierreは浅原のライフを削っていった。
 

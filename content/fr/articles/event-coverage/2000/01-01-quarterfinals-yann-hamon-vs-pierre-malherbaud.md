@@ -48,7 +48,7 @@ render_recovery: []
 
 Les deux joueurs ont tous deux ete Champion de France, Yann etant le champion en titre. Les deux joueurs se sont deja rencontres lors de cette journee et le duel avait tourné à l'avantage de Pierre. 
 
-Cependant les joueurs etaient accord sur le fait que Yann avait plus que de bonnes chance de l'emporter et de prendre sa revanche tant son deck semblait taille pour battre Fires. En effet le deck de Yann comporte beaucoup d'artefact aux effets plus que genant pour le jeu de Pierre comme Piegepont et Grafted Skullcap.![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/FRENAT01/871.jpg)
+Cependant les joueurs etaient accord sur le fait que Yann avait plus que de bonnes chance de l'emporter et de prendre sa revanche tant son deck semblait taille pour battre Fires. En effet le deck de Yann comporte beaucoup d'artefact aux effets plus que genant pour le jeu de Pierre comme Piegepont et Grafted Skullcap.![](https://i.ormos.uk/75/c7/75c7b53d69a79ea39e91b043bf3b0cafc0ec1a20887707190099329127f20476.jpg)
 
 Premier match : 
 

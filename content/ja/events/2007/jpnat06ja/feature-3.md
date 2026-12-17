@@ -461,7 +461,7 @@ render_recovery:
   - Pillory of the Sleepless
   occurrences: 2
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/jpnat06/Fujiken.jpg">&#10;      <i>レジェンド・プレイヤー、藤田 憲一</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/5d/e4/5de4ea2aafe25dce5f4682cc29577f6efaca981cafa59413e9020bc035d897b6.jpg">&#10;      <i>レジェンド・プレイヤー、藤田 憲一</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 「昔、ハマってましたよ!」  
  「…なつかしいなぁ」  
@@ -512,7 +512,7 @@ render_recovery:
 
 **Round 1 : 藤田 憲一vs. 石井 隼人（スネーク）** 
 
-![](https://www.wizards.com/sideboard/images/jpnat06/Fujiken_Kuroda.jpg)
+![](https://i.ormos.uk/f8/51/f8518bb8984a5945ab939219f00dd71873d3a28c318eb9b14bdd3f8332e73c27.jpg)
 
 大切な仲間たちのサポートを受けられるということ。そして、そんな仲間たちとの旧交を温める機会だということも、藤田 憲一にとっては参戦の大きなモチベーションとなっているようだ。
 
@@ -535,7 +535,7 @@ render_recovery:
 
 **Round 2 : 藤田 憲一 vs. 入谷 健一（ボア）** 
 
-![](https://www.wizards.com/sideboard/images/jpnat06/R2_Fujiken.jpg)
+![](https://i.ormos.uk/3d/a8/3da813827e31bfde882b8a4549d26303ae7bab0977d657aad8b30d38af34d226.jpg)
 
 黒星発進となってしまった藤田が第2戦で戦った相手は「ボア」。これは《石の雨/Stone Rain》、《破砕/Demolish》、《未達の目/Eye of Nowhere》、《燎原の火/Wildfire》といったソーサリー呪文で盤面にプレッシャーを、とくにマナベースを攻撃するというアーキタイプだ。フィニッシャーとして採用されているのが、デッキ名にもなっているマグニボアこと《猛烈に食うもの/Magnivore》。
 
@@ -576,7 +576,7 @@ render_recovery:
 
 **■初日ドラフト RGD** 
 
-![](https://www.wizards.com/sideboard/images/jpnat06/Fujita_draft.jpg)
+![](https://i.ormos.uk/b3/2d/b32d95fb570a62e2a6d11863c58a6bc8a4381c75ac081661a4897de1f2b8d811.jpg)
 
 辛口で知られる「世界最強最速」の森 勝洋が「オレの次にプレイがうまい！」と絶賛する森田 雅彦（大阪）を上家にむかえてのドラフトとなった藤田。
 

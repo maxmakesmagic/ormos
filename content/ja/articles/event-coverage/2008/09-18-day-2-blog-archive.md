@@ -729,7 +729,7 @@ render_recovery:
 </div>
 </section>
 
-![Runed Stalactite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Runed+Stalactite)
+![Runed Stalactite](https://i.ormos.uk/cb/62/cb62c60af6944da55922a8cda56f5030f2f0b535b4c94bc756800e81bb199d5d.jpg)
 
 ――まずは仙波さんのローウィン＋モーニングタイドでの4-0デッキです。
 
@@ -1074,7 +1074,7 @@ render_recovery:
 
 **Tier 1 : ヒバリ/[Reveillark](https://web.archive.org/web/20080918000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark)**
 
-![Reveillark](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reveillark)
+![Reveillark](https://i.ormos.uk/73/30/733079dca37f27790b16983450ae2ee03d387725b29c71ec33c5f7745d07d988.jpg)
 
 安定性、デッキパワー共に環境トップクラスのアーキタイプだったが、フェアリーに対しての不利が叫ばれていた。ところが、そのフェアリーがイーブンタイド導入後に隆盛してきた赤単に対抗するシフトを敷き始めたことも追い風となり、今大会では最大勢力となった。
 

@@ -205,7 +205,7 @@ render_recovery:
   - Forest
   occurrences: 2
 ---
-![](https://www.wizards.com/sideboard/images/gpyoko04/jfm2_1.jpg)
+![](https://i.ormos.uk/c5/37/c537fae2fba49eee250dff25b159e80deb8ca90859d49b6f25f73f6529d188ce.jpg)
 
 第2ラウンドでは、早くも2人目のGPチャンプが登場する。
 

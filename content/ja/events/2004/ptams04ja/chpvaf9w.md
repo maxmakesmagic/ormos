@@ -333,7 +333,7 @@ render_recovery:
   - Neurok Spy
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptams04/fm15ja_1.jpg)
+![](https://i.ormos.uk/48/a3/48a329aefac6853d19bd01ec7173ee76ec35bc19e35215bf38b13cf332c75f47.jpg)
 
 Jonssonも藤田も、アーティファクト系デッキを操ってこの準決勝に勝ち上がって来た。しかしその構成は対照的と言っていいもので、Jonssonのデッキが《ペンタバス/Pentavus》《白金の天使/Platinum Angel》そして《メガエイトグ/Megatog》の超絶レアデッキの青赤なのに対し、藤田のそれは優良コモンとアンコモンで構成された親和系青黒である。  
  果たして決勝への切符を手に入れるのはどちらか。
@@ -367,7 +367,7 @@ Out: 《ヨーティアの兵/Yotian Soldier》《錆胞子の羊/Rustspore Ram�
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm15ja_2.jpg)
+![](https://i.ormos.uk/9f/a7/9fa7e3125243af38bb2841c8dfa0c6d48b5c36584b26d6a1326578bf2cd64231.jpg)
 
 再び藤田先手。今度は親和デッキの本領を発揮し、第2ターンの《銀のマイア/Silver Myr》から第3ターンに《チス＝ゴリアの鱗/Scale of Chiss-Goria》《金属ガエル/Frogmite》《厳粛な空護り/Somber Hoverguard》と一気に展開する。対照的にクリ－チャーを出せないJonssonは苦い顔である。
 
@@ -423,7 +423,7 @@ Jonssonの展開は確かに速いとは言えないが、平均的に見てそ�
 
 続く《記憶の仮面/Mask of Memory》こそカウンターしたJonssonだが、藤田はさらに《マイアの処罰者/Myr Enforcer》《秘宝の破滅/Relic Bane》までも送り出し、勝利に向けて殺到する。
 
-![](https://www.wizards.com/sideboard/images/ptams04/fm15ja_3.jpg)
+![](https://i.ormos.uk/93/e7/93e7e5dcf2492f15e1c31ab7dc02d5126805f3f88625bc45cf2b69ca8de5572b.jpg)
 
 一旦は《マイアの処罰者/Myr Enforcer》の攻撃を《ニューロックのスパイ/Neurok Spy》《金属ガエル/Frogmite》《金のマイア/Gold Myr》でブロックし、《チス＝ゴリアの鱗/Scale of Chiss-Goria》を使い《金属ガエル/Frogmite》を生き残らせるなどの抵抗を見せたJonssonだが、《マイアの回収者/Myr Retriever》でその《マイアの処罰者/Myr Enforcer》が舞い戻り、さらにそれに《ニューロックの滑空翼/Neurok Hoversail》が付くに至って、Johnsonはゆっくりと右手を差し出した。
 

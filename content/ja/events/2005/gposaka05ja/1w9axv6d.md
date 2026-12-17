@@ -49,7 +49,7 @@ render_recovery: []
 
 グランプリ大阪：[イベント案内](/en/events/2004/osaka05/grand-prix-osaka)
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds04/jpblog47.jpg"><br><i>2004年度の日本代表チーム</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4d/4e/4d4e278ae9e9e65ba4403474fa9a9ae1636f687cdbc241659709dbbae2c14859.jpg"><br><i>2004年度の日本代表チーム</i></td></tr></tbody></table>
 
 マジックの暦も2005年を迎え、さっそく1月8日（土）から1月9日（日）にかけて、グランプリ大阪が開催されることになった。この大会は**神河物語**を使用したチーム戦フォーマットのイベントで、三人一組でのエントリーとなる団体戦だ。もちろん、**マジック・ザ・ギャザリング**というゲームは基本的に一対一での対戦を前提とした個人競技であるわけで、これは特殊な方式のイベントと言える。日本選手権での上位三名が世界選手権の四日目（個人戦終了後）に「ナショナルチーム（日本代表選手）」を組んで挑戦するのもこのフォーマットで、プロツアーの舞台でも毎年一度は使用されているものだ。
 
@@ -90,7 +90,7 @@ render_recovery: []
 
 <table><tbody><tr><td><b>Ranking</b></td>&#10;<td><b>Name</b></td>&#10;<td><b>Rating</b></td>&#10;<td><b>Location</b></td>&#10;</tr>&#10;<tr><td>1</td>&#10;<td>Masashi Oiso</td>&#10;<td>2075</td>&#10;<td>Higashihiroshima-shi, HR , Japan</td>&#10;</tr>&#10;<tr><td>2</td>&#10;<td>Akira Asahara</td>&#10;<td>2052</td>&#10;<td>Sagamihara-shi, KG , Japan</td>&#10;</tr>&#10;<tr><td>3</td>&#10;<td>Terry Soh </td>&#10;<td>2036</td>&#10;<td>Petaling Jaya, Malaysia</td>&#10;</tr>&#10;</tbody></table>
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptbos03/864.jpg"><br><i>Akira Asahara with Hato-Beam a.k.a. “AA Beam” </i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/78/11/78115227f7de127d1e91434e1ee7cbbbcea3721dd6349420d43b6e9f8338e1af.jpg"><br><i>Akira Asahara with Hato-Beam a.k.a. “AA Beam” </i></td></tr></tbody></table>
 
 ご覧のとおり、12月29日付けのDCI Rankingのアジア総合（Composite）カテゴリーで首位を飾るのが**大礒 正嗣**（広島）で、二位が**浅原 晃**（神奈川）だ。大礒は昨年だけで見てもプロツアー2大会で決勝ラウンドに勝ち上がっているというプレイヤーで、通算で4回のプロツアーサンデーを経験しているという「日本のエース」だ。
 

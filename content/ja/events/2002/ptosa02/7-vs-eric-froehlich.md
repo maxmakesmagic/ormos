@@ -103,7 +103,7 @@ render_recovery:
 ---
 ### 
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a830.jpg)限定構築戦の強さは前回の PT 東京で証明され、今回も絶好調でスイス 6 回戦を勝ち抜き初日全勝をかけた同キャラ対戦に臨む藤田剛史。  
+![](https://i.ormos.uk/97/0f/970f6c55ac6097e66df400a85d2f037783a0764549b8ec8d891c90860853fce6.jpg)限定構築戦の強さは前回の PT 東京で証明され、今回も絶好調でスイス 6 回戦を勝ち抜き初日全勝をかけた同キャラ対戦に臨む藤田剛史。  
  前回 PT Best 8 の勢いのままに初日 6 連勝を果たした Eric Froehlich 。  
  初日全勝ポールポジションをとるのは果たしてどちらの青緑デッキだろうか？
 
@@ -125,7 +125,7 @@ render_recovery:
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptosa02/a831.jpg)今回も藤田が好調だ。  
+![](https://i.ormos.uk/5e/26/5e2613b73b9520d69ded36528d52741042886de0bc1c9713da95184fdc88db73.jpg)今回も藤田が好調だ。  
  Froehlich も 1 ターン目に《入念な研究/Careful Study》を打つなど、悪くは無いのだが...藤田は明らかに数段上回っていた。
 
 2 ターン目 Froehlich の《中略/Syncopate》を臭わすプレイも恐れず《野生の雑種犬》を出して序盤からダメージをたたき出す藤田、《日を浴びるルートワラ/Basking Rootwalla》も加わり加速し相手のキーカードはカウンターと最高の回りを見せる藤田。

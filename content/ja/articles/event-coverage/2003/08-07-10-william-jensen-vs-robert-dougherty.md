@@ -67,7 +67,7 @@ render_recovery: []
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/a791.jpg)
+![](https://i.ormos.uk/e8/64/e864cf04481e1ecf2cdbe5bb57e4c43ee2f68f3b7c0d6b7d71f6140374108d26.jpg)
 
 　先手となったDougherty だが、3 ターン目に召還したのは、今引いたばかりの《岩石樹の発動者/[Stonewood Invoker](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonewood+Invoker)》。取り替えさねばならない試合だが、展開がぴりっとしない。逆にドローも好調な Wiiliam は《虚ろの死霊/[Hollow Specter](https://web.archive.org/web/20030807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hollow+Specter)》を召還する。
 

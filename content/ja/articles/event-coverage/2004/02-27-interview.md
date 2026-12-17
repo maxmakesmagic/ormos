@@ -44,7 +44,7 @@ archive_source:
   sha256: 11aa75b17bf7655d4de43581f7c8cf22368805639dd8f5e7c8124f74146e747c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptkob04/day1wrja.jpg)
+![](https://i.ormos.uk/c7/b3/c7b30b4a34b88835e3a795c33262cc1771d3c596ba97226e94c775a4adff1d84.jpg)
 
 藤田剛史デザインの赤単色デッキにパイロットした黒田正城。彼は239人もの強豪たちの中でたった一人きりの栄誉を勝ち取ることになった。そう、8連勝による初日全勝である。
 
@@ -91,7 +91,7 @@ render_recovery: []
 **Sideboard**：ジンクス、という意味では鬼門というイメージはあるかもしれません。  
 **黒田**：グランプリだとブロック構築の札幌と浅原君が優勝したときのリミテッドの京都、それに日本選手権もダメやったからね。「四度目」はなくしたい（笑）
 
-![Furnace Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Furnace+Dragon)
+![Furnace Dragon](https://i.ormos.uk/54/c8/54c8993e72cfac9a0815f25dbe3aa0f70eb3250433199c72e6bc881ac61b4bf2.jpg)
 
 **Sideboard**：二日目、ぜひともがんばってください。ところで、今日のキーカードはその勢いをつけてくれた《炉のドラゴン/[Furnace Dragon](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Dragon)》だったとして、明日は決勝進出のために、どれにMVPをとってもらいましょうか？  
 **黒田**：えっと、明日が親和とあたるのが多いとしたら、やっぱり《減衰のマトリックス/[Damping Matrix](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damping+Matrix)》にがんばってもらいたいな。赤単やったとしたら、ほかの海外のデッキにはスピードまけしないと思うので。《爆片破/[Shrapnel Blast](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast)》でワンパンはやいからね。がんばりたいです。

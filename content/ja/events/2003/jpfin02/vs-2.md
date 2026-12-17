@@ -430,7 +430,7 @@ render_recovery:
   - Firebolt
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/jpfin02/931.jpg)
+![](https://i.ormos.uk/ba/34/ba3449ea4f9b2461468d21843fb9583c61704a584af694006a93d2700176c13d.jpg)
 
 檜垣といえば、昨年度の The Finals準優勝者。そして、対する中修は日本が誇る「シルバーコレクター」の一人。そう、どちらが勝っても念願の初タイトルという一戦がここで繰り広げられることとなった。
 
@@ -452,7 +452,7 @@ render_recovery:
 
 ### ■必殺のブラフ –Game 1
 
-![](http://www.wizards.com/sideboard/images/jpfin02/933.jpg)中村修平というプレイヤーがはじめて全国区となったとき、彼の二つ名はこうだった。
+![](https://i.ormos.uk/7f/47/7f47811d022dfeb0c81055bbd44a5c0bc8e8069a17152a58b71a832efe82416f.jpg)中村修平というプレイヤーがはじめて全国区となったとき、彼の二つ名はこうだった。
 
 「しゃみしゅう」
 
@@ -494,7 +494,7 @@ render_recovery:
 
 ### 仕組まれたドルイド –Game 2
 
-![](http://www.wizards.com/sideboard/images/jpfin02/934.jpg)　「よっしゃ！」
+![](https://i.ormos.uk/a1/ee/a1eeaf8d85dea5cdc22f553db65430e5f33810aeff47e539e642d47bb4009ea0.jpg)　「よっしゃ！」
 
 　と、気合を入れなおした檜垣。フェッチランドの連打から、《定員過剰の墓地/Oversold Cemetery》⇒《生き埋め/Buried Alive》という素晴らしい立ち上がりを見せる。
 

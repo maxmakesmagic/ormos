@@ -213,7 +213,7 @@ render_recovery:
   - Naturalize
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/gpyok03/a904.jpg)
+![](https://i.ormos.uk/3b/df/3bdf31e56bc4981c0146e2fc7035822ddb8b08379cd832520b2dd391ae348511.jpg)
 
 基本セットが第７版から８版への移行を目前に開催されたアマチュアオープントーナメント。プレーヤーが選らんだデックは以下のようなものであり、去り行く定番カード達《ラノワールのエルフ／Llanowar Elves》《対抗呪文／Counterspell》を惜しむかのようであった。 
 

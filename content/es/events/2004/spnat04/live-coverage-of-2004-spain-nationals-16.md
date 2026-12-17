@@ -53,7 +53,7 @@ archive_source:
   sha256: e085df12ddcfc2a2f97bf75d64ff3aa146e5fa84253109131c3329defdb329a5
 render_recovery: []
 ---
-![](https://www.wizards.com/sideboard/images/spnat04/fm1_1.jpg)
+![](https://i.ormos.uk/71/dc/71dcd3e8609039999cd0372ccd6fa9cac5602b146bac7f93176fc6889ad0272c.jpg)
 
 ### PARTIDA 1
 
@@ -93,7 +93,7 @@ Eugeni y su trasgo de primer turno, un trineo esta vez. Jorge comienza esta vez 
 
 Un par de turnos despues, Eugeni ya tiene a su creachispas en mesa, lo echo de menos en la anterior partida, y jorge un trabajador arcoligado y un ranácaro que poco dura ante las chispas de los trasgos. 
 
-![](https://www.wizards.com/sideboard/images/spnat04/fm1_2.jpg)
+![](https://i.ormos.uk/6c/53/6c535258c96e3f7b1ce46ea823433362aea3a6e00a9e51d7611d569f411cbada.jpg)
 
 Poco despues, hace su aparición el primer devastador arcoligado de Jorge. Pero Eugeni baja trasgo tras trasgo, y un comandante de sitiadores pinta toda la mesa de rojo trasgo. 
 

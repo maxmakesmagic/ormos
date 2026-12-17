@@ -85,7 +85,7 @@ render_recovery:
   - Welding Jar
   occurrences: 34
 ---
-![](https://www.wizards.com/sideboard/images/gpboc04/fm12_1.jpg)
+![](https://i.ormos.uk/a1/7b/a17b363b63ea897ca6d9b42b6e6ba2835f8073c6d86543eed867386c6a05f7c3.jpg)
 
 **Spiel 1:**  
  Didier gewinnt den Wuerfelwurf und faengt an. Als erstes beruehrt neben Laendern ein Leonin Scimitar auf Andres Seite den Tisch. In Runde 3 spielt Didier einen Tel-Jilad Wolf, den Andre mit einem Raise of the Alarm am Ende von Didiers Runde beantwortet. In Andres Runde kommt ein Leonin Shikari hinzu. Mit ihm kann er nun "instant" equippen. Er greift mit den Soldier-Token an, Didier blockt nicht, so equipped er spontan einen mit dem Scimitar und bringt Didier auf 17. Didier raecht sich mit dem Wolf, bringt Andre auf 18 und spielt einen Hematite Golem hinterher. Andre ist dran und greift mit den Token an. Didier block einen, der sogleich equipped wird. Didier kann den Golem nicht pumpen, da er ausgetapped ist. Nach dem Kampf legt Andre eine Pyrite Spellbomb hinterher und toetet den Golem. Didier ist dran, spielt aber nichts. Andre greift in seiner Runde wieder mit allem dran. Dieses Mal ist es Didier, der Andre mit einem Barbed Lightning auf Shikari austrickst. Dann block er den nicht equippten Token mit dem Wolf und geht auf 12. Andre legt noch einen Gold Myr nach und sagt " go". Didier ueberlegt, greift aber dann mit dem Wolf an, bringt Andre auf 16 und legt einen Tel-Jilad Exile hinterher. Andre kann in seiner Runde durch den zuvor gespielten Myr nun einen Emissary of Hope spielen, denn ausser einem Plains hat er nur Mountains vor sich liegen.  

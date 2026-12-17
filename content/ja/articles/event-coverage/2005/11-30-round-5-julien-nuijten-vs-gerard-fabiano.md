@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r5_nuijten.jpg)*昨年度世界王者、ジュリエン・ヌイテン*
+![](https://i.ormos.uk/26/01/26014a7ec94a466dc14553a83f7eec1d7f2f6928d63bb655bb9c2a3a3ab6ddb4.jpg)*昨年度世界王者、ジュリエン・ヌイテン*
 
 さて、「歴史と伝説」が１つのキーワードとなっている今回の世界選手権であるが、せっかくなので昨年度の王者についても見てみたいと思う。
 
@@ -72,7 +72,7 @@ render_recovery:
 丁度、フィーチャリングテーブルの話題になったので、今回のフィーチャリングテーブルについて軽く触れておこう。  
  世界選手権におけるフィーチャリングテーブルは、開催国の伝統的な様式をオマージュするというのがここ数年の通例となっている。例えばシドニーでの世界選手権の場合にはアボリジニーの生活様式をオマージュする…といった具合だ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r6_area.jpg)*和風フューチャリングエリア、あなたも観戦にいらしては？*
+![](https://i.ormos.uk/a5/59/a5595e2c631362042c95b8daaf6cb23bb33b2f11b1dc34f11bbb4b1a0c3ce4a1.jpg)*和風フューチャリングエリア、あなたも観戦にいらしては？*
 
 当然、それは今年の世界選手権についてもいえるわけで、開催国がどこかと言えば、それは当然日本であり、日本といえば何かといわれれば…われわれ日本人からすれば意見は色々あるだろうとは思うが、今回選択された物は畳と日本庭園、そして竹だったのである。今年のフィーチャリングテーブルは畳敷きなのである。
 
@@ -86,7 +86,7 @@ render_recovery:
 
 先攻はJulien改め「World Champion」さん。マリガンチェックが終わり、いざゲームスタートとなりまして、お互いが一枚ずつ土地を置いてGerardが《極楽鳥/[Birds of Paradise](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)》をキャストしたところで、ジャッジが「World Champion」さん肩をトントンと。
 
-![Ink-Eyes, Servant of Oni](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ink-Eyes%2C+Servant+of+Oni)
+![Ink-Eyes, Servant of Oni](https://i.ormos.uk/5c/b6/5cb67d89452fa32a04554e78ea885c2f267125622745ca5e068ffb75b4c15f53.jpg)
 
 はい、「World Champion」さんは晴れて**Julien Nuijten**さんに戻りましたとさ。
 
@@ -104,7 +104,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/r5_fabiano.jpg)*アメリカのジェラード・ファビアノ*
+![](https://i.ormos.uk/1b/8d/1b8d626da0e3f9733760be9e19a64be3312af7897868bd71619961e66d3deef7.jpg)*アメリカのジェラード・ファビアノ*
 
 後攻のGerardが１ターン目からギルドランド経由で《深き闇のエルフ/[Elves of Deep Shadow](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elves+of+Deep+Shadow)》をキャストしたのを見て、Julienが長考する。手札には《島/[Island](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)》も《沼/[Swamp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)》もあり、《マナ漏出/[Mana Leak](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak)》も《闇の腹心/[Dark Confidant](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)》もある。できればこのターンに《闇の腹心/[Dark Confidant](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)》をだしてアドバンテージシステムを完成させたい所ではあるが、やはり２ターン目の《惑乱の死霊/[Hypnotic Specter](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter)》は怖い。Julienが本当にそんなことを考えていたかどうかは定かではないが、長考の末に《闇の腹心/[Dark Confidant](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)》キャスト。当然返しのターンには《惑乱の死霊/[Hypnotic Specter](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter)》が登場。
 

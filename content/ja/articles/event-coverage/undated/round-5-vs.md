@@ -44,7 +44,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/957.jpg)
+![](https://i.ormos.uk/f1/08/f10865998512ed788f88b5b084afb91a6243951e24ddaf6c5ce5cc69a013216d.jpg)
 
 ルーキーオブザイヤーの森に対するは関西の古豪、大矢。森のデッキは白緑タッチ青であり、大矢のデッキは青黒をメインに赤の除去をタッチしている。
 
@@ -52,14 +52,14 @@ render_recovery:
 
 大矢の初手が思わしくなく、ダブルマリガンを余儀なくされる。しかも 5 枚になったハンドは土地ばかり。森は≪ Springing Tiger ≫、≪ Mystic Zealot ≫といった大型クリーチャーに加えて、≪ Puppeteer ≫や≪ Nantuko Disciple ≫のようなシステムクリーチャーを次々と召還し、対処しきれない大矢を圧殺した。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/958.jpg)
+![](https://i.ormos.uk/da/74/da7464f17209872752a00817b39575af4bdf11066236d95c6bf4605b90b46e2c.jpg)
 
 大矢 0 - 1 森
 
 ### Game 2
 
 今度は十分な土地に恵まれた大矢。 3 ターン目から順調にクリーチャーを召還する。森も負けじと≪ Werebear ≫、≪ Hallowed Healer ≫、≪ Nantuko Disciple ≫ 2 匹と対抗し、大矢の≪ DreamWinder ≫の行く手を阻む。少し場が固まったところで、大矢が≪ Diabolic Tutor ≫。≪ Vampiric Dragon ≫を手札に引っ張り、森の隙をうかがう。  
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi01/959.jpg) お互いに数ターン様子見を続けたが、森の全軍アタックから場が動き出し、森の≪Embolden ≫、≪ Aven Flock ≫、これに対し大矢が≪ Syncopate ≫で森フルタップ。ようやく≪ Vampiric Dragon ≫が場に出るが、すでに大矢のライフは 8 になっており、クリーチャーを 1 体でも通すと致命傷になってしまうので、仕方なくドラゴンをブロッカーとして使い捨てる。≪ Gravedigger ≫でドラゴンを回収し、 2 体目の≪ Dreamwinder ≫を戦線に加えてなんとか森の攻撃をくい止めようとするが、場に出ているクリーチャー数が 2 対 5 ではどうしようもなく、ブロックしきれなかったクリーチャーによってとどめを刺された。
+![](https://i.ormos.uk/ae/d2/aed28be8287c33d1ff7aa4faf1923f57df2d4f5ec505d4d8588d59c9962fc1c2.jpg) お互いに数ターン様子見を続けたが、森の全軍アタックから場が動き出し、森の≪Embolden ≫、≪ Aven Flock ≫、これに対し大矢が≪ Syncopate ≫で森フルタップ。ようやく≪ Vampiric Dragon ≫が場に出るが、すでに大矢のライフは 8 になっており、クリーチャーを 1 体でも通すと致命傷になってしまうので、仕方なくドラゴンをブロッカーとして使い捨てる。≪ Gravedigger ≫でドラゴンを回収し、 2 体目の≪ Dreamwinder ≫を戦線に加えてなんとか森の攻撃をくい止めようとするが、場に出ているクリーチャー数が 2 対 5 ではどうしようもなく、ブロックしきれなかったクリーチャーによってとどめを刺された。
 
 大矢 0 - 2 森  
  森 Wins

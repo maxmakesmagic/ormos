@@ -211,7 +211,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a835.jpg)　先手を取った Cornelissen が 1 マリガンするところからゲームがスタート。  
+![](https://i.ormos.uk/91/41/91415d6c85b66c6506317ea8740a72b9b7889a6067005a2cbbcb3bfe28929435.jpg)　先手を取った Cornelissen が 1 マリガンするところからゲームがスタート。  
  　  
  6 枚の初手は 2 枚の土地しかないが、 3 ターン目にはしっかり《臓器をすり砕く者/Organ Grinder》をキャストし、続けて《ミリキン人形/Millikin》と、マリガンを成功させ、序盤は順調。
 
@@ -242,7 +242,7 @@ Cornelissen 1 - 0 Herzog
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a836.jpg)
+![](https://i.ormos.uk/d7/14/d714ca551737d6705a5b0ea9911183d8d1920e5d3774d4fd233147fd2bfb58b6.jpg)
 
 　先手は Herzog に移り、調子よく 2 ターン目に《巡視犬/Patrol Hound》を出すが、そこで土地が平地 2 枚で止まり、次にキャストするのは《神秘の使い魔》。
 
@@ -265,7 +265,7 @@ Cornelissen 1 - 1 Herzog
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/ptnice02/a837.jpg)
+![](https://i.ormos.uk/b5/54/b5547f354a48e7435695b74a637d2887953fdf68fc2ee31a9d18bc6d53d510d5.jpg)
 
 　今回も 2 ターン目に《ミリキン人形》を置き、デッキのスピードアップを図る Cornelissen に対し、少しでも動きを遅らせようと《ミリキン人形》を《霊気の噴出》する Herzog 。
 

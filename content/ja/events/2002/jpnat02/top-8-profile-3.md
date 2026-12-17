@@ -220,7 +220,7 @@ render_recovery:
   - Meteor Storm
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/jpnat02/918.jpg)
+![](https://i.ormos.uk/da/9c/da9c18b5d2e4a68abd5c4d9a3f83ab7e82c692b26c01acb42355895239d38b5e.jpg)
 
 ### ■ すかーじ
 

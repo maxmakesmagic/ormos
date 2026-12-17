@@ -498,7 +498,7 @@ render_recovery:
 
 大会全体のデッキ傾向は、GP初日を席巻した白赤サイクリングがこの日も三分の一を占めている。
 
-![](http://www.wizards.com/sideboard/images/gpyok03/a942.jpg)白赤サイクリング 62名  
+![](https://i.ormos.uk/1e/7a/1e7a5bdb5dbd3d596e85b05adb796c93cde99e35bae329e6d6e2b2c7559cee31.jpg)白赤サイクリング 62名  
  ゴブリン召集 31名  
  ゾンビ召集 25名  
  ゴブリン 21名  

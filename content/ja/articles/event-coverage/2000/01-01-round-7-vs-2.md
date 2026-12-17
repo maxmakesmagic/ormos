@@ -44,7 +44,7 @@ archive_source:
   sha256: 5d9a7a1f1a06af015c2004dc7421a071d375938223d587e5c866ad4f49406926
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/955.JPG)
+![](https://i.ormos.uk/44/9d/449d4b0874f306ca9635c7ba8c7205cc844e5a76db57ef707e71ade1753790e2.jpg)
 
 共に Anchans として GP 台北準優勝した森と石田。  
  森はその年 Rookie of the Year を獲得し石田は GP 神戸優勝等、勢いに乗ってる感じがする 2 人だ。  
@@ -53,7 +53,7 @@ render_recovery: []
 
 ### Game 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/953.JPG)
+![](https://i.ormos.uk/e7/e4/e7e4f26d95e738011ec5c9584f0371221b622014a4941086ddc6dadc0bf6035d.jpg)
 
 Zombie vs illusion Donate 共に自分で練りこまれたパーツが入ってるのがポイントだ。  
  石田の《 Hermit Druid / 隠遁ドルイド 》を森が《 Counterspell / 対抗呪文 》した以外には共に妨害といった妨害は無く双方共によく回っていたが《 Intuition 直観 》からの《 Accumulated Knowledge / 蓄積した知識 》を打っている森のほうが優位に進んでいるように見える。  
@@ -64,7 +64,7 @@ Zombie vs illusion Donate 共に自分で練りこまれたパーツが入って
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpsen01/952.JPG)
+![](https://i.ormos.uk/2c/c5/2cc5d77a772ea20ccb8ef2dcfc6cf38ca0fcc95cb4dc8ce03be67c0f645a8feb.jpg)
 
 石田の《 Wild Mongrel / 野生の雑種犬 》を森が《 Force of Will 》から Game 2 は始まった。  
  Illusion - Donate は早いターンに出る《 Fire/Ice 火/水 》では除去できないクリーチャーに非常に弱いためせざるを得ないだろう。  

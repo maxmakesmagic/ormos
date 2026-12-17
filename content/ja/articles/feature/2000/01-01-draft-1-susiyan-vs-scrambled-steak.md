@@ -61,7 +61,7 @@ archive_source:
   sha256: 1b8fb8f2c91f5697ff48f9045a71883579d7042900b5d5894dda6336c766520a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/892.jpg)本日 2 日目からはチームロチェスタードラフトが始まる。  
+![](https://i.ormos.uk/39/ce/39ce5b03fc1c06a89269c8eee2eade1711bb0ba927e80194724831bd85ba7263.jpg)本日 2 日目からはチームロチェスタードラフトが始まる。  
  チームシールドも難しいが、チームロチェスターは時間制限の中でのすばやい判断を要求される非常に高度な技術のいるレギュレーションだ。  
  では見事 2 日目に 6-1 で通過した 2 つのチームの紹介をしよう。
 

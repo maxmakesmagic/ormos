@@ -44,7 +44,7 @@ archive_source:
   sha256: 258bae4d1a96043c08120c3d2cc6822941c4e2188812ddf3e6d498835f13293a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a358.jpg) これで最後となるマスターズ。その決勝はティンカーとエンチャントレス対決だ。
+![](https://i.ormos.uk/53/2b/532b5a71a58e9def2b3678154606fc0f756483ae99a62f7ad75a1772022f1869.jpg) これで最後となるマスターズ。その決勝はティンカーとエンチャントレス対決だ。
 
 環境の高速化が著しいエクステンデッドの出した結論は、結局のところグランプリ広島から変わらずコンボデッキに落ち着くことになったようだ。
 
@@ -56,7 +56,7 @@ render_recovery: []
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a357.jpg) どちらも鬼回りがあり得るマッチアップだけに非常に重要な初手。  
+![](https://i.ormos.uk/a3/d8/a3d82f12e3836a913d1d4f9579465acb64ad2027da3fef3f907e5ff470225167.jpg) どちらも鬼回りがあり得るマッチアップだけに非常に重要な初手。  
  ここで Maher にかなり凶悪な手札が。
 
 《古えの墳墓/[Ancient Tomb](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb)》《島/Island》《厳かなモノリス/[Grim Monolith](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Monolith)》《スランの発電機/[Thran Dynamo](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thran+Dynamo)》《金属細工師/[Metalworker](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker)》《激動/[Upheaval](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)》《マスティコア/[Masticore](https://web.archive.org/web/20030511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore)》。

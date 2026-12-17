@@ -101,7 +101,7 @@ render_recovery: []
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb7.jpg)*鍛冶 友浩*
+![](https://i.ormos.uk/fd/2b/fd2bd04e7b125fdeb7e63c5b0b0eb37e320fbea585479f6808a4d508045ca2ba.jpg)*鍛冶 友浩*
 
 初日の終盤では「デッキ構築の天才(=Resident Genius)」**藤田 剛史**（大阪）のパフォーマンスに少し話題をさらわれてしまったきらいがあるかもしれないが、やはり**鍛冶 友浩**（埼玉）と**斉藤 友晴**（東京）の合作となった"Scepter-Chant"は注目すべきデッキだ。何といっても、プロツアー初参加というプレイヤーを含めた6人の使用者の全員が初日を突破という抜群の安定性は、やはりデッキが強いという単純な事実を意味している。
 
@@ -154,7 +154,7 @@ render_recovery: []
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb8.jpg)*今日の藤田 剛史は、とにかくスゴイ*
+![](https://i.ormos.uk/38/bc/38bcda6528b679d2daefabc23cd4e31f91bd7fe060da6d74015a92190cbc0df6.jpg)*今日の藤田 剛史は、とにかくスゴイ*
 
 ここまでを9勝1敗で駆け抜けている二人の"Boros Deck Wins"がフューチャーマッチに招待されたので、藤田の試合を中心にお届けしよう。
 
@@ -202,7 +202,7 @@ Novekoff、あっという間に投了。
 
 藤田 剛史、通算成績が9勝1敗に。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb9.jpg)*津村 健志（左）と*
+![](https://i.ormos.uk/3d/60/3d6042d46b5e07778fc2d266297a0d01ff6ea5d6f260f1bf7fd5f99e2de341c9.jpg)*津村 健志（左）と*
 
 一方その頃。
 
@@ -223,7 +223,7 @@ Novekoff、あっという間に投了。
 *by Kenji Suzuki*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/r11tsumura.jpg)*石田 格のデザインした Dredge-a-Tog で快進撃を続ける津村 健志*
+![](https://i.ormos.uk/f9/5c/f95cdf233952b2b11e580ac9f372f98695f92ddb794db808028db4a37c8f52ae.jpg)*石田 格のデザインした Dredge-a-Tog で快進撃を続ける津村 健志*
 
 "[Dredge](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dredge)-a-Tog"の津村と、初日全勝時の人、《ゴルガリの墓トロール/Golgari Grave-Troll》発掘デッキこと"Golgari Madness"のCraig Jonesとの戦い。お互い発掘をコンセプトとしているが、決め手となるカードはお互い違う、少しだけ似たもの同士の戦いである。
 
@@ -259,7 +259,7 @@ Jonesは再びサイクリングから《壌土からの生命》を発掘。す
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/r11jones.jpg)*Golgari Madnessデッキで初日を全勝したCraig Jones*
+![](https://i.ormos.uk/a2/36/a236fde03712dcef312f3a55a11f295515b3d5f8a303f10fa25df458425e22e0.jpg)*Golgari Madnessデッキで初日を全勝したCraig Jones*
 
 1ゲーム目でたっぷり25分。あと2本取らなければいけないJonesにとっては、出来れば早めに2本目を取って3本目に行きたいところだが、果たしてどうなるか。
 
@@ -287,7 +287,7 @@ Jonesは《起源》能力で《野生の雑種犬》を回収。それをその
 
 やはり1本目と同じく、お互い場にはほとんど何も出ない静かな戦い。
 
-![Tsabo's Decree](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tsabo%27s+Decree)
+![Tsabo's Decree](https://i.ormos.uk/63/c5/63c55a0f340c49c4714043d0a249ba472daf36c9caecfb781397a0b0c7b112d5.jpg)
 
 Jonesは先ほどの救出劇で墓地に落ちていた2枚目の《ゴルガリの墓トロール》を発掘で回収。そして4枚目の《綿密な分析》。その後《野生の雑種犬》。そしてもう1体。しかし2体目は《魔力の乱れ/[Force Spike](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike)》2枚がかりで津村がカウンターする。
 
@@ -309,7 +309,7 @@ Jonesは先ほどの救出劇で墓地に落ちていた2枚目の《ゴルガ�
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb11.jpg)*2004年日本選手権決勝戦と同じ顔ぶれ*
+![](https://i.ormos.uk/7e/61/7e61c5201b75c0deea4fdb12528890ad6a140c3720e37b8f00c7e99dfdaccd02.jpg)*2004年日本選手権決勝戦と同じ顔ぶれ*
 
 ここまでを10勝1敗という素晴らしい成績で飾っているのは場内でたった二人だけ。そして、奇しくも1年前の日本選手権の決勝戦で見えた間柄でもある彼らが、ここでフューチャーマッチへと招待された。多くの観客が見守る中、津村は果たして[あの決勝戦のリベンジ](https://web.archive.org/web/20051030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/jpnat04ja/fin1)を果たすことが出来るだろうか？
 
@@ -365,7 +365,7 @@ Jonesは先ほどの救出劇で墓地に落ちていた2枚目の《ゴルガ�
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb12.jpg)*1枚だけ投入していた《溶鉱炉の脈動》がとうとう火を噴いた！*
+![](https://i.ormos.uk/38/c7/38c725f7294a430fe89569d1e3633611c1722e7c2490ed65ac5565bfcbfe66a6.jpg)*1枚だけ投入していた《溶鉱炉の脈動》がとうとう火を噴いた！*
 
 今日はやたらと**藤田 剛史**の試合ばかりをお届けしているが、とにかく彼はスポットライトの下（フューチャーマッチ）にひたすら呼ばれ続けるのである。そして、13回戦の戦いを終えた現段階で明日まで生き残れそうな日本人は、藤田（2敗）、津村（2敗）、有田（3敗）の3人だけだ。
 
@@ -391,7 +391,7 @@ Jonesは先ほどの救出劇で墓地に落ちていた2枚目の《ゴルガ�
 
 藤田の《今田家の猟犬、勇丸/[Isamaru, Hound of Konda](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isamaru%2C+Hound+of+Konda)》と《ゴブリンの軍団兵/[Goblin Legionnaire](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Legionnaire)》を《激発/[Violent Eruption](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Violent+Eruption)》で一掃し、互いの《巣立つドラゴン/[Fledgling Dragon](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fledgling+Dragon)》が相打ったところで、《尖塔の源獣/[Genju of the Spires](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Spires)》を展開！
 
-![Umezawa's Jitte](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
+![Umezawa's Jitte](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)
 
 藤田は《溶岩の投げ矢/[Lava Dart](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Dart)》でなんとか暫く持ちこたえていたが、最後は《ゴブリンの軍団兵/[Goblin Legionnaire](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Legionnaire)》の「白い能力」、つまり2点のダメージ軽減によって「投げ矢作戦」を打ち破られてしまい、敗北した。
 
@@ -417,7 +417,7 @@ Jonesは先ほどの救出劇で墓地に落ちていた2枚目の《ゴルガ�
 *by Kenji Suzuki*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb13.jpg)
+![](https://i.ormos.uk/34/32/3432b5cdbfb660a875f820ac52a4159f3f444db9e9ce534c16840dec579783d4.jpg)
 
 3敗でこれ以上負けると厳しくなる有田、なんとかここから踏みとどまっていけるか。デッキは"Scepter Chant"である。対戦相手のChrisは《春の鼓動/[Heartbeat of Spring](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartbeat+of+Spring)》《精神の願望/[Mind's Desire](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)》デッキ。
 
@@ -441,7 +441,7 @@ Jonesは先ほどの救出劇で墓地に落ちていた2枚目の《ゴルガ�
 
 ### Game 2
 
-![Cunning Wish](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cunning+Wish)
+![Cunning Wish](https://i.ormos.uk/b2/a5/b2a57a434eedc1f8327146a2ee5cafe25dc912e1dcfb59106a23e50620914394.jpg)
 
 後手の有田がここで土地1枚のハンドをマリガン。ライブラリの上をちらっと見て、「やってたら死んでたー」と思わず苦笑い。
 
@@ -487,7 +487,7 @@ Chrisのエンドで天使が表になったところで、Chrisが動き出す�
 
 《嘘か真か/[Fact or Fiction](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction)》をキャストし、土地、《桜族の長老/[Sakura-Tribe Elder](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)》、《けちな贈り物/[Gifts Ungiven](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)》、《郷愁的な夢/[Nostalgic Dreams](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nostalgic+Dreams)》、《精神の願望/[Mind's Desire](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind%27s+Desire)》の中から、土地と長老と贈り物の3枚が手札に入る。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb14.jpg)
+![](https://i.ormos.uk/68/c9/68c97831c04d4b0215a1efb4227f540258adcc06ba6cd287978150cac57bf5de.jpg)
 
 そして《早摘み/[Early Harvest](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest)》。コンボエンジンが高らかにうなり声を上げる。
 
@@ -507,7 +507,7 @@ Chrisのエンドで天使が表になったところで、Chrisが動き出す�
 *by Keita Mori*
 
   
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb15.jpg)*Gerard Godinez Estrada*
+![](https://i.ormos.uk/83/34/8334c094a97da0cde1da3f6ba603180bdaaf1ccfe8d506599ba42c5194bc79dd.jpg)*Gerard Godinez Estrada*
 
 最終ラウンドのPairing（組み合わせ）が発表され、合意による引き分け（いわゆるID）を選択することが出来た**藤田 剛史**（大阪）と**津村 健志**（広島）がベスト8進出を確定させた。二人ともキャリア通算で三度目のプロツアーサンデーであり、有田もこの試合に勝った上で周囲の状況が味方すれば…「もしかして」という位置にいる。いわゆるタイブレイカーラインにいて、有田のオポネントマッチパーセンテージは決して高くないのだ。
 
@@ -545,7 +545,7 @@ Gerardは4マナ4/4の《ロクソドンの教主/Loxodon Hierarch》を召喚�
 
 **有田 1-1 Gerard**
 
-![Orim's Chant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orim%27s+Chant)
+![Orim's Chant](https://i.ormos.uk/39/df/39df0b1948489c7bf790d2bce95c6278317e33fc8bc907756c27874ee9852bd5.jpg)
 
 「天使以外なんも未来が見えないハンドやったからね」と有田
 
@@ -567,7 +567,7 @@ Gerardは4マナ4/4の《ロクソドンの教主/Loxodon Hierarch》を召喚�
 
 すでに7枚のハンドのあるGerardに対して有田は「無力化マシーン」こと"Scepter Chant"をアップキープに起動する。それにあわせてGerardは《起源》の墓地回収能力を起動し、「何を回収すべきか考える」。そして、通常のドローによって9枚にふくれあがったハンドから2枚を捨ててターンを終えなくてはならないので、またまたGerard「何を捨てるべきか考える」わけだ。これには、結構バカにならない時間がかかるわけで、試合の残り時間はみるみるうちに10分をきった。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/jb16.jpg)*有田 隆一*
+![](https://i.ormos.uk/d3/3c/d33cf658602742d6a655b4c33d76d6efc162cde85da1b7ff5979f353acf22f92.jpg)*有田 隆一*
 
 この、グレーゾーン、もしくはアウトかもしれない遅延行為に対して、有田はかなりエキサイトする。ヘッドジャッジを呼びつける大騒ぎになった。
 

@@ -209,7 +209,7 @@ render_recovery:
 
 ### Game 2
 
-![](https://www.wizards.com/sideboard/images/natjp03/a939.jpg)先手を取った藤田だが、またもここで渋い顔。
+![](https://i.ormos.uk/0e/f8/0ef8f2876fed121c0222fd889282116ee9e5e609dabef5f0a7ff8cf6dadf1799.jpg)先手を取った藤田だが、またもここで渋い顔。
 
 たっぷり悩みぬいた結果、藤田がマリガンを宣言をして 6 枚でキープすると、前川もマリガン。
 
@@ -227,7 +227,7 @@ render_recovery:
 
 ### Game 3
 
-![](https://www.wizards.com/sideboard/images/natjp03/a941.jpg)藤田ここで 3 回連続のマリガンを宣言。  
+![](https://i.ormos.uk/58/c7/58c77cbd8f13c6f5a1f6dfd628bc05b7c506bfa34c1298fdd2ca85d7c1e94352.jpg)藤田ここで 3 回連続のマリガンを宣言。  
  それもダブルマリガンである。
 
 　

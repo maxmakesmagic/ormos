@@ -130,7 +130,7 @@ Wesentlich interessanter sind da schon die Versionen, mit denen unter anderem Ra
 
   
 
-![Weird Harvest](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Weird+Harvest)
+![Weird Harvest](https://i.ormos.uk/59/c7/59c7a0996c53b1c0ea50587e14a38f1edbf44e686b69c200c2c5c087726982f9.jpg)
 
 Wie man sieht, handelt es sich hierbei grob um die Version, mit der Luis Scott-Vargas bereits im Finale steht. Dieses Deck verzichtet auf [Chord of Calling](https://web.archive.org/web/20081102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chord+of+Calling), [Wirewood Hivemaster](https://web.archive.org/web/20081102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Hivemaster) und [Essence Warden](https://web.archive.org/web/20081102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Warden) und setzt stattdessen voll und ganz auf Kombo und Geschwindigkeit. Davon zeugen allein schon die vier Elves of the Deep Shadow. Manuel berichtete davon, dass er bereits zweimal in der zweiten Runde gewonnen habe – ohne [Glimpse of Nature](https://web.archive.org/web/20081102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature), ausschließlich mit [Weird Harvest](https://web.archive.org/web/20081102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weird+Harvest)! Wie das genau funktioniert sei an dieser Stelle der Kreativität des Lesers überlassen, ich weiß es nämlich nicht.
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 3a2f98a5dfcd628f4cf147c76505eee64f5453b3b8bbda67344a72496f56a9f7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a895.jpg)　ファーストドラフトを 8 タテで勝ち進み、往年の神がかった強さを思い出させる Finkel。  
+![](https://i.ormos.uk/81/0d/810dfa061245f07a512dccf81991791302530f2b19133d433505ad316caf3141.jpg)　ファーストドラフトを 8 タテで勝ち進み、往年の神がかった強さを思い出させる Finkel。  
  　対する Canu は PT シカゴマスターズで優勝を飾ったプレイヤーであることは皆さんご存知だろうか。
 
 　「力対力」の対決が今行われようとしている。
@@ -61,7 +61,7 @@ render_recovery: []
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a897.jpg)
+![](https://i.ormos.uk/63/a6/63a6a146490c84dcbcbac4ead96a26a1b0e0be25b285b90985c3bd5f3c141567.jpg)
 
 　先手 Finkel は 2 ターン目、《ワイアウッドのエルフ/[Wirewood Elf](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Elf)》から 3 ターン目《梢を這うもの》で +2 と流れるように展開し、対する Canu も 2 ターン目に《火花鍛冶/[Sparksmith](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith)》を呼べたのだが、そんな貧弱な火力でこのクリーチャーを除去する事はかなわない。
 
@@ -75,7 +75,7 @@ render_recovery: []
 
 　再び Canu の先手。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a896.jpg)
+![](https://i.ormos.uk/29/9b/299bd259a91756f50a9f88ad4ca19cc680aa6bd75182969b2fcfc46232fe8f71.jpg)
 
 　《卑劣なアヌーリッド》、《刀刃スリヴァー/[Blade Sliver](https://web.archive.org/web/20030509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+Sliver)》、とパワー 3 を持つクリーチャーで序盤を展開。
 

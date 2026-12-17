@@ -157,7 +157,7 @@ render_recovery:
 
 ### Game 1
 
-![](http://www.wizards.com/sideboard/images/gpnag04/r4_okamoto.jpg)和やかな雰囲気の中、ダイスロールで岡本先攻。静かにキープした岡本に対し、大塚はマリガン。
+![](https://i.ormos.uk/83/d1/83d1a7123e0a0e862e95b4ffc7b380466881dccf602d5b1773b6c65e0bc013c2.jpg)和やかな雰囲気の中、ダイスロールで岡本先攻。静かにキープした岡本に対し、大塚はマリガン。
 
 《森/Forest》を並べ合う立ち上がりから、やはり同じように《ぶどう棚/Vine Trellis》《忘却石/Oblivion Stone》を置き合う2人。顔を見合わせて苦笑。
 
@@ -173,7 +173,7 @@ render_recovery:
 
 ### Game 2
 
-![](http://www.wizards.com/sideboard/images/gpnag04/r4_otsuka.jpg)続いて先攻は岡本。入念なシャッフルを繰り返す岡本に対し、大塚は先程の勢いを繋げたいのだろう、早々とシャッフルを終わらせて待つ。
+![](https://i.ormos.uk/a7/d4/a7d4a4891791dc1418cf04e87999b9dad168740c4642ec4d1fc8173755367ac1.jpg)続いて先攻は岡本。入念なシャッフルを繰り返す岡本に対し、大塚は先程の勢いを繋げたいのだろう、早々とシャッフルを終わらせて待つ。
 
 先程のリプレイのように、岡本はキープ、大塚はマリガンをそれぞれ宣言。静かにゲームが開始されるのも同じ。
 

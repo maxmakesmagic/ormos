@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds04/jpblog46.jpg)*歴史的な「最強チーム」ということが証明された2004年度日本代表*
+![](https://i.ormos.uk/aa/19/aa192a306eaaa75da52cb2229bbc5c8048fbfb39120b6bf3a543a3d7e6d844e3.jpg)*歴史的な「最強チーム」ということが証明された2004年度日本代表*
 
 2004年10月からはじまった14ヶ月間の死闘の果て、19歳の若者が日本人として初の栄冠を勝ち取ることになった。一年間を通じてもっとも活躍したプレイヤーを表彰するシーズンMVP、「2005年度プレイヤー・オヴ・ジ・イヤー」に**津村 健志**（広島）が輝いたのだ。これは、F-1で言うところのドライバーポイント最多獲得者、つまりワールドチャンピオンにも相当する快挙である。
 
@@ -77,7 +77,7 @@ render_recovery:
 
 **津村**　「とにかく、みなさんのおかげですよ。特にかっちん（森 勝洋）とイタルさん（石田 格）に完全に頼り切っているというか、単純に強いデッキをいつも提供していただけてるんで、ホントありがたいです。それにつきます。」
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds05/jpoy.jpg)*2005 Player of the Year*
+![](https://i.ormos.uk/42/5f/425fb70c49edb33be0cfc54230ab998c8443eed172e71a12037fde0b99f11e46.jpg)*2005 Player of the Year*
 
 この14ヶ月で津村はプレミアイベントに18回出場しており、そのうちの7回で決勝ラウンドに勝ち進んでいる。成功をおさめた7回のイベントの内訳をフォーマット別に分析すると、
 
@@ -97,7 +97,7 @@ render_recovery:
 
 **津村**　「関西の皆さんやイソさんと一緒にアメリカをまわれたのは、世界選手権でSironに植えつけられた苦手意識を克服するのに大きく役立ちました。あと、友達がたくさん出来たのも嬉しいですね」
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnii05/qf_oiso_tsumura.jpg)*GP新潟では津村と大礒が準々決勝で直接対決を行った*
+![](https://i.ormos.uk/96/cc/96cc31e8c2bb6cfdd10877f87f35b6da9d770b2a41d5b731b196138de48c61db.jpg)*GP新潟では津村と大礒が準々決勝で直接対決を行った*
 
 海外遠征によって精神的な強さを見につけた津村は、ほどなく国際舞台でのブレイクを果たすことになる。そう、グランプリ横浜でベスト4入りを果たした"One Spin"として、**斉藤 友晴**(東京)と**鍛冶 友浩**(埼玉)とともにプロツアー・アトランタの決勝ラウンドへと勝ち進んだのだ。
 
@@ -211,7 +211,7 @@ PTフィラデルフィア準優勝　（明神）
 
 実際、世界でたった一人しか得ることの出来ない《豪華な贈り物》をも津村は手にしてしまったわけだから…まさしく津村は《けちな贈り物/[Gifts Ungiven](https://web.archive.org/web/20051203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven)》とともにある存在と言えよう。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptphi05/jqf1_1.jpg)*石田 格のアドバイスは、津村のプロツアー準優勝に大きく貢献した*
+![](https://i.ormos.uk/46/b1/46b1900ba1a482d49601e5ea83d4ef59f3eccac2f67dd8d04d62e21c3482e2be.jpg)*石田 格のアドバイスは、津村のプロツアー準優勝に大きく貢献した*
 
 **津村**　「なんにしても、僕はまだまだ全然というプレイヤーですよ。構築力はさっき挙げたような人たちの足元にも及ばないし、そもそもリミテッドともなるとプレミアイベントの初日突破すら難しい状態ですから。イソさんや森田（雅彦）さんのプレイを見るたびに、自分もああいうレベルに近づきたいと思っています。あと、心配なのは…全然ラヴニカの環境がつかめないんですよね。ギルドだらけで多色化しすぎっていうか、正直、これからもっともっと練習していかないと」
 

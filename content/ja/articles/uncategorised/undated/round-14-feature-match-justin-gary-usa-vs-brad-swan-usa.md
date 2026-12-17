@@ -53,7 +53,7 @@ archive_source:
   sha256: 60810f95a08371e91e06dff8fad9e48f96c74ff65eda63aec4c9963a43bc6f4c
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/548.jpg)*Brad Swan vs. Justin Gary*
+![](https://i.ormos.uk/1e/8a/1e8ad5de5b538590cba8b2c21bf1519f8a40c3e2446f4e4a870fbd888122e5c9.jpg)*Brad Swan vs. Justin Gary*
 
 　勝てばベスト８。余りに重要な一戦である。
 
@@ -85,7 +85,7 @@ render_recovery: []
 
 　Volcano Imp 、Power Armor と出し合い、更に Swan が Dromar's Attendant を。再び Imp に Mourning が張り付く。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/550.jpg)*Brad Swan*
+![](https://i.ormos.uk/f2/25/f22563c0743e66f30a10a008e4abe57571f536d5473162ab973f2f936abe2a70.jpg)*Brad Swan*
 
 　ここで、なんと。従者が首を垂れて出てきたものとは。 Darigaaz's the Igniter そのものであった。
 

@@ -405,7 +405,7 @@ render_recovery:
   - Temporal Eddy
   occurrences: 1
 ---
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/R11%20Ibamoto.jpg">&#10;      <i>射場本 正巳</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/e8/f0/e8f0aa566e147917aafe7b1466b92af4f381a29712a0386a6b0408f6b8e46a6e.jpg">&#10;      <i>射場本 正巳</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 大多数の人は知らないと思うが、日本ではじめてブレイクしたリミテッドプレイヤーが、この射場本である。97年10月に行われたプロツアーマインツで射場本は初日を全勝し、二日目は若干調子を崩したものの18位という当時の日本としては大殊勲な成績を残している。ちなみに、このときのフォーマットはテンペスト×3のロチェスタードラフト。シャドーがぶんぶんぶぶんと走り回っていた環境だ。
 
@@ -429,7 +429,7 @@ render_recovery:
 
 **射場本 1 – Mark 0** 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/sideboard/images/ptkob06/R11%20Mark.jpg">&#10;      <i>射場本 正巳</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/30/9b/309b465a1ef684fd23cb0a89ac1d2f9ed77b0126476754b6fb63c02e746dcbc3.jpg">&#10;      <i>射場本 正巳</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 ### Game 2
 

@@ -102,7 +102,7 @@ render_recovery:
   - Organ Grinder
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/mastersosa02/a435.jpg)
+![](https://i.ormos.uk/80/e4/80e4e47b7e40637a82a8345b0a74ef7cf16e1d08747ba87e77d845b97be4937a.jpg)
 
 石田格率いる Panzer Hunters は昨年の雪辱を晴らし日本人初の Masters 優勝なるか？はたまた Kai Budde 率いる Phoenix Foundation が Kai に初の Masters 優勝の栄冠を与えることが出来るのか？
 

@@ -61,7 +61,7 @@ render_recovery:
   - Bonesplitter
   occurrences: 5
 ---
-![](http://www.wizards.com/sideboard/images/itnat04/fm11_1.jpg)
+![](https://i.ormos.uk/f3/9e/f39e09aa23090c30a2d97db04ea0f6152e524ed972d55b0547a9411a0f76d8a4.jpg)
 
 1° Game
 
@@ -90,7 +90,7 @@ Daniele D'Amico-Simone Rossi: 1-1
 
 Terzo game.
 
-![](http://www.wizards.com/sideboard/images/itnat04/fm11_2.jpg)
+![](https://i.ormos.uk/c8/00/c800ad12c64fdf778e386c2e8ee6f59497adeece98406605c1f510cc65a22ca5.jpg)
 
 Simone questa volta parte bene con vari spell, quali Ingegnere Vedalken, Predatore Anodet, Messaggero Psichico e Bonesplitter.  
  , Myr rosso e Demonietto.  

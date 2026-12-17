@@ -920,7 +920,7 @@ render_recovery:
 
 **◆浅原晃：Alluren ⇒ Tinker** 
 
-![](http://www.wizards.com/sideboard/images/gphir03/a981.jpg)
+![](https://i.ormos.uk/ba/fd/bafd4ef2f515f8cebb8856619c5d6271f90374a371836c1b9f620f6df4732187.jpg)
 
 ヒューストンでは《アカデミーの学長/Academy Rector》システム入りの《魔の魅惑/Aluren》デッキで見事Top 16進出しているのが浅原晃。
 
@@ -1085,7 +1085,7 @@ render_recovery:
 
 **◆石田格：メダリオン・サイカトグ ⇒ スライ** 
 
-![](http://www.wizards.com/sideboard/images/gphir03/a996.jpg) **デッキ選択理由**：...やっぱり、シカゴもあったので時間は足りなかったですね。
+![](https://i.ormos.uk/90/45/9045bf150becec8ce48ecf86217d2d1e74e8bbab25d878b015da571d469ce2bd.jpg) **デッキ選択理由**：...やっぱり、シカゴもあったので時間は足りなかったですね。
 
 **主な仮想敵**：サイカトグ
 
@@ -1233,7 +1233,7 @@ render_recovery:
 
 **◆藤田剛史：Angry Hermit Ⅱ ⇒ Red Deck Wins(= Burn)** 
 
-![](http://www.wizards.com/sideboard/images/gphir03/a994.jpg)
+![](https://i.ormos.uk/1d/43/1d438f5848adec86575a7e6e4ee6c2cd7113779bbcc2b16e1099bd34d773e4b4.jpg)
 
 Bob Maherがヒューストンの決勝ラウンドでプレイしていた「Angry HermitⅡ」のデザイナーということで、実際には遠征しなかったにもかかわらず...もっとも話題に上ったのが彼だった。いつも独特の観点からデッキチョイスすることで知られている藤田だが、はたして広島にむけてはどのような備えをしてきたのだろうか？
 

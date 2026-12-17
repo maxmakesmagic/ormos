@@ -63,7 +63,7 @@ Nun, der Schweizer Matthias Künzler, der bisher in diesem Jahr mit zwei Grand P
 
 ![Ad Nauseam](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ad+Nauseam)
 
-![Mind's Desire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind%27s+Desire)
+![Mind's Desire](https://i.ormos.uk/f0/fd/f0fd23eddee6bc4d278684a12318d83a029317a68b9948b4e7c2e8ec533d412d.jpg)
 
 <section class="archive-deck" data-deck id="matthias_knzler_pt_berlin_tag_zwei">
 <h2>Matthias Künzler, PT Berlin, Tag Zwei</h2>

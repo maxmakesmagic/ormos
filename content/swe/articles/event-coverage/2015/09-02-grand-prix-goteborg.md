@@ -44,7 +44,7 @@ archive_source:
   sha256: f6fc3cd2bbdaaac0c32e749d9da7d4e085ca9d2b8fa06e5cf66622e53c88bbc7
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPGOT01/982.jpg)
+![](https://i.ormos.uk/67/d9/67d9973b4e7a9982699b45dd1eed88ef17e4310db6acddc0c63cba81db01342c.jpg)
 
 Grand Prix Göteborg har samlat så gott som hela svenska magic eliten. Av de 25 högst rankade spelarna i Sverige är det bara tre stycken som inte spelar: Martin Jordö (Arrangör), Kristian Hellman (Hoppas fortfarande på en Masters inbjudan?) och Tomas "Power T" Andersson (som studerar i USA).
 

@@ -181,7 +181,7 @@ render_recovery:
   - Overrun
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds07/qfMori.jpg">&#10;        <i>森 勝洋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/68/6a/686a3465855af3b67792a93cd90650f2ded5f7135947951a355d0fe5e6a6a8d8.jpg">&#10;        <i>森 勝洋</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 *森：黒緑エルフ*  
  *Peleg：黒緑白《包囲の搭、ドラン/Doran, the Siege Tower》* 
@@ -252,7 +252,7 @@ Player of the Yearを決めた直後、斎藤 友晴(東京)はこう語った�
 
 **Game 3** 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds07/qfPeleg.jpg">&#10;        <i>Uri Peleg</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/9a/cc/9accb642ee590e82595c0481c2b803ea951e20fc945ce8e4995f0d42574cc27a.jpg">&#10;        <i>Uri Peleg</i>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Hall of Fameセレモニーの為に、久方ぶりにトーナメント会場に姿をあらわした元祖「帝王」Kai Budde(ドイツ)は、こう語った。
 

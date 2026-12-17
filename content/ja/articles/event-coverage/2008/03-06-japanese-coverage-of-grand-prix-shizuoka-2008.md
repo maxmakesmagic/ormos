@@ -205,7 +205,7 @@ Standings
 
 *By Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/QF-Mitamura.jpg)*三田村 和弥*スイスラウンドの最終戦となったRound 16。
+![](https://i.ormos.uk/bc/5b/bc5b96d72dfd549edf509d3c6037469501e39d1628baeac65587386b41860100.jpg)*三田村 和弥*スイスラウンドの最終戦となったRound 16。
 
 ほぼ決勝ラウンド進出を確定させた三田村 和弥(千葉)の最終戦の対戦相手は増野 良輔(茨城)であった。三田村は増野に対し投了し、結果、増野がトップ8進出を決めたのだった。
 
@@ -259,7 +259,7 @@ Standings
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/QF_Masuno.jpg)*増野 良輔*増野のマリガンでゲームスタート。
+![](https://i.ormos.uk/81/ae/81ae2ac30ab929d4d8f4e28cfbdd297f26d28cea7272c8555be40e99e23910fc.jpg)*増野 良輔*増野のマリガンでゲームスタート。
 
 後手の増野が《ラノワールのエルフ》から《レンの地の克服者》と続け、《樹上の村/[Treetop Village](https://web.archive.org/web/20080306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village)》と併せて猛烈なビートダウン。
 
@@ -287,13 +287,13 @@ Standings
 
 ### Q5.　今回の日本滞在での、一番印象に残っている思い出を教えてください。
 
-<table><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/QQ_Aleksi.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/QQ_tim.jpg"></td>&#10;			<td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/QQ_oli.jpg"></td>&#10;		</tr><tr><td><b>Aleksi Briclot(アーティスト／仏):</b></td>&#10;			<td><b>Tim Willoughby(英語ページ取材記者／英):</b></td>&#10;			<td><b>Olivier Ruel(プロプレイヤー／仏)</b></td>&#10;		</tr><tr><td>良い思い出が沢山あるので一つだけ選ぶのはとても難しいですが、古典文化と近代的な都市が共存しているコントラストが印象に残っています。静岡の浅間神社で日本の伝統文化に触れ、その翌日に東京の渋谷では映画のブレイドランナーの世界の中のような景色を楽しみました。また来てみたい国ですね。</td>&#10;			<td>刺身が美味しかったのと、女の子がめちゃめちゃかわいかったこと！</td>&#10;			<td>ベスト8に勝ち残れたことだね！</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/0b/83/0b8392e74c345a3541a03c11d90e07230a6301239354f1ceae6c5ec54b2de47a.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/82/7a/827aa28d679077833e60b0de07ea11def5aa72414aff3c053579f75dd4a15363.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/db/5a/db5a01b9f68439bfbd9cb583f19a6dd98218af07d30772a0a8d522f697a754ff.jpg"></td>&#10;		</tr><tr><td><b>Aleksi Briclot(アーティスト／仏):</b></td>&#10;			<td><b>Tim Willoughby(英語ページ取材記者／英):</b></td>&#10;			<td><b>Olivier Ruel(プロプレイヤー／仏)</b></td>&#10;		</tr><tr><td>良い思い出が沢山あるので一つだけ選ぶのはとても難しいですが、古典文化と近代的な都市が共存しているコントラストが印象に残っています。静岡の浅間神社で日本の伝統文化に触れ、その翌日に東京の渋谷では映画のブレイドランナーの世界の中のような景色を楽しみました。また来てみたい国ですね。</td>&#10;			<td>刺身が美味しかったのと、女の子がめちゃめちゃかわいかったこと！</td>&#10;			<td>ベスト8に勝ち残れたことだね！</td>&#10;		</tr></tbody></table>
 
 ## 準々決勝ダイジェスト
 
 *By Daisuke Kawasaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/QF-fujimoto.jpg)*津村 健志（広島）と戦う藤本 太一（東京）*そうそうたるメンバーがそろったGP静岡トップ8。
+![](https://i.ormos.uk/30/45/3045295e6c9ff1bd1db0f759450c2aaf69f5bfd02d6afae3f856f43e17f535dd.jpg)*津村 健志（広島）と戦う藤本 太一（東京）*そうそうたるメンバーがそろったGP静岡トップ8。
 
 これだけのメンバーの対戦をお伝えしないのは、石油価格の高騰している昨今では信じられないほどの資源の無駄だと思われるので、ダイジェストという形でではあるがお送りしておきたい。
 
@@ -319,7 +319,7 @@ Standings
 
 **■Olivier Ruel(フランス) vs. 浅原 晃(神奈川)**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/QF-AA.jpg)*浅原は樽や金子の分まで頑張りたかったが...* Olivierのデックのシークレットテックとも言える《悪名高き群れ/[Notorious Throng](https://web.archive.org/web/20080306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Notorious+Throng)》が突き刺さり、ドローに恵まれない浅原のライフが削りきられてしまった**Game 1**。
+![](https://i.ormos.uk/65/eb/65eb02a54066d6c1b947adbeb7f4e184af1d0188cbe0b1dff42f34686d5e4258.jpg)*浅原は樽や金子の分まで頑張りたかったが...* Olivierのデックのシークレットテックとも言える《悪名高き群れ/[Notorious Throng](https://web.archive.org/web/20080306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Notorious+Throng)》が突き刺さり、ドローに恵まれない浅原のライフが削りきられてしまった**Game 1**。
 
 **Game 2**は、2ターン目に登場した《苦花/[Bitterblossom](https://web.archive.org/web/20080306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom)》が場に圧倒的な数のフェアリートークンを送り込み続ける。
 
@@ -333,7 +333,7 @@ Standings
 
 *By Naoaki Umesaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/QF-Ishimura.jpg)*石村 信太朗(埼玉)*・石村 信太朗(埼玉)
+![](https://i.ormos.uk/82/49/82498fbb0c8b7027dfc6abd9eae96df099aa74ca2d1c185f33f19e57123f5293.jpg)*石村 信太朗(埼玉)*・石村 信太朗(埼玉)
 
 『高校選手権』準優勝などの戦歴を持つ石村、このシーズンは『グランプリトライアル大会』にて『白単キスキンビート』を使用して3Bye(不戦勝)を獲得、ホテルを取らず野宿旅の遠征となったグランプリ本戦も13勝3敗の6位で決勝トーナメント進出と好調を持続してきている。
 
@@ -355,7 +355,7 @@ Standings
 
 **Game 1**
 
-![Doran, the Siege Tower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran%2C+the+Siege+Tower)
+![Doran, the Siege Tower](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)
 
 ダイスロールの結果、高橋が先攻。「マリガンチェックします」と威勢よく宣言し、初手を確認する。《誘惑蒔き/[Sower of Temptation](https://web.archive.org/web/20080306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation)》《名も無き転置/[Nameless Inversion](https://web.archive.org/web/20080306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Inversion)》《呪文づまりのスプライト/[Spellstutter Sprite](https://web.archive.org/web/20080306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellstutter+Sprite)》土地4枚という内容を見るやいなや、ノータイムでマリガン。 戦前に語っていたように、悠長な動きになってしまうような手札に明るい未来は無いからだ。
 
@@ -467,7 +467,7 @@ Standings
 
 **津村**　「オリ(Olivier)がどうしても餃子食べたいって言うもので...」
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/SF-ruel.jpg)*餃子LOVEですっかりおなじみのRuel* 
+![](https://i.ormos.uk/a9/dc/a9dc1650cb94357f5d8adb602e11ae014011d30347ffcb29001622a135380167.jpg)*餃子LOVEですっかりおなじみのRuel* 
 
 対戦相手である津村が来るまでの間、高橋 優太(東京)は黙々と津村のデックリストをみながら準決勝に向けて精神を集中させていた。
 
@@ -493,7 +493,7 @@ PTジュネーブトップ8の栗原 伸豪(東京)、そして、高橋が共�
 
 **Game 1**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/SF-Kenji.jpg)*津村 健志*先手の津村がまずはマリガン。
+![](https://i.ormos.uk/db/34/db34f7b834d3448dce2ed563f2abb1e58cd72a07723889ae420be8998242d057.jpg)*津村 健志*先手の津村がまずはマリガン。
 
 高橋が1ターン目に《祖先の幻視/[Ancestral Vision](https://web.archive.org/web/20080306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision)》を待機。一方の津村も2ターン目に《精神石/[Mind Stone](https://web.archive.org/web/20080306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone)》とお互い順調なスタート。
 
@@ -553,7 +553,7 @@ PTジュネーブトップ8の栗原 伸豪(東京)、そして、高橋が共�
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/SF-Takahashi.jpg)*高橋 優太* 双方マリガンは無し。
+![](https://i.ormos.uk/6a/e8/6ae84a0612c8c498ca5257c892a3cf1f3b03fecc619488dfbc32db94a57f6aa7.jpg)*高橋 優太* 双方マリガンは無し。
 
 高橋は、またも《祖先の幻視》の待機からゲームをスタートする。
 
@@ -597,7 +597,7 @@ PTジュネーブトップ8の栗原 伸豪(東京)、そして、高橋が共�
 
 *By Keita Mori and Naoki Kubouchi*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/vintage.jpg)*「三國志ヴィンテージ」二人のファイナリスト、阿南（左）と小野* いま、特定地域で着々とコミュニティが広がりつつあるのがエターナルフォーマット（ヴィンテージ／レガシー）だ。そして、ここグランプリ静岡でもたしかなニーズに応えるべく、日曜日に「三國志ヴィンテージ」という併催イベントが用意された。文字通り、優勝商品が未開封の「ポータル三國志」のディスプレイと大盤振る舞い。
+![](https://i.ormos.uk/fd/5c/fd5c7a15d7d5eeea1ca589eaebdf255800d617c05c305ce750c3d839031d75e6.jpg)*「三國志ヴィンテージ」二人のファイナリスト、阿南（左）と小野* いま、特定地域で着々とコミュニティが広がりつつあるのがエターナルフォーマット（ヴィンテージ／レガシー）だ。そして、ここグランプリ静岡でもたしかなニーズに応えるべく、日曜日に「三國志ヴィンテージ」という併催イベントが用意された。文字通り、優勝商品が未開封の「ポータル三國志」のディスプレイと大盤振る舞い。
 
 「いやいや、ポータル3が大盤振る舞いなわけないでしょ！」と思われる事情通なオールドファンもいらっしゃるかもしれないが、実は、現在のエターナル形式でこのセットのカードが使えるようになっており、たとえば《伝国の玉璽/Imperial Seal》といったカードにかなり需要があるというご時勢になっている。
 
@@ -1297,7 +1297,7 @@ PTジュネーブトップ8の栗原 伸豪(東京)、そして、高橋が共�
 
 *By Naoaki Umesaki*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/shake.jpg)*力強い握手から決勝のフェアリー対決がはじまる*長かった『グランプリ静岡』も、いよいよ最終マッチ。参加者827名の頂点を決める戦いは、"新やる気のイデア"高橋 優太(東京)と、"世界最強兄弟の弟"Olivier Ruel(フランス)による『青黒フェアリー』の同系対決となった。
+![](https://i.ormos.uk/e6/2c/e62c090976dbeda3e8e0946e2f42b5fc439656f87a23c37417109bdf82ea9450.jpg)*力強い握手から決勝のフェアリー対決がはじまる*長かった『グランプリ静岡』も、いよいよ最終マッチ。参加者827名の頂点を決める戦いは、"新やる気のイデア"高橋 優太(東京)と、"世界最強兄弟の弟"Olivier Ruel(フランス)による『青黒フェアリー』の同系対決となった。
 
 最近では『プロツアー・クアラルンプール』にてジョン・フィンケル(アメリカ)が優勝を飾り見事な復活を果たしていたり、Paul Cheon(アメリカ)が構築戦のグランプリ（クラクフ・バンクーバ）を連覇していたりと明るいニュースが続いている海外勢。
 
@@ -1394,7 +1394,7 @@ Olivierも、待機が明けてプレイされる高橋の《祖先の幻視/[An
 
 1体は《霧縛りの徒党》でブロックして返り討ちにするも、4体の攻撃が本体に通りOlivierのライフは15から7に。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpshi08/KJ2.jpg)
+![](https://i.ormos.uk/15/17/151722183ffcb022eda476a5b090c716b75405e63f4719e5b9ab2b58cbcbb248.jpg)
 
 Olivierは《霧縛りの徒党/[Mistbind Clique](https://web.archive.org/web/20080306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistbind+Clique)》アタックから、ノーマルモードでの《悪名高き群れ/[Notorious Throng](https://web.archive.org/web/20080306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Notorious+Throng)》をプレイ。4体のトークンを出し、高橋のアタックに耐えようとするが、もはや抵抗もここまで！
 

@@ -334,7 +334,7 @@ render_recovery:
   - Aura Blast
   occurrences: 1
 ---
-![](http://www.wizards.com/sideboard/images/jpnat02/908.jpg)
+![](https://i.ormos.uk/65/e5/65e5fa6dd9c4b166f14376a30f1a832e7929dba239c2b0a4c94fa1ee825401ad.jpg)
 
 　2002 年度日本選手権準々決勝。
 
@@ -406,7 +406,7 @@ render_recovery:
 
 ### Game 3
 
-![](http://www.wizards.com/sideboard/images/jpnat02/907.jpg)
+![](https://i.ormos.uk/29/b4/29b480be552d71fb4ae94e849dc3b99a49efae09b1d7adcc1a8ed67da07012dd.jpg)
 
 　いきなり後のなくなった岡本は、またも土地 1 枚の初手でマリガン。リソース破壊を主眼とする相手のデッキにはいかにも辛い･･････。
 

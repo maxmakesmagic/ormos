@@ -44,7 +44,7 @@ archive_source:
   sha256: 2a1946d24656d9d2a5df5477b42ba970a8092243c1a3f841c0835d75902bcada
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a830.jpg)
+![](https://i.ormos.uk/a2/ab/a2ab47a367abc41f4fd91f8155366e975403a386be7c2551170904126ead595c.jpg)
 
 　ドラフトといえば Gary Wise とそういうイメージがあるがそのドラフト界の大御所に挑むのはフィーチャーマッチは初めてだというアメリカの新鋭 Matthew Cory 。経験が勝つか勢いが勝つか興味深いところである。
 
@@ -64,7 +64,7 @@ Cory も《樹を跳ねるロリアン/[Treespring Lorian](https://web.archive.o
 
 **Game 2**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a829.jpg)
+![](https://i.ormos.uk/09/a7/09a71330cc834e1d2d8d94049ceaf176860c9ac7c5026adcbb50ef3b63d7eaee.jpg)
 
 　先手 Cory は《岩石樹の発動者/Stonewood Invoker》でスタート。これは Wiseの《ゴブリンの裏切り者/[Goblin Turncoat](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Turncoat)》と相打ちになるが、さらに変異を呼んで Gary が召喚した《ワイアウッドの野人/[Wirewood Savage](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Savage)》をさきほど呼んでいた変異の《スカークの匪賊/[Skirk Marauder](https://web.archive.org/web/20030510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Marauder)》を表に向けて除去。序盤は Cory のペースで進む。
 

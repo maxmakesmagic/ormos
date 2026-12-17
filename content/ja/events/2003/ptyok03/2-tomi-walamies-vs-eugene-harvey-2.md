@@ -235,7 +235,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a952.jpg"><br><i>'Jelly' Walamies</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ac/f2/acf20083fdd1ec9a5047f0e04e8a93206ab5c6dcdd571979217d8e26f2df6f04.jpg"><br><i>'Jelly' Walamies</i></td></tr></tbody></table>
 
 引退説もささやかれていたがニースでの復活によりここ横浜にもやってきた Tomi Walamies と去年のアメリカチャンピオンでありチームCMUの中心人物でもある Eugene Harvey との対戦。
 
@@ -249,7 +249,7 @@ render_recovery:
 
 さらに Eugene は《樹を跳ねるロリアン/Treespring Lorian》、ミラーマッチ最強の《アヌーリッドの濁り水潜り/Anurid Murkdiver》と展開してくる。このままではいけない Walamies ではあるが呼べるのは《萎縮した卑劣漢/Withered Wretch》、《切り刻まれた軍勢/Severed Legion》、《ゴブリンの裏切り者/Goblin Turncoat》といまいちな奴らばかり。対照的に、Eugene はさらに《ブロントセリウム/Brontotherium》を追加してクリーチャーのサイズに差をつけてくる。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a950.jpg"><br><i>Eugene Harvey</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/29/b8/29b8054991fcd7e1b617e5946c3473fa5224265d3130d3c0b7139e855839284d.jpg"><br><i>Eugene Harvey</i></td></tr></tbody></table>
 
 Walamies も《森林守りのエルフ/Timberwatch Elf》を出すがもちろん《ブロントセリウム/Brontotherium》が《森林守りのエルフ/Timberwatch Elf》を挑発し、《ゴブリンの裏切り者/Goblin Turncoat》と合体ブロックした際に《残酷な蘇生/Cruel Revival》をうたれ...《アヌーリッドの濁り水潜り/Anurid Murkdiver》をとめられない Walamies はここで投了。
 
@@ -263,7 +263,7 @@ Walamies にとっては散々なゲームだった。
 
 2ターン目に《宝石の手の徘徊者/Gempalm Strider》、3ターン目に Walamies の変異に《虫つぶし/Swat》これは《冥府の世話人/Infernal Caretaker》を除去、《クローサのむさぼり獣/Krosan Vorine》、《憑依された死者/Haunted Cadaver》表出しと動いてくる。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/a951.jpg"><br><i>Round 2 Feature Match</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/69/88/6988b874082d0f3531e06a57a179fb5a945ff8201569c3077f1d5498fbb475a0.jpg"><br><i>Round 2 Feature Match</i></td></tr></tbody></table>
 
 対する Walamies は次の変異と《にらむローガン/Glowering Rogon》増幅は0とだすがそこに悲劇が待っていた。返しのターンで Eugune は、フルアタックをし、《クローサのむさぼり獣/Krosan Vorine》は《にらむローガン/Glowering Rogon》を挑発、 Walamies は《憑依された死者/Haunted Cadaver》を変異でブロックするが、《クローサのむさぼり獣/Krosan Vorine》に《ワイアウッドの誇り/Wirewood Pride》、《憑依された死者/Haunted Cadaver》に《活力の魔除け/Vitality Charm》と打たれ、《憑依された死者/Haunted Cadaver》の能力で《死の脈動/Death Pulse》、《残酷な蘇生/Cruel Revival》という強力カードを失ったあげく場のクリーチャーは全滅して Walamies は呆然。
 

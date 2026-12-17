@@ -1063,7 +1063,7 @@ render_recovery:
 ---
 初日突破ですら困難なチームシールドというレギュレーションを見事 5-1 で切り抜けた Ayumi Gundan 。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptbos03/a895.jpg"><br><i>あゆみ軍団</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5c/ab/5cabd6064e92a3863b4b459a1736f26873327045ff78f0e4770a30f119a9a069.jpg"><br><i>あゆみ軍団</i></td></tr></tbody></table>
 
 4-2 からでは 5-0 ないしは 4-0-1 というスコアが要求されるのだが、これが 5-1 スタートならノルマは 3-1-1 （推定）となり、日曜日進出という話もにわかに現実味を帯びてくるわけだ。
 
@@ -1172,7 +1172,7 @@ Hurd が《エイヴンの救い手》を流して《熟達の刃の精鋭》。
 
 **#3**  
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptbos03/a894.jpg"><br><i>I Blame Bung</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/34/e3/34e30e4cbccb8a2522d66f110389bab47a99c8b7528d2552f73f03a90817bc68.jpg"><br><i>I Blame Bung</i></td></tr></tbody></table>
 
 Hurd 《急襲する鉤爪兵/Swooping Talon》  
  Elgar 《岩石樹の発動者》  

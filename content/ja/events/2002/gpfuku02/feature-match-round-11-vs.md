@@ -151,7 +151,7 @@ render_recovery:
 
 ### Game 1
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/920.jpg"><br><i>Tsuyoshi Fujita</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/b4/b9/b4b9f527a80e8ebbeacc9bda9c375f871d5bf606dd7aa6b620fe26ad8d73276c.jpg"><br><i>Tsuyoshi Fujita</i></td></tr></tbody></table>
 
 先手藤田、お得意の青緑をプレイし、《熊人間/Werebear》、《ハイドロモルフの守護者/Hydromorph Guardian》、《小枝を歩くもの/Twigwalker》と一気にカードを展開するが、 3 枚で土地が止まってしまう。  
  八朔のデッキは黒緑で、メインに《腐臭の地/Rancid Earth》を 3 枚据えたデッキになっており、土地が止まった藤田に脅威のスペルが襲い掛かるが、 1 発目はカウンターし、 2 発目はそのまま食らったが、所詮は土地破壊。この作戦は少々無謀ではないか。
@@ -174,7 +174,7 @@ render_recovery:
 
 ### Game 3
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpfuku02/919.jpg"><br><i>Jinpei Hassaku</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c9/4b/c94b8bf2ccdfca61d3659e3892e33175242509266c1777e8362938446244fd2e.jpg"><br><i>Jinpei Hassaku</i></td></tr></tbody></table>
 
 先手藤田、 3 ターン目に《綿密な偵察/Deep Reconnaissance》を撃ち、マナを加速したところで《エイヴンの風読み/Aven Windreader》、《エイヴンの風読み/Aven Windreader》、《ハイドロモルフのカモメ/Hydromorph Gull》と連続でキャストし、完全に場は藤田が支配している。
 

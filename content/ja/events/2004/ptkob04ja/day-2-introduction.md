@@ -69,7 +69,7 @@ render_recovery:
   - Fireball
   occurrences: 1
 ---
-![](https://www.wizards.com/sideboard/images/ptkob04/day1.jpg) 
+![](https://i.ormos.uk/17/4c/174ced1031433b5a8d20aaed7169e54dd7a5d03f49d1ac8b38d28467dd8d7933.jpg) 
 
 初日8回戦を5勝3敗以上というスコアで勝ち上がってきた強豪たち87人が神戸国際展示場へと帰ってきた。いまや、国別で分類すれば日本勢はアメリカを抜いて最大勢力となっており（Round 9 Country Breakdown参照）、「初日全勝男」黒田正城やプロツアー・アムステルダムを準優勝した藤田修といった関西勢がその一団を先導していることになる。彼らがプレイしている赤単色のメタデッキは藤田剛史のデザインで、藤田のブロック構築デッキは3大会連続で初日全勝という大記録を成し遂げたことになる。
 

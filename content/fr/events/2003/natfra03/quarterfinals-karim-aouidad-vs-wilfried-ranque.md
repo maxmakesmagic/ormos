@@ -113,7 +113,7 @@ Wilfried gagne le toss, avec un dé aimablement prêté par le patriarche bienve
 
 Pas de mulligan dans cette partie.
 
-![](http://www.wizards.com/sideboard/images/natfra03/a925.jpg)
+![](https://i.ormos.uk/8e/e4/8ee44121d09d2e54989b1e9dbd66f68e2421ee5f4535dacf26d0990af428ee09.jpg)
 
 Karim bénéficie d'un très bon départ avec careful study pour rootwalla et wonder au tour 1, mongrel au tour 2 et arrogant wurm au tour 3, le tout protégé par deux circular logic... difficile pour Wilfried d'arrêter cet assaut, surtout qu'il souffre de problèmes de mana.
 

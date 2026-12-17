@@ -45,7 +45,7 @@ archive_source:
   sha256: 287220e2a31705a5e6beb4e999da174cc2b04b1162955ae995b456fd7c5d8861
 render_recovery: []
 ---
-![](http://www.wizards.com/sideboard/images/gpnagoya02/a961.jpg)**Ferenetic Efreet**  
+![](https://i.ormos.uk/bd/02/bd0253c28acfe1599a58cce1ee3d9bae4b6a56aaf7043fa9ca8e0fed9dd3ae40.jpg)**Ferenetic Efreet**  
  　A 堂山剛志  
  　B 小宮忠義（こみちゅー）  
  　C 藤田修（ふじしゅー）
@@ -97,7 +97,7 @@ render_recovery: []
 
 **藤田 vs 窪内**
 
-![](http://www.wizards.com/sideboard/images/gpnagoya02/a962.jpg)　勝負の全てはこの試合にかかっている。まずは窪内が先勝。だが、二本目を藤田が取り返した三戦目。まずは藤田が攻める。《飛びかかる虎/Springing Tiger(OD)》、《リサトグ/Lithatog(OD)》《空に射るもの/Skyshooter(OD)》と並べ、虎に《シートンの願望/Seton's Desire(OD)》を装着。場にはそれなりに並んだ土地。だが、窪内の場に並んだ《日を浴びるルートワラ/Basking Rootwalla(TO)》《神秘の使い魔/Mystic Familiar(TO)》《ナントゥーコの信奉者/Nantuko Disciple(OD)》そして全てアンタップしたまま待ち構えている４枚の土地。  
+![](https://i.ormos.uk/57/fb/57fb3091b04489c9ea51ec5e61886edda93c9489b16d1a392e3cb7ef89523fbd.jpg)　勝負の全てはこの試合にかかっている。まずは窪内が先勝。だが、二本目を藤田が取り返した三戦目。まずは藤田が攻める。《飛びかかる虎/Springing Tiger(OD)》、《リサトグ/Lithatog(OD)》《空に射るもの/Skyshooter(OD)》と並べ、虎に《シートンの願望/Seton's Desire(OD)》を装着。場にはそれなりに並んだ土地。だが、窪内の場に並んだ《日を浴びるルートワラ/Basking Rootwalla(TO)》《神秘の使い魔/Mystic Familiar(TO)》《ナントゥーコの信奉者/Nantuko Disciple(OD)》そして全てアンタップしたまま待ち構えている４枚の土地。  
  　これを確認した藤田はターンを終了。この後、使い魔と射るものが相殺。引きの悪い藤田を尻目に、窪内はようやく土地を引き始め、手札で我慢と根性で時を待っていた《エイヴンの群れ/Aven Flock(OD)》を召喚。
 
 　そしてこれが止まらない。信奉者の力を借り、確実にえぐるように叩き込まれる４点のダメージクロック。げふごふと藤田の体力がみるみる削がれていく。

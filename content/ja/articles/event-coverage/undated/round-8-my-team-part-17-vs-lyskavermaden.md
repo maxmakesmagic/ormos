@@ -37,7 +37,7 @@ archive_source:
   sha256: 6e73ea5b2e0715383a80f43f556d613b7908297c65c253322e4fd2cc2e47755d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a868.jpg)
+![](https://i.ormos.uk/b1/3b/b13bcc1760b4f7ad134c1a9905e6267d850de98c983eec9f9385853431c53c00.jpg)
 
 My team Part 17  
  Player A:Justin Gary  
@@ -68,7 +68,7 @@ Alex も Marsh Crocodile 、 Zombie Boa をならベ始め、　Stephan の大�
 
 Alex 1 - 0 Stephan
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a867.jpg)
+![](https://i.ormos.uk/a0/75/a075296a00b0044dab5b555e703f95b906637d7ba223db17e321769124736a9a.jpg)
 
 ### Game 2
 

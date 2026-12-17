@@ -37,7 +37,7 @@ archive_source:
   sha256: e22849a282da0a1ee8b0f499f97bee6d10e05ddaf15565a26d872974a52d0244
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a953.jpg)
+![](https://i.ormos.uk/a4/5f/a45f53a31e67c19f48c315b144c82ba2f90ba7caeb9d846f0d65f815759f482a.jpg)
 
 Game Empire 2  
  Player A:Tsang,Terry  
@@ -55,7 +55,7 @@ Righteous Babe
 
 Alan Comer(Game Empire) vs. John Shuler(Righteous Babe)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a956.jpg)
+![](https://i.ormos.uk/ce/f0/cef05a7b1ec9b43b32a7b785a86859972f8854a3177a8f9593cbd58051ce63ba.jpg)
 
 ### Game 1
 
@@ -80,7 +80,7 @@ Alan Comer 1-1
 
 . . . この段階でカナダ王者でもある Game Empire の Terry Tsang が 2-0 での勝利をおさめ、Game Empire 2 がリーチ。
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptny01/a955.jpg)
+![](https://i.ormos.uk/57/a4/57a429df20e8da7ad7de4ded6c81303de3d5c2c4b5942be1474a650ec11299d6.jpg)
 
 ### Game 3
 

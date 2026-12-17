@@ -839,7 +839,7 @@ render_recovery:
 
 ”グランプリ荒らし” Alex Shavartsman や Olivier、Antoine の Ruel 兄弟が欠席したこのグランプリのレギュレーションはスタンダード。
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpmil02/874.jpg"><br><i>GPミルウォーキーチャンピオン Eric Taylor</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9e/c2/9ec24c01ed164bfb87a31b1267576250f28d6adc7365bb1d4edf82d2632d7d85.jpg"><br><i>GPミルウォーキーチャンピオン Eric Taylor</i></td></tr></tbody></table>
 
 そう、 APAC やラテンアメリカなどの Continental Championship が廃止された代わりにスタンダードのグランプリが行われることになったのだ。 APAC 地域ではグランプリ台北が 7 月に予定されているわけだが、早くも各国選手権がさかんなこの時期にグランプリミルウォーキーは開催されたのだ。
 
