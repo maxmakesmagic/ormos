@@ -172,6 +172,13 @@ h3 { font-size: 1.33rem; }
 .image-reveals summary { cursor: pointer; }
 .image-reveals summary img { vertical-align: middle; }
 .image-reveals p { margin-block: .4rem 0; }
+.picture-puzzle { text-align: center; }
+.picture-puzzle summary { display: block; cursor: pointer; }
+.picture-puzzle summary::-webkit-details-marker { display: none; }
+.picture-puzzle summary img { display: block; margin-inline: auto; }
+.picture-puzzle:not([open]) > summary > span:last-child,
+.picture-puzzle[open] > summary > span:first-child { display: none; }
+.picture-puzzle p { margin-block: 0; }
 .article-body :where(figure, blockquote) { margin-inline: 0; }
 .article-body blockquote { margin-block: 1.5em; padding-inline-start: 1rem; border-left: .2rem solid var(--line); }
 .article-body pre { font-size: .8em; overflow: auto; padding: .75rem; background: #eee8dd; }

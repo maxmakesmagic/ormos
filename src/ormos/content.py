@@ -109,6 +109,7 @@ _BODY_CLEANER = nh3.Cleaner(
     },
     tag_attribute_values={
         "a": {"class": {"archive-deck-card-name"}},
+        "details": {"class": {"picture-puzzle"}},
         "div": {
             "class": {
                 "archive-deck-group",

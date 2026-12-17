@@ -160404,7 +160404,7 @@
 {"path": "/id/wwpkk34a", "target": "/en/events/2021/sealed-soi-block-champ-qual-2016-05-11-2/sealed-soi-block-champ-qual", "kind": "permanent-id"}
 {"path": "/id/wwpkmkgw", "target": "/en/articles/magiconline/2012/02-17-isd-block-constructed-daily-342816112", "kind": "permanent-id"}
 {"path": "/id/wwpsaq78", "target": "/en/events/2015/gpsao15/round-10-feature-match-elias-da-silva-pantoja-sultai-whip-vs-paulo-vitor-damo-da", "kind": "permanent-id"}
-{"path": "/id/wwpvqaqp", "target": "/en/articles/feature/2013/04-29-missing-piec-s", "kind": "permanent-id"}
+{"path": "/id/wwpvqaqp", "target": "/en/articles/arcana/2013/04-29-missing-piec-s", "kind": "retired-id"}
 {"path": "/id/wwq6bzqg", "target": "/en/articles/card-preview/2022/04-08-evelyn-the-covetous", "kind": "permanent-id"}
 {"path": "/id/wwqb3gmx", "target": "/en/articles/feature/2002/07-25-an-army-of-squirrels", "kind": "retired-id"}
 {"path": "/id/wwqeht6r", "target": "/en/articles/event-coverage/2009/08-26-magic-2010-game-day-standard-8", "kind": "permanent-id"}
@@ -180336,6 +180336,7 @@
 {"path": "/en/articles/feature/2013/04-24-legacy-loam", "target": "/en/articles/daily-deck/2013/04-24-legacy-loam", "kind": "path-history"}
 {"path": "/en/articles/feature/2013/04-25-wolves", "target": "/en/articles/daily-deck/2013/04-25-wolves", "kind": "path-history"}
 {"path": "/en/articles/feature/2013/04-26-a-different-reanimator", "target": "/en/articles/daily-deck/2013/04-26-a-different-reanimator", "kind": "path-history"}
+{"path": "/en/articles/feature/2013/04-29-missing-piec-s", "target": "/en/articles/arcana/2013/04-29-missing-piec-s", "kind": "path-history"}
 {"path": "/en/articles/feature/2013/04-29-naya-miracles", "target": "/en/articles/daily-deck/2013/04-29-naya-miracles", "kind": "path-history"}
 {"path": "/en/articles/feature/2013/04-30-modern-loam", "target": "/en/articles/daily-deck/2013/04-30-modern-loam", "kind": "path-history"}
 {"path": "/en/articles/feature/2013/05-01-bloodghasts-for-borborygmos", "target": "/en/articles/daily-deck/2013/05-01-bloodghasts-for-borborygmos", "kind": "path-history"}
