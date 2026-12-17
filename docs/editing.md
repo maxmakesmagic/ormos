@@ -6,13 +6,23 @@ The archive stores article and event pages as Markdown files in [`content/`](../
 
 List writers under `authors` and translators under `translated_by` in the article header. Both lists use `slug` and `name` to link to a person's profile. If the original credit differs from the profile name, add `byline` to that person's entry.
 
-For a joint credit, list each author separately in the original order. To keep wording such as “Blake Rasmussen and Alison Luhrs”, set `display_byline` on the article to that text. Ormos links each name it finds in the credit. If the original uses a label such as “Compiled by”, set `byline_prefix` to that label.
+For a joint credit, list each author separately in the original order. To keep wording such as “Blake Rasmussen and Alison Lührs”, set `display_byline` on the article to that text. Ormos links each name it finds in the credit. If the original uses a label such as “Compiled by”, set `byline_prefix` to that label.
 
 If a team credit names the writers only in the article body, include them in `authors` so the article appears on their profiles too.
 
 A profile lists translations separately from articles the person wrote. Each translation links to the original writer's profile. The author search filter only includes writers.
 
 Use `published` for the actual publication date. Set `presentation_date` if the article uses a different date as part of its premise.
+
+## Author profiles
+
+The global and language-specific pages for an author share one entry in [`data/author-profiles.jsonl`](../data/author-profiles.jsonl). Use the author's `slug` from the article header. Copy a short passage from the original biography into `bio` as plain text. Set `lang` if the text is in a language other than English.
+
+Link `source` to the article in Ormos if it includes the biography. Use the article's publication date for `date`. For a Wizards author page, use the date of the profile update. For a Wayback link, use the capture date. The profile shows the year so readers can place the description in context.
+
+If the author wrote under other names, list them in `also_credited_as`. Keep each article's original `byline` and point all the credits to the same profile. Redirect any old profile URLs directly to that profile in `data/redirects.jsonl`.
+
+If a credit drops a diacritic, use the correct spelling in the byline. Keep the source spelling in `metadata_evidence.byline_spellings`.
 
 ## Articles with several parts
 

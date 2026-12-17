@@ -26,6 +26,7 @@ from .html import (
 from .media_search import MediaSearchRecord
 from .paths import component, route, site_file, write_new
 from .podcasts import PodcastLibrary
+from .profiles import AuthorProfile
 from .search import SearchIndex
 from .videos import VideoLibrary
 
@@ -218,10 +219,16 @@ class Contributions:
 class Site:
     """Track the pages and redirects written to one site directory."""
 
-    def __init__(self, output: Path, event_names: Mapping[str, str] | None = None):
+    def __init__(
+        self,
+        output: Path,
+        event_names: Mapping[str, str] | None = None,
+        author_profiles: Mapping[str, AuthorProfile] | None = None,
+    ):
         """Start with an empty page registry for the output directory."""
         self.output = output
         self.event_names = dict(event_names or {})
+        self.author_profiles = dict(author_profiles or {})
         self.entries: dict[str, Document] = {}
         self.paths: set[str] = set()
         self.redirects: dict[str, Redirect] = {}
@@ -545,6 +552,7 @@ class Site:
                     path,
                     lang=lang or "en",
                     script="/assets/column-sort.js",
+                    profile=self.author_profiles.get(slug),
                     written=sorted(written, key=publication_order),
                     translations=sorted(translations, key=publication_order),
                 ),

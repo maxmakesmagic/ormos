@@ -10,8 +10,9 @@ column: Announcements
 authors:
 - slug: michael-majors-88dce12b
   name: Michael Majors
-- slug: carmen-handy-1e107af3
-  name: Carmen Handy
+- slug: carmen-klomparens-4448c052
+  name: Carmen Klomparens
+  byline: Carmen Handy
 detected_lang: en
 metadata_evidence:
   title:

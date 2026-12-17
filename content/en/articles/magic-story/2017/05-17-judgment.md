@@ -12,8 +12,7 @@ authors:
   name: Doug Beyer
 - slug: alison-luhrs
   name: Alison Lührs
-  byline: Alison Luhrs
-display_byline: Doug Beyer and Alison Luhrs
+display_byline: Doug Beyer and Alison Lührs
 detected_lang: en
 metadata_evidence:
   title:
@@ -44,6 +43,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/news/magic-story/judgment-2017-05-17
     captured_at: '2023-12-08 08:52:24+00'
     rule: url.article_section
+  byline_spellings:
+  - Alison Luhrs
 sources:
 - document_id: e6exz8d7
   url: https://magic.wizards.com/en/news/magic-story/judgment-2017-05-17

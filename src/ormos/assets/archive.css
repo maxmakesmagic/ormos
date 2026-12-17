@@ -134,6 +134,10 @@ h3 { font-size: 1.33rem; }
   align-items: baseline;
 }
 .reprint-note, .presentation-note { margin: .75rem 0 0; color: var(--muted); }
+.author-profile { margin: 0 0 1.5rem; }
+.author-profile blockquote { margin: 0; font: 1.12rem/1.55 var(--serif); overflow-wrap: anywhere; }
+.author-profile figcaption { margin-top: .4rem; font-size: .88rem; }
+.author-credits { margin: -.5rem 0 1.5rem; color: var(--muted); text-wrap: pretty; }
 .article-body { font: 1.17rem/1.67 var(--serif); overflow-wrap: anywhere; }
 .article-body :where(b, strong) { font-weight: 600; }
 .article-body :where(figure, img, video) { max-width: 100%; }

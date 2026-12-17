@@ -12,8 +12,7 @@ authors:
   name: Chris Peeler
 - slug: alison-luhrs
   name: Alison Lührs
-  byline: Alison Luhrs
-display_byline: Chris Peeler and Alison Luhrs
+display_byline: Chris Peeler and Alison Lührs
 detected_lang: en
 metadata_evidence:
   title:
@@ -44,6 +43,8 @@ metadata_evidence:
     url: http://magic.wizards.com/en/articles/archive/daily-magic-update/update-2016-04-26
     captured_at: '2016-07-18 09:46:46+00'
     rule: url.article_section
+  byline_spellings:
+  - Alison Luhrs
 sources:
 - document_id: j3wkpwg3
   url: http://magic.wizards.com/en/articles/archive/daily-magic-update/update-2016-04-26

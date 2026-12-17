@@ -16,7 +16,8 @@
 {"path": "/authors/blake-rasmussen-and-alison-luhrs-4113abd4", "target": "/authors/blake-rasmussen-d7ec22f7", "kind": "author-alias"}
 {"path": "/authors/blake-rasmussen-nate-price-and-josh-bennett-53888626", "target": "/authors/blake-rasmussen-d7ec22f7", "kind": "author-alias"}
 {"path": "/authors/brian-david-marshall-break-translated-by-keita-mori-94610579", "target": "/authors/briandavidmarshall", "kind": "author-alias"}
-{"path": "/authors/carmen-handy-and-aaron-sorrells-401dbbea", "target": "/authors/carmen-handy-1e107af3", "kind": "author-alias"}
+{"path": "/authors/carmen-handy-1e107af3", "target": "/authors/carmen-klomparens-4448c052", "kind": "author-alias"}
+{"path": "/authors/carmen-handy-and-aaron-sorrells-401dbbea", "target": "/authors/carmen-klomparens-4448c052", "kind": "author-alias"}
 {"path": "/authors/chapman-sim-and-craig-gibson-62ecdf76", "target": "/authors/chapman-sim-ebd72977", "kind": "author-alias"}
 {"path": "/authors/chris-kiritz-and-lee-sharpe-06730d47", "target": "/authors/chris-kiritz-55019ce1", "kind": "author-alias"}
 {"path": "/authors/chris-peeler-and-alison-luhrs-d117ff81", "target": "/authors/chris-peeler-78d65835", "kind": "author-alias"}
@@ -32,6 +33,7 @@
 {"path": "/authors/doug-beyer-ari-zirulnik-and-grace-fong-2404e2b9", "target": "/authors/dougbeyer", "kind": "author-alias"}
 {"path": "/authors/doug-beyer-brady-dommermuth-jenna-helland-180a2774", "target": "/authors/dougbeyer", "kind": "author-alias"}
 {"path": "/authors/doug-beyer-jenna-helland-fb9fe41e", "target": "/authors/dougbeyer", "kind": "author-alias"}
+{"path": "/authors/emma-handy-96350f63", "target": "/authors/carmen-klomparens-4448c052", "kind": "author-alias"}
 {"path": "/authors/ethan-fleischer-and-ian-duke-671a5869", "target": "/authors/ethan-fleischer-9ff0be68", "kind": "author-alias"}
 {"path": "/authors/fox-allison-doug-beyer-and-ari-zirulnik-d453ccfc", "target": "/authors/fox-allison-586fe73a", "kind": "author-alias"}
 {"path": "/authors/grace-fong-11706c67", "target": "/authors/grace-p-fong-38a7081c", "kind": "author-alias"}
@@ -101,7 +103,8 @@
 {"path": "/en/authors/ari-zirulnik-grace-fong-emily-teng-and-gerritt-turner-5a55ce65", "target": "/en/authors/ari-zirulnik-541669b6", "kind": "author-alias"}
 {"path": "/en/authors/blake-rasmussen-and-alison-luhrs-4113abd4", "target": "/en/authors/blake-rasmussen-d7ec22f7", "kind": "author-alias"}
 {"path": "/en/authors/blake-rasmussen-nate-price-and-josh-bennett-53888626", "target": "/en/authors/blake-rasmussen-d7ec22f7", "kind": "author-alias"}
-{"path": "/en/authors/carmen-handy-and-aaron-sorrells-401dbbea", "target": "/en/authors/carmen-handy-1e107af3", "kind": "author-alias"}
+{"path": "/en/authors/carmen-handy-1e107af3", "target": "/en/authors/carmen-klomparens-4448c052", "kind": "author-alias"}
+{"path": "/en/authors/carmen-handy-and-aaron-sorrells-401dbbea", "target": "/en/authors/carmen-klomparens-4448c052", "kind": "author-alias"}
 {"path": "/en/authors/chapman-sim-and-craig-gibson-62ecdf76", "target": "/en/authors/chapman-sim-ebd72977", "kind": "author-alias"}
 {"path": "/en/authors/chris-kiritz-and-lee-sharpe-06730d47", "target": "/en/authors/chris-kiritz-55019ce1", "kind": "author-alias"}
 {"path": "/en/authors/chris-peeler-and-alison-luhrs-d117ff81", "target": "/en/authors/chris-peeler-78d65835", "kind": "author-alias"}
@@ -116,6 +119,7 @@
 {"path": "/en/authors/doug-beyer-ari-zirulnik-and-grace-fong-2404e2b9", "target": "/en/authors/dougbeyer", "kind": "author-alias"}
 {"path": "/en/authors/doug-beyer-brady-dommermuth-jenna-helland-180a2774", "target": "/en/authors/dougbeyer", "kind": "author-alias"}
 {"path": "/en/authors/doug-beyer-jenna-helland-fb9fe41e", "target": "/en/authors/dougbeyer", "kind": "author-alias"}
+{"path": "/en/authors/emma-handy-96350f63", "target": "/en/authors/carmen-klomparens-4448c052", "kind": "author-alias"}
 {"path": "/en/authors/ethan-fleischer-and-ian-duke-671a5869", "target": "/en/authors/ethan-fleischer-9ff0be68", "kind": "author-alias"}
 {"path": "/en/authors/fox-allison-doug-beyer-and-ari-zirulnik-d453ccfc", "target": "/en/authors/fox-allison-586fe73a", "kind": "author-alias"}
 {"path": "/en/authors/grace-fong-11706c67", "target": "/en/authors/grace-p-fong-38a7081c", "kind": "author-alias"}

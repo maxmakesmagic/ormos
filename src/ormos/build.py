@@ -24,6 +24,7 @@ from .media_links import MEDIA_NOT_FOUND_ROUTE, MEDIA_NOT_FOUND_SCRIPT, MediaLin
 from .media_search import MediaSearchIndex
 from .paths import read_json_lines
 from .podcasts import PodcastLibrary
+from .profiles import read_author_profiles
 from .search import SearchIndex
 from .search_order import write_search_order
 from .site import MINISITES_ROUTE, Site
@@ -138,7 +139,9 @@ class ArchiveBuilder:
         ) as staging_directory:
             media_search = MediaSearchIndex(Path(staging_directory))
             media_records = media_search.records(library, podcasts)
-            site = Site(Path(staging_directory), event_names)
+            site = Site(
+                Path(staging_directory), event_names, read_author_profiles(data)
+            )
             self._copy_assets(site.output, library, flash, podcasts)
             self._render_documents(
                 site,

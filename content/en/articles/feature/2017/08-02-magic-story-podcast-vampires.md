@@ -12,8 +12,7 @@ authors:
   name: Blake Rasmussen
 - slug: alison-luhrs
   name: Alison Lührs
-  byline: Alison Luhrs
-display_byline: Blake Rasmussen and Alison Luhrs
+display_byline: Blake Rasmussen and Alison Lührs
 detected_lang: en
 metadata_evidence:
   title:
@@ -45,6 +44,8 @@ metadata_evidence:
     captured_at: '2022-09-18 06:41:30+00'
     rule: url.article_section
     registry_match: registry.explicit
+  byline_spellings:
+  - Alison Luhrs
 sources:
 - document_id: zq17za0h
   url: https://magic.wizards.com/en/articles/archive/feature/magic-story-podcast-vampires-2017-08-02
