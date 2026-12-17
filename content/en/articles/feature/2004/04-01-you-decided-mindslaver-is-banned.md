@@ -8,8 +8,9 @@ published: '2004-04-01'
 column_slug: feature
 column: Feature
 authors:
-- slug: magicthegathering-com-staff-78c2317f
-  name: MagicTheGathering.com Staff
+- slug: magicthegathering-com-staff-e1e04d6d
+  name: magicthegathering.com Staff
+  byline: MagicTheGathering.com Staff
 detected_lang: en
 metadata_evidence:
   title:

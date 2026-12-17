@@ -8,8 +8,9 @@ published: '2004-07-19'
 column_slug: selecting9e
 column: Selecting Ninth Edition
 authors:
-- slug: magicthegathering-com-staff-7f461e93
-  name: Magicthegathering.com Staff
+- slug: magicthegathering-com-staff-e1e04d6d
+  name: magicthegathering.com Staff
+  byline: Magicthegathering.com Staff
 detected_lang: en
 metadata_evidence:
   title:
