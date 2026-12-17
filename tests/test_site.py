@@ -480,30 +480,34 @@ def test_joint_byline_links_each_author(tmp_path: Path, prefix: str) -> None:
             "lang": "en",
             "path": "/en/articles/story",
             "byline_prefix": prefix,
-            "display_byline": "Blake Rasmussen & Alison Luhrs",
+            "display_byline": "Carmen Handy & Aaron Sorrells",
             "authors": [
-                {"slug": "blake", "name": "Blake Rasmussen"},
-                {"slug": "alison", "name": "Alison Lührs", "byline": "Alison Luhrs"},
+                {
+                    "slug": "carmen",
+                    "name": "Carmen Klomparens",
+                    "byline": "Carmen Handy",
+                },
+                {"slug": "aaron", "name": "Aaron Sorrells"},
             ],
         }
     )
     _write_navigation(tmp_path, [document])
     article = site_file(tmp_path, document.path).read_text(encoding="utf-8")
     assert (
-        '<a href="/en/authors/blake">Blake Rasmussen</a> &amp; '
-        '<a href="/en/authors/alison">Alison Luhrs</a>' in article
+        '<a href="/en/authors/carmen">Carmen Handy</a> &amp; '
+        '<a href="/en/authors/aaron">Aaron Sorrells</a>' in article
     )
     assert f'<span>{prefix} <span data-pagefind-meta="author">' in article
     assert (
-        f'property="og:description" content="{prefix} Blake Rasmussen &amp; Alison Luhrs"'
+        f'property="og:description" content="{prefix} Carmen Handy &amp; Aaron Sorrells"'
         in article
     )
     assert SearchIndex.document_filters(document)["author"] == {
-        "blake": "Blake Rasmussen",
-        "alison": "Alison Lührs",
+        "carmen": "Carmen Klomparens",
+        "aaron": "Aaron Sorrells",
     }
     for scope in ("", "/en"):
-        for slug in ("alison", "blake"):
+        for slug in ("carmen", "aaron"):
             profile = site_file(tmp_path, f"{scope}/authors/{slug}").read_text(
                 encoding="utf-8"
             )

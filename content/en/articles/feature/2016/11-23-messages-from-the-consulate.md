@@ -12,10 +12,9 @@ authors:
   name: Kimberly J. Kreines
 - slug: alison-luhrs
   name: Alison Lührs
-  byline: Alison Luhrs
 - slug: chris-peeler-78d65835
   name: Chris Peeler
-display_byline: Kimberly J. Kreines, Alison Luhrs, and Chris Peeler
+display_byline: Kimberly J. Kreines, Alison Lührs, and Chris Peeler
 detected_lang: en
 metadata_evidence:
   title:
@@ -47,6 +46,8 @@ metadata_evidence:
     captured_at: '2022-01-16 22:39:34+00'
     rule: url.article_section
     registry_match: registry.explicit
+  byline_spellings:
+  - Alison Luhrs
 sources:
 - document_id: jahd8zps
   url: https://magic.wizards.com/en/articles/archive/feature/messages-consulate-2016-11-23

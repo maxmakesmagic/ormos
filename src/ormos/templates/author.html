@@ -1,8 +1,21 @@
 {% extends "page.html" %}
+{% from "components.html" import link %}
 {% from "listings.html" import entries_table %}
 
 {% block content -%}
 <h1>{{ title | escape_html }}</h1>
+{%- if profile %}
+<figure class="author-profile" lang="en">
+  <blockquote lang="{{ profile.lang }}" cite="{{ profile.source | escape_html }}">{{ profile.bio | escape_html }}</blockquote>
+  {%- set archived = profile.source.startswith("https://web.archive.org/") %}
+  {%- set credit = "Wizards of the Coast, " ~ ("archived in " if archived else "") ~ profile.date.year %}
+  <figcaption>{{ link(profile.source, credit, {"rel": "nofollow"} if archived else {}) }}</figcaption>
+</figure>
+{%- set names = profile.also_credited_as %}
+{%- if names %}
+<p class="author-credits" lang="en">Also credited as {% if names | length > 1 %}{{ names[:-1] | join(", ") }} and {% endif %}{{ names[-1] }}.</p>
+{%- endif %}
+{%- endif %}
 {%- if written -%}
   {% if translations %}<h2>Written by</h2>{% endif %}
   {{- entries_table(title, written, false, "column") }}

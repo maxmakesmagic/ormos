@@ -8,8 +8,9 @@ published: '2020-10-13'
 column_slug: magiconline
 column: Magic Online
 authors:
-- slug: emma-handy-96350f63
-  name: Emma Handy
+- slug: carmen-klomparens-4448c052
+  name: Carmen Klomparens
+  byline: Emma Handy
 detected_lang: en
 metadata_evidence:
   title:

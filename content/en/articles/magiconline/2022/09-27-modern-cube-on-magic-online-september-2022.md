@@ -8,8 +8,9 @@ published: '2022-09-27'
 column_slug: magiconline
 column: Magic Online
 authors:
-- slug: carmen-handy-1e107af3
-  name: Carmen Handy
+- slug: carmen-klomparens-4448c052
+  name: Carmen Klomparens
+  byline: Carmen Handy
 - slug: aaron-sorrells-1debb105
   name: Aaron Sorrells
 display_byline: Carmen Handy and Aaron Sorrells

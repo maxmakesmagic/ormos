@@ -12,8 +12,7 @@ authors:
   name: Blake Rasmussen
 - slug: alison-luhrs
   name: Alison Lührs
-  byline: Alison Luhrs
-display_byline: Blake Rasmussen and Alison Luhrs
+display_byline: Blake Rasmussen and Alison Lührs
 detected_lang: en
 metadata_evidence:
   title:
@@ -45,6 +44,8 @@ metadata_evidence:
     captured_at: '2022-01-22 09:19:30+00'
     rule: url.article_section
     registry_match: registry.explicit
+  byline_spellings:
+  - Alison Luhrs
 sources:
 - document_id: 2eh4e6pf
   url: https://magic.wizards.com/en/articles/archive/feature/magic-story-podcast-cats-2017-08-23
