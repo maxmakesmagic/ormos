@@ -446,6 +446,7 @@ button:disabled { opacity: .72; cursor: wait; }
 
 @media (max-width: 32rem) {
   .site-header-inner { flex-direction: column; align-items: start; }
+  .site-header ul { column-gap: .75rem; }
   .records > li > a { font-size: 1.08rem; }
   .article-browse ul { grid-template-columns: minmax(0, 1fr); }
 }

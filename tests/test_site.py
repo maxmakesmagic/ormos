@@ -1,5 +1,6 @@
 """Check the generated archive navigation."""
 
+import json
 import re
 from dataclasses import replace
 from pathlib import Path
@@ -43,6 +44,47 @@ def _write_navigation(
 def _pagination(page: str) -> str:
     start = page.index('<nav class="pagination"')
     return page[start : page.index("</nav>", start)]
+
+
+def test_random_article_prefixes(tmp_path: Path) -> None:
+    """Group eligible article IDs by their first character."""
+    branch = _document("branch", "2004-02-05")
+    intro = Document.read(
+        {
+            "id": "intro",
+            "kind": "article",
+            "path": "/en/articles/intro",
+            "published": "2004-02-09",
+            "associated_pages": [branch.path],
+        }
+    )
+    first = _document("first", "2004-02-10")
+    last = _document("final", "2004-01-01")
+    event = _document("event", "2004-02-07", "event")
+    deck = _document("deck", "2004-02-08", "deck")
+    _write_navigation(tmp_path, [branch, first, intro, event, deck, last])
+
+    home = site_file(tmp_path, "/").read_text(encoding="utf-8")
+    assert 'href="/random"' not in home
+    for path in (first.path, "/articles", "/search"):
+        page = site_file(tmp_path, path).read_text(encoding="utf-8")
+        assert '<a href="/random">Random</a>' in page
+        assert "random-article.js" not in page
+    random_page = site_file(tmp_path, "/random").read_text(encoding="utf-8")
+    assert 'src="/assets/random-article.js"' in random_page
+    assert 'data-prefixes="fi"' in random_page
+    directory = tmp_path / "assets" / "random-articles"
+    assert sorted(p.name for p in directory.iterdir()) == ["f.json", "i.json"]
+    assert json.loads((directory / "f.json").read_text()) == [last.id, first.id]
+    assert json.loads((directory / "i.json").read_text()) == [intro.id]
+
+
+def test_no_random_article_without_articles(tmp_path: Path) -> None:
+    """Keep the Random link usable when the archive only contains events."""
+    _write_navigation(tmp_path, [_document("event", "2004-02-07", "event")])
+    page = site_file(tmp_path, "/random").read_text(encoding="utf-8")
+    assert "There are no articles" in page
+    assert "random-article.js" not in page
 
 
 def test_author_table_groups_associated_article_pages(tmp_path: Path) -> None:

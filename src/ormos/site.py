@@ -620,7 +620,31 @@ class Site:
         if minisites:
             choices.append((MINISITES_ROUTE, "Minisites", len(minisites)))
         self.groups_page("/", SITE_NAME, choices)
+        self.random_article_page(
+            [article.id for article in articles if article.path in listed_paths]
+        )
         self.search_navigation(records, media_records)
+
+    def random_article_page(self, article_ids: list[str]) -> None:
+        """Group permanent IDs by first character so a click needs only one file."""
+        groups = defaultdict(list)
+        for article_id in article_ids:
+            groups[article_id[0]].append(article_id)
+        for prefix, ids in groups.items():
+            write_new(
+                self.output / "assets" / "random-articles" / f"{prefix}.json",
+                json.dumps(sorted(ids), separators=(",", ":")),
+            )
+        self.page(
+            "/random",
+            render_page(
+                "random-article.html",
+                "Random article",
+                "/random",
+                script="/assets/random-article.js" if article_ids else "",
+                prefixes="".join(sorted(groups)),
+            ),
+        )
 
     def search_navigation(
         self, records: Iterable[Document], media_records: Sequence[MediaSearchRecord]
