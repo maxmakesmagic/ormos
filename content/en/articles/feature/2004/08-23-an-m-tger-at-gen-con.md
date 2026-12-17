@@ -87,7 +87,7 @@ render_recovery: []
 ---
 I was quite young the first time I heard the GenCon legend. Gamers of all types would flock to this mythical gathering each August in a far off land called Milwaukee. Once there, they would huddle en masse, sharing stories, games, and the occasional meal or two. And for four days, the world would cease to exist.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_feature_226gencon_pic1_en.jpg)
+![](https://i.ormos.uk/93/e8/93e81d64c7a761236fd56cb1cd374f8762b235d8141bd366afe60ed2be51fc21.jpg)
 
 Now, I'm what's considered a *Magic*TM "old timer." When I started over a year ago, there was no [Circle of Protection: Black](https://web.archive.org/web/20040823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Black), Moxes were just another rare artifact, and everyone traded Alpha cards freely (they hadn't even become "Alpha" yet). About the same time I was being introduced to this new "trading card game," *Magic* was making its first big explosion at GenCon '93.
 
@@ -101,7 +101,7 @@ With my overloaded backpack, I made my way to the Mecca Convention Center early 
 
 As opening time got closer, hundreds of gamers crowded the door. Rumors flew that Wizards of the Coast was selling *JyhadTM* starters and boosters, and packages of *LegendsTM* and *The DarkTM*, at retail prices. And the rumors were that the rumors were true. This was mid-August, when *The Dark* and *Legends* were no longer easily accessible (especially at retail price) and *Jyhad* had just come out.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_feature_226gencon_pic2_en.jpg)
+![](https://i.ormos.uk/b3/94/b394fd1e902dadaa830425fa36e2e8c59c50341dc55a3f44d85e786c3338a5fb.jpg)
 
 The floodgates finally released, and the crowd had its walking race (you can't run in the convention center) to the Wizards of the Coast booth. For those unfamiliar with what employees call the "mana temple," it is a rather tall, five-sided structure made out of black marble (well, simulated black marble) and graced by beautiful representations of the five mana symbols. Monitors displaying art from *Jyhad* rested in two of the temple's columns.
 
@@ -117,7 +117,7 @@ After turning the corner, I found the area designated as the "trading post." Alt
 
 As if the one booth wasn't enough, just a few feet away was the artists' section, where a host of *Deckmaster* artists tirelessly signed cards. Many of the artists had prints of their work for sale. If you think the art looks good in *Magic*, you should see some of it at actual size! I had a great time chatting with the artists and got to ask all of my burning art questions, like is that [Merfolk of the Pearl Trident](https://web.archive.org/web/20040823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+of+the+Pearl+Trident) supposed to look like Harvey Keitel? I even got to meet the model for [Rubinia Soulsinger](https://web.archive.org/web/20040823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rubinia+Soulsinger), a WotC employee, by the way, who happens to have red hair, not brown. Before I left, I also got to watch part of the Artists' Jam. The Jam was a chance for all of the artists to work together on three different murals which were later auctioned off for charity. (My favorite piece had all our favorite heavy-hitting creatures dueling it out in a coliseum with the small creatures cheering them on.)
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_feature_226gencon_picmain_en.jpg)
+![](https://i.ormos.uk/2f/91/2f91049a5f18a164411f171da37abd324a962b2c499027d96ec6418dc76ed999.jpg)
 
 ### You mean there's more?
 
@@ -169,7 +169,7 @@ I'd like to say I advanced to the finals without any close calls. Heck, I'd like
 
 The finals started at 8:00 am Sunday and continued through the day. The last match ended up starting at 3:00 pm. Living up to its billing as the World Championship, the semi-finals came down to two players from France, one from Belgium, and one from the U.S. The finalists were Bertrand Lestreé (France), who beat Cyrille DeFoucand (France), 2-1, and Zak Dolan (U.S.), who beat Dominic Symens (Belgium), 2-0.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_feature_226gencon_pic3_en.jpg)
+![](https://i.ormos.uk/a3/5e/a35e5f6417edc7776f148bf2dc6ece969a4a70fc0f90884b483e18f3ab9b41e4.jpg)
 
 The World Championship was a tension-filled, three-game match, crowded with spectators. The first game went the quickest. Zak started strong after he won the die roll and played an [Ivory Tower](https://web.archive.org/web/20040823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Tower) on his first turn. Bertrand, though, quickly dominated the game with two [Chain Lightning](https://web.archive.org/web/20040823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+Lightning)s in his first two turns. Zak tried slowing Bertrand down with a [Kismet](https://web.archive.org/web/20040823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kismet), but there was no stopping him as he managed to bring both a Whirling Dervish and [Mishra's Factory](https://web.archive.org/web/20040823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Factory) into play. The Dervish just kept attacking and growing, until finally Zak wasted it with a [Swords to Plowshares](https://web.archive.org/web/20040823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares). Bertrand's reply was just a third [Chain Lightning](https://web.archive.org/web/20040823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+Lightning), bringing Zak down to 10 life points. Zak then made his biggest mistake of the tournament when he wasted his [Mana Drain](https://web.archive.org/web/20040823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Drain) as Bertrand summoned a [Kird Ape](https://web.archive.org/web/20040823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape). No one winced more than Zak when Bertrand revealed two of his cards seconds later: a [Channel](https://web.archive.org/web/20040823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel) and a [Fireball](https://web.archive.org/web/20040823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball). We all knew the game was over when Bertrand smiled and said, "How much life do you have left?" The match stood at 1-0.
 

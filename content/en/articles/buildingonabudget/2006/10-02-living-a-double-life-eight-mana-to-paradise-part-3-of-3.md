@@ -471,7 +471,7 @@ Well, I have somewhat of a padded life total thanks to the first two [Corrupt](h
 
 **Game 6: Rocore1 (B/W/G)**
 
-![Forgotten Ancient](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forgotten+Ancient)
+![Forgotten Ancient](https://i.ormos.uk/93/12/9312962e30c92e7fe16736e4e81ee4e4f309e4857ec0ab983ee01fb3e4907cc1.jpg)
 
 I get completely worked over by [Forgotten Ancient](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient), as I have no real way of removing it once it gets going. It makes [Exalted Angel](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel) and [Eastern Paladin](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eastern+Paladin) ridiculously large, and even my Corrupts and [Faith's Fetters](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) are to no avail against his [Naturalize](https://web.archive.org/web/20061002000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)s and constant onslaught of fatties.
 

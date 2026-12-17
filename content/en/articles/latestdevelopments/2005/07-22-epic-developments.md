@@ -101,7 +101,7 @@ The cycle's design name? The “All-Ins.” Yes, poker terminology has invaded R
 
 > *Search your library for an enchantment card and put it into play. Then shuffle your library.*
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/af76_enduringideal.jpg)
+![](https://i.ormos.uk/d6/be/d6be01973172da8a4ce187a9d9536acf6218faab8e8d89f9e4eeec75b76b42ba.jpg)
 
 Although the current ability on this card was not the first one that the design team came up with, it was the one handed off. And it was the one that underwent the least changes of all of them between design and seeing print. Even its mana cost remained the same.
 
@@ -113,7 +113,7 @@ As the white card in any given cycle tends to be the one seen first by everyone 
 
 ### Eternal Dominion
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/af76_eternaldominion.jpg)The blue card turned in from design was one whopper of an epic [Millstone](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millstone):
+![](https://i.ormos.uk/05/1b/051b062def88cf256c364a1e6925b0e1afb30dca87f99f0027d449623553c4e0.jpg)The blue card turned in from design was one whopper of an epic [Millstone](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millstone):
 
 > *Target player puts the top two cards of his or her library into his or her graveyard. If one of them has the same name as another card in that graveyard, repeat this process.*
 
@@ -144,7 +144,7 @@ Mons made a deck that used all manner of mana acceleration to power this thing o
 
 ### Neverending Torment
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/af76_neverendingtorment.jpg)
+![](https://i.ormos.uk/e3/78/e378c56317ad42c02a083f60e9b31091e7dafcfecbdacbbc60b5b029a5fb9d6f.jpg)
 
 The black epic was a tough nut to crack, and went through several designs. Here are a few the design team tossed around:
 
@@ -168,7 +168,7 @@ Whatever testing of this card was done didn't involve me; sorry, I have no anecd
 
 ### Undying Flames
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/af76_undyingflames.jpg)The first attempt at this card was the following:
+![](https://i.ormos.uk/7a/49/7a4944ebe9999490417948bd11d514200f070094f6ff0b2fa458be2b54a2e68c.jpg)The first attempt at this card was the following:
 
 > *Destroy two target lands, then CARDNAME deals one damage to target player for each land card in his or her graveyard.*
 
@@ -192,7 +192,7 @@ Brian Schneider made some vicious decks with this sucker back when it cost just 
 
 ### Endless Swarm
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/af76_endlessswarm.jpg)I'm sure the inspiration for the first stab at this card came from the *Invasion* Dragon [Rith, the Awakener](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rith%2C+the+Awakener):
+![](https://i.ormos.uk/59/b0/59b0cc88d2f88384b08171b2e4ec9ad1147aa9e8f1499fbfd6b0e564194c9eee.jpg)I'm sure the inspiration for the first stab at this card came from the *Invasion* Dragon [Rith, the Awakener](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rith%2C+the+Awakener):
 
 > *Put a 1/1 green Snake creature token into play for each permanent you control.*
 

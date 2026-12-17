@@ -57,7 +57,7 @@ Welcome to another edition of [Sketches](https://web.archive.org/web/20061019000
 
 ### Artist Portfolio
 
-![Lotus_Blossom](http://www.wizards.com/magic/images/cardart/UZ/Lotus_Blossom.jpg%0A%09%09%09)
+![Lotus_Blossom](https://i.ormos.uk/3e/d9/3ed9284bde06b09d40913db261e2a68bd0391442d631ea145e7a9c7cd4f92eea.jpg)
 
 ![Lotus_Blossom](https://i.ormos.uk/3e/d9/3ed9284bde06b09d40913db261e2a68bd0391442d631ea145e7a9c7cd4f92eea.jpg)
 
@@ -79,7 +79,7 @@ The next step is for the artist to submit sketches of his or her vision of the a
 
 Here's Randy’s initial sketch submitted for [Search for Tomorrow](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow):
 
-![Search_for_Tomorrow_640](http://www.wizards.com/magic/images/cardart/TSP/Search_for_Tomorrow_640.jpg%0A%09%09%09)  
+![Search_for_Tomorrow_640](https://i.ormos.uk/39/53/395341d4e45b891c6d070a417ff36bf138f68ea4d6a343364c084c65d200e037.jpg)  
 *Search for Tomorrow sketch by Randy Gallegos*
 
 As you can see by his included notes, Randy put a lot of thought into that first submission. The *Time Spiral* style guide shows red-aligned humanoids with face masks to protect them from the harsh post-apocalyptic conditions (see also cards like [Plunder](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plunder), [Flowstone Channeler](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Channeler) or [Magus of the Scroll](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll)), so as Randy illustrated the elf figure journeying from one land to another he incorporated the “face mask look” to cover the transition.

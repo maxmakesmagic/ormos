@@ -148,7 +148,7 @@ The deck is rounded out by some other creatures with cheap morph costs, includin
 
 Some people have written in asking about the .dec files that you can download from this column. Those are ***Magic** Online* files (and it only gives you the decklist, not the cards!) Now that *Scourge* is available online, I’ve been testing decks there again under the handle Doctor Wombat—but that will stop for a while as I shift my attention to *Eighth Edition* next week.
 
-![Skulltap](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skulltap)
+![Skulltap](https://i.ormos.uk/86/85/8685b44c5fbefa2159f0b6be4b11703e0ab283fd8f713e0f0e07716b3cd4a45c.jpg)
 
 ### Limited Skulls
 
@@ -210,7 +210,7 @@ Once you establish sacrificing your creatures as a deck theme, you should throw 
 </div>
 </section>
 
-### ![Forgotten Ancient](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forgotten+Ancient)
+### ![Forgotten Ancient](https://i.ormos.uk/93/12/9312962e30c92e7fe16736e4e81ee4e4f309e4857ec0ab983ee01fb3e4907cc1.jpg)
 
 Remembered Ancient
 

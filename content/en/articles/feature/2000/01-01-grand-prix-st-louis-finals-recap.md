@@ -65,9 +65,9 @@ render_recovery: []
 
 The final match was a slaughter.
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSTLOUIS00/images/antteamshot.JPG"></td>&#10;			<td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSTLOUIS00/images/dogmateamshot.JPG"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/8b/77/8b77761e1e10b5f9b51b8ac4bd8c524772731fc93e2a52381f929454a722f075.jpg"></td>&#10;			<td><img alt="" src="https://i.ormos.uk/58/db/58db04bc56c52252d63775f58849f8a36432772edf010f47f2c881357fdb59e6.jpg"></td>&#10;		</tr></tbody></table>
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSTLOUIS00/images/estrionplays.JPG)
+![](https://i.ormos.uk/72/ae/72ae324dd63f6293ecff0c880bd3d326484db289d02f3b5bc6e5491f7c79b282.jpg)
 
 Aaron Estrion tried racing Steve O'Mahoney-Schwartz with fliers and blockade runner, but Steve's deck poured out random ground creature after random ground creature. Defiant Falcon added Thermal Glider and Lawbringer to Steve's attack and the Lawbringer prevented Estrion from leaving his Flowstone Crusher back on defense. Steve won the race going away. Game 2 saw O'Mahoney-Schwartz play a turn 2 Defiant Falcon that Estrion couldn't remove. Rebels poured out of his deck. Estrion tried to stabilize with Timid Drake, but Steve had creatures to play. Estrion tried to used Ensnare to fog for one turn, but Steve used Downhill Charge to pump up his Falcon and deliver the fatal damage.
 
@@ -78,7 +78,7 @@ Mike Heffern had to mulligan before game 1 against Jon Finkel and he never reall
 
 Dan O. also won a quick game 1. Rob Liszka drew 14 land and three spells. Dan removed the first two fatties that Liszka played and swarmed around the third to claim an early lead.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSTLOUIS00/images/finkelinthought.JPG)
+![](https://i.ormos.uk/a3/2d/a32d9b8c3f170fc7c9ac466d3e0431078797a6a2a3601cfd9620a6e728c4e57c.jpg)
 
 The rest of the match did have some tension - Dan O and Finkel were racing to see who could win first and have the honor of clinching the win. Heffern double mulliganed and Finkel set up his Waterfront Bouncer/Groundskeeper combo, but Finkel had nothing but 1-power creatures to attack with. Finkel splashed green into his blue/white deck partially because of Groundskeeper and partially because he simply didn't have 23 quality spells. Heffern once again stabilized the board with a Massacre.
 
@@ -86,7 +86,7 @@ Meanwhile Dan O. was facing down Blastoderm, Snorting Gahr, and Giant caterpilla
 
 Puffer Extract made Dan's life scary while Finkel played out Wandering Eye and Stinging Barrier. Heffern recovered from his mulligan and had board advantage after his Massacre, but Finkel had a 20-7 lead in the life race. Stinging barrier and Wandering Eye looked like they would allow Finkel the honor of clinching, but Defender en-Vec slowed down the actual kill.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPSTLOUIS00/images/danclinches.JPG)
+![](https://i.ormos.uk/11/a3/11a3aba1a281903c5ede630608fd7e64ce15a0cf32aa8b90d3e3c5f75fd86502.jpg)
 
 Dan and Liszka got into a top-deck battle once all their creatures died. Dan came up with Megatherium, but it died to Desert Twister. Dan then drew and cast Highway Robber. Liszka drew land followed by the always popular land and Dan clinched the match win for Team Antarctica two turns before Finkel could. 3-0/6-0 is some good.
 

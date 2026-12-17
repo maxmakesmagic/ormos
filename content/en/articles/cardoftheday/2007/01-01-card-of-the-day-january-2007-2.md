@@ -139,7 +139,7 @@ Alpha common. Stream of Life is one of only a handful of cards whose printed tex
 
 #### Essence Drain
 
-*Darksteel* common. Drain Life effects are a long-time staple of black. Although typically the color of life loss rather than life gain, black can gain life when it does so by taking life from, or dealing damage to, something else. That's all well and good, but if Lightning Helix is any indication, Essence Drain could have an alternate play cost of ![Red Mana](https://magic.wizards.com/images/Symbols/red_mana.gif)![White Mana](https://magic.wizards.com/images/Symbols/white_mana.gif) – well, if the alternate play cost let you play it as an instant. Black has always been able to do on its own what red and white can do only by working together (albeit cheaper and faster – there are certain perks to being multicolored). 
+*Darksteel* common. Drain Life effects are a long-time staple of black. Although typically the color of life loss rather than life gain, black can gain life when it does so by taking life from, or dealing damage to, something else. That's all well and good, but if Lightning Helix is any indication, Essence Drain could have an alternate play cost of ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) – well, if the alternate play cost let you play it as an instant. Black has always been able to do on its own what red and white can do only by working together (albeit cheaper and faster – there are certain perks to being multicolored). 
 
 **Card of the Day - mardi 16 janvier 2007**
 

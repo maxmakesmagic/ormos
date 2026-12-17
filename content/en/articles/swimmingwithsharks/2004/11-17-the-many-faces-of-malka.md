@@ -801,7 +801,7 @@ For a complete departure from classic The Rock design, check out the version pla
   
  
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/images/worlds04/trophy4.jpg)
+![](https://i.ormos.uk/41/a2/41a2c6d84b149d6502e714909d7adba65ad364b849edd09ee2ceccf7134ca7a3.jpg)
 
 This is the example that breaks the rule. If The Rock is meant to be the noblest deck in Extended, steer any judges away from Nassif's version... it's full of broken cards! Intuition seems a natural addition to the deck, setting up Genesis, Recurring Nightmare, and other threats. Again, we see Nassif playing Cranial Extraction, setting that card up with Vampiric Tutor. Though he doesn't start Duress, Cabal Therapy is better in Nassif's deck than in either of the previous versions because of his Walls.
 

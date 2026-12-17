@@ -383,7 +383,7 @@ Paul Sottosanti, Devin Low, and John Carter were the team that developed Vanguar
 
  
 
-![Spikeshot Goblin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spikeshot+Goblin)
+![Spikeshot Goblin](https://i.ormos.uk/d2/7d/d27dd0087d067cf12fc45f12e567cf291203da0b40e571d00261ce6eeb290d83.jpg)
 
 I imagine **Arcbound Overseer** as the general who's powerful but far too important to risk in actual combat. Instead he stands in the back and orders his troops into battle, yelling “Charge!”—only this time he means it in two different ways. This avatar is for all the players who enjoyed building the [Energy Chamber](https://web.archive.org/web/20050421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Energy+Chamber) and [Coretapper](https://web.archive.org/web/20050421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coretapper) fueled Sunburst decks back in the days of *Fifth Dawn* (I was one of them). The +1/+1 counter is no jokes, either; it can go on any of your creatures, so feel free to come up with ways to abuse it. [Spikeshot Goblin](https://web.archive.org/web/20050421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) anyone?
 

@@ -587,7 +587,7 @@ Few players realize that this guy is a Stone Spirit that casts Stonehands, which
 
 ### Jester's Scepter, as a nod to Jester's Cap and Jester's Mask
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Jester's Scepter" src="https://i.ormos.uk/e1/78/e178830f0ee59195fa5ae67212f5c2b92bf29e15d81664334f4cfb0f08c9a507.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/ia/Jesters_Cap.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Jester's Mask" src="https://i.ormos.uk/76/58/7658bdbb28baf205f85503447687b58ed30201a33465ae40081f1d5c1dbb0819.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Jester's Scepter" src="https://i.ormos.uk/e1/78/e178830f0ee59195fa5ae67212f5c2b92bf29e15d81664334f4cfb0f08c9a507.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/9b/b3/9bb35fa97e2a018fad795cd0377683e85d56a2c3e11cb5792aa23abd2a8e2b2c.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Jester's Mask" src="https://i.ormos.uk/76/58/7658bdbb28baf205f85503447687b58ed30201a33465ae40081f1d5c1dbb0819.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 The two Jester's cards from *Ice Age* were quirky and memorable, and it made sense to try to add a third to their pantheon. As Brady Dommermuth noted in Ask Wizards, there was no jester in the set's storyline; the cards were merely concepted as Jester accoutrements to highlight the “messing with your opponents” mechanic. Our new one fits in quite well.
 

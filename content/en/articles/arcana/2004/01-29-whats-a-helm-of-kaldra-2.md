@@ -57,7 +57,7 @@ The *Darksteel* card [Shield of Kaldra](https://web.archive.org/web/200401290000
 
  
 
-![Shield of Kaldra](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+of+Kaldra)
+![Shield of Kaldra](https://i.ormos.uk/18/ca/18ca34c41e11af3ca69547334291e0ffbc5b22fb2a7d2692af2a81a1be16955d.jpg)
 
 Like its *Mirrodin* predecessor, [Sword of Kaldra](https://web.archive.org/web/20040129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Kaldra), it is a piece of Legendary equipment that grants some mighty abilities to the creature that wields it.
 

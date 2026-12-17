@@ -75,7 +75,7 @@ render_recovery: []
 ---
 When Scott Johns told me this column might become available for a new writer, I was pretty excited. Not only has ***Magic** Online* been my primary outlet for the game over the past couple of years while I was living and working in Germany (which, as everyone knows, has no **Magic** scene whatsoever), it is also a place where the true spirit of the game thrives – the spirit of casual play.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/499.jpg)
+![](https://i.ormos.uk/e7/06/e706551e13809e4d20876b8961c015794c76b8127eed8f1087a7835df51e7c44.jpg)
 
 Don't get me wrong, I'm a competitive **Magic** player. I spent years qualifying for the Pro Tour, managed a [Top 8 in Barcelona](https://web.archive.org/web/20040518000000/http://archive.wizards.com/sideboard/event.asp?event=PTBAR01) and, now that I'm back in the gaming world, I'm going to qualify for the Tour again. But a big part of **Magic** for me is still back in the day when my brother and I sat at our kitchen table with two friends and played big multiplayer battles.
 

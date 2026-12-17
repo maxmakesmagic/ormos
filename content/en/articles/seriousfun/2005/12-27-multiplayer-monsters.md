@@ -144,7 +144,7 @@ Quitting a game, physically or emotionally, without just cause is lazy. It's an 
 
 ### Multiplayer Monster No. 4: Mosquito-Blasting Bazooka Man
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa208_picMain_en.jpg)
+![](https://i.ormos.uk/70/af/70afc6513bffb2cdd001baa26763161960e31eb3b0a99d58fa83bc1aa572a11f.jpg)
 
 Sometimes in the waning moments of a game, a player will get an urge to show everyone all the different ways they could have buried someone. The opponents are at 2 life and there's a [Seal of Fire](https://web.archive.org/web/20051227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire) on the table – but you have to play [Bloodfire Colossus](https://web.archive.org/web/20051227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Colossus), and then [Sizzle](https://web.archive.org/web/20051227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sizzle), and then sack the Colossus in response, and then sack the Seal in response to *that*, and…and, well, you were a bit of a glutton about two abilities ago.
 

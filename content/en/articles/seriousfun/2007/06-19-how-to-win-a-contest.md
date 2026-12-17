@@ -411,7 +411,7 @@ Now. What we have here is a potentially uncounterable [Earthquake](https://web.a
 
 Nice. 
 
-![Molten Disaster](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Molten+Disaster)
+![Molten Disaster](https://i.ormos.uk/bb/b8/bbb8757a56afc3c4c482b607fda89e9ae10039e4f6208f7f1dc3c8daf25a1ecf.jpg)
 
 But if I may digress for a moment, let me talk about split second. I dare say that most of you are playing your split-second cards flat-out wrong. I know this because I certainly did when I started playing.
 
@@ -605,7 +605,7 @@ I mentally chalked David up as the winner in that game, to the point where I can
 
 It wasn't a guaranteed win. But it was certainly enough to make him either the #1 winner or the #1 loser, at the expense of bogging the game down into an agonizing slog. 
 
-![Bitter Ordeal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bitter+Ordeal)
+![Bitter Ordeal](https://i.ormos.uk/c5/f1/c5f1cbfa470766bc2180bfbfb98f9081e1c09642b074eaa69bd7bd0dd74bd762.jpg)
 
 So I have issues with [Bitter Ordeal](https://web.archive.org/web/20070619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Ordeal). But for all of that, I can't deny that it's powerful. As witness these arguments/decks in its favor....
 
@@ -897,7 +897,7 @@ Now. Aside from people's distressing tendencies to relate body odor to [Bitter O
 
 Okay, not you. But everyone else. Sorry about that. I'd give out free prizes to all of you, but alas! I can only throw out a couple of extra cards per contest. You know how it is. 
 
-![Korlash, Heir to Blackblade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Korlash%2C+Heir+to+Blackblade)
+![Korlash, Heir to Blackblade](https://i.ormos.uk/16/e0/16e02013f021ac79bed292f387d301a46dc5b67ad4bff707c7bade03b7f7ffea.jpg)
 
 Likewise, Korlash is indeed awesome, but there isn't *quite* enough distinction from other great black creatures to make it a standout. It is indeed potent, no question, but without evasion it can be chump-blocked endlessly by a [Goblin Snowman](https://web.archive.org/web/20070619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Snowman). And if you're going to pair it with other spells—as you no doubt will—then, as I said, it starts becoming a redundant black finisher. So reluctantly, it gets cut.
 
@@ -910,7 +910,7 @@ In other words:
 
 Unfortunately, this is a power-measuring contest. And in a large game, the Ordeal can definitely cripple people, and it gets around [Counterspell](https://web.archive.org/web/20070619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)s (by nature of its gravestorm), and it really does have a variety of uses. 
 
-![Bitter Ordeal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bitter+Ordeal)
+![Bitter Ordeal](https://i.ormos.uk/c5/f1/c5f1cbfa470766bc2180bfbfb98f9081e1c09642b074eaa69bd7bd0dd74bd762.jpg)
 
 And who built the best [Bitter Ordeal](https://web.archive.org/web/20070619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Ordeal) deck? Well, it's slightly cheesy to use an old combo to enable a new card, but then again "cheesiness" is the name of the day when it comes to the Ordeal.
 

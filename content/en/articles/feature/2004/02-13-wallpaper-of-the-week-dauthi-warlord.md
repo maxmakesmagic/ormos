@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Kev Walker's **[Dauthi Warlord](https://web.archive.org/web/20040213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauthi+Warlord)** from *Exodus*. Lucky you!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_502_pic1_en.jpg)
+![](https://i.ormos.uk/2c/d7/2cd7ab755d3aba5c1c34b9cf0f061d4dce203437ce039970076cace747920682.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_DauthiWarlord_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_DauthiWarlord_1024x768.jpg)  

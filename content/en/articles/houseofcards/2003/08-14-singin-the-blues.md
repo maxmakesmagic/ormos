@@ -151,7 +151,7 @@ This deck is centered around one of the most interesting blue creatures to come 
 </div>
 </section>
 
-### ![Coastal Piracy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coastal+Piracy)
+### ![Coastal Piracy](https://i.ormos.uk/82/40/82404ed6639b5967642aeb539ba34f967889f8ddc7a2d4a9d74169dfbfc11fc6.jpg)
 
 Say Yes to Piracy
 

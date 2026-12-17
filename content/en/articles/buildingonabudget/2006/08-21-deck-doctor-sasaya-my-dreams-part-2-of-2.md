@@ -184,7 +184,7 @@ After much tinkering, we left off with this version (with the slight change of f
 
  
 
-![Elder Pine of Jukai](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elder+Pine+of+Jukai)
+![Elder Pine of Jukai](https://i.ormos.uk/c7/7d/c77d97a01dc0a6cf25e2c6ccccd6079f282838bbe2810358bf178ea684148df2.jpg)
 
 In this week's article, I'm going to take the core of the deck, and rebuild around it based on reader suggestions. For instance, several players wrote in and suggested that I use [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Pine+of+Jukai) as the land-draw engine for the Sasaya deck. The thought is that a mix of arcane spells and spirits could buoy your hand to seven lands, allowing for Sasaya-flippin' good times. Fair enough – but for something to go into a deck, something else has to come out.
 
@@ -268,7 +268,7 @@ The person I played here asked to be kept anonymous, but he was playing a versio
 
  
 
-![Jagged Poppet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jagged+Poppet)
+![Jagged Poppet](https://i.ormos.uk/7f/32/7f325965638337fb88ff20795b724574cc19d35cb1ef13b1de5128c11acb99dc.jpg)
 
 It's only fitting that I face a Rakdos deck, given that I'll be playing one next week! MadDocPants puts on some really fast beatdown with [Jagged Poppet](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jagged+Poppet) and [Gobhobbler Rats](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gobhobbler+Rats), and I barely stabilize the board at seven life, thanks to [Savage Twister](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister) (which takes out both his board and his entire hand, thanks to the Poppet!). My last card in hand is [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Orochi), and his only non-land permanent is [Seal of Fire](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire). I have seven lands on the board. He draws [Jagged Poppet](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jagged+Poppet), I draw [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray), he draws a second [Seal of Fire](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire), plays it, and kills me.
 

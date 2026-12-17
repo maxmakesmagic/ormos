@@ -91,7 +91,7 @@ render_recovery: []
 
 #### Humility
 
-*Tempest* rare. Called Divine Might during design, this card was originally a ![2 Mana](https://magic.wizards.com/images/Symbols/Symbol_2_mana.gif)![White Mana](https://magic.wizards.com/images/Symbols/white_mana.gif)![White Mana](https://magic.wizards.com/images/Symbols/white_mana.gif) sorcery that said "All creatures become 0/1 white sheep creatures until end of turn." 
+*Tempest* rare. Called Divine Might during design, this card was originally a ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) sorcery that said "All creatures become 0/1 white sheep creatures until end of turn." 
 
 **Card of the Day - lundi 21 février 2005** 
 
@@ -155,7 +155,7 @@ render_recovery: []
 
 #### Winter's Grasp
 
-*Tempest* uncommon. It's rare to find a card originally costed at C2 (1 colored mana and 2 colorless mana) get reprinted with the exact same set of abilities at CC1 instead. Green originally had this spell at C2 in Alpha (Ice Storm) but green land destruction after that has always been ![1 Mana](https://magic.wizards.com/images/Symbols/Symbol_1_mana.gif)![Green Mana](https://magic.wizards.com/images/Symbols/green_mana.gif)![Green Mana](https://magic.wizards.com/images/Symbols/green_mana.gif) or higher. 
+*Tempest* uncommon. It's rare to find a card originally costed at C2 (1 colored mana and 2 colorless mana) get reprinted with the exact same set of abilities at CC1 instead. Green originally had this spell at C2 in Alpha (Ice Storm) but green land destruction after that has always been ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) or higher. 
 
 **Card of the Day - mercredi 9 février 2005** 
 

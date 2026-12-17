@@ -65,7 +65,7 @@ Here's an "Alpha Oops" that ended up not being so.
 
 In *Alpha*, **[Red Elemental Blast](https://web.archive.org/web/20040330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red+Elemental+Blast)** was mistakenly labeled an instant instead of an interrupt. 
 
-![Red Elemental Blast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Red+Elemental+Blast)
+![Red Elemental Blast](https://i.ormos.uk/cf/7a/cf7af550165888d8c7a2a4366c096ebac29bf1516fb5acb287a8368fd5ddfaa7.jpg)
 
  *[Red Elemental Blast](https://web.archive.org/web/20040330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Red+Elemental+Blast)  
 from Limited Edition Alpha*

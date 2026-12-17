@@ -86,4 +86,4 @@ Here is a large version of the final piece.
 
 Finally, here is the card as you'll see it in booster packs.
 
-![Havoc Demon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Havoc+Demon)
+![Havoc Demon](https://i.ormos.uk/39/0a/390af764f513b6cf1d17fd44bf1824e3483fed70f1939d2f9b021cde664dd9c3.jpg)

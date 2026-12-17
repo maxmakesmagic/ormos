@@ -172,7 +172,7 @@ In the first go-round, I posted decks based on two of my favorite bands, Radiohe
 
 According to Diana, the idea is to generate a whole lot of creatures and to stop anybody else's creatures from getting through. It also can copy or steal anything on the table that looks tasty. Ultimately, it wants to stall until [Akroma](https://web.archive.org/web/20031204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma) shows up and smashes through.
 
-### ![Chainer, Dementia Master](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chainer%2C+Dementia+Master)
+### ![Chainer, Dementia Master](https://i.ormos.uk/ad/bc/adbce6d393dc52149c42dbc6f2325e181eb8a6f7241dd4760d591ee21195c996.jpg)
 
 Seattle Slew
 
@@ -259,7 +259,7 @@ One more? You got it. Edward L. McClellan II sent in a Nirvana tribute deck.
 </div>
 </section>
 
-![Braids, Cabal Minion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Braids%2C+Cabal+Minion)
+![Braids, Cabal Minion](https://i.ormos.uk/04/d7/04d72164c3fe7ac43dc3b5a578612b446f34892be4c724744ab9a27d16fb796d.jpg)
 
 The main premise of the deck is to try to get a lock with [Braids](https://web.archive.org/web/20031204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids) (who represents Courtney Love—I’m gonna get an earful about this the next time we go bowling!) and [Nether Spirit](https://web.archive.org/web/20031204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Spirit). Stack tricks let you bring the [Nether Spirit](https://web.archive.org/web/20031204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Spirit) back into play at the beginning of your upkeep, then immediately sacrifice it to [Braids](https://web.archive.org/web/20031204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids). If that’s not working for you, token creatures created via the Spike and the Sliver can minimize the grief Braids causes your board position. [Creeping Mold](https://web.archive.org/web/20031204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Mold) reinforces [Braids](https://web.archive.org/web/20031204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids)’s destruction. [Screams of the Damned](https://web.archive.org/web/20031204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screams+of+the+Damned) does double duty: it’s removal, and it’s a way to empty your graveyard to set up [Nether Spirit](https://web.archive.org/web/20031204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Spirit) recursion. [Killer Bees](https://web.archive.org/web/20031204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Killer+Bees) and [Endless Scream](https://web.archive.org/web/20031204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Endless+Scream) take advantage of your extra mana, especially with a [Vernal Bloom](https://web.archive.org/web/20031204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vernal+Bloom) in play.
 

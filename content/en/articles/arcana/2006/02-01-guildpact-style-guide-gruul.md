@@ -69,7 +69,7 @@ When the Gruul raid the territories of the other guilds, they employ ferocious [
 
 The Selesnya Conclave, as you'll [remember](https://web.archive.org/web/20060201000000/https://magic.wizards.com/en/articles/archive/ravnica-style-guide-selesnya-2005-10-04), employs giant beasts such as [Siege Wurm](https://web.archive.org/web/20060201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BWurm) as well. But the look of a Gruul wurm is much more savage and primal -- you'll find no tamed animals wearing chrome armor in this guild.
 
-![Streetbreaker Wurm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Streetbreaker+Wurm)
+![Streetbreaker Wurm](https://i.ormos.uk/c9/63/c963e054ef896206f088b37f17c81b08856f1a934e282f3dc961c2004252d4be.jpg)
 
 Wurms in particular are employed by the Gruul as a kind of living explosive device. Check out Chris Moeller's art on [Killer Instinct](https://web.archive.org/web/20060201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Killer+Instinct), depicting a wild wurm-outa-nowhere. 
 

@@ -63,12 +63,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Scott M. Fischer's **[Pristine Angel](https://web.archive.org/web/20040430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel)** from *Darksteel*. This is the first of our reader-selected [Wallpapers of Wonder](https://web.archive.org/web/20040430000000/https://magic.wizards.com/en/articles/archive/wallpapers-wonder-winners-2004-04-23)! Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_556_pic1_en.jpg)
+![](https://i.ormos.uk/7b/0c/7b0c6c7d2998b4ef9b8bf09b78d7ea24a8638a51939fb52182a48e7c27455fa2.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_PristineAngel_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_PristineAngel_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_PristineAngel_800x600.jpg)
 
-![Pristine Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pristine+Angel)
+![Pristine Angel](https://i.ormos.uk/25/cf/25cf0a6e9285793fcfa925bd139bcdac5a77f317df286e733390eef9cb8c0cf4.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20040430000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

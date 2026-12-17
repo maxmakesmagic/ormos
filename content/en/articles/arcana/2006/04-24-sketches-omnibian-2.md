@@ -103,4 +103,4 @@ Jim submitted this final art. Note the [cytoplasts](https://web.archive.org/web/
 
 Here's the card in its final state, as you'll see in booster packs of *Dissension*. Didn't rip one at the prerelease? You'll get another shot at the [release tournaments](https://web.archive.org/web/20060424000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/release)!
 
-![Omnibian](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Omnibian)
+![Omnibian](https://i.ormos.uk/a8/96/a896023e6c05a4724cad3382136d3fc38ee134dbef47e45a395431c92b8b3705.jpg)

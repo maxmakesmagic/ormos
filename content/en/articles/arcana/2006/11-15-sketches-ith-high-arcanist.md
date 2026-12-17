@@ -61,7 +61,7 @@ archive_source:
   sha256: b84b273548da5373e747ec87751bce0b81929e1a4158feaf3382c75807d9c9a0
 render_recovery: []
 ---
-![Ith, High Arcanist](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ith%2C+High+Arcanist)
+![Ith, High Arcanist](https://i.ormos.uk/69/cd/69cd71f1ec9aceebd2e3ac78ad688c4acabc95b7b95bc253e113d56243fd6923.jpg)
 
 The archmage Lord Ith, famous for his [Maze of Ith](https://web.archive.org/web/20061115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Maze%2Bof%2BIth) and [Wand of Ith](https://web.archive.org/web/20061115000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wand%2Bof%2BIth) cards and his exploits throughout the *Ice Age* storyline, finds himself embodied as a legend in *Time Spiral*. Today we take a look at the sketches that led to the final art by artist team Zoltan Boros and Gabor Szikszai.
 

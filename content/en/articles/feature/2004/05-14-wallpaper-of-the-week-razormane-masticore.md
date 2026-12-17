@@ -65,10 +65,10 @@ This week's desktop wallpaper is Jim Murray's **Razormane Masticore** from the u
 
 this needs to be commented in after 5DN prerelease
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_565_pic1_en.jpg)
+![](https://i.ormos.uk/a2/0b/a20b4e6d677b3922feff15a79f81d75d287b3f6cf1e3a16bdc542b8f4307d531.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_RMasticore_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_RMasticore_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_RMasticore_800x600.jpg)
 
-![Razormane Masticore](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Razormane+Masticore)
+![Razormane Masticore](https://i.ormos.uk/d5/1f/d51f18de9bbc4d0b14cb50cc95b248ef6eb678e7e00c66f83cf6315d8d3c3777.jpg)

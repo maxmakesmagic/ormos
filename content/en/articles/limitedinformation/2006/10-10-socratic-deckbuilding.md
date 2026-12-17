@@ -217,7 +217,7 @@ And that was that. The 2/4 completely shut down Dale's deck, and Dale got overra
 
  
 
-![Think Twice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Think+Twice)
+![Think Twice](https://i.ormos.uk/8a/6e/8a6e8b5ee28cc03c1f2fd5f64b360b2c2eba90ebc625d506ad1d76901a1ac262.jpg)
 
 Had Dale known how much the environment had shifted, I'm sure he would have drafted far differently. In fact he did learn these intricacies and went on to do extremely well for the entire Urza's season. That one draft, though…
 
@@ -235,7 +235,7 @@ The point here is examining how things have changed since the new set came in. T
 
 *What it means:* This question asks how quickly games are over, how soon creatures will hit play, and how much inexpensive removal and card advantage is available.
 
-![Sift](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sift)
+![Sift](https://i.ormos.uk/2a/c8/2ac810930665cf095ca143519de5ec5f206f85753a2044701081a26e048098d7.jpg)
 
 *How to determine*: How expensive are the common removal spells? How many “bears” are available to each color? How many cards at 4cc or less have more toughness than power? How many sources of card advantage are there? How many common evasion creatures exist? When you watch other people playing this set (you are watching other people play, right?), do you see a lot of creature stalls and stalemates? For that matter, what kind of ways are there to break a stalemate? *Onslaught* was high on creatures, but it also had [Choking Tethers](https://web.archive.org/web/20061010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choking+Tethers), [Dirge of Dread](https://web.archive.org/web/20061010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirge+of+Dread), and Invokers as stalemate breakers, and they did a very good job. Odyssey didn't have as much evasion or stall-breakers or cheap removal, so it was considered a more controlling environment. Base sets are slower still, with the threat of stalemates very common.  
 *Why it's important*: How fast an environment is directly affects the evaluations of many cards. The slower an environment is, the more playable higher casting-costed cards become. If you're dead before you ever reach seven mana, cards take on a whole new dimension. By extension, if things are very slow and nothing gets going until turns 3-5, cheap defenders become unnecessary. How soon you need to play creatures, how important card advantage is; these are all intrinsically tied to knowing the tendencies of its limited decks. As *Ninth Edition* draft is a fairly slow format, two-power, two-mana-cost creatures are almost worthless. Everyone has cheap defenses, which makes things slow, which makes (scarce) card advantage cards like [Sift](https://web.archive.org/web/20061010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sift) very powerful. The Rath cycle also contained [Sift](https://web.archive.org/web/20061010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sift), but it was much faster. It also had buyback as a route to card advantage. Thus the very same card was quite a bit worse in *Tempest*.

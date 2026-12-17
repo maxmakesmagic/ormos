@@ -119,13 +119,13 @@ The card Greenseeker itself mentions an early glimmer of hope in the block's sto
 
   
 
-<figure class="card-frame"><a><img alt="Firewake Sliver" src="http://www.wizards.com/global/images/magic/general/Firewake_Sliver.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Firewake Sliver" src="https://i.ormos.uk/b0/9b/b09b69da72549a8bf05119e402259de8dc90fc6e7a8a6767d8c33cc6875477db.jpg"></a></figure>
 
 In the flavor text of Firewake Sliver, the Yavimaya greenseeker Edahlis speaks to her compatriot Aznaph and recommends that they leave their sliver-ravaged Yavimaya for potential safety elsewhere.
 
   
 
-<figure class="card-frame"><a><img alt="Evil Eye of Urborg" src="http://www.wizards.com/global/images/magic/general/Evil_Eye_of_Urborg.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Evil Eye of Urborg" src="https://i.ormos.uk/bf/5e/bf5ec34de30900815c874f993a45b11a7ecee4ca502a49781e45407d097cf401.jpg"></a></figure>
 
 In the flavor text of Evil Eye of Urborg, we see Aznaph respond to Edahlis that he wishes they had never left Yavimaya. No green to seek in Urborg, hapless greenseekers—after all, it's the tomb of Yawgmoth, a "wound in the universe" where Yawgmoth's blood "infects the land with his final curse."
 

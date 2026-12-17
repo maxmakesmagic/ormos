@@ -84,7 +84,7 @@ Eventually, I came to realize that there are some decks where bounce is good. I 
 
 So, years ago, just when *Mercadian Masques* came out, I was sure that I could do something to break this:
 
-![Cowardice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cowardice)
+![Cowardice](https://i.ormos.uk/bd/09/bd09d4c795b11a6c277019f89ba2538f7ebbf66320b6c5b9ce7c6d100f04ebad.jpg)
 
 In the end, I ended up playing other decks in actual tournaments, but I loved my Cowardice deck. [Cowardice](https://web.archive.org/web/20040519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice) was just such a cool card. Most people win with creatures, and in theory a Cowardice deck should be able to keep nearly every single creature off the table. Of course, theory and practice are two different things. My Cowardice deck back then was filled with [Rishadan Cutpurse](https://web.archive.org/web/20040519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Cutpurse)s, [Glowing Anenome](https://web.archive.org/web/20040519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glowing+Anenome)s, and [Jolting Merfolk](https://web.archive.org/web/20040519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jolting+Merfolk). It was a lot of fun to play, and after Masques was no longer legal in Standard Type 2 tournaments, I stopped working on Cowardice decks.
 
@@ -116,7 +116,7 @@ Another idea is to use [Cowardice](https://web.archive.org/web/20040519000000/ht
 
 As I mentioned earlier, there are a ton of targeting cards, but not all of them are really all that great. Here are some of my personal favorites that manage to stand out:
 
-![Fireball](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)*Send back x guys for x mana!*
+![Fireball](https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg)*Send back x guys for x mana!*
 
 *Fireball*
 
@@ -134,7 +134,7 @@ Here we dip into the Clerics. Both of these guys have a useful ability if a [Cow
 
 After your opponent has dropped down all of their creatures, you can use the Storm mechanic against them. For every creature that they dropped down, you can bounce them all right back up again, and add in another one just for fun.
 
-![Nefashu](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nefashu)*Coming through!*
+![Nefashu](https://i.ormos.uk/49/e0/49e0818b0bec65dc055e29de9c07d2463a0663fd69adae93f7ffc33701c14c17.jpg)*Coming through!*
 
 *Nefashu and Triskellion*
 

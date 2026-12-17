@@ -89,7 +89,7 @@ Recently I've been spending a good chunk of my time helping put [Ninth Edition](
 
 Choosing and testing cards has been fun so far, but, as with every *Magic* set, there are these little "issues" that need to be addressed.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af23_picmain_en.jpg)
+![](https://i.ormos.uk/c5/01/c501b2d6078d6291fea28de4f777b3baa90ec142f0aa70e5b8a06b5ec0b783f3.jpg)
 
 Creature types have long been a problem with the Core Set. With some cards, the lack of consistency is a problem: [Savannah Lions](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions) is a Lion, whereas every new lion-like creature we've made is a Cat. Some cards have really random types that don't make a whole lot of sense and are unsupported: [Nekrataal](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal) is a Nekrataal and [Sage of Lat-Nam](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+Lat-Nam) is a Sage. But the issue that bugs me most right now is that of race-class.
 
@@ -101,7 +101,7 @@ Randy ended his second column on the topic with this cryptic sentence: "We would
 
 Here's a sneak preview of two cards that are most likely going to be in the next Core Set:
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><a href="https://web.archive.org/web/20040716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samite%20Healer"><img src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Samite%20Healer"></a></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><a href="https://web.archive.org/web/20040716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought%20Courier"><img src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Thought%20Courier"></a></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><a href="https://web.archive.org/web/20040716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samite%20Healer"><img src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Samite%20Healer"></a></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><a href="https://web.archive.org/web/20040716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought%20Courier"><img src="https://i.ormos.uk/73/f4/73f453ee8cf6aeaa1ef05901de51f5a6eb6bd53fbfceec875cf34e11d023ce7c.jpg"></a></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 On the left, we have [Samite Healer](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samite+Healer). "Sammy" is a Core Set stalwart, having been in every single one. He's a nice clean card with lots of history, and he's achieved "icon" status--many players refer to the ability to tap to prevent a point of damage as "Samite Healer," regardless of what card it's on. His creature type is simply Cleric, which is what's it has been since the beginning.
 
@@ -125,7 +125,7 @@ We made a new [Merfolk Looter](https://web.archive.org/web/20040716000000/https:
 
 **3) Errata the cards.**
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af23_pic1_en.jpg)
+![](https://i.ormos.uk/63/39/6339b4e2518570783c6806766e0571f737c8c493ccd52f7fe25cd2b425cdc5ca.jpg)
 
 We could just say that [Samite Healer](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samite+Healer) is a Human Cleric and print him that way in Ninth. Errata is bad times, though, as it causes confusing situations for people that play with older versions of cards. And this errata would affect lots of cards. Just looking at *Eighth Edition* white commons, there are seven cards that would need such errata ([Samite Healer](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samite+Healer), [Venerable Monk](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Venerable+Monk), [Honor Guard](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+Guard), [Master Decoy](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+Decoy), [Standing Troops](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standing+Troops), [Crossbow Infantry](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crossbow+Infantry), and [Glory Seeker](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker)) plus [Eager Cadet](https://web.archive.org/web/20040716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eager+Cadet) in the Starter game.
 

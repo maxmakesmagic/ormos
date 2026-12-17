@@ -52,7 +52,7 @@ archive_source:
   sha256: 5b6335ddd4e26b0d4fa0f63d60397f0275a4c9e82c7518bd923cd241da0675c1
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/291.JPG)
+![](https://i.ormos.uk/a4/0d/a40d130103da552877570e4423ebac6e4534977146cbdd61ac13f074bb852757.jpg)
 
 The following is a list of all the reporters in Paris contributing to this coverage. Their names link to their profiles.
 
@@ -66,7 +66,7 @@ The following is a list of all the reporters in Paris contributing to this cover
 *   [Brian Hacker](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/eventarticle.asp?event=EURO00&name=860profwriters#hacker) (USA)
 *   [Mark Wraith](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/eventarticle.asp?event=EURO00&name=860profwriters#wraith) (England)
 *   [Ilja Rotelli](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/eventarticle.asp?event=EURO00&name=860profwriters#rotelli) (Italy)
-*   ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/292.JPG)[Davide "Tolle" Bonati](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/eventarticle.asp?event=EURO00&name=860profwriters#bonati) (Italy)
+*   ![](https://i.ormos.uk/bc/15/bc15be14e5e4118159246ad520eb38203f0914ddd271b1b8373db2869d5d3220.jpg)[Davide "Tolle" Bonati](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/eventarticle.asp?event=EURO00&name=860profwriters#bonati) (Italy)
 *   [Jerome Mioso](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/eventarticle.asp?event=EURO00&name=860profwriters#mioso) (France)
 *   [Julien Silverstone](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/eventarticle.asp?event=EURO00&name=860profwriters#silverstone) (France)
 *   [Jeff Donais](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/eventarticle.asp?event=EURO00&name=860profwriters#donais) (Canada)

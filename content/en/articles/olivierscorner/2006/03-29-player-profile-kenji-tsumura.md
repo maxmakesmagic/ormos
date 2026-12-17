@@ -214,7 +214,7 @@ Gifts Ungiven.
  Yes, I like control. But after watching the finals of [PT Honolulu](/en/events/2006/pthon06/living-on-heezy-street), I was positively impressed by the beatdown decks. The games confronting Olivier and Craig Jones were fantastic.  
   
 **...**  
-![Some images we try to forget](http://www.wizards.com/sideboard/images/ptphi05/fm12_tsumura.jpg)  
+![Some images we try to forget](https://i.ormos.uk/bf/dd/bfddf093da3ae59f06e09c790b52cc5986853e22f22c085b3e6f447819dcf425.jpg)  
 **Are there any players you respect more than others?**  
  Masashi Oiso, Katsuhiro Mori, Itaru Ishida, Olivier Ruel, Kai Budde  
   

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 * * *
 
-<table><tbody><tr><td><img alt="Magic's first World Champion Zak Dolan, stopping by to watch the finals of this year's US Nationals" src="http://www.wizards.com/sideboard/images/usnat04/zaktrophy.jpg" title="Magic's first World Champion Zak Dolan, stopping by to watch the finals of this year's US Nationals"><br><i>Magic's first World Champion Zak Dolan, stopping by to watch the finals of this year's US Nationals</i></td></tr></tbody></table>
+<table><tbody><tr><td><img alt="Magic's first World Champion Zak Dolan, stopping by to watch the finals of this year's US Nationals" src="https://i.ormos.uk/5c/3b/5c3bdbf061f9a1efc85218a7afc8b4cbfbb9ec6f0a56d5e8a69ee29e7435268b.jpg" title="Magic's first World Champion Zak Dolan, stopping by to watch the finals of this year's US Nationals"><br><i>Magic's first World Champion Zak Dolan, stopping by to watch the finals of this year's US Nationals</i></td></tr></tbody></table>
 
 For this week’s [feature article](/en/articles/feature/2004/08-23-magics-first-world-championships), Managing Producer Monty Ashley put together a great stroll back in time to **Magic**’s first World Championships, including articles about the event as well as several recounts of the actual play-by-play from the final match between Zak Doland and Bertrand Lestreé. After publishing that article on Monday, I got the following email from Magic’s first World Champion:
 

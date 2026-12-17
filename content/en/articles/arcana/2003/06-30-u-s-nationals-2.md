@@ -68,7 +68,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natus03/a639.jpg)
+![](https://i.ormos.uk/6a/b6/6ab66648baeee85fc2e3e199fdcf236ac3c73c9b405f9c154b15a39bf8dd1004.jpg)
 
 Josh Wagener is the 2003 U.S. National Champion! Though going into the finals of the event everyone in the building assumed he would come out second, Wagener showed them all with a definitive 3-0 win over Gabe Walls. A virtual unknown going into this event, Wagener had only been seen in the quarterfinals of Grand Prix - Boston earlier this year. Hemmed in by pros on all sides, his was the last name you expected to see in lights at Sunday's close.
 

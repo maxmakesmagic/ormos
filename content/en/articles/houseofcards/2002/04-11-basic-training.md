@@ -276,7 +276,7 @@ In fact, I can think of plenty of decks in which [Maro](https://web.archive.org/
 
 ### Megrim
 
-![Megrim](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Megrim)
+![Megrim](https://i.ormos.uk/77/23/7723b85d72dbf90239aaab280fbdac7d8aeaafb640bae58f84a2b254abb9a37c.jpg)
 
 [Megrim](https://web.archive.org/web/20020411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) might be the one spell on this list that people are starting to rediscover. Several people have e-mailed me wondering if [Megrim](https://web.archive.org/web/20020411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) is now good given all of the discard from cards opposing cards like [Wild Mongrel](https://web.archive.org/web/20020411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). Michael Shmitz reports that inserting Megrim into my [“Looter” deck](https://web.archive.org/web/20020411000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/jm6) has won him several games at his local shop and a “unique deck” award. So I guess the answer is “Yes indeedy!” At the very least, [Megrim](https://web.archive.org/web/20020411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) seems like an interesting sideboard card if you are sideboard-inclined.
 
@@ -288,7 +288,7 @@ In fact, I can think of plenty of decks in which [Maro](https://web.archive.org/
 
 ### Shivan Dragon
 
-![Shivan Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Dragon)
+![Shivan Dragon](https://i.ormos.uk/79/b4/79b4b2a0e690df9ff151d48ea8237d8c4d9b7d1b119eb4e6f8850d04165d87f6.jpg)
 
 Does anyone really need reminding that [Shivan Dragon](https://web.archive.org/web/20020411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) is a house of a creature? The thing can single-handedly swing a game from a loss to a win with a beat of its mighty red wings. With [Chainer's Edict](https://web.archive.org/web/20020411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict) running rampant today, it’s dangerous to run the Dragon as your only creature. But consider this: [Shivan Dragon](https://web.archive.org/web/20020411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) survives [Flametongue Kavu](https://web.archive.org/web/20020411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flametongue+Kavu). In fact, a five toughness today can go a very, very long way.
 

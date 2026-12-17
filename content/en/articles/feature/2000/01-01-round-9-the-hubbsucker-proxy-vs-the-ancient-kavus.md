@@ -61,7 +61,7 @@ archive_source:
   sha256: 66a27a49316d5ff921b30296d7b461d603377bb06f4fedfe61a11079956a999d
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/878.jpg)*The Hubbsucker Proxy vs. The Ancient Kavus*
+![](https://i.ormos.uk/eb/e0/ebe08147f6f23c90753f36c40cdcd32429de7b3b72cbb661309d61756ca5a031.jpg)*The Hubbsucker Proxy vs. The Ancient Kavus*
 
 Round nine of Grand Prix Columbus featured two very good teams facing off against each other in a match to determine which team would be playing the next round for a chance at making the top four cut.
 
@@ -71,7 +71,7 @@ On the other side of the table were the Ancient Kavus, another team of very acco
 
 The draft went pretty well for both teams. The Hubbsucker Proxy won the right to choose whether or not to kick or receive in the draft, and chose to open first. The draft started out normally for the Hubbsuckers. Employing the same draft strategy they had practiced and used up to this point, they had PTR draft a G/x deck, while Hubble and Selden drafted B/R and U/W respectively.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/879.jpg)*The Ancient Kavus*
+![](https://i.ormos.uk/00/15/0015f1b3f74edc138d3336276e3c4e9aa69fab301b6c7a948353898f96eac47b.jpg)*The Ancient Kavus*
 
 On the other side of the table the Ancient Kavus were employing a different draft strategy. Rather than draft green on the left, U/W in the middle, and B/R on the right, they chose to have Krakower draft a B/R/U deck on the right, Vienneau a G/x deck in the middle, and for Pustilnik, a U/W/r deck on the left.
 
@@ -81,7 +81,7 @@ The Ancient Kavus' decks were equally good though. Krakower's B/R/U deck feature
 
 The match itself was very close. At one point every match was at 1-1. Krakower's Plague Spores and bounce spells punished Hubble who was already light on land and was struggling to stop the bleeding after several less than optimal opening hands. In the end Krakower took the match 2-1 with Jilt removing the final blockers from the path of his oncoming horde.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/880.jpg)*The Hubbsucker Proxy*
+![](https://i.ormos.uk/05/f0/05f02b48be56e8a1208bfb796cf0fda0c6ccd3df042119c6b015d76fa6710dcc.jpg)*The Hubbsucker Proxy*
 
 In the match between Vienneau and Selden, the Phelddagrif ruled the skies bringing home the first game. Selden was able to snatch the second game away from Vienneau as his Razorfin Hunter made sure that the tapper and Standard Bearer in Vienneau's hand would surely see an early grave if they were to ever be cast. In the third and deciding game of the match, Selden's Silver Drakes proved to be too large for Vienneau's smaller fliers to handle, and he was able to take the match.
 

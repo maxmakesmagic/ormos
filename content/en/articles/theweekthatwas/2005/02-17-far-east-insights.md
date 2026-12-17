@@ -95,7 +95,7 @@ I had the opportunity to talk to four of the hottest names on the Japanese **Mag
 
 **Oiso:** With a Pro Tour, if it's Constructed I usually spend a month or more practicing. I play a lot of Limited anyway, so I only put in a few weeks right before the event. I usually try to juggle my GP practice with my Pro Tour playtesting.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptnag05/qf1_1.jpg)*Kuroda has made the Top 8 in the last two Japanese Pro Tour stops.***Kuroda:** Once upon a time, I practiced every day for at least a month. Now that I have a full-time job, I don't have that kind of time anymore, so I cram as much playtesting as I can into the week before the event.
+![](https://i.ormos.uk/60/b4/60b4d9a036dac0ef30f345f008bb0940860d5833189fd0fda396e64234e6374e.jpg)*Kuroda has made the Top 8 in the last two Japanese Pro Tour stops.***Kuroda:** Once upon a time, I practiced every day for at least a month. Now that I have a full-time job, I don't have that kind of time anymore, so I cram as much playtesting as I can into the week before the event.
 
 ***BDM:** Do you test live or online?* 
 
@@ -115,7 +115,7 @@ If you want to improve your ability to win at premier events, while it's importa
 
 **Kuroda:** I think it's good to have teammates who will point out your mistakes for you. Also, you can learn things from teammates that you might not think of on your own, and that's important to develop as a player as well. You can't do everything on your own. I agree that having a strong player in a community to look up to and learn from is important.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/pttok01/714.jpg)*Tsuyoshi Fujita was on each player's list of top 5 players in Japan.****BDM:**Who are the current top 5 **Magic** players in Japan? Why?* 
+![](https://i.ormos.uk/76/b3/76b30121e85659793ab993113a042de4e53e62987b4741960ddcbc6462e3c1f6.jpg)*Tsuyoshi Fujita was on each player's list of top 5 players in Japan.****BDM:**Who are the current top 5 **Magic** players in Japan? Why?* 
 
 **Oiso:** *Tsuyoshi Fujita*: Personally, I think he's the best Constructed player in Japan. *Itaru Ishida*: While his overall resume is obviously impressive, he is probably the best Team Rochester player in the world -- I don't think anyone has been more consistent. *Masahiko Morita*: Since he hasn't played in many overseas events, he hasn't left a big mark on the Pro Tour yet, but I think that's just a matter of time. *Katsuhiro Mori*: He and I are teammates, and I've learned that no matter the format, he's good at it. *Osamu Fujita*: He is one of the pillars of the Kansai community, and has consistently posted high tournament finishes.
 

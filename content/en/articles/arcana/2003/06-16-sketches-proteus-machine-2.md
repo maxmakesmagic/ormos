@@ -85,4 +85,4 @@ Here is a large version of the final piece. Yes, the heads all look the same, bu
 
 Finally, here is the card as you'll see it in booster packs.
 
-![Proteus Machine](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Proteus+Machine)
+![Proteus Machine](https://i.ormos.uk/99/8e/998ed5161df2492ee76dc965241dc972d66e3243e1665e36639fd7c7e1878bcc.jpg)

@@ -61,12 +61,12 @@ archive_source:
   sha256: 2c81b01a6f1cbba20423e9fe0f0a8de4a00a07e4a44f00b403c7c6533db4f069
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTLA00/images/Burgner.jpg)  
-*Kurt Burgner* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTLA00/images/Cowley.jpg)  
-*Bruce Cowley* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTLA00/images/Ekebom.jpg)  
-*Erno Ekebom* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTLA00/images/Blackwell.jpg)  
-*Trevor Blackwell* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTLA00/images/Nishioka.jpg)  
-*Andrew Nishioka* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTLA00/images/Long.jpg)  
-*Mike Long* ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTLA00/images/Benafel.jpg)  
+![](https://i.ormos.uk/a2/85/a285f14d46ee526af7878b5082812f371e6d08fdb1e0bb2a5f79ff5b78a9208e.jpg)  
+*Kurt Burgner* ![](https://i.ormos.uk/06/e6/06e6e5418fa1301a6900f3a0dbc4d6b387e74a7cdc781beebb3d4d68bea86938.jpg)  
+*Bruce Cowley* ![](https://i.ormos.uk/c9/e8/c9e82adf24f2cdae0650761bc1eb46925682d369956cf6290e9c135460b9c299.jpg)  
+*Erno Ekebom* ![](https://i.ormos.uk/bc/6d/bc6d3ed48069d1f67e7cbd7a6035557298e2eb2b12952e8615761e2cdca4c993.jpg)  
+*Trevor Blackwell* ![](https://i.ormos.uk/10/71/10713e5527177ebc4cef599972a741ddd046ac92812b7946635b19e0d086ad32.jpg)  
+*Andrew Nishioka* ![](https://i.ormos.uk/23/a0/23a0e661c60ec2a50033821b72b322de8ad9e8975d1d1401e005f6c1ee72e935.jpg)  
+*Mike Long* ![](https://i.ormos.uk/c1/99/c199221d51096486323cabcb379bbcccd22387e1a2e055bd7abb961464d5655f.jpg)  
 *Chris Benafel* ![](https://i.ormos.uk/b9/c1/b9c145df29afd6a84049120866bff11743173ca695cbc5c51ff74ff22b309d4d.jpg)  
 *Brian Selden*

@@ -257,7 +257,7 @@ Click here to reveal your choice.
 
 For last week's sketch vote, it was Aleksi Briclot and Tom Baxa battling it out for the right to illustrate the *Tenth Edition* version of Story Circle. In the end, it was Briclot that cane out on top.
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/03/49/03491b31e07a60f3476316eaeb7db16806efde7e66468a9d6adc82f89f8f1505.jpg"><img src="https://i.ormos.uk/33/fd/33fd6746260d591d05e5cf4c352ff32eb727844dbfbc2ec0d4e069f532ea2e31.jpg"></a><br><b>IN</b>: Sketch A (Aleksi Briclot)</td>&#10;<td><a href="http://www.wizards.com/magic/images/mtgcom/fcpics/features/10e_week7_storycircle_B.jpg"><img src="https://i.ormos.uk/77/90/779082fa3857dff65fe107441cabbe71c649b2c3782ef2276d99f6271fe729ce.jpg"></a><br><b>OUT</b>: Sketch B (Tom Baxa)</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="https://i.ormos.uk/03/49/03491b31e07a60f3476316eaeb7db16806efde7e66468a9d6adc82f89f8f1505.jpg"><img src="https://i.ormos.uk/33/fd/33fd6746260d591d05e5cf4c352ff32eb727844dbfbc2ec0d4e069f532ea2e31.jpg"></a><br><b>IN</b>: Sketch A (Aleksi Briclot)</td>&#10;<td><a href="https://i.ormos.uk/90/92/90925dc4b47ff0136ee8f8ea8e5ffc029f2b66dba64b30c76a51d5cb82a16464.jpg"><img src="https://i.ormos.uk/77/90/779082fa3857dff65fe107441cabbe71c649b2c3782ef2276d99f6271fe729ce.jpg"></a><br><b>OUT</b>: Sketch B (Tom Baxa)</td>&#10;</tr>&#10;</tbody></table>
 
 <table><tbody><tr><td>Sketch A (Aleksi Briclot)</td>&#10;<td>6213</td>&#10;<td>56.2%</td>&#10;</tr>&#10;<tr><td>Sketch B (Tom Baxa)</td>&#10;<td>4837</td>&#10;<td>43.8%</td>&#10;</tr>&#10;<tr><td><b>Totals</b></td>&#10;<td><b>11050</b></td>&#10;<td><b>100%</b></td>&#10;</tr>&#10;</tbody></table>
 
@@ -267,7 +267,7 @@ Click here to reveal your choice.
 
 *Click each image for a larger version.*
 
-<table><tbody><tr><td><a href="https://i.ormos.uk/a0/22/a022fe1e1f3aed85f8151b27a0d3de18661ac1b8cd2a78325deecf2d48938fe5.jpg"><img src="https://i.ormos.uk/71/f7/71f773195c6ee99ede504586f0d0f509f7899d589ca55fb23b017bf08642313d.jpg"></a><br><i>Sketch A</i></td>&#10;<td><a href="http://www.wizards.com/magic/images/mtgcom/fcpics/features/10e_week8_nekrataal_B.jpg"><img src="https://i.ormos.uk/df/d5/dfd597ecf3ff0e80927c2e5f9f55aa1ec2b800b2cc1f9944f8e668469a9a8c92.jpg"></a><br><i>Sketch B</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="https://i.ormos.uk/a0/22/a022fe1e1f3aed85f8151b27a0d3de18661ac1b8cd2a78325deecf2d48938fe5.jpg"><img src="https://i.ormos.uk/71/f7/71f773195c6ee99ede504586f0d0f509f7899d589ca55fb23b017bf08642313d.jpg"></a><br><i>Sketch A</i></td>&#10;<td><a href="https://i.ormos.uk/a1/11/a1115a00325a76f94cddf14ef4ef239bfc74eb5bf2020a1d6d4ada626b190f04.jpg"><img src="https://i.ormos.uk/df/d5/dfd597ecf3ff0e80927c2e5f9f55aa1ec2b800b2cc1f9944f8e668469a9a8c92.jpg"></a><br><i>Sketch B</i></td>&#10;</tr>&#10;</tbody></table>
 
 ### Flavor Text Vote #1
 

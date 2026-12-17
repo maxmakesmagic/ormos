@@ -1316,7 +1316,7 @@ In the top 8 Herzog drafted an extremely powerful black-red deck, featuring Mirr
 
   
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptsd04/fm23_2.jpg"><br><i>PT SD Champion Nicolai Herzog</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/e7/8f/e78fb927f03e9bee60825d94039c858656fcfc5c772b9a31d0549e529b462de2.jpg"><br><i>PT SD Champion Nicolai Herzog</i></td></tr></tbody></table>
 
 He swept Ben Stark's red-green deck and went on to face Mike Turian in the semi-finals in the match many predicted would determine the champion of this Pro Tour. Herzog prevailed here definitively as well, winning 3-1. He then went on to sweep Ruel in the finals. Coverage of the event can be found [here](/en/events/2004/ptsd04/live-coverage-of-2004-pro-tour-san-diego).
 

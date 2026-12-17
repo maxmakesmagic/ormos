@@ -69,7 +69,7 @@ archive_source:
   sha256: 977a58a7d13ee3a05ae2cc5c9ba90117e0675bbc159a671a638c49db71d8a8d0
 render_recovery: []
 ---
-[![Player Rewards program (click for more info)](http://www.wizards.com/dci/images/Magic_PlayerRewards_Logo.jpg)](https://web.archive.org/web/20030612000000/http://www.wizards.com/dci/rewards.asp?x=rewards) In addition to the slew of token cards, the Magic Player Rewards program also gives away special alternate-art Voidmage Prodigy cards through the mail. 
+[![Player Rewards program (click for more info)](https://i.ormos.uk/bb/58/bb5837ceaa7e1394a9d29d1a1fb8bac68c4915f3ca99939e09e8e6c7db069316.jpg)](https://web.archive.org/web/20030612000000/http://www.wizards.com/dci/rewards.asp?x=rewards) In addition to the slew of token cards, the Magic Player Rewards program also gives away special alternate-art Voidmage Prodigy cards through the mail. 
 
   
 

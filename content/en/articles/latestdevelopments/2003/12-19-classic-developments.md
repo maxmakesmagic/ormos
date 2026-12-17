@@ -107,7 +107,7 @@ I’d like to start my discussion of Type 1 with a story. I went to Gen Con SoCa
 
 At the Gen Con auction Saturday night I got to listen to Wizards of the Coast founder and former CEO Peter Adkison wax nostalgic about the early days of *Magic*. (Peter was there because he now owns and runs Gen Con.) At the time Wizards produced *Arabian Nights*, the company operated out of Peter’s basement. When the shipping truck full of *Arabian Nights* cards showed up at Peter’s house, every employee of the company emerged from the basement and helped unload boxes of product into the company warehouse (better known as Peter’s garage). They all thought they had taken a big chance with *Arabian Nights*, especially when they decided to print what they thought at the time was a ridiculously large number of cards.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb102_pic1_en.jpg)
+![](https://i.ormos.uk/59/a6/59a60e8c08456645a9afc1ee2c71c2cea1e48981f54db2a342ed8e77df697ddb.jpg)
 
 Of course, in retrospect we know that demand was much, much higher than what they had supplied. *Magic* was growing explosively and the set had some amazing cards (like [Juzam Djinn](https://web.archive.org/web/20031220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juzam+Djinn) and [Library of Alexandria](https://web.archive.org/web/20031220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Library+of+Alexandria)) that are staples of competitive Type 1 decks to this day. The combination of all these factors has made cards from the set extremely rare and extremely expensive over the years. Ten years later sealed 8-card booster packs sell for over $100 on the secondary market, and some individual cards from the set fetch over $200.
 
@@ -119,7 +119,7 @@ The dealers didn’t come close.
 
 Everyone in the room watched in amazement as the bids just kept going higher. $65,000 . . . 70 . . . 75 . . . 80. The auctioneer paused to let everyone gasp and clap. 85 . . . (still two bidders) . . . *90* (still two bidders). “Ninety-five thousand dollars!” . . . Finally one of the two big bidders gave in and that’s what the case went for: $95,000.
 
-![](http://media.wizards.com/legacy/global/images/magic_expansion_arabiannights_productshot_en.jpg)
+![](https://i.ormos.uk/d2/d9/d2d9318656d467e0faf6b79f0c25317261256ba5b0ef26dda12debe972de38f8.jpg)
 
 The dealers I was hanging out with were incredulous – that price equates to $158.33 per booster pack and they thought the product clearly just wasn’t worth that much. However, I think that analysis misses the point. The two bidders who were going at it at the end were collectors who were trying to purchase a piece of *Magic* history. This wasn’t just 600 *Arabian Nights* booster packs, this was an *original shipping container*. This had stenciling from Peter Adkison’s garage and tape that was applied by one of Wizards of the Coast’s first employees. This was the piece de resistance for an entire *Magic* collection – a unique way to display the game’s very first expansion. The cards themselves may have only been worth $60,000, but that cardboard case and all the history it represents was apparently worth another thirty-five.
 

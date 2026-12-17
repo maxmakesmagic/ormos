@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Mark Zug's **[Pegasus Stampede](https://web.archive.org/web/20041203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pegasus+Stampede)** from the *Exodus* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_705_pic1_en.jpg)
+![](https://i.ormos.uk/3d/5a/3d5acfed58b03cdd6133cfb253c74571e7116564207493b1744c9911a8ca57a9.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_PegasusStampede_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_PegasusStampede_1024x768.jpg)  

@@ -1016,7 +1016,7 @@ Speaking of Black Hand, Resident Genius Tsuyoshi Fujita's newest version of Go A
 </div>
 </section>
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/691.jpg"><br><i>Ikeda, PT Yokohama '03</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/a4/43/a4432bd2cef692d30abb7b81bd3322b18b033db927b7ffa0ce75e7d57e8b3325.jpg"><br><i>Ikeda, PT Yokohama '03</i></td></tr></tbody></table>
 
 Though it has the same fundamental strategy as every other aggressive Black Weenie deck we've seen to date, Go Anan Deck has serious structural differences. With not an O-Naginata in sight Fujita's latest creation *has no three drops*! Think about that: most Black Hand decks have relied on Takenuma Bleeders and Ogre Marauders to do their dirty work; this version runs a critical mass of two drops instead. In the case of Wicked Akuba, those two-drops may actually do more damage (or cause more life loss) than their more expensive cousins. This minor tweak in drops makes Go Anan Deck much more efficient against a deck like Gifts Ungiven. Not only can it start on Psychic Spear for disruption from the start, but rather than having its hand glutted with threes, the newest Black Hand can do things like play two threats on turn four for a more effective swarm strategy.
 

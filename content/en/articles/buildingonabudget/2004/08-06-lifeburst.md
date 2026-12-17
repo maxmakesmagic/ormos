@@ -152,7 +152,7 @@ I would worry a little bit if I was trying to play this deck against a really fa
 
 ### Tips on Playing the Deck
 
-*   ![Energy Chamber](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Energy+Chamber)
+*   ![Energy Chamber](https://i.ormos.uk/52/89/52899a4602ec6d0bc3cf0e0ddfeccbfe6da7076c4b3030546897f8c259ecfc7a.jpg)
 
     [Energy Chamber](https://web.archive.org/web/20040806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Energy+Chamber) does many, many cool things here. Just look at the deck and see!
 *   [Echoing Truth](https://web.archive.org/web/20040806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth) is an awesome way to reset your [Infused Arrows](https://web.archive.org/web/20040806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infused+Arrows) when you need to kill some more creatures. Also, if you put an [Energy Chamber](https://web.archive.org/web/20040806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Energy+Chamber) counter on your [Etched Oracle](https://web.archive.org/web/20040806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Oracle)s, you can draw 3, return them, and recast.

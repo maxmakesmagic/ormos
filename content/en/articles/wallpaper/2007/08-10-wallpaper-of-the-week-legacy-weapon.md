@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Terese Nielsen's **[Legacy Weapon](https://web.archive.org/web/20070810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Legacy+Weapon)** from the *Tenth Edition* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1395_pic1_en.jpg)
+![](https://i.ormos.uk/30/a4/30a4a2debe34390b92028143b5f32c84946ed427e215aa5fcbb1650d743a5949.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_LegacyWeapon_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_LegacyWeapon_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_LegacyWeapon_800x600.jpg)
 
-![Legacy Weapon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Legacy+Weapon)
+![Legacy Weapon](https://i.ormos.uk/c3/5e/c35e4825eb199ada434d00cf5126e957919876594ba307d7d624aaffde4f1064.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20070810000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/wpotwarchive)

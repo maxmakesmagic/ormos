@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Just this week, I put together the department's [limited pointing](https://web.archive.org/web/20070713000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb5) for the upcoming "Jelly" set (the set coming out next summer; I'm leading the development team. You can read more about it this coming Monday in Mark Rosewater's column). Typically the first round of pointing is followed by a ton of reconfiguring of cards as the color balance is out of whack, but not this time! The dev team and I had made a big round of changes in the previous month after our initial Limited testing showed black and red to be too strong (a typical problem early in development—black and red get the best removal and the rest of the set needs to bend to accommodate that), and those changes, once quantified via pointing, showed the five colors to be of equivalent power level +/– less than 2%. It was a nice validation that I am indeed getting better at my job as the years go by.
 
-![Balance_of_Power](http://media.wizards.com/legacy/magic/images/cardart/8ed/balance_of_power.jpg)
+![Balance_of_Power](https://i.ormos.uk/d5/bb/d5bb2b97c9e0a4f318233212bdefb10cec1b3602d95d887cf263542b529f72c8.jpg)
 
 Of course, just because the pointing showed that each color was balanced against the others in the abstract didn't mean we were done working on the set for Limited. We've been spending this week "curving" the set, meaning making sure each mana cost has enough cards per color. Curving usually involves tons of tiny tweaks and subtle shifts and is the real nitty-gritty of set development. If white and blue come out even in the pointing but all of white's cards cost one or two mana and all of blue's cards cost four or five mana, white will almost certainly beat blue a vast majority of the time in actual gameplay. Both of them would lose to a third color that pointed the same but had the correct curve of cards at all mana costs.
 
@@ -77,7 +77,7 @@ We don't want Sealed environments to be lopsided or "solvable." Each color shoul
 
 Whereas "Jelly" is still a year in your future, I imagine many of you will be experiencing a new Sealed Deck environment tomorrow at [*Magic* Game Day](https://web.archive.org/web/20070713000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/07gameday) with *Tenth Edition*. Our Limited testing for *Tenth Edition* was done in an interesting new way—via *Magic Online*. Because most of the cards in the set were already coded online, we had Rachel Reynolds and Mike "elf" Feuell create the set on the internal online servers so that we could play Sealed Deck and draft the set whenever we wanted.
 
-![Assassinate](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af179_assassinate.jpg)
+![Assassinate](https://i.ormos.uk/ec/12/ec12e622688543fc309e21907fe22174dc53f83220468436ab7915ed61806d36.jpg)
 
 Normally when testing Limited we use playtest stickers, but those have a ton of flaws. One, it takes lots and lots of time to print and affix the stickers to old cards. Two, we have to assemble our own boosters from scratch every time we want to play. Three, the cards just aren't very attractive (compared to real cards) and most people that aren't hardcore playtesters don't enjoy playing with them at all. Using *Magic Online* alleviated all these problems, although it isn't a tactile experience, which I consider a downside. A few other problems did arise, however, mainly due to the fact that Rachel and elf don't work in R&D and we're doing this work for us out of the kindness of their hearts. Not all the cards worked—it was weeks before [Treetop Village](https://web.archive.org/web/20070713000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) and [Prodigal Pyromancer](https://web.archive.org/web/20070713000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Pyromancer) were functional, and weird rares like [Abundance](https://web.archive.org/web/20070713000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abundance) never worked at all. And we couldn't make changes on the fly the way we can with other sets—every alteration to the set had to be entered into Multiverse and then exported in *Magic Online*, something that happened only once or twice a week.
 
@@ -85,7 +85,7 @@ I consider the experiment of testing the core set online successful, although it
 
 ### Out with the Old
 
-![Overrun](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/af179_Overrun.jpg)
+![Overrun](https://i.ormos.uk/fd/b3/fdb3f33a5d90997129d92c493c3d34f42ce96e86db4f974ff69a70837060b4f9.jpg)
 
 With each core set, one of the development goals is to make sure that it plays differently than the previous one in Draft and Sealed Deck. To that end, here are some of the things you may notice about *Tenth Edition* tomorrow:
 

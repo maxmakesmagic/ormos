@@ -137,7 +137,7 @@ In general, [Quirion Ranger](https://web.archive.org/web/20020612000000/https://
 
 ### 3) Red X-Spells (Alpha, Beta, Unlimited, *Revised, Fourth Edition, Fifth Edition, Ice Age, Mirage, Tempest*)
 
-![Kaervek's Torch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kaervek%27s+Torch)
+![Kaervek's Torch](https://i.ormos.uk/91/7e/917ef99b7e5002427b285dae39d63307c2924dd289c65051d98f1bfdb2b65a84.jpg)
 
 “I was about to lose, but I topdecked the Torch and won.” That phrase was repeated year after year at sealed deck tournaments and booster drafts across the world. Granted, the actual card might be [Fireball](https://web.archive.org/web/20020612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball), [Disintegrate](https://web.archive.org/web/20020612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate), [Lava Burst](https://web.archive.org/web/20020612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Burst), or [Rolling Thunder](https://web.archive.org/web/20020612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Thunder), but the namesake for all X-spells drawn off the top of the deck for the win will always be [Kaervek's Torch](https://web.archive.org/web/20020612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek%27s+Torch) from *Mirage*. The problem with common red X-spells (at least, the ones that can deal damage to players) is that they tend to go ‘outside’ the draft strategy. Basically, most players would first pick an X-spell over any other card available in the draft pool, rares included. There were arguably only two cards better than [Kaervek's Torch](https://web.archive.org/web/20020612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek%27s+Torch) in *Mirage* draft ([Hammer of Bogardan](https://web.archive.org/web/20020612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer+of+Bogardan) and [Sacred Mesa](https://web.archive.org/web/20020612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Mesa) leap readily to mind), and that invalidates a lot of draft strategy. Plus, a well-played game can be ended by a late X-spell for 7-10 damage, taking some of the skill out of the format. By the time *Urza* Block rolled around, R&D had rightfully booted common red X-spells which could damage players to the uncommon and rare slots, leaving variants such as [Heat Ray](https://web.archive.org/web/20020612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heat+Ray) as their replacement.
 
@@ -163,7 +163,7 @@ For the love of god, [Empyrial Armor](https://web.archive.org/web/20020612000000
 
 ### 1) Balduvian Shaman and Snowfall (*Ice Age*)
 
-![Balduvian Shaman](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balduvian+Shaman)
+![Balduvian Shaman](https://i.ormos.uk/cf/a4/cfa42dbda8b3beef9200d02b1d936edf1047a5c4b08ccad13b0683e254348136.jpg)
 
 ![Snowfall](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snowfall)
 

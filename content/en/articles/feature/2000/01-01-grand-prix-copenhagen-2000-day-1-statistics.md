@@ -69,7 +69,7 @@ Player consensus tends to agree, as the few players I asked about this conclusio
 
  
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/color.breakdown.gif"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/cf/73/cf739c2b9461c5c3b2799dfccc3dc9cfef274a7e1845c16661a7671d7eb0a611.gif"></td>&#10;		</tr></tbody></table>
 
 I'm not sure what to conclude from this data overall, however. Grand Prix Copenhagen was run a bit differently from most limited events, much to the dissatisfaction of the players. Head Judge **Thomas Bisballe** (L4, Denmark) announced before deck construction that players would receive only three lands of their choice instead of the usual five. Twelve lands in their starter plus three extra lands only equals fifteen, in a format where nearly every deck universally ran seventeen to nineteen (eighteen was the most common number). Due to this change, all but a handful of players were forced to play three colors. What effect this may have had on color dominance I can only guess, but I conjecture it meant that blue and green were played a bit more than they would have been otherwise.
 
@@ -108,6 +108,6 @@ Since I've now run out of relevant numbers to cruch, I offer you in parting the 
 
  
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/gender.breakdown.gif"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/79/4f/794f22a9bc18fd94a9d0510f18ce97d17b586da1241d8fc8826f03f80c90705e.gif"></td>&#10;		</tr></tbody></table>
 
 *\- Cathy Nicoloff*

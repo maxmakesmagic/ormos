@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Cliff Nielsen's **[Urborg Panther](https://web.archive.org/web/20040326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg+Panther)** from *Mirage*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_532_pic1_en.jpg)
+![](https://i.ormos.uk/4e/26/4e26b5482f3eff64bea0bf89793e725e5c8b8fd428adc521b1ed26d2b2e4a95a.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_UrborgPanther_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_UrborgPanther_1024x768.jpg)  

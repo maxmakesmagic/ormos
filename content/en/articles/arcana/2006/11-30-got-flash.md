@@ -61,7 +61,7 @@ archive_source:
   sha256: 34d2fa3468a135d1bd5d91082be69c8dffed12256ea6f65ba68c89a6824c19b5
 render_recovery: []
 ---
-![Mystical Teachings](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Teachings)
+![Mystical Teachings](https://i.ormos.uk/63/ce/63cede77ff7ede3c4f7828280b434860b3383a52a225473cbfbd561a5b9ccef8.jpg)
 
 So you're a time-bending chronomancer, consulting with a being from some dimension outside of time, and this being is about to let you in on one of its chronomantic secrets. In other words, you have [Mystical Teachings](https://web.archive.org/web/20061130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Teachings) on the stack—what kinds of cards can you tutor up?
 

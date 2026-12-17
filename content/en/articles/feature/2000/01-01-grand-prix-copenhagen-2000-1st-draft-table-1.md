@@ -63,7 +63,7 @@ render_recovery: []
 ---
 [Results 1st draft table 1](https://web.archive.org/web/20000101000000/http://archive.wizards.com/article.asp?x=GPCOPENHAGEN00/results.draft1) (but read this report first!)
 
-**Position** ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/draft1.table1.gif)
+**Position** ![](https://i.ormos.uk/52/94/52941b90c19470fba00252b07b63ca427966c72121801093d10b7f5b094e7c99.gif)
 
 1.  Sigurd Eskeland
 2.  Tom Van de Logt

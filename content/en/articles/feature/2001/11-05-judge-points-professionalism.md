@@ -76,7 +76,7 @@ Human beings are very visual creatures. The first thing anyone knows about us is
 
 Being presentable includes the simplest things, like good personal hygiene and clean, neat clothes, but that's only the beginning. It also includes going the extra mile to portray the DCI in a positive light: clean, perhaps even polished, shoes, shirt tucked in, hair neatly combed, and a fairly conservative amount and style of jewelry.
 
-![](http://archive.wizards.com/sideboard/images/PTNY01/a996.jpg)  
+![](https://i.ormos.uk/ab/02/ab02e5497f89ef657d307e2879dd1658016da2e25384796d7f7483a7e7559e44.jpg)  
 *All judges at the ProTour are required to dress appropriately*
 
 Just as individuals have the right to express themselves how they wish and the freedom to wear the clothing and accoutrements of their choice, the DCI has the right to determine what is acceptable appearance for its events. If you have several facial piercings, wear them in good health. Consider removing them while Judging an event.

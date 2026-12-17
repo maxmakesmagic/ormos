@@ -67,7 +67,7 @@ Central to the green locations is the Tangle, an enormous, sprawling "forest" ma
 
 **Below:** Here's an early concept illustration by Vance Krovacs of the upper canopy of the Tangle. Note how metallic the tree-analog structures are here. Note also the scale of the piece: the small figure on the extreme left is human-sized (probably an elf).
 
-![Trolls of Tel-Jilad](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trolls+of+Tel-Jilad)
+![Trolls of Tel-Jilad](https://i.ormos.uk/3f/65/3f6530c0c8b3d42e6891eb9a0c0e1e146ed41724ea5c430c34d1d04cdeb8e071.jpg)
 
 **Left:** The Tangle's structures resemble organic branches, foliage, and vines, but are not plants. Here's a detail sketch of one of the Tangle's "trees."
 

@@ -96,7 +96,7 @@ For recent articles on emperor format, see [my archives](https://web.archive.org
 
 This deck started with [Lightning Coils](https://web.archive.org/web/20040629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Coils). I've been looking for a way to use this card, and spent too much time thinking about red. Red's okay at killing your own creatures, but black is better.
 
-![Hecatomb](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hecatomb)
+![Hecatomb](https://i.ormos.uk/40/b5/40b50148bd6d02e48a1f01122258847cd9f881888a687ea480cccea0bfaafba4.jpg)
 
 For example: [Hecatomb](https://web.archive.org/web/20040629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hecatomb). In a single blow, you can charge your Coils to nearly full *and* give yourself another recurring source of damage.
 
@@ -233,7 +233,7 @@ Lots of players out there are already enjoying [Orim's Chant](https://web.archiv
 
 **Rare replacement**: The rare lands are certainly expendable – heck, [Pearl Diamond](https://web.archive.org/web/20040629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pearl+Diamond)s would probably be fine. [Parallax Wave](https://web.archive.org/web/20040629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallax+Wave) and [Wrath of God](https://web.archive.org/web/20040629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) are a bit more difficult to replace, but there are other creature neutralization strategies. Anything from damage-reducing clerics (e.g., [Sanctum Custodian](https://web.archive.org/web/20040629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Custodian)) to tappers (e.g., [Benalish Trapper](https://web.archive.org/web/20040629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benalish+Trapper)) will work.
 
-![Enlightened Tutor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enlightened+Tutor)*A great card with so many artifacts running around.*
+![Enlightened Tutor](https://i.ormos.uk/0a/77/0a7796bda8004b028d5a81b89994927fa784ddbed3c7e187277ce7f739821416.jpg)*A great card with so many artifacts running around.*
 
 The [Isochron Scepter](https://web.archive.org/web/20040629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)s are difficult uncommons to get – but you'll need them for the deck, because they're the centerpiece. I also highly recommend getting your hands on an [Enlightened Tutor](https://web.archive.org/web/20040629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) – it makes using *Mirrodin* block-heavy decks a *lot* easier.
 

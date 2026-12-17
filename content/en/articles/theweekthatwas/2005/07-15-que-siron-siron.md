@@ -97,7 +97,7 @@ Almost as soon as Randy and I faded away for the break during deck construction,
 
 When I went over to look at Siron's deck, the normally placid Belgian player erupted in a smile – the corners of which threatened to meet in the back of his head. There was nothing else that needed to be said. Siron had drafted what is arguably one of the most potent draft decks in the history of Limited Tours. He then went on the win nine straight games in what has to be the most dominating individual performance in Pro Tour history. While Zvi Mowshowitz and Nicolai Herzog have both reeled off 9-1 Sunday records, no one had ever thrown a perfect game before Siron's Sunday masterpiece.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptlon05/fin_hands.jpg)*After seeing Siron's deck, playing the matches was almost a formality.*I managed to steal a little time with the newly crowned champion in between pats on the back from fellow competitors, trophy shots with Craig Gibson, and the crew beginning to break down the Pro Tour set.
+![](https://i.ormos.uk/b5/0b/b50bd2936b9a2b9e0f2c1872496b7b5eb15875d062e40f9a3516380caf931057.jpg)*After seeing Siron's deck, playing the matches was almost a formality.*I managed to steal a little time with the newly crowned champion in between pats on the back from fellow competitors, trophy shots with Craig Gibson, and the crew beginning to break down the Pro Tour set.
 
 “It's amazing!” beamed Siron. “The draft went perfectly. It is probably the best deck I have ever drafted in this format. It was like playing a Constructed deck against Limited decks. I was really lucky, I think.”
 

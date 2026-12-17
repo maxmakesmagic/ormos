@@ -65,7 +65,7 @@ render_recovery: []
 
 With a combination of varying formats, the 2001 World Championships had its share of interesting and informative rulings and problems. Although the majority of the interesting problems came from the Extended portion-played for the first time at a major event since Apocalypse became legal-the Standard and Rochester Draft portions offered up their fair share as well.
 
-![](http://archive.wizards.com/sideboard/images/Worlds2001/655.jpg)  
+![](https://i.ormos.uk/e4/db/e4dba4cb34177a451e327115be000c4551b061f3c40aeb97fac4cc36b6a7d792.jpg)  
 *The judging staff at Worlds was quite impressive*
 
 **Echo/Mana Short.** Echo is a triggered ability that goes on the stack at the beginning of upkeep. If Mana Short is played by the opponent in response, the Echo player's lands will become tapped and mana pool emptied before the time comes to pay for the Echo. That means that short of artifact or creature mana (Fire Diamond or Llanowar Elves, for example), there's no way for the Echo player to make a mana payment when the Echo ability resolves. Remember that Mana Short is not a counterspell. Playing it in response to a spell being played will not "unpay" any mana that's already been paid.

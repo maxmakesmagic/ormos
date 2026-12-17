@@ -792,7 +792,7 @@ The emergency topic is … (drumroll) … the Colour Pie. When I saw the *Time S
 
 ### Let it Bee
 
-<figure class="card-frame"><a><img src="http://wizards.com/global/images/magic/TSB/Avoid_Fate.jpg"></a></figure>
+<figure class="card-frame"><a><img src="https://i.ormos.uk/44/80/448049873184cc0d106a518f2aa05472aa588e892a70913b3717e213b7514753.jpg"></a></figure>
 
 A reader by the name of Travis Chase sent me a deck the other day. I don't know how he got my home address, but it was welcome nonetheless. It was a pretty straightforward Counter-Burn deck, full of counterspells and direct damage spells. The only slightly odd thing about it was that it was *mono-Green!* I guess that's a really odd thing. Green has always had a little direct damage in its arsenal, usually in the form of Hurricane and its variants. Travis's deck was full of these cards, from Hurricane itself to Canopy Surge to Claws of Wirewood. He also used Avoid Fate to answer land destruction spells, Fogs and Nevinyrral's Disk to keep pesky creatures at bay, and a few life-gain spells to make the Hurricanes much less painful. The rest of the burn suite was made up of Storm Seekers (the Green Sudden Impact from *Legends*) and some annoying pointy-reared insects, Unyaro Bee Sting and the less-specific Bee Sting from *Portal Second Age*.
 

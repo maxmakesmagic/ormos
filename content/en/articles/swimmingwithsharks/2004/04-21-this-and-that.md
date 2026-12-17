@@ -314,7 +314,7 @@ I can't recall the names of either of the players I spoke with but they were fro
 
 It was great talking to them and watching them as they paced with nervous energy about the hotel. I am sorry that I did not catch their names and that I missed an opportunity to celebrate the next step of the **Magic** journey for these veteran players. I know that Mike Guptil of Professional Event Services is one of the few Tournament Organizers that gives credit to the winners of his PTQs, Trials, and countless other events each week on his website. Other tournament organizers should attempt to follow his lead. Winning a PTQ is hardly an easy task and the winners should not have to succeed at the next level of the game before receiving some acknowledgment for their accomplishment. My congratulations go out to the anonymous trio from New England--great job guys!
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptyok03/754.jpg"><br><i>Jon Finkel, PT Yokohama '03</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/12/ce/12cef6205412dc0da8725ef3f3017e29da8d0e888247c0b34aa2766ab3645ad6.jpg"><br><i>Jon Finkel, PT Yokohama '03</i></td></tr></tbody></table>
 
 Speaking of congratulations… I am constantly impressed by Jon Finkel. In the days leading up to the Grand Prix I sat in on two practice drafts against his team Re-Elect Gore. Jon had played very little with *Mirrodin* and even less with *Darksteel*. He was still reading cards and learning the interactions and pick orders. Of course his team won both of their drafts and also went on to make the Top 4 of the Grand Prix. Credit for that should be given to all three players—Brian Kibler and Eric Froehlich as well as Jon—but that is not what impressed me about Jon individually.
 
@@ -332,7 +332,7 @@ I tried to play off of their name when I wrote that Thaaaat's Me stole a victory
 
 There was once a weekly tournament series in New York and Boston known as the Grudge Match. It was a series of weekly qualifiers that fed into two bigger tournaments at Neutral Ground and Your Move Games. The winner of each tournament would face off to determine which store would have the North American bragging rights until the next tournament. The format for the tournaments was almost always Standard and the Top 8 decklists were published on the respective websites each week. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpnj02/987.jpg"><br><i>Zev Gurwitz and Adrian Sullivan, GP NJ ‘03</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/1e/44/1e44ce7fdf07f8d086d42adfaff6f2bc6577303a1c2f4f76ec6a2bfeed36cf21.jpg"><br><i>Zev Gurwitz and Adrian Sullivan, GP NJ ‘03</i></td></tr></tbody></table>
 
 In the days leading up to any major Standard event you could look at the Neutral Ground page and see who was doing well and with what decks. You would see one player's name show up again and again and you could usually tell that something was brewing. Osyp Lebedowicz first came to my attention when he made the Top 8 of the event for many weeks running. Zev Gurwitz became part of the **Magic** landscape when his Standstill-based Zevatog deck dominated the field for an entire season.
 

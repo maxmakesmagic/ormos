@@ -61,7 +61,7 @@ archive_source:
   sha256: cacff215ae0650a8ffd82edd1bf813b7b3f984ca548062cc006c09f5ee8b7b38
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/999.jpg)*Team AlphaBetaUnlimited.com hopes to come out on top of the 163 teams in Columbus.*
+![](https://i.ormos.uk/39/ae/39ae269ca76ed49ea3447361674fedc993764d4d9d31ee336998b971594af43c.jpg)*Team AlphaBetaUnlimited.com hopes to come out on top of the 163 teams in Columbus.*
 
 Team AlphaBetaUnlimited.com is broken. Their finishes in the last 5 big money team events are sick - 1st, 1st, 1st, 2nd, 1st! That's insane! They've won 2 Grand Prixs and a Gateway and a Masters Series, dividing up $72,000 in the process. (And that's just in team events.) The original Ryan Fuller, Chris Benafel, Noah Boeken lineup has varied a bit during this Grand Prix season with Dave Williams sitting in on both the GP winning teams. Williams and Benafel have teamed up with Player of the Year Bob Maher for Grand Prix Columbus and they seem quite confident as I watched them build their sealed decks.
 

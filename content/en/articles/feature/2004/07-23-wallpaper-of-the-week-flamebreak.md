@@ -63,10 +63,10 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Trevor Hairsine's **[Flamebreak](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamebreak)** from the *Darksteel* set. Enjoy!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_613_pic1_en.jpg)
+![](https://i.ormos.uk/f1/db/f1db8c9f9a330deb1f681eca6e1f0f5f7a344eb3fb64c2e25557cfb0d022bbbf.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Flamebreak_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Flamebreak_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Flamebreak_800x600.jpg)
 
-![Flamebreak](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamebreak)
+![Flamebreak](https://i.ormos.uk/a0/9a/a09ad8f4e3c2b668ccd78af140151fccfc2ac652ac453c2b64bd5e508540e7e1.jpg)

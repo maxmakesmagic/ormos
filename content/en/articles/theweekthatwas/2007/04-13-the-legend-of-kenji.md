@@ -165,7 +165,7 @@ Interestingly it was during Richie's run to his Pro Tour Top 8 in Yokohama when 
 
 "He was very young back then (although I'm only a year older than him, I suppose his youth was exaggerated by his size, or lack thereof), but he was very calm and collected when we played," said Richie who had seen that confidence in very other few players. "It felt similar to when I played against Jon or Kai, or more recently Shota Yasooka. It felt like he was completely in control of the game. He knew what I was going to do, and was always ready with this best answer for it. Despite that, I won that match, and was very surprised that it took him another couple years to get onto the train, but it didn't surprise me that he was the Player of the Year the year after he first made it onto the train." 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/gpmas07/secret.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kenji teaming with Hoaen at GP-Massachusetts.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/f7/f0/f7f0cd6bd1f9159653b33f4e3da35b9561a9c334a2788054f2283a50d4c9bc55.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kenji teaming with Hoaen at GP-Massachusetts.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 At Grand Prix–Yamagata last November Richie went over to observe Kenji play after winning his own match. Kenji had started the game on the draw and was on his heels for most of the game.
 
@@ -223,7 +223,7 @@ Rich Hagon of MoxRadio fame was on hand when Kenji began venturing to the Europe
 
 "Implacable, relentless, apparently effortless, it's hard to imagine a player you'd less like to face when you absolutely, positively have to win," said Richard, echoing the opinions of the countless European players who slump in their chairs whenever Kenji darkens the threshold of any of their events. "Final thought, consider this: Why would you ever bet against him making a Top 8 in any given tournament? That's how good he is."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/worlds05/poy_kenjioli.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kenji's battle against Olivier for the 2005 Player of the Year was the stuff of legend.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7b/57/7b57fc1de4d04bd53593aef455d52b9030fd78569cfa064192e9f20184b32054.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kenji's battle against Olivier for the 2005 Player of the Year was the stuff of legend.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 
 Yes, despite all the accolades there was an undertow that pulled most people I talked to away from flatly giving Kenji the No. 3 spot – or even putting him in the same class as other No. 3 contenders like Nassif, Dirk, and Bob.
 
@@ -237,4 +237,4 @@ Sheldon Menery was the Head Judge for Kenji's first Sunday appearance and the yo
 
 There is no traditional firestarter this week – the whole column more or less serves as a topic of discussion. All eyes will be on Kenji this season as he continues his assault on the record books. Can he return to form in Constructed after devoting so much time to mastering the art of the 40-card deck? Can he get the elite-class sixth Top 8 finish? Will he finally get the Top 8 monkey off his back? And where will he end up when the final chapters of his career are written? Share your thoughts on Kenji in the forums and don't forget to follow his ongoing adventures from the Tournament Center in just one week.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="http://www.wizards.com/sideboard/images/mi06/essay_end.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kenji Tsumura, a master at work.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/99/c9/99c914f8f60022dc4196cf05df625a28cd8208d9c16e15ec62c033154f79398d.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Kenji Tsumura, a master at work.</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>

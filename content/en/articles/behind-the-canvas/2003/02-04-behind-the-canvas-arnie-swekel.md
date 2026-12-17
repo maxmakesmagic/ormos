@@ -100,7 +100,7 @@ The interesting thing is, Arnie started playing the game because he got an assig
 
 ### Aquamoeba
 
-![Aquamoeba](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aquamoeba)
+![Aquamoeba](https://i.ormos.uk/83/36/8336d5b10c98a9c7d8de1152b00700bfbc16fcd49fc21cf96b8212d0765eb7c9.jpg)
 
 Art description: This is a creature card and should show an amorphous creature that is made of water and can change form or appearance. Think of the creature from *The Abyss.*
 
@@ -127,7 +127,7 @@ Overall, Arnie's feelings about Raging Kavu are the opposite of [Aquamoeba](http
 
 ### Blistering Firecat
 
-![Blistering Firecat](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blistering+Firecat)
+![Blistering Firecat](https://i.ormos.uk/30/ea/30eac04de260e7f9a00168a453633609dd903438651afb7fed59b7213f5f861b.jpg)
 
 Art description: Color: Red  
  Location: Skirk Ridge  

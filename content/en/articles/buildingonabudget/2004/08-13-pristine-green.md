@@ -156,7 +156,7 @@ I would have to say the most gratifying part about this deck is when you have tw
 
 ### Tips on Playing the Deck
 
-![Sylvok Explorer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvok+Explorer)*Not just for mana acceleration!*
+![Sylvok Explorer](https://i.ormos.uk/7e/5b/7e5b5ad6602254f0424a94c59635489de03e596ce9c43285accfdc95a19c1ad0.jpg)*Not just for mana acceleration!*
 
 *   [Sylvok Explorer](https://web.archive.org/web/20040813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvok+Explorer) sometimes helps fix your mana. Keep that in mind!
 *   Only play out [Mirrodin's Core](https://web.archive.org/web/20040813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core) if you are able to charge it up, otherwise play a regular basic land (this rule doesn't apply when you have no lands in your hand).

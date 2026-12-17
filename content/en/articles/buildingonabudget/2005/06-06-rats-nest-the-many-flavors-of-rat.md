@@ -135,7 +135,7 @@ Those of you expecting major changes today are in for a disappointment. I won't 
 
 See, I like the way this current deck plays. The two things that bother me are 1) getting to five mana for Nighteyes the Desecrator in a deck with twenty-four land and no mana-acceleration, and 2) the presence of [Nezumi Cutthroat](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Cutthroat). Since I most recently added a fourth copy of the Cutthroat, this second point may need some explanation.
 
-![Nezumi Cutthroat](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Cutthroat)
+![Nezumi Cutthroat](https://i.ormos.uk/5e/be/5ebe9810315cf219787149479b4dc59d8cb90b0d2f93fda854dae9eba4b2fc0c.jpg)
 
 *Good, but maybe not appropriate?*
 
@@ -189,7 +189,7 @@ As I said, the deck has no mana acceleration and only twenty-four land. That's a
 
  
 
-![Sensei's Divining Top](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
+![Sensei's Divining Top](https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg)
 
 My deck has officially crossed the chasm from a fast deck to a slow deck. As a result, I can use an extra mana each turn to mess around with [Sensei's Divining Top](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top). The Top should help me smooth out land clumps, help the reliability of reaching five mana, and makes the lone copy of Ink-Eyes less glaring. Finally, it can help me find the lock pieces I need to pull off the Bone-Reader - Nighteyes - [Chittering Rats](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats) trick more often. I've long held [Sensei's Divining Top](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) in high esteem, but this is the first time my preconstructed experiment hasn't led me down a beatdown path.
 
@@ -308,7 +308,7 @@ It turns out that there are exactly four hundred and seventy-three thousand rare
 
  
 
-![Nezumi Shortfang](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Shortfang)
+![Nezumi Shortfang](https://i.ormos.uk/5e/7e/5e7e1114b997de9c96ae3639ddb151804d1c2bf2122019fd870ca3e04e883631.jpg)
 
 Take version 1.5 of the deck, drop the Cutthroats and add [Nezumi Shortfang](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Shortfang) in their place and you've just upgraded your deck considerably. Another tactic is to use version 1.6 and put [Distress](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress) in the sideboard. What's great about the Shortfang is that he is good against both control decks (Shortfang mode) and faster decks (Stabwhisker mode). With [Ravenous Rats](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats) and [Chittering Rats](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats) in the deck, you are often going to be able to flip into Stabwhisker the Odious, which gives you a huge extra source of damage and a fat body to boot.
 
@@ -320,7 +320,7 @@ Right now I'm using twenty-five Swamps. Without cards like [Corrupt](https://web
 
  
 
-![Solemn Simulacrum](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solemn+Simulacrum)
+![Solemn Simulacrum](https://i.ormos.uk/29/0b/290bce8638dd3cdfd755369d00a95dcdea69a86b346db3298f2a553bef035fb9.jpg)
 
 I have probably used [Solemn Simulacrum](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) in more decklists than any other creature currently available in Standard. I love him, and Nighteyes would too. [Solemn Simulacrum](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) helps ramp up the mana to the needed five while also making a terrific reanimation target.
 
@@ -364,7 +364,7 @@ Certainly the most requested direction to take my deck was to add green for [Sak
 
  
 
-![Gifts Ungiven](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)
+![Gifts Ungiven](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)
 
 Probably the single best reason to add blue to Ratimation is [Gifts Ungiven](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven), which seems cater-made to give a boost to reanimation decks, but [Thirst For Knowledge](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+For+Knowledge) and [Thought Courier](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Courier) can perform a similar job. Small fliers like [Spiketail Hatchling](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiketail+Hatchling) and [Sage Owl](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+Owl) are attractive, too, not to mention [Trinket Mage](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) and the ability to use either countermagic to protect my creatures or bounce to enhance the comes-into-play nonsense. I think this deck wants to drift into a pure Ninja strategy, but I also think a worthy Ratimation deck is in there somewhere.
 
@@ -380,7 +380,7 @@ At first glance, it doesn't look like red has much to offer Ratimation. After al
 
  
 
-![Mesmeric Orb](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mesmeric+Orb)
+![Mesmeric Orb](https://i.ormos.uk/89/7a/897a9dffc8811ec322824ec962feb326c343a96fe5d389464858b456e32d7052.jpg)
 
 Several people wrote me to suggest [Mesmeric Orb](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Orb) for my deck. I didn't do it because my deck was already starting to accumulate enough rares, but it's true that the Orb can really fuel a reanimation approach. The real question to wrestle with is how you plan on flipping [Nezumi Graverobber](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Graverobber) if your opponent is dumping so many cards in her graveyard. Does [Skullsnatcher](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullsnatcher) come back to the main deck? [Reito Lantern](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reito+Lantern)? On the plus side, [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni) becomes a house in a deck built around [Mesmeric Orb](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Orb).
 
@@ -404,7 +404,7 @@ That said, it's worth contemplating what *Saviors of Kamigawa* might have to off
 
  
 
-![Skull Collector](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skull+Collector)
+![Skull Collector](https://i.ormos.uk/77/41/7741cf5676ebb73f2bc41a1e1cc89aa4316b5e268fd5b0d3f67edb984610a8bc.jpg)
 
 No points for guessing this one. Although he's not a Rat, he is absolutely fantastic with almost all of the creatures currently in the deck. Imagine [Ravenous Rats](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats), [Nekrataal](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal), or--the kicker--[Chittering Rats](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats) with [Skull Collector](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skull+Collector) on the board. I'm not sure what would come out for him, but [Skull Collector](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skull+Collector) might be the one card that convinces me to drop my beloved [Patron of the Nezumi](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Nezumi) and thus dip into non-Rat strategies.
 
@@ -424,7 +424,7 @@ It's not a Rat and it's a heck of a lot more expensive than [Ravenous Rats](http
 
  
 
-![Measure of Wickedness](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Measure+of+Wickedness)
+![Measure of Wickedness](https://i.ormos.uk/d0/9b/d09bbe96513809b729e022871173165e8281f5a710ad0df2eb88a51aa9611923.jpg)
 
 [Measure of Wickedness](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Measure+of+Wickedness) makes [Nezumi Bone-Reader](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Bone-Reader) and [Marrow-Gnawer](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marrow-Gnawer) look a lot cooler. It probably pulls the deck in a different direction--possibly even the green/black direction with [Sakura-Tribe Elder](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) and [Eternal Witness](https://web.archive.org/web/20050606000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness)--but it makes me smile to think of a Wicked Rat deck.
 

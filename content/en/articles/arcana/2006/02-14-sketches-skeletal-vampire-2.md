@@ -104,4 +104,4 @@ Wayne nailed (or did he *stake?*) the art description right off the bat (*ugh*).
 
 And here's the card in its final state, as you can see in booster packs of *Guildpact*. Summon up a bat brigade over the rooftops (with a little help from Wayne Reynolds) with [Skeletal Vampire](https://web.archive.org/web/20060214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeletal+Vampire)!
 
-![Skeletal Vampire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skeletal+Vampire)
+![Skeletal Vampire](https://i.ormos.uk/1d/0b/1d0ba762aa37c1e96a9f6572cbc330e070f828189f8c595b0dae2b14cb31a4e4.jpg)

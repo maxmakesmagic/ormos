@@ -130,7 +130,7 @@ We decided to announce the change six months early for two reasons. One, the car
 
 ### Why Didn't We Change the Banned Lists for Extended and Legacy?
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/gpseat05/fin1.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Ernie Marchesano, GP Seattle '05 Champion</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/30/b9/30b9797a5715bcbc45f82d6c1d4fe4a9c1a83a455bd222e4b6dece06743d255c.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Ernie Marchesano, GP Seattle '05 Champion</td>&#10;    </tr>&#10;  </tbody></table>
 
 Extended continues to be a crazy exciting format. The continued Japanese dominance at [Grand Prix – Seattle](/en/events/2005/gpseat05/the-rock-shines-in-the-emerald-city) confirms that skill and experience still rule the day, even with several blazingly fast combo decks available. There were some grumblings from players that Aether Vial was too powerful to remain legal, but it hasn't been showing up in enough winning decks to warrant action.
 

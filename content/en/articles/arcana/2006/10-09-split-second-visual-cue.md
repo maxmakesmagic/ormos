@@ -61,7 +61,7 @@ archive_source:
   sha256: 696535d7f995fa02d3d95c5b63887c956bd0b452985031d576d6290457bfed44
 render_recovery: []
 ---
-![Sudden Shock](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sudden+Shock)
+![Sudden Shock](https://i.ormos.uk/8b/73/8b73c45d32dfc7e425dc5e5746a080d18aab8fb879d55eed903bdf1eed94e5e2.jpg)
 
 The art of a **Magic** card doesn’t show one moment of action, or even a second of action—it shows one time-slice, one frame of film, one frozen nano-instant. The strongest art represents the decision to show either the before, the during, *or* the after—anything else tends to muddy the presentation and look lousy in the medium.
 
@@ -77,11 +77,11 @@ That creature that was completely healthy is now quite dead, and missing .
 
 That gleaming, new sword is now crumbling from ages of rot.
 
-![Krosan Grip](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Grip)
+![Krosan Grip](https://i.ormos.uk/5d/be/5dbea6daeecc2d2efea07337f8fd21e2001f32d7b05ac0274869bb2f43020dbc.jpg)
 
 That spellcasting effect from a permanent (an activation of [Greenseeker](https://web.archive.org/web/20061009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenseeker), for example), is now bound up and unable to happen. 
 
-![Trickbind](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trickbind)
+![Trickbind](https://i.ormos.uk/50/4e/504e9f58c573429a0828a8707c17ee276030815599a7e239b3cec8cef0f40f0a.jpg)
 
 The split second visual cue is an exception to the “show only one instant of time” rule—it communicates not only a transition, but a sudden and dramatic change in the state of things across time. It adds one more weapon to **Magic’s** creative arsenal, and ties into the time-manipulation theme of the whole set.
 

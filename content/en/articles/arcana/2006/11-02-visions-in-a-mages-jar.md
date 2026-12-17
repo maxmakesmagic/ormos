@@ -63,7 +63,7 @@ render_recovery: []
 ---
 *Time Spiral’s* magus cycle represents wizards in post-apocalyptic Dominaria who have unlocked the power of ancient artifacts. 
 
-<table><tbody><tr><td>&#10;							<div><div><img alt="Memory Jar" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Memory+Jar"></div></div>&#10;						</td><td>&#10;							<div><div><img alt="Magus of the Jar" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Magus+of+the+Jar"></div></div>&#10;						</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;							<div><div><img alt="Memory Jar" src="https://i.ormos.uk/37/4c/374ca96e0fa01f2fd11b74c502a81cae97d5a660bb4584b46d71f7c73f740e07.jpg"></div></div>&#10;						</td><td>&#10;							<div><div><img alt="Magus of the Jar" src="https://i.ormos.uk/f1/b6/f1b6a62c081bc77de3ab204b9d3a7f26765bc64e0e96a672804d937602b43133.jpg"></div></div>&#10;						</td></tr></tbody></table>
 
 [Magus of the Jar](https://web.archive.org/web/20061102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Jar) holds an artifact so powerful that it was banned in *Urza Block* and Legacy, and remains restricted in Vintage. Why is it so powerful? Because it can hold within it the thoughts of even the mightiest of mages.
 

@@ -256,13 +256,13 @@ render_recovery: []
 
 **A:** From **Jeremy Cranford**, **Magic** Art Director:
 
-![Onslaught expansion symbol](http://archive.wizards.com/global/images/mtgcom_askwizards_0804_pic2_en.jpg)
+![Onslaught expansion symbol](https://i.ormos.uk/7a/84/7a8437ffaafaedc992a1ab0b465031126c341e05bd9bd3f57eb12fec988129cf.jpg)
 
 "The expansion symbol for *Onslaught* is a small graphic which represents one of the 'Morph' mechanics in the *Onslaught* expansion.
 
 "The idea was that you could summon a 2/2 generic colorless creature by playing that card face down, then at the right moment you could turn your card over and turn it into a 'normal' creature. The creative team had to find a way to show what a 'morph' creature would look like and how different creatures would burst out of this 2/2 colorless shell when activated. Below are some of the early concepts we came up with. The *Onslaught* expansion symbol is a stylized version of this key mechanic.
 
-[![Click to enlarge](http://archive.wizards.com/global/images/mtgcom_askwizards_0804_pic1_en.jpg)](https://web.archive.org/web/20040802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/morph_concept.jpg)
+[![Click to enlarge](https://i.ormos.uk/b4/ad/b4addeea91bd00a91eb611303ccd8f6f18074ed722ff4bedc5419dab0d2bf13c.jpg)](https://web.archive.org/web/20040802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/morph_concept.jpg)
 
 "Expansion symbols are always a challenge. I hoped you liked them."
 

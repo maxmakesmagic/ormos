@@ -61,7 +61,7 @@ archive_source:
   sha256: fa2237e308c5a338425f177258f7e791fc8d423e9882e9e9dc570d93b450bd93
 render_recovery: []
 ---
-![Final Judgment](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Final+Judgment)
+![Final Judgment](https://i.ormos.uk/2d/5c/2d5c1dbe7f8ad0f2af2d9e22584bf8f0d0d2744269eae6ff310dce2c123c13fa.jpg)
 
 The *Betrayers of Kamigawa* card **[Final Judgment](https://web.archive.org/web/20050208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Judgment)** represents both a powerful effect in the game of **Magic** and a powerful moment in the story of Kamigawa. As a mass-removal spell that doesn't trigger [soulshift](https://web.archive.org/web/20050208000000/http://gatherer.wizards.com/default.asp?term=soulshift&fields=%7Crules&format=Allsets&color=All&output=summary&sort=name&first=1) abilities, it's a limited powerhouse. As a glimpse into the war between Kamigawa's mortals and spirits, it's a direct reference to the novels.
 

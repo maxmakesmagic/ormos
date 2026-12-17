@@ -844,7 +844,7 @@ Robby Bullis, otherwise known as Redland Jack, called my attention to Pull from 
 
 *Reuse flashback spells*. When you play a spell with flashback from your graveyard, you have to remove it from the game once it has resolved. Pull from Eternity allows you to bring back, say, Call of the Herd for one last hurrah.
 
-<figure class="card-frame"><a><img alt="Pull from Eternity" src="http://www.wizards.com/global/images/magic/general/Pull_from_Eternity.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Pull from Eternity" src="https://i.ormos.uk/80/2a/802a46847bf97d1b6d6b3d87af4912edc279a7a5a171d3f17b5845a8111584b5.jpg"></a></figure>
 
 *Turn Flickers into Mortifies*. While by no means efficient, if you can remove a creature from play temporarily with a spell or effect (Liberate, Astral Slide, Parallax Wave, Voyager Staff), you can then use Pull from Eternity to put that creature into its owner's graveyard. Spending two cards to “kill” a creature isn't that exciting, really, even if it is in a very unusual way. However, what if you recouped all of those spent cards in the process? What if you removed the creature with… Vanish into Memory! When you play the latest You Make the Card winner, you get to draw cards equal to the power of the creature you removed from the game. If one of those cards happens to be Pull from Eternity, you can play it on the removed creature and put it into its owner's graveyard. Normally, you would have to discard cards equal to the creature's toughness at the beginning of your next upkeep. The neat thing is that this is only the case *if* you return the creature to play, which you will obviously not be able to do.
 

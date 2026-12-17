@@ -227,4 +227,4 @@ render_recovery: []
 
 #### Last Gasp
 
-*Ravnica* common. Called "Black Shock" during design, the team was experimenting with using black's toughness reduction ability as instant speed creature removal. (The original version was -2/-2 for ![Black Mana](https://magic.wizards.com/images/Symbols/black_mana.gif).)
+*Ravnica* common. Called "Black Shock" during design, the team was experimenting with using black's toughness reduction ability as instant speed creature removal. (The original version was -2/-2 for ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif).)

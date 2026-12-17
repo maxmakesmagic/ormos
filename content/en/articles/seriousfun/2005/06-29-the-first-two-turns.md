@@ -109,7 +109,7 @@ Why play four copies [Wild Mongrel](https://web.archive.org/web/20050629000000/h
 
 There are at least four reasons.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa182_picMain_en.jpg)
+![](https://i.ormos.uk/31/7e/317e8a244a0d77104d5a91ad917c9d878fbd35a9fcbff462396b239d2204bbeb.jpg)
 
 **1) Time**. If all you play are enormous creatures that come out on turn 11, you will probably be dead before you get to that much mana. The point extends to less expensive cards – decks that don't get started until turn three take large risks. Tournament decks are absolutely unforgiving on this point. Casual games have a reputation for allowing "late" decks to succeed from time to time; but it doesn't happen as often as tournament jockeys like to think.
 
@@ -167,7 +167,7 @@ My third choice for red is [Pyroclasm](https://web.archive.org/web/2005062900000
 
 **Black**. While I've seen [Chainer's Edict](https://web.archive.org/web/20050629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%27s+Edict) be incredibly effective, I have to say I prefer [Innocent Blood](https://web.archive.org/web/20050629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Innocent+Blood) for group games. This is the swamp's answer to [Pyroclasm](https://web.archive.org/web/20050629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm). Your own deck can work around it, your teammates generally don't get hurt to bad, and everyone else is often devastated.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa182_pic1_en.jpg)
+![](https://i.ormos.uk/22/79/2279f7fb4ae83a4d0ff04b0b12f632f12b9d7f6bc4d516714304eceb8ea8c0a0.jpg)
 
 [Hand of Cruelty](https://web.archive.org/web/20050629000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Cruelty) makes it to this list on artwork alone. Thank goodness it's also a stellar card.
 

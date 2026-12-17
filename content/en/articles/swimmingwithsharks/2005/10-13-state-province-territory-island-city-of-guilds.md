@@ -94,7 +94,7 @@ Traditionally, most of the decks that show up at Champs are modified Block decks
 
 Rule Number One going into this year's tournaments is to be ready for the extremes in *Kamigawa* Block metagaming. Beat these two philosophies by broad strokes and you will take everything in between:
 
-<table><tbody><tr><td>&#10;						<div><div><img alt="Gifts Ungiven" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Gifts+Ungiven"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Umezawa's Jitte" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Umezawa%27s+Jitte"></div></div>&#10;					</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;						<div><div><img alt="Gifts Ungiven" src="https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg"></div></div>&#10;					</td><td>&#10;						<div><div><img alt="Umezawa's Jitte" src="https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg"></div></div>&#10;					</td></tr></tbody></table>
 
 [Gifts Ungiven](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) was the best deck in *Kamigawa* Block, followed closely by White Weenie. [Gifts Ungiven](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) won the Block PT in Philadelphia, PTQ level players sort of forgot about it for three weeks despite that win, and then once the Grand Prix events started up, the deck never let go its stranglehold on the format. 
 
@@ -363,7 +363,7 @@ Now that said, another exciting direction to take White Weenie is to pair it wit
 
 This is the version of Burning Weenie suggested by New Jersey Pro player John Fiorillo. John's deck retains the speed of a Block White Weenie deck, but actually shaves off a lethal turn with [Char](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Char) and [Lightning Helix](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix). A deck like this one is less likely to lose a game where it has come in for 18 damage... only to hit an [Ethereal Haze](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Haze) lock or recurring Kagemaro. On the other hand, John's deck lacks the control-cracking power of [Hokori, Dust Drinker](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hokori%2C+Dust+Drinker). 
 
-![Boros Swiftblade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Swiftblade)
+![Boros Swiftblade](https://i.ormos.uk/36/a2/36a2b2c45c1eb4b40a2d8f8adf13b3da646670106df6a883ea5e62f7c58f3d2b.jpg)
 
 One of the most exciting elements of this deck is [Boros Swiftblade](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Swiftblade) + [Umezawa's Jitte](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte). Because of how the Jitte's abilities trigger, the Swiftblade is essentially generating 4 counters per turn. Think about it like this:
 
@@ -499,7 +499,7 @@ This deck is based on Antonino DeRosa's winner from [Grand Prix Salt Lake City](
 
 ### From the Back Alleys
 
-![Eye of the Storm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eye+of+the+Storm)
+![Eye of the Storm](https://i.ormos.uk/3b/f0/3bf0b51c5d235de4178ce84c6647a0fb5217e86c5357bd9a788a494b2deb3849.jpg)
 
 Most formats come down to beatdown decks like the potential Black Aggro or WW/WW-r decks we looked at, control like [Gifts Ungiven](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) or Blue control, *and combination* decks. Ravnica gives us an interesting new combination card in [Eye of the Storm](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eye+of+the+Storm).
 
@@ -569,7 +569,7 @@ If you want to test [Eye of the Storm](https://web.archive.org/web/2005101300000
 
 *White Weenie (no Red)*  
 
-![Hideous Laughter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hideous+Laughter)
+![Hideous Laughter](https://i.ormos.uk/e2/2f/e22f53914ed2cb97075620671392632949a9782b98eaefd5ade881c145f3f2ec.jpg)
 
 This is essentially a vanilla creature deck with one or two big spoilers. That means that creature kill, especially mass creature kill, will slow it down or stop it altogether depending on how many cards the opponent has in hand. [Wrath of God](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), [Hideous Laughter](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter), and so on are all golden against White Weenie. This version has no [reach](https://web.archive.org/web/20051013000000/https://magic.wizards.com/en/articles/archive/understanding-reach-2005-04-14), so you can probably go all the way down to one life, milking your mana and time to set up the turn that you know will win, without fear of a bolt to the brains. One thing to worry about is [Hokori, Dust Drinker](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hokori%2C+Dust+Drinker). White Weenie doesn't normally like a Wrath taking out its team, but it surely won't mind when the opponent taps out and it can drop the Legendary [Winter Orb](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb).
 
@@ -581,7 +581,7 @@ This is essentially a vanilla creature deck with one or two big spoilers. That m
 
 *Blue Control*  
 
-![Jushi Apprentice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jushi+Apprentice)
+![Jushi Apprentice](https://i.ormos.uk/34/79/347993f36e3eeb033430920c17718a08faf9039cd3b4d25c3141b09be659b67b.jpg)
 
 This deck is the strongest in the format at going very long. If its [Jushi Apprentice](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jushi+Apprentice)s are left untouched, the Blue Control deck can more or less match any other deck one-for-one the entire game and eventually come out ahead. Via [Rewind](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rewind) and [Dimir Aqueduct](https://web.archive.org/web/20051013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Aqueduct), the deck can even net mana while drawing extra cards. Therefore the goal *has* to be to present a stream of threats going into the midgame, forcing the Blue Control player to "have it" right there and then, to spend his mana. If you can get a threat to stick, force open a hole as wide as you can, either by enhancing the threat already in play or dropping more and more. Most versions of Blue Control have no mass removal (and are soft on board control anyway), so there is little disincentive to over committing. Going long, Blue's threats are the equal of the best Green decks -- packing Keiga and Meloku -- so if you let the opponent get there, you aren't going to win. Another strategy is to just try to kill the Apprentices, to make Blue play fair. This isn't a bad strategy, but you'll still have to resolve a way to win if you intend to do so.
 

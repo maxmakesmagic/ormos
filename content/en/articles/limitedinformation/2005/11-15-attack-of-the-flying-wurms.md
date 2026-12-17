@@ -535,7 +535,7 @@ Over the next couple of turns I chump with [Stinkweed Imp](https://web.archive.o
 
 ### Game two
 
-![Boros Guildmage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Guildmage)
+![Boros Guildmage](https://i.ormos.uk/1d/83/1d834e023cdbe9fd81ad092f50441182ea968953393c5218f7c1a644fb2b60e2.jpg)
 
 My opponent starts game two with a [Boros Guildmage](https://web.archive.org/web/20051115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage) and [Nightguard Patrol](https://web.archive.org/web/20051115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightguard+Patrol). A Signet allows me to drop a third turn [Nullmage Shepherd](https://web.archive.org/web/20051115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Shepherd) but my opponent has a neat play. He makes his [Thundersong Trumpeter](https://web.archive.org/web/20051115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundersong+Trumpeter) and then gives it haste with the Guildmage so he can tap it to prevent the Advocate from blocking.
 

@@ -97,7 +97,7 @@ render_recovery:
 ---
 If there is one card that I’m associated with here at **magicthegathering.com**, it is [Morphling](https://web.archive.org/web/20070116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling). Which is odd, because it’s a card that I don’t play with a whole lot. 
 
-![Morphling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morphling)
+![Morphling](https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg)
 
 But still. My first article for **magicthegathering.com**, oh those many years ago, was an entry on the [proposed FlavOracle text for Morphling](https://web.archive.org/web/20070116000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/68). And then, when I began writing articles on multiplayer, I talked about [Morphling](https://web.archive.org/web/20070116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) a lot because, well, my good friend Dmitri, that [former blue addict](/en/articles/seriousfun/2006/12-05-that-new-deck-smell), played with [Morphling](https://web.archive.org/web/20070116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) all the time, so I naturally *discussed* it all the time.
 

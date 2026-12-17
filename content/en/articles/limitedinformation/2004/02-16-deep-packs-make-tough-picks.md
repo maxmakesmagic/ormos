@@ -102,7 +102,7 @@ Back to the booster in question. It's obviously pretty decent, there are a lot o
 
  
 
-![Tower of Murmurs](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tower+of+Murmurs)
+![Tower of Murmurs](https://i.ormos.uk/7a/98/7a98f7b5433f7b3a09b37e1c186e10f18ffdcc517c7d5645d65efdfb25326eb1.jpg)
 
 The [Tower of Murmurs](https://web.archive.org/web/20040216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+of+Murmurs) is the first to go. If you are going to play a Tower then this is the one I like as it will end a lot of limited games in two activations and will almost certainly win you the game if you activate it three times. Having said that, you really don't want to play ANY of the Towers in your draft decks. Cards that do nothing until you hit 8 mana and are vulnerable to artifact removal in the mean-time just aren't worth the price.
 
@@ -134,7 +134,7 @@ Your first pick should definitely be one of these seven cards - but which one? B
 > 
 >  
 > 
-> ![Myr Enforcer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Enforcer)
+> ![Myr Enforcer](https://i.ormos.uk/c4/c5/c4c58b328465826a40a5d9664ce8642332788a1b4da57758a6cf3df8a2215759.jpg)
 > 
 > **Victor Van Den Broek**: In general, I think in MMM booster draft the first picks were always debatable. There were some rules as to what cards were better than others, but unlike before I feel that the power level of each of the good commons is so close together that more often than not you'd make a pick based on your color preferences. I haven't drafted enough with *Darksteel* yet to assume otherwise, so I'd make this pick based on my color/archetype preferences. I prefer drafting a lot of removal, combined with Affinity. For this booster, there are three candidates - [Myr Enforcer](https://web.archive.org/web/20040216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer), [Somber Hoverguard](https://web.archive.org/web/20040216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard) and [Terror](https://web.archive.org/web/20040216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror). Most of the removal I draft (Bolt, [Terror](https://web.archive.org/web/20040216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror), [Shatter](https://web.archive.org/web/20040216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter)) are higher on my pick order than creatures, but [Myr Enforcer](https://web.archive.org/web/20040216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) is an exception to that rule. It's just so good to have a 4/4 for 4, even though it is a bit vulnerable. In all, [Myr Enforcer](https://web.archive.org/web/20040216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer) would be my pick here.
 > 
@@ -194,7 +194,7 @@ That brings us to the final four choices: [Terror](https://web.archive.org/web/2
 
 The Hoverguard I just don't rate as high as the Enforcer. They're both vulnerable to spells the other is not – [Shatter](https://web.archive.org/web/20040216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) and [Deconstruct](https://web.archive.org/web/20040216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deconstruct) kill the Enforcer, [Pyrite Spellbomb](https://web.archive.org/web/20040216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb) and [Terror](https://web.archive.org/web/20040216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) kill the Hoverguard – but it's typically the Enforcer that has a greater impact on the game. An under-costed 4/4 is just better than an under-costed 3/2 flyer primarily because 3/2 flyers just aren't that expensive anyway. As I mentioned in my last article the average size of creatures in this block is smaller than in previous blocks, and an early 4/4 really has a real potential to dominate games. The other small bonus is that picking the Enforcer means you have absolutely no colour commitments.
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Myr Enforcer" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Myr+Enforcer"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Skyhunter Patrol" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Skyhunter+Patrol"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Myr Enforcer" src="https://i.ormos.uk/c4/c5/c4c58b328465826a40a5d9664ce8642332788a1b4da57758a6cf3df8a2215759.jpg"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Skyhunter Patrol" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Skyhunter+Patrol"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
 So for me the choice of Enforcer or Patrol is what we're left with. I'll say right off the bat I don't think either of those choices is really incorrect. My two favourite decks to draft are Affinity and the white Equipment-based deck. Both of these picks are excellent for those.
 

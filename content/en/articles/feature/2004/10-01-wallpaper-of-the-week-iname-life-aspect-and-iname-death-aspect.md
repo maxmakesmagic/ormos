@@ -63,20 +63,20 @@ render_recovery: []
 ---
 This week you get two for the price of one! Today's desktop wallpapers are Justin Sweet's **[Iname, Life Aspect](https://web.archive.org/web/20041001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname%2C+Life+Aspect)** and **[Iname, Death Aspect](https://web.archive.org/web/20041001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iname%2C+Death+Aspect)** from the [*Champions of Kamigawa*](https://web.archive.org/web/20041001000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_661_pic1_en.jpg)
+![](https://i.ormos.uk/ee/d0/eed0bc3112da8789d7afc6fcfc0f6089e78b7542629580bf38427b06d5040fe4.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_InameLifeAspect_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_InameLifeAspect_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_InameLifeAspect_800x600.jpg)
 
-![Iname, Life Aspect](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Iname%2C+Life+Aspect)
+![Iname, Life Aspect](https://i.ormos.uk/87/0f/870ff20c3ae90c5cb2cc62967203bd9a3f96525161220a87f3ae5789696a9ec0.jpg)
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_661_pic2_en.jpg)
+![](https://i.ormos.uk/0b/1a/0b1aadd67fc18e67d914b959e4076e82110fe0e5f27193f04f1a97b56125adb8.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_InameDeathAspect_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_InameDeathAspect_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_InameDeathAspect_800x600.jpg)
 
-![Iname, Death Aspect](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Iname%2C+Death+Aspect)
+![Iname, Death Aspect](https://i.ormos.uk/2d/7e/2d7ef5c30c310b51ef9097be1a3956a3819747c6452484d07cb0cb6a368017f1.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20041001000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

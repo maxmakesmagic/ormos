@@ -67,7 +67,7 @@ First, in honor of our final [legend vignette](https://web.archive.org/web/20050
 
 And second, in honor of Fire Week, it's **[Skyfire Kirin](https://web.archive.org/web/20050603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyfire+Kirin)** by Tsutomu Kawade. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_834_pic1_en.jpg)
+![](https://i.ormos.uk/db/f2/dbf233f3b8cef8e1d674584c5304c72d7f28f0dc04f317d7a041fc6f4231b749.jpg)
 
 [1280x960 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AyumiTheLastVisitor_1280x960.jpg)  
 [1024x768 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AyumiTheLastVisitor_1024x768.jpg)  
@@ -75,7 +75,7 @@ And second, in honor of Fire Week, it's **[Skyfire Kirin](https://web.archive.or
 
 ![Ayumi, the Last Visitor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ayumi%2C+the+Last+Visitor)
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_834_pic2_en.jpg)
+![](https://i.ormos.uk/a4/a7/a4a7168530a1630670a078e094bfddd57516900351667055d8dde9c04fad3aa1.jpg)
 
 [1280x960 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SkyfireKirin_1280x960.jpg)  
 [1024x768 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SkyfireKirin_1024x768.jpg)  

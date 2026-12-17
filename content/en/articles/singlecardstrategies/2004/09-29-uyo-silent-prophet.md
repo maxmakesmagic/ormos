@@ -86,7 +86,7 @@ I'm not surprised that you went with new cards… So, a *Kamigawa* card it is!
 
 Given the set, it's probably not that surprising that the cool card I can't stop thinking about is a Legend.
 
-![Uyo, Silent Prophet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uyo%2C+Silent+Prophet)
+![Uyo, Silent Prophet](https://i.ormos.uk/b4/1c/b41c6a246f35fc82415d30fe80ad4ec50269a29b56367ca13345d1341f836542.jpg)
 
 Looking at the art of [Uyo, Silent Prophet](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uyo%2C+Silent+Prophet), I can't quite tell what Uyo is about, and there isn't any flavor text to help me out in that department. In its place however, we get lots of rules text. Quality rules text, I might add.
 
@@ -118,7 +118,7 @@ A card like [Harrow](https://web.archive.org/web/20040929000000/https://gatherer
 
 Every two mana spent to make a copy of the spell gets you two more mana in play. Because of the stack, this means that you can effectively strip out every basic land that you have left in your deck. Cast the original two-land searcher, copy it, let the copy resolve, then recopy the original spell, let it resolve, et cetera. At the end of this, you'll have a lot of land left in your hand, but you'll also have a deck empty of land. Maybe someone could think of a combo where this might be useful…
 
-![Goblin Charbelcher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Charbelcher)
+![Goblin Charbelcher](https://i.ormos.uk/04/40/0440a60b8646087f4221a26bb9cd46f1999e3569d34fa68dba728c9646b13db9.jpg)
 
 All of these points raise up two interesting ideas: are there times when you want land in your hand, and are there any other ways we can “cheat” with copying extra costs.
 
@@ -136,7 +136,7 @@ But, on the other hand, why not just kill them?
 
  
 
-![Seismic Assault](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seismic+Assault)
+![Seismic Assault](https://i.ormos.uk/14/3b/143b138d84505cf123364870df9bd45abe50d4adb12a9167c0febc3c3e5a91fc.jpg)
 
 All this talk of damaging your opponent with Uyo leads easily into my friend Ben Dempsey's Uyo idea: [Seismic Assault](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault).
 

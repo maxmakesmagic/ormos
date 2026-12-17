@@ -81,7 +81,7 @@ With Pro Tour-Philadelphia well into our rearview mirrors, the summer season of 
 
 This weekend marks the 10-year anniversary of Neutral Ground, the tournament center I founded in 1995 with my wife Karla and two partners, Jim Pernicone and Glen Friedman. The last original partners sold off their interest in the store in 2001 to pursue other opportunities, but the store is still a fixture of the New York **Magic** community. Sometimes it seems that I spend more time there now than I did when I owned the place.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/GPSTLOUIS00/images/champsportrait.JPG">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>The O'Mahoney-Schwartzes were the first customers at Neutral Ground.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/bd/d3/bdd373cf6212ede0cb37aca16d333a8a8bfc750a3f5ae6b7e7f484eeede1b6db.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>The O'Mahoney-Schwartzes were the first customers at Neutral Ground.</td>&#10;    </tr>&#10;  </tbody></table>
 
 There will be a 10th anniversary celebration this weekend on Saturday, June 4 from morning until night. I will be there, as will countless personalities from the store's past. If you are in New York, you should swing on by and say hello.
 
@@ -93,7 +93,7 @@ The original location of the store was around the corner from it current space o
 
 Zvi was an early customer who played in our Grand Melees and Type 1 tournaments. He had one pretty expensive deck with an assortment of black-bordered power cards and that was pretty much the only deck he would use. He lost the deck and announced that he would no longer be playing **Magic** and disappeared back into the competitive Chess scene from which he had emerged. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/PTTOK01/645.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Zvi's road to glory started at Neutral Ground.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/16/f8/16f8f9ae9c6f4e73ea48f31d5d78ea8dd7e0fba4b0bf11fae66c51f0e999e2f2.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Zvi's road to glory started at Neutral Ground.</td>&#10;    </tr>&#10;  </tbody></table>
 
 Now, Zvi was not even close to becoming the **Magic** celebrity he would become during the ensuing years. He had yet to write his first article for the Magic Dojo that would launch him to deckbuilding fame, and the Pro Tour was still looming somewhere in the not-so-distant future. Zvi was pretty much just this offbeat teenager with very distinctive laugh who wore shorts in the dead of winter. It was almost a year after Zvi had announced his "retirement" and a couple of regulars were hanging out in the retail area shooting the breeze.
 

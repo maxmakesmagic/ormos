@@ -895,7 +895,7 @@ render_recovery:
   - Balancing Act
   occurrences: 1
 ---
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/worlds05/mori_trophy.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>2005 World Champion Katsuhiro Mori</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/07/99/0799c9648db4f0859b17ff26d280b823eb68a39afb7d57a898337dd59b6f336d.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>2005 World Champion Katsuhiro Mori</td>&#10;    </tr>&#10;  </tbody></table>
 
 The [2005 **Magic** World Championships](/en/events/2005/worlds05/worlds-2005-japans-crowning-achievement) concluded last weekend in Yokahama, Japan. The Japanese capped a year littered with Pro Tour Top 8 appearances, Grand Prix bum rushes onto American soil, and the emergence of a couple of new stars on the scene with a definitive finale to the 2005 Pro Tour season. Despite a confident start by the best American team in years, the World Championships's host nation left the **Magic** universe stunned via a clean sweep of individual titles of World Champion and Player of the Year, simultaneously unseating Team USA in three-man competition. Home court advantage served Japan well... Though these highly skilled and dedicated players have received the lion's share of online hype over the last 12 months, it was actually the French who took the majority of the individual titles... Pierre Canali's Arcbound Ravagers dodged Shuhei Nakamura's Pillages in the Columbus finals, last year's Player of the Year Gabriel Nassif and his team Nova bested *this year's* eventual Player of the Year Kenji Tsumura and his One Spin squad on the way to the team win in Atlanta, and Antoine Ruel defeated both the storied Tsuyoshi Fujita and the ubiquitous Kenji before taking his Champion's crown at Pro Tour Los Angeles. Tabling for a moment the fact that 2005's dominant Tsumura *also* made an appearance in Pro Tour Philadelphia's finals (losing to 2005's lone American champion Gadiel Szleifer), only Shu Komuro managed to actually bring home (or *keep at home* in the case of the Pro Tour *Nagoya* winner) a first place trophy for Japan… despite continuous Top 8 finishes care of superstars like Masashi Oiso, Tsuyoshi Fujita, Ryuichi Arita, and of course eventual Player of the Year Tsumura. Chalk one up for World Champ Katsuhiro Mori.
 
@@ -1032,7 +1032,7 @@ A loyal and effective weapon, GhaziGlare both took eventual semifinalist Tomohir
   
  
 
-![](http://www.wizards.com/sideboard/images/worlds05/f_karsten.jpg)
+![](https://i.ormos.uk/dd/7e/dd7e2b49d4eb0730bb9d68b48ebcad98ab52e3892c8940476a95809bdac92f39.jpg)
 
 Sharing Kaji's spot at 6-0 on Day One was eventual Finalist Frank Karsten. Karsten had many cards in common with the GhaziGlare 75 -- Yosei, Greater Good, and *Kamigawa* Block's dominant land, good old basic Forest -- but went with a Gifts Ungiven engine instead of focusing on weenie creatures, Jitte, and the beatdown. Karsten's deck incorporates many of the effects we have come to associate with one another in not dissimilar decks over the course of *Kamigawa* Block and Standard tournaments -- Sensei's Divining Top, Sakura-Tribe Elder, and other shuffle effects -- and can defend itself with tons of removal cards. After sideboarding, Karsten's Greater Gifts can switch into a more conventional Gifts Ungiven engine with Hana Kami and Arcane/Splice tricks.
 

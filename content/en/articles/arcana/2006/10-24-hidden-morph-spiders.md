@@ -60,22 +60,22 @@ The morph mechanic came back in a big way in *Time Spiral*. Many morph creatures
 
 You can find lots of these “morph spiders” throughout the art of *Time Spiral* morph cards:
 
-![Fortune_Thief_640](http://www.wizards.com/magic/images/cardart/TSP/Fortune_Thief_640.jpg%0A%09%09%09)  
+![Fortune_Thief_640](https://i.ormos.uk/60/f9/60f9f8db191be01c725c73e72b91f1d67bd2eefb9228fdfe2e818090b98943a4.jpg)  
 *Check out the discarded “morph spider” on the left – [Fortune Thief](https://web.archive.org/web/20061024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fortune+Thief) art by Christopher Moeller* 
 
  
 
-![Fathom_Seer_640](http://www.wizards.com/magic/images/cardart/TSP/Fathom_Seer_640.jpg%0A%09%09%09)  
+![Fathom_Seer_640](https://i.ormos.uk/5c/38/5c385351c43faa612d3793a1a7f4f7262d1d0844d28e787b2fc75e4c04cb4bd3.jpg)  
 *See it way down below, on the sea floor? – [Fathom Seer](https://web.archive.org/web/20061024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Seer) art by Ralph Horsley* 
 
  
 
-![Weathered_Bodyguards_640](http://www.wizards.com/magic/images/cardart/TSP/Weathered_Bodyguards_640.jpg%0A%09%09%09)  
+![Weathered_Bodyguards_640](https://i.ormos.uk/da/b0/dab00b2fb1dcf915f17fca56815725c57a471fd55979e2ae4cf3db80abdc8d88.jpg)  
 *The morph spider looms behind these cool plains survivors – [Weathered Bodyguards](https://web.archive.org/web/20061024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weathered+Bodyguards) art by Wayne Reynolds* 
 
  
 
-![Vesuvan_Shapeshifter_640](http://www.wizards.com/magic/images/cardart/TSP/Vesuvan_Shapeshifter_640.jpg%0A%09%09%09)  
+![Vesuvan_Shapeshifter_640](https://i.ormos.uk/26/24/262473240936de1ddc91552e122ff36d675c3e94dbcf3826deff428660297a14.jpg)  
 *Bet you can tell which one’s the Shapeshifter! – [Vesuvan Shapeshifter](https://web.archive.org/web/20061024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter) art by Quinton Hoover* 
 
 How many others can you find in *Time Spiral* – or in *Onslaught* Block?

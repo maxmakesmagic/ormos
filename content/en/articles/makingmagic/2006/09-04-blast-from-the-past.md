@@ -111,7 +111,7 @@ There are not a lot of design teams in which I believe any member would be able 
 
 ### Time for Design
 
-![Well_Laid_Plans](http://www.wizards.com/magic/images/cardart/IN/Well_Laid_Plans.jpg%0A%09%09%09)
+![Well_Laid_Plans](https://i.ormos.uk/90/a8/90a8a52afc0e31d68df5701668aa24077d1871282cf4382c8d757144eb26d960.jpg)
 
 ![Well_Laid_Plans](https://i.ormos.uk/90/a8/90a8a52afc0e31d68df5701668aa24077d1871282cf4382c8d757144eb26d960.jpg)
 
@@ -157,7 +157,7 @@ Back to nostalgia as it deals with the past... Once I realized we had captured l
 
 ### Digging Through The Past
 
-![Soldevi_Digger](http://www.wizards.com/magic/images/cardart/AL/Soldevi_Digger.jpg%0A%09%09%09)
+![Soldevi_Digger](https://i.ormos.uk/fb/ee/fbee774a00886e697b051202e1a429f6648a6ea0b0ac1fdc0579419e60b1e475.jpg)
 
 ![Soldevi_Digger](https://i.ormos.uk/fb/ee/fbee774a00886e697b051202e1a429f6648a6ea0b0ac1fdc0579419e60b1e475.jpg)
 

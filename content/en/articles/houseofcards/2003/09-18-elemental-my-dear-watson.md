@@ -108,13 +108,13 @@ So what cards make good combos with Lightning Coils? Before I get to actual deck
 
 ### Read the Runes
 
-![Read the Runes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Read+the+Runes)
+![Read the Runes](https://i.ormos.uk/97/78/97785c75e2f96407ea3ee05836a42d701f0e5ee6b94e0408ddab237b18a07069.jpg)
 
 An instant that lets you draw a bunch of cards and sacrifice a bunch of creatures at the end of your opponent's turn. The Coils will pop each time it has five counters on it, and five creatures might be simple enough to block. Wouldn't it be better if the Coils had, say, nine counters on it?
 
 ### Artificial Evolution
 
-![Artificial Evolution](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Artificial+Evolution)
+![Artificial Evolution](https://i.ormos.uk/5c/ad/5cadfd5de7dd88e589a1f42202eebf5b337b3fcc020293f66b809b42feabdb22.jpg)
 
 Elementals? Wouldn't you rather have [Ancestor's Prophet](https://web.archive.org/web/20030918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancestor%2527s%2BProphet) or [Deathmark Prelate](https://web.archive.org/web/20030918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deathmark%2BPrelate)?
 
@@ -132,7 +132,7 @@ Seems self-explanatory, no?
 
 ### Cultural Exchange
 
-![Cultural Exchange](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cultural+Exchange)
+![Cultural Exchange](https://i.ormos.uk/29/15/29151db073288e36348f1bc943a12811745b88d9b9792faa9172972094bd6218.jpg)
 
 The Elemental tokens will fizzle out at the end of your turn . . . no matter who controls them. So why not grab your opponent's best creatures in exchange for shiny new (and very temporary) Elementals?
 

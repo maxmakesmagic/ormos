@@ -76,7 +76,7 @@ This is where legends are born. Four annual worldwide stops make up the Tour, wi
 
   
 
-<table><tbody><tr><td><img src="http://wizards.com//mtg/images/daily/events/wc_2013.jpg"></td></tr><tr><td><img src="http://wizards.com//mtg/images/daily/events/wmc_2013.jpg"></td></tr><tr><td><img src="http://wizards.com//mtg/images/daily/events/poy_201213.jpg"></td></tr><tr><td><img src="http://wizards.com//mtg/images/daily/events/roy_201213.jpg"></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/98/f3/98f39f5cceb0612581eacd5cb14cb0b4290ac5421e40a2896d4642671d4368c0.jpg"></td></tr><tr><td><img src="https://i.ormos.uk/66/2b/662bc3f4954c187586ae2fa1d6f04b6ce4322c44ef9dabd468f5c3ea002e0e7a.jpg"></td></tr><tr><td><img src="https://i.ormos.uk/c5/0c/c50c108ff39769dbd30c8b2bccb49b1f79c2bb172b7dd9f8a38f41f2c4d5d53e.jpg"></td></tr><tr><td><img src="https://i.ormos.uk/03/14/0314efffeba9682be50ed7bf9560dd6c160eecb81482d52b7e936a68b641baf7.jpg"></td></tr></tbody></table>
 
 Information
 

@@ -59,7 +59,7 @@ There have been four artifacts printed in **Magic** that have the word "Dragon" 
 
 ![Dragon Engine](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Engine)
 
-![Dragon Mask](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Mask)
+![Dragon Mask](https://i.ormos.uk/76/42/7642a9480383c321d9b4e72d9a5c5e02ebc12f98ce91c674f8de29475094b458.jpg)
 
 ![Dragon Blood](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Blood)
 
@@ -69,4 +69,4 @@ There have been four artifacts printed in **Magic** that have the word "Dragon" 
 
 Besides those four, the only other tournament-legal card that has the word "Dragon" in its title is *Onslaught*'s [Dragon Roost](https://web.archive.org/web/20030429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Roost).
 
-![Dragon Roost](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Roost)
+![Dragon Roost](https://i.ormos.uk/7d/ad/7dada845b94eceb3b307c74334e97399f02caef6219031f44e37a01ed8be8d7d.jpg)

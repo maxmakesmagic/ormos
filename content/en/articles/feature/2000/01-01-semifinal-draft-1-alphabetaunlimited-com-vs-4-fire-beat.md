@@ -61,7 +61,7 @@ archive_source:
   sha256: eee64b4378dc2c79531e424b5d85308952fd45b29e1ad0b2e40526ec152aaeaf
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/961b.jpg)
+![](https://i.ormos.uk/a6/a9/a6a93f42328d814b49fb8d6bc91aabcfc133d61e61a5c819a0d7d5049f4e844a.jpg)
 
 ABU is one of two teams of pro players that traveled to Japan in search of fame, fortune and pro points. They dominated the Swiss portion of the tournament and are now ready for the final matches. ABU won the Team Masters tournament in Tokyo. Substituting for Noah Boeken is David Williams.
 

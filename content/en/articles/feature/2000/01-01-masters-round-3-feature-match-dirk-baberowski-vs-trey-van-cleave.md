@@ -71,7 +71,7 @@ render_recovery: []
 ---
 *by Scott Wills* 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/MASTERSNY00/Images/760.jpg)
+![](https://i.ormos.uk/f8/9a/f89af88e41cec3ab32cfd17f2a64c8e3c08ada424df885aba7a95465d7244b2a.jpg)
 
 The Master Series was down to the final eight and everyone knew that a lot was on the line. In addition to the thousands of dollars up for stake in each match, all of the players who were still in contention knew that they were just three match wins away from achieving the title of the very first Master Series Champion. 
 
@@ -79,7 +79,7 @@ This match featured Dirk Baberowski from Germany, an ex-Rookie of the Year and a
 
 Dirk played the new version of Trix. A lot of the players in the Master Series thought that Trix was dead in the water after the recent bannings of Mana Vault and Dark Ritual, but Dirk proved this isn't the case. He was one of the two players playing Trix in the top eight and at this stage a Trix on Trix final was still a possibility. Trey, on the other hand, was playing Slivers which was a favorite Extended deck of many players. He had a reasonable match-up against Dirk as his deck was one of the few in the field that actually looked prepared to face off against Trix. With four Aura of Silence and three Annul main deck, he had a lot of cards Dirk didn't like, and things only got worse after sideboarding. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/MASTERSNY00/Images/762.jpg)
+![](https://i.ormos.uk/aa/3d/aa3d344d05c20544afa53ad8a679809b7d5d8e8fc3ddfc064f5ee60753e5b05d.jpg)
 
 Dirk won the roll and elected to play first, something that definitely made him favorite for game one as both players needed to get to three mana to play their game winning enchantments - Necropotence for Dirk and Aura of Silence for Trey. 
 
@@ -87,6 +87,6 @@ Dirk started slowly only playing lands over his first four turns. He knew that T
 
 Game one finished in very different circumstances. Trey's first spell of the game was a fourth turn Crystalline Sliver. Dirk thought for a long time about this as he had decided to sideboard out his combo and go for a win with Phyrexian Negators and Firestorms instead. Knowing the Crystalline would hamper this strategy significantly Dirk Consulted for a Pyroblast to counter the Sliver. To Dirk's horror three of his four Negators were removed from the game in swift succession and a few cards later the fourth and last Negator was also removed before Dirk had flipped over a Pyroblast. With no Negators and no combo Dirk had no way to win left in his deck and conceded game two. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/MASTERSNY00/Images/764.jpg)
+![](https://i.ormos.uk/c2/2a/c22ad06bb8da9ce84f4c81d9c1b77c002086e63115124ca575b2a52674120e0e.jpg)
 
 The third game started with a second turn Crsytalline from Trey to which Dirk had no answer. Dirk played out a Negator on his third turn but this was met with a Daze from Trey. Trey attacked and also upped the stakes a Hibernation Sliver. Dirk gets a Necropotence into play on his following turn but is already under significant pressure from Trey's Slivers and decided to draw only six cards going to twelve life. Trey tried for a Muscle Sliver next turn and Dirk has no Force of Will so Trey's next attack took Dirk very low, down to only six life. Dirk Duressed Trey in his next turn and Trey responded by using the one spell in his hand, an Erase, to take out Dirk's Necropotence. Normally removing a Necropotence after has hit play is a bad idea but this time it was a fine play. If Dirk tried to win with Negators it left him one left permanent in play to sacrifice, and if he tried to win with Illusions it would mean he would be unable to use the life gained to draw more cards. Dirk did indeed have Illusions and chose to draw five more cards with the Necro in response to the Erase going to just one life. The Illusions took Dirk to twenty-one but without Necro Dirk had to see a Donate in those five cards, or in his next two draw phases. Luck wasn't with Dirk however and his next two turns he was only able to pay the upkeep on the Illusions whilst desperately looking for a Donate or a way to search for it. On his last draw phase Dirk had just enough mana to pay for the upkeep on his Illusions and cast Donate should he draw it but he drew Necro and conceded the game and the match to Trey.

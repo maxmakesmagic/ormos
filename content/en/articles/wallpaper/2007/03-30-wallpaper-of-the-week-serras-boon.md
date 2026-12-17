@@ -62,7 +62,7 @@ render_recovery: []
 ---
 T this week's desktop wallpaper is Steven Belledin's **[Serra's Boon](https://web.archive.org/web/20070330000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra%27s+Boon)** from the *Planar Chaos* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1302_pic1_en.jpg)
+![](https://i.ormos.uk/6f/d5/6fd57ea16628b43d01239e8db18abe5fb2c86aa61bc0bce785024c0b8dafee09.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SerrasBoon_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SerrasBoon_1024x768.jpg)  

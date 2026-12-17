@@ -127,7 +127,7 @@ Several other rules have been modified to cover Equipment cards; those rules are
 
 ### Affinity
 
-![Frogmite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frogmite)
+![Frogmite](https://i.ormos.uk/a7/49/a749b9902b6f1d0b48c62a03799c10075791a78ee8052e2d86220b7f3910b639.jpg)
 
 The official rules for the affinity ability are as follows:
 
@@ -183,7 +183,7 @@ Spells with the entwine ability are modal spells (that is, they say "Choose one 
 
 ### Imprint
 
-![Chrome Mox](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chrome+Mox)
+![Chrome Mox](https://i.ormos.uk/d7/02/d702d789dcce6ff9bd109d667b1758e8a953a274195f538c9ac2891c7b0b3e52.jpg)
 
 A card with the imprint ability removes other cards from the game and then uses the imprinted cards' characteristics to power its other abilities. The official rules for the imprint ability are as follows:
 
@@ -293,7 +293,7 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 
 *   If you imprinted a multicolored card, you choose one of that card's colors each time the Mox's ability resolves.
 
-![Confusion in the Ranks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Confusion+in+the+Ranks)
+![Confusion in the Ranks](https://i.ormos.uk/a1/a1/a1a1ef7531f0b07f3af1ca14edad51319bb5892e659ad1dbcca0b3910b87a985.jpg)
 
 **[Confusion in the Ranks](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks)**  
 ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg)  
@@ -339,7 +339,7 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 
 *   An "enchant artifact creature" is affected by anything that affects "enchant creatures" (such as the *Onslaught* set's **[Piety Charm](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Piety+Charm)** and the *Judgment* set's *Nomad Mythmaker*) and by anything that affects "enchant artifacts."
 
-![Duplicant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duplicant)
+![Duplicant](https://i.ormos.uk/a2/2b/a22b8dc55662f72fcb93f8e8a67392cb42485f19dec660f3f9d84b9750ccbbdc.jpg)
 
 **[Duplicant](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant)**  
 ![6 generic mana](/assets/mana/colorless6.svg)  
@@ -500,7 +500,7 @@ A cycle of five cards in the *Mirrodin* set have the types artifact and land: **
 
 *   Mesmeric Orb triggers once for each permanent that untaps, so the cards are put into your graveyard one at a time. The *Scourge* card **[Stifle](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle)** can only prevent one card from being put into your graveyard.
 
-![Mindslaver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)
+![Mindslaver](https://i.ormos.uk/ff/e3/ffe3438d706314a39d3fcffb24667a69ab8495d43ff24c045e425f7a2232f894.jpg)
 
 **[Mindslaver](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver)**  
 ![6 generic mana](/assets/mana/colorless6.svg)  
@@ -574,7 +574,7 @@ The following section has been added to the Magic Comprehensive Rules to cover M
 
 *   Mindstorm Crown cares about the number of cards in your hand at the time the turn started, not as the ability resolves. So if you have more than one Crown in play and no cards in your hand at the start of the turn, you draw a card for each Crown.
 
-![Platinum Angel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Platinum+Angel)
+![Platinum Angel](https://i.ormos.uk/4a/1e/4a1efd6f21907eadf3489f18f913d178589f1a7107f8b5f0676546f36c546405.jpg)
 
 **[Platinum Angel](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel)**  
 ![7 generic mana](/assets/mana/colorless7.svg)  

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is *Stronghold's* lush **[Sliver Queen](https://web.archive.org/web/20031024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen)**, by Ron Spencer. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_438_pic1_en.jpg)
+![](https://i.ormos.uk/e3/57/e3579fb25ce72f56f9fb22774f5ed7f3307a93468fc8cb5f9bd7ab8720334bce.jpg)
 
 [1024x768 pixels](https://web.archive.org/web/20031024000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_SliverQueen_1024x768.jpg)  
 [800x600 pixels](https://web.archive.org/web/20031024000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_SliverQueen_800x600.jpg)

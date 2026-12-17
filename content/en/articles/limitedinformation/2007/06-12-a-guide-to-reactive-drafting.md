@@ -79,7 +79,7 @@ render_recovery: []
 ---
 I was reading through Jeff Cunningham's [excellent article](https://web.archive.org/web/20070612000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/39) a while back about basic strategies for drafting. At the end, he referenced a [classic article](https://web.archive.org/web/20070612000000/http://archive.wizards.com/sideboard/article.asp?x=sb20010223c) by Randy Buehler, which still holds true today. Ruud Warmenhoven commented that he used to read it through a couple of times before any Draft Pro Tour because he believed it to be an excellent refresher of all the necessary drafting basics. Today, I want to focus on what I feel to be the most important draft skill—reading signals and reacting to them accordingly.
 
-![Sculpting_Steel](http://www.wizards.com/magic/images/cardart/MRD/Sculpting_Steel.jpg%0A%09%09%09)
+![Sculpting_Steel](https://i.ormos.uk/19/e8/19e8d5a209f1c22ab5b71c4c4c29305f38a8a8c66d0c5d8ecb9be9e1a351424b.jpg)
 
 Both Jeff and Randy, in part, advocate a proactive Draft strategy, be it because of a personal colour preference or, in some cases, due to an inept drafter on your right. They do this only to include every method of drafting. For me, in accord with Randy, the only time I let colour preference influence my decisions is when I am faced with a decision between two cards of equal value early on in the draft when I have no other information to go on. The deeper you get into the draft and with every pick you get passed, you are fed more and more information as to what colours the people on your right are drafting and, more importantly, what colours you should be drafting. In short, the only way to draft correctly is to do so reactively.
 

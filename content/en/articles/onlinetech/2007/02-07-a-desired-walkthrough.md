@@ -84,7 +84,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![walk_the_aeons](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/TSP/walk_the_aeons.jpg)
+![walk_the_aeons](https://i.ormos.uk/8a/81/8a81c1d3896c0bf70221146b7a946e5d1b1cc5d9420c7e4b51f0e3e1e04d0349.jpg)
 
 Hey everyone! Welcome back to Online Tech. Today I'll touch on Standard and Extended, and then sprinkle in a new type of content. My plan is to go through a couple of games with a popular Extended deck (TEPS Desire) turn-by-turn, explaining the thought process behind certain plays along the way. I chose interesting games with some debate-worthy decisions. This was inspired by Noah Weil's recent "[Walk of Ages](https://web.archive.org/web/20070207000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/nw37)" articles. I loved his idea of writing detailed game walkthroughs using various Magic Online screenshots to communicate the game state, as there is a lot to learn from them.
 

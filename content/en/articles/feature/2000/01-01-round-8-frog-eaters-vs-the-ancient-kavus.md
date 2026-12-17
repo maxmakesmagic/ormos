@@ -61,7 +61,7 @@ archive_source:
   sha256: 7f2d19cbe7176655a80bd3293bddc96e5b39f9eb3bd974515e179b600238f14e
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/885.jpg)*Frog Eaters vs. The Ancient Kavus*
+![](https://i.ormos.uk/cb/c5/cbc5b53c6b4751cd8bf022682ef5df7a38878dbed8e3c82c64ad7a96e1c4a5f0.jpg)*Frog Eaters vs. The Ancient Kavus*
 
 A little over a year ago, no one had any idea who Antoine and Olivier Ruel were. Then, as members of French national team champs "Black Ops", then stunned the field at the very first Masters series by upsetting Antarctica and winning the event. Black Ops also won Grand Prix Cannes and each Ruel brother claimed an individual Limited Grand Prix as well. Suddenly Raphael Levy (with his two PT Top 8's and GP Lyon championship) seems like he might be the weak member of this team. He's accompanied his French friends over to the States a week early for Worlds and has Florent Jeudon's usual seat on the team Rochester powerhouse. They're calling themselves Frog Eaters and they were in 4th place after day 1.
 
@@ -73,7 +73,7 @@ Pustilnik cheered and Olivier Ruel winced as Enlistment officer sent Olivier's D
 
 Levy made Krakower pay for Magma Burst with the kicker by playing a Plague Spores that knocked Krakower down to 2 lands for quite a while. Meanwhile Levy undid the Magma Burst with an Urborg Uprising and the rest of the game was just ugly. Vienneau won a complicated damage race against Antoine Ruel to give the Kavus a 2-1 edge in game 1's.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/886.jpg)*The Ancient Kavus*
+![](https://i.ormos.uk/6c/56/6c562a3b18118183fb90b1ff0d0bb03336276810eb0ea3004c454e41fe0a9ab0.jpg)*The Ancient Kavus*
 
 Levy set Krakower up nicely for a Consume Strength in game 2. That plus a timely Zap dealt with most of Krakower's board, including a particularly annoying Zombie Boa. Levy's creatures looked pretty weak - Pygmy Kavu, Llanowar Cavalry, and Firescreamer - but when you remove all your opponent's stuff, it just doesn't matter what you're attacking with. Levy seemed confident until Krakower played an Urborg Uprising. Suddenly all Levy's removal spells had been undone and it was a game again. Krakower got busy with his Zombie Boa and when he also drew his Magma Burst, Levy was in big trouble. He drew *4* cards off his second Pygmy Kavu, but they included lands 13, 14, and 15 for the game plus just one spell so he was still in trouble and soon their match was tied at 1.
 
@@ -81,7 +81,7 @@ The match between Olivier Ruel and Pustilnik continued to be all about Dromar. I
 
 Vienneau and Antoine Ruel also went to game 3 and Antoine kept a hand with 6 lands and an Obsidian Acolyte. One of the better strategy articles to ever hit the Internet was Eric Taylor's analysis several yeas ago of the mathematics behind 6-land hands. His conclusion was that you've got to cash them in for 6 random cards. Vienneau loves to tell the stories about precisely that article and how it changed his own play. It did the same for me, back when I was playing. Antoine Ruel, however, either doesn't agree or never read the article because he kept that hand. He drew 2 land and 3 spells over his next few turns, but one of the spells was Fertile Ground and he wound up, not surprisingly, very mana-flooded. Even though he defied the odds and drew 4 straight spells after that, he was still too far behind. Match #1 to The Ancient Kavus.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/887.jpg)*Frog Eaters*
+![](https://i.ormos.uk/0d/f7/0df7247b28ac84683a28e6f0a350855f6789f9db137161f0ad9e9ebd6825bbe8.jpg)*Frog Eaters*
 
 Raphael Levy continued to fit right in on Black Ops by showing off incredible janky cards that just happen to be amazing in his matchup. That's been a Black Op hallmark for years. He drew 3 cards off a turn 3 Pygmy Kavu and then drew 3 more off another on turn 6 and things looked bleak for Krakower.
 

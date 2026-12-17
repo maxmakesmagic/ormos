@@ -66,7 +66,7 @@ render_recovery: []
 *   Godzilla was undefeated going into this round.
 *   Bob Maher and Dave Williams had not lost a match all tournament.
 
-    ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/GPNAGOYA00/images/sun46.jpg)
+    ![](https://i.ormos.uk/a3/30/a330e6ef3dccb42b541a77820e741876c770b20a86600925a7487210682c8ef5.jpg)
      David Williams is happy about his drafting selections.
 
 **Notes from round 10:**
@@ -75,7 +75,7 @@ render_recovery: []
 *   Team Unluckys defeated Godzilla 3-0.
 *   This is the only time a member of team Godzilla played a three-color deck (Bob Maher).
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPNAGOYA00/images/sun55.jpg"><br>&#10;			Mike Long and David Williams<br>&#10;			watching Bob Maher</td>&#10;			<td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPNAGOYA00/images/sun1.jpg"><br>&#10;			Team &quot;Unluckys&quot;</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/5a/19/5a1905a3d7bc90ceddd64965ee992e1d8c336462b43ac57a6f56c0b6d900ee9b.jpg"><br>&#10;			Mike Long and David Williams<br>&#10;			watching Bob Maher</td>&#10;			<td><img alt="" src="https://i.ormos.uk/ac/b1/acb11978e2f17e42454f0865d444a9d0a6694fe97c38148b6e5b9d36a9526eff.jpg"><br>&#10;			Team &quot;Unluckys&quot;</td>&#10;		</tr></tbody></table>
 
  
 

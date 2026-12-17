@@ -3027,7 +3027,7 @@ Let's take a look at the average metagame in the last two weeks.
 
 I can make a couple observations:
 
-![Coalition_Relic](http://www.wizards.com/magic/images/cardart/FUT/Coalition_Relic.jpg)
+![Coalition_Relic](https://i.ormos.uk/71/26/71266ab1807bf405c0f2f291c2ba69d8a4dacc2f890944b728bf926628358815.jpg)
 
 **Blue-Black-White Teachings is still the best deck**. I wrote about this in my previous article and I still believe that this deck has the most powerful cards available. In my opinion, the last couple slots in the deck are not all that important. Whether you play with or without Cancel, with or without Korlash, with or without the Brine Elemental lock, with or without a red splash, with or without lots of Coalition Relics and big cards, with or without Gaea's Blessing, etcetera, it doesn't really matter. At the end of the day, it's all the same deck—Damnations and card draw—so just choose a version that you like. The Korlash version seems to be a bit on the rise though; there were no Korlash versions in the Premier Event Top 8s in week 26, while there were significant amounts in week 27. I have nothing against Korlash, but if I had to choose, then would I personally still prefer my version with Cancel that I posted in [my last article](/en/articles/onlinetech/2007/07-04-the-teachings-of-montreal). The only change I would make is to add a couple Shimian Specters to the sideboard, as I saw multiple mirror matches being decided on this tech in the Premier Events online.
 

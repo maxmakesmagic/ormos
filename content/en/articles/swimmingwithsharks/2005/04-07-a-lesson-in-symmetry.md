@@ -343,7 +343,7 @@ Look at Joshua Claytor's version. Claytor doesn't play very many creatures. Of h
 
  
 
-![Kodama's Reach](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
+![Kodama's Reach](https://i.ormos.uk/ab/b8/abb81cd9cde15d28ba6359e85a971d68e1c805193fc0e435ed81ac7b795e50ae.jpg)
 
 In terms of cards in hand, Claytor's deck is very good at turning its hand into board position. It doesn't have any true card drawing, and can play exhaustion **Magic** in the early game while ramping up mana with [Kodama's Reach](https://web.archive.org/web/20050407000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach).
 

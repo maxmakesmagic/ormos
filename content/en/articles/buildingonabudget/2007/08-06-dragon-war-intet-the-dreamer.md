@@ -216,7 +216,7 @@ Game 3: Nevinyrral803 (Green-White Aggro)
 
  
 
-![Simic Sky Swallower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Sky+Swallower)
+![Simic Sky Swallower](https://i.ormos.uk/1f/74/1f74023c57456893fed9cc0e6692871057c8dd903628dbfb76f725918a9d8f00.jpg)
 
 Game 4: Craigvh (Four-Color Slivers)  
  He drops a Sidewinder and [Virulent Sliver](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Virulent+Sliver). I drop a second-turn [Coiling Oracle](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle), which accelerates me into a bounce land, and then drop a third-turn [Careful Consideration](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Careful+Consideration) into a fourth turn [Body Double](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Body+Double) for [Simic Sky Swallower](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower). I get another [Simic Sky Swallower](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower) two turns later, and they win it for me.  

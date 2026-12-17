@@ -1083,7 +1083,7 @@ Part of the only Swiss sweep in **Magic** Pro Tour history, [Thornscape Battlema
 
 In an age before [Naturalize](https://web.archive.org/web/20070614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) in Standard, [Thunderscape Battlemage](https://web.archive.org/web/20070614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderscape+Battlemage) was an important to tool for destroying [Saproling Burst](https://web.archive.org/web/20070614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst) and the Hoodia patch. Like numerous cards on this list, [Thunderscape Battlemage](https://web.archive.org/web/20070614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderscape+Battlemage) was played-this time as a main deck four of-in the Dave Williams Tokyo Top 8 deck.
 
-![Urza's Rage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Rage)
+![Urza's Rage](https://i.ormos.uk/a6/01/a601e7a97324d83a9ec465b24b3bfd294f147b14347d68691eb80d21ade0046b.jpg)
 
 ### [Urza's Rage](https://web.archive.org/web/20070614000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage)
 

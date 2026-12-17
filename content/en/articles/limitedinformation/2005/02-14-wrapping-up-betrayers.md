@@ -182,7 +182,7 @@ There are some nice playables in the uncommons too. [Cunning Bandit](https://web
 
 ### Green
 
-![Gnarled Mass](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gnarled+Mass)
+![Gnarled Mass](https://i.ormos.uk/c1/40/c1408a3161e1083b8af2b1fda2f587c2dc33690524c34a48bdaf99526ac350d0.jpg)
 
  
 
@@ -206,7 +206,7 @@ Finally you have [Loam Dweller](https://web.archive.org/web/20050214000000/https
 
 ### Lands & Artifacts
 
-![Umezawa's Jitte](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
+![Umezawa's Jitte](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)
 
  
 

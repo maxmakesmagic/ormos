@@ -165,7 +165,7 @@ The main tournament at Grand Prix–Toulouse is open to **Magic** players of all
 ### Read the Toulouse Gazetteer *(in French and Spanish)*
 
 ![The Gazetteer](https://i.ormos.uk/55/6f/556f131d976b7f6504345ebbc3cc28885d9bcd27272d755657c82dd7c790fe9d.jpg)  
- Pages: [1](http://www.wizards.com/magic/images/ads/Toulouse1.jpg),[2](http://www.wizards.com/magic/images/ads/Toulouse2.jpg),[3](http://www.wizards.com/magic/images/ads/Toulouse3.jpg)
+ Pages: [1](https://i.ormos.uk/5b/1f/5b1f4cce120cc8475f451d8e2065a4f0e1f63de8018260286dd0d58ce96cfdf1.jpg),[2](https://i.ormos.uk/08/bb/08bbd78cecc4f69035a07c63b258bfd124f00f1912a728e9d3cbbd1d9390bcf7.jpg),[3](https://i.ormos.uk/cc/6e/cc6e710df7c71d9a3414af4407a016fc9b58473168ff38d2646f311986c18289.jpg)
 
 ### Artist
 

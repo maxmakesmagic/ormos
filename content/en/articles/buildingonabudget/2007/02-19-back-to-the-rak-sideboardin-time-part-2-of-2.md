@@ -161,7 +161,7 @@ In the end, I decided to go with the versatility model of Jeff Cunningham's side
 
 My last choice was [Blood Moon](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon).
 
-![Blood Moon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Moon)
+![Blood Moon](https://i.ormos.uk/66/4a/664a341ab4fb1c6b5a1df1820c0a74d4fd27e04ddc22d5a8333bf1c36ad4edf4.jpg)
 
 Everyone loves their new, shiny non-basic lands. There are a lot of them! Right now, I can think of dozens (literally) of non-basic lands that might show up in any given Standard deck - the ten *Ravnica* bounce lands, the ten *Ravnica* dual lands, the ten *9th Edition* painlands, [Quicksand](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksand), [Desert](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desert), the Urzatron three, [Pendelhaven](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pendelhaven), the five *Time Spiral* storage lands, and other assorted guild lands from *Ravnica* block. With so many deck relying so heavily on non-basic lands, it seems like [Blood Moon](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon) can shut down their mana better than any of the land destruction spells listed above ([Stone Rain](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain), [Flashfires](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfires), [Boiling Seas](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boiling+Seas)), and just outright win games by color-screwing my opponents. My deck is blissfully unaffected by said [Blood Moon](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), since I'm running all basic lands (plus, half my deck is red anyhow).
 
@@ -446,7 +446,7 @@ Game 1: I get an early [Jagged Poppet](https://web.archive.org/web/2007021900000
 
 Out: 3 [Loxodon Warhammer](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer), 1 [Rift Bolt](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt). In: 4 [Blood Moon](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)
 
-![Greater Gargadon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Gargadon)
+![Greater Gargadon](https://i.ormos.uk/d0/2d/d02d00adfda35d7438e81509645b0e8c5003e4a3ba9c12a8c4aa87c4caddf514.jpg)
 
 Here's where things get nasty. Saranheyo opens the next game with this gem:  
  Saranheyo: "Hey, are you that fat guy on MTG.com?"  
@@ -528,7 +528,7 @@ Out: 3 [Loxodon Warhammer](https://web.archive.org/web/20070219000000/https://ga
 
 ### Match 8: Geomancer\_JD (Gruul)
 
-![Shadow Guildmage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadow+Guildmage)
+![Shadow Guildmage](https://i.ormos.uk/13/84/1384425db91948af3120ab442d4b33ed06bb316072b4e16376ee35f3df117a07.jpg)
 
 Game 1: He gets double [Skarrgan Pit-Skulk](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrgan+Pit-Skulk), but I burn them both out, then beat down with [Rakdos Guildmage](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage) and [Jagged Poppet](https://web.archive.org/web/20070219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jagged+Poppet).
 

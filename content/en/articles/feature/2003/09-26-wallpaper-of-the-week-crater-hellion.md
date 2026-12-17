@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is the *Urza's Saga* monster [Crater Hellion](https://web.archive.org/web/20030926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater+Hellion) by Daren Bader. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_423_pic1_en.jpg)
+![](https://i.ormos.uk/28/5f/285f69999d613a41ea322e852bd5c63937dcba1f055fd4b3ae3b097b57b11e5a.jpg)
 
 [1024x768 pixels](https://web.archive.org/web/20030926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_CraterHellion_1024x768.jpg)  
 [800x600 pixels](https://web.archive.org/web/20030926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_CraterHellion_800x600.jpg)

@@ -85,7 +85,7 @@ archive_source:
   sha256: c856c0fef043687bf3757c319da6b95a16e58a097511fb117fe548034c0209b4
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/330_inquest.jpg)
+![](https://i.ormos.uk/d9/86/d986a322d6ccce92724dbf2e5be40e9a76195c7f707cf191d7e49f54873a49d7.jpg)
 
 Dissension *marks R&D member Aaron Forsythe's debut as lead designer for a set. Aaron wrote an article for InQuest that was essentially a quick diary of his experience designing the set. The original was over 3,000 words, but the version that made it to print ended up being about half that size due to a combination of what the magazine could print (and fit) and what Wizards could give out before the set was out.*
 
@@ -97,7 +97,7 @@ Dissension *marks R&D member Aaron Forsythe's debut as lead designer for a set. 
 
 *The following is a diary of my first design lead—the third set of the* Ravnica *block, codenamed "Delete" (as in Control-Alt-Delete). You'll know it as* Dissension*, but for now, have a look at the process that brought this fine set into being.* 
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/330_designteam.jpg)
+![](https://i.ormos.uk/28/0a/280a808ed50e3bd34cb4ac946702f2073fe3fda59603fdf668da479354b01514.jpg)
 
 ### January 17, 2005
 

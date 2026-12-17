@@ -63,12 +63,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Kev Walker's **[Glorious Anthem](https://web.archive.org/web/20050701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem)** from the *Urza's Saga* (and *Eighth Edition*) set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_854_pic1_en.jpg)
+![](https://i.ormos.uk/43/82/4382403754b1f8c4ec744d778a7a02760a26e26f968a18353835ea71b230bf84.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GloriousAnthem_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GloriousAnthem_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GloriousAnthem_800x600.jpg)
 
-![Glorious Anthem](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glorious+Anthem)
+![Glorious Anthem](https://i.ormos.uk/fb/39/fb394def9800f8b3ae93c19dfec95fe39b2d259024743f865ea852ae9b5af78e.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20050701000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

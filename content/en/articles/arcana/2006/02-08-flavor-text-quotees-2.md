@@ -67,7 +67,7 @@ Or you can just read today's Arcana.
 
 ### Klattic
 
-![Ghostway](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghostway)
+![Ghostway](https://i.ormos.uk/ce/b9/ceb93657940e164415cc28d8d004de9eb9c037078a522ca06fec2c81cff0a684.jpg)
 
 Klattic is Boros legionnaire who was first quoted spouting some on inspirational words about the Legion on *Ravnica's* [Thundersong Trumpeter](https://web.archive.org/web/20060208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundersong+Trumpeter). In *Guildpact* he speaks on facing that wall of innocent ghosts, [Souls of the Faultless](https://web.archive.org/web/20060208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Souls+of+the+Faultless), and describes the same hesitancy a player might feel about swinging into that soul-draining 0/4. Also in *Guildpact*, Klattic describes the sensation of being affected by a mid-combat [Ghostway](https://web.archive.org/web/20060208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostway), finally answering the question "Does it hurt to get removed from the game?"
 
@@ -89,7 +89,7 @@ Speaking up for the first time in *Guildpact*, Ilromov is a storyteller who brin
 
 ### Otak
 
-![Skarrgan Skybreaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skarrgan+Skybreaker)
+![Skarrgan Skybreaker](https://i.ormos.uk/2f/67/2f67172834482ad96ff1fb93cffe1b9c60f40f0a4e06834208c121dcc752769d.jpg)
 
 Otak, a shopkeep who plies his trade on Ravnica's famous Tin Street, joked about the accuracy of [Selesnya Sagittars](https://web.archive.org/web/20060208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Sagittars). He also spoke his mind about the spooky [Ghosts of the Innocent](https://web.archive.org/web/20060208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghosts+of+the+Innocent). Most recently, in *Guildpact*, he shouted this quotable about [Skarrgan Skybreaker](https://web.archive.org/web/20060208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skarrgan+Skybreaker), no doubt as he darted inside his shop.
 

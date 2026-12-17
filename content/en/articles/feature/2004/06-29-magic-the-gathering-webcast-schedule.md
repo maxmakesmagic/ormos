@@ -76,7 +76,7 @@ In addition to his involvement with **Magic** as an independent contractor, Bria
 
 **Rich Hagon, Pro Tour Statistician**
 
-![](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_richardhagon.jpg)
+![](https://i.ormos.uk/77/1e/771e6aefb64ef06d54885d6abef35f0d879dff4ddba1b1e1e8fd8aef788aa520.jpg)
 
 Rich Hagon has been an entertainer since first stepping onto the stage at the age of two. He has performed live in numerous countries around the world, and combines a deep knowledge of the players of the Pro Tour with a passionate love of the game.
 
@@ -90,7 +90,7 @@ As the Pro Tour Statistician, he spends his time analyzing the careers of the be
 
 **Rashad Miller, GGslive.com Founder** 
 
-![](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_rashadmiller.jpg)
+![](https://i.ormos.uk/b0/5e/b05e1071ab21104f1357b91a42b4ea9da701d7c2d4aa46ccb84a1db3467dc714.jpg)
 
 Rashad Miller has worn many hats throughout his **Magic** career. He was introduced to the game in 1996 and became a certified judge in 2002. He played in his first Pro Tour in Kobe 2004 and became certified as a Level 3 judge that same year. He would have three more Pro Tour appearances: Honolulu in 2005, Kyoto in 2008, and a top 16 finish in Berlin 2008.
 
@@ -102,7 +102,7 @@ Rashad is probably most notably known for creating [ggslive.com](http://www.ggsl
 
 **Sheldon Menery, Judge Emeritus** 
 
-![](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_sheldonmenery.jpg)
+![](https://i.ormos.uk/5e/b1/5eb1b92c839cc7bcbb1a5319bd6146afa178dc2b132cab526289a0dfe9bd6d66.jpg)
 
 Judge Emeritus Sheldon Menery is arguably the most influential judge in the history of the game. He popularized online **Magic** Qamp;A with “Ask the Judge” on Star City Games and was the leading force in redefining fair play at the professional level. He is well-known for pioneering Commander and remains the primary public face of the format and its Rule Committee. He currently writes a feature column on Star City Games focusing on the format.
 
@@ -124,7 +124,7 @@ His professional accomplishments include a Top 8 finish at Pro Tour Honolulu 200
 
 **Marshall Sutcliffe, Limited Resources Podcaster**
 
-![](http://wizards.com//magic/images/mtgcom/authorpics/authorpic_marshallsutcliffe.jpg)
+![](https://i.ormos.uk/5d/fa/5dfa5364ee6ac174ecd91416d0779c2fe37ab231ff2173a809334c164e876cad.jpg)
 
 Marshall Sutcliffe returned to **Magic** in 2008 and immediately fell in love with the skill-intensive Limited formats. After diving in and facing the realization that he wasn't as good as he wished to be, he started a podcast with (now Wizards Ramp;D member) Ryan Spain called Limited Resources which talked about strategies for improving one's Magic game. Draft videos, the biggest clan on Magic Online, a spot on a **Magic Online** Community Cup championship team, and commentating soon followed.
 

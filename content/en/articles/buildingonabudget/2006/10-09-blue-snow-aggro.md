@@ -164,7 +164,7 @@ The concept of this deck is simple – drop a couple of guys, protect the board 
 
 **2CC**
 
-![Ninja of the Deep Hours](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ninja+of+the+Deep+Hours)
+![Ninja of the Deep Hours](https://i.ormos.uk/fb/b3/fbb30a0319159e505ef72334a41b01c428bceb2e625f082485837d59ffa25ad7.jpg)
 
 [Rimewind Taskmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rimewind+Taskmage): With all the ninjutsu going in on in the deck, I wanted a way to tap down blockers for a swift attack. [Rimewind Taskmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rimewind+Taskmage) is that guy, enabling both offense (tapping blockers, tapping lands) and defense (no sir, Mr. [Rumbling Slum](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Slum), you stay home today!).
 
@@ -284,7 +284,7 @@ I get the perfect curve – first turn Martyr, second turn [Dimir Guildmage](htt
 
  
 
-![Hissing Miasma](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hissing+Miasma)
+![Hissing Miasma](https://i.ormos.uk/41/8e/418e62c2355611023e0b4c14b7f4add5236e80d641293c9cf819194cdbba4e44.jpg)
 
 He gets three [Llanowar Elves](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) and throws [Moldervine Cloak](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak), [Moldervine Cloak](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak) and [Blanchwood Armor](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blanchwood+Armor) on them. I stabilize the board by getting [Rimewind Taskmage](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rimewind+Taskmage) and multiple [Mistblade Shinobi](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistblade+Shinobi) online, but he drop [Hissing Miasma](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hissing+Miasma) and stops me from attacking! It gets to the point where I’m at five life, and my only way to win is to attack four times with [Vexing Sphinx](https://web.archive.org/web/20061009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vexing+Sphinx). I don’t draw a Sphinx soon enough to race, and I lose.
 

@@ -640,7 +640,7 @@ Despite being qualified for Nationals and having no selfish reasons to bother wi
 
 “Mario Melillo is one of my local friends who were trying to Q for Nats and he mentioned an Intruder Alarm deck idea he had on the way home from Atlantic City one time. I decided to look into it because it seemed interesting and started to work on various builds. I noticed that some people talked about the deck online, but no one really seemed to put very much thought into any of the lists they were posting, so I thought it was a deck people were underestimating.”
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpdetr05/osyp2.jpg"><br><i>Osyp's creation qualified for Nationals.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c9/61/c9613610b1b856cb2a7b8aff97e47397b2ffbbe003e09823e3c67f70eb9dde76.jpg"><br><i>Osyp's creation qualified for Nationals.</i></td></tr></tbody></table>
 
 There were only two players at the New Jersey Regionals running Osyp's list and they had varying levels of success on the weekend.
 

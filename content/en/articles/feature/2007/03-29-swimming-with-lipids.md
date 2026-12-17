@@ -176,7 +176,7 @@ Glavin's deck hybridized the Cephalid Breakfast and Loop Junktion ("Life") strat
 [Phyrexian Dreadnought](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought)  
   
 
-![Phyrexian Dreadnought](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Dreadnought)
+![Phyrexian Dreadnought](https://i.ormos.uk/70/9d/709ddd69808c34a9e8b7c866f9f560c1504c92505c2c9c8f0b1b17b174129533.jpg)
 
 There is only one other available 12/12, and it doesn't have the pedigree of [Phyrexian Dreadnought](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought). The best [Phyrexian Dreadnought](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought) deck was probably Adrian Sullivan's Top 32 deck from Pro Tour Rome:
 
@@ -246,7 +246,7 @@ The down side is that the combo doesn't work any more due to the errata on [Phyr
 11/11  
 [Darksteel Colossus](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus)
 
-![Darksteel Colossus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Colossus)
+![Darksteel Colossus](https://i.ormos.uk/cc/35/cc3585d34d350e81ddd6aa0827080bc872927beb9b1e4fb7d7ffbde16ca34b1a.jpg)
 
 [Darksteel Colossus](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus) only had to beat two other creatures at its size, but even if competition were a bit tighter, this giant robot would probably have done fine. In fact, [Darksteel Colossus](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus) has replaced the best creature of all time (who starts at 1/2, as you know) as the default kill condition in Vintage. 
 
@@ -421,7 +421,7 @@ Back when he was the Single Card Strategies columnist, Adrian Sullivan wrote an 
 9/7  
 [Greater Gargadon](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon)
 
-![Greater Gargadon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Gargadon)
+![Greater Gargadon](https://i.ormos.uk/d0/2d/d02d00adfda35d7438e81509645b0e8c5003e4a3ba9c12a8c4aa87c4caddf514.jpg)
 
 [Greater Gargadon](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) has no competition at 9/7, but I'm sure that if it did, this big Beast would do just fine. I guess that Greater Gargaton will be one of the most important creatures at the upcoming [*Time Spiral* Block Constructed Pro Tour](https://web.archive.org/web/20070329000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/yokohama07).
 
@@ -644,7 +644,7 @@ No, of course this was never played in a competitive Constructed deck. Chris Pik
 7/10  
 [Sundering Titan](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan)
 
-![Sundering Titan](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sundering+Titan)
+![Sundering Titan](https://i.ormos.uk/96/4f/964feed616df46d370510f91f9334becfed5e458792ea1a5767a615552ff52ac.jpg)
 
 Could there have been any doubt? Monster. Monster!
 
@@ -732,7 +732,7 @@ This deck is from the same Top 8 as Lucas Glavin (above), but obviously has a co
 7/7  
 [Verdant Force](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force)
 
-![Verdant Force](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Force)
+![Verdant Force](https://i.ormos.uk/45/e6/45e692ab90fb47132781cf3e176b4fbbab2f29cd1e99d845932d70a5a5b29a6f.jpg)
 
 There is considerable competition at 7/7, including [Shivan Wurm](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Wurm), [Sliver Queen](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen), [Thorn Elemental](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thorn+Elemental), and [Worldgorger Dragon](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldgorger+Dragon)... But [Verdant Force](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force) is, according to noted fatty expert Jamie Wakefield, "the best fatty ever printed," and even if you don't agree, that wouldn't make any sense at all if Secret Force's namesake isn't the best at just 7/7.
 
@@ -866,7 +866,7 @@ No big finishes for this guy, but he has been played and might see play in some 
 6/7  
 [Bosh, Iron Golem](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bosh%2C+Iron+Golem)
 
-![Bosh, Iron Golem](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bosh%2C+Iron+Golem)
+![Bosh, Iron Golem](https://i.ormos.uk/1a/21/1a21d9cdb37132bd3dc851c481e8eac0d4f0c485c671243960ffa2fc75672de1.jpg)
 
 It's hard to turn down a giant robot with a Pro Tour win under his belt.
 
@@ -947,7 +947,7 @@ Rickard Osterberg actually named his deck after Bosh. Though some sources list t
 6/6  
 [Akroma, Angel of Wrath](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)
 
-![Akroma, Angel of Wrath](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%2C+Angel+of+Wrath)
+![Akroma, Angel of Wrath](https://i.ormos.uk/36/aa/36aa028be364dfd24f908fb71982ec654c255f720a1db6a3cd5ef69eb0ee4021.jpg)
 
 I confess. I didn't actually look. I just assume that Akroma is the best, more significant than [Spiritmonger](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger), [Mystic Enforcer](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Enforcer), [Dromar the Banisher](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromar+the+Banisher), [Rith the Awakener](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rith+the+Awakener), or other standout 6/6s (Chapin says that Akroma is just the best white creature of all time). 
 

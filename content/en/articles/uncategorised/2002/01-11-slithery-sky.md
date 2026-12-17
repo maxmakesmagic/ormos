@@ -71,7 +71,7 @@ My favorite Nightmare, by far, is [Faceless Butcher](https://web.archive.org/web
 
 ### INFINITY 1
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/rb00201butchers.jpg)
+![](https://i.ormos.uk/55/76/557680ec61ec3b080823a8a1ae13fc464790a6805ea6256785e543c27b981479.jpg)
 
 There are all kinds of loops and chain reactions you can set off with Faceless Butcher. In fact, you can actually cause the game to go off into an infinite loop that never ends if you have three Faceless Butchers and there are no other creatures in play... First, play a Butcher. Now play another one and strangle the first Butcher. OK, now play the third and watch what happens: It comes into play and strangles the one Butcher in play. When that one leaves play, though, it releases Butcher #1 from its icy claws and Butcher #1 looks for someone to strangle. There’s only one choice so it strangles Butcher #3, releasing #2, which strangles #1, etc., etc., etc.
 
@@ -88,7 +88,7 @@ Slithering Stalker (later changed to Slithery Stalker)
  When CARDNAME comes into play, remove target green or white creature from the game. When CARDNAME leaves play, return the removed card to play under its owner’s control.  
  1/1
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/rb00202sky.jpg)
+![](https://i.ormos.uk/f8/f0/f8f05ac82414b1c15a106241fd19db6dd2e286e43e0ca4e96df0949b3596e2b3.jpg)
 
 **Magic** editor and combo connoisseur Mark Gottleib was all over this card. He pointed out that with [Shifting Sky](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shifting+Sky) in play (set to green or white) and no other creature in play, a single Slithering Stalker would draw the game. When it comes into play it is forced to strangle itself, which causes it to come back into play, whereupon it strangles itself, *ad infinitum*.
 
@@ -150,7 +150,7 @@ Gottleib proceeded to build the following deck:
 
 [Tainted Isle](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Isle) and [Mutilate](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate) are new in *Torment*, so you don’t know them yet ([Compulsion](https://web.archive.org/web/20020111000000/http://archive.wizards.com/default.asp?x=sideboard/feature/sb20020107a) and [Chainer's Edict](https://web.archive.org/web/20020111000000/http://archive.wizards.com/default.asp?x=sideboard/feature/sb20020103a) have been previewed on the [Sideboard](https://web.archive.org/web/20020111000000/http://archive.wizards.com/sideboard/)), but you get the idea. He could try to win with [Haunting Echoes](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Echoes) and [Traumatize](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traumatize), but if that didn’t work out he was more than happy to just draw the game. The rest of the deck is searching plus creature control. The creature removal both slows the game down and makes sure that Slithering Stalker is the only creature in play.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/rb00203slithery.jpg)
+![](https://i.ormos.uk/71/67/71677d427ac8dcf2c04eae8aafcc4c4e72fb3befa615bd72d6afb61d5701228b.jpg)
 
 Gottleib couldn’t believe that we were OK with leaving this combo around. He rejected all of our arguments about it being a bad strategy or not something people would take to tournaments because it was exactly the sort of thing *he* would take to a tournament. Because Gottleib works in Editing, he only had time to sign up for two matches that week, but his record was a very telling 0-0-2! All of his opponents (and the people he played “for fun”) reported significant frustration about having the game just end, in a draw, for seemingly no good reason. We relented and decided to close up that loophole.
 

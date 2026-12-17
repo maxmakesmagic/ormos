@@ -73,7 +73,7 @@ render_recovery: []
 
 Brian Schneider is a well liked and respected player who has been away from Magic for a while. He takes he game less seriously these days, but is still definitely a force to be reckoned with. David Price has also been having a quiet period of late, he was the winner of Pro Tour LA back in 1998. 
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/MASTERSNY00/Images/978.jpg)
+![](https://i.ormos.uk/43/20/4320d54690708b588fec6a67114ce503711f41bfc2a9c3e4844c234d2fb7bb44.jpg)
 
 David was going with his old favorite of Sligh. It seems that apart from a period where he played mono-black Hatred, he has used this deck nearly all the time for the last four years. He didn't have such a good match-up in this round, though, against Brian's mono-green deck. This deck uses Natural Order to fetch large creatures such as Verdant Force, and controls the game with Plow Unders and Deranged Hermits. 
 

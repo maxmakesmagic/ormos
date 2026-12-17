@@ -61,7 +61,7 @@ archive_source:
   sha256: ec50e36f3cb3f92d650a486d7c6ff6d63e98084824ffab944e8cc077b4a2e378
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/986.jpg)*Pro Tour Champions Potato Nation*
+![](https://i.ormos.uk/53/bc/53bcce0946e98af258096186807549d583665d6506cc4e41c8651cf8cd8661fc.jpg)*Pro Tour Champions Potato Nation*
 
 Friday evening at the Franklin County Veterans Memorial was amazing. The most heard phrases included "What are *you* doing here?" and "I didn't know *you* were coming!" Everyone is here had everyone had to walk over and shake everyone else's hand while they lined up practice drafts. Brian Hacker hasn't played a Magic tournament in over 6 months, but he turned up here trying to re-qualify for the Pro Tour with teammates Gab Tsang and Ben Rubin. Chris Pikula has already re-qualified for the Tour along with old school Deadguy teammates Dave Price and Tony Tsai. Nate Clarke hasn't made a Top 8 since Reagan was president, but that didn't stop him from showing up sporting a new dyed-blonde hairdo. Kurtis Hahn was at the center of a very loud group of 5-color players (or maybe it was just that Kurt is that loud) who seemed more interested in Jeweled Birds than practice drafts. Mike Long was spotted walking around the site on Friday and I for one will be very curious to see if he's here as a dealer or a player. Even Feming Chan and Mike Lucarello have returned from the dead.
 
@@ -77,7 +77,7 @@ Last year, North American Magic players seemed singularly unimpressed by the ide
 
 **Car Acrobatic Team** (Aaron Forsythe, Andrew Cuneo, Andrew Johnson) - they were the only team to beat YMG in New York and they turned the trick again at the Tokyo Masters Series. Has the Pittsburgh playtesting braintrust broken another team format? Stay tuned - only time will tell.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/994.jpg)*Pro Tour Champions Your Move Games*
+![](https://i.ormos.uk/a8/d2/a8d23cca2b20c50339c3d41d76d843be19d771e70049e2793daf4599d88a036c.jpg)*Pro Tour Champions Your Move Games*
 
 **Antarctica** (Jon Finkel, Steve OMS, Dan OMS) - The Grand Prix St Louis champs have some of the best talent the game has ever produced on their roster and you know they'll be in contention. They flew to GP Taipei last weekend and had a disappointing day 2 which they claim was just plain bad luck.
 

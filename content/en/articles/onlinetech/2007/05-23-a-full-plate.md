@@ -1392,7 +1392,7 @@ Another interesting story is Tomoharu Saito. He was lamenting his deck choice du
 
 ### Magic Online *Future Sight* Release Events
 
-![Magus_of_the_Future](http://wizards.com/magic/images/cardart/FUT/Magus_of_the_Future.jpg)
+![Magus_of_the_Future](https://i.ormos.uk/83/3c/833cb318f04af49bb640162f8812c16cdc9a5bf4d634c4ee9a0213bbb7384635.jpg)
 
 On Tuesday, May 29 at 9:00 a.m. Pacific, *Future Sight* goes on sale in the **Magic Online** store. *Future Sight* becomes legal in all online Constructed formats the day it goes on sale, so all casual rooms and Constructed queues will use Future Sight starting that date. Constructed Premier events, however, will not run until Tuesday, June 12 and will use *Future Sight* starting on that date. *Future Sight* draft queues (TPF as well as FFF) begin on Tuesday, June 5, at 10:00 a.m. *Future Sight* Release events begin Thursday, May 31, and will last until Monday, June 11. Detailed information is posted [here](/en/articles/feature/2007/05-10-future-sight-release-events), but let me just quickly highlight the different kind of tournaments you can enter. 
 
@@ -1407,7 +1407,7 @@ Note that (apart from booster prize support) there is a Jhoira of the Ghitu part
 
 As I said, *Future Sight* offers two new Vanguard avatars. Let's take a look at their abilities, and while I'm at it, I'll try to build a Standard Vanguard deck that abuses those avatars. Note that the decks I will suggest are not yet well-tuned killer decks that I would recommend for a competitive tournament. I'm just having fun here and taking advantage of the avatar's abilities in an entertaining way. Furthermore, note that the abilities and bonuses and avatars had not been confirmed to be final yet, so there is a very small chance that they might change in between now and the release.
 
-![Jhoira of the Ghitu Avatar](http://wizards.com/magic/images/MTGO_Jhoira.jpg)**Participation Avatar: Jhoira of the Ghitu**
+![Jhoira of the Ghitu Avatar](https://i.ormos.uk/c0/64/c06467aac0ec8bb99fba46c18528316e0b19313426b87abe3b8746fb9e6599aa.jpg)**Participation Avatar: Jhoira of the Ghitu**
 
 Starting hand size = 8  
  Starting life total = 23  
@@ -1460,7 +1460,7 @@ Starting hand size = 8
 
 This avatar has a design similar to the popular Momir Vig avatar. You just get sorceries or instants instead of creatures. But there are more differences. First, you always pay three mana and you can get a spell with any mana cost, in contrast to Momir. So, the dream is to randomly hit a Storm Herd, Crush of Wurms, or similar big card on turn three. Furthermore, you can play the ability as many times per turn as you want. This opens up the possibility of a deck that can generate lots of mana and thereby activate the avatar's ability many times per turn. That's what the above deck that I made is trying to do. It just runs a ton of lands and mana acceleration, aiming to get up to a lot of mana quickly. Furthermore, it has Harmonize, Compulsive Research, and Aeon Chronicler (which also doubles as a win condition) to draw more card food to pitch to the avatar. These cards also dig deeper in your deck in order to complete the Urzatron and to find a Life from the Loam. The ultimate goal is to get the Urzatron in play (along with some more mana sources), along with a Life from the Loam. Then you just dredge back Life from the Loam every turn, play it to get back three lands, and then activate the avatar three times, hoping to get a good game winning spell at some point. A nice part of this deck is the Tolaria West, which can tutor for the missing Urza piece, or an Urza's Factory if you need a kill condition, or even an Ancestral Vision if you need more cards.
 
-![Jhoira of the Ghitu Avatar](http://wizards.com/magic/images/MTGO_HeartwoodStoryteller.jpg)**Prize Avatar: Heartwood Storyteller**
+![Jhoira of the Ghitu Avatar](https://i.ormos.uk/f2/e9/f2e9b943c277c99738a0da8e49df1e4ccedbdbe87dc10efc97f6fea83dc92ca7.jpg)**Prize Avatar: Heartwood Storyteller**
 
 Starting hand size = 7  
  Starting life total = 27  

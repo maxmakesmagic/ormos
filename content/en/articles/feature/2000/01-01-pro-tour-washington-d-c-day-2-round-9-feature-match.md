@@ -61,11 +61,11 @@ archive_source:
   sha256: 2e66d0f1d2abc005b3ad4cd3418221385e1b524adc50b153a59dc0b253dde743
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/01CCCAntarctica.jpg)Surrounded by spectators, the teams with the highest star value faced off. Each team has two Pro Tour winners, and the last two Players of the Year are represented.  
+![](https://i.ormos.uk/8b/95/8b9530acd86772773efba5ab90002b810a75e357268ce7e5e4555e9a5ce52d35.jpg)Surrounded by spectators, the teams with the highest star value faced off. Each team has two Pro Tour winners, and the last two Players of the Year are represented.  
  Pro Tour Chicago champion Dirk Baberowski (W/B) is facing Pro Tour New York 1998 winner Jon Finkel (B/G).  
  1999 World Champion Kai Budde (R/U) is facing Pro Tour New York 1999 winner Steven O'Mahoney-Schwartz (B/U).  
  Andre Konstanczer (W/G) is facing Daniel O'Mahoney-Schwartz (R/W).
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/02FinkelHand.jpg)  
+![](https://i.ormos.uk/4f/d9/4fd930c638a3812f2529c3b14754b5badec5408a789374d0cd5867ef893ac854.jpg)  
  In game one, Dirk Baberowski cast Ostracize on Jon Finkel, only to see that Finkel had several enormous creatures. Even after he lost one, Finkel was able to crush Baberowski handily to win the game.  
  The match ended in a draw, 1-1-1.

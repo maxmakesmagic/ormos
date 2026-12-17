@@ -91,7 +91,7 @@ Here, then, is my very own condensed, annotated *Coldsnap* FAQ, complete with la
 
 ### Snow and the Snow Mana Symbol
 
-> ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af126_forest.jpg)
+> ![](https://i.ormos.uk/59/99/5999694f9affcd61b531296d6cb12f8b6e5a3f6b1c0330984ac2a858424ee86f.jpg)
 >
 > The snow-covered supertype has been renamed "snow." All \_Ice Age\_ and \_Alliances\_ cards that used the term snow-covered are receiving updated wordings in Oracle.
 
@@ -105,7 +105,7 @@ Snow-covered land was one of the bizarre new things that debuted in *Ice Age* an
 > 
 > \* Effects that target nonbasic lands can't target basic snow lands.
 > 
-> ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af126_yeti.jpg)
+> ![](https://i.ormos.uk/e0/65/e065704d07da477d49135f1a7c42d2e3969087309cef912424dc44d4db1331c5.jpg)
 >
 > The \_Coldsnap\_ set features a new mana symbol. The snow mana symbol is denoted as {S} and resembles a snowflake. It is used only in abilities, not in cards' mana costs.
 > 
@@ -119,7 +119,7 @@ The snow mana symbol is my pick for the coolest new thing in the set. It functio
 
 ### Snow and the Snow Mana Symbol
 
-> ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af126_forest.jpg)
+> ![](https://i.ormos.uk/59/99/5999694f9affcd61b531296d6cb12f8b6e5a3f6b1c0330984ac2a858424ee86f.jpg)
 >
 > The snow-covered supertype has been renamed "snow." All \_Ice Age\_ and \_Alliances\_ cards that used the term snow-covered are receiving updated wordings in Oracle.
 
@@ -133,7 +133,7 @@ Snow-covered land was one of the bizarre new things that debuted in *Ice Age* an
 > 
 > \* Effects that target nonbasic lands can't target basic snow lands.
 > 
-> ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af126_yeti.jpg)
+> ![](https://i.ormos.uk/e0/65/e065704d07da477d49135f1a7c42d2e3969087309cef912424dc44d4db1331c5.jpg)
 >
 > The \_Coldsnap\_ set features a new mana symbol. The snow mana symbol is denoted as {S} and resembles a snowflake. It is used only in abilities, not in cards' mana costs.
 > 
@@ -151,7 +151,7 @@ The snow mana symbol is my pick for the coolest new thing in the set. It functio
 
 Cumulative upkeep was another *Ice Age* mechanic that we felt could be expanded upon.
 
-> ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af126_keeper.jpg)  
+> ![](https://i.ormos.uk/2d/fc/2dfc7571fddc1bbe8a1f7831cfe3e63ef9c05bb30c3bce69a5269995e148c032.jpg)  
 > *Previewed in Lotus Noir magazine*
 > 
 > Minor additions have been made to the rules for the cumulative upkeep ability in order to clarify how some \_Coldsnap\_ cards work. The official rules for the cumulative upkeep ability are as follows:
@@ -189,7 +189,7 @@ As I discussed last week, the recover mechanic is a nod to old “graveyard orde
 > 
 > 502.55. Recover
 > 
-> ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af126_resize.jpg)
+> ![](https://i.ormos.uk/88/6e/886e48a9335fc9ac8a010186dac3b521b484e17f961dac43d6b7a9897c63aee6.jpg)
 >
 > 502.55a Recover is a triggered ability that functions only while the card with recover is in a player's graveyard. "Recover \[cost\]" means "When a creature is put into your graveyard from play, you may pay \[cost\]. If you do, return this card from your graveyard to your hand. Otherwise, remove this card from the game."
 > 
@@ -203,7 +203,7 @@ As I discussed last week, the recover mechanic is a nod to old “graveyard orde
 
 Ripple is not a mechanic we have touched upon here at *magicthegathering.com*… yet. The ripple mechanic rewards you for having lots of copies of the same card in your deck—something that shouldn't be uncommon in the all-*Coldsnap* Limited format. And just about every ripple card is common… Gotta collect ‘em all!
 
-> ![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af126_flame.jpg)  
+> ![](https://i.ormos.uk/eb/30/eb30ed0f46fe2cf51e9153bffbcd1bffc6ca70b90e37d760aa3c33c1463afd89.jpg)  
 > *Previewed in InQuest magazine*
 > 
 > Ripple is a triggered ability of a spell that works when you play that spell.
@@ -228,7 +228,7 @@ It's possible to have some amazing turns when you ripple into ripple into ripple
 
 > A cycle of \_Coldsnap\_ cards let you remove two cards of a specific color in your hand from the game rather than pay their mana costs.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af126_2ri8zxwal134xevv.jpg)
+![](https://i.ormos.uk/03/9f/039f513c0a71573e9f0dd3de969b362d7f3fb826d28a508480988c8d032c43a9.jpg)
 
 Now *that's* a pitch spell!
 

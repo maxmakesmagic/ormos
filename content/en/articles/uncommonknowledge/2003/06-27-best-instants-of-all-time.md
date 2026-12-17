@@ -117,7 +117,7 @@ This *Invasion* split card gave creature decks a bit of utility. It could be use
 
 ### 9) Spite/Malice
 
-![Spite/Malice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spite%2FMalice)
+![Spite/Malice](https://i.ormos.uk/7c/c4/7cc4fd3333ecf87addced9dccd0565f5b860604c529fddea8472d95b7ad5eaf2.jpg)
 
 I've always really liked the flavor of this card. You can either use it to counter a non-creature spell, or kill the creature you couldn't counter. It's only drawback came from the mana costs on both sides of the card: you either got the [Hoodwink](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoodwink) of countermagic or an overcosted [Dark Banishing](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Banishing).
 
@@ -129,7 +129,7 @@ Back in the days when people used to run a ton of one toughness utility creature
 
 ### 7) Recoil
 
-![Recoil](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recoil)
+![Recoil](https://i.ormos.uk/c8/cc/c8cc9e7d8cb8bf7293ce9184e2ac04a7e55eb48c5b89cc40b76cd9c9b018d7bc.jpg)
 
 [Boomerang](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) without the card disadvantage. While [Recoil](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recoil) never lived up to its fullest potential, it saw quite a bit of play in the days of [Psychatog](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) decks. What's not to love when bounce meets discard?
 
@@ -159,7 +159,7 @@ White-blue went through a long period of doldrums, but [Absorb](https://web.arch
 
 ### 2) Terminate
 
-![Terminate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terminate)
+![Terminate](https://i.ormos.uk/ec/42/ec426d453decb43ca5e386bc1b10c0d9ef0114ee7f4ce43bc9a2429306bffcb5.jpg)
 
 Some say that [Swords to Plowshares](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) is the most efficient single-target creature kill spell in **Magic** history. If that's the case, then [Terminate](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminate) comes in second, with the ability to spot-kill any creature that isn't pro-red, pro-black or untargetable.
 
@@ -201,7 +201,7 @@ Stompy decks were running as few Forests as imaginable at one point, using [Land
 
 ### 6) Naturalize
 
-![Naturalize](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Naturalize)
+![Naturalize](https://i.ormos.uk/75/fe/75fe769346e233b72857b52a2af805f0fbe07b38ae7c574cee107410e3a42ff0.jpg)
 
 When Wizards tweaked the color wheel, they gave the ability to destroy artifacts and enchantments to green. This paved the way for a reprint of [Disenchant](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant) with a slightly different mana cost. And yay did the green mages rejoice, and boo did the white mages cry their sad little hearts out over [Demystify](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demystify).
 
@@ -243,7 +243,7 @@ While green's instants were all over the place, a lot of white's good instants a
 
 ### 10) Exile
 
-![Exile](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exile)
+![Exile](https://i.ormos.uk/3a/a4/3aa4eb202345c00de5bb6b244f81c3f004036cc3f9be21d2ec8b8d193fb80124.jpg)
 
 Removing non-white creatures from the game while gaining a bunch of life. That's [Exile](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exile) in a nutshell: good for scrubbing out [Sengir Vampire](https://web.archive.org/web/20030627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sengir%2BVampire), yet gentle enough to let lady [Serra Angel](https://web.archive.org/web/20030627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Serra%2BAngel) pass unharmed.
 
@@ -261,7 +261,7 @@ Keeping it real while letting that red player knows that he's gonna pay for that
 
 ### 7) Orim's Chant
 
-![Orim's Chant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orim%27s+Chant)
+![Orim's Chant](https://i.ormos.uk/39/df/39df0b1948489c7bf790d2bce95c6278317e33fc8bc907756c27874ee9852bd5.jpg)
 
 Your opponent can't play spells. Your opponent can't attack. That's [Orim's Chant](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orim%27s+Chant) in a nutshell: good for stopping an opponent in the middle of his combo while he has a bazillion mana floating and damned if he isn't going to take mana burn and die, but don't you just wish it was a cantrip?
 
@@ -285,13 +285,13 @@ Got less land than your opponent? Why not get yourself two of your own for the p
 
 ### 3) Enlightened Tutor
 
-![Enlightened Tutor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enlightened+Tutor)
+![Enlightened Tutor](https://i.ormos.uk/0a/77/0a7796bda8004b028d5a81b89994927fa784ddbed3c7e187277ce7f739821416.jpg)
 
 Want that [Oath of Druids](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids) or [Ensnaring Bridge](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) *now*? That's [Enlightened Tutor](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) in a nutshell: the best in searching out those game-winning enchantments and artifacts, but not the best at stopping the ones your opponent has.
 
 ### 2) Disenchant
 
-![Disenchant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disenchant)
+![Disenchant](https://i.ormos.uk/03/4c/034c19b9addc7146c66b9c079f199be7fd42623614cf7b0f8b3027ce4e3b07df.jpg)
 
 Look kids, it's [Naturalize](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) on the list twice! That's [Disenchant](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant) in a nutshell: it can kill virtually every problem card in virtually every format… except creatures.
 
@@ -321,13 +321,13 @@ Red's best instants "blow things up real good." Of all the lists, this one is th
 
 ### 8) Firestorm
 
-![Firestorm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firestorm)
+![Firestorm](https://i.ormos.uk/ba/97/ba975cffdc24ed6537e727e969ef2ad559c540874c01588d8cac80a0d2428e03.jpg)
 
 *"Hey look everyone! There's one for everybody!" –Ploob, goblin astronomer*
 
 ### 7) Shock
 
-![Shock](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)
+![Shock](https://i.ormos.uk/8b/4b/8b4b55e94cefebf222a9147effdcb9b0af7a1df25db9271dd48063dd42c63701.jpg)
 
 *This spell came as a shock to many.*
 
@@ -341,31 +341,31 @@ Red's best instants "blow things up real good." Of all the lists, this one is th
 
 ![Pyroblast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyroblast)
 
-![Red Elemental Blast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Red+Elemental+Blast)
+![Red Elemental Blast](https://i.ormos.uk/cf/7a/cf7af550165888d8c7a2a4366c096ebac29bf1516fb5acb287a8368fd5ddfaa7.jpg)
 
 *"Them Merfolk's good eatins'!" –Krikaloo, dwarven cook*
 
 ### 4) Urza's Rage
 
-![Urza's Rage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Rage)
+![Urza's Rage](https://i.ormos.uk/a6/01/a601e7a97324d83a9ec465b24b3bfd294f147b14347d68691eb80d21ade0046b.jpg)
 
 *"Hey Bob, do we have any **Battletech** artwork left?" –Anonymous*
 
 ### 3) Incinerate
 
-![Incinerate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)
+![Incinerate](https://i.ormos.uk/3e/6e/3e6e2f9ddaaa67aaff0a734bd9deb5af426c3a1502268ae32d6d68dcd4991c88.jpg)
 
 *Fahrenheit 451 for the body.*
 
 ### 2) Fireblast
 
-![Fireblast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireblast)
+![Fireblast](https://i.ormos.uk/26/f5/26f5d045ae87182a1c16b69a80422abb33e07938f430804657dd2f78260aaba0.jpg)
 
 *Kunzar was later found in a crater of decimated earth. His opponent wasn't as fortune.*
 
 ### 1) Lightning Bolt
 
-![Lightning Bolt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
+![Lightning Bolt](https://i.ormos.uk/8c/a8/8ca8d678d54ad0fa984afd93ad1ce4439d6a097f36050d57d38892e35add180d.jpg)
 
 *"Take three and call me in the morning" –Grokk, ogre shaman*
 
@@ -377,7 +377,7 @@ Long have players feared the black mage. He commands the powers of the instant l
 
 ### 10) Smother
 
-![Smother](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smother)
+![Smother](https://i.ormos.uk/73/73/73736a9c1336884ab913a4ecd82750f875f96f66e6a0be85cfa29412e43b1833.jpg)
 
 One of black's weaknesses is the inability to kill other black creatures. Smother removes this hindrance in exchange for the inability to kill late-game monsters. It matters not, for the ability to kill [Psychatog](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog) and [Wild Mongrel](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) alike puts [Smother](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) firmly in the top ten black instants of all time.
 
@@ -425,7 +425,7 @@ At first glance, [Terror](https://web.archive.org/web/20030627000000/https://gat
 
 ### 2) Vampiric Tutor
 
-![Vampiric Tutor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vampiric+Tutor)
+![Vampiric Tutor](https://i.ormos.uk/d4/29/d42901b391d1b76fcb695091b546de96207915eadc3dcee0534e61b5063df658.jpg)
 
 You lose two life, you don't get the card right away, and you garner card disadvantage. On the other hand, you get to play this at the end of your opponent's turn (so you might as well get the card immediately), and you can get literally any card in your deck on the spot. A mainstay of combo decks and mono-black decks from the old [Prosperity](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prosperity)-[Cadaverous Bloom](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaverous+Bloom) decks to the modern day [Aluren](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) contraptions, with "Cocoa Pebbles" in between.
 
@@ -445,35 +445,35 @@ Finishing off today's list, blue sits on top of the world as the best color of i
 
 ![Accumulated Knowledge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Accumulated+Knowledge)
 
-![Arcane Denial](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcane+Denial)
+![Arcane Denial](https://i.ormos.uk/88/f3/88f3033b3959f8eae15705560baa7f22e09965938a2f18fd08d0ff0e21e9d354.jpg)
 
 ![Boomerang](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boomerang)
 
-![Brainstorm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
+![Brainstorm](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)
 
-![Forbid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forbid)
+![Forbid](https://i.ormos.uk/b9/a8/b9a87e7ca985f8cf82684717b0e136cac69f0b89b08fc62364fe69486c36bf96.jpg)
 
 ![Force Spike](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+Spike)
 
-![Gush](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gush)
+![Gush](https://i.ormos.uk/67/36/67363fe16c04dd4f523859287404efb0ad5b980d615016666d6a0bf0423cbdee.jpg)
 
-![Impulse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impulse)
+![Impulse](https://i.ormos.uk/5d/69/5d6968aa043ffac3bf3ade494de6095671183eeee0c9c800ee6c7ce579e1c341.jpg)
 
 ![Intuition](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intuition)
 
-![Stifle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stifle)
+![Stifle](https://i.ormos.uk/4c/15/4c15f78b29b0c861e46d4aa270e6ad48d699bd5b649b6d98cfc4dcb4e784b2ea.jpg)
 
 If I didn't mention all of these, I'd get a lot of hate mail. Let's just move onto number nine, shall we?
 
 ### 9) Capsize
 
-![Capsize](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Capsize)
+![Capsize](https://i.ormos.uk/8d/a5/8da51858c5bc0f29fd479eb07d078226aa07b28940f5af9357f3b922a3bb9466.jpg)
 
 [Boomerang](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) with buyback spelled frustration for many an opponent who was left with no permanents in play. [Capsize](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Capsize) gave blue the ability to remove any threat from the board (temporarily in most cases) over and over again, as an instant. [Capsize](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Capsize) plus [Candelabra of Tawnos](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Candelabra+of+Tawnos) plus [Tolarian Academy](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy) also meant infinite mana.
 
 ### 8) Misdirection
 
-![Misdirection](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misdirection)
+![Misdirection](https://i.ormos.uk/72/54/72547e52dbb0bc7b69593b3515abfd11e9a1f25937ec650365973b02ef359ff1.jpg)
 
 The weaker of the two free counterspells on this list, [Misdirection](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misdirection) has seen more play in Type 1 than it ever did in Type 2, Block, or Extended. It gives a tapped out player the ability to win counter wars, to redirect an ill-timed card-drawing spell, and generally plays havoc with the targets on the board.
 
@@ -485,25 +485,25 @@ The kill card in many a combo deck, [Stroke of Genius](https://web.archive.org/w
 
 ### 6) Fact or Fiction
 
-![Fact or Fiction](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
+![Fact or Fiction](https://i.ormos.uk/1b/f3/1bf34a2b7d00ef76295cba66a44d68b2b58583f6ddaeb3c603d6a67fe38fee66.jpg)
 
 The only divvy card that ended up being worth the cardboard it was printed on, [Fact or Fiction](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) became the best card-drawing card printed since a certain one mana instant from Alpha. The ability to draw three cards as an instant for four mana (or at least the best one or two of five) coupled with a certain [Psychatog](https://web.archive.org/web/20030627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Psychatog) made for one frustrating experience for the unlucky opponent who had to make piles which often foretold doom.
 
 ### 5) Cunning Wish
 
-![Cunning Wish](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cunning+Wish)
+![Cunning Wish](https://i.ormos.uk/b2/a5/b2a57a434eedc1f8327146a2ee5cafe25dc912e1dcfb59106a23e50620914394.jpg)
 
 The wishes changed the way people played tournament **Magic** by making the sideboard an immediately accessible toolbox for the first game of a match. The best of them was [Cunning Wish](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) (followed closely by the sorceries [Burning Wish](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish) and [Living Wish](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Wish)), due to its nature as an instant. In response to anything that the opponent could play, the blue mage suddenly had not one, but fifteen different cards he could tutor for. Need that [Counterspell](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)? Just put one in the board and wish for it. Need to kill a creature? A single [Swords to Plowshares](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) in the sideboard will do. With [Mirari](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari), [Cunning Wish](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) could copy itself and get back another [Cunning Wish](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Wish) plus a sideboard card, leading many games to end in a fury of Elephant and Spirit tokens via [Mirari](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) and it's [Mirari's Wake](https://web.archive.org/web/20030627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mirari%2527s%2BWake).
 
 ### 4) Counterspell
 
-![Counterspell](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)
+![Counterspell](https://i.ormos.uk/be/e2/bee221747817537867b2c0273a776d682d82a6f07225ffe9b67fb36bcd98107b.jpg)
 
 Good old [Counterspell](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). For ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg), it stops anything in the game cold, give or take [Obliterate](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate), [Urza's Rage](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage), and a couple of other uncounterables. From the very beginning, players learned that an opponent with two islands untapped meant the threat of a [Counterspell](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) loomed overhead. And this finished only fourth on the blue instants list!
 
 ### 3) Mana Drain
 
-![Mana Drain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Drain)
+![Mana Drain](https://i.ormos.uk/7c/1f/7c1f2ee3b55541af5716e42e23fbc41210127e7ecacf43b03a6da8423a86da08.jpg)
 
 **Magic** has come a long way since [Mana Drain](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Drain) saw print. I mean, I can understand that somewhere, someone designed this card thinking that often you would add X mana to your pool and not be able to use it, with mana burn ensuing. In reality, a second- or third-turn [Mana Drain](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Drain) often fuelled [Mahamoti Djinn](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn), a huge [Braingeyser](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braingeyser), a game-ending [Mind Twist](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Twist), or any other number of ridiculously accelerated plays. Combine [Dark Ritual](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) and [Counterspell](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) into one card and you have this *Legends* powerhouse, which will be reprinted, and I paraphrase a quote, as soon as all of R&D dies in a fiery bus crash and Randy Buehler is left as the only man alive.
 
@@ -511,7 +511,7 @@ And I think even Randy's learned his lesson about blue.
 
 ### 2) Force of Will
 
-![Force of Will](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
+![Force of Will](https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg)
 
 The best countermagic of all time came out of *Alliances*. The biggest, and I mean biggest weakness of blue was being vulnerable while tapped out. A blue mage with no mana untapped was at the mercy of his opponent. That was it: feel free to [Armageddon](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)/[Channel](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel)-[Fireball](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)/whatever, and your opponent of the Islands couldn't do jack, diddly, or squat to stop you. [Force of Will](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) changed all this, giving blue a completely unfair defense. Sure, it cost them a card and a life point—but sometimes you just have to stop a spell right then and there. Now player didn't only fear a blue mage with two Islands untapped: they feared a blue mage with at least two cards in hand as well.
 

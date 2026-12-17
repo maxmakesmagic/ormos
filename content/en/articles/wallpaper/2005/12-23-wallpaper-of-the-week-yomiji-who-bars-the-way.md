@@ -64,7 +64,7 @@ render_recovery: []
 
 This week's desktop wallpaper is Hideaki Takamura's excellent piece, **[Yomiji, Who Bars the Way](https://web.archive.org/web/20051223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yomiji%2C+Who+Bars+the+Way)** from *Betrayers of Kamigawa*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_977_pic1_en.jpg)
+![](https://i.ormos.uk/fc/dc/fcdca09f6b4fba64a98df12348181811050c7adccd1e1db756f2eed13f06b983.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_YomijiWhoBarstheWay_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_YomijiWhoBarstheWay_1024x768.jpg)  

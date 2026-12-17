@@ -439,7 +439,7 @@ The set began with buyback as blue's main theme, which makes sense as the mechan
 
 The problem with the mechanic – at least as far as basing some kind of theme on it – is that multiple cards with the keyword don't really play well together. They all want all of your mana at any given time. Having many different ones in your hand may give your more options, but they don't combine in any kind of cool way. Additionally, if someone did manage to make a decent buyback deck in Limited, it usually bored opponents to death by repeating the same action turn after turn after turn.
 
-<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/general/Magic_the_gathering.jpg"></a></figure>
+<figure class="card-frame"><a><img src="https://i.ormos.uk/03/22/0322af926090e089da8cbdfcb3c42a301e4f1f627b5a6a80bd6b36c1e211de70.jpg"></a></figure>
 
 When buyback was moved to the back burner, an attempt was made to make blue the color that cared about "time" the most. Clockspinning is a good example of the kind of effect that came out of that movement (ironic that it is a buyback card), and at various points in the set's lifecycle there were five or six cards in blue that messed with time counters, suspended cards, parts of turns, and other time-related bits. Sadly, most of those cards were incredibly complicated and parasitic (like Jhoira's Timebug), and felt a little too forced. We kept a few gems, like the 'Spinning and Paradox Haze, but had to look elsewhere for blue's primary identity.
 

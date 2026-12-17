@@ -164,7 +164,7 @@ Examples:
 
 **Green Beatdown**  
 
-![Blanchwood Armor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blanchwood+Armor)
+![Blanchwood Armor](https://i.ormos.uk/d5/5c/d55ccb419f05aa74f07bc875117890a3c0e5bcefeb40d452b1441f5a13f9922c.jpg)
 
 *[Blanchwood Armor](https://web.archive.org/web/20050623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blanchwood+Armor)* - A unique archetype unto itself, the true Green Beatdown deck, recent to emerge, doesn't play cards like [Sensei's Divining Top](https://web.archive.org/web/20050623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) or [Kodama's Reach](https://web.archive.org/web/20050623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach)... It is built to punish its slow cousins that *do*. By putting [Blanchwood Armor](https://web.archive.org/web/20050623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blanchwood+Armor) on a creature with Forestwalk (such as [Jukai Messenger](https://web.archive.org/web/20050623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jukai+Messenger)) the true beatdown deck can win the game quickly, even if it seems to be falling behind against the opponent's [Plow Under](https://web.archive.org/web/20050623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Under)s.
 
@@ -176,7 +176,7 @@ Examples:
 
 **Rats**  
 
-![Skull Collector](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skull+Collector)
+![Skull Collector](https://i.ormos.uk/77/41/7741cf5676ebb73f2bc41a1e1cc89aa4316b5e268fd5b0d3f67edb984610a8bc.jpg)
 
 *[Skull Collector](https://web.archive.org/web/20050623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skull+Collector)* - [Skull Collector](https://web.archive.org/web/20050623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skull+Collector) is [Stampeding Serow](https://web.archive.org/web/20050623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Serow)'s peer in the Rats department. This Ogre Warrior has a nice body for its cost, and can help loop [Ravenous Rats](https://web.archive.org/web/20050623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats) and [Chittering Rats](https://web.archive.org/web/20050623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats) very quickly, and creates redundancy with the Rats deck's existing Ninjusu plan. Given the right setup and the right mana acceleration, a [Skull Collector](https://web.archive.org/web/20050623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skull+Collector)/[Chittering Rats](https://web.archive.org/web/20050623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats) combination can completely lock an opponent out of the game as early as turn three or four.
 

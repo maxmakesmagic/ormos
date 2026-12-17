@@ -106,7 +106,7 @@ We all play differently, and so we'll all build our new team decks differently, 
 
 The other "commandments" tend to link back to this first one. It's pretty darn important.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa101_pic1_en.jpg)
+![](https://i.ormos.uk/d8/0a/d80a2939e9fbabd34353aecbdd05660fbf09a71bb7ffd52eb64762e2445bb856.jpg)
 
 **2) Thou shalt scan every card in your deck for team-unfriendliness.** Team-unfriendliness, you ask? What's that? Think of global impacts. The classic is [Wrath of God](https://web.archive.org/web/20031209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God); but every color and card type has several examples of cards that your teammates may not be thrilled to see: [Tranquility](https://web.archive.org/web/20031209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tranquility), [Crater Hellion](https://web.archive.org/web/20031209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater+Hellion), [Evacuation](https://web.archive.org/web/20031209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evacuation), [Noxious Ghoul](https://web.archive.org/web/20031209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noxious+Ghoul), and so on. It's not that you can *never* play these cards in team. But you have to be super-careful. Like me.
 
@@ -118,7 +118,7 @@ The other emperor is taking a tea break, but taps out to counter one of my teamm
 
 Todd turns fairly white when he sees my spell, but there's nothing he or anyone else can do. He loses his elves. The controller of the angel peers over and says, "how many swamps ya got?"
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa101_pic2_en.jpg)
+![](https://i.ormos.uk/e4/4e/e44e5de9258b16e86dcb8f4f77fbaec9da5b11153e1e2ee44d31530b52d4c2c7.jpg)
 
 We interrupt this story to bring you an advertisement for *Onslaught's* common cycling lands. Cycling lands, when you want all the advantages of basic lands and card drawing, with none of the disadvantages! Okay, technically, they're not actually basic lands – a [Barren Moor](https://web.archive.org/web/20031209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Moor) isn't really a swamp, for example – but when on earth is that gonna hurt you, huh? I mean, what kind of ass can't tell a swamp from a [Barren Moor](https://web.archive.org/web/20031209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Moor), when it becomes important?
 

@@ -235,7 +235,7 @@ Ravitz was featured in my column last week for winning his first individual Pro 
 
 **Remie**: In Team Sealed we do not have a set strategy. You just look at the card pool and build the best decks. We always try and build three decks that all have a good way to win themselves. We never sacrifice a deck or make one deck super good and the rest worse. Three equal decks. You can't go into Sealed Deck building with set preferences, that's ridiculous.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptsea04/blog20.jpg"><br><i>Josh Ravitz (center) as part of The Max Fischer Players in Seattle.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/7f/34/7f3487fddd4444ae4030fe7efb913777b501b93a939952c5d781b1e02b16846c.jpg"><br><i>Josh Ravitz (center) as part of The Max Fischer Players in Seattle.</i></td></tr></tbody></table>
 
 **Ravitz**: As I am trying to remember my previous Team Pro Tour experiences one thing certainly stands out...The nature of removal in the *Mirrodin* Block was such that most colors had access to the equivalent of creature removal, since creatures were generally artifacts, and thus you could get away with white-green equipment decks or white-blue flying decks -- decks that could not exist without some kind of removal (Stasis Cocoon, Altar's Light, Arrest and Blinding Beam). So the uniqueness of the format and the fact that all colors could generally find an answer for creatures (a rarity) definitely had a lot to do with the way decks were built or even considered.
 

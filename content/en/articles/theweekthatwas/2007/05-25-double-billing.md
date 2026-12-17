@@ -87,7 +87,7 @@ render_recovery:
 ---
 Last weekend was an event coverage double bill with two Grand Prix tournaments taking place on two different continents. The first was in Europe, featuring the identical Block Constructed format to the one that was used at Pro Tour–Yokohama. While Block is going to be the format for the upcoming PTQ season, [Grand Prix–Strasbourg](https://web.archive.org/web/20070525000000/https://magic.wizards.com/en/events/coverage/saitou-seizes-strasbourg) had little bearing on the qualifiers since we won't know what the impact of having *Future Sight* grafted onto the format will be until the bandages are unwrapped on the PTQ Top 8 decklist page in several weeks. 
 
-![Flash](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flash)
+![Flash](https://i.ormos.uk/68/c9/68c9b6cece0766d4758858883b46de41380754254ecef18b48a3c8bfc492e665.jpg)
 
 The second event took place in North America and featured the rarely-used-in-high-level-play Legacy format, which just happens to be my focus for this week. You could argue that going back and looking at the results from the Legacy event is even less relevant than discussing lame-duck Constructed results that will at the very least provide a foundation for the incoming format—especially when you consider how much has already been written about Legacy over the past few weeks. Still I find myself looking through the Top 8 decks from [Grand Prix–Columbus](https://web.archive.org/web/20070525000000/https://magic.wizards.com/en/events/coverage/hulk-flash-smashes-columbus) and marveling at how so many different players could look at a format with a clear best deck and arrive at radically different deck decisions.
 

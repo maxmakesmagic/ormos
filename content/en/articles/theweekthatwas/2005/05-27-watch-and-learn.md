@@ -109,7 +109,7 @@ Like many of you, I have been watching Invitational replays over the past week. 
 
 ### IPA Draft
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/mi05/canalinuijten.jpg)*Canali and Nuijten showed their relative inexperience during the IPA Draft.Invasion/Planeshift/Apocalypse* was the first format which did not bode well for Julien Nuijten or Pierre Canali, both of whom had never drafted the format before. Their inexperience was Remie's good fortune though, as he fed by the two players in two-thirds of the packs. Not surprisingly, Jeroen was one of three players to run the table in IPA.
+![](https://i.ormos.uk/6d/9f/6d9f204c5b6caa876a45c3b7adea76b5ec94cdb68b8c98fc17e9a2c80c28a4b5.jpg)*Canali and Nuijten showed their relative inexperience during the IPA Draft.Invasion/Planeshift/Apocalypse* was the first format which did not bode well for Julien Nuijten or Pierre Canali, both of whom had never drafted the format before. Their inexperience was Remie's good fortune though, as he fed by the two players in two-thirds of the packs. Not surprisingly, Jeroen was one of three players to run the table in IPA.
 
 The highlight of Jeroen's draft saw Remie (one of the players most associated with Rock decks in recent memory) opening Rock fixture [Spiritmonger](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiritmonger) on command in the final pack. Even before landing the black-green behemoth, Remie's deck was rock solid thanks to cards like [Trench Wurm](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trench+Wurm), [Urborg Drake](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg+Drake), and [Hypnotic Cloud](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Cloud) winding their way to him late in the first pack despite almost no other playables as the packs passed through Canali's and Nuijten's virtual hands.
 
@@ -129,7 +129,7 @@ Olivier Ruel was sporting the Treva colors combining the green-white goodness of
 
  
 
-![Dead Ringers](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dead+Ringers)
+![Dead Ringers](https://i.ormos.uk/ba/c5/bac57332b45b28ebcb3e4a0e0cc7c8d2fc00891b92bbdf502bd49b918c30d072.jpg)
 
 Should you find yourself qualified for the next round of IPA events, any of the matches involving these three players would make excellent primers on the format. But if you really want to learn something, you should watch Carlos Romao's matches as object lessons. Carlos spent all three rounds fumbling with [Dead Ringers](https://web.archive.org/web/20050527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dead+Ringers) and it seemed that every time he cast the potentially devastating spell, he would lose the game.
 

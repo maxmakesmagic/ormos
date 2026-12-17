@@ -67,4 +67,4 @@ As you know, the amazing token-generating machine **[Verdant Force](https://web.
 
 Here's a sneak peek at the art of the new token art for the Saprolings it pumps out.
 
-<table><tbody><tr><td><div><div><img alt="Verdant Force" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Verdant+Force"></div></div></td>&#10;					<td></td>&#10;					<td><p><img alt="Saproling token art by Cyril Van Der Haegen" src="https://i.ormos.uk/d2/d0/d2d069d6d3ef40926bfafb9bc0548edfe013505017cd3c8bede0f9bc2e5765e2.jpg"><br><i>Saproling token art by Cyril Van Der Haegen</i>&#10;						</p>&#10;					</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Verdant Force" src="https://i.ormos.uk/45/e6/45e692ab90fb47132781cf3e176b4fbbab2f29cd1e99d845932d70a5a5b29a6f.jpg"></div></div></td>&#10;					<td></td>&#10;					<td><p><img alt="Saproling token art by Cyril Van Der Haegen" src="https://i.ormos.uk/d2/d0/d2d069d6d3ef40926bfafb9bc0548edfe013505017cd3c8bede0f9bc2e5765e2.jpg"><br><i>Saproling token art by Cyril Van Der Haegen</i>&#10;						</p>&#10;					</td>&#10;				</tr></tbody></table>

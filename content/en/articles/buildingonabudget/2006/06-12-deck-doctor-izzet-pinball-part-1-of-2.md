@@ -236,7 +236,7 @@ Even though I'm undefeated at this point, a lot of it is dumb luck – my first 
 
 **Game #3: \*Name Withheld\* (Fully Powered [Tooth and Nail](https://web.archive.org/web/20060612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail))**
 
-![Tooth and Nail](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tooth+and+Nail)*Warning: Playing Pro Tour and Grand Prix Top 8 decks in the Casual Room may cause pain and suffering.*
+![Tooth and Nail](https://i.ormos.uk/35/00/3500d372a667565b86d9cca1215bf0493eb404a7334f7a21a97f2e78c97890ea.jpg)*Warning: Playing Pro Tour and Grand Prix Top 8 decks in the Casual Room may cause pain and suffering.*
 
 I ended up getting crushed this game, as my opponent had the multiple-Pro Tour and Grand Prix Top 8 deck known as [Tooth and Nail](/en/articles/event-coverage/2005/12-18-decklists-the-top-8-decks). Trouble is, my playtesting is done in the casual decks room, and here I am facing down a deck that's won hundreds of thousands of dollars worth of prizes worldwide over the past three years.
 

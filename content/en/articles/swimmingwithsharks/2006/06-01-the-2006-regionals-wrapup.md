@@ -376,7 +376,7 @@ The first really interesting new archetype is U/G/W control. Enabled by the *Dis
 </div>
 </section>
 
-![Dovescape](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dovescape)
+![Dovescape](https://i.ormos.uk/41/55/415541bfa2f5bc4e66ac441565d27c39c1e170e8a490a6be2177c53d2f1ff76b.jpg)
 
 As you can see, this version of U/G/W is basically an updated Ghazi-Glare deck with a Blue splash. The value of Blue comes in two major flavors: 1) [Grand Arbiter Augustin IV](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Arbiter+Augustin+IV), and 2) [Supply // Demand](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supply+%2F%2F+Demand). [Grand Arbiter Augustin IV](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grand+Arbiter+Augustin+IV) is just stupid... I'm not going to get into all the ways you might wreck someone by playing him on turn 3 because I'm sure you already keep the proprietors of the local cafe or perhaps Denny's up all night, chatting with your friends talking about how badly you might wreck your friend absent from the said culinary sleepover with the mighty Grand Arbiter ("His Signets will cost three! Can you believe it?"). Instead I am going to talk about [Supply // Demand](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supply+%2F%2F+Demand) economics, and why this card is so powerful in a deck like Nick's.
 
@@ -605,7 +605,7 @@ Shane Mason is a man after my own heart. He played a (nearly) 20/20/20 split of 
 </div>
 </section>
 
-![Rakdos Augermage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Augermage)
+![Rakdos Augermage](https://i.ormos.uk/3d/7a/3d7a8b773558c89d9553fb63b4e23f13c059669b287f313f8c26bc1be8a90bf2.jpg)
 
 Unlike Mason, Zack Wolff was actually lucky enough to qualify for Nationals with his own version of the B/R/W. Instead of playing a Boros deck with a tiny Black splash, Wolf had a Black deck - an Orzhov almost - that touched for [Lightning Helix](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) and [Rise // Fall](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+%2F%2F+Fall)! Between the three colors, these decks almost become hybrids of olde tyme Sligh and Suicide attack decks... Notice how they can play the best beatdown and burn cards, and/or play crazy amounts of disruption. Mason's deck has a Boros Deck Wins-like burn suite, but also has a good bit of enchantment removal and sideboards [Castigate](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Castigate). Wolff on the other hand keeps the [Lightning Helix](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)es but goes crazy on Terry Soh and other disruptive elements... The "suicide" bit comes from their land bases, which would make even the [Flesh Reaver](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh+Reaver)s and [Carnophage](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnophage)s of late 1999 cringe.
 

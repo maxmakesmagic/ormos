@@ -91,7 +91,7 @@ Charge it! No, I am not talking about credit cards, I am talking about charge co
 
 Come forth cool decks! Fear not the Ravager!
 
-![Thunderstaff](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thunderstaff)
+![Thunderstaff](https://i.ormos.uk/d1/0f/d10f4a6d7d90a6de08eaaeb28112b417030370896b38b2456658f9de9190cbce.jpg)
 
 This deck takes advantage of the awesome power of [Thunderstaff](https://web.archive.org/web/20050304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderstaff) with [Sculpting Steel](https://web.archive.org/web/20050304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sculpting+Steel). [Thunderstaff](https://web.archive.org/web/20050304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderstaff) is simply an awesome card that never got the credit it was due. While one [Thunderstaff](https://web.archive.org/web/20050304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderstaff) doesn't shut anyone down (although it's still powerful), playing a second or copying it with [Sculpting Steel](https://web.archive.org/web/20050304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sculpting+Steel) really hurts most creature decks, slowing them to a crawl. This extra time allows you to win in any cool ways you prefer!
 

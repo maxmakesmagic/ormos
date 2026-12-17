@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper, heading back into past sets for a bit, is rk post's **[Jeska, Warrior Adept](https://web.archive.org/web/20041105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeska%2C+Warrior+Adept)** from the *Judgment* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_686_pic1_en.jpg)
+![](https://i.ormos.uk/a9/0c/a90c423dec05cd2d82992c3f9faeee45008d69c6086d60712ceada157cd01ecf.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_JeskaWarriorAdept_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_JeskaWarriorAdept_1024x768.jpg)  

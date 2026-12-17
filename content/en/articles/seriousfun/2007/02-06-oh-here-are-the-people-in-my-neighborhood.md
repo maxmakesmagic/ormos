@@ -355,7 +355,7 @@ The nature of tribal is, well, creepy. Because it’s the death by a thousand cu
 
 Is a Deftblade Elite and a Catapult Squad too much to handle? Well, it’s certainly a *threat*, but by then there are other problems on the board. You’ve gotta handle the dude who just plopped down that Morphling. 
 
-![Deftblade Elite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deftblade+Elite)
+![Deftblade Elite](https://i.ormos.uk/7b/d4/7bd42d2c978704b7ae9272e496da97f610b627f79bb590e76f24b354f3b8fb64.jpg)
 
 Well, what about a Deftblade Elite and a Catapult Squad and a Bonesplitter and a Signet and a couple of other soldiers and, oh, Armageddon?
 

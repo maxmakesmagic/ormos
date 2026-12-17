@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Before I get into the meat of this article, I want to welcome John Carter to the *Magic* team. You'd never know it by reading [his Saturday School columns](https://web.archive.org/web/20030903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive), but John was hired by Wizards of the Coast to replace Paul Barclay as the *Magic* Rules Manager. John moved into his new desk this past Monday.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/authorpics/authorpic_johncarter.jpg)
+![](https://i.ormos.uk/2e/da/2eda7544b1dd8fea37d3f3b9d899bdb42260a3858109725b7ed7493f32208b3f.jpg)
 
 Carter, 29, has been a level 3 judge for almost five years, and has certified hundreds of judges during that time; the Mid-Atlantic region is populated almost exclusively with judges that John has trained. He worked on the infamous “Delphi” judge tests, and was on the governing body for the “5-color” format prior to being hired. He gave up an IT career to come work for us, and we're delighted to have him.
 
@@ -105,7 +105,7 @@ As for Prismatic, we got rid of [Sundering Titan](https://web.archive.org/web/20
 
 **Extended**
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Metalworker)](https://web.archive.org/web/20030903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker)
+[![](https://i.ormos.uk/c3/78/c378cacc1ace4ab2c2259400514c029d349d83ff617a13d1e3fefe047ebe2738.jpg)](https://web.archive.org/web/20030903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker)
 
 The following cards are now banned in Extended:
 
@@ -120,7 +120,7 @@ We discussed separating the “paper” Extended banned list form the Online Ext
 
 **Vintage**
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af30_picmain_en.jpg)  
+![](https://i.ormos.uk/52/1b/521b716500f42fb02aa33a6e85a0f867b46a7b026a143dc7b8793d47e935ef84.jpg)  
 *Welcome back!*
 
 Yes, we're going to call it “Vintage” from now on.
@@ -213,7 +213,7 @@ The full banned list for “Type 1.5”:
 
 **What's on there:**
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af30_pic1_en.jpg)
+![](https://i.ormos.uk/58/b5/58b5743c0d2d5e86d3ce8ca0b719bdee14928327e066d370a4229de124514a92.jpg)
 
 **Ante cards and dexterity cards**: These two categories include cards like [Contract from Below](https://web.archive.org/web/20030903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contract+from+Below) and [Chaos Orb](https://web.archive.org/web/20030903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Orb). It is generally accepted that cards such as these have no place in tournament *Magic*.
 
@@ -225,7 +225,7 @@ The full banned list for “Type 1.5”:
 
 **What's not on there:**
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af30_pic2_en.jpg)
+![](https://i.ormos.uk/ed/87/ed874664de3bac090e99089396d7feb2c56a74b193f7718d02f41023f1aefb9b.jpg)
 
 **The second-tier fast mana cards**: We left off cards like [Ancient Tomb](https://web.archive.org/web/20030903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Tomb), [Dark Ritual](https://web.archive.org/web/20030903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual), [Mox Diamond](https://web.archive.org/web/20030903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Diamond), and [Lotus Petal](https://web.archive.org/web/20030903000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Petal) to give aggressive creature and combo decks the tools they'd need to battle control. Time will tell if this is too much fast mana, but it is a good place to start.
 

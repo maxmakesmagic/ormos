@@ -106,11 +106,11 @@ Today we take a look at a few art descriptions of *Lorwyn* cards. But like [last
 
 Card A | Card B | Card C | Card D | Card E
 
-![Mistbind Clique](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistbind+Clique)
+![Mistbind Clique](https://i.ormos.uk/d7/d9/d7d915fa9b8f6bd09dc68e7725c600305c83e40f9f19fe4a689282013506aa79.jpg)
 
 ![Pollen Lullaby](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pollen+Lullaby)
 
-![Brion Stoutarm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brion+Stoutarm)
+![Brion Stoutarm](https://i.ormos.uk/21/90/21904926fc1116ab0bc20bcabd274d64f54467f30c5697660eb2ac3524f34de4.jpg)
 
 ![Deeptread Merrow](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deeptread+Merrow)
 

@@ -80,7 +80,7 @@ Bob Maher - One of the best players even in this distinguished group, Maher’s 
 
 Gabriel Nassif - This French player skyrocketed onto the **Magic** tournament scene just a couple of years ago, but he has been a force to contend with ever since. Nassif earned the coveted Player of the Year title last year and is already having a great season as a member of the winning team Nova at PT Atlanta a few months ago.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpbru04/sf2_2.jpg)
+![](https://i.ormos.uk/56/6e/566e1f486b4d0cd82b06d61c984e65f3710c5743051f5fa6cfebbd48c6490796.jpg)
 
 Julien Nuijten - This young Dutch player took home the World Championship title last year.
 

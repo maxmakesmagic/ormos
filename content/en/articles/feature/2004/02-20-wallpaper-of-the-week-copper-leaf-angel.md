@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Christopher Moeller's **[Copper-Leaf Angel](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper-Leaf+Angel)** from *Prophecy*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_507_pic1_en.jpg)
+![](https://i.ormos.uk/65/46/6546ff59af1f6e8644e21b144a176765421cb9e48cdfaca27d1ea53e06677cf0.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_CopperLeafAngel_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_CopperLeafAngel_1024x768.jpg)  

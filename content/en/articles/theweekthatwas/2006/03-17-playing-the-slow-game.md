@@ -98,7 +98,7 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-![](http://media.wizards.com/legacy/sideboard/images/usnat02/993.jpg)
+![](https://i.ormos.uk/37/2a/372a3a072046758f06000cbea5a0ecc1d1e63428e0565076f1a34fdd4e3fc8f6.jpg)
 
 I got somewhat lucky with this whole “Swap Week” thing. Other writers were forced to dive headfirst into very uncomfortable territory, but my opposite—Brian David-Marshall—writes about the goings-on in the world of Organized Play. I know that stuff! I was a regular event coverage man back in the day, just as BDM is now, jetting around the globe to bring news to you, the online reader. Now that I am the proud owner of a Small ChildTM, I've cut way back on my traveling, limiting myself to big events that have some higher-than-usual significance to R&D. Fate would have it that the last two Pro Tour stops—Worlds in Japan and the Standard event in Honolulu—were ones that I attended, so I'm more in touch with the sights and sounds of OP for this theme week than I was at any time in the previous year.
 
@@ -510,7 +510,7 @@ I talked with Norway's Nikolas Nygaard and reigning Rookie of the Year Pierre Ca
 
 **AF**: Who designed the deck you played?
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wildfire)](https://web.archive.org/web/20060317000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire)
+[![](https://i.ormos.uk/3b/66/3b66b0ace65f13b799af6b277178ffbbe3a4035cb53f5466e742313c5208b3a7.jpg)](https://web.archive.org/web/20060317000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire)
 
 **NN**: The deck first appeared in front of my eyes during Worlds 2005 where a bunch of Punisher guys played it (most notably Anton Jonsson). The deck was afterwards popularized through **Magic* Online*, where a friend gave me his modified list. I played a lot with it and modified his list a little more to suit personal preferences and the metagame I was expecting at the PT.
 
@@ -586,7 +586,7 @@ It looks like both decks are built to demolish other control decks and have to w
 
 ### They Might Be Giants
 
-[![](http://media.wizards.com/legacy/magic/images/tournamentcenter/champs06.jpg)](https://web.archive.org/web/20060317000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/champs)
+[![](https://i.ormos.uk/c3/0a/c30a22f69949d166a96cce84a73dab6a2b8c90abb3bf6a19ba852f7bc7090bf9.jpg)](https://web.archive.org/web/20060317000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/champs)
 
 Tomorrow is the date for Two-Headed Giant Limited Champs. Many players, both Pro and casual, have claimed the format to be one of the most fun they've ever played. I tip my hat to former Rules Manager John Carter on this one; his stay with the company wasn't a particularly long one, but if this format is his legacy, then he certainly has made a lasting impression on the game.
 
@@ -606,7 +606,7 @@ I'll be at the Pittsburgh event cheering on my brother Neil and my longtime frie
 
 That's it for me. Tune in next week when the normal guy who writes this thing is back, and I can crawl back up into the Ivory Tower of R&D.
 
-[![](http://media.wizards.com/legacy/magic/images/tournamentcenter/2006/invitational/button.jpg)](https://web.archive.org/web/20060317000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/mi06/voting)
+[![](https://i.ormos.uk/a2/e5/a2e53da047ea888488898b79b97d67488dbb25aa8999629bbe0c2030220a6d5d.jpg)](https://web.archive.org/web/20060317000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/mi06/voting)
 
 ### Invitational Update
 

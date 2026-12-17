@@ -78,7 +78,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![Yawgmoth's Will](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yawgmoth%27s+Will)*One of **Magic's** strongest cards, ever.*
+![Yawgmoth's Will](https://i.ormos.uk/96/cd/96cd3b02dc70b36df37841b6bffec0ae3c7ba134fee7f35b9b74dc91265ef0e0.jpg)*One of **Magic's** strongest cards, ever.*
 
 One of my all-time favorite cards on the entire planet was [Yawgmoth's Will](https://web.archive.org/web/20040825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Will). I still remember sitting in the New York City offices of classic **Magic** website [The Dojo](http://web.archive.org/web/19991122012315/http://thedojo.com/) working on Yawgmoth's Will decks. One of my best creations I handed to Dojo big-man Rob Hahn to play online at the end of the workday. I remember him cackling with glee as I left, and when I returned for work the next morning he was still there playing the deck, eventually winning the tourney. I gave the deck to some friends on one of **Magic's** classic old teams of the time The Mogg Squad (which included our esteemed content manager Scott Johns), and two players (Jakub Slemr and Gary Wise) took it into the [Top 8 of Worlds that year](https://web.archive.org/web/20040825000000/http://archive.wizards.com/sideboard/article.asp?x=WORLDS99/top8_std).
 

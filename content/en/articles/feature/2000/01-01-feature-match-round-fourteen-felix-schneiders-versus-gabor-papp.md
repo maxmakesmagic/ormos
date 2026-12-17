@@ -184,7 +184,7 @@ The players spent a long time thinking about whether to draw or not, but Gabor w
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/901.jpg)
+![](https://i.ormos.uk/a9/33/a933989d9c84eb2c6ca1e86974bbb6d173f4dfe1e9b30e8483d68cfc5e06930e.jpg)
 
 Papp decided to keep a questionable hand in the first game, with only a Swamp and a Plains for mana, but fortunately for him, his first draw was a Forest, allowing him to cast Lay of the Land and fetch an Island.
 
@@ -202,7 +202,7 @@ Felix Schneiders 1 - Gabor Papp 0
 
 ### Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/900.jpg)
+![](https://i.ormos.uk/53/93/5393a39ceb3d5b4031b26a36c1a4921a860a469770c4ca02df950dcf82113958.jpg)
 
 Papp wasn't satisfied with his opening draw and mulliganned at the start of Game Two. His second draw was little better as it didn't have a Forest, and he missed his third land drop. Schneiders sensed victory and went on the attack playing a 2/3 Emblazoned Golem on his third turn.
 

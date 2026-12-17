@@ -59,11 +59,11 @@ Take a look at some of white's most destructive board-sweepers through the ages 
 
 ![wrath of god](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=wrath+of+god)
 
-![Armageddon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armageddon)
+![Armageddon](https://i.ormos.uk/99/48/9948575d3a03b391e675bc1395aec70777e19c5d00f4bcbaf09ef69959901db8.jpg)
 
 Alpha's first board sweepers were [Armageddon](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon), [Wrath of God](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), and Balance, establishing white's unique mastery over the type line. [Armageddon](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon) and [Balance](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance) dropped out of the Core Set long ago, but [Wrath of God](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) has stuck around.
 
-![Balance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balance)
+![Balance](https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg)
 
 ![Restore Balance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Restore+Balance)
 
@@ -81,6 +81,6 @@ The power of [Balance](https://web.archive.org/web/20070627000000/https://gather
 
 [Purify](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purify), in the set right after [Catastrophe](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catastrophe), plugged the "holes" that [Catastrophe](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catastrophe) missed. [Purify](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purify) proves a board sweeper for artifacts and enchantments, all the permanent types (at the time) that [Catastrophe](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Catastrophe) couldn't hit.
 
-![Akroma's Vengeance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%27s+Vengeance)
+![Akroma's Vengeance](https://i.ormos.uk/f8/d4/f8d4fa6c45455c9cd497152c1efd22b8f14e509f58bceb07e64ebeef410cae27.jpg)
 
 Not to be outdone by an artifact, white's [Akroma's Vengeance](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Vengeance) replicated the power of [Nevinyrral's Disk](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk) by destroying every type (at the time) of permanent besides lands. If that wasn't enough, it even had cycling in case the white mage wasn't in the mood to judge the entire board unworthy of existence. This pattern of "blow up everything except \[some category\]" formula has produced many other cards-see [Soulscour](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulscour), [Winds of Rath](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winds+of+Rath), and *Ravnica*'s [Hour of Reckoning](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Reckoning).

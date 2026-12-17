@@ -81,4 +81,4 @@ Here is a large version of the final piece.
 
 Finally, here is the card as it appears in the set.
 
-![Kamahl, Fist of Krosa](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kamahl%2C+Fist+of+Krosa)
+![Kamahl, Fist of Krosa](https://i.ormos.uk/60/93/60934170c6b82d27d05772c7a5c19ee12648d70d6a50f5e1c3013f521128e987.jpg)

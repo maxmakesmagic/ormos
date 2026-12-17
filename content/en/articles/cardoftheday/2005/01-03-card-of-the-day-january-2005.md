@@ -99,7 +99,7 @@ render_recovery: []
 
 #### Mirror Gallery
 
-*Betrayers of Kamigawa* rare. Four different designers submitted ideas similar to this for the Kamigawa block. The one that made it into the development file was originally a land that had no drawback and also tapped for a colorless mana. Needless to say this turned out to be just a little too good. It was then changed to an artifact costing ![2 Mana](https://magic.wizards.com/images/Symbols/Symbol_2_mana.gif), but even that proved to be problematic. 
+*Betrayers of Kamigawa* rare. Four different designers submitted ideas similar to this for the Kamigawa block. The one that made it into the development file was originally a land that had no drawback and also tapped for a colorless mana. Needless to say this turned out to be just a little too good. It was then changed to an artifact costing ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif), but even that proved to be problematic. 
 
 **Card of the Day - vendredi 21 janvier 2005**
 
@@ -123,7 +123,7 @@ render_recovery: []
 
 #### Mistform Ultimus
 
-*Legions* rare. During the design of *Legions* there was one mistform creature that became all creature types for ![1 Mana](https://magic.wizards.com/images/Symbols/Symbol_1_mana.gif). The result turned out to be so interesting that the ability was instead set to be always active, with no cost. 
+*Legions* rare. During the design of *Legions* there was one mistform creature that became all creature types for ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif). The result turned out to be so interesting that the ability was instead set to be always active, with no cost. 
 
 **Card of the Day - mardi 18 janvier 2005**
 

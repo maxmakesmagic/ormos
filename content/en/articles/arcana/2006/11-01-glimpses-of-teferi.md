@@ -106,7 +106,7 @@ Teferi “washes out” some kavu. See him in the background on the left?
 
 Reveal answer
 
-![Confiscate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Confiscate)
+![Confiscate](https://i.ormos.uk/f0/44/f044dcd56c0ee66e86cb4f6e2fbbd8b435bc650dea50de0135b721b77c50a25b.jpg)
 
 Teferi at age 10! Teferi’s the mischievous student on the left, getting reprimanded by his teacher. He was always a plucky lad.
 

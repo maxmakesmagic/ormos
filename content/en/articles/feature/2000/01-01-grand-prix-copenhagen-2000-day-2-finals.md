@@ -61,4 +61,4 @@ archive_source:
   sha256: e80411e54872bfbf72cadb4efe41483454400b88bac523fd87da9c14a3723d1b
 render_recovery: []
 ---
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/finals.gif"><br>&#10;			Daniel O'Mahoney Schwartz vs.<br>&#10;			Niels Jensen</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/bd/bf/bdbfd12637718d666399ce905f8b7776811f01829d127f76d5b45c421decfe30.gif"><br>&#10;			Daniel O'Mahoney Schwartz vs.<br>&#10;			Niels Jensen</td>&#10;		</tr></tbody></table>

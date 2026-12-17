@@ -67,20 +67,20 @@ Here are some *Tenth* cards that depict spellcasters in the way that nails the l
 
 ![Holy Day](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Holy+Day)
 
-![Story Circle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Story+Circle)
+![Story Circle](https://i.ormos.uk/77/e1/77e18d1617c652f39e64b359a34445a1c73e087d2fc71c7ebf051f6db6d1e79a.jpg)
 
-![Arcanis the Omnipotent](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcanis+the+Omnipotent)
+![Arcanis the Omnipotent](https://i.ormos.uk/b0/48/b048385549af936ba517da751c86680b6e9a6d27512c8f637b1846cc31ea3693.jpg)
 
-![Telling Time](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Telling+Time)
+![Telling Time](https://i.ormos.uk/f8/97/f897e48a0b4257409e1999d969ae8613acbc2011ff8a58923454f88fc05f2d82.jpg)
 
-![Doomed Necromancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doomed+Necromancer)
+![Doomed Necromancer](https://i.ormos.uk/69/20/6920a0d8e38a98d1c4b61d304c94fd4c9ec0374cd619d49c13985425296ffb3f.jpg)
 
-![Blaze](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blaze)
+![Blaze](https://i.ormos.uk/c5/3d/c53d8cea587a60ab87f1aa959aa35c24d5bdc769a2c06dc2540f3fc07414fa54.jpg)
 
 ![Cone of Flame](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cone+of+Flame)
 
-![Prodigal Pyromancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prodigal+Pyromancer)
+![Prodigal Pyromancer](https://i.ormos.uk/71/b3/71b3995e8dfe9edeacc4ee787fbcde8a0eb9d02447172566991de58967e8a024.jpg)
 
 ![Might of Oaks](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Might+of+Oaks)
 
-![Viridian Shaman](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Viridian+Shaman)
+![Viridian Shaman](https://i.ormos.uk/39/4f/394fa6b9a9fc658c2354b1f8392b4bd9b828c3a2f41b021568efbbc0eeb063f1.jpg)

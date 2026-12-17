@@ -145,7 +145,7 @@ So we got back from the Pro Tour, and I was called to the office of the man in c
 
 What? What! Two weeks? Oh yes, they had already presold the product, and to get it out on schedule they had to book the dubbing time (industry speak for the official copying and making of the individual video cassettes). That left us two weeks to edit it. They had graciously booked me two weeks of editing time. One more thing – In order to sell it they had to have a running time. They had decided on ninety minutes. If the actual tape wasn't exactly ninety minutes, there might be some fraud issues.
 
-![Task_Force](http://www.wizards.com/magic/images/cardart/MM/Task_Force.jpg%0A%09%09%09)
+![Task_Force](https://i.ormos.uk/e9/1f/e91fc674181ae0196c5731881c6a8a2f5e1043fe891db0bc29ca87a0fc75589f.jpg)
 
 Don't worry, it gets worse. No one had told R&D that they needed my time for this project (remember that this was an organized play project – a different section of the company). It turns out that R&D was rushed on their own projects and that I wouldn't be able to work on the video during my normal working hours. I would have to edit at night after an eight-hour day of my normal workload.
 
@@ -167,7 +167,7 @@ To understand what is about to happen, I have to give you a little background. T
 
 Let's return to the European Pro Tour. It was several days into the event and the tournament hall had been filled to capacity. Tons of local players had shown up, and many of them were eager to have their cards signed by the guest artists. This had led to some long days, and the artist was tired and a little on the grumpy side. Up stepped a seven year old. The boy had one card. You see, he had just started playing recently and he didn't own many cards. The card he brought was the one card he owned illustrated by the artist. I assume you can see where this is going.
 
-![Chaos_Confetti](http://www.wizards.com/magic/images/cardart/UNH/Chaos_Confetti.jpg%0A%09%09%09)
+![Chaos_Confetti](https://i.ormos.uk/7e/cb/7ecb89f72a49295c5db893a5f21ffa023e02f864e5a7ab71e2ec6ec5046f5349.jpg)
 
 The boy handed over his card. The artist, because he was tired, didn't make his normal joke about hating the card. He just ripped it up. The little boy was in shock. When you hand over a card for an artist to sign, watching it get torn to pieces in front of your eyes really isn't on the short list of things you expect to happen to the card. After the moment of shock, the boy started crying. I'm not talking about a soft, single tear down the cheek. No, this is crying at the top of your lungs as only a seven-year-old is capable of.
 
@@ -201,7 +201,7 @@ Finally, we got to the head of our CAPS department (the section in charge of hav
 
 Around this time the news had made its way to the president, who found our wandering band in the CAPS manager's office. He suggested that we make our way to the conference room (called the WOR Room – aka the "War" Room – WOR stood for Weekly Operating Report for those with a need to know acronyms). We began the meeting by talking through other cards that had been printed with questionable things on them. We had a card whose name we were unaware at the time was a slur. There was another card whose title was also an obscure reference to something we would never normally reference. There was a card for which the artist had used text from a real world document that some people felt was offensive. But nothing was quite as blatant (and easily recognizable) as this. Plus, in each of those cases we hadn't learned the issue until after the public saw the cards. In fact, in each case it was the public who informed us of the issue.
 
-![Chaos_Confetti](http://www.wizards.com/magic/images/cardart/UNH/Chaos_Confetti.jpg%0A%09%09%09)
+![Chaos_Confetti](https://i.ormos.uk/7e/cb/7ecb89f72a49295c5db893a5f21ffa023e02f864e5a7ab71e2ec6ec5046f5349.jpg)
 
 Within the hour we found out the extent of the damage – a substantial number of cards had already been printed. Going through them by hand to remove the [Death Pits of Rath](https://web.archive.org/web/20070212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Pits+of+Rath) would both cost a lot of money and take time we didn't have if we wanted the product to come out on its release date. There were only two choices: Release it or burn it. The first was a PR nightmare and the second would cost a lot of money. As the meeting plodded on, the lower-down employees such as myself were slowly weeded out.
 

@@ -97,4 +97,4 @@ Take a look at a blown-up image of the final art, complete with Tom's fought-for
 
 And here's how you'll see the card in its final state, in booster packs of *Fifth Dawn*:
 
-![Relentless Rats](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Relentless+Rats)
+![Relentless Rats](https://i.ormos.uk/ea/45/ea45d0202efaa784715a86d87d9559779e7f3f346be407aab070459737eaa737.jpg)

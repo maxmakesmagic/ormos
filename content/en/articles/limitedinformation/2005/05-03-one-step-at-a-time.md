@@ -115,7 +115,7 @@ The [Scuttling Death](https://web.archive.org/web/20050503000000/https://gathere
 
 I'm only on the fourth pick and the playables are very thin on the ground. These are some very weak packs. I don't really want to delve into a fourth colour by taking the [Moss Kami](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moss+Kami), even though it is clearly the best card in the pack. The choice is basically between [Cruel Deceiver](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Deceiver) and [Pull Under](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pull+Under). I'm not normally a fan of [Pull Under](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pull+Under) as it's very expensive for what it does. I'll play it if I get it late, but I'd much rather make sure I get some decent two-drops for my deck as the second turn is very important in this format. I went with the Deceiver.
 
-![Blessed Breath](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blessed+Breath)
+![Blessed Breath](https://i.ormos.uk/dd/e3/dde3b501f1f1bd5835ca8fa4499820f34268b42d0a1d3e295d2c190c95b773c1.jpg)
 
 **Fifth-pick playables**: [Blessed Breath](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blessed+Breath), [Serpent Skin](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serpent+Skin), [Hinder](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hinder), [Sokenzan Bruiser](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sokenzan+Bruiser).
 
@@ -222,7 +222,7 @@ Once again, not the best of packs -- certainly no amazing gifts for my second pi
 
 Another weak pack. The two red cards in the pack were [Shinka Gatekeeper](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinka+Gatekeeper) and [Crack the Earth](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crack+the+Earth). The Strider isn't worth splashing for, so I took the only card that might make the main deck -- the [Ninja of the Deep Hours](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours). 
 
-![Ninja of the Deep Hours](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ninja+of+the+Deep+Hours)
+![Ninja of the Deep Hours](https://i.ormos.uk/fb/b3/fbb30a0319159e505ef72334a41b01c428bceb2e625f082485837d59ffa25ad7.jpg)
 
 **Fourth-pick playables**: [Ninja of the Deep Hours](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours), [Moonlit Strider](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonlit+Strider), [Veil of Secrecy](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veil+of+Secrecy), [Overblaze](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overblaze), [Lifespinner](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifespinner).
 

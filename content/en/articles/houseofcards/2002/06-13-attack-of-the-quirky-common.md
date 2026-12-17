@@ -169,7 +169,7 @@ The second, and slightly weirder, idea is to use [Arcane Teachings](https://web.
 
 ### Book Burning
 
-![Book Burning](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Book+Burning)
+![Book Burning](https://i.ormos.uk/69/56/695657a7eb6570dd7c678d67c99a3759b3503282b9abb5b0b3e1166d12b124e3.jpg)
 
 [Book Burning](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Book+Burning) allows you to either immediately reach threshold or punch your opponent in the face, his choice. As with all of the [“punisher”](https://web.archive.org/web/20020613000000/https://magic.wizards.com/en/articles/archive/wrath-punisher-2002-05-08-0) cards, the trick with using [Book Burning](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Book+Burning) is to make both choices equally unpleasant. Thus a deck with the ability to both deal lots of damage and that gets better with cards in the graveyard practically screams for [Book Burning](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Book+Burning).
 

@@ -100,7 +100,7 @@ This time the Canadian had an early play in the shape of two Sapphire Medallions
 
 The French answered with a smile and an Elephant to set up a clock. It seemed meaningless against Fuller's full hand and a third Medallion but an Impulse revealed an interesting twist: Antoine found himself a Powder Keg. Fuller tried to counter it but again with a smile Antoine had the Counterspell to stop it.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpcur01/a978.jpg)*Antoine Ruel*
+![](https://i.ormos.uk/ee/b1/eeb1a6d98c673cff35f020333eec91fa3659e4c09874aba285861205426aecfb.jpg)*Antoine Ruel*
 
 Still the lone Elephant attacked while his pal the Keg blew up Ryan's Medallions. Ruel Gaea's Blessed three card drawing spells in to improve his hand and launched himself into Impulse mode. Meanwhile Fuller was still taking the notion of Draw-Go a little to seriously drawing land after land and cycling his Fire/Ices. The Elephant brought him all the way down to five before things changed.
 

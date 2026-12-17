@@ -79,7 +79,7 @@ Calling all cards! Calling all cards! Be on the lookout for the following offend
 
 Let’s not beat around the bush here people. A 5/5 creature in combat (you know… that time that matters the most for almost every creature in Limited) for 5 mana is nothing to sneeze at. Let’s see though, he can make your red creatures more powerful, your white ones more likely to live through combat, and your red-white ones downright powerhouses? Kill him on sight! Ok, maybe just make it where he can’t attack. Any trick that accomplishes these two things is worth considering if you see him on the other side of the combat. I have even seen someone successfully hold him at bay with Cyclopean Snare. While not necessarily the most mana-efficient answer, it at least allowed them to not get completely crushed until they found a better answer.
 
-![Agrus Kos, Wojek Veteran](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Agrus+Kos%2C+Wojek+Veteran)
+![Agrus Kos, Wojek Veteran](https://i.ormos.uk/4b/4e/4b4ed4dd7563be8fcb2f981764ef4aeb49671da6648a0ee2f2cde95c3ff654db.jpg)
 
 **#9: Sisters of Stone Death**
 
@@ -99,7 +99,7 @@ Opening this guy in your first pack is reason enough to draft blue-red. Make sur
 
 This is one of those cards that doesn’t seem good in every deck, though it still stings to see it cut regardless. If you make tokens, play this card. You will not regret it. If you are playing against this, especially in a token deck, expect to see Rally the Righteous in your opponent’s build and plan accordingly.
 
-![Sunforger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunforger)
+![Sunforger](https://i.ormos.uk/c6/f2/c6f2c3732ccd813f88fa3f08a68d01cf952eb844ccf8f42268f96341b2d9f4d8.jpg)
 
 **#6: Concerted Effort**
 
@@ -113,7 +113,7 @@ Ok. This guy makes 4/4 creatures. Not until the end of turn, but he makes 4/4 cr
 
 Yeah… that’s what I thought. I didn’t have an answer either.
 
-![Woodwraith Corrupter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodwraith+Corrupter)
+![Woodwraith Corrupter](https://i.ormos.uk/ff/2c/ff2ce551b98029fa2074aa4bae48303d0cc5fbc9e43ddc175c145bad2b0d3a90.jpg)
 
 **#4: Loxodon Gatekeeper**
 
@@ -137,7 +137,7 @@ And this would be the worst. It only gives one token to your opponent, and that 
 
 Spend 2 mana and draw a card? Bargain? Ridiculous card advantage? You betcha! Since putting the counter onto the Bloodletter Quill is part of the activation, simply respond to it by removing a counter. Presto! No loss of life! I’m not sure how good this thing is if you don’t have access to the black-blue to remove counters, but my suspicion is that it is still more than playable.
 
-![Bloodletter Quill](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodletter+Quill)
+![Bloodletter Quill](https://i.ormos.uk/f2/24/f224fe847a3ae3a64bf632b6d51fb2997f479013df4eef45374157c027072401.jpg)
 
 Faith’s Fetters, Smash, Sundering Vitae… reporting for duty sir! If you don’t have something to bring in against the Quill, then it will likely be an uphill battle once it hits play.
 

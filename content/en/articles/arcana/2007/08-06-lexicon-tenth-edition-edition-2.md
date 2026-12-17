@@ -70,7 +70,7 @@ The goal of the [Lexicon](https://web.archive.org/web/20070806000000/http://arch
 
 1.  To confuse or disconcert; upset; frustrate.
 
-![Squee, Goblin Nabob](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squee%2C+Goblin+Nabob)
+![Squee, Goblin Nabob](https://i.ormos.uk/bc/de/bcdea8213de7ad2e94585aa03a02cfc122b892f1213f09da8a1c5fe74da2733f.jpg)
 
 **na·bob**  
 *noun* 
@@ -86,7 +86,7 @@ The goal of the [Lexicon](https://web.archive.org/web/20070806000000/http://arch
 1.  A social outcast.
 2.  any person or animal that is generally despised or avoided.
 
-![Pithing Needle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pithing+Needle)
+![Pithing Needle](https://i.ormos.uk/5e/35/5e35e36db40339976ef591f4974e031ea6f803133ac88888d3fcf0428ec546cb.jpg)
 
 **pith**  
 *verb* 
@@ -102,7 +102,7 @@ The goal of the [Lexicon](https://web.archive.org/web/20070806000000/http://arch
 1.  Porous cinderlike fragments of dark lava.
 2.  The refuse of a smelted metal or ore; slag.
 
-![Scion of the Wild](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scion+of+the+Wild)
+![Scion of the Wild](https://i.ormos.uk/81/75/8175df5326bd5e41beaf95de7c5d48760bb8b4d6a454600ec24693923b66ae09.jpg)
 
 **sci·on**  
 *noun* 

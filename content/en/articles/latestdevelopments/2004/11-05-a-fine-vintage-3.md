@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af39_picmain_en.jpg)
+![](https://i.ormos.uk/21/24/21245249ecd94ea47ed541e8d5c9456ce18a19671edf12e52a7f03c61331ebfb.jpg)
 
 A couple weekends ago, Star City Games--a store in Roanoke, Virginia and home to a popular **Magic** website--held a Vintage “Five Proxy” tournament in nearby Richmond. The store owner, Pete Hoefling, thought it would be cool to have a member of Wizards R&D in attendance, so he contacted Randy Buehler to see if anyone was interested. Randy had just become a father, so he asked me if I was interested. I in fact was, being a closet Vintage fan, and Pete and Randy made arrangements for me to appear at the event.
 
@@ -109,7 +109,7 @@ In development, talk of using the card with Oath of Druids came up, but quickly 
 
 I spent that night thinking about what creatures would be good to Oath up, but I couldn't get past [Cognivore](https://web.archive.org/web/20041105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cognivore), [Darksteel Colossus](https://web.archive.org/web/20041105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus), and [Akroma](https://web.archive.org/web/20041105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma). Big creatures have definitely gotten better as **Magic** has aged; the fact is made obvious when looking for the best targets in any deck that can bypass mana costs. While those three all seemed like fine beaters, I didn't think they'd cut the mustard in Type 1. Only [Cognivore could kill in one turn, and your deck would have to be built in some completely absurd way to make it work. The others took three turns to win with, and that seemed like too many.](https://web.archive.org/web/20041105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cognivore+could+kill+in+one+turn%2C+and+your+deck+would+have+to+be+built+in+some+completely+absurd+way+to+make+it+work.+The+others+took+three+turns+to+win+with%2C+and+that+seemed+like+too+many.)
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af39_pic1_en.jpg)
+![](https://i.ormos.uk/5c/2d/5c2d3932a4e10e9fd9c2c818111c1518f2c10ebc71e8565c128877365ff0ffb0.jpg)
 
 Matt came back to work the next day with an answer to that very problem. He devised a strategy based on combining the kill of current Vintage Storm decks, the setup of the old Extended Hermit Druid decks, and the new Oath/Orchard combo. It could win the game a decent amount of the time the turn it activated Oath, and almost always a turn later at the worst. The only creature?
 
@@ -230,7 +230,7 @@ A few card-by-card notes:
 *   **[Defense Grid](https://web.archive.org/web/20041105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense+Grid)** . [Xantid Swarm](https://web.archive.org/web/20041105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xantid+Swarm) seems like the counterspell hoser of choice, but I can't see how that fits into Oath. Maybe it can. But I settled for [Defense Grid](https://web.archive.org/web/20041105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense+Grid). I got it out against 4cControl in one game and it was wonderful.
 *   **[Cursed Totem](https://web.archive.org/web/20041105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Totem)** . Anti-Welder, anti-Fish. Not that great for me actually.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_mr29_pic1.jpg)
+![](https://i.ormos.uk/62/d6/62d684dd987b4666e2978420e945aeec9cdf52e789eb0eed877a80b236a217a9.jpg)
 
 John Carter and Worth Wollpert were nice enough to loan me all the cards I needed (no proxies for me!). The deck looked lovely--everything was black bordered except for the Lotus, and that was signed. I was nervous carrying the darn thing around, thinking about how in the world I'd be able to afford replacements if something happened. This format takes nerves of steel!
 

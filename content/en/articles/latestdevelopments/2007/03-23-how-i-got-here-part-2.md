@@ -116,7 +116,7 @@ render_recovery:
 ---
 Where we left off last time: Our hero, me, was hooked on **Magic: The Gathering**, and enjoyed playing casually with his roommates and with the social gamers that met weekly at the Pitt Student Union. And then, one fateful afternoon, he went to a **Magic** tournament...
 
-![](http://www.wizards.com/Magic/Magazine/magic/images/mtgcom/fcpics/latest/af163_minotaur.jpg)
+![](https://i.ormos.uk/1b/c6/1bc6f25a9b5b59a5b75907f471f4fc3b11857fe1470e7739561d1f21c4df2cf6.jpg)
 
 It was amazing just walking into the Pittsburgh ComiCon that day, as there was a buzz in the air about **Magic**. People were trading in the halls, battling on spare tables, and talking about the game everywhere. I soaked it all in. The event I was there to participate in, though, turned out to be less-than-spectacular from my point of view.
 

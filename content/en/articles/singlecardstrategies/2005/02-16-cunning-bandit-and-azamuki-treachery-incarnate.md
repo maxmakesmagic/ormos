@@ -64,7 +64,7 @@ When I first heard of the flip cards, in a lot of ways I thought it would be a b
 
 With the five new flip cards, we were introduced to what have been called “the Betrayers”, the humans who moved into the world of the Spirit. There was a solid 2/2 for three mana in every color and it could easily be argued that they were even more powerful than any of the heroes from *Champions*. In arguments between my friends (or debates, if you prefer) we went back and forth between which card was the best of them, but in the end most of us couldn't convince anyone else and we each settled on our own favorites. Whichever is the best, if any of the cards deserves the handle “Betrayer”, though, that card is the [Cunning Bandit](https://web.archive.org/web/20050216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Bandit). After all, when the [Cunning Bandit](https://web.archive.org/web/20050216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cunning+Bandit) becomes Azamuki, Treachery Incarnate you do get to steal away the loyalty of creatures that belong to your opponent.
 
-![Cunning Bandit](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cunning+Bandit)
+![Cunning Bandit](https://i.ormos.uk/24/d6/24d683dfa90415006fb677b25e229d3a83aca4e26bb36bb39760cd2e80fe1fea.jpg)
 
 ### All on its own
 
@@ -92,7 +92,7 @@ When it comes to untapping, there are simple cards like [Twiddle](https://web.ar
 
  
 
-![Phyrexian Plaguelord](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Plaguelord)
+![Phyrexian Plaguelord](https://i.ormos.uk/e9/85/e9851ff93c95fbff76aea1603a9aec868d121b17ed1b09a666f5eb56a796d8af.jpg)
 
 Getting your opponent's creature is great, even if you don't attack or block with it. I'm sure that there is *something* somewhat diabolical that you can do with their creature in the short time it is yours. Cards like [Braids, Cabal Minion](https://web.archive.org/web/20050216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids%2C+Cabal+Minion) and [Smokestack](https://web.archive.org/web/20050216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokestack) are great places to begin, but imagine what happens if you have a [Greater Harvester](https://web.archive.org/web/20050216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Harvester) around! Take one of their few creatures to feed to it and swing in to either force them to chump block with another one, or if they can't, really ruin their day. Other good reusable sources include [Blood Rites](https://web.archive.org/web/20050216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Rites), [Food Chain](https://web.archive.org/web/20050216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain), and [Phyrexian Plaguelord](https://web.archive.org/web/20050216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Plaguelord). If you're lucky enough to have some haste, the incredibly icky feeling your opponent will have after you steal their creature, attack with it and then sack it to a [Food Chain](https://web.archive.org/web/20050216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Food+Chain) to get out a new creature should have you smiling for the rest of your night.
 

@@ -66,7 +66,7 @@ Before long we realized we’d be bringing goblins back in *Onslaught*, so that 
 
 And here’s how he turned out:
 
-![Goblin Sharpshooter](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb52_pic1_en.jpg)
+![Goblin Sharpshooter](https://i.ormos.uk/3b/59/3b595ab2661c9d82a61d56c38529051aac915bde11bf9aeab205f7a6275b02f8.jpg)
 
 Everybody involved was much happier that he got to be a Goblin instead of a Dwarf, and the art turned out pretty well too. We couldn’t really call it a “Gatling” gun, because that’s named after a guy from 19th-century Earth and the name would thus be hopelessly anachronistic, but the image and the fun that Richard imagined are all still there.
 

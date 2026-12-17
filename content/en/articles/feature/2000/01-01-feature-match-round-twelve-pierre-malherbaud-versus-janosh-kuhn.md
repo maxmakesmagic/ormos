@@ -56,7 +56,7 @@ Pierre Malherbaud is the two times French National Champion. Recently he reached
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/911.jpg)
+![](https://i.ormos.uk/87/dd/87ddf4bc5c0ebe141ff805a6408a96416fc99d85970037391f9f33fb1fce0088.jpg)
 
 Pierre won the roll and went first. Janosh had to mulligan his opening hand as well as the six card one. He kept his five cards. Pierre searched for the plains with [Lay of the Land](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+of+the+Land), then stabilized his mana base even more by playing [Fertile Ground](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertile+Ground). He destroyed Janosh's swamp but he seemed unbothered by mana problems despite having a five-card hand. Pierre cast a [Sabertooth Nishoba](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sabertooth+Nishoba), which Kühn answered with a [Collective Restraint](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Restraint). Malherbaud just [Vindicate](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate)d a swamp and attacked with the fatty paying three mana. Kühn had yet another Restraint then cast the third completely locking Malherbaud's attacks, who finally played a Restraint on his own.
 

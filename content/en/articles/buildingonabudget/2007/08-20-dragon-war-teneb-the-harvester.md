@@ -143,7 +143,7 @@ In: 4 [Wall of Shards](https://web.archive.org/web/20070820000000/https://gather
 
   
 
-![Kavu Predator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kavu+Predator)
+![Kavu Predator](https://i.ormos.uk/6f/bc/6fbc43958b8863034fe07c84c016e8ec209aa73fbd8489139bd0a065fb7ae2ca.jpg)
 
 One of the problems with [Kavu Predator](https://web.archive.org/web/20070820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator) is that there aren't many spells in Standard that force your opponent to gain life. [Wall of Shards](https://web.archive.org/web/20070820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Shards) is one of those spells. The cumulative upkeep on the Wall forces your opponent to gain more and more life each turn. Normally, this is a drawback—who wants to give their opponent free life? In this deck, [Wall of Shards](https://web.archive.org/web/20070820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Shards) is a near-perfect fit!
 

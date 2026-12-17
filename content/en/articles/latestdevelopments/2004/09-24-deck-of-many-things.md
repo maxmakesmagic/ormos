@@ -201,7 +201,7 @@ One card that was opening a lot of eyes at the Prerelease was **[Sensei's Divini
 
  
 
-![No-Dachi](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=No-Dachi)
+![No-Dachi](https://i.ormos.uk/9b/10/9b1065714983fab67cd93dd4168ab27915810c252ef9db8439c41c074e605f55.jpg)
 
 One card that did a lot of good work for me was **[No-Dachi](https://web.archive.org/web/20040924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=No-Dachi)**. Yes, it feels weak compared to its *Mirrodin*-block equipment counterparts, but it may actually be better in limited than most common equipment from the previous block. Few people are running any artifact destruction, which means your equipment will stick around forever, most likely. There will be no [Unforge](https://web.archive.org/web/20040924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unforge) after blockers have been declared! Our decision to continue equipment into this block is one that I love, since I feel equipment cards are some of the most flavorful we could do in a fantasy-based card game.
 

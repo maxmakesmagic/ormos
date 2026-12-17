@@ -85,7 +85,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![Panoptic Mirror](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Panoptic+Mirror)
+![Panoptic Mirror](https://i.ormos.uk/30/5b/305be86d5736d62f371c6376e393abd11c45729c6611e48ae89fd829413ef198.jpg)
 
 Everyone loves a good Panoptic Mirror deck. There have been a few articles about this card on this site already – but since it is so variable in its usage, I decided to take the Budget angle on the card. Of course, the first thing I did when setting out to abuse the Mirror was to find the best spells to put in the Mirror. I wanted to be sure that the deck ended up very different from the Scepter-cize deck a while back. While browsing through card lists I came across what could possibly be one of the best spells to put into the Mirror. It was a rare card, but worth the cost to see the expression on your opponent's face, or (their lack of response over the net, with implied jaw dropping). The card is [Plow Under](https://web.archive.org/web/20040521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Under). Think about it – every turn you can put two of your opponent's land on top of their library, meaning they can either never draw a new card (or never have more than one land in play).
 

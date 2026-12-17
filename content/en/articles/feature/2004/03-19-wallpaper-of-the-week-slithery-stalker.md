@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is John Avon's **[Slithery Stalker](https://web.archive.org/web/20040319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slithery+Stalker)** from *Torment*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_527_pic1_en.jpg)
+![](https://i.ormos.uk/9f/58/9f58fe99839639d5f835e04643dc5e4f34d63f6463695e462d4fbc166dfca403.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SlitheryStalker_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SlitheryStalker_1024x768.jpg)  

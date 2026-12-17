@@ -100,7 +100,7 @@ Moving right along.
 
 **Kird Ape and Taiga**
 
-![Kird Ape](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kird+Ape)
+![Kird Ape](https://i.ormos.uk/a7/8c/a78c87a271e1495cc050e5d0c1b9dd3b16ae64d47ee79adbc5bc631d4336abdc.jpg)
 
 ![Taiga](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Taiga)
 
@@ -118,7 +118,7 @@ Now we're getting somewhere. Back when these were legal, a first-turn [Dark Ritu
 
 ![Channel](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Channel)
 
-![Fireball](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)
+![Fireball](https://i.ormos.uk/0e/3c/0e3c2e5a7cc1ad9809508e4e7c4445059c3e0f2f4d82882d97298ca3307b367b.jpg)
 
 From the mere unfair, we move to the downright ridiculous. The mighty [Black Lotus](https://web.archive.org/web/20020214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) and humble [Mountain](https://web.archive.org/web/20020214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) play matchmaker here, giving you four mana on your first turn. Two of those become nineteen more thanks to [Channel](https://web.archive.org/web/20020214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel), and suddenly your opponent is foomed into game two before they've played a land. Poor [Disintegrate](https://web.archive.org/web/20020214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate) was never welcome at the party, despite its much cooler picture. Say what you will about [Fireball](https://web.archive.org/web/20020214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)'s technical superiority, the art is a little uninspired. It's a BALL, and it's made out of FIRE! Stop the presses!
 
@@ -128,7 +128,7 @@ Pretending that I've already made the necessary allusions to whirlwind romances 
 
 **Auramancer and Shade's Form**
 
-![Auramancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auramancer)
+![Auramancer](https://i.ormos.uk/da/81/da8146e315ff04550d923b904e908af4d6ab35652c6005f72d46184c8140a659.jpg)
 
 ![Shade's Form](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shade%27s+Form)
 
@@ -158,13 +158,13 @@ Some cards, in particular, lend themselves to misuse. Not that the cards themsel
 
 **Brainstorm and "Sticky Fingers"**
 
-![Brainstorm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
+![Brainstorm](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)
 
 With just a little sloppiness, "draw four" can look startlingly similar to "draw three." [Impulse](https://web.archive.org/web/20020214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Impulse) also tends to be overdrawn. In fact, it's probably dangerous to let them anywhere near the top of their deck. Logistical difficulties aside, it would be best to simply have them trussed up like Hannibal Lechter and force them to dictate their plays to the judge.
 
 **City of Brass and "Selective Amnesia"**
 
-![City of Brass](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
+![City of Brass](https://i.ormos.uk/e0/41/e04145395d14e40886b4ac807644daddad25a8f2fdf3ca4aa389c87b4f5ed5a3.jpg)
 
 If ever there was a reason to track both life totals with pen and paper, it's this card. Otherwise Snidely Whiplash can just say, "I take one" every time and forget turn his die. For the truly adept, that fog can spread over most of their game, allowing them to take liberties with spell payments, creature stats, and the playing of lands.
 
@@ -182,13 +182,13 @@ For the more honorably malicious, there's nothing like a good combo. Prolonged o
 
 ![Kismet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kismet)
 
-![Stasis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stasis)
+![Stasis](https://i.ormos.uk/2e/0c/2e0c0969e3016f54d41e9115852a052845d0ab685c283d2cd5d45b1a16b6b629.jpg)
 
 [Stasis](https://web.archive.org/web/20020214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) is the baseline for this sort of thing: drawn out games with your opponent forced to sit there and twiddle his thumbs. But there is always the chance that he could play out a bunch of lands and deep-six your lock. With [Kismet](https://web.archive.org/web/20020214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kismet) in the picture, the best your opponent can do is have an impressive array of tapped permanents in play by the time you consent to kill him.
 
 **Humility and Orim's Prayer**
 
-![Humility](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Humility)
+![Humility](https://i.ormos.uk/f9/0b/f90b3176775eb96a6b008c900e6ef2c2baef1441dd921be59d32b3b1f65ec32b.jpg)
 
 ![Orim's Prayer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orim%27s+Prayer)
 
@@ -198,7 +198,7 @@ The precursor to [Grafted Skullcap](https://web.archive.org/web/20020214000000/h
 
 ![Static Orb](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Static+Orb)
 
-![Opposition](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opposition)
+![Opposition](https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg)
 
 With enough dudes in play, this makes a mockery of your opponent's ability to interact with the game. When you get all of your mana whenever you want it, and he gets two during his draw step and maybe one more during his main phase, well, it's pretty much over. [Squirrel Nest](https://web.archive.org/web/20020214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Nest) is an appropriately humiliating path to victory.
 

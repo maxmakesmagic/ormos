@@ -54,7 +54,7 @@ render_recovery: []
 ---
 *By Kim Eikefet*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/199.JPG)
+![](https://i.ormos.uk/3a/77/3a77fa2af9078ba1248e62de5ff37e38aaa40e3c379959d10441da6565822e3e.jpg)
 
 When Nicolas Labarre made his first top 8 performance in 1998 Pro Tour Rome, a lot of people assumed he just got lucky. But several good finishes after that, for instance another top 8 in 1999 Pro Tour New York, has put the Frenchman in the very elite of European players. Now, he's hoping for a good performance in the European Championship. "I wouldn't have come here if I didn't think I had a chance to make top 8," Nicolas reveals.
 

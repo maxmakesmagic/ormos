@@ -344,7 +344,7 @@ Jamie was there for green in its lean years, so it's fun watching him come back 
 
 Talking about Jamie reminds me of a story involving myself, him and my greatest (what's the opposite of fan; I like to make up words so I'll call him my) “unfan”. I don't want to publicly embarrass him so I'll just call him Arnold. I'm not sure why he had it out for me, but Arnold used to write threads with such fun names as “Why I Hate Mark Rosewater” and “Why Mark Rosewater Hates You”. (And note this was way back before it was en vogue to hate me.) The last important piece of this puzzle is that Arnold is a good friend of Jamie's. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/PTCHICAGO99/images/Wakefield.JPG"><br><i>Wakefield, at PT Chicago ‘99</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/43/34/4334e59742ea41113e1e75136a3a4d2c747778b22c1fa77c3e252d9f21bc5d41.jpg"><br><i>Wakefield, at PT Chicago ‘99</i></td></tr></tbody></table>
 
 So I show up at Pro Tour Chicago (the one Bob Maher won; or should I say the one Brian Davis lost). While looking over the player list (I used to always do that at the start of the tournament so I could see what players were available for Feature Matches) when I noticed that both Jamie and Arnold are playing in the Pro Tour. I had met Jamie once before (I think this was his second Pro Tour), but I had a chance to chat with him again when I featured him round one in the Feature Match Pit. After his match (which I believe he lost by a large margin) he and I started talking about Arnold. I asked why he hated me so and Jamie just smiled. He didn't know.
 

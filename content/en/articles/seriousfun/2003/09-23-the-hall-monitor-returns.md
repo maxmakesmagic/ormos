@@ -89,7 +89,7 @@ This week in Serious Fun, we’re going to revive a “favorite feature” from 
 
 I hope you have some extra time today. This is going to go long...and we're not even going to make it a third of the way there!
 
-![Multiplayer Card Hall of Fame](http://media.wizards.com/legacy/global/images/mtgcom_daily_aa90_pic1_en.jpg)
+![Multiplayer Card Hall of Fame](https://i.ormos.uk/ee/9e/ee9e73ce381fb3b295f09177a5462a74288173be259797f286340e6be60d47cc.jpg)
 
 ### IF YOU DON'T KNOW ABOUT THE HALL...
 

@@ -91,7 +91,7 @@ The tricky part about the whole thing is that you need creatures in the first pl
 
 So for all this trouble, you should expect to get something worthwhile…and you will! I recommend [Darksteel Colossus](https://web.archive.org/web/20040326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus). Why? Because he is big? Because he is mean? Because he is Indestructible??? 
 
-![Darksteel Colossus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Colossus)
+![Darksteel Colossus](https://i.ormos.uk/cc/35/cc3585d34d350e81ddd6aa0827080bc872927beb9b1e4fb7d7ffbde16ca34b1a.jpg)
 
 Why yes…but mostly because he is a Beatstick. You probably thought I named this deck after the Staff. Oh no, the real beatstick is right here baby…all 11/11 of him.
 

@@ -128,7 +128,7 @@ The first card on the list heralds from good old Type 1. Way back in the day, pe
 
 ### 49\. Karma
 
-![Karma](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karma)
+![Karma](https://i.ormos.uk/1c/65/1c6561003c624f3edd2a6eeca506e291a200fbcea0c4bfdda40684eda75afd6e.jpg)
 
 (T1, S) 
 
@@ -176,7 +176,7 @@ On the surface, this enchantment seems more annoying than potent: you can never 
 
 ### 43\. Orim's Chant
 
-![Orim's Chant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orim%27s+Chant)
+![Orim's Chant](https://i.ormos.uk/39/df/39df0b1948489c7bf790d2bce95c6278317e33fc8bc907756c27874ee9852bd5.jpg)
 
 (Ext, S) 
 
@@ -200,7 +200,7 @@ The first card on the list to see play in every Constructed format, [Gerrard's W
 
 ### 40\. Opalescence
 
-![Opalescence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opalescence)
+![Opalescence](https://i.ormos.uk/ce/eb/ceeb439dc6fa98509d4a6fbe9b2746e5bafe47a045109c996e48a5c92e8896db.jpg)
 
 (Ext, S) 
 
@@ -208,7 +208,7 @@ The weaker half of the [Replenish](https://web.archive.org/web/20030207000000/ht
 
 ### 39\. Spectral Lynx
 
-![Spectral Lynx](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spectral+Lynx)
+![Spectral Lynx](https://i.ormos.uk/f2/fe/f2feaac81270a5122424eba69de5d2a61336dc30077c5a81b0682a80c0180194.jpg)
 
 (Ext, S, Block) 
 
@@ -224,7 +224,7 @@ Rejoice all ye masses, for the [White Knight](https://web.archive.org/web/200302
 
 ### 37\. Light of Day
 
-![Light of Day](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Light+of+Day)
+![Light of Day](https://i.ormos.uk/c5/03/c503690df0d66120431be9702f35688aa675c85a06587ac13d7bf52e1256192a.jpg)
 
 (T1, Ext, S, Block) 
 
@@ -232,7 +232,7 @@ Could there be a card that punishes most styles of black decks more? Black isn't
 
 ### 36\. Whipcorder
 
-![Whipcorder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whipcorder)
+![Whipcorder](https://i.ormos.uk/10/7c/107cf411c4f9fcd5635fd4331bb723a2aebc52fc6187b43430690963a7dae25e.jpg)
 
 (Ext, Block?) 
 
@@ -264,7 +264,7 @@ Together with [Order of Leitbur](https://web.archive.org/web/20030207000000/http
 
 ### 32\. Soltari Priest
 
-![Soltari Priest](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soltari+Priest)
+![Soltari Priest](https://i.ormos.uk/18/69/1869a6c023ab4be889f81fdd034aeb3be0c3c219201736093cb7ba9e6074fe45.jpg)
 
 (Ext, S, Block) 
 
@@ -308,7 +308,7 @@ The highest-ranking color hoser on this list -- and the most enduring of all. Ci
 
 ### 27\. Crusade
 
-![Crusade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crusade)
+![Crusade](https://i.ormos.uk/51/d9/51d9f235139f6b01d6cddb8f824b566ec6bd25b7fccfc85ae07be373095cf93e.jpg)
 
 (T1, Ext, S) 
 
@@ -324,7 +324,7 @@ A mini-[Land Tax](https://web.archive.org/web/20030207000000/http://gatherer.wiz
 
 ### 25\. Humility
 
-![Humility](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Humility)
+![Humility](https://i.ormos.uk/f9/0b/f90b3176775eb96a6b008c900e6ef2c2baef1441dd921be59d32b3b1f65ec32b.jpg)
 
 (T1, S, Block) 
 
@@ -332,7 +332,7 @@ Because of rules issues, this card should never have seen print. We've already w
 
 ### 24\. Glory
 
-![Glory](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glory)
+![Glory](https://i.ormos.uk/79/25/79258423a63f9d34ecabd9026388154f1863c7c99b19176bed1e0d678ded6c1f.jpg)
 
 (S, Block) 
 
@@ -348,7 +348,7 @@ While [Blinding Angel](https://web.archive.org/web/20030207000000/http://gathere
 
 ### 22\. Parallax Wave
 
-![Parallax Wave](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Parallax+Wave)
+![Parallax Wave](https://i.ormos.uk/bf/bd/bfbd368f6179dc56936bc7f39950af313795d9a363e13d25d2e4133aa91aaf83.jpg)
 
 (Ext, S, Block) 
 
@@ -396,7 +396,7 @@ The newest white power card on the block, [Astral Slide](https://web.archive.org
 
 ### 16\. Enduring Renewal
 
-![Enduring Renewal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enduring+Renewal)
+![Enduring Renewal](https://i.ormos.uk/87/45/8745dd626769ccd3e98d64bdeace43d0a1d0930622a0273df088df0ec3888fda.jpg)
 
 (Ext) 
 
@@ -404,7 +404,7 @@ The backbone of the "Fruity Pebbles" deck, which combined [Enduring Renewal](htt
 
 ### 15\. Empyrial Armor
 
-![Empyrial Armor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Empyrial+Armor)
+![Empyrial Armor](https://i.ormos.uk/1d/ad/1dadb5647da82ebdb01181ec7231f4023151e7e3403f260b4a81759bebc52568.jpg)
 
 (Ext, S, Block) 
 
@@ -420,7 +420,7 @@ The best offensive one-drop creature in **Magic** history, hands down. [Jackal P
 
 ### 13\. Lin Sivvi, Defiant Hero
 
-![Lin Sivvi, Defiant Hero](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lin+Sivvi%2C+Defiant+Hero)
+![Lin Sivvi, Defiant Hero](https://i.ormos.uk/ab/57/ab571146b8f3921aaf6a84ffe48e29b9c4bc863d1f528db109550b34ac756f4c.jpg)
 
 (Ext, S, Block) 
 
@@ -428,7 +428,7 @@ You might have expected Lin Sivvi to finish higher on the list since she's the o
 
 ### 12\. Enlightened Tutor
 
-![Enlightened Tutor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enlightened+Tutor)
+![Enlightened Tutor](https://i.ormos.uk/0a/77/0a7796bda8004b028d5a81b89994927fa784ddbed3c7e187277ce7f739821416.jpg)
 
 (T1, Ext, S , Block) 
 
@@ -452,7 +452,7 @@ Ah, meat and potatoes time. [Enlightened Tutor](https://web.archive.org/web/2003
 
 ### 9\. Ramosian Sergeant
 
-![Ramosian Sergeant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ramosian+Sergeant)
+![Ramosian Sergeant](https://i.ormos.uk/b4/6b/b46bb14699e51aa9d14c83a73ddc048b7f077fc33f94af47aaf675e80d373609.jpg)
 
 (Ext, S, Block) 
 
@@ -468,7 +468,7 @@ Of the top ten white cards in **Magic**, only two are still in Standard-legal se
 
 ### 7\. Disenchant
 
-![Disenchant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disenchant)
+![Disenchant](https://i.ormos.uk/03/4c/034c19b9addc7146c66b9c079f199be7fd42623614cf7b0f8b3027ce4e3b07df.jpg)
 
 (T1, Ext, S, Block) 
 
@@ -476,7 +476,7 @@ The most reprinted white card in history, and with good reason. While [Seal of C
 
 ### 6\. Moat
 
-![Moat](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moat)
+![Moat](https://i.ormos.uk/d1/8b/d18bd298c94b1ccb85a5abe97a563e259e127a5a43392fc29dad29d3228dc71a.jpg)
 
 (T1) 
 
@@ -484,7 +484,7 @@ This is the only card on this list that has seen play in only Type 1, so many of
 
 ### 5\. Armageddon
 
-![Armageddon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armageddon)
+![Armageddon](https://i.ormos.uk/99/48/9948575d3a03b391e675bc1395aec70777e19c5d00f4bcbaf09ef69959901db8.jpg)
 
 (T1, Ext, S) 
 
@@ -516,7 +516,7 @@ When people argue about the most powerful cards ever printed, they throw out nam
 
 ### 1\. Balance
 
-![Balance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balance)
+![Balance](https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg)
 
 (T1, S) 
 

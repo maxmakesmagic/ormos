@@ -152,7 +152,7 @@ One last thing before we move on. The new mulligan is known as the “Paris” m
 
 There’s one last thing I wanted to talk about before I called this column a wrap. I believe that there is a common misconception that mulligans are some sort of fix for an inherent flaw in the game. I’ve read many bulletin board threads where players talk about how **Magic** would be perfect if only there wasn’t the mana screw. (For those out of the **Magic** slang loop, “mana screw” refers to the condition in the game where a player gets trapped at little or no land and thus cannot do anything.) While I agree that mana screw is annoying, it is the result of one of the most important aspects of the game.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/company/images/richard.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Richard Garfield</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/37/b3/37b3fadee1a61a5e150492cd6a861878227c6dc54be3e96df887ecefc97222ed.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Richard Garfield</td>&#10;    </tr>&#10;  </tbody></table>
 
 It is my belief that Richard Garfield had three great innovations when he created **Magic**. First was the creation of the trading card game genre. It’s what I call a “seamless” invention in that it seems so natural and obvious, yet no one had thought to do it. Second was the invention of the color wheel. As my regular readers know, I believe the color wheel is fundamental to how the game functions. But there was a third equally important discovery.
 

@@ -148,7 +148,7 @@ Click here to show answer
  Everyone keeps their best toys  
  And might speak nonsense.*
 
-![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/battle_royale/images/BRoyale_box.gif)Uivg #1: Jslx myjjig-fgykt ukgyjvkg akdz jsg Myjjig Kdtyig xgj uyw udzg dvj dw jsg alkxj jvkw, mvj lx yixd vxgavi iyjgk lw jsg qyzg jd zybg drrdwgwjx' midublwq usdlugx elaaluvij.
+![](https://i.ormos.uk/70/c5/70c5fbcac0d147abbe5d6d3a5ca245cf1a058511b6a16d29b83ca287a7e8a4a7.gif)Uivg #1: Jslx myjjig-fgykt ukgyjvkg akdz jsg Myjjig Kdtyig xgj uyw udzg dvj dw jsg alkxj jvkw, mvj lx yixd vxgavi iyjgk lw jsg qyzg jd zybg drrdwgwjx' midublwq usdlugx elaaluvij.
 
 Click here to show answer
 

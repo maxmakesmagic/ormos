@@ -372,7 +372,7 @@ My first pod was pretty decent with two other pros at the table, Tomoharu Saitou
 
 ### Familiar Faces
 
-![](http://www.wizards.com/sideboard/images/ptpra06/terry.jpg) POD 2, TABLE 6  
+![](https://i.ormos.uk/ba/7e/ba7e62405b743f011aaad5ffa6002cc97d78485c21c85cc738e82103aa8f2519.jpg) POD 2, TABLE 6  
   
  1 Yamaguchi, Satoshi 9  
  2 Taru, Genki 9  
@@ -419,7 +419,7 @@ All my friends are going out, but I’d rather go to sleep to be in a good shape
 
 ### Topdeck Mode Activated
 
-![](http://www.wizards.com/sideboard/images/ptpra06/fm8_canali.jpg) I start day two back to where I ended day one, in the feature match area, facing Pierre Canali this time. My game one draws are awful, but I manage to put Pierre down to six. I unfortunately die with 11 lands on the table and Pyromatics in hand. Pretty good draws give me game two, and game three starts really fast as I initiate the race. I can see I'm probably going to be a bit late on that race, but having Muddle + double Pyromatics in the deck, I decide to keep on racing to put in down in life as much as I can. I draw land, land, now I'm gonna be very short, land again, one more turn before I'm dead, three outs in the deck, Pierre's at 3 life and I draw... Pyromatics! Two games on top decks in a row, even if that one was about 50% chance when I decided to race.  
+![](https://i.ormos.uk/a7/e0/a7e059e016eef5e05100eab838f67b2ac738ca30457d2014117c08d9c3874270.jpg) I start day two back to where I ended day one, in the feature match area, facing Pierre Canali this time. My game one draws are awful, but I manage to put Pierre down to six. I unfortunately die with 11 lands on the table and Pyromatics in hand. Pretty good draws give me game two, and game three starts really fast as I initiate the race. I can see I'm probably going to be a bit late on that race, but having Muddle + double Pyromatics in the deck, I decide to keep on racing to put in down in life as much as I can. I draw land, land, now I'm gonna be very short, land again, one more turn before I'm dead, three outs in the deck, Pierre's at 3 life and I draw... Pyromatics! Two games on top decks in a row, even if that one was about 50% chance when I decided to race.  
  On round nine, I'm facing Genki Taru again. Taru loses game one to a big mana flood, and decides to play two auras after mulliganing in game two to try and race me. At this point my hand is Savant, Repeal, Dismisser, so this is probably my easiest game of the week end.
 
 Only two more drafts to go and I'm 8-1, after 3-0ing with a pretty bad deck. Only 3-2-1 for Top 8!  

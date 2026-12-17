@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Mark Tedin's **[Leviathan](https://web.archive.org/web/20040709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leviathan)** from the *The Dark* set. Enjoy!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_603_pic1_en.jpg)
+![](https://i.ormos.uk/05/98/059870b26b8e974a04e3f0f606cc778e66d633d8bbadc09ea8df2c506ca2bad2.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Leviathan_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Leviathan_1024x768.jpg)  

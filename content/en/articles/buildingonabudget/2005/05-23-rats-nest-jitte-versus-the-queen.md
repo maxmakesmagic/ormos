@@ -258,7 +258,7 @@ This might seem like a weird move. On one hand, ninjutsu is great with creatures
 
 *IN*: 4 [Distress](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress)
 
-![Distress](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Distress)
+![Distress](https://i.ormos.uk/80/04/80045cc3a63046a553e4a9c7e13b83e862941c213a715f73537aeb84bc21cf3a.jpg)
 
 I am sick of losing to [Umezawa's Jitte](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte). The Jitte flat-out owns my deck and is especially effective against my one-toughness [Nezumi Graverobber](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Graverobber) or his two-toughness alter-ego, Nighteyes the Desecrator. Honden, I've found, are no walk in the part either. Did I mention how fun it was to play the Death Pit Offering deck? Or how about the [Underworld Dreams](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Dreams) deck from Game 5? Mostly, though, it's the Jitte. If four [Distress](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress) can help me combat the sea of Umezawa's little toys that are floating around Standard these days, I will be one happy Rat-guy.
 
@@ -423,7 +423,7 @@ For all of my two-mana Rats, [Zombify](https://web.archive.org/web/2005052300000
 
 *Game 21: Monogreen Snakes*
 
-![Rend Flesh](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rend+Flesh)
+![Rend Flesh](https://i.ormos.uk/95/af/95afc3a8ef0eb22c3ffdb4aa7a852c3f74c3d07a3dec817ab176d29c08b7b92b.jpg)
 
 As I said, my deck does very well against non-black creature decks, at least as long as they are without [Umezawa's Jitte](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte). He stalled some of my offense with [Tangle Asp](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Asp) and [Orochi Eggwatcher](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Eggwatcher) tokens, but I had first one, then two [Nezumi Cutthroat](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Cutthroat)s nipping away at his life. A [Throat Slitter](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throat+Slitter) slipped through to kill some of his guys, and [Rend Flesh](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rend+Flesh) helped a bit too. [Ravenous Rats](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats) and [Chittering Rats](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats) messed up his hand, and [Distress](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distress) nabbed an [Eternal Witness](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness). I ended the game at twenty life, despite the lack of graveyard animation.
 
@@ -449,7 +449,7 @@ Okay, the deck's doing fine. It can definitely defer to reanimation when its off
 
 ### Umezawa's Dilemma
 
-![Umezawa's Jitte](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
+![Umezawa's Jitte](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)
 
 I asked the question on last week's Message Boards about what to do with [Umezawa's Jitte](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) in the deck. Clearly it's a powerhouse card, but the only reason I have a copy is because of the preconstructed deck. Do I drop it in favor of more budget-friendly cards? Do I keep it but avoid adding more copies? Do I add a second copy because of my “buy two copies of the precon deck” practice? I imagine this will come up again from time to time in this column because sometimes you do get a choice rare in preconstructed decks. As a result, I wanted to tread lightly here because whatever choice I make, in some respects, sets a precedent for future experiments. Thanks to everyone who spoke up on the Boards to help me sort out my feelings, and thanks to the many people who offered their opinions online.
 
@@ -481,7 +481,7 @@ Anyway, dropping Jitte opens the door for a creature that I've been eyeing for s
 
 *IN*: 1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni)
 
-![Ink-Eyes, Servant of Oni](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ink-Eyes%2C+Servant+of+Oni)
+![Ink-Eyes, Servant of Oni](https://i.ormos.uk/5c/b6/5cb67d89452fa32a04554e78ea885c2f267125622745ca5e068ffb75b4c15f53.jpg)
 
 Some people might be suddenly screaming injustice. I drop a chase-rare from the deck I opened to insert a chase-rare outside of original decklist? What gives!?!? By my way of thinking, I'm still only adding two rares to the deck--which is fairly typical for these preconstructed experiments--and one of those rares is the very-cheap [Patron of the Nezumi](https://web.archive.org/web/20050523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Nezumi). As a result, I'm not seeing this as a financial back-breaker.
 

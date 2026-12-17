@@ -90,7 +90,7 @@ Perhaps I am getting a little ahead of myself.
 
 *What is Hulk Flash?*
 
-![Flash](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flash)
+![Flash](https://i.ormos.uk/68/c9/68c9b6cece0766d4758858883b46de41380754254ecef18b48a3c8bfc492e665.jpg)
 
 In the summer of 1999, there was a new set coming out called *Urza's Destiny*, the third and arguably most powerful member of Urza Block. Urza Block featured [Time Spiral](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Spiral) and [Windfall](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Windfall) in *Urza's Saga*, [Memory Jar](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Jar) and [Frantic Search](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frantic+Search) in *Urza's Legacy*, and was gearing up for [Replenish](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish), [Yawgmoth's Bargain](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain), and [Academy Rector](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Rector) in the final installment. [Yawgmoth's Bargain](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain) was really strong—essentially a game win when it resolved—and [Academy Rector](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Rector) was two mana less expensive (and cards that cost four are supposed to win the game anyway), but at least it was four. [Flash](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) was two.
 
@@ -102,7 +102,7 @@ The recent *reversals* of power level errata returned [Flash](https://web.archiv
 
 With no [Yawgmoth's Bargain](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain) in sight or in format, [Academy Rector](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Rector) was no longer the most broken card for [Flash](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash) to facilitate; the choice became [Protean Hulk](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk). Consider the implications:
 
-![Protean Hulk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Protean+Hulk)
+![Protean Hulk](https://i.ormos.uk/71/de/71de820d3a8dc28aac4b05e72ac4421c317473ed2883e81f8c46ef17b0ccea12.jpg)
 
 [Flash](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flash)[Protean Hulk](https://web.archive.org/web/20070524000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk); fail to pay the additional cost. Go fishin'.
 

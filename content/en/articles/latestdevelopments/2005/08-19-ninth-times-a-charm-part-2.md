@@ -91,7 +91,7 @@ Last time ([two weeks ago](https://web.archive.org/web/20050819000000/http://arc
 
 Quite simply that players like nostalgia.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/console/tenthanniv_icon.gif)When *Eighth* was being put together, there was a big push to make it feel “special” somehow to help celebrate *Magic's* tenth anniversary. The solution R&D came up with was to include at least one card from each expansion set (through *Scourge*) that had never been reprinted before. So instead of the normal rotation of adding new cards from the most recent two blocks only, suddenly the Core Set was brimming with old-school favorites like [Rukh Egg](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rukh+Egg), [Intruder Alarm](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm), [Nekrataal](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal), and [Underworld Dreams](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Dreams). And you know what? Players loved it. *Eighth Edition* was like a rogues' gallery of various cool cards from the past decade, all of which were available to be drafted and incorporated into constructed decks, Standard and casual alike.
+![](https://i.ormos.uk/28/40/2840ce1a14feb5b02851fd9892902fe87d76dcd0b8468759641bd8d8a3274d51.gif)When *Eighth* was being put together, there was a big push to make it feel “special” somehow to help celebrate *Magic's* tenth anniversary. The solution R&D came up with was to include at least one card from each expansion set (through *Scourge*) that had never been reprinted before. So instead of the normal rotation of adding new cards from the most recent two blocks only, suddenly the Core Set was brimming with old-school favorites like [Rukh Egg](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rukh+Egg), [Intruder Alarm](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm), [Nekrataal](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nekrataal), and [Underworld Dreams](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Underworld+Dreams). And you know what? Players loved it. *Eighth Edition* was like a rogues' gallery of various cool cards from the past decade, all of which were available to be drafted and incorporated into constructed decks, Standard and casual alike.
 
 When we set out to create *Ninth*, we wanted to capture all the good feelings that *Eighth* gave people… and weed out the stinkers. (Few people were thrilled to see [Sage of Lat-Nam](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+of+Lat-Nam) and [Orcish Spy](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Spy) come back in *Eighth*, but those cards were really the best the team could do given the restraints of the gimmick and of the Reserved List. I'm sure everyone would have been happier to see [Candelabra of Tawnos](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Candelabra+of+Tawnos) and [Hand of Justice](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Justice) in those slots instead, but alas, we continue to pay the price for the sins of *Chronicles*. More on this later.) Without the rigidity of “one reprint per set,” we were free to remove, add, and keep cards as we saw fit to really help cement the nostalgic feel of the Core Set.
 
@@ -101,7 +101,7 @@ When we set out to create *Ninth*, we wanted to capture all the good feelings th
 
 ### Like Kird Ape and Hypnotic Specter?
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af80_hypkird.jpg)Ah, yes. The power brothers.
+![](https://i.ormos.uk/31/27/3127a0ce8d542cb3046c54d5acda9c57e2f4f6e0fbdb4c19974260502d1785d0.jpg)Ah, yes. The power brothers.
 
 One thing that I greatly enjoy about the current crop of developers that work on *Magic* heavily (myself, Matt Place, Mike Turian, and Devin Low, with Brian Schneider running the show) is that we're always willing to reevaluate just about every old idea concerning how powerful or good for the game certain cards, decks, and mechanics are. Often we just end up reaffirming that the status quo is in fact correct, but sometimes we come to the conclusion that we can afford to make a big paradigm shift. The two aforementioned cards being in *Ninth* is the result of one such shift.
 
@@ -117,7 +117,7 @@ With Hyppie on board (assuming he passed rigorous playtesting, of course), we st
 
 The biggest losses, I believe, were [Birds of Paradise](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), [Plow Under](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Under), and [Bribery](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bribery).
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af80_losses.jpg)
+![](https://i.ormos.uk/ed/67/ed67fe69b2011b8862f348ef2b589d7786f02ee75c12646a92331458030d3773.jpg)
 
 R&D has been on the “outs” with Birds for years. Both the creative team and many designers dislike the idea of a flying 0/1 Bird being one of the best green cards; after all, green is the color of giant ground-pounders. Developers feel that there is only space for one one-mana accelerator creature in green in the Core Set, and everyone agrees that [Llanowar Elves](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) embodies how we want green presented a hundred times better than Birds does. The Birds were given a reprieve by the audience in “Selecting *Eighth Edition*” and another by their inclusion in *Ravnica: City of Guilds*, but I'd expect Elves to hold onto their Core Set slot for the foreseeable future.
 
@@ -133,7 +133,7 @@ Blue is definitely the worst color in *Ninth Edition*. The main part of that is 
 
 We've recently been trying to carve out some place for blue creatures to be the best at what they do (aside from the obvious card drawing—no one is complaining that [Thieving Magpie](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie) and [Thought Courier](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Courier) are bad), but at the current time it is simply overshadowed by white. Hopefully over the next few sets we'll be able to recapture some design space for blue creatures.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af80_blue.jpg)
+![](https://i.ormos.uk/8b/3e/8b3edc5e2a30b523bcfda1093b8aeafff2b68f38b191798c1edf46641a0be690.jpg)
 
 You may have noticed that blue lacks instant card drawing in the set as well. We've been backing off making those kinds of cards for a few years now as it is generally “too easy” for blue if it never has to tap mana on its own turn. Cards like [Whispers of the Muse](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whispers+of+the+Muse), [Fact or Fiction](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction), and [Opportunity](https://web.archive.org/web/20050819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opportunity) make countermagic better, and we believe there needs to be some tension in order for game play to be interesting. In other words, blue mages should be willing to tap mana on their own turn for some benefit.
 
@@ -145,7 +145,7 @@ There is still some deluded section of the audience that believes blue sucks now
 
 ### Was limited taken into account when making Ninth?
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/af80_packs.jpg)
+![](https://i.ormos.uk/a7/5d/a75da292d2d27950e329f734560e2aaac32daa29692d1ef0bb8c4946b50af7da.jpg)
 
 Of course! We love drafting, and on *Magic Online* the Core Set drafts are very, very popular.
 

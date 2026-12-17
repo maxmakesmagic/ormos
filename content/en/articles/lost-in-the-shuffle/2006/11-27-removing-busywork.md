@@ -91,7 +91,7 @@ render_recovery: []
 ---
 RecentlyI started teaching a class at the University of Washington. I knew I didn't want to teach a class in game design, since I don't trust myself to understand what I do when I design games, and certainly don't trust my ability to communicate it. So I decided instead to teach a class on the History of Games. As my notes began filling with dates that particular game forms were invented and how they spread, I began to suspect that this topic would be of interest to few people. It was the analogue of a history class that just taught names and dates – what I needed to do to bring the material alive was understand the reasons the history of games evolved the way it did – the characteristics of games, people, and cultures that drive game history. This was too big a topic for me to tackle in the short term, so I retreated to a class on the general characteristics of games, perhaps to return to the grand topic at some future date.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_rg1_picMain_en.jpg)
+![](https://i.ormos.uk/32/81/32815f46ef200a90b9e0a6c7997a9b495929aeacd3fd977b0ba26fd9bf38c5d0.jpg)
 
 However, I did find an example of the sort of force I was looking for, and that was the drive across game history to remove busywork. Busywork in a game are the things done that are necessary to play, but not really part of the fun. As with most definitions, this will have some gray areas, but to illustrate, some of the things that I would consider busy work are:
 

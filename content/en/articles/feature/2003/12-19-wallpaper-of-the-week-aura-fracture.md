@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Rebecca Guay's **[Aura Fracture](https://web.archive.org/web/20031219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aura+Fracture)** from *Prophecy*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_474_pic1_en.jpg)
+![](https://i.ormos.uk/8e/c4/8ec40a3de39fbcde949eaea89a0392737a00b80386ff781248d6d688ab69c846.jpg)
 
 [1024x768 pixels](https://web.archive.org/web/20031219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_AuraFracture_1024x768.jpg)  
 [800x600 pixels](https://web.archive.org/web/20031219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_AuraFracture_800x600.jpg)

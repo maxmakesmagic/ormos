@@ -62,4 +62,4 @@ The art ended up in the art "graveyard," that sad place inside Wizards' Multiver
 
 Instead of a Phyrexian monster stretched between planes, the art is now seen as a source of pure energy rescinding the existence of a marauding evil creature. In a classic story of art meets card, art loses card, art finds new card—the happy ending was finally achieved. The only sad character in this story might be the victim of the spell. Eat a blast of holy light, creature of darkness!
 
-![Judge Unworthy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Judge+Unworthy)
+![Judge Unworthy](https://i.ormos.uk/c0/7b/c07b3f9ff9cc15385d98912b81dfdcb027f29d21b7b5768a666303d0b42c812e.jpg)

@@ -107,4 +107,4 @@ Here is a large version of the final piece. Very little has changed.
 
 Finally, here is the card as you'll see it in booster packs.
 
-![Caller of the Claw](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caller+of+the+Claw)
+![Caller of the Claw](https://i.ormos.uk/1c/ef/1cef1b763406d614c36620e6e2598dfee80a9b969cc280adb652abf12a4269ff.jpg)

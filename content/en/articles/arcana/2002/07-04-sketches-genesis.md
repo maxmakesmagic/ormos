@@ -81,4 +81,4 @@ Here is a large version of his final piece.
 
 Finally, here is the card as you all know it today.
 
-![Genesis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis)
+![Genesis](https://i.ormos.uk/1a/6b/1a6b91c1e1eb90bafc5b08dad103379e9909f2c9dc2bb76492b21af637a70074.jpg)

@@ -408,7 +408,7 @@ The design lesson of this card is to learn the value of reexamining things you h
 
 ### Endless Whispers (*Fifth Dawn*)
 
-<figure class="card-frame"><a><img alt="ENDLESS WHISPERS" src="http://www.wizards.com/global/images/magic/general/ENDLESS_WHISPERS.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="ENDLESS WHISPERS" src="https://i.ormos.uk/5f/86/5f8617671adda4ba5347074cf9a244b45319ea90a5853f4ccc844aef0c31fd4d.jpg"></a></figure>
 
 If you ever get a job in Wizards R&D, here's what I strongly recommend you do on your first day. One, get access to Multiverse, the database we use for **Magic**. Two, pick an expansion and start reading the dev comments ("dev" stands for developer even though both design and development use this field). There is little richer insight into the **Magic** creative process than these notes. (This is why, by the way, Aaron and I both try to give you peeks at it when we can.)
 
@@ -469,7 +469,7 @@ My lesson for this card is this-have a lot of eyes look at it. Every person will
 
 ### Heartbeat of Spring (*Champions of Kamigawa*)
 
-<figure class="card-frame"><a><img alt="HEARTBEAT OF SPRING" src="http://www.wizards.com/global/images/magic/general/HEARTBEAT_OF_SPRING.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="HEARTBEAT OF SPRING" src="https://i.ormos.uk/dc/7e/dc7e31f644fa5aaa9355bef448e870783e0f64f69898ed381752f2c22d7d49c7.jpg"></a></figure>
 
 It's a green Mana Flare. How hard could this card be to design? It wasn't. In fact, I'm not sure if this card was really even designed. At best, Richard gets mad props for Alpha. No, the story of this card was not its creation but its journey to print. 
 

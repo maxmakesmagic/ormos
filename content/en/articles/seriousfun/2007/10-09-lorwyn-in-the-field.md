@@ -240,7 +240,7 @@ Not impressed.
 
 ### Purity
 
-![Purity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Purity)
+![Purity](https://i.ormos.uk/1e/f3/1ef35d0332ff97004350a01c423200e84d01dbe10d8708f74f743f9897f8f54a.jpg)
 
 I've mentioned before that our group fears the new. Our group yawns at Dragons, but [Purity](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purity)? That does what? *And* it flies? Oh, we'd better kill it.
 
@@ -359,7 +359,7 @@ The first thing to go was obviously [Gaddock Teeg](https://web.archive.org/web/2
 
 In a post-game analysis, Josh was shilling for [Aven Riftwatcher](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Riftwatcher) as the gap-filler of choice. It gets you 4 life, *and* it blocks in the air. Me? I'm not so certain; it goes away all too quickly, and I don't have a way to fetch it back when it dies. (Too bad [Eternal Witness](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) is a Human Shaman.) It'd stall some attacks, but not all. 
 
-![Loxodon Hierarch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Hierarch)
+![Loxodon Hierarch](https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg)
 
 Personally, I'm wondering whether [Loxodon Hierarch](https://web.archive.org/web/20071009000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Hierarch) isn't a good choice. As a 4/4, he gains life, and he makes it harder to kill your other guys. Being at 6 was what killed me; often, I was in a position to rally the next turn when I got taken out. If I'd been at 10 or 14, I would have won. But as Josh notes—and he *is* a better deckbuilder than I am—the Riftwatcher will prevent damage in addition to life-gaining.
 

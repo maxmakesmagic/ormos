@@ -61,7 +61,7 @@ archive_source:
   sha256: 4b8129bab38621538191cd7a6e93036eac03b86dc988b291775b36e70074bf8e
 render_recovery: []
 ---
-**Saletta Team:**![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/4a.jpg)*Ivan Curina of Team Babar*
+**Saletta Team:**![](https://i.ormos.uk/2d/20/2d204fda3c8d5583cb13d49cda4c31285ad8cb5966f0afdf0975c75eefd396ed.jpg)*Ivan Curina of Team Babar*
 
 *   Giuseppe Amante
 *   Fabio Borello

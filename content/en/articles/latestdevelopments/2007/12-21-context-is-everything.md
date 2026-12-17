@@ -99,11 +99,11 @@ render_recovery: []
 ---
 Is this *Magic* art good?
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/dl16_small.jpg)
+![](https://i.ormos.uk/8d/d0/8dd0aa763de3981c140090be5975dee671aada855d956419f934965fd8b8fe50.jpg)
 
 It's nearly impossible to know without context. Without seeing the rest of the art as a whole, it's impossible to know whether this particular portion of it is well-chosen and well-painted. To see this portion again in the context of the whole painting, click here:
 
-![Dauntless Dourbark](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/dl16_large.jpg)
+![Dauntless Dourbark](https://i.ormos.uk/13/8b/138bb2934fb636f071642836f24c5b3200c12900f26a11fb081d6d15e9522430.jpg)
 
 As it turns out, the art is good. Now here's a different question: Is this card powerful in tournament *Magic*? The answer is the same as for evaluating the tiny piece of the art: It's nearly impossible to know without context. So much of *Magic* revolves around the interactions between cards that evaluating whether any card is good in a *Magic* format depends enormously on the other cards available in the context of that format.
 
@@ -169,7 +169,7 @@ To avoid that, when we develop a weird combo piece like [Rings of Brighthearth](
 
 ### Context Ever-Changing
 
-![Teferis_Puzzle_Box](http://media.wizards.com/legacy/magic/images/cardart/9ed/teferis_puzzle_box.jpg)
+![Teferis_Puzzle_Box](https://i.ormos.uk/4a/65/4a65383544a6ba21a6efa36854323798cd5618cb5e21aa75a957ad00001792c0.jpg)
 
 So that's how incomplete context makes cards challenging to evaluate in power level: for readers in preview weeks, for players when a set comes out, and even for developers working on the inside. Here's the kicker: It's *good* that *Magic* cards are so challenging to evaluate, and that your evaluations are always changing as new sets come out. In fact, it's absolutely crucial. That's a lot of what makes *Magic* so intricate, so compelling, and so fun. You can think and think and play and play and learn and learn, and there will always be something new to explore and wonder about every time a set comes out. As you spend more time playing and thinking and deckbuilding, you can learn more and more about cards are good and what decks are good. But since the context is always incomplete, you'll never solve the puzzle completely.
 

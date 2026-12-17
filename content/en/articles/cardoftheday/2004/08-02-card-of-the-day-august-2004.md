@@ -173,7 +173,7 @@ Alpha rare. Shortly after *Legends* brought Mana Drain and Moat, control decks b
 
 #### Recall
 
-*Legends* rare. Formerly restricted in Type 1 and banned from Type 1.5, Recall is the only ![X Mana](http://magic.wizards.com/images/Symbols/X_mana.gif)![X Mana](http://magic.wizards.com/images/Symbols/X_mana.gif) spell to ever be banned or restricted. 
+*Legends* rare. Formerly restricted in Type 1 and banned from Type 1.5, Recall is the only ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif) spell to ever be banned or restricted. 
 
 **Card of the Day - mardi 10 août 2004** 
 
@@ -189,7 +189,7 @@ Alpha rare. Shortly after *Legends* brought Mana Drain and Moat, control decks b
 
 #### Part Water
 
-*Legends* uncommon. This and Recall were the first cards printed with ![X Mana](http://magic.wizards.com/images/Symbols/X_mana.gif)![X Mana](http://magic.wizards.com/images/Symbols/X_mana.gif) in the casting cost. Part Water’s casting cost also illustrates just how expensive unblockability effects used to be. 
+*Legends* uncommon. This and Recall were the first cards printed with ![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif) in the casting cost. Part Water’s casting cost also illustrates just how expensive unblockability effects used to be. 
 
 **Card of the Day - vendredi 6 août 2004** 
 

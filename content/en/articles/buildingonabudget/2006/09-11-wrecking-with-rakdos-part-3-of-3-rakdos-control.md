@@ -331,7 +331,7 @@ Games 10-16 were played with the final version of my Rakdos Control deck. As you
 **Out**: [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hit+%2F%2F+Run), [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Doom), [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire)  
 **In**: 3 [Loxodon Warhammer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer)
 
-![Loxodon Warhammer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Warhammer)
+![Loxodon Warhammer](https://i.ormos.uk/04/d4/04d4d316ef40c33bb78d68fcee4ed503fb6425282b3e13ea242cf58cd868c9af.jpg)
 
 In order to make room for the Warhammers, I took out one each of my removal spells. Three Warhammers is the right number, because I'm already running a low creature count, and the last thing I want is to draw multiple Warhammers in a game, and not have a creature to equip!
 
@@ -519,7 +519,7 @@ He gets stuck at two mana, so I disable him completely by destroying a land with
 
 **Game 2: Full Collapse ([Leyline of the Void](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void)/[Measure of Wickedness](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Measure+of+Wickedness).deck)**
 
-![Measure of Wickedness](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Measure+of+Wickedness)
+![Measure of Wickedness](https://i.ormos.uk/d0/9b/d09bbe96513809b729e022871173165e8281f5a710ad0df2eb88a51aa9611923.jpg)
 
 He draws three [Measure of Wickedness](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Measure+of+Wickedness), and combines them with [Leyline of the Void](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void) to prevent me from sending the Measures back to him. I can't kill him fast enough, and he ends up winning the game at two life. In my defense, I took a mulligan this game, and kept a hand one land and two Signets, and did not draw a second land until turn 5. Still, I probably should have taken the double mulligan – if any deck can deal with that, it's the Hellbent deck!
 

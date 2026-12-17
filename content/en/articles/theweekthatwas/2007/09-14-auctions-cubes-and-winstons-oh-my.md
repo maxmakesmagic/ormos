@@ -159,7 +159,7 @@ So how did the format's name change to Winston draft? Apparently Richard demonst
 
 ### Friday Night Magic: Can't Afford the Original Art?
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/jpnat07/Artist2.jpg)
+![](https://i.ormos.uk/06/7c/067ccf2716cae7c2e4c71cdf014374b4c27c653ac4b111ede9a6d79083acdc1f.jpg)
 
 If you have a several hundred dollars just lying around you can pick up the original artwork to [Wing Shards](https://web.archive.org/web/20070914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wing+Shards) by Daren Bader, who is pictured to the right showing off some of his original art. (Sorry, the [Deep Analysis](https://web.archive.org/web/20070914000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deep+Analysis) is off the market...I bought it at Japanese Nationals.) 
 

@@ -67,6 +67,6 @@ Today, the rules for such artifact-to-creature changes are well-established (as 
 
 In fact, it was printed as a non-creature artifact *that had power and toughness* to represent its ability:
 
-![Jade Statue](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jade+Statue)
+![Jade Statue](https://i.ormos.uk/6d/21/6d21de871e9fce065ce7c9b8363ff3695c4535b51f9cb64a51b736338ef19125.jpg)
 
 An additional tidbit of trivia: Norin the Wary, the character quoted in Jade Statue's flavor text, is also quoted on *The Dark* and *Chronicles* card [goblin shrine](https://web.archive.org/web/20040212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=goblin%2Bshrine), and on *Fifth* and *Sixth Edition's* [Animate Wall](https://web.archive.org/web/20040212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Animate%2BWall) and [sabretooth tiger](https://web.archive.org/web/20040212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=sabretooth%2Btiger).

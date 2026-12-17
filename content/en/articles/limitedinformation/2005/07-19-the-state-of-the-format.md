@@ -95,7 +95,7 @@ Moving on to the main bulk of the article, first of all I want to take a quick l
 > ***Betrayers***: [Waxmane Baku](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku), [Moonlit Strider](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonlit+Strider), [Split-Tail Miko](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Split-Tail+Miko), [Hundred-Talon Strike](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundred-Talon+Strike).  
 > ***Saviors***: [Moonwing Moth](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonwing+Moth), [Kitsune Loreweaver](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Loreweaver), [Plow Through Reito](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plow+Through+Reito).
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_sw75_picMain_en.jpg)
+![](https://i.ormos.uk/39/cb/39cb1da9c60db685466a099fd48036a2087e0d6b0492fcbc9b86971bd252c08b.jpg)
 
 There's pretty much nothing in the latter two sets that hits the level of the best three commons from *Champions*. White was still popular through *Betrayers* largely on the strength of [Waxmane Baku](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waxmane+Baku), but there are no dominating cards to replace the Baku or the Moth in *Saviors*. As a result white has fallen out of favour somewhat with many players and is no longer considered one of the top colours.
 
@@ -137,7 +137,7 @@ When pairing black with other colours, black-red is one combination that a lot o
 > ***Betrayers***: [Torrent of Stone](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Stone), [Frost Ogre](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Ogre), [Frostling](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostling).  
 > ***Saviors***: [Spiraling Embers](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiraling+Embers), [Barrel Down Sokenzan](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrel+Down+Sokenzan), [Sokenzan Spellblade](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sokenzan+Spellblade), [Akki Underling](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akki+Underling).
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_sw75_pic1_en.jpg)
+![](https://i.ormos.uk/f6/ee/f6ee367cdd14acb36015cd333a42604b107b68bf026b020b366bd6ca130f073e.jpg)
 
 The best red commons in *Champions* were amongst the bets commons in the set. However the colour lacked depth there and wasn't always a popular primary colour as a response. Many players' first-picks were one of the two powerful removal spells, which meant that red was often over-drafted considering its comparatively weak status.
 
@@ -153,7 +153,7 @@ You only need to look at Pro-Tour winner [Geoffrey Siron's deck](/en/articles/ev
 > ***Betrayers***: [Gnarled Mass](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gnarled+Mass), [Matsu-Tribe Sniper](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Matsu-Tribe+Sniper), [Sakura-Tribe Springcaller](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Springcaller).  
 > ***Saviors***: [Shinen of Life's Roar](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinen+of+Life%27s+Roar), [Elder Pine of Jukai](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Pine+of+Jukai), [Inner Calm, Outer Strength](https://web.archive.org/web/20050719000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inner+Calm%2C+Outer+Strength).
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_sw75_pic2_en.jpg)
+![](https://i.ormos.uk/3f/c3/3fc334334260475b7cf82470a55151f38de70cf0f3cd550a94aa08acab0766d0.jpg)
 
 Green was definitely thought to be one of the weaker colours in *Champions*, largely because it's first picks weren't really active cards, and it was quite slow in a fast format. Things picked up a little with *Betrayers* and have improved further now that *Saviors* is in the mix.
 

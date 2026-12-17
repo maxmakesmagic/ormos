@@ -61,7 +61,7 @@ archive_source:
   sha256: af461dc8ccb43b754f16a01ff2925e702c0aec4ce58eebe345fe1612384d89d8
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/lomoro.jpg)*Raffaele Lo Moro*
+![](https://i.ormos.uk/f8/58/f858810aab17d1731be85c50e8649628f11dc303a34fd3d4f05e049ddd6671e1.jpg)*Raffaele Lo Moro*
 
 **Raffaele Lo Moro:** The byes ruined us!
 

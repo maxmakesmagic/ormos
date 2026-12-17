@@ -518,7 +518,7 @@ Paul Sottosanti, Devin Low, and John Carter were the team that developed Vanguar
 
  
 
-![No Mercy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=No+Mercy)
+![No Mercy](https://i.ormos.uk/ca/a0/caa03e537554616e529d1d83a1a33a4e2e0d144e1bbbec51916ed5675649bf41.jpg)
 
 “For a long time **Phage** just had the [No Mercy](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=No+Mercy) ability, but late in the playtesting process we realized that not a single person had built a Phage deck. [No Mercy](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=No+Mercy) is powerful, but it's just not exciting, and it doesn't inspire any deckbuilding. Nate suggested that Phage should be able to impart her “untouchable” nature onto your creatures as well, and thus the current avatar was born.
 

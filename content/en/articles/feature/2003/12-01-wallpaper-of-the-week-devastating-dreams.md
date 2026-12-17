@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Tony Szczudlo's **[Devastating Dreams](https://web.archive.org/web/20031201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devastating+Dreams)** from *Torment*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_462_pic1_en.jpg)
+![](https://i.ormos.uk/6e/d7/6ed731a32d01b032c659308ce42d349025fd1d51c5d6d2d75e000c6b47f6885f.jpg)
 
 [1024x768 pixels](https://web.archive.org/web/20031201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_DevastatingDreams_1024x768.jpg)  
 [800x600 pixels](https://web.archive.org/web/20031201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_DevastatingDreams_800x600.jpg)

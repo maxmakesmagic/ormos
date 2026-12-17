@@ -107,7 +107,7 @@ Alpha rare. One of only three cards in **Magic** history to have appeared on the
 
 #### Mana Clash
 
-*The Dark* rare. Of the 155 **Magic** cards printed for the cost of ![Red Mana](https://magic.wizards.com/images/Symbols/red_mana.gif), only Mana Clash can (potentially) win the game on turn 1 without any other help. 
+*The Dark* rare. Of the 155 **Magic** cards printed for the cost of ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif), only Mana Clash can (potentially) win the game on turn 1 without any other help. 
 
 **Card of the Day - mercredi 21 juillet 2004** 
 
@@ -195,7 +195,7 @@ Alpha rare. One of only three cards in **Magic** history to have appeared on the
 
 #### Demonic Hordes
 
-*Alpha* rare. The other demon from the original core set, the *Alpha* version of Demonic Hordes mistakenly had “BBB” in the rules text rather than ![Black Mana](https://magic.wizards.com/images/Symbols/black_mana.gif)![Black Mana](https://magic.wizards.com/images/Symbols/black_mana.gif)![Black Mana](https://magic.wizards.com/images/Symbols/black_mana.gif). 
+*Alpha* rare. The other demon from the original core set, the *Alpha* version of Demonic Hordes mistakenly had “BBB” in the rules text rather than ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif). 
 
 **Card of the Day - mardi 6 juillet 2004** 
 

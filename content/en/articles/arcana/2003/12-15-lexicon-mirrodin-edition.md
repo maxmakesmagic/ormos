@@ -127,7 +127,7 @@ The goal of [The Lexicon](https://web.archive.org/web/20081004190158/http://www.
 
  ![Lumengrid Augur](https://i.ormos.uk/a4/87/a4877f762dd1ed8bbd9fb38aad9cbcdf09347230fcacdedfd3d0b55a67119f67.jpg) 
 
-**au·gur**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**au·gur**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
 *noun*
 
 1.  One of a group of ancient Roman religious officials who foretold events by observing and interpreting signs and omens.
@@ -139,7 +139,7 @@ The goal of [The Lexicon](https://web.archive.org/web/20081004190158/http://www.
 
  ![Empyrial Plate](https://i.ormos.uk/9d/e4/9de4552725aeaa9d982c0edff24bc6072378804fd58152f9f5666b0072bc31e2.jpg) 
 
-**em·py·ri·al** *variant of **empyreal***  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**em·py·ri·al** *variant of **empyreal***  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
 *adjective*
 
 1.  Of the sky; celestial.
@@ -151,7 +151,7 @@ The goal of [The Lexicon](https://web.archive.org/web/20081004190158/http://www.
 
  ![Galvanic Key](https://i.ormos.uk/bd/d4/bdd49a938302ee84429f819434c47c85a339ee235bff130cd9844ab1f8ec99fa.jpg) 
 
-**gal·van·ic**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**gal·van·ic**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
 *adjective*
 
 1.  Of or relating to direct-current electricity, especially when produced chemically.
@@ -164,7 +164,7 @@ The goal of [The Lexicon](https://web.archive.org/web/20081004190158/http://www.
 
  ![Hematite Golem](https://i.ormos.uk/35/19/3519290ef1826ddd746ad23306ff695a471991543e1fddde7da7b038941ea7f8.jpg) 
 
-**he·ma·tite**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**he·ma·tite**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
 *noun*
 
 1.  A black or blackish-red to brick-red mineral, essentially Fe2O3, the chief ore of iron.
@@ -175,7 +175,7 @@ The goal of [The Lexicon](https://web.archive.org/web/20081004190158/http://www.
 
  ![Mesmeric Orb](https://i.ormos.uk/89/7a/897a9dffc8811ec322824ec962feb326c343a96fe5d389464858b456e32d7052.jpg) 
 
-**mes·mer·ic**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**mes·mer·ic**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
 *adjective*
 
 1.  attracting and holding interest as if by a spell: *she had a warm mesmeric charm*.
@@ -186,7 +186,7 @@ The goal of [The Lexicon](https://web.archive.org/web/20081004190158/http://www.
 
  ![Auriok Transfixer](https://i.ormos.uk/6b/cf/6bcfe405705b93c8b1ff4fb0c8a3e568eb9d02ec5b9fab3270762ccc8eb74e68.jpg) 
 
-**trans·fix**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**trans·fix**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
 *transitive verb*
 
 1.  To pierce with or as if with a pointed weapon.

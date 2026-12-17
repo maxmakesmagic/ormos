@@ -112,4 +112,4 @@ An interesting addition here in the final art is the blindfold over the jushi's 
 
 And here's the card in its final state, as you can see in booster packs of *Saviors of Kamigawa*. Draw some cards with uncastable spells (and a little help from Matt Thompson) with [Evermind](https://web.archive.org/web/20050615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evermind)!
 
-![Evermind](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evermind)
+![Evermind](https://i.ormos.uk/19/6b/196b82168d3e40b2cec8fe487461e787940bf976aa589c98ed50fb35f97c9750.jpg)

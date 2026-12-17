@@ -63,11 +63,11 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Terese Nielsen's **[Gaea's Skyfolk](https://web.archive.org/web/20040123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Skyfolk)** from *Apocalypse*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_488_pic1_en.jpg)
+![](https://i.ormos.uk/ef/cf/efcf362877ca997047414147e304f62f125b961bf06fc8b661844ca49eb69728.jpg)
 
 [1024x768 pixels](https://web.archive.org/web/20040123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_GaeasSkyfolk_1024x768.jpg)  
 [800x600 pixels](https://web.archive.org/web/20040123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_GaeasSkyfolk_800x600.jpg)
 
-![Gaea's Skyfolk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Skyfolk)
+![Gaea's Skyfolk](https://i.ormos.uk/52/af/52afb4fd72c9122796e808dee9c2bd1251faa0c8a67eefba458092eff8d93b8f.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20040123000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

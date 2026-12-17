@@ -71,4 +71,4 @@ One such flavor journey is a series of red cards related to flowstone. Flowstone
 
 ![Flowstone Crusher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flowstone+Crusher)
 
-![Flowstone Slide](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flowstone+Slide)
+![Flowstone Slide](https://i.ormos.uk/49/ad/49ade69177fa6410d983bb77481ebbce36e87af562973218167753aca522e76e.jpg)

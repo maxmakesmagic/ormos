@@ -74,7 +74,7 @@ When I moved from the web team to R&D last fall, I was assigned Mike Donais’ o
 
 I’m Aaron Forsythe, former modest *Magic* professional, former editor and Content Manager of this very website, and current *Magic* developer. I was recently assigned the somewhat daunting task of filling Randy Buehler’s capable shoes as the “other voice of R&D” here on **magicthegathering.com**. (We all know Mark Rosewater is the lead vocalist; I can only hope to be Mike Mills to his Michael Stipe.) But I was talking about my new desk…
 
-Poor Mike Donais. With his traitorous brother Jeff leaving Wizards for Upper Deck, the suits around here figured Mike was an immediate conflict-of-interest liability and gave him the axe. Rumor has it that they framed him by putting packs of Yu-Gi-Oh! cards in his desk drawers. I shed no tears, however, because that turn of events opened up a sweet desk in the middle of all the action in R&D.![Altoid freak and Magic expatriate Mike Donais](http://media.wizards.com/legacy/global/images/mtgcom_daily_af1_picmain_en.jpg)
+Poor Mike Donais. With his traitorous brother Jeff leaving Wizards for Upper Deck, the suits around here figured Mike was an immediate conflict-of-interest liability and gave him the axe. Rumor has it that they framed him by putting packs of Yu-Gi-Oh! cards in his desk drawers. I shed no tears, however, because that turn of events opened up a sweet desk in the middle of all the action in R&D.![Altoid freak and Magic expatriate Mike Donais](https://i.ormos.uk/ab/f7/abf720df8df53bc88cce761a5e668f4ddb77cb2c9c6e4af77e34a0714c3a139e.jpg)
 
 So I lied a little. Mike still works here; he simply moved from what we call “card-side R&D” to RPG (role-playing games) R&D to work on something called **Dungeons & Dragons**. **Dungeons & Dragons**, or **D&D** for short, is a weird game that I’m told is like EverQuest for people without computers. I can’t imagine it lasting. Anyway, Mike moved over there along with Andrew Finch, another long-time card-side guy, leaving two empty seats in *Magic* land.
 
@@ -185,7 +185,7 @@ The deck’s main plan was to use Autospell as a control element, getting free c
 
 For the most part it worked very well. How can you lose with a free [Burning Wish](https://web.archive.org/web/20040214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish) every turn? Goblins were a main weakness, but I should have been able to compensate for that. But that’s neither here nor there.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af1_pic1_en.jpg)
+![](https://i.ormos.uk/08/cf/08cfae706bedc5fb6344e6782e0693f6f8856d7390e665ba14114bb33dfc9d58.jpg)
 
 Autospell, for all its redeeming qualities, was sadly short-lived in *Scourge*. One strike against it was that [Siege-Gang Commander](https://web.archive.org/web/20040214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander), [Goblin Warchief](https://web.archive.org/web/20040214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief), and [Sulfuric Vortex](https://web.archive.org/web/20040214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfuric+Vortex) made red extremely powerful in the set, and the team was not keen on adding another potential powerhouse to an already loaded color. The other strike was that ol’ Rosewater had his eye on the card for *Mirrodin* design. I could only stand back and sniffle as my favorite deck was dismantled for good. Those jerks.
 

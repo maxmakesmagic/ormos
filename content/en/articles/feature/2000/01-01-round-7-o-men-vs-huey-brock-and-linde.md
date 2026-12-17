@@ -61,19 +61,19 @@ archive_source:
   sha256: c584f437e1184403e053fea082cb1b04f8ede7b37ceb051af811646729c44b01
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/905.jpg)*O-men vs. Huey, Brock, and Linde*
+![](https://i.ormos.uk/67/fd/67fd4b47aeee919b5e326b82fbc536914b3e7f303b6fe9c11ee99599ce54cec8.jpg)*O-men vs. Huey, Brock, and Linde*
 
 For years now, the center of Pittsburgh Magic has been the Original Hot Dog Shop located in the Carnegie Mellon University student center. Known affectionately as "The O," it has been visited by Magic players from around the world and everyone of them has been wowed by the size of the french fries (one order feeds a large family, or one maybe two Magic players) and the quality of the magic that is played there, on the back tables. Ron Kotwica, Nathan Heiss, and Mike Patnik have been regulars there for years and named themselves after this beloved establishment for Grand Prix Columbus. The O-men took of Huey, Brock, and Linde in the seventh and final round of day 1, with the winner being in great shape for day 1 and the loser forced to cross their fingers and hope for a tiebreaker miracle. At 17th and 18th place coming into the round, anything but a win was likely to eliminate either team.
 
 All three match-ups turned out to be mirrors. Black-red in seat A, 5-color green in the middle, and blue-white splash whatever was left over in seat C. (Both teams departed from the status quo move of having control in the middle - this will be an interesting aspect of the format to keep an eye on during the draft because control beats aggressive green "grizzly bear" decks, but it loses to 5-color specials full of bombs.)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/907.jpg)*O-men*
+![](https://i.ormos.uk/c3/c8/c3c802240e604630b972bc6f7333c30aaac699052ddede3d3426b84da11b6fc4.jpg)*O-men*
 
 Billy "Baby Huey" Jensen got off to a great start against Heiss when he used a doubly kicked Thornscape Battlemage to kill a Kavu Recluse that was enchanted by Bloodfire Infusion and a Sparring Golem. Heiss never recovered and was still muttering about "that savage Battlemage" at the end of the game. Matt Linde and Brock Parker each also took game 1. Kotwica turned to me before game 2 and claimed his sideboard for the mirror match was amazing.
 
 Jensen continued to wreck Heiss's dreams, pointing Temporal Spring at a land that was enchanted with Fertile Ground. Huey seemed to apologize when he finished Heiss off with Zanam Djinn and Ancient Spider saying "my deck is really good." Kotwica struck back moments later, though, Zapping away Parker's Tsabo's Assassin. Kotwica then enchanted his Nightscape Familiar with Quicksilver Dagger. Parker winced as he played his answer - Urborg Shambler! Kotwica drew a card as a response, but his board was suddenly clear while Parker had Loafing Giant, a 4/3 Shambler, and a Rogue Kavu. The two players traded creatures and removal for a few turns, playing one kicked Magma Burst each and Kotwica threw Planar Despair in for good measure. That left just Parker's Loafing Giant in play. It knocked Kotwica don to 4 and then he drew Urborg Skeleton. Suddenly the game was stalemated.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/906.jpg)*Huey, Brock, and Linde*
+![](https://i.ormos.uk/4c/55/4c5581a619371590072bd04da0e3178dd786bafb35910f65b7cc6263ce070e2f.jpg)*Huey, Brock, and Linde*
 
 Meanwhile Linde had all the answers against Patnik. Exclude your Voice of All. Dromar's Charm your Sabertooth Nishoba. Tap your attackers. My Flagbearer means you can't cast the Cloak that's in your hand. Linde eventually drew an attacker - Angel of Mercy - and the end seemed to be in sight.
 

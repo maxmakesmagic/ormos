@@ -54,7 +54,7 @@ render_recovery: []
 ---
 ## Top 8 Profiles
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/887.jpg)
+![](https://i.ormos.uk/45/ff/45ffc46a560dcf63f602dd78180cbb3f9bf97d900b59f4ab00ae6f85924ad0c1.jpg)
 
 ### Roman Kubera
 
@@ -74,7 +74,7 @@ render_recovery: []
 **What would you change your deck if you were to play this Grand Prix again?**  
  I would change my sideboard, my main deck is good but my sideboard is constructed awfully.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/894.jpg)
+![](https://i.ormos.uk/56/26/5626f7ac77a9318033f05a9c5dbecd2636ac746cf79a00f736e975804597529d.jpg)
 
 ### Michal Marcik
 
@@ -100,7 +100,7 @@ render_recovery: []
 **What would you change your deck if you were to play this Grand Prix again?**  
  I wouldn't play Fact or Fiction anymore.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/890.jpg)
+![](https://i.ormos.uk/61/bd/61bd5cc9a454f30a8959b38b0dc9ea7c11ce9671b33a01441ebcc211774e1763.jpg)
 
 ### David Linder
 
@@ -126,7 +126,7 @@ render_recovery: []
 **What would you change your deck if you were to play this Grand Prix again?**  
  I'd change a few cards in my sideboard.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/888.jpg)
+![](https://i.ormos.uk/a8/11/a81183a798a3e002aaef6a83e45f0658ebbd99c7311a03ef80e5a7e2d1edfbc8.jpg)
 
 ### Mattias Kettil
 
@@ -152,7 +152,7 @@ render_recovery: []
 **What would you change your deck if you were to play this Grand Prix again?**  
  Nothing. I'm very happy with my deck choice.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/889.jpg)
+![](https://i.ormos.uk/70/cf/70cf235e21cd01661ea45495cf8d7180f44693a5ddccdf76dec72df6ada1906e.jpg)
 
 ### Rickard Österberg
 
@@ -179,7 +179,7 @@ render_recovery: []
 **What would you change your deck if you were to play this Grand Prix again?**  
  Don't know.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/893.jpg)
+![](https://i.ormos.uk/e4/be/e4be17da8aedb9c59dfe7fd6c3197c1b263e4b34bdbd8bddd97a12913a073071.jpg)
 
 ### Felix Schneiders
 
@@ -204,7 +204,7 @@ render_recovery: []
 **What did you play and would you change your deck if you were to play this Grand Prix again?**  
  I played U/B/R and I would play the same deck, with maybe more land or cantrips (Opt, Repulse, Exclude)
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/891.jpg)
+![](https://i.ormos.uk/a7/fe/a7fe38cbfc36d3eabc549e0106cd7dc457277bb55896aee568ede0b768758660.jpg)
 
 ### Marcin Sados
 
@@ -229,7 +229,7 @@ render_recovery: []
 **What would you change your deck if you were to play this Grand Prix again?**  
  I would take out the Kavu Cameleons from the sideboard.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/892.jpg)
+![](https://i.ormos.uk/06/91/06914f8fd17c72e335875e79bc09802034cd6b0e09dd22e6c33173c9e5a4ef19.jpg)
 
 ### Przemek Oberbek
 

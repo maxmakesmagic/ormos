@@ -603,7 +603,7 @@ I've never gotten to know Tim very well, but of all of the people on the Writer'
 
 Okay, I'm not just naming Mark to fill up the Invitational with Canadians. Yes, Canada is great, but that's not why I'm naming my friend Mark. Mark is the one candidate who is most likely to cause a ruckus or stir up a bit of excitement. It would be unfair to label his verbal barbs “trash talk” - this guy uses words with a talent that approaches art. I can't repeat many of the best zingers that I've heard from Mark, but I know I'd be looking forward to what he'd write about after the event. Just on the strength of what I expect would be a most fantastic tournament report, I've got to give Mark his shot at having his own card.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/natus03/864.jpg"><br><i>US Nationals ‘03</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/2c/9c/2c9c9a287e4382bea06c3c258a8668684cf494457246ee4ccedbbbf56fd5975e.jpg"><br><i>US Nationals ‘03</i></td></tr></tbody></table>
 
 *#5: Neil Reeves*
 

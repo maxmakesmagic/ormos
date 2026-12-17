@@ -95,7 +95,7 @@ Before **Magic** celebrity Mark Rosewater got a full-time job at Wizards of the 
 
 * * *
 
-![10 Mental Locks of Magic by Mark Rosewater](http://media.wizards.com/legacy/global/images/mtgcom_feature_234_pic2_en.jpg)
+![10 Mental Locks of Magic by Mark Rosewater](https://i.ormos.uk/48/a4/48a45f72d893dcd57a8d28a159ab0aa9f5f760c0ff1faa46580581ccb350d600.jpg)
 
 ### by Mark Rosewater
 
@@ -109,7 +109,7 @@ This idea that "bigger means a shorter game" doesn't' stop with just creatures. 
 
 This way of thinking neglects the tradeoff one makes for the bigger cards and effects. They offer increased power, but at the cost of decreased control. Take big creatures. They all have significantly high casting costs and/or difficult upkeep demands. Therefore, reliance on big creatures (and their increased power) means dependence on luck (decreased control). The big artifacts, too, have high casting costs and the added problems of expensive activation costs ([Aladdin's Ring](https://web.archive.org/web/20041011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aladdin%27s+Ring) costs eight to cast and eight more to use), restrictions (many artifacts, like the [Rocket Launcher](https://web.archive.org/web/20041011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rocket+Launcher), cannot be used on the turn they enter play), and limited uses ([Nevinyrral's Disk](https://web.archive.org/web/20041011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk), in most circumstances, gets used only once). Loss of control is most apparent in spells with big effects. If your welfare rests on keeping a particular artifact in play, a [Shatterstorm](https://web.archive.org/web/20041011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatterstorm) becomes useless.
 
-![The Duelist #4](http://media.wizards.com/legacy/global/images/mtgcom_feature_234_pic1_en.jpg)
+![The Duelist #4](https://i.ormos.uk/a0/d1/a0d1055532aa6b7ac9992f97e107d97a45cba9fd3260c0932b941d6b9ca4a389.jpg)
 
 The final example of this lock is what I call the "make your own" type. Instead of casting big creatures, some players like to make them by piling enchantments on a small creature, thinking it can win the game alone. Here the loss of control comes as increased vulnerability. Relying on one creature to win is a problem when common spells in most colors can destroy it. Big creatures and spells have their place, but balance them with smaller, less costly cards. As a friend used to joke: "I have a deck that automatically defeats my opponent on my tenth turn. All I need is an opponent who'll let me survive that long."
 
@@ -161,7 +161,7 @@ The answer is threefold. First, it allows you to squeeze extra resources out of 
 
 ### 10\. "All I Need Is Life"
 
-![Art by Heather Hudson](http://media.wizards.com/legacy/global/images/mtgcom_feature_234_picmain_en.jpg)
+![Art by Heather Hudson](https://i.ormos.uk/1e/27/1e273539f3209eea62f90e2a5487f9d167a7ea6adfedffc56eaee3376ef601fb.jpg)
 
 **T**his mental lock falsely assumes that gaining as much life as possible will lead to victory. The idea is that a player who can accumulate enough life will win simply by outlasting the opponent.
 

@@ -61,7 +61,7 @@ archive_source:
   sha256: 0689ad46f59e3eb62b4cfb954fc163709a76912e0ae1180440fb288b2857c435
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/clegg.jpg)*Dan Clegg*
+![](https://i.ormos.uk/41/b9/41b940c630251c94828d77ab368505b0e92e273aca5196c3a6c8897231ecd94b.jpg)*Dan Clegg*
 
 Pro Tour Barcelona semifinalist Dan Clegg, known to some as "the Slug", faced of against Noah Boeken, current European Champion. The draft was full of strange situations, as complains about differences in the times to draft and internal conflicts between members of [www.alphabetaunlimited.com](http://www.alphabetaunlimited.com/). During deck construction, Ryan Fuller had to calm Chris and Noah down and build some confidence for the final games.
 
@@ -107,7 +107,7 @@ While they were silently sideboarding and shuffling Ryan and Peter were locked i
 
 As Noah took a mulligan their spirits were exact opposites. Dan was extremely calm and with a low voice pronouncing every word very, very slowly. Noah, on the other hand could hardly keep seated. He cursed his deck, hit the stuffed duck, talked to everyone, commented on the games... he was either a nervous wreck or simply filled to the brim with adrenaline.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/boeken.jpg)*Noah Boeken*
+![](https://i.ormos.uk/85/db/85db13b5069d5bfe35dff8debf7d0e1fc2172d5579501232648d285796bb988b.jpg)*Noah Boeken*
 
 Dan took a mulligan as well and played a second turn Shivan Zombie. Noah dropped a Caldera Kavu and took the damage as Ryan Fuller finished his match with a clean, and very fast, 2-0 result. Clegg played a Kavu Scout and a Kavu Monarch as the first middle game finished after Justin Rider spent a full five minutes considering Chris last ditch attack, which turned out to be a bluff since he didn't have any trick up his sleeve.
 

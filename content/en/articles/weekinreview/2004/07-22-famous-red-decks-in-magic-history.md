@@ -345,7 +345,7 @@ Dave Price, already a popular player and writer for The Dojo and *Duelist* magaz
   
  
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/gpnj02/928.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Seth Burn (bottom left) GP NJ '02</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/e5/9d/e59d8395b7f6865de72b41fb4a7d2413c28910bbd5763bf269359d3227024f25.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Seth Burn (bottom left) GP NJ '02</td>&#10;    </tr>&#10;  </tbody></table>
 
 Sligh once again returned to the premier event spotlight in the round of Extended qualifiers in 2000. Seth Burn, a New York deck builder with a weak spot for Mountains, has done much to advance the archetype. His most successful Sligh build came in this format, and like Jay Schneider he was not the one to directly benefit. Seth gave me his deck list for Grand Prix: Seattle where I made top 8 with it, losing to the eventual champion Bob Maher. I then earned two more GP top 8's with the deck that season and it could have become the most successful archetype of the format if NecroDonate had not reared its ugly head right around that time.
 
@@ -404,7 +404,7 @@ Sligh once again returned to the premier event spotlight in the round of Extende
   
  
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/USNAT00/images/USFBenafel.JPG">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Benafel, US Nationals '00</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/2b/72/2b725dc1e5fbfc61abb4898a29d3d4f05e9039f68f48827e345ca274f2757f42.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Benafel, US Nationals '00</td>&#10;    </tr>&#10;  </tbody></table>
 
 While Sligh continues to be the dominant way of building red decks, other strategies have certainly come up, and done well, over the years. Perhaps the closest to the Sligh archetype yet different enough to discuss separately is Ponza. Designed, among others, by **magicthegathering.com** columnist Adrian Sullivan, Ponza combines fast creature beatdown with land destruction instead of heavy burn. Some builds rely heavily on weenie creatures while others play very few creatures in favor of a more controllish strategy. One of the most successful such builds was played by Chris Benafel to a second place finish at U.S. Nationals in 2000.
 
@@ -465,7 +465,7 @@ While Sligh continues to be the dominant way of building red decks, other strate
   
  
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/images/ennat04/fin1.jpg)
+![](https://i.ormos.uk/98/3e/983e712f6ced888ec52ebb95b890a39978a2bb636158745b8794afbf3697ec2a.jpg)
 
 Another historically important mono-red build is "Red Deck Wins" (also referred to as RDW, Red Deck Wins 2000, RDW2K, you name it) by John Ormerod. Ormerod is one of the top deck designers in the game and has worked with many of the game's best-known players, including Zvi Mowshowitz and Kai Budde. He's also enjoyed recent success by winning this year's England National Championships. His Red Deck Wins creation was played by Dan Paskins in the 2000 English National Championship. It went on to show up at the top of the standings both at the European Championships and Worlds that year. Sigurd Eskeland made top 16 at Euros with this build.
 
@@ -576,7 +576,7 @@ It wasn't Dan, but Wolfgang Eder who made the most recent important addition to 
   
  
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/frnat04/win.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Ruel, Nassif, and Peset</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/27/e0/27e0c55b777437bf203780a22c92631891c63ea1bdf415cc2aacd190302ea037.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Ruel, Nassif, and Peset</td>&#10;    </tr>&#10;  </tbody></table>
 
 French players clearly knew this would be Red Week! Ruel won the tournament with Goblin Bidding, defeating Nassif's mono-red land destruction (which you might call Ponza) in the finals. They are joined on the national team by Alexandre Peset, who also played Goblin Bidding. A total of 6 of the top 8 decks in that tournament were mono- or primarily red!
 

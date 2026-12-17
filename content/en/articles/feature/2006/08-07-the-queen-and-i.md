@@ -836,7 +836,7 @@ Hello dear readers. I am Tomi, and I am here to tell you of the magical tourname
 > 
 > ***Magic: The Gathering*** - LOL, whatever you topdecker, I can't believe you play that.
 
-![](http://www.wizards.com/sideboard/images/ptnor01/a706.jpg)
+![](https://i.ormos.uk/08/72/0872904d99a5dbef94c1537adf2ee49b65f6b5703d8291df54bd7a712adb1a8e.jpg)
 
 But before we get into all that, it is appropriate that I introduce myself. Way too modest to do it with my own words, I shall use those of my fellow competitor at a side event draft at Nationals: “Some years ago… you used to be fairly good… right?” I would have to agree with his observation. I basically grew up playing this game for the past ten years and somewhere in there I had good finishes. My speciality were the Constructed formats and I would often be seen playing something fairly cool. Tier two, homebrew, any60… call it what you want. I did considerably worse at Limited and have been at the absolute last draft table of both a Pro Tour and the World Championships.
 
@@ -850,7 +850,7 @@ Also not bad:
 
 I qualified for English Nationals via rating. I have lived in London for the past year, so my ratings were moved to the English page. In order to gain a citizenship, I would have to stay here for god knows how many years, do all these tests, and/or marry a citizen. In order for Wizards to consider me English, I just have to inform them of an address change. No wonder companies are more effective than countries - they have less bureaucracy.
 
-<table><tbody><tr><td><img src="http://wizards.com/sideboard/images/ennat06/moore.jpg"><br><i>Tomi's roommate and 2005 English National Champion Richard Moore</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/ef/4c/ef4cb37acb3867174d6e682732e8388a7cf32fdf9ce84ffc6f01fefd2cb53f3b.jpg"><br><i>Tomi's roommate and 2005 English National Champion Richard Moore</i></td></tr></tbody></table>
 
 I did not have much time to test. I even skipped the *Coldsnap* prerelease, as I had had a lot of ice cream the night before (family site) and felt considerably ill. I borrowed loads of cards on ***Magic** Online* from my Texan buddy Jim Mason and played with a few decks. I kept losing in the Constructed queues to this same guy with a U/G Snake deck. First, I reacted like any sensible **Magic** player trying to find the best deck (omg lol this guy whatever I was probably unlucky), but then my roommate Richard Moore suggested we try out the Snakes ourselves. It worked wonders in the casual room and after some tweaking, we had a deck.
 

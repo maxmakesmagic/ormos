@@ -113,9 +113,9 @@ This installment covers some nifty tricks involving *Onslaught* cards that I, an
 
 ### Buried Alive + Patriarch's Bidding
 
-![Buried Alive](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Buried+Alive)
+![Buried Alive](https://i.ormos.uk/a3/0e/a30e872f7c6522e339f35b2b73986b01f9bd65e81fa72ba68b99266572f1dcbb.jpg)
 
-![Patriarch's Bidding](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patriarch%27s+Bidding)
+![Patriarch's Bidding](https://i.ormos.uk/32/96/32961bfee248409cdd1134e7bd0de02bcd2203fdf49f9b9ab599c38166150077.jpg)
 
 ![Buried Alive + Patriarch's Bidding](https://i.ormos.uk/be/bc/bebcd89dba9ddcb232503209253bc31e2eaf76810e08b7221e38342d1a7b6730.jpg)
 
@@ -125,7 +125,7 @@ Want a quick and dirty kill? Bury three [Blistering Firecat](https://web.archive
 
 ### Enchantress's Presence + Words of Wind
 
-![Enchantress's Presence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enchantress%27s+Presence)
+![Enchantress's Presence](https://i.ormos.uk/91/10/9110f7435aecd095a6a8d4fa95145810c4c5a9468dad97228a49da84c059b6ad.jpg)
 
 ![Words of Wind](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Words+of+Wind)
 
@@ -149,9 +149,9 @@ Don't forget to attack with your [Birds of Paradise](https://web.archive.org/web
 
 ### Nantuko Husk + Faceless Butcher
 
-![Nantuko Husk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Husk)
+![Nantuko Husk](https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg)
 
-![Faceless Butcher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faceless+Butcher)
+![Faceless Butcher](https://i.ormos.uk/87/ff/87ff642542a46397f4181248b7dee298f0e26fad3ea7445ab3c5275559fa3b9a.jpg)
 
 ![Nantuko Husk + Faceless Butcher](https://i.ormos.uk/d5/78/d5785244fb45bf5561d1959e053b5dede5b74a7f63a8288e4c3a17eaff099e68.jpg)
 
@@ -177,7 +177,7 @@ But my favorite use is with creatures that have reusable comes-into-play effects
 
 ### Wirewood Savage + Beast Attack
 
-![Wirewood Savage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Savage)
+![Wirewood Savage](https://i.ormos.uk/a4/2f/a42ff83ab0f954fb3b76a9c194793a98ee2afe072ce585b5bed91075e5d05be7.jpg)
 
 ![Beast Attack](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beast+Attack)
 
@@ -219,9 +219,9 @@ Needless to say, your opponents probably won't elect to continue the chains very
 
 ### Biorhythm + Evacuation
 
-![Biorhythm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Biorhythm)
+![Biorhythm](https://i.ormos.uk/ef/69/ef69a02a941aa686fba74c0a80f5576180eeaf821a579f2bdf1b3ff3924f9df4.jpg)
 
-![Evacuation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evacuation)
+![Evacuation](https://i.ormos.uk/0a/87/0a876ce1258f23113d9799e170d00845099acded549d56239aa7e6582cdd094e.jpg)
 
 ![Biorhythm + Evacuation](https://i.ormos.uk/35/74/3574bdf093e1c2fbce5e02fbf13dcc782daff13b3c1b85d43dcb51c33d26dc83.jpg)
 

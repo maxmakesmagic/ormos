@@ -141,13 +141,13 @@ After all that prep work, here’s the fun part! Let’s take a look at two shee
 **Banshee**  
  If you think this card looks familiar, you’re right. Howl from Beyond in *Alpha* is the exact same card, only in black instead of blue. Since blue isn’t very good at pumping up creatures’ power, it makes sense that this card got killed.
 
-**Kobold**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Kobold**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  This card got split off into three different cards for the set: Crimson Kobolds, Crookshank Kobolds, and Kobolds of Kher Keep. Note that in the playtest file, you don’t know what color this guy is!
 
-**Phoenix**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Phoenix**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  This is supposed to mean that on your next turn after it is put into the graveyard from play, it comes back into play tapped. It cleaned up during the development process into Firestorm Phoenix.
 
-**Gaseous Form**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Gaseous Form**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  I discussed this one earlier.
 
 **Cyclops**  
@@ -165,24 +165,24 @@ After all that prep work, here’s the fun part! Let’s take a look at two shee
 **Giant Sand Flea**  
  All I have to say about this card is thank God it didn’t get made. I would have been pretty unhappy to open up a 5 mana 1/1 creature with such a marginal ability. Mesa Pegasus is looking pretty strong right now.
 
-**Lycanthrope**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Lycanthrope**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  This is a pretty cool concept for a creature. We actually used something similar to in on a card from *Visions* called Lichenthrope (big groan for the pun). The summon Lycanthrope card in *Legends* turned out to be Lesser Werewolf.
 
-**Sphinx**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Sphinx**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  A 4/5 flier is really out of flavor for green. Besides, the cool ability that ended up on Petra Sphinx is much more flavorful for a Sphinx, even if it isn’t really a white ability.
 
-**Shield Wall**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Shield Wall**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  Red isn’t very good at increasing toughness, so this card was correctly moved into white during development. Interestingly enough, Richard's original versions of Castle and Holy Armor were also red. There must have been an important decision early on to switch defensive cards from red to white.
 
 ![](http://www.wizards.com/global/images/mtgcom_feature_22_pic3_en.jpg)
 
-**Lifeblood**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Lifeblood**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  This card got significantly better during development. Even though it lost the bonus for Swamps, you don’t have to pay a mana for it to work and the casting cost dropped by 2. Lifeblood as it got printed used to be my favorite multiplayer card. Of course, that’s when multiplayer rules had it triggering on all opponents, not just one!
 
-**Summon Soul**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Summon Soul**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  This card ended up getting moved to blue, although if I had to pick a color for it to be in today, I would have to say green since green is very good at generating mana from creatures.
 
-**Dimensional Cube**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Dimensional Cube**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  This card would probably be broken if it didn’t cost 7 mana. By then, it will let you play your 11- or 12-cost monsters instead of your 7- or 8-cost ones. When *Legends* was released, the most expensive creature with at least 4 generic mana in the cost was the mighty Akron Legionnaire at ![6 Mana](https://i.ormos.uk/2d/12/2d12c8318f11a9188ce9fdd831b87ed97536df32e65841004ce583d399c4b454.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif). Somehow, I’d rather just have the eighth land than the Cube. Planar Gate may have descended from Dimensional Cube after several iterations.
 
 **Holy Ankh of Ra and Unholy Ankh of Set**  
@@ -191,16 +191,16 @@ After all that prep work, here’s the fun part! Let’s take a look at two shee
 **Staff of Rule**  
  I’m not really sure what this card does. I think it means that all non-creature artifacts are just “off” when it comes to anything they would do to the controller of this card. Its unclear weather or not artifacts can affect the controller’s creatures or lands (does Gauntlet of Might do anything?) and lets not even get into the paradox of this thing turning itself off! The development team was probably correct in killing it.
 
-**Foundation Entice**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Foundation Entice**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  When I first looked at this card, I thought it a was green card similar to a number of blue cards that have been made throughout the years, such as Brainstorm and Sleight of Hand. Then I realized it was an enchantment, which was really confusing, because there is no activation cost. Aaron came to the rescue and pointed out that it turned into Sylvan Library. I could tell that he was laughing at me for not realizing it sooner, but I claim to still have been befuddled by Staff of Rule.
 
 **Time Slip**  
  This is one cute card. I’m not sure if the cost means the caster is supposed to pay an extra ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) for each extra turn they want, or if you are just supposed to just count up the lands they have that would provide ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) and then divide that by 2 to figure it out. Either way, its doubtful that the opponent would live through all of the caster’s extra turns to be able to make use of the extra turns they would have coming.
 
-**Life Matrix**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Life Matrix**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  This original functionality had you paying 2 extra mana when you played a creature to give it a counter you could then remove later to regenerate. This is a pretty hefty price, especially since the artifact alone costs 7 mana. For the final version, the base cost was trimmed down while the activation went up. Still not a great card, but much better than the way it started out.
 
-**Mirror Universe**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
+**Mirror Universe**  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  
  Clearly the most powerful card in the entire set prior to the *6th Edition* rules change, you can see that the original version cost a bit more than the Mirror we know and love. Was it too powerful? There was a time when you could tap your lands during your untap *before* you untapped them and then tap them again to take two points of mana burn per land, bringing yourself down to one life, and then tap your City of Brass during your upkeep for the extra one point of damage necessary to bring you down to 0 life before you swapped life totals with your opponent. That trick was so powerful that it dominated the Type 1 environment for quite some time, and it was so rules tricky that it spurned many an argument. But under the current rules set, it doesn’t work.
 
 **Spellbind**  

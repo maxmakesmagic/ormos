@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Franz Vohwinkel's **[Magus of the Moon](https://web.archive.org/web/20070713000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Moon)** from the *Future Sight* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1375_pic1_en.jpg)
+![](https://i.ormos.uk/1f/6d/1f6d12fbc04d3104b544eb9778a184c0f30562da53485d941967d528976fed2f.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MagusoftheMoon_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MagusoftheMoon_1024x768.jpg)  

@@ -90,7 +90,7 @@ render_recovery:
 
 Before we get into the sealed deck card pool [from last week](/en/articles/limitedinformation/2004/10-25-top-10-champions-combos), I'm going to clarify a couple of things from last week's article that I received e-mails about. The first was the [Frostwielder](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostwielder) + [Initiate of Blood](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Initiate+of+Blood) + [Honden of Infinite Rage](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Infinite+Rage) combo. Unfortunately, I worded the paragraph badly; I'm aware that using a [Frostwielder](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostwielder) and an [Initiate of Blood](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Initiate+of+Blood) on a two-toughness creature won't cause the Initiate to flip - [Frostwielder](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frostwielder) removes from the game and thus the Initiate never triggers - but the main point was that you get to kill all your opponent's two-toughness creatures -- which in this weenie-filled set is the vast majority of them! Even without flipping the Initiate (which you can still do via the [Honden of Infinite Rage](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Infinite+Rage)), these two cards together will devastate the creature base of most opponents.
 
-![Devouring Greed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devouring+Greed)
+![Devouring Greed](https://i.ormos.uk/d7/35/d735bd05184144482e383dc011a872cbc5626a12ff939c749f981153d5d3641d.jpg)
 
 The second issue came from combining the Zuberas with [Devouring Greed](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Greed). The typical e-mail I received was:
 
@@ -223,7 +223,7 @@ Unfortunately, the deck I built was not good enough for top 8, and after finishi
 
 There are some cards that will obviously go in the deck so I'll list those first:
 
-![Frostwielder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frostwielder)
+![Frostwielder](https://i.ormos.uk/a7/6e/a76e2e6f39e0ccf82c109a6166d2c97728d7e9abf73a7c3989991d521fc16d43.jpg)
 
 White-red-black deck:
 

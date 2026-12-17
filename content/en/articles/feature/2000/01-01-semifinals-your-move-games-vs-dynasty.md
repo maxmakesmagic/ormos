@@ -61,7 +61,7 @@ archive_source:
   sha256: 2e1e320535d337437312c3605d17f313dc898df090364d68ef0c719bc5fad2ed
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/793.jpg)*Your Move Games vs. Dynasty*
+![](https://i.ormos.uk/f9/c9/f9c925f4b373d9a847f988e2a7facaa1776763a7fc3ee1c265a2b461905b77ee.jpg)*Your Move Games vs. Dynasty*
 
 Never underestimate Brian Hacker or Gab Tsang when it comes to team draft. Hacker may not have played a match of Magic in six months, but he knows how to game and Gab Tsang is one of the guys he's been gaming with the longest. They teamed up with Igor Frayman for last team PT and fell only one match short of the Top 8. This year they've teamed up with Ben Rubin. I hear he's got game too (along with over 100,000 Wizards of the Coast dollars). Since none of the four have done all that well at individual PTs this season, they actually didn't have the necessary 50 PT points to qualify before this weekend, so the pressure was on. Pressure? Pressure is when your misplay might cause your buddy to dip into his wallet to hand over fiddy. These guys came through in the clutch, and by making the Top 4 they know they'll get to play together again in New York in September.
 
@@ -75,7 +75,7 @@ Perhaps the biggest difference between their draft styles was that Dynasty put t
 
 The details of the draft were also quite interesting, with the teams having radically different opinions of some cards. While Kastle spent his picks accumulate a blue splash that could hose Tsang's kavu (Coastal Drake, Shoreline Raider, etc.), Tsang spent his own picks accumulating as many cantrips "raise deads" as he could. Tsang went so far as to first pick an Urborg Uprising from the last pack so that he could have two of them to Kastle's zero. He was also quite happy in the second pack of the entire draft when YMG took three different black cards (Vicious Kavu, Soul Burn, and Shivan Emissary) while still leaving Tsang a Recover. Kastle's anti-kavu plan worked well for him in the last round of the swiss, but with all the removal that normally flies around in black-red mirror matches, Tsang's plan makes a lot of sense.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/794.jpg)*Dynasty*
+![](https://i.ormos.uk/b3/35/b335be13ccd50b992abc225682077878e71c02c2c4d920ce3c1f258c529242f6.jpg)*Dynasty*
 
 The other difference in value surrounded Armadillo Cloak. YMG had opportunities to draft two of them, which they simply declined. Hacker gladly scooped up all three of them. Humpherys placed a high priority on bounce throughout the rest of the draft, but he only managed to come up with one Repulse, one Jilt, one Coastal Drake, and one Hunting Drake. Hacker decided to cut red from his deck in part because all his red cards were kavu and his green-white build still didn't have any chaff in it. The real action on this front came in Apocalypse. Flagbearers would be Hacker's worst nightmare and everyone at the table knew it. Hacker first picked a Standard Bearer from his own pack and then Rubin first picked a Coalition Honor Guard (over Raka Sanctuary, which would have been great in Rubin's blue-white control deck) because they knew how important Flagbearers would be to that one matchup. In the end, Humpherys wound up with a lone Coalition Flag, and he's actually running the creature enchantment version, hoping its good enough.
 
@@ -87,7 +87,7 @@ Tsang busted out turn 2 Obsidian Acolyte and Kastle can't have been happy. He wa
 
 It wasn't even for much longer. Rubin failed to draw any land other than Island and Dougherty put him down quickly and kindly, staking YMG to a one match lead.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/795.jpg)*Your Move Games*
+![](https://i.ormos.uk/33/60/3360794bcbb28d402f2585c2468ce955b6747aa2fb2322c687fba8d3710c3dd3.jpg)*Your Move Games*
 
 Tsang-Kastle game 2 got interesting on about turn 6. Tsang tried to Singe Kastle's Shivan Emissary and Kastle responded by playing Jilt, trying to bounce the "Nekrataal" and shock Tsang's Morgue Toad. Tsang responded by sacrificing the Toad to get the mana he needed to Zap the Emissary! Tsang removed Kastle's next two creatures with a Smoldering tar and a Terminate. He kept applying pressure with Bloodfire Kavu and Ravenous Rats. Kastle was forced to trade creatures rather than take damage since he was down in single digits, but Tsang just got his Mire Kavu back with Recover and kept attacking. Both players stared at each other from behind a hand full of lead while a Nightscape Battlemage beat Kastle all the way down to 2. Kastle then played Whirlpool Rider to shuffle back in 6 cards ("at least 5 of which were land") and draw 6 new ones! Kastle then Recoiled the Rider after it blocked and replayed it so he could draw 2 more new cards. He wound up with Vodalian Zombie and Vicious Kavu in play from all that cycling, which was good enough to shut down Tsang's offense. Still, Kastle seemed very nervous to be at 2. Phyrexian Slayer came off the top of Tsang's deck and Kastle had no flying blockers so that was the game and the match. Now it was all up to Hacker and Humpherys.
 

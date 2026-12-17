@@ -63,7 +63,7 @@ You will already have seen how Yuri and his W-U-R deck made it through. Craig is
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/967.jpg)
+![](https://i.ormos.uk/78/74/7874587d13d192242678b3a2931e46fb283479433ffc526ea2df107c1f01392d.jpg)
 
 Craig had to mulligan an opening hand containing [Battlefield Forge](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Forge) as it's only land. Yuri's decision was a little more difficult as he had two lands and was going second, but he chose to mulligan as well as he had no white mana for the two [Galina's Knight](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galina%27s+Knight)s in his hand. His six cards didn't contain any land at all, so he probably regretted the choice. Eventually he kept a five card hand that was very similar to his opening draw, but with one less land.
 
@@ -85,7 +85,7 @@ The Mage prevented Jones from summoning his [Lightning Angel](https://web.archiv
 
 Craig Jones 1 - Yuri Markin 1
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/968.jpg)
+![](https://i.ormos.uk/ff/9a/ff9a90d8558669005e64faea68e649997df24349cfc4869049f03075636b52ca.jpg)
 
 I was slightly surprised that Craig didn't bring some countermagic back in, particularly the [Evasive Action](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evasive+Action) as they seem quite good when you are going first.
 

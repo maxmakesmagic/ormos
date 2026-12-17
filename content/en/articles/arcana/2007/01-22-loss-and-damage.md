@@ -71,6 +71,6 @@ The ability of [Children of Korlis](https://web.archive.org/web/20070122000000/h
 
 That "damage causes loss of life" reminder text has appeared on only one other card. It's another card that would function very differently if it only cared about non-damage life loss.
 
-![Lich's Tomb](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lich%27s+Tomb)
+![Lich's Tomb](https://i.ormos.uk/79/e4/79e44fd8e3158d6034455b2a3cee8db6b2002cc5fa05495ad35c7c280dd63b5a.jpg)
 
 This floating metal coffin from *Darksteel* effectively turns your permanents into a pseudo-life total, triggering whenever you lose life. But damage causes loss of life, so you can't ignore those [Shock](https://web.archive.org/web/20070122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s and rampaging [Grizzly Bears](https://web.archive.org/web/20070122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) with the Tomb in play -- sorry, Lich fans!

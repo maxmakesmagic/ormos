@@ -285,7 +285,7 @@ This is going to be a busy week, with **Magic** Invitational in progress and the
 
 Invitational always has sixteen players in it and all of them get one chance to play each other. This means fifteen rounds of swiss, cutting to the final match between the two players at the top of the standings. The format changes every three rounds, attempting to test the players in as many aspects of playing **Magic** as possible.
 
-![](http://www.wizards.com/sideboard/images/mi04/feat2.jpg)
+![](https://i.ormos.uk/ef/05/ef058f64cc15ee494ee0fe1827e9d2b64b74da81b72a2763e06b6c98c6d2b974.jpg)
 
 At the time this article is being written, players are six rounds into the tournament, having played the first two formats. First up was pack draft. Instead of opening packs and drafting individual cards, players drafted various booster packs instead! They had all the packs available on ***Magic** Online* to choose from – starting with *Invasion* and *Seventh Edition*, and all the way through *Darksteel*. Players would then receive the packs they drafted, open them and build a deck out of the cards, sealed deck style. This seems like a really fun format, and is something your local store can easily implement. I know I will be trying to run one of these tournaments at my shop.
 

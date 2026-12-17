@@ -211,7 +211,7 @@ Consider Dark Heart of the Wood or Savage Twister in *Ravnica* Block—powerful 
 
 Cards like Lay Waste, Disciple of Grace, and Swat rode the “cycling renaissance” from *Urza’s Saga* to *Onslaught*, and Frozen Solid boarded a rather drafty flavor train from its origins in *Scourge* to the icy wastes of *Coldsnap*. 
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/1f/30/1f30624ffd0a1c5adfbae1ae9e5e5f638c9a3ee0976fc9c226f123ae22d1243c.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/CSP/Frozen_Solid.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/1f/30/1f30624ffd0a1c5adfbae1ae9e5e5f638c9a3ee0976fc9c226f123ae22d1243c.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/05/d6/05d693dd8af907d5ab1079ea3b1c1017668a4dbb295e2d1bdee2cf929eb96759.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 Back in *Odyssey*, the “gravedigger cycle” of Scrivener, Archivist and Cartographer joined the newly-minted Auramancer to highlight the graveyard-matters theme of that block. Reprints like Patchwork Gnomes and cheap cantrips like Guided Strike also drove home that graveyard theme. It’s all a matter of context.
 

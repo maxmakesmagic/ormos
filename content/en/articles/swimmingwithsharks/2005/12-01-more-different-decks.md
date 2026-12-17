@@ -925,7 +925,7 @@ Meanwhile, in Miami the same weekend, Ben Stark finished in second place with an
 </div>
 </section>
 
-<figure class="card-frame"><a><img alt="Life From the Loam" src="http://www.wizards.com/global/images/magic/general/Life_From_the_Loam.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Life From the Loam" src="https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg"></a></figure>
 
 Life From the Loam is without a doubt the most important *spell* to come out of *Ravnica* so far for constructed **Magic**; it has redefined how we build basic archetypes and has bent even the classic B/U Psychatog deck into a Dredge-and-draw card advantage machine. The most surprising thing about Ben's Astral Slide deck is that the strategy isn't more widespread!
 

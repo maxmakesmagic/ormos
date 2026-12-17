@@ -119,7 +119,7 @@ There were multiple ways that teams could qualify for this event and nobody knew
 
 An even more radical example was Masashi Oiso's team Tottori 1 6 1. The numbers in the team name indicate the player levels of the three team members. Masashi saw this tournament as an opportunity to thank his local **Magic** scene for all the support they have shown him over the years and took two Level 1 mages to be his wingmen…er, wingpeople. One of his teammates was Asami Katoaka, who has been a fixture on the Pro Tour alongside her boyfriend Tsuyoshi Fujita. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptcha06/asami_katoaka.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Asami Katoaka made history in Charleston</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/0f/62/0f626dc643378e09a09bee977c404e869ae9ea4c10ec92038bb1d43f3e51832d.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Asami Katoaka made history in Charleston</td>&#10;    </tr>&#10;  </tbody></table>
 
 Asami's team finished one spot behind her boyfriend's squad. In and of itself, their proximity would not be notable except for the fact that those two spots were 17th and 18th – otherwise known as “in the money.” The $600 that Asami earned as her share of the team's winnings marked the first time that a woman has finished above the traditional money-winning line (she did win $100 at Pro Tour-Philadelphia due to the experimental Skins payout, finishing in 232nd place).
 

@@ -96,7 +96,7 @@ Giancola tried playing the game for a bit, but he's a roleplayer at heart. "I pl
 
 ### Shivan Dragon
 
-![Shivan Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Dragon)
+![Shivan Dragon](https://i.ormos.uk/79/b4/79b4b2a0e690df9ff151d48ea8237d8c4d9b7d1b119eb4e6f8850d04165d87f6.jpg)
 
 Art description: The savage Shivan Dragon in flight, breathing fire.
 
@@ -106,7 +106,7 @@ Still, Giancola kept the original piece in mind. "I did want my Shivan to have a
 
 ### Patron Wizard
 
-![Patron Wizard](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patron+Wizard)
+![Patron Wizard](https://i.ormos.uk/1d/a6/1da693e0de3d1d4c0aff0a47da1f39d105412727f3667988105fa9b9d16622c3.jpg)
 
 Art description: This is a blue card and should show the schoolmaster of wizardry. A wise, old human headmaster. The focus is the master, so place him in a surrounding that conveys this.
 

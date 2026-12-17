@@ -83,7 +83,7 @@ Kloeckner had to mulligan in game 1 against Bob Drosky's 5-color green deck and 
 
 Alongi ran a 2-color red/black deck and faced a mirror match against Nick Weber. Alongi couldn't deal with Tahngarth, among other things, and quickly fell behind 1-0. Mike Heffern also took game 1, completing a sweep of game 1's on behalf of Six Degrees of Separation. Tahngarth came out to play again in game 2 for Weber. So did Reckless Spite and Bacon was suddenly up a match.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/977.jpg)*6 Degrees of Kevin Bacon*
+![](https://i.ormos.uk/0c/07/0c0729353d8831458ee9bf3de648f3cd06c3d6c1e56cacd5573e5547e9127d0c.jpg)*6 Degrees of Kevin Bacon*
 
 Heffern put a lot of tokens into play during his second game against Petit. Two early harrows allowed him to play both Ordered Migration and AEther Mutation during the early turns of the game. Petit's Rushing River undid some of the damage and dealt with Heffern's Armadillo Cloak, but Petit just couldn't stabilize.
 

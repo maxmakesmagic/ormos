@@ -93,4 +93,4 @@ But that's not the end of the story for our little friend. If we look on another
 ![Exiled_Boggart_640](http://www.wizards.com/magic/images/cardart/LRW/Exiled_Boggart_640.jpg)  
 *Exiled Boggart art by Pete Venters*
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Hoarder's Greed" src="http://www.wizards.com/global/images/magic/general/Hoarders_Greed.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Exiled Boggart" src="https://i.ormos.uk/5a/c3/5ac3ce41e8c30fc5371ab626268f07bfd18f0d9326d81a0e5da020b30dab12de.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Hoarder's Greed" src="https://i.ormos.uk/ad/b0/adb0051b89d2d33124e2d10984114426ad2f17737dd233b2d59b58bc4cf10ade.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Exiled Boggart" src="https://i.ormos.uk/5a/c3/5ac3ce41e8c30fc5371ab626268f07bfd18f0d9326d81a0e5da020b30dab12de.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>

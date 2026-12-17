@@ -131,4 +131,4 @@ Here is a large version of the final piece. The elf's look is much more in line 
 
 And finally, here is the card as you can see it in booster packs.
 
-<figure class="card-frame"><a><img alt="Totem Speaker" src="http://www.wizards.com/global/images/magic/general/Totem_Speaker.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Totem Speaker" src="https://i.ormos.uk/f2/07/f2076f99bbaf4c602980a206aa9b047d43ad550fd1d3e898aef06a3649324fdb.jpg"></a></figure>

@@ -85,11 +85,11 @@ archive_source:
   sha256: 34428545da0f3be9fdda217a5bad3218287a349b814957659d6b634baf7461c8
 render_recovery: []
 ---
-![](http://media.wizards.com/legacy/magic/images/tournamentcenter/2005/invitational_banner.jpg)
+![](https://i.ormos.uk/68/b7/68b7f09b5bda563c13948cc1fb7972d015a698785b982da353c94d823676d09f.jpg)
 
 On May 17-20 at the Electronic Entertainment Expo in Los Angeles, California, we will be holding the [9th Annual *Magic* Invitational](https://web.archive.org/web/20050418000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/mi05/voting). Now that the field is set, it's time to update everyone on a few different aspects of the event. For starters, let's begin with this year's attendees:
 
-![](http://media.wizards.com/legacy/sideboard/images/mi04/feat3_7.jpg)  
+![](https://i.ormos.uk/85/25/8525144b89cece618e9ac908ddff0b3d587580bb0874b5fb956d0550e472e125.jpg)  
 *A view inside E3, a riot of sensory overload.*
 
 *   Bob Maher (United States) – [Last Year's Winner](https://web.archive.org/web/20050418000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/mi04/welcome)
@@ -119,7 +119,7 @@ So what devilish formats do we have planned for these 16 competitors? Take a gan
 
 ### Formats for the 2005 Magic Invitational
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/261_capetownsm.jpg)  
+![](https://i.ormos.uk/af/07/af07c63362c6f884f8c31472ee02ca5522c6f5bd7d5e42245f605f5a8c69e4d7.jpg)  
 *Budde and Rosewater turn away from a dancing Tsuyoshi  
  Fujita in Cape Town at the 2001-02 Invitational.*
 
@@ -158,7 +158,7 @@ As a helpful reminder, the following cards are **banned** in Standard tournament
 
 The following card sets are permitted in Extended tournaments:
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/261_pikula.jpg)  
+![](https://i.ormos.uk/8d/1c/8d1c204ff59376fc92ba851f4bb729ae4c34a1420c0721b9ffa455c6ff2b7ea4.jpg)  
 *Chris Pikula shows off his Meddling Mage.*
 
 *   *Seventh Edition*
@@ -195,7 +195,7 @@ After the bidding ends, the next player numerically who has not yet nominated a 
 
 For more information about the Auction of the People decks, see below.
 
-![](http://media.wizards.com/legacy/sideboard/images/mi04/feat3_2.jpg)  
+![](https://i.ormos.uk/40/61/4061cb8aa4d74908e442d0072117eb33a17bc61f946092a81810cee6e1b76833.jpg)  
 *Aaron Forsythe takes a break from the grind of working at E3 2004.*
 
 ### Limited Formats

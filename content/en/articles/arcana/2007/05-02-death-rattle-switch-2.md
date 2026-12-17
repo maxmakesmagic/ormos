@@ -66,4 +66,4 @@ However, the development team wanted to improve the power of giant green creatur
 
 [![Death Rattle](https://i.ormos.uk/a9/99/a9996eabbb0f511bd89291ad9ff1086a4d0bb80a6dd1e46531f4b0d541c19432.jpg)](https://web.archive.org/web/20070502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Death%2BRattle) *[Death Rattle](https://web.archive.org/web/20070502000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Rattle) art by Vance Kovacs*
 
-![Death Rattle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Death+Rattle)
+![Death Rattle](https://i.ormos.uk/08/70/087023461efa36d624d615a0c63396e6e8719a2bba05ea00875e1ee6c89ad938.jpg)

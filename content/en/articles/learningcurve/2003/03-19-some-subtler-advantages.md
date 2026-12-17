@@ -1017,7 +1017,7 @@ Ensnaring Bridge completely negates a creature-based strategy that has no answer
 </div>
 </section>
 
-### 4\. Quiet Speculation  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### 4\. Quiet Speculation  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 In an environment with flashback, this card may actually be more powerful than Ancestral Recall. Ancestral lets you draw three random cards whereas Speculation allows you to *tutor* for three flashback spells. Whether it is simply three Roar of the Wurms or a more strategic Ray of Revelation, Krosan Reclamation, and a 6/6, this is as close as you can come to drawing three cards without actually having the words appear anywhere on the card. Often the card advantage will be compounded by putting a Deep Analysis into the graveyard and actually drawing two more cards.
 
@@ -1076,7 +1076,7 @@ In an environment with flashback, this card may actually be more powerful than A
 </div>
 </section>
 
-### 3\. Null Rod and Cursed Totem  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### 3\. Null Rod and Cursed Totem  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 I love both of these cards because they completely hose strategies based around artifact or creature abilities respectively. Imagine your opponent goes off on his second turn with Grim Monolith and Voltaic Key and Phyrexian Processor. Next turn he is going to begin making 10/10 token creatures… unless you untap and play Null Rod, that is. Where once stood a menacing factory belching out 10/10's now stands a four-mana vanilla artifact that cost its controller half his or her life to play. In that situation your one card would have not only negated three cards in play but virtually every card in an artifact based deck.
 
@@ -1143,7 +1143,7 @@ Cursed Totem was a lot fun for me last Extended season. One of the more popular 
 </div>
 </section>
 
-### 2\. Shard Phoenix  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### 2\. Shard Phoenix  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 The Phoenix was a multi-faceted card advantage tool. Against weenie horde decks the sacrifice ability would wipe the board clean with a Pyroclasm-esque effect. Since you could just pay ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) to return the Phoenix to your hand it was not even at the cost of a card in the long run. The ability to return to your hand form the graveyard made all of your opponent's removal less effective. Shard Phoenix really shined when used in conjunction with discard effects like Survival of the Fittest or Forbid.
 

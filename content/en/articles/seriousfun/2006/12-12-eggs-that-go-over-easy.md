@@ -133,7 +133,7 @@ I picture living in Boseiju. “The rain,” I'd say. “It's coming through the
 
 “But it says you shelter all.”
 
-![Boseiju, Who Shelters All](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boseiju%2C+Who+Shelters+All)
+![Boseiju, Who Shelters All](https://i.ormos.uk/24/6c/246c43b90086a933cd88dbcc9bae7c54b7f1f50118fd4fa31f5433ee15fa8664.jpg)
 
 “We shelter you from magic,” they'd say testily. “Roofs are extra.”
 
@@ -167,7 +167,7 @@ We are not talking strategy, mind you. Nobody's ever going to claim that [Frozen
 
 But if you're looking for a non-comprehensive list of Vorthos cards, look on! 
 
-### ![Form of the Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Form+of+the+Dragon)
+### ![Form of the Dragon](https://i.ormos.uk/b2/c7/b2c7d784761a15ee9d2cc3ff15a84744dcbeff47c975500ef0b9070ab61a7c3b.jpg)
 
 Form of the Dragon
 
@@ -189,7 +189,7 @@ It's like the end of Two Towers, brought to life. Wait. Flip that, reverse it; i
 
   
 
-### ![Verdant Force](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Force)
+### ![Verdant Force](https://i.ormos.uk/45/e6/45e692ab90fb47132781cf3e176b4fbbab2f29cd1e99d845932d70a5a5b29a6f.jpg)
 
 Verdant Force
 
@@ -207,7 +207,7 @@ Ah, the classic silliness. [Polymorph](https://web.archive.org/web/2006121200000
 
   
 
-### ![Goblin Grenade](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Grenade)
+### ![Goblin Grenade](https://i.ormos.uk/c4/8e/c48eddb797c5cfa699025ffd978eeb060fa5de0ec19a3f08c29910a429215c8b.jpg)
 
 Goblin Grenade
 
@@ -231,7 +231,7 @@ And a [Hurricane](https://web.archive.org/web/20061212000000/https://gatherer.wi
 
 Several folks pointed this out. And it's sorta-clever, because you draw two cards from the same spell. 
 
-![Think Twice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Think+Twice)
+![Think Twice](https://i.ormos.uk/8a/6e/8a6e8b5ee28cc03c1f2fd5f64b360b2c2eba90ebc625d506ad1d76901a1ac262.jpg)
 
 But what is drawing a card? Well, it enables you to get a new spell into your hand or to get a land… Or at least that's what it does *mechanically*. But you know what? I've thought twice about a lot of things. “Ferrett, we'd like you to be the new multiplayer writer for **magicthegathering.com**.” You bet your butt I thought twice before accepting *that* great responsibility. But did I summon a griffin or suddenly acquire new real estate from the mere act of reconsidering?
 

@@ -63,12 +63,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Mark Tedin's famous art for **Necropotence** from the *Ice Age* set. Enjoy!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_570_pic1_en.jpg)
+![](https://i.ormos.uk/b8/33/b83393ae5d0340fce9f7827847083768940616f19e976178e0a0430f2a867ec3.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Necropotence_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Necropotence_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Necropotence_800x600.jpg)
 
-![Necropotence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)
+![Necropotence](https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20040521000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Justin Sweet's **[Arcanis the Omnipotent](https://web.archive.org/web/20040507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis+the+Omnipotent)** from *Onslaught*. Enjoy!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_560_pic1_en.jpg)
+![](https://i.ormos.uk/24/8d/248dc45d195eb734cd3e6c5b313bf4018125e5acdfba752f6012662796c10258.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_arcanis_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_arcanis_1024x768.jpg)  

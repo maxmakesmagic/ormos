@@ -61,7 +61,7 @@ archive_source:
   sha256: 943005b0630cbc81f99c3478be90ebb4dea173ffa2aeeb7f98bda45d15881637
 render_recovery: []
 ---
-![Power Conduit](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Power+Conduit)
+![Power Conduit](https://i.ormos.uk/43/49/434960b82be68e3bec0e7c7bc41184bf275f1206d3e0349160d8ba1a124bbf0f.jpg)
 
 No, not [Counterspell](https://web.archive.org/web/20031104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counterspell) -- *counters*.
 
@@ -102,7 +102,7 @@ Since the [Power Conduit](https://web.archive.org/web/20031104000000/http://gath
 *   **[Fungusaur](https://web.archive.org/web/20031104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungusaur)** - Got a [Spikeshot Goblin](https://web.archive.org/web/20031104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin)? Ping [Fungusaur](https://web.archive.org/web/20031104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungusaur) with it, then move the +1/+1 counter to the Goblin to power it up.
 *   **[Ghastly Remains](https://web.archive.org/web/20031104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastly+Remains)** - Kill your own Remains with the Conduit in order to create a recursive discard machine.
 
-![Fungusaur](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fungusaur)
+![Fungusaur](https://i.ormos.uk/e1/29/e129c2157890cecee6a7ad0280d01efeba97765e05f70bb80fe00a73552061a2.jpg)
 
 *   **[Glowering Rogon](https://web.archive.org/web/20031104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glowering+Rogon)**
 *   **[Invigorating Boon](https://web.archive.org/web/20031104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Invigorating+Boon)** - Cycle: draw a card. Boon: get a +1/+1 counter. Conduit: get some new benefit. An engine in the making.
@@ -115,7 +115,7 @@ Since the [Power Conduit](https://web.archive.org/web/20031104000000/http://gath
 *   **[Oblivion Stone](https://web.archive.org/web/20031104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Stone)** - There are better uses for the Stone than to convert Fate counters into +1/+1's or charge counters. But then again, if there's nothing to blow up in the meantime...
 *   **[Pentavus](https://web.archive.org/web/20031104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus)** - He only comes with five +1/+1 counters? Use the Conduit to build yourself a Hexavus! Or an Octavus! Or a Dodecavus! (It would still make Pentavite tokens, though.)
 
-![Quicksilver Fountain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quicksilver+Fountain)
+![Quicksilver Fountain](https://i.ormos.uk/9a/a0/9aa08d8678859b3ca34335dcac2f2a42877a56755adda3c02ce7306928dafafb.jpg)
 
 *   **[Quicksilver Fountain](https://web.archive.org/web/20031104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Fountain)** - You can convert the flood counters your lands receive into beneficial +1/+1's, thereby maintaining the Fountain while your opponent keeps getting flooded.
 *   **[Riptide Replicator](https://web.archive.org/web/20031104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Replicator)** - When you cast it for ![4 generic mana](/assets/mana/colorless4.svg), it only made 0/0 red [Nameless Race](https://web.archive.org/web/20031104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nameless%2BRace) tokens. But after moving some counters around, now you can make 4/4s!

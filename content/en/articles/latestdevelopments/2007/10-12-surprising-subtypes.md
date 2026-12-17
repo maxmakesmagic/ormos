@@ -103,7 +103,7 @@ As soon as we started playing stickered playtest cards, it was clear that it was
 
 ### Tribal vs. Arcane
 
-![Summon the School and Eerie Procession](http://archive.wizards.com/magic/images/mtgcom/fcpics/latest/dl6_cardfan.jpg)
+![Summon the School and Eerie Procession](https://i.ormos.uk/6c/c5/6cc5fc744d48fa2b5308fd59394a43e5e29ac034eaf50ffba6c19ca80ba7c7fb.jpg)
 
 But a specter loomed over the mechanic. When was the last time we added a new subtype to a bunch of instants and sorceries to trigger some other cards? Kamigawa Block's "Sorcery — Arcane" mechanic. Arcane came from a similar origin in flavor: What if the Kamigawa Spirits had their own unique magic? What if the Spirit creatures could interact with Arcane sorceries in some interesting ways? Arcane had some fun cards and some cool moments, but we definitely made some mistakes with it, and it suffered from some problems that we had failed to catch. Here are four of Arcane's problems, and how tribal was designed to defeat them:
 

@@ -164,7 +164,7 @@ Okay fine, **Magic** needs expansions. What does *Arabian Nights* have to offer 
 
 First and foremost, let's talk about the theme. This one shouldn't be too much of a secret, but *Arabian Nights* borrows its flavor from a real world source. Unlike Limited Edition, which mostly ventures into new areas (yeah, yeah, with a few influences from some famous fantasy sources), *Arabian Nights* takes its inspiration directly from the tales and legends of Persia (a.k.a. *1001 Arabian Nights*).
 
-![City_of_Brass](http://www.wizards.com/magic/images/cardart/AN/City_of_Brass.jpg%0A%09%09%09)
+![City_of_Brass](https://i.ormos.uk/32/03/3203b5baf4847df26ab0ac043345eb774a28cd5fa6778ed5cc7053167fb3bcb8.jpg)
 
 Richard chose the Persian mythos because it is one that has always fascinated him. When Peter (Adkison, Wizards' janitor/president) asked Richard to design **Magic**'s first expansion, Richard liked the idea of going to an existing world. He had just read a comic (Sandman #50 - the story was called "Ramadan" for those that like these minute details) that focused on the Arabian tales, and he felt it was a source material that hadn't been used too much in gaming.
 
@@ -178,7 +178,7 @@ The set's dripping with flavor, but what does *Arabian Nights* have to offer in 
 
 I think the number one defining quality of this set from a mechanical standpoint is that Richard didn't limit himself to what had been done before. For example, *Arabian Nights* has nine new lands. Want to know how many tap for mana? Four. What do the other ones do? Other things. Or how about this? Some cards don't always work when you use them. What do I mean? I mean, sometimes you use them and they do their thing and sometimes you use them and they don't. Why is this a good thing? You pay less. Get lucky and you'll get quite a bit more for less. (And don't worry, they all give you other chances if your luck is bad.)
 
-![Ydwen_Efreet](http://www.wizards.com/magic/images/cardart/AN/Ydwen_Efreet.jpg%0A%09%09%09)
+![Ydwen_Efreet](https://i.ormos.uk/5f/81/5f81bb45ab916c4f12d311fd37904c18e36bf5c970c4cb0f394b3fd93f72419d.jpg)
 
 There's a card that can leave play *and come back*. There's a card that you *want* your opponent to destroy. There's a card that changes control *all by itself*. There's even a card that makes you stop the game and *do something else*. If you have the slightest bit of curiosity of where else the game has to go, you have to check out *Arabian Nights*.
 

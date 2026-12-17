@@ -93,7 +93,7 @@ In alphabetical order:
 
 ### ANURID BRUSHHOPPER
 
-![Anurid Brushhopper](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anurid+Brushhopper)
+![Anurid Brushhopper](https://i.ormos.uk/43/2d/432d4e04319105e039322b14e4e32d7648cd3477ae99f236ae4a4eaa8326786d.jpg)
 
 *Current trick:* Run a green-white-blue deck and use [Upheaval](https://web.archive.org/web/20020521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval) to erase the board of everything but your pet angry frog.
 
@@ -113,7 +113,7 @@ In alphabetical order:
 
 ### FLEDGLING DRAGON
 
-![Fledgling Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fledgling+Dragon)
+![Fledgling Dragon](https://i.ormos.uk/b5/fb/b5fbc82a6545309a1cd70dab6e2953899d9e5acae09618af228c249eb097c9d0.jpg)
 
 *Current:* Do a quick [Book Burning](https://web.archive.org/web/20020521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Book+Burning), and the dragon will come out of the egg as a full-sized [Shivan Dragon](https://web.archive.org/web/20020521000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shivan%2BDragon).
 
@@ -123,7 +123,7 @@ In alphabetical order:
 
 ### GENESIS
 
-![Genesis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis)
+![Genesis](https://i.ormos.uk/1a/6b/1a6b91c1e1eb90bafc5b08dad103379e9909f2c9dc2bb76492b21af637a70074.jpg)
 
 *Current:* The duh-obvious play with this card will be [Wild Mongrel](https://web.archive.org/web/20020521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel). (Hey, I’m not saying you shouldn’t do it… I’m just saying you won’t shock anyone.)
 
@@ -143,7 +143,7 @@ In alphabetical order:
 
 ### MORALITY SHIFT
 
-![Morality Shift](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morality+Shift)
+![Morality Shift](https://i.ormos.uk/09/f5/09f55f09f099cc319f3e16e1f2a78b7b4a233585d59c6717b4823de973673d5b.jpg)
 
 *Current:* As your graveyard runs out of cards to feed [Gurzigost](https://web.archive.org/web/20020521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gurzigost), switch it with your library and then place whatever cards you like near the top of your library, for the rest of the game.
 
@@ -153,7 +153,7 @@ In alphabetical order:
 
 ### NANTUKO MONASTERY
 
-![Nantuko Monastery](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Monastery)
+![Nantuko Monastery](https://i.ormos.uk/f7/a6/f7a678f90720380fdf4b839f40cfb823ac68f4a4a540ead3a7098c30b94f4778.jpg)
 
 *Current:* Combos with land aren’t exactly the most exciting things in the world. [Rites of Spring](https://web.archive.org/web/20020521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rites+of+Spring) can’t find you your Monastery; but it can get you to threshold faster so that you can generate that 4/4 quickly. It will also get you the GW you need to activate the ability, and thin your deck so you can draw the man-land faster.
 
@@ -187,7 +187,7 @@ Another cool move for phantom creatures is [Thran Weaponry](https://web.archive.
 
 ### SOULGORGER ORGG
 
-![Soulgorger Orgg](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulgorger+Orgg)
+![Soulgorger Orgg](https://i.ormos.uk/be/4f/be4f593d666d4de427abe892f7749231418f76498535ed102bbe38967e2a60e7.jpg)
 
 Current: Will we see Orgg - [Worship](https://web.archive.org/web/20020521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship) decks in the Standard tournament environment? Probably not, but the few who shoot for the moon will have a blast doing so.
 

@@ -974,7 +974,7 @@ On that topic, how have we been doing recently with regards to the three problem
 
  
 
-![Thief of Hope](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thief+of+Hope)
+![Thief of Hope](https://i.ormos.uk/50/dd/50dda047fe6bca9b3604006efec1d1c20aef88090c3d8f5e44c1ac9f2b79bf99.jpg)
 
 **1) On the strength of “linear” cards**. *Kamigawa* had quite a few linear cards and mechanics, from “splice onto Arcane” to the tribal interactions of Spirits, Snakes, and Samurai. But we did two things right with those cards. One, if we did make a segment of linear cards powerful, we didn't make enough of them to fill an entire deck. So if you like the interaction between [Lava Spike](https://web.archive.org/web/20061222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Spike) and [Glacial Ray](https://web.archive.org/web/20061222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray), you still have to look hard for cards to flesh out your deck. Similarly, Hondens work well together but only combine to make a portion of a total deck. Two, if there were enough cards to make a whole deck, we didn't push the mechanic very hard. Snakes are a great example of this—they were decent in block, but aren't a real player in Standard, which is fine by us. After all, there are next to no other playable Snakes in Standard, and we didn't want a top-tier Standard deck to be made from all *Kamigawa* cards. *Kamigawa's* “spiritcraft” cards are another fine example.
 

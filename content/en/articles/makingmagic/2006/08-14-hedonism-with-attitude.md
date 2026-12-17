@@ -93,7 +93,7 @@ archive_source:
   sha256: 9e379e28343bb969180e86d8ee3d3872897ad71a6a9ffc9d9ebee96570c6bdf6
 render_recovery: []
 ---
-![Rakdos_the_Defiler](http://www.wizards.com/magic/images/cardart/DIS/Rakdos_the_Defiler.jpg%0A%09%09%09)
+![Rakdos_the_Defiler](https://i.ormos.uk/74/6a/746a718c82b4a2b8f03b5b5ce3f36fee47fa07e5ce66673f369d7cd7e6c6e7fa.jpg)
 
 ![Rakdos_the_Defiler](https://i.ormos.uk/74/6a/746a718c82b4a2b8f03b5b5ce3f36fee47fa07e5ce66673f369d7cd7e6c6e7fa.jpg)
 
@@ -151,7 +151,7 @@ Nothing drives Rakdos crazier than seeing others try to live up to white’s ide
 
 ### What is the color's greatest strength and biggest weakness?
 
-![Dread_Slag](http://www.wizards.com/magic/images/cardart/DIS/Dread_Slag.jpg%0A%09%09%09)
+![Dread_Slag](https://i.ormos.uk/f9/15/f9155d1ac22472b0985193a50d36a7b89eab21bbf92db04ba8b1271f33d7ccbe.jpg)
 
 ![Dread_Slag](https://i.ormos.uk/f9/15/f9155d1ac22472b0985193a50d36a7b89eab21bbf92db04ba8b1271f33d7ccbe.jpg)
 

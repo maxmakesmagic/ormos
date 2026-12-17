@@ -135,7 +135,7 @@ Donnie had a solid career that ended on his high note. He started off with Top 3
 
 ### Justin Gary
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/964.jpg)*Justin Gary and Tomi Walamies battle at Pro Tour-New York. Is a Hall of Fame induction in their futures?***Lifetime Winnings**: $128,815 **Lifetime Points**: 249 **Pro Tour Top 8**: 3 **GP Top 8**: 3
+![](https://i.ormos.uk/20/76/2076aa316052a770c5b55796f74cde58625b10c6e65fbf53a6b3ab4aa898cb36.jpg)*Justin Gary and Tomi Walamies battle at Pro Tour-New York. Is a Hall of Fame induction in their futures?***Lifetime Winnings**: $128,815 **Lifetime Points**: 249 **Pro Tour Top 8**: 3 **GP Top 8**: 3
 
 In last week's column there was a link to a piece by Randy that introduced peak median finish as a way to measure player's careers – Justin's in particular. The idea was that Justin's median finish was hurt by him enjoying **Magic** too much and continuing to play on the tour while entering law school. When you examine the sweet spot of Justin's career when he was making U.S. National teams, winning Pro Tour-Houston, and racking up his six-digit stack of dollars, it reveals the second highest peak median finish on the ballot and Top 32 finishes every other time he stepped up to the plate. Justin also has the hardware on his mantle to back up the numbers – he won Pro Tour-Houston and was a part of the 2003 U.S. National team that won the team competition that year.
 
@@ -157,7 +157,7 @@ It is easy to just focus on Itaru's ridiculous success on the Grand Prix level b
 
 Mattias began his career by going three-for-three in Top 64 finishes at his first three Pro Tour events despite large gaps of inactivity. While he never played on the tour consistently enough to generate a peak median finish, Mattias had a terrific 2003 season that saw him reach the Top 8 three times, capped with a 40-card win in Yokohama against a Top 8 with the likes of Jon Finkel, Masashi Oiso, and Richard Hoaen.
 
-### ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/PTBAR01/572.jpg)*Klauser racked up impressive numbers in only 22 Pro Tours.*Benedikt Klauser
+### ![](https://i.ormos.uk/b3/f7/b3f7759f77edb195ca937ea5014fc887a9510502c51afc266a9825aa0279ed34.jpg)*Klauser racked up impressive numbers in only 22 Pro Tours.*Benedikt Klauser
 
 **Lifetime Winnings**: $64,810 **Lifetime Points**: 125 **Pro Tour Top 8**: 4 **GP Top 8**: 1
 
@@ -195,7 +195,7 @@ Le Pine is yet another one of the players who started their career on the Junior
 
 ###  
 
-![Dark Confidant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
+![Dark Confidant](https://i.ormos.uk/b6/b2/b6b2dcc1aa66aec99bf3b12788333c8baca5b582899aeb1114f576c2232a9b7b.jpg)
 
 Bob Maher
 
@@ -251,7 +251,7 @@ So there you have it. Balloting runs until August 31, with the five-member Class
 
 Last weekend as I was hurrying through the **magicthegathering.com** pressroom to hand in my weekly column, [a story came in over the transom](https://web.archive.org/web/20060818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/announce/dci20060811a). There was barely time to cobble together a sidebar to highlight the fact that the 2007 Pro Tour would be heading to such far-flung new locations as Valencia and Geneva while returning to old favorites like Yokohama and San Diego. And of course there was the little nugget that San Diego would feature the groundbreaking Two-Headed Giant format. The whole burst of information required some follow-up and I am here to oblige.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptla05/q_moreno.jpg)*Moreno has enjoyed the locations of the past few Pro Tours.*I quickly lined up Randy Buehler to talk formats and Pro Tour show manager Renee Roub to discuss the locations, but I also wanted a player to look at both halves of the Pro Tour pie. I could think of no one better qualified than aspiring Road Warrior Billy Moreno. Billy is just two points from securing Level 3 status for next season (which he'll achieve upon registering at Kobe) and is also the reigning Texas Two-Headed Giant State Champion. Since getting locked in for the Pro Tour with his finals finish in Los Angeles, Billy has made the most of the new Pro Tour philosophy that mixes in old favorites with exotic new locales.
+![](https://i.ormos.uk/e3/3a/e33aafc4ae7505c84a44f34b59c6b89f8eecf667cb658a4800703f1cea050537.jpg)*Moreno has enjoyed the locations of the past few Pro Tours.*I quickly lined up Randy Buehler to talk formats and Pro Tour show manager Renee Roub to discuss the locations, but I also wanted a player to look at both halves of the Pro Tour pie. I could think of no one better qualified than aspiring Road Warrior Billy Moreno. Billy is just two points from securing Level 3 status for next season (which he'll achieve upon registering at Kobe) and is also the reigning Texas Two-Headed Giant State Champion. Since getting locked in for the Pro Tour with his finals finish in Los Angeles, Billy has made the most of the new Pro Tour philosophy that mixes in old favorites with exotic new locales.
 
 Billy travels with his fiancée Amber – in fact, he proposed to her on an extended trip home after Prague – and the two of them were already eyeballing the upcoming season.
 

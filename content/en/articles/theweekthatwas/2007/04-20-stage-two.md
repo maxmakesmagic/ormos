@@ -88,7 +88,7 @@ render_recovery:
 
 ### 1999 World Championships
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/worlds99/images/BuddePlaysDragon.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Kai Budde, on the path to the title.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/27/96/2796d3a677a0499199e2d89f1c9a1236504d55fc1e5509783ab4609328ac2a25.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Kai Budde, on the path to the title.</td>&#10;    </tr>&#10;  </tbody></table>
 
 The first World Championships to [take place in Japan](https://web.archive.org/web/20070420000000/http://www.wizards.com/sideboard/article.asp?x=worlds99/welcome) – and the first one to leave the home turf of Seattle after several years – marked the ascendancy of Kai Budde. Kai had been shredding the Grand Prix scene in the months leading up to the World Championships but was far from the one-named entity he has become in the intervening years. The soon to be feared German Juggernaut had racked up three wins and a second-place finish. When you added that up with winning the World Champion title, it also equaled a Player of the Year title.
 
@@ -108,7 +108,7 @@ Kuroda's teammate was Tomomi Otsuka, one of only three women to have a premier-l
 
 ### Masters Series 2003
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/ptyok03/a673.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>At the time of this photo, only one of these guys was actually a known, feared player.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/4d/f3/4df38d91c50709b5e4ce2c1d1f83302dfe6fb080d05558a4cabf757757041255.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>At the time of this photo, only one of these guys was actually a known, feared player.</td>&#10;    </tr>&#10;  </tbody></table>
 
 My first trip to Japan was for the 2003 Pro Tour and Masters Series. Before there was a Players Club there was the End of Year Payout and before the End of Year Payout there was the Masters Series. Masters Series events started on the Thursday before a Pro Tour and they featured 32 of the game's highest-rated players in a single-elimination competition.
 

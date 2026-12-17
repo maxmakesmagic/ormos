@@ -187,7 +187,7 @@ As I said, instant-speed removal needs to be my staple while [Ogre Recluse](http
 
  
 
-![Seizan, Perverter of Truth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seizan%2C+Perverter+of+Truth)
+![Seizan, Perverter of Truth](https://i.ormos.uk/66/d6/66d6d729aff269e08c3066359cf43ac1b5b857fe92a3dc37b60f7d5d9f92a3a4.jpg)
 
 *IN*: 1 [Seizan, Perverter of Truth](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seizan%2C+Perverter+of+Truth)
 
@@ -205,7 +205,7 @@ rusty\_peter on the Message Boards pointed out that committing to [Ogre Recluse]
 
  
 
-![Hideous Laughter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hideous+Laughter)
+![Hideous Laughter](https://i.ormos.uk/e2/2f/e22f53914ed2cb97075620671392632949a9782b98eaefd5ade881c145f3f2ec.jpg)
 
 You may recall that I think instant-speed removal is important in a deck sporting [Ogre Recluse](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Recluse). You may also recall that one of the two reasons I want removal is to clear weenie swarms away. A perfect series of events, it seems to me, is playing [Hideous Laughter](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter) at the end of my opponent's turn then charging in with an army of fat for the win.
 
@@ -433,7 +433,7 @@ A lot of Ogre-Demon decks I've seen online and in print can really bring in heav
 
  
 
-![Chrome Mox](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chrome+Mox)
+![Chrome Mox](https://i.ormos.uk/d7/02/d702d789dcce6ff9bd109d667b1758e8a953a274195f538c9ac2891c7b0b3e52.jpg)
 
 *[Chrome Mox](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)*
 
@@ -526,7 +526,7 @@ Some folks have criticized my deck as too “demon light.” I recognize that an
 
  
 
-![Heartless Hidetsugu](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartless+Hidetsugu)
+![Heartless Hidetsugu](https://i.ormos.uk/f1/e8/f1e8f832f26fc01315073e70950b54d284526fd28723892427557e80c0d338d2.jpg)
 
 *Monored Hidetsugu*
 

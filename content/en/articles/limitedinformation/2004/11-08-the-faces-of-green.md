@@ -96,7 +96,7 @@ He opened up twelve sealed decks and noted the best deck available from the card
 
 ### Drafting Green
 
-![Kodama's Reach](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
+![Kodama's Reach](https://i.ormos.uk/ab/b8/abb81cd9cde15d28ba6359e85a971d68e1c805193fc0e435ed81ac7b795e50ae.jpg)
 
 The best green common is almost universally agreed to be [Kodama's Reach](https://web.archive.org/web/20041108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach). There's no questioning that it's a nice card, but compared to [Befoul](https://web.archive.org/web/20041108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Befoul), [Cage of Hands](https://web.archive.org/web/20041108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cage+of+Hands), [Teller of Tales](https://web.archive.org/web/20041108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales) and [Glacial Ray](https://web.archive.org/web/20041108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray) it really doesn't actually impact the game by itself. It allows you to cast your more powerful spells earlier, and it allows you to play spells from different colours but by itself it does nothing to help you win the game. If you haven't drawn your powerful spells then the Reach isn't going to help you out. Some people will cite the deck thinning aspect of the card improving your draws over a long game, but really this isn't likely to provide a tangible advantage until (typically) 10-15 turns later.
 

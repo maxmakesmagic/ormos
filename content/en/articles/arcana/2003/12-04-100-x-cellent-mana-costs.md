@@ -53,7 +53,7 @@ archive_source:
   sha256: 4d3e015a5ad3a3af06ed4aac7fe809edf199eac1f3b978527dbbcb0f95c6de54
 render_recovery: []
 ---
-![Blaze](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blaze)
+![Blaze](https://i.ormos.uk/c5/3d/c53d8cea587a60ab87f1aa959aa35c24d5bdc769a2c06dc2540f3fc07414fa54.jpg)
 
 With recent cards like [Cloudpost](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost), [Urza's Mine](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Mine) / [Urza's Tower](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Tower) / [Urza's Power Plant](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Power+Plant), [Journey of Discovery](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journey+of+Discovery), and [Gilded Lotus](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus), there are opportunities for producing mana by the gobs. What better use for your mana-gobs than an ![X generic mana](/assets/mana/x.svg) spell?
 
@@ -74,7 +74,7 @@ Spells with variables in their mana costs have been creature removal spells, car
 13.   **[Consume Spirit](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit)** - This clearer [Drain Life](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drain+Life) refit comes with an ![X generic mana](/assets/mana/x.svg) this time around.
 14.   **[Death Grasp](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Grasp)** - Speaking of [Drain Life](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drain+Life) -- with white added in, it doesn't even require tons of black mana in this *Apocalypse* gem.
 
-![Decree of Justice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decree+of+Justice)
+![Decree of Justice](https://i.ormos.uk/52/83/528363df7d44b7ea747de28f0d381fa5afbfa41d26c014c38358595bfe440d96.jpg)
 
 15.   **[Decree of Justice](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice)** - A mainstay of modern blue-white control decks, [Decree of Justice](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Justice) actually has two X-spell modes -- the double-X Angel-generating mana cost or the additional-X Soldier-generating cycling cost.
 16.   **[Detonate](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detonate)** - Functions as artifact removal that ignores [Welding Jar](https://web.archive.org/web/20031204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Welding+Jar) and an X burn spell.

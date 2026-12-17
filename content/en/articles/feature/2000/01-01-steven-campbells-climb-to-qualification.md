@@ -63,7 +63,7 @@ render_recovery: []
 ---
 *by Luke Hancock*
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/AUSNAT00/images/stephencampbell.jpg)
+![](https://i.ormos.uk/19/f2/19f20558f4a564134b1113e1c9fc53719c35f5b641ccda02dae104b8d4f2fa01.jpg)
 
 Steven Campbell is probably the most accomplished player in this year's Australian Nationals Meatgrinders. He has been playing Magic: the Gathering since early August 1994 and has placed 12th at the 1998 APAC Championships and won the 1997 Lasseters Indoor Challenge featuring some of Australia's best players. He is attempting to qualify through the Meatgrinder due to his 3-3 match record at Victorian Regionals 2000, playing in the first sealed grinder.
 

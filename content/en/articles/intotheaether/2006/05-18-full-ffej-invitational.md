@@ -1030,7 +1030,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/mi06/final_jeff1.jpg)
+![](https://i.ormos.uk/be/01/be012915a4a3d83a40f337924f8d1c1006373a7daef2e0973683667ab35823aa.jpg)
 
 As I checked in on the [**Magic** Invitational coverage](/en/events/2006/mi06/ruel-invokes-invitationalists-for-victory) day by day, I grew more and more excited for Jeff Cunningham. Not only was he my #1 choice for Scrye magazine's Writer's Pick, but I thought his card design was by far the coolest of the bunch! Of course, I'm letting my bias for cool green utility creatures show, but what's wrong with that?
 
@@ -1106,14 +1106,14 @@ The battle was basically fought in the Duplicate sealed (I had a great match up 
 **ITA**: Do you play ***Magic** Online* much? What are your favorite MTGO formats for competitive play? Casual play?  
 **Jeff**: I play ***Magic** Online* a ton. 8-4s are challenging. I like 4x Sealeds. MMV's a really fun, relaxing, format. I don't casual play really. I guess ***Magic** Online* tournaments \*are\* my casual play. My favorite Limited format of all time is probably OnsOnsLeg, or OdyOdyOdy.
 
-**ITA**: Where did [Kenji find those girls](http://www.wizards.com/sideboard/images/mi06/essay_end.jpg)?!  
+**ITA**: Where did [Kenji find those girls](https://i.ormos.uk/99/c9/99c914f8f60022dc4196cf05df625a28cd8208d9c16e15ec62c033154f79398d.jpg)?!  
 **Jeff**: He's Kenji. They found him.
 
 If you haven't had a chance to read the Invitational coverage, make sure to check it out! There were certainly plenty of tidbits of particular interest to ***Magic** Online* players, and here are a few of them:
 
 A tip for those who want to tighten up their game play on MTGO: “A round later, Karsten would be seen keeping a notepad window open with a list of the cards his opponent had played so far in the match. It's one of those things you know you should be doing, but you just can't motivate yourself to do it. Come on, admit it. You need to tighten up!”
 
-For some glimpses of MTGO III, you can look [here](http://www.wizards.com/sideboard/images/mi06/essay1.jpg) and [here](http://www.wizards.com/sideboard/images/mi06/v3screen.jpg)
+For some glimpses of MTGO III, you can look [here](https://i.ormos.uk/61/ad/61ad137834238f386849144ca102f2c68be4382b96152f5d7a37a08b04c1eb60.jpg) and [here](https://i.ormos.uk/29/d5/29d515ac7eebfb5afb60f9f6814ac7b4e02acdb69fbeda6d26d35806f3f164e2.jpg)
 
 [Justin Ziran's inside look](https://web.archive.org/web/20060518000000/http://www.wizards.com/default.asp?x=mtgevent/mi06/blog2#8) at MTGO III gave us some intriguing information, including: “Currently a free beta is scheduled for the week before the official V3 release. While that date isn't set in stone, no doubt **Magic** players will be excited for a whole week of free play.” 
 

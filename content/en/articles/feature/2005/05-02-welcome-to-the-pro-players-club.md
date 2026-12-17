@@ -86,7 +86,7 @@ render_recovery:
 ---
 If you have ever thought about competing on the Pro Tour, or even if you just like to check in from time to time and see what's going on, there has never been a better time for it. Everyone following the Pro Tour this season has commented on the improvements, ranging from the Players Lounge to the new Invitational voting system to the free goodie bags that now greet players at registration to the live webcasts and video archives that have been getting better every show.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.comhttp//www.wizards.com/magic/images/mtgcom/fcpics/features/263_lifestyle.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>The luxurious life of a Pro Tour player.</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/30/a0/30a03c2fafe31e01c93354f28e3d7718efd12c6407b7d2260ecb9adae440b16a.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>The luxurious life of a Pro Tour player.</td>&#10;  </tr>&#10;</tbody></table>
 
 Well, we're not done shaking things up yet … not even close. We here at Wizards of the Coast love the fact that a class of professional **Magic** players exists, and we're constantly looking for new ways to make sure that the "Pro Tour Lifestyle" remains an awesome way to make friends and see the world (while having fun playing a card game).
 
@@ -192,7 +192,7 @@ With the three points he picked up in Detroit last weekend, Sam Gomersall has 24
 
 Meanwhile, Sam has 15 points in the Player of the Year Race so far this season. He should have no trouble getting over the 20-point threshold, which is what he needs to lock up Level 3 for the 2006 season – but I'm sure what he'll be gunning for is 35 points, which would give him Level 4. As soon as he gets to 35, by the way, he is immediately promoted so even if he fails to put up that Top 32 in Philadelphia, he could still earn himself a free trip to Worlds this year by putting up, say, a Top 8 in London.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/gpdetr05/t8_remie.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Smile, Jeroen -- you're already Level 5!</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/bf/82/bf8213f4aa25418f01e5cd1790bf76bc4b2ef0a4f9c8d45401a9b9b73a9fbb10.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Smile, Jeroen -- you're already Level 5!</td>&#10;  </tr>&#10;</tbody></table>
 
 My second example also comes from that crazy-good Top 8 at Grand Prix-Detroit. Jeroen Remie picked up 4 points with his semifinalist finish, which is huge for him -- he has 55 (so far) toward the Philadelphia Standings. If he can put up a Top 48 in Philadelphia and get to 60 points, he'll be sitting in the penthouse of Level 6, with Wizards of the Coast providing airfare and hotel and $2000 for him at each of Pro Tour-London, Pro Tour-Los Angeles, and Worlds in Yokohama. Plus he would get $500 for each Grand Prix he plays the rest of the year, which could really add up given Jeroen's typical travel schedule. Even if he doesn't get to 60, though, Level 5 gives him free airfare, $1500 per Pro Tour, and $250 per Grand Prix. Knowing his talent and passion for the game, he'll be able to make a serious run at 65 points this season, which would set him up for all of 2006.
 
@@ -218,7 +218,7 @@ Nothing in this plan affects invitations or byes based on DCI Rating.
 
 I think there are quite a number of reasons to be excited about the Players Club. It's simpler to explain than our old system, which isn't a big deal, but that simplicity also gives players much more knowledge of their own fate – instead of being forced to go into each Pro Tour wondering if they can get enough points to qualify for the next one, most players will now have their gravy train status secured for an entire year (or more). 
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.comhttp//www.wizards.com/magic/images/mtgcom/fcpics/features/263_venice.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Live the Pro Tour lifestyle (PT Venice '03).</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/2d/7e/2d7eb4280a23c96665e8098db73cd8e40118ad1cf9ea57fb875b56a398891434.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Live the Pro Tour lifestyle (PT Venice '03).</td>&#10;  </tr>&#10;</tbody></table>
 
 Another subtle virtue of the new system is that players will not be forced to funnel their winnings into the travel industry or track down their own travel agents. The Pro Tour Lifestyle is great, but it does include a pretty heavy travel burden so we figure anything we can do to ease that burden is worth doing. That includes easing the stress of traveling to some far-flung land only to get mana-screwed in round six and miss Day 2. Thanks to the Players Club, there's an appearance fee there to cushion the blow (and pay the bills). On top of everything else, I think this system is pretty cool – having levels to quest after is fun no matter what game you're playing.
 

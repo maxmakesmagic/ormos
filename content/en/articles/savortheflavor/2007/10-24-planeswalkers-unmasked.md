@@ -105,7 +105,7 @@ Today we begin to change that.
 
 Ajani is a [leonin](https://web.archive.org/web/20071024000000/http://ww2.wizards.com/gatherer/index.aspx?term=leonin&field_name=on&setfilter=mirrodin%20block), the only nonhuman among *Lorwyn's* five planeswalker cards. He's not native to Mirrodin, however. Note his lack of metal musculature compared to these other leonin:
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/taste/db7_leonin.jpg)
+![](https://i.ormos.uk/98/87/988784e158e0cee497886f1684f3635a1574870ad0420695aaa04bea01fb9201.jpg)
 
 Ajani didn't start out doing wizardy things—he was born a warrior. He grew up on a far-off plane in his brother's pride of fellow (non-metallized) leonin, and quickly established himself as a shrewd and strong combatant, specializing in his signature curved axe, just like his brother's.
 
@@ -206,7 +206,7 @@ The danger for Chandra won't be all these figures of authority catching up to he
 
 Before we talk Garruk, I want to talk a little art. We love Aleksi Briclot's awesome art for the planeswalkers. We love Garruk's mean faceplate (good for head-buttin' when those 3/3 Beast tokens aren't getting it done) and Jace's moody-broody attitude (he's a wrong-side-of-the-tracks kind of blue mage, one who's not afraid to get his hands dirty to find out what he wants to know). But if we were going to base future creative efforts around these characters, we wanted to see shots of their faces. Today for the first time, I present two additional sketches that Aleksi Briclot did of Garruk and Jace. These sketches include little headshots of them that help give a better sense of their character and personality.
 
-<table><tbody><tr><td><img alt="" src="http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/taste/db7_jaceheadshot.jpg"></td>&#10;			<td><img alt="" src="http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/taste/db7_garrukheadshot.jpg"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/d2/22/d2229e296bd1d3c1bf2ca1335cbfcfc876630342d618886077eb830cde104bb0.jpg"></td>&#10;			<td><img alt="" src="https://i.ormos.uk/f9/c6/f9c66749a58585a293f50f410cc02e9589b74b77664c6db4b4fdb0a64cfa578d.jpg"></td>&#10;		</tr></tbody></table>
 
 ### Garruk Wildspeaker
 

@@ -72,7 +72,7 @@ render_recovery:
 ---
  
 
-![Uyo, Silent Prophet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uyo%2C+Silent+Prophet)
+![Uyo, Silent Prophet](https://i.ormos.uk/b4/1c/b41c6a246f35fc82415d30fe80ad4ec50269a29b56367ca13345d1341f836542.jpg)
 
 It's been about two months since the [last card Challenge](https://web.archive.org/web/20041006000000/https://magic.wizards.com/en/articles/archive/results-furnace-rath-challenge-2004-07-28) and about seven months since [the very first Challenge](https://web.archive.org/web/20041006000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/as5). As a whole, it's been a very popular aspect of the column and I'm glad that you've enjoyed participating. Back in that first Challenge, I asked what everyone thought of it, and there was a pretty strong positive reaction. Judging from the number of decks that I've been sent, I'd have to guess that you still think so.
 

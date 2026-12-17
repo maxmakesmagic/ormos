@@ -121,7 +121,7 @@ Now, on to the examples:
 
  
 
-![Stalking Stones](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stalking+Stones)
+![Stalking Stones](https://i.ormos.uk/b4/65/b46536d997d48a767e749e1f839ecc918360602283fd73b17d0822e5c6228755.jpg)
 
 Things do not look good. You're down to four life and your opponent is actually ahead of you on cards. At this point in the game decks as controlling as this one (Buehler's deck had the most counterspells and least amount of offense of any competitive deck I can think of) expects to at least have generated some card advantage. Right now your main advantage is your pair of [Stalking Stones](https://web.archive.org/web/20051214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Stones) where your opponent has extra basic lands.
 
@@ -215,7 +215,7 @@ Is anything else?
 
  
 
-![Blood Clock](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Clock)
+![Blood Clock](https://i.ormos.uk/df/b0/dfb04d6cd505496fe38fe8ccdd007bc44a9532cfa6188a28afddf05b44990026.jpg)
 
 [Blood Clock](https://web.archive.org/web/20051214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Clock) is going to make you pay two life if you can't return a permanent to your hand, so you'll want to keep a permanent around to return to your hand. A card is better than a token in order to get you an extra snake, so that means you'll want to keep a non-token card, so if you won't have any tokens around to give away you'll have to keep a card for this purpose. Are any Snakes worth keeping? [Thief of Hope](https://web.archive.org/web/20051214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope) will attack you for two if you don't keep any of them, so you'll need to keep at least one. If you keep two he can't attack at all, letting you keep both and giving you a buffer.
 

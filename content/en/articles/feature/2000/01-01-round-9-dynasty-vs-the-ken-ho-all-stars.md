@@ -61,7 +61,7 @@ archive_source:
   sha256: fd387e8378476c24ec5d5d219f0ac9e03f855671ff9036c26e24778582dfb0f2
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/875.jpg)*Dynasty vs. The Ken Ho All-Stars*
+![](https://i.ormos.uk/fe/ad/fead2db0bb50f77d92950d6cd06ccfde0ab4ab0e39d92fc7670b913eca32633e.jpg)*Dynasty vs. The Ken Ho All-Stars*
 
 Brian Hacker and Gab Tsang picked their specialty format to attempt to make their return to the Pro Tour: team draft. These two elders of the team draft tribe have teamed up with kindred spirit Ben Rubin as team Dynasty and they need an invitation here or 10 PT points at Worlds to get their invite. With just two rounds left in the Swiss they found themselves in second place, rounded up in the pairings to take on the lone undefeated team - the Ken Ho All Stars. Ken Ho is second in the Rookie of the Year race and it yet another in a long series of San Francisco area players that includes both Rubin and teammate Dan Clegg, along with Casey McCarrel and Trevor Blackwell. The other Ho on the team is the ever-popular Lan Ho.
 
@@ -71,7 +71,7 @@ The All Stars had the option to choose which team's middle player would open the
 
 In this draft, though, Dynasty was fairly locked in after just one pack. They opened a Rout and so whoever took it was definitely going to be playing blue-white control. They elected to put their control in seat C - Rubin's seat - and Hacker drafted a Pincer Spider, heading toward the obvious green-in-the-middle plan that everyone uses when seat C is control. The All Stars thus had their chance to react, which they did by having Ken Ho draft a black removal spell in the middle (Exotic Curse) and head for black-blue-white control. Lan Ho went for green against Rubin and his Rout. This might sound odd at first, because blue-white is normally good against green, but the thing blue-white is actually good at beating is aggressive green decks full of "bears." It's not nearly as good against 5-color decks full of powerful, expensive spells ("bombs"). Meanwhile Gab Tsang and Dan Clegg each drafted red-black. Their seat has the most opportunities to get Planeshift red, especially Terminate, so this move made sense.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/876.jpg)*Dynasty*
+![](https://i.ormos.uk/93/49/934977e461d5d0e11138ee9dfb59ec2740159188301ec20769ab8c5280a85ca0.jpg)*Dynasty*
 
 The rest of the draft saw all these theories play out. Neither Clegg of Tsang got a Terminate, while each went into blue for Jilt. Each has one Cinder Shade and one Urborg Uprising (a crucial spell in this removal heavy mirror match) and neither seemed interested in the Pygmy Kavus that Raphael Levy loves so dearly in this matchup. Clegg did wind up running a pair of Jaded Responses, though, so no one can accuse him of ignoring the weak cards that turn out to be good when you know what your opponent is running. Tsang might have a slight edge since he has the one Magma Burst that was opened, but Clegg's creature quality is higher so the overall matchup seems pretty close.
 
@@ -85,7 +85,7 @@ Hacker stole game 1 from Ken Ho when Ken ailed to draw any Islands. Metathran Zo
 
 Tsang used Jilt to kill a Cinder Shade and take the early lead in game 1, but Clegg drew his Urborg Uprising to get back the Shade and a Mire Kavu. Tsang took his offense to the air, and his Cavern Harpy looked like it might be hard for Clegg to deal with. Clegg had the answer in the form of Volcano Imp. Tsang answered back by sacrificing two lands to play Bog Down with kicker, depriving Clegg of Lava Zombie, Mire Kavu, and a second Volcano Imp. Of course, Clegg had held onto Recover so the card advantage war continued.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/877.jpg)*The Ken Ho All-Stars*
+![](https://i.ormos.uk/17/30/173096f60ba1d338ea53ea27fdfbf79f58f1559e69e99e794cf650a6b608a227.jpg)*The Ken Ho All-Stars*
 
 Ken Ho didn't draw any swamps in game 2, but he did have Reef Shaman and that was good enough to create Swamps when he needed them to stall the game. Eventually, he put Soul Link of his Faerie Squadron and won going away, evening that match at 1-1 before either other match had finished game1.
 

@@ -205,7 +205,7 @@ That is a great question. So good, in fact that Aaron Forsythe has written next 
 
 **How did you come up with this crazy idea in the first place?**
 
-![Goblin_Snowman](http://www.wizards.com/magic/images/cardart/IA/Goblin_Snowman.jpg%0A%09%09%09)
+![Goblin_Snowman](https://i.ormos.uk/f1/11/f111506314e495dd0f683e366e28a63f726c99031270548cbcd9d46f31507cb4.jpg)
 
 ![Goblin_Snowman](https://i.ormos.uk/f1/11/f111506314e495dd0f683e366e28a63f726c99031270548cbcd9d46f31507cb4.jpg)
 
@@ -233,7 +233,7 @@ That said, I have to disagree with the players who claim that not having the inf
 
 **So you wanted to keep the timeshifted cards a secret… Why didn’t you come clean once the rumor sites were able to confirm their existence?**
 
-![Orcish_Librarian](http://www.wizards.com/magic/images/cardart/IA/Orcish_Librarian.jpg%0A%09%09%09)
+![Orcish_Librarian](https://i.ormos.uk/6c/48/6c485acddae3f2df2967a77240b06130c09376356287b1c682e6d840fb2bf8f3.jpg)
 
 ![Orcish_Librarian](https://i.ormos.uk/6c/48/6c485acddae3f2df2967a77240b06130c09376356287b1c682e6d840fb2bf8f3.jpg)
 

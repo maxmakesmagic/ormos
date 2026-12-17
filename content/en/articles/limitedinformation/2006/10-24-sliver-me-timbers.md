@@ -94,7 +94,7 @@ To help ease entry into the style, this week we'll be going over some of the imp
 
 ### The Staples
 
-![Gemhide Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemhide+Sliver)
+![Gemhide Sliver](https://i.ormos.uk/79/99/79991dedfc724cc6df126c08b06cfd701b792296d59180348605fa56c22fa102.jpg)
 
 [Gemhide Sliver](https://web.archive.org/web/20061024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gemhide+Sliver): Deeply critical to the strategy of slivers, this guy also makes the five color versions eminently playable. He's great acceleration early on. With a Gemhide doing his job your whole hand can hit play very quickly. The deck usually requires this guy to run. A few being passed to you in a draft is a great indicator the sliver deck is open and available. The flaw in Gemmy Joe is that the other Green decks are happy to play with him too. He's a fine addition to any deck, he just happens to play extra well in the sliver builds. Gemhide is not Green's premiere common, but he's up there. So as a sliver player, know how important this one is and how quickly they'll be picked up at a table. Draft accordingly.
 
@@ -134,7 +134,7 @@ For the majority of slivers, these creatures only find places in dedicated slive
 
 **[Firewake Sliver](https://web.archive.org/web/20061024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firewake+Sliver)**: Strictly awful by itself, it does provide a lot of flexibility in G/R/X builds. As a 1/1 for three though, one is all you would want. The effect is nice, but unlike some of the others, these are non-cumulative (Double Haste, yay!). Take one if you want, but one is all you'll need.
 
-![Screeching Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Screeching+Sliver)
+![Screeching Sliver](https://i.ormos.uk/16/5a/165adc1aebb3439195ead3f59d03b1dbf46b037cf3ee86efcbfface0c0d1ff08.jpg)
 
 **[Screeching Sliver](https://web.archive.org/web/20061024000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Sliver)**: BDM's kill card of choice (see below). It has plenty of merit as a victory condition, as it lets you maintain your defenses while still promoting a win. Keeping up your Watcher and Spinneret slivers for their attack phase, then milling four cards is a fine way to go. These cards go extremely late, as not only are they only playable in dedicated sliver decks, they don't even go into every one. A reasonable card to have access to, but you definitely shouldn't have to bend over backwards to find.
 

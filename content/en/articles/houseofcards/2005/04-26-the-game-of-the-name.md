@@ -110,7 +110,7 @@ Therefore, for Name Week, I thought I'd build some decks by choosing a word and 
 
  
 
-![Urza's Hot Tub](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Hot+Tub)
+![Urza's Hot Tub](https://i.ormos.uk/7d/ea/7dea3b7069ed2829c54f15bef220b53d4942b5d4afb0418b1c7e747518ee8f14.jpg)
 
 Get other people to write decks for me! First up is an [Urza's Hot Tub](https://web.archive.org/web/20050426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Hot+Tub) deck build by Fabio B. (He's the Plan B Fabio.) Urza's Hot Tub's [mechanic](https://web.archive.org/web/20050426000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=hottub) is wholly based on card names, so this fits the theme of the week perfectly. There are two key words running through Fabio's deck.
 
@@ -178,7 +178,7 @@ Early defense is provided by Wall of Junk, which thoughtfully jumps back to your
 
  
 
-![Salvaging Station](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Salvaging+Station)
+![Salvaging Station](https://i.ormos.uk/d7/00/d700b2d10ed4e382d49936729f3977f2c1983a09f84d46266435db4d99eef77c.jpg)
 
 Next up in the cavalcade of the weird is a modified version of a Prismatic deck I saw fooblizoo playing online. He was kind enough to send me his decklist, as well as a wishlist of cards that he'd add to the deck if he had them. Well, I'm fortunate enough to have all the cards online, so I optimized the deck as much as I could. This included fooblizoo's changes, as well as some modifications I thought would help it out once I started playing it. The concept of the deck and the grand majority of it is fooblizoo's (I'm going to type that name as much as I can); I can only take credit for some tuning.
 

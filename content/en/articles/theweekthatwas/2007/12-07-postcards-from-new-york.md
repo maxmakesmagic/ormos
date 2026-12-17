@@ -187,6 +187,6 @@ For those of you not able to make it into New York City for this weekend's event
 
 Tune in next week when we resume our regularly scheduled programming, which will undoubtedly include interviews with the World Champion and the Player of the Year. In the meanwhile, let me give you one more image to look at...December's Friday Night Magic foil. 
 
-![](https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2007/fnm_dec.jpg) 
+![](https://i.ormos.uk/15/94/15942df970e3986ff5b8dec753b04d2e571704ef46fec53bf4833eb4af9e94d3.jpg) 
 
 No Firestarter this week—feel free to use the forums to talk amongst yourselves!

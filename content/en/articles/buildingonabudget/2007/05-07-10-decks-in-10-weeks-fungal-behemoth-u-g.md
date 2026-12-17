@@ -282,7 +282,7 @@ Game 2: Joysynthesis (U/B Control)
 
  
 
-![Vinelasher Kudzu](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vinelasher+Kudzu)
+![Vinelasher Kudzu](https://i.ormos.uk/de/2a/de2ae4eb9f9ab760dfada842eb64e7d48367374b955b564a144f809872361239.jpg)
 
 Game 3: Countrythug (Mono-White [Rescue](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rescue))  
  I get [Vinelasher Kudzu](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vinelasher+Kudzu), it hits once as a 4/4, and he plays [Devouring Light](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Light) to kill it. [Sunlance](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunlance) kills [Spike Feeder](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Feeder), but I land another Kudzu, follow it with [Triskelavus](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelavus), and watch him block with [Aven Riftwatcher](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Riftwatcher) and [Dust Elemental](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dust+Elemental) to gain 4 life and stop a creature. He then does that again, except with [Whitemane Lion](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whitemane+Lion). When he tries to put [Griffin Guide](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Guide) on his Lion the next turn, I kill it with [Triskelavus](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelavus) tokens in response. I get [Plaxcaster Frogling](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plaxcaster+Frogling) to the board, and it protects me the rest of the way for the win.  
@@ -366,7 +366,7 @@ Game 9: Rapid0 ([Thallid](https://web.archive.org/web/20070507000000/https://gat
 
  
 
-![Cytoplast Manipulator](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cytoplast+Manipulator)
+![Cytoplast Manipulator](https://i.ormos.uk/84/b0/84b056dd83889a55cce6fdce626fb34533a7e698be42f93742753ed0266b6178.jpg)
 
 Game 10: jktk0401 (Orzhov)  
  I draw triple [Harmonize](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harmonize) and no creatures, and die to [Adarkar Valkyrie](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adarkar+Valkyrie) and [Angel of Despair](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair).  
@@ -440,7 +440,7 @@ Game 15: Hisria (W/U Weenie)
 
  
 
-![Draining Whelk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draining+Whelk)
+![Draining Whelk](https://i.ormos.uk/47/e0/47e0a76857a3588590bfc438c2d963e555296c679172095e3d739a5dbf71377f.jpg)
 
 Game 16: Nicofree (U/B Discard/Mill)  
  He plays [Glimpse the Unthinkable](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+the+Unthinkable), then kills three of my guys. I land [Cytoplast Root-Kin](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cytoplast+Root-Kin), and he knocks me down to one card with [Cry of Contrition](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cry+of+Contrition) and [Consult the Necrosages](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consult+the+Necrosages). That one card, though, is [Harmonize](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harmonize), so I draw back up to a nearly full hand. When he tries to [Persecute](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute), I hit him back with [Draining Whelk](https://web.archive.org/web/20070507000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk), and that ends the game.  

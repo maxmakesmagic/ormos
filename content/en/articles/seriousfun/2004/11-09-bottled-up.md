@@ -99,7 +99,7 @@ Now that we've dealt with those harrowing and thorny rules questions, let's move
 
 What struck me first about this card wasn't its ability to absolutely destroy a completely random set of cards on the table at any given time. It was its striking similarity to three actual, tournament-legal card from **Magic's** past: [Apocalypse Chime](https://web.archive.org/web/20041109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apocalypse+Chime), [City in a Bottle](https://web.archive.org/web/20041109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+in+a+Bottle), and [Golgothian Sylex](https://web.archive.org/web/20041109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgothian+Sylex).
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa149_picMain_en.jpg)
+![](https://i.ormos.uk/b3/ed/b3ed79cf016cb595f4f24aa39da6fbbcf1dde1266e0792e57e94c99c84f6a1f6.jpg)
 
 The Chime, City, and Sylex all "hosed" cards from the *Homelands*, *Arabian Nights*, and *Antiquities* sets. Wizards doesn't print cards like these any more for a number of reasons; for me as a player it boils down to these three:
 
@@ -145,7 +145,7 @@ If you're going to build a deck with World-Bottling Kit, I have one suggestion: 
 
 Consider fragments like the ones that follow (including the Kit itself, of course). Be aware I'm suggesting without full knowledge of other cards in the Unhinged set:
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa149_pic1_en.jpg)
+![](https://i.ormos.uk/1d/27/1d271887e63d3e87f5a13b727fd0eda8d3f9dad74cba2f4dfe1c2704a8ae6530.jpg)
 
 *Fragment #1 – to tease out the best stuff*  
 [Show and Tell](https://web.archive.org/web/20041109000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell)  

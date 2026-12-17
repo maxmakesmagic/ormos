@@ -80,7 +80,7 @@ render_recovery:
 ---
 There are a lot of cards that fundamentally change the way that things work in a game. [Night of Souls' Betrayal](https://web.archive.org/web/20050223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+of+Souls%27+Betrayal), for example, changes the lay of the land - every creature being a wee bit tinier (even if it is only a small, small amount like -1/-1) *really* does completely change the way that the game goes. When it comes to making decks with creatures, most people really do include a bunch of one toughness critters because they don't cost much. A card like [Pyrostatic Pillar](https://web.archive.org/web/20050223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrostatic+Pillar) or [Storm Cauldron](https://web.archive.org/web/20050223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Cauldron) can also completely change the tone of how the game gets played. Today's card is one of those environment-shifting cards in a different way.
 
-![Transcendence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Transcendence)
+![Transcendence](https://i.ormos.uk/88/17/881700aa5b5da2dcc2b92fb581b47d50df64bb63cb5822524739ab78583a5988.jpg)
 
 ### Life means death
 
@@ -106,7 +106,7 @@ In a funny way, this combo with [Sulfuric Vortex](https://web.archive.org/web/20
 
 ### Back to normal
 
-![Read the Runes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Read+the+Runes)*Enlightenment need not be permanent*
+![Read the Runes](https://i.ormos.uk/97/78/97785c75e2f96407ea3ee05836a42d701f0e5ee6b94e0408ddab237b18a07069.jpg)*Enlightenment need not be permanent*
 
 While [Transcendence](https://web.archive.org/web/20050223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transcendence) is working its magic it is busy driving your life total higher and higher. As you approach 20 once again, you approach the time of your death. Get rid of that [Transcendence](https://web.archive.org/web/20050223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transcendence), however, and everything is back to normal.
 

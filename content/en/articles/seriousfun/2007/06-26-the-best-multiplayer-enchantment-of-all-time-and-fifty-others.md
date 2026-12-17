@@ -96,7 +96,7 @@ render_recovery:
 ---
 It's Enchantment Week at **Magicthegathering.com**, and I'm not going to even pretend that there's another heir to the throne of The Best Multiplayer Enchantment of All Time. I've written about its power several times in my less-than-half-a-year's stint, and I'll mention it again because it's that good. 
 
-![Pernicious Deed](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pernicious+Deed)
+![Pernicious Deed](https://i.ormos.uk/49/96/4996b657b30ecacff0c75dce95da832a1220d13fdd57272918be747c553f7fdd.jpg)
 
 Folks, you can't do better than [Pernicious Deed](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed). 
 
@@ -127,7 +127,7 @@ Before we start, let's list a couple of cards that are *not* on here-no, I didn'
 
 ### Runner Up: [Stasis](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) / [Karma](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karma) and [Frozen Aether](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frozen+Aether)
 
-![Stasis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stasis)
+![Stasis](https://i.ormos.uk/2e/0c/2e0c0969e3016f54d41e9115852a052845d0ab685c283d2cd5d45b1a16b6b629.jpg)
 
 Oh, I know, it's the classic lockdown combo; you put down Stasis and freeze the entire board at once! Then you play free counterspells like [Daze](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daze) and [Force of Will](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will) to stop your opponents from casting anything new, and slowly but surely you choke them to death!
 
@@ -165,7 +165,7 @@ They're decent, don't get me wrong. But I'm leaving them off the list out of pur
 
 So what *do* we have? (Again, remember, these are in alphabetical order; I'll leave it up to the forums to rate them.) 
 
-![Aluren](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aluren)
+![Aluren](https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg)
 
 ### [Aluren](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren)
 
@@ -468,7 +468,7 @@ Again, a tourney classic in reanimator-style decks. You almost never want to cas
 
 (…Okay, you can. [Exhume](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume)'s cheaper and works better in Reanimator decks, and [Patriarch's Bidding](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patriarch%27s+Bidding) and/or [Living Death](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death) are clearly superior in many ways, because none of them can be [Naturalize](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize)d. But dammit, Jim, this is *Enchantment* week! What do you want me to *do*?)
 
-![Yawgmoth's Bargain](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yawgmoth%27s+Bargain)
+![Yawgmoth's Bargain](https://i.ormos.uk/7d/ca/7dcacb41e44fb16d3e704fc811f4c6c791f4a47bab3b433ee4d84de5c6bd76ee.jpg)
 
 ### [Necropotence](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) / [Yawgmoth's Bargain](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain)
 
@@ -516,7 +516,7 @@ If you play green and like creatures, *get four of this card*. It will go into e
 
 There are those who say this is the best creature enchantment ever printed. I would be one of them. It's little, but it works so well that it's hard not to use it. Run it now. 
 
-![Recurring Nightmare](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recurring+Nightmare)
+![Recurring Nightmare](https://i.ormos.uk/c1/c1/c1c1fa2ca4896d1aa4dce8e18b6757fa701b53c4a501f0b0e031f5c3e4eb25cb.jpg)
 
 ### [Recurring Nightmare](https://web.archive.org/web/20070626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare)
 

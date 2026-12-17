@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Chippy's **[Plague Spitter](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Spitter)** from the *Invasion* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_883_pic1_en.jpg)
+![](https://i.ormos.uk/66/d2/66d2fe560e500420400d1cf456e864a79b0eb220586b24f0b3183d6dad8e2014.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_PlagueSpitter_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_PlagueSpitter_1024x768.jpg)  

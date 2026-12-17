@@ -105,7 +105,7 @@ One last thing. The point of this quiz is for you to answer the questions withou
 
 **1) What was the first expansion to have a Soldier in it?**
 
-![Icatian Javelineers](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Icatian+Javelineers)
+![Icatian Javelineers](https://i.ormos.uk/da/d0/dad04f3492a3d135aed7eaccfe901b247614eee17741fc244626300f65bc0335.jpg)
 
 *Fallen Empires*. The set was all about a series of conflicts. Thus, it had numerous Soldiers. The most important contribution though was that Soldiers were one of the key races for white. This was the beginning of a long history between white and Soldiers.
 
@@ -121,7 +121,7 @@ White (by a long shot), blue, red, green, black. This answer surprised me a litt
 
 **4) What was the first card to have the word "Soldier(s)" in its title? (Hint: It's before *Fallen Empires*.)**
 
-![Yotian Soldier](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yotian+Soldier)
+![Yotian Soldier](https://i.ormos.uk/11/c2/11c2e338830066fcf82bdc542a4b5c7e8a911879ae1288131b1b36074fcdce7a.jpg)
 
 [Yotian Soldier](https://web.archive.org/web/20030526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yotian+Soldier) (in *Antiquities*). The funny thing is that if we printed him today, he would probably be a Soldier, but back then we were very gun shy about giving creature types to artifact creatures.
 
@@ -219,7 +219,7 @@ Yeah, yeah, green's Soldier is a multi-color card. Ain't I a sneak? I just didn'
 
 **21) The look of Gerrard of the Weatherlight crew was based off the illustration of what Soldier?**
 
-![Master of Arms](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Arms)
+![Master of Arms](https://i.ormos.uk/67/b5/67b568318ee4ea31b8ac8cb999890dcbe4c20fb258f72c3198bee88d421fb958.jpg)
 
 [Master of Arms](https://web.archive.org/web/20030526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Arms) (from *Weatherlight*). You see, when we were commissioning *Weatherlight* art, we gave a bunch of artists the opportunity to try their hand at designing a few of the *Weatherlight* crew. Some experiments like [Master of Arms](https://web.archive.org/web/20030526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Arms) worked out. Others like [Steel Golem](https://web.archive.org/web/20030526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Golem) (which was originally Silver Golem as the art was going to be [Karn, Silver Golem](https://web.archive.org/web/20030526000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karn%252C%2BSilver%2BGolem)), not so much. (A little tribute for the eight other *Firefly* fans out there.)
 
@@ -237,7 +237,7 @@ Yeah, yeah, green's Soldier is a multi-color card. Ain't I a sneak? I just didn'
 
 **25) And let's end with an extra tough question. Besides [Dream Fighter](https://web.archive.org/web/20030526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Fighter), what other Soldier is not destroyed when blocked by a [Thicket Basilisk](https://web.archive.org/web/20030526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thicket+Basilisk)?**
 
-![Mistform Ultimus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Ultimus)
+![Mistform Ultimus](https://i.ormos.uk/30/87/3087f145c633a2d785ea85162d13b2eaf85b47499b2ea6a89d9e0294b8a60b91.jpg)
 
 [Mistform Ultimus](https://web.archive.org/web/20030526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus) (from *Legions*). As it's a wall in addition to a Soldier (and a Beeble and a Squirrel and a Chicken, etc.) it is immune to the [Basilisk](https://web.archive.org/web/20030526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basilisk)'s special ability. Why did I include this question? Because since *Legions*, every trivia quiz must have at least one card whose answer is [Mistform Ultimus](https://web.archive.org/web/20030526000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus). If you don't plan one, it will sneak its way into another answer.
 

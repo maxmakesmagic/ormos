@@ -105,7 +105,7 @@ I was having lunch with Jon Becker and Gabe Walls in the hotel lobby on Thursday
 
 In my preview for the event I mentioned that the last time the Pro Tour had stopped in Atlanta, there was a team event in which Team Canada had finished fourth. While Gab was playing his final round of the Swiss to determine if his team would be playing on Sunday, there was some speculation as to whether or not Gab had been a part of that 1996 team.
 
-<table><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/finals_tsang.jpg"><br><i>Gab Tsang, with some kind of poker face.</i></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/41/f3/41f36daa74892b5d3f05d1d079c23bb4ee9bdd0e3fcfd6a833a05dff1f717d63.jpg"><br><i>Gab Tsang, with some kind of poker face.</i></td>&#10;		</tr></tbody></table>
 
 After his match I asked him about that team and he smiled, “Nah, that was before my time -- if you can imagine that!”
 
@@ -115,7 +115,7 @@ Obviously the most successful player on that team has to be Gabriel Nassif, with
 
 David Rood is harder to classify in terms of the cast of "Major League" -- he doesn't line up well against Dennis Haysbert's Pedro Cerrano and the mighty Jobu, nor does he have the troubled background of Charlie Sheen's Rick “Wild Thing” Vaughn. I would actually compare him more to manager Lou Brown, as played by James Gammon. Rood actually pulled this unlikely team together because the two Gabs were the guys he wanted and trusted to be on his team.
 
-<table><tbody><tr><td><img src="https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptatl05/sf2draft_nova.jpg"><br><i>Teamwork helped Nova to a Pro Tour victory.</i></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/c3/6d/c36d5e8c14bd8000213d2b1b6d5df752f00b4ae31bfe777e6fb66881bda6b232.jpg"><br><i>Teamwork helped Nova to a Pro Tour victory.</i></td>&#10;		</tr></tbody></table>
 
 They might not have been the most prepared team coming into the event, but the trust they placed in each other and their ultimate belief in the team concept led them to victory.
 

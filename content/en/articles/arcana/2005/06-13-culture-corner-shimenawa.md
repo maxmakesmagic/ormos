@@ -77,4 +77,4 @@ Those ropes are called *shimenawa*. In Shinto tradition, they are often made fro
 
 And *gohei* you may have seen before... or have you already long-forgotten the term since *Champions*?
 
-![Long-Forgotten Gohei](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Long-Forgotten+Gohei)
+![Long-Forgotten Gohei](https://i.ormos.uk/ff/a2/ffa2800f49c799277e11537a1c22878581c9fe356020aa071c450cdc06ebb81b.jpg)

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is the *Invasion* artifact creature [Treva's Attendant](https://web.archive.org/web/20030919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treva%27s+Attendant) by Christopher Moeller. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_419_pic1_en.jpg)
+![](https://i.ormos.uk/b8/9c/b89cca01112864958e679ff4fcd43215b61cbe21881688324872681e04ae4840.jpg)
 
 [1024x768](https://web.archive.org/web/20030919000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_TrevasAttendant_1024x768.jpg)  
 [800x600](https://web.archive.org/web/20030919000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_TrevasAttendant_800x600.jpg)

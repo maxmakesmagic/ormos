@@ -99,7 +99,7 @@ So I’ve got to go a different way. Here’s my path: *take ten of my favorite 
 
 ### TOP TEN LIST #10: TOP TEN REASONS WHY YOU SHOULDN’T TRY TO PUT ALL TEN OF MY TOP TEN MULTIPLAYER CARDS IN THE SAME DECK
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa155_pic2_en.jpg)
+![](https://i.ormos.uk/23/6f/236fbd778e6cd7bf61bde63f5a360254cd6911c0728d24a56fe76c87d5c4e478.jpg)
 
 10) Decks with [Questing Phelddagrif](https://web.archive.org/web/20041221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Questing+Phelddagrif) require [Coat of Arms](https://web.archive.org/web/20041221000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+of+Arms), and you don't have the mana base for that.
 
@@ -147,7 +147,7 @@ So I’ve got to go a different way. Here’s my path: *take ten of my favorite 
 
 10) Zazzy
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa155_pic1_en.jpg)*Yes, his real wife is laughing, too.* 
+![](https://i.ormos.uk/23/9b/239b2fd85e59dd05546f85418d062bc15c2215952104ce74d7b55712e9b3e880.jpg)*Yes, his real wife is laughing, too.* 
 
 9) Walnut
 
@@ -235,7 +235,7 @@ So I’ve got to go a different way. Here’s my path: *take ten of my favorite 
 
 ### TOP TEN LIST #4: TOP TEN THINGS READERS CAN DO WITH THIS COLUMN, WHEN PRINTED OUT CORRECTLY
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa155_picMain_en.jpg)*C'mon. You know you can do better.* 
+![](https://i.ormos.uk/04/af/04af703ed69eaf79dc2ff0d03ac1339217d13de92f9fc468da07aa515665199a.jpg)*C'mon. You know you can do better.* 
 
 10) Use the last letter of every line to spell out the secret reason why Wizards won't ever reprint your favorite obnoxiously broken card from *Alpha* or *Urza's Saga*.
 

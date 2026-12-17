@@ -114,7 +114,7 @@ And here are my suggestions on how to handle some selected details:
 
 At its best, this format will be a great way for players who're quickly eliminated to keep playing, rather than sitting around shuffling and waiting for the next game. It'll also be a good way in larger groups to make players more engaged, more regularly. Finally, it sets up some interesting motivations for players – does the player who just died in game one spend time exacting revenge in game two, or is the likely winner of game two a totally different player who needs to come down a notch? Good fun.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa115_picMain_en.jpg)
+![](https://i.ormos.uk/27/24/27247bb6dca25bfcb9a2e934bbadfddeee6d65df7b4ec94ac36920e42b500411.jpg)
 
 At its worst, this format will confuse us right out of our bundles, so to speak. I can imagine games where a player is simultaneously attacked in two different games, sets up blocking schemes, and all of a sudden three different players want to have fast effects. Don't be afraid to slow down a bit – turns will still come around twice as fast! – and work out the stack in each game. As long as you truly keep the games separate, you should be fine doing this as an occasional (I'd say once every couple of months) format.
 
@@ -169,7 +169,7 @@ If it sounds like too much, then kick someone out of your group so you only have
 
 **4\. TELIOSPORE.**
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa115_pic1_en.jpg)
+![](https://i.ormos.uk/4e/77/4e77f6df28d28ed0135ec30f8aaf43a989f8c05eb4f0f73284d607c76f92b8ab.jpg)
 
 ***teliospore, n, (1909)**. a thick-walled chlamydospore that is the final stage in the life cycle of a rust fungus and that after nuclear fusion gives rise to the basidium.*
 
@@ -183,7 +183,7 @@ For this, let's try something truly chaotic. After all, neatness is no longer ou
 
 ***The central rule of this format**: At the beginning of each player's upkeep, that player randomly selects a permanent he or she controls. That player then rolls a six-sided die, with the following results:*
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa115_pic2_en.jpg)
+![](https://i.ormos.uk/b6/3d/b63d6468a3d9e419315c3e7e5e464ea6d696f4834b4d76404a4e6c5d638b003f.jpg)
 
 *(1) Destroy all permanents with the same name as that permanent  
  (2) Return all permanents with the same name as that permanent to their owners' hands.  

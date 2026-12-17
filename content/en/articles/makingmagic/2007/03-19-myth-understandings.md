@@ -105,7 +105,7 @@ For some reason there is this belief among numerous posters that **Magic** playe
 
 ![Guardian_Idol](https://i.ormos.uk/66/dc/66dcd905b9a1b3dcac0367c62e6e66d7c1888f4872ca6ab1a47a827ae4678281.jpg) Here’s what the data shows. If you make it past the first six months (the “do I understand how to play and if I do am I interested in the game” portion of the **Magic** experience), you’re going to play **Magic** for many years. The average varies based on a number of factors, but once a player commits to **Magic**, statistically speaking, they stick around for the long haul. Why so long? Because **Magic** is more than just a game to most people. **Magic** is a hobby. **Magic** is a lifestyle. **Magic** is something you do that defines who you are. Even if someone finds they need to stop playing **Magic** due to personal reasons, they rarely stop being a **Magic** player.
 
-![Guardian_Idol](http://www.wizards.com/magic/images/cardart/5DN/Guardian_Idol.jpg%0A%09%09%09)
+![Guardian_Idol](https://i.ormos.uk/66/dc/66dcd905b9a1b3dcac0367c62e6e66d7c1888f4872ca6ab1a47a827ae4678281.jpg)
 
 Plus, (remember my comment from above about not being so humble) **Magic** is an excellent game. If you like playing games, it does a lot to quench your game-playing thirst. As I often mention, **Magic**‘s constant evolution keeps the game fresh. In addition, its extensive metagame (and by metagame I mean all the parts that surround the game, not just what deck beats what other decks in the next PTQ) ensures that there are many different ways to enjoy it.
 
@@ -141,7 +141,7 @@ Several weeks ago in my column [Breaking Rules](/en/articles/makingmagic/2007/02
 
  
 
-![Gifts Ungiven](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)
+![Gifts Ungiven](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)
 
 This comes from a simple misunderstanding. Conglomerate needs can be addressed by duration-focused design. Vintage, for example, doesn’t need to have a lot of cards in each set that are relevant. The last few years of Vintage have been very healthy, and no one set (since *Mirrodin* I believe – I’m sure I’ll get letters if I’m wrong – just be kind, I’m not one of the R&D members who follows the metagame of Vintage) has added more than a handful of cards that have had an impact in Vintage.
 

@@ -231,7 +231,7 @@ Another subset of cards that you can fetch with having to use theft counters is 
 
 ### The Rigger They Are…
 
-![Steamflogger Boss](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steamflogger+Boss)
+![Steamflogger Boss](https://i.ormos.uk/b2/11/b2111505e3cb889c1218031c6f2e7e19e991b6c68d02da9402e99c906d6f8942.jpg)
 
 I think it's pretty much a rule that you have to hate your boss. This is true no matter no what your job is. Now, imagine that you flogged steam for a living. Once you wrapped your head around the fact that you ended up in such a bizarre career, wouldn't it be hard not to just loathe your boss, some guy sitting in the little metal pod-thingie who was, like, flogging you all the time? It seems to me that a little ill will would be justified in this case. As we all know, [Steamflogger Boss](https://web.archive.org/web/20070627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steamflogger+Boss) is perhaps the most maligned creature of all time, due to its currently meaningless rules text about "contraptions." 
 

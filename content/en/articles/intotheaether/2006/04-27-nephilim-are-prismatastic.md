@@ -123,7 +123,7 @@ So with those rules in mind, this is what I built:
 
  
 
-![Eternal Witness](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)
+![Eternal Witness](https://i.ormos.uk/5e/28/5e288c7e1c36642158fa8cf3829a70afc300be64482df08ab6820f82bdc545fa.jpg)
 
 **Green - 24**  
  For green I wanted mana fixing and some untargetables, since the format is chock full of removal. [Eternal Witness](https://web.archive.org/web/20060427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness) is just awesome utility and too good not to play. [Copperhoof Vorrac](https://web.archive.org/web/20060427000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copperhoof+Vorrac) was a flash of inspiration to combat people who didn't want to tap out much during their own turns, so he'd be huge.

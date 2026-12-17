@@ -85,7 +85,7 @@ Red is a warning, in countless natural and man-made contexts. It is an indicator
 
 ### Hot Little Numbers
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa133_picMain_en.jpg)*[Fireball](https://web.archive.org/web/20040720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball), art by Dave Dorman*
+![](https://i.ormos.uk/84/11/841141832fa17dba76de0bb9cb802ffd0f1c9b0934b4b7e1033eeb72298a0e40.jpg)*[Fireball](https://web.archive.org/web/20040720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball), art by Dave Dorman*
 
 There are several different ways to win a game of **Magic**. With the exception of a few coin flip cards, red only cares about one: taking the opponent(s) from 20 to zero life. No color is as focused on this path to victory as red. The aggressive creatures, mass destruction, and direct damage all converge on a single goal. When it comes to your opponent, double digits are bad. Single digits are better. Negative numbers are best.
 
@@ -107,7 +107,7 @@ A typical group game of **Magic** involves a fairly predictable push and pull of
 
 Once a player knows how many blockers she wants to hold back, she can spare the rest for an assault somewhere.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa133_pic1_en.jpg)
+![](https://i.ormos.uk/6b/30/6b30726a401f5584b93e6b0372adaef8624d625aaea3136f13e6a7a203e93b1d.jpg)
 
 For example: In a three-player “creatures only” game, Player A has a [Wall of Diffusion](https://web.archive.org/web/20040720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Diffusion) and a [Hill Giant](https://web.archive.org/web/20040720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant), Player B has a [Fog Bank](https://web.archive.org/web/20040720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog+Bank), and Player C has three [Trained Armodon](https://web.archive.org/web/20040720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trained+Armodon)s. Everyone's at 4 life, has six lands of the appropriate color, and no cards in hand. Does anyone attack during their turn? If so, whom?
 
@@ -185,7 +185,7 @@ Problem: A train starts west at 8:00 am Monday from New York to Los Angeles at 5
 
 In group play, one of the most devastating effects red can pull is the instigation of huge, chaotic effects. [Pandemonium](https://web.archive.org/web/20040720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pandemonium), [Grip of Chaos](https://web.archive.org/web/20040720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grip+of+Chaos), [Radiate](https://web.archive.org/web/20040720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiate), [Thieves' Auction](https://web.archive.org/web/20040720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieves%27+Auction), and [Confusion in the Ranks](https://web.archive.org/web/20040720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks) all do ridiculous things to games. Most opponents' decks don't even come close to having answers, beyond a timely [Counterspell](https://web.archive.org/web/20040720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) or [Naturalize](https://web.archive.org/web/20040720000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize).
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa133_pic2_en.jpg)
+![](https://i.ormos.uk/e0/53/e05333697ca496805db972c60970351edc6d34fb4b972e9dcc3343c15c110a2c.jpg)
 
 Seek ye out the heavy hitters. They make even the simplest of spells and permanents nightmares for the stack, and for your opponents. A well-crafted deck around one of these cards (just one, please!) can be a red-headed beauty.
 

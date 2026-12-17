@@ -109,4 +109,4 @@ Wow -- most pieces gain a lot of richness from the addition of color, but this o
 
 And here's the card in its final state, as you can see in booster packs of *Saviors of Kamigawa*. Get your opponent's creatures lost in thought (with a little help from Thomas Gianni) with [Meishin, the Mind Cage](https://web.archive.org/web/20050606000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meishin%2C+the+Mind+Cage)!
 
-![Meishin, the Mind Cage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meishin%2C+the+Mind+Cage)
+![Meishin, the Mind Cage](https://i.ormos.uk/4e/0f/4e0f4a9a78b7a2dab1a26f8f5bb2b30bd970e0a2250df9dd520f0987559e5272.jpg)

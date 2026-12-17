@@ -261,7 +261,7 @@ Here's what happened. The players (and I really mean some of the players, as the
 
 I began working for Wizards of the Coast in 1995. As such, I was in R&D during the summer of 1996. That summer is probably better known by its nickname given to it by the players at the time—the Black Summer (also known as Necro Summer). There have been a couple dark times in **Magic** constructed. One such time was the Black Summer when constructed **Magic** was taken hostage by a card called [Necropotence](https://web.archive.org/web/20021230000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence). (The other low-point, for those that care, occurred during *Urza's Saga* block which was lovingly referred to as Combo Winter.)
 
-![Necropotence](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)
+![Necropotence](https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg)
 
 Even back in 1996 I was one of the higher profile R&D members. I wrote for *The Duelist*, I attended all the Pro Tours and I was a frequent contributor to the Usenet (the then equivalent to modern day bulletin boards). Players who wanted to complain often would complain to me. It was a bad time and the players were unhappy—very, very unhappy. 
 

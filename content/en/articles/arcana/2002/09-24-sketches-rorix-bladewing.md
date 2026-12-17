@@ -82,4 +82,4 @@ Here is a large version of the final piece with the updated statue.
 
 Finally, here is the card as it appears in the set.
 
-![Rorix Bladewing](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rorix+Bladewing)
+![Rorix Bladewing](https://i.ormos.uk/fa/18/fa1842eadc0e7733bd4d5837834532b4fdbba28cb95687479ee7e29fe3e25b4d.jpg)

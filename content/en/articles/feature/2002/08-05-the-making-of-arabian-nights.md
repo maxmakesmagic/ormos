@@ -97,7 +97,7 @@ This solution also allowed me to be more adventurous in creating mechanics and t
 
 ### The *Arabian Nights* Theme
 
-![The Arabian Nights Theme](http://media.wizards.com/legacy/global/images/mtgcom_feature_78_pic1_en.jpg)
+![The Arabian Nights Theme](https://i.ormos.uk/df/58/df581fbf6d600fe706172c51ab28e5da5164e482dfdfd8afa35e4e2a246c5be3.jpg)
 
 Because we'd be using different card backs, I felt no obligation to stick to the **Magic: The Gathering** mythos as it was first presented. I considered many different mythoi to explore, as well as creating a new mythos. With the time available, I felt that I would get more from using an existing mythos than I could from creating one. Besides, the *Ice Age* group was having a lot of fun with Norse mythology. Many felt the natural place to go was to an Asian mythos. I wanted something a bit different, however, since it felt almost cliché to start with Western generic fantasy and then go Asian for the "exotic" touch.
 
@@ -119,7 +119,7 @@ A fundamental part of **Magic** is that all colors have particular strengths and
 
 In The Gathering, [Drudge Skeletons](https://web.archive.org/web/20020805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drudge+Skeletons) and [Serra Angel](https://web.archive.org/web/20020805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) were simply named "Skeletons" and "Angel" until quite late in the process. The more we thought about the future of the game--even if the sets were distinct and not played with each other--the more we thought we should have more specific names. So in the project's twilight we brainstormed more specific names for The Gathering cards.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_feature_78_pic2_en.jpg)  
+![](https://i.ormos.uk/f1/4c/f14cde3135f9ebf1b559ca6fa3933a40d0ef7415545a5349d7ad6b1b6ea64dea.jpg)  
 *Richard's last-minute decision to give cards unique names -- like "Drudge"  
  and "Serra" -- paid off when* Arabian Nights *was created.*
 
@@ -133,7 +133,7 @@ For the four pairs of Djinns and Efreets, I used two evil/corrupt - type words f
 
 Hence, I chose to make this card a game within a game. When you play [Shahrazad](https://web.archive.org/web/20020805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shahrazad), you and your opponent suspend the current game and play a subgame with the remainder of your decks. The loser of the subgame halves his or her life.
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_feature_78_pic3_en.jpg)  
+![](https://i.ormos.uk/af/78/af78fdbd6eb08d89965bd09622b49ada260dd8d4735153d744f30afa5ff2153b.jpg)  
 *Two of Richard's favorite cards: City in a Bottle and Shahrazad* 
 
 A few months after publication, it was pointed out that [Shahrazad](https://web.archive.org/web/20020805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shahrazad) was potentially part of a hugely annoying and effective deck that included all plains (or better, [Mox Pearl](https://web.archive.org/web/20020805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Pearl)s) and [Shahrazad](https://web.archive.org/web/20020805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shahrazad)s (in those days there were no deck-size or card-frequency limits). Maybe you play with eighty of them. Anyway, shortly into each game, [Shahrazad](https://web.archive.org/web/20020805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shahrazad) is played, and you begin a subgame. Let's call the initial game G0, the first subgame G1, and so forth. This continues until your opponent is decked in, say, G7, from his inability to draw an opening hand. (Remember, your initial deck is at least twice the size of his.) Then in G6, his or her life is halved. Play another [Shahrazad](https://web.archive.org/web/20020805000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shahrazad) and begin a new game, call it G77. Again the opponent's life is halved from decking, and so forth. Then in G77777, which is lost once again due to decking, your opponent is finally reduced to 0 life. So you go back to G5, and soon begin G66. Anyway, after about 5^7 games, you will be victorious.

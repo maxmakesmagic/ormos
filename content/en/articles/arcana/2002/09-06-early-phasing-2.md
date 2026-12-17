@@ -55,7 +55,7 @@ render_recovery: []
 ---
 I never realized phasing was so popular in the early days of **Magic**.
 
-![Tawnos's Coffin](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tawnos%27s+Coffin)
+![Tawnos's Coffin](https://i.ormos.uk/9d/25/9d25ebe7410e8ab64b7781fca8ebad9f416868d6f93bfa4b00144def7ab6c49d.jpg)
 
 Just like [Oubliette](https://web.archive.org/web/20020906000000/https://magic.wizards.com/en/articles/archive/old-cards-new-words-2002-08-09) before it, *Antiquities'* [Tawnos's Coffin](https://web.archive.org/web/20020906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tawnos%27s+Coffin) was created as a way to remove a creature from the game temporarily. The creature could let out of the coffin at which point it would return to play in tact, complete with counters, enchantments, and so on.
 

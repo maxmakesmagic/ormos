@@ -61,4 +61,4 @@ archive_source:
   sha256: 7cefc44158dc51dec1ced5c16748cada4564209a86c8e97ef4c6071a538ac305
 render_recovery: []
 ---
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/GPCOPENHAGEN00/images/niels.jensen3.gif"><br>&#10;			Niels Jensen beat<br>&#10;			Daniel O'Mahoney Schwartz 2-1</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/ab/c3/abc3c8ca20dc7d2c24bdec37240b596b7c9c41c1522957ef3f1f5b8f3e60a0d2.gif"><br>&#10;			Niels Jensen beat<br>&#10;			Daniel O'Mahoney Schwartz 2-1</td>&#10;		</tr></tbody></table>

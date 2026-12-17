@@ -70,9 +70,9 @@ This week's desktop wallpaper is a mere coin-flip away. Try your luck and get on
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Aleatory_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Aleatory_800x600.jpg)
 
-![Aleatory](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aleatory)
+![Aleatory](https://i.ormos.uk/b2/f8/b2f82c035951fbd5317bf62b3030f6d56c7412f8431783b6230267070c057d45.jpg)
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_932_pic2_en.jpg)
+![](https://i.ormos.uk/90/d2/90d2987e10028a4a3d9bda3d84d437f70b7808964c9e8e33eb09941fabeb9d00.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_FreneticEfreet_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_FreneticEfreet_1024x768.jpg)  

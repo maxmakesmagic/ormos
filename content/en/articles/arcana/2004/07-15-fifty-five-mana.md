@@ -65,10 +65,10 @@ When the Lamp was later reprinted in *Revised* and *Fourth Edition*, the newer !
 
 Since then, many cards have been printed with two-digit colorless mana costs:
 
-![Draco](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draco)
+![Draco](https://i.ormos.uk/73/61/7361173fb2e8a6dad9468e3e5650d5021e3deb8221f6e112d7d6b351cb965ad7.jpg)
 
-![Stratadon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stratadon)
+![Stratadon](https://i.ormos.uk/3e/8e/3e8ed567e9e2c838df133530a679f10df0b2f61d913a873b17e161ae1c468d86.jpg)
 
 ![Blinkmoth Infusion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinkmoth+Infusion)
 
-![Darksteel Colossus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Colossus)
+![Darksteel Colossus](https://i.ormos.uk/cc/35/cc3585d34d350e81ddd6aa0827080bc872927beb9b1e4fb7d7ffbde16ca34b1a.jpg)

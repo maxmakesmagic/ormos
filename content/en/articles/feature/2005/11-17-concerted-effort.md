@@ -67,6 +67,6 @@ The *Ravnica* card **[Concerted Effort](https://web.archive.org/web/200511170000
 
 As you can see in Michael Sutfin's art below, the card depicts a Boros soldier and angel. The soldier begins to launch from the ground on the strength of his ghostly new set of wings -- a "copy" of the angel's wings. The angel holds high her sharp new polearm -- a "copy" of the soldier's weapon.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_951_pic1_en.jpg)*[Concerted Effort](https://web.archive.org/web/20051117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concerted+Effort) art by Michael Sutfin* 
+![](https://i.ormos.uk/bf/f6/bff6a1ded6e110cbf898d17e62d839a76c3b1e07231d4e6497d2e4ae165a5d73.jpg)*[Concerted Effort](https://web.archive.org/web/20051117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concerted+Effort) art by Michael Sutfin* 
 
 This represents how the enchantment grants your creatures' abilities to each other -- flying and double strike, for example. Sharing is caring! (And nothing says "caring" like free double strike.)

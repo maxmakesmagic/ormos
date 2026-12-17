@@ -99,7 +99,7 @@ There are two classic scenarios that we discussed a lot (and have been seen on v
 
 Both of these are entirely legal. The player hasn't lied. They haven't been entirely helpful, but it's not their responsibility to play the game for their opponents. Superior understanding of the rules of the game is an advantage. Frankly, not trusting your opponents is an advantage! For [Bathe in Light](https://web.archive.org/web/20070911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bathe+in+Light), the card is right there to be read (and the Oracle available if it can't be). As soon as they do anything illegal, though, the jig is up. You are required to point out that they can't do it, and can't let them take the action, no matter how much you might want them to. Once combat is over and the opponent tries to put a creature into the graveyard that didn't take any damage because it had Pro:Black and they didn't realize it, the player who cast [Bathe in Light](https://web.archive.org/web/20070911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bathe+in+Light) needs to point it out.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Telepathy)](https://web.archive.org/web/20070911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telepathy)
+[![](https://i.ormos.uk/36/ea/36ea77ec28fe8e0f69927fe467a1af0126722495a064066d9d23a9df471c3967.jpg)](https://web.archive.org/web/20070911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telepathy)
 
 *If everyone had this, the rules would be different*
 
@@ -163,7 +163,7 @@ Derived information is what you get when you put together all the basic informat
 
 Players are required to answer truthfully about basic information. They are under the Golden Rule when asked about derived information. Intuitively, this makes sense. Players should have the information they need available to them, but putting it all together is their responsibility. If I make what looks like a bad attack on the board, I may be bluffing, I may be a bad player, or I may realize something you don't, a mystery I should be allowed to maintain. Well, in my case, it's usually option 2.
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)](https://web.archive.org/web/20070911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)
+[![](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)](https://web.archive.org/web/20070911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)
 
 *Warning! Contains invisible basic information*
 

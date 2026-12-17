@@ -260,7 +260,7 @@ RB 2/6: I liked this card significantly better when it was “the next ...” in
 
 And thus was born [Panoptic Mirror](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panoptic+Mirror), a splashy and powerful card indeed:
 
-![Panoptic Mirror](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Panoptic+Mirror)
+![Panoptic Mirror](https://i.ormos.uk/30/5b/305be86d5736d62f371c6376e393abd11c45729c6611e48ae89fd829413ef198.jpg)
 
 While it doesn't exactly capture the way the original Autospell worked, the essence is there; in fact, the ability to put more than one spell on it over time actually gives you more flexibility than Autospell did.
 

@@ -175,7 +175,7 @@ Playing the deck gives you a good idea as to how to cope with unwanted attention
 
 [Miraculous Recovery](https://web.archive.org/web/20030617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Miraculous+Recovery) may actually be the most important card in the deck – it is a wonderful surprise, because players will spend a great deal of time and effort nailing your [Spike Feeder](https://web.archive.org/web/20030617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spike+Feeder). Bringing it back with an extra counter is a polite way to deliver a rude insult.
 
-![Forgotten Ancient](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forgotten+Ancient)
+![Forgotten Ancient](https://i.ormos.uk/93/12/9312962e30c92e7fe16736e4e81ee4e4f309e4857ec0ab983ee01fb3e4907cc1.jpg)
 
 Before I go on for much longer, I'll discuss one last card in the deck: [Forgotten Ancient](https://web.archive.org/web/20030617000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient). This MagicTheGathering.com creation represents a point where I think a lot of decks start to flounder – the "I can fit one more idea in there!" point.
 

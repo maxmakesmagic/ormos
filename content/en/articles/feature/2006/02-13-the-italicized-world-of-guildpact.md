@@ -103,7 +103,7 @@ So you focus on what flavor text does well. At its best, flavor text creates in 
 
 ### Returning to Ravnica
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/312_orzhova.jpg)
+![](https://i.ormos.uk/5d/6a/5d6ab49c20706f3f082bb7c0236258c1101950fa721fc4c96852380a010785c6.jpg)
 
 The people who formed, Voltron-like, the colorful robo-tower of creative might known as the *Guildpact* creative text team were Elye Alexander, Garrett Baumgartner, Matt Cavotta, Jay Moldenhauer-Salazar, John Carter, Jake Theis, Rei Nakazawa and I. Three of us had previously worked on the *Ravnica* creative text team (see [JMS's excellent article](https://web.archive.org/web/20060213000000/http://archive.wizards.com/Default.asp?x=mtgcom/feature/288) on the *Ravnica* flavor text project). Returning to that plane-spanning city after (as it felt at the time) that fifteen-minute break that Master Cavotta allowed us between the end of *Ravnica* writing and the start of *Guildpact*, was actually a welcome homecoming. We loved the plane of Ravnica. Our boot-soles were already worn thin by Ravnica's rounded street-cobbles, our cloaks grime-stained by its sootstacks. We had made friends in the bazaars and back-alleys of that setting and were eager to return there, taking our crack at three new guilds.
 
@@ -139,7 +139,7 @@ I fell in love with Debtors' Knell the moment I saw it, and it wasn't just becau
 
 The flavor text it inspired was my attempt to capture the emotions of one long-dead Ravnican whose spirit was called back to duty by the power of this spell. Did you ever have to get up early on a Saturday after a marathon Friday night? As a Pacific Northwest resident who's grown used to a comforting blanket of clouds, I think it's even worse when the morning sun is shining in your face—like Sauron's hellish, glaring eye. You just want to crawl back under the covers and let yourself drop away into the oblivion of sleep. But duty calls, and you have to watch your zombie feet shuffle you into that hiss-worthy daylight.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/312_debtorflavor.jpg)
+![](https://i.ormos.uk/6d/61/6d61cea899e81d4427407906459c97d7a97667cfd774abb21ce552fbc3dfd17c.jpg)
 
 My idea for the card's name came after I had the flavor text down pat. I wondered, what is the nature of the actual spell effect that is causing this stirring of the dead? When the Ghost Council wants to call a bunch of spirits to duty, what is the flavor of the command they give? What does our viewpoint character experience to know he's being called to duty? I figured it should have to do with how the Orzhov employ spirits, which goes back to their power structure. The Orzhov utilize living-impaired minions like the Golgari do, but they aren't proper necromancers like the Golgari. They don't animate dead tissue. No—instead, they *call in favors*.
 
@@ -147,7 +147,7 @@ The flavor of this spell, then, is the Orzhov checking their balance sheet for a
 
 Oh, and the inimitable Kev Walker drew a pretty nice picture to go with it. Actually, it's amazing. It *drips* with the same emotions I was trying to convey in the flavor text:
 
-![Debtors](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/312_debtorsknell.jpg)  
+![Debtors](https://i.ormos.uk/8e/7f/8e7f5a1ad461048547a7ecf8ff8e80b5e48cbfaddc7a65b19ddf31309358c2ed.jpg)  
 *Art by Kev Walker*
 
 Hear that bonging sound? It's the sound of one flavor text writer's excited little heart. Awww.
@@ -172,7 +172,7 @@ And when it came right down to it, I found that pretty darn hard.
 
 For example, I both named and wrote the flavor text for Frazzle, but I can't claim much credit. First of all, there are precious few good one-word titles for counterspells—I credit R&D with creating a card concept and art description that suggested a malfunctioning alchemical gadget, which led me toward words like “frazzle.” Since we already knew that the art was going to depict a goblin, it was okay to submit something a little funny—in Magic, and certainly in guild Izzet, goblins mean humor. Pete Venters had already submitted a sketch of the freaked-out goblin apprentice with his smoking arm-gadget, so the funny was already built into the card. Beyond that, the flavor text just had to follow the basic rules of goblin cards—does it have a silly goblin name in it? Check. Does it involve a goblin getting injured? Check. Does it imply that the injury is probably its own fault, due to small brain size? Check.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/312_frazzleflavor.jpg)
+![](https://i.ormos.uk/ba/33/ba33d8554da507dfb8696b42217523988732eb1e3d794b5ff6dd6ffdbb6eb36b.jpg)
 
 I think I got into the Izzet brainspace most on Wee Dragonauts. The tone of the speaker in that piece shines through more than the silly technobabble, I think—a tone of scientific arrogance that assumes that the listener sees how *obvious* it is to apply ridiculous Izzet sub-sub-subfields of mystical study to the construction of a kite. A kite piloted by faeries. Through elemental storms. With little goggles on.
 
@@ -188,11 +188,11 @@ I didn't come in direct contact with any Gruul cards until *Guildpact's* first r
 
 Despite their rough lifestyle and brutal temperaments, these are extremely *sympathetic* characters - you want them to overcome their downtrodden-ness and smash.When I worked on the *Ravnica: City of Guilds* flavor text team, I had a rough time coming up with submissions for its four guild signets. Each signet is a great place to put an encapsulation of that guild's philosophy and values, but that can be difficult prose to write when you spend most of your time adjusting your microscope on the details. The Gruul Signet was a fun piece to write, though—I knew the Gruul wouldn't spend *any* time coming up with an “encapsulation of their philosophy and values,” or designing a special symbol that accurately represents all their guild tenets. The way I thought of it, the written word is not unknown among the Gruul, but it's so often used as a weapon by other guilds *against* them—in the form of annoying legislation, inscrutable contracts, or filigreed scrollwork—that they would feel a strong distrust of overwrought literacy. In the end, I thought of the Gruul using mud and bodily fluids as handier, more primal, and ultimately more *expressive* ink.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/312_signetflavor.jpg)
+![](https://i.ormos.uk/a5/02/a50246da560d00b8d231c0541bc3b599971ce8187fcd05f9d0d72d3faa85207a.jpg)
 
 The Killer Instinct flavor text was all about the art. You look at that sketch and you've got basically three ways to enrich that scene with flavor text—you can describe it from a detached third-person perspective, you can describe it from the wurm's point of view, or you can listen in on the thoughts of the poor saps on the bridge. The third was grimly humorous to me, and I thought it was especially funny to imagine that the moment right *before* the wurm breaks through the wall was a moment of triumph for some Boros or Selesnya force. It's probably not even a Gruul territory they're invading, but—pop!—suddenly there's a Gruul wurm unleashed on the scene anyway! Borborygmos's warriors have a lesson for anyone who spends a lot of time working on battle plans: don't. Your enemy will probably just, you know, untap into a hasty wurm anyway.
 
-![Killer Instinct](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/features/312_killerinstinctsketch.jpg)  
+![Killer Instinct](https://i.ormos.uk/6e/ab/6eab26305b694384cbc047756c48dcba9744f988f7182ceb147d6f413eac75fd.jpg)  
 *Killer Instinct sketch by Christopher Moeller*
 
 The various Gruul clans each typify one aspect of the Gruul's emotional mission. I think of the Ghor Clan as the berserkers, the around-the-bend, truly-gone-fishing psycho-warriors whose main combat discipline is the desire to really, really hurt people. These guys probably hear the world differently, a strange taste in music if you will—hence my submission on the big bloodthirst centaur, Ghor-Clan Savage. And my piece on Ghor-Clan Bloodscale, about Gruul table manners, stuck in my head long enough to link it with the one-liner on the poor, doomed Gristleback, who fights as well as he tastes. Pigs—is there anything they can't do?

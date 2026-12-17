@@ -75,7 +75,7 @@ I won the first Pro Tour I qualified for (Chicago 1997), and that’s when my li
 
 I got to Wizards very early in *Invasion* development, and I’ve been on the development team for every *Magic* set since then. *Odyssey* was my first set as lead developer, then last summer I was promoted to lead developer for all of *Magic*. In this weekly column, I’ll give you a peek inside R&D. The people I work with are incredibly talented, and they’ve worked out a lot of interesting theories about what makes *Magic* fun.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/rb00101pr.jpg)
+![](https://i.ormos.uk/cf/77/cf77e7f700fdcbf8956d5263592a7abf65586e230407fc5ff69076772b2b21a1.jpg)
 
 ### PHASE 1: POLARITY REVERSER
 
@@ -154,13 +154,13 @@ To the right is the deck that Quill used to exploit Gottleib’s combo. The \*�
 
 Picture the board after Rapture and [Nefarious Lich](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nefarious+Lich) hit the table. Whenever you would take damage, you have your choice of two things to replace it with. You can remove cards from your graveyard with the Lich or you can gain life with Rapture. Of course, you choose to gain the life because the Lich will replace *that* with drawing cards. So you never take damage again, but you draw lots and lots of cards.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/rb00102lich.jpg)
+![](https://i.ormos.uk/39/ed/39ed146cb75430c2cbf9422fb68585e70bee8d537047eff19dc069619071ef43.jpg)
 
 Actually, the combo gets even crazier than that. When you tap a pain land, you draw a card instead of taking the damage. If you take mana burn, you draw two cards per point of mana burn. [Phyrexian Arena](https://web.archive.org/web/20020104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena) is insanely powerful. You would lose 1 life, but instead you’d gain 2 life, but instead you draw two cards. You wind up drawing four cards every turn instead of two! Even without knowing what those other two *Torment* cards do, I’m sure you can imagine how easy it is to win from that position.
 
 The team took one look at this deck in action and knew we had to change something. Well, really we took two looks, confirmed the timing rules with our rules experts, tried it out ourselves because it was so crazy to experience, and *then* knew we had to change something. We first added a second white mana to Rapture’s cost. Then a third white mana. The card had been undercosted at four mana anyway, and by adding colored mana, we were trying to make it impossible to play in the same deck as Nefarious Lich.
 
-![](http://media.wizards.com/legacy/magic/images/mtgcom/fcpics/latest/rb00103transcendence.jpg)
+![](https://i.ormos.uk/a3/a4/a3a4ed88040be3b1dd343234f195b445c744cc680e2e5f5884d5f660af8763a0.jpg)
 
 ### PHASE 3: TRANSCENDENCE
 

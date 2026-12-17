@@ -82,7 +82,7 @@ At first blush, it may not seem like a column named “Serious Fun” would have
 1) I have something to say about everything.  
  2) “Mulligans” is a way easier theme than “banding”.
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa112_pic1_en.jpg)
+![](https://i.ormos.uk/ae/b7/aeb706904011e7ee0936ad3c86ded7f1329ed59b9632d37ac433d3519a64ea4a.jpg)
 
 That said, while casual players should care (at least a little) about mulligans, we shouldn’t care *too* deeply. I therefore have two shallow mulligan-related ponds for your wading pleasure. Not included in this article is the short story of my favorite triple-mulligan (against Pro Tour regular Zvi Mowshowitz, in the only format – Invasion block limited – at the only time – after practicing the format intensely for months – I ever felt like I could have at least worried someone of that caliber just a little tiny bit). I shared that a few months ago, and I try not to repeat too much from column to column. Seek ye [the archives](https://web.archive.org/web/20040224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=AnthonyAlongi), if you want to hear more about this magically embarrassing moment.
 
@@ -130,7 +130,7 @@ Player A takes no mulligans at all, and goes with seven cards (value: 1 point).
  Player D takes six mulligans (value: 7 points).  
  Player E takes seven mulligans (value: 8 points).
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa112_pic2_en.jpg)
+![](https://i.ormos.uk/f0/89/f08996e5fdb65179b5eed37d92ef6b0b47257fa2fab3a9194454604716e26176.jpg)
 
 Essentially, D and E are going to be duking it out pretty hard, because whoever wins that duel is likely to win the match. But both are also at severe disadvantages: they’re starting way behind the curve, their mules are only going to be able to do so much (even indestructible 1/2s aren’t much good against flyers and tramplers), and they’re hampered by relative life imbalances. On the other hand, if they survive the early game (which will generally require killing A), they should be fine.
 
@@ -154,7 +154,7 @@ Casual players, and particularly group players, generally under-mulligan. This i
 
 I believe many casual players do themselves a disservice by this. When daring a bad hand works out okay, we barely notice (and thus don’t mark the data point). When daring a bad hand ends up with us mana- or color-screwed (or flooded), we whine and complain (marking the data point)…and we get away with it because our friends like us and they’ve been through it themselves anyway. Or maybe deep down, our friends wish we’d shut up and learn what they may already know:
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_aa112_picMain_en.jpg)*Elves don’t count as much as you think…*
+![](https://i.ormos.uk/bd/13/bd13efbaf3b25d0c181f8d645603de2faa64653604876bb275ceca7e5b4eb163.jpg)*Elves don’t count as much as you think…*
 
 **1) You must put at least 24 lands into your 60-card deck.** So many people still don’t do this, after years of playing Magic – and even after years of reading my very educational and delightful articles. For shame! Use cycling lands to get from 20 to 24, if you must. Elves don’t count as much as you think. Mono decks can get by with a bit less than 24, if the spells are cheap. (“A bit less” means at least 20. “Cheap” means 1-3 mana.)
 

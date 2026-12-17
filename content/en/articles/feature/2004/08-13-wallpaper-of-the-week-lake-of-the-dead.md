@@ -63,10 +63,10 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Pete Venters's **[Lake of the Dead](https://web.archive.org/web/20040813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lake+of+the+Dead)** from the *Alliances* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_627_pic1_en.jpg)
+![](https://i.ormos.uk/60/07/6007dda827a0c4176a3c729e8858ce4d0f71eebcca9e34e2e93dc714c3422755.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_LakeoftheDead_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_LakeoftheDead_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_LakeoftheDead_800x600.jpg)
 
-![Lake of the Dead](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lake+of+the+Dead)
+![Lake of the Dead](https://i.ormos.uk/91/b7/91b7b1f7137e592824ddc39f70c297b1d5f9677a165fb29cb194f7764753e70d.jpg)

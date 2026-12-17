@@ -258,7 +258,7 @@ Looking back to this game, it doesn't seem like an amazing play, but I remember 
 
 The hardest tournaments I've played in, as far as endurance is concerned, are Team Pro Tour Washington 1999 and Worlds in Toronto.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTDC99/images/phenomenej.jpg)*Phénomène J back in the day.*The first one was my second PT, and the first on which I reached Day Two, along with Florent Jeudon and my brother Antoine from team Phénomène J. 
+![](https://i.ormos.uk/8c/ff/8cffbb92c1130c3d9658e2e75f26a01b960415b212fb9f2269677e9e6c78af0b.jpg)*Phénomène J back in the day.*The first one was my second PT, and the first on which I reached Day Two, along with Florent Jeudon and my brother Antoine from team Phénomène J. 
 
 After two team drafts on Day Two, we were wasted inside. This format was so skill intensive and we were so inexperienced that we were sick for most of the day.
 

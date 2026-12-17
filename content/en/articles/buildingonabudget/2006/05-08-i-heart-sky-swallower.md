@@ -208,7 +208,7 @@ All right, all right – here's my [Sky Swallower](https://web.archive.org/web/2
 
  
 
-![Sky Swallower](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sky+Swallower)
+![Sky Swallower](https://i.ormos.uk/03/46/034618fdb84e4445b79a7509eb97aca99729ab4ca23d0904198eae65ca146bae.jpg)
 
 I was looking through all of the cards available in Standard (and don't worry, I'll be playing other formats eventually!), and I wanted to find as many cards as possible that didn't care if they changed owner. After a long search, I finally hit upon [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding). I say a long search, because alphabetically speaking it's dead last, give or take Zybleiweiss's Intuition (coming in *Coldsnap*!).
 
@@ -254,7 +254,7 @@ That's about one more win than I expected to get with a [Sky Swallower](https://
 
  
 
-![Biorhythm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Biorhythm)
+![Biorhythm](https://i.ormos.uk/ef/69/ef69a02a941aa686fba74c0a80f5576180eeaf821a579f2bdf1b3ff3924f9df4.jpg)
 
 The beginning game goes relatively uneventfully, with OriginalScreenName (or OSN) ramping up his mana with [Wood Elves](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wood+Elves), and doing little else. I cast [Zur's Weirding](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding), and his hand is double [Biorhythm](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm), triple [Ornithopter](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter), [Repeal](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal), and [Time Ebb](https://web.archive.org/web/20060508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Ebb).
 

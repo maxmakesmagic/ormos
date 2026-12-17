@@ -67,7 +67,7 @@ render_recovery: []
 ---
 * * *
 
-![](http://www.wizards.com/tournaments/images/nationals.gif)Magic Online Roundtable with Justin Ziran, Brand Manager, & Michael “elf” Feuell, Senior Programmer.
+![](https://i.ormos.uk/10/a3/10a369377dadb6b5e8cdecf54492c27665af18d24393f7349bb0ba9dcc47cbb4.gif)Magic Online Roundtable with Justin Ziran, Brand Manager, & Michael “elf” Feuell, Senior Programmer.
 
 When: 2:00 pm – 4:00 pm Saturday, July 29th 2006 at the Magic the Gathering™ Nationals event in Atlanta Georgia
 

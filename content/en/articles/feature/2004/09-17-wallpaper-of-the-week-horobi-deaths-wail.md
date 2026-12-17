@@ -63,10 +63,10 @@ render_recovery: []
 ---
 This week's desktop wallpaper is John Bolton's **Horobi, Death's Wail** from the [*Champions of Kamigawa*](https://web.archive.org/web/20040917000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_652_pic1_en.jpg)
+![](https://i.ormos.uk/bb/dc/bbdc2bac6ae30d1221fc3dfd12dd72f15d313e6600f5833aed3995a8eec43300.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_HorobiDeathsWail_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_HorobiDeathsWail_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_HorobiDeathsWail_800x600.jpg)
 
-![Horobi, Death's Wail](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horobi%2C+Death%27s+Wail)
+![Horobi, Death's Wail](https://i.ormos.uk/08/53/0853edd2cfcdc0e76364c9ba1a180763b5a972fb8230ce6511c5a4288996b08c.jpg)

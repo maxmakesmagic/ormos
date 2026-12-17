@@ -107,7 +107,7 @@ None of these are incredibly efficient. (Well, the last one's pretty easy to do.
 
 ![Dark Ritual](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Ritual)
 
-![Lotus Petal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Petal)
+![Lotus Petal](https://i.ormos.uk/c0/8b/c08ba8b77e572a4de0608de4aab191f44694ecb855ab2ed2e9cac07c95941129.jpg)
 
 Note the relevant errata on [Reap](https://web.archive.org/web/20021105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap):
 
@@ -139,9 +139,9 @@ At some point, you will either have enough mana (of any colors) to cast your win
 
   
 
-![Ashnod's Altar](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashnod%27s+Altar)
+![Ashnod's Altar](https://i.ormos.uk/4a/a8/4aa838e232896fd8c6336622631c560735fed6c471af5ff87fbf6599b0f08019.jpg)
 
-![Enduring Renewal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enduring+Renewal)
+![Enduring Renewal](https://i.ormos.uk/87/45/8745dd626769ccd3e98d64bdeace43d0a1d0930622a0273df088df0ec3888fda.jpg)
 
 ![Shield Sphere](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+Sphere)
 
@@ -151,13 +151,13 @@ This one's easy to explain. Start with all three permanents on the board. Sack t
 
 ### Living Death, Anarchist, Phyrexian Plaguelord, Cathodion, and Two Blood Vassals
 
-![Living Death](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Living+Death)
+![Living Death](https://i.ormos.uk/6f/20/6f20b606d92fc6d1d5dd72ec33c6f9e65f142407de9a170eb1bacd8369379591.jpg)
 
 ![Anarchist](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anarchist)
 
-![Phyrexian Plaguelord](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Plaguelord)
+![Phyrexian Plaguelord](https://i.ormos.uk/e9/85/e9851ff93c95fbff76aea1603a9aec868d121b17ed1b09a666f5eb56a796d8af.jpg)
 
-![Cathodion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cathodion)
+![Cathodion](https://i.ormos.uk/a1/f9/a1f9aef78d6df26a33eb6a12cdda716864948999cbfdbd8fa64eec64bd2e9671.jpg)
 
 ![Blood Vassal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Vassal)
 
@@ -173,17 +173,17 @@ Recursion is, by and large, a good way to keep the mana flowing. If you don't ha
 
 ![Corpse Dance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corpse+Dance)
 
-![Draco](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draco)
+![Draco](https://i.ormos.uk/73/61/7361173fb2e8a6dad9468e3e5650d5021e3deb8221f6e112d7d6b351cb965ad7.jpg)
 
 ![Soldevi Adnate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soldevi+Adnate)
 
-![Intruder Alarm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intruder+Alarm)
+![Intruder Alarm](https://i.ormos.uk/02/c6/02c69e0bc18d885f28df55a29747f835a541119185770fd81b0f1de44c0704a5.jpg)
 
 Start with [Draco](https://web.archive.org/web/20021105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco), the Alarm, and the Adnate on the board. Tap the Adnate and sack [Draco](https://web.archive.org/web/20021105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco) (![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)). Play [Corpse Dance](https://web.archive.org/web/20021105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Dance) (with buyback, duh) (![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)) and bring back [Draco](https://web.archive.org/web/20021105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draco). The Alarm untaps the Adnate. Repeat. While you have to start with four cards, very few combos explode as fast as this one -- after the mandatory three reps, you already have ![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg)![Black mana](/assets/mana/black.svg) (and yes, at this point I'm just doing this to make you all count 33 ![Black mana](/assets/mana/black.svg)s . . . I may just have put 32 or 34 in there to give those of us who despise combos something more interesting to do).
 
 ### Sliver Queen and Mana Echoes
 
-![Sliver Queen](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Queen)
+![Sliver Queen](https://i.ormos.uk/c5/0d/c50db4d7c1f0cd72e398c475663f04fd241f25017a64738c7cc10e69208ba756.jpg)
 
 ![Mana Echoes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Echoes)
 

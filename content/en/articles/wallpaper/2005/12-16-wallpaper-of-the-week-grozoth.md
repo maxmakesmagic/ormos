@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Cyril Van Der Haegen's **[Grozoth](https://web.archive.org/web/20051216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grozoth)** from *Ravnica: City of Guilds*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_972_pic1_en.jpg)
+![](https://i.ormos.uk/e1/df/e1df02a04319e31110bdbbadce83e55c9156d9de75f659e23f9b2b021d828176.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Grozoth_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Grozoth_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Grozoth_800x600.jpg)
 
-![Grozoth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grozoth)
+![Grozoth](https://i.ormos.uk/bb/85/bb85274bd639a1c116b3b345b991544263854049aa06cdcd571ac733cf0a3caf.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20051216000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

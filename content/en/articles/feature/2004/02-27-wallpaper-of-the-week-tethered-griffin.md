@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Matthew Wilson's **[Tethered Griffin](https://web.archive.org/web/20040227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tethered+Griffin)** from *Urza's Destiny*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_512_pic1_en.jpg)
+![](https://i.ormos.uk/7f/57/7f57d3eb63e2f0bd2ce2697e11a5fc6983c334d292f719f33737a145bbdfd31a.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_TetheredGriffin_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_TetheredGriffin_1024x768.jpg)  

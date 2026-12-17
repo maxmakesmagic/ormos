@@ -121,7 +121,7 @@ Rix Maadi, a palace buried in lava-scoured areas of Ravnica’s undercity, serve
 
 ![](https://i.ormos.uk/62/c9/62c9be66251852f2310bb136893a231d548d8db0ad93bbf042c4486ae58ae80d.jpg) 
 
-The look of the Rakdos was designed to express their wicked hedonism. What they wear of clothing is spiky, bloody, and soiled. Their armor is designed to hurt others more than protect the wearer. Their weaponry is often exaggerated and inefficient; Rakdos weaponsmiths would, of course, work under squalid conditions, with no plans and deadlines the length of a demon’s attention span. Compare this [pic](http://www.wizards.com/magic/images/mtgcom/products/dissension/guild_rakdos_stylb.jpg) of Rakdos weaponry to the design of the Azorius weaponry [here](https://web.archive.org/web/20110624105140/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1070).
+The look of the Rakdos was designed to express their wicked hedonism. What they wear of clothing is spiky, bloody, and soiled. Their armor is designed to hurt others more than protect the wearer. Their weaponry is often exaggerated and inefficient; Rakdos weaponsmiths would, of course, work under squalid conditions, with no plans and deadlines the length of a demon’s attention span. Compare this [pic](https://i.ormos.uk/12/71/1271b9624c494bedbc44e6b784165f6a65766a65bbc8ac997f8d166c9a78b2d2.jpg) of Rakdos weaponry to the design of the Azorius weaponry [here](https://web.archive.org/web/20110624105140/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1070).
 
 ![](https://i.ormos.uk/04/b2/04b293a2310e83c0add445429b54176a3b76958ed2b149ac407ae4b3de67a301.jpg) 
 

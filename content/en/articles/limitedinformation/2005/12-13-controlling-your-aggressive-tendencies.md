@@ -123,7 +123,7 @@ One of the key points that these exercises continually remind me of is that ever
 [Conclave Equenaut](https://web.archive.org/web/20051213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conclave+Equenaut)  
 ***[Brightflame](https://web.archive.org/web/20051213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brightflame)***
 
-![Brightflame](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brightflame)
+![Brightflame](https://i.ormos.uk/f2/41/f24181b554725842b5290d56f3d9228a5a1dc565afe49fb0c919ba0cfd21eb7c.jpg)
 
 Of the first 260 posts, 216 had draft listings. Of these, 61 people picked the [Brightflame](https://web.archive.org/web/20051213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brightflame), 146 picked [Skyknight Legionnaire](https://web.archive.org/web/20051213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire), 5 picked the Equenaut and 4 picked the [Screeching Griffin](https://web.archive.org/web/20051213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Griffin) which came back around the table anyway. A small group of people insisted that the Entrancer, Rotwurm or Caryatid were better picks. These people have what is commonly referred to on report cards as “trouble following instructions”. While there is validity in passing all the Boros cards for others to fight over, [Brightflame](https://web.archive.org/web/20051213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brightflame) is a bomb and first-pack-first-pick bombs should never be passed.
 
@@ -147,7 +147,7 @@ The other two choices are both reasonable cards but they don’t compare to the 
 
 Should Have Taken: ***[Screeching Griffin](https://web.archive.org/web/20051213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Griffin)***
 
-![Flame-Kin Zealot](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flame-Kin+Zealot)
+![Flame-Kin Zealot](https://i.ormos.uk/47/0a/470a00cb39f229da42871ccd3ab6a62f0f945150d48a9599c0e5a3eec3bee96e.jpg)
 
 It’s always gratifying to get passed the second pack and only see cards in your colour. Most of the time it means you’ve been lucky enough to not draft the same cards as the person upstream, and it keeps things flexible by not requiring a switch to any other guilds just yet.
 
@@ -736,7 +736,7 @@ I’m holding [Flash Conscription](https://web.archive.org/web/20051213000000/ht
 
 ***Round 3 against “Jeeper”***
 
-![Rally the Righteous](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rally+the+Righteous)
+![Rally the Righteous](https://i.ormos.uk/3e/21/3e2102eee7899a76d5e94872c77ebfeb83b4c7bb1c896a5d34e16b3d6def08a3.jpg)
 
 The finals are against another Boros deck, presumably the one on my near left. I have a fantastic opening of Trumpeter, Legionnaire, and Griffin and I feel he makes an error when instead of sacrificing his [Nightguard Patrol](https://web.archive.org/web/20051213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightguard+Patrol), he send his Trumpeter to a [Fiery Conclusion](https://web.archive.org/web/20051213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Conclusion) aimed at my Trumpeter leaving no way to deal with my fliers. My air force is joined by a [Sabertooth Alley Cat](https://web.archive.org/web/20051213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sabertooth+Alley+Cat) and [Rally the Righteous](https://web.archive.org/web/20051213000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Righteous) helps deal the final twelve points for a turn six victory.
 

@@ -168,7 +168,7 @@ I'm sure Emperor aficionados are cringing already, but my goal was to emulate th
 </div>
 </section>
 
-![Time Stretch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Stretch)*This card is clearly against gentlemen's rules.*
+![Time Stretch](https://i.ormos.uk/45/cb/45cbbc9020a11e9cddb21dc1b384229b35c867ef6e23ac8cb830c7469cfd1f5f.jpg)*This card is clearly against gentlemen's rules.*
 
 When I first lurked around the multiplayer casual room, I couldn't find an open Emperor game to jump into, so I fired up one of my own and waited. And waited. And waited. A couple people dropped in and dropped out, but I didn't come anywhere close to filling it up. A kind fellow pm'd me and suggested that I needed to do a better job advertising the format in my announcement—something like “emperor extended 1/1/1 gents rules.” The 1/1/1 indicates the range that players can use to target spells or abilities on the stack, maximum spell range, and the range of global effects (something you need to set up in under Options when you're initiating your game). I was told “gent's rules” went something like this: No Discard, Hand Destruction, Land Destruction, Direct Damage to player, [Time Stretch](https://web.archive.org/web/20060420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stretch), Theft, or Counters (from the [Foily Fanatics](http://s7.invisionfree.com/Foily_Fanatics/index.php?) website, which has some good advice on the Emperor format). So I did it again, tacking on “emperor newbie” and “**magicthegathering.com** writer” to see if I could stir some interest, but after 20 minutes, I still had no success.
 

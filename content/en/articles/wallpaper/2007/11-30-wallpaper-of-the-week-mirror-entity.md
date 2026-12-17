@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Zoltan Boros & Gabor Szikszai's **[Mirror Entity](https://web.archive.org/web/20071130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity)** from the *Lorwyn* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1472_pic1_en.jpg)
+![](https://i.ormos.uk/a0/c2/a0c2c3434d73eed5ecc5687891f6d5518cd02192dd3de9ce152b2f02689c2538.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MirrorEntity_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MirrorEntity_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MirrorEntity_800x600.jpg)
 
-![Mirror Entity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirror+Entity)
+![Mirror Entity](https://i.ormos.uk/59/70/5970f25ed3404870150f1d99bc0ab427a779d53b94ac12f31a917e12b21acf8a.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20071130000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/wpotwarchive)

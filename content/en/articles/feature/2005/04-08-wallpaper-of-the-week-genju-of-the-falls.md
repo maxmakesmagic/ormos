@@ -63,12 +63,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Glen Angus's **[Genju of the Falls](https://web.archive.org/web/20050408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Falls)** from *Betrayers of Kamigawa*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_795_pic1_en.jpg)
+![](https://i.ormos.uk/1d/42/1d42003224c09c78d0fbcd42905009d5e5dee7c0a2250712ae56f6749915f5f7.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GenjuoftheFalls_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GenjuoftheFalls_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_GenjuoftheFalls_800x600.jpg)
 
-![Genju of the Falls](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genju+of+the+Falls)
+![Genju of the Falls](https://i.ormos.uk/d8/c3/d8c3f4aa6f6409283de76b966c641b1222fcc8a8ed7bf289d3417f5d23acef78.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20050408000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

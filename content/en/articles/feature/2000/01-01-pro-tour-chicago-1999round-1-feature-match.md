@@ -63,7 +63,7 @@ render_recovery: []
 ---
 **Raphael Levy vs. Jakub Slemr**
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/PTCHICAGO99/images/R1FeatureLevy.jpg"><br>Raphael Levy</td>&#10;		</tr><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/PTCHICAGO99/images/R1FeatureSlemr.jpg"><br>Jakub Slemr</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/e3/5a/e35ae8e194be44581771d2197a391c41f1ea05ebe9a2b03beafcca018faf375f.jpg"><br>Raphael Levy</td>&#10;		</tr><tr><td><img alt="" src="https://i.ormos.uk/29/dd/29dd4ef8fac12a6b605b99e83a80bd37aaecef4c627929cd1632c22073d0af1c.jpg"><br>Jakub Slemr</td>&#10;		</tr></tbody></table>
 
 **Game 1**
 

@@ -111,7 +111,7 @@ Karona, False God
 
 Mistform Ultimus
 
-![Mistform Ultimus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Ultimus)
+![Mistform Ultimus](https://i.ormos.uk/30/87/3087f145c633a2d785ea85162d13b2eaf85b47499b2ea6a89d9e0294b8a60b91.jpg)
 
   
  A couple of high-profile players at the most recent World Championships let *two* of these things sit on the board staring at each other for a full turn or two before someone noticed the state-based rules violation. Honestly, if Kai Budde misses aspects of this card, how can we not admire its depth and complexity? It’s the legend that’s so much more. One of these days, the fact that it’s a Leper is going to mean something. I just *know* it.
@@ -125,14 +125,14 @@ Rofellos, Llanowar Emissary
 
 Sol'kanar the Swamp King
 
-![Sol'kanar the Swamp King](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sol%27kanar+the+Swamp+King)
+![Sol'kanar the Swamp King](https://i.ormos.uk/24/3b/243b131777b2bc3bbdcaee752901a4dba18f269a7eba3d800ad6093dd86a8b06.jpg)
 
   
  So many of you would just kill me if I didn’t mention him. Nevertheless, I don’t feel forced – in fact, I run two copies in my Zombie deck. (No, he’s not a Zombie. But he does team well with [Zombie Trailblazer](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Trailblazer), and he helps me recover from [Sarcomancy](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarcomancy) damage.) I’m certainly not alone – I think any casual player who’s been in this game for more than four or five years has taken the time to get a copy of Good Ol’ Sol’kanar. He was, after all, the only reasonably costed gold creature in *Legends*. (\*Duck\*…to the message boards!)
 
 Visara the Dreadful
 
-![Visara the Dreadful](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Visara+the+Dreadful)
+![Visara the Dreadful](https://i.ormos.uk/42/31/423182919565f099682aa8f6adbd3e5aff6a3044930937283770f819cf604e67.jpg)
 
   
  If [Avatar of Woe](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+Woe) was a legend, I might prefer her here. But there’s something to be said for the less complicated Visara: you pay a perfectly reasonable six mana for a 5/5 house, and you get the only ability you really need. Visara sets the new standard for black legends – with all due respect to the venerable [Baron Sengir](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baron+Sengir). I like her just a smidge more than [Rorix Bladewing](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix+Bladewing), [Arcanis the Omnipotent](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcanis+the+Omnipotent), and the rest of the *Onslaught* pit fighter cycle. But they can all live on in our hearts, right?
@@ -145,7 +145,7 @@ Of course, some people will dispute these, no matter what I call the cards. But 
 
 Akroma, Angel of Wrath
 
-![Akroma, Angel of Wrath](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroma%2C+Angel+of+Wrath)
+![Akroma, Angel of Wrath](https://i.ormos.uk/36/aa/36aa028be364dfd24f908fb71982ec654c255f720a1db6a3cd5ef69eb0ee4021.jpg)
 
   
  We don’t have to wait three blocks to see how groundbreaking this beauty is. She single-handedly overshadows two black legends – [Spirit of the Night](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Night), now a poor (and overcosted!) imitation; and [Phage the Untouchable](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable), her storyline nemesis and artwork companion. When you have every modern keyword ability, you get a spot in the top five. It’s that simple.
@@ -159,7 +159,7 @@ Multani, Maro-Sorcerer
 
 Nicol Bolas
 
-![Nicol Bolas](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nicol+Bolas)
+![Nicol Bolas](https://i.ormos.uk/ea/36/ea3646e9abd7a04b011f89787aecda6e8d11b619f19a490b7104f71c169a55be.jpg)
 
   
  Representing the elder dragons of *Legends*, [Nicol Bolas](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas) is just plain fierce. He still finds work in today’s casual environment, from specialized utility in [Sneak Attack](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack) decks to finishing the job in discard/[Megrim](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) decks. He’s the guy dragon with the girl’s name, but you wouldn’t exactly tease him on the playground. To me, he is the 7/7 smasher who still teaches those *Invasion* dragon legends just who really is boss. Speaking of which…
@@ -173,7 +173,7 @@ Rith, the Awakener
 
 Sliver Queen
 
-![Sliver Queen](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Queen)
+![Sliver Queen](https://i.ormos.uk/c5/0d/c50db4d7c1f0cd72e398c475663f04fd241f25017a64738c7cc10e69208ba756.jpg)
 
   
  What **Magic** player has not heard of [Sliver Queen](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen)? While her more recent cousin [Sliver Overlord](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Overlord) is hogging a bit of limelight now, the Queen will endure – and in the end, she will prove the more resilient. First of all, women have a longer lifespan than men. Everyone knows that. Second, she’s forever paired with [Crystalline Sliver](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystalline+Sliver) in sliver purists’ minds – and the Overlord doesn’t get along well with the Crystalline. Third, creature generators are good both inside *and* outside of Sliver decks. (Ever try the Overlord with [Death Match](https://web.archive.org/web/20030826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Match)? Now try the Queen.) This isn’t poker, folks: Queen beats King.

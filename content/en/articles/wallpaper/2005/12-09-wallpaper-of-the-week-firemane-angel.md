@@ -62,7 +62,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Matt Cavotta's **[Firemane Angel](https://web.archive.org/web/20051209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firemane+Angel)** from *Ravnica: City of Guilds*. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_967_pic1_en.jpg)
+![](https://i.ormos.uk/15/18/151810e795633d983c99f296b684cbaa88b6cd55c8e533a9f181d83cf346fb4a.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_FiremaneAngel_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_FiremaneAngel_1024x768.jpg)  

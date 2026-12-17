@@ -190,7 +190,7 @@ Not only did he attend every single Grand Prix in a grueling six-week stretch th
 
 During the 2006 World Championship webcast, Randy Buehler and I discussed the pantheon of all-time great **Magic** players as we watched Gabriel Nassif play under the Sunday spotlight for the sixth time in his illustrious career. No one has ever questioned the players occupying the top two spots in the all-time ranks (although there remains much dissent over how they are ordered). Names like Gabriel Nassif, Bob Maher, and Dirk Baberowski were bandied about but there was no clear third after Jon Finkel and Kai Budde.
 
-![](https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2007/kenji_tsumura.jpg) The debate has continued, and Kenji Tsumura's name has been thrown into the pot by multiple players. During the panel discussion at Grand Prix–Amsterdam – with Nassif sitting on the panel – Richie Hoaen declared Kenji the third-best player of all time with barely a murmur of dissent from the rest of the panel. 
+![](https://i.ormos.uk/5e/d7/5ed7143c0f411f32e110c20a7d939545cec2b964fdaff77a8f82abc65df5389b.jpg) The debate has continued, and Kenji Tsumura's name has been thrown into the pot by multiple players. During the panel discussion at Grand Prix–Amsterdam – with Nassif sitting on the panel – Richie Hoaen declared Kenji the third-best player of all time with barely a murmur of dissent from the rest of the panel. 
 
 In just one week Kenji will return to the scene of his triumph in the [2005 Player of the Year race](/en/events/2005/worlds05/feature-kenji-tsumura-player-of-the-year) which literally came down to the final rounds at the World Championships when he, Olivier, and Masashi Oiso jockeyed for the lead throughout the tail end of that exciting year. Throughout that year Kenji evolved from some spiky-haired kid on the 2004 Japanese National team to the quite possibly the game's biggest star. 
 
@@ -204,7 +204,7 @@ The next step in Kenji's career was his fateful appearance at [Pro Tour–Chicag
 
 Kenji's skills did not manifest themselves fully until the 2005 season. After ending the 2004 season on a high note – the Japanese National team [finished in third place at Worlds](/en/events/2004/worlds04/nuijten-nassif-dominate-worlds) – it was onward and upward for the budding superstar. He finally broke through into a [Top 8 at Grand Prix–Osaka](/en/events/2005/gposaka05/p-s-2-repeats-in-osaka) and has never looked back. Since crossing the Top 8 threshold Kenji has posted eight Grand Prix Top 8s, including two wins. 
 
-![](https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2007/kenji_playercard.jpg)
+![](https://i.ormos.uk/eb/68/eb68d3339a7bff5256f769114924ebd7b2b01f66eb8ccd2c09bbe7a68389d6e0.jpg)
 
 In March of 2005 he went to [Pro Tour–Atlanta](/en/events/2005/ptatl05/nova-burns-brightest-in-atlanta) with his Osaka teammates and burst through into the Top 8 of that event. He has gone on to rack up five Pro Tour Top 8s in an extremely short period of time – right around 22 months – and is the most dominant and complete player on the Pro Tour. Take a look at his individual winning percentages since the start of 2005:
 
@@ -225,7 +225,7 @@ I could find no better place to start than Olivier Ruel, who along with Masashi 
 
 "I think he is the best player in the game at the moment," declared Ruel who suspects that Kenji might actually be the third-best player in the history of the game. He clearly recalled meeting Kenji at Grand Prix–Sendai – another pivotal moment from Kenji's perspective if you look back at my interview with him – when Oli was team drafting with his brother and Sam Gomersall against Anan Go and two of Anan's friends. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/Magic/Magazine/sideboard/images/worlds04/japan.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Fujita, Tsumura, and Nakamura at Worlds 2004.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/86/68/8668c239f4bf457985c3bf5a787980b94a59b9d497c0395c00e04e10b8b94844.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Fujita, Tsumura, and Nakamura at Worlds 2004.</td>&#10;    </tr>&#10;  </tbody></table>
 
 Olivier's team was up 4-2 with all three matches against Kenji still left to be played as the site was shutting down. They headed back to the hotel with Kenji making a detour to pick up some "liquid refreshment." Despite his beverage consumption, Kenji was more than up to the task of sweeping the drafts remaining rounds, making a lasting impression on Oli.
 
@@ -245,7 +245,7 @@ Interestingly it was during Richie's run to his Pro Tour Top 8 in Yokohama when 
 
 "He was very young back then (although I'm only a year older than him, I suppose his youth was exaggerated by his size, or lack thereof), but he was very calm and collected when we played," said Richie who had seen that confidence in very other few players. "It felt similar to when I played against Jon or Kai, or more recently Shota Yasooka. It felt like he was completely in control of the game. He knew what I was going to do, and was always ready with this best answer for it. Despite that, I won that match, and was very surprised that it took him another couple years to get onto the train, but it didn't surprise me that he was the Player of the Year the year after he first made it onto the train." 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/Magic/Magazine/sideboard/images/gpmas07/secret.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Kenji teaming with Hoaen at GP-Massachusetts.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/f7/f0/f7f0cd6bd1f9159653b33f4e3da35b9561a9c334a2788054f2283a50d4c9bc55.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Kenji teaming with Hoaen at GP-Massachusetts.</td>&#10;    </tr>&#10;  </tbody></table>
 
 At Grand Prix–Yamagata last November Richie went over to observe Kenji play after winning his own match. Kenji had started the game on the draw and was on his heels for most of the game.
 
@@ -273,7 +273,7 @@ Willy Edel – himself a budding superstar of the game – had the opportunity t
 
 "In the last round Kenji was playing a feature match," said Willy, setting the stage for Kenji's career highlight. "If he won, he would win the POY race. That was a very tough game vs. a dude \[Javier Dominguez\] with Scepter Chant – Kenji was playing 'Tog – and I saw several pros congratulating Olivier because Kenji would never win Game 3 as he was in a difficult board position and had very little time to do that. Suddenly he started to recover and won it in the extra turns watched by an astonished crowd of players. It was an absolutely amazing game, it was the first time I watched Kenji playing and to me he totally deserved to win the POY after that."
 
-![](https://www.wizards.com/Magic/Magazine/magic/images/tournamentcenter/2006/kenjipoy_wide.jpg)
+![](https://i.ormos.uk/e6/ce/e6ced0b9e668d2578e14c5a7d2d66e288158368a5a35faebb78bc9c63f0cfc71.jpg)
 
 Feature match reporters have a chance to see the game's best players going up against each other and often have a unique insight into those player's game. Ted Knutson has traveled to Japan as often as any other reporter in the game and had the opportunity to follow Kenji's 2005 season from the elimination rounds at Grand Prix–Osaka through the waning rounds of the World Championships. As Ted heads into his final coverage gig before moving on to other endeavors, Kenji – and where he ranked all-time – was very much on his mind.
 
@@ -303,7 +303,7 @@ Rich Hagon of MoxRadio fame was on hand when Kenji began venturing to the Europe
 
 "Implacable, relentless, apparently effortless, it's hard to imagine a player you'd less like to face when you absolutely, positively have to win," said Richard, echoing the opinions of the countless European players who slump in their chairs whenever Kenji darkens the threshold of any of their events. "Final thought, consider this: Why would you ever bet against him making a Top 8 in any given tournament? That's how good he is."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://www.wizards.com/Magic/Magazine/sideboard/images/worlds05/poy_kenjioli.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Kenji's battle against Olivier for the 2005 Player of the Year was the stuff of legend.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/7b/57/7b57fc1de4d04bd53593aef455d52b9030fd78569cfa064192e9f20184b32054.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Kenji's battle against Olivier for the 2005 Player of the Year was the stuff of legend.</td>&#10;    </tr>&#10;  </tbody></table>
 
 Yes, despite all the accolades there was an undertow that pulled most people I talked to away from flatly giving Kenji the No. 3 spot – or even putting him in the same class as other No. 3 contenders like Nassif, Dirk, and Bob.
 
@@ -317,4 +317,4 @@ Sheldon Menery was the Head Judge for Kenji's first Sunday appearance and the yo
 
 There is no traditional firestarter this week – the whole column more or less serves as a topic of discussion. All eyes will be on Kenji this season as he continues his assault on the record books. Can he return to form in Constructed after devoting so much time to mastering the art of the 40-card deck? Can he get the elite-class sixth Top 8 finish? Will he finally get the Top 8 monkey off his back? And where will he end up when the final chapters of his career are written? Share your thoughts on Kenji in the forums and don't forget to follow his ongoing adventures from the Tournament Center in just one week.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://www.wizards.com/Magic/Magazine/sideboard/images/mi06/essay_end.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Kenji Tsumura, a master at work.</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/99/c9/99c914f8f60022dc4196cf05df625a28cd8208d9c16e15ec62c033154f79398d.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Kenji Tsumura, a master at work.</td>&#10;  </tr>&#10;</tbody></table>

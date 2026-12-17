@@ -121,7 +121,7 @@ What this meant, though, was that the early part of the design was spent examini
 
 While this was going on, I was busy putting together my design team for *Future Sight*. For reasons I can't explain but which all of you can have fun guessing in the thread, I decided to choose myself for the design lead. The team ended up being me, Devin Low, Mark Gottlieb, Matt Cavotta, Zvi Mowshowitz, and Ryan Miller (yes, quite an interesting team, bios to come during my first *Future Sight* preview). The more I thought about *Future Sight*, the more I realized that it really wanted timeshifted cards. What does this have to do with *Planar Chaos*? The Rule of Three, my friends.
 
-![Three_Dreams](http://www.wizards.com/magic/images/cardart/RAV/Three_Dreams.jpg%0A%09%09%09)
+![Three_Dreams](https://i.ormos.uk/49/08/49088306ebfef926904dcfc94edae456ab38f5385623af97052480b75c233bfa.jpg)
 
 What is the Rule of Three? Why, there are many Rules of Three. Comedy has one; writing has one; mathematics has one; aviation has one; statistics has one; social science has one; even the Wiccans and C++ programming have one (that's two distinct ones - although if anyone knows of a single Rule of Three for both the Wiccans *and* C++ programming, let me know). **Magic** design, it turns out, also has a Rule of Three. And a Rule of Five. Not so oddly enough, the two are connected.
 
@@ -137,7 +137,7 @@ The Rule of Three comes into play in our story because I was coming to the concl
 
 So I came back to the *Planar Chaos* design team and said that I felt we needed to find a reason and execution for timeshifted cards. Everyone agreed. (They weren't crazy enough to challenge the Rule of Three.) We all put on our thinking caps and thought real hard. And that's when… we came up with nothing. Bupkis. We didn't have any ideas. What new alternate reality thing could we do? We were stumped.
 
-![Rabid_Wombat](http://www.wizards.com/magic/images/cardart/5E/Rabid_Wombat.jpg%0A%09%09%09)
+![Rabid_Wombat](https://i.ormos.uk/b3/fe/b3febbf4cc82e69f3f18a3232184ee14c7b67457596390eba4e516fbebcb3554.jpg)
 
 Salvation came from a designer, just not one on the *Planar Chaos* team. Who saved the day? **Magic** Rules Manager and my arch-nemesis, Mark Gottlieb. (As I stated above, Mark was soon to be on the *Future Sight* design team. Keep your friends close and your arch-nemeses closer.) While we were busy looking at all the pretty trees, Mark managed to check out the forest. You know it's a good idea when you're first response is, "Of course, how didn't I/we come up with that?"
 

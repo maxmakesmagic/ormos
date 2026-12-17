@@ -83,7 +83,7 @@ A couple of weeks ago I wrote an [article](/en/articles/latestdevelopments/2003/
 
 Here we go…
 
-![](http://archive.wizards.com/global/images/mtgcom_daily_rb66_pic1_en.jpg)
+![](https://i.ormos.uk/11/2f/112f5d163ce611ace5cb09d06f4ec713ec9a99a831c9da1a016133b0d2924730.jpg)
 
 ### Instructions
 

@@ -114,7 +114,7 @@ Blue (16) 7 Creatures / 9 Non-Creature Spells
 *   [Reach Through Mists](https://web.archive.org/web/20050415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reach+Through+Mists)
 *   [Toils of Night and Day](https://web.archive.org/web/20050415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toils+of+Night+and+Day)
 
-![Orochi Eggwatcher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orochi+Eggwatcher)
+![Orochi Eggwatcher](https://i.ormos.uk/01/53/01539ad6ef31e2567c00df5065de78b3108794eea47789dd24d6b7ac1a226ce5.jpg)
 
 Green (15) 11 Creatures / 4 Non-Creature Spells
 
@@ -295,7 +295,7 @@ So, the real question now was, Are white's creatures better than black? Yes, and
 
 I don't like having all that good black removal go to waste, but I felt playing black would just not allow me to punch through with the cards supplied. Speaking of removal, if I remembered correctly, we had two very splashable red removal spells. In they went, along with the [Shuko](https://web.archive.org/web/20050415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shuko) to make all our guys a little better. I was happy to have the [Pinecrest Ridge](https://web.archive.org/web/20050415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pinecrest+Ridge), though a [Kodama's Reach](https://web.archive.org/web/20050415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach) would have put a much bigger smile on my face-but then hey, I might have splashed the black then cuz I'm just that silly.
 
-![Umezawa's Jitte](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
+![Umezawa's Jitte](https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg)
 
 That's the rundown on how my mind buzzes through the Sealed deck construction process. Now, the question stands, "How'd you do in Week 1?" Well, I did ok. I went 3-2. I picked up my mandatory loss to the 1450 rated player as I knew I would once I sat down to play him (Good job Panik8). I really should learn when to mulligan. My other loss came at the hands of an undefeated 5-0 player, gilgaladthechef, who was sporting [Honden of Infinite Rage](https://web.archive.org/web/20050415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honden+of+Infinite+Rage), [Ryusei, the Falling Star](https://web.archive.org/web/20050415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ryusei%2C+the+Falling+Star), and the completely fair [Umezawa's Jitte](https://web.archive.org/web/20050415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) (yet another article). Every game I won was by the same means. I locked up the ground with good blockers and token creatures and flew my way to victory, usually on the wings of a 4/4 regenerator. My instincts tell me my tiebreaker games will go better. Of course, you are talking to the guy who lost count of how many Limited games he has lost to [Butcher Orgg](https://web.archive.org/web/20050415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+Orgg) with [Mythic Proportions](https://web.archive.org/web/20050415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mythic+Proportions) on it! Drop me a line and I'll let you know how it went.
 

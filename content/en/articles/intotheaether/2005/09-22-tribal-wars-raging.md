@@ -117,7 +117,7 @@ Yep, Tribal Wars gets a premier event, and I might even be able to make this one
 
  
 
-![Mistform Ultimus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Ultimus)
+![Mistform Ultimus](https://i.ormos.uk/30/87/3087f145c633a2d785ea85162d13b2eaf85b47499b2ea6a89d9e0294b8a60b91.jpg)
 
 A couple of readers suggested trimming a few of the big, bulky, hard-to-cast Bringers and “cheat” the Bringer count with some copies of [Mistform Ultimus](https://web.archive.org/web/20050922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus). The theory was that Ultimus could come out at least a turn earlier and stop the bleeding from quick aggressive opponents. As an added bonus, it was *[Mistform Ultimus](https://web.archive.org/web/20050922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus)*—He Who Walks With All Tribes! I decided to give him a try in some test games and was happy with the results (except when one opponent dropped multiple Shepherds of Rot and took advantage of Misty's Zombie type).
 
@@ -298,7 +298,7 @@ There are various categories that the best artifacts fall under. Since we're in 
 
  
 
-![Aether Vial](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Vial)
+![Aether Vial](https://i.ormos.uk/3d/17/3d170e9dbfc09d2f74c3120cb1126b125657ca320c0526b0cb7a2f0c116f0a87.jpg)
 
 *[Aether Vial](https://web.archive.org/web/20050922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Vial)* – We've already seen how good the Vial is in other constructed formats, so it's no surprise it's a natural inclusion in many Tribal decks, easing colored mana concerns and allowing you to use your mana for other spells. Any deck that can spare the spot for it should.  
 *[Sensei's Divining Top](https://web.archive.org/web/20050922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)* – Gives all tribes, not just wizards, the ability to dig deeper. Bonus points obviously if you shuffle your deck enough.  

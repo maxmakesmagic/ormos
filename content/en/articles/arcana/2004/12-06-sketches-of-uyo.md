@@ -74,4 +74,4 @@ The art for [Uyo, Silent Prophet](https://web.archive.org/web/20041206000000/htt
 
 As the art pointed toward a Moonfolk with a powerful magic-manipulation ability, R&D made it into the legend you know today. 
 
-![Uyo, Silent Prophet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uyo%2C+Silent+Prophet)
+![Uyo, Silent Prophet](https://i.ormos.uk/b4/1c/b41c6a246f35fc82415d30fe80ad4ec50269a29b56367ca13345d1341f836542.jpg)

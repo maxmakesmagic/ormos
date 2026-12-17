@@ -159,7 +159,7 @@ Green got the lion's share of the kicker mechanic in *Time Spiral* Block. Kicker
 
 Two of the three of *Time Spiral's* "timeshifted" cards with kicker are green: Thornscape Battlemage and Verdeloth the Ancient. Both show off green's mana capabilities well, both in terms of multi-color access and straight-up enormous amounts of mana.
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/d6/53/d653eed7e97cb5d3e9571614a8baf1ebd474c98860bb4d8d391d1b32785abf22.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/TSB/Verdeloth_the_Ancient.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/d6/53/d653eed7e97cb5d3e9571614a8baf1ebd474c98860bb4d8d391d1b32785abf22.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/e2/59/e259fdfdc4c04eb956d47983dc59f2573ae3923eddd9688fc85826b9391bac2f.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 In *Planar Chaos*, mechanics such as kicker were organized along themes for each color. Green's share of the *Planar Chaos* color pie was built around the theme of "growth." Cards like Harmonize and Gaea's Anthem showed off a slightly different take on what "growth" could mean, and kicker fit into that theme as well. Green is already the best color at mana acceleration, so a mechanic that rewards having access to large amounts of mana was a natural fit. That's why you see kicker only on green cards in *Planar Chaos*.
 

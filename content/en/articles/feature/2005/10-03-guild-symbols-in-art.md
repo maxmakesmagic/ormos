@@ -65,7 +65,7 @@ Each guild on the plane of Ravnica has its own unique symbol. In addition to the
 
 The guild symbols also show up, sometimes subtly, in the art of *Ravnica: City of Guilds* cards. Below, check out these examples of signets buried in art.
 
-![Dimir Signet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Signet)
+![Dimir Signet](https://i.ormos.uk/f7/ae/f7aeed61cf64568cab40dd78b5f7be5b388ee4070934a8ee8bfd99db03ea52c4.jpg)
 
 ![Ravnica guild symbols](https://i.ormos.uk/4a/85/4a857de2bce7d063544827efa0a96b8fb9d508671189616df299382fe1b3a016.jpg)
 

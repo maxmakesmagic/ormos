@@ -67,7 +67,7 @@ From the depths of the **Magic: The Gathering** marketing archives comes another
 
 You might have seen this spot that showcases the very special design process that led to the [Kezzerdrix](https://web.archive.org/web/20051222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kezzerdrix) (7.2 MB Zipped MOV). Enjoy.
 
-[![](http://archive.wizards.com/global/images/mtgcom_arcana_976_pic1_en.jpg)*What do a wrestler, a bunny and a chainsaw have in common?  
+[![](https://i.ormos.uk/df/bd/dfbd2e3a8e7044b0c70ed6dab6a505650864f85cdc9fcb02fb6fc414cebbbc01.jpg)*What do a wrestler, a bunny and a chainsaw have in common?  
  DOWNLOAD NOW*](http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/ads/MTG_Commercial_Kezzerdrix.zip)
 
 You'll need [Quicktime](http://www.quicktime.com/) and an [unzip utility](http://www.winzip.com/) to see the commercial.

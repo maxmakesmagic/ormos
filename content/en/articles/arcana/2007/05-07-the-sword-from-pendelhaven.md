@@ -117,6 +117,6 @@ Check out the art—you'll see that Franz Vohwinkel illustrated that same sword 
 
 The weapon grants a Pendelhaven-like +1/+2 enhancement and has a Pendelhaven-like affinity for 1/1 creatures. Who first bore this sword? Why, it's Pendelhaven protector Jacques Le Vert.
 
-<figure class="card-frame"><a><img alt="Jacques Le Vert" src="http://www.wizards.com/global/images/magic/general/Jacques_Le_Vert.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Jacques Le Vert" src="https://i.ormos.uk/b3/67/b367d168315776d657c12c45db6de5e8595206df4eaf1056c9c98eba5b0568e3.jpg"></a></figure>
 
 *Abandoning his sword to return to the lush forest of Pendelhaven, Jacques le Vert devoted his life to protecting the creatures of his homeland.*

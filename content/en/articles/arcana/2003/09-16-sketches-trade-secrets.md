@@ -86,4 +86,4 @@ Ron got the message. Behold, the shrugging human on the right becomes a big, sli
 
 Finally, here is the card as you can see it in booster packs.
 
-![Trade Secrets](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trade+Secrets)
+![Trade Secrets](https://i.ormos.uk/00/8b/008b9ffb32199b914779d4d2f0cd09ad4a4b2c7a8ba7f1879b30ccd1721d84d8.jpg)

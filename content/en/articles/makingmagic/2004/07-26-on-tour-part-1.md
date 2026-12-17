@@ -133,7 +133,7 @@ Our two biggest fears? One, that there wouldn't be any compelling Pro Tour celeb
  7) Shawn “Hammer” Regnier (United States)  
  8) Eric Tam (Canada)
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptbos02/754.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Loconto</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/0b/58/0b58d76ad7da6243e5531b6da5ab28dbb340fa7b584628abf330e996dd85bc3d.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Loconto</td>&#10;    </tr>&#10;  </tbody></table>
 
 The very first Pro Tour started off on a sour note. A giant snow storm crippled the city and shut down the airport. For the only time in the history of the Pro Tour, we were forced to delay the start of the tournament (from 8:00am to 12:00pm). I think Richard summed up the thought of most players when he said, “Okay, whose bright idea was it to have the first Pro Tour in New York in the middle of winter?”
 
@@ -169,7 +169,7 @@ When all was said and done, we realized that things were a bit rough and there w
 
 PT Los Angeles '96 was the first Pro Tour to use a limited format. And at the time, it was a bit controversial. Back in the day, it was believed that constructed was the only true skill-testing **Magic** format. Limited, even drafts, were too “luck based”. At least that was the claim by the Europeans. So, they didn't practice. I mean, what was the point? Then came the cut to Day Two. Sixty North Americans. Two Japanese. And two Europeans. Let's just say, the Europeans didn't make the same mistake twice.
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/images/PTBAR01/865.jpg)
+![](https://i.ormos.uk/6a/29/6a29e843681f7c1b397ada68f01754988327fd56b2e9d3e1496b6468c1fdbd3d.jpg)
 
 There are many memorable stories from Los Angeles, but I think the most important event was the finals itself. Shawn”Hammer” Regnier was a professional arm wrestler that had opened a game store. He found himself sucked into **Magic** and became one of the biggest names in New England. Los Angeles was where Hammer went from a local **Magic** celebrity to a global one. While Hammer drafted well, it was his ability to win games out of sheer mental domination that made this finals an instant classic.
 
@@ -191,7 +191,7 @@ I look back at this event as one of the first real defining Pro Tours. Hammer wa
  7) John Immordino (United States)  
  8) Scott Johns (United States) – **2nd FINAL DAY**
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptbos02/818.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Olle Rade, six years later at PT Boston ‘02</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/72/9a/729a219a2a5e386a5accb34718cd5b0e032f9a224e8ebd204e8e43f04f6b53d0.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Olle Rade, six years later at PT Boston ‘02</td>&#10;    </tr>&#10;  </tbody></table>
 
 This tournament is best known as the arrival of Olle Rade, back then known as “the little Viking”. Of the countries in Europe, Sweden had one of the strongest Magic scenes. And as such always sent a significant number of players (the Swedes were well known for winning the majority of tournaments in all the adjoining countries.) Olle traveled to Columbus with the rather large Swedish contingent. Although seventeen, Rade chose to play in the normal Pro Tour (as opposed to the Juniors) so he could play with his friends. Unfortunately, all the Swedes but a tiny handful had their plane delayed and missed the start of the tournament.
 
@@ -216,13 +216,13 @@ No one at the time realized how big a star Rade would become.
  1) United States (Dennis Bentley, George Baxter, Mike Long, Matt Place)  
  2) Czech Republic (David Korejtko, Jakub Slemr, Ondrej Baudys, Lucas Kocourek)
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/images/ptsea04/jafeat1_2.jpg)
+![](https://i.ormos.uk/9d/15/9d15cab306c713da8c6f88ad6e8eb18dbc279e86111d8f26905cfdabeaa2845e.jpg)
 
 The 1996 World Championships was held at Wizards of the Coast's corporate offices. While it was the third World Championships, it was the first one to be a Pro Tour. The big story of the tournament was Mark Justice's run at being the World Champion. While their were others making a play to be the “best **Magic** player in the word”, Justice held onto the title a little longer by being a hair's breath away from being the World Champion, the one title he most wanted. 
 
 Justice showed up for the final in a three piece suit ready to claim his rightful title. But he was undone by an unkown Australian named Tom Chanpheng. Or as some like to tell it, by Justice himself. Responding to a Balance by Chanpheng that would destroy all the lands in play (in combination with Zuran Orb), Justice declared two Demonic Consultations (each for Dark Ritual) without seeing how the first would turn out. The Consultations ate through his deck so much that it cost him a game that many felt he should have won if he'd played it correctly. 
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/PTNY0001/images/528.jpg)
+![](https://i.ormos.uk/78/b8/78b8d597977f65880606bb389d3f1871710513cd9d41ed921756ed7968ed6157.jpg)
 
 Another tidbit about this event was one of the prizes, a one-of-a-kind card titled, appropriately, 1996 World Champion. The card was encased in the trophy. (I believe Chanpheng sold the trophy many years later to a collector for thousands of dollars.) 
 
@@ -248,7 +248,7 @@ Also, Olle Rade managed to make Top Four allowing him to take the very first Pro
  7) Chris Pikula (United States)  
  8) Matthew Vienneau (Canada)
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/PTCHI00/914.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Terry Borer, PT Chicago ‘00</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/15/01/1501e6d5ce015c7f8cb88e2635c0f843b3c86b40125dbbd0296e4d78e668651d.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Terry Borer, PT Chicago ‘00</td>&#10;    </tr>&#10;  </tbody></table>
 
 Pro Tour Tour Atlanta is known for two things. One is the format. For the first and only time, the Pro Tour hosted a pre-release. And I don't mean concurrently with the event (that would have been the *Alliances* prerelease held at the first PT Los Angeles.) No, the Pro Tour itself was a prerelease. The Pro Players were handed out cards from *Mirage*, an expansion that no one had seen.
 
@@ -287,7 +287,7 @@ Dallas is famous for a number of things. Paul McCabe won the tournament that wou
  7) Brian Weissman (United States) – **2nd FINAL DAY**  
  8) Ben Possemiers (Belgium)
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/Worlds2001/992.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Tommi Hovi, Worlds ‘01</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/6f/6b/6f6b6bd62ea7c2603f4f9100dea1c2aa0fd99fd8670626dad3143cbc02b02f19.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Tommi Hovi, Worlds ‘01</td>&#10;    </tr>&#10;  </tbody></table>
 
 The Pro Tour had had plenty of excitement. But PT LA II was the first real taste of controversy. The finals was between American David Mills and Finn Tommi Hovi. Mills was up two games to one when he made a mistake. He played his card before tapping his lands. Now this may seem tame now as *Sixth Edition* changed the rules to allow this, but back then, it was a technical violation. And this wasn't the first time Mills had done it.
 
@@ -311,7 +311,7 @@ Note that this was also the first Top Eight for Alan Comer, who now works for Wi
  7) Jason Gordon (United States)  
  8) Jason Zila (United States) – **2nd FINAL DAY**
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/usnat02/792.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Mike Long, US Nationals ‘02</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/b2/0f/b20f8674f2e2f3d643eebadaa0b0660b44320ce44579e5957e856fd060a3706c.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Mike Long, US Nationals ‘02</td>&#10;    </tr>&#10;  </tbody></table>
 
 PT Paris (the first PT held outside the US) is filled with all sorts of stories. The biggest one though had to be the finals between Mark Justice and Mike Long. At the time, there were no bigger names in **Magic**. This was the clash of the titans. And to make matters even stranger, Justice was playing a deck that Long had loaned him. The defining moment occurred when Long got Justice to concede a game Long was *incapable of winning*.
 
@@ -350,7 +350,7 @@ This is the Pro Tour that Terry Borer won, getting him oh so close to winning Pr
  1) Canada (Gary Krakower, Michael Donais, Ed Ito, Gab Tsang)  
  2) Sweden (Nikolai Weibull, Mattias Jorstedt, Marcus Angelin, Johan Cedercrantz)
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/worlds99/images/QFSlemr.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Jakub Slemr</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/86/33/8633db8599b251d2e7d9d3b812a9f06a7770ef0dc845e3011d88db06cc6e0cdb.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Jakub Slemr</td>&#10;    </tr>&#10;  </tbody></table>
 
 The international theme of the season continued as only two Americans made the Top Eight, both of which were knocked out in the quarter final round. For years Worlds had been plagued by a reputation that it was won by someone who had “gotten lucky”. This tradition was put to rest as Worlds was finally won by a player that all the pros considered to be one of the best, Jakub Slemr.
 
@@ -406,7 +406,7 @@ This Pro Tour goes down as probably the nicest venue. It was played in a castle.
  7) Svend Geertsen (Denmark) – **2nd FINAL DAY**  
  8) Andrew Wolf (United States) 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/gpmil02/943.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Dave Price, GP Milan ‘02</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/86/0e/860e86b780b1668fc165d0a9f24497dc4a020da5c66a27bbcf024b06559d1433.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Dave Price, GP Milan ‘02</td>&#10;    </tr>&#10;  </tbody></table>
 
 This was the only Pro Tour using the Block Constructed format that only had a single set. In the end, Dave Price took home the title by figuring out the power of Giant Strength. This card repeat was overlooked by many because it previously sucked. But in the faster paced, red-dominated *Tempest* environment where the key creature kill card was Kindle, it proved to be invaluable. Though red was everywhere Day 2, the Top Eight featured four different decks and some very interesting match-ups, which was impressive given that this format only included one set.
 
@@ -449,7 +449,7 @@ The other big story of this tournament was the discovery in the last Swiss round
  1) United States (Matt Linde, Mike Long, Bryce Currence, Jon Finkel)  
  2) France (Pierre Malherbaud, Manuel Bevand, Marc Hernandez, Fabien Demazeau)
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/PTLA00/images/Selden.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Brian Selden, PT LA ‘00</td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/b9/c1/b9c145df29afd6a84049120866bff11743173ca695cbc5c51ff74ff22b309d4d.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>Brian Selden, PT LA ‘00</td>&#10;  </tr>&#10;</tbody></table>
 
 If the second season was about international dominance, the third season was Amercia's answer back. Every single Pro Tour of this season was won by an American including the World Championship won by newcomer Brian Selden. To further the theme, the American team came back to win their third title. Interestingly, Mike Long had made the American team three years out of the last four. The same three they won.
 
@@ -501,7 +501,7 @@ The event had numerous firsts. Finn Tommi Hovi became the first player to win tw
  7) Svend Geertsen (Denmark) – **3rd FINAL DAY**  
  8) Mike Long (United States) – **3rd FINAL DAY**
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/PTLA99/images/Awards.JPG)
+![](https://i.ormos.uk/43/6a/436a8b2529a4d12d1e9042c34ccd8a272e0c0c90e1543686d96a85dbaba2a39c.jpg)
 
 This was another Pro Tour of interesting footnotes. Jon Finkel on the heels of Olle Rade becomes the second person to ever hit the five Final day plateau. (In time, reaching the fifth Final Day appearance has come to become a very symbolic moment. Five Final Days means you have gone down in the history books as one the best.) Another future R&D member (Worth Wollpert) makes a Top Eight appearance. And the O'Mahoney Schwartz-Finkel final goes down as another classic final (the two were very good friends and would later play together on one of the first power-house teams for the upcoming team events).
 
@@ -517,7 +517,7 @@ This was another Pro Tour of interesting footnotes. Jon Finkel on the heels of O
  7) Nicolas Labarre (France) – **2nd FINAL DAY**  
  8) Terry Tsang (Canada)
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/PTNY99/images/McCarrel.jpg)
+![](https://i.ormos.uk/5c/ec/5cec9163662479b90db4aeb43473952b0eed39430ce11931630611ee03a6b899.jpg)
 
 While most of the players in this Top Eight did not have a previous Final Day appearance, many members would go on to be Top Eight staples. (One of the popular ways historically to judge the power level of a Top Eight is to add up all the Final Day appearances. This group's current number, for instance, is 26.)
 
@@ -540,7 +540,7 @@ Another significance of this Pro Tour is that it showed the importance that Pro 
  1) United States (Kyle Rose, John Hunka, Zvi Mowshowitz, Charles Kornblith)  
  2) Germany (Marco Blume, Patrick Mello, David Brucker, Rosario Maij)
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/worlds99/images/champion.jpg)
+![](https://i.ormos.uk/0d/2e/0d2e56c3f6a6b208a625db0c8245a620dead8c91d070e5448a8c9d31f79fc325.jpg)
 
 Kai Budde currently holds the record for the most Pro Tour wins at seven. 1999 World Championships is probably best known as Budde's first win. Budde had shown up at a few Pro Tours in the previous few years (his first event was playing in the last Junior Pro Tour at the Pro Tour New York won by Terry Borer), but it wasn't until he swept four Grand Prix in a row (going second, first, first, first) that the Pro Tour regulars started to take notice. Even then, it would be years before Budde would topple Finkel from the top spot.
 
@@ -554,7 +554,7 @@ Budde's win was crushing as he defeated Le Pine in the shortest amount of time P
 1) Team Your Move Game \[Rob Dougherty (United States) – **2nd FINAL DAY**, Dave Humpherys (United States) – **2nd FINAL DAY**, Darwin Kastle (United States) – **4th FINAL DAY**\]  
  2) Team Game Empire \[Kurt Burgner (United States) – **2nd FINAL DAY**, Alan Comer (United States) – **3rd FINAL DAY**, Brian Selden (United States) – **2nd FINAL DAY**\] 3) Team Antarctica \[Jon Finkel (United States) – **6th FINAL DAY**, Dan O'Mahoney-Schwartz (United States), Steven O'Mahoney-Schwartz (United States) – **3rd FINAL DAY**\] 4) Team THL \[Marc Aquino (United States), Richard Jones (United States), Drew McLean (United States)\]
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/PTDC99/images/yourmovegames.jpg)
+![](https://i.ormos.uk/63/77/637768802d2dd5b3c2fd06d6c3bfb2c585f2c812c65d824c7df6e0b8f85a3e3a.jpg)
 
 Pro Tour Washington D.C. was the introduction of the team format. The event was won by Team Your Move Games, one of the highest profile Pro teams on the tour. The interesting story of the event was a food poisoning that took out many of the players and staff. One player was Rob Dougherty, who played the finals sick as a dog. (It's interesting to note that the one other high profile “playing the finals sick” was none other than teammate Darwin Kastle at the **Magic** Invitational in Rio de Janeiro.) Dougherty managed to win his finals match despite having to take a few bathroom breaks.
 
@@ -614,7 +614,7 @@ The story of this tournament was yet another controversy concerning **Magic's** 
  7) Travis Turning (United States)  
  8) John Hunka (United States) 
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/PTNY00/images/AwardsEskeland.jpg)
+![](https://i.ormos.uk/5f/c9/5fc99ef52abc3bf29fdecfc1b3930922f68e97c7d8cbc2725d550f0cefdf5955.jpg)
 
 Due to the birth of my daughter Rachel, this was the first Pro Tour I ever missed. I am told that this wins the title of most boring format every played at a Pro Tour. The entire field broke down to two decks (Rebels and Rising Waters) both of which were painfully slow, especially when they played their mirror or each other. The event was won by popular Norwegian Sigurd Eskeland.
 
@@ -635,7 +635,7 @@ Due to the birth of my daughter Rachel, this was the first Pro Tour I ever misse
  1) United States (Jon Finkel, Chris Benafel, Frank Hernandez, Aaron Forsythe)  
  2) Canada (Ryan Fuller, Murray Evans, Gab Tsang, Sam Lau)
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/worlds2000/images/Trophy.jpg)
+![](https://i.ormos.uk/9a/6d/9a6d6f4a973f7160f169fe63f4b3d62029065dc54cc3cde66a23cd6101471cec.jpg)
 
 Finkel's results had fallen off. He decided to put some energy to brining his game back up to speed. During the summer of 2000, Finkel won US Nationals and the World Championships as both an individual and as the captain of the US Team (a feat that had never before been accomplished). Clearly, Finkel was still number 1.
 

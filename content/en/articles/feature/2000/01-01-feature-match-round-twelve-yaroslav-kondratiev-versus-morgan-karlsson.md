@@ -56,7 +56,7 @@ Kondratiev is an unknown Russian player doing quite well here in his second Gran
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/914.jpg)
+![](https://i.ormos.uk/71/3c/713cc97a4e4a9d723e467c8aa4249077f6fc3c5a4ee51ff09ea9eae4b9bc2567.jpg)
 
 Both players played [Meddling Mage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)s, with Yaroslav's stopping [Repulse](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse), and Morgan's stopping [Exclude](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exclude). Karlsson turned the bear fight to his advantage with a [Lashknife Barrier](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lashknife+Barrier). Yaroslav played a [Galina's Knight](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galina%27s+Knight) and chose to double-block Morgan's [Meddling Mage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) when it attacked. This seemed like a strange decision, not to say an incorrect one, since of course Morgan had [Urza's Rage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) to get a two-for-one. If he hadn't blocked Yaroslav could have raced since he had [Absorb](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absorb) for whatever blocker Morgan might play.
 
@@ -72,7 +72,7 @@ Morgan Karlsson 1 - Yaroslav Kondratiev 0
 
 Yaroslav's draw was good in this second game, with a second turn [Meddling Mage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) naming Fire/Ice. Morgan played a [Galina's Knight](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galina%27s+Knight), and [Repulse](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repulse)d the Mage, to get in some early attacks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/913.jpg)
+![](https://i.ormos.uk/c9/9b/c99bdc0c2954b4990e178341674f9df4cf6ecf5aa24454853e9f350c5024cde6.jpg)
 
 This game, however, Yaroslav was playing with [Questing Phelddagrif](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Questing+Phelddagrif), and it entered play on his fourth turn. Looking for an answer, Morgan played a [Lashkinfe Barrier](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lashkinfe+Barrier), but only found a [Goblin Legionnaire](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Legionnaire).
 

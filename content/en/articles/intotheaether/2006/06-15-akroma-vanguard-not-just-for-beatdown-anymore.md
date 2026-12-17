@@ -401,7 +401,7 @@ I decided to think about creatures that are interesting, fun and just *barely* o
 
 ### Can't Keep a Mediocre Man Down
 
-<figure class="card-frame"><a><img alt="Might of the Nephilim" src="http://www.wizards.com/global/images/magic/general/Might_of_the_Nephilim.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Might of the Nephilim" src="https://i.ormos.uk/a2/d2/a2d2ec4ccde0aa0b620345c483bc2028557fb7feaaa4df451ca56a97ed046891.jpg"></a></figure>
 
 Looking over the *Dissension* spoiler for new cards to play with, I made note of a good number of cards that screamed “Nephilim!!” One even used flattery in its title, “Might of the Nephilim” to get attention. Two mana, +8/+8 at instant speed—how can you resist? Top off with a Psychotic Fury for double strike, that's some serious damage!
 

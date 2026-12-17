@@ -152,7 +152,7 @@ Overall I'd classify the white cards like this:
 
 ### Green
 
-![Scaled Wurm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scaled+Wurm)
+![Scaled Wurm](https://i.ormos.uk/6e/34/6e34a036701909532770d994bd83489fdfd385404801057cd8b632f9c78d0d94.jpg)
 
 Green here does exactly what it usually does. It provides some mana-acceleration and a lot of reasonably costed creatures but nothing much beyond that. It does have a [Giant Spider](https://web.archive.org/web/20050913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Spider), which is a great card in green, but personally I'd like to see more [Craw Wurm](https://web.archive.org/web/20050913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Craw+Wurm)s and Orders of the Sacred Bell and less [Rootbreaker Wurm](https://web.archive.org/web/20050913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootbreaker+Wurm)s and [Scaled Wurm](https://web.archive.org/web/20050913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scaled+Wurm)s really. It's also lacking a [Giant Growth](https://web.archive.org/web/20050913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) or any other really great card like some of the other colours have.
 

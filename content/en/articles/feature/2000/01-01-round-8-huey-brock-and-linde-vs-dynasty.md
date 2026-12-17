@@ -61,7 +61,7 @@ archive_source:
   sha256: 35c626d087a3de4f2c0e48cda0c53648a1dad7be418353bea183d7411f34a5d3
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPCOLU01/888.jpg)*Dynasty*
+![](https://i.ormos.uk/1a/48/1a48a13bc75de75a23221b3e9fb7278f3b47f8dcab27f9591596221e72577a65.jpg)*Dynasty*
 
 Last season, Huey, Ben, and Casey (Billy "Baby Huey Jensen, Ben Rubin, and Casey McCarrel) won GP Pittsburgh. Since then, Huey got upset about Casey showing up late for Day 2 of PT NY last year and was unwilling to play with Casey. This caused Huey to look for teammates on the east coast. In the end he found long time friends Brock Parker and Matt Linde from Maryland to team with. After Casey's suspension, this left Ben with no teammate. Ben found longtime draft partners and sometime opponents Gab Tsang and Brian Hacker. Dynasty was formed. This match-up pitted former teammates and long time friends against each other.
 

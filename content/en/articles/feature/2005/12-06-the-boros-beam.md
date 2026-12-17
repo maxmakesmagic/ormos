@@ -63,7 +63,7 @@ render_recovery: []
 ---
 It's [Boros Week](https://web.archive.org/web/20051206000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr205) on **magicthegathering.com**, so today we're taking a peek behind the scenes of a card with the Boros mechanic, radiance -- in particular the art of the card **[Cleansing Beam](https://web.archive.org/web/20051206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleansing+Beam)**.
 
-![Cleansing Beam](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cleansing+Beam)*A bolt from the heavens rips through the bodies of two shadowy imp  
+![Cleansing Beam](https://i.ormos.uk/ac/ea/acea0e5f736974e9f35b36ac74c62497424694ee9827f76892f28d4af8955940.jpg)*A bolt from the heavens rips through the bodies of two shadowy imp  
 creatures in the art of [Cleansing Beam](https://web.archive.org/web/20051206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleansing+Beam).*
 
 Here's the art description provided to artist Pat Lee for the [Cleansing Beam](https://web.archive.org/web/20051206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleansing+Beam) piece:
@@ -72,10 +72,10 @@ Here's the art description provided to artist Pat Lee for the [Cleansing Beam](h
 
 As you can see below, the art depicts these similarly-colored critters getting duly incinerated, as the radiance mechanic hits them in turn:
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_964_pic1_en.jpg)*[Cleansing Beam](https://web.archive.org/web/20051206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleansing+Beam) art by Pat Lee*
+![](https://i.ormos.uk/ad/ef/adefe61fe09a601d7ac1344d0952312d0b3aa81288b6dc3496a27cb89b4da801.jpg)*[Cleansing Beam](https://web.archive.org/web/20051206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleansing+Beam) art by Pat Lee*
 
 The two creatures in the foreground are getting missed by the beam -- perhaps they [Quickchange](https://web.archive.org/web/20051206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quickchange)d to another color in response -- or perhaps we're seeing the moment just before [Razia, Boros Archangel](https://web.archive.org/web/20051206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Razia%252C%2BBoros%2BArchangel) drops beams on them, too!
 
 We thought you might like to see what page 23 of the *Ravnica* style guide, mentioned in the art description above, actually looked like, to see the references that Pat Lee drew from for the final art. This sneak peek is taken from the Dimir chapter, indicating that these are ![Blue mana](/assets/mana/blue.svg)![Black mana](/assets/mana/black.svg) imps and other critters. Can you see the creatures that inspired the final art?
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_964_pic2_en.jpg)*Ravnica style guide image*
+![](https://i.ormos.uk/0d/8d/0d8d890834a5f3c41a8919104728d4cfe093ef700ffb405f5d3cdcc379c273ff.jpg)*Ravnica style guide image*

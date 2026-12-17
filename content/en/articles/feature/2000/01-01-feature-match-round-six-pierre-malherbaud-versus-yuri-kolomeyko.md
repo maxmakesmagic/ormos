@@ -65,7 +65,7 @@ Yuri is playing the old-school red-green speed deck, and Pierre has a more origi
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/954.jpg)
+![](https://i.ormos.uk/37/9a/379a502e260f87577beff7c8456d7aee940230df3eccca3a01324eb4515ad4e4.jpg)
 
 Yuri obviously doesn't like this match-up, as he shook his head and sighed as early as turn two, when Pierre played a [Fertile Ground](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fertile+Ground) on his Swamp. Kolomeyko's hand wasn't too good either, as it had only burn spells and no creatures.
 
@@ -77,7 +77,7 @@ Pierre brought in more sizeable creatures, taking out the pointless [Destructive
 
 ### Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/955.jpg)
+![](https://i.ormos.uk/0e/16/0e16cbc66afe9581d8135212831a42b849f50a603114cae8e6d9044996dc3812.jpg)
 
 Pierre had to mulligan a one-forest hand, and at least Yuri's draw was a little better this time. He summoned a turn two [Thornscape Familiar](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornscape+Familiar), and followed it up with [Raging Kavu](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Kavu) allowing him to attack for three on the third turn, and then a turn four [Skizzik](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik) putting Pierre on five life. Even a [Collective Restraint](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Collective+Restraint) wasn't enough to help, as even though Yuri didn't have a fifth land and Pierre had the Domain, the Ukrainian did have a [Thunderscape Battlemage](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderscape+Battlemage) to destroy the enchantment.
 

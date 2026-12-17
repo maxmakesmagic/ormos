@@ -55,7 +55,7 @@ render_recovery: []
 ---
 Today I’m not going to do an overview of last week’s metagame and the latest deck tech, as I was too busy slinging spells and sight-seeing in Florence last weekend to find enough time or an internet connection to report on the Premier Events. Instead, I wrote a discussion of the game of **Magic** from several theoretic frameworks.
 
-![Gifts Ungiven](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)
+![Gifts Ungiven](https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg)
 
 A couple months ago, I wrote [an article on game theory](/en/articles/onlinetech/2007/05-30-introduction-to-game-theory) where I covered the issue of metagaming. When I need to choose a Constructed deck for an upcoming tournament, I usually take the deck that I consider to have the highest overall win probability against an estimated metagame (which, for any deck, can be computed as my chance to beat a certain opposing deck multiplied by what percentage of the opponents in that tournament I expect to play that deck, summed over all opposing decks). Usually, I end up with a stable control deck that stands a good chance against everything, with the tools to beat any strategy. I like well-balanced decks that are not particularly good against anything, but that don’t have auto-losses either. A [Gifts Ungiven](https://web.archive.org/web/20070912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven) control deck with a consistent game plan and “silver bullet” one-ofs comes to mind as an example.
 
@@ -75,7 +75,7 @@ Well, wait a minute. What exactly are we trying to optimize here? By making the 
 
 This is because of two things: uncertainty and payoff distribution. The latter refers to the top-heavy payouts of tournaments, which I already touched upon. If you go 12-4 at a Pro Tour and finish in the Top 8, you win at least $10,000. If you had lost one more match for an 11-5 record, you would finish around 30th place or so, which pays $1,500. This type of effect is also visible in online Premier Events; if you go 4-2 twice, then you may finish in 10th place twice and win nothing. But if you go 5-1 once and 2-4 the other time, then you could make a Top 8 and win booster prizes. So consistent finishes don’t really get you anywhere. Rather, variable finishes are rewarded. The payoff distribution at **Magic** tournaments favors the big finishes.
 
-![Ebony Owl Netsuke](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ebony+Owl+Netsuke)
+![Ebony Owl Netsuke](https://i.ormos.uk/8d/a5/8da5c1386228dcbaffa70ecde0cfbde5fd29b0e1e231bf6393b898e7a1202e83.jpg)
 
 But how to aim for variable finishes? Sometimes I hear people talk about choosing a “5-1 deck” or “a hit-or-miss build,” but how does that work? I mean, we had a “Stable Control” deck with 51.7% against the field and a “Meta Owling Mine” deck with 50.0% against the field. How can picking one or the other lead to a better shot on Top 8? Shouldn’t we still just choose “Stable Control” since it has the better chance of winning a match overall? Well, here is where uncertainty comes in. That 51.7 match win percentage against the field is not a deterministic fixed number. It is the best estimate of the true value based on the information available, but it is still a stochastic random value. It is based on a couple assumptions: that the metagame is exactly as expected and that the matchup stats you got in your playtest games are correct. Those assumptions will not hold completely in real life situations, so there is some variability. I will take tackle one aspect; the one of a variable metagame. The analysis of the situation with variable matchup stats is done in similar way.
 
@@ -96,7 +96,7 @@ The performance of “Meta Owling Mine,” on the other hand, is heavily sensiti
 
 And there is the big difference; put “Stable Control” once against metagame A and once against metagame B, and you will rack up 0.288 Top 8s on average. Put “Meta Owling Mine” once against metagame A and once against metagame B, and it will rack up 0.391 Top 8s on average. So trying to go for the big record by taking a volatile deck with extreme matchup percentages does work! Overall, against the given metagame probability distribution “Stable Control” has a 12.7% chance to make Top 8, whereas “Meta Owling Mine” has a 15.5% chance to make Top 8, and it will therefore rack up more winnings—even though “Stable Control” had a higher win percentage (51.7%) than “Meta Owling Mine” (50.0%) against the expected field! But that is easily compensated by how well “Meta Owling Mine” does against control-heavy metagames.
 
-![Dampen Thought](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dampen+Thought)
+![Dampen Thought](https://i.ormos.uk/51/dc/51dc27ee8b09a7b84cf5f5d644220cb1b29e82caad14f9a9469bd8c4cd1c1c2e.jpg)
 
 This knowledge can also be applied to 8-man draft situations. Let’s say you can either decide between:
 

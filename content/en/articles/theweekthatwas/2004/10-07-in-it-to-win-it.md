@@ -469,7 +469,7 @@ You know the story. The obligations of the post-college world beckoned and Chad 
 
 **Chad**: We had about 100 players and seven rounds of Swiss. I managed to be one of two players starting off at 5-0 and then drew twice into the Top 8.
 
-![](http://www.wizards.com/sideboard/images/PTBAR01/668.jpg)
+![](https://i.ormos.uk/00/7e/007ea7cc4de94d5bbace6fb574d12a4ecce9ca8d502dfcacf2c3059429a42ac8.jpg)
 
 **BDM**: How do you like the new set for Limited after the PTQ? 
 

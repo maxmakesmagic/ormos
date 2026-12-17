@@ -69,7 +69,7 @@ What we did end up changing this time around, however, was a handful of *Magic O
 
 ### On to Fire Week…
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af69_picmain_en.jpg)
+![](https://i.ormos.uk/5d/df/5ddff4ad5ca169005018b68db0ace074eb862b9aee67f1f2b347301ce1c7631d.jpg)
 
 We writers were given a sort of blank slate with regards to Fire Week—all we knew was the title and that we were free to come up with whatever we wanted as long as it felt like it fit the theme. Some topics I tossed around:
 
@@ -83,7 +83,7 @@ Sanity prevailed, however, and I decided that at some point people would want to
 
 *Rule number 1: No X at common.*
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af69_pic1_en.jpg)
+![](https://i.ormos.uk/ba/17/ba179fa37488429a67c6af5359919528ca176d490a68f66f7a9489c32fe63b4e.jpg)
 
 In Alpha, both [Fireball](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) and its less-heralded brother [Disintegrate](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disintegrate) were common. This was not a bad decision for the time, as it quickly introduced the concept and power of X-spells to the entire audience. But as the game evolved, it became clear that having cards like those in the common slots was a mistake.
 
@@ -103,7 +103,7 @@ The second (and more minor) reason is that we've tried to cut back on X-spells a
 
 *Rule number 2: Watch redundancy.*
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af69_pic2_en.jpg)
+![](https://i.ormos.uk/01/49/0149a699121eef94a19beaee76fb85167f6fbc8f95b26b3ff2733ecace956c49.jpg)
 
 While it's nice to have simple, powerful cards always available in the Core Set, their existence does put a strain on design in expert-level sets. For example, it would be nice to have a four-mana white [Wrath of God](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) variant available in Block Constructed sometimes, but the existence of Wrath in the Core Set limits our ability to do so. Unless we put the actual card [Wrath of God](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) into an expansion, we risk putting too many good Wrath-effects into Standard. So instead, we make the newer Wraths cost more (usually around six mana), or put them into colors other that white (such as [Starstorm](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starstorm) or [Mutilate](https://web.archive.org/web/20050503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate)).
 
@@ -158,7 +158,7 @@ Those all had their own sets of problems, and in the end, the team resigned them
 From the beginning of the Vanguard process, we knew that we needed to have the ability to tweak the hand sizes and life totals of the avatars. There simply wasn't enough time to thoroughly test the format, because as fun as Vanguard is, it isn't as high of a priority as, say, *Guildpact*. That said, it's not our goal to endlessly tinker with the format; we just want to get it to a place where there are a number of diverse strategies that are viable. To that end we've decreased the power of two of the avatars and increased the power of three others. (If you're not familiar with the Vanguard abilities on *Magic Online*, the [Vanguard FAQ](https://web.archive.org/web/20050503000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/magiconline/vanguard) has a complete explanation of what we're talking about, as well a chart showing all the avatars available and what abilities they grant.)
 
 **Elvish Champion – 7 cards, 15 life (from 8, 21)**  
-![](http://media.wizards.com/legacy/magic/images/mtgo_elvish_champion.jpg)During playtesting, we thought that the early game power of the Elvish Champion would be offset by the long term power of the other avatars. Unfortunately, the Vanguard format turned out to be fast enough that this wasn't the case, and Elvish Champion ended up dominating many tournaments. The new stats should bring it into line with the other avatars and give aggressive decks a place in the format.
+![](https://i.ormos.uk/c3/ce/c3ce69daadc9b8e2e878dbf33a87159bd78f617ea09abcd66674a6d18c5d9c3a.jpg)During playtesting, we thought that the early game power of the Elvish Champion would be offset by the long term power of the other avatars. Unfortunately, the Vanguard format turned out to be fast enough that this wasn't the case, and Elvish Champion ended up dominating many tournaments. The new stats should bring it into line with the other avatars and give aggressive decks a place in the format.
 
 **Seshiro the Anointed – 7 cards, 19 life (from 7, 25)**  
  There are a number of combo decks involving Seshiro that can kill quickly and consistently. With Elvish Champion's reign coming to an end, there was a risk that Seshiro would simply rise up and take its place. A lower life total will make games more interesting by giving these decks less time to assemble their pieces.
@@ -167,7 +167,7 @@ From the beginning of the Vanguard process, we knew that we needed to have the a
  Goblin Warchief suffered from the dilemma of a low life total combined with an ability that makes you want to neglect defense and simply attack. The extra staying power should make it better able to compete.
 
 **Ink-Eyes, Servant of Oni – 6 cards, 17 life (from 6, 13)**  
-![](http://media.wizards.com/legacy/magic/images/mtgo_ink_eyes.jpg)Ink-Eyes, despite being a foil to all of the combo decks, hasn't been seeing any play due to its rather low stats. The change will give it a couple more activations of the secondary ability and should breathe some life into the avatar.
+![](https://i.ormos.uk/90/d6/90d6e4504d867bc27ed67df549c610587486348339d49767fd2b33985fa50100.jpg)Ink-Eyes, despite being a foil to all of the combo decks, hasn't been seeing any play due to its rather low stats. The change will give it a couple more activations of the secondary ability and should breathe some life into the avatar.
 
 **Arcbound Overseer – 7 cards, 23 life (from 6, 23)**  
  This is an interesting avatar that hasn't seen much play due to the low hand size. An extra card should allow it to compete on more even footing.

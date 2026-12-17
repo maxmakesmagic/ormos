@@ -70,7 +70,7 @@ render_recovery:
 ---
 Ding-Dong, the witch is dead! One of the most hated Standard archetypes of all time has been kicked out of the format. 
 
-![Arcbound Ravager](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)
+![Arcbound Ravager](https://i.ormos.uk/6f/17/6f17a8af4fb4a5267995bce88a2f3f45ac085698761ffb664575e3b61545272d.jpg)
 
 Affinity decks have plagued the metagame ever since Darksteel expansion set added [Arcbound Ravager](https://web.archive.org/web/20050105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Ravager) and [Skullclamp](https://web.archive.org/web/20050105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) into the mix of artifact cards provided in Mirrodin. [Skullclamp](https://web.archive.org/web/20050105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) was soon banned, but this did little to alleviate Affinity's dominance. In fact, it may have actually hurt other decks more, while Affinity got itself a [Cranial Plating](https://web.archive.org/web/20050105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) around the same time that they lost the [Skullclamp](https://web.archive.org/web/20050105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp). Few decks - even those designed specifically to beat Affinity - could overcome "the draw" - anytime that deck got an above average start it was practically unstoppable.
 
@@ -147,7 +147,7 @@ Control decks were not nearly fast enough to compete with Affinity (not without 
 </div>
 </section>
 
-![Meloku the Clouded Mirror](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
+![Meloku the Clouded Mirror](https://i.ormos.uk/54/ee/54ee744c22e724fe42bf275099eb6ec62f2cc4259a4ae0c8e6205f31b81f4bbf.jpg)
 
 This deck can not deal well with a weenie rush, even after sideboarding, but there seem to be few, if any, weenie decks viable in today's metagame. Instead, this deck is very good at winning matches against other control decks and against combo strategies such as Tooth and Nail. [Vedalken Shackles](https://web.archive.org/web/20050105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) is a very powerful card that, once again, was too slow in the Affinity-driven metagame, but can truly flex its muscles now. The deck's win condition is [Meloku](https://web.archive.org/web/20050105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku) - one of the most powerful cards printed in Champions of Kamigawa. I expect to see this card show up a lot, both in Standard and Block formats. In fact, Mike Pustilnik even plays it in Extended, with a fair amount of success.
 

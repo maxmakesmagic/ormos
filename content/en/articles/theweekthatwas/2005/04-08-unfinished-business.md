@@ -101,7 +101,7 @@ Although Dan and Steve did pop up last year along with Joe “Mouth" Kambourakis
 
 Dan had not been seen again until he resurfaced at the Grand Prix in Boston. “I live five minutes away in Allston. I figured if I once could fly all over the world to get to **Magic** tournaments, I could still drive around the block to get to one."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/GPSTLOUIS00/images/champsportrait.JPG">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Team Antarctica from Grand Prix-St. Louis.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/bd/d3/bdd373cf6212ede0cb37aca16d333a8a8bfc750a3f5ae6b7e7f484eeede1b6db.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Team Antarctica from Grand Prix-St. Louis.</td>&#10;    </tr>&#10;  </tbody></table>
 
 This was not the start of a full-time return to the game, rather “a dipping of the toes" back into the proverbial shark-infested waters. It certainly supports the claim that nobody ever truly quits the game once it in their blood. In fact, Dan was surprised to find that **Magic** was a powerful force in his life even when he thought the Top 8 bracket was a thing of his past.
 
@@ -119,7 +119,7 @@ With the Pro Tour conveniently located on the East Coast, coupled with the new p
 
 “I have played two games and read Zvi's articles. That is about all I did for Boston, so hopefully it will work again," joked Dan with a Rodney Dangerfieldesque tug on his shirt collar. “Actually, Osyp's articles on Extended helped me the most for GP Boston. The one worldly tutor worked out very nicely, even though everyone just decided it sucked. **Kids should not try this at home**.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/GPAMS01/906.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Daniel OMS back in his college days (GP-Amsterdam '01).</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/2f/2d/2f2deb37295d8edf22421b5891134e1bdd3615f1e1beeb0531ba7efe5fadf42f.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Daniel OMS back in his college days (GP-Amsterdam '01).</td>&#10;    </tr>&#10;  </tbody></table>
 
 “I have peeked at the premier events on ***Magic** Online*, but they seem pretty random. I don't think the powerful decks will be hard to figure out. I know that I can't test enough to master some incredible secret deck anyway. I am sure there will be a simple deck I can figure out that I can play and won't screw up."
 
@@ -133,7 +133,7 @@ Now that **Magic** is on the back burner in his life (or perhaps “on the warmi
 
 “I think my biggest problem in the past was getting nervous under pressure. Now that I don't stress over winning and just enjoy playing, I take a more sane and logical approach. So it may seem illogical, but I think I play a better game now than I did during my so-called prime."
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/GPAMS01/834.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Dan believes he's better equipped to handle the pressure of Magic now.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/f3/db/f3db722d0eea5a17e27c9230cda66147a525d01cda07e40bfea02acc80e97d6c.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Dan believes he's better equipped to handle the pressure of Magic now.</td>&#10;    </tr>&#10;  </tbody></table>
 
 When pressed for an opinion on whether the old school or new school of **Magic** players fielded a tougher slate of competitors, Dan waffled. “It would be really hard for me to tell. I don't even have second-hand accounts of the new top pros. I think it was tougher to compete in the 1990's. . .there was less information available on the Internet."
 

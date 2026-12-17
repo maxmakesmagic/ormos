@@ -92,7 +92,7 @@ During the Swiss, there were various Genju of the Spires sightings as well as th
 
 Shuko serves the same function as a Nomad En-kor, but it can’t be taken down with creature kill. It allows the combo player to put out the equipment without having to dodge fire raining from the sky. Once the Daru Spiritualist is in play, nothing short of a Banishing or Edict effect can take him out easily and you can proceed to equip him over and over again until you have achieved the desired degree of infinite toughness. From there you are a hop, skip, and a Starlit Sanctum from theoretical victory. 
 
-<table><tbody><tr><td><img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/gpeind05/win.jpg"></td></tr>&#10;<tr><td>Roux isn't smiling here, but we're sure he did at one point.</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/33/80/338028f0791e4226574d2af5f71a3bab358e4bdc85b75f7d308bad41e8260e47.jpg"></td></tr>&#10;<tr><td>Roux isn't smiling here, but we're sure he did at one point.</td></tr></tbody></table>
 
 In the end, Kamiel’s *Betrayers*-inclusive build fell in the quarterfinals to Tobias Radloff’s by-the-books Reanimator build. Tobias was taken out by Rogier Maaten’s Affinity deck and Maaten advanced to face Sebastien Roux and his Psychatog deck. Tog decks have been doing well in Japan and popped up in other parts of the world as well. Roux guaranteed that this is a deck you will have to contend with for the remainder of the season when he emerged smiling wider than the Tog (well…not in his picture, but I am sure he was smiling widely at some point) when he won the 1011-person event.
 

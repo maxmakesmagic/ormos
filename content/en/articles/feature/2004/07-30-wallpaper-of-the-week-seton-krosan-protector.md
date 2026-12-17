@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Greg Staples's **[Seton, Krosan Protector](https://web.archive.org/web/20040730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%2C+Krosan+Protector)** from the *Odyssey* set. Enjoy!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_618_pic1_en.jpg)
+![](https://i.ormos.uk/7b/da/7bda5ec92fbe5006d68fe765df4ce1aef348eca6b03b5a101f199dc004e3678f.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SetonKrosanProtector_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SetonKrosanProtector_1024x768.jpg)  

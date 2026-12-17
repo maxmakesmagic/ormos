@@ -1009,7 +1009,7 @@ For those that aren't familiar with the format, teams will build three sets of s
 
 One of the unique elements of the team Pro Tours is all the different teams that come together and the stories behind them. Let's take a look at some of the interesting teams that are qualified for this tournament and set the stage for some of the stories that are likely to unfold during the live coverage (teams listed in alphabetical order).
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a848.jpg)**(3 x 1) -1 + 1 - Mike Long, Justin Schneider, Mike Krzwicki**  
+![](https://i.ormos.uk/33/a6/33a658dcffc0a3dd2d5b1fcbf3736fc64a66ab2a0e5752badca02f18c15b118d.jpg)**(3 x 1) -1 + 1 - Mike Long, Justin Schneider, Mike Krzwicki**  
  Mike Long surprised everyone by coming out of retirement to play in U.S. Nationals. Is he itching to play more **Magic**, and if so will he and his teammates show up in Seattle?
 
 **Absolute Samuels – Patrick Jansen, Demir Sejdiu, Daniel Steinsdorfer**  
@@ -1021,7 +1021,7 @@ One of the unique elements of the team Pro Tours is all the different teams that
 **Illuminati (Justin Gary, Zvi Mowshowitz, Alex Shvartsman)**  
  For various reasons each of us have taken time off **Magic** this year. As a result, *all* three of us need a very strong finish to qualify for the World Championship. Zvi, who now lives in Denver, returned to New York for a week of testing, so hopefully we will be ready to earn those Pro points this weekend.
 
-![](http://www.wizards.com/sideboard/images/ptbos03/a852.jpg)**Phoenix Foundation (Dirk Baberowski, Kai Budde, Marco Blume)**  
+![](https://i.ormos.uk/97/5b/975bd7a91c79dc54d178c9c860d710f278a8227093ac58b9388fb6478e05ee1c.jpg)**Phoenix Foundation (Dirk Baberowski, Kai Budde, Marco Blume)**  
  The best team in the format featuring the best player in the world has never disappointed. It has been an off year for Kai (though anyone else would certainly consider the same performance highly successful) . Will he use this tournament to climb back to the top?
 
 **Stalking Tiger Hidden Gibbon (Paul Jordan, Matt Urban, Josh Ravitz)**  
@@ -1529,7 +1529,7 @@ The field was predominantly control dominated, although the single deck posting 
 
 Richard Grace piloted his Ravager Affinity deck (which the New Zealanders have taken to calling Pocket Rockets) to a 5-0 record in the mirror match due to some under the radar tech of Relic Barrier in the sideboard, and pushed the artifact creatures through two GW Astral Slide decks to take the title for the second year running. He defeated Roger Miller in the final, who was playing GW slide, and was unfortunate to not draw a Forest until it was too late. This will be Roger's 3rd World Championships, and Roger is one of New Zealand's most respected players, as well as one of the most experienced. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds03/955.jpg"><br><i>Cole Swannack, Worlds ‘03</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/59/b6/59b6eec41d83078d0b8bdd3a4aa13409ac43107b222201d217e9f419d5a5d94d.jpg"><br><i>Cole Swannack, Worlds ‘03</i></td></tr></tbody></table>
 
 Joining these two at the World Championships will be James White, who piloted a similar version of Ravager Affinity to a 3rd place finish (James was also running the Relic Barriers in the sideboard). James had tested with Grace prior to the tournament, and was largely responsible for unleashing Relic Barrier on the tournament. He decided to run more land in place of the Tooth of Chiss-Goria, anticipating a larger goblins field, but in a tragic piece of irony, he was beaten by Grace predominantly on the strength of a triple Arcbound Worker / Tooth of Chiss-Goria start, which was too much for the Frogmites to push through.
 

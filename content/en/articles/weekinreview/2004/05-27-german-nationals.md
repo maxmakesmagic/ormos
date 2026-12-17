@@ -92,7 +92,7 @@ This weekend players were introduced to the joys of Sunburst as they got to comp
 
 Players are already often encouraged to use off-color lands in order to take advantage of the six common artifact lands available between *Mirrodin* and *Darksteel*. They will now be further rewarded with Sunburst. Brian-David Marshall has already talked up the virtues of [Pentad Prism](https://web.archive.org/web/20040527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentad+Prism) in [his article](https://web.archive.org/web/20040527000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd125) – a card that will let you “Ritual” out a five casting cost creature on turn 3 while possibly fixing your mana in the process, it is just one of many ways in which the Limited format will change now. Unfortunately for me, I had to work this weekend and could not play in the Pre-Release myself, so I do not want to attempt discussing strategy prior to gaining actual experience, but even with this limited amount of information *Fifth Dawn* has succeeded in reinvigorating my interest in booster draft, so I should have something more to say on the subject soon enough.
 
-![Vedalken Shackles](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Shackles)
+![Vedalken Shackles](https://i.ormos.uk/15/2d/152d7deb831e8f898ca77ff4b48fb580eef3fab838df692f6b63f2d3302bbcf0.jpg)
 
 In constructed, my favorite card so far is [Vedalken Shackles](https://web.archive.org/web/20040527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles). I do not claim it to be the best card in the set, but it is certainly playable in constructed. Blue control decks have been out of style for a while now – having lost essential cards like [Counterspell](https://web.archive.org/web/20040527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell), but this new re-usable [Control Magic](https://web.archive.org/web/20040527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Control+Magic) will surely encourage players to try out this strategy again. Of course, this single card will not allow mono-blue control to compete with powerhouses such as Affinity and Tooth and Nail. On the other hand, any time the archetype is actually viable, this card should likely make the cut.
 
@@ -667,7 +667,7 @@ New Question:
 
 Please do not e-mail me the answer. It will be posted in next week's column.
 
-### ![Vernal Bloom](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vernal+Bloom)
+### ![Vernal Bloom](https://i.ormos.uk/7e/78/7e78fc5b26edff7895534001c88228d0219b0f43f1d9076af09808e1c1580c56.jpg)
 
 Play Of The Week
 

@@ -177,7 +177,7 @@ All of these limitations are there but worse with the uncommon taplands from *Ch
 
 *Mirrodin's Core*
 
-![Mirrodin's Core](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
+![Mirrodin's Core](https://i.ormos.uk/ce/1d/ce1d6f28a29d08d98aa92ac2b4ce3acd253d8335b791d356aa72e429afcc13e4.jpg)
 
 The problem with *Mirrodin's Core* is that it requires a turn investment to get any colored mana out of it. This is similar to the investment involved with the taplands, except that now you can use colorless mana the turn the Core hits the table. The “tap for colorless” option is a nice boon, but it doesn't help out with the [Kird Ape](https://web.archive.org/web/20060102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) example above. Cards like [Power Conduit](https://web.archive.org/web/20060102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit) can make [Mirrodin's Core](https://web.archive.org/web/20060102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core) mimic a true multicolor land like [City of Brass](https://web.archive.org/web/20060102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass) if the game goes long enough, but for the most part you would be better off with the City instead. Remember [what Zvi said](/en/articles/theplaysthething/2005/08-10-life-is-it-good): Your life is a valuable resource in **Magic**, one the painlands and lands like [City of Brass](https://web.archive.org/web/20060102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass) allow you to trade for mana consistency. [Mirrodin's Core](https://web.archive.org/web/20060102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core) isn't a bad card to add for a little mana consistency, but it works best in addition to good multi-lands rather than instead of them.
 
@@ -211,7 +211,7 @@ The downside of this strategy is that it takes time. If you are passionate about
 
 *Ban*
 
-![Look at me, I'm the DCI](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Look+at+me%2C+I%27m+the+DCI)
+![Look at me, I'm the DCI](https://i.ormos.uk/0b/8b/0b8baeb525dcfd37e146194041300e81cfecf57200fcb729af764bbe8470c9f7.jpg)
 
 Another strategy I've seen very successful in playgroups is the banning of cards the group deems un-fun. It seems perfectly acceptable to extend this idea and decide that if most of the group can't afford *9th Edition's* painlands then no one is allowed to use them. Now everyone is experiencing the same mana-frustrations and the same pull towards monocolored and Green decks. This works for online Clans, too, if they hold Clan-only events. The downside is the risk of alienating some members who actually own some painlands or who otherwise don't agree with the ban list. Other than that, feel free to ban whatever your group agrees to ban. Giving everyone the same starting point is what **Magic** is all about.
 

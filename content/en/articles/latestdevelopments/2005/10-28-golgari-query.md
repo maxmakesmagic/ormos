@@ -358,7 +358,7 @@ That's the tale of dredge. It was a tough nut to crack, but we managed to preser
 
 Keeping with my short-lived tradition, here are development comments from some of the cards in the Golgari Guild (not just dredge cards)
 
-<figure class="card-frame"><a><img alt="Life From the Loam" src="http://www.wizards.com/global/images/magic/general/Life_From_the_Loam.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Life From the Loam" src="https://i.ormos.uk/64/b2/64b264d8c6570e73ee043c06bcc274fd2f699bbd26373c6c842ea97ed62ee81e.jpg"></a></figure>
 
 **Life from the Loam** (originally called “Piff”) was an uncommon that eventually shifted to rare. One interesting tidbit about the card was that we actually made it worse by lowering its dredge number!
 

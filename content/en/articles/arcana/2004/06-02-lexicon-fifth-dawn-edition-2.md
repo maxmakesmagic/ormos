@@ -63,7 +63,7 @@ render_recovery: []
 ---
 The goal of [The Lexicon](https://web.archive.org/web/20040602000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=thelexicon) is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "[Tyrranax](https://web.archive.org/web/20040602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tyrranax)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Fifth Dawn* cards. 
 
-![Loxodon Anchorite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Anchorite)
+![Loxodon Anchorite](https://i.ormos.uk/91/19/911957f9a06181ee8e56d80488f920682d88e8ffc8460b3dc7cabd8dae087cca.jpg)
 
 **an·cho·rite**  
 *noun*
@@ -85,14 +85,14 @@ The goal of [The Lexicon](https://web.archive.org/web/20040602000000/http://arch
 1.  A person who likes to join groups.
 2.  A cabinetmaker whose work involves making things by joining pieces of wood.
 
-![Opaline Bracers](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opaline+Bracers)
+![Opaline Bracers](https://i.ormos.uk/c5/c5/c5c5c5192b4459284b1c1017ab321e3557d2f7a2a3a996ce67505ef58b126772.jpg)
 
 **o·pal·ine**  
 *adjective*
 
 1.  Of, pertaining to, or like, opal in appearance; having changeable colors like those of the opal.
 
-![Vedalken Orrery](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Orrery)
+![Vedalken Orrery](https://i.ormos.uk/e6/91/e6914d9fc0a6bf4cc4fa8a6bb91432f0bc49eb91039683d4be703c0e0b3f31ef.jpg)
 
 **or·re·ry**  
 *noun*

@@ -63,12 +63,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Carl Critchlow's 10/10 artifact creature, **[Leveler](https://web.archive.org/web/20050429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler)** from *Mirrodin*. Enjoy. Tune in next week for the first *Saviors of Kamigawa* wallpaper!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_810_pic1_en.jpg)
+![](https://i.ormos.uk/ea/d1/ead10061abbf3cd1870d66a611fe36054189ac92f6d779229195ffaa4faf2c91.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Leveler_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Leveler_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Leveler_800x600.jpg)
 
-![Leveler](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leveler)
+![Leveler](https://i.ormos.uk/e7/c8/e7c89c55aaaf2615e33cda2266c47ed6cad04ba06747d7a7c695ea6f42343c06.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20050429000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

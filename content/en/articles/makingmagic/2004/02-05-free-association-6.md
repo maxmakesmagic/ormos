@@ -61,7 +61,7 @@ archive_source:
   sha256: a0736e27c90dce4d97a3c0fcb9bdd44e31ea33ab6acc12ebf5a8843b50a44a4d
 render_recovery: []
 ---
-![Chaos Orb](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chaos+Orb)
+![Chaos Orb](https://i.ormos.uk/01/47/01479a1b63732763305f91a728ea0e707439d62b6430698d83d823b1a8b11c2f.jpg)
 
 Not only have I been playing **Magic** since Alpha, I've been judging for almost as long. What card historically was the biggest pain to judge? [Chaos Orb](https://web.archive.org/web/20040205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Orb). Here are some actual rulings I had to make:
 

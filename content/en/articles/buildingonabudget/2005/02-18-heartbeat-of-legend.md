@@ -85,7 +85,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-![Mana Flare](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Flare)
+![Mana Flare](https://i.ormos.uk/35/b0/35b045392cd7c719e86a5029ec0c3c9bcea9b2b3671c5caa72fdb2d535554aa1.jpg)
 
 Back when we started playing **Magic**, we all had our favorite pet cards that we tried to do cool things with. The very first deck that I put real effort into revolved around one such card. For me, that card was [Mana Flare](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare). Ah, beautiful, bountiful mana. The [Mana Flare](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Flare) provided me with an awesome way to abuse platinum hits like [Fungal Bloom](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungal+Bloom) and [Stream of Life](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stream+of+Life)…
 
@@ -152,7 +152,7 @@ I wanted to focus on green-white for this deck since the creatures are all prett
 </div>
 </section>
 
-![Time of Need](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+of+Need)
+![Time of Need](https://i.ormos.uk/c3/1d/c31d83b3d3997707711eaedef9002705c2b17a69e458e5d1de967faf6d8ec02a.jpg)
 
 As you can see, this deck has a lot of legendary power going for it. To help with drawing duplicate legends and lower the overall cost of the deck, [Time of Need](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) lets us play fewer copies of the key cads and get away with it. It also acts as a shuffler in addition to [Sakura-Tribe Elder](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) for seeing new cards with the Divining Top. The Top is your main means of finding the Heartbeat faster, but the strange reality is that you can actually hold out pretty well even without it. You can get a draw with [Time of Need](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) and [Sakura-Tribe Elder](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), allowing a block + acceleration on turn 2, while you go [Time of Need](https://web.archive.org/web/20050218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need) up the North Tree on turn 3 and proceed to clog up the ground on turn 4. Against most decks, the North Tree will be enough to put a kink in their plans until you can cast a Jugan or better. Needless to say, once you stabilize it only goes downhill for your ill-fated opponents.
 

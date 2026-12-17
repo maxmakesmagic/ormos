@@ -100,7 +100,7 @@ While the rest of the week you'll be seeing people celebrating the Myr, I'm goin
 
 So without getting into why, while other writers talk about the Myr, I'll talk about how we can ignore something key that Wizards of the Coast wants us to do when we play **Magic**: play by the rules.
 
-![Hermit Druid](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hermit+Druid)
+![Hermit Druid](https://i.ormos.uk/74/84/74843cc40b2b926fe85676d9b542aae18e6b0165b5a4cb5039a61ab60f81709e.jpg)
 
 One of the cardinal ideas in building decks that are good is figuring out ways to get away with something. The [Angry Hermit II deck](https://web.archive.org/web/20040609000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/pthou02/combo) from Pro Tour Houston ‘02 (called “Angry Ghoul in that article) a few years back provides a great example. [Hermit Druid](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hermit+Druid) is *supposed* to find you a basic land. If you use it for that, it does a great job at a great price. He only costs 2 mana, and for a single Green mana you can start getting card advantage by finding basic land. But, if you never run a single basic land, for a Green mana you get your entire library in the graveyard. For a single Black mana, you can [Reanimate](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate) a [Sutured Ghoul](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sutured+Ghoul) after your library is in the graveyard. And that [Sutured Ghoul](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sutured+Ghoul) can be about 100/100 once you have it eat all of the huge creatures that cost about a thousand mana to cost. But, you never **did** intend to cast them anyway.
 
@@ -110,7 +110,7 @@ We've already had cards break the rules in the past. [Stasis](https://web.archiv
 
 ### Stasis and Friends!
 
-![Stasis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stasis)
+![Stasis](https://i.ormos.uk/2e/0c/2e0c0969e3016f54d41e9115852a052845d0ab685c283d2cd5d45b1a16b6b629.jpg)
 
 We have to mention [Stasis](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis). We have to. We have to.
 
@@ -155,7 +155,7 @@ Wizards has been giving us all manner of good effects and costs to cards through
 
 *Fading*
 
-![Blastoderm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blastoderm)
+![Blastoderm](https://i.ormos.uk/0a/37/0a375641b71d42f2fb82ca97edefcaf902083f523378ce3f199dbc2921403867.jpg)
 
 Let's think big. [Blastoderm](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm) big. With [Eon Hub](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eon+Hub) out, [Blastoderm](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm) won't fade. Four mana for a 5/5 untargettable Beast seems like a pretty good deal to me. Many of the other cards, while less exciting, are also powered up. [Rejuvenation Chamber](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rejuvenation+Chamber) turns into 2 life every turn. [Tangle Wire](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire) all but nullifies a bunch of permanents on both sides.
 

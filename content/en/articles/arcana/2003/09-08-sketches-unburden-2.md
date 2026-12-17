@@ -84,4 +84,4 @@ Here is a large version of the final piece. The Cabal cleric is now fully recogn
 
 Finally, here is the card as you can see it in booster packs.
 
-![Unburden](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unburden)
+![Unburden](https://i.ormos.uk/49/be/49be50438afba5b7648ff96783e834fbe88c66a916e0f2573ba50b27d0e34a04.jpg)

@@ -54,7 +54,7 @@ render_recovery: []
 ---
 *Last Updated 7/14/2000*
 
-**![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/204.JPG)Birthdate:** October 28, 1979  
+**![](https://i.ormos.uk/20/bb/20bb63c15d3b652df482c5195afe2e39576d1e3d19bbcd2456c1980408475bec.jpg)Birthdate:** October 28, 1979  
 **Birthplace:** Cologne, Germany  
 **Residence:** Cologne, Germany  
 **Languages:** English, German  

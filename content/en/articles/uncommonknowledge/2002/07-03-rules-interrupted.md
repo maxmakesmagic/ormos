@@ -141,7 +141,7 @@ On the other hand, two nearly useless cards received a major boost by the change
 
 ### Red and Blue Elemental Blast
 
-![Red Elemental Blast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Red+Elemental+Blast)
+![Red Elemental Blast](https://i.ormos.uk/cf/7a/cf7af550165888d8c7a2a4366c096ebac29bf1516fb5acb287a8368fd5ddfaa7.jpg)
 
 ![Blue Elemental Blast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blue+Elemental+Blast)
 

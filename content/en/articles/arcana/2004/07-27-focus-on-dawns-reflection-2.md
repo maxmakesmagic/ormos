@@ -61,7 +61,7 @@ archive_source:
   sha256: ebac239988f3e2cdab4fb8107660f855bc46356fa66dbdd8bfe973f9dd7f90d0
 render_recovery: []
 ---
-![Dawn's Reflection](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dawn%27s+Reflection)
+![Dawn's Reflection](https://i.ormos.uk/94/07/9407edc869151b0fdd0c8099ddd923665ce175d862bb038a6a96c37f5c3b1f84.jpg)
 
 [Dawn's Reflection](https://web.archive.org/web/20040727000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn%27s+Reflection) is a green enchant land spell in *Fifth Dawn* that greatly increases a land's mana output and gives it the ability to make all five colors of mana.
 

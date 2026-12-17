@@ -86,7 +86,7 @@ We've [seen before](/en/articles/arcana/2004/09-30-mark-rosewaters-design-notes)
 
 In this scan you can see that he titled the card "Helm of Possession" in his notes; it was to become a splashy "marquee" card for *Tempest*. Instead the name Helm of Possession, and the concept of a powerful helm belonging to Volrath, became attached to this creature-stealing artifact:
 
-<figure class="card-frame"><a><img alt="Helm of Possession" src="http://www.wizards.com/global/images/magic/general/Helm_of_Possession.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Helm of Possession" src="https://i.ormos.uk/92/bd/92bdd584c6758c92ef5e4780d6e8d8661319418ca4b791a499477310ae90e1c8.jpg"></a></figure>
 
 The basic turn-stealing mechanic eventually wound up on Mindslaver. Interestingly, as you can see from its art, Mindslaver was still concepted as a mind-control helmet.
 

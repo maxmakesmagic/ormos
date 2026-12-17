@@ -61,7 +61,7 @@ archive_source:
   sha256: 1cc846c6323d5428354be028f034ff9291d9ae530c427b4403695ff7acb04c75
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/8a.jpg)*Alessio Angeli of Team Vintara) vs. Team Trash AAA's Jakub Slemr*
+![](https://i.ormos.uk/e4/b3/e4b392ae688c74c4f58e7ab86a76eab60eb1a3ea1f7c691fbcae56bd6a1943a9.jpg)*Alessio Angeli of Team Vintara) vs. Team Trash AAA's Jakub Slemr*
 
 ### Trash AAA:
 

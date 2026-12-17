@@ -61,7 +61,7 @@ archive_source:
   sha256: 88e5519afee75c9d994ad9fe0f4b39397a5f25810ab5036789f3dcc336e09b73
 render_recovery: []
 ---
-![Ignorant Bliss](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ignorant+Bliss)
+![Ignorant Bliss](https://i.ormos.uk/38/b5/38b5398a7c3ed9005e33272bf2575d4784652eb94f86c7f98e5b8930882d7131.jpg)
 
 The *Dissension* spell **[Ignorant Bliss](https://web.archive.org/web/20060802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ignorant+Bliss)** was [designed](/en/articles/makingmagic/2006/04-24-in-the-cards) as a hellbent enabler, with the twist that it actually fills up your hand after its effect goes off. It doesn’t give a lot of impact even in a hellbent deck, but small and narrow effects like this can often make narrow cards worth playing if the cantrip “draw a card” effect is added.
 

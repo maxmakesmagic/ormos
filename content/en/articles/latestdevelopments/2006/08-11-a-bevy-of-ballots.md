@@ -99,7 +99,7 @@ This article will cover my votes for the 2006 class of the Magic Pro Tour Hall o
 
 Gary has four PT Top 8s, just one short of the hallowed number five, including a win with Potato Nation. He is third in lifetime winnings and fifth in pro points out of the eligible candidates, meaning he'll wind up somewhere in the top five in a lot of people's statistical analyses. But that's only one small piece of who Gary Wise is as a **Magic** player.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/pthou02/396.jpg"></td></tr>&#10;<tr><td>Bob Maher, Jr.</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/8b/6a/8b6adb5e26993e92eac412831d29551d75f0bfe11cbbfbcf46e5a1b3c4dae4a6.jpg"></td></tr>&#10;<tr><td>Bob Maher, Jr.</td></tr></tbody></table>
 
 To Gary, the Pro Tour was less about cards, decks, and money and more about the people, places, and goings-on. He championed the Pro Tour lifestyle with his “Wise Words” column long before we as a company ever started focusing on it. Additionally, he was a fun guy, a great spokesman, and a real showman in front of the cameras. In other words, exactly what the Pro Tour needs more of.
 
@@ -163,7 +163,7 @@ Humpherys has the magic five Top 8s, a PT win with Your Move Games in Washington
 
 Justin Gary hits many of the key milestones as well—over 100K in winnings, over 200 points, a Pro Tour win (Houston), and a median finish in the money. He has only three Top 8s, but was so consistent for so long that he earned his way onto my list. 
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds02/a729.jpg"></td></tr>&#10;<tr><td>Raphael Levy</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/36/99/36995a81aa138fb2a60772327e84c836b7c9e56579e7fef3f66b6395e7179020.jpg"></td></tr>&#10;<tr><td>Raphael Levy</td></tr></tbody></table>
 
 The weird one is Levy. Levy ended up with the astronomical numbers he has almost purely by “grinding.” He has only two Top 8s, none in the last five years. He has never played in an Invitational and was nearly cut from the batch of Pro Player cards that appear in tournament packs and theme decks. But his consistency is record-breaking. He has played in every Pro Tour since Worlds '98! That in itself is astonishing. And he has performed admirably, with a median finish better than everyone else I'm voting for except for Humpherys.
 
@@ -181,7 +181,7 @@ The second year of the Magic Hall of Fame brings with it a new crop of candidate
 
 Voting for the Hall of Fame candidates is a privilege that I take very seriously. Last year I voted for Jon Finkel, Mike Long, Tommi Hovi, Alan Comer, and Scott Johns. Then I voted for Scott again during the player section of the ballot. Fortunately, this year the voting has been reorganized so I will only need to vote for Scott once.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/PTNY0001/Images/780.jpg"></td></tr>&#10;<tr><td>Scott Johns, Gary Wise, and Mike Turian at PT NY 2000</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/87/24/87249a6790c559d74fdae98b3530e2db85aa6222e22b44649a1525391645ae7f.jpg"></td></tr>&#10;<tr><td>Scott Johns, Gary Wise, and Mike Turian at PT NY 2000</td></tr></tbody></table>
 
 My first vote goes to Scott Johns. When Gary Wise told me that Scott would be our teammate for Pro Tour--New York I doubted Gary's judgment. Sure, Scott had been good “back in the day,” but I was concerned that he wouldn't be able to recapture the skills that took him to three Top 8s in the inaugural season of the Pro Tour. Fortunately for me, it was the right time for Scott to be the man.
 
@@ -234,7 +234,7 @@ My last slot was the tough one. Coming into this, I'd pretty much known those fi
 
 For me, I put a lot of value on Pro Tour Top 8s earned as well as total number of Pro Points earned. I also value people who have had long careers, so total number of Pro Tours is meaningful as well. Outside contributions also should be considered (I did vote for Pikula last year, after all), but they mean much less to me overall than how you did once you sat down at the table.
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/worlds03/a536.jpg"></td></tr>&#10;<tr><td>David Humpherys</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/76/b3/76b3f1ef48dcc5b546b27234630e17b1054dac52249ab5c30bfd99add4fd9515.jpg"></td></tr>&#10;<tr><td>David Humpherys</td></tr></tbody></table>
 
 **David Humpherys** - A crushing 48 Pro Tour appearances with 5 Top 8s and the most Pro Points of any person on this year's ballot. An easy choice.
 
@@ -272,7 +272,7 @@ A number of players have made the commitment to raise their level of play as hig
 
 **Rob Dougherty**
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpmil02/979.jpg"></td></tr>&#10;<tr><td>Rob Dougherty</td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/6a/70/6a70c16747a9d76e059851d94af6cabe60d4619ea8941677b32cc00473165624.jpg"></td></tr>&#10;<tr><td>Rob Dougherty</td></tr></tbody></table>
 
 I enjoyed listening to what he had to say about the events at hand, and **Magic** game play. Attending 38 Pro Tours, making 5 Top 8s, and achieving over twice the needed points to qualify are certainly a very firm foundation for Hall of Fame membership. His involvement in his local **Magic** community through Your Move Games is a big plus.
 

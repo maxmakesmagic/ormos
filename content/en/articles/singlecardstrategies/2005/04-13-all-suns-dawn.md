@@ -1013,7 +1013,7 @@ Essentially, Pile A is the stronger pile, card for card. Pile B, on the other ha
 
 ### The small “semi-cheats”
 
- ![Fire/Ice](http://www.wizards.com/global/images/magic/general/FireIce.jpg) 
+ ![Fire/Ice](https://i.ormos.uk/6f/66/6f6669b8c22e590527016a4f33cf1b129b979a8d234cbd0a074c29dc6577556e.jpg) 
 
 There are definitely ways to “cheat” with All Suns' Dawn. Split cards are one of the best. Burn cards can always be active, whether they are taking out your opponent's creatures or they are just going to the head. Magma Jet and the Fire side of Fire/Ice are great burn spells, but you can bring both back with an All Suns' Dawn since you can count on the Ice part of Fire/Ice to be a blue card.
 

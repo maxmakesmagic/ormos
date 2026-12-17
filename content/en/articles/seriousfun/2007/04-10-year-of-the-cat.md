@@ -127,7 +127,7 @@ All right, all right! And the truth is that Seht's Tiger is a *very good* card (
 
 So let's talk about the things that Seht's Tiger *can* do!
 
-*   ![Greater Gargadon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Gargadon)
+*   ![Greater Gargadon](https://i.ormos.uk/d0/2d/d02d00adfda35d7438e81509645b0e8c5003e4a3ba9c12a8c4aa87c4caddf514.jpg)
 
     *It can save you from a fatal alpha strike*. Because when you have protection from a color, all sources of damage from that color are reduced to zero! Nothing! Nada! They do zip to you! So if someone’s attacking with his horde of Thallids and Saprolings, give yourself protection from green and you’re utterly safe!
 *   *It can put you in the catbird’s seat (heh) when choosing to block*. “Ah ha,” says Mister Ugly Opponent. “I’m going to be mean and send my huge 9/7 [Greater Gargadon](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) at you, along with this handy pair of 2/2s! You only have one creature out, and you *have* to block my 9/7 or you will die, and… What? There’s a 3/3 there now to block one of my 2/2s? And since you now have protection from red, you can afford to let my Gargadon through to your face? And that means you can block my other 2/2 with your remaining guy, meaning that… Yeah, my offense just got obliterated. Dang!”
@@ -220,7 +220,7 @@ You could put in a [Wrath of God](https://web.archive.org/web/20070410000000/htt
 
 Normally, the problem with this sort of deck is that while you're on the offense, you're going to be taking it in the shorts back home. There's no one left to block! But with Seht's Tiger, you now have a way of blunting those nasty attacks when people *think* you're vulnerable... 
 
-![Dawn Elemental](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dawn+Elemental)
+![Dawn Elemental](https://i.ormos.uk/85/52/8552cafd871ac2cb6e965090c97760479fe1692d0daf8febbaf2737d7d1482dc.jpg)
 
 (Throw in [Dawn Elemental](https://web.archive.org/web/20070410000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawn+Elemental), which isn't quite kittytastic, but is fun, for extra-good times.)
 

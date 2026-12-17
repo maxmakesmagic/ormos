@@ -213,7 +213,7 @@ Some players think of the *Weatherlight* set as being the first appearance of th
 
 #### Grand Arbiter Augustin IV
 
-*Dissension* rare. This card, which is getting a lot of attention as is, went through several incarnations during its design. The original version reduced blue and white spells by one colorless mana each, like the current version, but increased green, red, and/or black spells by one each. So, if you wanted to point a Darigaaz's Charm at this guy, you had to spend ![3 Mana](https://magic.wizards.com/images/Symbols/Symbol_3_mana.gif)![Black Mana](https://magic.wizards.com/images/Symbols/black_mana.gif)![Red Mana](https://magic.wizards.com/images/Symbols/red_mana.gif)![Green Mana](https://magic.wizards.com/images/Symbols/green_mana.gif). Ouch! 
+*Dissension* rare. This card, which is getting a lot of attention as is, went through several incarnations during its design. The original version reduced blue and white spells by one colorless mana each, like the current version, but increased green, red, and/or black spells by one each. So, if you wanted to point a Darigaaz's Charm at this guy, you had to spend ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif). Ouch! 
 
 **Card of the Day - mercredi 3 mai 2006** 
 

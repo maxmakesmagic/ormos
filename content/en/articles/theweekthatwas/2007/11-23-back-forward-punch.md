@@ -91,7 +91,7 @@ render_recovery: []
 
 Last week we talked with Pickles pilot Paul Cheon about his victory in Krakow and virtual ascent to Level 6 mage. What fascinated me about Cheon's success story is that as recently as 2005, Paul was still grinding it out on the PTQ level. Shockingly, the same is also true of Resident Genius and recent resident of Level 6 in the Pro Players Club Guillaume Wafo-Tapa.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/F_Wafo-Tapa.jpg)*Few players shape the current control metagame as much as Guillaume Wafo-Tapa.*While Guillaume first played on the Pro Tour in Barcelona during the 2001 season, he never posted the results to stay there until his Top 16 finish in Hawaii to start off the 2006 season. Since then he has posted a Pro Tour victory, three additional Top 16 finishes on the Pro Tour, multiple Grand Prix Top 8s, and the title Resident Genius for his format-defining control decks.
+![](https://i.ormos.uk/83/94/8394db53f5676b1942f5586b116dbf81d8ee2fae89f4fc7e17c5e32ea196bebf.jpg)*Few players shape the current control metagame as much as Guillaume Wafo-Tapa.*While Guillaume first played on the Pro Tour in Barcelona during the 2001 season, he never posted the results to stay there until his Top 16 finish in Hawaii to start off the 2006 season. Since then he has posted a Pro Tour victory, three additional Top 16 finishes on the Pro Tour, multiple Grand Prix Top 8s, and the title Resident Genius for his format-defining control decks.
 
 Guillaume thrust himself into the Player of the Year conversation when he made a Top 8 run in Valencia with Heartbeat. He just missed but did manage to post his third Top 16 finish in the last two seasons.
 
@@ -137,7 +137,7 @@ If there were one thing Guillaume could go back and change about the deck, it wo
 
 "I don't know why [Willbender](https://web.archive.org/web/20071123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender) was there, it was supposed to be good against [Detritivore](https://web.archive.org/web/20071123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detritivore) but [Detritivore](https://web.archive.org/web/20071123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detritivore) isn't that good against the deck."
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/F_Trophy_Wafo-Tapa.jpg)*Will Guillaume's next creation be good enough to earn him another trophy? Tune in to Worlds and find out.*One card that surprised him from his board was the six-mana flier that is usually not seen without Teachings in the graveyard. "I didn't think the \[[Draining Whelk](https://web.archive.org/web/20071123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Draining%2BWhelk)\] Whelks would be any good but they turned out pretty awesome. I guess mostly because nobody expected them and the metagame included lots of slow decks without much countermagic: Relic, Red Snow, Mana Ramp, and Mannequin. [Jace Beleren](https://web.archive.org/web/20071123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) was really good too against any kind of control deck."
+![](https://i.ormos.uk/96/d0/96d04d96da5ce7649279d4d3865d7d30bd07941e9eda6b7515ea66dd872a26c0.jpg)*Will Guillaume's next creation be good enough to earn him another trophy? Tune in to Worlds and find out.*One card that surprised him from his board was the six-mana flier that is usually not seen without Teachings in the graveyard. "I didn't think the \[[Draining Whelk](https://web.archive.org/web/20071123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Draining%2BWhelk)\] Whelks would be any good but they turned out pretty awesome. I guess mostly because nobody expected them and the metagame included lots of slow decks without much countermagic: Relic, Red Snow, Mana Ramp, and Mannequin. [Jace Beleren](https://web.archive.org/web/20071123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) was really good too against any kind of control deck."
 
 I wondered if Guillaume ever built any aggro decks and he surprised me by admitting he did, but then he explained that it was not in the way I had intended the question: "Building aggro decks is the first step to establishing a gauntlet. And though I never play any in tournaments, I play aggro decks a lot during playtesting."
 
@@ -169,7 +169,7 @@ Coming into Valencia, Tomoharu Saito had not only the lead in the Player of the 
 
 With such a small field and so few card-carrying Pro Players Club members in attendance, Saito had to have been disappointed with his result although with a race this tight the one point could easily be the difference between first and second place. While other players have commented that there is little difference between achieving Level 6 and winning Player of the Year, the title holds special meaning for Saito, who has had teammates win the title for two years running. Ironically he is looking forward to the perk of an Invitational berth to make up for the one he passed on this year.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/SF2_Saito.jpg)*Saito has picked up at least one point at each tournament since Valencia.***Bangkok – 2 Points**
+![](https://i.ormos.uk/e3/65/e365d9612fe90a52ca6c010b20b921102496befdfca277edfd5af17f82494f7b.jpg)*Saito has picked up at least one point at each tournament since Valencia.***Bangkok – 2 Points**
 
 It was in Grand Prix–Amsterdam that Shuhei Nakamura explained the importance of getting at least one or two points out of every GP in order to reach Level 6—a formula that Saito has followed to continually stay just beyond the reach of his pursuers. Saito was fighting an uphill battle throughout Day Two after picking up two losses on Day One. Had he won his thirteenth round against Japanese great Itaru Ishida, he still would not have made the Top 8 but could have secured a Top 16 finish. As it was he just missed the cut to three Pro Points by less than a percentage point in the tiebreakers column.
 
@@ -187,7 +187,7 @@ That brings Saito's total to 10 points from Valencia to the lead-in to Daytona. 
 
 Shingou Kurihara came to the tournament as a PoY dark horse. When he dropped from the tournament after a handful of rounds without any wins, I know I crossed him off my race sheet for the season. He was playing Saito's Orange Stompy deck, which despite the poor finishes by both him and Saito did manage to put Shuhei Nakamura into the Top 8.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/QF_Kurihara.jpg)*Nine points at two Grand Prix have vaulted Kurihara up the charts.***Brisbane – 3 Points**
+![](https://i.ormos.uk/24/ba/24ba01e16328f020a9806c76abd7082db324ecbc858fc6b2dd7f092d3dd11410.jpg)*Nine points at two Grand Prix have vaulted Kurihara up the charts.***Brisbane – 3 Points**
 
 0.8059 was the tiebreaker difference for Shingou between three points for ninth place and a Top 8 berth with a shot at the PoY lead. The winner of that calculation was Shawn Rayson, who went on to make the finals of this event before falling to Anatoli Lightfoot.
 
@@ -207,7 +207,7 @@ Saving his energy for Limited, no doubt...
 
 ### Kenji Tsumura
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/R8_Tsumura.jpg)*Is there enough gas left in Kenji's tank for another PoY run?***Valencia – 3 Points**
+![](https://i.ormos.uk/21/cd/21cd042a25a3d1578e17278ea3fc9f057211ba97bc5944b1762c71fcd8f3a8fb.jpg)*Is there enough gas left in Kenji's tank for another PoY run?***Valencia – 3 Points**
 
 With both Saito and Kurihara mangled in an orange heap early on in Day One, Kenji Tsumura found himself with an opportunity to make up ground if he won his last match on Day One. Kenji had chosen to fight with No Stick. While he seemed to have Game 1 advantage in most matchups, whenever an opponent reached for their sideboard he found himself with his back against the wall. In Round 9 against Tsuyoshi Ikeda, a Game 3/turn one [Pithing Needle](https://web.archive.org/web/20071123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pithing+Needle) naming [Isochron Scepter](https://web.archive.org/web/20071123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) left Kenji keeping pace with Saito but unable to close on the leader.
 
@@ -251,7 +251,7 @@ This was the third time I can recall a similar concession between friends in a h
 
 Olivier had a quiet tournament in Spain and a quick scan of the coverage page does not show his name appearing at all. Olivier was looking forward to playing in Brisbane the next week and had also passed up on an Invitational spot go there, although in this case it was a pass-down slot and Olivier had already booked his trip for Australia.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/R9_Olivier.jpg)*Olivier's last five weeks have been quite eventful.***Brisbane – Disqualified**
+![](https://i.ormos.uk/f9/6c/f96cd1ad0ef0ee9a8d124b9f83a89e4c0ca069ea06ffe5d8a3971c3c03f2ff32.jpg)*Olivier's last five weeks have been quite eventful.***Brisbane – Disqualified**
 
 If Saito was disappointed with his Brisbane finish, I am hard pressed to find a word to describe Olivier's assessment of his own visit to Australia instead of playing in the Invitational. After starting the tournament off with a 7-0 record, the controversial French superstar was disqualified from the tournament for an incident involving an opponent's sunglasses and not being truthful with a judge. I will just leave you with Olivier's words of advice from the coverage in Brisbane...
 
@@ -271,7 +271,7 @@ Olivier's record tying 21st Grand Prix Top 8 also managed to max him out for Lev
 
 ### Paul Cheon
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok07/R7_Cheon.jpg)*Without traveling too much, Cheon is in the thick of the race.***Valencia – 5 Points**
+![](https://i.ormos.uk/90/78/90785a908e4a86d6d95ee59dab3e9a4426ffef761a55c888acaefc89da8ae5f1.jpg)*Without traveling too much, Cheon is in the thick of the race.***Valencia – 5 Points**
 
 It is hard to view a Top 64 finish at the Pro Tour as a disappointment, but when Paul started out 6-0 he began to set his sights a little higher only to stumble and win only one more match the rest of the way. Coming into the tournament Cheon was not certain which Grand Prix events he would be attending, although Brisbane was definitely not on the table. With another level looming, he was toying with the idea of going to Poland.
 

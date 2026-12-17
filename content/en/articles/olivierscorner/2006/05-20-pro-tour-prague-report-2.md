@@ -435,7 +435,7 @@ Welcome to the second Part of my PT Prague report.
 
 ### POD 4 TABLE 1
 
-![](http://www.wizards.com/sideboard/images/ptpra06/fm8_oruel.jpg) 1 Da Costa Cabral, Bernardo 24  
+![](https://i.ormos.uk/e5/c0/e5c025db6bcb3ac90d39346221508b7974290ee173a24daee25b745c9c6b2bb4.jpg) 1 Da Costa Cabral, Bernardo 24  
  2 Boj Perez, Israel 24  
  3 Ruel, Olivier 24  
  4 Oosawa, Takuya 24  
@@ -451,7 +451,7 @@ I know most of the names at the table but there’s only one person I don't want
  And what did I first pick? Rakdos Signet...  
  Luckily, Wrecking Ball, Court Hussar and Helium Squirter were my next picks, followed by Guardian of the Guildpact, and, divine surprise, Rakdos Pit Dragon pick 6. Two Demon's Jester , Carom and Gobhobbler Rats would finish the deck, which was not good, but definitely ok, maybe it would be enough for 2-1.
 
-![](http://www.wizards.com/sideboard/images/ptpra06/sibast.jpg) I was paired up against Rasmus Sibast from Denmark, the last undefeated player from the tournament. [Here](/en/events/2006/ptpra06/round-10-will-the-undefeated-fall) is the coverage of the game by Scott Johns  
+![](https://i.ormos.uk/c4/20/c420db5fe2f5c8efcdf8888ea6a9ed324b36899d3b8bdb081bc3ab20dcfebd9f.jpg) I was paired up against Rasmus Sibast from Denmark, the last undefeated player from the tournament. [Here](/en/events/2006/ptpra06/round-10-will-the-undefeated-fall) is the coverage of the game by Scott Johns  
  After I sided in Reroute at the previous draft against Genki Taru, and misdirected Seal of Doom, I wanted to try the card main deck.  
  It definitely made me win game two VS Rasmus when his Rakdos Guildmage commited suicide.  
  My next match is one of the craziest I've played in 7 years at the PT. I'm down a game against Joseph Crosby, I mulligan to five, miss two land drops, and he's absolutely crushing me. I think about conceding the game, as I can't deal with his Goblin Spelunkers and as he also has two more guys including a Scorched Rusalka, but one card in my hand makes me think I must have an out, Reroute. Joseph sacrifices a 2/2 into my Absorver Thrull to give me lethal damage, but I survive playing Withstand and buy myself a turn. Still no removal, I have to pass. I'm at 4, Spelunkers attacks, put me down to 2. Joseph sacrifices two of his three guys to finish me, including the Rusalka itself, as he didn't except a trick from two red manas untapped. I Reroute the ability, but I'm still facing a 3/1 Imp and a 2/2 Mountainwalk. My next draw gives me the key card I needed, Izzet Boilerworks. I play the bounceland, return my only mountain to my hand, and I add a Belfry Spirit to the board. A new game is starting, life totals are 1-19, and only 5 minutes left on the clock. He draws Halo and equips his flyer, which forces me to race and hope he doesn’t draw any burn or removal. On the second additional turn, Joseph concedes assuming I'll kill him on turn 4.  
@@ -529,7 +529,7 @@ Azorius Herald is still here, the message is clear, I'm not in the good colors, 
 [Draftviewer](https://web.archive.org/web/20060520000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=5_6_2006_6_20_40_0&player=2&pack=3&pick=5&showpick=false&alwaysshowpick=false)  
  Oracle #2 over Halo, I'll try to use it as a fixer as I'm not being passed any.
 
-![](http://www.wizards.com/sideboard/images/ptpra06/sf2_huttenberger.jpg) Then I’ve been passed nothing worth being mentioned. Pretty good after 31 picks, my deck seems now empty except for the rares.
+![](https://i.ormos.uk/36/44/36443404e96149fe741c035abe6cc8587662be689ed8a33ad1e64152641d6744.jpg) Then I’ve been passed nothing worth being mentioned. Pretty good after 31 picks, my deck seems now empty except for the rares.
 
 My first opponent going in the last draft is Christian Hüttenberger again. Up a game, I lose game two to a huge mana screw. Game three offers me a pretty solid three-land opening hand featuring only one creature, Primordial Sage. I then draw five straight lands before I can eventually drop it, but the game is looking pretty bad already. Christian gives me a big smile, takes his time slowrolling his removal and says, « *what about... Hit your guys and you take six hahaha*». I guess stress approaching the end of the tournament made him forget about common things like respecting an opponent. But my favourite one happened a few turns later, when he is winning whatever happens, put me down to two and goes « *Remember Honolulu? (Big Smile) Lightning Helix you haha.* » So funny indeed… « *I hope I'll see you in top 8* » he says while leaving the table. Well… I don't.
 

@@ -52,7 +52,7 @@ archive_source:
   sha256: a78c29c3d72cc82927595f57586d473bd2151d5a5bdf9726f58838ab77b42218
 render_recovery: []
 ---
-**![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/191.JPG)Birthdate:** April 25, 1976  
+**![](https://i.ormos.uk/e0/0f/e00fdbab7085535f1eba418b3f0963be156aa60aa292f6a01a9316410fcbd9fb.jpg)Birthdate:** April 25, 1976  
 **Birthplace:** Utrecht, The Netherlands  
 **Residence:** Utrecht, The Netherlands  
 **Languages:** Dutch, English  

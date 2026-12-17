@@ -1071,7 +1071,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/gpbir04/fm15_1.jpg"><br><i>Richard Moore, at GP Birmingham '04</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/75/4f/754f49f179caa777d902ae03a70324e1b30fedf03376d6a43a1ce9aeb6f2dbf1.jpg"><br><i>Richard Moore, at GP Birmingham '04</i></td></tr></tbody></table>
 
 English Nationals actually took place the week before [US Nationals](/en/events/2005/usnat05/de-rosa-crowned-u-s-champion) -- the first weekend of the month -- but there has been precious little coverage of that event. [The Top 8 decks](https://web.archive.org/web/20050825000000/http://www.wizards.com/leaving.asp?url=http://www.thegamesclub.org/news/english_nationals_decklists.htm&origin=mtgcom_daily_mf56), as listed by [TheGamesClub.org](https://web.archive.org/web/20050825000000/http://www.wizards.com/leaving.asp?url=http://www.thegamesclub.org/index.htm&origin=mtgcom_daily_mf56):
 

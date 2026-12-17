@@ -95,7 +95,7 @@ render_recovery: []
 ---
 My personal favorite bluffing story involves none other than Mike Hron, winner of [last weekend's Pro Tour in Geneva](/en/articles/event-coverage/undated/hrons-victory-years-in-the-making). On the Saturday night of Pro Tour - Tokyo 2001, I and my former Car Acrobatic teammates Andrew Cuneo and Andrew Johnson were involved in a 3-on-3 Invasion-Invasion-Planeshift side draft against Hron, Bob Maher, and a third member of their Madison posse whose name doesn't immediately spring to mind. Cuneo was playing Hron, and both had green-based decks.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptgen07/QF_Hron.jpg)
+![](https://i.ormos.uk/5f/1a/5f1a1ed5c02d364855c9027a8d4ca04ca93bcb504d1fbcd2adc27190acb0bc43.jpg)
 
 Hron played one of Invasion's many 2/2s - a [Nomadic Elf](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomadic+Elf) or a [Yavimaya Barbarian](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Barbarian) - on his second turn, and Cuneo answered with a 2/3 [Pincer Spider](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pincer+Spider) on his third turn. On Hron's third turn, he played a land and then attacked with his 2/2. He was representing a trick, and was positive Cuneo wouldn't risk his Spider by blocking.
 

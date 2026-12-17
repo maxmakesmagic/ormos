@@ -220,7 +220,7 @@ When I first started to look at these deck lists, I thought they might be identi
 
  
 
-![The Rack](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Rack)
+![The Rack](https://i.ormos.uk/b7/d0/b7d037958b0561ac388019d69eabce0771beb09c97d965fc6a5d88d99a31c316.jpg)
 
 These decks are updates to the Rat / Rack decks that have been played for some months, since the printing of *Time Spiral*. They try to empty the opponent's hand with [Funeral Charm](https://web.archive.org/web/20070906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Funeral+Charm)s and [Stupor](https://web.archive.org/web/20070906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stupor)s; they can steal creatures and nip at mana with [Smallpox](https://web.archive.org/web/20070906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smallpox) while destroying the opponent's hand. Disruption is disruption, and effective when you are trading one-for-one, and certainly when you are getting two-for-one... but in these decks the major internal synergy is with [The Rack](https://web.archive.org/web/20070906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Rack). That card is what makes people want to play discard in Standard. It can be a fast kill that is hard to escape.
 
@@ -485,7 +485,7 @@ Yuuta's deck weaves threads from numerous sources. It contains a Teachings / Tef
 
  
 
-![Last Gasp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Last+Gasp)
+![Last Gasp](https://i.ormos.uk/5f/f9/5ff941f0e8d153a90b0c72e2c3546ad53e9a3aa478e51cc1601de1be1d041392.jpg)
 
 This deck has two distinct plans: One is Teferi control. He has sixteen counters, more or less; he can counter most or all of the key threats in most opponents' decks, and lock the game up with [Teferi, Mage of Zhalfir](https://web.archive.org/web/20070906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%2C+Mage+of+Zhalfir). Additionally, he has the Pickles combo, facilitated in particular by Teferi, happy to cross the aisle and help his brothers out. [Brine Elemental](https://web.archive.org/web/20070906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental) skips down the hillside with [Vesuvan Shapeshifter](https://web.archive.org/web/20070906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter); no bad guys untap.
 

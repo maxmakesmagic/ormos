@@ -76,7 +76,7 @@ With the help of [Stormfront Riders](https://web.archive.org/web/20070322000000/
 
 What happens when your [Riftmarked Knight](https://web.archive.org/web/20070322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riftmarked+Knight) joins the party after some time in suspendsville? 
 
-![Riftmarked Knight](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Riftmarked+Knight)
+![Riftmarked Knight](https://i.ormos.uk/98/af/98af28ccf1ede88fe8f5ea235f921107a36b0476aad3c138503dc5e81c604655.jpg)
 
 Say hello to his evil twin. 
 

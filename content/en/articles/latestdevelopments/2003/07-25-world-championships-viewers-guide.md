@@ -83,7 +83,7 @@ When you go to one of the [Global Celebration events](https://web.archive.org/we
 
 Speaking of cool events, I’m away at [Gen Con](http://www.gencon.com/) right now. Gen Con is the gaming convention to end all gaming conventions and **Magic** has a huge presence there this year. There’s a **Magic** Museum and a whole slate of guests of honor and Global Celebration events running around the clock for four days, along with lots of other **Magic** tournaments. The Type 1 World Championship happens there on Saturday too – check out [Star City](http://www.gencon.com/)’s coverage if you want to follow that event live. Hopefully we’ll be able to get some more coverage up after this weekend, but if you’re in the Midwest, you might consider driving to Indianapolis to spend a day or two.
 
-[![](http://archive.wizards.com/global/images/mtgcom_daily_rb81_pic1_en.jpg)](/ja/articles/event-coverage/2007/12-03-feature-player-of-the-year-2007)
+[![](https://i.ormos.uk/04/55/04552e649c6a2d59b25e4a9346fdd6cdf1c918b69629ed7c1c3ab4ee3a31a5ec.jpg)](/ja/articles/event-coverage/2007/12-03-feature-player-of-the-year-2007)
 
 ### Worlds Address
 

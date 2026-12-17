@@ -220,7 +220,7 @@ With the cat out of the proverbial bag, players that choose this deck should no 
 
  
 
-![Elephant Graveyard](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elephant+Graveyard)
+![Elephant Graveyard](https://i.ormos.uk/89/b5/89b5edbe1f7062f7a0de0d9778a32b05e988435d1b71bb00ae169676e3b18284.jpg)
 
 In his valiant attempt at filling my size-12 Vans last week, BDM gave a rundown of various imaginary cards he'd created over the years. As someone whose job it is to analyze “made-up” **Magic** cards (when I'm not making them up myself), I think it'll be fun to give my gut-instinct developer's reaction to his cards.
 
@@ -262,7 +262,7 @@ While I can appreciate the attempt to engineer interesting play situations by ha
 
  
 
-![Sylvan Library](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Library)
+![Sylvan Library](https://i.ormos.uk/c5/81/c5810955ab414c83f5eee56a2c472ee06227d97e00a85119dcd24cbaa80db6f8.jpg)
 
 Here's an instance where we actually listened to BDM. He suggested this card to me and other staffers when Ravnica was still in design. He had no idea that we were working on a gold block at that time, not to mention that Black/Blue was one of the four combinations the first set would be highlighting. This card made it through all of design and the first few weeks of development before crashing and burning in the initial weeks of Constructed playtesting.
 

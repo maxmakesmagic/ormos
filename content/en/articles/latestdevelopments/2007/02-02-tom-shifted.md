@@ -122,7 +122,7 @@ When “pinging” moved to red officially, it was on the back of not-so-simple 
 
  
 
-![Vulshok Sorcerer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vulshok+Sorcerer)
+![Vulshok Sorcerer](https://i.ormos.uk/1f/6c/1f6c68eeaaa12261205ac468ed96e6f4d328f695d0f76da5982087758e9ac911.jpg)
 
 In *Fifth Dawn*, Vulshok Sorcerer began life as 2R Tim, but was changed for reasons that I can’t particularly remember right now – possibly for Constructed reasons, possibly just to make common more exciting. [Viashino Fangtail](https://web.archive.org/web/20070202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Fangtail) also began life as 2R Tim, but was changed because red was underperforming in *Ravnica*-only Limited play. No matter where we tried to put him, red Tim never seemed to stick around.
 
@@ -136,7 +136,7 @@ And that was the point developer Henry Stern made when he expressed that the “
 
  
 
-![Prodigal Pyromancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prodigal+Pyromancer)
+![Prodigal Pyromancer](https://i.ormos.uk/71/b3/71b3995e8dfe9edeacc4ee787fbcde8a0eb9d02447172566991de58967e8a024.jpg)
 
 “But we’ve tried and tried,” I argued, “and we’ve never printed red Tim in a normal set! It has never happened! We always have a reason to change it somehow! Now, we finally have a reason to leave it *the same* and make the card.”
 

@@ -68,7 +68,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-![Allied Strategies](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Allied+Strategies)
+![Allied Strategies](https://i.ormos.uk/9a/92/9a92babf9d3afa2adc0e68bde55908446ab1a92a087696a954ce9ecc12a2d26c.jpg)
 
 A funny thing happened on the way to the artifact block…
 

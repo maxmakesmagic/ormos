@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Todd Lockwood's **[Niv-Mizzet, the Firemind](https://web.archive.org/web/20060120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Niv-Mizzet%2C+the+Firemind)** from the *Guildpact* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_997_pic1_en.jpg)
+![](https://i.ormos.uk/eb/cb/ebcb4c46e466b8b4479b3fa861de77646e66b6390a748ae66e339e11727d340a.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_NivMizzetTheFiremind_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_NivMizzetTheFiremind_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_NivMizzetTheFiremind_800x600.jpg)
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_997_pic2_en.jpg)
+![](https://i.ormos.uk/a6/6c/a66cc5b62a9a0fd8fdb0d7331bbaee54b9877feaa4dc75afd4f83b31b795c8d1.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20060120000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

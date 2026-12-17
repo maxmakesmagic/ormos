@@ -89,7 +89,7 @@ A couple weeks ago, Olivier Ruel recounted the drama of the closing days of the 
 
 Grand Prix finishes will be even more crucial this season than they were in the 2005, which included six Pro Tours and Worlds. Two fewer Pro Tours means there are that many fewer opportunities for players to double up on Pro Tour Top 8s (traditionally the quickest route to a Player of the Year title). So far this season we have had 28 different players reach the Top 8 of the three 2006 Pro Tours, with nary a repeat among the bunch. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.com/sideboard/images/pthon06/f_champ.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Heezy's PT win makes up a big chunk of his 2006 Pro Points.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/e0/ef/e0ef03b9561b34ec271e4894a9b2902ddbdaff359349326dcbdcc47df44864d6.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Heezy's PT win makes up a big chunk of his 2006 Pro Points.</td>&#10;    </tr>&#10;  </tbody></table>
 
 This leads to very similar point totals and a log jam near the top of the standings. There is huge clump of players within 10 points of each other, starting with Shuhei Nakamura’s 30 points in sixth place and going down to John Pelcak’s 20 in 27th. Among the top five spots are two individual Pro Tour winners in Takuya Osawa and Mark Herberholz (in third and fourth). Fifth place is a testament to the power of the Grand Prix as Helmut Summersberger – winner of two GPs this year – occupies that spot.
 

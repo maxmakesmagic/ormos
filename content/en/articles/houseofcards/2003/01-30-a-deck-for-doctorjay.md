@@ -102,7 +102,7 @@ Which brings us to the winner, with a whopping 663 votes: [Kamahl, Fist of Krosa
 
 The rest of today's article concerns the great green Kamahl. I am using a slightly different style—more structure and an overabundance of bullet points—because I have a lot to say before getting you to the deck-vote at the end of the article. Thank you in advance for sticking with me during this longer-than-usual House of Cards installment.
 
-### ![Kamahl, Fist of Krosa](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kamahl%2C+Fist+of+Krosa)
+### ![Kamahl, Fist of Krosa](https://i.ormos.uk/60/93/60934170c6b82d27d05772c7a5c19ee12648d70d6a50f5e1c3013f521128e987.jpg)
 
 Step 1: Know Thyself
 

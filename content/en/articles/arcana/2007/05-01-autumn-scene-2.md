@@ -55,15 +55,15 @@ render_recovery: []
 ---
 *Time Spiral's* timeshifted cards were reprints, literally snapshots of **Magic**'s past:
 
-![Faceless Butcher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faceless+Butcher)
+![Faceless Butcher](https://i.ormos.uk/87/ff/87ff642542a46397f4181248b7dee298f0e26fad3ea7445ab3c5275559fa3b9a.jpg)
 
-![Ovinomancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ovinomancer)
+![Ovinomancer](https://i.ormos.uk/ba/e0/bae03612db341c7714010b976df275a3f49a9cf87467f43b066bfe15ab481862.jpg)
 
 *Planar Chaos's* timeshifted cards depicted worlds from bizarre alternate realities:
 
-![Calciderm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Calciderm)
+![Calciderm](https://i.ormos.uk/45/31/4531366acbcfde0f6b271de8d897c0269dcf7864dbef5366540cf714a34c77d2.jpg)
 
-![Groundbreaker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Groundbreaker)
+![Groundbreaker](https://i.ormos.uk/f1/49/f149799a621f122f8d86408a20fb9ba5066bee88e3550e8dcfc2f03acd1144a4.jpg)
 
 *Future Sight's* timeshifted cards represent sneak peeks at **Magic**'s possible futures. [Edge of Autumn](https://web.archive.org/web/20070501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edge+of+Autumn) is a good example—it's a scene of a beautiful forest composed of thousand-foot-tall trees in a world yet unknown. Although Magic hasn't visited this plane yet—and may never do—it's full of rich detail thanks to the concept and art.
 

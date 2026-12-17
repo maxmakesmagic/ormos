@@ -56,7 +56,7 @@ Both of these players are from Hungary, and they're probably the best players fr
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/931.jpg)
+![](https://i.ormos.uk/cb/2d/cb2d7bce80553318c9e7d6ce89d78a0bf2a3f47838c2fc18a7a850957c56ab5c.jpg)
 
 The early game saw both players developing their mana base with [Chromatic Sphere](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere)s, [Lay of the Land](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lay+of+the+Land)s, and [Harrow](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrow)s. Zsolt went first, which meant that he got to five mana before Gabor. Papp hadn't drawn any [Evasive Action](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evasive+Action)s and had to watch as Tokoli drew four cards from a fourth turn [Allied Strategies](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Allied+Strategies). Zsolt played a [Destructive Flow](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Destructive+Flow) as one of Gabor's four lands was a [Llanowar Wastes](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Wastes).
 
@@ -72,7 +72,7 @@ They sideboarded out cards that aren't any good, like [Collective Restraint](htt
 
 ### Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/930.jpg)
+![](https://i.ormos.uk/47/8c/478cc9f3b702d005695219255e10b9d0584d602bf4c2b30e2f5726c9d7063d81.jpg)
 
 Gabor had to mulligan a hopeless hand containing a solitary Plains as it's only land, and Zsolt had to think for a while before keeping a hand with an Island and a Swamp that I would have mulliganned.
 

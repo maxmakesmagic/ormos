@@ -61,7 +61,7 @@ archive_source:
   sha256: 1d0bee16c46eab1a3fe13163c0b2b8677a08e188ddbfc27210ece6c060cbf816
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/Angstchreeuwt8.jpg)*Team Angstschreeuw*
+![](https://i.ormos.uk/a1/b5/a1b5e1af18e1d783aa18de085e2d7a8243236972a04da121181706e9b86687b8.jpg)*Team Angstschreeuw*
 
 In the semifinal of GP Turin, team Angstschreeuw (Bram Snepvangers, Jos Schreurs, Menno Dolstra) and Team Clegg (Brock Parker, Peter Szigeti, Dan Clegg) are facing each other. Angstschreeuw won the toss and elected to go first (I will list just notable cards; sorry to Razing Snidd fans).
 

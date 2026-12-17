@@ -73,7 +73,7 @@ Regular version by Dave Dorman, premium version by Kev Walker.
 
 ### Skyship Weatherlight
 
-![Skyship Weatherlight](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyship+Weatherlight)
+![Skyship Weatherlight](https://i.ormos.uk/9d/eb/9deba254980e7476380b9ff6363162828befc46eb93973b242e327ac9f459100.jpg)
 
 ![skyship weatherlight alt](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=skyship+weatherlight+alt)
 

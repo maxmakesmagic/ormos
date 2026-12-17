@@ -441,7 +441,7 @@ Jhoira was captain of the *Weatherlight* before Sisay.
 
 ### Karn
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Karn, Silver Golem" src="https://i.ormos.uk/1f/36/1f3665e8f66e5a230b9105b0d253d9f8e6180a43dafbf74115646693274bcb32.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Karn's Touch" src="http://www.wizards.com/global/images/magic/general/Karns_Touch.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Karn, Silver Golem" src="https://i.ormos.uk/1f/36/1f3665e8f66e5a230b9105b0d253d9f8e6180a43dafbf74115646693274bcb32.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Karn's Touch" src="https://i.ormos.uk/c7/33/c73362ae60d165f0e35d4eb71bfc9aadb4f4341ac954380b6cd47d648718c997.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 ### Mirri
 
@@ -449,7 +449,7 @@ Jhoira was captain of the *Weatherlight* before Sisay.
 
 ### Multani
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Multani, Maro-Sorcerer" src="https://i.ormos.uk/f8/e4/f8e493d549bc86e4a2f577df2dd949858146fe50d74dd818a643a196b4f7521b.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Multani's Presence" src="https://i.ormos.uk/8f/99/8f99597952cadee9fe8213cc1e7ea6a856c902c85d446ba4f898dacc3936e424.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Multani's Decree" src="http://www.wizards.com/global/images/magic/general/Multanis_Decree.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Multani, Maro-Sorcerer" src="https://i.ormos.uk/f8/e4/f8e493d549bc86e4a2f577df2dd949858146fe50d74dd818a643a196b4f7521b.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Multani's Presence" src="https://i.ormos.uk/8f/99/8f99597952cadee9fe8213cc1e7ea6a856c902c85d446ba4f898dacc3936e424.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Multani's Decree" src="https://i.ormos.uk/7b/a5/7ba5627161e20c1f3871d60c3f20d502d4a15481a919398c828176486f79bb6f.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 See also: Multani's Acolyte, Multani's Harmony.
 
@@ -461,7 +461,7 @@ As a healer, Orim is on plenty of white spells. See also: Orim's Cure, Orim's Pr
 
 ### Rofellos
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Rofellos, Llanowar Emissary" src="https://i.ormos.uk/8d/66/8d66ebf5edaf07917ff951b629b778a83e5e5878bbde8da419492a312a886d90.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Rofellos's Gift" src="http://www.wizards.com/global/images/magic/general/Rofelloss_Gift.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Rofellos, Llanowar Emissary" src="https://i.ormos.uk/8d/66/8d66ebf5edaf07917ff951b629b778a83e5e5878bbde8da419492a312a886d90.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Rofellos's Gift" src="https://i.ormos.uk/bc/66/bc669c0a50f9732eafdc21c0e6e0e43d3cb7d363d22913caf84f83e080c8ade4.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 ### Sisay
 
@@ -475,7 +475,7 @@ See also: Squee's Revenge.
 
 ### Starke
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Starke of Rath" src="https://i.ormos.uk/cc/f6/ccf6e50a825a9adc56e9a469dc27ae6e1e4c1a31eaca7443140db44c5ab85dc1.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="http://www.wizards.com/global/images/magic/ST/Bandage.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Starke of Rath" src="https://i.ormos.uk/cc/f6/ccf6e50a825a9adc56e9a469dc27ae6e1e4c1a31eaca7443140db44c5ab85dc1.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/b6/a8/b6a8c3f0b5a2a5d7c00c49beab7636b589102a50240a604cadbd3b1f7add8ef6.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 Starke never had a spell with his name in the title, but is depicted in several cards throughout the Saga. Bandage, for example, shows Starke being bandaged by his remorseful daughter, Takara, after she blinds him.
 

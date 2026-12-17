@@ -55,4 +55,4 @@ render_recovery: []
 ---
 The *Scourge* Fat Pack Player's Guide contains a **Magic** Puzzle that uses *Onslaught, Legions,* and *Scourge* cards. Here is the puzzle, and tune in tomorrow for the answer.
 
-[![Scourge puzzle -- click to enlarge](http://archive.wizards.com/global/images/mtgcom_arcana_362_pic1_en.jpg)](https://web.archive.org/web/20030605000000/http://archive.wizards.com/default.asp?x=mtgcom/arcana/362b,0)
+[![Scourge puzzle -- click to enlarge](https://i.ormos.uk/86/7d/867d82f96be502349649704de33d925c9343abf625ef02b5ec12ea91ec5e63fe.jpg)](https://web.archive.org/web/20030605000000/http://archive.wizards.com/default.asp?x=mtgcom/arcana/362b,0)

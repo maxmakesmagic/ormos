@@ -99,9 +99,9 @@ The following are two examples on how to apply this method:
 
 ### Example 1: Meddling Mage and Isochron Scepter.
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)](https://web.archive.org/web/20060208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)
+[![](https://i.ormos.uk/11/e8/11e803a04e7d5827993c0950da0f3e66589a6e02670841ca6e8c12ac8a6c44e7.jpg)](https://web.archive.org/web/20060208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage)
 
-[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron+Scepter)](https://web.archive.org/web/20060208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)
+[![](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)](https://web.archive.org/web/20060208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter)
 
 **Can I use the Isochron Scepter to play a spell that has been named with Meddling Mage?**
 

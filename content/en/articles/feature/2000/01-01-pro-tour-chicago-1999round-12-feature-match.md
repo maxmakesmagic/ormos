@@ -63,7 +63,7 @@ render_recovery: []
 ---
 **Christian Lührs vs. Pat Chapin** 
 
-<table><tbody><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/PTCHICAGO99/images/R12ChapinConsults.JPG"></td>&#10;		</tr><tr><td><img alt="" src="https://media.magic.wizards.com/image_legacy_migration/sideboard/PTCHICAGO99/images/R12ChapinMasticore.JPG"></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/05/c6/05c619f28749eac6f3e11ad3e26aa64304c10e0fa33ce4c5ba81c8ad97bd20a9.jpg"></td>&#10;		</tr><tr><td><img alt="" src="https://i.ormos.uk/80/0a/800a9785455393d1542404b5d87db993e1aa8a2deb0b42cff5271c3828d8d6e7.jpg"></td>&#10;		</tr></tbody></table>
 
 Christian Lührs came into round 12 on the verge of his second top 8 at 10-1. Pat Chapin was 9-2 and in 5th place. Chapin's Necro deck is set up well to handle creature decks what with 4 Spinning darknesses and 4 Contagions in the main deck, but Lührs is running Counter-Sliver and none of Pat's removal works if Crystalline Sliver is on the table.
 

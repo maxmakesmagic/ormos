@@ -87,7 +87,7 @@ In United States, my own Team Illuminati has probably had the most success in th
 
 ### Player of the Year Race Update
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptno03/820.jpg)
+![](https://i.ormos.uk/38/94/3894eeab51267946f6cb6262bdd6e8373402766fa48bc491798f626bd88b7f3d.jpg)
 
 This is going to be a long season – with an extra Pro Tour thrown in – but we are midway through it now. Let's take a quick look at the current standings.
 

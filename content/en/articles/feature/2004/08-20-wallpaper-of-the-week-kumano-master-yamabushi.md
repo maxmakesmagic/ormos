@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Adam Rex's **Kumano, Master Yamabushi** from the upcoming *Champions of Kamigawa* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_632_pic1_en.jpg)
+![](https://i.ormos.uk/5a/9d/5a9d5bcaf31dc49f091d48f7f59a6877ba7a5e341250b611a94c4d2be78c2ce9.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_KumanoMasterYamabushi_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_KumanoMasterYamabushi_1024x768.jpg)  

@@ -85,4 +85,4 @@ Below is the finished piece subsequently submitted by Mr. Fischer for the projec
 
 Finally, here is the card as you can see it in booster packs.
 
-![Awe Strike](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Awe+Strike)
+![Awe Strike](https://i.ormos.uk/fa/ff/faff0748d9a81f94ae18e2a2ab81b17d120892953eac98e05d3af16d64510af3.jpg)

@@ -108,7 +108,7 @@ render_recovery:
   - Death Mutation
   occurrences: 1
 ---
- ![](http://www.wizards.com/global/images/magic/TSB/Verdeloth_the_Ancient.jpg) 
+ ![](https://i.ormos.uk/e2/59/e259fdfdc4c04eb956d47983dc59f2573ae3923eddd9688fc85826b9391bac2f.jpg) 
 
 It’s Timeshifted Week, so today we take a look into the history of one of *Time Spiral’s* timeshifted legends: Verdeloth the Ancient, a legendary magnigoth treefolk. But what’s a magnigoth?
 

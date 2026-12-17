@@ -250,7 +250,7 @@ Despite this glaring play mistake, I get up to eight mana, and start discarding 
 
 **Game 3: Shnins (B/W Hand in Hand)**
 
-![Descendant of Kiyomaro](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Descendant+of+Kiyomaro)
+![Descendant of Kiyomaro](https://i.ormos.uk/72/49/7249c2c4db1a78c4d67c02221f0e1e34b29e3e5f462b2389c8fa65445253f86c.jpg)
 
 Shnins is playing a Pro-Tour level deck centered around efficient Black and White beaters – Isamaru, [Hand of Honor](https://web.archive.org/web/20060904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Honor), and the such. I get a couple of Jagget Poppets onto the board, and remove his protection from Black guy with [Seal of Fire](https://web.archive.org/web/20060904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire). He builds with [Descendant of Kiyomaro](https://web.archive.org/web/20060904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Descendant+of+Kiyomaro) and another [Hand of Honor](https://web.archive.org/web/20060904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Honor), and, in a truly uninspired move, I swing in with both of my Poppets.
 
@@ -477,7 +477,7 @@ This is pretty much a repeat of the above game. He does manage to [Twinstrike](h
 
 **Game 12: Det. Shaft (U/R Control)**
 
-![Jagged Poppet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jagged+Poppet)
+![Jagged Poppet](https://i.ormos.uk/7f/32/7f325965638337fb88ff20795b724574cc19d35cb1ef13b1de5128c11acb99dc.jpg)
 
 I get down turn 2 [Rakdos Signet](https://web.archive.org/web/20060904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Signet), and follow it with both [Jagged Poppet](https://web.archive.org/web/20060904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jagged+Poppet) and [Seal of Fire](https://web.archive.org/web/20060904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire) on turn 3. He bounces my Poppet on the attack, and I drop it back down on turn 4, along with a [Wild Cantor](https://web.archive.org/web/20060904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Cantor). He bounces it again, and I cast both the Poppet and [Rakdos Augermage](https://web.archive.org/web/20060904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Augermage) on turn 5, thanks to the Signet. He can't deal with [Jagged Poppet](https://web.archive.org/web/20060904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jagged+Poppet) before I get Hellbent, and I rip his hand apart. Go Poppet!
 

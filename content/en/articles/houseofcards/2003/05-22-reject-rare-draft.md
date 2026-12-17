@@ -1400,51 +1400,51 @@ You see, I had been laughing at Dan's Goblin Bomb. That thing never works. It es
 
 There were a whole mess of other crazy plays. Check out this insanity: 
 
-### Planeswalker's Fury  ![](http://www.wizards.com/sideboard/images/cardback.jpg) vs. Draco  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### Planeswalker's Fury  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg) vs. Draco  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Del was playing Randy, who was at 10 life. Without anything better to do, Del activated her Planeswalker's Fury. Even though Randy had six cards in hand (including four lands), Del found his Draco and popped him in the head for 16. Ouch. 
 
-### Alaborn Veteran  ![](http://www.wizards.com/sideboard/images/cardback.jpg) & Intrepid Hero  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### Alaborn Veteran  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg) & Intrepid Hero  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Randy had plenty of glory of his own. He used his Alaborn Veteran to give his opponent's creatures +2/+2 so he could off them with Intrepid Hero. 
 
-### Legerdemain  ![](http://www.wizards.com/sideboard/images/cardback.jpg) vs. Wormfang Manta  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### Legerdemain  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg) vs. Wormfang Manta  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Randy also used Legerdemain to steal a Wormfang Manta from Jessica Kristine, editor of *Duelmasters* and the *Star Wars* TCG. Jessica lost a turn when the Manta came into play, and Randy gained that turn when the Manta died! 
 
-### Exhaustion  ![](http://www.wizards.com/sideboard/images/cardback.jpg) vs. Herald of Serra  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### Exhaustion  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg) vs. Herald of Serra  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Exhaustion as creature removal? I played the ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) Herald of Serra while I had 7 lands in play. Matt Ruhlen played Exhaustion to prevent me from untapping. I couldn't pay the Herald's echo, so away it went. 
 
-### Kormus Bell  ![](http://www.wizards.com/sideboard/images/cardback.jpg) & Slate of Ancestry  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### Kormus Bell  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg) & Slate of Ancestry  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Magic designer Brian Tinsman made the most of his Kormus Bell. He used his 1/1 swamp creatures to draw five cards a turn with Slate of Ancestry, as well as to feed his Fallen Angel. 
 
-### March of Souls  ![](http://www.wizards.com/sideboard/images/cardback.jpg) & Plaguebearer  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### March of Souls  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg) & Plaguebearer  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Brian also had some fun with March of Souls (one of the best removal spells in the format since Wrath of God isn't likely to turn up). After playing it to convert his opponent's four creatures into 1/1 Spirit tokens, Brian played Apprentice Necromancer. The next turn, the Necromancer reanimated Plaguebearer, which killed off all the opposing tokens for a total of ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif). As Brian commented, "HA HA!" 
 
-### Attunement  ![](http://www.wizards.com/sideboard/images/cardback.jpg) & Death or Glory  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### Attunement  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg) & Death or Glory  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Paul's deck had one trick. He used Attunement to drop lots of creatures into his graveyard, then reanimated a bunch of them with Death or Glory. Playing against Kate, he got out Hypnox, Brood Sliver, Andradite Leech, Catapult Master, Blind Seer, *and* Extravagant Spirit with a single Death or Glory. Kate promptly played Plague Wind to put them all right back into the graveyard. 
 
-### Search for Survivors  ![](http://www.wizards.com/sideboard/images/cardback.jpg) & Quill's brain
+### Search for Survivors  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg) & Quill's brain
 
 Quill is one tricky dickens. In one of his games, he intentionally missed his first land drop and discarded Archangel. On turn 4, he played Search for Survivors while just that one card was in his graveyard. 
 
-### Avatar of Fury  ![](http://www.wizards.com/sideboard/images/cardback.jpg) & Avatar of Fury  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### Avatar of Fury  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg) & Avatar of Fury  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Brandon managed to play two Avatars of Fury on the same turn . . . twice! 
 
-### Mana Clash  ![](http://www.wizards.com/sideboard/images/cardback.jpg) & tails
+### Mana Clash  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg) & tails
 
 Brandon also managed to draw a game he was about to lose with that mighty damage-dealing card Mana Clash. It's a good thing he was playing two of them because the first one did no damage. The second one dealt 10 to each player, leaving Brandon at -9 and his opponent at exactly 0. 
 
-### Harsh Mercy  ![](http://www.wizards.com/sideboard/images/cardback.jpg) vs. Natural Emergence  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### Harsh Mercy  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg) vs. Natural Emergence  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Amanda won her fair share of games with the powerhouse Natural Emergence. She had three other enchantments that she could bounce back to her hand, including Sulfuric Vapors, which had absolutely no other purpose in her deck. Of course, she also lost her share of games thanks to Natural Emergence. When Randy got out Storm Spirit, he was able to pick off Amanda's lands one by one. Even faster was Aaron's Harsh Mercy. Harsh Mercy proved to be great removal all night, and it's even better against animated lands (which have no creature type and are therefore unsavable). When Amanda played more lands later, Aaron got rid of them with Time Bomb. 
 
-### Vitalizing Wind  ![](http://www.wizards.com/sideboard/images/cardback.jpg) & Thorn Elemental  ![](http://www.wizards.com/sideboard/images/cardback.jpg) & Butcher Orgg  ![](http://www.wizards.com/sideboard/images/cardback.jpg)
+### Vitalizing Wind  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg) & Thorn Elemental  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg) & Butcher Orgg  ![](https://i.ormos.uk/04/50/0450d2600aa1e215bdc829ea1944ec8291b8023239012cfed0604a44272b2be7.jpg)
 
 Matt Ruhlen was so pleased that he used Extract to remove the Vitalizing Wind from Amanda's library that he never suspected she had a second one that was already in her hand. She played it, giving her creatures +7/+7, while she had Thorn Elemental and Butcher Orgg on the table. 27 to the dome, blockers be damned. 
 

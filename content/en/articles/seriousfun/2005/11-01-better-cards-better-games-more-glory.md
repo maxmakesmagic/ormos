@@ -168,7 +168,7 @@ It's good practice for a real tournament, where you win additional packs for dra
 
 There is a minor drawback to this plan in that regularly bad players – people who try and try to improve, but never seem to get over the hump – will consistently get low picks. To offset this problem, you can structure your draft like most fantasy football leagues: in an eight-player draft, give the eighth pick the start of the next round (so they get the 8th and 9th pick), and the rest of the table then picks in reverse. So the first pick gets that lovely foil rare, but then gets stuck with the 16th (and 17th) pick.
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/global/images/mtgcom_daily_mg115_pic1_en.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>WotC employees having a ball last year playing 'unplayable' cards.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/d2/19/d21949f72d8725e71b451903f36c138756ff5ba587c605a004a9582b8bd172cb.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>WotC employees having a ball last year playing 'unplayable' cards.</td>&#10;    </tr>&#10;  </tbody></table>
 
 **5) Create a spare rares box.** Other writers here on the site (especially Mark Gottlieb - just do a search for "Reject Rare Draft") have written about drafts done with random rares.
 

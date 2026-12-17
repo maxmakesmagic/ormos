@@ -138,7 +138,7 @@ As an aside (as an aside to this aside; I love asides so expect a lot of asides 
 *   ![Lifeforce](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lifeforce)
 
     **Lifeforce (*Alpha*)** – as “Ask Wizards” explained a few weeks ago, green isn’t about countering
-*   ![Whirling Dervish](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whirling+Dervish)
+*   ![Whirling Dervish](https://i.ormos.uk/48/38/48388628712d4fafed9483439b90c666370bc4b634c723a6b4c39ac0aee68169.jpg)
 
     **Whirling Dervish (*Legends*)** – protection isn’t used in the basic set
 *   ![Thelon's Chant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thelon%27s+Chant)

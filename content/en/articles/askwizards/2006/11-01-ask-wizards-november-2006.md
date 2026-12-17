@@ -431,7 +431,7 @@ Random occurrence, Michael. I suppose they are a little . . . zaftig compared to
 
 ### November 3, 2006
 
-![](http://archive.wizards.com/global/images/mtgcom_askwizards_1106_pic1_en.jpg)
+![](https://i.ormos.uk/30/92/3092aebfcc3ea4d8fdf0eb947d450937e55c1e352da0b0fc9b05ba84dd9afbcd.jpg)
 
 **Q**: Why is it that new-border flashback spells like [Think Twice](https://web.archive.org/web/20061101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Think+Twice) don't have the tombstone next to the card name? Was it given any consideration??  
  --Kris  

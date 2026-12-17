@@ -61,7 +61,7 @@ archive_source:
   sha256: a57b4a34714e95b0ede8adfe71a23ae0a3511677c0d223e388bdda5a346a28aa
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPTUR01/teabagginturin.jpg)*Team Clegg*
+![](https://i.ormos.uk/a4/8b/a48becd74ce828d8b6f1cc982f7be10e1efa7249c9dcc8c528b528b70df8cc6b.jpg)*Team Clegg*
 
 The Semifinal of GP Turin featured the US Team Clegg (Dan Clegg, Brock Parker, and Peter Szigeti) against the Dutch Angstschreeuw (Bram Snepvangers, Jos Schreurs, and Menno Dolstra).
 

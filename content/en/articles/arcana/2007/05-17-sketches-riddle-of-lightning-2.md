@@ -94,4 +94,4 @@ The final art really sells the concept. Here we can see the runes from the shama
 
 Here's the card in its finished state, as you'll see in booster packs of *Future Sight*. Get ready to hurl your magical repertoire directly at your enemies (with a little help from Daren Bader)!
 
-![Riddle of Lightning](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Riddle+of+Lightning)
+![Riddle of Lightning](https://i.ormos.uk/6d/5e/6d5ed20000945ddd76832616aaf66d6e5536ba75e7cd3b1b43c2ed72ddcf6fe6.jpg)

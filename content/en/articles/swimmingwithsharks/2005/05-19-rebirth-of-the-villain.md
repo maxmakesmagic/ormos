@@ -314,7 +314,7 @@ Essentially a control deck with creatures, Lindback's Necropotence needed the pu
   
  
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/GPSD99/images/gpsd12.jpg)
+![](https://i.ormos.uk/31/0a/310aae4f4e197fd74ca09139a0faedd6b1582f3329c90871ff9c83c7f56fbccb.jpg)
 
 By the fifth Pro Tour, Brian Hacker had devised a new strategy... Why not just play ALL the great ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) threats? Hacker's deck was so strongly suited to this plan, increasing his drops' potency with Bad Moon and keeping the opponent at a level of mana development where it really was a fight between two mana creatures, that he went as far as to include Erg Raiders at ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) when he was finished with all the mighty ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) Knights. As his reward, Hacker stomped through to the top of the Swiss at PT Dallas, earning the first Top 8 of his impressive career.
 

@@ -931,7 +931,7 @@ Now to the two finalists that beat it out.
 
 ### Finalist, Coils and Trouble
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/ptchi03/984.jpg"><br><i>Williams, PT Chicago '03</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/9d/a7/9da734238ae80a832ebbacdcf48424722f4b47274c9765607217fc6473a14504.jpg"><br><i>Williams, PT Chicago '03</i></td></tr></tbody></table>
 
 Nathan Lee sent in this really cool Lightning Coils deck very late in the submission period. The first time I heard of anyone using Lightning Coils seriously was in Kobe. I was sitting with David Williams and he jokingly mentioned Lightning Coils as a great answer in Affinity for a card like March of the Machines. “It's great! If they cast March of the Machines, you have a ton of your 'creatures' immediately die, and on the next turn, you smack them silly with a ton of 3/1s *and the Coils too*.” I wasn't sure if he was kidding or not, but he kept a straight face the entire time. Here is Nathan Lee's take on how to use the card:
 

@@ -104,7 +104,7 @@ From South Africa
 Prices vary between 80€ and 200€, coming from the following cities:  
  Brussels, Lille, Strasbourg, Nancy, Lyon, Marseille, Montpellier, Toulouse, Bordeaux and Nantes.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/worlds03/994.jpg)**By Car**  
+![](https://i.ormos.uk/e4/0e/e40ed817897b71f9ef948d762f6bf9df10a71140976abf37056bfe12666a8a9e.jpg)**By Car**  
  With the Eurotunnel service, you can now drive from London to Paris, with your car neatly on the shuttle train. If driving from elsewhere in Europe, once you're in France modern auto routes will get you to Paris quickly, if rather expensively.
 
 \- From Lille: highway A1 - 2h  

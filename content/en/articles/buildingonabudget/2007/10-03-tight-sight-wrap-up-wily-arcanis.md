@@ -247,7 +247,7 @@ To make room for these cards, I took out a Life from the Loam (never really got 
 
 Long story short, I lose the next match against Seizemancer, who is playing an [Enduring Ideal](https://web.archive.org/web/20071003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal) combo deck. He uses [Pentad Prism](https://web.archive.org/web/20071003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentad+Prism) to play an early [Enduring Ideal](https://web.archive.org/web/20071003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal), and then he fetches [Dovescape](https://web.archive.org/web/20071003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dovescape) (so I can't play noncreature spells), [Solitary Confinement](https://web.archive.org/web/20071003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solitary+Confinement) (so I can't target him or deal damage to him with Bird tokens), and then [Form of the Dragon](https://web.archive.org/web/20071003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon) (to give him a four-turn clock). He then uses [Mikokoro, Center of the Sea](https://web.archive.org/web/20071003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mikokoro%2C+Center+of+the+Sea) to draw cards each turn so he can keep his Confinement going indefinitely. I lose to this sequence of events two games in a row.
 
-![Artificer's Intuition](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Artificer%27s+Intuition)
+![Artificer's Intuition](https://i.ormos.uk/28/63/2863f572f06f2084ea0f656afc4b9c1254faf50338e19f1bb4079d91976e85f6.jpg)
 
 Reader Gananath summed up the problems he found with Tight Sight in the forums of last week's article:
 
@@ -347,7 +347,7 @@ Win: Winning is something blue does a lot of. Judging from the precon, the path 
 
  
 
-![Arcanis the Omnipotent](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcanis+the+Omnipotent)
+![Arcanis the Omnipotent](https://i.ormos.uk/b0/48/b048385549af936ba517da751c86680b6e9a6d27512c8f637b1846cc31ea3693.jpg)
 
 I can immediately say that on the first revision, [Rod of Ruin](https://web.archive.org/web/20071003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rod+of+Ruin) and [Denizen of the Deep](https://web.archive.org/web/20071003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Denizen+of+the+Deep) are almost certainly going to be casualties of the deck. Denizen is best used in a deck that has a lot of comes-into-play effect creatures, and this deck has a whole two of those (both [Sage Owl](https://web.archive.org/web/20071003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+Owl)). Also, it costs eight mana, which isn't exactly skin and bones. [Rod of Ruin](https://web.archive.org/web/20071003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rod+of+Ruin)... well, meet [Prodigal Sorcerer](https://web.archive.org/web/20071003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer), except one mana more to play and three mana more to activate.
 

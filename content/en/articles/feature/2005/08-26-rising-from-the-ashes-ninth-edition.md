@@ -67,7 +67,7 @@ On August 20th, *Eighth Edition* left the Standard Constructed environment to ma
 
 With previous editions of the **Magic** core game, the focus has been on presenting a simplified version of Magic to allow newer players to enter into the game without having to worry about understanding some of the more complicated interactions between the cards or having to understand all of the keyword abilities in the game. This trend has seen an end with *Ninth Edition*. 
 
-![Force of Nature](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Nature)
+![Force of Nature](https://i.ormos.uk/4a/d9/4ad9833e134416b02ebd4b6f5efd044165592db700076dac10168fbbb69aaba6.jpg)
 
   
   
@@ -88,7 +88,7 @@ Perhaps even more significant than the return of [Force of Nature](https://web.a
 
 *Ninth Edition* trades [City of Brass](https://web.archive.org/web/20050826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass) and the “Comes into play tapped” lands from *Invasion™* for all 10 “Pain Lands” (the cycle of lands you can tap for one of two colors of mana and take damage or get a colorless mana with no damage) as well. Previously, if you wanted to play two opposed colors, your only option for a land that could produce both colors was the *City of Brass*. While the Pain Lands are comparable to the City in the early game when getting the right color mana is very important, they are significantly better in the later stages of the game once you have gotten enough basic lands out to make the mana you need. The Pain Lands allow you to tap for colorless mana and forgo the damage [City of Brass](https://web.archive.org/web/20050826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass) would deal at this point in the game. There are several cards in *Ninth Edition* that will help you get the right color mana into play other than the Pain Lands, such as [Weathered Wayfarer](https://web.archive.org/web/20050826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weathered+Wayfarer) and [Utopia Tree](https://web.archive.org/web/20050826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utopia+Tree).
 
-![Blinking Spirit](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinking+Spirit)
+![Blinking Spirit](https://i.ormos.uk/db/dd/dbddc72bf10e218207ff0cf7f0d4861b74edc6fbcc1461a074ea4019fe8bd193.jpg)
 
 Another important addition to the new core set is [Blinking Spirit](https://web.archive.org/web/20050826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinking+Spirit). The Spirit may only be a 2/2 for 4 mana, but it is much more than that when combined with some of the powerful cards in Kamigawa™ block that trigger every time you play a spirit or arcane spell. Now, instead of just a nearly impossible to kill 2/2, you have 4 mana sorcery that can trigger any of the dozens of abilities offered by cards form the recent Kamigawa sets.
 

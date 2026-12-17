@@ -71,6 +71,6 @@ The color green is home to many creature-pumping effects. The flavor of these pu
 
 In some cases you might actually recognize the **Magic** creature being super-sized, as in the case of *Betrayers of Kamigawa's* [Unchecked Growth](https://web.archive.org/web/20051220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unchecked+Growth). See below how artist Tsutomu Kawade's art of [Unchecked Growth](https://web.archive.org/web/20051220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unchecked+Growth) was tied to his *Champions* piece, [Dripping-Tongue Zubera](https://web.archive.org/web/20051220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dripping-Tongue+Zubera).
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_974_pic1_en.jpg)
+![](https://i.ormos.uk/c3/1e/c31ea3246bfdafc073e496f41f319c792a73598fea3dbc57c8beea338df23b1c.jpg)
 
 In the art of [Dripping-Tongue Zubera](https://web.archive.org/web/20051220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dripping-Tongue+Zubera), that zubera is surrounded by trees of the Jukai Forest. In [Unchecked Growth](https://web.archive.org/web/20051220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unchecked+Growth), note that the same zubera wears some of those trees *on its head*. That's a big spirit.

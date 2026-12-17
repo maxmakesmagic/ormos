@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is that haunted Barbarian Horror from *Torment*, **[Possessed Barbarian](https://web.archive.org/web/20031114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Barbarian)** by Scott M. Fischer. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_452_pic1_en.jpg)
+![](https://i.ormos.uk/fb/09/fb098e8e5f7894f7dc74c75687176e880581feae2ddf35f1b7182d418b7edf7e.jpg)
 
 [1024x768 pixels](https://web.archive.org/web/20031114000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_PossessedBarbarian_1024x768.jpg)  
 [800x600 pixels](https://web.archive.org/web/20031114000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/Wallpaper_PossessedBarbarian_800x600.jpg)

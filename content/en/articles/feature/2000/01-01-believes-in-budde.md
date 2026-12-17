@@ -52,7 +52,7 @@ archive_source:
   sha256: 3c99fce13ee459073d578b6bd4c62ce26e16fe492b5c9d72924619792078233a
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/EURO00/Images/133herzog.JPG)
+![](https://i.ormos.uk/c7/9f/c79f84a41031b36524a41d6b956e246cd1e136f3d6f5403689b049b5ee794de8.jpg)
 
 Two years in a row, a Norwegian has taken home the European Championship title. But this year, the defending champion Nicolai Herzog thinks that will change. "I think Kai Budde will win. He has playtested extremely much, and he is a good player on a good team," Nicolai thinks.
 

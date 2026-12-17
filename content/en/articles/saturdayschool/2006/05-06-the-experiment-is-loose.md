@@ -445,7 +445,7 @@ Send your rules questions to Level Four Judge John Carter. Can't find the answer
 
 * * *
 
-<figure class="card-frame"><a><img alt="Writ of Passage" src="http://www.wizards.com/global/images/magic/general/Writ_of_Passage.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Writ of Passage" src="https://i.ormos.uk/eb/9c/eb9c0f9626255ece1bd74b36cb916f07be0d12d56ae11542d54709c306d4ab2f.jpg"></a></figure>
 
 **Q**: When Writ of Passage is either forecast onto a creature, or it attacks, is it considered unblockable only if the ability resolves, or is the power requirement a constant check? --Ian
 

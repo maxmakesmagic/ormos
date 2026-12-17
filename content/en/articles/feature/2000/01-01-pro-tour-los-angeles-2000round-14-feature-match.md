@@ -75,7 +75,7 @@ Game 1 was pretty quick. Darwin played Charm Peddler, fresh Volunteers, and Ramo
 
 After the players presented their decks to each other before game 2, head judge Dan Gray confiscated Mike's deck. After looking through Mike's deck, Dan Gray asked to see Mike in private. A 45-minute delay ensued; the result of which was that Mike was given a warning for having a poor shuffling technique. Apparently, Mike's method of pile shuffling doesn't actually randomize a deck. Mike disavowed any knowledge of this fact and was told to change his shuffling style so that his deck would actually get randomized.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/PTLA00/images/R14Audience.jpg)
+![](https://i.ormos.uk/4b/78/4b7830fcecebeef8561a5682e3e9fe411ce2ee8134b328de78053941bb7ca385.jpg)
 
 They had a big crowd for game 1, but that was nothing compared to the size of the crowd when game 2 finally started. Players were watching from all three levels of the boat. Game 2 was a pure race. Darwin was attacking with charmed Griffin while Long threw Tiger Claws on top of a Horned Troll so he could keep up on damage. Darwin counterspelled Mike's first Howling Wold, but that meant Mike was able to get out a Snorting Gahr that tilted the race in Long's favor. When Mike then drew a second howling Wolf there was no way for Darwin to control the board. He could knock Mike to 3, but Mike was able to swarm Darwin and force Game 3.
 

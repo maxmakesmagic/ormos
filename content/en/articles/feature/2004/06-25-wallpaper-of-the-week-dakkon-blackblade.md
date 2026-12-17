@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Richard Kane Ferguson's **[Dakkon Blackblade](https://web.archive.org/web/20040625000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dakkon+Blackblade)** from the *Legends* set. Enjoy!
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_594_pic1_en.jpg)
+![](https://i.ormos.uk/b0/c4/b0c4c8360ab89832d91359b93c90d91b055baff0cd59eb71a1bffef57561b547.jpg)
 
 [1024x768 pixels](https://i.ormos.uk/a2/75/a2755fd3f4d46f45d819a5ad5b12e62094af97f86ad4b3435544d2fe8bd5cad5.jpg)  
 [800x600 pixels](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_DakkonBlackblade_800x600.jpg)

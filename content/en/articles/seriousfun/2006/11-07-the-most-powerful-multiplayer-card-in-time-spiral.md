@@ -1629,7 +1629,7 @@ The problem is, you have no guarantee you will *win* those games. Thus, we're go
 > 
 > *\- Simon Thwaits*
 
-<figure class="card-frame"><img src="http://www.wizards.com/global/images/magic/tsp/Curse_of_the_Cabal.jpg"></figure>
+<figure class="card-frame"><img src="https://i.ormos.uk/f7/0d/f70d6a4eb3dd085b6e8ab383fddf90d9c8244f5a9f955a9dfd9e14fb809e427f.jpg"></figure>
 
 **Curse of the Cabal (9 Votes)  
  Status: Does Not Play Well With Others**  
@@ -1643,7 +1643,7 @@ Now, when it hits it's going to decimate someone, no doubt. Hard-casting this is
 
 I could be wrong. But I'm going to pass on this one.
 
-<figure class="card-frame"><img src="http://www.wizards.com/global/images/magic/tsp/Lim_Dul_The_Necromancer.jpg"></figure>
+<figure class="card-frame"><img src="https://i.ormos.uk/cf/74/cf74c19d23f70bfd0d6a237bcc55ab8a4694c0915af743c09c3f2c89114b61a1.jpg"></figure>
 
 **Lim-Dul the Necromancer (7 Votes)  
  Status: Not Consistent Enough**  

@@ -594,7 +594,7 @@ The creature won't get tapped until the shield is actually used. Most of the tim
 
 * * *
 
-<figure class="card-frame"><a><img alt="Laccolith Rig" src="http://www.wizards.com/global/images/magic/general/Laccolith_Rig.jpg"></a></figure>
+<figure class="card-frame"><a><img alt="Laccolith Rig" src="https://i.ormos.uk/38/f6/38f658284083d6200a94b0320734b2c49b3d8d1bf50fd2e3e12e4d289cd0987f.jpg"></a></figure>
 
 **Q:** Is there a difference between combat and first strike damage? The situation I am referring to is what would happen if a **Ridgetop Raptor** enchanted with **Laccolith Rig** was blocked?  
  --Fred

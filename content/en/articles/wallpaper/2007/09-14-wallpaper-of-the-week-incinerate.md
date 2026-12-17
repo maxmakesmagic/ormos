@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Zoltan Boros & Gabor Szikszai's **[Incinerate](https://web.archive.org/web/20070914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate)** from the *Tenth Edition* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_1419_pic1_en.jpg)
+![](https://i.ormos.uk/b1/28/b128bdaed72ca145d8efe5ff91a6e0535f31521e0b47522be3e8734a154f07cb.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Incinerate_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Incinerate_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_Incinerate_800x600.jpg)
 
-![Incinerate](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)
+![Incinerate](https://i.ormos.uk/3e/6e/3e6e2f9ddaaa67aaff0a734bd9deb5af426c3a1502268ae32d6d68dcd4991c88.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20070914000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/wpotwarchive)

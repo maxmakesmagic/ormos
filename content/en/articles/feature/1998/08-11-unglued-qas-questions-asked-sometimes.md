@@ -145,7 +145,7 @@ Yes. Timmy loves 99/99 creatures.
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blacker+Lotus)](https://web.archive.org/web/19980811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blacker+Lotus)
+[![](https://i.ormos.uk/b6/b0/b6b0c87be7e3ef9a9841ab8efcb328890d684bdf76bd048c38b3778b0c3438dd.jpg)](https://web.archive.org/web/19980811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blacker+Lotus)
 
 **If [Blacker Lotus](https://web.archive.org/web/19980811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blacker+Lotus)' ability is [Interdict](https://web.archive.org/web/19980811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Interdict)ed (or [Rust](https://web.archive.org/web/19980811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rust)ed), do I still have to rip it up?**
 
@@ -691,7 +691,7 @@ No. It applies only to permanents, even though the card doesn't say so specifica
 
 * * *
 
-[![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squirrel+Farm)](https://web.archive.org/web/19980811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Farm)
+[![](https://i.ormos.uk/04/25/042511ce3fad14f012fd8fb33b2e257f868e12d09feb7f985385439dea2aeb58.jpg)](https://web.archive.org/web/19980811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squirrel+Farm)
 
 **Can I identify the artist's real name, or must I use the pseudonym on the card?**
 

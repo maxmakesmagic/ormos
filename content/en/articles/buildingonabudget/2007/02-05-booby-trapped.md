@@ -103,7 +103,7 @@ Around the time of the Constructed State Championships last year, [Bennie Smith]
 
  
 
-![Mishra, Artificer Prodigy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%2C+Artificer+Prodigy)
+![Mishra, Artificer Prodigy](https://i.ormos.uk/68/9f/689faaab2e9522ee8dd377b67e7da9d0b898e9cb4383ae7345df24b5664dc5a7.jpg)
 
 His answer? [Mishra, Artificer Prodigy](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%2C+Artificer+Prodigy) combined with [Booby Trap](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booby+Trap).
 
@@ -321,7 +321,7 @@ I also decide to go with a mini-discard theme. I’ve been itching to try out [B
  He drops [Thallid Shell-Dweller](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thallid+Shell-Dweller) and [Primal Forcemage](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Forcemage). I drop [Phyrexian Totem](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Totem), then [Blizzard Specter](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blizzard+Specter), and [Time Ebb](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Ebb) his defender with two counters on it. Hyppeyboy must also not feel like playing against this deck today, as this play draws the concession with him at 18 life.  
  Record: 7-2
 
-<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Lightning Helix" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lightning+Helix"></div>&#10;			</div>&#10;			</td>&#10;		</tr><tr><td>Of all the times not to topdeck Lightning Helix…</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Lightning Helix" src="https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg"></div>&#10;			</div>&#10;			</td>&#10;		</tr><tr><td>Of all the times not to topdeck Lightning Helix…</td>&#10;		</tr></tbody></table>
 
 **Game 10**: Torstan (R/W Boros)  
  He gets [Skyknight Legionnaire](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire), which eventually beats me down from 20 to zero. Over the course of the game, my Mishra and [Phyrexian Totem](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Totem) stare down his Sunhome Enforcer, and I drop three separate [Booby Trap](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booby+Trap)s with him at seven life. I never draw Serrated Arrows, and he never draws another [Skyknight Legionnaire](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire), [Sunhome Enforcer](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunhome+Enforcer), or [Lightning Helix](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix).  
@@ -463,7 +463,7 @@ That’s it. I’m tired of being reactive with [Booby Trap](https://web.archive
 
  
 
-![Tunnel Vision](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tunnel+Vision)
+![Tunnel Vision](https://i.ormos.uk/78/0b/780bc6e6c35576634616c2335c3fe062c43943bd87ab94160fb16f34d2412bfa.jpg)
 
 **Game 13**: JayLeeHaynes (Rakdos)  
  I hit him with [Booby Trap](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booby+Trap) and [Mishra’s Bauble](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%E2%80%99s+Bauble) once, naming Ragamuffin. I then draw double Tunnel Vision, using the first one to draw a [Booby Trap](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booby+Trap), and then using the second one to kill him with Rakdos Rats (and my second [Booby Trap](https://web.archive.org/web/20070205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Booby+Trap) named to that very card).  

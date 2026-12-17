@@ -61,4 +61,4 @@ archive_source:
   sha256: 90c7ba9fde680b4ba358ef823219cdb8e60e8aa6bd1901da0758d92911da7987
 render_recovery: []
 ---
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/AUSNAT00/images/FinalsBracket.jpg)
+![](https://i.ormos.uk/d5/81/d5817358b45047f1de0d388f2e8ae1f393c325b71b11faf770047e4ec5333779.jpg)

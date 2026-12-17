@@ -112,7 +112,7 @@ Part of what makes the art for the card stand out is that the weapon used by the
 
 ### Urza's Rage
 
-![Urza's Rage](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Rage)
+![Urza's Rage](https://i.ormos.uk/a6/01/a601e7a97324d83a9ec465b24b3bfd294f147b14347d68691eb80d21ade0046b.jpg)
 
 Art description: "Location: Koilos Battlefield. Urza, in his Titan Suit, casts a major destructive fire spell; Urza should have the amalgamated coalition symbol."
 

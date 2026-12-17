@@ -85,7 +85,7 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
-![Counterspell](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb85_pic1_en.jpg)
+![Counterspell](https://i.ormos.uk/76/d8/76d841e6104eae1cc5c9d4660db73c1886ea607aabddf5400b5065fffc9b2a4b.jpg)
 
 Well, I think we must be doing something right because my column on what we’ve been doing with blue resulted in half of my inbox filling up with emails howling, “How dare you make blue so terrible!” and the other half lamenting, “Blue isn’t actually bad.” You know you must be walking down the middle of the road when you’re getting hit by traffic going in both directions…
 
@@ -101,7 +101,7 @@ Actually, no, I don’t think that’s how things work and here’s why.
 
 It’s really bad to have your 7-mana creature or your 8-mana sorcery countered – you wind up doing nothing with your entire turn while your opponent spent just two mana stopping your threat and gets to spend the rest of his mana doing something else. Thus he trades one of his cards for one of yours (a relatively even trade) but at the same time he trades just two of his mana for 7-8 of yours (a not-so-even trade) and he can use his other mana to pull ahead in the game.
 
-![Counterspell 0wnz fatties.](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb85_pic2_en.jpg)
+![Counterspell 0wnz fatties.](https://i.ormos.uk/9e/dc/9edce47874b61c201d7ad8e6c32ae620d89c684d9a911c6da11c4a8b660d52b9.jpg)
 
 Now contrast this with the situation where you play a 2-mana creature. It’s not that big a deal to get your 2-mana creature countered because it’s an even trade both in terms of cards and mana. In addition, if your deck is chock full of relatively inexpensive threats, you will often be able to play one of more of them before your opponent can even get two blue lands into play to threaten to play a [Counterspell](https://web.archive.org/web/20030822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). And if you’ve already got a threat on the board then he can’t really afford to leave his mana untapped for counterspelling purposes because what he really needs to do is spend his mana dealing with whatever threats you’ve already gotten into play.
 
@@ -109,7 +109,7 @@ All of this is just a long-winded way of explaining why weenie swarm decks have 
 
 In fact, this trio makes up one of the familiar dances that defines *Magic* – weenie decks lose to big creature decks, but big creature decks lose to permission decks, but permission decks lose to weenie decks. The details are always much more complicated than this, and in *Magic*’s version of rock-paper-scissors rock only beats scissors about 55-65% of the time, which leaves plenty of room for a more skilled scissors player to win despite this handicap. However, at a deep theoretical level it is definitely true that permission decks beat up on decks full of expensive spells while at the same time providing food for the weenie decks.
 
-![Counter, Fast Creatures, Slow Creatures is akin to Rock, Paper, Scissors](http://media.wizards.com/legacy/global/images/mtgcom_daily_rb85_pic3_en.jpg)
+![Counter, Fast Creatures, Slow Creatures is akin to Rock, Paper, Scissors](https://i.ormos.uk/24/64/24647dd58f1cfdcf331de28e71ed5568521c2d2e537fd87ae021a64b047c2fea.jpg)
 
 One interesting way to look at this situation is in terms of predators and prey. A predator requires food to survive. Without any blue decks to prey on, the super-speedy weenie decks should go hungry, and some of them will starve to death. Meanwhile, without any of its natural enemies around, the big creature decks can come out of the woodwork. Not only are there fewer predatory blue decks around, but look at all this tasty weenie food!
 

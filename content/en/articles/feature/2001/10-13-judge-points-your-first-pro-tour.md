@@ -73,7 +73,7 @@ This may seem oversimplification, but make sure you know the rules. As good as y
 
 Study also the Penalty Guidelines. You've never before been at an event under REL 4, and things are a bit more stringent.
 
-![](http://archive.wizards.com/sideboard/images/PTNY01/998.jpg)  
+![](https://i.ormos.uk/27/0c/270cf2e9cd50612e4378c95eee30820f9a64f1c830fb27865ebd154732bdcfa4.jpg)  
 *The Head Judge will explain specific policies and procedures that the floor judges are to follow*
 
 There are some Judges who don't play much. Don't be one of them. Play as often as you can. You'll be surprised as how much a little play acuity can assist your judging when it comes to assessing a tricky situation.

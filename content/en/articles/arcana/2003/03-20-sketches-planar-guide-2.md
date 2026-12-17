@@ -87,4 +87,4 @@ Here is a large version of the final piece. The end result is one tough cleric.
 
 Finally, here is the card as you'll see it in booster packs.
 
-![Planar Guide](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Planar+Guide)
+![Planar Guide](https://i.ormos.uk/35/52/3552eb733fa47de2d0c62189634fe383bc3368508db96fc9eb254c295eb03abb.jpg)

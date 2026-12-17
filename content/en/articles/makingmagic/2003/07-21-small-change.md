@@ -129,7 +129,7 @@ When Richard Garfield made [Sandstorm](https://web.archive.org/web/2003072100000
 
 Disenchant
 
-![Disenchant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disenchant)
+![Disenchant](https://i.ormos.uk/03/4c/034c19b9addc7146c66b9c079f199be7fd42623614cf7b0f8b3027ce4e3b07df.jpg)
 
 Naturalize
 
@@ -195,7 +195,7 @@ Feral Shadow
 
 Dusk Imp
 
-![Dusk Imp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dusk+Imp)
+![Dusk Imp](https://i.ormos.uk/99/1f/991fe5a749a2f1249aafac390ef809be651f93077151b6aebb96b8a038ae2d4a.jpg)
 
 One of the frustrating parts about working on a base set development team is that you often are not allowed to repeat the card you want mechanically for other reasons. [Feral Shadow](https://web.archive.org/web/20030721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Shadow) is one such card. It's a nice simple common flier for black. The problem is the card was designed in *Mirage* as part of a three-card combo that called forth the [Spirit of the Night](https://web.archive.org/web/20030721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Night). For flavor reasons it was a night stalker. (I'd make a Kolchak joke here if I thought more than five readers would get it.) But night stalker isn't the greatest creature type for the base set. It's confusing and it alludes to something that doesn’t exist in the base set.
 
@@ -233,7 +233,7 @@ Animate Dead
 
 Zombify
 
-![Zombify](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zombify)
+![Zombify](https://i.ormos.uk/af/1a/af1adc02c8c7eda49680caac7da762d894bec95dc8492ad98302daf242f7b33e.jpg)
 
 Another card on the *Eighth Edition* wish list was "a basic re-animator spell". Nothing tricky. Not a creature enchantment or something that costs life. Just a black version of [Resurrection](https://web.archive.org/web/20030721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resurrection) costed appropriately. Because I was one of the creators of the *Eighth Edition* wish list and the lead designer of *Odyssey*, you'll notice that the set has a number of wish list cards.
 
@@ -253,7 +253,7 @@ To be blunt, we didn't like the name [Fresh Volunteers](https://web.archive.org/
 
 Disenchant
 
-![Disenchant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disenchant)
+![Disenchant](https://i.ormos.uk/03/4c/034c19b9addc7146c66b9c079f199be7fd42623614cf7b0f8b3027ce4e3b07df.jpg)
 
 Demystify
 
@@ -265,7 +265,7 @@ Once we knew that [Disenchant](https://web.archive.org/web/20030721000000/https:
 
 Exile
 
-![Exile](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exile)
+![Exile](https://i.ormos.uk/3a/a4/3aa4eb202345c00de5bb6b244f81c3f004036cc3f9be21d2ec8b8d193fb80124.jpg)
 
 Chastise
 
@@ -275,7 +275,7 @@ Chastise
 
 Opportunity
 
-![Opportunity](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opportunity)
+![Opportunity](https://i.ormos.uk/bd/b2/bdb280250ca034cd7745e98e51370b47ba0472dd310d0fca107791e8a031f7d6.jpg)
 
 Concentrate
 

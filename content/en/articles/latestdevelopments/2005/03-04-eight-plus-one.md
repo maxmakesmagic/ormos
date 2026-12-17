@@ -95,7 +95,7 @@ First things first, there are three things I'm *not* going to talk about in this
 
 The banning of eight cards in Standard (and, to a lesser extent, the restricting of [Trinisphere](https://web.archive.org/web/20050304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinisphere) in Vintage) has polarized the game's audience. There are those that simply love what we've done with the place, while others believe us to be insane, dumb, greedy, or some combination of the three. So what happened between December 1st and March 1st?
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af56_picmain_en.jpg)
+![](https://i.ormos.uk/29/ea/29ea3f376048e1b06c1fe22637d2b3dd77f2a69723f522f135da14747f4ea969.jpg)
 
 Was Standard that bad? Was the format actually not diverse enough, and not solvable enough? Looked at purely analytically, the format probably wasn't *that* bad. Decks emerged that could beat Affinity. You could play something other than Affinity or Tooth and Nail and have a decent chance to succeed. If the DCI attempted to solve every issue as if it were a complicated math problem, we very well might have done nothing *again*.
 

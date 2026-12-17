@@ -559,7 +559,7 @@ A little February tournament in Columbus, Ohio had shockwaves that are still rev
 
  
 
-![Goblin Charbelcher](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Charbelcher)
+![Goblin Charbelcher](https://i.ormos.uk/04/40/0440a60b8646087f4221a26bb9cd46f1999e3569d34fa68dba728c9646b13db9.jpg)
 
 How does this thing work? Quite simply, it tries to play [Goblin Charbelcher](https://web.archive.org/web/20050104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher) and kill you as soon as possible. That's why it only has two lands. The pilot may well have played [Land Grant](https://web.archive.org/web/20050104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Land+Grant) to find one of them. The hope is that by activating the [Goblin Charbelcher](https://web.archive.org/web/20050104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Charbelcher), they will be able to do 20 damage before seeing the other.
 

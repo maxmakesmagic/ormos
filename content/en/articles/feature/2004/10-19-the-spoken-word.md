@@ -103,7 +103,7 @@ Trust no one.
 
 ### Mix It Up
 
-![](http://media.wizards.com/legacy/global/images/mtgcom_daily_af41_picmain_en.jpg)
+![](https://i.ormos.uk/99/ba/99bae0ed7c606d3505741f28a0ac8e7edc2c5217203d339958841a71a6a0f894.jpg)
 
 Deal Damage into your Samurai deck, the game will be much more relaxed, your opponent will probably forget what's in your graveyard, and the next thing you know… “GOTCHA!”
 

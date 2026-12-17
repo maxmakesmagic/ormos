@@ -86,4 +86,4 @@ Here is a large version of the final piece. The bony protrusions and column of f
 
 Finally, here is the card as you'll see it in booster packs.
 
-![Kilnmouth Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kilnmouth+Dragon)
+![Kilnmouth Dragon](https://i.ormos.uk/90/e1/90e11626f4ade633301a4c2ac2cde30a2799a51a186cf4f0bd5172361bb3caeb.jpg)

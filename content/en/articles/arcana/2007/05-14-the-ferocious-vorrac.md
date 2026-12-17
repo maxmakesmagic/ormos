@@ -110,7 +110,7 @@ A vorrac is a green-aligned beast native to the plane of Mirrodin. It's a boarli
 
 Artificers on Mirrodin were responsible for the Clockwork Vorrac, a magically animated metal version of the boar-beast. The Viridian elves of the Tangle hunted this unnatural abomination.
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Clockwork Vorrac" src="https://i.ormos.uk/47/82/478263143061e8f4bf3c94cf6b7481759440248658ab2c138087054c598878c8.jpg"></a></figure>&#10;</td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Vorrac Battlehorns" src="http://www.wizards.com/global/images/magic/general/Vorrac_Battlehorns.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Clockwork Vorrac" src="https://i.ormos.uk/47/82/478263143061e8f4bf3c94cf6b7481759440248658ab2c138087054c598878c8.jpg"></a></figure>&#10;</td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Vorrac Battlehorns" src="https://i.ormos.uk/5d/a5/5da52355d15144559344bbec5b1a53e567060580779f1cd4f48ccd7eb0d85aeb.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 Vorrac Battlehorns shows the tusks of a vorrac forged into a hand-held weapon, magically infused with the beast's unstoppable ferocity.
 

@@ -81,7 +81,7 @@ It is almost impossible to imagine that just three seasons ago Olivier Ruel was 
 
 Olivier had been taking advantage of the Grand Prix scene long before the Road Warrior category came online but during the 2003 season he was not only missing the Top 8 – he was constantly falling short of the money and enough Pro Points to remain qualified for the Pro Tour. Heading into [Pro Tour-Amsterdam](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam), Olivier fully expected that tournament to be his last. He would go onto make the Top 8 of that tournament – his only Limited Top 8 out of five such career finishes. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/PTOSA02/832.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Olivier from his first PT Top 8 in Osaka.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/04/fe/04fedd0a024a4823826109ab0c7ccc4e376b85abf639bb3ef191aebac1139a95.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Olivier from his first PT Top 8 in Osaka.</td>&#10;    </tr>&#10;  </tbody></table>
 
 He has never looked back.
 
@@ -105,7 +105,7 @@ Olivier has reaped over $60,000 in winnings and accumulated roughly 120 Pro Poin
 
 Most players have modest goals of Pro Tour success. Some want to make Day Two and finish in the money. Once they have demonstrated that they can win money, they start tallying up their Pro Points and figuring what they need to gravy train for next season. It is unfathomable to all but the most elite **Magic** players to have such long-range goals as passing Jon Finkel on the winners' list or racking up the most Grand Prix Top 8 finishes in the game's history. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/pthon06/t8_oruel.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Ruel said his Top 8 in Honolulu was his greatest joy as a Magic player.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/8d/50/8d50c499fccd54a33406d2428305c140b71c05dabea6c672ac233ed0808789cf.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>Ruel said his Top 8 in Honolulu was his greatest joy as a Magic player.</td>&#10;    </tr>&#10;  </tbody></table>
 
 Olivier likes to see where he stands and sets the goals but claims to put them out of his mind when he plays in competition.
 
@@ -129,7 +129,7 @@ When asked who his main rivals for this year's Player of the Year crown are, Oli
 
 The friendship between Kenji and Olivier that was forged in the heat of last year's Player of the Year race lent every event in the closing days of the season a special drama. In the weeks before Worlds, Oliver, Kenji, and Masashi Oiso were all in China for Grand Prix-Beijing that was critical to the race. It's the one time that Olivier felt that he let the escalating temperature get to him. 
 
-<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/GPNAP02/888.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>At one time called the clown prince of Magic, Olivier's game is no joke.</td>&#10;    </tr>&#10;  </tbody></table>
+<table>&#10;    <tbody><tr>&#10;      <td>&#10;        <img src="https://i.ormos.uk/16/bb/16bb138e90fb07c51ca57a42f9a8c4a683836347bcfc65a010d0362a9f7c90a9.jpg">&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>At one time called the clown prince of Magic, Olivier's game is no joke.</td>&#10;    </tr>&#10;  </tbody></table>
 
 “Grand Prix-Beijing was so tense,” he recalled. “I am already in Top 8 with two rounds to go and I played Kenji, who needed a win. I didn't concede and beat him. I felt so bad about it. I should have conceded that match. I was thinking too much about the race. Then he won his last round, and we played again in the quarters and the winner had to play Oiso.
 

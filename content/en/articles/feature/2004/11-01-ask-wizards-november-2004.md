@@ -184,7 +184,7 @@ render_recovery: []
 
 ### November 17, 2004
 
-![Ferocious Charge art](http://archive.wizards.com/global/images/mtgcom_askwizards_1104_pic2_en.jpg)
+![Ferocious Charge art](https://i.ormos.uk/15/6d/156ddde2057cfce025907d8f19d0aa540b45d1e110d5586b6f57d94ecd17bab0.jpg)
 
 **Q:** "I was looking at [Ferocious Charge](https://web.archive.org/web/20041101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ferocious+Charge) and saw in the bottom left corner two elves running away. Are those the elves [Glissa](https://web.archive.org/web/20041101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa) and her friend at the beginning of the story *The Moons of Mirrodin*?"  
  --Nick  
@@ -325,7 +325,7 @@ render_recovery: []
 
 **A:** From **Paul Sottosanti**, **Magic** R&D:
 
-![Daniel Zink's 2003 World Championship deck](http://archive.wizards.com/global/images/mtgcom_askwizards_1104_pic1_en.jpg)
+![Daniel Zink's 2003 World Championship deck](https://i.ormos.uk/01/6e/016e13a801d0b9eb69493d1b36a3b1c03fdcbd64ce769510ad59075a0e42eaf9.jpg)
 
 "After each World Championships, we create commemorative versions of four of the top decks so that players around the world can see what it's like to play those matchups for themselves. The cards aren't tournament legal (if they were, values for the cards contained inside would plummet) so they have gold borders and each year has a special design for the back. In this case, the 2003 World Championships were held in Berlin, and the reprinted decks are the following:"
 

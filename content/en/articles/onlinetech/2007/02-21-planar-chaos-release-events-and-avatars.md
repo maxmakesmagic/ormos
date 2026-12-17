@@ -451,7 +451,7 @@ Newcomer U/B TrinketTog proves it has the tools to be a real contender in this f
 
 On Monday, February 26 at 9:00 a.m. PST, *Planar Chaos* goes on sale in the **Magic** *Online* store. *Planar Chaos* becomes legal in all online Constructed formats the day it goes on sale, so all casual rooms and Constructed queues will use *Planar Chaos* starting that date. Constructed Premier events, however, will not run until Tuesday, March 13 and will use *Planar Chaos* starting on that date. *Planar Chaos* draft queues begin on Monday, March 5 at 10:00 a.m. 
 
-![](http://www.wizards.com/global/images/Magic_expansion_planarchaos_expansionLogo_en.jpg)
+![](https://i.ormos.uk/80/f2/80f2942457b596429175c5af5c130374c6eb12b6fe8c79fe5ece3c97cf028103.jpg)
 
 *Planar Chaos* Release events begin Thursday, March 1, and will last until Monday, March 12. Detailed information will be posted shortly [here](https://web.archive.org/web/20070515042606/http://www.wizards.com/default.asp?x=magic/magiconline), but let me just quickly highlight the different kind of tournaments you can enter. 
 

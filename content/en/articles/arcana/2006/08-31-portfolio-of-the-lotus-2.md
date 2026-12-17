@@ -61,7 +61,7 @@ archive_source:
   sha256: b962112567fed14b3157f9d3236d3ea401d3668b12f57870cdcb1a621717a5f3
 render_recovery: []
 ---
-> ![Black Lotus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Lotus)
+> ![Black Lotus](https://i.ormos.uk/60/ac/60ac2d1616996ec5f1174f85d5040611e084b49ca3c1de4d1514bf329dd4b882.jpg)
 > 
 > *“Hard to imagine,” mused Hanna, stroking the petal, “such a lovely flower inspiring such greed.”* ([Lotus Petal](https://web.archive.org/web/20060831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Petal))
 
@@ -78,7 +78,7 @@ The very word “Lotus” has an almost supernatural gravity in **Magic**. When 
 
 *Unglued* and *Unhinged* both had “bigger and better Lotus” gags in them. Who could resist making a card *better* than the legendary [Black Lotus](https://web.archive.org/web/20060831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)? Of course, one of them you have to tear up to get that mana out and the other costs 15, but the original is pretty hard to top.
 
-<table><tbody><tr><td><div><div><img alt="Blacker Lotus" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Blacker+Lotus"></div></div></td>&#10;						<td><div><div><img alt="Mox Lotus" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mox+Lotus"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Blacker Lotus" src="https://i.ormos.uk/b6/b0/b6b0c87be7e3ef9a9841ab8efcb328890d684bdf76bd048c38b3778b0c3438dd.jpg"></div></div></td>&#10;						<td><div><div><img alt="Mox Lotus" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mox+Lotus"></div></div></td></tr></tbody></table>
 
 Take a look at Randy Gallegos's [Lotus Blossom](https://web.archive.org/web/20060831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Blossom). The morning light of a Tolaria valley puts a coppery cast on the petals—a neat effect on this *Urza's Saga* iteration of the mana-generating artifact.
 
@@ -92,7 +92,7 @@ Martina Pilcerova's [Gilded Lotus](https://web.archive.org/web/20060831000000/ht
 
 Lotuses aren't common—but their petals were back in *Tempest*. And when *Invasion* got a 4/4 flyer with five-color mana generation abilities—well, the flavor text explains it all.
 
-<table><tbody><tr><td><div><div><img alt="Lotus Petal" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lotus+Petal"></div></div></td>&#10;						<td><div><div><img alt="Lotus Guardian" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lotus+Guardian"></div></div></td></tr></tbody></table>
+<table><tbody><tr><td><div><div><img alt="Lotus Petal" src="https://i.ormos.uk/c0/8b/c08ba8b77e572a4de0608de4aab191f44694ecb855ab2ed2e9cac07c95941129.jpg"></div></div></td>&#10;						<td><div><div><img alt="Lotus Guardian" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lotus+Guardian"></div></div></td></tr></tbody></table>
 
 Now look at *Time Spiral's* Lotus Bloom by Mark Zug. See the characteristic pattern of the central seed pod and the subtly ridged petals? The coloration is important here as well—you'll learn more about the blue field in the background as you see more of *Time Spiral*.
 

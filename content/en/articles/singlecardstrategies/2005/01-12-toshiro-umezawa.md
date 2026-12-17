@@ -634,7 +634,7 @@ There are a *ton* of [instants](https://web.archive.org/web/20050112000000/http:
 
 ### In the yard
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/GPCOPENHAGEN00/images/sturla.bingen.gif"><br><i>Sturla Bingen, GP Copenhagen '00</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/4f/87/4f87eb5644a476f43a0b37c59d165b0381817b632a21861e19ac0447e79d76ba.gif"><br><i>Sturla Bingen, GP Copenhagen '00</i></td></tr></tbody></table>
 
 Getting these instants in the yard comes in three basic categories: Natural Accumulation, Greased Accumulation, and actual Dedicated Accumulation.
 

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Matt Cavotta's **Takeno, Master Samurai** from the upcoming *Champions of Kamigawa* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_637_pic1_en.jpg)
+![](https://i.ormos.uk/f8/45/f84538600abc0bc0034d8c3ce9bee9130343a16503d029d8f14ac1bc6ff22497.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_TakenoMasterSamurai_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_TakenoMasterSamurai_1024x768.jpg)  

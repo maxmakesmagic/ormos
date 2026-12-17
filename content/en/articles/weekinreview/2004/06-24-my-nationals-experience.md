@@ -349,7 +349,7 @@ For me this was the third time I attended U.S. Nationals as a competitor. It was
 
 I was not going to attend U.S. Nationals, because I did not believe I would do well. After all, I have never really drafted *Fifth Dawn*, nor played Skullclamp-saturated Standard. I went mostly because my store had a dealer table at the show and I needed to be there for work. Of course, it would have been a crime not to play once I was already in Kansas City, and so my “testing” began at the North American Challenge, where I actually spent an entire day watching Standard matches being played out.
 
-![](http://www.wizards.com/sideboard/images/usnat04/fm5_2.jpg)
+![](https://i.ormos.uk/b7/d3/b7d34b4dc16049cd781e7bbc6ee0165f7601bda28e5b23e4082a5471a1efa71f.jpg)
 
 Even though Affinity won that tournament, I walked away from it feeling that Elf and Nail was the best deck to play in this format. I relayed this feeling to my teammate Justin Gary. Justin is in the same boat as me. He had to cut down on **Magic** over the course of the last year because he was in law school. The school is out for the year though, and he was itching to practice for the tournament. So we threw all the popular Standard decks together and spent a few hours over the course of a week testing them. We were frustrated that no deck, no matter how tweaked, was beating Affinity consistently.
 
@@ -443,7 +443,7 @@ I went on to win my next two matches, ending up tied for first place with thirte
 
 One more draft to get through before returning to the more familiar ground of constructed play. I managed to get an insane deck that time, picking up a Skullclamp, Leonin Bola and two Trinket Mages to fetch them. The rest of the deck was not too shabby either, a solid blue-white beatdown strategy. I beat up on my first two opponents (including a [feature match against Gabe Walls](/en/events/2004/usnat04/2004-united-states-national-championship-feature-match-14)) and only lost to Bill Stead in the final round. It was close but his deck was as good as mine and his draws were slightly better. Overall, I certainly could not complain.
 
-![](http://www.wizards.com/sideboard/images/usnat04/fm11_1.jpg)
+![](https://i.ormos.uk/48/64/486435d84cceecd7f3aec2289ca06c28dc4f9607a4d3da4dd0270e83e911917f.jpg)
 
 Four rounds of Constructed to go and two match wins needed to top 8. I [faced off](/en/events/2004/usnat04/2004-united-states-national-championship-feature-match-3) against teammate Zvi Mowshowitz playing Seth Burn's Artifact Goblins. I had Zvi's exact deck and sideboard list in my deck, as my employee built his deck out of my store's cards on Thursday. Although it was tempting, I did not browse the list prior to playing Zvi. To be fair, I already knew more about his deck than he knew about mine. I beat him in the first game. Zvi did not know my sideboard and almost had an aneurysm after I blew up four of his lands in a row on turns three through six! He was astounded to find out that our sideboarding strategy against Goblins involves boarding in eight land destruction spells! It may not be obvious, but it makes perfect sense once you think of it. Goblins are incapable of winning this matchup off their 1/1 creatures. They need Clickslithers, Goblin Goons and Siege-Gang Commanders. If you can prevent them from casting these creatures early, you can easily outrace them with Rorix or even just Avaraxes. 
 

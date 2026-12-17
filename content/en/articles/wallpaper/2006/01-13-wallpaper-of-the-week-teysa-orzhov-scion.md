@@ -62,12 +62,12 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Todd Lockwood's **[Teysa, Orzhov Scion](https://web.archive.org/web/20060113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teysa%2C+Orzhov+Scion)** from the *Guildpact* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_992_pic1_en.jpg)
+![](https://i.ormos.uk/69/83/69832cb73dec01f2073bcdb5f9fa3d039f7c4a7bfff1470702e867675a02c1b3.jpg)
 
 [1280x1024 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_TeysaOrzhovScion_1280x1024.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_TeysaOrzhovScion_1024x768.jpg)  
 [800x600 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_TeysaOrzhovScion_800x600.jpg)
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_992_pic2_en.jpg)
+![](https://i.ormos.uk/60/40/60404834a40fb0beaacf7876c2c2323b26cd1d277e46890acef4df69a980310b.jpg)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20060113000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

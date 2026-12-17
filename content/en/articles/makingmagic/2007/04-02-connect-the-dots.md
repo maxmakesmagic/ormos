@@ -81,7 +81,7 @@ render_recovery: []
 
 I believe that every person has a topic of passion. That is, for each person there is some subject that fascinates them to such a degree that they feel compelled to continually learn more about it. With knowledge, this topic of passion becomes a recurring theme that the person keeps being drawn to. Eventually, the person begins looking inward to see how this topic interacts with their own life. Finally, the person comes to find a way to put their own stamp on the topic to demonstrate how it has affected them. Today's column is about my topic of passion – something that I believe is fundamental for good game design. In fact, I believe it is fundamental for art of any kind. What is my topic of passion? Creativity.
 
-![Flame_kin_Zealot](http://www.wizards.com/magic/images/cardart/RAV/Flame_kin_Zealot.jpg%0A%09%09%09)
+![Flame_kin_Zealot](https://i.ormos.uk/f1/a9/f1a9ea31774b072ba6d6c1f9781aed9724d22c751be783a83878a3652f565b24.jpg)
 
 Here's what I have in store for you today. I'm going to talk a bit about how creativity came to be my topic of passion. Then I am going to walk you through some of the basics about it. Next I will explain my theory behind what I believe creativity is. Then I will give all of you some tips on how I believe anyone can become more creative. Sound good? Then let's get this column started.
 
@@ -99,7 +99,7 @@ Before I dive headlong into the topic, I'd like to explain how creativity went f
 
 ![Zephids_Embrace](https://i.ormos.uk/39/6b/396bf29d12fabd93b22fa662bb958dff515e797a749469a7c7ff6807fc2f2a18.jpg) While I have always seen my creativity as a blessing, it did have a side effect when I was young. It made me appear weird to the other kids. It was clear that I just thought about things differently. And as a kid, being different is not exactly the way to enhance one's social standing. I never minded being different (actually I quite enjoyed it), but being shunned is never a pleasant experience, especially in the free-for-all, Lord of the Flies existence of childhood. 
 
-![Flame_kin_Zealot](http://www.wizards.com/magic/images/cardart/RAV/Flame_kin_Zealot.jpg%0A%09%09%09)
+![Flame_kin_Zealot](https://i.ormos.uk/f1/a9/f1a9ea31774b072ba6d6c1f9781aed9724d22c751be783a83878a3652f565b24.jpg)
 
 I think a big part of my desire to understand creativity, and in turn my own creativity, was my quest to understand why I thought the way I did. Ultimately, it was my understanding of my own creativity that has led me to having a better understanding of creativity in general. After reading numerous books by various experts I realized that each person that studied creativity approached it from their own vantage point. While this did lead to a few universal truths (once again, more on those in a minute), mostly it created lots of contradictions.
 
@@ -148,7 +148,7 @@ The most common example is this: I tend to talk stream of consciousness. Basical
 
 Another common problem I've encountered is when I get into an argument with someone and I realize halfway through the argument that we're not arguing about the same thing. I've interpreted something that's completely different from what they've intended. The interesting thing is that often the miscommunication stems from each of us hearing the same sentence. I seem to have a habit of finding the less obvious interpretation.
 
-![Laquatuss_Creativity](http://www.wizards.com/magic/images/cardart/OD/Laquatuss_Creativity.jpg%09)
+![Laquatuss_Creativity](https://i.ormos.uk/b1/25/b1251f779ad9af3c5588bd06abfe45213e5601c8834e2b32ca7379f48e92fab3.jpg)
 
 ![Laquatuss_Creativity](https://i.ormos.uk/b1/25/b1251f779ad9af3c5588bd06abfe45213e5601c8834e2b32ca7379f48e92fab3.jpg)
 

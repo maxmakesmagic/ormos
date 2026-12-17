@@ -186,7 +186,7 @@ Now that I've had a chance to say hello, let's start hitting the books.
 
 **\*Extra\*** Before the Paris mulligan existed, you couldn't take a mulligan if you had any mixture of lands and spells. Try imagining looking at an opening hand of 5 expensive spells and two [Temple of the False God](https://web.archive.org/web/20040821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temple+of+the+False+God)s, and you'll see that Paris is the place to be.
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/gpnj04/day1.jpg)
+![](https://i.ormos.uk/05/9f/059fb13ba8c5b52ccf245b64954eaf5aa5d207b2b25d35a25e404a761fc57a91.jpg)
 
 Alright class, it's time to hop on the *Magic* bus! Our first Saturday School field trip takes us to Elizabeth, New Jersey for [Grand Prix New Jersey](https://web.archive.org/web/20040821000000/https://magic.wizards.com/en/events/coverage/jss-champion-dominates-new-jersey). The GPNJ venue has hosted Regionals as well as the NJ prereleases, but it's better known as a recreational sports complex. From the GP room we could overlook bumper cars and indoor soccer fields with paintball and rock climbing as well. David Vogin was flown in from France to head judge, and here are the types of questions that pro players and up-and-comers threw at the staff last weekend.
 

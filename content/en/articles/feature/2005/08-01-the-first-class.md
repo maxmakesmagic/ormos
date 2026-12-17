@@ -1176,7 +1176,7 @@ Comer is looking forward to another trip to Japan for the induction ceremony, an
 
 "I will definitely attend \[the induction ceremony\]. I have really enjoyed every trip I have taken to Japan. It is a wonderful country with wonderful people. I hope to take some sightseeing in before the events start. I will also play. Of course, working for Wizards prevents me from playing in sanctioned events like the Pro Tour and the side drafts, so I am not sure who I will play against. I am sure I will find somebody!"
 
-<table><tbody><tr><td><img src="http://www.wizards.com/sideboard/images/PTBAR01/450.jpg"><br><i>Not even facing the German Juggernaut in the finals of Barcelona could wipe the smile off Alan's face.</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/df/73/df7390bcc87fa68e0ea406cd54f901957268938cee9f9ecbefc6915ee4fdcce9.jpg"><br><i>Not even facing the German Juggernaut in the finals of Barcelona could wipe the smile off Alan's face.</i></td></tr></tbody></table>
 
 That is not to say that Comer dismisses the possibility of a return the Pro Tour. He is quite happy to have a lifetime qualification for the Pro Tour safely tucked away in his back pocket. "I am sure that one day I will use it. If I ever leave Wizards of the Coast, I will certainly go back to playing on the Pro Tour."
 

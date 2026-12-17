@@ -521,7 +521,7 @@ The Green/Blue rank-and-file do a great job of being splashy and offering powerf
 
 But what creatures should make the guild hum when all the marbles are on the line? What Simic creatures should raise the Green/Blue banner on the tournament tables, trying to compete with the Loxodon Hierarchs, Burning-Tree Shamans, and Keigas of the world?
 
-### <figure class="card-frame"><a><img alt="Sporeback Troll" src="http://www.wizards.com/global/images/magic/general/Sporeback_Troll.jpg"></a></figure>
+### <figure class="card-frame"><a><img alt="Sporeback Troll" src="https://i.ormos.uk/0d/06/0d06745766748c1470d3c68e06c6de0b3ecc7eaf9f68d4bcad6e9fce92a85871.jpg"></a></figure>
 
 Sporeback Troll
 
@@ -562,7 +562,7 @@ I already discussed this guy's fate, but it was actually a pretty agonizing proc
 
 I was a little worried when, at the Prerelease, a couple players expressed opinions that they thought the Frogling was “stupid” in an overpowered way, but initial glances at Regionals Top 8 decklists show him to be in a pretty good place, giving Green/Blue creature decks a bit of backbone in an environment that is packed with removal.
 
-### <figure class="card-frame"><a><img alt="Cytoplast Root-kin" src="http://www.wizards.com/global/images/magic/general/Cytoplast_Root_kin.jpg"></a></figure>
+### <figure class="card-frame"><a><img alt="Cytoplast Root-kin" src="https://i.ormos.uk/6b/0f/6b0f58d6cef572a35f8573088e9b1780e3bdaeb1477cf8cb4ca69a9ea90738e3.jpg"></a></figure>
 
 Cytoplast Root-kin
 

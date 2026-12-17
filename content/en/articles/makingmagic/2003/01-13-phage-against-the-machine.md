@@ -91,7 +91,7 @@ In a few weeks' time, the *Legions* set will be released. In it will be a very c
 
 Now, last week I promised "a creature that does something never before done in the **Magic** game." I guess it's time I delivered on my promise:
 
-![Phage the Untouchable](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phage+the+Untouchable)
+![Phage the Untouchable](https://i.ormos.uk/b3/cf/b3cfc1d79c6ebd9a0d68138969948c75be534810d7341cf9fe1a4f792d4ab05f.jpg)
 
 > **Aside #3**
 > 

@@ -139,7 +139,7 @@ render_recovery:
 
 So there we were, eating at Plataforma. Late spring, 1997. It was me, Mike Turian, and Mike Flores at one end of the table, several members of Team Deadguy at the other--Dave Price, shrouded behind a cloud of smoke and stacks of empty beer glasses, was still stewing over his loss to the infamous Mike Long in the finals of the first-ever North American Grand Prix--and a whole random assortment of gamers in between. We were eating meat and talking about how fun Magic was. We all generally agreed that it was good times, but then a low, quiet voice chimed in and disagreed.
 
-![](http://www.wizards.comhttp//www.wizards.com/sideboard/images/gplon02/895.jpg)
+![](https://i.ormos.uk/d9/80/d980f208e05848025dec40bd444380018db852c01b8f8ed4245497ca34054afe.jpg)
 
 As-yet-unknown Dutch phenom Bram Snepvangers had tagged along--he was in town visiting family or some such--and the first words he said were, “Magic is not silly enough for me.”
 

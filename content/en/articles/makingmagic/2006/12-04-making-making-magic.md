@@ -77,7 +77,7 @@ archive_source:
   sha256: acde100785c9e1de769ffdf44d1e6bbef10b07d4ee295bfcc46ec1c611ca5229
 render_recovery: []
 ---
-![Spectral_Searchlight](http://www.wizards.com/magic/images/cardart/RAV/Spectral_Searchlight.jpg%0A%09%09%09)
+![Spectral_Searchlight](https://i.ormos.uk/3d/16/3d166337fce7616bdffcdf7d92ae730aadca370fd1b9fd0f29f141e4dca52c8c.jpg)
 
 ![Spectral_Searchlight](https://i.ormos.uk/3d/16/3d166337fce7616bdffcdf7d92ae730aadca370fd1b9fd0f29f141e4dca52c8c.jpg)
 
@@ -95,7 +95,7 @@ Once I starting working for R&D, I became the R&D liaison with *The Duelist*. Th
 
 <table><tbody><tr><td><b>Quick trivia</b>: <i>Question Mark</i> didn’t actually start on Sideboard.com. What site did it start on? Click here to reveal.<br>The Magic Dojo</td>&#10;		</tr></tbody></table>
 
-![Question_Elemental](http://www.wizards.com/magic/images/cardart/UNH/Question_Elemental.jpg%0A%09%09%09)
+![Question_Elemental](https://i.ormos.uk/6c/21/6c21ae3b263c6640060361102fe606a3cbd768b06318a4bc596eaa800204c6e8.jpg)
 
 ![Question_Elemental](https://i.ormos.uk/6c/21/6c21ae3b263c6640060361102fe606a3cbd768b06318a4bc596eaa800204c6e8.jpg)
 
@@ -115,7 +115,7 @@ This meant that the site had to have a number of “behind the scenes” columns
 
 For starters, I take the fact that “Making Magic” is the design column very seriously. I feel it is my job to give the readers an insight into **Magic** design. I do this in several ways:
 
-![Inner_Sanctum](http://www.wizards.com/magic/images/cardart/WL/Inner_Sanctum.jpg%0A%09%09%09)
+![Inner_Sanctum](https://i.ormos.uk/97/50/97509f3877adfc1e837b4fe758a262a915176dc4f5dd7297190a31b50b99829d.jpg)
 
 ![Inner_Sanctum](https://i.ormos.uk/97/50/97509f3877adfc1e837b4fe758a262a915176dc4f5dd7297190a31b50b99829d.jpg)
 
@@ -123,7 +123,7 @@ For starters, I take the fact that “Making Magic” is the design column very 
 
 **The Nuts and Bolts**: Another role of a design column is that of a teacher. If I want you to appreciate what we are doing it is my responsibility to teach you enough to be able to recognize it. One of the major reasons we have behind-the-scenes columns is because we spend so much time perfecting the details, it’s important to us that our audience have the sophistication to appreciate them. As an example, we started “Taste the Magic” because we realized that there wasn’t a venue for allowing the audience to understand all the work that was being done by the creative team. Having a voice to point out facets each week allows us to educate the audience and in turn enhance the product because that audience now has better appreciation. The same is true for “Making Magic.” The fact that the **Magic** audience now talks about Timmy, Johnny and Spike or how linear a mechanic is or how a color’s philosophy is represented means that I’ve been doing my job.
 
-![Grinding_Station](http://www.wizards.com/magic/images/cardart/5DN/Grinding_Station.jpg%0A%09%09%09)
+![Grinding_Station](https://i.ormos.uk/9d/49/9d497f45c9f8a8239ee645f8117bfd1759ef52147a879ef696983f6d798ba549.jpg)
 
 ![Grinding_Station](https://i.ormos.uk/9d/49/9d497f45c9f8a8239ee645f8117bfd1759ef52147a879ef696983f6d798ba549.jpg)
 
@@ -137,7 +137,7 @@ But how does it get created? Interestingly, a lot like a **Magic** expansion get
 
 **#1: Figure Out What The Column/Set Is About** – A very simple novice mistake in both writing and card design is to start before you really know what you’re doing. I’m not saying that you should have everything figured out, but you need to at least know the big picture. What is the column/set about? For a column, that means knowing your topic. For an expansion, that means knowing your theme.
 
-![Lifeline](http://www.wizards.com/magic/images/cardart/UZ/Lifeline.jpg%0A%09%09%09)
+![Lifeline](https://i.ormos.uk/c6/c2/c6c2873c71d300e4c0e44ab6d7306ab27a4d091dfad50fd92f623d020cb4d95b.jpg)
 
 ![Lifeline](https://i.ormos.uk/c6/c2/c6c2873c71d300e4c0e44ab6d7306ab27a4d091dfad50fd92f623d020cb4d95b.jpg)
 
@@ -151,7 +151,7 @@ For an expansion, this step is all about figuring out what area you’re plannin
 
 **#2: Work Out Your Structure** – Okay, you know what your column/set is about. The next step is figuring out the framework. How are you going to approach your topic/theme? What do you have to say or show off about it? In art, for example, most painters will sketch out a rough idea of what they are thinking about. The sketch is often simple and purposefully leaves out details, but it gives the artist a general overview of where they’re going. And yes, as an artist gets better (as does a writer or designer) this process gets more internalized. In the early days as both a writer and a designer I used to do outlines. They had the same function as the sketches as they gave me a sense of what went where. Over the years, I have learned to internalize much of what I used to write out. But my advice to anyone beginning to learn a creative art is to make use of writing down your preplanning step. The act of seeing what you plan is invaluable.
 
-![Hatching_Plans](http://www.wizards.com/magic/images/cardart/GPT/Hatching_Plans.jpg%0A%09%09%09)
+![Hatching_Plans](https://i.ormos.uk/59/07/5907c1a69077f6a7f4d7b3a3b641fb034500a55838a785b480bcd7ae4a83f063.jpg)
 
 ![Hatching_Plans](https://i.ormos.uk/59/07/5907c1a69077f6a7f4d7b3a3b641fb034500a55838a785b480bcd7ae4a83f063.jpg)
 
@@ -165,7 +165,7 @@ What this means to my column is that if the topic or structure aren’t going to
 
 In an expansion, this means making sure you have some cool one-ofs. That is, cards that by themselves will just get noticed. Sizzle can also be beefed up with a cool cycle (especially at rare) that draws attention to itself. The point of this category is that you have to understand pretty early what’s going to carry your column/set. The first two categories will do a lot of the job, but not all of it. A set is defined by its most memorable cards.
 
-![Stitch_in_Time](http://www.wizards.com/magic/images/cardart/GPT/Stitch_in_Time.jpg%0A%09%09%09)
+![Stitch_in_Time](https://i.ormos.uk/7a/8a/7a8a8626e1e99be63ce3b5b8747c2aa668742c9776d8a39d82007711b14101c3.jpg)
 
 ![Stitch_in_Time](https://i.ormos.uk/7a/8a/7a8a8626e1e99be63ce3b5b8747c2aa668742c9776d8a39d82007711b14101c3.jpg)
 
@@ -177,7 +177,7 @@ Why have I been writing for as long as I have? I estimate that I’ve written ov
 
 **#5: Lots of Polish** - Wait, you’re not done yet. Once you’ve finished your first pass, it’s time to review what you’ve done. If possible, by the way, give yourself some time before you do. The fresher perspective you have the better your internal review will be. The condensed time of a weekly deadline keeps me from doing more than one or two rewrites on a column. Expansions, on the other hand, are constantly reworked and retweaked. And this is before development gets their hands on it.
 
-![Exploration](http://www.wizards.com/magic/images/cardart/UZ/Exploration.jpg%0A%09%09%09)
+![Exploration](https://i.ormos.uk/a1/f9/a1f90ca37e6456f7efafd7649e720c14c4cd37477df0310b978605a069fe1e51.jpg)
 
 ![Exploration](https://i.ormos.uk/a1/f9/a1f90ca37e6456f7efafd7649e720c14c4cd37477df0310b978605a069fe1e51.jpg)
 

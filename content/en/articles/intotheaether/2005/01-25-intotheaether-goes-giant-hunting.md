@@ -92,7 +92,7 @@ Usually, online Two-Headed Giant involves decks made from an Online Extended car
 
  
 
-![Test of Endurance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Test+of+Endurance)
+![Test of Endurance](https://i.ormos.uk/e5/ce/e5ce0ed8c7eb87fd88fd3461e489e1d03162ba44640015fb63f3124398d6b221.jpg)
 
 Also, it's worth noting that some cards are just functionally different when it comes to Two-Headed Giant online. For example, [Test of Endurance](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Test+of+Endurance) may sound like an easy win, until you realize you actually need to reach one hundred life rather than fifty (50 per head, which means 150 total for Three-Headed Giant!). What does [Biorhythm](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biorhythm) do in Two-Headed Giant? Each team ends up with life equal to the total number of creatures that team controls.
 
@@ -108,7 +108,7 @@ Speaking of wacky...
 
  
 
-![Kokusho, the Evening Star](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kokusho%2C+the+Evening+Star)
+![Kokusho, the Evening Star](https://i.ormos.uk/70/d3/70d3428dd332ce2ac26fdc265d25ce43a074f70c021c9da1ca454e824a7c20b7.jpg)
 
 There are basically two approaches to playing Two-Headed Giant online. The first--and by far the most common--approach is to show up with your multiplayer deck and look for an open slot at a table. I'll cover this “pick-up game” approach today. The other approach is to actually build a pair of decks with a friend or Clan-mate that have synergy with one another, which I'll cover next week.
 
@@ -270,7 +270,7 @@ Xile4you decided to flashback his [Roar of the Wurm](https://web.archive.org/web
 
  
 
-![Kilnmouth Dragon](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kilnmouth+Dragon)
+![Kilnmouth Dragon](https://i.ormos.uk/90/e1/90e11626f4ade633301a4c2ac2cde30a2799a51a186cf4f0bd5172361bb3caeb.jpg)
 
 Ironman 21 played a Mountain, thought for a bit, then played a 13/13 [Kilnmouth Dragon](https://web.archive.org/web/20050125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kilnmouth+Dragon) (two more Myr).
 

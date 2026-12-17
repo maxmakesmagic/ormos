@@ -75,4 +75,4 @@ Of course, the goblin is still consumed in the reaction.
 ![Goblin Flectomancer art by Matt Cavotta](https://i.ormos.uk/91/8f/918f7b697b8406343ad95954696045e54964c4246011450f4e1280244a91e349.jpg)  
 *[Goblin Flectomancer](https://web.archive.org/web/20060228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Flectomancer) art by Matt Cavotta*
 
-![Goblin Flectomancer](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Flectomancer)
+![Goblin Flectomancer](https://i.ormos.uk/66/52/665205dddc258407f3af643e0ffbeebbadcdb9e23777ff3aea1accd9a9b5e11a.jpg)

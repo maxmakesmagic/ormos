@@ -269,7 +269,7 @@ render_recovery:
  --Doug  
  Harwood, Ontario, Canada
 
-[![Gatherer 'Apply filters' drop-down](http://archive.wizards.com/global/images/mtgcom_askwizards_0105_pic1_en.jpg)](https://web.archive.org/web/20050103000000/http://gatherer.wizards.com/)
+[![Gatherer 'Apply filters' drop-down](https://i.ormos.uk/e2/a3/e2a37d344f5b1797ccb6093ef1dfa7805619e40ebe4044ad9f2faf9bb1791a75.jpg)](https://web.archive.org/web/20050103000000/http://gatherer.wizards.com/)
 
 **A:** From **Doug Beyer**, **magicthegathering.com** web developer:
 

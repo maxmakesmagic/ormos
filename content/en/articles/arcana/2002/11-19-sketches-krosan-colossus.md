@@ -82,4 +82,4 @@ Here is a large version of the final piece.
 
 Finally, here is the card as it appears in the set.
 
-![Krosan Colossus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Colossus)
+![Krosan Colossus](https://i.ormos.uk/ff/d3/ffd3475177e67e8ee7c001ab0a20e6ceaa9a38fe7e38dfb50cab8efa3eff1f3a.jpg)

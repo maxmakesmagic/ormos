@@ -120,7 +120,7 @@ Before launching into 2007, I want to give you an opportunity to time travel eve
 
 When we left 2006, Meandeck Gifts, a blue based combo-control deck using the dual engine of [Merchant Scroll](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merchant+Scroll) and [Gifts Ungiven](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven), was vying with Pitch Long, a [Grim Tutor](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Tutor) storm combo deck filled to the brim with restricted draw-sevens and broken black enchantments, for the title of best deck in Vintage. 
 
-![Empty the Warrens](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Empty+the+Warrens)
+![Empty the Warrens](https://i.ormos.uk/16/f0/16f0d30152bc25e3d589fe4b2598b757b0a1057a57a0f04f59ca2cae234315b2.jpg)
 
 Andy Probasco had something to say about that. Andy Probasco noticed something that slipped by the collective consciousness of the Vintage community. He noticed a little card called [Empty the Warrens](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Warrens). At the Waterbury (a massive semi-annual Vintage tournament in Connecticut) on January 13, 2007, Andy showed everyone what they had been missing.
 
@@ -327,7 +327,7 @@ Fortunately, Wizards printed [Yixlid Jailer](https://web.archive.org/web/2007121
 
 But it's not simply [Ichorid](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ichorid) decks that would get a huge boost out of *Future Sight*. Far from it! 
 
-![Aven Mindcensor](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aven+Mindcensor)
+![Aven Mindcensor](https://i.ormos.uk/a7/f5/a7f5530b533afb367ef8eacaec39c7c6b794a0dc7c5c6fd97e216c83545430f2.jpg)
 
 [Aven Mindcensor](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor) sent chills down the spine of the Tier One pilots. Remember how I explained that Gifts and [Pitch Long](http://sales.starcitygames.com/deckdatabase/displaydeck.php?DeckID=17853) constituted the Vintage tier one?
 
@@ -446,7 +446,7 @@ The remaining decklists can be found [here](http://sales.starcitygames.com/deckd
 
 ### Hulk Flash, Hulk Smash
 
-![Flash](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flash)
+![Flash](https://i.ormos.uk/68/c9/68c9b6cece0766d4758858883b46de41380754254ecef18b48a3c8bfc492e665.jpg)
 
 Part of the reason for the long Vintage hiatus between the January Waterbury and SCG Roanoke was the divergence of Eternal attention to work on Legacy for Grand Prix–Columbus.
 
@@ -495,7 +495,7 @@ DCI action in Vintage over the last four years could be characterized as prudent
 
 [Black Vise](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Vise) and [Voltaic Key](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key) were safe choices. Neither had seen play in years. [Black Vise](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Vise) was a fright in the days of four [Strip Mine](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strip+Mine)s. [Voltaic Key](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voltaic+Key) was non-existent in Vintage. 
 
-![Mind Twist](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Twist)
+![Mind Twist](https://i.ormos.uk/9e/a4/9ea4a4c9abf62539ca12bfdf2d82e14101b682e5157b046ee8e8fb2e6b80b039.jpg)
 
 [Mind Twist](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Twist), on the other hand, was one of the few cards ever banned for power reasons alone. Its unbanning in 2000 provoked enough attention that its *unrestriction* surely warranted some response, right?
 
@@ -511,7 +511,7 @@ But that wasn't the last change. Perhaps to balance out this change, the DCI dec
 
 My reaction was a progressive continuum of shock, stupor, surprise, alarm, fear, annoyance, laughter. What had they done?!
 
-![Gush](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gush)
+![Gush](https://i.ormos.uk/67/36/67363fe16c04dd4f523859287404efb0ad5b980d615016666d6a0bf0423cbdee.jpg)
 
 Put it this way: [Gush](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush) was restricted on June 1st, 2003, the very same day that the storm mechanic entered the format. [Tendrils of Agony](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tendrils+of+Agony) had never before existed in the same format as [Gush](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush). My fear was that the DCI thought it was getting [Psychatog](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog)s and might find itself instead with an unstoppable combo deck on its hands.
 
@@ -790,7 +790,7 @@ That is:
  1 Gush Storm Combo  
  1 Manaless Ichorid
 
-![Tinker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tinker)
+![Tinker](https://i.ormos.uk/6b/b7/6bb747014232d933faca5c9489c05e75692dd0a25ca3b4a2f344b334364ef613.jpg)
 
 Owen Turtenwald's team, ICBM (I Can Beat Meandeck), opted to explore alternative win conditions in the Gro shell. They passed up the green maiden for [Tinker](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) + [Darksteel Colossus](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Colossus), [Meloku the Clouded Mirror](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meloku+the+Clouded+Mirror), and [Empty the Warrens](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Warrens).
 
@@ -904,7 +904,7 @@ Many other players came to the same conclusion. [Tarmogoyf](https://web.archive.
 
 [Gush](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush) decks, particularly Gro decks, were still very good, but the slower format lent itself to predators coming at you from the Aggro side of the equation rather than the combo side. This made for a slower format. Jamison easily waltzed his way through Aggro, Workshop Aggro, Control, and Aggro-Control matchups. Notice that 6 of the 8 decks in the top 8 are heavy creature decks. 
 
-![Phyrexian Dreadnought](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Dreadnought)
+![Phyrexian Dreadnought](https://i.ormos.uk/70/9d/709ddd69808c34a9e8b7c866f9f560c1504c92505c2c9c8f0b1b17b174129533.jpg)
 
 Another important change that contributed to this metagame was errata on [Phyrexian Dreadnought](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought). With the printing of *Tenth Edition*, Wizards continued with its plan to remove power errata. [Phyrexian Dreadnought](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought) was the next card to see major revisions.  
  Mark Gottlieb explained the change [here](https://web.archive.org/web/20071210000000/https://magic.wizards.com/en/articles/archive/tenth-edition-update-bulletin-2007-07-11).
@@ -991,7 +991,7 @@ Here's what won:
 
 Jerret did everything right. He knew that [Thorn of Amethyst](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thorn+of+Amethyst) was a lost cause in this aggro-infested metagame. He piled on the most efficient and important creatures in [Triskelion](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) and [Duplicant](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant) along with [Karn, Silver Golem](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem). He was sure to run [Tangle Wire](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Wire)s. His sideboard was full of critical answers. And perhaps most importantly, compared to other Workshop decks his deck made full use and abuse of [Chalice of the Void](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chalice+of+the+Void). He could drop Chalice for one at will and ruin the best-laid plans of his opponents. 
 
-![Ponder](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
+![Ponder](https://i.ormos.uk/f2/a0/f2a0089be175ffba3456b055c13a55b88812cc4ad796e470c9596e46d9977dd7.jpg)
 
 The Top 8 is notable for the metagame shift to combo in the wake of the aggro beatdown of the day before, and for the virtual absence of [Gush](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gush) decks. [Take a look](http://sales.starcitygames.com/deckdatabase/deckshow.php?&t%5BC1%5D=vin&start_date=2007-11-11&end_date=2007-11-11&event_type=MISC).
 

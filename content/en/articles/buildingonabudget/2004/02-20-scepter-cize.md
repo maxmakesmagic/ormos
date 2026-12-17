@@ -91,7 +91,7 @@ Go on, get on. It won't hurt you. Really kid, here is some candy. Try out this g
 
 Is this what you feel like when you are looking at **Magic** decks online sometimes? Are the net decks getting you down? Well one thing that I try to do with this column is bring all the cool decks out of the woodworks. Yes, they are not chock full of goblins, but instead they have some cool interactions and let you win in some rather fancy ways. For those of you who read my column last week and are looking for an even fancier way to win, I would try [Unspeakable Symbol](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unspeakable+Symbol) – while it is really unnecessary once you have infinite life, you might as well go for the gold and win in the flashiest way possible.
 
-![Isochron Scepter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isochron+Scepter)
+![Isochron Scepter](https://i.ormos.uk/7a/9d/7a9d0d5e555bb3e0a560a3e6ed386f35580bf87639faa747636bc73d368923a8.jpg)
 
 This week, we are going to focus more on suffering.
 
@@ -193,7 +193,7 @@ Now, some beatdown decks are just going to lose to your Scepter with [Holy Day](
 ### Tips on Playing the Deck
 
 *   Don't be afraid to just cast your Scepter targets like [Boomerang](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) and [Metamorphose](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metamorphose). It might buy you the time you need to win.
-*   ![Sun Droplet](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sun+Droplet)
+*   ![Sun Droplet](https://i.ormos.uk/f8/69/f869e089618d30bc0df2ed7c2e9cb4d720e0bc2dda434e21b07c11a6ba5eca24.jpg)
 
     [Sun Droplet](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Droplet) is your best friend against beatdown. Drop it as early as possible – it makes your stall cards like [Boomerang](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) and [Holy Day](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Holy+Day) much more effective. It will also ensure that you do not get burned out later in the game (unless they stockpile 20 points worth, in which case counter the last one).
 *   The hardest thing to do with this deck is keep up mana. You might really want to cast a spell, but if you tap out, it could be really bad news for you. Keep those counters at the ready!

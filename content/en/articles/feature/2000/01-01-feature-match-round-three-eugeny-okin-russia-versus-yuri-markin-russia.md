@@ -63,7 +63,7 @@ Both of these players made top eight in the last Eastern European Grand Prix - i
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/975.jpg)
+![](https://i.ormos.uk/3f/d3/3fd3786b5cb99715d4bd5a189f6a183ba8048e3c6ed73bdf3dee9b8a8a1c976a.jpg)
 
 Both players played at an absolutely blinding pace, hardly stopping for a second's thought at any point, which could certainly lead to mistakes.
 
@@ -77,7 +77,7 @@ Eugeny Okin 1 - Yuri Markov 0
 
 ### Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/976.jpg)
+![](https://i.ormos.uk/7b/72/7b72b1c14e89c7c88d122ffbf58a9d0350c833d3895d21531fff141555842d48.jpg)
 
 Yuri brought in a full complement of [Gainsay](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay)s, as did his opponent. Markov completed his sideboarding with a [Disrupt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupt), while Okin had two Lobotomies.
 
@@ -91,7 +91,7 @@ Yuri Markov 1 - Eugeny Okin 1
 
 ### Game Three
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/974.jpg)
+![](https://i.ormos.uk/8d/0c/8d0cec19177d3ed1ad5ecfd7218717e8e0a40846d25e99180d98df50412f9a9b.jpg)
 
 Both players had good draws in the third game, with bears on the second turn from each. Okin had started and gained tempo advantage with his third turn [Vindicate](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate). He should have attacked with his Lynx first though, as the [Vindicate](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate) tapped him out and he chose not to block Yuri's Legionnaire.
 

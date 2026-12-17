@@ -1303,7 +1303,7 @@ The biggest name in the PTQ came within a hair's breadth of Top 8. Dr. Michael P
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="http://www.wizards.comhttp//www.wizards.com/sideboard/images/PTLA01/718.jpg">&#10;      <br>&#10;      <i>MikeyP, Pro Tour Los Angeles ‘01</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/ce/fb/cefb5a575bc158ec919abba37958513e11ac65c791a76c5d75dc7d0077d138e7.jpg">&#10;      <br>&#10;      <i>MikeyP, Pro Tour Los Angeles ‘01</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 In Round 8, Mike was fighting a mono-Red mirror for Top 8. Not surprisingly, the decorated doctor was playing very tight mathematical **Magic** according to a paradigm defined only recently, called the Philosophy of Fire (basically applying advantage principles to assembling 20 damage rather than the traditional focus on card advantage) Mike's opponent Entwined Grab the Reins on his Arc-Slogger, a play that would both rob Mike of his best threat and put him to nine. He thought for a bit and sent Magma Jet at the opponent's head. One of the top two cards from the scry was Shrapnel Blast. Mike put the Shrapnel Blast second from the bottom and repeatedly activated the Arc-Slogger such that he would kill with that Shrapnel Blast the following turn. Mike drew and went for the Shrapnel Blast kill... and bought an opposing Shunt.
 

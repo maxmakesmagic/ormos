@@ -76,7 +76,7 @@ I played because a passion burned inside me to improve my game and rise above th
 
 But the truth is, I can’t follow that dream anymore. Strangely, not being able to compete has turned out to be one of the best things to ever happen to me. 
 
-![Kokusho, the Evening Star](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kokusho%2C+the+Evening+Star)
+![Kokusho, the Evening Star](https://i.ormos.uk/70/d3/70d3428dd332ce2ac26fdc265d25ce43a074f70c021c9da1ca454e824a7c20b7.jpg)
 
 **When you wish upon a Kokusho, the Evening Star…**  
 Six months ago, I was in a MBA program, spending most of my waking hours studying finance or thinking about **Magic**. I had no idea what I wanted to do after graduation, and the sand was pouring through the hourglass of my college years. 

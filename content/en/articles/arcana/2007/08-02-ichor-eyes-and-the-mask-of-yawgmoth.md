@@ -96,6 +96,6 @@ Check out the art of cards like [Sudden Spoiling](https://web.archive.org/web/20
 
 ![Sudden Spoiling](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sudden+Spoiling)
 
-![Demonic Collusion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonic+Collusion)
+![Demonic Collusion](https://i.ormos.uk/72/72/7272c1d7efff02f4c255ebbec74fa9fc8eb4e0d3a973d00a6eb78af8ad20c36f.jpg)
 
 For more on the look of black-aligned settings and creatures in the *Time Spiral* Block, check out [this article](https://web.archive.org/web/20070802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/367&page=4) by art director Jeremy Jarvis.

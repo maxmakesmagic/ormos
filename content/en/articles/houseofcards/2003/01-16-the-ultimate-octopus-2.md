@@ -78,7 +78,7 @@ Meet [Mistform Ultimus](https://web.archive.org/web/20030116000000/https://gathe
 
  
 
-![Mistform Ultimus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Ultimus)
+![Mistform Ultimus](https://i.ormos.uk/30/87/3087f145c633a2d785ea85162d13b2eaf85b47499b2ea6a89d9e0294b8a60b91.jpg)
 
 Your first reaction is probably along the lines of "Ha! Cool!" followed by a lot of squinting and maybe a few "Uhhh . . . hmmm . . ."s. At least that was my initial reaction. (And if rule issues surrounding the card confuse you, read "[How It Works](#FAQ)" farther down in this article.) [Mistform Ultimus](https://web.archive.org/web/20030116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus) obviously seems wacky enough to build decks around, but how exactly do you use a creature that is at once a Gypsy, an Island-Fish, Sand, a Mosquito, a Shyft, a Phelddagrif, a Yeti, and The-Biggest-Baddest-Nastiest-Scariest-Creature-You'll-Ever-See?
 
@@ -200,7 +200,7 @@ A final corollary on [Mistform Ultimus](https://web.archive.org/web/200301160000
 
 ###  
 
-![Endemic Plague](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Endemic+Plague)
+![Endemic Plague](https://i.ormos.uk/77/b8/77b8cba5f8bc313ccd67e6e103a36f42d8422f2eb0ad01c10f203d55161513c8.jpg)
 
 2. Endemic Plague
 
@@ -354,7 +354,7 @@ Next week: There is dark, and then there is Dark.
 
 ### How It Works
 
-![Mistform Ultimus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Ultimus)
+![Mistform Ultimus](https://i.ormos.uk/30/87/3087f145c633a2d785ea85162d13b2eaf85b47499b2ea6a89d9e0294b8a60b91.jpg)
 
 *(From the forthcoming* Legions *FAQ)*
 

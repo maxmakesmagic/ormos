@@ -175,7 +175,7 @@ Here's what I came up with.
 </div>
 </section>
 
-![Abyssal Nocturnus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abyssal+Nocturnus)
+![Abyssal Nocturnus](https://i.ormos.uk/e1/76/e17602b507ce03c73cf138574044c9d2767043244133572dcca019c1a7763e16.jpg)
 
 For the inaugural version of my discard deck, I decided to address problems two and three of the discard strategy. I loaded my deck up with creatures that cause discard effects, so that I would be able to attack and kill my opponent if need be. I also added in [Lore Broker](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lore+Broker), [Dimir Guildmage](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+Guildmage), and [Compulsive Research](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) as ways to force my opponent to draw cards. That way, [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) and [Abyssal Nocturnus](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abyssal+Nocturnus) aren't dead cards if my opponent is in top-deck mode.
 
@@ -189,7 +189,7 @@ Okay, the deck wasn't clicking at all. Half the time, [Megrim](https://web.archi
 
 Plus, I already have Blue in my deck – might as well go with the flow?
 
-![Repeal](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Repeal)
+![Repeal](https://i.ormos.uk/4a/10/4a10baffe31e5313a6549c3dbdd89765947bb6f01362e0722fa7dc452c391e65.jpg)
 
 *In*: 4 [Repeal](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal), 4 [Mark of Eviction](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+Eviction)  
 *Out*: 4 [Compulsive Research](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research), 4 [Ravenous Rats](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats)
@@ -263,7 +263,7 @@ My loss against DrProfessorHarmonicaT (Green/Black) was a textbook example of ho
 
 **Record: 7-5**
 
-![Cowardice](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cowardice)
+![Cowardice](https://i.ormos.uk/bd/09/bd09d4c795b11a6c277019f89ba2538f7ebbf66320b6c5b9ce7c6d100f04ebad.jpg)
 
 I keep losing to equipment and [Moldervine Cloak](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak) – what card will deal with both of those problems while still furthering my goal of discard? The answer is non-obvious, but one that I've played with before – [Cowardice](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice)! I rebuild the deck to incorporate this *9th Edition* rare, and the deck fails badly.
 
@@ -399,7 +399,7 @@ In theory, I loved the idea of using the Graverobbers to grab an opponent's crea
 </div>
 </section>
 
-![Debtors' Knell](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Debtors%27+Knell)
+![Debtors' Knell](https://i.ormos.uk/db/c0/dbc0d9e3768570c0f3e75e3744650386bcd3581e196682e281c0699d6ea72a57.jpg)
 
 This is the version of the deck that finally earned itself a name – and one that memorializes a successful failure. When I first started building the deck, I wanted to build a discard deck build around [Megrim](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim) and [Abyssal Nocturnus](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abyssal+Nocturnus), but instead ended up with a Black/Blue Honden deck built around [Debtors' Knell](https://web.archive.org/web/20060403000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Debtors%27+Knell).
 

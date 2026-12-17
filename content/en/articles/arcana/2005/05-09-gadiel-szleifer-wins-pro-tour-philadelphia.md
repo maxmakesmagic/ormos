@@ -71,7 +71,7 @@ render_recovery:
 ---
 * * *
 
-![](http://www.wizards.com/sideboard/images/ptphi05/fin2.jpg)
+![](https://i.ormos.uk/8c/1b/8c1ba00118771b9ca0b2f0402c542eeb71ed3b5e0ba1911da29854b9c1dcc59c.jpg)
 
   
 

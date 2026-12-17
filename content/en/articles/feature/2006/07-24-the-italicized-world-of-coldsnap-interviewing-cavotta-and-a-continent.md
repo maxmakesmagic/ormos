@@ -329,7 +329,7 @@ Who's [Lovisa Coldeyes](https://web.archive.org/web/20060724000000/https://gathe
 
 **Matt**: That's a good question, and it brings up an important point about **Magic** Creative. One interesting, yet extremely hard to control aspect of **Magic** Creative is that it cannot unravel chronologically. Most often, players get their cards in random order and learn of events equally out of order. That player might read a short story and learn of the death of a character, like Lovisa, before cracking a booster pack and staring her in the face, reading her mighty words, and summoning her to battle in a duel. Because of this, **Magic** creative tends to leave the chronological telling of story off of the cards in lieu of building on setting and character, with a few plot points thrown in for titillation. This being the case, we all have to be open to processing the story out of order, as we just did with Heidar and Lovisa. You see, now that we know they died out on the frozen fields of Terisiare, there's no way they could have been here with us at Starbuck's.
 
-![](http://archive.wizards.com/global/images/mtgcom_feature_348_picMain_en.jpg)
+![](https://i.ormos.uk/a0/05/a005f0d7aa129eabd029f35202677f554c47e6d4ae909c7d67fe9d038bb24709.jpg)
 
 **Garza Zol**: Interesting. Are any of the rest of us dead? Well… other than me.
 

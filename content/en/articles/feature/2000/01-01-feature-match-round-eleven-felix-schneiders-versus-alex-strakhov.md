@@ -56,7 +56,7 @@ Leading the field coming into this round, these players were already on the verg
 
 ### Game One
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/921.jpg)
+![](https://i.ormos.uk/a3/b1/a3b176d2b7284fc53285ca9e31df5be224d1155097ef8ac79e6b6b37eb5f1632.jpg)
 
 Alex played [Gerrard's Verdict](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gerrard%27s+Verdict) on turn two, forcing Felix to discard [Yawgmoth's Agenda](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Agenda) and [Nightscape Familiar](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Familiar), and showing that Felix was playing U-B-R Control, and Strakhov some form of No-Mar deck.
 
@@ -72,7 +72,7 @@ The Lynx continued to hit, bringing Felix down to ten, while he searched for ans
 
 ### Game Two
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPWARSAW01/920.jpg)
+![](https://i.ormos.uk/b0/f4/b0f49fafec2c57dbd715ba5156c73c6ed728fd498fd7bb6b0f6c98b76ea986b8.jpg)
 
 Strakhov had to take a mulligan in game two, but nevertheless he played a turn two [Spectral Lynx](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Lynx). Felix wasn't bothered about the Lynx, as he had an [Emblazoned Golem](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emblazoned+Golem). Alex took the chance to Lobotomize Felix while he was tapped out, taking the [Fact or Fiction](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) but leaving [Undermine](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undermine) and [Prophetic Bolt](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophetic+Bolt).
 

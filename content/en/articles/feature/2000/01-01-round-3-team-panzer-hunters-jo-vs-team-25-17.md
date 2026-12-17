@@ -77,7 +77,7 @@ It wasn't useful enough, however, as Alan had Tapper Advantage, and Reiji was ne
 
 ### Game 2
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/GPYOK01/941.jpg)
+![](https://i.ormos.uk/2a/fe/2afe219f633165804cc0e602b15b2ebb546ede7317ab26823dc1329b16e15a5b.jpg)
 
 Reiji got the good start this time, with a second-turn Benalish Trapper. Alan's Galina's Knight and [Dream Thrush](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Thrush) were able to poke through a little damage, but it wasn't until Alan's [Sulam Djinn](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulam+Djinn) showed up with the threat of being a flyer (thanks to a [Disciple of Kangee](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Kangee)) that it looked bad for Reiji.
 

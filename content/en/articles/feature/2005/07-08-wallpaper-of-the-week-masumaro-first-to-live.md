@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This week's desktop wallpaper is Adam Rex's **[Masumaro, First to Live](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masumaro%2C+First+to+Live)** from the *Saviors of Kamigawa* set. Enjoy.
 
-![](http://archive.wizards.com/global/images/mtgcom_arcana_858_pic1_en.jpg)
+![](https://i.ormos.uk/66/3e/663ef6d110ed95388b04ed58a4c37089f260efdfb84309d659e6dc66e8ad57a5.jpg)
 
 [1280x960 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MasumaroFirstToLive_1280x960.jpg)  
 [1024x768 pixels](https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_MasumaroFirstToLive_1024x768.jpg)  
