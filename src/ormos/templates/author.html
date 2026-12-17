@@ -1,0 +1,14 @@
+{% extends "page.html" %}
+{% from "listings.html" import entries_table %}
+
+{% block content -%}
+<h1>{{ title | escape_html }}</h1>
+{%- if written -%}
+  {% if translations %}<h2>Written by</h2>{% endif %}
+  {{- entries_table(title, written, false, "column") }}
+{%- endif -%}
+{%- if translations -%}
+  <h2>Translated by</h2>
+  {{ entries_table("Translated by " ~ title, translations, false, "author") }}
+{%- endif -%}
+{%- endblock %}

@@ -1,5 +1,5 @@
 {% extends "page.html" %}
-{% from "components.html" import author_links, link, publication_time %}
+{% from "components.html" import contributor_links, link, publication_time %}
 
 {% block metadata -%}
 {% if card_script %}<script type="module" src="{{ card_script | escape_html }}"></script>{% endif %}
@@ -28,8 +28,9 @@
 <article data-pagefind-body>
 <header class="article-header">
 <h1 data-pagefind-meta="title">{{ document.rendered_title }}</h1>
-{% if document.authors or day or document.column_slug or event_path %}<div class="byline">
-{%- if document.authors %}<span>By <span data-pagefind-meta="author">{{ author_links(document, use_byline=true) }}</span></span>{% endif -%}
+{% if document.authors or document.translated_by or day or document.column_slug or event_path %}<div class="byline">
+{%- if document.authors %}<span>By <span data-pagefind-meta="author">{{ contributor_links(document.authors, document.lang, use_byline=true) }}</span></span>{% endif -%}
+{% if document.translated_by %}<span>Translated by {{ contributor_links(document.translated_by, document.lang, use_byline=true) }}</span>{% endif -%}
 {% if day and document.presentation_date %}<span>Published {{ publication_time(day) }}</span>{% else %}{{ publication_time(day) }}{% endif %}
 {%- if document.column_slug -%}
 {{ link(document.column_route(), document.column, {"data-pagefind-meta": "column"}) }}

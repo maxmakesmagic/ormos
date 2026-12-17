@@ -8,8 +8,11 @@ published: '2003-08-09'
 column_slug: event-coverage
 column: Event Coverage
 authors:
-- slug: brian-david-marshall-break-translated-by-keita-mori-94610579
-  name: Brian David-Marshall<break /> Translated by Keita Mori
+- slug: briandavidmarshall
+  name: Brian David-Marshall
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 detected_lang: en
 metadata_evidence:
   column_correction:

@@ -1,5 +1,8 @@
+{"path": "/authors/aaron-forsythe-break-translated-by-keita-mori-76d1ff16", "target": "/authors/aaronforsythe", "kind": "author-alias"}
 {"path": "/authors/alison-luhrs-d8bdf1ba", "target": "/authors/alison-luhrs", "kind": "author-alias"}
 {"path": "/authors/alison-luhrs-dc12793a", "target": "/authors/alison-luhrs", "kind": "author-alias"}
+{"path": "/authors/brian-david-marshall-break-translated-by-keita-mori-94610579", "target": "/authors/briandavidmarshall", "kind": "author-alias"}
+{"path": "/authors/kai-buddetranslated-by-867b2ceb", "target": "/authors/kai-budde-f48fab38", "kind": "author-alias"}
 {"path": "/authors/magicthegathering-com-dde0d30d", "target": "/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
 {"path": "/authors/magicthegathering-com-staff-09563661", "target": "/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
 {"path": "/authors/magicthegathering-com-staff-454f1ac0", "target": "/authors/magicthegathering-com-staff-e1e04d6d", "kind": "author-alias"}
@@ -176776,6 +176779,9 @@
 {"path": "/ja/articles/event-coverage/1969/12-31-photo-essay-craig-in-new-york", "target": "/ja/articles/event-coverage/undated/photo-essay-craig-in-new-york", "kind": "path-history"}
 {"path": "/ja/articles/event-coverage/1969/12-31-vs-patrick-chapin", "target": "/ja/articles/event-coverage/undated/vs-patrick-chapin", "kind": "path-history"}
 {"path": "/ja/articles/event-coverage/1969/12-31-vs-patrick-chapin-2", "target": "/ja/articles/event-coverage/undated/vs-patrick-chapin-2", "kind": "path-history"}
+{"path": "/ja/authors/aaron-forsythe-break-translated-by-keita-mori-76d1ff16", "target": "/ja/authors/aaronforsythe", "kind": "author-alias"}
+{"path": "/ja/authors/brian-david-marshall-break-translated-by-keita-mori-94610579", "target": "/ja/authors/briandavidmarshall", "kind": "author-alias"}
+{"path": "/ja/authors/kai-buddetranslated-by-867b2ceb", "target": "/ja/authors/kai-budde-f48fab38", "kind": "author-alias"}
 {"path": "/nl/articles/event-coverage/1969/12-31-pro-tour-born-of-the-gods-qualifier-season-top-8-standard-decklists", "target": "/nl/articles/event-coverage/undated/pro-tour-born-of-the-gods-qualifier-season-top-8-standard-decklists", "kind": "path-history"}
 {"path": "/nl/articles/event-coverage/1969/12-31-pro-tour-dragons-maze-qualifier-season-top-8-modern-decklists", "target": "/nl/articles/event-coverage/undated/pro-tour-dragons-maze-qualifier-season-top-8-modern-decklists", "kind": "path-history"}
 {"path": "/nob/articles/event-coverage/1969/12-31-decklists-world-team-finals-decks", "target": "/nob/articles/event-coverage/undated/decklists-world-team-finals-decks", "kind": "path-history"}
@@ -178932,9 +178938,9 @@
 {"path": "/nob/events/2017/2017wc", "target": "/en/events/2017/2017wc", "kind": "path-history"}
 {"path": "/nob/events/2018/ptrix", "target": "/en/events/2018/ptrix", "kind": "path-history"}
 {"path": "/pt/events/2012/tpc12jp", "target": "/ja/events/2012/tpc12jp", "kind": "path-history"}
-{"path": "/en/authors/aaron-forsythe-break-translated-by-keita-mori-76d1ff16", "target": "/ja/authors/aaron-forsythe-break-translated-by-keita-mori-76d1ff16", "kind": "path-history"}
+{"path": "/en/authors/aaron-forsythe-break-translated-by-keita-mori-76d1ff16", "target": "/ja/authors/aaronforsythe", "kind": "path-history"}
 {"path": "/en/authors/anatoly-chukhvichev-003a4293", "target": "/ru/authors/anatoly-chukhvichev-003a4293", "kind": "path-history"}
-{"path": "/en/authors/brian-david-marshall-break-translated-by-keita-mori-94610579", "target": "/ja/authors/brian-david-marshall-break-translated-by-keita-mori-94610579", "kind": "path-history"}
+{"path": "/en/authors/brian-david-marshall-break-translated-by-keita-mori-94610579", "target": "/ja/authors/briandavidmarshall", "kind": "path-history"}
 {"path": "/en/authors/by-daisuke-kawasaki-baae8cb5", "target": "/ja/authors/by-daisuke-kawasaki-baae8cb5", "kind": "path-history"}
 {"path": "/en/authors/credit-0d5b266c", "target": "/ja/authors/credit-0d5b266c", "kind": "path-history"}
 {"path": "/en/authors/credit-2f1f9c20", "target": "/ja/authors/credit-2f1f9c20", "kind": "path-history"}
@@ -178959,7 +178965,7 @@
 {"path": "/en/authors/daisuke-kawasaki-537597e4", "target": "/ja/authors/daisuke-kawasaki-537597e4", "kind": "path-history"}
 {"path": "/en/authors/hisaya-tanaka-74001945", "target": "/ja/authors/hisaya-tanaka-74001945", "kind": "path-history"}
 {"path": "/en/authors/julien-silverstone-41eb4321", "target": "/fr/authors/julien-silverstone-41eb4321", "kind": "path-history"}
-{"path": "/en/authors/kai-buddetranslated-by-867b2ceb", "target": "/ja/authors/kai-buddetranslated-by-867b2ceb", "kind": "path-history"}
+{"path": "/en/authors/kai-buddetranslated-by-867b2ceb", "target": "/ja/authors/kai-budde-f48fab38", "kind": "path-history"}
 {"path": "/en/authors/keita-mori-and-craig-gibson-af2d9a90", "target": "/ja/authors/keita-mori-and-craig-gibson-af2d9a90", "kind": "path-history"}
 {"path": "/en/authors/koichiro-maki-5d888fae", "target": "/ja/authors/koichiro-maki-5d888fae", "kind": "path-history"}
 {"path": "/en/authors/masami-kaneko-08531a45", "target": "/ja/authors/masami-kaneko-08531a45", "kind": "path-history"}

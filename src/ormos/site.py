@@ -5,6 +5,7 @@ import re
 from collections import defaultdict
 from collections.abc import Iterable, Mapping, Sequence
 from dataclasses import asdict, dataclass
+from dataclasses import field as dataclass_field
 from datetime import date
 from pathlib import Path
 from typing import Literal
@@ -204,6 +205,14 @@ class Redirect:
     path: str
     target: str
     kind: str
+
+
+@dataclass(slots=True)
+class Contributions:
+    """Keep the two roles separate even when someone translates their own work."""
+
+    written: list[Document] = dataclass_field(default_factory=list)
+    translations: list[Document] = dataclass_field(default_factory=list)
 
 
 class Site:
@@ -504,6 +513,47 @@ class Site:
                 "events-pagination",
             )
 
+    def author_navigation(self, records: list[Document]) -> int:
+        """Link each contributor to their global and language-specific profiles."""
+        profiles: defaultdict[tuple[str, str], Contributions] = defaultdict(
+            Contributions
+        )
+        names: dict[str, str] = {}
+        for entry in records:
+            for person in dict.fromkeys(entry.authors):
+                names.setdefault(person.slug, person.name)
+                profiles["", person.slug].written.append(entry)
+                profiles[entry.lang, person.slug].written.append(entry)
+            for person in dict.fromkeys(entry.translated_by):
+                names.setdefault(person.slug, person.name)
+                profiles["", person.slug].translations.append(entry)
+                profiles[entry.lang, person.slug].translations.append(entry)
+
+        directory = []
+        for (lang, slug), profile in profiles.items():
+            path = f"/{lang}/authors/{slug}" if lang else f"/authors/{slug}"
+            written = self._grouped_rows(profile.written)
+            translations = self._grouped_rows(profile.translations)
+            if not lang:
+                count = len({entry.id for entry in written + translations})
+                directory.append((path, names[slug], count))
+            self.page(
+                path,
+                render_page(
+                    "author.html",
+                    names[slug],
+                    path,
+                    lang=lang or "en",
+                    script="/assets/column-sort.js",
+                    written=sorted(written, key=publication_order),
+                    translations=sorted(translations, key=publication_order),
+                ),
+            )
+
+        directory.sort(key=lambda row: (row[1].casefold(), row[0]))
+        self.groups_page("/authors", "Authors", directory)
+        return len(directory)
+
     def navigation(
         self,
         library: VideoLibrary,
@@ -515,14 +565,11 @@ class Site:
     ) -> None:
         """Write the home page, archive directories, and search pages."""
         videos = library.videos
-        authors = defaultdict(list)
-        author_names: dict[str, str] = {}
         columns = defaultdict(list)
         years = defaultdict(list)
         articles = []
         events = []
         decks = []
-        localized_authors = defaultdict(list)
         records = sorted(self.entries.values(), key=lambda value: value.path)
         listed_paths = {entry.path for entry in self._grouped_rows(records)}
         for entry in records:
@@ -536,46 +583,13 @@ class Site:
                 years[str(day.year)].append(entry)
             if entry.column_slug and entry.path in listed_paths:
                 columns[entry.column_slug].append(entry)
-            for person in dict.fromkeys(entry.authors):
-                authors[person.slug].append(entry)
-                author_names.setdefault(person.slug, person.name)
-                localized_authors[(entry.lang, person.slug)].append(entry)
 
         self.article_navigation(articles)
         self.event_navigation(events, has_decks=bool(decks), has_videos=bool(videos))
         if decks:
             self.entries_page("/decks", "Decks", decks)
 
-        author_rows = {slug: self._grouped_rows(rows) for slug, rows in authors.items()}
-        author_slugs = sorted(
-            author_names, key=lambda slug: (author_names[slug].casefold(), slug)
-        )
-        self.groups_page(
-            "/authors",
-            "Authors",
-            [
-                (f"/authors/{slug}", author_names[slug], len(author_rows[slug]))
-                for slug in author_slugs
-            ],
-        )
-        for slug in author_slugs:
-            self.entries_page(
-                f"/authors/{slug}",
-                author_names[slug],
-                author_rows[slug],
-                table_column="column",
-                paginate=False,
-            )
-        for (lang, slug), author_records in localized_authors.items():
-            self.entries_page(
-                f"/{lang}/authors/{slug}",
-                author_names[slug],
-                self._grouped_rows(author_records),
-                lang=lang,
-                table_column="column",
-                paginate=False,
-            )
-
+        author_count = self.author_navigation(records)
         self.column_navigation(columns)
 
         self.groups_page(
@@ -592,7 +606,7 @@ class Site:
         choices = [
             ("/articles", "Articles", len(articles)),
             ("/columns", "Columns", len(columns)),
-            ("/authors", "Authors", len(authors)),
+            ("/authors", "Authors", author_count),
             ("/years", "Years", len(years)),
             ("/events", "Events", len(events)),
         ]

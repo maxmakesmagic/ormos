@@ -1,4 +1,4 @@
-{% from "components.html" import author_links, link, publication_time %}
+{% from "components.html" import contributor_links, link, publication_time %}
 
 {% macro records_list(title, records, event_labels) -%}
 <ol class="records" aria-label="{{ title | escape_html }}">
@@ -38,7 +38,7 @@
     {%- if table_column == "column" %}
     <td{% if not entry.column_slug %} data-sort-value=""{% endif %}>{{ link("/columns/" ~ entry.column_slug, entry.column) if entry.column_slug else "—" }}</td>
     {%- else %}
-    <td{% if not entry.authors %} data-sort-value=""{% endif %}>{{ author_links(entry) if entry.authors else "—" }}</td>
+    <td{% if not entry.authors %} data-sort-value=""{% endif %}>{{ contributor_links(entry.authors, entry.lang) if entry.authors else "—" }}</td>
     {%- endif %}</tr>
 {%- endfor -%}
 </tbody></table></div>

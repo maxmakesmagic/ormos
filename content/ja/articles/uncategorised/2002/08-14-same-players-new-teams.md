@@ -8,8 +8,11 @@ published: '2002-08-14'
 column_slug: event-coverage
 column: Event Coverage
 authors:
-- slug: aaron-forsythe-break-translated-by-keita-mori-76d1ff16
-  name: Aaron Forsythe<break /> Translated by Keita Mori
+- slug: aaronforsythe
+  name: Aaron Forsythe
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 detected_lang: en
 metadata_evidence:
   column_correction:

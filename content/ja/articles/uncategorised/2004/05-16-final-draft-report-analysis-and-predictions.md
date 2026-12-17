@@ -8,8 +8,12 @@ published: '2004-05-16'
 column_slug: event-coverage
 column: Event Coverage
 authors:
-- slug: kai-buddetranslated-by-867b2ceb
-  name: Kai BuddeTranslated By 森 慶太
+- slug: kai-budde-f48fab38
+  name: Kai Budde
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
+  byline: 森 慶太
 detected_lang: en
 metadata_evidence:
   column_correction:
