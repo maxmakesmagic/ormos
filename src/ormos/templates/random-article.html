@@ -5,8 +5,8 @@
 {% endblock %}
 {% block content %}
 <h1>{{ title }}</h1>
-{% if article_count %}
-<p id="random-article" role="status" data-count="{{ article_count }}" data-batch-size="{{ batch_size }}">Choosing a random article requires JavaScript.</p>
+{% if prefixes %}
+<p id="random-article" role="status" data-prefixes="{{ prefixes }}">Choosing a random article requires JavaScript.</p>
 {% else %}
 <p>There are no articles in the archive.</p>
 {% endif %}

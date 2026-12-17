@@ -1,16 +1,14 @@
-const message = document.getElementById("random-article");
-const count = Number(message.dataset.count);
-const batchSize = Number(message.dataset.batchSize);
+function choose(items) {
+  return items[Math.floor(Math.random() * items.length)];
+}
 
-// Pick the article first so a shorter final batch has the right probability.
-const index = Math.floor(Math.random() * count);
-const batch = Math.floor(index / batchSize);
+const message = document.getElementById("random-article");
+const prefix = choose(message.dataset.prefixes);
 message.textContent = "Choosing an article…";
 try {
-  const response = await fetch(`/assets/random-articles/${batch}.json`);
+  const response = await fetch(`/assets/random-articles/${prefix}.json`);
   if (!response.ok) throw new Error(response.statusText);
-  const ids = await response.json();
-  const id = ids[index % batchSize];
+  const id = choose(await response.json());
   if (!id) throw new Error("Missing article");
   location.replace(`/id/${id}`);
 } catch {

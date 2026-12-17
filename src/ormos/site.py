@@ -29,7 +29,6 @@ from .search import SearchIndex
 from .videos import VideoLibrary
 
 PAGE_SIZE = 200
-RANDOM_ARTICLE_BATCH_SIZE = 512
 MINISITES_ROUTE = "/minisites"
 CountedLink = tuple[str, str, int]
 
@@ -627,12 +626,14 @@ class Site:
         self.search_navigation(records, media_records)
 
     def random_article_page(self, article_ids: list[str]) -> None:
-        """Let the browser fetch just one batch of permanent IDs per random article."""
-        size = RANDOM_ARTICLE_BATCH_SIZE
-        for start in range(0, len(article_ids), size):
+        """Group permanent IDs by first character so a click needs only one file."""
+        groups = defaultdict(list)
+        for article_id in article_ids:
+            groups[article_id[0]].append(article_id)
+        for prefix, ids in groups.items():
             write_new(
-                self.output / "assets" / "random-articles" / f"{start // size}.json",
-                json.dumps(article_ids[start : start + size]),
+                self.output / "assets" / "random-articles" / f"{prefix}.json",
+                json.dumps(sorted(ids), separators=(",", ":")),
             )
         self.page(
             "/random",
@@ -641,8 +642,7 @@ class Site:
                 "Random article",
                 "/random",
                 script="/assets/random-article.js" if article_ids else "",
-                article_count=len(article_ids),
-                batch_size=size,
+                prefixes="".join(sorted(groups)),
             ),
         )
 

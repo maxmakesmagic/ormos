@@ -46,11 +46,8 @@ def _pagination(page: str) -> str:
     return page[start : page.index("</nav>", start)]
 
 
-def test_random_article_batches(
-    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
-) -> None:
-    """Offer each standalone article once, even in a partial final batch."""
-    monkeypatch.setattr("ormos.site.RANDOM_ARTICLE_BATCH_SIZE", 2)
+def test_random_article_prefixes(tmp_path: Path) -> None:
+    """Group eligible article IDs by their first character."""
     branch = _document("branch", "2004-02-05")
     intro = Document.read(
         {
@@ -62,7 +59,7 @@ def test_random_article_batches(
         }
     )
     first = _document("first", "2004-02-10")
-    last = _document("last", "2004-01-01")
+    last = _document("final", "2004-01-01")
     event = _document("event", "2004-02-07", "event")
     deck = _document("deck", "2004-02-08", "deck")
     _write_navigation(tmp_path, [branch, first, intro, event, deck, last])
@@ -75,10 +72,11 @@ def test_random_article_batches(
         assert "random-article.js" not in page
     random_page = site_file(tmp_path, "/random").read_text(encoding="utf-8")
     assert 'src="/assets/random-article.js"' in random_page
-    assert 'data-count="3" data-batch-size="2"' in random_page
-    batches = tmp_path / "assets" / "random-articles"
-    assert json.loads((batches / "0.json").read_text()) == [first.id, intro.id]
-    assert json.loads((batches / "1.json").read_text()) == [last.id]
+    assert 'data-prefixes="fi"' in random_page
+    directory = tmp_path / "assets" / "random-articles"
+    assert sorted(p.name for p in directory.iterdir()) == ["f.json", "i.json"]
+    assert json.loads((directory / "f.json").read_text()) == [last.id, first.id]
+    assert json.loads((directory / "i.json").read_text()) == [intro.id]
 
 
 def test_no_random_article_without_articles(tmp_path: Path) -> None:
