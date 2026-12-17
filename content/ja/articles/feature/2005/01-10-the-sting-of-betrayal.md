@@ -10,6 +10,9 @@ column: Feature
 authors:
 - slug: reinakazawa
   name: Rei Nakazawa
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: g4xt6vfg
 detected_lang: ja
 metadata_evidence:
@@ -63,8 +66,6 @@ archive_source:
 render_recovery: []
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/b6/d0/b6d0a17d5a058dde2514b502706e885e6153b29e38a105c3a5595927a672a26f.jpg"><br><i>Art by Wayne Reynolds</i></td>&#10;</tr>&#10;</tbody></table>
 

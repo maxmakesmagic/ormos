@@ -7,7 +7,12 @@ title: レギオン・リミテッドレヴュー：黒
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: rei-hashimoto-25a2ee19
+  name: Rei Hashimoto
 detected_lang: ja
 metadata_evidence:
   title:
@@ -345,8 +350,6 @@ render_recovery:
   - 《血の執行司祭/ Blood Celebrant》
   occurrences: 1
 ---
-*Translated by Rei Hashimoto*
-
 こいつは俺のリミテッド用カード評価連載、レギオン編第1回だ。
 
 ### 黒

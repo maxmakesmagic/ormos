@@ -7,7 +7,12 @@ title: Same Players, New Teams
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: aaronforsythe
+  name: Aaron Forsythe
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 event_code: worlds02
 detected_lang: ja
 metadata_evidence:

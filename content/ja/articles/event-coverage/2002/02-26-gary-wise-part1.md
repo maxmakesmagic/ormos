@@ -7,7 +7,12 @@ title: インタビュー：Gary Wise - Part1
 published: '2002-02-26'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: tobywachter
+  name: Toby Wachter
+translated_by:
+- slug: credit-a8afa0b5
+  name: 鈴木健二
 detected_lang: ja
 metadata_evidence:
   title:
@@ -76,8 +81,6 @@ render_recovery:
   - Dirty Wererat
   occurrences: 1
 ---
-*translated by 鈴木健二*
-
 Gary Wiseは競技者として大成していて、かつこのゲームの偉大なる大使であると考えられている。また一方でどぎつく、不快でいやな奴とも考えられている。もっとも、これはあなたが誰と話しているかによるだろう。だいたいにおいて論争が好きで、どんなときでも歯に衣着せず、そして決して話をごまかさない、そんなGary Wiseは何年もの間プロツアーシーンにおける大黒柱であり、そして今や世界で一番のリミテッドプレイヤーのうちの一人と認められるに至っている。彼のSideboardにおける週刊コラムであるWise Wordsと、彼による限定戦でのカードごとの分析を通じて、Wiseはこのマジック界でのライターの一人としてよく知られるようにもなった。
 
 ![](https://i.ormos.uk/e9/1b/e91ba9a4d37a351737ce6705929e71e32a94e28d7648d96b14f16e5cddd75f11.jpg)

@@ -10,6 +10,9 @@ column: Feature
 authors:
 - slug: briandavidmarshall
   name: Brian David-Marshall
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: qs4ednk4
 detected_lang: ja
 metadata_evidence:
@@ -87,8 +90,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 ![](https://i.ormos.uk/0a/d2/0ad2926b89a444618104b87b61e8919c99ad45c7d3182cdfff85c1e05e3ef876.jpg)　またこの時期がやってきたね！  
  新しいセットも徐々に姿を現しはじめけど、今週はそれを新しいおもちゃとして遊ぶ初めての機会だ！そして、今回は単なる新しいセットじゃない――[新しい*ブロックだ*](https://web.archive.org/web/20041207170001/http://www.wizards.com/magic/displayexpansion.asp?set=chk&page=1)！いつも読んでくださっている読者の方々は、僕がプレリリースの週末に参加する人たちを盛り上げるべく、毎回コラムを書いているのをご存知だろう。そして、いつもの読者の方々は、そいつが少々……なんて言うか……新鮮さをちょっと失ってきたなと感じていると思う。

@@ -10,6 +10,9 @@ column: Savor the Flavor
 authors:
 - slug: mattcavotta
   name: Matt Cavotta
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: 3tf2a3vv
 detected_lang: ja
 metadata_evidence:
@@ -63,8 +66,6 @@ archive_source:
 render_recovery: []
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 　スコット・ジョンズが「マジックの味わい」のために割り当てたギルドパクトのカードを見たとき、僕はすぐに興奮すると同時に葛藤に陥った。《火想者ニヴ＝ミゼット/ Niv-Mizzet, the Firemind》は思ったとおりの実にかっこいいカードだ――でも、イゼットについて触れすぎないようにしながらこのカードを掘り下げるって、いったいどうすればいいんだろう？ そりゃ、このドラゴン率いる軍団のイメージについて洗いざらいしゃべりたいけど、いずれ書くはずのイゼット関連のコラムからあまり引っ張り過ぎないようにもしたい。で、荘厳たるイゼットの流儀にのっとり、注意とかそんなものは投げ捨てて全力で行ってみる事にしたね！ イゼットギルドに関するコラムをどうするかは、まあその時に考えることにするよ（イゼットってのは、面白くて派手なことをやるためには責任なんか二の次だってので有名だしね！）。まずはその面白くて派手なやつをお目にかけよう。
 

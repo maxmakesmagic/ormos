@@ -10,6 +10,9 @@ column: Latest Developments
 authors:
 - slug: aaronforsythe
   name: Aaron Forsythe
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: yg1smy3v
 detected_lang: ja
 metadata_evidence:
@@ -159,8 +162,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/c8/34/c834652b42a642a4dcf7f26159dc0bd86ac94ed1cb4631c781cb6f0085f2a3ab.jpg"><br><i>ウィリアム・“ヒューイ坊や”・ジェンセン</i></td>&#10;</tr>&#10;</tbody></table>
 

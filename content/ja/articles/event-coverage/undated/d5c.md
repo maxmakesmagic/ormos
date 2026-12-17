@@ -7,7 +7,12 @@ title: スタンダードにおけるD5Cの復活？
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: mikeflores
+  name: Mike Flores
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -1150,10 +1155,6 @@ render_recovery:
   - Vicious Hunger
   occurrences: 1
 ---
-### 
-
-*Translated by Kenji Suzuki*
-
 かつて、「ラースライクル」というブロックがあった。ラースライクルの頃、トーナメントシーンでプレイをしていなかった人もいるだろうから、まずはラースライクルが出ていたことに何が起こっていたかということをダイジェスト版でお届けしよう。1997年の夏、David Priceは真っ赤なズボンを身にまとって、アメリカの国内選手権に《Lava Hounds/溶岩の猟犬》を持ち込んだ。他の誰もが再び使えるようになった《剣を鍬に/Swords to Plowshares》や《Necropotence》に夢中になっているようであった中で、それにも関わらずDaveは（当時）世界中で最も困難なスタンダードトーナメントにおいて、このかなり力不足と思われるようなデッキで６勝０敗という成績を残したのだ。この「命知らず赤単」は、失った４点のライフを取り戻すことを期待できるような環境や、対戦相手が赤単色デッキ相手に《Necropotence》を置いてくれるような環境のトーナメントでは良い選択だったかもしれないが、結局その日はJustin Garyの青赤コントロールデッキによって支配され、そしてその週末に全体として最も印象深い出来事をもたらしたのは、驚くことではないが、1997年の真夜中のU.S.オープンを征してついには国内選手権のトップ８まで登りつめた、ランドを抑えた《Kjeldoran Outpost》デッキを操るJon Finkelであった。１人の「ビートダウンの王」が見せた１日目のこの活躍にもかかわらず、スタンダードは《Thawing Glaciers》、《Force of Will》、そしてクリーチャー除去が全てという感じだった。
 
 <table><tbody><tr><td><figure class="card-frame"><img alt="Lava Hounds" src="https://i.ormos.uk/59/d8/59d8e4608b18af076cef255d7d5b776b4603b2acc911cbd0ffa426d1700e078a.jpg"></figure><br><i>ビートダウン時代の幕開け。</i></td>&#10;</tr>&#10;</tbody></table>

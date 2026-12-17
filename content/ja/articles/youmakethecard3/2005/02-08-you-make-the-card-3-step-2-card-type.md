@@ -10,6 +10,9 @@ column: You Make the Card 3
 authors:
 - slug: markrosewater
   name: Mark Rosewater
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: bakqqky4
 detected_lang: ja
 metadata_evidence:
@@ -70,8 +73,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 　[２週間前](/ja/articles/youmakethecard3/2005/01-25-you-make-the-card-3-step-1-card-art) 、我々は皆さんに、第３回の「カードを作るのは君だ！」で使うイラストを選んでもらいました。たくさんの応募ありがとうございます。最多得票は、3,726票を獲得した、レベカー・リン・オサリオのこのイラストです。
 

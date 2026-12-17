@@ -7,7 +7,12 @@ title: 'Wise Words: レギオン'
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiyuki-tsuruta-cf0a5002
+  name: Yoshiyuki Tsuruta
 detected_lang: ja
 metadata_evidence:
   title:
@@ -331,8 +336,6 @@ render_recovery:
   - 《鞭縄使い/Whipcorder》
   occurrences: 2
 ---
-*Translated by Yoshiyuki Tsuruta*
-
 　オンスロート・リミテッド・レビューがようやく終了し、先へ進むことができるのはありがたい。もうほとんど時間は残っていなかったのだから。「赤か黒をプレイしないと駄目」とか、「《火花鍛冶/Sparksmith》強すぎ」とか、色々なことを聞かされてきた。《クローサの拳カマール/Kamahl, Fist of Krosa》や《賛美されし天使/Exalted Angel》や《星の嵐/Starstorm》のような、ぶっ壊れた爆弾に敗北した、死屍累々の死者たちの愚痴とかね。マジックの世界は終わりを迎え、私はその中に囚われていた。でも、今は違う。
 
 ![](https://i.ormos.uk/b7/8e/b78eeeac205d206f91ee01c7f2929458343f990c2d2d0e3a076951e600530cf9.jpg)

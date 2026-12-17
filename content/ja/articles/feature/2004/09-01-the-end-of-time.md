@@ -10,6 +10,9 @@ column: Feature
 authors:
 - slug: mikeflores
   name: Mike Flores
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: 1w38dryx
 detected_lang: ja
 metadata_evidence:
@@ -255,8 +258,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 　トーナメントプレイヤーの皆さん、このカードは注目ですよ。
 

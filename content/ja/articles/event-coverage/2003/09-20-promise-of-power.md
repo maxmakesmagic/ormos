@@ -7,7 +7,12 @@ title: ミラディンカードプレヴュー：《力の確約/Promise of Powe
 published: '2003-09-20'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: mikeflores
+  name: Mike Flores
+translated_by:
+- slug: rei-hashimoto-25a2ee19
+  name: Rei Hashimoto
 detected_lang: ja
 metadata_evidence:
   title:
@@ -163,8 +168,6 @@ render_recovery:
   - 《爆発的植生/Explosive Vegetation》
   occurrences: 1
 ---
-*Translated by Rei Hashimoto*
-
 ミラディンのプレヴューカードとして、《力の確約/Promise of Power》は面白い選択であると思う。このカードは過去のいくつかのカードと問題なく比較できる力を持っているし、一方で強力な新メカニックを備えているからだ。
 
 まず第一に、《力の確約/Promise of Power》はオデッセイブロックの強力な構築級カードと比較をするべきである：《占骨術/Skeletal Scrying》だ。

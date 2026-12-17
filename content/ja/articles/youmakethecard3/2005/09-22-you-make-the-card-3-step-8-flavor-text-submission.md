@@ -10,6 +10,9 @@ column: You Make the Card 3
 authors:
 - slug: markrosewater
   name: Mark Rosewater
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: e92d8cw8
 detected_lang: ja
 metadata_evidence:
@@ -71,8 +74,6 @@ render_recovery:
   occurrences: 2
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 　投票が行われ、名前が決まりました。３枚目の皆さんが作ったカードの名前は**《記憶への消失/Vanish into Memory》**です。以下は投票の詳細です。
 

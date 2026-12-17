@@ -10,6 +10,9 @@ column: Making Magic
 authors:
 - slug: markrosewater
   name: Mark Rosewater
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: qf9smreh
 detected_lang: ja
 metadata_evidence:
@@ -78,8 +81,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 ![](https://i.ormos.uk/a7/4e/a74e887535f48a448379a3e62d9f605450eb6340d21b1050a2615f1691bad93e.jpg)　ギルドパクトのプレビュー特集へようこそ（今週と来週はギルドパクトのプレビューで、ご存知の通りプレビュー自体はそれでおしまいだけど、その後もギルドパクトの特集が無くなるなんてことは絶対に無いだろうね）。
 

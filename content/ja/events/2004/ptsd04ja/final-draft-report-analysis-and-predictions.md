@@ -7,7 +7,13 @@ title: Final Draft Report：Analysis and Predictions
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: kai-budde-f48fab38
+  name: Kai Budde
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
+  byline: 森 慶太
 event_code: ptsd04ja
 detected_lang: en
 metadata_evidence:

@@ -7,7 +7,12 @@ title: 第五局焦点对战：Kai Budde（德国） v.s. Eivind Nitter（挪威
 published: '2000-01-01'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: randybuehler
+  name: Randy Buehler
+translated_by:
+- slug: credit-8573a0f5
+  name: 杨俊杰
 detected_lang: zh
 metadata_evidence:
   title:
@@ -44,9 +49,6 @@ archive_source:
   sha256: 8aef6d28a310ecba216503675a220c0a0dcd9b7488b74f9860bbffc828eca3d8
 render_recovery: []
 ---
-*作者：Randy Buehler  
- 翻译：杨俊杰*
-
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/sideboard/images/Worlds2001/882.jpg)*Eivind Nitter*
 
 Kai Budde在今年的赛季中已赢得了两次PT冠军，并且极被看好会赢得今年的「年度玩家」头衔。这也是Budde自己希望达成的目标：「只要能拿到年度玩家头衔，就算比赛掉到两百名以外我也要打下去。」对于专业赛积分紧追在后的Kamiel Cornelissen与Mike Pustilnik之战绩，自然也是令他非常关注的焦点。目前战绩2-2的Pustilnik已经暂时可以先放点心，但战绩3-1的Kamiel则令他不得掉以轻心。而Budde第五局的对手是今年的欧洲冠军-Eivind Nitter。

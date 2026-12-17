@@ -7,7 +7,12 @@ title: 'Wise Words: カナダ選手権'
 published: '2003-07-03'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -87,8 +92,6 @@ render_recovery:
   - 《戦場の衛生兵/Battlefield Medic》
   occurrences: 1
 ---
-*Translated by miyaken*
-
 過去にもトーナメントを題材にしてきたけれど、今回はたいして役に立たなそうな気がする。今は火曜日の午後。ピストル・ピート・ラドンジックとザ・ウルフ（スティーブ・ウルフマンという名前があるけれど、この記事ではウルフと呼ぼうか）の二人は、カナダ選手権へと出発するまで 24 時間を切っていることもあって、オレの後ろで忙しそうにプレイテストを繰り返している。オレはといえば、デッキがない、カードもない、チャンスもない……ってことはないか。
 
 ![](https://i.ormos.uk/0d/5e/0d5e392537c216511eff6fe51c431ed8645f7f4235863c5aa04913fcbf8cc8f1.jpg)

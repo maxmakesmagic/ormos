@@ -7,7 +7,12 @@ title: 'Week In Review: January 17 - 23, 2002'
 published: '2002-02-01'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -172,8 +177,6 @@ render_recovery:
   - Lightning Angel
   occurrences: 1
 ---
-*(Translated by miyaken)*
-
 ### グランプリ－リスボン
 
 <table><tbody><tr><td><img src="http://wizards.com/sideboard/images/PTNOR01/662.jpg"><br><i>キミは、手札0枚までマリガンし、それでもグランプリで勝利する男をどうやって倒す？</i></td></tr></tbody></table>

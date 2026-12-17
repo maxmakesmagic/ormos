@@ -7,7 +7,12 @@ title: Week in Review：６月11日～17日
 published: '2003-07-09'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: jeffcunningham
+  name: Jeff Cunningham
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -340,8 +345,6 @@ render_recovery:
   - '《緑の防御円/Circle of Protection: Green》'
   occurrences: 1
 ---
-*Translated by Kenji Suzuki*
-
 Week in Reviewへようこそ。
 
 最近のニュースをみていくことにしよう。

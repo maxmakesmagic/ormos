@@ -7,7 +7,13 @@ title: 第二局焦点对战：Jon Finkel（美国） v.s. Brian Hegstad（美�
 published: '2000-01-01'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: randybuehler
+  name: Randy Buehler
+translated_by:
+- slug: credit-8573a0f5
+  name: 杨俊杰
+  byline: 楊俊傑
 detected_lang: zh
 metadata_evidence:
   title:
@@ -44,9 +50,6 @@ archive_source:
   sha256: 4675d200091815661ecd3317443c5363da1e729e997f6c9ac899467b710a1e1e
 render_recovery: []
 ---
-*作者：Randy Buehler  
- 翻譯：楊俊傑*
-
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/Worlds2001/965.jpg)*Jon Finkel*
 
 去年，由Jon Finkel领军的美国代表队在世界大赛中获得了团队赛的胜利，同时他也在个人赛中获得了世界冠军的头衔。今年试图卫冕的美国代表队，则是由Trevor Blackwell，Brian Hegstad及Eugene Harvey组成。在第二局中，Finkel似乎决定将个人的名誉置于国家荣耀之上。他将背向后一靠，对焦点对战另一头的Dave Williams（其对手为Trevor Blackwell）大叫道：「把美国队给干掉！」

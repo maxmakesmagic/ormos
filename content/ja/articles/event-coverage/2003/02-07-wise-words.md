@@ -7,7 +7,12 @@ title: Wise Words：プロツアー・シカゴ
 published: '2003-02-07'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -202,8 +207,6 @@ render_recovery:
   - 《無神経な抑圧者/Callous Oppressor》
   occurrences: 3
 ---
-*Translated by Yoshiya Shindo*
-
 　プロツアーの他のメンバーへ、まずは心からの謝罪を。
 
 　ヒューイ坊や（ウィリアム・ジェンセン）、ジョニー・マジック（ジョン・フィンケル）、それからニコ（ニコライ・ヘルツォグ）、言い訳はしないよ。数週間前に2002年総括を書いた後で、オレはIRCでカイからのメッセージを受け取った。ヤツは怒っていた。怒り狂っていた。インビテーショナルとプロツアーを勝ったというのに、ヤツが久々に100プロポイントを割っちまったってだけで、俺は傲慢にも去年はいまいちの年だったと書いてしまったからだ。彼が落ち込んでしまったとかいう場所は、残りの面子にとっては夢の場所に過ぎないのに。俺のつけた火に、カイが真上から腰をかけてしまったってとこだ。

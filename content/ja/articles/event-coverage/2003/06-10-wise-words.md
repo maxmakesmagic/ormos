@@ -7,7 +7,12 @@ title: 'Wise Words: スカージ雑感'
 published: '2003-06-10'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: takafumi-sugiki-05411b56
+  name: Takafumi Sugiki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -274,8 +279,6 @@ render_recovery:
   - 《ワイアウッドの野人/Wirewood Savage》
   occurrences: 1
 ---
-*Translated by Takafumi Sugiki*
-
 「そして、今週末もプレリリースが行われ、参加者たちは思う存分楽しむだろう。」　Gary Wise，5月21日，2003 05 21
 
 ああ、わかっているさ。きみ自身のことを一括りの言葉にまとめてしまうのはよくないことだ。文の最初に引用を持ってくるのはよくないし、それを書いた日付を捏造して書き入れたりするのもよくないことだし、ましてや、それらを両方やってしまうのはものすごくよくないことだ。しかし、私はこの文の最初に持ってくるのにこれ以上の言葉は見つからないと思うし、読者のみなさんもこの前ふりを自然なものだと思うだろう。

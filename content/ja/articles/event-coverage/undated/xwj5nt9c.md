@@ -7,7 +7,12 @@ title: レギオン・リミテッドレビュー：青
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -422,8 +427,6 @@ render_recovery:
   - 《映像の造形者/Imagecrafter》
   occurrences: 1
 ---
-*Translated by miyaken*
-
 リミテッド環境におけるレギオンのカード評価シリーズ第2 話だ。初回は[こちら](/ja/articles/event-coverage/undated/kh35cpsj)で。
 
 ### 青

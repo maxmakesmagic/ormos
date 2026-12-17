@@ -7,7 +7,13 @@ title: 'Top 8 Profile: Osamu Fujita'
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: credit-d65bd478
+  name: 松井健治
+  byline: Kenji Matsui
+translated_by:
+- slug: ron-foster-000258d6
+  name: Ron Foster
 event_code: natjp03
 detected_lang: en
 metadata_evidence:
@@ -79,8 +85,6 @@ render_recovery:
   - Withered Wretch
   occurrences: 23
 ---
-*Translated by Ron Foster* 
-
 ### • Job Title: Bridesmaid
 
 ![](https://i.ormos.uk/11/c8/11c86216d4a9bde4dddb9131eb20c75eecfd221eb1758e95d074993c9e345ccc.jpg) Osamu Fujita has been a part of the Japanese Magic scene for almost as long as anyone can remember. He is liked and respected by just about everyone who knows him. For a long time, people have been saying it's only a matter of time before he gets his big break. What a lot of people may not know is that he's been excruciatingly close many, many times.

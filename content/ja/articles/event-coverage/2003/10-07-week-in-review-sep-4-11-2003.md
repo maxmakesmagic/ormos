@@ -7,7 +7,12 @@ title: 'Week in Review: Sep. 4-11 2003'
 published: '2003-10-07'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -145,8 +150,6 @@ render_recovery:
   - 《冥府の世話人/Infernal Caretaker》
   occurrences: 1
 ---
-*Translated by miyaken*
-
 ### 2003-2004シーズン
 
 ![](http://wizards.com/protour/images/pt_lg.gif)新しいプロツアーシーズンが、二週間前に開催された二つのグランプリで開幕しました。もっとも重要な変化は、シーズン終了時の最終プロ順位によって一流のプロたちに多額の賞金が与えられるということです。いまや過去の遺物となったマスターズシリーズですが、その賞金はシーズンの最終順位をもとに分配されることになります。プロプレイヤーたちがマスターズへの招待権獲得を賭けていたときと同じように、グランプリイベントへ参加させる動機付けとなるかどうか、興味がわくところです。私の予測としては、賞金を得ることが難しくなり、グランプリを必要とするプレイヤーがいったいどれくらいの追加ポイントを獲得すればよいのか明らかではないことから、いくらか魅惑的ではなくなるだろうといったところでしょうか。

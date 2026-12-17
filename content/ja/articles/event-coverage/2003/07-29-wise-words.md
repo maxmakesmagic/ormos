@@ -7,7 +7,12 @@ title: Wise Words：ブースターかロチェスターか？
 published: '2003-07-29'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -260,8 +265,6 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
-Translated by Yoshiya Shindo
-
 　オレたちのこのイカれきったごたごたの世界には、２種類の人間がいる。それはロチェスター・ドラフトが好きな奴と、ブースター・ドラフトが好きな奴だ。もちろん、この惑星上のほとんどの人類は、俺のこの話が何の事だかさっぱり分からないだろうってことも理解している。もっとも、この指摘は見当違いだ。現実の面に照らし合わせてみれば、そいつがMTとGのくっつけ方を知っていようが無かろうが、誰もがこの２つのカテゴリーのどちらかに収まっているんだ。この好みの傾向は、各個人の生い立ちの中で組み込まれた物だ。オレたち個人は、自分がどちら側の人物になるのかを自分では決められない。実際に戦いの場に立ってみて、自分がふさわしい側にいるなら良い戦いができるってだけだ。
 
 　一般的に、ドイツ人はブースター人だ。北アメリカで、お前が少々派手に着飾って仕事に出かけ、同僚に感想を聞いたとしよう。やつらは大抵気を使って嘘をついてくれるだろう。一方、ドイツ人が同じような格好で仕事に出かけ、同じように同僚に聞いたとする。その返事は大抵「お前の格好は最悪だぞ」とか何とか言う類のものだ。お前の格好が最悪で、なおかつお前が聞いたんだから、自分は率直に答えたと。自分はドイツ人だ。能率的で厳格な人間なんだ。と、これがドイツ人というものの何たるかだ。

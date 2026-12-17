@@ -7,7 +7,12 @@ title: Top 8:Anton Jonsson
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: kim-eikefet-e30511d7
+  name: Kim Eikefet
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 event_code: ptnice02
 translation_of: 37w0e9nx
 detected_lang: ja

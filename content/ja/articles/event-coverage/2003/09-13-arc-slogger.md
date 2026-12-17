@@ -7,7 +7,12 @@ title: ミラディンカードプレヴュー：《弧炎撒き/Arc-Slogger》
 published: '2003-09-13'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: mikeflores
+  name: Mike Flores
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -182,8 +187,6 @@ render_recovery:
   - 《時のらせん/Time Spiral》
   occurrences: 1
 ---
-*Translated by Yoshiya Shindo*
-
 <figure class="card-frame"><a><img alt="Thrashing Wumpus" src="https://i.ormos.uk/e3/e9/e3e91b62a94713098a9170cfddfbe70cb3361550fee654aa9904837aa0f7d2f6.jpg"></a></figure>
 
 　かつて世の中には、５マナのビーストで、能力としては強力なものの構築戦においては率直な話ぱっとしないコモンのエンチャントの能力を内蔵したものが存在した。《黒死病/Pestilence》は４マナではちょっと扱いづらいが、これに無色マナ１つ追加するだけで《丘巨人/Hill Giant》の身体がくっつくと、これはなかなかのカードになる。《のたうつウンパス/Thrashing Wumpus》は、メルカディアン・マスクスでの登場以来、最高のプレイヤーによって使われてきた、いわば最高の結婚の産物といえるだろう。ジョン・フィンケルはこのカードを使って2000年の全米選手権を獲得した。最高のプレイヤーとしてフィンケルの後継者となるカイ･ブディも、同じビーストを黒青のリアニメートデッキで使っている。

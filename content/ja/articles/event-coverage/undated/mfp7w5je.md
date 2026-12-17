@@ -7,7 +7,12 @@ title: チームシールドとチームメートの選択
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: victor-van-den-broek-12d5be3e
+  name: Victor van den Broek
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -86,8 +91,6 @@ render_recovery:
   - 《絹鎖の蜘蛛/Silklash Spider》
   occurrences: 1
 ---
-*Translated by Yoshiya Shindo*
-
 　チーム戦というのは、トーナメントプレイとカジュアルプレイが完璧に混ざり合ったものです。そこには大会の張り詰めた空気とともに、友人とマジックをするときのようなくつろいだ雰囲気があります。会場の全ての人が敵というわけではなく、あなたには2人の味方がいます。勝利は2倍うれしく、敗北の辛さは半分になります。
 
 ![](http://www.wizards.com/sideboard/images/ptbos02/808.jpg)

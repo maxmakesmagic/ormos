@@ -10,6 +10,9 @@ column: Feature
 authors:
 - slug: randybuehler
   name: Randy Buehler
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: qktaa0kg
 detected_lang: ja
 metadata_evidence:
@@ -63,8 +66,6 @@ archive_source:
 render_recovery: []
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 　ほぼ１０年の間、プロツアーはマジックのトーナメントシステムの頂点に輝き続けている。来るべきその誕生日に、我々ウィザーズ社の内部の人間は、どうすればそれをさらに良くできるかを問いかけてみた。単にこれまでの栄光に乗っかるのではなく、プロツアー（そしてマジック全体）を、最初の十年よりもさらに良いものにしていきたいというのが我々の考えだ。そのアイデアのうちいくつかはすでに実現されている――プレイヤー・ラウンジ、プロプレイヤー殿堂、プロプレイヤー・クラブなどがその一例だ。そして今回、ここでは先行で更なる進化を発表し、皆さんがさらにプロツアーに参加しやすくなる内容を公開して行こうと思う。
 

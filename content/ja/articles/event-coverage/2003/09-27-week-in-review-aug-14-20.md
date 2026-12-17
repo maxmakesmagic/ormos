@@ -7,7 +7,12 @@ title: 'Week in Review: Aug. 14-20'
 published: '2003-09-27'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -209,8 +214,6 @@ render_recovery:
   - 《綿密な分析/Deep Analysis》
   occurrences: 2
 ---
-*Translated by Yoshiya Shindo*
-
 ### 世界選手権総評
 
 ### 優勝者

@@ -7,7 +7,12 @@ title: 森 勝洋選手の資格停止について
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: tedknutson
+  name: Ted Knutson
+translated_by:
+- slug: kaoru-yonemura-387994d9
+  name: Kaoru Yonemura
 event_code: ptyok07ja
 detected_lang: ja
 metadata_evidence:

@@ -7,7 +7,13 @@ title: プロツアー京都 スタンダード分析
 published: '2009-02-28'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: billstark
+  name: Bill Stark
+  byline: ビル・スターク(Bill Stark)
+translated_by:
+- slug: sugaya-akio-23506224
+  name: Sugaya Akio
 event_code: ptkyo09
 detected_lang: en
 metadata_evidence:
@@ -60,8 +66,6 @@ archive_source:
   sha256: fbc5df8baa701bcd0de99650c8d19fc759522138acd7e1676f50b93aa0f79ad2
 render_recovery: []
 ---
-**by ビル・スターク(Bill Stark) / translated by Sugaya Akio**
-
 「プロツアーはどんなデッキが多いの？」  
  プロツアー開始を目前にして、そう思わない人はいませんよね。そこで、われらカバレージ班の数時間にも及ぶ調査の成果をみなさんにお届けいたしましょう。
 

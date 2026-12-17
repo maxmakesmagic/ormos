@@ -7,7 +7,12 @@ title: ミラディンカードプレヴュー：《稲妻のすね当て/Lightn
 published: '2003-09-23'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: mikeflores
+  name: Mike Flores
+translated_by:
+- slug: rei-hashimoto-25a2ee19
+  name: Rei Hashimoto
 detected_lang: ja
 metadata_evidence:
   title:
@@ -164,8 +169,6 @@ render_recovery:
   - 《ヤヴィマヤの火/Fires of Yavimaya》
   occurrences: 1
 ---
-*Translated by Rei Hashimoto*
-
 たいしたこと無い、そう感じたりはしないだろうか？
 
 確かに、この新しいアーティファクト市場で売られる《白金の天使/Platinum Angel》や《等時の王笏/Isochron Scepter》に比べると、《稲妻のすね当て/Lightning Greaves》は実際物足りない感がある。では何故、あなたもご存知のある親しげなサイドボードライターは、わざわざこのカードをミラディンのプレヴューカードとして選んだのだろうか？それにはいくつかの理由がある。

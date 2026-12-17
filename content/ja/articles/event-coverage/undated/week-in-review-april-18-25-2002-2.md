@@ -7,7 +7,12 @@ title: 'Week in Review: April 18-25, 2002'
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: en
 metadata_evidence:
   title:
@@ -114,10 +119,6 @@ render_recovery:
   - ashv80@hotmail.com
   occurrences: 1
 ---
-### 
-
-*Translated by miyaken* 
-
 ### National Championships
 
 先週約束したように、世界中の Nationals Coverage へのリンクとその結果をこのコラムで取り上げていこうと思う。 週末にキミの国で Nationals があった場合は、来週の記事で取り上げられるように ashv80@hotmail.com 宛にメールをよろしく。 

@@ -7,7 +7,12 @@ title: オンスロート･リミテッドレヴュー：鳥
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -331,8 +336,6 @@ render_recovery:
   - 《空からの援助/Airborne Aid》
   occurrences: 1
 ---
-*Translated by Kenji Suzuki*
-
 これはリミテッドフォーマットにおけるオンスロートのカード考察記事の第三稿目ということになる。第二稿は[ここ](https://web.archive.org/web/20040916061826/http://www.wizards.com/default.asp?x=x=sideboard/jpstrategy/20021126a)で読むことが出来る。
 
 ### 《鳥/Birds》

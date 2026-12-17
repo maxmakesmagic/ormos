@@ -7,7 +7,13 @@ title: インタビュー：Gary Wise - Part2
 published: '2002-04-03'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: tobywachter
+  name: Toby Wachter
+  byline: Toby Wacher
+translated_by:
+- slug: credit-a8afa0b5
+  name: 鈴木健二
 detected_lang: ja
 metadata_evidence:
   title:
@@ -44,8 +50,6 @@ archive_source:
   sha256: 88fae22f2e9c7efa7c11ae6d2b5f4bba0dbd34cfafbdb701ca7adc92c5634bc2
 render_recovery: []
 ---
-*translated by 鈴木健二*
-
 [このインタビューのPart1はここで見ることが出来る](/ja/articles/event-coverage/2002/02-26-gary-wise-part1)。
 
 **Wacher（以下、Ｗ）：**プロツアーで君のことをかなり嫌っている人も中にはいるように見受けられるけど、どうしてそうなるんだと思う？

@@ -7,7 +7,12 @@ title: Wise Words：マスターズ全成績
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -37,10 +42,6 @@ archive_source:
   sha256: 4095aa9f6d0b33a6e8a0f1f5e1eb0a6055269fe36f11d8e07d0b239469e73dec
 render_recovery: []
 ---
-### 
-
-*Translated by Kenji Suzuki*
-
 さて、今年はどうも事がどんどん奇妙な方へ奇妙な方へと進んでいくようだ。８ヶ月前、俺はイギリス国境で入国を拒否された。２ヶ月前はアメリカ国境で、俺は自分がアメリカにいる間はWizards of the Coastで働くことが出来ないという事を知った。そして今・・・
 
 ![](https://i.ormos.uk/fc/e0/fce0b3f7362720d0a4a6db2bcb52f6c5723a2e944626e42badf6503296f86718.jpg)ああ、なんてこった。君達はきっとこんな事は信じてはくれないだろうな。

@@ -8,6 +8,9 @@ published: null
 column_slug: null
 column: null
 authors: []
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 event_code: ptnag05ja
 detected_lang: ja
 metadata_evidence:

@@ -7,7 +7,12 @@ title: Top 8:Gary Talim
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: tobywachter
+  name: Toby Wachter
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 event_code: ptnice02
 detected_lang: ja
 metadata_evidence:

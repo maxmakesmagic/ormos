@@ -7,7 +7,12 @@ title: 改定版・カード重版ポリシー
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: randybuehler
+  name: Randy Buehler
+translated_by:
+- slug: credit-ade8613b
+  name: 峰松悦子
 event_code: jpinfo
 detected_lang: en
 metadata_evidence:
@@ -4620,8 +4625,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by 峰松悦子*
 
 数ヵ月前、「重版の考察-我々は正しかったのか」というコラムを書いた。マジックの重版ポリシーが我々の意図をきちんと反映しているかどうかを考察するためだ。その中で私は、アルファ版コモンとアンコモンを重版禁止リストから外すべきだと述べ、「ポリシーの改定は必要かどうか？」というアンケートを行なった。反響は大きく、91パーセントの回答者がウィザーズ社はポリシーを見直し、少なくとも上述の点は改定を検討すべき、という意見を得た。
 

@@ -7,7 +7,12 @@ title: Top 8 Profile：Nao Atsuta
 published: '2003-06-21'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: masami-ibamoto-77c51eb4
+  name: Masami Ibamoto
+translated_by:
+- slug: ron-foster-000258d6
+  name: Ron Foster
 detected_lang: en
 metadata_evidence:
   title:
@@ -51,8 +56,6 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-*Translated by Ron Foster*
-
 ### • The Fires of Youth
 
 ![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/natjp03/a953.jpg)

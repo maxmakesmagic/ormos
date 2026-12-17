@@ -7,7 +7,12 @@ title: 'Top 8 Profile: Makihito Mihara'
 published: '2003-06-22'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: kazuyuki-momose-b66b138b
+  name: Kazuyuki Momose
+translated_by:
+- slug: ron-foster-000258d6
+  name: Ron Foster
 detected_lang: en
 metadata_evidence:
   title:
@@ -51,8 +56,6 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-*Translated by Ron Foster*
-
 ### • "I Just Got Lucky"
 
 That's what Mihara kept repeating during this interview: "I just got lucky. I'm just an amateur." Still, it takes more than luck to make Top 8 of any event, least of all a National Championship, and Mihara definitely has skill. This is his second year at Nationals, and he recently qualified for the Pro Tour, attending Venice. Regardless of what he may think of himself, he can hardly be called a casual player. Still, claiming he was lucky may be more than just humilty.

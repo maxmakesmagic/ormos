@@ -10,6 +10,9 @@ column: Feature
 authors:
 - slug: markrosewater
   name: Mark Rosewater
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: z8ecc91m
 detected_lang: ja
 metadata_evidence:
@@ -62,8 +65,6 @@ archive_source:
 render_recovery: []
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 ![](https://i.ormos.uk/68/b7/68b7f09b5bda563c13948cc1fb7972d015a698785b982da353c94d823676d09f.jpg)
 

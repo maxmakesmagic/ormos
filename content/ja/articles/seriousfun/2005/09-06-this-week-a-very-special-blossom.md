@@ -10,6 +10,9 @@ column: Serious Fun
 authors:
 - slug: anthonyalongi
   name: Anthony Alongi
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: t6yq8bpt
 detected_lang: ja
 metadata_evidence:
@@ -279,8 +282,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 　ストロングホールドにあった、このイケてるチビ助を覚えてるかい？
 

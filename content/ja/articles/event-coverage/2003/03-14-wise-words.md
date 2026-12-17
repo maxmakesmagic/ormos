@@ -7,7 +7,12 @@ title: 'Wise Words: 先人に学べ'
 published: '2003-03-14'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: yoshiyuki-tsuruta-cf0a5002
+  name: Yoshiyuki Tsuruta
 detected_lang: ja
 metadata_evidence:
   title:
@@ -44,8 +49,6 @@ archive_source:
   sha256: ccb57d9bf7a6672fcfd5a090a69fbfe6ff669c3edb3e966d63e1c311df559901
 render_recovery: []
 ---
-*Translated by Yoshiyuki Tsuruta*
-
 　私はボストンが好きだ。なぜだろう。旧世界の建築様式で作られているからか。歴史のある街だからか。ニューヨークに近いからか。前回ここに来た時、高額の小切手を持って帰ることができたからか。いずれにせよ、私は常にボストンが好きだったし、今でも好きだ。この土地の方言が好きだし、陽気な風土が好きだし、前人未到の高みに登りつめる能力を秘めたレッドソックスも好きだ。結局のところ、ボストンは素晴らしい街であり、そこで過ごした週末は、満足すべきものだった。
 
 ![](http://www.wizards.com/grandprix/images/NEW_GP.jpg)

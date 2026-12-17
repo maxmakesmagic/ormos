@@ -7,7 +7,12 @@ title: 'Week In Review: April 4-11, 2002'
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -86,10 +91,6 @@ render_recovery:
   - ashv80@hotmail.com
   occurrences: 1
 ---
-### 
-
-*Translated by miyaken* 
-
 ### グランプリ－ナポリ
 
 イタリアで開催された今回のグランプリは、ヨーロッパでは今シーズン最小規模のイベントとなる。 奇妙な話じゃないか。 ナポリから数時間しか離れていない、フランスのニースで開催されるプロツアーの予選トーナメントだし、フォーマットだって間違いなく人気があるんだから。 とはいっても、ヨーロッパの中心からはちょっと遠いし、さらに遠い北欧諸国からは、数人しか参加していなかった。 加えて、地元の参加者数はいたって平凡、むしろ少ないくらいというナイナイ尽くしの結果、参加者全員でも 300 人を下回ることになった。 アメリカ勢はけっこう参加していたけれど、結果はさんざん。 Pustilnik と私が初日落ちし、De Rosa と Fear がギリギリ 32 位以内というヒドいものだった。 

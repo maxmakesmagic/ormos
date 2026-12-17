@@ -7,7 +7,12 @@ title: インタビュー：Carlos Romao ～ パート２
 published: '2002-11-13'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: tobywachter
+  name: Toby Wachter
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -44,8 +49,6 @@ archive_source:
   sha256: 1f1a41284252b1b15cfe68022781f4003f6732a72093ecaa0b5b6e8c1106758a
 render_recovery: []
 ---
-*Translated by Kenji Suzuki*
-
 **サイドボード（以下、Ｓ）：**中には君の成功と、もっと広くいえばラテンアメリカの成功を、フロックだと言っている人もいるかもしれない。君は今回の結果がフロックではなく、自分とそしてこの地域の強さが本物だということを証明しなければいけないだろうと思ったりはする？
 
 **Romao（以下、Ｒ）：**僕はそれがフロックだとは思ってはいない。でもヒューストンで、シカゴで、コペンハーゲンですばらしい成績を残す事によって僕たちはそれを証明する必要があるだろうね。僕たちにはそれが出来る。それを出来るだけの人材と技術が僕たちにはあるんだ。フロックだとは思っていないよ。

@@ -7,7 +7,12 @@ title: レギオンカードプレヴュー：《ゴブリンのうすのろ/Gob
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: davidprice
+  name: David Price
+translated_by:
+- slug: rei-hashimoto-25a2ee19
+  name: Rei Hashimoto
 detected_lang: ja
 metadata_evidence:
   title:
@@ -189,10 +194,6 @@ render_recovery:
   - 《ジャッカルの仔/Jackal Pup》
   occurrences: 1
 ---
-### 
-
-*Translated by Rei Hashimoto*
-
 **Magic**では、弱点があるデカブツの歴史は古くにさかのぼる。たぶん最も古い例はアラビアンナイトに登場するジンとイフリートだ。そこには 《Serendib Efreet》と《Juzam Djinn》がいたんだ。一匹は２![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)で3/4飛行、もう一匹は２![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)で地上の5/5、まさにデカブツだった。こいつらの弱点はたいしたものじゃなくて、アップキープに1ダメージを喰らうってだけだった。もちろん自分の《Juzam Djinn》に殺される事もあったけど、たいがいの場合こいつらは使える奴だった。《Serendib Efreet》の他にも《アーナム・ジン/Erhnam Djinn》がいた、今も居る有名な奴だ。弱点として、対戦相手のクリーチャー１匹に１ターン森渡りを与えるだけで、３![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)で4/5っていうのは当時にしてみれば本当にデカかった。今でこそ緑は3マナ3/3、4マナ4/4で特殊能力付きがあたりまえになっちゃったから、![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)g4/5なんてあんまりデカく感じないけどね。
 
 <figure class="card-frame"><a><img alt="Ydwen Efreet" src="https://i.ormos.uk/f8/a1/f8a1fabd2cd5db2790ac2eac6d7c5f8b1c463981c7397591acd497a604386641.jpg"></a></figure>

@@ -7,7 +7,12 @@ title: オンスロートリミテッドレビュー：エルフ
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -457,8 +462,6 @@ render_recovery:
   - 《圧倒的本能/Overwhelming Instinct》
   occurrences: 1
 ---
-*Translated by miyaken*
-
 リミテッド環境から見たオンスロートのカード評価シリーズ連載も、これが最終稿だ。7回目は[こちら](/ja/articles/event-coverage/undated/mrx0j0y2)でどうぞ。
 
 ### エルフ

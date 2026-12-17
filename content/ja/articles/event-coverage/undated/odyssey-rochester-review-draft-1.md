@@ -7,7 +7,12 @@ title: 'Odyssey Rochester Review: Draft 1'
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: zvimowshowitz
+  name: Zvi Mowshowitz
+translated_by:
+- slug: rin-24f683ad
+  name: Rin
 detected_lang: ja
 metadata_evidence:
   title:
@@ -177,8 +182,6 @@ render_recovery:
   - Embolden
   occurrences: 1
 ---
-*Translated by Rin*
-
 これはプロツアーサンディエゴでの私の 4 回のドラフトに Top 8 による決勝ドラフトの記事を加えた一連の記事の最初の物となる予定です。
 
 連載の初回となる私の最初のドラフトでの焦点となるのは、他の何よりも優先されるべき色の主張（シグナル）と選択についてです。二つ目の話題としては一般的には実際よりもかなり劣った色の組み合わせと考えられている赤白をどのようにドラフトするか、です。

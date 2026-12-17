@@ -7,7 +7,12 @@ title: Week In Review： 12月１日～７日
 published: '2003-01-13'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -152,8 +157,6 @@ render_recovery:
   reason: The archived link runs JavaScript. The preview kept its text.
   occurrences: 1
 ---
-*Translated by Kenji Suzuki*
-
 ### グランプリ・ロサンゼルス
 
 伝統的に、西海岸でのグランプリというのは参加人数という点から言えば東海岸でのそれと比べてやや見劣りするものだ。しかし、グランプリ・ロサンゼルスは決して失望させるようなものではない、約500人の参加者を集めた。これは最近行われたグランプリ・フィラデルフィアにせまる数だ。多くのプロが東海岸、カナダ、そしてメキシコからもやってきた。

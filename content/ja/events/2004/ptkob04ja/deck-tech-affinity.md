@@ -7,7 +7,13 @@ title: 'Deck Tech: Affinity'
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: paulsottosanti
+  name: Paul Sottosanti
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
+  byline: 森 慶太
 event_code: ptkob04ja
 detected_lang: ja
 metadata_evidence:
@@ -335,8 +341,6 @@ render_recovery:
   - Echoing Ruin
   occurrences: 1
 ---
-Translated By 森 慶太
-
 <figure class="card-frame"><a><img alt="Scale of Chiss-Goria" src="https://i.ormos.uk/78/8b/788b679a180985672dd15b34df220fad82192b52c8f599ffddc12bbd30304afc.jpg"></a></figure>
 
 「![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif):対象のクリーチャーはターン終了時まで +0/+1 の修正を得る」

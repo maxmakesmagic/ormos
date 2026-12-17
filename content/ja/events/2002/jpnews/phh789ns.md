@@ -7,7 +7,13 @@ title: 「招待権獲得ラストチャンス・トーナメント」
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: sideboard-staff-549040fa
+  name: Sideboard Staff
+  byline: サイドボード編集スタッフ
+translated_by:
+- slug: shoko-fujita-ehrlich-03c5de01
+  name: Shoko Fujita-Ehrlich
 event_code: jpnews
 detected_lang: ja
 metadata_evidence:
@@ -46,8 +52,6 @@ archive_source:
 render_recovery: []
 ---
 ### プロツアーに、待望の新企画!
-
-*Translated by Shoko Fujita-Ehrlich*
 
 プロツアー出場志願者に朗報！  
  2002/2003 年度シーズンから、プロツアー開催前日に「招待権獲得ラストチャンス・トーナメント」が行われることになりました。

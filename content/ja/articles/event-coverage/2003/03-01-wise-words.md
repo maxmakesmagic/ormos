@@ -7,7 +7,12 @@ title: 'Wise Words: 人間だから間違える'
 published: '2003-03-01'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -362,8 +367,6 @@ render_recovery:
   - 《奮起/Inspirit》
   occurrences: 1
 ---
-*Translated by miyaken*
-
 オーケー。そうだね。まず最初の話題は Mikey P だ。Mikey P こと Pustilnik は、プロツアーチャンピオンで、マスターズチャンピオンで、グランプリチャンピオンで、偉大なるゲーマーでもある。買いかぶりすぎ？　いやいや。Mikey はいつでも最高の呪文を唱えることができるだぜ。自分のデッキをプレイすれば、負けるよりは勝つ可能性のほうがずっと大きいだろう。獲得賞金総額だってトップ 25 に入ってる。そんな Mikey にだって、悪いことがないわけじゃない。
 
 その神話は、すばらしいドクターのような男によって引き継がれている。「プロは、ミスをしないからこそ他の人よりすぐれている」。プロをプロたらしめている要因には、いろいろなものがある。ゲームの戦略や理論を理解することでアドバンテージを取ったり、産まれながらの才能であったり、トーナメントでプレイして積み重ねてきた経験であったり、厳しいプレッシャーの中で磨き育てた能力であったりと、いろんな要因があるんだが……ホントのことは、みんな理解していなかった。野球、サッカー、バスケなんかだと、アマチュアがプロプレイヤーに挑戦するということは、まるで夢のような話だ。かたやマジックでは、アマチュアが Kai や Jonny Magic（訳注：Jon Finkel）に負けると、自分が彼らプロとどこが違うのか理解しようとせずに、運がなかったとかなんとか文句を言うばかりだ。このひどい勘違いについては、Mikey P に背負ってもらうことにしよう。ちょっと前に Star City で彼が書いた [8 つのひどいプレイミス](https://web.archive.org/web/20030301000000/http://www.wizards.com/leaving.asp?url=http://www.starcitygames.com/php/news/expandnews.php?Article=4309&origin=sideboard_jpfeature_20030301a) というおもしろい記事を、一度は読んでほしい。ここ 10 年におけるゲームの中から思い出すことができた「最悪なプレイミス」を振り返ってみると、アマチュアゲーマーがかけているメガネが、なぜミスを見逃してしまうのか、わかってきたよ。

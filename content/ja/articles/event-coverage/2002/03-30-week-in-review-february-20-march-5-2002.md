@@ -7,7 +7,12 @@ title: 'Week In Review: February 20 - March 5, 2002'
 published: '2002-03-30'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -163,8 +168,6 @@ render_recovery:
   - ashv80@hotmail.com
   occurrences: 1
 ---
-*Translated by miyaken*
-
 ### グランプリ－タンパ
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/86/97/86979151680a0bae615acd124aaf8b37b858e015e9b0d46d480e6f64e5e86f0a.jpg"><br><i>ボクらのチャンピオン？</i></td></tr></tbody></table>

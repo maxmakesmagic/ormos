@@ -7,7 +7,12 @@ title: 'Round 2: 花の蜜は甘いとは限らない'
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: nate-price-0a72a9e2
+  name: Nate Price
+translated_by:
+- slug: sugaya-akio-23506224
+  name: Sugaya Akio
 event_code: worlds08
 detected_lang: ja
 metadata_evidence:

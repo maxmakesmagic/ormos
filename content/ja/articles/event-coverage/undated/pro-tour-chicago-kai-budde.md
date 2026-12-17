@@ -7,7 +7,13 @@ title: Pro Tour-Chicago レポート－Kai Budde
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: kai-budde-f48fab38
+  name: Kai Budde
+translated_by:
+- slug: rei-hashimoto-25a2ee19
+  name: Rei Hashimoto
+  byline: Hashimoto Rei
 detected_lang: ja
 metadata_evidence:
   title:
@@ -1101,8 +1107,6 @@ render_recovery:
   - 《火花鍛冶/Sparksmith》
   occurrences: 1
 ---
-*Translated by Hashimoto Rei*
-
 Osyp Lebedowicz のレポートより：
 
 *"確かに彼は、Berlinでの世界選手権への準備を手伝ってくれたよ。なんたって、「水銀のドラゴンを召喚したいです」とか「解体するオーガを召喚したいです」とか「そろそろ死んだ？」とかを、ドイツ語でなんていうかを教えてくれたんだから。"*

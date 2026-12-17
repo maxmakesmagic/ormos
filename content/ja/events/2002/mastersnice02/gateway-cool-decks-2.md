@@ -7,7 +7,12 @@ title: Gateway Cool Decks
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: tobywachter
+  name: Toby Wachter
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 event_code: mastersnice02
 detected_lang: en
 metadata_evidence:

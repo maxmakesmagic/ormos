@@ -10,6 +10,9 @@ column: House of Cards
 authors:
 - slug: markgottlieb
   name: Mark Gottlieb
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: f0varbba
 detected_lang: ja
 metadata_evidence:
@@ -447,8 +450,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 　それじゃ、*神河物語*のプレビューカードに移る準備はいいかい？ 
 

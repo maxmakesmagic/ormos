@@ -7,7 +7,12 @@ title: オンスロートリミテッドレヴュ−：ゾンビ
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: rei-hashimoto-25a2ee19
+  name: Rei Hashimoto
 detected_lang: ja
 metadata_evidence:
   title:
@@ -478,8 +483,6 @@ render_recovery:
   - 《呪われたケンタウルス/Accused Centaur》
   occurrences: 1
 ---
-*Translated by Rei Hashimoto*
-
 こいつは俺の、オンスロートリミテッドカード評価シリーズ第5弾だ。第4回は[ここ](https://web.archive.org/web/20060105112155/http://www.wizards.com/default.asp?x=%20sideboard/jpstrategy/20030305a,,ja)にある。
 
 ![](https://i.ormos.uk/eb/2f/eb2f8d3a4e387543c952ef3e9d31d4dc992b669ac7ee8b34dc066f4f5b444793.gif)

@@ -7,7 +7,12 @@ title: Grand Prix Kyoto 2016 Photo Journal
 published: '2016-09-10'
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: yuichi-horikawa-0c584a6c
+  name: Yuichi Horikawa
+translated_by:
+- slug: ben-swartz-aef3719c
+  name: Ben Swartz
 event_code: gpkyo16
 detected_lang: en
 metadata_evidence:
@@ -52,8 +57,6 @@ archive_source:
   sha256: df2d6867c9efc6c58f6f93c231d01a16f1660751ab948306b1ae974a819d383d
 render_recovery: []
 ---
-*by Yuichi Horikawa, translated by Ben Swartz*
-
 With fall near at the former capital, many 3 player teams have assembled for Grand Prix Kyoto 2016. Let’s give a little introduction to the scenery this morning.
 
 * * *

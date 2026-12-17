@@ -7,7 +7,12 @@ title: スカージカードプレヴュ−：銀騎士
 published: '2003-05-07'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: victor-van-den-broek-12d5be3e
+  name: Victor van den Broek
+translated_by:
+- slug: rei-hashimoto-25a2ee19
+  name: Rei Hashimoto
 detected_lang: ja
 metadata_evidence:
   title:
@@ -233,8 +238,6 @@ render_recovery:
   - 《煽動するものリース/Rith, the Awakener》
   occurrences: 1
 ---
-*Translated by Rei Hashimoto*
-
 ドラゴン、ドラゴン、ドラゴン…。ドラゴンへと思いを馳せる時が来た！他のドラゴンを蘇らすアンデッドドラゴンや、《Wheel of Fortune》の力を持つドラゴンがやって来るのだ！
 
 スカージのプレヴュ−といえばまずはこれに尽きると私は思う。巨躯なる空の破壊者。彼らは私に、Magicが石器時代に戻ってしまったかのような錯覚すら与える。単純に大きいという理由から、誰もが《鈎爪のワーム/Craw Wurm》や《シヴ山のドラゴン/Shivan Dragon》を使い、大空の覇者《奈落の王/Lord of the Pit》が《夢魔/Nightmare》に倒されていたあの頃に。

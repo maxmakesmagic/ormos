@@ -10,6 +10,9 @@ column: Single-Card Strategies
 authors:
 - slug: adriansullivan
   name: Adrian Sullivan
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -87,8 +90,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 　今回のプレビューカードはものすごく面白い。その名は《梅澤俊郎/Toshiro Umezawa》と言い、信じがたい力を持つ伝説の悪者だ。今週のレイ・ナカザワの[特集記事](/ja/articles/feature/2005/01-10-the-sting-of-betrayal)を読んでるんなら、この人物がどうして特別なのかはわかってもらえるだろう。実際にそのカードがどんなものなのかを見れば、この人物がどれだけ尊敬に値するかをより理解してもらえるだろう。
 

@@ -7,7 +7,13 @@ title: Live Coverage of 2004 Pro Tour Seattle
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: tedknutson
+  name: Ted Knutson
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
+  byline: 森 慶太
 event_code: ptsea04ja
 detected_lang: ja
 metadata_evidence:

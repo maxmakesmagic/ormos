@@ -10,6 +10,9 @@ column: House of Cards
 authors:
 - slug: markgottlieb
   name: Mark Gottlieb
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: awkw4emf
 detected_lang: ja
 metadata_evidence:
@@ -349,8 +352,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 <figure class="card-frame"><a><img alt="Krark's Thumb" src="https://i.ormos.uk/82/ed/82ed5ffc31ba8b7b223967d587ddf11a5d84f3678d9d50ec7b1a34f06eafec4a.jpg"></a></figure>
 

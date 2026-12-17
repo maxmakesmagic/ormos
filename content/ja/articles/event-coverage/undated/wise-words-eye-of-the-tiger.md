@@ -7,7 +7,13 @@ title: 'Wise Words: Eye of the Tiger'
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: kaoru-yonemura-387994d9
+  name: Kaoru Yonemura
+  byline: '*ぱお*/米村 薫'
 detected_lang: ja
 metadata_evidence:
   title:
@@ -79,10 +85,6 @@ render_recovery:
   - Upheaval
   occurrences: 1
 ---
-### 
-
-*Translated by \*ぱお\*/米村 薫*
-
 私はかつてトーナメント・プレイヤーだった。
 
 遠い昔、私は Shawn Altbaum という旧友からマジックのやりかたを教わった。彼と私は、7 年近くに渡って Toby's Good Eats という軽食喫茶に入り浸っていた。食事も言うほどじゃなかったし、コーヒーはひどくまずかったけれど、皆が私たちを知っていたし、コーヒーを飲みながら夜通しゲームするということが認められていたからだ。そこで、私たちは、ハーツ、ポーカー、D & D 、ユーカー、Clubbiesh(という古いイディッシュのゲーム)、などに興じていた。少しずつ上手くなって、ついには他の奴らがどう頑張っても勝てないようなところまで行き着いたんだ。私たちは強くなることに夢中だった。そして、ゲーム中しばしば Shawn の行動を看過したりしたが、競技性を失うほど手を抜いてたわけじゃない。何たって、私はゲームが好きだったんだ。

@@ -7,7 +7,13 @@ title: 'Wise Words: Torment'
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: kaoru-yonemura-387994d9
+  name: Kaoru Yonemura
+  byline: '*ぱお*/米村 薫'
 detected_lang: ja
 metadata_evidence:
   title:
@@ -198,10 +204,6 @@ render_recovery:
   - Torture Chamber
   occurrences: 1
 ---
-### 
-
-*Translated By \*ぱお\*/米村 薫*
-
 このコラムでは、数ヶ月おきに最新のセットがどんなにすばらしいリミテッド環境を作ってくれるかということを取り上げていた。何度となくそれを繰り返すと、俺のやる気がなくなってしまうんじゃないかってことだけが問題なんだが。
 
 そういう偶然性について心配していたから、トーメントは何回も繰り返して評価した。去年、R&D は、かつてないほどのレベルでプレイされていることを理由に、マジックを三次元チェスのようにするという決定を下していた。その時、敵対色を含むことの難しさについて学んだのだ。三ヶ月前、かつて無いほどに墓地が活発に働く時代がやってきた。そして……今、俺たちの前にあるのは全く新しいゲームだ。

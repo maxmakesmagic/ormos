@@ -7,7 +7,13 @@ title: Wise Words - Goodbye 2001!
 published: '2002-01-19'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: kaoru-yonemura-387994d9
+  name: Kaoru Yonemura
+  byline: '*ぱお*/米村 薫'
 detected_lang: ja
 metadata_evidence:
   title:
@@ -68,8 +74,6 @@ render_recovery:
   - Rith, the Awakener
   occurrences: 1
 ---
-*Translated by \*ぱお\*/米村 薫*
-
 ![](http://wizards.com/sideboard/images/PTNY01/902.jpg)
 
 9 月 11 日(テロの日)のせいで、私は 2001 年が多くの人にとって最良の年ではなかっただろうと思う。しかし、2002 年は個人的には生まれて初めてカナダ国外で迎える新年でもあるし、変化や繁栄の可能性がある年だと楽しみに思っている。そして同時に、マジック社会についても、同じようにいい年であれと祈っている。あけましておめでとう、新年がいい年でありますように。

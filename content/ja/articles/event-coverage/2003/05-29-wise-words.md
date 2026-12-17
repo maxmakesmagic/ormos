@@ -7,7 +7,12 @@ title: 'Wise Words: 思い出の日々'
 published: '2003-05-29'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: takafumi-sugiki-05411b56
+  name: Takafumi Sugiki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -253,8 +258,6 @@ render_recovery:
   - 《嘘か真か/Fact or Fiction》
   occurrences: 1
 ---
-*Translated by Takafumi Sugiki*
-
 1978年のある晩、私は初めて野球を見に行った。愛すべきトロントブルージェイズと今よりはるかに強かったミルウォーキーブリュワーズの対戦だったのだが、残念ながらブルージェイズは3-5で負けてしまった。私は今でも記憶に残っている過ぎ去りし日々に思いを馳せてみた。その晩の、ファンたちの叫び声に包まれビールまみれの地面に次々と落ちるピーナッツの殻、照明の光に煌々と照らされたエキジビションスタジアム…
 
 <table><tbody><tr><td>&#10;<h3><i>プロの試合というものははこの世で最も素晴らしいドラマだ。</i></h3>&#10;</td></tr>&#10;</tbody></table>

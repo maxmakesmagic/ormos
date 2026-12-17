@@ -7,7 +7,12 @@ title: Top 8 Profile：Koutarouo Oostuka
 published: '2003-06-21'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: kimio-imai-9ee413a0
+  name: Kimio Imai
+translated_by:
+- slug: ron-foster-000258d6
+  name: Ron Foster
 detected_lang: en
 metadata_evidence:
   title:
@@ -51,8 +56,6 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-*Translated by Ron Foster*
-
 ### • Second Time's The Charm?
 
 ![](https://i.ormos.uk/be/df/bedf6cde37a772114348375701426d51d041eeb13643960af860937c298bf986.jpg)

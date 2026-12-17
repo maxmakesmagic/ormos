@@ -7,7 +7,12 @@ title: Wise Words - This, That and the Other
 published: '2002-12-05'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 detected_lang: ja
 metadata_evidence:
   title:
@@ -372,8 +377,6 @@ render_recovery:
   - 《うつろう爆発/Erratic Explosion》
   occurrences: 1
 ---
-*Translated by Keita Mori*
-
 グランプリのためにフィラデルフィアへ向かう前、オレはDirk Baberowskiから一通の興味深いeメールをもらったのだった。彼はオレの幸運を祈ってくれており、同時にまた警告を発してくれてもいた。
 
 *「不戦勝(Awarded Bye)の間に構築したシールドデッキを何度も何度もプレイテストするように。なぜって、キミの構築したデッキもたぶん最善のものとは言えないだろうから。」*

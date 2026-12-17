@@ -7,7 +7,13 @@ title: 'Week in Review: 3月15日～21日'
 published: '2003-04-05'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: alexshvartsman
+  name: Alex Shvartsman
+  byline: Alex Shavartsman
+translated_by:
+- slug: kenji-suzuki-47531f70
+  name: Kenji Suzuki
 detected_lang: ja
 metadata_evidence:
   title:
@@ -65,8 +71,6 @@ render_recovery:
   - 《賛美されし天使/Exalted Angel》
   occurrences: 1
 ---
-*Translated by Kenji Suzuki*
-
 ### もうすぐプロツアー・ベニス
 
 プロツアー・ローマから数年が過ぎ、プロツアー・サーキットが再びイタリアに戻ってきた---最も絵画的な都市にやってきたのだ。

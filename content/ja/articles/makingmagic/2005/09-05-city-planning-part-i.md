@@ -10,6 +10,9 @@ column: Making Magic
 authors:
 - slug: markrosewater
   name: Mark Rosewater
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 translation_of: czkvj8rq
 detected_lang: ja
 metadata_evidence:
@@ -78,8 +81,6 @@ render_recovery:
   occurrences: 1
 ---
 * * *
-
-*Translated by Yoshiya Shindo*
 
 　ラヴニカプレビュー、第一週へようこそ！　じらすのも今日で終わりだ。いよいよ実際にラヴニカについて語れるところに来たのさ。今回お見せするカードもなかなかのもんだよ（いつものことだけど、コラムを上から読んでいってからカードを見ることをお勧めするね）。でも、今回はタイトルから見当がつくかもしれないけど、ラヴニカのデザインに関わる物語は話が大きすぎてコラム一つじゃ入りきらないんだ。コラム二個でもまだ無理だ。ということで、プレビューの三回分のコラムは全部ラヴニカのデザインに関わる話に裂こうと思う。もちろん、それぞれでプレビューカードはお見せするよ。面白そうじゃないかい？ （そもそもそうじゃないんなら、なんでマジックのデザイン話なんか読むんだろうね？）
 

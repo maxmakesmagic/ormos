@@ -7,7 +7,15 @@ title: ミラディンカードプレビュー：《真面目な身代わり/Sol
 published: '2003-09-13'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: joseph-crosby-3dc73fd3
+  name: Joseph Crosby
+- slug: mikeflores
+  name: Mike Flores
+  byline: Michael J. Flores
+translated_by:
+- slug: yoshiya-shindo-96d097a4
+  name: Yoshiya Shindo
 detected_lang: ja
 metadata_evidence:
   title:
@@ -219,8 +227,6 @@ render_recovery:
   - 《爆発的植生/Explosive Vegetation》
   occurrences: 2
 ---
-*Translated by Yoshiya Shindo*
-
 　インビテーショナルの勝者がデザインしたカードは、大まかに二つのグループに分けることができる。《ルートウォーターの泥棒/Rootwater Thief》や《森を護る者/Sylvan Safekeeper》のように人気があまり無かったり限定されたりするものと、《なだれ乗り/Avalanche Riders》や《翻弄する魔道士/Meddling Mage》のように幅広く受け入れられる主戦力になるものとがある。 
 
 ![](https://i.ormos.uk/f0/62/f0622f62a1e9ec4bfe07d85bdf8535ba863725d0ea5570f0516e80847deded88.jpg)

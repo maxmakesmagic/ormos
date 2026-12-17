@@ -7,7 +7,12 @@ title: 'Extended: Get the Gob-Vantage!'
 published: null
 column_slug: null
 column: null
-authors: []
+authors:
+- slug: briandavidmarshall
+  name: Brian David-Marshall
+translated_by:
+- slug: keita-mori-a4707b34
+  name: Keita Mori
 event_code: worlds03
 detected_lang: ja
 metadata_evidence:

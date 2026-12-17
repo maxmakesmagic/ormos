@@ -7,7 +7,12 @@ title: 'Wise Words: 赤'
 published: null
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: garywise
+  name: Gary Wise
+translated_by:
+- slug: miyaken-64b1f7bb
+  name: miyaken
 detected_lang: ja
 metadata_evidence:
   title:
@@ -506,8 +511,6 @@ render_recovery:
   - 《こじ開け/Break Open》
   occurrences: 1
 ---
-*Translated by miyaken*
-
 プロツアーシカゴから一ヶ月が過ぎ、ベニスまであと一ヶ月。部族レビューには失敗してしまったので、色別の分析を始めようと思う。今回はオンスロートの赤いカードだ。
 
 ### 赤
