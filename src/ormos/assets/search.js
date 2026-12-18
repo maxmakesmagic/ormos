@@ -291,7 +291,8 @@ async function search() {
 
 function restoreQuery() {
   const query = new URLSearchParams(location.search);
-  // Keep saved searches for the former MTGO Articles column filtered.
+  // Keep saved searches filtered after a column or author moves.
+  if (query.get("author") === "alli-medwin-da9174fd") query.set("author", "alli-steele-7c90cb62");
   if (query.get("column") === "mtgo-articles") query.set("column", "magiconline");
   input.value = query.get("q") || "";
   const selected = query.get("scope");
