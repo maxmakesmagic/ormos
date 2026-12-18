@@ -15,7 +15,9 @@ If the deployment matches `inventory.ndjson`, use that file as the next baseline
 
 ## GitHub deployment
 
-Pushes to `main` build and deploy the site in the `production` environment. The deploy uploads new and changed files first. It then deletes files in the deployment inventory that the new build omits.
+Pushes to `main` build the site in the `production` environment. If `main` moves during the build, the workflow skips deployment and lists both commits in the job summary.
+
+The deploy uploads new and changed files first. It then deletes files in the deployment inventory that the new build omits.
 
 Pull requests run lint and tests. Changes to archive content, data, source code, build scripts, or dependencies also trigger a site build. The site build can also calculate a dry upload plan for pull requests from branches in this repository.
 
