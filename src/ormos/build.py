@@ -155,7 +155,6 @@ class ArchiveBuilder:
                 library,
                 flash,
                 podcasts,
-                media_records=media_records,
                 minisites=minisites,
             )
             site.page(
@@ -168,6 +167,7 @@ class ArchiveBuilder:
                 ),
             )
             self._add_redirects(site, data)
+            site.search_navigation(media_records)
             self._add_url_lookup(site, data)
             Sitemap(site.output).write(
                 chain(

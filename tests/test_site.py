@@ -39,6 +39,7 @@ def _write_navigation(
         )
         site.add_document(document)
     site.navigation(VideoLibrary((), {}))
+    site.search_navigation()
     return site
 
 
@@ -337,6 +338,31 @@ def test_search_filters_use_local_document_metadata(tmp_path: Path) -> None:
     )
     assert 'value="markrosewater"' not in translated
     assert 'value="2023"' in translated
+
+
+def test_search_filter_aliases_follow_directory_redirects(tmp_path: Path) -> None:
+    """Include old author and column slugs only where their targets are options."""
+    site = Site(tmp_path)
+    site.add_document(
+        replace(
+            _document("article", "2024-05-15"),
+            authors=(Person("writer", "Writer"),),
+            column_slug="series",
+            column="Series",
+        )
+    )
+    site.add_document(replace(_document("other", "2024-05-16"), lang="fr"))
+    site.navigation(VideoLibrary((), {}))
+    site.redirect("/authors/older-name", "/authors/writer", "author-alias")
+    site.redirect("/authors/old-name", "/authors/writer", "author-alias")
+    site.redirect("/columns/old-series", "/columns/series", "path-history")
+    site.redirect("/columns/series/page/2", "/columns/series", "path-history")
+    site.search_navigation()
+
+    english = site_file(tmp_path, "/search").read_text(encoding="utf-8")
+    assert 'data-aliases="old-name older-name">Writer' in english
+    assert 'data-aliases="old-series">Series' in english
+    assert "data-aliases" not in site_file(tmp_path, "/search/fr").read_text()
 
 
 def test_all_articles_preserves_pagination(
