@@ -97,7 +97,7 @@ Check in weekly for the latest updates!
 
 Core sets are back, and *Core Set 2019* events are available on *Magic Online* now. Your favorite legendary Dragons are back, and a new challenger approaches . . . drum roll please . . . Horse tribal!
 
-For more info about M19 on MTGO, check out Alli Medwin's article [here](/en/articles/feature/2018/06-28-core-set-2019-comes-to-magic-online-july-6).
+For more info about M19 on MTGO, check out Alli Medwin's article [here](/en/articles/magiconline/2018/06-28-core-set-2019-comes-to-magic-online-july-6).
 
 * * *
 

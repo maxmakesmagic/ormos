@@ -93,7 +93,7 @@ Check in weekly for the latest updates!
 
 Core sets are back! *Core Set 2019* Sealed Leagues kick off on *Magic Online* this Friday, July 6—so you can get some early practice before your paper Prerelease July 7 and 8. Seize your first chance to play *Magic* in its purest form (complete with badass new incarnations of the original Elder Dragons).
 
-M19 Draft Leagues begin Monday, July 9. For more info about M19 on MTGO, including event details, check out Alli Medwin's article [here](/en/articles/feature/2018/06-28-core-set-2019-comes-to-magic-online-july-6).
+M19 Draft Leagues begin Monday, July 9. For more info about M19 on MTGO, including event details, check out Alli Medwin's article [here](/en/articles/magiconline/2018/06-28-core-set-2019-comes-to-magic-online-july-6).
 
 * * *
 

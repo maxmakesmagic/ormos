@@ -96,13 +96,13 @@ Stop by [DailyMTG](https://web.archive.org/web/20151111000000/http://magic.wizar
 
 Monday
 
-*   Worth Wollpert, with an [article](/en/articles/feature/2015/11-09-magic-online-in-2015a-look-back) about *Magic Online* over the past year
-*   Adam Prosak, with an [article](/en/articles/feature/2015/11-09-legendary-cube) about the *Legendary Cube*
+*   Worth Wollpert, with an [article](/en/articles/magiconline/2015/11-09-magic-online-in-2015a-look-back) about *Magic Online* over the past year
+*   Adam Prosak, with an [article](/en/articles/magiconline/2015/11-09-legendary-cube) about the *Legendary Cube*
 
 Tuesday
 
-*   Chris Kiritz, with an [article](/en/articles/feature/2015/11-10-the-future-of-leagues) about Leagues
-*   Alli Medwin, with an [article](/en/articles/feature/2015/11-10-worthy-of-legend) about the *Legendary Cube*
+*   Chris Kiritz, with an [article](/en/articles/magiconline/2015/11-10-the-future-of-leagues) about Leagues
+*   Alli Medwin, with an [article](/en/articles/magiconline/2015/11-10-worthy-of-legend) about the *Legendary Cube*
 
 Wednesday
 
@@ -166,7 +166,7 @@ If you've never seen a Streamer Showdown before, they come in two eight-player D
 
 [*Legendary Cube* events](/en/articles/magiconline/2015/11-03-legendary-cube-event-schedule) are running from November 18 through December 9!
 
-Prepare yourself to cube by reading Adam Prosak's [article](/en/articles/feature/2015/11-09-legendary-cube) from yesterday, as well as listening to last week's episodes of [*Magic* the Amateuring](http://www.magictheamateuring.com/) and [The Command Zone](http://www.rocketjump.com/podcasts#thecommandzone) for interviews with Adam and some insight on strategy!
+Prepare yourself to cube by reading Adam Prosak's [article](/en/articles/magiconline/2015/11-09-legendary-cube) from yesterday, as well as listening to last week's episodes of [*Magic* the Amateuring](http://www.magictheamateuring.com/) and [The Command Zone](http://www.rocketjump.com/podcasts#thecommandzone) for interviews with Adam and some insight on strategy!
 
 Tomorrow, Marshall Sutcliffe will be delving deeper into the world of *Legendary Cube* Draft strategy in a special MTGO Week edition of Limited Information—be sure to check it out!
 
@@ -178,7 +178,7 @@ Tomorrow, Marshall Sutcliffe will be delving deeper into the world of *Legendary
 
 The Group Stage finale of the Super League Championship airs Tuesday, November 10, at 6:00 p.m. Pacific (UTC-8) on [twitch.tv/magic](http://www.twitch.tv/magic). After that, the Super League moves into Playoffs! Check out Randy Buehler's latest [article](/en/articles/magiconline/2015/11-03-super-league-championship-episode-2) for a preview of tonight's episode.
 
-If you missed it the first time around, Randy Buehler wrote an [article](/en/articles/feature/2015/10-06-super-league-last-chance-qualifier) that recaps the Super League season so far and maps the route players have taken on their way to the Super League Championship. Who will emerge as the Super League grand champion? Find out by watching along!
+If you missed it the first time around, Randy Buehler wrote an [article](/en/articles/magiconline/2015/10-06-super-league-last-chance-qualifier) that recaps the Super League season so far and maps the route players have taken on their way to the Super League Championship. Who will emerge as the Super League grand champion? Find out by watching along!
 
 [Top](#top)
 

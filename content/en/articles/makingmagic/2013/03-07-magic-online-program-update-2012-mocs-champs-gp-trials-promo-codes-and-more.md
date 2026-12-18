@@ -78,7 +78,7 @@ archive_source:
   sha256: 37f2cea94731537f9512d00c440335887c61b0df196f40d395d0765c8781636f
 render_recovery: []
 ---
-Greetings **Magic Online** players! It has been a couple months since [my last update](/en/articles/feature/2012/12-18-magic-online-programs-update-mocs-mopr-and-more), and with a lot of exciting features and programs in the works, I wanted to share some of what **Magic Online** has coming in the next few months. It is a packed schedule and I have a lot to go over, so let's get started. 
+Greetings **Magic Online** players! It has been a couple months since [my last update](/en/articles/magiconline/2012/12-18-magic-online-programs-update-mocs-mopr-and-more), and with a lot of exciting features and programs in the works, I wanted to share some of what **Magic Online** has coming in the next few months. It is a packed schedule and I have a lot to go over, so let's get started.
 
 ### 2012 Magic Online Championship and Pro Tour Invitations
 

@@ -210,7 +210,7 @@ Here are all 16 Ironroot Chef decklists drafted by both the Community Team and W
 
 *   Aug 14
 
-    [![](http://magic.wizards.com/sites/mtg/files/styles/general_300/public/images/hero/icon_news20140814.jpg?itok=mWmlRWi7)](/en/articles/feature/2014/08-14-community-cup-formats-announced)
+    [![](http://magic.wizards.com/sites/mtg/files/styles/general_300/public/images/hero/icon_news20140814.jpg?itok=mWmlRWi7)](/en/articles/magiconline/2014/08-14-community-cup-formats-announced)
 
     [Article
 
@@ -1730,7 +1730,7 @@ Worth Wollpert
 
 *   Aug14
 
-    [![](http://magic.wizards.com/sites/mtg/files/styles/article_thumb/public/images/hero/icon_news20140814.jpg?itok=Fy-hJJLq)](/en/articles/feature/2014/08-14-community-cup-formats-announced)
+    [![](http://magic.wizards.com/sites/mtg/files/styles/article_thumb/public/images/hero/icon_news20140814.jpg?itok=Fy-hJJLq)](/en/articles/magiconline/2014/08-14-community-cup-formats-announced)
 
     [NEWSCommunity Cup Formats Announcedby Wizards of the Coast
 

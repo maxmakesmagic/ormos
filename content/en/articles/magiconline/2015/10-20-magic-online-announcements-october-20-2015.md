@@ -145,7 +145,7 @@ We hope to see you in the Championship!
 
 Watch players compete for their last shot at the Super League Championship in the Last Chance Qualifier episode this Tuesday, October 20, at 6:00 p.m. Pacific (UTC-7) on [twitch.tv/magic](http://www.twitch.tv/magic)! Check out Randy Buehler's latest [article](/en/articles/magiconline/2015/10-20-super-league-last-chance-qualifier) for a preview of tonight's episode.
 
-If you missed it the first time around, Randy Buehler wrote an [article](/en/articles/feature/2015/10-06-super-league-last-chance-qualifier) that recaps the Super League season so far and details the schedule leading up to the Super League Championship later this year. Who will emerge as the Super League grand champion? Find out by watching along!
+If you missed it the first time around, Randy Buehler wrote an [article](/en/articles/magiconline/2015/10-06-super-league-last-chance-qualifier) that recaps the Super League season so far and details the schedule leading up to the Super League Championship later this year. Who will emerge as the Super League grand champion? Find out by watching along!
 
 [Top](#top)
 
@@ -163,7 +163,7 @@ Keeping the *Magic Online* Store fresh and up to date is important. Preventing p
 
 Are you a Super League super fan? Let us know what you think about Super Tuesdays in this [viewer survey](http://www.mtgo.com/SuperLeagueSurvey)!
 
-Not familiar with the Super League? Randy Buehler gets folks up to speed on what the Super League is and recaps the current season in a recent [article](/en/articles/feature/2015/10-06-super-league-last-chance-qualifier).
+Not familiar with the Super League? Randy Buehler gets folks up to speed on what the Super League is and recaps the current season in a recent [article](/en/articles/magiconline/2015/10-06-super-league-last-chance-qualifier).
 
 [Top](#top)
 

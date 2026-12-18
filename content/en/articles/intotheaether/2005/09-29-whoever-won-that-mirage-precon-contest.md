@@ -910,7 +910,7 @@ Me, I'm still having a good time with my [Sakashima Eater of Days deck](/en/arti
 
 ![](https://i.ormos.uk/f0/48/f0487a19e9ffc0908e4a9493dc7fd0212f6e773158b4ca6d089738daded5726e.jpg)
 
-[Back in August](/en/articles/intotheaether/2005/08-04-randyb-reveals-more-on-mirage), RandyB revealed that *Mirage* would be coming to ***Magic** Online*, and since *Mirage* didn't have preconstructed decks, there would be some interesting twists to the ***Magic** Online Mirage* precons. The honor of helping to design one of the four precons would be extended to whichever MTGO player qualified for and won the ["Design a *Mirage* Theme Deck" Tournament](/en/articles/feature/2005/08-04-design-a-miragetm-theme-deck-tournament). The Championship was held on Saturday August 20th, and the winner was... Markus P
+[Back in August](/en/articles/intotheaether/2005/08-04-randyb-reveals-more-on-mirage), RandyB revealed that *Mirage* would be coming to ***Magic** Online*, and since *Mirage* didn't have preconstructed decks, there would be some interesting twists to the ***Magic** Online Mirage* precons. The honor of helping to design one of the four precons would be extended to whichever MTGO player qualified for and won the ["Design a *Mirage* Theme Deck" Tournament](/en/articles/magiconline/2005/08-04-design-a-miragetm-theme-deck-tournament). The Championship was held on Saturday August 20th, and the winner was... Markus P
 
 **MTGO handle?** MarkusP  
 **Real name?** Markus Pettersson  

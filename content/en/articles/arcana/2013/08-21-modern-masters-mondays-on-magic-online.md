@@ -65,7 +65,7 @@ render_recovery: []
 
 September is going to have its Mondays made just a little better. And by a little, I mean a lot. The folks over at **Magic Online** are running *Modern Masters* drafts every Monday of the month!
 
-Do you have **Magic Online**? No? [Download it now](/en/articles/feature/2011/10-17-download-magic-online) for Windows! Also if you're looking for more Magic Online news, follow [@MagicOnline](/en/articles/event-coverage/undated/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists-43).
+Do you have **Magic Online**? No? [Download it now](/en/articles/magiconline/2011/10-17-download-magic-online) for Windows! Also if you're looking for more Magic Online news, follow [@MagicOnline](/en/articles/event-coverage/undated/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists-43).
 
 Every two hours of the day, a 64-player *Modern Masters* Top 8 Premier Phantom Draft will fire. The event is a 6-round single-elimination event; anyone who goes 3-0 to start the event will get to draft again! If the event fails to fill 64 seats, refunds will be fulfilled within two business days.)
 
@@ -104,4 +104,4 @@ Starting today, we're opening the choice of the format to pair with the **Magic 
 
   
 
-Did all this talk about Magic Online excite you? Ready to download? Here's [the link](/en/articles/feature/2011/10-17-download-magic-online) one more time.
+Did all this talk about Magic Online excite you? Ready to download? Here's [the link](/en/articles/magiconline/2011/10-17-download-magic-online) one more time.

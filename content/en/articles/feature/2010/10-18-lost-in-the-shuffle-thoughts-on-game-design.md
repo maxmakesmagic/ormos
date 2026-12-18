@@ -145,4 +145,4 @@ If you consistently lose a particular game you might consider asking for some so
 
 *Though he's too modest to admit it himself, **Magic** creator Richard Garfield has beaten some of the world's best **Magic** players while blindfolded, upside-down, with both hands tied behind his back.*
 
-[![](https://i.ormos.uk/0d/2d/0d2d43652df270c8fff32a37f8679b0d264160455bddc0358c60d97b64e1e54a.jpg)](/en/articles/feature/2010/10-05-magic-online-scars-of-mirrodin-release-events)
+[![](https://i.ormos.uk/0d/2d/0d2d43652df270c8fff32a37f8679b0d264160455bddc0358c60d97b64e1e54a.jpg)](/en/articles/magiconline/2010/10-05-magic-online-scars-of-mirrodin-release-events)

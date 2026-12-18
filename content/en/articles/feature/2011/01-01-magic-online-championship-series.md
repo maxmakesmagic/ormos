@@ -52,11 +52,11 @@ archive_source:
   sha256: 845993059eefa049a478d2c21b3e84545d1c684d7a77391d8f7718e9c40598b4
 render_recovery: []
 ---
-This page provides a detailed history of the Magic Online Championship Series (MOCS). See [the full rules](/en/articles/feature/2011/12-20-2012-magic-online-championship-series)for complete details on how this event series works.
+This page provides a detailed history of the Magic Online Championship Series (MOCS). See [the full rules](/en/articles/magiconline/2011/12-20-2012-magic-online-championship-series)for complete details on how this event series works.
 
 ![](https://i.ormos.uk/ae/f8/aef8987b1c7863e18a2757693057381ebdd8e01f517cc23822f05c673c6e9661.jpg)
 
-*   **[Full Rules](/en/articles/feature/2010/12-14-2011-magic-online-championship-series)**
+*   **[Full Rules](/en/articles/magiconline/2010/12-14-2011-magic-online-championship-series)**
 *   **[Player of the Year Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/poy)**
 
 **Season 1** (Dec. 15 – Jan. 12)

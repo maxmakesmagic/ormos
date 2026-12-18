@@ -104,7 +104,7 @@ Here on Theros, you will forge a destiny to echo through the ages. Perhaps you w
 *   [Game Day Information](/en/events/2009/gameday-facts/world-wide-game-day)
 *   [*Journey into Nyx* Release Notes](https://web.archive.org/web/20140310000000/https://magic.wizards.com/en/node/634281) (or download as a DOC)
 *    
-*   [**Magic Online** Prerelease & Release Information](/en/articles/feature/2014/04-21-magic-online-journey-into-nyx-prerelease-and-release-events)
+*   [**Magic Online** Prerelease & Release Information](/en/articles/magiconline/2014/04-21-magic-online-journey-into-nyx-prerelease-and-release-events)
 *    
 
 <table><tbody><tr><td colspan="2"><img alt="Wrath of the Mortals" src="https://i.ormos.uk/16/4e/164eaf0cf36a72a8e3b189b7ddca9dd8313855b2f86cb934e3410fd6504bdeaa.jpg"><a href="https://web.archive.org/web/20140310000000/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/journeyintonyx/eventdeck">Wrath of the Mortals</a></td>&#10;		</tr></tbody></table>

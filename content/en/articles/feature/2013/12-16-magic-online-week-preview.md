@@ -72,7 +72,7 @@ Magic Online Week Preview
 
 **Tuesday, December 17**
 
-*   Digital Product Manager Mike Turian, a **Magic** veteran with years of experience throughout Wizards of the Coast, stops by on Tuesday to talk about [**Magic Online**'s many event offerings](/en/articles/feature/2013/12-17-balancing-act), what each entails, and the importance of balance in each.
+*   Digital Product Manager Mike Turian, a **Magic** veteran with years of experience throughout Wizards of the Coast, stops by on Tuesday to talk about [**Magic Online**'s many event offerings](/en/articles/magiconline/2013/12-17-balancing-act), what each entails, and the importance of balance in each.
 *   ORCs—the Online Response Crew—are live, in-game support reps available 24 hours a day, seven days a week. You don’t find that kind of support very often in online games nowadays. [Find out more about the team](/en/articles/makingmagic/2013/12-17-highlight-on-game-support), their passion for **Magic Online**, and their dedication to solving problems fast.
 
 **Wednesday, December 18**

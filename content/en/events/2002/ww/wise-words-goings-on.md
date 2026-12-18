@@ -107,7 +107,7 @@ Speaking of Hasbro, I just finished *Toy Wars*, a look at the history of Hasbro 
 
 ### Magic Online Goes Real Life
 
-Announced at [http://www.wizards.com/default.asp?x=magic/magiconline/news031103](/en/articles/feature/2003/03-24-press-release), ***Magic** Online’s* presence is going to be felt in the paper community in a more direct way than ever before with the WotC decision to hold a World Championships qualifier online.
+Announced at [http://www.wizards.com/default.asp?x=magic/magiconline/news031103](/en/articles/magiconline/2003/03-24-press-release), ***Magic** Online’s* presence is going to be felt in the paper community in a more direct way than ever before with the WotC decision to hold a World Championships qualifier online.
 
 ![](https://i.ormos.uk/1b/92/1b9225bd145c521d4e1d6dfb733f3d8d25ed1673ea4606077adc915520427c9d.jpg)
 

@@ -61,7 +61,7 @@ archive_source:
   sha256: 86eacd7e80902249ce162f9a7fc77c51f678b474a066f6003f3e98a79f6bfb02
 render_recovery: []
 ---
-This week we're celebrating **Magic Online** and bringing you a new wallpaper each day. Today's wallpaper is the fantastic [Mishra's Workshop](https://web.archive.org/web/20121221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop) from Sam Burley. Play in the [Holiday Cube draft](/en/articles/feature/2012/11-27-magic-online-cube-holiday-2012) in the upcoming weeks to get your chance to play with this card. Enjoy. 
+This week we're celebrating **Magic Online** and bringing you a new wallpaper each day. Today's wallpaper is the fantastic [Mishra's Workshop](https://web.archive.org/web/20121221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mishra%27s+Workshop) from Sam Burley. Play in the [Holiday Cube draft](/en/articles/magiconline/2012/11-27-magic-online-cube-holiday-2012) in the upcoming weeks to get your chance to play with this card. Enjoy.
 
   
 

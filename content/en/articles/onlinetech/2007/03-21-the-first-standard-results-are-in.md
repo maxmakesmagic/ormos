@@ -1365,4 +1365,4 @@ With that, the Standard metagame is underway. Between a week of Magic Online tou
 
 ### Magic Online III
 
-One last announcement: As Magic Online III gets closer to release, check out the new [Magic Online III launch page](/en/articles/feature/2007/08-13-magic-online-iii-launch-info), complete with screenshots and a blog from Randy Buehler, Vice President of Wizards’ new Digital Gaming department.
+One last announcement: As Magic Online III gets closer to release, check out the new [Magic Online III launch page](/en/articles/magiconline/2007/08-13-magic-online-iii-launch-info), complete with screenshots and a blog from Randy Buehler, Vice President of Wizards’ new Digital Gaming department.

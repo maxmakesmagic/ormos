@@ -111,7 +111,7 @@ Learn more about *Magic Online* Pro Tour Qualifiers [here](https://web.archive.o
 
 Beginning after the downtime on Wednesday, November 18, players will be able to write the tale of their own legendary battles in two different Phantom Queue events: the [Swiss *Legendary Cube* Phantom Draft](/en/articles/magiconline/2015/11-03-legendary-cube-event-schedule#swiss) and the [Single-Elimination *Legendary Cube* Phantom Draft](/en/articles/magiconline/2015/11-03-legendary-cube-event-schedule#singleelimination). Both of these events will only be around until the Wednesday, December 9 downtime, so make sure you get a chance to try them out during the *Legendary Cube*'s inaugural run and win some of the new *Legendary Cube* [Prize Packs](/en/articles/magiconline/2015/11-09-legendary-cube-cardlist) while you're at it!
 
-Prepare yourself to cube by reading Adam Prosak's latest [article](/en/articles/feature/2015/11-09-legendary-cube), as well as listening to these special episodes of [*Magic* the Amateuring](http://www.magictheamateuring.com/mta-episode-145-oh-coldsnap/) and [The Command Zone](http://www.rocketjump.com/listen/the-legendary-cube-interview-with-adam-prosak-and-c15-spoiler-85) for interviews with Adam and some insight on strategy!
+Prepare yourself to cube by reading Adam Prosak's latest [article](/en/articles/magiconline/2015/11-09-legendary-cube), as well as listening to these special episodes of [*Magic* the Amateuring](http://www.magictheamateuring.com/mta-episode-145-oh-coldsnap/) and [The Command Zone](http://www.rocketjump.com/listen/the-legendary-cube-interview-with-adam-prosak-and-c15-spoiler-85) for interviews with Adam and some insight on strategy!
 
 [Top](#top)
 
@@ -131,7 +131,7 @@ Learn more about the *Magic Online* Championship Series [here](https://web.archi
 
 The Super League Championship playoffs air Tuesday, November 17, at 6:00 p.m. Pacific (UTC-8) on [twitch.tv/magic](http://www.twitch.tv/magic). Check out Randy Buehler's latest [article](/en/articles/magiconline/2015/11-17-super-league-championship-playoffs) for a preview of tonight's episode.
 
-If you missed it the first time around, Randy Buehler wrote an [article](/en/articles/feature/2015/10-06-super-league-last-chance-qualifier) that recaps the Super League season so far and maps the route players have taken on their way to the Super League Championship. Who will emerge as the Super League grand champion? Find out by watching along!
+If you missed it the first time around, Randy Buehler wrote an [article](/en/articles/magiconline/2015/10-06-super-league-last-chance-qualifier) that recaps the Super League season so far and maps the route players have taken on their way to the Super League Championship. Who will emerge as the Super League grand champion? Find out by watching along!
 
 [Top](#top)
 
@@ -201,7 +201,7 @@ After the Wednesday, November 18 downtime, there will be a new Standard League a
 
 **Commander "Tuck Rule" Implementation**
 
-The Commander ["Tuck Rule" change](http://mtgcommander.net/Forum/viewtopic.php?f=1&t=17560) is now implemented on *Magic Online*. Digital editor Alli Medwin talks about the implementation of this rules change on *Magic Online* in her [latest article](/en/articles/feature/2015/11-10-worthy-of-legend)!
+The Commander ["Tuck Rule" change](http://mtgcommander.net/Forum/viewtopic.php?f=1&t=17560) is now implemented on *Magic Online*. Digital editor Alli Medwin talks about the implementation of this rules change on *Magic Online* in her [latest article](/en/articles/magiconline/2015/11-10-worthy-of-legend)!
 
 [Top](#top)
 

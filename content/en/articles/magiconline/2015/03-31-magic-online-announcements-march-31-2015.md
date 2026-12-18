@@ -88,7 +88,7 @@ Check in weekly for the latest updates!
 
 ***Tempest Remastered* Card Gallery and Lead Designer Interview**
 
-*Tempest Remastered* is coming out on Wednesday, May 6, and now the full contents of the set have been [revealed](/en/articles/card-image-gallery/2015/03-30-tempest-remastered-card-image-gallery)! Once you're done poring over the full set of cards, read about what went into creating *Tempest Remastered* in an [interview](/en/articles/feature/2015/03-30-adam-prosak-and-ian-duke-tempest-remastered-interview) with its lead designers, Ian Duke and Adam Prosak.
+*Tempest Remastered* is coming out on Wednesday, May 6, and now the full contents of the set have been [revealed](/en/articles/card-image-gallery/2015/03-30-tempest-remastered-card-image-gallery)! Once you're done poring over the full set of cards, read about what went into creating *Tempest Remastered* in an [interview](/en/articles/magiconline/2015/03-30-adam-prosak-and-ian-duke-tempest-remastered-interview) with its lead designers, Ian Duke and Adam Prosak.
 
 [Learn more](/en/articles/magiconline/2015/02-23-announcing-tempest-remastered) about *Tempest Remastered*.
 

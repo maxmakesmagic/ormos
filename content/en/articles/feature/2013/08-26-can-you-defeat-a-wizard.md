@@ -73,13 +73,13 @@ render_recovery: []
 
  
 
-[Download **Magic Online**](/en/articles/feature/2011/10-17-download-magic-online)
+[Download **Magic Online**](/en/articles/magiconline/2011/10-17-download-magic-online)
 
  
 
 By now you've probably heard about a little thing called the Community Cup, which begins this Friday, August 30, and runs through Saturday, August 31. Select members of the **Magic Online** community will square off against the Wizards of the Coast team in an epic **Magic** showdown.
 
-The [Community Team](/en/articles/makingmagic/2013/08-07-community-cup-2013-team-and-formats) and the [Wizards Team](/en/articles/feature/2013/08-20-wizards-team-announcement) have both been assembled. You can catch the action live:
+The [Community Team](/en/articles/makingmagic/2013/08-07-community-cup-2013-team-and-formats) and the [Wizards Team](/en/articles/magiconline/2013/08-20-wizards-team-announcement) have both been assembled. You can catch the action live:
 
 Tune in on [Twitch.tv/magic](https://web.archive.org/web/20130826000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists):
 

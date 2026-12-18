@@ -89,7 +89,7 @@ render_recovery: []
 ![Starke of Rath](https://i.ormos.uk/cc/f6/ccf6e50a825a9adc56e9a469dc27ae6e1e4c1a31eaca7443140db44c5ab85dc1.jpg)
 
   
- **[Starke of Rath](https://web.archive.org/web/20130801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starke+of+Rath)** – *Tempest*. In his article "[Rosewater Rumble](/en/articles/makingmagic/2013/03-11-the-rosewater-rumble)," Mark Rosewater says, "*Tempest* shifted how we made \[blocks\]. It was the first set to really interconnect story with mechanics. It was the first set to start to tie together the different mechanical components synergistically. It was a big leap forward." [Read even more about this influential set](/en/articles/feature/2008/11-24-tempest-archive)!
+ **[Starke of Rath](https://web.archive.org/web/20130801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Starke+of+Rath)** – *Tempest*. In his article "[Rosewater Rumble](/en/articles/makingmagic/2013/03-11-the-rosewater-rumble)," Mark Rosewater says, "*Tempest* shifted how we made \[blocks\]. It was the first set to really interconnect story with mechanics. It was the first set to start to tie together the different mechanical components synergistically. It was a big leap forward." [Read even more about this influential set](/en/articles/magiconline/2008/11-24-tempest-archive)!
 
 ![Sigil of the Empty Throne](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sigil+of+the+Empty+Throne)
 

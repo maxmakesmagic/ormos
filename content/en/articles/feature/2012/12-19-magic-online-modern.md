@@ -68,9 +68,9 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-All this week we're featuring recent successful decks from **Magic Online**. Today's Daily Deck was piloted by Evel\_Knievel, who took it to a 4–0 finish at a recent Daily Event. See more at the ["Modern" article](/en/articles/feature/2012/12-19-modern). 
+All this week we're featuring recent successful decks from **Magic Online**. Today's Daily Deck was piloted by Evel\_Knievel, who took it to a 4–0 finish at a recent Daily Event. See more at the ["Modern" article](/en/articles/magiconline/2012/12-19-modern).
 
-If you'd like to compete in a Daily Event as well, [download **Magic Online** today](/en/articles/feature/2011/10-17-download-magic-online)! 
+If you'd like to compete in a Daily Event as well, [download **Magic Online** today](/en/articles/magiconline/2011/10-17-download-magic-online)!
 
 <section class="archive-deck" data-deck id="evel_knievel">
 <h2>Evel_Knievel</h2>

@@ -109,7 +109,7 @@ In the beginning, **Magic** was designed by outside freelancers, mostly because 
 
  
 
-For those who don't know Alexis's history, she first joined Wizards of the Coast as a design intern after winning the first [Great Designer Search](https://web.archive.org/web/20130408000000/https://magic.wizards.com/en/articles/archive/great-designer-search-2006-10-31). That internship led to her getting a job doing prototyping for digital projects. That then led to her getting hired as a developer on **Magic Online**. She began doing the coding for new cards and this eventually led to her being the lead developer of **Magic Online**'s [new client](/en/articles/feature/2011/10-17-download-magic-online).
+For those who don't know Alexis's history, she first joined Wizards of the Coast as a design intern after winning the first [Great Designer Search](https://web.archive.org/web/20130408000000/https://magic.wizards.com/en/articles/archive/great-designer-search-2006-10-31). That internship led to her getting a job doing prototyping for digital projects. That then led to her getting hired as a developer on **Magic Online**. She began doing the coding for new cards and this eventually led to her being the lead developer of **Magic Online**'s [new client](/en/articles/magiconline/2011/10-17-download-magic-online).
 
 All the while, Alexis worked on numerous **Magic** design teams. She was on *Eventide*, *Shards of Alara*, *Alara Reborn*, *Scars of Mirrodin*, and *Return to Ravnica*, which led to her finally getting the opportunity to lead her own set, *Dragon's Maze*. As you will see, it proved to be the most challenging design of the block, but [Alexis was up to the challenge](/en/articles/feature/2013/04-08-fusing-passion-and-purpose).
 

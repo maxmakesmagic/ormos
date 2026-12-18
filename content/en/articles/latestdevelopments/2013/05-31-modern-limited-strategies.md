@@ -175,6 +175,6 @@ Another Rebel searcher who comes with a built-in ability to find himself useful 
 
 When we create sets for Limited, we make sure that there are signposts for players to help them figure out what cards will work together and hopefully figure out on the first time what a reasonable deck could be. We also put enough other stuff in the sets to make sure that those are not the only options available. *Modern Masters* is a very deep Limited environment, and it offers plenty of strategies that are not as all-in as the color pairs allow or that mix and blend strategies to find a deck that works.
 
-I hope you all get a chance to play Limited with *Modern Masters*, be it at your local store, at [Grand Prix Las Vegas](/en/events/2013/lasvegas13/grand-prix-las-vegas-event-information), or on [**Magic Online**](/en/articles/feature/2011/10-17-download-magic-online). It really is a wonderful format, and much different than anything you have drafted with recently.
+I hope you all get a chance to play Limited with *Modern Masters*, be it at your local store, at [Grand Prix Las Vegas](/en/events/2013/lasvegas13/grand-prix-las-vegas-event-information), or on [**Magic Online**](/en/articles/magiconline/2011/10-17-download-magic-online). It really is a wonderful format, and much different than anything you have drafted with recently.
 
 Sam

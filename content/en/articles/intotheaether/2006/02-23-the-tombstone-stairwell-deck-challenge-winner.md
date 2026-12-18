@@ -968,7 +968,7 @@ Thanks for the info, Frank! You can be sure once the details for the Visions rel
 
 ### Behind the Curtain: Tales from Programming *Guildpact*, Part I
 
-Programmer extraordinaire [Rachel Reynolds](/en/articles/intotheaether/2004/10-05-men-vedalken-and-rachelr#rachel) is back with some more behind the scenes stories of the trials and tribulations of a ***Magic** Online* programmer. Over the coming weeks, we'll hear some stories about the challenges and fun behind programming *Guildpact*! Don't forget that *Guildpact* releases this Monday, February 27th and the [Release Events](/en/articles/feature/2006/02-01-guildpact-release-events) start this Wednesday, March 1st. I wrote about the Release Event Avatars [here](/en/articles/intotheaether/2006/02-02-guildpact-release-avatars). 
+Programmer extraordinaire [Rachel Reynolds](/en/articles/intotheaether/2004/10-05-men-vedalken-and-rachelr#rachel) is back with some more behind the scenes stories of the trials and tribulations of a ***Magic** Online* programmer. Over the coming weeks, we'll hear some stories about the challenges and fun behind programming *Guildpact*! Don't forget that *Guildpact* releases this Monday, February 27th and the [Release Events](/en/articles/magiconline/2006/02-01-guildpact-release-events) start this Wednesday, March 1st. I wrote about the Release Event Avatars [here](/en/articles/intotheaether/2006/02-02-guildpact-release-avatars).
 
 **Djinn Complicatus**
 

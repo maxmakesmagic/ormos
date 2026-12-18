@@ -79,7 +79,7 @@ I've been meaning to start doing a series of "editorials" about what's going on 
 
 ### The Development List
 
-If you haven't checked out the [Tech Updates page](/en/articles/feature/2003/10-09-magic-online-tech-updates) recently, then you might've missed that the [Development List page](/en/articles/updates/2003/09-19-magic-online-development-list) has been updated and changed. I'm going to keep a list of what features are being worked on right now and what stage in development they're at. This also assumes that my annoying child routine continues working on the developers.
+If you haven't checked out the [Tech Updates page](/en/articles/magiconline/2003/10-09-magic-online-tech-updates) recently, then you might've missed that the [Development List page](/en/articles/updates/2003/09-19-magic-online-development-list) has been updated and changed. I'm going to keep a list of what features are being worked on right now and what stage in development they're at. This also assumes that my annoying child routine continues working on the developers.
 
 **Me:** Are we there yet?  
 **Devs:** No.  

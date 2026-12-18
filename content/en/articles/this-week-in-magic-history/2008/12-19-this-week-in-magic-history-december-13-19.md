@@ -57,7 +57,7 @@ render_recovery: []
 
   
 
-If you were wondering why the [*Tempest* archive from last month](/en/articles/feature/2008/11-24-tempest-archive) didn't include everything from Duelist #20, the answer is that we'd already run those articles six years earlier, along with articles by Mark Rosewater, Randy Buehler, Jay Moldenhauer-Salazar, Anthony Alongi, and Ben Bleiweiss. Take a hop in the time machine back to 2002 and read [*Tempest* Week](/en/articles/uncategorised/undated/december-16-20-2002-tempest-week)!
+If you were wondering why the [*Tempest* archive from last month](/en/articles/magiconline/2008/11-24-tempest-archive) didn't include everything from Duelist #20, the answer is that we'd already run those articles six years earlier, along with articles by Mark Rosewater, Randy Buehler, Jay Moldenhauer-Salazar, Anthony Alongi, and Ben Bleiweiss. Take a hop in the time machine back to 2002 and read [*Tempest* Week](/en/articles/uncategorised/undated/december-16-20-2002-tempest-week)!
 
 ### Also This Week
 

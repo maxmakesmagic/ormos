@@ -926,7 +926,7 @@ What's that? The wrong 50? Oops, sorry about that...
 
 Ah, here we go! Ahem.
 
-### 50 Reasons to Play in the [*Ravnica* Release Events](/en/articles/feature/2005/10-17-ravnica-release-events)
+### 50 Reasons to Play in the [*Ravnica* Release Events](/en/articles/magiconline/2005/10-17-ravnica-release-events)
 
 1.   Gleemax commands you. Resistance is futile.
 2.   Popping packs just for singles isn't nearly as much fun.

@@ -97,7 +97,7 @@ In the meantime, let's see if I can clarify a few things that came up this week.
 
 ### Next Week's Updates
 
-Yeah, I know I mentioned the **1800 Room** ratings were changing in my [last editorial](/en/articles/feature/2003/09-26-last-weeks-topics-return). That didn't make it into this week's build (which was mostly background reports for various internal teams), and should go in next week.
+Yeah, I know I mentioned the **1800 Room** ratings were changing in my [last editorial](/en/articles/magiconline/2003/09-26-last-weeks-topics-return). That didn't make it into this week's build (which was mostly background reports for various internal teams), and should go in next week.
 
 Among other items I mentioned in the past, Entomb also won't be banned from Extended Constructed until next week, either. So pitch some stuff in the graveyard while you can.
 

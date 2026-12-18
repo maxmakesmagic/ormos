@@ -61,7 +61,7 @@ archive_source:
   sha256: 9b69aed86461f74b8fb5bbc757753e09fb09121c09e78ab836355092134e1db7
 render_recovery: []
 ---
-This week we're celebrating **Magic Online** and bringing you a new wallpaper each day. Today's wallpaper is the fantastic [Mana Vault](https://web.archive.org/web/20121219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Vault) from Christine Choi. Play in the [Holiday Cube draft](/en/articles/feature/2012/11-27-magic-online-cube-holiday-2012) in the upcoming weeks to get your chance to play with this card. Enjoy. 
+This week we're celebrating **Magic Online** and bringing you a new wallpaper each day. Today's wallpaper is the fantastic [Mana Vault](https://web.archive.org/web/20121219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Vault) from Christine Choi. Play in the [Holiday Cube draft](/en/articles/magiconline/2012/11-27-magic-online-cube-holiday-2012) in the upcoming weeks to get your chance to play with this card. Enjoy.
 
   
 

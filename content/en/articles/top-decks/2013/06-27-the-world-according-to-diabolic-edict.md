@@ -515,7 +515,7 @@ And from the Pro Tour Hall of Fame...
 
 [A little while back](/en/articles/top-decks/2013/04-25-attacking-standard), we talked about Frank Karsten's World **Magic** Cup Qualifier run, with an all-creatures Naya Blitz deck that played no sideboard at all.
 
-Frank updated his list and is tearing up the [**Magic Online**](/en/articles/feature/2011/10-17-download-magic-online) queues. You'll notice that he added a couple of [Firefist Striker](https://web.archive.org/web/20130627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefist+Striker)s... as well as a sideboard!
+Frank updated his list and is tearing up the [**Magic Online**](/en/articles/magiconline/2011/10-17-download-magic-online) queues. You'll notice that he added a couple of [Firefist Striker](https://web.archive.org/web/20130627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firefist+Striker)s... as well as a sideboard!
 
 ![Firefist Striker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firefist+Striker)
 

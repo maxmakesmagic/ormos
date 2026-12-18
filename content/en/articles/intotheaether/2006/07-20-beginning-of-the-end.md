@@ -2101,7 +2101,7 @@ Why Snow-Covered Plains? I thought about just running two of each Snow-Covered b
 
 Sadly, I won't get to test this deck out before I have to give up my god account, but if any of you Snow fans end up having the cards and the time, let me know how it performs.
 
-### [*Invasion* Block Sealed Deck Tournament V](/en/articles/feature/2006/06-21-invasion-block-sealed-deck-tournament-vi)
+### [*Invasion* Block Sealed Deck Tournament V](/en/articles/magiconline/2006/06-21-invasion-block-sealed-deck-tournament-vi)
 
 Saturday July 15, 9:00 am PST 
 
@@ -2317,7 +2317,7 @@ Congratulations to the Top 8 players, I hope your prize packs were bountiful!
 </div>
 </section>
 
-### [*Ravnica* Block Sealed 4x Open](/en/articles/feature/2006/07-13-open-events-july-2006)
+### [*Ravnica* Block Sealed 4x Open](/en/articles/magiconline/2006/07-13-open-events-july-2006)
 
 Saturday July 15, 2006, 10AM PST  
 *165 players*

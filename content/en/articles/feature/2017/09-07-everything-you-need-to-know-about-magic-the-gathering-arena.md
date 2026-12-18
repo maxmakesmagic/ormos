@@ -71,7 +71,7 @@ render_recovery: []
 ---
 [***Magic*** **Digital Next**](/en/articles/uncategorised/2017/02-17-magic-digital-next) **and *Magic Online***
 
-*Magic Online*, like *MTG Arena*, is part of *Magic* Digital Next, and will continue getting even better. Check out our plans for the future of *Magic Online* by reading [Chris Kiritz's article](/en/articles/feature/2017/09-07-magic-online-moving-forward), also posted today.
+*Magic Online*, like *MTG Arena*, is part of *Magic* Digital Next, and will continue getting even better. Check out our plans for the future of *Magic Online* by reading [Chris Kiritz's article](/en/articles/magiconline/2017/09-07-magic-online-moving-forward), also posted today.
 
 Nearly 25 years ago, Richard Garfield and his team took the seed of an idea—a quick, portable game to play with friends—and developed it into a sensation called *Magic: The Gathering*. The scope was modest and the idea was simple, but it turned into so much more.
 
@@ -119,7 +119,7 @@ Also be sure to take part in the conversation through our Twitter account [@MTG\
 
 # What This Means for Tabletop *Magic* and *Magic Online*
 
-The focus of *MTG Arena* will be on the newest cards and game modes. Because of this, we know that *Magic Online*—which has a library of nearly every card ever printed from the game's entire history—will continue to offer experiences to players that are unique to *Magic Online*. Development on *Magic Online* will continue with new card sets, new updates, and ongoing tournaments. For more on the future of *Magic Online*, be sure to read [Chris Kiritz's article](/en/articles/feature/2017/09-07-magic-online-moving-forward), also posted today.
+The focus of *MTG Arena* will be on the newest cards and game modes. Because of this, we know that *Magic Online*—which has a library of nearly every card ever printed from the game's entire history—will continue to offer experiences to players that are unique to *Magic Online*. Development on *Magic Online* will continue with new card sets, new updates, and ongoing tournaments. For more on the future of *Magic Online*, be sure to read [Chris Kiritz's article](/en/articles/magiconline/2017/09-07-magic-online-moving-forward), also posted today.
 
 Another key goal for for *MTG Arena* is for both the tabletop and digital versions of the game to complement one another. We are exploring opportunities to connect real-world in-store play with digital play. We are still developing and evolving our plans, but we want your *Magic* gameplay to be part of a larger, integrated experience over time, in ways that have never been possible before.
 

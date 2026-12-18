@@ -997,7 +997,7 @@ That wraps up the hardest part as far as deck distinctions and similarities go. 
 
 ### Onwards to the Vanguard Avatars
 
-*Tenth Edition* is already on sale in the **Magic Online** store and the release events and draft queues are underway (check [here](/en/articles/feature/2007/08-01-tenth-edition-release-events) for more information). *Tenth Edition* also brings two new Vanguard avatars, which I will introduce shortly. But first I will do an overview of the Standard with Vanguard metagame as seen in the online Premier Events in the last month (this Constructed format grants abilities to the **Magic Online** avatars; check [here](/en/articles/faq/2005/04-28-magic-online-vanguard) for more information including a list of all available avatars). 
+*Tenth Edition* is already on sale in the **Magic Online** store and the release events and draft queues are underway (check [here](/en/articles/magiconline/2007/08-01-tenth-edition-release-events) for more information). *Tenth Edition* also brings two new Vanguard avatars, which I will introduce shortly. But first I will do an overview of the Standard with Vanguard metagame as seen in the online Premier Events in the last month (this Constructed format grants abilities to the **Magic Online** avatars; check [here](/en/articles/faq/2005/04-28-magic-online-vanguard) for more information including a list of all available avatars).
 
 Prior to *Tenth Edition*, there are three tier one avatars: Mirri the Cursed, Oni of Wild Places, and Heartwood Storyteller. 
 

@@ -65,7 +65,7 @@ For months now we've been building up to the Super League Championship. Ten play
 
 ![](http://media.wizards.com/2015/images/daily/FEAT20151006_SLC_Teaser_PostMSL.jpg)
 
-The field for the LCQ consists of the next highest finishers from the most recent Vintage, Standard, and Modern Super League seasons, plus the four players who won the [Fan Vote](/en/articles/feature/2015/10-06-super-league-last-chance-qualifier). There were so many good choices for the fan vote that Kai Budde, arguably the best player in the history of the game, was the bubble boy—finishing fifth in the vote behind Reid Duke, David Williams, Kenji Egashira, and Luis Scott-Vargas.
+The field for the LCQ consists of the next highest finishers from the most recent Vintage, Standard, and Modern Super League seasons, plus the four players who won the [Fan Vote](/en/articles/magiconline/2015/10-06-super-league-last-chance-qualifier). There were so many good choices for the fan vote that Kai Budde, arguably the best player in the history of the game, was the bubble boy—finishing fifth in the vote behind Reid Duke, David Williams, Kenji Egashira, and Luis Scott-Vargas.
 
 Tonight we'll watch every match as these eight players try their hand at the new Standard format. It's single elimination with two spots available, so players just need to go 2-0 in order to come back for next week's championship. Here is the bracket that will determine their fates:
 

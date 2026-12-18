@@ -61,9 +61,9 @@ archive_source:
   sha256: be91044f29e044e7959f78ac2d26157f43760916fcca51787a49f3d3f33d6e1a
 render_recovery: []
 ---
-[![](https://i.ormos.uk/7b/4d/7b4dd8c13d52367e43a57812eba469a60ef08c8087691006e66ba65d1d59c921.jpg)](/en/articles/feature/2011/10-17-download-magic-online)  
+[![](https://i.ormos.uk/7b/4d/7b4dd8c13d52367e43a57812eba469a60ef08c8087691006e66ba65d1d59c921.jpg)](/en/articles/magiconline/2011/10-17-download-magic-online)
 
-[Download **Magic Online**](/en/articles/feature/2011/10-17-download-magic-online)
+[Download **Magic Online**](/en/articles/magiconline/2011/10-17-download-magic-online)
 
 ''Tis the season for the **Magic Online** Holiday Cube! The fun starts on Wednesday, December 18, 2013, and runs through Wednesday, January 4, 2014.
 

@@ -108,7 +108,7 @@ I've had a few updates since Friday (which I'll add to the original announcement
 *   In order to switch things over, we have to take the live server offline about an hour before the beta server comes up. This means the live game will be brought down at 11:00 AM (1100 hours) Pacific Daylight Time Tuesday morning.
 *   The store will go offline a half hour before the live server comes down (10:30 AM PDT) to make sure orders are processed before the switch.
 
-[Please read the announcement for full details](/en/articles/feature/2004/04-02-please-read-league-and-premier-event-open-beta).
+[Please read the announcement for full details](/en/articles/magiconline/2004/04-02-please-read-league-and-premier-event-open-beta).
 
 Remember, when you log on to ***Magic** Online* after noon on Tuesday, April 6, you'll be on the beta server. You won't have access to your normal collection until we switch back over to the live server on Thursday, April 8 around noon.
 

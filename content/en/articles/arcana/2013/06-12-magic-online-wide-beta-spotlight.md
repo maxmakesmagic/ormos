@@ -69,7 +69,7 @@ archive_source:
   sha256: e8771d1c483ebdfe2ea54cf34e2d698a6633f132495a6c59c4c7a63ee502065e
 render_recovery: []
 ---
-You might remember that a few weeks ago we were going to run the **Magic** Online [Wide Beta Spotlight](/en/articles/feature/2013/06-04-magic-online-wide-beta-spotlight-rescheduled). We decided to reschedule it to allow our developers more time to address some issues in the client. Well now it's back, and it's today after we return from the standard downtime for **Magic** Online.
+You might remember that a few weeks ago we were going to run the **Magic** Online [Wide Beta Spotlight](/en/articles/magiconline/2013/06-04-magic-online-wide-beta-spotlight-rescheduled). We decided to reschedule it to allow our developers more time to address some issues in the client. Well now it's back, and it's today after we return from the standard downtime for **Magic** Online.
 
 From the point when we return from downtime to 10:00am PDT on Thursday, June 13, 2013, players will only be able to use the new Wide Beta client to play **Magic** Online.
 

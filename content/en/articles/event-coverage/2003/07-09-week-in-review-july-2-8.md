@@ -401,7 +401,7 @@ Coverage for the event can be found [here](/en/articles/event-coverage/2003/07-0
 
 ***Magic Online* Avatar Selection to be Trimmed**: In an effort to make the ***Magic** Online* avatars collectible, there will only be five free avatars available. However, there will also be several new avatars added, and given out as collectible, tradable, prizes for various online accomplishments. 
 
-Details regarding the new avatars and the reasoning behind this decision are available [here](/en/articles/feature/2003/07-02-there-can-be-only-five). 
+Details regarding the new avatars and the reasoning behind this decision are available [here](/en/articles/magiconline/2003/07-02-there-can-be-only-five).
 
 ### Magic Trivia:
 

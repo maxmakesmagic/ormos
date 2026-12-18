@@ -185,7 +185,7 @@ Much of the appeal of Legacy is that the format does not rotate. However, as Leg
 
 Many of you have recognized this, and called for a non-rotating format that does not contain these cards.
 
-Last Thursday, we [announced](/en/articles/feature/2011/05-19-2011-magic-online-community-cup-details) the formats for the 2011 **Magic Online** Community Cup. Here's a quote from the announcement.
+Last Thursday, we [announced](/en/articles/magiconline/2011/05-19-2011-magic-online-community-cup-details) the formats for the 2011 **Magic Online** Community Cup. Here's a quote from the announcement.
 
 > Hosted at our Renton headquarters from June 15 through June 17, the 2011 Community Cup will feature three exciting formats: *Scars of Mirrodin* block draft, Standard, and Modern. Both Constructed formats will use "Unified" deck construction rules.
 > 

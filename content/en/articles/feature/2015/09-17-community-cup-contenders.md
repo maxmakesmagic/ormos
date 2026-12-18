@@ -61,7 +61,7 @@ archive_source:
   sha256: d56e488399cf76bcd870aeeee22b7807be78a7131e88fe9c97aa1824fd1540b5
 render_recovery: []
 ---
-Are you ready for the Community Cup this weekend? Eight members of the *Magic* Community will come and battle our fearsome Wizards team across a [wide range of events](/en/articles/feature/2015/09-14-community-cup-approacheth) for fame, bragging rights, and [sweet prizes for all *Magic Online* players](/en/articles/magiconline/2015/09-08-magic-online-announcements-september-8-2015#item5) ! Be sure to tune into our [Twitch channel](http://www.twitch.tv/magic) to catch the action! 
+Are you ready for the Community Cup this weekend? Eight members of the *Magic* Community will come and battle our fearsome Wizards team across a [wide range of events](/en/articles/magiconline/2015/09-14-community-cup-approacheth) for fame, bragging rights, and [sweet prizes for all *Magic Online* players](/en/articles/magiconline/2015/09-08-magic-online-announcements-september-8-2015#item5) ! Be sure to tune into our [Twitch channel](http://www.twitch.tv/magic) to catch the action!
 
 You've [met our eight intrepid Community team reps before](/en/articles/feature/2015/08-12-2015-community-cup), but I had the privilege of sitting down and asking them a few more questions about who they are, what they do, and just how badly they plan to crush the Wizards team. 
 

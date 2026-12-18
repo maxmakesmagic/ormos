@@ -85,7 +85,7 @@ render_recovery:
   - Tropical Island
   occurrences: 10
 ---
-If you're reading this early in the day on May 9, you could be playing [the **Magic Online** Cube](/en/articles/feature/2012/04-24-the-magic-online-cube-returns) right now! And if you missed it, it'll come back at some point. Meanwhile, look at these neat new illustrations for the dual lands in the Cube!
+If you're reading this early in the day on May 9, you could be playing [the **Magic Online** Cube](/en/articles/magiconline/2012/04-24-the-magic-online-cube-returns) right now! And if you missed it, it'll come back at some point. Meanwhile, look at these neat new illustrations for the dual lands in the Cube!
 
 ![](https://i.ormos.uk/3b/4b/3b4ba22e7a6d41725715744496d37d667c858616b4b0924edc0a3b0a0e54e88b.jpg) 
 

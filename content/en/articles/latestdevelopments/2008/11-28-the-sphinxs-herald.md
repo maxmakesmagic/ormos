@@ -987,7 +987,7 @@ But I really didn't have anything to do with those cards! Here is my deck list, 
 
 Elder Dragon Highlander is a great format for fun multiplayer play. If you want to win, I wouldn't recommend my deck. Kelly's seemed a lot better than mine. 
 
-Before I go I wanted to let people know that I will be a VIP on [the first ever **Magic** Cruise](https://web.archive.org/web/20081128000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://legionevents.com/cruise/&origin=) from February 7-11. We will be celebrating the release of *Conflux* with Launch Parties, Leagues, and more! I will be there talking about the making of *Conflux*, answering any questions people have, and doing a lot of gunslinging. You can even [win a spot on the cruise](/en/articles/feature/2008/11-18-win-your-magic-cruise-spot-on-magic-online) on **Magic Online**! 
+Before I go I wanted to let people know that I will be a VIP on [the first ever **Magic** Cruise](https://web.archive.org/web/20081128000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://legionevents.com/cruise/&origin=) from February 7-11. We will be celebrating the release of *Conflux* with Launch Parties, Leagues, and more! I will be there talking about the making of *Conflux*, answering any questions people have, and doing a lot of gunslinging. You can even [win a spot on the cruise](/en/articles/magiconline/2008/11-18-win-your-magic-cruise-spot-on-magic-online) on **Magic Online**!
 
 This week I will leave you with a riddle. If you have a good riddle, go ahead and post it in the forums!
 

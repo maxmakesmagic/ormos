@@ -165,7 +165,7 @@ render_recovery:
   - Time Warp
   occurrences: 119
 ---
-Things have been moving forward quickly for the newly minted Modern format, which reaches back for tournament legal cards all the way to the original *Mirrodin* block and *Eighth Edition*. Players in the [**Magic Online** Community Cup](/en/articles/feature/2011/04-26-magic-online-community-cup-2011) got the first crack at playing it—albeit with a different banned list and the Unified deck construction rules in effect—and community interest in the format quickly grew after that first look.
+Things have been moving forward quickly for the newly minted Modern format, which reaches back for tournament legal cards all the way to the original *Mirrodin* block and *Eighth Edition*. Players in the [**Magic Online** Community Cup](/en/articles/magiconline/2011/04-26-magic-online-community-cup-2011) got the first crack at playing it—albeit with a different banned list and the Unified deck construction rules in effect—and community interest in the format quickly grew after that first look.
 
 During the San Diego Comic Con **Magic** panel, Aaron Forsythe casually commented that Wizards was going to be moving forward with the Modern format in the near future, which set the Twitterverse ablaze. The "near future" will arrive, sooner than many expected, next weekend, when several hundred of the world's greatest **Magic** minds will come together at Pro Tour Philadelphia. With the announcement came a fairly extensive and preemptive banned list that meant that Caw-Blade, Valakut, traditional Affinity, Fairies, Hypergenesis, Dark Depths, and a handful of other known archetypes would not be easy layups for PT participants.
 

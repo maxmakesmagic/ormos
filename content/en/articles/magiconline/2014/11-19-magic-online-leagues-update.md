@@ -54,7 +54,7 @@ render_recovery: []
 ---
 Greetings *Magic Online* Players,
 
-Earlier this year [I announced our plan to release Leagues](/en/articles/feature/2014/07-16-magic-online-new-beginnings) before the end of 2014. As the team finishes up development, we've found that we'll need more time to ensure that we are shipping at the quality our players expect and deserve and will not be deploying Leagues this year. Today, I want to discuss what is taking longer than expected, when we plan to deliver, and what you'll see when Leagues arrive.
+Earlier this year [I announced our plan to release Leagues](/en/articles/magiconline/2014/07-16-magic-online-new-beginnings) before the end of 2014. As the team finishes up development, we've found that we'll need more time to ensure that we are shipping at the quality our players expect and deserve and will not be deploying Leagues this year. Today, I want to discuss what is taking longer than expected, when we plan to deliver, and what you'll see when Leagues arrive.
 
 When will Leagues Release?
 

@@ -1157,7 +1157,7 @@ Thanks, guys - October can't come soon enough!!
 
 ### *Dissension* Release Events!
 
-*Dissension* goes on sale for ***Magic** Online* this coming Tuesday, May 30th (Monday is Memorial Day holiday). Info for the upcoming [*Dissension* Release Events](/en/articles/feature/2006/05-16-dissension-release-events) (which start next Thursday, June 1st) was posted last week, but in case you haven't seen it or just gave it a glance over, let me highlight a few changes from the last release event (*Visions*).
+*Dissension* goes on sale for ***Magic** Online* this coming Tuesday, May 30th (Monday is Memorial Day holiday). Info for the upcoming [*Dissension* Release Events](/en/articles/magiconline/2006/05-16-dissension-release-events) (which start next Thursday, June 1st) was posted last week, but in case you haven't seen it or just gave it a glance over, let me highlight a few changes from the last release event (*Visions*).
 
 The 2x Premier Events cost just 2 Tix (along with product), with all participants getting the participation avatar and the Top 2 getting the prize avatar. Each first place finisher will qualify for the 2x Championship on June 10th. The 4x Premier Events will just cost 4 tix (along with product), with participation avatars given out to all players, and the prize avatar going to the Top 4. The Top 8 players in each 4x Premier event will qualify for the 4x Premier event on June 10th. Note that there will be **two** separate Championships, and both will be 6x events with prize payouts down to 64th place! The winner of each Championship will get a Premium set of *Dissension* cards, and each runner-up will get a full regular set. 
 
@@ -1277,7 +1277,7 @@ Iron Phoenix was an old-school deck that utilized some of the old “empty hand�
 
 ![](https://i.ormos.uk/cb/5d/cb5d3ae7cf05ab17edf26190a2bead94e2b052fde3a203841524ede98f5622a8.jpg)
 
-[E3 Championship](/en/articles/feature/2006/03-20-magic-invitational-at-e3-tournament) [Winner Przemysław Wołowiec](/en/articles/intotheaether/2006/04-13-into-the-aether-checks-in-with-the-e3-contest-champ) is back home from the **Magic** Invitational, so I thought we could check in with him and see what he thought of the experience.
+[E3 Championship](/en/articles/magiconline/2006/03-20-magic-invitational-at-e3-tournament) [Winner Przemysław Wołowiec](/en/articles/intotheaether/2006/04-13-into-the-aether-checks-in-with-the-e3-contest-champ) is back home from the **Magic** Invitational, so I thought we could check in with him and see what he thought of the experience.
 
 ***ITA**: So, how was the trip over to L.A. from Poland?*  
 **Przemysław Wołowiec**: The trip was about 15 hours. First we flew to Munich then to L.A. The trip back was a bit longer because we had to wait 4 hours in Frankfurt for our plane. But it was definitely worth it.

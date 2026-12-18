@@ -89,11 +89,11 @@ Happy holidays **Magic Online** players!
 
 The year 2013 was crazy and it's hard to believe we're wrapping up and getting ready for 2014 already. While the year was filled with ups and downs, as [Worth mentioned in his article](/en/articles/makingmagic/2013/12-16-magic-onlinethe-executive-summary), we are building toward a long-term vision of what digital **Magic** should be. Despite the challenges we faced during the last half of the year, the work planned for 2014 helps set up **Magic Online** for a strong future.
 
-With new additions to the **Magic Online** team this year ([check out Mike's article](/en/articles/feature/2013/12-17-balancing-act) for what our product manager is up to), I've been able to focus on future features and projects. Most of my work revolves around defining project requirements, prioritizing features, and planning final delivery for all the awesome things we have coming down the road. Right now, this work falls into three main categories that I want to talk about: the Wide Beta, Leagues, and our suite of internal **Magic Online** management tools.
+With new additions to the **Magic Online** team this year ([check out Mike's article](/en/articles/magiconline/2013/12-17-balancing-act) for what our product manager is up to), I've been able to focus on future features and projects. Most of my work revolves around defining project requirements, prioritizing features, and planning final delivery for all the awesome things we have coming down the road. Right now, this work falls into three main categories that I want to talk about: the Wide Beta, Leagues, and our suite of internal **Magic Online** management tools.
 
 ### The Wide Beta
 
-As you all know, we've been hard at work on the next version of **Magic Online**, although we're obviously not where we hoped we'd be when we started the year. [As I wrote in October](/en/articles/feature/2013/10-09-magic-online-wide-beta-update), performance and stability are our primary concerns and we have a team of external platform experts rebuilding the Wide Beta's foundation.
+As you all know, we've been hard at work on the next version of **Magic Online**, although we're obviously not where we hoped we'd be when we started the year. [As I wrote in October](/en/articles/magiconline/2013/10-09-magic-online-wide-beta-update), performance and stability are our primary concerns and we have a team of external platform experts rebuilding the Wide Beta's foundation.
 
 This work falls primarily into three buckets: improve our crash-reporting system, fix any systemic crash problems, and make the scenes with lots of information faster. So far, on our internal and closed beta environments, the results have been very good.
 

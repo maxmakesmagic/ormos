@@ -79,11 +79,11 @@ render_recovery:
   - Vindicate
   occurrences: 27
 ---
-This page provides a detailed history of the Magic Online Championship Series (MOCS). See [the full rules](/en/articles/feature/2011/12-20-2012-magic-online-championship-series) for complete details on how this event series works.
+This page provides a detailed history of the Magic Online Championship Series (MOCS). See [the full rules](/en/articles/magiconline/2011/12-20-2012-magic-online-championship-series) for complete details on how this event series works.
 
 ![](https://i.ormos.uk/ae/f8/aef8987b1c7863e18a2757693057381ebdd8e01f517cc23822f05c673c6e9661.jpg)
 
-*   **[Full Rules](/en/articles/feature/2010/12-14-2011-magic-online-championship-series)**
+*   **[Full Rules](/en/articles/magiconline/2010/12-14-2011-magic-online-championship-series)**
 *   **[Player of the Year Standings](/en/articles/uncategorised/undated/2009-magic-online-player-of-the-year-standings-5)**
 
 **Season 1** (Dec. 15 – Jan. 12)

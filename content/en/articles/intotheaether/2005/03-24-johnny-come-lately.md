@@ -474,7 +474,7 @@ I'll kick things off with this tip:
 
 One of the first decks I played online used the awesome Sensei's Divining Top, and the game kept skipping the times when I'd want to be able to use it, particularly during my upkeep *before* I drew my card. By default, MTGO only stops and checks with you during your main phases on your turn and during your opponent's end of turn phase. And that normally works just fine until you start using things like the Top. I ended up turning on **all** the stops just to make sure I didn't miss any crucial opportunities... but that ended up eating a lot of time when I was later playing in a draft tournament where your time is clocked. So I clicked some of the stops back off again... and then realize I'd stranded my ninja in my hand when I couldn't stop during the declare blockers phase. D'oh!! 
 
-For more on stops, make sure to check out [Let's Talk About Stops](/en/articles/feature/2003/01-10-lets-talk-about-stops) by Daniel Myers. The moral of the story though is this: when you play in events (or when you play cranky, impatient people), think about what deck you're playing and make sure to set the right stops ahead of time, but only the ones you're really going to need.
+For more on stops, make sure to check out [Let's Talk About Stops](/en/articles/magiconline/2003/01-10-lets-talk-about-stops) by Daniel Myers. The moral of the story though is this: when you play in events (or when you play cranky, impatient people), think about what deck you're playing and make sure to set the right stops ahead of time, but only the ones you're really going to need.
 
 * * *
 

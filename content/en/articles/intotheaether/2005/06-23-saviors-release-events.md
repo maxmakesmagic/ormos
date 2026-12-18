@@ -411,7 +411,7 @@ render_recovery:
 
 Once you get back from a day full of **Magic** fun (and if you're lucky, an invite to Nationals for your trouble), you'll get a full day's rest before Monday rolls around. What happens Monday? *Saviors of Kamigawa* releases on ***Magic** Online* Monday, that's what! It becomes available to buy from the ***Magic** Online* Store, and it becomes legal in all casual rooms and constructed queues. You can bet trading for the rares that made appearances at Regionals will be red *hot*! 
 
-Things really get cooking next Thursday, June 30th; that's when the [*Saviors* Release events](/en/articles/feature/2005/06-17-saviors-of-kamigawa-release-events) start to roll!
+Things really get cooking next Thursday, June 30th; that's when the [*Saviors* Release events](/en/articles/magiconline/2005/06-17-saviors-of-kamigawa-release-events) start to roll!
 
 ### In it for the Fun? You Got It!
 

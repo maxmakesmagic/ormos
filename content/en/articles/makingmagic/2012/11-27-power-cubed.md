@@ -149,7 +149,7 @@ We have done what we can to enable the beatdown decks. The *Ice Age* pain lands 
 
 Games with power can get pretty wild. Outrageous plays can happen when you start combining [Black Lotus](https://web.archive.org/web/20121127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) with [Time Walk](https://web.archive.org/web/20121127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) and various Planeswalkers. We think it's important that the Cube is fun to play with and draft over and over again—unlike **Magic** sets, the Cube is largely fixed and unchanging—and we're hoping that the higher variance from the power doesn't drive people away from the Cube.
 
-This special Holiday Cube will only be available from December 19 until January 2, and you can check out the full details [here](/en/articles/feature/2012/11-27-magic-online-cube-holiday-2012). Please, let us know what you think of the new Cube and if you're having more fun playing with the power in this Cube than the normal **Magic Online** Cube. We are always listening, and we're always looking for ways to make **Magic** more fun.
+This special Holiday Cube will only be available from December 19 until January 2, and you can check out the full details [here](/en/articles/magiconline/2012/11-27-magic-online-cube-holiday-2012). Please, let us know what you think of the new Cube and if you're having more fun playing with the power in this Cube than the normal **Magic Online** Cube. We are always listening, and we're always looking for ways to make **Magic** more fun.
 
 Max McCall ([m\_mccall](https://twitter.com/m_mccall))
 

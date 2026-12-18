@@ -129,7 +129,7 @@ Please send an email to press@wizards.com if you wish to set up a press credenti
 
 Along with crowning individual and team World Champions, we're awarding the 2011 **Magic Online** Championship in San Francisco with a total prize purse of $100,000! The ten winners of the 2011 Season Championships plus one last-chance qualifier and the 2011 **Magic Online** Player of the Year will compete in a three-day Swiss tournament across different formats, culminating in the top two battling it out Sunday for a $25,000 first prize.
 
-*   [Complete **Magic Online** 2011 Championship Series Information](/en/articles/feature/2010/12-14-2011-magic-online-championship-series)
+*   [Complete **Magic Online** 2011 Championship Series Information](/en/articles/magiconline/2010/12-14-2011-magic-online-championship-series)
 
 * * *
 
@@ -224,7 +224,7 @@ Ready to take the first steps on the Road to Worlds? Here's how you can qualify 
 
 *   [**DCI Ranking**](https://web.archive.org/web/20111010000000/http://webapp.wizards.com/ratings.aspx) : If you're one of the top DCI Total-ranked players in one of the four geographic regions (Asia Pacific, Europe, Latin America, and North America), welcome to the World Championships.
 
-*   [**Magic Online Championship Series**](/en/articles/feature/2010/12-14-2011-magic-online-championship-series) : Wizards of the Coast is running a series of qualifier tournaments on **Magic Online** that will offer 12 invitations to the World Championships, as well as invitations to an exclusive **Magic Online** Championship to be held at Worlds.
+*   [**Magic Online Championship Series**](/en/articles/magiconline/2010/12-14-2011-magic-online-championship-series) : Wizards of the Coast is running a series of qualifier tournaments on **Magic Online** that will offer 12 invitations to the World Championships, as well as invitations to an exclusive **Magic Online** Championship to be held at Worlds.
 
 * * *
 

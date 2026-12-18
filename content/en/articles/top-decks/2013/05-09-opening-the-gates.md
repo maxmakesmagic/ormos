@@ -222,6 +222,6 @@ This week's prompt is taking those of you who love [Melek, Izzet Paragon](https:
 *   100 word limit to present the cards
 *   Name and email required (non-personal information to be used in column)
 
-We're going to build an Izzet-powered deck ready to roll right after the *Dragon's Maze* release for [**Magic Online**](/en/articles/feature/2011/10-17-download-magic-online) on May 13, 2013. I hope you're ready.
+We're going to build an Izzet-powered deck ready to roll right after the *Dragon's Maze* release for [**Magic Online**](/en/articles/magiconline/2011/10-17-download-magic-online) on May 13, 2013. I hope you're ready.
 
 Join us next week when we discover what's really important for everyone who plays Commander. See you then!

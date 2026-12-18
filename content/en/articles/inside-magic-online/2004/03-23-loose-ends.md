@@ -105,7 +105,7 @@ The code on the live server now isn't a new version of ***Magic** Online*, it's 
 
 ### Compensation
 
-There are evidently some lingering questions about compensation for players in non-release leagues that ended during the crash. The announcement was correct when it said players get one booster pack per week the league ran. That means if you were in the first week of a league, you'll get a booster. If you were in the fourth week of a league, you'll get four. **[Check the original announcement for full details](/en/articles/feature/2004/03-11-continuing-coverage-event-and-league-compensation)**.
+There are evidently some lingering questions about compensation for players in non-release leagues that ended during the crash. The announcement was correct when it said players get one booster pack per week the league ran. That means if you were in the first week of a league, you'll get a booster. If you were in the fourth week of a league, you'll get four. **[Check the original announcement for full details](/en/articles/magiconline/2004/03-11-continuing-coverage-event-and-league-compensation)**.
 
 We also realize that the entire community was inconvenienced by the crashes—whether you were in an event or not. We've had some discussion about what we'd like to give everyone for the problems caused by the *Darksteel* release leagues. We aren't going to be ready to make any announcements until we're back to where we were before *Darksteel* release. Once we reach that point, we'll be better able to see what reasonable compensation is for sticking with us through this.
 

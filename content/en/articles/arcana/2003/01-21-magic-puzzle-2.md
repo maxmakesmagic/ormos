@@ -331,7 +331,7 @@ render_recovery:
 
 People like Mark Rosewater and Mark Gottlieb usually have to spend hours coming up with detailed **Magic** puzzles for use here on the web or in other publications. I am a little luckier; I had a perfect puzzle scenario come up in a game of ***Magic** Online.* Here it is:
 
-You are me (AaronForsythe), and your opponent is MagicTheGathering.com web developer Doug Beyer. You are playing [Casual Format 2](/en/articles/feature/2003/01-14-when-one-just-isnt-enough) on ***Magic** Online,* which requires a 250-card deck containing at least 20 cards of each color. There is no sideboard, so Wish cards (like Living Wish) can be used to get cards from your collection.
+You are me (AaronForsythe), and your opponent is MagicTheGathering.com web developer Doug Beyer. You are playing [Casual Format 2](/en/articles/magiconline/2003/01-14-when-one-just-isnt-enough) on ***Magic** Online,* which requires a 250-card deck containing at least 20 cards of each color. There is no sideboard, so Wish cards (like Living Wish) can be used to get cards from your collection.
 
 Doug had to Earthquake last turn because you stole his Krosan Tusker with Persuasion. Unfortunately, your Mesmeric Fiend also died in the 'Quake, giving Doug his Burning Wish back. He also has a Death Grasp in hand. If he gets to untap, he will kill you.
 

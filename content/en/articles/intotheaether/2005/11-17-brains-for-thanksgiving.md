@@ -445,7 +445,7 @@ render_recovery:
 
 As the Holiday Season rapidly approaches, Wizards of the Coast has been as busy as Santa's elves putting together some awesome things for us ***Magic** Onliners* to enjoy... provided we have been good little boys and girls! If you've been naughty, your Thursday update will take from now until the New Year to finish loading, which is the virtual equivalent of a lump of coal in your stocking. So make sure you're nice! Here's a quick rundown of all the special events coming up in case you've missed the news.
 
-### First, in case you haven't seen it yet: [IPA IV is here](/en/articles/feature/2005/11-09-invasiontm-block-ipa-sealed-deck-tournament-iv)!
+### First, in case you haven't seen it yet: [IPA IV is here](/en/articles/magiconline/2005/11-09-invasiontm-block-ipa-sealed-deck-tournament-iv)!
 
 ![](http://www.wizards.com/global/images/mtgcom_daily_bs35_picMain_en.jpg)
 
@@ -463,7 +463,7 @@ Some of the IPA Qualifiers will be Extended so you can practice for the paper **
 **Dates**: Saturday November 26, 9:00 am PST – FREE for those who Qualify  
 *PRODUCT:* Invasion *Tournament Pack, 1* Planeshift *Booster, 1* Apocalypse *Booster. Top 8 Booster draft. The booster draft format will be 1* Invasion*, 1* Planeshift*, 1* Apocalypse *booster per player.*
 
-Speaking of Extended, don't forget the [Extended 6x Open](/en/articles/feature/2005/11-09-extended-celebration) this Saturday November 19, 2005, starting at 9AM PDT.
+Speaking of Extended, don't forget the [Extended 6x Open](/en/articles/magiconline/2005/11-09-extended-celebration) this Saturday November 19, 2005, starting at 9AM PDT.
 
 Also, in case you haven't stumbled across it, you can [now download](https://web.archive.org/web/20060820100602/http://www.wizards.com/default.asp?x=magic/magiconline/downloadlinks) all of the Extended .dec files from Pro Tour Los Angeles! Just looking at the Top 8, there are a few decks you can assemble without having to dip too deeply into IPA already. If you've played ‘Tog online, then you probably have most of Ruel's winning deck already together, ready to storm the Extended PEs! If you love combo and tend to have engine cards already in your collection, Chris McDaniel's Heartbeat Combo deck shouldn't put you out too many tix to finish it off. If you already have the fetchlands and are working on the Ravnica duals, Ervin Tormos's PT Jank deck doesn't have too many more high-dollar cards. 
 

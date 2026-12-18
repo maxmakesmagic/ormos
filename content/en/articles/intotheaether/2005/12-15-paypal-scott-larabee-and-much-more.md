@@ -898,7 +898,7 @@ Thanks, Ken! I also dug around on the ‘net to see if I could find some *Mirage
 
 <figure class="card-frame"><a><img alt="Future Sight" src="https://i.ormos.uk/92/79/9279b221a3f1b483796b2aa1f25032a33b14bd120c6df28d5099e489b30ba1db.jpg"></a></figure>
 
-Recently Doug Beyer wrote a fine article on Prismatic, [Prismatic in the *Ravnica* Era](/en/articles/feature/2005/11-28-prismatic-in-the-ravnica-era). I remember reading with great curiosity, wondering what Doug—who I knew was an absolute Prismatic Fanatic—was going to say about Transmute. A good friend of mine, Shane Stoots (well known in the Vintage strategy community), is also a big fan of MTGO Prismatic and had been constantly telling me how sick Transmute was, how it was enabling super-fast combos in Prismatic.
+Recently Doug Beyer wrote a fine article on Prismatic, [Prismatic in the *Ravnica* Era](/en/articles/magiconline/2005/11-28-prismatic-in-the-ravnica-era). I remember reading with great curiosity, wondering what Doug—who I knew was an absolute Prismatic Fanatic—was going to say about Transmute. A good friend of mine, Shane Stoots (well known in the Vintage strategy community), is also a big fan of MTGO Prismatic and had been constantly telling me how sick Transmute was, how it was enabling super-fast combos in Prismatic.
 
 What did Doug think?
 

@@ -517,7 +517,7 @@ Also coming with *Coldsnap* are some more messages about game state. Originally 
 
 ### *Coldsnap* Release Events!
 
-*Coldsnap* goes on sale for ***Magic** Online* this coming Monday, August 14th. Info for the upcoming [*Coldsnap* Release Events](/en/articles/feature/2006/08-01-coldsnap-release-events) (which start next Thursday, August 17th) was posted last week, but in case you haven't seen it or just gave it a glance over, let me highlight a few things.
+*Coldsnap* goes on sale for ***Magic** Online* this coming Monday, August 14th. Info for the upcoming [*Coldsnap* Release Events](/en/articles/magiconline/2006/08-01-coldsnap-release-events) (which start next Thursday, August 17th) was posted last week, but in case you haven't seen it or just gave it a glance over, let me highlight a few things.
 
 The sealed events (Leagues, 2x and 4x Premier Events) will require 5 *Coldsnap* booster packs (there are no tournament decks). 
 

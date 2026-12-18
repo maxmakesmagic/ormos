@@ -100,7 +100,7 @@ In his latest [article](/en/articles/magiconline/2015/11-23-magic-online-feedbac
 
 *Legendary Cube* events are available now! Players can write the tale of their own legendary battles in two different Phantom Queue events: the [Swiss *Legendary Cube* Phantom Draft](/en/articles/magiconline/2015/11-03-legendary-cube-event-schedule#swiss) and the [Single-Elimination *Legendary Cube* Phantom Draft](/en/articles/magiconline/2015/11-03-legendary-cube-event-schedule#singleelimination). Both of these events will only be around until the Wednesday, December 9 downtime, so make sure you get a chance to try them out during the *Legendary Cube*'s inaugural run and win some of the new *Legendary Cube* [Prize Packs](/en/articles/magiconline/2015/11-09-legendary-cube-cardlist) while you're at it!
 
-Prepare yourself to cube by reading Adam Prosak's latest [article](/en/articles/feature/2015/11-09-legendary-cube), Marshall Sutcliff's [interview with Adam](/en/articles/limitedinformation/2015/11-11-legendary-cube-with-adam-prosak), as well as listening to these special episodes of [*Magic* the Amateuring](http://www.magictheamateuring.com/mta-episode-145-oh-coldsnap/) and [The Command Zone](http://www.rocketjump.com/listen/the-legendary-cube-interview-with-adam-prosak-and-c15-spoiler-85) for more interviews with Adam and some insight on strategy!
+Prepare yourself to cube by reading Adam Prosak's latest [article](/en/articles/magiconline/2015/11-09-legendary-cube), Marshall Sutcliff's [interview with Adam](/en/articles/limitedinformation/2015/11-11-legendary-cube-with-adam-prosak), as well as listening to these special episodes of [*Magic* the Amateuring](http://www.magictheamateuring.com/mta-episode-145-oh-coldsnap/) and [The Command Zone](http://www.rocketjump.com/listen/the-legendary-cube-interview-with-adam-prosak-and-c15-spoiler-85) for more interviews with Adam and some insight on strategy!
 
 [Top](#top)
 
@@ -160,7 +160,7 @@ Learn more about *Magic Online* Pro Tour Qualifiers [here](https://web.archive.o
 
 **2015 to 2016 *Magic Online* Championship Series QP Switch-Over**
 
-In case you missed it, events manager Lee Sharpe announced some [big changes](/en/articles/feature/2015/11-13-2016-magic-online-championship-series) to the *Magic Online* Championship Series (MOCS) that begin with the 2016 season. Starting November 25, your QPs will be contributing towards the 2016 *Magic Online* Championship Series.
+In case you missed it, events manager Lee Sharpe announced some [big changes](/en/articles/magiconline/2015/11-13-2016-magic-online-championship-series) to the *Magic Online* Championship Series (MOCS) that begin with the 2016 season. Starting November 25, your QPs will be contributing towards the 2016 *Magic Online* Championship Series.
 
 Learn more about the *Magic Online* Championship Series [here](https://web.archive.org/web/20151112000000/http://magic.wizards.com/en/content/2016-magic-online-championship-series).
 

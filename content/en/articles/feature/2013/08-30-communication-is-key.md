@@ -61,7 +61,7 @@ archive_source:
   sha256: eadb19501c6493093209e2776c4f51d8ee986b1077e3264e6cacb4a2c3359138
 render_recovery: []
 ---
-The *Magic Online* Community Cup is a team event that pits 8 representatives from the **Magic Online** [Community](/en/articles/makingmagic/2013/08-07-community-cup-2013-team-and-formats) against 8 representatives from [Wizards of the Coast](/en/articles/feature/2013/08-20-wizards-team-announcement).
+The *Magic Online* Community Cup is a team event that pits 8 representatives from the **Magic Online** [Community](/en/articles/makingmagic/2013/08-07-community-cup-2013-team-and-formats) against 8 representatives from [Wizards of the Coast](/en/articles/magiconline/2013/08-20-wizards-team-announcement).
 
 Unlike in individual events where players must keep their thoughts to themselves, even if they have a strong opinion about what their friends should do – at the *Magic Online* Community Cup players are allowed to communicate with their teammates during drafts and matches.
 

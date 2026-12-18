@@ -777,7 +777,7 @@ So that concludes my game walkthroughs. Even though I didn't win it all, I hope 
 
 ### MTGO III Status
 
-I'll conclude today by referring you to the [***Magic** Online III* launch info site](/en/articles/feature/2007/08-13-magic-online-iii-launch-info) again, in case you haven't checked back in the last weeks. Senior Software Engineer Michael 'Elf' Feuell here has been updating the blog regularly with tidbits of information on the new program. The new beta is up and running, and if everything goes well I should be able to provide some additional information soon in this column.
+I'll conclude today by referring you to the [***Magic** Online III* launch info site](/en/articles/magiconline/2007/08-13-magic-online-iii-launch-info) again, in case you haven't checked back in the last weeks. Senior Software Engineer Michael 'Elf' Feuell here has been updating the blog regularly with tidbits of information on the new program. The new beta is up and running, and if everything goes well I should be able to provide some additional information soon in this column.
 
   
 [![](https://i.ormos.uk/8b/fe/8bfeec2e1304fc973fbe9dac3a9a28915c85950ad68421cc630b2b2bae228d0d.jpg)](https://web.archive.org/web/20070404000000/http://www.wizards.com/leaving.asp?url=http://www.fileplanet.com/promotions/magic/&origin=mtgcom_daily_fk33)

@@ -81,4 +81,4 @@ Release events typically run for 1-2 weeks after a product first goes on sale in
   
  **WEEKEND CHALLENGES**
 
-One Weekend Challenge will be offered for each supported specialty format (Standard Singleton, 100-Card Singleton, Pauper, and Classic) each weekend. Each format's Weekend Challenge start time will rotate from week-to-week to accommodate players with different schedules. You can see the specific start times of each event in the [Event Schedule Calendar](/en/articles/feature/2009/07-14-calendar).
+One Weekend Challenge will be offered for each supported specialty format (Standard Singleton, 100-Card Singleton, Pauper, and Classic) each weekend. Each format's Weekend Challenge start time will rotate from week-to-week to accommodate players with different schedules. You can see the specific start times of each event in the [Event Schedule Calendar](/en/articles/magiconline/2009/07-14-calendar).
