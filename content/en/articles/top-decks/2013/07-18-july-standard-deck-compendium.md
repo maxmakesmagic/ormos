@@ -76,7 +76,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-Welcome back to Perilous Research, DailyMTG's exclusive [**Magic Online**](/en/articles/feature/2011/10-17-download-magic-online) column. ***Magic** 2014* hits the shelves tomorrow night. There's a lot of speculation about the Standard metagame and how it will look once ***Magic** 2014* becomes legal. Let's take a moment to discuss the implications 
+Welcome back to Perilous Research, DailyMTG's exclusive [**Magic Online**](/en/articles/magiconline/2011/10-17-download-magic-online) column. ***Magic** 2014* hits the shelves tomorrow night. There's a lot of speculation about the Standard metagame and how it will look once ***Magic** 2014* becomes legal. Let's take a moment to discuss the implications
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/pr/pr256_liliana.jpg)  
 

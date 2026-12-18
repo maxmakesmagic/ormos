@@ -129,7 +129,7 @@ Eerie *Innistrad* Flash Back Draft events begin Wednesday, October 28! Read the 
 
 The Super League Championship begins Tuesday, October 27, at 6:00 p.m. Pacific (UTC-7) on [twitch.tv/magic](http://www.twitch.tv/magic)! Check out Randy Buehler's latest article for a preview of tonight's episode.
 
-If you missed it the first time around, Randy Buehler wrote an [article](/en/articles/feature/2015/10-06-super-league-last-chance-qualifier) that recaps the Super League season so far and maps the route players have taken on their way to the Super League Championship. Who will emerge as the Super League grand champion? Find out by watching along!
+If you missed it the first time around, Randy Buehler wrote an [article](/en/articles/magiconline/2015/10-06-super-league-last-chance-qualifier) that recaps the Super League season so far and maps the route players have taken on their way to the Super League Championship. Who will emerge as the Super League grand champion? Find out by watching along!
 
 [Top](#top)
 

@@ -2004,7 +2004,7 @@ dvine (Daniel Weingarten), the creator of the deck, told me the following (parap
 
 Flow Rock gets the Online Tech stamp of approval. The Extended format is going to change a bit with the introduction of *Time Spiral*, but likely advantageously for Flow Rock. People might shy away from playing Psychatog because of Sudden Shock, and Tormod's Crypt might scare away Aggro Loam decks, thereby removing Flow Rock's bad matchups.
 
-### [*Invasion* Block Sealed Deck Tournament VII](/en/articles/feature/2006/10-13-invasiontm-block-ipa-sealed-deck-tournament-vii)
+### [*Invasion* Block Sealed Deck Tournament VII](/en/articles/magiconline/2006/10-13-invasiontm-block-ipa-sealed-deck-tournament-vii)
 
 Another IPA Championships took place last Saturday. For those of you who don't know what the fuss is about, I'll give a quick explanation. *Invasion* Block is no longer on sale in the ***Magic** Online* store (old sets are taken out after a while), but many *Invasion* Block cards like Pernicious Deed or Orim's Chant are still in high demand. Combined with the limited supply, this drives the price of those cards ridiculously high. Fortunately, ***Magic** Online* occasionally holds a promotion that inserts new *Invasion* Block cards into the market: the *Invasion-Planeshift-Apocalypse* (IPA in short) Championships. 250 players qualified for this huge tournament and got to crack some *Invasion* block packs last Saturday. Once the dust settled after nine grueling rounds of Swiss and the Top 8 draft came to a completion, we had these final standards:
 

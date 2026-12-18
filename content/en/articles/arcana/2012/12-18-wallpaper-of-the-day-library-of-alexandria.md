@@ -61,7 +61,7 @@ archive_source:
   sha256: 793b1297fbf9826e765a94c3ec4537ecc0bcc4b0f4c2641b8ea89af6ff5435d9
 render_recovery: []
 ---
-This week we're celebrating **Magic Online** and bringing you a new wallpaper each day. Today's wallpaper is the fantastic [Library of Alexandria](https://web.archive.org/web/20121218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Library+of+Alexandria) from Drew Baker. Play in the [Holiday Cube draft](/en/articles/feature/2012/11-27-magic-online-cube-holiday-2012) in the upcoming weeks to get your chance to play with this card. Enjoy. 
+This week we're celebrating **Magic Online** and bringing you a new wallpaper each day. Today's wallpaper is the fantastic [Library of Alexandria](https://web.archive.org/web/20121218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Library+of+Alexandria) from Drew Baker. Play in the [Holiday Cube draft](/en/articles/magiconline/2012/11-27-magic-online-cube-holiday-2012) in the upcoming weeks to get your chance to play with this card. Enjoy.
 
   
 

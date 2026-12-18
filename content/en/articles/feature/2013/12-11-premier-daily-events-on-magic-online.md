@@ -65,7 +65,7 @@ render_recovery: []
 
 [Download **Magic Online**](https://web.archive.org/web/20131211000000/https://accounts.onlinegaming.wizards.com/)
 
-Last Monday, [Mike Turian posted information](/en/articles/feature/2013/12-10-the-return-of-daily-and-premier-events) for the return of Premier and Daily Events to **Magic Online** on [MTGO.com](http://www.mtgo.com/). Today is that day. Following the regularly scheduled downtime we'll be coming back online with a selection of Daily and Premier Events.
+Last Monday, [Mike Turian posted information](/en/articles/magiconline/2013/12-10-the-return-of-daily-and-premier-events) for the return of Premier and Daily Events to **Magic Online** on [MTGO.com](http://www.mtgo.com/). Today is that day. Following the regularly scheduled downtime we'll be coming back online with a selection of Daily and Premier Events.
 
 You can view [the event schedule](https://web.archive.org/web/20140530184056/http://www.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/calendar/2013) to see what scheduled events there are after the planned downtime. The first scheduled event is a Standard Daily event at 12 p.m. Pacific, and after that is a *Theros* Sealed event at 1 p.m. Pacific.
 

@@ -77,7 +77,7 @@ Players will be able to pick and choose between Draft and Sealed Queues through 
 
 Don't think we've forgotten you either, Constructed fans. While *Tempest Remastered* is available on *Magic Online*, May 6 through May 27, prizes will rotate in the Vintage and Legacy 2-Player Queues and Dailies to award booster packs of *Tempest Remastered*! Refer to the tables [below](#prizes) to get the run-down on what prizes will be awarded for which events.
 
-Can't wait for *Tempest Remastered*? Take a look at the full [card image gallery](/en/articles/card-image-gallery/2015/03-30-tempest-remastered-card-image-gallery) as well as an [interview](/en/articles/feature/2015/03-30-adam-prosak-and-ian-duke-tempest-remastered-interview) with the lead designers while you count down the days until release. If you missed it, head over to the original [announcement article](/en/articles/magiconline/2015/02-23-announcing-tempest-remastered) to read up on the full details and credits for the set.
+Can't wait for *Tempest Remastered*? Take a look at the full [card image gallery](/en/articles/card-image-gallery/2015/03-30-tempest-remastered-card-image-gallery) as well as an [interview](/en/articles/magiconline/2015/03-30-adam-prosak-and-ian-duke-tempest-remastered-interview) with the lead designers while you count down the days until release. If you missed it, head over to the original [announcement article](/en/articles/magiconline/2015/02-23-announcing-tempest-remastered) to read up on the full details and credits for the set.
 
 ![](http://media.wizards.com/2015/mtgo/4-27-2015_angelic_blessing.jpg)
 

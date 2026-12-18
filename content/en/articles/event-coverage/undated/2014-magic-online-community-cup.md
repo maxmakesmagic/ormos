@@ -1667,13 +1667,13 @@ The 2014 Community Cup is finally here and, while I can't speak for the Communit
 
 It's Team Wizards vs. Team Community! Get to know the competitors for both sides.
 
-[](/en/articles/feature/2014/08-14-community-cup-formats-announced) 
+[](/en/articles/magiconline/2014/08-14-community-cup-formats-announced)
 
-[article NEWS](/en/articles/feature/2014/08-14-community-cup-formats-announced) August 14, 2014 
+[article NEWS](/en/articles/magiconline/2014/08-14-community-cup-formats-announced) August 14, 2014
 
-[Community Cup Formats Announced](/en/articles/feature/2014/08-14-community-cup-formats-announced) 
+[Community Cup Formats Announced](/en/articles/magiconline/2014/08-14-community-cup-formats-announced)
 
-[by Wizards of the Coast](/en/articles/feature/2014/08-14-community-cup-formats-announced)
+[by Wizards of the Coast](/en/articles/magiconline/2014/08-14-community-cup-formats-announced)
 
 The formats used in the 2014 Community Cup.
 

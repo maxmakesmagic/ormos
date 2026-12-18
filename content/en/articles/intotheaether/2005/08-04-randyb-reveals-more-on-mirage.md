@@ -645,7 +645,7 @@ Theme decks weren't “invented” until *Tempest*, but just like foils (and exp
 
 One of our plans for making a *Mirage* theme decks is to host a tournament series on ***Magic** Online* where the winner wins the right to work with R&D to build the deck. It will still have to follow our normal guidelines for theme decks and we will have to approve the card choices, but we will do our best to make sure that the theme deck we put on sale will be true to the spirit of the design of the tourney winner.
 
-Basically, we're going to treat this the same way we treat the cards that Invitational winners submit. I expect to exchange a lot of e-mails with whoever wins the tournament. [Click here](/en/articles/feature/2005/08-04-design-a-miragetm-theme-deck-tournament) to read the details of the event – qualifiers begin next week. Our plans for the other 3 are still secret, but I can say that each deck will be built in a completely different way. Keep your eyes glued to magicthegathering.com for more details!
+Basically, we're going to treat this the same way we treat the cards that Invitational winners submit. I expect to exchange a lot of e-mails with whoever wins the tournament. [Click here](/en/articles/magiconline/2005/08-04-design-a-miragetm-theme-deck-tournament) to read the details of the event – qualifiers begin next week. Our plans for the other 3 are still secret, but I can say that each deck will be built in a completely different way. Keep your eyes glued to magicthegathering.com for more details!
 
 ![](https://i.ormos.uk/bf/ae/bfaec620cb267acc3dadccd07c7ef298771c64ebc8e283bdf30b3c6d232ab3bc.jpg)
 

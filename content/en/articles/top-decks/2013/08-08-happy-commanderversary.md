@@ -249,6 +249,6 @@ Just a reminder that it's important for your decklist to be formatted like so:
 >  1 [Wydwen, the Biting Gale](https://web.archive.org/web/20130808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wydwen%2C+the+Biting+Gale)  
 >  1 [Scion of Oona](https://web.archive.org/web/20130808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scion+of+Oona)
 
-That's single spaced, with the number of the card in the deck leading each line and without any subsections, header, or words that aren't card names. If you have your deck on [**Magic Online**](/en/articles/feature/2011/10-17-download-magic-online) you can easily export it in the right formatting. 
+That's single spaced, with the number of the card in the deck leading each line and without any subsections, header, or words that aren't card names. If you have your deck on [**Magic Online**](/en/articles/magiconline/2011/10-17-download-magic-online) you can easily export it in the right formatting.
 
 With a little extra room to explain your deck, I'm anticipating some clever and fun choices to get the limelight they deserve. See you next week!

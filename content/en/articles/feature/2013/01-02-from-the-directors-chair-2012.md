@@ -85,7 +85,7 @@ The Twitter crowd is a highly invested, hardcore bunch in general, so keep that 
 
 ### #12: Cube
 
-In April, we brought the popular and long-awaited Cube format to **Magic Online** (read Worth Wollpert's [recap of all the 2012 **Magic Online** goings-on](/en/articles/feature/2012/12-17-magic-online-the-executive-summary)), and in the time since have iterated on it a couple times, including the recent first implementation of the fabled "[Power Nine](/en/articles/arcana/2003/10-15-the-power-nine-2)" online. 
+In April, we brought the popular and long-awaited Cube format to **Magic Online** (read Worth Wollpert's [recap of all the 2012 **Magic Online** goings-on](/en/articles/magiconline/2012/12-17-magic-online-the-executive-summary)), and in the time since have iterated on it a couple times, including the recent first implementation of the fabled "[Power Nine](/en/articles/arcana/2003/10-15-the-power-nine-2)" online.
 
 ![](https://i.ormos.uk/bf/9e/bf9e7df20740e6931be9ce0069023018246ca5515a1a995c1e6ab5e1885b4f22.jpg)
 
@@ -299,7 +299,7 @@ Sometimes the cure is worse than the disease, and although the jury is still out
 
 ### #5: **Magic Online** Issues
 
-Complaints about **Magic Online** are varied, but we are aware of most of them and are doing our best to get ahead of as many of them as we can. Worth Wollpert talked about many of the issues the program faces in his recent "[Executive Summary](/en/articles/feature/2012/12-17-magic-online-the-executive-summary)," but the takeaway for me from that piece is how successful the program is despite the imperfections. And I don't mean just from a number-of-customers standpoint, which is obviously great, but from a technological achievement standpoint—the fact that the game continues to deliver card set after card set in sync with the paper game, and they all work with all the myriad thousands of other existing cards, is an amazing feat, and one I don't take for granted. 
+Complaints about **Magic Online** are varied, but we are aware of most of them and are doing our best to get ahead of as many of them as we can. Worth Wollpert talked about many of the issues the program faces in his recent "[Executive Summary](/en/articles/magiconline/2012/12-17-magic-online-the-executive-summary)," but the takeaway for me from that piece is how successful the program is despite the imperfections. And I don't mean just from a number-of-customers standpoint, which is obviously great, but from a technological achievement standpoint—the fact that the game continues to deliver card set after card set in sync with the paper game, and they all work with all the myriad thousands of other existing cards, is an amazing feat, and one I don't take for granted.
 
 ### #6: That Card You Hate
 

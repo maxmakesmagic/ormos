@@ -857,7 +857,7 @@ Keep in mind, too, that over the last two days I've just focused my attention on
 
 Okay, you jaded folks might think I'm just a corporate shill looking to artificially hype you on the new set and thus entice you to spend lots of money that will eventually find its way into my back pocket. Actually, I sort of wish the world worked that way. Not only would I make a lot more cash, but I could think of myself as slowly corrupting the mind of today's youth with my personal agenda. Keen.
 
-Alas, the truth of the matter is that I am genuinely, positively geeked about the [Release Events](/en/articles/feature/2004/09-16-champions-of-kamigawa-release-events) this Thursday through November 2nd. Keep in mind that I played a part in the set via my role as a [Creative Writer](/en/articles/feature/2004/10-04-land-of-ten-thousand-legends) and that since I play almost exclusively online, the Release Events are my first shot at playing *Champions of Kamigawa*. The past month or so has been excruciating as I've waited to get my hands on *Champions* online.
+Alas, the truth of the matter is that I am genuinely, positively geeked about the [Release Events](/en/articles/magiconline/2004/09-16-champions-of-kamigawa-release-events) this Thursday through November 2nd. Keep in mind that I played a part in the set via my role as a [Creative Writer](/en/articles/feature/2004/10-04-land-of-ten-thousand-legends) and that since I play almost exclusively online, the Release Events are my first shot at playing *Champions of Kamigawa*. The past month or so has been excruciating as I've waited to get my hands on *Champions* online.
 
 The result is that I've dedicated my Top 10 list to the reasons to look forward to this weekend's events. So, without further adieu...
 

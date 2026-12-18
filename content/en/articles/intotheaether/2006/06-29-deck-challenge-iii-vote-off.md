@@ -2218,7 +2218,7 @@ So there you have it—the Sweet… er, Terrific Ten!
 
 One last thing I'd like to mention—many people wrote in saying that they were surprised at how good Psychic Possession proved to be once you actually gave it a try. I had a sneaky suspicion that might be the case when I decided to pick the card for the Deck Challenge. It just might be worth picking up a few copies while they're still dirt-cheap...
 
-[*Invasion* Block Sealed Deck Tournament VI!](/en/articles/feature/2006/06-21-invasion-block-sealed-deck-tournament-vi)
+[*Invasion* Block Sealed Deck Tournament VI!](/en/articles/magiconline/2006/06-21-invasion-block-sealed-deck-tournament-vi)
 
 In case you missed the announcement, I just wanted to remind everyone that your chance to win coveted and valuable *Invasion* block booster packs starts today, with IPA Qualifiers running through Wednesday, July 5th. Premier Events in various formats, both Limited and Constructed, will be designated as IPA QTs, with the Top 8 finishers earning an invite to play in the *Invasion* Block Sealed Deck tournament on Saturday, July 15th. Maybe you'll crack open a Pernicious Deed! Check out the link above for more details.
 

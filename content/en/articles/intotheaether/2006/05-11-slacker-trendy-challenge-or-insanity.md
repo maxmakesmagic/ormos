@@ -2159,7 +2159,7 @@ render_recovery:
 ---
 * * *
 
-If you haven't checked out [May's Open Events](/en/articles/feature/2006/05-02-open-events-may-2006), you may not know that a 4x Tribal Wars Open is coming up this Saturday at 9am PST. If you're curious about the metagame, I [recapped the last big Tribal 4x Open](/en/articles/intotheaether/2006/01-19-some-tribal-decks-from-the-4x-open) back in January, which featured Mono-White Clerics, No-Stick Wizards, Tooth and Nail Shaman, Elves, and Goblins. A recent 2x event (on April 9th, with 27 players) was a little less diverse, featuring No-Stick Wizards, Clerics, Tooth and Nail Shaman, and Goblins. If your deck can tussle with these currently dominating tribes, then you have a good chance at bringing home the bacon (er, packs).
+If you haven't checked out [May's Open Events](/en/articles/magiconline/2006/05-02-open-events-may-2006), you may not know that a 4x Tribal Wars Open is coming up this Saturday at 9am PST. If you're curious about the metagame, I [recapped the last big Tribal 4x Open](/en/articles/intotheaether/2006/01-19-some-tribal-decks-from-the-4x-open) back in January, which featured Mono-White Clerics, No-Stick Wizards, Tooth and Nail Shaman, Elves, and Goblins. A recent 2x event (on April 9th, with 27 players) was a little less diverse, featuring No-Stick Wizards, Clerics, Tooth and Nail Shaman, and Goblins. If your deck can tussle with these currently dominating tribes, then you have a good chance at bringing home the bacon (er, packs).
 
 For those who are new to the Tribal Wars format, here are the basics:
 

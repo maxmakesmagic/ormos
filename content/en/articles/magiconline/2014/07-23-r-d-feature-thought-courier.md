@@ -90,7 +90,7 @@ The last few months have been very exciting. Within R&D, we moved some team memb
 
 The most recent kind of “better,” of course, is the release of *Magic 2015* online. This set introduces a bunch of really awesome things, not all of which are readily apparent, so today we’ll walk through some of what you’ll be seeing with this set and the latest updates to the client.
 
-Speaking of updates to the client, it’s worth noting that *Magic 2015* is the first set built and released on only the new client. As a result, since we won’t be building for two clients anymore, we’ll be able to get more done, focused as we are now on delivering new releases for just one client. This is definitely one of the best things to happen to *Magic Online* in a while. For more on this, check out [Chris Kiritz’s article](/en/articles/feature/2014/07-16-magic-online-new-beginnings), or [Worth Wollpert’s article](/en/articles/magiconline/2014/06-27-magic-online-v3-off-date-and-new-client-update).
+Speaking of updates to the client, it’s worth noting that *Magic 2015* is the first set built and released on only the new client. As a result, since we won’t be building for two clients anymore, we’ll be able to get more done, focused as we are now on delivering new releases for just one client. This is definitely one of the best things to happen to *Magic Online* in a while. For more on this, check out [Chris Kiritz’s article](/en/articles/magiconline/2014/07-16-magic-online-new-beginnings), or [Worth Wollpert’s article](/en/articles/magiconline/2014/06-27-magic-online-v3-off-date-and-new-client-update).
 
 Show and Tell
 

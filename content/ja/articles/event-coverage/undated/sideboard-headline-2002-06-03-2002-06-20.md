@@ -142,6 +142,6 @@ Event Ticket ($1.00 x 2 = $2.00) + 3 Booster ($3.29 x 3 = $9.87) = **$11.87**
 というわけで、今後も続報をお届けしたいと思ったり思わなかったり。
 
 ちなみに、新規アカウント作成方法はこちら  
-[Note to New Magic Online Players](/en/articles/feature/2002/05-30-note-to-new-magic-online-players)
+[Note to New Magic Online Players](/en/articles/magiconline/2002/05-30-note-to-new-magic-online-players)
 
 では、また来週。

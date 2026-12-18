@@ -77,7 +77,7 @@ archive_source:
   sha256: a2d62b821974b3054b380d17dd7cf53da44da26ef0386a61b801cd2293ed5451
 render_recovery: []
 ---
-After the **Magic Online** downtime on Wednesday, March 13, a new version of the **Magic Online** Beta client [will be available to download](/en/articles/feature/2011/10-17-download-magic-online). For all the articles I've written about progress on the beta client, I've never had a longer list of changes and improvements to draw from. The full list of fixes, new features, and changes can be found in this [thread](https://web.archive.org/web/20130313000000/http://community.wizards.com/go/thread/view/75846/29466403/Wide_Beta_Changelist), but I'll use my time with you today to give you a look at a few of the most prominent updates in this build with a little tour.
+After the **Magic Online** downtime on Wednesday, March 13, a new version of the **Magic Online** Beta client [will be available to download](/en/articles/magiconline/2011/10-17-download-magic-online). For all the articles I've written about progress on the beta client, I've never had a longer list of changes and improvements to draw from. The full list of fixes, new features, and changes can be found in this [thread](https://web.archive.org/web/20130313000000/http://community.wizards.com/go/thread/view/75846/29466403/Wide_Beta_Changelist), but I'll use my time with you today to give you a look at a few of the most prominent updates in this build with a little tour.
 
 ![](https://i.ormos.uk/06/6f/066f8f10ad8a5ed52ac883d1542af3e643183d9f559da946d1e790c917d73b0e.jpg)
 

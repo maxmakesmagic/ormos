@@ -68,7 +68,7 @@ render_recovery:
   - Mishra's Workshop
   occurrences: 1
 ---
-This week we're celebrating **Magic Online** and bringing you a new wallpaper each day. Today's wallpaper is the fantastic Mishra's Workshop from Sam Burley. Play in the [Holiday Cube draft](/en/articles/feature/2012/11-27-magic-online-cube-holiday-2012) in the upcoming weeks to get your chance to play with this card. Enjoy. 
+This week we're celebrating **Magic Online** and bringing you a new wallpaper each day. Today's wallpaper is the fantastic Mishra's Workshop from Sam Burley. Play in the [Holiday Cube draft](/en/articles/magiconline/2012/11-27-magic-online-cube-holiday-2012) in the upcoming weeks to get your chance to play with this card. Enjoy.
 
   
   

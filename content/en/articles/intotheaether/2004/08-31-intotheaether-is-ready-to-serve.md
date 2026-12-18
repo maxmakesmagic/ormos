@@ -2135,7 +2135,7 @@ It's tough to see all of the *Champions of Kamigawa* excitement and know that th
 
 Here's my Champions insider info: Champions has five more cards needing to be programmed for online play and Alan's feeling good about their progress. Apparently the way Alan and Rachel Reynolds work is that he starts on the cards they think are going to be the most difficult to program, she starts on cards they think will be least difficult, and they meet at the middling-level cards. Generally speaking, Alan says, this means Rachel codes about ninety percent of each set.
 
-Next week I bring my first Sealed League and Emperor chapters to a close. As you can probably see, each format will span at least a couple of weeks. My original intention was to let you vote again on what format I journey into next, but given the [recent banned announcement](/en/articles/feature/2004/08-27-casual-constructed-care-package), I'm going to instead dive right into Prismatic starting in two weeks. The format should be wiiiide open thanks to the bannings, and if there's one thing I love it's a wide-open format.
+Next week I bring my first Sealed League and Emperor chapters to a close. As you can probably see, each format will span at least a couple of weeks. My original intention was to let you vote again on what format I journey into next, but given the [recent banned announcement](/en/articles/magiconline/2004/08-27-casual-constructed-care-package), I'm going to instead dive right into Prismatic starting in two weeks. The format should be wiiiide open thanks to the bannings, and if there's one thing I love it's a wide-open format.
 
 Post on the Boards. Have fun.
 

@@ -165,7 +165,7 @@ render_recovery:
   - Sol Ring
   occurrences: 99
 ---
-All this week we're featuring decks from **Magic Online**. Because Commander is a casual format, there are no tournament results to pull from. Instead, we asked around Wizards of the Coast HQ for decks our friends have online they particularly enjoy. Here is one from WotC\_Ron we like playing against. See more at the ["Commander" article](/en/articles/feature/2012/12-20-commander). 
+All this week we're featuring decks from **Magic Online**. Because Commander is a casual format, there are no tournament results to pull from. Instead, we asked around Wizards of the Coast HQ for decks our friends have online they particularly enjoy. Here is one from WotC\_Ron we like playing against. See more at the ["Commander" article](/en/articles/magiconline/2012/12-20-commander).
 
 If you'd like to try your hand at Commander as well, [download **Magic Online** today](https://web.archive.org/web/20130520100943/https://www.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/download)! 
 

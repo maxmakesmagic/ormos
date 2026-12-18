@@ -825,7 +825,7 @@ While Matt came prepared to battle with a constructed deck, Adam had no such pla
 
 That's certainly a mouthful, so we'll break down what's happening in sections. First, Cube Drafting. Cube Drafting is basically a format where you gather a bunch of your favorite cards – often the *best* cards – and separate them into fifteen card packs, to simulate an actual booster pack. You then draft them like regular packs, like you would in a regular draft. 
 
-You can find an official description [here](/en/articles/feature/2012/03-22-the-magic-online-cube-preview-weekend), on the **Magic** Online Cube Draft event page. 
+You can find an official description [here](/en/articles/magiconline/2012/03-22-the-magic-online-cube-preview-weekend), on the **Magic** Online Cube Draft event page.
 
 A "pauper" cube - or anything "pauper" really – would be a cube that contains solely common cards. You with me so far?
 

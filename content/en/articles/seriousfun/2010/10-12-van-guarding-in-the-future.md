@@ -1226,4 +1226,4 @@ See you next week when we get crafty with Karn!
 
 * * *
 
-[![](https://i.ormos.uk/0d/2d/0d2d43652df270c8fff32a37f8679b0d264160455bddc0358c60d97b64e1e54a.jpg)](/en/articles/feature/2010/10-05-magic-online-scars-of-mirrodin-release-events)
+[![](https://i.ormos.uk/0d/2d/0d2d43652df270c8fff32a37f8679b0d264160455bddc0358c60d97b64e1e54a.jpg)](/en/articles/magiconline/2010/10-05-magic-online-scars-of-mirrodin-release-events)

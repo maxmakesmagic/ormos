@@ -95,7 +95,7 @@ When we looked at the Extended format data from **Magic Online**, we decided to 
 
 Pro Tour Philadelphia is not the last place you will see the Modern format this year. At this year's World Championships, the third day of competition will feature six rounds of Modern, and one of the three players on each national team will play Modern during the national team competition. Finally, there will be some number of Grand Prix next year run using Modern. By the beginning of next year, all tournament organizers will be able to run Modern events at their leisure. Modern is not intended to permanently replace any existing format. For example, we intend to run some number of Legacy-format Grand Prix in 2012.
 
-We know that many Pro Tour players use **Magic Online** to practice game play, and we have seen players on **Magic Online** playing Modern even without official tournament support. We are pleased to announce that Modern will officially [come to **Magic Online**](/en/articles/feature/2011/08-12-modern-comes-to-magic-online) as well; it will go live on August 24, 2011.
+We know that many Pro Tour players use **Magic Online** to practice game play, and we have seen players on **Magic Online** playing Modern even without official tournament support. We are pleased to announce that Modern will officially [come to **Magic Online**](/en/articles/magiconline/2011/08-12-modern-comes-to-magic-online) as well; it will go live on August 24, 2011.
 
 ### The Banned List
 

@@ -68,9 +68,9 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Today's Daily Deck was piloted by drVendigo, who took it to a 4–0 finish at a recent Daily Event. See more at the ["Standard" article](/en/articles/feature/2012/12-17-standard). 
+Today's Daily Deck was piloted by drVendigo, who took it to a 4–0 finish at a recent Daily Event. See more at the ["Standard" article](/en/articles/magiconline/2012/12-17-standard).
 
-If you'd like to compete in a Daily Event as well, [download **Magic Online** today](/en/articles/feature/2011/10-17-download-magic-online)! 
+If you'd like to compete in a Daily Event as well, [download **Magic Online** today](/en/articles/magiconline/2011/10-17-download-magic-online)!
 
   
 

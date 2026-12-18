@@ -65,7 +65,7 @@ render_recovery:
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;&#10;&#10;&#10;&#10;&#10;<div id="storelocatorsearchbox960025718">&#10;    <img src="https://i.ormos.uk/08/18/08185f1c0bcea1779a3d0307df423ad529c2d56a33bf60e17f7fd2daaa0c479d.png">&#10;    <div>Find a Qualifier Near You!</div>&#10;    <div>Find a Qualifier Near You!</div>&#10;    <img src="https://i.ormos.uk/aa/2d/aa2d856b8b1852be77c7f1ab5a2a8d77bb1a0a6905da307d9b4e020d21db0d65.png">&#10;    <div id="storelocatorinput960025718">&#10;        &#10;        <div id="storelocatorsearchbutton960025718"></div>&#10;    </div>&#10;</div>&#10;&#10;&#10;&#10;<div>&#10;&#10;</div></td>&#10;  </tr>&#10;</tbody></table>
 
-N*ew Phyrexia* has begun making its impact on the Standard metagame. Pro Tour Philadelphia Qualifiers in North Carolina and Kansas have reported their Top 8 decks and the early movers and shakers are Batterskull, Sword of War and Peace, Dismember, Deceiver Exarch, Spellskite, and Despise. *New Phyrexia* [prerelease events on **Magic Online** begin Thursday](/en/articles/feature/2011/05-17-magic-online-new-phyrexia-prerelease) at 10 a.m. PT, with the set going on sale Monday, May 30.
+N*ew Phyrexia* has begun making its impact on the Standard metagame. Pro Tour Philadelphia Qualifiers in North Carolina and Kansas have reported their Top 8 decks and the early movers and shakers are Batterskull, Sword of War and Peace, Dismember, Deceiver Exarch, Spellskite, and Despise. *New Phyrexia* [prerelease events on **Magic Online** begin Thursday](/en/articles/magiconline/2011/05-17-magic-online-new-phyrexia-prerelease) at 10 a.m. PT, with the set going on sale Monday, May 30.
 
 *   **Pro Tour Philadelphia Qualifier Season (Standard)**
 

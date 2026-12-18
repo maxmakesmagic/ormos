@@ -69,9 +69,9 @@ archive_source:
   sha256: 9feb1270c4afec7cbb4dfa8d23aca6142da37e6b7c470d09c3b4eefd15defb5a
 render_recovery: []
 ---
-Hello again! When we come up from the **Magic Online** downtime on October 31st, the [Wide Beta](/en/articles/feature/2011/10-17-download-magic-online) will have some significant updates, and I'd like to share some of the new features you can expect to see when you jump into the beta client. While regular beta users will probably notice fixes and improvements throughout the client, our biggest work effort since the last big update was in the Collection Scene.
+Hello again! When we come up from the **Magic Online** downtime on October 31st, the [Wide Beta](/en/articles/magiconline/2011/10-17-download-magic-online) will have some significant updates, and I'd like to share some of the new features you can expect to see when you jump into the beta client. While regular beta users will probably notice fixes and improvements throughout the client, our biggest work effort since the last big update was in the Collection Scene.
 
-One of the major metrics our beta client survey lets us keep an eye on is the feature-by-feature preference rate between the current client and the beta client. When the first survey results came in after our "[Sneak Peek](/en/articles/feature/2012/07-12-meet-the-new-magic-online)" launch, the Collection Scene scored the lowest when compared to the current client. This wasn't a big surprise—we knew collection and deck building needed work before the beta client could replace the current client, and the survey results confirmed that thought.
+One of the major metrics our beta client survey lets us keep an eye on is the feature-by-feature preference rate between the current client and the beta client. When the first survey results came in after our "[Sneak Peek](/en/articles/magiconline/2012/07-12-meet-the-new-magic-online)" launch, the Collection Scene scored the lowest when compared to the current client. This wasn't a big surprise—we knew collection and deck building needed work before the beta client could replace the current client, and the survey results confirmed that thought.
 
 ### **Summary of Beta Client Updates**
 

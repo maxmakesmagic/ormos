@@ -182,13 +182,13 @@ After last year's humiliating defeat at the hands of the Community Team, the Wiz
 
 Are you ready for the Community Cup this weekend? Eight members of the Magic Community will come and battle our fearsome Wizards team across a wide range of events for fame, bragging rights, and...
 
-[![](https://i.ormos.uk/7b/58/7b58acc772c8ccbbecee390f4fefdd561cfbdf25f6d64df1970c3dfb954f718a.jpg)](/en/articles/feature/2015/09-14-community-cup-approacheth) 
+[![](https://i.ormos.uk/7b/58/7b58acc772c8ccbbecee390f4fefdd561cfbdf25f6d64df1970c3dfb954f718a.jpg)](/en/articles/magiconline/2015/09-14-community-cup-approacheth)
 
-[Article](/en/articles/feature/2015/09-14-community-cup-approacheth) September 14, 2015 
+[Article](/en/articles/magiconline/2015/09-14-community-cup-approacheth) September 14, 2015
 
-[Community Cup Approacheth!](/en/articles/feature/2015/09-14-community-cup-approacheth)
+[Community Cup Approacheth!](/en/articles/magiconline/2015/09-14-community-cup-approacheth)
 
-[by Michael Yichao](/en/articles/feature/2015/09-14-community-cup-approacheth)
+[by Michael Yichao](/en/articles/magiconline/2015/09-14-community-cup-approacheth)
 
 The Community Cup is here! This weekend, September 1920, a team of awesome community members, content creators, and Magic aficionados will descend on Wizards of the Coast headquarters to do battle...
 
@@ -539,13 +539,13 @@ After last year's humiliating defeat at the hands of the Community Team, the Wiz
 
 Yichao recently spent some time infiltrating the Community team, and he's here to report all their deepest, darkest secrets.
 
-[![](https://i.ormos.uk/7b/58/7b58acc772c8ccbbecee390f4fefdd561cfbdf25f6d64df1970c3dfb954f718a.jpg)](/en/articles/feature/2015/09-14-community-cup-approacheth) 
+[![](https://i.ormos.uk/7b/58/7b58acc772c8ccbbecee390f4fefdd561cfbdf25f6d64df1970c3dfb954f718a.jpg)](/en/articles/magiconline/2015/09-14-community-cup-approacheth)
 
-[article FEATURE](/en/articles/feature/2015/09-14-community-cup-approacheth) 
+[article FEATURE](/en/articles/magiconline/2015/09-14-community-cup-approacheth)
 
-[Community Cup Approacheth!](/en/articles/feature/2015/09-14-community-cup-approacheth) 
+[Community Cup Approacheth!](/en/articles/magiconline/2015/09-14-community-cup-approacheth)
 
-[by Michael Yichao](/en/articles/feature/2015/09-14-community-cup-approacheth)
+[by Michael Yichao](/en/articles/magiconline/2015/09-14-community-cup-approacheth)
 
 It's time for the annual Community Cup! What kinds of strange events will we see as the Community Team squares off against the Wizards Team?
 

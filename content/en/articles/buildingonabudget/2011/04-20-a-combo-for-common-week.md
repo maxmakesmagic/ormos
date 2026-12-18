@@ -236,4 +236,4 @@ If you don't play online, you can start your own Pauper league. A number of my r
 Happy brewing!
 
   
-[![](https://i.ormos.uk/20/63/2063d20692d240f2f1a11d4c4a2faeffaca60ab9dcb7e1e6d855692b4a9cf0b2.jpg)](/en/articles/feature/2011/04-07-magic-online-urzas-destiny-release-event-news)
+[![](https://i.ormos.uk/20/63/2063d20692d240f2f1a11d4c4a2faeffaca60ab9dcb7e1e6d855692b4a9cf0b2.jpg)](/en/articles/magiconline/2011/04-07-magic-online-urzas-destiny-release-event-news)

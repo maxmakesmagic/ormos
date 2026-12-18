@@ -108,7 +108,7 @@ party
 
 ### Magic: The Gathering Online Community Cup
 
-Watch eight members of the [2013 Community Team](/en/articles/makingmagic/2013/08-07-community-cup-2013-team-and-formats) face off against eight members of [Wizards of the Coast's R&D and Brand](/en/articles/feature/2013/08-20-wizards-team-announcement) as they vie to hoist the trophy. There won't be a good viewing area live at the event, but you'll be able to watch the coverage live online starting Friday morning.
+Watch eight members of the [2013 Community Team](/en/articles/makingmagic/2013/08-07-community-cup-2013-team-and-formats) face off against eight members of [Wizards of the Coast's R&D and Brand](/en/articles/magiconline/2013/08-20-wizards-team-announcement) as they vie to hoist the trophy. There won't be a good viewing area live at the event, but you'll be able to watch the coverage live online starting Friday morning.
 
   
 

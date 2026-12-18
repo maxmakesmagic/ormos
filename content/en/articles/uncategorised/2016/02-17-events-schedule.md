@@ -289,7 +289,7 @@ Quick Links:
 
 # *Magic Online* Championship Series
 
-[Click here](/en/articles/feature/2015/11-13-2016-magic-online-championship-series) for details about the 2016 MOCS Schedule.
+[Click here](/en/articles/magiconline/2015/11-13-2016-magic-online-championship-series) for details about the 2016 MOCS Schedule.
 
 [Click here](/en/articles/uncategorised/undated/magic-online-leaderboard-points) to view the 2016 MOCS Leaderboard.
 

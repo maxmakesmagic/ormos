@@ -96,7 +96,7 @@ How did the Standard Super League come to be? Where did the idea of the Vintage 
 
 *Tempest Remastered* is coming out May 6, 2015, only on *Magic Online*! For the first run, *Tempest Remastered* will be available in the *Magic Online* Store until May 27. To coincide with the sale of the set, we'll have an array of queues and scheduled events running throughout the same three-week period.
 
-Can't wait for *Tempest Remastered*? Take a look at the full [card image gallery](/en/articles/card-image-gallery/2015/03-30-tempest-remastered-card-image-gallery) as well as an [interview](/en/articles/feature/2015/03-30-adam-prosak-and-ian-duke-tempest-remastered-interview) with the lead designers on [MTGO.com](https://web.archive.org/web/20150421000000/http://magic.wizards.com/en/game-info/products/magic-online). Once you're done perusing those, check back on Monday, April 27, for a full schedule of *Tempest Remastered* Events!
+Can't wait for *Tempest Remastered*? Take a look at the full [card image gallery](/en/articles/card-image-gallery/2015/03-30-tempest-remastered-card-image-gallery) as well as an [interview](/en/articles/magiconline/2015/03-30-adam-prosak-and-ian-duke-tempest-remastered-interview) with the lead designers on [MTGO.com](https://web.archive.org/web/20150421000000/http://magic.wizards.com/en/game-info/products/magic-online). Once you're done perusing those, check back on Monday, April 27, for a full schedule of *Tempest Remastered* Events!
 
 * * *
 

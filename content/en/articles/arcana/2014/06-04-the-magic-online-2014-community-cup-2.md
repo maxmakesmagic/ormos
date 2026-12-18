@@ -63,7 +63,7 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/59/92/5992b33db01836aa9af64f8f90657d3569e49d4499521f3ad63ee1f925bca748.png)  
 
-[Download **Magic Online**](/en/articles/feature/2011/10-17-download-magic-online) 
+[Download **Magic Online**](/en/articles/magiconline/2011/10-17-download-magic-online)
 
 The **Magic Online** 2014 Community Cup—the annual showdown between Wizards of the Coast's best and brightest and some guys and gals that you all like for some reason—is coming soon! September 12–14, to be exact. 
 

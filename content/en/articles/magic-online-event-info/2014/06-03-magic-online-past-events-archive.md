@@ -190,7 +190,7 @@ render_recovery: []
 
 ### 2015
 
-*   [The Community Cup Approacheth!](/en/articles/feature/2015/09-14-community-cup-approacheth)
+*   [The Community Cup Approacheth!](/en/articles/magiconline/2015/09-14-community-cup-approacheth)
 *   [2015 Community Cup](/en/articles/feature/2015/08-12-2015-community-cup)
 *   [2015 Community Cup At-A-Glance](https://web.archive.org/web/20140603000000/http://magic.wizards.com/en/MTGO/articles/archive/magic-online/2015-community-cup-glance-2015-09-21)
 

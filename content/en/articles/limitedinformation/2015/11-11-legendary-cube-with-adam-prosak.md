@@ -85,7 +85,7 @@ So this was me getting that off of my chest. I do feel better for it as well. An
 
 So with that, let's get to the meaty center of this week's column: the brand-spanking-new, not-even-released-yet *Legendary Cube*!
 
-For full details on the *Legendary Cube*, you can check out [this article](/en/articles/feature/2015/11-09-legendary-cube) written by R&D developer Adam Prosak. I figured I'd go right to the source myself, and I had a chance to grab some of Adam's time to chat about the *Legendary Cube*. I even got him to give us some insider strategy tips!
+For full details on the *Legendary Cube*, you can check out [this article](/en/articles/magiconline/2015/11-09-legendary-cube) written by R&D developer Adam Prosak. I figured I'd go right to the source myself, and I had a chance to grab some of Adam's time to chat about the *Legendary Cube*. I even got him to give us some insider strategy tips!
 
 *Marshall Sutcliffe (LI): In broad strokes, what is the* Legendary Cube*?*
 

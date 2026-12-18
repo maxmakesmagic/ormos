@@ -98,7 +98,7 @@ render_recovery:
   - Supreme Verdict
   occurrences: 33
 ---
-Today's Daily Deck was piloted by drVendigo, who took it to a 4–0 finish at a recent Daily Event. See more at the ["Standard" article](/en/articles/feature/2012/12-17-standard). 
+Today's Daily Deck was piloted by drVendigo, who took it to a 4–0 finish at a recent Daily Event. See more at the ["Standard" article](/en/articles/magiconline/2012/12-17-standard).
 
 If you'd like to compete in a Daily Event as well, [download **Magic Online** today](https://web.archive.org/web/20130520100943/https://www.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/download)! 
 

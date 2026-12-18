@@ -309,7 +309,7 @@ render_recovery:
  通常、世界選手権に招待されるためには、各国選手権で上位に入るか、非常に高いレーティングやプロポイントイが必要になる。ここに、新たな出場の可能性が加わることは、我々にとっては朗報だろう。
 
 日程は4/25～4/27、詳しい情報は  
-[http://www.wizards.com/default.asp?x=magic/magiconline/news031103](/en/articles/feature/2003/03-24-press-release)  
+[http://www.wizards.com/default.asp?x=magic/magiconline/news031103](/en/articles/magiconline/2003/03-24-press-release)\
  を参照して欲しい。
 
 ### ■　ストレステスト

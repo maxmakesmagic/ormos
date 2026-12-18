@@ -1111,7 +1111,7 @@ render_recovery:
 ---
 * * *
 
-Before I start off, I'll start with an erratum to last week's article, where I covered Prismatic. Apparently, the big deck mulligans that I described only work in casual play, not in the Premier Event room. However, I also have good news for you online players. Another grand *Invasion* Block Sealed Deck tournament has been scheduled, and the qualifiers start ... today! Look in the Premier Event room for the IPA Qualifier Events, which will invite the Top 8 finishers to play in the IPA X Champs on Saturday July 28. Click [here](/en/articles/feature/2007/07-09-invasiontm-block-ipa-sealed-deck-tournament-x) for more information.
+Before I start off, I'll start with an erratum to last week's article, where I covered Prismatic. Apparently, the big deck mulligans that I described only work in casual play, not in the Premier Event room. However, I also have good news for you online players. Another grand *Invasion* Block Sealed Deck tournament has been scheduled, and the qualifiers start ... today! Look in the Premier Event room for the IPA Qualifier Events, which will invite the Top 8 finishers to play in the IPA X Champs on Saturday July 28. Click [here](/en/articles/magiconline/2007/07-09-invasiontm-block-ipa-sealed-deck-tournament-x) for more information.
 
 ![](https://i.ormos.uk/1d/63/1d6315be6d327309594d7939a6d406638c2f59a72194fd65dca43aa69ddd3a8d.jpg)
 

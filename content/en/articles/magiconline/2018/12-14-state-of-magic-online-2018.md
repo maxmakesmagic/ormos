@@ -74,7 +74,7 @@ It's that time where we look back at the year that was and then ahead at the yea
 
 # Before we get started…
 
-Since there's been some discussion recently, however, let's [leap](https://web.archive.org/web/20181214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leap) ahead to the [elephant](https://web.archive.org/web/20181214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=201843) in the room: "What's going on with *Magic Online* now that *MTG Arena* is in the house?" Good question, internet, so glad you asked, though I don't think you'll find the answer all that exciting since we've been [saying the same thing since *MTG Arena* was announced](/en/articles/feature/2017/09-07-magic-online-moving-forward).
+Since there's been some discussion recently, however, let's [leap](https://web.archive.org/web/20181214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leap) ahead to the [elephant](https://web.archive.org/web/20181214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=201843) in the room: "What's going on with *Magic Online* now that *MTG Arena* is in the house?" Good question, internet, so glad you asked, though I don't think you'll find the answer all that exciting since we've been [saying the same thing since *MTG Arena* was announced](/en/articles/magiconline/2017/09-07-magic-online-moving-forward).
 
 We think there is room for both games, as they offer different experiences. *MTG Arena* is fast and flashy, and the team is knocking it out of the park. What *MTG Arena* lacks, however, is what *Magic Online* does best: offer players a way to plumb the depths of *Magic*'s 25-year history in a vast array of formats and styles.
 

@@ -83,7 +83,7 @@ render_recovery:
   - Ranger's Guile
   occurrences: 17
 ---
-All this week we're featuring recent successful decks from **Magic Online**. Today's Daily Deck was piloted by Mazza, who took it to a 4–0 finish at a recent Daily Event. See more at the ["Pauper" article](/en/articles/feature/2012/12-21-pauper). 
+All this week we're featuring recent successful decks from **Magic Online**. Today's Daily Deck was piloted by Mazza, who took it to a 4–0 finish at a recent Daily Event. See more at the ["Pauper" article](/en/articles/magiconline/2012/12-21-pauper).
 
 If you'd like to compete in a Daily Event as well, [download **Magic Online** today](https://web.archive.org/web/20130127193915/http://www.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/download)! 
 

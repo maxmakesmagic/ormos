@@ -241,7 +241,7 @@ Community 35, Wizards 32
 
 *by Steve Sadin*
 
-The **Magic Online** Community Cup is a team event that pits 8 representatives from the **Magic Online** [Community](/en/articles/makingmagic/2013/08-07-community-cup-2013-team-and-formats) against 8 representatives from [Wizards of the Coast](/en/articles/feature/2013/08-20-wizards-team-announcement).
+The **Magic Online** Community Cup is a team event that pits 8 representatives from the **Magic Online** [Community](/en/articles/makingmagic/2013/08-07-community-cup-2013-team-and-formats) against 8 representatives from [Wizards of the Coast](/en/articles/magiconline/2013/08-20-wizards-team-announcement).
 
  
 

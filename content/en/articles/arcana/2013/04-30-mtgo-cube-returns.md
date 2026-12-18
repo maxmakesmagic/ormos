@@ -365,7 +365,7 @@ render_recovery:
   - Zombie Cutthroat
   occurrences: 290
 ---
-Celebrate and rejoice! The **Magic Online** Cube returns after tomorrow's **Magic Online** downtime! We [initially announced](/en/articles/feature/2013/04-16-coming-soon-cube-4-booster-sealed-and-classic-product-drafts) its return on the **Magic Online** blog, but here's a quick review.
+Celebrate and rejoice! The **Magic Online** Cube returns after tomorrow's **Magic Online** downtime! We [initially announced](/en/articles/magiconline/2013/04-16-coming-soon-cube-4-booster-sealed-and-classic-product-drafts) its return on the **Magic Online** blog, but here's a quick review.
 
 *START TIMES:* On demand beginning after the downtime on Wednesday, May 1, until the downtime on Wednesday, May 8.  
 *LOCATION:* Limited Queues room.  

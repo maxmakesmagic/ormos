@@ -71,7 +71,7 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/59/92/5992b33db01836aa9af64f8f90657d3569e49d4499521f3ad63ee1f925bca748.png)
 
-[Download **Magic Online**](/en/articles/feature/2011/10-17-download-magic-online)
+[Download **Magic Online**](/en/articles/magiconline/2011/10-17-download-magic-online)
 
 This past weekend, the Community Team sought sweet revenge in the 2013 Community Cup, and they claimed it from the reigning Wizards Team, beating them with a score of 233 to 201 and claiming the 2013 Erik "Hamtastic" Friborg Memorial Trophy ([learn more about Erik "Hamtastic" Friborg](https://web.archive.org/web/20130902000000/https://magic.wizards.com/en/articles/archive/goodbye-2011-04-06)).
 

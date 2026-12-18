@@ -479,7 +479,7 @@ To allow the tournament to be played at E3, we ended up moving it back towards t
 
 ### How To Watch
 
-If you're interested in watching this week's event (and remember you can only watch finished games and not games in progress), [here's what you need to do](/en/articles/feature/2002/10-15-watch-the-invitational-at-home).
+If you're interested in watching this week's event (and remember you can only watch finished games and not games in progress), [here's what you need to do](/en/articles/magiconline/2002/10-15-watch-the-invitational-at-home).
 
 ### Pieces of Eight
 

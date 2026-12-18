@@ -104,7 +104,7 @@ Well, not really, but the Slippery Bogle deck has made the transition to Pauper.
 
  ![Gladecover Scout](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Gladecover%20Scout&options=) 
 
-Pauper is a popular [**Magic Online** format](/en/articles/feature/2012/12-21-pauper) in which players can only play cards that have been printed as commons at some point. 
+Pauper is a popular [**Magic Online** format](/en/articles/magiconline/2012/12-21-pauper) in which players can only play cards that have been printed as commons at some point.
 
 The popular decks in this format include Infect-based aggro, Storm-based combo, aggressive blue decks with a lot of counterspells, a variety of single-color creature decks, and some control decks that frequently use Cloudpost and Glimmerpost to get a massive mana advantage. 
 

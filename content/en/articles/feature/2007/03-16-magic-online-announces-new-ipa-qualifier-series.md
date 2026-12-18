@@ -67,4 +67,4 @@ As if that's not enough, all participants in the qualifier events will receive a
 
 So come join us for two weeks of competition in the 2nd 2007 IPA QT series on **Magic** *Online*. While I won’t go as far as saying this will be that last IPA event we’ll run on **Magic** *Online* 2, with **Magic** *Online* 3 in beta, there is a good chance that this is, in fact, the last IPA QT series on the v2 platform.
 
-To find out more, go read the [fact sheet here](/en/articles/feature/2007/03-16-invasion-block-ipa-sealed-deck-tournament-ix), and then check the [event schedule here](https://web.archive.org/web/20080514054618/http://www.wizards.com/default.asp?x=magic/magiconline/eventsmain). We'll see you online, and good luck!
+To find out more, go read the [fact sheet here](/en/articles/magiconline/2007/03-16-invasion-block-ipa-sealed-deck-tournament-ix), and then check the [event schedule here](https://web.archive.org/web/20080514054618/http://www.wizards.com/default.asp?x=magic/magiconline/eventsmain). We'll see you online, and good luck!

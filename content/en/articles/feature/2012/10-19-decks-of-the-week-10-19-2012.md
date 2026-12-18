@@ -61,7 +61,7 @@ archive_source:
   sha256: e42b15c519569a28947d7d7bad079c998a71a96203c2daa66a83f16e60ab150f
 render_recovery: []
 ---
-The release of *Return to Ravnica* heralds a new Standard environment! What's more, the *Return to Ravnica* Prerelease begins tonight on **Magic Online** [at midnight](/en/articles/feature/2012/09-25-return-to-ravnica-prerelease-and-release-events)! The remainder of this PTQ seasons will be *Return to Ravnica* Sealed and Draft, so make sure to get in as much practice as you can! Find out more about the Pro Tour *Gatecrash* PTQ season [here](/en/events/2012/gatecrash13-qualifiers/qualifiers-for-pro-tour-gatecrash). Enjoy! 
+The release of *Return to Ravnica* heralds a new Standard environment! What's more, the *Return to Ravnica* Prerelease begins tonight on **Magic Online** [at midnight](/en/articles/magiconline/2012/09-25-return-to-ravnica-prerelease-and-release-events)! The remainder of this PTQ seasons will be *Return to Ravnica* Sealed and Draft, so make sure to get in as much practice as you can! Find out more about the Pro Tour *Gatecrash* PTQ season [here](/en/events/2012/gatecrash13-qualifiers/qualifiers-for-pro-tour-gatecrash). Enjoy!
 
 *   **Standard on Magic Online**
 

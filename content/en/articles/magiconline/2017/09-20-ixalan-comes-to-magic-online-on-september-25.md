@@ -112,7 +112,7 @@ This is a lot of fun stuff we’ve got coming up, and I hope you’re looking fo
 
 # New Redemption Schedule
 
-As mentioned in Chris Kiritz’s Moving Forward [article](/en/articles/feature/2017/09-07-magic-online-moving-forward), we’re trying to have as few downtimes as possible. A consequence of this has been an inconsistent redemption processing schedule. With our deployment today, we’ve added our ability to process redemptions without bringing the *Magic Online* system down! This lets us get back to a regular redemption cadence.
+As mentioned in Chris Kiritz’s Moving Forward [article](/en/articles/magiconline/2017/09-07-magic-online-moving-forward), we’re trying to have as few downtimes as possible. A consequence of this has been an inconsistent redemption processing schedule. With our deployment today, we’ve added our ability to process redemptions without bringing the *Magic Online* system down! This lets us get back to a regular redemption cadence.
 
 Starting tomorrow, *Magic Online* will process redemptions every Thursday morning between 2 a.m. and 3 a.m. Pacific (this will be in addition to any redemptions processed during today’s downtime). If you want to redeem a set, make sure to purchase the appropriate redemption object from the *Magic Online* store before this time. Also, to ensure your redemption order is processed, make sure each card in any sets you are trying to redeem is in your account, isn’t being used in league or tournament, and isn’t involved in an active trade when processing starts, or that entire redemption order will fail to process.
 

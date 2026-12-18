@@ -105,7 +105,7 @@ render_recovery:
   - Thrun, the Last Troll
   occurrences: 46
 ---
-Each month in 2012 features a [**Magic Online** Championship Series event](/en/articles/feature/2011/12-20-2012-magic-online-championship-series) (MOCS for short), with the winners of each qualifying for a tournament with $100,000 at stake. The most recent MOCS event happened last weekend, with more than 500 players fighting for first.
+Each month in 2012 features a [**Magic Online** Championship Series event](/en/articles/magiconline/2011/12-20-2012-magic-online-championship-series) (MOCS for short), with the winners of each qualifying for a tournament with $100,000 at stake. The most recent MOCS event happened last weekend, with more than 500 players fighting for first.
 
 The format? Modern, the same exciting new format simultaneously being used in PTQs worldwide. The end result? Botakov's Project Melira deck sitting on top of them all!
 
