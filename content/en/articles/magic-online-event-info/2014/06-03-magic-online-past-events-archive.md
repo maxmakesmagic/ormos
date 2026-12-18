@@ -170,7 +170,7 @@ render_recovery: []
 
 ### *Journey into Nyx*
 
-*   [*Magic Online* *Journey into Nyx* Championships Winners](/en/articles/mtgo-articles/2014/06-17-magic-online-journey-into-nyx-championship-winners)
+*   [*Magic Online* *Journey into Nyx* Championships Winners](/en/articles/magiconline/2014/06-17-magic-online-journey-into-nyx-championship-winners)
 
 ### *Born of the Gods*
 

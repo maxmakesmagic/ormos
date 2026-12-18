@@ -51,6 +51,14 @@ const controls = {
   "#search-status": status,
   "#search-results": results,
 };
+const column = Object.assign(new Element("select"), {
+  name: "column",
+  parentElement: {},
+  options: [{ value: "" }, { value: "magiconline", dataset: { scopes: "text titles" } }],
+});
+controls["#search-filters"] = Object.assign(new Element("div"), {
+  querySelectorAll: () => [column],
+});
 const byTerm = new Map();
 const sortKeys = {};
 const timeouts = new Set();
@@ -63,6 +71,7 @@ const browser = {
   window: new Element("window"),
   location: new URL("https://archive.ormos.uk/en/search/"),
   URL,
+  URLSearchParams,
   setTimeout: (callback) => {
     timeouts.add(callback);
     return callback;
@@ -140,6 +149,21 @@ def _run_search(script: str, *arguments: str) -> None:
         check=False,
     )
     assert process.returncode == 0, process.stderr or process.stdout
+
+
+def test_saved_mtgo_search_keeps_its_column_filter() -> None:
+    """Restore the merged column for a bookmark that uses its old name."""
+    _run_search(
+        """
+scope.options = sort.options = [];
+browser.location.search = "?column=mtgo-articles";
+browser.window.listeners.pageshow();
+assert.equal(column.value, "magiconline");
+browser.location.search = "?column=unknown";
+browser.window.listeners.popstate();
+assert.equal(column.value, "");
+"""
+    )
 
 
 def test_pagination_loads_available_rows_and_retries_rejections() -> None:

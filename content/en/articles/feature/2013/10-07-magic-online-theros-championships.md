@@ -85,7 +85,7 @@ In this article:
 
 ## What's New for Championships
 
-As we mentioned in the [*Theros* Prerelease and Release Events article](/en/articles/mtgo-articles/2013/09-16-magic-online-theros-prerelease-and-release-events), we're scheduling championships at the end of new card-set cycles. Now, players will have time to learn the new cards, try out synergies, and refine their favorite strategies throughout the cycle, and then put all of that knowledge to the test during the championship events!
+As we mentioned in the [*Theros* Prerelease and Release Events article](/en/articles/magiconline/2013/09-16-magic-online-theros-prerelease-and-release-events), we're scheduling championships at the end of new card-set cycles. Now, players will have time to learn the new cards, try out synergies, and refine their favorite strategies throughout the cycle, and then put all of that knowledge to the test during the championship events!
 
 Prize awards have expanded so more players can win booster packs. We've pushed the threshold for those who win packs from 64th place all the way down to 128th place, awarding a total of 1,000 booster packs in each championship event. Top 8 finishers will receive booster packs in addition to complete set prizes! Plus, Top 8 finishers in the championship events will now receive enough Qualifier Points to qualify for **Magic Online** Championship Series preliminary events.
 
