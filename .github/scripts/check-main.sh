@@ -7,7 +7,15 @@ if [[ ${GITHUB_REF:?} != refs/heads/main ]]; then
 fi
 
 current_sha=$(gh api "repos/${GITHUB_REPOSITORY:?}/git/ref/heads/main" --jq .object.sha)
-if [[ ${GITHUB_SHA:?} != "$current_sha" ]]; then
-    printf 'Main now points to %s. This build is for %s.\n' "$current_sha" "$GITHUB_SHA" >&2
+if [[ ! $current_sha =~ ^[0-9a-f]{40}$ ]]; then
+    printf 'GitHub did not return a valid commit SHA for main.\n' >&2
     exit 1
+fi
+
+if [[ ${GITHUB_SHA:?} == "$current_sha" ]]; then
+    echo 'current=true' >> "$GITHUB_OUTPUT"
+else
+    echo 'current=false' >> "$GITHUB_OUTPUT"
+    printf 'Skipped deployment of `%s` because `main` now points to `%s`.\n' \
+        "$GITHUB_SHA" "$current_sha" | tee -a "$GITHUB_STEP_SUMMARY"
 fi

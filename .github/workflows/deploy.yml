@@ -47,13 +47,14 @@ jobs:
         if: ${{ env.DEPLOY_ARCHIVE == 'true' }}
         uses: ./.github/actions/build-site
       - name: Check current main commit
+        id: check_main
         if: ${{ env.DEPLOY_ARCHIVE == 'true' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash .github/scripts/check-main.sh
       - name: Apply site plan
         id: deploy
-        if: ${{ env.DEPLOY_ARCHIVE == 'true' }}
+        if: ${{ env.DEPLOY_ARCHIVE == 'true' && steps.check_main.outputs.current == 'true' }}
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_DEPLOY_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_DEPLOY_SECRET_ACCESS_KEY }}
