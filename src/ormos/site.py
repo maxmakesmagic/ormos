@@ -3,7 +3,7 @@
 import json
 import re
 from collections import defaultdict
-from collections.abc import Iterable, Mapping, Sequence
+from collections.abc import Mapping, Sequence
 from dataclasses import asdict, dataclass
 from dataclasses import field as dataclass_field
 from datetime import date
@@ -568,10 +568,9 @@ class Site:
         flash: FlashLibrary | None = None,
         podcasts: PodcastLibrary | None = None,
         *,
-        media_records: Sequence[MediaSearchRecord] = (),
         minisites: Sequence[tuple[str, str]] = (),
     ) -> None:
-        """Write the home page, archive directories, and search pages."""
+        """Write the home page and archive directories."""
         videos = library.videos
         columns = defaultdict(list)
         years = defaultdict(list)
@@ -645,7 +644,6 @@ class Site:
         self.random_article_page(
             [article.id for article in articles if article.path in listed_paths]
         )
-        self.search_navigation(records, media_records)
 
     def random_article_page(self, article_ids: list[str]) -> None:
         """Group permanent IDs by first character so a click needs only one file."""
@@ -669,9 +667,17 @@ class Site:
         )
 
     def search_navigation(
-        self, records: Iterable[Document], media_records: Sequence[MediaSearchRecord]
+        self, media_records: Sequence[MediaSearchRecord] = ()
     ) -> None:
-        """Write localized search pages with filter options for each scope."""
+        """Write localized search filters after the archive redirects are available."""
+        aliases: defaultdict[tuple[str, str], list[str]] = defaultdict(list)
+        directories = {"/authors": "author", "/columns": "column"}
+        for redirect in self.redirects.values():
+            directory, _, old = redirect.path.rpartition("/")
+            target, _, current = redirect.target.rpartition("/")
+            if directory in directories and directory == target:
+                aliases[directories[directory], current].append(old)
+
         options: defaultdict[str, dict[tuple[str, str], tuple[str, set[str]]]]
         options = defaultdict(dict)
 
@@ -685,7 +691,7 @@ class Site:
                     )
                     available.update(scopes)
 
-        for document in records:
+        for document in sorted(self.entries.values(), key=lambda entry: entry.path):
             scopes = (
                 ("text", "article", "titles")
                 if document.kind == "article"
@@ -712,7 +718,7 @@ class Site:
                 ("event", "Video event"),
             ):
                 choices = [
-                    (value, text, " ".join(sorted(scopes)))
+                    (value, text, " ".join(sorted(scopes)), aliases.get((field, value)))
                     for (field, value), (text, scopes) in options[language].items()
                     if field == name
                 ]

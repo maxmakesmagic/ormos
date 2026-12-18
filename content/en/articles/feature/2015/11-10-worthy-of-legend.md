@@ -8,8 +8,9 @@ published: '2015-11-10'
 column_slug: feature
 column: Feature
 authors:
-- slug: alli-medwin-da9174fd
-  name: Alli Medwin
+- slug: alli-steele-7c90cb62
+  name: Alli Steele
+  byline: Alli Medwin
 detected_lang: en
 metadata_evidence:
   title:

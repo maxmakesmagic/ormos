@@ -7,7 +7,10 @@ title: 'R&D Feature: Thought Courier'
 published: '2014-07-23'
 column_slug: magiconline
 column: Magic Online
-authors: []
+authors:
+- slug: alli-steele-7c90cb62
+  name: Alli Steele
+  byline: Allison Medwin
 detected_lang: en
 metadata_evidence:
   title:

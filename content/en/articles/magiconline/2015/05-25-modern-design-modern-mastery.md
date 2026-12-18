@@ -8,8 +8,9 @@ published: '2015-05-25'
 column_slug: magiconline
 column: Magic Online
 authors:
-- slug: alli-medwin-da9174fd
-  name: Alli Medwin
+- slug: alli-steele-7c90cb62
+  name: Alli Steele
+  byline: Alli Medwin
 detected_lang: en
 metadata_evidence:
   title:

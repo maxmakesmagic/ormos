@@ -36,8 +36,8 @@
   <label for="search-{{ name }}">{{ label }}
     <select id="search-{{ name }}" name="{{ name }}">
       <option value="">All</option>
-      {% for value, text, scopes in options -%}
-      <option value="{{ value }}" data-scopes="{{ scopes }}">{{ text }}</option>
+      {% for value, text, scopes, aliases in options -%}
+      <option value="{{ value }}" data-scopes="{{ scopes }}"{% if aliases %} data-aliases="{{ aliases|sort|join(' ') }}"{% endif %}>{{ text }}</option>
       {% endfor -%}
     </select>
   </label>

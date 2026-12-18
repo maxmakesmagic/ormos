@@ -54,10 +54,21 @@ const controls = {
 const column = Object.assign(new Element("select"), {
   name: "column",
   parentElement: {},
-  options: [{ value: "" }, { value: "magiconline", dataset: { scopes: "text titles" } }],
+  options: [
+    { value: "", dataset: {} },
+    { value: "magiconline", dataset: { scopes: "text titles", aliases: "mtgo-articles" } },
+  ],
+});
+const author = Object.assign(new Element("select"), {
+  name: "author",
+  parentElement: {},
+  options: [
+    { value: "", dataset: {} },
+    { value: "writer", dataset: { scopes: "text titles", aliases: "old-name older-name" } },
+  ],
 });
 controls["#search-filters"] = Object.assign(new Element("div"), {
-  querySelectorAll: () => [column],
+  querySelectorAll: () => [column, author],
 });
 const byTerm = new Map();
 const sortKeys = {};
@@ -151,17 +162,23 @@ def _run_search(script: str, *arguments: str) -> None:
     assert process.returncode == 0, process.stderr or process.stdout
 
 
-def test_saved_mtgo_search_keeps_its_column_filter() -> None:
-    """Restore the merged column for a bookmark that uses its old name."""
+def test_saved_search_uses_filter_aliases() -> None:
+    """Restore renamed authors and columns without matching partial names."""
     _run_search(
         """
 scope.options = sort.options = [];
-browser.location.search = "?column=mtgo-articles";
+browser.location.search = "?column=mtgo-articles&author=older-name";
 browser.window.listeners.pageshow();
 assert.equal(column.value, "magiconline");
-browser.location.search = "?column=unknown";
+assert.equal(author.value, "writer");
+browser.location.search = "?column=magiconline&author=old-name";
+browser.window.listeners.popstate();
+assert.equal(column.value, "magiconline");
+assert.equal(author.value, "writer");
+browser.location.search = "?column=unknown&author=name";
 browser.window.listeners.popstate();
 assert.equal(column.value, "");
+assert.equal(author.value, "");
 """
     )
 
