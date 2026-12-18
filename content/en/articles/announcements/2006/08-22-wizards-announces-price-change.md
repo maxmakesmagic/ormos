@@ -2,11 +2,11 @@
 id: zqwfm7ad
 kind: article
 lang: en
-path: /en/articles/announcement/2006/08-22-wizards-announces-price-change
+path: /en/articles/announcements/2006/08-22-wizards-announces-price-change
 title: Wizards Announces Price Change
 published: '2006-08-22'
-column_slug: announcement
-column: Announcement
+column_slug: announcements
+column: Announcements
 authors: []
 detected_lang: en
 unresolved_authors:

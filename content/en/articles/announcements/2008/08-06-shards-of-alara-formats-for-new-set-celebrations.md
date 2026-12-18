@@ -2,11 +2,11 @@
 id: a8gkhy47
 kind: article
 lang: en
-path: /en/articles/announcement/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
+path: /en/articles/announcements/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
 title: Shards of Alara Formats for New Set Celebrations
 published: '2008-08-06'
-column_slug: announcement
-column: Announcement
+column_slug: announcements
+column: Announcements
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast

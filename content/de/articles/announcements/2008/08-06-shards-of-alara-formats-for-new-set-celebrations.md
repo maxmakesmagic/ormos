@@ -2,11 +2,11 @@
 id: bg1ez7qf
 kind: article
 lang: de
-path: /de/articles/announcement/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
+path: /de/articles/announcements/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
 title: Fragmente von Alara-Formate für die Pre-Release-Veranstaltungen
 published: '2008-08-06'
-column_slug: announcement
-column: Announcement
+column_slug: announcements
+column: Announcements
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast

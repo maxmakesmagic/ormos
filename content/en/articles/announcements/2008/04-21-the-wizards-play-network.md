@@ -2,11 +2,11 @@
 id: nsb3nv9a
 kind: article
 lang: en
-path: /en/articles/announcement/2008/04-21-the-wizards-play-network
+path: /en/articles/announcements/2008/04-21-the-wizards-play-network
 title: The Wizards Play Network
 published: '2008-04-21'
-column_slug: announcement
-column: "Announcement"
+column_slug: announcements
+column: Announcements
 authors:
 - slug: magicthegathering-com-staff-e1e04d6d
   name: magicthegathering.com Staff
