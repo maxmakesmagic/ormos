@@ -2,11 +2,11 @@
 id: 1fj0qz25
 kind: article
 lang: en
-path: /en/articles/adeptkhurr/2003/06-22-a-scourge-is-upon-us
+path: /en/articles/adeptarticles/2003/06-22-a-scourge-is-upon-us
 title: A Scourge Is Upon Us!
 published: '2003-06-22'
-column_slug: adeptkhurr
-column: "Adept Khurr"
+column_slug: adeptarticles
+column: "Adept Articles"
 authors:
 - slug: adeptkhurr
   name: Adept Khurr

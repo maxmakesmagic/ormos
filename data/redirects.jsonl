@@ -13000,7 +13000,7 @@
 {"path": "/id/1fhghwhr", "target": "/en/events/2015/gppit15/round-2-results", "kind": "permanent-id"}
 {"path": "/id/1fhhdzj4", "target": "/en/articles/uncategorised/2012/10-30-dailymtg-com-podcast-3", "kind": "permanent-id"}
 {"path": "/id/1fhy4g4j", "target": "/en/articles/magic-online-results/2011/09-15-standard-daily-283000311", "kind": "permanent-id"}
-{"path": "/id/1fj0qz25", "target": "/en/articles/adeptkhurr/2003/06-22-a-scourge-is-upon-us", "kind": "permanent-id"}
+{"path": "/id/1fj0qz25", "target": "/en/articles/adeptarticles/2003/06-22-a-scourge-is-upon-us", "kind": "permanent-id"}
 {"path": "/id/1fj7f8pt", "target": "/dan/events/2016/pauper-constructed-league-2016-06-17/pauper-constructed-league", "kind": "permanent-id"}
 {"path": "/id/1fjarqxh", "target": "/en/articles/event-coverage/2007/07-27-round-1-already-champions", "kind": "permanent-id"}
 {"path": "/id/1fjk6pj2", "target": "/en/articles/feature/2009/11-02-garruk-vs-liliana-theme-decks", "kind": "permanent-id"}
@@ -97717,7 +97717,7 @@
 {"path": "/id/h8v09dck", "target": "/en/events/2014/gpvan14/grand-prix-vancouver-2014-round-14-results", "kind": "permanent-id"}
 {"path": "/id/h8v16f0t", "target": "/en/articles/feature/2010/04-12-talking-of-gods-and-monsters-a-prerelease-primer", "kind": "permanent-id"}
 {"path": "/id/h8v1pf7m", "target": "/en/articles/feature/2013/11-23-grand-prix-kyoto-2013-splitting-it-all-up", "kind": "permanent-id"}
-{"path": "/id/h8v9rhva", "target": "/en/articles/adeptkhurr/2003/05-14-the-silver-lining", "kind": "permanent-id"}
+{"path": "/id/h8v9rhva", "target": "/en/articles/adeptarticles/2003/05-14-the-silver-lining", "kind": "permanent-id"}
 {"path": "/id/h8vdcdnr", "target": "/tgl/articles/event-coverage/2013/12-21-grand-prix-shizuoka-2013-blue-round-9-standings", "kind": "permanent-id"}
 {"path": "/id/h8vfp1hf", "target": "/nl/events/2015/gpwis15/round-10-standings", "kind": "permanent-id"}
 {"path": "/id/h8vj3nah", "target": "/en/articles/daily-magic-update/2016/08-01-the-august-1-2016-update", "kind": "permanent-id"}
@@ -129718,7 +129718,7 @@
 {"path": "/id/q6b8zt2c", "target": "/en/articles/magic-online-results/2012/02-12-standard-daily-340058412", "kind": "permanent-id"}
 {"path": "/id/q6bazv8t", "target": "/en/events/2020/gpnj17-2/round-5-standings", "kind": "permanent-id"}
 {"path": "/id/q6bdcx98", "target": "/en/articles/event-coverage/2010/10-11-final-standings-for-grand-prix-sydney-2010", "kind": "permanent-id"}
-{"path": "/id/q6bwnpkg", "target": "/en/articles/adepts/2003/06-04-sleight-of-hand", "kind": "permanent-id"}
+{"path": "/id/q6bwnpkg", "target": "/en/articles/adeptarticles/2003/06-04-sleight-of-hand", "kind": "permanent-id"}
 {"path": "/id/q6by0jpk", "target": "/en/articles/event-coverage/2005/07-08-draft-perspective-sam-gomersall", "kind": "permanent-id"}
 {"path": "/id/q6c1q4rb", "target": "/en/articles/daily-deck/2014/02-25-ask-wizards", "kind": "permanent-id"}
 {"path": "/id/q6cg3kyf", "target": "/en/events/2010/gpnas10/blue-bracket-round-9-results", "kind": "permanent-id"}
@@ -182269,12 +182269,12 @@
 {"path": "/en/articles/uncategorised/2003/04-23-magic-online-safety-tips", "target": "/en/articles/customerservice/2003/04-23-magic-online-safety-tips", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2003/04-28-worlds-qualifier-recap", "target": "/en/articles/tournaments/2003/04-28-worlds-qualifier-recap", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2003/05-07-mystake-free-magic", "target": "/en/articles/adeptarticles/2003/05-07-mystake-free-magic", "kind": "path-history"}
-{"path": "/en/articles/uncategorised/2003/05-14-the-silver-lining", "target": "/en/articles/adeptkhurr/2003/05-14-the-silver-lining", "kind": "path-history"}
+{"path": "/en/articles/uncategorised/2003/05-14-the-silver-lining", "target": "/en/articles/adeptarticles/2003/05-14-the-silver-lining", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2003/05-24-there-and-back-again", "target": "/en/articles/conventions/2003/05-24-there-and-back-again", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2003/05-27-scourge-online-release", "target": "/en/articles/scourge/2003/05-27-scourge-online-release", "kind": "path-history"}
-{"path": "/en/articles/uncategorised/2003/06-04-sleight-of-hand", "target": "/en/articles/adepts/2003/06-04-sleight-of-hand", "kind": "path-history"}
+{"path": "/en/articles/uncategorised/2003/06-04-sleight-of-hand", "target": "/en/articles/adeptarticles/2003/06-04-sleight-of-hand", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2003/06-14-magicthegathering-combos", "target": "/en/articles/magicthegathering-combos/2003/06-14-magicthegathering-combos", "kind": "path-history"}
-{"path": "/en/articles/uncategorised/2003/06-22-a-scourge-is-upon-us", "target": "/en/articles/adeptkhurr/2003/06-22-a-scourge-is-upon-us", "kind": "path-history"}
+{"path": "/en/articles/uncategorised/2003/06-22-a-scourge-is-upon-us", "target": "/en/articles/adeptarticles/2003/06-22-a-scourge-is-upon-us", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2003/07-10-magic-online-world-tour-part-one", "target": "/en/articles/eventreports/2003/07-10-magic-online-world-tour-part-one", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2003/07-11-anniversary-events-and-magic-online", "target": "/en/articles/magic10/2003/07-11-anniversary-events-and-magic-online", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2003/07-23-magicthegathering-combos", "target": "/en/articles/magicthegathering-combos/2003/07-23-magicthegathering-combos", "kind": "path-history"}
@@ -199925,3 +199925,10 @@
 {"path": "/ja/articles/announcement/2008/08-06-shards-of-alara-formats-for-new-set-celebrations", "target": "/ja/articles/announcements/2008/08-06-shards-of-alara-formats-for-new-set-celebrations", "kind": "path-history"}
 {"path": "/pt/articles/announcement", "target": "/pt/articles/announcements", "kind": "path-history"}
 {"path": "/pt/articles/announcement/2008/08-06-shards-of-alara-formats-for-new-set-celebrations", "target": "/pt/articles/announcements/2008/08-06-shards-of-alara-formats-for-new-set-celebrations", "kind": "path-history"}
+{"path": "/columns/adeptkhurr", "target": "/columns/adeptarticles", "kind": "path-history"}
+{"path": "/columns/adepts", "target": "/columns/adeptarticles", "kind": "path-history"}
+{"path": "/en/articles/adeptkhurr", "target": "/en/articles/adeptarticles", "kind": "path-history"}
+{"path": "/en/articles/adeptkhurr/2003/05-14-the-silver-lining", "target": "/en/articles/adeptarticles/2003/05-14-the-silver-lining", "kind": "path-history"}
+{"path": "/en/articles/adeptkhurr/2003/06-22-a-scourge-is-upon-us", "target": "/en/articles/adeptarticles/2003/06-22-a-scourge-is-upon-us", "kind": "path-history"}
+{"path": "/en/articles/adepts", "target": "/en/articles/adeptarticles", "kind": "path-history"}
+{"path": "/en/articles/adepts/2003/06-04-sleight-of-hand", "target": "/en/articles/adeptarticles/2003/06-04-sleight-of-hand", "kind": "path-history"}

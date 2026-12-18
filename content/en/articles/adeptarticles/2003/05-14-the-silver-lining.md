@@ -2,11 +2,11 @@
 id: h8v9rhva
 kind: article
 lang: en
-path: /en/articles/adeptkhurr/2003/05-14-the-silver-lining
+path: /en/articles/adeptarticles/2003/05-14-the-silver-lining
 title: The Silver Lining
 published: '2003-05-14'
-column_slug: adeptkhurr
-column: "Adept Khurr"
+column_slug: adeptarticles
+column: "Adept Articles"
 authors:
 - slug: adeptkhurr
   name: Adept Khurr
