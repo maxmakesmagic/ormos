@@ -23,6 +23,29 @@ def test_card_frame_keeps_the_original_link_and_caption() -> None:
     assert "onclick" not in html
 
 
+def test_picture_puzzle_keeps_both_images_and_the_answer_link() -> None:
+    """Leave the puzzle closed until the reader opens it."""
+    html = render_body(
+        dedent("""\
+        <details class="picture-puzzle" open>
+        <summary onclick="discard()">
+        <span><img src="/clue.jpg" alt="Clue"><em>Click to see the answer</em></span>
+        <span><img src="/answer.jpg" alt="Answer"><em>Show the clue again</em></span>
+        </summary>
+
+        [Card name](/card)
+
+        </details>
+        """)
+    )
+
+    assert '<details class="picture-puzzle">' in html
+    assert "<summary>" in html
+    assert html.count("<span><img ") == 2
+    assert '<p><a href="/card">Card name</a></p>' in html
+    assert "onclick" not in html
+
+
 def test_page_template_renders_shared_metadata() -> None:
     """Render the canonical link, page title, and common layout."""
     page = render_page("page.html", "Example", "/example")
