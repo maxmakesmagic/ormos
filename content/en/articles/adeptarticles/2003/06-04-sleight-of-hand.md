@@ -2,11 +2,11 @@
 id: q6bwnpkg
 kind: article
 lang: en
-path: /en/articles/adepts/2003/06-04-sleight-of-hand
+path: /en/articles/adeptarticles/2003/06-04-sleight-of-hand
 title: Sleight Of Hand
 published: '2003-06-04'
-column_slug: adepts
-column: "Adepts"
+column_slug: adeptarticles
+column: "Adept Articles"
 authors:
 - slug: adeptkhurr
   name: Adept Khurr
