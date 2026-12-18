@@ -64,7 +64,7 @@ render_recovery: []
 ---
 * * *
 
-Este es verdaderamente un año de cambios para **Magic: The Gathering**. Siguiendo el [anuncio de junio](/en/articles/feature/2008/06-02-changes-as-of-shards-of-alara) sobre los cambios en el juego de cartas intercambiables **Magic** y su línea de publicaciones y el comienzo de la [Wizards Play Network](/en/articles/announcement/2008/04-21-the-wizards-play-network), les presentamos el nuevo plan para los torneos presentación que comienza con *Fragmentos de Alara*, la colección que se lanzará el 3 de octubre de 2008.
+Este es verdaderamente un año de cambios para **Magic: The Gathering**. Siguiendo el [anuncio de junio](/en/articles/feature/2008/06-02-changes-as-of-shards-of-alara) sobre los cambios en el juego de cartas intercambiables **Magic** y su línea de publicaciones y el comienzo de la [Wizards Play Network](/en/articles/announcements/2008/04-21-the-wizards-play-network), les presentamos el nuevo plan para los torneos presentación que comienza con *Fragmentos de Alara*, la colección que se lanzará el 3 de octubre de 2008.
 
 Cambiaremos las fechas de los torneos presentación y aumentaremos significativamente la cantidad de lugares donde se organizarán los torneos presentación en varios países.
 

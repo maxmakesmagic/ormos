@@ -2,11 +2,11 @@
 id: 84yz9248
 kind: article
 lang: en
-path: /en/articles/announcement/2007/06-01-june-1-2007-dci-banned-and-restricted-list-announcement-magic-the-gathering
+path: /en/articles/announcements/2007/06-01-june-1-2007-dci-banned-and-restricted-list-announcement-magic-the-gathering
 title: 'June 1, 2007 DCI Banned and Restricted List Announcement -- Magic: The Gathering'
 published: '2007-06-01'
-column_slug: announcement
-column: "Announcement"
+column_slug: announcements
+column: Announcements
 authors: []
 detected_lang: en
 unresolved_authors:

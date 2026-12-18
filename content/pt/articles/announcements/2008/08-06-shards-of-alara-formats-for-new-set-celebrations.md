@@ -2,11 +2,11 @@
 id: mek4c68v
 kind: article
 lang: pt
-path: /pt/articles/announcement/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
+path: /pt/articles/announcements/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
 title: Formatos de Fragmentos de Alara para as festividades da nova coleção
 published: '2008-08-06'
-column_slug: announcement
-column: Announcement
+column_slug: announcements
+column: Announcements
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast

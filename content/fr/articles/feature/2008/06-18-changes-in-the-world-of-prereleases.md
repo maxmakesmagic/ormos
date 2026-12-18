@@ -64,7 +64,7 @@ render_recovery: []
 ---
 * * *
 
-C'est vraiment l'année des changements pour **Magic: The Gathering**. Suite à l'annonce [début juin](/en/articles/feature/2008/06-02-changes-as-of-shards-of-alara) des modifications apportées au JCC et à ses publications et de la première ébauche du [Wizards Play Network](/en/articles/announcement/2008/04-21-the-wizards-play-network), nous vous présentons le nouveau plan des tournois avant-premières à partir de l'extension *Les éclats d'Alara*, qui sera publiée le 3 octobre 2008.
+C'est vraiment l'année des changements pour **Magic: The Gathering**. Suite à l'annonce [début juin](/en/articles/feature/2008/06-02-changes-as-of-shards-of-alara) des modifications apportées au JCC et à ses publications et de la première ébauche du [Wizards Play Network](/en/articles/announcements/2008/04-21-the-wizards-play-network), nous vous présentons le nouveau plan des tournois avant-premières à partir de l'extension *Les éclats d'Alara*, qui sera publiée le 3 octobre 2008.
 
 Nous modifions les dates des tournois avant-premières et dans un certain nombre de pays, nous augmentons considérablement le nombre de lieux dans lesquels les avant-premières seront organisées.
 

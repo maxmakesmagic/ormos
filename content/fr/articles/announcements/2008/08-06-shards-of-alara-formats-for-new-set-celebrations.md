@@ -2,11 +2,11 @@
 id: f9efjfb1
 kind: article
 lang: fr
-path: /fr/articles/announcement/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
+path: /fr/articles/announcements/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
 title: Formats Les éclats d'Alara pour célébrer la nouvelle extension
 published: '2008-08-06'
-column_slug: announcement
-column: Announcement
+column_slug: announcements
+column: Announcements
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast

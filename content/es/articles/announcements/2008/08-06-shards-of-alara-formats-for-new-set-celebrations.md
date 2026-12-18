@@ -2,11 +2,11 @@
 id: sn3khbdt
 kind: article
 lang: es
-path: /es/articles/announcement/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
+path: /es/articles/announcements/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
 title: Fragmentos de Alara - Formatos para las celebraciones de nuevas colecciones
 published: '2008-08-06'
-column_slug: announcement
-column: Announcement
+column_slug: announcements
+column: Announcements
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast

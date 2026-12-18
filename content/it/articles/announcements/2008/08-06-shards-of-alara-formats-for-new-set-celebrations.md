@@ -2,11 +2,11 @@
 id: knhq88rm
 kind: article
 lang: it
-path: /it/articles/announcement/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
+path: /it/articles/announcements/2008/08-06-shards-of-alara-formats-for-new-set-celebrations
 title: Formati di Frammenti di Alara per i Festeggiamenti per la Nuova Espansione
 published: '2008-08-06'
-column_slug: announcement
-column: Announcement
+column_slug: announcements
+column: Announcements
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
