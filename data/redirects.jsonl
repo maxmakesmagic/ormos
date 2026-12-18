@@ -170033,7 +170033,7 @@
 {"path": "/id/yp96jkhh", "target": "/en/articles/event-coverage/2013/06-30-grand-prix-miami-round-14-pairings", "kind": "permanent-id"}
 {"path": "/id/yp9s85jz", "target": "/en/events/2015/standard-daily-2015-08-21/standard-daily", "kind": "permanent-id"}
 {"path": "/id/yp9sy6kp", "target": "/it/events/2003/euro03/round-6-standings", "kind": "permanent-id"}
-{"path": "/id/yp9txmbv", "target": "/en/articles/crash/2003/11-26-magic-online-crash-information", "kind": "permanent-id"}
+{"path": "/id/yp9txmbv", "target": "/en/articles/magiconline/2003/11-26-magic-online-crash-information", "kind": "permanent-id"}
 {"path": "/id/ypahffp1", "target": "/en/events/2019/gphk18/round-13-results", "kind": "permanent-id"}
 {"path": "/id/ypb4rcp5", "target": "/en/articles/feature/2010/03-04-phyrexia-vs-the-coalition-theme-decks", "kind": "permanent-id"}
 {"path": "/id/ypbd33ar", "target": "/en/events/2007/valencia07ptq/pro-tourvalencia-qualifying-season-top-8-decklists-42", "kind": "permanent-id"}
@@ -182290,7 +182290,7 @@
 {"path": "/en/articles/uncategorised/2003/10-08-update-chucks-virtual-party", "target": "/en/articles/version-2-0/2003/10-08-update-chucks-virtual-party", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2003/11-06-rise-of-the-machines", "target": "/en/articles/mirrodin/2003/11-06-rise-of-the-machines", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2003/11-12-mirrodin-release-date-change", "target": "/en/articles/mirrodin/2003/11-12-mirrodin-release-date-change", "kind": "path-history"}
-{"path": "/en/articles/uncategorised/2003/11-26-magic-online-crash-information", "target": "/en/articles/crash/2003/11-26-magic-online-crash-information", "kind": "path-history"}
+{"path": "/en/articles/uncategorised/2003/11-26-magic-online-crash-information", "target": "/en/articles/magiconline/2003/11-26-magic-online-crash-information", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2003/12-03-magic-online-status-update", "target": "/en/articles/mirrodin/2003/12-03-magic-online-status-update", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2003/12-15-magic-the-gathering-online", "target": "/en/articles/policy/2003/12-15-magic-the-gathering-online", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/2003/12-22-customer-service-survey", "target": "/en/articles/surveys/2003/12-22-customer-service-survey", "kind": "path-history"}
@@ -199932,3 +199932,6 @@
 {"path": "/en/articles/adeptkhurr/2003/06-22-a-scourge-is-upon-us", "target": "/en/articles/adeptarticles/2003/06-22-a-scourge-is-upon-us", "kind": "path-history"}
 {"path": "/en/articles/adepts", "target": "/en/articles/adeptarticles", "kind": "path-history"}
 {"path": "/en/articles/adepts/2003/06-04-sleight-of-hand", "target": "/en/articles/adeptarticles/2003/06-04-sleight-of-hand", "kind": "path-history"}
+{"path": "/columns/crash", "target": "/columns/magiconline", "kind": "path-history"}
+{"path": "/en/articles/crash", "target": "/en/articles/magiconline", "kind": "path-history"}
+{"path": "/en/articles/crash/2003/11-26-magic-online-crash-information", "target": "/en/articles/magiconline/2003/11-26-magic-online-crash-information", "kind": "path-history"}

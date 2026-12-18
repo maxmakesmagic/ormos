@@ -2,11 +2,11 @@
 id: yp9txmbv
 kind: article
 lang: en
-path: /en/articles/crash/2003/11-26-magic-online-crash-information
+path: /en/articles/magiconline/2003/11-26-magic-online-crash-information
 title: Magic Online Crash Information
 published: '2003-11-26'
-column_slug: crash
-column: "Crash"
+column_slug: magiconline
+column: Magic Online
 authors:
 - slug: randybuehler
   name: Randy Buehler
