@@ -91,7 +91,7 @@ In addition to the two streamed events happening this weekend, there are a few s
 
 [NumotTheNummy on Twitch](http://www.twitch.tv/numotthenummy)
 
-Catch Kenji Egashira (aka NumottheNummy) on Twitch this Saturday morning at 8 a.m. PT/3 p.m. GMT, where he will be streaming his matches from the [*Magic Online *Vintage Masters**Championship](/en/articles/mtgo-articles/2014/07-14-vintage-championships), taking place this weekend. Kenji and many more will be competing in a large invitation-only **Vintage Masters** Sealed Event (with Top 8 Booster Draft). The winner of this event receives a non-foil *and* a foil set of **Vintage Masters**on his or her *Magic Online* account!
+Catch Kenji Egashira (aka NumottheNummy) on Twitch this Saturday morning at 8 a.m. PT/3 p.m. GMT, where he will be streaming his matches from the [*Magic Online *Vintage Masters**Championship](/en/articles/magiconline/2014/07-14-vintage-championships), taking place this weekend. Kenji and many more will be competing in a large invitation-only **Vintage Masters** Sealed Event (with Top 8 Booster Draft). The winner of this event receives a non-foil *and* a foil set of **Vintage Masters**on his or her *Magic Online* account!
 
 [Paul Cheon on Twitch](http://www.twitch.tv/haumph)
 

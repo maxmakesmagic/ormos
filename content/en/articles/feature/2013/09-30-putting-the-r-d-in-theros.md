@@ -77,8 +77,8 @@ render_recovery: []
 
 ### *Theros* Event Dates
 
-*   **[Prerelease Events](/en/articles/mtgo-articles/2013/09-16-magic-online-theros-prerelease-and-release-events):** October 4 - 7
-*   **[Release Events](/en/articles/mtgo-articles/2013/09-16-magic-online-theros-prerelease-and-release-events):** October 7 - 23
+*   **[Prerelease Events](/en/articles/magiconline/2013/09-16-magic-online-theros-prerelease-and-release-events):** October 4 - 7
+*   **[Release Events](/en/articles/magiconline/2013/09-16-magic-online-theros-prerelease-and-release-events):** October 7 - 23
 *   **[Face the Hydra Challenge:](/en/articles/feature/2013/09-23-heros-path-standard-format-and-face-the-hydra-challenge)**
 
     **Preliminaries:** October 24 - 28
@@ -181,7 +181,7 @@ There are other instances of clones gaining abilities, such as [Phantasmal Image
 
 ## Heroes and Hydras
 
-The set spec also has to cover any branded-play requests. For *Theros* , that means following the Hero's Path. The other week [I wrote about how the Hero's Path works](/en/articles/makingmagic/2013/09-23-so-you-want-to-be-a-hero) on **Magic Online** (for information on events in the **Magic Online** Hero's Path, check out the articles on [*Theros* Prerelease and Release Events](/en/articles/mtgo-articles/2013/09-16-magic-online-theros-prerelease-and-release-events) and the [Face the Hydra Challenge](/en/articles/feature/2013/09-23-heros-path-standard-format-and-face-the-hydra-challenge)). If you're familiar with the Hero's Path in face-to-face **Magic**, then you'll notice some difference with how it works on **Magic Online**. Figuring out exactly how the Hero's Path would work on **Magic Online** was a multi-discipline effort between the digital designers, the **Magic online** programmers, business, and the path's original designer, Dave Guskin.
+The set spec also has to cover any branded-play requests. For *Theros* , that means following the Hero's Path. The other week [I wrote about how the Hero's Path works](/en/articles/makingmagic/2013/09-23-so-you-want-to-be-a-hero) on **Magic Online** (for information on events in the **Magic Online** Hero's Path, check out the articles on [*Theros* Prerelease and Release Events](/en/articles/magiconline/2013/09-16-magic-online-theros-prerelease-and-release-events) and the [Face the Hydra Challenge](/en/articles/feature/2013/09-23-heros-path-standard-format-and-face-the-hydra-challenge)). If you're familiar with the Hero's Path in face-to-face **Magic**, then you'll notice some difference with how it works on **Magic Online**. Figuring out exactly how the Hero's Path would work on **Magic Online** was a multi-discipline effort between the digital designers, the **Magic online** programmers, business, and the path's original designer, Dave Guskin.
 
 ![](https://i.ormos.uk/6c/80/6c80cd9887bca11565292bcd193b9637db56901eeec92f498d46b5ef032ced43.jpg)
 

@@ -166,7 +166,7 @@ Many cards from the original block caused what we call "lock out" gameplay. Crea
 
 **What card(s) from *Tempest Remastered* are you most excited to bring to *Magic Online*?**
 
-**Ian:** As I mentioned in my [*Vintage Masters* article](/en/articles/mtgo-articles/2014/06-18-r-d-feature-the-making-of-vintage-masters)  last year, we want to continue to support Eternal formats like Legacy and Vintage on *Magic Online*. I'm really excited for cards like Wasteland, Mox Diamond, and City of Traitors become a little more accessible for fans of those formats.
+**Ian:** As I mentioned in my [*Vintage Masters* article](/en/articles/magiconline/2014/06-18-r-d-feature-the-making-of-vintage-masters)  last year, we want to continue to support Eternal formats like Legacy and Vintage on *Magic Online*. I'm really excited for cards like Wasteland, Mox Diamond, and City of Traitors become a little more accessible for fans of those formats.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland)
 

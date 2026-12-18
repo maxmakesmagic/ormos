@@ -73,7 +73,7 @@ Ahem, we don't always do reminders in Arcana, but when we do, it means we think 
 
 In his article nearly two weeks ago, executive producer for *Magic Online*, Worth Wollpert, announced the official shut off of the current *Magic Online* client on July 16, 2014. Turning off the current client means that, as of July 16 (this Wednesday!), we will remove the beta tag, and that client will become the only way to play *Magic Online*.
 
-Worth's article also covers how user feedback has, and will continue to, aid the *Magic Online* team in improving the client, as well as our plans for further advancement in the future. You can [read Worth's article](/en/articles/mtgo-articles/2014/06-27-magic-online-v3-off-date-and-new-client-update) for the full details.
+Worth's article also covers how user feedback has, and will continue to, aid the *Magic Online* team in improving the client, as well as our plans for further advancement in the future. You can [read Worth's article](/en/articles/magiconline/2014/06-27-magic-online-v3-off-date-and-new-client-update) for the full details.
 
 What does this mean for you? It means that, if you haven't already, you should:
 
