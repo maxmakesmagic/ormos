@@ -265,6 +265,7 @@ caption { font-weight: 600; text-align: start; }
 :where(th, td)[align="right"] { text-align: right; }
 :where(th, td)[align="left"] { text-align: left; }
 th { background: #f0e9dc; }
+.article-body tr:target { background: #f1e5c4; }
 
 .article-body .card-frame {
   width: max-content;

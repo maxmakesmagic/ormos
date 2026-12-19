@@ -29,6 +29,7 @@ from .search import SearchIndex
 from .search_order import write_search_order
 from .site import MINISITES_ROUTE, Site
 from .sitemap import Sitemap
+from .treasure_chests import write_table_index
 from .url_lookup import URL_LOOKUP_ROUTE, URL_LOOKUP_SCRIPT, write_url_lookup
 from .videos import VIDEO_SCRIPT, VideoLibrary
 
@@ -150,6 +151,7 @@ class ArchiveBuilder:
                 media_links,
                 card_links,
             )
+            write_table_index(site.output, site.entries.values())
             minisites = site.standalone_pages(source / "sites")
             site.navigation(
                 library,
@@ -243,6 +245,7 @@ class ArchiveBuilder:
             copyfile(ASSETS / name, destination / name)
         copytree(ASSETS / "mana", destination / "mana")
         copytree(ASSETS / "spectral", destination / "spectral")
+        copytree(ASSETS / "treasure-chests", destination / "treasure-chests")
         if flash.items:
             copyfile(ASSETS / FLASH_SCRIPT, destination / FLASH_SCRIPT)
             flash.write_assets(
