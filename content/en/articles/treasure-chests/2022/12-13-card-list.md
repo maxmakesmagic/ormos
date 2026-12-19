@@ -1,0 +1,472 @@
+---
+id: qfpn9kad
+kind: article
+lang: en
+path: /en/articles/treasure-chests/2022/12-13-card-list
+title: 'Magic Online Treasure Chests: December 13, 2022'
+column_slug: treasure-chests
+column: Treasure Chests
+published: '2022-12-13'
+metadata_evidence:
+  published:
+    rule: treasure_chest.last_updated
+  version: 2022-12-13-b5ba83b26a
+  content_sha256: b5ba83b26ade5b85f79ea337b91ae5df7ac3b3c258104f82101ff66fbb18494e
+  effective: '2022-12-14'
+  effective_printed: 12/14/2022 Following Downtime
+archive_source:
+  url: https://www.mtgo.com/news/mtgo-treasure-chest-info
+  captured_at: '2022-12-21T17:50:00Z'
+  sha256: b3dc742ff8c509176865e046b51b55971b85c564c18062d53878468515d573ab
+  wayback_url: https://web.archive.org/web/20221221175000id_/https://www.mtgo.com/news/mtgo-treasure-chest-info
+---
+<div id="chest-page">
+<p id="chest-nav"><a href="/en/articles/treasure-chests/2022/11-08-card-list">← Earlier</a> · <a href="/en/articles/treasure-chests#year-2022">All 2022 lists</a> · <a href="/en/articles/treasure-chests/2023/03-06-card-list">Later →</a></p>
+<p id="chest-meta">MTGO.com · Effective December 14, 2022 · Earliest capture here: December 21, 2022</p>
+
+<details id="capture-details"><summary>Sources and checksums (1)</summary><ul><li>2022-12-21 17:50:00 UTC · <a href="https://www.mtgo.com/news/mtgo-treasure-chest-info">Original URL</a> · <a href="https://web.archive.org/web/20221221175000id_/https://www.mtgo.com/news/mtgo-treasure-chest-info">Wayback</a><br>SHA-256: <code>b3dc742ff8c509176865e046b51b55971b85c564c18062d53878468515d573ab</code></li></ul></details>
+<div id="transcript">
+<p id="chest-sections"><a href="#b3">TREASURE CHEST CONTENTS</a> · <a href="#b13">VARIABLE PLAY POINTS</a> · <a href="#b16">TREASURE CHEST CURATED CARD LIST</a> · <a href="#b22">CURATED CARD LIST</a> · <a href="#b25">TC-ONLY CARD LIST</a> · <a href="#b28">CURATED CHANGE LIST</a> · <a href="#b32">TREASURE CHEST AVATARS</a></p>
+<p id="b0">Treasure Chests are a type of prize on Magic Online! Details about Treasure Chest contents can be found in the dropdowns below.</p>
+<p id="b1">Last Updated: 12/13/2022</p>
+<p id="b2">EFFECTIVE: 12/14/2022 Following Downtime</p>
+<h2 id="b3">TREASURE CHEST CONTENTS</h2>
+<p id="b4">The following is a breakdown of what you can expect to find in each slot of a Magic Online Treasure Chest.</p>
+<div id="b5"><table><thead>
+<tr id="b5-header"><th></th><th>CURATED LIST</th><th>MODERN RARE/MYTHIC</th><th>TC AVATARS</th><th>TC-ONLY LIST</th><th>VARIABLE PLAY POINTS</th><th>5 PLAY POINTS</th></tr></thead><tbody>
+<tr id="b5-1"><td>SLOT #1</td><td>12.5%</td><td>62.5%</td><td>--</td><td>--</td><td>25%</td><td>--</td></tr>
+<tr id="b5-2"><td>SLOT #2</td><td>--</td><td>100%</td><td>--</td><td>0%</td><td>--</td><td>--</td></tr>
+<tr id="b5-3"><td>BASE PP</td><td>--</td><td>--</td><td>--</td><td>--</td><td>--</td><td>100%</td></tr>
+<tr id="b5-4"><td>AVATAR</td><td>--</td><td>--</td><td>1%</td><td>--</td><td>--</td><td>--</td></tr></tbody></table></div>
+<p id="b6">Each Treasure Chest contains one random selection for Slot 1 and one for Slot 2. Slot 3 is a fixed 5 Play Points, and the Avatar slot appears as a bonus in one of every 100 Chests. Read the table across to identify the rate of each selection.</p>
+<p id="b7">For each category except 5 Play Points, the selection is made from the table of the same name below. The table consists of cards/digital objects with their respective Relative Drop Rates (RDR). To identify the absolute drop rate of a given item, divide that item&#x27;s drop rate by the sum of RDR in the table.</p>
+<ul>
+<li id="b8">For example, the chance that a Variable Play Point drop will provide 20 Play Points is 500 (the Relative Drop Rate of 20 Play Points) divided by 2,201 (the sum of the Relative Drop Rates for the Variable Play Point table), or approximately 22.7%.
+</li></ul>
+<p id="b9">The rarity on the card shown reflects only the original printing of the card and is not indicative of its frequency of appearance in Treasure Chests. All curated cards are non-premium.</p>
+<p id="b10">When a Modern-Era Rare or Mythic Rare drop is indicated, the specific card that appears could be from any Modern-era set. This doesn&#x27;t include sets that were never Standard-legal, such as Masters or Horizons sets. Rares and mythic rares in these sets that are banned in Modern are still included. All cards that appear in this category are non-premium.</p>
+<p id="b11">Each rare will appear twice as often as any given mythic rare, meaning that any rare has a RDR of 2 and each mythic rare has a RDR of 1.</p>
+<ul>
+<li id="b12">Rares from sets that did not contain mythic rares, as well as Time Spiral&#x27;s Timeshifted bonus sheet, still have a RDR of 2.
+</li></ul>
+<h2 id="b13">VARIABLE PLAY POINTS</h2>
+<p id="b14">The first slot in a Treasure Chest has a 25% chance of containing Play Points. If this happens, the table below is consulted to identify the number of Play Points appearing. See above for a description of Relative Drop Rates. If a Variable Play Point drop occurs, it will be combined with the base Five Play Points in Slot 3, rather than appearing separately.</p>
+<div id="b15"><table><thead>
+<tr id="b15-header"><th>Play Point Count</th><th>Relative Drop Rate</th></tr></thead><tbody>
+<tr id="b15-1"><td>10 Play Points</td><td>500</td></tr>
+<tr id="b15-2"><td>15 Play Points</td><td>500</td></tr>
+<tr id="b15-3"><td>20 Play Points</td><td>500</td></tr>
+<tr id="b15-4"><td>30 Play Points</td><td>300</td></tr>
+<tr id="b15-5"><td>40 Play Points</td><td>300</td></tr>
+<tr id="b15-6"><td>80 Play Points</td><td>50</td></tr>
+<tr id="b15-7"><td>120 Play Points</td><td>50</td></tr>
+<tr id="b15-8"><td>1000 Play Points</td><td>1</td></tr></tbody></table></div>
+<h2 id="b16">TREASURE CHEST CURATED CARD LIST</h2>
+<p id="b17">Some cards have multiple versions in the Magic Online Treasure Chest. These are listed separately with the set code for that version listed. Note that a card on the Curated sheet appearing in a specific Treasure Chest doesn&#x27;t necessarily mean it was a Curated sheet pull; many cards are on both this sheet and the Modern-Era Rare/Mythic Rare sheet.</p>
+<p id="b18">See above for a description of Relative Drop Rates.</p>
+<p id="b19">A note on set symbols:</p>
+<ul>
+<li id="b20">PRM indicates a promo that uses the Magic Online promo set symbol or an alternate treatment.
+</li>
+<li id="b21">PZ2 cards use the Magic Online Treasure Chest symbol.
+</li></ul>
+<h2 id="b22">CURATED CARD LIST</h2>
+<p id="b23">Total RDR in this list – 219</p>
+<div id="b24"><table><thead>
+<tr id="b24-header"><th>Card Name</th><th>Set Name</th><th>Slots</th></tr></thead><tbody>
+<tr id="b24-1"><td>Aether Vial</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-2"><td>Allosaurus Shepherd</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-3"><td>Ancient Copper Dragon</td><td>CLB</td><td>1</td></tr>
+<tr id="b24-4"><td>Ancient Tomb</td><td>UMA</td><td>1</td></tr>
+<tr id="b24-5"><td>Arcane Proxy</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-6"><td>Arcane Signet</td><td>DMC</td><td>1</td></tr>
+<tr id="b24-7"><td>Archmage’s Charm</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-8"><td>Archon of Cruelty</td><td>MH2</td><td>1</td></tr>
+<tr id="b24-9"><td>Awaken the Woods</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-10"><td>Battlefield Forge</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-11"><td>Bladecoil Serpent</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-12"><td>Blightstep Pathway</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-13"><td>Boseiju, Who Endures</td><td>PRM</td><td>4</td></tr>
+<tr id="b24-14"><td>Branchloft Pathway</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-15"><td>Brazen Borrower</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-16"><td>Brotherhood’s End</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-17"><td>Brushland</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-18"><td>Cabal Coffers</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-19"><td>Carpet of Flowers</td><td>UZ</td><td>1</td></tr>
+<tr id="b24-20"><td>Cavern of Souls</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-21"><td>Caves of Chaos Adventurer</td><td>CLB</td><td>2</td></tr>
+<tr id="b24-22"><td>Chalice of the Void</td><td>MRD</td><td>2</td></tr>
+<tr id="b24-23"><td>Chandra, Dressed to Kill</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-24"><td>City of Traitors</td><td>EX</td><td>1</td></tr>
+<tr id="b24-25"><td>Cityscape Leveler</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-26"><td>Court of Cunning</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-27"><td>Cultivator Colossus</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-28"><td>Currency Converter</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-29"><td>Deflecting Swat</td><td>C20</td><td>1</td></tr>
+<tr id="b24-30"><td>Diabolic Intent</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-31"><td>Dockside Extortionist</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-32"><td>Doomsday</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-33"><td>Eidolon of the Great Revel</td><td>JOU</td><td>1</td></tr>
+<tr id="b24-34"><td>Eiganjo, Seat of the Empire</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-35"><td>Emrakul, the Aeons Torn</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-36"><td>Endurance</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-37"><td>Fable of the Mirror-Breaker</td><td>PRM</td><td>4</td></tr>
+<tr id="b24-38"><td>Fierce Guardianship</td><td>C20</td><td>1</td></tr>
+<tr id="b24-39"><td>Finale of Devastation</td><td>WAR</td><td>1</td></tr>
+<tr id="b24-40"><td>Flusterstorm</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-41"><td>Force of Negation</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-42"><td>Force of Vigor</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-43"><td>Force of Will</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-44"><td>Fury</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-45"><td>Gix, Yawgmoth Praetor</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-46"><td>Goblin Guide</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-47"><td>Goliath Paladin</td><td>CLB</td><td>2</td></tr>
+<tr id="b24-48"><td>Grief</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-49"><td>Grim Hireling</td><td>AFC</td><td>1</td></tr>
+<tr id="b24-50"><td>Grist, the Hunger Tide</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-51"><td>Hall of Storm Giants</td><td>AFR</td><td>1</td></tr>
+<tr id="b24-52"><td>Hallowed Fountain</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-53"><td>Haunted Ridge</td><td>MID</td><td>2</td></tr>
+<tr id="b24-54"><td>Hengegate Pathway</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-55"><td>Herald&#x27;s Horn</td><td>PZ2</td><td>1</td></tr>
+<tr id="b24-56"><td>Hidetsugu Consumes All</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-57"><td>Hive of the Eye Tyrant</td><td>AFR</td><td>1</td></tr>
+<tr id="b24-58"><td>Hullbreacher</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-59"><td>Hydroblast</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-60"><td>In the Trenches</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-61"><td>Jeska&#x27;s Will</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-62"><td>Jeweled Lotus</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-63"><td>Kaito Shizuki</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-64"><td>Kappa Cannoneer</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-65"><td>Karn, Living Legacy</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-66"><td>Karn, the Great Creator</td><td>PRM</td><td>4</td></tr>
+<tr id="b24-67"><td>Kroxa, Titan of Death&#x27;s Hunger</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-68"><td>Lair of the Hydra</td><td>AFR</td><td>1</td></tr>
+<tr id="b24-69"><td>Ledger Shredder</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-70"><td>Leyline Binding</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-71"><td>Lightning Bolt</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-72"><td>Liliana of the Veil</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-73"><td>Loran of the Third Path</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-74"><td>Lotus Petal</td><td>TPR</td><td>2</td></tr>
+<tr id="b24-75"><td>March of Otherworldly Light</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-76"><td>Meltdown</td><td>UZ</td><td>1</td></tr>
+<tr id="b24-77"><td>Minsc &amp; Boo, Timeless Heroes</td><td>CLB</td><td>2</td></tr>
+<tr id="b24-78"><td>Misery’s Shadow</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-79"><td>Mishra’s Foundry</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-80"><td>Mishra&#x27;s Bauble</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-81"><td>Murktide Regent</td><td>MH2</td><td>2</td></tr>
+<tr id="b24-82"><td>Myrel, Shield of Argive</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-83"><td>Narset, Parter of Veils</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-84"><td>Ob Nixilis, the Adversary</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-85"><td>Omnath, Locus of Creation</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-86"><td>Opposition Agent</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-87"><td>Orvar, the All-Form</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-88"><td>Otawara, Soaring City</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-89"><td>Pegasus Guardian</td><td>CLB</td><td>1</td></tr>
+<tr id="b24-90"><td>Phyrexian Fleshgorger</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-91"><td>Portal to Phyrexia</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-92"><td>Prismatic Ending</td><td>MH2</td><td>1</td></tr>
+<tr id="b24-93"><td>Prismatic Vista</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-94"><td>Prosper, Tome-Bound</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-95"><td>Pyroblast</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-96"><td>Ragavan, Nimble Pilferer</td><td>PRM</td><td>3</td></tr>
+<tr id="b24-97"><td>Recruiter of the Guard</td><td>PZ2</td><td>1</td></tr>
+<tr id="b24-98"><td>Rejuvenating Springs</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-99"><td>Retrofitter Foundry</td><td>PZ2</td><td>1</td></tr>
+<tr id="b24-100"><td>Riverglide Pathway</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-101"><td>Rootwire Amalgam</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-102"><td>Saheeli, Filigree Master</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-103"><td>Seasoned Dungeoneer</td><td>CLB</td><td>6</td></tr>
+<tr id="b24-104"><td>Seasoned Pyromancer</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-105"><td>Serra Paragon</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-106"><td>Sevinne&#x27;s Reclamation</td><td>C19</td><td>1</td></tr>
+<tr id="b24-107"><td>Shark Typhoon</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-108"><td>Shatterskull Smashing</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-109"><td>Sheoldred, the Apocalypse</td><td>DMU</td><td>2</td></tr>
+<tr id="b24-110"><td>Snuff Out</td><td>DDD</td><td>2</td></tr>
+<tr id="b24-111"><td>Sokenzan, Crucible of Defiance</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-112"><td>Solitude</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-113"><td>Sorin the Mirthless</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-114"><td>Spectator Seating</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-115"><td>Steam Vents</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-116"><td>Subtlety</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-117"><td>Sunbaked Canyon</td><td>MH1</td><td>1</td></tr>
+<tr id="b24-118"><td>Supreme Verdict</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-119"><td>Surge Engine</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-120"><td>Surgical Extraction</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-121"><td>Swift Reconfiguration</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-122"><td>Takenuma, Abandoned Mire</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-123"><td>Teferi, Temporal Pilgrim</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-124"><td>Teferi, Time Raveler</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-125"><td>Tevesh Szat, Doom of Fools</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-126"><td>The Stone Brain</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-127"><td>The Tabernacle at Pendrell Vale</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-128"><td>The Wandering Emperor</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-129"><td>Thoughtseize</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-130"><td>Training Center</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-131"><td>Turntimber Symbiosis</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-132"><td>Underground River</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-133"><td>Underground Sea</td><td>VMA</td><td>1</td></tr>
+<tr id="b24-134"><td>Undergrowth Stadium</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-135"><td>Unlicensed Hearse</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-136"><td>Urza, Lord High Artificer</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-137"><td>Urza&#x27;s Saga</td><td>MH2</td><td>4</td></tr>
+<tr id="b24-138"><td>Vault of Champions</td><td>PRM</td><td>1</td></tr>
+<tr id="b24-139"><td>Wasteland</td><td>TE</td><td>2</td></tr>
+<tr id="b24-140"><td>White Plume Adventurer</td><td>CLB</td><td>6</td></tr>
+<tr id="b24-141"><td>Woodcaller Automaton</td><td>PRM</td><td>2</td></tr>
+<tr id="b24-142"><td>Wrenn and Six</td><td>PRM</td><td>2</td></tr></tbody></table></div><p><small><a href="#chest-page">Back to top</a></small></p>
+<h2 id="b25">TC-ONLY CARD LIST</h2>
+<p id="b26">The new TC-Only list is similar to the Curated list, except it is limited to those cards exclusively distributed via Treasure Chests – cards in this list are not available via opening booster packs from the MTGO store.</p>
+<p id="b27">For the December 2022 update, this slot has been removed. It will return the next time we feature a large group of cards unavailable in sealed product.</p>
+<h2 id="b28">CURATED CHANGE LIST</h2>
+<p id="b29">The following table reflects the changes in Relative Drop Rate since the previous Treasure Chest iteration.</p>
+<p id="b30">* indicates the previous drop rate was in the TC-Only Slot</p>
+<div id="b31"><table><thead>
+<tr id="b31-header"><th>Card Name</th><th>Set</th><th>New # Slots</th><th>Change from Previous</th></tr></thead><tbody>
+<tr id="b31-1"><td>Aerial Surveyor</td><td>NEC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-2"><td>Ajani, Sleeper Agent</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-3"><td>Akki Battle Squad</td><td>NEC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-4"><td>Ancient Copper Dragon</td><td>CLB</td><td>1*</td><td>0</td></tr>
+<tr id="b31-5"><td>Ancient Gold Dragon</td><td>CLB</td><td>0</td><td>-1</td></tr>
+<tr id="b31-6"><td>Ancient Silver Dragon</td><td>CLB</td><td>0</td><td>-1</td></tr>
+<tr id="b31-7"><td>Archivist of Oghma</td><td>CLB</td><td>0</td><td>-1</td></tr>
+<tr id="b31-8"><td>Archon of Cruelty</td><td>MH2</td><td>1</td><td>1</td></tr>
+<tr id="b31-9"><td>Artificer’s Dragon</td><td>BRO</td><td>0</td><td>-1</td></tr>
+<tr id="b31-10"><td>Artificer’s Dragon</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-11"><td>Ascendant Acolyte</td><td>NEC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-12"><td>Ashnod the Uncaring</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-13"><td>Ashnod, Flesh Mechanist</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-14"><td>Assassin&#x27;s Trophy</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-15"><td>Autonomous Assembler</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-16"><td>Avenging Hunter</td><td>CLB</td><td>0</td><td>-1</td></tr>
+<tr id="b31-17"><td>Baldur&#x27;s Gate</td><td>CLB</td><td>0</td><td>-1</td></tr>
+<tr id="b31-18"><td>Balor</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-19"><td>Beckoning Will-o&#x27;-Wisp</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-20"><td>Black Market Connections</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-21"><td>Blast Zone</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-22"><td>Blast-Furnace Hellkite</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-23"><td>Boseiju, Who Endures</td><td>PRM</td><td>4</td><td>1</td></tr>
+<tr id="b31-24"><td>Bothersome Quasit</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-25"><td>Brainstealer Dragon</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-26"><td>Carpet of Flowers</td><td>UZ</td><td>1</td><td>-1</td></tr>
+<tr id="b31-27"><td>Caves of Chaos Adventurer</td><td>CLB</td><td>2*</td><td>1</td></tr>
+<tr id="b31-28"><td>City of Brass</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-29"><td>Clay Champion</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-30"><td>Collision of Realms</td><td>NEC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-31"><td>Concord with the Kami</td><td>NEC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-32"><td>Court of Cunning</td><td>PRM</td><td>1</td><td>1</td></tr>
+<tr id="b31-33"><td>Crystal Dragon</td><td>CLB</td><td>0</td><td>-1</td></tr>
+<tr id="b31-34"><td>Currency Converter</td><td>PRM</td><td>1</td><td>-1</td></tr>
+<tr id="b31-35"><td>Death Kiss</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-36"><td>Deathbloom Ritualist</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-37"><td>Delayed Blast Fireball</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-38"><td>Den of the Bugbear</td><td>AFR</td><td>0</td><td>-2</td></tr>
+<tr id="b31-39"><td>Disciple of Caelus Nin</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-40"><td>Disciple of Caelus Nin</td><td>BRC</td><td>0</td><td>-1</td></tr>
+<tr id="b31-41"><td>Displacer Kitten</td><td>CLB</td><td>0</td><td>-1</td></tr>
+<tr id="b31-42"><td>Draconic Destiny</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-43"><td>Drafna, Founder of Lat-Nam</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-44"><td>Eldritch Pact</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-45"><td>Endurance</td><td>PRM</td><td>2</td><td>-1</td></tr>
+<tr id="b31-46"><td>Fable of the Mirror-Breaker</td><td>PRM</td><td>4</td><td>-2</td></tr>
+<tr id="b31-47"><td>Fade from History</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-48"><td>Fain, the Broker</td><td>C21</td><td>0</td><td>-2</td></tr>
+<tr id="b31-49"><td>Farid, Enterprising Salvager</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-50"><td>Fateful Handoff</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-51"><td>Fauna Shaman</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-52"><td>Feldon, Ronom Excavator</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-53"><td>Finale of Devastation</td><td>WAR</td><td>1</td><td>1</td></tr>
+<tr id="b31-54"><td>Flusterstorm</td><td>PRM</td><td>1</td><td>1</td></tr>
+<tr id="b31-55"><td>Fortified Beachhead</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-56"><td>Geology Enthusiast</td><td>BRO</td><td>0</td><td>-1</td></tr>
+<tr id="b31-57"><td>Geology Enthusiast</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-58"><td>Gix’s Command</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-59"><td>Gixian Puppeteer</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-60"><td>Glint Raker</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-61"><td>Goliath Paladin</td><td>CLB</td><td>2*</td><td>1</td></tr>
+<tr id="b31-62"><td>Graveyard Trespasser</td><td>MID</td><td>0</td><td>-2</td></tr>
+<tr id="b31-63"><td>Green Slime</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-64"><td>Guardian Naga</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-65"><td>Guildsworn Prowler</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-66"><td>Gut, True Soul Zealot</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-67"><td>Gwenna, Eyes of Gaea</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-68"><td>Hajar, Loyal Bodyguard</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-69"><td>Hall of Tagsin</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-70"><td>Harbin, Vanguard Aviator</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-71"><td>Haughty Djinn</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-72"><td>Haunted Ridge</td><td>MID</td><td>2</td><td>-1</td></tr>
+<tr id="b31-73"><td>Hexavus</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-74"><td>Hostile Negotiations</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-75"><td>Hurkyl, Master Wizard</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-76"><td>Hurkyl’s Final Meditation</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-77"><td>Hydroblast</td><td>PRM</td><td>1</td><td>-1</td></tr>
+<tr id="b31-78"><td>Imperial Seal</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-79"><td>Jaya, Fiery Negotiator</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-80"><td>Jeska&#x27;s Will</td><td>PRM</td><td>1</td><td>1</td></tr>
+<tr id="b31-81"><td>Kami of Celebration</td><td>NEC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-82"><td>Karn, the Great Creator</td><td>PRM</td><td>4</td><td>1</td></tr>
+<tr id="b31-83"><td>Karplusan Forest</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-84"><td>Katsumasa, the Animator</td><td>NEC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-85"><td>Kayla’s Command</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-86"><td>Kayla’s Music Box</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-87"><td>Kayla’s Reconstruction</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-88"><td>Keldon Flamesage</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-89"><td>Kenku Artificer</td><td>CLB</td><td>0</td><td>-1</td></tr>
+<tr id="b31-90"><td>Kolaghan&#x27;s Command</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-91"><td>Kosei, Penitent Warlord</td><td>NEC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-92"><td>Kozilek, Butcher of Truth</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-93"><td>Legion Loyalty</td><td>CLB</td><td>0</td><td>-1</td></tr>
+<tr id="b31-94"><td>Legions to Ashes</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-95"><td>Leyline Binding</td><td>PRM</td><td>2</td><td>-1</td></tr>
+<tr id="b31-96"><td>Liberator, Urza’s Battlethopter</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-97"><td>Liliana, the Last Hope</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-98"><td>Llanowar Wastes</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-99"><td>Machine God’s Effigy</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-100"><td>Mahadi, Emporium Master</td><td>CLB</td><td>0</td><td>-1</td></tr>
+<tr id="b31-101"><td>Mana Drain</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-102"><td>Mana Vault</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-103"><td>March of Progress</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-104"><td>Mechanized Warfare</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-105"><td>Meltdown</td><td>UZ</td><td>1</td><td>1</td></tr>
+<tr id="b31-106"><td>Midnight Pathlighter</td><td>AFC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-107"><td>Minsc &amp; Boo, Timeless Heroes</td><td>CLB</td><td>2*</td><td>-1</td></tr>
+<tr id="b31-108"><td>Mishra, Eminent One</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-109"><td>Mishra, Eminent One</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-110"><td>Mishra, Tamer of Mak Fawa</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-111"><td>Mishra’s Command</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-112"><td>Mishra’s Foundry (Retro)</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-113"><td>Monastery Swiftspear</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-114"><td>Multiclass Baldric</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-115"><td>Myojin of Cryptic Dreams</td><td>NEC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-116"><td>Nalia de&#x27;Arnise</td><td>CLB</td><td>0</td><td>-1</td></tr>
+<tr id="b31-117"><td>Nautiloid Ship</td><td>CLB</td><td>0</td><td>-1</td></tr>
+<tr id="b31-118"><td>Noble&#x27;s Purse</td><td>CLB</td><td>0</td><td>-1</td></tr>
+<tr id="b31-119"><td>One with the Kami</td><td>NEC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-120"><td>One with the Multiverse</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-121"><td>Opposition Agent</td><td>PRM</td><td>2</td><td>1</td></tr>
+<tr id="b31-122"><td>Orvar, the All-Form</td><td>PRM</td><td>2</td><td>2</td></tr>
+<tr id="b31-123"><td>Over the Top</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-124"><td>Painful Quandary</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-125"><td>Pegasus Guardian</td><td>CLB</td><td>1</td><td>1</td></tr>
+<tr id="b31-126"><td>Perennial Behemoth</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-127"><td>Phyrexian Altar</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-128"><td>Pithing Needle</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-129"><td>Platoon Dispenser</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-130"><td>Psionic Ritual</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-131"><td>Queen Kayla bin-Kroog</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-132"><td>Queen Kayla bin-Kroog</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-133"><td>Razorlash Transmogrant</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-134"><td>Rejuvenating Springs</td><td>PRM</td><td>1</td><td>1</td></tr>
+<tr id="b31-135"><td>Rescue Retriever</td><td>BRO</td><td>0</td><td>-1</td></tr>
+<tr id="b31-136"><td>Rescue Retriever</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-137"><td>Rootpath Purifier</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-138"><td>Rootpath Purifier</td><td>BRC</td><td>0</td><td>-1</td></tr>
+<tr id="b31-139"><td>Rundvelt Hordemaster</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-140"><td>Sanwell, Avenger Ace</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-141"><td>Sardian Avenger</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-142"><td>Sardian Avenger</td><td>BRC</td><td>0</td><td>-1</td></tr>
+<tr id="b31-143"><td>Sarevok&#x27;s Tome</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-144"><td>Sarinth Greatwurm</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-145"><td>Scavenged Brawler</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-146"><td>Scholar of New Horizons</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-147"><td>Seasoned Dungeoneer</td><td>CLB</td><td>6*</td><td>4</td></tr>
+<tr id="b31-148"><td>Sheoldred, the Apocalypse</td><td>DMU</td><td>2</td><td>2</td></tr>
+<tr id="b31-149"><td>Shivan Devastator</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-150"><td>Siege Veteran</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-151"><td>Silkguard</td><td>NEC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-152"><td>Silverback Elder</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-153"><td>Simian Simulacrum</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-154"><td>Skitterbeam Battalion</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-155"><td>Skystrike Officer</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-156"><td>Smelting Vat</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-157"><td>Smoke Spirits&#x27; Aid</td><td>NEC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-158"><td>Smothering Tithe</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-159"><td>Solemn Doomguide</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-160"><td>Soul Partition</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-161"><td>Spawning Kraken</td><td>C21</td><td>0</td><td>-2</td></tr>
+<tr id="b31-162"><td>Spectacular Showdown</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-163"><td>Spectator Seating</td><td>PRM</td><td>1</td><td>1</td></tr>
+<tr id="b31-164"><td>Spell Pierce</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-165"><td>Staff of Titania</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-166"><td>Staff of Titania</td><td>BRC</td><td>0</td><td>-1</td></tr>
+<tr id="b31-167"><td>Steel Seraph</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-168"><td>Tawnos, Solemn Survivor</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-169"><td>Tawnos, the Toymaker</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-170"><td>Teething Wurmlet</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-171"><td>Teferi&#x27;s Protection</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-172"><td>Terisian Mindbreaker</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-173"><td>Terisiare’s Devastation</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-174"><td>Terror Ballista</td><td>BRO</td><td>0</td><td>-1</td></tr>
+<tr id="b31-175"><td>Terror Ballista</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-176"><td>Tevesh Szat, Doom of Fools</td><td>PRM</td><td>1</td><td>1</td></tr>
+<tr id="b31-177"><td>The Archimandrite</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-178"><td>The Archimandrite</td><td>BRC</td><td>0</td><td>-1</td></tr>
+<tr id="b31-179"><td>The Brothers’ War</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-180"><td>The Council of Four</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-181"><td>The Meathook Massacre</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-182"><td>The Stasis Coffin</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-183"><td>The Temporal Anchor</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-184"><td>The Wandering Emperor</td><td>PRM</td><td>2</td><td>-2</td></tr>
+<tr id="b31-185"><td>Thopter Shop</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-186"><td>Thought Scour</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-187"><td>Thoughtseize</td><td>PRM</td><td>1</td><td>-1</td></tr>
+<tr id="b31-188"><td>Thran Spider</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-189"><td>Titania, Nature’s Force</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-190"><td>Titania, Nature’s Force</td><td>BRC</td><td>0</td><td>-1</td></tr>
+<tr id="b31-191"><td>Titania’s Command</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-192"><td>Tivash, Gloom Summoner</td><td>C21</td><td>0</td><td>-2</td></tr>
+<tr id="b31-193"><td>Tlincalli Hunter</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-194"><td>Tocasia, Dig Site Mentor</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-195"><td>Tocasia’s Welcome</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-196"><td>Training Center</td><td>PRM</td><td>1</td><td>1</td></tr>
+<tr id="b31-197"><td>Transmogrant’s Crown</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-198"><td>Tyrant of Kher Ridges</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-199"><td>Undercellar Myconid</td><td>CLB</td><td>0</td><td>-2</td></tr>
+<tr id="b31-200"><td>Undergrowth Stadium</td><td>PRM</td><td>1</td><td>1</td></tr>
+<tr id="b31-201"><td>Unlicensed Hearse</td><td>PRM</td><td>2</td><td>-2</td></tr>
+<tr id="b31-202"><td>Unquenchable Fury</td><td>NEC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-203"><td>Urza, Chief Artificer</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-204"><td>Urza, Chief Artificer</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-205"><td>Urza, Prince of Kroog</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-206"><td>Urza’s Command</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-207"><td>Urza’s Sylex</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-208"><td>Urza’s Workshop</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-209"><td>Urza’s Workshop</td><td>BRC</td><td>0</td><td>-1</td></tr>
+<tr id="b31-210"><td>Urza&#x27;s Saga</td><td>MH2</td><td>4</td><td>1</td></tr>
+<tr id="b31-211"><td>Vault of Champions</td><td>PRM</td><td>1</td><td>1</td></tr>
+<tr id="b31-212"><td>Venture Forth</td><td>CLB</td><td>0</td><td>-1</td></tr>
+<tr id="b31-213"><td>Vindictive Lich</td><td>C17</td><td>0</td><td>-2</td></tr>
+<tr id="b31-214"><td>Visions of Phyrexia</td><td>PRM</td><td>0</td><td>-2</td></tr>
+<tr id="b31-215"><td>Vodalian Hexcatcher</td><td>PRM</td><td>0</td><td>-1</td></tr>
+<tr id="b31-216"><td>Wand of Orcus</td><td>AFC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-217"><td>Wasteland</td><td>TE</td><td>2</td><td>1</td></tr>
+<tr id="b31-218"><td>Wedding Ring</td><td>VOC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-219"><td>White Plume Adventurer</td><td>CLB</td><td>6*</td><td>4</td></tr>
+<tr id="b31-220"><td>Wire Surgeons</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-221"><td>Wondrous Crucible</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-222"><td>Woodcaller Automaton</td><td>BRO</td><td>0</td><td>-1</td></tr>
+<tr id="b31-223"><td>Woodcaller Automaton</td><td>PRM</td><td>2*</td><td>1</td></tr>
+<tr id="b31-224"><td>Wreck Hunter</td><td>BRC</td><td>0</td><td>-2</td></tr>
+<tr id="b31-225"><td>Wrenn and Six</td><td>PRM</td><td>2</td><td>-1</td></tr></tbody></table></div><p><small><a href="#chest-page">Back to top</a></small></p>
+<h2 id="b32">TREASURE CHEST AVATARS</h2>
+<p id="b33">The following Treasure Chest avatars can currently be found in the Bonus Slot. Each avatar has a 14.29% chance to appear.</p>
+<p id="b34">The Treasure Chest avatars for The Brothers&#x27; War are:</p>
+<ul>
+<li id="b35">Ashnod, Flesh Mechanist
+</li>
+<li id="b36">Evangel of Synthesis
+</li>
+<li id="b37">Goblin Blast-Runner
+</li>
+<li id="b38">Powerstone Engineer
+</li>
+<li id="b39">Queen Kayla bin-Kroog
+</li>
+<li id="b40">Tocasia, Dig Site Mentor
+</li>
+<li id="b41">Yotian Frontliner
+</li></ul>
+</div>
+<p><a href="/en/articles/treasure-chests/2022/11-08-card-list">← Earlier</a> · <a href="/en/articles/treasure-chests#year-2022">All 2022 lists</a> · <a href="/en/articles/treasure-chests/2023/03-06-card-list">Later →</a></p>
+</div>

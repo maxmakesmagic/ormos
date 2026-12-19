@@ -222,7 +222,7 @@ Select *Modern Horizons 2* promo cards have been added to the curated list. New 
 
 The following Treasure Chest avatars have been added to the Avatar Slot:
 
-<table><tbody><tr><td>Avatar - Arcbound Mouser</td>&#10;			<td>Avatar - Knighted Myr</td>&#10;			<td>Avatar - Floodhound Treasure</td>&#10;		</tr><tr><td>Avatar - So Shiny</td>&#10;			<td>Avatar - Tizerus Charger</td>&#10;			<td>Avatar - Arcbound Whelp</td>&#10;		</tr><tr><td>Avatar - Glimmer Bairn</td>&#10;			<td>Avatar - Jade Avenger</td>&#10;			<td>Avatar - Chatterstorm</td>&#10;		</tr><tr><td> </td>&#10;			<td>Avatar - Diamond Lion</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
+<table><tbody><tr id="news-2021-06-02-b4-0"><td>Avatar - Arcbound Mouser</td>&#10;			<td>Avatar - Knighted Myr</td>&#10;			<td>Avatar - Floodhound Treasure</td>&#10;		</tr><tr id="news-2021-06-02-b4-1"><td>Avatar - So Shiny</td>&#10;			<td>Avatar - Tizerus Charger</td>&#10;			<td>Avatar - Arcbound Whelp</td>&#10;		</tr><tr id="news-2021-06-02-b4-2"><td>Avatar - Glimmer Bairn</td>&#10;			<td>Avatar - Jade Avenger</td>&#10;			<td>Avatar - Chatterstorm</td>&#10;		</tr><tr id="news-2021-06-02-b4-3"><td> </td>&#10;			<td>Avatar - Diamond Lion</td>&#10;			<td> </td>&#10;		</tr></tbody></table>
 
 *Modern Horizons 2* Booster Bundles (50 packs) and Regular and Premium sets have been added to the Curated list (note that *Modern Horizons 2* is not eligible for redemption).
 
