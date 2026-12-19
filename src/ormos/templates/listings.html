@@ -18,7 +18,7 @@
 </ol>
 {%- endmacro %}
 
-{% macro entries_table(title, records, paginated, table_column) -%}
+{% macro entries_table(title, records, paginated, table_column, year_anchors=false) -%}
 <section data-column-table>
 {%- if paginated %}<p class="sort-scope" data-sort-scope hidden>Sorting applies to the rows on this page.</p>{% endif -%}
 <div class="table-scroll" tabindex="0" role="region" aria-label="{{ title | escape_html }} articles">
@@ -33,7 +33,7 @@
 <tbody>
 {%- for entry in records -%}
   {%- set day = entry.day -%}
-  <tr><td data-sort-value="{{ day.isoformat() if day else '' }}">{{ publication_time(day) if day else "Undated" }}</td>
+  <tr{% if year_anchors and day and loop.changed(day.year) %} id="year-{{ day.year }}"{% endif %}><td data-sort-value="{{ day.isoformat() if day else '' }}">{{ publication_time(day) if day else "Undated" }}</td>
     <td>{{ link(entry.path, entry.rendered_title) }}</td>
     {%- if table_column == "column" %}
     <td{% if not entry.column_slug %} data-sort-value=""{% endif %}>{{ link("/columns/" ~ entry.column_slug, entry.column) if entry.column_slug else "—" }}</td>
