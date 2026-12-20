@@ -78,6 +78,6 @@ The curtain has closed on [Pro Tour–Berlin](/en/events/2008/ptber08/lsv-elves-
 
 But what about those elves? Luis Scott-Vargas looked like an underdog on paper in each of his Top 8 matches, but that didn't keep him from collecting the champion's trophy and giant check. Listen in to Rich Hagon's podcast recap of Berlin as he interviews Scott-Vargas just minutes after the last card had been played. Along with the winner's interview, Hagon traces the full story from Berlin across all three days.
 
-*   [Podcasting from Pro Tour–Berlin](/en/articles/podcast/2008/10-31-podcasting-from-pro-tourberlin)
+*   [Podcasting from Pro Tour–Berlin](/en/articles/podcasts/2008/10-31-podcasting-from-pro-tourberlin)
 
 And if you missed the Top 8 webcast, Evan Erwin has edited the finals down to three highlight clips that you can watch right here. If you want the full story, sit back and check out the [complete Top 8 videos](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) for as much elf-on-elf action as you can handle.

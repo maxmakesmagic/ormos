@@ -97,7 +97,7 @@ The Pro Tour’s return to Honolulu provided everything a **Magic** fan could ho
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Last Updated: Saturday, 6:08 p.m.</b>&#10;    </td>&#10;    <td>&#10;      <b>Last Updated: Saturday, 6:17 p.m.</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a href="/en/events/2009/pthon09/pro-tourhonolulu-blog-day-2">&#10;        <div>&#10;          <img src="https://i.ormos.uk/6b/9f/6b9f4cf2a687dd9c927eaa54392cb9b39cde1155d239118f74f1bf407418e836.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/podcast/2009/06-05-podcasting-from-pro-tourhonolulu">&#10;        <div>&#10;          <img src="https://i.ormos.uk/4f/d7/4fd707c88a51badd67bd5773f6ceb60ec6442bf12794d5f43eca8c98358870b8.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Last Updated: Saturday, 6:08 p.m.</b>&#10;    </td>&#10;    <td>&#10;      <b>Last Updated: Saturday, 6:17 p.m.</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a href="/en/events/2009/pthon09/pro-tourhonolulu-blog-day-2">&#10;        <div>&#10;          <img src="https://i.ormos.uk/6b/9f/6b9f4cf2a687dd9c927eaa54392cb9b39cde1155d239118f74f1bf407418e836.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/podcasts/2009/06-05-podcasting-from-pro-tourhonolulu">&#10;        <div>&#10;          <img src="https://i.ormos.uk/4f/d7/4fd707c88a51badd67bd5773f6ceb60ec6442bf12794d5f43eca8c98358870b8.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *Click on the images to navigate to the Coverage Blog and the Honolulu Podcasts.* 
 

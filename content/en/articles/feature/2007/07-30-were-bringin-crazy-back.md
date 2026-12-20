@@ -363,7 +363,7 @@ Stoopid hot. I love this! Take THAT, Kamahl's arm!
 
 ### **TERROR!**
 
-I wanted a new, horrible and sexy image that was powerful, iconic, and we could live with for a long time. Jake and I gab about this on the [Podcast](/en/articles/podcast/2007/07-21-sights-and-sounds-of-tenth).
+I wanted a new, horrible and sexy image that was powerful, iconic, and we could live with for a long time. Jake and I gab about this on the [Podcast](/en/articles/podcasts/2007/07-21-sights-and-sounds-of-tenth).
 
 > Color: Black Spell  
 >  Location: N/A  

@@ -85,7 +85,7 @@ The 2009 **Magic** Pro Tour showcased big names and big plays at [Pro Tour–Aus
 
 Rich Hagon grabbed winner Brian Kibler for an in-depth interview moments after the Dragonmaster defeated Tsuyoshi Ikeda in the final. After a four-year absence from the game, Kibler has now made back-to-back Top 8s and put his name in the discussion for next year's Hall of Fame class. You can listen to the podcast via the player to the right, or go to the Podcast page to download it.
 
-*   **[Podcast: Austin Highlights and Winner Interview](/en/articles/podcast/2009/10-16-podcasting-from-pro-touraustin)**
+*   **[Podcast: Austin Highlights and Winner Interview](/en/articles/podcasts/2009/10-16-podcasting-from-pro-touraustin)**
 
   
   

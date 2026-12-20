@@ -67,7 +67,7 @@ The 2009 **Magic** season started with a bang at [Pro Tour–Kyoto](https://web.
 
 Rich Hagon grabbed winner Gabriel Nassif for an in-depth interview moments after the legendary player defeated Luis Scott-Vargas in a final for the ages. Playing in his ninth Top 8—tied for second all time with Hall of Famer Kai Budde—Nassif captured his first individual Pro Tour victory in dramatic fashion. You can listen to the clips via the player to the right, or go to the Podcast page to download them.
 
-*   **[Podcast: Kyoto Highlights and Winner Interview](/en/articles/podcast/2009/02-27-podcasting-from-pro-tourkyoto)**
+*   **[Podcast: Kyoto Highlights and Winner Interview](/en/articles/podcasts/2009/02-27-podcasting-from-pro-tourkyoto)**
 
 ### Game 1
 
