@@ -93,7 +93,7 @@ The *Vintage Cube* is back and will run until January 16! Tabletop Studio's (R&D
 
 *"As December rolls on,* Magic Online *players know what's coming:* Vintage Cube*. If you're unfamiliar,* Vintage Cube *is one of the most powerful cubes you can play, headlined by the Power Nine and other members of the Vintage reserved list. While considering how to update the Cube for this year's December iteration, I decided that this update wasn't going to attempt any major overhauls, just include some of the most powerful cards to be printed this year. Fortunately, there were quite a few!* War of the Spark *brought powerful new planeswalkers that have made a splash even in Vintage, and* Modern Horizons *and* Throne of Eldraine *were no slouches either. Still, the core of the Cube experience remains the same: there's Tinker-fueled artifact decks, Storm combo, and blistering fast mono-red aggro to name a few. Happy cubing! Here's hoping you all get to open a Black Lotus!"*
 
-To see the full card list and most recent changes, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+To see the full card list and most recent changes, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 **Change List**
 
@@ -158,7 +158,7 @@ While we will no longer ban cards on the Monday of the announcement, the results
 
 ## Limited PTQ Saturday
 
-On Saturday, January 11, there will be a Limited PTQ at 7 a.m. PT! The set will be *Throne of Eldraine*, and the event will cost 1 Red Limited PTQ Token. You can also join with 40 of the new year's [MOCS Qualifier Points](/en/articles/uncategorised/undated/mtgo-premier-play-2020). The winner qualifies for their choice of events in Series 2 of the [2020 Players Tour](https://magic.gg/players-tour) in May.
+On Saturday, January 11, there will be a Limited PTQ at 7 a.m. PT! The set will be *Throne of Eldraine*, and the event will cost 1 Red Limited PTQ Token. You can also join with 40 of the new year's [MOCS Qualifier Points](/en/articles/magiconline/undated/mtgo-premier-play-2020). The winner qualifies for their choice of events in Series 2 of the [2020 Players Tour](https://magic.gg/players-tour) in May.
 
 Learn more about Players Tour Qualifier events [here](https://web.archive.org/web/20200107000000/https://magic.wizards.com/en/content/magic-online-players-tour-qualifiers#limitedprelims).
 
@@ -166,7 +166,7 @@ Learn more about Players Tour Qualifier events [here](https://web.archive.org/we
 
 ## Vintage & Pauper Format Championship January 11–12
 
-The final four spots at the *Magic Online* Championship will be awarded to the winners of the upcoming Format Championships! [These players](/en/articles/uncategorised/undated/mtgo-format-championship-invite-list)—top finishers from each of the five Playoffs in Modern, Legacy, Vintage, and Pauper—will compete over the first two weekends in January in 40-player tournaments. In addition to the *Magic Online* Championship invite, Format Champions will also be among the first to qualify for Series 2 of the 2020 Players Tour in May.
+The final four spots at the *Magic Online* Championship will be awarded to the winners of the upcoming Format Championships! [These players](/en/articles/magic-online-results/undated/mtgo-format-championship-invite-list)—top finishers from each of the five Playoffs in Modern, Legacy, Vintage, and Pauper—will compete over the first two weekends in January in 40-player tournaments. In addition to the *Magic Online* Championship invite, Format Champions will also be among the first to qualify for Series 2 of the 2020 Players Tour in May.
 
 We'd like to extend a warm congratulation to the winners of last week's Format Championships, our first two 2019 Format Champions:
 
@@ -181,7 +181,7 @@ Learn more about Format Championship events [here](https://web.archive.org/web/2
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 The *Magic Online* Format Challenges continue every weekend for Standard, Pioneer, Modern, Vintage, Legacy, and Pauper formats except when replaced by Showcase Challenges during scheduled Showcase Challenge dates. NOTE: Format Challenges will be run concurrently with Format Championships in January.
 

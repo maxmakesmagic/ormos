@@ -351,7 +351,7 @@ Downloading these updates can take a significant amount of time, so we recommend
 
 **Complete Your League Matches by the Morning of April 13**
 
-At 7:00 a.m. PT on April 13, Leagues currently in progress will end. Make sure you have finished your League matches by then! [New Constructed Leagues](/en/articles/uncategorised/2016/04-05-league-updates) will begin after the April 13 downtime, and you can play in a *Shadows over Innistrad* Prerelease Sealed League starting April 15!
+At 7:00 a.m. PT on April 13, Leagues currently in progress will end. Make sure you have finished your League matches by then! [New Constructed Leagues](/en/articles/magiconline/2016/04-05-league-updates) will begin after the April 13 downtime, and you can play in a *Shadows over Innistrad* Prerelease Sealed League starting April 15!
 
 [Top](#top)
 

@@ -132,15 +132,15 @@ We have a big *Magic Online* deployment coming up on Wednesday, February 18. Che
 
 **February 11-February 13**—[Season 2 *Magic Online* Championship Series Preliminaries](https://web.archive.org/web/20150210000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 
 
-**February 11-February 14**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 
+**February 11-February 14**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
 **February 13-February 16**—[Lorwyn is for Lovers](/en/articles/magiconline/2015/02-09-lorwyn-is-for-lovers)
 
 **February 14**—[Season 2 *Magic Online* Championship Series Finals](https://web.archive.org/web/20150210000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 7:00 a.m. Pacific (15:00 UTC)
 
-**February 15**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
+**February 15**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
 
-**February 11-February 14**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 
+**February 11-February 14**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
 **March 11-March 13**—[Season 3 *Magic Online* Championship Series Preliminaries](https://web.archive.org/web/20150210000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 
 

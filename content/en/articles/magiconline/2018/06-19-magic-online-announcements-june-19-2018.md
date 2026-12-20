@@ -121,7 +121,7 @@ The frequency adjustment is as follows: moving 7% from Standard-legal commons/un
 
 Drafting is already fun, but what if every pack you opened was made up entirely of superpowered cards drawn from the entire history of *Magic*? That's what you get with Vintage Cube. [Tinker](https://web.archive.org/web/20180619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker) out a [Blightsteel Colossus](https://web.archive.org/web/20180619000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus), draft the full suite of original Moxen, play a five-color storm deck—do whatever your heart desires! This cube has it all.
 
-Vintage Cube runs through July 6. To see the full card list and the most recent changes, go [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+Vintage Cube runs through July 6. To see the full card list and the most recent changes, go [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 

@@ -103,7 +103,7 @@ Check out [Chris's release article](/en/articles/magiconline/2019/05-23-state-of
 
 ## Modern & Legacy Playoff Winners
 
-Congratulations to Do0mSwitch (Modern) and MentalMisstep (Legacy), the winners of last weekend's Format Playoffs! A very special mention also to those who have qualified for Format Championships—to view the list of invites so far, click [here](/en/articles/uncategorised/undated/mtgo-format-championship-invite-list).
+Congratulations to Do0mSwitch (Modern) and MentalMisstep (Legacy), the winners of last weekend's Format Playoffs! A very special mention also to those who have qualified for Format Championships—to view the list of invites so far, click [here](/en/articles/magic-online-results/undated/mtgo-format-championship-invite-list).
 
 * * *
 

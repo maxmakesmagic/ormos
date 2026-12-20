@@ -64,4 +64,4 @@ There are some major changes coming to *Magic Online* with *Kaladesh*—lower ev
 
 *   [Wollpert on changes to *Magic Online*](/en/articles/magiconline/2016/09-29-magic-online-economy-changes)
 *   [Sharpe on *Kaladesh* events changes](/en/articles/magiconline/2016/09-29-magic-online-kaladesh-event-changes)
-*   [Announcing Treasure Chests](/en/articles/uncategorised/2016/09-29-announcing-treasure-chests)
+*   [Announcing Treasure Chests](/en/articles/magiconline/2016/09-29-announcing-treasure-chests)

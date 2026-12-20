@@ -111,7 +111,7 @@ Learn more about *Magic Online* Pro Tour Qualifiers [here](https://web.archive.o
 
 It's 2016: The Year of Modern Flashbacks! If you want to build up a collection for Modern, these Flashback Drafts add everything you draft to your collection once the event is over. Even if Modern isn't your thing, you can enjoy a leisurely Draft through the planes of the past with rotating formats each week!
 
-Triple *Magic 2013* Flashback Drafts start tomorrow and run until Wednesday, November 30 and are followed up by *Return to Ravnica* Drafts. Get the full schedule [here](/en/articles/uncategorised/undated/magic-online-limited-events#YearOfModernFlashbacks) and mark your calendar for the formats you're most excited about!
+Triple *Magic 2013* Flashback Drafts start tomorrow and run until Wednesday, November 30 and are followed up by *Return to Ravnica* Drafts. Get the full schedule [here](/en/articles/magiconline/undated/magic-online-limited-events#YearOfModernFlashbacks) and mark your calendar for the formats you're most excited about!
 
 [Top](#top)
 

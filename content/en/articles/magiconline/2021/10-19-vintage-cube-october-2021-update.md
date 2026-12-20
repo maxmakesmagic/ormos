@@ -80,7 +80,7 @@ Just in time for the spooky season, *Innistrad: Midnight Hunt* is here, bringing
 
 This time, we're looking at expanding the parts of the sandbox that include build-arounds and reactive cards.
 
-Dive into the details below and check out [the updated *Magic Online* *Vintage Cube* list](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist) for the latest breakdown.
+Dive into the details below and check out [the updated *Magic Online* *Vintage Cube* list](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist) for the latest breakdown.
 
 # The Sandbox
 

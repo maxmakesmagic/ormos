@@ -1109,9 +1109,9 @@ After the end of the seventh season, all the points will be counted. The players
 
 This year, that player’s identity is shrouded in mystery. Known as "yaya3," he—or she?—was said to have made Day 2 here at Pro Tour–Austin. He might even be a big star, but as of yet no-one is talking. He’ll be joined by tomy\_vercety, Christian FÈvrier, Orgg Ascetic, Anathik, jurda, CharToYourFace, and Ivan\_Kulbich\_aka\_Striped, all of whom are actually real people.
 
-You can see all the results and decklists [here.](/en/articles/uncategorised/undated/magic-online-championship-series)
+You can see all the results and decklists [here.](/en/articles/magiconline/undated/magic-online-championship-series)
 
-The other side of the equation is the [MTGO Live Series](/en/articles/uncategorised/2009/04-02-2009-magic-online-live-series). At each Pro Tour you’ll find an area with sixteen computers with big screens, dedicated to **Magic Online**. Anyone can sign up to enter the eight Live Series Qualifiers held Friday and Saturday. These are eight-person drafts, and the winner of each secures a spot at the Live Series Finals, one more eight-person with a lot on the line.
+The other side of the equation is the [MTGO Live Series](/en/articles/magiconline/2009/04-02-2009-magic-online-live-series). At each Pro Tour you’ll find an area with sixteen computers with big screens, dedicated to **Magic Online**. Anyone can sign up to enter the eight Live Series Qualifiers held Friday and Saturday. These are eight-person drafts, and the winner of each secures a spot at the Live Series Finals, one more eight-person with a lot on the line.
 
 Not only is there a $5,000 prize purse, but the Top 2 will play their decisive match on Sunday under the cameras just before the Pro Tour Top 8 begins.
 

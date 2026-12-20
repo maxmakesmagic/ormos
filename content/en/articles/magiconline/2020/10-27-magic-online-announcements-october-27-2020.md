@@ -95,7 +95,7 @@ Check in weekly for the latest updates!
 
 As is Halloween tradition, players can enjoy bloodcurdling battles in the upcoming *Innistrad* Flashback Draft! Get in on all the spooky action starting Wednesday, October 28. *Innistrad* Flashback Draft runs through November 4—plenty of time to draft your favorite creepy creatures.
 
-For more info on Flashback events, click [here](/en/articles/uncategorised/undated/magic-online-limited-events#Cubeflashbackgauntlet).
+For more info on Flashback events, click [here](/en/articles/magiconline/undated/magic-online-limited-events#Cubeflashbackgauntlet).
 
 * * *
 
@@ -123,7 +123,7 @@ We like to keep everyone aware of what's coming up, so here's what you can expec
 
 On Saturday, October 31, there will be a Pioneer Super Qualifier at 7 a.m. PDT (14:00 UTC)! The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the *Zendikar Rising* Split Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#sq).
 
 * * *
 
@@ -133,7 +133,7 @@ On Sunday, November 1, there will be a Modern Split Championship Qualifier at 7 
 
 Please note that this is the last chance to earn an invite to the *Zendikar Rising* Split Championship from *Magic Online*. Also note that North America and several other regions revert to Standard Time on Sunday morning. The event begins at 7 a.m. PST (15:00 UTC). *Magic Online* will automatically account for the time change based on your computer's time zone settings after Sunday at 2 a.m.
 
-Learn more about Split Championship Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#ptq).
+Learn more about Split Championship Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#ptq).
 
 * * *
 
@@ -147,7 +147,7 @@ Additional Qualifiers/Super Qualifiers for the *Kaldheim* round will be announce
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

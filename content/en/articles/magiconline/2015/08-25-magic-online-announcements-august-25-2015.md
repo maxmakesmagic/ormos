@@ -186,7 +186,7 @@ Attention all Pro Tour hopefuls, a Pro Tour Qualifier (PTQ) is approaching! The 
 
 This is the last *Magic Online* Pro Tour Qualifer that leads to Pro Tour *Battle for Zendikar*!
 
-Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar).
+Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar).
 
 [Top](#top)
 
@@ -218,18 +218,18 @@ Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/art
 
 **Now-August 25**—[*Magic Origins* Standard Championship Qualifiers](/en/articles/magiconline/2015/08-03-magic-origins-championship-events#strdqualifier)
 
-**August 26-August 29**—[*Magic Origins* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
+**August 26-August 29**—[*Magic Origins* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
 
 **August 29**—[*Magic Origins* Standard Championship Finals](/en/articles/magiconline/2015/08-03-magic-origins-championship-events#strdfinals) 9:00 a.m. Pacific (16:00 UTC)
 
-**August 30**—[*Magic Origins* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**August 30**—[*Magic Origins* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
-**September 2-September 5**—[*Magic Origins* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
+**September 2-September 5**—[*Magic Origins* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
 
-**September 6**—[*Magic Origins* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**September 6**—[*Magic Origins* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
-**September 4-September 6**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
+**September 4-September 6**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
 
-**September 7**—[Standard Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 9:00 a.m. Pacific (16:00 UTC)
+**September 7**—[Standard Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 9:00 a.m. Pacific (16:00 UTC)
 
 [Top](#top)

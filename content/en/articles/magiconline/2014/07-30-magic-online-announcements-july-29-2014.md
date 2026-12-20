@@ -85,7 +85,7 @@ July MOCS and MOPR Seasons End July 30, 2014
 
 As a reminder, the July seasons for MOCS and MOPR both end tomorrow, July 30. After the downtime tomorrow, the new August MOCS season begins! August's promo is [Show and Tell](https://web.archive.org/web/20140730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Show+and+Tell)! The July MOCS promo, [Geist of Saint Traft](https://web.archive.org/web/20140730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft), as well as the July MOPR promos, [Dissolve](https://web.archive.org/web/20140730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissolve) and [Magma Spray](https://web.archive.org/web/20140730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Spray), will be granted during the downtime.
 
-[**2014 Magic Online Championship Series**](/en/articles/uncategorised/undated/magic-online-championship-series-2)  
+[**2014 Magic Online Championship Series**](/en/articles/magiconline/undated/magic-online-championship-series-2)\
  The MOCS 2014 August Season runs from July 30, 2014, through August 27, 2014. The promo card is:
 
 [![](https://i.ormos.uk/71/d1/71d13e2057c2f24e02e26d2140cdea9c252bdce30d904c86a9236ca78f6276a7.png)  

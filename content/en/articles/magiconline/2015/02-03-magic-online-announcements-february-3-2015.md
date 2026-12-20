@@ -141,7 +141,7 @@ Beginning after the Wednesday, February 4 downtime, Daily Events that currently 
 
 <table><tbody><tr><td>Place</td>&#10;			<td>Prizes</td>&#10;			<td>QPs</td>&#10;		</tr><tr><td>1st</td>&#10;			<td>3 <em>Khans of Tarkir</em> booster packs and 2 <em>Fate Reforged</em> booster packs</td>&#10;			<td>2</td>&#10;		</tr><tr><td>2nd</td>&#10;			<td>2 <em>Khans of Tarkir</em> booster packs and 1 <em>Fate Reforged</em> booster pack</td>&#10;			<td>1</td>&#10;		</tr><tr><td>3rd-4th</td>&#10;			<td>1 <em>Khans of Tarkir</em> booster pack and 1 <em>Fate Reforged</em> booster pack</td>&#10;			<td>0</td>&#10;		</tr></tbody></table>
 
-Refer to the full *Magic Online* [Event Schedule](/en/articles/uncategorised/2016/02-17-events-schedule) for more details.
+Refer to the full *Magic Online* [Event Schedule](/en/articles/magiconline/2016/02-17-events-schedule) for more details.
 
 * * *
 
@@ -155,13 +155,13 @@ Refer to the full *Magic Online* [Event Schedule](/en/articles/uncategorised/201
 
 # Upcoming Events
 
-**February 4-February 6**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 
+**February 4-February 6**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
-**February 7**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 9:00 a.m. Pacific (17:00 UTC)
+**February 7**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 9:00 a.m. Pacific (17:00 UTC)
 
-**February 4-February 7**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 
+**February 4-February 7**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
-**February 8**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
+**February 8**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
 
 **February 2-February 18**—[*Fate Reforged* Release Events](/en/articles/magiconline/2014/01-12-fate-reforged-prerelease-and-release-events#release) 
 

@@ -75,7 +75,7 @@ Check in weekly for the latest updates!
 
 [***Magic Online*** **Event Schedule**](https://web.archive.org/web/20220809000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Information**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Information**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [2022 MOCS Season 2 Showcase Qualifiers This Weekend](#mocs)
 
@@ -107,13 +107,13 @@ Showcase Qualifiers are scheduled as follows:
 
 <table><thead><tr><td><strong>Date</strong></td>&#10;			<td><strong>Time (PT)</strong></td>&#10;			<td><strong>Time (UTC)</strong></td>&#10;			<td><strong>Event</strong></td>&#10;		</tr></thead><tbody><tr><td>Saturday, August 13</td>&#10;			<td>8:00 a.m.</td>&#10;			<td>15:00</td>&#10;			<td>Pauper Showcase Qualifier</td>&#10;		</tr><tr><td>Sunday, August 14</td>&#10;			<td>8:00 a.m.</td>&#10;			<td>15:00</td>&#10;			<td>Legacy Showcase Qualifier</td>&#10;		</tr></tbody></table>
 
-Learn more about Showcase Qualifier events [here](/en/articles/uncategorised/undated/mocs-step-2-showcase-qualifiers).
+Learn more about Showcase Qualifier events [here](/en/articles/magiconline/undated/mocs-step-2-showcase-qualifiers).
 
 * * *
 
 ## Updates to Premier Play for 2022 MOCS Seasons 2–3
 
-The [*Magic Online* event schedule](https://web.archive.org/web/20220809000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info) and [Premier Play page](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program) have been updated for remaining Season 2 events and with information about upcoming Season 3 events. You can see [Premier Play events newly added from August 27 onward](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program#calendar) and view them in the aformentioned [event schedule calendar](https://web.archive.org/web/20220809000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info).
+The [*Magic Online* event schedule](https://web.archive.org/web/20220809000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info) and [Premier Play page](/en/articles/magiconline/undated/2022-magic-online-premier-play-program) have been updated for remaining Season 2 events and with information about upcoming Season 3 events. You can see [Premier Play events newly added from August 27 onward](/en/articles/magiconline/undated/2022-magic-online-premier-play-program#calendar) and view them in the aformentioned [event schedule calendar](https://web.archive.org/web/20220809000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info).
 
 The main changes for Season 3 (starting August 3) are:
 
@@ -183,7 +183,7 @@ Also, our Limited Preliminaries currently feature *Double Masters 2022* with a s
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place.
 

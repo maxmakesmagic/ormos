@@ -103,7 +103,7 @@ Check out Alli's release article later this week for more information.
 
 Before *Ravnica Allegiance* hits MTGO, there's still plenty of fun to be had in Vintage Cube! It's nothing like any other cube out there, and it's overflowing with iconic cards from *Magic*'s entire 25-year history. Draft the super-deck of your dreams while you still can!
 
-Players have through January 17 to try it out. See the full card list and the most recent changes [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+Players have through January 17 to try it out. See the full card list and the most recent changes [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 

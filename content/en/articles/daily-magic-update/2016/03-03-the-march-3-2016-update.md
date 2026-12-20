@@ -127,7 +127,7 @@ Let the speculation continue!
     >
     > — Marshall Sutcliffe (@Marshall\_LR) [March 2, 2016](https://twitter.com/Marshall_LR/status/705116607287197696)
 
-A whole lot of people clicked that very button on *Magic Online* when Sealed Leagues were finally open to the public just yesterday. So many, in fact, that the League cap was raised from 2,000 up to 3,000, and, as of this writing, there were 2,611 active players in the League. You can learn more about [Sealed Leagues here](/en/articles/uncategorised/2016/02-24-the-waiting-is-the-hardest-part), or just turn and ask the player closest to you. By this point, chances are good they've joined.
+A whole lot of people clicked that very button on *Magic Online* when Sealed Leagues were finally open to the public just yesterday. So many, in fact, that the League cap was raised from 2,000 up to 3,000, and, as of this writing, there were 2,611 active players in the League. You can learn more about [Sealed Leagues here](/en/articles/magiconline/2016/02-24-the-waiting-is-the-hardest-part), or just turn and ask the player closest to you. By this point, chances are good they've joined.
 
 1.  > [@HairlessThoctar](https://twitter.com/HairlessThoctar) yes. Hal and Alena are a couple. One of my favorite couples
     >

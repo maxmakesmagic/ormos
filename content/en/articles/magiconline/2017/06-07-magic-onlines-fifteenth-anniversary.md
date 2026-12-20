@@ -211,7 +211,7 @@ It's back! You know it, you love it, and from June 21 until *Hour of Devastation
     *   2nd Place: 160 Play Points
     *   3rd–4th Place: 100 Play Points
 
-For a list of the changes to the *Vintage Cube* since the last time we ran it, as well as a complete list of all cards in the *Vintage Cube*, [click here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+For a list of the changes to the *Vintage Cube* since the last time we ran it, as well as a complete list of all cards in the *Vintage Cube*, [click here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 See you in the *Vintage Cube* drafts! I'll be the one forcing mono-red. And now I'll turn it over to Chris Kiritz, who's going to share some improvements to trade and connectivity coming soon to *Magic Online*!
 

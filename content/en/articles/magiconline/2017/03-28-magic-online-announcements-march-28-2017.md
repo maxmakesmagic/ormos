@@ -87,7 +87,7 @@ Check in weekly for the latest updates!
 
 ***Modern Masters 2017 Edition* events are ongoing**
 
-*Modern Masters 2017* is on *Magic Online*! Jump in a queue and get ready to Draft like a master! [Find out more details here](/en/articles/uncategorised/2017/03-15-modern-masters-2017-edition-events-and-constructed-event-changes).
+*Modern Masters 2017* is on *Magic Online*! Jump in a queue and get ready to Draft like a master! [Find out more details here](/en/articles/magiconline/2017/03-15-modern-masters-2017-edition-events-and-constructed-event-changes).
 
 [Top](#top)
 

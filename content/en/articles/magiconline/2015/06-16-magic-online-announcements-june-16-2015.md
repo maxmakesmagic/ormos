@@ -91,7 +91,7 @@ Check in weekly for the latest updates!
 
 **Reimbursement Policy Update**
 
-Our last *Magic Online* Reimbursement Policy update was back in October. If you missed it, you can find Robert Schuster's write-up on it [here](/en/articles/uncategorised/2014/10-27-reimbursement-policy-update). Since then, we've been listening to customer feedback and re-evaluating the best way to serve *Magic Online* players. Increased transparency is a priority for the *Magic Online* team, so we want to share the thinking behind some changes we’ve put together for the reimbursement policy update that we'll be rolling out with the Wednesday, June 17, Magic Online deployment.
+Our last *Magic Online* Reimbursement Policy update was back in October. If you missed it, you can find Robert Schuster's write-up on it [here](/en/articles/magiconline/2014/10-27-reimbursement-policy-update). Since then, we've been listening to customer feedback and re-evaluating the best way to serve *Magic Online* players. Increased transparency is a priority for the *Magic Online* team, so we want to share the thinking behind some changes we’ve put together for the reimbursement policy update that we'll be rolling out with the Wednesday, June 17, Magic Online deployment.
 
 Read the full article [here](/en/articles/magiconline/2015/06-15-reimbursement-policy-update).
 
@@ -222,7 +222,7 @@ Behold, the list of competitors!
 
 Attention all Pro Tour hopefuls, there's a double Pro Tour Qualifier (PTQ) weekend coming up! Standard Pro Tour Qualifier Preliminaries and the *Dragons of Tarkir/Fate Reforged* Sealed Qualifier Preliminaries begin tomorrow, June 17, and run through the day preceding each Finals Event.
 
-Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar).
+Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar).
 
 * * *
 
@@ -303,17 +303,17 @@ There will be an extended downtime on Wednesday, June 24, for *Magic Online*. Ev
 
 **Now-July 8**—[*Modern Masters 2015 Edition* Events](/en/articles/magiconline/2015/05-04-modern-masters-2015-edition-event-schedule)
 
-**June 17-June 19**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
+**June 17-June 19**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
 
-**June 17-June 20**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
+**June 17-June 20**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
 
 **June 17-June 23**—[*Dragons of Tarkir* Standard Championship Qualifiers](/en/articles/magiconline/2015/04-13-dragons-of-tarkir-championship-events#strdqualifier)
 
-**June 20**—[Standard Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 9:00 a.m. Pacific (16:00 UTC)
+**June 20**—[Standard Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 9:00 a.m. Pacific (16:00 UTC)
 
 **June 20**—[*Dragons of Tarkir* Limited Championship Finals](/en/articles/magiconline/2015/04-13-dragons-of-tarkir-championship-events#ltdfinals) 8:00 a.m. Pacific (15:00 UTC)
 
-**June 21**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**June 21**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
 **June 24-July 5**—[Modern Festival Events](/en/articles/magiconline/2015/05-11-magic-online-modern-festival)
 

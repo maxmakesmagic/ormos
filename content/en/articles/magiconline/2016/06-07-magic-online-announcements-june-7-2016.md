@@ -96,7 +96,7 @@ Check in weekly for the latest updates!
 *   ASSEMBLE: Play the new *Eternal Masters* set for an an opportunity to acquire cards you'll need for your deck.
 *   CONQUER: Once you've gotten your deck together, a way to play for some sweet prizes when you jump in and take on the competition.
 
-Interested in trying out Legacy? The Legacy Festival begins on June 8, at 10:00 a.m. PT/5:00 p.m. UTC, with Legacy Gauntlet Events! Get the full event details [here](/en/articles/magiconline/2016/05-13-magic-online-legacy-festival-discover-assemble-conquer#Discover) and peruse the available decklists [here](/en/articles/uncategorised/2016/06-01-the-legacy-gauntlet).
+Interested in trying out Legacy? The Legacy Festival begins on June 8, at 10:00 a.m. PT/5:00 p.m. UTC, with Legacy Gauntlet Events! Get the full event details [here](/en/articles/magiconline/2016/05-13-magic-online-legacy-festival-discover-assemble-conquer#Discover) and peruse the available decklists [here](/en/articles/magiconline/2016/06-01-the-legacy-gauntlet).
 
 [Top](#top)
 

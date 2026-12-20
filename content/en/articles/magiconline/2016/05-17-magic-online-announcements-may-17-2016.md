@@ -190,7 +190,7 @@ Learn more about *Magic Online* Pro Tour Qualifiers [here](https://web.archive.o
 
 A *Shadows over Innistrad* Sealed Regional Pro Tour Qualifier (RPTQ) is coming up on May 28. Please note, these events are only open to players who have qualified through an in-store qualifier event. Space is limited, so make sure to sign up if you're qualified!
 
-Learn more about *Magic Online* Regional Pro Tour Qualifiers [here](/en/articles/uncategorised/undated/magic-online-regional-ptqs).
+Learn more about *Magic Online* Regional Pro Tour Qualifiers [here](/en/articles/magiconline/undated/magic-online-regional-ptqs).
 
 [Top](#top)
 

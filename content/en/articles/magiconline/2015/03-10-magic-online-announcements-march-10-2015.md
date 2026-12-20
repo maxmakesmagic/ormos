@@ -172,9 +172,9 @@ There is no download required this week.
 
 # Upcoming Events
 
-**March 11-March 14**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 
+**March 11-March 14**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
-**March 15**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**March 15**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
 **March 11-March 13**—[Season 3 *Magic Online* Championship Series Preliminaries](https://web.archive.org/web/20150310000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 
 

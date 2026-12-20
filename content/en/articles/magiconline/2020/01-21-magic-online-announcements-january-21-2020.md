@@ -87,7 +87,7 @@ Check in weekly for the latest updates!
 
 ## Limited PTQ Friday
 
-On Friday, January 24, there will be a Limited PTQ at a special start time of 1 p.m. PT! The set will be *Theros Beyond Death*, and the event will cost 1 Red Limited PTQ Token. You can also join with 40 of the new year's [MOCS Qualifier Points](/en/articles/uncategorised/undated/mtgo-premier-play-2020). The winner qualifies for their choice of events in Series 2 of the [2020 Players Tour](https://magic.gg/players-tour) in May.
+On Friday, January 24, there will be a Limited PTQ at a special start time of 1 p.m. PT! The set will be *Theros Beyond Death*, and the event will cost 1 Red Limited PTQ Token. You can also join with 40 of the new year's [MOCS Qualifier Points](/en/articles/magiconline/undated/mtgo-premier-play-2020). The winner qualifies for their choice of events in Series 2 of the [2020 Players Tour](https://magic.gg/players-tour) in May.
 
 Learn more about Players Tour Qualifier events [here](https://web.archive.org/web/20200121000000/https://magic.wizards.com/en/content/magic-online-players-tour-qualifiers#limitedprelims).
 
@@ -97,15 +97,15 @@ Learn more about Players Tour Qualifier events [here](https://web.archive.org/we
 
 Players looking to prove their mettle against the best players in *Magic Online* will want to use their QPs to enter *Magic Online* Champions Showcase (MOCS) events, starting with the Showcase Challenges this weekend. These MOCS events are a set of linked events designed to highlight the best players on *Magic Online* each season, culminating in the Champions Showcase and its prize pool of $70,000 and a Players Tour Finals invitation.
 
-First up on Saturday, we have the Standard (6 a.m. PT), Modern (8 a.m. PT), and *Theros Beyond Death* Sealed (9 a.m. PT) Showcase Challenges. Then on Sunday, we finish off with the Pioneer (6 a.m. PT), Legacy (8 a.m. PT), and Pauper (10 a.m. PT) Showcase Challenges. Each of these events require 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate [Showcase Qualifier](/en/articles/uncategorised/undated/mtgo-premier-play-2020#sq).
+First up on Saturday, we have the Standard (6 a.m. PT), Modern (8 a.m. PT), and *Theros Beyond Death* Sealed (9 a.m. PT) Showcase Challenges. Then on Sunday, we finish off with the Pioneer (6 a.m. PT), Legacy (8 a.m. PT), and Pauper (10 a.m. PT) Showcase Challenges. Each of these events require 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate [Showcase Qualifier](/en/articles/magiconline/undated/mtgo-premier-play-2020#sq).
 
-Learn more about Showcase Challenges events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#schallenges).
+Learn more about Showcase Challenges events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#schallenges).
 
 * * *
 
 ## *Magic Online* Format Challenges Back Next Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 The *Magic Online* Format Challenges continue every weekend for Standard, Pioneer, Modern, Vintage, Legacy, and Pauper formats except when replaced by Showcase Challenges during scheduled Showcase Challenge dates. *NOTE: The Vintage Challenge happens every weekend regardless of scheduled Showcase Challenges.*
 

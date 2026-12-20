@@ -210,7 +210,7 @@ The Legacy Showcase Challenge originally scheduled for Sunday, May 30, has been 
 
 The event requires 40 QPs to enter, and the Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in August.
 
-Learn more about Showcase Challenge events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#schallenges).
+Learn more about Showcase Challenge events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#schallenges).
 
 * * *
 
@@ -240,7 +240,7 @@ MTGO's *Vintage Cube* returned last Wednesday, reinterpreted by Cube aficionados
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2021).
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper and Standard Challenges are never pre-empted.*
 

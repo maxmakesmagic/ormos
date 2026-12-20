@@ -235,7 +235,7 @@ Our goal is to offer the 6-2-2-2 as the Friendly Draft League option and create 
 
 # Constructed Changes
 
-Along with the changes to Limited, we're adjusting our Constructed events at the same time by introducing a new prize you can earn! For more information, including how to get *Kaladesh* *Inventions*, check out my companion article today: "[Announcing *Magic Online* Treasure Chests!](/en/articles/uncategorised/2016/09-29-announcing-treasure-chests)"
+Along with the changes to Limited, we're adjusting our Constructed events at the same time by introducing a new prize you can earn! For more information, including how to get *Kaladesh* *Inventions*, check out my companion article today: "[Announcing *Magic Online* Treasure Chests!](/en/articles/magiconline/2016/09-29-announcing-treasure-chests)"
 
 # Other Draft Changes
 

@@ -91,7 +91,7 @@ Check in weekly for the latest updates!
 
 [***Magic Online*** **Event Schedule**](https://web.archive.org/web/20220830000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Information**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Information**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [*Dominaria United*: *Magic Online* Edition](#DMUMTGO)
 
@@ -181,7 +181,7 @@ Read more on the rationale behind this change in the *[Dominaria United](/en/art
 
 On Saturday, September 3, there will be a Legacy Super Qualifier with a start time of 7 a.m. PT (14:00 UTC). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top four finishers qualify for the first tabletop Regional Championships in November and December.
 
-Learn more about [Super Qualifier events](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about [Super Qualifier events](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
@@ -189,13 +189,13 @@ Learn more about [Super Qualifier events](/en/articles/uncategorised/undated/mtg
 
 On Sunday, September 4, there will be a Vintage Super Qualifier with a start time of 7 a.m. PT (14:00 UTC). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top four finishers qualify for the first tabletop Regional Championships in November and December.
 
-Learn more about [Super Qualifier events](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about [Super Qualifier events](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
 ## *Vintage Cube* Ends Thursday
 
-*Vintage Cube* is back and runs until *Dominaria United* events begin on Thursday! There are no changes from June, and both the regular league and single-elimination queue will be offered. [Check out the full list of cards](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+*Vintage Cube* is back and runs until *Dominaria United* events begin on Thursday! There are no changes from June, and both the regular league and single-elimination queue will be offered. [Check out the full list of cards](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 
@@ -212,7 +212,7 @@ With the arrival of *Dominaria United*, the normal league changeover process wil
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place.
 

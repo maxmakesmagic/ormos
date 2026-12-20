@@ -99,7 +99,7 @@ Tell us how we're doing with the [MTGO Player Satisfaction Survey](https://www.s
 
 That's right! *Vintage Cube* is returning, and it's unlike any other cube out there. Overflowing with iconic cards from *Magic*'s 27-year history, *Vintage Cube* arrives tomorrow, November 4, and runs for two whole weeks, ending November 18. Get ready to draft the super-deck of your dreams!
 
-You can view the change list below or, for a full card list, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+You can view the change list below or, for a full card list, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 **Change List**
 
@@ -111,7 +111,7 @@ You can view the change list below or, for a full card list, click [here](/en/ar
 
 As is Halloween tradition, players can enjoy bloodcurdling battles in *Innistrad* Flashback Draft! *Innistrad* Flashback Draft ends tomorrow—so you only have one day left to draft your favorite creepy creatures.
 
-For more info on Flashback events, click [here](/en/articles/uncategorised/undated/magic-online-limited-events#Cubeflashbackgauntlet).
+For more info on Flashback events, click [here](/en/articles/magiconline/undated/magic-online-limited-events#Cubeflashbackgauntlet).
 
 * * *
 
@@ -140,13 +140,13 @@ Players looking to prove their mettle against the best players in *Magic Online*
 
 First up on Saturday, November 7, we have the Standard (6 a.m. PT), Modern (8 a.m. PT), and Vintage (10 a.m. PT) Showcase Challenges. Then on Sunday, November 8, we finish off with the Pioneer (6 a.m. PT), Legacy (8 a.m. PT), and *Zendikar Rising* Sealed (9 a.m. PT) Showcase Challenges. Each of these events requires 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in December.
 
-Learn more about Showcase Challenge events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#schallenges).
+Learn more about Showcase Challenge events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#schallenges).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

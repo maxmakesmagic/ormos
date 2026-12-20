@@ -106,7 +106,7 @@ From now on, we'll call out certain events in the Weekly Announcements as they'r
 
 **New Ways to Play Leagues**
 
-Whether you want more competition or additional packs in your *Magic Online* Leagues, Digital Events Manager Lee Sharpe's latest [article](/en/articles/uncategorised/2016/04-05-league-updates) has details on League events coming soon that might interest you!
+Whether you want more competition or additional packs in your *Magic Online* Leagues, Digital Events Manager Lee Sharpe's latest [article](/en/articles/magiconline/2016/04-05-league-updates) has details on League events coming soon that might interest you!
 
 [Top](#top)
 
@@ -218,7 +218,7 @@ Downloading these updates can take a significant amount of time, so we recommend
 
 **Complete your league matches by the morning of April 13**
 
-At 7:00 a.m. PT on April 13, Leagues currently in progress will end. Make sure you have finished your League matches by then! [New Constructed Leagues](/en/articles/uncategorised/2016/04-05-league-updates) will begin after the April 13 downtime, and you can play in a *Shadows over Innistrad* Prerelease Sealed League starting April 15!
+At 7:00 a.m. PT on April 13, Leagues currently in progress will end. Make sure you have finished your League matches by then! [New Constructed Leagues](/en/articles/magiconline/2016/04-05-league-updates) will begin after the April 13 downtime, and you can play in a *Shadows over Innistrad* Prerelease Sealed League starting April 15!
 
 [Top](#top)
 

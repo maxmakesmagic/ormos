@@ -61,7 +61,7 @@ archive_source:
   sha256: 7dc37b97fea29dc242b53598c826ec8aa36bf67cfb26b47fadbc775afa6bb6bb
 render_recovery: []
 ---
-The *Magic Online* Pro Tour Qualifier (PTQ) [page](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch) for Pro Tour *Oath of the Gatewatch* is now live! There, you'll be able to find a schedule of *Magic Online* PTQs that could net you an invitation to Pro Tour *Oath of the Gatewatch*!
+The *Magic Online* Pro Tour Qualifier (PTQ) [page](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch) for Pro Tour *Oath of the Gatewatch* is now live! There, you'll be able to find a schedule of *Magic Online* PTQs that could net you an invitation to Pro Tour *Oath of the Gatewatch*!
 
 * * *
 
@@ -93,8 +93,8 @@ You can find information on face-to-face PTQ events [here](https://web.archive.o
 
 Invitations won via *Magic Online* PTQ Preliminaries qualify you for a single associated PTQ Final held later in the week. Invitations to PTQ Finals will not be transferred.
 
-As mentioned previously, by placing first in a Pro Tour Qualifier Final, you will win an invitation to the [Pro Tour Challenge](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#challenge) in addition to your Pro Tour invitation! The *Magic Online* Pro Tour Challenge is an additional tournament held during the Pro Tour especially for *Magic Online* players invited via a Pro Tour Qualifier on *Magic Online* or the *Magic Online* Championship Series. This in-person event is held in the same location as the Pro Tour and pits *Magic Online* Pro Tour invitees against one another in a single, 4-round Swiss event, with $1500 and a ton of *Magic Online* booster packs up for grabs!
+As mentioned previously, by placing first in a Pro Tour Qualifier Final, you will win an invitation to the [Pro Tour Challenge](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#challenge) in addition to your Pro Tour invitation! The *Magic Online* Pro Tour Challenge is an additional tournament held during the Pro Tour especially for *Magic Online* players invited via a Pro Tour Qualifier on *Magic Online* or the *Magic Online* Championship Series. This in-person event is held in the same location as the Pro Tour and pits *Magic Online* Pro Tour invitees against one another in a single, 4-round Swiss event, with $1500 and a ton of *Magic Online* booster packs up for grabs!
 
 Once a player qualifies for the Pro Tour through a *Magic Online* Championship Series Season Final, or a *Magic Online* PTQ, s/he is no longer eligible to participate in either face-to-face or *Magic Online* PTQ Events that lead to the same Pro Tour. Refer to the [*Magic: The Gathering* Premier Event Invitation Policy](https://web.archive.org/web/20150824000000/http://wpn.wizards.com/en/wpn/document.aspx?x=magic_the_gathering_premier_event_invitation_policy) for more event eligibility requirements and rules.
 
-Learn more about qualifying for Pro Tour *Oath of the Gatewatch* on the *Magic Online* Pro Tour Qualifier [page](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch).
+Learn more about qualifying for Pro Tour *Oath of the Gatewatch* on the *Magic Online* Pro Tour Qualifier [page](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch).

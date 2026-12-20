@@ -139,7 +139,7 @@ So be prepared for a million *Key & Peele* sketches turned into *Magic* memes fo
     >
     > — Riki Hayashi (@mtgRikipedia) [April 20, 2016](https://twitter.com/mtgRikipedia/status/722917078957576192)
 
-The [Community Super League](/en/articles/uncategorised/2016/04-20-announcing-community-super-league) was announced yesterday, and the response has been incredibly positive. Several of the participants are here at the Pro Tour with me, and they're all buzzing about it. The first episode is April 28, but, in the meantime, you can check out the teaser video below if you haven't already seen it.
+The [Community Super League](/en/articles/magiconline/2016/04-20-announcing-community-super-league) was announced yesterday, and the response has been incredibly positive. Several of the participants are here at the Pro Tour with me, and they're all buzzing about it. The first episode is April 28, but, in the meantime, you can check out the teaser video below if you haven't already seen it.
 
 # Deck of the Day
 

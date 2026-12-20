@@ -94,7 +94,7 @@ Check in weekly for the latest updates!
 
 The Cube formerly known as the Holiday Cube is now the Vintage Cube! *Magic* R&D developer Adam Prosak walks players through the changes that they can expect from the Vintage Cube's return in his latest [article](https://web.archive.org/web/20151208000000/http://magic.wizards.com/en/MTGO/articles/archive/magic-online/=http://magic.wizards.com/en/articles/archive/magic-online/holiday-cube-now-vintage-cube-2015-12-07).
 
-Check out the full Vintage Cube list [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+Check out the full Vintage Cube list [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 [Top](#top)
 

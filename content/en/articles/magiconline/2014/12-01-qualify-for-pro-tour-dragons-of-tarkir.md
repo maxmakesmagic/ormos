@@ -44,7 +44,7 @@ archive_source:
   sha256: 5d675b63ee074201433b611bb8e9509dddb5db20422ee9769b6c6962c2338651
 render_recovery: []
 ---
-The [Pro Tour Qualifier (PTQ) page](/en/articles/uncategorised/undated/pro-tour-qualifiers) has been updated with a schedule of *Magic Online* PTQs that could net you an invitation to Pro Tour *Dragons of Tarkir*!
+The [Pro Tour Qualifier (PTQ) page](/en/articles/magiconline/undated/pro-tour-qualifiers) has been updated with a schedule of *Magic Online* PTQs that could net you an invitation to Pro Tour *Dragons of Tarkir*!
 
 ![](http://media.wizards.com/2014/images/daily/hdsysd7e3j_KEYART.jpg)
 

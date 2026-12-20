@@ -119,11 +119,11 @@ We're also on the search for a savvy [Assistant Digital Product Manager](https:/
 
 # Upcoming Events
 
-**January 14-January 17**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 
+**January 14-January 17**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
 **January 14-January 28**—[Legacy Cube and *Odyssey* Flashback Draft Queues](/en/articles/magiconline/2015/01-05-resolve-to-legacy-cube) 
 
-**January 18**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
+**January 18**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
 
 **January 30-February 2**—[*Fate Reforged* Prerelease Events](/en/articles/magiconline/2014/01-12-fate-reforged-prerelease-and-release-events#prerelease) 
 

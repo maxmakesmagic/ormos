@@ -50,7 +50,7 @@ sources:
 <p>Links through September 2022 open the full articles in Ormos. Later links jump to excerpts from MTGO.com below.</p>
 <div id="announcements-index">
 <section id="announcements-2016"><h3>2016</h3><ul>
-<li><a href="/en/articles/uncategorised/2016/09-29-announcing-treasure-chests">Sep 29 · How the original chests worked</a></li>
+<li><a href="/en/articles/magiconline/2016/09-29-announcing-treasure-chests">Sep 29 · How the original chests worked</a></li>
 <li><a href="/en/articles/magiconline/2016/10-04-treasure-chest-information">Oct 4 · Drop rates and trading</a></li>
 <li><a href="/en/articles/magiconline/2016/11-09-magic-online-event-updatesnovember-2016">Nov 9 · Commander 2016 and Conspiracy</a></li>
 </ul></section>

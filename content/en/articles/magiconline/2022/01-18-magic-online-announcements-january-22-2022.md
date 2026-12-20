@@ -75,7 +75,7 @@ Check in weekly for the latest updates!
 
 [***Magic Online*** **Event Calendar**](https://web.archive.org/web/20220118000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Schedule**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Schedule**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [Usman Jamil's *Ravnica Cube* January 19–26](#spotlight)
 
@@ -101,7 +101,7 @@ The Spotlight Cube Series is back! Legendary cube designer Usman Jamil brings hi
 
 It's time for a bonus week of *Vintage Cube* with *Supreme Vintage Cube*, which is like regular *Vintage Cube*, but every pick is a first pick! You might even end up with a deck that has ten pieces of the Power 9!
 
-For more info on MTGO Supreme Draft Events, click [here](/en/articles/magiconline/2020/08-24-introducing-supreme-draft), and for a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+For more info on MTGO Supreme Draft Events, click [here](/en/articles/magiconline/2020/08-24-introducing-supreme-draft), and for a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 
@@ -111,13 +111,13 @@ Players looking to prove their mettle against the best players in *Magic Online*
 
 First up on Saturday, January 22, we have the Modern Showcase Challenge at 8 a.m. PT (16:00 UTC), and on Sunday, January 23, we have the Pioneer Showcase Challenge at 6 a.m. PT (14:00 UTC). Then next week on Saturday, January 29, we have the Vintage Showcase Challenge at 10 a.m. PT (18:00 UTC), and on Sunday, January 30, we finish things off with the Legacy Showcase Challenge at 8 a.m. PT (16:00). Each of these events requires 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in April.
 
-Learn more about Showcase Challenge events [here](/en/articles/uncategorised/undated/mocs-step-1-showcase-challenges-last-chance-events).
+Learn more about Showcase Challenge events [here](/en/articles/magiconline/undated/mocs-step-1-showcase-challenges-last-chance-events).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper and Standard Challenges are never pre-empted.*
 

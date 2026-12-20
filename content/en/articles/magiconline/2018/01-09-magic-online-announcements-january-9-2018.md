@@ -103,7 +103,7 @@ To learn more about the Preview League, check out [Lee Sharpe's article here](/e
 
 Vintage Cube's longest-ever run is coming to an end, but you've still got almost a week left to draft those powerful, ridiculous, seriously-who-thought-that-was-okay Vintage cards. Use those skills you've built up over the last few weeks between now and Monday, January 15, to put together whatever sort of busted storm, ramp, aggro, or anything-else deck your heart desires.
 
-Learn more about Vintage Cube [here](/en/articles/uncategorised/2017/12-05-vintage-masters-flashbacks-and-vintage-cube).
+Learn more about Vintage Cube [here](/en/articles/magiconline/2017/12-05-vintage-masters-flashbacks-and-vintage-cube).
 
 * * *
 

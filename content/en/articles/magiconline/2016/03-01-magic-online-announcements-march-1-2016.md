@@ -89,7 +89,7 @@ Check in weekly for the latest updates!
 
 **Sealed Leagues Begin March 2!**
 
-Head on over to check out last week's big Sealed Leagues [announcement](/en/articles/uncategorised/2016/02-24-the-waiting-is-the-hardest-part) and get caught up on all of the details for the Wednesday, March 2 launch!
+Head on over to check out last week's big Sealed Leagues [announcement](/en/articles/magiconline/2016/02-24-the-waiting-is-the-hardest-part) and get caught up on all of the details for the Wednesday, March 2 launch!
 
 [Top](#top)
 

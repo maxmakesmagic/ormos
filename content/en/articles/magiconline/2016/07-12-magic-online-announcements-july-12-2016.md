@@ -114,7 +114,7 @@ The Legacy Festival is approaching its conclusion: The [Legacy Festival Champion
 
 **Play the *Vintage Cube* Until July 29**
 
-A freshly tuned *Vintage Cube* is available now on *Magic Online* until July 29! Learn about the latest Cube changes in Game Designer Adam Prosak's latest [article](/en/articles/uncategorised/2016/06-22-vintage-cube-update) and get the full Cube cardlist [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist)
+A freshly tuned *Vintage Cube* is available now on *Magic Online* until July 29! Learn about the latest Cube changes in Game Designer Adam Prosak's latest [article](/en/articles/magiconline/2016/06-22-vintage-cube-update) and get the full Cube cardlist [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist)
 
 [Top](#top)
 

@@ -60,7 +60,7 @@ October
 
 MOCS Promo
 
-[![](https://i.ormos.uk/1c/71/1c71ecc0ab205fa958eb929622f61ca4257f98bb28ecbab6353a689ea150ce4e.png)](/en/articles/uncategorised/2014/06-03-2014-mocs-full-rules#schedule)  
+[![](https://i.ormos.uk/1c/71/1c71ecc0ab205fa958eb929622f61ca4257f98bb28ecbab6353a689ea150ce4e.png)](/en/articles/magiconline/2014/06-03-2014-mocs-full-rules#schedule)\
 [Entomb](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entomb) 
 
 MOPR Event Promo

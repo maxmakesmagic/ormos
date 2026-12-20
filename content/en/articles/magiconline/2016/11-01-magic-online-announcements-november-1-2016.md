@@ -114,7 +114,7 @@ Learn more about *Magic Online* Pro Tour Qualifiers [here](https://web.archive.o
 
 It's 2016: The Year of Modern Flashbacks! If you want to build up a collection for Modern, these Flashback Drafts add everything you draft to your collection once the event is over. Even if Modern isn't your thing, you can enjoy a leisurely Draft through the planes of the past with rotating formats each week!
 
-*Dark Ascension-Innistrad*-*Innistrad* Flashback Drafts start tomorrow and run until Wednesday, November 9 and are followed up by *Magic 2012* Drafts. Get the full schedule [here](/en/articles/uncategorised/undated/magic-online-limited-events#YearOfModernFlashbacks) and mark your calendar for the formats you're most excited about!
+*Dark Ascension-Innistrad*-*Innistrad* Flashback Drafts start tomorrow and run until Wednesday, November 9 and are followed up by *Magic 2012* Drafts. Get the full schedule [here](/en/articles/magiconline/undated/magic-online-limited-events#YearOfModernFlashbacks) and mark your calendar for the formats you're most excited about!
 
 [Top](#top)
 

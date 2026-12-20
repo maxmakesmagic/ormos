@@ -84,7 +84,7 @@ The [*Magic Online* Championship Series](https://web.archive.org/web/20150810000
 
 But how can you test for these prelims or finals events? Or what if you just want to try out some Cube Sealed, even if you aren't qualified? I'm glad you asked! Starting with the August 26 downtime and lasting through the September 2 downtime (after which the prelims begin), we'll be running a 2-player Phantom Sealed queue for the Legacy Cube! Do a Sealed Deck build and then play a match against your opponent's deck for only 3 event tickets. And win some prizes, of course. Full details are the [bottom](#legacycube) of this article.
 
-Note: The card list will be identical to the last time Legacy Cube drafts were run on *Magic Online*. You can see the complete card list [here](/en/articles/uncategorised/2015/03-02-legacy-cube-cardlist). Also, in Cube Sealed events, players may have a card more than once and a card may appear both in your pool as well as your opponent’s. This will be true both for the 2-player queues as well as the *Magic Online* Championship Series Prelims and Finals.
+Note: The card list will be identical to the last time Legacy Cube drafts were run on *Magic Online*. You can see the complete card list [here](/en/articles/magiconline/2015/03-02-legacy-cube-cardlist). Also, in Cube Sealed events, players may have a card more than once and a card may appear both in your pool as well as your opponent’s. This will be true both for the 2-player queues as well as the *Magic Online* Championship Series Prelims and Finals.
 
 * * *
 

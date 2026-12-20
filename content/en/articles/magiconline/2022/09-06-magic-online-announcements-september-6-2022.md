@@ -75,7 +75,7 @@ Check in weekly for the latest updates!
 
 [***Magic Online*** **Event Schedule**](https://web.archive.org/web/20220906000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Information**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Information**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [*Dominaria United*: *Magic Online* Edition](#dmu)
 
@@ -137,13 +137,13 @@ For more details on the changes to Treasure Chests, [check the *Dominaria United
 
 On both Saturday and Sunday, September 10 and 11, there will be a *Dominaria United* Sealed Super Qualifier—each with a start time of 7 a.m. PT (14:00 UTC). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top four finishers in each event qualify for the first tabletop Regional Championships in November and December.
 
-Learn more about [Super Qualifier events](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about [Super Qualifier events](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place.
 

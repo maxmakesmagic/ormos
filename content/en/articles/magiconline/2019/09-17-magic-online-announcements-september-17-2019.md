@@ -119,7 +119,7 @@ For event details, and to see the complete card list and the latest changes to i
 
 ## Vintage & Pauper Playoff Winners
 
-Congratulations to The Atog Lord (Vintage) and federusher (Pauper), the winners of last weekend's Format Playoffs! A very special mention also to those who have qualified for Format Championships—to view the list of invites so far, click [here](/en/articles/uncategorised/undated/mtgo-format-championship-invite-list).
+Congratulations to The Atog Lord (Vintage) and federusher (Pauper), the winners of last weekend's Format Playoffs! A very special mention also to those who have qualified for Format Championships—to view the list of invites so far, click [here](/en/articles/magic-online-results/undated/mtgo-format-championship-invite-list).
 
 * * *
 

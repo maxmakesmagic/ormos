@@ -98,7 +98,7 @@ This week, the Vintage Super League moves into Week 9 of Season 5: The final epi
 
 **Upcoming MOCS Playoff Event on August 13**
 
-The third quarter of competition in the *Magic Online* Championship Series (MOCS) culminates on August 13 for the third [Playoff Event](https://web.archive.org/web/20160809000000/http://magic.wizards.com/en/content/2016-magic-online-championship-series#PlayoffEvents) of the series! Big prizes, the chance to move up the [MOCS Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points), plus invitations to the *Magic Online* Championship are all on the line in this event.
+The third quarter of competition in the *Magic Online* Championship Series (MOCS) culminates on August 13 for the third [Playoff Event](https://web.archive.org/web/20160809000000/http://magic.wizards.com/en/content/2016-magic-online-championship-series#PlayoffEvents) of the series! Big prizes, the chance to move up the [MOCS Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points), plus invitations to the *Magic Online* Championship are all on the line in this event.
 
 In addition to prizes and bragging rights, all players who play in the Playoff Event on August 13 will get a promo [Doomsday](https://web.archive.org/web/20160809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doomsday) that's currently only available on *Magic Online*!
 

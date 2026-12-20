@@ -111,7 +111,7 @@ render_recovery:
   - Shambling Remains
   occurrences: 195
 ---
-For more information about the 2009 **Magic Online** Championship Series, [click here](/en/articles/uncategorised/undated/magic-online-championship-series).
+For more information about the 2009 **Magic Online** Championship Series, [click here](/en/articles/magiconline/undated/magic-online-championship-series).
 
 *   **Season 2 Deck Lists: [9th-100th](/en/events/2009/mtgochampseries09/magic-online-2009-championship-series-season-2-decklists) | [101st-246th](/en/events/2009/mtgochampseries09/magic-online-2009-championship-series-season-2-decklists-2)**
 

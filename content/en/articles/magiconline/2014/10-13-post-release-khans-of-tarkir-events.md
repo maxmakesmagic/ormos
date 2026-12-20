@@ -61,7 +61,7 @@ But wait! Have we lost track of the whole point of Halloween/the Prerelease and 
 
 Wait a minute.
 
-The point is that Release Events might be almost over, but there's plenty more *Khans of Tarkir* to come! Now that we're done getting acquainted with the new set, it's time to add more events into the mix that let *Magic Online* users play *Khans of Tarkir*. When Release events come to a close on October 22, you can look forward to many more *Khans of Tarkir* events rotating in on the below schedule. As always, keep your eye on the [Event Schedule](/en/articles/uncategorised/2016/02-17-events-schedule) for full event details once we're closer to Wednesday, October 22.
+The point is that Release Events might be almost over, but there's plenty more *Khans of Tarkir* to come! Now that we're done getting acquainted with the new set, it's time to add more events into the mix that let *Magic Online* users play *Khans of Tarkir*. When Release events come to a close on October 22, you can look forward to many more *Khans of Tarkir* events rotating in on the below schedule. As always, keep your eye on the [Event Schedule](/en/articles/magiconline/2016/02-17-events-schedule) for full event details once we're closer to Wednesday, October 22.
 
 ![](http://www.wizards.com/mtg/images/digital/magiconline/10-13_image_1.png)
 

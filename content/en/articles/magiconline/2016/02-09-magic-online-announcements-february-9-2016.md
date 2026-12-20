@@ -155,7 +155,7 @@ Due to an update to how mana is autoconsumed, some replays will no longer be vie
 
 **Upcoming MOCS Playoff Event on February 13**
 
-The first quarter of competition in the *Magic Online* Championship Series (MOCS) culminates on February 13 for the first [Playoff Event](https://web.archive.org/web/20160209000000/http://magic.wizards.com/en/content/2016-magic-online-championship-series#PlayoffEvents) of the series! Big prizes, the chance to further secure a spot on the [MOCS Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points), plus invites to the *Magic Online* Championship are all on the line for the winner of this event.
+The first quarter of competition in the *Magic Online* Championship Series (MOCS) culminates on February 13 for the first [Playoff Event](https://web.archive.org/web/20160209000000/http://magic.wizards.com/en/content/2016-magic-online-championship-series#PlayoffEvents) of the series! Big prizes, the chance to further secure a spot on the [MOCS Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points), plus invites to the *Magic Online* Championship are all on the line for the winner of this event.
 
 In addition to prizes and bragging rights, all players who play in the Playoff Event on February 13 will get a promo [Liliana of the Veil](https://web.archive.org/web/20160209000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil)!
 

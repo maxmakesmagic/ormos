@@ -83,7 +83,7 @@ Check in weekly for the latest updates!
 
 [**Magic Online Event Calendar**](https://web.archive.org/web/20220111000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Schedule**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Schedule**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [*Supreme Vintage Cube* January 12–19](#supreme)
 
@@ -111,13 +111,13 @@ Check in weekly for the latest updates!
 
 It's time for a bonus week of *Vintage Cube* with *Supreme Vintage Cube*, which is like regular *Vintage Cube*, but every pick is a first pick! You might even end up with a deck that has ten pieces of the Power 9!
 
-For more info on MTGO Supreme Draft Events, click [here](/en/articles/magiconline/2020/08-24-introducing-supreme-draft), and for a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+For more info on MTGO Supreme Draft Events, click [here](/en/articles/magiconline/2020/08-24-introducing-supreme-draft), and for a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 
 ## *Vintage Cube* Ends Tomorrow
 
-*Vintage Cube* is back for a three-week run through January 12. To see the full cube list and the list of card changes, make sure to check out [the updated Vintage Cube card list page](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+*Vintage Cube* is back for a three-week run through January 12. To see the full cube list and the list of card changes, make sure to check out [the updated Vintage Cube card list page](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 All paid accounts on file as of last week's downtime have been given a Vintage Point—good for a free entry into the *Vintage Cube* Draft League during this three-week run.
 
@@ -129,7 +129,7 @@ All paid accounts on file as of last week's downtime have been given a Vintage P
 
 On Friday, January 14, there will be a Pioneer Super Qualifier with a special start time of 2 p.m. PT (22:00 UTC). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the Neon Dynasty Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
@@ -137,7 +137,7 @@ Learn more about Super Qualifier events [here](/en/articles/uncategorised/undate
 
 On Saturday, January 15, there will be a Legacy Super Qualifier with a special start time of 5 a.m. PT (13:00 UTC). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the Neon Dynasty Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
@@ -145,7 +145,7 @@ Learn more about Super Qualifier events [here](/en/articles/uncategorised/undate
 
 On Saturday, January 15, there will be a Modern Super Qualifier with a special start time of 3 p.m. PT (23:00 UTC). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the Neon Dynasty Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
@@ -153,13 +153,13 @@ Learn more about Super Qualifier events [here](/en/articles/uncategorised/undate
 
 On Sunday, January 16, there will be an *Innistrad: Crimson Vow* Sealed Super Qualifier with a start time of 7 a.m. PT (15:00 UTC). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the Neon Dynasty Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper and Standard Challenges are never pre-empted.*
 

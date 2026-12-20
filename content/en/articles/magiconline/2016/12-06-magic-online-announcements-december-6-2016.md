@@ -119,7 +119,7 @@ Learn more about Regional Pro Tour Qualifiers for *Aether Revolt* [here](/en/art
 
 It's 2016: The Year of Modern Flashbacks! If you want to build up a collection for Modern, these Flashback Drafts add everything you draft to your collection once the event is over. Even if Modern isn't your thing, you can enjoy a leisurely Draft through the planes of the past with rotating formats each week!
 
-Triple *Gatecrash* Flashback Drafts start tomorrow and run until Wednesday, December 14 and are followed up by *Return to Ravnica* Block Drafts. Get the full schedule [here](/en/articles/uncategorised/undated/magic-online-limited-events#YearOfModernFlashbacks) and mark your calendar for the formats you're most excited about!
+Triple *Gatecrash* Flashback Drafts start tomorrow and run until Wednesday, December 14 and are followed up by *Return to Ravnica* Block Drafts. Get the full schedule [here](/en/articles/magiconline/undated/magic-online-limited-events#YearOfModernFlashbacks) and mark your calendar for the formats you're most excited about!
 
 Please note that [Realmwright](https://web.archive.org/web/20161206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Realmwright), [Ooze Flux](https://web.archive.org/web/20161206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ooze+Flux), and [Structural Collapse](https://web.archive.org/web/20161206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Structural+Collapse) will not appear in *Gatecrash* packs during drafts due to functionality issues.
 

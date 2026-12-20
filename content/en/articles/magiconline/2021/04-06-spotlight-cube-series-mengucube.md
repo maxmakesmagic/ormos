@@ -63,7 +63,7 @@ render_recovery: []
 ---
 It brings me great joy to show you the cube that I and my friends from Senigallia, Italy, my hometown, have worked on and improved for almost three years.
 
-My community is mostly Legacy and Vintage players, so it was natural for us to start with *[Magic Online](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist)*['s](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist)*[Vintage Cube](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist)*, and from there, we modified it with our personal preferences, set after set.
+My community is mostly Legacy and Vintage players, so it was natural for us to start with *[Magic Online](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist)*['s](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist)*[Vintage Cube](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist)*, and from there, we modified it with our personal preferences, set after set.
 
 The first thing we noticed was that the packs were always running out of blue cards, and we would always find ourselves with several white, red, and green cards that none of us really wanted by the end of each pack.
 

@@ -251,9 +251,9 @@ For more information about these *Magic Online* improvements, check [MTGO.com](h
 
 **June 6**—[Season 6 *Magic Online* Championship Series Finals](https://web.archive.org/web/20150526000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 7:00 a.m. Pacific (14:00 UTC)
 
-**June 3-June 6**—[*Dragons of Tarkir/Fate Reforged* Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
+**June 3-June 6**—[*Dragons of Tarkir/Fate Reforged* Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
 
-**June 7**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**June 7**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
 **May 28-June 17**—[*Modern Masters 2015 Edition* Events](/en/articles/magiconline/2015/05-04-modern-masters-2015-edition-event-schedule)
 

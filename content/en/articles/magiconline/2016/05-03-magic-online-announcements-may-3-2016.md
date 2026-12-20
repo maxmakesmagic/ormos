@@ -126,7 +126,7 @@ The 2015 *Magic Online* Champion will be decided the weekend of May 15—that's 
 
 **Watch TWO Super Leagues This Week**
 
-In his latest article, Randy Buehler announced the schedule for *two* new Super Leagues, providing us all with more ways to watch more awesome *Magic* programming on more days of the week! Get the full details [here](/en/articles/uncategorised/2016/04-20-announcing-community-super-league). If you prefer your Super League introductions in video form, you can also check this out:
+In his latest article, Randy Buehler announced the schedule for *two* new Super Leagues, providing us all with more ways to watch more awesome *Magic* programming on more days of the week! Get the full details [here](/en/articles/magiconline/2016/04-20-announcing-community-super-league). If you prefer your Super League introductions in video form, you can also check this out:
 
 The Community Super League airs Thursday nights at 6:00 p.m. PT (UTC -7), and latest season of the Vintage Super League premiers Tuesday, May 3, also at 6:00 p.m. PT.
 

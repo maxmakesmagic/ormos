@@ -109,13 +109,13 @@ Showcase Opens are scheduled as follows:
 
 <table><thead><tr><th>&#10;			<p><strong>DATE</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>TIME</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>FORMAT</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>INVITATION</strong></p>&#10;			</th>&#10;		</tr></thead><tbody><tr><td>&#10;			<p>Saturday, September 5, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>2XM Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p>Season 2 Showcase</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Sunday, September 6, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>2XM Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p>Season 2 Showcase</p>&#10;			</td>&#10;		</tr></tbody></table>
 
-Learn more about Showcase Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#shq).
+Learn more about Showcase Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#shq).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

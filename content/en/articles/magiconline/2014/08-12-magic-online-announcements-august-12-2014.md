@@ -75,7 +75,7 @@ September MOCS and MOPR Seasons Begins August 27, 2014
 
   
 
-[**2014 Magic Online Championship Series**](/en/articles/uncategorised/2014/06-03-2014-mocs-full-rules)  
+[**2014 Magic Online Championship Series**](/en/articles/magiconline/2014/06-03-2014-mocs-full-rules)\
  The MOCS 2014 September Season runs from August 27, 2014, through September 24, 2014. The promo card is:
 
 [![](https://i.ormos.uk/ba/c5/bac5c124bea77210204377b1111d60de50584a2ad855f1092b906ec5e74b3724.png)  

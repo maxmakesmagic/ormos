@@ -124,13 +124,13 @@ Showcase Opens are scheduled as follows:
 
 <table><thead><tr><th>DATE</th>&#10;			<th>TIME</th>&#10;			<th>FORMAT</th>&#10;			<th>INVITATION</th>&#10;		</tr></thead><tbody><tr><td>&#10;			<p>Saturday, May 8, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>STX Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p>Season 1 Showcase &amp; STX Championship</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Sunday, May 9, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>STX Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p>Season 1 Showcase &amp; STX Championship</p>&#10;			</td>&#10;		</tr></tbody></table>
 
-Learn more about Showcase Open events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#so).
+Learn more about Showcase Open events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#so).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2021).
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper and Standard Challenges are never pre-empted.*
 

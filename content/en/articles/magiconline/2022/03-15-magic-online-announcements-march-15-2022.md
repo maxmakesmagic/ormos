@@ -75,7 +75,7 @@ Check in weekly for the latest updates!
 
 [***Magic Online*** **Event Schedule**](https://web.archive.org/web/20220315000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Information**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Information**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [Spring All-Access Weeks with Super Qualifiers](#spring)
 
@@ -115,7 +115,7 @@ Here's the schedule of Super Qualifiers during All Access:
 
 <table><thead><tr><th>Date</th>&#10;			<th>Time</th>&#10;			<th>Event</th>&#10;			<th>Invitation</th>&#10;		</tr></thead><tbody><tr><td>Monday, March 28</td>&#10;			<td>10:00 a.m.</td>&#10;			<td>Modern Super Qualifier</td>&#10;			<td>New Capenna Championship (<em>MTG Arena</em>)</td>&#10;		</tr><tr><td>Tuesday, March 29</td>&#10;			<td>3:00 p.m.</td>&#10;			<td>Pioneer Super Qualifier</td>&#10;			<td>New Capenna Championship (<em>MTG Arena</em>)</td>&#10;		</tr><tr><td>Wednesday, March 30</td>&#10;			<td>Noon</td>&#10;			<td>NEO Limited Super Qualifier</td>&#10;			<td>New Capenna Championship (<em>MTG Arena</em>)</td>&#10;		</tr><tr><td>Thursday, March 31</td>&#10;			<td>7:00 a.m.</td>&#10;			<td>Legacy Super Qualifier</td>&#10;			<td>New Capenna Championship (<em>MTG Arena</em>)</td>&#10;		</tr><tr><td>Friday, April 1</td>&#10;			<td>7:00 a.m.</td>&#10;			<td>Modern Super Qualifier</td>&#10;			<td>New Capenna Championship (<em>MTG Arena</em>)</td>&#10;		</tr></tbody></table>
 
-Full Premier Play information can always be found on the [2022 *Magic Online* Premier Play Program Page](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program).
+Full Premier Play information can always be found on the [2022 *Magic Online* Premier Play Program Page](/en/articles/magiconline/undated/2022-magic-online-premier-play-program).
 
 For those of you who have QPs saved up, you can enter Showcase Challenges and Showcase Last Chance Events as normal, but purchasing the Mythic Event Token will allow you to easily try out new formats!
 
@@ -149,7 +149,7 @@ The return of the fan-favorite *Vintage Cube*, with updates and new cards from *
 
 On Friday, February 18, there will be a Pioneer Qualifier with a start time of 2 p.m. PT (21:00 UTC). The event costs 40 Season 1 QPs, and the winner will earn an invitation to the New Capenna Championship event on *MTG Arena*.
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
@@ -157,7 +157,7 @@ Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo
 
 On Saturday, March 19, there will be a Pauper Super Qualifier with a start time of 7 a.m. PT (14:00 UTC). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the New Capenna Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
@@ -165,13 +165,13 @@ Learn more about Super Qualifier events [here](/en/articles/uncategorised/undate
 
 On Sunday, March 20, there will be a *Kamigawa: Neon Dynasty* Sealed Super Qualifier with a start time of 5 a.m. PT (12:00 UTC). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the New Capenna Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place.
 

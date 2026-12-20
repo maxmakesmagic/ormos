@@ -126,7 +126,7 @@ Play in the upcoming [Power Nine Challenge](https://web.archive.org/web/20161025
 
 It's 2016: The Year of Modern Flashbacks! If you want to build up a collection for Modern, these Flashback Drafts add everything you draft to your collection once the event is over. Even if Modern isn't your thing, you can enjoy a leisurely Draft through the planes of the past with rotating formats each week!
 
-Triple *Innistrad* Flashback Drafts start tomorrow and run until Wednesday, November 2 and are followed up by *Dark Ascension-Innistrad-Innistrad* Drafts. Get the full schedule [here](/en/articles/uncategorised/undated/magic-online-limited-events#YearOfModernFlashbacks) and mark your calendar for the formats you're most excited about!
+Triple *Innistrad* Flashback Drafts start tomorrow and run until Wednesday, November 2 and are followed up by *Dark Ascension-Innistrad-Innistrad* Drafts. Get the full schedule [here](/en/articles/magiconline/undated/magic-online-limited-events#YearOfModernFlashbacks) and mark your calendar for the formats you're most excited about!
 
 [Top](#top)
 

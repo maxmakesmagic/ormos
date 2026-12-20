@@ -199,13 +199,13 @@ There will be an extended downtime on Wednesday, March 25, for *Magic Online*. E
 
 **March 18-April 1**—[*Rise of the Eldrazi* 6-2-2-2 Draft](/en/articles/magiconline/2015/03-10-magic-online-announcements-march-10-2015#ROEflashback)
 
-**March 25-March 27**—[Modern Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule)
+**March 25-March 27**—[Modern Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule)
 
-**March 28**—[Modern Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule) 9:00 a.m. Pacific (16:00 UTC)
+**March 28**—[Modern Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule) 9:00 a.m. Pacific (16:00 UTC)
 
-**March 25-March 28**—[*Khans of Tarkir/Fate Reforged* Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule)
+**March 25-March 28**—[*Khans of Tarkir/Fate Reforged* Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule)
 
-**March 29**—[*Khans of Tarkir/Fate Reforged* Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule) 9:00 a.m. Pacific (16:00 UTC)
+**March 29**—[*Khans of Tarkir/Fate Reforged* Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule) 9:00 a.m. Pacific (16:00 UTC)
 
 **April 3-April 6**—[*Dragon of Tarkir* Prerelease Events](/en/articles/magiconline/2015/03-09-dragons-of-tarkir-prerelease-and-release-events#prerelease) 
 

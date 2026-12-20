@@ -148,7 +148,7 @@ You'll then do battle with other like-minded adventurers wielding any of these t
 
 ## Super Qualifiers Added in July
 
-The following Super Qualifier events have been added to the [*Magic Online* calendar](https://web.archive.org/web/20210720000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info) and [Premier Play info page](/en/articles/uncategorised/undated/mtgo-premier-play-2021):
+The following Super Qualifier events have been added to the [*Magic Online* calendar](https://web.archive.org/web/20210720000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info) and [Premier Play info page](/en/articles/magiconline/undated/mtgo-premier-play-2021):
 
 <table><thead><tr><th>Date</th>&#10;			<th>Time</th>&#10;			<th>Event</th>&#10;			<th>Format</th>&#10;			<th>Feeds</th>&#10;		</tr></thead><tbody><tr><td>Saturday, July 24, 2021</td>&#10;			<td>7:00 a.m.</td>&#10;			<td>Limited Super Qualifier</td>&#10;			<td>MH2 Sealed*</td>&#10;			<td>Upcoming Set Championship (<em>MTG Arena</em>)</td>&#10;		</tr><tr><td>Sunday, July 25, 2021</td>&#10;			<td>7:00 a.m.</td>&#10;			<td>Modern Super Qualifier</td>&#10;			<td>Modern</td>&#10;			<td>Upcoming Set Championship (<em>MTG Arena</em>)</td>&#10;		</tr><tr><td>Friday, July 30, 2021</td>&#10;			<td>2:00 p.m.</td>&#10;			<td>Pioneer Super Qualifier</td>&#10;			<td>Pioneer</td>&#10;			<td>Upcoming Set Championship (<em>MTG Arena</em>)</td>&#10;		</tr></tbody></table>
 
@@ -169,7 +169,7 @@ And for all you Cube fans at home, after the *Adventures in the Forgotten Realms
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper and Standard Challenges are never pre-empted.*
 

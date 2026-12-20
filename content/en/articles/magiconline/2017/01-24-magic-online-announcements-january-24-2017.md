@@ -171,7 +171,7 @@ Duel Scene | Fixed an error that was preventing players from tapping newly playe
 
 Commander | [Thelon of Havenwood](https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelon+of+Havenwood) is providing bonuses to Thallids with spore counters correctly.
 
-Commander | Added a commander damage display. [Learn more in Alli Medwin’s article.](/en/articles/uncategorised/2017/01-18-aether-or)
+Commander | Added a commander damage display. [Learn more in Alli Medwin’s article.](/en/articles/magiconline/2017/01-18-aether-or)
 
 Modern | Fixed an error that would sometimes cause [Hero of Bladehold](https://web.archive.org/web/20170124000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Bladehold)'s tokens to enter the battlefield but not be attacking.
 

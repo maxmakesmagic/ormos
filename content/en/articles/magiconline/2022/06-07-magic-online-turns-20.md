@@ -73,7 +73,7 @@ render_recovery: []
 
 While many online games would consider it a success to see their twentieth month, *Magic: The Gathering Online* wraps up its twentieth year on June 24! We want to celebrate this milestone with our players this June, including awarding one of the coolest—and biggest—single prizes in *Magic Online* history!
 
-There's a lot on deck: the *[Vintage Cube](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist)* has returned and will run until June 30, the $70,000 [Champions Showcase](#showcase) airs on June 18, and the All-Access Mythic Event Token is back in the *Magic Online* store—which could be just the thing to help some talented mage out there win a playset of nearly every booster release on *Magic Online*\* in the [20th Anniversary Series](#20th)!
+There's a lot on deck: the *[Vintage Cube](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist)* has returned and will run until June 30, the $70,000 [Champions Showcase](#showcase) airs on June 18, and the All-Access Mythic Event Token is back in the *Magic Online* store—which could be just the thing to help some talented mage out there win a playset of nearly every booster release on *Magic Online*\* in the [20th Anniversary Series](#20th)!
 
 You don't need great *Magic* talent or a Mythic Event Token to come away with something, though. Every account created before June 7 will receive 100 Play Points during the celebration! That's a free *Vintage Cube* Draft or Constructed League, or simply 100 Play Points toward whatever you want to do! Also, these accounts will receive a 20th Anniversary Avatar based on the age of the account after the celebration is over:
 
@@ -117,7 +117,7 @@ The [2022 *Magic Online* Champions Showcase Season 1 event](https://magic.gg/eve
 
 Want to play in a future Champions Showcase yourself? There are four Showcase Challenge tournaments in June during the availability window of the [All-Access Mythic Event Token](#token). Each event costs 40 Qualifier Points to enter, and the Top 8 move a step closer to Season 2's Showcase. Pick up the Mythic Event Token, and you won't need a collection to compete in these Showcase Challenge events with the decks of your choice!
 
-*Magic Online*'s Premier Play information can be [found here](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program). *(Note: The Pauper event scheduled for June 25 has been moved to June 18.)*
+*Magic Online*'s Premier Play information can be [found here](/en/articles/magiconline/undated/2022-magic-online-premier-play-program). *(Note: The Pauper event scheduled for June 25 has been moved to June 18.)*
 
 # A Lovely Vintage
 

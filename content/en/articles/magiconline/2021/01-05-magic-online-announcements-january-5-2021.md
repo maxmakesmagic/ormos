@@ -107,7 +107,7 @@ The popular tokens from Eternal Weekend (you know the ones: they grant access to
 
 Another update in, this time with *Commander Legends* cards in the mix. This is easily the most common request we get, so . . . we hear you. More *Vintage Cube*. That's why we're running it for a few weeks until January 13!
 
-For a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+For a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 
@@ -124,7 +124,7 @@ The alternative play schedule that was announced in the *Zendikar Rising* set ar
 
 On Saturday, January 9, there will be a *Zendikar Rising* Sealed Super Qualifier with a special start time of 5 a.m. PT! The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the *Kaldheim* Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#sq).
 
 * * *
 
@@ -132,13 +132,13 @@ Learn more about Super Qualifier events [here](/en/articles/uncategorised/undate
 
 On Sunday, January 10, there will be a *Zendikar Rising* Sealed Qualifier at 7 a.m. PT! The entry fee is 40 MOCS Qualifier Points. The winner qualifies for the *Kaldheim* Championship on *MTG Arena*.
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#ptq).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#ptq).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

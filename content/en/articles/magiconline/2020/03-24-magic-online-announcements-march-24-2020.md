@@ -101,7 +101,7 @@ As part of our initiatives to give you [more ways to play at home](/en/articles/
 
 And in order to make the Super Qualifiers as exciting as possible, we've added more prizes! Players who earn 65th place through 128th place will receive 100 Play Points. These prizes are in addition to those previously announced. And, because we intend this to be a quality of the Super Qualifier events as a whole, we're *retroactively adding these* to events that have already concluded! Players who earned these prizes will have them granted before the end of this week.
 
-Get event info [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#sq), read more about MTGO Super Qualifiers [here](https://magic.gg/news/announcing-magic-online-super-qualifiers), or check out the schedule below:
+Get event info [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#sq), read more about MTGO Super Qualifiers [here](https://magic.gg/news/announcing-magic-online-super-qualifiers), or check out the schedule below:
 
 <table><thead><tr><th>Date</th>&#10;			<th>Time (PDT)</th>&#10;			<th>Format</th>&#10;			<th>PT</th>&#10;		</tr></thead><tbody><tr><td>&#10;			<p>Tuesday, March 24, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>3:00 AM</p>&#10;			</td>&#10;			<td>&#10;			<p>THB Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p>Series 2</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Tuesday, March 24, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>3:00 PM</p>&#10;			</td>&#10;			<td>&#10;			<p>Standard</p>&#10;			</td>&#10;			<td>&#10;			<p>Series 2</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Wednesday, March 25, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>12:00 PM</p>&#10;			</td>&#10;			<td>&#10;			<p>THB Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p>Series 2</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Thursday, March 26, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 AM</p>&#10;			</td>&#10;			<td>&#10;			<p>Legacy</p>&#10;			</td>&#10;			<td>&#10;			<p>Series 2</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Friday, March 27, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 AM</p>&#10;			</td>&#10;			<td>&#10;			<p>THB Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p>Series 2</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Friday, March 27, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>3:00 PM</p>&#10;			</td>&#10;			<td>&#10;			<p>Pioneer</p>&#10;			</td>&#10;			<td>&#10;			<p>Series 2</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Saturday, March 28, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>12:00 AM</p>&#10;			</td>&#10;			<td>&#10;			<p>Modern</p>&#10;			</td>&#10;			<td>&#10;			<p>Series 2</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Saturday, March 28, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>12:00 PM</p>&#10;			</td>&#10;			<td>&#10;			<p>Pioneer</p>&#10;			</td>&#10;			<td>&#10;			<p>Series 2</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Sunday, March 29, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>12:00 AM</p>&#10;			</td>&#10;			<td>&#10;			<p>THB Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p>Series 2</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Monday, March 30, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 AM</p>&#10;			</td>&#10;			<td>&#10;			<p>Modern</p>&#10;			</td>&#10;			<td>&#10;			<p>Series 2</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Tuesday, March 31, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>3:00 AM</p>&#10;			</td>&#10;			<td>&#10;			<p>THB Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p>Series 2</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Tuesday, March 31, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>3:00 PM</p>&#10;			</td>&#10;			<td>&#10;			<p>Pauper</p>&#10;			</td>&#10;			<td>&#10;			<p>Series 2</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Wednesday, April 1, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>12:00 PM</p>&#10;			</td>&#10;			<td>&#10;			<p>THB Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p>Series 2</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Thursday, April 2, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 AM</p>&#10;			</td>&#10;			<td>&#10;			<p>Legacy</p>&#10;			</td>&#10;			<td>&#10;			<p>Series 2</p>&#10;			</td>&#10;		</tr></tbody></table>
 
@@ -133,25 +133,25 @@ Redemptions for *Throne of Eldraine* end this week on Wednesday, March 25. For m
 
 ## Limited PTQ Saturday
 
-On Saturday, March 28, there will be a Limited PTQ at 7 a.m. PT! The set will be *Theros Beyond Death*, and the event will cost 1 Red Limited PTQ Token. You can also join with 40 [MOCS Qualifier Points](/en/articles/uncategorised/undated/mtgo-premier-play-2020). The winner qualifies for their choice of events in Series 2 of the [2020 Players Tour](https://magic.gg/players-tour) later this spring.
+On Saturday, March 28, there will be a Limited PTQ at 7 a.m. PT! The set will be *Theros Beyond Death*, and the event will cost 1 Red Limited PTQ Token. You can also join with 40 [MOCS Qualifier Points](/en/articles/magiconline/undated/mtgo-premier-play-2020). The winner qualifies for their choice of events in Series 2 of the [2020 Players Tour](https://magic.gg/players-tour) later this spring.
 
 *NOTE: Any remaining Red Limited PTQ Super Qualifier Entry Tokens must be used by April 5, the date of the last* Magic Online *PTQ Super Qualifier of this qualifying round. As a reminder, these Tokens can be used for either Limited or Constructed PTQ Super Qualifier events.*
 
 *Reminder: Players already qualified for PT Series 2 cannot compete in these single-slot events.*
 
-Learn more about Players Tour Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#ptq).
+Learn more about Players Tour Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#ptq).
 
 * * *
 
 ## Modern PTQ Sunday
 
-On Sunday, March 29, there will be a Modern PTQ at 9 a.m. PT! The entry fee is 1 Red PTQ Finals Token or 40 [MOCS Qualifier Points](/en/articles/uncategorised/undated/mtgo-premier-play-2020). The winner qualifies for their choice of events in Series 2 of the [2020 Players Tour](https://magic.gg/players-tour) later this spring.
+On Sunday, March 29, there will be a Modern PTQ at 9 a.m. PT! The entry fee is 1 Red PTQ Finals Token or 40 [MOCS Qualifier Points](/en/articles/magiconline/undated/mtgo-premier-play-2020). The winner qualifies for their choice of events in Series 2 of the [2020 Players Tour](https://magic.gg/players-tour) later this spring.
 
 *NOTE: Any remaining Red Limited PTQ Super Qualifier Entry Tokens must be used by April 5, the date of the last* Magic Online *PTQ Super Qualifier of this qualifying round. As a reminder, these Tokens can be used for either Limited or Constructed PTQ Super Qualifier events.*
 
 *Reminder: Players already qualified for PT Series 2 cannot compete in these single-slot events.*
 
-Learn more about Players Tour Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#ptq).
+Learn more about Players Tour Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#ptq).
 
 * * *
 
@@ -163,7 +163,7 @@ Qualifier Points from the current season will expire and be removed from account
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 The *Magic Online* Format Challenges continue every weekend for Standard, Pioneer, Modern, Vintage, Legacy, and Pauper formats except when replaced by Showcase Challenges during scheduled Showcase Challenge dates. *NOTE: The Vintage Challenge happens every weekend regardless of scheduled Showcase Challenges.*
 

@@ -118,7 +118,7 @@ Learn more about *Magic Online* Pro Tour Qualifiers [here](https://web.archive.o
 
 **Upcoming Standard MOCS Playoff on Saturday, August 5**
 
-The third quarter of competition in the *Magic Online* Championship Series (MOCS) culminates on August 5 for the third [Playoff Event](https://web.archive.org/web/20170801000000/http://magic.wizards.com/en/content/2017-magic-online-championship-series#PlayoffEvents) of the series! Big prizes, the chance to move up the [MOCS Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points), plus invitations to the *Magic Online* Championship and *Pro Tour Ixalan* are all on the line in this event.
+The third quarter of competition in the *Magic Online* Championship Series (MOCS) culminates on August 5 for the third [Playoff Event](https://web.archive.org/web/20170801000000/http://magic.wizards.com/en/content/2017-magic-online-championship-series#PlayoffEvents) of the series! Big prizes, the chance to move up the [MOCS Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points), plus invitations to the *Magic Online* Championship and *Pro Tour Ixalan* are all on the line in this event.
 
 Learn more about the 2017 *Magic Online* Championship Series and how to qualify for future Playoff Events [here](https://web.archive.org/web/20170801000000/http://magic.wizards.com/en/content/2017-magic-online-championship-series).
 

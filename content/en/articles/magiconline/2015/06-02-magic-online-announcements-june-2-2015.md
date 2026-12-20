@@ -144,7 +144,7 @@ Learn more about the *Magic Online* Championship Series [here](https://web.archi
 
 Attention all Pro Tour hopefuls, a Pro Tour Qualifier (PTQ) is approaching! The *Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries begin tomorrow, June 3, and run through Saturday, June 6. We hope to see you in the PTQ Finals on Sunday, June 7!
 
-Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar).
+Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar).
 
 [Top](#top)
 
@@ -180,9 +180,9 @@ Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/art
 
 **June 6**—[Season 6 *Magic Online* Championship Series Finals](https://web.archive.org/web/20150602000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 7:00 a.m. Pacific (14:00 UTC)
 
-**June 3-June 6**—[*Dragons of Tarkir/Fate Reforged* Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
+**June 3-June 6**—[*Dragons of Tarkir/Fate Reforged* Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
 
-**June 7**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**June 7**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
 **Now-June 17**—[*Modern Masters 2015 Edition* Events](/en/articles/magiconline/2015/05-04-modern-masters-2015-edition-event-schedule)
 

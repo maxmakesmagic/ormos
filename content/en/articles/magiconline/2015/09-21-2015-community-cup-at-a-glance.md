@@ -77,7 +77,7 @@ In Stipulation Draft, players are confounded by deck-building restrictions that 
 
 [Watch Legacy Cube Stipulation Draft coverage on Twitch!](http://www.twitch.tv/magic/v/16789848?t=20m59s)
 
-[Read the full written coverage!](/en/articles/uncategorised/2015/09-19-stipulation-cube-the-community-sets-the-pace)
+[Read the full written coverage!](/en/articles/magiconline/2015/09-19-stipulation-cube-the-community-sets-the-pace)
 
 * * *
 
@@ -137,7 +137,7 @@ The most delicious event of the Community Cup, Ironroot Chef, asks players to pu
 
 [Watch Ironroot Chef coverage on Twitch!](http://www.twitch.tv/magic/v/16955120?t=17m22s)
 
-[Read the full written coverage!](/en/articles/uncategorised/2015/09-20-ironroot-chef-just-desserts)
+[Read the full written coverage!](/en/articles/magiconline/2015/09-20-ironroot-chef-just-desserts)
 
 * * *
 
@@ -163,7 +163,7 @@ With the teams neck-and-neck, the Community Cup Champions would be crowned based
 
 [Watch *Magic Online Battle for Zendikar* Draft coverage on Twitch!](http://www.twitch.tv/magic/v/16955120?t=315m38s)
 
-[Read the full written coverage!](/en/articles/uncategorised/2015/09-20-battle-for-zendikar-booster-draft)
+[Read the full written coverage!](/en/articles/magiconline/2015/09-20-battle-for-zendikar-booster-draft)
 
 * * *
 

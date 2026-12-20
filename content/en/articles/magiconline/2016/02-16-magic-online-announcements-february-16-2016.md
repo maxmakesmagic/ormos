@@ -208,7 +208,7 @@ We look forward to seeing you on February 21 for the latest Monthly Event! Learn
 
 A Standard Regional Pro Tour Qualifier (RPTQ) is coming up on February 20. Please note, these events are only open to players who have qualified through an in-store qualifier event.
 
-Learn more about *Magic Online* Regional Pro Tour Qualifiers [here](/en/articles/uncategorised/undated/magic-online-regional-ptqs).
+Learn more about *Magic Online* Regional Pro Tour Qualifiers [here](/en/articles/magiconline/undated/magic-online-regional-ptqs).
 
 [Top](#top)
 

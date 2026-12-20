@@ -151,7 +151,7 @@ Learn more about Magic Online Pro Tour Qualifiers [here](https://web.archive.org
 
 A *Magic Online* Championship Series (MOCS) *Hour of Devastation*/*Amonkhet* Sealed Monthly Event is coming up on July 22! Players can enter the event with 35 Qualifier Points (QPs), and top finishers qualify for the last remaining Playoff Event on November 11.
 
-Monthly and Playoff Events also award top players MOCS Leaderboard Points for the year. Top players on the [Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points) at the end of the 2017 MOCS will qualify for the year-end Championship event.
+Monthly and Playoff Events also award top players MOCS Leaderboard Points for the year. Top players on the [Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points) at the end of the 2017 MOCS will qualify for the year-end Championship event.
 
 We look forward to seeing you on July 22 for the latest Monthly Event! Learn more about the 2017 *Magic Online* Championship Series [here](https://web.archive.org/web/20170718000000/http://magic.wizards.com/en/content/2017-magic-online-championship-series).
 

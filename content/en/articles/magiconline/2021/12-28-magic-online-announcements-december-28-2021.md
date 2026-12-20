@@ -75,7 +75,7 @@ Check in weekly for the latest updates!
 
 [**Magic Online Event Calendar**](https://web.archive.org/web/20211228000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Schedule**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Schedule**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [*Vintage Cube* Is Back: December 22–January 12](#cube)
 
@@ -99,7 +99,7 @@ Check in weekly for the latest updates!
 
 ## *Vintage Cube* Is Back: December 22–January 12
 
-*Vintage Cube* is back for a three-week run through January 12. To see the full cube list and the list of card changes, make sure to check out [the updated Vintage Cube card list page](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+*Vintage Cube* is back for a three-week run through January 12. To see the full cube list and the list of card changes, make sure to check out [the updated Vintage Cube card list page](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 All paid accounts on file as of last week's downtime have been given a Vintage Point—good for a free entry into the *Vintage Cube* Draft League during this three-week run.
 
@@ -123,7 +123,7 @@ Showcase Qualifiers are scheduled as follows:
 | --- | --- | --- | --- |
 | Sunday, January 2, 2021 | 6:00 a.m. | Pioneer | MOCS Showcase &amp; Neon Dynasty Championship |
 
-Learn more about Showcase Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#shq).
+Learn more about Showcase Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#shq).
 
 * * *
 
@@ -131,7 +131,7 @@ Learn more about Showcase Qualifier events [here](/en/articles/uncategorised/und
 
 On Sunday, January 2, there will be a Pioneer Qualifier with a start time of 11 a.m. PT (19:00 UTC). The event costs 40 QPs (Season 1), and the winner will earn an invitation to the *Neon Dynasty* Championship event on *MTG Arena*.
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#ptq).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#ptq).
 
 * * *
 
@@ -151,13 +151,13 @@ Full details on this event can be found at our convention partner Pastimes Event
 
 ## Format Change for MOCS Showcase Opens
 
-We have updated the format for the 2021 Season 3-ending MOCS Showcase Open events on January 8–9. These events will now use *Modern Horizons 2* product. The entry option for each event will be 50 Event Tickets or 500 Play Points, and prizes will contain *Modern Horizons 2* product. Our [event schedule page](https://web.archive.org/web/20211228000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info) and [2021 MOCS info page](/en/articles/uncategorised/undated/mtgo-premier-play-2021) now reflect this change.
+We have updated the format for the 2021 Season 3-ending MOCS Showcase Open events on January 8–9. These events will now use *Modern Horizons 2* product. The entry option for each event will be 50 Event Tickets or 500 Play Points, and prizes will contain *Modern Horizons 2* product. Our [event schedule page](https://web.archive.org/web/20211228000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info) and [2021 MOCS info page](/en/articles/magiconline/undated/mtgo-premier-play-2021) now reflect this change.
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper and Standard Challenges are never pre-empted.*
 

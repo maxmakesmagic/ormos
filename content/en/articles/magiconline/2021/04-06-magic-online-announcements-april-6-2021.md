@@ -109,7 +109,7 @@ For a full list cards and an explanation of archetypes, check out [Natalie's art
 
 The Sealed Qualifier event for April 25 at 2 p.m. on MTGO has been changed from a *Strixhaven: School of Mages* Sealed Qualifier to a *Time Spiral Remastered* Sealed Qualifier. This change does not affect the *Strixhaven: School of Mages* Sealed Showcase Qualifier event earlier that same day.
 
-You can view this update on the [MTGO Premier Play page](/en/articles/uncategorised/undated/mtgo-premier-play-2021) and [MTGO event schedule](https://web.archive.org/web/20210406000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info).
+You can view this update on the [MTGO Premier Play page](/en/articles/magiconline/undated/mtgo-premier-play-2021) and [MTGO event schedule](https://web.archive.org/web/20210406000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info).
 
 * * *
 
@@ -119,7 +119,7 @@ Players looking to prove their mettle against the best players in *Magic Online*
 
 First up on Saturday, April 10, we have the Standard (6 a.m. PT), Modern (8 a.m. PT), and Vintage (10 a.m. PT) Showcase Challenges. Then on Sunday, April 11, we finish off with the Pioneer (6 a.m. PT), Legacy (8 a.m. PT), and *Kaldheim* Sealed (9 a.m. PT) Showcase Challenges. Each of these events requires 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in April.
 
-Learn more about Showcase Challenge events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#schallenges).
+Learn more about Showcase Challenge events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#schallenges).
 
 * * *
 
@@ -139,13 +139,13 @@ Each of these events will let you enter with two Mythic Event Tokens. That means
 
 All times listed in Pacific time (UTC-7).
 
-Curious about how Super Qualifiers work? Full details are available [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#sq).
+Curious about how Super Qualifiers work? Full details are available [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#sq).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2021).
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

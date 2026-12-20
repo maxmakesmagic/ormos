@@ -144,7 +144,7 @@ New to *Magic Online* Events are designed to help you hone your *Magic Online* p
 
 ### Scheduled New to *Magic Online* Events
 
-These Events run every Friday, Saturday and Sunday at [set times](/en/articles/uncategorised/2016/02-17-events-schedule#newplayer). They cost 5 New Player Points to play (which come included with every new account) and give you a chance to experience Sealed play with the latest sets. You can find these events within the Play Lobby, with the following filter settings:
+These Events run every Friday, Saturday and Sunday at [set times](/en/articles/magiconline/2016/02-17-events-schedule#newplayer). They cost 5 New Player Points to play (which come included with every new account) and give you a chance to experience Sealed play with the latest sets. You can find these events within the Play Lobby, with the following filter settings:
 
 ![](http://www.wizards.com/mtg/images/digital/magiconline/play_lobby_scheduled.png)
 
@@ -172,6 +172,6 @@ Used all your New Player Points, but want to play more? Enter into Scheduled Eve
 
 These tips and resources will help set your path to greatness. Head over to the News and Help Resources [article](/en/articles/feature/2013/10-14-magic-onlines-news-and-help-resources-2) to learn the best ways to stay current on *Magic Online* news, as well as where to go when you need assistance. You can also dive into the What is *Magic Online* [page](https://web.archive.org/web/20150506000000/http://magic.wizards.com/en/gameinfo/products/magiconline/whatismagiconline) for tons of video tutorials of the client.
 
-Want to get more cards for your collection? You can purchase booster packs and other products from the Store Scene. You can also win booster packs through certain events! Check out the Events Schedule [page](/en/articles/uncategorised/2016/02-17-events-schedule) for current *Magic Online* events.
+Want to get more cards for your collection? You can purchase booster packs and other products from the Store Scene. You can also win booster packs through certain events! Check out the Events Schedule [page](/en/articles/magiconline/2016/02-17-events-schedule) for current *Magic Online* events.
 
 [Return to Top](#top)

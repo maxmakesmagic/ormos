@@ -83,7 +83,7 @@ The Daily *Magic* Update is a roundup of everything *Magic* you should know on F
 
 1.  [MOCS to the Max!](http://www.toplevelpodcast.com/mocs-to-the-max/) | Top 8 Podcast | Patrick Chapin and Mike Flores
 
-The [*Magic Online* Championship Series Playoff Event might be the toughest tournament](/en/articles/uncategorised/2016/02-18-recapping-the-standard-mocsbattle-of-the-simons) around these days, which makes its results of particular interest to format detectives Patrick Chapin and Mike Flores. Here they explore their favorite decks, powerful strategies, and what it means to "splash" [Nissa, Voice of Zendikar](https://web.archive.org/web/20160219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar) in a nearly mono-red deck.
+The [*Magic Online* Championship Series Playoff Event might be the toughest tournament](/en/articles/magiconline/2016/02-18-recapping-the-standard-mocsbattle-of-the-simons) around these days, which makes its results of particular interest to format detectives Patrick Chapin and Mike Flores. Here they explore their favorite decks, powerful strategies, and what it means to "splash" [Nissa, Voice of Zendikar](https://web.archive.org/web/20160219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nissa%2C+Voice+of+Zendikar) in a nearly mono-red deck.
 
 # What to Watch This Weekend
 

@@ -142,7 +142,7 @@ TMSL airs Tuesdays (like this one!) at 5 p.m. on [twitch.tv/magic](https://www.t
 
 A *Magic Online* Championship Series Monthly Event will take place this Saturday, February 24, starting at 7 a.m. The format will be *Rivals of Ixalan*-*Ixalan* Sealed, and players can enter the event with 35 Qualifier Points (QPs). Top finishers qualify for the Playoff Event on May 5 (the format for which will be Modern).
 
-Monthly and Playoff Events also award top players MOCS Leaderboard Points for the year. Top players on the [Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points) at the end of the 2018 MOCS will qualify for the year-end Championship.
+Monthly and Playoff Events also award top players MOCS Leaderboard Points for the year. Top players on the [Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points) at the end of the 2018 MOCS will qualify for the year-end Championship.
 
 * * *
 

@@ -282,7 +282,7 @@ render_recovery:
   - Scattershot Archer
   occurrences: 346
 ---
-The [2009 Magic Online Live Series](/en/articles/uncategorised/2009/04-02-2009-magic-online-live-series) made its second stop at Gen Con, awarding a total of $5000 to players. Click below to launch the draft viewer to see how they drafted.
+The [2009 Magic Online Live Series](/en/articles/magiconline/2009/04-02-2009-magic-online-live-series) made its second stop at Gen Con, awarding a total of $5000 to players. Click below to launch the draft viewer to see how they drafted.
 
 [](https://web.archive.org/web/20140524163702/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=mol2009gencon)
 

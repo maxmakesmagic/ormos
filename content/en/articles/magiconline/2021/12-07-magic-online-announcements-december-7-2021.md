@@ -75,7 +75,7 @@ Check in weekly for the latest updates!
 
 [***Magic Online*** **Event Calendar**](https://web.archive.org/web/20211207000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**Premier Play Schedule – Current Season**](/en/articles/uncategorised/undated/mtgo-premier-play-2021#season3)
+[**Premier Play Schedule – Current Season**](/en/articles/magiconline/undated/mtgo-premier-play-2021#season3)
 
 [Congratulations Yuuki Ichikawa and Toru Saito!](#congrats)
 
@@ -197,7 +197,7 @@ On Friday, December 10, there will be a Vintage Qualifier with a special start t
 
 **NOTE**: This is the last Qualifier event that accepts Season 3 QPs as entry.
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#ptq).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#ptq).
 
 * * *
 
@@ -207,7 +207,7 @@ Players looking to prove their mettle against the best players in *Magic Online*
 
 On Saturday, December 11, we have the Modern Showcase Challenge at 8 a.m. PT (16:00 UTC), and on Sunday, December 12, we finish things off with the Pioneer Showcase Challenge at 6 a.m. PT (14:00). Each of these events requires 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in December.
 
-Learn more about Showcase Challenge events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#schallenges).
+Learn more about Showcase Challenge events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#schallenges).
 
 * * *
 
@@ -219,7 +219,7 @@ These five-round events cost either 30 Event Tickets plus 40 Qualifier Points, o
 
 Note that Limited, Standard, and Vintage Preliminaries during this period will fire normally.
 
-Learn more about Last Chance events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#slce).
+Learn more about Last Chance events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#slce).
 
 * * *
 
@@ -240,7 +240,7 @@ Full details on the 2022 season will be available next week. To help schedule yo
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper, Vintage, and Standard Challenges are never pre-empted.*
 

@@ -90,7 +90,7 @@ Check in weekly for the latest updates!
 
 ***Modern Masters 2017 Edition* events begin tomorrow, March 22**
 
-*Modern Masters 2017* will be on *Magic Online* starting tomorrow! Jump online and get ready to Draft like a master! [Find out more details here](/en/articles/uncategorised/2017/03-15-modern-masters-2017-edition-events-and-constructed-event-changes).
+*Modern Masters 2017* will be on *Magic Online* starting tomorrow! Jump online and get ready to Draft like a master! [Find out more details here](/en/articles/magiconline/2017/03-15-modern-masters-2017-edition-events-and-constructed-event-changes).
 
 [Top](#top)
 

@@ -105,7 +105,7 @@ For *Kaldheim* season's alternative play, we have quite the variety for you. Ple
 
 Tarkir at its best: five clans of three colors, powerful creatures hidden face down as morphs, and infinite possibilities. The Triple Khans Flashback event opens Wednesday, February 3, and lasts for a week!
 
-For more info about MTGO Limited events, [click here](/en/articles/uncategorised/undated/magic-online-limited-events#Cubeflashbackgauntlet).
+For more info about MTGO Limited events, [click here](/en/articles/magiconline/undated/magic-online-limited-events#Cubeflashbackgauntlet).
 
 * * *
 
@@ -113,13 +113,13 @@ For more info about MTGO Limited events, [click here](/en/articles/uncategorised
 
 On Saturday, February 6, there will be a *Kaldheim* Sealed Super Qualifier with a start time of 7 a.m. PT! The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the *Kaldheim* Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#sq).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 
@@ -131,7 +131,7 @@ Check out [this page](https://web.archive.org/web/20210202000000/http://magic.wi
 
 ## 2020 *Magic Online* Champions Showcase Seasons 2 & 3
 
-March 13–14 is going to be an exciting weekend of *Magic Online*, featuring **both** of the two remaining 2020 Champions Showcase events! Interested in playing in a Showcase event yourself? There's still time to [qualify for 2021's upcoming Champions Showcase events](/en/articles/uncategorised/undated/mtgo-premier-play-2021#calendar).
+March 13–14 is going to be an exciting weekend of *Magic Online*, featuring **both** of the two remaining 2020 Champions Showcase events! Interested in playing in a Showcase event yourself? There's still time to [qualify for 2021's upcoming Champions Showcase events](/en/articles/magiconline/undated/mtgo-premier-play-2021#calendar).
 
 <table><thead><tr><td>&#10;			<p><strong>2020 Showcase</strong></p>&#10;			</td>&#10;			<td>&#10;			<p><strong>Date</strong></p>&#10;			</td>&#10;			<td>&#10;			<p><strong>Start Time</strong></p>&#10;			</td>&#10;			<td>&#10;			<p><strong>Formats</strong></p>&#10;			</td>&#10;		</tr></thead><thead></thead><tbody><tr><td>&#10;			<p>Season 2</p>&#10;			</td>&#10;			<td>&#10;			<p>Saturday, March 13, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>10 a.m. PT</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Vintage Cube</em> Draft, Modern</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Season 3</p>&#10;			</td>&#10;			<td>&#10;			<p>Sunday, March 14, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>10 a.m. PT</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Vintage Cube</em> Draft, Modern</p>&#10;			</td>&#10;		</tr></tbody></table>
 

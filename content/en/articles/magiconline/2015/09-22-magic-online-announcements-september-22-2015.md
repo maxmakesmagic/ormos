@@ -165,7 +165,7 @@ The *Magic Online Battle for Zendikar* Prerelease begins on Friday, October 9! W
 
 No PTQ events this weekend on *Magic Online*. There are most likely *Battle for Zendikar* Prerelease events running at your local game store, though! Enjoy the new set and check back on *Magic Online* next week for another shot at the Pro Tour, as well as information about the *Magic Online* *Battle for Zendikar* Prerelease.
 
-Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch).
+Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch).
 
 [Top](#top)
 
@@ -179,7 +179,7 @@ We'll be updating our prize splitting policy tomorrow, Wednesday, September 23. 
 
 *All prize splits are done at the players' own risk, and* Magic Online *will not enforce any agreed-upon splits in any situation."*
 
-Again, this change will be taking place tomorrow, during the downtime. Players will be able to find the updated text on the [*Magic Online* User Agreement page](/en/articles/uncategorised/2016/06-15-magic-online-user-agreement).
+Again, this change will be taking place tomorrow, during the downtime. Players will be able to find the updated text on the [*Magic Online* User Agreement page](/en/articles/magiconline/2016/06-15-magic-online-user-agreement).
 
 [Top](#top)
 
@@ -248,13 +248,13 @@ The second important change has to do with Premier Swiss events. Previously, whe
 
 **September 23–October 9**—[Legacy Cube Events](/en/articles/magiconline/2015/09-15-magic-online-announcements-september-15-2015#item3)
 
-**September 30–October 2**—[Modern Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
+**September 30–October 2**—[Modern Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
 
-**September 30–October 3**—[*Magic Origins* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
+**September 30–October 3**—[*Magic Origins* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
 
-**October 3**—[Modern Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 9:00 a.m. Pacific (16:00 UTC)
+**October 3**—[Modern Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 9:00 a.m. Pacific (16:00 UTC)
 
-**October 4**—[*Magic Origins* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**October 4**—[*Magic Origins* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
 **October 21–23**—[Season 10 *Magic Online* Championship Series Preliminaries](https://web.archive.org/web/20150922000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 
 

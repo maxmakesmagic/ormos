@@ -146,7 +146,7 @@ Prereleases aren't the only thing that's changing after the Wednesday, October 5
 
 We recently released some [additional information](/en/articles/magiconline/2016/10-04-treasure-chest-information) on *Magic Online* Treasure Chests!
 
-Read the original announcement for Treasure Chests [here.](/en/articles/uncategorised/2016/09-29-announcing-treasure-chests)
+Read the original announcement for Treasure Chests [here.](/en/articles/magiconline/2016/09-29-announcing-treasure-chests)
 
 [Top](#top)
 

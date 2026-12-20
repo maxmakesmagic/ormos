@@ -186,7 +186,7 @@ We apologize for this error in communication and would like to make it up to pla
 
 Attention all Pro Tour hopefuls, a Pro Tour Qualifier (PTQ) is approaching! The *Magic Origins* Sealed Pro Tour Qualifier Preliminaries begin tomorrow, August 5, and run through Saturday, August 8. We hope to see you in the PTQ Finals on Sunday, August 9!
 
-Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar).
+Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar).
 
 [Top](#top)
 
@@ -285,11 +285,11 @@ We are aware of, and working to address, an issue where Event Tickets are missin
 
 **August 5-August 7**—[Season 8 *Magic Online* Championship Series Preliminaries](https://web.archive.org/web/20150804000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 
 
-**August 5-August 8**—[*Magic Origins* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
+**August 5-August 8**—[*Magic Origins* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
 
 **August 8**—[Season 8 *Magic Online* Championship Series Finals](https://web.archive.org/web/20150804000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 7:00 a.m. Pacific (14:00 UTC)
 
-**August 9**—[*Magic Origins* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**August 9**—[*Magic Origins* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
 **August 12-August 18**—[*Magic Origins* Limited Championship Qualifiers](/en/articles/magiconline/2015/08-03-magic-origins-championship-events#ltdqualifier)
 

@@ -96,7 +96,7 @@ Head on over to our shiny new event calendar at [MTGO.com/Calendar](https://web.
 
 *Shadows over Innistrad* Prerelease was this past weekend, which means that *Shadows* is available in the *Magic Online* Store and events are running now! If you haven't finished your Prerelease League course yet, make sure to finish up before its end date of April 20, at 10:00 a.m. PT (UTC-7).
 
-Speaking of Sealed Leagues, [Sealed Multi-Stage Leagues](/en/articles/uncategorised/2016/04-05-league-updates) launched on April 18! With Sealed Multi-Stage Leagues, you can play the new set and add additional booster packs as you progress in your League course!
+Speaking of Sealed Leagues, [Sealed Multi-Stage Leagues](/en/articles/magiconline/2016/04-05-league-updates) launched on April 18! With Sealed Multi-Stage Leagues, you can play the new set and add additional booster packs as you progress in your League course!
 
 [Top](#top)
 

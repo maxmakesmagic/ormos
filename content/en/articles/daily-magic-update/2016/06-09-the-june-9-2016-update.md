@@ -144,9 +144,9 @@ Oh yeah, and there's a sweet video to tell you all of this in a far more interes
 
 # Deck of the Day
 
-1.  [Legacy Miracles](/en/articles/uncategorised/2016/06-01-the-legacy-gauntlet)
+1.  [Legacy Miracles](/en/articles/magiconline/2016/06-01-the-legacy-gauntlet)
 
-I played in my first [Legacy Gauntlet](/en/articles/uncategorised/2016/06-01-the-legacy-gauntlet) event yesterday and thoroughly enjoyed myself, piloting Shardless Sultai to the finals before losing to Elves.
+I played in my first [Legacy Gauntlet](/en/articles/magiconline/2016/06-01-the-legacy-gauntlet) event yesterday and thoroughly enjoyed myself, piloting Shardless Sultai to the finals before losing to Elves.
 
 But the deck I most wanted to get, and the one I'll be starting to assemble after *Eternal Masters* releases (my first Legacy deck!), is Miracles, a deck named after the *Avacyn Restored* mechanic found on [Terminus](https://web.archive.org/web/20160609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terminus) and [Entreat the Angels](https://web.archive.org/web/20160609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Entreat+the+Angels).
 

@@ -88,7 +88,7 @@ Check in weekly for the latest updates!
 
 The results are in from the latest run of the *Magic Online* Legacy Cube! Randy Buehler and *Magic* R&D have gone over data showing how players used the first iteration of the Legacy Cube and have come up with some changes that will be implemented in the Legacy Cube's next run.
 
-Read Randy Buehler's full [article](/en/articles/magiconline/2015/03-02-legacy-cube-update) for a detailed account of the reasoning that went into the upcoming Legacy Cube changes, a list of what's entering and exiting the Cube, as well as a link to the [complete Cube cardlist](/en/articles/uncategorised/2015/03-02-legacy-cube-cardlist).
+Read Randy Buehler's full [article](/en/articles/magiconline/2015/03-02-legacy-cube-update) for a detailed account of the reasoning that went into the upcoming Legacy Cube changes, a list of what's entering and exiting the Cube, as well as a link to the [complete Cube cardlist](/en/articles/magiconline/2015/03-02-legacy-cube-cardlist).
 
 Legacy Cube Events return to *Magic Online* on Wednesday, March 18 and run through Wednesday, April 1 alongside *Rise of the Eldrazi* 6-2-2-2 Drafts.
 
@@ -98,7 +98,7 @@ Legacy Cube Events return to *Magic Online* on Wednesday, March 18 and run throu
 
 Please note, Daylight Savings Time begins on Sunday, March 8, at 2:00 a.m. in North America. At that point, *Magic Online* Events will go from being listed as Pacific Standard Time (UTC-8), to Pacific Daylight Time (UTC-7).
 
-This is particularly relevant to note for participants in the Sunday, March 8, [PTQ Finals Event](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule). That event begins at 7:00 a.m. Pacific Daylight Time (UTC-7).
+This is particularly relevant to note for participants in the Sunday, March 8, [PTQ Finals Event](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule). That event begins at 7:00 a.m. Pacific Daylight Time (UTC-7).
 
 * * *
 
@@ -151,7 +151,7 @@ Beginning with the Wednesday, March 4, downtime, players who earn three match wi
 
 **PTQ Switchover from Pro Tour *Dragons of Tarkir* to Pro Tour *Magic Origins***
 
-Sunday, March 1, marked the final Pro Tour Qualifier (PTQ) that awarded the winner with an invitation to Pro Tour *Dragons of Tarkir*. For those who weren't able to snag a coveted invite, good luck in your journey to Pro Tour *Magic Origins*. Check out the PTQ *Magic Origins* [schedule](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2) to begin planning your journey to the Pro Tour!
+Sunday, March 1, marked the final Pro Tour Qualifier (PTQ) that awarded the winner with an invitation to Pro Tour *Dragons of Tarkir*. For those who weren't able to snag a coveted invite, good luck in your journey to Pro Tour *Magic Origins*. Check out the PTQ *Magic Origins* [schedule](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2) to begin planning your journey to the Pro Tour!
 
 Join us in congratulating everyone who was able to win an invitation to Pro Tour *Dragons of Tarkir*!
 
@@ -185,15 +185,15 @@ Learn more about the *Magic Online* [Redemption Policy](/en/articles/magiconline
 
 **February 25-March 3**—[*Fate Reforged* Limited Championship Qualifiers](/en/articles/magiconline/2015/01-28-fate-reforged-championship-events#ltdqualifier) 
 
-**March 4-March 6**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 
+**March 4-March 6**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
-**March 7**—[Standard Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 9:00 a.m. Pacific (17:00 UTC)
+**March 7**—[Standard Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 9:00 a.m. Pacific (17:00 UTC)
 
 **March 7**—[*Fate Reforged* Limited Championship Finals](/en/articles/magiconline/2015/01-28-fate-reforged-championship-events#ltdfinals) 8:00 a.m. Pacific (16:00 UTC)
 
-**March 4-March 7**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 
+**March 4-March 7**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
-**March 8**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**March 8**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
 **March 4-March 10**—[*Fate Reforged* Standard Championship Qualifiers](/en/articles/magiconline/2015/01-28-fate-reforged-championship-events#strdqualifier) 
 

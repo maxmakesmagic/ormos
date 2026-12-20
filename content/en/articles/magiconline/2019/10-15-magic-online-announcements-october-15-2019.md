@@ -151,7 +151,7 @@ For those of you who missed the previous format playoffs, we're holding bonus pl
 
 The *Magic Online* Format Challenges continue every weekend for Modern, Vintage, Legacy, and Pauper formats except when replaced by Format Playoffs during scheduled Format Playoff dates.
 
-Format Playoff events qualify you for the Format Championship in January that sends the top player to the *Magic Online* Championships and the tabletop Players Tour. For a list of users who have qualified thus far, click [here](/en/articles/uncategorised/undated/mtgo-format-championship-invite-list).
+Format Playoff events qualify you for the Format Championship in January that sends the top player to the *Magic Online* Championships and the tabletop Players Tour. For a list of users who have qualified thus far, click [here](/en/articles/magic-online-results/undated/mtgo-format-championship-invite-list).
 
 * * *
 

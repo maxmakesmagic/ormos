@@ -95,7 +95,7 @@ Escape the January doldrums with a Week of Super Qualifiers starting Monday, Jan
 
 *Note: The Pauper and Vintage Qualifiers previously scheduled for that weekend have been replaced with Super Qualifiers in those formats.*
 
-Got the cards already? Regular details of the event apply *(including minimum players and entry options of 40 Event Tickets, 400 Play Points, or 40 Qualifier Points)*, and those can be [found here](/en/articles/uncategorised/undated/mtgo-premier-play-2021).
+Got the cards already? Regular details of the event apply *(including minimum players and entry options of 40 Event Tickets, 400 Play Points, or 40 Qualifier Points)*, and those can be [found here](/en/articles/magiconline/undated/mtgo-premier-play-2021).
 
 Don't have the cards for your favorite format in your collection or want to try something new? Mythic Event Tokens are available in the MTGO store for $25.00. Once you buy one, you'll be able to enter events and games using just about any deck, even if the cards in it aren't in your collection.
 
@@ -124,13 +124,13 @@ Packed with tons of combos and potential degeneracy to be had, *Temur Cube* ends
 
 ## *Vintage Masters* Flashback
 
-One of the most popular Draft formats of all time is back to round out *Zendikar Rising* season. Starting this Wednesday, January 20, we're doing a week of *Vintage Masters* flashbacks. This Phantom League will run January 20–28—entry and prize details are [found here](/en/articles/uncategorised/undated/magic-online-limited-events).
+One of the most popular Draft formats of all time is back to round out *Zendikar Rising* season. Starting this Wednesday, January 20, we're doing a week of *Vintage Masters* flashbacks. This Phantom League will run January 20–28—entry and prize details are [found here](/en/articles/magiconline/undated/magic-online-limited-events).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

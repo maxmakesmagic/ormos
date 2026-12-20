@@ -86,7 +86,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-Hello friends! Welcome back to another installment of the Pro Tour Gauntlet, this time for [Pro Tour *Shadows over Innistrad*](/en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad). For those of you who might have missed the first installment of the Pro Tour Gauntlet, you can check that out [here](/en/articles/uncategorised/2016/02-10-running-the-pro-tour-gauntlet). As a brief recap, the Gauntlet lets you use some of the best decks to come out of the Pro Tour and pit them against other decks that did well.
+Hello friends! Welcome back to another installment of the Pro Tour Gauntlet, this time for [Pro Tour *Shadows over Innistrad*](/en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad). For those of you who might have missed the first installment of the Pro Tour Gauntlet, you can check that out [here](/en/articles/magiconline/2016/02-10-running-the-pro-tour-gauntlet). As a brief recap, the Gauntlet lets you use some of the best decks to come out of the Pro Tour and pit them against other decks that did well.
 
 If you were able to watch the story unfold from Pro Tour *Shadows over Innistrad*, there were a plethora of new and interesting decks that made waves. Fortunately for us, there wasn't a single repeat deck in the Top 8 of the Pro Tour! Let's jump to our first deck, Steve Rubin's Green-White Tokens. In this video, I also give a further introduction to this awesome experience you can play on *Magic Online*.
 

@@ -107,7 +107,7 @@ The event formats include Vintage, Legacy, *Double Masters*, and a special Gen C
 
 On Saturday, July 25, there will be a *Core Set 2021* Sealed Split Championship Qualifier at 7 a.m. PT! The entry fee is 40 MOCS Qualifier Points. The winner qualifies for the *Zendikar Rising* Split Championship on *MTG Arena*.
 
-Learn more about Split Championship Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#ptq).
+Learn more about Split Championship Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#ptq).
 
 * * *
 
@@ -115,7 +115,7 @@ Learn more about Split Championship Qualifier events [here](/en/articles/uncateg
 
 On Sunday, July 26, there will be a Modern Split Championship Qualifier at 7 a.m. PT! The entry fee is 40 MOCS Qualifier Points. The winner qualifies for the *Zendikar Rising* Split Championship on *MTG Arena*.
 
-Learn more about Split Championship Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#ptq).
+Learn more about Split Championship Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#ptq).
 
 * * *
 
@@ -123,7 +123,7 @@ Learn more about Split Championship Qualifier events [here](/en/articles/uncateg
 
 That's right! *Vintage Cube* is back, and it's nothing like any other cube out there. It's simply overflowing with iconic cards from *Magic*'s almost 27-year history, and you can draft the super-deck of your dreams when it arrives tomorrow, July 1, and runs for nearly the whole month, ending July 29.
 
-You can view the change list below or, for a full card list, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+You can view the change list below or, for a full card list, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 **Change List**
 
@@ -133,7 +133,7 @@ You can view the change list below or, for a full card list, click [here](/en/ar
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 Beginning this weekend, July 25, Pioneer Challenges will have a minimum of 32 players, down from 64. Please note that the prize structure will be updated accordingly, as listed on the [Format Challenges page](https://web.archive.org/web/20200721000000/https://magic.wizards.com/en/content/magic-online-format-challenges).
 

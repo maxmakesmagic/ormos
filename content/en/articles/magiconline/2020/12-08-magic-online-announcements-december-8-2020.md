@@ -115,7 +115,7 @@ Our Chaos Drafts are taking only the top sets! Every set in this draft will be a
 *   *Double Masters*
 *   *Vintage Masters*
 
-For more info on MTGO Limited Events, click [here](/en/articles/uncategorised/undated/magic-online-limited-events).
+For more info on MTGO Limited Events, click [here](/en/articles/magiconline/undated/magic-online-limited-events).
 
 * * *
 
@@ -146,19 +146,19 @@ Showcase Qualifiers are scheduled as follows:
 
 <table><thead><tr><th>&#10;			<p><strong>DATE</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>TIME</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>EVENT</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>FORMAT</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>INVITATION</strong></p>&#10;			</th>&#10;		</tr></thead><tbody><tr><td>&#10;			<p>Saturday, December 12, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>6:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>Standard Showcase Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>Standard</p>&#10;			</td>&#10;			<td>&#10;			<p>Season 3 Showcase</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Sunday, December 13, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>6:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>Pioneer Showcase Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>Pioneer</p>&#10;			</td>&#10;			<td>&#10;			<p>Season 3 Showcase</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Saturday, December 19, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>10:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>Vintage Showcase Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>Vintage</p>&#10;			</td>&#10;			<td>&#10;			<p>Season 3 Showcase</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Sunday, December 20, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>9:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>Limited Showcase Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>ZNR Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p>Season 3 Showcase</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Sunday, December 26, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>8:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>Modern Showcase Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>Modern</p>&#10;			</td>&#10;			<td>&#10;			<p>Season 3 Showcase</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Sunday, December 27, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>8:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>Legacy Showcase Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>Legacy</p>&#10;			</td>&#10;			<td>&#10;			<p>Season 3 Showcase</p>&#10;			</td>&#10;		</tr></tbody></table>
 
-Learn more about Showcase Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#shq).
+Learn more about Showcase Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#shq).
 
 * * *
 
 ## Showcase Last Chance Events
 
-If you haven't earned an invite for the Format Showcase Qualifier of your choice, your final attempts to make it in will take place through 7 a.m. Pacific time Wednesday in the MOCS Showcase Last Chance Events. Players who finish with 5 wins will earn an Entry Token for the Showcase Qualifier in that format. Visit the [Premier Play info page](/en/articles/uncategorised/undated/mtgo-premier-play-2020#slce) for more details.
+If you haven't earned an invite for the Format Showcase Qualifier of your choice, your final attempts to make it in will take place through 7 a.m. Pacific time Wednesday in the MOCS Showcase Last Chance Events. Players who finish with 5 wins will earn an Entry Token for the Showcase Qualifier in that format. Visit the [Premier Play info page](/en/articles/magiconline/undated/mtgo-premier-play-2020#slce) for more details.
 
 * * *
 
 ## 2021 MOCS Season 1 Begins December 9
 
-Once Season 3's Qualifier Points (*the black ones*) expire Wednesday morning Pacific time, all events and Leagues with QP prizes will provide 2021 Season 1 (*orange*) versions. Your first chance to use Season 1 QPs will be on January 9—check out [the info page](/en/articles/uncategorised/undated/mtgo-premier-play-2021) for more details on the new season.
+Once Season 3's Qualifier Points (*the black ones*) expire Wednesday morning Pacific time, all events and Leagues with QP prizes will provide 2021 Season 1 (*orange*) versions. Your first chance to use Season 1 QPs will be on January 9—check out [the info page](/en/articles/magiconline/undated/mtgo-premier-play-2021) for more details on the new season.
 
 * * *
 
@@ -181,7 +181,7 @@ There will be new changes to QP earnings that will take effect on December 9. Th
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

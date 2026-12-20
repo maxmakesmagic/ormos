@@ -90,7 +90,7 @@ In order to provide more weekday opportunities to qualify for the Holiday Festiv
 *   Tuesday, December 16
 *   Thursday, December 18
 
-Check out the Daily Event [schedule](/en/articles/uncategorised/2016/02-17-events-schedule#calendar) to start planning your path to the Holiday Festival Vintage Championship.
+Check out the Daily Event [schedule](/en/articles/magiconline/2016/02-17-events-schedule#calendar) to start planning your path to the Holiday Festival Vintage Championship.
 
 * * *
 
@@ -129,7 +129,7 @@ Think you have the *Magic* chops to beat the folks in R&D at their own game? Goo
 
 The *Magic Online* Player of the Year Event gathers together the top 150 players in both the [Constructed](https://web.archive.org/web/20141209000000/http://magic.wizards.com/en/content/player-year-constructed-standings) and [Limited](https://web.archive.org/web/20141209000000/http://magic.wizards.com/en/content/player-year-limited-standings) standings to compete in a tournament that will not only crown the first place finisher as *Magic Online* Player of the Year, but will also net them an invitation to Pro Tour *Dragons of Tarkir*. The Player of the Year Event takes place Saturday, December 13.
 
-Refer to the *Magic Online* Championship Series schedule page for the full [details](/en/articles/uncategorised/undated/magic-online-championship-series-2#playeroftheyear).
+Refer to the *Magic Online* Championship Series schedule page for the full [details](/en/articles/magiconline/undated/magic-online-championship-series-2#playeroftheyear).
 
 * * *
 
@@ -166,24 +166,24 @@ Downtime this week will be extended by one hour, setting our estimated return at
 
 # Upcoming Events
 
-**December 10-December 13**—[Khans of Tarkir Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers)
+**December 10-December 13**—[Khans of Tarkir Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers)
 
-**December 14**—[Khans of Tarkir Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers) 7:00 a.m. Pacific (15:00 UTC)
+**December 14**—[Khans of Tarkir Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers) 7:00 a.m. Pacific (15:00 UTC)
 
 **December 10-December 17**—[Modern Masters Draft Queues](/en/articles/magiconline/2014/11-12-magic-online-holiday-festival#mma)
 
-**December 10-December 19**—[Vintage and Legacy Dailies](/en/articles/uncategorised/2016/02-17-events-schedule#calendar) qualify for [Holiday Festival Vintage Championship](/en/articles/magiconline/2014/11-12-magic-online-holiday-festival#holidayvintagechampionship) 
+**December 10-December 19**—[Vintage and Legacy Dailies](/en/articles/magiconline/2016/02-17-events-schedule#calendar) qualify for [Holiday Festival Vintage Championship](/en/articles/magiconline/2014/11-12-magic-online-holiday-festival#holidayvintagechampionship)
 
 **December 10-December 22**—[Vintage 2-Player Gold Queues](/en/articles/magiconline/2014/11-12-magic-online-holiday-festival#vintagegold)
 
-**December 17-December 20**—[Season 7 Magic Online Championship Series Preliminaries](/en/articles/uncategorised/undated/magic-online-championship-series-2#2014schedule) 
+**December 17-December 20**—[Season 7 Magic Online Championship Series Preliminaries](/en/articles/magiconline/undated/magic-online-championship-series-2#2014schedule)
 
 **December 20**—[Holiday Festival Vintage Championship](/en/articles/magiconline/2014/11-12-magic-online-holiday-festival#holidayvintagechampionship) 9:30 a.m. Pacific (17:30 UTC)
 
-**December 20**—[Last Chance Qualifier #1](/en/articles/uncategorised/undated/magic-online-championship-series-2#2014schedule) 9:00 a.m. Pacific (15:00 UTC)
+**December 20**—[Last Chance Qualifier #1](/en/articles/magiconline/undated/magic-online-championship-series-2#2014schedule) 9:00 a.m. Pacific (15:00 UTC)
 
-**December 21**—[Season 7 Magic Online Championship Series Finals](/en/articles/uncategorised/undated/magic-online-championship-series-2#2014schedule) 7:00 a.m. Pacific (15:00 UTC)
+**December 21**—[Season 7 Magic Online Championship Series Finals](/en/articles/magiconline/undated/magic-online-championship-series-2#2014schedule) 7:00 a.m. Pacific (15:00 UTC)
 
-**December 27**—[Last Chance Qualifier #2](/en/articles/uncategorised/undated/magic-online-championship-series-2#2014schedule) 9:00 a.m. Pacific (15:00 UTC)
+**December 27**—[Last Chance Qualifier #2](/en/articles/magiconline/undated/magic-online-championship-series-2#2014schedule) 9:00 a.m. Pacific (15:00 UTC)
 
 **December 17-January 5**—[Holiday Cube Queues](/en/articles/magiconline/2014/11-12-magic-online-holiday-festival#swissholidaycube) and [Flashback Draft Queues](/en/articles/magiconline/2014/11-12-magic-online-holiday-festival#flashbackswiss)

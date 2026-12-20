@@ -111,7 +111,7 @@ A *Magic Online* Championship Series (MOCS) Standard Monthly Event is coming u
 
 Players can spend 35 Qualifier Points (QPs) to enter. The series will contain 24 Monthly Events, each of which qualify top players for one of the four Playoff Events. These Playoff Events qualify top players for the *Magic Online* Championship, a Pro Tour, and the Pro Tour Challenge event at that Pro Tour.
 
-Monthly and Playoff Events also award top players MOCS Leaderboard Points for the year. Top players on the [Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points) at the end of the 2017 MOCS will qualify for the year-end Championship event.
+Monthly and Playoff Events also award top players MOCS Leaderboard Points for the year. Top players on the [Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points) at the end of the 2017 MOCS will qualify for the year-end Championship event.
 
 We look forward to seeing you on October 21 for the last Monthly Event for the 2017 series! Learn more about the 2017 *Magic Online* Championship Series [here](https://web.archive.org/web/20171017000000/http://magic.wizards.com/en/content/2017-magic-online-championship-series).
 

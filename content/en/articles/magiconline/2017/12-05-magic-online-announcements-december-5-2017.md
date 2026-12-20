@@ -125,7 +125,7 @@ You can join either event for 30 Event Tickets or 300 Play Points. Learn more ab
 
 *Vintage Cube* is back, and this time you'll have longer than ever before to try it out! Events start December 15 and will run all the way until January 15, when **Rivals of Ixalan** events become available.
 
-To read about the tweaks to the card list and get more details about the events, click [here](/en/articles/uncategorised/2017/12-05-vintage-masters-flashbacks-and-vintage-cube).
+To read about the tweaks to the card list and get more details about the events, click [here](/en/articles/magiconline/2017/12-05-vintage-masters-flashbacks-and-vintage-cube).
 
 *[Top](#top)*
 
@@ -143,7 +143,7 @@ Players who unsuccessfully attempted to purchase one or more Amonkhet (Regular) 
 
 Starting next Wednesday, December 13, we're doing a week of **Vintage Masters** flashbacks—with an even-cooler-than-usual twist: all of the Power Nine with original art and card frames! Events will run December 13–20, with both regular and phantom drafts available.
 
-For more information, check out [this article](/en/articles/uncategorised/2017/12-05-vintage-masters-flashbacks-and-vintage-cube).
+For more information, check out [this article](/en/articles/magiconline/2017/12-05-vintage-masters-flashbacks-and-vintage-cube).
 
 *[Top](#top)*
 

@@ -101,7 +101,7 @@ Check in weekly for the latest updates!
 
 Supreme Draft: *Vintage Cube* ends tomorrow, December 23, so check it out while you still can!
 
-For more info on MTGO Supreme Draft Events, click [here](/en/articles/magiconline/2020/08-24-introducing-supreme-draft), and for a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+For more info on MTGO Supreme Draft Events, click [here](/en/articles/magiconline/2020/08-24-introducing-supreme-draft), and for a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 
@@ -109,7 +109,7 @@ For more info on MTGO Supreme Draft Events, click [here](/en/articles/magiconlin
 
 Another update in, this time with *Commander Legends* cards in the mix. This is easily the most common request we get, so . . . we hear you. More *Vintage Cube*. That's why we're running it for a few weeks until January 13!
 
-For a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+For a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 
@@ -130,7 +130,7 @@ Showcase Qualifiers are scheduled as follows:
 
 <table><thead><tr><th>&#10;			<p><strong>DATE</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>TIME</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>EVENT</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>FORMAT</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>INVITATION</strong></p>&#10;			</th>&#10;		</tr></thead><tbody><tr><td>&#10;			<p>Sunday, December 26, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>8:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>Modern Showcase Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>Modern</p>&#10;			</td>&#10;			<td>&#10;			<p>Season 3 Showcase</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Sunday, December 27, 2020</p>&#10;			</td>&#10;			<td>&#10;			<p>8:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>Legacy Showcase Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>Legacy</p>&#10;			</td>&#10;			<td>&#10;			<p>Season 3 Showcase</p>&#10;			</td>&#10;		</tr></tbody></table>
 
-Learn more about Showcase Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#shq).
+Learn more about Showcase Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#shq).
 
 * * *
 
@@ -142,13 +142,13 @@ Showcase Opens are scheduled as follows:
 
 <table><thead><tr><th>&#10;			<p><strong>DATE</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>TIME</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>FORMAT</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>INVITATION</strong></p>&#10;			</th>&#10;		</tr></thead><tbody><tr><td>&#10;			<p>Saturday, January 2, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>ZNR Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p>Season 3 Showcase</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Sunday, January 3, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>ZNR Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p>Season 3 Showcase</p>&#10;			</td>&#10;		</tr></tbody></table>
 
-Learn more about Showcase Opens [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#so).
+Learn more about Showcase Opens [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#so).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

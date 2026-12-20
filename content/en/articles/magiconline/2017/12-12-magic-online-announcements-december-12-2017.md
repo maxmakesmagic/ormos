@@ -89,7 +89,7 @@ Check in weekly for the latest updates!
 
 Tomorrow (Wednesday, December 13) marks the first day of a week of *Vintage Masters* events. Events will run through Wednesday, December 20, and include both regular and phantom Draft options. And in case you haven't heard, there's something extra to get excited about this time: this iteration of *Vintage Masters* will contain all of the Power Nine with original art and card frames! Yes, including the creepy almost-skeletons on [Time Walk](https://web.archive.org/web/20171212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=426).
 
-For more information on this iteration of *Vintage Masters*, [check out Lee Sharpe's article here](/en/articles/uncategorised/2017/12-05-vintage-masters-flashbacks-and-vintage-cube).
+For more information on this iteration of *Vintage Masters*, [check out Lee Sharpe's article here](/en/articles/magiconline/2017/12-05-vintage-masters-flashbacks-and-vintage-cube).
 
 * * *
 
@@ -117,7 +117,7 @@ The two pods are:
 
 A *Magic Online* Championship Series Event will take place on Saturday, December 16. The format will be Standard. Players can enter the event with 35 Qualifier Points (QPs), and top finishers qualify forPlayoff Events in the 2018 series.
 
-Monthly and Playoff Events also award top players MOCS Leaderboard Points for the year. Top players on the [Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points) at the end of the 2018 MOCS will qualify for the year-end Championship event.
+Monthly and Playoff Events also award top players MOCS Leaderboard Points for the year. Top players on the [Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points) at the end of the 2018 MOCS will qualify for the year-end Championship event.
 
 Click [here](https://web.archive.org/web/20171212000000/https://magic.wizards.com/en/content/2018-magic-online-championship-series) for more information about the 2018 MOCS events.
 

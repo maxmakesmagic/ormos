@@ -83,7 +83,7 @@ Check in weekly for the latest updates!
 
 [***Magic Online*** **Event Schedule**](https://web.archive.org/web/20220816000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Information**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Information**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [Limited Showcase Opens This Weekend](#opens)
 
@@ -105,7 +105,7 @@ Check in weekly for the latest updates!
 
 The penultimate events of each season, Showcase Opens allow anyone to try their hand at earning an invitation to the Showcase. Players don't need to earn points or another qualification to enter, and because these events are Sealed, players don't even need a deck. The winner of each Open will get invitations to both the Season 2 Showcase in October and Pro Tour Charlotte in 2023.
 
-These events are also the last chance to earn enough [Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points) points to grab one of two At-Large invites to the *Magic Online* Champions Showcase.
+These events are also the last chance to earn enough [Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points) points to grab one of two At-Large invites to the *Magic Online* Champions Showcase.
 
 Showcase Opens are scheduled as follows:
 
@@ -113,7 +113,7 @@ Showcase Opens are scheduled as follows:
 
 **IMPORTANT**: Because *Double Masters 2022* is being used to Opens this round, each Open's entry options are 50 Event Tickets or 500 Play Points. Set prizes for the Top 8 will be *Double Masters 2022*.
 
-Learn more about Showcase Open events [here](/en/articles/uncategorised/undated/mocs-final-steps-showcase-opens-mocs-leaderboard).
+Learn more about Showcase Open events [here](/en/articles/magiconline/undated/mocs-final-steps-showcase-opens-mocs-leaderboard).
 
 * * *
 
@@ -159,7 +159,7 @@ As an experiment, we are trying out a new event type on weekends this month that
 
 ## *Vintage Cube* Returns Tomorrow
 
-*Vintage Cube* returns for a two-week run starting tomorrow at 10 a.m. PT *(17:00 UTC)*! There are no changes from June, and both the regular league and single-elimination queue will be offered. [Check out the full list of cards](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+*Vintage Cube* returns for a two-week run starting tomorrow at 10 a.m. PT *(17:00 UTC)*! There are no changes from June, and both the regular league and single-elimination queue will be offered. [Check out the full list of cards](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 
@@ -171,7 +171,7 @@ Our newest set, *Double Masters 2022*, is now live in the game. Sealed, Draft, a
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place.
 

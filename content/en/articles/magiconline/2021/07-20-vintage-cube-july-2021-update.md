@@ -108,7 +108,7 @@ Previously, most of Golgari's gold cards in the cube really only contributed to 
 
 I like to think the rest of the changes are straightforward, but as always, I'll be keeping an eye on how things play out and expect the Power Nine and friends to be the strongest and coolest parts of drafting. I'll see y'all in the queues!
 
-Check out the change list [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist) and the full *Vintage Cube* card list below.
+Check out the change list [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist) and the full *Vintage Cube* card list below.
 
 ## *Vintage Cube* Card List
 

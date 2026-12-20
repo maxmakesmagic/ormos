@@ -97,10 +97,10 @@ This week, our normal Wednesday downtime occurred on Monday, January 5, as noted
 
 **January 7-January 9**—[Season 1 *Magic Online* Championship Series Preliminaries](https://web.archive.org/web/20150107000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 
 
-**January 7-January 10**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule)
+**January 7-January 10**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
 **January 10**—[Season 1 *Magic Online* Championship Series Finals](https://web.archive.org/web/20150107000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 7:00 a.m. Pacific (15:00 UTC)
 
-**January 11**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
+**January 11**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
 
 **January 14-January 28**—[Legacy Cube and *Odyssey* Flashback Draft Queues](/en/articles/magiconline/2015/01-05-resolve-to-legacy-cube)

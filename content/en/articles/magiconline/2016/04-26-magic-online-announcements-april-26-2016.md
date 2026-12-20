@@ -124,7 +124,7 @@ Play in the upcoming [Power 9 Challenge](https://web.archive.org/web/20160426000
 
 **Upcoming MOCS Playoff Event on April 30**
 
-The second quarter of competition in the *Magic Online* Championship Series (MOCS) culminates on April 30 for the second [Playoff Event](https://web.archive.org/web/20160426000000/http://magic.wizards.com/en/content/2016-magic-online-championship-series#PlayoffEvents) of the series! Big prizes, the chance to move up the [MOCS Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points), plus invitations to the *Magic Online* Championship are all on the line in this event.
+The second quarter of competition in the *Magic Online* Championship Series (MOCS) culminates on April 30 for the second [Playoff Event](https://web.archive.org/web/20160426000000/http://magic.wizards.com/en/content/2016-magic-online-championship-series#PlayoffEvents) of the series! Big prizes, the chance to move up the [MOCS Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points), plus invitations to the *Magic Online* Championship are all on the line in this event.
 
 In addition to prizes and bragging rights, all players who play in the Playoff Event on April 30 will get a promo [Gaea's Cradle](https://web.archive.org/web/20160426000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Cradle)!
 

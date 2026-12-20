@@ -105,7 +105,7 @@ To participate in Gen Con Online, you'll need two things: an entry token for the
 
 You can purchase event entries from the [Gen Con Online website](https://www.gencon.com/event_finder?search=Magic+Online). The Pastimes team will email you a code that you can redeem in the *Magic Online* store for the event entry object. After the event is over, we'll send the Pastimes team the results (though, please allow 48 hours for us to get the info transferred), and they will let you know how to claim your prizes at PastimesEvents.com.
 
-If you don't have a *Magic Online* account yet, no worries. We no longer require a fee when creating a basic *Magic Online* [account](/en/articles/uncategorised/undated/mtgo-home#download-now), but not only do those accounts come with a selection of cards to get you started, they can also redeem codes and play in events, so there is no better time to get started.
+If you don't have a *Magic Online* account yet, no worries. We no longer require a fee when creating a basic *Magic Online* [account](/en/articles/magiconline/undated/mtgo-home#download-now), but not only do those accounts come with a selection of cards to get you started, they can also redeem codes and play in events, so there is no better time to get started.
 
 If that wasn't enough, each player who redeems a code for a Gen Con Online Vintage or Legacy Constructed event entry will have access to almost every card on *Magic Online* until Wednesday, August 5. This lets players who may not be veteran *Magic Online* players participate without worrying about building a complete collection of Vintage or Legacy cards—though, long-time *Magic Online* veterans will also get this benefit if they sign up for a Gen Con Constructed event!
 
