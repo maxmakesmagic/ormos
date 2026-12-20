@@ -2,11 +2,11 @@
 id: a8m95h9r
 kind: article
 lang: en
-path: /en/articles/mtgo/2015/02-23-magic-online-2014-executive-summary
+path: /en/articles/magiconline/2015/02-23-magic-online-2014-executive-summary
 title: Magic Online 2014 Executive Summary
 published: '2015-02-23'
-column_slug: mtgo
-column: MTGO
+column_slug: magiconline
+column: Magic Online
 authors:
 - slug: worth-wollpert-f1893be8
   name: Worth Wollpert

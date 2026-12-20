@@ -141,7 +141,7 @@ Join Knights and Nobles to forge your path toward victory with *Throne of Eldrai
 *   The *Throne of Eldraine* redemption guarantee period ends February 5, 2020.
 *   *Throne of Eldraine* redemption will end on March 11, 2020.
 
-For more information, check out Alli's release article [here](/en/articles/mtgo/2019/09-18-throne-of-eldraine-magic-online-edition).
+For more information, check out Alli's release article [here](/en/articles/magiconline/2019/09-18-throne-of-eldraine-magic-online-edition).
 
 * * *
 

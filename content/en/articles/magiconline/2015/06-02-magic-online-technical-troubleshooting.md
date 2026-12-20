@@ -2,11 +2,11 @@
 id: 0hr2ymv2
 kind: article
 lang: en
-path: /en/articles/magic-online-general-resources/2015/06-02-magic-online-technical-troubleshooting
+path: /en/articles/magiconline/2015/06-02-magic-online-technical-troubleshooting
 title: 'Magic Online: Technical Troubleshooting'
 published: '2015-06-02'
-column_slug: magic-online-general-resources
-column: Magic Online General Resources
+column_slug: magiconline
+column: Magic Online
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast

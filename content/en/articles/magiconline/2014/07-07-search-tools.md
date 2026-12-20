@@ -2,11 +2,11 @@
 id: dx1d2z9m
 kind: article
 lang: en
-path: /en/articles/magic-online-new-players/2014/07-07-search-tools
+path: /en/articles/magiconline/2014/07-07-search-tools
 title: Search Tools
 published: '2014-07-07'
-column_slug: magic-online-new-players
-column: Magic Online New Players
+column_slug: magiconline
+column: Magic Online
 authors: []
 detected_lang: en
 metadata_evidence:

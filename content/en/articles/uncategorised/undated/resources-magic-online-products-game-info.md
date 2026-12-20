@@ -67,15 +67,15 @@ June 10 2014
 
 [Learn More](https://web.archive.org/web/20160602055125/http://magic.wizards.com/en/articles/archive/magic-online-general-resources/magic-online-player-rewards-mopr-2014-06-25) 
 
-[Feature](/en/articles/magic-online-new-players/2014/02-08-magic-online-creating-an-account)
+[Feature](/en/articles/magiconline/2014/02-08-magic-online-creating-an-account)
 
 February 8 2014 
 
-[Magic Online: Creating An Account](/en/articles/magic-online-new-players/2014/02-08-magic-online-creating-an-account) [by Wizards of the Coast](/en/articles/magic-online-new-players/2014/02-08-magic-online-creating-an-account)
+[Magic Online: Creating An Account](/en/articles/magiconline/2014/02-08-magic-online-creating-an-account) [by Wizards of the Coast](/en/articles/magiconline/2014/02-08-magic-online-creating-an-account)
 
 Users who have been to the Magic Online Account Creation site in the past may have an old background imag...
 
-[Learn More](/en/articles/magic-online-new-players/2014/02-08-magic-online-creating-an-account) 
+[Learn More](/en/articles/magiconline/2014/02-08-magic-online-creating-an-account)
 
 ## Archive Magic Online
 

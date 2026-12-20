@@ -109,7 +109,7 @@ Check in weekly for the latest updates!
 
 Beginning tomorrow, December 4, and running until next Wednesday, December 11, you can draft *Vintage Masters*. And just like the *Masters Edition IV* draft two weeks earlier, it's using the original Draft style: this is non-Phantom. When you draft these cards, they're added to your collection. Entry options include 25 Event Tickets, 250 Play Points, or 3 *Vintage Masters* boosters plus 4 Event Tickets.
 
-For weeks listed in the [Alternative Play Calendar from Alli's article](/en/articles/mtgo/2019/09-18-throne-of-eldraine-magic-online-edition#altplay) as non-Phantom events, this League will begin at approximately 10 a.m. PT on the first day listed, which is always a Wednesday. These Leagues will be closed to new entries at 10 a.m. PT on the last day listed and ended no later than 2 p.m. that same day.
+For weeks listed in the [Alternative Play Calendar from Alli's article](/en/articles/magiconline/2019/09-18-throne-of-eldraine-magic-online-edition#altplay) as non-Phantom events, this League will begin at approximately 10 a.m. PT on the first day listed, which is always a Wednesday. These Leagues will be closed to new entries at 10 a.m. PT on the last day listed and ended no later than 2 p.m. that same day.
 
 * * *
 

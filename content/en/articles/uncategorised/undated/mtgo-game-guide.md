@@ -139,4 +139,4 @@ Getting Started
 
     *
 
-[EULA](/en/articles/uncategorised/2016/06-15-magic-online-user-agreement) [Privacy Policy](/en/articles/magic-online-new-players/2014/02-05-magic-online-privacy-policy) [Conduct](/en/articles/magiconline/2018/05-01-magic-online-conduct-update) [Payments](/en/articles/magic-online-general-resources/2014/06-26-magic-online-payments) [Refunds](/en/articles/uncategorised/2014/02-04-magic-online-store-refund-policy) [System Requirements](https://web.archive.org/web/20200114175716/https://magic.wizards.com/en/content/download)
+[EULA](/en/articles/uncategorised/2016/06-15-magic-online-user-agreement) [Privacy Policy](/en/articles/magiconline/2014/02-05-magic-online-privacy-policy) [Conduct](/en/articles/magiconline/2018/05-01-magic-online-conduct-update) [Payments](/en/articles/magiconline/2014/06-26-magic-online-payments) [Refunds](/en/articles/uncategorised/2014/02-04-magic-online-store-refund-policy) [System Requirements](https://web.archive.org/web/20200114175716/https://magic.wizards.com/en/content/download)

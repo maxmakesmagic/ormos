@@ -2,11 +2,11 @@
 id: 69kn1gbw
 kind: article
 lang: en
-path: /en/articles/magic-online-general-resources/2014/06-26-magic-online-payments
+path: /en/articles/magiconline/2014/06-26-magic-online-payments
 title: 'Magic Online: Payments'
 published: '2014-06-26'
-column_slug: magic-online-general-resources
-column: Magic Online General Resources
+column_slug: magiconline
+column: Magic Online
 authors: []
 detected_lang: en
 metadata_evidence:

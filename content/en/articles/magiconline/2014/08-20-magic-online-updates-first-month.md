@@ -122,7 +122,7 @@ In the Duel Scene, we've taken another pass at adjusting the battlefield to make
 
 ![](https://i.ormos.uk/6f/69/6f695c887bb94adb02d52367f7143839f5a48af40adecee7947edc9e7ef6e9cd.png)
 
-Finally, we've updated the *Magic Online* User Agreement to include a section about Bribery, Prize Splitting, and Collusion. You can learn more about the update in [last week's blog post](/en/articles/magic-online-event-info/2014/08-13-policy-update-for-magic-online-events).
+Finally, we've updated the *Magic Online* User Agreement to include a section about Bribery, Prize Splitting, and Collusion. You can learn more about the update in [last week's blog post](/en/articles/magiconline/2014/08-13-policy-update-for-magic-online-events).
 
 Next Update
 

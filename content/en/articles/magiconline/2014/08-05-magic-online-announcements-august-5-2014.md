@@ -70,7 +70,7 @@ Premier Play Has Returned to *Magic Online*
 Last week we announced that Premier Play has returned to *Magic Online*! Below is a round-up of the best resources for Premier Play information.
 
 *   [Mike Turian's article announcing the return of Premier Play to *Magic Online*](/en/articles/magiconline/2014/07-30-premier-play-returns-to-magic-online)
-*   [Guidelines for PTQ Finals and MOCS Finals](/en/articles/magic-online-event-info/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals)
+*   [Guidelines for PTQ Finals and MOCS Finals](/en/articles/magiconline/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals)
 *   [*Magic Online* Championship Qualifiers (MOCS) Page](/en/articles/uncategorised/undated/magic-online-championship-series-2)
 *   [*Magic Online* Pro Tour Qualifiers (PTQs) Page](/en/articles/uncategorised/undated/pro-tour-qualifiers)
 

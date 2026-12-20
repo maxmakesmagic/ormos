@@ -80,7 +80,7 @@ Follow the links below to see expertly crafted Modern decks by some of the best 
 
 ![](http://media.wizards.com/2015/mtgo/6-1-2015_img1.png)
 
-Then [import](/en/articles/magic-online-new-players/2014/07-12-importing-creating-decks) them directly into *Magic Online*!
+Then [import](/en/articles/magiconline/2014/07-12-importing-creating-decks) them directly into *Magic Online*!
 
 *   [Top 4 2014 *Magic Online* Championship Modern Decklists](#mtgochamp)
     *   [Magnus Lantto](#magnus)

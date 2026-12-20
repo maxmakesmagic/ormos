@@ -2,11 +2,11 @@
 id: 9pxhs18t
 kind: article
 lang: en
-path: /en/articles/magic-online-new-players/2014/07-08-chat-game-log
+path: /en/articles/magiconline/2014/07-08-chat-game-log
 title: Chat & Game Log
 published: '2014-07-08'
-column_slug: magic-online-new-players
-column: Magic Online New Players
+column_slug: magiconline
+column: Magic Online
 authors:
 - slug: ryan-spain-a32db4e3
   name: Ryan Spain

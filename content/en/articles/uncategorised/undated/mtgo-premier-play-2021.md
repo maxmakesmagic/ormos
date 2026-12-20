@@ -388,7 +388,7 @@ For all Seasons, players who have already earned a *Magic Online* Champions Show
 
 Players who experience issues during a premier play event should contact Customer Service as quickly as possible. Customer Service can be contacted Online via the [Submit a Request](https://web.archive.org/web/20210603032118/https://mtgo-support.wizards.com/hc/en-us/requests/new?ticket_form_id=360000015066) form or on Twitter at [@Wizards\_Help](https://twitter.com/wizards_help). Some events include coverage by Digital Event Coordinators (DECs) who can be contacted by joining the #DEC chat channel in the game client.
 
-Wizards of the Coast is not responsible for the results of any disconnection or network problems experienced by players. Please refer to [these guidelines](/en/articles/magic-online-event-info/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals) for more information on stability and connection issues in MTGO premier play.
+Wizards of the Coast is not responsible for the results of any disconnection or network problems experienced by players. Please refer to [these guidelines](/en/articles/magiconline/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals) for more information on stability and connection issues in MTGO premier play.
 
 ## Legal Information
 

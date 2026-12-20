@@ -2,11 +2,11 @@
 id: 6e5dvyjx
 kind: article
 lang: en
-path: /en/articles/mtgo/2019/09-18-throne-of-eldraine-magic-online-edition
+path: /en/articles/magiconline/2019/09-18-throne-of-eldraine-magic-online-edition
 title: 'Throne of Eldraine: Magic Online Edition'
 published: '2019-09-18'
-column_slug: mtgo
-column: MTGO
+column_slug: magiconline
+column: Magic Online
 authors:
 - slug: alli-steele-7c90cb62
   name: Alli Steele

@@ -2,11 +2,11 @@
 id: xce5tz5c
 kind: article
 lang: en
-path: /en/articles/magic-online-new-players/2015/05-06-getting-started-with-magic-online
+path: /en/articles/magiconline/2015/05-06-getting-started-with-magic-online
 title: Getting Started With Magic Online
 published: '2015-05-06'
-column_slug: magic-online-new-players
-column: Magic Online New Players
+column_slug: magiconline
+column: Magic Online
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
@@ -92,7 +92,7 @@ Up next: Building a deck!
 
 # Build a Deck
 
-One of the greatest things about *Magic Online* is the level of deck customization options that are available. The same copy of a card can exist in a hundred different decks if you wanted it to. No more worrying about finding deck boxes and sleeves—your digital collection will stay fresh no matter how many shuffles you run it through. But before you get lost in endless deck tinkering, you'll need to learn the basics. Ryan Spain, digital designer for R&D, wrote a great [article](/en/articles/magic-online-new-players/2014/07-13-editing-decks) on editing decks within *Magic Online*. The below text is an excerpt from that article.
+One of the greatest things about *Magic Online* is the level of deck customization options that are available. The same copy of a card can exist in a hundred different decks if you wanted it to. No more worrying about finding deck boxes and sleeves—your digital collection will stay fresh no matter how many shuffles you run it through. But before you get lost in endless deck tinkering, you'll need to learn the basics. Ryan Spain, digital designer for R&D, wrote a great [article](/en/articles/magiconline/2014/07-13-editing-decks) on editing decks within *Magic Online*. The below text is an excerpt from that article.
 
 If you prefer video tutorials, check out the [Collection and Deck Building](https://youtu.be/v9SJyUPh3-s) video. Feel comfortable with the Collection Scene already? Jump right to the [deck building portion](http://youtu.be/v9SJyUPh3-s?t=4m18s).
 
@@ -138,7 +138,7 @@ If your deck is constructed legally and all the cards in it are in your collecti
 
 You've opened up your New to *Magic Online* Starter Kit, explored the Collection Scene, and built your deck—now it's time to put your new collection to use.
 
-New to *Magic Online* Events are designed to help you hone your *Magic Online* prowess. These Events will help familiarize you with the way *Magic Online* Events work and how the Duel Scene functions. It might be helpful to start out by watching the *Magic Online* Tournaments [video tutorial](https://www.youtube.com/watch?v=P6S8DSi4z44) for information on joining events, or go on a tour of the [Play Lobby](https://www.youtube.com/watch?v=DSoSUgMzZw4#t=60). For those who prefer a written guide, refer to [this article](/en/articles/magic-online-new-players/2014/07-09-play-lobby) by Ryan Spain.
+New to *Magic Online* Events are designed to help you hone your *Magic Online* prowess. These Events will help familiarize you with the way *Magic Online* Events work and how the Duel Scene functions. It might be helpful to start out by watching the *Magic Online* Tournaments [video tutorial](https://www.youtube.com/watch?v=P6S8DSi4z44) for information on joining events, or go on a tour of the [Play Lobby](https://www.youtube.com/watch?v=DSoSUgMzZw4#t=60). For those who prefer a written guide, refer to [this article](/en/articles/magiconline/2014/07-09-play-lobby) by Ryan Spain.
 
 * * *
 

@@ -182,7 +182,7 @@ Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/art
 
 *Dragons of Tarkir* Redemption begins on Wednesday, May 6! Start filling out your digital *Dragons of Tarkir* collection now if you're interested in redeeming it for a full paper set. Remember, basic lands ARE required to redeem a set of *Dragons of Tarkir*. The original version of this article incorrectly said they were not.
 
-Learn more about the *Magic Online* Redemption Policy [here](/en/articles/magic-online-general-resources/2014/02-04-magic-online-redemption-policies).
+Learn more about the *Magic Online* Redemption Policy [here](/en/articles/magiconline/2014/02-04-magic-online-redemption-policies).
 
 * * *
 

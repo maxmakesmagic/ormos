@@ -80,7 +80,7 @@ The steps to get to the right place:
  
 
 *   If you experience a technical issue affecting your ability to play in a MOCS Finals or PTQ Finals event, contact a DEC as soon as possible.
-*   Technical issues that arise in top-tier events are addressed by our [Guidelines for PTQ Finals and MOCS Finals](/en/articles/magic-online-event-info/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals).
+*   Technical issues that arise in top-tier events are addressed by our [Guidelines for PTQ Finals and MOCS Finals](/en/articles/magiconline/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals).
 
 *Magic Online* is making strides to improve customer service in our top-tier tournaments. The DEC team shares your passion for playing *Magic* – adding the DECs is another step we are taking at Wizards to ensure you're having a great play experience.
 

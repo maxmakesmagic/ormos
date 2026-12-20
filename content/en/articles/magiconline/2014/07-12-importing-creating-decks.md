@@ -2,11 +2,11 @@
 id: 1mrva25e
 kind: article
 lang: en
-path: /en/articles/magic-online-new-players/2014/07-12-importing-creating-decks
+path: /en/articles/magiconline/2014/07-12-importing-creating-decks
 title: Importing & Creating Decks
 published: '2014-07-12'
-column_slug: magic-online-new-players
-column: Magic Online New Players
+column_slug: magiconline
+column: Magic Online
 authors:
 - slug: ryan-spain-a32db4e3
   name: Ryan Spain

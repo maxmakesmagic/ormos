@@ -2,11 +2,11 @@
 id: jhpsf4bm
 kind: article
 lang: en
-path: /en/articles/magic-online-event-info/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals
+path: /en/articles/magiconline/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals
 title: Guidelines for PTQ Finals and MOCS Finals
 published: '2014-07-30'
-column_slug: magic-online-event-info
-column: Magic Online Event Info
+column_slug: magiconline
+column: Magic Online
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
