@@ -6,7 +6,7 @@ path: /en/articles/mtgo-standings/2014/03-31-magic-online-championship-2013-fina
 title: MAGIC ONLINE CHAMPIONSHIP 2013 FINAL STANDINGS
 published: '2014-03-31'
 column_slug: mtgo-standings
-column: MTGO Standings
+column: Magic Online Standings
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
