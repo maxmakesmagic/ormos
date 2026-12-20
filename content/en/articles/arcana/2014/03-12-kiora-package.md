@@ -107,7 +107,7 @@ And the art description:
 And now for the articles:
 
 *   "[Crashing through Winter](/en/articles/feature/2013/12-25-crashing-through-winter)"—We wanted to gift you with a feature on a day we normally only run rerun articles. Surprise!
-*   "[Wallpaper of the Week: Kiora, the Crashing Wave](/en/articles/wallpaper/2013/12-25-wallpaper-of-the-week-kiora-the-crashing-wave-2)"—The corresponding wallpaper.
+*   "[Wallpaper of the Week: Kiora, the Crashing Wave](/en/articles/wallpapers/2013/12-25-wallpaper-of-the-week-kiora-the-crashing-wave-2)"—The corresponding wallpaper.
 *   "[Planeswalker's Guide to *Born of the Gods*](/en/articles/feature/2014/01-08-planeswalkers-guide-to-born-of-the-gods)"—With background information on Kiora (and five more gods of Theros).
 *   "[Developing a Planeswalker](/en/articles/latestdevelopments/2014/01-10-developing-a-planeswalker)"—Where Sam Stoddard explains how development arrived at Kiora's numbers.
 *   "[*Born of the Gods* Tokens](https://web.archive.org/web/20140312000000/https://magic.wizards.com/en/node/651401)"—Including the two kinds of tokens Kiora makes: Kraken and emblem.

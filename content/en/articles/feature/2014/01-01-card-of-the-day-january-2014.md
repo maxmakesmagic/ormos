@@ -142,7 +142,7 @@ The [*Born of the Gods* Card Image Gallery](https://web.archive.org/web/20140101
 The [*Born of the Gods* Card Image Gallery](https://web.archive.org/web/20140101000000/http://magic.wizards.com/en/node/644956) is updated every day with the latest card previews. Be prepared for the Prerelease on February 1–2, 2014! 
 
 ![](https://i.ormos.uk/bd/f7/bdf7ed89c280e81c06c980950dbd456a4462cfbbe565a7f7ef6446c25addc216.jpg)  
- **Kiora, the Crashing Wave** – *Born of the Gods*. By popular demand, Kiora arrives! We first [introduced her card](/en/articles/feature/2013/12-25-crashing-through-winter) and [provided the art as a wallpaper](/en/articles/wallpaper/2013/12-25-wallpaper-of-the-week-kiora-the-crashing-wave-2) on December 25, 2013. 
+ **Kiora, the Crashing Wave** – *Born of the Gods*. By popular demand, Kiora arrives! We first [introduced her card](/en/articles/feature/2013/12-25-crashing-through-winter) and [provided the art as a wallpaper](/en/articles/wallpapers/2013/12-25-wallpaper-of-the-week-kiora-the-crashing-wave-2) on December 25, 2013.
 
 The [*Born of the Gods* Card Image Gallery](https://web.archive.org/web/20140101000000/http://magic.wizards.com/en/node/644956) is updated every day with the latest card previews. Be prepared for the Prerelease on February 1–2, 2014! 
 

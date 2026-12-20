@@ -103,7 +103,7 @@ Here is what I have decided to do: We are going to go over the Fated cycle here,
 
 I figure a little one-two punch will be the best route to value here.
 
-[![](http://media.wizards.com/images/magic/daily/li/2014/li_wk10_290_cardart_fatedinfatuation.jpg)](/en/articles/wallpaper/2014/03-12-wallpaper-of-the-week-fated-infatuation-3) 
+[![](http://media.wizards.com/images/magic/daily/li/2014/li_wk10_290_cardart_fatedinfatuation.jpg)](/en/articles/wallpapers/2014/03-12-wallpaper-of-the-week-fated-infatuation-3)
 
 Fated Infatuation | Art by [Winona Nelson](https://web.archive.org/web/20140312000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22winona%20nelson%22])
 
