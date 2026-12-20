@@ -67,7 +67,7 @@ render_recovery: []
 ---
 * * *
 
-Welcome to the first installment of “Inside ***Magic** Online*”, where you’ll hear about what’s going on behind the scenes as we develop the game. I’m your host, Daniel Myers. You may recognize me from articles such as “[Circle of Protection: Magic Online](/en/articles/magiconline/2002/08-19-circle-of-protection-magic-online)” or “[Everything Is Fine. Nothing Is Broken](/en/articles/version-2-0/2003/10-01-everything-is-fine-nothing-is-broken).”
+Welcome to the first installment of “Inside ***Magic** Online*”, where you’ll hear about what’s going on behind the scenes as we develop the game. I’m your host, Daniel Myers. You may recognize me from articles such as “[Circle of Protection: Magic Online](/en/articles/magiconline/2002/08-19-circle-of-protection-magic-online)” or “[Everything Is Fine. Nothing Is Broken](/en/articles/magiconline/2003/10-01-everything-is-fine-nothing-is-broken).”
 
 Yes, I’m back and happy to say that the reports of my death have been greatly exaggerated. For those of you who don’t know me already, I’ve been running the ***Magic** Online* website for the past few years. Before that, I was a **Magic** editor working mostly on—you guessed it—***Magic** Online*.
 

@@ -87,7 +87,7 @@ However, after the initial reboot, some old settings got reset in the client cod
 
 And so one less visible, important fix gets overshadowed by a very visible error.
 
-Another piece of news I had for today is that we've had some meetings to decide what to do as a permanent fix to the abuse of the **1700 Room** Constructed queue. For clarification, some groups of players (or single players with multiple accounts) were filling Constructed queues together and conceding quickly to get prizes. Since these tournaments often last somewhere on the order of 5 to 10 minutes, it's obvious that the players' sole intent was to stack the queue and get the prizes without playing. This falls under the category of manipulating the system to alter the outcome of a tournament and is a violation of the ***Magic** Online*[Code of Conduct](/en/articles/policy/2003/12-15-magic-the-gathering-online)(end link).
+Another piece of news I had for today is that we've had some meetings to decide what to do as a permanent fix to the abuse of the **1700 Room** Constructed queue. For clarification, some groups of players (or single players with multiple accounts) were filling Constructed queues together and conceding quickly to get prizes. Since these tournaments often last somewhere on the order of 5 to 10 minutes, it's obvious that the players' sole intent was to stack the queue and get the prizes without playing. This falls under the category of manipulating the system to alter the outcome of a tournament and is a violation of the ***Magic** Online*[Code of Conduct](/en/articles/magiconline/2003/12-15-magic-the-gathering-online)(end link).
 
 ![](https://i.ormos.uk/4a/de/4adefd414c47ef4101336a8999bdcd9c021e161dd0ad4efeaa5d962f553f4262.jpg)
 
