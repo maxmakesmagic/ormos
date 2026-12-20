@@ -67,9 +67,9 @@ render_recovery: []
 
 Welcome back to the **Magic: The Gathering** Sealed Deck Builder! This week, we have a six-pack *Gatecrash* pool.
 
-[![](https://i.ormos.uk/3e/d1/3ed18cebda41813f1c329e973c0b14c9752aef773260dee54e1c358f3e24cff0.jpg)](#)
+[![Open the Gatecrash Sealed Deck Builder](https://i.ormos.uk/3e/d1/3ed18cebda41813f1c329e973c0b14c9752aef773260dee54e1c358f3e24cff0.jpg)](/sealed-deck-builder/2013-03-14)
 
-[![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](#)
+[![Build Your Deck](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](/sealed-deck-builder/2013-03-14)
 
  
 

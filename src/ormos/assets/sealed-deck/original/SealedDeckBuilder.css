@@ -1,0 +1,994 @@
+/* Wizards' SealedDeckBuilder.css, January 2014. Sources: data/sealed-decks.json.
+   Original image names and their archive URLs are in data/media-urls.jsonl.
+   Three unavailable state images use CSS effects on their original buttons. */
+body * {
+position:relative;
+margin:0px;
+padding:0px;
+
+}
+
+body{
+margin:0px;
+padding:0px;
+position:relative;
+font-size: 100%;
+background-color:black;
+}
+
+/* Main Application */
+	#SealedDraftSimulator{
+		overflow:hidden;
+		width:1024px;
+		height:800px;
+		background-image: url("https://i.ormos.uk/28/b6/28b677cae4084083adddbd0ec56e6317dc25314cdef2c8d3c330af6f7eb33b32.jpg");
+		margin:0px;
+		padding:0px;
+		position:relative;
+		z-index: 0;
+	}
+
+	#logo{
+		width: 432px;
+		height: 50px;
+		background-image:url("https://i.ormos.uk/8e/d2/8ed287f610eda568e72a52dba230b1b6d9b7214fb0d178eaf4c6ffbba60435ca.png");
+		position:absolute;
+		top:0px;
+		left:0px;
+		z-index: 2500;
+	}
+
+	#Reset{
+		background-image: url("https://i.ormos.uk/66/4e/664eef758a8bb357df2cd524fc470f2daa164be4b8eb8477f6ff173c4d378960.png");
+		height: 31px;
+		left: 756px;
+		position: absolute;
+		top: 10px;
+		width: 119px;
+		z-index: 600;
+		cursor:pointer;
+	}
+	#Reset:hover{
+		background-image: url("https://i.ormos.uk/f8/25/f8253977ba5cc7b332b7f4e16459b20bac70712069615c3d0b8d86722eb271c4.png");
+	}
+	#Share{
+		background-image: url("https://i.ormos.uk/b8/2e/b82edff76a6f4b02ae0278386c00c3b2f8648ad84319d716f174fcbd5f074a97.png");
+		height: 31px;
+		left: 891px;
+		position: absolute;
+		top: 10px;
+		width: 119px;
+		z-index:600;
+		cursor:pointer;
+	}
+	#Share:hover{
+		background-image: url("https://i.ormos.uk/73/0f/730fdfe58caf8b72eacc58d7f02f4c40c99fa7ee05dfdd5d4dc86ea751329aae.png");
+	}
+/*ToolTips*/
+#ToolTip{
+	border:2px #aaaaaa solid;
+	background-color:black;
+	color:white;
+	padding:4px;
+	padding-left:10px;
+	padding-right:10px;
+	font-size:14px;
+	position:absolute;
+	top:0px;left:0px;
+	z-index:11000;
+	max-width: 300px;
+}
+
+/*Shield*/
+	#DisableShield{
+		width:1024px;
+		height:800px;
+		background-image:url("https://i.ormos.uk/e5/8d/e58d91bf68019579dc2e33fe107730f3d46f55cad3c5e9043f5f3b51cf77292b.png");
+		z-index:9999;
+		position:absolute;
+		top:0px; left:0px;
+	}
+	#SuperShield{
+		width:1024px;
+		height:800px;
+		background-color:black;
+		z-index:19999;
+		position:absolute;
+		top:0px; left:0px;
+	}
+
+/*Finished Window*/
+	#FinishedWindow{
+		width:650px;
+		height:600px;
+		top:100px;
+		left:187px;
+		position:absolute;
+		z-index:12005;
+		border:1px white solid;
+		background-color:black;
+		padding-left: 45px;
+		padding-top: 35px;
+		padding-right: 45px;
+		padding-bottom: 35px;
+	}
+	#FinishedWindow p{
+		width:250px;
+		margin:0; margin-bottom:10px; padding:0;
+	}
+	#FinishedWindow table{
+		padding:0px;
+		border:0px;
+		border-spacing: 0;
+		border-collapse: collapse;
+		margin-top:20px;
+	}
+	#FinishedWindow td{
+		margin: 0;
+		padding: 0 10px 0 0;
+		font-size:14px;
+	}
+	#FinishedWindow table td:first-child{
+		width:20px;
+		text-align:right;
+	}
+	#FinishedWindow tr{
+		padding:0px;
+	}
+	#ForumCode{
+		display:none;
+	}
+	#TextCode{
+		display:none;
+		position:absolute;
+		top:0px;
+		left:0px;
+		width:500px;
+		height:500px;
+	}
+	#ForumCodeCopy{
+		background-image: url("https://i.ormos.uk/32/3d/323de8c47fe4a80488cce1b6238265fcfb5ee8f587b6aea9d6210ad5c9630b42.png");
+		bottom: 20px;
+		cursor: pointer;
+		height: 30px;
+		position: absolute;
+		right: 185px;
+		width: 158px;
+	}
+	.ForumCodeCopy_hover{
+		background-image:url("https://i.ormos.uk/c3/29/c329a8ce9feee3a1ffd6655f0c6afe42b94e42db74d64b681aa7e64074e4dd1f.png") !important;
+	}
+	#TextCodeCopy{
+		background-image: url("https://i.ormos.uk/3b/14/3b14ce779124ec30dae70787d34ec290e534925c7ff72c112ad532180eba6144.png");
+		bottom: 20px;
+		cursor: pointer;
+		height: 30px;
+		position: absolute;
+		right: 353px;
+		width: 158px;
+	}
+	.TextCodeCopy_hover{
+		background-image:url("https://i.ormos.uk/fe/db/fedb6e0eb8708ec78243540d7fdc0c942bc62375f0d55f731bf02eba1b3d3ebd.png") !important;
+	}
+	#GoToForums{
+		background-image: url("https://i.ormos.uk/1d/a0/1da003c4864112079ecdee38f817d508893eda357a6778394fa464ecf66f9e5a.png");
+		bottom: 20px;
+		cursor: pointer;
+		height: 32px;
+		position: absolute;
+		right: 20px;
+		width: 141px;
+	}
+	#GoToForums:hover{
+		background-image:url("https://i.ormos.uk/93/c3/93c318a36c177db905709f6e1d810322a1328110a2041a4a99060716284de172.png");
+	}
+
+
+	#ExitFinished{
+		width:15px;
+		height:15px;
+		cursor:pointer;
+		background-image:url("https://i.ormos.uk/31/52/3152ff208cad48e14f5f265d26e2ce425211f4db295e08a441e9206a05f47576.png");
+		position:absolute;
+		top:10px;
+		right:10px;
+	}
+
+
+	#Finished_MyMainDeck{
+		color: #CC9900;
+		font-family: arial;
+		font-size: 18px;
+	}
+	.FinishedCounts{
+		color: #CC9900;
+	}
+	.FinishedCardlists{
+		color: white;
+		width:250px;
+		font-family:Arial;
+		size:10px;
+	}
+	#Finished_LeftCol{
+		float:left;
+	}
+	#Finished_RightCol{
+		float:right;
+	}
+/* Navigation Bar */
+	#navigationBar{
+		height: 42px;
+		left: 12px;
+		padding: 0;
+		position: absolute;
+		top: 750px;
+		width: 1000px;
+		z-index: 2999;
+	}
+	.NavDrops{
+
+	}
+
+	#Nav_Cardpool{
+		width:300px;
+		height:42px;
+		float:left;
+		cursor:pointer;
+		background-image:url("https://i.ormos.uk/e0/a8/e0a8196c2608754ad66475352191455856ce92fe526543ff46694fd197e74ec9.png");
+	}
+	#Nav_Cardpool:hover{
+		background-image:url("https://i.ormos.uk/39/6e/396e9589b9f0c857e5f6c44255c60f4a93a74450e747cd1d6702e75effb6be88.png");
+	}
+	.Nav_Cardpool_on{
+		background-image:url("https://i.ormos.uk/7d/de/7ddec432a684936669b5a9610fb50b649b49919920609e602fa3878fce7c74a2.png") !important;
+	}
+	#Nav_SideBoard{
+		width:297px;
+		height:42px;
+		float:left;
+		cursor:pointer;
+		background-image:url("https://i.ormos.uk/8f/cd/8fcd84874a1d81f08726ba3f0097fad42daa2a73ecbba102b28954f09b8e771c.png");
+	}
+	#Nav_SideBoard:hover{
+		background-image:url("https://i.ormos.uk/40/87/408707d5e9657be0fa90cc735f97a70f54f0c427f2ea28ce929f9080e8ae0d9d.png");
+	}
+	.Nav_SideBoard_on{
+		background-image:url("https://i.ormos.uk/e3/79/e379fd3908ba1abd196914d75ad2c8b549236789e8bb8944cc70afba75817a94.png") !important;
+	}
+	#Nav_AddLand{
+		width:298px;
+		height:42px;
+		float:left;
+		cursor:pointer;
+		background-image:url("https://i.ormos.uk/ce/46/ce462eba28c1d888b5e9db16a50b08204827a3dc0a46571f44db65eae574e9fc.png");
+	}
+	#Nav_AddLand:hover{
+		background-image:url("https://i.ormos.uk/8c/4d/8c4d02854f74b21895dc3c8c1e09b39f96ff662739d62901f52053283d69ab49.png");
+	}
+	.Nav_AddLand_on{
+		background-image:url("https://i.ormos.uk/e1/79/e179e503db8bc8ccbac1db47eadad7111a5dfd323ba3027f578a91e8644139c1.png") !important;
+	}
+	#SuggestLandsLabel{
+		font-family: Arial;
+		font-size: 12px;
+		font-weight: bold;
+		left: 233px;
+		position: absolute;
+		top: 231px;
+	}
+	#landalgorighmtext{
+		color:red;
+		border-bottom:1px red dotted;
+		cursor:pointer;
+	}
+	#Nav_Tips{
+		width:105px;
+		height:42px;
+		float:left;
+		cursor:pointer;
+		background-image:url("https://i.ormos.uk/b7/65/b76525e3546b1187f5df79304a5f8de95d42dbe1829247fdc2de80a4a3be920d.png");
+	}
+	#Nav_Tips:hover{
+		background-image:url("https://i.ormos.uk/72/ab/72abe75053dca36b010a1d4b2b4550960d4779c5ca84b44c869dccb27f728b42.png");
+	}
+	.Nav_Tips_on{
+		background-image:url("https://i.ormos.uk/64/2e/642e4629698195f864c97b613e6236fe71740d9f8cfd03a1bd42219e56c897bd.png") !important;
+	}
+	#navigationBar p{
+		padding:0px;
+		padding-left:5px;
+		margin:0px;
+	}
+	.NavDropOver{
+		border-bottom:red 6px solid !important;
+	}
+	.NavBarCounter{
+		color: white;
+		font-family: Arial;
+		font-size: 18px;
+		font-weight: bold;
+		height: 20px;
+		left: 203px;
+		line-height: 20px;
+		overflow: hidden;
+		position: absolute;
+		text-align: right;
+		top: 13px;
+		width: 41px;
+	}
+
+	#MDeckStats{
+		float:right;
+		margin:0px;
+		margin-right:20px;
+		padding:0px;
+		color:white;
+		height: 35px;
+		top:2px;
+		width:545px;
+	}
+
+
+	#MDeckLands{
+		float:right;
+		margin:0px;
+		margin-right:10px;
+		margin-top:5px;
+		padding:0px;
+		color:white;
+	}
+	.MDeckStats-land{
+		background-repeat: no-repeat;
+		float: left;
+		height: 22px;
+		margin-right: 5px;
+		width: 40px;
+	}
+	.MDeckStats-land-w{
+		background-image:url("https://i.ormos.uk/c9/7a/c97acb61f2aa11ef815c0e91daa062a319c8b14f0fafb98aaa60f5995e39e6b1.png");
+	}
+	.MDeckStats-land-u{
+		background-image:url("https://i.ormos.uk/f0/58/f058e483eb203a57f8002179c1b9684b5ffee9a91a05b9369d2b91edbaed49f5.png");
+	}
+	.MDeckStats-land-b{
+		background-image:url("https://i.ormos.uk/3b/4a/3b4a331c50d30bf759d2998d990df8fbe77134dacf83b49b9958a7455372520d.png");
+	}
+	.MDeckStats-land-r{
+		background-image:url("https://i.ormos.uk/46/22/46228f61a9e98a67abea65416bae50f045f08ae168bf384ae4c6b69f450d2ab6.png");
+	}
+	.MDeckStats-land-g{
+		background-image:url("https://i.ormos.uk/d0/56/d056d1e212ea2c8e061738946d8c7387b21f2585e89cf0041784627ebc329de8.png");
+	}
+	#MDeckLands p {
+		line-height: 22px !important;
+		margin-left: 20px !important;
+		margin-top: 0px !important;
+		top:0px !important;
+		font-size:14px !important;
+		left:0px !important;
+	}
+
+	#MDeckStats p {
+		color: white;
+		font-size: 14px;
+		height: 35px;
+		left: 5px;
+		line-height: 14px;
+		margin: 0;
+		position: absolute;
+		text-align: right;
+		top: 10px;
+		width: 20px;
+		font-weight:bold;
+	}
+
+	#MDeckStats-CardTotals{
+		background-image: url("https://i.ormos.uk/4e/7c/4e7c60deb2c07fa4c4ee0f15325276fb00a4ed4c670d1c66c88671befa6bb4b9.png");
+		color: white;
+		float: right;
+		font-size: 14px;
+		font-weight:bold;
+		height: 28px;
+		line-height: 28px;
+		top: 4px;
+		width: 64px;
+	}
+	#MDeckStats-CardTotals div{
+		color:black;
+		font-size:12px;
+		font-weight:bold;
+		width:20px;
+		text-align:center;
+	}
+	#MDeckStats-CardTotals p{
+		color:white !important;
+		font-size:14px !important;
+		font-weight:bold !important;
+		margin-left:7px !important;
+		top:6px !important;
+		width: 44px;
+	}
+	#MDeckStats-NonBasicLands{
+		float:right;
+		width:86px;
+		height:35px;
+		background-image:url("https://i.ormos.uk/0b/85/0b8511aa9657fa48234c2aff8bf4ded7f5462db5bad306986a40d5a975f47070.png");
+	}
+	#MDeckStats-Creatures{
+		float:right;
+		width:86px;
+		height:35px;
+		background-image:url("https://i.ormos.uk/d9/7c/d97cab4c6069dce296d2d5f6fa1fea0dd1a63926f7a9535da4efc8ad44d0637b.png");
+	}
+	#MDeckStats-OtherSpells{
+		float:right;
+		width:66px;
+		height:35px;
+		background-image:url("https://i.ormos.uk/8b/34/8b34779ffa3955212bc32b04f22e3f514ac9d09a7fc0e245763387b0b9693edb.png");
+	}
+
+/* Preview Card Window */
+	#previewcardContainer{
+		position:absolute;
+		left:765px;
+		top: 95px;
+		z-index:9000;
+		margin:0px;
+		padding:0px;
+		height:351px;
+		width: 250px;
+		cursor:move;
+	}
+
+	#previewcardBody{
+		background-image:url("https://i.ormos.uk/d3/4e/d34e562aed451aa0f2ed22991a3155827e770ac8d29eab4dd0032eb9cbd86739.png");
+		padding-top:6px;
+		padding-left:13px;
+		padding-bottom:6px;
+	}
+
+	#previewcardContainer:after{
+	content: " ";
+		position:absolute;
+		left:0px;
+		bottom:-11px;
+		width: 250px;
+		height:11px;
+		background-image:url("https://i.ormos.uk/4f/b9/4fb9e55e21f901cfc283a07e7da16ce0dbf173c69d93f90b7121faf5bd3ed1ee.png");
+		z-index:1;
+	}
+
+	#previewcardHeadline{
+		background-image:url("https://i.ormos.uk/8d/20/8d2091f42e21124f3d05a6f8305731532685d708d04a9cb359629e278cb078b8.png");
+		width:250px;
+		height:29px;
+		z-index:2;
+	}
+
+	.previewArrow {
+		cursor: pointer;
+		height: 9px;
+		left: 223px;
+		position: absolute;
+		top: 10px;
+		width: 11px;
+		z-index: 9001;
+	}
+	#previewcardArrowUp {
+		background-image:url("https://i.ormos.uk/a0/49/a049389e585dcf89511ff3fd1eed69614521ff602659b34fa76876a6a4c73a97.png");
+	}
+	#previewcardArrowDown {
+		background-image:url("https://i.ormos.uk/18/6e/186e373e0ccce39872f84d3789e899daad40ee7e7a1721b3603b73de1a7c810a.png");
+	}
+	#previewcardText{
+		background-image: url("https://i.ormos.uk/c8/0b/c80b8f403bc7169f0bd8e92056a1b7f6f65d9da10d915df2c0b7e9944eb3a048.png");
+		height: 21px;
+		left: 165px;
+		position: absolute;
+		top: 4px;
+		width: 21px;
+		cursor:pointer;
+	}
+	.previewcardText_on{
+		filter: brightness(1.65);
+	}
+	#previewcardImage{
+		background-image:url("https://i.ormos.uk/eb/f3/ebf3a1eb588b3ea66b2e7f9cc0376a11d8f3d94735fb8154d9dc398513adb021.png");
+		width:21px; height:21px;
+		position: absolute;
+		left: 190px;
+		top: 4px;
+		cursor:pointer;
+	}
+	.previewcardImage_on{
+		background-image:url("https://i.ormos.uk/5a/d5/5ad5e3d461c4d60892f6d3dcdc9d0d677f750c32f864bff02af2ba1abfaa7a1a.png") !important;
+	}
+	#PreviewCardMinMax{
+		position:absolute;
+		left:10px;
+		top:6px;
+		cursor:pointer;
+		z-index:9001;
+	}
+	#previewCardMini{
+		margin-top:8px;
+		position: relative;
+		width: 227px;
+		background-color:#cccccc;
+
+	}
+
+	#flipButton{
+		margin-top:10px;
+		color:white;
+		width: 100%;
+		text-align:center;
+		z-index:9001;
+		cursor:pointer;
+	}
+
+	.pc_symbol{
+		width:10px;
+	}
+	.pc_symbol2{
+		width:12px;
+	}
+	#previewCardMini p{
+		clear: left;
+		font-family: Times New Roman;
+		font-size: 12px;
+		margin: 0 5px;
+		padding: 0;
+	}
+	#pc_Cardname{
+		float:left;
+		font-weight:bold;
+	}
+	#pc_ManaCost{
+		float:right;
+	}
+
+	.bigcardContainer{
+		width:223px;
+		height:310px;
+		background-image:url("https://i.ormos.uk/77/ac/77acfeb7577affca59b423a95392441396b5e23b8eba2f0ce889d3eebd15a264.png");
+		margin-top:6px;
+	}
+	.bigcardCropper{
+		overflow:hidden;
+		width:199px;
+		height:286px;
+		position: relative;
+		left:12px;
+		top:12px;
+	}
+	.bigCardImage{
+		top:-12px; left:-12px;
+		position:relative;
+	}
+
+/* Sortables */
+	.sortButtonHolder{
+		position:absolute;
+		left:200px;
+		top:9px;
+		width: 400px;
+	}
+
+	.sortButton{
+		width:51px;
+		height:22px;
+		margin-right:5px;
+		margin-bottom:0px;
+		float:left;
+		cursor: pointer;
+
+	}
+	.sortcol{
+			background-image:url("https://i.ormos.uk/ff/26/ff26bf6f71ef92d24786894ce7f46218bb726da641f75bcdf68fecd37e8586a6.png");
+	}
+	.sortcol_on{
+			background-image:url("https://i.ormos.uk/7c/72/7c72846474f994ea0f32861857cb8b77b8c3f5c8ed6d6c69b13cd246a285df28.png") !important;
+	}
+
+	.sortcost{
+			background-image:url("https://i.ormos.uk/5f/e3/5fe3a99b09a0c185e75499f95f9b658ae016851d7c95de8997838e3bce8afe58.png");
+	}
+	.sortcost_on{
+			background-image:url("https://i.ormos.uk/1d/55/1d55eb535ed8e4b4eab3653ffc693f5fa988ee18b0045214b6cd047f0afbd465.png") !important;
+	}
+
+	.sorttype{
+			background-image:url("https://i.ormos.uk/f3/3e/f33e6d12dcd6262e9cbc58df1b0354d84ee1d52b4edf401e68c1f82358d9a52b.png");
+	}
+	.sorttype_on{
+			background-image:url("https://i.ormos.uk/17/e5/17e592e105e051441f72b37a22b45c9c600b6ff753f28eb92132158c40324c8a.png") !important;
+	}
+	.sortrarity{
+			background-image:url("https://i.ormos.uk/22/bd/22bd0c8c7236804a582b411cf8e789a7d3e828141ee848a4951e88a5453d4252.png");
+	}
+	.sortrarity_on{
+			background-image:url("https://i.ormos.uk/01/6c/016cdf5b59ce193dd4e1c38d905ea7ca8ed1627f8ec0de52aeada6be2e68d76a.png") !important;
+	}
+
+
+	#MDeck_Sort{
+		padding:0px;
+		margin:0px;
+		border:1px black solid;
+		width:150px;
+		position:absolute;
+		top:5px;
+		left:5px;
+		background-color: white;
+		z-index:600;
+	}
+
+	#MDeck_Sort p{
+		padding:0px;
+		margin:0px;
+	}
+
+	#MDeck_Sort li{
+		padding:0px;
+		padding-left:10px;
+		margin:0px;
+		list-style-type: none;
+	}
+	#MDeck_Sort ul{
+		padding:0px;
+		margin:0px;
+	}
+
+	#CPool_Sort{
+		padding:0px;
+		margin:0px;
+		border:1px black solid;
+		width:150px;
+		position:absolute;
+		top:5px;
+		left:5px;
+		background-color: white;
+		z-index:700;
+	}
+
+	#CPool_Sort p{
+		padding:0px;
+		margin:0px;
+	}
+
+	#CPool_Sort li{
+		padding:0px;
+		padding-left:10px;
+		margin:0px;
+		list-style-type: none;
+	}
+	#CPool_Sort ul{
+		padding:0px;
+		margin:0px;
+	}
+
+/*Hide Buttons*/
+	.hideButtons{
+		position:absolute;
+		left:620px;
+		top:2px;
+		width: 400px;
+	}
+	.hideButtons p{
+		color: white;
+		float: left;
+		font-family: Trebuchet MS;
+		font-size: 12px;
+		font-weight: bold;
+		margin: 7px 5px 0 0;
+	}
+
+	.hideButton{
+		width:25px;
+		height:25px;
+		margin:0px;
+		margin-top:5px;
+		margin-right:5px;
+		float:left;
+		cursor: pointer;
+	}
+
+	.toggleW {		background-image:url("https://i.ormos.uk/2a/af/2aaf6dbfc6a9db2e9f647820bf163a1618f9f4659a063346c02f8544b50db4b1.png");	}
+	.toggleW_on{		background-image:url("https://i.ormos.uk/00/4e/004e7fe19853f4caaae5fc742c0bbb696a89afb59ef71ce715abcacb05c0e09e.png") !important;	}
+	.toggleU{		background-image:url("https://i.ormos.uk/f6/f6/f6f6278e12407421b565c4ee01af5130e943788242f51ad6f93faad8c5d5b967.png");	}
+	.toggleU_on{		background-image:url("https://i.ormos.uk/8b/b6/8bb612dcff38f92dafefd189231c78e1e65c9a94909f71c90550bd944750bb8c.png") !important;	}
+	.toggleB {		background-image:url("https://i.ormos.uk/d4/8f/d48fc4a6cdc5030d68f09e6cf4503a7487ce8c12d7a8480414cc9c7c95169be8.png");	}
+	.toggleB_on{		background-image:url("https://i.ormos.uk/3a/2e/3a2ee4f706150efe52602428f12033887962a637c6ef4ffe1d156fe77b0c63aa.png") !important;	}
+	.toggleR {		background-image:url("https://i.ormos.uk/fe/d7/fed766610b5230711558af410e36745cc1bc0008f76797882799ac4e7a4496b9.png");	}
+	.toggleR_on{		background-image:url("https://i.ormos.uk/a5/c7/a5c79b74f16786516e82482a66a62bb140a88aa2f68c0eee263f03be0b49dfed.png") !important;	}
+	.toggleG {		background-image:url("https://i.ormos.uk/d8/e6/d8e6b7e6576feacd3d34c67f48e92d53ff9c891dbbf9852aa1ef9a81f3825737.png");	}
+	.toggleG_on{		background-image:url("https://i.ormos.uk/8b/c2/8bc225b0e8965c635488872daa969a7d9646e76d7946be18540e2a12bbd12b79.png") !important;	}
+	.toggleC {		background-image:url("https://i.ormos.uk/af/17/af17c47cd99e374cac6a2551b5d32d9492fe903b785bef6b367bb277a6df2e58.png");	}
+	.toggleC_on{		background-image:url("https://i.ormos.uk/03/3f/033f06f525eba147474a772b8d4c87f2d6f1d17ccc435d585f6f8f60155548ec.png") !important;	}
+	.toggleCr {		background-image:url("https://i.ormos.uk/5f/96/5f961aa7cecffe8b40a9f33840af01852b195ff6bda022e3c111357f8dc0abd5.png");	}
+	.toggleCr_on{		background-image:url("https://i.ormos.uk/34/07/340765eb4747ffe006258d6faeb837724c66e33d3e1d4f6c0bb68bd58d5ab57b.png") !important;	}
+	.toggleA{		background-image:url("https://i.ormos.uk/58/67/58678ac22850a1d37965c27a5775da509b834f18637231cdbe5d437a65900169.png");	}
+	.toggleA_on{		background-image:url("https://i.ormos.uk/da/e9/dae9eb0d9cabbea08392d7ed5ad073c451fd903ac9e6f64d171090bb96021985.png") !important;	}
+	.toggleS {		background-image:url("https://i.ormos.uk/fe/c9/fec971600363c4a92e6e81d38d977d680365ed9191f1545f5e361d7926534c1a.png");	}
+	.toggleS_on{		background-image:url("https://i.ormos.uk/02/6e/026eec63e6fa795f9e1d0a9f63fc95f03895732daae6e16f519b15181251d07b.png") !important;	}
+	.toggleO {		background-image:url("https://i.ormos.uk/9a/cd/9acd904bc5867d2842d6c20ca6b5dca53a6e91104eb883227a8a57a6ad661dd3.png");	}
+	.toggleO_on{		background-image:url("https://i.ormos.uk/63/55/63551adfc8dc93665690edc9c86c0afcec37c16e9e0ffab05a71f3fb2a326dad.png") !important;	}
+
+
+
+
+
+/* Main Deck Building Area */
+	#MainDeck{
+		position:relative;
+		z-index:100;
+		height:1000px;
+		left: 13px;
+		top: 50px;
+		width: 998px;
+
+	}
+
+	#MainDeckHeadline{
+		background: url("https://i.ormos.uk/a6/ae/a6ae8ebf10ea1a4956d201f7b9cc6923b65876332a36fc178ac0dc26254ca3a4.png") repeat scroll 0 0 transparent;
+		height: 37px;
+		width: 998px;
+		position:relative;
+	}
+
+	#MainDeckBody{
+			background: url("https://i.ormos.uk/5a/2c/5a2c80b2b13a9e9cd98e59a98dd7a1ab64327e59aa6402df4d7cbd3197f6aacd.jpg");
+			height:1000px;
+			width: 998px;
+	}
+/* Tray Holder */
+#traysHolder{
+ height: 765px;
+    left: 0;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    width: 1024px;
+    z-index: 500;
+}
+
+/* Card Pool */
+	#CardPoolWindow {
+		margin:0px;
+		height: 960px;
+		width:998px;
+		padding:0px;
+		top:400px;									/*	top:960px;*/
+		left: 13px;
+		position:absolute;
+		z-index:500;
+	}
+
+	#CardPoolWindowBG{
+			background: url("https://i.ormos.uk/3e/f3/3ef33ceede7679c4b0cc976a4f4d5fb397d7412aa477c6cdc8b040a41afa4429.jpg") repeat scroll 0 37px transparent;
+			height:960px;
+	}
+
+	#CardPoolHeadline{
+		top:0px;
+		left:0px;
+		cursor: n-resize;
+		background: url("https://i.ormos.uk/a5/9d/a59d87510930848abf190c99e9476c94dc09032413a9704ae04e2ec53f639cec.png") repeat scroll 0 0 transparent;
+		height: 36px;
+		width: 998px;
+	}
+
+/* Side Board */
+	#SideboardTray {
+		top:960px;
+		margin:0px;
+		height: 960px;
+		width:998px;
+		padding:0px;
+		left: 13px;
+		position:absolute;
+		z-index:500;
+
+	}
+	#SideboardTrayBG{
+			background: url("https://i.ormos.uk/3e/f3/3ef33ceede7679c4b0cc976a4f4d5fb397d7412aa477c6cdc8b040a41afa4429.jpg") repeat scroll 0 37px transparent;
+			height:960px;
+	}
+	#SideboardTrayHeadline{
+		top:0px;
+		left:0px;
+		cursor: n-resize;
+		background: url("https://i.ormos.uk/59/02/590286015a6bd2363fe2bb8c584de40643ba814e6a4c39e54ea21c600b1a99d0.png") repeat scroll 0 0 transparent;
+		height: 36px;
+		width: 998px;
+	}
+
+/* Stacks */
+	#DragHelper{
+		width:133px;
+		height:177px;
+		margin:0px;
+		float:left;
+		padding:0px;
+		position:relative;
+		z-index: 7000;
+	}
+
+	.StackContainer{
+																			/*background-color:red;*/
+		width:130px;
+		height:177px;
+		margin:10px 0 0 8px;
+		background-image:url("https://i.ormos.uk/2a/27/2a2754a06d4841ef184eefb6d91e8f55e5eec65c84bfb84075bf50254907fa9b.png");
+		background-repeat:no-repeat;
+		float:left;
+		padding:2px 0 0;
+		position:relative;
+		z-index: 1;
+	}
+
+	.StackContainerOver{
+		background-image:url("https://i.ormos.uk/73/0b/730b5d0dd7ad6947d63764455d4f8cea2a7048e6586d941e6f38964c79998bc4.png");
+	}
+	.StackContainerMDeck{
+		height:305px;
+	}
+	.StackContainerCPool{
+		height:1000px;
+	}
+
+
+/* Cards */
+	.MCard {
+		display:block;
+		list-style-type:none;
+		margin:0px; padding:0px;
+		position:relative;
+		width:124px;
+		z-index:10000;
+	}
+	.cardContainer{
+		width:124px;
+		height:171px;
+		background-image:url("https://i.ormos.uk/3b/1d/3b1de250b7847dd37a63ac76df0740983c908da41e654ff9b091b8e2e9e13189.png");
+	}
+	.cardImage{
+		top:-6px; left:-6px;
+		position:relative;
+	}
+	.cardCropper{
+		overflow:hidden;
+		width:108px;
+		height:154px;
+		position: relative;
+		left:10px;
+		top:6px;
+	}
+
+	.cardSelected .cardContainer{
+		box-shadow: inset 0 0 0 4px #ffb800;
+		border-radius: 7px;
+	}
+
+/* Land Window */
+	#LandsTray{
+		position: absolute;
+		width:998px;
+		height:400px;
+		top: 800px;
+		left:13px;
+		padding:0px;
+		z-index:2000;
+
+	}
+
+	#LandsTrayHeadline{
+		background: url("https://i.ormos.uk/31/47/31472e45f29b20f251ca59e750b6be3c4df328f39d51ea93384fcf6ee0049282.png") repeat scroll 0 0 transparent;
+		height: 37px;
+		width: 998px;
+
+	}
+
+	#LandsTrayBG{
+			background: url("https://i.ormos.uk/3e/f3/3ef33ceede7679c4b0cc976a4f4d5fb397d7412aa477c6cdc8b040a41afa4429.jpg") repeat scroll 0 37px transparent;
+			height:960px;
+			width: 998px;
+	}
+
+	.LandContainer{
+		width:550px;
+		margin-left:230px;
+	}
+	.LandsBlock{
+		float:left;
+		width:80px;
+		height:120px;
+		margin-right:30px;
+		margin-top:30px;
+	}
+	.LandType{
+		margin-left:4px;
+	}
+
+	.LandModifier{
+		width:83px;
+		height:26px;
+		margin-top:10px;
+		background-image:url("https://i.ormos.uk/ec/84/ec848098fbe1dfc4d3ed94f6f3d43d5a1001ddf9df484498a8d1f0a2c66b7184.png");
+	}
+	.LandModifier-suggest{
+		width:83px;
+		height:26px;
+		margin-top:10px;
+		background-image:url("https://i.ormos.uk/b0/61/b0610adc4232bfd42951c033e06bcc212d8248c20b0695f17874cc985b70b656.png");
+	}
+	.LandCounter{
+		float:left; margin-top:4px; text-align:center; width:39px; font-weight:bold;
+	}
+	.LandCounter-suggest{
+		margin-top:4px; padding-top:3px; text-align:center; width:83px; font-weight:bold; color:white;
+	}
+	.LandUp{
+		float:left; margin-top:4px; width:18px; height:18px;
+		background-image:url("https://i.ormos.uk/c4/c3/c4c3508119fd38c5bb3a52a31292e83f284931ff8fd1e8506e3953c81a0f0f1c.png"); cursor:pointer;
+	}
+	.LandDown{
+		float:left; margin-left:4px; margin-top:4px;width:18px; height:18px;
+		background-image:url("https://i.ormos.uk/27/12/27123be1c864625c6b0273a36050c5ce1b2b31960a387337e0187d5afb715acd.png"); cursor:pointer;
+	}
+	.LandUp:hover{
+		background-image:url("https://i.ormos.uk/74/67/7467961adde5f143aa7207f38c81eaa9731b151fdbc749d50821aeadfcfec2be.png");
+	}
+	.LandDown:hover, .LandDown_on{
+		background-color: #9c3600;
+		background-blend-mode: hard-light;
+	}
+	.LandUp_on{
+		background-image:url("https://i.ormos.uk/74/67/7467961adde5f143aa7207f38c81eaa9731b151fdbc749d50821aeadfcfec2be.png");
+	}
+
+	#SuggestLands{
+		background-image: url("https://i.ormos.uk/ce/eb/ceeb3cdd14d89c3399c8adb6aba1550e0bd5a374fbcd79eebc5b0a155b9ba35a.png");
+		cursor: pointer;
+		height: 31px;
+		left: 785px;
+		position: absolute;
+		top: 123px;
+		width: 119px;
+	}
+
+	#SuggestLands:hover{
+		background-image: url("https://i.ormos.uk/b5/d0/b5d0f969b367c701c7cfffab7f413dbd51c81a220248b232323cd2b843a7c615.png");
+	}
+
+
+	#AutoLandsYes {
+		background-image: url("https://i.ormos.uk/68/4f/684f0e76505bff9ada7cf5415983990dc0ea15c7bc9255c2a0ca29795cf30b08.png");
+		cursor: pointer;
+		height: 31px;
+		left: 785px;
+		position: absolute;
+		top: 185px;
+		width: 119px;
+	}
+	#AutoLandsYes:hover{
+		background-image: url("https://i.ormos.uk/05/33/0533b0cf3784170efbe40ebc7c13073ad0dc6a2219e1af62203bf55b0eeb5f0a.png");
+	}
+	#AutoLandsNo {
+		background-image: url("https://i.ormos.uk/fa/40/fa40ed4756eeee1267e8402a02340b37d615519c2db8f83f28a9e738e9687d31.png");
+		cursor: pointer;
+		height: 31px;
+		left: 785px;
+		position: absolute;
+		top: 225px;
+		width: 119px;
+	}
+	#AutoLandsNo:hover{
+		background-image: url("https://i.ormos.uk/ae/e6/aee6d28e980f7245440ecaad8e2f33b305f06b5ba65253cfe847eabae276f834.png");
+	}
+
+/* Debugging */
+	.debugbox {
+		border:1px red solid;
+	}
