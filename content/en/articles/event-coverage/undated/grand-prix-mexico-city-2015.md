@@ -243,15 +243,15 @@ Day 1 of Grand Prix Mexico City is in the books! This morning, 626 planeswalkers
 
 Tomorrow, the 64 remaining players will return to try their hand at *Fate Reforged/Khans of Tarkir* Draft. Will a Mexican player emerge victorious and keep the trophy on home soil, or will part of foreign contingent snatch it away? Stay tuned to continuing coverage of Grand Prix Mexico City to find out!
 
-[Article](/en/articles/uncategorised/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists)
+[Article](/en/articles/event-coverage/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists)
 
 February 1 2015 
 
-[Grand Prix Mexico City Day 1 Undefeated Decklists](/en/articles/uncategorised/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists) [by Jacob Van Lunen](/en/articles/uncategorised/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists)
+[Grand Prix Mexico City Day 1 Undefeated Decklists](/en/articles/event-coverage/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists) [by Jacob Van Lunen](/en/articles/event-coverage/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists)
 
 After nine rounds of swiss only two players enter the second day of competition with undefeated records. 
 
-[Learn More](/en/articles/uncategorised/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists)
+[Learn More](/en/articles/event-coverage/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists)
 
 [Article](/en/events/2015/gpmex2015/round-9-feature-match-axel-martinez-vs-erik-trejo-garcia)
 
@@ -1324,13 +1324,13 @@ Of the 626 players that came to Grand Prix Mexico this weekend, only two undefea
 
 Reigning Worlds Captain Marcelino Freeman is a popular guy. While it would be stretching the truth to say I had to get in line to speak with him, there were plenty of handshakes and well-wishing done before I managed to steal him away. First up, I asked him about the...
 
-[![](https://i.ormos.uk/85/3d/853dec0c0c745a9ba9eb68ff210864f63939ea547d3ed46f1ad76d59c4550e2e.jpg)](/en/articles/uncategorised/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists) 
+[![](https://i.ormos.uk/85/3d/853dec0c0c745a9ba9eb68ff210864f63939ea547d3ed46f1ad76d59c4550e2e.jpg)](/en/articles/event-coverage/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists)
 
-[article GRAND PRIX MEXICO CITY 2015](/en/articles/uncategorised/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists) 
+[article GRAND PRIX MEXICO CITY 2015](/en/articles/event-coverage/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists)
 
-[Grand Prix Mexico City Day 1 Undefeated Decklists](/en/articles/uncategorised/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists) 
+[Grand Prix Mexico City Day 1 Undefeated Decklists](/en/articles/event-coverage/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists)
 
-[by Jacob Van Lunen](/en/articles/uncategorised/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists)
+[by Jacob Van Lunen](/en/articles/event-coverage/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists)
 
 After nine rounds of swiss only two players enter the second day of competition with undefeated records. Fernando Dominguez ...
 

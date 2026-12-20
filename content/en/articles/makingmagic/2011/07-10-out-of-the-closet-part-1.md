@@ -207,7 +207,7 @@ I still go to Prereleases and it's still quite fun to see players opening up the
 
 ### 13) Great Designer Search 2 (2011)
 
-The [Great Designer Search](/en/articles/feature/2011/03-07-the-great-designer-search-2), for those who are unaware, is an elaborate job search where we go out to the public to find a new design intern. For those picked to participate in the Top 8 it's a lot of work. A *lot* of work. As such, we felt it was important to give them a little thank you to reward them for all their hard work—something to remember it by.
+The [Great Designer Search](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2), for those who are unaware, is an elaborate job search where we go out to the public to find a new design intern. For those picked to participate in the Top 8 it's a lot of work. A *lot* of work. As such, we felt it was important to give them a little thank you to reward them for all their hard work—something to remember it by.
 
 ![](https://i.ormos.uk/5e/60/5e60364e917f262644e4db974f1ee966404fcd96b2e37016a22bdc2753705f9e.jpg)
 

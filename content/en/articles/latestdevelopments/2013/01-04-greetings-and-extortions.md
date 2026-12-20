@@ -156,7 +156,7 @@ When the set was handed off, four of the five mechanics looked to be in good sha
 
 ![](https://i.ormos.uk/7b/78/7b780c4b047771af61414e34538cbb2ad78ca42bb18b6b9869b852ff3d938385.jpg)  
 
-Evolve was the brainchild of [Ethan Fleischer](https://web.archive.org/web/20140412002643/http://www.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer) and came from the [Great Designer Search 2](/en/articles/feature/2011/03-07-the-great-designer-search-2) with minimal tweaking. This mechanic was playing great and captured the essence of Simic very well.
+Evolve was the brainchild of [Ethan Fleischer](https://web.archive.org/web/20140412002643/http://www.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer) and came from the [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2) with minimal tweaking. This mechanic was playing great and captured the essence of Simic very well.
 
 ![](https://i.ormos.uk/46/ce/46ce6abb79271113190f50a19be8525cc5c77df04d56d839fa384722d5d602f1.jpg)  
 

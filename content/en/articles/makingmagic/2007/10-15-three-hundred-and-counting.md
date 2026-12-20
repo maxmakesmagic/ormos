@@ -285,7 +285,7 @@ This is another of one of my popular columns of all time. I give a tour of the W
 
 It was Rakdos Week, and my ten part series came to a close. Also, I included my ballot for the second year of the Hall of Fame. (Yes, I voted for Mike Long again and yes, I was raked over the coals for it—again).
 
-### **Week #243 (August 21, 2006) – "**[**State of Design 2006**](/en/articles/makingmagic/2006/08-21-state-of-design-2006)" (**\*\*\*\*\*)**
+### **Week #243 (August 21, 2006) – "**[**State of Design 2006**](/en/articles/greatdesignersearch/2006/08-21-state-of-design-2006)" (**\*\*\*\*\*)**
 
 When I became Head Designer, I decided that I wanted to write a yearly State of Design column (much akin to the U.S. President's State of the Union address) where I explain where I see design is at. I critically look at the previous year and talk about what things design is working on for the year to come. As the year to come is a known entity to us, this is a great opportunity for me to sneak in a few hints of things to come. Now that that next year is known to all of you (aka *Time Spiral* Block) this might be a fun re-read to see what kinds of things I hint at. The other importance of this column is that I officially announced *The Great Designer Search*, an online "reality show" where we gave anyone qualified a chance to earn a paid internship in R&D doing **Magic** design. To see how that turned out, click [here](https://web.archive.org/web/20071015000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=GreatDesignerSearch).
 
@@ -333,7 +333,7 @@ While most players loved *Time Spiral*'s timeshifted cards, there was a group of
 
 It was Wizard Week, so I let the public peek behind the scenes to see the actual interviews I held with some of the Wizard cards that made it into *Time Spiral*, both the normal set and the timeshifted sheet. The column's a little on the silly side.
 
-### ![](https://i.ormos.uk/15/8c/158c6743e724173ffe0e299b5700f1f675cffa6e55ad8ac168aca14cedb3c367.jpg)**Week #254 (November 6, 2006) – "**[**Design 103**](/en/articles/makingmagic/2006/11-06-design-103)**" (\*\*\*\*\*)**
+### ![](https://i.ormos.uk/15/8c/158c6743e724173ffe0e299b5700f1f675cffa6e55ad8ac168aca14cedb3c367.jpg)**Week #254 (November 6, 2006) – "**[**Design 103**](/en/articles/greatdesignersearch/2006/11-06-design-103)**" (\*\*\*\*\*)**
 
 I used some of the cards designed by The Great Designer Search finalists to explain some common mistakes made by novice designers. This the third in my ongoing series of talking about **Magic** card design for novice designers. (The previous two columns obviously being [Card Design 101](https://web.archive.org/web/20071015000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr68) and [Card Design 102](/en/articles/makingmagic/2004/07-12-design-102)). I was really happy with how these cards turned out. The one other note from this column was some criticism that it was unfair to use the GDS candidates. My reply was that this was exactly what they had signed up for. They were going to design cards and we were going to comment on them publicly. The candidates, by the way, seemed happy for me to showcase them in my column.
 
@@ -341,7 +341,7 @@ I used some of the cards designed by The Great Designer Search finalists to expl
 
 It was Legends of *Time Spiral* Week, so I talked about the design of some of the legends that did and others that didn't make the set. If you want to know what happened to Sidar Kondo or Vuel (assuming you know who either of those two people are), take a peek.
 
-### **Week #256 (November 20, 2006) – "**[**On The Stack**](/en/articles/makingmagic/2006/11-20-on-the-stack)**" (\*\*\*)**
+### **Week #256 (November 20, 2006) – "**[**On The Stack**](/en/articles/greatdesignersearch/2006/11-20-on-the-stack)**" (\*\*\*)**
 
 During The Great Designer Search, the judges kept telling the candidates to stop referencing the stack on the cards. Many players were confused. Isn't the stack vital to the game? If so, why can't it appear in rules text? And hey, *hasn't* it appeared in rules text? These any other questions were all tackled in this column.
 

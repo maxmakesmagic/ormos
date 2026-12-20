@@ -57,7 +57,7 @@ render_recovery: []
 
 ![Goblin Warchief](https://i.ormos.uk/32/d7/32d76413ac394f369a9f3fa40e6f5b81d5d1b4eb32469b04fa435b30d31c6e52.jpg)
 
-　エクステンデッドでゴブリンデッキを使うなんてばかげてる。そう思っていた貴方、スカージ参入後のヴァージョンをちゃんとチェックしなきゃダメですよ。いまや《ゴブリンの戦長/[Goblin Warchief](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief)》がすべてを加速しますし、《ゴブリンの従僕/[Goblin Lackey](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lackey)》から出てきた《包囲攻撃の司令官/[Siege-Gang Commander](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander)》というのも2ターン目の展開としては強烈です。実際のところ、構築された内容は実に様々で、いわゆる「Red Deck Wins」もありましたし、日本のチームFireballがデザインした「[Gob-Vantage](/ja/articles/uncategorised/2003/08-09-extended-get-the-gob-vantage)」のようなセンセーショナルなデザインもあったわけです。
+　エクステンデッドでゴブリンデッキを使うなんてばかげてる。そう思っていた貴方、スカージ参入後のヴァージョンをちゃんとチェックしなきゃダメですよ。いまや《ゴブリンの戦長/[Goblin Warchief](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Warchief)》がすべてを加速しますし、《ゴブリンの従僕/[Goblin Lackey](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lackey)》から出てきた《包囲攻撃の司令官/[Siege-Gang Commander](https://web.archive.org/web/20030809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege-Gang+Commander)》というのも2ターン目の展開としては強烈です。実際のところ、構築された内容は実に様々で、いわゆる「Red Deck Wins」もありましたし、日本のチームFireballがデザインした「[Gob-Vantage](/ja/articles/event-coverage/2003/08-09-extended-get-the-gob-vantage)」のようなセンセーショナルなデザインもあったわけです。
 
 **Reanimator – 36**
 

@@ -181,7 +181,7 @@ Jason led the Argonauts, a collection of heroes, on a quest for the Golden Fleec
 
 The third and final round today is going to be about some bigger picture issues concerning *Theros* block. 
 
-> **Fact #1:** The world originally planned for the 2013–2014 block, before it became a Greek-mythology-inspired plane, was very similar to the one Ethan Fleischer designed that helped him win the [second Great Designer Search](/en/articles/feature/2011/03-07-the-great-designer-search-2).  
+> **Fact #1:** The world originally planned for the 2013–2014 block, before it became a Greek-mythology-inspired plane, was very similar to the one Ethan Fleischer designed that helped him win the [second Great Designer Search](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2).\
 > **Fact #2:** The early plans for the conflict in the third set was not the denizens of the world versus the gods, but all of the inhabitants of the world, gods included, against their own dreams.  
 > **Fact #3:** The original pantheon of gods was not one- and two-color Gods but rather three-, four-, and five-color.
 

@@ -69,7 +69,7 @@ archive_source:
   sha256: fba60ff34af39cee92d62ae55a522bacd0cadf0b53c6e3d63190fd38041006b8
 render_recovery: []
 ---
-It's that time again. Each summer, I like to take a column to reflect on the **Magic** year gone by. This column, modeled after the U.S. president's State of the Union speech, is my chance to let all of you know how I, as Head Designer, feel **Magic** design is currently doing. This is my fourth State of Design column (following those in [2005](/en/articles/makingmagic/2005/08-29-state-of-design-2005), [2006](/en/articles/makingmagic/2006/08-21-state-of-design-2006) & [2007](/en/articles/makingmagic/2007/08-13-state-of-design-2007)).
+It's that time again. Each summer, I like to take a column to reflect on the **Magic** year gone by. This column, modeled after the U.S. president's State of the Union speech, is my chance to let all of you know how I, as Head Designer, feel **Magic** design is currently doing. This is my fourth State of Design column (following those in [2005](/en/articles/makingmagic/2005/08-29-state-of-design-2005), [2006](/en/articles/greatdesignersearch/2006/08-21-state-of-design-2006) & [2007](/en/articles/makingmagic/2007/08-13-state-of-design-2007)).
 
 Let's start with the big question and we'll work our way from there. How was the last year for **Magic** design? In my far from humble opinion, I think last year was some of the best design seen under my reign as Head Designer. Was there room for improvement? Of course, there's always a way to make things better. As such, before I get to last year's goals, I want to touch upon the three things I thought we did best and the three things that show, let's call it, "room for growth."
 

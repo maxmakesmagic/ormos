@@ -85,7 +85,7 @@ archive_source:
   sha256: 2f93b414270f0fa8b75034982c05e167d16f8df22cd4d4fd682bae214e178dfb
 render_recovery: []
 ---
-Welcome to the second week of *Gatecrash* previews. [Last week](/en/articles/makingmagic/2012/12-31-gatecrashing-the-party-part-1), I showed off Experiment One, a new evolve card from the Simic guild, and talked about how [Ethan Fleischer](https://web.archive.org/web/20140412002643/http://www.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer) designed the mechanic during [Great Designer Search 2](/en/articles/feature/2011/03-07-the-great-designer-search-2). Today, I'm going to talk about two more guilds, Boros and Dimir, and show off another cool card—this time one without a guild mechanic on it (well, it almost was a guild mechanic—we'll get to that). Sound good? Then let's get to it.
+Welcome to the second week of *Gatecrash* previews. [Last week](/en/articles/makingmagic/2012/12-31-gatecrashing-the-party-part-1), I showed off Experiment One, a new evolve card from the Simic guild, and talked about how [Ethan Fleischer](https://web.archive.org/web/20140412002643/http://www.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer) designed the mechanic during [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2). Today, I'm going to talk about two more guilds, Boros and Dimir, and show off another cool card—this time one without a guild mechanic on it (well, it almost was a guild mechanic—we'll get to that). Sound good? Then let's get to it.
 
 ### Don't Boros With the Details
 

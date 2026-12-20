@@ -92,7 +92,7 @@ render_recovery:
   - bear
   occurrences: 12
 ---
-Greetings! My name is Shawn Main. My proudest accomplishments include directing a punk-rock adaptation of Euripdes's [*Bakkhai*](http://en.wikipedia.org/wiki/The_Bakkhai), coming in 2nd in the [Great Designer Search 2](/en/articles/feature/2011/03-07-the-great-designer-search-2), and lead-designing the *Conspiracy* set, which comes out this summer. 
+Greetings! My name is Shawn Main. My proudest accomplishments include directing a punk-rock adaptation of Euripdes's [*Bakkhai*](http://en.wikipedia.org/wiki/The_Bakkhai), coming in 2nd in the [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2), and lead-designing the *Conspiracy* set, which comes out this summer.
 
 ![](https://i.ormos.uk/10/1e/101e5182aca13bfa59096088f6f550d49c5247e492db14f6a54cd22ea588b2cd.jpg) 
 
@@ -184,6 +184,6 @@ Thanks for letting this outsider talk about a different perspective on developme
 
   
 
-Shawn Main is a designer for **Magic: The Gathering**. He joined Wizards of the Coast from the [Great Designer Search 2](/en/articles/feature/2011/03-07-the-great-designer-search-2) after years of directing theater, training medical students, and playing multiplayer **Magic**. 
+Shawn Main is a designer for **Magic: The Gathering**. He joined Wizards of the Coast from the [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2) after years of directing theater, training medical students, and playing multiplayer **Magic**.
 
  

@@ -86,7 +86,7 @@ When I became head designer back in 2003 (yes, this year is my 20th anniversary 
 Here are my last eighteen columns:
 
 *   [2005](/en/articles/makingmagic/2013/12-03-state-of-design-2005)
-*   [2006](/en/articles/makingmagic/2006/08-21-state-of-design-2006)
+*   [2006](/en/articles/greatdesignersearch/2006/08-21-state-of-design-2006)
 *   [2007](/en/articles/makingmagic/2013/12-03-state-of-design-2007)
 *   [2008](/en/articles/makingmagic/2013/12-03-state-of-design-2008)
 *   [2009](/en/articles/makingmagic/2009/08-23-state-of-design-2009)

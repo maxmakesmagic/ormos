@@ -86,7 +86,7 @@ Team Burkas, 2-1
 
 ## EVENT COVERAGE
 
-*   [Final](/en/articles/uncategorised/2004/04-18-final-nicolai-herzog-vs-stijn-cornelissen): Nicolai Herzog vs. Stijn Cornelissen
+*   [Final](/en/articles/event-coverage/2004/04-18-final-nicolai-herzog-vs-stijn-cornelissen): Nicolai Herzog vs. Stijn Cornelissen
 
     *by Thomas Gundersen*
 
@@ -94,11 +94,11 @@ Team Burkas, 2-1
 
     *by Claudia Loroff*
 
-*   [Final](/en/articles/uncategorised/2004/04-18-final-tuomo-nieminen-team-burkas-vs-jesse-cornelissen-team-schietkoe): Tuomo Nieminen (Team Burkas) vs. Jesse Cornelissen (Team Schietkoe)
+*   [Final](/en/articles/event-coverage/2004/04-18-final-tuomo-nieminen-team-burkas-vs-jesse-cornelissen-team-schietkoe): Tuomo Nieminen (Team Burkas) vs. Jesse Cornelissen (Team Schietkoe)
 
     *by Peer Kröger*
 
-*   [Final Draft](/en/articles/uncategorised/2004/04-18-final-draft-team-burkas-vs-team-schietkoe): Team Burkas vs. Team Schietkoe
+*   [Final Draft](/en/articles/event-coverage/2004/04-18-final-draft-team-burkas-vs-team-schietkoe): Team Burkas vs. Team Schietkoe
 
     *by Craig Jones*
 
@@ -106,7 +106,7 @@ Team Burkas, 2-1
 
     *Von Claudia Loroff*
 
-*   [Semifinals](/en/articles/uncategorised/2004/04-18-semifinal-draft-tom-van-de-logt-vs-alexandre-peset): Tom van de Logt vs. Alexandre Peset
+*   [Semifinals](/en/articles/event-coverage/2004/04-18-semifinal-draft-tom-van-de-logt-vs-alexandre-peset): Tom van de Logt vs. Alexandre Peset
 
     *by Frank Karsten*
 
@@ -118,11 +118,11 @@ Team Burkas, 2-1
 
     *von Peer Kröger*
 
-*   [Semifinals](/en/articles/uncategorised/2004/04-18-semifinal-draft-npc-all-stars-vs-schietkoe): NPC All Stars vs. Schietkoe
+*   [Semifinals](/en/articles/event-coverage/2004/04-18-semifinal-draft-npc-all-stars-vs-schietkoe): NPC All Stars vs. Schietkoe
 
     *by Thomas Gundersen*
 
-*   [Feature](/en/articles/uncategorised/2004/04-18-feature-the-top-4-teams-player-profiles): The Top 4 Teams/Player Profiles
+*   [Feature](/en/articles/event-coverage/2004/04-18-feature-the-top-4-teams-player-profiles-2): The Top 4 Teams/Player Profiles
 
     *by Craig Jones*
 
@@ -130,7 +130,7 @@ Team Burkas, 2-1
 
     *by Craig Jones*
 
-*   [Feature](/en/articles/uncategorised/2004/04-18-feature-the-german-national-magic-league): The German National Magic-League
+*   [Feature](/en/articles/event-coverage/2004/04-18-feature-the-german-national-magic-league): The German National Magic-League
 
     *By Peer Kröger*
 

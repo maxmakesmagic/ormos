@@ -46,7 +46,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[Wednesday](https://web.archive.org/web/20211023053431/https://magic.wizards.com/en/articles/archive/event-coverage/1998-world-championshipswednesday-coverage-2015-11-05) | [Thursday](https://web.archive.org/web/20211023053431/https://magic.wizards.com/en/articles/archive/event-coverage/1998-world-championshipsthursday-coverage-2015-11-05) | [Friday](/en/articles/uncategorised/undated/1998-world-championshipsfriday-coverage) | [Saturday](https://web.archive.org/web/20211023053431/https://magic.wizards.com/en/articles/archive/event-coverage/1998-world-championshipssaturday-coverage-2015-11-05)
+[Wednesday](https://web.archive.org/web/20211023053431/https://magic.wizards.com/en/articles/archive/event-coverage/1998-world-championshipswednesday-coverage-2015-11-05) | [Thursday](https://web.archive.org/web/20211023053431/https://magic.wizards.com/en/articles/archive/event-coverage/1998-world-championshipsthursday-coverage-2015-11-05) | [Friday](/en/articles/event-coverage/undated/1998-world-championshipsfriday-coverage) | [Saturday](https://web.archive.org/web/20211023053431/https://magic.wizards.com/en/articles/archive/event-coverage/1998-world-championshipssaturday-coverage-2015-11-05)
 
 \[[Championship Brackets](#BRACKETS)\] \[[Final Match Recap](#RECAP)\] \[[Full Standings](#STANDINGS)\]  
 

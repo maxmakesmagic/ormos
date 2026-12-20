@@ -84,7 +84,7 @@ render_recovery:
   - Mind Grind
   occurrences: 24
 ---
-Hey, I'm Jon Loucks! I'm a new digital designer in Wizards R&D. Some of you know me from the [Limited Resources](http://lrcast.com/) podcast. Not too long ago, I was in the Top 8 of the [Great Designer Search 2](/en/articles/feature/2011/03-07-the-great-designer-search-2). Years ago, I wrote strategy articles and enjoyed building rogue decks. I've spent the last few years working as a game designer at Microsoft and Amazon. Now I'm finally at Wizards of the Coast, and I'm working on **Magic Online**! 
+Hey, I'm Jon Loucks! I'm a new digital designer in Wizards R&D. Some of you know me from the [Limited Resources](http://lrcast.com/) podcast. Not too long ago, I was in the Top 8 of the [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2). Years ago, I wrote strategy articles and enjoyed building rogue decks. I've spent the last few years working as a game designer at Microsoft and Amazon. Now I'm finally at Wizards of the Coast, and I'm working on **Magic Online**!
 
 ![](https://i.ormos.uk/2b/3b/2b3b7ab7538007b21385a674956b9fc628147933ff36ff6a8d07be4658316e68.jpg) 
 

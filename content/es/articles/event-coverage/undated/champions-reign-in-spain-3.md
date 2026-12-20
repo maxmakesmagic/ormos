@@ -98,7 +98,7 @@ Alejandro Sanchis
 
 ## EVENT COVERAGE
 
-*   [Decklists:](/en/articles/uncategorised/2006/09-12-2006-spain-nationals-top-8-decklists) Top 8 Decklists
+*   [Decklists:](/en/articles/event-coverage/2006/09-12-2006-spain-nationals-top-8-decklists) Top 8 Decklists
 
     *by Event Coverage staff*
 

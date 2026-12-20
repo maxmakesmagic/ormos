@@ -99,7 +99,7 @@ Making Magic has sub-categories that I write about. One of them is when I share 
 
 ### I Never Promised You a *Roseanne*
 
-I have been blessed with a wonderful job. A job so cool that I've found a way to write millions of words about it. A job so cool that over 1100 people applied to become my intern. (If you haven't been paying attention, [we have a winner](/en/articles/feature/2011/03-09-announcing-the-winner-of-the-gds2) for the [Great Designer Search 2](/en/articles/feature/2011/03-07-the-great-designer-search-2): Ethan Fleischer.) But being Head **Magic** Designer is not the only cool job I've ever had. The other occupational highlight of my life has become kind of a running joke in this column. I mentioned it a few times and then everyone loved mentioning how much I mentioned it and it snowballed into a running joke.
+I have been blessed with a wonderful job. A job so cool that I've found a way to write millions of words about it. A job so cool that over 1100 people applied to become my intern. (If you haven't been paying attention, [we have a winner](/en/articles/greatdesignersearch2/2011/03-09-announcing-the-winner-of-the-gds2) for the [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2): Ethan Fleischer.) But being Head **Magic** Designer is not the only cool job I've ever had. The other occupational highlight of my life has become kind of a running joke in this column. I mentioned it a few times and then everyone loved mentioning how much I mentioned it and it snowballed into a running joke.
 
 ![](https://i.ormos.uk/cf/11/cf111e0168b851e9480f3476590927302cc91e943e9579fd086df8ab98937a2c.jpg)  
 

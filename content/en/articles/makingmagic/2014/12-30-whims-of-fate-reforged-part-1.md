@@ -90,7 +90,7 @@ As you are about to learn, *Fate Reforged* was a complex design, as it was the p
 
 Every time I introduce Ken, I reminisce about how he has gone from being the brash young intern to one of the veterans of the design team. I knew *Fate Reforged* was going to be tricky to design, but I knew Ken was up to the challenge. As expected, he didn't disappoint and crafted a set worthy of being the pivot point of the entire block.
 
-One of the things I have always admired about Ken, even going back to the original [Great Designer Search](/en/articles/feature/2013/12-03-the-great-designer-search), is that he never backs down from a design challenge. He doesn't ask *if* something could be done, but rather figures out *how* it can be done. Ken is great at identifying problems and then searching until he finds the ideal solutions. As you will see, he pulled this off once again with *Fate Reforged*.
+One of the things I have always admired about Ken, even going back to the original [Great Designer Search](/en/articles/greatdesignersearch/2013/12-03-the-great-designer-search), is that he never backs down from a design challenge. He doesn't ask *if* something could be done, but rather figures out *how* it can be done. Ken is great at identifying problems and then searching until he finds the ideal solutions. As you will see, he pulled this off once again with *Fate Reforged*.
 
 ![](http://media.wizards.com/2014/images/daily/frf_devigners_wilkes.jpg)
 

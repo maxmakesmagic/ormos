@@ -79,7 +79,7 @@ render_recovery:
 Every year, I write a column examining the previous year's worth of designs. I call the column "State of Design," as it's modeled after the annual speech given by the US president about their take on the state of the nation. This is my twelfth "State of Design" column. You can see the first eleven below:
 
 *   [2005](/en/articles/makingmagic/2013/12-03-state-of-design-2005)
-*   [2006](/en/articles/makingmagic/2006/08-21-state-of-design-2006)
+*   [2006](/en/articles/greatdesignersearch/2006/08-21-state-of-design-2006)
 *   [2007](/en/articles/makingmagic/2013/12-03-state-of-design-2007)
 *   [2008](/en/articles/makingmagic/2013/12-03-state-of-design-2008)
 *   [2009](/en/articles/feature/2013/12-03-state-of-design-2009)

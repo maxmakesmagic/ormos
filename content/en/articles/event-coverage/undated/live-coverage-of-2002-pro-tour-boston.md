@@ -88,7 +88,7 @@ The repeat performance further elevates Kai to a mammoth six Pro Tour wins. Even
 
 ## INFORMATION
 
-*   [Top 8 PTQ Decks](/en/articles/uncategorised/2002/09-29-ptq-top-8-decks)
+*   [Top 8 PTQ Decks](/en/articles/event-coverage/2002/09-29-ptq-top-8-decks)
 
     *by Sideboard Staff*
 

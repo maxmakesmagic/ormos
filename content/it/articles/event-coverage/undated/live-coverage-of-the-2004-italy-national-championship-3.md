@@ -102,7 +102,7 @@ Dario Parazzoli, 2-0
 
 ## EVENT COVERAGE
 
-*   [Decklists](/en/articles/uncategorised/2004/06-17-2004-italy-nationals-top-8-decks): Top 8 Decks
+*   [Decklists](/en/articles/event-coverage/2004/06-17-2004-italy-nationals-top-8-decks): Top 8 Decks
 
     *by Event Coverage Staff*
 

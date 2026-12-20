@@ -104,7 +104,7 @@ Here. Join us for a day, and let me show you.
 
 *8:51, Thu*, reads the screen of your cell phone. Excellent—it looks like today you even made it here with a few minutes to spare. You walk through the parking lot toward the big glass doors at the front of the building, making your way inside as people trickle in before and behind you. 
 
-You wait for the elevator, nodding at the people you recognize from the third floor: Adam Prosak and Tim Aten—two roommates that usually carpool together—and [Ethan Fleischer](https://web.archive.org/web/20131210031721/http://www.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer), champion of the [Great Designer Search 2](/en/articles/feature/2011/03-07-the-great-designer-search-2). They nod back knowingly, no words necessary to convey the simple message of, "Yep, it's early." 
+You wait for the elevator, nodding at the people you recognize from the third floor: Adam Prosak and Tim Aten—two roommates that usually carpool together—and [Ethan Fleischer](https://web.archive.org/web/20131210031721/http://www.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer), champion of the [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2). They nod back knowingly, no words necessary to convey the simple message of, "Yep, it's early."
 
 The elevator dings. You scan your work badge—necessary to enter the secure R&D floor—and press 3.
 

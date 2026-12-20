@@ -491,7 +491,7 @@ And then I realized I could play a card that would make it happen any time my op
 
 If you look at a picture of Clone, you see the old classic image staring back at you. Two soldiers in yellow stare each other down. What's new is the legends rule…
 
-It's pretty simple, really. A Clone comes into play as whatever you want to copy. Copying a legend triggers the legend rule and kills both legends. If there are as many legends going to be running around as I think there will be, this is a pretty fantastic little power. Just from *Champions* and *Mirrodin*-block, I predict we'll see a fair number of them. Here are just a few of the cards that I think *might* make constructed decks in the near future (check the [official spoiler](/en/articles/uncategorised/2004/09-20-champions-of-kamigawa) for some of the *Champions* cards if they are unfamiliar to you):
+It's pretty simple, really. A Clone comes into play as whatever you want to copy. Copying a legend triggers the legend rule and kills both legends. If there are as many legends going to be running around as I think there will be, this is a pretty fantastic little power. Just from *Champions* and *Mirrodin*-block, I predict we'll see a fair number of them. Here are just a few of the cards that I think *might* make constructed decks in the near future (check the [official spoiler](/en/articles/card-checklists/2004/09-20-champions-of-kamigawa) for some of the *Champions* cards if they are unfamiliar to you):
 
 *   Glissa Sunseeker
 *   Bosh, Iron Golem

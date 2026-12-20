@@ -111,7 +111,7 @@ Before I explain how exactly advanced design has changed how we design, I need t
 
 ### Once Upon a Time
 
-Our story begins directly after the end of the [second Great Designer Search](/en/articles/feature/2011/03-07-the-great-designer-search-2). [Ethan Fleischer](https://web.archive.org/web/20140412002643/http://www.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer) won the event and was awarded a six-month design internship. [Shawn Main](https://web.archive.org/web/20131126162723/http://www.wizards.com/magic/magazine/archive.aspx?author=Shawn%20Main) came in 2nd and managed to get another internship, this one with the **Magic** Digital R&D team (the ones responsible for overseeing things like **Magic** and **Duels of the Planeswalkers** ).
+Our story begins directly after the end of the [second Great Designer Search](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2). [Ethan Fleischer](https://web.archive.org/web/20140412002643/http://www.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer) won the event and was awarded a six-month design internship. [Shawn Main](https://web.archive.org/web/20131126162723/http://www.wizards.com/magic/magazine/archive.aspx?author=Shawn%20Main) came in 2nd and managed to get another internship, this one with the **Magic** Digital R&D team (the ones responsible for overseeing things like **Magic** and **Duels of the Planeswalkers** ).
 
 ![](https://i.ormos.uk/fa/25/fa254846e79c76b912863128075351413aa1d4d20d27d3dc06a65bc6f8a88969.jpg)
 

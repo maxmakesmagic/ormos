@@ -87,7 +87,7 @@ render_recovery:
 When I became head designer back in 2003, I decided I wanted to write a yearly article based on the US president's State of the Union speech where I look back at the last year of *Magic* and analyze how I felt the design went. This is my fifteenth "State of Design" column. (I started writing the articles in 2005, as it was the first year that the work I oversaw as head designer came out.) Here are the links to my last fourteen columns:
 
 *   [2005](/en/articles/makingmagic/2013/12-03-state-of-design-2005)
-*   [2006](/en/articles/makingmagic/2006/08-21-state-of-design-2006)
+*   [2006](/en/articles/greatdesignersearch/2006/08-21-state-of-design-2006)
 *   [2007](/en/articles/makingmagic/2013/12-03-state-of-design-2007)
 *   [2008](/en/articles/makingmagic/2013/12-03-state-of-design-2008)
 *   [2009](/en/articles/feature/2013/12-03-state-of-design-2009)

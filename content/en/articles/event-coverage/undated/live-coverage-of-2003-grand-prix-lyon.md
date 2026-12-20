@@ -282,7 +282,7 @@ Bruno Carvalho, 2-1
 
     *by Eelco van Ruth*
 
-*   [Decks](/en/articles/uncategorised/2003/10-25-sealed-deck-analysis): Sealed Deck Analysis - Gabriel Nassif
+*   [Decks](/en/articles/event-coverage/2003/10-25-sealed-deck-analysis): Sealed Deck Analysis - Gabriel Nassif
 
     *by Victor van den Broek*
 

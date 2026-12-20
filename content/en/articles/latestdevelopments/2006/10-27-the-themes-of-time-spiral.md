@@ -409,7 +409,7 @@ Oh, people, how little credit you give us sometimes.
 
 Of course, development had to do a lot of culling of themes from design that weren't working out, then add in new themes, take some of those out, add new ones again, and then add Slivers on top of everything else just to make sure everyone would be happy. I'll go over the major through-lines and what it took to get there...
 
-...quickly, though. I've spent too many of this week's writing chops on the [Great Designer Search](/en/articles/feature/2006/10-26-episode-1-in-the-beginning) article, and I just don't have much typing left in me at this point.
+...quickly, though. I've spent too many of this week's writing chops on the [Great Designer Search](/en/articles/greatdesignersearch/2006/10-26-episode-1-in-the-beginning) article, and I just don't have much typing left in me at this point.
 
 ### White
 

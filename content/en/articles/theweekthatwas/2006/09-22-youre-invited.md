@@ -159,7 +159,7 @@ My memories of Erik go back to a Pro Tour Qualifier that I ran back in 1996 when
 
 **Erik:** It is a lot of fun. I think the cards in **Magic** are much better than they were. Not more powerful, mind you, they just make a much better game. Creatures matter more. When I left, combination decks were winning very rapidly and it wasn't very fun. I think the sets are much more fun now. I would be playing now if I weren't working here.
 
-*2\. The [Great Designer Search](/en/articles/feature/2006/08-25-the-great-designer-search-begins) contest is in full swing. Can you describe for the potential winners out there what a typical day entails for you?* 
+*2\. The [Great Designer Search](/en/articles/greatdesignersearch/2006/08-25-the-great-designer-search-begins) contest is in full swing. Can you describe for the potential winners out there what a typical day entails for you?*
 
 **Erik:** It involves testing sets that people will play in the future, drafting with them, building decks and playing Constructed, telling people your comments on various cards. I tell them what I think will be fun or not fun and over- or under-powered. Part of it is finding out how the whole process is done and talking to smart creative people who like to talk about games, video games, and random math problems. 
 

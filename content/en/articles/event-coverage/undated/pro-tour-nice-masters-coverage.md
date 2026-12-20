@@ -60,11 +60,11 @@ Alexander Witt came out of nowhere. He was not qualified for the Masters Event w
 
     *by Ben Bleiweiss*
 
-*   [Deck Breakdown](/en/articles/uncategorised/2002/05-02-masters-and-masters-gateway-deck-breakdown)
+*   [Deck Breakdown](/en/articles/event-coverage/2002/05-02-masters-and-masters-gateway-deck-breakdown)
 
     *by Ben Bleiweiss*
 
-*   [Masters Decks](/en/articles/uncategorised/2002/05-02-nice-masters-decks)
+*   [Masters Decks](/en/articles/event-coverage/2002/05-02-nice-masters-decks)
 
     *by Sideboard Staff*
 

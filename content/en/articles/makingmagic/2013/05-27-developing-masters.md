@@ -99,7 +99,7 @@ I have led several development teams, most recently *Innistrad* and *Return to R
 ![](https://i.ormos.uk/eb/ae/ebae62185d584a8cb9676c094754527525f460b1c185922dd117366600e97642.jpg)  
  
 
-[Shawn](https://web.archive.org/web/20131126162723/http://www.wizards.com/magic/magazine/archive.aspx?author=Shawn%20Main) is a designer who came to R&D via the [Great Designer Search 2](/en/articles/feature/2011/03-07-the-great-designer-search-2). Most development teams have a designer on them, in part to keep a broader skill set on the team. Shawn was on both the *Return to Ravnica* and *Theros* teams.
+[Shawn](https://web.archive.org/web/20131126162723/http://www.wizards.com/magic/magazine/archive.aspx?author=Shawn%20Main) is a designer who came to R&D via the [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2). Most development teams have a designer on them, in part to keep a broader skill set on the team. Shawn was on both the *Return to Ravnica* and *Theros* teams.
 
 ### Ryan Spain
 

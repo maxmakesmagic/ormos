@@ -139,7 +139,7 @@ Most design teams also have a representative from the creative team. Usually, th
 
 ![](https://i.ormos.uk/56/c5/56c59cfe2e71b4e2f7d0c2963b05a28984ac03e18ec58d4ab7cd9291c2c8d10d.jpg)
 
-This set got a chance for GDS1 to intermingle withGDS2. [Shawn](https://web.archive.org/web/20130729102610/http://www.wizards.com/magic/magazine/archive.aspx?author=Shawn%20Main) got his start at Wizards by coming in 2nd in the second [Great Designer Search](/en/articles/feature/2011/03-07-the-great-designer-search-2). The reason he managed to come in 2nd was that Shawn has a knack for getting a sense of a design and then finding new ways to approach it. Shawn also is one of the best top-down designers I've seen and the core set is a place that loves top-down design. 
+This set got a chance for GDS1 to intermingle withGDS2. [Shawn](https://web.archive.org/web/20130729102610/http://www.wizards.com/magic/magazine/archive.aspx?author=Shawn%20Main) got his start at Wizards by coming in 2nd in the second [Great Designer Search](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2). The reason he managed to come in 2nd was that Shawn has a knack for getting a sense of a design and then finding new ways to approach it. Shawn also is one of the best top-down designers I've seen and the core set is a place that loves top-down design.
 
   
 

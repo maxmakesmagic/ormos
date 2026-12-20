@@ -131,7 +131,7 @@ Anyway, it's all fine and good for me to state that I think one thing is better 
 
 ### Level I – The Card Level
 
-Many years ago I wrote a column called [Design 101](/en/articles/makingmagic/2003/04-21-design-101) (followed, of course by [Design 102](/en/articles/makingmagic/2004/07-12-design-102) and [Design 103](/en/articles/makingmagic/2006/11-06-design-103)) where I examined the most common mistakes made by novice **Magic** designers. The number-one mistake was that designers wanted to stick too much stuff onto one card. Now I could talk about the bad aesthetics or the needless complication, but as this is a column about decisions, let me focus on that. The reason you don't want to crowd a card with numerous different abilities is that a stack of options is less interesting.
+Many years ago I wrote a column called [Design 101](/en/articles/makingmagic/2003/04-21-design-101) (followed, of course by [Design 102](/en/articles/makingmagic/2004/07-12-design-102) and [Design 103](/en/articles/greatdesignersearch/2006/11-06-design-103)) where I examined the most common mistakes made by novice **Magic** designers. The number-one mistake was that designers wanted to stick too much stuff onto one card. Now I could talk about the bad aesthetics or the needless complication, but as this is a column about decisions, let me focus on that. The reason you don't want to crowd a card with numerous different abilities is that a stack of options is less interesting.
 
 ![](https://i.ormos.uk/72/d0/72d036f6ffd96b1257f2af0bdc9adc89731cae38d242a308bfcf876267c890c9.jpg)
 
