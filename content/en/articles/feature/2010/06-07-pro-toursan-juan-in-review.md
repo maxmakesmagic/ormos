@@ -104,7 +104,7 @@ Pro Tour Statistician Rich Hagon sat down with San Juan champion Paulo Vitor Dam
 
   
 
-*   **[Podcasting from Pro Tour–San Juan](/en/articles/podcast/2010/05-28-podcasting-from-pro-toursan-juan)**
+*   **[Podcasting from Pro Tour–San Juan](/en/articles/podcasts/2010/05-28-podcasting-from-pro-toursan-juan)**
 
   
   

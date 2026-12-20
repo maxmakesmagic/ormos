@@ -109,7 +109,7 @@ The split Standard/Booster Draft format was a big hit, testing players all weeke
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Last Updated: Saturday, 5:30 p.m.</b>&#10;    </td>&#10;    <td>&#10;      <b>Last Updated: Saturday, 7:15 p.m.</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a href="/en/events/2009/ptkyo09/pro-tourkyoto-blog-day-2">&#10;        <div>&#10;          <img src="https://i.ormos.uk/cf/a0/cfa096f750445694f9a784c5a8498cc524044c0849fe9c211a4a305b4e1c1e71.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/podcast/2009/02-27-podcasting-from-pro-tourkyoto">&#10;        <div>&#10;          <img src="https://i.ormos.uk/ba/7e/ba7e525f2ea1b4dfa5db0a3b4c55bae3f0357dfc056323b3c738c2eb48f8aff2.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Last Updated: Saturday, 5:30 p.m.</b>&#10;    </td>&#10;    <td>&#10;      <b>Last Updated: Saturday, 7:15 p.m.</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a href="/en/events/2009/ptkyo09/pro-tourkyoto-blog-day-2">&#10;        <div>&#10;          <img src="https://i.ormos.uk/cf/a0/cfa096f750445694f9a784c5a8498cc524044c0849fe9c211a4a305b4e1c1e71.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/podcasts/2009/02-27-podcasting-from-pro-tourkyoto">&#10;        <div>&#10;          <img src="https://i.ormos.uk/ba/7e/ba7e525f2ea1b4dfa5db0a3b4c55bae3f0357dfc056323b3c738c2eb48f8aff2.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *Click on the images to navigate to the Coverage Blog and the Kyoto Podcasts.* 
 

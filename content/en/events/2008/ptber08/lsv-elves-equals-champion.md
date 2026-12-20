@@ -105,7 +105,7 @@ Congratulations to all the players who made Berlin such a memorable weekend. We'
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Last Updated: 7:20 p.m.</b>&#10;    </td>&#10;    <td>&#10;      <b>Last Updated: 7:49 p.m.</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a href="/en/events/2008/ptber08/pro-tourberlin-blog-day-2">&#10;        <div>&#10;          <img src="https://i.ormos.uk/71/48/71480368ba776997a08d8ee27a3d682dce4c62a4633d059a10e60b7f93431944.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/podcast/2008/10-31-podcasting-from-pro-tourberlin">&#10;        <div>&#10;          <img src="https://i.ormos.uk/db/7f/db7f5fe74be546324d646d98491aa33549e14a3fcadef16d5be5464b768b092c.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Last Updated: 7:20 p.m.</b>&#10;    </td>&#10;    <td>&#10;      <b>Last Updated: 7:49 p.m.</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a href="/en/events/2008/ptber08/pro-tourberlin-blog-day-2">&#10;        <div>&#10;          <img src="https://i.ormos.uk/71/48/71480368ba776997a08d8ee27a3d682dce4c62a4633d059a10e60b7f93431944.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/podcasts/2008/10-31-podcasting-from-pro-tourberlin">&#10;        <div>&#10;          <img src="https://i.ormos.uk/db/7f/db7f5fe74be546324d646d98491aa33549e14a3fcadef16d5be5464b768b092c.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *Click on the images to navigate to the Coverage Blog and the Berlin Podcasts.* 
 

@@ -97,7 +97,7 @@ The 2009 **Magic** Pro Tour season concluded in [Rome at the World Championships
 
 Rich Hagon walks you through all four days of Worlds, recapping the daily angles as well as the big-picture storylines such as the Player of the Year and Rookie of the Year races. You can listen to the podcast via the player to the right, or go to the Podcast page to download it.
 
-*   **[Podcast: 2009 Worlds Highlights](/en/articles/podcast/2009/11-19-podcasting-from-the-2009-world-championships)**
+*   **[Podcast: 2009 Worlds Highlights](/en/articles/podcasts/2009/11-19-podcasting-from-the-2009-world-championships)**
 
   
   

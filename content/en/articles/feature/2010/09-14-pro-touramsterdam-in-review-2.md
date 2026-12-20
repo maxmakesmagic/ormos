@@ -103,7 +103,7 @@ The 2010 **Magic** Pro Tour season continued in [Amsterdam](/en/events/2010/ptam
 
 It was called one of the greatest Top 8s in Pro Tour history. It was the debut of the new Extended format. And Paul Rietzl wrote his name in the **Magic** history books by going 3-0, 3-0, 3-0 in the Top 8 of Amsterdam with his White Weenie deck to become the first person to sweep a Constructed Top 8. Paul shares his thoughts on victory and his evolution as a **Magic** player in this exclusive interview recorded immediately following his victory.
 
-*   **[Podcasting from Pro Tour–Amsterdam](/en/articles/podcast/2010/09-03-podcasting-from-pro-touramsterdam)**
+*   **[Podcasting from Pro Tour–Amsterdam](/en/articles/podcasts/2010/09-03-podcasting-from-pro-touramsterdam)**
 
   
   

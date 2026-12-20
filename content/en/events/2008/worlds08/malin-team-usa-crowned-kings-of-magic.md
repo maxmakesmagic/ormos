@@ -103,7 +103,7 @@ See you in Kyoto!
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Last Updated: Saturday, 7:35 p.m.</b>&#10;    </td>&#10;    <td>&#10;      <b>Last Updated: Saturday, 9:30 p.m.</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a href="/en/events/2008/worlds08/2008-worlds-blog-day-3">&#10;        <img src="https://i.ormos.uk/a4/1d/a41dfe834e645ca2fb673f366c6ab6bee6305b1154ec91effa371e5326200549.jpg">&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/podcast/2008/12-11-podcasting-from-the-2008-world-championships">&#10;        <img src="https://i.ormos.uk/30/17/301779c20f2d71b64dae8d2be5d28dcc898804b5e1ba1260e478afda9d1d0a71.jpg">&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Last Updated: Saturday, 7:35 p.m.</b>&#10;    </td>&#10;    <td>&#10;      <b>Last Updated: Saturday, 9:30 p.m.</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a href="/en/events/2008/worlds08/2008-worlds-blog-day-3">&#10;        <img src="https://i.ormos.uk/a4/1d/a41dfe834e645ca2fb673f366c6ab6bee6305b1154ec91effa371e5326200549.jpg">&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/podcasts/2008/12-11-podcasting-from-the-2008-world-championships">&#10;        <img src="https://i.ormos.uk/30/17/301779c20f2d71b64dae8d2be5d28dcc898804b5e1ba1260e478afda9d1d0a71.jpg">&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *Click on the images to navigate to the Coverage Blog and the Worlds Podcasts.* 
 
