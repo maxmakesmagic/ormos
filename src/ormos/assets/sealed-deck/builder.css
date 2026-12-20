@@ -1,0 +1,119 @@
+/* Keep the original 1024 × 800 coordinate system inside the popup. */
+[hidden] { display: none !important; }
+#SealedDraftSimulator, #FinishedWindow {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(var(--scale, 1));
+}
+#SealedDraftSimulator {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+button, .LandCounter {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font: inherit;
+}
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid #ffe194; outline-offset: 1px; }
+button:focus-visible { z-index: 1; }
+.LandCounter {
+  appearance: textfield;
+  font-weight: bold;
+}
+.LandCounter::-webkit-inner-spin-button { appearance: none; }
+.LandType { display: block; width: 80px; height: 81px; }
+#Land_Plains { background-image: url("https://i.ormos.uk/12/d3/12d34d3461c21df60568c4a35763862e6844d5a800e65ece64e6b33f002bf8c1.png"); }
+#Land_Island { background-image: url("https://i.ormos.uk/25/72/2572669963ea571a762654932eae056572d098cd474c4a1b6731e6c69e8e9b77.png"); }
+#Land_Swamp { background-image: url("https://i.ormos.uk/12/93/1293194eaf1cc6f5d66aa1f8b60ddf731435ac711841b8b7f9210adb3f952f9d.png"); }
+#Land_Mountain { background-image: url("https://i.ormos.uk/89/d0/89d0fcc9279d13d388dc1e079153d7e1a2edfb1083e99098527f6a219f7359c2.png"); }
+#Land_Forest { background-image: url("https://i.ormos.uk/59/e9/59e9b07d6d328961a0133a77bcf125d8fb50239799adc6334063da01525c0aff.png"); }
+.LandModifier { margin-top: 14px; }
+.LandContainer { display: flex; }
+#suggestions { position: absolute; inset: 0; pointer-events: none; }
+#suggestions button, #SuggestLandsLabel { pointer-events: auto; }
+#suggestions .LandContainer { top: 150px; }
+
+/* The original exposes 21 px of each stacked card. */
+#traysHolder, #SealedDraftSimulator { overflow: clip; }
+#MainDeck, #CardPoolWindow, #SideboardTray {
+  position: absolute;
+  bottom: 0;
+  height: auto;
+}
+#CardPoolWindowBG, #SideboardTrayBG, #MainDeckBody {
+  height: calc(100% - 36px);
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+#traysHolder .StackContainer {
+  min-height: calc(100% - 12px);
+  height: auto;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #traysHolder > section:not(#MainDeck, .resizing) { transition: top 350ms; }
+}
+.toggleCr { margin-left: 5px; }
+.tray-handle, #previewcardContainer, .MCard { touch-action: pinch-zoom; }
+.MCard { height: 21px; top: 1px; left: -2px; }
+.cardContainer { display: block; cursor: grab; text-align: left; }
+.cardContainer:focus-visible { outline-offset: -3px; }
+.cardCropper { position: absolute; background: #eee7cd; }
+.card-name {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 2px;
+  right: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+  font: bold 10px/14px Arial, sans-serif;
+}
+.cardImage { position: absolute; }
+.cardContainer *, #DragHelper, #ToolTip, .dragging #previewcardContainer { pointer-events: none; }
+#DragHelper { position: absolute; z-index: 9500; cursor: grabbing; }
+#previewcardContainer:not(.collapsed):has(#previewCardMini:not([hidden])) { height: auto; }
+#previewcardContainer.collapsed { height: 28px; overflow: hidden; }
+#previewCardMini { line-height: 1.25; padding-block: 4px; }
+#pc_Text, #ToolTip { white-space: pre-line; }
+#ToolTip { font-family: serif; line-height: 1.3; }
+
+/* The original share window, with native clipboard and dialog controls. */
+#FinishedWindow {
+  box-sizing: content-box;
+  max-width: none;
+  max-height: none;
+  color: white;
+  transform: translate(-50%, -50%) scale(var(--scale, 1)) translate(46px, 36px);
+}
+#FinishedWindow::backdrop { background: url("https://i.ormos.uk/e5/8d/e58d91bf68019579dc2e33fe107730f3d46f55cad3c5e9043f5f3b51cf77292b.png"); }
+#decklist { height: 520px; overflow: auto; }
+#TextCodeCopy:hover { background-image: url("https://i.ormos.uk/fe/db/fedb6e0eb8708ec78243540d7fdc0c942bc62375f0d55f731bf02eba1b3d3ebd.png"); }
+#ForumCodeCopy:hover { background-image: url("https://i.ormos.uk/c3/29/c329a8ce9feee3a1ffd6655f0c6afe42b94e42db74d64b681aa7e64074e4dd1f.png"); }
+#samples { position: absolute; right: 45px; top: 32px; }
+#samples select, #samples button {
+  color: white;
+  font: bold 13px Arial, sans-serif;
+  background: #222;
+  border: 1px solid #777;
+  border-radius: 4px;
+  padding: 4px 8px;
+}
+#copy-status { position: absolute; left: 24px; bottom: 28px; font: 14px Arial, sans-serif; }
+#copy-list {
+  position: absolute;
+  top: 75px;
+  left: 45px;
+  width: 650px;
+  height: 520px;
+  resize: none;
+  font: 14px monospace;
+}
+
+#pool-list { color: white; padding: 1rem; }
+#pool-list ul { padding: 1rem; }
+#pool-list a { color: #f8c74a; }

@@ -143,6 +143,11 @@ h3 { font-size: 1.33rem; }
 .article-body :where(figure, img, video) { max-width: 100%; }
 .article-body img { height: auto; }
 .article-body img[src^="/assets/mana/"] { width: auto; height: .9em; vertical-align: -.08em; }
+.sealed-deck-note {
+  border-inline-start: .2rem solid var(--accent);
+  padding-inline-start: .8rem;
+  font: .95rem/1.5 var(--sans);
+}
 .archive-banner {
   display: grid;
   grid-template: minmax(0, 1fr) / minmax(0, 1fr);

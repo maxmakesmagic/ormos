@@ -1,0 +1,191 @@
+{# The original popup has its own stylesheet, separate from the archive pages. #}
+{% macro mana(symbol) -%}
+  <img class="pc_symbol" src="/assets/mana/{{ mana_file(symbol) }}.svg" alt="{{ symbol }}">
+{%- endmacro %}
+{% macro stacks(group, prefix) %}
+  {% for n in range(1, 8) %}
+  <ul id="{{ prefix }}_{{ n }}" class="StackContainer StackContainer{{ group }}" aria-label="Column {{ n }}"></ul>
+  {% endfor %}
+{% endmacro %}
+{% macro sort_buttons(group) %}
+  <div class="sortButtonHolder">
+    {% for key, style, label in [('COL', 'col', 'Color'), ('CMC', 'cost', 'Converted Mana Cost'), ('TYPE', 'type', 'Type'), ('RARITY', 'rarity', 'Rarity')] %}
+    <button id="{{ group }}_Sort_{{ key }}" class="sortButton sort{{ style }}" data-sort="{{ key }}" aria-label="Sort by {{ label }}"></button>
+    {% endfor %}
+  </div>
+{% endmacro %}
+{% macro tray(group, prefix, name, title) %}
+<section id="{{ name }}" class="tray" aria-label="{{ title }}">
+  <div id="{{ name | replace('Window', '') }}Headline" class="tray-handle">
+    {{ sort_buttons(group) }}
+    <div class="hideButtons" data-help="hidebutton">
+      <p>Hide:</p>
+      {% for key, label in [('W', 'White'), ('U', 'Blue'), ('B', 'Black'), ('R', 'Red'), ('G', 'Green'), ('C', 'Colorless'), ('Cr', 'Creatures'), ('A', 'Artifacts'), ('S', 'Instants and Sorceries'), ('O', 'Nonbasic Lands, Enchantments, and Planeswalkers')] %}
+      <button class="hideButton toggle{{ key }}" id="{{ group }}_Hide_{{ key }}" data-hide="{{ key }}" aria-pressed="false" aria-label="Hide {{ label }}"></button>
+      {% endfor %}
+    </div>
+  </div>
+  <div id="{{ name }}BG" class="stacks">{{ stacks(group, prefix) }}</div>
+</section>
+{% endmacro %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="{{ policy }}">
+  <title>{{ browser_title }}</title>
+  <link rel="canonical" href="{{ path }}">
+  <link rel="stylesheet" href="/assets/sealed-deck/original/SealedDeckBuilder.css">
+  <link rel="stylesheet" href="/assets/sealed-deck/builder.css">
+  <script type="module" src="{{ script }}"></script>
+</head>
+<body>
+<main id="SealedDraftSimulator" aria-label="{{ title }}" data-pool="{{ order | tojson }}" hidden>
+  <a id="logo" href="{{ article.path }}" aria-label="Back to {{ article.title }}"></a>
+  <button id="Reset" aria-label="Reset" data-help="reset"></button>
+  <button id="Share" aria-label="Share" data-help="share" aria-haspopup="dialog"></button>
+  <nav id="navigationBar">
+    <button id="Nav_Cardpool" aria-controls="CardPoolWindow" data-help="cardpool" aria-label="Card Pool">
+      <span id="CPool_Counter" class="NavBarCounter"></span>
+    </button>
+    <button id="Nav_SideBoard" aria-controls="SideboardTray" data-help="sideboard" aria-label="Cards Set Aside">
+      <span id="SBoard_Counter" class="NavBarCounter"></span>
+    </button>
+    <button id="Nav_AddLand" aria-controls="LandsTray" data-help="addland" aria-label="Add Land"></button>
+    <button id="Nav_Tips" aria-pressed="false" data-help="help" aria-label="Help"></button>
+  </nav>
+  <aside id="previewcardContainer" aria-label="Card Preview" data-help="cardpreview">
+    <div id="previewcardHeadline">
+      <button id="previewcardArrowUp" class="previewArrow" aria-label="Collapse preview"></button>
+      <button id="previewcardArrowDown" class="previewArrow" aria-label="Expand preview" hidden></button>
+      <button id="previewcardText" aria-label="Show card text"></button>
+      <button id="previewcardImage" aria-label="Show card image"></button>
+    </div>
+    <div id="previewcardBody">
+      <div class="bigcardContainer">
+        <div class="bigcardCropper">
+          <img id="previewcard" class="bigCardImage" width="223" height="310" draggable="false" alt="">
+        </div>
+      </div>
+      <div id="previewCardMini" hidden></div>
+    </div>
+  </aside>
+  <div id="traysHolder">
+    <section id="MainDeck" class="tray" aria-label="Main Deck">
+      <div id="MainDeckHeadline">
+        {{ sort_buttons('MDeck') }}
+        <div id="MDeckStats" role="status" data-help="deckstats">
+          <div id="MDeckStats-OtherSpells"><p></p></div>
+          <div id="MDeckStats-Creatures"><p></p></div>
+          <div id="MDeckStats-NonBasicLands"><p></p></div>
+          <div id="MDeckStats-CardTotals"><div></div><p>/ 40</p></div>
+          <div id="MDeckLands">
+            {% for symbol in lands %}
+            <div class="MDeckStats-land MDeckStats-land-{{ symbol | lower }}"><p></p></div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+      <div id="MainDeckBody" class="stacks" data-help="maindeck">{{ stacks('MDeck', 'MD') }}</div>
+    </section>
+    {{ tray('CPool', 'CPL', 'CardPoolWindow', 'Card Pool') }}
+    {{ tray('SBoard', 'SB', 'SideboardTray', 'Cards Set Aside') }}
+    <section id="LandsTray" aria-label="Add Land">
+      <div id="LandsTrayHeadline"></div>
+      <div id="LandsTrayBG">
+        <div class="LandContainer">
+          {% for color, name in lands.values() %}
+          <div class="LandsBlock">
+            <button id="Land_{{ name }}" class="LandType" aria-label="Add {{ name }}"></button>
+            <div class="LandModifier">
+              <button id="Land_{{ name }}_Down" class="LandDown" aria-label="Remove one {{ name }}"></button>
+              <input class="LandCounter" id="Land_{{ name }}_Counter" type="number" name="{{ name }}" aria-label="{{ name }}" value="0" min="0" inputmode="numeric">
+              <button id="Land_{{ name }}_Up" class="LandUp" aria-label="Add one {{ name }}"></button>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+        <div id="suggestions" hidden>
+          <div class="LandContainer">
+            {% for color, name in lands.values() %}
+            <div class="LandsBlock">
+              <div class="LandModifier-suggest">
+                <div class="LandCounter-suggest" id="Land_{{ name }}_PreCounter"></div>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+          <button id="AutoLandsYes" aria-label="Proceed"></button>
+          <button id="AutoLandsNo" aria-label="Cancel"></button>
+          <div id="SuggestLandsLabel">* This will reset your basic land count according to our <span id="landalgorighmtext" data-help="algorithm">Algorithm</span>.</div>
+        </div>
+        <button id="SuggestLands" aria-label="Suggest Lands"></button>
+      </div>
+    </section>
+  </div>
+  <div id="ToolTip" role="tooltip" hidden></div>
+  <template id="card-template">
+    <li class="MCard" data-help="card">
+      <button class="cardContainer" aria-pressed="false">
+        <span class="cardCropper">
+          <span class="card-name"></span>
+          <img class="cardImage" alt="" width="120" height="166" draggable="false">
+        </span>
+      </button>
+    </li>
+  </template>
+</main>
+<dialog id="FinishedWindow" aria-labelledby="Finished_MyMainDeck">
+  <p id="Finished_MyMainDeck">My Main Deck</p>
+  <div id="decklist">
+    <div id="Finished_RightCol"><div id="Finished_SideRight" class="FinishedCardlists"></div></div>
+    <div id="Finished_LeftCol">
+      <div id="Finished_Lands" class="FinishedCardlists"></div>
+      <div id="Finished_SideLeft" class="FinishedCardlists"></div>
+    </div>
+  </div>
+  {% if decks %}
+  <div id="samples">
+    <select id="examples" aria-label="Sample deck">
+      {% for deck in decks %}
+      <option value="{{ deck | tojson | forceescape }}">Deck {{ loop.index }} · {% for symbol, (color, name) in lands.items() if name in deck.lands %}{{ symbol }}{% endfor %}</option>
+      {% endfor %}
+    </select>
+    <button id="load">Load deck</button>
+  </div>
+  {% endif %}
+  <span role="status" id="copy-status"></span>
+  <textarea id="copy-list" aria-label="Decklist" readonly hidden></textarea>
+  <button id="TextCodeCopy" aria-label="Copy Text Decklist"></button>
+  <button id="ForumCodeCopy" aria-label="Copy Forum Decklist"></button>
+  {% if forum %}<a id="GoToForums" href="{{ forum }}" target="_blank" rel="noopener" aria-label="Go to archived forums"></a>{% endif %}
+  <button id="ExitFinished" aria-label="Close"></button>
+</dialog>
+<section id="pool-list">
+  <h1><a href="{{ article.path }}">{{ article.title }}</a></h1>
+  <p>Card Pool · {{ quantities.total() }} cards</p>
+  <p>Enable JavaScript to build a deck.</p>
+  <ul>
+    {% for card in cards %}
+    <li data-card="{{ card.id }}" data-quantity="{{ quantities[card.id] }}" data-cost="{{ card.cost }}" data-type="{{ card.type }}" data-rarity="{{ card.rarity }}" data-image="{{ card.scryfall }}">
+      {{ quantities[card.id] }} <a href="https://scryfall.com/card/{{ card.set }}/{{ card.number }}">{{ card.name }}</a>
+      <template>
+        <p id="pc_ManaCost">{% for symbol in cost_symbols(card.cost) %}{{ mana(symbol) }}{% endfor %}</p>
+        <p id="pc_Cardname">{{ card.name }}</p>
+        <p>{{ card.type }}{% if card.subtype is defined %} — {{ card.subtype }}{% endif %}</p>
+        <p id="pc_Text">
+          {%- for piece in card.text.split('{') -%}
+            {%- if loop.first -%}{{ piece }}
+            {%- else -%}{% set symbol, _, text = piece.partition('}') %}{{ mana(symbol) }}{{ text }}
+            {%- endif -%}
+          {%- endfor -%}
+        </p>
+        {% if card.pt is defined %}<p>{{ card.pt }}</p>{% endif %}
+      </template>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+</body>
+</html>

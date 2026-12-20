@@ -25,6 +25,7 @@ from .media_search import MediaSearchIndex
 from .paths import read_json_lines
 from .podcasts import PodcastLibrary
 from .profiles import read_author_profiles
+from .sealed_decks import SealedDecks
 from .search import SearchIndex
 from .search_order import write_search_order
 from .site import MINISITES_ROUTE, Site
@@ -53,15 +54,20 @@ logger = logging.getLogger(__name__)
 _worker_flash: FlashReferences | None = None
 _worker_media_links: MediaLinks | None = None
 _worker_card_links: CardLinks | None = None
+_worker_sealed_pools: dict[str, dict] | None = None
 
 
 def _init_render_worker(
-    flash: FlashReferences | None, media_links: MediaLinks, card_links: CardLinks
+    flash: FlashReferences | None,
+    media_links: MediaLinks,
+    card_links: CardLinks,
+    sealed_pools: dict[str, dict],
 ) -> None:
-    global _worker_flash, _worker_media_links, _worker_card_links
+    global _worker_flash, _worker_media_links, _worker_card_links, _worker_sealed_pools
     _worker_flash = flash
     _worker_media_links = media_links
     _worker_card_links = card_links
+    _worker_sealed_pools = sealed_pools
 
 
 def _render_archive_document(job: tuple[Path, Path]) -> Document:
@@ -70,6 +76,7 @@ def _render_archive_document(job: tuple[Path, Path]) -> Document:
         flash=_worker_flash,
         media_links=_worker_media_links,
         card_links=_worker_card_links,
+        sealed_pools=_worker_sealed_pools,
     )
 
 
@@ -128,6 +135,7 @@ class ArchiveBuilder:
         podcasts = PodcastLibrary.read(data)
         media_links = MediaLinks.read(data)
         card_links = CardLinks.read(data)
+        sealed_decks = SealedDecks.read(data)
         event_names_path = data / "event-names.jsonl"
         event_names = (
             {row["code"]: row["name"] for row in read_json_lines(event_names_path)}
@@ -150,8 +158,12 @@ class ArchiveBuilder:
                 flash.references() if flash.items else None,
                 media_links,
                 card_links,
+                sealed_decks.by_article(),
             )
             write_table_index(site.output, site.entries.values())
+            sealed_paths = sealed_decks.write(site)
+            if sealed_paths:
+                copytree(ASSETS / "sealed-deck", site.output / "assets/sealed-deck")
             minisites = site.standalone_pages(source / "sites")
             site.navigation(
                 library,
@@ -175,6 +187,7 @@ class ArchiveBuilder:
                 chain(
                     ("/", MEDIA_ROUTE, MINISITES_ROUTE, URL_LOOKUP_ROUTE),
                     (path for path, _ in minisites),
+                    sealed_paths,
                     (document.path for document in site.entries.values()),
                     (video.path for video in library.videos),
                     (FLASH_ROUTE,) if flash.items else (),
@@ -212,13 +225,14 @@ class ArchiveBuilder:
         flash: FlashReferences | None,
         media_links: MediaLinks,
         card_links: CardLinks,
+        sealed_pools: dict[str, dict],
     ) -> None:
         jobs = ((file, site.output) for file in files)
         # Recycle processes because the Markdown converter retains native memory.
         with get_context("spawn").Pool(
             self.jobs,
             initializer=_init_render_worker,
-            initargs=(flash, media_links, card_links),
+            initargs=(flash, media_links, card_links, sealed_pools),
             maxtasksperchild=32,
         ) as pool:
             for document in pool.imap(_render_archive_document, jobs, chunksize=8):

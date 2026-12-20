@@ -19,6 +19,7 @@ from .card_links import CARD_PREVIEW_SCRIPT
 from .html import FLASH_ROUTE, render_page, render_template
 from .media_links import MediaLinks
 from .paths import component, route, site_file, write_new
+from .sealed_decks import mark_unknown_decks
 
 if TYPE_CHECKING:
     from collections.abc import Iterator
@@ -525,6 +526,7 @@ def render_document(
     flash: FlashReferences | None = None,
     media_links: MediaLinks | None = None,
     card_links: CardLinks | None = None,
+    sealed_pools: dict[str, dict] | None = None,
 ) -> Document:
     """Write the rendered page and return its metadata."""
     source, output = job
@@ -543,6 +545,9 @@ def render_document(
         body = (media_links or MediaLinks(frozenset(), {})).rewrite(
             body, cards=card_links
         )
+    body = mark_unknown_decks(
+        body, document.title, sealed_pools.get(document.id) if sealed_pools else None
+    )
     write_new(
         site_file(output, document.path), article.render(body=body, embeds=embeds)
     )
