@@ -169,7 +169,7 @@ As far as redemption is concerned, this is simple: Every card in the Fate Reforg
 
 While they are not required for redemption, you can still collect Fate Reforged basic lands. Intro Packs have non-premium versions of these lands, and premium versions can be found in booster packs at the same rate as in other sets.
 
-Learn more about the *Magic Online* [Redemption Policy](/en/articles/magic-online-general-resources/2014/02-04-magic-online-redemption-policies).
+Learn more about the *Magic Online* [Redemption Policy](/en/articles/magiconline/2014/02-04-magic-online-redemption-policies).
 
 * * *
 

@@ -63,7 +63,7 @@ New to *Magic Online* Events can be joined with New Player Points, which every n
 **Location:** Constructed Queues (Learn how to navigate the Play Lobby and find events in this [video guide](https://youtu.be/wx8ucqZFhZY?t=8m55s))  
 **Entry Options:**
 
-*   Option 1: 2 New Player Points (Learn how to access your New Account Kit and New Player Points [here](/en/articles/magic-online-new-players/2015/05-06-getting-started-with-magic-online). Each account begins with 20 Points.)
+*   Option 1: 2 New Player Points (Learn how to access your New Account Kit and New Player Points [here](/en/articles/magiconline/2015/05-06-getting-started-with-magic-online). Each account begins with 20 Points.)
 
 **Product:** A [Standard](https://web.archive.org/web/20170729172851/http://magic.wizards.com/en/content/standard-formats-magic-gathering) constructed deck  
 **Size:** 2 players  

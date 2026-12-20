@@ -85,7 +85,7 @@ Looking at *Kaladesh*, this means that redemptions will start 30 days after the 
 
 ![](http://media.wizards.com/2016/images/daily/MD20160929_Redemption.jpg)
 
-As I said above, this change only applies to *Kaladesh* forward. Earlier sets will continue to have the originally announced guarantee and cutoff dates for redemption. Full redemption information can be found on the [Redemption Policy page](/en/articles/magic-online-general-resources/2014/02-04-magic-online-redemption-policies).
+As I said above, this change only applies to *Kaladesh* forward. Earlier sets will continue to have the originally announced guarantee and cutoff dates for redemption. Full redemption information can be found on the [Redemption Policy page](/en/articles/magiconline/2014/02-04-magic-online-redemption-policies).
 
 Additionally, *Magic Online* versions of the *Kaladesh* *Inventions* and cards available only in the *Kaladesh* Planeswalker Decks are not required to redeem sets of *Kaladesh*, nor will those cards be included in any redeemed *Kaladesh* sets.
 

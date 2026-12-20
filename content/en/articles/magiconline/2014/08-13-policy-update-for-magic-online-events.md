@@ -2,11 +2,11 @@
 id: 2fq7j7h2
 kind: article
 lang: en
-path: /en/articles/magic-online-event-info/2014/08-13-policy-update-for-magic-online-events
+path: /en/articles/magiconline/2014/08-13-policy-update-for-magic-online-events
 title: Policy Update for Magic Online Events
 published: '2014-08-13'
-column_slug: magic-online-event-info
-column: Magic Online Event Info
+column_slug: magiconline
+column: Magic Online
 authors:
 - slug: robert-schuster-b11a8c4b
   name: Robert Schuster

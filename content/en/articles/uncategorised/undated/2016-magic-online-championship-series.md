@@ -233,7 +233,7 @@ For all Monthly Events and Playoff Events in the 2016 *Magic Online* Championshi
 
 Due to the nature of computers and the Internet, Wizards of the Coast is not responsible for the results of any disconnection or network problems experienced by players.
 
-For more information on stability and connection issues in *Magic Online* Premier Play, refer to the [Guidelines for PTQ Finals and MOCS Finals](/en/articles/magic-online-event-info/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals) article.
+For more information on stability and connection issues in *Magic Online* Premier Play, refer to the [Guidelines for PTQ Finals and MOCS Finals](/en/articles/magiconline/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals) article.
 
 ## INVITATIONS
 

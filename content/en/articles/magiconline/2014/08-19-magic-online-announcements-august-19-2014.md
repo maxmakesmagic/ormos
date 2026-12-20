@@ -100,7 +100,7 @@ As a reminder, the August MOCS and MOPR seasons come to a close on Wednesday, Au
 
 *Magic Online* Policy Updates
 
-For those of you who missed it last week, be sure to check out [Robert Schuster's write-up](/en/articles/magic-online-event-info/2014/08-13-policy-update-for-magic-online-events) on the new *Magic Online* policies regarding Bribery, Collusion, and Prize Splitting.
+For those of you who missed it last week, be sure to check out [Robert Schuster's write-up](/en/articles/magiconline/2014/08-13-policy-update-for-magic-online-events) on the new *Magic Online* policies regarding Bribery, Collusion, and Prize Splitting.
 
 *From the Vault: Annihilation* Release Date Moved to Monday, October 6
 
@@ -116,7 +116,7 @@ Extended Downtime for August 20, 2014
 
 **General**
 
-*   The Magic Online User Agreement has been updated to incorporate the updated Bribery, Prize Splitting and Collusion changes described [here](/en/articles/magic-online-event-info/2014/08-13-policy-update-for-magic-online-events).
+*   The Magic Online User Agreement has been updated to incorporate the updated Bribery, Prize Splitting and Collusion changes described [here](/en/articles/magiconline/2014/08-13-policy-update-for-magic-online-events).
 *   Fixed: Replays now display in Account -> Game History.
 *   Fixed: Chat is now displayed during replays.
 *   Fixed: Clock now displays correctly during replays.

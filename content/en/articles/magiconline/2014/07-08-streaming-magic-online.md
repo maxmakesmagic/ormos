@@ -2,11 +2,11 @@
 id: m0n0p8z8
 kind: article
 lang: en
-path: /en/articles/magic-online-new-players/2014/07-08-streaming-magic-online
+path: /en/articles/magiconline/2014/07-08-streaming-magic-online
 title: Streaming Magic Online
 published: '2014-07-08'
-column_slug: magic-online-new-players
-column: Magic Online New Players
+column_slug: magiconline
+column: Magic Online
 authors:
 - slug: sean-gibbons-88916a08
   name: Sean Gibbons

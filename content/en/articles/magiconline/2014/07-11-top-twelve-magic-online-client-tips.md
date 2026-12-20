@@ -2,11 +2,11 @@
 id: jz4dj9dn
 kind: article
 lang: en
-path: /en/articles/magic-online-new-players/2014/07-11-top-twelve-magic-online-client-tips
+path: /en/articles/magiconline/2014/07-11-top-twelve-magic-online-client-tips
 title: Top Twelve Magic Online Client Tips
 published: '2014-07-11'
-column_slug: magic-online-new-players
-column: Magic Online New Players
+column_slug: magiconline
+column: Magic Online
 authors:
 - slug: chris-kiritz-55019ce1
   name: Chris Kiritz

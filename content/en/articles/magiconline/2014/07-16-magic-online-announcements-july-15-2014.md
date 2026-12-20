@@ -155,7 +155,7 @@ If *Magic Online* players are interested in obtaining these promo cards, they ca
 
 More details on these additional *Magic 2015* promo cards can be found in the [*Magic 2015 Core Set* Release Notes](/en/articles/feature/2014/07-07-magic-2015-core-set-release-notes).
 
-For more information on redeeming your completed digital *Magic* sets for their paper counterparts, refer to the [Redemption article](/en/articles/magic-online-general-resources/2014/02-04-magic-online-redemption-policies)!
+For more information on redeeming your completed digital *Magic* sets for their paper counterparts, refer to the [Redemption article](/en/articles/magiconline/2014/02-04-magic-online-redemption-policies)!
 
 Taking Your Time With Events in the New *Magic Online* Client
 

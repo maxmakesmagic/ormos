@@ -52,17 +52,17 @@ After the July 16 downtime, the *Magic Online* “V3” client will no longer be
 
 **Week One**
 
-*   **7/7:** [Chat & Game Log](/en/articles/magic-online-new-players/2014/07-08-chat-game-log)
-*   **7/8:** [Importing & Creating Decks](/en/articles/magic-online-new-players/2014/07-12-importing-creating-decks)
-*   **7/9:** [Editing Decks](/en/articles/magic-online-new-players/2014/07-13-editing-decks)
-*   **7/10:** [Play Lobby](/en/articles/magic-online-new-players/2014/07-09-play-lobby)
-*   **7/11:** [Search Tools](/en/articles/magic-online-new-players/2014/07-07-search-tools)
+*   **7/7:** [Chat & Game Log](/en/articles/magiconline/2014/07-08-chat-game-log)
+*   **7/8:** [Importing & Creating Decks](/en/articles/magiconline/2014/07-12-importing-creating-decks)
+*   **7/9:** [Editing Decks](/en/articles/magiconline/2014/07-13-editing-decks)
+*   **7/10:** [Play Lobby](/en/articles/magiconline/2014/07-09-play-lobby)
+*   **7/11:** [Search Tools](/en/articles/magiconline/2014/07-07-search-tools)
 
   
 **Week Two**
 
-*   **7/14:** [Binders and Trading](/en/articles/magic-online-new-players/2014/07-10-binders-and-trading)
-*   **7/15:** [Duel Scene Overview](/en/articles/magic-online-new-players/2014/07-15-duel-scene-overview)
-*   **7/16:** [Top Twelve Transition Tips](/en/articles/magic-online-new-players/2014/07-11-top-twelve-magic-online-client-tips)
-*   **7/17:** [Streaming](/en/articles/magic-online-new-players/2014/07-08-streaming-magic-online)
-*   **7/18:** [Duel Scene Advanced](/en/articles/magic-online-new-players/2014/07-18-duel-scene-advanced-techniques)
+*   **7/14:** [Binders and Trading](/en/articles/magiconline/2014/07-10-binders-and-trading)
+*   **7/15:** [Duel Scene Overview](/en/articles/magiconline/2014/07-15-duel-scene-overview)
+*   **7/16:** [Top Twelve Transition Tips](/en/articles/magiconline/2014/07-11-top-twelve-magic-online-client-tips)
+*   **7/17:** [Streaming](/en/articles/magiconline/2014/07-08-streaming-magic-online)
+*   **7/18:** [Duel Scene Advanced](/en/articles/magiconline/2014/07-18-duel-scene-advanced-techniques)

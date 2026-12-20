@@ -119,7 +119,7 @@ The celebration already began on Monday, November 25 and will last through Sunda
 
 Beginning tomorrow, November 27, and running until next Wednesday, December 4, you can draft *Modern Horizons*. Drafts will include both Phantom and non-Phantom events. Phantom entry costs 10 Event Tickets, 100 Play Points, or 5 *Modern Horizons* Tokens, and non-Phantom entry costs 25 Event Tickets, 250 Play Points, 10 *Modern Horizons* Tokens, or 3 *Modern Horizons* boosters + 4 Event Tickets.
 
-For weeks listed in the [Alternative Play Calendar from Alli's article](/en/articles/mtgo/2019/09-18-throne-of-eldraine-magic-online-edition#altplay) as non-Phantom events, this League will begin at approximately 10 a.m. PT on the first day listed, which is always a Wednesday. These Leagues will be closed to new entries at 10 a.m. PT on the last day listed and ended no later than 2 p.m. that same day.
+For weeks listed in the [Alternative Play Calendar from Alli's article](/en/articles/magiconline/2019/09-18-throne-of-eldraine-magic-online-edition#altplay) as non-Phantom events, this League will begin at approximately 10 a.m. PT on the first day listed, which is always a Wednesday. These Leagues will be closed to new entries at 10 a.m. PT on the last day listed and ended no later than 2 p.m. that same day.
 
 * * *
 

@@ -95,7 +95,7 @@ Join Knights and Nobles to forge your path toward victory with the release of *T
 *   The *Throne of Eldraine* redemption guarantee period ends February 5, 2020.
 *   *Throne of Eldraine* redemption will end on March 11, 2020.
 
-For more information, check out Alli's release article [here](/en/articles/mtgo/2019/09-18-throne-of-eldraine-magic-online-edition).
+For more information, check out Alli's release article [here](/en/articles/magiconline/2019/09-18-throne-of-eldraine-magic-online-edition).
 
 * * *
 
@@ -139,7 +139,7 @@ The next downtime will be on September 25, 3 a.m.–noon PT/-7 from UTC. This is
 
 Client | The Login and Home scenes have been entirely rewritten. Further iteration is expected.
 
-Account | *Magic Online* accounts are now available without paying a fee. Please visit [here](/en/articles/mtgo/2019/09-18-throne-of-eldraine-magic-online-edition) for more information.
+Account | *Magic Online* accounts are now available without paying a fee. Please visit [here](/en/articles/magiconline/2019/09-18-throne-of-eldraine-magic-online-edition) for more information.
 
 C19 | Bugs with [Elsha of the Infinite](https://web.archive.org/web/20190924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elsha+of+the+Infinite) have been resolved, and she has been released. You can find her on the Curated sheet in Treasure Chests.
 

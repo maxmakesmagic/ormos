@@ -2,11 +2,11 @@
 id: 9kd3589b
 kind: article
 lang: en
-path: /en/articles/magic-online-general-resources/2015/03-06-magic-online-report-conduct
+path: /en/articles/magiconline/2015/03-06-magic-online-report-conduct
 title: 'Magic Online: Report Conduct'
 published: '2015-03-06'
-column_slug: magic-online-general-resources
-column: Magic Online General Resources
+column_slug: magiconline
+column: Magic Online
 authors: []
 detected_lang: en
 metadata_evidence:

@@ -101,7 +101,7 @@ Refer to the *Magic Online* Release and Redemption [Schedule](https://web.archiv
 
 *Magic Online* Account Creation Refresh
 
-The *Magic Online* Account Creation and Password Reset pages re-launch with a new look on Wednesday, October 1. Players can check out the updated step-by-step [guide](/en/articles/magic-online-new-players/2014/02-08-magic-online-creating-an-account) if they have any trouble with the sign-up process.
+The *Magic Online* Account Creation and Password Reset pages re-launch with a new look on Wednesday, October 1. Players can check out the updated step-by-step [guide](/en/articles/magiconline/2014/02-08-magic-online-creating-an-account) if they have any trouble with the sign-up process.
 
 Round Time Change for New to *Magic Online* Event on Friday, October 3
 

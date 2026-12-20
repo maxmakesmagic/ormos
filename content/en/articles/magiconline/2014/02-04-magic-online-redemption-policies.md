@@ -2,11 +2,11 @@
 id: zsgzydj4
 kind: article
 lang: en
-path: /en/articles/magic-online-general-resources/2014/02-04-magic-online-redemption-policies
+path: /en/articles/magiconline/2014/02-04-magic-online-redemption-policies
 title: 'Magic Online: Redemption Policies'
 published: '2014-02-04'
-column_slug: magic-online-general-resources
-column: Magic Online General Resources
+column_slug: magiconline
+column: Magic Online
 authors: []
 detected_lang: en
 metadata_evidence:

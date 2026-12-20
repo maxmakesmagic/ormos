@@ -101,7 +101,7 @@ Join Knights and Nobles to forge your path toward victory with *Throne of Eldrai
 *   The *Throne of Eldraine* redemption guarantee period ends February 5, 2020.
 *   *Throne of Eldraine* redemption will end on March 11, 2020.
 
-For more information, check out Alli's release article [here](/en/articles/mtgo/2019/09-18-throne-of-eldraine-magic-online-edition).
+For more information, check out Alli's release article [here](/en/articles/magiconline/2019/09-18-throne-of-eldraine-magic-online-edition).
 
 * * *
 
@@ -119,7 +119,7 @@ Format Playoff events qualify you for the Format Championship in January that se
 
 Beginning tomorrow, October 9, and running until next Wednesday, October 16, you can draft original *Masters Edition*, starring original art from the earliest *Magic* sets. And it's using the original Draft style: this is no Phantom flashback. When you draft these cards, they're added to your collection. Entry options are 12 Event Tickets, 3 *Masters Edition* boosters plus 2 Event Tickets, or 120 Play Points.
 
-For weeks listed in the [Alternative Play Calendar from Alli's article](/en/articles/mtgo/2019/09-18-throne-of-eldraine-magic-online-edition#altplay) as non-Phantom events, this League will begin at approximately 10 a.m. PT on the first day listed, which is always a Wednesday. These Leagues will be closed to new entries at 10 a.m. PT on the last day listed and ended no later than 2 p.m. that same day.
+For weeks listed in the [Alternative Play Calendar from Alli's article](/en/articles/magiconline/2019/09-18-throne-of-eldraine-magic-online-edition#altplay) as non-Phantom events, this League will begin at approximately 10 a.m. PT on the first day listed, which is always a Wednesday. These Leagues will be closed to new entries at 10 a.m. PT on the last day listed and ended no later than 2 p.m. that same day.
 
 * * *
 

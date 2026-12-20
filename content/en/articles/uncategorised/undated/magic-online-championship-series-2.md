@@ -77,7 +77,7 @@ The sixteen 2014 *Magic Online* Championship finalists will be comprised of:
 *   [2014 *Magic Online* Championship Information](#champion)
 *   [*Magic Online* Championship Series Eligibility](#eligibility)
 *   [Legal Information](#legal)
-*   [Guidelines for PTQ Finals and MOCS Finals](/en/articles/magic-online-event-info/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals)
+*   [Guidelines for PTQ Finals and MOCS Finals](/en/articles/magiconline/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals)
 
 ## HOW TO EARN MOCS PROMO CARDS
 
@@ -101,7 +101,7 @@ The 2014 *Magic Online* Championship Series will use the following structure: 
 
 Due to the nature of computers and the Internet, Wizards of the Coast is not responsible for the results of any disconnection or network problems experienced by players.
 
-For more information on stability and connection issues in *Magic Online* Premier Play, refer to the [Guidelines for PTQ Finals and MOCS Finals](/en/articles/magic-online-event-info/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals) article.
+For more information on stability and connection issues in *Magic Online* Premier Play, refer to the [Guidelines for PTQ Finals and MOCS Finals](/en/articles/magiconline/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals) article.
 
 ## QUALIFIER POINTS
 

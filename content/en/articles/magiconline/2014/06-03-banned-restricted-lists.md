@@ -2,11 +2,11 @@
 id: 9hjyw5w1
 kind: article
 lang: en
-path: /en/articles/magic-online-general-resources/2014/06-03-banned-restricted-lists
+path: /en/articles/magiconline/2014/06-03-banned-restricted-lists
 title: Banned/Restricted Lists
 published: '2014-06-03'
-column_slug: magic-online-general-resources
-column: Magic Online General Resources
+column_slug: magiconline
+column: Magic Online
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast

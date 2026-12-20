@@ -67,7 +67,7 @@ Qualified for a [Standard](#standardfinals) or [Limited](#limitedfinals) PTQ Fin
 *   [Limited PTQ Finals Event Details](#limitedfinals)
 *   [Pro Tour Challenge](#challenge)
 *   [Rules, Terms, and Conditions](#terms)
-*   [Guidelines for PTQ Finals and MOCS Finals](/en/articles/magic-online-event-info/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals)
+*   [Guidelines for PTQ Finals and MOCS Finals](/en/articles/magiconline/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals)
 
 ## MAGIC ONLINE PRO TOUR QUALIFIER SCHEDULE FOR PRO TOUR DRAGONS OF TARKIR
 

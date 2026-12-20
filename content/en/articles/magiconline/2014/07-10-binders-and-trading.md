@@ -2,11 +2,11 @@
 id: srhyg818
 kind: article
 lang: en
-path: /en/articles/magic-online-new-players/2014/07-10-binders-and-trading
+path: /en/articles/magiconline/2014/07-10-binders-and-trading
 title: Binders and Trading
 published: '2014-07-10'
-column_slug: magic-online-new-players
-column: Magic Online New Players
+column_slug: magiconline
+column: Magic Online
 authors:
 - slug: ryan-spain-a32db4e3
   name: Ryan Spain

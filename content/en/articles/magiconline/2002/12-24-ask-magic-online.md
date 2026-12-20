@@ -2,11 +2,11 @@
 id: y8cwpmdh
 kind: article
 lang: en
-path: /en/articles/askmagiconline/2002/12-24-ask-magic-online
+path: /en/articles/magiconline/2002/12-24-ask-magic-online
 title: Ask Magic Online
 published: '2002-12-24'
-column_slug: askmagiconline
-column: "Ask Magic Online"
+column_slug: magiconline
+column: Magic Online
 authors: []
 detected_lang: en
 unresolved_authors:

@@ -2,11 +2,11 @@
 id: 3kn2hy3p
 kind: article
 lang: en
-path: /en/articles/magic-online-new-players/2014/02-05-magic-online-privacy-policy
+path: /en/articles/magiconline/2014/02-05-magic-online-privacy-policy
 title: Magic Online Privacy Policy
 published: '2014-02-05'
-column_slug: magic-online-new-players
-column: Magic Online New Players
+column_slug: magiconline
+column: Magic Online
 authors: []
 detected_lang: en
 metadata_evidence:

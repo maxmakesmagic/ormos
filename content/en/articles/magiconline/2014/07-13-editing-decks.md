@@ -2,11 +2,11 @@
 id: 70mq5zfq
 kind: article
 lang: en
-path: /en/articles/magic-online-new-players/2014/07-13-editing-decks
+path: /en/articles/magiconline/2014/07-13-editing-decks
 title: Editing Decks
 published: '2014-07-13'
-column_slug: magic-online-new-players
-column: Magic Online New Players
+column_slug: magiconline
+column: Magic Online
 authors:
 - slug: ryan-spain-a32db4e3
   name: Ryan Spain
@@ -53,7 +53,7 @@ archive_source:
   sha256: 773279eec2dc5b5c150d722e2464b1ac7f1a2df04ed0751dae87a760e0434b16
 render_recovery: []
 ---
-If you want to import decks from a text file or .dek files on your hard drive, check out [this article](/en/articles/magic-online-new-players/2014/07-12-importing-creating-decks). If you want to start from scratch, read on.
+If you want to import decks from a text file or .dek files on your hard drive, check out [this article](/en/articles/magiconline/2014/07-12-importing-creating-decks). If you want to start from scratch, read on.
 
 **Starting a New Deck**
 
