@@ -2,6 +2,14 @@
 
 The archive stores article and event pages as Markdown files in [`content/`](../content/). Each file starts with a YAML header. [Build the site locally](building.md) to preview changes.
 
+## Markdown file locations
+
+From the root of a full checkout, run `uv run --locked python -m ormos.check_paths`. The command reads every Markdown file under `content/` and reports files whose locations disagree with their YAML headers. The archive build on GitHub runs the same command.
+
+The file for an article with `path: /en/articles/wallpapers/2003/08-29-ancient-tomb` belongs at `content/en/articles/wallpapers/2003/08-29-ancient-tomb.md`. Use the language, `column_slug` and publication year for the directories. Use `undated` if the publication date is unknown.
+
+When you move a file, update its `path`, internal links, Wizards URL mappings and search plan. Redirect the old URL in `data/redirects.jsonl` and update any earlier redirects to point directly to the new URL. Keep the article ID.
+
 ## Article credits and dates
 
 List writers under `authors` and translators under `translated_by` in the article header. Both lists use `slug` and `name` to link to a person's profile. If the original credit differs from the profile name, add `byline` to that person's entry.
