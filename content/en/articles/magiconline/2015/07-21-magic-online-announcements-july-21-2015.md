@@ -259,13 +259,13 @@ There will be an extended downtime on Wednesday, July 29, for *Magic Online*. Ev
 
 **July 27-August 12**—[*Magic Origins* Release Events](/en/articles/magiconline/2015/06-29-magic-online-magic-origins-prerelease-and-release-events#release)
 
-**July 29-July 31**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
+**July 29-July 31**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
 
-**July 29-August 1**—[*Magic Origins* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
+**July 29-August 1**—[*Magic Origins* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
 
-**August 1**—[Standard Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 9:00 a.m. Pacific (16:00 UTC)
+**August 1**—[Standard Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 9:00 a.m. Pacific (16:00 UTC)
 
-**August 2**—[*Magic Origins* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**August 2**—[*Magic Origins* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
 **August 5-August 7**—[Season 8 *Magic Online* Championship Series Preliminaries](https://web.archive.org/web/20150721000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 
 

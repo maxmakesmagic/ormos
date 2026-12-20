@@ -103,7 +103,7 @@ To learn more about Supreme Draft, click [here](/en/articles/magiconline/2020/08
 
 Our three-week run of this classic experience ends tomorrow, March 24. If you're reading this Tuesday when these announcements get posted, there's still time to have a little more *Vintage Cube* before it goes away again.
 
-For a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+For a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 
@@ -123,7 +123,7 @@ Each of these events will let you enter with two Mythic Event Tokens. That means
 
 All times listed in Pacific time (UTC-7).
 
-Curious about how Super Qualifiers work? Full details are available [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#sq).
+Curious about how Super Qualifiers work? Full details are available [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#sq).
 
 * * *
 
@@ -131,7 +131,7 @@ Curious about how Super Qualifiers work? Full details are available [here](/en/a
 
 On Saturday, March 27, there will be a *Kaldheim* Sealed Qualifier with a start time of 7 a.m. PT (UTC-7). The event costs 40 QPs, and the winner will earn an invitation to the *Strixhaven* Split Championship event on *MTG Arena*.
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#ptq).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#ptq).
 
 * * *
 
@@ -139,7 +139,7 @@ Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo
 
 On Sunday, March 28, there will be a Standard Qualifier with a special start time of 7 a.m. PT (UTC-7). The event costs 40 QPs, and the winner will earn an invitation to the *Strixhaven* Split Championship event on *MTG Arena*.
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#ptq).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#ptq).
 
 * * *
 
@@ -154,7 +154,7 @@ For *Kaldheim* season's alternative play, we have quite the variety for you. Ple
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2021).
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

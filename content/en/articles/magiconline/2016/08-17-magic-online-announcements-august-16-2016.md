@@ -180,7 +180,7 @@ This week, it's the Vintage Super League Playoffs! Watch the latest episode live
 
 A Standard Regional Pro Tour Qualifier (RPTQ) is coming up on August 20. Please note, these events are only open to players who have qualified through an in-store qualifier event.
 
-Learn more about *Magic Online* Regional Pro Tour Qualifiers [here](/en/articles/uncategorised/undated/magic-online-regional-ptqs).
+Learn more about *Magic Online* Regional Pro Tour Qualifiers [here](/en/articles/magiconline/undated/magic-online-regional-ptqs).
 
 [Top](#top)
 

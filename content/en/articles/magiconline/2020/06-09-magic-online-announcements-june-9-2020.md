@@ -91,7 +91,7 @@ Full information on the contents of the Legacy Cube can be found [here](/en/arti
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

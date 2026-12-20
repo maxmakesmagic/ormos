@@ -103,7 +103,7 @@ Check out Chris's [article](/en/articles/magiconline/2018/12-14-state-of-magic-o
 
 The time has finally come—Vintage Cube is back! It's nothing like any other cube out there, and it's overflowing with iconic cards from *Magic*'s entire 25-year history. Draft the super-deck of your dreams starting tomorrow, December 19.
 
-This time around, you'll have through January 17 to try it out. See the full card list and the most recent changes [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+This time around, you'll have through January 17 to try it out. See the full card list and the most recent changes [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 

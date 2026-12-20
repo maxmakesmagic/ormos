@@ -111,13 +111,13 @@ The following upcoming events will take Season 2 QPs:
 
 ## MOCS Showcase Last Chance Events
 
-If you haven't earned an invite for the Format Showcase Qualifier of your choice, your final attempts to make it in will take place through Wednesday in the MOCS Showcase Last Chance Events. Players who finish with 5 wins will earn an Entry Token for the Showcase Qualifier in that format. See the schedule grid above for times and formats, and visit the [Premier Play info page](/en/articles/uncategorised/undated/mtgo-premier-play-2020#slce) for more details.
+If you haven't earned an invite for the Format Showcase Qualifier of your choice, your final attempts to make it in will take place through Wednesday in the MOCS Showcase Last Chance Events. Players who finish with 5 wins will earn an Entry Token for the Showcase Qualifier in that format. See the schedule grid above for times and formats, and visit the [Premier Play info page](/en/articles/magiconline/undated/mtgo-premier-play-2020#slce) for more details.
 
 * * *
 
 ## MOCS Season 3 Starts Wednesday
 
-Once Season 2's Qualifier Points expire on Wednesday morning Pacific time, all events and Leagues with QP prizes will provide Season 3 versions. Be sure to review the Season 3 Event Calendar at the bottom of the [MTGO Premier Play info page](/en/articles/uncategorised/undated/mtgo-premier-play-2020#season3) to see when you can use them.
+Once Season 2's Qualifier Points expire on Wednesday morning Pacific time, all events and Leagues with QP prizes will provide Season 3 versions. Be sure to review the Season 3 Event Calendar at the bottom of the [MTGO Premier Play info page](/en/articles/magiconline/undated/mtgo-premier-play-2020#season3) to see when you can use them.
 
 Expired Season 2 QPs will be removed from accounts during the next downtime on August 26.
 
@@ -131,7 +131,7 @@ Showcase Qualifiers are scheduled as follows:
 
 <table><thead><tr><th><strong>DATE</strong></th>&#10;			<th><strong>TIME</strong></th>&#10;			<th><strong>EVENT</strong></th>&#10;			<th><strong>FORMAT</strong></th>&#10;			<th><strong>INVITATION</strong></th>&#10;		</tr></thead><tbody><tr><td>Saturday, August 15, 2020</td>&#10;			<td>6:00 a.m.</td>&#10;			<td>Standard Showcase Qualifier</td>&#10;			<td>Standard</td>&#10;			<td>Season 2 Showcase</td>&#10;		</tr><tr><td>Sunday, August 16, 2020</td>&#10;			<td>6:00 a.m.</td>&#10;			<td>Pioneer Showcase Qualifier</td>&#10;			<td>Pioneer</td>&#10;			<td>Season 2 Showcase</td>&#10;		</tr><tr><td>Saturday, August 22, 2020</td>&#10;			<td>10:00 a.m.</td>&#10;			<td>Vintage Showcase Qualifier</td>&#10;			<td>Vintage</td>&#10;			<td>Season 2 Showcase</td>&#10;		</tr><tr><td>Sunday, August 23, 2020</td>&#10;			<td>9:00 a.m.</td>&#10;			<td>Limited Showcase Qualifier</td>&#10;			<td>2XM Sealed</td>&#10;			<td>Season 2 Showcase</td>&#10;		</tr><tr><td>Saturday, August 29, 2020</td>&#10;			<td>8:00 a.m.</td>&#10;			<td>Modern Showcase Qualifier</td>&#10;			<td>Modern</td>&#10;			<td>Season 2 Showcase</td>&#10;		</tr><tr><td>Sunday, August 30, 2020</td>&#10;			<td>8:00 a.m.</td>&#10;			<td>Legacy Showcase Qualifier</td>&#10;			<td>Legacy</td>&#10;			<td>Season 2 Showcase</td>&#10;		</tr></tbody></table>
 
-Learn more about Showcase Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#shq).
+Learn more about Showcase Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#shq).
 
 * * *
 
@@ -208,7 +208,7 @@ What are those sets, you ask? Here they are:
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

@@ -179,7 +179,7 @@ If a user owns no *Tempest Remastered*, the *Tempest Remastered* filter cannot b
 
 Attention all Pro Tour hopefuls, there's a double Pro Tour Qualifier (PTQ) weekend coming up! Standard Pro Tour Qualifier Preliminaries and the *Dragons of Tarkir/Fate Reforged* Sealed Qualifier Preliminaries begin tomorrow, May 20, and run through the day preceding each Finals Event.
 
-Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2).
+Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2).
 
 [Top](#top)
 
@@ -205,13 +205,13 @@ There will be an extended downtime on Wednesday, May 27, for *Magic Online*. Eve
 
 # Upcoming Events
 
-**May 20-May 22**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule)
+**May 20-May 22**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule)
 
-**May 23**—[Standard Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule) 9:00 a.m. Pacific (16:00 UTC)
+**May 23**—[Standard Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule) 9:00 a.m. Pacific (16:00 UTC)
 
-**May 20-May 23**—[*Dragons of Tarkir/Fate Reforged* Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule)
+**May 20-May 23**—[*Dragons of Tarkir/Fate Reforged* Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule)
 
-**May 24**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**May 24**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
 **May 6-May 27**—[*Tempest Remastered* Events](/en/articles/magiconline/2015/04-27-tempest-remastered-event-schedule)
 

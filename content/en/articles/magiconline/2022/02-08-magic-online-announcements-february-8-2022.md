@@ -75,7 +75,7 @@ Check in weekly for the latest updates!
 
 [**Magic Online Event Schedule**](https://web.archive.org/web/20220208000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Information**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Information**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [*Black Is Magic* Celebration](#bim)
 
@@ -161,7 +161,7 @@ You can find out all the details on [Innistrad: Double Feature here](/en/article
 
 On Saturday, February 12, there will be a Pioneer Qualifier with a start time of 7 a.m. PT (15:00 UTC). The event costs 40 Season 1 QPs, and the winner will earn an invitation to the New Capenna Championship event on *MTG Arena*.
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
@@ -169,7 +169,7 @@ Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo
 
 On Sunday, February 13, there will be a Modern Qualifier with a start time of 7 a.m. PT (15:00 UTC). The event costs 40 Season 1 QPs, and the winner will earn an invitation to the New Capenna Championship event on *MTG Arena*.
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
@@ -181,7 +181,7 @@ Limited Preliminaries will continue to feature the *Modern Horizons 2* format un
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place.
 

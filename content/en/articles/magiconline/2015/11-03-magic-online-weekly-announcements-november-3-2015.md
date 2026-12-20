@@ -193,7 +193,7 @@ Learn more about the *Magic Online* Championship Series [here](https://web.archi
 
 Qualified for a Regional Pro Tour Qualifier but aren't able to make the trek to the closest event? Now, you can participate in a Regional Pro Tour Qualifier on *Magic Online*!
 
-Learn more about *Magic Online* Regional Pro Tour Qualifiers [here](/en/articles/uncategorised/undated/magic-online-regional-ptqs).
+Learn more about *Magic Online* Regional Pro Tour Qualifiers [here](/en/articles/magiconline/undated/magic-online-regional-ptqs).
 
 [Top](#top)
 
@@ -298,19 +298,19 @@ Check out the [Redemption page](https://web.archive.org/web/20151103000000/http:
 
 **November 8**—[*Battle for Zendikar* Limited Championship Finals](/en/articles/magiconline/2015/10-26-battle-for-zendikar-championship-events#ltdfinals) 7:00 a.m. Pacific (15:00 UTC)
 
-**November 11–14**—[*Battle for Zendikar* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
+**November 11–14**—[*Battle for Zendikar* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
 
 **November 14**—[*Battle for Zendikar* Standard Championship Finals](/en/articles/magiconline/2015/10-26-battle-for-zendikar-championship-events#strdfinals) 9:00 a.m. Pacific (17:00 UTC)
 
-**November 15**—[*Battle for Zendikar* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 7:00 a.m. Pacific (15:00 UTC)
+**November 15**—[*Battle for Zendikar* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 7:00 a.m. Pacific (15:00 UTC)
 
-**November 18–20**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
+**November 18–20**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
 
-**November 21**—[Standard Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 9:00 a.m. Pacific (17:00 UTC)
+**November 21**—[Standard Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 9:00 a.m. Pacific (17:00 UTC)
 
-**November 18–21**—[*Battle for Zendikar* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
+**November 18–21**—[*Battle for Zendikar* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
 
-**November 21**—[*Battle for Zendikar* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 7:00 a.m. Pacific (15:00 UTC)
+**November 21**—[*Battle for Zendikar* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 7:00 a.m. Pacific (15:00 UTC)
 
 **November 28**—[Power Nine Challenge](/en/articles/magiconline/2015/10-19-october-2015-event-changes#powerninechallenge) 11:00 a.m. Pacific (19:00 UTC)
 

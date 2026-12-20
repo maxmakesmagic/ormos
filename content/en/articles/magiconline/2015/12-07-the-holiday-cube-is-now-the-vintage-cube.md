@@ -65,7 +65,7 @@ render_recovery: []
 
 *Adam Prosak is a designer in* Magic *R&D and has worked on tons of cool* Magic *products, like the* Legendary Cube *that was recently introduced to* Magic Online*. Today, Adam is going to walk players through the changes they can expect in the Vintage Cube's latest run.*
 
-*[Check out the updated Vintage Cube list.](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist)*
+*[Check out the updated Vintage Cube list.](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist)*
 
 *Vintage Cube events run from December 16, after the downtime, until the January 6 downtime! Check out the full event details [below](#events).*
 

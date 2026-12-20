@@ -82,7 +82,7 @@ Thank you for playing, and happy holidays from *Magic Online*!
 
 Your Last Chance Qualifiers to get a shot at the *Magic Online* Championship and an invite to Pro Tour *Dragons of Tarkir* are coming up soon! The final Last Chance Qualifier runs on Saturday, December 27, at 9:00 a.m. and will be Holiday Cube Sealed.
 
-Check out the 2014 *Magic Online* Championship Series [page](/en/articles/uncategorised/undated/magic-online-championship-series-2) for more details.
+Check out the 2014 *Magic Online* Championship Series [page](/en/articles/magiconline/undated/magic-online-championship-series-2) for more details.
 
 * * *
 
@@ -129,19 +129,19 @@ Please plan ahead!
 
 **December 22-January 5**—[Holiday Cube Queues](/en/articles/magiconline/2014/11-12-magic-online-holiday-festival#swissholidaycube) and [Urza Block Flashback Drafts](/en/articles/magiconline/2014/11-12-magic-online-holiday-festival#flashbackswiss)
 
-**December 24-December 27**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers)
+**December 24-December 27**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers)
 
-**December 27**—[Last Chance Qualifier #2](/en/articles/uncategorised/undated/magic-online-championship-series-2#2014schedule) 9:00 a.m. Pacific (17:00 UTC)
+**December 27**—[Last Chance Qualifier #2](/en/articles/magiconline/undated/magic-online-championship-series-2#2014schedule) 9:00 a.m. Pacific (17:00 UTC)
 
-**December 28**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers) 7:00 a.m. Pacific (15:00 UTC)
+**December 28**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers) 7:00 a.m. Pacific (15:00 UTC)
 
-**December 31-January 2**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule)
+**December 31-January 2**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
-**December 31-January 3**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule)
+**December 31-January 3**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
-**January 3**—[Standard Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 9:00 a.m. Pacific (17:00 UTC)
+**January 3**—[Standard Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 9:00 a.m. Pacific (17:00 UTC)
 
-**January 4**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
+**January 4**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
 
 **January 5-January 13**—[*Modern Masters* 8-4 and Swiss Draft Queues](/en/articles/magiconline/2014/11-12-magic-online-holiday-festival#mma) 
 

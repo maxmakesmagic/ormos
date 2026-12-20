@@ -71,7 +71,7 @@ Featuring cool foil promo cards, a video contest, a *Duels of the Planeswalkers*
 
 ### Magic Tournament Highlights
 
-*   [**Magic Online** Live Series](/en/articles/uncategorised/2009/04-02-2009-magic-online-live-series) event with $5000 in prizes
+*   [**Magic Online** Live Series](/en/articles/magiconline/2009/04-02-2009-magic-online-live-series) event with $5000 in prizes
 *   Intro Pack League
 *   Standard tournaments with a **Magic**-skinned Xbox 360 as first prize
 *   ***Magic** 2010* Two-Headed Giant Sealed Deck tournament with *From the Vault: Exiled* as first prize (one per player)

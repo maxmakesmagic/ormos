@@ -135,7 +135,7 @@ Additionally, Vintage Masters, the other finalist, performed so well that we wil
 
 ## Next Spotlight Cube: *Grixis Cube*
 
-We know a lot of you really enjoyed the last Spotlight Cube. The next one, launching a week from tomorrow, is a doozy, too. Ryan Overturf ([@RyanOverdrive](https://twitter.com/RyanOverdrive) on Twitter) has a real treat for us: the *Grixis Cube*. Starting August 28, you can pretend that green and white don't exist and draft a Cube with deep archetypes and deeper dives into the three (and a half) supported colors! Click [here](/en/articles/uncategorised/2019/08-13-cube-spotlight-series-grixis-cube) for a full design article talking about the Cube and the details of its awesomeness.
+We know a lot of you really enjoyed the last Spotlight Cube. The next one, launching a week from tomorrow, is a doozy, too. Ryan Overturf ([@RyanOverdrive](https://twitter.com/RyanOverdrive) on Twitter) has a real treat for us: the *Grixis Cube*. Starting August 28, you can pretend that green and white don't exist and draft a Cube with deep archetypes and deeper dives into the three (and a half) supported colors! Click [here](/en/articles/magiconline/2019/08-13-cube-spotlight-series-grixis-cube) for a full design article talking about the Cube and the details of its awesomeness.
 
 * * *
 

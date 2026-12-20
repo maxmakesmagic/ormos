@@ -109,25 +109,25 @@ Read more about this season's Alternative Play events [here](/en/articles/magico
 
 ## Limited PTQ Saturday
 
-On Saturday, March 7, there will be a Limited PTQ at 7 a.m. PT! The set will be *Theros Beyond Death*, and the event will cost 1 Red Limited PTQ Token. You can also join with 40 [MOCS Qualifier Points](/en/articles/uncategorised/undated/mtgo-premier-play-2020). The winner qualifies for their choice of events in Series 2 of the [2020 Players Tour](https://magic.gg/players-tour) in May.
+On Saturday, March 7, there will be a Limited PTQ at 7 a.m. PT! The set will be *Theros Beyond Death*, and the event will cost 1 Red Limited PTQ Token. You can also join with 40 [MOCS Qualifier Points](/en/articles/magiconline/undated/mtgo-premier-play-2020). The winner qualifies for their choice of events in Series 2 of the [2020 Players Tour](https://magic.gg/players-tour) in May.
 
-Learn more about Players Tour Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#ptq).
+Learn more about Players Tour Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#ptq).
 
 * * *
 
 ## Modern PTQ Sunday
 
-On Sunday, March 8, there will be a Modern PTQ at 9 a.m. PT! The entry fee is 1 Red PTQ Finals Token or 40 [MOCS Qualifier Points](/en/articles/uncategorised/undated/mtgo-premier-play-2020). The winner qualifies for their choice of events in Series 2 of the [2020 Players Tour](https://magic.gg/players-tour) in May.
+On Sunday, March 8, there will be a Modern PTQ at 9 a.m. PT! The entry fee is 1 Red PTQ Finals Token or 40 [MOCS Qualifier Points](/en/articles/magiconline/undated/mtgo-premier-play-2020). The winner qualifies for their choice of events in Series 2 of the [2020 Players Tour](https://magic.gg/players-tour) in May.
 
 **Note**: North American clocks move forward on Sunday, March 8, so the event will begin at 16:00 UTC.
 
-Learn more about Players Tour Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#ptq).
+Learn more about Players Tour Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#ptq).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 The *Magic Online* Format Challenges continue every weekend for Standard, Pioneer, Modern, Vintage, Legacy, and Pauper formats except when replaced by Showcase Challenges during scheduled Showcase Challenge dates. *NOTE: The Vintage Challenge happens every weekend regardless of scheduled Showcase Challenges.*
 

@@ -200,7 +200,7 @@ Each of them won $20,000 and an invitation to the *Strixhaven* Championship—we
 
 We've got a three-week run of this classic experience from March 3 until March 24. March is a little unusual for this cube, but . . . well, we live in unusual times. Life's too short not to have a little more *Vintage Cube*.
 
-For a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+For a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 
@@ -208,7 +208,7 @@ For a full list of the latest changes to *Vintage Cube*, click [here](/en/articl
 
 On Saturday, March 19, there will be a *Kaldheim* Sealed Qualifier with a special start time of 2 p.m. PT (UTC-7). The event costs 40 QPs, and the winner will earn an invitation to the *Strixhaven* Split Championship event on *MTG Arena*.
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#ptq).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#ptq).
 
 * * *
 
@@ -216,7 +216,7 @@ Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo
 
 On Saturday, March 20, there will be a Legacy Super Qualifier with a start time of 7 a.m. PT (UTC-7). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the *Strixhaven* Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#sq).
 
 * * *
 
@@ -224,7 +224,7 @@ Learn more about Super Qualifier events [here](/en/articles/uncategorised/undate
 
 On Sunday, March 21, there will be a Modern Super Qualifier with a start time of 7 a.m. PT (UTC-7). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the *Strixhaven* Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#sq).
 
 * * *
 
@@ -240,7 +240,7 @@ For *Kaldheim* season's alternative play, we have quite the variety for you. Ple
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2021).
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

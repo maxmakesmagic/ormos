@@ -114,7 +114,7 @@ So, you've scoured the previews and are ready to test your mettle against the be
 
 That's right! *Vintage Cube* is returning, and it's nothing like any other cube out there. It's simply overflowing with iconic cards from *Magic*'s almost 27-year history, and you can draft the super-deck of your dreams when it arrives tomorrow, July 1, and runs for nearly the whole month, ending July 29.
 
-You can view the change list below or, for a full card list, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+You can view the change list below or, for a full card list, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 **Change List**
 
@@ -124,7 +124,7 @@ You can view the change list below or, for a full card list, click [here](/en/ar
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

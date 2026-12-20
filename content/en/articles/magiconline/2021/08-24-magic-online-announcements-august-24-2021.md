@@ -133,19 +133,19 @@ In case you missed it, be sure to check out all the *Magic Online* release info 
 
 The penultimate events of each season, Showcase Opens allow anyone to try their hand at earning an invitation to the Showcase. Players don't need to earn points or another qualification to enter, and because these events are Sealed, players don't even need a deck. The winner of each Open will get an invitation to the Season 2 Showcase, and both the winner and runner-up earn invitations to the upcoming Set Championship on *MTG Arena*. Entry options include 40 Event Tickets or 400 Play Points, and events consist of Swiss pairings followed by a single-elimination Top 8 draft.
 
-These events are also the last chance to earn enough [Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points) points to grab one of two At-Large invites to the *Magic Online* Champions Showcase.
+These events are also the last chance to earn enough [Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points) points to grab one of two At-Large invites to the *Magic Online* Champions Showcase.
 
 Showcase Opens are scheduled as follows:
 
 <table><thead><tr><th><strong>DATE</strong></th>&#10;			<th><strong>TIME</strong></th>&#10;			<th><strong>FORMAT</strong></th>&#10;			<th><strong>INVITATION</strong></th>&#10;		</tr></thead><tbody><tr><td>Saturday, August 28, 2021</td>&#10;			<td>7:00 a.m.</td>&#10;			<td>MH2 Sealed</td>&#10;			<td>Season 2 Showcase &amp; Set Championship</td>&#10;		</tr><tr><td>Sunday, August 29, 2021</td>&#10;			<td>7:00 a.m.</td>&#10;			<td>MH2 Sealed</td>&#10;			<td>Season 2 Showcase &amp; Set Championship</td>&#10;		</tr></tbody></table>
 
-Learn more about Showcase Open events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#so).
+Learn more about Showcase Open events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#so).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper and Standard Challenges are never pre-empted.*
 

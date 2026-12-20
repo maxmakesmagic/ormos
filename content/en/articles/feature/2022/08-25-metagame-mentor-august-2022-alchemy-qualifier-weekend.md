@@ -485,4 +485,4 @@ Due to the loss of staples and the influx of powerful new cards, competitive met
 
 Until then, the biggest tournament this weekend is the [NRG Series $20k Showdown](https://mtgmelee.com/Tournament/View/9609) in St. Louis, MO, USA. Live coverage of this Legacy/Modern/Pioneer team event will be broadcast at [twitch.tv/NRGSeries](http://www.twitch.tv/NRGSeries).
 
-I'll be back next Thursday with an explanation of [the *Magic Online* path to the Pro Tour](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program), along with a metagame breakdown of at least one *Magic Online* Constructed format!
+I'll be back next Thursday with an explanation of [the *Magic Online* path to the Pro Tour](/en/articles/magiconline/undated/2022-magic-online-premier-play-program), along with a metagame breakdown of at least one *Magic Online* Constructed format!

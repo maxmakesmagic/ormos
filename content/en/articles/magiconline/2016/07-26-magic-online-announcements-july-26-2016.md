@@ -90,7 +90,7 @@ Check in weekly for the latest updates!
 
 ![](http://media.wizards.com/2016/images/daily/en_AHg3NcDQsi.png)
 
-Get the full event details and a crash course on *Magic Online* Prereleases [here](/en/articles/uncategorised/2016/07-25-eldritch-moon-digital-prerelease).
+Get the full event details and a crash course on *Magic Online* Prereleases [here](/en/articles/magiconline/2016/07-25-eldritch-moon-digital-prerelease).
 
 [Top](#top)
 
@@ -129,7 +129,7 @@ Get the full event details and a crash course on *Magic Online* Prereleases [her
 
 **Play the *Vintage Cube* until July 29**
 
-A freshly tuned *Vintage Cube* is available on *Magic Online* until July 29! Learn about the latest Cube changes in Game Designer Adam Prosak's latest [article](/en/articles/uncategorised/2016/06-22-vintage-cube-update) and get the full Cube cardlist [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist)
+A freshly tuned *Vintage Cube* is available on *Magic Online* until July 29! Learn about the latest Cube changes in Game Designer Adam Prosak's latest [article](/en/articles/magiconline/2016/06-22-vintage-cube-update) and get the full Cube cardlist [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist)
 
 [Top](#top)
 
@@ -147,7 +147,7 @@ Play in the upcoming [Power Nine Challenge](https://web.archive.org/web/20160726
 
 **No Premier Play This Weekend**
 
-There aren't any Premier Play Events scheduled this weekend due to Prerelease! Try out an [*Eldritch Moon* Prerelease](/en/articles/uncategorised/2016/07-25-eldritch-moon-digital-prerelease) this weekend then stop by the [Pro Tour Qualifier](https://web.archive.org/web/20160726000000/http://magic.wizards.com/en/content/magic-online-pro-tour-qualifiers-pro-tour-shadows-over-innistrad) and [*Magic Online* Championship Series](https://web.archive.org/web/20160726000000/http://magic.wizards.com/en/content/2016-magic-online-championship-series) pages for a schedule of events on the horizon.
+There aren't any Premier Play Events scheduled this weekend due to Prerelease! Try out an [*Eldritch Moon* Prerelease](/en/articles/magiconline/2016/07-25-eldritch-moon-digital-prerelease) this weekend then stop by the [Pro Tour Qualifier](https://web.archive.org/web/20160726000000/http://magic.wizards.com/en/content/magic-online-pro-tour-qualifiers-pro-tour-shadows-over-innistrad) and [*Magic Online* Championship Series](https://web.archive.org/web/20160726000000/http://magic.wizards.com/en/content/2016-magic-online-championship-series) pages for a schedule of events on the horizon.
 
 [Top](#top)
 

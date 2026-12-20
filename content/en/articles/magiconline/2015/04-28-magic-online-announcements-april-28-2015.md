@@ -196,7 +196,7 @@ Earning 15 Qualifier Points (QPs) will earn you a copy of this season's MOCS pro
 
 Attention all Pro Tour hopefuls, there's a double Pro Tour Qualifier (PTQ) weekend coming up! Modern Pro Tour Qualifier Preliminaries and the *Dragons of Tarkir/Fate Reforged* Sealed Qualifier Preliminaries begin tomorrow, April 29, and run through the day preceding each Finals Event.
 
-Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2).
+Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2).
 
 * * *
 
@@ -210,13 +210,13 @@ Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/art
 
 # Upcoming Events
 
-**April 29-May 1**—[Modern Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule)
+**April 29-May 1**—[Modern Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule)
 
-**May 2**—[Modern Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule) 9:00 a.m. Pacific (16:00 UTC)
+**May 2**—[Modern Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule) 9:00 a.m. Pacific (16:00 UTC)
 
-**April 29-May 2**—[*Dragons of Tarkir/Fate Reforged* Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule)
+**April 29-May 2**—[*Dragons of Tarkir/Fate Reforged* Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule)
 
-**May 3**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**May 3**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
 **May 6-May 8**—[Season 5 *Magic Online* Championship Series Preliminaries](https://web.archive.org/web/20150428000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 
 

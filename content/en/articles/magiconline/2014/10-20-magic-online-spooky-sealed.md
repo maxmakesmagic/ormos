@@ -53,7 +53,7 @@ archive_source:
   sha256: 8861ac83f1992f322add01d754cd5840f20bae32836ecf5e7ca2ff5d98c77484
 render_recovery: []
 ---
-It's October, which means Halloween has come to *Magic Online*! I'm sure you've noticed the steady creep of terrifying additions we've made over the past month. For instance, did you catch all of the graveyard updates that Chris Kiritz talked about in his *Magic Online* update [article](/en/articles/magiconline/2014/10-06-magic-online-update-delve-deeper) a few weeks back? Speaking of graveyards, tip-toe past the tombstones towards the [MOCS](/en/articles/uncategorised/undated/magic-online-championship-series-2#2014schedule) page and gaze upon this month's promo while you're at it.
+It's October, which means Halloween has come to *Magic Online*! I'm sure you've noticed the steady creep of terrifying additions we've made over the past month. For instance, did you catch all of the graveyard updates that Chris Kiritz talked about in his *Magic Online* update [article](/en/articles/magiconline/2014/10-06-magic-online-update-delve-deeper) a few weeks back? Speaking of graveyards, tip-toe past the tombstones towards the [MOCS](/en/articles/magiconline/undated/magic-online-championship-series-2#2014schedule) page and gaze upon this month's promo while you're at it.
 
 ![](http://www.wizards.com/mtg/images/digital/magiconline/card_promo_entomb.png)
 

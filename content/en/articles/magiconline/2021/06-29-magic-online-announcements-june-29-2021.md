@@ -103,7 +103,7 @@ If you missed it over the weekend, the 2021 *Magic Online* Champions Showcase fo
 
 You can [rewatch all the *Modern Horizons 2* Draft and Modern Constructed action now](https://www.twitch.tv/videos/1068398627), plus [see every players' draft and Modern decklist](https://magic.gg/events/2021-magic-online-champions-showcase-season-1).
 
-Interested in battling for prizes and prestige? There's time to qualify for the Season 2 Champions Showcase taking place this October. Learn about [this year's Premier Play on *Magic Online*](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started qualifying today.
+Interested in battling for prizes and prestige? There's time to qualify for the Season 2 Champions Showcase taking place this October. Learn about [this year's Premier Play on *Magic Online*](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started qualifying today.
 
 * * *
 
@@ -165,7 +165,7 @@ Again, cards from the set are now legal in all formats and this set is non-redee
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. Learn more about [Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. Learn more about [Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021).
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper and Standard Challenges are never pre-empted.*
 

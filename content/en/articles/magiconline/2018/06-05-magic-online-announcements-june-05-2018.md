@@ -91,7 +91,7 @@ Check in weekly for the latest updates!
 
 Prepare for some badass interplanar chaos! Battle of the Planes is returning to *Magic Online*. Choose a plane, make a Sealed deck from booster packs of various sets that took place on that plane, and battle against decks built from different planes. It's unlike any other Limited format you can find, and even we don't know all the wild interactions that might come up.
 
-Battle of the Planes runs June 6 through 13. For more information, check out Lee Sharpe's article [here](/en/articles/uncategorised/2018/05-30-battle-of-the-planes-returns).
+Battle of the Planes runs June 6 through 13. For more information, check out Lee Sharpe's article [here](/en/articles/magiconline/2018/05-30-battle-of-the-planes-returns).
 
 ## *Battlebond* Is Coming to MTGO
 

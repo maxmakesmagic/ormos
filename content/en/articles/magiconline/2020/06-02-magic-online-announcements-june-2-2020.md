@@ -91,7 +91,7 @@ Check in weekly for the latest updates!
 
 As part of our initiatives to give you [more ways to play at home](/en/articles/feature/2021/07-13-midweek-magic-a-new-take-on-fnm-at-home-on-mtg-arena), we wanted to provide options for you to play at the highest levels for competitive stakes. Therefore, in light of the [changes to the tabletop Players Tour Qualifiers announced earlier](https://magic.gg/news/changes-to-qualifiers-for-players-tour-series-2-events-and-schedule), we're adding a new series of qualifiers to [*Magic Online*](https://web.archive.org/web/20200602000000/https://magic.wizards.com/en/content/what-magic-online-magic-online-products-game-info) to provide additional ways for players to compete and qualify for upcoming Players Tour events: *Magic Online* Super Qualifiers. This is the final week of Super Qualifiers feeding into the [Players Tour events on *MTG Arena* in mid-June](https://magic.gg/news/whats-next-for-the-magic-esports-2020-partial-season).
 
-Get event info [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#sq), read more about MTGO Super Qualifiers [here](https://magic.gg/news/announcing-magic-online-super-qualifiers), or check out the schedule below:
+Get event info [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#sq), read more about MTGO Super Qualifiers [here](https://magic.gg/news/announcing-magic-online-super-qualifiers), or check out the schedule below:
 
 **Note**: The companion mechanic update is launching on *Magic Online* the morning of Wednesday, June 3. To prevent this change from occurring in the middle of a major event, we're are moving the Pioneer Super Qualifier from 6 a.m. PT Wednesday, June 3, to 6 a.m. PT on Saturday, June 6. We appreciate your understanding.
 
@@ -115,13 +115,13 @@ Players looking to prove their mettle against the best players in *Magic Online*
 
 First up on Saturday, June 6, we have the Standard (6 a.m. PT), Modern (8 a.m. PT), and Vintage (10 a.m. PT) Showcase Challenges. Then on Sunday, June 7, we finish off with the Pioneer (6 a.m. PT), Legacy (8 a.m. PT), and *Ikoria: Lair of Behemoths* Sealed (9 a.m. PT) Showcase Challenges. Each of these events requires 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in August.
 
-Learn more about Showcase Challenges events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#schallenges).
+Learn more about Showcase Challenges events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#schallenges).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

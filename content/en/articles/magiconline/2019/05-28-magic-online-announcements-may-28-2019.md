@@ -111,7 +111,7 @@ You can find more information about the new Play Lobby [here](/en/articles/magic
 
 That's right! Vintage Cube is almost back, and it's nothing like any other cube out there. It's simply overflowing with iconic cards from *Magic*'s entire 25-year history, and you can draft the super-deck of your dreams now until June 6.
 
-To see the full card list and most recent changes, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+To see the full card list and most recent changes, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 

@@ -60,7 +60,7 @@ With a plethora of cool foil promo cards, a video contest, limited advanced sale
 
 ### Magic Tournament Highlights
 
-*   [**Magic Online** Live](/en/articles/uncategorised/2009/04-02-2009-magic-online-live-series) event leading to **Worlds** in Rome
+*   [**Magic Online** Live](/en/articles/magiconline/2009/04-02-2009-magic-online-live-series) event leading to **Worlds** in Rome
 *   [Vintage Championship](/en/articles/event-coverage/2011/06-02-2012-vintage-championship-event-information): Friday, 11 a.m.
 *   [Legacy Championship](/en/articles/event-coverage/2011/06-02-2012-legacy-championship-event-information): Saturday, 10 a.m.
 *   *Shards of Alara* Block Championship: Thursday, 5 p.m.

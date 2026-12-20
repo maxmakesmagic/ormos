@@ -158,7 +158,7 @@ Autumn Burchett's *Bant Cube* runs for a week starting tomorrow, August 4, throu
 
 ## Season 3 Premier Play Updates – MOCS Dates
 
-The *Magic Online* [Event Calendar](https://web.archive.org/web/20210803000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info) and [Premier Play page](/en/articles/uncategorised/undated/mtgo-premier-play-2021) have been updated with Season 3 event and format info for tournaments feeding the MOCS Season 3 Showcase. (Qualifiers and Super Qualifiers were added last week.) Be sure to check out the changes on those pages as well as the newly added events below:
+The *Magic Online* [Event Calendar](https://web.archive.org/web/20210803000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info) and [Premier Play page](/en/articles/magiconline/undated/mtgo-premier-play-2021) have been updated with Season 3 event and format info for tournaments feeding the MOCS Season 3 Showcase. (Qualifiers and Super Qualifiers were added last week.) Be sure to check out the changes on those pages as well as the newly added events below:
 
 <table><thead><tr><th>DATE</th>&#10;			<th>TIME</th>&#10;			<th>EVENT</th>&#10;			<th>FORMAT</th>&#10;			<th>INVITATION</th>&#10;		</tr></thead><tbody><tr><td>Saturday, September 18, 2021</td>&#10;			<td>8:00 a.m.</td>&#10;			<td>Pauper Showcase Challenge</td>&#10;			<td>Pauper</td>&#10;			<td>Pauper Showcase Qualifier</td>&#10;		</tr><tr><td>Sunday, September 19, 2021</td>&#10;			<td>8:00 a.m.</td>&#10;			<td>Legacy Showcase Challenge</td>&#10;			<td>Legacy</td>&#10;			<td>Legacy Showcase Qualifier</td>&#10;		</tr><tr><td>Saturday, September 25, 2021</td>&#10;			<td>8:00 a.m.</td>&#10;			<td>Modern Showcase Challenge</td>&#10;			<td>Modern</td>&#10;			<td>Modern Showcase Qualifier</td>&#10;		</tr><tr><td>Sunday, September 26, 2021</td>&#10;			<td>6:00 a.m.</td>&#10;			<td>Pioneer Showcase Challenge</td>&#10;			<td>Pioneer</td>&#10;			<td>Pioneer Showcase Qualifier</td>&#10;		</tr><tr><td>Saturday, November 6, 2021</td>&#10;			<td>8:00 a.m.</td>&#10;			<td>Pauper Showcase Challenge</td>&#10;			<td>Pauper</td>&#10;			<td>Pauper Showcase Qualifier</td>&#10;		</tr><tr><td>Sunday, November 7, 2021</td>&#10;			<td>8:00 a.m.*</td>&#10;			<td>Legacy Showcase Challenge</td>&#10;			<td>Legacy</td>&#10;			<td>Legacy Showcase Qualifier</td>&#10;		</tr><tr><td>Saturday, November 13, 2021</td>&#10;			<td>8:00 a.m.*</td>&#10;			<td>Modern Showcase Challenge</td>&#10;			<td>Modern</td>&#10;			<td>Modern Showcase Qualifier</td>&#10;		</tr><tr><td>Sunday, November 14, 2021</td>&#10;			<td>6:00 a.m.*</td>&#10;			<td>Pioneer Showcase Challenge</td>&#10;			<td>Pioneer</td>&#10;			<td>Pioneer Showcase Qualifier</td>&#10;		</tr><tr><td>Saturday, December 4, 2021</td>&#10;			<td>8:00 a.m.*</td>&#10;			<td>Pauper Showcase Challenge</td>&#10;			<td>Pauper</td>&#10;			<td>Pauper Showcase Qualifier</td>&#10;		</tr><tr><td>Sunday, December 5, 2021</td>&#10;			<td>8:00 a.m.*</td>&#10;			<td>Legacy Showcase Challenge</td>&#10;			<td>Legacy</td>&#10;			<td>Legacy Showcase Qualifier</td>&#10;		</tr><tr><td>Saturday, December 11, 2021</td>&#10;			<td>8:00 a.m.*</td>&#10;			<td>Modern Showcase Challenge</td>&#10;			<td>Modern</td>&#10;			<td>Modern Showcase Qualifier</td>&#10;		</tr><tr><td>Sunday, December 12, 2021</td>&#10;			<td>6:00 a.m.*</td>&#10;			<td>Pioneer Showcase Challenge</td>&#10;			<td>Pioneer</td>&#10;			<td>Pioneer Showcase Qualifier</td>&#10;		</tr><tr><td>Sun-Wed, December 12-15, 2021</td>&#10;			<td>see schedule</td>&#10;			<td>Showcase Last Chance Events</td>&#10;			<td>varies</td>&#10;			<td>Format's Showcase Qualifier</td>&#10;		</tr><tr><td>Saturday, December 18, 2021</td>&#10;			<td>8:00 a.m.*</td>&#10;			<td>Modern Showcase Qualifier</td>&#10;			<td>Modern</td>&#10;			<td>MOCS Showcase &amp; Upcoming Championship (<em>MTG Arena</em>)</td>&#10;		</tr><tr><td>Sunday, December 19, 2021</td>&#10;			<td>8:00 a.m.*</td>&#10;			<td>Legacy Showcase Qualifier</td>&#10;			<td>Legacy</td>&#10;			<td>MOCS Showcase &amp; Upcoming Championship (<em>MTG Arena</em>)</td>&#10;		</tr><tr><td>Sunday, December 26, 2021</td>&#10;			<td>10:00 a.m.*</td>&#10;			<td>Pauper Showcase Qualifier</td>&#10;			<td>Pauper</td>&#10;			<td>MOCS Showcase &amp; Upcoming Championship (<em>MTG Arena</em>)</td>&#10;		</tr><tr><td>Sunday, January 2, 2022</td>&#10;			<td>6:00 a.m.*</td>&#10;			<td>Pioneer Showcase Qualifier</td>&#10;			<td>Pioneer</td>&#10;			<td>MOCS Showcase &amp; Upcoming Championship (<em>MTG Arena</em>)</td>&#10;		</tr><tr><td>Saturday, January 8, 2022</td>&#10;			<td>7:00 a.m.*</td>&#10;			<td>MOCS Showcase Open</td>&#10;			<td>Sealed TBD</td>&#10;			<td>MOCS Showcase &amp; Upcoming Championship (<em>MTG Arena</em>)</td>&#10;		</tr><tr><td>Sunday, January 9, 2022</td>&#10;			<td>7:00 a.m.*</td>&#10;			<td>MOCS Showcase Open</td>&#10;			<td>Sealed TBD</td>&#10;			<td>MOCS Showcase &amp; Upcoming Championship (<em>MTG Arena</em>)</td>&#10;		</tr></tbody></table>
 
@@ -176,7 +176,7 @@ In case you missed it, be sure to check out all the *Magic Online* release info 
 
 The latest qualifying season for the *Magic Online* Champions Showcase wraps up next Wednesday, August 11 at 10 a.m. Pacific (17:00 UTC).
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#ptq).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#ptq).
 
 * * *
 
@@ -184,7 +184,7 @@ Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo
 
 On Friday, August 6, there will be a *Modern Horizons 2* Sealed Qualifier with a start time of 2 p.m. PT. The event costs 40 Season 2 QPs, and the winner will earn an invitation to the upcoming Set Championship event on *MTG Arena*.
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#ptq).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#ptq).
 
 * * *
 
@@ -194,7 +194,7 @@ Players looking to prove their mettle against the best players in *Magic Online*
 
 On Saturday, August 7, we have the Vintage Showcase Challenge at 10 a.m. PT, and on Sunday, August 8, we finish things off with the Legacy Showcase Challenge at 8 a.m. PT. Each of these events requires 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in August.
 
-Learn more about Showcase Challenge events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#schallenges).
+Learn more about Showcase Challenge events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#schallenges).
 
 * * *
 
@@ -206,13 +206,13 @@ These five-round events cost either 30 Event Tickets plus 40 Qualifier Points, o
 
 Note that Limited, Standard, and Pauper Preliminaries during this period will fire normally.
 
-Learn more about Last Chance events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#slce).
+Learn more about Last Chance events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#slce).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper and Standard Challenges are never pre-empted.*
 

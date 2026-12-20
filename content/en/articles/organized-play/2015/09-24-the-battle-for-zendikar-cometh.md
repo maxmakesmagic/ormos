@@ -72,7 +72,7 @@ With the *Magic Online* community denied its [Drown in Sorrow](https://web.archi
 
 [Full Coverage](https://web.archive.org/web/20150924000000/http://magic.wizards.com/en/content/2015-magic-community-cup)
 
-[*Battle for Zendikar* Draft Decklists](/en/articles/uncategorised/2015/09-20-community-cup-battle-for-zendikar-draft-decklists)
+[*Battle for Zendikar* Draft Decklists](/en/articles/magic-online-results/2015/09-20-community-cup-battle-for-zendikar-draft-decklists)
 
 [Community Cup At-a-Glance](/en/articles/magiconline/2015/09-21-2015-community-cup-at-a-glance)
 

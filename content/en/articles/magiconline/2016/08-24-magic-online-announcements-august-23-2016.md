@@ -115,7 +115,7 @@ We hope to see you in the Championship!
 
 It's 2016: The Year of Modern Flashbacks! If you want to build up a collection for Modern, these Flashback Drafts add everything you draft to you collection once the event is over. Even if Modern isn't your thing, you can enjoy a leisurely Draft through the planes of the past with rotating formats each week!
 
-Triple *Zendikar* Flashback Drafts run until the Wednesday, August 24 downtime and are followed up with a *Zendikar*-*Zendikar*-*Worldwake* Drafts. Get the full schedule [here](/en/articles/uncategorised/undated/magic-online-limited-events#YearOfModernFlashbacks) and mark your calendar for the formats you're most excited about!
+Triple *Zendikar* Flashback Drafts run until the Wednesday, August 24 downtime and are followed up with a *Zendikar*-*Zendikar*-*Worldwake* Drafts. Get the full schedule [here](/en/articles/magiconline/undated/magic-online-limited-events#YearOfModernFlashbacks) and mark your calendar for the formats you're most excited about!
 
 [Top](#top)
 
@@ -155,7 +155,7 @@ Learn more about *Magic Online* Pro Tour Qualifiers [here](https://web.archive.o
 
 A Standard Regional Pro Tour Qualifier (RPTQ) is coming up on August 27. Please note, these events are only open to players who have qualified through an in-store qualifier event.
 
-Learn more about *Magic Online* Regional Pro Tour Qualifiers [here](/en/articles/uncategorised/undated/magic-online-regional-ptqs).
+Learn more about *Magic Online* Regional Pro Tour Qualifiers [here](/en/articles/magiconline/undated/magic-online-regional-ptqs).
 
 [Top](#top)
 

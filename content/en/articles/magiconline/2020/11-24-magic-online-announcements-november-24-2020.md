@@ -127,7 +127,7 @@ The alternative play schedule that was announced in the *Zendikar Rising* set ar
 
 On Saturday, November 28, there will be a Pioneer Split Championship Qualifier at 7 a.m. PT! The entry fee is 40 MOCS Qualifier Points. The winner qualifies for the *Kaldheim* Split Championship on *MTG Arena*.
 
-Learn more about Split Championship Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#ptq).
+Learn more about Split Championship Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#ptq).
 
 * * *
 
@@ -135,13 +135,13 @@ Learn more about Split Championship Qualifier events [here](/en/articles/uncateg
 
 On Sunday, November 29, there will be a *Zendikar Rising* Sealed Split Championship Qualifier at 7 a.m. PT! The entry fee is 40 MOCS Qualifier Points. The winner qualifies for the *Kaldheim* Split Championship on *MTG Arena*.
 
-Learn more about Split Championship Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#ptq).
+Learn more about Split Championship Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#ptq).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

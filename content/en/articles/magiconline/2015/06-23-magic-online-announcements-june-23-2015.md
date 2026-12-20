@@ -158,7 +158,7 @@ Remember, we'll be posting each player's deck lists for the upcoming episode of 
 
 Attention all Pro Tour hopefuls, there's a double Pro Tour Qualifier (PTQ) weekend coming up! Standard Pro Tour Qualifier Preliminaries and the *Dragons of Tarkir-Fate Reforged* Sealed Pro Tour Qualifier Preliminaries begin tomorrow, June 24, and run through the day preceding each Finals Event.
 
-Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar).
+Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar).
 
 * * *
 
@@ -184,11 +184,11 @@ The Wizards Account System will be undergoing maintenance on Monday, June 22, fr
 
 **Now-July 8**—[*Modern Masters 2015 Edition* Events](/en/articles/magiconline/2015/05-04-modern-masters-2015-edition-event-schedule)
 
-**June 24-June 26**—[Modern Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
+**June 24-June 26**—[Modern Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
 
-**June 24-June 27**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
+**June 24-June 27**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
 
-**June 27**—[Modern Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 9:00 a.m. Pacific (16:00 UTC)
+**June 27**—[Modern Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 9:00 a.m. Pacific (16:00 UTC)
 
 **June 28**—[*Dragons of Tarkir* Limited Championship Finals](/en/articles/magiconline/2015/04-13-dragons-of-tarkir-championship-events#ltdfinals) 8:00 a.m. Pacific (15:00 UTC)
 

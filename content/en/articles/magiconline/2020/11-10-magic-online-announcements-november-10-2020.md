@@ -119,7 +119,7 @@ We have a ZNR redemption update, including adjusted timelines due to the late st
 
 That's right! *Vintage Cube* has returned, and it's unlike any other cube out there. Overflowing with iconic cards from *Magic*'s 27-year history, *Vintage Cube* ends November 19, plenty of time to draft the super-deck of your dreams!
 
-You can view the change list below or, for a full card list, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+You can view the change list below or, for a full card list, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 **Change List**
 
@@ -154,7 +154,7 @@ We've heard a significant amount of feedback on the previously announced alterna
 
 On Saturday, November 14, there will be a Pioneer Super Qualifier at a special start time of 3 a.m. PST (11:00 UTC)! The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the *Kaldheim* Split Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#sq).
 
 * * *
 
@@ -162,13 +162,13 @@ Learn more about Super Qualifier events [here](/en/articles/uncategorised/undate
 
 On Sunday, November 15, there will be a Modern Split Championship Qualifier at 7 a.m. PST (15:00 UTC)! The entry fee is 40 MOCS Qualifier Points. The winner qualifies for the *Kaldheim* Split Championship on *MTG Arena*.
 
-Learn more about Split Championship Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#ptq).
+Learn more about Split Championship Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#ptq).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

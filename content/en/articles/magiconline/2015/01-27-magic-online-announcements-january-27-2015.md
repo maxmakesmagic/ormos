@@ -124,7 +124,7 @@ To give players a sneak-peek at what's coming with *Fate Reforged*, *Magic Onlin
 
 Beginning January 30, booster prizes for all MOCS and PTQ Prelim and Final Events will award two-thirds *Khans of Tarkir* booster packs and one-third *Fate Reforged* booster pack.
 
-Learn more about the [MOCS](https://web.archive.org/web/20150127000000/http://magic.wizards.com/en/2015-magic-online-championship-series) and [PTQ](/en/articles/uncategorised/undated/pro-tour-qualifiers) programs.
+Learn more about the [MOCS](https://web.archive.org/web/20150127000000/http://magic.wizards.com/en/2015-magic-online-championship-series) and [PTQ](/en/articles/magiconline/undated/pro-tour-qualifiers) programs.
 
 * * *
 
@@ -190,11 +190,11 @@ Learn more about the [MOCS](https://web.archive.org/web/20150127000000/http://ma
 
 **January 14-January 28**—[Legacy Cube and *Odyssey* Flashback Draft Queues](/en/articles/magiconline/2015/01-05-resolve-to-legacy-cube) 
 
-**January 28-January 29**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 
+**January 28-January 29**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
-**January 30-January 31**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 
+**January 30-January 31**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
-**February 1**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
+**February 1**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
 
 **January 30-February 2**—[*Fate Reforged* Prerelease Events](/en/articles/magiconline/2014/01-12-fate-reforged-prerelease-and-release-events#prerelease) 
 

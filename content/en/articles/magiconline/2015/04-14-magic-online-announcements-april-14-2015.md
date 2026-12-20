@@ -215,7 +215,7 @@ You can also see the league's decklists [here](/en/articles/magiconline/2015/03-
 
 Attention all Pro Tour hopefuls, a Pro Tour Qualifier (PTQ) is approaching! The *Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries begin tomorrow, April 15, and run through Saturday, April 18. We hope to see you in the PTQ Finals on Sunday, April 19!
 
-Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2).
+Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2).
 
 * * *
 
@@ -235,20 +235,20 @@ Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/art
 
 **April 18**—[Season 4 *Magic Online* Championship Series Finals](https://web.archive.org/web/20150414000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 7:00 a.m. Pacific (14:00 UTC)
 
-**April 15-April 18**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule)
+**April 15-April 18**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule)
 
-**April 19**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**April 19**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
-**April 22-April 25**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule)
+**April 22-April 25**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule)
 
-**April 26**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**April 26**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
-**April 29-May 1**—[Modern Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule)
+**April 29-May 1**—[Modern Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule)
 
-**May 2**—[Modern Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule) 9:00 a.m. Pacific (16:00 UTC)
+**May 2**—[Modern Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule) 9:00 a.m. Pacific (16:00 UTC)
 
-**April 29-May 2**—[*Dragons of Tarkir/Fate Reforged* Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule)
+**April 29-May 2**—[*Dragons of Tarkir/Fate Reforged* Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule)
 
-**May 3**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**May 3**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
 **May 6-May 27**—*Tempest Remastered* Events

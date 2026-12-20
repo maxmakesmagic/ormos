@@ -105,7 +105,7 @@ Check in weekly for the latest updates!
 
 ## 2020 Premier Play on *Magic Online*
 
-For 2020, *Magic Online* is introducing a revamped Premier Play Program that incorporates both the Players Tour system and *Magic Online* Championship Series (MOCS) into a single program. For further rules info, check out the [MTGO Premier Play Program Rules](/en/articles/uncategorised/undated/mtgo-premier-play-2020). For everything you need to know about changes in 2020, check out [Chris's announcement article](/en/articles/magiconline/2019/12-05-introducing-the-new-magic-online-premier-play-program). Or, if you just want the gist, see below:
+For 2020, *Magic Online* is introducing a revamped Premier Play Program that incorporates both the Players Tour system and *Magic Online* Championship Series (MOCS) into a single program. For further rules info, check out the [MTGO Premier Play Program Rules](/en/articles/magiconline/undated/mtgo-premier-play-2020). For everything you need to know about changes in 2020, check out [Chris's announcement article](/en/articles/magiconline/2019/12-05-introducing-the-new-magic-online-premier-play-program). Or, if you just want the gist, see below:
 
 *   The *Magic Online* Championship Series and the Players Tour Qualifier system have been combined into a single, seasonal program.
 *   Seasons will be about seventeen weeks and will culminate in an in-person Champions Showcase with a prize pool of $70,000 and a Players Tour Finals invitation.
@@ -124,7 +124,7 @@ The *Vintage Cube* returns starting tomorrow and will run until January 16! *Mag
 
 *"As December rolls on,* Magic Online *players know what's coming:* Vintage Cube*. If you're unfamiliar,* Vintage Cube *is one of the most powerful cubes you can play, headlined by the Power Nine and other members of the Vintage reserved list. While considering how to update the Cube for this year's December iteration, I decided that this update wasn't going to attempt any major overhauls, just include some of the most powerful cards to be printed this year. Fortunately, there were quite a few!* War of the Spark *brought powerful new planeswalkers that have made a splash even in Vintage, and* Modern Horizons *and* Throne of Eldraine *were no slouches either. Still, the core of the Cube experience remains the same: there's [Tinker](https://web.archive.org/web/20191210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tinker)-fueled artifact decks, Storm combo, and blistering fast mono-red aggro to name a few. Happy cubing! Here's hoping you all get to open a [Black Lotus](https://web.archive.org/web/20191210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)!"*
 
-To see the full card list and most recent changes, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+To see the full card list and most recent changes, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 **Change List**
 
@@ -195,7 +195,7 @@ For more information about Pioneer, check out [Blake's announcement article](/en
 
 Congratulations to Teredier (Vintage) and Daryl\_Ayers (Legacy), the winners of last weekend's Format Playoffs!
 
-The field is now set for the Format Championships. A very special mention to those who have qualified—to view the list of invites so far, click [here](/en/articles/uncategorised/undated/mtgo-format-championship-invite-list).
+The field is now set for the Format Championships. A very special mention to those who have qualified—to view the list of invites so far, click [here](/en/articles/magic-online-results/undated/mtgo-format-championship-invite-list).
 
 Format Championship Dates:
 
@@ -211,7 +211,7 @@ Format Championship Dates:
 
 ## Limited PTQ Finals Friday
 
-On Friday, December 13, there will be a Limited PTQ Finals at 7 a.m. PT! The set will be *Throne of Eldraine*, and the event will cost 1 Limited PTQ Finals Token. You can also join with 40 of the new year's [MOCS Qualifier Points](/en/articles/uncategorised/undated/mtgo-premier-play-2020). The winner receives an invitation to their choice of the first set of Players Tour [regional events in February](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+On Friday, December 13, there will be a Limited PTQ Finals at 7 a.m. PT! The set will be *Throne of Eldraine*, and the event will cost 1 Limited PTQ Finals Token. You can also join with 40 of the new year's [MOCS Qualifier Points](/en/articles/magiconline/undated/mtgo-premier-play-2020). The winner receives an invitation to their choice of the first set of Players Tour [regional events in February](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 Learn more about Players Tour Qualifier events [here](https://web.archive.org/web/20191210000000/https://magic.wizards.com/en/content/magic-online-players-tour-qualifiers#limitedprelims).
 
@@ -237,7 +237,7 @@ Learn more about MOCS events [here](https://web.archive.org/web/20191210000000/h
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 The *Magic Online* Format Challenges continue every weekend for Standard, Pioneer, Modern, Vintage, Legacy, and Pauper formats except when replaced by Format Playoffs during scheduled Format Playoff dates.
 

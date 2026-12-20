@@ -108,7 +108,7 @@ Get the full event details and available decklists [here](/en/articles/magiconli
 
 **Upcoming MOCS Playoff Event on October 22**
 
-The final [Playoff Event](https://web.archive.org/web/20161012000000/http://magic.wizards.com/en/content/2016-magic-online-championship-series#PlayoffEvents) in the *Magic Online* Championship Series (MOCS) is on October 22! Big prizes, the chance to move up the [MOCS Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points), and invitations to the *Magic Online* Championship are all on the line in this event.
+The final [Playoff Event](https://web.archive.org/web/20161012000000/http://magic.wizards.com/en/content/2016-magic-online-championship-series#PlayoffEvents) in the *Magic Online* Championship Series (MOCS) is on October 22! Big prizes, the chance to move up the [MOCS Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points), and invitations to the *Magic Online* Championship are all on the line in this event.
 
 In addition to prizes and bragging rights, all players who play in the Playoff Event on October 22 will get a promo card. 
 

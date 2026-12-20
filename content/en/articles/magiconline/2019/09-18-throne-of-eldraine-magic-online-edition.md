@@ -413,7 +413,7 @@ Designed by our R&D Play Design team, the decks include the following possibilit
 *   Dimir Mill: Prevent your opponent from burning your face off by putting their entire library into their graveyard.
 *   Mono-White Blink: Start aggressive with low-cost creatures and then blink them for even more value . . . also, something, something face burning.
 
-Full decklists and play notes can be found [here](/en/articles/uncategorised/undated/mtgo-new-player#gauntlet).
+Full decklists and play notes can be found [here](/en/articles/magiconline/undated/mtgo-new-player#gauntlet).
 
 Each of these leagues will cost 3 New Player Points to enter. If you do well, you'll earn Play Points, but if you do not-so-well, you'll earn 1 of your New Player Points back. The full event structures can be found below.
 

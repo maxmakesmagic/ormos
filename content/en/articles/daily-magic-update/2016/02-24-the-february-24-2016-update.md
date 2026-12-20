@@ -121,7 +121,7 @@ This will definitely be our last update of the latest *Conspiracy* set. Well, p
 
 It's true! The long-awaited Sealed League format will be available to play on *Magic Online* in just one week!
 
-What's a Sealed League? Your best resource is [the article where we announced them](/en/articles/uncategorised/2016/02-24-the-waiting-is-the-hardest-part) (up today!), but let me sum it up for you. You start out with a normal Sealed pool (six packs). You can then build and play matches at your leisure. Jonesing for a pack-cracking rush but can't build right now? Sealed Leagues! Want to grind a million Sealed pools as quickly as possible? Sealed Leagues! Just finish your first match and notice your home is on fire. Sealed Leagues! Also, the fire department!
+What's a Sealed League? Your best resource is [the article where we announced them](/en/articles/magiconline/2016/02-24-the-waiting-is-the-hardest-part) (up today!), but let me sum it up for you. You start out with a normal Sealed pool (six packs). You can then build and play matches at your leisure. Jonesing for a pack-cracking rush but can't build right now? Sealed Leagues! Want to grind a million Sealed pools as quickly as possible? Sealed Leagues! Just finish your first match and notice your home is on fire. Sealed Leagues! Also, the fire department!
 
 *9.*[*Magic Online* Tumblr](http://wizardsmtgo.tumblr.com/)
 

@@ -115,7 +115,7 @@ Learn more about *Magic Online* Pro Tour Qualifiers [here](https://web.archive.o
 
 ***Modern Masters 2017* and Throwback Standard events end tomorrow, April 12**
 
-*Modern Masters 2017* and the Throwback Standard Gauntlet events end tomorrow! This is your last chance to jump in a queue and draft like a master or relive the days of *Mirage*-*Tempest* Standard! [Find out more details on *Modern Masters 2017* here](/en/articles/uncategorised/2017/03-15-modern-masters-2017-edition-events-and-constructed-event-changes) and details on [Throwback Standard Gauntlets here](https://web.archive.org/web/20170819053137/http://magic.wizards.com/en/articles/archive/magic-online/flashback-standard-gauntlets-mirage-tempest).
+*Modern Masters 2017* and the Throwback Standard Gauntlet events end tomorrow! This is your last chance to jump in a queue and draft like a master or relive the days of *Mirage*-*Tempest* Standard! [Find out more details on *Modern Masters 2017* here](/en/articles/magiconline/2017/03-15-modern-masters-2017-edition-events-and-constructed-event-changes) and details on [Throwback Standard Gauntlets here](https://web.archive.org/web/20170819053137/http://magic.wizards.com/en/articles/archive/magic-online/flashback-standard-gauntlets-mirage-tempest).
 
 [Top](#top)
 

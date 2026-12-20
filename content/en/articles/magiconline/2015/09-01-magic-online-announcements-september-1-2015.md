@@ -133,7 +133,7 @@ Attention all Pro Tour hopefuls, there's a double Pro Tour Qualifier (PTQ) weeke
 
 We also have a Pro Tour Qualifier event that runs on Monday this time around! Standard Pro Tour Qualifier Preliminaries begin Friday, September 4, and run through Sunday, September 6. The Standard Pro Tour Qualifier Finals will be held on Monday, September 7, at 9:00 a.m. Pacific (UTC-7).
 
-Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch).
+Learn more about PTQs on *Magic Online* and get the full schedule [here](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch).
 
 [Top](#top)
 
@@ -161,14 +161,14 @@ We have been getting a number of players who are asking about *Magic Online* and
 
 **September 2-4**—[Season 9 *Magic Online* Championship Series Preliminaries](https://web.archive.org/web/20150901000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 
 
-**September 2-5**—[*Magic Origins* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
+**September 2-5**—[*Magic Origins* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
 
 **September 5**—[Season 9 *Magic Online* Championship Series Finals](https://web.archive.org/web/20150901000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 7:00 a.m. Pacific (14:00 UTC)
 
-**September 6**—[*Magic Origins* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**September 6**—[*Magic Origins* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
-**September 4-6**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
+**September 4-6**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule)
 
-**September 7**—[Standard Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 9:00 a.m. Pacific (16:00 UTC)
+**September 7**—[Standard Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#schedule) 9:00 a.m. Pacific (16:00 UTC)
 
 [Top](#top)

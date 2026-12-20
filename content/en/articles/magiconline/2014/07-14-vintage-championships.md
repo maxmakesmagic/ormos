@@ -88,7 +88,7 @@ July
 
 MOCS July Promo
 
-[![](https://i.ormos.uk/7b/ee/7bee82b9c464a66fb38b9b62beeaaf9fc2ab2b910b22e4f204fda3a5d23a0db3.png)](/en/articles/uncategorised/2014/06-03-2014-mocs-full-rules#schedule)  
+[![](https://i.ormos.uk/7b/ee/7bee82b9c464a66fb38b9b62beeaaf9fc2ab2b910b22e4f204fda3a5d23a0db3.png)](/en/articles/magiconline/2014/06-03-2014-mocs-full-rules#schedule)\
 [Geist of Saint Traft](https://web.archive.org/web/20140714000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) 
 
 MOPR July Event Promo

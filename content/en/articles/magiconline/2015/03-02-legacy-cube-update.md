@@ -65,7 +65,7 @@ render_recovery: []
 
 *The Legacy Cube returns to* Magic Online *on Wednesday, March 18. Legacy Cube Events run through Wednesday, April 1— make sure to try out the updated Legacy Cube while it's here! Don't forget,* Rise of the Eldrazi *Flashback Events will be running throughout the same period. Full event details will be included in the Tuesday, March 10,* Magic Online *Weekly Announcements.*
 
-*[Check out the updated Legacy Cube list.](/en/articles/uncategorised/2015/03-02-legacy-cube-cardlist)*
+*[Check out the updated Legacy Cube list.](/en/articles/magiconline/2015/03-02-legacy-cube-cardlist)*
 
 *[Get the Legacy Cube and](/en/articles/magiconline/2015/03-10-magic-online-announcements-march-10-2015#item4)*[Rise of the Eldrazi *Draft Event details.*](/en/articles/magiconline/2015/03-10-magic-online-announcements-march-10-2015#item4)
 
@@ -107,7 +107,7 @@ All in all, I am pretty happy with this Cube update. For me as a drafter the mos
 
 * * *
 
-*[Check out the updated Legacy Cube list.](/en/articles/uncategorised/2015/03-02-legacy-cube-cardlist)*
+*[Check out the updated Legacy Cube list.](/en/articles/magiconline/2015/03-02-legacy-cube-cardlist)*
 
 * * *
 

@@ -277,13 +277,13 @@ There will be an extended downtime on Wednesday, February 25, for *Magic Online*
 
 # Upcoming Events
 
-**February 18-February 20**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 
+**February 18-February 20**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
-**February 21**—[Standard Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 9:00 a.m. Pacific (17:00 UTC)
+**February 21**—[Standard Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 9:00 a.m. Pacific (17:00 UTC)
 
-**February 18-February 21**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 
+**February 18-February 21**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
-**February 22**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
+**February 22**—[*Khans of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
 
 **February 25-March 3**—[*Fate Reforged* Limited Championship Qualifiers](/en/articles/magiconline/2015/01-28-fate-reforged-championship-events#ltdqualifier) 
 

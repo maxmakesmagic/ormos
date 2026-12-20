@@ -75,7 +75,7 @@ Check in weekly for the latest updates!
 
 [***Magic Online*** **Event Schedule**](https://web.archive.org/web/20220419000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Information**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Information**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [*Kamigawa Remix* April 20–27](#remix)
 
@@ -117,13 +117,13 @@ Be sure to view DailyMTG Thursday morning Pacific time for exciting news on digi
 
 The penultimate events of each season, Showcase Opens allow anyone to try their hand at earning an invitation to the Showcase. Players don't need to earn points or another qualification to enter, and because these events are Sealed, players don't even need a deck. The winner of each Open will get an invitation to the Season 1 Showcase, and both the winner and runner-up earn invitations to the New Capenna Championship on *MTG Arena*.
 
-These events are also the last chance to earn enough [Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points) points to grab one of two At-Large invites to the *Magic Online* Champions Showcase.
+These events are also the last chance to earn enough [Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points) points to grab one of two At-Large invites to the *Magic Online* Champions Showcase.
 
 Showcase Opens are scheduled as follows:
 
 <table><thead><tr><td><strong><em>DATE</em></strong></td>&#10;			<td><strong><em>TIME</em></strong></td>&#10;			<td><strong><em>UTC</em></strong></td>&#10;			<td><strong><em>FORMAT</em></strong></td>&#10;			<td><strong><em>INVITATION</em></strong></td>&#10;		</tr></thead><tbody><tr><td>Saturday, April 23, 2022</td>&#10;			<td>7:00 a.m.</td>&#10;			<td>14:00</td>&#10;			<td>NEO Sealed</td>&#10;			<td>2022 Season 1 Champions Showcase (MTGO) and New Capenna Championship (<em>MTG Arena</em>)</td>&#10;		</tr><tr><td>Sunday, April 24, 2022</td>&#10;			<td>7:00 a.m.</td>&#10;			<td>14:00</td>&#10;			<td>NEO Sealed</td>&#10;			<td>2022 Season 1 Champions Showcase (MTGO) and New Capenna Championship (<em>MTG Arena</em>)</td>&#10;		</tr></tbody></table>
 
-Learn more about Showcase Open events [here](/en/articles/uncategorised/undated/mocs-final-steps-showcase-opens-mocs-leaderboard).
+Learn more about Showcase Open events [here](/en/articles/magiconline/undated/mocs-final-steps-showcase-opens-mocs-leaderboard).
 
 * * *
 
@@ -143,7 +143,7 @@ Check out all the *Magic Online* release info for *Kamigawa: Neon Dynasty* in [o
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place.
 

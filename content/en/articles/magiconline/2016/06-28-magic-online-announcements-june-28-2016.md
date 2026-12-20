@@ -107,7 +107,7 @@ The [*Eternal Masters* "Assemble" phase](/en/articles/magiconline/2016/05-13-mag
 
 **The *Vintage Cube* Returns July 13–27**
 
-A freshly tuned *Vintage Cube* is coming to *Magic Online* July 13–27! Learn about the latest Cube changes in Game Designer Adam Prosak's latest [article](/en/articles/uncategorised/2016/06-22-vintage-cube-update) and get the full Cube cardlist [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist)
+A freshly tuned *Vintage Cube* is coming to *Magic Online* July 13–27! Learn about the latest Cube changes in Game Designer Adam Prosak's latest [article](/en/articles/magiconline/2016/06-22-vintage-cube-update) and get the full Cube cardlist [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist)
 
 [Top](#top)
 
@@ -164,7 +164,7 @@ The Regional Pro Tour Qualifier (RPTQ) schedule has been updated with events on 
 
 Please note, these events are only open to players who have qualified through an in-store qualifier event. Space is limited, so make sure to sign up if you're qualified!
 
-Learn more about *Magic Online* Regional Pro Tour Qualifiers [here](/en/articles/uncategorised/undated/magic-online-regional-ptqs).
+Learn more about *Magic Online* Regional Pro Tour Qualifiers [here](/en/articles/magiconline/undated/magic-online-regional-ptqs).
 
 [Top](#top)
 

@@ -87,7 +87,7 @@ Check in weekly for the latest updates!
 
 **Sealed Leagues Available Now!**
 
-Sealed Leagues are available now! Head on over to the [announcement article](/en/articles/uncategorised/2016/02-24-the-waiting-is-the-hardest-part) for the full details on where and how to jump in.
+Sealed Leagues are available now! Head on over to the [announcement article](/en/articles/magiconline/2016/02-24-the-waiting-is-the-hardest-part) for the full details on where and how to jump in.
 
 [Top](#top)
 

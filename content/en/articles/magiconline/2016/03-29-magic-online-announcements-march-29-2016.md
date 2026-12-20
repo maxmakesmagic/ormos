@@ -104,7 +104,7 @@ Full *Ravnica* Block Flashback Drafts begin after the Wednesday, March 30 downti
 
 ***Legendary Cube* Drafts Begin Wednesday, March 30**
 
-The *Legendary Cube* returns to *Magic Online* on March 30, following the downtime, and runs until April 15! Get the full details on what the cube looks like in its latest incarnation in R&D member Jules Robins's latest [article](/en/articles/uncategorised/2016/03-23-legendary-cube-returns). After Jules walks you through the changes and archetypes in the new and improved *Legendary Cube*, check out the full cube list [here](/en/articles/magiconline/2015/11-09-legendary-cube-cardlist).
+The *Legendary Cube* returns to *Magic Online* on March 30, following the downtime, and runs until April 15! Get the full details on what the cube looks like in its latest incarnation in R&D member Jules Robins's latest [article](/en/articles/magiconline/2016/03-23-legendary-cube-returns). After Jules walks you through the changes and archetypes in the new and improved *Legendary Cube*, check out the full cube list [here](/en/articles/magiconline/2015/11-09-legendary-cube-cardlist).
 
 [Top](#top)
 
@@ -164,7 +164,7 @@ During these weeks without a downtime, *Magic Online* will NOT be processing set
 
 **April 6–April 13**—[Year of Modern Flashbacks: *Coldsnap*](/en/articles/magiconline/2015/12-14-year-of-modern-flashbacks#singleelimination)
 
-**March 30–April 15**—[*Legendary Cube* Events](/en/articles/uncategorised/2016/03-23-legendary-cube-returns)
+**March 30–April 15**—[*Legendary Cube* Events](/en/articles/magiconline/2016/03-23-legendary-cube-returns)
 
 **April 7–10**—[*Oath of the Gatewatch*-*Battle for Zendikar* Sealed Pro Tour Qualifier Preliminaries](https://web.archive.org/web/20160329000000/http://magic.wizards.com/en/content/magic-online-pro-tour-qualifiers#EMN_schedule)
 

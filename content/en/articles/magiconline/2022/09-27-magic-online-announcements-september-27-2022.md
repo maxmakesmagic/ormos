@@ -83,7 +83,7 @@ Check in weekly for the latest updates!
 
 [***Magic Online*** **Event Schedule**](https://web.archive.org/web/20220927000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Information**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Information**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [Treasure Chest Updates September 28](#tcs)
 
@@ -135,7 +135,7 @@ Reminder: Flashback decks are Phantom, so cards drafted are not added to collect
 
 On Friday, September 30, there will be a Pioneer Qualifier with a special start time of 2 p.m. PT (21:00 UTC). The event costs 40 Season 3 QPs, and the top two finishers will earn an invitation to the tabletop Regional Championship Season 1.
 
-Learn more about [Qualifier events](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about [Qualifier events](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
@@ -143,7 +143,7 @@ Learn more about [Qualifier events](/en/articles/uncategorised/undated/mtgo-qual
 
 On Saturday, October 1, there will be a Pauper Super Qualifier with a start time of 7 a.m. PT (14:00 UTC). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top four finishers qualify for the tabletop Regional Championship Season 1.
 
-Learn more about [Super Qualifier events](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about [Super Qualifier events](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
@@ -151,7 +151,7 @@ Learn more about [Super Qualifier events](/en/articles/uncategorised/undated/mtg
 
 On Sunday, October 2, there will be a Pioneer Super Qualifier with a start time of 7 a.m. PT (14:00 UTC). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top four finishers qualify for the tabletop Regional Championship Season 1.
 
-Learn more about [Super Qualifier events](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about [Super Qualifier events](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 NOTE: This weekend is your final chance to earn an invitation to the first round of tabletop Regional Championships.
 
@@ -176,7 +176,7 @@ Our latest set, *Dominaria United*, is now live. [Check out the dedicated articl
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge; Format Challenges scheduled at other times remain in place.
 

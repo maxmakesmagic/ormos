@@ -61,7 +61,7 @@ archive_source:
   sha256: 183333abc036ba1e7ae3a789af5f525cb9a4076fc2b1f81b44a53f3de106e15e
 render_recovery: []
 ---
-The Pro Tour Qualifier (PTQ) [page](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) for Pro Tour *Battle for Zendikar* is now live! There, you'll be able to find a schedule of *Magic Online* PTQs that could net you an invitation to Pro Tour *Battle for Zendikar*!
+The Pro Tour Qualifier (PTQ) [page](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) for Pro Tour *Battle for Zendikar* is now live! There, you'll be able to find a schedule of *Magic Online* PTQs that could net you an invitation to Pro Tour *Battle for Zendikar*!
 
 ![](http://media.wizards.com/2015/dftyuvbd564776rvf/FEAT20150309_9ztptahx61.jpg)
 
@@ -73,8 +73,8 @@ Art by [Michael Komarck](https://web.archive.org/web/20150525000000/http://gathe
 
 Invitations won via *Magic Online* PTQ Preliminaries qualify you for a single associated PTQ Final held later in the week. Invitations to PTQ Finals will not be transferred.
 
-As mentioned previously, by placing first in a Pro Tour Qualifier Final, you will win an invitation to the [Pro Tour Challenge](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#challenge) in addition to your Pro Tour invitation! The *Magic Online* Pro Tour Challenge is an additional tournament held during the Pro Tour especially for *Magic Online* players invited via a Pro Tour Qualifier on *Magic Online* or the *Magic Online* Championship Series. This in-person event is held in the same location as the Pro Tour and pits *Magic Online* Pro Tour invitees against one another in a single, 4-round Swiss event, with $1500 and a ton of *Magic Online* booster packs up for grabs!
+As mentioned previously, by placing first in a Pro Tour Qualifier Final, you will win an invitation to the [Pro Tour Challenge](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#challenge) in addition to your Pro Tour invitation! The *Magic Online* Pro Tour Challenge is an additional tournament held during the Pro Tour especially for *Magic Online* players invited via a Pro Tour Qualifier on *Magic Online* or the *Magic Online* Championship Series. This in-person event is held in the same location as the Pro Tour and pits *Magic Online* Pro Tour invitees against one another in a single, 4-round Swiss event, with $1500 and a ton of *Magic Online* booster packs up for grabs!
 
 Once a player qualifies for the Pro Tour through a Magic Online Championship Series Season Final, or a Magic Online PTQ, s/he is no longer eligible to participate in either face-to-face or Magic Online PTQ Events that lead to the same Pro Tour.
 
-Learn more on the *Battle for Zendikar* Pro Tour Qualifier [page](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar).
+Learn more on the *Battle for Zendikar* Pro Tour Qualifier [page](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar).

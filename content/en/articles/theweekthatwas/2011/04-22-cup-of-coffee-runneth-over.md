@@ -288,7 +288,7 @@ Bing was able to draw into the Top 8 in the last round and earn himself an invit
 
 "I went out and got real food—which is always a luxury coming out of an event—with Reid Duke, who was a fellow MOCS competitor last year, for a celebratory dinner," Bing explained of his evening plans for another tournament. "By that time it was 8:30 and by the time I got home it was 9:30 and the MOCS started at 10. My plan was to shut down for a couple of hours before I needed to start playing again—not as much time as I would have liked."
 
-Not only was Bing qualified to [play in the MOCS](/en/articles/uncategorised/undated/magic-online-championship-series) that evening but he had locked up the requisite 45 points to snag three byes for the event. Armed with a similar list to the one he had just used at the National Qualifier, Bing prepared by making some minor changes to adjust for what he expected would be even more mirror matches and a fair amount of Blue-Red Green.
+Not only was Bing qualified to [play in the MOCS](/en/articles/magiconline/undated/magic-online-championship-series) that evening but he had locked up the requisite 45 points to snag three byes for the event. Armed with a similar list to the one he had just used at the National Qualifier, Bing prepared by making some minor changes to adjust for what he expected would be even more mirror matches and a fair amount of Blue-Red Green.
 
 <section class="archive-deck" data-deck>
 <h2>Bing Luke's Caw-Blade</h2>

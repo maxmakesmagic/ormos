@@ -83,7 +83,7 @@ Check in weekly for the latest updates!
 
 [***Magic Online*** **Event Calendar**](https://web.archive.org/web/20211214000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Schedule**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Schedule**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [Spotlight Cube Series: *Artifact Cube* Starts Wednesday](#cube)
 
@@ -121,7 +121,7 @@ New to the Spotlight Cube Series, *Artifact Cube* runs for a week on *Magic Onli
 
 ## 2022 *Magic Online* Premier Play Program
 
-Make sure to check out updates for 2022's *Magic Online* Premier Play program and event listings on [this new dedicated page](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program).
+Make sure to check out updates for 2022's *Magic Online* Premier Play program and event listings on [this new dedicated page](/en/articles/magiconline/undated/2022-magic-online-premier-play-program).
 
 * * *
 
@@ -148,7 +148,7 @@ Showcase Qualifiers are scheduled as follows:
 | Sunday, December 26, 2021 | 10:00 a.m. | Pauper | MOCS Showcase &amp; Neon Dynasty Championship |
 | Sunday, January 2, 2021 | 6:00 a.m. | Pioneer | MOCS Showcase &amp; Neon Dynasty Championship |
 
-Learn more about Showcase Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#shq).
+Learn more about Showcase Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#shq).
 
 * * *
 
@@ -160,7 +160,7 @@ These five-round events cost either 30 Event Tickets plus 40 Qualifier Points, o
 
 Note that Limited, Standard, and Vintage Preliminaries during this period will fire normally.
 
-Learn more about Last Chance events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#slce).
+Learn more about Last Chance events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#slce).
 
 * * *
 
@@ -168,7 +168,7 @@ Learn more about Last Chance events [here](/en/articles/uncategorised/undated/mt
 
 On Friday, December 17, there will be an *Innistrad: Crimson Vow* Sealed Super Qualifier with a special start time of 11 p.m. PT (07:00 UTC Saturday). The entry fee is 40 MOCS Qualifier Points (Season 1), 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the Neon Dynasty Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
@@ -176,7 +176,7 @@ Learn more about Super Qualifier events [here](/en/articles/uncategorised/undate
 
 On Saturday, December 18, there will be a Pauper Super Qualifier with a special start time of 12 p.m. PT (20:00 UTC). The entry fee is 40 MOCS Qualifier Points (Season 1), 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the Neon Dynasty Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
@@ -184,13 +184,13 @@ Learn more about Super Qualifier events [here](/en/articles/uncategorised/undate
 
 On Sunday, December 19, there will be a Modern Super Qualifier with a special start time of 1 a.m. PT (09:00 UTC). The entry fee is 40 MOCS Qualifier Points (Season 1), 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the Neon Dynasty Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper, Vintage, and Standard Challenges are never pre-empted.*
 

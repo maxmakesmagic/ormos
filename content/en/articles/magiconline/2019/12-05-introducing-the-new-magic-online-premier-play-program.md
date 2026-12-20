@@ -69,7 +69,7 @@ render_recovery:
 ---
 Greetings, *Magic Online* players!
 
-For 2020, *Magic Online* is introducing a revamped Premier Play Program that incorporates both the Players Tour system and *Magic Online* Championship Series (MOCS) into a single program. Today, we'll discuss some of the logic behind the changes, but if you're the kind of player who is just looking for the facts, you can head over to the [MTGO Premier Play Program Rules](/en/articles/uncategorised/undated/mtgo-premier-play-2020) page and get nitty-gritty. If you're the kind of player who wants the tl;dr, jump to [The Sum Up](#sum).
+For 2020, *Magic Online* is introducing a revamped Premier Play Program that incorporates both the Players Tour system and *Magic Online* Championship Series (MOCS) into a single program. Today, we'll discuss some of the logic behind the changes, but if you're the kind of player who is just looking for the facts, you can head over to the [MTGO Premier Play Program Rules](/en/articles/magiconline/undated/mtgo-premier-play-2020) page and get nitty-gritty. If you're the kind of player who wants the tl;dr, jump to [The Sum Up](#sum).
 
 Now, on to the long-form non-nitty-gritty.
 
@@ -138,7 +138,7 @@ Here is the complete Preliminary schedule:
 
 Finally, the very popular Format Challenges will remain the weekly focal point for all Constructed formats with Preliminaries. We will be adding a Standard Format Challenge on Saturdays to bring Standard in line with the other formats. While Leagues are great for building experience in a format, Challenges are where players can really demonstrate their mastery of a format.
 
-Players who finish in the Top 8 will earn QPs, with both first place and second place earning enough to join a Premier Play event. In addition, we've heard your feedback around the prize structures of the more popular formats, so we are splitting challenges into two structures based on format popularity. While the entry options won't change, the minimum number of players and prize structures will be updated to better account for average number of players expected in the Challenges. The full details can be found on our [events page](/en/articles/uncategorised/undated/mtgo-events-formats).
+Players who finish in the Top 8 will earn QPs, with both first place and second place earning enough to join a Premier Play event. In addition, we've heard your feedback around the prize structures of the more popular formats, so we are splitting challenges into two structures based on format popularity. While the entry options won't change, the minimum number of players and prize structures will be updated to better account for average number of players expected in the Challenges. The full details can be found on our [events page](/en/articles/magiconline/undated/mtgo-events-formats).
 
 **Qualifier Points Distribution**
 

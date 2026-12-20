@@ -115,7 +115,7 @@ This weekend brings two events in the *Magic Online* Championship Series. On Sat
 
 Players can enter either event with 35 Qualifier Points (QPs), and top finishers qualify for the Playoff Event on February 10.
 
-Monthly and Playoff Events also award top players MOCS Leaderboard Points for the year. Top players on the [Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points) at the end of the 2018 MOCS will qualify for the year-end Championship event.
+Monthly and Playoff Events also award top players MOCS Leaderboard Points for the year. Top players on the [Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points) at the end of the 2018 MOCS will qualify for the year-end Championship event.
 
 * * *
 

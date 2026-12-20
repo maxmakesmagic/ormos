@@ -119,7 +119,7 @@ Events begin this Saturday, May 20th at 8:00 a.m. (PT).
 
 **Upcoming Standard MOCS Playoffon Saturday, May 20**
 
-The second quarter of competition in the *Magic Online* Championship Series (MOCS) culminates on May 20th for the second [Playoff Event](https://web.archive.org/web/20170516000000/http://magic.wizards.com/en/content/2017-magic-online-championship-series#PlayoffEvents) of the series! Big prizes, the chance to move up the [MOCS Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points), plus invitations to the *Magic Online* Championship and *Pro Tour Hour of Devastation* are all on the line in this event.
+The second quarter of competition in the *Magic Online* Championship Series (MOCS) culminates on May 20th for the second [Playoff Event](https://web.archive.org/web/20170516000000/http://magic.wizards.com/en/content/2017-magic-online-championship-series#PlayoffEvents) of the series! Big prizes, the chance to move up the [MOCS Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points), plus invitations to the *Magic Online* Championship and *Pro Tour Hour of Devastation* are all on the line in this event.
 
 Learn more about the 2017 *Magic Online* Championship Series and how to qualify for future Playoff Events [here](https://web.archive.org/web/20170516000000/http://magic.wizards.com/en/content/2017-magic-online-championship-series).
 

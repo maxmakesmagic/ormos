@@ -65,4 +65,4 @@ This week, we aim the Draft Viewer spotlight at the **Magic Online** Live Series
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/activity/act398_ss.jpg)](https://web.archive.org/web/20100303000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=mtgo973378)
 
-The next stop for the **Magic Online** Live Series is at [PAX East](https://web.archive.org/web/20100303000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/paxeast10) in Boston on March 26-28. There is [more information on the 2010 Live Series here](/en/articles/uncategorised/2010/01-25-2010-magic-online-live-series).
+The next stop for the **Magic Online** Live Series is at [PAX East](https://web.archive.org/web/20100303000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/paxeast10) in Boston on March 26-28. There is [more information on the 2010 Live Series here](/en/articles/magiconline/2010/01-25-2010-magic-online-live-series).

@@ -122,7 +122,7 @@ In the *Magic Online* Player Rewards (MOPR) program, *Magic Online* players are 
 
 *Eldritch Moon* Prerelease comes to *Magic Online* July 29 at 10:00 a.m. PT/5:00 p.m. UTC! Play in Leagues and Drafts up until the conclusion of Prerelease festivities on August 1, 10:00 a.m. PT. After that, *Eldritch Moon* will be available in the *Magic Online* store as well as scheduled events, Leagues, and queues!
 
-Get the full event details and a crash course on *Magic Online* Prereleases [here](/en/articles/uncategorised/2016/07-25-eldritch-moon-digital-prerelease).
+Get the full event details and a crash course on *Magic Online* Prereleases [here](/en/articles/magiconline/2016/07-25-eldritch-moon-digital-prerelease).
 
 [Top](#top)
 
@@ -166,7 +166,7 @@ Due to unforseen circumstances, a Streamer in the second pod wasn't able to part
 
 **Play the *Vintage Cube* until July 29**
 
-A freshly tuned *Vintage Cube* is available on *Magic Online* until July 29! Learn about the latest Cube changes in Game Designer Adam Prosak's latest [article](/en/articles/uncategorised/2016/06-22-vintage-cube-update) and get the full Cube cardlist [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist)
+A freshly tuned *Vintage Cube* is available on *Magic Online* until July 29! Learn about the latest Cube changes in Game Designer Adam Prosak's latest [article](/en/articles/magiconline/2016/06-22-vintage-cube-update) and get the full Cube cardlist [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist)
 
 [Top](#top)
 

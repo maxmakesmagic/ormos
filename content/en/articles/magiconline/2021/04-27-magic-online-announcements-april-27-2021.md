@@ -93,7 +93,7 @@ Check in weekly for the latest updates!
 
 ## *Pioneer Cube* Debuts Tomorrow
 
-Created by veteran *Magic* and *Magic Online* designer Tom LaPille, *Pioneer Cube* takes the popular Constructed format and distills it into an incredible Cube experience. Read all about it tomorrow morning on [MTGO.com](/en/articles/uncategorised/undated/mtgo-home), then you'll have a week to play it on *Magic Online*!
+Created by veteran *Magic* and *Magic Online* designer Tom LaPille, *Pioneer Cube* takes the popular Constructed format and distills it into an incredible Cube experience. Read all about it tomorrow morning on [MTGO.com](/en/articles/magiconline/undated/mtgo-home), then you'll have a week to play it on *Magic Online*!
 
 * * *
 
@@ -112,7 +112,7 @@ Classes are now in session, with guest-lecture alternative play events available
 
 On Friday, April 30, there will be a *Strixhaven* Sealed Super Qualifier with a start time of 2 p.m. PT. The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the *Strixhaven* Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#sq).
 
 * * *
 
@@ -120,7 +120,7 @@ Learn more about Super Qualifier events [here](/en/articles/uncategorised/undate
 
 On Saturday, May 1, there will be a Pioneer Super Qualifier with a special start time of 4 a.m. PT. The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the *Strixhaven* Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#sq).
 
 * * *
 
@@ -128,7 +128,7 @@ Learn more about Super Qualifier events [here](/en/articles/uncategorised/undate
 
 On Monday, May 3, there will be a Modern Qualifier with a special start time of 2 a.m. PT *(yes, early morning in the Americas)*. The event costs 40 QPs, and the winner will earn an invitation to the *Strixhaven* Championship event on *MTG Arena*.
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#ptq).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#ptq).
 
 * * *
 
@@ -140,13 +140,13 @@ Showcase Qualifiers are scheduled as follows:
 
 <table><thead><tr><th><strong>DATE</strong></th>&#10;			<th><strong>TIME</strong></th>&#10;			<th><strong>EVENT</strong></th>&#10;			<th><strong>FORMAT</strong></th>&#10;			<th><strong>INVITATION</strong></th>&#10;		</tr></thead><tbody><tr><td>Sunday, May 1, 2021</td>&#10;			<td>8:00 a.m.</td>&#10;			<td>Modern Showcase Qualifier</td>&#10;			<td>Modern</td>&#10;			<td>Season 1 Showcase (MTGO) &amp; STX Championship (<em>MTG Arena</em>)</td>&#10;		</tr><tr><td>Sunday, May 2, 2021</td>&#10;			<td>8:00 a.m.</td>&#10;			<td>Legacy Showcase Qualifier</td>&#10;			<td>Legacy</td>&#10;			<td>Season 1 Showcase (MTGO) &amp; STX Championship (<em>MTG Arena</em>)</td>&#10;		</tr></tbody></table>
 
-Learn more about Showcase Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#shq).
+Learn more about Showcase Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#shq).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2021).
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper and Standard Challenges are never pre-empted.*
 

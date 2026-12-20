@@ -84,7 +84,7 @@ Check in weekly for the latest updates!
 
 **The Vintage Cube is up early! Go Draft!**
 
-We know waiting can be hard, so we decided to put the Vintage Cube up early. For more information on the Cube, including changes from the previous Cube and a full card list, check [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+We know waiting can be hard, so we decided to put the Vintage Cube up early. For more information on the Cube, including changes from the previous Cube and a full card list, check [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 [Top](#top)
 
@@ -112,7 +112,7 @@ Learn more about Regional Pro Tour Qualifiers for *Aether Revolt* [here](/en/art
 
 It's 2016: The Year of Modern Flashbacks! If you want to build up a collection for Modern, these Flashback Drafts add everything you draft to your collection once the event is over. Even if Modern isn't your thing, you can enjoy a leisurely Draft through the planes of the past with rotating formats each week!
 
-*Dragon's Maze*–*Gatecrash*–*Return to Ravnica* Flashback Drafts start tomorrow and run until Wednesday, December 21 and are followed up by *Magic 2014* Drafts. Get the full schedule [here](/en/articles/uncategorised/undated/magic-online-limited-events#YearOfModernFlashbacks) and mark your calendar for the formats you're most excited about!
+*Dragon's Maze*–*Gatecrash*–*Return to Ravnica* Flashback Drafts start tomorrow and run until Wednesday, December 21 and are followed up by *Magic 2014* Drafts. Get the full schedule [here](/en/articles/magiconline/undated/magic-online-limited-events#YearOfModernFlashbacks) and mark your calendar for the formats you're most excited about!
 
 Please note that [Realmwright](https://web.archive.org/web/20161212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Realmwright), [Ooze Flux](https://web.archive.org/web/20161212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ooze+Flux), and [Structural Collapse](https://web.archive.org/web/20161212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Structural+Collapse) will not appear in *Gatecrash* packs during drafts due to functionality issues.
 

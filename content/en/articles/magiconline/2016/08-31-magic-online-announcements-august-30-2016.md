@@ -132,7 +132,7 @@ It's *Magic Online Eldritch Moon* Championship season! There are just a few more
 
 It's 2016: The Year of Modern Flashbacks! If you want to build up a collection for Modern, these Flashback Drafts add everything you draft to you collection once the event is over. Even if Modern isn't your thing, you can enjoy a leisurely Draft through the planes of the past with rotating formats each week!
 
-*Zendikar*-*Zendikar*-*Worldwake* Flashback Drafts run until Wednesday, August 31, at 10:00 a.m. PT/5:00 p.m. UTC and are followed up with triple *Rise of the Eldrazi* Drafts. Get the full schedule [here](/en/articles/uncategorised/undated/magic-online-limited-events#YearOfModernFlashbacks) and mark your calendar for the formats you're most excited about!
+*Zendikar*-*Zendikar*-*Worldwake* Flashback Drafts run until Wednesday, August 31, at 10:00 a.m. PT/5:00 p.m. UTC and are followed up with triple *Rise of the Eldrazi* Drafts. Get the full schedule [here](/en/articles/magiconline/undated/magic-online-limited-events#YearOfModernFlashbacks) and mark your calendar for the formats you're most excited about!
 
 [Top](#top)
 
@@ -160,7 +160,7 @@ Learn more about *Magic Online* Pro Tour Qualifiers [here](https://web.archive.o
 
 **Vintage Daily Time Shift**
 
-In an effort to focus Vintage Dailies at times when they're in highest demand, we'll be shifting the 7:00 a.m PT/2:00 p.m. UTC Vintage Daily Events to 3:00 p.m. PT/10:00 p.m. UTC. Get the full schedule of Vintage Daily Events [here](/en/articles/uncategorised/undated/magic-online-constructed-events#vintagedailies).
+In an effort to focus Vintage Dailies at times when they're in highest demand, we'll be shifting the 7:00 a.m PT/2:00 p.m. UTC Vintage Daily Events to 3:00 p.m. PT/10:00 p.m. UTC. Get the full schedule of Vintage Daily Events [here](/en/articles/magiconline/undated/magic-online-constructed-events#vintagedailies).
 
 [Top](#top)
 

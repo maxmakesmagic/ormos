@@ -75,7 +75,7 @@ Check in weekly for the latest updates!
 
 [***Magic Online*** **Event Schedule**](https://web.archive.org/web/20220125000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Information**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Information**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [Banned and Restricted Update](#bans)
 
@@ -107,7 +107,7 @@ Keep an eye out today for information on the latest additions to the banned and 
 
 ## Premier Event Calendar and Schedule Updates
 
-The [Premier Play event calendar](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program#calendar) and [event schedule page](https://web.archive.org/web/20220125000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info) have been updated with Super Qualifier and Qualifier events from early February through late March.
+The [Premier Play event calendar](/en/articles/magiconline/undated/2022-magic-online-premier-play-program#calendar) and [event schedule page](https://web.archive.org/web/20220125000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info) have been updated with Super Qualifier and Qualifier events from early February through late March.
 
 * * *
 
@@ -153,7 +153,7 @@ The Spotlight Cube Series is back! Legendary cube designer Usman Jamil brings hi
 
 On Friday, January 28, there will be a Pioneer Super Qualifier with a special start time of 2 p.m. PT (22:00 UTC). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the Neon Dynasty Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
@@ -169,7 +169,7 @@ Players looking to prove their mettle against the best players in *Magic Online*
 
 On Saturday, January 29, we have the Vintage Showcase Challenge at 10 a.m. PT (18:00 UTC), and on Sunday, January 30, we finish things off with the Legacy Showcase Challenge at 8 a.m. PT (16:00). Each of these events requires 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in April.
 
-Learn more about Showcase Challenge events [here](/en/articles/uncategorised/undated/mocs-step-1-showcase-challenges-last-chance-events).
+Learn more about Showcase Challenge events [here](/en/articles/magiconline/undated/mocs-step-1-showcase-challenges-last-chance-events).
 
 * * *
 
@@ -183,7 +183,7 @@ Legacy Challenges held Sundays at 8 a.m. are not affected—this event will cont
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place.
 

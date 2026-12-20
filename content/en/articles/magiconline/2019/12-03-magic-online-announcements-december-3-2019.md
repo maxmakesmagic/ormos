@@ -143,7 +143,7 @@ To join, you must acquire 35 Format Points for the format in which you wish to c
 
 ## Modern & Pauper Playoff Winners
 
-Congratulations to \_Shatun\_ (Modern) and c\_is\_for\_cookie (Pauper), the winners of last weekend's Format Playoffs! A very special mention also to those who have qualified for Format Championships—to view the list of invites so far, click [here](/en/articles/uncategorised/undated/mtgo-format-championship-invite-list).
+Congratulations to \_Shatun\_ (Modern) and c\_is\_for\_cookie (Pauper), the winners of last weekend's Format Playoffs! A very special mention also to those who have qualified for Format Championships—to view the list of invites so far, click [here](/en/articles/magic-online-results/undated/mtgo-format-championship-invite-list).
 
 * * *
 

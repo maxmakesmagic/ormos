@@ -151,19 +151,19 @@ For *Kaldheim* season's alternative play, we have quite the variety for you. Ple
 
 On Saturday, January 30, there will be a Modern Super Qualifier with a start time of 7 a.m. PT! The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the *Kaldheim* Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#sq).
 
 * * *
 
 ## *Vintage Masters* Flashback Ends Thursday
 
-One of the most popular Draft formats of all time is back to round out *Zendikar Rising* season. We're doing a week of *Vintage Masters* flashbacks. This Phantom League will run January 20–28—entry and prize details can be [found here](/en/articles/uncategorised/undated/magic-online-limited-events).
+One of the most popular Draft formats of all time is back to round out *Zendikar Rising* season. We're doing a week of *Vintage Masters* flashbacks. This Phantom League will run January 20–28—entry and prize details can be [found here](/en/articles/magiconline/undated/magic-online-limited-events).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

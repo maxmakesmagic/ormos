@@ -106,7 +106,7 @@ For *Kaldheim* season's alternative play, we have quite the variety for you. Ple
 
 David McDarby, product manager for *MTG Arena*, brings us a second iteration of his *Live the Dream Cube* from MTGO's Spotlight Cube Series. Here, cards cost more mana, have more versatility, and are more . . . mythic. If you haven't yet, check out [David's article](/en/articles/magiconline/2021/02-09-spotlight-cube-series-live-the-dream-cube-returns), which covers all eleven archetypes from the cube and includes a full card list.
 
-*Live the Dream* runs from tomorrow through February 17, and entry options are 10 Event Tickets or 100 Play Points. Both a League and a single-elimination queue will be provided—information on prizes can be [found here](/en/articles/uncategorised/undated/magic-online-limited-events).
+*Live the Dream* runs from tomorrow through February 17, and entry options are 10 Event Tickets or 100 Play Points. Both a League and a single-elimination queue will be provided—information on prizes can be [found here](/en/articles/magiconline/undated/magic-online-limited-events).
 
 * * *
 
@@ -114,7 +114,7 @@ David McDarby, product manager for *MTG Arena*, brings us a second iteration of 
 
 Tarkir at its best: five clans of three colors, powerful creatures hidden face down as morphs, and infinite possibilities. The Triple Khans Flashback event ends tomorrow, so act fast!
 
-For more info about MTGO Limited events, [click here](/en/articles/uncategorised/undated/magic-online-limited-events#Cubeflashbackgauntlet).
+For more info about MTGO Limited events, [click here](/en/articles/magiconline/undated/magic-online-limited-events#Cubeflashbackgauntlet).
 
 * * *
 
@@ -126,13 +126,13 @@ The last *Magic Online* Qualifiers for the *Kaldheim* season are scheduled as fo
 
 <table><thead><tr><td>&#10;			<p><strong>Date</strong></p>&#10;			</td>&#10;			<td>&#10;			<p><strong>Time (PT)</strong></p>&#10;			</td>&#10;			<td>&#10;			<p><strong>Event</strong></p>&#10;			</td>&#10;			<td>&#10;			<p><strong>Format</strong></p>&#10;			</td>&#10;			<td>&#10;			<p><strong>Invitation</strong></p>&#10;			</td>&#10;		</tr></thead><tbody><tr><td>&#10;			<p>Friday, February 12, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>2:00 p.m.*</p>&#10;			</td>&#10;			<td>&#10;			<p>Limited Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>KHM Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Kaldheim</em>Championship (<em>MTG Arena</em>)</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Saturday, February 13, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 a.m.*</p>&#10;			</td>&#10;			<td>&#10;			<p>Legacy Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>Legacy</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Kaldheim</em>Championship (<em>MTG Arena</em>)</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Sunday, February 14, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 a.m.*</p>&#10;			</td>&#10;			<td>&#10;			<p>Modern Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>Modern</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Kaldheim</em>Championship (<em>MTG Arena</em>)</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Saturday, February 20, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>3:00 a.m.*</p>&#10;			</td>&#10;			<td>&#10;			<p>Limited Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>KHM Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Kaldheim</em>Championship (<em>MTG Arena</em>)</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Sunday, February 21, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 a.m.*</p>&#10;			</td>&#10;			<td>&#10;			<p>Limited Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>KHM Sealed</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Kaldheim</em>Championship (<em>MTG Arena</em>)</p>&#10;			</td>&#10;		</tr></tbody></table>
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#ptq).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#ptq).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2021).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 
@@ -144,7 +144,7 @@ Check out [this page](https://web.archive.org/web/20210209000000/http://magic.wi
 
 ## 2020 *Magic Online* Champions Showcase Seasons 2 & 3
 
-March 13–14 is going to be an exciting weekend of *Magic Online*, featuring **both** of the remaining 2020 Champions Showcase events! Interested in playing in a Showcase event yourself? There's still time to [qualify for 2021's upcoming Champions Showcase events](/en/articles/uncategorised/undated/mtgo-premier-play-2021#calendar).
+March 13–14 is going to be an exciting weekend of *Magic Online*, featuring **both** of the remaining 2020 Champions Showcase events! Interested in playing in a Showcase event yourself? There's still time to [qualify for 2021's upcoming Champions Showcase events](/en/articles/magiconline/undated/mtgo-premier-play-2021#calendar).
 
 <table><thead><tr><td>&#10;			<p><strong>2020 Showcase</strong></p>&#10;			</td>&#10;			<td>&#10;			<p><strong>Date</strong></p>&#10;			</td>&#10;			<td>&#10;			<p><strong>Start Time</strong></p>&#10;			</td>&#10;			<td>&#10;			<p><strong>Formats</strong></p>&#10;			</td>&#10;		</tr></thead><tbody><tr><td>&#10;			<p>Season 2</p>&#10;			</td>&#10;			<td>&#10;			<p>Saturday, March 13, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>10 a.m. PT</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Vintage Cube</em> Draft, Modern</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Season 3</p>&#10;			</td>&#10;			<td>&#10;			<p>Sunday, March 14, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>10 a.m. PT</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Vintage Cube</em> Draft, Modern</p>&#10;			</td>&#10;		</tr></tbody></table>
 

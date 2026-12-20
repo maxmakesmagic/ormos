@@ -134,7 +134,7 @@ This Streamer Showdown will feature a *Vintage Cube* Draft! Check out the stream
 
 **The *Vintage Cube* Returns July 13–29**
 
-A freshly tuned *Vintage Cube* is coming to *Magic Online* July 13–29! Learn about the latest Cube changes in Game Designer Adam Prosak's latest [article](/en/articles/uncategorised/2016/06-22-vintage-cube-update) and get the full Cube cardlist [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist)
+A freshly tuned *Vintage Cube* is coming to *Magic Online* July 13–29! Learn about the latest Cube changes in Game Designer Adam Prosak's latest [article](/en/articles/magiconline/2016/06-22-vintage-cube-update) and get the full Cube cardlist [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist)
 
 [Top](#top)
 

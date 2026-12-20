@@ -124,7 +124,7 @@ The [MTGO event calendar](https://web.archive.org/web/20190827000000/https://mag
 
 ## Next Spotlight Cube: *Grixis Cube*
 
-The next cube in the popular Spotlight Series launches tomorrow, and it's a doozy, too. Ryan Overturf ([@RyanOverdrive](https://twitter.com/RyanOverdrive) on Twitter) has a real treat for us: the *Grixis Cube*. Starting tomorrow, August 28, you can pretend that green and white don't exist and draft a Cube with deep archetypes and deeper dives into the three (and a half) supported colors! Click [here](/en/articles/uncategorised/2019/08-13-cube-spotlight-series-grixis-cube#Cubelist) for a full card list and design article talking about the Cube and the details of its awesomeness.
+The next cube in the popular Spotlight Series launches tomorrow, and it's a doozy, too. Ryan Overturf ([@RyanOverdrive](https://twitter.com/RyanOverdrive) on Twitter) has a real treat for us: the *Grixis Cube*. Starting tomorrow, August 28, you can pretend that green and white don't exist and draft a Cube with deep archetypes and deeper dives into the three (and a half) supported colors! Click [here](/en/articles/magiconline/2019/08-13-cube-spotlight-series-grixis-cube#Cubelist) for a full card list and design article talking about the Cube and the details of its awesomeness.
 
 * * *
 

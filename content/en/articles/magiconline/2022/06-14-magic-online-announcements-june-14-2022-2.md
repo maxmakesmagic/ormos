@@ -83,7 +83,7 @@ Check in weekly for the latest updates!
 
 [***Magic Online*** **Event Schedule**](https://web.archive.org/web/20220614000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Information**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Information**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [Treasure Chest Updates June 15](#chest)
 
@@ -153,7 +153,7 @@ The Finals event will be available to join starting June 22 at 10 a.m. PT. For m
 
 ## *Vintage Cube* Now Until June 29
 
-We've bookended this calendar with Moxen! *Vintage Cube* is back, powered up with *Streets of New Capenna*, and will run for four awesome weeks of cubing action. Check out [the *Vintage Cube* page](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist) for the latest updates.
+We've bookended this calendar with Moxen! *Vintage Cube* is back, powered up with *Streets of New Capenna*, and will run for four awesome weeks of cubing action. Check out [the *Vintage Cube* page](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist) for the latest updates.
 
 * * *
 
@@ -169,7 +169,7 @@ Then on Sunday, June 26, we finish things off with the Legacy Showcase Challenge
 
 Each of these events requires 40 QPs to enter. As with previous All-Access periods, players who have enabled All-Access are permited to compete in this round of Showcase Challenges. The Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in August.
 
-Learn more about Showcase Challenge events [here](/en/articles/uncategorised/undated/mocs-step-1-showcase-challenges-last-chance-events).
+Learn more about Showcase Challenge events [here](/en/articles/magiconline/undated/mocs-step-1-showcase-challenges-last-chance-events).
 
 * * *
 
@@ -195,7 +195,7 @@ Shimmy on over to [the release article](/en/articles/magiconline/2022/04-26-stre
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place.
 

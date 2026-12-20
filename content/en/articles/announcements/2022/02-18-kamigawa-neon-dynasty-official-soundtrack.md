@@ -88,7 +88,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-[*Kamigawa: Neon Dynasty*](https://web.archive.org/web/20220218000000/https://magic.wizards.com/en/products/kamigawa-neon-dynasty) is here—available now on [*MTG Arena*](https://web.archive.org/web/20220218000000/https://magic.wizards.com/en/mtgarena), [*Magic Online*](/en/articles/uncategorised/undated/mtgo-home), and [Amazon](https://www.amazon.com/stores/page/1C5A2505-C20D-44F5-B31D-E91265896FF4?sub1=referral&campaign=dailymtg), plus at other major retailers and [your local game store](https://web.archive.org/web/20220218000000/https://locator.wizards.com/). We're excited to share incredible music celebrating *Magic*'s latest worldwide release.
+[*Kamigawa: Neon Dynasty*](https://web.archive.org/web/20220218000000/https://magic.wizards.com/en/products/kamigawa-neon-dynasty) is here—available now on [*MTG Arena*](https://web.archive.org/web/20220218000000/https://magic.wizards.com/en/mtgarena), [*Magic Online*](/en/articles/magiconline/undated/mtgo-home), and [Amazon](https://www.amazon.com/stores/page/1C5A2505-C20D-44F5-B31D-E91265896FF4?sub1=referral&campaign=dailymtg), plus at other major retailers and [your local game store](https://web.archive.org/web/20220218000000/https://locator.wizards.com/). We're excited to share incredible music celebrating *Magic*'s latest worldwide release.
 
 Hook up your amp and plug in your studio headset. This is the *Kamigawa: Neon Dynasty* Official Soundtrack!
 

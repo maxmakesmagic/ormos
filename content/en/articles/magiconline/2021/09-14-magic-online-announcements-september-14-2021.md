@@ -73,7 +73,7 @@ Check in weekly for the latest updates!
 
 # Quick Links
 
-**[Premier Play Schedule – Current Season](/en/articles/uncategorised/undated/mtgo-premier-play-2021#season3)**
+**[Premier Play Schedule – Current Season](/en/articles/magiconline/undated/mtgo-premier-play-2021#season3)**
 
 [MTGO Convention Series – All Access Returns September 15](#convention)
 
@@ -133,7 +133,7 @@ Players looking to prove their mettle against the best players in *Magic Online*
 
 First up on Saturday, September 18, we have the Pauper Showcase Challenge at 8 a.m. PT, and on Sunday, September 19, we have the Legacy Showcase Challenge at 8 a.m. PT. Then next week on Saturday, September 25, we have the Modern Showcase Challenge at 8 a.m. PT, and on Sunday, September 26, we finish things off with the Pioneer Showcase Challenge at 6 a.m. PT. Each of these events requires 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in December.
 
-Learn more about Showcase Challenge events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#schallenges).
+Learn more about Showcase Challenge events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#schallenges).
 
 * * *
 
@@ -210,7 +210,7 @@ In case you missed it, be sure to check out all the *Magic Online* release info 
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper, Vintage, and Standard Challenges are never pre-empted.*
 

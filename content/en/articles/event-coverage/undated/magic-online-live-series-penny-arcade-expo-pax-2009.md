@@ -222,7 +222,7 @@ render_recovery:
   - Soul Bleed
   occurrences: 344
 ---
-The [2009 Magic Online Live Series](/en/articles/uncategorised/2009/04-02-2009-magic-online-live-series) made another stop at this year's Penny Arcade Expo (PAX) in Seattle, awarding a total of $5000 to players. Click below to launch the draft viewer to see how they drafted.
+The [2009 Magic Online Live Series](/en/articles/magiconline/2009/04-02-2009-magic-online-live-series) made another stop at this year's Penny Arcade Expo (PAX) in Seattle, awarding a total of $5000 to players. Click below to launch the draft viewer to see how they drafted.
 
 [](https://web.archive.org/web/20130706121225/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=mol2009pax)
 

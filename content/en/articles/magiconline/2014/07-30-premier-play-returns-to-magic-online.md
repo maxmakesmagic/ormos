@@ -96,7 +96,7 @@ At the conclusion of each year, the following players receive invitations to the
 *   The winners of the two Last Chance Qualifiers
 *   Last year's *Magic Online* Championship winner (Lars Dam in 2013)
 
-You can read the full details of the MOCS program [here](/en/articles/uncategorised/undated/magic-online-championship-series-2).
+You can read the full details of the MOCS program [here](/en/articles/magiconline/undated/magic-online-championship-series-2).
 
 The MOCS program will be keeping the same structure as it had prior to premier play being put on hold. Each month, our top players will have the opportunity to play in any of six MOCS Preliminary events, followed later that week by a MOCS Season Finals event. The first MOCS events will return to *Magic Online* with the July (Season 8) Preliminaries, starting on August 6, with the season finals occurring on August 9.
 
@@ -109,7 +109,7 @@ Here is a full table of MOCS events:
 **\***Indicates Make up Season  
 **\*\***The February (S3) MOCS Season already ran Preliminary events. There will only be a Finals event for this season.  
  All MOCS Finals, Player of the Year and Last Chance Qualifiers Finals start at 7 a.m. Pacific.  
-[Full information on MOCS events, including MOCS Prelim times.](/en/articles/uncategorised/undated/magic-online-championship-series-2)
+[Full information on MOCS events, including MOCS Prelim times.](/en/articles/magiconline/undated/magic-online-championship-series-2)
 
 The Return of the Pro Tour Qualifier Events
 
@@ -137,7 +137,7 @@ New *Magic Online* PTQ Structure:
 
 **Participation in *Magic Online* PTQ Preliminaries and Finals is open only to players who have not been invited to the corresponding Pro Tour.** 
 
-See the complete event rules [here](/en/articles/uncategorised/undated/pro-tour-qualifiers).
+See the complete event rules [here](/en/articles/magiconline/undated/pro-tour-qualifiers).
 
 Here is the schedule for PTQ Finals for the PTQ February PT season on *Magic Online*:
 
@@ -145,11 +145,11 @@ Here is the schedule for PTQ Finals for the PTQ February PT season on *Magic Onl
 
 Pro Tour Challenge
 
-Players who earn an invitation to a Pro Tour will also receive [an invitation to the Pro Tour Challenge](/en/articles/uncategorised/undated/pro-tour-qualifiers#challenge). This in-person event is held during the Pro Tour event and pits *Magic Online* Pro Tour Challenge invitees against one another in two-player, single-elimination tournaments for a chance to win prizes.
+Players who earn an invitation to a Pro Tour will also receive [an invitation to the Pro Tour Challenge](/en/articles/magiconline/undated/pro-tour-qualifiers#challenge). This in-person event is held during the Pro Tour event and pits *Magic Online* Pro Tour Challenge invitees against one another in two-player, single-elimination tournaments for a chance to win prizes.
 
 Prizes for the Pro Tour February 2015 Challenge and beyond have increased! Players can now win $1,500 USD plus *Magic Online* booster packs. Pro Tour Challenge tournaments will be scheduled around the applicable Pro Tour main event to ensure players are able to participate in both.
 
-See the complete schedule and event rules [here](/en/articles/uncategorised/undated/pro-tour-qualifiers#terms).
+See the complete schedule and event rules [here](/en/articles/magiconline/undated/pro-tour-qualifiers#terms).
 
 See You Online!
 

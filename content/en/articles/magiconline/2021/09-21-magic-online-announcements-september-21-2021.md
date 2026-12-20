@@ -80,7 +80,7 @@ Check in weekly for the latest updates!
 
 # Quick Links
 
-[**Premier Play Schedule – Current Season**](/en/articles/uncategorised/undated/mtgo-premier-play-2021#season3)
+[**Premier Play Schedule – Current Season**](/en/articles/magiconline/undated/mtgo-premier-play-2021#season3)
 
 [*Innistrad: Midnight Hunt* on *Magic Online*](#mid)
 
@@ -190,7 +190,7 @@ For full information on the Convention Series, including event schedules for eac
 
 On Friday, September 24, there will be an *Innistrad: Midnight Hunt* Sealed Super Qualifier with a special start time of 2 p.m. PT. The entry fee is 40 MOCS Qualifier Points (Season 3), 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the Innistrad Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#sq).
 
 * * *
 
@@ -200,13 +200,13 @@ Players looking to prove their mettle against the best players in *Magic Online*
 
 On Saturday, September 25, we have the Modern Showcase Challenge at 8 a.m. PT, and on Sunday, September 26, we finish things off with the Pioneer Showcase Challenge at 6 a.m. PT. Each of these events requires 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in December.
 
-Learn more about Showcase Challenge events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#schallenges).
+Learn more about Showcase Challenge events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#schallenges).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper, Vintage, and Standard Challenges are never pre-empted.*
 

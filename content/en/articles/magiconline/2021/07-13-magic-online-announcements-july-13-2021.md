@@ -121,13 +121,13 @@ Players looking to prove their mettle against the best players in *Magic Online*
 
 On Saturday, July 17, we have the Vintage Showcase Challenge at 10 a.m. PT, and on Sunday, July 18, we finish things off with the Legacy Showcase Challenge at 8 a.m. PT. Each of these events requires 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in August.
 
-Learn more about [Showcase Challenge events](/en/articles/uncategorised/undated/mtgo-premier-play-2021#schallenges).
+Learn more about [Showcase Challenge events](/en/articles/magiconline/undated/mtgo-premier-play-2021#schallenges).
 
 * * *
 
 ## Super Qualifiers Added in July
 
-The following Super Qualifier events have been added to the [*Magic Online* calendar](https://web.archive.org/web/20210713000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info) and [Premier Play info page](/en/articles/uncategorised/undated/mtgo-premier-play-2021):
+The following Super Qualifier events have been added to the [*Magic Online* calendar](https://web.archive.org/web/20210713000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info) and [Premier Play info page](/en/articles/magiconline/undated/mtgo-premier-play-2021):
 
 <table><thead><tr><th>&#10;			<p><strong>DATE</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>TIME</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>EVENT</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>FORMAT</strong></p>&#10;			</th>&#10;			<th>&#10;			<p><strong>FEEDS</strong></p>&#10;			</th>&#10;		</tr></thead><tbody><tr><td>&#10;			<p>Saturday, July 24, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>Limited Super Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>MH2 Sealed*</p>&#10;			</td>&#10;			<td>&#10;			<p>Upcoming Championship on <em>MTG Arena</em></p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Sunday, July 25, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>7:00 a.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>Modern Super Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>Modern</p>&#10;			</td>&#10;			<td>&#10;			<p>Upcoming Championship on <em>MTG Arena</em></p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Friday, July 30, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>2:00 p.m.</p>&#10;			</td>&#10;			<td>&#10;			<p>Pioneer Super Qualifier</p>&#10;			</td>&#10;			<td>&#10;			<p>Pioneer</p>&#10;			</td>&#10;			<td>&#10;			<p>Upcoming Championship on <em>MTG Arena</em></p>&#10;			</td>&#10;		</tr></tbody></table>
 
@@ -137,7 +137,7 @@ The following Super Qualifier events have been added to the [*Magic Online* cale
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper and Standard Challenges are never pre-empted*.
 

@@ -93,7 +93,7 @@ Check in weekly for the latest updates!
 
 ## *Grixis Cube* Ends Tomorrow
 
-The latest cube in the popular Spotlight Series ends tomorrow, September 4. It's Ryan Overturf's ([@RyanOverdrive](https://twitter.com/RyanOverdrive) on Twitter) *Grixis Cube*. Pretend that green and white don't exist for one more day and draft a Cube with deep archetypes and deeper dives into the three (and a half) supported colors! Click [here](/en/articles/uncategorised/2019/08-13-cube-spotlight-series-grixis-cube#Cubelist) for a full card list and design article talking about the Cube and the details of its awesomeness.
+The latest cube in the popular Spotlight Series ends tomorrow, September 4. It's Ryan Overturf's ([@RyanOverdrive](https://twitter.com/RyanOverdrive) on Twitter) *Grixis Cube*. Pretend that green and white don't exist for one more day and draft a Cube with deep archetypes and deeper dives into the three (and a half) supported colors! Click [here](/en/articles/magiconline/2019/08-13-cube-spotlight-series-grixis-cube#Cubelist) for a full card list and design article talking about the Cube and the details of its awesomeness.
 
 * * *
 

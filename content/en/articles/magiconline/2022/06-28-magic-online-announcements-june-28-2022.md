@@ -75,7 +75,7 @@ Check in weekly for the latest updates!
 
 [***Magic Online*** **Event Schedule**](https://web.archive.org/web/20220628000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Information**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Information**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [20th Anniversary Series Wrap-Up – Thank You!!](#thanks)
 
@@ -139,13 +139,13 @@ The schedule for the first set of Qualifiers/Super Qualifiers is shown below. We
 
 <table><tbody><tr><td><strong>Date</strong></td>&#10;			<td><strong>Time (PT)</strong></td>&#10;			<td><strong>Time (UTC)</strong></td>&#10;			<td><strong>Event</strong></td>&#10;			<td><strong>Format</strong></td>&#10;			<td><strong>Invitation</strong></td>&#10;		</tr><tr><td>Saturday, July 2, 2022</td>&#10;			<td>7:00 a.m.</td>&#10;			<td>14:00</td>&#10;			<td>Pioneer Super Qualifier</td>&#10;			<td>Pioneer</td>&#10;			<td>Regional Championship (Tabletop)</td>&#10;		</tr><tr><td>Sunday, July 3, 2022</td>&#10;			<td>7:00 a.m.</td>&#10;			<td>14:00</td>&#10;			<td>Modern Super Qualifier</td>&#10;			<td>Modern</td>&#10;			<td>Regional Championship (Tabletop)</td>&#10;		</tr><tr><td>Monday, July 4, 2022</td>&#10;			<td>6:00 a.m.</td>&#10;			<td>13:00</td>&#10;			<td>Limited Qualifier</td>&#10;			<td>SNC Limited</td>&#10;			<td>Regional Championship (Tabletop)</td>&#10;		</tr><tr><td>Friday, July 8, 2022</td>&#10;			<td>2:00 p.m.</td>&#10;			<td>21:00</td>&#10;			<td>Limited Qualifier</td>&#10;			<td>SNC Limited</td>&#10;			<td>Regional Championship (Tabletop)</td>&#10;		</tr><tr><td>Saturday, July 9, 2022</td>&#10;			<td>1:00 a.m.</td>&#10;			<td>08:00</td>&#10;			<td>Limited Qualifier</td>&#10;			<td>SNC Limited</td>&#10;			<td>Regional Championship (Tabletop)</td>&#10;		</tr><tr><td>Sunday, July 10, 2022</td>&#10;			<td>7:00 a.m.</td>&#10;			<td>14:00</td>&#10;			<td>Limited Super Qualifier</td>&#10;			<td>SNC Limited</td>&#10;			<td>Regional Championship (Tabletop)</td>&#10;		</tr></tbody></table>
 
-Additional events will be announced in late July or early August. For more details on these events *(including important details on passdown invations)*, [click here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Additional events will be announced in late July or early August. For more details on these events *(including important details on passdown invations)*, [click here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
 ## *Vintage Cube* Ends Tomorrow
 
-We've bookended this calendar with Moxen! *Vintage Cube* is back, powered up with *Streets of New Capenna*, but it's only around until tomorrow, so get in on the cubing action before time runs out! Check out [the *Vintage Cube* page](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist) for the latest updates.
+We've bookended this calendar with Moxen! *Vintage Cube* is back, powered up with *Streets of New Capenna*, but it's only around until tomorrow, so get in on the cubing action before time runs out! Check out [the *Vintage Cube* page](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist) for the latest updates.
 
 * * *
 
@@ -166,7 +166,7 @@ To enact this change, the Close and End times are being changed. Players who are
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place.
 

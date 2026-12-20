@@ -135,7 +135,7 @@ Additional details about Regional Pro Tour Qualifiers can be found [here](https
 
 A *Magic Online* Championship Series (MOCS) *Ixalan* Sealed Monthly Event is coming up on November 26! Players can enter the event with 35 Qualifier Points (QPs), and top finishers qualify for Playoff Events in the 2018 series.
 
-Monthly and Playoff Events also award top players MOCS Leaderboard Points for the year. Top players on the [Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points) at the end of the 2018 MOCS will qualify for the year-end Championship event.
+Monthly and Playoff Events also award top players MOCS Leaderboard Points for the year. Top players on the [Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points) at the end of the 2018 MOCS will qualify for the year-end Championship event.
 
 Click [here](https://web.archive.org/web/20171121000000/https://magic.wizards.com/en/content/2018-magic-online-championship-series) for more information about the 2018 MOCS events.
 

@@ -106,7 +106,7 @@ Since we started a week later than originally planned, we're going to shift the 
 
 We've got a three-week run of this classic experience from March 3 until March 24. March is a little unusual for this cube, but . . . well, we live in unusual times and the MOCS Showcase events on March 13 and 14 are worth celebrating. Life's too short not to have a little more *Vintage Cube*.
 
-For a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+For a full list of the latest changes to *Vintage Cube*, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 
@@ -134,13 +134,13 @@ Players looking to prove their mettle against the best players in *Magic Online*
 
 First up on Saturday, March 6, we have the Standard (6 a.m. PT), Modern (8 a.m. PT), and Vintage (10 a.m. PT) Showcase Challenges. Then on Sunday, March 7, we finish off with the Pioneer (6 a.m. PT), Legacy (8 a.m. PT), and *Kaldheim* Sealed (9 a.m. PT) Showcase Challenges. Each of these events requires 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in April or May.
 
-Learn more about Showcase Challenge events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#schallenges).
+Learn more about Showcase Challenge events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#schallenges).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2021).
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 
@@ -152,7 +152,7 @@ Check out [this page](https://web.archive.org/web/20210302000000/http://magic.wi
 
 ## 2020 *Magic Online* Champions Showcase Seasons 2 & 3
 
-March 13–14 is going to be an exciting weekend of *Magic Online*, featuring **both** of the remaining 2020 Champions Showcase events! Interested in playing in a Showcase event yourself? There's still time to [qualify for 2021's upcoming Champions Showcase events](/en/articles/uncategorised/undated/mtgo-premier-play-2021#calendar) happening later this year.
+March 13–14 is going to be an exciting weekend of *Magic Online*, featuring **both** of the remaining 2020 Champions Showcase events! Interested in playing in a Showcase event yourself? There's still time to [qualify for 2021's upcoming Champions Showcase events](/en/articles/magiconline/undated/mtgo-premier-play-2021#calendar) happening later this year.
 
 <table><thead><tr><td>&#10;			<p><strong>2020 Showcase</strong></p>&#10;			</td>&#10;			<td>&#10;			<p><strong>Date</strong></p>&#10;			</td>&#10;			<td>&#10;			<p><strong>Start Time</strong></p>&#10;			</td>&#10;			<td>&#10;			<p><strong>Formats</strong></p>&#10;			</td>&#10;		</tr></thead><tbody><tr><td>&#10;			<p>Season 2</p>&#10;			</td>&#10;			<td>&#10;			<p>Saturday, March 13, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>10 a.m. PST</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Vintage Cube</em> Draft, Modern</p>&#10;			</td>&#10;		</tr><tr><td>&#10;			<p>Season 3</p>&#10;			</td>&#10;			<td>&#10;			<p>Sunday, March 14, 2021</p>&#10;			</td>&#10;			<td>&#10;			<p>10 a.m. PDT</p>&#10;			</td>&#10;			<td>&#10;			<p><em>Vintage Cube</em> Draft, Modern</p>&#10;			</td>&#10;		</tr></tbody></table>
 

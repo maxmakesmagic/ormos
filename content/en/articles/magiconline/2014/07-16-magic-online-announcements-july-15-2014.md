@@ -225,7 +225,7 @@ August Promo Cards for MOCS and MOPR Rotate in Wednesday, July 30
 
   
 
-[**2014 Magic Online Championship Series**](/en/articles/uncategorised/2014/06-03-2014-mocs-full-rules)  
+[**2014 Magic Online Championship Series**](/en/articles/magiconline/2014/06-03-2014-mocs-full-rules)\
  The MOCS 2014 August Season runs from July 30, 2014, through August 27, 2014. The promo card is:
 
 [![](https://i.ormos.uk/71/d1/71d13e2057c2f24e02e26d2140cdea9c252bdce30d904c86a9236ca78f6276a7.png)  

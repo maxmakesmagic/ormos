@@ -109,7 +109,7 @@ Check in weekly for the latest updates!
 
 ## MOCS Is Gone, Long Live the MOCS!
 
-Michael Jacob will be the final player to wear the *Magic Online* Championship Series crown as we replace the series with the [*Magic Online* Champions Showcase](/en/articles/uncategorised/undated/mtgo-premier-play-2020#champshowcase). While the Showcase features a smaller field, the action will be no less intense as eight amazing players battle for $70,000 in prizes. The first Champions Showcase is Saturday, November 28, and you can follow all the coverage on [magic.gg](https://magic.gg/news) and [twitch.tv/magic](https://www.twitch.tv/magic). Look for Showcases 2 and 3 early next year.
+Michael Jacob will be the final player to wear the *Magic Online* Championship Series crown as we replace the series with the [*Magic Online* Champions Showcase](/en/articles/magiconline/undated/mtgo-premier-play-2020#champshowcase). While the Showcase features a smaller field, the action will be no less intense as eight amazing players battle for $70,000 in prizes. The first Champions Showcase is Saturday, November 28, and you can follow all the coverage on [magic.gg](https://magic.gg/news) and [twitch.tv/magic](https://www.twitch.tv/magic). Look for Showcases 2 and 3 early next year.
 
 * * *
 
@@ -123,7 +123,7 @@ Tell us how we're doing with the [MTGO Player Satisfaction Survey](https://www.s
 
 That's right! *Vintage Cube* has returned. Overflowing with iconic cards from *Magic*'s 27-year history, *Vintage Cube* ends soon on Thursday, November 19, so act quickly to draft the super-deck of your dreams!
 
-You can view the change list below or, for a full card list, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+You can view the change list below or, for a full card list, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 **Change List**
 
@@ -150,7 +150,7 @@ The alternative play schedule that was announced in the *Zendikar Rising* set ar
 
 On Saturday, November 21, there will be a *Zendikar Rising* Sealed Split Championship Qualifier at 7 a.m. PT! The entry fee is 40 MOCS Qualifier Points. The winner qualifies for the *Kaldheim* Split Championship on *MTG Arena*.
 
-Learn more about Split Championship Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#ptq).
+Learn more about Split Championship Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#ptq).
 
 * * *
 
@@ -158,13 +158,13 @@ Learn more about Split Championship Qualifier events [here](/en/articles/uncateg
 
 On Sunday, November 22, there will be a *Zendikar Rising* Sealed Super Qualifier at 7 a.m. PT! The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the *Kaldheim* Split Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#sq).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

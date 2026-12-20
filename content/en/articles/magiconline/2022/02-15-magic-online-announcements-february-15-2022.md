@@ -83,7 +83,7 @@ Check in weekly for the latest updates!
 
 [***Magic Online*** **Event Schedule**](https://web.archive.org/web/20220215000000/https://magic.wizards.com/en/content/schedule-magic-online-products-game-info)
 
-[**2022 Premier Play Information**](/en/articles/uncategorised/undated/2022-magic-online-premier-play-program)
+[**2022 Premier Play Information**](/en/articles/magiconline/undated/2022-magic-online-premier-play-program)
 
 [*Black Is Magic* Celebration](#SLD)
 
@@ -143,7 +143,7 @@ The fan-favorite *Vintage Cube* returns earlier than ever this year with new car
 
 On Friday, February 18, there will be a *Kamigawa: Neon Dynasty* Sealed Super Qualifier with a special start time of 2 p.m. PT (22:00 UTC). The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the New Capenna Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
@@ -153,7 +153,7 @@ Players looking to prove their mettle against the best players in *Magic Online*
 
 On Saturday, February 19, we have the Modern Showcase Challenge at 8 a.m. PT (16:00 UTC), and on Sunday, February 20, we finish things off with the Pioneer Showcase Challenge at 6 a.m. PT (14:00). Each of these events requires 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in April.
 
-Learn more about Showcase Challenge events [here](/en/articles/uncategorised/undated/mocs-step-1-showcase-challenges-last-chance-events).
+Learn more about Showcase Challenge events [here](/en/articles/magiconline/undated/mocs-step-1-showcase-challenges-last-chance-events).
 
 * * *
 
@@ -161,13 +161,13 @@ Learn more about Showcase Challenge events [here](/en/articles/uncategorised/und
 
 On Monday, February 21, there will be a *Kamigawa: Neon Dynasty* Sealed Qualifier with a start time of 7 a.m. PT (15:00 UTC). The event costs 40 Season 1 QPs, and the winner will earn an invitation to the New Capenna Championship event on *MTG Arena*.
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-qualifiers-super-qualifiers).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-qualifiers-super-qualifiers).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place.
 

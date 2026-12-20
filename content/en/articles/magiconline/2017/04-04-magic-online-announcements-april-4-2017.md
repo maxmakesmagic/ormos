@@ -160,7 +160,7 @@ Season 6 of Vintage Super League concludes tonight! Tune it at 5 p.m. PT on [twi
 
 ***Modern Masters 2017* events end on April 12**
 
-*Modern Masters 2017* is on *Magic Online*! Jump in a queue and get ready to Draft like a master before its gone! [Find out more details here](/en/articles/uncategorised/2017/03-15-modern-masters-2017-edition-events-and-constructed-event-changes).
+*Modern Masters 2017* is on *Magic Online*! Jump in a queue and get ready to Draft like a master before its gone! [Find out more details here](/en/articles/magiconline/2017/03-15-modern-masters-2017-edition-events-and-constructed-event-changes).
 
 [Top](#top)
 

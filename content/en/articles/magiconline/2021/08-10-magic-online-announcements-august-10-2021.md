@@ -179,7 +179,7 @@ In case you missed it, be sure to check out all the *Magic Online* release info 
 
 The latest qualifying season for the *Magic Online* Champions Showcase wraps up tomorrow, August 11 at 10 a.m. Pacific (17:00 UTC).
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#ptq).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#ptq).
 
 * * *
 
@@ -187,7 +187,7 @@ Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo
 
 The new qualifying season for the *Magic Online* Champions Showcase begins tomorrow, August 11 at 10 a.m. Pacific (17:00 UTC). Qualifier Points earned in Leagues, Queues, and Scheduled Events can be used to enter Qualifiers, Super Qualifiers, Showcase Challenges between August 14 and December 12.
 
-See the full event schedule and more details [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#ptq).
+See the full event schedule and more details [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#ptq).
 
 * * *
 
@@ -195,7 +195,7 @@ See the full event schedule and more details [here](/en/articles/uncategorised/u
 
 On Saturday, August 14, there will be a *Modern Horizons 2* Sealed Super Qualifier with a start time of 1 a.m. PT! The entry fee is 40 MOCS Qualifier Points (Season 3), 50 Event Tickets, or 500 Play Points. The top two finishers qualify for an upcoming Set Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#sq).
 
 * * *
 
@@ -203,7 +203,7 @@ Learn more about Super Qualifier events [here](/en/articles/uncategorised/undate
 
 On Sunday, August 15, there will be a Modern Super Qualifier with a start time of 7 a.m. PT! The entry fee is 40 MOCS Qualifier Points (Season 3), 40 Event Tickets, or 400 Play Points. The top two finishers qualify for an upcoming Set Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#sq).
 
 *Note: This is a change from the original announcement—the October 17 event that was formerly a Super Qualifier is now a Qualifier instead.*
 
@@ -217,7 +217,7 @@ Showcase Qualifiers are scheduled as follows:
 
 <table><thead><tr><th><strong>DATE</strong></th>&#10;			<th><strong>TIME</strong></th>&#10;			<th><strong>EVENT</strong></th>&#10;			<th><strong>FORMAT</strong></th>&#10;			<th><strong>INVITATION</strong></th>&#10;		</tr></thead><tbody><tr><td>Saturday, August 14, 2021</td>&#10;			<td>8:00 a.m.</td>&#10;			<td>Modern Showcase Qualifier</td>&#10;			<td>Modern</td>&#10;			<td>Season 2 Showcase</td>&#10;		</tr><tr><td>Sunday, August 15, 2021</td>&#10;			<td>6:00 a.m.</td>&#10;			<td>Pioneer Showcase Qualifier</td>&#10;			<td>Pioneer</td>&#10;			<td>Season 2 Showcase</td>&#10;		</tr><tr><td>Saturday, August 21, 2021</td>&#10;			<td>10:00 a.m.</td>&#10;			<td>Vintage Showcase Qualifier</td>&#10;			<td>Vintage</td>&#10;			<td>Season 2 Showcase</td>&#10;		</tr><tr><td>Sunday, August 22, 2021</td>&#10;			<td>8:00 a.m.</td>&#10;			<td>Legacy Showcase Qualifier</td>&#10;			<td>Legacy</td>&#10;			<td>Season 2 Showcase</td>&#10;		</tr></tbody></table>
 
-Learn more about Showcase Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#shq).
+Learn more about Showcase Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#shq).
 
 * * *
 
@@ -229,13 +229,13 @@ These five-round events cost either 30 Event Tickets plus 40 Qualifier Points, o
 
 Note that Limited, Standard, and Pauper Preliminaries during this period will fire normally.
 
-Learn more about Last Chance events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#slce).
+Learn more about Last Chance events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#slce).
 
 * * *
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 *Magic Online*'s Format Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper and Standard Challenges are never pre-empted.*
 

@@ -85,7 +85,7 @@ Here are the previous articles in the "Booster Draft" series:
 
 "[Booster Draft, Part 3](/en/articles/feature/2015/02-03-booster-draft-part-3)"
 
-I'll be using [an actual draft](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=mtgo7974043) that I played recently on *Magic Online*. It was the Top 8 of a large tournament called the [*Magic Online* Championship Series](/en/articles/uncategorised/undated/magic-online-championship-series-2), so the stakes were high and the competition was stiff.
+I'll be using [an actual draft](https://web.archive.org/web/20150223000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=mtgo7974043) that I played recently on *Magic Online*. It was the Top 8 of a large tournament called the [*Magic Online* Championship Series](/en/articles/magiconline/undated/magic-online-championship-series-2), so the stakes were high and the competition was stiff.
 
 # Pack 1
 

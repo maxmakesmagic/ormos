@@ -139,7 +139,7 @@ The Eight-Player Queue is available for Standard and Modern. Winning the first m
 
 ### Constructed Daily Event—Standard and Modern formats
 
-**Start Times:** [See Schedule](/en/articles/uncategorised/2016/02-17-events-schedule)  
+**Start Times:** [See Schedule](/en/articles/magiconline/2016/02-17-events-schedule)\
 **Location:** Constructed Scheduled  
 **Entry Options:**
 
@@ -161,7 +161,7 @@ You’ll also see the prize structure provides some very good rewards for those 
 
 ### Constructed Daily Event—Legacy, Vintage, and Pauper formats
 
-**Start Times:** [See Schedule](/en/articles/uncategorised/2016/02-17-events-schedule)  
+**Start Times:** [See Schedule](/en/articles/magiconline/2016/02-17-events-schedule)\
 **Location:** Constructed Scheduled  
 **Entry Options:**
 

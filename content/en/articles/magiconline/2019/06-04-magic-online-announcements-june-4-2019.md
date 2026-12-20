@@ -111,7 +111,7 @@ You can find more information about the new Play Lobby [here](/en/articles/magic
 
 Vintage Cube will be leaving us when *Modern Horizons* events begin on Thursday. Come play the Cube that started it all for a few more days.
 
-To see the full card list and most recent changes, click [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+To see the full card list and most recent changes, click [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 

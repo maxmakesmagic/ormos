@@ -119,7 +119,7 @@ The *Magic Online* Championship Series has a lot going on over the next month. B
 
 There are also two MOCS Monthly events coming up (also both at 7 a.m. PT): Friday, December 29, will feature *Ixalan* Sealed, and Sunday, January 7, will feature Modern. Players can enter either event with 35 Qualifier Points (QPs), and top finishers qualify for Playoff Events in the 2018 series.
 
-Monthly and Playoff Events also award top players MOCS Leaderboard Points for the year. Top players on the [Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points) at the end of the 2018 MOCS will qualify for the year-end Championship event.
+Monthly and Playoff Events also award top players MOCS Leaderboard Points for the year. Top players on the [Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points) at the end of the 2018 MOCS will qualify for the year-end Championship event.
 
 Click [here](https://web.archive.org/web/20171219000000/https://magic.wizards.com/en/content/2018-magic-online-championship-series) for more information about the 2018 MOCS events.
 

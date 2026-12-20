@@ -85,7 +85,7 @@ Check in weekly for the latest updates!
 
 ***Vintage Cube* Drafts are ongoing. Go draft!**
 
-*Vintage Cube* Drafts are currently available through January 4. For more information on the Cube, including changes from the previous Cube and a full card list, check [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+*Vintage Cube* Drafts are currently available through January 4. For more information on the Cube, including changes from the previous Cube and a full card list, check [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 [Top](#top)
 

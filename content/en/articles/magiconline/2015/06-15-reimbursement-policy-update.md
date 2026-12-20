@@ -68,7 +68,7 @@ render_recovery:
   - magiconlinefeedback@wizards.com
   occurrences: 1
 ---
-Last October, we made a few changes to *Magic Online*’s reimbursement process. If you missed it, you can read Robert Schuster's write-up [here](/en/articles/uncategorised/2014/10-27-reimbursement-policy-update). Since we made those changes, we have continued to listen and, as a result of your feedback, we are rolling out additional updates on Wednesday, June 17.
+Last October, we made a few changes to *Magic Online*’s reimbursement process. If you missed it, you can read Robert Schuster's write-up [here](/en/articles/magiconline/2014/10-27-reimbursement-policy-update). Since we made those changes, we have continued to listen and, as a result of your feedback, we are rolling out additional updates on Wednesday, June 17.
 
 * * *
 

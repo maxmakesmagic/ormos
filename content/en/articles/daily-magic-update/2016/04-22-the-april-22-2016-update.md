@@ -85,7 +85,7 @@ Send off Yo! MTG Taps! in style by listening to their final episode.
 
 1.  [Vintage 101: VSL Season Five with Randy Buehler!](http://www.mtggoldfish.com/articles/vintage-101-vsl-season-five-with-randy-buehler) | MTGGoldfish | Islandswamp
 
-With the [newest season of Vintage Super League](/en/articles/uncategorised/2016/04-20-announcing-community-super-league) starting up Tuesday (followed by Community Super League Thursday), now's a great time to learn more about Vintage straight from the maestro of VSL, Randy Buehler.
+With the [newest season of Vintage Super League](/en/articles/magiconline/2016/04-20-announcing-community-super-league) starting up Tuesday (followed by Community Super League Thursday), now's a great time to learn more about Vintage straight from the maestro of VSL, Randy Buehler.
 
 1.  [You all liked old paperwork more than I anticipated. Here's more—Expansion submission form & sample *Ice Age* form, circa 1995-96](https://www.reddit.com/r/magicTCG/comments/4fwro8/you_all_liked_old_paperwork_more_than_i/)
 

@@ -128,7 +128,7 @@ Decklists and additional information about Throwback Standard Gauntlet 9: Rece
 
 **Standard MOCS Playoff this Saturday, November 11**
 
-The fourth quarter of competition in the *Magic Online* Championship Series (MOCS) culminates on November 11 for the final [Playoff Event](https://web.archive.org/web/20171107000000/http://magic.wizards.com/en/content/2017-magic-online-championship-series#PlayoffEvents) of the 2017 series! Big prizes, the chance to move up the [MOCS Leaderboard](/en/articles/uncategorised/undated/magic-online-leaderboard-points), plus invitations to the *Magic Online* Championship and *Pro Tour Rivals of Ixalan* are all on the line in this event.
+The fourth quarter of competition in the *Magic Online* Championship Series (MOCS) culminates on November 11 for the final [Playoff Event](https://web.archive.org/web/20171107000000/http://magic.wizards.com/en/content/2017-magic-online-championship-series#PlayoffEvents) of the 2017 series! Big prizes, the chance to move up the [MOCS Leaderboard](/en/articles/magic-online-results/undated/magic-online-leaderboard-points), plus invitations to the *Magic Online* Championship and *Pro Tour Rivals of Ixalan* are all on the line in this event.
 
 Learn more about the 2017 *Magic Online* Championship Series and how to qualify for future Playoff Events [here](https://web.archive.org/web/20171107000000/http://magic.wizards.com/en/content/2017-magic-online-championship-series).
 

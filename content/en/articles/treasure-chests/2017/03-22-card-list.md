@@ -36,7 +36,7 @@ archive_source:
 <details id="capture-details"><summary>Sources and checksums (1)</summary><ul><li>2017-03-27 17:27:44 UTC · <a href="http://magic.wizards.com/en/MTGO/articles/archive/magic-online/treasure-chest-card-list-info">Original URL</a> · Common Crawl: crawl-data/CC-MAIN-2017-13/segments/1490218189490.1/warc/CC-MAIN-20170322212949-00314-ip-10-233-31-227.ec2.internal.warc.gz, offset 226881085, length 34683<br>SHA-256: <code>b3cbbf6bd93eee71337119d4849a5854bf0e32e27c8a67f6673a8e43d41683fa</code></li></ul></details>
 <div id="transcript">
 <p id="chest-sections"><a href="#b2">Treasure Chest Contents</a> · <a href="#b10">Treasure Chest C16/CN2 Cards</a> · <a href="#b14">Treasure Chest Play Points</a> · <a href="#b17">Treasure Chest Curated Card List</a> · <a href="#b21">Curated Treasure Chest Card List</a></p>
-<p id="b0">Treasure Chests are a type of prize on Magic Online! Details about Treasure Chest contents can be found in the dropdowns below. For more information about Magic Online Treasure Chests, read the full announcement article <a href="/en/articles/uncategorised/2016/09-29-announcing-treasure-chests">here</a>.</p>
+<p id="b0">Treasure Chests are a type of prize on Magic Online! Details about Treasure Chest contents can be found in the dropdowns below. For more information about Magic Online Treasure Chests, read the full announcement article <a href="/en/articles/magiconline/2016/09-29-announcing-treasure-chests">here</a>.</p>
 <p id="b1">Last Updated: 3/22/2017</p>
 <h2 id="b2">Treasure Chest Contents</h2>
 <p id="b3">The following is a breakdown of what you can expect to find in each slot of a Magic Online Treasure Chest.</p>

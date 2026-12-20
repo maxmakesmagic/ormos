@@ -134,7 +134,7 @@ Now's your chance to win one copy of every Modern-legal set in the *Magic Online
 
 Since the start of [*Modern Masters 2015 Edition* Release Events](/en/articles/magiconline/2015/05-04-modern-masters-2015-edition-event-schedule), the Modern format has taken center stage on *Magic Online*—and the celebration doesn't stop there. Whether you're looking to get into Modern, already love the format, or are just looking for some sweet promos, the [Modern Festival](/en/articles/magiconline/2015/05-11-magic-online-modern-festival) has something for you.
 
-The [Modern Festival Preliminaries](/en/articles/magiconline/2015/05-11-magic-online-modern-festival#ModernPrelims) only last through tonight, so today is your last chance to get into the finals! Modern Festival Preliminaries run on the same schedule as the Modern Daily normally does, which you can find the schedule for [here](/en/articles/uncategorised/2016/02-17-events-schedule#calendar).
+The [Modern Festival Preliminaries](/en/articles/magiconline/2015/05-11-magic-online-modern-festival#ModernPrelims) only last through tonight, so today is your last chance to get into the finals! Modern Festival Preliminaries run on the same schedule as the Modern Daily normally does, which you can find the schedule for [here](/en/articles/magiconline/2016/02-17-events-schedule#calendar).
 
 Get the full Modern Festival [event details](/en/articles/magiconline/2015/05-11-magic-online-modern-festival).
 
@@ -240,12 +240,12 @@ General | A sales tax of 8.5% will now be charged for purchases from Tennessee.
 
 **July 4**—[Season 7 *Magic Online* Championship Series Finals](https://web.archive.org/web/20150630000000/http://magic.wizards.com/en/2015-magic-online-championship-series#2015schedule) 7:00 a.m. Pacific (14:00 UTC)
 
-**July 15-July 17**—[Modern Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
+**July 15-July 17**—[Modern Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
 
-**July 15-July 18**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
+**July 15-July 18**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule)
 
-**July 18**—[Modern Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 9:00 a.m. Pacific (16:00 UTC)
+**July 18**—[Modern Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 9:00 a.m. Pacific (16:00 UTC)
 
-**July 19**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 7:00 a.m. Pacific (14:00 UTC)
+**July 19**—[*Dragons of Tarkir/Fate Reforged* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-battle-for-zendikar#schedule) 7:00 a.m. Pacific (14:00 UTC)
 
 [Top](#top)

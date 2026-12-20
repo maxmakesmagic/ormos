@@ -113,7 +113,7 @@ Shockingly, another edition of [Sperling's Sick of It](http://www.channelfirebal
     >
     > — Worth Wollpert (@mtgworth) [January 27, 2016](https://twitter.com/mtgworth/status/692354336387633154)
 
-That's right, you can start playing *Oath of the Gatewatch* this Friday on *Magic Online*! What new mana system is Worth talking about? You can read a bit more about it in [Alli Medwin's article today](/en/articles/uncategorised/2016/01-27-the-costs-of-costs) and in yesterday's [*Magic Online* Announcements](/en/articles/magiconline/2016/01-26-magic-online-announcements-january-26-2016).
+That's right, you can start playing *Oath of the Gatewatch* this Friday on *Magic Online*! What new mana system is Worth talking about? You can read a bit more about it in [Alli Medwin's article today](/en/articles/magiconline/2016/01-27-the-costs-of-costs) and in yesterday's [*Magic Online* Announcements](/en/articles/magiconline/2016/01-26-magic-online-announcements-january-26-2016).
 
 # Top 25
 

@@ -141,7 +141,7 @@ On Saturday, September 4, there will be a Legacy Super Qualifier with a start ti
 
 *PLEASE NOTE: The 2 Mythic Token entry option used for previous Super Qualifiers during All Access will not be available for the 2021 Convention Series.*
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#sq).
 
 * * *
 
@@ -149,7 +149,7 @@ Learn more about Super Qualifier events [here](/en/articles/uncategorised/undate
 
 On Sunday, September 5, there will be a Vintage Qualifier with a start time of 7 a.m. PT. The event costs 40 Season 3 QPs, and the winner will earn an invitation to the *Innistrad* Set Championship event on *MTG Arena*.
 
-Learn more about Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2021#ptq).
+Learn more about Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2021#ptq).
 
 * * *
 
@@ -170,7 +170,7 @@ In case you missed it, be sure to check out all the *Magic Online* release info 
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/uncategorised/undated/mtgo-premier-play-2021) to get started today.
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats and provide excellent prizes for those looking to test their mettle in their favorite formats. [Learn more about Premier Play qualification](/en/articles/magiconline/undated/mtgo-premier-play-2021) to get started today.
 
 **Magic Online**'sFormat Challenges run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: Pauper and Standard Challenges are never pre-empted.*
 

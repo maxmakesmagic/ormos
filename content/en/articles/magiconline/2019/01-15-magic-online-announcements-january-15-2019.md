@@ -97,7 +97,7 @@ For more information, check out the latest updates in Alli's release article [he
 
 In the mood for some Vintage Cube? Now's your last chance to get in on the classic action before the release of *Ravnica Allegiance* on MTGO! It's nothing like any other cube out there, and it's overflowing with iconic cards from *Magic*'s entire 25-year history. Vintage Cube ends January 17, so try it out today!
 
-See the full card list and the most recent changes [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+See the full card list and the most recent changes [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 

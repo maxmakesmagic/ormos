@@ -75,7 +75,7 @@ Every Tuesday, we round up all of the biggest *Magic Online* news and post it ri
 
 More Daily Events Start Friday, August 22
 
-As part of our ongoing analysis of player trends and event popularity, we’ve decided to add additional events to the daily event schedule on Fridays, Saturdays and Sundays starting on Friday, 8/22. Entry and prize structures for these new events will be the same as existing Constructed and Sealed daily events. The [Event Schedule](/en/articles/uncategorised/2016/02-17-events-schedule) will be updated with these new events on Wednesday, 8/20.
+As part of our ongoing analysis of player trends and event popularity, we’ve decided to add additional events to the daily event schedule on Fridays, Saturdays and Sundays starting on Friday, 8/22. Entry and prize structures for these new events will be the same as existing Constructed and Sealed daily events. The [Event Schedule](/en/articles/magiconline/2016/02-17-events-schedule) will be updated with these new events on Wednesday, 8/20.
 
 Participate In Our *Magic Online* User Study
 
@@ -85,7 +85,7 @@ Reminder: The August MOCS and MOPR Seasons End Soon
 
 As a reminder, the August MOCS and MOPR seasons come to a close on Wednesday, August 27. Less than ten days left to get the promo cards pictured below! If you missed them last week, get a sneak-peek at September's cards in [last week's blog](/en/articles/magiconline/2014/08-12-magic-online-announcements-august-12-2014#mocs).
 
-[**2014 Magic Online Championship Series**](/en/articles/uncategorised/2014/06-03-2014-mocs-full-rules)  
+[**2014 Magic Online Championship Series**](/en/articles/magiconline/2014/06-03-2014-mocs-full-rules)\
  The MOCS 2014 August Season runs from July 30, 2014, through August 27, 2014. The promo card is:
 
 [![](https://i.ormos.uk/71/d1/71d13e2057c2f24e02e26d2140cdea9c252bdce30d904c86a9236ca78f6276a7.png)  

@@ -114,7 +114,7 @@ Once you have your password, you'll set a Security Question and Security Answer.
 
 ![Image](https://i.ormos.uk/c0/b3/c0b3d0602430bc87e509bade05e687feaf7e3a5cfc1bd3e09b749d8a9098ea24.png)
 
-Make sure to read the *Magic Online* [User Agreement](/en/articles/uncategorised/2016/06-15-magic-online-user-agreement) and [Privacy Policy](/en/articles/magiconline/2014/02-05-magic-online-privacy-policy)!
+Make sure to read the *Magic Online* [User Agreement](/en/articles/magiconline/2016/06-15-magic-online-user-agreement) and [Privacy Policy](/en/articles/magiconline/2014/02-05-magic-online-privacy-policy)!
 
 ![Image](https://i.ormos.uk/23/e8/23e8f914876298b34442034a33446da436c83b87048b1f24b5727b0561151cd0.png)
 

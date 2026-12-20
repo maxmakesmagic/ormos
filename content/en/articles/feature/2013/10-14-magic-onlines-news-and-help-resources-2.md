@@ -175,7 +175,7 @@ If you're in a rush to get playing, you can still get news about *Magic Online* 
 
 # Event Calendar
 
-The [Event Calendar](/en/articles/uncategorised/2016/02-17-events-schedule) will be one of your most useful resources for *Magic Online*. In one convenient place, you'll find:
+The [Event Calendar](/en/articles/magiconline/2016/02-17-events-schedule) will be one of your most useful resources for *Magic Online*. In one convenient place, you'll find:
 
 *   A master calendar of upcoming *Magic Online* events and important dates
 *   Daily Events schedule

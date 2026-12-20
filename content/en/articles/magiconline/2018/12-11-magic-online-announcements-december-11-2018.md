@@ -127,7 +127,7 @@ Redemptions for regular *Core Set 2019* sets return Wednesday at 10 a.m. PT. Set
 
 [Black Lotus](https://web.archive.org/web/20181211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus), [Ancestral Recall](https://web.archive.org/web/20181211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall), [Demonic Tutor](https://web.archive.org/web/20181211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor) . . . no, that's not just a list of absurdly powerful old *Magic* cards (though, it's also that), it's a tiny sample of what you can find in the Vintage Cube on *Magic Online*. It's nothing like any other cube out there, and it's overflowing with iconic cards from *Magic*'s entire 25-year history. Draft the super-deck of your dreams.
 
-Vintage Cube runs December 19 through January 17. To see the full card list and the most recent changes, go [here](/en/articles/uncategorised/2016/11-30-vintage-cube-cardlist).
+Vintage Cube runs December 19 through January 17. To see the full card list and the most recent changes, go [here](/en/articles/magiconline/2016/11-30-vintage-cube-cardlist).
 
 * * *
 

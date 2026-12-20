@@ -123,7 +123,7 @@ For just this week, our Chaos Drafts are going to take only the top sets! Every 
 *   *Double Masters*
 *   *Vintage Masters*
 
-For more info on MTGO Limited Events, click [here](/en/articles/uncategorised/undated/magic-online-limited-events).
+For more info on MTGO Limited Events, click [here](/en/articles/magiconline/undated/magic-online-limited-events).
 
 * * *
 
@@ -143,7 +143,7 @@ The alternative play schedule that was announced in the *Zendikar Rising* set ar
 
 On Friday, December 4, there will be a Modern Super Qualifier with a special start time of 2 p.m. PT! The entry fee is 40 MOCS Qualifier Points, 40 Event Tickets, or 400 Play Points. The top two finishers qualify for the *Kaldheim* Split Championship on *MTG Arena*.
 
-Learn more about Super Qualifier events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#sq).
+Learn more about Super Qualifier events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#sq).
 
 * * *
 
@@ -153,13 +153,13 @@ Players looking to prove their mettle against the best players in *Magic Online*
 
 First up on Saturday, December 5, we have the Standard (6 a.m. PT), Modern (8 a.m. PT), and Vintage (10 a.m. PT) Showcase Challenges. Then on Sunday, December 6, we finish off with the Pioneer (6 a.m. PT), Legacy (8 a.m. PT), and *Zendikar Rising* Sealed (9 a.m. PT) Showcase Challenges. Each of these events requires 40 QPs to enter. The Top 8 finishers from each event will earn a qualification token to enter the appropriate Showcase Qualifier in December.
 
-Learn more about Showcase Challenge events [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020#schallenges).
+Learn more about Showcase Challenge events [here](/en/articles/magiconline/undated/mtgo-premier-play-2020#schallenges).
 
 * * *
 
 ## Showcase Last Chance Events
 
-If you haven't earned an invite for the Format Showcase Qualifier of your choice, your final attempts to make it in will take place Sunday through Wednesday in the MOCS Showcase Last Chance Events. Players who finish with 5 wins will earn an Entry Token for the Showcase Qualifier in that format. Visit the [Premier Play info page](/en/articles/uncategorised/undated/mtgo-premier-play-2020#slce) for more details.
+If you haven't earned an invite for the Format Showcase Qualifier of your choice, your final attempts to make it in will take place Sunday through Wednesday in the MOCS Showcase Last Chance Events. Players who finish with 5 wins will earn an Entry Token for the Showcase Qualifier in that format. Visit the [Premier Play info page](/en/articles/magiconline/undated/mtgo-premier-play-2020#slce) for more details.
 
 * * *
 
@@ -188,7 +188,7 @@ There will be new changes to QP earnings that will take effect on December 9. Th
 
 ## *Magic Online* Format Challenges Every Weekend
 
-Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/uncategorised/undated/mtgo-premier-play-2020).
+Format Challenges are the first step toward qualifying for Premier Play through your favorite *Magic* formats. To learn more about Premier Play qualification, click [here](/en/articles/magiconline/undated/mtgo-premier-play-2020).
 
 *Magic Online*'s Format Challenges now run once on Saturdays and once on Sundays for each Constructed format! On weekends featuring Showcase Challenge events, the Format Challenge that starts at either 6 a.m., 8 a.m., or 10 a.m. Pacific time is pre-empted by the Showcase Challenge—Format Challenges scheduled at other times remain in place. *NOTE: The Pauper Challenge is never pre-empted.*
 

@@ -122,13 +122,13 @@ There will be an extended downtime on Wednesday, January 28, for Magic Online. E
 
 **January 14-January 28**—[Legacy Cube and *Odyssey* Flashback Draft Queues](/en/articles/magiconline/2015/01-05-resolve-to-legacy-cube) 
 
-**January 21-January 23**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 
+**January 21-January 23**—[Standard Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
-**January 24**—[Standard Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 9:00 a.m. Pacific (17:00 UTC)
+**January 24**—[Standard Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 9:00 a.m. Pacific (17:00 UTC)
 
-**January 21-January 24**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 
+**January 21-January 24**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule)
 
-**January 25**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
+**January 25**—[*Khans of Tarkir* Sealed Pro Tour Qualifier Finals](/en/articles/magiconline/undated/pro-tour-qualifiers#schedule) 7:00 a.m. Pacific (15:00 UTC)
 
 **January 30-February 2**—[*Fate Reforged* Prerelease Events](/en/articles/magiconline/2014/01-12-fate-reforged-prerelease-and-release-events#prerelease) 
 

@@ -117,7 +117,7 @@ To register for a *Magic Online* Regional Pro Tour Qualifier, a player who is qu
 
 *Magic Online* Regional Pro Tour Qualifiers will be capped at 212 players, so sign up early if you intend to play.
 
-The Top 8 players will receive invitations to compete in the second Pro Tour of 2016, as well as an invitation to play in the [Pro Tour Challenge event](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#challenge) at that Pro Tour.
+The Top 8 players will receive invitations to compete in the second Pro Tour of 2016, as well as an invitation to play in the [Pro Tour Challenge event](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch#challenge) at that Pro Tour.
 
 The format for these Regional Pro Tour Qualifiers is Standard Constructed.
 

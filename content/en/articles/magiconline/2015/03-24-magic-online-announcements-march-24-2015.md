@@ -129,7 +129,7 @@ There's a double Pro Tour Qualifier Finals weekend coming up! Players can qualif
 
 Not much of a Modern player? Qualify for the Sunday, March 29, *Khans of Tarkir/Fate Reforged* Sealed PTQ Finals from Wednesday, March 25, through Saturday, March 28.
 
-Not familiar with Pro Tour Qualifiers on *Magic Online*? Learn how to qualify for Pro Tour *Magic Origins* from the comfort of your computer [here](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2).
+Not familiar with Pro Tour Qualifiers on *Magic Online*? Learn how to qualify for Pro Tour *Magic Origins* from the comfort of your computer [here](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2).
 
 * * *
 
@@ -147,13 +147,13 @@ Not familiar with Pro Tour Qualifiers on *Magic Online*? Learn how to qualify fo
 
 # Upcoming Events
 
-**March 25-March 27**—[Modern Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule)
+**March 25-March 27**—[Modern Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule)
 
-**March 28**—[Modern Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule) 9:00 a.m. Pacific (16:00 UTC)
+**March 28**—[Modern Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule) 9:00 a.m. Pacific (16:00 UTC)
 
-**March 25-March 28**—[*Khans of Tarkir/Fate Reforged* Pro Tour Qualifier Preliminaries](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule)
+**March 25-March 28**—[*Khans of Tarkir/Fate Reforged* Pro Tour Qualifier Preliminaries](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule)
 
-**March 29**—[*Khans of Tarkir/Fate Reforged* Pro Tour Qualifier Finals](/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2#schedule) 9:00 a.m. Pacific (16:00 UTC)
+**March 29**—[*Khans of Tarkir/Fate Reforged* Pro Tour Qualifier Finals](/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2#schedule) 9:00 a.m. Pacific (16:00 UTC)
 
 **March 18-April 1**—[Legacy Cube Events](/en/articles/magiconline/2015/03-10-magic-online-announcements-march-10-2015#legacycube)
 
