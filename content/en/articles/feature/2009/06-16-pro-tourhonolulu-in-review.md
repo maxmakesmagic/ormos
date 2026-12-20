@@ -104,7 +104,7 @@ The best players in the world came together at [Pro Tour–Honolulu](/en/events/
 
 Richard Hagon was on hand at the Pro Tour from start to finish, and his trusty audio recorder caught all the action. Join him as he recaps the event, covers key matches, and even sits down for exclusive interviews with Wizards of the Coast R&D members Erik Lauer, Tom LaPille, and Bill McQuillan.
 
-*   **[Podcast: Honolulu Highlights and Wizards Interviews](/en/articles/podcast/2009/06-05-podcasting-from-pro-tourhonolulu)**
+*   **[Podcast: Honolulu Highlights and Wizards Interviews](/en/articles/podcasts/2009/06-05-podcasting-from-pro-tourhonolulu)**
 
 And if you missed the Top 8 webcast, Evan Erwin has edited the finals down to highlight clips that you can watch right here. If you want the full story, sit back and check out the [complete Top 8 videos](/en/events/2004/webcast/magic-the-gathering-webcast-schedule).
 

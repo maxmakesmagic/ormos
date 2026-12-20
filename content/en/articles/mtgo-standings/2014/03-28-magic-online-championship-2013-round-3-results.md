@@ -6,7 +6,7 @@ path: /en/articles/mtgo-standings/2014/03-28-magic-online-championship-2013-roun
 title: MAGIC ONLINE CHAMPIONSHIP 2013 ROUND 3 RESULTS
 published: '2014-03-28'
 column_slug: mtgo-standings
-column: MTGO Standings
+column: Magic Online Standings
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast

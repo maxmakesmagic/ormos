@@ -97,7 +97,7 @@ The weekend showcased a new Extended field filled with Zoo variants, Dredge, and
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/events/2009/ptaus09/pro-touraustin-blog-day-2">&#10;        <div>&#10;          <img src="https://i.ormos.uk/0d/2e/0d2e88eb6aefab4de96d5a01185ae56206ce1cbcca620ec3f29f8c2481cd0f8e.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/podcast/2009/10-16-podcasting-from-pro-touraustin">&#10;        <div>&#10;          <img src="https://i.ormos.uk/21/7b/217b289dc5ef51353d7151aa062877fccf738b0d008b17b45fd0c5865b3cf6be.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/events/2009/ptaus09/pro-touraustin-blog-day-2">&#10;        <div>&#10;          <img src="https://i.ormos.uk/0d/2e/0d2e88eb6aefab4de96d5a01185ae56206ce1cbcca620ec3f29f8c2481cd0f8e.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/podcasts/2009/10-16-podcasting-from-pro-touraustin">&#10;        <div>&#10;          <img src="https://i.ormos.uk/21/7b/217b289dc5ef51353d7151aa062877fccf738b0d008b17b45fd0c5865b3cf6be.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *Click on the images to navigate to the Coverage Blog and the Austin Podcasts.* 
 

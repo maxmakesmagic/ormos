@@ -108,7 +108,7 @@ On Theros, folks better keep their eyes down. Seems to me like there are gorgons
 
 Before you get upset, I didn't forget about the beautifully dangerous [Hythonia the Cruel](https://web.archive.org/web/20140219000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hythonia+the+Cruel)—I just wanted to make sure you knew this was available: 
 
-[![](https://i.ormos.uk/8a/61/8a61c2d0a520f3d19032c957df530142809b8ac5c58db3f22057755a40325109.jpg)](/en/articles/wallpaper/2013/10-30-wallpaper-of-the-week-hythonia-the-cruel)  
+[![](https://i.ormos.uk/8a/61/8a61c2d0a520f3d19032c957df530142809b8ac5c58db3f22057755a40325109.jpg)](/en/articles/wallpapers/2013/10-30-wallpaper-of-the-week-hythonia-the-cruel)
 
 This is all ancient history, though. What we really want to see is the new *Born of the Gods* Gorgon, right? Well, here she is. Don't be fooled by her pretty face, she is pretty powerful! 
 
@@ -116,7 +116,7 @@ This is all ancient history, though. What we really want to see is the new *Born
 
   
 
-This art is so beautiful! [Chris Rahn](https://web.archive.org/web/20140219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chris+Rahn%22%5D) really nailed it! I’d show it to you bigger, but you can actually see it EXTRA huge [here](/en/articles/wallpaper/2014/02-19-wallpaper-of-the-week-archetype-of-finality) because it’s today’s wallpaper! 
+This art is so beautiful! [Chris Rahn](https://web.archive.org/web/20140219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Chris+Rahn%22%5D) really nailed it! I’d show it to you bigger, but you can actually see it EXTRA huge [here](/en/articles/wallpapers/2014/02-19-wallpaper-of-the-week-archetype-of-finality) because it’s today’s wallpaper!
 
 [![](https://i.ormos.uk/00/31/003126a3793b033fbfd18cd74717bc0760efcf3069a9e89c01482a99dc456a02.jpg)](https://i.ormos.uk/00/31/003126a3793b033fbfd18cd74717bc0760efcf3069a9e89c01482a99dc456a02.jpg)
 

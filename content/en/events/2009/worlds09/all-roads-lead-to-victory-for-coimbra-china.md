@@ -105,7 +105,7 @@ Congratulations are also extended to Yuuya Watanabe as the 2009 Player of the Ye
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/events/2009/worlds09/2009-magic-world-championships-blog-day-3">&#10;        <div>&#10;          <img src="https://i.ormos.uk/57/26/5726b4d4d961e6e38ae26d8112e132fc20da4633a6127afefaa01ff745e5f2ff.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/podcast/2009/11-19-podcasting-from-the-2009-world-championships">&#10;        <div>&#10;          <img src="https://i.ormos.uk/3c/68/3c682fd0e046af4adecbb044fc031211f8b021cffb93e3cd03b8b58801f32637.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/events/2009/worlds09/2009-magic-world-championships-blog-day-3">&#10;        <div>&#10;          <img src="https://i.ormos.uk/57/26/5726b4d4d961e6e38ae26d8112e132fc20da4633a6127afefaa01ff745e5f2ff.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/podcasts/2009/11-19-podcasting-from-the-2009-world-championships">&#10;        <div>&#10;          <img src="https://i.ormos.uk/3c/68/3c682fd0e046af4adecbb044fc031211f8b021cffb93e3cd03b8b58801f32637.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *Click on the images to navigate to the Coverage Blog and the Worlds Podcasts.* 
 

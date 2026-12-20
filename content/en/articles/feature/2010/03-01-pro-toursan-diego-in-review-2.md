@@ -97,7 +97,7 @@ Pro Tour Statistician Rich Hagon sat down with San Diego champion Simon Görtzen
 
   
 
-*   **[Podcasting from Pro Tour–San Diego](/en/articles/podcast/2010/02-19-podcasting-from-pro-toursan-diego)**
+*   **[Podcasting from Pro Tour–San Diego](/en/articles/podcasts/2010/02-19-podcasting-from-pro-toursan-diego)**
 
   
   

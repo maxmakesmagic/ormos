@@ -89,7 +89,7 @@ The 2011 **Magic** Pro Tour season continued in [Nagoya](/en/events/2011/ptnag11
 
 While you may not be familiar with David Sharfman as a Pro Tour mainstay, perhaps he should be known as Mr. **Magic** Weekend. Sharfman's victory in Nagoya came thanks to the invite he earned by winning the Grand Prix held at **Magic** Weekend Paris in February. Rich Hagon went in-depth with Sharfman in the minutes after he swept Toshiyuki Kadooka in the Finals of Nagoya for this revealing interview.
 
-*   **[Podcasting from Pro Tour Nagoya](/en/articles/podcast/2011/06-10-podcasting-from-magic-weekend-nagoya)**
+*   **[Podcasting from Pro Tour Nagoya](/en/articles/podcasts/2011/06-10-podcasting-from-magic-weekend-nagoya)**
 
   
   

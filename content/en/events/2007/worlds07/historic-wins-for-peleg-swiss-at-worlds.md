@@ -154,7 +154,7 @@ With New York City as the backdrop, Worlds 2007 served as a memorable kick-off a
   
   
 
-<table><tbody><tr><td><a href="/en/events/2007/worlds07/2007-world-championships-blog-4"><div><img src="https://i.ormos.uk/fa/ff/faff572dd41d1b69f705b45b22bba82904ed03681205ecca488c82a501b713d7.jpg"></div></a></td>&#10;<td><a href="/en/events/2007/worlds07/the-professors-field-journal-3"><div><img src="https://i.ormos.uk/c2/23/c22349702cf68f1d500e9fa4c687de1da732844f111db29a39d9e9cb55672ac2.jpg"></div></a></td>&#10;<td><a href="/en/articles/podcast/2007/12-06-podcasting-from-the-world-championships"><div><img src="https://i.ormos.uk/67/c7/67c7d316539a31f863263c9b1aa09379b8d2d035127457f720ee4c02126ffc19.jpg"></div></a></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="/en/events/2007/worlds07/2007-world-championships-blog-4"><div><img src="https://i.ormos.uk/fa/ff/faff572dd41d1b69f705b45b22bba82904ed03681205ecca488c82a501b713d7.jpg"></div></a></td>&#10;<td><a href="/en/events/2007/worlds07/the-professors-field-journal-3"><div><img src="https://i.ormos.uk/c2/23/c22349702cf68f1d500e9fa4c687de1da732844f111db29a39d9e9cb55672ac2.jpg"></div></a></td>&#10;<td><a href="/en/articles/podcasts/2007/12-06-podcasting-from-the-world-championships"><div><img src="https://i.ormos.uk/67/c7/67c7d316539a31f863263c9b1aa09379b8d2d035127457f720ee4c02126ffc19.jpg"></div></a></td>&#10;</tr>&#10;</tbody></table>
 
 *Click on the images to go to the Coverage Blog, Craig Jones' Player Blog, and the Worlds Podcasts.*
 

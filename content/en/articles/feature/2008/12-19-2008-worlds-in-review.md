@@ -102,7 +102,7 @@ But how did the season progress over all 12 months of 2008? In The Week That Was
 
 Rich Hagon sums up the four days of Worlds, the Player of the Year and Rookie of the Year races, and much more in this handy podcast. Included is an interview with Antti Malin recorded moments after he won the World Championship—listen in as he cracks open a *Beta* booster pack to commemorate the win. Does he add to his Power Nine? You'll have to click to find out. You can listen to the clips via the player to the right, or go to the Podcast page to download them.
 
-*   [Podcast: Worlds Highlights and Winner Interview](/en/articles/podcast/2008/12-11-podcasting-from-the-2008-world-championships)
+*   [Podcast: Worlds Highlights and Winner Interview](/en/articles/podcasts/2008/12-11-podcasting-from-the-2008-world-championships)
 
   
 
