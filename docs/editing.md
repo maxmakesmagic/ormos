@@ -53,6 +53,16 @@ Keep an original card link around the image when available. Add a `figcaption` i
 
 ## Search index
 
+To keep a page out of title and full-text searches, give the reason in its YAML header.
+
+```yaml
+search_exclusion: The archive has no cards for this week's sealed pool.
+```
+
+The reason must be nonempty text. It stays in the source. Readers can still browse to the page or open its URL. Keep its path in `data/search-plan.json`.
+
+For Sealed Deck Builder articles, remove `search_exclusion` from each copy of the exercise when you restore even a partial pool in `data/sealed-decks.json`.
+
 The search plan records the order of pages within each shard. Keep that order when you edit `data/search-plan.json` because Pagefind uses it to assign page numbers.
 When you add a canonical page, append its path to a shard or add a shard for it.
 

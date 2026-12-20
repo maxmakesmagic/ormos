@@ -10,10 +10,30 @@ from pathlib import Path
 import pytest
 
 from ormos.build import ArchiveBuilder
+from ormos.content import ArticleSource
 from ormos.paths import site_file, write_new
-from ormos.sealed_decks import _quantities, mark_unknown_decks
+from ormos.sealed_decks import SealedDecks, _quantities, mark_unknown_decks
 
 _ROOT = Path(__file__).resolve().parents[1]
+
+
+@pytest.mark.skipif(
+    not (_ROOT / "content").is_dir(), reason="Sparse checkout omits archived articles"
+)
+def test_weekly_builders_in_search() -> None:
+    """Keep every weekly copy in the column and index only recovered exercises."""
+    pools = SealedDecks.read(_ROOT / "data").by_article()
+    indexed = set()
+    for path in (_ROOT / "content/en/articles").glob("*/*/*-sealed-deck-builder-*.md"):
+        article = ArticleSource.read(path).document
+        if article.title.startswith("Sealed Deck Builder:"):
+            assert article.column_slug == "sealed-deck-builder"
+            assert article.column == "Sealed Deck Builder"
+            assert path.parent.parent.name == article.column_slug
+            assert path == _ROOT / f"content{article.path}.md"
+            if not article.search_exclusion:
+                indexed.add(article.id)
+    assert indexed == pools.keys()
 
 
 @pytest.mark.skipif(
@@ -25,25 +45,26 @@ def test_sealed_deck_article_links(tmp_path: Path) -> None:
     data = source / "data"
     data.mkdir(parents=True)
     shutil.copyfile(_ROOT / "data/sealed-decks.json", data / "sealed-decks.json")
+    column = "/en/articles/sealed-deck-builder"
     articles = [
-        ("2013-03-14", "/en/articles/feature/2013/03-14-sealed-deck-builder-3-14-2013"),
+        ("2013-03-14", f"{column}/2013/03-14-sealed-deck-builder-3-14-2013"),
         (
             "2013-03-14",
-            "/en/articles/uncategorised/2013/03-14-sealed-deck-builder-3-14-2013",
+            f"{column}/2013/03-14-sealed-deck-builder-3-14-2013-2",
         ),
-        ("2013-12-05", "/en/articles/feature/2013/12-05-sealed-deck-builder-12-5-2013"),
-        ("2014-01-16", "/en/articles/feature/2014/01-16-sealed-deck-builder-1-16-2014"),
+        ("2013-12-05", f"{column}/2013/12-05-sealed-deck-builder-12-5-2013"),
+        ("2014-01-16", f"{column}/2014/01-16-sealed-deck-builder-1-16-2014"),
         (
             "2014-01-16",
-            "/en/articles/daily-deck/2014/01-16-sealed-deck-builder-1-16-2014",
+            f"{column}/2014/01-16-sealed-deck-builder-1-16-2014-2",
         ),
-        ("2014-03-13", "/en/articles/feature/2014/03-13-sealed-deck-builder-3-13-2014"),
+        ("2014-03-13", f"{column}/2014/03-13-sealed-deck-builder-3-13-2014"),
         (
             "2014-03-13",
-            "/en/articles/daily-deck/2014/03-13-sealed-deck-builder-3-13-2014",
+            f"{column}/2014/03-13-sealed-deck-builder-3-13-2014-2",
         ),
     ]
-    missing = "/en/articles/feature/2013/12-12-sealed-deck-builder-12-12-2013"
+    missing = f"{column}/2013/12-12-sealed-deck-builder-12-12-2013"
     multiple = (
         "/en/articles/event-coverage/2012/03-17-grand-prix-nashville-day-1-coverage"
     )
@@ -135,7 +156,9 @@ def test_sealed_deck_page(tmp_path: Path) -> None:
     source = tmp_path / "source"
     data = source / "data"
     output = tmp_path / "site"
-    article = "/en/articles/feature/2013/12-05-sealed-deck-builder-12-5-2013"
+    article = (
+        "/en/articles/sealed-deck-builder/2013/12-05-sealed-deck-builder-12-5-2013"
+    )
     path = "/sealed-deck-builder/2013-12-05"
     write_new(
         source / f"content{article}.md",

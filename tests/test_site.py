@@ -340,6 +340,26 @@ def test_search_filters_use_local_document_metadata(tmp_path: Path) -> None:
     assert 'value="2023"' in translated
 
 
+def test_search_exclusion_keeps_article_and_column(tmp_path: Path) -> None:
+    """Keep excluded articles in browse pages without adding search filters."""
+    article = replace(
+        _document("missing", "2012-02-02"),
+        column_slug="series",
+        column="Series",
+        search_exclusion="Missing card pool.",
+    )
+    _write_navigation(tmp_path, [article, _document("other", "2013-12-05")])
+    page = site_file(tmp_path, article.path).read_text()
+    assert article.search_exclusion not in page
+    assert (
+        f'href="{article.path}"' in site_file(tmp_path, "/columns/series").read_text()
+    )
+    search = site_file(tmp_path, "/search").read_text()
+    assert 'value="series"' not in search
+    assert 'value="2012"' not in search
+    assert 'value="2013"' in search
+
+
 def test_search_filter_aliases_follow_directory_redirects(tmp_path: Path) -> None:
     """Include old author and column slugs only where their targets are options."""
     site = Site(tmp_path)

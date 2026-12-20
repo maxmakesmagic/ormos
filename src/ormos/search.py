@@ -63,14 +63,17 @@ class SearchIndex:
     ) -> None:
         """Build full-text and article-title indexes for each language."""
         documents = tuple(documents)
-        by_file = {
-            site_file(self.output, document.path): document for document in documents
+        searchable = {
+            site_file(self.output, document.path): document
+            for document in documents
+            if not document.search_exclusion
         }
         search = self.output / "pagefind"
+        # Validate the plan against every canonical page, even those we skip.
         html_shards = (
             self._planned_shards(documents, plan_path)
             if plan_path is not None
-            else self._partition(documents)
+            else self._partition(searchable.values())
         )
         self._build_bundle(
             search,
@@ -80,16 +83,17 @@ class SearchIndex:
                     [
                         HTMLRecord(
                             source_path=path.relative_to(self.output).as_posix(),
-                            filters=self._filter_values(by_file[path]),
+                            filters=self._filter_values(searchable[path]),
                         )
                         for path in files
+                        if path in searchable
                     ],
                 )
                 for name, files in html_shards
             ),
             copy_runtime=True,
         )
-        self._build_bundle(search / "titles", self._title_shards(documents))
+        self._build_bundle(search / "titles", self._title_shards(searchable.values()))
 
     def _build_bundle(
         self,
@@ -104,7 +108,8 @@ class SearchIndex:
         workers = min(SEARCH_WORKERS, cpus)
         threads = min(8, max(1, cpus // workers))
         first: Path | None = None
-        shards = iter(shards)
+        # A planned shard can consist entirely of excluded pages.
+        shards = ((name, sources) for name, sources in shards if sources)
         with ThreadPoolExecutor(max_workers=workers) as pool:
             while batch := list(islice(shards, workers)):
                 indexes = [directory / name for name, _ in batch]

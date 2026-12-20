@@ -692,6 +692,8 @@ class Site:
                     available.update(scopes)
 
         for document in sorted(self.entries.values(), key=lambda entry: entry.path):
+            if document.search_exclusion:
+                continue
             scopes = (
                 ("text", "article", "titles")
                 if document.kind == "article"

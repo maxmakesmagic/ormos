@@ -54,18 +54,20 @@ def _build(
     reverse: bool = False,
     changed_body: str | None = None,
     cache: Path | None = None,
+    excluded: tuple[str, ...] = (),
 ) -> Path:
     documents = []
     for lang, slug, title, body in reversed(ARTICLES) if reverse else ARTICLES:
-        document = Document.read(
-            {
-                "id": slug,
-                "kind": "article",
-                "lang": lang,
-                "path": f"/{lang}/articles/{slug}",
-                "title": title,
-            }
-        )
+        metadata = {
+            "id": slug,
+            "kind": "article",
+            "lang": lang,
+            "path": f"/{lang}/articles/{slug}",
+            "title": title,
+        }
+        if slug in excluded:
+            metadata["search_exclusion"] = "Missing card pool."
+        document = Document.read(metadata)
         if slug == "mox" and changed_body is not None:
             body = changed_body
         article = ArticleSource(document, body)
@@ -81,6 +83,48 @@ def _bundle_files(bundle: Path) -> dict[Path, str]:
         for path in bundle.rglob("*")
         if path.is_file()
     }
+
+
+@pytest.mark.parametrize("reason", [None, True, False, "  "])
+def test_search_exclusion_requires_a_reason(reason: object) -> None:
+    """Reject empty reasons and YAML flags."""
+    with pytest.raises(ValueError, match="search exclusion reason for mox"):
+        Document.read(
+            {
+                "id": "mox",
+                "kind": "article",
+                "path": "/en/articles/mox",
+                "search_exclusion": reason,
+            }
+        )
+
+
+@pytest.mark.parametrize("use_plan", [True, False], ids=["planned", "unplanned"])
+def test_search_exclusion(tmp_path: Path, search_plan: Path, use_plan: bool) -> None:
+    """Omit excluded documents and empty shards from both indexes."""
+    bundle = _build(
+        tmp_path / "site",
+        search_plan if use_plan else None,
+        excluded=("mox", "lotus", "report"),
+    )
+    assert (bundle / "pagefind.js").is_file()
+    if use_plan:
+        assert not (bundle / "part-001").exists()
+        assert (bundle / "part-002").is_dir()
+    for directory in (bundle, bundle / "titles"):
+        manifest = json.loads((directory / "shards.json").read_bytes())
+        assert set(manifest) == {"ja"}
+        (shard,) = manifest["ja"]
+        (fragment,) = (bundle.parent / shard.lstrip("/") / "fragment").glob(
+            "*.pf_fragment"
+        )
+        record = json.loads(
+            decompress(fragment.read_bytes()).removeprefix(b"pagefind_dcd")
+        )
+        assert (
+            record["url"].removesuffix("/index.html").rstrip("/")
+            == "/ja/articles/tournament"
+        )
 
 
 @pytest.mark.parametrize("use_plan", [True, False], ids=["planned", "unplanned"])
