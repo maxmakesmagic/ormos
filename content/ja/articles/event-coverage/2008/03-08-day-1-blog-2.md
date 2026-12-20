@@ -268,7 +268,7 @@ Winner - 加藤 一貴
 **■GP Hamamatsu (2006 April 8-9)**
 
 *フォーマット : チーム・スタンダード*　  
- カバレージ : [http://www.wizards.com/default.asp?x=mtgevent/gphama06ja/welcome](/ja/articles/uncategorised/2006/04-07-tanii-monogatari-rule-hamamatsu)
+ カバレージ : [http://www.wizards.com/default.asp?x=mtgevent/gphama06ja/welcome](/ja/articles/event-coverage/2006/04-07-tanii-monogatari-rule-hamamatsu)
 
 <table><tbody><tr><td>Rank</td>&#10;				<td>Team</td>&#10;				<td>Winnings</td>&#10;			</tr><tr><td>1</td>&#10;				<td>Tanii Monogatari</td>&#10;				<td>$4,500</td>&#10;			</tr><tr><td>2</td>&#10;				<td>Stardust Crusaders</td>&#10;				<td>$3,000</td>&#10;			</tr><tr><td>3</td>&#10;				<td>Limit Break</td>&#10;				<td>$2,100</td>&#10;			</tr><tr><td>4</td>&#10;				<td>Kiosk</td>&#10;				<td>$2,000</td>&#10;			</tr></tbody></table>
 
@@ -316,7 +316,7 @@ GP静岡前日のことだが、中村 修平(大阪)はこんな事を言って
 確か、GP京都は次元の混乱の発売直後におこなわれた。直後と言っても、次元の混乱の発売からは、約一月半たっていた。しかし、実際に公認のトーナメントで使用できるようになってからは一ヶ月たっていない時期であり、そういう意味では、多くのカードの実力がまだまだ未知数であった。
 
 **GP京都**  
-[http://www.wizards.com/default.asp?x=mtgevent/gpkyo07ja/welcome](/ja/articles/uncategorised/2007/03-16-live-coverage-of-2007-grand-prixkyoto)
+[http://www.wizards.com/default.asp?x=mtgevent/gpkyo07ja/welcome](/ja/articles/event-coverage/2007/03-16-live-coverage-of-2007-grand-prixkyoto)
 
 当時の観戦記事を読み返してみても、多くのプレイヤーが、様々なカードの価値を見極めかねていた事がよくわかる。この年の正月にWizards社トップページで印象的に発表された黒い《神の怒り/[Wrath of God](https://web.archive.org/web/20080308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)》こと《滅び/[Damnation](https://web.archive.org/web/20080308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation)》が圧倒的なパワーカードであると目された一方で、実際の所、ほとんどトップ8のデックには採用されていなかった事からもそれがよくわかる。
 

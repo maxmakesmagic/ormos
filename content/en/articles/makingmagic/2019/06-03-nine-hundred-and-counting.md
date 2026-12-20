@@ -433,7 +433,7 @@ This is my mailbag column for *Rivals of Ixalan*.
 
 * * *
 
-**Week #841 (February 5, 2018) – "**[**Essay What You Will**](/en/articles/makingmagic/2018/02-06-essay-what-you-will)**"**
+**Week #841 (February 5, 2018) – "**[**Essay What You Will**](/en/articles/greatdesignersearch3/2018/02-06-essay-what-you-will)**"**
 
 ![](http://media.wizards.com/2017/images/daily/MM2017_4.png)
 
@@ -441,7 +441,7 @@ We started the third *Great Designer Search* (GDS3). This column walked through 
 
 * * *
 
-**Week #842 (February 12, 2018) – "**[**Make a Choice, Part 1**](/en/articles/makingmagic/2018/02-13-make-a-choice-part-1)**"**
+**Week #842 (February 12, 2018) – "**[**Make a Choice, Part 1**](/en/articles/greatdesignersearch3/2018/02-13-make-a-choice-part-1)**"**
 
 ![](http://media.wizards.com/2017/images/daily/MM2017_5.png)
 
@@ -449,7 +449,7 @@ The second GDS3 trial was a 75-question multiple choice test. This column gives 
 
 * * *
 
-**Week #843 (February 19, 2018) – "**[**Make a Choice, Part 2**](/en/articles/makingmagic/2018/02-20-make-a-choice-part-2)**"**
+**Week #843 (February 19, 2018) – "**[**Make a Choice, Part 2**](/en/articles/greatdesignersearch3/2018/02-20-make-a-choice-part-2)**"**
 
 ![](http://media.wizards.com/2017/images/daily/MM2017_5.png)
 
@@ -465,7 +465,7 @@ It was the preview week for *Masters 25*. I had two preview cards, and I went de
 
 * * *
 
-**Week #845 (March 5, 2018) – "**[**Reading the Designs**](/en/articles/makingmagic/2018/03-06-reading-the-designs)**"**
+**Week #845 (March 5, 2018) – "**[**Reading the Designs**](/en/articles/greatdesignersearch3/2018/03-06-reading-the-designs)**"**
 
 ![](http://media.wizards.com/2017/images/daily/MM2017_4.png)
 
@@ -481,7 +481,7 @@ In this column, I examine the various qualities a card can have and then look th
 
 * * *
 
-**Week #847 (March 19, 2018) – "**[**940 Cards**](/en/articles/makingmagic/2018/03-19-940-cards)**"**
+**Week #847 (March 19, 2018) – "**[**940 Cards**](/en/articles/greatdesignersearch3/2018/03-19-940-cards)**"**
 
 ![](http://media.wizards.com/2017/images/daily/MM2017_4.png)
 

@@ -53,7 +53,7 @@ Standard is a rotating format where you build decks using cards from the most re
 *   [![](https://i.ormos.uk/d3/09/d309d78074513004148b1319347733e597b49ee3d871758ffd5a54a73ac83618.png) ![](https://i.ormos.uk/3b/1f/3b1fc84acc1f557d4d3d22b50eb5daaf0feb5744dd2d97c72814ce8bc8a59d06.png) Magic Origins 272 cards July, 2015](/en/articles/uncategorised/undated/magic-origins)
 
 *   Khans of Tarkir Block
-*   [![](https://i.ormos.uk/a6/a0/a6a08b5e1e522a5d7d06230c69d6f9798a37aeefd8a3515902903b19ec3df917.png) ![](https://i.ormos.uk/75/4f/754f0a094f44493e56ca7c49fad6d44a0563dc7e54d176dd2f259e5311776611.png) Dragons of Tarkir 264 cards March, 2015](/en/articles/uncategorised/undated/dragons-of-tarkir-card-set-archive-products-game-info)
+*   [![](https://i.ormos.uk/a6/a0/a6a08b5e1e522a5d7d06230c69d6f9798a37aeefd8a3515902903b19ec3df917.png) ![](https://i.ormos.uk/75/4f/754f0a094f44493e56ca7c49fad6d44a0563dc7e54d176dd2f259e5311776611.png) Dragons of Tarkir 264 cards March, 2015](/en/articles/card-set-archive/undated/dragons-of-tarkir-card-set-archive-products-game-info)
 
 [*Welcome Deck 2016* cards](https://web.archive.org/web/20160617113943/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&set=+%5b%22Welcome+Deck+2016%22%5d) may also be played in Standard.
 

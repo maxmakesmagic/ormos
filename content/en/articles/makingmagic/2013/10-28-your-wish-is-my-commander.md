@@ -122,7 +122,7 @@ I also enjoying working with Mark on design teams because he is a very imaginati
 
 ![](https://i.ormos.uk/95/f0/95f02be9787ce47d812f9b5496de51e38b4c270fdbf75701144e97ded3cddf4c.jpg)
 
-It seems like just yesterday that [Ethan](https://web.archive.org/web/20140412002643/http://www.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer) earned a six-month internship as his prize for winning [the second Great Designer Search](/en/articles/feature/2011/03-07-the-great-designer-search-2), but, in fact, it's actually been a couple of years. Ethan has numerous design teams under his belt and has now led his very first team—Journey Into Nyx, which you will all get to see next spring. 
+It seems like just yesterday that [Ethan](https://web.archive.org/web/20140412002643/http://www.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer) earned a six-month internship as his prize for winning [the second Great Designer Search](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2), but, in fact, it's actually been a couple of years. Ethan has numerous design teams under his belt and has now led his very first team—Journey Into Nyx, which you will all get to see next spring.
 
 I chose Ethan as the winner of the GDS2 because I saw a lot of potential in him, potential I've been very happy to see come to fruition. Ethan was put on *Commander* (2013 Edition) because we were interested in him possibly running a future *Commander* design team. 
 
@@ -132,7 +132,7 @@ Ethan is a fan of the Commander format and embraced being on this team with gust
 
 ![](https://i.ormos.uk/81/24/81242d757315b8dbd4818f1d2c8b1a602e30439597cf2f73b42316047329bf44.jpg)
 
-Dan is the youngest member of the design team. While Dan had not made it to the finals of [GDS2](/en/articles/feature/2011/03-07-the-great-designer-search-2), he was one of the people very involved in helping out the Top 8 with designs. Shortly after Ethan and Shawn Main started working at Wizards, Dan swung by my desk to introduce himself. He had just gotten a job with game support (what we used to call customer service) and he was very eager to help out design in any way he could. 
+Dan is the youngest member of the design team. While Dan had not made it to the finals of [GDS2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2), he was one of the people very involved in helping out the Top 8 with designs. Shortly after Ethan and Shawn Main started working at Wizards, Dan swung by my desk to introduce himself. He had just gotten a job with game support (what we used to call customer service) and he was very eager to help out design in any way he could.
 
 We invited Dan to some playtests and allowed him to submit cards to fill holes made during development. Dan did such a good job we eventually put him onto a design team. When I realized we had a new spot opening up, I sat Dan down and offered him a job as a fulltime designer.
 

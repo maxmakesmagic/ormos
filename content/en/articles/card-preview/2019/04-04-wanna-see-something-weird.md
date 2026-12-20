@@ -89,7 +89,7 @@ Weirds represent the core of what I love about the Izzet: they're deterministica
 
 * * *
 
-It's 2018, and I've just been told I made it to the [Top 8 of *Great Designer Search 3*](/en/articles/feature/2018/03-09-great-designer-search-3-meet-the-top-8). I need to choose a piece of card art to represent myself. I ask all my friends to pick the card that they most associate with me. Every single one of them says [Gelectrode](https://web.archive.org/web/20190404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode).
+It's 2018, and I've just been told I made it to the [Top 8 of *Great Designer Search 3*](/en/articles/greatdesignersearch3/2018/03-09-great-designer-search-3-meet-the-top-8). I need to choose a piece of card art to represent myself. I ask all my friends to pick the card that they most associate with me. Every single one of them says [Gelectrode](https://web.archive.org/web/20190404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode).
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gelectrode)](https://web.archive.org/web/20190404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode)
 

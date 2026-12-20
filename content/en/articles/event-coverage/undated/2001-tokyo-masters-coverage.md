@@ -86,7 +86,7 @@ Panzer Hunter
 
  
 
-[Japanese Coverage](/en/articles/uncategorised/undated/2001-tokyo-masters)
+[Japanese Coverage](/en/articles/event-coverage/undated/2001-tokyo-masters)
 
 [Pro Tour Coverage](/en/articles/event-coverage/undated/2001-pro-tour-tokyo-coverage)
 

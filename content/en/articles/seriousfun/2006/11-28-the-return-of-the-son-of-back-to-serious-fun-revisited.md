@@ -331,7 +331,7 @@ In the first category (combat tricks), I'll remind readers of choices such as Ri
 
 As far as lands go, consider the newly “timeshifted” Safe Haven.
 
-*Other variants*: If just making creatures bigger during combat is not enough for you, you can raise the stakes by adding any one (or more) of the following rules. Note to [Great Designer Search](/en/articles/greatdesignersearch/undated/the-great-designer-search) survivors – avoid these ideas at all costs! I didn't score nearly as well as any of you on the [Designer Quiz](/en/articles/feature/2006/10-09-the-great-designer-search-the-test)…
+*Other variants*: If just making creatures bigger during combat is not enough for you, you can raise the stakes by adding any one (or more) of the following rules. Note to [Great Designer Search](/en/articles/greatdesignersearch/undated/the-great-designer-search) survivors – avoid these ideas at all costs! I didn't score nearly as well as any of you on the [Designer Quiz](/en/articles/greatdesignersearch/2006/10-09-the-great-designer-search-the-test-2)…
 
 *   At the beginning of each player's upkeep, that player reveals the top card of his or her library, loses X life where X is the converted mana cost of the revealed card, and then chooses up to X opponents. In play order, those opponents take turns sacrificing non-token creatures until X creatures have been sacrificed.
 *   At the end of each player's turn, that player chooses an opponent who lost no life this turn. That player loses X life, where X is the number of creature cards put into the graveyard from anywhere this turn.

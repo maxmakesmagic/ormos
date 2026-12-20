@@ -112,7 +112,7 @@ Next up, moving along the spectrum of competition, was Henry Davis. (Who, in the
 
 ![BRG](https://media.wizards.com/2019/images/daily/rZAQWEfpxd.png)
 
-Next, Jeremy Geist. You might recognize this name—he was a runner up of the [*Great Designer Search 3*](/en/articles/feature/2018/03-09-great-designer-search-3-finalist-jeremy-geist). And while we weren't able to bring him on board into Wizards immediately, we liked his work and kept him in mind for this project. He brought a very sharp design eye to the table and did great work on both mechanic suggestions as well as deck design. He led the white-blue-black "Faerie Schemes" deck.
+Next, Jeremy Geist. You might recognize this name—he was a runner up of the [*Great Designer Search 3*](/en/articles/greatdesignersearch3/2018/03-09-great-designer-search-3-finalist-jeremy-geist). And while we weren't able to bring him on board into Wizards immediately, we liked his work and kept him in mind for this project. He brought a very sharp design eye to the table and did great work on both mechanic suggestions as well as deck design. He led the white-blue-black "Faerie Schemes" deck.
 
 ![WUB](https://media.wizards.com/2019/images/daily/uTO6PUfoDA.png)
 

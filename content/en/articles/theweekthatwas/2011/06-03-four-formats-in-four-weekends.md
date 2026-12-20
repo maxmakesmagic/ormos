@@ -645,9 +645,9 @@ Tempered Steel is clearly going to be a deck that players in Nagoya will have to
 
 ### Week Four: 40 Cards in Kansas City
 
-This month-long tour will end in Kansas City with a palate-cleansing weekend of Scars of Mirrodin Limited—fresh off the Draft Top 8 in Nagoya. Here is a first look at a Limited Top 8 draft in this format with this [draft viewer](/en/articles/uncategorised/2011/06-01-draft-viewer-6-1-2011) from the most recent online PTQ for Philadelphia.
+This month-long tour will end in Kansas City with a palate-cleansing weekend of Scars of Mirrodin Limited—fresh off the Draft Top 8 in Nagoya. Here is a first look at a Limited Top 8 draft in this format with this [draft viewer](/en/articles/draft-viewer/2011/06-01-draft-viewer-6-1-2011) from the most recent online PTQ for Philadelphia.
 
-[![](http://media.wizards.com/images/magic/daily/activity/da723_ss.jpg)](/en/articles/uncategorised/2011/06-01-draft-viewer-6-1-2011) 
+[![](http://media.wizards.com/images/magic/daily/activity/da723_ss.jpg)](/en/articles/draft-viewer/2011/06-01-draft-viewer-6-1-2011)
 
   
 

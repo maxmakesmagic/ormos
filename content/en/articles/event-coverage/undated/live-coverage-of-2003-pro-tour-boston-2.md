@@ -166,7 +166,7 @@ Original Slackers, 2-0
 
     *by Josh Bennett*
 
-*   [Feature](/en/articles/uncategorised/2003/09-13-team-rochester-debate-kick-or-receive): Team Rochester Debate: Kick or Receive?
+*   [Feature](/en/articles/event-coverage/2003/09-13-team-rochester-debate-kick-or-receive): Team Rochester Debate: Kick or Receive?
 
     *by Geordie Tait*
 
@@ -178,7 +178,7 @@ Original Slackers, 2-0
 
     *by Brian David-Marshall*
 
-*   [Feature](/en/articles/uncategorised/2003/09-13-magic-jobs): Magic Jobs!
+*   [Feature](/en/articles/event-coverage/2003/09-13-magic-jobs-2): Magic Jobs!
 
     *by Geordie Tait*
 

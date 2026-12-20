@@ -151,7 +151,7 @@ Justin West
 
     *by Sideboard Staff*
 
-*   [Feature](/en/articles/uncategorised/2003/05-29-day-2-metagame): Day 2 Deck Breakdown
+*   [Feature](/en/articles/event-coverage/2003/05-29-day-2-metagame): Day 2 Deck Breakdown
 
     *by Sideboard Staff*
 

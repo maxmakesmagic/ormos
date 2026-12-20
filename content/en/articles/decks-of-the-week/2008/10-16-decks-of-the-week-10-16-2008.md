@@ -65,7 +65,7 @@ The second week of the [Pro Tour Qualifier–Kyoto](/en/events/2008/kyoto08-qual
 
 Also in this issue, Decks of the Week is happy to bring you the start of the [Magic Cruise](https://web.archive.org/web/20081016000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.legionevents.com/cruise/&origin=) qualifier season! The Magic Cruise, for those who haven't heard, is an awesome opportunity being put on by Steve Port of Legion Events. Participants get to enjoy **Magic** on the high seas leaving from Galveston, Texas and touring parts of Mexico on a Carnival cruise. With nearly non-stop gaming provided to players on the Cruise (including a PTQ and *Conflux* Launch Party!), guest appearances by prominent **Magic** figures, and workshops covering all manner of **Magic**-related topics onboard, the Magic Cruise is bound to be a memorable event. And best of all, anyone can join! For more information, including how to get involved, visit [the official announcement](https://web.archive.org/web/20081016000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.legionevents.com/cruise/&origin=) from Legion Events.
 
-Finally, we have a host of **Magic Online** lists, including the *Master's Edition 2* Championship Top 8 (review the draft [here](/en/articles/uncategorised/2008/10-15-draft-viewer-10-15-2008))! Enjoy!
+Finally, we have a host of **Magic Online** lists, including the *Master's Edition 2* Championship Top 8 (review the draft [here](/en/articles/draft-viewer/2008/10-15-draft-viewer-10-15-2008))! Enjoy!
 
 * * *
 

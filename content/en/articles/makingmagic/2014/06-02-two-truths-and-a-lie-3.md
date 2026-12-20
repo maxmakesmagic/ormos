@@ -246,13 +246,13 @@ Jason led the Argonauts, a collection of heroes, on a quest for the Golden Fleec
 
 The third and final round today is going to be about some bigger picture issues concerning *Theros* block.
 
-> **Fact #1:** The world originally planned for the 2013–2014 block, before it became a Greek-mythology-inspired plane, was very similar to the one Ethan Fleischer designed that helped him win the [second Great Designer Search](/en/articles/feature/2011/03-07-the-great-designer-search-2).  
+> **Fact #1:** The world originally planned for the 2013–2014 block, before it became a Greek-mythology-inspired plane, was very similar to the one Ethan Fleischer designed that helped him win the [second Great Designer Search](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2).\
 > **Fact #2:** The early plans for the conflict in the third set was not the denizens of the world versus the gods, but all of the inhabitants of the world, gods included, against their own dreams.  
 > **Fact #3:** The original pantheon of gods was not one- and two-color Gods but rather three-, four-, and five-color.
 
 Pick which one you think is the lie and then [click here](https://web.archive.org/web/20140602000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/302&page=4).
 
-**TRUTH—Fact #1: The world originally planned for the 2013–2014 block, before it became a Greek-mythology-inspired plane, was very similar to the one Ethan Fleischer designed that helped him win the [second Great Designer Search](/en/articles/feature/2011/03-07-the-great-designer-search-2).**
+**TRUTH—Fact #1: The world originally planned for the 2013–2014 block, before it became a Greek-mythology-inspired plane, was very similar to the one Ethan Fleischer designed that helped him win the [second Great Designer Search](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2).**
 
 The block I originally pitched to Aaron was one where each set greatly advanced the timeline of the world. The first set was prehistoric, the second set was around 0 BCE, and the third was 1700/1800s. The idea was we would have a mechanic that would allow us to start very simple and greatly evolve it over the course of the block. The other mechanics would play up each timeline. Part of the reason I was enamored of Ethan's block plan (which was similar—it also evolved over time, starting with a prehistoric set) in the GDS was how similar it was to something I already had planned to do.
 

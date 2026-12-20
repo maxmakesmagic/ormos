@@ -178,7 +178,7 @@ Nathan Saunders
 
     *by Brian David-Marshall*
 
-*   [Decks](/en/articles/uncategorised/2003/12-13-pro-tour-kobe-qualifier-decks): Pro Tour-Kobe Qualifier Decks
+*   [Decks](/en/articles/event-coverage/2003/12-13-pro-tour-kobe-qualifier-decks): Pro Tour-Kobe Qualifier Decks
 
     *by Sideboard Staff*
 

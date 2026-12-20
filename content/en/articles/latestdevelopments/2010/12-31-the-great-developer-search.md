@@ -99,7 +99,7 @@ render_recovery:
 
   
 
-In the wake of the [Great Designer Search 2](/en/articles/feature/2010/11-03-the-great-designer-search-2-meet-the-finalists), both Mark Rosewater and I have received a number of curious emails. Why, they ask, are we running a second Great Designer Search before we run a first Great Developer Search?
+In the wake of the [Great Designer Search 2](/en/articles/greatdesignersearch2/2010/11-03-the-great-designer-search-2-meet-the-finalists), both Mark Rosewater and I have received a number of curious emails. Why, they ask, are we running a second Great Designer Search before we run a first Great Developer Search?
 
 ![](http://media.wizards.com/images/magic/daily/ld/ld116_notGDS.jpg) 
 

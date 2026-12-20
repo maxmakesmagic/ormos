@@ -163,7 +163,7 @@ Just like we make sure to include positive focal points like the foil rare in In
 
 If you choose to introduce people to **Magic** with your own decks, be sure to include a card or two that might prompt your friend to ask to modify his or her deck. If that happens, encourage and facilitate it. You might just gain yourself a new **Magic**-playing friend for years to come.
 
-I've been working on **Magic** introductory products and experiences for quite a while, and today I've told you some of the things I've learned while doing so. If you want more of that, you might check out the last episode of [The Great Designer Search](/en/articles/feature/2011/02-09-gds2-episode-6-introductions-please), for which I served as a guest judge. The contestants were making Intro Packs, and I graded them on how well they did that job.
+I've been working on **Magic** introductory products and experiences for quite a while, and today I've told you some of the things I've learned while doing so. If you want more of that, you might check out the last episode of [The Great Designer Search](/en/articles/greatdesignersearch2/2011/02-09-gds2-episode-6-introductions-please), for which I served as a guest judge. The contestants were making Intro Packs, and I graded them on how well they did that job.
 
 ### Last Week's Poll
 

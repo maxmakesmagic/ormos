@@ -174,15 +174,15 @@ Olivier Ruel, 3-0
 
     *by Ben Seck*
 
-*   [All Decks A-F](/en/articles/uncategorised/2002/03-15-all-decks-a-f)
+*   [All Decks A-F](/en/articles/event-coverage/2002/03-15-all-decks-a-f)
 
     *by Sideboard Staff*
 
-*   [All Decks G-M](/en/articles/uncategorised/2002/03-15-all-decks-g-m)
+*   [All Decks G-M](/en/articles/event-coverage/2002/03-15-all-decks-g-m)
 
     *by Sideboard Staff*
 
-*   [All Decks N-R](/en/articles/uncategorised/2002/03-15-all-decks-n-r)
+*   [All Decks N-R](/en/articles/event-coverage/2002/03-15-all-decks-n-r)
 
     *by Sideboard Staff*
 

@@ -205,7 +205,7 @@ A vanilla creature is a creature with no rules text. A French vanilla creature i
 
 "Everyone wants to know when we're having a third **GDS**."
 
-Short for "The Great Designer Search," the reality-show-like event we use to find new designers. Four of the six current core designers come from The Great Designer Search. (Ken Nagle came in 2nd in [the first GDS](https://web.archive.org/web/20130610000000/https://magic.wizards.com/en/articles/archive/great-designer-search-2006-10-31), Ethan Fleischer won [the second GDS](/en/articles/feature/2011/03-07-the-great-designer-search-2), Shawn Main came in 2nd in the second GDS, and Dan Emmons was involved in the community, helping out the finalists of the second GDS.)
+Short for "The Great Designer Search," the reality-show-like event we use to find new designers. Four of the six current core designers come from The Great Designer Search. (Ken Nagle came in 2nd in [the first GDS](https://web.archive.org/web/20130610000000/https://magic.wizards.com/en/articles/archive/great-designer-search-2006-10-31), Ethan Fleischer won [the second GDS](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2), Shawn Main came in 2nd in the second GDS, and Dan Emmons was involved in the community, helping out the finalists of the second GDS.)
 
 ### Grok
 

@@ -93,7 +93,7 @@ archive_source:
   sha256: b1bfc163d7b0b235cedb0ab53c728170cf0e96bc2586958eeb04fb03b7f90a80
 render_recovery: []
 ---
-As Head Designer, I write a column every year where I examine the current state of **Magic** design by looking back at the previous year to appraise what went right and wrong with **Magic** design. I then look ahead and explain what goals we have for the year ahead. This is my seventh State of Design column; you can see the previous six here: [2005](/en/articles/makingmagic/2005/08-29-state-of-design-2005), [2006](/en/articles/makingmagic/2006/08-21-state-of-design-2006), [2007](/en/articles/makingmagic/2007/08-13-state-of-design-2007), [2008](/en/articles/makingmagic/2008/09-01-state-of-design-2008), [2009](/en/articles/makingmagic/2009/08-23-state-of-design-2009), and [2010](https://web.archive.org/web/20110822000000/https://magic.wizards.com/en/node/652881).
+As Head Designer, I write a column every year where I examine the current state of **Magic** design by looking back at the previous year to appraise what went right and wrong with **Magic** design. I then look ahead and explain what goals we have for the year ahead. This is my seventh State of Design column; you can see the previous six here: [2005](/en/articles/makingmagic/2005/08-29-state-of-design-2005), [2006](/en/articles/greatdesignersearch/2006/08-21-state-of-design-2006), [2007](/en/articles/makingmagic/2007/08-13-state-of-design-2007), [2008](/en/articles/makingmagic/2008/09-01-state-of-design-2008), [2009](/en/articles/makingmagic/2009/08-23-state-of-design-2009), and [2010](https://web.archive.org/web/20110822000000/https://magic.wizards.com/en/node/652881).
 
 ![](https://i.ormos.uk/df/6a/df6ad1d15f1f809440a193c8d1e2af2dd23fefb467afa458e5a7cfa1c3ccfeb2.jpg)  
 

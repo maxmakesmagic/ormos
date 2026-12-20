@@ -102,7 +102,7 @@ render_recovery:
   - Orzhov Keyrune
   occurrences: 43
 ---
-I've been looking for an opportunity to write a Limited decklist, and when I started researching this column, I found the Sealed Deck exercise [posted on Thursday, March 14](/en/articles/uncategorised/2013/03-14-sealed-deck-builder-3-14-2013). I figure this is a good pool to write about, since many of you have probably already given it some thought. 
+I've been looking for an opportunity to write a Limited decklist, and when I started researching this column, I found the Sealed Deck exercise [posted on Thursday, March 14](/en/articles/sealed-deck-builder/2013/03-14-sealed-deck-builder-3-14-2013). I figure this is a good pool to write about, since many of you have probably already given it some thought.
 
 *Gatecrash* Sealed is not a balanced format. It takes an exceptional pool to want to play a deck that doesn't include white, and this pool does not look like one of the exceptions to me. 
 

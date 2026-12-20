@@ -105,7 +105,7 @@ The problem I had was that leading a large fall set is the most complicated desi
 
 **Ethan Fleischer**
 
-[Ethan](https://web.archive.org/web/20131214045930/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Ethan%20Fleischer) is probably best known as the winner of the [Great Designer Search 2](/en/articles/feature/2011/03-07-the-great-designer-search-2). As we will see, the GDS2 would have a big impact on *Gatecrash* design. Ethan won a six-month design internship, which he managed to convert into a full-time **Magic** design job. *Gatecrash* was the first design team Ethan served on. In fact, when I put together the team, one of the slots was designated as "GDS2 Winner." Ethan's ability to turn his internship into a full-time job was partly due to his work on this design team, where he stepped up to the plate with his first at-bat and hit the ball out of the park. (I don't do a lot of sports metaphors but, hey, every once in a while...) While Ethan had a lot of potential, he wasn't ready yet to lead his own set, let alone a large set.
+[Ethan](https://web.archive.org/web/20131214045930/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Ethan%20Fleischer) is probably best known as the winner of the [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2). As we will see, the GDS2 would have a big impact on *Gatecrash* design. Ethan won a six-month design internship, which he managed to convert into a full-time **Magic** design job. *Gatecrash* was the first design team Ethan served on. In fact, when I put together the team, one of the slots was designated as "GDS2 Winner." Ethan's ability to turn his internship into a full-time job was partly due to his work on this design team, where he stepped up to the plate with his first at-bat and hit the ball out of the park. (I don't do a lot of sports metaphors but, hey, every once in a while...) While Ethan had a lot of potential, he wasn't ready yet to lead his own set, let alone a large set.
 
 ![](https://i.ormos.uk/a6/9b/a69b8f96b4334fa9be457263aedbd202b3069b044c5c6d09416afe6660240f81.jpg)
 
@@ -141,9 +141,9 @@ To tell the tale of *Gatecrash*'s design, I'm going to start by showing you toda
 
 ![](https://i.ormos.uk/c6/4f/c64fe2b521941362bdff5bc34fb907539ccf9f72401e644d13c0eb583d0e82c6.jpg)  
 
-Hmm, evolve seems a little familiar. Well, if ever there was a mechanic that I could walk you through its origin, it's evolve. For those who might not know or remember, evolve was the main mechanic from Epolith, the world created by Ethan Fleischer to win The Great Designer Search 2. This means that all the early work on the mechanic was captured during the [GDS2](/en/articles/feature/2011/03-07-the-great-designer-search-2). Today, I'm going to walk you through how evolve started and turned into the mechanic you just saw above.
+Hmm, evolve seems a little familiar. Well, if ever there was a mechanic that I could walk you through its origin, it's evolve. For those who might not know or remember, evolve was the main mechanic from Epolith, the world created by Ethan Fleischer to win The Great Designer Search 2. This means that all the early work on the mechanic was captured during the [GDS2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2). Today, I'm going to walk you through how evolve started and turned into the mechanic you just saw above.
 
-It all began with [the first challenge](/en/articles/feature/2010/11-24-the-great-designer-search-2-finalists-4). To make it to the finals, each contestant had to provide his or her own world for a block. Ethan created Epolith, a savage world that would evolve thousands of years between each set. The first challenge was to select a color and then make all the commons (eighteen cards in all) for the chosen color. Ethan correctly identified that the easiest color to show off his savage world was green.
+It all began with [the first challenge](/en/articles/greatdesignersearch2/2010/11-24-the-great-designer-search-2-finalists-4). To make it to the finals, each contestant had to provide his or her own world for a block. Ethan created Epolith, a savage world that would evolve thousands of years between each set. The first challenge was to select a color and then make all the commons (eighteen cards in all) for the chosen color. Ethan correctly identified that the easiest color to show off his savage world was green.
 
 Ethan's first card in his first submission was this:
 
@@ -227,7 +227,7 @@ My other issue has to do with the trigger. As I explained above, I am not a fan 
 
 To quickly recap the first design challenge: Ethan needed to represent the concept of evolution (as I stressed that's what I wanted to see when I reviewed his world the week before) so he created an open-ended mechanic that would allow his creatures to grow over time. The problem was that having too many different triggers made it hard to follow while playing. (And remember, we playtested the cards that were turned in, so I got to experience this confusion firsthand.)
 
-Which brings us to [the second challenge](/en/articles/feature/2010/12-08-the-great-designer-search-2-finalists-ethan-fleischer), where I chose a color and made each contestant build all eighteen commons of that color. For those who are curious at what point I started eyeing this mechanic for Simic, take a look at what color I chose for Ethan after he chose green for the first challenge.
+Which brings us to [the second challenge](/en/articles/greatdesignersearch2/2010/12-08-the-great-designer-search-2-finalists-ethan-fleischer), where I chose a color and made each contestant build all eighteen commons of that color. For those who are curious at what point I started eyeing this mechanic for Simic, take a look at what color I chose for Ethan after he chose green for the first challenge.
 
 In this challenge, Ethan made two cards with an ability called develop. After hearing my notes, Ethan decided he would focus the evolution in each color to one ability. Develop was his name for the blue evolution.
 
@@ -248,7 +248,7 @@ Now let's talk about your trigger. Casting two spells has a number of limitation
 
 Ethan spent the second challenge also exploring what design space evolve had. As this was a contest to show off design skill, I believe there was some motivation to explore other options. The message I was giving him here was to consolidate his evolution theme. Find what works and expand upon it rather than branch off into many directions.
 
-For [the third challenge](/en/articles/feature/2010/12-22-the-great-designer-search-2-finalists-ethan-fleischer), Ethan designed for partner Jon Louck's world. For [the fourth challenge](/en/articles/feature/2011/01-12-the-great-designer-search-2-finalists-ethan-fleischer), Ethan was back designing for Epolith. This challenge asked him to design his dream booster. In it were three evolve creatures.
+For [the third challenge](/en/articles/greatdesignersearch2/2010/12-22-the-great-designer-search-2-finalists-ethan-fleischer), Ethan designed for partner Jon Louck's world. For [the fourth challenge](/en/articles/greatdesignersearch2/2011/01-12-the-great-designer-search-2-finalists-ethan-fleischer), Ethan was back designing for Epolith. This challenge asked him to design his dream booster. In it were three evolve creatures.
 
 Ethan's first evolve creature:
 
@@ -280,7 +280,7 @@ I recommend exploring if the green evolve could just be evolve. If you find you 
 
 The last evolve creature was black. In my judging, I basically said I didn't like it as I'm not sure it adds much to the story of evolve.
 
-If it isn't clear, I knew by this fourth challenge that evolve was a mechanic I wanted to use in **Magic**. I gave Ethan a little rope to let him try some other options, but for [the final challenge](/en/articles/feature/2011/02-09-gds2-episode-6-introductions-please) I wanted to see what Ethan would do when focused on making this version of evolve work.
+If it isn't clear, I knew by this fourth challenge that evolve was a mechanic I wanted to use in **Magic**. I gave Ethan a little rope to let him try some other options, but for [the final challenge](/en/articles/greatdesignersearch2/2011/02-09-gds2-episode-6-introductions-please) I wanted to see what Ethan would do when focused on making this version of evolve work.
 
 Here are Ethan's evolve creatures.
 

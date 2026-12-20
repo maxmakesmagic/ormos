@@ -123,7 +123,7 @@ Kenji Tsumura, 3-0
 
     *by Event Coverage Staff*
 
-*   [Day 2 Blog Archive](/ja/articles/uncategorised/2005/05-08-day-2-blog-archive): 本日の勝ち組, 津村健志 vs. 中村修平, ビートダウンに活路をand Much More!
+*   [Day 2 Blog Archive](/ja/articles/event-coverage/2005/05-08-day-2-blog-archive): 本日の勝ち組, 津村健志 vs. 中村修平, ビートダウンに活路をand Much More!
 
     *by Keita Mori*
 
@@ -147,7 +147,7 @@ Kenji Tsumura, 3-0
 
     *by マイク・フローレス（Mike Flores）*
 
-*   [Day 1 Blog Archive](/ja/articles/uncategorised/2005/05-07-day-1-blog-archive): Feature Match Coverage, Top Pro Play, Tidbits From Philly and Much More!
+*   [Day 1 Blog Archive](/ja/articles/event-coverage/2005/05-07-day-1-blog-archive): Feature Match Coverage, Top Pro Play, Tidbits From Philly and Much More!
 
     *by Keita Mori*
 

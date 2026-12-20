@@ -29,7 +29,7 @@ def test_sealed_deck_article_links(tmp_path: Path) -> None:
         ("2013-03-14", "/en/articles/feature/2013/03-14-sealed-deck-builder-3-14-2013"),
         (
             "2013-03-14",
-            "/en/articles/uncategorised/2013/03-14-sealed-deck-builder-3-14-2013",
+            "/en/articles/sealed-deck-builder/2013/03-14-sealed-deck-builder-3-14-2013",
         ),
         ("2013-12-05", "/en/articles/feature/2013/12-05-sealed-deck-builder-12-5-2013"),
         ("2014-01-16", "/en/articles/feature/2014/01-16-sealed-deck-builder-1-16-2014"),

@@ -161,7 +161,7 @@ Fujita, Osamu, 3-1
 
     *by Kazuyuki Momose*
 
-*   [Feature](/en/articles/uncategorised/2003/06-21-top-8-profile-hisaya-tanaka): Top 8 Profile：Hisaya Tanaka
+*   [Feature](/en/articles/event-coverage/2003/06-21-top-8-profile-hisaya-tanaka): Top 8 Profile：Hisaya Tanaka
 
     *by Keita Mori*
 
@@ -217,7 +217,7 @@ Fujita, Osamu, 3-1
 
     *by Sideboard Staff*
 
-*   [Feature](/en/articles/uncategorised/2003/06-20-standard-metagame-breakdown): Standard Metagame Breakdown
+*   [Feature](/en/articles/event-coverage/2003/06-20-standard-metagame-breakdown): Standard Metagame Breakdown
 
     *by Takayuki Nagaoka*
 

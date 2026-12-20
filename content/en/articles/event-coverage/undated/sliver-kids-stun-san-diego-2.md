@@ -46,7 +46,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-[日本語の取材へ](/ja/articles/uncategorised/2007/06-21-2007-pro-tour-san-diego)
+[日本語の取材へ](/ja/articles/event-coverage/2007/06-21-2007-pro-tour-san-diego)
 
 ![](https://i.ormos.uk/1c/ee/1cee4c959f62fbdaa1e7f2fbf2b63c8fbc717840e0988b30d538249edb200b78.jpg)
 
@@ -110,7 +110,7 @@ Yamamoto / Takahashi
 
     *by Bill Stark*
 
-*   [準決勝](/ja/articles/uncategorised/2007/07-01-vs-chris-lachmannjacob-van-lunen): 高橋優太・山本賢太郎　vs　Chris Lachmann・Jacob van Lunen
+*   [準決勝](/ja/articles/event-coverage/2007/07-01-vs-chris-lachmannjacob-van-lunen): 高橋優太・山本賢太郎　vs　Chris Lachmann・Jacob van Lunen
 
     *by Naoki Shimizu*
 
@@ -124,7 +124,7 @@ Yamamoto / Takahashi
 
     *by Devin Low*
 
-*   [準決勝](/ja/articles/uncategorised/2007/07-01-vs-eugene-harveyjoho-fiorillo): 高橋優太・山本賢太郎　vs. Eugene Harvey・Joho Fiorillo
+*   [準決勝](/ja/articles/event-coverage/2007/07-01-vs-eugene-harveyjoho-fiorillo): 高橋優太・山本賢太郎　vs. Eugene Harvey・Joho Fiorillo
 
     *by Naoki Shimizu*
 
@@ -140,7 +140,7 @@ Yamamoto / Takahashi
 
     *by Craig Jones*
 
-*   [Feature](/ja/articles/uncategorised/2007/07-01-feature): 決勝ドラフト観戦レポート
+*   [Feature](/ja/articles/event-coverage/2007/07-01-feature): 決勝ドラフト観戦レポート
 
     *by Naoki Shimizu*
 

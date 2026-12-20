@@ -112,7 +112,7 @@ As soon as I ascended into design team leadership, my reign of terror began. At 
 
 **Simic** 
 
-Evolve was a hit right out of the gate. This was [Ethan Fleischer](https://web.archive.org/web/20131214045930/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Ethan%20Fleischer)'s mechanic from the [Great Designer Search 2](/en/articles/feature/2011/03-07-the-great-designer-search-2), and it was perfect for Simic. The only real change it underwent was to look at toughness as well as power. 
+Evolve was a hit right out of the gate. This was [Ethan Fleischer](https://web.archive.org/web/20131214045930/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Ethan%20Fleischer)'s mechanic from the [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2), and it was perfect for Simic. The only real change it underwent was to look at toughness as well as power.
 
 ![](https://i.ormos.uk/27/72/2772e57acb9c6581ebf5b4057fc716728caaef3617f55f5296d79c91223384dc.jpg)  
 

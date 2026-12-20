@@ -200,7 +200,7 @@ I got an interesting message on Facebook the other day from a player who wanted 
 
 Let us be perfectly clear about this. Winning [PT–Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion), [winning a GP](/en/events/2008/gpatl08/back-to-back-for-lsv), finishing 11th at [Worlds](/en/events/2008/worlds08/malin-team-usa-crowned-kings-of-magic), [winning another GP](/en/events/2009/gpla09/luis-scott-vargas-conquers-in-la), and then finishing 2nd at a Pro Tour to Gab Nassif, with an 18-match PT win streak across two events thrown in for good measure, is the very definition of a hot streak.
 
-[![](https://i.ormos.uk/81/5b/815b2ecd71e338f73b67d6aa32b22e3ef4e33b86e85cf1788cf5ef85cfe79a67.jpg)](/en/articles/uncategorised/2009/03-04-draft-viewer-3-4-2009)
+[![](https://i.ormos.uk/81/5b/815b2ecd71e338f73b67d6aa32b22e3ef4e33b86e85cf1788cf5ef85cfe79a67.jpg)](/en/articles/draft-viewer/2009/03-04-draft-viewer-3-4-2009)
 
 I cannot imagine that there is any other player on the Pro Tour that a PT competitor would less like to square off against than LSV right now. When you watch the video highlights you can see the crispness and decisiveness of every play. Look at his picks in the [Draft Viewer](https://web.archive.org/web/20090306000000/http://gatherer.wizards.com/magic/draftools/draftviewer.asp?draftid=2_27_2009_1&player=3&pack=1&pick=1&showpick=false&alwaysshowpick=false) and you see someone who had a plan to be Esper from pick one when he took Stoic Angel and never veered off course. Just to make the Top 16 of this Pro Tour required a focus of deck choice and skill level across two formats; to make the Finals and be one game away from winning your second Pro Tour event in three tries is flat-out ridiculous.
 

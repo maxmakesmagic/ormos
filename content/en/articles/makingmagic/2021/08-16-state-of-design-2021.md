@@ -113,7 +113,7 @@ When I became the head designer back in 2003, I decided that I wanted to write a
 Here are the links to the last sixteen columns:
 
 *   [2005](/en/articles/makingmagic/2013/12-03-state-of-design-2005)
-*   [2006](/en/articles/makingmagic/2006/08-21-state-of-design-2006)
+*   [2006](/en/articles/greatdesignersearch/2006/08-21-state-of-design-2006)
 *   [2007](/en/articles/makingmagic/2013/12-03-state-of-design-2007)
 *   [2008](/en/articles/makingmagic/2013/12-03-state-of-design-2008)
 *   [2009](/en/articles/feature/2013/12-03-state-of-design-2009)

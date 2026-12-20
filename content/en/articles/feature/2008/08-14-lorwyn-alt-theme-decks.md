@@ -69,7 +69,7 @@ render_recovery: []
 
 ![](https://i.ormos.uk/ed/58/ed58c20be26a02e50ef86ab7b76764e2e427753786822b4da7ac87be2b3eec19.jpg)
 
-[(Back to Product Page)](/en/articles/feature/2010/10-13-the-great-designer-search-2-multiple-choice-questions-2)
+[(Back to Product Page)](/en/articles/greatdesignersearch2/2010/10-13-the-great-designer-search-2-multiple-choice-questions-2)
 
 ![](https://i.ormos.uk/54/3a/543aa74a65c7d138679e5edafe6b1b36d1b05a1c89e8788256eeb3b68d81092d.gif)
 

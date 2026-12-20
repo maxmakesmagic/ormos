@@ -131,7 +131,7 @@ There's a funny scene in the movie *Dr. Strangelove* that hits a similar point. 
 
 **Ambassador de Sadesky:** It was to be announced at the Party Congress on Monday. As you know, the Premier loves surprises.
 
-Answers are very similar. It's all fine and good to stick answers in your set, but if the audience doesn't see them, it's very similar to not putting answers in your set. One of the [GDS2 contestants](/en/articles/feature/2010/12-08-the-great-designer-search-2-second-times-the-charm), Scott Van Essen, was also a GDS1 contestant. When talking about valuable advice he got from the judges from GDS1, Scott said the most valuable advice was one he got from Gleemax (yes the alien brain in a jar that runs R&D): "The goal of a game designer is not to outwit the players." 
+Answers are very similar. It's all fine and good to stick answers in your set, but if the audience doesn't see them, it's very similar to not putting answers in your set. One of the [GDS2 contestants](/en/articles/greatdesignersearch2/2010/12-08-the-great-designer-search-2-second-times-the-charm), Scott Van Essen, was also a GDS1 contestant. When talking about valuable advice he got from the judges from GDS1, Scott said the most valuable advice was one he got from Gleemax (yes the alien brain in a jar that runs R&D): "The goal of a game designer is not to outwit the players."
 
 One of the reasons behind indestructible was that it wanted to wear its purpose on its sleeve. Do you get frustrated when your permanents get destroyed? Well, here's one that won't—not conditionally, not some of the time, not with any limitations. Indestructible was made to be a blunt instrument because sometimes that's what you need to get the job done. 
 

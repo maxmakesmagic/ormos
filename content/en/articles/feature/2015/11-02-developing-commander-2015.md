@@ -79,7 +79,7 @@ Dan left Wizards last year, but while he was leading the design of *Commander (2
 
 **Ethan Fleischer**
 
-Ethan was the winner of [The Great Designer Search 2](/en/articles/feature/2011/03-07-the-great-designer-search-2), lead designer of *Journey into Nyx*, *Commander 2014*, and the upcoming *Oath of the Gatewatch*, and he also has an all-white-bordered [Dakkon Blackblade](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dakkon+Blackblade) deck. Ethan was in charge of the green-blue deck.
+Ethan was the winner of [The Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2), lead designer of *Journey into Nyx*, *Commander 2014*, and the upcoming *Oath of the Gatewatch*, and he also has an all-white-bordered [Dakkon Blackblade](https://web.archive.org/web/20151102000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dakkon+Blackblade) deck. Ethan was in charge of the green-blue deck.
 
 ![](http://media.wizards.com/2015/images/daily/DESDEVPHOTO_Tulach.png)
 

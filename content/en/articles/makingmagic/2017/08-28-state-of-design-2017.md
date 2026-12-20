@@ -79,7 +79,7 @@ render_recovery:
 When I became head designer, I decided that once each year I wanted to write a column where I looked back at the previous year and analyzed how I felt the design went. I called it the State of Design, as it's modeled after the US president's State of the Union address. This is my thirteenth "State of Design" column. (Note while I became head designer in 2003, I didn't begin writing the column until 2005 when the work I had overseen started coming out.) Here are links to the first twelve columns below:
 
 *   [2005](/en/articles/makingmagic/2013/12-03-state-of-design-2005)
-*   [2006](/en/articles/makingmagic/2006/08-21-state-of-design-2006)
+*   [2006](/en/articles/greatdesignersearch/2006/08-21-state-of-design-2006)
 *   [2007](/en/articles/makingmagic/2013/12-03-state-of-design-2007)
 *   [2008](/en/articles/makingmagic/2013/12-03-state-of-design-2008)
 *   [2009](/en/articles/feature/2013/12-03-state-of-design-2009)
