@@ -76,31 +76,31 @@ It's God Week here at DailyMTG, so let's look at the [Gods of *Born of the Gods*
 
   
 
-[Ephara, God of the Polis wallpaper.](/en/articles/wallpaper/2014/01-15-wallpaper-of-the-week-ephara-god-of-the-polis-3) 
+[Ephara, God of the Polis wallpaper.](/en/articles/wallpapers/2014/01-15-wallpaper-of-the-week-ephara-god-of-the-polis-3)
 
 ![](https://i.ormos.uk/2b/3c/2b3c340d03f6044cf76e62f481c07f89ec374b6afaec85414c8c7b6a7dba8c43.jpg) 
 
 Ephara, God of the Polis | Art by [Eric Deschamps](https://web.archive.org/web/20140324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Eric+Deschamps%22])
 
-[Karametra, God of Harvests wallpaper.](/en/articles/wallpaper/2014/01-29-wallpaper-of-the-week-karametra-god-of-harvests) 
+[Karametra, God of Harvests wallpaper.](/en/articles/wallpapers/2014/01-29-wallpaper-of-the-week-karametra-god-of-harvests)
 
 ![](https://i.ormos.uk/cc/f4/ccf4c16dbc07fda9e116a6ab0348a197d616dd87a4f23f9f6233fabc04be16b6.jpg) 
 
 Karametra, God of Harvests | Art by [Eric Deschamps](https://web.archive.org/web/20140324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Eric+Deschamps%22])
 
-[Mogis, God of Slaughter wallpaper.](/en/articles/wallpaper/2014/01-22-wallpaper-of-the-week-mogis-god-of-slaughter-3) 
+[Mogis, God of Slaughter wallpaper.](/en/articles/wallpapers/2014/01-22-wallpaper-of-the-week-mogis-god-of-slaughter-3)
 
 ![](https://i.ormos.uk/ba/be/babed5d13f5e5e3d97a2936e71aef0db206edfb5866bf1386490c5079ae6a07b.jpg) 
 
 Mogis, God of Slaughter | Art by [Peter Mohrbacher](https://web.archive.org/web/20140324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Peter%20Mohrbacher%22])
 
-[Phenax, God of Deception wallpaper.](/en/articles/wallpaper/2014/02-05-wallpaper-of-the-week-phenax-god-of-deception-2) 
+[Phenax, God of Deception wallpaper.](/en/articles/wallpapers/2014/02-05-wallpaper-of-the-week-phenax-god-of-deception-2)
 
 ![](https://i.ormos.uk/6a/a6/6aa652e0e220610351480e48a6bae911153759ea995cade595f0089b8f58d85c.jpg) 
 
 Phenax, God of Deception | Art by [Ryan Barger](https://web.archive.org/web/20140324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Ryan+Barger%22])
 
-[Xenagos key art wallpaper](/en/articles/wallpaper/2014/01-08-wallpaper-of-the-week-born-of-the-gods-key-art) | [Xenagos, God of Revels wallpaper.](https://web.archive.org/web/20140324000000/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1428)
+[Xenagos key art wallpaper](/en/articles/wallpapers/2014/01-08-wallpaper-of-the-week-born-of-the-gods-key-art) | [Xenagos, God of Revels wallpaper.](https://web.archive.org/web/20140324000000/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1428)
 
 ![](https://i.ormos.uk/42/f1/42f11ddf2d265ee22f657f4b1bb5b525240fccb2b28210c0cd4bbc3575575877.jpg) 
 
