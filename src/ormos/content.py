@@ -294,11 +294,17 @@ class Document:
     presentation_date: date | None = None
     display_byline: str = ""
     byline_prefix: str = "By"
+    search_exclusion: str = ""
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
         """Read page metadata from the article header."""
         column_slug = metadata.get("column_slug")
+        exclusion = metadata.get("search_exclusion", "")
+        if "search_exclusion" in metadata and (
+            not isinstance(exclusion, str) or not exclusion.strip()
+        ):
+            raise ValueError(f"Expected a search exclusion reason for {metadata['id']}")
         original_publication = metadata.get("reprint_of")
         presentation_date = metadata.get("presentation_date")
         archived_title = str(metadata.get("title") or metadata["id"])
@@ -338,6 +344,7 @@ class Document:
             display_title=display_title if display_title != title else "",
             display_byline=str(metadata.get("display_byline") or ""),
             byline_prefix=str(metadata.get("byline_prefix") or "By"),
+            search_exclusion=exclusion.strip(),
             source_urls=tuple(
                 dict.fromkeys(
                     url
