@@ -69,7 +69,7 @@ archive_source:
   sha256: 5beaae01163a5c82e02231b1dfbb91a97129785da469984793d44c62600ba2fb
 render_recovery: []
 ---
-[![](https://i.ormos.uk/93/2e/932e369c41010926379fcc52d2852dca628880b95a9467b58f584a372c6dba71.jpg)](https://web.archive.org/web/20100301000000/https://magic.wizards.com/en/node/704011)
+[![](https://i.ormos.uk/93/2e/932e369c41010926379fcc52d2852dca628880b95a9467b58f584a372c6dba71.jpg)](/sets/rise-of-the-eldrazi)
 
 ### The Forgotten Foe
 

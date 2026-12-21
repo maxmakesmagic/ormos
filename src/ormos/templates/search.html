@@ -10,8 +10,8 @@
     <label for="search-scope">Search in</label>
     <select id="search-scope" name="scope">
       <option value="text" selected>Full text</option>
-      {% if has_transcripts %}<option value="article">Article and event text</option>{% endif %}
-      <option value="titles">Article titles</option>
+      {% if has_transcripts %}<option value="article">Page text</option>{% endif %}
+      <option value="titles">Page titles</option>
       {% if has_transcripts -%}
       <option value="podcast">Podcasts</option>
       <option value="video">Videos</option>

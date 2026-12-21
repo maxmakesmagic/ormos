@@ -44,22 +44,16 @@ render_recovery:
 
 ## Video Playlist
 
-![](http://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
-
-[](https://www.youtube.com/watch?v=9ErJn4FQlGU) 
-
-[![](http://magic.wizards.com/)](#) 
-
-Live Blog EN EMN Debut
+[Live Blog EN EMN Debut](https://www.youtube.com/watch?v=9ErJn4FQlGU)
 
  
 
 ## Upcoming Events
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/EMN_Prerelease_jhdewhcwce.png)
+[Eldritch Moon Prerelease artwork (Wayback Machine)](https://web.archive.org/web/20160620165848im_/http://magic.wizards.com/sites/mtg/files/images/featured/EMN_Prerelease_jhdewhcwce.png)
 
 ### Prerelease: July 16-17
 
 Take on the darkness of *Eldritch Moon* with a sneak peek at the new set!
 
-[Go to Prerelease](https://web.archive.org/web/20160620165848/http://magic.wizards.com/en/content/prerelease-events-types-events)
+[Go to Prerelease](/en/articles/uncategorised/undated/prerelease-events-types-events)

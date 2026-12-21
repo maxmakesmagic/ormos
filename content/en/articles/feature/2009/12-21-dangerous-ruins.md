@@ -61,7 +61,7 @@ archive_source:
   sha256: 1ce1d67496016cf7018cec4d703ae35ef1c6fb2c77a69a66227a2fbc7d79c7b3
 render_recovery: []
 ---
-[![](https://i.ormos.uk/5a/7e/5a7ef34d503d449ff3a6facf72aafae5a0b61e87d3ebf351b3eebdbe0501ba7f.jpg)](https://web.archive.org/web/20091221000000/https://magic.wizards.com/en/node/704276)
+[![](https://i.ormos.uk/5a/7e/5a7ef34d503d449ff3a6facf72aafae5a0b61e87d3ebf351b3eebdbe0501ba7f.jpg)](/sets/worldwake)
 
 ### Dangerous Ruins
 

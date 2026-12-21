@@ -21,6 +21,8 @@ IMAGE_ORIGIN: str = _CONFIG["media"]["image_origin"]
 MEDIA_ROUTE: str = _CONFIG["media"]["landing_route"]
 FLASH_ROUTE: str = _CONFIG["media"]["flash_route"]
 PODCAST_ROUTE: str = _CONFIG["media"]["podcast_route"]
+SETS_ROUTE = "/sets"
+MINISITES_ROUTE = "/minisites"
 FLASH_SCRIPT = "flash-player.js"
 
 
@@ -93,6 +95,10 @@ def render_page(
         or path.startswith((f"{VIDEO_ROUTE}/", f"{FLASH_ROUTE}/", f"{PODCAST_ROUTE}/"))
         else path
     )
+    if path.startswith(f"{SETS_ROUTE}/"):
+        section_path = SETS_ROUTE
+    elif path.startswith("/story/"):
+        section_path = MINISITES_ROUTE
     # Apostrophes can appear as-is inside a double-quoted attribute.
     attribute_value = Markup(escape(policy, quote=False).replace('"', "&quot;"))
     return render_template(

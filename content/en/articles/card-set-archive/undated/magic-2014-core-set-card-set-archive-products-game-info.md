@@ -67,7 +67,7 @@ Includes a player’s guide with pictures of all cards in the set, nine 15-card 
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, two sealed 15-card booster packs, a strategy insert, and a Magic learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160717015522/http://magic.wizards.com/node/155266)
+[DECKLISTS](/en/articles/feature/2013/07-01-intro-packs)
 
 (\* Not available in all languages)
 
@@ -77,7 +77,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 Battle like the best, right out of the box. Includes a tournament-ready 60-card deck plus a 15-card “sideboard” to swap in as needed, depending on what you expect your opponent will play.
 
-[DECKLIST](https://web.archive.org/web/20160717015522/http://magic.wizards.com/node/155296)
+[DECKLIST](/en/articles/feature/2013/07-24-magic-2014-event-deck-decklist)
 
 (\* Not available in all languages)
 
@@ -165,11 +165,11 @@ The support you need to build your own **Magic: The Gathering** decks. Includes 
 
 Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers seek out this plane for its plentiful, powerful magic.
 
-[READ MORE](https://web.archive.org/web/20160717015522/http://magic.wizards.com/node/297511)
+[READ MORE](/en/articles/uncategorised/undated/shandalar)
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/49/6b/496bd1a79b46d8476693a1f9219e848adf207695d54920365baf4e6266e666cd.png)MAGIC 2014 PRERELEASE](https://web.archive.org/web/20160717015522/http://magic.wizards.com/node/649481) [![](https://i.ormos.uk/de/ce/dece4853a9b5af175400cb76f29b174d9c5620b5d744a5b85026b8c78f35a869.png)MAGIC 2014 FAQ](https://web.archive.org/web/20160717015522/http://magic.wizards.com/node/634616) 
+[![](https://i.ormos.uk/49/6b/496bd1a79b46d8476693a1f9219e848adf207695d54920365baf4e6266e666cd.png)MAGIC 2014 PRERELEASE](/en/articles/arcana/2013/07-08-magic-2014-prerelease) [![](https://i.ormos.uk/de/ce/dece4853a9b5af175400cb76f29b174d9c5620b5d744a5b85026b8c78f35a869.png)MAGIC 2014 FAQ](/en/articles/feature/2013/07-09-frequently-asked-questions)
 
 ## MERCHANDISE
 

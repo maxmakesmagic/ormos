@@ -61,7 +61,7 @@ archive_source:
   sha256: 6f57ea7f789d3fcfe46e221d56cd346a60ec0a1f1f4c61a512af8a8f1d9f62c8
 render_recovery: []
 ---
-[![](https://i.ormos.uk/93/2e/932e369c41010926379fcc52d2852dca628880b95a9467b58f584a372c6dba71.jpg)](https://web.archive.org/web/20100302000000/https://magic.wizards.com/en/node/704011)
+[![](https://i.ormos.uk/93/2e/932e369c41010926379fcc52d2852dca628880b95a9467b58f584a372c6dba71.jpg)](/sets/rise-of-the-eldrazi)
 
 **Gideon Jura**
 

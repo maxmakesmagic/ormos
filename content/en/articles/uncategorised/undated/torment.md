@@ -58,7 +58,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719050329/http://magic.wizards.com/node/976766)  
+[DECKLISTS](/en/articles/feature/2008/08-18-torment-theme-decks)\
  (\* Not available in all languages)  
 
 ## PRODUCT INFORMATION
@@ -73,7 +73,7 @@ This 143-card set includes two new game mechanics (Madness and Nightmares) as we
 
 **Languages:** English, Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Portuguese (Brazil), Spanish
 
-[FAQ](https://web.archive.org/web/20160719050329/http://archive.wizards.com/default.asp?x=magic/faq/torment) (or download as [RTF](https://web.archive.org/web/20160719050329/http://archive.wizards.com/magic/products/Torment_FAQ_EN.rtf))
+[FAQ](/en/articles/faq/2003/05-18-torment-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160719050329/http://archive.wizards.com/magic/products/Torment_FAQ_EN.rtf))
 
 **Game Design:** Bill Rose (lead) and Mike Elliott, with Odyssey concepts by Richard Garfield and Mark Rosewater
 

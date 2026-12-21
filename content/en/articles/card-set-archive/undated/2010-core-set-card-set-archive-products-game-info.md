@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 41 cards, a foil premium rare card, a sealed 15-card booster pack, a strategy insert, and **Magic** learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160718094335/http://magic.wizards.com/node/957476)
+[DECKLISTS](/en/articles/arcana/2009/07-13-magic-2010-intro-pack-decklists)
 
 (\* Not available in all languages)
 
@@ -111,7 +111,7 @@ Everything you need in one ready-made deck. Includes 41 cards, a foil premium ra
 
 Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers seek out this plane for its plentiful, powerful magic.
 
-[READ MORE](https://web.archive.org/web/20160718094335/http://magic.wizards.com/node/297511)
+[READ MORE](/en/articles/uncategorised/undated/shandalar)
 
 ![](https://i.ormos.uk/f3/d0/f3d0f4de268e548c53c24246b68aa66df1cdd958952f391169de93e858ad81dd.png)
 

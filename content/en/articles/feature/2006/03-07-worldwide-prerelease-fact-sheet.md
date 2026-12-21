@@ -57,14 +57,14 @@ render_recovery: []
 
 *   [North America (Saturday)](/en/articles/feature/2006/03-23-dissension-worldwide-prerelease-locations)
 *   [North America (Sunday)](/en/articles/feature/2006/04-03-dissension-worldwide-prerelease-locations)
-*   [Latin America](https://web.archive.org/web/20210502111607/https://magic.wizards.com/en/articles/archive/dissension-worldwide-prerelease-locations-2006-03-23)
+*   [Latin America](/sets/dissension/minisite/prerelease-latin-america)
 *   [Australia/New Zealand](/en/articles/feature/2006/03-17-dissension-worldwide-prerelease-locations)
-*   [UK & Ireland](https://web.archive.org/web/20060307000000/https://magic.wizards.com/en/articles/archive/dissension-prerelease-sneak-preview-details-2006-04-12)
+*   [UK & Ireland](/en/articles/feature/2006/04-12-dissension-prerelease-sneak-preview-details)
 *   [France](https://web.archive.org/web/20210502111554/https://magic.wizards.com/en/articles/archive/dissension-worldwide-prerelease-locations-2006-03-07)
 *   [Europe](https://web.archive.org/web/20211021143133/https://magic.wizards.com/en/articles/archive/dissension-european-prerelease-locations-2006-04-07)
 *   [Italy](https://web.archive.org/web/20211019100207/https://magic.wizards.com/en/articles/archive/dissension-worldwide-prerelease-locations-2006-03-17-0)
 *   [Asia](/en/articles/feature/2006/03-28-dissension-worldwide-prerelease-locations)
-*   [Japan](https://web.archive.org/web/20060307000000/https://magic.wizards.com/en/node/639241)
+*   [Japan](/en/articles/feature/2006/04-18-mtgcom-prerelease-dissension-japan)
 
 ### When
 

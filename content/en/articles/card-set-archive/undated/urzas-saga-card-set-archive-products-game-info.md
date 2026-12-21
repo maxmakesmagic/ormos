@@ -59,7 +59,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719045033/http://magic.wizards.com/node/977211)
+[DECKLISTS](/en/articles/feature/2008/08-19-urzas-saga-theme-decks)
 
 ![](https://i.ormos.uk/54/f5/54f50fa53cb86c6642325582e0da1ff1e0a10f9e4b0b876ef0fbbd6f7f413c5f.png)
 

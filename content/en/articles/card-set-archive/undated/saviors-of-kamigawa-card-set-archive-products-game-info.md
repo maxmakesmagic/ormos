@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719043923/http://magic.wizards.com/node/976181)  
+[DECKLISTS](/en/articles/feature/2008/08-18-saviors-of-kamigawa-theme-decks)\
  (\* Not available in all languages)
 
 ## PRODUCT INFORMATION
@@ -80,7 +80,7 @@ The Kami War comes to a head with a bang. Take down your opponent with powerful 
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Chinese Simplified, Spanish
 
-[FAQ ](https://web.archive.org/web/20160719043923/https://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/faq/sok)
+[FAQ ](/en/articles/faq/2005/05-18-saviors-of-kamigawa-frequently-asked-questions)
 
 **Game Design:** Brian Tinsman (lead), Brandon Bozzi, Devin Low, and Brian Schneider
 

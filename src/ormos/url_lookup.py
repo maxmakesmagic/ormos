@@ -57,7 +57,9 @@ def _add(site: Site, urls: dict[str, str], key: str, document_id: str) -> None:
         ).id
 
 
-def write_url_lookup(site: Site, source: Path | None) -> None:
+def write_url_lookup(
+    site: Site, source: Path | None, *, page_urls: dict[str, str] | None = None
+) -> None:
     """Write hash buckets that lead to permanent IDs for published documents."""
     ids_by_path = {record.path: record.id for record in site.entries.values()}
     buckets: defaultdict[str, dict[str, str]] = defaultdict(dict)
@@ -83,12 +85,21 @@ def write_url_lookup(site: Site, source: Path | None) -> None:
     for key, document_id in captured.items():
         buckets[key[:2]][key[2:]] = document_id
 
+    # Keep permanent links for story pages. Standalone hubs have no article IDs.
+    hubs: defaultdict[str, dict[str, str]] = defaultdict(dict)
+    for url, path in (page_urls or {}).items():
+        digest = _hash_url(url)
+        if path in ids_by_path:
+            path = f"/id/{ids_by_path[path]}"
+        hubs[digest[:2]][digest[2:]] = path
+
     # The public host serves /assets/ directly and rewrites page paths to HTML.
     directory = site.output / "assets" / "url-lookup"
     for code in range(256):
         prefix = f"{code:02x}"
         bucket = buckets.get(prefix, {})
         values = {key: f"/id/{document_id}" for key, document_id in bucket.items()}
+        values = hubs.get(prefix, {}) | values
         contents = json.dumps(values, sort_keys=True, separators=(",", ":"))
         write_new(directory / f"{prefix}.json", contents + "\n")
     count = sum(map(len, buckets.values()))

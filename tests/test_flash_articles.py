@@ -3,10 +3,13 @@
 from html import unescape
 from pathlib import Path
 
+from ormos.card_links import CardLinks
 from ormos.content import render_document
 from ormos.flash import RUFFLE_RUNTIME_FILES, FlashItem, FlashLibrary
 from ormos.html import render_template
-from ormos.paths import site_file
+from ormos.media_links import MediaLinks
+from ormos.paths import site_file, write_new
+from ormos.sets import SetCollection
 from ormos.site import Site
 
 
@@ -179,7 +182,14 @@ The **original body** is still here.
     document = render_document((source, output), flash=flash)
     article = site_file(output, document.path).read_text(encoding="utf-8")
 
-    assert document.flash_ids == (linked.id,)
+    assert document.flash_ids == (linked.id, unrelated.id)
+    site = Site(output)
+    site.add_document(document)
+    FlashLibrary((recovered, linked, unrelated)).write_pages(site)
+    for item in (linked, unrelated):
+        player = site_file(output, item.path).read_text(encoding="utf-8")
+        assert f'href="{document.path}">Article with Flash</a>' in player
+    assert document.path not in site_file(output, recovered.path).read_text()
     assert article.count("data-flash-embedded") == 1
     assert "The <strong>original body</strong> is still here." in article
     assert "Watch the movie</a>" in article
@@ -193,3 +203,75 @@ The **original body** is still here.
     )
     assert recovered.movie_url not in article
     assert unrelated.movie_url not in article
+
+
+def test_flash_links_back_to_sets_and_minisites(tmp_path: Path) -> None:
+    """Link to every referring page, even when a menu repeats a text link."""
+    puzzle = FlashItem.read(
+        {
+            "id": "b" * 64,
+            "sha256": "a" * 64,
+            "title": "Puzzle",
+            "original_urls": ["http://www.wizards.com/puzzle.swf"],
+        }
+    )
+    source = tmp_path / "source"
+    site = Site(tmp_path / "site")
+    write_new(
+        source / "sites" / "standalone.md",
+        f"# Standalone & friends\n\n[Play](https://archive.ormos.uk{puzzle.path}#play)\n",
+    )
+    release = source / "sets" / "future-sight"
+    write_new(
+        release / "index.md",
+        f"""---
+title: Future Sight
+category: Expansion
+year: 2007
+source:
+  url: http://www.wizards.com/future-sight
+  captured_at: '2007-04-01'
+---
+[Play]({puzzle.path}?play=1)
+""",
+    )
+    write_new(
+        release / "minisite" / "index.md",
+        f"""---
+label: Launch minisite
+source:
+  url: http://www.wizards.com/future-sight/home
+  captured_at: '2007-04-01'
+---
+[Other site](https://example.com{puzzle.path})
+""",
+    )
+    write_new(
+        release / "minisite" / "glimmers.md",
+        f"""---
+label: Glimmers of Hope
+source:
+  url: http://www.wizards.com/future-sight/glimmers
+  captured_at: '2007-04-01'
+layout:
+  width: 100
+  height: 100
+  images: []
+  areas:
+  - {{href: {puzzle.path}, label: Play, left: 0, top: 0, width: 100, height: 100}}
+---
+[Play again]({puzzle.path})
+""",
+    )
+    links = MediaLinks(frozenset(), {})
+    cards = CardLinks.read(source / "data")
+    site.standalone_pages(source / "sites", links, cards)
+    SetCollection.read(source).write(site, links, cards)
+    FlashLibrary((puzzle,)).write_pages(site)
+    player = site_file(site.output, puzzle.path).read_text(encoding="utf-8")
+    assert '<a href="/standalone">Standalone &amp; friends</a>' in player
+    assert '<a href="/sets/future-sight">Future Sight</a>' in player
+    assert 'href="/sets/future-sight/minisite"' not in player
+    child = "/sets/future-sight/minisite/glimmers"
+    assert player.count(f'href="{child}"') == 1
+    assert f'href="{child}">Future Sight · Glimmers of Hope</a>' in player

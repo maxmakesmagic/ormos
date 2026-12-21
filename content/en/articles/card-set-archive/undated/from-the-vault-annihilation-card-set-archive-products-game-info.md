@@ -47,7 +47,7 @@ render_recovery:
 ---
 ## FROM THE VAULT: ANNIHILATION PRODUCT INFORMATION
 
-![](http://media.wizards.com/images/magic/tcg/products/v14/EN_GAMEINFO_PRODUCTS_PRODUCTARCHIVEHUB_Icon_V14_140619.png) These limited-edition, black-bordered super weapons are legal in many tournament formats. Sweep the battlefield clean with this powerful arsenal and blast the opposition into oblivion.
+![](https://i.ormos.uk/ec/45/ec45cd8f35d030102e21dcbf0e58a12037fd07d7821c9c72e36949a62e941bea.png) These limited-edition, black-bordered super weapons are legal in many tournament formats. Sweep the battlefield clean with this powerful arsenal and blast the opposition into oblivion.
 
 **Set Name:** *From The Vault: Annihilation*  
 **Number of Cards:** 15 premium foil cards, including 6 with new art  

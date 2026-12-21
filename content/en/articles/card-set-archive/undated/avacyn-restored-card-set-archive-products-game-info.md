@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, one sealed 15-card booster pack, a strategy insert, and a **Magic** learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160712040214/http://magic.wizards.com/node/283556)
+[DECKLISTS](/en/articles/feature/2012/04-29-avacyn-restored-intro-packs)
 
 ![](https://i.ormos.uk/f3/d8/f3d8163f5e9110d9454b32d0c21e8d8566040513b8fa4aa24db08193d16a9bec.png)
 
@@ -73,7 +73,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 Battle like the best, right out of the box. Includes a tournament-ready 60-card deck plus a 15-card “sideboard” to swap in as needed, depending on what you expect your opponent will play.
 
-[DECKLISTS](https://web.archive.org/web/20160712040214/http://magic.wizards.com/node/283691)
+[DECKLISTS](/en/articles/arcana/2012/05-08-avacyn-restored-event-deck-decklists)
 
 ## PRODUCT INFORMATION
 
@@ -90,7 +90,7 @@ The *Avacyn Restored* set features 244 black-bordered cards, including randomly 
 **Official Three-Letter Code:** AVR  
 **Twitter Hashtag:** #MTGAVR
 
-[Avacyn Restored FAQ](https://web.archive.org/web/20160712040214/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/faq/avr) (or download as [DOC](https://web.archive.org/web/20160712040214/http://media.wizards.com/images/magic/tcg/products/avr/EN_MTGAVR_FAQ_20120327.doc))  
+[Avacyn Restored FAQ](/en/articles/feature/2012/04-16-frequently-asked-questions) (or download as [DOC](https://web.archive.org/web/20160712040214/http://media.wizards.com/images/magic/tcg/products/avr/EN_MTGAVR_FAQ_20120327.doc))
   
 
 **Design Team:** Brian Tinsman (lead), Mark L. Gottlieb, Dave Guskin, Kenneth Nagle, Bill Rose, Mark Rosewater
@@ -127,8 +127,8 @@ The *Avacyn Restored* set features 244 black-bordered cards, including randomly 
 
 On this plane, humanity is terrorized by vampires, werewolves, zombies, and ghouls. Their angel has finally returned, but what new evils were released with her?
 
-[READ MORE](https://web.archive.org/web/20160712040214/http://magic.wizards.com/node/116682)
+[READ MORE](/en/articles/uncategorised/undated/innistrad)
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/7f/bc/7fbcf1a0d526e14a215e8c4f2d43a3de5bbcb041e7f2c570e04adbe8ac854163.png)Prerelease Primer](https://web.archive.org/web/20160712040214/http://magic.wizards.com/node/681466) [![](https://i.ormos.uk/8e/41/8e41a5013654f6d986a13a290eecc2b75b1b197972f3cc37028fe15a77db9fcc.png)FAQ](https://web.archive.org/web/20160712040214/http://magic.wizards.com/node/633616) [![](https://i.ormos.uk/4e/55/4e559f3c56d5a190ce8b97815690fbf12e7940b188a7b87b51118e14cceef510.png)Mechanics](https://web.archive.org/web/20160712040214/http://magic.wizards.com/node/681426)
+[![](https://i.ormos.uk/7f/bc/7fbcf1a0d526e14a215e8c4f2d43a3de5bbcb041e7f2c570e04adbe8ac854163.png)Prerelease Primer](/en/articles/feature/2012/04-23-avacyn-restored-prerelease-primer) [![](https://i.ormos.uk/8e/41/8e41a5013654f6d986a13a290eecc2b75b1b197972f3cc37028fe15a77db9fcc.png)FAQ](/en/articles/feature/2012/04-16-frequently-asked-questions) [![](https://i.ormos.uk/4e/55/4e559f3c56d5a190ce8b97815690fbf12e7940b188a7b87b51118e14cceef510.png)Mechanics](/en/articles/feature/2012/04-09-avacyn-restored-mechanics)

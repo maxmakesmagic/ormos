@@ -53,7 +53,7 @@ render_recovery:
 
 Nahiri, the Lithomancer knows that victory comes from having the right weapons. This Planeswalker commander is a master of arms who creates powerful equipment and enchantments to prepare massive armies for the fight.
 
-[DECKLIST](https://web.archive.org/web/20160626171034/http://magic.wizards.com/node/310006)
+[DECKLIST](/en/articles/feature/2014/11-07-download-your-commander-2014-decklists#forged_in_stone)
 
 ![](https://i.ormos.uk/ee/cf/eecf2ab8a68d67992c777f647c8ed5bd2814233179d28d2729bf3de837205e15.png)
 
@@ -61,7 +61,7 @@ Nahiri, the Lithomancer knows that victory comes from having the right weapons. 
 
 Teferi, Temporal Archmage manipulates time itself. This Planeswalker commander uses an arsenal of tricks to keep his options open and his opponents guessing until he can send forth massive blue creatures to deliver the final blow.
 
-[DECKLIST](https://web.archive.org/web/20160626171034/http://magic.wizards.com/node/310016)
+[DECKLIST](/en/articles/feature/2014/11-07-download-your-commander-2014-decklists#peer_through_time)
 
 ![](https://i.ormos.uk/6e/7d/6e7de09dc26f3f692eeeeccb8b57224f7f48a61b4e0ef08abc763c27209b2fa0.png)
 
@@ -69,7 +69,7 @@ Teferi, Temporal Archmage manipulates time itself. This Planeswalker commander u
 
 Ob Nixilis of the Black Oath is a ruthless tyrant who will stop at nothing to achieve his aims. This Planeswalker commander saps his opponents' strength, summons powerful demons to the battlefield, and compels the dead to rise and fight.
 
-[DECKLIST](https://web.archive.org/web/20160626171034/http://magic.wizards.com/node/310026)
+[DECKLIST](/en/articles/feature/2014/11-07-download-your-commander-2014-decklists#sworn_to_darkness)
 
 ![](https://i.ormos.uk/9f/9f/9f9f325c28e625ed4f48b7c56fe4fd3754ed0566cc9235794ea082aadbc96ee4.png)
 
@@ -77,7 +77,7 @@ Ob Nixilis of the Black Oath is a ruthless tyrant who will stop at nothing to ac
 
 Daretti, Scrap Savant brags that he can build anything out of anything. This Planeswalker commander is a master artificer. He sacrifices trinkets to bring back treasures and cobbles together an army of automatons to crush the opposition.
 
-[DECKLIST](https://web.archive.org/web/20160626171034/http://magic.wizards.com/node/310031)
+[DECKLIST](/en/articles/feature/2014/11-07-download-your-commander-2014-decklists#built_from_scratch)
 
 ![](https://i.ormos.uk/b5/a2/b5a2d400628bd3e9eea012c62ec090a2dc92139c6cdba3c9f22dad71143878ab.png)
 
@@ -85,7 +85,7 @@ Daretti, Scrap Savant brags that he can build anything out of anything. This Pla
 
 Freyalise, Llanowar's Fury protects the forest and the elves who dwell there, and they protect her in return. This Planeswalker commander summons loyal elves to her side and unleashes the full might of the natural world upon her enemies.
 
-[DECKLIST](https://web.archive.org/web/20160626171034/http://magic.wizards.com/node/310041)
+[DECKLIST](/en/articles/feature/2014/11-07-download-your-commander-2014-decklists#guided_by_nature)
 
 ## PRODUCT INFORMATION
 
@@ -153,8 +153,8 @@ Freyalise, Llanowar's Fury protects the forest and the elves who dwell there, an
 
 [SEE ALL CARDS](https://web.archive.org/web/20160626171034/http://gatherer.wizards.com/Pages/Search/Default.aspx?set=%5B%22Commander%202014%22%5D)
 
-[SEE NEW CARDS](https://web.archive.org/web/20160626171034/http://magic.wizards.com/node/309631)
+[SEE NEW CARDS](/en/articles/uncategorised/2014/11-10-new-cards-for-commander-2014-edition)
 
 ## FEATURED ARTICLES
 
-[![](https://i.ormos.uk/ff/7a/ff7a133582edf573a77d916f010e5a9e6971eebe7699947a6f49c12c20c734b7.png)RELEASE NOTES](https://web.archive.org/web/20160626171034/http://magic.wizards.com/articles/archive/feature/release-notes-2014-11-10)
+[![](https://i.ormos.uk/ff/7a/ff7a133582edf573a77d916f010e5a9e6971eebe7699947a6f49c12c20c734b7.png)RELEASE NOTES](/en/articles/feature/2014/11-10-release-notes)

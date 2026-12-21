@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160718094827/http://magic.wizards.com/node/975741)  
+[DECKLISTS](/en/articles/feature/2008/08-18-future-sight-theme-decks)\
  (\* Not available in all languages)  
   
 
@@ -81,7 +81,7 @@ The third and final set in the *Time Spiral* block, *Future Sight* features 180 
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish
 
-[FAQ](https://web.archive.org/web/20160718094827/https://archive.wizards.com/dci/downloads/MTGFUT%20FAQ%20032507.doc)
+[FAQ (Word document)](https://web.archive.org/web/20160718094827/https://archive.wizards.com/dci/downloads/MTGFUT%20FAQ%20032507.doc)
 
 **Game Design:** Mark Rosewater (lead), Matt Cavotta, Mark L. Gottlieb, Devin Low, Ryan Miller, and Zvi Mowshowitz
 
@@ -97,4 +97,4 @@ The third and final set in the *Time Spiral* block, *Future Sight* features 180 
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/6a/19/6a19aa6250553430f245491cb4444cffe667718f4b4b15eb5d580a3233a86975.png)FAQ](https://web.archive.org/web/20160718094827/http://archive.wizards.com/dci/downloads/MTGFUT%20FAQ%20032507.doc)
+[![](https://i.ormos.uk/6a/19/6a19aa6250553430f245491cb4444cffe667718f4b4b15eb5d580a3233a86975.png)FAQ (Word document)](https://web.archive.org/web/20160718094827/http://archive.wizards.com/dci/downloads/MTGFUT%20FAQ%20032507.doc)

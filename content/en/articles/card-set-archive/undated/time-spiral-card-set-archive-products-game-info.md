@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160709213006/http://magic.wizards.com/node/975801)
+[DECKLISTS](/en/articles/feature/2008/08-18-time-spiral-theme-decks)
 
 (\* Not available in all languages)
 
@@ -101,4 +101,4 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/ba/81/ba81caa04652bf822bb0f378364fcf3e7bbc87bb4b1bbe2ab80b5ce31fe9ab01.png)PRERELEASE PRIMER](https://web.archive.org/web/20160709213006/http://magic.wizards.com/node/633056) [![](https://i.ormos.uk/ba/81/ba81caa04652bf822bb0f378364fcf3e7bbc87bb4b1bbe2ab80b5ce31fe9ab01.png)FAQ](https://web.archive.org/web/20160709213006/http://archive.wizards.com/dci/downloads/MTGTSP%20FAQ%20083006.doc)
+[![](https://i.ormos.uk/ba/81/ba81caa04652bf822bb0f378364fcf3e7bbc87bb4b1bbe2ab80b5ce31fe9ab01.png)PRERELEASE PRIMER](/en/articles/feature/2006/09-18-time-spiral-prerelease-primer) [![](https://i.ormos.uk/ba/81/ba81caa04652bf822bb0f378364fcf3e7bbc87bb4b1bbe2ab80b5ce31fe9ab01.png)FAQ](https://web.archive.org/web/20160709213006/http://archive.wizards.com/dci/downloads/MTGTSP%20FAQ%20083006.doc)

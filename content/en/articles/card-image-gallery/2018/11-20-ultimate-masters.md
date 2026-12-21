@@ -79,7 +79,7 @@ render_recovery: []
  
 
 [WHITE](#) | [BLUE](#) | [BLACK](#) | [RED](#) | [GREEN](#) | [MULTICOLORED](#)  
-[COLORLESS](#) | [ARTIFACT](#) | [LAND](#) | [ULTIMATE BOX TOPPERS](#) | [ALL CARDS](#)
+[COLORLESS](#) | [ARTIFACT](#) | [LAND](#) | [ULTIMATE BOX TOPPERS](#boxtopper) | [ALL CARDS](#)
 
 ## WHITE
 
@@ -861,7 +861,7 @@ Thespian's Stage
 ![Urborg, Tomb of Yawgmoth](https://media.wizards.com/2018/uma/en_H8zybXYlvF.png)  
 Urborg, Tomb of Yawgmoth
 
-## ULTIMATE BOX TOPPERS
+## <span id="boxtopper">ULTIMATE BOX TOPPERS</span>
 
 ![Emrakul, the Aeons Torn](https://media.wizards.com/2018/uma/en_Ml5tJ36UHp.png)  
 Emrakul, the Aeons Torn
@@ -986,4 +986,4 @@ Urborg, Tomb of Yawgmoth
  
 
 [WHITE](#) | [BLUE](#) | [BLACK](#) | [RED](#) | [GREEN](#) | [MULTICOLORED](#)  
-[COLORLESS](#) | [ARTIFACT](#) | [LAND](#) | [ULTIMATE BOX TOPPERS](#) | [ALL CARDS](#)
+[COLORLESS](#) | [ARTIFACT](#) | [LAND](#) | [ULTIMATE BOX TOPPERS](#boxtopper) | [ALL CARDS](#)

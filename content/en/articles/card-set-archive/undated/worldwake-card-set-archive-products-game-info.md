@@ -65,13 +65,13 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes a 41-card preconstructed deck, a rare foil card, a strategy insert, a learn-to-play insert, and one 15-card *Worldwake* booster pack.
 
-[DECKLISTS](https://web.archive.org/web/20160718095412/http://magic.wizards.com/node/961351)
+[DECKLISTS](/en/articles/feature/2009/12-21-worldwake-intro-packs)
 
 (\* Not available in all languages)
 
 ## PRODUCT INFORMATION
 
-![](http://magic.wizards.com/sites/default/files/EN_GAMEINFO_PRODUCTS_SetIcon_T_WWK_131025_0.png)
+![](https://i.ormos.uk/3b/9a/3b9aeaef8b527b757f81235feaa79be1d6a3e3dfb7bad62f724215ef5cbb0474.png)
 
 Worldwake features 145 black-bordered cards, including randomly inserted premium versions of all cards in the set.
 
@@ -112,7 +112,7 @@ Worldwake features 145 black-bordered cards, including randomly inserted premium
 
 This land of primal mana was lethal before its Eldrazi prisoners escaped. Now colossal predators from the Æther are devouring everything in their path.
 
-[READ MORE](https://web.archive.org/web/20160718095412/http://magic.wizards.com/node/116687)
+[READ MORE](/en/articles/uncategorised/undated/zendikar)
 
 ## MECHANICS
 

@@ -67,7 +67,7 @@ Includes a player’s guide with pictures of all cards in the pack as well as tw
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, two sealed 15-card booster packs, a strategy insert, and a **Magic** learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160623121353/http://magic.wizards.com/node/155356)
+[DECKLISTS](/en/articles/feature/2014/01-30-born-of-the-gods-intro-packs)
 
 (\* Not available in all languages)
 
@@ -77,7 +77,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 Battle like the best, right out of the box. Includes a tournament-ready 60-card deck plus a 15-card “sideboard” to swap in as needed, depending on what you expect your competitor will play.
 
-[DECKLIST](https://web.archive.org/web/20160623121353/http://magic.wizards.com/node/155346)
+[DECKLIST](/en/articles/arcana/2014/02-06-born-of-the-gods-event-deck)
 
 (\* Not available in all languages)
 
@@ -120,14 +120,14 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 Theros is ruled by an awe-inspiring pantheon of gods. Mortals tremble before them, feel the sting of their petty whims, and live in terror of their wrath.
 
-[READ MORE](https://web.archive.org/web/20160623121353/http://magic.wizards.com/story/planes/theros)
+[READ MORE](/en/articles/uncategorised/undated/theros)
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/c2/53/c2536ae2fbe973ae374f144aef269e0fd8c3bbfa822d8b5b449e5b31d435a182.png)FAQ](https://web.archive.org/web/20160623121353/http://media.wizards.com/images/magic/tcg/products/bng/EN_MTGBNG_FAQ.doc) [![](https://i.ormos.uk/56/be/56be29843a808c9357ad8884b4b3b80589d118186a4538ce49de7c15365e964a.png)MECHANICS](https://web.archive.org/web/20160623121353/http://magic.wizards.com/articles/archive/mechanics-born-gods-2014-01-13) 
+[![](https://i.ormos.uk/c2/53/c2536ae2fbe973ae374f144aef269e0fd8c3bbfa822d8b5b449e5b31d435a182.png)FAQ](https://web.archive.org/web/20160623121353/http://media.wizards.com/images/magic/tcg/products/bng/EN_MTGBNG_FAQ.doc) [![](https://i.ormos.uk/56/be/56be29843a808c9357ad8884b4b3b80589d118186a4538ce49de7c15365e964a.png)MECHANICS](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods)
 
 ## MERCHANDISE
 
-![](http://magic.wizards.com/sites/mtg/files/images/featured/EN_BNG_Merch_Products.png)
+[Born of the Gods products artwork (Wayback Machine)](https://web.archive.org/web/20160623121353im_/http://magic.wizards.com/sites/mtg/files/images/featured/EN_BNG_Merch_Products.png)
 
 [PURCHASE NOW](http://www.mtgmerch.com/)

@@ -1,0 +1,90 @@
+main:has(.directory-page, .profile-page) {
+  width: min(calc(100% - 2.5rem), 72rem);
+}
+.planeswalkers .article-header > a {
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+.profile-page .article-header img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1.25rem;
+}
+.profile-page .article-header h1 { font-size: clamp(2rem, 4vw, 3.4rem); }
+.profile-page .article-body > p { max-width: 66ch; }
+.planeswalkers section {
+  border-top: 1px solid var(--line);
+  margin-top: 2.5rem;
+  padding-top: .5rem;
+}
+.planeswalkers :is(.article-body > ul, section > ul), #planeswalkers p {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.6rem;
+  padding: 0;
+  list-style: none;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+.planeswalkers li { min-width: 0; }
+.planeswalkers li :is(h2, h3, p) { margin: 0 0 .65rem; }
+.planeswalkers li h2 { font-size: 1.35rem; }
+.planeswalkers li :is(h2, h3) { text-wrap: balance; }
+.planeswalkers li > p > a:only-child, #planeswalkers a {
+  font: 600 .88rem/1.4 var(--sans);
+}
+.directory-page .article-body li {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding-bottom: .65rem;
+  border-bottom: 1px solid var(--line);
+}
+.directory-page li p:last-child { margin-top: auto; }
+.directory-page li p:last-child a::after { content: ""; position: absolute; inset: 0; }
+.directory-page li img { display: block; width: 100%; aspect-ratio: 16 / 9; }
+.profile-page section li { max-width: 24rem; }
+#cards ul { grid-template-columns: repeat(auto-fill, minmax(min(100%, 27rem), 1fr)); }
+#cards li { max-width: none; }
+#cards li p:first-child {
+  display: grid;
+  align-items: end;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: .4rem;
+}
+#cards img { width: 100%; max-height: 19rem; object-fit: contain; }
+#cards img[src$=".png"] {
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: right;
+}
+.profile-page .article-body > p a img { width: 4rem; vertical-align: middle; }
+#related-cards ul { grid-template-columns: repeat(auto-fill, minmax(min(100%, 10.5rem), 1fr)); gap: .9rem; }
+#related-cards li, #planeswalkers a { text-align: center; }
+#related-cards img, #gallery img { display: block; width: 100%; }
+#gallery ul { grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: .8rem; }
+#articles li p:has(img) + p a, #articles li p:has(img) + p + p + p a {
+  font-weight: 400;
+  color: var(--muted);
+}
+#articles li p:has(img) + p + p a { font: 600 1.25rem/1.25 var(--serif); }
+#planeswalkers p { grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); gap: 1rem; }
+#planeswalkers img { display: block; margin: 0 auto .5rem; }
+#planeswalkers a { font-size: .78rem; }
+@media (min-width: 52rem) {
+  .profile-page .article-header { min-height: 7rem; }
+  .profile-page .article-header img {
+    float: right;
+    width: 43%;
+    margin: 0 0 1.6rem 2.5rem;
+  }
+  .profile-page section { clear: both; }
+}
+.directory-page .article-body > h2 { font-size: 1.25rem; letter-spacing: .04em; }
+.directory-page .article-body > p { max-width: 66ch; }
+#later-profiles img { display: block; width: 100%; margin-bottom: .5rem; }
+#later-profiles a { font-size: 1.3rem; font-weight: 600; }
+.profile-page blockquote { max-width: 60ch; font-style: italic; color: var(--muted); }
+#cards li p:first-child img:only-child { max-width: 14rem; }

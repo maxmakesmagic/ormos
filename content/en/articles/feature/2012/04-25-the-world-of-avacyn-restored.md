@@ -61,7 +61,7 @@ archive_source:
   sha256: a9fe62377a19f82a38407e2372bc8bad7186618e84e3903c215df841f5fc2f54
 render_recovery: []
 ---
-[![](https://i.ormos.uk/0b/00/0b007ea07c88d2ede54e0caf0267642c3be3cbc2c1264347a5a0ddbe3534a066.jpg)](https://web.archive.org/web/20120425000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/darkascension/world)
+[![](https://i.ormos.uk/0b/00/0b007ea07c88d2ede54e0caf0267642c3be3cbc2c1264347a5a0ddbe3534a066.jpg)](/en/articles/feature/2012/01-09-the-world-of-dark-ascension)
 
 ![](https://i.ormos.uk/5e/9a/5e9a9d75242a9737a0acd34315d917c265edf1f0d5a04c0d0b44ea6555478274.png)
 
@@ -73,4 +73,4 @@ For Tamiyo, every plane holds a mystery that sets it apart from all others, and 
 
 With Avacyn's return, Tamiyo has been excitedly writing theories about the angel's effects on the land, its creatures, and the moon. The nature of the Helvault, the creation of the wolfir, the appearance of the gryffs, and the origins of the newly empowered holy wards are all filling her scrolls with more questions than answers.
 
-**[Back to the World of Avacyn Restored](https://web.archive.org/web/20120425000000/https://magic.wizards.com/en/node/644196)**
+**[Back to the World of Avacyn Restored](/en/articles/feature/2012/04-09-the-world-of-avacyn-restored)**

@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719044803/http://magic.wizards.com/node/976516)  
+[DECKLISTS](/en/articles/feature/2008/08-18-mirrodin-theme-decks)\
  (\* Not available in all languages)
 
 ![](https://i.ormos.uk/c2/6f/c26f29b96cf15bac6b2e026fc08ce86627017b2fb9a217553685dcba8dc4e599.png)
@@ -86,7 +86,7 @@ This 306-card, black-bordered set introduces several new mechanics to **Magic** 
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Chinese Simplified, Chinese Traditional, Spanish
 
-[FAQ](https://web.archive.org/web/20160719044803/http://archive.wizards.com/default.asp?x=magic/faq/mirrodin) (or download as [DOC](https://web.archive.org/web/20160719044803/http://archive.wizards.com/dci/downloads/MirrodinFAQ091103.rtf))
+[FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2) (or download as [DOC](https://web.archive.org/web/20160719044803/http://archive.wizards.com/dci/downloads/MirrodinFAQ091103.rtf))
 
 **Game Design:** Mark Rosewater (lead), Tyler Bielman, Mike Elliott, Bill Rose, and Brian Tinsman
 

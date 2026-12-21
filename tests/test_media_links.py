@@ -185,3 +185,118 @@ def test_registry_rejects_urls_outside_wizards(tmp_path: Path) -> None:
     )
     with pytest.raises(ValueError, match="Invalid missing media address"):
         MediaLinks.read(tmp_path)
+
+
+def test_wallpaper_links_only_use_reviewed_downloads(tmp_path: Path) -> None:
+    """Use full-size images for links and leave inline previews alone."""
+    source = "http://www.wizards.com/magic/wallpaper.jpg"
+    target = "https://i.ormos.uk/ab/cd/wallpaper.jpg"
+    rows = [
+        (source, target, True),
+        (source + "?small", target, False),
+        (source + "?other", "https://i.ormos.uk.invalid/wallpaper.jpg", True),
+        (source + "?space", target + " extra", True),
+    ]
+    write_new(
+        tmp_path / "media-urls.jsonl",
+        "".join(
+            json.dumps(
+                {
+                    "kind": "image",
+                    "original_url": url,
+                    "target_url": image,
+                    "download": download,
+                }
+            )
+            + "\n"
+            for url, image, download in rows
+        ),
+    )
+    links = MediaLinks.read(tmp_path)
+    preview = f'<img src="{source}" alt="Wallpaper">'
+    for url in (source, _WAYBACK + source):
+        assert links.rewrite(f'<a href="{url}">{preview}</a>') == (
+            f'<a href="{target}">{preview}</a>'
+        )
+    for url, _, _ in rows[1:]:
+        assert links.destination(url) == (None, False)
+
+
+def test_gatherer_links_preserve_the_original_labels(tmp_path: Path) -> None:
+    """Keep the image printing separate from the one linked by the caption."""
+    base = "http://gatherer.wizards.com"
+    image = f"{base}/Handlers/Image.ashx?type=card&multiverseid=185815"
+    details = f"{base}/Pages/Card/Details.aspx?multiverseid=393821"
+    search = f"{base}/Pages/Search/Default.aspx?set=%5B%22Duel%20Decks%22%5D"
+    picture = "https://i.ormos.uk/1a/bc/earlier-printing.jpg"
+    card = "https://gatherer.wizards.com/DD3_JVC/en-us/34/chandra-nalaar"
+    gallery = "https://gatherer.wizards.com/sets/DDF"
+    page = "/sets/example"
+    write_new(
+        tmp_path / "media-urls.jsonl",
+        json.dumps(
+            {
+                "kind": "image",
+                "original_url": image,
+                "target_url": picture,
+                "inline_on": [page],
+            }
+        ),
+    )
+    write_new(
+        tmp_path / "gatherer-links.jsonl",
+        "".join(
+            json.dumps({"original_url": source, "target_url": dest}) + "\n"
+            for source, dest in ((details, card), (search, gallery))
+        ),
+    )
+    links = MediaLinks.read(tmp_path)
+    body = render_body(
+        f"[![Chandra]({image})]({_WAYBACK}{details})\n\n"
+        f"[SEE CARD IN THE GATHERER]({_WAYBACK}{details})\n\n"
+        f"[See **all** cards in Gatherer]({search})"
+    )
+    expected = (
+        body.replace(escape(image), picture)
+        .replace(_WAYBACK + details, card)
+        .replace(search, gallery)
+    )
+    assert "SEE CARD IN THE GATHERER" in expected
+    assert all(url in expected for url in (picture, card, gallery))
+    assert links.rewrite(body, cards=CardLinks.read(tmp_path), page=page) == expected
+    assert links.rewrite(body, page="/sets/other") == expected.replace(
+        picture, escape(image)
+    )
+    assert links.resolve(details, None) == (card, False, None)
+    other = render_body(
+        f"[Another printing]({details}0) [Another query]({search}&color=red) "
+        f"![Another image]({image}1) ![Not an image]({details})"
+    )
+    assert links.rewrite(other, cards=CardLinks.read(tmp_path), page=page) == other
+
+
+@pytest.mark.parametrize(
+    ("source", "target"),
+    [
+        (
+            "https://gatherer.wizards.com.example/card",
+            "https://gatherer.wizards.com/sets/DDF",
+        ),
+        (
+            "https://gatherer.wizards.com/card",
+            "https://scryfall.com.example/card/jvc/34",
+        ),
+        ("https://gatherer.wizards.com/card", "/sets/../something"),
+        ("https://gatherer.wizards.com/card", "https://gatherer.wizards.com.example/"),
+    ],
+)
+def test_reject_invalid_gatherer_links(
+    tmp_path: Path, source: str, target: str
+) -> None:
+    """Require a Gatherer source and a destination suited to the link."""
+    write_new(
+        tmp_path / "gatherer-links.jsonl",
+        json.dumps({"original_url": source, "target_url": target}),
+    )
+    with pytest.raises(ValueError):
+        MediaLinks.read(tmp_path)

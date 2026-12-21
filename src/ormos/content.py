@@ -16,7 +16,7 @@ import yaml
 from markupsafe import Markup
 
 from .card_links import CARD_PREVIEW_SCRIPT
-from .html import FLASH_ROUTE, render_page, render_template
+from .html import FLASH_ROUTE, PUBLIC_ARCHIVE_ORIGIN, render_page, render_template
 from .media_links import MediaLinks
 from .paths import component, route, site_file, write_new
 from .sealed_decks import mark_unknown_decks
@@ -44,6 +44,10 @@ _FLASH_MARKER = re.compile(
     r'([0-9a-f]{64})" alt="([^"]*)"(?: title="[^"]*")?></p>'
 )
 _FLASH_LINK = re.compile(r'<a\b[^>]*\bhref="([^"<>]*\.swf[^"<>]*)"', re.IGNORECASE)
+_FLASH_PAGE_LINK = re.compile(
+    rf'<a\b[^>]*\shref="(?:{re.escape(PUBLIC_ARCHIVE_ORIGIN)})?{re.escape(FLASH_ROUTE)}/'
+    r'([0-9a-f]{64})/?(?:[?#][^"<>]*)?"'
+)
 ASSOCIATED_PAGES_SCRIPT = "associated-pages.js"
 SAMPLE_HAND_SCRIPT = "sample-hand.js"
 _BODY_CLEANER = nh3.Cleaner(
@@ -178,6 +182,39 @@ def render_body(markdown: str) -> str:
         "<table>",
         '<div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table>',
     ).replace("</table>", "</table></div>")
+
+
+def render_content_page(
+    template: str,
+    title: str,
+    path: str,
+    body: str,
+    *,
+    sortable: bool = True,
+    **context: Any,
+) -> str:
+    """Use the same controls for article, set and standalone page content."""
+    return render_page(
+        template,
+        title,
+        path,
+        body=Markup(body),
+        card_script=f"/assets/{CARD_PREVIEW_SCRIPT}"
+        if 'data-card-image="' in body
+        else "",
+        sample_hand_script=f"/assets/{SAMPLE_HAND_SCRIPT}"
+        if 'data-deck="' in body
+        else "",
+        table_sort=sortable and "<table" in body,
+        **context,
+    )
+
+
+def linked_flash_ids(html: str) -> tuple[str, ...]:
+    """Find direct player links once per page, including links in SVG menus."""
+    if FLASH_ROUTE not in html:
+        return ()
+    return tuple(dict.fromkeys(_FLASH_PAGE_LINK.findall(html)))
 
 
 def _place_flash(body: str, items: tuple[FlashItem, ...]) -> tuple[str, str]:
@@ -317,6 +354,7 @@ class Document:
             metadata.get("source"),
             metadata.get("archive_source"),
             *(metadata.get("sources") or ()),
+            *({"url": url} for url in metadata.get("source_aliases", [])),
         )
         return cls(
             id=component(metadata["id"]),
@@ -380,6 +418,11 @@ class Document:
             remaining = suffix
         if remaining:
             yield remaining, ""
+
+    @property
+    def in_title_search(self) -> bool:
+        """Include page titles in search, leaving event and deck lists to full text."""
+        return self.kind in {"article", "story", "site"}
 
     @property
     def rendered_title(self) -> Markup:
@@ -496,14 +539,13 @@ class ArticleSource:
             page.path for page in document.associated_pages if not page.label
         )
         article_parts = tuple(page for page in document.associated_pages if page.label)
-        return render_page(
+        return render_content_page(
             "article.html",
             document.title,
             document.path,
             lang=document.lang,
             document=document,
             day=document.day,
-            body=Markup(body),
             flash_after_body=Markup(extra),
             flash_player=bool(embeds),
             flash_puzzle=any(item.image_digest for item in embeds),
@@ -516,13 +558,8 @@ class ArticleSource:
             image_url=self.image_url if web_url(self.image_url) else "",
             random_branches=random_branches,
             article_parts=article_parts,
-            card_script=f"/assets/{CARD_PREVIEW_SCRIPT}"
-            if 'data-card-image="' in body
-            else "",
-            sample_hand_script=f"/assets/{SAMPLE_HAND_SCRIPT}"
-            if 'data-deck="' in body
-            else "",
-            table_sort=(document.kind in {"article", "event"} and "<table" in body),
+            body=body,
+            sortable=document.kind in {"article", "event"},
             script=f"/assets/{ASSOCIATED_PAGES_SCRIPT}" if random_branches else "",
         )
 
@@ -550,7 +587,7 @@ def render_document(
         )
     if media_links is not None or card_links is not None:
         body = (media_links or MediaLinks(frozenset(), {})).rewrite(
-            body, cards=card_links
+            body, cards=card_links, page=document.path
         )
     body = mark_unknown_decks(
         body, document.title, sealed_pools.get(document.id) if sealed_pools else None
@@ -558,8 +595,12 @@ def render_document(
     write_new(
         site_file(output, document.path), article.render(body=body, embeds=embeds)
     )
-    return (
-        replace(document, flash_ids=tuple(item.id for item in embeds))
-        if embeds
-        else document
-    )
+    # A direct link creates a backlink without adding an embedded player.
+    if flash is not None:
+        ids = dict.fromkeys(item.id for item in embeds)
+        for item_id in linked_flash_ids(body):
+            if item_id in flash.items:
+                ids[item_id] = None
+        if ids:
+            return replace(document, flash_ids=tuple(ids))
+    return document

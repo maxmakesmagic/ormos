@@ -240,7 +240,7 @@ Select a Deck
 
 Theros is ruled by an awe-inspiring pantheon of gods. Mortals tremble before them, feel the sting of their petty whims, and live in terror of their wrath.
 
-[READ MORE](https://web.archive.org/web/20160719044011/http://magic.wizards.com/story/planes/theros)
+[READ MORE](/en/articles/uncategorised/undated/theros)
 
 ![](https://i.ormos.uk/cf/7a/cf7ab285eccd6b01f4d90b5d6344eedbc7b6285e8062d3362efe3225127c8fac.png)
 

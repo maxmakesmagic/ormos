@@ -67,7 +67,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, two sealed 15-card booster packs, a strategy insert, and a Magic learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160717073000/http://magic.wizards.com/node/267131)
+[DECKLISTS](/en/articles/arcana/2014/09-18-khans-of-tarkir-intro-pack-decklists)
 
 (Not available in all languges.)
 
@@ -77,7 +77,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 Battle like the best, right out of the box. Includes a tournament-ready 60-card deck plus a 15-card "sideboard" to swap in as needed, depending on what you expect your competitor will play.
 
-[DECKLIST](https://web.archive.org/web/20160717073000/http://magic.wizards.com/node/283021)
+[DECKLIST](/en/articles/arcana/2014/09-23-khans-of-tarkir-event-deck-decklist)
 
 (Not available in all languges.)
 
@@ -128,7 +128,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 On Tarkir, the home plane of Sarkhan Vol, five warrior clans vie for dominance on the fields of battle, each wielding its own unique blend of fierce battle magic.
 
-[READ MORE](https://web.archive.org/web/20160717073000/http://magic.wizards.com/node/325876)
+[READ MORE](/sets/khans-of-tarkir/tarkir)
 
 ### KHANS OF TARKIR QUIZ
 
@@ -140,7 +140,7 @@ Take the quiz and find out here!
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/b3/6d/b36d191b5dbc4db767faf182213c49255986dbfd9e8367d21f2b737dac11d71f.png)MECHANICS](https://web.archive.org/web/20160717073000/http://magic.wizards.com/articles/archive/feature/mechanics-khans-tarkir) [![](https://i.ormos.uk/49/3d/493df4032a7b70474215caf1602f8904ef8c1793417a7efdd2b480daa635d780.png)FAQ](https://web.archive.org/web/20160717073000/http://magic.wizards.com/articles/archive/release-notes-2014-09-18) [![](https://i.ormos.uk/d6/8d/d68d08cbe0c7a206e32b937b74ffe521e2a5aa5e20de01fc473a9a01ca1b6a04.png)PRERELEASE PRIMER](https://web.archive.org/web/20160717073000/http://magic.wizards.com/articles/archive/feature/khans-tarkir-prerelease-primer-2014-09-15) 
+[![](https://i.ormos.uk/b3/6d/b36d191b5dbc4db767faf182213c49255986dbfd9e8367d21f2b737dac11d71f.png)MECHANICS](/en/articles/feature/2014/08-31-mechanics-of-khans-of-tarkir) [![](https://i.ormos.uk/49/3d/493df4032a7b70474215caf1602f8904ef8c1793417a7efdd2b480daa635d780.png)FAQ](/en/articles/uncategorised/2014/09-18-release-notes) [![](https://i.ormos.uk/d6/8d/d68d08cbe0c7a206e32b937b74ffe521e2a5aa5e20de01fc473a9a01ca1b6a04.png)PRERELEASE PRIMER](/en/articles/feature/2014/09-15-khans-of-tarkir-prerelease-primer)
 
 ## MERCHANDISE
 

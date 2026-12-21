@@ -256,4 +256,4 @@ Select a Deck
 
 The powerful vampire Sorin fights to save his home plane of Innistrad, while the malicious demon Tibalt is on a quest for pain, at any cost. If you see the two decks as representing their namesakes, the play style and cards mirror these two Planeswalkers fantastically.
 
-[READ THE FULL ARTICLE](https://web.archive.org/web/20160719044956/http://magic.wizards.com/content/article/shuffling-sorin-torturing-tibalt)
+[READ THE FULL ARTICLE](/en/articles/feature/2013/03-06-shuffling-sorin-torturing-with-tibalt)

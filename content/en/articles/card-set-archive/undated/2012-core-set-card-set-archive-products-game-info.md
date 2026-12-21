@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, one sealed 15-card booster pack, a strategy insert, and a **Magic** learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160718094531/http://magic.wizards.com/node/286081)
+[DECKLISTS](/en/articles/feature/2011/07-14-magic-2012-intro-packs)
 
 ![](https://i.ormos.uk/c7/53/c7532097aff08e9abb3d18f85be5a9e088c92aa5a145d1cf98a5748d664427b2.png)
 
@@ -79,7 +79,7 @@ Want to play with a friend right now? Just choose which of the two 22-card decks
 
 Battle like the best, right out of the box. Includes a tournament-ready 60-card deck plus a 15-card “sideboard” to swap in as needed, depending on what you expect your opponent will play.
 
-[DECKLISTS](https://web.archive.org/web/20160718094531/http://magic.wizards.com/node/286086)
+[DECKLISTS](/en/articles/arcana/2011/08-01-magic-2012-event-decks)
 
 ## PRODUCT INFORMATION
 
@@ -87,7 +87,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 The **Magic: The Gathering***2012 Core Set* features 249 black-bordered cards, including randomly inserted premium versions of all cards in the set.
 
-**Set Name:***2012 Core Set*  
+**Set Name:** *2012 Core Set*\
 **Number of Cards:** 249
 
 **Languages:** English, Chinese Traditional, German, French, Italian, Portuguese (Brazil), Russian, Chinese Simplified, Japanese, Spanish, Korean
@@ -95,7 +95,7 @@ The **Magic: The Gathering***2012 Core Set* features 249 black-bordered cards, i
 **Official Three-Letter Code:** M12  
 **Twitter Hashtag:** #MTGM12
 
-[FAQ](https://web.archive.org/web/20160718094531/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/faq/m12) (or download as [RTF](https://web.archive.org/web/20160718094531/http://archive.wizards.com/dci/downloads/MTGM12_FAQ_EN.rtf))
+[FAQ](/en/articles/arcana/2011/07-06-magic-2012-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160718094531/http://archive.wizards.com/dci/downloads/MTGM12_FAQ_EN.rtf))
 
 **Initial Concept and Game Design:** Mark Globus (lead), Doug Beyer, Aaron Forsythe, and Kenneth Nagle
 
@@ -163,8 +163,8 @@ The **Magic: The Gathering***2012 Core Set* features 249 black-bordered cards, i
 
 Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers seek out this plane for its plentiful, powerful magic.
 
-[READ MORE](https://web.archive.org/web/20160718094531/http://magic.wizards.com/node/297511)
+[READ MORE](/en/articles/uncategorised/undated/shandalar)
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/66/75/66752429ddace3abfbd6ddcc11091df13e514213fb075e99444ab6b5346e673c.png)FAQ](https://web.archive.org/web/20160718094531/http://magic.wizards.com/node/634291) [![](https://i.ormos.uk/78/f7/78f728c85085701a77fc6ea5b83619d3fc57a114c01647cf1cc58bd907823599.png)M12 FROM THE INSIDE, PART 1](https://web.archive.org/web/20160718094531/http://magic.wizards.com/node/692161) [![](https://i.ormos.uk/49/b0/49b083435b0ef22eec2027ac84173acdb05b20a8a4bf25e70e5cd352be893314.png)M12 FROM THE INSIDE, PART 2](https://web.archive.org/web/20160718094531/http://magic.wizards.com/node/692171)
+[![](https://i.ormos.uk/66/75/66752429ddace3abfbd6ddcc11091df13e514213fb075e99444ab6b5346e673c.png)FAQ](/en/articles/arcana/2011/07-06-magic-2012-frequently-asked-questions) [![](https://i.ormos.uk/78/f7/78f728c85085701a77fc6ea5b83619d3fc57a114c01647cf1cc58bd907823599.png)M12 FROM THE INSIDE, PART 1](/en/articles/savortheflavor/2011/07-13-m12-from-the-inside-part-1) [![](https://i.ormos.uk/49/b0/49b083435b0ef22eec2027ac84173acdb05b20a8a4bf25e70e5cd352be893314.png)M12 FROM THE INSIDE, PART 2](/en/articles/savortheflavor/2011/07-27-m12-from-the-inside-part-2)

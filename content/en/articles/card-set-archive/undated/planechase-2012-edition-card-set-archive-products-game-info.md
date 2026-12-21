@@ -51,25 +51,25 @@ render_recovery:
 
 ### SAVAGE AURAS
 
-[DECKLIST](https://web.archive.org/web/20160709214626/http://magic.wizards.com/node/211966)
+[DECKLIST](/en/articles/arcana/2012/05-28-planechase-2012-edition-decklists#savage_auras)
 
 ![](https://i.ormos.uk/57/df/57dfc7c5f2569f6005b8250ed2d8314bccab69bf5bc3642857c79b05bbee91c6.png)
 
 ### NIGHT OF THE NINJA
 
-[DECKLIST](https://web.archive.org/web/20160709214626/http://magic.wizards.com/node/211956)
+[DECKLIST](/en/articles/arcana/2012/05-28-planechase-2012-edition-decklists#night_of_the_ninja)
 
 ![](https://i.ormos.uk/2c/15/2c15dfe8c885e0b88922af092729cf4fdba56c726cb29725966d26c1f7546041.png)
 
 ### PRIMORDIAL HUNGER
 
-[DECKLIST](https://web.archive.org/web/20160709214626/http://magic.wizards.com/node/211961)
+[DECKLIST](/en/articles/arcana/2012/05-28-planechase-2012-edition-decklists#primordial_hunger)
 
 ![](https://i.ormos.uk/ac/59/ac59ecbc8ac7ec9c71892e9b06f0d69f7c9aa3f2110054fa4c8617c736ead320.png)
 
 ### CHAOS REIGNS
 
-[DECKLIST](https://web.archive.org/web/20160709214626/http://magic.wizards.com/node/211951)
+[DECKLIST](/en/articles/arcana/2012/05-28-planechase-2012-edition-decklists#chaos_reigns)
 
 ## PRODUCT INFORMATION
 
@@ -89,9 +89,9 @@ Each of the four *Planechase* game packs contains one 60-card deck, one 10-card 
 
 **Official Three-Letter Code:** PC2
 
-[Read “Planechase Rule Revealed”](https://web.archive.org/web/20160709214626/http://magic.wizards.com/node/683856)
+[Read “Planechase Rule Revealed”](/en/articles/feature/2009/08-10-rules-revealed)
 
-[Read “The Planes of Planechase”](https://web.archive.org/web/20160709214626/http://magic.wizards.com/node/692686)
+[Read “The Planes of Planechase”](/en/articles/savortheflavor/2009/12-30-the-planes-of-planechase)
 
 **Initial Concept and Game Design:** Mark Globus (lead), Kelly Digges, Dave Guskin, and Ryan Miller
 

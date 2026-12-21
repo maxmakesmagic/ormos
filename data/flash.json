@@ -572,6 +572,22 @@
       ]
     },
     {
+      "sha256": "70042c4fb69d02073dd24ef99a00c963752cf0c7b3ef1254ec558e681dc571a1",
+      "title": "Ravnica: City of Guilds trailer (small)",
+      "filename": "RavnicaCityOfGuildsTrailer_small.swf",
+      "original_urls": [
+        "http://www.wizards.com/magic/RavnicaCityOfGuildsTrailer_small.swf"
+      ]
+    },
+    {
+      "sha256": "73cad2dc4b058499b770198300a0183710c7edc66983c1be3eb23d6cdde4ab3f",
+      "title": "Ravnica: City of Guilds trailer (large)",
+      "filename": "RavnicaCityOfGuildsTrailer_large.swf",
+      "original_urls": [
+        "http://www.wizards.com/magic/RavnicaCityOfGuildsTrailer_large.swf"
+      ]
+    },
+    {
       "id": "fba996a03e928b3133857614bdfb759e2a92029ea3b64f339132fcf542b2c15a",
       "sha256": "4624fc05875ab02998080f250c5f9496149d99dc2c994d27d70cc0c15f636ca0",
       "title": "Alara Reborn puzzle 1",
@@ -1006,6 +1022,21 @@
       "wallpaper_archive_url": "https://web.archive.org/web/20080304124717/http://www.wizards.com/default.asp?x=magic/planeswalkers/wallpaper4"
     },
     {
+      "id": "db36380baafed811d0b9e50e30739055f000e789026f0cb5a059809c8cbddcc5",
+      "sha256": "3b688b2f5743569d3b2ed67779279f013ecbcb148767b1eb1903fec0ecd2e752",
+      "title": "Planeswalkers puzzle 5",
+      "filename": "mtg_puzzle.swf",
+      "original_urls": [
+        "http://www.wizards.com/magic/images/mtgcom/products/planeswalkers/mtg_puzzle.swf?stgImage=images/mtg_puzzle5.jpg&nbrRows=6&nbrCols=8"
+      ],
+      "parameters": {
+        "stgImage": "images/mtg_puzzle5.jpg",
+        "nbrRows": "6",
+        "nbrCols": "8"
+      },
+      "image_sha256": "aef87a08369c6766407126d3941e2e01f409a99907d14657bacbb3dc9bdfa10f"
+    },
+    {
       "id": "c98b4be52e4430eee3d4f7bcededc2ea9af3cb554bcd3344e63405ebdb00319d",
       "sha256": "8517b326f126950726fec49def204969c9ff3ae2cb6fee91c16d3acb5f9b853a",
       "title": "Shadowmoor puzzle 1",
@@ -1106,6 +1137,41 @@
       "image_sha256": "0ed1f98a9108dd063340d20f785595c8c31b9187ee18d505bdba8ce6db37ad41",
       "wallpaper_url": "https://i.ormos.uk/fc/42/fc42fff98078d39258083b22b181eb9db9afccd0cdacc71c426582c588616f7a.jpg",
       "wallpaper_archive_url": "https://web.archive.org/web/20130905214734/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/shardsofalara/wallpaper2"
+    },
+    {
+      "id": "cfbf9cac6c9a20d81087ba68b9dafe525c03f796751ea3005286ead0982376f3",
+      "sha256": "3fba213d5b04b045d2ffbc41544f306d94466d5d483d300abc69e845dc484d71",
+      "title": "Shards of Alara puzzle 3",
+      "filename": "mtg_puzzle.swf",
+      "original_urls": [
+        "http://www.wizards.com/mtg/images/tcg/products/shardsofalara/mtg_puzzle.swf?stgImage=images/mtg_puzzle3.jpg&nbrRows=6&nbrCols=8",
+        "https://www.wizards.com/mtg/images/tcg/products/shardsofalara/mtg_puzzle.swf?stgImage=images/mtg_puzzle3.jpg&nbrRows=6&nbrCols=8"
+      ],
+      "parameters": {
+        "stgImage": "images/mtg_puzzle3.jpg",
+        "nbrRows": "6",
+        "nbrCols": "8"
+      },
+      "image_sha256": "c1e79ca852e15617c9358c893356df1c0fe112f11536050b37fcd461bba92d41",
+      "wallpaper_url": "https://i.ormos.uk/26/d3/26d377da5b5f62ee624f8d24cf6a8333863345065ec636a8258fc5bae339be6c.jpg",
+      "wallpaper_archive_url": "https://web.archive.org/web/20130905233327/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/shardsofalara/wallpaper3"
+    },
+    {
+      "id": "5e50537eff4a1e12323783e5cbd2c433a36182f5ceb6ca7b98c4add3b5e458b8",
+      "sha256": "3fba213d5b04b045d2ffbc41544f306d94466d5d483d300abc69e845dc484d71",
+      "title": "Shards of Alara puzzle 4",
+      "filename": "mtg_puzzle.swf",
+      "original_urls": [
+        "http://www.wizards.com/mtg/images/tcg/products/shardsofalara/mtg_puzzle.swf?stgImage=images/mtg_puzzle4.jpg&nbrRows=6&nbrCols=8",
+        "https://www.wizards.com/mtg/images/tcg/products/shardsofalara/mtg_puzzle.swf?stgImage=images/mtg_puzzle4.jpg&nbrRows=6&nbrCols=8"
+      ],
+      "parameters": {
+        "stgImage": "images/mtg_puzzle4.jpg",
+        "nbrRows": "6",
+        "nbrCols": "8"
+      },
+      "image_sha256": "a42d0e64636b73b965cb1c936b342d7c47d40bbd585fae85b468f91287b36b9f",
+      "wallpaper_archive_url": "https://web.archive.org/web/20090603020045/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/shardsofalara/wallpaper4"
     },
     {
       "id": "2fc08694218102b2f3a4d720fc0834ccf5c95c3f0b73062d2e2846e0ef8a4080",

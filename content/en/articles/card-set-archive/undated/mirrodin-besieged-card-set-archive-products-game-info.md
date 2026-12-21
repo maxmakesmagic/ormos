@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, one 15-card booster pack, a strategy insert, and a **Magic** learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160719045018/http://magic.wizards.com/node/960526)
+[DECKLISTS](/en/articles/feature/2011/01-26-mirrodin-besieged-intro-packs)
 
 (\* Not available in all languages)
 
@@ -110,8 +110,8 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 A dark contagion is taking over this metal planet, breeding wave after wave of Phyrexian horrors. Will any Mirrans survive, or will this infection spread to planes beyond?
 
-[READ MORE](https://web.archive.org/web/20160719045018/http://magic.wizards.com/node/116685)
+[READ MORE](/en/articles/uncategorised/undated/mirrodin)
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/01/a4/01a414a5f1ccc3f5f28c7eb2eae8f697e45595a371b12c42e3cdbc86cb4734b2.png)MIRRODIN BESIEGED MECHANICS](https://web.archive.org/web/20160719045018/http://magic.wizards.com/node/700496)
+[![](https://i.ormos.uk/01/a4/01a414a5f1ccc3f5f28c7eb2eae8f697e45595a371b12c42e3cdbc86cb4734b2.png)MIRRODIN BESIEGED MECHANICS](/en/articles/feature/2011/01-10-mirrodin-besieged-mechanics)

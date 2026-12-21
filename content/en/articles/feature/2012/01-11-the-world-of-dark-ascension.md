@@ -61,7 +61,7 @@ archive_source:
   sha256: 1cefad05bff7980b86070b642cc6e0de4ecb47d1b60b18e7cc98f1cad0d0b652
 render_recovery: []
 ---
-[![](https://i.ormos.uk/e3/d7/e3d790228b1f5ea3388b14aa49b68fddc11a2a67d596bbf0f9c2860ebb4615c8.jpg)](https://web.archive.org/web/20120111000000/https://magic.wizards.com/en/node/656181)
+[![](https://i.ormos.uk/e3/d7/e3d790228b1f5ea3388b14aa49b68fddc11a2a67d596bbf0f9c2860ebb4615c8.jpg)](/en/articles/feature/2012/01-09-the-world-of-dark-ascension)
 
 ### Darkness Ascends
 
@@ -81,4 +81,4 @@ The people of Innistrad are accustomed to seeing their beloved changed into zomb
 
 Things are very grim, but not everyone has given up hope of Avacyn's return. The angels have not abandoned the humans even though their power to protect them has diminished. The holy warriors of the church work tirelessly to shore up defenses to keep evil at bay. Faithful priests do their best to reassure their flock that sometimes the darkest hour is just before the dawn.
 
-**[Back to the World of Dark Ascension](https://web.archive.org/web/20120111000000/https://magic.wizards.com/en/node/656181)**
+**[Back to the World of Dark Ascension](/en/articles/feature/2012/01-09-the-world-of-dark-ascension)**

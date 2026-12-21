@@ -57,7 +57,7 @@ Features 18 premium foil cards, 10 oversized premium foil cards, 120 UltraPRO fo
 
 **Languages:** English
 
-**Offi**cial** Three-Letter Code:** CMA  
+**Official Three-Letter Code:** CMA\
 **Twitter Hashtag:** #MTGCMA
 
 **Product Concept and Development:** Mark L. Gottlieb

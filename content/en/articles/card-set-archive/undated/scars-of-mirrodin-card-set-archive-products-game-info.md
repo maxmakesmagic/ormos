@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, one 15-card booster pack, a strategy insert, and a **Magic** learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160719044619/http://magic.wizards.com/node/960726)
+[DECKLISTS](/en/articles/feature/2010/10-07-scars-of-mirrodin-intro-packs)
 
 (\* Not available in all languages)
 
@@ -120,7 +120,7 @@ This 249-card, black-bordered expansion includes randomly inserted premium versi
 
 A dark contagion is taking over this metal planet, breeding wave after wave of Phyrexian horrors. Will any Mirrans survive, or will this infection spread to planes beyond?
 
-[READ MORE](https://web.archive.org/web/20160719044619/http://magic.wizards.com/node/116685)
+[READ MORE](/en/articles/uncategorised/undated/mirrodin)
 
 ## MECHANICS
 

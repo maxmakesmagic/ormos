@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160717021701/http://magic.wizards.com/node/976411)  
+[DECKLISTS](/en/articles/feature/2008/08-18-champions-of-kamigawa-theme-decks)\
  (\* Not available in all languages)
 
 ![](https://i.ormos.uk/fc/61/fc6137345e1cf8b4daafc9757cc14ecdbf93f888b166d4aa1310c89446322a6a.png)

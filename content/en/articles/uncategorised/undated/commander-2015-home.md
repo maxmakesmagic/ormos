@@ -83,15 +83,15 @@ Ezuri, Claw of Progress once led a resistance against the Phyrexians—but now h
 
 ## Commander Format
 
-[![](https://i.ormos.uk/de/e9/dee9a45db9ad673b6e75293d5b6508ed5fc8e49d278d38594e4b54600486e613.png)Mechanics](https://web.archive.org/web/20160704155341/http://magic.wizards.com/articles/archive/feature/commander-2015-mechanics-2015-11-02) [![](https://i.ormos.uk/c3/df/c3dfaa2b3a36328557c1bd279419e97c73eb90c0e71e8b5b0707e184ecc21851.png)Format Intro](https://web.archive.org/web/20160704155341/http://magic.wizards.com/articles/archive/ct/welcome-level-one-hundred-2014-11-06) [![](https://i.ormos.uk/a0/48/a04834e86608cd6ca8bc118d21ac56c077beda5679e8f1b6ee619de12ca316e5.png)Release Notes](https://web.archive.org/web/20160704155341/http://magic.wizards.com/articles/archive/feature/commander-2015-edition-release-notes-2015-11-11) 
+[![](https://i.ormos.uk/de/e9/dee9a45db9ad673b6e75293d5b6508ed5fc8e49d278d38594e4b54600486e613.png)Mechanics](/en/articles/feature/2015/11-02-commander-2015-mechanics) [![](https://i.ormos.uk/c3/df/c3dfaa2b3a36328557c1bd279419e97c73eb90c0e71e8b5b0707e184ecc21851.png)Format Intro](/en/articles/command-tower/2014/11-06-welcome-to-level-one-hundred) [![](https://i.ormos.uk/a0/48/a04834e86608cd6ca8bc118d21ac56c077beda5679e8f1b6ee619de12ca316e5.png)Release Notes](/en/articles/feature/2015/11-11-commander-2015-edition-release-notes)
 
 ## Articles
 
-[![](https://i.ormos.uk/52/d2/52d28159d49000b0b718f752a6a88d854eef8719a4144a42e4aca0fa6162122c.jpg)](/en/articles/feature/2015/11-02-commander-2015-mechanics) 
+[![](https://i.ormos.uk/52/d2/52d28159d49000b0b718f752a6a88d854eef8719a4144a42e4aca0fa6162122c.jpg)](/en/articles/feature/2015/11-02-commander-2015-mechanics)
 
-[article FEATURE](/en/articles/feature/2015/11-02-commander-2015-mechanics) 
+[article FEATURE](/en/articles/feature/2015/11-02-commander-2015-mechanics)
 
-[Commander 2015 Mechanics](/en/articles/feature/2015/11-02-commander-2015-mechanics) 
+[Commander 2015 Mechanics](/en/articles/feature/2015/11-02-commander-2015-mechanics)
 
 [by Matt Tabak](/en/articles/feature/2015/11-02-commander-2015-mechanics)
 

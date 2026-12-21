@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160718094225/http://magic.wizards.com/node/975921)
+[DECKLISTS](/en/articles/feature/2008/08-18-coldsnap-theme-decks)
 
 (\* Not available in all languages)
 
@@ -99,4 +99,4 @@ Released 10 years after its predecessor, *Alliances*, this final set of the Ice 
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/79/22/792236ea87bd1a0ec3514b039cfd76e752c8f01eedee081036fb190d129fb582.png)COLDSNAP Q&A](https://web.archive.org/web/20160718094225/http://magic.wizards.com/articles/archive/feature/qa-2005-10-26) [![](https://i.ormos.uk/79/22/792236ea87bd1a0ec3514b039cfd76e752c8f01eedee081036fb190d129fb582.png)COLDSNAP FAQ](https://web.archive.org/web/20160718094225/http://archive.wizards.com/dci/downloads/CSPFAQ061406_EN.doc)
+[![](https://i.ormos.uk/79/22/792236ea87bd1a0ec3514b039cfd76e752c8f01eedee081036fb190d129fb582.png)COLDSNAP Q&A](/en/articles/feature/2005/10-26-coldsnap-q-a) [![](https://i.ormos.uk/79/22/792236ea87bd1a0ec3514b039cfd76e752c8f01eedee081036fb190d129fb582.png)COLDSNAP FAQ](https://web.archive.org/web/20160718094225/http://archive.wizards.com/dci/downloads/CSPFAQ061406_EN.doc)

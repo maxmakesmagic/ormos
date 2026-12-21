@@ -241,7 +241,7 @@ Select a Deck
 
 On Tarkir, the home plane of Sarkhan Vol, five warrior clans vie for dominance on the fields of battle, each wielding its own unique blend of fierce battle magic.
 
-[READ MORE](https://web.archive.org/web/20160715103508/http://magic.wizards.com/node/325876)
+[READ MORE](/sets/khans-of-tarkir/tarkir)
 
 ![](https://i.ormos.uk/9f/d9/9fd9a1a4f62b373c7a11557b2aa05c9df0cf6ca009f8bbdbabe10e81ed84cc00.png)
 

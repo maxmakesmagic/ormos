@@ -5,18 +5,18 @@ from __future__ import annotations
 import json
 import re
 from collections import defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import TYPE_CHECKING
 from urllib.parse import SplitResult, urlencode, urlsplit
 
-from .html import MEDIA_ORIGIN
-from .paths import read_json_lines
+from .html import IMAGE_ORIGIN, MEDIA_ORIGIN
+from .paths import read_json_lines, route
 
 if TYPE_CHECKING:
-    from .card_links import CardLinks
+    from .card_links import CardLink, CardLinks
 
 MEDIA_NOT_FOUND_ROUTE = "/media-not-found"
 MEDIA_NOT_FOUND_SCRIPT = "media-not-found.js"
@@ -27,7 +27,7 @@ _WARNING = (
 _WIZARDS = re.compile(r"wizards\.com", re.IGNORECASE)
 # Consume entire tags so angle brackets in quoted attributes stay inside them.
 _HTML_TAG = re.compile(
-    r"""<(?:(?P<anchor>/?a)(?=[\s/>])|/?[a-z])"""
+    r"""<(?:(?P<link>/?a|img)(?=[\s/>])|/?[a-z])"""
     r"""[^"'<>]*(?:(?:"[^"]*"|'[^']*')[^"'<>]*)*>""",
     re.IGNORECASE,
 )
@@ -64,18 +64,43 @@ def _recovery_key(parts: SplitResult) -> tuple[str, str, str]:
     return host, parts.path, parts.query
 
 
-def _media_target(target: object) -> str | None:
+def _media_target(target: object, *, image: bool = False) -> str | None:
     if (
         not isinstance(target, str)
         or not target.startswith("https://")
         or _UNSAFE_TARGET.search(target)
     ):
         return None
+    if image:
+        return target if target.startswith(f"{IMAGE_ORIGIN}/") else None
     if target.startswith((f"{MEDIA_ORIGIN}/", "https://media.wizards.com/")):
         return target
     if (replay := _WAYBACK_SOURCE.fullmatch(target)) and _wizards_url(replay[1]):
         return target
     return None
+
+
+def _gatherer_links(data: Path) -> dict[str, str]:
+    """Read exact card and search URLs that a name lookup cannot recover."""
+    path = data / "gatherer-links.jsonl"
+    targets: dict[str, str] = {}
+    if not path.is_file():
+        return targets
+    for row in read_json_lines(path):
+        url, target = row["original_url"], row["target_url"]
+        source = _wizards_url(url)
+        if not source or source.hostname != "gatherer.wizards.com" or url in targets:
+            raise ValueError(f"Invalid or duplicate Gatherer URL: {url!r}")
+        if not target.startswith(
+            (
+                "https://gatherer.wizards.com/",
+                "https://scryfall.com/search?",
+                f"{MEDIA_ORIGIN}/",
+            )
+        ) or _UNSAFE_TARGET.search(target):
+            raise ValueError(f"Invalid Gatherer destination: {target!r}")
+        targets[url] = target
+    return targets
 
 
 @dataclass(frozen=True, slots=True)
@@ -85,8 +110,12 @@ class MediaLinks:
     missing: frozenset[str]
     recovered: dict[tuple[str, str, str], str | None]
 
+    page_urls: dict[str, str] = field(default_factory=dict)
+    gatherer: dict[str, str] = field(default_factory=dict)
+    inline_images: dict[str, dict[str, str]] = field(default_factory=dict)
+
     @classmethod
-    def read(cls, data: Path) -> MediaLinks:
+    def read(cls, data: Path, *, page_urls: dict[str, str] | None = None) -> MediaLinks:
         """Read media mappings and the list of unavailable addresses."""
         registry = data / "missing-media.jsonl"
         missing = set()
@@ -99,16 +128,33 @@ class MediaLinks:
 
         hosted: defaultdict[tuple[str, str, str], set[str]] = defaultdict(set)
         external: defaultdict[tuple[str, str, str], set[str]] = defaultdict(set)
+        inline_images: dict[str, dict[str, str]] = {}
         mapping = data / "media-urls.jsonl"
         if mapping.is_file():
             for row in read_json_lines(mapping):
-                if row.get("kind") != "media":
+                image = row.get("kind") == "image"
+                if image and "inline_on" in row:
+                    # A name-only image URL can show a different printing on each page.
+                    url = row["original_url"]
+                    scan = _media_target(row["target_url"], image=True)
+                    if not scan or not _wizards_url(url):
+                        raise ValueError(f"Invalid inline image: {url!r}")
+                    for page in row["inline_on"]:
+                        copies_by_url = inline_images.setdefault(route(page), {})
+                        if copies_by_url.setdefault(url, scan) != scan:
+                            raise ValueError(f"Conflicting images for {url} on {page}")
+                if (
+                    not (image and row.get("download") is True)
+                    and row.get("kind") != "media"
+                ):
                     continue
+                target = _media_target(row.get("target_url"), image=image)
                 source = _wizards_url(row.get("original_url"))
-                target = _media_target(row.get("target_url"))
                 if source is not None and target is not None:
                     copies = (
-                        hosted if target.startswith(f"{MEDIA_ORIGIN}/") else external
+                        hosted
+                        if target.startswith((f"{MEDIA_ORIGIN}/", f"{IMAGE_ORIGIN}/"))
+                        else external
                     )
                     copies[_recovery_key(source)].add(target)
         podcasts = data / "podcasts.json"
@@ -128,13 +174,24 @@ class MediaLinks:
             key: next(iter(copies)) if len(copies) == 1 else None
             for key, copies in (external | hosted).items()
         }
-        return cls(frozenset(missing), recovered)
+        return cls(
+            frozenset(missing),
+            recovered,
+            page_urls or {},
+            _gatherer_links(data),
+            inline_images,
+        )
 
     def destination(self, url: str) -> tuple[str | None, bool]:
         """Return the replacement destination and whether a warning is needed."""
         address, marker, fragment = url.partition("#")
+        # Match dated captures first. Wizards reused some addresses for later sets.
+        if url in self.page_urls:
+            return self.page_urls[url], False
         if replay := _WAYBACK_SOURCE.fullmatch(address):
             address = replay[1]
+            if target := self.page_urls.get(address + marker + fragment):
+                return target, False
         if (parts := _wizards_url(address)) is None:
             return None, False
         key = _recovery_key(parts)
@@ -149,16 +206,47 @@ class MediaLinks:
             return f"{MEDIA_NOT_FOUND_ROUTE}?{urlencode({'url': url})}", True
         return None, False
 
-    def rewrite(self, body: str, *, cards: CardLinks | None = None) -> str:
-        """Rewrite anchors in sanitized HTML while preserving everything around them."""
-        if not (self.missing or self.recovered or cards) or not _WIZARDS.search(body):
+    def resolve(
+        self, url: str, cards: CardLinks | None
+    ) -> tuple[str | None, bool, CardLink | None]:
+        """Resolve the same links in Markdown and illustrated menus."""
+        replay = _WAYBACK_SOURCE.fullmatch(url)
+        original = replay[1] if replay else url
+        if target := self.gatherer.get(original):
+            return target, False, None
+        if cards and (card := cards.destination(original)):
+            return card.href, False, card
+        target, warn = self.destination(url)
+        return target, warn, None
+
+    def rewrite(
+        self, body: str, *, cards: CardLinks | None = None, page: str = ""
+    ) -> str:
+        """Replace reviewed links and Gatherer images without changing their labels."""
+        if not (
+            self.missing
+            or self.recovered
+            or self.page_urls
+            or self.gatherer
+            or self.inline_images
+            or cards
+        ) or not _WIZARDS.search(body):
             return body
-        return _ArchiveAnchorRewriter(self, body, cards).rewrite()
+        return _ArchiveLinkRewriter(
+            self, body, cards, self.inline_images.get(page)
+        ).rewrite()
 
 
-class _ArchiveAnchorRewriter(HTMLParser):
-    def __init__(self, links: MediaLinks, body: str, cards: CardLinks | None) -> None:
+class _ArchiveLinkRewriter(HTMLParser):
+    def __init__(
+        self,
+        links: MediaLinks,
+        body: str,
+        cards: CardLinks | None,
+        images: dict[str, str] | None,
+    ) -> None:
         super().__init__(convert_charrefs=False)
+        self.images = images
         self.links = links
         self.cards = cards
         self.body = body
@@ -167,33 +255,31 @@ class _ArchiveAnchorRewriter(HTMLParser):
         self.warn = False
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
-        if tag != "a":
+        attribute = "src" if tag == "img" else "href"
+        url = dict(attrs).get(attribute)
+        if not url:
             return
-        url = dict(attrs).get("href")
-        if url is None:
-            return
-        replay = _WAYBACK_SOURCE.fullmatch(url)
-        card = (
-            self.cards.destination(replay[1] if replay else url) if self.cards else None
-        )
-        if card is None:
-            target, self.warn = self.links.destination(url)
+        if tag == "img":
+            target = self.images.get(url) if self.images else None
+            card = None
         else:
-            target, self.warn = card.href, False
+            target, self.warn, card = self.links.resolve(url, self.cards)
         if target is None:
             return
         start = self.tag_offset
         opening = self.get_starttag_text()
         if opening is not None:
             markup = [
-                f' {name}="{escape(target if name == "href" else (value or ""))}"'
+                f' {name}="{escape(target if name == attribute else (value or ""))}"'
                 for name, value in attrs
             ]
             if card and card.image:
                 markup.append(
                     f' data-card-name="{escape(card.name)}" data-card-image="{escape(card.image)}"'
                 )
-            self.edits.append((start, start + len(opening), f"<a{''.join(markup)}>"))
+            self.edits.append(
+                (start, start + len(opening), f"<{tag}{''.join(markup)}>")
+            )
 
     def handle_endtag(self, tag: str) -> None:
         if tag == "a" and self.warn:
@@ -202,10 +288,13 @@ class _ArchiveAnchorRewriter(HTMLParser):
 
     def rewrite(self) -> str:
         for token in _HTML_TAG.finditer(self.body):
-            anchor = token["anchor"]
-            if anchor is not None and (not anchor.startswith("/") or self.warn):
-                self.tag_offset = token.start()
-                self.feed(token[0])
+            link = token["link"]
+            if not link or (link.startswith("/") and not self.warn):
+                continue
+            if link == "img" and not self.images:
+                continue
+            self.tag_offset = token.start()
+            self.feed(token[0])
         self.close()
 
         output = []

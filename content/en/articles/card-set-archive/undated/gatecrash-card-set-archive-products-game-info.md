@@ -67,7 +67,7 @@ Includes a player’s guide with pictures of all cards in the pack as well as tw
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, two sealed 15-card booster packs, a strategy insert, and a **Magic** learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160719044508/http://magic.wizards.com/node/164821)
+[DECKLISTS](/en/articles/feature/2013/02-04-gatecrash-intro-packs)
 
 (\* Not available in all languages)
 
@@ -85,7 +85,7 @@ Want to play with a friend right now? Just choose which of the two 22-card decks
 
 Battle like the best, right out of the box. Includes a tournament-ready 60-card deck plus a 15-card “sideboard” to swap in as needed, depending on what you expect your competitor will play.
 
-[DECKLISTS](https://web.archive.org/web/20160719044508/http://magic.wizards.com/node/164826)
+[DECKLISTS](/en/articles/arcana/2013/02-04-gatecrash-event-deck-decklists)
 
 (\* Not available in all languages)
 
@@ -138,8 +138,8 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 A worldwide cityscape of grand halls, decrepit slums, and ancient ruins. Looming over it all presides the vast—and vastly powerful—City of Ravnica.
 
-[READ MORE](https://web.archive.org/web/20160719044508/http://magic.wizards.com/node/116686)
+[READ MORE](/en/articles/uncategorised/undated/ravnica)
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/60/e1/60e1b416582953ccb612d91d24d010642d8906b7a42e5d130029228987ea1641.png)PRERELEASE PRIMER](https://web.archive.org/web/20160719044508/http://magic.wizards.com/node/682176) [![](https://i.ormos.uk/2f/96/2f9650a2be550a978a9529214c97fa300291bdb9bb3669facb6f83d4f2f976a6.png)FAQ](https://web.archive.org/web/20160719044508/http://magic.wizards.com/node/633991) [![](https://i.ormos.uk/21/79/2179bb26b4b1bb36aee5d24af728fdf43410f62ee0212e6742a01a0078cbebe6.png)MECHANICS](https://web.archive.org/web/20160719044508/http://magic.wizards.com/node/682141)
+[![](https://i.ormos.uk/60/e1/60e1b416582953ccb612d91d24d010642d8906b7a42e5d130029228987ea1641.png)PRERELEASE PRIMER](/en/articles/feature/2013/01-21-gatecrash-prerelease-primer) [![](https://i.ormos.uk/2f/96/2f9650a2be550a978a9529214c97fa300291bdb9bb3669facb6f83d4f2f976a6.png)FAQ](/en/articles/feature/2013/01-21-frequently-asked-questions) [![](https://i.ormos.uk/21/79/2179bb26b4b1bb36aee5d24af728fdf43410f62ee0212e6742a01a0078cbebe6.png)MECHANICS](/en/articles/feature/2012/12-31-gatecrash-mechanics-2)

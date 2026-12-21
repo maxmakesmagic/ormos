@@ -17,6 +17,7 @@ def main() -> int:
             "content",
             "data",
             "sites",
+            "sets",
             "src",
             "pyproject.toml",
             "uv.lock",

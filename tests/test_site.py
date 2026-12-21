@@ -321,7 +321,7 @@ def test_search_filters_use_local_document_metadata(tmp_path: Path) -> None:
 
     english = site_file(tmp_path, "/search").read_text(encoding="utf-8")
     translated = site_file(tmp_path, "/search/fr").read_text(encoding="utf-8")
-    assert '<option value="titles">Article titles</option>' in english
+    assert '<option value="titles">Page titles</option>' in english
     assert '<input type="search" id="query" name="q">' in english
     assert '<fieldset id="search-filters" hidden>' in english
     assert english.count('value="markrosewater" data-scopes="article text titles"') == 1

@@ -61,7 +61,7 @@ archive_source:
   sha256: b2156cb2d54b22ee76ded6dc53c8c38dbf26ecebd412189975cf7568cf93731b
 render_recovery: []
 ---
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/dka/EN_DKAWorldOfHeader_Update_02.jpg)](https://web.archive.org/web/20120118000000/https://magic.wizards.com/en/node/656181)
+[![](https://i.ormos.uk/be/1a/be1a1b458d357a8fb3a4efb7a2db56d563f5dd5fa94f43e348fdbe1206b22af0.jpg)](/en/articles/feature/2012/01-09-the-world-of-dark-ascension)
 
 ### Sorin Markov
 
@@ -83,4 +83,4 @@ Sorin knew that he wouldn't stay on Innistrad permanently to maintain the enchan
 
 But now his angel has vanished and the dark threats of Innistrad close in on its people once more. Sorin has returned, intent on finding Avacyn and stopping the extinction of the human race.
 
-**[Back to the World of Dark Ascension](https://web.archive.org/web/20120118000000/https://magic.wizards.com/en/node/656181)**
+**[Back to the World of Dark Ascension](/en/articles/feature/2012/01-09-the-world-of-dark-ascension)**

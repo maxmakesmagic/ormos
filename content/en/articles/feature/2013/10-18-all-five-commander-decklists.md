@@ -417,7 +417,7 @@ Check out the full list of cards contained in *Commander* (2013 Edition), releas
 
   
 
-Eternal Bargain 
+<span id="eternal_bargain">Eternal Bargain</span>
 
 Commander - Oloro, Ageless Ascetic
 
@@ -441,7 +441,7 @@ Commander - Oloro, Ageless Ascetic
 
   
 
-Nature of the Beast 
+<span id="nature_of_the_beast">Nature of the Beast</span>
 
 Commander - Marath, Will of the Wild
 
@@ -465,7 +465,7 @@ Commander - Marath, Will of the Wild
 
   
 
-Power Hungry 
+<span id="power_hungry">Power Hungry</span>
 
 Commander - Prossh, Skyraider of Kher
 
@@ -486,7 +486,7 @@ Commander - Prossh, Skyraider of Kher
   
  ![](https://i.ormos.uk/5f/62/5f629df103383e3efa0c548fdb0b72172a415f3cea7cf11ef00e05d07ab147c3.jpg)  
 
-Mind Seize 
+<span id="mind_seize">Mind Seize</span>
 
 Commander - Jeleva, Nephalia’s Scourge 
 
@@ -510,7 +510,7 @@ Commander - Jeleva, Nephalia’s Scourge
 
   
 
-Evasive Maneuvers 
+<span id="evasive_maneuvers">Evasive Maneuvers</span>
 
 Commander - Derevi, Empyrial Tactician 
 

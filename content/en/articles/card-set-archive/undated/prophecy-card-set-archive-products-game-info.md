@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719050318/http://magic.wizards.com/node/976961)  
+[DECKLISTS](/en/articles/feature/2008/08-18-prophecy-theme-decks)\
  (\* Not available in all languages)
 
 ## PRODUCT INFORMATION
@@ -80,7 +80,7 @@ This 143-card set includes randomly inserted foil premium cards and features new
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Spanish, Chinese Traditional
 
-[FAQ](https://web.archive.org/web/20160719050318/http://archive.wizards.com/magic/expert/prophecy/pr_faq.asp) 
+[FAQ](/sets/prophecy/faq)
 
 **Design Team:** William Jockusch (lead) with contributions from Bill Rose and Mark Rosewater
 

@@ -95,7 +95,7 @@ Each card in these two decks is black-bordered and tournament-legal. They were d
 
 A worldwide cityscape of grand halls, decrepit slums, and ancient ruins. Looming over it all presides the vast—and vastly powerful—City of Ravnica.
 
-[READ MORE](https://web.archive.org/web/20160707012924/http://magic.wizards.com/node/116686)
+[READ MORE](/en/articles/uncategorised/undated/ravnica)
 
 ![](https://i.ormos.uk/8d/28/8d28d57f329a5bb3f663fd391de00dad0a7383005eb778d6cb658f308846b81a.png)
 

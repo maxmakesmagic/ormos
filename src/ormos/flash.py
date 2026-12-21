@@ -271,6 +271,10 @@ class FlashLibrary:
                     flash_player=True,
                     flash_puzzle=bool(item.image_digest),
                     item=item,
+                    pages=sorted(
+                        site.flash_pages.get(item.id, []),
+                        key=lambda page: (page[1].casefold(), page[0]),
+                    ),
                     articles=sorted(
                         related[item.id],
                         key=lambda article: (article.title.casefold(), article.path),

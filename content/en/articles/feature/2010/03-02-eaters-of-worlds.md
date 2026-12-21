@@ -61,7 +61,7 @@ archive_source:
   sha256: 606b06623c6aed500ffb9a7c6a70bdf4c6951246e6df1c0d85bb3dcfa0435ca8
 render_recovery: []
 ---
-[![](https://i.ormos.uk/93/2e/932e369c41010926379fcc52d2852dca628880b95a9467b58f584a372c6dba71.jpg)](https://web.archive.org/web/20100302000000/https://magic.wizards.com/en/node/704011)
+[![](https://i.ormos.uk/93/2e/932e369c41010926379fcc52d2852dca628880b95a9467b58f584a372c6dba71.jpg)](/sets/rise-of-the-eldrazi)
 
 ### Eaters of Worlds
 

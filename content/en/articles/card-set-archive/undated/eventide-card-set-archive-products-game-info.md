@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719045008/http://magic.wizards.com/node/957506)
+[DECKLISTS](/en/articles/arcana/2008/07-03-eventide-theme-deck-contents)
 
 (\* Not available in all languages)
 
@@ -101,7 +101,7 @@ The fourth set in the Lorwyn-Shadowmoor block, this 180-card expansion set has r
 
 This plane has two states: one is a sunny utopia with a thriving storybook community, while the other is a battle-wrought land cursed to perpetual gloom.
 
-[READ MORE](https://web.archive.org/web/20160719045008/http://magic.wizards.com/node/116684)
+[READ MORE](/en/articles/uncategorised/undated/lorwyn-shadowmoor)
 
 ## MECHANICS
 

@@ -71,7 +71,7 @@ render_recovery: []
 
 ![](https://i.ormos.uk/54/3a/543aa74a65c7d138679e5edafe6b1b36d1b05a1c89e8788256eeb3b68d81092d.gif)
 
-### ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/Urzas_Legacy/images/ul_pcd_crusher.jpg)Crusher
+<h3 id="deck1"><img src="https://media.magic.wizards.com/image_legacy_migration/magic/expert/Urzas_Legacy/images/ul_pcd_crusher.jpg" alt="">Crusher</h3>
 
 Before Urza can complete the Legacy and build the famed ship *Weatherlight*, the planeswalker must overcome some large obstacles: hulking worms and treefolk. They're big, they're bad, and they're worth the wait. Once you bring them out, "Crusher" is bound to leave your opponents hurting.
 
@@ -91,7 +91,7 @@ Before Urza can complete the Legacy and build the famed ship *Weatherlight*, the
 
  
 
-### ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/Urzas_Legacy/images/ul_pcd_phyrex.jpg)Phyrexian Assault
+<h3 id="deck2"><img src="https://media.magic.wizards.com/image_legacy_migration/magic/expert/Urzas_Legacy/images/ul_pcd_phyrex.jpg" alt="">Phyrexian Assault</h3>
 
 While Urza builds his Legacy and the famed ship *Weatherlight*, the planeswalker must defend against an onslaught of foul beasts. "Phyrexian Assault" gives you an unending barrage of creatures and creature removal cards that can quickly break down even the most formidable defense.
 
@@ -111,7 +111,7 @@ While Urza builds his Legacy and the famed ship *Weatherlight*, the planeswalker
 
  
 
-### ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/Urzas_Legacy/images/ul_pcd_radiant.jpg)Radiant's Revenge
+<h3 id="deck3"><img src="https://media.magic.wizards.com/image_legacy_migration/magic/expert/Urzas_Legacy/images/ul_pcd_radiant.jpg" alt="">Radiant&#x27;s Revenge</h3>
 
 Before Urza can complete the famed ship *Weatherlight*, the planeswalker must face the new ruler of Serra's realm, an archangel hell-bent on revenge. "Radiant's Revenge" is a time bomb that explodes with artifact and opportunity spells.
 
@@ -131,7 +131,7 @@ Before Urza can complete the famed ship *Weatherlight*, the planeswalker must fa
 
  
 
-### ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/Urzas_Legacy/images/ul_pcd_timedrain.jpg)Time Drain
+<h3 id="deck4"><img src="https://media.magic.wizards.com/image_legacy_migration/magic/expert/Urzas_Legacy/images/ul_pcd_timedrain.jpg" alt="">Time Drain</h3>
 
 As Urza builds his Legacy by completing the famed ship *Weatherlight*, an unlikely band of faeries aids him. Use legions of free creatures and cycling cards in "Time Drain" to crush your opponents before they have a chance to prepare for battle. Make sure time is on your side.
 

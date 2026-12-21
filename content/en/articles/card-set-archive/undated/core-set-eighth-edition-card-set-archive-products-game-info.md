@@ -59,7 +59,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 40 cards and a strategy guide.
 
-[DECKLISTS](https://web.archive.org/web/20160718093745/http://magic.wizards.com/node/976541)  
+[DECKLISTS](/en/articles/feature/2008/08-18-eighth-edition-theme-decks)\
  (\* Not available in all languages)
 
 ![](https://i.ormos.uk/08/49/084975385572f6a69671e24472eddc08d516dfd408e1fc037e5e2b0737ada71b.png)
