@@ -9,7 +9,7 @@
 {%- if video.duration %}<span aria-label="Duration">{{ video.duration }}</span>{% endif -%}
 {%- if video.alternate %}<span>Alternate encoding</span>{% endif -%}
 </p>{% endif %}
-<video class="video-player" src="{{ video.url | escape_html }}" aria-label="{{ title | escape_html }}" controls playsinline preload="metadata">
+<video class="video-player" src="{{ (video.playback_url or video.url) | escape_html }}" aria-label="{{ title | escape_html }}" controls playsinline preload="metadata">
 {% if captions_path %}<track kind="captions" src="{{ captions_path | escape_html }}" srclang="{{ locale | escape_html }}" label="{{ captions_language | escape_html }}">{% endif %}
 {{ download }}
 </video>

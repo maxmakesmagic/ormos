@@ -42,6 +42,9 @@ _WAYBACK_SOURCE = re.compile(
     re.IGNORECASE,
 )
 _TRAILING_SPACE = re.compile(r"(?:%20|[ \t])+\Z", re.IGNORECASE)
+_DOWNLOAD_LABEL = re.compile(
+    r"\s*(?:<(?:strong|em|b|i|span)\b[^>]*>\s*)*download\b", re.IGNORECASE
+)
 _UNSAFE_TARGET = re.compile(r"[\s\x00-\x1f\x7f\\#]")
 
 
@@ -119,6 +122,7 @@ class MediaLinks:
     page_urls: dict[str, str] = field(default_factory=dict)
     gatherer: dict[str, str] = field(default_factory=dict)
     inline_images: dict[str, dict[str, str]] = field(default_factory=dict)
+    video_pages: dict[str, dict[str, str]] = field(default_factory=dict)
 
     @classmethod
     def read(cls, data: Path, *, page_urls: dict[str, str] | None = None) -> MediaLinks:
@@ -226,9 +230,15 @@ class MediaLinks:
         return target, warn, None
 
     def rewrite(
-        self, body: str, *, cards: CardLinks | None = None, page: str = ""
+        self,
+        body: str,
+        *,
+        cards: CardLinks | None = None,
+        page: str = "",
+        article_id: str = "",
     ) -> str:
         """Replace reviewed links and Gatherer images without changing their labels."""
+        videos = self.video_pages.get(article_id)
         if not (
             self.missing
             or self.recovered
@@ -236,10 +246,11 @@ class MediaLinks:
             or self.gatherer
             or self.inline_images
             or cards
-        ) or not _WIZARDS.search(body):
+            or videos
+        ) or not (_WIZARDS.search(body) or (videos and MEDIA_ORIGIN in body)):
             return body
         return _ArchiveLinkRewriter(
-            self, body, cards, self.inline_images.get(page)
+            self, body, cards, self.inline_images.get(page), videos
         ).rewrite()
 
 
@@ -250,9 +261,11 @@ class _ArchiveLinkRewriter(HTMLParser):
         body: str,
         cards: CardLinks | None,
         images: dict[str, str] | None,
+        videos: dict[str, str] | None,
     ) -> None:
         super().__init__(convert_charrefs=False)
         self.images = images
+        self.videos = videos
         self.links = links
         self.cards = cards
         self.body = body
@@ -262,7 +275,8 @@ class _ArchiveLinkRewriter(HTMLParser):
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         attribute = "src" if tag == "img" else "href"
-        url = dict(attrs).get(attribute)
+        attributes = dict(attrs)
+        url = attributes.get(attribute)
         if not url:
             return
         if tag == "img":
@@ -270,6 +284,12 @@ class _ArchiveLinkRewriter(HTMLParser):
             card = None
         else:
             target, self.warn, card = self.links.resolve(url, self.cards)
+            if self.videos and (video := self.videos.get(target or url)):
+                label = self.tag_offset + len(self.get_starttag_text() or "")
+                if "download" not in attributes and not _DOWNLOAD_LABEL.match(
+                    self.body, label
+                ):
+                    target = video
         if target is None:
             return
         start = self.tag_offset

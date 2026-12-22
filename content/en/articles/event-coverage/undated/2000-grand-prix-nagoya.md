@@ -68,7 +68,7 @@ New Wave def. Unluckys, 2-1
 *   [Executioners vs. Team Unluckys - Round 9](https://web.archive.org/web/20201025195323/https://magic.wizards.com/en/articles/archive/feature/executioners-vs-team-unluckys-round-9-2015-12-16)
 *   [Godzilla vs. Team Nagoyan - Round 9](https://web.archive.org/web/20201025195323/https://magic.wizards.com/en/articles/archive/feature/godzilla-vs-team-nagoyan-round-9-2015-12-16)
 *   [Godzilla - Round 8](https://web.archive.org/web/20201025195323/https://magic.wizards.com/en/articles/archive/feature/godzilla-round-8-2015-12-16)
-*   [Deck Analysis of team Godzilla](https://web.archive.org/web/20201025195323/https://magic.wizards.com/en/articles/archive/feature/deck-analysis-team-godzilla-2015-12-16)
+*   [Deck Analysis of team Godzilla](/en/articles/feature/undated/deck-analysis-of-team-godzilla)
 *   [Day 1 Summary](https://web.archive.org/web/20201025195323/https://magic.wizards.com/en/articles/archive/feature/grand-prix-nagoya-2000-day-1-summary-2015-12-16)
 *   [Factoids from Nagoya](https://web.archive.org/web/20201025195323/https://magic.wizards.com/en/articles/archive/feature/factoids-grand-prix-nagoya-2015-12-16)
 

@@ -90,7 +90,7 @@ Michael Turian (3) def. Elliott Fung (6), 3-2
 
 ### Other Event Coverage
 
-*   [Draft Challenge 2000](https://web.archive.org/web/20170719033806/http://archive.wizards.com/eventarticle.asp?event=MSDC00&name=welcome)
+*   [Draft Challenge 2000](/en/articles/event-coverage/undated/draft-challenge-2000)
 *   [Super Series Championship](https://web.archive.org/web/20170719033806/http://magic.wizards.com/en/articles/archive/feature/photo-coverage-super-series-championship-2000-2015-12-16)
 *   [Australian Nationals](https://web.archive.org/web/20170719033806/http://magic.wizards.com/en/articles/archive/feature/photo-coverage-2000-australian-nationals-2015-12-16)
 *   [Neutral Ground Coverage](http://www.neutralground.net/)

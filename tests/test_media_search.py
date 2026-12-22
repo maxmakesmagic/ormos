@@ -8,7 +8,7 @@ from pathlib import Path
 
 from ormos.build import ArchiveBuilder
 from ormos.content import ArticleSource
-from ormos.media_search import MediaSearchIndex
+from ormos.media_search import MediaSearchIndex, MediaSearchRecord
 from ormos.paths import site_file, write_new
 from ormos.podcasts import PodcastLibrary
 from ormos.search import PAGEFIND_VERSION, SearchIndex
@@ -244,3 +244,16 @@ def test_media_search_keeps_the_planned_article_index(tmp_path: Path) -> None:
                 selected.append(value)
         assert destinations == {"en": "/search", "ja": "/search/ja"}
         assert selected == [locale]
+
+
+def test_cantonese_words_in_media_search(tmp_path: Path) -> None:
+    """Keep the Cantonese search page and allow matches inside a sentence."""
+    clip = MediaSearchRecord(
+        "/videos/example", "Opening ceremony", "video", "yue", "請大家欣賞。"
+    )
+    MediaSearchIndex(tmp_path).build([clip])
+    fragments = tmp_path / "pagefind/media/yue/fragment"
+    (file,) = fragments.glob("yue_*.pf_fragment")
+    record = json.loads(decompress(file.read_bytes()).removeprefix(b"pagefind_dcd"))
+    assert " 欣賞" in record["content"]
+    assert "請大家欣賞。" in record["content"].replace(" ", "")

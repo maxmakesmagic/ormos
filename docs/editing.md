@@ -112,6 +112,10 @@ For a downloadable image such as a desktop wallpaper, use `kind: image` and add 
 
 The builder uses the media map to repair historical links and prefers Ormos copies to verified Wizards or Wayback destinations. When you add a working destination, remove its original URL from `data/missing-media.jsonl`.
 
+Keep the original video link and label in the article. In `data/videos.json`, list each referring article ID in `article_ids`. The builder links those articles to the video page. Explicit downloads and links to a playback time still open the file. If a browser needs a converted copy, put its address in `playback_url` and keep the original MP4 in `url`.
+
+Add a matching record to `data/video-transcripts.json` for each video. Use `transcribed` for timed captions and searchable text, `no_speech` for clips without dialogue, and `unavailable` when the speech is unclear. For clips without captions, set both checksums to `null`. If you cannot identify the language, set `locale` to `null`.
+
 ## Gatherer links
 
 Keep the original links and labels in Markdown. For a link to a specific printing or a set search, record the original Gatherer URL without the Wayback prefix and the verified destination in `data/gatherer-links.jsonl`. Match the Multiverse ID for a printing. For a search, make sure Gatherer returns the requested cards and applies every filter. If it cannot, use the matching archived download or a Scryfall search.

@@ -19,6 +19,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/00/60/006041564a38e3929bcc20ce046b31476deb3acbd3474e397c84499f12aa91eb.mp4",
+      "title": "movie8",
+      "event": "2000 Latin America Championship",
+      "segment": "Semifinals: Carlos Romão Concedes to Rafael Le Saux",
+      "article_ids": [
+        "pgrfv762"
+      ],
+      "filenames": [
+        "movie8.mp4",
+        "movie8.mpg"
+      ],
+      "duration_seconds": 63,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/00/8c/008c32350168fe7f59ead81139cae80ad7b857ba29c53b3f30aa6de11ed593e7.mp4",
       "title": "oyvind andersen",
       "event": "2006 World Championships",
@@ -159,6 +174,66 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/03/18/0318908c64c327bf65b6be6df0adde0bf767355e9f181437732bf40367f922e5.mp4",
+      "title": "LongOpening",
+      "event": "Grand Prix New Orleans (2001)",
+      "segment": "Michael Long Opens His Sealed Deck",
+      "article_ids": [
+        "32g8tj65"
+      ],
+      "filenames": [
+        "LongOpening.mp4",
+        "LongOpening.mpg"
+      ],
+      "duration_seconds": 57,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/03/34/0334890b33464e72e9eeb015ef26833e1cceb7e1e0b264ad707ec1c70ea02331.mp4",
+      "title": "Overview",
+      "event": "Junior Super Series Championship (1999)",
+      "segment": "Overview of the venue",
+      "article_ids": [
+        "c1z3tvyg"
+      ],
+      "filenames": [
+        "Overview.mp4",
+        "Overview.MPG"
+      ],
+      "duration_seconds": 46,
+      "alternate": true
+    },
+    {
+      "url": "https://media.ormos.uk/03/f7/03f774872f08c552bcc2d7aa4259d746e77da1bd271c28983e027ccee5a81fbc.mp4",
+      "title": "GuestPros",
+      "event": "Junior Super Series Championship (1999)",
+      "segment": "Gunslinging",
+      "article_ids": [
+        "c1z3tvyg"
+      ],
+      "filenames": [
+        "GuestPros.mp4",
+        "GuestPros.MPG"
+      ],
+      "duration_seconds": 36,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/04/4b/044b55b051ce710ea6978c6db4fc6509a36e30cdea6286b3e374e0c2a9b3f036.mp4",
+      "title": "Draftmovie",
+      "event": "Grand Prix Pittsburgh (2000)",
+      "segment": "Huey, Ben and Casey Draft Against Zvi, Seth and Brian",
+      "article_ids": [
+        "zmc73jep"
+      ],
+      "filenames": [
+        "Draftmovie.mp4",
+        "Draftmovie.mpg"
+      ],
+      "duration_seconds": 63,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/04/4f/044f0e39c0d1b13659e29e7c1c6ac1895de42bb65f6877eb0237fa2b5f172555.mp4",
       "title": "Final Herzog vs Fujita g3",
       "event": "Pro Tour Amsterdam (2004)",
@@ -233,6 +308,38 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/05/1b/051b2b6e6f81cdd2201b4ac66d5beb9be4357766bdcadb5484fedf92397d10ea.mp4",
+      "title": "Draft Challenge Mini-Movie",
+      "event": "U.S. Nationals (2000)",
+      "segment": "Draft Challenge 2000",
+      "article_ids": [
+        "62cvh8ks"
+      ],
+      "filenames": [
+        "DraftChallenge.mp4",
+        "DraftChallenge.MPG"
+      ],
+      "duration_seconds": 40,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/05/d2/05d279ce15c2f63334e8b414256640e190bd79f971dea42009de927969968782.mp4",
+      "title": "Video Intro: Osamu Fujita",
+      "event": "Pro Tour Amsterdam (2004)",
+      "segment": "Top 8 introduction: Osamu Fujita",
+      "article_ids": [
+        "2xk905xd",
+        "jm9248qs",
+        "xqy2ncn6"
+      ],
+      "filenames": [
+        "intro-osama-fugita.mp4"
+      ],
+      "duration_seconds": 28,
+      "alternate": false,
+      "playback_url": "https://media.ormos.uk/10/86/10866a5bc629a5c1f6b4e3af220a6d52799c61a71035e28b2a1ad8cf3a9c7b46.mp4"
+    },
+    {
       "url": "https://media.ormos.uk/06/5e/065efa01831249991fd74e17f5c8fef1fe001e67df6478b072979ffa03c14710.mp4",
       "title": "ptgeneva07fr sf",
       "event": "Pro Tour Geneva (2007)",
@@ -303,6 +410,21 @@
         "worlds09_qf.wmv.zip"
       ],
       "duration_seconds": 7223,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/07/81/0781a8e4fa4cfdc655046aecd919ed361095ee70355630b84651f1cd60e9f99c.mp4",
+      "title": "movie2",
+      "event": "2000 Latin America Championship",
+      "segment": "Round 6: Gustavo Chapela Gaxiola vs. Rafael Alvarenga",
+      "article_ids": [
+        "pgrfv762"
+      ],
+      "filenames": [
+        "movie2.mp4",
+        "movie2.mpg"
+      ],
+      "duration_seconds": 63,
       "alternate": false
     },
     {
@@ -582,6 +704,51 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/0d/cf/0dcf73485aefeed802b39a1e70677c85c71920af59d78e5e47728fcef0a1dc21.mp4",
+      "title": "Paradox",
+      "event": "Grand Prix Pittsburgh (2000)",
+      "segment": "Team Paradox Builds Its Second Set of Sealed Decks",
+      "article_ids": [
+        "zmc73jep"
+      ],
+      "filenames": [
+        "Paradox.mp4",
+        "Paradox.mpg"
+      ],
+      "duration_seconds": 42,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/0e/68/0e68ac709b63e6505ce8614959a295e5356025eac19a8d16fd45db4799a56525.mp4",
+      "title": "A walk through the crowd at the Grand Prix",
+      "event": "Grand Prix Buenos Aires (2000)",
+      "segment": "A walk through the crowd at the Grand Prix",
+      "article_ids": [
+        "x7dbd3zq"
+      ],
+      "filenames": [
+        "movie3.mp4",
+        "movie3.mpg"
+      ],
+      "duration_seconds": 44,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/0e/85/0e85791fcff9061e714a67fa590c456bd5e0290fdb347ac1ff9fa69d26b27638.mp4",
+      "title": "OpenCer1",
+      "event": "2000 Asia Pacific Championship",
+      "segment": "Opening Ceremonies, Part 1",
+      "article_ids": [
+        "4erx79k3"
+      ],
+      "filenames": [
+        "OpenCer1.mp4",
+        "OpenCer1.mpg"
+      ],
+      "duration_seconds": 41,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/0e/95/0e95feabbbf47da5b7668fd54499b4baa47180eef706609fb83d9db398ca680b.mp4",
       "title": "columbus96finals3 2",
       "event": "Pro Tour Columbus (1996)",
@@ -730,6 +897,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/10/f3/10f3fa886c3f7c4261773677e4191236c13230e03ff14d6c717f6a780c2cf93c.mp4",
+      "title": "The action begins at Grand Prix Buenos Aires",
+      "event": "Grand Prix Buenos Aires (2000)",
+      "segment": "The action begins at Grand Prix Buenos Aires",
+      "article_ids": [
+        "x7dbd3zq"
+      ],
+      "filenames": [
+        "movie 1.mp4",
+        "movie 1.mpg"
+      ],
+      "duration_seconds": 39,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/10/f4/10f4df6c2f5bc09d3dbdfd51d272c6e826e631b6f5355cf002519ae4ef5beb5c.mp4",
       "title": "masters yokahama03 2",
       "event": "Yokohama Masters Series (2003)",
@@ -818,6 +1000,23 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/12/57/1257de5bdcb3838e93bf39fb63464619c2c8179a4121d9aafb849c56167f6c2f.mp4",
+      "title": "Video Intro: Olivier Ruel",
+      "event": "Pro Tour Amsterdam (2004)",
+      "segment": "Top 8 introduction: Olivier Ruel",
+      "article_ids": [
+        "2xk905xd",
+        "jm9248qs",
+        "xqy2ncn6"
+      ],
+      "filenames": [
+        "intro-olivia-ruel.mp4"
+      ],
+      "duration_seconds": 19,
+      "alternate": false,
+      "playback_url": "https://media.ormos.uk/fe/40/fe4022c55add1b873c88bcd3f593a17332b024c5fc1f73fcb5589d18932d1f1d.mp4"
+    },
+    {
       "url": "https://media.ormos.uk/12/68/12684ef5e7dbc91971e8171d57ccee2f76a7d046cb1d4dbe8fad2d7c38343c86.mp4",
       "title": "ptyokohama qf",
       "event": "Pro Tour Yokohama (2007)",
@@ -892,6 +1091,21 @@
       "alternate": true
     },
     {
+      "url": "https://media.ormos.uk/12/ec/12ec344cbc7b3194b8e6ab12fbad6b09d736479844277a45fbce48bce1656f41.mp4",
+      "title": "PlayArea",
+      "event": "Pro Tour New York (1999)",
+      "segment": "A Walk Through the Play Area with Jon Finkel, Steve O’Mahoney-Schwartz and Sigurd Eskeland",
+      "article_ids": [
+        "0jey1qce"
+      ],
+      "filenames": [
+        "PlayArea.mp4",
+        "PlayArea.mpg"
+      ],
+      "duration_seconds": 49,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/14/8a/148a23c2309d29548d303d21c716329564eb1e661080feb5c23457465b6103e1.mp4",
       "title": "ptkobe06 qf",
       "event": "Pro Tour Kobe (2006)",
@@ -957,6 +1171,36 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/15/2c/152c7abfe5d0d5df2a9c618082b4387f1dbf1779605050c7bdcdf6eed26fce4e.mp4",
+      "title": "Draft",
+      "event": "Pro Tour Washington, D.C. (1999)",
+      "segment": "Draft Coverage",
+      "article_ids": [
+        "mtzk30dd"
+      ],
+      "filenames": [
+        "Draft.mp4",
+        "Draft.MPG"
+      ],
+      "duration_seconds": 21,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/15/59/1559975ed2d1216e0ca5ca3acc70bc7507f78abc0dac5e96f1d87c6fbd2bb7b4.mp4",
+      "title": "movie1",
+      "event": "2000 Latin America Championship",
+      "segment": "Round 5",
+      "article_ids": [
+        "pgrfv762"
+      ],
+      "filenames": [
+        "movie1.mp4",
+        "movie1.mpg"
+      ],
+      "duration_seconds": 63,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/15/c6/15c694cca50490b43116fe6ad4cd0c09856460f29cebaf15cf441835073f9e23.mp4",
       "title": "nagoya2011 quarters",
       "event": "Pro Tour Nagoya (2011)",
@@ -986,6 +1230,21 @@
         "individual finals - iPad.mp4"
       ],
       "duration_seconds": 2942,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/16/0e/160e75d17ccb7619439a56a50ccd7613b1d8fa164d654e14a38b243ff0accca9.mp4",
+      "title": "Opening Ceremony Video Clips: Part 3",
+      "event": "1999 World Championships",
+      "segment": "Ribbon cutting",
+      "article_ids": [
+        "wx5h67vw"
+      ],
+      "filenames": [
+        "RibbonCutting.mp4",
+        "RibbonCutting.mpg"
+      ],
+      "duration_seconds": 42,
       "alternate": false
     },
     {
@@ -1127,6 +1386,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/19/48/1948d1a5acaf282d5db73e0b50d8caf8bbaf9f1f6b0523ba8c79bc17686dd605.mp4",
+      "title": "MVC-267V",
+      "event": "2000 World Championships",
+      "segment": "Sigurd Eskeland vs. Ryan Fuller",
+      "article_ids": [
+        "zb4bt1gn"
+      ],
+      "filenames": [
+        "MVC-267V.mp4",
+        "MVC-267V.mpg"
+      ],
+      "duration_seconds": 18,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/19/78/1978aff2e005fdf7603232ee04459e2af832fa8ad4d5a1fe260501cd3071b5bb.mp4",
       "title": "d2-seg3-osterberg",
       "event": "2004 World Championships",
@@ -1181,6 +1455,36 @@
         "kuroda_v_peset_g4.mp4.zip"
       ],
       "duration_seconds": 591,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/19/f2/19f28b727625072e484ee82f1059a8b7fba5a9a2269e6fe2102c44a27e16a02d.mp4",
+      "title": "movie4",
+      "event": "2000 Latin America Championship",
+      "segment": "Feature Match: Gerardo Godinez-Estrada vs. Francisco Garcia-Barbosa",
+      "article_ids": [
+        "pgrfv762"
+      ],
+      "filenames": [
+        "movie4.mp4",
+        "movie4.mpg"
+      ],
+      "duration_seconds": 63,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/1a/fc/1afcda7bdc96f0200ec6118b6681400b734cba3ccb822e6eb60d806927f36e6e.mp4",
+      "title": "movie11",
+      "event": "Grand Prix Nagoya (2000)",
+      "segment": "Fun at the Semifinal Draft",
+      "article_ids": [
+        "n7nzj6mq"
+      ],
+      "filenames": [
+        "movie11.mp4",
+        "movie11.MPG"
+      ],
+      "duration_seconds": 14,
       "alternate": false
     },
     {
@@ -1280,6 +1584,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/1b/d3/1bd348266ef7fa62c21b21f85c452c006959fd738733abb0cc62c46b7263d3fb.mp4",
+      "title": "OpenCer2",
+      "event": "2000 Asia Pacific Championship",
+      "segment": "Opening Ceremonies, Part 2",
+      "article_ids": [
+        "4erx79k3"
+      ],
+      "filenames": [
+        "OpenCer2.mp4",
+        "OpenCer2.mpg"
+      ],
+      "duration_seconds": 20,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/1b/dd/1bdd6ccdd6c2e92acd82d1c3c161d74dfde97645040a95ecab8e1022f0d91ded.mp4",
       "title": "philadelphia2011 pregame640x360",
       "event": "Pro Tour Philadelphia (2011)",
@@ -1293,6 +1612,21 @@
         "philadelphia2011_pregame_640x360.mp4.zip"
       ],
       "duration_seconds": 808,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/1c/40/1c4007387dd84f25757e3a6210731afff5eec2cbf5259f759fde4f72ff698949.mp4",
+      "title": "draft2",
+      "event": "Grand Prix Sapporo (2000)",
+      "segment": "The Second Draft",
+      "article_ids": [
+        "ktj23xp3"
+      ],
+      "filenames": [
+        "draft2.mp4",
+        "draft2.mpg"
+      ],
+      "duration_seconds": 23,
       "alternate": false
     },
     {
@@ -1477,6 +1811,36 @@
         "individual finals - iPhone.mp4"
       ],
       "duration_seconds": 2944,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/23/05/230519baed3a43b386c7a5909f252d45ffa19c0a91e9c58126e2408f956a4f1c.mp4",
+      "title": "ourmove",
+      "event": "Grand Prix St. Louis (2000)",
+      "segment": "Ben Rubin and Billy Jensen Open Their Sealed Pool",
+      "article_ids": [
+        "eg7b5yey"
+      ],
+      "filenames": [
+        "ourmove.mp4",
+        "ourmove.MPG"
+      ],
+      "duration_seconds": 53,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/23/15/23154af4d56746e9b0081405301f6685c156b980bc86762343aabe53dcfed151.mp4",
+      "title": "movie7",
+      "event": "2000 Latin America Championship",
+      "segment": "Semifinals: Spectators Watch Carlos Romão vs. Rafael Le Saux",
+      "article_ids": [
+        "pgrfv762"
+      ],
+      "filenames": [
+        "movie7.mp4",
+        "movie7.mpg"
+      ],
+      "duration_seconds": 63,
       "alternate": false
     },
     {
@@ -1674,6 +2038,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/2a/06/2a06ba1a785a8756fd780c324662498af0baab9a62d4b704ff62f2262bf1f087.mp4",
+      "title": "FinalsCommentary",
+      "event": "Pro Tour Chicago (1999)",
+      "segment": "Finals Commentary",
+      "article_ids": [
+        "pr0wqek2"
+      ],
+      "filenames": [
+        "FinalsCommentary.mp4",
+        "FinalsCommentary.MPG"
+      ],
+      "duration_seconds": 59,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/2a/9a/2a9a5ecf642560313713d96d59908265550ce5b03259b608fdb348ce6fd13663.mp4",
       "title": "worlds05 finals",
       "event": "2005 World Championships",
@@ -1751,6 +2130,22 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/2c/9c/2c9c62be6480c57bd6178d814fce2bf031ba0277b192f1b8514c75e671bb689a.mp4",
+      "title": "briberyFM",
+      "event": "Grand Prix St. Louis (2000)",
+      "segment": "Round 6: Aaron Jackson Casts Bribery Against Dave Williams",
+      "article_ids": [
+        "eg7b5yey",
+        "w823w3c5"
+      ],
+      "filenames": [
+        "briberyFM.mp4",
+        "briberyFM.MPG"
+      ],
+      "duration_seconds": 32,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/2c/9d/2c9d6d69d6a4583177ebb8ddb1a80e0e83c9fdb4ddb44ecf7aa160ff77f62234.mp4",
       "title": "ptkl fin",
       "event": "Pro Tour Kuala Lumpur (2008)",
@@ -1767,6 +2162,21 @@
         "ptkl_fin.zip"
       ],
       "duration_seconds": 4036,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/2c/aa/2caaa18b7e955c7d610216ba5b1d689d4335cdb0ac5e6359cacdb4592f2bd11c.mp4",
+      "title": "Top8draft",
+      "event": "Grand Prix Manila (1999)",
+      "segment": "Top 8 Draft",
+      "article_ids": [
+        "v0c08ha6"
+      ],
+      "filenames": [
+        "Top8draft.mp4",
+        "Top8draft.MPG"
+      ],
+      "duration_seconds": 26,
       "alternate": false
     },
     {
@@ -1850,6 +2260,36 @@
         "tourn_cntr_12.mp4"
       ],
       "duration_seconds": 439,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/31/ac/31acb7a5ba0176d2d7b4f5f20a2a0c4807392d8058e9f550dbaf5a09d45cd968.mp4",
+      "title": "Site",
+      "event": "Pro Tour New York (1999)",
+      "segment": "From the Venue Entrance to the Pro Tour Judge Station",
+      "article_ids": [
+        "0jey1qce"
+      ],
+      "filenames": [
+        "Site.mp4",
+        "Site.mpg"
+      ],
+      "duration_seconds": 55,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/32/09/32097a2ce7bb8142710c371ff7e00f97fac5623e562e35c614405d8bb0768a34.mp4",
+      "title": "FM6yourmove",
+      "event": "2000 Asia Pacific Championship",
+      "segment": "Round 6: Chi Fai Ng vs. Masaya Mori",
+      "article_ids": [
+        "4erx79k3"
+      ],
+      "filenames": [
+        "FM6yourmove.mp4",
+        "FM6yourmove.mpg"
+      ],
+      "duration_seconds": 19,
       "alternate": false
     },
     {
@@ -1974,6 +2414,36 @@
         "Worlds-NYC07-SemiFinals.zip"
       ],
       "duration_seconds": 5042,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/34/fa/34fa1f7eec691d2f8cee6f7e940b8bb5c111e3dc0ce386ca12458618c440dd2c.mp4",
+      "title": "Finals",
+      "event": "Pro Tour New York (1999)",
+      "segment": "The Finals and Nearby Spectators",
+      "article_ids": [
+        "k016sjmk"
+      ],
+      "filenames": [
+        "Finals.mp4",
+        "Finals.mpg"
+      ],
+      "duration_seconds": 54,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/35/18/3518f014d05da6510b4a0101647ef81de6de0832ddef20c961435dbae8833932.mp4",
+      "title": "MVC-264V",
+      "event": "2000 World Championships",
+      "segment": "Tom Guevin Talks Smack to Mike Long",
+      "article_ids": [
+        "zb4bt1gn"
+      ],
+      "filenames": [
+        "MVC-264V.mp4",
+        "MVC-264V.mpg"
+      ],
+      "duration_seconds": 5,
       "alternate": false
     },
     {
@@ -2115,6 +2585,22 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/38/1b/381be25de127f0183e8ae1bca7402f7490a13c500368d47ba9835f45cc0e8a18.mp4",
+      "title": "ymghcp",
+      "event": "Pro Tour New York (2000)",
+      "segment": "Draft 5: Your Move Games vs. Hampton Court Palace",
+      "article_ids": [
+        "cn8j2fcv",
+        "rxmr5fzb"
+      ],
+      "filenames": [
+        "ymghcp.mp4",
+        "ymghcp.mpg"
+      ],
+      "duration_seconds": 53,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/38/24/382413abec473bdc70f89bc345989fb8fb41359ae0234368b3e3973d90b0ef9f.mp4",
       "title": "SEMIS1",
       "event": "Pro Tour Seattle (2004)",
@@ -2133,6 +2619,38 @@
         "SEMIS1.WMV.zip"
       ],
       "duration_seconds": 3992,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/38/ad/38add7967bca0a093c585b40083c2296239fc32f5dbfa5ad5293f36d3a88f3af.mp4",
+      "title": "Video Intro: Farid Meraghni",
+      "event": "Pro Tour Amsterdam (2004)",
+      "segment": "Top 8 introduction: Farid Meraghni",
+      "article_ids": [
+        "2xk905xd",
+        "jm9248qs",
+        "xqy2ncn6"
+      ],
+      "filenames": [
+        "intro-farid-maraghni.mp4"
+      ],
+      "duration_seconds": 21,
+      "alternate": false,
+      "playback_url": "https://media.ormos.uk/9a/92/9a92e6be049b55d2e58a4fcbfe15c966ed9756565d11b92b9e77e71f069a0467.mp4"
+    },
+    {
+      "url": "https://media.ormos.uk/38/c5/38c57ac63e1e63d8f7901c72cf6d43260cf024da5903b07b52152bd4cb2a8fad.mp4",
+      "title": "Movie3",
+      "event": "2000 European Championship",
+      "segment": "A Mini-Tour of the European Championship, Part 1",
+      "article_ids": [
+        "c2b0ymx0"
+      ],
+      "filenames": [
+        "Movie3.mp4",
+        "Movie3.mpg"
+      ],
+      "duration_seconds": 62,
       "alternate": false
     },
     {
@@ -2338,6 +2856,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/3d/9e/3d9ec8379feb1d4df7153f49c12ce440967cd82cb6efc94bcc727fe6d8dbc760.mp4",
+      "title": "pudge",
+      "event": "Grand Prix St. Louis (2000)",
+      "segment": "Team Pudge Discusses Its Decks",
+      "article_ids": [
+        "eg7b5yey"
+      ],
+      "filenames": [
+        "pudge.mp4",
+        "pudge.MPG"
+      ],
+      "duration_seconds": 54,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/3e/4e/3e4e6048547a333406e356b3379f382c62ae608d77ad0b5a02209be56c130bbe.mp4",
       "title": "finals wrap",
       "event": "Pro Tour Columbus (2004)",
@@ -2429,6 +2962,21 @@
         "ptdc99draft_1.mp4.zip"
       ],
       "duration_seconds": 611,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/3f/33/3f33c4f68ece526c717b3cc2de6df20de9b228a90f8019c53bf9ecc6ff8740f1.mp4",
+      "title": "ShawnJeffries",
+      "event": "Pro Tour New York (1999)",
+      "segment": "Shawn Jeffries on Evil Eye of Orms-by-Gore",
+      "article_ids": [
+        "wdv6fke9"
+      ],
+      "filenames": [
+        "ShawnJeffries.mp4",
+        "ShawnJeffries.mpg"
+      ],
+      "duration_seconds": 10,
       "alternate": false
     },
     {
@@ -2911,6 +3459,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/47/34/473462d1cd80ca7791727b7e4f7988ae02aeb93ee66afb2e8cead12a1b792259.mp4",
+      "title": "movie6",
+      "event": "Grand Prix Nagoya (2000)",
+      "segment": "Team New Wave in Action",
+      "article_ids": [
+        "n7nzj6mq"
+      ],
+      "filenames": [
+        "movie6.mp4",
+        "movie6.MPG"
+      ],
+      "duration_seconds": 63,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/47/a5/47a5bb55e0e6deea060300aace6d9a95a6407cdb0c89e472457e71bc82a5498f.mp4",
       "title": "london semis",
       "event": "Pro Tour London (2005)",
@@ -3145,6 +3708,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/4e/a4/4ea433dd34f8f65c4ad492c57b8d3f6984b508e09f01139f99cd5df414a3db14.mp4",
+      "title": "movie4",
+      "event": "Grand Prix Nagoya (2000)",
+      "segment": "Round 2",
+      "article_ids": [
+        "n7nzj6mq"
+      ],
+      "filenames": [
+        "movie4.mp4",
+        "movie4.MPG"
+      ],
+      "duration_seconds": 24,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/4e/b4/4eb46140768a9d31ad714465d5a450f41cba1e7bf8bc27fae1cbab55ebec021b.mp4",
       "title": "day 2 wrap japanese",
       "event": "Pro Tour Nagoya (2005)",
@@ -3289,6 +3867,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/50/d7/50d75ea923e8c03a34642c0be429a6ea3eb908ba1656dfcbc4461b8a424be2b9.mp4",
+      "title": "Opening Ceremony Video Clips: Part 2",
+      "event": "1999 World Championships",
+      "segment": "Taiko drum rehearsal",
+      "article_ids": [
+        "wx5h67vw"
+      ],
+      "filenames": [
+        "Rehearsal.mp4",
+        "Rehearsal.mpg"
+      ],
+      "duration_seconds": 17,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/50/eb/50eb9953f4f46e36b1d3bcb5d906ae416715c7f351be5e04049c2dafdfed17a6.mp4",
       "title": "day 2 wrap",
       "event": "Pro Tour London (2005)",
@@ -3423,6 +4016,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/53/52/5352932550bbd2570fdc60121bd47e1174270d2be72baae53ee5db43124f9914.mp4",
+      "title": "AntPractice",
+      "event": "Grand Prix St. Louis (2000)",
+      "segment": "Friday Practice Draft: Team Antarctica vs. Dave Williams, Bob Maher and Tim McKenna",
+      "article_ids": [
+        "eg7b5yey"
+      ],
+      "filenames": [
+        "AntPractice.mp4",
+        "AntPractice.MPG"
+      ],
+      "duration_seconds": 36,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/53/ba/53ba7f7f2a03e0c38843468f999cca1eb89a405f0c2b772d672322bc4d62d60c.mp4",
       "title": "ptaustin qf",
       "event": "Pro Tour Austin (2009)",
@@ -3502,6 +4110,21 @@
         "04_seattle_finals_wrap.mp4.zip"
       ],
       "duration_seconds": 124,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/55/7b/557b9ec4cd741cdf677fc05c1f17a15a691e86eafc55b496d37776372a608cb5.mp4",
+      "title": "Feature",
+      "event": "Pro Tour New York (1999)",
+      "segment": "Round 6: The Feature Match Area",
+      "article_ids": [
+        "0jey1qce"
+      ],
+      "filenames": [
+        "Feature.mp4",
+        "Feature.mpg"
+      ],
+      "duration_seconds": 44,
       "alternate": false
     },
     {
@@ -3623,6 +4246,22 @@
         "worlds09_sf.wmv.zip"
       ],
       "duration_seconds": 7473,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/58/b2/58b2aaced1bdbba68ba49706d9d3b07b8dc4ce7e5386ca2b9f229d8ecb8841aa.mp4",
+      "title": "BuehlerHumphery",
+      "event": "Pro Tour Washington, D.C. (1999)",
+      "segment": "Round 7: Randy Buehler vs. David Humpherys",
+      "article_ids": [
+        "k779ztvs",
+        "mtzk30dd"
+      ],
+      "filenames": [
+        "BuehlerHumphery.mp4",
+        "BuehlerHumphery.MPG"
+      ],
+      "duration_seconds": 11,
       "alternate": false
     },
     {
@@ -3815,6 +4454,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/5e/30/5e301bb1e240ccb1670f908f4c5bcdd019be0b9f6aa6e0391a1466b559f85973.mp4",
+      "title": "movie1",
+      "event": "Grand Prix Nagoya (2000)",
+      "segment": "Team Bunny Leaves the Tournament Area After Round 1",
+      "article_ids": [
+        "n7nzj6mq"
+      ],
+      "filenames": [
+        "movie1.mp4",
+        "movie1.MPG"
+      ],
+      "duration_seconds": 6,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/5e/d9/5ed96d41e0a497c5445678edc2240b0ea6997d53ac2f228ee8252cb8ea87c55f.mp4",
       "title": "ben goodman",
       "event": "Pro Tour Prague (2006)",
@@ -3830,6 +4484,21 @@
         "ben_goodman.mp4"
       ],
       "duration_seconds": 108,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/5f/2e/5f2eb380bf0c51281e0de9038ae8189e2c7312452579d9712d3237c2e2794e6a.mp4",
+      "title": "Centro Cultural Borges, the site of Grand Prix Buenos Aires",
+      "event": "Grand Prix Buenos Aires (2000)",
+      "segment": "Centro Cultural Borges, the site of Grand Prix Buenos Aires",
+      "article_ids": [
+        "x7dbd3zq"
+      ],
+      "filenames": [
+        "movie 2.mp4",
+        "movie 2.mpg"
+      ],
+      "duration_seconds": 31,
       "alternate": false
     },
     {
@@ -3947,6 +4616,23 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/63/df/63dffb065bda003678f849f9f26075cb05340525d3d89837b56461fcccfcaa83.mp4",
+      "title": "Video Intro: Kamiel Cornelissen",
+      "event": "Pro Tour Amsterdam (2004)",
+      "segment": "Top 8 introduction: Kamiel Cornelissen",
+      "article_ids": [
+        "2xk905xd",
+        "jm9248qs",
+        "xqy2ncn6"
+      ],
+      "filenames": [
+        "intro-kamiel-cornelisun.mp4"
+      ],
+      "duration_seconds": 22,
+      "alternate": false,
+      "playback_url": "https://media.ormos.uk/42/b3/42b32ab2422c841a9c5bcbbcc08881a7289eb0eb4382dad6105427c8524fb0dc.mp4"
+    },
+    {
       "url": "https://media.ormos.uk/64/64/6464a92c7acd521a77ee859d057e83dca04f662f936622f4ddb3a366dbf076c5.mp4",
       "title": "stark v nassif g1",
       "event": "Pro Tour Kobe (2004)",
@@ -4052,6 +4738,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/66/a8/66a8e9ef54ecc038af0d8508b00de4ca24bbbf8325e155c771df091ac5e640f2.mp4",
+      "title": "movie5",
+      "event": "Grand Prix Nagoya (2000)",
+      "segment": "Round 7: The Final Round on Saturday",
+      "article_ids": [
+        "n7nzj6mq"
+      ],
+      "filenames": [
+        "movie5.mp4",
+        "movie5.MPG"
+      ],
+      "duration_seconds": 61,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/67/16/6716c192a37dba742cf9220ef445dccfa4a5cda8d29cc77996fffb7fb1cc9be2.mp4",
       "title": "ptchicago99 qf",
       "event": "Pro Tour Chicago (1999)",
@@ -4099,6 +4800,36 @@
         "osyp_deck.mp4.zip"
       ],
       "duration_seconds": 277,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/68/34/68346179cf0336c55ae13f980d728f66a77a898745fab547c6957e2221c12cb9.mp4",
+      "title": "Sapporo1",
+      "event": "Grand Prix Sapporo (2000)",
+      "segment": "A Walk Through the Tournament Floor",
+      "article_ids": [
+        "ktj23xp3"
+      ],
+      "filenames": [
+        "Sapporo1.mp4",
+        "Sapporo1.mpg"
+      ],
+      "duration_seconds": 39,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/68/37/6837e46da2d47ce1a3f5792096c381198675cb956e3153586ac5afc99af18460.mp4",
+      "title": "ViewFromStage",
+      "event": "Pro Tour Chicago (1999)",
+      "segment": "View from the Stage",
+      "article_ids": [
+        "pr0wqek2"
+      ],
+      "filenames": [
+        "ViewFromStage.mp4",
+        "ViewFromStage.MPG"
+      ],
+      "duration_seconds": 36,
       "alternate": false
     },
     {
@@ -4158,6 +4889,38 @@
       ],
       "duration_seconds": 4461,
       "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/68/fc/68fc7d7893d5f4c5de9f79f77e5a029ed67a6beb59afc851d058b4862259cb83.mp4",
+      "title": "Movie5",
+      "event": "2000 European Championship",
+      "segment": "Quarterfinals: Rickard Österberg Wins Game 5 with Morphling",
+      "article_ids": [
+        "c2b0ymx0"
+      ],
+      "filenames": [
+        "Movie5.mp4",
+        "Movie5.mpg"
+      ],
+      "duration_seconds": 63,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/69/12/6912c988b89657374ceb283ce6a33e8bbb6938380fca43c39207cdda73984b4c.mp4",
+      "title": "Video Intro: Anton Jonsson",
+      "event": "Pro Tour Amsterdam (2004)",
+      "segment": "Top 8 introduction: Anton Jonsson",
+      "article_ids": [
+        "2xk905xd",
+        "jm9248qs",
+        "xqy2ncn6"
+      ],
+      "filenames": [
+        "intro-anton-jansen.mp4"
+      ],
+      "duration_seconds": 21,
+      "alternate": false,
+      "playback_url": "https://media.ormos.uk/5b/a5/5ba5860f132a28ce232ed16ba91ea032141f8b91df8626f068a6a62b70bcc138.mp4"
     },
     {
       "url": "https://media.ormos.uk/69/5d/695db1a38cb265cd4974f1d730e492a37b954d05d2f30732891e3589b717850a.mp4",
@@ -4244,6 +5007,51 @@
         "finals.zip"
       ],
       "duration_seconds": 3239,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/6b/1b/6b1b42a310cc53e9bb95132d06893831530c7f67cce4d86205fc1c724fb655af.mp4",
+      "title": "QFmorimovie",
+      "event": "2000 Asia Pacific Championship",
+      "segment": "Quarterfinals: Masaya Mori vs. Doctor Wong",
+      "article_ids": [
+        "4erx79k3"
+      ],
+      "filenames": [
+        "QFmorimovie.mp4",
+        "QFmorimovie.mpg"
+      ],
+      "duration_seconds": 22,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/6b/c6/6bc6d544e2de62fc4742e08dda77ea4e51eccb060eb8b78a86a619a1a1311f25.mp4",
+      "title": "Movie2",
+      "event": "2000 European Championship",
+      "segment": "Feature Match: Andrea Redi vs. Christian Gregorich",
+      "article_ids": [
+        "c2b0ymx0"
+      ],
+      "filenames": [
+        "Movie2.mp4",
+        "Movie2.mpg"
+      ],
+      "duration_seconds": 62,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/6b/fa/6bfacbd01e17b27fc86f8aaa1bd77ffdd338ddddc17a72d47bcc651c9c323ef2.mp4",
+      "title": "movie12",
+      "event": "Grand Prix Nagoya (2000)",
+      "segment": "Semifinals: Rochester Draft",
+      "article_ids": [
+        "n7nzj6mq"
+      ],
+      "filenames": [
+        "movie12.mp4",
+        "movie12.MPG"
+      ],
+      "duration_seconds": 44,
       "alternate": false
     },
     {
@@ -4350,6 +5158,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/6e/81/6e8158a2a057e002e76894d5de1fea0cbafdad59b1b21b7ff6ee16bfde6eb25c.mp4",
+      "title": "movie10",
+      "event": "Grand Prix Nagoya (2000)",
+      "segment": "Wachi-De? vs. Poor Shark",
+      "article_ids": [
+        "n7nzj6mq"
+      ],
+      "filenames": [
+        "movie10.mp4",
+        "movie10.MPG"
+      ],
+      "duration_seconds": 55,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/6e/d6/6ed67d84a42a58137e8ed3866fa9af8a6fa04db8d05b3ee717d20c2b16c836c8.mp4",
       "title": "semi-final-top-deck",
       "event": "Pro Tour Honolulu (2006)",
@@ -4434,6 +5257,21 @@
         "omid_nadjaphoor.wmv.zip"
       ],
       "duration_seconds": 81,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/71/b6/71b62931843233f3e4fb22814c3e66b058e6493f0cffc93e32db27f7a5f9cb5d.mp4",
+      "title": "FinalsRoom",
+      "event": "Pro Tour Washington, D.C. (1999)",
+      "segment": "The Finals Room",
+      "article_ids": [
+        "mtzk30dd"
+      ],
+      "filenames": [
+        "FinalsRoom.mp4",
+        "FinalsRoom.MPG"
+      ],
+      "duration_seconds": 36,
       "alternate": false
     },
     {
@@ -4546,6 +5384,21 @@
         "ptprague_draft.zip"
       ],
       "duration_seconds": 1937,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/73/5e/735efa29c683d81e548b89878872ce685325073be4499f042b1adae422288675.mp4",
+      "title": "Movie8",
+      "event": "2000 European Championship",
+      "segment": "Finals: Noah Boeken vs. Raphaël Lévy, Game 4",
+      "article_ids": [
+        "c2b0ymx0"
+      ],
+      "filenames": [
+        "Movie8.mp4",
+        "Movie8.mpg"
+      ],
+      "duration_seconds": 55,
       "alternate": false
     },
     {
@@ -4663,6 +5516,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/76/23/7623d9db61bde06f2f910e5b8267b612f594c8fd143797769cf1a6da09def388.mp4",
+      "title": "LongandAnt",
+      "event": "Grand Prix Pittsburgh (2000)",
+      "segment": "Antarctica and Suspicion Breed Confidence Open Their Second Sealed Pools",
+      "article_ids": [
+        "zmc73jep"
+      ],
+      "filenames": [
+        "LongandAnt.mp4",
+        "LongandAnt.mpg"
+      ],
+      "duration_seconds": 62,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/76/63/76639c4d07e2f2753711299687f3c11ac96815e1fa4231c34f77b232081a46ee.mp4",
       "title": "day 2 wrap english",
       "event": "Pro Tour Nagoya (2005)",
@@ -4712,6 +5580,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/77/34/77346957dc79e8130daea6cd2c091512667207f44fbef99d088475c3324eae1c.mp4",
+      "title": "Playermeeting",
+      "event": "U.S. Nationals (1999)",
+      "segment": "Tournament Manager Jeff Donais at the Player Meeting",
+      "article_ids": [
+        "zzyas11x"
+      ],
+      "filenames": [
+        "Playermeeting.mp4",
+        "Playermeeting.MPG"
+      ],
+      "duration_seconds": 24,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/77/8b/778b29b95f5a6fb99497e04cac00c216d8594d136495b171995f8a0790a017ae.mp4",
       "title": "ptval07 final",
       "event": "Pro Tour Valencia (2007)",
@@ -4731,6 +5614,21 @@
         "ptval07_final.zip"
       ],
       "duration_seconds": 3470,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/77/b8/77b82a72b7b32efbc102fae6975cad70f6f37d22c05a84ac70f812fd4bfeae31.mp4",
+      "title": "FinalDraft",
+      "event": "Grand Prix Pittsburgh (2000)",
+      "segment": "Finals Draft",
+      "article_ids": [
+        "zmc73jep"
+      ],
+      "filenames": [
+        "FinalDraft.mp4",
+        "FinalDraft.mpg"
+      ],
+      "duration_seconds": 58,
       "alternate": false
     },
     {
@@ -5191,6 +6089,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/81/54/81544e8f0ca7d1cbf629871af202168d5e6d886a824e0a6ded623fa3ca8ec520.mp4",
+      "title": "movie2",
+      "event": "Grand Prix Nagoya (2000)",
+      "segment": "The Signing Line for Randy Gallegos",
+      "article_ids": [
+        "n7nzj6mq"
+      ],
+      "filenames": [
+        "movie2.mp4",
+        "movie2.MPG"
+      ],
+      "duration_seconds": 18,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/81/66/816684d2ca38f05e77832b3f6d7e5ed203aaf67f18a962ec43909ee53fa66862.mp4",
       "title": "day 2 wrap",
       "event": "Pro Tour Prague (2006)",
@@ -5305,6 +6218,21 @@
         "Game3.zip"
       ],
       "duration_seconds": 449,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/83/68/8368f264383c9a01a3ec46daa7a9d4065d97d544afae27f4bd82b049d68b42da.mp4",
+      "title": "Artists",
+      "event": "Junior Super Series Championship (1999)",
+      "segment": "Artists",
+      "article_ids": [
+        "c1z3tvyg"
+      ],
+      "filenames": [
+        "Artists.mp4",
+        "Artists.MPG"
+      ],
+      "duration_seconds": 46,
       "alternate": false
     },
     {
@@ -5725,6 +6653,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/89/ce/89cef8b66a4244da1df671b9b1f2ecb93acf0ca98f1e0cf82ce75074834c2312.mp4",
+      "title": "movie3",
+      "event": "2000 Latin America Championship",
+      "segment": "Round 9: Douglas Maioli vs. Joaquin Alvarez Rivera",
+      "article_ids": [
+        "pgrfv762"
+      ],
+      "filenames": [
+        "movie3.mp4",
+        "movie3.mpg"
+      ],
+      "duration_seconds": 62,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/8a/94/8a9406d3d7f9834869ee375fb81f8757093328ca2e9b374e2a692e21b150995e.mp4",
       "title": "columbus96finals3 1",
       "event": "Pro Tour Columbus (1996)",
@@ -5740,6 +6683,21 @@
         "columbus96finals3_1.wmv.zip"
       ],
       "duration_seconds": 291,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/8a/be/8abe5c9cb72299c4c64056755e3a5383b3b7dee69278e9a02da306cdec7bca8e.mp4",
+      "title": "movie1",
+      "event": "Grand Prix Kyoto (2000)",
+      "segment": "A Stroll Through Grand Prix Kyoto",
+      "article_ids": [
+        "xf4vv4gf"
+      ],
+      "filenames": [
+        "movie1.mp4",
+        "movie1.mpg"
+      ],
+      "duration_seconds": 54,
       "alternate": false
     },
     {
@@ -5917,6 +6875,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/8e/89/8e891f1cd6617c105622ccbd40834fb3d09d9a2503bca58e0aa20c9403a2b48d.mp4",
+      "title": "potatodraften",
+      "event": "Pro Tour New York (2000)",
+      "segment": "Semifinals: Potato Nation vs. Draften und Spielen",
+      "article_ids": [
+        "rxmr5fzb"
+      ],
+      "filenames": [
+        "potatodraften.mp4",
+        "potatodraften.mpg"
+      ],
+      "duration_seconds": 34,
+      "alternate": true
+    },
+    {
       "url": "https://media.ormos.uk/8e/a0/8ea0a0c99bde4624b0c748ef8697c7a7f9b4bcb2e7501076696ce776ab90a376.mp4",
       "title": "nagoyafinalsjpn",
       "event": "Pro Tour Nagoya (2005)",
@@ -6048,6 +7021,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/91/ce/91cef19f11d57b65cd3ac00da7cbe6cbff4c28071f76388615f1fda5207ebcb5.mp4",
+      "title": "FMmen",
+      "event": "Grand Prix Pittsburgh (2000)",
+      "segment": "Chris Pikula Advises Alex Balandin on Deckbuilding",
+      "article_ids": [
+        "zmc73jep"
+      ],
+      "filenames": [
+        "FMmen.mp4",
+        "FMmen.mpg"
+      ],
+      "duration_seconds": 31,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/92/69/92698be37f5b71bb78f2da9383942ac7854dd96cb61a87fb77159a5bc71264e2.mp4",
       "title": "ptkl draft",
       "event": "Pro Tour Kuala Lumpur (2008)",
@@ -6081,6 +7069,21 @@
         "wollpert_finkel2.zip"
       ],
       "duration_seconds": 451,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/94/23/942305d02d8ba28f9b693743b3a81778e657a892e78457543b962750e8a37bec.mp4",
+      "title": "antprac",
+      "event": "Grand Prix Pittsburgh (2000)",
+      "segment": "Practice Matches During the First Two Rounds",
+      "article_ids": [
+        "zmc73jep"
+      ],
+      "filenames": [
+        "antprac.mp4",
+        "antprac.mpg"
+      ],
+      "duration_seconds": 19,
       "alternate": false
     },
     {
@@ -6154,6 +7157,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/96/15/96158b78672bd15244df51602f27e6df2089180b48c3ad5ff80d710c0938d0f8.mp4",
+      "title": "moreopening",
+      "event": "Grand Prix Dallas (2000)",
+      "segment": "Deckbuilding Continues",
+      "article_ids": [
+        "ggc8mdqy"
+      ],
+      "filenames": [
+        "moreopening.mp4",
+        "moreopening.mpg"
+      ],
+      "duration_seconds": 48,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/96/7a/967a60a24ff1bac148c7f1a8615b90e93dabb3aeb26cbf3df6af259e970df85b.mp4",
       "title": "ptcharleston sf2",
       "event": "Pro Tour Charleston (2006)",
@@ -6187,6 +7205,21 @@
         "ptkobe06_draft.wmv.zip"
       ],
       "duration_seconds": 1656,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/96/a6/96a6305fce03e9237db8551a64354566cebd92831385e738d73439b0e5f275f9.mp4",
+      "title": "movie6",
+      "event": "2000 Latin America Championship",
+      "segment": "The Magic Quiz Show with Alvaro Lopez and Mike Elliott",
+      "article_ids": [
+        "pgrfv762"
+      ],
+      "filenames": [
+        "movie6.mp4",
+        "movie6.mpg"
+      ],
+      "duration_seconds": 63,
       "alternate": false
     },
     {
@@ -6278,6 +7311,21 @@
         "player_lounge_english.wmv.zip"
       ],
       "duration_seconds": 63,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/9a/f2/9af23b1f45ee2af00b6f7c0243eca147c82fad9ed1999b54a33ce5e280f6aa7f.mp4",
+      "title": "qmark",
+      "event": "Pro Tour New York (2000)",
+      "segment": "Mark Rosewater’s Question Mark Trivia Game",
+      "article_ids": [
+        "rxmr5fzb"
+      ],
+      "filenames": [
+        "qmark.mp4",
+        "qmark.mpg"
+      ],
+      "duration_seconds": 28,
       "alternate": false
     },
     {
@@ -6491,6 +7539,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/a2/c9/a2c97eee2a3ce90e9240aa53e9a73dd2a761096774b4ee02d474a2c26d8929ef.mp4",
+      "title": "beerfactory",
+      "event": "Grand Prix Sapporo (2000)",
+      "segment": "The Sapporo Beer Factory",
+      "article_ids": [
+        "ktj23xp3"
+      ],
+      "filenames": [
+        "beerfactory.mp4",
+        "beerfactory.mpg"
+      ],
+      "duration_seconds": 35,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/a3/50/a35009c9da0c7762090a59557820eafb8599e1bccc314f3f4a19b824da00c89b.mp4",
       "title": "worlds wrap 4",
       "event": "2006 World Championships",
@@ -6536,6 +7599,36 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/a4/0b/a40bb20d7f8232cc92d448eb776db49e61cf93e9741bb934ee800f10fd7bdd48.mp4",
+      "title": "ymgvtightclub",
+      "event": "Grand Prix St. Louis (2000)",
+      "segment": "Round 3: Your Move Games vs. Tight Club",
+      "article_ids": [
+        "eg7b5yey"
+      ],
+      "filenames": [
+        "ymgvtightclub.mp4",
+        "ymgvtightclub.MPG"
+      ],
+      "duration_seconds": 20,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/a4/21/a421b2ec350423d7c012ac21c4b0514aab86742321cc50f5245c880e25c851db.mp4",
+      "title": "Movie4",
+      "event": "2000 European Championship",
+      "segment": "A Mini-Tour of the European Championship, Part 2",
+      "article_ids": [
+        "c2b0ymx0"
+      ],
+      "filenames": [
+        "Movie4.mp4",
+        "Movie4.mpg"
+      ],
+      "duration_seconds": 48,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/a5/68/a5686ff14fd2f3c0e226a0fbb6c0f4cabfca61ca6dcbc33f9586255f2c29b1ce.mp4",
       "title": "hall of fame reacts",
       "event": "Pro Tour London (2005)",
@@ -6550,6 +7643,21 @@
         "hall_of_fame_reacts.wmv.zip"
       ],
       "duration_seconds": 172,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/a5/cd/a5cdb5bb0dd33a1ee9f1ec148a58e43acb4ecc1c475d04d713fcc369b2c890e8.mp4",
+      "title": "Movie7",
+      "event": "2000 European Championship",
+      "segment": "Finals: Brian Hacker and Randy Buehler Commentate on Game 3",
+      "article_ids": [
+        "c2b0ymx0"
+      ],
+      "filenames": [
+        "Movie7.mp4",
+        "Movie7.mpg"
+      ],
+      "duration_seconds": 63,
       "alternate": false
     },
     {
@@ -6787,6 +7895,21 @@
         "worlds08_teamsf.wmv.zip"
       ],
       "duration_seconds": 4699,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/ab/83/ab83f05cdcd383ec70f26e89fc52d41f54af459b44d827cc8cd47107e0eba636.mp4",
+      "title": "Finals Stage Video Clip",
+      "event": "1999 World Championships",
+      "segment": "Finals stage video",
+      "article_ids": [
+        "wx5h67vw"
+      ],
+      "filenames": [
+        "StageVideo.mp4",
+        "StageVideo.mpg"
+      ],
+      "duration_seconds": 51,
       "alternate": false
     },
     {
@@ -7096,6 +8219,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/b1/e5/b1e5c31ae0a17bfde48560e1de17f5d9054eb97c7fee2331572c31ace508ff5e.mp4",
+      "title": "MVC-262V",
+      "event": "2000 World Championships",
+      "segment": "The Feature Match Area",
+      "article_ids": [
+        "zb4bt1gn"
+      ],
+      "filenames": [
+        "MVC-262V.mp4",
+        "MVC-262V.mpg"
+      ],
+      "duration_seconds": 5,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/b2/62/b262791e2c20ebeee95acd93705fd2d44c9043a5e637f482118854c09883eb8b.mp4",
       "title": "PTBar01 Budde - Comer, Finals 4 WM9 256Kbps",
       "event": "Pro Tour Barcelona (2001)",
@@ -7109,6 +8247,36 @@
         "PTBar01BuddeComer_Finals4_WM9_256Kbps.wmv.zip"
       ],
       "duration_seconds": 420,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/b3/0d/b30d4c642bca108255ac6672cfc93b016d97eb5723002024d97ec9e6a0573c9d.mp4",
+      "title": "Draft5",
+      "event": "Pro Tour Los Angeles (2000)",
+      "segment": "Finals Draft",
+      "article_ids": [
+        "stvewbm2"
+      ],
+      "filenames": [
+        "Draft5.mp4",
+        "Draft5.MPG"
+      ],
+      "duration_seconds": 36,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/b3/18/b318fc73f9045bc242e11e89eab150e08e15dc37c5e20ae3c252a695be4cea76.mp4",
+      "title": "JSSSFMovie",
+      "event": "Super Series Championship (2000)",
+      "segment": "Super Series Semifinals",
+      "article_ids": [
+        "fq0zdz0c"
+      ],
+      "filenames": [
+        "JSSSFMovie.mp4",
+        "JSSSFMovie.MPG"
+      ],
+      "duration_seconds": 21,
       "alternate": false
     },
     {
@@ -7224,6 +8392,36 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/b6/0c/b60cdf350205eda9b234d9930f4817e99daf4fb477435cb187e9de643ff257ae.mp4",
+      "title": "deckopening",
+      "event": "Grand Prix Dallas (2000)",
+      "segment": "Deckbuilding Begins",
+      "article_ids": [
+        "ggc8mdqy"
+      ],
+      "filenames": [
+        "deckopening.mp4",
+        "deckopening.mpg"
+      ],
+      "duration_seconds": 15,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/b6/12/b6123d44c3584d2af2ff9f5c6d60730b55b7399a873c64a60d783955fd59fd4b.mp4",
+      "title": "ControlRoom",
+      "event": "Pro Tour New York (1999)",
+      "segment": "Inside the Video Control Room",
+      "article_ids": [
+        "k016sjmk"
+      ],
+      "filenames": [
+        "ControlRoom.mp4",
+        "ControlRoom.mpg"
+      ],
+      "duration_seconds": 62,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/b6/44/b6445fd92240cbfa5951bef0dbf19737beceedcbeba489b2fc152c4acc5664bd.mp4",
       "title": "day 2 wrap",
       "event": "Pro Tour Los Angeles (2005)",
@@ -7238,6 +8436,21 @@
         "day_2_wrap.wmv.zip"
       ],
       "duration_seconds": 273,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/b6/6d/b66dc92bc44d0bcbb47a51bf5c3ca75e0af04679dec631f10d610efbfc1fe33b.mp4",
+      "title": "ChaosOrb",
+      "event": "Junior Super Series Championship (1999)",
+      "segment": "Chaos Orb",
+      "article_ids": [
+        "c1z3tvyg"
+      ],
+      "filenames": [
+        "ChaosOrb.mp4",
+        "ChaosOrb.MPG"
+      ],
+      "duration_seconds": 5,
       "alternate": false
     },
     {
@@ -7282,6 +8495,23 @@
       ],
       "duration_seconds": 137,
       "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/b8/9b/b89b89c9a31295e9cd8f4f332e5e01fe9181016f609bc5a36771aac79b5ea1f2.mp4",
+      "title": "Video Intro: Aeo Paquette",
+      "event": "Pro Tour Amsterdam (2004)",
+      "segment": "Top 8 introduction: Aeo Paquette",
+      "article_ids": [
+        "2xk905xd",
+        "jm9248qs",
+        "xqy2ncn6"
+      ],
+      "filenames": [
+        "intro-aeo-paquette.mp4"
+      ],
+      "duration_seconds": 24,
+      "alternate": false,
+      "playback_url": "https://media.ormos.uk/8d/4d/8d4dfd0887804ffa72a0ce08e591458de96f0cd5e70e867ec32d46980cad8915.mp4"
     },
     {
       "url": "https://media.ormos.uk/b8/e1/b8e15851fc754b0d0ca5d638ff16c24cc5c53c3b3b7db1dc7875c842356b17d4.mp4",
@@ -7449,6 +8679,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/bb/48/bb4804d8b0046c9ef8834c6c35c4cfaa5a84c815315651cfeb9eb92beb954a47.mp4",
+      "title": "movie2",
+      "event": "Grand Prix Kyoto (2000)",
+      "segment": "Round 6: Ryan Fuller Begins His Feature Match",
+      "article_ids": [
+        "xf4vv4gf"
+      ],
+      "filenames": [
+        "movie2.mp4",
+        "movie2.mpg"
+      ],
+      "duration_seconds": 61,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/bb/4e/bb4ed1efabf00c538c79fd8102a1cba998947574f0fc31f0b0a574d251680460.mp4",
       "title": "PTDC99 Semifinals Team Draft 2-2 WM9 256Kbps",
       "event": "Pro Tour Washington, D.C. (1999)",
@@ -7483,6 +8728,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/bc/22/bc22130edb6c510fcbeebc45286a61489cd8a78181340afc37a5f8d9e2ba2775.mp4",
+      "title": "Movie1",
+      "event": "2000 European Championship",
+      "segment": "The Eiffel Tower and Surrounding Area",
+      "article_ids": [
+        "c2b0ymx0"
+      ],
+      "filenames": [
+        "Movie1.mp4",
+        "Movie1.mpg"
+      ],
+      "duration_seconds": 58,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/bc/97/bc9723fe71cab50f7449c0a04075b87424d922cc0f728d43a728fed832a2c8f0.mp4",
       "title": "momentary blink",
       "event": "Pro Tour Kobe (2006)",
@@ -7497,6 +8757,21 @@
         "momentary_blink.mp4.zip"
       ],
       "duration_seconds": 322,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/bc/f7/bcf7b35c6a24e727e1255c65d36ec956a82559093004f15857de0f5ecfad30f1.mp4",
+      "title": "auction",
+      "event": "2000 Magic Invitational",
+      "segment": "The End of the Bidding for Tommi Hovi’s Deck",
+      "article_ids": [
+        "rjsr8yry"
+      ],
+      "filenames": [
+        "auction.mp4",
+        "auction.mpg"
+      ],
+      "duration_seconds": 18,
       "alternate": false
     },
     {
@@ -7520,6 +8795,23 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/be/46/be46c8b57f1e58f1c8b7f275335cd5a2313a25af4420374e5f8e4068671f0aa4.mp4",
+      "title": "Video Intro: Michael Turian",
+      "event": "Pro Tour Amsterdam (2004)",
+      "segment": "Top 8 introduction: Michael Turian",
+      "article_ids": [
+        "2xk905xd",
+        "jm9248qs",
+        "xqy2ncn6"
+      ],
+      "filenames": [
+        "intro-mike-turian.mp4"
+      ],
+      "duration_seconds": 33,
+      "alternate": false,
+      "playback_url": "https://media.ormos.uk/48/07/48078ec47d52af9181aea73d678d6507e9c3cccfa43ad5344c1bfa0f7f91a936.mp4"
+    },
+    {
       "url": "https://media.ormos.uk/be/48/be486b45aee8cc1a754224a93ce7d6c2ba76dde46120c9f3ee691d9164bddc53.mp4",
       "title": "ptval07 pregame",
       "event": "Pro Tour Valencia (2007)",
@@ -7539,6 +8831,36 @@
         "ptval07_pregame.zip"
       ],
       "duration_seconds": 1442,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/be/a5/bea5a15ddf37625bfc7adc482f64aa38f037305b6c8714aa69e18695265e5025.mp4",
+      "title": "Signed Worlds Playmat",
+      "event": "1999 World Championships",
+      "segment": "Signed Worlds playmat",
+      "article_ids": [
+        "wx5h67vw"
+      ],
+      "filenames": [
+        "Playmat.mp4",
+        "Playmat.mpg"
+      ],
+      "duration_seconds": 34,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/bf/04/bf0496f0c60360ecbf405bc12e9647c2fa93caeed3517ad4f7ce886e780ff1be.mp4",
+      "title": "Wheel of Games",
+      "event": "Junior Super Series Championship (1999)",
+      "segment": "Spinning the Wheel of Games",
+      "article_ids": [
+        "c1z3tvyg"
+      ],
+      "filenames": [
+        "WheelOGames.mp4",
+        "WheelOGames.MPG"
+      ],
+      "duration_seconds": 60,
       "alternate": false
     },
     {
@@ -7583,6 +8905,21 @@
         "wiegersma_v_nassif g4.mp4.zip"
       ],
       "duration_seconds": 643,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/bf/a3/bfa33541c369f29966bf2ed2467af52cfa7ee558eb1b0fdcaaea868f61805ec0.mp4",
+      "title": "movie3",
+      "event": "Grand Prix Nagoya (2000)",
+      "segment": "A View from the Grand Prix Stage",
+      "article_ids": [
+        "n7nzj6mq"
+      ],
+      "filenames": [
+        "movie3.mp4",
+        "movie3.MPG"
+      ],
+      "duration_seconds": 15,
       "alternate": false
     },
     {
@@ -7786,6 +9123,66 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/c4/ae/c4aed02dbf067eeda1f9b6c89f956acfc21fdc4dba427bcc1375227ab26c4e0c.mp4",
+      "title": "OMGsad",
+      "event": "Grand Prix St. Louis (2000)",
+      "segment": "Mike Bernat Turns the Tables on Mike Bregoli with Highway Robber",
+      "article_ids": [
+        "eg7b5yey"
+      ],
+      "filenames": [
+        "OMGsad.mp4",
+        "OMGsad.MPG"
+      ],
+      "duration_seconds": 49,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/c4/f2/c4f2920bc95c28533499a8b07a1d68fd1380a10622ce1121fbb631978e0d93d3.mp4",
+      "title": "MVC-266V",
+      "event": "2000 World Championships",
+      "segment": "Head Judge Cyril Grillon Presides over Raphaël Lévy vs. Yann Hamon",
+      "article_ids": [
+        "zb4bt1gn"
+      ],
+      "filenames": [
+        "MVC-266V.mp4",
+        "MVC-266V.mpg"
+      ],
+      "duration_seconds": 24,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/c5/77/c5778b18dfe5f6072081f8bb813a0c010b5eec388e5cedaeb947679df9713d55.mp4",
+      "title": "Godzilla in action",
+      "event": "Grand Prix Nagoya (2000)",
+      "segment": "Team Godzilla in action",
+      "article_ids": [
+        "8dkh7czm"
+      ],
+      "filenames": [
+        "godzillamovie.mp4",
+        "godzillamovie.MPG"
+      ],
+      "duration_seconds": 63,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/c6/94/c69429a2816df69528f61bcec0e8c4077d261dd0eae4c2f3fda9449735704098.mp4",
+      "title": "exec movie9",
+      "event": "Grand Prix Nagoya (2000)",
+      "segment": "Round 9: Executioners vs. Team Unluckys",
+      "article_ids": [
+        "0e9vazcy"
+      ],
+      "filenames": [
+        "exec_movie9.mp4",
+        "exec_movie9.MPG"
+      ],
+      "duration_seconds": 63,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/c7/09/c709661ad951055e02ef1b9f197b5aa89b9e51ca674142ea33c12dba10e25f0d.mp4",
       "title": "frank karstan",
       "event": "Pro Tour Prague (2006)",
@@ -7801,6 +9198,21 @@
         "frank_karstan.mp4"
       ],
       "duration_seconds": 185,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/c7/b2/c7b2616512b5fde670f2caca6ee3d5aba028b207c20d71b2baf5ea692a135e96.mp4",
+      "title": "FinalDraft",
+      "event": "Pro Tour Washington, D.C. (1999)",
+      "segment": "Final Draft",
+      "article_ids": [
+        "mtzk30dd"
+      ],
+      "filenames": [
+        "FinalDraft.mp4",
+        "FinalDraft.MPG"
+      ],
+      "duration_seconds": 55,
       "alternate": false
     },
     {
@@ -8073,6 +9485,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/cd/29/cd294f153eaf007be1646e76ffc09a4852637e6054220716a494f76f96d518ce.mp4",
+      "title": "Broadcast",
+      "event": "2000 World Championships",
+      "segment": "Live Internet Broadcast of the Team Finals",
+      "article_ids": [
+        "zb4bt1gn"
+      ],
+      "filenames": [
+        "Broadcast.mp4",
+        "Broadcast.mpg"
+      ],
+      "duration_seconds": 37,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/cd/57/cd579ff0e6dbcc067a7c73a352aeec57efa5c982e721818f8e51efafecd52e5a.mp4",
       "title": "phillyfinals",
       "event": "Pro Tour Philadelphia (2005)",
@@ -8224,6 +9651,21 @@
         "olivier_ruel.wmv.zip"
       ],
       "duration_seconds": 177,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/d1/59/d15928b84fce25ea633140417051bc8bed8d6584354481f7050dc90165d5cf18.mp4",
+      "title": "Opening Ceremony Video Clips: Part 1",
+      "event": "1999 World Championships",
+      "segment": "Opening ceremony banter",
+      "article_ids": [
+        "wx5h67vw"
+      ],
+      "filenames": [
+        "Banter.mp4",
+        "Banter.mpg"
+      ],
+      "duration_seconds": 20,
       "alternate": false
     },
     {
@@ -8424,6 +9866,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/d6/bf/d6bf352ed7b79f170adebd10041c903be71b0e8c3eb2c75e389b3a63fdede580.mp4",
+      "title": "DraftMovie",
+      "event": "U.S. Nationals (2000)",
+      "segment": "The First Draft",
+      "article_ids": [
+        "s700vkk1"
+      ],
+      "filenames": [
+        "DraftMovie.mp4",
+        "DraftMovie.MPG"
+      ],
+      "duration_seconds": 27,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/d6/c6/d6c6f7ee99ac665a178ee14c4e88e56e54939983db7bf040cbe48b31c021237c.mp4",
       "title": "day 3 wrap",
       "event": "Pro Tour Los Angeles (2005)",
@@ -8438,6 +9895,21 @@
         "day_3_wrap.wmv.zip"
       ],
       "duration_seconds": 340,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/d6/f5/d6f557fb788aecb306ec7fea1247d16a5486c3e20aa0fc84b5d759297217176c.mp4",
+      "title": "godzilla movie9",
+      "event": "Grand Prix Nagoya (2000)",
+      "segment": "Round 9: Godzilla vs. Team Nagoyan",
+      "article_ids": [
+        "af80tabc"
+      ],
+      "filenames": [
+        "godzilla_movie9.mp4",
+        "godzilla_movie9.MPG"
+      ],
+      "duration_seconds": 63,
       "alternate": false
     },
     {
@@ -8563,6 +10035,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/d9/72/d97268432602ad5197ae231649c29f0e4d8924352904b2a42018f21a04df03d2.mp4",
+      "title": "finals",
+      "event": "2000 Magic Invitational",
+      "segment": "Finals: Jon Finkel vs. Ben Rubin",
+      "article_ids": [
+        "rjsr8yry"
+      ],
+      "filenames": [
+        "finals.mp4",
+        "finals.mpg"
+      ],
+      "duration_seconds": 63,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/d9/bd/d9bd5fe2243b93f1c90a4a0a97a79071c2a4503830445bd614f989775e90981e.mp4",
       "title": "FINAL2",
       "event": "Pro Tour Seattle (2004)",
@@ -8640,6 +10127,24 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/da/f5/daf513247b96293dc6922566c158bb998480242003da26d518f2ec2296f8fcc8.mp4",
+      "title": "Video Wrap-up: PT Amsterdam Final",
+      "event": "Pro Tour Amsterdam (2004)",
+      "segment": "Final highlights: Nicolai Herzog vs. Osamu Fujita",
+      "article_ids": [
+        "2xk905xd",
+        "62t63q3t",
+        "jm9248qs",
+        "xqy2ncn6"
+      ],
+      "filenames": [
+        "final-edit.mp4"
+      ],
+      "duration_seconds": 133,
+      "alternate": false,
+      "playback_url": "https://media.ormos.uk/5d/80/5d802804e171ee9dadef056c678417fce14da8601d33aaffa2a41d4afd456e6c.mp4"
+    },
+    {
       "url": "https://media.ormos.uk/db/23/db23465651d6db783eca6767f8a3e020153a7ace7fdae53bdb0dc1b0e9f36720.mp4",
       "title": "tourn cntr 11",
       "event": "Pro Tour Geneva (2007)",
@@ -8670,6 +10175,21 @@
         "raphael_levy.mp4.zip"
       ],
       "duration_seconds": 136,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/db/39/db39e96921636867b159516c430bbb599d224b6d2ab325ac7ddfd033d6ee47a0.mp4",
+      "title": "MVC-263V",
+      "event": "2000 World Championships",
+      "segment": "Mike Long and Tom Guevin Square Off",
+      "article_ids": [
+        "zb4bt1gn"
+      ],
+      "filenames": [
+        "MVC-263V.mp4",
+        "MVC-263V.mpg"
+      ],
+      "duration_seconds": 11,
       "alternate": false
     },
     {
@@ -8757,6 +10277,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/dd/42/dd4255678f99301eeb0a7e138636d6f28ab7a7dbf3795ea381e4089b14c07837.mp4",
+      "title": "Movie6",
+      "event": "2000 European Championship",
+      "segment": "Finals: Noah Boeken vs. Raphaël Lévy, Game 2",
+      "article_ids": [
+        "c2b0ymx0"
+      ],
+      "filenames": [
+        "Movie6.mp4",
+        "Movie6.mpg"
+      ],
+      "duration_seconds": 63,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/dd/86/dd86ca831d218dd1cafd2524b1fc34f0846da4d0a8dd5d6dd13fcfa83f3d11bf.mp4",
       "title": "stark v nassif g5",
       "event": "Pro Tour Kobe (2004)",
@@ -8798,6 +10333,21 @@
         "teamfinals1.zip"
       ],
       "duration_seconds": 2147,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/de/ad/dead46f08500c6c5c441daa11552f9be71854d47483bc18b245a0e29829e1c43.mp4",
+      "title": "YMGAntpack1",
+      "event": "Grand Prix St. Louis (2000)",
+      "segment": "Semifinals: Your Move Games vs. Antarctica, First Pack",
+      "article_ids": [
+        "eg7b5yey"
+      ],
+      "filenames": [
+        "YMGAntpack1.mp4",
+        "YMGAntpack1.MPG"
+      ],
+      "duration_seconds": 50,
       "alternate": false
     },
     {
@@ -9070,6 +10620,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/e4/27/e427536754b19b668a8c41372be1e9f91762508c296c9b829bd5e9ca74ad6889.mp4",
+      "title": "Opening Ceremony Video Clips: Part 4",
+      "event": "1999 World Championships",
+      "segment": "Taiko drum performance",
+      "article_ids": [
+        "wx5h67vw"
+      ],
+      "filenames": [
+        "TaikoDrums.mp4",
+        "TaikoDrums.mpg"
+      ],
+      "duration_seconds": 17,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/e4/47/e447974a917a8d28ccdb59c144cafc48c1f0e517677cb577cb6cdf7804fe0c0f.mp4",
       "title": "card types 3 japan",
       "event": "Pro Tour Columbus (2004)",
@@ -9088,6 +10653,21 @@
         "card_types_3_japan.zip"
       ],
       "duration_seconds": 187,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/e4/ac/e4ace636baef16e06301a4c0d77a8fb8239471c32d152db6a61b6ab801e81477.mp4",
+      "title": "Opening Ceremony Video Clips: Part 5",
+      "event": "1999 World Championships",
+      "segment": "Taiko drum rehearsal on stage",
+      "article_ids": [
+        "wx5h67vw"
+      ],
+      "filenames": [
+        "TaikoRehearsal2.mp4",
+        "TaikoRehearsal2.mpg"
+      ],
+      "duration_seconds": 14,
       "alternate": false
     },
     {
@@ -9158,6 +10738,21 @@
         "quarterfinals2.zip"
       ],
       "duration_seconds": 2726,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/e5/79/e5795d4574ca56aa89c2f44d7f40fdcc8f7e416cc9572b6b6c7c554377be713b.mp4",
+      "title": "Draft2",
+      "event": "Pro Tour Los Angeles (2000)",
+      "segment": "Second Draft",
+      "article_ids": [
+        "stvewbm2"
+      ],
+      "filenames": [
+        "Draft2.mp4",
+        "Draft2.MPG"
+      ],
+      "duration_seconds": 63,
       "alternate": false
     },
     {
@@ -9310,6 +10905,23 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/e8/49/e849d5ccda746ceb705fa5fd308a329826d24c95483e0bb50732857dd4cfc262.mp4",
+      "title": "Video Intro: Nicolai Herzog",
+      "event": "Pro Tour Amsterdam (2004)",
+      "segment": "Top 8 introduction: Nicolai Herzog",
+      "article_ids": [
+        "2xk905xd",
+        "jm9248qs",
+        "xqy2ncn6"
+      ],
+      "filenames": [
+        "intro-nicholia-herzog.mp4"
+      ],
+      "duration_seconds": 19,
+      "alternate": false,
+      "playback_url": "https://media.ormos.uk/f6/07/f607fedbf1914a631b6968ae0bece5c2e45b80efb8467be43f872ed4595b8a89.mp4"
+    },
+    {
       "url": "https://media.ormos.uk/e8/4a/e84a3bb01f5bca17728bdbe8de85c2f1e8e1285439806f4c9277dd45c5d20a00.mp4",
       "title": "poy 4",
       "event": "Pro Tour Paris (2011)",
@@ -9408,6 +11020,36 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/ea/b4/eab41e6958262a620c8682c38ed89921897866ae79cf6d9579050303311a3dc7.mp4",
+      "title": "OpenCer4",
+      "event": "2000 Asia Pacific Championship",
+      "segment": "Opening Ceremonies, Part 4",
+      "article_ids": [
+        "4erx79k3"
+      ],
+      "filenames": [
+        "OpenCer4.mp4",
+        "OpenCer4.mpg"
+      ],
+      "duration_seconds": 62,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/ea/f1/eaf16c71818400e2eee904d5ebd1b667b1483ad937d75fb081c5de1702c46588.mp4",
+      "title": "MVC-265V",
+      "event": "2000 World Championships",
+      "segment": "Mark Rosewater and Randy Buehler Help Resolve a Timing Dispute",
+      "article_ids": [
+        "zb4bt1gn"
+      ],
+      "filenames": [
+        "MVC-265V.mp4",
+        "MVC-265V.mpg"
+      ],
+      "duration_seconds": 21,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/eb/0d/eb0d53d060464fa476f324f5fdbb0fa6fdcc79b2fa1e921bab78bda1c27d5af3.mp4",
       "title": "day4-wrap up",
       "event": "2004 World Championships",
@@ -9430,6 +11072,21 @@
         "day4-wrap up.zip"
       ],
       "duration_seconds": 168,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/eb/83/eb8379158783285a61726e9b32d512988eddff635d4f2bf36e2c6a5cdd0e55a8.mp4",
+      "title": "Commentary",
+      "event": "Pro Tour New York (1999)",
+      "segment": "Finals Viewing Area",
+      "article_ids": [
+        "k016sjmk"
+      ],
+      "filenames": [
+        "Commentary.mp4",
+        "Commentary.mpg"
+      ],
+      "duration_seconds": 63,
       "alternate": false
     },
     {
@@ -9593,6 +11250,21 @@
         "paris2011semisfull.mp4"
       ],
       "duration_seconds": 8144,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/ee/64/ee64604823cdb2b4714fe939dbc8dd6b4d2b88138ce50cb40a4a0e9892988c4e.mp4",
+      "title": "toughrd2",
+      "event": "Grand Prix St. Louis (2000)",
+      "segment": "Round 2: Gary Wise vs. Trey van Cleave",
+      "article_ids": [
+        "eg7b5yey"
+      ],
+      "filenames": [
+        "toughrd2.mp4",
+        "toughrd2.MPG"
+      ],
+      "duration_seconds": 39,
       "alternate": false
     },
     {
@@ -9826,6 +11498,36 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/f5/c1/f5c10a4fb64fc23e52d2d98e8eec001f2d501c3e9500fd8538262b9945e0b5e0.mp4",
+      "title": "First Draft Video Clip",
+      "event": "1999 World Championships",
+      "segment": "At the draft table",
+      "article_ids": [
+        "wx5h67vw"
+      ],
+      "filenames": [
+        "DraftTable.mp4",
+        "DraftTable.mpg"
+      ],
+      "duration_seconds": 21,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/f6/45/f6456d5ddfb0ac3b0c9e5333ebc8ed114d090538e772547e852a9d67353d011a.mp4",
+      "title": "ronspears1",
+      "event": "Grand Prix Manila (1999)",
+      "segment": "Ron Spears",
+      "article_ids": [
+        "v0c08ha6"
+      ],
+      "filenames": [
+        "ronspears1.mp4",
+        "ronspears1.MPG"
+      ],
+      "duration_seconds": 32,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/f6/7f/f67f96e63c5a719314aa728499d4c50357bd64336d375a9d6cb0e2ddeaf448c2.mp4",
       "title": "tourn cntr 15",
       "event": "Pro Tour Geneva (2007)",
@@ -9854,6 +11556,21 @@
         "PTVenice03_Kastle_Berkowitz_Quarterfinals2_WM9_256Kbps.wmv.zip"
       ],
       "duration_seconds": 606,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/f7/12/f71268318dd5bd9f4afe88699c31c8e619ce2f191d0024fe27b5d1310a3e16e5.mp4",
+      "title": "JFrunsshow",
+      "event": "Grand Prix St. Louis (2000)",
+      "segment": "Jon Finkel Runs the Show on Team Antarctica",
+      "article_ids": [
+        "eg7b5yey"
+      ],
+      "filenames": [
+        "JFrunsshow.mp4",
+        "JFrunsshow.MPG"
+      ],
+      "duration_seconds": 60,
       "alternate": false
     },
     {
@@ -10049,6 +11766,21 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/fb/f9/fbf917cbb539928f12ecf891ae0d84155b6cea93c8c7900f399829932d735d03.mp4",
+      "title": "FMparadox",
+      "event": "Grand Prix Pittsburgh (2000)",
+      "segment": "Team Paradox Recalls a Pack with Seal of Doom, Ancient Hydra and Predator, Flagship",
+      "article_ids": [
+        "zmc73jep"
+      ],
+      "filenames": [
+        "FMparadox.mp4",
+        "FMparadox.mpg"
+      ],
+      "duration_seconds": 32,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/fc/61/fc611b89de6e97804dd3b79df677b537f36b30b1590779fec2bb633ac929e911.mp4",
       "title": "d2-leaders",
       "event": "2004 World Championships",
@@ -10108,6 +11840,36 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/fc/c6/fcc6a1fc99091de84de2dc7f9f0e219d0db3fed457d4b77c0468e10c708daf7d.mp4",
+      "title": "movie5",
+      "event": "2000 Latin America Championship",
+      "segment": "Live Interviews on Chilean Television",
+      "article_ids": [
+        "pgrfv762"
+      ],
+      "filenames": [
+        "movie5.mp4",
+        "movie5.mpg"
+      ],
+      "duration_seconds": 55,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/fd/f5/fdf5195ecac703b8d4ca0b19168f58567dc12e4f5f953ac45cc33252080de229.mp4",
+      "title": "Chrisintro",
+      "event": "Australian Nationals (2000)",
+      "segment": "Welcome to Nationals",
+      "article_ids": [
+        "zasz38j6"
+      ],
+      "filenames": [
+        "Chrisintro.mp4",
+        "Chrisintro.MPG"
+      ],
+      "duration_seconds": 38,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/fe/74/fe7400542933dfaba9bbaf11e7d1e61591cb7ea721a668d509ddfd646e3056d5.mp4",
       "title": "04 worlds open ceremony",
       "event": "2004 World Championships",
@@ -10141,6 +11903,21 @@
         "seg6-magic_online.zip"
       ],
       "duration_seconds": 30,
+      "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/fe/81/fe81f2823e08f2064a6cfaf1b5d2737fb4a6d8c92e72f9bbc5c4df3aa4ace066.mp4",
+      "title": "finkelwins",
+      "event": "Grand Prix St. Louis (2000)",
+      "segment": "Jon Finkel Wins on the Last Extra Turn",
+      "article_ids": [
+        "eg7b5yey"
+      ],
+      "filenames": [
+        "finkelwins.mp4",
+        "finkelwins.MPG"
+      ],
+      "duration_seconds": 43,
       "alternate": false
     },
     {

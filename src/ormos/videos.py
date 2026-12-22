@@ -22,6 +22,14 @@ if TYPE_CHECKING:
 
 VIDEO_SCRIPT = "videos.js"
 TRANSCRIPT_ROUTE = "/video-transcripts"
+_CAPTION_LANGUAGES = {
+    "en": "English",
+    "es": "Español",
+    "hu": "Magyar",
+    "ja": "日本語",
+    "nl": "Nederlands",
+    "yue": "廣東話",
+}
 _VIDEO_URL = re.compile(
     rf"{re.escape(MEDIA_ORIGIN)}/([0-9a-f]{{2}})/([0-9a-f]{{2}})/\1\2[0-9a-f]{{60}}\.mp4\Z"
 )
@@ -62,6 +70,7 @@ class Video:
     alternate: bool
     event: str = ""
     segment: str = ""
+    playback_url: str = ""
 
     @property
     def segment_title(self) -> str:
@@ -102,6 +111,9 @@ class Video:
         url, title = row["url"], row["title"]
         if not isinstance(url, str) or not _VIDEO_URL.fullmatch(url):
             raise ValueError(f"Invalid video URL: {url!r}")
+        playback_url = row.get("playback_url", url)
+        if not isinstance(playback_url, str) or not _VIDEO_URL.fullmatch(playback_url):
+            raise ValueError(f"Invalid video playback URL: {playback_url!r}")
         if not isinstance(title, str) or not title.strip():
             raise ValueError(f"Missing video title: {url}")
         duration = row["duration_seconds"]
@@ -131,6 +143,7 @@ class Video:
             alternate,
             event.strip(),
             segment.strip(),
+            playback_url,
         )
 
 
@@ -152,18 +165,21 @@ class VideoTranscript:
         """Read a catalog entry and match each transcript file to its checksum."""
         locale = row["locale"]
         duration = row["audio_duration_seconds"]
+        status = row["status"]
+        without_text = status in ("no_speech", "unavailable")
+        if locale is None and without_text:
+            locale = ""
+        elif not isinstance(locale, str) or not _LOCALE.fullmatch(locale):
+            raise ValueError(f"Invalid transcript metadata for {url}")
         if (
-            not isinstance(locale, str)
-            or not _LOCALE.fullmatch(locale)
-            or type(duration) not in (int, float)
+            type(duration) not in (int, float)
             or not isfinite(duration)
             or duration <= 0
         ):
             raise ValueError(f"Invalid transcript metadata for {url}")
 
         text_hash, captions_hash = row["text_sha256"], row["vtt_sha256"]
-        status = row["status"]
-        if status == "no_speech" and text_hash is None and captions_hash is None:
+        if without_text and text_hash is None and captions_hash is None:
             return cls(locale, duration, "")
         if status != "transcribed":
             raise ValueError(f"Invalid transcript status for {url}")
@@ -238,6 +254,14 @@ class VideoLibrary:
 
     videos: tuple[Video, ...]
     transcripts: dict[str, VideoTranscript]
+
+    def article_links(self) -> dict[str, dict[str, str]]:
+        """Link each article to the videos that list it as coverage."""
+        links: dict[str, dict[str, str]] = {}
+        for video in self.videos:
+            for identifier in video.article_ids:
+                links.setdefault(identifier, {})[video.url] = video.path
+        return links
 
     @classmethod
     def read(cls, data: Path) -> VideoLibrary:
@@ -322,7 +346,7 @@ class VideoLibrary:
                 audio_end = duration_label(round(transcript.audio_duration_seconds))
             if transcript.captions_key and transcript.text_key:
                 captions_path = f"{TRANSCRIPT_ROUTE}/{transcript.captions_key}"
-                captions_language = {"en": "English", "nl": "Nederlands"}.get(
+                captions_language = _CAPTION_LANGUAGES.get(
                     transcript.locale.split("-")[0], transcript.locale
                 )
                 transcript.write_sidecars(site.output / TRANSCRIPT_ROUTE.lstrip("/"))
