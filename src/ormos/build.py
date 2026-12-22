@@ -4,7 +4,7 @@ import argparse
 import gzip
 import logging
 import os
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from itertools import chain
 from multiprocessing import get_context
 from pathlib import Path
@@ -176,7 +176,7 @@ class ArchiveBuilder:
                 site,
                 files,
                 flash.references() if flash.items else None,
-                media_links,
+                replace(media_links, video_pages=library.article_links()),
                 card_links,
                 sealed_decks.by_article(),
             )

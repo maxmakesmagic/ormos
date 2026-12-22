@@ -26,7 +26,15 @@ sources:
   captured_at: '2022-10-25 01:36:57+00'
   capture_id: 1430
   wayback_url: https://web.archive.org/web/20221025013657id_/https://magic.wizards.com/en/events/coverage/1999-magic-gathering-world-championships
-source_selection: The catalog's primary source rendered.
+- document_id: wx5h67vw
+  url: http://www.wizards.com/sideboard/article.asp?x=WORLDS99/welcome
+  page_key: www.wizards.com/sideboard/article.asp?x=WORLDS99/welcome
+  lang: en
+  template: classic_asp
+  captured_at: '2001-04-10 00:57:59+00'
+  capture_id: 4298240
+  wayback_url: https://web.archive.org/web/20010410005759id_/http://www.wizards.com/sideboard/article.asp?x=WORLDS99/welcome
+source_selection: The Sideboard capture supplies the missing video links.
 archive_source:
   document_id: wx5h67vw
   capture_id: 1430
@@ -86,16 +94,19 @@ After the 3 days and 18 rounds of grueling competition, the Top 8 will playoff i
 ## MULTIMEDIA
 
 *   [Finals and Award Ceremony Pictures](/en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsfinals-and-award-ceremony-pictures)
+*   [Finals Stage Video Clip](https://web.archive.org/web/20010410005759/http://www.wizards.com/sideboard/worlds99/StageVideo.mpg)
 *   [Team Finals Pictures](https://web.archive.org/web/20221025013657/https://magic.wizards.com/en/articles/archive/event-coverage/1999-magic-gathering-world-championshipsteam-finals-pictures-2015-11)
 *   [Semifinals Pictures](https://web.archive.org/web/20221025013657/https://magic.wizards.com/en/articles/archive/event-coverage/1999-magic-gathering-world-championshipspictures-semifinals-2015-11)
 *   [Quarterfinals Pictures](https://web.archive.org/web/20221025013657/https://magic.wizards.com/en/articles/archive/event-coverage/1999-magic-gathering-world-championshipspictures-top-8-2015-11-05)
 *   [Judge Staff Pictures](https://web.archive.org/web/20221025013657/https://magic.wizards.com/en/articles/archive/event-coverage/1999-magic-gathering-world-championshipspictures-judge-staff-2015-11)
 *   [First Draft Pictures](https://web.archive.org/web/20221025013657/https://magic.wizards.com/en/articles/archive/event-coverage/1999-magic-gathering-world-championshipsdraft-1-pictures-2015-11-05)
-*   Signed Worlds Playmat ([Picture](https://i.ormos.uk/7b/8a/7b8a882028b9210dd49055e4c6ed4f6bd11088a80e4e6fd370e96d22b3ef4652.jpg))
+*   [First Draft Video Clip](https://web.archive.org/web/20010410005759/http://www.wizards.com/sideboard/worlds99/DraftTable.mpg)
+*   Signed Worlds Playmat ([Video Clip](https://web.archive.org/web/20010410005759/http://www.wizards.com/sideboard/worlds99/Playmat.mpg), [Picture](https://i.ormos.uk/7b/8a/7b8a882028b9210dd49055e4c6ed4f6bd11088a80e4e6fd370e96d22b3ef4652.jpg))
 *   [Pictures from Thursday](https://web.archive.org/web/20221025013657/https://magic.wizards.com/en/articles/archive/event-coverage/1999-magic-gathering-world-championshipspictures-thursday-2015-11-05)
 *   [Opening Ceremony Pictures](/en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsopening-ceremony-pictures-3)
 *   [National Flag Pictures](/en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsopening-ceremony-pictures-2)
-*   [Pictures of the Drummers](/en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsopening-ceremony-pictures) Opening Ceremony Video Clips 
+*   [Pictures of the Drummers](/en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsopening-ceremony-pictures)
+*   Opening Ceremony Video Clips ([Part 1](https://web.archive.org/web/20010410005759/http://www.wizards.com/sideboard/worlds99/Banter.mpg), [Part 2](https://web.archive.org/web/20010410005759/http://www.wizards.com/sideboard/worlds99/Rehearsal.mpg), [Part 3](https://web.archive.org/web/20010410005759/http://www.wizards.com/sideboard/worlds99/RibbonCutting.mpg), [Part 4](https://web.archive.org/web/20010410005759/http://www.wizards.com/sideboard/worlds99/TaikoDrums.mpg), [Part 5](https://web.archive.org/web/20010410005759/http://www.wizards.com/sideboard/worlds99/TaikoRehearsal2.mpg))
 
 ## DAY 4 - TEAM COMPETITION
 

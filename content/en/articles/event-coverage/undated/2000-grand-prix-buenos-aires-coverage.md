@@ -97,7 +97,7 @@ render_recovery:
 
 ## multimedia
 
-*   [Mini-Movies](https://web.archive.org/web/20201025203431/https://magic.wizards.com/en/articles/archive/event-coverage/mini-movies-grand-prix-buenos-aires-2015-12-16)
+*   [Mini-Movies](/en/articles/event-coverage/undated/mini-movies-from-grand-prix-buenos-aires)
 
 ## Pairings, results, standing
 

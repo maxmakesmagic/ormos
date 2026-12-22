@@ -151,7 +151,7 @@ The other thing we spent time thinking about with respect to Flamebreak is the s
 
 ### This is Sportscenter …
 
-One of the coolest things I’ve done in my five years at Wizards of the Coast happened last weekend at Pro Tour Amsterdam. We put together a 2-minute highlight reel of the championship match (you’ll need [Quicktime](https://web.archive.org/web/20040123000000/http://www.wizards.com/leaving.asp?url=http://www.apple.com/quicktime/products/qt/&origin=mtgcom_daily_rb107) to view it) and I got to do the voice over. As somebody who has watched what feels like millions of hours of Sportscenter on ESPN over the last twenty years of my life, it was a really fun thing to do. 
+One of the coolest things I’ve done in my five years at Wizards of the Coast happened last weekend at Pro Tour Amsterdam. We put together [a 2-minute highlight reel](http://www.wizards.com/sideboard/images/ptams04/final-edit.mp4) of the championship match (you’ll need [Quicktime](https://web.archive.org/web/20040123000000/http://www.wizards.com/leaving.asp?url=http://www.apple.com/quicktime/products/qt/&origin=mtgcom_daily_rb107) to view it) and I got to do the voice over. As somebody who has watched what feels like millions of hours of Sportscenter on ESPN over the last twenty years of my life, it was a really fun thing to do.
 
 In addition to that highlight reel, you can also [go back and watch the complete games](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam) that were broadcast during the Top 8 on Sunday. The files aren’t small, but if you want to see Pro Tour Magic in action, here’s your chance. 
 

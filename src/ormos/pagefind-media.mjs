@@ -21,6 +21,11 @@ try {
   const { index } = created;
 
   for (const record of records) {
+    // Pagefind does not split Cantonese sentences into searchable words.
+    if (record.language === "yue") {
+      const words = new Intl.Segmenter(record.language, { granularity: "word" });
+      record.content = Array.from(words.segment(record.content), (word) => word.segment).join(" ");
+    }
     const added = await index.addCustomRecord(record);
     checkErrors(added, `Index ${record.url}`);
   }

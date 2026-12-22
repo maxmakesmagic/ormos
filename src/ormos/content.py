@@ -103,7 +103,7 @@ _BODY_CLEANER = nh3.Cleaner(
     clean_content_tags={"script", "style", "iframe", "object", "svg", "template"},
     attributes={
         "*": {"id", "lang"},
-        "a": {"data-random-branch", "href", "name", "title"},
+        "a": {"data-random-branch", "download", "href", "name", "title"},
         "abbr": {"title"},
         "div": {"data-deck-main"},
         "img": {"src", "alt", "title", "width", "height"},
@@ -604,7 +604,7 @@ def render_document(
         )
     if media_links is not None or card_links is not None:
         body = (media_links or MediaLinks(frozenset(), {})).rewrite(
-            body, cards=card_links, page=document.path
+            body, cards=card_links, page=document.path, article_id=document.id
         )
     body = mark_unknown_decks(
         body, document.title, sealed_pools.get(document.id) if sealed_pools else None

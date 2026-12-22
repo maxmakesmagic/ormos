@@ -171,7 +171,7 @@ Osamu Fujita, 3-2
 
 ## EVENT COVERAGE
 
-*   Video Wrap-up: PT Amsterdam Final
+*   [Video Wrap-up](http://www.wizards.com/sideboard/images/ptams04/final-edit.mp4): PT Amsterdam Final
 
     MPG-4 Movie
 
@@ -199,35 +199,35 @@ Osamu Fujita, 3-2
 
     *by Toby Wachter*
 
-*   Video Intro: Olivier Ruel
+*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-olivia-ruel.mp4): Olivier Ruel
 
     MPG-4 Movie
 
-*   Video Intro: Farid Meraghni
+*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-farid-maraghni.mp4): Farid Meraghni
 
     MPG-4 Movie
 
-*   Video Intro: Kamiel Cornelissen
+*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-kamiel-cornelisun.mp4): Kamiel Cornelissen
 
     MPG-4 Movie
 
-*   Video Intro: Aeo Paquette
+*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-aeo-paquette.mp4): Aeo Paquette
 
     MPG-4 Movie
 
-*   Video Intro: Michael Turian
+*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-mike-turian.mp4): Michael Turian
 
     MPG-4 Movie
 
-*   Video Intro: Nicolai Herzog
+*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-nicholia-herzog.mp4): Nicolai Herzog
 
     MPG-4 Movie
 
-*   Video Intro: Osamu Fujita
+*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-osama-fugita.mp4): Osamu Fujita
 
     MPG-4 Movie
 
-*   Video Intro: Anton Jonsson
+*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-anton-jansen.mp4): Anton Jonsson
 
     MPG-4 Movie
 
