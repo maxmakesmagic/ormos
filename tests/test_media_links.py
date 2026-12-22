@@ -92,6 +92,34 @@ def test_archive_build_routes_known_missing_links(tmp_path: Path) -> None:
     assert (output / "assets" / "media-not-found.js").is_file()
 
 
+def test_empty_deck_downloads(tmp_path: Path) -> None:
+    """Show one link per missing button and keep the surviving text and images."""
+    source = "https://www.wizards.com/magic/decks/houseofcards/cm79_Ouphe.dec"
+    replay = _WAYBACK + source.replace("https://www.", "http://")
+    target = _TARGET.replace(".mp4", ".dec")
+    write_new(
+        tmp_path / "media-urls.jsonl",
+        json.dumps({"original_url": source, "target_url": target, "kind": "media"}),
+    )
+    links = MediaLinks.read(tmp_path)
+    button = '<img src="https://i.ormos.uk/button.gif" alt="Download">'
+    lost = '<p><a href="http://wizards.com/magic/decks/lost.dec"></a></p>'
+    body = (
+        render_body(f"[]({replay})\n\n" * 3)
+        + f'<p><a href="{source}">Original label</a></p>\n'
+        + f'<p><a href="{source}">{button}</a></p>\n'
+        + render_body(f"**[]({source})**")
+        + lost
+    )
+    download = f'<a href="{target}">Download Magic Online Deck File</a>'
+    assert links.rewrite(body) == (
+        f"<p>{download}</p>\n"
+        f'<p><a href="{target}">Original label</a></p>\n'
+        f'<p><a href="{target}">{button}</a></p>\n'
+        f"<p><strong>{download}</strong></p>\n" + lost
+    )
+
+
 def test_rewriting_only_touches_real_media_and_card_anchors() -> None:
     """Keep quoted markup intact and edit the expected links in sanitized HTML."""
     card_source = (

@@ -25,6 +25,12 @@ _WARNING = (
     '<span class="visually-hidden"> (Media not found)</span>'
 )
 _WIZARDS = re.compile(r"wizards\.com", re.IGNORECASE)
+# Some 2002 deck buttons survive only as empty links, often three in a row.
+_EMPTY_DECK_DOWNLOADS = re.compile(
+    r"(?P<paragraph><p>(?:<strong>)?"
+    rf'<a href="{re.escape(MEDIA_ORIGIN)}/[^"]+\.dec"></a>'
+    r"(?:</strong>)?</p>)(?:\s*(?P=paragraph))*"
+)
 # Consume entire tags so angle brackets in quoted attributes stay inside them.
 _HTML_TAG = re.compile(
     r"""<(?:(?P<link>/?a|img)(?=[\s/>])|/?[a-z])"""
@@ -302,4 +308,12 @@ class _ArchiveLinkRewriter(HTMLParser):
         for start, end, value in self.edits:
             output += [self.body[cursor:start], value]
             cursor = end
-        return "".join([*output, self.body[cursor:]])
+        rendered = "".join([*output, self.body[cursor:]])
+        if ".dec" not in rendered:
+            return rendered
+        return _EMPTY_DECK_DOWNLOADS.sub(
+            lambda match: match["paragraph"].replace(
+                "</a>", "Download Magic Online Deck File</a>"
+            ),
+            rendered,
+        )
