@@ -73,7 +73,7 @@ Welcome back to "On the Mirrodin Site," where we show off highlights from the [M
 
 ![](https://i.ormos.uk/ec/3c/ec3cf0d62eb6c3b492880d6d23f7760fc032fd2e269c8c93656cb4402c606f4f.jpg)  
 
-### Chapter One
+<h3 id="chapter-1">Chapter One</h3>
 
 Dear Sharaia,
 
@@ -97,7 +97,7 @@ This morning I was just a warrior, and now, after passing through a curtain of l
 
 Farris of the Anvil
 
-### Chapter Two
+<h3 id="chapter-2">Chapter Two</h3>
 
 Dear Sharaia,
 
@@ -135,7 +135,7 @@ We trudged back to search but we never found any trace of Ogrond. Those things m
 
 Farris of the Anvil
 
-### Chapter Three
+<h3 id="chapter-3">Chapter Three</h3>
 
 Dear Sharaia,
 
@@ -181,7 +181,7 @@ I could have stopped the events of today with one slit throat.
 
 Farris of the Anvil
 
-### Chapter Four
+<h3 id="chapter-4">Chapter Four</h3>
 
 Dear Sharaia,
 
@@ -205,7 +205,7 @@ But although our people's rage is stoked, I still feel the dread darkening my he
 
 Farris of the Anvil
 
-### Chapter Five
+<h3 id="chapter-5">Chapter Five</h3>
 
 Dear Sharaia,
 
@@ -231,7 +231,7 @@ The rest I cannot describe to you, sister. For the next thing I remember is waki
 
 Farris of the Anvil
 
-### Chapter Six
+<h3 id="chapter-6">Chapter Six</h3>
 
 Dear Sharaia,
 
