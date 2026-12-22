@@ -1,6 +1,6 @@
 ---
 title: Core Set 2021
-year: 2020
+released: '2020-07-03'
 category: Core set
 code: M21
 related:

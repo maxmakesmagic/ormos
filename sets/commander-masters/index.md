@@ -1,6 +1,6 @@
 ---
 title: Commander Masters
-year: 2023
+released: '2023-08-04'
 category: Supplemental
 code: CMM
 related:

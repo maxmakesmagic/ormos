@@ -1,6 +1,6 @@
 ---
 title: Eldritch Moon
-year: 2016
+released: '2016-07-22'
 category: Expansion
 code: EMN
 archive: /en/articles/uncategorised/undated/eldritch-moon

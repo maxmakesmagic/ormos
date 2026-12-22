@@ -1,6 +1,6 @@
 ---
 title: Secrets of Strixhaven
-year: 2026
+released: '2026-04-24'
 category: Expansion
 code: SOS
 source:

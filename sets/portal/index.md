@@ -1,6 +1,6 @@
 ---
 title: Portal
-year: 1997
+released: '1997-05-01'
 category: Supplemental
 code: POR
 archive: /en/articles/card-set-archive/undated/portal-card-set-archive-products-game-info

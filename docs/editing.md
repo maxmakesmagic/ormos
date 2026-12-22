@@ -10,6 +10,20 @@ The file for an article with `path: /en/articles/wallpapers/2003/08-29-ancient-t
 
 When you move a file, update its `path`, internal links, Wizards URL mappings and search plan. Redirect the old URL in `data/redirects.jsonl` and update any earlier redirects to point directly to the new URL. Keep the article ID.
 
+## Add an archivist's note
+
+Use an archivist's note to explain a gap or a reconstruction. Keep any editor's notes that Wizards published in the original text. Leave a blank line on each side of the note text so Markdown links work.
+
+```markdown
+<div class="archive-note">
+
+We recovered the grid and all 76 clues.
+
+</div>
+```
+
+The builder adds the label “Archivist:” and excludes the box from search.
+
 ## Article credits and dates
 
 List writers under `authors` and translators under `translated_by` in the article header. Both lists use `slug` and `name` to link to a person's profile. If the original credit differs from the profile name, add `byline` to that person's entry.
@@ -107,7 +121,9 @@ If you move a page, keep its ID and replace its old path in the search plan. Upd
 ## Add a set
 
 Save each release in `sets/<slug>/index.md`. The builder lists it once at `/sets` and publishes the main page at `/sets/<slug>`.
-Use [Future Sight](../sets/future-sight/index.md) as an example. Include the title, release year, category and set code.
+Use [Future Sight](../sets/future-sight/index.md) as an example. Include the title, release date, category and set code.
+
+Set `released` to the date the product went on sale, for example `released: '2007-05-04'`. For grouped products, use the first release. For digital-only sets, use the online release. If only the month is certain, use `YYYY-MM`. The directory lists the newest sets first. The left arrow goes to the previous release and the right arrow goes to the next. Sets with the same date appear in alphabetical order.
 
 Host set images on `i.ormos.uk` and use their full URLs in the Markdown and page headers. Set `art` to the original artwork and `thumb` to the directory thumbnail when available. The directory uses `art` if you omit `thumb`.
 
@@ -124,6 +140,14 @@ For an illustrated menu, record the image dimensions and clickable areas under `
 Link to the Flash player at `/flash/<sha256>` from any page that uses it. The player lists the pages that link to it, including illustrated menus. A link and an embedded player on the same page produce one return link.
 
 Keep the original download links for text card lists, translated rules primers and sample chapters. Before you add a copy to the media map, make sure that its bytes match the archived file and that the file opens in the expected format.
+
+## Restore a crossword
+
+Follow the [Lorwyn crossword](../content/en/articles/arcana/2007/09-19-lorwyn-preview-crossword.md) for an article or the [Future Sight crossword](../sets/future-sight/minisite/xword.md) for a minisite. Inside `<section class="crossword">`, indent each row of the square grid by four spaces. Use `.` for a letter and `#` for a black square. List the numbered clues under `## Across` and then `## Down`. The builder numbers the squares and matches them to the clues.
+
+If you can confirm the full solution, replace every dot with an uppercase letter and record the source. The builder sends the browser a SHA-256 digest of the filled grid so readers can check their answers without spoilers. If the solution is incomplete, leave all the dots in place. Readers can still play.
+
+If the puzzle offered a reward, put it in a `<details>` block after the last clue, inside the section. The [Morningtide crossword](../sets/morningtide/minisite/xword.md) reveals a preview card after a correct solution.
 
 ## Add a standalone page
 

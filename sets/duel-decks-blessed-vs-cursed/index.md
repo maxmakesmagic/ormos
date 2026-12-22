@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Blessed vs. Cursed'
-year: 2016
+released: '2016-02-26'
 category: Supplemental
 code: DDQ
 archive: /en/articles/uncategorised/undated/duel-decks-blessed-vs-cursed

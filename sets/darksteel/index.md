@@ -1,6 +1,6 @@
 ---
 title: Darksteel
-year: 2004
+released: '2004-02-06'
 category: Expansion
 code: DST
 archive: /en/articles/card-set-archive/undated/darksteel-card-set-archive-products-game-info

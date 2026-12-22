@@ -1,6 +1,6 @@
 ---
 title: 'Avatar: The Last Airbender'
-year: 2025
+released: '2025-11-21'
 category: Expansion
 code: TLA
 source:

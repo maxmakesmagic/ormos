@@ -1,6 +1,6 @@
 ---
 title: Time Spiral Remastered
-year: 2021
+released: '2021-03-19'
 category: Supplemental
 code: TSR
 related:

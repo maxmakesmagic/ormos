@@ -1,6 +1,6 @@
 ---
 title: Time Spiral
-year: 2006
+released: '2006-10-06'
 category: Expansion
 code: TSP
 archive: /en/articles/card-set-archive/undated/time-spiral-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: Weatherlight
-year: 1997
+released: '1997-06-09'
 category: Expansion
 code: WTH
 archive: /en/articles/card-set-archive/undated/weatherlight-card-set-archive-products-game-info

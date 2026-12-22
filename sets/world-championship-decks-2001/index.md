@@ -1,6 +1,6 @@
 ---
 title: World Championship Decks 2001
-year: 2001
+released: '2001-10-29'
 category: Supplemental
 code: WC01
 source:

@@ -1,6 +1,6 @@
 ---
 title: Commander 2013
-year: 2013
+released: '2013-11-01'
 category: Supplemental
 code: C13
 archive: /en/articles/card-set-archive/undated/commander-2013-card-set-archive-products-game-info

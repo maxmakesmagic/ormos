@@ -1,6 +1,6 @@
 ---
 title: 'From the Vault: Angels'
-year: 2015
+released: '2015-08-21'
 category: Supplemental
 code: V15
 archive: /en/articles/card-set-archive/undated/from-the-vault-angels-card-set-archive-products-game-info

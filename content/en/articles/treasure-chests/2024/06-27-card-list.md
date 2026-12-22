@@ -24,7 +24,7 @@ archive_source:
 <div id="chest-page">
 <p id="chest-nav"><a href="/en/articles/treasure-chests/2024/04-09-card-list">← Earlier</a> · <a href="/en/articles/treasure-chests#year-2024">All 2024 lists</a> · <a href="/en/articles/treasure-chests/2024/07-23-card-list">Later →</a></p>
 <p id="chest-meta">MTGO.com · Earliest capture here: July 9, 2024</p>
-<p><strong>Archive note:</strong> The page prints the effective date as “7/2/204”. The year is incomplete.</p>
+<div class="archive-note">The page prints the effective date as “7/2/204”. The year is incomplete.</div>
 <details id="capture-details"><summary>Sources and checksums (1)</summary><ul><li>2024-07-09 11:21:09 UTC · <a href="https://www.mtgo.com/news/mtgo-treasure-chest-info">Original URL</a> · <a href="https://web.archive.org/web/20240709112109id_/https://www.mtgo.com/news/mtgo-treasure-chest-info">Wayback</a><br>SHA-256: <code>2e95e76c7985403c9de4a6d6952ed742b30ccf2f7fd812abaac2079c350eefbe</code></li></ul></details>
 <div id="transcript">
 <p id="chest-sections"><a href="#b3">TREASURE CHEST CONTENTS - July 2</a> · <a href="#b13">VARIABLE PLAY POINTS</a> · <a href="#b16">CURATED CARD LISTS - July 2</a> · <a href="#b25">CURATED SLOT</a> · <a href="#b28">ACR SLOT</a> · <a href="#b32">CHANGE LIST - July 2</a> · <a href="#b35">TREASURE CHEST AVATARS</a></p>

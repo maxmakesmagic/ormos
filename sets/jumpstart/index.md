@@ -1,6 +1,6 @@
 ---
 title: Jumpstart
-year: 2020
+released: '2020-07-17'
 category: Supplemental
 code: JMP
 related:

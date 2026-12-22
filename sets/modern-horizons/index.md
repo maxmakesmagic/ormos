@@ -1,6 +1,6 @@
 ---
 title: Modern Horizons
-year: 2019
+released: '2019-06-14'
 category: Supplemental
 code: MH1
 related:

@@ -1,6 +1,6 @@
 ---
 title: Fifth Edition
-year: 1997
+released: '1997-03-24'
 category: Core set
 code: 5ED
 archive: /en/articles/card-set-archive/undated/fifth-edition-card-set-archive-products-game-info

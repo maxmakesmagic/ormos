@@ -1,6 +1,6 @@
 ---
 title: Visions
-year: 1997
+released: '1997-02-03'
 category: Expansion
 code: VIS
 archive: /en/articles/card-set-archive/undated/visions-card-set-archive-products-game-info

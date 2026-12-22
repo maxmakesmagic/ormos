@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Garruk vs. Liliana'
-year: 2009
+released: '2009-10-30'
 category: Supplemental
 code: DDD
 archive: /en/articles/card-set-archive/undated/duel-decks-garruk-vs-liliana-card-set-archive-products-game-info

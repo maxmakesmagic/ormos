@@ -1,6 +1,6 @@
 ---
 title: Challenger Decks 2022
-year: 2022
+released: '2022-04-01'
 category: Supplemental
 code: Q07
 source:

@@ -1,6 +1,6 @@
 ---
 title: Rise of the Eldrazi
-year: 2010
+released: '2010-04-23'
 category: Expansion
 code: ROE
 archive: /en/articles/card-set-archive/undated/rise-of-the-eldrazi-card-set-archive-products-game-info

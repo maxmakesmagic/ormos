@@ -1,6 +1,6 @@
 ---
 title: Magic 2014
-year: 2013
+released: '2013-07-19'
 category: Core set
 code: M14
 archive: /en/articles/card-set-archive/undated/magic-2014-core-set-card-set-archive-products-game-info

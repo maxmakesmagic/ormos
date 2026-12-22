@@ -1,6 +1,6 @@
 ---
 title: Global Series Jiang Yanggu & Mu Yanling
-year: 2018
+released: '2018-06-22'
 category: Supplemental
 code: GS1
 related:

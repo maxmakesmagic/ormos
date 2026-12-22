@@ -1,6 +1,6 @@
 ---
 title: Shadows over Innistrad
-year: 2016
+released: '2016-04-08'
 category: Expansion
 code: SOI
 archive: /en/articles/uncategorised/undated/shadows-over-innistrad

@@ -1,6 +1,6 @@
 ---
 title: Urza's Saga
-year: 1998
+released: '1998-10-12'
 category: Expansion
 code: USG
 archive: /en/articles/card-set-archive/undated/urzas-saga-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: Rivals of Ixalan
-year: 2018
+released: '2018-01-19'
 category: Expansion
 code: RIX
 related:

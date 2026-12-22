@@ -1,6 +1,6 @@
 ---
 title: 'March of the Machine: The Aftermath'
-year: 2023
+released: '2023-05-12'
 category: Expansion
 code: MAT
 related:

@@ -227,7 +227,7 @@ def test_flash_links_back_to_sets_and_minisites(tmp_path: Path) -> None:
         f"""---
 title: Future Sight
 category: Expansion
-year: 2007
+released: '2007-05-04'
 source:
   url: http://www.wizards.com/future-sight
   captured_at: '2007-04-01'

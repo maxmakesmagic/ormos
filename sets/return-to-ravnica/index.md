@@ -1,6 +1,6 @@
 ---
 title: Return to Ravnica
-year: 2012
+released: '2012-10-05'
 category: Expansion
 code: RTR
 related:

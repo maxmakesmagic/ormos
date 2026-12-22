@@ -1,6 +1,6 @@
 ---
 title: Anthologies
-year: 1998
+released: '1998-11-09'
 category: Supplemental
 code: ATH
 source:

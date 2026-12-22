@@ -1,6 +1,6 @@
 ---
 title: 30th Anniversary Edition
-year: 2022
+released: '2022-11-28'
 category: Supplemental
 code: 30A
 source:

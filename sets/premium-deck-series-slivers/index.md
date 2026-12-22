@@ -1,6 +1,6 @@
 ---
 title: 'Premium Deck Series: Slivers'
-year: 2009
+released: '2009-11-20'
 category: Supplemental
 code: H09
 archive: /en/articles/card-set-archive/undated/premium-deck-series-slivers-card-set-archive-products-game-info

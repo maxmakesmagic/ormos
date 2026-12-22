@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Izzet vs. Golgari'
-year: 2012
+released: '2012-09-07'
 category: Supplemental
 code: DDJ
 archive: /en/articles/card-set-archive/undated/duel-decks-izzet-vs-golgari-card-set-archive-products-game-info

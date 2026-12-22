@@ -1,6 +1,6 @@
 ---
 title: Apocalypse
-year: 2001
+released: '2001-06-04'
 category: Expansion
 code: APC
 archive: /en/articles/card-set-archive/undated/apocalypse-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: Exodus
-year: 1998
+released: '1998-06-15'
 category: Expansion
 code: EXO
 archive: /en/articles/card-set-archive/undated/exodus-card-set-archive-products-game-info

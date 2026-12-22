@@ -1,7 +1,7 @@
 ---
 title: World Championship Decks 1999
 code: WC99
-year: 1999
+released: '1999-09-27'
 category: Supplemental
 label: Product page
 source:

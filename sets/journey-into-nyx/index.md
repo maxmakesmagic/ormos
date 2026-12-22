@@ -1,6 +1,6 @@
 ---
 title: Journey into Nyx
-year: 2014
+released: '2014-05-02'
 category: Expansion
 code: JOU
 archive: /en/articles/uncategorised/undated/journey-into-nyx

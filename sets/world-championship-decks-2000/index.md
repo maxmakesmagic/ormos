@@ -1,7 +1,7 @@
 ---
 title: World Championship Decks 2000
 code: WC00
-year: 2000
+released: '2000-09-18'
 category: Supplemental
 label: Product page
 source:

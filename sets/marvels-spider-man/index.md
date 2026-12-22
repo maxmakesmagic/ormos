@@ -1,6 +1,6 @@
 ---
 title: Marvel's Spider-Man
-year: 2025
+released: '2025-09-26'
 category: Expansion
 code: SPM
 source:

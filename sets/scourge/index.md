@@ -1,6 +1,6 @@
 ---
 title: Scourge
-year: 2003
+released: '2003-05-26'
 category: Expansion
 code: SCG
 archive: /en/articles/card-set-archive/undated/scourge-card-set-archive-products-game-info

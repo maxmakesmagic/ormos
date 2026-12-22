@@ -1,6 +1,6 @@
 ---
 title: 'Ikoria: Lair of Behemoths'
-year: 2020
+released: '2020-04-17'
 category: Expansion
 code: IKO
 related:

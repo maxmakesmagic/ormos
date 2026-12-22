@@ -1,6 +1,6 @@
 ---
 title: Eternal Masters
-year: 2016
+released: '2016-06-10'
 category: Supplemental
 code: EMA
 archive: /en/articles/uncategorised/undated/eternal-masters-information

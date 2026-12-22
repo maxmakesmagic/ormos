@@ -1,6 +1,6 @@
 ---
 title: 'From the Vault: Legends'
-year: 2011
+released: '2011-08-26'
 category: Supplemental
 code: V11
 archive: /en/articles/card-set-archive/undated/from-the-vault-legends-card-set-archive-products-game-info

@@ -16,6 +16,7 @@ import yaml
 from markupsafe import Markup
 
 from .card_links import CARD_PREVIEW_SCRIPT
+from .crossword import render_crossword
 from .html import FLASH_ROUTE, PUBLIC_ARCHIVE_ORIGIN, render_page, render_template
 from .media_links import MediaLinks
 from .paths import component, route, site_file, write_new
@@ -117,6 +118,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "details": {"class": {"picture-puzzle"}},
         "div": {
             "class": {
+                "archive-note",
                 "archive-deck-group",
                 "archive-deck-groups",
                 "archive-deck-extra",
@@ -130,7 +132,7 @@ _BODY_CLEANER = nh3.Cleaner(
             "class": {"archive-banner", "archive-card-image-tiles", "card-frame"}
         },
         "p": {"class": {"archive-deck-subtitle"}},
-        "section": {"class": {"archive-deck"}},
+        "section": {"class": {"archive-deck", "crossword"}},
         "span": {"class": {"archive-deck-quantity"}},
         "td": {"align": {"left", "center", "right"}},
         "th": {"align": {"left", "center", "right"}},
@@ -194,11 +196,20 @@ def render_content_page(
     **context: Any,
 ) -> str:
     """Use the same controls for article, set and standalone page content."""
+    body = body.replace(
+        '<div class="archive-note">',
+        '<div class="archive-note" role="note" data-pagefind-ignore>'
+        "<strong>Archivist:</strong> ",
+    )
+    crossword = '<section class="crossword"' in body
+    if crossword:
+        body = render_crossword(body)
     return render_page(
         template,
         title,
         path,
         body=Markup(body),
+        crossword=crossword,
         card_script=f"/assets/{CARD_PREVIEW_SCRIPT}"
         if 'data-card-image="' in body
         else "",

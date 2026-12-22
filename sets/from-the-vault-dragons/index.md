@@ -1,6 +1,6 @@
 ---
 title: 'From the Vault: Dragons'
-year: 2008
+released: '2008-08-29'
 category: Supplemental
 code: DRB
 related:

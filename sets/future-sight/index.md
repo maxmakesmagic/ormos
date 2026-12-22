@@ -1,6 +1,6 @@
 ---
 title: Future Sight
-year: 2007
+released: '2007-05-04'
 category: Expansion
 code: FUT
 archive: /en/articles/card-set-archive/undated/future-sight-card-set-archive-products-game-info

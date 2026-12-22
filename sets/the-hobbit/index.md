@@ -1,6 +1,6 @@
 ---
 title: The Hobbit
-year: 2026
+released: '2026-08-14'
 category: Expansion
 code: HOB
 source:

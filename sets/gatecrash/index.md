@@ -1,6 +1,6 @@
 ---
 title: Gatecrash
-year: 2013
+released: '2013-02-01'
 category: Expansion
 code: GTC
 archive: /en/articles/card-set-archive/undated/gatecrash-card-set-archive-products-game-info

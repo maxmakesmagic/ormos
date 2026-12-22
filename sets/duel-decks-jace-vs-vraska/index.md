@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Jace vs. Vraska'
-year: 2014
+released: '2014-03-14'
 category: Supplemental
 code: DDM
 archive: /en/articles/card-set-archive/undated/duel-decks-jace-vs-vraska-card-set-archive-products-game-info

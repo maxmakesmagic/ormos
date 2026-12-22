@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Elspeth vs. Kiora'
-year: 2015
+released: '2015-02-27'
 category: Supplemental
 code: DDO
 related:

@@ -1,6 +1,6 @@
 ---
 title: Lorwyn Eclipsed
-year: 2026
+released: '2026-01-23'
 category: Expansion
 code: ECL
 source:

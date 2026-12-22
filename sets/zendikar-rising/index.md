@@ -1,6 +1,6 @@
 ---
 title: Zendikar Rising
-year: 2020
+released: '2020-09-25'
 category: Expansion
 code: ZNR
 related:

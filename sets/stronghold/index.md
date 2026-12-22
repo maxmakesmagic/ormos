@@ -1,6 +1,6 @@
 ---
 title: Stronghold
-year: 1998
+released: '1998-03-02'
 category: Expansion
 code: STH
 archive: /en/articles/card-set-archive/undated/stronghold-card-set-archive-products-game-info

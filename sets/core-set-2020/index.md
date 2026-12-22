@@ -1,6 +1,6 @@
 ---
 title: Core Set 2020
-year: 2019
+released: '2019-07-12'
 category: Core set
 code: M20
 related:

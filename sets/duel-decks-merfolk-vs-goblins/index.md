@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Merfolk vs. Goblins'
-year: 2017
+released: '2017-11-10'
 category: Supplemental
 code: DDT
 related:

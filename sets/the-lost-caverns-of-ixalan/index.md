@@ -1,6 +1,6 @@
 ---
 title: The Lost Caverns of Ixalan
-year: 2023
+released: '2023-11-17'
 category: Expansion
 code: LCI
 related:

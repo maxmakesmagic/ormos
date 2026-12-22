@@ -1,6 +1,6 @@
 ---
 title: Battlebond
-year: 2018
+released: '2018-06-08'
 category: Supplemental
 code: BBD
 related:

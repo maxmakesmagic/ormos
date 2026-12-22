@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from datetime import date
 from itertools import groupby
 from pathlib import Path
 from typing import TYPE_CHECKING
@@ -125,7 +126,7 @@ class Release:
 
     path: str
     title: str
-    year: int
+    released: str
     code: str
     category: str
     art: str
@@ -140,6 +141,15 @@ class Release:
         path = f"{SETS_ROUTE}/{component(directory.name)}"
         index = directory / "index.md"
         data, body = _read(index)
+        released = str(data.get("released", ""))
+        try:
+            day = date.fromisoformat(
+                released + "-01" if len(released) == 7 else released
+            )
+        except ValueError as error:
+            raise ValueError(f"Invalid release date in {index}") from error
+        if released not in {day.isoformat(), day.isoformat()[:7]}:
+            raise ValueError(f"Expected YYYY-MM-DD or YYYY-MM in {index}")
         pages = []
         if data.get("source"):
             pages.append(SetPage.from_content(path, data, body))
@@ -177,7 +187,7 @@ class Release:
         return cls(
             path,
             data["title"],
-            data["year"],
+            released,
             data.get("code", ""),
             data["category"],
             data.get("art", ""),
@@ -186,6 +196,11 @@ class Release:
             data.get("related", []),
             pages,
         )
+
+    @property
+    def year(self) -> int:
+        """Group a release by the year it went on sale."""
+        return int(self.released[:4])
 
     @property
     def index_anchor(self) -> str:
@@ -221,7 +236,7 @@ class SetCollection:
             Release.read(index.parent, root / "content")
             for index in sorted((root / "sets").glob("*/index.md"))
         ]
-        releases.sort(key=lambda item: (-item.year, item.title.casefold()))
+        releases.sort(key=lambda item: (item.released, item.title.casefold()))
         urls: dict[str, str] = {}
         ambiguous = set()
         for item in releases:
@@ -242,9 +257,12 @@ class SetCollection:
 
     def write(self, site: Site, links: MediaLinks, cards: CardLinks) -> None:
         """Write one directory entry per release and a route per preserved page."""
+        # Browse forward in time with the arrows. Keep the directory newest
+        # first and break same-day ties alphabetically in both views.
+        newest = sorted(self.releases, key=lambda item: item.released, reverse=True)
         years = [
             (year, list(items))
-            for year, items in groupby(self.releases, key=lambda item: item.year)
+            for year, items in groupby(newest, key=lambda item: item.year)
         ]
         site.page(
             SETS_ROUTE,
@@ -256,7 +274,10 @@ class SetCollection:
                 script="/assets/sets.js" if years else "",
             ),
         )
-        for index, item in enumerate(self.releases):
+        # When sets share an article, the first page we write represents it in search.
+        positions = {item.path: i for i, item in enumerate(self.releases)}
+        for item in newest:
+            index = positions[item.path]
             previous = self.releases[index - 1] if index else None
             following = (
                 self.releases[index + 1] if index + 1 < len(self.releases) else None

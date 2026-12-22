@@ -1,6 +1,6 @@
 ---
 title: Dragons of Tarkir
-year: 2015
+released: '2015-03-27'
 category: Expansion
 code: DTK
 archive: /en/articles/card-set-archive/undated/dragons-of-tarkir-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: Star Trek
-year: 2026
+released: '2026-11-13'
 category: Expansion
 code: TRK
 source:

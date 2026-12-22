@@ -1,6 +1,6 @@
 ---
 title: Hour of Devastation
-year: 2017
+released: '2017-07-14'
 category: Expansion
 code: HOU
 related:

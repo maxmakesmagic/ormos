@@ -1,6 +1,6 @@
 ---
 title: Mirrodin
-year: 2003
+released: '2003-10-02'
 category: Expansion
 code: MRD
 archive: /en/articles/card-set-archive/undated/mirrodin-card-set-archive-products-game-info

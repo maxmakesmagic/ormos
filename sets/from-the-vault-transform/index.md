@@ -1,6 +1,6 @@
 ---
 title: 'From the Vault: Transform'
-year: 2017
+released: '2017-11-24'
 category: Supplemental
 code: V17
 related:

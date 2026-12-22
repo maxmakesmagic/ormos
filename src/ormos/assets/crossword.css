@@ -1,0 +1,147 @@
+main:has(.crossword) { width: min(100% - 2.5rem, 64rem); }
+.product-hub .article-body:has(.crossword) { max-width: none; }
+.article-body:has(.crossword) > p { margin-block: .45rem; }
+.article-body:has(.crossword) > p img { display: block; margin-inline: auto; }
+.crossword {
+  --tint: #f1e3cf;
+  --grid-line: #6d6357;
+  margin: 1.25rem 0 2rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1.17fr) minmax(0, 1fr);
+  gap: clamp(1.25rem, 4vw, 3rem);
+  align-items: start;
+  line-height: 1.35;
+}
+.crossword [hidden] { display: none; }
+.crossword button {
+  color: var(--ink);
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+.crossword button:hover { color: var(--accent); }
+.crossword-prompt:not([hidden]) {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr 2.5rem;
+  background: var(--tint);
+  align-items: center;
+  min-height: 4.4rem;
+  scroll-margin: .5rem;
+}
+.crossword-prompt button { height: 100%; font: 1.25rem var(--sans); }
+.crossword-prompt div { padding-block: .65rem; font-size: 1.05rem; }
+.crossword-prompt div > strong {
+  display: block;
+  font: 650 .84rem/1.5 var(--sans);
+  color: var(--accent);
+}
+.crossword-grid {
+  container-type: inline-size;
+  border: 2px solid var(--header);
+  background: var(--grid-line);
+  display: grid;
+  gap: 1px;
+}
+.crossword-grid > div { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 1px; }
+.crossword-grid span {
+  display: block;
+  aspect-ratio: 1;
+  position: relative;
+  background: white;
+  color: var(--ink);
+  font-family: var(--sans);
+}
+.crossword-grid .block { background: var(--header); }
+.crossword-grid small {
+  position: absolute;
+  top: .1em;
+  left: .18em;
+  font: 550 clamp(.45rem, 2cqw, .76rem)/1 var(--sans);
+  pointer-events: none;
+  z-index: 1;
+}
+.crossword-grid input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 1.25cqw 0 0;
+  text-align: center;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  font: 550 max(1rem, 3.85cqw)/1 var(--sans);
+  color: inherit;
+  caret-color: transparent;
+}
+.crossword-grid input::selection { background: transparent; }
+.crossword-grid input:focus { outline: 2px solid var(--ink); outline-offset: -2px; }
+.crossword-grid .highlight { background: var(--tint); }
+.crossword-grid .selected { color: white; background: var(--accent); }
+.crossword-progress:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  align-items: center;
+  min-height: 2.8rem;
+}
+.crossword-progress, .crossword-board [role=status] { color: var(--muted); font: .86rem/1.4 var(--sans); }
+.crossword-board summary { color: var(--accent); cursor: pointer; margin-top: .5rem; }
+.crossword-board details img { display: block; margin-inline: auto; }
+.crossword-progress > span { margin-right: auto; }
+.crossword-progress button { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; padding: .5rem .1rem; }
+.crossword-progress button:disabled { opacity: .6; color: var(--muted); text-decoration: none; cursor: default; }
+.crossword-directions:not([hidden]) { display: flex; gap: 1.6rem; margin-bottom: .5rem; border-bottom: 1px solid var(--line); }
+.crossword-directions button { padding-block: .42rem; font: 600 1.35rem/1.3 var(--serif); border-bottom: 3px solid transparent; }
+.crossword-directions [aria-pressed=true] { color: var(--accent); border-bottom-color: currentColor; }
+.crossword-clues ol { list-style: none; padding: 0; margin: 0; }
+.crossword-clues li { font-size: 1.04rem; }
+.crossword-clues li span:first-child { color: var(--accent); font: 650 .91rem/1.5 var(--sans); text-align: right; }
+.crossword-clues li button {
+  text-align: left;
+  padding: .62rem .7rem;
+  width: 100%;
+  border-left: .2rem solid transparent;
+  display: grid;
+  grid-template-columns: 1.5rem 1fr;
+  gap: .8rem;
+}
+.crossword-clues li button:hover { background: #ede7dc; }
+.crossword-clues li button:focus-visible { outline-offset: -.17rem; }
+.crossword-clues li button[aria-current=true] { background: var(--tint); border-color: var(--accent); }
+@media screen and (forced-colors: active) {
+  .crossword-grid { forced-color-adjust: none; background: CanvasText; border-color: CanvasText; }
+  .crossword-grid span { color: CanvasText; background: Canvas; }
+  .crossword-grid .block { background: CanvasText; }
+  .crossword-grid .highlight { color: HighlightText; background: Highlight; }
+  .crossword-grid input:focus { outline-color: HighlightText; }
+}
+@media screen {
+  .playing .crossword-clues h3 { display: none; }
+  .playing .crossword-clues { display: flex; flex-direction: column; min-height: 0; align-self: stretch; }
+  .playing [data-direction] { position: relative; flex: 1; }
+  .playing .crossword-clues ol { overflow-y: auto; position: absolute; inset: 0; scrollbar-color: var(--line) transparent; }
+}
+@media (max-width: 50rem) {
+  .crossword { grid-template-columns: 1fr; max-width: 34rem; margin-inline: auto; gap: .3rem; }
+  .crossword-prompt div { font-size: .98rem; }
+  .crossword-progress { font-size: .78rem; }
+  .playing .crossword-clues { height: min(50vh, 24rem); }
+  .crossword-directions button { flex: 1; font-size: 1.15rem; }
+}
+@media print {
+  .crossword { display: block; }
+  .crossword-board { width: 65%; margin: auto; break-inside: avoid; }
+  .crossword-grid { print-color-adjust: exact; }
+  .crossword-board details { display: none; }
+  .crossword-grid span:not(.block) { color: black; background: white; }
+  .crossword .crossword-prompt, .crossword .crossword-directions, .crossword .crossword-progress, .crossword [role=status] { display: none; }
+  .crossword-clues { columns: 2; height: auto; }
+  .crossword-clues [data-direction][hidden] { display: block !important; }
+  .crossword-clues li { break-inside: avoid; font-size: 10pt; }
+  .crossword-clues li button { background: transparent !important; border: none; padding: .12rem; }
+}
+@container (max-width: 21rem) {
+  .crossword-grid input { padding: 1.25cqw 0 0 1cqw; }
+  .crossword-grid input:focus { outline-width: 1px; outline-offset: -1px; }
+}

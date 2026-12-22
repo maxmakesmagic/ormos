@@ -1,6 +1,6 @@
 ---
 title: Eighth Edition
-year: 2003
+released: '2003-07-28'
 category: Core set
 code: 8ED
 archive: /en/articles/card-set-archive/undated/core-set-eighth-edition-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: Kaldheim
-year: 2021
+released: '2021-02-05'
 category: Expansion
 code: KHM
 related:

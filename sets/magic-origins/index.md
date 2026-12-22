@@ -1,6 +1,6 @@
 ---
 title: Magic Origins
-year: 2015
+released: '2015-07-17'
 category: Core set
 code: ORI
 archive: /en/articles/uncategorised/undated/magic-origins

@@ -1,6 +1,6 @@
 ---
 title: Champions of Kamigawa
-year: 2004
+released: '2004-10-01'
 category: Expansion
 code: CHK
 archive: /en/articles/card-set-archive/undated/champions-of-kamigawa-card-set-archive-products-game-info

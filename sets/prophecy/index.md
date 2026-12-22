@@ -1,6 +1,6 @@
 ---
 title: Prophecy
-year: 2000
+released: '2000-06-05'
 category: Expansion
 code: PCY
 archive: /en/articles/card-set-archive/undated/prophecy-card-set-archive-products-game-info

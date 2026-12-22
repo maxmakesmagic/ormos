@@ -1,6 +1,6 @@
 ---
 title: Masters Edition IV
-year: 2011
+released: '2011-01-10'
 category: Supplemental
 code: ME4
 archive: /en/articles/card-set-archive/undated/masters-edition-iv-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Ajani vs. Nicol Bolas'
-year: 2011
+released: '2011-09-02'
 category: Supplemental
 code: DDH
 archive: /en/articles/card-set-archive/undated/duel-decks-ajani-vs-nicol-bolas-card-set-archive-products-game-info

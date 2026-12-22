@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Venser vs. Koth'
-year: 2012
+released: '2012-03-30'
 category: Supplemental
 code: DDI
 archive: /en/articles/card-set-archive/undated/duel-decks-venser-vs-koth-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: Revised Edition
-year: 1994
+released: '1994-04-11'
 category: Core set
 code: 3ED
 archive: /en/articles/card-set-archive/undated/revised-edition-card-set-archive-products-game-info

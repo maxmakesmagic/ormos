@@ -32,7 +32,7 @@ archive_source:
 <div id="chest-page">
 <p id="chest-nav"><a href="/en/articles/treasure-chests/2019/08-13-card-list">← Earlier</a> · <a href="/en/articles/treasure-chests#year-2019">All 2019 lists</a> · <a href="/en/articles/treasure-chests/2020/01-15-card-list">Later →</a></p>
 <p id="chest-meta">Earliest capture here: November 17, 2019</p>
-<p><strong>Archive note:</strong> The original uses “Relative Drop Rate Delta” in the curated card list.</p>
+<div class="archive-note">The original uses “Relative Drop Rate Delta” in the curated card list.</div>
 <details id="capture-details"><summary>Sources and checksums (1)</summary><ul><li>2019-11-17 02:46:19 UTC · <a href="https://magic.wizards.com/en/MTGO/articles/archive/magic-online/treasure-chest-card-list-info">Original URL</a> · <a href="https://web.archive.org/web/20191117024619id_/https://magic.wizards.com/en/MTGO/articles/archive/magic-online/treasure-chest-card-list-info">Wayback</a> · Common Crawl: crawl-data/CC-MAIN-2019-47/segments/1573496668782.15/warc/CC-MAIN-20191117014405-20191117042405-00110.warc.gz, offset 512419534, length 97914<br>SHA-256: <code>b47e90acf32c30369dedce21c44806462602e65489ecfc89ce9c4710ef6fff55</code></li></ul></details>
 <div id="transcript">
 <p id="chest-sections"><a href="#b2">Treasure Chest Contents</a> · <a href="#b9">Variable Play Points</a> · <a href="#b12">Treasure Chest Curated Card List</a> · <a href="#b23">Curated Card List</a> · <a href="#b25">Curated Change List</a> · <a href="#b28">Treasure Chest Avatars</a></p>

@@ -69,7 +69,11 @@ archive_source:
   sha256: 92ebd92b229121aa2f5e304bc5f7dfc70132e4f56d85b207e3ceb21c78c8551b
 render_recovery: []
 ---
-> **Ormos archive note:** Wizards revised this page in place. The copy below is dated [April 12, 2021](/en/articles/treasure-chests/2021/04-12-card-list). See the [list for July 27, 2020](/en/articles/treasure-chests/2020/07-27-card-list) or [all Treasure Chest updates](/columns/treasure-chests).
+<div class="archive-note">
+
+Wizards revised this page in place. The copy below is dated [April 12, 2021](/en/articles/treasure-chests/2021/04-12-card-list). See the [list for July 27, 2020](/en/articles/treasure-chests/2020/07-27-card-list) or [all Treasure Chest updates](/columns/treasure-chests).
+
+</div>
 
 Treasure Chests are a type of prize on *Magic Online*! Details about Treasure Chest contents can be found in the dropdowns below.
 

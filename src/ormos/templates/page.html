@@ -16,6 +16,10 @@
 {% endif -%}
 {% block metadata %}{% endblock -%}
 <link rel="stylesheet" href="/assets/archive.css">
+{% if crossword is defined and crossword -%}
+<link rel="stylesheet" href="/assets/crossword.css">
+<script type="module" src="/assets/crossword.js"></script>
+{% endif -%}
 {% if script %}<script type="module" src="{{ script | escape_html }}"></script>{% endif %}
 {% if flash_script -%}
 <script src="/assets/ruffle/ruffle.js" defer></script>

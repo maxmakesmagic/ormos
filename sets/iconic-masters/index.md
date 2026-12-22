@@ -1,6 +1,6 @@
 ---
 title: Iconic Masters
-year: 2017
+released: '2017-11-17'
 category: Supplemental
 code: IMA
 related:

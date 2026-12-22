@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Nissa vs. Ob Nixilis'
-year: 2016
+released: '2016-09-02'
 category: Supplemental
 code: DDR
 source:

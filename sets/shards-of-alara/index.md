@@ -1,6 +1,6 @@
 ---
 title: Shards of Alara
-year: 2008
+released: '2008-10-03'
 category: Expansion
 code: ALA
 archive: /en/articles/card-set-archive/undated/shards-of-alara-card-set-archive-products-game-info

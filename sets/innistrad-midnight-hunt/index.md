@@ -1,6 +1,6 @@
 ---
 title: 'Innistrad: Midnight Hunt'
-year: 2021
+released: '2021-09-24'
 category: Expansion
 code: MID
 related:

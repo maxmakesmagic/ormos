@@ -1,6 +1,6 @@
 ---
 title: Modern Horizons 3
-year: 2024
+released: '2024-06-14'
 category: Supplemental
 code: MH3
 related:

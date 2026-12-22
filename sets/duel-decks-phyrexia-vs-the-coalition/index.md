@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Phyrexia vs. the Coalition'
-year: 2010
+released: '2010-03-19'
 category: Supplemental
 code: DDE
 archive: /en/articles/card-set-archive/undated/duel-decks-phyrexia-vs-the-coalition-card-set-archive-products-game-info

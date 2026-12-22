@@ -1,6 +1,6 @@
 ---
 title: 'Commander Legends: Battle for Baldur''s Gate'
-year: 2022
+released: '2022-06-10'
 category: Supplemental
 code: CLB
 related:

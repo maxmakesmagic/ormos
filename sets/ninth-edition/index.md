@@ -1,6 +1,6 @@
 ---
 title: Ninth Edition
-year: 2005
+released: '2005-07-29'
 category: Core set
 code: 9ED
 archive: /en/articles/card-set-archive/undated/core-set-ninth-edition-card-set-archive-products-game-info

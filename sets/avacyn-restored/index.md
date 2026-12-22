@@ -1,6 +1,6 @@
 ---
 title: Avacyn Restored
-year: 2012
+released: '2012-05-04'
 category: Expansion
 code: AVR
 archive: /en/articles/card-set-archive/undated/avacyn-restored-card-set-archive-products-game-info

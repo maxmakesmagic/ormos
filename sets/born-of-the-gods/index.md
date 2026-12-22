@@ -1,6 +1,6 @@
 ---
 title: Born of the Gods
-year: 2014
+released: '2014-02-07'
 category: Expansion
 code: BNG
 archive: /en/articles/card-set-archive/undated/born-of-the-gods-card-set-archive-products-game-info

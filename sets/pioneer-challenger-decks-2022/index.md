@@ -1,6 +1,6 @@
 ---
 title: Pioneer Challenger Decks 2022
-year: 2022
+released: '2022-11-04'
 category: Supplemental
 related:
 - label: Decklists

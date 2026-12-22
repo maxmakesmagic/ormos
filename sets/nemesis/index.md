@@ -1,6 +1,6 @@
 ---
 title: Nemesis
-year: 2000
+released: '2000-02-14'
 category: Expansion
 code: NEM
 archive: /en/articles/card-set-archive/undated/nemesis-card-set-archive-products-game-info

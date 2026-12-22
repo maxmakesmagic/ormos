@@ -1,6 +1,6 @@
 ---
 title: Ultimate Masters
-year: 2018
+released: '2018-12-07'
 category: Supplemental
 code: UMA
 related:

@@ -1,6 +1,6 @@
 ---
 title: Fate Reforged
-year: 2015
+released: '2015-01-23'
 category: Expansion
 code: FRF
 archive: /en/articles/card-set-archive/undated/fate-reforged-card-set-archive-products-game-info

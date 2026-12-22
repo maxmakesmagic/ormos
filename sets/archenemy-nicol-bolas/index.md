@@ -1,6 +1,6 @@
 ---
 title: 'Archenemy: Nicol Bolas'
-year: 2017
+released: '2017-06-16'
 category: Supplemental
 code: E01
 related:

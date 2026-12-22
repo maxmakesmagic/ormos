@@ -1,6 +1,6 @@
 ---
 title: Urza's Destiny
-year: 1999
+released: '1999-06-07'
 category: Expansion
 code: UDS
 archive: /en/articles/card-set-archive/undated/urzas-destiny-card-set-archive-products-game-info

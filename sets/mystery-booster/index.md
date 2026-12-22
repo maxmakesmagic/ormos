@@ -1,6 +1,6 @@
 ---
 title: Mystery Booster
-year: 2019
+released: '2019-11-07'
 category: Supplemental
 related:
 - label: Release notes

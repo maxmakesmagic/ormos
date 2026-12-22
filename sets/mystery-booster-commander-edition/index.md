@@ -1,6 +1,6 @@
 ---
 title: Mystery Booster Commander Edition
-year: 2026
+released: '2026-10-19'
 category: Supplemental
 code: MBC
 source:

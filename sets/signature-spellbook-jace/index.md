@@ -1,6 +1,6 @@
 ---
 title: 'Signature Spellbook: Jace'
-year: 2018
+released: '2018-06-15'
 category: Supplemental
 code: SS1
 related:

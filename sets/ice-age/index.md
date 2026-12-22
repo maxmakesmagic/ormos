@@ -1,6 +1,6 @@
 ---
 title: Ice Age
-year: 1995
+released: '1995-06'
 category: Expansion
 code: ICE
 archive: /en/articles/card-set-archive/undated/iceage-card-set-archive-products-game-info

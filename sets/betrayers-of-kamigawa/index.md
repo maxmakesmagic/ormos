@@ -1,6 +1,6 @@
 ---
 title: Betrayers of Kamigawa
-year: 2005
+released: '2005-02-04'
 category: Expansion
 code: BOK
 archive: /en/articles/card-set-archive/undated/betrayers-of-kamigawa-card-set-archive-products-game-info

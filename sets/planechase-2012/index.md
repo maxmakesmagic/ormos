@@ -1,6 +1,6 @@
 ---
 title: Planechase 2012
-year: 2012
+released: '2012-06-01'
 category: Supplemental
 code: PC2
 archive: /en/articles/card-set-archive/undated/planechase-2012-edition-card-set-archive-products-game-info

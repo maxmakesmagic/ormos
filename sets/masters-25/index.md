@@ -1,6 +1,6 @@
 ---
 title: Masters 25
-year: 2018
+released: '2018-03-16'
 category: Supplemental
 code: A25
 related:

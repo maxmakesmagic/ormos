@@ -1,6 +1,6 @@
 ---
 title: Dominaria
-year: 2018
+released: '2018-04-27'
 category: Expansion
 code: DOM
 related:

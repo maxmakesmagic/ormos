@@ -1,6 +1,6 @@
 ---
 title: Modern Horizons 2
-year: 2021
+released: '2021-06-18'
 category: Supplemental
 code: MH2
 related:

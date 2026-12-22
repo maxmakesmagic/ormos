@@ -1,6 +1,6 @@
 ---
 title: Lorwyn
-year: 2007
+released: '2007-10-12'
 category: Expansion
 code: LRW
 archive: /en/articles/card-set-archive/undated/lorwyn-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: Planeshift
-year: 2001
+released: '2001-02-05'
 category: Expansion
 code: PLS
 archive: /en/articles/card-set-archive/undated/planeshift-card-set-archive-products-game-info

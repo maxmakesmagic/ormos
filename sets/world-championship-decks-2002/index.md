@@ -1,6 +1,6 @@
 ---
 title: World Championship Decks 2002
-year: 2002
+released: '2002-11-05'
 category: Supplemental
 code: WC02
 source:

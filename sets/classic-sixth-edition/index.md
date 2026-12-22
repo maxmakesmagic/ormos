@@ -1,6 +1,6 @@
 ---
 title: Classic Sixth Edition
-year: 1999
+released: '1999-04-21'
 category: Core set
 code: 6ED
 archive: /en/articles/card-set-archive/undated/classic-sixth-edition-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: Guilds of Ravnica
-year: 2018
+released: '2018-10-05'
 category: Expansion
 code: GRN
 related:

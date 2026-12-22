@@ -1,6 +1,6 @@
 ---
 title: Commander Anthology Volume II
-year: 2018
+released: '2018-06-08'
 category: Supplemental
 code: CM2
 related:

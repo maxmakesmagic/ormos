@@ -1,6 +1,6 @@
 ---
 title: 'The Lord of the Rings: Tales of Middle-earth'
-year: 2023
+released: '2023-06-23'
 category: Supplemental
 code: LTR
 source:

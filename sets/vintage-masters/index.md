@@ -1,6 +1,6 @@
 ---
 title: Vintage Masters
-year: 2014
+released: '2014-06-16'
 category: Supplemental
 code: VMA
 archive: /en/articles/magiconline/undated/vintage-masters-card-set-archives-products-game-info

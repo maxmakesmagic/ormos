@@ -1,6 +1,6 @@
 ---
 title: 'Ravnica: City of Guilds'
-year: 2005
+released: '2005-10-07'
 category: Expansion
 code: RAV
 archive: /en/articles/card-set-archive/undated/ravnica-city-of-guilds-card-set-archive-products-game-info

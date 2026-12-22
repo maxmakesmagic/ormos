@@ -1,6 +1,6 @@
 ---
 title: Masters Edition II
-year: 2008
+released: '2008-09-22'
 category: Supplemental
 code: ME2
 archive: /en/articles/card-set-archive/undated/masters-edition-ii-card-set-archive-products-game-info

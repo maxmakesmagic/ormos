@@ -1,6 +1,6 @@
 ---
 title: 'Signature Spellbook: Chandra'
-year: 2020
+released: '2020-06-26'
 category: Supplemental
 code: SS3
 related:

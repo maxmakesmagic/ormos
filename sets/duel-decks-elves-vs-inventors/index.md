@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Elves vs. Inventors'
-year: 2018
+released: '2018-04-06'
 category: Supplemental
 code: DDU
 related:

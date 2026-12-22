@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Elves vs. Goblins'
-year: 2007
+released: '2007-11-16'
 category: Supplemental
 code: DD1
 archive: /en/articles/uncategorised/undated/productpage-ancillaryevergreen-dueldeckselvesvsgoblins

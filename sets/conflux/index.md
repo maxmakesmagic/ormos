@@ -1,6 +1,6 @@
 ---
 title: Conflux
-year: 2009
+released: '2009-02-06'
 category: Expansion
 code: CON
 archive: /en/articles/card-set-archive/undated/conflux-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: Outlaws of Thunder Junction
-year: 2024
+released: '2024-04-19'
 category: Expansion
 code: OTJ
 related:

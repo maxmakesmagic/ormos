@@ -1,6 +1,6 @@
 ---
 title: Masters Edition III
-year: 2009
+released: '2009-09-07'
 category: Supplemental
 code: ME3
 archive: /en/articles/card-set-archive/undated/masters-edition-iii-card-set-archive-products-game-info

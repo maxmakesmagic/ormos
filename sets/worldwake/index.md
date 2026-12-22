@@ -1,6 +1,6 @@
 ---
 title: Worldwake
-year: 2010
+released: '2010-02-05'
 category: Expansion
 code: WWK
 archive: /en/articles/card-set-archive/undated/worldwake-card-set-archive-products-game-info

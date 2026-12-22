@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Knights vs. Dragons'
-year: 2011
+released: '2011-04-01'
 category: Supplemental
 code: DDG
 archive: /en/articles/card-set-archive/undated/duel-decks-knights-vs-dragons-card-set-archive-products-game-info

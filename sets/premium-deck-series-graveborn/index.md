@@ -1,6 +1,6 @@
 ---
 title: 'Premium Deck Series: Graveborn'
-year: 2011
+released: '2011-11-18'
 category: Supplemental
 code: PD3
 archive: /en/articles/card-set-archive/undated/premium-deck-series-graveborn-card-set-archive-products-game-info

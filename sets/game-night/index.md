@@ -1,6 +1,6 @@
 ---
 title: Game Night
-year: 2018
+released: '2018-11-16'
 category: Supplemental
 code: GNT
 related:

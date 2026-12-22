@@ -1,6 +1,6 @@
 ---
 title: Commander 2018
-year: 2018
+released: '2018-08-10'
 category: Supplemental
 code: C18
 related:

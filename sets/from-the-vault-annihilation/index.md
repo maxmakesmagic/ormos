@@ -1,6 +1,6 @@
 ---
 title: 'From the Vault: Annihilation'
-year: 2014
+released: '2014-08-22'
 category: Supplemental
 code: V14
 archive: /en/articles/card-set-archive/undated/from-the-vault-annihilation-card-set-archive-products-game-info
