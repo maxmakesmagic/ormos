@@ -73,7 +73,7 @@ Welcome back to "On the Mirrodin Site," where we show off highlights from the [M
 
 ![](https://i.ormos.uk/05/7e/057e06d3cb9e23e2cac94612eb9eecc061e28d94f4825d4c8149dd0eccc161a0.jpg)  
 
-### Chapter One
+<h3 id="chapter-1">Chapter One</h3>
 
 The elves destroyed another shrine. It wasn't one that I'd made, but it didn't matter. Archdruid Benzir sent me to repair it as fast as possible. It was to the east of Temple Might, where the Rey-Goor creep is the worst. I'm not sure there are any beasts left there to honor, but I kept my mouth shut and did what I was told.
 
@@ -109,7 +109,7 @@ Just then the heavy metal doors swung open, and Benzir himself strode out.
 
 I saw Camik hurry down the steps and along the raised walkway toward the village gate. I waited until Benzir disappeared inside the hall and then hurried home where Kio-Father would be wondering I had been. Camik's words chilled me.
 
-### Chapter Two
+<h3 id="chapter-2">Chapter Two</h3>
 
 Just after dawn, the commons was packed with people. This wasn't unusual; many people gathered there before the heat of the midday sun. But this morning they were clumped around the south end of the commons. Someone was making a speech, his voice echoing loudly off the copper-stalls. I circled around the edge of the crowd and through the heads of the people I saw Camik. My heart lurched. Benzir himself had told the man to leave the temple grounds. When the archdruid found out about this, he would be very upset.
 
@@ -139,7 +139,7 @@ I knew where they would take Camik: the holding pen where they used to tame beas
 
 When I reached the cage, all was silent. A body lay face down on the floor in the center of the room and blood trickled from him. It was Camik, no doubt. I recognized his clothes. It had not been more than 20 minutes since he was standing in the square, his heart beating. I stepped closer and saw that his hands were tied behind his back. However he died, it hadn't been a fair fight. I hurried away with the feeling that no Sylvok was safe in the hands of Benzir.
 
-### Chapter Three
+<h3 id="chapter-3">Chapter Three</h3>
 
 Two days later, I was heading home through the Tangle when fear doubled me over. A sick feeling still lingered in my belly as I searched the glade for signs of life. But there was nothing to be seen.
 
@@ -177,7 +177,7 @@ I reeled back in surprise, but a hand steadied me and helped me onto a platform 
 
 "That is why our people must stop fighting each other. If we don't, soon there will be none of us left at all."
 
-### Chapter Four
+<h3 id="chapter-4">Chapter Four</h3>
 
 Once the beast had gone, I thanked the elf again and cautiously made my way back to my home. Kio-Father was waiting for me at the door, as if he knew something was wrong. He made me sweet tea and put a blanket around my shoulders. He busied himself with chores until I was ready to tell him what had happened.
 
@@ -205,7 +205,7 @@ Benzir's men tied us in a line like pack animals and handed us over to the talon
 
 Then the arrows began zinging through the air, puncturing our captors. I was never so happy to see the handiwork of elves. But they were not quick enough, and the talon-men began killing those ahead of me in line. In seconds, they were upon me. Their talons clawed at my throat, the sound of arrows sliced through the air, and I was lost to the world.
 
-### Chapter Five
+<h3 id="chapter-5">Chapter Five</h3>
 
 The black-haired elf was beside me when my eyes opened. I was lying under a soft blanket on the hard floor of a narrow corridor.
 
@@ -255,7 +255,7 @@ The next few days I spent shaping arrows. I was happy to do this task. I imagine
 
 We were on watch in the tower-tree. From this height, the world still looked beautiful and untouched. As often happens now, a dark creature shuffled into sight in the glade below us. It was part man, but with no flesh on its chest. I could see the branches of its rib cage. Its legs were mutilated, just spikes of rusty metal roped on with flesh strips. Its hands . . . I can't fathom how they did that to its hands. When it turned to me, its mouth was gone with sewn, rotted skin in its place. But I recognized the shape of the face, or what's left of it. Oh, Kio-Father, what have they done to you? 
 
-### Chapter Six
+<h3 id="chapter-6">Chapter Six</h3>
 
 "Get in and get out, Kessla," my friend told me. The black-haired elf who called himself Nee had become all that was left of my family. His black eyes looked at me with concern. "Are you sure you want to do this?"
 

@@ -73,7 +73,7 @@ Welcome back to "On the Mirrodin Site," where we show off highlights from the [M
 
 ![](https://i.ormos.uk/3f/56/3f566973734bfbbc02339e0bd2745d6f8384404f7bf4a250e4cdca52842f5b9d.jpg)  
 
-### Chapter One
+<h3 id="chapter-1">Chapter One</h3>
 
 I watched Minhu struggle with the sword. It wasn't a complicated form, but Minhu was small for his age, and his shoulders weak. I knew the rest of the young recruits in the squadron were watching him, judging his flaws.
 
@@ -105,7 +105,7 @@ I didn't say anything right away. I wasn't scheduled to ride for several weeks, 
 
 "I think there's a larger problem than bandits on the Manka Run."
 
-### Chapter Two
+<h3 id="chapter-2">Chapter Two</h3>
 
 In recent months, the Manka Run had become known as the most dangerous circuit of all the routes through the razorfields. It followed a road along the edge of the Liet Field, passing through several outlying settlements before looping back toward Bladehold. It could be done in a week but usually took two. I had taken Anton, Hyath, and Minhu, mainly to keep an eye on them. We were two days into the ride, just hours away from the small settlement called Ten Shields.
 
@@ -137,7 +137,7 @@ Either ride on. Or ride back. Those were our choices.
 
 Or worse. 
 
-### Chapter Three
+<h3 id="chapter-3">Chapter Three</h3>
 
 Decades ago, the settlement of Ten Shields had been the site of a formal accord between the Auriok and the leonin over the conflicted territory of Liet Field. The name "Ten Shields" came from the symbolic exchanging of shields between five Accorders and five leonin warriors. The Shields Accord enabled stable relations between the warring Auriok and leonin who shared the region. Now most of the children who lived in the settlement don't even remember where the name of their home had come from. Or that there had been a time when leonin and Auriok would rather fight each other than exchange a few words of conversation.
 
@@ -167,7 +167,7 @@ I rushed outside and saw him waving from one of the watchtowers on the southern 
 
 A dark line snaked across the horizon. A line of humanoid figures marched slowly, accompanied by unfamiliar creatures that I couldn't identify despite my years of experience. But I suspected this was the answer to the question of where the good people of the settlement had gone. I had just turned to give Anton his orders, when I heard Hyath cry a low, pitiful howl that stopped with unnatural abruptness. We weren't alone in Ten Shields after all.
 
-### Chapter Four
+<h3 id="chapter-4">Chapter Four</h3>
 
 In the seconds it took to cross the platform and look over the edge, Hyath was already dead. In the seconds it took to pull my dagger from my belt and hurl it toward their attacker, Minhu had been torn in half.
 
@@ -201,7 +201,7 @@ When we exited the walls, Anton had been ahead of me. If not for that, I would b
 
 Anton's death almost broke me. In him, there had been so much potential. In him, there was all the love of all our kin. In him, was the hope for our people. I permitted myself 20 seconds to grieve. Then I rode for Bladehold.
 
-### Chapter Five
+<h3 id="chapter-5">Chapter Five</h3>
 
 My mount had been named Leonie. She'd been my companion for four years. She knew the route between Ten Shields and Bladehold better than me. But she was lost.
 
@@ -241,7 +241,7 @@ The gates eased down. . . so slowly, it seemed. . . crashing shut and holding fi
 
 I had warned the city. Now I had to figure out a way to save it.
 
-### Chapter Six
+<h3 id="chapter-6">Chapter Six</h3>
 
 It was the seventh day of the siege of Bladehold, and Pilat had barely slept since it began. As captain of the meager force of soldiers and civilians that had been cobbled together to defend the city, he was in demand every second of every minute. And he wasn't sure how much longer he, or his beloved city, was going to last. 
 
