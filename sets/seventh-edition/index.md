@@ -86,16 +86,12 @@ Other Languages
 
 **Online Card Catalog**
 
-[![click here to open the Seventh Edition Card Catalog](https://i.ormos.uk/66/40/66405745c5a51117c207f7f3b1c73abf535c3058c1c4ed41acbb53089c613804.jpg)](/sets/seventh-edition/catalog)
-
-View all the cards of the set along with strategy tips in the\
+[<img class="archive-float-left" src="https://i.ormos.uk/66/40/66405745c5a51117c207f7f3b1c73abf535c3058c1c4ed41acbb53089c613804.jpg" width="40" height="70" alt="click here to open the Seventh Edition Card Catalog">](/sets/seventh-edition/catalog) View all the cards of the set along with strategy tips in the\
 [Seventh Edition Card Catalog](/sets/seventh-edition/catalog)
 
 **Art Preview**
 
-[![Seventh Edition Art Preview](https://i.ormos.uk/23/1f/231ffd706bc71f6a3c3eec7fd8cd081ce260b11f45e25bdedc6b2af280978ec8.jpg)](/sets/seventh-edition/art-preview)
-
-View the all new art of\
+[<img class="archive-float-left" src="https://i.ormos.uk/23/1f/231ffd706bc71f6a3c3eec7fd8cd081ce260b11f45e25bdedc6b2af280978ec8.jpg" width="40" height="70" alt="Seventh Edition Art Preview">](/sets/seventh-edition/art-preview) View the all new art of\
 *Seventh Edition*, in the\
 [Art Preview Gallery](/sets/seventh-edition/art-preview)
 

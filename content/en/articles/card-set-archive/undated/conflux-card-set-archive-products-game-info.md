@@ -71,7 +71,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/ac/dd/acdd04f333dfd1630ba4347b662cb7c2cb9c63ac07a412743ed8a21f9cd30060.png)*Conflux* is the second set in the Shards of Alara block. It’s a 145-card expansion set with randomly inserted premium cards.
+<img class="archive-float-left" src="https://i.ormos.uk/ac/dd/acdd04f333dfd1630ba4347b662cb7c2cb9c63ac07a412743ed8a21f9cd30060.png" width="45" height="28" alt="">*Conflux* is the second set in the Shards of Alara block. It’s a 145-card expansion set with randomly inserted premium cards.
 
 **Set Name:** *Conflux*  
 **Block:** Set 2 of 3 of the *Shards of Alara* Block  
@@ -111,4 +111,8 @@ Alara’s five shards are one again, igniting new magics and mayhem. It’s all 
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/04/7a/047a24dffd27d3b441e644f329bd2f470dcec78379f5d0817e149346e950bab1.png)FAQ](https://web.archive.org/web/20160719045023/http://archive.wizards.com/dci/downloads/EN_MTGCON%20FAQ%20121608.doc)
+
+</div>

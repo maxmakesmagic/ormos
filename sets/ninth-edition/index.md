@@ -33,24 +33,16 @@ There's a [brand new Fat Pack](/en/articles/arcana/2005/07-27-a-fatter-fat-pack-
 
 ## Game Features
 
-![](https://i.ormos.uk/02/00/02009a03eaa2eeda42a6224f7a29d40a8b787951a7f0095198e04f1f2b56eb86.jpg)
-
-**Ninth Edition**\
+<img class="archive-float-left" src="https://i.ormos.uk/02/00/02009a03eaa2eeda42a6224f7a29d40a8b787951a7f0095198e04f1f2b56eb86.jpg" width="73" height="101" alt=""> **Ninth Edition**\
 Look for *Core Set - Ninth Edition* products at your local retailer or hobby store. If you are new to **Magic**, the new Core Game has everything you need to get started.
 
-![](https://i.ormos.uk/29/65/2965edda1efd89d4734b07e4a786a2c7a933bfb41205c07ffee0bcf547027230.jpg)
-
-**[Rulebook PDF](https://web.archive.org/web/20060314150311/http://www.wizards.com/magic/rules/MTG9EDRulebook_EN.pdf)**\
+<img class="archive-float-left" src="https://i.ormos.uk/29/65/2965edda1efd89d4734b07e4a786a2c7a933bfb41205c07ffee0bcf547027230.jpg" width="73" height="102" alt=""> **[Rulebook PDF](https://web.archive.org/web/20060314150311/http://www.wizards.com/magic/rules/MTG9EDRulebook_EN.pdf)**\
 Check your facts, answer questions or just use the glossary. This Rulebook will help you understand the game. (1.0mb)
 
-![](https://i.ormos.uk/72/20/72204211b4d4c6d789875fd7bce9ea03441084600467751e467c949736342f6f.jpg)
-
-**[Online Manual PDF](https://web.archive.org/web/20060314150311/http://www.wizards.com/magic/rules/EN_Mol_Manual.pdf)**\
+<img class="archive-float-left" src="https://i.ormos.uk/72/20/72204211b4d4c6d789875fd7bce9ea03441084600467751e467c949736342f6f.jpg" width="73" height="100" alt=""> **[Online Manual PDF](https://web.archive.org/web/20060314150311/http://www.wizards.com/magic/rules/EN_Mol_Manual.pdf)**\
 Covers installation, setting up an account, learning to play online as well as play room info. (5.4mb)
 
-![](https://i.ormos.uk/01/19/01196b05e0963ccec48a53e503ef4f224fc71d3de20e31a8e3b083508d70bf7f.jpg)
-
-**Help Files**\
+<img class="archive-float-left" src="https://i.ormos.uk/01/19/01196b05e0963ccec48a53e503ef4f224fc71d3de20e31a8e3b083508d70bf7f.jpg" width="73" height="94" alt=""> **Help Files**\
 Rules FAQ ([HTML](/sets/ninth-edition/faq) | [RTF](https://web.archive.org/web/20060314150311/http://www.wizards.com/dci/downloads/NinthEdition_FAQ_EN.rtf))\
 [Sortable Checklist](/en/articles/feature/2005/07-25-ninth-edition-sortable-spoiler-2)\
 [Ninth Edition in Gatherer](https://gatherer.wizards.com/default.asp?first=1&last=100&term=&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=NinthEdition&colorfilter=All&output=spoiler&sort=name&x=39&y=22) (can be configured to be anything from a text checklist to a full spoiler)

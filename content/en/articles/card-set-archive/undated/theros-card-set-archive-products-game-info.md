@@ -83,7 +83,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/57/e2/57e2b2af3577022df7ebb56dadf4e6686a7496a68a6cbbd5839ff15758cbd409.png)**Set Name:** *Theros*  
+<img class="archive-float-left" src="https://i.ormos.uk/57/e2/57e2b2af3577022df7ebb56dadf4e6686a7496a68a6cbbd5839ff15758cbd409.png" width="48" height="28" alt="">**Set Name:** *Theros*\
 **Block:** *Theros* Block (1 of 3)  
 **Number of Cards:** 249  
 **Languages:** English, Chinese Simplified, Chinese Traditional, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish
@@ -140,7 +140,11 @@ Theros is ruled by an awe-inspiring pantheon of gods. Mortals tremble before the
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/38/e2/38e2faab9438717c6c981a0262536c5cabea034ed26c7844c76579abd00c4812.png)THEROS PRERELEASE PRIMER](/en/articles/top-decks/2013/09-16-prerelease-primer) [![](https://i.ormos.uk/e0/97/e0971fad495853708e63f6e357c926dda2cc552711fe414dad35e03bfcba8d4b.png)THEROS FAQ](/en/articles/feature/2013/09-16-theros-release-notes) [![](https://i.ormos.uk/ab/94/ab94020486d163b16920489b698d6573f7f8ac658455f78cfa29bafde22029da.png)THE MECHANICS OF THEROS](/en/articles/feature/2013/11-29-the-mechanics-of-theros)
+
+</div>
 
 ## MERCHANDISE
 

@@ -54,7 +54,7 @@ render_recovery:
 ---
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/e2/09/e209b5a9e0edb8f71ac6997f016865ac1b4109f5b8fb728e30eb783db192be2b.png)*Duel Decks: Heroes vs. Monsters* introduces six cards from the Greek-myth-based *Theros* set, new *Theros*-based art, and two new game mechanics: heroic and monstrosity.
+<img class="archive-float-left" src="https://i.ormos.uk/e2/09/e209b5a9e0edb8f71ac6997f016865ac1b4109f5b8fb728e30eb783db192be2b.png" width="47" height="28" alt="">*Duel Decks: Heroes vs. Monsters* introduces six cards from the Greek-myth-based *Theros* set, new *Theros*-based art, and two new game mechanics: heroic and monstrosity.
 
 **Set Name:** *Duel Decks: Heroes vs. Monsters*  
 **Number of Cards:** 60 per deck, 120 total

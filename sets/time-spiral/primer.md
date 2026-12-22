@@ -19,9 +19,7 @@ aliases:
 
 _Monday, September 18, 2006_
 
-![Time Spiral](https://i.ormos.uk/96/05/960593e0fc120fa1bcb869f4f9ac40d0781b8ea1adc8eebd079a45e3a1bccaf2.jpg)
-
-_Compiled by Mark L. Gottlieb, with contributions from Laurie Cheers, Jeff Jordan, and Lee Sharpe_
+<img class="archive-float-left" src="https://i.ormos.uk/96/05/960593e0fc120fa1bcb869f4f9ac40d0781b8ea1adc8eebd079a45e3a1bccaf2.jpg" width="230" height="132" alt="Time Spiral"> _Compiled by Mark L. Gottlieb, with contributions from Laurie Cheers, Jeff Jordan, and Lee Sharpe_
 
 _Document last modified August 30, 2006_
 

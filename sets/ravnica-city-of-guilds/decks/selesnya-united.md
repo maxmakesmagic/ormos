@@ -7,9 +7,7 @@ source:
   capture_id: 3662137
   sha256: 37c63e1c1d9843fb0bcb6695bba221207d130dc3bcf6e74d701a415914eda8bd
 ---
-![Selesnya United](https://i.ormos.uk/5e/08/5e08fd6520109bcac735dc539487591abb6532226d0328d645a0b8971ab9b5b9.jpg)
-
-*Ravnica: City of Guilds* Theme Deck
+<img class="archive-float-right" src="https://i.ormos.uk/5e/08/5e08fd6520109bcac735dc539487591abb6532226d0328d645a0b8971ab9b5b9.jpg" width="50" height="69" alt="Selesnya United"> *Ravnica: City of Guilds* Theme Deck
 
 [![Siege Wurm](https://i.ormos.uk/94/fa/94fa9da03a085b10a82e46bb6a0d91b2c1ce2ba692e641a41ef7640d3048d1e7.jpg)](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm)
 

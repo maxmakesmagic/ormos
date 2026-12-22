@@ -71,7 +71,7 @@ Everything you need in one ready-made deck. Includes 41 cards, a foil premium ra
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/7d/59/7d59afe676922434eccaf0f38d18180dec1dc8b45eb7295cc4b98f1794962ef4.png)The *2010 Core Set* features 249 black-bordered cards, including randomly inserted premium versions of all cards in the set. It is available in booster packs, intro packs, and fat packs.  
+<img class="archive-float-left" src="https://i.ormos.uk/7d/59/7d59afe676922434eccaf0f38d18180dec1dc8b45eb7295cc4b98f1794962ef4.png" width="52" height="28" alt="">The *2010 Core Set* features 249 black-bordered cards, including randomly inserted premium versions of all cards in the set. It is available in booster packs, intro packs, and fat packs.
   
 **Set Name:** *2010 Core Set*  
 **Number of Cards:** 249
@@ -121,4 +121,8 @@ Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers see
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/40/32/40328d26619914816b3b0dd6611b0b6b753c07c1a51815529e2021f4dcd8a37e.png)FAQ](https://web.archive.org/web/20160718094335/http://archive.wizards.com/dci/downloads/MTGM10FAQ20090702.rtf)
+
+</div>

@@ -71,9 +71,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/2a/bc/2abcdf19e35747bac299b6fc4ba041eb4a36ac54e7b07843b9d9e03fdc50cadc.png)
-
-This set features 248 black-bordered cards and marks the debut of colorless non-artifact creatures, instants, and sorceries, which can complement almost any deck.
+<img class="archive-float-left" src="https://i.ormos.uk/2a/bc/2abcdf19e35747bac299b6fc4ba041eb4a36ac54e7b07843b9d9e03fdc50cadc.png" width="31" height="28" alt=""> This set features 248 black-bordered cards and marks the debut of colorless non-artifact creatures, instants, and sorceries, which can complement almost any deck.
 
 **Set Name:** *Rise of the Eldrazi*  
 **Block:** Set 3 of 3 of the *Zendikar* Block  
@@ -124,4 +122,8 @@ This land of primal mana was lethal before its Eldrazi prisoners escaped. Now co
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/e9/ce/e9ceda2d35b52868841e054ab2078e45cef810d42f271c2725d45f2cf55c1916.png)FAQ](https://web.archive.org/web/20160719051013/http://archive.wizards.com/dci/downloads/roe_faq_20100407_en.rtf)
+
+</div>

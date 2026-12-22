@@ -74,15 +74,11 @@ Have questions about the new mechanics? In a rules quandry? Check out the *Judgm
 - [![Worldgorger Dragon](https://i.ormos.uk/08/5c/085c2b6ee91e96378c4908dcf7fff3d08e90e9a2853809e309b1acf7db697a49.jpg) Worldgorger Dragon](https://i.ormos.uk/2c/c1/2cc12c393a3b082b3b472cd38cd618a89a4e31026ffd49d1e6c391efb3da7871.jpg)
 - [![Golden Wish](https://i.ormos.uk/fa/d1/fad1e6fcb8cd528a4520f6853cfa8cb9ddbd4abde4f90513c971e6538a89488b.jpg) Golden Wish](https://i.ormos.uk/6f/01/6f011d1a37db4b456049de204c4888c3e680fe8606752e0022eff54e2dbd3061.jpg)
 
-![](https://i.ormos.uk/05/8f/058f016642ba55c296db9008e29b6325804ef5f1a0b5ccd80237641a4d5b0910.jpg)
-
-The day of *Judgment* has arrived. Book III of the *Odyssey* Cycle offers the finale to the saga of the Mirari
+<img class="archive-float-left" src="https://i.ormos.uk/05/8f/058f016642ba55c296db9008e29b6325804ef5f1a0b5ccd80237641a4d5b0910.jpg" width="80" height="132" alt=""> The day of *Judgment* has arrived. Book III of the *Odyssey* Cycle offers the finale to the saga of the Mirari
 
 [Read the Story Summary and Download a Sample Chapter!](/sets/judgment/story)
 
-![Will McDermott](https://i.ormos.uk/ab/20/ab20f423ede1a1fa2bc6690181257ff6f8be31aa4bd6e6c4d27e1f3f853714f8.jpg)
-
-Author Will McDermott offers a look into the making of the *Odyssey* Cycle storyline in **Caught in the Mirari's Wake**.
+<img class="archive-float-left" src="https://i.ormos.uk/ab/20/ab20f423ede1a1fa2bc6690181257ff6f8be31aa4bd6e6c4d27e1f3f853714f8.jpg" width="102" height="77" alt="Will McDermott"> Author Will McDermott offers a look into the making of the *Odyssey* Cycle storyline in **Caught in the Mirari's Wake**.
 - [Part 1](/en/articles/feature/2002/05-20-caught-in-the-miraris-wake-part-1).
 - [Part 2](/en/articles/feature/2002/05-27-caught-in-the-miraris-wake-part-2).
 - [Part 3](/en/articles/feature/2002/06-03-caught-in-the-miraris-wake-part-3).

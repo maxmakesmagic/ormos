@@ -23,7 +23,11 @@ And that means you're perfect for **Magic**.
 
 Download a custom made demo of the game that over 6 million people worldwide can't get enough of. That's because the original trading card game is still the best.
 
-[![](https://i.ormos.uk/6d/87/6d875b1dd346d4dfe1dcaac67efaa1216e7c5632fcc3bad96f6fa29dc0418244.jpg) Demo Download Page](https://web.archive.org/web/20020614071835/http://www.wizards.com/magic/starter/playmagic/index.asp?x=demo,,en)
+<div class="archive-image-links">
+
+[![](https://i.ormos.uk/6d/87/6d875b1dd346d4dfe1dcaac67efaa1216e7c5632fcc3bad96f6fa29dc0418244.jpg)<br>Demo Download Page](https://web.archive.org/web/20020614071835/http://www.wizards.com/magic/starter/playmagic/index.asp?x=demo,,en)
+
+</div>
 
 Get in the know. Learn the basics now and soon you'll be ready to compete in tournaments happening right in your town.
 
@@ -83,17 +87,13 @@ Spoiler List · Checklist · Other Languages
 
 **Online Card Catalog**
 
-[![Seventh Edition Card Catalog](https://i.ormos.uk/66/40/66405745c5a51117c207f7f3b1c73abf535c3058c1c4ed41acbb53089c613804.jpg)](/sets/seventh-edition/catalog)
-
-View all the cards of the set along with strategy tips in the
+[<img class="archive-float-left" src="https://i.ormos.uk/66/40/66405745c5a51117c207f7f3b1c73abf535c3058c1c4ed41acbb53089c613804.jpg" width="40" height="70" alt="Seventh Edition Card Catalog">](/sets/seventh-edition/catalog) View all the cards of the set along with strategy tips in the
 
 [*Seventh Edition* Card Catalog](/sets/seventh-edition/catalog)
 
 ## Advance Your Game
 
-[![](https://i.ormos.uk/29/c5/29c564e5560ad3a3b6b18fb8b4e30fd52acc993321dbd32a7064edb07df89504.jpg)](/sets/seventh-edition/minisite)
-
-Take your game to the next level with *Seventh Edition* Booster Packs and Theme Decks. [More Info...](/sets/seventh-edition/minisite)
+[<img class="archive-float-left" src="https://i.ormos.uk/29/c5/29c564e5560ad3a3b6b18fb8b4e30fd52acc993321dbd32a7064edb07df89504.jpg" width="100" height="83" alt="">](/sets/seventh-edition/minisite) Take your game to the next level with *Seventh Edition* Booster Packs and Theme Decks. [More Info...](/sets/seventh-edition/minisite)
 
 **Order Online**
 

@@ -71,9 +71,7 @@ Checklist
 
 **Story Summary**
 
-![Invasion novel](https://i.ormos.uk/44/78/4478e33a7fc6218f160f1a834d36898ffa2ed57bd93bfcd0ffe64e93e68e7cdb.jpg)
-
-Learn about the Phyrexian Invasion and download a sample chapter from the new book by J. Robert King in the [Invasion Storyline Summary](/sets/invasion/story).
+<img class="archive-float-left" src="https://i.ormos.uk/44/78/4478e33a7fc6218f160f1a834d36898ffa2ed57bd93bfcd0ffe64e93e68e7cdb.jpg" width="50" height="82" alt="Invasion novel"> Learn about the Phyrexian Invasion and download a sample chapter from the new book by J. Robert King in the [Invasion Storyline Summary](/sets/invasion/story).
 
 ## Exclusive Invasion Desktop Images
 

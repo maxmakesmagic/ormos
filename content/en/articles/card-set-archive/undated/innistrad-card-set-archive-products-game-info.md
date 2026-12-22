@@ -77,7 +77,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/ad/ab/adab51775db3ee2cb26f8ce7a73df37c476d4bebf53bc0ebb0ce2c70b80f77df.png)*Innistrad* features 264 black-bordered cards, including randomly inserted premium versions of cards. It’s the first set to feature double-faced **Magic** cards.
+<img class="archive-float-left" src="https://i.ormos.uk/ad/ab/adab51775db3ee2cb26f8ce7a73df37c476d4bebf53bc0ebb0ce2c70b80f77df.png" width="51" height="28" alt="">*Innistrad* features 264 black-bordered cards, including randomly inserted premium versions of cards. It’s the first set to feature double-faced **Magic** cards.
 
 **Set Name:** *Innistrad*  
 **Block:** Set 1 of 3 in the *Innistrad* Block  
@@ -131,4 +131,8 @@ On this plane, humanity is terrorized by vampires, werewolves, zombies, and ghou
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/56/01/560183eac70937dab7b948fc5ee3657c35f05ce66f0af9f423f997637af8fbe3.png)FAQ](/en/articles/feature/2011/09-16-innistrad-frequently-asked-questions) [![](https://i.ormos.uk/f5/37/f53767204ceece0808b34de5fec062863582f79445aefeac4cb91704fab547b0.png)ANNOUNCING INNISTRAD](/en/articles/arcana/2011/03-14-announcing-innistrad) [![](https://i.ormos.uk/0c/53/0c531b7a7d0a0e38c861f145a03ed62fc9d916f942b24f7cfa72198f7ef35a89.png)MECHANICS](/en/articles/feature/2011/08-29-innistrad-mechanics)
+
+</div>

@@ -40,7 +40,11 @@ render_recovery:
 ---
 **The last protections over Innistrad have faded. Ancient powers reach forth to corrupt the plane, and now Innistrad's fate rests in the hands of unlikely allies...**
 
-[![](https://i.ormos.uk/ae/05/ae05f8473cdcaeac1e09d95780e35040f81e353267ef80dd717f3c468253a82f.png)Discover Innistrad's Fate](https://web.archive.org/web/20160620165848/http://magic.wizards.com/node/1030591) 
+<div class="archive-section-links">
+
+[![](https://i.ormos.uk/ae/05/ae05f8473cdcaeac1e09d95780e35040f81e353267ef80dd717f3c468253a82f.png)Discover Innistrad's Fate](https://web.archive.org/web/20160620165848/http://magic.wizards.com/node/1030591)
+
+</div>
 
 ## Video Playlist
 

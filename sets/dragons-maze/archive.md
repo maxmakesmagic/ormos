@@ -46,7 +46,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/51/f6/51f6f6551973a36a289887b47d6cab3ae2dec03fc055c0cd6d48eb20a085d510.png)**Set Name:** *Dragon's Maze*\
+<img class="archive-float-left" src="https://i.ormos.uk/51/f6/51f6f6551973a36a289887b47d6cab3ae2dec03fc055c0cd6d48eb20a085d510.png" width="58" height="28" alt="">**Set Name:** *Dragon's Maze*\
 **Block:** *Return to Ravnica* (3 of 3)\
 **Number of Cards:** 156\
 **Languages:** English, Chinese Simplified, Chinese Traditional, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish
@@ -81,8 +81,16 @@ A worldwide cityscape of grand halls, decrepit slums, and ancient ruins. Looming
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/f5/2b/f52b2315136aca9807e3c316db3c71ac144a1b77d2af9163ed7a1398e6246bd8.png)PRIMER RELEASE](/en/articles/feature/2013/04-22-dragons-maze-prerelease-primer)
 [![](https://i.ormos.uk/58/1a/581aca4a4cf78d4ebfa8cf5778a272a8bb978ac195d19a47eecd1ce0b4062aac.png)FAQ](/en/articles/feature/2013/04-22-frequently-asked-questions)
 
+</div>
+
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/2b/37/2b37796b68cc0821626057e4a7395cc01252d99a31a6eda74379a3ba78464779.png)MECHANICS](/en/articles/feature/2013/04-08-the-mechanics-of-dragons-maze-2)
 [![](https://i.ormos.uk/de/b8/deb83fd419f62ee3e962f999f28d779828aaad24014dca9721bebc791364a0aa.png)DRAGON'S MAZE PRERELEASE ANNOUNCEMENT](/en/articles/arcana/2013/03-26-dragons-maze-prerelease)
+
+</div>

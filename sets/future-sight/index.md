@@ -51,9 +51,7 @@ Starting with *Time Spiral*, there has been a change in how premium cards are di
 
 ## Game Features
 
-[![Future Sight novel](https://i.ormos.uk/de/7e/de7e9e4a3799a171a47ba3c1d74b4dba67aa424b834a619dda5715cc6e3fdc1a.jpg)](/sets/future-sight/book)
-
-**Future Sight**\
+[<img class="archive-float-left" src="https://i.ormos.uk/de/7e/de7e9e4a3799a171a47ba3c1d74b4dba67aa424b834a619dda5715cc6e3fdc1a.jpg" width="82" height="135" alt="Future Sight novel">](/sets/future-sight/book) **Future Sight**\
 **Time Spiral Cycle, Book 3**\
 *by Scott McGough and John Delaney*
 

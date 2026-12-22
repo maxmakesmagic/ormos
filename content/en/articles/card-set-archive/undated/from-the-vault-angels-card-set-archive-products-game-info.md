@@ -45,7 +45,7 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-**![](https://i.ormos.uk/d2/2c/d22cc9cdf46d48fbae23f36a699b7f94e5cc94084648b523e958f26c0a0fdddc.png)Set Name:** *From The Vault: Angels*\
+**<img class="archive-float-left" src="https://i.ormos.uk/d2/2c/d22cc9cdf46d48fbae23f36a699b7f94e5cc94084648b523e958f26c0a0fdddc.png" width="80" height="60" alt="">Set Name:** *From The Vault: Angels*\
 **Twitter Hashtag:** [#MTGANGELS](http://twitter.com/hashtag/mtganh)  
 **Release Date:** August 21, 2015  
 **Magic Online Release Date**: October 12, 2015  

@@ -86,8 +86,6 @@ Table
 
 - [Rules Primer: Madness](/en/articles/rules-update/2002/01-24-rules-primer-madness) - 1/24/02
 
-![](https://i.ormos.uk/fc/08/fc08dd1817ef6b40b0ea32778c49570f33508aecdc978871e0a4e8d2d66c3784.jpg)
-
-Book II of the Odyssey Cycle, Chainer's Torment offers you a glimpse at the Madness and Nightmares of one of the Cabal's greatest Dementia Summoners as the Legacy of the Mirari continues to unfold.
+<img class="archive-float-left" src="https://i.ormos.uk/fc/08/fc08dd1817ef6b40b0ea32778c49570f33508aecdc978871e0a4e8d2d66c3784.jpg" width="80" height="125" alt=""> Book II of the Odyssey Cycle, Chainer's Torment offers you a glimpse at the Madness and Nightmares of one of the Cabal's greatest Dementia Summoners as the Legacy of the Mirari continues to unfold.
 
 [Read the Story Summary and Download a Sample Chapter!](/sets/torment/story)

@@ -71,9 +71,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/ea/f8/eaf804430e55cdad0791020e065bebe79c64fdbc8480b2a123faf386e020856f.png)
-
-The fourth set in the Lorwyn-Shadowmoor block, this 180-card expansion set has randomly inserted premium cards and two new mechanics: Chroma and Retrace.
+<img class="archive-float-left" src="https://i.ormos.uk/ea/f8/eaf804430e55cdad0791020e065bebe79c64fdbc8480b2a123faf386e020856f.png" width="58" height="28" alt=""> The fourth set in the Lorwyn-Shadowmoor block, this 180-card expansion set has randomly inserted premium cards and two new mechanics: Chroma and Retrace.
 
 **Set Name:** *Eventide*  
 **Block:** Set 4 of 4 of the *Lorwyn-Shadowmoor* Block  
@@ -105,4 +103,8 @@ This plane has two states: one is a sunny utopia with a thriving storybook commu
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/54/e4/54e4ee9c4e987d90f26dedb515e70504ff0c3baab8f14d9c3d2fcd3299fb4acc.png)FAQ](https://web.archive.org/web/20160719045008/http://archive.wizards.com/dci/downloads/EN_MTGEVE%20FAQ%20070808.doc)
+
+</div>

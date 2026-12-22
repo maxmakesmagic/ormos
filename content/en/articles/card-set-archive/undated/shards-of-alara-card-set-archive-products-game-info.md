@@ -71,7 +71,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/82/f9/82f9177c507477a7cf82f6437614d6e9862362ec8114b7dae674e3d3b7e44271.png)*Shards of Alara* is the first set in the *Shards of Alara* block. It’s a 249-card expansion set with randomly inserted premium cards.
+<img class="archive-float-left" src="https://i.ormos.uk/82/f9/82f9177c507477a7cf82f6437614d6e9862362ec8114b7dae674e3d3b7e44271.png" width="45" height="28" alt="">*Shards of Alara* is the first set in the *Shards of Alara* block. It’s a 249-card expansion set with randomly inserted premium cards.
 
 **Set Name:** *Shards of Alara*  
 **Block:** Set 1 of 3 of the *Shards of Alara* Block  
@@ -133,4 +133,8 @@ Alara’s five shards are one again, igniting new magics and mayhem. It’s all 
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/7d/4c/7d4cbfdd4f4e322e7e265beccb8f486ecfa63d6277425eca48ec19cd20e6ef94.png)FAQ](https://web.archive.org/web/20160719044817/http://archive.wizards.com/dci/downloads/EN_MTGALA%20FAQ%20092308.doc)
+
+</div>

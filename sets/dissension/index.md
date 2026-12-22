@@ -39,9 +39,7 @@ After all that it's time to get out there and get your hands on the cards. Disse
 
 ## Game Features
 
-[![Dissension novel](https://i.ormos.uk/cd/e0/cde0fe54c51dd77ac1e8ec49f922a9d6a69b727b3a3543f033b903a22b385bc4.jpg)](/sets/dissension/book)
-
-**Dissension: The Ravnica Cycle, Book III**\
+[<img class="archive-float-left" src="https://i.ormos.uk/cd/e0/cde0fe54c51dd77ac1e8ec49f922a9d6a69b727b3a3543f033b903a22b385bc4.jpg" width="82" height="135" alt="Dissension novel">](/sets/dissension/book) **Dissension: The Ravnica Cycle, Book III**\
 *by Cory J. Herndon*
 
 The Rakdos cultists bloody the streets with a viciousness matched only by the Boros angels’ attempts to eradicate them.As it is, the dead outnumber the living. The Guildpact is torn by dissension. And the guildmasters are under attack.

@@ -91,13 +91,11 @@ Himself.
 
 The end of the Kami War is at hand, and the barrier between the material and spirit worlds is eroding. As *Saviors of Kamigawa* wraps up the Kamigawa storyline, the war once more comes down to legendary warriors and mages on each side. And the legends behind the Legends will once more be presented right here.
 
-![](https://i.ormos.uk/4c/a6/4ca65501c6d2ebb674343e8f67df3feebd561c8d1b30bee9d7748e216c573ab0.jpg)
-
-As the war reaches its endgame, other stories are unfolding across the land. As the veil ruptures (due to the daimyo Konda's extraction of a kami from the spirit realm), humans and spirits are crossing over with alarming frequency. There are wheels within wheels as ancient kami take advantage of the situation for their own unguessable goals. There are humans that serve the *oni* and humans that deceive them.
+<img class="archive-float-left" src="https://i.ormos.uk/4c/a6/4ca65501c6d2ebb674343e8f67df3feebd561c8d1b30bee9d7748e216c573ab0.jpg" width="222" height="175" alt=""> As the war reaches its endgame, other stories are unfolding across the land. As the veil ruptures (due to the daimyo Konda's extraction of a kami from the spirit realm), humans and spirits are crossing over with alarming frequency. There are wheels within wheels as ancient kami take advantage of the situation for their own unguessable goals. There are humans that serve the *oni* and humans that deceive them.
 
 For the next five weeks, we'll spotlight five of the set's Legends and provide an invaluable look at their motivations, their histories, and their stories.
 
-[![Orb of Insight - Saviors of Kamigawa](https://i.ormos.uk/64/0b/640b02a532273f6c687e66b0477504ee6bf0a1da7192517b709c827f32841b6c.jpg)](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/orbofinsight_saviors.asp) And not only that, but the **[Orb of Insight](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/orbofinsight_saviors.asp)** is back, giving a look into the future and showing off the secrets of *Saviors of Kamigawa*!
+[<img class="archive-float-right" src="https://i.ormos.uk/64/0b/640b02a532273f6c687e66b0477504ee6bf0a1da7192517b709c827f32841b6c.jpg" width="205" height="100" alt="Orb of Insight - Saviors of Kamigawa">](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/orbofinsight_saviors.asp) And not only that, but the **[Orb of Insight](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/orbofinsight_saviors.asp)** is back, giving a look into the future and showing off the secrets of *Saviors of Kamigawa*!
 
 And be sure to attend the [Release Tournaments](https://web.archive.org/web/20071122194053/http://www.wizards.com/default.asp?x=events/magic/release) on June 3, 4, or 5 (check [the schedule](https://web.archive.org/web/20071122194053/http://www.wizards.com/default.asp?x=events/magic/release) to see when the one closest to you is)!
 
@@ -107,43 +105,43 @@ And be sure to attend the [Release Tournaments](https://web.archive.org/web/2007
 
 Welcome to the *Saviors of Kamigawa* Card Previews Archive page! Once card previews have started on **magicthegathering.com** (on May 9; mark your calendars!) you'll be able to come here for a convenient look at all the cards that have already been shown. If you want the latest scoop, you'll still want to go to **magicthegathering.com**, because that's where all the newest cards will be shown. But once they've been previewed, they'll all be archived right here for easy access.
 
-[![Arashi, the Sky Asunder](https://i.ormos.uk/b7/6e/b76e46d8ecc3a1d238359c90098af86edf0a1072e8c89159e54b9d7876353e54.jpg) Arashi, the Sky Asunder](/en/articles/latestdevelopments/2005/05-20-the-sky-is-falling)\
+[<img class="archive-float-left" src="https://i.ormos.uk/b7/6e/b76e46d8ecc3a1d238359c90098af86edf0a1072e8c89159e54b9d7876353e54.jpg" width="100" height="139" alt="Arashi, the Sky Asunder"> Arashi, the Sky Asunder](/en/articles/latestdevelopments/2005/05-20-the-sky-is-falling)\
 *by Aaron Forsythe*
 
-[![Hand of Cruelty](https://i.ormos.uk/ad/b5/adb5891841d844d31dc5a934bd9616ca88dabadcf10511d8de2943dc10caddbe.jpg) Hand of Cruelty](/en/articles/swimmingwithsharks/2005/05-19-rebirth-of-the-villain)\
+[<img class="archive-float-left" src="https://i.ormos.uk/ad/b5/adb5891841d844d31dc5a934bd9616ca88dabadcf10511d8de2943dc10caddbe.jpg" width="100" height="139" alt="Hand of Cruelty"> Hand of Cruelty](/en/articles/swimmingwithsharks/2005/05-19-rebirth-of-the-villain)\
 *by Mike Flores*
 
-[![Rushing-Tide Zubera](https://i.ormos.uk/f7/fa/f7fa588ef1b8c7f9655b668df59530e88f97e70f21d09c1a913fb962ce13e3ce.jpg) Rushing-Tide Zubera](/en/articles/seriousfun/2005/05-18-let-the-tide-rush-in)\
+[<img class="archive-float-left" src="https://i.ormos.uk/f7/fa/f7fa588ef1b8c7f9655b668df59530e88f97e70f21d09c1a913fb962ce13e3ce.jpg" width="100" height="139" alt="Rushing-Tide Zubera"> Rushing-Tide Zubera](/en/articles/seriousfun/2005/05-18-let-the-tide-rush-in)\
 *by Anthony Alongi*
 
-[![Barrel Down Sokenzan](https://i.ormos.uk/6f/3e/6f3e2555017cdf8672adb5f175fcb077439ad978ca1f7a80d5cd0293f00f5a20.jpg) Barrel Down Sokenzan](/en/articles/houseofcards/2005/05-17-barrel-of-fun)\
+[<img class="archive-float-left" src="https://i.ormos.uk/6f/3e/6f3e2555017cdf8672adb5f175fcb077439ad978ca1f7a80d5cd0293f00f5a20.jpg" width="100" height="139" alt="Barrel Down Sokenzan"> Barrel Down Sokenzan](/en/articles/houseofcards/2005/05-17-barrel-of-fun)\
 *by Mark Gottlieb*
 
-[![Kagemaro, First to Suffer](https://i.ormos.uk/b8/a4/b8a442d8b7a3c31531f95b27853592d705895b8b3bf79c939f5f2e0b61d5c0c7.jpg) Kagemaro, First to Suffer](/en/articles/makingmagic/2005/05-16-the-sunll-come-out-to-maro)\
+[<img class="archive-float-left" src="https://i.ormos.uk/b8/a4/b8a442d8b7a3c31531f95b27853592d705895b8b3bf79c939f5f2e0b61d5c0c7.jpg" width="100" height="139" alt="Kagemaro, First to Suffer"> Kagemaro, First to Suffer](/en/articles/makingmagic/2005/05-16-the-sunll-come-out-to-maro)\
 *by Mark Rosewater*
 
-[![Okina Nightwatch](https://i.ormos.uk/97/6b/976b86910ce235b032ef5197070c8ad3ab93cb08bdc181ea4a783264ebdbaef8.jpg) Okina Nightwatch](/en/articles/feature/2005/05-16-saviors-of-kamigawa-prerelease-primer)\
+[<img class="archive-float-left" src="https://i.ormos.uk/97/6b/976b86910ce235b032ef5197070c8ad3ab93cb08bdc181ea4a783264ebdbaef8.jpg" width="100" height="139" alt="Okina Nightwatch"> Okina Nightwatch](/en/articles/feature/2005/05-16-saviors-of-kamigawa-prerelease-primer)\
 *by Brian David-Marshall*
 
-[![Sasaya, Orochi Ascendant](https://i.ormos.uk/78/2a/782adda16dea31bb2d4e719a07bfda345d1eb9b9052cd33ce1b3f2a2a50d4037.jpg) Sasaya, Orochi Ascendant](/en/articles/saturdayschool/2005/05-14-the-ascension-begins)\
+[<img class="archive-float-left" src="https://i.ormos.uk/78/2a/782adda16dea31bb2d4e719a07bfda345d1eb9b9052cd33ce1b3f2a2a50d4037.jpg" width="100" height="139" alt="Sasaya, Orochi Ascendant"> Sasaya, Orochi Ascendant](/en/articles/saturdayschool/2005/05-14-the-ascension-begins)\
 *by John Carter*
 
-[![Thoughts of Ruin](https://i.ormos.uk/80/23/8023c6559459079a1ed75b3664f239e46ead4408c27c4f3195cb4e39a3a0f03d.jpg) Thoughts of Ruin](/en/articles/latestdevelopments/2005/05-13-talk-to-the-hand)\
+[<img class="archive-float-left" src="https://i.ormos.uk/80/23/8023c6559459079a1ed75b3664f239e46ead4408c27c4f3195cb4e39a3a0f03d.jpg" width="100" height="139" alt="Thoughts of Ruin"> Thoughts of Ruin](/en/articles/latestdevelopments/2005/05-13-talk-to-the-hand)\
 *by Aaron Forsythe*
 
-[![Promise of Bunrei](https://i.ormos.uk/4b/f1/4bf1b860daf10de40a06f8bb6ff0b12d7941a36af1633b84ae435e09215f48fe.jpg) Promise of Bunrei](/en/articles/swimmingwithsharks/2005/05-12-promising-newcomer)\
+[<img class="archive-float-left" src="https://i.ormos.uk/4b/f1/4bf1b860daf10de40a06f8bb6ff0b12d7941a36af1633b84ae435e09215f48fe.jpg" width="100" height="139" alt="Promise of Bunrei"> Promise of Bunrei](/en/articles/swimmingwithsharks/2005/05-12-promising-newcomer)\
 *by Mike Flores*
 
-[![Cloudhoof Kirin](https://i.ormos.uk/1d/48/1d4804e9fb638004f0a799c0d36f395fe2d19553b21224c1c1e241b527a0ce6b.jpg) Cloudhoof Kirin](/en/articles/singlecardstrategies/2005/05-11-cloudhoof-kirin)\
+[<img class="archive-float-left" src="https://i.ormos.uk/1d/48/1d4804e9fb638004f0a799c0d36f395fe2d19553b21224c1c1e241b527a0ce6b.jpg" width="100" height="139" alt="Cloudhoof Kirin"> Cloudhoof Kirin](/en/articles/singlecardstrategies/2005/05-11-cloudhoof-kirin)\
 *by Adrian Sullivan*
 
-[![Measure of Wickedness](https://i.ormos.uk/6e/b4/6eb494bdfce7e1c276c5bc6dbf6dae5f7ade7c29f1273f2d1a55d2fbd9aa54a1.jpg) Measure of Wickedness](/en/articles/houseofcards/2005/05-10-measure-for-measure)\
+[<img class="archive-float-left" src="https://i.ormos.uk/6e/b4/6eb494bdfce7e1c276c5bc6dbf6dae5f7ade7c29f1273f2d1a55d2fbd9aa54a1.jpg" width="100" height="139" alt="Measure of Wickedness"> Measure of Wickedness](/en/articles/houseofcards/2005/05-10-measure-for-measure)\
 *by Mark Gottlieb*
 
-[![Enduring Ideal](https://i.ormos.uk/7d/21/7d2120255bf42839895e0d97864384afa391da27b0c87b315f8ad0527c04fcd4.jpg) Enduring Ideal](https://web.archive.org/web/20071122194053/http://www.wizards.com/default.asp?x=mtgcom/epic/mr175)\
+[<img class="archive-float-left" src="https://i.ormos.uk/7d/21/7d2120255bf42839895e0d97864384afa391da27b0c87b315f8ad0527c04fcd4.jpg" width="100" height="139" alt="Enduring Ideal"> Enduring Ideal](https://web.archive.org/web/20071122194053/http://www.wizards.com/default.asp?x=mtgcom/epic/mr175)\
 *by Mark Rosewater*
 
-[![Michiko Konda, Truth Seeker](https://i.ormos.uk/ed/88/ed88229012d37a196b7c40a5ebb67c8066d0b0d5a0c5b67be7b7948c6474f866.jpg) Michiko Konda, Truth Seeker](/en/articles/feature/2005/05-09-saving-grace-taking-a-last-look-at-kamigawa)\
+[<img class="archive-float-left" src="https://i.ormos.uk/ed/88/ed88229012d37a196b7c40a5ebb67c8066d0b0d5a0c5b67be7b7948c6474f866.jpg" width="100" height="139" alt="Michiko Konda, Truth Seeker"> Michiko Konda, Truth Seeker](/en/articles/feature/2005/05-09-saving-grace-taking-a-last-look-at-kamigawa)\
 *by Rei Nakazawa*
 
 <h2 id="downloads">Downloads</h2>

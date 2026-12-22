@@ -47,7 +47,7 @@ The *Planeshift* expansion includes randomly inserted foil-finished premium card
 
 Read the [Planeshift FAQ](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/expert/planeshift/planeshift_faq.txt) for more info.
 
-![Planeshift novel](https://i.ormos.uk/8c/bb/8cbb878d8ad47a6f1871f7d494c8c95cbf7771173860080c37f4112cf1caeedd.jpg)[Novel Sample Chapter](/sets/planeshift/book)\
+<img class="archive-float-left" src="https://i.ormos.uk/8c/bb/8cbb878d8ad47a6f1871f7d494c8c95cbf7771173860080c37f4112cf1caeedd.jpg" width="36" height="60" alt="Planeshift novel">[Novel Sample Chapter](/sets/planeshift/book)\
 Read the [story summary](/sets/planeshift/story) and first chapter of Planeshift by J. Robert King.
 
 ## Cardlists
@@ -80,9 +80,7 @@ Other Languages
 
 **Art Preview**
 
-![](https://i.ormos.uk/00/67/0067577e237a5baafd13b18e4db4c59589254801a6ca9e587c42cc503587db85.jpg)
-
-View the art and flavor of *Planeshift*, in the [Art Gallery](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/expert/planeshift/art_preview.asp)
+<img class="archive-float-left" src="https://i.ormos.uk/00/67/0067577e237a5baafd13b18e4db4c59589254801a6ca9e587c42cc503587db85.jpg" width="44" height="60" alt=""> View the art and flavor of *Planeshift*, in the [Art Gallery](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/expert/planeshift/art_preview.asp)
 
 ## Exclusive Planeshift Desktop Images
 

@@ -77,9 +77,7 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/eb/69/eb698bee20699ab504d737ec15ff54820b5c8efa9070ed744b7c4ca09264c564.png)
-
-This 301-card expansion set features randomly inserted premium cards, mono-colored hybrid cards, and four new game mechanics: Wither, Persist, Untap, and Conspire.
+<img class="archive-float-left" src="https://i.ormos.uk/eb/69/eb698bee20699ab504d737ec15ff54820b5c8efa9070ed744b7c4ca09264c564.png" width="69" height="28" alt=""> This 301-card expansion set features randomly inserted premium cards, mono-colored hybrid cards, and four new game mechanics: Wither, Persist, Untap, and Conspire.
 
 **Set Name:** *Shadowmoor*  
 **Block:** Set 3 of 4 of the *Lorwyn-Shadowmoor* Block  
@@ -111,4 +109,8 @@ This plane has two states: one is a sunny utopia with a thriving storybook commu
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/1d/ab/1dabdd865058b11479ef17dd7ae5a09f69ece3e20e17c1b9b26d6ed5572e2b57.png)FAQ](https://web.archive.org/web/20160719043931/http://archive.wizards.com/dci/downloads/MTGSHM%20FAQ%20042108.doc)
+
+</div>

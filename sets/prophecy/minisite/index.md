@@ -55,15 +55,11 @@ Find out about the new Game Features in *Prophecy* and the *Mercadian Masques* b
 
 ## Storyline
 
-![](https://i.ormos.uk/f3/05/f30545f0d8602bb53b1d31e066e9be047e05e9c32e3928fb2f90631ef9f75759.jpg)
-
-**New Story!**
+<img class="archive-float-left" src="https://i.ormos.uk/f3/05/f30545f0d8602bb53b1d31e066e9be047e05e9c32e3928fb2f90631ef9f75759.jpg" width="42" height="56" alt=""> **New Story!**
 
 Barrin has been sent to Jamuraa to investigate the Prophecy. Now you can read [Barrin's Journal](https://web.archive.org/web/20000619002524/http://www.wizards.com/Magic/expert/prophecy/barrins_journal_welcome.asp).
 
-[![The Prophecy Novel](https://i.ormos.uk/27/51/275153ad6958bd619f9f91f8d730c7bb378763a6d9fd8208b81a5c1a4f1b1fb6.jpg)](https://web.archive.org/web/20000619002524/http://www.wizards.com/books/magic/product.asp?TSR21570)
-
-**War in Jamuraa!**
+[<img class="archive-float-left" src="https://i.ormos.uk/27/51/275153ad6958bd619f9f91f8d730c7bb378763a6d9fd8208b81a5c1a4f1b1fb6.jpg" width="42" height="67" alt="The Prophecy Novel">](https://web.archive.org/web/20000619002524/http://www.wizards.com/books/magic/product.asp?TSR21570) **War in Jamuraa!**
 
 Even with Teferi's help, can the Jamuraan League hold back the might of Keld?
 
@@ -83,7 +79,11 @@ Spoiler List · Checklist · Other Languages
 
 **Check out these other famous cards!**
 
-[![The other Avatars](https://i.ormos.uk/43/f4/43f4fcb19f2be8eea12e0840eae73bf4a4da8aa40c1809e339500e0684a38de9.jpg) Click Here For More Cards](https://web.archive.org/web/20000619002524/http://www.wizards.com/Magic/expert/prophecy/famous.asp)
+<div class="archive-image-links">
+
+[![The other Avatars](https://i.ormos.uk/43/f4/43f4fcb19f2be8eea12e0840eae73bf4a4da8aa40c1809e339500e0684a38de9.jpg)<br>Click Here For More Cards](https://web.archive.org/web/20000619002524/http://www.wizards.com/Magic/expert/prophecy/famous.asp)
+
+</div>
 
 ## Theme Decks:
 
@@ -107,9 +107,7 @@ Distress
 
 ## Art Preview
 
-![Prophecy Art Preview](https://i.ormos.uk/05/5b/055b5a861e4e2307d69c75da8b6cd6457d74db9ab7c3d34222d2f01923d8a386.jpg)
-
-[click here to begin](https://web.archive.org/web/20000619002524/http://www.wizards.com/Magic/expert/prophecy/Preview1.html)
+<img class="archive-float-left" src="https://i.ormos.uk/05/5b/055b5a861e4e2307d69c75da8b6cd6457d74db9ab7c3d34222d2f01923d8a386.jpg" width="50" height="38" alt="Prophecy Art Preview"> [click here to begin](https://web.archive.org/web/20000619002524/http://www.wizards.com/Magic/expert/prophecy/Preview1.html)
 
 Looking for an artist?
 
@@ -117,9 +115,7 @@ Try our searchable [Artist List](https://web.archive.org/web/20000619002524/http
 
 **Order Online**
 
-![Prophecy 15 - Card Booster Pack](https://i.ormos.uk/1a/86/1a86b22ad8cd9d42a02272e839e985aa53fd9ee4d098a0865ac435ce01a3dcdd.jpg)
-
-**15 Card Booster Packs** A Great Prophecy is unfolding. Open your *Prophecy* booster packs and unleash the dangerous bite of Rhystic magic and harness the strategies of the Avatars. Within you will find the power of the Winds that will prevail in the coming war.
+<img class="archive-float-left" src="https://i.ormos.uk/1a/86/1a86b22ad8cd9d42a02272e839e985aa53fd9ee4d098a0865ac435ce01a3dcdd.jpg" width="60" height="98" alt="Prophecy 15 - Card Booster Pack"> **15 Card Booster Packs** A Great Prophecy is unfolding. Open your *Prophecy* booster packs and unleash the dangerous bite of Rhystic magic and harness the strategies of the Avatars. Within you will find the power of the Winds that will prevail in the coming war.
 
 ![Prophecy - 60 Card Theme Decks](https://i.ormos.uk/b1/b4/b1b4ca58313e272efb49035bb37a38844bff5b239a178e5c3234e2da71a9332a.jpg)
 

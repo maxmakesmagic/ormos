@@ -89,9 +89,7 @@ Kamigawa is a land of infinite stories, and *Betrayers of Kamigawa* continues to
 
 [Betrayers of Kamiagawa Frequently Asked Questions](https://web.archive.org/web/20060310211615/http://www.wizards.com/dci/downloads/BOKFAQ010605_EN.doc)
 
-![](https://i.ormos.uk/64/6a/646a5b9d1bfd2cf7c512856108e3a1f39123450fb538707b28e1e1c7f20b598b.jpg)
-
-Kamigawa is still a world of Kami, Orochi, and Nezumi, a place where the spiritual and "real" worlds intermingle, but the Kami War has changed things. The schism between the kakuriyo and utsushiyo has effects no one can guess. The mighty patron kami are no longer so easily appeased. And Konda's mighty samurai have been devastated by an unexpected attack.
+<img class="archive-float-left" src="https://i.ormos.uk/64/6a/646a5b9d1bfd2cf7c512856108e3a1f39123450fb538707b28e1e1c7f20b598b.jpg" width="222" height="183" alt=""> Kamigawa is still a world of Kami, Orochi, and Nezumi, a place where the spiritual and "real" worlds intermingle, but the Kami War has changed things. The schism between the kakuriyo and utsushiyo has effects no one can guess. The mighty patron kami are no longer so easily appeased. And Konda's mighty samurai have been devastated by an unexpected attack.
 
 So who are the *Betrayers of Kamigawa*? In a sense, everybody is. As the war heats up, there are spirits turning on spirits and humans turning on humans. Alliances are tossed aside for momentary benefits and longstanding rivalries become full-blown blood feuds.
 
@@ -103,40 +101,40 @@ Over the next five weeks, we'll profile five Legends from the world of *Betrayer
 
 Welcome to the *Betrayers of Kamigawa* Card Previews Archive page! Once card previews have started on **magicthegathering.com** (on January 10; mark your calendars!) you'll be able to come here for a convenient look at all the cards that have already been shown. If you want the latest scoop, you'll still want to go to **magicthegathering.com**, because that's where all the newest cards will be shown. But once they've been previewed, they'll all be archived right here for easy access.
 
-[![Shining Shoal](https://i.ormos.uk/fe/80/fe80fe8cd2049f93dfda6b65b431bd4a790d5cd1f79a1d1245228706fb3fc47d.jpg) Shining Shoal](/en/articles/latestdevelopments/2005/01-21-beware-the-shining)\
+[<img class="archive-float-left" src="https://i.ormos.uk/fe/80/fe80fe8cd2049f93dfda6b65b431bd4a790d5cd1f79a1d1245228706fb3fc47d.jpg" width="100" height="139" alt="Shining Shoal"> Shining Shoal](/en/articles/latestdevelopments/2005/01-21-beware-the-shining)\
 *by Aaron Forsythe*
 
-[![Mirror Gallery](https://i.ormos.uk/2b/35/2b35d41b9e99014adb5ba440f41c83bd5415e4f73d80ead6bd4ddb66fef759b1.jpg) Mirror Gallery](/en/articles/houseofcards/2005/01-20-mirror-gallery-yrellag-rorrim)\
+[<img class="archive-float-left" src="https://i.ormos.uk/2b/35/2b35d41b9e99014adb5ba440f41c83bd5415e4f73d80ead6bd4ddb66fef759b1.jpg" width="100" height="139" alt="Mirror Gallery"> Mirror Gallery](/en/articles/houseofcards/2005/01-20-mirror-gallery-yrellag-rorrim)\
 *by Mark Gottlieb*
 
-[![Ink-Eyes, Servant of Oni](https://i.ormos.uk/b2/16/b216e7c9d7113fd1dea06905f31a6af8e43b31c118ba9f7d4816ed561a29cefb.jpg) Ink-Eyes, Servant of Oni](/en/articles/swimmingwithsharks/2005/01-19-hi-yah)\
+[<img class="archive-float-left" src="https://i.ormos.uk/b2/16/b216e7c9d7113fd1dea06905f31a6af8e43b31c118ba9f7d4816ed561a29cefb.jpg" width="100" height="139" alt="Ink-Eyes, Servant of Oni"> Ink-Eyes, Servant of Oni](/en/articles/swimmingwithsharks/2005/01-19-hi-yah)\
 *by Mike Flores*
 
-[![Heed the Mists](https://i.ormos.uk/6d/e0/6de0c39757875f64c48006d19c99e03a107f80556a1c3aac019d0849e557b52c.jpg) Heed the Mists](/en/articles/intotheaether/2005/01-18-heed-intotheaether)\
+[<img class="archive-float-left" src="https://i.ormos.uk/6d/e0/6de0c39757875f64c48006d19c99e03a107f80556a1c3aac019d0849e557b52c.jpg" width="100" height="139" alt="Heed the Mists"> Heed the Mists](/en/articles/intotheaether/2005/01-18-heed-intotheaether)\
 *by Jay Moldenhauer-Salazar*
 
-[![Hundred-Talon Strike](https://i.ormos.uk/c2/d5/c2d5d60eaee72cd626b540560822a77466e1757e3bf1d03656227bfc50ffbffc.jpg) Hundred-Talon Strike](/en/articles/feature/2005/01-17-betraying-the-secrets-of-the-prerelease)\
+[<img class="archive-float-left" src="https://i.ormos.uk/c2/d5/c2d5d60eaee72cd626b540560822a77466e1757e3bf1d03656227bfc50ffbffc.jpg" width="100" height="139" alt="Hundred-Talon Strike"> Hundred-Talon Strike](/en/articles/feature/2005/01-17-betraying-the-secrets-of-the-prerelease)\
 *by Brian David-Marshall*
 
-[![Cunning Bandit](https://i.ormos.uk/36/29/36291532ba9de1ecc6199649862e11d2c725475d1a5c4cded089da2accc4430b.jpg) Cunning Bandit](/en/articles/makingmagic/2005/01-17-flip-service)\
+[<img class="archive-float-left" src="https://i.ormos.uk/36/29/36291532ba9de1ecc6199649862e11d2c725475d1a5c4cded089da2accc4430b.jpg" width="100" height="139" alt="Cunning Bandit"> Cunning Bandit](/en/articles/makingmagic/2005/01-17-flip-service)\
 *by Mark Rosewater*
 
-[![Patron of the Orochi](https://i.ormos.uk/0e/09/0e09a628f9a3a17049cf7ff106e6bae335bfdf23963d89a836d5093c6a1efd29.jpg) Patron of the Orochi](/en/articles/saturdayschool/2005/01-15-betrayal-just-around-the-corner)\
+[<img class="archive-float-left" src="https://i.ormos.uk/0e/09/0e09a628f9a3a17049cf7ff106e6bae335bfdf23963d89a836d5093c6a1efd29.jpg" width="100" height="139" alt="Patron of the Orochi"> Patron of the Orochi](/en/articles/saturdayschool/2005/01-15-betrayal-just-around-the-corner)\
 *by John Carter*
 
-[![Genju of the Cedars](https://i.ormos.uk/6c/73/6c731fa09da2867f12f6fb6587d5178908ddb06032c390401c6e07ec39328715.jpg) Genju of the Cedars](/en/articles/latestdevelopments/2005/01-14-when-trees-attack)\
+[<img class="archive-float-left" src="https://i.ormos.uk/6c/73/6c731fa09da2867f12f6fb6587d5178908ddb06032c390401c6e07ec39328715.jpg" width="100" height="139" alt="Genju of the Cedars"> Genju of the Cedars](/en/articles/latestdevelopments/2005/01-14-when-trees-attack)\
 *by Paul Sottosanti*
 
-[![Tallowisp](https://i.ormos.uk/fe/b2/feb28022296559f19a63a36481779d6892fbf584a11c7c43182d7dcc4e54e104.jpg) Tallowisp](/en/articles/houseofcards/2005/01-13-shopping-for-pants)\
+[<img class="archive-float-left" src="https://i.ormos.uk/fe/b2/feb28022296559f19a63a36481779d6892fbf584a11c7c43182d7dcc4e54e104.jpg" width="100" height="139" alt="Tallowisp"> Tallowisp](/en/articles/houseofcards/2005/01-13-shopping-for-pants)\
 *by Mark Gottlieb*
 
-[![Toshiro Umezawa](https://i.ormos.uk/9a/74/9a748e83db8aa98cf3a91f400e737587a68c073d5e8954c8b0dbf15865e27e8a.jpg) Toshiro Umezawa](/en/articles/singlecardstrategies/2005/01-12-toshiro-umezawa)\
+[<img class="archive-float-left" src="https://i.ormos.uk/9a/74/9a748e83db8aa98cf3a91f400e737587a68c073d5e8954c8b0dbf15865e27e8a.jpg" width="100" height="139" alt="Toshiro Umezawa"> Toshiro Umezawa](/en/articles/singlecardstrategies/2005/01-12-toshiro-umezawa)\
 *by Adrian Sullivan*
 
-[![Fumiko the Lowblood](https://i.ormos.uk/73/8e/738ee87dd8b49dfa14185e4bf8ae2f75d102195f8ae74fc6fbe0165caeba6c47.jpg) Fumiko the Lowblood](/en/articles/seriousfun/2005/01-11-lowblood-pressure)\
+[<img class="archive-float-left" src="https://i.ormos.uk/73/8e/738ee87dd8b49dfa14185e4bf8ae2f75d102195f8ae74fc6fbe0165caeba6c47.jpg" width="100" height="139" alt="Fumiko the Lowblood"> Fumiko the Lowblood](/en/articles/seriousfun/2005/01-11-lowblood-pressure)\
 *by Anthony Alongi*
 
-[![Higure, the Still Wind](https://i.ormos.uk/0f/06/0f065fe8c2b9c3bec9407dc564da0437630a2a9e2ec8fae592e47c4fa3aca5b0.jpg) Higure, the Still Wind](/en/articles/makingmagic/2005/01-10-when-ninjas-attack)\
+[<img class="archive-float-left" src="https://i.ormos.uk/0f/06/0f065fe8c2b9c3bec9407dc564da0437630a2a9e2ec8fae592e47c4fa3aca5b0.jpg" width="100" height="139" alt="Higure, the Still Wind"> Higure, the Still Wind](/en/articles/makingmagic/2005/01-10-when-ninjas-attack)\
 *by Mark Rosewater*
 
 <h2 id="downloads">Downloads</h2>

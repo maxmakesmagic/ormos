@@ -97,7 +97,7 @@ The support you need to build your own **Magic: The Gathering** decks. Includes 
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/ba/82/ba82abcc7c2c1e7358819e9932634bbcfeea45a3149b4b069cdcf7874e32408f.png)**Set Name:** *Magic 2014*  
+<img class="archive-float-left" src="https://i.ormos.uk/ba/82/ba82abcc7c2c1e7358819e9932634bbcfeea45a3149b4b069cdcf7874e32408f.png" width="70" height="28" alt="">**Set Name:** *Magic 2014*\
 **Number of Cards:** 249  
 **Languages:** English, Chinese Simplified, Chinese Traditional, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish
 
@@ -169,7 +169,11 @@ Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers see
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/49/6b/496bd1a79b46d8476693a1f9219e848adf207695d54920365baf4e6266e666cd.png)MAGIC 2014 PRERELEASE](/en/articles/arcana/2013/07-08-magic-2014-prerelease) [![](https://i.ormos.uk/de/ce/dece4853a9b5af175400cb76f29b174d9c5620b5d744a5b85026b8c78f35a869.png)MAGIC 2014 FAQ](/en/articles/feature/2013/07-09-frequently-asked-questions)
+
+</div>
 
 ## MERCHANDISE
 

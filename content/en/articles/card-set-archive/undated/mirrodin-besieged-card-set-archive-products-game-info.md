@@ -71,7 +71,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/82/9e/829e678a7861bdf4f4e7c842bebefd0d1fbc24192b18e01555c3119aa8dbfdc0.png) This 155-card black-bordered set includes randomly inserted premium versions of all cards in the set, new mechanics (Battle Cry and Living Weapon), and a new Planeswalker card.
+<img class="archive-float-left" src="https://i.ormos.uk/82/9e/829e678a7861bdf4f4e7c842bebefd0d1fbc24192b18e01555c3119aa8dbfdc0.png" width="22" height="28" alt=""> This 155-card black-bordered set includes randomly inserted premium versions of all cards in the set, new mechanics (Battle Cry and Living Weapon), and a new Planeswalker card.
 
 **Set Name:** *Mirrodin Besieged*  
 **Block:** Set 2 of 3 of the *Scars of Mirrodin* Block  
@@ -114,4 +114,8 @@ A dark contagion is taking over this metal planet, breeding wave after wave of P
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/01/a4/01a414a5f1ccc3f5f28c7eb2eae8f697e45595a371b12c42e3cdbc86cb4734b2.png)MIRRODIN BESIEGED MECHANICS](/en/articles/feature/2011/01-10-mirrodin-besieged-mechanics)
+
+</div>

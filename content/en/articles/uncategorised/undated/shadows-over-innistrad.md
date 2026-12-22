@@ -46,9 +46,17 @@ On the plane of Innistrad, humanity is beset on all sides. 
 
 Only grim determination and staunch faith in their guardian archangel, Avacyn, keep them alive in this nightmarish realm. But odd things are afoot: the forces that had protected them have been twisted into something dark and strange.
 
-[![](https://i.ormos.uk/45/1b/451bab69d4fda3df61cd0195ea468434e837e7e7dd39213423d0dc79feba903d.png)Explore Innistrad](https://web.archive.org/web/20160716110741/http://magic.wizards.com/innistradmap) 
+<div class="archive-section-links">
+
+[![](https://i.ormos.uk/45/1b/451bab69d4fda3df61cd0195ea468434e837e7e7dd39213423d0dc79feba903d.png)Explore Innistrad](https://web.archive.org/web/20160716110741/http://magic.wizards.com/innistradmap)
+
+</div>
+
+<div class="archive-section-links">
 
 [![](https://i.ormos.uk/0d/f9/0df9ea196718bee8745c7707ab67bc39da448d9629fc92500cb1be3a4242166e.png)Prerelease Primer](/en/articles/feature/2016/03-28-shadows-over-innistrad-prerelease-primer) [![](https://i.ormos.uk/b8/e6/b8e6c24b02657c1126fdec9d9b03c25212fa406e2f4980265142c7f54f6ce191.png)Mechanics](/en/articles/feature/2016/03-07-shadows-over-innistrad-mechanics) [![](https://i.ormos.uk/6d/64/6d6452b74e4dd07c5ca2a72358b1c236f1fc0e678393f2c3ac2dc339c89b7ba3.png)FAQ](/en/articles/feature/2016/03-30-shadows-over-innistrad-release-notes)
+
+</div>
 
 - [Shadows Over Innistrad](https://www.youtube.com/watch?v=GopkHUg2XCY)
 - [Stitcher's Lab](https://www.youtube.com/watch?v=CTzI8G5VlTw)

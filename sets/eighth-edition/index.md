@@ -42,25 +42,17 @@ So welcome back your old favorites and see why the *Core Set - Eighth Edition* i
 
 ## Game Features
 
-![](https://i.ormos.uk/60/e5/60e546864b53b348cdb8a7b04d5f736403d549a12433aa764c00ce4389927d08.jpg)
-
-## Product Information
+## <img class="archive-float-left" src="https://i.ormos.uk/60/e5/60e546864b53b348cdb8a7b04d5f736403d549a12433aa764c00ce4389927d08.jpg" width="73" height="101" alt=""> Product Information
 
 Look for *Core Set - Eighth Edition* products at your local retailer or hobby store. If you are new to **Magic**, the new Core Game has everything you need to get started.
 
-![](https://i.ormos.uk/ac/66/ac66750d3ba63e677ff0590a0b5dedb086fd1c37e9eaac4a8a12877fac2b4c09.jpg)
-
-**[Rulebook PDF](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/rules/EN_8e_Rulebook.pdf)**\
+<img class="archive-float-left" src="https://i.ormos.uk/ac/66/ac66750d3ba63e677ff0590a0b5dedb086fd1c37e9eaac4a8a12877fac2b4c09.jpg" width="73" height="100" alt=""> **[Rulebook PDF](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/rules/EN_8e_Rulebook.pdf)**\
 Check your facts, answer questions or just use the glossary. This Rulebook will help you understand the game. (1.3mb)
 
-![](https://i.ormos.uk/72/20/72204211b4d4c6d789875fd7bce9ea03441084600467751e467c949736342f6f.jpg)
-
-**[Online Manual PDF](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/rules/EN_Mol_Manual.pdf)**\
+<img class="archive-float-left" src="https://i.ormos.uk/72/20/72204211b4d4c6d789875fd7bce9ea03441084600467751e467c949736342f6f.jpg" width="73" height="100" alt=""> **[Online Manual PDF](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/rules/EN_Mol_Manual.pdf)**\
 Covers installation, setting up an account, learning to play online as well as play room info. (5.4mb)
 
-![](https://i.ormos.uk/01/19/01196b05e0963ccec48a53e503ef4f224fc71d3de20e31a8e3b083508d70bf7f.jpg)
-
-**Help Files**\
+<img class="archive-float-left" src="https://i.ormos.uk/01/19/01196b05e0963ccec48a53e503ef4f224fc71d3de20e31a8e3b083508d70bf7f.jpg" width="73" height="94" alt=""> **Help Files**\
 [Rules FAQ RTF](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/products/EighthEdition_FAQ_EN.rtf)\
 [Sortable Checklist](/en/articles/card-checklists/2003/07-29-eighth-edition)\
 [Spoiler TXT 130k](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/generic/cardlists/8e_spoiler_en.txt)\

@@ -64,7 +64,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/52/ef/52ef0cc268d968745fd09f980bd746338483e4f748b353b47fa36ae97fea6e8d.png)*Weatherlight* contains 167 cards and sets the stage for the Tempest block storyline.
+<img class="archive-float-left" src="https://i.ormos.uk/52/ef/52ef0cc268d968745fd09f980bd746338483e4f748b353b47fa36ae97fea6e8d.png" width="62" height="28" alt="">*Weatherlight* contains 167 cards and sets the stage for the Tempest block storyline.
 
 **Set Name:** *Weatherlight*  
 **Block:** Set 3 of 3 in the *Mirage* Block  

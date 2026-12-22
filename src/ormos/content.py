@@ -118,7 +118,9 @@ _BODY_CLEANER = nh3.Cleaner(
         "details": {"class": {"picture-puzzle"}},
         "div": {
             "class": {
+                "archive-image-links",
                 "archive-note",
+                "archive-section-links",
                 "archive-deck-group",
                 "archive-deck-groups",
                 "archive-deck-extra",
@@ -131,6 +133,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "figure": {
             "class": {"archive-banner", "archive-card-image-tiles", "card-frame"}
         },
+        "img": {"class": {"archive-float-left", "archive-float-right"}},
         "p": {"class": {"archive-deck-subtitle"}},
         "section": {"class": {"archive-deck", "crossword"}},
         "span": {"class": {"archive-deck-quantity"}},

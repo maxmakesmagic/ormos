@@ -77,7 +77,7 @@ Includes two ready-to-play 60-card decks, 6 premium cards with alternative art, 
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/e7/fb/e7fbf91670d8b57e8afb6687982fb6347b865470aa9f3004b1f4e3a1978882ef.png)**Set Name:** *Fate Reforged*  
+<img class="archive-float-left" src="https://i.ormos.uk/e7/fb/e7fbf91670d8b57e8afb6687982fb6347b865470aa9f3004b1f4e3a1978882ef.png" width="49" height="28" alt="">**Set Name:** *Fate Reforged*\
 **Block:** *Khans of Tarkir* (2 of 3)  
 **Number of Cards:** 185  
 **Languages:** English, Chinese Simplified, Chinese Traditional, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish
@@ -108,7 +108,11 @@ Includes two ready-to-play 60-card decks, 6 premium cards with alternative art, 
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/32/c6/32c6db8f995283099adc7493b1d7bec1474b13446023a7733c49d771b0863cd0.png)MECHANICS](/en/articles/feature/2014/12-29-mechanics-of-fate-reforged) [![](https://i.ormos.uk/2a/89/2a89545d8e4664fad285dba4e3b0cb278d19d14a98dd8ed868e94869ecd8d1e6.png)PRERELEASE PRIMER](/en/articles/feature/2015/01-12-fate-reforged-prerelease-primer) [![](https://i.ormos.uk/41/d2/41d2c28265e50cfc9d089f8d02bc2d2763ffc31af51f6600210a4a21912a9364.png)FAQ](/en/articles/feature/2015/01-14-fate-reforged-release-notes)
+
+</div>
 
 ![](https://i.ormos.uk/66/d5/66d514ed4cda1f2d669d0486fa4e426f13c9bd26708cfb85cb9a0c8fe2765e77.png)
 

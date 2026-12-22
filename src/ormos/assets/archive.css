@@ -143,6 +143,88 @@ h3 { font-size: 1.33rem; }
 .article-body :where(figure, img, video) { max-width: 100%; }
 .article-body img { height: auto; }
 .article-body img[src^="/assets/mana/"] { width: auto; height: .9em; vertical-align: -.08em; }
+.article-body:has(.archive-float-left, .archive-float-right) { display: flow-root; }
+.article-body:has(.archive-float-left, .archive-float-right) :is(h2, h3, hr),
+.article-body p:has(.archive-float-left, .archive-float-right) { clear: both; }
+.article-body :is(.archive-float-left, .archive-float-right) { max-width: 43%; }
+.archive-float-left { float: left; margin: .2rem .85rem .5rem 0; }
+.archive-float-right { float: right; margin: .2rem 0 .5rem .85rem; }
+/* Keep each Tempest nameplate beside its portrait. */
+.article-body span > .archive-float-left + img { max-width: calc(57% - 1rem); }
+/* Visions places illustrations on both sides of the same passage. */
+@media (width > 35rem) {
+  .article-body p:has(> .archive-float-right + .archive-float-left) + h3 { clear: none; }
+}
+@media (max-width: 35rem) {
+  .archive-float-left + .archive-float-right + p,
+  .archive-float-right + .archive-float-left + p { clear: both; }
+}
+.archive-image-links {
+  clear: both;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-block: 1.5rem;
+  line-height: 1.35;
+  text-align: center;
+}
+.archive-image-links p { flex: 0 1 10rem; margin: 0; }
+.archive-image-links p:only-child { flex-basis: auto; }
+.archive-image-links img { vertical-align: middle; margin-bottom: .35rem; }
+
+/* Wizards' illustrated links use the left edge of each banner for the artwork. */
+.archive-section-links {
+  clear: both;
+  margin-block: 1.875rem;
+}
+.archive-section-links p {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 2px;
+  margin: 0;
+}
+.archive-section-links a {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 7.5rem;
+  padding: .75rem 2rem .75rem 30%;
+  background: #212121;
+  color: white;
+  font: 600 1rem/1.2 var(--sans);
+  text-transform: uppercase;
+  text-decoration: none;
+  text-align: right;
+}
+.archive-section-links a:is(:hover, :focus-visible) { background: #a64f08; }
+.archive-section-links img {
+  position: absolute;
+  z-index: -2;
+  left: 0;
+  bottom: 0;
+}
+.archive-section-links a::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(to right, transparent 12%, rgb(0 0 0 / 62%) 42%, transparent 95%);
+}
+.archive-section-links a::after {
+  content: "›";
+  position: absolute;
+  right: .65rem;
+  font-size: 1.65rem;
+}
+@media (max-width: 46rem) {
+  .archive-section-links p { grid-auto-flow: row; }
+  .archive-section-links a { min-height: 5rem; overflow: hidden; }
+  .archive-section-links img { max-width: 65%; max-height: 115%; width: auto; }
+}
 .article-body .archive-note {
   font: italic .95rem/1.5 var(--sans);
   margin-block: 1.5rem;
@@ -481,6 +563,7 @@ button:disabled { opacity: .72; cursor: wait; }
   .site-header, .site-footer, .skip, .pagination, .card-preview { display: none; }
   :root { background: white; color: black; }
   main { width: 100%; padding: 0; }
+  .archive-section-links { break-inside: avoid; print-color-adjust: exact; }
 }
 
 .card-preview {

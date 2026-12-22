@@ -40,7 +40,7 @@ render_recovery:
 ---
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/1e/34/1e34a42bdb1e6cd6c4c36aba2698df7c793c4b4c741c8166676893345359f029.png)Each pack of *Vintage Masters* will contain:
+<img class="archive-float-left" src="https://i.ormos.uk/1e/34/1e34a42bdb1e6cd6c4c36aba2698df7c793c4b4c741c8166676893345359f029.png" width="55" height="28" alt="">Each pack of *Vintage Masters* will contain:
 
 *   10 commons
 *   3 uncommons

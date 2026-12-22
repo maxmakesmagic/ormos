@@ -63,7 +63,7 @@ Everything you need in one ready-made deck. The 60-card deck includes a strategi
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/ce/a4/cea4763bfbd9b23a9d156fb0a05d37713d8555e2b151459c902b1f3affa8c478.png)*Exodus*, the third and final set in the *Tempest* block, features 143 new expert-level cards.
+<img class="archive-float-left" src="https://i.ormos.uk/ce/a4/cea4763bfbd9b23a9d156fb0a05d37713d8555e2b151459c902b1f3affa8c478.png" width="81" height="28" alt="">*Exodus*, the third and final set in the *Tempest* block, features 143 new expert-level cards.
 
 **Set Name:** *Exodus*  
 **Block:** Set 3 of 3 in the *Tempest* Block  

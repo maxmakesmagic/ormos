@@ -9,9 +9,7 @@ source:
 aliases:
 - http://www.wizards.com/magic/advanced/7e/7e_pcd_armada.asp
 ---
-![Armada](https://i.ormos.uk/65/fc/65fcd74bfad30d2feb6da981117cc8dddb08f756c4a2e020fdc232e3ff369717.jpg)
-
-*Seventh Edition* Theme Deck
+<img class="archive-float-right" src="https://i.ormos.uk/65/fc/65fcd74bfad30d2feb6da981117cc8dddb08f756c4a2e020fdc232e3ff369717.jpg" width="50" height="69" alt="Armada"> *Seventh Edition* Theme Deck
 
 The *Armada* deck lets you build your own army of Soldiers and Angels. To win with this deck, play your small creatures as quickly as you can to deal some early damage. If your opponent manages to hold off your attackers, establish a strong defense. Then you can start cautiously attacking again to get in those final points of damage.
 

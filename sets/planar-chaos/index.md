@@ -39,9 +39,7 @@ Starting with *Time Spiral*, there has been a change in how premium cards are di
 
 ## Game Features
 
-[![Planar Chaos novel](https://i.ormos.uk/8b/cf/8bcff1b9552cf3fc0c8934321f50d329079c1da69eb47d8bcc7aa706116049fb.jpg)](https://ww2.wizards.com/books/Wizards/Products/?doc=959157400)
-
-**Planar Chaos**\
+[<img class="archive-float-left" src="https://i.ormos.uk/8b/cf/8bcff1b9552cf3fc0c8934321f50d329079c1da69eb47d8bcc7aa706116049fb.jpg" width="82" height="135" alt="Planar Chaos novel">](https://ww2.wizards.com/books/Wizards/Products/?doc=959157400) **Planar Chaos**\
 **Time Spiral Cycle, Book 2**\
 *by Scott McGough and Timothy Sanders*
 

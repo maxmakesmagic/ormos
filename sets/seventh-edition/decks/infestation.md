@@ -10,9 +10,7 @@ aliases:
 - http://www.wizards.com/magic/displaythemedeck.asp?set=seventhedition&decknum=4&lang=en
 - http://www.wizards.com/magic/advanced/7e/7e_pcd_infest.asp
 ---
-![Infestation](https://i.ormos.uk/7a/4f/7a4f13a53127e94ac8cf84ee26cf513fb87602f6acc50cc92f724e3f8ce81b28.jpg)
-
-*Seventh Edition* Theme Deck
+<img class="archive-float-right" src="https://i.ormos.uk/7a/4f/7a4f13a53127e94ac8cf84ee26cf513fb87602f6acc50cc92f724e3f8ce81b28.jpg" width="50" height="69" alt="Infestation"> *Seventh Edition* Theme Deck
 
 You can describe the Infestation deck in four words: Goblins, Goblins, Goblins, and Goblins. Of the decks's sixteen creatures, twelve of them are Goblins. You even get the [Goblin King](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+King)! How do you win with Infestation? Overrun your opponents with Goblins. While your opponent tries to fend off your horde, you can use your instants and sorceries to blow things up.
 

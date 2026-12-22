@@ -71,9 +71,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/2b/61/2b6160cd20b1749f1322451eb60ddb136984b74a5958d49df479f5a2b88b3c33.png)
-
-Released 10 years after its predecessor, *Alliances*, this final set of the Ice Age block contains 155 cards with randomly inserted premium cards.
+<img class="archive-float-left" src="https://i.ormos.uk/2b/61/2b6160cd20b1749f1322451eb60ddb136984b74a5958d49df479f5a2b88b3c33.png" width="34" height="28" alt=""> Released 10 years after its predecessor, *Alliances*, this final set of the Ice Age block contains 155 cards with randomly inserted premium cards.
 
 **Set Name:** *Coldsnap*  
 **Block:** Set 3 of 3 of the *Ice Age* Block  
@@ -99,4 +97,8 @@ Released 10 years after its predecessor, *Alliances*, this final set of the Ice 
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/79/22/792236ea87bd1a0ec3514b039cfd76e752c8f01eedee081036fb190d129fb582.png)COLDSNAP Q&A](/en/articles/feature/2005/10-26-coldsnap-q-a) [![](https://i.ormos.uk/79/22/792236ea87bd1a0ec3514b039cfd76e752c8f01eedee081036fb190d129fb582.png)COLDSNAP FAQ](https://web.archive.org/web/20160718094225/http://archive.wizards.com/dci/downloads/CSPFAQ061406_EN.doc)
+
+</div>

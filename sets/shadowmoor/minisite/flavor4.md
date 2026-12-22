@@ -25,8 +25,12 @@ Spooklights, spectral wisps, elementals, and other flickering lights play off th
 
 Other tales tell of the scarecrows, walking conglomerations of refuse, bone, and the enchanted twigs of dead treefolk. They scuttle and twitch their way across the plane, their movements a mockery of the tasks for which some kithkin cobblesmith once built them. Kelpies, pucas, selkies, and other fiends suffuse other tales, each more ghastly than the last. On Shadowmoor, tales are not told by genial narrators around a fire, but by ashen, out-of-breath victims after the slam of the cottage door.
 
-[![](https://i.ormos.uk/fe/5c/fe5c6a2bb3346ae1e659ed329fb05be53a0e4cb98d7ca3f99bc4ddf04afe62fd.jpg) "Shadow of the Aurora"](/sets/shadowmoor/minisite/flavor1)
+<div class="archive-image-links">
 
-[![](https://i.ormos.uk/d1/c4/d1c4b745f449ab2dd4a9e36754b62a92ef7317016850a8c1cd2518962ddb17d0.jpg) "Nightmares Come True"](/sets/shadowmoor/minisite/flavor2)
+[![](https://i.ormos.uk/fe/5c/fe5c6a2bb3346ae1e659ed329fb05be53a0e4cb98d7ca3f99bc4ddf04afe62fd.jpg)<br>"Shadow of the Aurora"](/sets/shadowmoor/minisite/flavor1)
 
-[![](https://i.ormos.uk/61/cc/61ccff3b43b3daf2d49b140795703afa01b034d61604161dd5b9a465637441c6.jpg) "The Queen's Dominion"](/sets/shadowmoor/minisite/flavor3)
+[![](https://i.ormos.uk/d1/c4/d1c4b745f449ab2dd4a9e36754b62a92ef7317016850a8c1cd2518962ddb17d0.jpg)<br>"Nightmares Come True"](/sets/shadowmoor/minisite/flavor2)
+
+[![](https://i.ormos.uk/61/cc/61ccff3b43b3daf2d49b140795703afa01b034d61604161dd5b9a465637441c6.jpg)<br>"The Queen's Dominion"](/sets/shadowmoor/minisite/flavor3)
+
+</div>

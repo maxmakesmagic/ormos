@@ -77,7 +77,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/01/1f/011f5a7b527d1708dc66d2200a7b742740804e2ea11ee4ba39524ee279306eba.png)*Dark Ascension* features 158 black-bordered cards, including double-faced cards and randomly inserted premium versions of cards.
+<img class="archive-float-left" src="https://i.ormos.uk/01/1f/011f5a7b527d1708dc66d2200a7b742740804e2ea11ee4ba39524ee279306eba.png" width="57" height="28" alt="">*Dark Ascension* features 158 black-bordered cards, including double-faced cards and randomly inserted premium versions of cards.
 
 **Set Name:** *Dark Ascension*  
 **Block:** Set 2 of 3 in the *Innistrad* Block  
@@ -120,4 +120,8 @@ On this plane, humanity is terrorized by vampires, werewolves, zombies, and ghou
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/2c/3e/2c3e67d1a74a78d5354fe6f43b0a8eadfb9c2faaf6638d6e71e64500f194657f.png)FAQ](/en/articles/feature/2012/01-19-frequently-asked-questions)
+
+</div>

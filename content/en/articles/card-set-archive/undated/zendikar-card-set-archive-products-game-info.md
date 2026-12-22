@@ -71,9 +71,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/45/b8/45b8a62d267461d2aa8f88d33fbcf8030a06db2251998d79861ae668d2868dc7.png)
-
-Zendikar, a new world for **Magic: The Gathering**, is the first set in the Zendikar block. It features 249 black-bordered cards, including randomly inserted premium versions of all cards in the set.
+<img class="archive-float-left" src="https://i.ormos.uk/45/b8/45b8a62d267461d2aa8f88d33fbcf8030a06db2251998d79861ae668d2868dc7.png" width="24" height="28" alt=""> Zendikar, a new world for **Magic: The Gathering**, is the first set in the Zendikar block. It features 249 black-bordered cards, including randomly inserted premium versions of all cards in the set.
 
 **Set Name:** *Zendikar*  
 **Block:** Set 1 of 3 of the *Zendikar* Block  
@@ -132,4 +130,8 @@ This land of primal mana was lethal before its Eldrazi prisoners escaped. Now co
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/fd/94/fd94db2d9adf989b61cecd7562de7b013d9ede0b47373500ff7d7ae068b1d7eb.png)FAQ](https://web.archive.org/web/20160716110736/http://archive.wizards.com/dci/downloads/EN_MTGZENFAQ20090924.rtf)
+
+</div>

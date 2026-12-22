@@ -70,7 +70,7 @@ Includes two 30-card decks, one 14-card booster, a collectable premium card, two
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/74/ac/74ac023817a2023d7c349eceabb45d82744e4a2ad0fbe84de43a3aa04c087ce1.png)*Core Set Seventh Edition* features 350 cards, all with new art, and randomly inserted black-bordered foil-finished premium cards.
+<img class="archive-float-left" src="https://i.ormos.uk/74/ac/74ac023817a2023d7c349eceabb45d82744e4a2ad0fbe84de43a3aa04c087ce1.png" width="43" height="28" alt="">*Core Set Seventh Edition* features 350 cards, all with new art, and randomly inserted black-bordered foil-finished premium cards.
 
 **Set Name:** *Core Set Seventh Edition*\
 **Number of Cards:** 350

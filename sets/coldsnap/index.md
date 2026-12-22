@@ -31,9 +31,7 @@ Coldsnap features 155 tournament-legal cards, with randomly-inserted premium car
 
 ## Game Features
 
-[![Coldsnap novel](https://i.ormos.uk/4a/cf/4acfbc339d99831bce123fc2e4c6c8dfb599544ce6d0771ebd3a8c63b144f39c.jpg)](/sets/coldsnap/book)
-
-**The Gathering Dark**\
+[<img class="archive-float-left" src="https://i.ormos.uk/4a/cf/4acfbc339d99831bce123fc2e4c6c8dfb599544ce6d0771ebd3a8c63b144f39c.jpg" width="82" height="135" alt="Coldsnap novel">](/sets/coldsnap/book) **The Gathering Dark**\
 *by Jeff Grubb*
 
 Terisiare lies in ruins. Nations have fallen, goblins raid the land, and an oppressive faith throttles the city-states. Now deep within the walls of the Conclave of Mages, Jodah must decide if unlocking his own immense power is worth taking a step into the dark lands. The epic of the Ice Age begins.

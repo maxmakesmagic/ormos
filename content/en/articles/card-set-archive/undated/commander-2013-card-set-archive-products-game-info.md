@@ -79,7 +79,7 @@ render_recovery:
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/6f/06/6f0647e087b2f371c3a3890558a61c03b676052f59447d45f1097c3192fb9d57.png)**Release Date:** November 1, 2013  
+<img class="archive-float-left" src="https://i.ormos.uk/6f/06/6f0647e087b2f371c3a3890558a61c03b676052f59447d45f1097c3192fb9d57.png" width="44" height="28" alt="">**Release Date:** November 1, 2013\
 **Magic Online Release Date:** December 20, 2013  
 **Three-Letter Abbreviation:** C13 Twitter    
 **Twitter Hashtag:** #MTGC13  

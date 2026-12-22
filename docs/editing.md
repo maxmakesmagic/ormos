@@ -73,6 +73,14 @@ Keep an original card link around the image when available. Add a `figcaption` i
 </figure>
 ```
 
+## Restore image layout
+
+Use the captured page to decide where the text belongs. For an illustration with text wrapped around it, put an `<img>` at the start of the paragraph. Use `class="archive-float-left"` or `class="archive-float-right"` to match the original side. Keep the image dimensions and alt text. Leave inline symbols such as mana costs in the text.
+
+For a row of thumbnails with labels underneath, put each link in its own paragraph inside `<div class="archive-image-links">`. Keep the `<br>` inside the link between the image and its label. See [Eventide](../sets/eventide/minisite/explore.md).
+
+For the illustrated buttons on product pages, put a row of links in one paragraph inside `<div class="archive-section-links">`. Leave a blank line between the paragraph and each div tag so the builder parses the Markdown. See [Shadows over Innistrad](../sets/shadows-over-innistrad/index.md).
+
 ## Search index
 
 To keep a page out of title and full-text searches, give the reason in its YAML header.

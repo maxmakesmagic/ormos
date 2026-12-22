@@ -53,7 +53,7 @@ The *Odyssey* expansion includes randomly inserted foil-finished premium cards i
 **Official Odyssey FAQ**\
 Have questions about the new mechanics? In a rules quandry? Check out the [Odyssey Frequently Asked Questions](https://web.archive.org/web/20070930070521/http://www.wizards.com/magic/expert/odyssey/OdysseyFAQ.txt).
 
-![Odyssey novel](https://i.ormos.uk/7f/74/7f74fef3c4e2127a03d90c55d117892906fe5d6d994c91576988d19d3cd93e79.jpg)[Odyssey](/sets/odyssey/story)\
+<img class="archive-float-left" src="https://i.ormos.uk/7f/74/7f74fef3c4e2127a03d90c55d117892906fe5d6d994c91576988d19d3cd93e79.jpg" width="50" height="82" alt="Odyssey novel">[Odyssey](/sets/odyssey/story)\
 Read the story summary and download a sample chapter of the novel by Vance Moore.
 
 ## Cardlists
