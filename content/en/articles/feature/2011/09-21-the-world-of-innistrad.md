@@ -61,7 +61,7 @@ archive_source:
   sha256: 6b796d07ae208a27819e09bd6643ee81503fc93c49aebcd45f04b089fba07dad
 render_recovery: []
 ---
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/isd/EN_World4_8cxjrf1m6q.jpg)](https://web.archive.org/web/20110921000000/https://magic.wizards.com/en/node/697931)
+[![](https://i.ormos.uk/07/b2/07b25ebb006254a3a7a25a35909218089004a2db32e6b572b43f9eae1b4b2de5.jpg)](/en/articles/feature/2011/08-29-the-world-of-innistrad)
 
 ### The Province of Kessig
 
@@ -79,4 +79,4 @@ The werewolf is a creature of duality, forever dragged between two worlds: it is
 
 Werewolves in their bestial form are beings of unparalleled savagery and strength, perfectly engineered for slaughter. Their minds are explosions of instinct and bloodlust, attuned to the kill. Packs of werewolves roam the wild places of Innistrad, hunting travelers and terrorizing rural parishes.
 
-**[Back to the World of Innistrad](https://web.archive.org/web/20110921000000/https://magic.wizards.com/en/node/697931)**
+**[Back to the World of Innistrad](/en/articles/feature/2011/08-29-the-world-of-innistrad)**

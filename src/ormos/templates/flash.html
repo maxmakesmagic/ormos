@@ -7,6 +7,12 @@
 {% set embedded = false %}
 {% include "flash-player.html" %}
 <p>{{ link(item.movie_url, "Open SWF file") }}</p>
+{% if pages %}
+<section aria-labelledby="flash-related-pages">
+  <h2 id="flash-related-pages">Sets and minisites</h2>
+  <ul>{% for path, title in pages %}<li>{{ link(path, title) }}</li>{% endfor %}</ul>
+</section>
+{% endif %}
 {% if articles %}
 <section aria-labelledby="flash-related-articles">
   <h2 id="flash-related-articles">Related articles</h2>

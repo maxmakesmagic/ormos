@@ -32,13 +32,13 @@ def test_build_standalone_sites(tmp_path: Path) -> None:
     assert '<a href="/another">Another page</a>' in minisites
 
     first = site_file(output, "/first").read_text(encoding="utf-8")
-    assert "<h1>First &amp; Second</h1>" in first
+    assert '<h1 data-pagefind-meta="title">First &amp; Second</h1>' in first
     assert '<link rel="canonical" href="/first">' in first
     assert 'class="site-header"' in first
     assert '<li><a href="/minisites">Minisites</a></li>' in first
     assert "<strong>Page body</strong>" in first
     another = site_file(output, "/another").read_text(encoding="utf-8")
-    assert "<h1>Another page</h1>" in another
+    assert '<h1 data-pagefind-meta="title">Another page</h1>' in another
     sitemap = (output / "sitemap-001.xml").read_text(encoding="utf-8")
     assert "<loc>https://archive.ormos.uk/minisites</loc>" in sitemap
     assert "<loc>https://archive.ormos.uk/first</loc>" in sitemap

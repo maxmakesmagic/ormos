@@ -1,6 +1,7 @@
 ---
 id: skj00y8m
 kind: article
+search_exclusion: This copy repeats the Selecting Ninth Edition article indexed at /sets/ninth-edition/minisite.
 lang: en
 path: /en/articles/feature/2004/06-13-selecting-ninth-edition
 title: Selecting Ninth Edition

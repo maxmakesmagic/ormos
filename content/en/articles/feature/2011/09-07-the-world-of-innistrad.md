@@ -61,7 +61,7 @@ archive_source:
   sha256: d3497b4b88dcd6248e39aa400544be0df5f6e0adee31d35759e9e275efc3cbd4
 render_recovery: []
 ---
-[![](https://i.ormos.uk/29/51/2951e1554c2892af2e0068e50245fb17d23b0ac3118c59556e8838444c629ff6.jpg)](https://web.archive.org/web/20110907000000/https://magic.wizards.com/en/node/697931)
+[![](https://i.ormos.uk/29/51/2951e1554c2892af2e0068e50245fb17d23b0ac3118c59556e8838444c629ff6.jpg)](/en/articles/feature/2011/08-29-the-world-of-innistrad)
 
 ### The Province of Gavony
 
@@ -76,10 +76,10 @@ Mikaeus, the revered Lunarch, attempts to keep the citizens calm, but he is a pa
 ### The Province of Stensia
 
 ![](https://i.ormos.uk/09/6e/096e210cb70207279e9ae7308070f7552aaf0030af37d95790e13fb2202b1018.png)  
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/isd/Gavony_C_02.png)
+![](https://i.ormos.uk/c8/96/c896f3a367ef33ea0ab19797fa0f5d9ec67919a1184aef9bfb672cddcf5ade6e.png)
 
 The province of Stensia is the darkest on Innistrad, both literally and figuratively, but also the most dramatic, the most storied, and the most unexplored. Its valleys range from pastoral rangelands to black bogs into which dead conifers slowly sink. Its forested midlands, riddled with wisps of thick fog, show colors from deep green to purple to orange-gray. Its far-flung indigo and black mountains disappear into the clouds, and humans can only imagine what dwells in the shrouded peaks. The sun never quite seems to break through the oddly colored clouds in Stensia.
 
 The ruling powers of Stensia, the vampire bloodlines, reap the benefits of the region's isolation. The Geier Reach mountain range that dominates the province separates the valleys from each other, making them easier to monitor and control. The long-suffering humans of Stensia have an illogical loyalty to their homeland, but truth be told, most have little choice; they are trapped between the province's narrow mountain passes and bound to their time-honored lives of herding and gathering.
 
-**[Back to the World of Innistrad](https://web.archive.org/web/20110907000000/https://magic.wizards.com/en/node/697931)**
+**[Back to the World of Innistrad](/en/articles/feature/2011/08-29-the-world-of-innistrad)**

@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, one sealed 15-card booster pack, a strategy insert, and a **Magic** learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160719043916/http://magic.wizards.com/node/283786)
+[DECKLISTS](/en/articles/feature/2012/02-06-dark-ascension-intro-packs)
 
 ![](https://i.ormos.uk/43/cb/43cb0a9487cc6627d09840e39a7cc13a579bc5681cdcb394088356b3cd16c7ac.png)
 
@@ -73,7 +73,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 Battle like the best, right out of the box. Includes a tournament-ready 60-card deck plus a 15-card “sideboard” to swap in as needed, depending on what you expect your opponent will play.
 
-[DECKLISTS](https://web.archive.org/web/20160719043916/http://magic.wizards.com/node/283791)
+[DECKLISTS](/en/articles/arcana/2012/02-07-dark-ascension-event-deck-decklists)
 
 ## PRODUCT INFORMATION
 
@@ -88,7 +88,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 **Official Three-Letter Code:** DKA  
 **Twitter Hashtag:** #MTGDKA
 
-*Dark Ascension* [FAQ](https://web.archive.org/web/20160719043916/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/faq/dka) (or download as [RTF](https://web.archive.org/web/20160719043916/http://media.wizards.com/images/magic/tcg/products/dka/EN_MTGDKA_FAQ_20120112.rtf))
+*Dark Ascension* [FAQ](/en/articles/feature/2012/01-19-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160719043916/http://media.wizards.com/images/magic/tcg/products/dka/EN_MTGDKA_FAQ_20120112.rtf))
 
 **Design Team:** Mark Rosewater (lead), Jenna Helland, Zac Hill, Graeme Hopkins, Matt Tabak
 
@@ -116,8 +116,8 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 On this plane, humanity is terrorized by vampires, werewolves, zombies, and ghouls. Their angel has finally returned, but what new evils were released with her?
 
-[READ MORE](https://web.archive.org/web/20160719043916/http://magic.wizards.com/node/116682)
+[READ MORE](/en/articles/uncategorised/undated/innistrad)
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/2c/3e/2c3e67d1a74a78d5354fe6f43b0a8eadfb9c2faaf6638d6e71e64500f194657f.png)FAQ](https://web.archive.org/web/20160719043916/http://magic.wizards.com/node/633931)
+[![](https://i.ormos.uk/2c/3e/2c3e67d1a74a78d5354fe6f43b0a8eadfb9c2faaf6638d6e71e64500f194657f.png)FAQ](/en/articles/feature/2012/01-19-frequently-asked-questions)

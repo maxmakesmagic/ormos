@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719044257/http://magic.wizards.com/node/976571)  
+[DECKLISTS](/en/articles/feature/2008/08-18-scourge-theme-decks)\
  (\* Not available in all languages)
 
 ## PRODUCT INFORMATION
@@ -80,7 +80,7 @@ This 143-card set includes randomly inserted foil-finished premium cards and new
 
 **Languages:** English, Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Portuguese (Brazil), Spanish
 
-[FAQ](https://web.archive.org/web/20160719044257/https://archive.wizards.com/default.asp?x=magic/faq/scourge) (or download as [RTF](https://web.archive.org/web/20160719044257/https://archive.wizards.com/dci/downloads/Scourge_FAQ_4-7.rtf))
+[FAQ](/en/articles/faq/2003/05-19-scourge-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160719044257/https://archive.wizards.com/dci/downloads/Scourge_FAQ_4-7.rtf))
 
 **Game Design:** Brian Tinsman (lead) and Worth Wollpert
 

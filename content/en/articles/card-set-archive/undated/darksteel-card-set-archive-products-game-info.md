@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719043940/http://magic.wizards.com/node/976486)  
+[DECKLISTS](/en/articles/feature/2008/08-18-darksteel-theme-decks)\
  (\* Not available in all languages)
 
 ## PRODUCT INFORMATION
@@ -80,7 +80,7 @@ This 165-card deck introduces two new abilities to the *Mirrodin* block: Indestr
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Chinese Simplified, Spanish
 
-[FAQ](https://web.archive.org/web/20160719043940/http://archive.wizards.com/default.asp?x=magic/faq/darksteel) (or download as [DOC](https://web.archive.org/web/20160719043940/http://archive.wizards.com/dci/downloads/DarksteelFAQ012204.rtf))
+[FAQ](/en/articles/faq/2004/01-22-darksteel-frequently-asked-questions) (or download as [DOC](https://web.archive.org/web/20160719043940/http://archive.wizards.com/dci/downloads/DarksteelFAQ012204.rtf))
 
 **Game Design:** Bill Rose (lead), Tyler Bielman, Mark Rosewater, and Brian Schneider
 

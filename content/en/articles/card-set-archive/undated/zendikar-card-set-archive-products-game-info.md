@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes a 41-card preconstructed deck, a rare foil card, a strategy insert, a learn-to-play insert, and one 15-card *Zendikar* booster pack.
 
-[DECKLISTS](https://web.archive.org/web/20160716110736/http://magic.wizards.com/node/961396)
+[DECKLISTS](/en/articles/arcana/2009/09-30-zendikar-intro-pack-contents)
 
 (\* Not available in all languages)
 
@@ -128,7 +128,7 @@ Zendikar, a new world for **Magic: The Gathering**, is the first set in the Zend
 
 This land of primal mana was lethal before its Eldrazi prisoners escaped. Now colossal predators from the Æther are devouring everything in their path.
 
-[READ MORE](https://web.archive.org/web/20160716110736/http://magic.wizards.com/node/116687)
+[READ MORE](/en/articles/uncategorised/undated/zendikar)
 
 ## MECHANICS
 

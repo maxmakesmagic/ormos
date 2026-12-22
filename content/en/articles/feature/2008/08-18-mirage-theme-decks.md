@@ -69,6 +69,27 @@ archive_source:
   captured_at: '2022-11-07 02:48:54+00'
   template: drupal
   sha256: fe117a0a21fda289d3c402bb88284c2dd615ed01ac8f23fa6ded5b0067bea578
+deck_sources:
+- id: deck1
+  url: http://www.wizards.com/magic/displaythemedeck.asp?set=mirage&decknum=1&lang=en
+  capture_id: 3657291
+  wayback_url: https://web.archive.org/web/20121102114347/http://www.wizards.com/magic/displaythemedeck.asp?set=mirage&decknum=1&lang=en
+  sha256: 7b0b97a8b2f39028aff17d4dba2268ec58542eae81388d500e3d22c5d633671e
+- id: deck2
+  url: http://www.wizards.com/magic/displaythemedeck.asp?set=mirage&decknum=2&lang=en
+  capture_id: 3658933
+  wayback_url: https://web.archive.org/web/20121102114506/http://www.wizards.com/magic/displaythemedeck.asp?set=mirage&decknum=2&lang=en
+  sha256: e5331314dc11f01657d72cce0bceded56e0b38b62dd5442137b1b666ed9dbbf5
+- id: deck3
+  url: http://www.wizards.com/magic/displaythemedeck.asp?set=mirage&decknum=3&lang=en
+  capture_id: 3660527
+  wayback_url: https://web.archive.org/web/20121102114523/http://www.wizards.com/magic/displaythemedeck.asp?set=mirage&decknum=3&lang=en
+  sha256: 4ed6f8a49d34878e2b0c95b81424db97072cf557bde3ff8c200cddec56c8a1b4
+- id: deck4
+  url: http://www.wizards.com/magic/displaythemedeck.asp?set=mirage&decknum=4&lang=en
+  capture_id: 3661914
+  wayback_url: https://web.archive.org/web/20121102114545/http://www.wizards.com/magic/displaythemedeck.asp?set=mirage&decknum=4&lang=en
+  sha256: c2665120ae1bae6e0f2183f2aa97a02905452a3714702fe8c2ecef73e82f7bca
 render_recovery: []
 ---
 *   [![Burning Sky](https://i.ormos.uk/a9/d4/a9d4ff9c56d3fc592637c1b22b839ebe1ed7fda3e5d0b72b7f9bed80c8855ac7.jpg)Burning Sky](#deck1)
@@ -77,11 +98,11 @@ render_recovery: []
 *   [![Ride Like the Wind](https://i.ormos.uk/68/ff/68ff568412c6231bcab8180ba1f9d754bbcd7e24f98018617139a2edec536ce5.jpg)Ride Like the Wind](#deck4)
 
 [![](https://i.ormos.uk/f9/6c/f96c4b13373668222ff88fba3a23c4051c0aaf89bd8fb5bb9c7018fa78e53b15.jpg)  
- (Back to Product Page)](https://magic.wizards.com/en/articles/archive/mirage-2008-08-11) 
+ (Back to Product Page)](/sets/mirage)
 
 ![](https://i.ormos.uk/54/3a/543aa74a65c7d138679e5edafe6b1b36d1b05a1c89e8788256eeb3b68d81092d.gif)
 
-### ![](https://i.ormos.uk/9d/94/9d94409c18d24cef9dfef07a31ee9494de9bb761d51616e6bbb468fac713b085.jpg)Burning Sky
+<h3 id="deck1"><img src="https://i.ormos.uk/9d/94/9d94409c18d24cef9dfef07a31ee9494de9bb761d51616e6bbb468fac713b085.jpg" alt="">Burning Sky</h3>
 
 The "Burning Sky" deck was constructed by the readers of **MagicTheGathering.com** through a series of online polls. The result of the "You Make the *Mirage* Theme Deck" campaign is a deck filled with deception, aggression, power, and guile. The forces of an angry earth are at your command.
 
@@ -93,57 +114,42 @@ Flight and fire are fickle and lend themselves to trickery. [Harmattan Efreet](h
 
 After you've played some games with the "Burning Sky" deck, you may want to alter it a bit. The *Mirage* set has a couple of perfect cards for both the theme and the color scheme. [Emberwilde Caliph](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emberwilde+Caliph) matches the deck's brute force theme. It's an aggressive, flying, trampling Djinn that, while painful to you, brings the fight to your opponent. [Frenetic Efreet](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenetic+Efreet), on the other hand, is a quick flying creature that matches the deck's tricky nature. When in danger, it might phase out to save itself . . . but its fate is left to chance! Even a fifty-fifty chance to live another day means your opponent will be reluctant to toss any removal spells in its direction. Other thematically appropriate cards to consider include [Shard Phoenix](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shard+Phoenix) from the *Ninth Edition* set, [Halaam Djinn](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Halaam+Djinn) and [Zanam Djinn](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zanam+Djinn) from the *Invasion* set, and the *Mirrodin* set's whimsical [Quicksilver Elemental](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Elemental). 
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
+<section class="archive-deck" data-deck>
+<h4>Burning Sky (60)</h4>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bay+Falcon">Bay Falcon</a> <small>C {1}{U}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azimaet+Drake">Azimaet Drake</a> <small>C {2}{U}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Fighter">Dream Fighter</a> <small>C {2}{U}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%E2%80%99s+Drake">Teferi’s Drake</a> <small>C {2}{U}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Suq%E2%80%99Ata+Firewalker">Suq’Ata Firewalker</a> <small>U {1}{U}{U}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harmattan+Efreet">Harmattan Efreet</a> <small>U {2}{U}{U}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vaporous+Djinn">Vaporous Djinn</a> <small>U {2}{U}{U}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mist+Dragon">Mist Dragon</a> <small>R {4}{U}{U}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyric+Salamander">Pyric Salamander</a> <small>C {1}{R}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire+Emissary">Wildfire Emissary</a> <small>U {3}{R}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Palm+Efreet">Burning Palm Efreet</a> <small>U {2}{R}{R}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Elemental">Flame Elemental</a> <small>U {2}{R}{R}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talruum+Minotaur">Talruum Minotaur</a> <small>C {2}{R}{R}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Subterranean+Spirit">Subterranean Spirit</a> <small>R {3}{R}{R}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor">Mystical Tutor</a> <small>U {U}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddle">Meddle</a> <small>U {1}{U}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang">Boomerang</a> <small>C {U}{U}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Cache">Dream Cache</a> <small>C {2}{U}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dissipate">Dissipate</a> <small>U {1}{U}{U}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Sink">Power Sink</a> <small>C {X}{U}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate">Incinerate</a> <small>C {1}{R}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Scouts">Goblin Scouts</a> <small>U {3}{R}{R}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek%E2%80%99s+Torch">Kaervek’s Torch</a> <small>C {X}{R}</small></span></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island">Island</a></span></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain">Mountain</a></span></li>
+</ul>
+</div>
+</div>
+</section>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20080818000000/https://magic.wizards.com/en/articles/archive/mirage-2008-08-11)
+[(Back to Top)](#main) | [(Back to Product Page)](/sets/mirage)
 
 *\* = from a previous set*
 
@@ -152,7 +158,7 @@ After you've played some games with the "Burning Sky" deck, you may want to alte
 
 ![](https://i.ormos.uk/54/3a/543aa74a65c7d138679e5edafe6b1b36d1b05a1c89e8788256eeb3b68d81092d.gif)
 
-### ![](https://i.ormos.uk/a5/6c/a56cbeafae5fa4cb6e97be2a375019350eca126e0011fa31d5d2b4f4237863a5.jpg)Jungle Jam
+<h3 id="deck2"><img src="https://i.ormos.uk/a5/6c/a56cbeafae5fa4cb6e97be2a375019350eca126e0011fa31d5d2b4f4237863a5.jpg" alt="">Jungle Jam</h3>
 
 Constructed by ***Magic** Online* tournament winner Markus Pettersson, the "Jungle Jam" deck lets you truly unleash your animal instincts. This aggressive deck can accumulate an unstoppable Griffin air force, aided by an array of angry animals on the ground. Bare your claws, growl, and attack!
 
@@ -166,59 +172,43 @@ Although there's only one [Mountain](https://web.archive.org/web/20080818000000/
 
 After playing with the deck for a bit, you can take it in a few different directions. To get more defensive on the ground while still unleashing your Griffins as quickly as possible, try the *Mirage* set's [Wall of Roots](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots). If you'd like to expand the Griffin theme, the *Eighth Edition* set's Diving Griffin provides a three-mana-cost addition to your flock, while the *Onslaught* set's [Shared Triumph](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shared+Triumph) shares Zuberi's ability to give each of your Griffins +1/+1. To follow the "zoo" theme of rampaging animals, the *Invasion* set's [Jade Leech](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jade+Leech) and the *Ninth Edition* set's [Emperor Crocodile](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emperor+Crocodile) are among the many choices available to you.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
+<section class="archive-deck" data-deck>
+<h4>Jungle Jam (60)</h4>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Elves">Quirion Elves</a> <small>C {1}{G}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foratog">Foratog</a> <small>U {2}{G}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gibbering+Hyenas">Gibbering Hyenas</a> <small>C {2}{G}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jolrael%E2%80%99s+Centaur">Jolrael’s Centaur</a> <small>C {2}{G}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nettletooth+Djinn">Nettletooth Djinn</a> <small>U {3}{G}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Benevolent+Unicorn">Benevolent Unicorn</a> <small>C {1}{W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ekundu+Griffin">Ekundu Griffin</a> <small>C {3}{W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mtenda+Griffin">Mtenda Griffin</a> <small>U {3}{W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teremko+Griffin">Teremko Griffin</a> <small>C {3}{W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unyaro+Griffin">Unyaro Griffin</a> <small>U {3}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zuberi%2C+Golden+Feather">Zuberi, Golden Feather</a> <small>R {4}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldly+Tutor">Worldly Tutor</a> <small>U {G}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth">Rampant Growth</a> <small>C {1}{G}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armor+of+Thorns">Armor of Thorns</a> <small>C {2}{G}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Charm">Ivory Charm</a> <small>C {W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant">Disenchant</a> <small>C {1}{W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pacifism">Pacifism</a> <small>C {1}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ritual+of+Steel">Ritual of Steel</a> <small>C {1}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Afterlife">Afterlife</a> <small>U {2}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sawback+Manticore">Sawback Manticore</a> <small>R {3}{R}{G}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitalizing+Cascade">Vitalizing Cascade</a> <small>U {X}{G}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain">Mountain</a></span></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest">Forest</a></span></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains">Plains</a></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasslands">Grasslands</a> <small>U</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain+Valley">Mountain Valley</a> <small>U</small></span></li>
+</ul>
+</div>
+</div>
+</section>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20080818000000/https://magic.wizards.com/en/articles/archive/mirage-2008-08-11)
+[(Back to Top)](#main) | [(Back to Product Page)](/sets/mirage)
 
 *\* = from a previous set*
 
@@ -227,7 +217,7 @@ After playing with the deck for a bit, you can take it in a few different direct
 
 ![](https://i.ormos.uk/54/3a/543aa74a65c7d138679e5edafe6b1b36d1b05a1c89e8788256eeb3b68d81092d.gif)
 
-### ![](https://i.ormos.uk/da/24/da2473c94011caa138a99ec716fdd7a09ee5f9b4f6fd388de770cbd328858bc5.jpg)Night Terrors
+<h3 id="deck3"><img src="https://i.ormos.uk/da/24/da2473c94011caa138a99ec716fdd7a09ee5f9b4f6fd388de770cbd328858bc5.jpg" alt="">Night Terrors</h3>
 
 Built by **MagicTheGathering.com** columnist Jay Moldenhauer-Salazar—with ample help from his readers—the "Night Terrors" deck ensures that the thing that goes bump in the night is you. Loaded with more creepy-crawlies than a haunted cemetery on Halloween, this deck is sure to give your opponent something to scream about.
 
@@ -239,55 +229,41 @@ While Ghosts and Shadows and Specters are scary, they don't hold a candle to the
 
 After creeping out your opponents with this deck, you might want to make it even scarier. The *Mirage* set's [Tombstone Stairwell](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tombstone+Stairwell) is about as perfect an addition as you can find. The more creature cards you have in your graveyard, the better it is, and its cumulative upkeep cost shouldn't pose a problem. The *Ninth Edition* set's [Mortivore](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortivore) and [Grave Pact](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact) are a couple of other eerily good ways to take advantage of your vampiric tendencies.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
+<section class="archive-deck" data-deck>
+<h4>Night Terrors (60)</h4>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blighted+Shaman">Blighted Shaman</a> <small>U {1}{B}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restless+Dead">Restless Dead</a> <small>C {1}{B}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skulking+Ghost">Skulking Ghost</a> <small>C {1}{B}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breathstealer">Breathstealer</a> <small>C {2}{B}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Shadow">Feral Shadow</a> <small>C {2}{B}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg+Panther">Urborg Panther</a> <small>C {2}{B}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Specter">Dread Specter</a> <small>U {3}{B}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fetid+Horror">Fetid Horror</a> <small>C {3}{B}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravebane+Zombie">Gravebane Zombie</a> <small>C {3}{B}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Vampire">Ravenous Vampire</a> <small>U {3}{B}{B}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Night">Spirit of the Night</a> <small>R {6}{B}{B}{B}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulshriek">Soulshriek</a> <small>C {B}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shallow+Grave">Shallow Grave</a> <small>R {1}{B}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Corpses">Wall of Corpses</a> <small>C {1}{B}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withering+Boon">Withering Boon</a> <small>U {1}{B}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bone+Harvest">Bone Harvest</a> <small>C {2}{B}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Banishing">Dark Banishing</a> <small>C {2}{B}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stupor">Stupor</a> <small>U {2}{B}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek%27s+Hex">Kaervek&#x27;s Hex</a> <small>U {3}{B}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nocturnal+Raid">Nocturnal Raid</a> <small>U {2}{B}{B}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drain+Life">Drain Life</a> <small>C {X}{1}{B}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charcoal+Diamond">Charcoal Diamond</a> <small>U {2}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Vault">Phyrexian Vault</a> <small>U {3}</small></span></li>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp">Swamp</a></span></li>
+</ul>
+</div>
+</div>
+</section>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20080818000000/https://magic.wizards.com/en/articles/archive/mirage-2008-08-11)
+[(Back to Top)](#main) | [(Back to Product Page)](/sets/mirage)
 
 *\* = from a previous set*
 
@@ -296,7 +272,7 @@ After creeping out your opponents with this deck, you might want to make it even
 
 ![](https://i.ormos.uk/54/3a/543aa74a65c7d138679e5edafe6b1b36d1b05a1c89e8788256eeb3b68d81092d.gif)
 
-### ![](https://i.ormos.uk/d2/4a/d24a661a0f6b0905a9bb1003f1945b03c112cf7c8a435227daec1a0cd12925ab.jpg)Ride Like the Wind
+<h3 id="deck4"><img src="https://i.ormos.uk/d2/4a/d24a661a0f6b0905a9bb1003f1945b03c112cf7c8a435227daec1a0cd12925ab.jpg" alt="">Ride Like the Wind</h3>
 
 If you like attacking, the "Ride Like the Wind" deck should make you very happy indeed. If you like watching your opponent cringe helplessly at your never-ending, unstoppable onslaught, then so much the better!
 
@@ -308,50 +284,38 @@ While your riders have a clear advantage against a defensive force made up of a 
 
 Once you've taken the deck into battle, you may want to modify it to your tastes. It has some spells that can take out potential blockers so you can continue your assault, but you may want more. If so, check out the *Mirage* set's [Hammer of Bogardan](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer+of+Bogardan) or the *Ravnica: City of Guilds* set's [Devouring Light](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Light). To make your attackers even more difficult to block, the *Seventh Edition* set has a couple of enticing enchantments: [Goblin War Drums](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+War+Drums) and the oh-so-thematic [Knighthood](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knighthood). If you just want to pump up all your Knights as simply as possible, [Shared Triumph](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shared+Triumph) from the *Onslaught* set certainly does the trick.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
+<section class="archive-deck" data-deck>
+<h4>Ride Like the Wind (60)</h4>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blistering+Barrier">Blistering Barrier</a> <small>C {2}{R}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Shield+Askari">Burning Shield Askari</a> <small>C {2}{R}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Spear+Askari">Searing Spear Askari</a> <small>C {2}{R}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crimson+Roc">Crimson Roc</a> <small>U {4}{R}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telim%E2%80%99Tor">Telim’Tor</a> <small>R {4}{R}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mtenda+Herder">Mtenda Herder</a> <small>C {W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigilant+Martyr">Vigilant Martyr</a> <small>U {W}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Femeref+Knight">Femeref Knight</a> <small>C {2}{W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zhalfirin+Commander">Zhalfirin Commander</a> <small>U {2}{W}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zhalfirin+Knight">Zhalfirin Knight</a> <small>C {2}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sidar+Jabari">Sidar Jabari</a> <small>R {3}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Tusk+Elephant">Iron Tusk Elephant</a> <small>U {4}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melesse+Spirit">Melesse Spirit</a> <small>U {3}{W}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agility">Agility</a> <small>C {1}{R}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aleatory">Aleatory</a> <small>U {1}{R}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitting+Earth">Spitting Earth</a> <small>C {1}{R}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alarum">Alarum</a> <small>C {1}{W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favorable+Destiny">Favorable Destiny</a> <small>U {1}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadowbane">Shadowbane</a> <small>U {1}{W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telim%E2%80%99Tor%E2%80%99s+Darts">Telim’Tor’s Darts</a> <small>U {2}</small></span></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain">Mountain</a></span></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains">Plains</a></span></li>
+</ul>
+</div>
+</div>
+</section>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20080818000000/https://magic.wizards.com/en/articles/archive/mirage-2008-08-11)
+[(Back to Top)](#main) | [(Back to Product Page)](/sets/mirage)
 
 *\* = from a previous set*

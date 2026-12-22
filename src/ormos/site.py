@@ -4,25 +4,27 @@ import json
 import re
 from collections import defaultdict
 from collections.abc import Mapping, Sequence
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from dataclasses import field as dataclass_field
 from datetime import date
 from pathlib import Path
-from typing import Literal
+from typing import Any, Literal
 
-from markupsafe import Markup
-
-from .content import Document, render_body
+from .card_links import CardLinks
+from .content import Document, linked_flash_ids, render_body, render_content_page
 from .flash import FlashLibrary
 from .html import (
     FLASH_ROUTE,
     MEDIA_ROUTE,
+    MINISITES_ROUTE,
     PODCAST_ROUTE,
+    SETS_ROUTE,
     SITE_NAME,
     VIDEO_ROUTE,
     render_page,
     render_template,
 )
+from .media_links import MediaLinks
 from .media_search import MediaSearchRecord
 from .paths import component, route, site_file, write_new
 from .podcasts import PodcastLibrary
@@ -31,7 +33,6 @@ from .search import SearchIndex
 from .videos import VideoLibrary
 
 PAGE_SIZE = 200
-MINISITES_ROUTE = "/minisites"
 CountedLink = tuple[str, str, int]
 
 
@@ -230,6 +231,9 @@ class Site:
         self.event_names = dict(event_names or {})
         self.author_profiles = dict(author_profiles or {})
         self.entries: dict[str, Document] = {}
+        self.site_pages: list[Document] = []
+        self.search_targets: dict[str, tuple[str, str]] = {}
+        self.flash_pages: defaultdict[str, list[tuple[str, str]]] = defaultdict(list)
         self.paths: set[str] = set()
         self.redirects: dict[str, Redirect] = {}
 
@@ -244,7 +248,59 @@ class Site:
         self._record_path(path)
         write_new(site_file(self.output, path), html)
 
-    def standalone_pages(self, directory: Path) -> list[tuple[str, str]]:
+    def content_page(
+        self,
+        template: str,
+        title: str,
+        path: str,
+        markdown: str,
+        media: MediaLinks,
+        cards: CardLinks,
+        *,
+        source_path: str = "",
+        search_article: str = "",
+        **context: Any,
+    ) -> None:
+        """Render a set or standalone page and record its links to Flash players."""
+        body = media.rewrite(
+            render_body(markdown), cards=cards, page=source_path or path
+        )
+        html = render_content_page(template, title, path, body, **context)
+        self.page(path, html)
+        if article := search_article or source_path:
+            # An article can appear on more than one set page. Index it once.
+            self.search_targets.setdefault(article, (path, title))
+        else:
+            self.site_pages.append(
+                Document.read(
+                    {
+                        "id": "site" + path.replace("/", "-"),
+                        "kind": "site",
+                        "path": path,
+                        "title": title,
+                    }
+                )
+            )
+        for item_id in linked_flash_ids(html):
+            self.flash_pages[item_id].append((path, title))
+
+    def search_documents(self) -> list[Document]:
+        """Keep each article's publication data and search exclusion on its set page."""
+        documents = []
+        targets = self.search_targets.copy()
+        for document in self.entries.values():
+            if target := targets.pop(document.path, None):
+                path, title = target
+                document = replace(document, path=path, title=title)
+            documents.append(document)
+        if targets:
+            raise ValueError(f"Unknown search articles: {sorted(targets)}")
+        documents.extend(self.site_pages)
+        return documents
+
+    def standalone_pages(
+        self, directory: Path, media: MediaLinks, cards: CardLinks
+    ) -> list[tuple[str, str]]:
         """Build standalone pages and return links to them."""
         links = []
         for source in sorted(directory.glob("*.md")):
@@ -255,8 +311,7 @@ class Site:
                     f"Expected a Markdown title on the first line of {source}"
                 )
             path = f"/{component(source.stem)}"
-            body = Markup(render_body(markdown))
-            self.page(path, render_page("standalone.html", title, path, body=body))
+            self.content_page("standalone.html", title, path, markdown, media, cards)
             links.append((path, title))
         return links
 
@@ -569,6 +624,7 @@ class Site:
         podcasts: PodcastLibrary | None = None,
         *,
         minisites: Sequence[tuple[str, str]] = (),
+        set_count: int = 0,
     ) -> None:
         """Write the home page and archive directories."""
         videos = library.videos
@@ -638,6 +694,8 @@ class Site:
                 "minisites.html", "Minisites", MINISITES_ROUTE, links=minisites
             ),
         )
+        if set_count:
+            choices.append((SETS_ROUTE, "Sets", set_count))
         if minisites:
             choices.append((MINISITES_ROUTE, "Minisites", len(minisites)))
         self.groups_page("/", SITE_NAME, choices)
@@ -691,12 +749,12 @@ class Site:
                     )
                     available.update(scopes)
 
-        for document in sorted(self.entries.values(), key=lambda entry: entry.path):
+        for document in sorted(self.search_documents(), key=lambda entry: entry.path):
             if document.search_exclusion:
                 continue
             scopes = (
                 ("text", "article", "titles")
-                if document.kind == "article"
+                if document.in_title_search
                 else ("text", "article")
             )
             add_options(

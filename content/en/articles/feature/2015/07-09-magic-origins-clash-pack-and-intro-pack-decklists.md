@@ -67,7 +67,7 @@ render_recovery:
   occurrences: 8
 ---
 During previews for *Magic Origins*, we teased you a bit with the [face cards of the Intro Packs](/en/articles/arcana/2015/06-22-origins-packaging) as well as [the front cards of the Clash Pack](/en/articles/arcana/2015/06-24-clash-pack-face-cards) (plus that sweet alternate art Seeker of the Way\[/autocard\]). What we didn't show you, however, were the deck lists. Given that you'll be able to purchase and play with all of these very soon, it's about time we showed you what's inside, don't you think? Good. Glad we agree. First up, the Clash Pack, which is a set of two decks (Armed is one, Dangerous is the other) that can be played against one another or combined to make one deck (Armed and Dangerous).. And, as a bonus, it comes with some pretty cool alternate art cards.  
- <section class="archive-deck" data-deck>
+ <section class="archive-deck" data-deck id="clash-pack">
 <h2>Armed</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">
@@ -230,7 +230,7 @@ During previews for *Magic Origins*, we teased you a bit with the [face cards of
 
 Next, we have all five of the Intro Packs.
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="intro-packs">
 <h2>Brave the Battle</h2>
 <p class="archive-deck-subtitle">Standard</p>
 <div class="archive-deck-lists">

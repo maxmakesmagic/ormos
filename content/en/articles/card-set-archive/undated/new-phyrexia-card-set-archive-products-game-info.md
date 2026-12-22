@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, one 15-card booster pack, a strategy insert, and a **Magic** learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160719044006/http://magic.wizards.com/node/287276)
+[DECKLISTS](/en/articles/feature/2011/05-12-new-phyrexia-intro-packs)
 
 ![](https://i.ormos.uk/0d/b1/0db12e76c6724985ae188164f5efc56f05cbeedbdff1eac1953e7d7a9af9a8cb.png)
 
@@ -73,7 +73,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 Battle like the best, right out of the box. Includes a tournament-ready 60-card deck plus a 15-card “sideboard” to swap in as needed, depending on what you expect your opponent will play.
 
-[DECKLISTS](https://web.archive.org/web/20160719044006/http://magic.wizards.com/node/287281)
+[DECKLISTS](/en/articles/arcana/2011/05-19-new-phyrexia-event-decks-deck-lists)
 
 ## PRODUCT INFORMATION
 
@@ -90,7 +90,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 **Official Three-Letter Code:** NPH  
 **Twitter Hashtag:** #MTGNPH
 
-[FAQ](https://web.archive.org/web/20160719044006/https://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/703) (or download as [RTF](https://web.archive.org/web/20160719044006/https://archive.wizards.com/dci/downloads/MTGNPH_FAQ_EN_20110425.rtf))
+[FAQ](/en/articles/arcana/2011/05-04-new-phyrexia-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160719044006/https://archive.wizards.com/dci/downloads/MTGNPH_FAQ_EN_20110425.rtf))
 
 **Initial Concept and Game Design:** Ken Nagle (lead), Dave Guskin, K. Joseph Huber, Matt Place, Mark Rosewater
 
@@ -118,8 +118,8 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 Once known as Mirrodin, the metallic plane has since been transformed by the vile Phyrexian corruption. Its natives fought and lost the war for their world, and now struggle to survive each day.
 
-[READ MORE](https://web.archive.org/web/20160719044006/http://magic.wizards.com/story/planes/new-phyrexia)
+[READ MORE](/en/articles/uncategorised/undated/new-phyrexia)
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/9e/21/9e215929df790b6d60834cfd59aa9b4383a9c75f699d26bf643d1eb73e90717a.png)NEW PHYREXIA MECHANICS](https://web.archive.org/web/20160719044006/http://magic.wizards.com/node/700986) [![](https://i.ormos.uk/6c/17/6c17d55365cf6959f5e684457b0b69009f3e294909c80a1aad1697df261167b2.png)NEW PHYREXIA FAQ](https://web.archive.org/web/20160719044006/http://magic.wizards.com/node/661721)
+[![](https://i.ormos.uk/9e/21/9e215929df790b6d60834cfd59aa9b4383a9c75f699d26bf643d1eb73e90717a.png)NEW PHYREXIA MECHANICS](/en/articles/feature/2011/04-18-new-phyrexia-mechanics) [![](https://i.ormos.uk/6c/17/6c17d55365cf6959f5e684457b0b69009f3e294909c80a1aad1697df261167b2.png)NEW PHYREXIA FAQ](/en/articles/arcana/2011/05-04-new-phyrexia-frequently-asked-questions)

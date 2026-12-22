@@ -51,31 +51,31 @@ render_recovery:
 
 ### EVASIVE MANEUVERS
 
-[DECKLIST](https://web.archive.org/web/20160626171906/http://magic.wizards.com/node/211871)
+[DECKLIST](/en/articles/feature/2013/10-18-all-five-commander-decklists#evasive_maneuvers)
 
 ![](https://i.ormos.uk/2e/87/2e879811c9a471b6f04e88339d36d16cd10732bd93e4f2bee5f1eb191db44b2f.png)
 
 ### MIND SEIZE
 
-[DECKLIST](https://web.archive.org/web/20160626171906/http://magic.wizards.com/node/211866)
+[DECKLIST](/en/articles/feature/2013/10-18-all-five-commander-decklists#mind_seize)
 
 ![](https://i.ormos.uk/7e/5a/7e5a1e52b6c54a8caa639b811b36db58759237701a15ec6aafc847cb488e1f27.png)
 
 ### ETERNAL BARGAIN
 
-[DECKLIST](https://web.archive.org/web/20160626171906/http://magic.wizards.com/node/211851)
+[DECKLIST](/en/articles/feature/2013/10-18-all-five-commander-decklists#eternal_bargain)
 
 ![](https://i.ormos.uk/23/6f/236f942e7103d614120321716ff5d17deb40aa8c39cc200cbbee2b700bd27cfb.png)
 
 ### POWER HUNGRY
 
-[DECKLIST](https://web.archive.org/web/20160626171906/http://magic.wizards.com/node/211861)
+[DECKLIST](/en/articles/feature/2013/10-18-all-five-commander-decklists#power_hungry)
 
 ![](https://i.ormos.uk/0a/6a/0a6a51836b447e4bab9a15d30fb7c46365eafb243178362b4d5c8a9744958f1d.png)
 
 ### NATURE OF THE BEAST
 
-[DECKLIST](https://web.archive.org/web/20160626171906/http://magic.wizards.com/node/211856)
+[DECKLIST](/en/articles/feature/2013/10-18-all-five-commander-decklists#nature_of_the_beast)
 
 ## PRODUCT INFORMATION
 

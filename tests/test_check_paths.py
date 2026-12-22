@@ -1,4 +1,4 @@
-"""Exercise the archive path checker with all three directory layouts."""
+"""Exercise the archive path checker with different directory layouts."""
 
 from pathlib import Path
 
@@ -52,6 +52,8 @@ def test_archive_layouts(tmp_path: Path) -> None:
         ("/en/articles/feature/undated/test", "kind: article"),
         ("/en/events/2014/other/recap", "kind: event\nevent_code: finals"),
         ("/fr/decks/test", "kind: deck"),
+        ("/story/misplaced", "kind: story"),
+        ("/story/planeswalkers/ajani", "kind: story\ncolumn_slug: uncategorised"),
     ],
 )
 def test_inconsistent_metadata(tmp_path: Path, route: str, fields: str) -> None:

@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719044248/http://magic.wizards.com/node/976901)  
+[DECKLISTS](/en/articles/feature/2008/08-18-apocalypse-theme-decks)\
  (\* Not available in all languages)  
 
 ## PRODUCT INFORMATION
@@ -80,7 +80,7 @@ This 143-card set features a host of new mechanics and multicolored madness: Env
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Spanish, Chinese Simplified, Chinese Traditional
 
-[FAQ](https://web.archive.org/web/20160719044248/http://archive.wizards.com/magic/expert/apocalypse/ap_faq.asp)
+[FAQ](/sets/apocalypse/faq)
 
 **Game Design:** Paul Peterson (lead), Randy Buehler, Charlie Cuturza, Mark Rosewater, and Teeuwynn Woodruff
 

@@ -2,6 +2,9 @@ const form = document.querySelector("#url-lookup");
 const input = document.querySelector("#lookup-address");
 const button = form.querySelector("button");
 const status = document.querySelector("#url-lookup-status");
+const permalink = /^\/id\/[A-Za-z0-9_~-][A-Za-z0-9._~-]*$/;
+const setPage = /^\/sets(?:\/[A-Za-z0-9_~-][A-Za-z0-9._~-]*)+(?:#[A-Za-z0-9_~-][A-Za-z0-9._~-]*)?$/;
+const replay = /^https?:\/\/web\.archive\.org\/web\/\d{1,14}(?:[a-z]{1,8}_)?\/(https?:\/\/.+)$/i;
 
 function urlSpellings(address) {
   const source = address.trim();
@@ -46,7 +49,7 @@ async function lookup(candidates, {hashed = false, replace = false} = {}) {
       if (!shards.has(prefix)) shards.set(prefix, await loadShard(prefix));
       const destination = shards.get(prefix)[hash.slice(2)];
       if (destination === undefined) continue;
-      if (typeof destination !== "string" || !/^\/id\/[A-Za-z0-9_~-][A-Za-z0-9._~-]*$/.test(destination)) {
+      if (typeof destination !== "string" || !(permalink.test(destination) || setPage.test(destination))) {
         throw new Error("Invalid archive permalink.");
       }
       if (replace) location.replace(destination);
@@ -64,6 +67,9 @@ async function lookup(candidates, {hashed = false, replace = false} = {}) {
 
 function lookupUrl(replace = false) {
   const spellings = urlSpellings(input.value);
+  // Try the dated capture first because Wizards reused some product URLs.
+  const capture = input.value.trim().match(replay);
+  if (capture) spellings.push(...urlSpellings(capture[1]));
   if (spellings.length) lookup(spellings, {replace});
   else status.textContent = "Enter a complete URL that starts with http:// or https://.";
 }

@@ -19,7 +19,15 @@ from .content import (
     render_document,
 )
 from .flash import FlashLibrary, FlashReferences
-from .html import FLASH_ROUTE, FLASH_SCRIPT, MEDIA_ROUTE, PODCAST_ROUTE, render_page
+from .html import (
+    FLASH_ROUTE,
+    FLASH_SCRIPT,
+    MEDIA_ROUTE,
+    MINISITES_ROUTE,
+    PODCAST_ROUTE,
+    SETS_ROUTE,
+    render_page,
+)
 from .media_links import MEDIA_NOT_FOUND_ROUTE, MEDIA_NOT_FOUND_SCRIPT, MediaLinks
 from .media_search import MediaSearchIndex
 from .paths import read_json_lines
@@ -28,8 +36,10 @@ from .profiles import read_author_profiles
 from .sealed_decks import SealedDecks
 from .search import SearchIndex
 from .search_order import write_search_order
-from .site import MINISITES_ROUTE, Site
+from .sets import SetCollection
+from .site import Site
 from .sitemap import Sitemap
+from .story import story_urls
 from .treasure_chests import write_table_index
 from .url_lookup import URL_LOOKUP_ROUTE, URL_LOOKUP_SCRIPT, write_url_lookup
 from .videos import VIDEO_SCRIPT, VideoLibrary
@@ -37,6 +47,9 @@ from .videos import VIDEO_SCRIPT, VideoLibrary
 ASSETS = Path(__file__).with_name("assets")
 SITE_ASSETS = (
     "archive.css",
+    "sets.css",
+    "planeswalkers.css",
+    "sets.js",
     "column-sort.js",
     "ormos-home-preview.png",
     "ormos-mark.svg",
@@ -133,7 +146,9 @@ class ArchiveBuilder:
         library = VideoLibrary.read(data)
         flash = FlashLibrary.read(data)
         podcasts = PodcastLibrary.read(data)
-        media_links = MediaLinks.read(data)
+        collection = SetCollection.read(source)
+        pages = collection.urls | story_urls(content)
+        media_links = MediaLinks.read(data, page_urls=pages)
         card_links = CardLinks.read(data)
         sealed_decks = SealedDecks.read(data)
         event_names_path = data / "event-names.jsonl"
@@ -164,12 +179,17 @@ class ArchiveBuilder:
             sealed_paths = sealed_decks.write(site)
             if sealed_paths:
                 copytree(ASSETS / "sealed-deck", site.output / "assets/sealed-deck")
-            minisites = site.standalone_pages(source / "sites")
+            minisites = site.standalone_pages(source / "sites", media_links, card_links)
+            if (content / "story/planeswalkers.md").is_file():
+                minisites.append(("/story/planeswalkers", "Planeswalkers"))
+                minisites.sort()
+            collection.write(site, media_links, card_links)
             site.navigation(
                 library,
                 flash,
                 podcasts,
                 minisites=minisites,
+                set_count=len(collection.releases),
             )
             site.page(
                 MEDIA_NOT_FOUND_ROUTE,
@@ -182,10 +202,12 @@ class ArchiveBuilder:
             )
             self._add_redirects(site, data)
             site.search_navigation(media_records)
-            self._add_url_lookup(site, data)
+            self._add_url_lookup(site, data, pages)
             Sitemap(site.output).write(
                 chain(
                     ("/", MEDIA_ROUTE, MINISITES_ROUTE, URL_LOOKUP_ROUTE),
+                    (SETS_ROUTE,) if collection.releases else (),
+                    (page.path for item in collection.releases for page in item.pages),
                     (path for path, _ in minisites),
                     sealed_paths,
                     (document.path for document in site.entries.values()),
@@ -197,14 +219,15 @@ class ArchiveBuilder:
                 )
             )
             plan = data / "search-plan.json"
+            searchable = site.search_documents()
             SearchIndex(site.output, cache).build(
-                site.entries.values(), plan if plan.is_file() else None
+                searchable, plan if plan.is_file() else None
             )
             if media_records:
                 media_search.build(media_records)
             dates = {
                 document.path: day.isoformat()
-                for document in site.entries.values()
+                for document in searchable
                 if (day := document.day) is not None
             }
             dates.update(
@@ -279,7 +302,9 @@ class ArchiveBuilder:
         site.write_redirects(site.output / "redirects.jsonl")
 
     @staticmethod
-    def _add_url_lookup(site: Site, data: Path) -> None:
+    def _add_url_lookup(
+        site: Site, data: Path, page_urls: dict[str, str] | None = None
+    ) -> None:
         maps = [data / name for name in URL_MAPS if (data / name).is_file()]
         if len(maps) > 1:
             raise ValueError("The archive data directory has multiple Wizards URL maps")
@@ -301,7 +326,7 @@ class ArchiveBuilder:
                 script=f"/assets/{URL_LOOKUP_SCRIPT}",
             ),
         )
-        write_url_lookup(site, published)
+        write_url_lookup(site, published, page_urls=page_urls)
 
 
 def main() -> None:

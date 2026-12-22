@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719043948/http://magic.wizards.com/node/976826)  
+[DECKLISTS](/en/articles/feature/2008/08-18-odyssey-theme-decks)\
  (\* Not available in all languages)
 
 ![](https://i.ormos.uk/06/23/0623f80baf460b0b4826289f7ac47b56cb7864d35f63d38fe02230a00c716d88.png)
@@ -86,7 +86,7 @@ This 350-card, black-bordered set includes randomly inserted foil premium cards 
 
 **Languages:** English, Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Portuguese (Brazil), Spanish
 
-[FAQ](https://web.archive.org/web/20160719043948/http://archive.wizards.com/default.asp?x=magic/faq/odyssey)
+[FAQ](/en/articles/faq/2003/05-17-odyssey-frequently-asked-questions)
 
 **Game Design:** Mark Rosewater (lead), Michael Donais, Richard Garfield, William Jockusch, and Henry Stern
 

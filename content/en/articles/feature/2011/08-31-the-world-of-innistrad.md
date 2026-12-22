@@ -61,7 +61,7 @@ archive_source:
   sha256: 858fba3013dd9299e97d42e8fc4861f72a76ff4c49cb2845c4a395b6c861570c
 render_recovery: []
 ---
-[![](https://i.ormos.uk/34/a2/34a2d7b3f115f84febbb958f1bbfbcdaca1716a425cbcafec35407a56ec6f745.jpg)](https://web.archive.org/web/20110831000000/https://magic.wizards.com/en/node/697931)
+[![](https://i.ormos.uk/34/a2/34a2d7b3f115f84febbb958f1bbfbcdaca1716a425cbcafec35407a56ec6f745.jpg)](/en/articles/feature/2011/08-29-the-world-of-innistrad)
 
 ### Avacyn
 
@@ -85,4 +85,4 @@ The Planeswalker Garruk Wildspeaker also seeks to hunt down his chosen prey here
 
 Just as the archangel Avacyn is the focal point of worship for the people of Innistrad, the Church is at the center of human society. No boundary separates the Church of Avacyn from public life; the Church is involved in all aspects of daily life from law and governance to education and the military. Priests and slayers' faith in Avacyn holds true power to protect them from evil, so her disappearance has dealt humanity a heavy blow. For centuries the power of the Church has guided and protected Innistrad, and now it seems that that foundation may be shaken to the core.
 
-**[Back to the World of Innistrad](https://web.archive.org/web/20110831000000/https://magic.wizards.com/en/node/697931)**
+**[Back to the World of Innistrad](/en/articles/feature/2011/08-29-the-world-of-innistrad)**

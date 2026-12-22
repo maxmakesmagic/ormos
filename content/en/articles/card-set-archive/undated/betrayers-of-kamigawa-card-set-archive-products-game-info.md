@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719045003/http://magic.wizards.com/node/976376)  
+[DECKLISTS](/en/articles/feature/2008/08-18-betrayers-of-kamigawa-theme-decks)\
  (\* Not available in all languages)
 
 ## PRODUCT INFORMATION

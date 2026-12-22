@@ -53,17 +53,19 @@ archive_source:
   sha256: c7a22f59a0f5d5bea345928f05468c533b5e5830f7ea6d20336370a970b9f0fd
 render_recovery: []
 ---
-### [](https://web.archive.org/web/20051206000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/guildpact/home)Locations
+[![Guildpact](https://i.ormos.uk/b0/17/b017d9eece1419e3c38fe62217f0f8bef472583db07c412fea7ba1ad4a1552ec.jpg)](/sets/guildpact/minisite)
 
-*   [North America (Saturday)](https://web.archive.org/web/20051206000000/https://magic.wizards.com/en/articles/archive/guildpact-worldwide-prerelease-locations-2005-12-06)
+### Locations
+
+*   [North America (Saturday)](/en/articles/feature/2005/12-06-guildpact-worldwide-prerelease-locations-2)
 *   [North America (Sunday)](https://web.archive.org/web/20051206000000/https://magic.wizards.com/en/articles/archive/guildpact-worldwide-prerelease-locations-2005-12-06-0)
 *   [Europe](https://web.archive.org/web/20051206000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/prereleases/europe)
-*   [UK & Ireland](https://web.archive.org/web/20051206000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/map/guildpact-uk)
-*   [France](https://web.archive.org/web/20210503174132/https://magic.wizards.com/en/articles/archive/guildpact-worldwide-prerelease-locations-2005-12-21-1)
+*   [UK & Ireland](/en/articles/feature/2005/12-21-guildpact-worldwide-prerelease-locations-3)
+*   [France](/sets/guildpact/minisite/prerelease-france)
 *   [Italy](https://web.archive.org/web/20210503174121/https://magic.wizards.com/en/articles/archive/guildpact-worldwide-prerelease-locations-2006-01-13)
 *   [Australia & New Zealand](/en/articles/feature/2005/12-21-guildpact-worldwide-prerelease-locations-2) (+Sneak Peek Events)
 *   [Asia](/en/articles/feature/2005/12-21-guildpact-worldwide-prerelease-locations)
-*   [Japan](https://web.archive.org/web/20051206000000/https://magic.wizards.com/en/node/639591)
+*   [Japan](/en/articles/feature/2006/01-17-mtgcom-prerelease-guildpact-japan)
 *   [Latin America](https://web.archive.org/web/20211021063610/https://magic.wizards.com/en/articles/archive/guildpact-worldwide-prerelease-locations-2005-12-22)
 
 ### When

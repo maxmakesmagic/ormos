@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719045013/http://magic.wizards.com/node/976596)  
+[DECKLISTS](/en/articles/feature/2008/08-18-legions-theme-decks)\
  (\* Not available in all languages)
 
 ## PRODUCT INFORMATION
@@ -78,7 +78,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 **Languages:** English, Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Portuguese (Brazil), Spanish
 
-[FAQ](https://web.archive.org/web/20160719045013/https://archive.wizards.com/default.asp?x=magic/faq/legions) (or download as [RTF](https://web.archive.org/web/20160719045013/https://archive.wizards.com/dci/downloads/Legions_FAQ.rtf))
+[FAQ](/en/articles/faq/2003/02-03-legions-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160719045013/https://archive.wizards.com/dci/downloads/Legions_FAQ.rtf))
 
 **Game Design:** Mike Elliott (lead) and Michael Donais
 

@@ -52,7 +52,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, two sealed 15-card booster packs, a strategy insert, and a Magic learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160716115538/http://magic.wizards.com/node/164756)
+[DECKLISTS](/en/articles/feature/2014/04-23-intro-packs)
 
 (\* Not available in all languages)
 
@@ -62,7 +62,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 Battle like the best, right out of the box. Includes a tournament-ready 60-card deck plus a 15-card “sideboard” to swap in as needed, depending on what you expect your opponent will play.
 
-[DECKLIST](https://web.archive.org/web/20160716115538/http://magic.wizards.com/node/164786)
+[DECKLIST](/en/articles/arcana/2014/05-01-journey-into-nyx-event-deck)
 
 (\* Not available in all languages)
 
@@ -113,11 +113,11 @@ Includes a player's guide with pictures of all cards in the set, nine 15-card bo
 
 Theros is ruled by an awe-inspiring pantheon of gods. Mortals tremble before them, feel the sting of their petty whims, and live in terror of their wrath.
 
-[READ MORE](https://web.archive.org/web/20160716115538/http://magic.wizards.com/story/planes/theros)
+[READ MORE](/en/articles/uncategorised/undated/theros)
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/c3/23/c323741835f2f01098f854654969e4c8c860ff687c59482d874d5e960a6e2d01.png)FAQ](https://web.archive.org/web/20160716115538/http://magic.wizards.com/articles/archive/news/journey-nyx-release-notes-2014-04-23) [![](https://i.ormos.uk/69/d4/69d4982ac5151be85ed13355a5808fe7e2b9d29dd9a1f96a2195fcc0a7c9e458.png)MECHANICS](https://web.archive.org/web/20160716115538/http://magic.wizards.com/articles/archive/mechanics-journey-nyx-2014-04-06) [![](https://i.ormos.uk/c9/69/c969bb42890e80f6aba650ba631ec6f5c1f59ec87d9339cab0536275f0343fc4.png)RELEASE NOTES](https://web.archive.org/web/20160716115538/http://media.wizards.com/images/magic/tcg/products/jou/SDUFU23i2jksadkrelease_notes/EN_MTGJOU_RELEASENOTES.docx) 
+[![](https://i.ormos.uk/c3/23/c323741835f2f01098f854654969e4c8c860ff687c59482d874d5e960a6e2d01.png)FAQ](/en/articles/feature/2014/04-23-journey-into-nyx-release-notes) [![](https://i.ormos.uk/69/d4/69d4982ac5151be85ed13355a5808fe7e2b9d29dd9a1f96a2195fcc0a7c9e458.png)MECHANICS](/en/articles/makingmagic/2014/04-07-mechanics-of) [![](https://i.ormos.uk/c9/69/c969bb42890e80f6aba650ba631ec6f5c1f59ec87d9339cab0536275f0343fc4.png)RELEASE NOTES](https://web.archive.org/web/20160716115538/http://media.wizards.com/images/magic/tcg/products/jou/SDUFU23i2jksadkrelease_notes/EN_MTGJOU_RELEASENOTES.docx)
 
 ## MERCHANDISE
 

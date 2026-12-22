@@ -14,6 +14,14 @@ def expected_path(article: ArticleSource) -> Path:
     lang = Path(document.lang)
     parts = document.path.strip("/").split("/")
     filename = parts[-1] + ".md"
+    if document.kind == "story":
+        if (
+            parts[:2] != ["story", "planeswalkers"]
+            or len(parts) > 3
+            or document.column_slug
+        ):
+            raise ValueError("Expected a Planeswalkers page without an article column")
+        return Path(*parts[:-1], filename)
     if document.kind == "deck":
         return lang / "decks" / filename
     if document.kind == "event" and article.event_code:

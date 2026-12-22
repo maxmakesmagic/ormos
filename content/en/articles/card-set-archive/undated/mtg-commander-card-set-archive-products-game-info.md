@@ -51,31 +51,31 @@ render_recovery:
 
 ### HEAVENLY INFERNO
 
-[DECKLIST](https://web.archive.org/web/20160712042954/http://magic.wizards.com/node/259216)
+[DECKLIST](/en/articles/arcana/2011/06-14-magic-the-gathering-commander-decklists#heavenly_inferno)
 
 ![](https://i.ormos.uk/0a/fe/0afe7afce7d1fd1e8fad84ed81530919ced91dfd771efb67643f189068bf2509.png)
 
 ### MIRROR MASTERY
 
-[DECKLIST](https://web.archive.org/web/20160712042954/http://magic.wizards.com/node/259211)
+[DECKLIST](/en/articles/arcana/2011/06-14-magic-the-gathering-commander-decklists#mirror_mastery)
 
 ![](https://i.ormos.uk/b3/c9/b3c96ed5336f3d3b53bd79526623099f45da2335a9f8fabe67dd4003c9aac84d.png)
 
 ### COUNTERPUNCH
 
-[DECKLIST](https://web.archive.org/web/20160712042954/http://magic.wizards.com/node/259186)
+[DECKLIST](/en/articles/arcana/2011/06-14-magic-the-gathering-commander-decklists#counterpunch)
 
 ![](https://i.ormos.uk/33/78/337865660bb4f5f94f60f61c2c9ed2178fed89c9ba7906c7b2bd96b36d718076.png)
 
 ### POLITICAL PUPPETS
 
-[DECKLIST](https://web.archive.org/web/20160712042954/http://magic.wizards.com/node/259221)
+[DECKLIST](/en/articles/arcana/2011/06-14-magic-the-gathering-commander-decklists#political_puppets)
 
 ![](https://i.ormos.uk/55/14/5514615e714b72803d0cb7e8545d95d02538cfecb441df896b75f8efca4325b2.png)
 
 ### DEVOUR FOR POWER
 
-[DECKLIST](https://web.archive.org/web/20160712042954/http://magic.wizards.com/node/259206)
+[DECKLIST](/en/articles/arcana/2011/06-14-magic-the-gathering-commander-decklists#devour_for_power)
 
 ## PRODUCT INFORMATION
 

@@ -71,7 +71,7 @@ Originally released in June 1995, *Ice Age* was the first true stand-alone expan
 
 **Languages:** English, French, German, Italian, Portuguese (Brazil), Spanish
 
-[FAQ](https://web.archive.org/web/20160718095405/http://archive.wizards.com/magic/expert/Ice_Age/IA_FAQ.asp)
+[FAQ](/en/articles/faq/1995/06-01-ice-age-frequently-asked-questions)
 
 **Design and Development Team:** Skaff Elias, Jim Lin, Chris Page, Dave Pettey
 

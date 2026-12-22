@@ -59,7 +59,7 @@ Each booster pack includes 15 cards to help make your deck better, whatever way 
 
 Everything you need in one ready-made deck. The 60-card deck includes a strategic mix of creatures and spells, land cards, and a strategy insert.
 
-[DECKLISTS](https://web.archive.org/web/20160707014454/http://magic.wizards.com/node/976926)
+[DECKLISTS](/en/articles/feature/2008/08-18-stronghold-theme-decks)
 
 ## PRODUCT INFORMATION
 

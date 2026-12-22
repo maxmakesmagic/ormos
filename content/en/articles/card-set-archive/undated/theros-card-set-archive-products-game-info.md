@@ -67,7 +67,7 @@ Includes a player’s guide with pictures of all cards in the set, nine 15-card 
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, two sealed 15-card booster packs, a strategy insert, and a Magic learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160709213937/http://magic.wizards.com/node/155306)
+[DECKLISTS](/en/articles/feature/2013/09-11-intro-packs)
 
 (\* Not available in all languages)
 
@@ -77,7 +77,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 Battle like the best, right out of the box. Includes a tournament-ready 60-card deck plus a 15-card “sideboard” to swap in as needed, depending on what you expect your opponent will play.
 
-[DECKLIST](https://web.archive.org/web/20160709213937/http://magic.wizards.com/node/155336)
+[DECKLIST](/en/articles/arcana/2013/09-26-theros-event-deck-decklist)
 
 (\* Not available in all languages)
 
@@ -136,11 +136,11 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 Theros is ruled by an awe-inspiring pantheon of gods. Mortals tremble before them, feel the sting of their petty whims, and live in terror of their wrath.
 
-[READ MORE](https://web.archive.org/web/20160709213937/http://magic.wizards.com/story/planes/theros)
+[READ MORE](/en/articles/uncategorised/undated/theros)
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/38/e2/38e2faab9438717c6c981a0262536c5cabea034ed26c7844c76579abd00c4812.png)THEROS PRERELEASE PRIMER](https://web.archive.org/web/20160709213937/http://magic.wizards.com/articles/archive/feature/theros-prerelease-primer-2013-09-16) [![](https://i.ormos.uk/e0/97/e0971fad495853708e63f6e357c926dda2cc552711fe414dad35e03bfcba8d4b.png)THEROS FAQ](https://web.archive.org/web/20160709213937/http://magic.wizards.com/articles/archive/news/theros-release-notes-2013-09-16) [![](https://i.ormos.uk/ab/94/ab94020486d163b16920489b698d6573f7f8ac658455f78cfa29bafde22029da.png)THE MECHANICS OF THEROS](https://web.archive.org/web/20160709213937/http://magic.wizards.com/articles/archive/mechanics-theros-2013-09-02) 
+[![](https://i.ormos.uk/38/e2/38e2faab9438717c6c981a0262536c5cabea034ed26c7844c76579abd00c4812.png)THEROS PRERELEASE PRIMER](/en/articles/top-decks/2013/09-16-prerelease-primer) [![](https://i.ormos.uk/e0/97/e0971fad495853708e63f6e357c926dda2cc552711fe414dad35e03bfcba8d4b.png)THEROS FAQ](/en/articles/feature/2013/09-16-theros-release-notes) [![](https://i.ormos.uk/ab/94/ab94020486d163b16920489b698d6573f7f8ac658455f78cfa29bafde22029da.png)THE MECHANICS OF THEROS](/en/articles/feature/2013/11-29-the-mechanics-of-theros)
 
 ## MERCHANDISE
 

@@ -86,7 +86,44 @@ The builder indexes table rows directly from the articles. Give each row an ID s
 
 `data/media-urls.jsonl` records public destinations for historical image and media URLs. Each line contains `original_url`, `target_url`, and `kind`. An original URL can have several entries when the archive holds different versions.
 
+For a downloadable image such as a desktop wallpaper, use `kind: image` and add `"download": true`. This lets the builder repair links to the full image without changing inline thumbnails.
+
 The builder uses the media map to repair historical links and prefers Ormos copies to verified Wizards or Wayback destinations. When you add a working destination, remove its original URL from `data/missing-media.jsonl`.
+
+## Gatherer links
+
+Keep the original links and labels in Markdown. For a link to a specific printing or a set search, record the original Gatherer URL without the Wayback prefix and the verified destination in `data/gatherer-links.jsonl`. Match the Multiverse ID for a printing. For a search, make sure Gatherer returns the requested cards and applies every filter. If it cannot, use the matching archived download or a Scryfall search.
+
+For a Gatherer `Image.ashx` URL, match the scan to the printing shown on the page. The image and its link can refer to different printings. Upload the scan to `i.ormos.uk` and record both its source and the Gatherer image URL in `data/media-urls.jsonl`. On the Gatherer row, set `inline_on` to the list of page paths that use this scan. If a set page reuses an article, use the article path.
+
+## Add a Planeswalker profile
+
+Save the profile as `content/story/planeswalkers/<slug>.md`. Use the slug from the original Wizards page, set `kind: story`, and set `path` to `/story/planeswalkers/<slug>`. Keep the original capture details. Use `image` for the portrait on `i.ormos.uk`. See [Garruk Wildspeaker](../content/story/planeswalkers/garruk-wildspeaker.md).
+
+Keep the original link text and URLs in Markdown. The builder recognizes the profile path and its Drupal node with or without the English prefix. List any other verified Wizards addresses under `source_aliases`. Add profiles from later captures under “Later profiles” in the [directory](../content/story/planeswalkers.md).
+
+If you move a page, keep its ID and replace its old path in the search plan. Update the Wizards URL map, redirect the old path and point the permanent link at the new path.
+
+## Add a set
+
+Save each release in `sets/<slug>/index.md`. The builder lists it once at `/sets` and publishes the main page at `/sets/<slug>`.
+Use [Future Sight](../sets/future-sight/index.md) as an example. Include the title, release year, category and set code.
+
+Host set images on `i.ormos.uk` and use their full URLs in the Markdown and page headers. Set `art` to the original artwork and `thumb` to the directory thumbnail when available. The directory uses `art` if you omit `thumb`.
+
+Put the product page in `index.md`. For a separate launch site, use `minisite/index.md` and put its other pages in the same directory. Use `book.md` for a novel’s product page and `primer.md` for a rules primer. Keep the original Wizards links for downloads in the Markdown. Record verified copies on `media.ormos.uk` in `data/media-urls.jsonl`. Give each page a label. Record the original URL, capture date, capture link and source hash under `source`. Use `aliases` for other Wizards URLs that led to the same page. If Wizards reused a URL, give the dated Wayback links for each release.
+
+If the Card Set Archive article exists in `content/`, set `archive` to its public path. The builder uses the article as the main page if there is no product page. Otherwise it adds the article at `/sets/<slug>/archive`. Keep the original article in its column. Save a separately restored archive page as `archive.md` only if there is no article.
+
+Search includes each set page and standalone minisite by title and full text. For a page that reuses an article through `archive`, replace the article path in `data/search-plan.json` with the set page path in the same position. If you restore a separate capture of the same article, set `search_article` to its article path and use the same rule. Both pages stay available. The set page takes the article’s place in search and keeps its publication date, filters and any exclusion.
+
+When you combine several captures into one page, add a `sections` entry for each continuation. Use its HTML ID as the key and record its capture details as you do for `source`. Links to the old page then open the matching section. See the [Mercadian Masques novel guide](../sets/mercadian-masques/minisite/novel-guide.md).
+
+For an illustrated menu, record the image dimensions and clickable areas under `layout`. Use the hosted image URLs for `src` in `images` and for any `hover` images in `areas`. Repeat the links as Markdown below the header so readers can use the site without the images. Keep works that stand alone in `sites/`.
+
+Link to the Flash player at `/flash/<sha256>` from any page that uses it. The player lists the pages that link to it, including illustrated menus. A link and an embedded player on the same page produce one return link.
+
+Keep the original download links for text card lists, translated rules primers and sample chapters. Before you add a copy to the media map, make sure that its bytes match the archived file and that the file opens in the expected format.
 
 ## Add a standalone page
 
@@ -96,7 +133,7 @@ The archive builder publishes the page at `/<slug>` with the shared archive layo
 
 ## Find a page by its old URL
 
-Paste the original article or event URL on the [lookup page](https://archive.ormos.uk/lookup). The lookup opens a matching permalink. If several pages match, it prefers English.
+Paste the original article, event or set URL on the [lookup page](https://archive.ormos.uk/lookup). The lookup opens a matching permalink. If several pages match, it prefers English.
 
 To share a lookup, use `/lookup?url=<encoded-url>` or `/lookup?hash=<sha1>`. Compute the SHA-1 hash from the exact URL in UTF-8.
 

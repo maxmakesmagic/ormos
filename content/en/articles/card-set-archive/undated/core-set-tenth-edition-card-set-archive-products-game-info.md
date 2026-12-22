@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 40 cards and a strategy guide.
 
-[DECKLISTS](https://web.archive.org/web/20160718094822/http://magic.wizards.com/node/961856)
+[DECKLISTS](/en/articles/feature/2008/08-18-tenth-edition-theme-decks)
 
 (\* Not available in all languages)
 
@@ -81,7 +81,7 @@ Each of the five Core Set Tenth Edition starter games includes two 15-card boost
 
 Tenth Edition features 383 cards, including randomly inserted premium versions of all cards in the set.
 
-**Set Name:***Core Set Tenth Edition*  
+**Set Name:** *Core Set Tenth Edition*\
 **Number of Cards:** 383
 
 **Languages:** English, Chinese Traditional, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish

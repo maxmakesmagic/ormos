@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719043954/http://magic.wizards.com/node/976726)  
+[DECKLISTS](/en/articles/feature/2008/08-18-judgment-theme-decks)\
  (\* Not available in all languages)  
 
 ## PRODUCT INFORMATION
@@ -80,7 +80,7 @@ This 143-card, black-bordered set includes the powerful new Wish mechanic, intri
 
 **Languages:** English, Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Portuguese (Brazil), Spanish
 
-[FAQ](https://web.archive.org/web/20160719043954/https://archive.wizards.com/default.asp?x=magic/faq/judgment) (or download as [RTF](https://web.archive.org/web/20160719043954/https://archive.wizards.com/dci/downloads/EN_JUD_FAQ.rtf))
+[FAQ](/en/articles/faq/2003/05-21-judgment-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160719043954/https://archive.wizards.com/dci/downloads/EN_JUD_FAQ.rtf))
 
 **Game Design:** Brian Tinsman (lead), Richard Garfield, Bill Rose, Mark Rosewater, and Mike Elliott
 

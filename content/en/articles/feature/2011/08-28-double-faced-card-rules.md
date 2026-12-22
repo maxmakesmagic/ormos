@@ -95,9 +95,14 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-*This page is intended to cover double-faced cards in detail. As such, it repeats the basic information from the [Innistrad Mechanics Article](https://web.archive.org/web/20110828000000/https://magic.wizards.com/en/node/680836). If you're just looking for the basics, the Mechanics Article should have you covered.*
+*This page is intended to cover double-faced cards in detail. As such, it repeats the basic information from the [Innistrad Mechanics Article](/en/articles/feature/2011/08-28-innistrad-mechanics). If you're just looking for the basics, the Mechanics Article should have you covered.*
 
 Tens of billions of **Magic** cards have been printed, and until now, they all had one thing in common: the back of the card. Well, no longer. For the first time ever, *Innistrad* brings double-faced cards to **Magic**.
+
+<details>
+<summary><img src="https://i.ormos.uk/23/94/2394b3cd706fd2112433a002ce8b3eab30597dcde7116e0bca288b172ceb4444.jpg" alt="Gatstaf Shepherd" width="265" height="370"> Transform</summary>
+<img src="https://i.ormos.uk/ac/ba/acba131cd08b90ae432d35514b986d9928e075404f8331c6e68be53406269954.jpg" alt="Gatstaf Howler" width="265" height="370">
+</details>
 
 (Confused? Click the "transform" button!)
 
@@ -105,7 +110,7 @@ This article will walk you through how double-faced cards work. The information 
 
 <table><tbody><tr><td>&#10;							<ul><li><a href="#1">Double-Faced Cards in General</a></li>&#10;								<li><a href="#2">Putting Double-Faced Cards in Your Deck</a></li>&#10;								<li><a href="#3">Drafting with Double-Faced Cards</a></li>&#10;							</ul></td><td>&#10;							<ul><li><a href="#4">Transforming</a></li>&#10;								<li><a href="#5">Double-Faced Cards and Copy Effects</a></li>&#10;							</ul></td></tr></tbody></table>
 
-### Double-Faced Cards in General
+<h3 id="1">Double-Faced Cards in General</h3>
 
 A double-faced card has two faces. It has no regular **Magic** back. Its front face, which is marked with a sun symbol and has a mana cost, is the default. A double-faced card always enters the battlefield with its front face up. This is true whether it enters the battlefield from the stack as the result of being cast, or from anywhere else, such as your graveyard (due to a card like [Zombify](https://web.archive.org/web/20110828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify), for example).
 
@@ -113,7 +118,7 @@ The back face of a double-faced card is marked with a moon symbol, lacks a mana 
 
 Each double-faced card has at least one ability that causes it to *transform*. To transform a double-faced card, you turn it over so that its other face is showing.
 
-### Putting Double-Faced Cards in Your Deck
+<h3 id="2">Putting Double-Faced Cards in Your Deck</h3>
 
 To put a double-faced card into your deck, you have two options: You can put your entire deck in opaque card sleeves, as many players already do, or you can use the checklist card provided in many *Innistrad* packs.
 
@@ -131,7 +136,7 @@ You'll use the checklist card any time it's important to keep the identity of yo
 
 Any time a double-faced card is visible—whether because it's in a public zone, because it's revealed (say, by [Telepathy](https://web.archive.org/web/20110828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telepathy)), or because it's being looked at by a player due to an effect (say, [Coercion](https://web.archive.org/web/20110828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coercion))—the players who can see it can see both faces. Any player who can look at a checklist card in a hidden zone may look at the double-faced card it represents.
 
-### Drafting with Double-Faced Cards
+<h3 id="3">Drafting with Double-Faced Cards</h3>
 
 Due to their unique nature, double-faced cards work differently from other cards in Booster Draft.
 
@@ -141,7 +146,7 @@ As before, the faces of single-faced **Magic** cards are *not* open information,
 
 As of the release of *Innistrad*, a player may place a newly drafted card anywhere on or in his or her pile of drafted cards. This is true of all cards, not only double-faced cards or in drafts that include double-faced cards. If desired, a player may start his or her pile of drafted cards with a basic land or checklist card and put any drafted double-faced cards underneath it.
 
-### Transforming
+<h3 id="4">Transforming</h3>
 
 After a double-faced card transforms, it's still the same card, so any Auras, counters, or other effects stay right where they are (unless the double-faced card's characteristics have changed such that an Aura can no longer legally enchant it).
 
@@ -155,7 +160,12 @@ All *Innistrad* Werewolves have the same transform conditions as Gatstaf Shepher
 
 Not all double-faced cards are Werewolves, and not all double-faced cards transform in both directions.
 
-### Double-Faced Cards and Copy Effects
+<details>
+<summary><img src="https://i.ormos.uk/c8/5d/c85d069026a8bfe93d6d44701ac6a2600d0690857b60798b6208f9b53be88707.jpg" alt="Ludevic&#x27;s Test Subject" width="265" height="370"> Transform</summary>
+<img src="https://i.ormos.uk/aa/0a/aa0a542617ec22b9be321d224d0765034b2bcd88d92c114aee652da7ba23e2d7.jpg" alt="Ludevic&#x27;s Abomination" width="265" height="370">
+</details>
+
+<h3 id="5">Double-Faced Cards and Copy Effects</h3>
 
 Some of the most complicated interactions involving double-faced cards are with copy effects, such as [Clone](https://web.archive.org/web/20110828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) and [Mirrorweave](https://web.archive.org/web/20110828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrorweave).
 

@@ -57,7 +57,7 @@ Each *Alliances* booster pack includes 12 cards to help customize and improve yo
 
 ![](https://i.ormos.uk/0f/ac/0facb6068747ba610a4a0481a39bcb63fb1d6b45db7cdd655480a26f2f76313f.png)*Alliances* continues several themes introduced by *Ice Age*. With Cantrips, Cumulative Upkeep, and Pitch Spells, this 199-card set was (and remains) a popular expansion. The common cards in this set were each printed in two different versions, each with its own unique art.
 
-**Se**t** Name:** *Alliances*  
+**Set Name:** *Alliances*\
 **Block:** Set 2 of 3 of the *Ice Age* Block  
 **Number of Cards:** 144 (plus 55 art variants)
 

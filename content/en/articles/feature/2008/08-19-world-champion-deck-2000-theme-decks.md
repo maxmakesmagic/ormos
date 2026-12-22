@@ -69,7 +69,7 @@ Tom van de Logt](#deck4)
 
 ![](https://i.ormos.uk/54/3a/543aa74a65c7d138679e5edafe6b1b36d1b05a1c89e8788256eeb3b68d81092d.gif)
 
-### ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/wcd2000/images/wcd2000_pcd_finkel_180w.jpg)Jon Finkel
+<h3 id="deck1"><img src="https://media.magic.wizards.com/image_legacy_migration/magic/expert/wcd2000/images/wcd2000_pcd_finkel_180w.jpg" alt="">Jon Finkel</h3>
 
 Jon Finkel's explosive, monoblue deck used artifacts such as Grim Monolith, Metalworker, and Voltaic Key to generate huge amounts of mana. The mana, in turn, put large creatures into play to finish off stunned opponents.
 
@@ -89,7 +89,7 @@ Jon Finkel's explosive, monoblue deck used artifacts such as Grim Monolith, Meta
 
  
 
-### ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/wcd2000/images/wcd2000_pcd_labarre_180w.jpg)Nicolas Labarre
+<h3 id="deck2"><img src="https://media.magic.wizards.com/image_legacy_migration/magic/expert/wcd2000/images/wcd2000_pcd_labarre_180w.jpg" alt="">Nicolas Labarre</h3>
 
 Nicolas Labarre's combo deck, called Chimera, used searching cards to fetch Fecundity, Saproling Cluster, and Ashnod's Alter so he could generate unlimited mana.
 
@@ -111,7 +111,7 @@ With this mana Labarre used Blaze or Whetstone to plow right over his opponents.
 
  
 
-### ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/wcd2000/images/wcd2000_pcd_kuhn_180w.jpg)Janosch Kühn
+<h3 id="deck3"><img src="https://media.magic.wizards.com/image_legacy_migration/magic/expert/wcd2000/images/wcd2000_pcd_kuhn_180w.jpg" alt="">Janosch Kühn</h3>
 
 Janosch Kühn's red-green deck used Birds of Paradise and Llanowar Elves to build up mana early in the game.
 
@@ -133,7 +133,7 @@ Kuhn then delivered the finishing punch with mana-denial cards, such as Stone Ra
 
  
 
-### ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/wcd2000/images/wcd2000_pcd_logt_180w.jpg)Tom van de Logt
+<h3 id="deck4"><img src="https://media.magic.wizards.com/image_legacy_migration/magic/expert/wcd2000/images/wcd2000_pcd_logt_180w.jpg" alt="">Tom van de Logt</h3>
 
 Tom van de Logt's Replenish deck uses cards like Attunement and Frantic Search to put powerful enchantments into the graveyard. Then he used Replenish to put all of the enchantments back into play at once and pound his opponents.
 

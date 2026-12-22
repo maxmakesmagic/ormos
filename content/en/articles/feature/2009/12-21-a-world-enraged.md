@@ -53,7 +53,7 @@ archive_source:
   sha256: d7cc26d6494d7ebce57bc1284a773e72fb4c9dfa5672d5a794f8a5f1142cb309
 render_recovery: []
 ---
-[![](https://i.ormos.uk/5a/7e/5a7ef34d503d449ff3a6facf72aafae5a0b61e87d3ebf351b3eebdbe0501ba7f.jpg)](https://web.archive.org/web/20091221000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/worldwake)
+[![](https://i.ormos.uk/5a/7e/5a7ef34d503d449ff3a6facf72aafae5a0b61e87d3ebf351b3eebdbe0501ba7f.jpg)](/sets/worldwake)
 
 ### A World Enraged
 

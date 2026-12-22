@@ -48,7 +48,7 @@ Confronted with overwhelming odds, the Planeswalkers face a dire choice: Retreat
 
 *Oath of the Gatewatch* is the second set of *[Battle for Zendikar](http://www.battleforzendikar.com/)* and features 184 new cards. Previews begin soon!
 
-[![](https://i.ormos.uk/1e/48/1e48db9016be4b54e17deedf0aa081c1d21378b7d30db3a7f568ba06833845c9.png)Two-Headed Giant Tournaments](https://web.archive.org/web/20160711210349/http://magic.wizards.com/content/ogw-two-headed-giant) [![](https://i.ormos.uk/ef/98/ef98e5016afdea6ebd4b5b32c6419b08ec43b64338ccdf6447ebbae5afe08787.png)Mechanics](https://web.archive.org/web/20160711210349/http://magic.wizards.com/articles/archive/feature/oath-gatewatch-mechanics-2015-12-28) 
+[![](https://i.ormos.uk/1e/48/1e48db9016be4b54e17deedf0aa081c1d21378b7d30db3a7f568ba06833845c9.png)Two-Headed Giant Tournaments](https://web.archive.org/web/20160711210349/http://magic.wizards.com/content/ogw-two-headed-giant) [![](https://i.ormos.uk/ef/98/ef98e5016afdea6ebd4b5b32c6419b08ec43b64338ccdf6447ebbae5afe08787.png)Mechanics](/en/articles/feature/2015/12-28-oath-of-the-gatewatch-mechanics)
 
 ### World Magic Cup
 

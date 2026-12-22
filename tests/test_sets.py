@@ -1,0 +1,314 @@
+"""Exercise product discovery, original layouts and links from the rest of Ormos."""
+
+import json
+from gzip import decompress
+from hashlib import sha1
+from pathlib import Path
+
+import pytest
+
+from ormos.build import ArchiveBuilder
+from ormos.media_links import MediaLinks
+from ormos.paths import site_file, write_new
+from ormos.search import PAGEFIND_VERSION
+from ormos.sets import Release, SetCollection
+
+_URL = "http://www.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros"
+_REPLAY = f"https://web.archive.org/web/20140615230007/{_URL}"
+
+
+def _search_records(output: Path, *, titles: bool) -> dict[str, dict]:
+    bundle = output / "pagefind"
+    manifest = (bundle / "titles" if titles else bundle) / "shards.json"
+    records = {}
+    for shard in json.loads(manifest.read_bytes())["en"]:
+        for path in (output / shard.strip("/") / "fragment").glob("*.pf_fragment"):
+            record = json.loads(
+                decompress(path.read_bytes()).removeprefix(b"pagefind_dcd")
+            )
+            url = record["url"].removesuffix("/index.html").rstrip("/")
+            assert url not in records
+            records[url] = record
+    return records
+
+
+def test_product_hubs(tmp_path: Path) -> None:
+    """Use real build paths and keep the two kinds of standalone pages separate."""
+    root = tmp_path / "source"
+    data = root / "data"
+    data.mkdir(parents=True)
+    output = tmp_path / "web"
+    path = "/en/articles/card-set-archive/undated/theros"
+    write_new(
+        root / f"content{path}.md",
+        f"---\nid: archive\npath: {path}\nkind: article\ntitle: Archive\n---\n"
+        f"Original description. [Set]({_REPLAY}) [Other]({_URL}/cig) [Visit]({_REPLAY}/launch) [Story]({_REPLAY}#story) [Other section]({_REPLAY}#old) [Page two]({_REPLAY}/page2)\n",
+    )
+    card = "https://scryfall.com/card/ths/33/wingsteed-rider"
+    image = "https://cards.scryfall.io/normal/front/test.jpg"
+    write_new(
+        data / "scryfall-cards.jsonl",
+        json.dumps({"name": "Wingsteed Rider", "href": card, "image": image}) + "\n",
+    )
+    rider = "[Wingsteed Rider](https://web.archive.org/web/20131001/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider)"
+    write_new(
+        root / "sites/standalone.md", f"# Standalone\n\n{rider} [Set]({_REPLAY})\n"
+    )
+    thumb = "https://i.ormos.uk/theros-thumb.webp"
+    art = "https://i.ormos.uk/theros.jpg"
+    button = "https://i.ormos.uk/button.png"
+    hover = "https://i.ormos.uk/over.png"
+    write_new(
+        root / "sets/theros/index.md",
+        f"""---
+title: Theros
+year: 2013
+category: Expansion
+code: THS
+thumb: {thumb}
+art: {art}
+archive: {path}
+aliases:
+- {_URL}#story
+source:
+  url: {_URL}
+  wayback_url: {_REPLAY}
+  captured_at: '2014-06-15T23:00:07+00:00'
+sections:
+  chapter-2:
+    url: {_URL}/page2
+layout:
+  width: 900
+  height: 700
+  images:
+  - {{src: "{button}", left: 12, top: 340, width: 100, height: 42}}
+  areas:
+  - {{label: "Book", href: "{_URL}/book", left: 20, top: 12, width: 60, height: 10}}
+  - {{label: "Cards & decks", href: "{path}", hover: "{hover}", left: 12, top: 340, width: 100, height: 42}}
+---
+<h2 id="story">Story</h2>
+<h2 id="chapter-2">Chapter two</h2>
+
+[Cards & decks]({path})
+
+{rider}
+
+<script>bad()</script>
+""",
+    )
+    write_new(
+        root / "sets/archive-only/index.md",
+        f"---\ntitle: Earlier set\nyear: 1997\ncategory: Expansion\narchive: {path}\n---\n",
+    )
+    write_new(
+        root / "sets/theros/minisite/index.md",
+        f"---\nlabel: Launch minisite\nsource:\n  url: {_URL}/launch\n"
+        "  captured_at: '2013-09-01'\n---\nLaunch art\n",
+    )
+    chapter = "http://ww2.wizards.com/Books/Downloads/sample.zip"
+    hosted = f"https://media.ormos.uk/ab/cd/abcd{'1' * 60}.zip"
+    write_new(
+        data / "media-urls.jsonl",
+        json.dumps({"kind": "media", "original_url": chapter, "target_url": hosted})
+        + "\n",
+    )
+    write_new(
+        root / "sets/theros/book.md",
+        f"---\nlabel: Book\nsource:\n  url: {_URL}/book\n"
+        "  captured_at: '2013-09-12'\n---\n"
+        f"[Read a sample chapter](https://web.archive.org/web/20130912/{chapter})\n",
+    )
+    ArchiveBuilder(root, data, output, 1).build()
+
+    def page(url: str) -> str:
+        return site_file(output, url).read_text(encoding="utf-8")
+
+    assert '<a href="/sets">Sets</a> <span class="count">2</span>' in page("/")
+    assert '<a href="/minisites">Minisites</a> <span class="count">1</span>' in page(
+        "/"
+    )
+    assert "Theros" not in page("/minisites")
+    index = page("/sets")
+    assert index.index("Theros") < index.index("Earlier set")
+    assert 'id="set-theros"' in index
+    assert f'src="{thumb}"' in index
+    for suffix in ("", "/archive", "/book", "/minisite"):
+        release = page("/sets/theros" + suffix)
+        assert 'href="/sets#set-theros"' in release
+        assert 'rel="next" href="/sets/archive-only"' in release
+        assert 'rel="prev"' not in release
+    assert 'rel="prev" href="/sets/theros"' in page("/sets/archive-only")
+    assert 'rel="next"' not in page("/sets/archive-only")
+    assert 'data-code="THS"' in index
+    assert '<a href="/sets/theros">Set</a>' in page(path)
+    assert f'href="{_URL}/cig"' in page(path)
+    hub = page("/sets/theros")
+    assert '<a href="/sets/theros">Set</a>' in page("/standalone")
+    for result in (hub, page("/standalone")):
+        assert f'href="{card}"' in result
+        assert f'data-card-image="{image}"' in result
+        assert 'src="/assets/card-preview.js"' in result
+    assert '<span class="set-code">THS</span> Expansion' in index
+    assert '<span class="set-code">THS</span> Expansion' in hub
+    assert hub.index("/sets/theros/minisite") < hub.index("/sets/theros/book")
+    assert f'<a href="{hosted}">Read a sample chapter</a>' in page("/sets/theros/book")
+    assert 'href="/sets/theros/book" aria-label="Book"' in hub
+    assert 'aria-label="Cards &amp; decks"' in hub
+    assert f'<image href="{button}"' in hub
+    assert f'<image class="rollover" href="{hover}"' in hub
+    assert f'property="og:image" content="{art}"' in hub
+    assert f'src="{art}"' in page("/sets/theros/minisite")
+    assert 'href="/sets" aria-current="location"' in hub
+    assert f'href="{_REPLAY}"' in hub
+    assert "<script>bad()" not in hub
+    assert 'href="/sets/theros/archive"' in hub
+    assert "Original description." in page("/sets/theros/archive")
+    assert 'href="/sets/theros/minisite"' in hub
+    assert 'data-minisite="1"' in index
+    assert '<a href="/sets/theros#story">Story</a>' in page(path)
+    assert '<a href="/sets/theros#chapter-2">Page two</a>' in page(path)
+    assert f'href="{_REPLAY}#old"' in page(path)
+    assert '<h2 id="story">' in hub
+    assert "Launch art" in page("/sets/theros/minisite")
+    assert '<a href="/sets/theros/minisite">Visit</a>' in page(path)
+    assert "Original description." in page("/sets/archive-only")
+    assert (output / "assets/sets.css").is_file()
+    assert (output / "assets/sets.js").is_file()
+    assert not (output / "assets/sets").exists()
+    sitemap = (output / "sitemap-001.xml").read_text()
+    assert "/sets</loc>" in sitemap
+    assert "/sets/theros</loc>" in sitemap
+    assert "/sets/theros/minisite</loc>" in sitemap
+    assert "/sets/theros/archive</loc>" in sitemap
+    assert "/sets/theros/book</loc>" in sitemap
+    digest = sha1(_URL.encode(), usedforsecurity=False).hexdigest()
+    bucket = output / "assets/url-lookup" / f"{digest[:2]}.json"
+    assert json.loads(bucket.read_bytes())[digest[2:]] == "/sets/theros"
+
+    text = _search_records(output, titles=False)
+    titles = _search_records(output, titles=True)
+    assert (
+        set(text)
+        == set(titles)
+        == {
+            "/sets/theros",
+            "/sets/theros/book",
+            "/sets/theros/minisite",
+            "/sets/theros/archive",
+            "/standalone",
+        }
+    )
+    for url, record in titles.items():
+        assert text[url]["meta"]["title"] == record["content"]
+    assert "Launch art" in text["/sets/theros/minisite"]["content"]
+    assert titles["/sets/theros/minisite"]["content"] == "Theros · Launch minisite"
+    assert "Earlier set" not in text["/sets/theros"]["content"]
+    assert "Launch minisite" not in text["/sets/theros/book"]["content"]
+    assert "Original description." in text["/sets/theros/archive"]["content"]
+    assert "Wingsteed Rider" in text["/standalone"]["content"]
+
+
+def test_set_search_uses_article_metadata(tmp_path: Path) -> None:
+    """Plan the set URL once and respect source filters, dates and exclusions."""
+    root = tmp_path / "source"
+    data = root / "data"
+    output = tmp_path / "web"
+    article = "/en/articles/feature/2008/08-14-vanguard"
+    hidden = "/en/articles/feature/undated/partial"
+    for slug, path, metadata in (
+        ("vanguard", article, "published: '2008-08-14'"),
+        ("partial", hidden, "search_exclusion: Missing card list."),
+    ):
+        write_new(
+            root / f"content{path}.md",
+            f"---\nid: {slug}\nkind: article\npath: {path}\ntitle: {slug}\n"
+            "authors:\n- slug: staff\n  name: Staff\n"
+            f"column_slug: feature\n{metadata}\n---\nOriginal text\n",
+        )
+    write_new(
+        root / "sets/vanguard/index.md",
+        "---\ntitle: Vanguard Series\nyear: 1997\ncategory: Supplemental\n"
+        f"search_article: {article}\nsource:\n  url: {_URL}\n---\nRestored text\n",
+    )
+    write_new(
+        root / "sets/partial/index.md",
+        f"---\ntitle: Partial\nyear: 2002\ncategory: Expansion\narchive: {hidden}\n---\n",
+    )
+    write_new(
+        data / "search-plan.json",
+        json.dumps(
+            {
+                "version": 1,
+                "pagefind_version": PAGEFIND_VERSION,
+                "shards": [
+                    {"name": "part-001", "paths": ["/sets/vanguard", "/sets/partial"]}
+                ],
+            }
+        ),
+    )
+    ArchiveBuilder(root, data, output, 1).build()
+    for titles in (False, True):
+        results = _search_records(output, titles=titles)
+        assert set(results) == {"/sets/vanguard"}
+        record = results["/sets/vanguard"]
+        assert record["filters"] == {
+            "year": ["2008"],
+            "column": ["feature"],
+            "author": ["staff"],
+        }
+        assert record["meta"]["title"] == "Vanguard Series"
+        assert ("Restored text" in record["content"]) is not titles
+    assert site_file(output, article).exists()
+    assert site_file(output, "/sets/partial").exists()
+    assert site_file(output, hidden).exists()
+    order = json.loads((output / "pagefind/order/en.json").read_bytes())
+    assert list(order.values()) == [["Vanguard Series", "2008-08-14"]] * 2
+
+
+def test_reused_product_url(tmp_path: Path) -> None:
+    """Choose the right edition for dated links and leave ambiguous links alone."""
+    url = "https://magic.wizards.com/en/products/jumpstart"
+    for year in (2020, 2022):
+        write_new(
+            tmp_path / f"sets/jumpstart-{year}/index.md",
+            f"""---
+title: Jumpstart {year}
+year: {year}
+category: Supplemental
+source:
+  url: {url}
+  wayback_url: https://web.archive.org/web/{year}1201000000/{url}
+  captured_at: '{year}-12-01'
+---
+Jumpstart
+""",
+        )
+    sets = SetCollection.read(tmp_path)
+    links = MediaLinks.read(tmp_path, page_urls=sets.urls)
+    assert links.destination(url) == (None, False)
+    for year in (2020, 2022):
+        replay = f"https://web.archive.org/web/{year}1201000000/{url}"
+        assert links.destination(replay) == (f"/sets/jumpstart-{year}", False)
+
+
+def test_unsafe_product_link(tmp_path: Path) -> None:
+    """Reject executable links in original button metadata."""
+    path = tmp_path / "unsafe/index.md"
+    write_new(
+        path,
+        f"""---
+title: Unsafe
+category: Expansion
+year: 2000
+source:
+  url: {_URL}
+  captured_at: '2000-01-01'
+layout:
+  images: []
+  areas:
+  - href: javascript:alert(1)
+---
+""",
+    )
+    with pytest.raises(ValueError, match="Unsafe route|root-relative"):
+        Release.read(path.parent, tmp_path)

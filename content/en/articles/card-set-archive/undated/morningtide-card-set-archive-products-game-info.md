@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719050314/http://magic.wizards.com/node/961796)
+[DECKLISTS](/en/articles/arcana/2008/01-22-morningtide-theme-decks)
 
 (\* Not available in all languages)
 
@@ -101,7 +101,7 @@ This second set in the *Lorwyn-Shadowmoor* block features 150 cards with randoml
 
 This plane has two states: one is a sunny utopia with a thriving storybook community, while the other is a battle-wrought land cursed to perpetual gloom.
 
-[READ MORE](https://web.archive.org/web/20160719050314/http://magic.wizards.com/node/116684)
+[READ MORE](/en/articles/uncategorised/undated/lorwyn-shadowmoor)
 
 ## MECHANICS
 

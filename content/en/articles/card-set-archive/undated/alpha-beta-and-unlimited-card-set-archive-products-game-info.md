@@ -71,7 +71,7 @@ The original *Limited Edition Alpha* set featured 295 cards. On its heels that s
 **Set Name:** *Beta*  
 **Number of Cards:** 302
 
-**Set Name:***Unlimited Edition*  
+**Set Name:** *Unlimited Edition*\
 **Number of Cards:** 302
 
 **Languages:** English

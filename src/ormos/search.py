@@ -34,7 +34,7 @@ SEARCH_WORKERS = 2
 
 
 class TitleRecord(TypedDict):
-    """An article title and filters to index as a Pagefind custom record."""
+    """A page title and filters to index as a Pagefind custom record."""
 
     url: str
     content: str
@@ -61,7 +61,7 @@ class SearchIndex:
     def build(
         self, documents: Iterable[Document], plan_path: Path | None = None
     ) -> None:
-        """Build full-text and article-title indexes for each language."""
+        """Build full-text and page-title indexes for each language."""
         documents = tuple(documents)
         searchable = {
             site_file(self.output, document.path): document
@@ -161,11 +161,11 @@ class SearchIndex:
     def _title_shards(
         documents: Iterable[Document],
     ) -> Iterator[tuple[str, list[TitleRecord]]]:
-        articles: dict[str, list[Document]] = defaultdict(list)
+        pages: dict[str, list[Document]] = defaultdict(list)
         for document in documents:
-            if document.kind == "article":
-                articles[component(document.lang.lower())].append(document)
-        for language, records in sorted(articles.items()):
+            if document.in_title_search:
+                pages[component(document.lang.lower())].append(document)
+        for language, records in sorted(pages.items()):
             ordered = iter(sorted(records, key=lambda document: document.path))
             number = 1
             while batch := list(islice(ordered, SEARCH_SHARD_PAGES)):

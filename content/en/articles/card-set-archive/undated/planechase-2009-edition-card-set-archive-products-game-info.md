@@ -51,25 +51,25 @@ render_recovery:
 
 ### METALLIC DREAMS
 
-[DECKLIST](https://web.archive.org/web/20160619003414/http://magic.wizards.com/node/259751)
+[DECKLIST](/en/articles/feature/2009/08-31-planechase-theme-decks#metallic_dreams)
 
 ![](https://i.ormos.uk/49/be/49be7bc8061c25ab632b949e2eb9656f70f8028842e75a080c48060322e4c4aa.png)
 
 ### ELEMENTAL THUNDER
 
-[DECKLIST](https://web.archive.org/web/20160619003414/http://magic.wizards.com/node/259756)
+[DECKLIST](/en/articles/feature/2009/08-31-planechase-theme-decks#elemental_thunder)
 
 ![](https://i.ormos.uk/f1/82/f182c5e8d18fb71a22e46a43be519c699e5c5d15e99e1cf1febded17d3c0604b.png)
 
 ### ZOMBIE EMPIRE
 
-[DECKLIST](https://web.archive.org/web/20160619003414/http://magic.wizards.com/node/259761)
+[DECKLIST](/en/articles/feature/2009/08-31-planechase-theme-decks#zombie_empire)
 
 ![](https://i.ormos.uk/07/a7/07a7f7925e5d63a72c6b0bbc8d32205f4ddba06f7caebb0a2fc1ed945cfea442.png)
 
 ### STRIKE FORCE
 
-[DECKLIST](https://web.archive.org/web/20160619003414/http://magic.wizards.com/node/259746)
+[DECKLIST](/en/articles/feature/2009/08-31-planechase-theme-decks#strike_force)
 
 ## PRODUCT INFORMATION
 
@@ -85,8 +85,8 @@ Each of the four *Planechase* game packs contains one ready-to-play 60-card deck
 
 **OfficialThree-Letter Code:** HOP
 
-[Read “Planechase Rules Revealed”](https://web.archive.org/web/20160619003414/http://magic.wizards.com/node/683856)  
-[Read “The Planes of Planechase”](https://web.archive.org/web/20160619003414/http://magic.wizards.com/node/692686)
+[Read “Planechase Rules Revealed”](/en/articles/feature/2009/08-10-rules-revealed)\
+[Read “The Planes of Planechase”](/en/articles/savortheflavor/2009/12-30-the-planes-of-planechase)
 
 **Initial Concept and Game Design:** Brian Tinsman (lead), Aaron Forsythe, Peter Knudson, and Kenneth Nagle
 

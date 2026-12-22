@@ -59,7 +59,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719050324/http://magic.wizards.com/node/977216)  
+[DECKLISTS](/en/articles/feature/2008/08-18-mirage-theme-decks)\
  (\* Not available in all languages)  
 
 ![](https://i.ormos.uk/9c/f1/9cf165bfe1fdf0baf43589e3c8c58895fd5423dd1794066281c6860e58614e76.png)
@@ -74,7 +74,7 @@ Everything you need to start building your tournament-worthy deck. Includes 60 c
 
 The 350-card, black-bordered set features 110 rares, 110 uncommons, 110 commons, and 20 basic lands. It also introduced two new abilities to **Magic**: Phasing and Flanking.
 
-**Set Name:***Mirage*  
+**Set Name:** *Mirage*\
 **Block:** Set 1 of 3 in the *Mirage* Block  
 **Number of Cards:**
 

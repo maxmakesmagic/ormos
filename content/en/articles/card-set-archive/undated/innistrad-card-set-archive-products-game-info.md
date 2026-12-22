@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, one sealed 15-card booster pack, a strategy insert, and a **Magic** learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160719050257/http://magic.wizards.com/node/284376)
+[DECKLISTS](/en/articles/feature/2011/10-10-innistrad-intro-packs)
 
 ![](https://i.ormos.uk/4d/94/4d9419538481d3ff0a8cd02a2d214dcd0b255a93e8d9acb099a1736cfc4acac0.png)
 
@@ -73,7 +73,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 Battle like the best, right out of the box. Includes a tournament-ready 60-card deck plus a 15-card “sideboard” to swap in as needed, depending on what you expect your opponent will play.
 
-[DECKLISTS](https://web.archive.org/web/20160719050257/http://magic.wizards.com/node/284371)
+[DECKLISTS](/en/articles/arcana/2011/10-11-innistrad-event-deck-decklists)
 
 ## PRODUCT INFORMATION
 
@@ -88,7 +88,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 **Official Three-Letter Code:** ISD  
 **Twitter Hashtag:** #MTGINN
 
-*Innistrad* [FAQ](https://web.archive.org/web/20160719050257/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/faq/isd) (or download as [RTF](https://web.archive.org/web/20160719050257/http://archive.wizards.com/dci/downloads/MTGISD_FAQ_20110909_EN.rtf))  
+*Innistrad* [FAQ](/en/articles/feature/2011/09-16-innistrad-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160719050257/http://archive.wizards.com/dci/downloads/MTGISD_FAQ_20110909_EN.rtf))
   
 
 **Design Team:** Mark Rosewater (lead), Richard Garfield, Jenna Helland, Graeme Hopkins, Tom LaPille
@@ -127,8 +127,8 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 On this plane, humanity is terrorized by vampires, werewolves, zombies, and ghouls. Their angel has finally returned, but what new evils were released with her?
 
-[READ MORE](https://web.archive.org/web/20160719050257/http://magic.wizards.com/node/116682)
+[READ MORE](/en/articles/uncategorised/undated/innistrad)
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/56/01/560183eac70937dab7b948fc5ee3657c35f05ce66f0af9f423f997637af8fbe3.png)FAQ](https://web.archive.org/web/20160719050257/http://magic.wizards.com/node/634166) [![](https://i.ormos.uk/f5/37/f53767204ceece0808b34de5fec062863582f79445aefeac4cb91704fab547b0.png)ANNOUNCING INNISTRAD](https://web.archive.org/web/20160719050257/http://magic.wizards.com/node/661491) [![](https://i.ormos.uk/0c/53/0c531b7a7d0a0e38c861f145a03ed62fc9d916f942b24f7cfa72198f7ef35a89.png)MECHANICS](https://web.archive.org/web/20160719050257/http://magic.wizards.com/node/697626)
+[![](https://i.ormos.uk/56/01/560183eac70937dab7b948fc5ee3657c35f05ce66f0af9f423f997637af8fbe3.png)FAQ](/en/articles/feature/2011/09-16-innistrad-frequently-asked-questions) [![](https://i.ormos.uk/f5/37/f53767204ceece0808b34de5fec062863582f79445aefeac4cb91704fab547b0.png)ANNOUNCING INNISTRAD](/en/articles/arcana/2011/03-14-announcing-innistrad) [![](https://i.ormos.uk/0c/53/0c531b7a7d0a0e38c861f145a03ed62fc9d916f942b24f7cfa72198f7ef35a89.png)MECHANICS](/en/articles/feature/2011/08-29-innistrad-mechanics)

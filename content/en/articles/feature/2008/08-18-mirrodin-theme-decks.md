@@ -77,6 +77,27 @@ archive_source:
   captured_at: '2021-12-06 18:34:55+00'
   template: drupal
   sha256: d71c9254cb5cf70b023d2f63e7798398519ebb94d6e7ea6e0b3afef276cde67e
+deck_sources:
+- id: deck1
+  url: http://www.wizards.com/magic/displaythemedeck.asp?set=mirrodin&decknum=1&lang=en
+  capture_id: 3657322
+  wayback_url: https://web.archive.org/web/20191213020436/http://www.wizards.com/magic/displaythemedeck.asp?set=mirrodin&decknum=1&lang=en
+  sha256: 55f33311e8d3aa568a2959f6c9948bab993c9969ba6fce2553a7e0e50285b2dc
+- id: deck2
+  url: http://www.wizards.com/magic/displaythemedeck.asp?set=mirrodin&decknum=2&lang=en
+  capture_id: 3658961
+  wayback_url: https://web.archive.org/web/20191213031923/http://www.wizards.com/magic/displaythemedeck.asp?set=mirrodin&decknum=2&lang=en
+  sha256: 47844f3a100fa115155349b8d39ea9a0da7e42998eaf3f74763dca997d8718f0
+- id: deck3
+  url: http://www.wizards.com/magic/displaythemedeck.asp?set=mirrodin&decknum=3&lang=en
+  capture_id: 3660549
+  wayback_url: https://web.archive.org/web/20191213020502/http://www.wizards.com/magic/displaythemedeck.asp?set=mirrodin&decknum=3&lang=en
+  sha256: 88783c91f5ab0cdde71c86718fd912e9f12890a5e11289e6d6024e0064e39d6d
+- id: deck4
+  url: http://www.wizards.com/magic/displaythemedeck.asp?set=mirrodin&decknum=4&lang=en
+  capture_id: 3661939
+  wayback_url: https://web.archive.org/web/20191213032240/http://www.wizards.com/magic/displaythemedeck.asp?set=mirrodin&decknum=4&lang=en
+  sha256: e565369a5ad6d218f5b87f671b50bd8e107c1d2f06054321c683ad0b0e02a71b
 render_recovery: []
 ---
 *   [![Bait and Bludgeon](https://i.ormos.uk/c6/c8/c6c8fbe20bdf6af065dbfa4994bbf45a074d891ec91db748715e1530ad484680.jpg)Bait and Bludgeon](#deck1)
@@ -85,11 +106,11 @@ render_recovery: []
 *   [![Sacrificial Bam](https://i.ormos.uk/08/c2/08c23969387b519e55ee0e645eee57f02f40270da7332f642c45ca6727442106.jpg)Sacrificial Bam](#deck4)
 
 [![](https://i.ormos.uk/0d/e3/0de3920ecd1750e527943e9b3444aabd02badce0edb38f56b0c8d69d4e189b64.jpg)  
- (Back to Product Page)](https://magic.wizards.com/en/articles/archive/mirrodin-2008-08-08) 
+ (Back to Product Page)](/sets/mirrodin)
 
 ![](https://i.ormos.uk/54/3a/543aa74a65c7d138679e5edafe6b1b36d1b05a1c89e8788256eeb3b68d81092d.gif)
 
-### ![](https://i.ormos.uk/12/6b/126b7cb49018aab1bd6afb14c80b3ae882984ecd463a23bc07756cc40c0c4ae8.jpg)Bait and Bludgeon
+<h3 id="deck1"><img src="https://i.ormos.uk/12/6b/126b7cb49018aab1bd6afb14c80b3ae882984ecd463a23bc07756cc40c0c4ae8.jpg" alt="">Bait and Bludgeon</h3>
 
 The "Bait & Bludgeon" deck shows your opponents the value of affinity, one of the new *Mirrodin* mechanics. Cards with affinity for artifacts cost {1} less to play for each artifact you control. Affinity doesn't affect the colored mana required, but with enough artifacts in play, you'll pay close to nothing for your affinity spells.
 
@@ -101,55 +122,41 @@ While you work up your mana base and refill your hand, buy time on the ground wi
 
 Once your arsenal of artifacts is on the table, it's time to drop some killer creatures. Fly over your opponent's defenses with [Somber Hoverguard](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard). For an even bigger punch, use [Nim Shrieker](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Shrieker), which gets +1/+0 for each artifact you have in play. Want the best of both worlds? [Broodstar](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodstar) has affinity and it gets +1/+1 for each artifact you have. And it flies, too!
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
+<section class="archive-deck" data-deck>
+<h4>Bait and Bludgeon (60)</h4>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard">Somber Hoverguard</a> <small>C {5}{U}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodstar">Broodstar</a> <small>R {8}{U}{U}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Shrieker">Nim Shrieker</a> <small>C {3}{B}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Wall">Steel Wall</a> <small>C {1}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr">Leaden Myr</a> <small>C {2}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever">Myr Retriever</a> <small>U {2}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr">Silver Myr</a> <small>C {2}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes">Bottle Gnomes</a> <small>U {3}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite">Frogmite</a> <small>C {4}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Myr">Lodestone Myr</a> <small>R {4}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Enforcer">Myr Enforcer</a> <small>C {7}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge">Thirst for Knowledge</a> <small>U {2}{U}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast">Thoughtcast</a> <small>C {4}{U}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assert+Authority">Assert Authority</a> <small>U {5}{U}{U}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irradiate">Irradiate</a> <small>C {3}{B}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Spellbomb">Aether Spellbomb</a> <small>C {1}</small></span></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Dominance">Talisman of Dominance</a> <small>U {2}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scale+of+Chiss-Goria">Scale of Chiss-Goria</a> <small>C {3}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serum+Tank">Serum Tank</a> <small>U {3}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+of+Chiss-Goria">Tooth of Chiss-Goria</a> <small>C {3}</small></span></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island">Island</a></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp">Swamp</a></span></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seat+of+the+Synod">Seat of the Synod</a> <small>C</small></span></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+of+Whispers">Vault of Whispers</a> <small>C</small></span></li>
+</ul>
+</div>
+</div>
+</section>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20080818000000/https://magic.wizards.com/en/articles/archive/mirrodin-2008-08-08)
+[(Back to Top)](#main) | [(Back to Product Page)](/sets/mirrodin)
 
 *\* = from a previous set*
 
@@ -158,7 +165,7 @@ Once your arsenal of artifacts is on the table, it's time to drop some killer cr
 
 ![](https://i.ormos.uk/54/3a/543aa74a65c7d138679e5edafe6b1b36d1b05a1c89e8788256eeb3b68d81092d.gif)
 
-### ![](https://i.ormos.uk/24/1d/241d04391b45907b81b313fcedd60822b6202dc89903e0560396ba4913b042ca.jpg)Little Bashers
+<h3 id="deck2"><img src="https://i.ormos.uk/24/1d/241d04391b45907b81b313fcedd60822b6202dc89903e0560396ba4913b042ca.jpg" alt="">Little Bashers</h3>
 
 The "Little Bashers" deck may look like a typical white weenie deck, but the *Mirrodin* expansion's Equipment adds a new dimension to this classic deck type. "Little Bashers" gives you plenty of weapons to make your forces more deadly. To win with this deck, you play creatures, arm them to the teeth, and press the attack. Because an Equipment stays in play when the equipped creature is destroyed, your arsenal will grow even if the size of your army stays the same.
 
@@ -168,53 +175,40 @@ Pay special attention to [Slith Ascendant](https://web.archive.org/web/200808180
 
 The *Mirrodin* set has lots of creatures that get bonuses when equipped. [Skyhunter Cub](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub) gets +1/+1 and flying when equipped, in addition to abilities from the Equipment itself. Even better is [Auriok Steelshaper](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Steelshaper). Not only does this creature reduce all your equip costs by {1}, but all your Soldiers and Knights get +1/+1 if the Steelshaper is equipped. Guess what? Most of the creatures in "Little Bashers" are Soldiers or Knights. What a coincidence!
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
+<section class="archive-deck" data-deck>
+<h4>Little Bashers (60)</h4>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Transfixer">Auriok Transfixer</a> <small>C {W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Bladewarden">Auriok Bladewarden</a> <small>U {1}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Steelshaper">Auriok Steelshaper</a> <small>R {1}{W}</small></span></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Den-Guard">Leonin Den-Guard</a> <small>C {1}{W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Skyhunter">Leonin Skyhunter</a> <small>U {W}{W}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Cub">Skyhunter Cub</a> <small>C {2}{W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Ascendant">Slith Ascendant</a> <small>U {1}{W}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Punisher">Loxodon Punisher</a> <small>R {3}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taj-Nar+Swordsmith">Taj-Nar Swordsmith</a> <small>U {3}{W}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Patrol">Skyhunter Patrol</a> <small>C {2}{W}{W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gold+Myr">Gold Myr</a> <small>C {2}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Adapter">Myr Adapter</a> <small>C {3}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+Replica">Soldier Replica</a> <small>C {3}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roar+of+the+Kha">Roar of the Kha</a> <small>U {1}{W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest">Arrest</a> <small>C {2}{W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar%27s+Light">Altar&#x27;s Light</a> <small>U {2}{W}{W}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonesplitter">Bonesplitter</a> <small>C {1}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Scimitar">Leonin Scimitar</a> <small>C {1}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Longbow">Viridian Longbow</a> <small>C {1}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banshee%27s+Blade">Banshee&#x27;s Blade</a> <small>U {2}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireshrieker">Fireshrieker</a> <small>U {3}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer">Loxodon Warhammer</a> <small>U {3}</small></span></li>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plains">Plains</a></span></li>
+</ul>
+</div>
+</div>
+</section>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20080818000000/https://magic.wizards.com/en/articles/archive/mirrodin-2008-08-08)
+[(Back to Top)](#main) | [(Back to Product Page)](/sets/mirrodin)
 
 *\* = from a previous set*
 
@@ -223,7 +217,7 @@ The *Mirrodin* set has lots of creatures that get bonuses when equipped. [Skyhun
 
 ![](https://i.ormos.uk/54/3a/543aa74a65c7d138679e5edafe6b1b36d1b05a1c89e8788256eeb3b68d81092d.gif)
 
-### ![](https://i.ormos.uk/60/42/604293d5f66a8c28ab16788b161cbbe23a2b85f1507ff984bdf27b6a405ce296.jpg)Wicked Big
+<h3 id="deck3"><img src="https://i.ormos.uk/60/42/604293d5f66a8c28ab16788b161cbbe23a2b85f1507ff984bdf27b6a405ce296.jpg" alt="">Wicked Big</h3>
 
 The *Mirrodin* set is rich with artifacts, and the green mages are out to crush them all. As always, green wants you to beat down your opponents with huge creatures, but if you can smash some artifacts along the way, all the better.
 
@@ -235,47 +229,37 @@ Even with all the artifact craziness going on in the *Mirrodin* set, the "Wicked
 
 Once you have lots of mana available, start churning out your heavy hitters. If you have trouble crashing through your opponent's defenses, use [Bloodscent](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodscent) on your smallest creature so your horde of huge monsters can smash some face. Isn't that what the **Magic** game is all about?
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
+<section class="archive-deck" data-deck>
+<h4>Wicked Big (60)</h4>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brown+Ouphe">Brown Ouphe</a> <small>U {G}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Chosen">Tel-Jilad Chosen</a> <small>C {1}{G}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Predator">Slith Predator</a> <small>U {G}{G}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viridian+Shaman">Viridian Shaman</a> <small>U {2}{G}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Exile">Tel-Jilad Exile</a> <small>C {3}{G}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tel-Jilad+Archers">Tel-Jilad Archers</a> <small>C {4}{G}</small></span></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fangren+Hunter">Fangren Hunter</a> <small>C {3}{G}{G}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trolls+of+Tel-Jilad">Trolls of Tel-Jilad</a> <small>U {5}{G}{G}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Slagwurm">Plated Slagwurm</a> <small>R {4}{G}{G}{G}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Hive">Living Hive</a> <small>R {6}{G}{G}</small></span></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr">Copper Myr</a> <small>C {2}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needlebug">Needlebug</a> <small>U {4}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlegrowth">Battlegrowth</a> <small>C {G}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator%27s+Strike">Predator&#x27;s Strike</a> <small>C {1}{G}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deconstruct">Deconstruct</a> <small>C {2}{G}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journey+of+Discovery">Journey of Discovery</a> <small>C {2}{G}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodscent">Bloodscent</a> <small>U {3}{G}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Mold">Creeping Mold</a> <small>U {2}{G}{G}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+Dozen+Eyes">One Dozen Eyes</a> <small>U {5}{G}</small></span></li>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest">Forest</a></span></li>
+</ul>
+</div>
+</div>
+</section>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20080818000000/https://magic.wizards.com/en/articles/archive/mirrodin-2008-08-08)
+[(Back to Top)](#main) | [(Back to Product Page)](/sets/mirrodin)
 
 *\* = from a previous set*
 
@@ -284,7 +268,7 @@ Once you have lots of mana available, start churning out your heavy hitters. If 
 
 ![](https://i.ormos.uk/54/3a/543aa74a65c7d138679e5edafe6b1b36d1b05a1c89e8788256eeb3b68d81092d.gif)
 
-### ![](https://i.ormos.uk/c2/a3/c2a3314a8263abc6b47ef1cbd8e12c50bdd91593b6adee29d40c81a3ec819f3a.jpg)Sacrificial Bam
+<h3 id="deck4"><img src="https://i.ormos.uk/c2/a3/c2a3314a8263abc6b47ef1cbd8e12c50bdd91593b6adee29d40c81a3ec819f3a.jpg" alt="">Sacrificial Bam</h3>
 
 The "Sacrificial Bam" deck appeals to your self-destructive side - it encourages you to smash your own artifacts. The deck is filled with artifacts that sacrifice themselves for some cool effect, cards that get very happy when you feed them artifacts, and even ways to get those abused artifacts back from the graveyard.
 
@@ -294,54 +278,40 @@ While sacrificing your artifacts can be fun, all that tossing of stuff into the 
 
 Perhaps the strongest card in the deck is [Disciple of the Vault](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault), a simple 1/1 common card. [Disciple of the Vault](https://web.archive.org/web/20080818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault) makes your opponent lose 1 life each time an artifact goes to any graveyard from play. With a deck full of ways to sacrifice artifacts, the Disciple can cause a world of hurt. Its ability also triggers if your opponent destroys one of your artifacts and even when your opponent's artifacts hit the graveyard. Basically, if artifacts are being smashed, the Disciple is one unhappy guy. When the Disciple is unhappy, your opponent is unhappy. And that should make you very happy.
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
+<section class="archive-deck" data-deck>
+<h4>Sacrificial Bam (60)</h4>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+the+Vault">Disciple of the Vault</a> <small>C {B}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atog">Atog</a> <small>U {1}{R}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krark-Clan+Grunt">Krark-Clan Grunt</a> <small>C {2}{R}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megatog">Megatog</a> <small>R {4}{R}{R}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iron+Myr">Iron Myr</a> <small>C {2}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leaden+Myr">Leaden Myr</a> <small>C {2}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever">Myr Retriever</a> <small>U {2}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion">Cathodion</a> <small>U {3}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Replica">Goblin Replica</a> <small>C {3}</small></span></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Replica">Nim Replica</a> <small>C {3}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dross+Scorpion">Dross Scorpion</a> <small>C {4}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rust+Elemental">Rust Elemental</a> <small>U {4}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentavus">Pentavus</a> <small>R {7}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Irradiate">Irradiate</a> <small>C {3}{B}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast">Shrapnel Blast</a> <small>U {1}{R}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogen+Spellbomb">Necrogen Spellbomb</a> <small>C {1}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyrite+Spellbomb">Pyrite Spellbomb</a> <small>C {1}</small></span></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Indulgence">Talisman of Indulgence</a> <small>U {2}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nuisance+Engine">Nuisance Engine</a> <small>U {3}</small></span></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Shard">Skeleton Shard</a> <small>U {3}</small></span></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain">Mountain</a></span></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp">Swamp</a></span></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Great+Furnace">Great Furnace</a> <small>C</small></span></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <span><a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+of+Whispers">Vault of Whispers</a> <small>C</small></span></li>
+</ul>
+</div>
+</div>
+</section>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20080818000000/https://magic.wizards.com/en/articles/archive/mirrodin-2008-08-08)
+[(Back to Top)](#main) | [(Back to Product Page)](/sets/mirrodin)
 
 *\* = from a previous set*

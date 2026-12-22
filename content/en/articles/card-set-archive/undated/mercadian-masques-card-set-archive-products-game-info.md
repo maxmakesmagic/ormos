@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719044252/http://magic.wizards.com/node/977026)  
+[DECKLISTS](/en/articles/feature/2008/08-18-mercadian-masques-theme-decks)\
  (\* Not available in all languages)  
 
 ![](https://i.ormos.uk/fa/86/fa86a13100fcce01f88d5adf32e563b594b46412367ecee890b3c564bfd2b669.png)
@@ -84,7 +84,7 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 **Languages:** English, French, German, Italian, Japanese, Portuguese (Brazil), Spanish, Chinese Traditional
 
-[FAQ](https://web.archive.org/web/20160719044252/http://archive.wizards.com/magic/expert/mercadianmasques/features.asp)
+[FAQ](/sets/mercadian-masques/features)
 
 **Design Team:** Mike Elliott (lead), Bill Rose, Mark Rosewater
 

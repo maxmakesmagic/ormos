@@ -59,7 +59,7 @@ Each booster pack includes 15 cards to help make your deck better, whatever way 
 
 Everything you need in one ready-made deck. The 60-card deck includes a strategic mix of creatures and spells, land cards, and a strategy insert.
 
-[DECKLISTS](https://web.archive.org/web/20160707012321/http://magic.wizards.com/node/976771)
+[DECKLISTS](/en/articles/feature/2008/08-18-tempest-theme-decks)
 
 ![](https://i.ormos.uk/74/06/7406bdaa91c79ea7afa796632709a8b136991ad7f8ebff50dd7e2a7a4cbba23f.png)
 

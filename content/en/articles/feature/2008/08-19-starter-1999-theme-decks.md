@@ -72,7 +72,7 @@ render_recovery: []
 
 ![](https://i.ormos.uk/54/3a/543aa74a65c7d138679e5edafe6b1b36d1b05a1c89e8788256eeb3b68d81092d.gif)
 
-### ![](https://i.ormos.uk/cd/2c/cd2cc1a528d0d85385bc732c93c8c5c747b765b4a7bd276591dba88b1be90afc.jpg)Blinding Fury
+<h3 id="deck1"><img src="https://i.ormos.uk/cd/2c/cd2cc1a528d0d85385bc732c93c8c5c747b765b4a7bd276591dba88b1be90afc.jpg" alt="">Blinding Fury</h3>
 
 Harness the power of expanded creature abilities and more complex cards with this white theme deck.
 
@@ -92,7 +92,7 @@ Harness the power of expanded creature abilities and more complex cards with thi
 
  
 
-### ![](https://i.ormos.uk/9a/c7/9ac79482a77bebb862e0c6266361e596ff54d838fd1c66244e17a0fe8e8b6137.jpg)Time Curse
+<h3 id="deck2"><img src="https://i.ormos.uk/9a/c7/9ac79482a77bebb862e0c6266361e596ff54d838fd1c66244e17a0fe8e8b6137.jpg" alt="">Time Curse</h3>
 
 Feel the control of spell-denial cards with this blue theme deck.
 
@@ -112,7 +112,7 @@ Feel the control of spell-denial cards with this blue theme deck.
 
  
 
-### ![](https://i.ormos.uk/b1/c8/b1c871385eab1c2c9c20b4f717b4ae8c6c557c0887f8e5bb7f4ded9fdced9610.jpg)Deadly Instinct
+<h3 id="deck3"><img src="https://i.ormos.uk/b1/c8/b1c871385eab1c2c9c20b4f717b4ae8c6c557c0887f8e5bb7f4ded9fdced9610.jpg" alt="">Deadly Instinct</h3>
 
 Alethal combination of expanded creature abilities and creature removal cards exist in this black theme deck.
 
@@ -132,7 +132,7 @@ Alethal combination of expanded creature abilities and creature removal cards ex
 
  
 
-### ![](https://i.ormos.uk/cc/45/cc45669b5d0c958dd5c105bb90f4b40f4a5ef721323d478d97cf815b55f5e04d.jpg)Goblin Assault
+<h3 id="deck4"><img src="https://i.ormos.uk/cc/45/cc45669b5d0c958dd5c105bb90f4b40f4a5ef721323d478d97cf815b55f5e04d.jpg" alt="">Goblin Assault</h3>
 
 The heat is on with direct-damage cards and faster creatures in this red deck.
 
@@ -152,7 +152,7 @@ The heat is on with direct-damage cards and faster creatures in this red deck.
 
  
 
-### ![](https://i.ormos.uk/b9/53/b95384372b4189124411f80ffb56b591f81af836f2dd0cfcaeb7abeb01d647d8.jpg)Impaler
+<h3 id="deck5"><img src="https://i.ormos.uk/b9/53/b95384372b4189124411f80ffb56b591f81af836f2dd0cfcaeb7abeb01d647d8.jpg" alt="">Impaler</h3>
 
 This green theme deck is packed with bigger, badder green creatures and abilities.
 

@@ -65,7 +65,7 @@ Battle like the best. Includes 60 tournament-ready cards and a rulebook.
 
 The *Fourth Edition* set featured 378 cards, including 122 cards new to the basic set, taken from various expansions.
 
-**S**et** Name:** *Fourth Edition*  
+**Set Name:** *Fourth Edition*\
 **Number of Cards:** 378
 
 **Languages:** English, German, French, Italian, Portuguese (Brazil), Spanish, Japanese, Chinese Traditional, Korean

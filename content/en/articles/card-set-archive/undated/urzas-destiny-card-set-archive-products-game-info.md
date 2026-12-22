@@ -59,7 +59,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719051008/http://magic.wizards.com/node/977101)  
+[DECKLISTS](/en/articles/feature/2008/08-18-urzas-destiny-theme-decks)\
  (\* Not available in all languages)
 
 ## PRODUCT INFORMATION
@@ -74,7 +74,7 @@ This 143-card set includes randomly inserted foil premium cards. It’s the thir
 
 **Languages:** English, French, German, Italian, Japanese, Portuguese (Brazil), Spanish, Chinese Traditional
 
-[FAQ](https://web.archive.org/web/20160719051008/http://archive.wizards.com/magic/expert/Urzas_Destiny/UD_Rules.asp)
+[FAQ](/sets/urzas-destiny/features)
 
 **Design Team:** Mark Rosewater (lead)
 

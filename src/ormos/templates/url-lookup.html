@@ -6,7 +6,7 @@
 {% block content %}
 <h1>{{ title | escape_html }}</h1>
 <form id="url-lookup" action="{{ path | escape_html }}" hidden>
-  <label for="lookup-address">Original article or event URL</label>
+  <label for="lookup-address">Original article, event or set URL</label>
   <div class="search-input">
     <input id="lookup-address" name="url" type="url" required autocomplete="off" spellcheck="false">
     <button type="submit">Find page</button>

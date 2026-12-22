@@ -2,14 +2,11 @@
 {% from "components.html" import contributor_links, link, publication_time %}
 
 {% block metadata -%}
-{% if document.column_slug == "treasure-chests" -%}
+{% if document.kind == "story" -%}
+<link rel="stylesheet" href="/assets/planeswalkers.css">
+{% elif document.column_slug == "treasure-chests" -%}
 <link rel="stylesheet" href="/assets/treasure-chests/history.css">
 {% endif -%}
-{% if card_script %}<script type="module" src="{{ card_script | escape_html }}"></script>{% endif %}
-{% if sample_hand_script %}<script defer src="{{ sample_hand_script | escape_html }}"></script>
-{% endif -%}
-{% if 'href="/sealed-deck-builder/' in body %}<script type="module" src="/assets/sealed-deck/open.js"></script>{% endif -%}
-{% if table_sort %}<script type="module" src="/assets/column-sort.js"></script>{% endif -%}
 <meta property="og:title" content="{{ title | escape_html }}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{{ (config.site.archive_origin ~ path) | escape_html }}">
@@ -29,8 +26,17 @@
 {% endblock %}
 
 {% block content %}
-<article data-pagefind-body>
+{% set directory = path == "/story/planeswalkers" -%}
+<article data-pagefind-body{% if document.kind == "story" %} class="planeswalkers{% if directory %} directory-page{% elif image_url %} profile-page{% endif %}"{% endif %}>
 <header class="article-header">
+{% if document.kind == "story" %}
+{% if directory %}
+{{ link("/minisites", "Minisites") }}
+{% else %}
+{{ link("/story/planeswalkers", "All Planeswalkers") }}
+{% if image_url %}<img src="{{ image_url | escape_html }}" alt="">{% endif %}
+{% endif %}
+{% endif -%}
 <h1 data-pagefind-meta="title">{{ document.rendered_title }}</h1>
 {% if document.authors or document.translated_by or day or document.column_slug or event_path %}<div class="byline">
 {%- if document.authors %}<span>{{ document.byline_prefix | escape_html }} <span data-pagefind-meta="author">

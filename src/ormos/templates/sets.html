@@ -1,0 +1,39 @@
+{% extends "page.html" %}
+{% block metadata %}<link rel="stylesheet" href="/assets/sets.css">
+{% endblock %}
+{% block content %}
+<div class="product-index">
+<h1>Sets</h1>
+{% if years %}
+<div class="product-tools" hidden>
+  <label>Find a set<input type="search" placeholder="Name, code or year" autocomplete="off"></label>
+  <label>Release type<select>
+    <option value="">All releases</option>
+    <option>Core set</option>
+    <option>Expansion</option>
+    <option>Supplemental</option>
+  </select></label>
+  <label class="minisite-filter"><input type="checkbox"> With a minisite</label>
+  <output aria-live="polite"></output>
+</div>
+<nav class="product-years" aria-label="Release years">
+{% for year, releases in years %}<a href="#year-{{ year }}">{{ year }}</a>{% endfor %}
+</nav>
+{% for year, releases in years %}
+<section id="year-{{ year }}">
+<h2>{{ year }}</h2>
+<ul>
+{% for product in releases %}
+<li id="{{ product.index_anchor }}" data-category="{{ product.category }}" data-code="{{ product.code }}" data-minisite="{{ 1 if product.has_minisite else 0 }}">
+<a href="{{ product.path }}">
+{% if product.thumb %}<img class="art-{{ product.art_type }}" src="{{ product.thumb }}" alt="" loading="lazy" decoding="async" width="152" height="100">{% endif %}
+<span>{{ product.title }}<small>{% if product.code %}<span class="set-code">{{ product.code }}</span> {% endif %}{{ product.category }}</small></span>
+</a>
+</li>
+{% endfor %}
+</ul>
+</section>
+{% endfor %}
+{% else %}<p>No sets are available.</p>{% endif %}
+</div>
+{% endblock %}

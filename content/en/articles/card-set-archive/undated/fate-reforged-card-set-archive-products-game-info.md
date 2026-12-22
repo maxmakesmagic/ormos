@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, two sealed 15-card booster packs, a strategy insert, and a Magic learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160708110229/http://magic.wizards.com/node/335311)
+[DECKLISTS](/en/articles/arcana/2015/01-15-fate-reforged-intro-pack-decklists)
 
 ![](https://i.ormos.uk/1c/6b/1c6bfd1bc8eb31c9cedd4212d6b0338be17263806a53c66655846f03ab22a0b5.png)
 
@@ -73,7 +73,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 Includes two ready-to-play 60-card decks, 6 premium cards with alternative art, a deck box, a Magic rules reference card, and a strategy insert that walks you through one way to combine the two decks into a single deck that is more powerful.
 
-[DECKLISTS](https://web.archive.org/web/20160708110229/http://magic.wizards.com/node/335316)
+[DECKLISTS](/en/articles/arcana/2015/01-06-fate-reforged-clash-pack)
 
 ## PRODUCT INFORMATION
 
@@ -108,7 +108,7 @@ Includes two ready-to-play 60-card decks, 6 premium cards with alternative art, 
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/32/c6/32c6db8f995283099adc7493b1d7bec1474b13446023a7733c49d771b0863cd0.png)MECHANICS](https://web.archive.org/web/20160708110229/http://magic.wizards.com/node/320696) [![](https://i.ormos.uk/2a/89/2a89545d8e4664fad285dba4e3b0cb278d19d14a98dd8ed868e94869ecd8d1e6.png)PRERELEASE PRIMER](https://web.archive.org/web/20160708110229/http://magic.wizards.com/articles/archive/feature/fate-reforged-prerelease-primer-2015-01-12) [![](https://i.ormos.uk/41/d2/41d2c28265e50cfc9d089f8d02bc2d2763ffc31af51f6600210a4a21912a9364.png)FAQ](https://web.archive.org/web/20160708110229/http://magic.wizards.com/node/320706) 
+[![](https://i.ormos.uk/32/c6/32c6db8f995283099adc7493b1d7bec1474b13446023a7733c49d771b0863cd0.png)MECHANICS](/en/articles/feature/2014/12-29-mechanics-of-fate-reforged) [![](https://i.ormos.uk/2a/89/2a89545d8e4664fad285dba4e3b0cb278d19d14a98dd8ed868e94869ecd8d1e6.png)PRERELEASE PRIMER](/en/articles/feature/2015/01-12-fate-reforged-prerelease-primer) [![](https://i.ormos.uk/41/d2/41d2c28265e50cfc9d089f8d02bc2d2763ffc31af51f6600210a4a21912a9364.png)FAQ](/en/articles/feature/2015/01-14-fate-reforged-release-notes)
 
 ![](https://i.ormos.uk/66/d5/66d514ed4cda1f2d669d0486fa4e426f13c9bd26708cfb85cb9a0c8fe2765e77.png)
 

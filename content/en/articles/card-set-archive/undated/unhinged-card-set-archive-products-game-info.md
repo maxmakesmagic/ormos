@@ -58,8 +58,8 @@ This set includes 140 silver-bordered cards and randomly inserted premium foil c
 
 **Official Three-Letter Code:** UNH
 
-Read [“The Un Starts Now”](https://web.archive.org/web/20160715102130/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr149) by Mark Rosewater  
- Read [“Bottled Up“](https://web.archive.org/web/20160715102130/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/aa149) by Anthony Alongi
+Read [“The Un Starts Now”](/en/articles/makingmagic/2004/11-08-the-un-starts-now) by Mark Rosewater\
+ Read [“Bottled Up“](/en/articles/seriousfun/2004/11-09-bottled-up) by Anthony Alongi
 
 **Original Game Design:** Richard Garfield 
 

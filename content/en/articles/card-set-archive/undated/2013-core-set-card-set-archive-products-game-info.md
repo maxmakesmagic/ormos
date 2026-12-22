@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, two sealed 15-card booster packs, a strategy insert, and a **Magic** learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160707021155/http://magic.wizards.com/node/282861)
+[DECKLISTS](/en/articles/feature/2012/10-02-magic-2013-intro-packs)
 
 ![](https://i.ormos.uk/2e/b0/2eb0a04c1d319f2dbab318cfc7228437eba3d18fe6c9a00370607b77d63999f0.png)
 
@@ -85,7 +85,7 @@ Want to play with a friend right now? Just choose which of the two 22-card decks
 
 Battle like the best, right out of the box. Includes a tournament-ready 60-card deck plus a 15-card “sideboard” to swap in as needed, depending on what you expect your competitor will play.
 
-[DECKLISTS](https://web.archive.org/web/20160707021155/http://magic.wizards.com/node/288481)
+[DECKLISTS](/en/articles/arcana/2012/07-24-magic-2013-event-deck-decklists)
 
 ## PRODUCT INFORMATION
 
@@ -101,7 +101,7 @@ The **Magic** *2013 Core Set* features 249 black-bordered cards, including rando
 **Official Three-Letter Code:** M13  
 **Twitter Hashtag:** #MTGM13
 
-[2013 Core Set FAQ](https://web.archive.org/web/20160707021155/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/faq/m13) (or download as [DOC](https://web.archive.org/web/20160707021155/http://media.wizards.com/images/magic/tcg/products/m13/EN_MTGM13_FAQ_20120615.doc))
+[2013 Core Set FAQ](/en/articles/feature/2012/07-02-frequently-asked-questions) (or download as [DOC](https://web.archive.org/web/20160707021155/http://media.wizards.com/images/magic/tcg/products/m13/EN_MTGM13_FAQ_20120615.doc))
 
 **Initial Concept and Game Design:** Doug Beyer (lead), Aaron Forsythe, Graeme Hopkins, Ryan Miller, and Mark Purvis
 
@@ -169,8 +169,8 @@ The **Magic** *2013 Core Set* features 249 black-bordered cards, including rando
 
 Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers seek out this plane for its plentiful, powerful magic.
 
-[READ MORE](https://web.archive.org/web/20160707021155/http://magic.wizards.com/node/297511)
+[READ MORE](/en/articles/uncategorised/undated/shandalar)
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/83/91/8391b3fe918adc11f7f511729b14a5dbdfd5c9b71117f57bac6f2f9662004b26.png)MAGIC 2013 PRERELEASE PRIMER](https://web.archive.org/web/20160707021155/http://magic.wizards.com/node/681606) [![](https://i.ormos.uk/e3/3f/e33f0973c7bcf436298b63d51d8f4d49a9b4046feefad524d05062f8c1fdcd6d.png)MAGIC 2013 FAQ](https://web.archive.org/web/20160707021155/http://magic.wizards.com/node/634331)
+[![](https://i.ormos.uk/83/91/8391b3fe918adc11f7f511729b14a5dbdfd5c9b71117f57bac6f2f9662004b26.png)MAGIC 2013 PRERELEASE PRIMER](/en/articles/feature/2012/07-02-magic-2013-prerelease-primer) [![](https://i.ormos.uk/e3/3f/e33f0973c7bcf436298b63d51d8f4d49a9b4046feefad524d05062f8c1fdcd6d.png)MAGIC 2013 FAQ](/en/articles/feature/2012/07-02-frequently-asked-questions)

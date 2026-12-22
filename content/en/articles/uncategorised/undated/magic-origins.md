@@ -53,7 +53,7 @@ render_recovery:
 
 Experience the fun now on iPhone, iPad, Xbox One and PC! Coming soon PlayStation 4.
 
-[PLAY FREE NOW](https://web.archive.org/web/20160707005457/http://magic.wizards.com/en/content/magic-duels-download)
+[PLAY FREE NOW](/en/articles/uncategorised/undated/magic-duels-download)
 
 ![](https://i.ormos.uk/da/1f/da1f595a310e391f3c691a3b3d226831b04a5758bd57b3973c39c2e3dfdd1ebc.png)
 
@@ -73,7 +73,7 @@ Includes a Player's Guide with pictures of all cards in the set as well as two f
 
 Includes two ready-to-play 60-card decks, 6 premium cards with alternative art, a deck box, a Magic rules reference card, and a strategy insert that walks you through one way to combine the two decks into a single deck that is more powerful.
 
-[DECKLISTS](https://web.archive.org/web/20160707005457/http://magic.wizards.com/en/content/magic-origins-clash-pack-decklists)
+[DECKLISTS](/en/articles/feature/2015/07-09-magic-origins-clash-pack-and-intro-pack-decklists#clash-pack)
 
 ![](https://i.ormos.uk/59/88/59887351cd9d4e2c7df8dcb78b5a8942949ec218d7b8ac5a4c1aa394eb9b0988.png)
 
@@ -81,7 +81,7 @@ Includes two ready-to-play 60-card decks, 6 premium cards with alternative art, 
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, two sealed 15-card booster packs, a strategy insert, and a Magic learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160707005457/http://magic.wizards.com/en/content/magic-origins-intro-pack-decklists)
+[DECKLISTS](/en/articles/feature/2015/07-09-magic-origins-clash-pack-and-intro-pack-decklists#intro-packs)
 
 ![](https://i.ormos.uk/92/69/9269bf19f4b77c651729cc8513c2a0f872227de5f7e2c8e29ab68c7d1fa73c9f.png)
 
@@ -97,31 +97,31 @@ Designed to complement the cards included with every new Magic Online account, t
 
 ### Nissa's Origin: Home
 
-[Read Now](https://web.archive.org/web/20160707005457/http://magic.wizards.com/node/409436)
+[Read Now](/en/articles/feature/2015/07-08-nissas-origin-home)
 
 ![](https://i.ormos.uk/20/e2/20e291d09539f2ced75315a3f8bfa66b0cad1822d18d895ea2c69d531996762d.png)
 
 ### Gideon's Origin: Kytheon Iora of Akros
 
-[Read Now](https://web.archive.org/web/20160707005457/http://magic.wizards.com/node/407731)
+[Read Now](/en/articles/feature/2015/07-01-gideons-origin-kytheon-iora-of-akros)
 
 ![](https://i.ormos.uk/16/d4/16d416bc947da78ba163adc0c044e316408dc655c9289cb613e74d8a14c93d3a.png)
 
 ### Jace's Origin: Absent Minds
 
-[Read Now](https://web.archive.org/web/20160707005457/http://magic.wizards.com/node/406476)
+[Read Now](/en/articles/feature/2015/06-24-jaces-origin-absent-minds)
 
 ![](https://i.ormos.uk/3c/a1/3ca18d4c9a5b787d172cd20a9a21c58c92ae15bb0876656fa3dd8c3258e89385.png)
 
 ### Liliana's Origin: The Fourth Pact
 
-[Read Now](https://web.archive.org/web/20160707005457/http://magic.wizards.com/node/404971)
+[Read Now](/en/articles/feature/2015/06-17-lilianas-origin-the-fourth-pact)
 
 ![](https://i.ormos.uk/c2/d8/c2d856ad71a32e0f5ea3b234a0f18e0a547d6c9c7cdc02722f6c27865e5c5758.png)
 
 ### Chandra's Origin: Fire Logic
 
-[Read Now](https://web.archive.org/web/20160707005457/http://magic.wizards.com/node/391231)
+[Read Now](/en/articles/feature/2015/06-10-chandras-origin-fire-logic)
 
 ## EVENTS
 
@@ -139,7 +139,7 @@ JULY 24-27, 2015 MAGIC ORIGINS MAGIC ONLINE PRERELEASE
 
 JULY 31-AUGUST 2, 2015 PRO TOUR MAGIC ORIGINS
 
-[More Info](https://web.archive.org/web/20160707005457/http://magic.wizards.com/node/430886)
+[More Info](/en/articles/event-coverage/undated/pro-tour-magic-origins)
 
 ![](https://i.ormos.uk/6c/29/6c292633c36b72c98dd6998383be66493773f4f5d23e061e4a3f3235477d2c40.jpg)
 
@@ -165,7 +165,7 @@ AUGUST 8-9, 2015 MAGIC ORIGINS GAME DAY
 
 **Final Game Design and Development:** Sam Stoddard (lead), Dave Humpherys, Ian Duke, Dan Emmons, Ethan Fleischer, Ari Levitch, with contributions from Matt Tabak
 
-[![](https://i.ormos.uk/75/de/75de2dada36a1c69a6e1ff2626ed5f49a70217221527086dc8fde7c5aa70665b.png)Mechanics](https://web.archive.org/web/20160707005457/http://magic.wizards.com/articles/archive/feature/magic-origins-mechanics-article-2015-06-22) [![](https://i.ormos.uk/51/cd/51cd0dca260e4908b4d7b26174daae0bd2bc7054882a250a653b36c88094dfb5.png)Prerelease Primer](https://web.archive.org/web/20160707005457/http://magic.wizards.com/articles/archive/feature/magic-origins-prerelease-primer-2015-07-06) [![](https://i.ormos.uk/fa/dc/fadc98f21372b0cbc67e093e5a346eb9a3c2252f26eefab9982889e271482efc.png)FAQ](https://web.archive.org/web/20160707005457/http://magic.wizards.com/articles/archive/feature/magic-origins-release-notes-2015-07-08) 
+[![](https://i.ormos.uk/75/de/75de2dada36a1c69a6e1ff2626ed5f49a70217221527086dc8fde7c5aa70665b.png)Mechanics](/en/articles/feature/2015/06-22-magic-origins-mechanics-article) [![](https://i.ormos.uk/51/cd/51cd0dca260e4908b4d7b26174daae0bd2bc7054882a250a653b36c88094dfb5.png)Prerelease Primer](/en/articles/feature/2015/07-06-magic-origins-prerelease-primer) [![](https://i.ormos.uk/fa/dc/fadc98f21372b0cbc67e093e5a346eb9a3c2252f26eefab9982889e271482efc.png)FAQ](/en/articles/feature/2015/07-08-magic-origins-release-notes)
 
 ![](https://i.ormos.uk/82/48/8248f65af6439b61cd53649e2ab04e52ca8f34c7e98ec16248f6d2b17d457aa8.png)
 
@@ -185,15 +185,15 @@ Yichao tracks down Nissa through the cards that felt her influence over the year
 
 [Learn More](/en/articles/arcana/2015/08-12-hints-of-nissa)
 
-[WALLPAPER](https://web.archive.org/web/20160707005457/http://magic.wizards.com/en/articles/archive/wallpaper/nissa-sage-animist-2015-08-12)
+[WALLPAPER](/sets/magic-origins/wallpapers)
 
 August 12, 2015
 
-[Nissa, Sage Animist](https://web.archive.org/web/20160707005457/http://magic.wizards.com/en/articles/archive/wallpaper/nissa-sage-animist-2015-08-12) [Wizards of the Coast](https://web.archive.org/web/20160707005457/http://magic.wizards.com/en/articles/archive/wallpaper/nissa-sage-animist-2015-08-12)
+[Nissa, Sage Animist](/sets/magic-origins/wallpapers) [Wizards of the Coast](/sets/magic-origins/wallpapers)
 
 Bring digital versions of Magic's best artwork home with quality, high-resolution images uploaded weekly to use as the wallpaper or backg...
 
-[Learn More](https://web.archive.org/web/20160707005457/http://magic.wizards.com/en/articles/archive/wallpaper/nissa-sage-animist-2015-08-12)
+[Learn More](/sets/magic-origins/wallpapers)
 
 [ARCANA](/en/articles/arcana/2015/08-11-nissas-past-quiz)
 
@@ -205,15 +205,15 @@ Yichao's Nissa knowledge will have you green with envy. Unless you know all the 
 
 [Learn More](/en/articles/arcana/2015/08-11-nissas-past-quiz)
 
-[WALLPAPER](https://web.archive.org/web/20160707005457/http://magic.wizards.com/en/articles/archive/wallpaper/chandra-roaring-flame-2015-08-05)
+[WALLPAPER](/en/articles/wallpapers/2015/08-05-chandra-roaring-flame)
 
 August 5, 2015
 
-[Chandra, Roaring Flame](https://web.archive.org/web/20160707005457/http://magic.wizards.com/en/articles/archive/wallpaper/chandra-roaring-flame-2015-08-05) [Wizards of the Coast](https://web.archive.org/web/20160707005457/http://magic.wizards.com/en/articles/archive/wallpaper/chandra-roaring-flame-2015-08-05)
+[Chandra, Roaring Flame](/en/articles/wallpapers/2015/08-05-chandra-roaring-flame) [Wizards of the Coast](/en/articles/wallpapers/2015/08-05-chandra-roaring-flame)
 
 Bring digital versions of Magic's best artwork home with quality, high-resolution images uploaded weekly to use as the wallpaper or backg...
 
-[Learn More](https://web.archive.org/web/20160707005457/http://magic.wizards.com/en/articles/archive/wallpaper/chandra-roaring-flame-2015-08-05)
+[Learn More](/en/articles/wallpapers/2015/08-05-chandra-roaring-flame)
 
 [MY FAVORITE FLAVOR](/en/articles/my-favorite-flavor/2015/08-04-acting-on-impulse)
 

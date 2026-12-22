@@ -47,7 +47,7 @@ render_recovery:
 ---
 ## PRODUCT INFORMATION
 
-**![](http://media.wizards.com/2015/images/symbols/ORI_mythicrare_small.png)Twitter Hashtag:** #MTGZVE  
+**![](https://i.ormos.uk/ad/b6/adb69f1c4fae2219bc530db863d8f3e54a632e4fbdb32ddda9a6512d61cf80da.png)Twitter Hashtag:** #MTGZVE\
 **Languages Available:** English, Japanese  
 **Release Date:** August 28, 2015
 

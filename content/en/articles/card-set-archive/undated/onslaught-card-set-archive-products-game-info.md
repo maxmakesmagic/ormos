@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160719044808/http://magic.wizards.com/node/976621)  
+[DECKLISTS](/en/articles/feature/2008/08-18-onslaught-theme-decks)\
  (\* Not available in all languages)  
 
 ![](https://i.ormos.uk/3a/e8/3ae81066f1d3cd88ca87e7d405d3ea3f888a2ad47871af64314f279e42b8036a.png)
@@ -86,7 +86,7 @@ This black-bordered, 350-card set features randomly inserted foil premium cards 
 
 **Languages:** English, Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Portuguese (Brazil), Spanish
 
-[FAQ](https://web.archive.org/web/20160719044808/https://archive.wizards.com/default.asp?x=magic/faq/onslaught) (or download as [DOC](https://web.archive.org/web/20160719044808/https://archive.wizards.com/dci/downloads/FAQ_Onslaught_17sep2002.doc))
+[FAQ](/en/articles/faq/2002/09-25-onslaught-frequently-asked-questions) (or download as [DOC](https://web.archive.org/web/20160719044808/https://archive.wizards.com/dci/downloads/FAQ_Onslaught_17sep2002.doc))
 
 **Game Design:** Mike Elliott (lead) and Michael Donais
 

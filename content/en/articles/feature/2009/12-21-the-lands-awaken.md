@@ -61,7 +61,7 @@ archive_source:
   sha256: 79c4a178c4be3c775ec46bd5d02f5826345d14b203ee11a9ee3bde3a84aa030f
 render_recovery: []
 ---
-[![](https://i.ormos.uk/5a/7e/5a7ef34d503d449ff3a6facf72aafae5a0b61e87d3ebf351b3eebdbe0501ba7f.jpg)](https://web.archive.org/web/20091221000000/https://magic.wizards.com/en/node/704276)
+[![](https://i.ormos.uk/5a/7e/5a7ef34d503d449ff3a6facf72aafae5a0b61e87d3ebf351b3eebdbe0501ba7f.jpg)](/sets/worldwake)
 
 ### The Lands Awaken
 

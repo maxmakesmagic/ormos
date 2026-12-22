@@ -1,0 +1,73 @@
+{% extends "page.html" %}
+{% block metadata -%}
+<link rel="stylesheet" href="/assets/sets.css">
+<meta data-pagefind-meta="title[content]" property="og:title" content="{{ title }}">
+{% if product.art %}<meta property="og:image" content="{{ product.art }}">{% endif %}
+{% endblock %}
+{% macro set_navigation() %}
+<nav data-pagefind-ignore class="set-navigation" aria-label="Browse sets">
+{% if previous %}
+<a rel="prev" href="{{ previous.path }}"><span aria-hidden="true">←</span><span><span class="visually-hidden">Previous set, </span>{{ previous.title }}</span></a>
+{% endif %}
+<a href="/sets#{{ product.index_anchor }}">All sets</a>
+{% if following %}
+<a rel="next" href="{{ following.path }}"><span><span class="visually-hidden">Next set, </span>{{ following.title }}</span><span aria-hidden="true">→</span></a>
+{% endif %}
+</nav>
+{% endmacro %}
+{% block content %}
+<article class="product-hub" data-pagefind-body>
+{{ set_navigation() }}
+<header>
+<div class="record-meta">
+<span>{{ product.year }}</span>
+<span>{% if product.code %}<span class="set-code">{{ product.code }}</span> {% endif %}{{ product.category }}</span>
+</div>
+{% set versions = product.versions %}
+<h1>{{ product.title }}{% if current in versions and path != product.path %}<span class="visually-hidden"> {{ current.label }}</span>{% endif %}</h1>
+{% if versions | length > 1 %}
+<nav data-pagefind-ignore class="set-editions" aria-label="Pages for {{ product.title }}">
+{% for page in versions %}
+<a href="{{ page.path }}"{% if path == page.path %} aria-current="page"{% elif path.startswith(page.path ~ '/') and page.path != product.path %} aria-current="location"{% endif %}>{{ page.label }}{% if page.source.get("captured_at") %}<small>{{ page.source.captured_at[:10] }}</small>{% endif %}</a>
+{% endfor %}
+</nav>
+{% endif %}
+</header>
+{% if current not in versions %}<h2>{{ current.label }}</h2>{% endif %}
+{% set layout = current.layout %}
+{% if layout %}
+<svg data-pagefind-ignore class="product-scene" viewBox="0 0 {{ layout.width }} {{ layout.height }}" width="{{ layout.width }}" role="group" aria-label="{{ title }} website">
+{% for part in layout.images %}
+<image href="{{ part.src }}" x="{{ part.left }}" y="{{ part.top }}" width="{{ part.width }}" height="{{ part.height }}"/>
+{% endfor %}
+{% for area in layout.areas %}
+<a href="{{ area_urls[area.href] }}" aria-label="{{ area.label }}">
+<title>{{ area.label }}</title>
+{% if area.get("hover") %}<image class="rollover" href="{{ area.hover }}" x="{{ area.left }}" y="{{ area.top }}" width="{{ area.width }}" height="{{ area.height }}"/>{% endif %}
+{% if area.get("points") %}<polygon points="{% for x,y in area.points %}{{ x }},{{ y }} {% endfor %}"/>
+{% else %}<rect x="{{ area.left }}" y="{{ area.top }}" width="{{ area.width }}" height="{{ area.height }}"/>
+{% endif %}
+</a>
+{% endfor %}
+</svg>
+{% elif product.art and (path == product.path or path == product.path ~ '/archive' or path == product.path ~ '/minisite') %}
+<img class="product-banner art-{{ product.art_type }}" src="{{ product.art }}" alt="">
+{% endif %}
+{% if layout %}<div class="article-body product-menu">{{ body }}</div>{% endif %}
+{% if product.related and path == product.path %}
+<nav data-pagefind-ignore class="product-related" aria-label="From the archive">
+<h2>From the archive</h2>
+<ul class="inline-links">{% for item in product.related %}<li><a href="{{ item.path }}">{{ item.label }}</a></li>{% endfor %}</ul>
+</nav>
+{% endif %}
+{% if not layout %}<div class="article-body">{{ body }}</div>{% endif %}
+<footer class="record-meta" data-pagefind-ignore>
+{% set article = current.article or current.search_article %}
+{% if article %}<a href="{{ article }}">Archive entry</a>{% endif %}
+{% if current.source.get("wayback_url") %}
+<a href="{{ current.source.wayback_url }}">Wizards capture{% if current.source.get("captured_at") %} · {{ current.source.captured_at[:10] }}{% endif %}</a>
+{% elif current.source.url %}<a href="{{ current.source.url }}">Wizards product page{% if current.source.get("captured_at") %} · {{ current.source.captured_at[:10] }}{% endif %}</a>{% endif %}
+</footer>
+{{ set_navigation() }}
+</article>
+{% endblock %}

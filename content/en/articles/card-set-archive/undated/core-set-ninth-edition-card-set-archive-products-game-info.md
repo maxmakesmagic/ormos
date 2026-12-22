@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 40 cards and a strategy guide.
 
-[DECKLISTS](https://web.archive.org/web/20160718093750/http://magic.wizards.com/node/976071)
+[DECKLISTS](/en/articles/feature/2008/08-18-ninth-edition-theme-decks)
 
 (\* Not available in all languages)
 
@@ -86,7 +86,7 @@ Ninth Edition features 350 cards, including some of the greatest **Magic** cards
 
 **Languages**: English, Italian, French, Japanese, Portuguese (Brazil), German, Russian, Chinese Simplified, Spanish
 
-[FAQ](https://web.archive.org/web/20160718093750/https://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/faq/9e) (or download as [RTF](https://web.archive.org/web/20160718093750/https://archive.wizards.com/dci/downloads/NinthEdition_FAQ_EN.rtf))
+[FAQ](/sets/ninth-edition/faq) (or download as [RTF](https://web.archive.org/web/20160718093750/https://archive.wizards.com/dci/downloads/NinthEdition_FAQ_EN.rtf))
 
 **Game Design:** Brian Schneider (lead) and Aaron Forsythe
 

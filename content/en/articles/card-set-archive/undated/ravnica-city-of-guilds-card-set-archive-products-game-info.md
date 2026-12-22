@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160707021040/http://magic.wizards.com/node/976346)  
+[DECKLISTS](/sets/ravnica-city-of-guilds#theme-decks)\
  (\* Not available in all languages)
 
 ![](https://i.ormos.uk/4d/a4/4da4f4c97aa933c9141154e21fb4e66b27c3fe3cb617f2ea68b05472d67ec2d3.png)

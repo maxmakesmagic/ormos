@@ -67,7 +67,7 @@ Includes a player’s guide with pictures of all cards in the pack as well as tw
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, two sealed 15-card booster packs, a strategy insert, and a Magic learn-to-play guide.
 
-[DECKLISTS](https://web.archive.org/web/20160712040751/http://magic.wizards.com/node/253001)
+[DECKLISTS](/en/articles/arcana/2014/07-09-magic-2015-intro-pack-decklists)
 
 (Not available in all languges.)
 
@@ -83,7 +83,7 @@ The support you need to build your own **Magic: The Gathering** decks. Include
 
 Includes two ready-to-play 60-card decks, 6 premium cards with alternative art, a deck box, a Magic rules reference card, and a strategy insert that walks you through one way to combine the two decks into a single deck that is more powerful.
 
-[DECKLISTS](https://web.archive.org/web/20160712040751/http://magic.wizards.com/node/252766)
+[DECKLISTS](/en/articles/uncategorised/2014/07-07-magic-2015-clash-pack)
 
 (Not available in all languges.)
 
@@ -93,7 +93,7 @@ Includes two ready-to-play 60-card decks, 6 premium cards with alternative art, 
 
 Designed to complement the cards included with every new *Magic Online* account, the 2015 Core Set Deck Builder's Essentials adds over 125 additional common, uncommon, and rare cards to your collection. Deck Builder's Essentials includes 2 Event Tickets which can be used to enter *Magic Online* Events, where you can compete for prizes.
 
-[DECKLISTS](https://web.archive.org/web/20160712040751/http://magic.wizards.com/node/390386)
+[DECKLISTS](/sets/magic-2015/deck-builders-essentials)
 
 ## PRODUCT INFORMATION
 
@@ -173,11 +173,11 @@ Designed to complement the cards included with every new *Magic Online* account,
 
 Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers seek out this plane for its plentiful, powerful magic.
 
-[READ MORE](https://web.archive.org/web/20160712040751/http://magic.wizards.com/node/297511)
+[READ MORE](/en/articles/uncategorised/undated/shandalar)
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/e8/61/e86162746da9d1a19f1689e7430969bd322737fe3aaba778f1f89229da3d5f31.png)PRERELEASE PRIMER](https://web.archive.org/web/20160712040751/http://magic.wizards.com/articles/archive/magic-2015-prerelease-primer-2014-07-07) [![](https://i.ormos.uk/5d/f1/5df1044f569a7b06a7dbbd0f831c6d30662c6ba7cda8ed6fa7391c891ef60d8a.png)RELEASE NOTES](https://web.archive.org/web/20160712040751/http://magic.wizards.com/articles/archive/release-notes-2014-07-07) 
+[![](https://i.ormos.uk/e8/61/e86162746da9d1a19f1689e7430969bd322737fe3aaba778f1f89229da3d5f31.png)PRERELEASE PRIMER](/en/articles/feature/2014/07-07-magic-2015-prerelease-primer) [![](https://i.ormos.uk/5d/f1/5df1044f569a7b06a7dbbd0f831c6d30662c6ba7cda8ed6fa7391c891ef60d8a.png)RELEASE NOTES](/en/articles/feature/2014/07-07-magic-2015-core-set-release-notes)
 
 ## MERCHANDISE
 

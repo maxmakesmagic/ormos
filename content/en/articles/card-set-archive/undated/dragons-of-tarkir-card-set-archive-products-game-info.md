@@ -77,7 +77,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 cards, a foil premium rare card, two sealed 15-card booster packs, a strategy insert, and a Magic learn-to-play guide.
 
-[VIEW INTRO PACK DECKLISTS](https://web.archive.org/web/20160716130343/http://magic.wizards.com/en/content/intro-pack-decklists-dragons-tarkir-card-set-archive)
+[VIEW INTRO PACK DECKLISTS](/en/articles/arcana/2015/03-19-dragons-of-tarkir-intro-pack-decklists)
 
 ![](https://i.ormos.uk/59/25/592579a9e8b245df5f3b0a0e7f46e7eb925ad31825233553ad2921ddeccced50.png)
 
@@ -85,7 +85,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 Battle like the best, right out of the box. Includes a tournament-ready 60-card deck plus a 15-card "sideboard" to swap in as needed, depending on what you expect your competitor will play.
 
-[VIEW EVENT DECKS](https://web.archive.org/web/20160716130343/http://magic.wizards.com/en/content/dragons-tarkir-event-deck-decklist)
+[VIEW EVENT DECKS](/en/articles/feature/2015/03-18-dragons-of-tarkir-event-deck)
 
 ## DRAGONS OF TARKIR PRODUCT INFORMATION
 
@@ -130,15 +130,15 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 ## TRAILER
 
-[![](https://i.ormos.uk/02/bd/02bd51314ba6216c6a773b59c09ddf33e12a3bcdb2e7ac03122ecc11b32ea091.png)MECHANICS](https://web.archive.org/web/20160716130343/http://magic.wizards.com/articles/archive/feature/mechanics-dragons-tarkir-2015-03-02) [![](https://i.ormos.uk/06/2a/062a7bed53577f73e8758f3c91079b3c984eff0092dfb83560c69fde70e75a56.png)PRERELEASE PRIMER](https://web.archive.org/web/20160716130343/http://magic.wizards.com/articles/archive/feature/dragons-tarkir-prerelease-primer-2015-03-16) [![](https://i.ormos.uk/66/47/6647252d7fed94fa19ec3f892f6cec3cdf74f94c777903962e58b6188762f98c.png)FAQ](https://web.archive.org/web/20160716130343/http://magic.wizards.com/articles/archive/feature/dragons-tarkir-release-notes-2015-03-18) 
+[![](https://i.ormos.uk/02/bd/02bd51314ba6216c6a773b59c09ddf33e12a3bcdb2e7ac03122ecc11b32ea091.png)MECHANICS](/en/articles/feature/2015/03-02-mechanics-of-dragons-of-tarkir) [![](https://i.ormos.uk/06/2a/062a7bed53577f73e8758f3c91079b3c984eff0092dfb83560c69fde70e75a56.png)PRERELEASE PRIMER](/en/articles/feature/2015/03-16-dragons-of-tarkir-prerelease-primer) [![](https://i.ormos.uk/66/47/6647252d7fed94fa19ec3f892f6cec3cdf74f94c777903962e58b6188762f98c.png)FAQ](/en/articles/feature/2015/03-18-dragons-of-tarkir-release-notes)
 
 ## ARTICLES
 
-[![](https://i.ormos.uk/24/e6/24e6d5a8ebdfbb41f1797303d4a9d6c2eb1a86c6978604c669bd881488554471.jpg)](/en/articles/feature/2015/03-16-dragons-of-tarkir-prerelease-primer) 
+[![](https://i.ormos.uk/24/e6/24e6d5a8ebdfbb41f1797303d4a9d6c2eb1a86c6978604c669bd881488554471.jpg)](/en/articles/feature/2015/03-16-dragons-of-tarkir-prerelease-primer)
 
-[article FEATURE](/en/articles/feature/2015/03-16-dragons-of-tarkir-prerelease-primer) 
+[article FEATURE](/en/articles/feature/2015/03-16-dragons-of-tarkir-prerelease-primer)
 
-[Dragons of Tarkir Prerelease Primer](/en/articles/feature/2015/03-16-dragons-of-tarkir-prerelease-primer) 
+[Dragons of Tarkir Prerelease Primer](/en/articles/feature/2015/03-16-dragons-of-tarkir-prerelease-primer)
 
 [by Gavin Verhey](/en/articles/feature/2015/03-16-dragons-of-tarkir-prerelease-primer)
 
@@ -164,11 +164,11 @@ The designers, the color focus, and the new morph variant of *Dragons of Tarkir*
 
 Continuing the story of the set's design by discussing formats.
 
-[![](https://i.ormos.uk/68/4b/684b60a076661b03c1d56ecec78f2ef771a180d025f35032cb6f3b4e3106b99d.jpg)](/en/articles/feature/2015/03-02-mechanics-of-dragons-of-tarkir) 
+[![](https://i.ormos.uk/68/4b/684b60a076661b03c1d56ecec78f2ef771a180d025f35032cb6f3b4e3106b99d.jpg)](/en/articles/feature/2015/03-02-mechanics-of-dragons-of-tarkir)
 
-[article FEATURE](/en/articles/feature/2015/03-02-mechanics-of-dragons-of-tarkir) 
+[article FEATURE](/en/articles/feature/2015/03-02-mechanics-of-dragons-of-tarkir)
 
-[Mechanics of Dragons of Tarkir](/en/articles/feature/2015/03-02-mechanics-of-dragons-of-tarkir) 
+[Mechanics of Dragons of Tarkir](/en/articles/feature/2015/03-02-mechanics-of-dragons-of-tarkir)
 
 [by Matt Tabak](/en/articles/feature/2015/03-02-mechanics-of-dragons-of-tarkir)
 

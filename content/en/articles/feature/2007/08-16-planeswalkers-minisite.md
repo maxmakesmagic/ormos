@@ -61,4 +61,4 @@ archive_source:
   sha256: 4e81d5e328323aa1f284de1b249cb17714acad1b8963c06580be864218e7fec6
 render_recovery: []
 ---
-/default.asp?x=magic/planeswalkers/home
+[Planeswalkers minisite](/sets/lorwyn/minisite)

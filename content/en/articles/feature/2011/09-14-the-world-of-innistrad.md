@@ -61,7 +61,7 @@ archive_source:
   sha256: bead081fc17eb509319078442a95747312f0e77a2f0a3e4af3fa2b7d51dc8798
 render_recovery: []
 ---
-[![](https://i.ormos.uk/ef/26/ef26d7d1738ed44894d415da1439991852aa14c9e0a728a6de84770f0e6be2da.jpg)](https://web.archive.org/web/20110914000000/https://magic.wizards.com/en/node/697931)
+[![](https://i.ormos.uk/ef/26/ef26d7d1738ed44894d415da1439991852aa14c9e0a728a6de84770f0e6be2da.jpg)](/en/articles/feature/2011/08-29-the-world-of-innistrad)
 
 ### The Province of Nephalia
 
@@ -87,4 +87,4 @@ Some alchemists of questionable sanity create undead in another way, by suturing
 
 The incorporeal spirits of the dead, called geists, take many forms. They can be harmless, even protective spirits who haunt the living out of a sense of duty, fealty, responsibility, or love. Or they can be specters of revenge and cruelty, appeased only by mortal offerings.
 
-**[Back to the World of Innistrad](https://web.archive.org/web/20110914000000/https://magic.wizards.com/en/node/697931)**
+**[Back to the World of Innistrad](/en/articles/feature/2011/08-29-the-world-of-innistrad)**

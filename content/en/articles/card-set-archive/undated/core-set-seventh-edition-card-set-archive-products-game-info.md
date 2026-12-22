@@ -59,7 +59,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 40 cards and a strategy guide.
 
-[DECKLISTS](https://web.archive.org/web/20160718094013/http://magic.wizards.com/node/976866)  
+[DECKLISTS](/sets/seventh-edition#theme-decks)\
  (\* Not available in all languages)
 
 ![](https://i.ormos.uk/3e/9b/3e9b4727d2231097e42c25ca14f0c179b170741367cf7e8e8a617c0f154c322f.png)
@@ -72,7 +72,7 @@ Includes two 30-card decks, one 14-card booster, a collectable premium card, two
 
 ![](https://i.ormos.uk/74/ac/74ac023817a2023d7c349eceabb45d82744e4a2ad0fbe84de43a3aa04c087ce1.png)*Core Set Seventh Edition* features 350 cards, all with new art, and randomly inserted black-bordered foil-finished premium cards.
 
-**Set Name:***Core Set Seventh Edition*  
+**Set Name:** *Core Set Seventh Edition*\
 **Number of Cards:** 350
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Chinese Simplified, Chinese Traditional, Spanish

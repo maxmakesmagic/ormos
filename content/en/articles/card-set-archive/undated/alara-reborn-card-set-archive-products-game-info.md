@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes a 41-card preconstructed deck, a rare foil card, a strategy insert, a learn-to-play insert, and one 15-card *Alara Reborn* booster pack.
 
-[DECKLISTS](https://web.archive.org/web/20160719044820/http://magic.wizards.com/node/961441)
+[DECKLISTS](/en/articles/arcana/2009/04-02-alara-reborn-intro-pack-decklists)
 
 (\* Not available in all languages)
 
@@ -99,7 +99,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 
 Alara’s five shards are one again, igniting new magics and mayhem. It’s all as Nicol Bolas planned. But can he be stopped before this plane is destroyed?
 
-[READ MORE](https://web.archive.org/web/20160719044820/http://magic.wizards.com/node/116680)
+[READ MORE](/en/articles/uncategorised/undated/alara)
 
 ## MECHANICS
 

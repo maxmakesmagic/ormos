@@ -65,7 +65,7 @@ Each booster pack includes 15 cards to add to your collection—and you can expe
 
 Everything you need in one ready-made deck. Includes 60 total cards, a customized strategy guide, land cards, creature cards, and other spells.
 
-[DECKLISTS](https://web.archive.org/web/20160707011057/http://magic.wizards.com/node/975946)
+[DECKLISTS](/en/articles/feature/2008/08-18-dissension-theme-decks)
 
 (\* Not available in all languages)
 
@@ -98,4 +98,4 @@ This 180-card deck includes introduces three more Ravnica guilds: Azorius Senate
 
 ## MECHANICS
 
-[![](https://i.ormos.uk/35/e3/35e331127dc4f7c1387a31f60da633cf6c3fb86be3708ed2aa3070b0210a7094.png)ADVICE AND DISSENSION: A PRERELEASE PRIMER](https://web.archive.org/web/20160707011057/http://magic.wizards.com/node/632661) [![](https://i.ormos.uk/35/e3/35e331127dc4f7c1387a31f60da633cf6c3fb86be3708ed2aa3070b0210a7094.png)FAQ](https://web.archive.org/web/20160707011057/http://archive.wizards.com/dci/downloads/DISFAQ041306.doc)
+[![](https://i.ormos.uk/35/e3/35e331127dc4f7c1387a31f60da633cf6c3fb86be3708ed2aa3070b0210a7094.png)ADVICE AND DISSENSION: A PRERELEASE PRIMER](/en/articles/feature/2006/04-17-advice-and-dissension-a-prerelease-primer) [![](https://i.ormos.uk/35/e3/35e331127dc4f7c1387a31f60da633cf6c3fb86be3708ed2aa3070b0210a7094.png)FAQ](https://web.archive.org/web/20160707011057/http://archive.wizards.com/dci/downloads/DISFAQ041306.doc)

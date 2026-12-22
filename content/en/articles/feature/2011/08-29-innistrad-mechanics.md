@@ -69,7 +69,7 @@ archive_source:
   sha256: 0815cae06ed562132c28d6db72b16caac5a375868972027ca713907520600fef
 render_recovery: []
 ---
-[![](https://i.ormos.uk/b0/8a/b08a6d60bb3134502a852aa9122d405dc8a45e3373d6948fe0fca4f12eae3ea7.jpg)](https://web.archive.org/web/20110829000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/innistrad)
+[![](https://i.ormos.uk/b0/8a/b08a6d60bb3134502a852aa9122d405dc8a45e3373d6948fe0fca4f12eae3ea7.jpg)](/sets/innistrad)
 
 If you're new to **Magic** or looking for a refresher on the basic rules, check out the [Learn to Play](https://web.archive.org/web/20110829000000/http://archive.wizards.com/magic/tcg/NewtoMagic.aspx?x=mtg/tcg/newtomagic/learntoplay) page.
 
@@ -79,15 +79,20 @@ If you're new to **Magic** or looking for a refresher on the basic rules, check 
 
 Innistrad is a plane filled with savage monsters, strange transformations, and sinister magic. This article will walk you through the major new and returning mechanics of *Innistrad*, as well as a new evergreen rules term debuting in the set.
 
-### Double-Faced Cards
+<h3 id="1">Double-Faced Cards</h3>
 
 For the first time ever, *Innistrad* brings double-faced cards to **Magic**.
+
+<details>
+<summary><img src="https://i.ormos.uk/23/94/2394b3cd706fd2112433a002ce8b3eab30597dcde7116e0bca288b172ceb4444.jpg" alt="Gatstaf Shepherd" width="265" height="370"> Transform</summary>
+<img src="https://i.ormos.uk/ac/ba/acba131cd08b90ae432d35514b986d9928e075404f8331c6e68be53406269954.jpg" alt="Gatstaf Howler" width="265" height="370">
+</details>
 
 That's right. It's a card. With two faces. (Not sure what we're talking about? Try clicking the "transform" button!)
 
 ...So what does that mean exactly?
 
-For the nitty-gritty details (including how to draft with double-faced cards) and weird corner cases, check out the [Double-Faced Card Rules Page](https://web.archive.org/web/20110829000000/https://magic.wizards.com/en/node/697576). We'll cover the basics here.
+For the nitty-gritty details (including how to draft with double-faced cards) and weird corner cases, check out the [Double-Faced Card Rules Page](/en/articles/feature/2011/08-28-double-faced-card-rules). We'll cover the basics here.
 
 **Double-faced cards in general**
 
@@ -119,9 +124,9 @@ The word "transform" applies no matter which side is currently showing. In other
 
 All *Innistrad* Werewolves have the same transform conditions as Gatstaf Shepherd and Gatstaf Howler. But not all double-faced cards are Werewolves, and not all double-faced cards transform in both directions. Check out Ludevic's Test Subject, for example:
 
-Those are the basics. If you still have questions about how double-faced cards work, check out the [Double-Faced Card Rules Page](https://web.archive.org/web/20110829000000/https://magic.wizards.com/en/node/697576)!
+Those are the basics. If you still have questions about how double-faced cards work, check out the [Double-Faced Card Rules Page](/en/articles/feature/2011/08-28-double-faced-card-rules)!
 
-### Morbid
+<h3 id="2">Morbid</h3>
 
 In *Innistrad*, the death of one may be an opportunity for others.
 
@@ -133,7 +138,7 @@ Hollowhenge Scavenger's ability triggers when it enters the battlefield if a cre
 
 Other morbid abilities may be triggered abilities, activated abilities, or abilities that change what an instant or sorcery spell does.
 
-### Flashback
+<h3 id="3">Flashback</h3>
 
 The flashback mechanic makes its return in *Innistrad*. Flashback appears only on instants and sorceries.
 
@@ -143,7 +148,7 @@ You can cast a spell with flashback from your hand as normal. When it's in your 
 
 If you cast a spell for its flashback cost, it's exiled as it leaves the stack.
 
-### Curses
+<h3 id="4">Curses</h3>
 
 A *Curse* is an Aura that enchants a player and does something nasty to them.
 
@@ -151,7 +156,7 @@ A *Curse* is an Aura that enchants a player and does something nasty to them.
 
 There aren't any special rules for Curses—they follow all the normal rules for Auras that enchant players—but there are some cards in *Innistrad* that refer to the Curse subtype. Note that Curses have enchant player, not enchant opponent, so you can enchant yourself with a Curse if you want to.
 
-### "Fight"
+<h3 id="5">"Fight"</h3>
 
 In addition to its block mechanics, *Innistrad* introduces a new evergreen rules term, *fight*.
 
