@@ -47,7 +47,7 @@ render_recovery:
 ---
 ## PRODUCT INFORMATION
 
-**![](https://i.ormos.uk/ad/b6/adb69f1c4fae2219bc530db863d8f3e54a632e4fbdb32ddda9a6512d61cf80da.png)Twitter Hashtag:** #MTGZVE\
+**<img class="archive-float-left" src="https://i.ormos.uk/ad/b6/adb69f1c4fae2219bc530db863d8f3e54a632e4fbdb32ddda9a6512d61cf80da.png" width="21" height="18" alt="">Twitter Hashtag:** #MTGZVE\
 **Languages Available:** English, Japanese  
 **Release Date:** August 28, 2015
 

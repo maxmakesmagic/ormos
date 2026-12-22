@@ -7,9 +7,7 @@ source:
   capture_id: 3657515
   sha256: 0780981a5a6a509c4bb7b15002b7cad2246a4dd55daaf41570fe222272b14607
 ---
-![Golgari Deathcreep](https://i.ormos.uk/83/26/83263340ceac09f20db1a6b5ff3bf32eef27788048d55cbab6b9dbe9d7ec130a.jpg)
-
-*Ravnica: City of Guilds* Theme Deck
+<img class="archive-float-right" src="https://i.ormos.uk/83/26/83263340ceac09f20db1a6b5ff3bf32eef27788048d55cbab6b9dbe9d7ec130a.jpg" width="50" height="69" alt="Golgari Deathcreep"> *Ravnica: City of Guilds* Theme Deck
 
 [![Vigor Mortis](https://i.ormos.uk/34/a2/34a2346979dbaf098f533f458eeed2996cf3f6d01fe2f14955cc0571c7016866.jpg)](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor+Mortis)
 

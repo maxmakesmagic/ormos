@@ -12,7 +12,7 @@ aliases:
 ---
 *By Aevar Borg, Northern Guide (Doug Beyer)*
 
-![](https://i.ormos.uk/38/14/381472fee80984d70bc504ba2ba6d821e8a522735f7645de6d3409c050fce5fa.jpg) Even during the Thaw, my father liked to say that if you could count your worries on one hand, your life was still worth it. I applied his mantra that night, huddled in a tarpaulin lean-to during the scariest guide-journey of my life, and counted up my worries:
+<img class="archive-float-right" src="https://i.ormos.uk/38/14/381472fee80984d70bc504ba2ba6d821e8a522735f7645de6d3409c050fce5fa.jpg" width="300" height="227" alt=""> Even during the Thaw, my father liked to say that if you could count your worries on one hand, your life was still worth it. I applied his mantra that night, huddled in a tarpaulin lean-to during the scariest guide-journey of my life, and counted up my worries:
 
 One campfire, using the last of my fuel, sputtering in the winds whistling through the gaps in my tarps. One spit, heavy with the stuffed stomach of an aurochs, sagging slightly but hissing with promise. One client, a wizard judging by his garb and his rune-scarred fingertips, who had paid in Soldevi coins, in advance. One destination, Ronom Glacier, a continental trudge to the north and west.
 
@@ -50,7 +50,7 @@ My mind leapt to the bundle he carried with him. It was there, resting next to h
 
 * * *
 
-![](https://i.ormos.uk/b3/07/b3073204ad38dcaef8e9d3f4c4a91941c7e5aef5244a4b692c9297671edf2ab0.jpg) Ronom Glacier’s size was incomprehensible. It loomed, a cliff face composed of pearly ice, studded in broken boulders and shot through with vertical fissures where ice shelves had at one time sheared from its surface. Centuries of wind had scoured grooves across the glacier wall like icy wood grain; it gave me the initial impression that it was climbable, which led to a self-directed chuckle when I came to my senses. An otherworldly, deep-throated crackle, the sound of the glacier’s slow advance, reverberated throughout the canyon. The entire structure shone like a frozen tidal wave in the sun. My companion and I stopped for a moment, turning our heads this way and that, making dumb attempts to grasp the largest single object on Terisiare.
+<img class="archive-float-left" src="https://i.ormos.uk/b3/07/b3073204ad38dcaef8e9d3f4c4a91941c7e5aef5244a4b692c9297671edf2ab0.jpg" width="300" height="221" alt=""> Ronom Glacier’s size was incomprehensible. It loomed, a cliff face composed of pearly ice, studded in broken boulders and shot through with vertical fissures where ice shelves had at one time sheared from its surface. Centuries of wind had scoured grooves across the glacier wall like icy wood grain; it gave me the initial impression that it was climbable, which led to a self-directed chuckle when I came to my senses. An otherworldly, deep-throated crackle, the sound of the glacier’s slow advance, reverberated throughout the canyon. The entire structure shone like a frozen tidal wave in the sun. My companion and I stopped for a moment, turning our heads this way and that, making dumb attempts to grasp the largest single object on Terisiare.
 
 Dagsson spoke first. “Bigger than I thought.”
 
@@ -84,7 +84,7 @@ Then I heard Dagsson gasp.
 
 * * *
 
-![](https://i.ormos.uk/f6/e6/f6e623ba3c75d7d1b69ce837a390e19e43b8ef887015fc8fb520101c03163fcc.jpg) I ran to the sound. There was Arcum Dagsson, kneeling astride the spine of a huddled giant made from ice and iron and shiny black carapace, agape as he gazed down into a recess in its back.
+<img class="archive-float-left" src="https://i.ormos.uk/f6/e6/f6e623ba3c75d7d1b69ce837a390e19e43b8ef887015fc8fb520101c03163fcc.jpg" width="300" height="231" alt=""> I ran to the sound. There was Arcum Dagsson, kneeling astride the spine of a huddled giant made from ice and iron and shiny black carapace, agape as he gazed down into a recess in its back.
 
 The Phyrexian construct, crouched half-submerged in the ice floor, was the size of an allosaurus. Its sheen caught my lamplight and highlighted the pipework that surged and twisted in its structure. Its head, a giant, crocodilian hinge lined with carving knives, rested ajar between its buried front paws. Eyes were absent, but flared holes, like viper pits, studded its muzzle. Sacrificial offerings surrounded the Phyrexian in similar style to the other craters throughout the cavern, apparently meant to coax them to revive, but this one had not moved. Chains made of iron rings the size of my fist crisscrossed its body, anchored in the ice floor.
 
@@ -98,7 +98,7 @@ Dagsson’s bleary eyes didn’t focus on me, but he did register my voice. Just
 
 “I mean it,” I told him, hearing a scolding tone in my voice. “You’re not thinking right. Let’s move out of here—if the other machines have already gone, then we need to hurry if we’re going to beat them back to the southeastern lands.”
 
-![](https://i.ormos.uk/ac/96/ac968ccde853cd5131c09492af914f9b19444e17b96dcb8c0adb7c877cc81223.jpg) Dagsson revealed a torturous device of wheels and dials, a sinister clock. A weird smile spread out over Dagsson’s face—it looked like the kind of mechanical magic with which his mind felt at home. He waved three fingers over it, and it came to life, its dials clicking a slow rhythm. He lowered the thing gingerly into the Phyrexian’s back, and fastened the panel shut. The clicking dials were still audible, steadily speeding up in tempo.
+<img class="archive-float-right" src="https://i.ormos.uk/ac/96/ac968ccde853cd5131c09492af914f9b19444e17b96dcb8c0adb7c877cc81223.jpg" width="300" height="243" alt=""> Dagsson revealed a torturous device of wheels and dials, a sinister clock. A weird smile spread out over Dagsson’s face—it looked like the kind of mechanical magic with which his mind felt at home. He waved three fingers over it, and it came to life, its dials clicking a slow rhythm. He lowered the thing gingerly into the Phyrexian’s back, and fastened the panel shut. The clicking dials were still audible, steadily speeding up in tempo.
 
 The beast stirred. Its shoulders rose. The old machinist stumbled, eyes wide, but caught himself on a chain. The chains snapped taut and something cracked deep in the ice, but held.
 
@@ -170,7 +170,7 @@ I took hold of the spike and swiveled to look ahead. The tunnel was narrowing—
 
 A ticking sound receded from me into darkness.
 
-![](https://i.ormos.uk/28/aa/28aa79fa47c863488f00bfd8905be4df701e29ac1b8844ad0f4dc871202b7910.jpg) When I heard Arcum Dagsson’s croak, unmeasured minutes later, I mistook it for my father’s voice. “Cover your ears,” he said, kneeling over me in the archway of the cave.
+<img class="archive-float-right" src="https://i.ormos.uk/28/aa/28aa79fa47c863488f00bfd8905be4df701e29ac1b8844ad0f4dc871202b7910.jpg" width="300" height="213" alt=""> When I heard Arcum Dagsson’s croak, unmeasured minutes later, I mistook it for my father’s voice. “Cover your ears,” he said, kneeling over me in the archway of the cave.
 
 My eardrums wish I had obeyed, but to this day I’m glad I heard the full force of the explosion that ripped apart the killing machine. The Phyrexian had marched across the valley and up over the rise, and a ring of nearby hills lost their layer of snow from the blast. A stain of ash spread against the sky. As we tended each others’ injuries, gray flakes floated down from the heavens.
 

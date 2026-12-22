@@ -71,9 +71,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/f3/d9/f3d9b93c72ed5ea9982801b63ad8935f4c0cc4daac79b606fd329b1b98de9463.png)
-
-This second set in the *Lorwyn-Shadowmoor* block features 150 cards with randomly inserted premium cards. *Morningtide* expands on the themes introduced in Lorwyn and unveils three new mechanics: Kinship, Reinforce, and Prowl.
+<img class="archive-float-left" src="https://i.ormos.uk/f3/d9/f3d9b93c72ed5ea9982801b63ad8935f4c0cc4daac79b606fd329b1b98de9463.png" width="45" height="28" alt=""> This second set in the *Lorwyn-Shadowmoor* block features 150 cards with randomly inserted premium cards. *Morningtide* expands on the themes introduced in Lorwyn and unveils three new mechanics: Kinship, Reinforce, and Prowl.
 
 **Set Name:** *Morningtide*  
 **Block:** Set 2 of 4 of the *Lorwyn-Shadowmoor* Block  
@@ -105,4 +103,8 @@ This plane has two states: one is a sunny utopia with a thriving storybook commu
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/eb/26/eb262050c7cb29c24f07c0fc93778e0a959559ee94c580e320022d0680c36a50.png)FAQ](https://web.archive.org/web/20160719050314/http://archive.wizards.com/dci/downloads/MTGMOR%20FAQ%2001152008.doc)
+
+</div>

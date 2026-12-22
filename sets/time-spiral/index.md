@@ -51,9 +51,7 @@ Starting with *Time Spiral*, there has been a change in how premium cards are di
 
 ## Game Features
 
-[![Time Spiral novel](https://i.ormos.uk/fc/d9/fcd9fa302d576dfc31973c70e5ec3668e8394980a040f9b5547b3e0cd46381fb.jpg)](https://ww2.wizards.com/books/Wizards/Products/?doc=954707400)
-
-**Time Spiral Cycle, Book 1**\
+[<img class="archive-float-left" src="https://i.ormos.uk/fc/d9/fcd9fa302d576dfc31973c70e5ec3668e8394980a040f9b5547b3e0cd46381fb.jpg" width="82" height="135" alt="Time Spiral novel">](https://ww2.wizards.com/books/Wizards/Products/?doc=954707400) **Time Spiral Cycle, Book 1**\
 *by Scott McGough*
 
 The planeswalker Teferi at last returns to his home plane only to find it devastated and barren. Time itself is fracturing, and it's up to Teferi and his companions to find a way to halt the collapse.

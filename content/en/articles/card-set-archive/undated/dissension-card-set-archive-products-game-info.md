@@ -71,9 +71,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/6e/2c/6e2cf45b0af610b6edc3273689da1db766edc441d2dd30b68df4c577f8a32234.png)
-
-This 180-card deck includes introduces three more Ravnica guilds: Azorius Senate (blue-white), Rakdos Cult (black-red), and Simic Combine (green-blue).
+<img class="archive-float-left" src="https://i.ormos.uk/6e/2c/6e2cf45b0af610b6edc3273689da1db766edc441d2dd30b68df4c577f8a32234.png" width="51" height="28" alt=""> This 180-card deck includes introduces three more Ravnica guilds: Azorius Senate (blue-white), Rakdos Cult (black-red), and Simic Combine (green-blue).
 
 **Set Name:** *Dissension*  
 **Block:** Set 3 of 3 of the *Ravnica* Block  
@@ -98,4 +96,8 @@ This 180-card deck includes introduces three more Ravnica guilds: Azorius Senate
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/35/e3/35e331127dc4f7c1387a31f60da633cf6c3fb86be3708ed2aa3070b0210a7094.png)ADVICE AND DISSENSION: A PRERELEASE PRIMER](/en/articles/feature/2006/04-17-advice-and-dissension-a-prerelease-primer) [![](https://i.ormos.uk/35/e3/35e331127dc4f7c1387a31f60da633cf6c3fb86be3708ed2aa3070b0210a7094.png)FAQ](https://web.archive.org/web/20160707011057/http://archive.wizards.com/dci/downloads/DISFAQ041306.doc)
+
+</div>

@@ -71,9 +71,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/cf/20/cf20c5bbdd032c020b09152ba3af3843abcc42b5295c5186af58f66cee7364da.png)
-
-This 165-card deck introduces three new Ravnica guilds: Orzhov Syndicate (white-black), Gruul Clans (red-green), and Izzet League (blue-red).
+<img class="archive-float-left" src="https://i.ormos.uk/cf/20/cf20c5bbdd032c020b09152ba3af3843abcc42b5295c5186af58f66cee7364da.png" width="48" height="28" alt=""> This 165-card deck introduces three new Ravnica guilds: Orzhov Syndicate (white-black), Gruul Clans (red-green), and Izzet League (blue-red).
 
 **Set Name:** *Guildpact*  
 **Block:** Set 2 of 3 of the *Ravnica* Block  
@@ -98,4 +96,8 @@ This 165-card deck introduces three new Ravnica guilds: Orzhov Syndicate (white-
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/34/50/3450346d7190b4c7c2c4e27aef6ace27c39b606a9f9c554a428bf63c66306f3a.png)FAQ](https://web.archive.org/web/20160707025625/http://archive.wizards.com/dci/downloads/gptfaq122205_en.doc)
+
+</div>

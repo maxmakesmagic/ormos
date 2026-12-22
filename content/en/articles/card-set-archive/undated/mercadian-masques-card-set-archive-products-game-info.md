@@ -76,7 +76,7 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/42/2f/422fe899582fdce561813ffc4e54fc764540fdef3b80c9e3b37517aef1095dbe.png)*Mercadian Masques* is the first set to include premium basic lands. It also features mechanics like Mercenaries, Rebels, and Spellshapers.
+<img class="archive-float-left" src="https://i.ormos.uk/42/2f/422fe899582fdce561813ffc4e54fc764540fdef3b80c9e3b37517aef1095dbe.png" width="48" height="28" alt="">*Mercadian Masques* is the first set to include premium basic lands. It also features mechanics like Mercenaries, Rebels, and Spellshapers.
 
 **Set Name:** *Mercadian Masques*  
 **Block:** Set 1 of 3 of the *Masques* Block  

@@ -91,7 +91,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/65/68/6568677a47f631bf537f0b98626dfeeabc0610956f7b12dc8f9b20d9aae5438d.png)**Set Name:** *Gatecrash*  
+<img class="archive-float-left" src="https://i.ormos.uk/65/68/6568677a47f631bf537f0b98626dfeeabc0610956f7b12dc8f9b20d9aae5438d.png" width="60" height="28" alt="">**Set Name:** *Gatecrash*\
 **Block:** *Return to Ravnica* (2 of 3)  
 **Number of Cards:** 249  
 **Guilds:** Boros Legion, House Dimir, Orzhov Syndicate, Gruul Clans, Simic Combine
@@ -142,4 +142,8 @@ A worldwide cityscape of grand halls, decrepit slums, and ancient ruins. Looming
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/60/e1/60e1b416582953ccb612d91d24d010642d8906b7a42e5d130029228987ea1641.png)PRERELEASE PRIMER](/en/articles/feature/2013/01-21-gatecrash-prerelease-primer) [![](https://i.ormos.uk/2f/96/2f9650a2be550a978a9529214c97fa300291bdb9bb3669facb6f83d4f2f976a6.png)FAQ](/en/articles/feature/2013/01-21-frequently-asked-questions) [![](https://i.ormos.uk/21/79/2179bb26b4b1bb36aee5d24af728fdf43410f62ee0212e6742a01a0078cbebe6.png)MECHANICS](/en/articles/feature/2012/12-31-gatecrash-mechanics-2)
+
+</div>

@@ -88,11 +88,11 @@ The Exclusive *Scourge* contest is back Online and ready for your entries! Answe
 
 ## Exclusive Scourge Desktop Images
 
-![Scourge wallpaper](https://i.ormos.uk/a9/ce/a9cec60b633afed62d59f272f4fc6ef910351d00e9b60d45964ec0e464442486.jpg)[1024x768](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_1_1024x768_en.jpg)\
+<img class="archive-float-left" src="https://i.ormos.uk/a9/ce/a9cec60b633afed62d59f272f4fc6ef910351d00e9b60d45964ec0e464442486.jpg" width="100" height="75" alt="Scourge wallpaper">[1024x768](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_1_1024x768_en.jpg)\
 [800x600](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_1_800x600_en.jpg)
 
-![Scourge wallpaper](https://i.ormos.uk/be/78/be781fa824f721e03bebfb8f3772c43d72faa58d07f5d344f9c68bd007845b65.jpg)[1024x768](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_2_1024x768_en.jpg)\
+<img class="archive-float-left" src="https://i.ormos.uk/be/78/be781fa824f721e03bebfb8f3772c43d72faa58d07f5d344f9c68bd007845b65.jpg" width="100" height="75" alt="Scourge wallpaper">[1024x768](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_2_1024x768_en.jpg)\
 [800x600](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_2_800x600_en.jpg)
 
-![Scourge wallpaper](https://i.ormos.uk/8d/1d/8d1dcd5297636fd5d97e8f66a8d2bab5aa18a302cdcc68ecead638e7914d6771.jpg)[1024x768](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_3_1024x768_en.jpg)\
+<img class="archive-float-left" src="https://i.ormos.uk/8d/1d/8d1dcd5297636fd5d97e8f66a8d2bab5aa18a302cdcc68ecead638e7914d6771.jpg" width="100" height="75" alt="Scourge wallpaper">[1024x768](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_3_1024x768_en.jpg)\
 [800x600](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_3_800x600_en.jpg)

@@ -9,9 +9,7 @@ source:
 aliases:
 - http://www.wizards.com/magic/advanced/7e/7e_pcd_bomber.asp
 ---
-![Bomber](https://i.ormos.uk/6f/39/6f3968f62390ddd035a769463c1b371afc5b6476e1e27286f1a024c4920bd70e.jpg)
-
-*Seventh Edition* Theme Deck
+<img class="archive-float-right" src="https://i.ormos.uk/6f/39/6f3968f62390ddd035a769463c1b371afc5b6476e1e27286f1a024c4920bd70e.jpg" width="50" height="69" alt="Bomber"> *Seventh Edition* Theme Deck
 
 Fly the friendly skies? Your opponent will think twice about that after facing the Bomber deck. You'll take control of the game with tricky blue spells and Wizards, and then your big flying creatures will really deliver a beating. You won't always attack much in the beginning of the game, but by the end, you'll be on top of the world.
 

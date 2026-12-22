@@ -71,7 +71,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/87/b5/87b5adba9d914246003e19333d2119158d1bc139751b2ff6b2133b575f30a6ff.png)*Alara Reborn* is a 145-card set featuring the new Cascade mechanic, multicolored equipment, and a twist on cycling that will help you dig through your deck for answers to dangerous new threats.
+<img class="archive-float-left" src="https://i.ormos.uk/87/b5/87b5adba9d914246003e19333d2119158d1bc139751b2ff6b2133b575f30a6ff.png" width="45" height="28" alt="">*Alara Reborn* is a 145-card set featuring the new Cascade mechanic, multicolored equipment, and a twist on cycling that will help you dig through your deck for answers to dangerous new threats.
 
 **Set Name:** *Alara Reborn*  
 **Block:** Set 3 of 3 of the *Shards of Alara* Block  
@@ -103,4 +103,8 @@ Alara’s five shards are one again, igniting new magics and mayhem. It’s all 
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/0b/18/0b185e224faa225e9e9d0e615bb8cce4d3b7508d34edef0815f4666483c2c47e.png)FAQ](https://web.archive.org/web/20160719044820/http://archive.wizards.com/dci/downloads/EN_MTGCON%20FAQ%20121608.doc)
+
+</div>

@@ -76,9 +76,7 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/16/97/169752e3cc36445ee0be6bd0de6caa90840df66d552ccbcdb9ab394968dccea6.png)
-
-This 306-card set features four of the Ravnica guilds: Boros Legion (red-white), House Dimir (black-blue), Golgari Swarm (black-green), and Selesnya Conclave (green-white).
+<img class="archive-float-left" src="https://i.ormos.uk/16/97/169752e3cc36445ee0be6bd0de6caa90840df66d552ccbcdb9ab394968dccea6.png" width="38" height="28" alt=""> This 306-card set features four of the Ravnica guilds: Boros Legion (red-white), House Dimir (black-blue), Golgari Swarm (black-green), and Selesnya Conclave (green-white).
 
 **Set Name:** *Ravnica: City of Guilds*  
 **Block:** Set 1 of 3 of the *Ravnica* Block  
@@ -103,4 +101,8 @@ This 306-card set features four of the Ravnica guilds: Boros Legion (red-white),
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/cd/43/cd4377be38f2de010fcaf456e4b6b0a8513927983328e491b447793a13977e6c.png)FAQ](https://web.archive.org/web/20160707021040/http://archive.wizards.com/dci/downloads/ravfaq083005_en.doc)
+
+</div>

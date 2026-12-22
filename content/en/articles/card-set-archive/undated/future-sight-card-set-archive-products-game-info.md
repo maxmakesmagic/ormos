@@ -71,9 +71,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/cd/dd/cddd874e85e13ad5dc59463e568be42ae77b9ccf67cf4d0042439204f8b5d29c.png)
-
-The third and final set in the *Time Spiral* block, *Future Sight* features 180 cards, including 81 with a frame treatment from an alternative future timeline, and randomly inserted premium cards. Some “timeshifted” cards from this set have appeared in later expansions.
+<img class="archive-float-left" src="https://i.ormos.uk/cd/dd/cddd874e85e13ad5dc59463e568be42ae77b9ccf67cf4d0042439204f8b5d29c.png" width="57" height="28" alt=""> The third and final set in the *Time Spiral* block, *Future Sight* features 180 cards, including 81 with a frame treatment from an alternative future timeline, and randomly inserted premium cards. Some “timeshifted” cards from this set have appeared in later expansions.
 
 **Set Name:** *Future Sight*  
 **Block:** Set 3 of 3 of the *Time Spiral* Block  
@@ -97,4 +95,8 @@ The third and final set in the *Time Spiral* block, *Future Sight* features 180 
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/6a/19/6a19aa6250553430f245491cb4444cffe667718f4b4b15eb5d580a3233a86975.png)FAQ (Word document)](https://web.archive.org/web/20160718094827/http://archive.wizards.com/dci/downloads/MTGFUT%20FAQ%20032507.doc)
+
+</div>

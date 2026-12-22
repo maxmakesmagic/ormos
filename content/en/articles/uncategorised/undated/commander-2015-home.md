@@ -83,7 +83,11 @@ Ezuri, Claw of Progress once led a resistance against the Phyrexians—but now h
 
 ## Commander Format
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/de/e9/dee9a45db9ad673b6e75293d5b6508ed5fc8e49d278d38594e4b54600486e613.png)Mechanics](/en/articles/feature/2015/11-02-commander-2015-mechanics) [![](https://i.ormos.uk/c3/df/c3dfaa2b3a36328557c1bd279419e97c73eb90c0e71e8b5b0707e184ecc21851.png)Format Intro](/en/articles/command-tower/2014/11-06-welcome-to-level-one-hundred) [![](https://i.ormos.uk/a0/48/a04834e86608cd6ca8bc118d21ac56c077beda5679e8f1b6ee619de12ca316e5.png)Release Notes](/en/articles/feature/2015/11-11-commander-2015-edition-release-notes)
+
+</div>
 
 ## Articles
 

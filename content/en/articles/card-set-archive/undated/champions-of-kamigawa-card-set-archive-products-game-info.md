@@ -76,7 +76,7 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/00/90/0090196fbc04be1a238939e5ede13a8b85b697763661f69440995387d9eb237a.png)*Champions of Kamigawa* introduces several new mechanics (Bushido, Flip Cards, Soulshift, and Splice onto Arcane) as well as the first Legendary Enchantments and more Legendary creatures than any previous set.
+<img class="archive-float-left" src="https://i.ormos.uk/00/90/0090196fbc04be1a238939e5ede13a8b85b697763661f69440995387d9eb237a.png" width="48" height="28" alt="">*Champions of Kamigawa* introduces several new mechanics (Bushido, Flip Cards, Soulshift, and Splice onto Arcane) as well as the first Legendary Enchantments and more Legendary creatures than any previous set.
 
 **Set Name:** *Champions of Kamigawa*  
 **Block:** Set 1 of 3 of the *Kamigawa* Block  

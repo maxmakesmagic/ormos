@@ -77,9 +77,7 @@ Each of the five Core Set Tenth Edition starter games includes two 15-card boost
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/c9/85/c985d6b312252d618f6b599c5c4925d8aedaf847d950df12b176f68650fb8377.png)
-
-Tenth Edition features 383 cards, including randomly inserted premium versions of all cards in the set.
+<img class="archive-float-left" src="https://i.ormos.uk/c9/85/c985d6b312252d618f6b599c5c4925d8aedaf847d950df12b176f68650fb8377.png" width="55" height="28" alt=""> Tenth Edition features 383 cards, including randomly inserted premium versions of all cards in the set.
 
 **Set Name:** *Core Set Tenth Edition*\
 **Number of Cards:** 383
@@ -100,4 +98,8 @@ Tenth Edition features 383 cards, including randomly inserted premium versions o
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/70/b2/70b29a0a56dcae81155065bfaa63bacd7964d9a104401be4b7240e6a28c6e31b.png)FAQ](https://web.archive.org/web/20160718094822/http://archive.wizards.com/dci/downloads/MTG10E%20FAQ%2006182007.doc)
+
+</div>

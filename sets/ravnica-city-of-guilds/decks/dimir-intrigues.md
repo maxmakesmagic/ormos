@@ -7,9 +7,7 @@ source:
   capture_id: 3659155
   sha256: a600da210af9392bd1962e686ad703262602d76f4f8095d5a20226a72635791d
 ---
-![Dimir Intrigues](https://i.ormos.uk/36/c9/36c9add4636684c1572153301d145cdd5367ba7ded03d3e5ed18a4bcce3027c7.jpg)
-
-*Ravnica: City of Guilds* Theme Deck
+<img class="archive-float-right" src="https://i.ormos.uk/36/c9/36c9add4636684c1572153301d145cdd5367ba7ded03d3e5ed18a4bcce3027c7.jpg" width="50" height="69" alt="Dimir Intrigues"> *Ravnica: City of Guilds* Theme Deck
 
 [![Psychic Drain](https://i.ormos.uk/d9/f8/d9f8db8d0924d25be077052ec708f192c5bb83be3571cb6c80cca38cea0996d5.jpg)](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Drain)
 

@@ -77,9 +77,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/1d/b2/1db2dafdd4fc084a59bb00960e9506de91a958d70110f868fc0da52c43bfa0aa.png)
-
- The third in the Scars of Mirrodin block, this set features 175 black-bordered cards, randomly inserted premium versions of all cards in the set, new mechanics (Phyrexian Mana), and a new Planeswalker card.
+<img class="archive-float-left" src="https://i.ormos.uk/1d/b2/1db2dafdd4fc084a59bb00960e9506de91a958d70110f868fc0da52c43bfa0aa.png" width="18" height="28" alt="">  The third in the Scars of Mirrodin block, this set features 175 black-bordered cards, randomly inserted premium versions of all cards in the set, new mechanics (Phyrexian Mana), and a new Planeswalker card.
 
 **Set Name:** *New Phyrexia*  
 **Block:** Set 3 of 3 of the *Scars of Mirrodin* Block  
@@ -122,4 +120,8 @@ Once known as Mirrodin, the metallic plane has since been transformed by the vil
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/9e/21/9e215929df790b6d60834cfd59aa9b4383a9c75f699d26bf643d1eb73e90717a.png)NEW PHYREXIA MECHANICS](/en/articles/feature/2011/04-18-new-phyrexia-mechanics) [![](https://i.ormos.uk/6c/17/6c17d55365cf6959f5e684457b0b69009f3e294909c80a1aad1697df261167b2.png)NEW PHYREXIA FAQ](/en/articles/arcana/2011/05-04-new-phyrexia-frequently-asked-questions)
+
+</div>

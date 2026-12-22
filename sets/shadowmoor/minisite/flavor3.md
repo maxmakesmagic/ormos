@@ -23,6 +23,10 @@ Listening in to the hopes and fears of every denizen of the world, feeding off t
 
 Oona's heart is the beat of Shadowmoor, and her moods its seasons. And ultimately, as the heroes will soon discover, her reign is absolute. Anyone who wants to seek change will have to prostrate themselves before her, and anyone who dares defy her should be prepared to die.
 
-[![](https://i.ormos.uk/fe/5c/fe5c6a2bb3346ae1e659ed329fb05be53a0e4cb98d7ca3f99bc4ddf04afe62fd.jpg) "Shadow of the Aurora"](/sets/shadowmoor/minisite/flavor1)
+<div class="archive-image-links">
 
-[![](https://i.ormos.uk/d1/c4/d1c4b745f449ab2dd4a9e36754b62a92ef7317016850a8c1cd2518962ddb17d0.jpg) "Nightmares Come True"](/sets/shadowmoor/minisite/flavor2)
+[![](https://i.ormos.uk/fe/5c/fe5c6a2bb3346ae1e659ed329fb05be53a0e4cb98d7ca3f99bc4ddf04afe62fd.jpg)<br>"Shadow of the Aurora"](/sets/shadowmoor/minisite/flavor1)
+
+[![](https://i.ormos.uk/d1/c4/d1c4b745f449ab2dd4a9e36754b62a92ef7317016850a8c1cd2518962ddb17d0.jpg)<br>"Nightmares Come True"](/sets/shadowmoor/minisite/flavor2)
+
+</div>

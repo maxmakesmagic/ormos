@@ -71,9 +71,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/6a/41/6a417488d8debe99c65b8f8e869bbcbe346b7a7760c751b26708d1b4391399da.png)
-
-This 249-card, black-bordered expansion includes randomly inserted premium versions of all cards in the set, new mechanics (Metalcraft, Infect, and Proliferate), and new Planeswalker cards.
+<img class="archive-float-left" src="https://i.ormos.uk/6a/41/6a417488d8debe99c65b8f8e869bbcbe346b7a7760c751b26708d1b4391399da.png" width="48" height="28" alt=""> This 249-card, black-bordered expansion includes randomly inserted premium versions of all cards in the set, new mechanics (Metalcraft, Infect, and Proliferate), and new Planeswalker cards.
 
 **Set Name:** *Scars of Mirrodin*  
 **Block:** Set 1 of 3 of the *Scars of Mirrodin* Block  
@@ -124,4 +122,8 @@ A dark contagion is taking over this metal planet, breeding wave after wave of P
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/f2/a6/f2a6fdfdfe6ab845ce71bb711c19ed94dfcd469e53a3a970dcdb2b907aefaa7e.png)FAQ](https://web.archive.org/web/20160719044619/http://archive.wizards.com/dci/downloads/EN_MTGSOM_FAQ_20100922.rtf)
+
+</div>

@@ -89,7 +89,7 @@ Freyalise, Llanowar's Fury protects the forest and the elves who dwell there, an
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/5f/f2/5ff2a5f15313070639226ec93522c684584b041260c8eee8a8f32269cd751dff.png)**Release Date:** November 7, 2014
+<img class="archive-float-left" src="https://i.ormos.uk/5f/f2/5ff2a5f15313070639226ec93522c684584b041260c8eee8a8f32269cd751dff.png" width="63" height="28" alt="">**Release Date:** November 7, 2014
 
 **Magic Online Release Date:** November 7, 2014
 
@@ -157,4 +157,8 @@ Freyalise, Llanowar's Fury protects the forest and the elves who dwell there, an
 
 ## FEATURED ARTICLES
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/ff/7a/ff7a133582edf573a77d916f010e5a9e6971eebe7699947a6f49c12c20c734b7.png)RELEASE NOTES](/en/articles/feature/2014/11-10-release-notes)
+
+</div>

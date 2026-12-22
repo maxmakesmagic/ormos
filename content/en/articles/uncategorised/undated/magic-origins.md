@@ -151,7 +151,7 @@ AUGUST 8-9, 2015 MAGIC ORIGINS GAME DAY
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/c3/22/c322a1cca294dbce42d98db3426e478e0a13693477ae45b69d302569ff89897d.png)**Set Name:** *Magic Origins*  
+<img class="archive-float-left" src="https://i.ormos.uk/c3/22/c322a1cca294dbce42d98db3426e478e0a13693477ae45b69d302569ff89897d.png" width="53" height="28" alt="">**Set Name:** *Magic Origins*\
 **Number of Cards:** 272  
 **Languages:** English, Chinese Simplified, Chinese Traditional, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish
 
@@ -165,7 +165,11 @@ AUGUST 8-9, 2015 MAGIC ORIGINS GAME DAY
 
 **Final Game Design and Development:** Sam Stoddard (lead), Dave Humpherys, Ian Duke, Dan Emmons, Ethan Fleischer, Ari Levitch, with contributions from Matt Tabak
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/75/de/75de2dada36a1c69a6e1ff2626ed5f49a70217221527086dc8fde7c5aa70665b.png)Mechanics](/en/articles/feature/2015/06-22-magic-origins-mechanics-article) [![](https://i.ormos.uk/51/cd/51cd0dca260e4908b4d7b26174daae0bd2bc7054882a250a653b36c88094dfb5.png)Prerelease Primer](/en/articles/feature/2015/07-06-magic-origins-prerelease-primer) [![](https://i.ormos.uk/fa/dc/fadc98f21372b0cbc67e093e5a346eb9a3c2252f26eefab9982889e271482efc.png)FAQ](/en/articles/feature/2015/07-08-magic-origins-release-notes)
+
+</div>
 
 ![](https://i.ormos.uk/82/48/8248f65af6439b61cd53649e2ab04e52ca8f34c7e98ec16248f6d2b17d457aa8.png)
 

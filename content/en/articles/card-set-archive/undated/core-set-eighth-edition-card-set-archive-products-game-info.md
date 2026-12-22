@@ -70,7 +70,7 @@ Includes two 30-card decks, one 14-card booster, a collectable premium card, two
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/46/bf/46bf8530bb27c8a13b54b639bb89725d093068af3ed1c4502e896b65b51d7131.png)*Core Set Eighth Edition* features 350 cards, including at least one from every set since *Alpha*! For the first time, the core set also features randomly inserted premium black-bordered versions of all cards in the set.
+<img class="archive-float-left" src="https://i.ormos.uk/46/bf/46bf8530bb27c8a13b54b639bb89725d093068af3ed1c4502e896b65b51d7131.png" width="54" height="28" alt="">*Core Set Eighth Edition* features 350 cards, including at least one from every set since *Alpha*! For the first time, the core set also features randomly inserted premium black-bordered versions of all cards in the set.
 
 **Set Name:** *Core Set Eighth Edition*  
 **Number of Cards:** 350

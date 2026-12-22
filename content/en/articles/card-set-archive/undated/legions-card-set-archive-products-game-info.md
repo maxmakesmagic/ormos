@@ -70,7 +70,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/0c/44/0c44e0749e0260eef5f76dbc0492c33d2429a6673b5cc72d698cf04a3ad79a53.png)*Legions* is a 145-card, creature-only set with randomly inserted foil-finished premium cards. But with creatures that have abilities like Provoke, Amplify, Morph, and Slivers, who needs spells?
+<img class="archive-float-left" src="https://i.ormos.uk/0c/44/0c44e0749e0260eef5f76dbc0492c33d2429a6673b5cc72d698cf04a3ad79a53.png" width="85" height="28" alt="">*Legions* is a 145-card, creature-only set with randomly inserted foil-finished premium cards. But with creatures that have abilities like Provoke, Amplify, Morph, and Slivers, who needs spells?
 
 **Set Name:** *Legions*  
 **Block:** Set 2 of 3 of the *Onslaught* Block  

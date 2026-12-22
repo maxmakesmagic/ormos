@@ -233,9 +233,7 @@ supplemental_sources:
 
 <div id="story-1"></div>
 
-[![Mishra](https://i.ormos.uk/43/12/43120b4e229f1b1cb00c047a07cd7bf76d8b560891b1198a682b90d5f8a0594d.gif)](#image-1)
-
-The Brothers' War between Mishra and Urza, the two most powerful artificers on Dominaria, is coming to a head in the Argoth forest. Discovered accidentally by the pilot of a lost ornithopter, Argoth's rich natural resources soon prove irresistible to the brothers. Each attempts to claim those resources for himself to fuel his war efforts-and to keep the other from obtaining them.
+[<img class="archive-float-right" src="https://i.ormos.uk/43/12/43120b4e229f1b1cb00c047a07cd7bf76d8b560891b1198a682b90d5f8a0594d.gif" width="54" height="54" alt="Mishra">](#image-1) The Brothers' War between Mishra and Urza, the two most powerful artificers on Dominaria, is coming to a head in the Argoth forest. Discovered accidentally by the pilot of a lost ornithopter, Argoth's rich natural resources soon prove irresistible to the brothers. Each attempts to claim those resources for himself to fuel his war efforts-and to keep the other from obtaining them.
 
 <div id="story-2"></div>
 

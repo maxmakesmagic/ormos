@@ -23,6 +23,43 @@ def test_card_frame_keeps_the_original_link_and_caption() -> None:
     assert "onclick" not in html
 
 
+def test_illustrated_links_and_wrapped_images() -> None:
+    """Preserve known image layouts and leave ordinary inline images alone."""
+    html = render_body(
+        dedent("""\
+        <img class="archive-float-right" src="/art.jpg" alt="Landscape"> A story.
+
+        [<img class="archive-float-left" src="/card.jpg" alt="Card"> Preview](/story)
+
+        <div class="archive-image-links">
+
+        [![Orb](/orb.jpg)<br>Orb of Insight](/orb)
+
+        </div>
+
+        <div class="archive-section-links" style="display:none">
+
+        [![](/dragon.png)Prerelease Primer](/primer) [![](/mage.png)FAQ](/faq)
+
+        </div>
+
+        <img class="unrelated" src="/mana.gif" alt="Mana"> Cost
+        """)
+    )
+    assert (
+        'class="archive-float-right" src="/art.jpg" alt="Landscape"> A story.' in html
+    )
+    assert 'class="archive-float-left" src="/card.jpg" alt="Card"> Preview</a>' in html
+    assert '<div class="archive-image-links">' in html
+    assert '<a href="/orb"><img ' in html
+    assert 'alt="Orb"><br>Orb of Insight</a>' in html
+    assert '<div class="archive-section-links">' in html
+    assert 'alt="">Prerelease Primer</a> <a href="/faq"><img ' in html
+    assert 'alt="Mana"> Cost' in html
+    assert "unrelated" not in html
+    assert "display:none" not in html
+
+
 def test_picture_puzzle_keeps_both_images_and_the_answer_link() -> None:
     """Leave the puzzle closed until the reader opens it."""
     html = render_body(

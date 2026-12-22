@@ -97,7 +97,7 @@ Designed to complement the cards included with every new *Magic Online* account,
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/69/fd/69fd33b22c9de9d43f7e2e3fd75f79a0fdbb8d093f104e80a338471cc8ef9376.png)**Set Name:** *Magic 2015*  
+<img class="archive-float-left" src="https://i.ormos.uk/69/fd/69fd33b22c9de9d43f7e2e3fd75f79a0fdbb8d093f104e80a338471cc8ef9376.png" width="72" height="28" alt="">**Set Name:** *Magic 2015*\
 **Number of Cards:** 269  
 **Languages:** English, Chinese Simplified, Chinese Traditional, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish
 
@@ -177,7 +177,11 @@ Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers see
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/e8/61/e86162746da9d1a19f1689e7430969bd322737fe3aaba778f1f89229da3d5f31.png)PRERELEASE PRIMER](/en/articles/feature/2014/07-07-magic-2015-prerelease-primer) [![](https://i.ormos.uk/5d/f1/5df1044f569a7b06a7dbbd0f831c6d30662c6ba7cda8ed6fa7391c891ef60d8a.png)RELEASE NOTES](/en/articles/feature/2014/07-07-magic-2015-core-set-release-notes)
+
+</div>
 
 ## MERCHANDISE
 

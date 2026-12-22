@@ -83,7 +83,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/41/9e/419edb61b33fdca6eb27b094bd21c65522b88e2ffdd93deb16dd5e14e99625cf.png)**Set Name:** *Khans of Tarkir*  
+<img class="archive-float-left" src="https://i.ormos.uk/41/9e/419edb61b33fdca6eb27b094bd21c65522b88e2ffdd93deb16dd5e14e99625cf.png" width="44" height="28" alt="">**Set Name:** *Khans of Tarkir*\
 **Block:** *Khans of Tarkir* (1 of 3)  
 **Number of Cards:** 269  
 **Languages:** English, Chinese Simplified, Chinese Traditional, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish
@@ -140,7 +140,11 @@ Take the quiz and find out here!
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/b3/6d/b36d191b5dbc4db767faf182213c49255986dbfd9e8367d21f2b737dac11d71f.png)MECHANICS](/en/articles/feature/2014/08-31-mechanics-of-khans-of-tarkir) [![](https://i.ormos.uk/49/3d/493df4032a7b70474215caf1602f8904ef8c1793417a7efdd2b480daa635d780.png)FAQ](/en/articles/uncategorised/2014/09-18-release-notes) [![](https://i.ormos.uk/d6/8d/d68d08cbe0c7a206e32b937b74ffe521e2a5aa5e20de01fc473a9a01ca1b6a04.png)PRERELEASE PRIMER](/en/articles/feature/2014/09-15-khans-of-tarkir-prerelease-primer)
+
+</div>
 
 ## MERCHANDISE
 

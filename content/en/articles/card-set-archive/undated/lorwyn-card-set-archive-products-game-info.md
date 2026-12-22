@@ -77,9 +77,7 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/ed/51/ed51ad868e5b1b49c643f072dfbc5d946aaaf6949f3000563ab4559201a8528a.png)
-
-The first set in the *Lorwyn-Shadowmoor* block, Lorwyn features 301 cards with randomly inserted premium cards.
+<img class="archive-float-left" src="https://i.ormos.uk/ed/51/ed51ad868e5b1b49c643f072dfbc5d946aaaf6949f3000563ab4559201a8528a.png" width="45" height="28" alt=""> The first set in the *Lorwyn-Shadowmoor* block, Lorwyn features 301 cards with randomly inserted premium cards.
 
 **Set Name:** *Lorwyn*  
 **Block:** Set 1 of 4 of the *Lorwyn-Shadowmoor* Block  
@@ -151,4 +149,8 @@ This plane has two states: one is a sunny utopia with a thriving storybook commu
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/ac/5a/ac5a6585eba7902f263a355b612cf93d10fd0d9e9a7f561895bd5c60aa933f58.png)FAQ](https://web.archive.org/web/20160712041236/http://archive.wizards.com/dci/downloads/MTGLRW%20FAQ%20092507.doc)
+
+</div>

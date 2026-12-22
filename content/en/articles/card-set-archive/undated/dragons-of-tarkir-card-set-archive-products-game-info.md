@@ -89,7 +89,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 ## DRAGONS OF TARKIR PRODUCT INFORMATION
 
-![](https://i.ormos.uk/b4/df/b4df37e5b45cd651d7fcd0d88ff6f78203a82cfd89723a120b59f58138485ea2.png)**Set Name:** *Dragons of Tarkir*  
+<img class="archive-float-left" src="https://i.ormos.uk/b4/df/b4df37e5b45cd651d7fcd0d88ff6f78203a82cfd89723a120b59f58138485ea2.png" width="44" height="28" alt="">**Set Name:** *Dragons of Tarkir*\
 **Block:** *Khans of Tarkir* (3 of 3)  
 **Number of Cards:** 264  
 **Languages:** English, Chinese Simplified, Chinese Traditional, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish
@@ -130,7 +130,11 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 ## TRAILER
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/02/bd/02bd51314ba6216c6a773b59c09ddf33e12a3bcdb2e7ac03122ecc11b32ea091.png)MECHANICS](/en/articles/feature/2015/03-02-mechanics-of-dragons-of-tarkir) [![](https://i.ormos.uk/06/2a/062a7bed53577f73e8758f3c91079b3c984eff0092dfb83560c69fde70e75a56.png)PRERELEASE PRIMER](/en/articles/feature/2015/03-16-dragons-of-tarkir-prerelease-primer) [![](https://i.ormos.uk/66/47/6647252d7fed94fa19ec3f892f6cec3cdf74f94c777903962e58b6188762f98c.png)FAQ](/en/articles/feature/2015/03-18-dragons-of-tarkir-release-notes)
+
+</div>
 
 ## ARTICLES
 

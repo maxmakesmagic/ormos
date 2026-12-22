@@ -67,7 +67,7 @@ Battle like the best. Includes 60 tournament-ready cards and a rulebook.
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/ac/cf/accfeb20c7a751b8ce06c5ef62559a9d55d63c8d3c9a3f25523a1290456588ff.png)*Fifth Edition* contained a record-setting 449 cards. It added 188 cards to the basic set, removed 128, and featured new artwork and flavor text on many of the cards.
+<img class="archive-float-left" src="https://i.ormos.uk/ac/cf/accfeb20c7a751b8ce06c5ef62559a9d55d63c8d3c9a3f25523a1290456588ff.png" width="51" height="28" alt="">*Fifth Edition* contained a record-setting 449 cards. It added 188 cards to the basic set, removed 128, and featured new artwork and flavor text on many of the cards.
 
 **Set Name:** *Fifth Edition*  
 **Number of Cards:** 449

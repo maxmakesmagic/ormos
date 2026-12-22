@@ -10,9 +10,7 @@ aliases:
 - http://www.wizards.com/magic/displaythemedeck.asp?set=seventhedition&decknum=5&lang=en
 - http://www.wizards.com/magic/advanced/7e/7e_pcd_waywild.asp
 ---
-![Way Wild](https://i.ormos.uk/12/e5/12e50348c94cdb9e34259b1487a38b6f99ea7d1f991a2308cff969d3a9de36b4.jpg)
-
-*Seventh Edition* Theme Deck
+<img class="archive-float-right" src="https://i.ormos.uk/12/e5/12e50348c94cdb9e34259b1487a38b6f99ea7d1f991a2308cff969d3a9de36b4.jpg" width="50" height="69" alt="Way Wild"> *Seventh Edition* Theme Deck
 
 You may think other decks have big creatures, but Way Wild will have their wimpy little creatures running for cover. You win by playing cards that let you get more mana faster so you can play big creatures long before you opponent can.
 

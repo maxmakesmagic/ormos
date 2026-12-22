@@ -46,7 +46,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/30/01/300112f89923cc6eb4b5acda778750b33186089f49ccb2c6b75c23febf4ea261.png)**Set Name:** *Return to Ravnica*\
+<img class="archive-float-left" src="https://i.ormos.uk/30/01/300112f89923cc6eb4b5acda778750b33186089f49ccb2c6b75c23febf4ea261.png" width="47" height="28" alt="">**Set Name:** *Return to Ravnica*\
 **Block:** *Return to Ravnica* (1 of 3)\
 **Number of Cards:** 274\
 **Guilds:** Azorius Senate, Golgari Swarm, Izzet League, Rakdos Cult, Selesnya Conclave
@@ -87,6 +87,10 @@ A worldwide cityscape of grand halls, decrepit slums, and ancient ruins. Looming
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/93/75/93758eacb8d20ed283935340ab791d1e9df7a1ab1fd95d8569189108f4aadb5c.png)PRERELEASE PRIMER](/en/articles/feature/2012/09-24-return-to-ravnica-prerelease-primer)
 [![](https://i.ormos.uk/04/d8/04d833510fcae4b201e938e23612b4efca73cc374b3a8e9d2fbd25e651dbe3c5.png)FAQ](/en/articles/feature/2012/09-20-frequently-asked-questions)
 [![](https://i.ormos.uk/f0/3c/f03c5efe35f1e4915ac4f0bfd3023cf8840eab74778afed9a693e31716a894dd.png)MECHANICS](/en/articles/feature/2012/09-02-return-to-ravnica-mechanics)
+
+</div>

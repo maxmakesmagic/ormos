@@ -95,13 +95,9 @@ Looking for a place to play? You can always find opponents at a store running Fr
 
 **Online Card Catalog**
 
-[![click here to open the Seventh Edition Card Catalog](https://i.ormos.uk/66/40/66405745c5a51117c207f7f3b1c73abf535c3058c1c4ed41acbb53089c613804.jpg)](/sets/seventh-edition/catalog)
-
-View all the cards of the set along with strategy tips in the\
+[<img class="archive-float-left" src="https://i.ormos.uk/66/40/66405745c5a51117c207f7f3b1c73abf535c3058c1c4ed41acbb53089c613804.jpg" width="40" height="70" alt="click here to open the Seventh Edition Card Catalog">](/sets/seventh-edition/catalog) View all the cards of the set along with strategy tips in the\
 [Seventh Edition Card Catalog](/sets/seventh-edition/catalog)
 
 **Advance Your Game**
 
-[![Click here to find out how to Advance Your Game!](https://i.ormos.uk/29/c5/29c564e5560ad3a3b6b18fb8b4e30fd52acc993321dbd32a7064edb07df89504.jpg)](/sets/seventh-edition)
-
-Take your game to the next level with *Seventh Edition* Booster Packs and Theme Decks. [More Info...](/sets/seventh-edition)
+[<img class="archive-float-left" src="https://i.ormos.uk/29/c5/29c564e5560ad3a3b6b18fb8b4e30fd52acc993321dbd32a7064edb07df89504.jpg" width="100" height="83" alt="Click here to find out how to Advance Your Game!">](/sets/seventh-edition) Take your game to the next level with *Seventh Edition* Booster Packs and Theme Decks. [More Info...](/sets/seventh-edition)

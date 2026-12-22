@@ -53,7 +53,7 @@ For more info, check out the [Apocalypse Prerelease Kit](/sets/apocalypse/minisi
 **Official Apocalypse FAQ**\
 Have questions about the new mechanics? In a rules quandry? Check out the *Apocalypse*[Frequently Asked Questions](/sets/apocalypse/faq).
 
-![Apocalypse Novel](https://i.ormos.uk/be/0d/be0dc2b63dfd750cc70b6e031c752ec83d442a52ec42d12d3221f88ffbe8d0eb.jpg)[Apocalypse Novel](/sets/apocalypse/story)\
+<img class="archive-float-left" src="https://i.ormos.uk/be/0d/be0dc2b63dfd750cc70b6e031c752ec83d442a52ec42d12d3221f88ffbe8d0eb.jpg" width="36" height="59" alt="Apocalypse Novel">[Apocalypse Novel](/sets/apocalypse/story)\
 Download the first chapter of the new novel and read a history of **Magic** up to *Apocalypse*.
 
 ## Cardlists
@@ -96,9 +96,7 @@ Spoiler PDF\
 
 **Art Preview**
 
-![View the Art Gallery](https://i.ormos.uk/c5/7e/c57e8eb11ec16b55814c31597ad279bc4a2cb3f4efce244d021809369b4676f5.jpg)
-
-View the art and flavor of *Apocalypse*, in the [Art Gallery](https://web.archive.org/web/20070930064847/http://www.wizards.com/magic/expert/apocalypse/art_preview.asp)
+<img class="archive-float-left" src="https://i.ormos.uk/c5/7e/c57e8eb11ec16b55814c31597ad279bc4a2cb3f4efce244d021809369b4676f5.jpg" width="44" height="60" alt="View the Art Gallery"> View the art and flavor of *Apocalypse*, in the [Art Gallery](https://web.archive.org/web/20070930064847/http://www.wizards.com/magic/expert/apocalypse/art_preview.asp)
 
 ## Exclusive Apocalypse Desktop Images
 

@@ -55,7 +55,7 @@ Each booster pack includes 15 cards to help make your deck better, whatever way 
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/74/59/745950c3309212f13752e4f5d44bae4d0f34be80eff3df6d946302fde0a3b904.png)*Conspiracy* features 210 black-bordered cards, including randomly inserted premium versions of all cards in the set. There are sixty-five new cards in Conspiracy. Fifty-two of the new cards will be legal in Legacy and Vintage; thirteen cards will not.
+<img class="archive-float-left" src="https://i.ormos.uk/74/59/745950c3309212f13752e4f5d44bae4d0f34be80eff3df6d946302fde0a3b904.png" width="40" height="28" alt="">*Conspiracy* features 210 black-bordered cards, including randomly inserted premium versions of all cards in the set. There are sixty-five new cards in Conspiracy. Fifty-two of the new cards will be legal in Legacy and Vintage; thirteen cards will not.
 
 **Set Name:** *Conspiracy*  
 **Number of Cards:** 210

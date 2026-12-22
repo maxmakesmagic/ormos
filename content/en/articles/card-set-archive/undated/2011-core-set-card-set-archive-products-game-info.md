@@ -71,9 +71,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/d5/71/d571af7e9af673c1dea36369152a5ef43a300515dbe336d1ed9e3278edef0b38.png)
-
-**Magic: The Gathering** *2011 Core Set* features 249 black-bordered cards, including randomly inserted premium versions of all cards in the set.
+<img class="archive-float-left" src="https://i.ormos.uk/d5/71/d571af7e9af673c1dea36369152a5ef43a300515dbe336d1ed9e3278edef0b38.png" width="52" height="28" alt=""> **Magic: The Gathering** *2011 Core Set* features 249 black-bordered cards, including randomly inserted premium versions of all cards in the set.
 
 **Set Name:** *2011 Core Set*  
 **Number of Cards:** 249
@@ -105,4 +103,8 @@ Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers see
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/17/c1/17c1a13ec5aed176b1de39ea757829eacf8612f3512ac1ac2685ef1f39326e8d.png)FAQ](https://web.archive.org/web/20160718094831/http://archive.wizards.com/dci/downloads/EN_MTGM11_FAQ_20100610.doc)
+
+</div>

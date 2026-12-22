@@ -77,9 +77,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/be/07/be071171d1945b898a773218e0a2c55df3e48308569b212f3e9c558b7b9ebdfe.png)
-
-The *Avacyn Restored* set features 244 black-bordered cards, including randomly inserted premium versions of all cards in the set.
+<img class="archive-float-left" src="https://i.ormos.uk/be/07/be071171d1945b898a773218e0a2c55df3e48308569b212f3e9c558b7b9ebdfe.png" width="48" height="28" alt=""> The *Avacyn Restored* set features 244 black-bordered cards, including randomly inserted premium versions of all cards in the set.
 
 **Set Name:** *Avacyn Restored*  
 **Block:** Set 3 of 3 in the Innistrad Block  
@@ -131,4 +129,8 @@ On this plane, humanity is terrorized by vampires, werewolves, zombies, and ghou
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/7f/bc/7fbcf1a0d526e14a215e8c4f2d43a3de5bbcb041e7f2c570e04adbe8ac854163.png)Prerelease Primer](/en/articles/feature/2012/04-23-avacyn-restored-prerelease-primer) [![](https://i.ormos.uk/8e/41/8e41a5013654f6d986a13a290eecc2b75b1b197972f3cc37028fe15a77db9fcc.png)FAQ](/en/articles/feature/2012/04-16-frequently-asked-questions) [![](https://i.ormos.uk/4e/55/4e559f3c56d5a190ce8b97815690fbf12e7940b188a7b87b51118e14cceef510.png)Mechanics](/en/articles/feature/2012/04-09-avacyn-restored-mechanics)
+
+</div>

@@ -63,7 +63,7 @@ Everything you need in one ready-made deck. The 60-card deck includes a strategi
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/3f/5d/3f5df593d59c5c8922a9a78f8af1723316d480ffbc812d57328df456c0272a2b.png)*Stronghold*, the second set in the *Tempest* block, features 143 new expert-level cards.
+<img class="archive-float-left" src="https://i.ormos.uk/3f/5d/3f5df593d59c5c8922a9a78f8af1723316d480ffbc812d57328df456c0272a2b.png" width="52" height="28" alt="">*Stronghold*, the second set in the *Tempest* block, features 143 new expert-level cards.
 
 **Set Name:** *Stronghold*  
 **Block:** Set 2 of 3 in the *Tempest* Block  

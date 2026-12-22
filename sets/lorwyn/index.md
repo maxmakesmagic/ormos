@@ -41,9 +41,7 @@ To learn more about the eight key races and the new mechanics in *Lorwyn*, watch
 
 ## Game Features
 
-[![Lorwyn novel](https://i.ormos.uk/b5/2b/b52bd7ab392be75095139754933a4535b652835314a32657ecbefd073509092b.jpg)](https://ww2.wizards.com/books/Wizards/Products/?doc=959587400)
-
-**Lorwyn**\
+[<img class="archive-float-left" src="https://i.ormos.uk/b5/2b/b52bd7ab392be75095139754933a4535b652835314a32657ecbefd073509092b.jpg" width="82" height="135" alt="Lorwyn novel">](https://ww2.wizards.com/books/Wizards/Products/?doc=959587400) **Lorwyn**\
 **Lorwyn Cycle, Book 1**\
 *by Cory Herndon and Scott McGough*
 

@@ -10,9 +10,7 @@ aliases:
 - http://www.wizards.com/magic/displaythemedeck.asp?set=seventhedition&decknum=3&lang=en
 - http://www.wizards.com/magic/advanced/7e/7e_pcd_decay.asp
 ---
-![Decay](https://i.ormos.uk/e4/47/e447e73cbaf6c8c614e14d4989e9760dde006c161ae37e39a5e9e1f153eb0792.jpg)
-
-*Seventh Edition* Theme Deck
+<img class="archive-float-right" src="https://i.ormos.uk/e4/47/e447e73cbaf6c8c614e14d4989e9760dde006c161ae37e39a5e9e1f153eb0792.jpg" width="50" height="69" alt="Decay"> *Seventh Edition* Theme Deck
 
 The two things black cards do best are destroy creatures and make your opponents discard cards. The Decay deck does both. Your plan is to use your discard efforts to cripple your opponents - they can't play what they can't hold on to! If your opponent does manage to play a creature or two, you've got the spells to send those creatures straight to the graveyard.
 

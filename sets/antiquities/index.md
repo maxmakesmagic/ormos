@@ -28,9 +28,7 @@ The second **Magic** expansion, *Antiquities*, was released in March 1994. The t
 
 ## Game Features
 
-![Antiquities novel](https://i.ormos.uk/d2/6c/d26c4cd20235ec387241285e37437edc62521d766034ba61138cc35eae28812e.jpg)
-
-**The Brothers' War**\
+<img class="archive-float-left" src="https://i.ormos.uk/d2/6c/d26c4cd20235ec387241285e37437edc62521d766034ba61138cc35eae28812e.jpg" width="82" height="136" alt="Antiquities novel"> **The Brothers' War**\
 *by Jeff Grubb*
 
 Dominarian legends speak of a mighty conflict, obscured by the mists of history. Of a conflict between the brothers Urza and Mishra for supremacy on the continent of Terisiare. Of titantic engines that scarred and twisted the very planet. Of a final battle that sank continents and shook the skies.

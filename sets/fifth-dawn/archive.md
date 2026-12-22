@@ -33,7 +33,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/03/73/03732c2effab55d3b058365463fc387e431f2a3762b09dc474e8681c0c7317ac.png)The *Fifth Dawn* expansion includes 165 black-bordered cards and introduces two new abilities to the *Mirrodin* block: Sunburst and Scry.
+<img class="archive-float-left" src="https://i.ormos.uk/03/73/03732c2effab55d3b058365463fc387e431f2a3762b09dc474e8681c0c7317ac.png" width="48" height="28" alt="">The *Fifth Dawn* expansion includes 165 black-bordered cards and introduces two new abilities to the *Mirrodin* block: Sunburst and Scry.
 
 **Set Name:** *Fifth Dawn*\
 **Block:** Set 3 of 3 of the *Mirrodin* Block\

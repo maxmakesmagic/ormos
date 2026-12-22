@@ -7,9 +7,7 @@ source:
   capture_id: 3660757
   sha256: e3e99f269d386406e47af3264a154d4214653dd79f8120a5d7b0ecb5f2301297
 ---
-![Charge of the Boros](https://i.ormos.uk/ad/51/ad51974f29c9ef315407174b3a06ab60f2a64a8cd167b1f6114cb73ef74abe66.jpg)
-
-*Ravnica: City of Guilds* Theme Deck
+<img class="archive-float-right" src="https://i.ormos.uk/ad/51/ad51974f29c9ef315407174b3a06ab60f2a64a8cd167b1f6114cb73ef74abe66.jpg" width="50" height="69" alt="Charge of the Boros"> *Ravnica: City of Guilds* Theme Deck
 
 [![Lightning Helix](https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg)](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)
 

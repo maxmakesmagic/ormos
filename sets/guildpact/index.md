@@ -36,9 +36,7 @@ Keep watching [magicthegathering.com](https://web.archive.org/web/20060314150300
 
 ## Game Features
 
-[![Guildpact novel](https://i.ormos.uk/3f/aa/3faa50373cffd32b9ce830fa489ef99a9bbae1da73ce9ffff2247e362e01c797.jpg)](/sets/guildpact/book)
-
-**Guildpact: The Ravnica Cycle, Book II**\
+[<img class="archive-float-left" src="https://i.ormos.uk/3f/aa/3faa50373cffd32b9ce830fa489ef99a9bbae1da73ce9ffff2247e362e01c797.jpg" width="82" height="135" alt="Guildpact novel">](/sets/guildpact/book) **Guildpact: The Ravnica Cycle, Book II**\
 *by Cory J. Herndon*
 
 One guild ravages the streets. Teysa leads another to "cleanse" them. And Agrus Kos doesn't give a damn.

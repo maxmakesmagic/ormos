@@ -83,9 +83,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/f6/24/f624905bf27b1882c76695004e7fb75c1e98323e440be1f3ada40fee97bc244d.png)
-
-The **Magic: The Gathering***2012 Core Set* features 249 black-bordered cards, including randomly inserted premium versions of all cards in the set.
+<img class="archive-float-left" src="https://i.ormos.uk/f6/24/f624905bf27b1882c76695004e7fb75c1e98323e440be1f3ada40fee97bc244d.png" width="72" height="28" alt=""> The **Magic: The Gathering***2012 Core Set* features 249 black-bordered cards, including randomly inserted premium versions of all cards in the set.
 
 **Set Name:** *2012 Core Set*\
 **Number of Cards:** 249
@@ -167,4 +165,8 @@ Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers see
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/66/75/66752429ddace3abfbd6ddcc11091df13e514213fb075e99444ab6b5346e673c.png)FAQ](/en/articles/arcana/2011/07-06-magic-2012-frequently-asked-questions) [![](https://i.ormos.uk/78/f7/78f728c85085701a77fc6ea5b83619d3fc57a114c01647cf1cc58bd907823599.png)M12 FROM THE INSIDE, PART 1](/en/articles/savortheflavor/2011/07-13-m12-from-the-inside-part-1) [![](https://i.ormos.uk/49/b0/49b083435b0ef22eec2027ac84173acdb05b20a8a4bf25e70e5cd352be893314.png)M12 FROM THE INSIDE, PART 2](/en/articles/savortheflavor/2011/07-27-m12-from-the-inside-part-2)
+
+</div>

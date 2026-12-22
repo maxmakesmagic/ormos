@@ -37,9 +37,7 @@ The 2000 World Championships featured constructed decks including cards from *Cl
 
 **Photo Gallery**
 
-[![](https://i.ormos.uk/6c/2c/6c2c5d77c9bfd6c332505bb6eb8b2e21760043d57dfbb2644b7f4e46c4e40934.jpg)](/en/articles/feature/undated/photo-coverage-of-2000-world-championship)
-
-Check out the
+[<img class="archive-float-left" src="https://i.ormos.uk/6c/2c/6c2c5d77c9bfd6c332505bb6eb8b2e21760043d57dfbb2644b7f4e46c4e40934.jpg" width="100" height="75" alt="">](/en/articles/feature/undated/photo-coverage-of-2000-world-championship) Check out the
 
 [Sideboard Event Photo Gallery](/en/articles/feature/undated/photo-coverage-of-2000-world-championship)
 
@@ -57,12 +55,16 @@ Check out the
 
 Cardlists and Strategies
 
-[![Jon Finkel](https://i.ormos.uk/ad/0a/ad0aef9c4b0c2820e0866349032cd83b839cc748af7367aff705ccc4c7a58ab7.jpg) Jon Finkel](/en/articles/feature/2008/08-19-world-champion-deck-2000-theme-decks#deck1)
+<div class="archive-image-links">
 
-[![Nicolas Labarre](https://i.ormos.uk/ad/0a/ad0aef9c4b0c2820e0866349032cd83b839cc748af7367aff705ccc4c7a58ab7.jpg) Nicolas Labarre](/en/articles/feature/2008/08-19-world-champion-deck-2000-theme-decks#deck2)
+[![Jon Finkel](https://i.ormos.uk/ad/0a/ad0aef9c4b0c2820e0866349032cd83b839cc748af7367aff705ccc4c7a58ab7.jpg)<br>Jon Finkel](/en/articles/feature/2008/08-19-world-champion-deck-2000-theme-decks#deck1)
 
-[![Janosch Kühn](https://i.ormos.uk/ad/0a/ad0aef9c4b0c2820e0866349032cd83b839cc748af7367aff705ccc4c7a58ab7.jpg) Janosch Kühn](/en/articles/feature/2008/08-19-world-champion-deck-2000-theme-decks#deck3)
+[![Nicolas Labarre](https://i.ormos.uk/ad/0a/ad0aef9c4b0c2820e0866349032cd83b839cc748af7367aff705ccc4c7a58ab7.jpg)<br>Nicolas Labarre](/en/articles/feature/2008/08-19-world-champion-deck-2000-theme-decks#deck2)
 
-[![Tom van de Logt](https://i.ormos.uk/ad/0a/ad0aef9c4b0c2820e0866349032cd83b839cc748af7367aff705ccc4c7a58ab7.jpg) Tom van de Logt](/en/articles/feature/2008/08-19-world-champion-deck-2000-theme-decks#deck4)
+[![Janosch Kühn](https://i.ormos.uk/ad/0a/ad0aef9c4b0c2820e0866349032cd83b839cc748af7367aff705ccc4c7a58ab7.jpg)<br>Janosch Kühn](/en/articles/feature/2008/08-19-world-champion-deck-2000-theme-decks#deck3)
+
+[![Tom van de Logt](https://i.ormos.uk/ad/0a/ad0aef9c4b0c2820e0866349032cd83b839cc748af7367aff705ccc4c7a58ab7.jpg)<br>Tom van de Logt](/en/articles/feature/2008/08-19-world-champion-deck-2000-theme-decks#deck4)
+
+</div>
 
 For complete coverage of the World Championships 2000, check out the [Sideboard Online Coverage](/en/articles/event-coverage/undated/2000-world-championship).

@@ -71,9 +71,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/3b/9a/3b9aeaef8b527b757f81235feaa79be1d6a3e3dfb7bad62f724215ef5cbb0474.png)
-
-Worldwake features 145 black-bordered cards, including randomly inserted premium versions of all cards in the set.
+<img class="archive-float-left" src="https://i.ormos.uk/3b/9a/3b9aeaef8b527b757f81235feaa79be1d6a3e3dfb7bad62f724215ef5cbb0474.png" width="45" height="29" alt=""> Worldwake features 145 black-bordered cards, including randomly inserted premium versions of all cards in the set.
 
 **Set Name:** *Worldwake*  
 **Block:** Set 2 of 3 of the *Zendikar* Block  
@@ -116,4 +114,8 @@ This land of primal mana was lethal before its Eldrazi prisoners escaped. Now co
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/bd/39/bd39bc57a32e6fb82e5f21c9d7be01ab44d6f4b7e460ef4b41cd51bd050e6b7c.png)FAQ](https://web.archive.org/web/20160718095412/http://archive.wizards.com/dci/downloads/EN_MTGWWKFAQ_20100114.rtf)
+
+</div>

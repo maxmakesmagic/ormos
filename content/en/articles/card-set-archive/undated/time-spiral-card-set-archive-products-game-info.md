@@ -77,7 +77,7 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/82/42/82426ffc14323337e971be2870a680c1c7581956b75734fff58b6de8f600a4b6.png)*Time Spiral* features 301 cards, plus 121 special "timeshifted" reprint cards from **Magic** past.
+<img class="archive-float-left" src="https://i.ormos.uk/82/42/82426ffc14323337e971be2870a680c1c7581956b75734fff58b6de8f600a4b6.png" width="45" height="28" alt="">*Time Spiral* features 301 cards, plus 121 special "timeshifted" reprint cards from **Magic** past.
 
 **Set Name:** *Time Spiral*  
 **Block:** Set 1 of 3 of the *Time Spiral* Block  
@@ -101,4 +101,8 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/ba/81/ba81caa04652bf822bb0f378364fcf3e7bbc87bb4b1bbe2ab80b5ce31fe9ab01.png)PRERELEASE PRIMER](/en/articles/feature/2006/09-18-time-spiral-prerelease-primer) [![](https://i.ormos.uk/ba/81/ba81caa04652bf822bb0f378364fcf3e7bbc87bb4b1bbe2ab80b5ce31fe9ab01.png)FAQ](https://web.archive.org/web/20160709213006/http://archive.wizards.com/dci/downloads/MTGTSP%20FAQ%20083006.doc)
+
+</div>

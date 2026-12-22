@@ -47,7 +47,7 @@ render_recovery:
 ---
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/1b/19/1b19c8ec0f6c2c369888fb0f84f9a28ad6d77e582351da479812a6b267eb2cb1.png)*Legends* features fifteen premium foil cards (including seven with new art), a collector’s guide, and a special-edition life counter. Each card is black-bordered, tournament-legal, and printed using a foil process unique to the *From the Vault* series.
+<img class="archive-float-left" src="https://i.ormos.uk/1b/19/1b19c8ec0f6c2c369888fb0f84f9a28ad6d77e582351da479812a6b267eb2cb1.png" width="49" height="28" alt="">*Legends* features fifteen premium foil cards (including seven with new art), a collector’s guide, and a special-edition life counter. Each card is black-bordered, tournament-legal, and printed using a foil process unique to the *From the Vault* series.
 
 **Set Name:** *From the Vault: Legends*  
 **Number of Cards:** 15

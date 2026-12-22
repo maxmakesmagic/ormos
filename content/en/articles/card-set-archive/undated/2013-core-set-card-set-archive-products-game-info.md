@@ -89,9 +89,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 ## PRODUCT INFORMATION
 
-![](https://i.ormos.uk/e8/85/e8853a91c9907829da8f9512b8d49f546db0834c38dae29063e454707a6a8089.png)
-
-The **Magic** *2013 Core Set* features 249 black-bordered cards, including randomly inserted premium versions of all cards in the set.
+<img class="archive-float-left" src="https://i.ormos.uk/e8/85/e8853a91c9907829da8f9512b8d49f546db0834c38dae29063e454707a6a8089.png" width="72" height="28" alt=""> The **Magic** *2013 Core Set* features 249 black-bordered cards, including randomly inserted premium versions of all cards in the set.
 
 **Set Name:** *2013 Core Set*  
 **Number of Cards:** 249
@@ -173,4 +171,8 @@ Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers see
 
 ## MECHANICS
 
+<div class="archive-section-links">
+
 [![](https://i.ormos.uk/83/91/8391b3fe918adc11f7f511729b14a5dbdfd5c9b71117f57bac6f2f9662004b26.png)MAGIC 2013 PRERELEASE PRIMER](/en/articles/feature/2012/07-02-magic-2013-prerelease-primer) [![](https://i.ormos.uk/e3/3f/e33f0973c7bcf436298b63d51d8f4d49a9b4046feefad524d05062f8c1fdcd6d.png)MAGIC 2013 FAQ](/en/articles/feature/2012/07-02-frequently-asked-questions)
+
+</div>

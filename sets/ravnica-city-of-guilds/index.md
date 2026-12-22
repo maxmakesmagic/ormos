@@ -34,9 +34,7 @@ Check out the [Ravnica Minisite](/sets/ravnica-city-of-guilds/minisite) for info
 
 ## Game Features
 
-[![Ravnica: City of Guilds novel](https://i.ormos.uk/e3/3d/e33d3b4713b54b0be9a04ec5e406e86f7c9d8c73aa8639c775843fe0005401bb.jpg)](/sets/ravnica-city-of-guilds/book)
-
-**Ravnica Cycle, Book I**\
+[<img class="archive-float-left" src="https://i.ormos.uk/e3/3d/e33d3b4713b54b0be9a04ec5e406e86f7c9d8c73aa8639c775843fe0005401bb.jpg" width="82" height="134" alt="Ravnica: City of Guilds novel">](/sets/ravnica-city-of-guilds/book) **Ravnica Cycle, Book I**\
 *by Cory J. Herndon*
 
 Lieutenant Agrus Kos enjoys his work. A top-notch officer of the city guard, he's been on the force over fifty years. He works alone. And the League of Wojek never had problems with him or his work. Until now.
