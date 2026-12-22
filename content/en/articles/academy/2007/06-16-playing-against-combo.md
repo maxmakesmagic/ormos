@@ -7,6 +7,8 @@ title: Playing Against Combo
 published: '2007-06-16'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705471
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

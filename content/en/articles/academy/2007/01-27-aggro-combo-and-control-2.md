@@ -7,6 +7,8 @@ title: Aggro, Combo, and Control
 published: '2007-01-27'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705131
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

@@ -7,6 +7,8 @@ title: 'Tactical Protocol: Introduction to Information & Resources'
 published: '2007-04-21'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705356
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

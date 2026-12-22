@@ -7,6 +7,8 @@ title: Playing the Game
 published: '2007-06-30'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705491
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

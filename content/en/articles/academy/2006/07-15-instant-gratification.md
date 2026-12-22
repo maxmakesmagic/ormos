@@ -7,6 +7,8 @@ title: Instant Gratification
 published: '2006-07-15'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/704836
 authors:
 - slug: tedknutson
   name: Ted Knutson

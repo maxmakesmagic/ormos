@@ -7,6 +7,8 @@ title: Your First Aggro Deck
 published: '2007-03-24'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705301
 authors:
 - slug: billymoreno
   name: Billy Moreno

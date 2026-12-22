@@ -7,6 +7,8 @@ title: The Dynamics of a Turn
 published: '2006-11-04'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705426
 authors:
 - slug: tedknutson
   name: Ted Knutson

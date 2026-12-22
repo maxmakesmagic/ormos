@@ -7,6 +7,8 @@ title: Your First Control Deck
 published: '2007-03-17'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705256
 authors:
 - slug: benrubin
   name: Ben Rubin

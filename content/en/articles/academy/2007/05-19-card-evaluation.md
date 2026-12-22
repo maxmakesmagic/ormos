@@ -7,6 +7,8 @@ title: Card Evaluation
 published: '2007-05-19'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705401
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

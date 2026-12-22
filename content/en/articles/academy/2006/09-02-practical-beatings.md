@@ -7,6 +7,8 @@ title: Practical Beatings
 published: '2006-09-02'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705601
 authors:
 - slug: tedknutson
   name: Ted Knutson

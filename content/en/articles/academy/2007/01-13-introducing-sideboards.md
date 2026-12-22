@@ -7,6 +7,8 @@ title: Introducing Sideboards
 published: '2007-01-13'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705091
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

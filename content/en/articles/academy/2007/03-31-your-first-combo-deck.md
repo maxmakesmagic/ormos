@@ -7,6 +7,8 @@ title: Your First Combo Deck
 published: '2007-03-31'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705311
 authors:
 - slug: shuheinakamura
   name: Shuhei Nakamura

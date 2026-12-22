@@ -7,6 +7,8 @@ title: Getting Better at Sealed
 published: '2006-12-09'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/704971
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

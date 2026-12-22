@@ -7,6 +7,8 @@ title: Magic Jargon
 published: '2006-09-09'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705626
 authors:
 - slug: tedknutson
   name: Ted Knutson

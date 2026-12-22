@@ -7,6 +7,8 @@ title: In-Game Protocol
 published: '2007-02-10'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705171
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

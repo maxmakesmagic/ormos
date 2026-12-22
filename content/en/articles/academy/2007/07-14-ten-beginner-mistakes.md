@@ -7,6 +7,8 @@ title: Ten Beginner Mistakes
 published: '2007-07-14'
 column_slug: academy
 column: "Magic Academy"
+source_aliases:
+- https://magic.wizards.com/en/node/705511
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

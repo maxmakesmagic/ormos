@@ -7,6 +7,8 @@ title: Introduction to Bluffing
 published: '2007-05-12'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705391
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

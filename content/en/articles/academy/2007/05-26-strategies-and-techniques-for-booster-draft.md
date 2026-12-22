@@ -7,6 +7,8 @@ title: Strategies and Techniques for Booster Draft
 published: '2007-05-26'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705411
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

@@ -7,6 +7,8 @@ title: Seven Steps to a Better Mana Base
 published: '2007-03-03'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705216
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

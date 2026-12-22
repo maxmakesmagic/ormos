@@ -7,6 +7,8 @@ title: Metagame Workshop
 published: '2007-06-23'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705481
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

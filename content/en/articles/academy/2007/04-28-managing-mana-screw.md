@@ -7,6 +7,8 @@ title: Managing Mana Screw
 published: '2007-04-28'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705366
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

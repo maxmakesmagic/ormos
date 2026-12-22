@@ -7,6 +7,8 @@ title: Introduction to Combat
 published: '2007-07-21'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705521
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

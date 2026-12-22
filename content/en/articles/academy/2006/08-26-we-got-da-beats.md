@@ -7,6 +7,9 @@ title: We Got Da Beats
 published: '2006-08-26'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://web.archive.org/web/20060902000000/https://magic.wizards.com/en/node/594781
+- https://web.archive.org/web/20060926000000/https://magic.wizards.com/en/node/594781
 authors:
 - slug: tedknutson
   name: Ted Knutson
