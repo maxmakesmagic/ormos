@@ -7,6 +7,8 @@ title: Building Your First Deck
 published: '2006-10-28'
 column_slug: academy
 column: "Magic Academy"
+source_aliases:
+- https://magic.wizards.com/en/node/705271
 authors:
 - slug: tedknutson
   name: Ted Knutson

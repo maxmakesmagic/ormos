@@ -7,6 +7,8 @@ title: Sealed Deck Walkthrough
 published: '2006-12-16'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/704991
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

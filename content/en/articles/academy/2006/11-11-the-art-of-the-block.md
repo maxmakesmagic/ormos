@@ -7,6 +7,8 @@ title: The Art of the Block
 published: '2006-11-11'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705551
 authors:
 - slug: tedknutson
   name: Ted Knutson

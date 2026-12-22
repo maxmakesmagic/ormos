@@ -12,6 +12,7 @@ from shutil import copyfile, copyfileobj, copytree
 from tempfile import TemporaryDirectory
 
 from .card_links import CARD_PREVIEW_SCRIPT, CardLinks
+from .column_links import column_urls
 from .content import (
     ASSOCIATED_PAGES_SCRIPT,
     SAMPLE_HAND_SCRIPT,
@@ -151,7 +152,7 @@ class ArchiveBuilder:
         flash = FlashLibrary.read(data)
         podcasts = PodcastLibrary.read(data)
         collection = SetCollection.read(source)
-        pages = collection.urls | story_urls(content)
+        pages = collection.urls | story_urls(content) | column_urls(content, data)
         media_links = MediaLinks.read(data, page_urls=pages)
         card_links = CardLinks.read(data)
         sealed_decks = SealedDecks.read(data)

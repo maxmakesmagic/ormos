@@ -7,6 +7,8 @@ title: Your First Sealed Deck
 published: '2006-12-02'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/704951
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

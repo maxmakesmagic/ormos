@@ -7,6 +7,8 @@ title: Mulligan’s Island
 published: '2006-09-16'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/704866
 authors:
 - slug: tedknutson
   name: Ted Knutson

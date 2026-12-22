@@ -7,6 +7,8 @@ title: 'Tactical Protocol: Your Own Turn'
 published: '2007-04-07'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705326
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

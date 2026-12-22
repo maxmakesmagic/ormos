@@ -7,6 +7,8 @@ title: Wax On, Wax Off
 published: '2006-11-18'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705576
 authors:
 - slug: tedknutson
   name: Ted Knutson

@@ -7,6 +7,8 @@ title: Introduction to Inevitability
 published: '2007-05-05'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705381
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

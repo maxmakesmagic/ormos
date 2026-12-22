@@ -7,6 +7,8 @@ title: 'Tactical Protocol: Your Opponent''s Turn'
 published: '2007-04-14'
 column_slug: academy
 column: "Magic Academy"
+source_aliases:
+- https://magic.wizards.com/en/node/705341
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

@@ -7,6 +7,8 @@ title: Introduction to Card Advantage
 published: '2006-12-23'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705011
 authors:
 - slug: tedknutson
   name: Ted Knutson

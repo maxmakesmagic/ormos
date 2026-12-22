@@ -7,6 +7,8 @@ title: Playing Against Aggro
 published: '2007-06-09'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705461
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

@@ -7,6 +7,8 @@ title: Playing Against Control
 published: '2007-06-02'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705451
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham

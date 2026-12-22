@@ -7,6 +7,8 @@ title: 'Feeling a Draft: An Introduction to 40-Card Decks'
 published: '2006-10-07'
 column_slug: academy
 column: "Magic Academy"
+source_aliases:
+- https://magic.wizards.com/en/node/704936
 authors:
 - slug: tedknutson
   name: Ted Knutson

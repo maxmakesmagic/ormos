@@ -7,6 +7,8 @@ title: Introduction to Tempo
 published: '2006-09-30'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/704916
 authors:
 - slug: scottjohns
   name: Scott Johns

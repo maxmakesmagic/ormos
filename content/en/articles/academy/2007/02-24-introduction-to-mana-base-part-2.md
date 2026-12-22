@@ -7,6 +7,8 @@ title: Introduction to Mana Base, Part 2
 published: '2007-02-24'
 column_slug: academy
 column: Magic Academy
+source_aliases:
+- https://magic.wizards.com/en/node/705201
 authors:
 - slug: jeffcunningham
   name: Jeff Cunningham
