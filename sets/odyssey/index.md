@@ -1,6 +1,6 @@
 ---
 title: Odyssey
-year: 2001
+released: '2001-10-01'
 category: Expansion
 code: ODY
 archive: /en/articles/card-set-archive/undated/odyssey-card-set-archive-products-game-info

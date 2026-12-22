@@ -1,6 +1,6 @@
 ---
 title: Core Set 2019
-year: 2018
+released: '2018-07-13'
 category: Core set
 code: M19
 related:

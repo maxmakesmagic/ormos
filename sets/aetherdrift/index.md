@@ -1,6 +1,6 @@
 ---
 title: Aetherdrift
-year: 2025
+released: '2025-02-14'
 category: Expansion
 code: DFT
 source:

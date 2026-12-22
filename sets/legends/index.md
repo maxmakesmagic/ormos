@@ -1,6 +1,6 @@
 ---
 title: Legends
-year: 1994
+released: '1994-06-10'
 category: Expansion
 code: LEG
 archive: /en/articles/card-set-archive/undated/legends-card-set-archive-products-game-info

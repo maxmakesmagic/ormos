@@ -1,6 +1,6 @@
 ---
 title: Mirrodin Besieged
-year: 2011
+released: '2011-02-04'
 category: Expansion
 code: MBS
 archive: /en/articles/card-set-archive/undated/mirrodin-besieged-card-set-archive-products-game-info

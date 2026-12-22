@@ -1,6 +1,6 @@
 ---
 title: Morningtide
-year: 2008
+released: '2008-02-01'
 category: Expansion
 code: MOR
 archive: /en/articles/card-set-archive/undated/morningtide-card-set-archive-products-game-info

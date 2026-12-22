@@ -1,6 +1,6 @@
 ---
 title: Modern Event Deck 2014
-year: 2014
+released: '2014-05-30'
 category: Supplemental
 code: MD1
 archive: /en/articles/card-set-archive/undated/modern-event-deck-card-set-archive-products-game-info

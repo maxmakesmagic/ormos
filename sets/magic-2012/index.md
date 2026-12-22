@@ -1,6 +1,6 @@
 ---
 title: Magic 2012
-year: 2011
+released: '2011-07-15'
 category: Core set
 code: M12
 archive: /en/articles/card-set-archive/undated/2012-core-set-card-set-archive-products-game-info

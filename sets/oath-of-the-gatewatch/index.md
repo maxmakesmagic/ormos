@@ -1,6 +1,6 @@
 ---
 title: Oath of the Gatewatch
-year: 2016
+released: '2016-01-22'
 category: Expansion
 code: OGW
 archive: /en/articles/uncategorised/undated/oath-of-the-gatewatch-home

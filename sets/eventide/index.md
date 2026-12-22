@@ -1,6 +1,6 @@
 ---
 title: Eventide
-year: 2008
+released: '2008-07-25'
 category: Expansion
 code: EVE
 archive: /en/articles/card-set-archive/undated/eventide-card-set-archive-products-game-info

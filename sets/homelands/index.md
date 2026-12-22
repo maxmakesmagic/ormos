@@ -1,6 +1,6 @@
 ---
 title: Homelands
-year: 1995
+released: '1995-10-14'
 category: Expansion
 code: HML
 archive: /en/articles/card-set-archive/undated/homelands-card-set-archive-products-game-info

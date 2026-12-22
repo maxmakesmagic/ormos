@@ -1,7 +1,7 @@
 ---
 title: Battle Royale Box Set
 code: BRB
-year: 1999
+released: '1999-11-12'
 category: Supplemental
 label: Product page
 source:

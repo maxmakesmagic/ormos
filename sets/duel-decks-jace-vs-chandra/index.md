@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Jace vs. Chandra'
-year: 2008
+released: '2008-11-07'
 category: Supplemental
 code: DD2
 archive: /en/articles/uncategorised/undated/productpage-ancillaryevergreen-dueldecksjacevschandra

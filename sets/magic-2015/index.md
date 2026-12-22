@@ -1,6 +1,6 @@
 ---
 title: Magic 2015
-year: 2014
+released: '2014-07-18'
 category: Core set
 code: M15
 archive: /en/articles/card-set-archive/undated/magic-2015-core-set-card-set-archive-products-game-info

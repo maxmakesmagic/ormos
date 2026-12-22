@@ -1,6 +1,6 @@
 ---
 title: Bloomburrow
-year: 2024
+released: '2024-08-02'
 category: Expansion
 code: BLB
 related:

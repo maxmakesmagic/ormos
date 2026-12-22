@@ -1,6 +1,6 @@
 ---
 title: Fourth Edition
-year: 1995
+released: '1995-04'
 category: Core set
 code: 4ED
 archive: /en/articles/card-set-archive/undated/fourth-edition-card-set-archive-products-game-info

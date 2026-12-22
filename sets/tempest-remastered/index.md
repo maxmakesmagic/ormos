@@ -1,6 +1,6 @@
 ---
 title: Tempest Remastered
-year: 2015
+released: '2015-05-06'
 category: Supplemental
 code: TPR
 related:

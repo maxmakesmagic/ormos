@@ -1,6 +1,6 @@
 ---
 title: Antiquities
-year: 1994
+released: '1994-03-04'
 category: Expansion
 code: ATQ
 archive: /en/articles/card-set-archive/undated/fourth-edition-card-set-archive-products-game-info-2

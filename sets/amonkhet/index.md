@@ -1,6 +1,6 @@
 ---
 title: Amonkhet
-year: 2017
+released: '2017-04-28'
 category: Expansion
 code: AKH
 related:

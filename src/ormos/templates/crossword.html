@@ -1,0 +1,45 @@
+<section class="crossword" aria-label="Crossword"{% if solution %} data-solution="{{ solution }}"{% endif %}>
+<div class="crossword-board" data-pagefind-ignore>
+<div class="crossword-prompt" hidden>
+<button type="button" aria-label="Previous clue">←</button>
+<div id="crossword-clue" aria-live="polite" aria-atomic="true"></div>
+<button type="button" aria-label="Next clue">→</button>
+</div>
+<div class="crossword-grid" role="group" aria-label="Crossword grid" aria-describedby="crossword-clue">
+{% for row in grid -%}
+<div>
+{% for square in row -%}
+{% if square -%}
+<span data-across="{{ square.across }}" data-down="{{ square.down }}">{% if square.number %}<small>{{ square.number }}</small>{% endif %}</span>
+{% else -%}
+<span class="block"></span>
+{% endif -%}
+{% endfor -%}
+</div>
+{% endfor -%}
+</div>
+<div class="crossword-progress" hidden>
+<span></span>
+{% if solution %}<button type="button" class="crossword-check" hidden>Check answers</button>{% endif %}
+<button type="button" class="crossword-clear">Clear grid</button>
+</div>
+<div role="status"></div>
+{% if reward %}{{ reward }}{% endif %}
+</div>
+<div class="crossword-clues">
+<div class="crossword-directions" role="group" aria-label="Direction" data-pagefind-ignore hidden>
+<button type="button" data-mode="across">Across</button>
+<button type="button" data-mode="down">Down</button>
+</div>
+{% for direction, clues in [("Across", across), ("Down", down)] %}
+<div data-direction="{{ direction | lower }}">
+<h3>{{ direction }}</h3>
+<ol>
+{% for number, text in clues -%}
+<li value="{{ number }}"><span>{{ number }}</span> <span>{{ text }}</span></li>
+{% endfor -%}
+</ol>
+</div>
+{% endfor %}
+</div>
+</section>

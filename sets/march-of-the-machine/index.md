@@ -1,6 +1,6 @@
 ---
 title: March of the Machine
-year: 2023
+released: '2023-04-21'
 category: Expansion
 code: MOM
 related:

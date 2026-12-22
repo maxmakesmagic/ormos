@@ -1,6 +1,6 @@
 ---
 title: Alliances
-year: 1996
+released: '1996-06-10'
 category: Expansion
 code: ALL
 archive: /en/articles/card-set-archive/undated/alliances-card-set-archive-products-game-info

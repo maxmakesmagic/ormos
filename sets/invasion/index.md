@@ -1,6 +1,6 @@
 ---
 title: Invasion
-year: 2000
+released: '2000-10-02'
 category: Expansion
 code: INV
 archive: /en/articles/card-set-archive/undated/invasion-card-set-archive-products-game-info

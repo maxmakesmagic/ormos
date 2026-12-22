@@ -1,6 +1,6 @@
 ---
 title: Coldsnap
-year: 2006
+released: '2006-07-21'
 category: Expansion
 code: CSP
 archive: /en/articles/card-set-archive/undated/coldsnap-card-set-archive-products-game-info

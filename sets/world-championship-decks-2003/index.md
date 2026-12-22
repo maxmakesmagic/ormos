@@ -1,6 +1,6 @@
 ---
 title: World Championship Decks 2003
-year: 2003
+released: '2003-10-27'
 category: Supplemental
 code: WC03
 source:

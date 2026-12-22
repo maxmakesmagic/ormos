@@ -1,6 +1,6 @@
 ---
 title: Innistrad Remastered
-year: 2025
+released: '2025-01-24'
 category: Supplemental
 code: INR
 source:

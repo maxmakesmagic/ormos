@@ -1,6 +1,6 @@
 ---
 title: Tempest
-year: 1997
+released: '1997-10-14'
 category: Expansion
 code: TMP
 archive: /en/articles/card-set-archive/undated/tempest-card-set-archive-products-game-info

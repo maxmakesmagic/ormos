@@ -1,6 +1,6 @@
 ---
 title: Foundations
-year: 2024
+released: '2024-11-15'
 category: Core set
 code: FDN
 related:

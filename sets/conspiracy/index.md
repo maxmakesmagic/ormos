@@ -1,6 +1,6 @@
 ---
 title: Conspiracy
-year: 2014
+released: '2014-06-06'
 category: Supplemental
 code: CNS
 archive: /en/articles/card-set-archive/undated/conspiracy-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: Magic 2013
-year: 2012
+released: '2012-07-13'
 category: Core set
 code: M13
 archive: /en/articles/card-set-archive/undated/2013-core-set-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: Dominaria United
-year: 2022
+released: '2022-09-09'
 category: Expansion
 code: DMU
 related:

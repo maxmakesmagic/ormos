@@ -41,7 +41,7 @@ sources:
 <div id="chest-page">
 <p id="chest-nav"><a href="/en/articles/treasure-chests/2019/01-17-card-list">← Earlier</a> · <a href="/en/articles/treasure-chests#year-2019">All 2019 lists</a> · <a href="/en/articles/treasure-chests/2019/06-04-card-list">Later →</a></p>
 <p id="chest-meta">Earliest capture here: May 20, 2019</p>
-<p><strong>Archive note:</strong> The change list uses “Relative Drop Rate” for changes since the previous update.</p>
+<div class="archive-note">The change list uses “Relative Drop Rate” for changes since the previous update.</div>
 <details id="capture-details"><summary>Sources and checksums (2)</summary><ul><li>2019-05-20 01:01:00 UTC · <a href="https://magic.wizards.com/en/MTGO/articles/archive/magic-online/treasure-chest-card-list-info">Original URL</a> · Common Crawl: crawl-data/CC-MAIN-2019-22/segments/1558232255251.1/warc/CC-MAIN-20190520001706-20190520023706-00110.warc.gz, offset 561894879, length 105138<br>SHA-256: <code>ecc11629f12be41c9163deaf4546e64fdf671e650aaaf82d75f2c8910bd5f332</code></li><li>2019-05-27 07:22:39 UTC · <a href="https://magic.wizards.com/en/MTGO/articles/archive/magic-online/treasure-chest-card-list-info">Original URL</a> · Common Crawl: crawl-data/CC-MAIN-2019-22/segments/1558232262029.97/warc/CC-MAIN-20190527065651-20190527091651-00110.warc.gz, offset 538087363, length 105394<br>SHA-256: <code>b11cf198cb8cc139e92ddf072efbffebc792fc5e0ead60d7e52cc88b0b35f2e6</code></li></ul></details>
 <div id="transcript">
 <p id="chest-sections"><a href="#b2">Treasure Chest Contents</a> · <a href="#b9">Variable Play Points</a> · <a href="#b12">Treasure Chest Curated Card List</a> · <a href="#b23">Curated Card List</a> · <a href="#b25">Curated Change List</a> · <a href="#b28">Treasure Chest Avatars</a></p>

@@ -1,6 +1,6 @@
 ---
 title: Mirage
-year: 1996
+released: '1996-10-08'
 category: Expansion
 code: MIR
 archive: /en/articles/card-set-archive/undated/mirage-card-set-archive-products-game-info

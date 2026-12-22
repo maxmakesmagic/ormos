@@ -1,6 +1,6 @@
 ---
 title: Tenth Edition
-year: 2007
+released: '2007-07-13'
 category: Core set
 code: 10E
 archive: /en/articles/card-set-archive/undated/core-set-tenth-edition-card-set-archive-products-game-info

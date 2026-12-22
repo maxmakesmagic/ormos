@@ -1,6 +1,6 @@
 ---
 title: Chronicles / Renaissance
-year: 1995
+released: '1995-07'
 category: Supplemental
 code: CHR
 archive: /en/articles/card-set-archive/undated/chronicles-card-set-archive-products-game-info

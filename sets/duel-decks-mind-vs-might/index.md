@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Mind vs. Might'
-year: 2017
+released: '2017-03-31'
 category: Supplemental
 code: DDS
 related:

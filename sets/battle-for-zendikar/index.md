@@ -1,6 +1,6 @@
 ---
 title: Battle for Zendikar
-year: 2015
+released: '2015-10-02'
 category: Expansion
 code: BFZ
 archive: /en/articles/uncategorised/undated/battle-for-zendikar-home

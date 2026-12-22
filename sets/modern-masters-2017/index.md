@@ -1,6 +1,6 @@
 ---
 title: Modern Masters 2017
-year: 2017
+released: '2017-03-17'
 category: Supplemental
 code: MM3
 source:

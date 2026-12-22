@@ -1,6 +1,6 @@
 ---
 title: Teenage Mutant Ninja Turtles
-year: 2026
+released: '2026-03-06'
 category: Expansion
 code: TMT
 source:

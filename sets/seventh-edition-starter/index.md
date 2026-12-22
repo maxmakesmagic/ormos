@@ -1,6 +1,6 @@
 ---
 title: Seventh Edition Starter
-year: 2001
+released: '2001-04-11'
 category: Supplemental
 source:
   captured_at: '2006-02-24T04:08:27+00:00'

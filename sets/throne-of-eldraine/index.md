@@ -1,6 +1,6 @@
 ---
 title: Throne of Eldraine
-year: 2019
+released: '2019-10-04'
 category: Expansion
 code: ELD
 related:

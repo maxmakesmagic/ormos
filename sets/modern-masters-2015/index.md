@@ -1,6 +1,6 @@
 ---
 title: Modern Masters 2015
-year: 2015
+released: '2015-05-22'
 category: Supplemental
 code: MM2
 archive: /en/articles/card-set-archive/undated/modern-masters-2015-edition-card-set-archive-products-game-info

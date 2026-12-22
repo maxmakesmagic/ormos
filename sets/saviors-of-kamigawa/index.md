@@ -1,6 +1,6 @@
 ---
 title: Saviors of Kamigawa
-year: 2005
+released: '2005-06-03'
 category: Expansion
 code: SOK
 archive: /en/articles/card-set-archive/undated/saviors-of-kamigawa-card-set-archive-products-game-info

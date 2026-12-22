@@ -1,6 +1,6 @@
 ---
 title: 'Signature Spellbook: Gideon'
-year: 2019
+released: '2019-06-28'
 category: Supplemental
 code: SS2
 source:

@@ -1,6 +1,6 @@
 ---
 title: Dominaria Remastered
-year: 2023
+released: '2023-01-13'
 category: Supplemental
 code: DMR
 related:

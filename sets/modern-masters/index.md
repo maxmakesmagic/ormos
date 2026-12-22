@@ -1,6 +1,6 @@
 ---
 title: Modern Masters
-year: 2013
+released: '2013-06-07'
 category: Supplemental
 code: MMA
 archive: /en/articles/card-set-archive/undated/modern-masters-card-set-archive-products-game-info

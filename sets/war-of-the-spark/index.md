@@ -1,6 +1,6 @@
 ---
 title: War of the Spark
-year: 2019
+released: '2019-05-03'
 category: Expansion
 code: WAR
 related:

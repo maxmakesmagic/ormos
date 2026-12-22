@@ -1,6 +1,6 @@
 ---
 title: 'Tarkir: Dragonstorm'
-year: 2025
+released: '2025-04-11'
 category: Expansion
 code: TDM
 source:

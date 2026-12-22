@@ -1,6 +1,6 @@
 ---
 title: The Dark
-year: 1994
+released: '1994-08-08'
 category: Expansion
 code: DRK
 archive: /en/articles/card-set-archive/undated/the-dark-card-set-archive-products-game-info

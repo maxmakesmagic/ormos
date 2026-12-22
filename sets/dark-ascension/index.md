@@ -1,6 +1,6 @@
 ---
 title: Dark Ascension
-year: 2012
+released: '2012-02-03'
 category: Expansion
 code: DKA
 archive: /en/articles/card-set-archive/undated/dark-ascension-card-set-archive-products-game-info

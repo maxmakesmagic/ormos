@@ -1,6 +1,6 @@
 ---
 title: Jumpstart 2022
-year: 2022
+released: '2022-12-02'
 category: Supplemental
 code: J22
 related:

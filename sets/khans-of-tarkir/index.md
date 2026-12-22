@@ -1,6 +1,6 @@
 ---
 title: Khans of Tarkir
-year: 2014
+released: '2014-09-26'
 category: Expansion
 code: KTK
 archive: /en/articles/card-set-archive/undated/khans-of-tarkir-card-set-archive-products-game-info

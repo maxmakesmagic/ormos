@@ -1,6 +1,6 @@
 ---
 title: Alpha, Beta and Unlimited
-year: 1993
+released: '1993-08-05'
 category: Core set
 code: LEA / LEB / 2ED
 archive: /en/articles/card-set-archive/undated/alpha-beta-and-unlimited-card-set-archive-products-game-info

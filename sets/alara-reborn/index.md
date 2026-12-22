@@ -1,6 +1,6 @@
 ---
 title: Alara Reborn
-year: 2009
+released: '2009-04-30'
 category: Expansion
 code: ARB
 archive: /en/articles/card-set-archive/undated/alara-reborn-card-set-archive-products-game-info

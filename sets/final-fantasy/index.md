@@ -1,6 +1,6 @@
 ---
 title: Final Fantasy
-year: 2025
+released: '2025-06-13'
 category: Expansion
 code: FIN
 source:

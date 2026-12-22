@@ -1,6 +1,6 @@
 ---
 title: Commander 2011
-year: 2011
+released: '2011-06-17'
 category: Supplemental
 code: CMD
 archive: /en/articles/card-set-archive/undated/mtg-commander-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: Planechase
-year: 2009
+released: '2009-09-04'
 category: Supplemental
 code: HOP
 archive: /en/articles/card-set-archive/undated/planechase-2009-edition-card-set-archive-products-game-info

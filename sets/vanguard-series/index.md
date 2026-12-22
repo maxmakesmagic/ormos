@@ -1,6 +1,6 @@
 ---
 title: Vanguard Series
-year: 1997
+released: '1997-07-18'
 category: Supplemental
 code: PVAN
 search_article: /en/articles/feature/2008/08-14-vanguard

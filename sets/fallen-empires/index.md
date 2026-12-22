@@ -1,6 +1,6 @@
 ---
 title: Fallen Empires
-year: 1994
+released: '1994-11-15'
 category: Expansion
 code: FEM
 archive: /en/articles/card-set-archive/undated/fallen-empires-card-set-archive-products-game-info

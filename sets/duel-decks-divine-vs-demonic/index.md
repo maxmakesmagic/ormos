@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Divine vs. Demonic'
-year: 2009
+released: '2009-04-10'
 category: Supplemental
 code: DDC
 archive: /en/articles/card-set-archive/undated/duel-decks-divine-vs-demonic-card-set-archive-products-game-info

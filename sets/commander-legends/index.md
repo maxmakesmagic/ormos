@@ -1,6 +1,6 @@
 ---
 title: Commander Legends
-year: 2020
+released: '2020-11-20'
 category: Supplemental
 code: CMR
 related:

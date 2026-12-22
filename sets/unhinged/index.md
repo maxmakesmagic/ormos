@@ -1,6 +1,6 @@
 ---
 title: Unhinged
-year: 2004
+released: '2004-11-19'
 category: Supplemental
 code: UNH
 archive: /en/articles/card-set-archive/undated/unhinged-card-set-archive-products-game-info

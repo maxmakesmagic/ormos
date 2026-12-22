@@ -1,6 +1,6 @@
 ---
 title: 'Strixhaven: School of Mages'
-year: 2021
+released: '2021-04-23'
 category: Expansion
 code: STX
 related:

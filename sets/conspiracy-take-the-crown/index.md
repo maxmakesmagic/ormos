@@ -1,6 +1,6 @@
 ---
 title: 'Conspiracy: Take the Crown'
-year: 2016
+released: '2016-08-26'
 category: Supplemental
 code: CN2
 related:

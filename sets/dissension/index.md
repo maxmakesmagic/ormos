@@ -1,6 +1,6 @@
 ---
 title: Dissension
-year: 2006
+released: '2006-05-05'
 category: Expansion
 code: DIS
 archive: /en/articles/card-set-archive/undated/dissension-card-set-archive-products-game-info

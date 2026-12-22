@@ -1,6 +1,6 @@
 ---
 title: Deckmasters
-year: 2001
+released: '2001-09-17'
 category: Supplemental
 code: DKM
 source:

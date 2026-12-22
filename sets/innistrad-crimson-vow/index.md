@@ -1,6 +1,6 @@
 ---
 title: 'Innistrad: Crimson Vow'
-year: 2021
+released: '2021-11-19'
 category: Expansion
 code: VOW
 related:

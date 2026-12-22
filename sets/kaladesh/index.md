@@ -1,6 +1,6 @@
 ---
 title: Kaladesh
-year: 2016
+released: '2016-09-30'
 category: Expansion
 code: KLD
 related:

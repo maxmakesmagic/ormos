@@ -1,6 +1,6 @@
 ---
 title: Marvel Super Heroes
-year: 2026
+released: '2026-06-26'
 category: Expansion
 code: MSH
 source:

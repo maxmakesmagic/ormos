@@ -9,7 +9,25 @@ source:
 ---
 *Mark L. Gottlieb*
 
-[![Printable crossword grid](https://i.ormos.uk/96/8a/968ae424779ec54bb690970b8231655e3c3e5734b826236337af187f77be64ce.jpg)](https://i.ormos.uk/96/8a/968ae424779ec54bb690970b8231655e3c3e5734b826236337af187f77be64ce.jpg)
+<!-- The fan solution in post 11980697 of Wizards thread 821759 (capture 582823)
+uses EBONIC for 46 Down. ETONIC matches both the clue and 50 Across, CETA. -->
+<section class="crossword">
+
+    ARMS##ELEA#LOGO
+    ROOK#AMONG#ORIM
+    CARA#MISER#SCRY
+    #RIFTELEMENTAL#
+    ###FAR##YEAH###
+    TEK#ZINC#SCOOTS
+    ELAL#CAAN#HURRY
+    AKROMASMEMORIAL
+    MINGO#HERO#SOMA
+    ONSIDE#LODI#NPR
+    ###CETA##UNC###
+    #DAKMORSALVAGE#
+    MAIN#NECRA#BABE
+    ORNO#INAIR#AMOK
+    BUTT#CARD##LENG
 
 ## Across
 
@@ -166,6 +184,16 @@ source:
 **60.** \_\_\_ Mentality
 
 **63.** Heart monitor
+
+</section>
+
+<div class="archive-note">
+
+We reconstructed the answer key from [the original forum discussion](https://web.archive.org/web/20070420041402/http://boards1.wizards.com/showthread.php?t=821759#post11980697). The thread contains spoilers.
+
+</div>
+
+[Printable crossword grid](https://i.ormos.uk/96/8a/968ae424779ec54bb690970b8231655e3c3e5734b826236337af187f77be64ce.jpg)
 
 ---
 

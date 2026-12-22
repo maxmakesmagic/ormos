@@ -1,6 +1,6 @@
 ---
 title: Wilds of Eldraine
-year: 2023
+released: '2023-09-08'
 category: Expansion
 code: WOE
 related:

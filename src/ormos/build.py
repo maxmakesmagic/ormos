@@ -51,6 +51,8 @@ SITE_ASSETS = (
     "planeswalkers.css",
     "sets.js",
     "column-sort.js",
+    "crossword.css",
+    "crossword.js",
     "ormos-home-preview.png",
     "ormos-mark.svg",
     "ormos-wordmark.svg",

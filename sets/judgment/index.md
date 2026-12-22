@@ -1,6 +1,6 @@
 ---
 title: Judgment
-year: 2002
+released: '2002-05-27'
 category: Expansion
 code: JUD
 archive: /en/articles/card-set-archive/undated/judgment-card-set-archive-products-game-info

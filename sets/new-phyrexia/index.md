@@ -1,6 +1,6 @@
 ---
 title: New Phyrexia
-year: 2011
+released: '2011-05-13'
 category: Expansion
 code: NPH
 archive: /en/articles/card-set-archive/undated/new-phyrexia-card-set-archive-products-game-info

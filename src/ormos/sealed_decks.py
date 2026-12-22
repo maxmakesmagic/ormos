@@ -77,7 +77,7 @@ def mark_unknown_decks(body: str, title: str, pool: dict | None) -> str:
     if pool is not None:
         count = _quantities(pool).total()
         message += f" The builder includes {count} of {_POOL_SIZE} cards."
-    note = f'<p class="sealed-deck-note" data-pagefind-ignore>{message}</p>\n'
+    note = f'<div class="archive-note">{message}</div>\n'
     for position in reversed(positions):
         start = max(0, body.rfind("<p>", 0, position))
         body = body[:start] + note + body[start:]

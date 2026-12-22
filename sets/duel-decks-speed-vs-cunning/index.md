@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Speed vs. Cunning'
-year: 2014
+released: '2014-09-05'
 category: Supplemental
 code: DDN
 archive: /en/articles/card-set-archive/undated/duel-decks-speed-vs-cunning-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: Murders at Karlov Manor
-year: 2024
+released: '2024-02-09'
 category: Expansion
 code: MKM
 related:

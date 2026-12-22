@@ -1,6 +1,6 @@
 ---
 title: Dragon's Maze
-year: 2013
+released: '2013-05-03'
 category: Expansion
 code: DGM
 related:

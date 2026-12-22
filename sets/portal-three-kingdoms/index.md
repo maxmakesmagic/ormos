@@ -1,6 +1,6 @@
 ---
 title: Portal Three Kingdoms
-year: 1999
+released: '1999-05-01'
 category: Supplemental
 code: PTK
 archive: /en/articles/card-set-archive/undated/portal-three-kingdoms-card-set-archive-products-game-info

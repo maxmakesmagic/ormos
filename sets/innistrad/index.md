@@ -1,6 +1,6 @@
 ---
 title: Innistrad
-year: 2011
+released: '2011-09-30'
 category: Expansion
 code: ISD
 archive: /en/articles/card-set-archive/undated/innistrad-card-set-archive-products-game-info

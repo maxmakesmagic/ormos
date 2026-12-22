@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Zendikar vs. Eldrazi'
-year: 2015
+released: '2015-08-28'
 category: Supplemental
 code: DDP
 archive: /en/articles/card-set-archive/undated/duel-decks-zendikar-vs-eldrazi-card-set-archive-products-game-info

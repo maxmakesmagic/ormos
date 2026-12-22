@@ -1,6 +1,6 @@
 ---
 title: Commander 2014
-year: 2014
+released: '2014-11-07'
 category: Supplemental
 code: C14
 archive: /en/articles/card-set-archive/undated/commander-2014-card-set-archive-products-game-info

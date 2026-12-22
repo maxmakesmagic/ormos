@@ -1,6 +1,6 @@
 ---
 title: Unglued
-year: 1998
+released: '1998-08-11'
 category: Supplemental
 code: UGL
 archive: /en/articles/card-set-archive/undated/unglued-card-set-archive-products-game-info

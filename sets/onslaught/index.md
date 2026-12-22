@@ -1,6 +1,6 @@
 ---
 title: Onslaught
-year: 2002
+released: '2002-10-07'
 category: Expansion
 code: ONS
 archive: /en/articles/card-set-archive/undated/onslaught-card-set-archive-products-game-info

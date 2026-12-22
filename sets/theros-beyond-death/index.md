@@ -1,6 +1,6 @@
 ---
 title: Theros Beyond Death
-year: 2020
+released: '2020-01-24'
 category: Expansion
 code: THB
 related:

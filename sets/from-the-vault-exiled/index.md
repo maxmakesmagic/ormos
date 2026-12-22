@@ -1,6 +1,6 @@
 ---
 title: 'From the Vault: Exiled'
-year: 2009
+released: '2009-08-28'
 category: Supplemental
 code: V09
 archive: /en/articles/card-set-archive/undated/from-the-vault-exiled-card-set-archive-products-game-info

@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Elspeth vs. Tezzeret'
-year: 2010
+released: '2010-09-03'
 category: Supplemental
 code: DDF
 archive: /en/articles/card-set-archive/undated/duel-decks-elspeth-vs-tezzeret-card-set-archive-products-game-info

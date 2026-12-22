@@ -1,6 +1,6 @@
 ---
 title: Magic 2011
-year: 2010
+released: '2010-07-16'
 category: Core set
 code: M11
 archive: /en/articles/card-set-archive/undated/2011-core-set-card-set-archive-products-game-info

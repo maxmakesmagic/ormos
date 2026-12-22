@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Heroes vs. Monsters'
-year: 2013
+released: '2013-09-06'
 category: Supplemental
 code: DDL
 archive: /en/articles/card-set-archive/undated/duel-decks-heroes-vs-monsters-card-set-archive-products-game-info

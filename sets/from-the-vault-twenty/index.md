@@ -1,6 +1,6 @@
 ---
 title: 'From the Vault: Twenty'
-year: 2013
+released: '2013-08-23'
 category: Supplemental
 code: V13
 archive: /en/articles/card-set-archive/undated/from-the-vault-twenty-card-set-archive-products-game-info

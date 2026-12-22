@@ -1,6 +1,6 @@
 ---
 title: Commander 2019
-year: 2019
+released: '2019-08-23'
 category: Supplemental
 code: C19
 related:

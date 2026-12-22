@@ -1,6 +1,6 @@
 ---
 title: Reality Fracture
-year: 2026
+released: '2026-10-02'
 category: Expansion
 code: FRA
 source:

@@ -1,6 +1,6 @@
 ---
 title: 'Duel Decks: Sorin vs. Tibalt'
-year: 2013
+released: '2013-03-15'
 category: Supplemental
 code: DDK
 archive: /en/articles/card-set-archive/undated/duel-decks-sorin-vs-tibalt-card-set-archive-products-game-info

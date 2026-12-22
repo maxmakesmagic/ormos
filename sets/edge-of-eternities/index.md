@@ -1,6 +1,6 @@
 ---
 title: Edge of Eternities
-year: 2025
+released: '2025-08-01'
 category: Expansion
 code: EOE
 source:

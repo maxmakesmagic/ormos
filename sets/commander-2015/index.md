@@ -1,6 +1,6 @@
 ---
 title: Commander 2015
-year: 2015
+released: '2015-11-13'
 category: Supplemental
 code: C15
 archive: /en/articles/uncategorised/undated/commander-2015-home

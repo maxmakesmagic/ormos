@@ -1,6 +1,6 @@
 ---
 title: Pioneer Challenger Decks 2021
-year: 2021
+released: '2021-10-15'
 category: Supplemental
 code: Q06
 related:

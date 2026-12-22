@@ -27,7 +27,7 @@ archive_source:
 <div id="chest-page">
 <p id="chest-nav"><a href="/en/articles/treasure-chests#year-2016">All 2016 lists</a> · <a href="/en/articles/treasure-chests/2016/10-03-card-list">Later →</a></p>
 <p id="chest-meta">Earliest capture here: October 2, 2016</p>
-<p><strong>Archive note:</strong> This first list gives card names, colors, types and mana costs. Individual frequency ratios first appear in the October 3 copies.</p>
+<div class="archive-note">This first list gives card names, colors, types and mana costs. Individual frequency ratios first appear in the October 3 copies.</div>
 <details id="capture-details"><summary>Sources and checksums (1)</summary><ul><li>2016-10-02 18:11:27 UTC · <a href="http://magic.wizards.com/en/MTGO/articles/archive/magic-online/treasure-chest-curated-card-list-2016-09-29">Original URL</a> · Ormos capture 113157 · <a href="https://web.archive.org/web/20161002181127id_/http://magic.wizards.com:80/en/MTGO/articles/archive/magic-online/treasure-chest-curated-card-list-2016-09-29">Wayback</a><br>SHA-256: <code>217a49e1b202bc4e4b64e75714d3ed21ae08ad61efb4016be3e9cb6382e6e39a</code></li></ul></details>
 <div id="transcript">
 <p id="b0">Below is the curated card list for Magic Online Treasure Chests! Columns are sortable by clicking their header. Note that some cards can appear as either a Modern-set rare or mythic or as a curated card.</p>

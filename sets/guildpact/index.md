@@ -1,6 +1,6 @@
 ---
 title: Guildpact
-year: 2006
+released: '2006-02-03'
 category: Expansion
 code: GPT
 archive: /en/articles/card-set-archive/undated/guildpact-card-set-archive-products-game-info

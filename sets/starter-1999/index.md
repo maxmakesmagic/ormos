@@ -1,7 +1,7 @@
 ---
 title: Starter 1999
 code: S99
-year: 1999
+released: '1999-07-12'
 category: Supplemental
 label: Product page
 source:

@@ -1,6 +1,6 @@
 ---
 title: Double Masters 2022
-year: 2022
+released: '2022-07-08'
 category: Supplemental
 code: 2X2
 related:

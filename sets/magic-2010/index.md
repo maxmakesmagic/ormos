@@ -1,6 +1,6 @@
 ---
 title: Magic 2010
-year: 2009
+released: '2009-07-17'
 category: Core set
 code: M10
 archive: /en/articles/card-set-archive/undated/2010-core-set-card-set-archive-products-game-info

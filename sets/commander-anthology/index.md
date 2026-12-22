@@ -1,6 +1,6 @@
 ---
 title: Commander Anthology
-year: 2017
+released: '2017-06-09'
 category: Supplemental
 code: CMA
 related:

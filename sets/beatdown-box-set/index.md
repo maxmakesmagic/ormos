@@ -1,6 +1,6 @@
 ---
 title: Beatdown Box Set
-year: 2000
+released: '2000-10-30'
 category: Supplemental
 code: BTD
 source:

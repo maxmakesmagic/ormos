@@ -1,6 +1,6 @@
 ---
 title: Double Masters
-year: 2020
+released: '2020-08-07'
 category: Supplemental
 code: 2XM
 related:

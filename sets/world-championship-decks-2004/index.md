@@ -1,6 +1,6 @@
 ---
 title: World Championship Decks 2004
-year: 2004
+released: '2004-11-23'
 category: Supplemental
 code: WC04
 source:

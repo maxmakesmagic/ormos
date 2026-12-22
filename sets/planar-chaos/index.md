@@ -1,6 +1,6 @@
 ---
 title: Planar Chaos
-year: 2007
+released: '2007-02-02'
 category: Expansion
 code: PLC
 archive: /en/articles/card-set-archive/undated/planar-chaos-card-set-archive-products-game-info

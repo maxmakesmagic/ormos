@@ -1,6 +1,6 @@
 ---
 title: Ravnica Remastered
-year: 2024
+released: '2024-01-12'
 category: Supplemental
 code: RVR
 related:

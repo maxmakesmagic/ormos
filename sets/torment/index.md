@@ -1,6 +1,6 @@
 ---
 title: Torment
-year: 2002
+released: '2002-02-04'
 category: Expansion
 code: TOR
 archive: /en/articles/uncategorised/undated/torment

@@ -1,6 +1,6 @@
 ---
 title: Duel Decks Anthology
-year: 2014
+released: '2014-12-05'
 category: Supplemental
 archive: /en/articles/card-set-archive/undated/duel-decks-anthology-card-set-archive-products
 related:

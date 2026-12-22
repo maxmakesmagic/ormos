@@ -1,6 +1,6 @@
 ---
 title: Seventh Edition
-year: 2001
+released: '2001-04-11'
 category: Core set
 code: 7ED
 archive: /en/articles/card-set-archive/undated/core-set-seventh-edition-card-set-archive-products-game-info

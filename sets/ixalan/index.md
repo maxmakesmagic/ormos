@@ -1,6 +1,6 @@
 ---
 title: Ixalan
-year: 2017
+released: '2017-09-29'
 category: Expansion
 code: XLN
 related:

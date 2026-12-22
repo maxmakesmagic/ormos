@@ -1,6 +1,6 @@
 ---
 title: Adventures in the Forgotten Realms
-year: 2021
+released: '2021-07-23'
 category: Expansion
 code: AFR
 related:

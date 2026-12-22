@@ -143,11 +143,20 @@ h3 { font-size: 1.33rem; }
 .article-body :where(figure, img, video) { max-width: 100%; }
 .article-body img { height: auto; }
 .article-body img[src^="/assets/mana/"] { width: auto; height: .9em; vertical-align: -.08em; }
-.sealed-deck-note {
-  border-inline-start: .2rem solid var(--accent);
-  padding-inline-start: .8rem;
-  font: .95rem/1.5 var(--sans);
+.article-body .archive-note {
+  font: italic .95rem/1.5 var(--sans);
+  margin-block: 1.5rem;
+  padding: .9rem 1.15rem;
+  border: 1px solid var(--line);
+  border-inline-start: .22rem solid var(--accent);
+  background: #f2ede3;
 }
+.archive-note > strong:first-child {
+  color: var(--accent);
+  font-style: normal;
+}
+.archive-note > p:first-of-type { display: inline; }
+.archive-note > p { margin: .45rem 0 0; }
 .archive-banner {
   display: grid;
   grid-template: minmax(0, 1fr) / minmax(0, 1fr);

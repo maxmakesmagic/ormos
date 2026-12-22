@@ -1,7 +1,7 @@
 ---
 title: Starter 2000
 code: S00
-year: 2000
+released: '2000-04-24'
 category: Supplemental
 label: Product page
 source:

@@ -1,6 +1,6 @@
 ---
 title: Aether Revolt
-year: 2017
+released: '2017-01-20'
 category: Expansion
 code: AER
 related:

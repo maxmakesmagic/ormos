@@ -1,6 +1,6 @@
 ---
 title: Commander 2020
-year: 2020
+released: '2020-04-17'
 category: Supplemental
 code: C20
 related:

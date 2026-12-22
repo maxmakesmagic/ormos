@@ -76,7 +76,7 @@ def test_sealed_deck_article_links(tmp_path: Path) -> None:
     ArchiveBuilder(source, data, output, 1).build()
     archive = json.loads((data / "sealed-decks.json").read_bytes())
     pools = {pool["draftid"]: pool for pool in archive["pools"]}
-    notice = '<p class="sealed-deck-note" data-pagefind-ignore>The full deck contents are unknown.'
+    notice = '<div class="archive-note" role="note" data-pagefind-ignore><strong>Archivist:</strong> The full deck contents are unknown.'
     for article, count in [(missing, 1), (multiple, 2), (preview_only, 1)]:
         html = site_file(output, article).read_text(encoding="utf-8")
         assert html.count(notice) == count
@@ -91,7 +91,6 @@ def test_sealed_deck_article_links(tmp_path: Path) -> None:
         assert 'alt="Build Your Deck"' in html
         assert 'href="#"' not in html
         assert 'src="/assets/sealed-deck/open.js"' in html
-        assert "Ormos archive note" not in html
         builder = site_file(output, path).read_text(encoding="utf-8")
         assert (
             "cards recovered" not in builder and "contents are unknown" not in builder
@@ -108,7 +107,7 @@ def test_sealed_deck_article_links(tmp_path: Path) -> None:
             assert "Thassa, God of the Sea" in builder
             assert "Swan Song" not in builder
         else:
-            assert "sealed-deck-note" not in html
+            assert "archive-note" not in html
             assert len(order) == 84
             assert order == [i for pack in pool["packs"] for i in pack]
             assert 'id="examples"' not in builder
@@ -143,11 +142,7 @@ def test_unknown_pool_notes_in_coverage() -> None:
     html = mark_unknown_decks(intro + first + second, title, None)
     assert html.startswith(intro)
     assert html.count("The full deck contents are unknown.") == 2
-    assert (
-        html.index("sealed-deck-note")
-        < html.index(first)
-        < html.rindex("sealed-deck-note")
-    )
+    assert html.index("archive-note") < html.index(first) < html.rindex("archive-note")
     assert html.endswith(second)
 
 

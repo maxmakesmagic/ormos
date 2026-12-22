@@ -1,6 +1,6 @@
 ---
 title: Ravnica Allegiance
-year: 2019
+released: '2019-01-25'
 category: Expansion
 code: RNA
 related:

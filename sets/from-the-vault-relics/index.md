@@ -1,6 +1,6 @@
 ---
 title: 'From the Vault: Relics'
-year: 2010
+released: '2010-08-27'
 category: Supplemental
 code: V10
 archive: /en/articles/card-set-archive/undated/from-the-vault-relics-card-set-archive-products-game-info

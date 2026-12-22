@@ -1,6 +1,6 @@
 ---
 title: Arabian Nights
-year: 1993
+released: '1993-12-17'
 category: Expansion
 code: ARN
 archive: /en/articles/card-set-archive/undated/arabian-nights-card-set-archive-products-game-info

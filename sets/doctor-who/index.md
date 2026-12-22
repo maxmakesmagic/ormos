@@ -1,6 +1,6 @@
 ---
 title: Doctor Who
-year: 2023
+released: '2023-10-13'
 category: Supplemental
 code: WHO
 source:

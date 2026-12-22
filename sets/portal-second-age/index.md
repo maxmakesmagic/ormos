@@ -1,6 +1,6 @@
 ---
 title: Portal Second Age
-year: 1998
+released: '1998-06-24'
 category: Supplemental
 code: P02
 archive: /en/articles/card-set-archive/undated/portal-second-age-card-set-archive-products-game-info

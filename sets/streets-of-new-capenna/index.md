@@ -1,6 +1,6 @@
 ---
 title: Streets of New Capenna
-year: 2022
+released: '2022-04-29'
 category: Expansion
 code: SNC
 related:

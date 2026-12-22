@@ -1,6 +1,6 @@
 ---
 title: Theros
-year: 2013
+released: '2013-09-27'
 category: Expansion
 code: THS
 archive: /en/articles/card-set-archive/undated/theros-card-set-archive-products-game-info

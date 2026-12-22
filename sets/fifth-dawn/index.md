@@ -1,6 +1,6 @@
 ---
 title: Fifth Dawn
-year: 2004
+released: '2004-06-04'
 category: Expansion
 code: 5DN
 related:

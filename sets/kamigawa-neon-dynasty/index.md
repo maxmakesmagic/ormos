@@ -1,6 +1,6 @@
 ---
 title: 'Kamigawa: Neon Dynasty'
-year: 2022
+released: '2022-02-18'
 category: Expansion
 code: NEO
 related:

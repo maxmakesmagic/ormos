@@ -1,6 +1,6 @@
 ---
 title: 'Phyrexia: All Will Be One'
-year: 2023
+released: '2023-02-10'
 category: Expansion
 code: ONE
 related:

@@ -1,6 +1,6 @@
 ---
 title: Masters Edition
-year: 2007
+released: '2007-09-10'
 category: Supplemental
 code: ME1
 archive: /en/articles/card-set-archive/undated/masters-edition-card-set-archive-products-game-info

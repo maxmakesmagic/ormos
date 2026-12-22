@@ -1,6 +1,6 @@
 ---
 title: Unfinity
-year: 2022
+released: '2022-10-07'
 category: Supplemental
 code: UNF
 related:

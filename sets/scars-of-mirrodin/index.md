@@ -1,6 +1,6 @@
 ---
 title: Scars of Mirrodin
-year: 2010
+released: '2010-10-01'
 category: Expansion
 code: SOM
 archive: /en/articles/card-set-archive/undated/scars-of-mirrodin-card-set-archive-products-game-info

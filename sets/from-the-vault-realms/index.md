@@ -1,6 +1,6 @@
 ---
 title: 'From the Vault: Realms'
-year: 2012
+released: '2012-08-31'
 category: Supplemental
 code: V12
 archive: /en/articles/card-set-archive/undated/from-the-vault-realms-card-set-archive-products-game-info

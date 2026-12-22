@@ -1,6 +1,6 @@
 ---
 title: Legions
-year: 2003
+released: '2003-02-03'
 category: Expansion
 code: LGN
 archive: /en/articles/card-set-archive/undated/legions-card-set-archive-products-game-info

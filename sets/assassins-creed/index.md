@@ -1,6 +1,6 @@
 ---
 title: Assassin's Creed
-year: 2024
+released: '2024-07-05'
 category: Supplemental
 code: ACR
 related:

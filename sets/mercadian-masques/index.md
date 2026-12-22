@@ -1,6 +1,6 @@
 ---
 title: Mercadian Masques
-year: 1999
+released: '1999-10-04'
 category: Expansion
 code: MMQ
 archive: /en/articles/card-set-archive/undated/mercadian-masques-card-set-archive-products-game-info

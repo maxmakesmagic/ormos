@@ -1,6 +1,6 @@
 ---
 title: 'Premium Deck Series: Fire and Lightning'
-year: 2010
+released: '2010-11-19'
 category: Supplemental
 code: PD2
 archive: /en/articles/card-set-archive/undated/premium-deck-series-fire-lightning-card-set-archive-products-game-info

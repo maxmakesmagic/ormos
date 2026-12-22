@@ -1,6 +1,6 @@
 ---
 title: Commander's Arsenal
-year: 2012
+released: '2012-11-02'
 category: Supplemental
 code: CM1
 archive: /en/articles/card-set-archive/undated/commanders-arsenal-card-set-archive-products-game-info

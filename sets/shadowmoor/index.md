@@ -1,6 +1,6 @@
 ---
 title: Shadowmoor
-year: 2008
+released: '2008-05-02'
 category: Expansion
 code: SHM
 archive: /en/articles/card-set-archive/undated/shadowmoor-card-set-archive-products-game-info

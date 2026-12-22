@@ -1,6 +1,6 @@
 ---
 title: Commander 2017
-year: 2017
+released: '2017-08-25'
 category: Supplemental
 code: C17
 related:

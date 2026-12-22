@@ -1,6 +1,6 @@
 ---
 title: Urza's Legacy
-year: 1999
+released: '1999-02-15'
 category: Expansion
 code: ULG
 archive: /en/articles/card-set-archive/undated/urzas-legacy-card-set-archive-products-game-info

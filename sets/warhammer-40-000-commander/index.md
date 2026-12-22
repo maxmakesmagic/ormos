@@ -1,6 +1,6 @@
 ---
 title: Warhammer 40,000 Commander
-year: 2022
+released: '2022-10-07'
 category: Supplemental
 code: 40K
 related:

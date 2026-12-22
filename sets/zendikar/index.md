@@ -1,6 +1,6 @@
 ---
 title: Zendikar
-year: 2009
+released: '2009-10-02'
 category: Expansion
 code: ZEN
 archive: /en/articles/card-set-archive/undated/zendikar-card-set-archive-products-game-info

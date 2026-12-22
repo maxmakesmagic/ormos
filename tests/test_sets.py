@@ -8,10 +8,12 @@ from pathlib import Path
 import pytest
 
 from ormos.build import ArchiveBuilder
+from ormos.card_links import CardLinks
 from ormos.media_links import MediaLinks
 from ormos.paths import site_file, write_new
 from ormos.search import PAGEFIND_VERSION
 from ormos.sets import Release, SetCollection
+from ormos.site import Site
 
 _URL = "http://www.wizards.com/Magic/tcg/products.aspx?x=mtg/tcg/products/theros"
 _REPLAY = f"https://web.archive.org/web/20140615230007/{_URL}"
@@ -62,7 +64,7 @@ def test_product_hubs(tmp_path: Path) -> None:
         root / "sets/theros/index.md",
         f"""---
 title: Theros
-year: 2013
+released: '2013-09-27'
 category: Expansion
 code: THS
 thumb: {thumb}
@@ -98,7 +100,7 @@ layout:
     )
     write_new(
         root / "sets/archive-only/index.md",
-        f"---\ntitle: Earlier set\nyear: 1997\ncategory: Expansion\narchive: {path}\n---\n",
+        f"---\ntitle: Earlier set\nreleased: '1997-07'\ncategory: Expansion\narchive: {path}\n---\n",
     )
     write_new(
         root / "sets/theros/minisite/index.md",
@@ -135,10 +137,10 @@ layout:
     for suffix in ("", "/archive", "/book", "/minisite"):
         release = page("/sets/theros" + suffix)
         assert 'href="/sets#set-theros"' in release
-        assert 'rel="next" href="/sets/archive-only"' in release
-        assert 'rel="prev"' not in release
-    assert 'rel="prev" href="/sets/theros"' in page("/sets/archive-only")
-    assert 'rel="next"' not in page("/sets/archive-only")
+        assert 'rel="prev" href="/sets/archive-only"' in release
+        assert 'rel="next"' not in release
+    assert 'rel="next" href="/sets/theros"' in page("/sets/archive-only")
+    assert 'rel="prev"' not in page("/sets/archive-only")
     assert 'data-code="THS"' in index
     assert '<a href="/sets/theros">Set</a>' in page(path)
     assert f'href="{_URL}/cig"' in page(path)
@@ -227,12 +229,12 @@ def test_set_search_uses_article_metadata(tmp_path: Path) -> None:
         )
     write_new(
         root / "sets/vanguard/index.md",
-        "---\ntitle: Vanguard Series\nyear: 1997\ncategory: Supplemental\n"
+        "---\ntitle: Vanguard Series\nreleased: '1997-07'\ncategory: Supplemental\n"
         f"search_article: {article}\nsource:\n  url: {_URL}\n---\nRestored text\n",
     )
     write_new(
         root / "sets/partial/index.md",
-        f"---\ntitle: Partial\nyear: 2002\ncategory: Expansion\narchive: {hidden}\n---\n",
+        f"---\ntitle: Partial\nreleased: '2002-03-01'\ncategory: Expansion\narchive: {hidden}\n---\n",
     )
     write_new(
         data / "search-plan.json",
@@ -273,7 +275,7 @@ def test_reused_product_url(tmp_path: Path) -> None:
             tmp_path / f"sets/jumpstart-{year}/index.md",
             f"""---
 title: Jumpstart {year}
-year: {year}
+released: '{year}-12-01'
 category: Supplemental
 source:
   url: {url}
@@ -299,7 +301,7 @@ def test_unsafe_product_link(tmp_path: Path) -> None:
         f"""---
 title: Unsafe
 category: Expansion
-year: 2000
+released: '2000-01-01'
 source:
   url: {_URL}
   captured_at: '2000-01-01'
@@ -312,3 +314,43 @@ layout:
     )
     with pytest.raises(ValueError, match="Unsafe route|root-relative"):
         Release.read(path.parent, tmp_path)
+
+
+def test_release_navigation(tmp_path: Path) -> None:
+    """Move forward by release date, with alphabetical ties in both views."""
+    root = tmp_path / "source"
+    output = tmp_path / "web"
+    for name, released in (
+        ("zeta", "2007-05-04"),
+        ("alpha", "2007-10-12"),
+        ("beta", "2007-10-12"),
+        ("omega", "2007-12"),
+    ):
+        write_new(
+            root / f"sets/{name}/index.md",
+            f"---\ntitle: {name.title()}\nreleased: '{released}'\ncategory: Expansion\n"
+            f"source:\n  url: {_URL}/{name}\n---\nBody\n",
+        )
+    collection = SetCollection.read(root)
+    collection.write(Site(output), MediaLinks.read(root), CardLinks.read(root))
+    index = site_file(output, "/sets").read_text()
+    assert (
+        index.index("Omega")
+        < index.index("Alpha")
+        < index.index("Beta")
+        < index.index("Zeta")
+    )
+    alpha = site_file(output, "/sets/alpha").read_text()
+    assert 'rel="prev" href="/sets/zeta"' in alpha
+    assert 'rel="next" href="/sets/beta"' in alpha
+    beta = site_file(output, "/sets/beta").read_text()
+    assert 'rel="prev" href="/sets/alpha"' in beta
+    assert 'rel="next" href="/sets/omega"' in beta
+
+
+@pytest.mark.parametrize("released", ["2007", "2007-13", "2007-02-29", "20070401"])
+def test_invalid_release_date(tmp_path: Path, released: str) -> None:
+    """Require at least a calendar month for release ordering."""
+    write_new(tmp_path / "index.md", f"---\nreleased: '{released}'\n---\n")
+    with pytest.raises(ValueError, match="release date|YYYY-MM"):
+        Release.read(tmp_path, tmp_path)
