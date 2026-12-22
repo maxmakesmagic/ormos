@@ -153,9 +153,15 @@ Keep the original download links for text card lists, translated rules primers a
 
 Follow the [Lorwyn crossword](../content/en/articles/arcana/2007/09-19-lorwyn-preview-crossword.md) for an article or the [Future Sight crossword](../sets/future-sight/minisite/xword.md) for a minisite. Inside `<section class="crossword">`, indent each row of the square grid by four spaces. Use `.` for a letter and `#` for a black square. List the numbered clues under `## Across` and then `## Down`. The builder numbers the squares and matches them to the clues.
 
-If you can confirm the full solution, replace every dot with an uppercase letter and record the source. The builder sends the browser a SHA-256 digest of the filled grid so readers can check their answers without spoilers. If the solution is incomplete, leave all the dots in place. Readers can still play.
+If you can confirm the full solution, replace every dot with an uppercase letter and record the source. The builder includes the answer key in the page source. When readers select Check answers, the puzzle marks incorrect letters and skips empty squares. If the solution is incomplete, leave all the dots in place. Readers can still play.
 
 If the puzzle offered a reward, put it in a `<details>` block after the last clue, inside the section. The [Morningtide crossword](../sets/morningtide/minisite/xword.md) reveals a preview card after a correct solution.
+
+## Restore an acrostic
+
+Use the [Morningtide acrostic](../sets/morningtide/minisite/acrostic.md) as a guide. Put the grid inside `<section class="acrostic">`. Use the same letters and blocks as for a crossword. Each row must have the same width.
+
+Under `## Clues`, start each clue with a letter in order from `**A.**`. End the paragraph with the square numbers in answer order, in backticks. Count the white squares from 1 across each row from top to bottom. Use each number exactly once. The builder uses the numbers to connect the answers to the grid.
 
 ## Add a standalone page
 

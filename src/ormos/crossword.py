@@ -1,9 +1,9 @@
-"""Turn an archived crossword's block pattern and clues into a numbered grid."""
+"""Render numbered grids and clues for archived crosswords and acrostics."""
 
 from __future__ import annotations
 
 import re
-from hashlib import sha256
+from itertools import count
 from typing import NamedTuple
 
 from markupsafe import Markup
@@ -66,25 +66,68 @@ def _clues(html: str, numbers: set[int]) -> list[tuple[int, Markup]]:
     return clues
 
 
-def render_crossword(body: str) -> str:
-    """Render one puzzle in sanitized article or minisite HTML."""
-    before, _, rest = body.partition('<section class="crossword">')
+def _acrostic(rows: list[str], html: str, solution: str | None, reward: Markup) -> str:
+    if not rows or any(len(row) != len(rows[0]) for row in rows):
+        raise ValueError("Expected a rectangular acrostic grid")
+    numbers = count(1)
+    grid = [[None if char == "#" else next(numbers) for char in row] for row in rows]
+    if not html.startswith("<h2>Clues</h2>"):
+        raise ValueError("Expected acrostic clues after the grid")
+    labels: dict[int, str] = {}
+    clues: list[tuple[str, Markup, list[int]]] = []
+    for item in html.removeprefix("<h2>Clues</h2>").split("</p>"):
+        if not item.strip():
+            continue
+        match = re.fullmatch(
+            r"\s*<p><strong>([A-Z])\.</strong>\s+(.+?)\s+<code>([0-9]+(?: [0-9]+)*)</code>",
+            item,
+            re.DOTALL,
+        )
+        if not match or match[1] != chr(ord("A") + len(clues)):
+            raise ValueError("Expected a lettered acrostic clue and its square numbers")
+        positions = [int(n) for n in match[3].split()]
+        for n in positions:
+            if n in labels:
+                raise ValueError("Duplicate acrostic square")
+            labels[n] = match[1]
+        clues.append((match[1], Markup(match[2]), positions))
+    squares = {number for row in grid for number in row if number}
+    if not labels or labels.keys() != squares:
+        raise ValueError("Acrostic clues do not match the numbered squares")
+    return render_template(
+        "acrostic.html",
+        grid=grid,
+        labels=labels,
+        clues=clues,
+        solution=solution,
+        reward=reward,
+    )
+
+
+def render_puzzle(body: str, kind: str) -> str:
+    """Render one word puzzle in sanitized article or minisite HTML."""
+    before, _, rest = body.partition(f'<section class="{kind}">')
     puzzle, end, after = rest.partition("</section>")
-    puzzle, details, reward = puzzle.partition("<details>")
+    puzzle, details, contents = puzzle.partition("<details>")
+    reward = Markup(details + contents)
     match = re.fullmatch(
-        r"\s*<pre><code>([A-Z.#\n]+)</code></pre>\s*<h2>Across</h2>(.*?)<h2>Down</h2>(.*)",
-        puzzle,
-        re.DOTALL,
+        r"\s*<pre><code>([A-Z.#\n]+)</code></pre>\s*(.*)", puzzle, re.DOTALL
     )
     if not match or not end:
-        raise ValueError("Expected a crossword grid followed by Across and Down clues")
+        raise ValueError(f"Expected a {kind} grid followed by clues")
     rows = match[1].splitlines()
-    grid = _grid(rows)
     letters = "".join(rows).replace("#", "")
     if "." in letters and letters.strip("."):
-        raise ValueError("Expected a complete crossword solution or a blank grid")
-    # Keep the reconstruction in the source. Publish only the whole-grid digest.
-    solution = sha256(letters.encode()).hexdigest() if "." not in letters else None
+        raise ValueError(f"Expected a complete {kind} solution or a blank grid")
+    # The browser checks only the fillable squares, in reading order.
+    solution = letters if "." not in letters else None
+    if kind == "acrostic":
+        return before + _acrostic(rows, match[2], solution, reward) + after
+
+    clues = re.fullmatch(r"<h2>Across</h2>(.*?)<h2>Down</h2>(.*)", match[2], re.DOTALL)
+    if not clues:
+        raise ValueError("Expected Across and Down crossword clues")
+    grid = _grid(rows)
     cells = [cell for row in grid for cell in row if cell]
     return (
         before
@@ -92,9 +135,9 @@ def render_crossword(body: str) -> str:
             "crossword.html",
             grid=grid,
             solution=solution,
-            reward=Markup(details + reward),
-            across=_clues(match[2], {c.across for c in cells}),
-            down=_clues(match[3], {c.down for c in cells}),
+            reward=reward,
+            across=_clues(clues[1], {c.across for c in cells}),
+            down=_clues(clues[2], {c.down for c in cells}),
         )
         + after
     )

@@ -2,7 +2,6 @@
 
 import json
 from gzip import decompress
-from hashlib import sha256
 from pathlib import Path
 
 import pytest
@@ -87,9 +86,10 @@ def test_crossword_pages(tmp_path: Path) -> None:
             assert f'"/assets/{asset}"' in page
             assert (output / "assets" / asset).is_file()
             assert asset not in hub
+    assert "data-solution=" not in lorwyn
     assert "Check answers" not in lorwyn
     assert "Check answers" in future
-    assert f'data-solution="{sha256(b"ABCDEFG").hexdigest()}"' in future
+    assert 'data-solution="ABCDEFG"' in future
     assert "AB#" not in future
     assert "<details><summary>Reward</summary>Preview</details>" in future
     assert "<details>" not in lorwyn
@@ -108,6 +108,7 @@ def test_crossword_pages(tmp_path: Path) -> None:
         for path in (output / "pagefind").glob("part-*/fragment/*.pf_fragment")
     ]
     assert sum("A Lorwyn clue" in text for text in indexed) == 2
+    assert all("ABCDEFG" not in text for text in indexed)
     assert all(
         "Archivist:" not in text and "Recovered from" not in text for text in indexed
     )
@@ -127,4 +128,97 @@ def test_invalid_crossword(broken: str) -> None:
     with pytest.raises(ValueError, match="crossword|Crossword"):
         render_content_page(
             "standalone.html", "Crossword", "/xword", render_body(broken)
+        )
+
+
+_ACROSTIC = """<section class="acrostic">
+
+    A#B
+    CD#
+
+## Clues
+
+**A.** First *answer*
+`3 1`
+
+**B.** Second
+`4 2`
+
+</section>
+"""
+
+
+def test_acrostic_minisite(tmp_path: Path) -> None:
+    """Resolve the archived puzzle link and keep the answer grid out of search."""
+    root = tmp_path / "source"
+    output = tmp_path / "web"
+    folder = root / "sets/morningtide"
+    url = "http://www.wizards.com/default.asp?x=magic/morningtide/acrostic"
+    path = "/sets/morningtide/minisite/acrostic"
+    article = "/en/articles/makingmagic/2008/01-14-but-wait-theres-more"
+    alias = "http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/morningtide/acrostic"
+    write_new(
+        root / f"content{article}.md",
+        f"---\nid: m\nkind: article\npath: {article}\ntitle: More\n---\n"
+        f"[this puzzle](https://web.archive.org/web/20080114000000/{alias})",
+    )
+    write_new(
+        folder / "index.md",
+        "---\ntitle: Morningtide\nreleased: '2008-02-01'\ncategory: Expansion\n"
+        "source:\n  url: http://www.wizards.com/morningtide\n---\n"
+        f"[Acrostic](https://web.archive.org/web/20080509092816/{url})",
+    )
+    write_new(
+        folder / "minisite/acrostic.md",
+        f"---\nlabel: Acrostic\nsource:\n  url: {url}\naliases:\n- {alias}\n---\n"
+        + _ACROSTIC,
+    )
+    (root / "data").mkdir()
+    ArchiveBuilder(root, root / "data", output, 1).build()
+    hub = site_file(output, "/sets/morningtide").read_text()
+    assert f'href="{path}">Acrostic</a>' in hub
+    assert f'href="{path}">this puzzle</a>' in site_file(output, article).read_text()
+    assert "acrostic.js" not in hub
+    page = site_file(output, path).read_text()
+    assert 'src="/assets/acrostic.js"' in page
+    assert "crossword.js" not in page
+    assert (output / "assets/word-puzzle.js").is_file()
+    assert (output / "assets/acrostic.js").is_file()
+    assert 'data-solution="ABCD"' in page
+    assert "A#B" not in page
+    assert page.count('class="block"') == 2
+    assert page.count("data-number=") == 8
+    assert "<small>1A</small>" in page and "<small>4B</small>" in page
+    assert "First <em>answer</em>" in page
+    assert page.index("<small>3</small>") < page.index("<small>1</small>")
+    indexed = [
+        json.loads(decompress(file.read_bytes()).removeprefix(b"pagefind_dcd"))[
+            "content"
+        ]
+        for file in (output / "pagefind").glob("part-*/fragment/*.pf_fragment")
+    ]
+    assert sum("First answer" in text for text in indexed) == 1
+    assert all(
+        "1A" not in text and "3 1" not in text and "ABCD" not in text
+        for text in indexed
+    )
+
+
+@pytest.mark.parametrize(
+    "broken",
+    [
+        _ACROSTIC.replace("A#B", "AB"),
+        _ACROSTIC.replace("A#B", "A#."),
+        _ACROSTIC.replace("3 1", "3 2"),
+        _ACROSTIC.replace("3 1", "3"),
+        _ACROSTIC.replace("4 2", "5 2"),
+        _ACROSTIC.replace("**B.", "**C."),
+        _ACROSTIC.replace("## Clues", "## Across"),
+    ],
+)
+def test_invalid_acrostic(broken: str) -> None:
+    """Reject bad rows and incomplete or ambiguous clue mappings."""
+    with pytest.raises(ValueError, match="[Aa]crostic"):
+        render_content_page(
+            "standalone.html", "Acrostic", "/acrostic", render_body(broken)
         )
