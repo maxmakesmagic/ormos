@@ -18,13 +18,7 @@
 </div>
 {% endfor -%}
 </div>
-<div class="crossword-progress" hidden>
-<span></span>
-{% if solution %}<button type="button" class="crossword-check" hidden>Check answers</button>{% endif %}
-<button type="button" class="crossword-clear">Clear grid</button>
-</div>
-<div role="status"></div>
-{% if reward %}{{ reward }}{% endif %}
+{% include "puzzle-progress.html" %}
 </div>
 <div class="crossword-clues">
 <div class="crossword-directions" role="group" aria-label="Direction" data-pagefind-ignore hidden>

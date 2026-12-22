@@ -1,0 +1,7 @@
+<div class="crossword-progress" hidden>
+<span></span>
+{% if solution %}<button type="button" class="crossword-check" hidden>Check answers</button>{% endif %}
+<button type="button" class="crossword-clear">Clear grid</button>
+</div>
+<div role="status"></div>
+{% if reward %}{{ reward }}{% endif %}

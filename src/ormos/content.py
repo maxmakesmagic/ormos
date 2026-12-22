@@ -16,7 +16,7 @@ import yaml
 from markupsafe import Markup
 
 from .card_links import CARD_PREVIEW_SCRIPT
-from .crossword import render_crossword
+from .crossword import render_puzzle
 from .html import FLASH_ROUTE, PUBLIC_ARCHIVE_ORIGIN, render_page, render_template
 from .media_links import MediaLinks
 from .paths import component, route, site_file, write_new
@@ -135,7 +135,7 @@ _BODY_CLEANER = nh3.Cleaner(
         },
         "img": {"class": {"archive-float-left", "archive-float-right"}},
         "p": {"class": {"archive-deck-subtitle"}},
-        "section": {"class": {"archive-deck", "crossword"}},
+        "section": {"class": {"archive-deck", "crossword", "acrostic"}},
         "span": {"class": {"archive-deck-quantity"}},
         "td": {"align": {"left", "center", "right"}},
         "th": {"align": {"left", "center", "right"}},
@@ -204,15 +204,18 @@ def render_content_page(
         '<div class="archive-note" role="note" data-pagefind-ignore>'
         "<strong>Archivist:</strong> ",
     )
-    crossword = '<section class="crossword"' in body
-    if crossword:
-        body = render_crossword(body)
+    puzzle = ""
+    for kind in ("crossword", "acrostic"):
+        if f'<section class="{kind}">' in body:
+            puzzle = kind
+            body = render_puzzle(body, kind)
+            break
     return render_page(
         template,
         title,
         path,
         body=Markup(body),
-        crossword=crossword,
+        puzzle=puzzle,
         card_script=f"/assets/{CARD_PREVIEW_SCRIPT}"
         if 'data-card-image="' in body
         else "",

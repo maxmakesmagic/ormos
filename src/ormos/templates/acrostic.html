@@ -1,0 +1,34 @@
+<section class="crossword acrostic" aria-label="Acrostic"{% if solution %} data-solution="{{ solution }}"{% endif %}>
+<div class="crossword-board" data-pagefind-ignore>
+<p class="acrostic-help">Fill in the grid or the clues. Squares with the same number share a letter. <span hidden>Press Enter to switch between them.</span> <span class="acrostic-hint">Scroll sideways to see the full grid.</span></p>
+<div class="acrostic-scroll">
+<div class="crossword-grid" role="group" aria-label="Acrostic grid">
+{% for row in grid -%}
+<div>
+{% for number in row -%}
+{% if number -%}
+<span data-number="{{ number }}"><small>{{ number }}{{ labels[number] }}</small></span>
+{% else -%}
+<span class="block"></span>
+{% endif -%}
+{% endfor -%}
+</div>
+{% endfor -%}
+</div>
+</div>
+{% include "puzzle-progress.html" %}
+</div>
+<h3>Clues</h3>
+<ol class="acrostic-clues" type="A">
+{% for label, text, numbers in clues -%}
+<li>
+<div id="clue-{{ label }}"><strong>{{ label }}.</strong> {{ text }}</div>
+<div class="acrostic-answer" role="group" aria-labelledby="clue-{{ label }}" data-pagefind-ignore>
+{% for number in numbers -%}
+<span data-number="{{ number }}"><small>{{ number }}</small></span>
+{% endfor -%}
+</div>
+</li>
+{% endfor -%}
+</ol>
+</section>

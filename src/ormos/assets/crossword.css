@@ -43,7 +43,7 @@ main:has(.crossword) { width: min(100% - 2.5rem, 64rem); }
   gap: 1px;
 }
 .crossword-grid > div { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 1px; }
-.crossword-grid span {
+:is(.crossword-grid, .acrostic-answer) span {
   display: block;
   aspect-ratio: 1;
   position: relative;
@@ -52,7 +52,7 @@ main:has(.crossword) { width: min(100% - 2.5rem, 64rem); }
   font-family: var(--sans);
 }
 .crossword-grid .block { background: var(--header); }
-.crossword-grid small {
+:is(.crossword-grid, .acrostic-answer) small {
   position: absolute;
   top: .1em;
   left: .18em;
@@ -60,7 +60,7 @@ main:has(.crossword) { width: min(100% - 2.5rem, 64rem); }
   pointer-events: none;
   z-index: 1;
 }
-.crossword-grid input {
+:is(.crossword-grid, .acrostic-answer) input {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -74,10 +74,10 @@ main:has(.crossword) { width: min(100% - 2.5rem, 64rem); }
   color: inherit;
   caret-color: transparent;
 }
-.crossword-grid input::selection { background: transparent; }
-.crossword-grid input:focus { outline: 2px solid var(--ink); outline-offset: -2px; }
+:is(.crossword-grid, .acrostic-answer) input::selection { background: transparent; }
+:is(.crossword-grid, .acrostic-answer) input:focus { outline: 2px solid var(--ink); outline-offset: -2px; }
 .crossword-grid .highlight { background: var(--tint); }
-.crossword-grid .selected { color: white; background: var(--accent); }
+:is(.crossword-grid, .acrostic-answer) .selected { color: white; background: var(--accent); }
 .crossword-progress:not([hidden]) {
   display: flex;
   flex-wrap: wrap;
@@ -117,6 +117,14 @@ main:has(.crossword) { width: min(100% - 2.5rem, 64rem); }
   .crossword-grid input:focus { outline-color: HighlightText; }
 }
 @media screen {
+  .crossword span:has(> input[aria-invalid="true"]) {
+    background: #ffe2df;
+    color: #8f1814;
+    box-shadow: inset 0 0 0 1px currentColor;
+  }
+  .crossword input[aria-invalid="true"] {
+    background: linear-gradient(135deg, transparent 49%, currentColor 50%) bottom right / 24% 24% no-repeat;
+  }
   .playing .crossword-clues h3 { display: none; }
   .playing .crossword-clues { display: flex; flex-direction: column; min-height: 0; align-self: stretch; }
   .playing [data-direction] { position: relative; flex: 1; }
@@ -144,4 +152,55 @@ main:has(.crossword) { width: min(100% - 2.5rem, 64rem); }
 @container (max-width: 21rem) {
   .crossword-grid input { padding: 1.25cqw 0 0 1cqw; }
   .crossword-grid input:focus { outline-width: 1px; outline-offset: -1px; }
+}
+
+/* The acrostic has a second copy of each numbered square under its clue. */
+.acrostic { display: block; }
+.acrostic-help { font: .95rem/1.45 var(--sans); color: var(--muted); }
+.acrostic-hint { display: none; }
+@media screen and (max-width: 57rem) {
+  .acrostic-hint { display: inline; }
+}
+.acrostic-scroll { overflow-x: auto; }
+.acrostic .crossword-grid { min-width: 54rem; }
+.acrostic :is(.crossword-grid, .acrostic-answer) small {
+  top: .12rem;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: .62rem;
+  white-space: nowrap;
+  letter-spacing: -.02em;
+}
+.acrostic input { font-size: 1.12rem; padding: .6rem 0 0; scroll-margin: 4rem .75rem; }
+.acrostic h3 { margin: 1rem 0 .3rem; }
+.acrostic-clues { list-style: none; margin: 0; padding: 0; }
+.acrostic-clues li {
+  border-top: 1px solid var(--line);
+  padding: .9rem .5rem;
+  font-size: 1.04rem;
+  line-height: 1.45;
+  break-inside: avoid;
+}
+.acrostic-clues li:has(.selected) { background: var(--tint); }
+.acrostic-clues li > div > strong:first-child { color: var(--accent); }
+.acrostic-clues img { height: .9em; vertical-align: -.08em; }
+.acrostic-answer {
+  display: flex;
+  gap: 2px;
+  flex-wrap: wrap;
+  margin-top: .45rem;
+}
+.acrostic-answer span { width: 2.25rem; border: 1px solid var(--grid-line); }
+@media (max-width: 50rem) {
+  .acrostic { max-width: none; }
+  .acrostic-clues li { padding-inline: .2rem; }
+}
+@media print {
+  .acrostic .crossword-board { width: 100%; }
+  .acrostic .crossword-grid { min-width: 0; }
+  .acrostic .acrostic-help span { display: none; }
+  .acrostic :is(.crossword-grid, .acrostic-answer) small { font-size: 6pt; }
+  .acrostic input { font-size: 9pt; }
+  .acrostic-answer span { width: 1.65rem; color: black; background: white; }
 }
