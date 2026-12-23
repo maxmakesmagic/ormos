@@ -1,0 +1,29 @@
+{% from "components.html" import link, publication_time -%}
+<div class="version-links" data-pagefind-ignore>
+<nav aria-label="Version history">
+{% if earlier %}{{ link(earlier.path, "← Previous version", {"rel": "prev"}) }}{% endif %}
+{{ link("/" ~ document.lang ~ "/articles/" ~ document.history.series ~ "#year-" ~ document.history.first_seen.year, "All versions") }}
+{% if later %}{{ link(later.path, "Next version →", {"rel": "next"}) }}{% endif %}
+</nav>
+{% if guide or pack_contents %}
+<nav aria-label="Related links">
+{% if pack_contents %}{{ link("#pack-contents", "Pack contents") }}{% endif %}
+{% if guide %}{{ link(guide, "Announcement guide") }}{% endif %}
+</nav>
+{% endif %}
+<p>First seen {{ publication_time(document.history.first_seen) }}.{% if document.history.effective %} Effective {{ publication_time(document.history.effective) }}.{% endif %}</p>
+{% if earlier %}
+<details id="compare">
+<summary>Compare with {{ publication_time(earlier.history.first_seen) }}</summary>
+{% if removed or added %}
+<div class="version-changes">
+{% for label, lines in (("Only in the earlier version", removed), ("Only in this version", added)) %}
+{% if lines %}<section><h3>{{ label }}</h3>
+<ul>{% for line in lines %}<li>{{ line }}</li>{% endfor %}</ul>
+</section>{% endif %}
+{% endfor %}
+</div>
+{% else %}<p>The text and table entries match.</p>{% endif %}
+</details>
+{% endif %}
+</div>

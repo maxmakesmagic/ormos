@@ -28811,7 +28811,7 @@
 {"path": "/id/4dkpshg1", "target": "/en/articles/feature/2015/11-02-announcing-duel-decks-blessed-vs-cursed", "kind": "permanent-id"}
 {"path": "/id/4dks1j63", "target": "/jav/events/2010/chnat10/round-3-results", "kind": "permanent-id"}
 {"path": "/id/4dktgt3m", "target": "/es/events/2016/gpsao16/round-10-results", "kind": "permanent-id"}
-{"path": "/id/4dkyerpc", "target": "/en/articles/magiconline/undated/magic-online-player-rewards", "kind": "permanent-id"}
+{"path": "/id/4dkyerpc", "target": "/en/articles/player-rewards/undated/2016-07-02-player-rewards", "kind": "permanent-id"}
 {"path": "/id/4dkyh9j5", "target": "/en/articles/event-coverage/2014/03-01-round-5-feature-match", "kind": "permanent-id"}
 {"path": "/id/4dm5b77x", "target": "/en/events/2015/gpqc15/round-8-results", "kind": "permanent-id"}
 {"path": "/id/4dm62n48", "target": "/en/articles/event-coverage/2012/11-02-grand-prix-auckland-2012-round-5-results", "kind": "permanent-id"}
@@ -201607,7 +201607,7 @@
 {"path": "/en/articles/uncategorised/undated/magic-online-leaderboard-points", "target": "/en/articles/magic-online-results/undated/magic-online-leaderboard-points", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/undated/magic-online-limited-events", "target": "/en/articles/magiconline/undated/magic-online-limited-events", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/undated/magic-online-momir-vig-basic-event-deck-magic-online-momir-vig-basic-event-deck", "target": "/en/articles/magiconline/undated/magic-online-momir-vig-basic-event-deck-magic-online-momir-vig-basic-event-deck", "kind": "path-history"}
-{"path": "/en/articles/uncategorised/undated/magic-online-player-rewards", "target": "/en/articles/magiconline/undated/magic-online-player-rewards", "kind": "path-history"}
+{"path": "/en/articles/uncategorised/undated/magic-online-player-rewards", "target": "/en/articles/player-rewards/undated/2016-07-02-player-rewards", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/undated/magic-online-prize-eligibility", "target": "/en/articles/magiconline/undated/magic-online-prize-eligibility", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers", "target": "/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers", "kind": "path-history"}
 {"path": "/en/articles/uncategorised/undated/magic-online-pro-tour-qualifiers-2", "target": "/en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-2", "kind": "path-history"}
@@ -201687,3 +201687,4 @@
 {"path": "/id/4b16c07f", "target": "/story/planeswalkers/jiang-yanggu", "kind": "permanent-id"}
 {"path": "/id/98616551", "target": "/story/planeswalkers/mu-yanling", "kind": "permanent-id"}
 {"path": "/id/21ddd8d8", "target": "/story/planeswalkers/vivien-reid", "kind": "permanent-id"}
+{"path": "/en/articles/magiconline/undated/magic-online-player-rewards", "target": "/en/articles/player-rewards/undated/2016-07-02-player-rewards", "kind": "path-history"}

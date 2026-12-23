@@ -20,6 +20,7 @@ from .content import (
     render_document,
 )
 from .flash import FlashLibrary, FlashReferences
+from .histories import write_histories
 from .html import (
     FLASH_ROUTE,
     FLASH_SCRIPT,
@@ -41,13 +42,14 @@ from .sets import SetCollection
 from .site import Site
 from .sitemap import Sitemap
 from .story import story_urls
-from .treasure_chests import write_table_index
 from .url_lookup import URL_LOOKUP_ROUTE, URL_LOOKUP_SCRIPT, write_url_lookup
 from .videos import VIDEO_SCRIPT, VideoLibrary
 
 ASSETS = Path(__file__).with_name("assets")
 SITE_ASSETS = (
     "archive.css",
+    "history.css",
+    "history-search.js",
     "sets.css",
     "planeswalkers.css",
     "sets.js",
@@ -180,7 +182,7 @@ class ArchiveBuilder:
                 card_links,
                 sealed_decks.by_article(),
             )
-            write_table_index(site.output, site.entries.values())
+            write_histories(site.output, site.entries.values())
             sealed_paths = sealed_decks.write(site)
             if sealed_paths:
                 copytree(ASSETS / "sealed-deck", site.output / "assets/sealed-deck")
@@ -287,7 +289,6 @@ class ArchiveBuilder:
             copyfile(ASSETS / name, destination / name)
         copytree(ASSETS / "mana", destination / "mana")
         copytree(ASSETS / "spectral", destination / "spectral")
-        copytree(ASSETS / "treasure-chests", destination / "treasure-chests")
         if flash.items:
             copyfile(ASSETS / FLASH_SCRIPT, destination / FLASH_SCRIPT)
             flash.write_assets(

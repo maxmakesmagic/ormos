@@ -4,8 +4,8 @@
 {% block metadata -%}
 {% if document.kind == "story" -%}
 <link rel="stylesheet" href="/assets/planeswalkers.css">
-{% elif document.column_slug == "treasure-chests" -%}
-<link rel="stylesheet" href="/assets/treasure-chests/history.css">
+{% elif document.history_series -%}
+<link rel="stylesheet" href="/assets/history.css">
 {% endif -%}
 <meta property="og:title" content="{{ title | escape_html }}">
 <meta property="og:type" content="article">
@@ -57,7 +57,9 @@
 {% endif %}
 {% if document.presentation_date %}<p class="presentation-note" data-pagefind-ignore>Presented as {{ publication_time(document.presentation_date) }}.</p>
 {% endif %}</header>
-<div class="article-body"{% if random_branches %} data-associated-pages="{{ random_branches | tojson | forceescape }}"{% endif %}>{{ body }}</div>{{ flash_after_body }}
+<div class="article-body"{% if document.history_series %} data-history="{{ document.history_series }}"{% endif %}{% if random_branches %} data-associated-pages="{{ random_branches | tojson | forceescape }}"{% endif %}>
+{%- if document.history %}<!--version-links-->{% endif -%}
+{{ body }}</div>{{ flash_after_body }}
 {% if article_parts %}
 <details class="article-parts" data-pagefind-ignore>
 <summary>Article parts</summary>

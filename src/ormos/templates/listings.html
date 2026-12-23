@@ -18,21 +18,21 @@
 </ol>
 {%- endmacro %}
 
-{% macro entries_table(title, records, paginated, table_column, year_anchors=false) -%}
+{% macro entries_table(title, records, paginated, table_column, year_anchors=false, first_seen=false) -%}
 <section data-column-table>
 {%- if paginated %}<p class="sort-scope" data-sort-scope hidden>Sorting applies to the rows on this page.</p>{% endif -%}
 <div class="table-scroll" tabindex="0" role="region" aria-label="{{ title | escape_html }} articles">
 <table class="column-table"><caption class="visually-hidden">{{ title | escape_html }}</caption>
 <thead><tr>
 {%- set detail = "Column" if table_column == "column" else "Author" -%}
-{%- for key, label in (("date", "Publication date"), ("title", "Article"), (table_column, detail)) -%}
+{%- for key, label in (("date", "First seen" if first_seen else "Publication date"), ("title", "Article"), (table_column, detail)) -%}
   <th scope="col"{% if key == "date" %} aria-sort="ascending"{% endif %}><span data-sort-label>{{ label }}</span>
     <button type="button" data-sort-key="{{ key }}" hidden>{{ label }}<span class="sort-indicator" aria-hidden="true"></span></button></th>
 {%- endfor -%}
 </tr></thead>
 <tbody>
 {%- for entry in records -%}
-  {%- set day = entry.day -%}
+  {%- set day = entry.history_day if first_seen else entry.day -%}
   <tr{% if year_anchors and day and loop.changed(day.year) %} id="year-{{ day.year }}"{% endif %}><td data-sort-value="{{ day.isoformat() if day else '' }}">{{ publication_time(day) if day else "Undated" }}</td>
     <td>{{ link(entry.path, entry.rendered_title) }}</td>
     {%- if table_column == "column" %}

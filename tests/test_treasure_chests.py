@@ -12,7 +12,6 @@ def test_treasure_chests_column(tmp_path: Path) -> None:
     source = tmp_path / "source"
     data = source / "data"
     data.mkdir(parents=True)
-    prefix = "assets/treasure-chests"
     column = "/en/articles/treasure-chests"
     guide = f"{column}/undated/announcements"
     first = f"{column}/2026/05-18-card-list"
@@ -67,24 +66,26 @@ def test_treasure_chests_column(tmp_path: Path) -> None:
         assert 'href="#year-2026"' in listing
         assert listing.index(f'href="{first}"') < listing.index(f'href="{revised}"')
         assert f'href="{guide}"' in listing
-        assert f'src="/{prefix}/search.js"' in listing
+        assert 'src="/assets/history-search.js"' in listing
     assert "/columns/treasure-chests" in page("/columns")
     assert "treasure-chests" not in page("/minisites")
     assert "treasure-chests" not in page("/columns/other")
     assert 'value="treasure-chests"' in page("/search")
     assert f'href="{column}"' in page(first)
-    assert f'href="/{prefix}/history.css"' in page(first)
+    for version in (first, revised, guide):
+        assert 'href="/assets/history.css"' in page(version)
+        assert 'data-history="treasure-chests"' in page(version)
+        assert 'id="compare"' not in page(version)
+    assert 'href="/assets/history.css"' not in page(news)
     assert 'id="b1-0"' in page(first)
     assert f'href="{revised}"' in page("/id/late")
     sitemap = (output / "sitemap-001.xml").read_text(encoding="utf-8")
     assert all(f"{path}</loc>" in sitemap for path in (first, revised, guide))
 
-    assets = output / prefix
-    assert {p.name for p in assets.iterdir()} == {
-        "tables.json",
-        "history.css",
-        "search.js",
-    }
+    assert (output / "assets/history.css").is_file()
+    assert (output / "assets/history-search.js").is_file()
+    assets = output / "assets/treasure-chests"
+    assert {p.name for p in assets.iterdir()} == {"tables.json"}
     tables = json.loads((assets / "tables.json").read_bytes())
     assert [(t["url"], t["type"], t["header"]) for t in tables] == [
         (f"{first}#b1", "lists", False),

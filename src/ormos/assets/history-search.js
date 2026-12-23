@@ -1,6 +1,6 @@
 (() => {
-  const root = document.getElementById("chest-search");
-
+  const root = document.getElementById("history-search");
+  const series = root.dataset.series;
   root.setAttribute("role", "search");
   root.innerHTML = `
     <label for="card-query">Search the tables</label>
@@ -26,6 +26,7 @@
   const filters = root.querySelector("#table-filters");
   const year = root.querySelector("#table-year");
   const scope = root.querySelector("#table-scope");
+  if (root.dataset.placeholder) query.placeholder = root.dataset.placeholder;
   const count = root.querySelector("#match-count");
   const list = root.querySelector("#matches");
   const more = root.querySelector("#more-results");
@@ -36,9 +37,10 @@
   }
 
   async function loadTables() {
-    const response = await fetch("/assets/treasure-chests/tables.json");
+    const response = await fetch(`/assets/${series}/tables.json`);
     if (!response.ok) throw new Error("Table search unavailable");
     const tables = await response.json();
+    scope.hidden = new Set(tables.map(table => table.type)).size < 2;
     const years = new Set();
     for (const table of tables) {
       table.year = table.date.slice(0, 4);

@@ -17,7 +17,13 @@ from markupsafe import Markup
 
 from .card_links import CARD_PREVIEW_SCRIPT
 from .crossword import render_puzzle
-from .html import FLASH_ROUTE, PUBLIC_ARCHIVE_ORIGIN, render_page, render_template
+from .html import (
+    FLASH_ROUTE,
+    HISTORIES,
+    PUBLIC_ARCHIVE_ORIGIN,
+    render_page,
+    render_template,
+)
 from .media_links import MediaLinks
 from .paths import component, route, site_file, write_new
 from .sealed_decks import mark_unknown_decks
@@ -326,6 +332,26 @@ class Reprint:
 
 
 @dataclass(frozen=True, slots=True)
+class HistoryVersion:
+    """Keep the date we first saw a revision separate from its publication date."""
+
+    series: str
+    first_seen: date
+    effective: date | None
+
+    @classmethod
+    def read(cls, data: dict[str, Any]) -> HistoryVersion:
+        """Read the first capture and any stated effective date."""
+        return cls(
+            component(data["series"]),
+            date.fromisoformat(str(data["first_seen"])),
+            date.fromisoformat(str(data["effective"]))
+            if data.get("effective")
+            else None,
+        )
+
+
+@dataclass(frozen=True, slots=True)
 class Document:
     """Store the metadata for an archived page."""
 
@@ -349,6 +375,7 @@ class Document:
     display_byline: str = ""
     byline_prefix: str = "By"
     search_exclusion: str = ""
+    history: HistoryVersion | None = None
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
@@ -400,6 +427,9 @@ class Document:
             display_byline=str(metadata.get("display_byline") or ""),
             byline_prefix=str(metadata.get("byline_prefix") or "By"),
             search_exclusion=exclusion.strip(),
+            history=HistoryVersion.read(metadata["history"])
+            if metadata.get("history")
+            else None,
             source_urls=tuple(
                 dict.fromkeys(
                     url
@@ -470,6 +500,18 @@ class Document:
     def day(self) -> date | None:
         """Return the publication day if it is known."""
         return publication_day(self.published)
+
+    @property
+    def history_series(self) -> str:
+        """Include guides and manually linked lists as well as dated revisions."""
+        if self.history:
+            return self.history.series
+        return self.column_slug if self.column_slug in HISTORIES else ""
+
+    @property
+    def history_day(self) -> date | None:
+        """Order versions by capture date and keep printed dates on the articles."""
+        return self.history.first_seen if self.history else self.day
 
     def column_route(self) -> str:
         """Return the localized column path for an article's canonical route."""

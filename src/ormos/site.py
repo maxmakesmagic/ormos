@@ -330,6 +330,7 @@ class Site:
         *,
         lang: str = "en",
         table_column: Literal["author", "column"] | None = None,
+        history_series: str = "",
         paginate: bool = True,
         formats: Sequence[CountedLink] = (),
         event_labels: Mapping[str, str] | None = None,
@@ -337,7 +338,10 @@ class Site:
         """Sort documents in place, write their pages, and return the page count."""
         # Stable path ordering breaks ties between documents with the same publication day.
         entries.sort(key=lambda entry: entry.path)
-        if table_column:
+        first_seen = bool(history_series) and any(entry.history for entry in entries)
+        if first_seen:
+            entries.sort(key=lambda entry: entry.history_day or date.max)
+        elif table_column:
             entries.sort(key=publication_order)
         else:
             entries.sort(key=lambda entry: entry.published, reverse=True)
@@ -361,6 +365,8 @@ class Site:
                     records=selected,
                     event_labels=event_labels,
                     table_column=table_column,
+                    history_series=history_series,
+                    first_seen=first_seen,
                     formats=formats if index == 1 else (),
                     index=index,
                     pages=pages,
@@ -400,6 +406,9 @@ class Site:
     ) -> list[tuple[str, CountedLink]]:
         """Write pages for a column and return its entries in each language directory."""
         global_path = f"/columns/{slug}"
+        history_series = (
+            slug if any(entry.history_series == slug for entry in records) else ""
+        )
         localized = defaultdict(list)
         for entry in records:
             path = entry.column_route()
@@ -407,7 +416,12 @@ class Site:
                 localized[(entry.lang, path)].append(entry)
 
         self.entries_page(
-            global_path, title, records, table_column="author", paginate=False
+            global_path,
+            title,
+            records,
+            table_column="author",
+            history_series=history_series,
+            paginate=False,
         )
 
         choices = []
@@ -418,6 +432,7 @@ class Site:
                 language_records,
                 lang=lang,
                 table_column="author",
+                history_series=history_series,
                 paginate=False,
             )
             choices.append((lang, (path, title, len(language_records))))
@@ -646,6 +661,18 @@ class Site:
                 years[str(day.year)].append(entry)
             if entry.column_slug and entry.path in listed_paths:
                 columns[entry.column_slug].append(entry)
+
+        # A pre-existing article can also belong to a history. List the same
+        # permalink in both columns without duplicating the search document.
+        for entry in articles:
+            if entry.history and entry.history.series != entry.column_slug:
+                series = entry.history.series
+                if series in columns:
+                    columns[series].append(
+                        replace(
+                            entry, column_slug=series, column=columns[series][0].column
+                        )
+                    )
 
         self.article_navigation(articles)
         self.event_navigation(events, has_decks=bool(decks), has_videos=bool(videos))
