@@ -132,7 +132,7 @@ a:5:{s:5:"title";s:0:"";s:8:"headline";s:0:"";s:12:"link\_display";i:1;s:10:"lin
 
 Earn rewards just by playing *Magic Online*! The *Magic Online* Player Rewards program is a great way to earn cards and build your *Magic Online* collection.
 
-[LEARN MORE](/en/articles/magiconline/undated/magic-online-player-rewards)
+[LEARN MORE](/en/articles/player-rewards/undated/2016-07-02-player-rewards)
 
 ![](https://i.ormos.uk/3f/b7/3fb7bf1a60650bc1983405f54d0e0770a792779cd12bc7119f591d8939dbae67.png)
 

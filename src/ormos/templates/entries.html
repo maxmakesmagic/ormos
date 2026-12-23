@@ -1,23 +1,24 @@
 {% extends "page.html" %}
 {% from "components.html" import link %}
 {% from "listings.html" import entries_table, counted_links, records_list %}
-{% set treasure_chests = table_column == "author" and records and records[0].column_slug == "treasure-chests" %}
-
 {% block metadata -%}
-{% if treasure_chests -%}
-<link rel="stylesheet" href="/assets/treasure-chests/history.css">
-<script defer src="/assets/treasure-chests/search.js"></script>
+{% if history_series -%}
+<link rel="stylesheet" href="/assets/history.css">
+<script defer src="/assets/history-search.js"></script>
 {% endif -%}
 {% endblock -%}
 
 {% block content -%}
 <h1>{{ heading | escape_html }}</h1>
-{%- if treasure_chests %}
-<div id="chest-index">
-<p>Browse Magic Online card lists and drop rates by their “Last Updated” date. When two copies share a date, open either to compare them. The <a href="/en/articles/treasure-chests/undated/announcements">announcement guide</a> covers gaps in the lists.</p>
-<div id="chest-search"></div>
+{%- if history_series %}
+{% set settings = config.histories.get(history_series, {}) %}
+<div id="history-index">
+{% if settings.get("intro") %}
+<p>{{ settings.intro }}{% if settings.get("guide") %} The {{ link(settings.guide, "announcement guide") }} covers gaps in the lists.{% endif %}</p>
+{% endif %}
+<div id="history-search" data-series="{{ history_series }}"{% if settings.get("placeholder") %} data-placeholder="{{ settings.placeholder }}"{% endif %}></div>
 <nav aria-label="Jump to year"><ul class="inline-links">
-{%- for year, articles in records | selectattr("day") | groupby("day.year") %}
+{%- for year, articles in records | selectattr("history_day") | groupby("history_day.year") %}
   <li>{{ link("#year-" ~ year, year | string) }}</li>
 {%- endfor %}
 </ul></nav>
@@ -25,7 +26,7 @@
 {%- endif -%}
 {%- if formats %}{{ counted_links(formats, "event-formats", "Formats") }}{% endif -%}
 {%- if records -%}
-  {{ entries_table(heading, records, pages > 1, table_column, year_anchors=treasure_chests) if table_column else records_list(heading, records, event_labels) }}
+  {{ entries_table(heading, records, pages > 1, table_column, year_anchors=history_series, first_seen=first_seen) if table_column else records_list(heading, records, event_labels) }}
 {%- endif -%}
 {%- if pages > 1 -%}
   <nav class="pagination" aria-label="Pages">

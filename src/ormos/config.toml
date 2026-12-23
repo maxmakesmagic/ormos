@@ -21,6 +21,20 @@ landing_route = "/media"
 flash_route = "/flash"
 podcast_route = "/podcasts"
 
+[histories.treasure-chests]
+intro = "Browse Magic Online card lists and drop rates by their “Last Updated” date. When two copies share a date, open either to compare them."
+guide = "/en/articles/treasure-chests/undated/announcements"
+announcement_column = "/en/articles/magiconline/"
+table_heading = "Curated card list"
+
+[histories.player-rewards]
+intro = "Browse Magic Online Player Rewards by the first known capture of each version. Open a page for its printed dates and a comparison with the previous version."
+guide = "/en/articles/player-rewards/undated/announcements"
+
+[histories.vanguard]
+intro = "Follow the changes to Magic Online Vanguard avatars, hand size, life totals and abilities. Wizards reused the FAQ date, so the dates below show when each version first appeared in the archive."
+placeholder = "Avatar name or ability"
+
 [security]
 content_security_policy = "default-src 'none'; style-src 'self'; font-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; img-src 'self' https: http:; base-uri 'none'; form-action 'self'"
 

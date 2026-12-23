@@ -96,13 +96,32 @@ For Sealed Deck Builder articles, remove `search_exclusion` from each copy of th
 The search plan records the order of pages within each shard. Keep that order when you edit `data/search-plan.json` because Pagefind uses it to assign page numbers.
 When you add a canonical page, append its path to a shard or add a shard for it.
 
-## Treasure Chests
+## Magic Online histories
+
+The Vanguard and Player Rewards columns list versions by the first known capture. Add a `history` block to each version. For example, the November 2026 rewards list uses
+
+```yaml
+history:
+  series: player-rewards
+  first_seen: '2026-11-17'
+  effective: '2026-11-02'
+```
+
+Use `vanguard` for the Vanguard FAQ. Omit `effective` if the page gives no effective date. If the publication date is unknown, keep `published: null` and place the file in `undated/`. The original 2005 FAQ stays in its own column and appears in both listings.
+
+A column with `history.series` matching its slug gets table search and version navigation automatically. To include pages without a `history` block, such as an announcement guide, add a `[histories.<slug>]` section to [the site configuration](../src/ormos/config.toml). This section also supplies the introduction, guide link and optional search hint. Only pages with a `history` block enter the automatic comparisons.
+
+Wrap the original content in `<div id="transcript">` and put archive notes and sources outside it. The builder compares paragraphs and rows between adjacent captures. Keep repeated rows and give mana images their symbols as alt text. Link announcements from the guide when the complete list is missing.
+
+### Treasure Chests
 
 Wizards of the Coast and MTGO.com revised the same page as prizes changed. The [Treasure Chests column](https://archive.ormos.uk/columns/treasure-chests) keeps a separate article for each distinct version. Use the printed “Last Updated” date for `published`. Keep the effective date and the capture times separate. If two versions share a date, keep both articles and link their comparisons.
 
 The [announcement guide](../content/en/articles/treasure-chests/undated/announcements.md) links to full articles and includes excerpts where Ormos lacks the full text. It has no publication date.
 
-The builder indexes table rows directly from the articles. Give each row an ID such as `b3-1` (block 3, row 1). Use `b3-header` for a heading row. The first data row is `b3-1` with headings or `b3-0` without them. In announcements, prefix each ID with the publication date, for example `news-2018-04-11-b3-1`.
+### Table search
+
+The builder indexes table rows directly from the articles in all three histories. Give each row an ID such as `b3-1` (block 3, row 1). Use `b3-header` for a heading row. The first data row is `b3-1` with headings or `b3-0` without them. In announcements, prefix each ID with the publication date, for example `news-2018-04-11-b3-1`.
 
 ## Media links
 
