@@ -1,0 +1,2176 @@
+WEBVTT
+
+00:00:01.440 --> 00:00:04.560
+<v Speaker 1>Welcome to the Magic Story Podcast.</v>
+
+00:00:04.560 --> 00:00:05.920
+<v Speaker 1>I'm Ethan Fleischer.</v>
+
+00:00:05.920 --> 00:00:08.000
+<v Speaker 1>I'm one of the game designers in R&amp;D.</v>
+
+00:00:08.000 --> 00:00:09.360
+<v Speaker 2>And I'm Kelly Digges.</v>
+
+00:00:09.360 --> 00:00:12.400
+<v Speaker 2>I was one of the worldbuilding leads for Dominaria.</v>
+
+00:00:12.400 --> 00:00:17.520
+<v Speaker 1>Today we're going to do part one of a five-part series on Dominaria.</v>
+
+00:00:17.520 --> 00:00:23.040
+<v Speaker 1>So one of the problems we ran into when we were starting to work on the Dominaria set</v>
+
+00:00:23.040 --> 00:00:25.520
+<v Speaker 1>is what the heck is Dominaria?</v>
+
+00:00:25.520 --> 00:00:29.280
+<v Speaker 2>Yeah, yeah. I think people who are, people who are just joining us,</v>
+
+00:00:29.280 --> 00:00:31.990
+<v Speaker 2>and even people who are playing at the time, may not appreciate just</v>
+
+00:00:32.960 --> 00:00:36.240
+<v Speaker 2>how deep and broad Dominaria is.</v>
+
+00:00:36.240 --> 00:00:39.760
+<v Speaker 2>There is so much Dominaria in Dominaria.</v>
+
+00:00:39.760 --> 00:00:41.440
+<v Speaker 2>There's so much stuff there.</v>
+
+00:00:41.440 --> 00:00:45.920
+<v Speaker 1>Yeah, so the first thing we did was look at all of the sets,</v>
+
+00:00:45.920 --> 00:00:50.880
+<v Speaker 1>and there are about 28 Magic sets that were primarily set in Dominaria.</v>
+
+00:00:50.880 --> 00:00:53.760
+<v Speaker 1>Contrast that to some of our previous return to sets.</v>
+
+00:00:53.760 --> 00:00:58.720
+<v Speaker 1>When we returned to Ravnica, there had been three sets before that set in Ravnica.</v>
+
+00:00:58.720 --> 00:01:04.800
+<v Speaker 1>When we returned to Battle for Zendikar, there had been three sets set in Zendikar.</v>
+
+00:01:04.800 --> 00:01:09.040
+<v Speaker 1>So 28 sets was quite a lot to take in.</v>
+
+00:01:09.040 --> 00:01:12.560
+<v Speaker 2>Yep, and 43 novels and anthologies, comic books,</v>
+
+00:01:12.560 --> 00:01:17.920
+<v Speaker 2>and in-world history stretching back tens of millennia and geography as well.</v>
+
+00:01:17.920 --> 00:01:23.120
+<v Speaker 1>Yeah, so we kind of looked at all that stuff and looked at like what are the themes that</v>
+
+00:01:23.120 --> 00:01:26.950
+<v Speaker 1>Dominaria has that make it different from other sets.</v>
+
+00:01:26.950 --> 00:01:28.710
+<v Speaker 1>One thing we found was geography.</v>
+
+00:01:28.710 --> 00:01:34.230
+<v Speaker 1>One of the really cool things that we have at Wizards R&amp;D is this globe of Dominaria</v>
+
+00:01:34.230 --> 00:01:37.750
+<v Speaker 1>that Pete Venters made back in the misty ancient times.</v>
+
+00:01:37.750 --> 00:01:41.820
+<v Speaker 2>Yeah, Pete Venters was the head of what was then called the Continuity Team,</v>
+
+00:01:41.830 --> 00:01:44.150
+<v Speaker 2>and there were many, many different creative efforts going on.</v>
+
+00:01:44.150 --> 00:01:47.750
+<v Speaker 2>And he was one of the people who kind of whipped everything into shape.</v>
+
+00:01:47.750 --> 00:01:50.300
+<v Speaker 2>And the globe was kind of</v>
+
+00:01:50.710 --> 00:01:52.630
+<v Speaker 2>one of his big efforts to do that.</v>
+
+00:01:52.630 --> 00:01:57.990
+<v Speaker 2>So the coastlines that are on that globe, which he made, it's black on white,</v>
+
+00:01:57.990 --> 00:02:00.390
+<v Speaker 2>and he just made it out of a blank globe.</v>
+
+00:02:00.390 --> 00:02:04.230
+<v Speaker 2>The coastlines on that globe show up on maps in many, many different places.</v>
+
+00:02:04.230 --> 00:02:06.660
+<v Speaker 2>It really was all drawing from one source.</v>
+
+00:02:06.660 --> 00:02:09.860
+<v Speaker 1>So we looked at that, we knew we knew where Shiv was, we knew where Keld was,</v>
+
+00:02:09.860 --> 00:02:15.060
+<v Speaker 1>we knew where Benalia was, all these places had fixed locations in relation to each other.</v>
+
+00:02:15.060 --> 00:02:18.100
+<v Speaker 1>And so for a while we thought, oh maybe the theme is geography,</v>
+
+00:02:18.100 --> 00:02:23.700
+<v Speaker 1>maybe each country is represented by a color and they have alliances with each other</v>
+
+00:02:23.700 --> 00:02:25.460
+<v Speaker 1>and they're enemies with each other.</v>
+
+00:02:25.460 --> 00:02:30.260
+<v Speaker 1>But we played around with this and we played around with it and nothing quite fit together</v>
+
+00:02:30.260 --> 00:02:32.740
+<v Speaker 1>in a satisfying structure that way.</v>
+
+00:02:32.740 --> 00:02:36.980
+<v Speaker 2>Yeah and part of it was just that Dominaria is so huge and the places that you've heard of</v>
+
+00:02:36.980 --> 00:02:39.690
+<v Speaker 2>are just one small part of it really.</v>
+
+00:02:39.700 --> 00:02:43.220
+<v Speaker 2>You know we tried to group it by continent I remember and the continents it turns out are</v>
+
+00:02:43.220 --> 00:02:45.240
+<v Speaker 2>just names that most people don't know.</v>
+
+00:02:45.240 --> 00:02:48.120
+<v Speaker 2>Aerona and Terisiare and all that.</v>
+
+00:02:48.120 --> 00:02:50.680
+<v Speaker 1>Yeah, these are names that haven't shown up on a lot of card names,</v>
+
+00:02:50.680 --> 00:02:55.640
+<v Speaker 1>which is how most Magic players interact with Magic: The Gathering, is through the cards.</v>
+
+00:02:55.640 --> 00:02:59.880
+<v Speaker 1>So because Dominaria had been in so many sets,</v>
+
+00:02:59.880 --> 00:03:03.960
+<v Speaker 1>we knew that different audience members would have different expectations, right?</v>
+
+00:03:03.960 --> 00:03:08.600
+<v Speaker 1>Like some people would be really excited to see Benalish people.</v>
+
+00:03:08.600 --> 00:03:11.800
+<v Speaker 1>Some people would be really excited to see specific characters.</v>
+
+00:03:11.800 --> 00:03:15.800
+<v Speaker 1>Some people would be excited to see a mechanical theme that was familiar.</v>
+
+00:03:15.800 --> 00:03:19.960
+<v Speaker 1>And so we knew we had to cram a lot of stuff into this set.</v>
+
+00:03:19.960 --> 00:03:24.280
+<v Speaker 2>Yeah, and I know one of the concerns going in is as people heard from Mark Rosewater that</v>
+
+00:03:24.280 --> 00:03:27.320
+<v Speaker 2>we were going to try to give the set and the world a cohesive theme,</v>
+
+00:03:27.320 --> 00:03:29.070
+<v Speaker 2>one of the concerns was that we would</v>
+
+00:03:29.520 --> 00:03:33.350
+<v Speaker 2>over-, overconstrain, that we would make Dominaria too narrow.</v>
+
+00:03:33.920 --> 00:03:35.670
+<v Speaker 2>I don't think we did that.</v>
+
+00:03:36.080 --> 00:03:40.160
+<v Speaker 2>I feel pretty good about the breadth and variety that we were able to put in there.</v>
+
+00:03:40.160 --> 00:03:42.550
+<v Speaker 2>It's just one Magic set, but</v>
+
+00:03:42.960 --> 00:03:45.920
+<v Speaker 2>we were able to put a lot of different things in there creatively and mechanically.</v>
+
+00:03:45.920 --> 00:03:51.440
+<v Speaker 1>Right, but ultimately, a set full of a bunch of stuff isn't really enough for a</v>
+
+00:03:51.440 --> 00:03:52.960
+<v Speaker 1>design team to work with.</v>
+
+00:03:52.960 --> 00:03:58.880
+<v Speaker 1>We do need the set to be about a thing so that we can design something that feels,</v>
+
+00:03:58.880 --> 00:04:02.960
+<v Speaker 1>that has cohesive gameplay and evokes a certain mood.</v>
+
+00:04:02.960 --> 00:04:08.950
+<v Speaker 1>And we wanted to kind of rehabilitate Dominaria and bring it into line with</v>
+
+00:04:09.600 --> 00:04:13.170
+<v Speaker 1>our other planes that themselves have themes.</v>
+
+00:04:13.170 --> 00:04:18.450
+<v Speaker 1>Innistrad is the gothic horror plane, Ravnica is the city plane with the guilds.</v>
+
+00:04:18.450 --> 00:04:22.370
+<v Speaker 2>While at the same time, we didn't want to paint over what was already there or, again,</v>
+
+00:04:22.370 --> 00:04:26.050
+<v Speaker 2>make it feel, since the depth and breadth was part of the identity of Dominaria.</v>
+
+00:04:26.050 --> 00:04:32.040
+<v Speaker 1>Yeah, so ultimately, the thing that really distinguishes Dominaria</v>
+
+00:04:32.210 --> 00:04:36.290
+<v Speaker 1>from the other planes is the history of Dominaria.</v>
+
+00:04:36.290 --> 00:04:41.890
+<v Speaker 1>It has a history that stretches back from 1993 to the present, and then, you know,</v>
+
+00:04:41.890 --> 00:04:44.690
+<v Speaker 1>in-world stretches for thousands of years.</v>
+
+00:04:44.690 --> 00:04:45.810
+<v Speaker 2>Thousands and thousands of years.</v>
+
+00:04:45.810 --> 00:04:48.370
+<v Speaker 2>And like, you know, we started talking about that.</v>
+
+00:04:48.370 --> 00:04:52.210
+<v Speaker 2>Okay, Dominaria has a history theme because we've had so many sets on Dominaria,</v>
+
+00:04:52.210 --> 00:04:53.330
+<v Speaker 2>so many things have happened there.</v>
+
+00:04:53.330 --> 00:04:57.410
+<v Speaker 2>But we actually looked back, we looked at Antiquities, which was the first Magic set that</v>
+
+00:04:57.410 --> 00:05:00.760
+<v Speaker 2>really took a part of Dominaria and fleshed it out.</v>
+
+00:05:00.870 --> 00:05:06.550
+<v Speaker 2>And even in Antiquities, which was about Urza and Mishra digging up these Thran relics</v>
+
+00:05:06.550 --> 00:05:08.780
+<v Speaker 2>from this ancient Thran Empire</v>
+
+00:05:09.110 --> 00:05:12.620
+<v Speaker 2>and awakening the evil Phyrexians, even then,</v>
+
+00:05:12.710 --> 00:05:17.900
+<v Speaker 2>the very first Dominaria story was about delving deeper into Dominaria's history</v>
+
+00:05:18.390 --> 00:05:21.670
+<v Speaker 2>and being influenced by it both in good ways and in bad ways.</v>
+
+00:05:21.670 --> 00:05:25.510
+<v Speaker 1>And even just looking at the cards from Antiquities, reading the flavor text,</v>
+
+00:05:25.510 --> 00:05:30.790
+<v Speaker 1>that flavor text was written from a perspective farther into the future,</v>
+
+00:05:30.790 --> 00:05:36.470
+<v Speaker 1>looking back at Urza and Mishra, who themselves were looking back at the Thran.</v>
+
+00:05:36.470 --> 00:05:42.150
+<v Speaker 1>Right. So it was like the sort of idea of history was baked into</v>
+
+00:05:42.150 --> 00:05:43.110
+<v Speaker 1>Antiquities.</v>
+
+00:05:43.110 --> 00:05:46.300
+<v Speaker 2>Right. Whereas, you know, our other worlds, you know, and</v>
+
+00:05:47.270 --> 00:05:49.770
+<v Speaker 2>a lot of worlds, you know, you'll see that.</v>
+
+00:05:49.770 --> 00:05:51.770
+<v Speaker 2>Either they've kind of always been the way they are,</v>
+
+00:05:51.770 --> 00:05:54.170
+<v Speaker 2>or there will be a couple of big things in their past,</v>
+
+00:05:54.170 --> 00:05:57.290
+<v Speaker 2>like Zendikar has the sealing away of the Eldrazi, you know,</v>
+
+00:05:57.290 --> 00:05:58.490
+<v Speaker 2>and a couple of things related to that.</v>
+
+00:05:58.490 --> 00:06:01.850
+<v Speaker 2>But Dominaria just has this incredibly rich, deep history,</v>
+
+00:06:01.850 --> 00:06:06.330
+<v Speaker 2>so many things that have happened over, I mean, literally 20,000 years and then some.</v>
+
+00:06:06.330 --> 00:06:09.290
+<v Speaker 1>So if you take a look at Alpha,</v>
+
+00:06:09.290 --> 00:06:12.480
+<v Speaker 1>you have a lot of cool ideas that</v>
+
+00:06:12.890 --> 00:06:17.530
+<v Speaker 1>don't feel like they're necessarily part of a cohesive world in and of themselves from that</v>
+
+00:06:17.530 --> 00:06:20.010
+<v Speaker 1>set. It's just like, here's a bunch of cool cards.</v>
+
+00:06:20.010 --> 00:06:22.730
+<v Speaker 1>Few of them have any relationship to each other.</v>
+
+00:06:22.730 --> 00:06:25.930
+<v Speaker 1>Antiquities, everything has a relationship to each other.</v>
+
+00:06:25.930 --> 00:06:28.330
+<v Speaker 1>And then you get to the Weatherlight set,</v>
+
+00:06:28.330 --> 00:06:31.910
+<v Speaker 1>which sort of tied together all the stuff that had come before and said,</v>
+
+00:06:31.910 --> 00:06:36.550
+<v Speaker 1>All of this stuff from Alpha, from Antiquities, from The Dark, from Legends,</v>
+
+00:06:36.550 --> 00:06:38.870
+<v Speaker 1>all of this took place in the same world.</v>
+
+00:06:38.870 --> 00:06:40.310
+<v Speaker 1>And we're going to explore this world.</v>
+
+00:06:40.310 --> 00:06:41.750
+<v Speaker 1>It was the grand tour.</v>
+
+00:06:41.750 --> 00:06:47.260
+<v Speaker 1>The Weatherlight was flying to Benalia and to Llanowar and to</v>
+
+00:06:47.270 --> 00:06:49.420
+<v Speaker 1>New Argive,</v>
+
+00:06:50.310 --> 00:06:54.940
+<v Speaker 1>all these places that we'd seen in these different sets and tying it together.</v>
+
+00:06:54.950 --> 00:06:57.350
+<v Speaker 1>And then some other sets that really looked back.</v>
+
+00:06:57.350 --> 00:07:01.030
+<v Speaker 1>Urza's Saga block had these flashbacks to, you know,</v>
+
+00:07:01.030 --> 00:07:03.510
+<v Speaker 1>each color was set in a different time period.</v>
+
+00:07:03.510 --> 00:07:06.700
+<v Speaker 1>Some of them were in Dominaria, some of them were in other planes.</v>
+
+00:07:06.710 --> 00:07:12.340
+<v Speaker 1>But all of it sort of tying Urza's story from Antiquities into the</v>
+
+00:07:12.340 --> 00:07:18.420
+<v Speaker 1>Weatherlight story from Weatherlight onward and unifying that whole timeline</v>
+
+00:07:18.420 --> 00:07:19.060
+<v Speaker 1>essentially.</v>
+
+00:07:19.060 --> 00:07:22.970
+<v Speaker 2>Yeah, I didn't realize really until I was working on Dominaria</v>
+
+00:07:23.300 --> 00:07:29.380
+<v Speaker 2>how complex it is to figure out what plane and time period any given card from Urza's Saga</v>
+
+00:07:29.380 --> 00:07:30.890
+<v Speaker 2>block is.</v>
+
+00:07:31.220 --> 00:07:36.020
+<v Speaker 2>It's by color, by set, but then the artifacts are split up and it's just, there's a lot,</v>
+
+00:07:36.020 --> 00:07:37.450
+<v Speaker 2>there's a lot going on there.</v>
+
+00:07:37.540 --> 00:07:43.930
+<v Speaker 2>But yeah, Weatherlight and Urza's Saga block both reused a lot of these words.</v>
+
+00:07:44.100 --> 00:07:49.460
+<v Speaker 2>And a lot of the words that they reused, Benalish and Llanowar, Yavimaya,</v>
+
+00:07:49.460 --> 00:07:53.220
+<v Speaker 2>these were words that we went back to when it was time to make Dominaria because you might</v>
+
+00:07:53.220 --> 00:07:56.900
+<v Speaker 2>know about them if you were playing during Alpha or if you were playing during Weatherlight</v>
+
+00:07:56.900 --> 00:07:59.900
+<v Speaker 2>or if you were playing during Urza's Saga or if you were playing during Time Spiral.</v>
+
+00:07:59.900 --> 00:08:03.100
+<v Speaker 1>Alright, speaking of Time Spiral, there's another serious look back,</v>
+
+00:08:03.100 --> 00:08:04.460
+<v Speaker 1>especially the first set.</v>
+
+00:08:04.460 --> 00:08:09.180
+<v Speaker 1>Very much like here are all these characters that we're transporting through time into the</v>
+
+00:08:09.180 --> 00:08:10.220
+<v Speaker 1>present from the past.</v>
+
+00:08:10.220 --> 00:08:14.700
+<v Speaker 1>So we get to see lots of characters that were mentioned in card names and flavor text that</v>
+
+00:08:14.700 --> 00:08:18.380
+<v Speaker 1>we never got to see for one reason or another in those older Magic sets.</v>
+
+00:08:18.380 --> 00:08:21.020
+<v Speaker 2>Yep, people like Saffi Eriksdotter and Jaya Ballard.</v>
+
+00:08:21.020 --> 00:08:23.820
+<v Speaker 1>Yeah. So why Dominaria now?</v>
+
+00:08:23.820 --> 00:08:26.940
+<v Speaker 1>Why are we doing it in 2018?</v>
+
+00:08:26.940 --> 00:08:32.210
+<v Speaker 2>The 25th anniversary obviously was a driver for wanting to go back to Dominaria.</v>
+
+00:08:32.380 --> 00:08:36.540
+<v Speaker 2>I would say honestly that a lot of us wanted to go back to Dominaria and the 25th</v>
+
+00:08:36.540 --> 00:08:40.860
+<v Speaker 2>anniversary was a reason, but it's not like, well, it's the 25th anniversary.</v>
+
+00:08:40.860 --> 00:08:42.380
+<v Speaker 2>I guess we have to go back to Dominaria.</v>
+
+00:08:42.380 --> 00:08:43.500
+<v Speaker 2>A lot of us were excited about it.</v>
+
+00:08:43.500 --> 00:08:47.080
+<v Speaker 2>It's something I remember discussing with people before it was on the schedule,</v>
+
+00:08:47.080 --> 00:08:48.760
+<v Speaker 2>just in terms of like, gosh, wouldn't you know,</v>
+
+00:08:48.760 --> 00:08:51.080
+<v Speaker 2>wouldn't it be fun to kind of see everything rebuilt a little,</v>
+
+00:08:51.080 --> 00:08:56.830
+<v Speaker 2>deliver on the future that's hinted at in cards like New Benalia and Llanowar Reborn.</v>
+
+00:08:57.400 --> 00:09:01.560
+<v Speaker 2>But definitely, you know, going back for the 25th anniversary and being able to say,</v>
+
+00:09:01.560 --> 00:09:04.590
+<v Speaker 2>this is where it all began, this was Magic's original setting,</v>
+
+00:09:04.840 --> 00:09:07.240
+<v Speaker 2>we're going back there and looking at it in a new way.</v>
+
+00:09:07.240 --> 00:09:08.520
+<v Speaker 2>That was a big part of it.</v>
+
+00:09:08.520 --> 00:09:13.000
+<v Speaker 2>Of course, you know, we were able to establish during Origins that Liliana Vess is from</v>
+
+00:09:13.000 --> 00:09:14.270
+<v Speaker 2>Dominaria</v>
+
+00:09:14.680 --> 00:09:17.640
+<v Speaker 2>and that she's hunting down these four demons of hers.</v>
+
+00:09:17.640 --> 00:09:21.160
+<v Speaker 2>We would later reveal that one of them is also on Dominaria.</v>
+
+00:09:21.160 --> 00:09:26.200
+<v Speaker 2>And so that provided kind of the plot catalyst for our Gatewatch characters to come here.</v>
+
+00:09:26.200 --> 00:09:29.810
+<v Speaker 2>But there's plenty of other stuff going on on Dominaria right now as well.</v>
+
+00:09:29.810 --> 00:09:34.610
+<v Speaker 1>So as a game designer, my, you know, I was trying to think like,</v>
+
+00:09:34.610 --> 00:09:39.810
+<v Speaker 1>how do you express this idea of history of the past as it relates to the present?</v>
+
+00:09:39.810 --> 00:09:42.770
+<v Speaker 1>How do you express that in gameplay terms?</v>
+
+00:09:42.770 --> 00:09:48.050
+<v Speaker 1>Because I want players to interact with this world and see the past as they're interacting</v>
+
+00:09:48.050 --> 00:09:49.890
+<v Speaker 1>with the cards that are in the present.</v>
+
+00:09:49.890 --> 00:09:54.290
+<v Speaker 1>So I was thinking about what are some different mechanical spaces that could represent</v>
+
+00:09:54.290 --> 00:09:55.730
+<v Speaker 1>stuff from the past.</v>
+
+00:09:55.730 --> 00:09:59.320
+<v Speaker 1>The most natural place to go for me</v>
+
+00:09:59.650 --> 00:10:02.610
+<v Speaker 1>is into the graveyard, have graveyard mechanics,</v>
+
+00:10:02.610 --> 00:10:07.330
+<v Speaker 1>because the graveyard literally represents what has happened in the past of this game of</v>
+
+00:10:07.330 --> 00:10:11.880
+<v Speaker 1>Magic. Everything, you know, all the spells I cast are in the graveyard now.</v>
+
+00:10:11.880 --> 00:10:16.760
+<v Speaker 1>All the creatures who were here earlier but are now dead are in this graveyard.</v>
+
+00:10:16.760 --> 00:10:21.720
+<v Speaker 1>And so the graveyard serves as a metaphorical repository of the past.</v>
+
+00:10:21.720 --> 00:10:24.040
+<v Speaker 2>That sounds great. Why wouldn't we do that?</v>
+
+00:10:24.040 --> 00:10:28.600
+<v Speaker 1>Right. However, we had just done Shadows over Innistrad recently,</v>
+
+00:10:28.600 --> 00:10:30.360
+<v Speaker 1>which was a graveyard theme set.</v>
+
+00:10:30.360 --> 00:10:34.440
+<v Speaker 1>And then we did Amonkhet recently, which is a graveyard theme set.</v>
+
+00:10:34.440 --> 00:10:38.600
+<v Speaker 1>And we didn't want to just get into this cadence where every few months we do a graveyard</v>
+
+00:10:38.600 --> 00:10:43.960
+<v Speaker 1>set because then Standard is always about graveyards for the whole time.</v>
+
+00:10:43.960 --> 00:10:49.560
+<v Speaker 1>And so we really needed to find a different approach to how to depict</v>
+
+00:10:49.560 --> 00:10:50.440
+<v Speaker 1>the past here.</v>
+
+00:10:50.440 --> 00:10:53.560
+<v Speaker 2>And notably, some people on the design team, including Richard Garfield,</v>
+
+00:10:53.560 --> 00:10:57.560
+<v Speaker 2>were not entirely happy with the metaphor of graveyard as past anyway.</v>
+
+00:10:57.560 --> 00:11:01.470
+<v Speaker 2>Richard was always wanting to kind of poke beyond that and say, you know,</v>
+
+00:11:01.480 --> 00:11:03.240
+<v Speaker 2>the graveyard is the recent past.</v>
+
+00:11:03.240 --> 00:11:04.750
+<v Speaker 2>It's stuff that just happened.</v>
+
+00:11:04.760 --> 00:11:08.040
+<v Speaker 2>What about the larger idea of history and how we remember things?</v>
+
+00:11:08.040 --> 00:11:08.590
+<v Speaker 2>And</v>
+
+00:11:08.920 --> 00:11:13.640
+<v Speaker 2>it was him pushing on that idea that helped get us to the design for sagas,</v>
+
+00:11:13.640 --> 00:11:18.590
+<v Speaker 2>which ended up being a tremendous vehicle for showing Dominaria's past on Magic cards.</v>
+
+00:11:18.760 --> 00:11:21.640
+<v Speaker 1>Historically we've shown these sort of ancient artifacts.</v>
+
+00:11:21.640 --> 00:11:25.800
+<v Speaker 1>In previous Dominarian sets, a lot of the time if an artifact card showed up,</v>
+
+00:11:25.800 --> 00:11:31.320
+<v Speaker 1>especially in Antiquities, it represented some object that had been made millennia ago</v>
+
+00:11:31.320 --> 00:11:34.010
+<v Speaker 1>that had been unearthed and it was an object of great power.</v>
+
+00:11:34.010 --> 00:11:39.930
+<v Speaker 1>This contrasts to like Mirrodin where artifacts are almost like biological in origin</v>
+
+00:11:39.930 --> 00:11:44.730
+<v Speaker 1>or Kaladesh where artifacts represent some fresh new invention that's very exciting.</v>
+
+00:11:44.730 --> 00:11:47.050
+<v Speaker 1>Dominaria doesn't have that kind of stuff.</v>
+
+00:11:47.050 --> 00:11:49.050
+<v Speaker 1>It has ancient artifacts.</v>
+
+00:11:49.050 --> 00:11:53.450
+<v Speaker 1>So we thought that having a deck with lots of artifacts would be a great way to go with</v>
+
+00:11:53.450 --> 00:11:58.970
+<v Speaker 1>that. And then another way to represent the past is having legendary creatures who are</v>
+
+00:11:58.970 --> 00:12:01.370
+<v Speaker 1>either immortal or very long-lived,</v>
+
+00:12:01.370 --> 00:12:05.450
+<v Speaker 1>which Dominaria happens to have a lot of those people for some reason or another,</v>
+
+00:12:05.450 --> 00:12:07.290
+<v Speaker 1>or they're descendants, right?</v>
+
+00:12:07.290 --> 00:12:08.480
+<v Speaker 1>We could have</v>
+
+00:12:09.050 --> 00:12:13.210
+<v Speaker 1>a new hero in the mold of Gerrard Capashen.</v>
+
+00:12:13.210 --> 00:12:17.770
+<v Speaker 1>We could have a new Umezawa, a descendant of Tetsuo Umezawa.</v>
+
+00:12:17.770 --> 00:12:21.550
+<v Speaker 2>Yeah. Pretty early on in the design process,</v>
+
+00:12:21.550 --> 00:12:25.790
+<v Speaker 2>the creative team identified that a legendary a legendary theme would be a really cool</v>
+
+00:12:25.790 --> 00:12:26.350
+<v Speaker 2>thing.</v>
+
+00:12:26.350 --> 00:12:28.340
+<v Speaker 1>That's right, you were pushing from that very early.</v>
+
+00:12:29.150 --> 00:12:31.070
+<v Speaker 1>I don't know, Kelly, I don't know if that's gonna work.</v>
+
+00:12:31.070 --> 00:12:32.990
+<v Speaker 1>We tried that once and it wasn't so great.</v>
+
+00:12:32.990 --> 00:12:34.590
+<v Speaker 2>That's right, and I honestly didn't think it would work.</v>
+
+00:12:34.590 --> 00:12:37.870
+<v Speaker 2>I was thinking maybe a light theme, maybe a small cycle of things or whatever.</v>
+
+00:12:37.870 --> 00:12:40.830
+<v Speaker 2>But we definitely talked about how like, oh, that would really kind of tie everything</v>
+
+00:12:40.830 --> 00:12:44.350
+<v Speaker 2>together. The English meaning of the word legendary really gets at this,</v>
+
+00:12:44.350 --> 00:12:46.830
+<v Speaker 2>this idea of either larger-than-life characters,</v>
+
+00:12:46.830 --> 00:12:50.430
+<v Speaker 2>people who have done great things in the past or who are doing great things now or who have</v>
+
+00:12:50.430 --> 00:12:52.030
+<v Speaker 2>ties to people from the past.</v>
+
+00:12:52.030 --> 00:12:56.020
+<v Speaker 2>That was one way to tie it all together, and it ended up being, of course,</v>
+
+00:12:56.190 --> 00:13:00.350
+<v Speaker 2>the thing we did, both a little bit of that artifact theme and then a lot of that legendary</v>
+
+00:13:00.350 --> 00:13:04.510
+<v Speaker 2>theme, which was just creatively everything I wanted from the set's mechanics.</v>
+
+00:13:04.510 --> 00:13:05.600
+<v Speaker 2>So I was very happy.</v>
+
+00:13:05.600 --> 00:13:07.760
+<v Speaker 1>And then the thing that you mentioned, sagas,</v>
+
+00:13:07.760 --> 00:13:09.840
+<v Speaker 1>was something we didn't come up with early on.</v>
+
+00:13:09.840 --> 00:13:12.800
+<v Speaker 1>This was something that happened well into vision design.</v>
+
+00:13:12.800 --> 00:13:16.400
+<v Speaker 1>But the idea of what are the stories people tell themselves?</v>
+
+00:13:16.400 --> 00:13:20.480
+<v Speaker 1>What are the history books people have in the present day of Dominaria?</v>
+
+00:13:20.480 --> 00:13:23.840
+<v Speaker 1>What's on the tapestry hanging on the wall in the castle?</v>
+
+00:13:23.840 --> 00:13:25.200
+<v Speaker 1>What does it have on it?</v>
+
+00:13:25.200 --> 00:13:30.720
+<v Speaker 1>And so those sagas represent each different culture's version of what's the</v>
+
+00:13:30.720 --> 00:13:32.800
+<v Speaker 1>most important story from the past.</v>
+
+00:13:32.800 --> 00:13:38.320
+<v Speaker 1>Obviously, we went pretty deep on making those cards very different and unique and</v>
+
+00:13:38.320 --> 00:13:38.960
+<v Speaker 1>beautiful.</v>
+
+00:13:38.960 --> 00:13:44.480
+<v Speaker 2>Yeah, yeah. With all of their art representing in-universe art objects that depict</v>
+
+00:13:44.480 --> 00:13:50.720
+<v Speaker 2>Dominarian history and their titles reflecting the titles of written works or songs,</v>
+
+00:13:50.720 --> 00:13:53.990
+<v Speaker 2>poems, plays that depict Dominarian history.</v>
+
+00:13:53.990 --> 00:13:59.580
+<v Speaker 1>So, there was a risk with all of this backward looking that we would become</v>
+
+00:13:59.910 --> 00:14:01.270
+<v Speaker 1>too inaccessible.</v>
+
+00:14:01.270 --> 00:14:06.630
+<v Speaker 1>Like, this would be a big inside joke for, instead of being an inside joke for Melvins,</v>
+
+00:14:06.630 --> 00:14:09.990
+<v Speaker 1>like Time Spiral was, it would be an inside joke for Vorthoses.</v>
+
+00:14:09.990 --> 00:14:12.940
+<v Speaker 1>And so, we knew that we needed to sort of temper</v>
+
+00:14:13.590 --> 00:14:18.710
+<v Speaker 1>all of this navel-gazing with something that would ensure that the set would be accessible</v>
+
+00:14:18.710 --> 00:14:23.670
+<v Speaker 1>to all Magic players, not just highly enfranchised, long-time Magic players.</v>
+
+00:14:23.670 --> 00:14:27.670
+<v Speaker 2>Right, and also, as we talked about history, some people in the building expressed concern</v>
+
+00:14:27.670 --> 00:14:31.670
+<v Speaker 2>that it sounded sleepy, that you know, we're talking about libraries and archaeological</v>
+
+00:14:31.670 --> 00:14:32.780
+<v Speaker 2>digs and</v>
+
+00:14:33.670 --> 00:14:35.830
+<v Speaker 2>monuments and tapestries and stuff.</v>
+
+00:14:35.830 --> 00:14:37.430
+<v Speaker 2>And they're like, Yeah, okay, but whatever.</v>
+
+00:14:37.430 --> 00:14:38.710
+<v Speaker 1>You have anything cool?</v>
+
+00:14:38.710 --> 00:14:40.230
+<v Speaker 1>Do you have anything action-packed?</v>
+
+00:14:40.230 --> 00:14:43.500
+<v Speaker 2>Which, you know, like libraries are cool.</v>
+
+00:14:43.910 --> 00:14:45.290
+<v Speaker 2>But, you know, I. Fair point.</v>
+
+00:14:45.290 --> 00:14:48.570
+<v Speaker 2>We have to show things happening on Magic cards, and it was obviously never our intention</v>
+
+00:14:48.570 --> 00:14:51.450
+<v Speaker 2>to suggest that nothing was going on on Dominaria now,</v>
+
+00:14:51.450 --> 00:14:54.890
+<v Speaker 2>but we did still need an answer for what people were doing on Dominaria now,</v>
+
+00:14:54.890 --> 00:14:58.890
+<v Speaker 2>besides just looking at paintings in museums and going, gosh, Dominaria,</v>
+
+00:14:58.890 --> 00:14:59.850
+<v Speaker 2>what a great history.</v>
+
+00:14:59.850 --> 00:15:04.650
+<v Speaker 1>Yeah, and and so like you look at the genesis of Magic, you look at Alpha,</v>
+
+00:15:04.650 --> 00:15:09.370
+<v Speaker 1>and I feel like that is sort of the expression of fantasy, resonant fantasy.</v>
+
+00:15:09.370 --> 00:15:14.970
+<v Speaker 1>Alpha was dripping in flavor, and I think that as Magic evolved during that Dominaria</v>
+
+00:15:14.970 --> 00:15:19.770
+<v Speaker 1>period, it moved farther and farther away from that kind of resonant fantasy until you get</v>
+
+00:15:19.770 --> 00:15:25.290
+<v Speaker 1>all the way to like Odyssey block where it's just like, I don't know what this is about.</v>
+
+00:15:25.290 --> 00:15:28.160
+<v Speaker 1>It's all about cards changing zones or something.</v>
+
+00:15:28.330 --> 00:15:30.700
+<v Speaker 1>And that obviously is not very accessible.</v>
+
+00:15:30.700 --> 00:15:32.780
+<v Speaker 1>It is sort of very meta in a way.</v>
+
+00:15:32.780 --> 00:15:37.740
+<v Speaker 1>You know, looking to Alpha as sort of our touchstone for what is the overall feeling and</v>
+
+00:15:37.740 --> 00:15:43.180
+<v Speaker 1>mood here, you know, resonant fantasies, fantasy tropes, but not generic.</v>
+
+00:15:43.180 --> 00:15:46.140
+<v Speaker 1>Right. There's nothing generic about Llanowar Elves.</v>
+
+00:15:46.140 --> 00:15:49.500
+<v Speaker 1>That's right. It's like, I've never seen an elf like that anywhere else,</v>
+
+00:15:49.500 --> 00:15:52.300
+<v Speaker 1>and I doubt I ever will see one anywhere else like it.</v>
+
+00:15:52.300 --> 00:15:55.660
+<v Speaker 1>So, you know, Magic's own unique take on fantasy.</v>
+
+00:15:55.660 --> 00:15:58.140
+<v Speaker 2>Right. We've, of course, looked back to Alpha before.</v>
+
+00:15:58.140 --> 00:16:01.420
+<v Speaker 2>We looked at Alpha a lot when we were talking about M10.</v>
+
+00:16:01.420 --> 00:16:06.060
+<v Speaker 2>And the game as a whole, I think, has focused more on resonance in the last couple years.</v>
+
+00:16:06.060 --> 00:16:06.850
+<v Speaker 2>But</v>
+
+00:16:07.170 --> 00:16:11.570
+<v Speaker 2>in order to showcase different vibrant fantasy worlds that you've never seen before,</v>
+
+00:16:11.570 --> 00:16:16.050
+<v Speaker 2>we dip into different cultural inspirations, we dip into different fantasy tropes.</v>
+
+00:16:16.050 --> 00:16:17.890
+<v Speaker 2>And in doing that, every time we do that,</v>
+
+00:16:17.890 --> 00:16:22.850
+<v Speaker 2>we're moving away from that kind of chewy center of fantasy stuff.</v>
+
+00:16:22.850 --> 00:16:26.050
+<v Speaker 2>Not to say that Western fantasy is the purest expression of Magic,</v>
+
+00:16:26.050 --> 00:16:29.800
+<v Speaker 2>but it is where it started and it is where a lot of our tropes are rooted.</v>
+
+00:16:29.810 --> 00:16:34.290
+<v Speaker 2>I think we do ourselves a lot of good when we explore the edges of those things.</v>
+
+00:16:34.290 --> 00:16:39.330
+<v Speaker 2>For the 25th anniversary, for Dominaria, it was time to come home in that sense.</v>
+
+00:16:39.330 --> 00:16:43.970
+<v Speaker 2>And so we had both the top-down fantasy stuff that Magic had from the very beginning.</v>
+
+00:16:43.970 --> 00:16:47.730
+<v Speaker 2>Two-headed giants and dragons and wizards and all that.</v>
+
+00:16:47.730 --> 00:16:53.330
+<v Speaker 2>We also had this small stock of weird but resonant Magic-specific creatures</v>
+
+00:16:53.330 --> 00:16:55.480
+<v Speaker 2>that have accrued along the way.</v>
+
+00:16:55.490 --> 00:16:57.810
+<v Speaker 2>You know, things like Kavu and homarids.</v>
+
+00:16:57.810 --> 00:16:59.570
+<v Speaker 1>I was very excited about a homarid.</v>
+
+00:16:59.570 --> 00:17:02.290
+<v Speaker 2>Yeah, yeah, that was a thing I kept expecting someone to stop me from doing,</v>
+
+00:17:02.290 --> 00:17:04.450
+<v Speaker 2>and nobody I I was like, so we're gonna have a homarid.</v>
+
+00:17:04.450 --> 00:17:05.250
+<v Speaker 2>Who's gonna stop me?</v>
+
+00:17:05.250 --> 00:17:06.130
+<v Speaker 1>It wasn't gonna be me.</v>
+
+00:17:06.130 --> 00:17:07.570
+<v Speaker 2>Who's gonna stop me from putting a homarid in?</v>
+
+00:17:07.570 --> 00:17:09.250
+<v Speaker 1>I think I put it in the set in the first place.</v>
+
+00:17:09.250 --> 00:17:10.210
+<v Speaker 2>Yeah, you probably did.</v>
+
+00:17:10.210 --> 00:17:14.370
+<v Speaker 2>You probably did. But yes, I I really wanted a homarid in and um nobody didn't want a</v>
+
+00:17:14.370 --> 00:17:15.410
+<v Speaker 2>homarid in, it turns out.</v>
+
+00:17:15.410 --> 00:17:17.330
+<v Speaker 2>It's one of those things no one's actually trying to kill.</v>
+
+00:17:17.330 --> 00:17:18.680
+<v Speaker 2>So so</v>
+
+00:17:19.010 --> 00:17:20.600
+<v Speaker 2>have a homarid, yeah.</v>
+
+00:17:20.610 --> 00:17:24.530
+<v Speaker 2>But so we so we had both all of these kind of generally resonant things as well as these</v>
+
+00:17:24.530 --> 00:17:27.250
+<v Speaker 2>things that we're digging up from Magic's past to draw on.</v>
+
+00:17:27.250 --> 00:17:29.730
+<v Speaker 1>Alright, well I feel like we've talked about the design a lot.</v>
+
+00:17:29.730 --> 00:17:32.770
+<v Speaker 1>We haven't had a chance to talk very much about the worldbuilding process,</v>
+
+00:17:32.770 --> 00:17:36.690
+<v Speaker 1>which you led the world guide team and the exploratory worldbuilding team?</v>
+
+00:17:36.690 --> 00:17:38.450
+<v Speaker 2>Yeah, I was the worldbuilding lead.</v>
+
+00:17:38.450 --> 00:17:43.970
+<v Speaker 2>Mark Winters was the lead art director on Dominaria and he and I very early on kind of</v>
+
+00:17:43.970 --> 00:17:49.170
+<v Speaker 2>established our hive mind link and just arrived at a vision for the set that at times no</v>
+
+00:17:49.170 --> 00:17:54.850
+<v Speaker 2>one else quite understood, but we were given a lot of rein because there's so much to</v>
+
+00:17:54.850 --> 00:17:59.570
+<v Speaker 2>Dominaria and we had sunk our teeth into it so deep that he and I knew where we were going.</v>
+
+00:17:59.570 --> 00:18:01.730
+<v Speaker 2>There were a couple parts of what I wanted that he didn't get,</v>
+
+00:18:01.730 --> 00:18:05.010
+<v Speaker 2>a couple parts of what he wanted that I didn't get, but we trusted each other.</v>
+
+00:18:05.010 --> 00:18:09.170
+<v Speaker 2>It was a phenomenal collaboration between me and Mark and of course a lot of other people.</v>
+
+00:18:09.170 --> 00:18:13.330
+<v Speaker 2>We had Tyler Jacobson and Sam Burley as concept artists working on the set.</v>
+
+00:18:13.330 --> 00:18:15.880
+<v Speaker 2>Christine Choi later joined us as well.</v>
+
+00:18:15.900 --> 00:18:19.260
+<v Speaker 2>Concept artists working on the set quite a lot, which informed the look.</v>
+
+00:18:19.260 --> 00:18:19.810
+<v Speaker 2>And</v>
+
+00:18:20.140 --> 00:18:24.700
+<v Speaker 2>Aaron Forsythe, senior director of Magic R&amp;D, popped in at our worldbuilding meetings,</v>
+
+00:18:24.700 --> 00:18:25.740
+<v Speaker 2>which was a little unusual.</v>
+
+00:18:25.740 --> 00:18:30.380
+<v Speaker 2>That doesn't usually happen, but it turns out he cares about Dominaria a lot.</v>
+
+00:18:30.380 --> 00:18:32.460
+<v Speaker 2>And he wasn't dictating to us or anything,</v>
+
+00:18:32.460 --> 00:18:35.890
+<v Speaker 2>but he was there to tell us what was important to him</v>
+
+00:18:36.300 --> 00:18:38.140
+<v Speaker 2>that we not lose sight of.</v>
+
+00:18:38.140 --> 00:18:41.340
+<v Speaker 2>He, I think, was one of the first people to say the phrase get the band back together.</v>
+
+00:18:41.340 --> 00:18:45.100
+<v Speaker 2>I think he might have been the first one to champion that idea, get the band back together,</v>
+
+00:18:45.100 --> 00:18:48.050
+<v Speaker 2>which would become this idea of gather legends.</v>
+
+00:18:48.460 --> 00:18:51.730
+<v Speaker 2>And of course, Squee is there in part</v>
+
+00:18:52.140 --> 00:18:53.650
+<v Speaker 2>to make Aaron happy.</v>
+
+00:18:54.390 --> 00:18:56.950
+<v Speaker 2>Now, Squee's immortal, you can't get rid of him, as we all know.</v>
+
+00:18:56.950 --> 00:18:58.390
+<v Speaker 2>So, that was the team.</v>
+
+00:18:58.390 --> 00:19:02.310
+<v Speaker 2>And before we were working on Dominaria, before Dominaria was on the schedule,</v>
+
+00:19:02.310 --> 00:19:06.780
+<v Speaker 2>before I was actually on the creative team, at some point it just occurred to me to think:</v>
+
+00:19:06.870 --> 00:19:08.390
+<v Speaker 2>how would we go back to Dominaria?</v>
+
+00:19:08.390 --> 00:19:09.430
+<v Speaker 2>What would that look like?</v>
+
+00:19:09.430 --> 00:19:15.180
+<v Speaker 2>And I had this kind of brief vision of a fantasy world with wizards and castles</v>
+
+00:19:15.190 --> 00:19:18.790
+<v Speaker 2>where if you dig six feet down, you hit rusted metal.</v>
+
+00:19:18.790 --> 00:19:23.750
+<v Speaker 1>Right. I remember during one of the, for some PowerPoint presentation,</v>
+
+00:19:23.750 --> 00:19:26.620
+<v Speaker 1>I made a geological strata</v>
+
+00:19:26.950 --> 00:19:32.310
+<v Speaker 1>diagram, and like down at the bottom was like the Thran Dynamo buried in the lowest layer,</v>
+
+00:19:32.310 --> 00:19:37.820
+<v Speaker 1>and then the layer above that had like Mishra's War Machine, and above that was like</v>
+
+00:19:38.150 --> 00:19:40.540
+<v Speaker 1>the Icy Manipulator and things.</v>
+
+00:19:40.790 --> 00:19:41.750
+<v Speaker 1>It was a lot of fun.</v>
+
+00:19:41.750 --> 00:19:42.110
+<v Speaker 1>Right.</v>
+
+00:19:42.110 --> 00:19:47.310
+<v Speaker 2>Now of course, you can't actually can't actually paint that as an illustration.</v>
+
+00:19:47.310 --> 00:19:51.630
+<v Speaker 2>That idea of, well, if you were to take this illustration of a perfectly normal looking</v>
+
+00:19:51.630 --> 00:19:54.190
+<v Speaker 2>fantasy world and dig six feet down, you would hit rusted metal.</v>
+
+00:19:54.190 --> 00:19:55.310
+<v Speaker 2>Isn't that interesting?</v>
+
+00:19:55.310 --> 00:20:01.070
+<v Speaker 2>Well, so what Mark Winters was then in charge of was taking that idea of this</v>
+
+00:20:01.070 --> 00:20:03.310
+<v Speaker 2>bright fantasy world with this apocalyptic,</v>
+
+00:20:03.310 --> 00:20:08.590
+<v Speaker 2>almost science fiction past and making that visualizable by putting the reminders of the</v>
+
+00:20:08.590 --> 00:20:12.430
+<v Speaker 2>apocalyptic past, not underground where you can't see them because that's stupid,</v>
+
+00:20:12.430 --> 00:20:14.350
+<v Speaker 2>but in the distance on the far horizon.</v>
+
+00:20:14.350 --> 00:20:18.110
+<v Speaker 2>You know, we started talking about Dominaria as this fantasy world with knights and wizards</v>
+
+00:20:18.110 --> 00:20:21.230
+<v Speaker 2>and castles and crashed spaceships all over the place.</v>
+
+00:20:21.230 --> 00:20:25.230
+<v Speaker 2>So there's all this evidence of apocalyptic technology and everything,</v>
+
+00:20:25.230 --> 00:20:29.390
+<v Speaker 2>but in a world that has rebuilt along more traditional fantasy lines.</v>
+
+00:20:29.390 --> 00:20:30.890
+<v Speaker 2>That was really what we wanted to capture.</v>
+
+00:20:30.890 --> 00:20:35.450
+<v Speaker 2>In terms of emotional touch points, we really like this idea of returning home.</v>
+
+00:20:35.450 --> 00:20:38.720
+<v Speaker 2>You know, Magic comes home was the notion.</v>
+
+00:20:38.810 --> 00:20:43.210
+<v Speaker 2>I think our graphic designer, Liz Leo, was the one who said, welcome home.</v>
+
+00:20:43.210 --> 00:20:45.130
+<v Speaker 2>And it's like, oh yeah, that's really good.</v>
+
+00:20:45.130 --> 00:20:48.730
+<v Speaker 2>You know, we also talked about this idea of visiting a famous place for the first time.</v>
+
+00:20:48.730 --> 00:20:52.330
+<v Speaker 2>You know, like, oh, if you weren't actually playing during Dominaria,</v>
+
+00:20:52.330 --> 00:20:54.810
+<v Speaker 2>you've heard of Llanowar Elves.</v>
+
+00:20:54.810 --> 00:20:56.730
+<v Speaker 2>You've maybe played with it in a core set.</v>
+
+00:20:56.730 --> 00:20:59.450
+<v Speaker 2>Serra Angel, which we were able to put in the set.</v>
+
+00:20:59.450 --> 00:21:02.490
+<v Speaker 2>Shivan Dragon, you've heard of these things, but where do they all come from?</v>
+
+00:21:02.490 --> 00:21:04.000
+<v Speaker 2>What is Shiv?</v>
+
+00:21:04.090 --> 00:21:05.930
+<v Speaker 2>Who was Serra and who else worships her?</v>
+
+00:21:05.930 --> 00:21:07.760
+<v Speaker 2>We were able to dig into those things.</v>
+
+00:21:07.820 --> 00:21:12.300
+<v Speaker 2>We did talk during design about how colors would interact with the past.</v>
+
+00:21:12.300 --> 00:21:15.500
+<v Speaker 2>You know, white would want to preserve it and blue would study it.</v>
+
+00:21:15.500 --> 00:21:17.020
+<v Speaker 2>Black would exploit it.</v>
+
+00:21:17.020 --> 00:21:22.140
+<v Speaker 2>Red abandon or reforge it, and green kind of remembering it to bear witness to things.</v>
+
+00:21:22.140 --> 00:21:26.860
+<v Speaker 2>Green, because so much of Dominaria's past has been apocalyptic and technological in</v>
+
+00:21:26.860 --> 00:21:31.090
+<v Speaker 2>nature, green has a less happy relationship with it.</v>
+
+00:21:31.740 --> 00:21:37.660
+<v Speaker 2>Those ideas were of varying utility for us in kind of designing</v>
+
+00:21:37.660 --> 00:21:39.260
+<v Speaker 2>the creative elements of those colors.</v>
+
+00:21:39.260 --> 00:21:42.780
+<v Speaker 2>I don't know how much they were useful to you in designing cards.</v>
+
+00:21:42.780 --> 00:21:44.370
+<v Speaker 1>They were definitely helpful.</v>
+
+00:21:45.420 --> 00:21:51.020
+<v Speaker 1>It's good to have a sort of idea of what is red doing in this world that kind of</v>
+
+00:21:51.020 --> 00:21:54.010
+<v Speaker 1>distinguishes it from what it's doing in every other world.</v>
+
+00:21:54.010 --> 00:21:55.450
+<v Speaker 1>It's good to have a little bit of focus.</v>
+
+00:21:55.450 --> 00:21:59.130
+<v Speaker 1>It usually doesn't have a huge impact on the overall set,</v>
+
+00:21:59.130 --> 00:22:03.370
+<v Speaker 1>but it definitely just makes things feel a little bit different if you just focus a little</v>
+
+00:22:03.370 --> 00:22:04.970
+<v Speaker 1>bit in one direction or the other.</v>
+
+00:22:04.970 --> 00:22:07.850
+<v Speaker 2>Yeah, so that you're not sitting down to make something like Kaladesh and just going,</v>
+
+00:22:07.850 --> 00:22:10.970
+<v Speaker 2>so artifacts at the top of every color's list of things to do.</v>
+
+00:22:10.970 --> 00:22:13.040
+<v Speaker 2>You've got different ways they relate to them.</v>
+
+00:22:13.050 --> 00:22:16.890
+<v Speaker 2>Of those ideas, the one that I think comes out the most in the finished product is the idea</v>
+
+00:22:16.890 --> 00:22:19.360
+<v Speaker 2>of black exploiting the past.</v>
+
+00:22:19.370 --> 00:22:21.210
+<v Speaker 2>That was just a really interesting idea.</v>
+
+00:22:21.210 --> 00:22:22.810
+<v Speaker 2>It was a take on black we hadn't seen before.</v>
+
+00:22:22.810 --> 00:22:25.210
+<v Speaker 2>That in this world, black does care about history.</v>
+
+00:22:25.210 --> 00:22:29.450
+<v Speaker 2>That as personified by the Demonlord Belzenlok and his evil Cabal,</v>
+
+00:22:29.450 --> 00:22:32.160
+<v Speaker 2>they care about history a lot.</v>
+
+00:22:32.410 --> 00:22:38.700
+<v Speaker 2>Belzenlok wants to take credit for every bad thing that's ever happened in Dominarian</v>
+
+00:22:38.700 --> 00:22:40.540
+<v Speaker 2>history, he wants to say, oh, you know,</v>
+
+00:22:40.540 --> 00:22:43.980
+<v Speaker 2>that great famine and this great war and that apocalypse, oh, yeah, that was me.</v>
+
+00:22:43.980 --> 00:22:47.890
+<v Speaker 2>The Lord of the Wastes, the Walker in Night, yeah, yeah, that was me.</v>
+
+00:22:47.900 --> 00:22:52.540
+<v Speaker 2>So early, early on in design, I came to the set designer Dave Humpherys and I said,</v>
+
+00:22:52.540 --> 00:22:57.820
+<v Speaker 2>you know, I would love for there to be a like a black vanilla common, no abilities,</v>
+
+00:22:57.820 --> 00:23:01.340
+<v Speaker 2>that's small. It's like not like a 4/7 or whatever, like we make it sometimes,</v>
+
+00:23:01.340 --> 00:23:06.860
+<v Speaker 2>not a Catacomb Slug, but like a 2/2 with lots of room for flavor text so that it can</v>
+
+00:23:06.860 --> 00:23:09.410
+<v Speaker 2>be this like Cabal</v>
+
+00:23:10.390 --> 00:23:15.030
+<v Speaker 2>Evangel extolling Belzenlok's many, many titles, and Dave did that for me.</v>
+
+00:23:15.030 --> 00:23:16.150
+<v Speaker 2>He kept that in the set.</v>
+
+00:23:16.150 --> 00:23:20.710
+<v Speaker 2>It is in the final set as Cabal Evangel, and it is,</v>
+
+00:23:20.710 --> 00:23:22.230
+<v Speaker 2>and flavor text writer A.E.</v>
+
+00:23:22.230 --> 00:23:25.830
+<v Speaker 2>Marling helped me out with a specific list of titles to arrive at,</v>
+
+00:23:25.830 --> 00:23:30.060
+<v Speaker 2>and that was just something I knew I wanted from the beginning, and we got it.</v>
+
+00:23:30.070 --> 00:23:34.870
+<v Speaker 2>So we pursued these ideas of resonant fantasy, deep history,</v>
+
+00:23:34.870 --> 00:23:36.470
+<v Speaker 2>and vibrant renewal.</v>
+
+00:23:36.470 --> 00:23:39.900
+<v Speaker 2>Those were the three big ideas that we arrived at.</v>
+
+00:23:40.230 --> 00:23:45.820
+<v Speaker 2>History as this background, high fantasy and drawing on fantasy tropes as this foreground.</v>
+
+00:23:46.150 --> 00:23:48.470
+<v Speaker 2>You know, I know certainly for the design team,</v>
+
+00:23:48.470 --> 00:23:53.590
+<v Speaker 2>it was an opportunity to create new mechanical expressions of famous tropes.</v>
+
+00:23:53.590 --> 00:23:57.100
+<v Speaker 1>Yeah, I mean, it was definitely our desire to,</v>
+
+00:23:57.480 --> 00:23:59.720
+<v Speaker 1>not to do what Time Spiral did.</v>
+
+00:23:59.720 --> 00:24:01.630
+<v Speaker 1>We kind of wanted to</v>
+
+00:24:01.960 --> 00:24:06.520
+<v Speaker 1>make the designs feel a little more forward-looking in their expression.</v>
+
+00:24:06.520 --> 00:24:12.120
+<v Speaker 1>So, you know, finding new ways to express old creative concepts was kind of our</v>
+
+00:24:12.120 --> 00:24:14.360
+<v Speaker 1>byword. We made some exceptions here and there.</v>
+
+00:24:14.360 --> 00:24:16.600
+<v Speaker 1>We made a few Time Spiral-y designs here and there.</v>
+
+00:24:16.600 --> 00:24:20.120
+<v Speaker 1>There are a couple. But in general, yeah,</v>
+
+00:24:20.120 --> 00:24:23.160
+<v Speaker 1>we were trying to make it feel a little more progressive.</v>
+
+00:24:23.160 --> 00:24:25.960
+<v Speaker 2>Yeah, Dominaria gives us a card called Two-Headed Giant.</v>
+
+00:24:25.960 --> 00:24:27.800
+<v Speaker 2>There wasn't a Magic card just called Two-Headed Giant.</v>
+
+00:24:27.800 --> 00:24:28.680
+<v Speaker 2>We've never made that card before.</v>
+
+00:24:28.680 --> 00:24:31.320
+<v Speaker 2>Who knew? On the history front, it was really,</v>
+
+00:24:31.320 --> 00:24:34.760
+<v Speaker 2>really important to Mark Winters and myself that when we went back to Dominaria,</v>
+
+00:24:34.760 --> 00:24:39.320
+<v Speaker 2>it felt like it was really Dominaria, not a generic fantasy world with the right names</v>
+
+00:24:39.320 --> 00:24:41.640
+<v Speaker 2>slapped on. You know, Time Spiral had all these cute,</v>
+
+00:24:41.640 --> 00:24:44.840
+<v Speaker 2>very specific nods to old art and old terms and everything.</v>
+
+00:24:44.840 --> 00:24:47.470
+<v Speaker 2>But if you kind of pan out and look at the whole thing,</v>
+
+00:24:47.540 --> 00:24:52.020
+<v Speaker 2>it really was pretty visually homogeneous that all of the white-aligned things had the same</v>
+
+00:24:52.020 --> 00:24:53.450
+<v Speaker 2>sort of look.</v>
+
+00:24:53.940 --> 00:24:55.450
+<v Speaker 1>Whether they were from</v>
+
+00:24:55.940 --> 00:25:00.580
+<v Speaker 1>Korlis or Foriys or whatever, just on opposite sides of the globe,</v>
+
+00:25:00.580 --> 00:25:01.620
+<v Speaker 1>they had the same costume.</v>
+
+00:25:01.620 --> 00:25:04.500
+<v Speaker 2>Right, which is, you know, I mean, that's a consequence of how we build our world guides</v>
+
+00:25:04.500 --> 00:25:08.180
+<v Speaker 2>and everything, and also a consequence of the fact that everything was salt and death,</v>
+
+00:25:08.180 --> 00:25:11.460
+<v Speaker 2>and so whatever distinct costuming they had, it like rotted away or whatever,</v>
+
+00:25:11.460 --> 00:25:13.530
+<v Speaker 2>because Time Spiral was a bummer.</v>
+
+00:25:13.620 --> 00:25:14.170
+<v Speaker 2>But</v>
+
+00:25:15.060 --> 00:25:19.540
+<v Speaker 2>my favorite fact about Time Spiral is that in the entire set, including the forests,</v>
+
+00:25:19.540 --> 00:25:21.530
+<v Speaker 2>there is one leaf.</v>
+
+00:25:22.280 --> 00:25:24.760
+<v Speaker 2>There's one leaf in all of Time Spiral.</v>
+
+00:25:24.760 --> 00:25:28.830
+<v Speaker 2>It's on Yavimaya Dryad, and Rebecca Guay just couldn't help herself.</v>
+
+00:25:29.000 --> 00:25:31.640
+<v Speaker 2>Anyway, things are a little different this time.</v>
+
+00:25:31.640 --> 00:25:34.840
+<v Speaker 2>So we wanted to make sure that we really looked at how things had been before.</v>
+
+00:25:34.840 --> 00:25:36.920
+<v Speaker 2>So we dug back into some of the art.</v>
+
+00:25:36.920 --> 00:25:40.920
+<v Speaker 2>We searched Gatherer for things with Benalia or Benalish or Capashen in the name,</v>
+
+00:25:40.920 --> 00:25:42.680
+<v Speaker 2>for example, or flavor text.</v>
+
+00:25:42.680 --> 00:25:44.440
+<v Speaker 2>And we just kind of panned through it all.</v>
+
+00:25:44.440 --> 00:25:47.480
+<v Speaker 2>We just sort of looked at it and we tried to pick out common themes.</v>
+
+00:25:47.480 --> 00:25:52.110
+<v Speaker 2>And we noticed, for example, that cards with those words in them had a lot of plate armor,</v>
+
+00:25:52.120 --> 00:25:54.920
+<v Speaker 2>that there was a lot of fabric mixed in with the plate armor,</v>
+
+00:25:54.920 --> 00:25:57.960
+<v Speaker 2>and that a number of them had stained glass themes.</v>
+
+00:25:57.960 --> 00:25:59.390
+<v Speaker 2>We also knew from</v>
+
+00:25:59.880 --> 00:26:03.820
+<v Speaker 2>some of the lore and from a few pieces of art that Benalish really liked sevens of things.</v>
+
+00:26:03.820 --> 00:26:08.060
+<v Speaker 2>Seven Benalish noble houses formerly called clans and so they they really like sevens of</v>
+
+00:26:08.060 --> 00:26:11.980
+<v Speaker 2>things. You can see um on Capashen Standard from Urza's Destiny.</v>
+
+00:26:11.980 --> 00:26:15.820
+<v Speaker 2>You can see a tower with seven windows which is the symbol of House Capashen.</v>
+
+00:26:15.820 --> 00:26:19.100
+<v Speaker 2>So we did that for Benalia, for Keld, for Llanowar, for Serra,</v>
+
+00:26:19.100 --> 00:26:22.700
+<v Speaker 2>and we tried to pick out commonalities and say okay, what's the core of this thing?</v>
+
+00:26:22.700 --> 00:26:27.980
+<v Speaker 2>If I were to ask you, describe to me a Llanowar elf, what are the three things you'd say?</v>
+
+00:26:27.980 --> 00:26:33.500
+<v Speaker 2>And then we were able to give those things to our concept artists and make make a</v>
+
+00:26:33.500 --> 00:26:36.850
+<v Speaker 2>new take on that, a more modern take on that, because</v>
+
+00:26:37.180 --> 00:26:38.060
+<v Speaker 2>it was inconsistent.</v>
+
+00:26:38.060 --> 00:26:41.580
+<v Speaker 2>It was across many, many years and many, many different art teams and art styles.</v>
+
+00:26:41.580 --> 00:26:43.900
+<v Speaker 2>If you looked at all of the things with Keldon in their name,</v>
+
+00:26:43.900 --> 00:26:45.740
+<v Speaker 2>they didn't actually look of a piece.</v>
+
+00:26:45.740 --> 00:26:48.700
+<v Speaker 2>But you could find the things that most of them had and go for those.</v>
+
+00:26:48.700 --> 00:26:51.420
+<v Speaker 2>Buckles. Dominaria has a lot of buckles.</v>
+
+00:26:51.420 --> 00:26:52.780
+<v Speaker 2>Llanowar Elves have buckles.</v>
+
+00:26:52.780 --> 00:26:53.900
+<v Speaker 2>Keldons have buckles.</v>
+
+00:26:53.900 --> 00:26:54.780
+<v Speaker 1>This is the 90s.</v>
+
+00:26:54.780 --> 00:26:56.060
+<v Speaker 2>It's Buckles Matter World.</v>
+
+00:26:56.060 --> 00:26:57.570
+<v Speaker 2>I don't know. So</v>
+
+00:26:58.060 --> 00:27:00.130
+<v Speaker 2>we looked at all these commonalities.</v>
+
+00:27:00.540 --> 00:27:03.260
+<v Speaker 2>Of course, with one concept push, we couldn't fit everything in.</v>
+
+00:27:03.260 --> 00:27:05.740
+<v Speaker 2>Some of my favorite things ended up on the cutting room floor.</v>
+
+00:27:05.740 --> 00:27:07.020
+<v Speaker 2>There's no Viashino in the set.</v>
+
+00:27:07.020 --> 00:27:08.610
+<v Speaker 2>That was very painful to me.</v>
+
+00:27:08.700 --> 00:27:10.620
+<v Speaker 2>But Concept Push has a limited amount of time.</v>
+
+00:27:10.620 --> 00:27:13.500
+<v Speaker 2>There were a number of things we were able to solve at the card-by-card level.</v>
+
+00:27:13.500 --> 00:27:16.940
+<v Speaker 2>I felt it was really important to get Djinns in, for example.</v>
+
+00:27:16.940 --> 00:27:17.570
+<v Speaker 1>Yeah,</v>
+
+00:27:17.900 --> 00:27:18.940
+<v Speaker 1>that was exciting to me.</v>
+
+00:27:18.940 --> 00:27:24.300
+<v Speaker 1>Like the idea that, no, Sphinxes aren't the iconic creature in blue in Dominaria.</v>
+
+00:27:24.300 --> 00:27:25.020
+<v Speaker 1>Djinns are.</v>
+
+00:27:25.020 --> 00:27:28.290
+<v Speaker 2>Yeah, do you remember when Magic's first blue Sphinx was printed?</v>
+
+00:27:28.590 --> 00:27:30.590
+<v Speaker 1>Uh yeah, it was in Ravnica.</v>
+
+00:27:30.590 --> 00:27:32.750
+<v Speaker 2>It was in Ravnica in 2005.</v>
+
+00:27:32.750 --> 00:27:35.630
+<v Speaker 2>So Blue Sphinx is not a part of Dominaria's history at all.</v>
+
+00:27:35.630 --> 00:27:37.140
+<v Speaker 2>We ended up having one because</v>
+
+00:27:37.950 --> 00:27:41.700
+<v Speaker 2>there was one in Coldsnap, Vexing Sphinx, which vexed me somewhat.</v>
+
+00:27:42.590 --> 00:27:45.790
+<v Speaker 2>So I did end up putting a Sphinx in, but it still didn't feel like they were blue's iconic.</v>
+
+00:27:45.790 --> 00:27:52.260
+<v Speaker 2>So I pushed hard for Djinns as playing into Dominaria's history in the game,</v>
+
+00:27:52.270 --> 00:27:58.420
+<v Speaker 2>which Mark Winters reluctantly agreed to, mumbling something about Smoke Pants.</v>
+
+00:27:58.750 --> 00:28:02.030
+<v Speaker 2>But Tyler spent a lot of time on them, I believe it was Tyler.</v>
+
+00:28:02.030 --> 00:28:05.390
+<v Speaker 2>Then we had artists do an excellent job with them in the set.</v>
+
+00:28:05.390 --> 00:28:07.070
+<v Speaker 2>So we wanted to show what had come before.</v>
+
+00:28:07.070 --> 00:28:09.390
+<v Speaker 2>It was also really important to show vibrant renewal.</v>
+
+00:28:09.390 --> 00:28:14.570
+<v Speaker 2>Every time we've gone back to Dominaria, it's been worse than before, almost uniformly.</v>
+
+00:28:14.570 --> 00:28:15.770
+<v Speaker 1>If possible, yes.</v>
+
+00:28:15.770 --> 00:28:19.610
+<v Speaker 2>If at all possible. Like, I think Mirage was nicer than Time Spiral.</v>
+
+00:28:19.610 --> 00:28:22.970
+<v Speaker 2>It was like brighter and happier, but like, other than that, it's just worse every time.</v>
+
+00:28:22.970 --> 00:28:24.330
+<v Speaker 2>It's like, hey, remember, Dominaria?</v>
+
+00:28:24.330 --> 00:28:25.770
+<v Speaker 2>Yeah, it's covered in glaciers now.</v>
+
+00:28:25.770 --> 00:28:27.850
+<v Speaker 2>Like, hey, remember that nice metal armor people had?</v>
+
+00:28:27.850 --> 00:28:30.010
+<v Speaker 2>Yeah, now they're out of metal, so they wear wicker.</v>
+
+00:28:30.010 --> 00:28:31.450
+<v Speaker 2>Hey, remember that wicker armor?</v>
+
+00:28:31.450 --> 00:28:34.810
+<v Speaker 2>All the plants died, it's rags now, and they don't have any noses.</v>
+
+00:28:34.810 --> 00:28:37.770
+<v Speaker 2>Like, it just keeps getting worse.</v>
+
+00:28:37.770 --> 00:28:38.730
+<v Speaker 2>Like, what if, hold on.</v>
+
+00:28:38.730 --> 00:28:42.010
+<v Speaker 2>And in fact, actually, I found an article by Matt Cavotta,</v>
+
+00:28:42.010 --> 00:28:47.290
+<v Speaker 2>who wrote about flavor on the website for a long time and who was on the team that I'm on</v>
+
+00:28:47.290 --> 00:28:50.250
+<v Speaker 2>for quite some time. Found an article by him in 2007.</v>
+
+00:28:50.250 --> 00:28:53.930
+<v Speaker 1>We'd want to go back to this thing that we nostalgically fondly remember,</v>
+
+00:28:53.930 --> 00:28:56.250
+<v Speaker 1>but that wouldn't be intellectually honest.</v>
+
+00:28:56.250 --> 00:28:56.650
+<v Speaker 1>That's right.</v>
+
+00:28:56.650 --> 00:28:59.840
+<v Speaker 2>That's right. It's just like, you know, you just think of.</v>
+
+00:29:00.010 --> 00:29:02.320
+<v Speaker 2>You know, mom and apple pie and</v>
+
+00:29:02.650 --> 00:29:05.690
+<v Speaker 2>going back home, but folks, that's just not how it is.</v>
+
+00:29:05.690 --> 00:29:12.080
+<v Speaker 2>Even through that article, his longing for the nicer version of Dominaria was palpable.</v>
+
+00:29:12.170 --> 00:29:12.970
+<v Speaker 2>And that's what we wanted.</v>
+
+00:29:12.970 --> 00:29:13.840
+<v Speaker 2>That's what we're doing.</v>
+
+00:29:16.410 --> 00:29:17.530
+<v Speaker 2>Yes, yes.</v>
+
+00:29:17.530 --> 00:29:21.690
+<v Speaker 2>So we focused on this vibrant renewal and showing Dominaria better for once.</v>
+
+00:29:21.690 --> 00:29:25.370
+<v Speaker 2>We talked about how if Time Spiral was post-apocalyptic, Dominaria, the set,</v>
+
+00:29:25.370 --> 00:29:27.530
+<v Speaker 2>would be post-post-apocalyptic.</v>
+
+00:29:27.530 --> 00:29:30.730
+<v Speaker 2>We talked about how Dominaria's past had these science fiction elements,</v>
+
+00:29:30.730 --> 00:29:35.710
+<v Speaker 2>and we talked about a post-science fiction fantasy, this idea of crashed spaceships.</v>
+
+00:29:35.710 --> 00:29:41.070
+<v Speaker 2>And rather than focusing kind of slavishly on what early Magic was and exactly how it</v>
+
+00:29:41.070 --> 00:29:44.030
+<v Speaker 2>looked, we wanted to focus on how it felt.</v>
+
+00:29:44.030 --> 00:29:46.510
+<v Speaker 2>On this exciting and magical world, you know,</v>
+
+00:29:46.510 --> 00:29:52.110
+<v Speaker 2>hinting at a deep history but ripe for new explorations where there's weird stuff too.</v>
+
+00:29:52.110 --> 00:29:56.590
+<v Speaker 2>We really really wanted it to look better for once and uh I I am incredibly pleased with</v>
+
+00:29:56.590 --> 00:29:59.140
+<v Speaker 2>how it looks. We were able to revamp the Thallids</v>
+
+00:29:59.470 --> 00:30:02.430
+<v Speaker 2>which were my my very favorite when I was uh a kid.</v>
+
+00:30:02.430 --> 00:30:03.870
+<v Speaker 1>And the homarids look great.</v>
+
+00:30:03.870 --> 00:30:04.990
+<v Speaker 2>The homarids look great.</v>
+
+00:30:04.990 --> 00:30:08.030
+<v Speaker 2>Jehan Choo is the artist who did the homarid in Dominaria.</v>
+
+00:30:08.030 --> 00:30:11.550
+<v Speaker 2>Uh we actually found him because he'd been doing fan art of homarids.</v>
+
+00:30:11.550 --> 00:30:14.750
+<v Speaker 2>Um and he just did an excellent job with the the creature design there.</v>
+
+00:30:14.750 --> 00:30:18.950
+<v Speaker 2>I love it. Those Urborg spirit villages as well was something that Winters always had a</v>
+
+00:30:18.950 --> 00:30:21.180
+<v Speaker 2>clear vision of in his head.</v>
+
+00:30:21.270 --> 00:30:22.620
+<v Speaker 2>And I didn't really</v>
+
+00:30:23.190 --> 00:30:23.670
+<v Speaker 2>understand it,</v>
+
+00:30:23.670 --> 00:30:27.430
+<v Speaker 1>but it's good that there's some new stuff.</v>
+
+00:30:27.430 --> 00:30:30.630
+<v Speaker 1>We have to keep going forward even while we're looking backward, right?</v>
+
+00:30:30.630 --> 00:30:33.510
+<v Speaker 2>That's right. And we asked ourselves, you know, what new things are there?</v>
+
+00:30:33.510 --> 00:30:34.390
+<v Speaker 2>Because there are new things.</v>
+
+00:30:34.390 --> 00:30:35.510
+<v Speaker 2>We brought a lot of things back.</v>
+
+00:30:35.510 --> 00:30:38.860
+<v Speaker 2>We erred on the side of bringing back things people would know and love.</v>
+
+00:30:38.950 --> 00:30:40.630
+<v Speaker 2>But we wanted to show some new things too.</v>
+
+00:30:40.630 --> 00:30:43.910
+<v Speaker 2>And we were also asking ourselves, you know, what does renewal look like in Urborg?</v>
+
+00:30:43.910 --> 00:30:46.710
+<v Speaker 2>Yeah. What is new life in a place that's mostly death?</v>
+
+00:30:46.710 --> 00:30:47.510
+<v Speaker 2>That's how we got there.</v>
+
+00:30:47.510 --> 00:30:50.380
+<v Speaker 1>All right. Well, we have some questions from the audience.</v>
+
+00:30:50.410 --> 00:30:55.930
+<v Speaker 1>Every episode for this Dominaria series we're gonna have a history question and a geography</v>
+
+00:30:55.930 --> 00:31:01.690
+<v Speaker 1>question. So uh Shana Driscoll asks what happened to the slivers post-Time</v>
+
+00:31:01.690 --> 00:31:03.530
+<v Speaker 1>Spiral? Are they still around?</v>
+
+00:31:03.530 --> 00:31:05.850
+<v Speaker 2>Uh yeah, when we announced we were going back to Dominaria,</v>
+
+00:31:05.850 --> 00:31:09.290
+<v Speaker 2>a lot of people started talking about slivers and how obviously Dominaria must be overrun</v>
+
+00:31:09.290 --> 00:31:10.490
+<v Speaker 2>by slivers by now.</v>
+
+00:31:10.490 --> 00:31:12.890
+<v Speaker 2>They're these terrifying super predators.</v>
+
+00:31:12.890 --> 00:31:14.570
+<v Speaker 2>So they're not in the set.</v>
+
+00:31:14.570 --> 00:31:15.770
+<v Speaker 2>Why aren't they in the set?</v>
+
+00:31:15.770 --> 00:31:16.810
+<v Speaker 2>Let's start there.</v>
+
+00:31:16.810 --> 00:31:21.370
+<v Speaker 1>Well the thing with slivers is that you need a lot of them because each sliver makes the</v>
+
+00:31:21.370 --> 00:31:23.930
+<v Speaker 1>other slivers more powerful, it gives them abilities.</v>
+
+00:31:23.930 --> 00:31:27.040
+<v Speaker 1>So you need to have a a good variety of slivers in a set.</v>
+
+00:31:27.040 --> 00:31:30.000
+<v Speaker 1>Once you have one, you need a bunch because they need to give each other cool abilities.</v>
+
+00:31:30.000 --> 00:31:31.680
+<v Speaker 1>That's what's fun about slivers.</v>
+
+00:31:31.680 --> 00:31:36.800
+<v Speaker 1>And so that means you're looking at like 15 slivers minimum.</v>
+
+00:31:36.800 --> 00:31:37.920
+<v Speaker 1>Minimum. Right.</v>
+
+00:31:37.920 --> 00:31:38.960
+<v Speaker 1>Conceivably much more.</v>
+
+00:31:38.960 --> 00:31:41.360
+<v Speaker 1>I don't remember how many Time Spiral had in it, but it was a lot.</v>
+
+00:31:41.360 --> 00:31:44.950
+<v Speaker 2>It was a lot. Yeah, and we didn't want to take up that much space on</v>
+
+00:31:45.360 --> 00:31:49.360
+<v Speaker 2>one kind of creature with kind of really one fairly constrained visual design.</v>
+
+00:31:49.360 --> 00:31:51.280
+<v Speaker 2>Obviously, there are many different kinds of slivers.</v>
+
+00:31:51.280 --> 00:31:55.280
+<v Speaker 1>One of our big goals, one of the reasons we landed on the theme that we did was because we</v>
+
+00:31:55.280 --> 00:31:57.600
+<v Speaker 1>want to show lots and lots of different things.</v>
+
+00:31:57.600 --> 00:31:59.600
+<v Speaker 2>Yeah. So slivers take up a lot of space.</v>
+
+00:31:59.600 --> 00:32:03.200
+<v Speaker 2>We did have a saga design for a while that was based on the Riptide Project and made sliver</v>
+
+00:32:03.200 --> 00:32:09.130
+<v Speaker 2>tokens. But without Slivers to pump them, it was like, well, they're just 1/1s.</v>
+
+00:32:09.300 --> 00:32:11.530
+<v Speaker 2>We're not really making anybody happy with this.</v>
+
+00:32:11.860 --> 00:32:14.340
+<v Speaker 2>So, alright, so in-world, what happened to them?</v>
+
+00:32:14.340 --> 00:32:17.860
+<v Speaker 2>Well, something I want to stress is that just because something doesn't appear in Dominaria</v>
+
+00:32:17.860 --> 00:32:21.300
+<v Speaker 2>the set, that does not mean that it is no longer present on Dominaria the World.</v>
+
+00:32:21.300 --> 00:32:22.980
+<v Speaker 2>Dominaria the World is huge.</v>
+
+00:32:22.980 --> 00:32:25.140
+<v Speaker 2>It is two and a half times the size of Earth.</v>
+
+00:32:25.140 --> 00:32:30.740
+<v Speaker 2>There are entire countries and regions and continents that we showed you one thing from.</v>
+
+00:32:30.740 --> 00:32:36.180
+<v Speaker 2>New Argive is this bustling modern nation, and we showed you a dude.</v>
+
+00:32:36.180 --> 00:32:39.860
+<v Speaker 2>There's plenty more to show and explore on Dominaria, and we will do that in the future.</v>
+
+00:32:39.860 --> 00:32:44.020
+<v Speaker 2>So don't assume that just because you didn't see Viashino or didn't see Cephalids or didn't</v>
+
+00:32:44.020 --> 00:32:44.570
+<v Speaker 2>see</v>
+
+00:32:44.900 --> 00:32:46.980
+<v Speaker 2>or didn't see Slivers, that they are dead.</v>
+
+00:32:46.980 --> 00:32:49.700
+<v Speaker 2>That would have been no way, no way.</v>
+
+00:32:49.700 --> 00:32:51.940
+<v Speaker 2>And hey, maybe we'll go back and you'll see them again.</v>
+
+00:32:51.940 --> 00:32:53.140
+<v Speaker 2>So, what's going on with them?</v>
+
+00:32:53.140 --> 00:32:56.190
+<v Speaker 2>They are still alive somewhere.</v>
+
+00:32:56.190 --> 00:32:57.710
+<v Speaker 2>They are terrifying predators.</v>
+
+00:32:57.710 --> 00:33:00.430
+<v Speaker 2>My assumption is that in the wake of the Mending,</v>
+
+00:33:00.430 --> 00:33:06.190
+<v Speaker 2>there was a communal effort by people who like to live in places to drive</v>
+
+00:33:06.190 --> 00:33:08.500
+<v Speaker 2>the slivers out of those places.</v>
+
+00:33:08.590 --> 00:33:12.510
+<v Speaker 2>And so that the places that we're pointing the camera at, Llanowar and Keld and Benalia,</v>
+
+00:33:12.510 --> 00:33:13.710
+<v Speaker 2>you don't see a lot of slivers.</v>
+
+00:33:13.710 --> 00:33:15.950
+<v Speaker 1>These are the great civilizations of Dominaria.</v>
+
+00:33:15.950 --> 00:33:20.190
+<v Speaker 2>Right, right. And they thought, okay, these packs of hive-minded,</v>
+
+00:33:20.190 --> 00:33:24.900
+<v Speaker 2>shape-shifting super-predators are just not what we want in our streets.</v>
+
+00:33:25.070 --> 00:33:27.540
+<v Speaker 2>And they were able to push them out.</v>
+
+00:33:27.630 --> 00:33:31.070
+<v Speaker 2>You have the distant continent of Otaria, which is where Odyssey and Onslaught Block took</v>
+
+00:33:31.070 --> 00:33:31.470
+<v Speaker 2>place.</v>
+
+00:33:31.470 --> 00:33:34.640
+<v Speaker 1>Right, and last time we saw that, pretty much everyone had left.</v>
+
+00:33:34.640 --> 00:33:38.720
+<v Speaker 2>Right, it was a mess and there were slivers there because they got resurrected by a science</v>
+
+00:33:38.720 --> 00:33:40.310
+<v Speaker 2>project gone wrong.</v>
+
+00:33:40.400 --> 00:33:41.600
+<v Speaker 2>So there may well.</v>
+
+00:33:41.600 --> 00:33:44.320
+<v Speaker 2>We really didn't point the camera at Otaria because it's so,</v>
+
+00:33:44.320 --> 00:33:47.040
+<v Speaker 2>it is pretty barren now as far as we know.</v>
+
+00:33:47.040 --> 00:33:49.520
+<v Speaker 2>It's a bit of terra incognita.</v>
+
+00:33:49.520 --> 00:33:52.000
+<v Speaker 2>So there could be a lot of slivers there.</v>
+
+00:33:52.000 --> 00:33:54.240
+<v Speaker 2>All right, geography question of the week.</v>
+
+00:33:54.240 --> 00:33:59.840
+<v Speaker 2>Samuel Brazzel asks, please explain the plate tectonics of Dominaria.</v>
+
+00:33:59.840 --> 00:34:02.720
+<v Speaker 2>Also, what are the leading theories for lunar formation?</v>
+
+00:34:02.720 --> 00:34:04.800
+<v Speaker 2>How many planets are in Dominaria's solar system?</v>
+
+00:34:04.800 --> 00:34:06.160
+<v Speaker 2>Do they ever see comets?</v>
+
+00:34:06.160 --> 00:34:07.520
+<v Speaker 2>Tell me about space.</v>
+
+00:34:07.520 --> 00:34:12.660
+<v Speaker 1>All right, so Dominaria is a planet two and a half times the size of Earth.</v>
+
+00:34:12.660 --> 00:34:17.380
+<v Speaker 1>However, its gravity is approximately the same as Earth.</v>
+
+00:34:17.380 --> 00:34:18.660
+<v Speaker 1>Why is this?</v>
+
+00:34:18.660 --> 00:34:20.260
+<v Speaker 1>We don't actually know.</v>
+
+00:34:20.260 --> 00:34:22.980
+<v Speaker 1>Nobody's bothered to explain it because it wasn't important.</v>
+
+00:34:22.980 --> 00:34:26.020
+<v Speaker 2>There's an old document that I believe Pete Venters wrote that says that the secrets lie</v>
+
+00:34:26.020 --> 00:34:27.220
+<v Speaker 2>deep within the planet's core.</v>
+
+00:34:27.220 --> 00:34:27.860
+<v Speaker 2>Right.</v>
+
+00:34:27.860 --> 00:34:29.770
+<v Speaker 1>There are a few clues.</v>
+
+00:34:29.940 --> 00:34:34.010
+<v Speaker 1>If you read all of the novels about Dominaria, which I have done,</v>
+
+00:34:34.100 --> 00:34:40.250
+<v Speaker 1>you'll discover that large water-filled tunnels were discovered underneath both Otaria</v>
+
+00:34:40.260 --> 00:34:43.220
+<v Speaker 1>and Sukurvia, which is over in Jamuraa.</v>
+
+00:34:43.220 --> 00:34:45.060
+<v Speaker 1>So there may be more of these tunnels everywhere.</v>
+
+00:34:45.060 --> 00:34:48.580
+<v Speaker 1>Maybe there are just like huge amounts of tunnels crisscrossing everywhere,</v>
+
+00:34:48.580 --> 00:34:53.700
+<v Speaker 1>which would reduce the mass of the planet compared to the density of the planet when</v>
+
+00:34:53.700 --> 00:34:54.790
+<v Speaker 1>compared to Earth.</v>
+
+00:34:54.790 --> 00:35:00.310
+<v Speaker 1>There's like large areas of intense volcanism around places like Shiv and the islands off</v>
+
+00:35:00.310 --> 00:35:02.070
+<v Speaker 1>the southern coast of Jamuraa.</v>
+
+00:35:02.070 --> 00:35:06.230
+<v Speaker 1>So that indicates, you know, there's there's something weird going on down there.</v>
+
+00:35:06.230 --> 00:35:08.470
+<v Speaker 1>I'm not gonna pretend to understand what it is.</v>
+
+00:35:08.470 --> 00:35:11.180
+<v Speaker 1>I'm not a hollow Earth scientist, but</v>
+
+00:35:11.670 --> 00:35:14.230
+<v Speaker 2>and I'm not a fantasy geologist, so I dunno.</v>
+
+00:35:14.230 --> 00:35:19.190
+<v Speaker 1>Yeah, we do know that there are plate tectonics similar to how Earth's work.</v>
+
+00:35:19.190 --> 00:35:23.340
+<v Speaker 1>Pete Venters, who we mentioned earlier, did a lot of work on this.</v>
+
+00:35:23.590 --> 00:35:29.590
+<v Speaker 1>The Dominaria globe has plate boundaries written on it and arrows indicating</v>
+
+00:35:29.590 --> 00:35:31.670
+<v Speaker 1>which plate is moving in which direction.</v>
+
+00:35:31.670 --> 00:35:34.620
+<v Speaker 1>So clearly he did a lot of work on this.</v>
+
+00:35:35.240 --> 00:35:41.550
+<v Speaker 1>It was not especially well reflected in the later worldbuilding, though, after he left.</v>
+
+00:35:41.960 --> 00:35:46.200
+<v Speaker 1>I don't think that the globe was consulted when people were deciding where to put</v>
+
+00:35:46.200 --> 00:35:50.920
+<v Speaker 1>mountains. You know, there's a big plate boundary that goes right through the middle of</v>
+
+00:35:50.920 --> 00:35:53.560
+<v Speaker 1>Yavimaya in the Invasion novels.</v>
+
+00:35:53.560 --> 00:35:55.240
+<v Speaker 1>That's where all the Kavu came out.</v>
+
+00:35:55.240 --> 00:35:57.880
+<v Speaker 1>There's no little red line going through Yavimaya on the globe.</v>
+
+00:35:57.880 --> 00:36:01.310
+<v Speaker 1>So unfortunately, it was not maintained.</v>
+
+00:36:01.400 --> 00:36:03.870
+<v Speaker 1>So the plane of Dominaria.</v>
+
+00:36:03.960 --> 00:36:05.720
+<v Speaker 1>Different planes have different cosmologies.</v>
+
+00:36:05.720 --> 00:36:11.480
+<v Speaker 1>Theros has a Homeric cosmology where it has a flat world with waterfalls going off the side</v>
+
+00:36:11.480 --> 00:36:13.950
+<v Speaker 1>and rivers around it on the outside.</v>
+
+00:36:13.960 --> 00:36:17.600
+<v Speaker 1>Dominaria is much more conventional, you know, despite being...</v>
+
+00:36:17.600 --> 00:36:19.200
+<v Speaker 1>Some kind of weird hollow planet.</v>
+
+00:36:19.200 --> 00:36:21.440
+<v Speaker 1>It is otherwise fairly Earth-like.</v>
+
+00:36:21.440 --> 00:36:22.960
+<v Speaker 1>It's in a solar system.</v>
+
+00:36:22.960 --> 00:36:26.400
+<v Speaker 1>We don't really know anything about what's outside of that solar system,</v>
+
+00:36:26.400 --> 00:36:28.480
+<v Speaker 1>but there are planets.</v>
+
+00:36:28.480 --> 00:36:33.840
+<v Speaker 1>We don't know exactly how many, but I will give you the name of one of those planets.</v>
+
+00:36:33.840 --> 00:36:38.400
+<v Speaker 1>One of the more innermore planets closer to the Sun is called Jinuoe.</v>
+
+00:36:38.400 --> 00:36:39.440
+<v Speaker 2>That is mind-blowing.</v>
+
+00:36:39.440 --> 00:36:43.280
+<v Speaker 2>Yeah, yeah. I will take this opportunity to mention a question that I get on Twitter a lot.</v>
+
+00:36:43.280 --> 00:36:44.560
+<v Speaker 2>Planes are not planets.</v>
+
+00:36:44.560 --> 00:36:47.520
+<v Speaker 2>You cannot get in a rocket ship and travel from Ravnica to Theros.</v>
+
+00:36:47.520 --> 00:36:49.840
+<v Speaker 2>That's just not how that works.</v>
+
+00:36:49.840 --> 00:36:54.400
+<v Speaker 2>Dominaria is a plane that contains a planet that matters that's called Dominaria,</v>
+
+00:36:54.400 --> 00:36:58.070
+<v Speaker 2>and then a bunch of planets that don't matter that are called things like Jinuoe.</v>
+
+00:36:58.240 --> 00:37:01.280
+<v Speaker 2>So it has conventional space, and I guess somebody on Dominaria could-I mean,</v>
+
+00:37:01.280 --> 00:37:03.707
+<v Speaker 2>people on Dominaria have launched into space, in fact.</v>
+
+00:37:03.707 --> 00:37:05.880
+<v Speaker 1>Right, yeah. So Dominaria has two moons.</v>
+
+00:37:05.880 --> 00:37:09.480
+<v Speaker 1>They have lots of names based on the different cultures,</v>
+
+00:37:09.480 --> 00:37:15.080
+<v Speaker 1>but the most common names that we usually see are the Null Moon for the smaller moon and</v>
+
+00:37:15.080 --> 00:37:17.480
+<v Speaker 1>the Mist Moon for the larger moon.</v>
+
+00:37:17.480 --> 00:37:22.840
+<v Speaker 1>The Mist Moon is kind of a normal moon, much like Earth's, presumably naturally occurring.</v>
+
+00:37:22.840 --> 00:37:25.720
+<v Speaker 1>Not of any particular importance or note.</v>
+
+00:37:25.720 --> 00:37:28.120
+<v Speaker 1>The Null Moon, however, is really weird.</v>
+
+00:37:28.120 --> 00:37:33.720
+<v Speaker 1>The Null Moon was originally this gigantic megastructure built by the Thran</v>
+
+00:37:33.720 --> 00:37:39.880
+<v Speaker 1>thousands of years ago, and it was launched into orbit to keep it out of Yawgmoth's</v>
+
+00:37:39.880 --> 00:37:43.160
+<v Speaker 1>hands during the Thran-Phyrexian War.</v>
+
+00:37:43.160 --> 00:37:44.030
+<v Speaker 1>And so</v>
+
+00:37:44.520 --> 00:37:46.830
+<v Speaker 1>hardly anybody knows about this.</v>
+
+00:37:46.860 --> 00:37:50.700
+<v Speaker 1>But it was launched up there, and then in various stories, people have visited it.</v>
+
+00:37:50.700 --> 00:37:55.660
+<v Speaker 1>A bunch of Planeswalkers went up there during the Ice Age and had a big fight up there.</v>
+
+00:37:55.660 --> 00:37:58.140
+<v Speaker 1>Gerrard rammed it with the Weatherlight,</v>
+
+00:37:58.140 --> 00:38:01.420
+<v Speaker 2>yeah, rammed the Weatherlight straight through it to guide a beam of white mana to kill</v>
+
+00:38:01.420 --> 00:38:05.100
+<v Speaker 2>Yawgmoth. Yeah, um, this is one of my favorite dumb Easter eggs in Dominaria.</v>
+
+00:38:05.100 --> 00:38:08.700
+<v Speaker 2>Uh-huh. The statue of Gerrard, shown on Triumph of Gerrard, uh,</v>
+
+00:38:08.700 --> 00:38:11.340
+<v Speaker 2>is holding a spear and killing Yawgmoth.</v>
+
+00:38:11.340 --> 00:38:15.340
+<v Speaker 2>Um, you will notice that the blade of the spear looks like the Weatherlight,</v>
+
+00:38:15.340 --> 00:38:17.180
+<v Speaker 2>and the pommel of the spear is round.</v>
+
+00:38:17.180 --> 00:38:19.570
+<v Speaker 2>The pommel of the spear actually represents</v>
+
+00:38:20.300 --> 00:38:25.180
+<v Speaker 2>the Null Moon, and the haft of the spear represents this beam of white mana.</v>
+
+00:38:25.180 --> 00:38:28.940
+<v Speaker 2>Um, now, if you actually read the novel, the beam of white mana was not even effective,</v>
+
+00:38:28.940 --> 00:38:31.980
+<v Speaker 2>that's not what killed Yawgmoth, but from the outside, it was very confusing.</v>
+
+00:38:31.980 --> 00:38:36.470
+<v Speaker 2>So, the Benalish believe that Gerrard guided the Weatherlight through the Null Moon,</v>
+
+00:38:36.470 --> 00:38:39.670
+<v Speaker 2>blasted Yawgmoth with this beam of white mana, and that saved the day.</v>
+
+00:38:39.670 --> 00:38:44.550
+<v Speaker 2>And they have this spear with the Weatherlight tip and the round pommel to kind of</v>
+
+00:38:44.550 --> 00:38:45.750
+<v Speaker 2>memorialize that.</v>
+
+00:38:45.750 --> 00:38:46.950
+<v Speaker 1>Very symbolic.</v>
+
+00:38:46.950 --> 00:38:47.990
+<v Speaker 2>Highly symbolic.</v>
+
+00:38:47.990 --> 00:38:50.790
+<v Speaker 1>All right, well, that's all we have time for this week.</v>
+
+00:38:50.790 --> 00:38:56.470
+<v Speaker 1>Thank you so much for listening, and we will talk to you next week with more Dominaria</v>
+
+00:38:56.470 --> 00:38:59.030
+<v Speaker 1>content on the Magic Story Podcast.</v>
+
+00:38:59.030 --> 00:39:00.470
+<v Speaker 1>I've been Ethan Fleischer,</v>
+
+00:39:00.470 --> 00:39:01.990
+<v Speaker 2>and I remain Kelly Digges.</v>
+
+00:39:01.990 --> 00:39:03.980
+<v Speaker 1>See you next week.</v>

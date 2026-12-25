@@ -10,6 +10,16 @@ related:
   path: /en/articles/feature/2018/03-21-dominaria-mechanics
 - label: Prerelease primer
   path: /en/articles/feature/2018/04-16-dominaria-prerelease-primer
+- label: 'Story podcast 1: Reintroducing Dominaria'
+  path: /podcasts/b31934d715c128e2ea4a9d6b2dd413df6f52a94144f44318d23bb471b0df717d
+- label: 'Story podcast 2: Dominaria Geography'
+  path: /podcasts/b638f550c518be102399798418caf6eadc71fe3ee1f8b9f1bb1ac632b4764d9a
+- label: 'Story podcast 3: The Mending'
+  path: /podcasts/fc72b5b11c8f98e56fbed60a5433da1a69acef0cd4c96be04d6ea8895484a505
+- label: 'Story podcast 4: The Church of Serra'
+  path: /podcasts/4658a80fd174730b627e195c3386e3417b2bc82fb216f2218c5b0d5df3de1968
+- label: 'Story podcast 5: Otaria and the Cabal'
+  path: /podcasts/673835ab553c4416e6aa36f841cb7d99e955444fe9ebd60b6033b49c9be0bcb7
 source:
   url: https://magic.wizards.com/en/products/dominaria
   wayback_url: https://web.archive.org/web/20180422154520/https://magic.wizards.com/en/products/dominaria
