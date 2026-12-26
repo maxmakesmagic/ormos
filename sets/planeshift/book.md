@@ -283,8 +283,8 @@ by J. Robert King - On sale in February
 
 ---
 
-[![MagicInvasion.com](https://i.ormos.uk/7a/94/7a94557685fd6b4590d4a1566e6c9857c45f427aabeb51019c8ae8d821d2939b.jpg)](https://web.archive.org/web/20010308225213/http://www.magicinvasion.com)
+[![MagicInvasion.com](https://i.ormos.uk/7a/94/7a94557685fd6b4590d4a1566e6c9857c45f427aabeb51019c8ae8d821d2939b.jpg)](/magic-invasion/planeshift-storybook)
 
-Don't miss the *Planeshift* Online Story Book featuring original art by Kev Walker. **Online Now!** [www.MagicInvasion.com](https://web.archive.org/web/20010308225213/http://www.magicinvasion.com)
+Don't miss the *Planeshift* Online Story Book featuring original art by Kev Walker. **Online Now!** [www.MagicInvasion.com](/magic-invasion/planeshift-storybook)
 
 [Back to the *Planeshift* main page](/sets/planeshift/minisite)

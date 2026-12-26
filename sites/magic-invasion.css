@@ -1,0 +1,457 @@
+/* The original maps and comic panels share an 800-pixel stage. */
+main#main { width: min(800px, 100% - 2rem); }
+.article-header h1 { font-size: clamp(1.9rem, 7.5vw, 3.5rem); }
+.article-body h2 {
+  margin: 2.2rem 0 .5rem;
+  border-block-start: 3px double var(--accent);
+  padding-top: 1rem;
+  font-size: 2rem;
+}
+.article-body summary, [id$="-wallpapers"], #screensaver-files {
+  font: 1rem/1.6 var(--sans);
+}
+.article-body summary { padding: .55rem .25rem; cursor: pointer; color: var(--accent); }
+.article-body summary:hover { text-decoration: underline; }
+.article-body details[open] > summary { font-weight: 600; }
+.article-body :is(h2, h3, [id]) { scroll-margin-top: 1rem; }
+
+/* June 2001 menu. One unit on the original 800 × 411 stage is .125cqi. */
+#menu, #welcome, #back {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  font: 1rem/1.4 Verdana, sans-serif;
+}
+:is(#menu, #welcome, #back) a { color: inherit; }
+:is(#menu, #welcome, #back) a:focus-visible { outline: 3px solid #fc0; outline-offset: 2px; }
+#menu { container-type: inline-size; --green: url("https://i.ormos.uk/82/da/82dad93cccebd1d3958a1bb901fc3240f5f37c169635f2f052399cae068f3292.jpg"); }
+#menu img { display: block; }
+#menu section:not(:target), #menu:has(section:target) #symbols { display: none; }
+#menu section, .article-body #menu { scroll-margin-top: 6rem; }
+#symbols {
+  display: grid;
+  place-items: center;
+  height: max(275px, 51.375cqi);
+  background: var(--green) center / auto max(220px, 31.875cqi) no-repeat;
+}
+#symbols > div { position: relative; width: 200px; height: 200px; }
+#symbols a {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  top: var(--bottom, 146px);
+  left: 100px;
+  translate: -50% -50%;
+  width: var(--size, 63px);
+  height: var(--size, 63px);
+  background: #fc0;
+  border-radius: 50%;
+}
+#symbols [href="#invasion"] { top: var(--top, 54px); }
+#symbols [href="#planeshift"] { left: calc(100px + var(--spread, 54px)); }
+#symbols [href="#apocalypse"] { left: calc(100px - var(--spread, 54px)); }
+#symbols [href="#menu"] { top: 114px; width: var(--size, 38px); height: var(--size, 38px); }
+#symbols img { grid-area: 1 / 1; width: 76%; min-width: 0; }
+#symbols img + img { opacity: 0; width: 88%; }
+#symbols [href="#menu"] img { width: 120%; max-width: none; }
+
+/* The smaller symbols move aside as the selected one opens. */
+#symbols:has(a:is(:hover, :focus-visible)) {
+  --size: 25px;
+  --spread: 63px;
+  --top: 42px;
+  --bottom: 153px;
+}
+#symbols:has([href="#menu"]:is(:hover, :focus-visible)) {
+  --spread: 75px;
+  --top: 28px;
+  --bottom: 160px;
+}
+#symbols a:is(:hover, :focus-visible) { z-index: 1; width: 136px; height: 136px; }
+#symbols a:is(:hover, :focus-visible) img:has(+ img) { opacity: 0; }
+#symbols a:is(:hover, :focus-visible) img + img { opacity: 1; }
+#symbols [href="#menu"]:is(:hover, :focus-visible) img { width: 72%; }
+#symbols [href="#invasion"]:is(:hover, :focus-visible) { top: 90px; }
+#symbols [href="#planeshift"]:is(:hover, :focus-visible) { left: 124px; top: 125px; }
+#symbols [href="#apocalypse"]:is(:hover, :focus-visible) { left: 78px; top: 128px; }
+#symbols:has([href="#invasion"]:is(:hover, :focus-visible)) [href="#menu"] { top: 172px; }
+#symbols:has([href="#planeshift"]:is(:hover, :focus-visible)) [href="#menu"] { left: 50px; top: 87px; }
+#symbols:has([href="#apocalypse"]:is(:hover, :focus-visible)) [href="#menu"] { left: 147px; top: 89px; }
+
+#invasion { --tile: url("https://i.ormos.uk/90/80/9080148e426d2f18146667b918670698d93b5b569bd3162b0982b7028e79ae67.jpg"); --wash: #f93; }
+#planeshift { --tile: url("https://i.ormos.uk/d7/fb/d7fb9f249566bdbd8085e9b244753d312d4f460a671c9ea4bddce6ef8fe7c994.jpg"); --wash: #369; }
+#apocalypse { --tile: url("https://i.ormos.uk/6c/86/6c86a854b4395153b36f34b064879873615e583fca01dbccebedcf44a433a6cb.jpg"); --wash: #636; }
+#menu h2 {
+  display: flex;
+  align-items: end;
+  height: 10.125cqi;
+  margin: 0;
+  border: 0;
+  padding: 0 0 1cqi 2cqi;
+}
+#menu h2 img { width: 16.25cqi; }
+#planeshift h2 img { width: 13.5cqi; }
+#apocalypse h2 img { width: 18.75cqi; }
+#menu section > div {
+  position: relative;
+  background: var(--tile) 0 -1cqi / 12.5cqi;
+  height: 31.25cqi;
+  padding: 2.5cqi 0 0 2.125cqi;
+}
+#menu section > div > img:first-child { width: 78.25cqi; border: .75cqi solid #000; border-radius: .5cqi; }
+#menu section > div > img + img {
+  position: absolute;
+  right: .5cqi;
+  bottom: 6.5cqi;
+  width: 9cqi;
+  filter: invert(1);
+}
+#menu section p {
+  display: flex;
+  gap: .75cqi;
+  position: absolute;
+  bottom: .5cqi;
+  right: 1.5cqi;
+  margin: 0;
+}
+#menu section p a {
+  display: grid;
+  place-items: center;
+  width: 4.75cqi;
+  height: 4.75cqi;
+  background: #000;
+  border-radius: 50%;
+}
+#menu section p img { width: 85%; filter: invert(1); }
+#menu section p a[href="#menu"] img { width: 120%; max-width: none; }
+#menu section p a:hover { outline: 2px solid #fc0; }
+
+/* These strips contain the five original frames of each rollover. */
+#menu ul {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  width: 75cqi;
+  margin: 0 0 0 4.5cqi;
+  padding: 0;
+  list-style: none;
+}
+#menu li a { position: relative; display: block; height: 10cqi; }
+#menu li span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#menu li img {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  translate: -50% 0;
+  width: 20cqi;
+  height: 20cqi;
+  max-width: none;
+  object-fit: cover;
+  object-position: 0 0;
+  pointer-events: none;
+}
+#menu li a:is(:hover, :focus-visible) img { object-position: 100% 0; z-index: 1; }
+#magic-logo { padding: .4rem 0 1.1rem; font-size: .72rem; }
+#magic-logo a { display: block; width: min(222px, 80%); margin: auto; }
+#contents { margin: 1rem 0; }
+#contents ul { columns: 2 18rem; }
+#contents li { break-inside: avoid; }
+
+@media (prefers-reduced-motion: no-preference) {
+  #symbols a { transition: width .33s, height .33s, left .33s, top .33s; }
+  #symbols img { transition: opacity .2s; }
+  #menu section > div > img + img { animation: turn 1.2s linear 3; }
+  #menu li img { transition: object-position .33s steps(4); }
+  #menu section > div::before, #menu section > div::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--green) center / cover;
+    z-index: 2;
+    pointer-events: none;
+    animation: reveal .65s both;
+  }
+  #menu section > div::after {
+    background: var(--wash);
+    animation: expand .55s both, reveal .65s both;
+  }
+}
+@keyframes turn { to { transform: rotateY(360deg); } }
+@keyframes expand {
+  from { clip-path: circle(8%); background: #fc0; }
+  to { clip-path: circle(75%); }
+}
+@keyframes reveal { 0%, 75% { opacity: 1; } to { opacity: 0; } }
+
+/* Keep the links legible without hover or a full-width stage. */
+@container (width < 640px) {
+  #menu h2 { height: 4.75rem; padding: .5rem .75rem; }
+  #menu h2 img { width: auto; max-height: 100%; }
+  #menu section > div { height: auto; padding: 2cqi; }
+  #menu section > div > img:first-child { width: 100%; }
+  #menu section > div > img + img { left: 3cqi; bottom: 2cqi; width: 44px; }
+  #menu section p { position: static; margin-top: .5rem; justify-content: end; gap: .75rem; }
+  #menu section p a { width: 44px; height: 44px; }
+}
+@media (max-width: 672px), (hover: none), (forced-colors: active) {
+  #menu li span { position: relative; display: block; width: auto; height: auto; clip-path: none; }
+  #menu li a { height: auto; min-height: 44px; padding: .5rem .15rem; font-size: .85rem; }
+  #menu ul { width: 100%; margin: 0; grid-template-columns: repeat(3, 1fr); }
+  #menu li img {
+    position: static;
+    margin: 0 auto -22px;
+    translate: none;
+    width: 84px;
+    height: 84px;
+    object-position: 100% 0;
+    clip-path: inset(0 0 35%);
+  }
+}
+
+@media (hover: none) {
+  #symbols div a[title]::after {
+    content: attr(title);
+    white-space: nowrap;
+    position: absolute;
+    top: 100%;
+    pointer-events: none;
+    padding: 0 .4rem;
+    background: #000;
+    border-radius: .25rem;
+    color: #fff;
+    font-size: .875rem;
+  }
+  #symbols div a[href="#invasion"]::after { top: auto; bottom: 100%; }
+}
+#back { font: clamp(.8rem, 3.7vw, 1rem)/1.5 var(--sans); margin: 0 0 1rem; padding: .3rem; text-align: left; }
+#back img { vertical-align: middle; width: auto; max-width: min(32%, 11rem); max-height: 4rem; margin-inline: .3rem; }
+#welcome { padding: 1.5rem .5rem; font-family: "Times New Roman", serif; }
+#welcome > img { border-bottom: .65rem solid #400000; }
+#welcome a {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem auto;
+  max-width: 400px;
+  font-size: 1.2rem;
+}
+#welcome a img { border: 2px solid #400000; }
+#welcome small { display: block; margin-top: .75rem; }
+#welcome p { max-width: 400px; margin: auto; background: #400000; }
+
+#campfire, #log, #reports {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .25rem .75rem;
+}
+#campfire { background: #160a07; color: #fff0d5; padding: .65rem; }
+#campfire summary { color: #ffdd9d; }
+
+/* Keep the text controls available when the map is too small to use. */
+#log, #reports {
+  container-type: inline-size;
+  position: relative;
+  gap: 0;
+}
+:is(#log, #reports) > img { width: 100%; }
+:is(#log, #reports) summary { padding-inline: .6rem; }
+:is(#log, #reports) details > div { display: flow-root; }
+:is(#log, #reports) details img, #crovax img {
+  float: left;
+  max-width: 40%;
+  margin: 0 1rem .6rem 0;
+}
+#crovax { display: flow-root; }
+.article-body :is(#log, #reports) p { margin: 0 0 .7rem; }
+@supports selector(details::details-content) {
+  :is(#campfire, #log, #reports) details { display: contents; }
+  :is(#campfire, #log, #reports) details::details-content {
+    flex-basis: 100%;
+    order: 1;
+  }
+  :is(#campfire, #log, #reports) details:not([open])::details-content { display: none; }
+  :is(#log, #reports) details[open]::details-content {
+    padding: 1rem;
+    border-block: 1px solid var(--line);
+    background: #efe6d5;
+  }
+}
+/* Each map label opens the same disclosure as its name in the list.
+   One unit in the archived coordinates is 1/800 of the map width. */
+:is(#log, #reports) summary::after, #report-teferi summary::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--x) * .125cqi);
+  top: calc(var(--y) * .125cqi);
+  width: calc(var(--w) * .125cqi);
+  height: calc(var(--h) * .125cqi);
+  border-radius: .25rem;
+}
+:is(#log, #reports) :is(summary:hover, summary:focus-visible, [open] summary)::after,
+#report-teferi:is([open], :hover, :focus-within) summary::before {
+  box-shadow: 0 0 0 2px gold, 0 0 0 3px black;
+}
+#log-barbar { --x: 92; --y: 160; --w: 37; --h: 21; }
+#log-benalia { --x: 40; --y: 83; --w: 39; --h: 20; }
+#log-bogardan { --x: 306; --y: 168; --w: 45; --h: 19; }
+#log-hurloon { --x: 86; --y: 94; --w: 35; --h: 17; }
+#log-keld { --x: 80; --y: 39; --w: 41; --h: 20; }
+#log-llanowar { --x: 76; --y: 118; --w: 44; --h: 20; }
+#log-nakaya { --x: 536; --y: 245; --w: 46; --h: 17; }
+#log-oneah { --x: 163; --y: 146; --w: 36; --h: 20; }
+#log-shanodin { --x: 158; --y: 171; --w: 36; --h: 17; }
+#log-shiv { --x: 693; --y: 78; --w: 30; --h: 21; }
+#log-suqata { --x: 350; --y: 211; --w: 52; --h: 21; }
+#log-tolaria { --x: 182; --y: 309; --w: 26; --h: 21; }
+#log-urborg { --x: 328; --y: 133; --w: 39; --h: 21; }
+#log-verdura { --x: 85; --y: 198; --w: 40; --h: 19; }
+#log-vintara { --x: 516; --y: 265; --w: 43; --h: 18; }
+#log-vodasea { --x: 210; --y: 148; --w: 51; --h: 84; }
+#log-wrenna { --x: 129; --y: 89; --w: 32; --h: 16; }
+#log-zerapa { --x: 533; --y: 204; --w: 44; --h: 22; }
+#log-zhalfir { --x: 334; --y: 234; --w: 44; --h: 21; }
+#report-east summary::after { --x: 541; --y: 198; --w: 36; --h: 36; }
+#report-hurloon summary::after { --x: 82; --y: 93; --w: 36; --h: 36; }
+#report-jamuraa summary::after { --x: 389; --y: 253; --w: 36; --h: 36; }
+#report-keld summary::after { --x: 92; --y: 28; --w: 36; --h: 36; }
+#report-shiv summary::after { --x: 697; --y: 33; --w: 36; --h: 36; }
+#report-teferi summary::after { --x: 316; --y: 186; --w: 80; --h: 80; }
+#report-teferi summary::before { --x: 687; --y: 67; --w: 44; --h: 44; }
+#report-urborg summary::after { --x: 322; --y: 107; --w: 36; --h: 36; }
+#report-yavimaya summary::after { --x: 22; --y: 68; --w: 36; --h: 36; }
+
+#comic details { border-top: 1px solid var(--line); }
+#comic figure { margin: 0; }
+#comic img { display: block; width: 100%; }
+#comic figcaption { padding: .4rem .75rem .95rem; }
+@media (min-width: 50rem) {
+  #comic figcaption {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    overflow: hidden;
+  }
+}
+
+[id$="-wallpapers"] figure {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem 1.25rem;
+}
+[id$="-wallpapers"] a { white-space: nowrap; }
+
+#screensaver-files {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Apocalypse virtual boosters and collection */
+#virtual, #open-booster {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  font: 14px/1.3 Arial, Helvetica, sans-serif;
+}
+#virtual img, #open-booster img { display: block; }
+#virtual > a img { margin: 0 auto; }
+#virtual :is(button, a), #open-booster a { color: white; }
+#virtual button { border: 0; background: none; cursor: pointer; padding: 0; font: inherit; }
+#virtual :is(button, a):focus-visible, #open-booster a:focus-visible {
+  outline: 2px solid #ffd784;
+  outline-offset: 2px;
+}
+#virtual button:is(:hover, [aria-pressed="true"]) { color: #ffda88; }
+#stage {
+  background: #0e0707 url("https://i.ormos.uk/35/44/3544c877f9dab86ca41c32c533805db7252e2f4088c16336facb6c12866ded8d.jpg") top center/100% auto no-repeat;
+  padding: 14px;
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 12px;
+  align-items: start;
+}
+#stage > div, #deal button { min-width: 0; }
+#deal { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+#deal button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  line-height: 1.2;
+  gap: 5px;
+  padding: 3px;
+  overflow-wrap: anywhere;
+}
+#deal img {
+  width: min(100%, 72px);
+  height: auto;
+  aspect-ratio: 72/100;
+  object-fit: cover;
+  border-radius: 4%;
+}
+#deal button:is(:hover, [aria-pressed="true"]) img { outline: 2px solid #ffd784; }
+#inspect { margin: 0; position: sticky; top: 1rem; }
+#inspect img {
+  width: min(100%, 300px);
+  height: auto;
+  aspect-ratio: 312/445;
+  margin: auto;
+  object-fit: contain;
+  border-radius: 5%;
+}
+#count { margin: .75rem 0 0; text-align: left; font-size: 14px; }
+#booster-actions, #open-booster {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: .5rem;
+}
+#booster-actions a, #open-booster a {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  font-size: 15px;
+  min-height: 44px;
+  text-decoration: underline;
+  font-weight: bold;
+}
+#collection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  text-align: left;
+  gap: .6rem;
+  overflow-wrap: anywhere;
+}
+#collection ul { margin: .4rem 0; padding-left: 1rem; }
+#collection li { margin-bottom: .25rem; }
+#collection button { text-align: left; text-decoration: underline; }
+#collection > div { max-height: 430px; overflow: auto; scrollbar-color: #935934 #180e0c; }
+#reward:not(.complete), #booster-actions [hidden] { display: none; }
+#reward, #storage:not(:empty) { padding: 1rem; color: #ffda88; }
+#reward p { margin: 0; }
+@media (max-width: 680px) {
+  #stage { display: flex; flex-direction: column; align-items: stretch; padding: 10px; }
+  #deal { gap: 5px; }
+  #deal button { padding: 0; }
+  #deal button span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  #count { text-align: center; }
+  #inspect { position: static; }
+  #inspect img { max-height: 39vh; width: auto; }
+  #booster-actions { gap: 8px; }
+  #booster-actions a { font-size: 14px; }
+  #again img { width: 26px; height: auto; }
+  #collection > div { max-height: 275px; }
+  #collection button { min-height: 32px; }
+}

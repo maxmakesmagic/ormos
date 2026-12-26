@@ -3,6 +3,8 @@
 from html import unescape
 from pathlib import Path
 
+import pytest
+
 from ormos.card_links import CardLinks
 from ormos.content import render_document
 from ormos.flash import RUFFLE_RUNTIME_FILES, FlashItem, FlashLibrary
@@ -11,6 +13,28 @@ from ormos.media_links import MediaLinks
 from ormos.paths import site_file, write_new
 from ormos.sets import SetCollection
 from ormos.site import Site
+
+
+def test_movie_inside_download() -> None:
+    """Keep links to downloads distinct from the extracted movie."""
+    archives = ("https://wizards.com/saver.zip", "https://wizards.com/saver.sit")
+    row = {
+        "sha256": "f" * 64,
+        "title": "Screensaver",
+        "filename": "saver.swf",
+        "archive_urls": list(archives),
+    }
+    movie = FlashItem.read(row)
+    references = FlashLibrary((movie,)).references()
+    assert movie.source_urls == archives
+    assert movie.filename == "saver.swf"
+    assert references.matches("", archives) == ()
+    assert references.matches("", (), marker_ids=(movie.id,)) == (movie,)
+
+    with pytest.raises(ValueError, match="Invalid Flash filename"):
+        FlashItem.read({**row, "filename": "saver.zip"})
+    with pytest.raises(ValueError, match="Invalid Flash catalog entry"):
+        FlashItem.read({**row, "original_urls": ["https://wizards.com/saver.swf"]})
 
 
 def test_jigsaw_offers_puzzle_image_without_wallpaper(tmp_path: Path) -> None:

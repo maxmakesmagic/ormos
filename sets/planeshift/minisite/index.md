@@ -50,9 +50,9 @@ Read the [*Planeshift* FAQ](https://web.archive.org/web/20040619232410/http://ww
 
 View the *Planeshift*
 
-**Story Book** & **Story Map**
+[**Story Book**](/magic-invasion/planeshift-storybook) & [**Story Map**](/magic-invasion/planeshift-storymap)
 
-featuring art by Kev Walker only at [www.MagicInvasion.com](https://web.archive.org/web/20040619232410/http://www.magicinvasion.com)
+featuring art by Kev Walker only at [www.MagicInvasion.com](/magic-invasion#planeshift)
 
 ![](https://i.ormos.uk/8c/bb/8cbb878d8ad47a6f1871f7d494c8c95cbf7771173860080c37f4112cf1caeedd.jpg)
 
@@ -62,9 +62,9 @@ Read the first chapter of the new novel by J. Robert King.
 
 ![Planeshift Contest](https://i.ormos.uk/d2/b6/d2b6950edb7908830415210d2f3de3cb2ef5834c4d50e485fede4b36570fb04a.jpg)
 
-[*Planeshift* Online Contest](https://web.archive.org/web/20040619232410/http://www.magicinvasion.com)
+[*Planeshift* Online Contest](/magic-invasion/planeshift-contest)
 
-Test your knowledge of the new Battlemages and you could win a complete **premium foil** set of *Planeshift*! Now online at [MagicInvasion.com](https://web.archive.org/web/20040619232410/http://www.magicinvasion.com).
+Test your knowledge of the new Battlemages and you could win a complete **premium foil** set of *Planeshift*! Now online at [MagicInvasion.com](/magic-invasion/planeshift-contest).
 
 ## Cardlists:
 
@@ -141,7 +141,7 @@ Decklists and strategy for each theme deck. Plus COMING SOON free deck downloads
 
 ![](https://i.ormos.uk/aa/72/aa724df1fb59c3a562e198c5f274e16de3a7bb3f031f001f08237712de5fba74.jpg)
 
-Download **Screensaver** and Desktop **Backgrounds** at [www.MagicInvasion.com](https://web.archive.org/web/20040619232410/http://www.magicinvasion.com)
+Download **Screensaver** and Desktop **Backgrounds** at [www.MagicInvasion.com](/magic-invasion/planeshift-downloads)
 
 [![](https://i.ormos.uk/39/98/399857d6c76fb30d2ab9b5be9457983e4e50ca79a2d967ee5c5cd756d472ee2f.jpg)](https://web.archive.org/web/20040619232410/http://www.wizards.com/magic/expert/mtgie/welcome.asp)
 
