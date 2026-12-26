@@ -71,17 +71,29 @@ render_recovery: []
 ---
 John Avon is famous for his photorealistic yet fantastic landscapes. In *Champions of Kamigawa* he illustrated the cycle of allied-color lands (among others). The sketches John submitted for these pieces, though they are in black-and-white, serve to emphasize the blast of color in their respective final pieces. Click on the links below each sketch to see the final art. If you were art director, wouldn't you assign John to illustrate lands too?
 
-sketch1
+## Pinecrest Ridge
 
-![](https://i.ormos.uk/46/af/46af56f9c388c040745f41b66d2d2d47bee9821b82af8f81f410fad5d772b5b4.jpg)  
-[Final Art](#sketch1) | [Sketch](#sketch1) | Pinecrest Ridge
+<details class="picture-puzzle" id="sketch1">
+<summary>
+  <span><img src="https://i.ormos.uk/46/af/46af56f9c388c040745f41b66d2d2d47bee9821b82af8f81f410fad5d772b5b4.jpg" width="575" height="410" alt="John Avon's sketch for Pinecrest Ridge"><em>Show final art</em></span>
+  <span><img src="https://i.ormos.uk/18/55/18551eb48a15ff5731c7b127945da5cf03ad89fd181b75779780bf7cec0ca64c.jpg" width="575" height="410" alt="John Avon's final illustration for Pinecrest Ridge"><em>Show sketch</em></span>
+</summary>
+</details>
 
-sketch2
+## Cloudcrest Lake
 
-![](https://i.ormos.uk/d9/27/d92792ff9e0b2b3e469ff3b54e45de6173c508f65db516cce2f1e19ddddf5a89.jpg)  
-[Final Art](#sketch2) | [Sketch](#sketch2) | Cloudcrest Lake
+<details class="picture-puzzle" id="sketch2">
+<summary>
+  <span><img src="https://i.ormos.uk/d9/27/d92792ff9e0b2b3e469ff3b54e45de6173c508f65db516cce2f1e19ddddf5a89.jpg" width="575" height="409" alt="John Avon's sketch for Cloudcrest Lake"><em>Show final art</em></span>
+  <span><img src="https://i.ormos.uk/aa/12/aa12aca81fcaeb0934173ac0c736556fffa1496eea2a28e9be80567a4b241510.jpg" width="575" height="409" alt="John Avon's final illustration for Cloudcrest Lake"><em>Show sketch</em></span>
+</summary>
+</details>
 
-sketch3
+## Tranquil Garden
 
-![](https://i.ormos.uk/5e/24/5e2453d214823ba1aafc9d570d3b58f7a25a4345fd5a731bebb2f83e321f57ac.jpg)  
-[Final Art](#sketch3) | [Sketch](#sketch3) | Tranquil Garden
+<details class="picture-puzzle" id="sketch3">
+<summary>
+  <span><img src="https://i.ormos.uk/5e/24/5e2453d214823ba1aafc9d570d3b58f7a25a4345fd5a731bebb2f83e321f57ac.jpg" width="575" height="408" alt="John Avon's sketch for Tranquil Garden"><em>Show final art</em></span>
+  <span><img src="https://i.ormos.uk/10/01/1001257157f78228dd703938e2d8e1b5d219e84af08739097ea245f9f00df13f.jpg" width="575" height="408" alt="John Avon's final illustration for Tranquil Garden"><em>Show sketch</em></span>
+</summary>
+</details>
