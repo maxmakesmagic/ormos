@@ -1,0 +1,2035 @@
+WEBVTT
+
+00:00:01.840 --> 00:00:03.840
+<v Ethan Fleischer>Welcome to the Magic Story Podcast.</v>
+
+00:00:03.840 --> 00:00:06.720
+<v Ethan Fleischer>I'm Ethan Fleischer, one of the game designers in Magic R&amp;D.</v>
+
+00:00:06.720 --> 00:00:07.680
+<v Kelly Digges>And I'm Kelly Digges.</v>
+
+00:00:07.680 --> 00:00:10.240
+<v Kelly Digges>I was one of the world-building leads on Dominaria.</v>
+
+00:00:10.240 --> 00:00:15.200
+<v Ethan Fleischer>All right, this is the final part of our five-part series on Dominaria.</v>
+
+00:00:15.200 --> 00:00:18.960
+<v Ethan Fleischer>Today we're going to be talking about Otaria and the Cabal.</v>
+
+00:00:18.960 --> 00:00:22.160
+<v Kelly Digges>Oh, I thought we were going to be talking about all of the other things on Dominaria that</v>
+
+00:00:22.160 --> 00:00:23.280
+<v Kelly Digges>we haven't talked about yet.</v>
+
+00:00:23.280 --> 00:00:25.910
+<v Ethan Fleischer>Yeah, I'm afraid we're not going to cover literally everything.</v>
+
+00:00:26.080 --> 00:00:30.400
+<v Ethan Fleischer>To find out about everything else, read all of the books and look at all the Magic cards</v>
+
+00:00:30.400 --> 00:00:31.520
+<v Ethan Fleischer>set in Dominaria.</v>
+
+00:00:31.520 --> 00:00:33.910
+<v Kelly Digges>Yep, and some comics and</v>
+
+00:00:34.240 --> 00:00:36.640
+<v Kelly Digges>maybe some websites and secret documents.</v>
+
+00:00:36.640 --> 00:00:38.810
+<v Kelly Digges>Yeah, yeah. We'll just talk about Otaria and the Cabal.</v>
+
+00:00:38.810 --> 00:00:39.370
+<v Kelly Digges>That's fine.</v>
+
+00:00:39.370 --> 00:00:42.880
+<v Ethan Fleischer>All right. So Otaria was really</v>
+
+00:00:43.290 --> 00:00:44.650
+<v Ethan Fleischer>interesting for me.</v>
+
+00:00:44.650 --> 00:00:49.850
+<v Ethan Fleischer>I kind of got a bug in my brain pretty early on during Dominaria worldbuilding that I</v>
+
+00:00:49.850 --> 00:00:54.970
+<v Ethan Fleischer>wanted to bring to the world the map of the entire plane of Dominaria.</v>
+
+00:00:54.970 --> 00:00:57.290
+<v Kelly Digges>Yeah, I want to stress this was very much Ethan's project.</v>
+
+00:00:57.290 --> 00:01:02.240
+<v Kelly Digges>It's something that I wanted to happen all along, but I</v>
+
+00:01:02.970 --> 00:01:06.000
+<v Kelly Digges>lacked some of the skills and some of the</v>
+
+00:01:06.410 --> 00:01:10.800
+<v Kelly Digges>sheer zeal to actually cause it to happen.</v>
+
+00:01:10.890 --> 00:01:15.770
+<v Kelly Digges>Ethan is one of the people who was instrumental in bringing you the full map of Dominaria,</v>
+
+00:01:15.770 --> 00:01:17.710
+<v Kelly Digges>which we've been able to reveal for the first time.</v>
+
+00:01:17.710 --> 00:01:19.870
+<v Ethan Fleischer>Yeah, so just a little background here.</v>
+
+00:01:19.870 --> 00:01:23.470
+<v Ethan Fleischer>There is a globe of Dominaria made by Pete Venters,</v>
+
+00:01:23.470 --> 00:01:27.390
+<v Ethan Fleischer>and it is very carefully made, very meticulous.</v>
+
+00:01:27.390 --> 00:01:30.190
+<v Ethan Fleischer>It's a fascinating object.</v>
+
+00:01:30.190 --> 00:01:35.870
+<v Ethan Fleischer>And obviously, we can't show the globe to everyone because they'd have to come into Magic</v>
+
+00:01:35.870 --> 00:01:37.470
+<v Ethan Fleischer>R&amp;D. They'd see all the secrets.</v>
+
+00:01:37.470 --> 00:01:38.510
+<v Ethan Fleischer>They'd see the big board.</v>
+
+00:01:38.510 --> 00:01:40.910
+<v Kelly Digges>They'd see the big board. You cannot see the big board.</v>
+
+00:01:40.910 --> 00:01:43.540
+<v Kelly Digges>And all of our dumb jokes that are also on the big board.</v>
+
+00:01:43.630 --> 00:01:46.740
+<v Kelly Digges>Now, the globe, an interesting thing about the globe is it doesn't really</v>
+
+00:01:47.230 --> 00:01:49.310
+<v Kelly Digges>look like a globe. It's not green and blue and stuff,</v>
+
+00:01:49.310 --> 00:01:52.500
+<v Kelly Digges>nor is it like color-coded by country, which wouldn't work anyway.</v>
+
+00:01:52.590 --> 00:01:54.230
+<v Kelly Digges>It is black on white.</v>
+
+00:01:54.230 --> 00:01:56.470
+<v Ethan Fleischer>The oceans are white and the continents are black.</v>
+
+00:01:56.470 --> 00:02:00.940
+<v Kelly Digges>Yep, with the tectonic boundaries and plate movements marked in red, which is great.</v>
+
+00:02:01.350 --> 00:02:03.100
+<v Kelly Digges>I talked to Pete actually</v>
+
+00:02:03.910 --> 00:02:08.150
+<v Kelly Digges>relatively recently, and he said that the reason that he made the globe that way, you know,</v>
+
+00:02:08.150 --> 00:02:11.590
+<v Kelly Digges>he started with a blank globe, the reason he made it black on white was so that it would be</v>
+
+00:02:11.590 --> 00:02:13.110
+<v Kelly Digges>easy to digitize.</v>
+
+00:02:13.110 --> 00:02:17.830
+<v Kelly Digges>So it'd be easy for somebody to scan and then unwrap and turn into a map,</v>
+
+00:02:17.830 --> 00:02:19.980
+<v Kelly Digges>which had not happened until now.</v>
+
+00:02:19.990 --> 00:02:23.510
+<v Ethan Fleischer>As the person who unwrapped it and turned it into a map, thank you, Pete.</v>
+
+00:02:23.510 --> 00:02:25.430
+<v Kelly Digges>Yes, yes. I mean, not that it was easy,</v>
+
+00:02:25.430 --> 00:02:27.030
+<v Kelly Digges>but it was certainly easier than it would have been.</v>
+
+00:02:27.030 --> 00:02:28.710
+<v Ethan Fleischer>It was a lot easier than it would have been.</v>
+
+00:02:28.710 --> 00:02:31.270
+<v Kelly Digges>Yeah, so yeah, good call, Pete.</v>
+
+00:02:31.270 --> 00:02:33.462
+<v Kelly Digges>Only took 20 years for that call to pay off.</v>
+
+00:02:33.462 --> 00:02:35.020
+<v Ethan Fleischer>Yeah, we finally got around to it.</v>
+
+00:02:35.350 --> 00:02:38.070
+<v Ethan Fleischer>Yeah, so. What I did was</v>
+
+00:02:38.480 --> 00:02:42.560
+<v Ethan Fleischer>we had one of our 3D modelers, Nick Bartoletti,</v>
+
+00:02:42.560 --> 00:02:46.240
+<v Ethan Fleischer>took a bunch of pictures of the globe from all different angles.</v>
+
+00:02:46.240 --> 00:02:47.840
+<v Ethan Fleischer>And then I took those.</v>
+
+00:02:47.840 --> 00:02:53.510
+<v Ethan Fleischer>I found a sweet filter on the NASA website that allowed me to unwrap these</v>
+
+00:02:54.480 --> 00:02:55.030
+<v Ethan Fleischer>things</v>
+
+00:02:56.000 --> 00:02:57.680
+<v Ethan Fleischer>in Photoshop.</v>
+
+00:02:57.680 --> 00:03:01.520
+<v Ethan Fleischer>And, you know, I had to account for the latitude of the camera.</v>
+
+00:03:01.520 --> 00:03:03.440
+<v Ethan Fleischer>I had to break out the trigonometry for this one.</v>
+
+00:03:03.440 --> 00:03:04.070
+<v Ethan Fleischer>It was</v>
+
+00:03:04.880 --> 00:03:07.840
+<v Ethan Fleischer>every 10 years I have to use trigonometry for something.</v>
+
+00:03:07.840 --> 00:03:10.950
+<v Ethan Fleischer>So as a game designer, it's mildly useful.</v>
+
+00:03:11.520 --> 00:03:15.030
+<v Kelly Digges>As a writer, I have never used trigonometry for anything, but I.</v>
+
+00:03:15.280 --> 00:03:20.640
+<v Ethan Fleischer>So yeah, so I unwrapped all these photographs and then I overlaid them over each other and</v>
+
+00:03:20.640 --> 00:03:22.480
+<v Ethan Fleischer>stitched them all together in Photoshop.</v>
+
+00:03:22.480 --> 00:03:27.080
+<v Ethan Fleischer>I used to be a, you know, web designer and did a little graphic design stuff, uh,</v>
+
+00:03:27.080 --> 00:03:28.360
+<v Ethan Fleischer>in my previous life.</v>
+
+00:03:28.360 --> 00:03:33.240
+<v Ethan Fleischer>So I'm comfortable with Photoshop, and eventually, you know, I had a map.</v>
+
+00:03:33.240 --> 00:03:34.840
+<v Ethan Fleischer>Turned into a Mercator projection.</v>
+
+00:03:34.840 --> 00:03:37.640
+<v Kelly Digges>Yeah, Mercator projection, which was a, that was a concession.</v>
+
+00:03:37.640 --> 00:03:40.280
+<v Ethan Fleischer>I had to decide on what projection I was going to use.</v>
+
+00:03:40.280 --> 00:03:41.960
+<v Ethan Fleischer>There are hundreds of choices.</v>
+
+00:03:41.960 --> 00:03:43.800
+<v Ethan Fleischer>I ended up going with one that, you know,</v>
+
+00:03:43.800 --> 00:03:46.440
+<v Ethan Fleischer>doesn't distort the shapes of the continents very much.</v>
+
+00:03:46.440 --> 00:03:48.680
+<v Ethan Fleischer>It makes everything near the poles very large.</v>
+
+00:03:48.680 --> 00:03:51.560
+<v Kelly Digges>Yeah, but fortunately on Dominaria, most of the things near the poles are entirely</v>
+
+00:03:51.560 --> 00:03:56.280
+<v Kelly Digges>irrelevant. Um, on Dominaria there's a polar continent at each pole called Northland and</v>
+
+00:03:56.280 --> 00:03:57.640
+<v Kelly Digges>the Frozen Reaches.</v>
+
+00:03:57.640 --> 00:03:59.950
+<v Kelly Digges>Very few interesting things have ever happened there.</v>
+
+00:04:00.050 --> 00:04:04.930
+<v Kelly Digges>So it it the Mercator projection made sense, although I I normally uh sniff at it.</v>
+
+00:04:04.930 --> 00:04:09.250
+<v Kelly Digges>Um the Mercator projection is the reason that there's not a scale on the map.</v>
+
+00:04:09.250 --> 00:04:13.490
+<v Kelly Digges>Because on a Mercator projection if we provided a scale uh at the equator it would only be</v>
+
+00:04:13.490 --> 00:04:16.930
+<v Kelly Digges>accurate at the equator and we just felt like to provide a scale on any part of the map</v>
+
+00:04:16.930 --> 00:04:21.170
+<v Kelly Digges>would just lead to people uh misapplying it all over the map and it would be terrible.</v>
+
+00:04:21.170 --> 00:04:26.930
+<v Ethan Fleischer>Just rest assured that uh Dominaria is two and a half times the surface area?</v>
+
+00:04:26.930 --> 00:04:29.490
+<v Kelly Digges>Uh two and a half times the surface area of Earth.</v>
+
+00:04:29.490 --> 00:04:33.010
+<v Ethan Fleischer>Alright so you can do the math at that point and figure out how far apart things are if you</v>
+
+00:04:33.010 --> 00:04:33.490
+<v Ethan Fleischer>really care.</v>
+
+00:04:33.490 --> 00:04:37.330
+<v Kelly Digges>I mean I'll tell you this. The Dominaria globe is 12 inches and when I started looking for</v>
+
+00:04:37.330 --> 00:04:40.770
+<v Kelly Digges>an Earth globe to set next to it for scale I was looking for a 9-inch globe.</v>
+
+00:04:40.770 --> 00:04:41.570
+<v Kelly Digges>I did do that math.</v>
+
+00:04:41.570 --> 00:04:44.680
+<v Kelly Digges>It was not trigonometry, it was geometry, but I did do that math.</v>
+
+00:04:44.770 --> 00:04:48.850
+<v Kelly Digges>And the continent of Jamuraa is about 4,000 miles long.</v>
+
+00:04:48.850 --> 00:04:49.970
+<v Kelly Digges>Wow. So there you go.</v>
+
+00:04:49.970 --> 00:04:51.890
+<v Kelly Digges>There you have it. You can figure out the rest from there.</v>
+
+00:04:51.890 --> 00:04:54.040
+<v Kelly Digges>We leave it as an exercise for</v>
+
+00:04:54.370 --> 00:04:55.410
+<v Kelly Digges>one of you.</v>
+
+00:04:55.410 --> 00:05:00.690
+<v Ethan Fleischer>So the tricky thing was where do we put Otaria on this map?</v>
+
+00:05:00.690 --> 00:05:06.690
+<v Ethan Fleischer>We have a map of Otaria from the Odyssey novel, and it's this kind of,</v>
+
+00:05:06.690 --> 00:05:11.960
+<v Ethan Fleischer>you know, vaguely triangular, somewhat pointier on the bottom and blunter at the top</v>
+
+00:05:12.020 --> 00:05:12.740
+<v Ethan Fleischer>continent.</v>
+
+00:05:12.740 --> 00:05:16.500
+<v Kelly Digges>Yeah, it looks like some of the old maps of Terisiare before Pete Venters came in and put</v>
+
+00:05:16.500 --> 00:05:18.180
+<v Kelly Digges>real coastlines on the map of Terisiare.</v>
+
+00:05:18.180 --> 00:05:21.530
+<v Ethan Fleischer>It's the Otaria equivalent of the potato map from</v>
+
+00:05:22.100 --> 00:05:24.660
+<v Ethan Fleischer>The Duelist one and a half or whatever.</v>
+
+00:05:24.660 --> 00:05:25.700
+<v Kelly Digges>No knocks against it.</v>
+
+00:05:25.700 --> 00:05:29.860
+<v Kelly Digges>It does exactly what it needs to do for the plot of the Odyssey and Onslaught blocks.</v>
+
+00:05:29.860 --> 00:05:31.540
+<v Ethan Fleischer>I dispute that statement, but all right.</v>
+
+00:05:31.540 --> 00:05:33.300
+<v Kelly Digges>All right. You can knock against it.</v>
+
+00:05:33.300 --> 00:05:36.100
+<v Kelly Digges>I'm trying to be nice, but regardless, it does what it needs to do for the plot of the</v>
+
+00:05:36.100 --> 00:05:38.100
+<v Kelly Digges>Odyssey and Onslaught blocks, but it,</v>
+
+00:05:38.100 --> 00:05:42.900
+<v Kelly Digges>unlike all of the other landmasses and things that you saw in maps past a certain point of</v>
+
+00:05:42.900 --> 00:05:45.690
+<v Kelly Digges>Dominaria, you can't find it on the globe.</v>
+
+00:05:45.780 --> 00:05:50.340
+<v Kelly Digges>That particular wedge-shaped potato does not appear on any part of the Dominarian globe.</v>
+
+00:05:50.340 --> 00:05:55.700
+<v Ethan Fleischer>And as I said, the globe is very carefully done and very well done.</v>
+
+00:05:55.700 --> 00:06:01.210
+<v Ethan Fleischer>And the idea of just kind of slapping this potato-shaped landmass onto the</v>
+
+00:06:01.210 --> 00:06:04.330
+<v Ethan Fleischer>map just felt it felt like a violation.</v>
+
+00:06:04.330 --> 00:06:05.370
+<v Kelly Digges>It felt like cheating, right?</v>
+
+00:06:05.370 --> 00:06:06.640
+<v Kelly Digges>It felt like cheating.</v>
+
+00:06:06.650 --> 00:06:09.370
+<v Kelly Digges>It's like, oh, yeah, and also another one.</v>
+
+00:06:09.370 --> 00:06:10.560
+<v Kelly Digges>No, like, no,</v>
+
+00:06:10.970 --> 00:06:12.090
+<v Kelly Digges>it's all on the map.</v>
+
+00:06:12.090 --> 00:06:16.880
+<v Kelly Digges>And since we are showing the entire map of Dominaria for the first time,</v>
+
+00:06:17.530 --> 00:06:20.650
+<v Kelly Digges>I don't know if people realize this, but like, we've shown lots and lots of parts of</v>
+
+00:06:20.650 --> 00:06:22.730
+<v Kelly Digges>Dominaria. We've seen most of Dominaria.</v>
+
+00:06:22.730 --> 00:06:27.440
+<v Kelly Digges>We've never shown the entire map of Dominaria all at once in an official thing.</v>
+
+00:06:28.490 --> 00:06:29.770
+<v Kelly Digges>But here we are.</v>
+
+00:06:29.770 --> 00:06:34.330
+<v Kelly Digges>And that meant that we had to make a decision about Otaria.</v>
+
+00:06:34.330 --> 00:06:36.970
+<v Ethan Fleischer>Right, so I started looking around, like, where,</v>
+
+00:06:36.970 --> 00:06:42.800
+<v Ethan Fleischer>which one of these landmasses that I can see on this map could maybe be Otaria?</v>
+
+00:06:43.770 --> 00:06:49.280
+<v Ethan Fleischer>And so I did a little research, did a little reading on the website to find out</v>
+
+00:06:49.420 --> 00:06:53.330
+<v Ethan Fleischer>what were the people who did Otarian worldbuilding thinking about.</v>
+
+00:06:53.900 --> 00:06:54.450
+<v Ethan Fleischer>And</v>
+
+00:06:54.860 --> 00:06:59.900
+<v Ethan Fleischer>they talked about how, oh, I believe it was Will McDermott who wrote this article about</v>
+
+00:06:59.900 --> 00:07:04.690
+<v Ethan Fleischer>this. He was one of the, uh, one of the creative team members at the time,</v>
+
+00:07:04.780 --> 00:07:10.380
+<v Ethan Fleischer>and he talked about how they had found this continent that wasn't being used for anything</v>
+
+00:07:10.380 --> 00:07:11.650
+<v Ethan Fleischer>on the globe.</v>
+
+00:07:11.660 --> 00:07:13.090
+<v Ethan Fleischer>Oh. However,</v>
+
+00:07:13.820 --> 00:07:16.460
+<v Ethan Fleischer>they weren't like in the same,</v>
+
+00:07:16.460 --> 00:07:20.060
+<v Ethan Fleischer>they weren't in the building while they were doing most of this, most of this work.</v>
+
+00:07:20.060 --> 00:07:22.860
+<v Ethan Fleischer>They kind of went in, had a meeting, looked at the globe,</v>
+
+00:07:22.860 --> 00:07:27.500
+<v Ethan Fleischer>and then left and then did a bunch of other work outside of the Wizards headquarters.</v>
+
+00:07:27.500 --> 00:07:31.500
+<v Kelly Digges>Okay, so they didn't physically have the single globe that exists in front of them.</v>
+
+00:07:31.500 --> 00:07:33.490
+<v Ethan Fleischer>Yeah, they didn't have it with them all the time.</v>
+
+00:07:33.500 --> 00:07:39.010
+<v Ethan Fleischer>So he describes it as about the size of Australia and,</v>
+
+00:07:39.530 --> 00:07:43.610
+<v Ethan Fleischer>uh, talks about how it's in between Shiv and Terisiare.</v>
+
+00:07:43.610 --> 00:07:49.200
+<v Ethan Fleischer>Well, I looked on the map and there was indeed a continent in between Shiv and Terisiare.</v>
+
+00:07:49.210 --> 00:07:53.690
+<v Ethan Fleischer>Okay, it's it's a lot bigger than Australia,</v>
+
+00:07:53.690 --> 00:07:55.690
+<v Ethan Fleischer>it's about twice as big as Australia.</v>
+
+00:07:55.690 --> 00:08:00.570
+<v Ethan Fleischer>But if you kind of like are looking at the globe and forget that Dominaria is supposed to</v>
+
+00:08:00.570 --> 00:08:04.250
+<v Ethan Fleischer>be two and a half times the size of Earth, it's it's about the size of Australia.</v>
+
+00:08:04.250 --> 00:08:07.530
+<v Kelly Digges>So, okay, eyeballing things on the globe and guessing how big they are is actually really</v>
+
+00:08:07.530 --> 00:08:10.490
+<v Kelly Digges>hard, which is why I wanted to put a map of Earth next to it.</v>
+
+00:08:10.490 --> 00:08:11.610
+<v Kelly Digges>I didn't get around to it.</v>
+
+00:08:11.610 --> 00:08:16.570
+<v Kelly Digges>Um, but like you'd have to just actually take Australia from the appropriately sized map of</v>
+
+00:08:16.570 --> 00:08:19.850
+<v Kelly Digges>Earth and kind of kind of hold it there in your mind because, yeah, it's it'll fool you.</v>
+
+00:08:19.850 --> 00:08:23.130
+<v Kelly Digges>But definitely reasonable to imagine if you were just looking at the globe that this is</v>
+
+00:08:23.130 --> 00:08:24.250
+<v Kelly Digges>about the size of Australia.</v>
+
+00:08:24.250 --> 00:08:24.730
+<v Kelly Digges>It's not.</v>
+
+00:08:24.730 --> 00:08:29.450
+<v Ethan Fleischer>Yeah, it's kind of shaped sort of like the map in the book.</v>
+
+00:08:29.450 --> 00:08:33.450
+<v Ethan Fleischer>Like it's long, it's wider at the top, it's got a pointy bottom,</v>
+
+00:08:33.450 --> 00:08:37.130
+<v Ethan Fleischer>and it has this large bay in the upper right-hand corner.</v>
+
+00:08:37.130 --> 00:08:42.490
+<v Ethan Fleischer>So I was like, okay, I guess that's where they meant for Otaria to be.</v>
+
+00:08:42.490 --> 00:08:46.480
+<v Ethan Fleischer>However, Pete Venters obviously had some intent for this</v>
+
+00:08:46.810 --> 00:08:50.890
+<v Ethan Fleischer>continent when he put it on the map, and it sure as heck wasn't going to be like,</v>
+
+00:08:50.890 --> 00:08:56.170
+<v Ethan Fleischer>we're going to need a setting for some blocks seven years from now or whenever it was,</v>
+
+00:08:56.170 --> 00:09:00.730
+<v Ethan Fleischer>you know, when we decide that we need to jump ahead 100 years and have an entirely new</v>
+
+00:09:00.730 --> 00:09:02.170
+<v Ethan Fleischer>setting with different races.</v>
+
+00:09:02.170 --> 00:09:05.130
+<v Ethan Fleischer>Right. Like, no, that's not what Pete Venters had in mind.</v>
+
+00:09:05.130 --> 00:09:06.640
+<v Ethan Fleischer>I was pretty sure.</v>
+
+00:09:06.730 --> 00:09:08.560
+<v Ethan Fleischer>So I was looking at it.</v>
+
+00:09:08.690 --> 00:09:13.650
+<v Ethan Fleischer>And I was like, I'd been looking at all the maps of all the locations in Dominaria.</v>
+
+00:09:13.650 --> 00:09:18.680
+<v Ethan Fleischer>And one of the maps is from this old novel called The Prodigal Sorcerer.</v>
+
+00:09:18.690 --> 00:09:20.360
+<v Ethan Fleischer>And the map has</v>
+
+00:09:21.010 --> 00:09:24.210
+<v Ethan Fleischer>a coastline with some islands off the edge of it.</v>
+
+00:09:24.210 --> 00:09:27.800
+<v Ethan Fleischer>And it's kind of focused on this country called Tamingazin,</v>
+
+00:09:27.890 --> 00:09:30.050
+<v Ethan Fleischer>which is where the center of the action takes place.</v>
+
+00:09:30.050 --> 00:09:34.370
+<v Ethan Fleischer>It's where the Institute of Arcane Studies is, which is where Prodigal Sorcerer,</v>
+
+00:09:34.370 --> 00:09:36.770
+<v Ethan Fleischer>the original Tim, studied.</v>
+
+00:09:36.770 --> 00:09:39.250
+<v Ethan Fleischer>Right. Before he got his taste for worldly pleasures.</v>
+
+00:09:39.250 --> 00:09:40.690
+<v Kelly Digges>That's right, which happens in the book.</v>
+
+00:09:40.690 --> 00:09:41.570
+<v Kelly Digges>There are sauces.</v>
+
+00:09:41.570 --> 00:09:43.800
+<v Kelly Digges>I remember vividly these scenes with these delicious</v>
+
+00:09:44.450 --> 00:09:45.810
+<v Kelly Digges>sauces. That's another book that I really love.</v>
+
+00:09:45.810 --> 00:09:48.290
+<v Kelly Digges>That book is also the introduction of the Viashino.</v>
+
+00:09:48.290 --> 00:09:48.770
+<v Kelly Digges>That's right.</v>
+
+00:09:48.770 --> 00:09:51.090
+<v Ethan Fleischer>We'll get to. The Viashino are there as well.</v>
+
+00:09:51.090 --> 00:09:54.530
+<v Ethan Fleischer>That's where the first Viashino in all of Magic show up.</v>
+
+00:09:54.530 --> 00:10:00.200
+<v Ethan Fleischer>And the... The Mirage design team were so enraptured with these cool lizard folk</v>
+
+00:10:00.200 --> 00:10:02.680
+<v Ethan Fleischer>that they added them to their setting in Jamuraa.</v>
+
+00:10:02.680 --> 00:10:05.880
+<v Kelly Digges>There are sadly no Viashino in Dominaria the set.</v>
+
+00:10:05.880 --> 00:10:09.560
+<v Kelly Digges>It's just one of the things we didn't find room for, didn't find a design we like for,</v>
+
+00:10:09.560 --> 00:10:11.640
+<v Kelly Digges>whatever. There are plenty of things like that.</v>
+
+00:10:11.640 --> 00:10:12.440
+<v Kelly Digges>They do still exist.</v>
+
+00:10:12.440 --> 00:10:13.560
+<v Kelly Digges>They're still alive, I promise.</v>
+
+00:10:13.560 --> 00:10:15.240
+<v Ethan Fleischer>The Viashino are still there.</v>
+
+00:10:15.240 --> 00:10:16.760
+<v Kelly Digges>I am a huge Viashino fan.</v>
+
+00:10:16.760 --> 00:10:17.630
+<v Kelly Digges>I love them.</v>
+
+00:10:18.440 --> 00:10:22.200
+<v Ethan Fleischer>Looking at this coastline, I was like, oh, I can see that coastline.</v>
+
+00:10:22.200 --> 00:10:26.760
+<v Ethan Fleischer>I can see it on this continent that Pete Venters painted those years ago.</v>
+
+00:10:26.760 --> 00:10:31.800
+<v Ethan Fleischer>Clearly, this is where he intended The Prodigal Sorcerer novel to take place.</v>
+
+00:10:31.800 --> 00:10:35.240
+<v Kelly Digges>So you're talking about two different creative teams at different times who were both</v>
+
+00:10:35.240 --> 00:10:40.360
+<v Kelly Digges>looking at this globe and had different intentions for this one location, essentially.</v>
+
+00:10:40.360 --> 00:10:41.790
+<v Ethan Fleischer>Right. So I was like, okay.</v>
+
+00:10:41.980 --> 00:10:45.420
+<v Ethan Fleischer>Maybe The Prodigal Sorcerer doesn't have to take place here.</v>
+
+00:10:45.420 --> 00:10:49.100
+<v Ethan Fleischer>Maybe it could be like in Jamuraa, because that's where the Viashino are, right?</v>
+
+00:10:49.100 --> 00:10:51.020
+<v Ethan Fleischer>So why couldn't The Prodigal Sorcerer be there?</v>
+
+00:10:51.020 --> 00:10:51.650
+<v Kelly Digges>Yeah,</v>
+
+00:10:52.060 --> 00:10:54.300
+<v Kelly Digges>we talked about southeastern Jamuraa, didn't we?</v>
+
+00:10:54.300 --> 00:10:56.620
+<v Ethan Fleischer>That's right. We were talking about that last episode.</v>
+
+00:10:56.620 --> 00:10:59.260
+<v Ethan Fleischer>I was like, and this is before I'd figured out what should be there.</v>
+
+00:10:59.260 --> 00:11:02.700
+<v Ethan Fleischer>I was like, what if the action for The Prodigal Sorcerer took place there?</v>
+
+00:11:02.700 --> 00:11:06.780
+<v Ethan Fleischer>They have some relatively similarly shaped coastlines over down there.</v>
+
+00:11:06.780 --> 00:11:07.900
+<v Ethan Fleischer>Maybe that's the place.</v>
+
+00:11:07.900 --> 00:11:13.100
+<v Ethan Fleischer>So I went and I looked at that and I found some likely spots that looked like they matched</v>
+
+00:11:13.100 --> 00:11:15.180
+<v Ethan Fleischer>this map that I had seen.</v>
+
+00:11:15.180 --> 00:11:20.220
+<v Ethan Fleischer>And then I said, okay, now I'm going to read The Prodigal Sorcerer and see if it can fit.</v>
+
+00:11:20.220 --> 00:11:23.570
+<v Ethan Fleischer>And I read The Prodigal Sorcerer and wow, did it not fit?</v>
+
+00:11:23.660 --> 00:11:24.930
+<v Ethan Fleischer>It was so clear.</v>
+
+00:11:25.330 --> 00:11:29.490
+<v Ethan Fleischer>It clearly took place in the northern hemisphere because things got colder as they went</v>
+
+00:11:29.490 --> 00:11:31.730
+<v Ethan Fleischer>north and hotter as they went south.</v>
+
+00:11:31.730 --> 00:11:34.530
+<v Ethan Fleischer>They talk about quite a large area,</v>
+
+00:11:34.530 --> 00:11:38.920
+<v Ethan Fleischer>and there's this narrow sort of isthmus</v>
+
+00:11:40.770 --> 00:11:41.960
+<v Ethan Fleischer>in between where</v>
+
+00:11:42.770 --> 00:11:45.320
+<v Ethan Fleischer>we would say Balshan Bay is and the</v>
+
+00:11:45.890 --> 00:11:47.400
+<v Ethan Fleischer>ocean to the west to</v>
+
+00:11:48.210 --> 00:11:50.530
+<v Ethan Fleischer>the Great Ocean. So like it was just like, okay,</v>
+
+00:11:50.530 --> 00:11:55.010
+<v Ethan Fleischer>clearly Pete Venters read this book just as carefully as I did and designed this continent</v>
+
+00:11:55.010 --> 00:11:56.770
+<v Ethan Fleischer>to exactly fit the action.</v>
+
+00:11:56.770 --> 00:11:59.010
+<v Kelly Digges>Oh, that would have been the order it went in, wouldn't it?</v>
+
+00:11:59.010 --> 00:11:59.330
+<v Kelly Digges>Yeah.</v>
+
+00:11:59.330 --> 00:12:00.610
+<v Ethan Fleischer>Oh, wow. Right, yeah.</v>
+
+00:12:00.610 --> 00:12:02.130
+<v Ethan Fleischer>The novel came, yeah.</v>
+
+00:12:02.130 --> 00:12:04.450
+<v Ethan Fleischer>A lot of this stuff, like the stories came first,</v>
+
+00:12:04.450 --> 00:12:09.570
+<v Ethan Fleischer>and then Venters kind of incorporated all these different sources together into one map.</v>
+
+00:12:09.570 --> 00:12:10.850
+<v Kelly Digges>What a monumental task.</v>
+
+00:12:10.850 --> 00:12:11.650
+<v Kelly Digges>Yeah, that's incredible.</v>
+
+00:12:11.650 --> 00:12:12.760
+<v Ethan Fleischer>That's a big deal.</v>
+
+00:12:13.490 --> 00:12:16.170
+<v Kelly Digges>Which is kind of what you then redid.</v>
+
+00:12:16.170 --> 00:12:16.800
+<v Ethan Fleischer>Yeah,</v>
+
+00:12:17.370 --> 00:12:18.970
+<v Ethan Fleischer>I reverse engineered it.</v>
+
+00:12:18.970 --> 00:12:23.930
+<v Ethan Fleischer>Yeah. So I was like, okay, so both of these things want to be there.</v>
+
+00:12:23.930 --> 00:12:29.200
+<v Ethan Fleischer>It was the intention of the creative people behind them that they both be here.</v>
+
+00:12:29.370 --> 00:12:32.490
+<v Kelly Digges>Now, and over time in the fan community,</v>
+
+00:12:32.490 --> 00:12:36.490
+<v Kelly Digges>it's come to be accepted that we've just never seen Otaria on a map.</v>
+
+00:12:36.490 --> 00:12:40.890
+<v Kelly Digges>They had seen the long skinny continent and had come to apply the word Tamingazin.</v>
+
+00:12:40.890 --> 00:12:42.090
+<v Ethan Fleischer>Well, they'd heard about it.</v>
+
+00:12:42.090 --> 00:12:43.130
+<v Kelly Digges>They'd heard about it. That's right.</v>
+
+00:12:43.130 --> 00:12:44.090
+<v Kelly Digges>They hadn't seen it.</v>
+
+00:12:44.090 --> 00:12:47.440
+<v Ethan Fleischer>He posted in various forums</v>
+
+00:12:47.770 --> 00:12:52.090
+<v Ethan Fleischer>about this stuff. People would ask him geography questions and he'd answer them as best he</v>
+
+00:12:52.090 --> 00:12:52.890
+<v Ethan Fleischer>could recall.</v>
+
+00:12:52.890 --> 00:12:54.090
+<v Kelly Digges>Without the globe in front of him.</v>
+
+00:12:54.090 --> 00:12:55.930
+<v Ethan Fleischer>Without the globe in front of him.</v>
+
+00:12:55.930 --> 00:12:59.530
+<v Ethan Fleischer>And so at some point, this continent,</v>
+
+00:12:59.530 --> 00:13:02.760
+<v Ethan Fleischer>the entire continent came to be known as Tamingazin.</v>
+
+00:13:02.760 --> 00:13:04.680
+<v Ethan Fleischer>Nobody knew exactly what it looked like,</v>
+
+00:13:04.680 --> 00:13:09.160
+<v Ethan Fleischer>but they knew it was tall and skinny and that it lay between Terisiare and Shiv.</v>
+
+00:13:09.160 --> 00:13:14.200
+<v Kelly Digges>Right, which is, you know, the small areas coming to give their names to much larger areas</v>
+
+00:13:14.200 --> 00:13:16.990
+<v Kelly Digges>is something that has certainly happened a lot with the Magic map.</v>
+
+00:13:17.160 --> 00:13:21.070
+<v Kelly Digges>In some cases, we've kind of canonized that and said, yep, the</v>
+
+00:13:21.400 --> 00:13:25.240
+<v Kelly Digges>subcontinent where the mountains of Stahaan are is also called Stahaan,</v>
+
+00:13:25.240 --> 00:13:27.400
+<v Kelly Digges>just like the Minotaurs who live there who are called Stahaan.</v>
+
+00:13:27.400 --> 00:13:31.480
+<v Kelly Digges>Fine, okay. But this is a case where, no, Tamingazin really was a country, not a continent.</v>
+
+00:13:31.480 --> 00:13:34.280
+<v Ethan Fleischer>Right. So I figured out what the solution was,</v>
+
+00:13:34.280 --> 00:13:39.250
+<v Ethan Fleischer>which was allow the sort of metahistory of what happened</v>
+
+00:13:39.660 --> 00:13:44.220
+<v Ethan Fleischer>as our creative team evolved to sort of be mirrored in the world's history.</v>
+
+00:13:44.220 --> 00:13:49.900
+<v Ethan Fleischer>What if the action of The Prodigal Sorcerer took place earlier in time than the action</v>
+
+00:13:49.900 --> 00:13:53.330
+<v Ethan Fleischer>of the Odyssey and Onslaught novels, right?</v>
+
+00:13:53.420 --> 00:13:56.460
+<v Ethan Fleischer>What if they took place in the same place at different times?</v>
+
+00:13:56.460 --> 00:13:58.050
+<v Ethan Fleischer>So I thought, okay, but</v>
+
+00:13:58.460 --> 00:13:59.330
+<v Ethan Fleischer>we want</v>
+
+00:13:59.740 --> 00:14:02.460
+<v Ethan Fleischer>the Institute of Arcane Studies to still be there.</v>
+
+00:14:02.460 --> 00:14:03.740
+<v Ethan Fleischer>We don't want that to disappear.</v>
+
+00:14:03.740 --> 00:14:07.500
+<v Ethan Fleischer>Right. Right? So I was like, okay, so I was like, okay,</v>
+
+00:14:07.500 --> 00:14:11.100
+<v Ethan Fleischer>I have to read all six of these novels, the Odyssey and Onslaught novels,</v>
+
+00:14:11.100 --> 00:14:14.150
+<v Ethan Fleischer>and just keep in mind where things are,</v>
+
+00:14:14.150 --> 00:14:18.870
+<v Ethan Fleischer>and I had the map so I could kind of write things on the map as I went and keep in mind:</v>
+
+00:14:18.870 --> 00:14:22.390
+<v Ethan Fleischer>like, okay, if anything important happens where Tamingazin ought to be,</v>
+
+00:14:22.390 --> 00:14:25.350
+<v Ethan Fleischer>this whole deal is off, and I'm gonna have to come up with some other solution.</v>
+
+00:14:25.350 --> 00:14:29.590
+<v Ethan Fleischer>So, I was reading through, I was like, watching Kamahl wander all over the place,</v>
+
+00:14:29.590 --> 00:14:32.550
+<v Ethan Fleischer>watching Chainer get into all kinds of trouble.</v>
+
+00:14:32.550 --> 00:14:38.070
+<v Ethan Fleischer>And fortunately, they all steered clear of that one spot where Tamingazin had to</v>
+
+00:14:38.070 --> 00:14:38.470
+<v Ethan Fleischer>be.</v>
+
+00:14:38.470 --> 00:14:41.660
+<v Kelly Digges>I'm so glad you did this, and I'm so glad I didn't.</v>
+
+00:14:41.990 --> 00:14:42.950
+<v Kelly Digges>Thank you.</v>
+
+00:14:42.950 --> 00:14:46.380
+<v Ethan Fleischer>And yeah, so there's, and kind of the</v>
+
+00:14:46.950 --> 00:14:51.190
+<v Ethan Fleischer>story of Otaria is not about nations,</v>
+
+00:14:51.190 --> 00:14:55.110
+<v Ethan Fleischer>it's about these factions that are transnational in nature.</v>
+
+00:14:55.110 --> 00:14:57.340
+<v Ethan Fleischer>The Cabal is this,</v>
+
+00:14:57.710 --> 00:15:00.500
+<v Ethan Fleischer>this gambling syndicate slash</v>
+
+00:15:01.070 --> 00:15:04.660
+<v Ethan Fleischer>organized crime organization slash</v>
+
+00:15:04.990 --> 00:15:08.750
+<v Ethan Fleischer>evil church kind of thing, religion of greed.</v>
+
+00:15:08.750 --> 00:15:09.300
+<v Ethan Fleischer>And</v>
+
+00:15:09.710 --> 00:15:10.830
+<v Ethan Fleischer>they don't have a nation.</v>
+
+00:15:10.830 --> 00:15:14.260
+<v Ethan Fleischer>Like they have some territory that nobody else is into,</v>
+
+00:15:14.830 --> 00:15:16.830
+<v Ethan Fleischer>but they're not a nation.</v>
+
+00:15:16.830 --> 00:15:20.110
+<v Ethan Fleischer>And the nations are kind of regarded as minor players in this drama.</v>
+
+00:15:20.110 --> 00:15:21.220
+<v Ethan Fleischer>The Order is</v>
+
+00:15:21.550 --> 00:15:26.590
+<v Ethan Fleischer>this very puritanical religion that, again, transcends national boundaries.</v>
+
+00:15:26.590 --> 00:15:29.710
+<v Ethan Fleischer>Their representatives could be found anywhere on the continent.</v>
+
+00:15:29.710 --> 00:15:30.030
+<v Ethan Fleischer>That,</v>
+
+00:15:30.030 --> 00:15:33.970
+<v Kelly Digges>yeah, yeah. And so that would explain why we didn't hear any of the country names such as</v>
+
+00:15:33.970 --> 00:15:36.450
+<v Kelly Digges>Tamingazin in Odyssey and Onslaught Block.</v>
+
+00:15:36.450 --> 00:15:38.930
+<v Kelly Digges>Now, you know, it also leaves you wondering where the Viashino went,</v>
+
+00:15:38.930 --> 00:15:43.080
+<v Kelly Digges>but you've already got some creature-type oddities between Odyssey and Onslaught Block</v>
+
+00:15:43.570 --> 00:15:49.240
+<v Kelly Digges>with a bunch of centaurs and insect people called Nantuko,</v>
+
+00:15:49.250 --> 00:15:50.680
+<v Kelly Digges>dwarves,</v>
+
+00:15:51.250 --> 00:15:52.200
+<v Kelly Digges>etc.</v>
+
+00:15:52.290 --> 00:15:57.320
+<v Ethan Fleischer>There are no Viashino cards in Odyssey or Onslaught Block.</v>
+
+00:15:58.050 --> 00:16:03.650
+<v Ethan Fleischer>In the novels, Kamahl fights a lizard man in the arena over</v>
+
+00:16:03.650 --> 00:16:07.650
+<v Ethan Fleischer>in Cabal City, which sounds like a Viashino to me.</v>
+
+00:16:07.650 --> 00:16:08.200
+<v Ethan Fleischer>And</v>
+
+00:16:08.930 --> 00:16:12.210
+<v Ethan Fleischer>the Viashino in The Prodigal Sorcerer were fairly reclusive.</v>
+
+00:16:12.210 --> 00:16:16.370
+<v Ethan Fleischer>Most of them stayed in Tamingazin, which is surrounded by a magical force field,</v>
+
+00:16:16.370 --> 00:16:18.280
+<v Ethan Fleischer>to keep out invaders.</v>
+
+00:16:18.290 --> 00:16:20.840
+<v Ethan Fleischer>Yeah. So I started thinking about</v>
+
+00:16:21.250 --> 00:16:24.600
+<v Ethan Fleischer>what the sort of history is, what happened here.</v>
+
+00:16:24.680 --> 00:16:29.870
+<v Ethan Fleischer>So you have this aggressive expansionist nation called Suderbod,</v>
+
+00:16:30.680 --> 00:16:36.440
+<v Ethan Fleischer>which was located in the swampy area around what is now known as Balshan</v>
+
+00:16:36.440 --> 00:16:41.640
+<v Ethan Fleischer>Bay. They attempted an invasion of Tamingazin, which was very narrowly thwarted,</v>
+
+00:16:41.640 --> 00:16:45.470
+<v Ethan Fleischer>and their leadership was all killed off during this battle.</v>
+
+00:16:45.560 --> 00:16:50.760
+<v Ethan Fleischer>So presumably they expended a great deal of resources attempting to invade Tamingazin and</v>
+
+00:16:50.760 --> 00:16:54.360
+<v Ethan Fleischer>failing, and then their leadership was decapitated.</v>
+
+00:16:54.360 --> 00:16:56.680
+<v Ethan Fleischer>So chaos ensued.</v>
+
+00:16:56.680 --> 00:17:02.680
+<v Ethan Fleischer>Into the power vacuum steps Virot Maglan, better known as the Cabal Patriarch.</v>
+
+00:17:02.680 --> 00:17:07.900
+<v Ethan Fleischer>So as this nation of Suderbod collapses, the Cabal takes power.</v>
+
+00:17:07.900 --> 00:17:11.340
+<v Ethan Fleischer>And eventually, you know, its tendrils extend throughout the continent.</v>
+
+00:17:11.340 --> 00:17:17.180
+<v Kelly Digges>Yep, and uh that would have been happening um it's it's about 200 years before the events</v>
+
+00:17:17.180 --> 00:17:22.140
+<v Kelly Digges>of Odyssey and Onslaught Block, which are in the early 4300s AR,</v>
+
+00:17:22.140 --> 00:17:27.660
+<v Kelly Digges>and 4000 to 4200 is kind of the present for a lot of the old Magic continuity.</v>
+
+00:17:27.660 --> 00:17:31.970
+<v Kelly Digges>So it makes perfect sense that The Prodigal Sorcerer would have been taking place in that</v>
+
+00:17:32.140 --> 00:17:33.970
+<v Kelly Digges>4000 century.</v>
+
+00:17:34.060 --> 00:17:39.330
+<v Kelly Digges>Suderbod's efforts collapse, and then about you know, around 4100-ish,</v>
+
+00:17:39.660 --> 00:17:41.660
+<v Kelly Digges>the the Cabal Patriarch steps in.</v>
+
+00:17:41.660 --> 00:17:43.170
+<v Ethan Fleischer>Yeah, absolutely.</v>
+
+00:17:43.260 --> 00:17:43.810
+<v Ethan Fleischer>So</v>
+
+00:17:44.300 --> 00:17:47.890
+<v Ethan Fleischer>sort of the other thing, very little detail, but I was like, oh,</v>
+
+00:17:48.380 --> 00:17:53.260
+<v Ethan Fleischer>We kind of want the Krosan Forest to be going up the west coast,</v>
+
+00:17:53.260 --> 00:17:57.500
+<v Ethan Fleischer>and that part was very swampy and boggy in The Prodigal Sorcerer.</v>
+
+00:17:57.500 --> 00:18:02.540
+<v Ethan Fleischer>However, you may recall that Thriss the Nantuko Primus,</v>
+
+00:18:02.540 --> 00:18:05.330
+<v Ethan Fleischer>who is this very big deal insect guy,</v>
+
+00:18:05.740 --> 00:18:11.580
+<v Ethan Fleischer>went around planting trees over the course of centuries before the main</v>
+
+00:18:11.580 --> 00:18:12.620
+<v Ethan Fleischer>action happened.</v>
+
+00:18:12.620 --> 00:18:13.740
+<v Kelly Digges>They put this in the book.</v>
+
+00:18:13.740 --> 00:18:14.860
+<v Ethan Fleischer>This was literally in the book.</v>
+
+00:18:14.860 --> 00:18:17.020
+<v Ethan Fleischer>I was like, oh, the solution is right here.</v>
+
+00:18:17.020 --> 00:18:19.420
+<v Ethan Fleischer>He's just going up the coast, planting trees.</v>
+
+00:18:19.420 --> 00:18:21.020
+<v Ethan Fleischer>He's expanding the forest.</v>
+
+00:18:21.020 --> 00:18:22.780
+<v Ethan Fleischer>They explained how he expanded the forest.</v>
+
+00:18:22.780 --> 00:18:25.090
+<v Ethan Fleischer>So I was like, all right, that's perfect.</v>
+
+00:18:25.100 --> 00:18:29.380
+<v Ethan Fleischer>So it all fit together much better than it had any right to.</v>
+
+00:18:29.380 --> 00:18:30.820
+<v Kelly Digges>Yep. Serendipity.</v>
+
+00:18:30.820 --> 00:18:32.890
+<v Kelly Digges>Yeah. So that is why</v>
+
+00:18:33.540 --> 00:18:37.140
+<v Kelly Digges>we are now confidently labeling that continent Otaria.</v>
+
+00:18:37.140 --> 00:18:40.340
+<v Kelly Digges>The important places from Odyssey and Onslaught Block are labeled on it.</v>
+
+00:18:40.340 --> 00:18:43.140
+<v Kelly Digges>On the saga, The Mirari Conjecture,</v>
+
+00:18:43.140 --> 00:18:48.980
+<v Kelly Digges>you can see a map of that continent with kind of the placement of the important</v>
+
+00:18:48.980 --> 00:18:52.900
+<v Kelly Digges>events involving the Mirari, which was this tremendously powerful artifact.</v>
+
+00:18:52.900 --> 00:18:57.850
+<v Ethan Fleischer>Right, you'll mark the locations of the citadel, of Emperor Aboshan's palace,</v>
+
+00:18:58.100 --> 00:19:02.420
+<v Ethan Fleischer>the what is it, the Krosan Forest, the Pardic Mountains, and which one am I forgetting?</v>
+
+00:19:02.420 --> 00:19:03.620
+<v Ethan Fleischer>Oh, the Cabal City.</v>
+
+00:19:03.620 --> 00:19:06.410
+<v Kelly Digges>Yeah, yeah. So those are all on there.</v>
+
+00:19:07.220 --> 00:19:09.700
+<v Kelly Digges>I did, I forgot to say earlier, I wanted to call out,</v>
+
+00:19:09.700 --> 00:19:15.000
+<v Kelly Digges>Ethan did all of this work to dig up all the information on these places.</v>
+
+00:19:15.000 --> 00:19:18.120
+<v Kelly Digges>While I was obsessively reading old books looking for timeline cues,</v>
+
+00:19:18.120 --> 00:19:21.480
+<v Kelly Digges>Ethan was obsessively reading old books looking for geographic cues and put together this</v>
+
+00:19:21.480 --> 00:19:23.230
+<v Kelly Digges>mock-up map.</v>
+
+00:19:23.880 --> 00:19:26.190
+<v Kelly Digges>Art director Mark Winters then</v>
+
+00:19:26.760 --> 00:19:32.600
+<v Kelly Digges>handed that mock-up map and some additional guidance to artist Jared Blando,</v>
+
+00:19:32.600 --> 00:19:36.920
+<v Kelly Digges>who was the same one who made the map of Ixalan for Ixalan block.</v>
+
+00:19:36.920 --> 00:19:37.470
+<v Kelly Digges>So</v>
+
+00:19:37.800 --> 00:19:38.840
+<v Kelly Digges>thank you, Jared.</v>
+
+00:19:38.840 --> 00:19:41.550
+<v Kelly Digges>Awesome work. So fantastic to</v>
+
+00:19:42.360 --> 00:19:45.550
+<v Kelly Digges>see that map realized so well.</v>
+
+00:19:45.560 --> 00:19:47.150
+<v Ethan Fleischer>All right. So.</v>
+
+00:19:47.520 --> 00:19:52.480
+<v Ethan Fleischer>If you want to find out about what happened in Otaria over the course of those stories,</v>
+
+00:19:52.480 --> 00:19:54.800
+<v Ethan Fleischer>I encourage you to read those books.</v>
+
+00:19:54.800 --> 00:19:57.670
+<v Ethan Fleischer>But just the short version is this</v>
+
+00:19:58.000 --> 00:20:03.990
+<v Ethan Fleischer>probe sent by Karn called the Mirari arrived in Otaria and</v>
+
+00:20:04.080 --> 00:20:09.120
+<v Ethan Fleischer>it kind of malfunctioned or people abused it and it became this magical wishing machine</v>
+
+00:20:09.120 --> 00:20:14.400
+<v Ethan Fleischer>that gave people way more power than they should have and every time somebody got a hold of</v>
+
+00:20:14.400 --> 00:20:16.880
+<v Ethan Fleischer>it they ended up causing a tremendous natural disaster.</v>
+
+00:20:16.880 --> 00:20:17.510
+<v Ethan Fleischer>Right.</v>
+
+00:20:17.680 --> 00:20:22.080
+<v Kelly Digges>He was trying to create the Voyager probe and he accidentally made a monkey's paw because</v>
+
+00:20:22.080 --> 00:20:23.920
+<v Kelly Digges>old-time Planeswalkers were like that.</v>
+
+00:20:23.920 --> 00:20:25.680
+<v Kelly Digges>That's how pre-Mending Planeswalkers were.</v>
+
+00:20:25.680 --> 00:20:29.170
+<v Kelly Digges>They could just oopsie-doo like that and destroy continents.</v>
+
+00:20:29.170 --> 00:20:31.010
+<v Ethan Fleischer>So everything got messed up.</v>
+
+00:20:31.010 --> 00:20:35.410
+<v Ethan Fleischer>There was the Mirari crisis, Chainer's Torment or something.</v>
+
+00:20:35.410 --> 00:20:36.290
+<v Kelly Digges>Chainer's Torment.</v>
+
+00:20:36.290 --> 00:20:37.810
+<v Kelly Digges>That's a saga. It's also a novel.</v>
+
+00:20:37.810 --> 00:20:38.770
+<v Kelly Digges>Let's see what we did there.</v>
+
+00:20:38.770 --> 00:20:39.560
+<v Ethan Fleischer>Yep.</v>
+
+00:20:40.370 --> 00:20:45.650
+<v Ethan Fleischer>One of the groups that was very prominent in these novels is the Cabal, which, as we said,</v>
+
+00:20:45.650 --> 00:20:48.930
+<v Ethan Fleischer>they worshipped Kuberr, who is a god of greed, I think.</v>
+
+00:20:48.930 --> 00:20:51.090
+<v Kelly Digges>Yeah, one of the Numena.</v>
+
+00:20:51.090 --> 00:20:52.370
+<v Kelly Digges>Is that right? Is it?</v>
+
+00:20:52.370 --> 00:20:53.330
+<v Kelly Digges>Isn't it? I don't know.</v>
+
+00:20:53.330 --> 00:20:54.770
+<v Kelly Digges>I think you're right. I think I'm right.</v>
+
+00:20:54.770 --> 00:20:57.490
+<v Kelly Digges>Sounds right. I haven't reread this stuff in a while, I'm afraid.</v>
+
+00:20:57.490 --> 00:20:59.170
+<v Kelly Digges>Anyway, yes, they worship Kuberr.</v>
+
+00:20:59.170 --> 00:21:01.880
+<v Ethan Fleischer>I just remember that the Cabal Patriarch had this</v>
+
+00:21:02.690 --> 00:21:07.150
+<v Ethan Fleischer>pocket dimension that was an entire dimension filled with gold coins.</v>
+
+00:21:07.150 --> 00:21:08.580
+<v Ethan Fleischer>I thought that was so cool.</v>
+
+00:21:10.270 --> 00:21:11.870
+<v Kelly Digges>The biggest money bin ever.</v>
+
+00:21:11.870 --> 00:21:13.380
+<v Kelly Digges>All right, great, good.</v>
+
+00:21:13.630 --> 00:21:14.660
+<v Kelly Digges>Yeah, so</v>
+
+00:21:15.710 --> 00:21:18.110
+<v Kelly Digges>the Cabal was a really interesting one to re-tackle.</v>
+
+00:21:18.110 --> 00:21:19.460
+<v Kelly Digges>We were mostly</v>
+
+00:21:20.110 --> 00:21:25.230
+<v Kelly Digges>in coming back to Dominaria, we mostly left Otaria alone because it had been so devastated</v>
+
+00:21:25.230 --> 00:21:29.550
+<v Kelly Digges>and because so many of the things in it had been contained to just those two blocks.</v>
+
+00:21:29.550 --> 00:21:32.270
+<v Ethan Fleischer>Well, and I remember at first we were like, Man,</v>
+
+00:21:32.270 --> 00:21:35.150
+<v Ethan Fleischer>Otaria is so different from everything else.</v>
+
+00:21:35.150 --> 00:21:39.620
+<v Ethan Fleischer>Yeah. Do we even need any of this stuff when we go back to Dominaria?</v>
+
+00:21:39.790 --> 00:21:43.150
+<v Ethan Fleischer>Is any of this what we want to put out there?</v>
+
+00:21:43.150 --> 00:21:45.750
+<v Ethan Fleischer>But as we did research, we were like, man.</v>
+
+00:21:45.750 --> 00:21:47.430
+<v Ethan Fleischer>The Cabal is really cool.</v>
+
+00:21:47.430 --> 00:21:49.500
+<v Kelly Digges>The Cabal is actually really cool.</v>
+
+00:21:49.670 --> 00:21:51.750
+<v Kelly Digges>The backstory on them is really neat.</v>
+
+00:21:51.750 --> 00:21:53.670
+<v Kelly Digges>Their look had a lot of promise to it.</v>
+
+00:21:53.670 --> 00:21:57.900
+<v Kelly Digges>We actually kind of stealth-tested out a new look for the Cabal</v>
+
+00:21:58.390 --> 00:22:01.590
+<v Kelly Digges>on Cabal Ritual in From the Vault: Lore.</v>
+
+00:22:01.590 --> 00:22:03.820
+<v Kelly Digges>We gave that art to Kieran Yanner</v>
+
+00:22:04.310 --> 00:22:09.740
+<v Kelly Digges>and kind of gave him some guidance on creating a new Cabal look based on their old look.</v>
+
+00:22:09.750 --> 00:22:13.900
+<v Kelly Digges>And he did an awesome enough job with that that that became part of the basis of</v>
+
+00:22:15.910 --> 00:22:17.740
+<v Kelly Digges>this black, red, and gold.</v>
+
+00:22:18.790 --> 00:22:23.350
+<v Kelly Digges>Keeping the theme of bald heads or skull caps, you know,</v>
+
+00:22:23.350 --> 00:22:26.630
+<v Kelly Digges>with increasingly ornate hats as you work your way up in the hierarchy.</v>
+
+00:22:26.630 --> 00:22:28.710
+<v Ethan Fleischer>That's how you know somebody's important, they have a big hat.</v>
+
+00:22:28.710 --> 00:22:29.740
+<v Kelly Digges>Big hat.</v>
+
+00:22:30.070 --> 00:22:33.750
+<v Kelly Digges>So one of the things we tried to do is we tried to bring back things from a range of</v>
+
+00:22:33.750 --> 00:22:37.660
+<v Kelly Digges>Dominaria's history, not just one chunk or another, but you know,</v>
+
+00:22:37.990 --> 00:22:41.430
+<v Kelly Digges>you could have been playing at a lot of different times and encountered the word Llanowar</v>
+
+00:22:41.430 --> 00:22:43.740
+<v Kelly Digges>or the word Benalish or Benalia.</v>
+
+00:22:43.750 --> 00:22:49.820
+<v Kelly Digges>You know, back in Alpha or in Weatherlight or during Invasion or during Time Spiral,</v>
+
+00:22:50.150 --> 00:22:53.100
+<v Kelly Digges>cards with words like Serra and Shiv</v>
+
+00:22:53.430 --> 00:22:56.150
+<v Kelly Digges>and Llanowar have seen reprints in core sets and stuff.</v>
+
+00:22:56.150 --> 00:22:58.470
+<v Kelly Digges>So we were trying to take recognizable things.</v>
+
+00:22:58.470 --> 00:23:02.370
+<v Kelly Digges>The Cabal really seemed like the thing we wanted to take from Otaria.</v>
+
+00:23:02.370 --> 00:23:05.570
+<v Kelly Digges>The thing to say, like, if you're playing during Odyssey and Onslaught block and you want</v>
+
+00:23:05.570 --> 00:23:06.120
+<v Kelly Digges>to</v>
+
+00:23:06.530 --> 00:23:09.170
+<v Kelly Digges>see something you remember, this is the thing we're going to take.</v>
+
+00:23:09.170 --> 00:23:12.040
+<v Kelly Digges>But the Cabal has actually changed a lot.</v>
+
+00:23:12.050 --> 00:23:16.050
+<v Kelly Digges>They are much more like a cult now and much less like a mafia.</v>
+
+00:23:16.050 --> 00:23:18.290
+<v Kelly Digges>They do still run pit fights.</v>
+
+00:23:18.290 --> 00:23:21.400
+<v Kelly Digges>Those have taken on kind of a ritualistic tone.</v>
+
+00:23:21.810 --> 00:23:23.410
+<v Ethan Fleischer>They're not in Otaria anymore, though.</v>
+
+00:23:23.410 --> 00:23:24.530
+<v Kelly Digges>And they're not in Otaria.</v>
+
+00:23:24.530 --> 00:23:25.410
+<v Kelly Digges>Yes, that's correct.</v>
+
+00:23:25.410 --> 00:23:29.650
+<v Kelly Digges>They are, in fact, in Urborg, which is why I think it is reasonable to assume that when we</v>
+
+00:23:29.650 --> 00:23:34.610
+<v Kelly Digges>see Elspeth pit fighting on Dominaria in Urborg in one of the Planeswalker webcomics,</v>
+
+00:23:34.610 --> 00:23:36.530
+<v Kelly Digges>that was probably a Cabal pit fight.</v>
+
+00:23:36.530 --> 00:23:42.050
+<v Ethan Fleischer>Yeah, I mean, if they're running Urborg and there's a gladiator ring in Urborg, like,</v>
+
+00:23:42.050 --> 00:23:43.480
+<v Ethan Fleischer>they were famous for that.</v>
+
+00:23:43.890 --> 00:23:46.530
+<v Kelly Digges>They're not going to let anybody else run one, that's for sure.</v>
+
+00:23:46.530 --> 00:23:48.920
+<v Kelly Digges>Maybe they contract it out, but.</v>
+
+00:23:48.930 --> 00:23:52.050
+<v Kelly Digges>But yeah, so yeah, so what how the heck did they end up in Urborg?</v>
+
+00:23:52.050 --> 00:23:53.000
+<v Kelly Digges>Alright, so</v>
+
+00:23:53.570 --> 00:23:55.010
+<v Kelly Digges>they worship Kuberr.</v>
+
+00:23:55.010 --> 00:23:59.570
+<v Kelly Digges>You've got the Scion of Darkness, which is this kind of demonic entity.</v>
+
+00:23:59.570 --> 00:24:01.570
+<v Kelly Digges>I guess it's not a demon, it's an avatar.</v>
+
+00:24:01.570 --> 00:24:05.250
+<v Kelly Digges>But the Cabal was desperate for leadership after the demise of the Patriarch.</v>
+
+00:24:05.250 --> 00:24:06.450
+<v Kelly Digges>They felt abandoned.</v>
+
+00:24:06.450 --> 00:24:12.050
+<v Kelly Digges>And so they did this giant ritual to try to summon Kuberr to return to</v>
+
+00:24:12.050 --> 00:24:16.690
+<v Kelly Digges>them and lead them. And so they tapped into these deep infernal powers into the abyss where</v>
+
+00:24:16.690 --> 00:24:19.730
+<v Kelly Digges>demons are from and tried to pull Kuberr out.</v>
+
+00:24:19.730 --> 00:24:23.890
+<v Kelly Digges>And instead, out came this demon guy named Belzenlok,</v>
+
+00:24:23.890 --> 00:24:29.800
+<v Kelly Digges>an elder demon from the dawn of time, a primal force of evil in the world.</v>
+
+00:24:30.130 --> 00:24:31.400
+<v Kelly Digges>Whoops.</v>
+
+00:24:31.490 --> 00:24:32.280
+<v Kelly Digges>He</v>
+
+00:24:32.590 --> 00:24:36.510
+<v Kelly Digges>immediately takes control of the Cabal, declares, I'm the one you worship now.</v>
+
+00:24:36.510 --> 00:24:39.070
+<v Kelly Digges>I'm the Cabal. That Scion of Darkness guy, yeah, that was me, actually.</v>
+
+00:24:39.070 --> 00:24:42.260
+<v Kelly Digges>You know, all of the claiming titles that we talked about.</v>
+
+00:24:42.350 --> 00:24:44.990
+<v Kelly Digges>He looks around Otaria and says, Wow, this place is a hole.</v>
+
+00:24:44.990 --> 00:24:45.790
+<v Kelly Digges>Like, what am I?</v>
+
+00:24:45.790 --> 00:24:46.750
+<v Ethan Fleischer>Slivers everywhere.</v>
+
+00:24:46.750 --> 00:24:48.100
+<v Kelly Digges>Slivers everywhere.</v>
+
+00:24:48.510 --> 00:24:49.550
+<v Kelly Digges>Like, what is this place?</v>
+
+00:24:49.550 --> 00:24:50.990
+<v Kelly Digges>This is a mess. We're getting out of here.</v>
+
+00:24:50.990 --> 00:24:53.630
+<v Kelly Digges>So he gathers up the Cabal, his loyal followers.</v>
+
+00:24:53.630 --> 00:24:56.350
+<v Kelly Digges>Many of them are loyal followers because they were so desperate.</v>
+
+00:24:56.350 --> 00:24:57.710
+<v Kelly Digges>They had no idea what to do.</v>
+
+00:24:57.710 --> 00:24:59.620
+<v Ethan Fleischer>Well, it's the nature of</v>
+
+00:25:00.030 --> 00:25:05.470
+<v Ethan Fleischer>the black aspect of magic to worship power.</v>
+
+00:25:05.470 --> 00:25:07.310
+<v Ethan Fleischer>And he was very powerful.</v>
+
+00:25:07.310 --> 00:25:08.820
+<v Kelly Digges>Undeniably powerful.</v>
+
+00:25:09.630 --> 00:25:11.380
+<v Kelly Digges>He kind of rewards them with</v>
+
+00:25:12.110 --> 00:25:15.700
+<v Kelly Digges>unique mutilations that give them these weird dementia powers.</v>
+
+00:25:16.430 --> 00:25:19.800
+<v Kelly Digges>Yeah, yeah. Well, they're, you know, the superpowered kind instead of the,</v>
+
+00:25:19.800 --> 00:25:20.560
+<v Kelly Digges>the just bad kind.</v>
+
+00:25:20.560 --> 00:25:23.080
+<v Ethan Fleischer>Come for the buffet, stay for the mutilations.</v>
+
+00:25:23.080 --> 00:25:25.230
+<v Kelly Digges>Yeah, he's a great guy, Belzenlok.</v>
+
+00:25:25.480 --> 00:25:26.510
+<v Kelly Digges>So he</v>
+
+00:25:27.000 --> 00:25:29.320
+<v Kelly Digges>takes them across the sea and he's looking for a suitable home.</v>
+
+00:25:29.320 --> 00:25:35.000
+<v Kelly Digges>What more suitable home than Urborg, the greatest source of black mana in Dominaria?</v>
+
+00:25:35.000 --> 00:25:39.000
+<v Kelly Digges>So he settles in Crovax's old Stronghold, which started on Rath.</v>
+
+00:25:39.000 --> 00:25:43.800
+<v Kelly Digges>The Stronghold is parked in Urborg, which is, you know, from ancient Magic history,</v>
+
+00:25:43.800 --> 00:25:45.160
+<v Kelly Digges>is this huge black mana place.</v>
+
+00:25:45.160 --> 00:25:47.070
+<v Kelly Digges>It's where Windgrace lived.</v>
+
+00:25:47.560 --> 00:25:53.150
+<v Kelly Digges>And then inside the Stronghold, they rebuild the Cabal Pit, which is also</v>
+
+00:25:53.800 --> 00:25:56.840
+<v Kelly Digges>shown on a Magic card in Odyssey Block.</v>
+
+00:25:56.840 --> 00:25:57.790
+<v Ethan Fleischer>So it's</v>
+
+00:25:58.360 --> 00:26:00.680
+<v Ethan Fleischer>built in the same location as the Bottomless Pit?</v>
+
+00:26:00.680 --> 00:26:04.600
+<v Kelly Digges>Yeah, they actually built the Cabal Pit over the Bottomless Pit so that people now have pit</v>
+
+00:26:04.600 --> 00:26:05.800
+<v Kelly Digges>fights over the Bottomless Pit.</v>
+
+00:26:05.800 --> 00:26:06.990
+<v Kelly Digges>That's just what they do.</v>
+
+00:26:07.400 --> 00:26:09.150
+<v Kelly Digges>Yeah. So.</v>
+
+00:26:10.640 --> 00:26:12.560
+<v Kelly Digges>So that's, you know, they rebuilt in Urborg.</v>
+
+00:26:12.560 --> 00:26:14.640
+<v Kelly Digges>They kind of took over Urborg and the, you know,</v>
+
+00:26:14.640 --> 00:26:17.030
+<v Kelly Digges>kicked around the friendly spirits who live there.</v>
+
+00:26:17.440 --> 00:26:22.080
+<v Kelly Digges>And that has been Belzenlok's base of operations and the Cabal's base of operations as they</v>
+
+00:26:22.080 --> 00:26:25.280
+<v Kelly Digges>spread out through the rest of the world trying to claim history and historical artifacts</v>
+
+00:26:25.280 --> 00:26:26.240
+<v Kelly Digges>for Belzenlok.</v>
+
+00:26:26.240 --> 00:26:30.640
+<v Ethan Fleischer>Awesome. We are running out of time, so let's go straight to the history question of the</v>
+
+00:26:30.640 --> 00:26:36.640
+<v Ethan Fleischer>week. Shirako Cloudcat asks, is there more backstory on Lord Windgrace?</v>
+
+00:26:36.640 --> 00:26:41.360
+<v Ethan Fleischer>We know he was born on Urborg before Liches took it over and it became a swampy island.</v>
+
+00:26:41.360 --> 00:26:43.750
+<v Ethan Fleischer>Was it ever a forested island?</v>
+
+00:26:43.870 --> 00:26:45.630
+<v Kelly Digges>Yeah, so, um, you know,</v>
+
+00:26:45.630 --> 00:26:50.990
+<v Kelly Digges>we talked a little bit about Lord Windgrace and the Crovax connection last week.</v>
+
+00:26:50.990 --> 00:26:55.310
+<v Kelly Digges>Um, in the Invasion novel, Lord Windgrace says that Urborg used to be forested,</v>
+
+00:26:55.310 --> 00:27:00.590
+<v Kelly Digges>that his people, the noble pantherfolk, Panther warriors, lived in this lush,</v>
+
+00:27:00.590 --> 00:27:04.590
+<v Kelly Digges>verdant jungle island, and Urza's Sylex blast ruined all that.</v>
+
+00:27:04.590 --> 00:27:06.910
+<v Kelly Digges>The climate changed and the place became a swamp and there.</v>
+
+00:27:06.910 --> 00:27:07.950
+<v Ethan Fleischer>Urza ruined something.</v>
+
+00:27:07.950 --> 00:27:09.230
+<v Kelly Digges>Urza ruined something.</v>
+
+00:27:09.230 --> 00:27:11.790
+<v Kelly Digges>Can you believe it? Yes, Urza ruined.</v>
+
+00:27:11.790 --> 00:27:15.870
+<v Kelly Digges>It was just, I mean, you know, it's a subset of the whole Sylex thing in the Ice Age.</v>
+
+00:27:15.870 --> 00:27:18.030
+<v Kelly Digges>Climate change turns the place into a swamp.</v>
+
+00:27:18.030 --> 00:27:19.550
+<v Kelly Digges>The pantherfolk Empire falls.</v>
+
+00:27:19.550 --> 00:27:21.710
+<v Kelly Digges>There are still pantherfolk around who live in Urborg,</v>
+
+00:27:21.710 --> 00:27:24.420
+<v Kelly Digges>but they've had to adapt to a very different way of life.</v>
+
+00:27:24.430 --> 00:27:26.500
+<v Kelly Digges>Lord Windgrace is...</v>
+
+00:27:26.560 --> 00:27:27.910
+<v Kelly Digges>As a Planeswalker,</v>
+
+00:27:28.320 --> 00:27:30.400
+<v Kelly Digges>as an old-style Planeswalker, he was immortal.</v>
+
+00:27:30.400 --> 00:27:33.680
+<v Kelly Digges>So he was from that time before the fall of Urborg.</v>
+
+00:27:33.680 --> 00:27:35.990
+<v Kelly Digges>He remembers the forests and mourns them.</v>
+
+00:27:36.080 --> 00:27:38.960
+<v Kelly Digges>After that, the place becomes a swamp, a powerful source of black mana.</v>
+
+00:27:38.960 --> 00:27:40.560
+<v Kelly Digges>It is ruled by necromancers.</v>
+
+00:27:40.560 --> 00:27:43.190
+<v Kelly Digges>One of the most famous is Nevinyrral.</v>
+
+00:27:43.280 --> 00:27:44.950
+<v Kelly Digges>He had a disk, but</v>
+
+00:27:45.760 --> 00:27:47.760
+<v Kelly Digges>he was also known for necromancy.</v>
+
+00:27:47.760 --> 00:27:48.880
+<v Ethan Fleischer>Right, he was a lich.</v>
+
+00:27:48.880 --> 00:27:49.750
+<v Ethan Fleischer>He was a lich.</v>
+
+00:27:49.760 --> 00:27:54.320
+<v Kelly Digges>That's correct. He was a lich necromancer, and Urborg was ruled by a succession of lich</v>
+
+00:27:54.320 --> 00:27:55.430
+<v Kelly Digges>kings,</v>
+
+00:27:56.000 --> 00:28:01.520
+<v Kelly Digges>most of them centered in the city of Vhelnish, which I believe is on the northwest coast.</v>
+
+00:28:01.520 --> 00:28:02.320
+<v Kelly Digges>Do you have that?</v>
+
+00:28:02.320 --> 00:28:03.030
+<v Ethan Fleischer>I don't</v>
+
+00:28:03.360 --> 00:28:04.830
+<v Ethan Fleischer>know. I might have it marked.</v>
+
+00:28:04.830 --> 00:28:06.270
+<v Ethan Fleischer>Yeah, well it's kind of on the west coast,</v>
+
+00:28:06.270 --> 00:28:07.940
+<v Kelly Digges>yeah. Okay, there we go.</v>
+
+00:28:08.990 --> 00:28:11.950
+<v Kelly Digges>So as we said, it's the home of Crovax,</v>
+
+00:28:11.950 --> 00:28:14.990
+<v Kelly Digges>who would join the Weatherlight crew and lead Yawgmoth's invasion.</v>
+
+00:28:14.990 --> 00:28:18.660
+<v Kelly Digges>Yawgmoth's invasion was centered there, this powerful source of black mana.</v>
+
+00:28:18.670 --> 00:28:20.190
+<v Kelly Digges>The Stronghold was parked there.</v>
+
+00:28:20.190 --> 00:28:22.660
+<v Kelly Digges>That is where Yawgmoth died.</v>
+
+00:28:22.990 --> 00:28:24.830
+<v Kelly Digges>Urborg, Tomb of Yawgmoth.</v>
+
+00:28:24.830 --> 00:28:29.780
+<v Ethan Fleischer>Right, perhaps the most famous card with Urborg in the name is Urborg, Tomb of Yawgmoth.</v>
+
+00:28:29.870 --> 00:28:33.070
+<v Kelly Digges>Which was already, you know, a couple of things from different parts of Magic Continuity</v>
+
+00:28:33.070 --> 00:28:35.710
+<v Kelly Digges>colliding, and we just parked like three more things on top of it,</v>
+
+00:28:35.710 --> 00:28:37.620
+<v Kelly Digges>which I'm really excited about.</v>
+
+00:28:38.190 --> 00:28:40.030
+<v Kelly Digges>So after that, Windgrace kind of ran the place.</v>
+
+00:28:40.030 --> 00:28:42.100
+<v Kelly Digges>He had these Windgrace acolytes</v>
+
+00:28:42.430 --> 00:28:46.750
+<v Kelly Digges>who followed him fanatically, people, humans and pantherfolk and some others.</v>
+
+00:28:46.750 --> 00:28:48.020
+<v Kelly Digges>There were giant bugs.</v>
+
+00:28:48.340 --> 00:28:51.220
+<v Kelly Digges>In the Planar Chaos novel, I was never quite clear on what was going on with that.</v>
+
+00:28:51.220 --> 00:28:52.100
+<v Kelly Digges>The gladehunters?</v>
+
+00:28:52.100 --> 00:28:53.620
+<v Kelly Digges>The gladehunters, yeah, yeah, yeah.</v>
+
+00:28:53.620 --> 00:28:55.780
+<v Ethan Fleischer>They hated artifice and artificers.</v>
+
+00:28:55.780 --> 00:28:58.660
+<v Kelly Digges>Yeah, so because of the Phyrexian invasion, they hate Artifice and Artificers.</v>
+
+00:28:58.660 --> 00:29:00.020
+<v Kelly Digges>They're scouring the place.</v>
+
+00:29:00.020 --> 00:29:02.420
+<v Kelly Digges>Venser grew up in Urborg as an artificer.</v>
+
+00:29:02.420 --> 00:29:03.690
+<v Kelly Digges>That was tough.</v>
+
+00:29:04.260 --> 00:29:08.650
+<v Kelly Digges>And ultimately, Windgrace sacrificed himself to seal the Time Rift and maybe</v>
+
+00:29:09.300 --> 00:29:10.980
+<v Kelly Digges>continues watching over it.</v>
+
+00:29:10.980 --> 00:29:16.660
+<v Kelly Digges>Maybe guides people, maybe guided Koth and Elspeth in that one comic</v>
+
+00:29:16.660 --> 00:29:19.220
+<v Kelly Digges>where they're guided by some mysterious entity who lives in Urborg.</v>
+
+00:29:19.220 --> 00:29:20.180
+<v Kelly Digges>Hard to say.</v>
+
+00:29:20.180 --> 00:29:25.750
+<v Ethan Fleischer>Right, and he's prophesied to return to defend Urborg in her hour of greatest need,</v>
+
+00:29:25.750 --> 00:29:27.430
+<v Ethan Fleischer>which apparently hasn't happened yet.</v>
+
+00:29:27.430 --> 00:29:30.630
+<v Ethan Fleischer>Hasn't happened yet. I guess Belzenlok was not the hour of greatest need.</v>
+
+00:29:30.630 --> 00:29:32.380
+<v Kelly Digges>No, so we'll see about that.</v>
+
+00:29:32.470 --> 00:29:35.750
+<v Kelly Digges>And then, of course, more recently, you have Belzenlok's arrival, the Cabal taking over,</v>
+
+00:29:35.750 --> 00:29:37.900
+<v Kelly Digges>they excavated the Stronghold.</v>
+
+00:29:37.990 --> 00:29:41.750
+<v Kelly Digges>And we've talked before about Urborg's weird little spirit villages who the Cabal are kind</v>
+
+00:29:41.750 --> 00:29:43.340
+<v Kelly Digges>of kicking around.</v>
+
+00:29:43.350 --> 00:29:45.750
+<v Kelly Digges>There's a lot more about them in the art book.</v>
+
+00:29:45.750 --> 00:29:48.070
+<v Kelly Digges>Alright, so that takes us to our geography question of the week.</v>
+
+00:29:48.070 --> 00:29:53.190
+<v Kelly Digges>Pavor Nocturnus asks: Where exactly are the following locations?</v>
+
+00:29:53.190 --> 00:29:55.430
+<v Kelly Digges>Amrou, or Amrou?</v>
+
+00:29:55.430 --> 00:30:01.160
+<v Kelly Digges>I'm not quite sure. Scathe, Vesuva, Shimia, the Tivan Desert,</v>
+
+00:30:01.160 --> 00:30:02.840
+<v Kelly Digges>and the Caligo Forest.</v>
+
+00:30:02.840 --> 00:30:06.440
+<v Kelly Digges>Can we just generally have the locations of some obscure-named places that haven't appeared</v>
+
+00:30:06.440 --> 00:30:08.200
+<v Kelly Digges>on any map so far?</v>
+
+00:30:08.200 --> 00:30:12.520
+<v Ethan Fleischer>All right, Pavor Nocturnus, I've got all this information, of course.</v>
+
+00:30:12.520 --> 00:30:17.240
+<v Ethan Fleischer>Alright, so the Amrou Haven is where the Kithkin are from in Dominaria.</v>
+
+00:30:17.240 --> 00:30:20.040
+<v Ethan Fleischer>That's located in western Jamuraa.</v>
+
+00:30:20.040 --> 00:30:26.510
+<v Ethan Fleischer>It's in the rolling plains to the northwest of Arboria along the coast of the Jaema Sea.</v>
+
+00:30:26.760 --> 00:30:27.720
+<v Ethan Fleischer>So, Scathe.</v>
+
+00:30:27.720 --> 00:30:29.640
+<v Kelly Digges>Scathe, is that even a place?</v>
+
+00:30:29.640 --> 00:30:32.200
+<v Ethan Fleischer>I don't know that it's a place at all.</v>
+
+00:30:32.200 --> 00:30:37.800
+<v Ethan Fleischer>A lot of those proper nouns that appeared before Alpha creatures weren't necessarily</v>
+
+00:30:37.800 --> 00:30:40.670
+<v Ethan Fleischer>places. Like, there's not a place called Serra.</v>
+
+00:30:40.820 --> 00:30:43.210
+<v Ethan Fleischer>Serra is a Planeswalker, right?</v>
+
+00:30:43.620 --> 00:30:48.010
+<v Ethan Fleischer>Few escape from the Scathe Zombies unscathed, is I assume</v>
+
+00:30:48.420 --> 00:30:51.140
+<v Ethan Fleischer>what the linguistic root of the word Scathe is.</v>
+
+00:30:51.140 --> 00:30:52.900
+<v Ethan Fleischer>They scathe people. They scathed people.</v>
+
+00:30:52.900 --> 00:30:54.420
+<v Kelly Digges>You are not unscathed in the encounter.</v>
+
+00:30:54.420 --> 00:30:59.060
+<v Ethan Fleischer>So, okay, so I'm going to say probably not a place, certainly not on my map.</v>
+
+00:30:59.060 --> 00:31:00.340
+<v Kelly Digges>All right, what about Vesuva?</v>
+
+00:31:00.340 --> 00:31:04.410
+<v Ethan Fleischer>All right, so if you look at the Orvadan Empire</v>
+
+00:31:05.220 --> 00:31:10.410
+<v Ethan Fleischer>over near the Voda Sea, there, we have the island of Walassa.</v>
+
+00:31:10.500 --> 00:31:14.500
+<v Ethan Fleischer>There are two small islands off the west coast,</v>
+
+00:31:14.500 --> 00:31:17.540
+<v Ethan Fleischer>and Vesuva is the westernmost of those islands.</v>
+
+00:31:17.540 --> 00:31:21.290
+<v Ethan Fleischer>This is the home of the Vesuvan doppelgangers,</v>
+
+00:31:21.300 --> 00:31:23.780
+<v Ethan Fleischer>and their major export is wine.</v>
+
+00:31:23.780 --> 00:31:25.530
+<v Kelly Digges>That's weird, but okay.</v>
+
+00:31:25.780 --> 00:31:26.820
+<v Kelly Digges>All right, Shimia.</v>
+
+00:31:26.820 --> 00:31:31.130
+<v Ethan Fleischer>Shimia, home to Shimian Night Stalkers and Shimian Specters.</v>
+
+00:31:31.310 --> 00:31:36.670
+<v Ethan Fleischer>Alright. Over in western Jamuraa, east of the Great Desert lie the Thunder Islands.</v>
+
+00:31:36.670 --> 00:31:40.190
+<v Ethan Fleischer>To their south lies the haunted coast of Shimia.</v>
+
+00:31:40.190 --> 00:31:40.990
+<v Kelly Digges>Sounds terrible.</v>
+
+00:31:40.990 --> 00:31:41.870
+<v Ethan Fleischer>It's not a nice place.</v>
+
+00:31:41.870 --> 00:31:43.780
+<v Ethan Fleischer>It's, you know, it's got some</v>
+
+00:31:45.150 --> 00:31:46.830
+<v Ethan Fleischer>shadow-shrouded cliffs.</v>
+
+00:31:46.830 --> 00:31:48.420
+<v Kelly Digges>Shadow-shrouded cliffs.</v>
+
+00:31:48.670 --> 00:31:50.990
+<v Kelly Digges>Alright, so tell me about the Tivan Desert.</v>
+
+00:31:50.990 --> 00:31:52.580
+<v Kelly Digges>You talked about that a little bit</v>
+
+00:31:53.070 --> 00:31:54.020
+<v Kelly Digges>already.</v>
+
+00:31:54.350 --> 00:31:57.950
+<v Ethan Fleischer>Yeah, eastern Jamuraa is dominated by the Tivan Desert.</v>
+
+00:31:57.950 --> 00:32:00.190
+<v Ethan Fleischer>And as I said last time, before the Great Mending,</v>
+
+00:32:00.190 --> 00:32:05.310
+<v Ethan Fleischer>several permanent planar portals resembling cyclones connected this region to the 1,001</v>
+
+00:32:05.310 --> 00:32:10.430
+<v Ethan Fleischer>planes of Rabiah, depositing billions of tons of hot sand onto the land.</v>
+
+00:32:10.430 --> 00:32:13.070
+<v Kelly Digges>Those planar portals, of course, long gone now.</v>
+
+00:32:13.070 --> 00:32:15.620
+<v Kelly Digges>Alright, and finally the Caligo Forest.</v>
+
+00:32:15.670 --> 00:32:21.510
+<v Ethan Fleischer>Right, so the forest near Liliana Vess's ancestral manse</v>
+
+00:32:21.510 --> 00:32:25.430
+<v Ethan Fleischer>used to lie midway along the northern coast of Benalia.</v>
+
+00:32:25.430 --> 00:32:30.710
+<v Ethan Fleischer>Since Lili's younger days, the forest has died and is now a festering mire,</v>
+
+00:32:30.710 --> 00:32:33.830
+<v Ethan Fleischer>home to unsavory skin-witches.</v>
+
+00:32:33.830 --> 00:32:35.190
+<v Kelly Digges>Is there any other kind?</v>
+
+00:32:35.190 --> 00:32:36.310
+<v Ethan Fleischer>I mean, that's true.</v>
+
+00:32:36.310 --> 00:32:38.550
+<v Ethan Fleischer>There's no such thing as a savory skin-witch.</v>
+
+00:32:38.550 --> 00:32:41.110
+<v Kelly Digges>That's all those. That's all the ones that Pavor Nocturnus mentioned.</v>
+
+00:32:41.110 --> 00:32:42.790
+<v Kelly Digges>Rapid fire, obscure places, go.</v>
+
+00:32:42.790 --> 00:32:43.830
+<v Ethan Fleischer>Alright, hit me with one.</v>
+
+00:32:43.830 --> 00:32:44.790
+<v Ethan Fleischer>Alright, Vosok.</v>
+
+00:32:44.790 --> 00:32:47.670
+<v Ethan Fleischer>That's a large frozen island just north of Stahaan.</v>
+
+00:32:47.670 --> 00:32:49.030
+<v Kelly Digges>Upper Videnth.</v>
+
+00:32:49.030 --> 00:32:54.550
+<v Ethan Fleischer>This was actually another name for the islands of Terisiare used by some scholars before</v>
+
+00:32:54.550 --> 00:32:59.670
+<v Ethan Fleischer>the Phyrexian invasion settled the question of where the Brothers' War actually took place.</v>
+
+00:32:59.670 --> 00:33:00.950
+<v Kelly Digges>The Daru Plains.</v>
+
+00:33:00.950 --> 00:33:03.200
+<v Ethan Fleischer>These cover the southern end of Otaria.</v>
+
+00:33:03.200 --> 00:33:04.080
+<v Kelly Digges>Verdenth.</v>
+
+00:33:04.080 --> 00:33:06.560
+<v Ethan Fleischer>The large island between Jamuraa and Otaria.</v>
+
+00:33:06.560 --> 00:33:08.000
+<v Kelly Digges>So we have a Verdenth and a Videnth.</v>
+
+00:33:08.000 --> 00:33:08.960
+<v Kelly Digges>All right. Efrava.</v>
+
+00:33:08.960 --> 00:33:11.440
+<v Ethan Fleischer>Trick question. No longer exists,</v>
+
+00:33:11.440 --> 00:33:16.080
+<v Ethan Fleischer>but it used to be a forest oasis in the Sukurvian Desert in western Jamuraa,</v>
+
+00:33:16.080 --> 00:33:18.400
+<v Ethan Fleischer>just west of the Scarwood.</v>
+
+00:33:18.400 --> 00:33:21.360
+<v Kelly Digges>All right, well, I'm quite sure that is all we have time for today.</v>
+
+00:33:21.360 --> 00:33:22.720
+<v Ethan Fleischer>It's all perfectly true.</v>
+
+00:33:22.720 --> 00:33:28.480
+<v Kelly Digges>I hope you have enjoyed our series of podcasts about obscure Dominarian history</v>
+
+00:33:28.480 --> 00:33:29.760
+<v Kelly Digges>and geography.</v>
+
+00:33:29.760 --> 00:33:32.160
+<v Kelly Digges>I know we have had a lot of fun making it.</v>
+
+00:33:32.160 --> 00:33:33.200
+<v Ethan Fleischer>Yes, this was a blast.</v>
+
+00:33:33.200 --> 00:33:35.920
+<v Ethan Fleischer>We must do this next time we go to Dominaria.</v>
+
+00:33:35.920 --> 00:33:37.350
+<v Kelly Digges>Absolutely.</v>
+
+00:33:37.360 --> 00:33:38.640
+<v Ethan Fleischer>Don't tune in next week.</v>
+
+00:33:38.640 --> 00:33:42.720
+<v Ethan Fleischer>There will not be another episode of Magic Story that soon,</v>
+
+00:33:42.720 --> 00:33:46.080
+<v Ethan Fleischer>but eventually we will come back and do more podcasts.</v>
+
+00:33:46.080 --> 00:33:47.920
+<v Kelly Digges>Yes, so we'll see you then.</v>
+
+00:33:47.920 --> 00:33:49.440
+<v Kelly Digges>I have been Kelly Digges.</v>
+
+00:33:49.440 --> 00:33:50.880
+<v Ethan Fleischer>And I'm Ethan Fleischer.</v>
+
+00:33:50.880 --> 00:33:52.950
+<v Ethan Fleischer>Thanks for listening.</v>
