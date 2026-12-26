@@ -43,7 +43,7 @@ Something must be done. And unfortunately for Kos, being dead doesn't mean you d
 
 ### Related Links
 
-- [Author Bio: Cory J. Herndon](https://web.archive.org/web/20060813112325/http://www.wizards.com/default.asp?x=books/bio/CoryHerndon)
+- [Author Bio: Cory J. Herndon](/books/bio/cory-j-herndon)
 
 ### Other Books in This Series
 

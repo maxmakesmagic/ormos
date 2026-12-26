@@ -1,6 +1,6 @@
 # Author Bio: Clayton Emery
 
-[Books](/books) · [Author Profile: Clayton Emery](/books/2001-04-02-author-profile-clayton-emery)
+[Books](/books) · [Author biographies](/books/bio) · [Author interview](/books/2001-04-02-author-profile-clayton-emery)
 
 <img class="archive-float-left" src="https://i.ormos.uk/5c/be/5cbe4cb071220b6d17dc5a5f39bebe8e8955d5b3d34f6920a427300f67f361e9.jpg" width="189" height="250" alt="Clayton Emery"> Clayton Emery is an umpteen-generations Yankee, Navy brat, and aging hippie who grew up playing Robin Hood and War in the forests of New England. He's been a blacksmith, dishwasher, schoolteacher in Australia, carpenter, zookeeper, farmhand, land surveyor, volunteer firefighter, award-winning technical writer, and other things.
 

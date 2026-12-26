@@ -42,7 +42,7 @@ This is the first title in an exciting trilogy dealing with the new Magic: The G
 
 ### Related Links
 
-- [Author Bio: Cory J. Herndon](https://web.archive.org/web/20060513165953/http://www.wizards.com/default.asp?x=books/bio/CoryHerndon)
+- [Author Bio: Cory J. Herndon](/books/bio/cory-j-herndon)
 
 ### Other Books in This Series
 

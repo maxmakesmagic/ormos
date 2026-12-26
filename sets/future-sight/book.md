@@ -46,8 +46,8 @@ For once in his life, Teferi can’t run away.
 
 ### Related Links
 
-- [Author Bio: Scott McGough](https://web.archive.org/web/20071105154803/http://ww2.wizards.com/Books/Wizards/Bios/default.aspx?doc=ScottMcGough)
-- [Author Bio: John Delaney](https://web.archive.org/web/20071105154803/http://ww2.wizards.com/Books/Wizards/Bios/default.aspx?doc=JohnDelaney)
+- [Author Bio: Scott McGough](/books/bio/scott-mcgough)
+- [Author Bio: John Delaney](/books/bio/john-delaney)
 - [Author Profile: Scott McGough](https://web.archive.org/web/20071105154803/http://ww2.wizards.com/Books/Wizards/?doc=magic_mcgoughap2004)
 
 ### Other Books in This Series

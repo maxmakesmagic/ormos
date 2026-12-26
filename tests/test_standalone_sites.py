@@ -106,6 +106,7 @@ def test_nested_minisite(tmp_path: Path) -> None:
     write_new(library / "index.js", "export const menu = true;\n")
     write_new(library / "history.md", '# History\n\n<p id="note">A note</p>\n')
     write_new(library / "history.js", "export const notes = true;\n")
+    write_new(library / "books/index.md", "# Books\n")
     write_new(library / "books/history.md", "# History books\n")
     books = "/journal/library/books/history"
     url = "http://www.wizards.com/history/note.html"
@@ -125,6 +126,13 @@ def test_nested_minisite(tmp_path: Path) -> None:
     listing = site_file(output, "/minisites").read_text()
     assert '<a href="/journal/library">Library</a>' in listing
     assert "/journal/library/history" not in listing
+    section = "/journal/library/books"
+    assert section not in listing
+    index = site_file(output, section).read_text()
+    assert "Books" in index
+    assert "/assets/sites/journal/library.css" in index
+    assert "index.js" not in index
+    assert not site_file(output, f"{section}/index").exists()
     assert books not in listing
     book_page = site_file(output, books).read_text()
     assert "History books" in book_page

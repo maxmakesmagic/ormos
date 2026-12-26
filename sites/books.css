@@ -26,6 +26,17 @@
 }
 #book-cycles span + a { font: .9rem/1.4 var(--sans); }
 
+#book-authors {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+}
+#book-authors dt, #book-authors dd {
+  margin: 0;
+  padding-block: .65rem;
+  border-top: 1px solid var(--line);
+}
+#book-authors dt { padding-right: 1.5rem; font-weight: 600; }
+
 #book-releases {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -41,6 +52,9 @@
 }
 
 @media (max-width: 40rem) {
+  #book-authors { grid-template-columns: 1fr; }
+  #book-authors dt { padding-bottom: 0; }
+  #book-authors dd { border: none; padding-top: .15rem; }
   #book-cycles ul { grid-template-columns: 1fr; }
   #book-cycles li { display: flow-root; }
   #book-cycles img {

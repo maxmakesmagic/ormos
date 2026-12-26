@@ -38,7 +38,7 @@ Now his mind is clear, as are his options. A disaster grows under the city's cro
 
 ### Related Links
 
-- [Author Bio: Cory J. Herndon](https://web.archive.org/web/20060813110807/http://www.wizards.com/default.asp?x=books/bio/CoryHerndon)
+- [Author Bio: Cory J. Herndon](/books/bio/cory-j-herndon)
 
 ### Other Books in This Series
 
