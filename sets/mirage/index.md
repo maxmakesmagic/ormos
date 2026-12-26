@@ -3,6 +3,9 @@ title: Mirage
 released: '1996-10-08'
 category: Expansion
 code: MIR
+related:
+- label: 'Mirage: Oasis'
+  path: /sets/mirage/minisite/oasis
 archive: /en/articles/card-set-archive/undated/mirage-card-set-archive-products-game-info
 source:
   captured_at: '2007-05-05T05:05:51+00:00'

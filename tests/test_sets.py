@@ -386,3 +386,54 @@ def test_invalid_release_date(tmp_path: Path, released: str) -> None:
     write_new(tmp_path / "index.md", f"---\nreleased: '{released}'\n---\n")
     with pytest.raises(ValueError, match="release date|YYYY-MM"):
         Release.read(tmp_path, tmp_path)
+
+
+def test_mirage_oasis(tmp_path: Path) -> None:
+    """Find the novel from the directory, the set and both old Wizards addresses."""
+    root = tmp_path / "source"
+    output = tmp_path / "web"
+    data = root / "data"
+    data.mkdir(parents=True)
+    write_new(
+        root / "content/en/articles/feature/1996/mirage.md",
+        "---\nid: mir\npath: /en/articles/feature/1996/mirage\n"
+        "kind: article\ntitle: Mirage\n---\n[Oasis](http://www.wizards.com/Oasis/Welcome.html)\n",
+    )
+    base = "/sets/mirage/minisite/oasis"
+    url = "http://www.wizards.com/Web_Fun/Oasis"
+    write_new(
+        root / "sets/mirage/index.md",
+        "---\ntitle: Mirage\nreleased: '1996-10-08'\ncategory: Expansion\n"
+        f"source:\n  url: {_URL}/mirage\n---\n[Oasis]({url}/Welcome.html)\n",
+    )
+    start = f"{base}/hakim/tales-in-the-sand"
+    write_new(
+        root / f"{base[1:]}/index.md",
+        f"---\nlabel: Oasis\nsource:\n  url: {url}/Welcome.html\n"
+        "aliases:\n- http://www.wizards.com/Oasis/Welcome.html\n---\n"
+        f"[Listen]({url}/Hakim/H1.html)\n",
+    )
+    write_new(
+        root / f"{start[1:]}.md",
+        f"---\nlabel: Tales in the Sand\nsource:\n  url: {url}/Hakim/H1S.html\n"
+        f"aliases:\n- {url}/Hakim/H1.html\n---\nThe first tale.\n",
+    )
+    ArchiveBuilder(root, data, output, 1).build()
+
+    def page(path: str) -> str:
+        return site_file(output, path).read_text()
+
+    assert f'href="{base}">Mirage: Oasis</a>' in page("/minisites")
+    for path in ("/sets/mirage", "/en/articles/feature/1996/mirage"):
+        assert f'href="{base}">Oasis</a>' in page(path)
+        assert "oasis.js" not in page(path)
+    assert f'href="{start}">Listen</a>' in page(base)
+    assert 'href="/assets/oasis.css"' in page(start)
+    assert 'href="/sets/mirage/minisite"' in page(start)
+    assert f'href="{base}/map"' in page(start)
+    assert 'src="/assets/oasis.js"' in page(start)
+    assert (output / "assets/oasis.js").is_file()
+    text = _search_records(output, titles=False)
+    assert text[start]["meta"]["title"] == "Mirage: Oasis · Tales in the Sand"
+    assert "The first tale" in text[start]["content"]
+    assert "Map and chapters" not in text[start]["content"]

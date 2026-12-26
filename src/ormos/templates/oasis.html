@@ -1,0 +1,64 @@
+{% extends "page.html" %}
+{% set logo = "https://i.ormos.uk/93/54/935427a39f62cfc0d07713fefecbd0080cbb38b75e38bfdfe2ba757daf4c9565.gif" %}
+{% set thread = path.removeprefix(root_path).strip('/').split('/')[0] %}
+{% set start = root_path ~ '/hakim/tales-in-the-sand' %}
+{% set last_page = path == root_path ~ '/hakim/whats-in-the-bottle' %}
+{% set tales = {
+  'fola': "Fola’s Story", 'jojo': "The Song of the Lonely Goatherd",
+  'panther': "The Panther’s Tale", 'feral-shadow': "The Feral Shadow’s Tale",
+  'breathstealer': "The Breathstealer’s Tale", 'spirit': "Spirit of the Night",
+  'notes': "Designer’s notes"
+} %}
+{% block metadata %}
+<link rel="stylesheet" href="/assets/oasis.css">
+<script type="module" src="/assets/oasis.js"></script>
+<meta data-pagefind-meta="title[content]" property="og:title" content="{{ title }}">
+<meta property="og:image" content="{{ logo }}">
+{% endblock %}
+{% block content %}
+<article class="oasis" data-root="{{ root_path }}" data-thread="{{ thread }}" data-pagefind-body>
+<nav aria-label="Mirage: Oasis" data-pagefind-ignore>
+  <a href="{{ product.path }}/minisite">← Mirage</a>
+  <a href="{{ root_path }}"{% if not thread %} aria-current="page"{% endif %}>Oasis</a>
+  <a href="{{ start }}"{% if path == start %} aria-current="page"{% endif %}>Start the story</a>
+  <a href="{{ root_path }}/map"{% if thread == 'map' %} aria-current="page"{% endif %}>Map and chapters</a>
+  <a href="{{ root_path }}/credits"{% if thread == 'credits' %} aria-current="page"{% endif %}>Credits</a>
+</nav>
+<div class="novel">
+<header>
+{% if thread in tales %}<a href="{{ root_path }}/map#{{ thread }}">{{ tales[thread] }}</a>{% endif %}
+{% if not thread %}
+  <h1><img src="{{ logo }}" width="300" height="117" alt="Mirage: Oasis"></h1>
+{% else %}
+  <h1>{{ current.label }}</h1>
+{% endif %}
+</header>
+{% if thread == "hakim" %}
+<section>
+<div data-pagefind-ignore>
+  <figure>
+    <a href="{{ root_path }}/notes/hakim-loreweaver"><img src="https://i.ormos.uk/80/6c/806c194d369c85cadddb676f2f8793cf313e9d1daaccfa811644eec49ed04373.gif" alt="Hakim, Loreweaver" width="200">
+    Hakim, Loreweaver, Legend</a>
+    <figcaption>Illus. Alan Rabinowitz</figcaption>
+  </figure>
+  {% if last_page %}
+  <figure>
+    <img src="https://i.ormos.uk/8c/47/8c473125044fd610baba0612c9a4e03e61dd5c901597d823de1d3cdeeafd063b.gif" alt="Amber Prison" width="200">
+    <figcaption>Amber Prison, Artifact<br>Illus. Donato Giancola</figcaption>
+  </figure>
+  {% endif %}
+</div>
+<div{% if last_page %} data-pagefind-ignore{% endif %}>
+{{ body }}
+</div>
+</section>
+{% else %}
+{{ body }}
+{% endif %}
+</div>
+<footer class="record-meta" data-pagefind-ignore>
+  <a href="{{ product.path }}">Mirage set page</a>
+  <a href="{{ current.source.get('wayback_url', current.source.url) }}">Wizards capture{% if current.source.get('captured_at') %} · {{ current.source.captured_at[:10] }}{% endif %}</a>
+</footer>
+</article>
+{% endblock %}
