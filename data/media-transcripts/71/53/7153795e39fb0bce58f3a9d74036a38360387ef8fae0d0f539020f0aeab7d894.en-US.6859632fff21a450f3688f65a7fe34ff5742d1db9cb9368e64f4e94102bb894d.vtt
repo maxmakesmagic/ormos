@@ -1,0 +1,283 @@
+WEBVTT
+
+00:00:01.240 --> 00:00:10.530
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, guys, so I am</v>
+
+00:00:11.550 --> 00:00:17.780
+<v Mark Rosewater>going to talk today about the design of I Korea. So</v>
+
+00:00:19.270 --> 00:00:48.620
+<v Mark Rosewater>I, I think this will probably be multiple podcasts, but we shall see. OK, so in the beginning of our story, we must go far back, back to, I don't know, many, many years ago. So the original plan for the 19, not 19, sorry, the 2019-2020 magic year, if you will. So the, and I'm using Northern hemisphere seasons here. Fall set, Winterset spring set are how we've normally had a magic here. And normally there's a</v>
+
+00:00:48.720 --> 00:01:12.100
+<v Mark Rosewater>of course that in the summer anyway, the original plan was we were gonna go to El Drain for two. So the, the, the code name for this year was archery, baseball, cricket. That's important. So I'll talk about them. When I talk about them, what I mean is think of them as being the positioned archery is the the fall that baseball is the Winterset and cricket is the spring set.</v>
+
+00:01:12.920 --> 00:01:30.790
+<v Mark Rosewater>OK, so the plans originally was alpha and alpha archery and baseball. We're going to be we're visiting El Drain. The first set was going to be kind of in the light of day. We see the courts were out in the sunshine and the second set baseball was going to be we're going into the deep dark woods. So the story had</v>
+
+00:01:33.390 --> 00:01:57.380
+<v Mark Rosewater>the the the twins having to go into the woods as part of the story. I think that actually still is in the story. But we differentiated, we sort of went around and saw the courts and then they had to go into the deep dark woods. And the second set was in the deep dark woods. We actually divvied up all the fairy tales and stuff and then the Camelot stuff and like, oh, here's the more Sunnyside of things. Ohh. And here's the in the woods things. And there's a surprising number of fairy tales that take place in the woods, by the way.</v>
+
+00:01:58.770 --> 00:02:07.240
+<v Mark Rosewater>Anyway, so that was the original plan. We were gonna go do a light ell drain, dark L drain and then Cricket was going to be returned to Theros.</v>
+
+00:02:09.360 --> 00:02:16.610
+<v Mark Rosewater>So we were in the middle of early vision when the decision was reached</v>
+
+00:02:17.870 --> 00:02:46.050
+<v Mark Rosewater>that Eldrin was an unknown quantity. For those who know, he heard me talk about it. I mean, I, I had great faith in and I believed in it, but it was it was an unknown new thing. And the decision was decided to let's not go to Eldran for two sats. Let's just do one set. Look, if the players really like it, we can go back. You know, you know, there's stuff on the table. We'll we'll do that later. Let's just stay there for one set. And that left a hole for baseball. So the idea was,</v>
+
+00:02:47.890 --> 00:03:17.480
+<v Mark Rosewater>I assume, I think Aaron came to me, Aaron, Aaron Forsythe, my boss. And Aaron said, do I have any suggestions for baseball? So I said to him, OK, Aaron, we're it's late. We're already envisioned. We're making this audible in the middle of vision. I think what we want to do is instead of trying to find a brand new set, what if we pull forward Pharaohs? We had a pretty good idea of what we wanted to do. We were going, it was a return to a known world. We knew we wanted to do the underworld. Well,</v>
+
+00:03:17.580 --> 00:03:39.800
+<v Mark Rosewater>not everything has been figured out. We had been good grasp on it. And that was way more. Yeah. And versus a whole of no definition, right. So like, OK, why don't we move that forward? That'll buy us a little bit of time. And then we could find something for cricket, the cricket spot. So Pharaohs moved from the cricket spot to the baseball spot and became baseball. And so now we have a whole, the end of the year.</v>
+
+00:03:40.760 --> 00:03:41.380
+<v Mark Rosewater>So</v>
+
+00:03:42.450 --> 00:04:13.740
+<v Mark Rosewater>Aaron said to me, OK, I think he gave me, I don't know, a month or a couple weeks or a month somewhere around there. He said, make a proposal. What, what, what should this missing set be? We've now made a whole what should it be? So we work far ahead. So we had recently done a thing where we had sort of plotted out three years in the future. And so he's, oh, the other thing about this is that was we had moved return to Theros to baseball and we knew that diving the the next fall,</v>
+
+00:04:13.830 --> 00:04:43.150
+<v Mark Rosewater>that was gonna be returned as into cars and car rising. So we kind of knew that we didn't want to return. We didn't do return, return, return. Like, OK, what we probably want something new. So I went and looked at the, the, the three years we had mapped out. Some of them were returned, but a bunch of them were new. So I looked there and said, what what makes the most sense? What, what do we think we can pull forward? And So what happened was I looked at them all and the one that caught my eye, I think we had dubbed Monster Island.</v>
+
+00:04:44.250 --> 00:05:01.260
+<v Mark Rosewater>I mean, the idea was, I think the source materials were playing off of like Monster Island played into this trope. So the idea essentially was it was a world of monsters was sort of the premise. And the thing that I liked about it was let me digging deep a little game design here.</v>
+
+00:05:02.850 --> 00:05:31.900
+<v Mark Rosewater>I'm big on residents, right? I'm big on the idea that look, the key to making a good game is you want to create an emotional bond with your player. Well, how do you do that? Well, I mean, you can you can out of cloth make something and have them bond to it. And not sometimes we do that, but the easier way to do it is to find something that they already have some emotional attachment to and then sort of connect your thing to that. So Magic is very good at going. We'll do our version. I mean, as a perfect example,</v>
+
+00:05:32.540 --> 00:06:03.430
+<v Mark Rosewater>throwing Aldrin was our version of sort of Camelot and fairy tales, right? It's it's and one of the reasons that the set I think did really well is people go, ohh, I know that. And it's fun to, you know, see the gingerbread man, but in a magic version, what's magic gingerbread man? You know, I'm saying, and so you can see gingerbrute. So I mean, like the one of the really cool things about resonance is that it allows you to take your set and make it easier for your audience to come and bond and bond emotionally bond with the set. So I was excited by the idea of monsters.</v>
+
+00:06:03.510 --> 00:06:25.380
+<v Mark Rosewater>And one of the things I always look for is I always like to look for what I call trope space, which is OK if you look at movies, at TV shows, at books, at games, the Internet, like take any kind of entertainment or pop culture and like what kind of stories have been told? Like what, what space are you playing with? So monitors are interesting.</v>
+
+00:06:26.610 --> 00:06:32.740
+<v Mark Rosewater>There are a bunch of different spaces you can go with monsters and what I decided was,</v>
+
+00:06:34.480 --> 00:07:05.190
+<v Mark Rosewater>uh, in the Strad had done what I would say is humans become monsters, right? If you look at industry, a lot of the monster stories are the human becomes the monster. That's true of werewolves, that's true of vampires, that is true of zombies, that's true of ghosts. Like all the monsters that we had Industry Rod essentially follow the line of the human becomes the monster, but there's a whole bunch of things that are where the monster,</v>
+
+00:07:05.310 --> 00:07:35.200
+<v Mark Rosewater>the human has a relationship with the monster, but it's external to the monster. And so one of the things I found when you looked into this is there's a whole bunch of monster tropes, monster stories. When I say tropes, what I mean is elements that people would recognize from from stories. Usually a trope is a component piece, not a whole story, but the idea is what where are you playing in where the audience would be familiar? And what we found with monsters was</v>
+
+00:07:35.900 --> 00:08:05.770
+<v Mark Rosewater>once you get out, once it's monsters and humans are separate, so the human becomes the monsters. We done. That's Industrie. We're staying away from that. Once you get human and monster, there's basically two types of stories. There's human gets along with monster and there's human fights with monster. Human doesn't like monster. And both those stories are interesting stories. And one of the things I realize is we could do all of that here. Now, when you subdivide, you know, hero fighting monster, like hero befriending monster,</v>
+
+00:08:08.060 --> 00:08:28.070
+<v Mark Rosewater>there's a lot of sub tropes that fallen hero befriending monster. There's a hero sort of makes monster. There's hero befriends monster. There's hero, you know, like has some sort of link with monster. There's a lot of different places to play there. And then on the, the monster versus human, there's a lot of like</v>
+
+00:08:29.530 --> 00:08:59.460
+<v Mark Rosewater>in some places, the humans like the monster is the one that's the underdog. Sometimes the humans are the underdog. And it sort of depends the different kind of stories you wanna tell. But the thing I was excited by was there's lots of space. There's lots of space in the monitor thing. So I, I went to Aaron and I said, OK, I would like to do, you know, monster world. And Aaron said, OK. And then I think we started exploratory design almost immediately because we were, that's how close it was. So what happened, by the way, real quickly on for those that wonder is</v>
+
+00:08:59.560 --> 00:09:21.420
+<v Mark Rosewater>we did a lot a full vision time to baseball. Ethan ran that it just because I was running cricket. He was basically overlap some. So we gave him more time and there there were some give in sometimes some cushion in our in our some of our schedules. So anyway, for those that care, we we Pharaohs got its full full vision time. OK, so we were going to make cricket.</v>
+
+00:09:24.200 --> 00:09:54.030
+<v Mark Rosewater>So one of the things you do when you make a new set is you want to go back and look at old sets to see what lessons you get from old sets. So one of the things that came to mind is there's that we made called Rise of the Eldrazi. So Rise of the Eldrazi was the third set in the original Zendikar block. The first two blocks, I'm sorry, the first two sets in the block hinted that the Eldrazi existed, but finally they, they escape and they, they rise. And that set,</v>
+
+00:09:54.130 --> 00:10:17.540
+<v Mark Rosewater>well, the leaders of that set was Brian Tinsman. And Brian really went all in on the idea of giant monsters fighting like, like what he called battle battle cruiser magic. And the idea was like stall, stall, stall, stall, build, build, build, build. And then when you have giant creatures start battling each other, I think it was based on,</v>
+
+00:10:18.340 --> 00:10:47.930
+<v Mark Rosewater>I think it was Brian, but there's somebody, somebody in R&amp;D and I think it was Brian who played a format where the idea was nobody was allowed to attack for the first like 10 turns. The idea is everyone just building up, building up their board. And then, OK, now we can attack. And I think battle cry, battle cruiser magic, it's hard to say. We say many times battle cruiser magic was kind of mimicking that. And So what happened was little lessons behind the scenes of Rizzo, Drazi, The set didn't do well.</v>
+
+00:10:48.360 --> 00:10:50.250
+<v Mark Rosewater>I I will give one caveat.</v>
+
+00:10:51.450 --> 00:10:55.580
+<v Mark Rosewater>The enfranchised drafters loved it.</v>
+
+00:10:56.730 --> 00:11:13.540
+<v Mark Rosewater>I think it was something like one of the things that Brian really did is he went all he Brian and his designs, you know, balls to the wall. It's, it's everything is gonna go, you know, full throttle. And you know, whenever he's going to do, it's going to really</v>
+
+00:11:15.170 --> 00:11:27.220
+<v Mark Rosewater>he's going to do whatever he's going to do to the extent that Brian. And so it was a there were giant mine. I mean, it's like stall, stall, stall, stall and giant monsters are happening and it's huge, all draws your swing in. And so it really was</v>
+
+00:11:28.720 --> 00:11:58.980
+<v Mark Rosewater>Brian at brought that vision to life. But one of the things we had learned outside of the the enfranchised draft community, the set did not do well. The the casual players did not like it. And one of the reasons was that the set kind of forced you down this path of doing this one thing. And if you try to do sort of normal magic, you got punished pretty bad for it. Like a Tutu, you're playing a Tutu, a fool. And so learning the lessons of Battle for Zendikar, not Battle for Zipcar that doesn't</v>
+
+00:11:59.060 --> 00:12:30.880
+<v Mark Rosewater>instead of lessons, learning lessons for rising there Razi, I decided that I didn't want to just I didn't want to do battle cruiser magic. I mean, which is 1 route to go with giant monsters. So what I really wanted to do is I wanted to not that there couldn't be giant monsters that they're course there would be. It's a monstrous at and hey, if people wanted to ramp into giant monsters, that would be a strategy available. People could do that. I just didn't want to make it everything. You know, I'm saying I, I, I wanted to make it an option, something people could do, but not something people were forced to do or sort of</v>
+
+00:12:30.950 --> 00:12:41.490
+<v Mark Rosewater>had to do. And so one of the things I was looking at is I was looking all the monitor tropes and I'm like, OK, how, where's the best place to play? Where's the fun place to play in here?</v>
+
+00:12:43.240 --> 00:12:46.720
+<v Mark Rosewater>And the idea I kind of landed on, well, First off,</v>
+
+00:12:48.670 --> 00:12:57.580
+<v Mark Rosewater>well, OK, the idea I landed on, I guess was mutation. I love that mutation. If you look at the source material, there's a lot of stories where it's like</v>
+
+00:12:58.870 --> 00:13:24.120
+<v Mark Rosewater>person usually a man because it's this era started back in the 50s. But a person has a pet or something and then radiation happens or a weird meteor, something happens and that small pet grows, grows, grows and becomes a giant monster. But that person has a bond with that giant monster because back when it wasn't a giant monster, it was their, you know, dog or gorilla or whatever. And so the</v>
+
+00:13:25.120 --> 00:13:54.850
+<v Mark Rosewater>that intrigued me. So when I think mutations, so another trope of monsters is the idea of, of evolution, right, where you have a creature and then it changes into a, a specific other creature. And then depending on you know, it, sometimes it changes multiple times. But the idea is, and this is something that you see in a lot of other games and it's sort of fun to go, Oh well, my, my weak creature turned into the bigger creature and bigger creature turn that bigger like it has.</v>
+
+00:13:54.970 --> 00:13:56.720
+<v Mark Rosewater>It's a sequential line.</v>
+
+00:13:58.260 --> 00:14:28.410
+<v Mark Rosewater>The one thing about Magic is we're always looking for opportunities. Like one of the cool things about a trading card game is we want combinatorics. We want, it's cool when this game went that way, but this game and went that way. And so we had tried to do this type of, I mean, not tried. We did do this mechanic once before on mechanic called Champion. That was in Lorwyn. And so Champion was us trying to capture the flavor. So what we had done was we made a car as a creature,</v>
+
+00:14:28.590 --> 00:14:58.990
+<v Mark Rosewater>then enter the battlefield. Now it would give you in order to give it a little bit of flavor instead of just mutating from any creature, it was tied to a certain creature type. So champion for goblins or whatever meant ohh you had it had to be a goblin that you used it on. And then what you would do is you would exile the goblin and make this new creature because the goblin turn into this creature. But if something ever happened to this creature, it the goblin came back. So the idea was the goblin has turned into this thing. But if something happens to this thing, then the goblin comes back as the goblins, you get the goblin back. One of the</v>
+
+00:14:59.140 --> 00:15:29.600
+<v Mark Rosewater>issues real quickly that we have to deal with with this kind of thing is there's a thing called card disadvantage. For those that don't know your Magic theory, what card disadvantage says is it is bad for you when you lose more cards than your opponent. And so when you play like an aura, so let's say I have a creature and I play an aura on it. If my opponent uses a single card, destroy it. They have now destroyed two of my cards, the creature and the aura. Well, they've only spent one card to destroy it. So they're sort of up cards</v>
+
+00:15:29.850 --> 00:15:41.130
+<v Mark Rosewater>and that the the theory of card advantage is that the player who has more cards will eventually win. They'll just have more tools at their disposal and there is in a better position and they will more often the time win</v>
+
+00:15:42.680 --> 00:15:54.020
+<v Mark Rosewater>anyway. The recent champion did that was it was trying to offset card disadvantage. That's something we're always as as I get into mutate, offsetting card disadvantage is something we always think about in design. OK, so</v>
+
+00:15:56.050 --> 00:15:59.240
+<v Mark Rosewater>Champion didn't go over all that well.</v>
+
+00:16:00.570 --> 00:16:09.820
+<v Mark Rosewater>It wasn't hated or anything, just kind of wasn't loved. I think if you ask people what champion, the response you get is, yeah, that was OK. And that's,</v>
+
+00:16:10.980 --> 00:16:17.500
+<v Mark Rosewater>I mean, once again, it's not a horrible thing to hear, but it's not what you know, saying that you're hoping to hear. And so</v>
+
+00:16:18.440 --> 00:16:26.050
+<v Mark Rosewater>we were looking, I mean, we did look at champion and we actually considered like, could we do champion or could we like reskin champion or tweak champion?</v>
+
+00:16:27.660 --> 00:16:54.890
+<v Mark Rosewater>In the end, I, I was really enamored by the idea of what if we take the idea of mutation and like top down it? Like what would mutation be? What does it mean to mutate? And so the idea that I liked is, OK, well, what if this creature mutates into the creature? Like you create your hand that you can make something mutate into the creature in your hand. OK, but what does it mean to mutate? Like I, one of the things that I wanted,</v>
+
+00:16:56.420 --> 00:17:25.960
+<v Mark Rosewater>I really wanted the sense that the creature you change was the same creature. So the first thing we said is, OK, well, if you mutate it, it's, it is the same creatures, not a different creature. So if that creature has counters on it, if that creature has or is on it has it has equipment on it, if there's anything that's sort of on that creature, when you becomes a new creature, will that new creature is it hasn't changed. And we, the idea we got was what have you just put the card on top of it? Like you know that it represents this card.</v>
+
+00:17:26.520 --> 00:17:32.890
+<v Mark Rosewater>Now there are card disadvantage issue. I'll get to that in a second, but the idea is what? You just put it on that card. Now</v>
+
+00:17:34.180 --> 00:18:04.200
+<v Mark Rosewater>another important thing, which is, let me start a different story, but it'll come back. So Magic does this thing called the Magic Hackathon. So what a hackathon is, is we stopped doing normal designs for a week and we turn our attention to some problem to solve. So the first hackathon we did was we needed to find a supplemental product. And out of that hackathon came both Modern Horizons and Jump Start. Both came out of that. And there's some other things.</v>
+
+00:18:04.340 --> 00:18:30.350
+<v Mark Rosewater>Those are the 2 ones, you know, Anyway, it was, it was, it was a good hackathon. So we do these, I don't know, once a year maybe. Anyway, so we did this and we, the, one of the hackathons I asked to run was I wanted a hackathon that explored future design space for magic. I'm like, we're constantly churning through stuff. Hey, let's take a week and really sort of dig up stuff and see what we can make to create new things.</v>
+
+00:18:31.590 --> 00:18:41.020
+<v Mark Rosewater>And one of the teams, actually this is the sub team I LED, one of the teams was looking at using,</v>
+
+00:18:41.830 --> 00:18:44.950
+<v Mark Rosewater>um, things beyond the cards,</v>
+
+00:18:45.940 --> 00:19:15.410
+<v Mark Rosewater>like OK, we have the cards of magic, but what if you use other things besides your deck? What if you use other things? And one of the things that we had done in Among Cat is we made these punch out cards there -1 -, 1 counters. There were some reminders from mechanics. There were certain specific comments like brick counters. Anyway, it we realized that having counters, what would be a good in our game play and it worked. We had the technology, we could print them, we get them in the booster pack.</v>
+
+00:19:15.910 --> 00:19:35.200
+<v Mark Rosewater>So when we're looking at future things, one of the things we looked at one of the subsections was outside components. And so we we looked at things like punch out cards and an idea that had come wasn't generated on the team, but to come from external to the team. But someone had experimented with the idea of how do you grant</v>
+
+00:19:36.040 --> 00:19:51.830
+<v Mark Rosewater>keywords permanently? You know, yeah, I give flying to end of turn. But what if I give flying until end of game? What if I just permanently gave something flying? Well, one of our rules is whenever something happens beyond one turn, we like a marker for it so that you you know that this is true.</v>
+
+00:19:53.090 --> 00:20:01.160
+<v Mark Rosewater>And so the idea came about of what have we had accountable if we had a flying counter. But the problem there was.</v>
+
+00:20:02.580 --> 00:20:23.370
+<v Mark Rosewater>Yeah, if you were to set the how much different counters then there was and it just said put a flying counter on, how do you know that that's a flying counter versus a trample counter? Whatever it makes the board hard to read. But once we had Puncho technology, well, we could actually print and literally while the flying token could have a wing on and they flying and and such. So what happened was</v>
+
+00:20:24.990 --> 00:20:54.780
+<v Mark Rosewater>we I had done a big write up on my team and one of the things we talked about was keywords. We were very excited by them. So just so happens that hackathon happened shortly before vision design started for cricket. So it's fresh in my mind. And since we were talking about the idea, like I was really into the idea of mutating creatures and stuff, I thought it was kind of cool to have like because one of the neat things might be like grafted wings, put a flying counter on it. You know that the idea of mutating</v>
+
+00:20:54.910 --> 00:20:56.560
+<v Mark Rosewater>that keep workers felt like it fit into that.</v>
+
+00:20:58.000 --> 00:21:27.900
+<v Mark Rosewater>So once we had keyword counters, one of the things that I was trying to do with mutate was I wanted it to carry something over of the creature mutated from, Meaning you're just putting on top. It can be any creature, what does it matter? But if the creature underneath mattered in some way, then it was cool. Like what you mutated matter. And that meant that each new creature would be a unique thing because it's a combination of what you mutated on versus the mutation creature itself. Oh, real quickly. The other thing</v>
+
+00:21:27.980 --> 00:21:57.610
+<v Mark Rosewater>we we figured out about mutate, I mean this was from very early on was to help prevent the card or well, not even card disadvantage. One of the problems with having something that has to go on a creature is sometimes you don't have a creature. So what we did is we gave them a casting cost. So these are just castable creatures. If you didn't want to mutate it, just cast it. It had a cheaper mutate cost most of the time. So mutating it was cheaper to do once again, because mutating on the card you have the, you have the card disadvantage issue.</v>
+
+00:21:58.120 --> 00:22:07.840
+<v Mark Rosewater>So what we did is we said, OK, what if you if you you could hardcast it or you could mutate it onto another creature. Anyway, So</v>
+
+00:22:08.910 --> 00:22:17.180
+<v Mark Rosewater>my I don't know if my role someone made the proposal as the one that took it up and said, OK, let's do this. The idea was, well, what if</v>
+
+00:22:17.850 --> 00:22:47.960
+<v Mark Rosewater>if the creature you're mutating has any of the keywords that we have keyword counters for, why don't we use those keywords like, well, First off, if the creature itself had a flying counter, the new creature would already have the flying counter because it gets all the counters. But let's say the creature below has just had flying. Oh well, is there a way for us to say, hey, if any of the creatures have those keywords that we can mark with a counter? Let's just say that mutate does that. So if you mutate a creature that does flying, you would</v>
+
+00:22:48.040 --> 00:23:18.370
+<v Mark Rosewater>put a flying counter on it that it it absorbs those abilities. And I think we called them inheritable traits, I think is what we called them anyway. So the idea, so in vision design, the way it worked was you had a mutant creature, you could hardcast it or you can mutate it. If you mutated it, it would go on top of the creature you have choice in envision it would go on top of the creature. You would get any counters or enchantments or or equipment, and</v>
+
+00:23:18.490 --> 00:23:22.160
+<v Mark Rosewater>if it had any of the inheritable keywords, which meant any of the the</v>
+
+00:23:23.560 --> 00:23:53.610
+<v Mark Rosewater>abilities that we had the tokens for, you would gain that as well. And what that meant was it mattered what a mutated on that. That was kind of what I wanted anyway. Ohh. The one other thing that we did is to help offset the card disadvantage. We had all of our mutate cards have a mutate trigger. So the idea was you could cast it normally, but if you mutate it, you got a bonus effect. In our version at common, I think all the Commons gave you a + 1 + 1 counter,</v>
+
+00:23:54.750 --> 00:24:24.700
+<v Mark Rosewater>which was, uh, so part of it was I, I wanted them to kind of grow. The one thing that happened later is a lot of changes happened and they, and in early Envision we had more plus 1 + 1 counters triggers. So they tend to get a little bit bigger for various reasons that didn't, some of that happened, but not quite as much anyway. So that was what Envision, Envision, it was you mutated creature, you put it on top and then you got it. I mean, you replaced it, so you got all the stuff it had.</v>
+
+00:24:24.800 --> 00:24:34.690
+<v Mark Rosewater>And then if it if that creature had any inheritable keywords, you've got counters for those keywords. When I handed off the set to Dave Humpherys was the set lead</v>
+
+00:24:36.050 --> 00:25:06.330
+<v Mark Rosewater>take a week later, like very quickly he said, OK, what do you think? If we just let you have all the abilities, not just the inheritable abilities, just you get all of them. So if you mutate something, it has all the abilities of the creature card and all the creatures of the other card. And I said that sounds the the Johnny was quite excited. I said that sounds more complex than what I gave you, but that sounds exciting. So it's not often by the way, that I hand things in and somebody makes them more complex. It's happened, but usually it goes the other way.</v>
+
+00:25:06.440 --> 00:25:36.980
+<v Mark Rosewater>Usually I'm handing the more complex thing and go, let's, let's make that simpler. Yeah. The other change that they made is instead of the car going on top automatically and now goes top or bottom. So if you'd rather have the creature stats of what's there, because the way it works real quick in the rules is when you mutate something, it gets all the abilities from the creature, but whoever's on top that determines power, toughness determines creature type. You know any statistic outside of of the the abilities that gained</v>
+
+00:25:37.070 --> 00:25:42.690
+<v Mark Rosewater>is determined by the top car. So it might matter what you put. So they made that change. That seems like a good change</v>
+
+00:25:43.890 --> 00:25:50.990
+<v Mark Rosewater>in general. By the way, one of the things that's always important is Visions is grafting an idea, you know, making the blueprints and then</v>
+
+00:25:51.920 --> 00:26:09.490
+<v Mark Rosewater>set design is going to build it. And so a lot of times they're actually building and, and practically playing with it. They come up with good ways to improve upon. So like I said, I think mutate got a little more complicated than my version, but I, I do think it's the funner version. I mean, like it's a little crazier, but it is I I really do appreciate how mutate,</v>
+
+00:26:11.300 --> 00:26:41.810
+<v Mark Rosewater>you know, for those that have played this out, like mutate is a very fun mechanic and it it does, like I said it, it does what what what I originally wanted it to do, which is it just allows you to grow things and make new things. And you know, you're always kind of making a new monster. And that's part of the fun of it is the games just play out differently because even though you playing the same doctors, each stream might be mutating into different monsters. So it plays very differently. So the one other thing before I end for today, because I'm I'm almost to work, let me talk a little bit about the evolution of</v>
+
+00:26:41.970 --> 00:26:49.640
+<v Mark Rosewater>the keyword counters. So we knew we wanted them. They were on the set very early, one of the first things in the set, and</v>
+
+00:26:50.430 --> 00:26:59.530
+<v Mark Rosewater>I think that my plan originally was I wanted to do 10 of them and I wanted them to be everyone, overlap 2 colors.</v>
+
+00:27:00.400 --> 00:27:03.210
+<v Mark Rosewater>My dream was like you would have</v>
+
+00:27:04.010 --> 00:27:32.220
+<v Mark Rosewater>you would have it, and then once I'd be one color, the other side, the other color, but it be the two colors that tend to have that ability. So I try to remember. So white, blue was flying, blue, black was a problem child. I forget what we put in blue black black red was menace, red green was trample, green white was vigilance, white black was life link, blue red was prowess, black green was a death touch, red white was first strike, and green blue was hexproof.</v>
+
+00:27:34.600 --> 00:27:56.610
+<v Mark Rosewater>I forget what we did originally for black blue. Eventually we ended up making I think pros ended up coming out because it it was probably that was out of time already fighting whether it's an Evergreen keyword and it was the only one that stacked. Meaning having two prowess is different. Like 2 flying doesn't matter. It's the same thing. Two prowess does matter. Twitter twitters twice. So prowess came out</v>
+
+00:27:58.220 --> 00:28:21.790
+<v Mark Rosewater>we ended up making two new abilities. I don't remember top my head. They have two new abilities. 1 was an invasion ability and one was a protection ability. But anyway, I think when it got to set design, they, they realized that the dream of trying to do all the two color pairs were just was too hard. And so they ended up they kept most of the</v>
+
+00:28:22.500 --> 00:28:26.810
+<v Mark Rosewater>counters we did. I think they added reach. We didn't have reached, they added reach.</v>
+
+00:28:28.420 --> 00:28:35.970
+<v Mark Rosewater>We did experiment, by the way, with having a haste counter. It just didn't prove useful enough. Like so much time.</v>
+
+00:28:37.450 --> 00:28:49.670
+<v Mark Rosewater>Then we looked at all the Evergreen keywords. I mean, defender didn't work because, I mean, you could grant your opponent defender, but it's not a lot of space with defender. Flash doesn't really mechanically make any sense. He didn't really make any sense.</v>
+
+00:28:51.000 --> 00:29:03.750
+<v Mark Rosewater>We chose not to do double strike. It's interesting. Double strike and indestructible I think got done in the commander decks so that that didn't exist in the main in the main set, but when the commander decks anyway,</v>
+
+00:29:05.360 --> 00:29:19.200
+<v Mark Rosewater>really, I I'm happy with both home you take him out and how the keyword counters came out. Both of them were a lot of fun. The interesting with the keyword counters, by the way, is we designed like one of the things we were looking for is</v>
+
+00:29:21.030 --> 00:29:50.460
+<v Mark Rosewater>how do we how do we use the keyword counters in ways that were just different? And one of the neat things was you could do a lot of things you would normally do, but just have the effect last forever. Like, you know, you could do a giant growth trample and the trample could just stay, you know, and that was kind of neat And and a lot of things like if we in normal magic, we can make a permanent, maybe we would make a permit. We just can. So here we could we were able to use it as writers on spells. I know we had a cool psycho. We did that, I think made it to the final print</v>
+
+00:29:50.530 --> 00:30:20.630
+<v Mark Rosewater>where we were trying to represent bonding, like the idea of, you know, human and a monster bonding. And so there's humans that enter the battlefield and stick a keyword counter on on a creature. And then they could interact with things that have that counter on it or have said that ability, which kind of that counter. So the idea is that you can start to meet a monster and sort of, you know, give it something and help it. And then now you wouldn't have this bond and now you can do things with it. And that that cycle stayed. Anyway, guys, I'm almost to work here. So that I guess, I guess today we talked about mutating keyword counters.</v>
+
+00:30:21.080 --> 00:30:51.310
+<v Mark Rosewater>Those were I think the two earliest mechanics in the set. So it makes sense that I talked about and they were linked for a long time. So it makes sense that we talked about them first. But anyway, I promise in future podcast I will talk about things like companion and cycling and the wedge, having wedge not really factions, but having wedge elements to the set. But anyway, I am now at my desk. So we all know what that means. Means this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic.</v>
+
+00:30:51.430 --> 00:30:54.730
+<v Mark Rosewater>OK guys, I will see you all next time. Bye bye.</v>

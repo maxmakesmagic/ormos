@@ -1,0 +1,649 @@
+WEBVTT
+
+00:00:02.030 --> 00:00:16.110
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So today my interview is Jules Robins, a member of the R&amp;D team. So Jules, welcome.</v>
+
+00:00:16.350 --> 00:00:18.000
+<v Jules Robins>Hi, glad to be here.</v>
+
+00:00:18.210 --> 00:00:22.290
+<v Mark Rosewater>OK, so Jules, I'll ask you the question I ask everybody. How did you start playing Magic?</v>
+
+00:00:24.170 --> 00:00:27.200
+<v Jules Robins>So I guess I was about 7 years old.</v>
+
+00:00:28.120 --> 00:00:38.350
+<v Jules Robins>I've been playing some other card games recently come out aimed at kids and walked down to the playground one day and kids were playing with</v>
+
+00:00:39.110 --> 00:00:57.710
+<v Jules Robins>it's cool looking cards. There was this purple Drake in a swirl on one of them, the classic wind Drake and I asked what they were playing and they briefly tried to explain the rules to me and I was hooked. Demanded some cards for my birthday which was</v>
+
+00:00:58.470 --> 00:01:01.620
+<v Jules Robins>a couple weeks later and we were off to the races.</v>
+
+00:01:02.110 --> 00:01:05.290
+<v Mark Rosewater>OK. So when was that? What was your first set like? Roughly when was that?</v>
+
+00:01:05.410 --> 00:01:10.960
+<v Jules Robins>Yeah, so they they were playing with 7th edition cards right around the Odyssey 7th edition.</v>
+
+00:01:11.010 --> 00:01:18.970
+<v Mark Rosewater>OK, OK, so how long were you just a player? At some point we'll get to Wizards. How long were you just sort of a Magic player?</v>
+
+00:01:19.660 --> 00:01:23.750
+<v Jules Robins>Yeah. So I guess that would have been</v>
+
+00:01:25.610 --> 00:01:31.140
+<v Jules Robins>like 2000, so about 15 years before starting at Wizards.</v>
+
+00:01:31.150 --> 00:01:34.210
+<v Mark Rosewater>Was the continuous? Did you take breaks or did you play all the way through?</v>
+
+00:01:34.930 --> 00:01:49.420
+<v Jules Robins>I it was continuous. The amount I played varied somewhat. Sometimes it was like I'll play a game every couple months with my brother and sometimes it was like Magic is my life. But I never stopped completely.</v>
+
+00:01:49.510 --> 00:02:02.450
+<v Mark Rosewater>So I want to get into one of the things that you did before you got to Wizards, because this actually placed in the story of you coming to Wizards, which is you got very involved in the, I don't want to call it the homemade Magic like the the Magic design community that makes their own cards.</v>
+
+00:02:04.030 --> 00:02:04.560
+<v Jules Robins>I</v>
+
+00:02:05.340 --> 00:02:08.280
+<v Jules Robins>got really excited about working with you. It's from</v>
+
+00:02:09.110 --> 00:02:10.560
+<v Jules Robins>in early age, and</v>
+
+00:02:11.250 --> 00:02:13.770
+<v Jules Robins>one of the things I knew I needed to do was somehow</v>
+
+00:02:14.470 --> 00:02:32.720
+<v Jules Robins>actually be appealing for the job. So I wanted to figure out how to design Magic cards. And when the Great Designer Search 2 came around, you know, working in the United States had a legal requirement. You had to be 18 by the time the employment would start, and I was only going to be 17. So I needed a different angle.</v>
+
+00:02:34.370 --> 00:03:00.380
+<v Mark Rosewater>But but it's interesting because so people that don't know that their history of the Great Designer Search, the Great Designer Search too was unique in that we had a group participation part of it, which was we had a wiki. And in fact, every design, the designers were required to use some cards that weren't their own design that they had because we were trying to see how they worked with, you know, other people's design. So you were part of that talk about that?</v>
+
+00:03:01.850 --> 00:03:03.810
+<v Jules Robins>Yeah. So definitely</v>
+
+00:03:03.910 --> 00:03:15.640
+<v Jules Robins>there's a lot of people soliciting ideas at all stages, both like, hey, I've got this notion for a mechanic, is that cool? And then a lot of like</v>
+
+00:03:16.270 --> 00:03:25.300
+<v Jules Robins>trying to figure out cards that would resonantly express the worlds that they'd brought to this Great Designer Search challenge. But for me, a lot of the</v>
+
+00:03:26.010 --> 00:03:39.140
+<v Jules Robins>real take away wasn't even trying to submit ideas. It was all this discussion going on in the forums, like everyone picking apart what was exciting and good and bad in designs that people were submitting.</v>
+
+00:03:39.630 --> 00:03:42.580
+<v Mark Rosewater>And you has been encouraged for a whole bunch of designers, right?</v>
+
+00:03:44.370 --> 00:03:54.500
+<v Jules Robins>Yeah, I, I definitely didn't walk into anyone. I at that point spent so much time reading through all the stuff at my designs were pretty scattershot, kind of.</v>
+
+00:03:56.000 --> 00:04:02.160
+<v Mark Rosewater>OK, so you went from that, you participate in the Great Designer Search and then there was a website. Let's talk about</v>
+
+00:04:03.490 --> 00:04:04.850
+<v Mark Rosewater>the website that you provided in.</v>
+
+00:04:05.180 --> 00:04:06.270
+<v Jules Robins>Yeah, so</v>
+
+00:04:06.930 --> 00:04:11.110
+<v Jules Robins>after the Great Designer Search too, a bunch of the participants were like,</v>
+
+00:04:11.970 --> 00:04:20.070
+<v Jules Robins>well, this collaboration stuff was great. We don't want to stop it just because the contest is over. We still love designing Magic cards and started the Goblin Artisans blog</v>
+
+00:04:20.720 --> 00:04:21.360
+<v Jules Robins>and</v>
+
+00:04:22.580 --> 00:04:29.530
+<v Jules Robins>so people would post, you know, little design tidbits and challenges and just try to come up with</v>
+
+00:04:30.440 --> 00:04:45.890
+<v Jules Robins>interesting topics to discuss and design towards and overtime. We started with a bunch of people from GDS 2, but more people found their way to the blog and built up a little community, sort of a training center on Magic design.</v>
+
+00:04:46.160 --> 00:04:52.910
+<v Mark Rosewater>OK, so you spent some time designing cards there and being part of that community. OK, so how did you get to Wizards eventually? How did that happen?</v>
+
+00:04:54.030 --> 00:04:55.980
+<v Jules Robins>Yeah. So</v>
+
+00:04:57.740 --> 00:05:13.290
+<v Jules Robins>towards the tail end of high school, with all this Great Designer Search 2 stuff going on, I was pretty convinced this was the job I wanted and trying to figure out how to get it since I couldn't participate in the Great Designer Search. And you wrote an article somewhere around that time</v>
+
+00:05:14.250 --> 00:05:28.040
+<v Jules Robins>talking about, you know, lots of people write to you saying they wanna work at Wizards and how to actually be appealing to Wizards as opposed to just have Wizards be appealing to you. And the main take away I got there was</v>
+
+00:05:28.670 --> 00:05:29.400
+<v Jules Robins>be visible.</v>
+
+00:05:30.500 --> 00:05:33.060
+<v Jules Robins>So I was,</v>
+
+00:05:34.000 --> 00:05:38.060
+<v Jules Robins>you know, reading a lot of magic articles at the time, not just on the mothership.</v>
+
+00:05:38.770 --> 00:05:43.900
+<v Jules Robins>And I read a Commander column on quiet speculation,</v>
+
+00:05:44.520 --> 00:06:14.010
+<v Jules Robins>and the writer wasn't going to be writing anymore. There was a little snippet at the bottom of the column, like, if you'd like to write for us, submit some samples. So I did, I got the gig and started writing weekly Commander content. And I was definitely writing with an eye towards trying to work at Wizards has spent a lot more time delving into like, what makes Commander gameplay fun for people and showing off really zany creative decks.</v>
+
+00:06:15.700 --> 00:06:19.370
+<v Mark Rosewater>OK. And then so how did that lead to a job, Wizards?</v>
+
+00:06:19.840 --> 00:06:20.290
+<v Jules Robins>Yeah.</v>
+
+00:06:20.340 --> 00:06:23.070
+<v Mark Rosewater>Your job, your plan paid off. How did it pay off?</v>
+
+00:06:25.020 --> 00:06:31.370
+<v Jules Robins>That successfully got me under some people's radars, I guess yours and Ethan's. At least I know.</v>
+
+00:06:32.650 --> 00:06:37.300
+<v Jules Robins>And so when I was in college towards the tail end of that,</v>
+
+00:06:38.230 --> 00:06:47.350
+<v Jules Robins>I guess we leading up to the summer of my junior year, I was like, alright, time to figure out how to actually get in here. I</v>
+
+00:06:48.400 --> 00:06:59.900
+<v Jules Robins>tracked down some contact information for someone in HR Wizards and wrote in asking like do you have a summer internship program? I looked through all the job listings, I didn't see anything.</v>
+
+00:07:00.600 --> 00:07:01.160
+<v Jules Robins>Uh,</v>
+
+00:07:02.140 --> 00:07:12.980
+<v Jules Robins>and her name is? Jenny replied. Well, we've been talking about spinning one up, but there's nothing really in the works yet. Right? Back next year and we'll see if there's anything.</v>
+
+00:07:13.700 --> 00:07:19.110
+<v Jules Robins>And so I did, took some other internship doing software development that summer</v>
+
+00:07:19.800 --> 00:07:28.530
+<v Jules Robins>and the next year I wrote back and then he said, well, we still haven't spun one up, but would you like to be a pilot program?</v>
+
+00:07:30.470 --> 00:07:36.600
+<v Mark Rosewater>Yeah, you're our first summer intern, right? Yeah, yeah, Yeah, that's right. OK. So you came on for the summer</v>
+
+00:07:37.350 --> 00:07:38.030
+<v Mark Rosewater>and what happened?</v>
+
+00:07:39.740 --> 00:07:42.690
+<v Jules Robins>Well, First off, it was a whirlwind. There is</v>
+
+00:07:43.750 --> 00:07:51.150
+<v Jules Robins>nothing I'd ever done like working Magic Rd. First, just the influx of cards and designs from</v>
+
+00:07:51.790 --> 00:07:52.970
+<v Jules Robins>trying to take in</v>
+
+00:07:54.060 --> 00:07:56.680
+<v Jules Robins>a year and a half's worth of Magic all at once</v>
+
+00:07:57.460 --> 00:07:59.610
+<v Jules Robins>is dizzying. But</v>
+
+00:08:01.420 --> 00:08:04.610
+<v Jules Robins>immediately hopped on to some teams. Think</v>
+
+00:08:05.540 --> 00:08:08.490
+<v Jules Robins>exploratory design for Dominaria</v>
+
+00:08:09.170 --> 00:08:10.010
+<v Jules Robins>and</v>
+
+00:08:12.070 --> 00:08:21.120
+<v Jules Robins>might have been right away or enemy Nicol Bolas and just started trying to crank out as much design work as I could. Was,</v>
+
+00:08:21.960 --> 00:08:27.350
+<v Jules Robins>you know, we weren't sure there was gonna be any headcount to have a job at the end of this thing, but</v>
+
+00:08:28.850 --> 00:08:31.230
+<v Jules Robins>knew this was my shot and I had to make sure.</v>
+
+00:08:32.130 --> 00:08:39.320
+<v Mark Rosewater>Yeah. And did we convert it right away? I remember, I don't remember the details, the ensure you have the details. I remember the deal exactly.</v>
+
+00:08:39.510 --> 00:08:41.000
+<v Jules Robins>Yeah. So it was</v>
+
+00:08:42.870 --> 00:08:44.600
+<v Jules Robins>touch and go. There was a lot of</v>
+
+00:08:46.020 --> 00:08:53.420
+<v Jules Robins>negotiating from people up the chain trying to get headcount. I eventually got offered a contract position for</v>
+
+00:08:54.640 --> 00:08:58.650
+<v Jules Robins>a few months and then at the end of that got hired on full time.</v>
+
+00:08:59.040 --> 00:09:06.370
+<v Mark Rosewater>Yeah, I remember, I remember pushing for you, but I I don't like on my end. It's just like you should hire this person and then, you know, there's a lot of</v>
+
+00:09:07.560 --> 00:09:24.500
+<v Mark Rosewater>behind the scenes, there's a lot of rigamarole hiring people and stuff. And so I always make recommendations, but then Bill or somebody have to, you know, actually find the head count and and so that can be tricky at times. OK, so you you, you come on, work in a wizard. So let's let's start the first thing you worked with arch enemy Nicol Bolas. You're talking about</v>
+
+00:09:25.870 --> 00:09:26.360
+<v Mark Rosewater>with that like.</v>
+
+00:09:28.280 --> 00:09:31.800
+<v Jules Robins>She was, I think a really good introduction to</v>
+
+00:09:32.840 --> 00:09:40.750
+<v Jules Robins>Magic design because rather than just jumping in on card design, I was immediately in a position to try to think structurally about</v>
+
+00:09:41.370 --> 00:09:43.990
+<v Jules Robins>have this gameplay was all going to work. We,</v>
+
+00:09:45.480 --> 00:09:57.860
+<v Jules Robins>you know, had done our Jeremy one time, but all of the decks were built to come with their scheme deck and then play against whatever other Magic decks. This time we were making a whole experience in a box, so</v>
+
+00:09:59.080 --> 00:10:11.180
+<v Jules Robins>the Archenemies deck needed to be built to take on three players like the last one. But then we had the Gatewatch decks all built to work together and take on the arch enemy. So I had a lot of fun trying to figure out</v>
+
+00:10:12.710 --> 00:10:23.030
+<v Jules Robins>what pieces of normal Magic gameplay we're going to have a lot of extra play to them. In this scenario where your auras that are normally hard to, you know,</v>
+
+00:10:24.240 --> 00:10:32.450
+<v Jules Robins>use out of nowhere, you can now have a teammate play a creature and then immediately or it up. So all sorts of haste granting stuff has extra</v>
+
+00:10:33.110 --> 00:10:44.620
+<v Jules Robins>abilities. Basically any targeted creature enhancement has all sorts of extra capabilities. And we found lots of weird little stuff like bloodthirst your teammates can help turn on.</v>
+
+00:10:45.950 --> 00:10:51.480
+<v Mark Rosewater>Yeah, the the, the interesting stuff like our enemy is you're designing an experience as much as individual cards.</v>
+
+00:10:51.990 --> 00:11:02.900
+<v Jules Robins>Exactly. And in fact, we had no new Magic cards in there. We designed new schemes, but the Magic cards were all reprints. So it was all about recontextualizing the stuff we already knew.</v>
+
+00:11:02.910 --> 00:11:15.540
+<v Mark Rosewater>For real quickly, for those who don't know, Arch Enemy is a game in which one person takes on multiple other people and the schemes are the giant cards that the the the big person that Jeremy has. And then we had</v>
+
+00:11:15.900 --> 00:11:34.390
+<v Mark Rosewater>realized that there was a great story moment in the story where the Gatewatch were fighting Bolas. And so we we are generally we had done before, but we brought it back. OK, so that that Speaking of abolished causing chaos leads us into our of devastation. So that was the first sort of premier set you worked on and you were on the design team.</v>
+
+00:11:34.890 --> 00:11:42.210
+<v Jules Robins>Yeah, yeah. This is my first chance getting to work with Sean Mean, which is really fun and</v>
+
+00:11:44.390 --> 00:11:49.690
+<v Jules Robins>Shawn made be said for design at the time. Yeah, yeah,</v>
+
+00:11:51.940 --> 00:11:54.170
+<v Jules Robins>yeah. So for our we</v>
+
+00:11:54.910 --> 00:12:18.120
+<v Jules Robins>spent a lot of time trying to figure out like what to keep and what to twist from Amonkhet since back in our old two set block models. So we wanted to make sure everything was contiguous, but evolved the story. So we spent a lot of time trying to figure out what was going to make the Eternals cool, these sort of zombie super soldiers that pull us to set up this whole plane to generate,</v>
+
+00:12:19.660 --> 00:12:25.440
+<v Jules Robins>as well as finding little tweaks on how we could use the other mechanics in the set.</v>
+
+00:12:26.060 --> 00:12:40.890
+<v Jules Robins>For instance, exert in Almond Cat, all the creatures have to attack and then they can keep themselves tapped for some sort of combat bonus. And in our Devastation, we opened that up with activated abilities. You could tap or tap and exert for a bigger effect.</v>
+
+00:12:42.020 --> 00:12:58.320
+<v Mark Rosewater>Yeah, the interesting thing about our devastation was like there was a big story point. It was sort of the end of the first act of You Will of the Bola saga, and it was all about like, and the Gatewatch lose, they get the butts kicked. And so I know there's a lot for the team to try to put together</v>
+
+00:12:59.990 --> 00:13:03.190
+<v Mark Rosewater>with that flavor of, you know, truly the hour of devastation.</v>
+
+00:13:04.100 --> 00:13:23.770
+<v Jules Robins>Yeah, we spent a lot of time trying to figure out how to make cards that would sell the Apocalypse feel without being miserable while you're losing. Yeah, I was pretty happy where we ended up with the cycle of defeats for each of the Gate Watch members. Color hate spell. It's extra good hits the planeswalker.</v>
+
+00:13:23.830 --> 00:13:25.220
+<v Mark Rosewater>Yeah, that was quite like that. That was very.</v>
+
+00:13:25.230 --> 00:13:25.830
+<v Jules Robins>Cool.</v>
+
+00:13:26.910 --> 00:13:51.700
+<v Mark Rosewater>That's funny, I was, uh, this is this this design team based on some weird stuff going on. I was there for every other meeting. Like they met twice a week and I was there once a week. And so anyway, I remember our dictation, but I always want to be catching up every week traffic going when have gone on and I was going out there. OK, Next up Commander 2017. So this is your first commander set and you were on both, you did design and development.</v>
+
+00:13:52.750 --> 00:13:57.580
+<v Mark Rosewater>But at some point it becomes vision and we'll talk about, we get there, but this is still backwards design development.</v>
+
+00:13:57.810 --> 00:14:14.220
+<v Jules Robins>Yeah, yeah, that was really excited to get to work on a command commander had been sort of my Bailey Wick going into this. So Commander 2017. I came in and basically all we knew was we wanted to try to make tribal themes for</v>
+
+00:14:14.870 --> 00:14:24.630
+<v Jules Robins>Commander. So we spent the first portion trying to figure out, well, what creature types should we even be picking? We surveyed a bunch of people in the building</v>
+
+00:14:25.660 --> 00:14:52.990
+<v Jules Robins>trying to figure out both what was popular and what was unduly popular relative to what cards we'd already printed. So we got some big mainstays, like we've already made a bunch of dragon cards, but people love Dragons. But tons of people were also like, I love cats, despite there being very few cat tribal cards already. So all right, we've got to figure out how to make this work. So we eventually ended up on those two, as well as vampires and Wizards.</v>
+
+00:14:53.760 --> 00:14:55.590
+<v Mark Rosewater>What was the mechanic book? I mean I know</v>
+
+00:14:55.670 --> 00:14:59.840
+<v Mark Rosewater>tribal, but what was the new mechanics in Commander 2017?</v>
+
+00:15:00.520 --> 00:15:06.920
+<v Jules Robins>Yeah, so we had the eminence mechanic where your commander has an effect while it's in the command zone,</v>
+
+00:15:07.630 --> 00:15:26.660
+<v Jules Robins>and this one got contentious. It's really hard to balance the mechanic where you don't have to cast your card before you can use it. But we figured if there's ever a place to make this work, it's going to be in the tribal set where you've got, you know, really narrow deck building restrictions, and we can make your ability only work with a certain subset of cards.</v>
+
+00:15:29.000 --> 00:15:32.870
+<v Mark Rosewater>OK. Next up, another supplemental set, Battle Bond.</v>
+
+00:15:33.700 --> 00:15:36.780
+<v Mark Rosewater>And you did both. You did both design and development of Battle Bond.</v>
+
+00:15:37.910 --> 00:15:41.830
+<v Jules Robins>Yeah, so this is becoming a running theme of</v>
+
+00:15:42.550 --> 00:16:00.960
+<v Jules Robins>Gavin and I were trying to get her on He he led our chemical Bolas I was on and then LED 1/2 of Commander 2017 and now Battleborn. So we've gotten into a pretty good rhythm, just that's some ideas off each other and trying to figure out where to go and so.</v>
+
+00:16:02.740 --> 00:16:06.130
+<v Mark Rosewater>Do you remember where the idea for Battle Bond came from? That was that Gavin's idea.</v>
+
+00:16:06.540 --> 00:16:08.170
+<v Jules Robins>I think it was Shawn's.</v>
+
+00:16:08.180 --> 00:16:09.830
+<v Mark Rosewater>Ohh, Sean's idea. OK, Yeah.</v>
+
+00:16:11.170 --> 00:16:13.180
+<v Jules Robins>But not 100% sure.</v>
+
+00:16:13.320 --> 00:16:25.490
+<v Mark Rosewater>If the real quick, for those who don't know about Battle Bond with a 2 headed giant sort of format where you would team up with somebody and the draft was made so you would draft with them. It was fun. It was a very different kind of set.</v>
+
+00:16:26.300 --> 00:16:47.550
+<v Jules Robins>Yeah, I was really excited about this too. I was probably one of the few people before Battle Bond came out. We've done a lot of two headed Giant drafts. I used to play in Pro Tour qualifiers down in LA and after the tournament was over we'd try to gather people and do 2 headed Giant drafts and there's just</v>
+
+00:16:48.930 --> 00:16:52.790
+<v Jules Robins>a lot. A lot of the fun in Magic is gathering together with people and get to,</v>
+
+00:16:54.250 --> 00:17:04.980
+<v Jules Robins>you know, negotiate stuff with your teammate and strategize with them as well as just picking 2 cards at a time that you get to try to find synergies between all make for really fun play.</v>
+
+00:17:05.860 --> 00:17:17.780
+<v Jules Robins>So better one. We got to leverage a lot of the learnings actually from Arch enemy Nicol Bolas about how to make cards. Team mates are going to use play together well and do all sorts of interesting stuff.</v>
+
+00:17:18.850 --> 00:17:31.790
+<v Mark Rosewater>Yeah, it's interesting. I don't it's, it's funny how you'll learn things on one set and then you'll like you start applying them later. It's I always find that very interesting. How? Ohh, we did this here. We could use that and then you'd carry it over that thought. We do that all the time.</v>
+
+00:17:32.540 --> 00:18:02.350
+<v Mark Rosewater>OK, so now we get to the vision design starts happening, vision set design, play design starts happening. So OK, at the time, and this was in the middle of it happening because at the time we started this design, guilds of Ravnica and Ravnica Allegiance were designed as in one vision design because at the time we had two step blocks and both sets of the block were designed together. But in between us doing that, it's coming out. It's sort of evolved, so</v>
+
+00:18:02.460 --> 00:18:11.940
+<v Mark Rosewater>it's quirky, but you were my strong second. So you were my strong second on on the guilt of advocate slash Ravnica Allegiance vision design. So what's your memory of that?</v>
+
+00:18:13.940 --> 00:18:16.720
+<v Jules Robins>Definitely a lot of fun. We got</v>
+
+00:18:17.740 --> 00:18:23.030
+<v Jules Robins>extra room to explore because we knew a lot of what Ravnica was so early on. We</v>
+
+00:18:23.880 --> 00:18:36.920
+<v Jules Robins>not only we're figuring out stuff like color distribution of guilds across the sets, but messed with a lot of stuff that we ended up pulling back to more minor notes, but with intrigue and</v>
+
+00:18:38.140 --> 00:18:45.510
+<v Jules Robins>spying and like we know Bolas is infiltrating some of these guilds. What's this sort of Cold War vibe we're gonna</v>
+
+00:18:46.520 --> 00:18:47.790
+<v Jules Robins>get across Africa?</v>
+
+00:18:48.750 --> 00:18:51.610
+<v Mark Rosewater>So you know, mechanic I'm saddest didn't make it into the final product.</v>
+
+00:18:53.150 --> 00:18:56.740
+<v Jules Robins>Umm, I'm gonna guess splice.</v>
+
+00:18:56.870 --> 00:19:23.100
+<v Mark Rosewater>Not splice. So we did try splice on the instant for is it? And that didn't pan out. Now the one was the debt mechanic. Remember the debt mechanic? Oh yeah, that was the that was the Orzhov mechanic. And basically you would give your opponent deck counters and then if they had any debt counters, they took damage, but they could pay to get rid of them. And early on they go, yeah, whatever. You know, I just they ignore it and then later on, like, ohh, I gotta get out of debt</v>
+
+00:19:23.180 --> 00:19:25.680
+<v Mark Rosewater>in trouble. I enjoy that mechanic. Yeah.</v>
+
+00:19:26.340 --> 00:19:34.850
+<v Jules Robins>Yeah, quite a good time with it too. It ended up being hard to get stuff out of for the constructed end I guess when they looked at it there.</v>
+
+00:19:34.900 --> 00:19:53.830
+<v Mark Rosewater>But yeah, I mean, one of the things people don't realize about Ravnica assets is all the different pieces of the balance against each other. And so sometimes it's like, ohh, in a vacuum, this might be OK, but when this has to play nicely with this mechanic and that mechanic, there's a lot of weird balancing issues that go on in a in in Ravnica sets.</v>
+
+00:19:55.400 --> 00:19:58.630
+<v Jules Robins>Beautiful. Figure out a way to make something in that vein work.</v>
+
+00:19:59.400 --> 00:20:11.190
+<v Mark Rosewater>Hey, I'm king of trying things again until we make them work. OK, so the next thing we did, you did. I didn't do this one. It's Commander 2018. So another commander set. So what was the gimmick of Commander 2018?</v>
+
+00:20:12.220 --> 00:20:28.510
+<v Jules Robins>Yeah, so Commander 2018, we just came in knowing we wanted to do planeswalker commanders again. Felt like they were cool in Commander 2014, but monocolored decks are a really big ask so we wanted to figure out what we could do with</v>
+
+00:20:29.320 --> 00:20:34.570
+<v Jules Robins>multiple colors on your planeswalker commanders and we messed around with</v>
+
+00:20:35.490 --> 00:20:48.770
+<v Jules Robins>a bunch of different themes. I think at some point we had a Naya tokens thing which we didn't end up using but made its way into a later commander product. But eventually we landed on,</v>
+
+00:20:50.080 --> 00:21:01.690
+<v Jules Robins>I guess, uh, like sort of graveyard land theme for Lord Windgrace and, and auras and enchantment in general sort of thing for Estrid the Masked</v>
+
+00:21:03.300 --> 00:21:04.170
+<v Jules Robins>and</v>
+
+00:21:05.770 --> 00:21:15.430
+<v Jules Robins>right, we had Huey the Gifted doing an artifact theme because people have been clamoring for Blu-ray artifacts forever and we've never had a chance.</v>
+
+00:21:16.490 --> 00:21:22.380
+<v Jules Robins>And the fourth deck was a lot harder to figure out. We went through a ton of things and eventually</v>
+
+00:21:23.890 --> 00:21:35.330
+<v Jules Robins>ended on a mini 2 feet cheaper, doing a sort of top of your library matters theme with a bunch of miracles and scrying and predicting your top card.</v>
+
+00:21:35.380 --> 00:21:36.910
+<v Mark Rosewater>Yeah, that was a weird. That was weird.</v>
+
+00:21:39.860 --> 00:21:51.060
+<v Mark Rosewater>Yeah, it's, it's also, the other thing about Commander X is how you need to get themes for them. And the themes will change, as you know I'm saying like sometimes, like you, you start in one place and then as you start doing them, they change over time.</v>
+
+00:21:52.800 --> 00:21:53.060
+<v Jules Robins>Yeah,</v>
+
+00:21:53.880 --> 00:21:54.860
+<v Jules Robins>right. It's like</v>
+
+00:21:55.910 --> 00:22:15.520
+<v Jules Robins>part part of this Queens Walker thing was like a chicken and egg problem too, where it's like, well, we'd love to use characters people know, but that'll inform the mechanical themes. Or maybe the mechanical themes will need to inform the character on this deck, because we need this environment to all play out well when the next play against each other.</v>
+
+00:22:16.710 --> 00:22:22.450
+<v Mark Rosewater>Yeah, that's another theme of your stuff because you do a lot of multi party stuff like the things have to work well with each other. It's not just in a vacuum.</v>
+
+00:22:23.340 --> 00:22:24.010
+<v Jules Robins>Yeah.</v>
+
+00:22:24.380 --> 00:22:27.920
+<v Mark Rosewater>OK, Next up, you were on set design for War of the Spark.</v>
+
+00:22:29.110 --> 00:22:39.530
+<v Mark Rosewater>So I, I, I led the vision for that. So this was definitely a tall order. It's like, hey, so Dave Humpherys was the lead. I said designer. Hey, Dave, here's 36 planeswalkers. Here you go.</v>
+
+00:22:41.870 --> 00:22:47.330
+<v Jules Robins>Yeah, this was definitely a fascinating and difficult set. We were</v>
+
+00:22:47.970 --> 00:23:16.140
+<v Jules Robins>trying to figure out how to scheme these planeswalkers so you could actually have exciting limited games where they got to matter and be powerful but not take over the game. And we spent a lot of time grappling with this snowballing problem where because you can attack your opponents planeswalkers, if somebody was ahead on board, it was really easy for them to clear off the enemy planeswalkers. But once you got stalled out, then your opponent got more and more value over time,</v>
+
+00:23:16.900 --> 00:23:29.810
+<v Jules Robins>and we eventually landed on the solution of having no possibilities on any of the uncommons, so they'd have a capped number of times that they could generate value if you weren't able to attack into them.</v>
+
+00:23:31.110 --> 00:23:34.060
+<v Mark Rosewater>We vision actually handed off all minuses on on on the.</v>
+
+00:23:34.230 --> 00:23:36.280
+<v Jules Robins>Comment. I didn't even remember it. Yes, alright.</v>
+
+00:23:36.290 --> 00:23:39.620
+<v Mark Rosewater>And we gave, we gave you proliferate so that that that's how you get more off them.</v>
+
+00:23:39.710 --> 00:23:42.880
+<v Jules Robins>Exactly. Ohh yeah, this was</v>
+
+00:23:44.320 --> 00:23:53.090
+<v Jules Robins>a great structural handoff from Vision. It's like they're always all sorts of things to work out, but please, mechanics really hung together to solve all the issues.</v>
+
+00:23:53.380 --> 00:24:02.250
+<v Mark Rosewater>OK. So Next up, you were on the set design team for Modern Horizons. That's another, I mean, I didn't lead Ethan LED division, but I was on the vision design team</v>
+
+00:24:03.660 --> 00:24:12.220
+<v Mark Rosewater>Ethan and I had come up with for the hackathon. And then it was, it was a fun say. I loved designing. I love my end of it. So I was making it on your end.</v>
+
+00:24:12.770 --> 00:24:31.510
+<v Jules Robins>This was one of my favorite set design teams, as I think we've covered. I've been playing Magic for a long time, and I actually got my start playing Magic tournaments with Time Spiral, so it was near and dear to my heart. I loved learning about all the weird bits of Magic's past, even that I hadn't experienced first hand.</v>
+
+00:24:32.170 --> 00:24:36.180
+<v Mark Rosewater>Do you remember the code name during the hackathon for a Modern Horizons?</v>
+
+00:24:37.010 --> 00:24:37.680
+<v Jules Robins>I don't.</v>
+
+00:24:37.750 --> 00:24:39.130
+<v Mark Rosewater>We called it decadent.</v>
+
+00:24:41.520 --> 00:25:10.410
+<v Mark Rosewater>That is one thing that we for those behind the scenes a little bit, it's like it is so much fun. Like for like someone like me and you who just match. We played magic forever is just so fun to like dive headlong and his diligent and like like time spiral. Obviously we did. It was a little much for the average player, but like, OK, this this is for the more experienced player. We and it was so much fun. Like I loved making time for our block. This was also much fun making it so that was a lot of fun. OK, so now we segue. We segue into</v>
+
+00:25:10.620 --> 00:25:14.460
+<v Mark Rosewater>ended her rising. You're on the set design team for Zendikar Rising. Was that like?</v>
+
+00:25:16.080 --> 00:25:17.120
+<v Jules Robins>This was</v>
+
+00:25:18.460 --> 00:25:21.500
+<v Jules Robins>a really cool big challenge. Vision had</v>
+
+00:25:22.420 --> 00:25:27.910
+<v Jules Robins>come up with the Party mechanic, which is kinda unlike anything we've done before.</v>
+
+00:25:28.720 --> 00:25:54.250
+<v Jules Robins>And I guess it's sort of structurally similar to Domain, but your deck building changes a ton when these are creatures you're trying to keep on the battlefield. And so Erik Lauer, who is leading the set design team, and I spent a lot of time trying to figure out how we could structure this set to let Party really shine through. Because we knew we needed a ton of Wizards and warriors and clerics and rogues and</v>
+
+00:25:55.230 --> 00:26:05.580
+<v Jules Robins>really need to come up with this framework for which party types we're going to appear more often in which colors. And staring at that grid, Eric and I realized,</v>
+
+00:26:06.440 --> 00:26:23.600
+<v Jules Robins>well, they're gonna end up with a ton of Wizards. If you're drafting blue and red, it's gonna be really hard to get the full party together. But maybe we can sort of tie this branching tribal thing in with the more linear ones that you expected. And</v>
+
+00:26:24.390 --> 00:26:31.930
+<v Jules Robins>led to making a set with all these really cool paths you can take in draft, sort of shifting where your focus is and</v>
+
+00:26:32.920 --> 00:26:35.390
+<v Jules Robins>building all sorts of strange hybrid decks.</v>
+
+00:26:35.440 --> 00:26:53.190
+<v Mark Rosewater>Yeah, that set design added in all like the wizard tribal and the warrior tribal and the road trip and all got added in set design. We we had given you party, but that was something that you guys had figured out really like help make the draft work. And so that was very cool. Any other interesting stories remember from Zendikar Rising?</v>
+
+00:26:55.970 --> 00:26:57.820
+<v Jules Robins>Yeah, there was definitely</v>
+
+00:26:59.540 --> 00:27:04.200
+<v Jules Robins>an interesting bit trying to figure out exactly what to do with all the</v>
+
+00:27:05.420 --> 00:27:29.280
+<v Jules Robins>moral double faced cards too. We're like, well, you know, you've got access to a land, what sorts of spells you're supposed to go on these. And we tried a bunch of different stuff. It's like creatures can end up being pretty hard because the spells on the front of the land need to be a little more expensive to balance out the option of being able to play a land. But</v>
+
+00:27:30.270 --> 00:27:41.860
+<v Jules Robins>if you play your creature a little bit later than you normally would, your opponents probably got a bigger creature. So those ones were extra hard to solve. But we wanted on a lot of this really fruitful space for</v>
+
+00:27:42.570 --> 00:27:49.100
+<v Jules Robins>spells that can be really strong. But one of their problems is they often don't have a good</v>
+
+00:27:50.620 --> 00:27:54.590
+<v Jules Robins>target to go up against. So for instance, we have</v>
+
+00:27:56.680 --> 00:28:06.930
+<v Jules Robins>being veil giving all your opponents creatures -2 -, o, which might win a bunch of combats, but maybe the creature sizing just doesn't line up and it doesn't work out. Say you</v>
+
+00:28:07.630 --> 00:28:13.920
+<v Jules Robins>got in game sort of determine is this the sort of game where this spell is going to work or is it time to use this as a land?</v>
+
+00:28:14.700 --> 00:28:33.250
+<v Mark Rosewater>Yeah, it's interesting in design when we hand it over a lot of our spells, a lot more practical, like it's a counterspell, you know, stuff like that. And then Eric really felt strongly that they needed to be a little more niche, a little more, you know, a little like sometimes you would use it, but sometimes you wouldn't. And I know this that definitely during set design leans that way a lot.</v>
+
+00:28:33.940 --> 00:28:55.660
+<v Jules Robins>Right. Yeah, We definitely still ended up with a few practical ones, but we found when they were all strong practical spells, it was just really hard to figure out when you were supposed to use which side of the card. And often disappointing when you haven't drawn enough lands in your draft deck, but you've got your really strong murderer or whatever that you don't want to give up.</v>
+
+00:28:57.590 --> 00:29:03.000
+<v Mark Rosewater>So I'm I'm almost to work here, but before we wrap up, so you</v>
+
+00:29:04.190 --> 00:29:13.880
+<v Mark Rosewater>you did, I know you led your first lead was for ultimate masters. They're first sort of set. I mean,</v>
+
+00:29:15.700 --> 00:29:32.710
+<v Mark Rosewater>physical product is coming out next, next year. So Dungeon Dragons Adventures in the Forgotten Realm is your baby. Yeah. You were the set design lead. Now we can't, we can't give away. It's too early to talk about this app, but I do want to ask you</v>
+
+00:29:34.140 --> 00:29:35.690
+<v Mark Rosewater>what was it like</v>
+
+00:29:37.040 --> 00:29:41.440
+<v Mark Rosewater>having the chance to do it? Well, I mean more talk about the experience than the the details, since we can't talk about the details yet.</v>
+
+00:29:42.160 --> 00:29:42.930
+<v Jules Robins>Yeah,</v>
+
+00:29:43.700 --> 00:30:09.850
+<v Jules Robins>so it's definitely a super exciting opportunity is, you know, again, not like a Magic set we've done before. So there was a lot of trying to figure out how exactly we're supposed to cross these two things over. And I've been playing D&amp;D for years and years and years as well, and just figure out what elements are really going to come through. What can we pull from D&amp;D that</v>
+
+00:30:11.900 --> 00:30:13.550
+<v Jules Robins>Magic players you're going to</v>
+
+00:30:14.290 --> 00:30:18.070
+<v Jules Robins>know or love once they find out about it, and</v>
+
+00:30:18.710 --> 00:30:19.610
+<v Jules Robins>vice versa?</v>
+
+00:30:21.160 --> 00:30:22.410
+<v Jules Robins>And I definitely</v>
+
+00:30:23.310 --> 00:30:38.780
+<v Jules Robins>learned a lot on this design lead trying to figure out how to prioritize, you know, exploring space that might go off into some really exciting direction versus mechanics we know can make a solid center to build the rest of asset around.</v>
+
+00:30:39.030 --> 00:30:39.460
+<v Mark Rosewater>Yeah,</v>
+
+00:30:40.900 --> 00:31:03.140
+<v Mark Rosewater>he was very impressed. I mean, as I played, I played some DVD in my youth, I was very impressed in how you found the sweet spot of magic but dungeon Dragons. And anyway, I I think people really happy. But before we wrap, I realized one thing. There's another set that you did coming out that I I completely jumped over. You would said coming out this year. So you were the set lead for Commander Legends?</v>
+
+00:31:03.850 --> 00:31:12.520
+<v Jules Robins>Yeah, this was another really tall order trying to figure out how to mesh Draft and commander my two favorite Magic formats together.</v>
+
+00:31:12.610 --> 00:31:15.320
+<v Mark Rosewater>Yeah, man, we gave you hard stuff for your first few leads.</v>
+
+00:31:16.880 --> 00:31:18.950
+<v Jules Robins>Well, you know, I've gotta dive off the deep.</v>
+
+00:31:18.960 --> 00:31:37.370
+<v Mark Rosewater>End yeah, that was so Commander legends is another product once again, like we can't get in the details yet because it's too early, but the the scope of it of the right. I love commander, I love drafting. Let's just make those two things go together. Was, I mean, I know this was Gavin's pet project and, and</v>
+
+00:31:38.680 --> 00:31:43.920
+<v Mark Rosewater>I mean, it's one of those things that sounds great in concept and Oh my God is hard in execution, right?</v>
+
+00:31:44.450 --> 00:31:56.720
+<v Jules Robins>Yeah. And but even those of us working on it didn't realize quite how hard it was going to be going in. We think initially thought we were going to be able to finish design way earlier than we did on.</v>
+
+00:31:57.370 --> 00:32:09.160
+<v Mark Rosewater>Behind the scenes, for those that may not know this, the set like took six years to get made, only unstable at 7 years took longer than although unstable, it is getting pushed back.</v>
+
+00:32:09.230 --> 00:32:37.300
+<v Mark Rosewater>We were done a little earlier, you guys. I think one of the reasons they got pushed back was it wasn't very difficult. Like it's one of these things that we come up with ideas, you know, and sometimes it's like, oh, we can make it work. And sometimes like, ooh, that's we really have to think through. And this was one of those you guys came up with really awesome, like you did solve the problem in really cool ways. And I think it's a very fun product that people will love. But it was getting from start to finish was one of the biggest challenges I've ever seen in indeed in R&amp;D.</v>
+
+00:32:38.060 --> 00:32:51.360
+<v Jules Robins>Yeah, it's like what? What with all the difficulty of matching up multiple partners and the thing we really didn't give enough thought to initially, but finally thinking it's like, well, even all these rare weapons that we want to have in the set,</v>
+
+00:32:52.250 --> 00:33:02.260
+<v Jules Robins>you really need to be able to pick one of those and then draft a deck that's going to work around it. Like how do we mesh in 70 different themes all to work out at one draft environment?</v>
+
+00:33:03.630 --> 00:33:16.080
+<v Mark Rosewater>So anyway, I see my desk. So we we all know that means this is instead of talking Magic, it's time for me to be making Magic. But it was great talking with you, Jules. Thanks for coming and joining us.</v>
+
+00:33:16.570 --> 00:33:17.760
+<v Jules Robins>Likewise, thanks for having.</v>
+
+00:33:17.770 --> 00:33:23.170
+<v Mark Rosewater>Me and anyway guys, I will see all of you next time. Bye bye.</v>

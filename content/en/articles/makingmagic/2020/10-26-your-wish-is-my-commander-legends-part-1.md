@@ -252,13 +252,11 @@ Until then, may you enjoy drafting Commander.
 
 ##### #785: Scott Larabee
 
-##### #785: Scott Larabee
-
 30:07
 
 In this podcast, I interview Scott Larabee, the esports senior league operations manager. We talk about his many years of running tournaments.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork785_scottlarabee_js39Aasi.mp3)
+[Listen and read the transcript](/podcasts/b4319bda198696d6f0df33d7d14d4160c607a2683e80bcd72bd7e7fa980c138d) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork785_scottlarabee_js39Aasi.mp3)
 
   
 
@@ -266,14 +264,12 @@ In this podcast, I interview Scott Larabee, the esports senior league operations
 
 ##### #786: Oozes
 
-##### #786: Oozes
-
 33:26
 
 *Magic* has 32 Oozes. (I'm not talking about you, Changelings.) I talk about them all.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork786_oozes_Si93Usd0.mp3)
+[Listen and read the transcript](/podcasts/151c6a0b941e6361a7a24d04bb83cfc6da347959527de34169b8f367250118df) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork786_oozes_Si93Usd0.mp3)
 
-*   [**Episode 784**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork784_itsallmagic_M2Sds8iU.mp3) It's All Magic
-*   [**Episode 783**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork783_julesrobins_Us23ShdD.mp3) Jules Robins
+*   [**Episode 784**](/podcasts/7464682e8a46b403481d454704fb00a3615da4db14173d2c6e10a0efe0665343) It's All Magic · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork784_itsallmagic_M2Sds8iU.mp3)
+*   [**Episode 783**](/podcasts/83efa09da9da4d63f24fb579eb648dc898522024cadceb48ed1e162ac1017029) Jules Robins · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork783_julesrobins_Us23ShdD.mp3)
 *   [**Episode 782**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork782_redwhite_s3Us9Ysu.mp3) Red-White

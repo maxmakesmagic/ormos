@@ -627,7 +627,7 @@ Before design begins, there is a whole team that works to help the design team. 
 *   [**Episode 175**](http://media.wizards.com/2014/podcasts/magic/drivetowork175_exploratorydesign.mp3) : Exploratory Design (19.5 MB)
 *   [**Episode 174**](http://media.wizards.com/2014/podcasts/magic/drivetowork174_meetingexpectations.mp3) : Meeting Expectations (15.0 MB)
 *   [**Episode 173**](http://media.wizards.com/2014/podcasts/magic/drivetowork173_whiteblue.mp3) : White-Blue (14.2 MB)
-*   [**Episode 172**](https://web.archive.org/web/20141118000000/http://media.wizards.com/2014/podcasts/magic/drivetowork172_lessonslearnedpart6.mp3%20%20) : Lessons Learned, Part 6 (17.0 MB)
+*   [**Episode 172**](/podcasts/7a8acd27e93c8510df9f01c333bcb0aa7dd36a4c88c7ab6a0c687c305f5d7ecd) : Lessons Learned, Part 6 (17.0 MB) · [MP3](https://media.wizards.com/2014/podcasts/magic/drivetowork172_lessonslearnedpart6.mp3)
 *   [**Episode 171**](http://media.wizards.com/2014/podcasts/magic/drivetowork171_lessonslearnedpart5.mp3) : Lessons Learned, Part 5 (13.1 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

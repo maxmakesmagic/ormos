@@ -234,13 +234,11 @@ Until then, may you start making some *Theros Beyond Death* stories of your own.
 
 ##### #703: Trivia – Top 50 Creature Types
 
-##### #703: Trivia – Top 50 Creature Types
-
 39:02
 
 What are the top 50 creature types in order of how often they show up on *Magic* cards? In this podcast, I give listeners clues for guessing as I go through the list.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork703_triviatop50creaturetypes_aDw9Oe30.mp3)
+[Listen and read the transcript](/podcasts/c640ee0705569aa86927e27c3bbd6b6ec68df468694af53aa2cd5b96969292a8) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork703_triviatop50creaturetypes_aDw9Oe30.mp3)
 
   
 
@@ -248,14 +246,12 @@ What are the top 50 creature types in order of how often they show up on *Magi
 
 ##### #704: Tempest Cards, Part 1
 
-##### #704: Tempest Cards, Part 1
-
 34:06
 
 This is part one of a four-part series of card-by-card design stories from *Tempest*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork704_tempestcardspart1_dU39DeiO.mp3)
+[Listen and read the transcript](/podcasts/d868ba41612df38d686ecc072b3c58ae2c227b35afb054b52f6f104a0cac5add) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork704_tempestcardspart1_dU39DeiO.mp3)
 
 *   [**Episode 702**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork702_whiteblue_mdk92uUD.mp3) White-Blue
-*   [**Episode 701**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork701_collecting_Md92YrR2.mp3) Collecting
-*   [**Episode 700**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork700_planediversity_hsUd21Yd.mp3) Plane Diversity
+*   [**Episode 701**](/podcasts/9a12beed3cce2a2e4e6ad8fccdfd336c64fff1fbdf6a97dcf55007a507e9df88) Collecting · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork701_collecting_Md92YrR2.mp3)
+*   [**Episode 700**](/podcasts/d0120850a74f1c151bc03cf33ca1a243097710893712cb8b14a8a56ce76488c6) Plane Diversity · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork700_planediversity_hsUd21Yd.mp3)

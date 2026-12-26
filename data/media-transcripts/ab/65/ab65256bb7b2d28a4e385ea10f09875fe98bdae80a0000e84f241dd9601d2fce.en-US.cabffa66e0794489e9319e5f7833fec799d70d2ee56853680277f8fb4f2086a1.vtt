@@ -1,0 +1,844 @@
+WEBVTT
+
+00:00:01.170 --> 00:00:07.530
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition.</v>
+
+00:00:08.270 --> 00:00:29.330
+<v Mark Rosewater>Well, a couple podcasts back I had Richard Garfield on to talk about Rainy Knights and I really had fun talking about that. So I decided to bring in a different designer to talk about a different set. So I have brought my boss, Aaron Forsythe. He and I, many years ago both worked on Time Spiral and Time Spiral Remastered is coming out. So we thought it might be fun to talk all things Time Spiral.</v>
+
+00:00:29.970 --> 00:00:30.720
+<v Mark Rosewater>So, hey, Aaron.</v>
+
+00:00:31.050 --> 00:00:31.780
+<v Aaron Forsythe>Hey,</v>
+
+00:00:32.910 --> 00:00:36.480
+<v Aaron Forsythe>OK, good. I'm glad this is not a podcast where you're gonna spoil one division for me.</v>
+
+00:00:36.490 --> 00:00:37.520
+<v Mark Rosewater>Who's wondering about that?</v>
+
+00:00:37.730 --> 00:00:39.840
+<v Aaron Forsythe>Every Friday, I'm terrified I'm gonna.</v>
+
+00:00:40.030 --> 00:00:48.980
+<v Mark Rosewater>It is very good. I would definitely watch it but it's like my 2 loves Marvel Comics and TV have come together so it's very exciting.</v>
+
+00:00:49.070 --> 00:00:50.020
+<v Aaron Forsythe>It's it's wild.</v>
+
+00:00:50.070 --> 00:00:50.480
+<v Mark Rosewater>Yeah.</v>
+
+00:00:50.590 --> 00:00:51.980
+<v Aaron Forsythe>OK, Time Spiral.</v>
+
+00:00:52.050 --> 00:01:01.640
+<v Mark Rosewater>Time Spiral Speaking of time, OK, So what is your earliest memories of time spent? Like how did you, how did you, what did your memory ending up on Time Spiral?</v>
+
+00:01:04.190 --> 00:01:09.170
+<v Aaron Forsythe>Let me think so I know Brian Tinsman was initially the lead. I feel like we had</v>
+
+00:01:10.000 --> 00:01:16.160
+<v Aaron Forsythe>moved around what sets we're gonna be where, and the time spiral was not initially where we had hoped it was going to be.</v>
+
+00:01:17.480 --> 00:01:20.670
+<v Aaron Forsythe>Some other set had switched spots with it. What what came out? Let's see.</v>
+
+00:01:20.960 --> 00:01:25.310
+<v Mark Rosewater>Ravnica Block was before it, yeah, and Lorwyn Block was after it.</v>
+
+00:01:25.560 --> 00:01:30.250
+<v Aaron Forsythe>OK, Yeah, I don't, I don't. I guess I can't, I can't piece that together in a way that.</v>
+
+00:01:30.300 --> 00:01:30.880
+<v Mark Rosewater>I mean.</v>
+
+00:01:31.280 --> 00:01:32.970
+<v Aaron Forsythe>Remembers exactly how it went down.</v>
+
+00:01:33.040 --> 00:01:42.550
+<v Mark Rosewater>Here's the big picture on my end was why you were on the team was I was grooming you to leave the set. And so I was just trying to get you on a lot of design teams.</v>
+
+00:01:43.960 --> 00:01:47.530
+<v Aaron Forsythe>On all three Ravnica sets and I LED dissension, yeah.</v>
+
+00:01:48.600 --> 00:01:49.470
+<v Aaron Forsythe>And then</v>
+
+00:01:51.080 --> 00:02:01.490
+<v Aaron Forsythe>right, the plan was for me to lead a big set was we had, we usually only had one big set a year at that time and I wanted to lead the following big set. So I was put on this, this big set team.</v>
+
+00:02:03.400 --> 00:02:04.960
+<v Aaron Forsythe>I think we were</v>
+
+00:02:06.710 --> 00:02:10.610
+<v Aaron Forsythe>we, we you and I and Brian and whoever else was on the team, I think.</v>
+
+00:02:10.620 --> 00:02:13.550
+<v Mark Rosewater>Devin Devin was the 4th. Devin Low was our fourth.</v>
+
+00:02:13.650 --> 00:02:16.520
+<v Aaron Forsythe>Like focused on time kind of as the</v>
+
+00:02:17.230 --> 00:02:22.220
+<v Aaron Forsythe>the key ingredients to what we wanted to be doing for the whole block, right. Yeah, pretty early.</v>
+
+00:02:22.350 --> 00:02:23.030
+<v Mark Rosewater>Yeah, said.</v>
+
+00:02:24.260 --> 00:02:27.520
+<v Aaron Forsythe>Both real like time in the game,</v>
+
+00:02:28.280 --> 00:02:34.590
+<v Aaron Forsythe>like count things mattered as far as like at the time that they happened within the game. And then time is kind of a larger concept</v>
+
+00:02:35.810 --> 00:02:39.130
+<v Aaron Forsythe>with regards to magic, you know, as a, as a,</v>
+
+00:02:40.140 --> 00:02:44.320
+<v Aaron Forsythe>as a, as a, the game at the game and all the expansions and stuff we've released.</v>
+
+00:02:45.440 --> 00:02:48.630
+<v Aaron Forsythe>So, and I think both of those elements actually came through</v>
+
+00:02:49.390 --> 00:02:50.860
+<v Aaron Forsythe>in the three sets.</v>
+
+00:02:52.170 --> 00:02:58.040
+<v Aaron Forsythe>Yeah, like like the past, which would set it on the past, present future for for Time Spiral,</v>
+
+00:02:58.810 --> 00:03:00.470
+<v Aaron Forsythe>planar chaos in the Future Sight and</v>
+
+00:03:01.620 --> 00:03:19.220
+<v Aaron Forsythe>you know, time Sparrow, the main focus is the past as the nostalgic element in the timeshifted cards and all the throwbacks to stuff that happened in the in domain areas past. But there's also some cards that, you know, refer to time explicitly, like Sarah, Sarah Avenger or, or try to hint at things that</v>
+
+00:03:20.730 --> 00:03:25.630
+<v Aaron Forsythe>happened earlier in the game. And we tried to carry that through all three sets. It was it was a</v>
+
+00:03:26.440 --> 00:03:29.850
+<v Aaron Forsythe>quite a very high concept for for a Magic set.</v>
+
+00:03:30.300 --> 00:03:51.330
+<v Mark Rosewater>It was quite high concept yes. I think I was being very bold because I I became head designer in the middle of champions, but that already was like well along its way. And so Rafa goes my first and then this was my second. So I was I was big on block planning. So I was really trying to like, let's be big and do blocks that have some larger theme to them and so.</v>
+
+00:03:51.580 --> 00:03:56.550
+<v Aaron Forsythe>Right. So if you strip out all the nostalgic stuff and just look at the new mechanics, there's, I think, you know, suspend</v>
+
+00:03:57.370 --> 00:04:02.080
+<v Aaron Forsythe>very much plays into time. Yeah. And split second I think was the other, yeah,</v>
+
+00:04:02.710 --> 00:04:06.050
+<v Aaron Forsythe>biggest new mechanic, which also I'll plays with concept of time.</v>
+
+00:04:06.060 --> 00:04:11.600
+<v Mark Rosewater>So. And there was a third thing we, for the first time keyworded flash.</v>
+
+00:04:11.650 --> 00:04:12.790
+<v Aaron Forsythe>Flash, right?</v>
+
+00:04:13.050 --> 00:04:14.220
+<v Mark Rosewater>Which also plays into time.</v>
+
+00:04:14.280 --> 00:04:21.890
+<v Aaron Forsythe>Right. So even if the set was not going to be nostalgia focused, we had the framework for a mechanical suite that was</v>
+
+00:04:22.550 --> 00:04:28.860
+<v Aaron Forsythe>about things happening at weird times or doing things at different times than what you were used to, or things taking more time or less time to happen</v>
+
+00:04:29.960 --> 00:04:30.730
+<v Aaron Forsythe>then normal.</v>
+
+00:04:32.240 --> 00:04:45.140
+<v Aaron Forsythe>And I think that would have been enough stuff to make a whole very compelling set out of. And then we went ahead and added in like a dozen other mechanics and the time shifted sheet with 121 other cards</v>
+
+00:04:45.970 --> 00:04:49.040
+<v Aaron Forsythe>and it just got crazy quickly.</v>
+
+00:04:49.430 --> 00:04:53.100
+<v Mark Rosewater>It did. So here's a question for you. Do you remember where the mechanics came from?</v>
+
+00:04:54.830 --> 00:04:58.620
+<v Aaron Forsythe>No, I think split second there's a.</v>
+
+00:04:59.740 --> 00:05:01.610
+<v Mark Rosewater>Second was from another set that we stole from.</v>
+
+00:05:01.620 --> 00:05:04.010
+<v Aaron Forsythe>It was a card in cold snap right that had split seconds that.</v>
+
+00:05:04.020 --> 00:05:05.410
+<v Mark Rosewater>It was a mechanic in Cold Snap we.</v>
+
+00:05:05.420 --> 00:05:06.990
+<v Aaron Forsythe>Took it for Camp Napole stamp, yeah.</v>
+
+00:05:07.000 --> 00:05:07.750
+<v Mark Rosewater>We took it from cold.</v>
+
+00:05:07.760 --> 00:05:09.750
+<v Aaron Forsythe>Snap Cold Snap is its own story.</v>
+
+00:05:10.060 --> 00:05:12.260
+<v Mark Rosewater>That whole set that that's a, that's a different podcast.</v>
+
+00:05:12.270 --> 00:05:18.710
+<v Aaron Forsythe>Incredible. Incredibly short amount of time. Ohh yeah. But you are not you. Devin and I were all in that set as.</v>
+
+00:05:18.720 --> 00:05:27.780
+<v Mark Rosewater>Well, yeah, so Suspend started as a mechanic that Brian Tinsman made to convey a legendary sorceries</v>
+
+00:05:28.470 --> 00:05:29.650
+<v Mark Rosewater>in, UM,</v>
+
+00:05:30.490 --> 00:05:33.020
+<v Mark Rosewater>the third champions saviors coming Iowa.</v>
+
+00:05:33.030 --> 00:05:34.080
+<v Aaron Forsythe>, gawa. OK.</v>
+
+00:05:34.150 --> 00:05:38.540
+<v Mark Rosewater>And but the thing that ended up being the thing where they go on forever,</v>
+
+00:05:40.240 --> 00:05:58.830
+<v Mark Rosewater>that cycle, epic, epic, it ended. What happened is Brian made that showed it to me. And I go, Brian, this is way more than a cycle. Like you could, you could make a whole set of this mechanic. And so I, I said, you can't do it here. We're going to save it for later. But then I I let Brian leave the set since it was his mechanics.</v>
+
+00:06:00.270 --> 00:06:01.540
+<v Aaron Forsythe>Yeah, specifically remember</v>
+
+00:06:02.630 --> 00:06:11.980
+<v Aaron Forsythe>we stole to fairy Major Zulfiqar the the the kind of first legendary to fairy creature that was really powerful. It's is mono blue</v>
+
+00:06:12.890 --> 00:06:29.530
+<v Aaron Forsythe>that whole card was abant was a bant legend in cold snap that a Devin called like Lord panthro or something. He was not not really a made to be an existing character, but the design of like everything you have has flash and your opponent can't do anything except on their turn was</v>
+
+00:06:30.790 --> 00:06:34.590
+<v Aaron Forsythe>ported over directly and just made into fairy. So yeah, Cold Snap</v>
+
+00:06:35.460 --> 00:06:39.410
+<v Aaron Forsythe>gave us a lot of a lot of ingredients for for Time Spiral.</v>
+
+00:06:39.700 --> 00:06:44.740
+<v Mark Rosewater>Look, so here's another early thing, if you remember this, do you remember Hybrid being in Time Spiral?</v>
+
+00:06:47.880 --> 00:06:49.590
+<v Aaron Forsythe>Vaguely, now that you mention it,</v>
+
+00:06:51.340 --> 00:06:54.930
+<v Aaron Forsythe>but I don't remember if it had what what role it was attempting to play.</v>
+
+00:06:55.700 --> 00:07:22.190
+<v Mark Rosewater>So the early on what happened was I made hybrid for Ravnica and development kicked it out of Ravnica. But we were doing this this crazy temporal thing like, OK, well maybe we'll use hybrid here representing like things are so crazy the man is breaking apart. But then we found out that suspend and hybrid had no synergy and one of them had to go and it turned. I mean the Ravnica wanted ended up wanting hybrid back anyway and so we.</v>
+
+00:07:22.200 --> 00:07:25.590
+<v Aaron Forsythe>Took you remember Brian Schneider, who was leading Ravnica</v>
+
+00:07:25.660 --> 00:07:31.760
+<v Aaron Forsythe>development at the time. We're having a city of guilds, the first one coming around on hybrid and deciding it was actually</v>
+
+00:07:32.700 --> 00:07:36.550
+<v Aaron Forsythe>important and something we wanted to put back in the set. I do remember that happening for sure.</v>
+
+00:07:41.080 --> 00:07:42.680
+<v Aaron Forsythe>Yeah. So I remember,</v>
+
+00:07:45.440 --> 00:07:46.000
+<v Aaron Forsythe>uh,</v>
+
+00:07:47.290 --> 00:07:51.280
+<v Aaron Forsythe>the early attempts at playing with the time shifted sheet very vividly</v>
+
+00:07:52.140 --> 00:07:54.650
+<v Aaron Forsythe>playing and I forget what conference room we were in, but</v>
+
+00:07:56.250 --> 00:08:02.720
+<v Aaron Forsythe>you had this. I don't there's a story about you having a soul can. Are you having to name a card and you name the soul canard or something that?</v>
+
+00:08:04.070 --> 00:08:22.160
+<v Mark Rosewater>Yeah, I, I was playing Devin and we had him. There's a mechanism in the set for a while where you could double tap things, You could tap them once, then tap them again. And so it lets you activate them twice if they were totally untapped. And we had some version of like name a card. They have to discard it if you name it.</v>
+
+00:08:23.260 --> 00:08:52.740
+<v Mark Rosewater>And the reason is not a double tap creature is we can name it once. Look at their hand in the second time you you knew you could get it, but I had used it once, like I only had one tap, you know, And so I'm just I'm sorry I had two taps, but the first step didn't matter because I'm not going to get it. So I'm I'm just screwing around and I say Sol Kanar, the swamp king, any any I didn't know it was on the you would put it on the bone. She even knows on the bonus sheet. Like I just named it as a joke because it didn't matter. And he goes, Oh, you got me.</v>
+
+00:08:52.890 --> 00:08:53.860
+<v Mark Rosewater>I'm like what?</v>
+
+00:08:55.310 --> 00:09:07.120
+<v Aaron Forsythe>I think that the card was kicked around a lot as like an example of exactly the kind of card we wanted to put on the timeshifted sheep. And so it was probably, you know, in your head. Yeah, I guess, I guess this could be in there. And yeah, it was.</v>
+
+00:09:07.440 --> 00:09:12.170
+<v Mark Rosewater>Yeah, anyways, I ran around. I mean, it was just such a crazy hit that I was very excited so.</v>
+
+00:09:14.280 --> 00:09:16.550
+<v Aaron Forsythe>Yes. So at some point we decided to,</v>
+
+00:09:18.150 --> 00:09:22.200
+<v Aaron Forsythe>I don't know if it was working with creative and and whatnot and figure out this is gonna be how we</v>
+
+00:09:23.870 --> 00:09:30.300
+<v Aaron Forsythe>set up the mending and all these other things were like the past, present and future of Dominaria. And this was the first time we've been back to Dominaria.</v>
+
+00:09:30.450 --> 00:09:31.200
+<v Mark Rosewater>Yeah, a while.</v>
+
+00:09:31.250 --> 00:09:35.140
+<v Aaron Forsythe>Since we started plane hopping with each block,</v>
+
+00:09:37.230 --> 00:09:38.790
+<v Aaron Forsythe>so you know, there's a lot of pent up</v>
+
+00:09:40.110 --> 00:09:46.620
+<v Aaron Forsythe>desire to use all those place names and old characters and whatnot. And so when we decided to make the time spiral</v>
+
+00:09:48.050 --> 00:09:50.790
+<v Aaron Forsythe>focused on the past, specifically domain areas past</v>
+
+00:09:52.210 --> 00:09:55.570
+<v Aaron Forsythe>like he was, I was just like a kid in a candy store, you know, So I had this. I had</v>
+
+00:09:56.840 --> 00:10:12.610
+<v Aaron Forsythe>an exacly pedic knowledge of all of the previous sets and cards and all the weird stuff that we ever done. I, I did just immersed myself in it, you know, as a player for so long that being able to draw on all that and use it to make all of these crazy throwbacks and mashups.</v>
+
+00:10:13.600 --> 00:10:28.770
+<v Aaron Forsythe>Um, it was super indulgent and, and super fun at the same time. And I think, you know, in retrospect, as someone who's, you know, now has to think more about the business and the whole audience that I regret a lot of it. But man,</v>
+
+00:10:30.380 --> 00:10:36.470
+<v Aaron Forsythe>it, it was, you know, some of the most fun I ever had making cards, you know, to even to this day, however many years later.</v>
+
+00:10:37.790 --> 00:10:38.660
+<v Mark Rosewater>Yeah, I know it was.</v>
+
+00:10:39.980 --> 00:10:41.190
+<v Mark Rosewater>It was super fun.</v>
+
+00:10:41.930 --> 00:11:12.010
+<v Mark Rosewater>So but by the way, just to correct a little bit about the story, the idea from the mending was very, very early. But Brady, Brady Dommerich who ran the creative team, yeah, all he wanted was some major event happens and it really like it. You know, he understood the idea that the planeswalkers would give up their spark to solve it and then we'd redo planeswalkers, right. But he didn't care what it was. This had to be some multi level like some crazy large problem that they had to solve. And so when I had the idea</v>
+
+00:11:12.080 --> 00:11:34.000
+<v Mark Rosewater>or time, like we had these time mechanics, I went to him and said, OK, I wanna do time mechanics. And it's like, OK, we'll make it a temporal thing. Like, you know, didn't require it being time. But when I came to him with I have time mechanics, he's like, OK, I guess it's a temporal accident, you know, so and then they just, you know, they shifted that. It also helped at the time I was running the creative team for it's worth.</v>
+
+00:11:34.210 --> 00:11:37.790
+<v Aaron Forsythe>Oh, yeah, yeah, yeah. And so, you know, that Big Picture Plan was, you know, we had</v>
+
+00:11:38.780 --> 00:11:43.680
+<v Aaron Forsythe>begun thinking about planeswalker cards around them and we wanted to</v>
+
+00:11:44.480 --> 00:11:45.110
+<v Aaron Forsythe>we wanted to get</v>
+
+00:11:45.970 --> 00:11:46.140
+<v Aaron Forsythe>so</v>
+
+00:11:47.370 --> 00:11:52.530
+<v Aaron Forsythe>planeswalkers onto cards, which is something we had never done before that they were supposed to be our,</v>
+
+00:11:54.430 --> 00:12:24.720
+<v Aaron Forsythe>you know, our heroes, our go to characters that were gonna be the kind of glue of our intellectual property. But there was no way that really show them because they were so powerful in the game that, you know, they could create worlds and wipe out civilizations and whatever that there's just no space for for those as Magic cards that we wanted to create the tone down version, which ultimately showed up in Lorwyn, which, you know, was originally supposed to end up in future sight as as a hint of the future. So we needed this kind of story reset</v>
+
+00:12:24.830 --> 00:12:32.680
+<v Aaron Forsythe>that was going to reset the entire multiverse and how planes, walkers functioned in it. So Time Spiral ended up being the block where that happened.</v>
+
+00:12:33.910 --> 00:12:34.490
+<v Mark Rosewater>He did.</v>
+
+00:12:35.950 --> 00:12:36.670
+<v Mark Rosewater>Yeah. The</v>
+
+00:12:38.960 --> 00:12:47.710
+<v Mark Rosewater>so I, I, I, I did a separate podcast talking about the, the time shift that she had a little bit, but I would love to get your perspective on your memories of the time shift sheet because you were very involved in it.</v>
+
+00:12:51.390 --> 00:12:53.140
+<v Aaron Forsythe>Yeah, so we talked about</v>
+
+00:12:55.620 --> 00:12:58.850
+<v Aaron Forsythe>what were the gimmicks gonna be? We're gonna be the things that made this set stand out.</v>
+
+00:13:00.110 --> 00:13:01.880
+<v Aaron Forsythe>And if we did a past, present, future</v>
+
+00:13:02.610 --> 00:13:11.250
+<v Aaron Forsythe>that, you know, the past should involve actual old Magic cards as, as one of the ways to represent this set showing Magic's past.</v>
+
+00:13:12.420 --> 00:13:12.860
+<v Aaron Forsythe>Um,</v>
+
+00:13:14.060 --> 00:13:18.600
+<v Aaron Forsythe>and because we had shifted to the, the kind of the, the, the 8th edition frame</v>
+
+00:13:19.480 --> 00:13:20.810
+<v Aaron Forsythe>a couple years before,</v>
+
+00:13:22.320 --> 00:13:28.800
+<v Aaron Forsythe>that gave a really clear visual as to what was an old Magic card, something, anything that existed in the before that frame came out,</v>
+
+00:13:30.210 --> 00:13:31.400
+<v Aaron Forsythe>which was really convenient</v>
+
+00:13:32.390 --> 00:13:34.360
+<v Aaron Forsythe>because I think we had, we struggled showing what</v>
+
+00:13:35.770 --> 00:13:50.480
+<v Aaron Forsythe>alternate present looked like with the planar chaos frames. Like that was not a clear of as as clear a message. And the, the future frames were so wacky that I think that got that across pretty clearly. But the past was a was very easy to do. And so it just became</v>
+
+00:13:51.560 --> 00:13:55.150
+<v Aaron Forsythe>a puzzle of like which, which cards should we pick? How should we do this?</v>
+
+00:13:56.560 --> 00:14:06.780
+<v Aaron Forsythe>I kind of begged to be the one that got to do most of that work, and I did. And I actually was on both the design and the development team for Time Spiral, so I kind of got to shepherd it all the way through.</v>
+
+00:14:07.940 --> 00:14:11.640
+<v Aaron Forsythe>And originally they were not gonna be standard legal. We could just pick whatever we wanted.</v>
+
+00:14:13.730 --> 00:14:18.380
+<v Aaron Forsythe>And so we just kind of went that's everyone said what their favorite old cards were</v>
+
+00:14:19.370 --> 00:14:20.780
+<v Aaron Forsythe>through them all on there</v>
+
+00:14:22.510 --> 00:14:24.180
+<v Aaron Forsythe>when there were some really powerful stuff like,</v>
+
+00:14:25.750 --> 00:14:31.400
+<v Aaron Forsythe>you know, channel or whatever that ultimately ended up just not being funded at all because it was so powerful.</v>
+
+00:14:31.490 --> 00:14:33.120
+<v Mark Rosewater>Remember Swords was on it for a while.</v>
+
+00:14:33.130 --> 00:14:40.600
+<v Aaron Forsythe>Yeah, Swords to Plowshares, right? Some of that stuff was cool. It was cool to put Swords to Plowshares in packs, which you see we actually pulled off in Stricks Haven.</v>
+
+00:14:42.780 --> 00:14:43.790
+<v Aaron Forsythe>But then once</v>
+
+00:14:45.340 --> 00:14:48.310
+<v Aaron Forsythe>you know the the the real work came when</v>
+
+00:14:49.540 --> 00:14:57.220
+<v Aaron Forsythe>I and Randy Bueller and Brian and others decided, you know, that if we could pull this off to actually have the list be standard legal,</v>
+
+00:14:57.870 --> 00:14:59.290
+<v Aaron Forsythe>the the time shifted. She</v>
+
+00:15:01.470 --> 00:15:17.660
+<v Aaron Forsythe>exactly how far could be pushed at what powerful cards could we could we put in there? So it kind of got revamped a little bit. Had to pick things that were played into the set themes, the mechanics that were already in there. So the cards felt kind of natural in a little bit of environment, but then still</v>
+
+00:15:20.230 --> 00:15:21.980
+<v Aaron Forsythe>have some weirdos for sure.</v>
+
+00:15:24.170 --> 00:15:28.980
+<v Aaron Forsythe>It's like it's weird how much of it relies on color pie breaks making you feel like old Magic cards.</v>
+
+00:15:30.040 --> 00:15:38.660
+<v Aaron Forsythe>I just cause I guess that makes them what makes them feel so distinct. Like a card like Ghost Ship, which is a blue regenerator, or or Prodigal Sorcerer, which is a blue</v>
+
+00:15:39.920 --> 00:16:02.510
+<v Aaron Forsythe>creature from Alpha that can tap to the old damaged anything. But those are just not cards. We would make it all so that made them feel very distinct from all the rest of the cards in the set. I don't, I don't know how you feel about that. In retrospect, I think we would not be. We would be less willing to pull that off now the way we're managing the color. But that was a large part of the charm for.</v>
+
+00:16:02.520 --> 00:16:08.910
+<v Mark Rosewater>Me, I think modern Horizons is kind of how do we do time spiral now? That's what modern Horizons kind of is, right? So</v>
+
+00:16:10.080 --> 00:16:14.120
+<v Mark Rosewater>we have a lot of nostalgia without necessarily having to break the color pie or right now, so.</v>
+
+00:16:14.260 --> 00:16:15.990
+<v Aaron Forsythe>Yeah, we don't. There's been</v>
+
+00:16:16.750 --> 00:16:19.160
+<v Aaron Forsythe>I mean, having worked on modern horizons to</v>
+
+00:16:19.970 --> 00:16:27.300
+<v Aaron Forsythe>right that they set got reviewed for color by violations just like any other set we make did. But yeah, the the time shifted sheet</v>
+
+00:16:28.060 --> 00:16:53.270
+<v Aaron Forsythe>was kind of like cards that we wouldn't that feel old because we wouldn't make them now for whatever reason, whether they were weird creature types or weird rules text or off color things that didn't make that wouldn't make sense nowadays. So you end up with a lot of stuff like Uncle Istvan, which is weird for a lot of reasons, or evil eye of Orms by gore or even stuff like Uthden troll. You know, Red, Red doesn't get regenerators or didn't at that time.</v>
+
+00:16:54.710 --> 00:16:56.750
+<v Aaron Forsythe>So yeah, it was just like a list of all of</v>
+
+00:16:57.570 --> 00:17:26.440
+<v Aaron Forsythe>everyone's favorite weird stuff. I put some my own pet cards, like I love the card fiery justice from Ice Age. That was my favorite card. So that went on there by wife loved goblin snowman from Ice Age just for the ark. It was ridiculous. So that got on there. You know, Mike Turian, who I've known and played magic with for years before either of us worked at Wizards. His one of his favorite cards was spitting slugs. So it was just like an opportunity to kind of, you know, without giving people true vanity cards, but just like give a nod to a bunch of</v>
+
+00:17:27.100 --> 00:17:33.920
+<v Aaron Forsythe>individual cards that had meaning for us personally. And that just kind of showed off the true breath and weirdness of what old Magic was.</v>
+
+00:17:35.480 --> 00:17:47.950
+<v Aaron Forsythe>So the coolest thing for me was that we kept it secret all the way through the pre release. Some of you remember that. But like we, we had kind of begged with marketing. Let's just try to keep this one under our hats. And we mostly did. I think some some of some information about it got out early.</v>
+
+00:17:48.020 --> 00:17:57.630
+<v Mark Rosewater>I, I talked about this in my podcast on the time it did get out by the really invested people because we slipped in a few really small ways, but most, most artists didn't.</v>
+
+00:17:57.640 --> 00:18:05.290
+<v Aaron Forsythe>Know the experience that thing without even knowing it was there at the pre release which is there was a rare treat. You know, we rarely get to</v>
+
+00:18:05.360 --> 00:18:09.050
+<v Aaron Forsythe>to have surprises that big at our events, but that was awesome.</v>
+
+00:18:10.800 --> 00:18:17.720
+<v Mark Rosewater>They are So what what, what else? Memories of making Time Spiral? What are your What are your memories? What jumps to mind when you think of Time Spiral?</v>
+
+00:18:19.670 --> 00:18:20.160
+<v Aaron Forsythe>Um,</v>
+
+00:18:21.240 --> 00:18:29.650
+<v Aaron Forsythe>just all the, the mash up cards there's and, and you know, some of them are very cringey in retrospect, like Storm Cloud Gin,</v>
+
+00:18:31.070 --> 00:18:34.380
+<v Aaron Forsythe>which is a three three flyer that has like RR:.</v>
+
+00:18:34.570 --> 00:18:35.520
+<v Mark Rosewater>+2 plus oh I think.</v>
+
+00:18:35.530 --> 00:18:44.850
+<v Aaron Forsythe>It's plus 2 + O deals one damage to you in that line of text was lifted from electric eel, which was a forgettable common from the dark.</v>
+
+00:18:45.750 --> 00:19:15.200
+<v Aaron Forsythe>Uh, you know, that's so bad that most people don't even know it exists in a certainly never gets played anywhere. But it's just one of the things like that's a weird thing. It's a blue creature that has a red activation and it deals with damage to me because it's supposed to be an electric eel. So we put it on this gin, which is also it has the clap like the cloud, the cloud dragon or cloud gin high flying mechanic. Electric eel didn't make a ton of sense on a gin. Like, there wasn't a lot of,</v>
+
+00:19:16.500 --> 00:19:31.270
+<v Aaron Forsythe>like, cohesion to, to this approach. It was just like, what lines of text are old and wacky? Yeah. And then we'll make creative figure out what the hell to call this thing. They did a good job. They made a gin that has, like, lightning in the background to kind of give the electric eel nod. And the flavor text actually says</v>
+
+00:19:32.070 --> 00:19:36.040
+<v Aaron Forsythe>as fickle as lightning, as slippery as an eel. But man, we did not make their jobs easy.</v>
+
+00:19:36.110 --> 00:19:36.720
+<v Mark Rosewater>By.</v>
+
+00:19:37.230 --> 00:19:43.020
+<v Aaron Forsythe>Picking this kind of nonsense and smashing it together. And like there's stuff like Cloudchaser Kestrel,</v>
+
+00:19:44.450 --> 00:19:52.300
+<v Aaron Forsythe>which is a three mana Tutu flyer that destroys an enchantment when it comes into play, which was a nod to Cloudchaser Eagle, which was a, you know, carved from.</v>
+
+00:19:53.330 --> 00:20:02.310
+<v Aaron Forsythe>I think Tempest was when that came out that people who played limited back then remembered pretty well. But it also had W:. Any permanent becomes white until end of turn.</v>
+
+00:20:03.520 --> 00:20:04.480
+<v Aaron Forsythe>Which was a</v>
+
+00:20:05.220 --> 00:20:10.420
+<v Aaron Forsythe>call back to Aurora Griffin from plane chase. But that text didn't do anything, like it was just</v>
+
+00:20:11.120 --> 00:20:17.980
+<v Aaron Forsythe>extra nonsense for no reason, just to make the car weird. And I think that's where the set lost a lot of people</v>
+
+00:20:19.700 --> 00:20:27.370
+<v Aaron Forsythe>because we made you read and try to process all this stuff that was just there to kind of be funny or weird without a lot of upside as far as gameplay goes.</v>
+
+00:20:28.950 --> 00:20:47.570
+<v Aaron Forsythe>And that's just not a thing we do today. And we learned some lessons here that like, I don't want, I shouldn't be trying to make cards that are fun to read on the Internet. And that's like the maximum value you'll ever extract from it. It should be fun to play, fun to own, have uses elsewhere. But Time Spiral has a few too many. Like you read it.</v>
+
+00:20:48.240 --> 00:20:50.790
+<v Aaron Forsythe>That's why we made it so it would be funny to read</v>
+
+00:20:51.580 --> 00:20:59.630
+<v Aaron Forsythe>like the double cyclopean mummy that has the cyclopean tomb ability. Like that card was not good. It didn't play well.</v>
+
+00:21:01.170 --> 00:21:06.680
+<v Aaron Forsythe>It was just ridiculous for ridiculous's sake. So like I said, indulgent is a good word to describe</v>
+
+00:21:07.450 --> 00:21:07.950
+<v Aaron Forsythe>the set.</v>
+
+00:21:09.240 --> 00:21:19.350
+<v Aaron Forsythe>There's some stuff that turned out pretty well. I liked all of us. The new salads or the new, you know, that we made that kind of a throwback to when I started playing, which was Fallen Empires.</v>
+
+00:21:20.830 --> 00:21:25.890
+<v Aaron Forsythe>We had a bunch of new slivers. I think those went over well and some of those cards are still really popular even today.</v>
+
+00:21:27.310 --> 00:21:27.800
+<v Aaron Forsythe>Um,</v>
+
+00:21:30.140 --> 00:21:48.870
+<v Aaron Forsythe>and then there was some really clever stuff like the, the suspend cycle that you can't cast, you know, I think that was one of the ones you, you pushed for it pretty hard. Like what is the only way to play the card was to suspend it. And you know, those end up being working out as really powerful when you get to modern or whatever you can cascade into them like living End.</v>
+
+00:21:50.260 --> 00:21:55.910
+<v Aaron Forsythe>And these cards are all all like represent old Magic cards as well. Living End is living death and Hypergenesis was Eureka.</v>
+
+00:21:57.810 --> 00:21:59.610
+<v Mark Rosewater>Ancestral visions with international recall.</v>
+
+00:21:59.620 --> 00:22:03.220
+<v Aaron Forsythe>Was it special recall? It's just fun. It was just fun to go and and find all those ways.</v>
+
+00:22:03.230 --> 00:22:04.980
+<v Mark Rosewater>To do that, why was balanced and red was?</v>
+
+00:22:06.600 --> 00:22:08.970
+<v Aaron Forsythe>Wheel of Fortune, Yeah. And then there's a Lotus.</v>
+
+00:22:10.500 --> 00:22:18.050
+<v Mark Rosewater>So do you remember that suspend early on you you couldn't, you had suspend mentioned, got suspended, you didn't have a choice.</v>
+
+00:22:18.790 --> 00:22:20.630
+<v Aaron Forsythe>Ohh, there was no there was no way to do it there.</v>
+
+00:22:20.640 --> 00:22:37.860
+<v Mark Rosewater>Right, the earliest version, suspend just this is how you cast it. And then we decided that it made more sense that you could opt into it, right? Just made it seem like a better mechanic, like you could choose to do it because late game the problem was if you drew him late game, they kind of just sucked. But like when you have the mana you can just cast them.</v>
+
+00:22:38.240 --> 00:22:40.900
+<v Aaron Forsythe>When you topdeck your summer on</v>
+
+00:22:41.910 --> 00:22:50.600
+<v Aaron Forsythe>in, in the mid game or late game when you're losing and it's like, well, if in four turns I'll have this flyer that is, you start questioning why you put the card in your deck in the first place.</v>
+
+00:22:51.510 --> 00:22:54.290
+<v Aaron Forsythe>Definitely didn't and I didn't want that to be so, yeah.</v>
+
+00:22:54.300 --> 00:22:58.520
+<v Mark Rosewater>I think that cycle was like we thought it would be cool to do a little bit of that, but not too much.</v>
+
+00:22:58.610 --> 00:23:00.280
+<v Aaron Forsythe>And it was cool. It was cool.</v>
+
+00:23:02.090 --> 00:23:08.310
+<v Aaron Forsythe>There's definitely a lot of playing around with, you know, we, we certainly the, the reserve list was a real thing that we acknowledge</v>
+
+00:23:08.960 --> 00:23:19.750
+<v Aaron Forsythe>back then. And so this was an opportunity to kind of do homages to a lot of the cards we just weren't going to reprint. Otherwise, like you said, ancestral recall, Wheel of Fortune. There's like a morph cycle that have</v>
+
+00:23:21.650 --> 00:23:34.440
+<v Aaron Forsythe>a deranged hermit and Ali from Cairo. And then there's a sliver cycle that had stuff like like 1000 gin as a sliver. So like, these were all cards that, you know, we're, we're not gonna print the original versions of again, but we could make these really.</v>
+
+00:23:34.450 --> 00:23:37.500
+<v Mark Rosewater>Cool. Yeah, the magic cycle came from that too.</v>
+
+00:23:38.690 --> 00:23:43.050
+<v Aaron Forsythe>Yeah, so the maggot cycle at I don't know if you've actually ever told the whole story of these.</v>
+
+00:23:43.160 --> 00:23:43.950
+<v Mark Rosewater>OK, go ahead.</v>
+
+00:23:44.020 --> 00:23:53.290
+<v Aaron Forsythe>There like we we wanted some kind of splashy cycle. We knew the set was missing like one one last kind of high profile cycle and we the stuff we tried,</v>
+
+00:23:54.190 --> 00:23:59.330
+<v Aaron Forsythe>which now that we've gone on at least a decade, I'm pretty sure we're not gonna actually ever do it. We're the stuff like</v>
+
+00:24:00.230 --> 00:24:09.540
+<v Aaron Forsythe>you can add 46 mana artifacts from any point in Magic history. The gatekeepers, right? The gatekeepers. I don't know if you've actually ever.</v>
+
+00:24:10.110 --> 00:24:15.170
+<v Mark Rosewater>I just wrote an article where I finally revealed them to the audience. I don't know whether they'll hear this before the article.</v>
+
+00:24:16.370 --> 00:24:22.780
+<v Aaron Forsythe>But it was like we wanted cards that altered the deck. If these cards were in your deck, it altered the deck building rules,</v>
+
+00:24:24.240 --> 00:24:33.330
+<v Aaron Forsythe>typically around Standard, to let you use other cards that were not otherwise standard legal and be able to put them into your Standard deck. Right? So you may add</v>
+
+00:24:34.120 --> 00:24:41.900
+<v Aaron Forsythe>up to 4 Wizards from any point in Magic history, Tear Decker up to 46 mana artifacts, or up to four. I don't even remember what else.</v>
+
+00:24:41.910 --> 00:24:43.350
+<v Mark Rosewater>Two threes of one of them.</v>
+
+00:24:43.580 --> 00:24:44.850
+<v Aaron Forsythe>Right, two things.</v>
+
+00:24:46.390 --> 00:24:48.410
+<v Aaron Forsythe>Any 23 creatures you want, you put them into.</v>
+
+00:24:48.420 --> 00:24:52.570
+<v Mark Rosewater>Your that I went through and I found things that weren't broken, like I had to find like something that I could do and.</v>
+
+00:24:52.580 --> 00:25:00.420
+<v Aaron Forsythe>Right, right. So there couldn't be an obvious best answer that was already that was too powerful for standard, but just things that let you think we had Knights as one of them maybe as.</v>
+
+00:25:00.430 --> 00:25:01.680
+<v Mark Rosewater>Well, maybe, yeah.</v>
+
+00:25:01.730 --> 00:25:02.350
+<v Aaron Forsythe>Maybe.</v>
+
+00:25:04.780 --> 00:25:09.090
+<v Mark Rosewater>Yeah, there's a cycle of six. There was one of each color and artifact was was the combination.</v>
+
+00:25:09.100 --> 00:25:18.070
+<v Aaron Forsythe>Of like outside of Standard, this was kind of how people got to play anyway, so they didn't really pull much weight there. And the rules implications and the deck</v>
+
+00:25:18.740 --> 00:25:32.270
+<v Aaron Forsythe>deck, the deck check implications for judges and the Magic Online implications of them having to code all this stuff. They would. I think there's a lot of please don't do this from a lot of different parts of the company.</v>
+
+00:25:32.320 --> 00:25:35.700
+<v Mark Rosewater>Yeah, I tried, but it was clearly it wasn't going to happen, so.</v>
+
+00:25:37.060 --> 00:25:47.430
+<v Aaron Forsythe>Yeah, so I came up with a major cycle of like, what if there were creatures that represented old artifacts, but they were colored and we tried to map them to the colors and give them bodies that</v>
+
+00:25:48.580 --> 00:25:50.920
+<v Aaron Forsythe>matched what the casting costs of the artifacts would be.</v>
+
+00:25:52.620 --> 00:26:03.070
+<v Aaron Forsythe>So it was like major. So the disc and the like, which was never neural disc and scroll, scroll, scroll, right. Candelabra, which is another card we otherwise couldn't reprint. Same with cursed scroll</v>
+
+00:26:03.920 --> 00:26:12.890
+<v Aaron Forsythe>space of the Candelabra of Tanos, the green one, the black one was Mirror Universe, Majors of the Mirror and the</v>
+
+00:26:13.130 --> 00:26:17.180
+<v Aaron Forsythe>which one they're missing. The blue one is Memory Jar Remarry.</v>
+
+00:26:18.060 --> 00:26:24.270
+<v Aaron Forsythe>So yeah, again like playing along, playing, playing around with reserve list cards, trying to make cool throwbacks obvious to them.</v>
+
+00:26:26.450 --> 00:26:29.120
+<v Aaron Forsythe>And they turned out well. They actually spawned 2 more cycles that.</v>
+
+00:26:29.830 --> 00:26:32.660
+<v Mark Rosewater>In, well, two more cycles in the block, they fired more cycles.</v>
+
+00:26:32.670 --> 00:26:38.480
+<v Aaron Forsythe>Later right, then right, and then even more right. Majors of the Moon is probably the most famous one of these. That was the</v>
+
+00:26:39.880 --> 00:26:46.120
+<v Aaron Forsythe>enchantment one from from future sight. Future Sight did enchantments, Planar Chaos did lands, which I</v>
+
+00:26:47.110 --> 00:26:55.350
+<v Aaron Forsythe>didn't really love because lands don't naturally have a a mana cost that you get to mirror. Yeah, so they all just had kind of arbitrary bizarro mana costs,</v>
+
+00:26:56.710 --> 00:27:01.320
+<v Aaron Forsythe>but the the the Future Sight ones and the times bar ones were both both quite cool.</v>
+
+00:27:01.630 --> 00:27:01.970
+<v Mark Rosewater>Yeah.</v>
+
+00:27:04.770 --> 00:27:05.500
+<v Aaron Forsythe>Um,</v>
+
+00:27:07.080 --> 00:27:08.290
+<v Aaron Forsythe>so what's the?</v>
+
+00:27:08.420 --> 00:27:14.820
+<v Mark Rosewater>OK. Can you, can you think of a card that you that didn't make it, that you thought was a that entertain you, but it didn't end up making into the set?</v>
+
+00:27:16.260 --> 00:27:18.010
+<v Mark Rosewater>I'll I'll start so you can think for a little.</v>
+
+00:27:18.020 --> 00:27:19.130
+<v Aaron Forsythe>Bit yeah, I I have.</v>
+
+00:27:19.140 --> 00:27:21.130
+<v Mark Rosewater>One. Ohh, you have one. OK, go ahead, Go ahead.</v>
+
+00:27:21.600 --> 00:27:24.130
+<v Aaron Forsythe>But it's father of ruins</v>
+
+00:27:25.760 --> 00:27:30.430
+<v Aaron Forsythe>and it was it was a one man and 11 white that had tap</v>
+
+00:27:31.750 --> 00:27:32.540
+<v Aaron Forsythe>Flickr</v>
+
+00:27:33.300 --> 00:27:38.190
+<v Aaron Forsythe>One of your own creatures didn't give her protection, but it exiled and returned to the battlefield.</v>
+
+00:27:38.630 --> 00:27:39.410
+<v Mark Rosewater>Like that?</v>
+
+00:27:39.720 --> 00:27:41.930
+<v Aaron Forsythe>It's it's absurd. I mean,</v>
+
+00:27:43.280 --> 00:27:47.270
+<v Aaron Forsythe>we have avalanche riders on the on the time shifted sheet. So the fact that you just</v>
+
+00:27:48.270 --> 00:28:08.730
+<v Aaron Forsythe>twice in one turn Avalanche riders your opponent and then every turn thereafter without ever paying Echo again, just keep flickering. It was was absolutely ridiculous. And that's that's that was like the first deck anyone built with the card. So I don't think we ever even got around to building a second deck. It's one of those cards like there's a lot of cards where if you couldn't execute it on it at these exact numbers,</v>
+
+00:28:09.470 --> 00:28:12.160
+<v Aaron Forsythe>then there was just no point even trying to make it</v>
+
+00:28:12.940 --> 00:28:20.240
+<v Aaron Forsythe>great. Like Earth's factory makes it 2 two assembly worker for seven tap and if we had to change that off of seven which was the.</v>
+
+00:28:20.900 --> 00:28:21.870
+<v Mark Rosewater>Right there is a Tron.</v>
+
+00:28:21.960 --> 00:28:40.630
+<v Aaron Forsythe>The ears Atron manage mana number or two two, because that's what an assembly worker that that that Mishra's factory represents would be that like the whole joke kind of falls apart Development, you know, did not love those cards because there's not much you can do to them. It's either say yes or say no. And if you say no, we need to go figure something else out.</v>
+
+00:28:42.220 --> 00:28:48.710
+<v Mark Rosewater>So my what's, what's yours? My card is a card that Brady vetoed was Pirate Ghost Ship.</v>
+
+00:28:49.690 --> 00:28:50.980
+<v Aaron Forsythe>Ohh I remember ghost pirate.</v>
+
+00:28:50.990 --> 00:28:55.270
+<v Mark Rosewater>Ship Ghost. Ghost Pirate ship, right? Yes, pirates. It was a cross between Ghost Ship and Pirate Ship.</v>
+
+00:28:56.030 --> 00:29:14.000
+<v Aaron Forsythe>Right, because it's funny, both ghost ship and pirate ship are on the time shifted sheet, but there's stuff that is like you can do it there but don't make us do a real version of this. And like they did not want ship as a creature type. They just we didn't have vehicles back then and shipped just was a dumb creature type. Honestly. It's not like it's a living creature.</v>
+
+00:29:15.790 --> 00:29:17.560
+<v Mark Rosewater>People love walls, so go ahead.</v>
+
+00:29:17.750 --> 00:29:20.980
+<v Aaron Forsythe>Please don't make us do ships, OK? We didn't do ghost pirate ship.</v>
+
+00:29:23.330 --> 00:29:27.480
+<v Aaron Forsythe>Yeah. I bet we could do a card like that in in a modern Horizon set though for sure.</v>
+
+00:29:28.920 --> 00:29:33.590
+<v Mark Rosewater>Yeah, it's funny that I think Modern Horizons really the spiritual successor. So</v>
+
+00:29:34.850 --> 00:29:48.050
+<v Mark Rosewater>if I mean a times our masters coming out. So if you want to experience Time Spiral and you weren't around when Time Spiral was around, you have the perfect opportunity. We're almost out of time, but do you wanna real quickly what inspired us to do Time Spiral after? Do you remember?</v>
+
+00:29:49.760 --> 00:29:51.850
+<v Aaron Forsythe>What inspired us to do Times by Remastered?</v>
+
+00:29:51.860 --> 00:29:52.300
+<v Mark Rosewater>Yeah.</v>
+
+00:29:56.090 --> 00:30:05.960
+<v Aaron Forsythe>I don't remember, I I do remember how much time spiral influence the original Modern Horizons. Like that was the whole pitch, right For yeah, the first Modern Horizons was let's try to do another Time Spiral.</v>
+
+00:30:07.300 --> 00:30:08.700
+<v Aaron Forsythe>But no, I don't. I don't remember the.</v>
+
+00:30:08.770 --> 00:30:30.120
+<v Mark Rosewater>The, so I, it was Gavin had the idea that it would be fun. Like one of the weird things about Magic is it's hard to go back and draft old environments just cause like, they're here, you draft them and they're gone and you can refer to them. But you know, he really liked the idea of could we recapture and let people redraft something in tabletop and obviously digital They can.</v>
+
+00:30:30.570 --> 00:30:32.540
+<v Aaron Forsythe>We can reissue things digitally very easily.</v>
+
+00:30:32.550 --> 00:30:37.280
+<v Mark Rosewater>Right. So, so he came with his idea of how can we do that? And like, he kind of</v>
+
+00:30:37.450 --> 00:30:48.970
+<v Mark Rosewater>got so far along that he finally realized he had kind of remade remastered like like from a completely different vantage point. He did all these things and like, ohh, I've just made from after he goes. How would we do a tabletop from afterward right?</v>
+
+00:30:48.980 --> 00:30:51.500
+<v Aaron Forsythe>And Tempest. Tempest remastered on Magic.</v>
+
+00:30:51.510 --> 00:30:52.800
+<v Mark Rosewater>Online, Right, Right.</v>
+
+00:30:53.590 --> 00:30:56.880
+<v Aaron Forsythe>All three sets from that block package up is 1 draft environment.</v>
+
+00:30:56.890 --> 00:31:05.430
+<v Mark Rosewater>And so he had five choices and he went around pitching the five choices of blocks and Time Spiral was so number one that it won. And that's that's how that.</v>
+
+00:31:05.440 --> 00:31:07.370
+<v Aaron Forsythe>Comes if you. You know, if you were</v>
+
+00:31:07.440 --> 00:31:31.990
+<v Aaron Forsythe>vested like Transtar Limited is so fun in it. It's just there's so many different things that can happen. There's so many different cards, way more than you're used to in a typical draft environment about which the sheer number of different cards that you're exposed to just from all the different time shifted sheets that, you know, it was my favorite limited environment for years and years and years. I haven't done it in so long that I can't really</v>
+
+00:31:32.870 --> 00:31:36.100
+<v Aaron Forsythe>hold it up against our more recent stuff. But</v>
+
+00:31:36.750 --> 00:31:55.760
+<v Aaron Forsythe>yeah, I look forward to that a ton. And the fact that there's a new time shifted sheet full of stuff that was not printed in the old border before. No, I just I'm such a sucker for those kind of things. They have all these old, the cards look so cool and ohh, my gosh, look, this draft, I got this card. I know it never would have expected. Now I got to build my whole deck ground. It's it's it's it's super fun.</v>
+
+00:31:56.270 --> 00:32:02.090
+<v Mark Rosewater>Well, anyway, I want to thank you for being here, Aaron. Yeah, it was a lot of fun. Talking time spiral bring back lots of memories.</v>
+
+00:32:02.450 --> 00:32:03.020
+<v Aaron Forsythe>Yeah.</v>
+
+00:32:03.790 --> 00:32:07.020
+<v Mark Rosewater>But I'm now at my desk, so we all know that means</v>
+
+00:32:07.120 --> 00:32:18.130
+<v Mark Rosewater>means it's the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So once again, Aaron, thank you so much. Thank you and everybody. I will see you all next time. Bye bye.</v>

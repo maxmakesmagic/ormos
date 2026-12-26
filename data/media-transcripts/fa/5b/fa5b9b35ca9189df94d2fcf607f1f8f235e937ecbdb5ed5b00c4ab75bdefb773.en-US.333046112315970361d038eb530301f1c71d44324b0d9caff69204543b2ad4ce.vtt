@@ -1,0 +1,421 @@
+WEBVTT
+
+00:00:01.060 --> 00:00:16.400
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work at home edition. So I've been using my home time to talk with lots of cool people working at Wizards. And so today I have Jess Dunks, the Magic Rules Manager. Dun dun dun!</v>
+
+00:00:18.600 --> 00:00:19.440
+<v Jess Dunks>Hey, how's it going?</v>
+
+00:00:20.240 --> 00:00:34.470
+<v Mark Rosewater>So, OK, so part of what I one of things I've been trying to do the interviews is let people see. There's a lot of moving pieces to magic and I spent a lot of time talking about a very narrow band of it. But I like people seeing other aspects. And so</v>
+
+00:00:35.880 --> 00:01:05.230
+<v Mark Rosewater>I think on paper, people somehow think that like the head designer and the rules manager are like adversaries. I mean, I've, I've, I've made jokes about that in the past, like when, when Tabak was the rules manager stuff. But really, look, we, we worked together. We, we have the same end goals, which is let's make magic awesome. And so I just want to sort of talk about what you do and like what what it entails to make the rules work because that that is quite a heady task, more so than I think the audience has any idea.</v>
+
+00:01:09.660 --> 00:01:13.630
+<v Jess Dunks>Sure. Did you want me to just start talking about it, describe it or?</v>
+
+00:01:14.440 --> 00:01:15.060
+<v Mark Rosewater>Yeah, well,</v>
+
+00:01:16.610 --> 00:01:23.560
+<v Mark Rosewater>about and if you had to describe somebody in a couple minutes, what do you, what do you do? What, what job do you have? What? What exactly is your job?</v>
+
+00:01:24.800 --> 00:01:25.630
+<v Jess Dunks>Yeah, my jobs,</v>
+
+00:01:27.210 --> 00:01:49.360
+<v Jess Dunks>my job lives on the editing team for Magic. I work very heavily with designers and our digital partners and we work together to make make both the words on the cards work and the large comprehensive rules document that we have work. And we also put together rulings that you see on cards in the release notes and on Gatherer when you look at parts.</v>
+
+00:01:51.180 --> 00:02:01.170
+<v Jess Dunks>The majority of my job is to make sure that the large machine that is the Magic rules continues to function properly as we make new cards that do new things and new rules have to be added to them.</v>
+
+00:02:03.230 --> 00:02:04.380
+<v Jess Dunks>OK, so.</v>
+
+00:02:04.670 --> 00:02:33.030
+<v Mark Rosewater>Go ahead. OK, so this this is where you and I come into, you know, where our jobs interact is it is my job and my team's job to do things we've never done before. Because part of the fun of Magic is, hey, this latest set does a new thing and has a new mechanic or whatever. And so I often come to you to figure out like what what am I? Because I have to think that I have to think downstream of me. What am I setting you up for? If we did this, what problems might it cause?</v>
+
+00:02:34.600 --> 00:02:35.290
+<v Jess Dunks>Yeah.</v>
+
+00:02:36.780 --> 00:02:37.640
+<v Jess Dunks>And that's, that's</v>
+
+00:02:38.560 --> 00:02:47.100
+<v Jess Dunks>that conversation kind of continues as and it's also many people and it continues as we make new Sats. They do new things. And</v>
+
+00:02:47.950 --> 00:03:01.100
+<v Jess Dunks>I actually, to be honest, I kind of like it. The newer The thing is, the easier it is to work with. If something is is completely and totally new, it's much easier to decide how does this work. So, so for example, if we say</v>
+
+00:03:03.450 --> 00:03:25.300
+<v Jess Dunks>look at dungeons from Fr, they were completely new thing where we got to kind of define the entire space around how they worked for that set. Whereas with something like reconfigure, it's a new way of doing a thing that already existed. And that that creates more more issues for making sure that all of the old things still work the same way with the new things.</v>
+
+00:03:25.630 --> 00:03:31.370
+<v Mark Rosewater>So what do you, when I come up to you, say I have something new? What are you most afraid I will say?</v>
+
+00:03:34.180 --> 00:03:35.790
+<v Jess Dunks>Ah, that's a good question.</v>
+
+00:03:37.260 --> 00:03:41.160
+<v Jess Dunks>I mean, honestly, when you come to me and say you, you have something new. I'm</v>
+
+00:03:42.910 --> 00:03:44.980
+<v Jess Dunks>I don't know if afraid is the right word.</v>
+
+00:03:46.690 --> 00:03:48.580
+<v Jess Dunks>I, I guess I'm like,</v>
+
+00:03:51.520 --> 00:03:56.770
+<v Jess Dunks>if you're asking me like what's the most difficult, the answer is gonna be stuff that, that</v>
+
+00:03:58.220 --> 00:04:27.610
+<v Jess Dunks>stuff that requires me to just rewrite whole sections of rules. So if you, if you're saying I have something new, what is it? Well, we have this, we, we decided that we want to change how all of equipment work for all, you know, for all the past cards is going to be very hard to do. But hey, we have this new way of doing things. It's going to be much easier to do. So my fear is going to be that you come up with an idea that requires us to change how a lot of paths magic works or kind of work around it.</v>
+
+00:04:28.350 --> 00:04:51.020
+<v Jess Dunks>But like I think a lot of people have this idea that like, I'm, I want to keep everything the same and don't want to do new things. And I actually really enjoy both seeing new ideas come to life and figuring out how the challenge in the puzzle of making them work in the rule. So I don't know if afraid is the right word. I actually enjoy working with you on new stuff.</v>
+
+00:04:51.090 --> 00:04:58.070
+<v Mark Rosewater>Yeah. I mean, one of the things that's really interesting is a lot of what I get from you is not don't do this. It's if you did it</v>
+
+00:04:58.170 --> 00:05:02.150
+<v Mark Rosewater>this way rather than that way, my life would be much easier.</v>
+
+00:05:03.510 --> 00:05:04.350
+<v Jess Dunks>Uh, yeah,</v>
+
+00:05:05.610 --> 00:05:07.970
+<v Jess Dunks>magic is, is is very flexible. It is. And</v>
+
+00:05:08.680 --> 00:05:14.530
+<v Jess Dunks>the magic duel system, it's very intricate. There are a lot of moving parts, but it's actually, it's</v>
+
+00:05:15.570 --> 00:05:17.400
+<v Jess Dunks>honestly, it's, it's fairly</v>
+
+00:05:18.460 --> 00:05:48.780
+<v Jess Dunks>stable. The magic rules. We could just brush it. My my job is to make sure we don't, but you know, as long as we're watching out for the parts that could cause problems as we make new cards, I want to do new and fun, exciting things. So I think there's a lot left to magic, much stuff that Magic hasn't done yet that we can do that's going to be fun, exciting game play. So I don't, I don't want to say, I know that the youth in the past talked about the kind of like, Oh, we can't do that thing. But no, I want to say yes</v>
+
+00:05:48.870 --> 00:05:50.120
+<v Jess Dunks>you can as much as possible.</v>
+
+00:05:50.790 --> 00:06:20.880
+<v Mark Rosewater>Yeah, the interesting thing for our conversations is it really is never yes, you can or no you can't. It usually is. Here's the cost or here like here's what doing it means, here's the issues we have to solve. Like you give me. Like the way I think of it is your resource and you're telling me what problems I'm making for people downstream you, you being one of those people. But you know, when I do the mechanic, what problems am I creating? And a lot of times you'll give me advice like, ohh, here's a way you can get what you want that doesn't</v>
+
+00:06:20.950 --> 00:06:51.530
+<v Mark Rosewater>cause any problems or as many problems. That's a lot of the reason when you and I chat is sort of like, hey, early on I have, I have a lot of flexibility. There's a lot of ways I can do something. And so, OK, which path gets me to where I want to go? What's the cool mechanic? But also, you know, in a way that the system works And right, a lot of sort of our, our relationship I think is of like, I actually have a decent understanding. I mean, not as well as you, but I understand generally how the rules work and most importantly,</v>
+
+00:06:51.640 --> 00:07:22.060
+<v Mark Rosewater>I know the areas that cause problems, like I I know where I try to do something in the past and you or a previous rules manager or like, OHH, we can't do that. In fact, I just did a podcast that people can listen to a week or two ago, right, talked about what I called the non tournament design space, which is what, you know, unseats acorn like for ternal rules to work, we can't do things AB and C, but that's kind of fun. But that's what we make it, you know, in this space and not in turn on turn the cards, right. And for example, one that you brought up</v>
+
+00:07:22.130 --> 00:07:38.230
+<v Mark Rosewater>was how hard something is. And so the example I gave there, we talked for a little bit. So last strike ironically, was created by Mark Gottlieb when he was the rules manager, but he had his designer hat on. And then when he put his rules manager hat on, he goes, Oh yeah, we can't make this.</v>
+
+00:07:39.440 --> 00:07:53.060
+<v Mark Rosewater>So I want to talk a little bit. Does this get in the rules? Why is last strike, which on the seems so easy? It seems so simple, like everybody can understand it. Why is it like, why is rewriting the rules so hard? Like what? Talk a little bit? Why that would be so hard to put into the rules?</v>
+
+00:07:53.790 --> 00:07:58.080
+<v Jess Dunks>Sure. So last week is a fantastic example of something that</v>
+
+00:07:59.050 --> 00:08:28.700
+<v Jess Dunks>players can look at immediately, understand how it works and they they get it. But when you try to build it into the machinery of magic and could cause issues. When we look at first strike and how first strike is built into the magic rules and double strike alongside it, the rules players tend to think of it in terms of, OK, well, here's my first strike combat damage set. Here's my regular combat damage step. And then obviously following that, there's my last strike combat damage them.</v>
+
+00:08:28.960 --> 00:08:53.030
+<v Jess Dunks>That's that's very straightforward. But the rules don't actually look at it that way. The rules say if there's a creature with first strike, then we have an additional combat damage step. And then it's it the way it defines which creatures get to deal damage in each of those combat damage steps isn't creatures with first strike would here, creatures with double strike do it here. It has a long kind of flow chart of,</v>
+
+00:08:53.730 --> 00:09:23.720
+<v Jess Dunks>OK, well, for each of the first strike deal damage at this point, and then as we get into the next combat damage step, creatures that had first strike in the last combat damage step and creatures with double strike now. And it's a long list of which creatures get to do this. If we add another combat damage stuff and add last strike after that, that basically blows that entire model up and we have to rebuild it from scratch because it wasn't frankly designed with the flexibility of adding more kinds of strikes when it was initially.</v>
+
+00:09:24.440 --> 00:09:50.270
+<v Jess Dunks>And the combat rules are way more complex than than you would think, just the most players would think, frankly of trying. So just trying to play through magic, which is why something like that works so well in a silver board set and unset, but doesn't work particularly well in Internet plays because we have to be able to account for every single corner case. And there are some corner cases that that just wouldn't wouldn't work with.</v>
+
+00:09:51.510 --> 00:10:01.260
+<v Mark Rosewater>I have a metaphor that I, this is a metaphor people I've, I've used in the past that's been very let's say I wanna, I, I have a house and I want to do some remodeling.</v>
+
+00:10:02.270 --> 00:10:32.230
+<v Mark Rosewater>So have I bring in somebody who's, you know, an expert who's going to do the remodeling and I say to them, I want to knock out that wall. He might say, ohh, no problem. Sure, yeah, we can knock out that wall. Or he might say, Oh no, no, that's a bearing wall. If we knock out that wall, the house collapses. So yes, I could do it, but it's a lot more work and could cost you a lot more money because I have to account for the bearing like something's holding up the rest of the house. I can't just knock it down where and</v>
+
+00:10:32.330 --> 00:10:50.190
+<v Mark Rosewater>someone who's an expert like could know like understands where the bearing walls and where they are. And so you're sort of the expert here on the rules. You're like, oh, no, this is a bit you can't just knock this rule out. This would cause infinite problems. Things are are, you know, it's holding things up and that's a lot of sort of what happens when you say what about this?</v>
+
+00:10:50.960 --> 00:10:55.040
+<v Mark Rosewater>You can't just take something out because other things are dependent upon that to work.</v>
+
+00:10:56.500 --> 00:11:15.690
+<v Jess Dunks>Yeah, I think that's a fantastic way of looking at it. I actually really like that metaphor because something like something like combat damage gets into a lot of has a lot of those, those bearing walls you're talking about. But there are other places where you or another designer will come to me and say, hey, can we do this variant thing? And they expect a lot of resistance. And I'm like, yeah, that's easy, let's do it. That's no problem.</v>
+
+00:11:16.540 --> 00:11:23.730
+<v Mark Rosewater>I'm always taken aback by the way, when I have like a really weird idea or something and you're like, yeah, sure. And like ohh wow, I didn't think that easy.</v>
+
+00:11:26.290 --> 00:11:31.800
+<v Jess Dunks>Yeah. And a lot of that comes down to kind of that that</v>
+
+00:11:32.970 --> 00:12:01.300
+<v Jess Dunks>that metaphor you just built about the houses, the houses in the load bearing walls, You know, if we have to take something out and kind of rebuild that structure, that's a lot of work. But if it's just kind of a new thing entirely, if it's in addition to the house instead of instead of taking out one of the rooms and making it look different, that's much easier to set up than than old things. And a lot of the stuff that you come to me with is, is new stuff. You know, sometimes it's not. So there's variations on old stuff, but</v>
+
+00:12:02.710 --> 00:12:28.160
+<v Jess Dunks>you know, we, we wanna make as many cool things as we can. So we, we should try to my philosophy audit as we should try our best to make those things work. And I think it's more conversations like the one you and I had you alluded to earlier where I get to say, well, here's another way we could make that work come in handy because I don't want to be the guy that just says yes or no to things. I want to say that sounds fun. Let's see what we can do with that space.</v>
+
+00:12:28.240 --> 00:12:31.840
+<v Mark Rosewater>Yeah, And usually the interesting thing about the conversations we have</v>
+
+00:12:31.940 --> 00:13:02.280
+<v Mark Rosewater>is it's right. It's it's a tactical, how do we tackle, how do we tackle this problem? And it's like, hey, I want to do something and you're like, OK, well, you know, and a lot of the conversations also are me explaining what it is I want to do. And sometimes you're like, oh, well, there is a way to do that, but not the way you're doing it. Here's a different way to do it. But we we could get your goal, but not your means of doing it. Like, you know, maybe the way you're doing is problematic, but there's a different way we could do it. And that's one of the interesting things to me is like</v>
+
+00:13:02.360 --> 00:13:19.460
+<v Mark Rosewater>a lot of times I'll come talk to you and I go back to my team and then it's like, OK, here, here's the options we have available to us. And a lot of those conversations, a lot of conversations are more about, hey, if we do path A, here's the problems, we do path B, here's the problems. And then try to figure out on our end, you know,</v>
+
+00:13:20.340 --> 00:13:22.040
+<v Mark Rosewater>what we want to explore.</v>
+
+00:13:24.030 --> 00:13:38.120
+<v Mark Rosewater>But like I said, the the the interesting thing to me about like having worked with, you know, I mean, my relationship with the magic rules is different than your relationship, but I've obviously I have a long standing relationship with it because I part of having to make new things. I have to understand what's there</v>
+
+00:13:39.420 --> 00:13:53.250
+<v Mark Rosewater>like, for example, one city here, a little trivia question. What part of the rules like causes me as the designer the most problems that I I swear at the most What is the part of the rules like is the biggest problem from a design standpoint?</v>
+
+00:13:54.390 --> 00:13:59.300
+<v Jess Dunks>Ohh that's a good question. I'm I'm actually not sure but I'd be interested in the answer. What do you think is the most problematic?</v>
+
+00:13:59.430 --> 00:14:00.960
+<v Mark Rosewater>I would say layers.</v>
+
+00:14:02.230 --> 00:14:32.770
+<v Mark Rosewater>Oh sure. Because so so for this, for the audience understands in order for things to happen, there has to be in order for things to happen, right, that the game has to understand in what order things go. So that is called layers meaning, ohh, first this happens, then that happens because in order for the system to work, and I always make the same, the audience kind of think like a computer program, like there has to be exact answers. You can't be fuzzy, like there has to be an exact answer for things. So in order for it to work, players just says, look, this happens and that happens and that happens. So every once in a while</v>
+
+00:14:32.840 --> 00:14:48.560
+<v Mark Rosewater>invent something. I, one of my designers invent something. But the reason it can't work is ohh the the layers are wrong that it it won't happen the way you want it to happen because of the wave layers play out which is a very invisible thing mostly to you know.</v>
+
+00:14:50.430 --> 00:15:21.370
+<v Jess Dunks>So, so if you, if you don't mind my digressing about it a little bit, one of the ways I like to explain layers is a concept is if you think of like clear paper that you use on like a projector to display something on a wall. You have, if you think, well, okay, effects that make things copies are on one of those clear things. We put that on top and that's a layer. And then affects that make things a different color is a different layer and that affects that make things bigger. Power amps is a different layer. We stack those on top of each other. Those are the kind of how those layers of effects</v>
+
+00:15:21.440 --> 00:15:28.640
+<v Jess Dunks>there are viewed by the game and the game rules. We look at down at an object like a permanent on the battlefield</v>
+
+00:15:29.410 --> 00:15:36.970
+<v Jess Dunks>after all of those things have been applied to say, what does it look like right now after all these layers have been applied? And that's kind of how I think of of layers working.</v>
+
+00:15:37.700 --> 00:15:45.800
+<v Mark Rosewater>And so I mean like, let's say for example, I wanted to make a car that said all flying creatures</v>
+
+00:15:46.700 --> 00:15:49.910
+<v Mark Rosewater>are blue. Is that is that I'm trying to think when I'm I'm.</v>
+
+00:15:49.950 --> 00:15:52.330
+<v Jess Dunks>Yeah, yeah. That doesn't that doesn't work the way you wanted to.</v>
+
+00:15:52.780 --> 00:15:55.560
+<v Mark Rosewater>So explain. Explain why all flying creatures are blue Doesn't work.</v>
+
+00:15:56.880 --> 00:15:58.050
+<v Jess Dunks>OK, so</v>
+
+00:16:00.160 --> 00:16:00.600
+<v Jess Dunks>so</v>
+
+00:16:01.780 --> 00:16:08.510
+<v Jess Dunks>all flying creatures are are blue. So all creatures with flying are blue is how and editor with that. Yeah. Is the</v>
+
+00:16:10.050 --> 00:16:39.750
+<v Jess Dunks>the problem is that, as I mentioned, you have those those the the game goes through layers and it it applies everything in one layer before it applies everything in the next layer. And so the layer where we determine what color things are happens before the layer where we decide what abilities something has. So all creatures with flying and blue would work OK for things that are printed with flying on them, that thing would become blue. But if we have something else that says</v>
+
+00:16:40.130 --> 00:16:52.250
+<v Jess Dunks>they think that gives flying to a creature because it's at a later layer, it's in layer 6 as opposed to layer 5 because it's in a later later layer, then the game is looking at</v>
+
+00:16:52.900 --> 00:16:53.970
+<v Jess Dunks>the color layer</v>
+
+00:16:56.540 --> 00:17:07.790
+<v Jess Dunks>and says it needs to determine what should be blue. It doesn't know that that thing's gonna gain flying in the later layer, layer 6. It just sees the things that already have flying printed on.</v>
+
+00:17:08.560 --> 00:17:38.600
+<v Jess Dunks>And that sounds like a very straightforward thing to say. Well, why, why do we need these layers? But I, I, I don't have the time and the podcast to really explain why all of those layers are necessary. But because of the, the, the mechanics that we've built and the way that we've built the game of Magic, the layers actually aren't necessary and they make things work intuitively most of the time. Unfortunately, they preclude some designs from being Magic cards like the one that you just described because the game</v>
+
+00:17:38.670 --> 00:17:43.700
+<v Jess Dunks>because what what has flying and it doesn't see things that are gonna game flying later on from other effects.</v>
+
+00:17:43.710 --> 00:18:08.770
+<v Mark Rosewater>Yeah, so that, so there's here's another, I'm just pointing out some areas to me the audience might enjoy just areas that I know we can't make things because it causes real problems. So another big area that this is connected to is things where has to know what it will be, but it's not now like for example, people always want to like make unwatchable creatures, right? Make creatures that like</v>
+
+00:18:08.900 --> 00:18:16.350
+<v Mark Rosewater>it'll know what's going to happen and prevent it. But like it, it only prevent things that it knows at the time. It can't look ahead to things that doesn't know yet.</v>
+
+00:18:17.040 --> 00:18:46.810
+<v Jess Dunks>Yeah. So this is a a pretty consistent issue that comes up in designs in various ways is that the Magic game rules by and large are really, really good at looking into the past and seeing what has occurred already. But they're really, really bad at looking into the future and seeing what might occur when when another event occurs. And this is largely because we have a very robust system of replacement effects, which are actually the thing I think is most frustrating about about trying to fit together magical stuff.</v>
+
+00:18:46.970 --> 00:19:03.760
+<v Jess Dunks>These replacement effects look at other events and they say what event is about to happen. Ohh, OK, we're gonna do something else instead. So a replacement effect might say if you would gain 2 life instead, draw a card and then the game goes OK, so</v>
+
+00:19:05.180 --> 00:19:23.550
+<v Jess Dunks>you're gonna gain 2 life instead of gaining too life's gonna have you, we're gonna have you draw a card and then that event happens. That means that the event of giving to life never actually occurred from the game's perspective, but that means that putting together affects the care about that as part. So if I were to want have an effect that said</v>
+
+00:19:24.840 --> 00:19:27.780
+<v Jess Dunks>counter target spell that would cause you to gain life,</v>
+
+00:19:28.670 --> 00:19:41.310
+<v Jess Dunks>uh, that's harder to put together because the king can't know for sure if that's actually the event that will happen when this fell resolves. The game only knows what it will attempt to do, but doesn't know like if that's actually going to happen.</v>
+
+00:19:42.990 --> 00:20:12.440
+<v Mark Rosewater>Yeah, the the one of the things that's really interesting is a lot of times the problem isn't the rules can't handle it. The problem is what will happen isn't what the players think will happen. It's not intuitive. And that's usually that's a big deal breaker for me. Meaning when the rules will just won't work where people expect them to work, well, then people will just play them wrong because like we tried really, really hard on on the design end. Like intuition is important. I want people, I want the game. I mean, I'm sure it's important for you as well to make that happen.</v>
+
+00:20:12.580 --> 00:20:42.790
+<v Mark Rosewater>Um, but like one of the things that really one of the biggest problems I have with the rules is it's like, it's not that it doesn't work. It's ohh, that it doesn't do what you think it would do. And then I know the players would play it wrong and they're just going to cause constant confusion because like, if things don't work intuitively, that's a huge problem. And, and, and you and I wrestled with that a lot of, well, here's what would happen. Like, I'll give a good example. I love power toughness switching. I, it's a fun effect. I love it,</v>
+
+00:20:42.880 --> 00:21:01.250
+<v Mark Rosewater>but love of God, it just doesn't do what you like. The reason we really don't do it much anymore. If you notice like we'll do plus, you know, plus n -, n like, like we'll do it in other ways. But we, we're very, very careful when we let you do it and very peculiar situations because it just doesn't work the way you think it'll work in so many situations.</v>
+
+00:21:02.050 --> 00:21:02.710
+<v Jess Dunks>Yeah, that's true.</v>
+
+00:21:04.520 --> 00:21:33.670
+<v Jess Dunks>Power Trip just switching is a fantastic example of things that don't work. But one, one of my favorite things about the conversations that we do have is exactly figuring out exactly how that's going to play out. When you say, here's a new mechanic I want to I want to put together and I get to say, OK, well, that means this weird thing might happen. Is that OK? And and we go, oh, wait, well, maybe not. And then we figure out how we can kind of get around that problem. Because I agree with you, the game being intuitive is a an integral part of it</v>
+
+00:21:33.740 --> 00:21:37.660
+<v Jess Dunks>making fun to play and and we should keep it that way as much as possible.</v>
+
+00:21:37.730 --> 00:22:04.060
+<v Mark Rosewater>Yeah, the The funny thing is if you tell me it doesn't work intuitively have issues, OK, we gotta fix it. I don't want it to work. Not intuitively. The area that the that here's the actual, the biggest concern is between you and I think is when it's a corner case that will never in actual play happen, but like the game system has to resolve it. And I'm like, that's never going to happen. We just have the fun part that's going to happen. You're like, no, no, no, I the game has to know what's going to happen,</v>
+
+00:22:04.610 --> 00:22:05.070
+<v Mark Rosewater>right?</v>
+
+00:22:05.760 --> 00:22:20.800
+<v Mark Rosewater>And that's like, for example, to be honest, there's a lot of on cards or just cards they try to make. And the reason they got stopped had nothing to do with people would get it, they'd understand it, it would work fine. It's just like, but the rules. The rules don't handle 99.9% really well.</v>
+
+00:22:22.050 --> 00:22:51.100
+<v Jess Dunks>Right. Yeah, there were a lot of cases for especially those cards where the truth is it works just fine in the vast majority of circumstances. But the Magic bulls aren't built to have fuzziness. The Magic rules are built like you've mentioned, like your computer system. They they have to get an input and then they have a result. And when something in the middle doesn't quite work right, it's like when you ask a calculator to divide by zero, it just stops functioning properly. So in a lot of those cases, I understand where we're coming from and why people want to</v>
+
+00:22:52.220 --> 00:23:03.930
+<v Jess Dunks>look by designer specifically, want to make something work a certain way and they're OK with it not working in the corner cases. But part of my job is to make sure that those corner cases actually do function properly, or at least have an answer, even if it's not an intuitive 1.</v>
+
+00:23:04.080 --> 00:23:21.430
+<v Mark Rosewater>Yeah. And like one of my things is I don't really the non intuitive corner case that like is a theoretical thing. I, I don't really care if it's magnitude of like, if it doesn't actually come up, if no one's going to happen, it's fine if people want to talk around and discuss the weirdness of it because it doesn't actually impact play.</v>
+
+00:23:22.490 --> 00:23:31.720
+<v Mark Rosewater>And so like, that's one of my pet peeves is like when I get stopped not because of anything practical, but it's just because of like, like the higher system, you know?</v>
+
+00:23:32.210 --> 00:23:32.570
+<v Jess Dunks>Yeah.</v>
+
+00:23:34.600 --> 00:23:48.120
+<v Jess Dunks>I mean, that comes back down to that card you mentioned earlier where you wanna give, you know, all creatures. We make all creatures with flying blue. That's not a card. Anybody has trouble understanding that because we've built to the system in a very specific way. That effect just doesn't work.</v>
+
+00:23:48.850 --> 00:24:18.760
+<v Mark Rosewater>And that's that. By the way, it's really hard for the whatever on my blog, I say the rules didn't allow this. They, they get really upset. They're like, like the little should allow anything. I'm like, well, one of the Givens of the rules is we want a, we want consistency, right? We want when something happens one way, it'll happen the same way in a different circumstance because the rules are too big for people to know them all. But the idea is if they can learn the generalities of how things work, then you have a working, not like most people have a working knowledge of the rules</v>
+
+00:24:18.840 --> 00:24:43.710
+<v Mark Rosewater>that ohh, in most cases, I can figure it out. If I understand these principles, I can understand how the game works. And yeah, there's always weird cases. And like one of the, I mean, I, I'm the silver border rule manager. So I, I do what you do on a smaller scale where people ask me weird questions all the time and I have to figure out, OK, how does that work? I get weirder questions probably more at a higher percentage than you do, or you get weird ones too, just because the questions are coming from</v>
+
+00:24:44.560 --> 00:25:07.300
+<v Mark Rosewater>more bizarre places. But I mean, one of the things that I've really learned is it's, I can sort of fill myself in your shoes is when somebody's trying to ask something and like, OK, get what they're going. And I'm like, oh, how, how is that supposed to work? And I want to be consistent, right? I and I like, we want to make sure that whatever we say, it works the same way when you're doing something else. And so it's.</v>
+
+00:25:07.580 --> 00:25:08.050
+<v Jess Dunks>Right.</v>
+
+00:25:08.500 --> 00:25:14.510
+<v Mark Rosewater>It's the way I'm most in your shoes is someone asked me some sort of unquestioned I'm trying to solve and I often will</v>
+
+00:25:14.580 --> 00:25:22.360
+<v Mark Rosewater>talk to you when I'm like, how would the real how would the normal rules handle this? Because you know, I I've, I've been odd given that I'm saying it's OK to have.</v>
+
+00:25:23.950 --> 00:25:51.880
+<v Jess Dunks>You know, yeah, that's that's a that that's actually a really funny thing is when I first got hired, I remember the first time you sent me a question about something related to on cards and I was just like, wait, what is this about? I don't understand my question I'm getting right now. And then I had to realize that what card you were talking about because you you you asked me a question about something related to it on card, but you didn't tell me that it was non card for this text. I don't understand.</v>
+
+00:25:53.300 --> 00:26:10.520
+<v Mark Rosewater>Yeah, I've, I've learned I have to like tell you the card I'm talking about because sometimes I get in the weeds, right, because we're trying to figure something out. I'm trying to solve something and it's about an on card, but I get in the weeds and then you don't know because I also contact you and not on things. So like you don't know that I'm necessarily contacting about on things. I I've learned to be clear right when I when I talk to you.</v>
+
+00:26:10.930 --> 00:26:23.370
+<v Jess Dunks>I mean, it's it's hilarious in retrospect. It's just at that moment I was just like, I don't did we did we pretty correct does this. And then I realized we're talking about this card. I'm like, OK, we can build build a consistent answer off that. Here's how that would work if we did that in this</v>
+
+00:26:23.590 --> 00:26:29.090
+<v Jess Dunks>case, and then we get to an answer and it works great. I would. That story from when I first got hired was funny to me.</v>
+
+00:26:29.790 --> 00:26:37.580
+<v Mark Rosewater>Yeah, it is. I, I remember that on my end that I, you were just very confused. And I'm like, oh, wait, let me explain what's going on</v>
+
+00:26:41.370 --> 00:26:45.800
+<v Mark Rosewater>so I I can, I can see my desk. So I'm not, I'm not too far from work. So</v>
+
+00:26:47.370 --> 00:26:54.750
+<v Mark Rosewater>I, I want to ask you this question before we before we wrap up for today, which is what is the funniest part about being the magic rules manager.</v>
+
+00:26:57.170 --> 00:27:27.060
+<v Jess Dunks>But the first promoting magic rules manager is that I get to interact with the magic rules in a way that that really know the human gets to. When I was a magic just before this, I was very involved in magic rules, making sure that they were enforced and the game were correctly at A at a high level of pro tourism events such as that. But when I got this job as the rules manager, it really give a new perspective on it, where I get to help develop a system that makes this incredibly fun game work properly. And we get to say, what do we want it to do?</v>
+
+00:27:27.330 --> 00:27:41.530
+<v Jess Dunks>But that's that's somebody says, hey, can this work? And the answer is, well, maybe what do we want it to do? Let's build rules that make that work. That's probably the most fun part of my job for me is to say, yes, we could do this weird, crazy thing, let's do it.</v>
+
+00:27:42.200 --> 00:27:50.110
+<v Jess Dunks>And and that's why I think that drives to the philosophy of just like, yeah, let's figure out how we can do it as opposed to just saying, no, we can't do that.</v>
+
+00:27:50.950 --> 00:28:03.110
+<v Mark Rosewater>Yeah, one of my, my favorite thing just having worked on Magic for so long, is there's cards that I like that I'll be told we can't do and then I just wait for the next rules management. They can they can they do this and like, for example,</v>
+
+00:28:04.890 --> 00:28:34.440
+<v Mark Rosewater>the car you take over your opponents turn, Mindslaver, Mindslaver. I first pitched during Tempest. It was supposed to be Volrath. Him ended up becoming, I mean, we changed the card, but actually the rules manager was at the time, but they were like, you know, taking over the opponents turn. It cannot be done. And then, you know, when we were doing mirrored in it with different rules manager. And so I presented again. He's like, wait a minute, I think we could do that. You know, and what I've learned working with rules managers is like different rules,</v>
+
+00:28:34.560 --> 00:28:47.820
+<v Mark Rosewater>they just think slightly differently. And you know, like whenever we predict send a new problem, it's like, OK, it's a problem to solve. How do we solve that? And it's, it's neat working with different managers because each one has been a little bit different in how they think of things, you know? And so</v>
+
+00:28:49.040 --> 00:28:58.550
+<v Mark Rosewater>like I, I, I think it's neat like just interacting with lots of different managers of something that for some person like that's impossible. It can't be done to somebody else says no, right? Maybe we could do that. So.</v>
+
+00:28:59.490 --> 00:29:29.580
+<v Jess Dunks>Yeah, well, some of that comes from, I know we're short on time, but some of that comes from the the the fact that as the game progresses and we get more rules and more mechanics, sometimes the game gets better at doing things. So when we introduce double faced cards, for example, that opened up a whole new way of making cards that do fun things in the game. And then we did, we have other other things where you might ask a question where years ago the answer would be no. And now the answer is actually we've already built the foundation and framework for that with this other mechanic. We just build off of that and do something new and that</v>
+
+00:29:29.650 --> 00:29:32.630
+<v Jess Dunks>I I really enjoy that as well. So I hope we keep doing new.</v>
+
+00:29:32.640 --> 00:29:36.550
+<v Mark Rosewater>Things right? I, I, I promise you, people keep doing new things.</v>
+
+00:29:38.340 --> 00:29:46.190
+<v Mark Rosewater>But so as a final note, I mean, one of the things that's fun, I mean, reason I wanted to have you on is just I have a lot of fun working with you. You know, it is,</v>
+
+00:29:47.260 --> 00:30:11.890
+<v Mark Rosewater>it is I, I know in the past I've made fun of sort of making an adversary relationship just because it's funny to, you know, like the rules manager and the head designer butting heads because it's funny, you know, tape back. And I used to play that up just because it was a fun story, I guess. But really it's, it's, I mean, our, our job and you do a lot of things beyond just like interacting with me. You know, you, in fact, I'm sure of our interaction is a tiny, tiny portion of what you do.</v>
+
+00:30:13.770 --> 00:30:37.750
+<v Mark Rosewater>I just throw I just I forced you to have to like reinvent things. But a lot of your job also is like fine tuning things or we're doing something we've done before, but there's one card that does something slightly different. You know, there's a lot of how do we make this one thing work rather than the whole thing. Like you and I talk systems because usually I'm trying to whole new thing, but a lot, a lot of the rules is here's one card. How does this one card specifically have to work based on the systems and the rules and stuff?</v>
+
+00:30:40.340 --> 00:30:42.430
+<v Jess Dunks>Yeah. I mean, I've enjoyed all of our interactions.</v>
+
+00:30:44.290 --> 00:30:47.440
+<v Jess Dunks>We've done a lot of stuff with making new things. I, I mean,</v>
+
+00:30:48.870 --> 00:30:57.080
+<v Jess Dunks>I haven't worked Wizards that long, so a lot of the stuff that we've worked on you can't talk about yet, but but I'm, I'm very excited for stuff that we worked on together.</v>
+
+00:30:57.120 --> 00:31:17.820
+<v Mark Rosewater>Yeah, the one the one, the little teaser story before we wrap up for today. So when we decided that Infinity was going to have some, like some of it was gonna be Acorn, some black bordered, I made a team to sort of figure out like what what, what's where. And you were one of the people that I was on the team of me, you, Emma and Tayak.</v>
+
+00:31:18.820 --> 00:31:26.200
+<v Mark Rosewater>And Emma was there to talk about like constructed, you know, legacy playing stuff and take back was the editor and you obviously the rules manager. And it's sort of like,</v>
+
+00:31:26.960 --> 00:31:40.690
+<v Mark Rosewater>can the game do this? Can the game do that? And it was a lot of fun. You would surprise me. Like sometimes I was sure the game couldn't do it, like, yeah, no problem, game could do that. And other times I'm sure it's easy to do, like, Oh yeah, that's a problem. So it was very interesting.</v>
+
+00:31:42.010 --> 00:31:45.750
+<v Mark Rosewater>It was a fun game. Internally. I always try to figure out whether you thought you would say whether we could do it or not.</v>
+
+00:31:47.820 --> 00:32:00.350
+<v Jess Dunks>Yeah, I definitely remember surprising you with things there. There were even cards that were so surprising to you that you asked me multiple times. You had asked me and then and then later on you were like, I marked this one down as you said it was OK. Did you really say this is?</v>
+
+00:32:03.300 --> 00:32:20.410
+<v Mark Rosewater>So later this year, you guys, I mean, I think there was some cards that are that are not acorn that will surprise people and vice versa. There'll be some cards that are acorn, like why in the world is acorn? And it's like, well, this is little rule that you know. So</v>
+
+00:32:21.260 --> 00:32:32.070
+<v Mark Rosewater>but anyway, maybe at some point I'll have you on once once that thing is known, you and I could talk about why is this this and why is that? And we can talk through the the nuance of what is and isn't doable.</v>
+
+00:32:32.880 --> 00:32:34.650
+<v Jess Dunks>I would love that. That sounds fantastic.</v>
+
+00:32:35.850 --> 00:32:46.600
+<v Mark Rosewater>But anyway, I can see my desk, so we all know what that means. Means it's the end of my drive to work some set of talking Magic. It's time for me to be making Magic. So I want to thank you just for being with us with a lot of fun.</v>
+
+00:32:47.990 --> 00:32:49.400
+<v Jess Dunks>Thanks for having me, I had a lot of fun.</v>
+
+00:32:49.910 --> 00:32:52.500
+<v Mark Rosewater>And to all you, I will see you next time. Bye bye.</v>

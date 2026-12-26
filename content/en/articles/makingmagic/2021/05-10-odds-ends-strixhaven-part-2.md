@@ -198,13 +198,11 @@ Until then, may you enjoy "going to class" at *Strixhaven*.
 
 ##### #831: Mirrodin with Tyler Bielman
 
-##### #831: Mirrodin with Tyler Bielman
-
 30:07
 
 I sit down with former *Magic* designer Tyler Bielman to talk about the design of original *Mirrodin*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork831_mrdwithtyler_n23sdhse.mp3)
+[Listen and read the transcript](/podcasts/28512e215682f2c9f7fcaf3d8fe799a55397af415daabb0f17f1d974cb076192) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork831_mrdwithtyler_n23sdhse.mp3)
 
   
 
@@ -212,14 +210,12 @@ I sit down with former *Magic* designer Tyler Bielman to talk about the design o
 
 ##### #832: More Codenames
 
-##### #832: More Codenames
-
 32:43
 
 One of the very first podcasts I did was on *Magic* codenames. Well, enough time has gone by that I had 30 more minutes of codenames to talk about. I explain how we named them and share some stories.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork832_morecodenames_Uwe237sd.mp3)
+[Listen and read the transcript](/podcasts/f62d311756dff4cfc2cd9883e391efd5699eeb6e58803d39b610501109f40afc) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork832_morecodenames_Uwe237sd.mp3)
 
-*   [**Episode 830**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork830_mtg2016_Jtw3723d.mp3) 2016
-*   [**Episode 829**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork829_dkawithtom_wey364sd.mp3) *Dark Ascension* with Tom LaPille
-*   [**Episode 828**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork828_whatsmorelikely_wu38dsed.mp3) What's More Likely?
+*   [**Episode 830**](/podcasts/5d29a78d6a1284840e076b76c4dff2d00c6240b76199610a1f452b22adbc2d51) 2016 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork830_mtg2016_Jtw3723d.mp3)
+*   [**Episode 829**](/podcasts/15d0e43e64c401b671ab565239add7c75c54c8dc9cce45fe91d5c9fc39a25dc2) *Dark Ascension* with Tom LaPille · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork829_dkawithtom_wey364sd.mp3)
+*   [**Episode 828**](/podcasts/33903868d5deaf943bb21c2d783b3010c4bab6971bbd0081af87a248aa210c84) What's More Likely? · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork828_whatsmorelikely_wu38dsed.mp3)

@@ -1,0 +1,412 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:11.470
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, I've been doing fun interviews and that doesn't stop. So today I have Doug Beyer.</v>
+
+00:00:11.480 --> 00:00:13.780
+<v Doug Beyer>Hello.</v>
+
+00:00:14.540 --> 00:00:18.400
+<v Mark Rosewater>OK, so Doug, I'll ask you the question I ask everybody. How did you start playing Magic?</v>
+
+00:00:19.310 --> 00:00:25.790
+<v Doug Beyer>I started playing Magic in 1994 with a about the time of Fallen Empires.</v>
+
+00:00:26.890 --> 00:00:28.620
+<v Mark Rosewater>And how did you foresee it? Well, what was?</v>
+
+00:00:29.490 --> 00:00:49.960
+<v Doug Beyer>Some friends of mine introduced me to it. We we got together like around when we were all in college was actually Mark Purvis, who was a friend of mine from from childhood who introduced me to magic. And now we work together on magic in the building. It was of the coast. So that's kind of a crazy, crazy origin story there.</v>
+
+00:00:50.190 --> 00:00:57.050
+<v Mark Rosewater>OK, so you start, how long did you play Magic before? Like before? Like when did you start working for Wizards for when you play Magic?</v>
+
+00:00:57.250 --> 00:01:02.280
+<v Doug Beyer>Yeah, so I joined Wizards in 2000, so it was around the time of invasion coming out in the real world</v>
+
+00:01:02.900 --> 00:01:08.750
+<v Doug Beyer>and and I have been playing since, you know, six years before that or whatever. Not quite the.</v>
+
+00:01:08.760 --> 00:01:09.650
+<v Mark Rosewater>Continuously.</v>
+
+00:01:09.880 --> 00:01:13.210
+<v Doug Beyer>Yeah, continuously. I was basically a fan all the way through that and</v>
+
+00:01:14.250 --> 00:01:27.060
+<v Doug Beyer>my first job at Wizards was working as a web developer. I wrote code and worked on HTML on the website and but kept kind of trying to angle my career toward Magic as much as I could.</v>
+
+00:01:28.690 --> 00:01:32.460
+<v Doug Beyer>I I wrote the first iteration of Gatherer, the card database,</v>
+
+00:01:34.220 --> 00:01:46.630
+<v Doug Beyer>and then when there was an opportunity to write flavor text from outside Rd. to just like pitch in suggestions for flavor text for cards. And so some of my first flavor text was in Odyssey around 2001.</v>
+
+00:01:48.560 --> 00:01:56.050
+<v Doug Beyer>Then when there was an opening in the creative team on on R&amp;D, I applied for that and got it. I was about 2006, around the time of</v>
+
+00:01:56.770 --> 00:02:01.940
+<v Doug Beyer>the very end of Time Spiral Block, Planar Chaos and Future Sight into Lauren.</v>
+
+00:02:01.950 --> 00:02:25.040
+<v Mark Rosewater>Block yeah. So this is the first interaction I mean you and I interaction before this point, but I when I first got mad head designer, they put me in charge of the creative team for I think for two years and I was responsible for hiring two people into the creative team. The first was Matt Cavotta who then left and made a slot which which I didn't. I heard you onto the team so that was my you're one of my 2 hires ever so.</v>
+
+00:02:26.310 --> 00:02:33.650
+<v Doug Beyer>I was very happy to take Matt slot, and then Matt came back to Wizards of the Coast not that long afterwards. Yeah, so he still got to be around.</v>
+
+00:02:33.660 --> 00:02:51.700
+<v Mark Rosewater>Yeah, although he's he's although I guess he just anyway, he's he's been bouncing around in a lot of places in the company. He's been on the show a whole bunch of times. So long time listeners know Matt. OK, so you got on the creative team, you said around Time Spiral. Yeah. So what's the first set that you actively worked on from a creative sense?</v>
+
+00:02:51.910 --> 00:02:55.840
+<v Doug Beyer>So Planar Chaos was just about pencils down by that time</v>
+
+00:02:55.910 --> 00:03:13.110
+<v Doug Beyer>that Cavada was sort of training me as I was, I was coming out of the team and he was just about done with with creative texts for Planar Chaos. So it was Future Sight. That was really my first outing. In fact, like as I remember it, the the first assignment, the first big thing I had to do in the job was like name 50 new keyword mechanics.</v>
+
+00:03:14.320 --> 00:03:22.440
+<v Doug Beyer>It was like, you know, some of my still proud of to this day. Some of them I'm like, I could have probably done something better than fate Seal. I don't know,</v>
+
+00:03:23.840 --> 00:03:38.590
+<v Doug Beyer>but that was one of the first crazy challenges was like, hey, Future Sight is the first going to work on. There's a lot of things to name. There's a lot of cards that are like riffs on other cards or you know, new spins on things we might try someday. That was really fun set.</v>
+
+00:03:38.940 --> 00:03:41.390
+<v Mark Rosewater>Yeah, that's a complicated set for the first set.</v>
+
+00:03:41.460 --> 00:03:44.700
+<v Doug Beyer>Yeah, it's kind of a, you know, right into the deep end.</v>
+
+00:03:44.710 --> 00:03:53.410
+<v Mark Rosewater>There, OK, so you know Future Sight now the the next block is Lorman block, correct? Yeah, that's right. So is that your first time sort of,</v>
+
+00:03:53.730 --> 00:03:56.960
+<v Mark Rosewater>Well, you've worked on Future State, so how was your relation with Lauren Block?</v>
+
+00:03:57.390 --> 00:04:07.510
+<v Doug Beyer>Lauren was the first time that I was doing real world building writing, so I was able to be in early enough that I got to pitch in to the material that went into that world guide. So that was really fun.</v>
+
+00:04:08.210 --> 00:04:08.680
+<v Doug Beyer>Um,</v>
+
+00:04:09.430 --> 00:04:21.940
+<v Doug Beyer>and later on in the, and, and I was on the development team for Lorwyn and got to see sort of the connection between the cards that were being developed, like the gameplay was being developed and also how the flavor was going to match up with that.</v>
+
+00:04:23.030 --> 00:04:32.030
+<v Doug Beyer>And then the last set of that block, Eventide was the first time that I wrote art descriptions for Magic cards. So that was that was my first big outing there.</v>
+
+00:04:32.160 --> 00:04:44.410
+<v Mark Rosewater>Yeah, you had the distinct or not distinction, but something you've been on a lot of design and development teams over the years. I mean more so than the average. I mean, there's some great team people that have been on some obviously, but you've done more so than.</v>
+
+00:04:44.420 --> 00:04:53.290
+<v Doug Beyer>Most, yeah, My, my, my happy place is kind of straddling the gap, like being that bridge between, hey, what is the game plan going to be about? And then what</v>
+
+00:04:53.360 --> 00:05:08.080
+<v Doug Beyer>is the creative and the the art and the world building and the the names and flavor and the characters in the story? I want all those to make sense with each other. And so I've always enjoyed bouncing back and forth across that line between mechanics and flavor.</v>
+
+00:05:08.150 --> 00:05:23.820
+<v Mark Rosewater>So, OK, someone, I'm gonna jump ahead a little bit because this is another interaction you and I had that seems to be a great example of you sort of straddling this line. So we, I had pitched this idea of a land set to R&amp;D</v>
+
+00:05:23.920 --> 00:05:56.080
+<v Mark Rosewater>and it took years to come to fruition because no one really had any faith in it. They finally let me do it. And I put, you were one of the people that I put on the design team, probably because I, we had creatively figure out what, what the world was. My idea of a world based on land does not inherently mean there's any creativeness to it. It's just so we spent like 2 months. What happened was Bill gave me two or three months and if we didn't have something good enough, he was going to make a switch to something else. And so we spent all that time working on land mechanics and trying to figure out</v>
+
+00:05:56.150 --> 00:05:59.350
+<v Mark Rosewater>plan work, and then you came up with a really good idea. So let's talk about.</v>
+
+00:05:59.360 --> 00:06:26.650
+<v Doug Beyer>That yeah, so I mean, like the IT turned out that the focusing the mechanics of Zendikar on lands was great. It's just that that wasn't a good a great pitch. She wasn't a good communication. And it needed like to be married with a with a creative conceit to really sing. And so we got talking about it and we talked like, lands are cool. Like like they're obviously powerful parts of the game, but what is land in this setting?</v>
+
+00:06:26.750 --> 00:06:56.610
+<v Doug Beyer>Well, maybe what if, what if the lands are like the destinations? What if, what if this place is about exploration? And we got on this adventure world idea that was like, it's a world where people are always exploring, heading off 2 destinations. Like lands are the cool thing about this world mechanically. So we have to make it the cool thing in terms of the settings. So we like, we focused on this kind of Indiana Jones sense of like rushing out of the world, discovering these cool destinations. And that Adventure World pitch kind of brought it together for for</v>
+
+00:06:56.760 --> 00:06:58.040
+<v Doug Beyer>the identity of Zendikar.</v>
+
+00:06:58.470 --> 00:07:12.740
+<v Mark Rosewater>Yeah. And then there was fun because on the back end then we started designing things to match. That's one of the things I don't know people really understand is the the give and take. Maybe you could talk I've talked about it from my end for you and talk about the give and take between design and creative.</v>
+
+00:07:12.830 --> 00:07:26.760
+<v Doug Beyer>Yeah, absolutely. I'm sure you've gotten the question many times and so have I, which is like which comes first mechanics or flavor? And it's like it to some degree. There usually is one seed idea that's either creative or, or, or game play,</v>
+
+00:07:26.850 --> 00:07:57.210
+<v Doug Beyer>but there's always back and forth throughout the process where like design has an idea that's sort of like we want to focus on lands that, you know, we noodle on that and the creative side, and then we flush that out more. And then they got bounced back to, to designing cards. And yeah, quests obviously came out of, of the idea of being adventure world. That wasn't part of the land world pitch that came out of that interaction. And so just about every world that we do starts with an idea that's either creative or game play. It almost doesn't matter</v>
+
+00:07:57.280 --> 00:08:08.470
+<v Doug Beyer>which which side it comes from because there's always this interaction, this back and forth where like, OK, we see what you're messing with on that side. We could do this cool thing with this on our side and and back and forth.</v>
+
+00:08:09.710 --> 00:08:11.960
+<v Doug Beyer>I mean, that happens just about every world.</v>
+
+00:08:12.130 --> 00:08:39.900
+<v Mark Rosewater>Yeah, the right, there's a lot of give and take. I don't think the average person really like. I think people think like it's just one thing more so than it evolves over time and then each side kind of influence things. And then there's a great example where I was very, I really, really wanted land to matter. But once you guys came with the Venture world, we then made what I called the the maps traps and chaps, which was quests and traps and the allies and all that came out of the Venture world.</v>
+
+00:08:39.970 --> 00:08:45.110
+<v Mark Rosewater>None of that was lands. All that was came out of Venture world. OK, so,</v>
+
+00:08:46.040 --> 00:09:02.570
+<v Mark Rosewater>so not only so let's talk a little bit about the things you do, right? So we talked, You mentioned that you do names, and not just names of cards, but names of anything, right? Yeah, mechanics talk. Let's talk a little about naming. What is the art of naming things?</v>
+
+00:09:03.970 --> 00:09:33.970
+<v Doug Beyer>Well, my my first job on the creative team was overseeing creative text. That's just what we call names and flavor text. There's always a person for each set that is kind of the, the coordinator or overseer of, of all the submissions. So we have a freelance writers that send in ideas for possible names and pieces of flavor text for every card. And then there's that one person who goes through all those submissions, chooses them, cleans, cleans them up,</v>
+
+00:09:34.070 --> 00:09:53.680
+<v Doug Beyer>creates new ones if there's not one that's really capturing it. And naming is wild. Naming is like a name is a Magic cards unique identifier. So every year we make, you know, end new cards, hundreds or thousands of new cards and that's that many more names that you can't use anymore.</v>
+
+00:09:55.510 --> 00:10:16.560
+<v Doug Beyer>So there's this, it's, it's an interesting challenge. You're always looking to capture like for a keyword or something for a keyword mechanic you're looking to capture what's cool about that setting, what you're trying to get across in terms of the theme of that set, but also leave room for the future. If we want to use that mechanic again, maybe it needs to be generic enough that we could see in a different context.</v>
+
+00:10:18.430 --> 00:10:47.610
+<v Doug Beyer>Yeah. Like back when I wrote Savor the Flavor, right, I did a I haven't done a weekly column as long as you have because nobody has. But for about four years, I wrote a weekly column just about Magic flavor. And tons of those columns were just about names, like all the different things, like, you know, rules of thumb about what? What would make a name not work out for a Magic card? You can't violate what the creature type is. You can't imply a mechanic that it doesn't have that</v>
+
+00:10:47.680 --> 00:11:06.060
+<v Doug Beyer>sounds like it does. You don't wanna mistake the card type confuse the you know, names are a huge part of not just the flavor of a car, but how it's used in gameplay. Will use these tags to play the game with each other. And so, yeah, we think about, think about naming tons.</v>
+
+00:11:06.130 --> 00:11:10.440
+<v Mark Rosewater>OK, so naming is. So next thing you do is what we call card concepting. So talk about that A.</v>
+
+00:11:10.450 --> 00:11:17.520
+<v Doug Beyer>Little bit, yeah. So what we call card concepting is really coming up with the art description or the art brief,</v>
+
+00:11:17.690 --> 00:11:47.630
+<v Doug Beyer>which is a set of instructions that go to a one of our freelance artists and they use those instructions to generate the illustration that becomes the art of the card. And that's a card. Something is a great example of being that bridge between flavor and mechanics. You have to know enough about magic in order to look at a card that has no flavor characteristics yet at all and go like, Oh, I get that this one dub 22 with activated flying. I, I get what how</v>
+
+00:11:47.930 --> 00:12:18.180
+<v Doug Beyer>plays in the game. I see what it's trying to do. I see how it might behave during gameplay. And then, then, then it's an imagination step. You're trying to unify that set of characteristics with something that like represents that thing in, in, in flavor terms. So, and then we take that idea and turn that into a list of instructions. The artists, I mean, many people assume that like the, all the artists play magic that most of them do not. And they never see usually the,</v>
+
+00:12:18.480 --> 00:12:37.920
+<v Doug Beyer>what the card does, what, what its stats are. That is, that is not what their expertise is. They only see that art description. So it's very important that we get everything in there that they need in order to succeed at generating an awesome piece of art. And then we get that art in the, in the building that goes together with the card. And now we've we've, you know, done that unification.</v>
+
+00:12:38.920 --> 00:13:02.830
+<v Mark Rosewater>Yeah, One of the things that we joke about when we make cards sometimes is like, we know they have to get concentrated on the road, right? Nobody on the concept in this, but you know, like sometimes we make very neat cards. They play really well, but they're just, you know, a great example is when destroys one of two things and there's two things have nothing, you know, and like destroy flying creature or enchantment, you know what does that?</v>
+
+00:13:02.840 --> 00:13:08.640
+<v Doug Beyer>Mean we only get one piece of art. So, yeah, I remember there was like, I think it was like way back</v>
+
+00:13:08.710 --> 00:13:38.840
+<v Doug Beyer>the lower one, there was a creature that had like basically island home or island walk and flying. So this is the thing that's sort of like, OK, it can hover through the air and yet it it can swim through like it can hit you in the water place or something. Yeah, there's always challenges like that where it's like, where are the people who have if, if the card is doing what design wants it to do and they're the experts on whether it's fun and doing the right thing or not. We we have the job of making that make some kind of</v>
+
+00:13:38.910 --> 00:13:40.150
+<v Doug Beyer>events in the story of the.</v>
+
+00:13:40.160 --> 00:13:54.170
+<v Mark Rosewater>Game yeah, the other problem child they know is when a card has two states like a double faced card, you actually get a show both states. But other than double faced cards, it's sort of like it's this that turns into that and like, well, I, I can't show you both this and that.</v>
+
+00:13:54.920 --> 00:14:09.010
+<v Doug Beyer>You know when we did doll face cards the situation was always like good news everybody we have double the pieces of art to express the story of this card. Normally we have like 1 frame of animation. Like think of telling a story if all you have</v>
+
+00:14:09.090 --> 00:14:32.930
+<v Doug Beyer>is a single cell of of your animation or whatever, you take 1, you know, moment out of a Pixar movie to explain everything that's going on. It's very hard. And yeah, anything that has like level up or monstrosity or kicker or anything that we're sort of like the the creature has like, oh, kind of like a, an OK version and A and a blown up awesome version. You gotta pick. You gotta. Usually the answer is to show the awesome version.</v>
+
+00:14:33.340 --> 00:14:36.360
+<v Mark Rosewater>OK, so another thing you do is world building, so let's talk about that.</v>
+
+00:14:37.090 --> 00:15:02.030
+<v Doug Beyer>Yeah, so we're building is the step that comes before card consumption, before naming. This is when we are meeting with members of the world building team to do the work that eventually becomes the world guide or the world guide is a reference document that contains. It's kind of like the the like TV shows have story Bibles. This is kind of like the story Bible, but for a, for a magic setting.</v>
+
+00:15:03.930 --> 00:15:04.490
+<v Doug Beyer>So</v>
+
+00:15:05.580 --> 00:15:31.650
+<v Doug Beyer>a lot of my job is leading world building teams where we get together, we brainstorm ideas like return to Ravnica, we're heading back to Ravnica. What do we want to do differently this time? Or sometimes it's a new world and the theme is Camelot meets fairy tales. What, what are we going to do to show that? How do we make that world come alive in the art and names and flavor texts and story of of the game?</v>
+
+00:15:32.670 --> 00:15:46.820
+<v Mark Rosewater>And one of the things people realize is that not only are you building visually, that artists are building visuals, but you guys have to figure out like, who are the people and what's the civilization like? There's a lot of writing that happened about sort of the writing.</v>
+
+00:15:46.830 --> 00:16:02.330
+<v Doug Beyer>That happens, yeah. So like all the detail that we kind of think of the world guidance as the scaffolding, like the the real building, the edifice we're trying to make is the Magic set, but the the world guide is the scaffolding. So it needs and it needs tons of scaffolding.</v>
+
+00:16:02.410 --> 00:16:29.020
+<v Doug Beyer>We need tons of material that can potentially be useful once we make make the actual set. For example, gender has three different tribes of elves. And we wanted to make sure there's there's details about how they're coming is different, how their traditions are different, how they're naming is different. So that if a, you know, one of those comes along in the card set, we want to make sure that like we can provide a piece of flavor text that's relevant to that tribe.</v>
+
+00:16:30.520 --> 00:16:41.690
+<v Doug Beyer>That writing material is there to create texture and variety, to make the little snippet that you see of this world in the card set feel like this huge, rich world.</v>
+
+00:16:42.510 --> 00:17:01.370
+<v Mark Rosewater>OK, Another big thing you guys interact with is story. So as a good example of this, because I know this is your baby, I want to talk about the Ebola saga. As an example of you building something, and this is a very large thing, we talk a little bit about Story in the Black and how that all sort of comes together.</v>
+
+00:17:01.710 --> 00:17:10.040
+<v Doug Beyer>Yeah, so we we just had Nicol Bolas as a villain for a long time in Magic. He had been kind of hanging around and there was a lot of claims that he's very smart and very</v>
+
+00:17:11.270 --> 00:17:27.930
+<v Doug Beyer>Dean and very ambitious to to gain power. But he hadn't really done much in the story. And we wanted to create a a big story that spanned across multiple Magic sets and magic worlds. That really played up how cool he was. So I pitched this plan</v>
+
+00:17:29.430 --> 00:17:43.520
+<v Doug Beyer>and it was kind of in the style of of like the invasion block or or like, you know, the Frisians played out across lots of different sets or the weather like Saga played out across many different sets of worlds.</v>
+
+00:17:45.210 --> 00:18:15.540
+<v Doug Beyer>The goal was play up. Nicholas is a cool villain, play up our heroic characters. We like we had premiered the planeswalker type and we had focused on, you know, decide like, OK, we're going to really, really focus on planes, rocket characters as the kind of stars of the brand. All that's great, but they have to do something. So we built this with this story arc. The idea was from basically Kaladesh. It was sort of set up a little bit before Kaladesh, but Kaladesh is sort of the official kickoff all the way through.</v>
+
+00:18:15.640 --> 00:18:45.010
+<v Doug Beyer>Hey, what if, what if this, this culminated in a, a beloved world that, you know, Magic players know and, and recognize. And we crank up the stakes really, really high and we convert. We, we have all these elements that, that build and build and build and converge all on Ravnica because we have been talking about returning to Ravnica for a third time. What if that's the, that's the site of the climax. There were all the all the good guys and bad guys come together and we have a giant fight</v>
+
+00:18:47.410 --> 00:18:50.120
+<v Doug Beyer>that was that was really, really fun to plan and work on.</v>
+
+00:18:51.570 --> 00:18:52.830
+<v Doug Beyer>One of the things that was</v>
+
+00:18:53.600 --> 00:18:56.500
+<v Doug Beyer>a really fun about it was that it was</v>
+
+00:18:57.630 --> 00:19:04.640
+<v Doug Beyer>ambitious, but everybody who heard the idea was like, cool, let's do ambitious. You know, it was</v>
+
+00:19:06.200 --> 00:19:34.660
+<v Doug Beyer>ambition responds to ambition. Everyone was like, OK, let's let's make an incredible trailer for where the spark. Let's let's make a series of web fiction where we play out all these these plot threads. Let's see, story moments all throughout every like every design lead, every creative lead through all of those sets had kind of this extra responsibility of like, oh, we also have to sort of keep moving the story of the War of the Spark and the Bolas Ark and everyone came through is really, really cool.</v>
+
+00:19:35.750 --> 00:19:42.730
+<v Mark Rosewater>So in writing stories, little bit writing story, how does that like what roles you have having story happened in the card set?</v>
+
+00:19:44.340 --> 00:19:49.350
+<v Doug Beyer>Story and and the card set is is another one of those examples of</v>
+
+00:19:51.080 --> 00:19:56.720
+<v Doug Beyer>creative and and mechanics interacting. So some like we, we know, like</v>
+
+00:19:57.560 --> 00:20:19.230
+<v Doug Beyer>to some degree, we went to a Kaladesh not because it was time to see traders home plan or to kick off the ballpark, but because like it's time to do a really cool artifact based set where you get to feel like an inventor. So we knew that as as like a, you know, that was part of the plan. Actually, in fact, I think the initial pitch there was a.</v>
+
+00:20:19.240 --> 00:20:23.830
+<v Mark Rosewater>Different order before Kaladesh originally and we swapped Kaladesh.</v>
+
+00:20:23.880 --> 00:20:28.190
+<v Doug Beyer>So you could see that that could even have been a more natural way to kick off the nickel Balzac</v>
+
+00:20:28.260 --> 00:20:39.100
+<v Doug Beyer>with almond cap where Nicholas was kind of making his layer, but it switched around. So it's sort of like, OK, cool. That's that's a constraint. That's the right thing for the, you know, the game to be doing.</v>
+
+00:20:40.320 --> 00:21:10.320
+<v Doug Beyer>So how do we make sense that we're going to kick off this story in Kaladesh? So we work with writers, we work with artists, we work with the people working on the the concept push. That's the concept art generation stage for the worldwide. All these creative people are working to figure out what each character is going to do. What are their motivations? Why do they why are they showing up in this plane, this for this set? And how is that moving forward,</v>
+
+00:21:10.400 --> 00:21:19.240
+<v Doug Beyer>the general goal of we want to eventually get to a point where Nicholas tries to make this play for ultimate power and eat everybody's planeswalker's fury?</v>
+
+00:21:20.640 --> 00:21:50.450
+<v Mark Rosewater>Yeah, it's funny. I remember when you first pitched it, I was excited. I I liked that. I loved the grandiose of it. And you it was a three-year plan, but we didn't tell everybody was a three-year plan that we actually set it up. So you thought the first year was going to end and then instead of the, the the Gatewatch winning, they got horribly destroyed. And like, no, no, it's the end of act one. It's not, you know, it's not the end of the story. And the thing I always remember is it ended in a giant war of planeswalkers. And I always said to you, I have no idea I'm going to do that. But it's I guess it's</v>
+
+00:21:50.590 --> 00:21:51.310
+<v Mark Rosewater>that's cool.</v>
+
+00:21:52.380 --> 00:21:55.530
+<v Doug Beyer>Yeah, the, the the pitch was always like, what does</v>
+
+00:21:56.970 --> 00:21:59.570
+<v Doug Beyer>we wanted to focus? Like what was important about</v>
+
+00:22:00.670 --> 00:22:30.340
+<v Doug Beyer>the magic characters? We wanted that to be the the villains focus. So like, what is unique about these characters? They're all planeswalkers. So what if that's exactly what the villain wants? He wants all these planeswalkers. And yeah, I had no idea. Like when we were pitching it, it was much closer to the Kaladesh end of things than the War of the Spark end of things. And the the details of how exactly we're going to execute on this finale were theoretically dozens or hundreds of planeswalkers are all showing up on the same world at once. I was</v>
+
+00:22:31.140 --> 00:22:48.000
+<v Doug Beyer>thrilled with, I mean, Dave Humpherys II credit a lot in in terms of figuring out like, yeah, I think we can just have one planeswalker in every pack have what if what if we just did that and he he found a way to make the game play that actually fun and work out. So that's really cool. It was just kind of like the</v>
+
+00:22:48.940 --> 00:22:58.250
+<v Doug Beyer>the story behind the the concept behind the story drove expanding what we thought a Magic set could do, which I thought was just like a great role for creative.</v>
+
+00:22:58.420 --> 00:23:02.060
+<v Mark Rosewater>Yeah, one of the fun things sometimes is, and this goes both ways, is</v>
+
+00:23:02.680 --> 00:23:30.330
+<v Mark Rosewater>like when I was given War of the Spark, it was sort of like, OK, it's it's this giant war. They're like, OK, let's assume I just said, OK, it's this, let's assume there's lots of planeswalkers, How would you make that happen? And I don't think I ever would put 36 planeswalkers in a sack, but I'm like, OK, I OK, let's assume I have to do that. How do I do that? And then you figure that out. And there's a lot of, there's a lot of fun and in doing that. And you know, I like,</v>
+
+00:23:31.300 --> 00:23:56.690
+<v Mark Rosewater>just like sometimes we give you guys cards and possible cards to concept. It's fun. Sometimes you go, here's the creative concept. How can you make this work, please? And sometimes one of the neat things is we do both what we call top down design, where it's like, you know, Greek mythology instead of something. But sometimes it's, hey, we have a cool idea. We have a cool world. Could could you make the, how do you mechanically? And we have to figure how to do it on our end. So it's kind of neat watching the back and forth.</v>
+
+00:23:57.860 --> 00:24:01.280
+<v Doug Beyer>I remember the I had made like</v>
+
+00:24:02.010 --> 00:24:31.860
+<v Doug Beyer>the the very amateur version of a of a trailer in PowerPoint that that I showed around the building to kind of like, wouldn't it be cool? This was for for war of the spark or what we were code named milk at the time. So it was like the milk trailer and it was just hacked together and the end of it just had like this rapid fire shot of all the the art of all these different planes, Walker characters and this like dramatic music. And, you know, I just like throw it together over a couple of weekends. But you know,</v>
+
+00:24:31.950 --> 00:24:37.350
+<v Doug Beyer>it, it's kind of stirred something in people. Like Bill Rose was like, yeah, I think we should just figure out how to do this</v>
+
+00:24:39.100 --> 00:24:52.650
+<v Doug Beyer>and that, you know, to some degree that's, that's what pitching is. That's what's you, you like get people hooked emotionally on. Like, I don't know how we're gonna do that, but it would be cool if we did. And then the rest of it is, you know, smart people can figure out how to execute.</v>
+
+00:24:53.080 --> 00:25:06.970
+<v Mark Rosewater>OK, Speaking of pitches, I'm going to segue into one last thing that I want to make sure we get to, which is another of your babies. So talk about how Jumpstart came to be because you were really the the creator of Jumpstart.</v>
+
+00:25:07.200 --> 00:25:09.010
+<v Doug Beyer>Yeah, it was. That was a fun project.</v>
+
+00:25:09.080 --> 00:25:29.190
+<v Doug Beyer>So there was a sort of a call from our from our, our VP Bill Rose that was like, hey, if you have a 5 minute pitches on any idea you can think of that could be something for magic, bring your pitch and and give it. So I put together this idea that he's been kind of noodling around my head.</v>
+
+00:25:30.460 --> 00:25:51.920
+<v Doug Beyer>I always felt that like there are a lot of people who would like throwing together a Magic deck and playing on the fly, but who don't have the patience or the the, you know, the knowledge to sit through like a boost draft where there's tons of decisions to make. You have to evaluate all these these cards. So Jumpstart was the idea of what if you're just</v>
+
+00:25:53.640 --> 00:26:06.970
+<v Doug Beyer>the, instead of the unit being a card, the unit is a theme. So the theme could like merfolk or angels or whatever, and you take that theme and you just put them together. And so they, you know, Bill, like the pitch, other people like the pitch.</v>
+
+00:26:07.620 --> 00:26:29.610
+<v Doug Beyer>It went to hackathon, which is kind of like a, you know, a brainstorming, like an intensive brainstorming session where we try out lots of ideas in a short amount of time. And I led a hackathon team for, for Jumpstart. And then it was fun enough that we we put on the schedule and and built it in and turned it into a real product.</v>
+
+00:26:30.020 --> 00:26:37.550
+<v Mark Rosewater>Wouldn't be aware That was the hackathon that Modern Horizons came out of. And so Modern Horizons got done right away and your project,</v>
+
+00:26:37.680 --> 00:26:44.370
+<v Mark Rosewater>because it was more complex. Talk a little bit about the complexity, like what made it so hard? Why? Why was it so hard to do?</v>
+
+00:26:44.450 --> 00:27:03.670
+<v Doug Beyer>Well, there, there it was hard on a couple different axes. 1 was just manufacturing like literally the robots at our, you know, manufacturing vendors are the wrong kind of robots to make Jumpstart. So there there's like new machines in the world now that can make jump start packs. Either aspect is just that it's</v>
+
+00:27:05.210 --> 00:27:35.260
+<v Doug Beyer>making Jumpstart puts way more onus onto us essentially on onto designers to make these little half decks make sense. So they're they're manicure has to be figured out. They're having the right kind of like removal and creatures and enough lands and utility effects. All that we had to figure out so that when you jam any two of these together, it's a fun experience. And so there was just way more like to some degree with a booster pack,</v>
+
+00:27:35.590 --> 00:27:38.160
+<v Doug Beyer>there's absolutely, you know, lots of play tests to make sure that,</v>
+
+00:27:38.870 --> 00:28:03.040
+<v Doug Beyer>you know, any particular draft you can generate a fun experience. But this one was like, we don't know what 2 themes are going to shuffle together and we're going to make 46 different themes or whatever it is, 121 different decklists. And we have to test all these possibilities and make sure that no matter what 2 you pick, you have a deck that you having a fun time for and you don't sort of blame the product if you have bad time.</v>
+
+00:28:03.550 --> 00:28:08.810
+<v Mark Rosewater>And another problem I know that came up was not every theme had enough cards to make the theme work.</v>
+
+00:28:08.960 --> 00:28:20.310
+<v Doug Beyer>Yeah, so there there are some theme ideas that we loved devil the the devilish packet. The packet was them a great example where we love the idea of what if one of Reds</v>
+
+00:28:21.890 --> 00:28:49.540
+<v Doug Beyer>boosters was focused on devils, but there just weren't enough devils or devils that you want to play in the game yet. It seemed like there would be a lot, but they're kind of weren't and or they they felt weird places in the in the mana curve or whatever. So for that kind of thing, we had to create more new cards to kind of fill in the gaps to like a devil themed legend that would really be your awesome rare in that pack or you know, sort of utility mid rangey devil that's not rare or that sort of thing.</v>
+
+00:28:50.790 --> 00:29:01.850
+<v Mark Rosewater>So I'm we're all I'm almost to work here. So is there any other before we wrap up, is there any sort of other creative element we didn't hit upon today? Something else that you do that?</v>
+
+00:29:04.210 --> 00:29:21.420
+<v Doug Beyer>The the other main thing that that is my sort of pride and joy is, is working on far future planning for, for Magic sets in worlds. Like you're involved, Aaron's involved, some other people are involved and we, we call it arc planning. And it's just looking at</v>
+
+00:29:22.710 --> 00:29:46.380
+<v Doug Beyer>the, the plans that we have for way, way in the future beyond like what anybody is currently working on. That's really exciting to me. We're kind of list out what are all the possibilities? Are there worlds we could return to? Are there worlds that we need to do that we could, that we could create new? That's always really exciting because that's the that's the farthest future that that people in the department are looking.</v>
+
+00:29:46.850 --> 00:29:53.590
+<v Mark Rosewater>Yeah, it's one thing I don't think people, I mean I tell them this, but the like for example, we're we have an alphabet code name right now, right. So there</v>
+
+00:29:53.670 --> 00:30:02.950
+<v Mark Rosewater>the code names are A through Z Archery was the codeine for Throne of Eldrine. So to give people a sense, Throne of Eldrine was the start of this. That's A</v>
+
+00:30:04.630 --> 00:30:06.560
+<v Mark Rosewater>I think we know what you is.</v>
+
+00:30:06.670 --> 00:30:10.290
+<v Doug Beyer>Yeah, yeah, you. I think it's the farthest we're sure about.</v>
+
+00:30:10.810 --> 00:30:34.560
+<v Mark Rosewater>So just give people and be aware, you know, we don't, the code names don't have a letter. So these are all premiere sets that don't have, that aren't corsets. And like we have, we have some confidence what we think you might be. So this gives people that the, the, the scope of things that is many, many, many years. That doesn't mean we're working on it yet because a lot of what Doug's talking about is advanced planning.</v>
+
+00:30:35.440 --> 00:30:35.920
+<v Mark Rosewater>But</v>
+
+00:30:36.540 --> 00:31:02.950
+<v Mark Rosewater>so anyway, Doug, it is I'm I've made it to my desk. So it was, it was, I'll enjoy having you on. And I hope, I hope people, one of the reasons I keep getting, I'm trying to get people in the building on my show here is so you can realize all the work that goes into making Magic cards that I think people think like I come up with an idea and we're done. That's it. We made a card, but there's so many, so much that was involved. So it's fun to hear from you and hear all about the creative.</v>
+
+00:31:02.960 --> 00:31:04.810
+<v Doug Beyer>Process Thank you so much for having.</v>
+
+00:31:04.820 --> 00:31:06.590
+<v Mark Rosewater>Me. But guys, I'm at my</v>
+
+00:31:06.670 --> 00:31:14.430
+<v Mark Rosewater>ask, so we all know what that means. That means the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thanks, Doug for coming on.</v>
+
+00:31:15.330 --> 00:31:16.240
+<v Doug Beyer>Thank you.</v>
+
+00:31:16.500 --> 00:31:19.720
+<v Mark Rosewater>And guys, I will see you all next time. Bye bye.</v>

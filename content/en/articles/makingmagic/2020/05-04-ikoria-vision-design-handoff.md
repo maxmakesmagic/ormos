@@ -331,13 +331,11 @@ Until then, may you enjoy digging deep behind the scenes.
 
 ##### #735: Matt Place, Part 1
 
-##### #735: Matt Place, Part 1
-
 30:28
 
 In this podcast, I interview Matt Place, a former pro player and *Magic* R&D member.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork735_mattplacept1_wiUd928K.mp3) 
+[Listen and read the transcript](/podcasts/df71040e19d756554c6b39bee598d8c78bf47094ef2d21edcf38530a5cadbad3) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork735_mattplacept1_wiUd928K.mp3)
 
   
 
@@ -345,14 +343,12 @@ In this podcast, I interview Matt Place, a former pro player and *Magic* R&D mem
 
 ##### #736: Matt Place, Part 2
 
-##### #736: Matt Place, Part 2
-
 29:08
 
 Matt Place had so much to say, we had to do a second podcast.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork736_mattplacept2_jOud28IS.mp3) 
+[Listen and read the transcript](/podcasts/635932495b9fc61c60733197df19345460b5c72d788fc38c3fda75f2445f34e8) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork736_mattplacept2_jOud28IS.mp3)
 
-*   [**Episode 734**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork734_chrismooney_8Uds9uYt.mp3) Chris Mooney
-*   [**Episode 733**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork733_arinieh_Hue827sa.mp3) Ari Nieh
-*   [**Episode 732**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork732_anniesardelis_akU32Hsd.mp3) Annie Sardelis
+*   [**Episode 734**](/podcasts/2a97bfc3901859de7fc70192f9fad586fae29d3fe541763bef91009f12a25b9e) Chris Mooney · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork734_chrismooney_8Uds9uYt.mp3)
+*   [**Episode 733**](/podcasts/7d7860906e4c984bd034e5b8d79aefe53220cf1acc93f0718bea0859847ff062) Ari Nieh · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork733_arinieh_Hue827sa.mp3)
+*   [**Episode 732**](/podcasts/6b13e8789182c77243a0ef5acd3a0dd5d3e22184af9e538ed2d5587ff188b0e9) Annie Sardelis · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork732_anniesardelis_akU32Hsd.mp3)

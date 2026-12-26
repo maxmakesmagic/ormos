@@ -1,0 +1,565 @@
+WEBVTT
+
+00:00:00.850 --> 00:00:18.320
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been sitting down with magic R&amp;D of past and present to talk about sets we made together. So today is a Rd. path. So Matt Place is here to talk about Zendikar. Welcome, Matt.</v>
+
+00:00:18.960 --> 00:00:20.480
+<v Matt Place>Hi Mark, glad to be here.</v>
+
+00:00:20.600 --> 00:00:40.190
+<v Mark Rosewater>OK, so Zendikar is a set that is a wonderful resource. Both of us are very fond of in the car and I've told the stories in the car numerous times. So I'm very interested to hear through through you. Like what is your version of the story of sending? I mean, I'll jump in. Obviously it is it is my podcast. But So what is your earliest memory of Zendikar?</v>
+
+00:00:40.970 --> 00:01:11.910
+<v Matt Place>My earliest memory of Zendikar is you talking about this. I'm gonna say four years, but you could correct me four years before we even started to talk about anything specific to Senator car. You wanted a lens matters set right? And you've been talking about this and. And honestly, regrettably, maybe I I made fun of you right. Like I was like ohh lands matter said finally in Magic: The Gathering lands are going to matter. But when you say it that way, honestly, it doesn't sound like ohh yeah, I can't wait. We could do Dragons, but</v>
+
+00:01:11.980 --> 00:01:13.800
+<v Matt Place>instead we're gonna do lands matter, right?</v>
+
+00:01:14.440 --> 00:01:25.260
+<v Matt Place>But it turns out we, we had a few pit bulls we could talk about, but it turns out the end product was phenomenal, right? I think it got there in a way. There was like, yeah, lands matter is super fun, right? It shores up some of magics inherent</v>
+
+00:01:25.960 --> 00:01:56.000
+<v Matt Place>core design weaknesses, right, and really fun way, and I'd be curious what you think of this. But I think it also what we learned and what we did right in the car impacted all Magic sets going forward. In terms of like how do you make the late game where you might be top decking worthless cards, right lands that you don't need later? How do you make that more meaningful? What do you do right? We in Riceville draws, for example, having cards that you know you have a lot of mana, you can turn it into something, right. We always done that, but did it phenomenal.</v>
+
+00:01:56.160 --> 00:02:19.920
+<v Mark Rosewater>Yes, I mean, one of the things about magic that the audience should understand is when we do something and it succeeds, it shapes everything that comes after it, you know, and especially if it really like Zendikar is one of like Zendikar didn't just kind of succeed, it was a giant huge, yeah, big. So it it definitely affected how things after. There definitely is a post Zendikar Magic world where Zendikar affects things</v>
+
+00:02:20.860 --> 00:02:21.160
+<v Mark Rosewater>OK.</v>
+
+00:02:21.170 --> 00:02:24.870
+<v Matt Place>Yeah. Have you curious? I'd be curious which sets you think give that the most.</v>
+
+00:02:25.980 --> 00:02:26.570
+<v Mark Rosewater>That that.</v>
+
+00:02:26.580 --> 00:02:27.810
+<v Matt Place>Ravnica was a big.</v>
+
+00:02:27.820 --> 00:02:48.540
+<v Mark Rosewater>One Ohh, no ravine does a big one. I I feel like that's a great topic for a different podcast and maybe one day you and I can sit there and talk about what what most impact. That's a good time. It is a very good topic. Not today, not today's topic, but a very good topic. So I'll have you back some point. We could talk about the most influential Magic sets that that seems like a cool topic. OK. So you were on the design team,</v>
+
+00:02:50.310 --> 00:02:52.350
+<v Mark Rosewater>Yeah. And the development and the development team so.</v>
+
+00:02:52.360 --> 00:02:53.440
+<v Matt Place>It was the liaison.</v>
+
+00:02:53.450 --> 00:02:56.900
+<v Mark Rosewater>Right, you, you're the OK. So share with me. OK, so</v>
+
+00:02:57.560 --> 00:03:05.530
+<v Mark Rosewater>we actually be on this team. You you were skeptical that start with, yet we still ask for you to be on this team. So what was your memory of that, of being being asked on the team?</v>
+
+00:03:07.070 --> 00:03:36.420
+<v Matt Place>Well, it's always an honor. So my history, so my I was, I was on magic for almost 7 years, right around 7 years. And so I was brought on and my day one was, hey, Matt built some backs, right? So I was a play tester, essentially, right balanced person. And then over the years I got to lead some final designs, some developments for sets. And then at the end you started asking me on a few sets to be on the design team. And I think each of those times I was the ways on and yeah, and I loved it, right. And it</v>
+
+00:03:36.500 --> 00:03:58.950
+<v Matt Place>and it was, it was so valuable to me as a designer, right, to see the beginning and the end, right? I think that's something that made me a much better designer. It's probably good for a lot of designers. But yeah, like you said, I was skeptical but excited, right? Because I knew we would get to something great. And but we did have some some terms that were not very fun. We had some honestly marked bad ideas.</v>
+
+00:03:59.040 --> 00:03:59.570
+<v Mark Rosewater>That we.</v>
+
+00:03:59.640 --> 00:04:01.350
+<v Matt Place>Put onto paper and play test.</v>
+
+00:04:01.360 --> 00:04:06.390
+<v Mark Rosewater>It so let me let me put a little parameter in here. So we talk about this part of the story. So</v>
+
+00:04:06.550 --> 00:04:26.720
+<v Mark Rosewater>I wanna do lands matter. Not a lot of faith in Rd. but but I I've earned the right to try basically. And so Bill Rose, who's the VP said, I think it was three months. You have three months to prove this works. If I don't think it's working, we're audible and we're changing to something different. We're not going to do this. So you have three months to.</v>
+
+00:04:26.730 --> 00:04:36.840
+<v Matt Place>Prove it. Yeah. The previous three or four years there have been some audibles that were considered bad. Bad news, right? Like when I first got there, the biggest one was Champions of</v>
+
+00:04:36.980 --> 00:04:49.650
+<v Matt Place>about right was essentially I was new and there was like a reading time. So it was it was, I just wanna say it was intense, right? The feeling of like, OK, we're trying something new isn't gonna work. There felt like there was a lot of risk there and for me personally, a lot of worry.</v>
+
+00:04:50.740 --> 00:05:01.710
+<v Mark Rosewater>OK, so that three months basically we just tried everything we could that had to do with land, with land mechanics. So what is your memory of of the of those three months of just? We tried everything, right?</v>
+
+00:05:01.780 --> 00:05:07.650
+<v Matt Place>So my memory is the we didn't start with landfall, right? We basically had something that was</v>
+
+00:05:08.730 --> 00:05:34.660
+<v Matt Place>they have the same goal, but just a much worse, like dead. Like I was saying, which was you're gonna draw lands late. How do we make that matter? Right? I believe you were the one saying that early. Like we want land slate to matter in this format, right, Both for constructive, but especially for limited. It connect limited way better. And so for example, we had a design which was an enchantment that cost 3 W, right, Four mana white discard lands give a creature protection from a color of your choice into one the turn.</v>
+
+00:05:35.450 --> 00:06:05.930
+<v Matt Place>And so how good would this be in limited? Probably quite good. How fun is it to hold your lands knowing you might draw these cards to not be able to cast your 6 minutes go because you make a decision to discard your 5th or 6th land, right? It turns out very unfun, right? But the goal was correct. So I forget exactly how we audibled into just landfall, but I remember we were talking about it as kind of a version of have have your cake and eat it too, right? Like you still get all the value. Why not just do that protection card or for example the more exciting</v>
+
+00:06:06.000 --> 00:06:12.080
+<v Matt Place>once you know make a giant east every time you play a land so get all the value without the cost was way more fun.</v>
+
+00:06:12.230 --> 00:06:18.110
+<v Mark Rosewater>Yeah. So the thing that got us there was we tried a mechanic where a land drop was a cost,</v>
+
+00:06:19.400 --> 00:06:24.750
+<v Mark Rosewater>where instead of playing a land, you could spend your land drop as a cost to do something.</v>
+
+00:06:26.170 --> 00:06:26.650
+<v Matt Place>Right.</v>
+
+00:06:26.660 --> 00:06:48.240
+<v Mark Rosewater>Yes, and so the problem was, I mean it it it concept is great, right? It's like later in the game you have this resource you can't use. So now you could use it, but what happened was earlier in the game you go, ooh, well, instead of playing this land, I'm going to use my land Rob to do something else. And then it just it it caused you problems because you need you really. The land was always what you wanted to do ahead of time.</v>
+
+00:06:48.410 --> 00:06:55.460
+<v Matt Place>Right. Huge problems, especially if you, you know, you could trap yourself. Right now I'm buying by two or three lands. It's just super unfun</v>
+
+00:06:56.020 --> 00:06:56.850
+<v Matt Place>when you have the cheaper.</v>
+
+00:06:56.860 --> 00:06:57.650
+<v Mark Rosewater>Ones right And so?</v>
+
+00:06:57.660 --> 00:06:59.730
+<v Matt Place>Then I guess we went to discard after that is that?</v>
+
+00:06:59.740 --> 00:07:26.170
+<v Mark Rosewater>Right. No, I think this card was before that because what happened was we said, OK, giving up your land drop is painful. So we just flipped it on his head. Well, what if instead of making you choose between playing a land or not playing a land, what have we just rewarded you for playing a land? Like we we said, what have we just the thing to do? We want you to play the land. So let's just rewards you for playing the land because we were punishing you for playing the land like that's not working. And we flipped it on his head.</v>
+
+00:07:26.240 --> 00:07:27.600
+<v Mark Rosewater>That's landfall came from.</v>
+
+00:07:27.790 --> 00:07:34.520
+<v Matt Place>Right. I like how in hindsight it seems so obvious the point. Like I'm like what? Thinking Ohh, my goodness.</v>
+
+00:07:36.120 --> 00:07:40.360
+<v Matt Place>But yeah, it's yeah, it's a wonderful mechanic. I don't know how Yeah</v>
+
+00:07:41.200 --> 00:07:47.750
+<v Matt Place>in a tight end too to kind of the theme that you've been talking about since the beginning since before we started work on the car right which was the</v>
+
+00:07:49.390 --> 00:07:55.400
+<v Matt Place>kind of explorer travel the land right the Indiana Jones by remember some of the early art being.</v>
+
+00:07:55.410 --> 00:08:20.240
+<v Mark Rosewater>Well, the Indiana Jones didn't come yet. So, so the the sort of the timeline, we were first figuring out how to make lands work and Doug Beyer was on the team. He was the creative person. And Doug's job was as we're trying to figure out what we're doing, trying to figure out what this could be creatively. But Doug actually didn't come up with the venture world until around, I think the three like we were working on lands. We were fine. Like we got to the point where Bill had to sign off</v>
+
+00:08:20.310 --> 00:08:40.110
+<v Mark Rosewater>on it and we had landfall at that point and we played with Bill and Bill's landfall goes, OK, we're, we're good. Like Bill, Bill, Bill got it. We, we figured out how to do it. And then it was Doug that said, oh, what do you guys think of Adventure World? And then we liked Adventure World. And then we then we built the rest of the set to match Adventure World.</v>
+
+00:08:41.020 --> 00:08:45.030
+<v Matt Place>Right, with allies. Who are the adventurers? Yeah, you guys were going to do better in later.</v>
+
+00:08:45.070 --> 00:08:51.790
+<v Mark Rosewater>Right. I mean the allies, the traps, the maps. But we called them traps, maps and chaps I think was what we called them in design,</v>
+
+00:08:53.220 --> 00:08:57.550
+<v Mark Rosewater>right? Only only traps remain. I mean maps became quests and chaps became allies.</v>
+
+00:08:57.560 --> 00:08:59.970
+<v Matt Place>Right. Yes, Maps. I remember those two. Yeah.</v>
+
+00:09:00.590 --> 00:09:30.920
+<v Matt Place>Yeah. It's interesting. The a lot of what Zendikar is, I think is, you know, it's why is it so successful? I think a lot of what it is, is things that Magic players already know they're doing, direction they already want to go, right, Was focused on in this set, right? Sometimes you take a risk in terms of mechanics where you're like, hey, we're going to go somewhere new, let's see if people like it. And sometimes they do, sometimes they don't. But some of the biggest failures obviously in Magic are those twists that aren't loved, right? And I think what's great about Zendikar is especially lands, landfall, right? Lands matter is</v>
+
+00:09:31.110 --> 00:09:47.000
+<v Matt Place>you read these cards, you know, like, Oh my gosh, I'm gonna play a land anyways, but I'm also gonna get a giant beast for it, or I'm also gonna get this other great thing right? And there's ways to do it multiple times so I can find Johnny parts of this. But yeah, it's fun for me to look back and say, OK, why is this such a great set of players? Love it.</v>
+
+00:09:47.050 --> 00:10:01.040
+<v Mark Rosewater>And we talked about earlier on like how it affected the future, the idea of rewarding players for doing the thing they already wanted to do it. Well, it sounds like it sounds so crazy that like that was an innovation. It really was like</v>
+
+00:10:01.140 --> 00:10:03.130
+<v Mark Rosewater>when we first pitched it, like people were like,</v>
+
+00:10:03.750 --> 00:10:09.790
+<v Mark Rosewater>yeah, but people gonna play lands and like, yeah, like that's the point, you know, it'll be exciting because they're doing it anyway.</v>
+
+00:10:09.830 --> 00:10:12.350
+<v Matt Place>But you're right, some of the reaction is. But that's not new.</v>
+
+00:10:13.030 --> 00:10:17.540
+<v Matt Place>Yeah, right. That doesn't sound new. I already play lands. Why is this new set fun, right?</v>
+
+00:10:17.550 --> 00:10:44.780
+<v Mark Rosewater>And there was resistance mean there was resistance. We first talked about landfall. The resistance was the idea of like almost the absence of tension they thought was negative. Like where, where's the decision making? Of course they'll play land. And I'm like, yes, that that was the genius of it. Of course you'll play the land. And The funny thing is you all, you sometimes don't play the land like not in early game, but like in mid to late game. You actually like one of the things that happens in normal Magic</v>
+
+00:10:44.850 --> 00:10:51.470
+<v Mark Rosewater>because I draw land and lake game. It doesn't mean anything, and all of a sudden it means something in a way that's really cool.</v>
+
+00:10:51.540 --> 00:11:15.210
+<v Matt Place>Right, there's there's definitely a decision there, right? Why play rate land? Yeah, there's a very obvious reason why not to and it's a really tough decision at the high level, right. With your 5th playing, do you play it? You don't have anything that's going on there. So definitely decision making there. It's great when you find mechanics that when you first pitch them to other designers, they don't sound good. But the way that you convince them is playing, right? That's almost like an extra bar of like, you know, this is good if it sounded bad.</v>
+
+00:11:15.300 --> 00:11:16.690
+<v Matt Place>Yeah. So this is pretty.</v>
+
+00:11:16.700 --> 00:11:24.030
+<v Mark Rosewater>Fun. Yeah. Landfall. That they want landfalls. People would be negative about it. I'm like, yeah, play with it. Play it, and they play it. One thing. Oh this is awesome.</v>
+
+00:11:26.230 --> 00:11:56.600
+<v Matt Place>You know, it's good. Yeah. And and what's great too, is how simple it is, right. And we started like we were just talking about. We started with, honestly, some convoluted data, weird directions. And the same is true for for maps and traps as well. We had some ideas that really questioned. Maybe you can remind me exactly what they were. But I remember feeling like traps at some points were like, well, by my hands hidden. How are we going to do this in a good way that plays well? And the refinement led to something that's much simpler than actually is also fun. So early traps.</v>
+
+00:11:56.720 --> 00:12:06.260
+<v Mark Rosewater>For the audience, you would play the card face down. Ohh yeah. And then if the card was faced down, it had a cheaper cost.</v>
+
+00:12:07.480 --> 00:12:24.590
+<v Mark Rosewater>If if they if they trigger, if they did a certain thing, then the the faith on caught. You could cast for the face on cost if they did that thing, but you had to tell them you had to trap. But there were a lot of traps. So the audience, the opponent would know there's a trap, wouldn't know which trap. And they can look at your color man on trying to figure it out and try to play around it.</v>
+
+00:12:26.130 --> 00:12:33.610
+<v Matt Place>That is a huge burden both in terms of what are the rules to that. Yeah, right, exactly. And now that you have a face down card in play similar to more.</v>
+
+00:12:33.680 --> 00:12:37.030
+<v Mark Rosewater>It wasn't in play by the way. I think it was exile technically.</v>
+
+00:12:37.040 --> 00:12:46.700
+<v Matt Place>Sorry, but yes, yeah, you have a face down on the table, not in black and right, But that burden also has a big cost, right? Like I'm trying to play and you got this face down thing. What am I supposed to do,</v>
+
+00:12:47.420 --> 00:12:58.890
+<v Matt Place>right? That's a big cost as opposed to just coming from your hand being the much smoother, cleaner design. That could have been an alpha, right? You could take one of these traps and put an alpha and it actually makes sense. It doesn't need brand new rules.</v>
+
+00:12:59.000 --> 00:13:14.900
+<v Mark Rosewater>And a lot of what happens, so traps is a really good example of you start with the flavor you're going for and then you just make all the crazy rules to make it work. And then you figure out what you like about it and you start stripping things away. And they're like, you know, could just stay in your hand like that. That's you know.</v>
+
+00:13:16.190 --> 00:13:42.910
+<v Matt Place>Which once again, might sound obvious hindsight to to a comedic degree, but this is a great design lesson. Right when I didn't know, I would say my first two or three years working at Wizards is following that awesome flavor, the excitement, right, the good vibes, and then pulling back, right, stepping back and going, OK, what pieces of this do we need and what don't we need And how much better design can be? And it can be hard, but how much better design can be when you do strip away and you find you still have that goodness,</v>
+
+00:13:43.620 --> 00:13:53.380
+<v Matt Place>probably a much better path to go down, right? And so it's worth stepping back, even if you don't feel it, it's worth stepping back and going, hmm, what can we strip away and still have what we love about this?</v>
+
+00:13:53.460 --> 00:14:14.680
+<v Mark Rosewater>So Michelangelo, the artist, he was a sculptor and one of the things that he talked about was the way he thought of sculpture was the the, the image was trapped in the block of marble and your job as the artist was to free it, right? And I think the design has a, has a lot of that quote, meaning that like a lot of what you're trying to do is find a cool</v>
+
+00:14:14.750 --> 00:14:33.560
+<v Mark Rosewater>thing and then keep chipping away to get gets to the core of what that cool thing is. And they sometimes you need to start with a lot because you, you, you need to make sure you have enough that you're capturing it so that you like, OK, something cool is here. Now we got to chip away and figure out what's the cool part and chip away the the the nakal part that doesn't need to be there.</v>
+
+00:14:33.600 --> 00:14:45.310
+<v Matt Place>Right, Yeah, that's a great point. Right? Is in the beginning, don't worry about having too much knowing you're going to chip away later, right? But first you basically you need to learn, right? You need to play with some stuff, even if you're pretty sure they're bad idea.</v>
+
+00:14:45.380 --> 00:14:48.760
+<v Matt Place>Find out what's going on and then as you go, chip away.</v>
+
+00:14:48.830 --> 00:15:15.060
+<v Mark Rosewater>Well, and, and find the cool thing, like the thing I would say is in, especially in early design, is I want you to have fun playing it. If it's if it's complicated, we like complexity. We can work on logistics. We can work on fun. Like it has to be fun. Are you enjoying it? Is it, is it cool? Is the flavorful? Like that's the part we need to find first. We can, there's a lot of things we can fix, but but adding fun is a lot harder than</v>
+
+00:15:15.390 --> 00:15:17.130
+<v Mark Rosewater>like shaving complexity or something.</v>
+
+00:15:17.380 --> 00:15:45.390
+<v Matt Place>Right. And, you know, and honestly, I feel like we got there accidentally with some other ideas, right? When you have a really good idea that's simple, you kind of naturally get to that space where you don't have too much complexity, too much superfluous stuff going on. Zendikar, though, is definitely the best example of the Michelangelo sculpture where we did have a lot going on that we needed to chip away. Yeah, it was. It was a great set for that. And I'm glad we kept going and got to the simple and still had.</v>
+
+00:15:45.850 --> 00:15:48.080
+<v Mark Rosewater>So OK question, any memory of quests</v>
+
+00:15:48.780 --> 00:15:50.950
+<v Mark Rosewater>map maps in in Indesign?</v>
+
+00:15:52.140 --> 00:15:55.940
+<v Matt Place>Oh my gosh, yes. What do we do? Do we have counters or something?</v>
+
+00:15:55.950 --> 00:16:09.900
+<v Mark Rosewater>No, no, no. We went much crazier. So the earlier version of Maps was it would be a card that would list three different things on it, and then you would like put a marker on it to know you've done it. And then once you've done the three tasks, then you got the reward.</v>
+
+00:16:12.850 --> 00:16:13.820
+<v Matt Place>Much crazier.</v>
+
+00:16:13.930 --> 00:16:15.340
+<v Mark Rosewater>It was much crazier, yes.</v>
+
+00:16:15.390 --> 00:16:16.520
+<v Matt Place>But the vibe is cool.</v>
+
+00:16:16.600 --> 00:16:31.250
+<v Mark Rosewater>Right now, right in this case, like it's a map. How do you represent a map? Yeah. And then what we found was, well, if we have you do the same task multiple times, it's a lot less words on the card. Like one of the problems is like we have cards that like the editors would go that doesn't remotely fit on a card.</v>
+
+00:16:32.550 --> 00:16:34.650
+<v Matt Place>Right. Why don't we just use the back? There's the whole.</v>
+
+00:16:34.660 --> 00:16:37.270
+<v Mark Rosewater>Background. I know well the technology that technology didn't.</v>
+
+00:16:37.280 --> 00:16:40.340
+<v Matt Place>Exist. I should do that. You guys should do that someday. That's a good idea.</v>
+
+00:16:41.190 --> 00:16:54.520
+<v Mark Rosewater>Yeah, we started much crazier and that's a similar thing. It's a lot like the Quest were very similar where we started with a really cool flavor that was really out there that was super wordy and complex and we kept shaving down till we got to this cleaner version.</v>
+
+00:16:54.870 --> 00:16:56.020
+<v Matt Place>Right. Yep.</v>
+
+00:16:56.430 --> 00:17:00.390
+<v Mark Rosewater>OK, now the next one. This one you and I were very involved in. What does your memory of allies?</v>
+
+00:17:01.600 --> 00:17:11.630
+<v Matt Place>Ohh my memorialize is quite clear so in early on I forget exactly when, but some point inside of design I wanted to do super slippers.</v>
+
+00:17:12.200 --> 00:17:13.290
+<v Matt Place>Do you ever sleep slippers?</v>
+
+00:17:14.080 --> 00:17:16.090
+<v Mark Rosewater>Well, tell. Tell the audience. The audience doesn't know.</v>
+
+00:17:16.100 --> 00:17:45.150
+<v Matt Place>Super yeah, the so basically they were slivers, but also they grew as you played more slivers, so probably wasn't balanced. I wanted something that was like ohh my gosh, I love slivers and I'm gonna love this even more. We play tested with that for a while until we made essentially of massive flavor switch to the alley, which was kind of the adventurers right. So the idea was characters that work together in a sliver ish way, but the vibe and the flavor</v>
+
+00:17:45.260 --> 00:17:54.940
+<v Matt Place>and the mechanics would be much more of a A-Team traveling this Zendikar world, you know, hanging on ropes off these floating islands, etcetera, etcetera. Yeah, what am I missing?</v>
+
+00:17:55.450 --> 00:18:03.940
+<v Mark Rosewater>Well, no. So here's the big part in the story, which you and I are very involved in, is we had some early version of them and it wasn't quite working.</v>
+
+00:18:04.580 --> 00:18:19.710
+<v Mark Rosewater>And in development, after we design was done in development, you and I made a mini team, which I think was you and I to work on, to work on them. And we came up with the idea of having different kinds of allies. Remember this, the clerics and the Wizards and the fighters.</v>
+
+00:18:21.700 --> 00:18:46.330
+<v Mark Rosewater>So what we did is the fighters were ones that got bigger that that sort of playing into your, your super clever idea. So the fighters got bigger as you played. They got plus 1 + 1 counters. The Wizards, I think the clerics generated effects that helped you, that had temporary effects that helped your team and the Wizards did things to the opponent. I think it's how we originally. And then there was another thing.</v>
+
+00:18:47.870 --> 00:18:51.000
+<v Mark Rosewater>There were things. There are some things that gained an ability</v>
+
+00:18:51.650 --> 00:19:10.660
+<v Mark Rosewater>temporarily, maybe the rogues or something that so there, there are ones that I got in whenever another LA came into play, I got an ability to enter turn. And there there are ones that pumped the team and they're ones that generate an effect. I think we call those fighters rogues, Wizards and clerics.</v>
+
+00:19:10.890 --> 00:19:19.840
+<v Matt Place>Right. And so I remember this team. Oh my gosh, I have thought of this in so long. I'm embarrassed much I forget. But yeah, it was under. It was exciting. It was under threat of.</v>
+
+00:19:19.850 --> 00:19:20.400
+<v Mark Rosewater>Removing it.</v>
+
+00:19:20.410 --> 00:19:21.640
+<v Matt Place>Yeah. Believe was Henry.</v>
+
+00:19:21.730 --> 00:19:34.050
+<v Matt Place>Yeah. And Bill Rose. Yeah, some powerful people. And hey, we're cutting this whole piece of the set. And so we went to a meeting where that was the kind of the conclusion almost. Is that right?</v>
+
+00:19:34.120 --> 00:19:39.390
+<v Mark Rosewater>Well, we had mini team. We made mini team. We had multiple meetings, yeah, basically meeting and then you and.</v>
+
+00:19:39.400 --> 00:19:47.070
+<v Matt Place>I went into the room. Yeah, like, OK, we gotta save this. We gotta have something in this space. And I forget the individual designs.</v>
+
+00:19:48.930 --> 00:20:18.380
+<v Mark Rosewater>The big thing they liked it, the big thing we did is I think early on they all worked the same and it just no matter what you did, it just it got crazy. Like we started with slivers was always our inspiration for allies and from the very beginning, because people love slavers were like, oh, can we do something sliver ish but with a new flavor to it. Not, you know, not slivers. And also we wanted to make it slivers, but a little more toned down like slivers were they always gained abilities to all the creatures all the time and that like we said, OK, let's do that, but.</v>
+
+00:20:18.650 --> 00:20:43.210
+<v Mark Rosewater>Instead, when they come into play, something happened was the idea. So as you play more something happens. And I think what we, when we turned it over, it was too much one thing, maybe it's plus 1 + 1 counter song. It is too much of one thing. And the take away you and I had was hey, let's, there's a lot of space here. Let's map out the space and then we'll divide it up by flavor and colors. And so that way it would play very differently depending on what colors you were playing.</v>
+
+00:20:43.540 --> 00:20:48.750
+<v Matt Place>Right. And this is a, I don't know how much you guys have changed our and I know it's changed a lot since I left.</v>
+
+00:20:48.820 --> 00:21:07.800
+<v Matt Place>This is a great example of kind of the two teams creating value together, right? Where one team is like, hey, we know why this doesn't work. And the other team, the design team is like, hey, but we know there's something valuable here. And understanding the development teams concerns and then coming back with something else is a great way to get to better stuff. It's awesome that worked out that time.</v>
+
+00:21:08.170 --> 00:21:19.040
+<v Mark Rosewater>Yeah, I mean, it's funny, Like one of the things when we go back and look at sets, a lot of what it is that I think people get very enamored of the Eureka moment of like</v>
+
+00:21:19.120 --> 00:21:49.120
+<v Mark Rosewater>I was in the shower and it came to me that, you know, and but what they miss is and then there's like months and months and months of work to actually make it happen. And that a lot of a lot of what design is is not getting the idea. I mean, the idea is fine. There's there's a sexiness that to getting the idea out. But really the actual hard work of design is taking an idea that might be a good idea and figure out how to make it work. And like the story today is like, well, we started here and try this and try this, try this and eventually we whittle down to something that seemed</v>
+
+00:21:49.190 --> 00:21:54.460
+<v Mark Rosewater>simple and obvious. Although you know simple and obvious isn't always so simple and obvious when you haven't done it before.</v>
+
+00:21:54.620 --> 00:21:57.070
+<v Matt Place>Simple and obvious as anything but, yeah.</v>
+
+00:21:57.110 --> 00:22:19.570
+<v Mark Rosewater>Yeah, there's a there's an effect in design, in invention. They called the paper clip effect, which is when you look for a paper clip for the first time, you're like, how else would you ever attach papers? Like it's, it's such a beautiful design that's so crisp and clear and simple that the idea is like, well, that wasn't much invention. Wasn't that just obvious? And like, no, many, many years</v>
+
+00:22:19.640 --> 00:22:49.720
+<v Mark Rosewater>come by before someone came up with a paper clip like the a really good idea seems so obvious, but it's not obvious. So someone comes up with it and like landfall was something, you know, I'm really proud that we created cause it seems really obvious. And since then we've done, you know, consolation is enchantment fall and we've, we've, we've taken landfall and applied it elsewhere. But like, that was a, it's interesting. Like it just said, what if we do this? And, and it's funny looking back,</v>
+
+00:22:49.790 --> 00:22:57.510
+<v Mark Rosewater>like how any idea that's kind of new and different? There's a little bit of resistance, like really? And then like, no, no, no, this is this is cool.</v>
+
+00:22:58.660 --> 00:23:05.490
+<v Matt Place>Yeah, totally. It's funny to look back, too. How many ideas do feel simple and obvious that weren't in the first few years of magic?</v>
+
+00:23:07.370 --> 00:23:18.240
+<v Matt Place>Yeah, yeah, yeah. I mean, gold wizard early, right? Multicolor is early, yeah, here too. But yeah, there's tons of them that are like gonna be Evergreen because they're so good. And yeah, there's thought of for years and years and.</v>
+
+00:23:18.250 --> 00:23:22.620
+<v Mark Rosewater>Years. I love making something that if Richard had just done an alpha, no one would have blinked right.</v>
+
+00:23:22.630 --> 00:23:23.920
+<v Matt Place>Right. Yes.</v>
+
+00:23:23.970 --> 00:23:29.650
+<v Mark Rosewater>Like landfall have had been that no one would have blamed. You know it just you know it. That's a cool thing, you know.</v>
+
+00:23:31.520 --> 00:23:43.970
+<v Mark Rosewater>So here's a question for you. What other memories? We've been talking about the mechanics, but what other memories do you have of either design or developments you work on both of like, what are your, what are your scar?</v>
+
+00:23:43.980 --> 00:23:54.710
+<v Matt Place>Stories. It's balanced right? There's a lot of country controversial balance stuff with Landfall, specifically Lotus Cobra. What was Lotus Cobra's name originally?</v>
+
+00:23:56.400 --> 00:23:58.010
+<v Mark Rosewater>What was it wasn't it wasn't Lotus?</v>
+
+00:23:58.020 --> 00:24:03.700
+<v Matt Place>Cobra. So funny because those names are often what I remember. I actually remember the correct name on this one.</v>
+
+00:24:05.810 --> 00:24:13.600
+<v Mark Rosewater>It really was like an elf. It wasn't a snake originally, it was like an elf. OK, yeah. I mean it's probably something like Landfall elf or something for the first.</v>
+
+00:24:13.610 --> 00:24:17.680
+<v Matt Place>Yeah, but adding Lotus to it was a controversial thing too, because that's a power word. But.</v>
+
+00:24:17.750 --> 00:24:35.060
+<v Mark Rosewater>Well, no, wait. Well, real quickly, just for the audience, what happened was there's a big fight about whether to make it rare or mythic rare. Ohh, yes, I did not want to make a mythic rare. I wanted to be rare. I thought very hard to keep for it to stay rare. I lost obviously, but when it moved to mythic rare, I said what have to have a name. So I I'm the one that pushed.</v>
+
+00:24:35.500 --> 00:24:44.170
+<v Mark Rosewater>I pushed Lotus cobra. I'm like, give it a power word. Make it least it's gonna be mythic. Make it sound mythic. So it didn't have the name Lotus, still went to mythic.</v>
+
+00:24:44.180 --> 00:24:50.830
+<v Matt Place>Bring all the controversy before and after the set release on that being mythic, yes, you got some feedback.</v>
+
+00:24:50.900 --> 00:25:00.630
+<v Mark Rosewater>Yeah, by the way, there's nothing more fun than fighting by hardest to keep someone from happening than having happened and then I gotta defend it to the public. Ohh. There's nothing more fun than that. When really.</v>
+
+00:25:00.640 --> 00:25:04.120
+<v Matt Place>It's somebody else's fault. Like fun. I like it. That's great.</v>
+
+00:25:05.240 --> 00:25:11.900
+<v Matt Place>Yeah. So, so the controversy was in the power level because you could be, obviously everybody knows that they played with Lotus. You can do some really crazy stuff,</v>
+
+00:25:12.710 --> 00:25:32.010
+<v Matt Place>but we wanted to push it, right? We wanna landfall to be really powerful and and we had valid cut, right, The red lands that had landfall. So we're trying to thread the needle, get everything in a spot where we feel like we can ship it. Maybe we're on the high end, but we felt like we should, right? And I remember being in the meeting that Dell does what she puts every card up on the wall</v>
+
+00:25:32.650 --> 00:25:33.140
+<v Matt Place>and.</v>
+
+00:25:33.430 --> 00:25:38.170
+<v Mark Rosewater>The head editor del Lago del Logos Ahead Editor for those who don't know who is OK?</v>
+
+00:25:38.210 --> 00:25:50.060
+<v Matt Place>Ohh yes yes yes. And she will. She runs a meeting with as many people that have touched the sets so that we could all say, yes, this all looks correct, nobody's got an issue with it. There's no typos or mistakes, etc.</v>
+
+00:25:50.790 --> 00:26:20.760
+<v Matt Place>And she puts Balakot up, which is arguably, you know, one of the most powerful parts in the set, right, One of most powerful parts for that year. And it's just one mountain short. It's saying a #1 less than we meant because there's a little bit of a logic twist there. So I remember just debating this over and over and over. And we almost shipped the cards. We probably would have had to pay. Thank goodness somebody said something. Yeah. Yeah. Steve Warner, remember, quote that deck and had us do it, change it. And I guess it just didn't get recorded in the file. I don't know what happened, but but yeah,</v>
+
+00:26:20.840 --> 00:26:50.990
+<v Matt Place>the development side, I think we did a good job of we gotta make sure this is splashy, right, Because a lot of what was still resonating through the resistance to landfall was it just doesn't on its surface sound very fun. So I think the correct solution is OK, well, what are the outputs then for the people that do need that, you know, splashy card, right? And is it, what is the Yeah. Anyways, I forget the names of some of the cards, but the green rare that made the giant tokens right is a great example of how crazy that can get with,</v>
+
+00:26:51.330 --> 00:27:02.610
+<v Matt Place>you know, cards like hero or sack lands were getting multiple land plays per turn. You just make a lethal team instantly. Super fun. Yeah, obviously valid could right these cards that really put it into space.</v>
+
+00:27:03.260 --> 00:27:21.250
+<v Matt Place>There's a good lesson there, right? You can. You can make the outputs exciting enough if you have a good fun mechanic. You can make the outputs exciting enough that you still have the splash even if the inherent mechanic doesn't sound to some number of maybe spikes or high level people as exciting as other other themes that are done like 2 sided cards or whatever.</v>
+
+00:27:21.660 --> 00:27:23.910
+<v Mark Rosewater>The other thing for the audience to understand is</v>
+
+00:27:25.150 --> 00:27:53.130
+<v Mark Rosewater>we know the audience is gonna play with it. You know, I'm saying like Magic is, is it enough established game that like, it's not like someone playing match for 10 years and it comes out to go, I'm not gonna play with it. They're going to play with it. So if we make something we know is fun that that we know might not at first blush look as fun as it is, we don't want to make a whole set of that. We'll surround it with other stuff. But, but I mean, we're willing to put something out that we believe we believe in, even though it might not at first blush seem as cool as as it actually is, as fun as it actually is.</v>
+
+00:27:53.290 --> 00:27:55.210
+<v Matt Place>Right. And I remember because of that,</v>
+
+00:27:55.280 --> 00:28:02.200
+<v Matt Place>Erin had cars he wanted to add at the end to make sure we got that, you know, first spoiler read Splash if you remember those.</v>
+
+00:28:02.210 --> 00:28:04.920
+<v Mark Rosewater>But yeah, yeah, the other thing is I should stress is</v>
+
+00:28:05.580 --> 00:28:35.430
+<v Mark Rosewater>at every level from for the beginning of Zendikar to the Zendikar coming out, upper management was worried about it. They were that the whole time they were worried about it. And and like we just kept like for example, I remember when Brady made the suggestion for the full art lands. Now I put the full art lands in all the sunsets. I was I was a big advocate of the forelands. And like Brady said, well, what if we could, we never done them before in, in a, you know, blackboard of product and great. Like, well, what if we put them here that would make, you know, lands matter. That makes lands matter. I'm like, yes, let's do that. And</v>
+
+00:28:35.530 --> 00:28:43.990
+<v Mark Rosewater>everybody say, OK, you know, we just kept piling things on. We want to make sure there was fun and exciting. And the thing I always remember is I was in Bill's office</v>
+
+00:28:45.910 --> 00:28:53.160
+<v Mark Rosewater>and like Zendikar come out. It was like a couple months after Zendikar come out and Bill says, so when are we going back to Zendikar? Yes,</v>
+
+00:28:54.700 --> 00:29:04.480
+<v Mark Rosewater>they said that it didn't know what say that again Bell sound right to get bill from I don't know if we should do it to when are we going back felt like quite quite that quick client.</v>
+
+00:29:04.750 --> 00:29:16.090
+<v Matt Place>So I'm wondering from your perspective, so I've left the following year, so I wasn't at Wizards wins in the car launched. So I didn't get to, you know, have the the cake at the party, doesn't the car party. But</v>
+
+00:29:17.130 --> 00:29:30.340
+<v Matt Place>I'm curious how you guys look back on it now because I love talking about this. Just kind of the pivotal sets, right? Mirage is one, right? Invasion is 1. Original Ravnica is one. Yeah. Is Zendikar viewed that way inside of R?</v>
+
+00:29:30.350 --> 00:29:34.780
+<v Mark Rosewater>And yeah, definitely, definitely awesome. Yeah. I mean, I think Zendikar, I mean,</v>
+
+00:29:35.430 --> 00:29:43.760
+<v Mark Rosewater>you can kind of tell, for example, the, the three sort of big modern era sets, if you will, are Zendikar, Innistrad, Ravnica,</v>
+
+00:29:45.280 --> 00:30:15.470
+<v Mark Rosewater>as far as, I guess, I mean, there's newer stuff that's definitely influencing the future. So the last couple years, some very influential sets. But if you talk about things, the fact that we've gone back to, to all three of those worlds 2 Times Now or Innistrad coming, but the, you know, the fact that we've returned to them multiple times, the audience knows that it's not a surprise the, the, but anyway, that really shows that they were very fundamental. I mean, just, they were popular with the public, but there, there's something very core about them. I, I think that that Zendikar Industrial Ravnica</v>
+
+00:30:15.540 --> 00:30:24.000
+<v Mark Rosewater>ohh really had done something we hadn't done in a way that really showed we could do sets like this moving forward and.</v>
+
+00:30:24.010 --> 00:30:27.270
+<v Matt Place>That's one of my favorite sets of all time and I got to experience that as a player, Which.</v>
+
+00:30:27.280 --> 00:30:27.800
+<v Mark Rosewater>1.</v>
+
+00:30:28.150 --> 00:30:31.290
+<v Matt Place>Did that, did Innistrad influence kind of go into the fairy tale?</v>
+
+00:30:31.510 --> 00:30:33.010
+<v Mark Rosewater>Oh, for sure. Yeah.</v>
+
+00:30:34.550 --> 00:30:46.000
+<v Mark Rosewater>Eldon would not exist in industry. Nothing popular. So I mean, like I said, we'll do the podcast. We're talking about influential stuff, but let's stick in the car. I'm almost to my desk. We need, we need to wrap up.</v>
+
+00:30:48.090 --> 00:30:58.580
+<v Mark Rosewater>I mean, looking back on Zendikar that my memory of Zendikar was I'd wanted it for so long. You said four years before years was not actually correct. The the way it originally happened was</v>
+
+00:30:59.960 --> 00:31:03.900
+<v Mark Rosewater>Randy Buehler, back when he was my boss, had me make a five year plan,</v>
+
+00:31:04.800 --> 00:31:34.770
+<v Mark Rosewater>which turned into a six year plan, which then turned into seven-year plan because I added Zendikar. The end of it, like here's the plan and like random is like, OK, well, at the end of this plan, Well, I know you want to do this thing will stick to the end of the plan. And I think maybe Randy was like, well, if I put it the end maybe keeps going the end. We'll never get there. I don't know. But anyway, that's we got there, someone we got there and like, OK, we're here. And Randy did it like Randy was a defender of it. Like he, he had, he Randy did believe that, Hey, we should do experimental stuff. And every once in a while,</v>
+
+00:31:34.860 --> 00:31:38.580
+<v Mark Rosewater>let Mark do something you know, You know I remember.</v>
+
+00:31:38.590 --> 00:31:40.150
+<v Matt Place>Yeah, also into it, yeah.</v>
+
+00:31:40.160 --> 00:31:51.820
+<v Mark Rosewater>Yeah, turn train was the one the one like real champion other than me ohh of Zendikar. He he he's in my mind. He saw it could be a fast environment that he would enjoy.</v>
+
+00:31:52.860 --> 00:31:56.840
+<v Matt Place>Yeah, and I just thought as an opportunity to make fun of you. Sorry, I should have been a.</v>
+
+00:31:56.850 --> 00:32:03.080
+<v Mark Rosewater>Believer, but it. I mean, but you, you were, but you, you became a believer. You're not a believer in the beginning, but you became a believer.</v>
+
+00:32:04.600 --> 00:32:07.790
+<v Matt Place>So when did you make that plan? Is that like 2004, 2005?</v>
+
+00:32:07.800 --> 00:32:11.670
+<v Mark Rosewater>Or I mean it was a seven-year plan. In the 7th year was Zendikar, So</v>
+
+00:32:12.450 --> 00:32:19.920
+<v Mark Rosewater>and and I mean and plus we had we worked two years ahead something it's like 9 years before the end came up probably so OK.</v>
+
+00:32:20.250 --> 00:32:21.760
+<v Matt Place>So before I even started working with.</v>
+
+00:32:21.830 --> 00:32:37.500
+<v Mark Rosewater>Yes, OK, I think so. So you didn't you weren't there yet to make fun of me. But I will say another quick story before we go is for a while I was calling it Lanza Palooza. Do you remember this and</v>
+
+00:32:38.850 --> 00:32:52.830
+<v Mark Rosewater>somebody came up with Bill or somebody came to me and said, OK, we, we need a better name. This is not inspiring. Like everybody's already worried that you're focusing on lands that everybody is worried about it. And so I I started calling it the money set.</v>
+
+00:32:54.530 --> 00:33:00.890
+<v Mark Rosewater>I said people are going to love it and everyone will want it. So like I said, I'm calling it the money set and the bill goes what? That's better lands.</v>
+
+00:33:01.740 --> 00:33:02.980
+<v Matt Place>That's great. You're gonna.</v>
+
+00:33:02.990 --> 00:33:08.220
+<v Mark Rosewater>Make money. So anyway, but it is fun. So thank you. Thank you for going on this journey.</v>
+
+00:33:09.650 --> 00:33:18.520
+<v Mark Rosewater>One of the things that the audience doesn't know necessarily is I've been doing these podcasts. I have people on and talk about it and I have a lot of fun. So these are these are as much fun for me to do is it is for the audience. Listen to Cause.</v>
+
+00:33:18.530 --> 00:33:20.290
+<v Matt Place>Yeah, this is super fun. Thanks for finding me on.</v>
+
+00:33:20.300 --> 00:33:35.680
+<v Mark Rosewater>Mark, I, I love sitting and reminiscing with, with, with, with friends about stuff we worked on. So it's fun. Yeah, it's, but I am at my desk so we all know what that means. This is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you for being here, Matt. This was a lot of fun.</v>
+
+00:33:36.100 --> 00:33:37.140
+<v Matt Place>Awesome. Thank you.</v>
+
+00:33:37.310 --> 00:33:40.140
+<v Mark Rosewater>And guys, I will see all of you next time.</v>
+
+00:33:40.230 --> 00:33:41.090
+<v Mark Rosewater>Bye bye.</v>

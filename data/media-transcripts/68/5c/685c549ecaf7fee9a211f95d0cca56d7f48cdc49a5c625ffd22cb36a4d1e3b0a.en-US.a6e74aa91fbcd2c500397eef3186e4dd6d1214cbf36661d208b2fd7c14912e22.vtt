@@ -1,0 +1,265 @@
+WEBVTT
+
+00:00:01.050 --> 00:00:32.160
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work at home edition. So dealing with some technical issues on sound. So I'm recording some stuff at home that I did record. My car got messed up and I'm recording it. But for you guys, it'll be like it's all fresh and new. OK, so today I'm going to be doing a lessons learned podcast. These are a series of podcasts where I talk about a set that either let or cooled and talk about many of</v>
+
+00:00:32.250 --> 00:00:36.930
+<v Mark Rosewater>the lessons that I learned from it. So today I'm talking I Coria</v>
+
+00:00:37.620 --> 00:01:07.320
+<v Mark Rosewater>OK, so I OK, so the first lesson of Acoria goes back to the very making of Acoria, which was so for those who don't know originally. So we name our premier sets with the code name. They go in alphabetical order based on sports right now. So that year was archery, baseball, cricket. So the original plans was archery baseball were supposed to be thrown of bell drain. We're going have two sets in in El Drain and then</v>
+
+00:01:07.640 --> 00:01:29.700
+<v Mark Rosewater>cricket was supposed to be a return to Theros, but we decided in the middle of exploratory for baseball that we were going to not do 2 worlds in El Drain. It was just deemed, I don't know, too risky, I'm not sure. But anyway, so we audibled out of baseball being</v>
+
+00:01:31.160 --> 00:01:46.470
+<v Mark Rosewater>out of baseball being El Rancho. The original plan was the first one was going to be kind of in the courts in the daylight, and the second one was gonna be going into the woods and being more a little more darker version of stuff. But anyway, once that decision was made,</v>
+
+00:01:48.030 --> 00:02:19.360
+<v Mark Rosewater>Aaron came to me and said, what do we want to replace it with? And he said, why don't we look ahead and see some stuff that we're planning to work on? Because normally when we work on Sats, we plot out a couple of years and not in great depth, but a general sense of what the world is and what we think the the loose idea of the mechanics are. But anyway, he said, well, why don't you look, maybe we can pull forward something for baseball. So my recommendation to him was, well, why don't we pull ahead what was going to be for cricket, which was Pharaohs. Ethan Fleischer was going to lead that</v>
+
+00:02:20.080 --> 00:02:49.810
+<v Mark Rosewater>and we knew what we wanted. So it's like, OK, let's pull that head. Ethan can work on that and would give me a little breathing time to figure out what would go in the next lot, which would be cricket. So anyway, we look forward on what was up and coming and the one that really drew my attention was what we call Munster Island at the time, which was a set sort of in where we're Monsters was the driving resonant theme. So the first lesson is sort of learning to roll with the punches.</v>
+
+00:02:49.910 --> 00:03:21.030
+<v Mark Rosewater>Like I, for example, I, I was the big push for us to do Eldred in the 1st place. I really wanted, I thought fairy tales would look really cool as the set. I every belief in reason in believing that we could do 2 sets out of it. But I get it. There's some nervousness. And so one of the things that I've learned to do is, you know, I will always be somebody who sort of fights for something and talks about something. But hey, when you know, making Magic is a group</v>
+
+00:03:21.100 --> 00:03:51.500
+<v Mark Rosewater>as a group project. So when the group decides not to do something, I gotta figure out how to do what the group wants and not, you know, I, I will fight for my way up to a point, but at some point I gotta go, OK, this is not what we're doing. And then I got to figure out the best way to accomplish that. So the first lesson really of accurate design was sort of figuring out what a Corio design was. And I of all the things when I look forward that I thought had the most promise, I really liked the idea of a monster themed set</v>
+
+00:03:51.590 --> 00:04:22.280
+<v Mark Rosewater>are using the resonance of monsters. I thought it was a cool theme. So you know, the there is a little bit of sort of like going with your gut and trying to follow what seemed like would be a cool thing. Now the key to making any set, especially set that sort of, I mean nowadays I really want every set to have some resonant core. What I mean by that is when people play the game of Magic, I want them to be excited and happy when they play.</v>
+
+00:04:22.380 --> 00:04:52.970
+<v Mark Rosewater>And that one of the things we've learned is one of the ways to really get people excited for New World. Is there something about that world that's familiar to them that, you know, making something in which everything is foreign and nothing makes sense is not as inviting as, hey, we're making a new world, but something about this world is tapping into something you already know. There's something you know, And in this particular case, it was monsters, right? It's like one of the things that we always tend to do whenever we sort of get a theme is we try to figure out, well, how is that theme used?</v>
+
+00:04:53.210 --> 00:05:16.820
+<v Mark Rosewater>We like to look sort of pop culture and you know, how, how, how are people, how did they in other means and through other pop culture, how do they interact with this theme? So with monsters, we started looking and said, OK, well, where where are all the trope space with monsters? Where are the monster stories? What kind of monster stories? You know, how how do people, you know, interact with monsters? And what we found was</v>
+
+00:05:18.460 --> 00:05:48.720
+<v Mark Rosewater>I'll divide into two major categories, what I will call the monster good category and the monster bad category. So the monster good category is the idea that the main character bonds in some way with the monster. And when I say the monster, I mean it's something that other people view as a monitor because it is large or it is something that seems scary in some ways. But usually in the the good monster trope are here comes to realize that the monster isn't</v>
+
+00:05:48.800 --> 00:05:53.730
+<v Mark Rosewater>you know, a monster in the sense at all, but somebody who has inherent good qualities to them,</v>
+
+00:05:55.000 --> 00:06:15.100
+<v Mark Rosewater>like iron giant is a good example of iron giants about this giant robot from space and this little boy befriends it and realizes that it inherently there's something good about the robot. It's not a bad robot and Godzilla they're definitely Godzillas were a kid bonds with Godzilla. I mean, there there is different movies</v>
+
+00:06:16.590 --> 00:06:46.450
+<v Mark Rosewater>and that in in a good monster movie, it's about the hero bonding with the monster and making people understand that the monsters not a monster at all. But that's something you know, and that it might be a monster in in the surface, meaning it is usually a big giant creature that has the capability of doing doing things. And sometimes it does because the people don't listen to our hero. But there there's that kind of thing. And then the bad monitor is like a monster is up to no good. And then our hero has to stop the monitor and it's</v>
+
+00:06:46.600 --> 00:07:12.200
+<v Mark Rosewater>more about fighting the monster. And So what we found was there was kind of bond with the monster and there was fight the monster. And so in building our set, we made sure we want to do both bond with the monster and fight the monster. But so here's my next lesson. Whenever you are exploring something, you need to understand what is novel about it, what is the new thing about it. So for example, the idea of</v>
+
+00:07:13.270 --> 00:07:40.540
+<v Mark Rosewater>attack with giant monster, fight giant monster, normal magic does that, you know, normal magic definitely has giant creatures. That's not an abnormal thing for magic. Maybe maybe there are more in Acoria than normal, or maybe how we treated them as a little different, but just the idea of here's a giant creature that is something that is normal magic. So whenever you're looking at how to make the currents that you're working on resident, you want to figure what about that is unique.</v>
+
+00:07:42.420 --> 00:08:12.180
+<v Mark Rosewater>And So what we found was the idea that you have a monster that you're you're working with and it's evolving and it's growing and it's changing. That's a big thing about the, the, the bonding with monsters is that usually in stories, when you start the thing, when you first start bonding with that, often it's not even a monster yet. It's not giant yet. You know, a lot of times, Oh, it's just, you know, it's an app that you befriended before some mutation or something makes it</v>
+
+00:08:12.350 --> 00:08:42.600
+<v Mark Rosewater>grow into a giant ape. You first befriended 1 was a normal small ape. And that idea of the monster changing and evolving over time, that isn't something magic normally does. And so the the less there really is trying to embrace what is the unique thing about it. And it's not that we didn't have giant monsters attack with giant monsters. Obviously we did. But that wasn't the thing that was going to be unique. If I said, oh, we've a Magic set where there's large giant creatures and you contact with them, you're like, yeah, I play magic.</v>
+
+00:08:42.840 --> 00:08:50.140
+<v Mark Rosewater>But if I say, oh, there's a set in which there's monsters that you can mutate and change them and adapt them, you go, ohh, that sounds kind of cool.</v>
+
+00:08:51.360 --> 00:08:51.870
+<v Mark Rosewater>Umm.</v>
+
+00:08:52.910 --> 00:08:56.540
+<v Mark Rosewater>And So what that meant was when we really started working on it,</v>
+
+00:08:57.760 --> 00:09:27.690
+<v Mark Rosewater>whenever we have themes, and I talked about this in my ideation podcast, you really want to figure out what themes take priority that you could have multiple themes, but one of your theme has to be the most important theme. So when your themes fight, you know what get what, what takes priority, what wins the fight. And so for Acoria, really what we said is we wanted to be about evolution and mutation. We wanted to be about you getting to make monitors, but that you get to adapt and change the monsters. So when the next lesson this sort of segues</v>
+
+00:09:27.790 --> 00:09:54.240
+<v Mark Rosewater>to is normally in a lot of games the way that mutation works is you have certain set states like you have a monster and then the the first version of the monster turns into the second version of the monster. And maybe it turns into a third version or a fourth version that it sort of set in the game that this creature with this name becomes that creature with that name. And the names are usually connected in some way,</v>
+
+00:09:55.550 --> 00:10:25.520
+<v Mark Rosewater>but the magic, so the idea there could be I could have a legendary creature that turns into another legendary creature, which turns into a third legendary creature. But that is a little stayed from a magic standpoint. And we do, we do things like monstrosity, we do things like double faced cards. We definitely have different states. So we definitely have, oh, this becomes that. So that is something Magic does. But part of the fun of sort of mutation and something that I Coria leaned into is we really wanted the idea of you, the player</v>
+
+00:10:25.620 --> 00:10:42.750
+<v Mark Rosewater>have the option and the ability to sort of form and create your monster that you could, you could, you know, it's a set where you could make monsters. And in a game that's module like Magic, you really want people to have some ability and flexibility to to lean into that.</v>
+
+00:10:44.660 --> 00:11:14.740
+<v Mark Rosewater>And another big thing whenever we're working is we always want to keep our eye open for things that we've heard before that seem they might be relevant. One of the things about making Magic is it is not made in a vacuum. We work on mini sets and we try many things and ideas you get in one place might not be best for that place, but sometimes they be better later on. The example here is when I know when we first made</v>
+
+00:11:14.820 --> 00:11:46.500
+<v Mark Rosewater>Common Cat and we decided to do the punch out cards, one of the things that Dave Humpherys and his team looked into is what could be on these punch out cards. What kind of things can you do with punch out cards? And one of the ideas that they toyed with was the idea of keyword counters. Oh well, I put a + 1 + 1 counter on something. It gets bigger. Well, what if I just put a flying counter on something? And the idea that was pretty cool. And and the only issue with permanently granting abilities is memory. And so countries really solve that.</v>
+
+00:11:46.640 --> 00:12:16.810
+<v Mark Rosewater>Well, you know, it's not hard to have a counter. This is flying on it. What does that mean? What does it do? Well, it grants this ability. It's an Evergreen ability. Now, normally granting that without the counter, we got to remember and how to know that this thing can fly, but the counter makes it real easy. So what happened is they came up the idea and almond cat, but there there's lots going on. They they didn't need it. And so later on we had a hackathon where we were looking at different things we could do. It got brought up there on the hackathon was right before we started Acoria design. So we got to Acoria. It's like, ohh, their ideas floating</v>
+
+00:12:16.900 --> 00:12:47.020
+<v Mark Rosewater>had that we had talked about that had come up from other places and the idea of the counters was definitely something early on that really influenced about thinking about how we would do mutate ironically. And then once again, another good lesson here is that sometimes you get to some place and the thing that gets you there is not the thing you end up needing. Ironically. We used you tape counters, keyword counters as the early form of mutate. Early on, for example,</v>
+
+00:12:47.120 --> 00:13:17.110
+<v Mark Rosewater>whenever I mutated on top of something, I absorb any abilities that existed on a keyword counter. So we keyword, we keyworded mostly Evergreen ability. So the idea originally was if my monitor mutates something and the creature I'm mutating from has flying, then I get a flying counter that I absorbed all those abilities. And it was the earliest version of us trying to understand how do I take different abilities and put them together.</v>
+
+00:13:18.390 --> 00:13:47.300
+<v Mark Rosewater>Speaking of just looking back in the past, I had tried in unstable, I do a, there's a card called Griselda Monster Masher. And it was based on something that I tried numerous times. I think the first time was a card called Mels. Not, not the printed card, but the, the, the earlier version of Meld where I've been trying to smash creatures together forever because it's a lot of fun. And Griselda means it's doing that in, you know, in Unset where I can just do whatever and just assume the rules work.</v>
+
+00:13:47.440 --> 00:13:48.150
+<v Mark Rosewater>OK.</v>
+
+00:13:49.980 --> 00:13:50.700
+<v Mark Rosewater>But</v>
+
+00:13:52.010 --> 00:14:22.800
+<v Mark Rosewater>it was something where I had always kind of wanted to do that. And so when I got to Acoria and it was talking about how to mutate things, one of the ideas that really came across early was can we have different creatures mutate into other creatures? So one of the things you do whenever you're looking at an idea is you look at how you handle the idea before. So for example, we had once before looked at doing evolutions during Lorwyn, and we've come up with the champion mechanic. And the champion mechanic is a mechanic where,</v>
+
+00:14:22.880 --> 00:14:23.570
+<v Mark Rosewater>um,</v>
+
+00:14:24.230 --> 00:14:40.420
+<v Mark Rosewater>you can take any creature on the battlefield that has a certain creature type, and then you exile that creature and be sort. It sort of becomes the new creature is the sort of the flavor. And we had looked at doing straight mutations, you know, this creature becomes specifically that creature. And there's a little bit too,</v>
+
+00:14:41.070 --> 00:15:12.440
+<v Mark Rosewater>it didn't fit the modulus of how Magic works. It was a little too. I mean, like I said, we do have monstrosity. We do have double faced cards. We do do some of this this one thing directly comes that thing. But when we were trying to do something bigger and mechanic, we wanted more flexibility. So with champion, we tied it to a creature type. Well, any elf had come this elf champion, any goblin come this goblin champion. So when we were sort of looking at now I was trying to take the next step. What if anything could become this thing? What if any creature become that create jar? And that's when we started looking at the keyword</v>
+
+00:15:12.510 --> 00:15:42.610
+<v Mark Rosewater>counters and trying to understand how to mesh them together. Interestingly, Dave and his team, Dave Humpherys was, I handed off the ICORI I division design. I handed off to Dave Humpherys who did the set design. They really took what we had done. Like I think the version we handed off, you could mutate if the creature you're mutating match either in creature type or in keyword of the Evergreen keywords of the creature you're mutating. And then those things carried</v>
+
+00:15:42.680 --> 00:15:46.340
+<v Mark Rosewater>forward. Um, and there were Dave found was</v>
+
+00:15:47.000 --> 00:16:16.880
+<v Mark Rosewater>that it was, it was a little bit easier on some level to not worry about the counters and just say, Hey, we're going to make a stack. The top creature determines everything other than the rule tax. And the rules tax will be the sort of the rules tax abilities of all the creatures. So everything in the stack, if you will, or the stack has another meaning of magic, but everything in the pile of creatures, all of them are part of this creature. So when I mutate and top of something, I take all of your abilities</v>
+
+00:16:16.970 --> 00:16:47.120
+<v Mark Rosewater>and a lot of that came from the idea where we did with the keyword counters. But Dave sort of, and this is not normally by the way, when I apply envision normally it's set design that's making it narrower, not broader. This is an interesting case where Dave found it was like in order to capture the essence of what we wanted, that there was a way to do it that was a little messier, but captured the flavor better and did something more grandiose, which I applaud. Like I said,</v>
+
+00:16:47.190 --> 00:17:17.750
+<v Mark Rosewater>normally in set design, it's restricting what we're doing. But in this particular case, and, and that's one of the fun things about the way we work of working on something and then handing it off to somebody else is you get to sort of set the idea of what you want, but you let somebody else sort of figure how to execute upon that. And sometimes you figure it out in your process and they just do what you figured out and sometimes they take it to the next level. And there's a lot of great examples where, you know, visions come up with a really neat idea, but set design figures out the right</v>
+
+00:17:17.860 --> 00:17:21.000
+<v Mark Rosewater>execution of that and mutates a good example of that.</v>
+
+00:17:22.560 --> 00:17:37.850
+<v Mark Rosewater>I'm very proud of her mutate ended up, like I said, in some ways it is one of the more out there mechanics that we've done. It definitely pushes boundaries in a weird way, but it it's funny, like I said, inherently does a neat thing when one of my big another another lesson is</v>
+
+00:17:38.530 --> 00:18:09.520
+<v Mark Rosewater>the audience is willing to put a lot of work in if what you're asking them to do fundamentally at its core is fun. And so I think one of the things I realized but mutate looking back is yeah, it's messy. Yeah, there's a lot of rules that go into it, but the core essence of what it is of smashing 2 creatures together is super fun. And so I think and and there's a lot of players that really gravitated toward it. It's one of the mechanics that I get asked about all the time could do more mutate stuff that people really enjoy it and that</v>
+
+00:18:09.650 --> 00:18:10.800
+<v Mark Rosewater>there's something very</v>
+
+00:18:11.980 --> 00:18:27.380
+<v Mark Rosewater>at the core of it there. There's one of the things that we we look at is sort of how what's what's the core of the fun in it and smashing creatures together. It's just very core fund. There's a lot of fun there, and I'm not saying it's for everybody, but for the people that really enjoy it. It it really shined</v>
+
+00:18:28.280 --> 00:18:31.410
+<v Mark Rosewater>OK. Another mechanic I want to talk a little bit about is Companion,</v>
+
+00:18:33.320 --> 00:18:36.450
+<v Mark Rosewater>which leads to probably one of my biggest lesson of this at</v>
+
+00:18:37.820 --> 00:18:59.480
+<v Mark Rosewater>Companion also came out of the hackathon. I think it was originally inspired by thinking about commander and how in Commander you have a creature you can play at any moment because your commander and how there's a certain reliability, the fact that you have access to that creature that you know you have access to it. So it allows you to sort of craft your deck in a way that it be harder to do if you didn't have that.</v>
+
+00:19:00.720 --> 00:19:01.490
+<v Mark Rosewater>And so</v>
+
+00:19:02.450 --> 00:19:16.360
+<v Mark Rosewater>I think companies came from that. The idea of, OK, here is a creature that you've access to, OK, what hoop do you have to jump through? And the hoop idea was your deck construction unto itself.</v>
+
+00:19:18.230 --> 00:19:18.850
+<v Mark Rosewater>And</v>
+
+00:19:19.650 --> 00:19:25.430
+<v Mark Rosewater>there was a lot of challenges of making companion obviously, you know, as as</v>
+
+00:19:26.090 --> 00:19:50.120
+<v Mark Rosewater>mistakes go, I mean, it's not often we make a mechanic and we have to after the mechanic is printed, change how the mechanic works. In fact, while we've done that occasionally for some like rule fixing things, this is the only time for power level we've ever done that. So obviously it was a big mistake and it ties into probably what I think from vision design is the largest mistake we made in Acoria, which was</v>
+
+00:19:51.760 --> 00:20:22.390
+<v Mark Rosewater>one of the responsibilities that you have in working on vision because you're the first people really to work on it along with the creative team is there's a lot of people downriver of you. There's a lot of people that are going to be working on it. And it's your job to make sure that you are helping the people that have to work on it after you. And so I think the biggest mistake of Acoria was both mutate and companion are very out there ideas that whenever we make an idea, one things we think about is how hard is this to execute.</v>
+
+00:20:22.580 --> 00:20:52.350
+<v Mark Rosewater>And a big factor of that is a has a little to do with complexity, but more so than that is have we messed in the space before? Do we have chops in working in the space? Do we understand the space, that the more you play in space that's new, the harder it is for people down the road to develop it. That when play design has to work on something if they like, for example, if we make a, what I'll call kicker mechanic, we make mechanic. Or you're paying extra mana and this fellow gets an extra ability. Look, we've done that infinite times. There's lots and lots of spells</v>
+
+00:20:52.490 --> 00:21:23.120
+<v Mark Rosewater>that, you know, lots of mechanics that are sort of kicker ish mechanics. We understand that we've done it many times that that's not going to cause people problems. It's not going to be hard for us to to balance or develop. But whenever we do something like we just never done that before, it's it's in the space that is, it's a new space. We have to be careful. We have to be careful when we're doing that. And that the real big lesson about Korea is if you push too much in that space, the people down the road, if you don't have enough time. I mean, essentially the reason I think</v>
+
+00:21:23.190 --> 00:21:54.090
+<v Mark Rosewater>Brandon broke was muted and companion were just too much. We started we we are our eyes were bigger than our stomach, to use the metaphor that it was too much and that they, the team down of us look, did the best they could to sort of execute on it, but we were asking too much of them. And so one of the things moving forward is we really have to gauge sort of how complex things are. And we only get one complex thing, something that that is sort of an unknown. We get one unknown new mechanic</v>
+
+00:21:54.190 --> 00:22:25.210
+<v Mark Rosewater>that really is going to cause problems because no one's worked with it before. Now we make lots of sets, so we have lots of opportunity to make these, but we really should limit them to 1%. And the sake of our Courier was we put 2IN1 set. And the thing that, that I mean, looking back at one of the things that's important for me when I'm trying to understand the mistakes I made is were there signs of that mistake? And one that says yes is if you, the handoff document that I, I made where we hand off to set design, you can look it up. I posted it on my column.</v>
+
+00:22:25.490 --> 00:22:55.480
+<v Mark Rosewater>Um, I personally designed companion such that it could be taken out of the sad. Like if you look at, I said, oh, look, if this is too much trouble here, I didn't attach anything. A lot of times we're making a sad, you intertwine things. So it's really hard to take mechanic A out without mechanic. They're really enmeshed and companion. I didn't do that. I really kept it separate. That's because in my head I understood it was the problem child and I sort of like, but the point is, rather than make it so it could be removed, I should have just removed.</v>
+
+00:22:56.080 --> 00:23:25.350
+<v Mark Rosewater>And that was a big sign that I, I kind of recognize it might be a problem. And rather than take the steps I need to take at the level that I was working on, I passed those problems down Rd. I, I sort of signed up the people after me to, to too big of a challenge And I, I, I, I own up to that. I think that is my biggest mistake. And I Cory and you know, my and my team is we weren't respectful enough of downriver of us. And I think that those two mechanics are a little bit too big.</v>
+
+00:23:27.170 --> 00:23:57.040
+<v Mark Rosewater>The other lesson of companion in particular was understanding restrictions. It turns out that if I have a restriction, I have to follow. It really feels bad if my my opponent can't kind of monitor it. And that really had a big impact on how companion worked that if I do something, there's no way whether you know whether I'm following or not. It made you, it made you nervous. It's like, well, how do I know if they're following these rules? But if I said, Oh, well, I can't do something, well, you can watch me as long as they don't do that.</v>
+
+00:23:57.140 --> 00:24:20.860
+<v Mark Rosewater>Well, yeah. Like if I ever sort of break the rule, you have a rule you can watch and monitor. Ohh, Nothing in my deck can cost over a certain amount or has to be odd or has to be even or whatever the restriction. I can look and go, is he following that? Is that the guideline he's following? And it turned out that that really defined the design space. And so Companion had a much more limited design space than we realized. That was another big lesson of making it.</v>
+
+00:24:24.320 --> 00:24:27.230
+<v Mark Rosewater>The other thing that looking back on it is</v>
+
+00:24:29.250 --> 00:24:57.460
+<v Mark Rosewater>we added this wedge component. I wished I, I think that one of the things that I wish we had in retrospect is it was kind of there, but not there. It was not the focus. I mean, it wasn't really a wedge sad. It wasn't about wedge, the wedge components and limited of something that you could sort of opt into. But I think the messaging was not quite as clean. I, I wish we had figured out a way to integrate that a little bit more. I think that was a little bit confusing.</v>
+
+00:24:59.240 --> 00:25:29.210
+<v Mark Rosewater>I, I wish that the, the three coldness of it had a little more identity of what it was doing there, why it was there. I mean, we did build it so that you could have it. I mean, the way that it ended up playing out is that you could play certain color combinations and then opt into the wedge as sort of a secondary sort of draft strategy. But anyway, I wish I was a little better defined. I think we make set towards all about that. It's very easily to find, hey, we're a three color set. Draft is 3 colors. I think in Acoria it was there</v>
+
+00:25:29.290 --> 00:25:38.360
+<v Mark Rosewater>as a component and you could open up cards. There were three color, but I think it was sending messages that were a little bit unclear. I wish we had a little bit a little bit clearer on that</v>
+
+00:25:40.410 --> 00:25:42.600
+<v Mark Rosewater>as far as something that I did enjoy.</v>
+
+00:25:44.720 --> 00:25:48.330
+<v Mark Rosewater>I mean, not that I didn't judge the three color, but I think we could have handled a little bit better</v>
+
+00:25:49.920 --> 00:26:20.270
+<v Mark Rosewater>the other another little faster. The stuff that I was very intrigued by was we played around this idea of human tribal and non human tribal. So like you could only mutate things other than human. And then in the world of Vicoria, the people, we're all human. We played around with high how to like not mutate non humanoid things. And it turned out the the only clean way to do it was to use the non human as a tribal thing and then just make all the humans the you know, the humanoid creatures of the world were human. So we weren't having the humans</v>
+
+00:26:20.360 --> 00:26:50.880
+<v Mark Rosewater>become mutated because that that really fought the flavor of what we were trying to do. But it ended up doing this neat dynamic in the set where we had a little bit of human tribal and a bunch of non human tribal and and then mutate that sort of made you care about different elements of the set in in a neat way. Like one of the big things that I'm trying to get better at is how do we get you to care about a set in new and interesting ways without having to introducing brand new concepts? And one of the way to do that is</v>
+
+00:26:50.990 --> 00:27:21.460
+<v Mark Rosewater>to take the existing things that are already there and care about them in a way that we haven't cared about before. And so like human, non human, like human, the human creature type had been there for quite a while, since mirrored in, you know, in non human just meant not that. So I mean, the these ideas were there already that they're they're completely backward compatible. But I, I really think that an important part of, and you'll see a lot as we move into the future sets followed this a lot is the idea of</v>
+
+00:27:21.560 --> 00:27:43.870
+<v Mark Rosewater>how do you reshape things already there that give it a new identity, a new feel, a new flavor. But it's not, it's not introducing a brand, a brand new thing that's never been before. Because when I introduce a brand new thing, hey, the game is, is usually not ready for that thing. We have to figure how to integrate it. But when I take things that are already there and reshape how we think about them,</v>
+
+00:27:45.760 --> 00:28:15.710
+<v Mark Rosewater>batching in Dominaria was a really, I think batching was kind of the, the foray into this. But I do like how I, Cora continued playing in this space. But it's something really interesting to me that I, I've spent a lot of time of sort of, instead of inventing new things, how do you take the existing things and mix and match them in a way that gives a new identity but doesn't eliminate all the previous cards for Magic from caring about that thing? And that's something that spent a lot of time thinking about.</v>
+
+00:28:17.090 --> 00:28:24.150
+<v Mark Rosewater>The final thing before I realize I'm almost made almost at work here is the last mechanic I haven't talked about is cycling.</v>
+
+00:28:25.590 --> 00:28:31.490
+<v Mark Rosewater>So it we didn't reach this realization until a little later. But it's interesting to note that</v>
+
+00:28:33.030 --> 00:28:44.820
+<v Mark Rosewater>I think the the more we use cycling, the more we started to realize when we ultimately ended up realizing in streets and Mccanna was the idea of</v>
+
+00:28:45.680 --> 00:29:15.330
+<v Mark Rosewater>that we could take some things like the idea that more more things can be deciduous than they have been, that cycling does such a good job of supplementing things. Like the reason we added to the set was that it allowed us to have more large creatures in it. We could have more monsters in this ad because we put cycling on monitor. If you're not able at that moment to play the monitor, it lets you do something. And so I, the idea of double use so that you can have a, I mean, channel does this in the end dynasty.</v>
+
+00:29:16.250 --> 00:29:37.260
+<v Mark Rosewater>There's a lot of utility there. And that I think the idea of letting us have that utility of letting us have that duality so that you can have things you care about, but there's a secondary reason for them just made cycling so valuable here and makes it valuable in a lot of sense. And so I'm kind of happy that cycling has become something, it's become a tool that we have access to and that we can use where we need it.</v>
+
+00:29:38.490 --> 00:29:50.990
+<v Mark Rosewater>And I, I do think like kind of my final lesson here before I, I finished for the day is one of the things I'm constantly trying to figure it out. And I say, give me my team that all of the designers is</v>
+
+00:29:52.480 --> 00:30:22.670
+<v Mark Rosewater>what are tools that we, you know, what are the valuable tools? What are the things that we can do that will allow us to make brand new things, But we don't need to reinvent the wheel. Like one of the the ongoing giant lessons I'm making Magic is like early on we thought like once we make a mechanic, we throw it away and never use again. Or once we make a world, that's it. That's the one time we saw the world. And now we're like, you know what? We can reuse mechanics. We can reuse worlds. We everything we make as the point of any one set,</v>
+
+00:30:22.760 --> 00:30:52.820
+<v Mark Rosewater>our material that we can use for future sets and that we can come back and re explore and reexamine. And that a lot of what making Magic is is finding ways to sort of like one of the things I talk about like in music is like, hey, there's the same notes. The music you're making today are the same musical notes they made way back when. But hey, part of making new music is finding ways to use those same notes and do something different. And that's a big thing of looking at all the tools available</v>
+
+00:30:52.890 --> 00:31:19.890
+<v Mark Rosewater>to us from a Magic design standpoint and figuring out how do we use those tools different? How do we shape and make something? How do we use those notes that you've heard 100 times, but make something and shape something that's brand new. And I actually did a lot of a lot of cool things in that space where, you know, Mutate was taking lessons we had learned from double faced cards, from Monstrosity, from Champion and finding a new and different way to explore some of that.</v>
+
+00:31:21.050 --> 00:31:51.460
+<v Mark Rosewater>And anyway, I'm, I'm very proud of our Corey. I think he did a lot of neat things. It was a very innovative product, if anyway, maybe a little too innovative, but it was, you know, I'm very proud of the stuff we did. And then we learned a lot from it. And I think the sign of any good sad is not only that it makes it a good sad, but that it shapes the sets after it and helps make those better sets, which I do think I Korea did. But anyway, I now can see my desk. So we all know that means this is the end of my drive to work. So instead of talking Magic, it's time for me to be making</v>
+
+00:31:51.530 --> 00:31:57.860
+<v Mark Rosewater>Magic. Hope you guys enjoyed listening to me talk about my lessons. Anyway, I will see you all next time. Bye bye.</v>

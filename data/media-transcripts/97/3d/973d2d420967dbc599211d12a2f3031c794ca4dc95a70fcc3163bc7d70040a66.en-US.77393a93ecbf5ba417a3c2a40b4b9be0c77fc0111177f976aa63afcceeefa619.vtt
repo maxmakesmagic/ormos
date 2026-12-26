@@ -1,0 +1,280 @@
+WEBVTT
+
+00:00:01.130 --> 00:00:30.170
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK guys. So today we're going to talk about the design of Zendikar Rising. So I have a lot of story to tell. We'll see if we can fit it in one podcast. It might be two podcasts, but we'll see. OK, so let's go back to the very beginning, and the very beginning is we're about to return to Zendikar.</v>
+
+00:00:30.870 --> 00:01:00.780
+<v Mark Rosewater>So basically what happened? Uh, I'll do a quick version of of Zendikar. Prior to our third trip, I had an idea for a long time of doing a LAN focused set, I think I called it Lands a Palooza. And it took me quite a while to convince anybody to let me make it. And eventually I did and it proved to be very popular, so much so that we came back in Battle for Zendikar.</v>
+
+00:01:01.720 --> 00:01:31.360
+<v Mark Rosewater>But for those that ever listened to my podcast before battle presented car is not my proudest moment. I was not super happy with it. In retrospect, I kind of wish not that they'll drive. You could have played a role, but I think they played too big a role that one of the fun things about Zendikar is kind of the the adventure world tropes it plays in. And that kind of got overshadowed by the war with Eldrazi. So anyway, it was our third visit and I really, I, I felt bad about, I mean, this is interesting.</v>
+
+00:01:31.460 --> 00:02:02.000
+<v Mark Rosewater>I led the design for Zendikar. I lived the design for Battle for Zendikar and I'm leaving the vision design for it's increasing. So I, I had done every version of Zendikar and I felt bad about Battle for Zendikar and I really wanted to kind of recapture what I thought was the cool thing as in the car, which is original Zendikar Adventure World's End the car. So from the get go, the idea was, let's go back and look, they're draws, you're gone. Not, not that they're drowsy. They were there. Those parts of the world were definitely impacted by them,</v>
+
+00:02:02.070 --> 00:02:25.650
+<v Mark Rosewater>but Zendikar is moving on. The Eldrazi are gone and we're going to start a brand new, you know, we're going to continue on without them and and hopefully things will get a little better for us. But it stills into cars. Things are still crazy wild and you know, it's it's it's was always a rough place even without the Eldrazi around. So anyway, the, we started with the vantage point of</v>
+
+00:02:27.110 --> 00:02:57.910
+<v Mark Rosewater>we want to figure out how to really play up, um, what makes this exciting? You know, what makes, what makes into cars in the car? OK, So we had, we had the 2 main things that make vendors. And the car is Zendikar has a mechanical kind of land identity to it. It mechanically leans on land in a way that most other sets don't. And it has adventure world tropes. It's it's it's you know, think you know, Dungeons and Dragons or Raiders of the lost</v>
+
+00:02:57.980 --> 00:03:18.820
+<v Mark Rosewater>park or pick pick your favorite adventure world trope, just adventure stories. And so we wanted to kind of recapture that. And so that that was the two things we wanted to we had to have a a a chewy land center and it had to have played into the land troops in the venture world tropes that we wanted to do.</v>
+
+00:03:20.050 --> 00:03:49.850
+<v Mark Rosewater>OK, So I think the first thing we did is we talked about what were the tropes that we wanted, you know, what were the things that we wanted really to play into? And one of the things that we got on really early on was the idea of the adventure party that one of the things that just what says adventure world? Well, in adventure party, and if you go back to sort of dungeon Dragons, which is a lot of the,</v>
+
+00:03:50.080 --> 00:04:19.530
+<v Mark Rosewater>a lot of the the the trope space that people know, that's one of the Big East in gaming is one of the biggies. And the thing about an adventure party was you kind of had were known for having four basic in dungeon Dragons, they have what they call classes. And so there is a you got to see you got the wizard, you got the rogue or thief. And when I was a kid, but not I think another called rogue, you got the cleric and he got the fighter.</v>
+
+00:04:20.090 --> 00:04:37.780
+<v Mark Rosewater>And three of the four of those were actual creature types in magic. Uh, wizard, rogue and cleric are creature types. We didn't have a fighter. We actually kind of split up the fighting into a bunch of different things. And so there are a lot of options of what we wanted the fighter to be.</v>
+
+00:04:39.050 --> 00:05:09.530
+<v Mark Rosewater>Could be soldier, it could be night, it could be warrior. And then we had ninja and there's a bunch of sort of individual fighting things. In the end, it came clear that warrior was kind of the best, like if we were going to make something that was a fighter in the, you know, your average sort of adventure party that the warrior was the closest to that. We talked about soldier, but soldier implies you're part of a larger army or something. And that really isn't that what the fighters tend to be either part of the group,</v>
+
+00:05:09.600 --> 00:05:39.420
+<v Mark Rosewater>but they're not beholden to some larger group. Umm, but anyway, we, we had talked a while back, like the idea, the, the idea that magic had within it, the creature types that represented the adventure party was something we had talked about before. This wasn't the first step. We had discussed that, but we had never quite thought of a like the, the, the innovative thing this time for us was the idea of like, we know tribal themes are really</v>
+
+00:05:39.610 --> 00:05:51.530
+<v Mark Rosewater>popular. You know, we, we've been doing them forever and, and people really sort of love the mechanical definition because creative types are very flavorful. And so there's it's a nice mechanical way to do some kind of flavorful.</v>
+
+00:05:52.980 --> 00:06:22.750
+<v Mark Rosewater>But something we hadn't done, and this idea came up pretty early on, was the idea of what if. The way we played the adventure party is it didn't scale on one creature type, but rather scaled on the party when that meant is OK, well, what if to be successful, it's not that you need a lot of one thing is you want one of everything of, of the four classes that we were caring about. So the idea is OK, Well, you want adventure party. Well, you need to have your wizard. You need to have your</v>
+
+00:06:22.820 --> 00:06:39.560
+<v Mark Rosewater>OHH, and you need to have your cleric and need to have your warrior. And so the that that that idea it, it happened pretty early on. It was within the first month for sure, maybe even the first couple of weeks.</v>
+
+00:06:41.040 --> 00:07:11.320
+<v Mark Rosewater>Now, one of the things I will say about Party is that magic tends to love 5. We have 5 colors, and because we have to sort of chop things into colors, it really, really leans you towards wanting to have 5:00. So we realized that you could line up all the creature types with the color Wizards, you know, you thought of as being blue and rogues are black and clerics are white and warriors are red.</v>
+
+00:07:11.780 --> 00:07:41.590
+<v Mark Rosewater>That left green is sort of the odd color out. So we're like, well, OK, what's the what's another thing that you might find adventure party and druid was the thing we came up, you know, but a couple things. One is druid didn't feel quite on par with the other four. And what we found was when you try to do the scaling things, force sort of felt right were five. It was a little harder to balance them because basically the idea is you had to make</v>
+
+00:07:41.800 --> 00:07:49.690
+<v Mark Rosewater>that could go from 1:00 to 4:00, or if you have 5 things, one to five. And balancing 1 to 5 was a lot trickier than balancing 1 to 4.</v>
+
+00:07:50.920 --> 00:08:02.690
+<v Mark Rosewater>So we decided that what the set wanted was it wanted for. But the tricky thing about that is OK, well, how do you do 4 and divvy it up into five? How do you split four things into 5 categories?</v>
+
+00:08:04.100 --> 00:08:34.050
+<v Mark Rosewater>And we explored a bunch of different things. But the thing that we finally came to was don't split four among four. Split, I'm sorry, don't split four. Don't split four among 5, split four among four. So what we did is we said, OK, we're going to take one of the colors out of the mix, green, because that was the color that like didn't connect in the 1st place, like every color had. And So what we did is we said, OK, we're going to take each color and give it a primary Class, A secondary Class, A tertiary class, and then an absent class. Meaning in each</v>
+
+00:08:34.120 --> 00:08:40.850
+<v Mark Rosewater>color, something would be the thing that's most important of second importance, of third importance, and then wouldn't be there.</v>
+
+00:08:42.210 --> 00:09:12.150
+<v Mark Rosewater>And that also meant that for each of the four classes, they would be primary in one color, secondary in one color, tertiary in one color, and absent in one color. And since you have four colors and four categories, that fits perfectly in. So what we did was white was primarily cleric, secondary warrior, tertiary wizard, and it was absence in rogues, blue was primary, wizard, secondary rogues, tertiary cleric absent. In warriors, black was primary</v>
+
+00:09:12.220 --> 00:09:43.860
+<v Mark Rosewater>vogue, secondary cleric, tertiary warrior, absent wizard, and red was primary warrior, secondary wizard, tertiary rogue, absent cleric. So by the way, what we found was the the primary was pretty easy mostly. For example, when you take a wizard, wizard shows up first in blue and 2nd in red, I think. So we put it in this first and blue Claire showed up in white and black for primary and whites would put that in white. Rogue show up in black and blue, but primarily in black. So put that there and warriors show up in red and white</v>
+
+00:09:43.960 --> 00:10:14.000
+<v Mark Rosewater>or I say red and green the most. Although as we've done more warriors, they've started showing up more in white early on. The reason warriors didn't show up in white is soldiers tend to be in white, but we've more and more warriors have gotten their way into white. So anyway, what we said is, OK, let's take the primary will be the color that doesn't the most, but the in the secondary with the color that you second associate with that, right? So warriors have been showing more in white. So we second white rogues make sense in blue, black and blue rogues clerks makes sense in black because black and white and blue.</v>
+
+00:10:14.260 --> 00:10:45.310
+<v Mark Rosewater>And then wizard makes sense in red because blue and red are Wizards. And then the tertiary was what what next did is we figured out the absent 1 meaning if it if you had to not have something that made sense. And then we we figured out the apps and says and then the tertiaries kind of filled in. It's not like, for example, Reds, not particularly, but rogues is being tortured and rogue, it's like, well, it's not known for clerics easier, but it's like a rogue made more sense than red than a cleric made in red. So, and then what we did with green</v>
+
+00:10:45.480 --> 00:11:15.470
+<v Mark Rosewater>was we made green primary and secondary, none of them but tertiary and all of them meaning green is the only color we're all of them showed up, but none of them showed up in large number. So one of the things we had to do is in order to make the Asfan work is we needed to have enough of the primary creatures show up in the color. I think when we turned it over, we had three Commons and two uncommons. And then whatever rares, mythic bears made sense. And I think when the dust settled, I think there was</v>
+
+00:11:15.540 --> 00:11:28.440
+<v Mark Rosewater>or Commons and three uncommons, although I think red is 4 uncommons of their primary. Basically what happened was it just turned out that the as fan you needed overall on the set was a little bit higher than we realized, and so</v>
+
+00:11:29.850 --> 00:11:31.040
+<v Mark Rosewater>we did that.</v>
+
+00:11:32.220 --> 00:11:43.310
+<v Mark Rosewater>Now, we explored a bunch of things with party. There's a bunch of different ways to access party. Like the easiest was sort of scaling stuff. So we knew that we wanted to do scaling.</v>
+
+00:11:45.170 --> 00:12:14.480
+<v Mark Rosewater>We knew that we wanted to do scaling both creatures and spells. The nice thing about scaling creatures was the creature could be one of the four. So at bare minimum, if you did like an enter the battlefield effect, what always at least was one right, because it got got account itself. We're spells sort of could be 0. And so we want to be careful not to make too many of those just because they're dead in your hand if you don't have creatures on the right creatures on the board.</v>
+
+00:12:15.280 --> 00:12:45.510
+<v Mark Rosewater>And so, but we made creatures who made spells and then we messed around a little bit. We have cards to get cheaper. If you have a certain party, your for your party members. We did a little bit of threshold hope like full party, which meant that you got an extra bonus if you had all four. Oh, I should mention, by the way, when we first started playtesting party originally, it didn't scale. Originally, it was either was on or off and it was on if you had a full party and off if he didn't. And what we found was that just unattainable. I mean, nothing</v>
+
+00:12:45.580 --> 00:13:01.720
+<v Mark Rosewater>never happened, but it was very hard to do. So that's when we came up with the idea of scaling. So like, well, there's a reward, but as you get more of them and then, and we mostly did this at rare, there's the full party ones where like they really upgrade when you get them to full. So there's exciting reason that gives you a real challenge to try to make that happen.</v>
+
+00:13:04.420 --> 00:13:21.650
+<v Mark Rosewater>What else about party? The party said party was in pretty early and didn't change all that much. The biggest change probably for party was we did not envision design do a lot of tribal.</v>
+
+00:13:23.020 --> 00:13:46.780
+<v Mark Rosewater>We, for example, we we had party which cared about one of each, but we didn't do a lot with the individual classes. That's something such as I really played out the idea that ohh, there's a cleric deck, ohh, there's a rogue deck, Ohh, there's a wizard deck, ohh, there's a warrior deck. That was something that got played up more in set design. I mean, we had the components there, but set design really decided it was something they wanted to do and and pushed archetypes. For example,</v>
+
+00:13:47.890 --> 00:14:17.420
+<v Mark Rosewater>if you draft, you know, say blue black, Oh, well, probably what you're drafting is a rogue archetype. And then you're more trying to want to pick up rogues and stuff and then other combinations. You might want to play more party and then you know that that's changing up how you draft. Now we did talk about when we were making party of the idea of did you want to have things that were more than one class type? So for example, you know, do you want to have a warrior wizard, you know, or</v>
+
+00:14:17.740 --> 00:14:26.890
+<v Mark Rosewater>are rogue, cleric or whatever. There's some flavour waste. You can crisscross them. We ended up choosing not to do that. Although set design</v>
+
+00:14:28.390 --> 00:14:45.970
+<v Mark Rosewater>that we tried, we tried the the 2 ones in vision design. They didn't end up really working well. Well, well sorry they made it too easy to ramp. And then what happened was we had a cost the party things, assuming you had those, and if you didn't have it, party got really weak. And so we took those out.</v>
+
+00:14:47.290 --> 00:15:09.450
+<v Mark Rosewater>The full party stuff. Ohh, sorry. The inset design they made the ones that have all four, there's three cards, common artifact and uncommon green creature in a rare green creature that beyond whatever their whatever they are, they they have all four class types. So the idea is they will help you sort of get to your full party</v>
+
+00:15:10.850 --> 00:15:41.010
+<v Mark Rosewater>and the common one is an artifact that also fixes your mana cause party makes you want to play more more colors. OK, so that my friends, is party. OK, so let's now talk about mortal double faced cards. So this is a very interesting story. In fact, how much time do I have? OK, here's what I'm going to do. I'm going to save this story for the next time because most of those cards over long story. So instead, I'm going to talk about landfall and kicker and then I will save.</v>
+
+00:15:41.490 --> 00:15:58.160
+<v Mark Rosewater>I'm seeing that I don't have enough time, I think to do all to do both of these. And I think model is is truly the the the longer story. So let's talk about landfall. OK, so when we made original Zendikar, one of the things, so the story of original Zendikar was</v>
+
+00:15:59.630 --> 00:16:04.580
+<v Mark Rosewater>Bill Rose, who's, who's our VP, who was the VP at the time. We made tender car.</v>
+
+00:16:05.900 --> 00:16:35.790
+<v Mark Rosewater>He wasn't sure about the land theme. So what he said to me is, OK, Mark, I'll give you, I think he gave me 3 months. This is back when design was a year long. I'll give you 3 months. At the end of three months, if you haven't proven to me that, that, that this, you know, if you haven't sort of made something that, that I think exciting, we're going to audible and do something else. We're not going to do the land world. And so I spent, I, my team spent those, those three months like, like just looking at every land mechanic and we, everything, we just, we, we did every possible thing.</v>
+
+00:16:35.920 --> 00:17:05.690
+<v Mark Rosewater>And the result that came out of it was landfall, which we really liked. And you know, landfall has this really fun Ness of just saying, Hey, I reward you for playing land, which is something you do anyway, but it's just, it's got kind of a cool thing and it makes playing land. One of the things I love about landfall is normally in magic, when you draw land late game, you kind of, you know, curse under your breath, like, oh, land, I don't need the land. But in Zendikar and with landfall, it's like, oh, I drew a land. Ooh, I'm</v>
+
+00:17:05.890 --> 00:17:29.310
+<v Mark Rosewater>like, I remember there was a game as the play test where I was like wanting to find the lands. Late game. I'm like, oh, if only I can get a land. I'm like, how often late game am I praying for a land? How often does that happen? And then maybe realize we were on, we were on something good. So anyway, we did Landfall. Landfall was in original Zendikar, and then we brought it back in Battle for Zendikar, though weakened a little bit. I'll get to that in a second.</v>
+
+00:17:30.650 --> 00:18:00.620
+<v Mark Rosewater>And so when we were talking about what to do, like I, I think some worlds have a mechanical connection that are just so tight that the expectation of it being there is the Super high. And I think Landfall and Zenekar is just that, that it's all about lands. Landfall is just the most awesome land mechanic. You know, we, I remember we did battle for Zendikar. We talked about trying to do a new land mechanic and we're like, why, why are we like, this is such an awesome mechanic. Landfall is such a really clean, simple, elegant</v>
+
+00:18:00.690 --> 00:18:03.190
+<v Mark Rosewater>one mechanic. So</v>
+
+00:18:03.850 --> 00:18:34.460
+<v Mark Rosewater>it was pretty clear that we wanted to bring Landfall back. It's so iconic and so connected as in the car. And then I had a long chat with Eric. So Erik Lauer was the lead set designer. I was, I was handing off the file to Eric and Eric said that since we weren't going to have fetched lands, which is one of the things that really, really powered up Landfall in original Zendikar, that we probably could be more aggressive than we had been in Battle for Zendikar with our Landfall card. So if you notice that one of the things that we definitely did is we were</v>
+
+00:18:34.550 --> 00:18:48.250
+<v Mark Rosewater>a bit more aggressive, like the Landfall card should feel a little bit more like original Zendikar Landfall rather than battle for battle for that car landfall. So I was happy to have that back. OK, so</v>
+
+00:18:50.230 --> 00:19:19.860
+<v Mark Rosewater>the last mechanic after, so we had party, we had landfall, we had model double faced cards, which I said I'll get you next time. And the last mechanic we had was Titan. Oh, I'm sorry. Actually we had two other mechanics, neither of which ended up in the set. We had Titan. So Titan was was basically a kicker variant, except it's not quite a kicker very close to kicker. What it was is kicker. Sorry, Titan spells had a cost</v>
+
+00:19:19.980 --> 00:19:50.440
+<v Mark Rosewater>that was all colorless 7 men or more. And if you paid the Titan cost, it allows you to cast a spell and then it sort of had a bigger effect on it. So a it meant that you you no longer need to pay the coward man and just had to pay 7 or 8, whatever it was. And then you, you, you kind of got like a kick spell, which just did a bit bigger effect. And the flavor that I liked about Titan was I liked that it made a little bit of a nod to the Eldrazi in a way that sort of said, OK, well now the Drazi once we're here but</v>
+
+00:19:50.520 --> 00:20:17.950
+<v Mark Rosewater>aren't here anymore. I I like the idea of we weren't gonna have creatures that will draws you in this app. But I liked having something that sort of nodded a little bit toward the old rosy. But what happened was when this got into set design. Eric was like, well, original Zendikar had kick her in it kickers just a little bit more flexible than Titan. And so he ended up deciding to put Titan. I just take taken out and put kicker in and so.</v>
+
+00:20:18.970 --> 00:20:20.720
+<v Mark Rosewater>Titan was never to be</v>
+
+00:20:22.250 --> 00:20:26.060
+<v Mark Rosewater>If, by the way, Uh, I, there's an article that,</v>
+
+00:20:26.780 --> 00:20:56.550
+<v Mark Rosewater>ohh, has it gone up yet? There's an article. Actually, it's funny, I think I write my articles farther ahead than I record my podcast. So there's an article coming up. I don't think it's out yet. When you guys will hear this, where I, when we hand off vision into set design, I, we produce a document in the document I have, I will have sample cards and there's some Titan cards in there if you want to see him. So if you want to see what we're up to. OK, so the other mechanic that we had made</v>
+
+00:20:56.720 --> 00:21:27.100
+<v Mark Rosewater>for the SAT was Monstrosity. So monstrosity originally appeared in Pharos and the idea is it's mechanic where you can pay mana to upgrade a creature. It's got Metrocity and and then you upgrade a creature by giving an N + 1 + 1 counters. But that you can only do that once. Once it's monstrous, you can no longer upgrade. So he just can upgrade once. And Eric and Jenna, who's the creative person for the set, wanted to</v>
+
+00:21:27.370 --> 00:21:34.130
+<v Mark Rosewater>we're interested in the idea of that monstrosity might make sense with the world. And so Eric had suggested that. So what we had done was</v>
+
+00:21:35.830 --> 00:22:01.700
+<v Mark Rosewater>we spent some time on the vision design team trying to think of ways just evolve monstrosity a little bit. So we ended up coming with two ways. One was that we had a monstrous cards or monstrosity cards with two different monstrosity costs. So the idea was there's a smaller monstrosity cost in the bigger 1. So for example, see the example I gave him my file was</v>
+
+00:22:02.440 --> 00:22:20.810
+<v Mark Rosewater>cave lion. So it's a 22 for one white man and it says 2 W monstrosity 25W52 and a white monstrosity 2 five and a white monstrosity 4. And then when carnage becomes monstrous you may destroy target artifact or enchantment. So the idea is that</v>
+
+00:22:22.300 --> 00:22:51.880
+<v Mark Rosewater>if you want to spend for one for one white man, you get a 22 for two in a white, you can upgrade it, put 2 plus is going to make it a four four. Or if you wait till you're 6 mana, you can turn into a 66. But you can't. You have to choose the path you go down. We also made some spells that cared if you were monstrous. So the idea was they were boosted if you if you were targeting A monstrous creature. Anyway, we put those in the set. Eric ended up just, once Titan became kicker,</v>
+
+00:22:52.540 --> 00:23:09.130
+<v Mark Rosewater>a lot of the value that monitors have had, it was kind of filling in the gap between, you know, some lower stuff and your higher Titan costs. But when Titan went away, it wasn't really needed anymore, so they brought that back out. So Monstrosity got removed.</v>
+
+00:23:12.060 --> 00:23:13.550
+<v Mark Rosewater>What else? So</v>
+
+00:23:14.350 --> 00:23:20.720
+<v Mark Rosewater>do I have time to tell them modal double faced cards? OK, maybe I do, maybe I do. Maybe we'll get this all into one podcast,</v>
+
+00:23:22.160 --> 00:23:52.410
+<v Mark Rosewater>although it's a really good story. Can I, can I do it justice in well, OK, I, I will, I will try to tell the story. I I will not go into grandiose version, but maybe I didn't have maybe it's not a 30 minute story to begin with. OK, so the story of modal double faced cards is in industry. We were trying to figure out how to do werewolves. Tom LaPille, when my team member suggested something they had done in dual Masters were the cards were double faced and the idea was ohh, one side the human and one side they'll wear wolf and it changes back and forth.</v>
+
+00:23:53.090 --> 00:24:23.600
+<v Mark Rosewater>So while we were making the transforming double faced cards, we stumble upon the idea of the modal double faced cards. So model double faced cards is it's a double faced card. Now, a transforming card you play site A and then on the battlefield you can turn into side B, sometimes back into side A. A. A modal double faced card is 1 in which you can cast either side. It doesn't change between the sides once it's on the battlefield, that's what it is. Once you choose it, there's no changing it though. I mean, you could bounce it or something, but there's no, the card itself does not transform it anyway.</v>
+
+00:24:24.240 --> 00:24:52.430
+<v Mark Rosewater>So terminology wise, model face cards we call MFC's, transforming a double faced cards we call TFC's. And if you just want to talk about all of them as a group, that there's DFC's double faced cards means both the subsections. But if you, if you mean a specific subsection of it, you refer to them as transforming or modal appropriately enough. So I so original industrial, we made this mechanic and they're just sitting in my back pocket just waiting for a place to use it. And so</v>
+
+00:24:55.510 --> 00:25:12.520
+<v Mark Rosewater>eventually I was in a meeting where we were planning the future and I said, OK, because Aaron had asked me if there was a mechanic that I'd like to build a world around. And I said yes, yes, there is</v>
+
+00:25:14.700 --> 00:25:17.300
+<v Mark Rosewater>the the model double face cards. And so</v>
+
+00:25:18.290 --> 00:25:28.940
+<v Mark Rosewater>the set that I was given was Strixhaven. So Strixhaven was the I, I won't get too much into orchestra saving his in the future, but</v>
+
+00:25:30.280 --> 00:26:00.650
+<v Mark Rosewater>the original, a lot of the stuff we had done in Strixhaven was designed to take advantage of, of, of of motor double faced cards. But there were some worry, even though double faced cards were a big hit and split cards were a big hit, and this was kind of a cross between the two. There was concerns that, well, just because people like those individually doesn't mean that together there's something exciting and there there's some fitness to it, obviously, like with double faced cards. So Aaron Forsythe</v>
+
+00:26:00.720 --> 00:26:30.180
+<v Mark Rosewater>boss had asked if I would put together a exploratory group to design some of the modal double faced cards so that we could show them off because there was, there was some. Normally what happens is people, you know, in the pit get sort of worried and then it kind of trickles off and then the, the upper management gets over. We're hearing concerns, you know, And so Aaron wanted to nip that in the bud. And so like, OK, go make some cards. So I and my team went and made some cards. And then once we did that, once people saw them, it, it definitely sort of</v>
+
+00:26:31.130 --> 00:27:01.040
+<v Mark Rosewater>calm people down some. But while I was doing that, I, I didn't really realize the, the amount of design space in modal double faced cards. So I started designing them. So the rules for mortal double faced cards is that they, they're not split cards. So split cards are instants and sorceries. So the, the, the rules for modifying cars, at least one side needs to be a permanent. The other side can be a spell, but doesn't have to be both sides can be permanent. And the idea was that you make a decision and then you play it</v>
+
+00:27:01.130 --> 00:27:05.150
+<v Mark Rosewater>either direction. That that was how modulus cards were made.</v>
+
+00:27:06.600 --> 00:27:37.270
+<v Mark Rosewater>Ohh. Originally, by the way, the plan was to make them like split cards where in every zone other than battlefield and the stack, they were both things much how split cards were. That ended up being too much of A rules headache and cause programming issues. And anyway had all had all sorts of problems. So we ended up treating them like double faced cards, like transforming double faced cards. Meaning that when it's not on the battlefield or in the stack, it is just it's A side. It's it's front side. And you'll notice the upper left hand corner,</v>
+
+00:27:37.370 --> 00:27:47.840
+<v Mark Rosewater>there's a little triangle for the A side and two triangles for the B side. So you know which side it is. And then we put information in the bottom to tell you what's in the opposite side, so you have some information without having to flip the card over</v>
+
+00:27:50.010 --> 00:28:19.780
+<v Mark Rosewater>anyway. So when I was making the cards, I realized that there's a lot of really cool things we could do. And one of the things that I, well, there's a lot of good things that have come from the block system going away to the three in one system we use now. But the, the years don't quite have the connectivity they once did. Because Once Upon a time it's like, oh, we're on this world and we'll use these mechanics and like it just the year was more connected.</v>
+
+00:28:19.950 --> 00:28:49.850
+<v Mark Rosewater>Now people got bored of it quicker, obviously, and there's reasons we changed it, but it did help make a cohesiveness. So one of the things I've been looking for was trying to find ways to connect the three sets, the three, you know, the 39 core sets in the sort of the magic year, the, the fall using Northern hemispheres here, the fall, the winter, the spring, those three sets, I'm linking them together. And so I realized that there's something like once I realized that we could do maybe double faced</v>
+
+00:28:49.960 --> 00:29:20.420
+<v Mark Rosewater>words, like they broke into a bunch of different categories and one of the categories was land on the back. And like, wow, that's perfect for Zendikar. And we likewise figure stuff out for the other side. I'm not gonna talk about that right now, but for those who didn't know, their modal double faced cards in Zendikar Rising and Kaldheim and Strixhaven, each one of them does them differently and plays into the the themes of that set. But there's cool stuff coming. But anyway, for Zendikar Rising, what I realized was there's something really cool</v>
+
+00:29:20.490 --> 00:29:36.180
+<v Mark Rosewater>on a spell that could be a land. And the idea is, ohh, here's a spell and in a pinch, if you need land, it's a land so you can play it. They're not funny. There's a big question of how much land you condit has versus not land</v>
+
+00:29:37.520 --> 00:29:51.000
+<v Mark Rosewater>because on some level, yes, their land, if you need them, their lands, but they're also spells. And so you gotta be careful not to like cast a spell and then not have a land drops you need. So you don't wanna come as a full land, but you can kind of as a a decent portion of land.</v>
+
+00:29:52.430 --> 00:30:18.720
+<v Mark Rosewater>But anyway, so we decided that we wanted to have land. So the rule we set for ourselves was the backside would tap for one color and at lower rarities it would come and play tapped. And that a higher rarities there'll be options should come and play untapped. 01 of the things that happened when I did that team that Aaron asked me to do is we sort of solidified the double face card. So way, way back when we first made</v>
+
+00:30:20.190 --> 00:30:50.710
+<v Mark Rosewater>an industry and we first started making the modal double faced cards, the the dual land seemed very clear, like it's kind of like kind of what a fetch land was meant to be in that, ohh, it's a dual land, but you got to choose a color. And then it's only that color, which is kind of like, especially ironically, fetchlands went and fetched the land out of your library, not because it was trying to do that as much as how else can we get you one color land? Well, we'll go fetch it out of your deck was the solution at the time. But anyway, these were quite exciting and those came in untapped.</v>
+
+00:30:50.780 --> 00:31:21.120
+<v Mark Rosewater>And then there's a mythic rare cycle that set design created. We didn't make that you can pay three life have come untapped that they designed. The other thing that happened was when we made model double faced cards, we we did have some in common in set design. They decided that they wanted to have a bunch of them, but not a common. So they ended up moving the Commons ones up to uncommon. So there's a bunch of uncommon, but they really did play into like land on one side, instant on the other side, land on one side, sorcery land on one side,</v>
+
+00:31:21.200 --> 00:31:33.070
+<v Mark Rosewater>teacher Lana one side, land on the other side. So we we played around in most of the spaces. I guess there's a a few things we didn't do that in theory, one day we could do. But anyway, so</v>
+
+00:31:34.660 --> 00:32:04.330
+<v Mark Rosewater>I know we did some play test ahead of time and the the model double face cards were very popular in the play tests. And so it ended up becoming a thing. Like I said, it didn't start and end the car, but ended up in the car. And one of the nice things about them is Zendikar is this this world where sometimes late game you actually want to land. So not only can you play them as lands early, but late game sometimes like, oh, where I really need a land, you can play them as land. So it</v>
+
+00:32:04.610 --> 00:32:22.540
+<v Mark Rosewater>does kind of interesting double duty at both ends of the spectrum as far as early and late game. But anyway, that's double faced card. So I'm I'm quite excited for people to play with this set. There's a lot going on. I really like the mix of all the different components to it. It definitely is something that</v>
+
+00:32:24.340 --> 00:32:54.130
+<v Mark Rosewater>like I said when we set out to make Zendikar return to Zendikar, like we ended up bringing 2 mechanics that were from Zendikar. So landfall kicker that were originally in the car and I feel that ohh let me explain something real quick about party. So when I made party, when we made party in vision design, the original plan was every wizard, every warrior, every rogue, every cleric would be an ally and every ally in the set was either a wizard, a warrior, a rogue, or cleric. The idea was one for one, because I know Alex is a very popular</v>
+
+00:32:54.290 --> 00:32:58.750
+<v Mark Rosewater>and I wanted to make sure that we could make the set backward compatible with all the Allied acts that were out there.</v>
+
+00:32:59.700 --> 00:33:19.290
+<v Mark Rosewater>The problem we ran into was, you know, they overlap. The reason they had to be on the same card was they overlap like the the adventure party theme is the thing that we use to that's what the allies were, right? The the the parties playing into the same thing allies were. So anyway,</v>
+
+00:33:21.650 --> 00:33:30.650
+<v Mark Rosewater>what we did was we, we put allies on them. But editing ended up coming to me. And the problem was,</v>
+
+00:33:32.070 --> 00:33:49.510
+<v Mark Rosewater>let's say you had a legendary creature. So it's legendary, It's a creature. Let's just say it's human, it's a human wizard. Ally. It didn't fit. Ally was just a little bit too much to fit on the line. So I was like, well, well, we can't put all on the legendary creatures and like,</v>
+
+00:33:50.160 --> 00:34:20.180
+<v Mark Rosewater>ohh, OK, well could we just put him on the non legendary creatures? And like, it's kind of weird. The clearly the ones that are legendary, if the other ones are allies, these would be allies. And the problem was the set didn't care about allies. There was no ally tribal in it because we were playing with party and party was our tribal mechanic. So we ended up having to cut the allies on on the time. The Tajiri does reference allies, but we had to end up cutting ally on the type line. It made me sad. I know it makes some of you sad. It was my intent</v>
+
+00:34:20.250 --> 00:34:50.730
+<v Mark Rosewater>have the parting out like be allies and I hoped we just squeeze them in and just have some extra tax but it didn't end up working out. But anyway that my friends are all the highlights of how we designed Zendikar Rising. So anyway I hope you guys enjoyed it. I had a lot of fun making the set. I hope you guys have a lot of fun playing the set. So anyway I am not my desk though so we all know that means these are the end of my drive to work. So instead of talking Magic, it's time for me</v>
+
+00:34:50.860 --> 00:34:56.430
+<v Mark Rosewater>could be making Magic. So I hope you guys enjoyed the the story of Zendikar Rising and I'll see you all next time.</v>

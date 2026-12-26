@@ -1,0 +1,277 @@
+WEBVTT
+
+00:00:00.920 --> 00:00:31.300
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so today I'm going to take a look at the color pie of Planar Chaos. OK, so many years ago we made a set where it was part of the Time Spiral block. Time Spiral was the past, Future Sight was the future, and I was trying to figure out how to make Planar Chaos for the present. But the president is a hard concept since all sets are the present.</v>
+
+00:00:31.410 --> 00:00:50.750
+<v Mark Rosewater>And so we came up with this idea of an alternate reality. So one of the big concepts behind it was what if magic were a little different? And the main thing we changed is we said, well, what if the colors all have the same philosophies, but they've been represented mechanically a little bit differently. And so we,</v>
+
+00:00:51.850 --> 00:01:22.160
+<v Mark Rosewater>we did that. We, we made a set in which the color pie was different than the normal color pie. This has caused all sorts of confusion because some of the things we did there we would later go on to do, some of them we would definitely were experimenting a little bit. So some of them actually became real, if you will. But some of them was us trying something that we never went back to. That was not really, that was just experimenting with something. And it's not really what the code is. It's this alternate version that we've never done, you know, since since we did it here.</v>
+
+00:01:22.770 --> 00:01:52.140
+<v Mark Rosewater>So anyway, I thought I'd walk through the color pie today and talk about what we did and how we moved things and why we moved things and then talk a little bit about like what ended up going in that direction and what didn't. OK, so first I'm going to talk about the creature mechanics. Some of these at the time we're named and some of them were not named interestingly, although many of them were later named. OK, so first up, we have fear. So for those who don't remember, fear was a mechanic that I mean it's first showed up in alpha on a card.</v>
+
+00:01:52.260 --> 00:02:04.060
+<v Mark Rosewater>Don't fear. It wasn't named fear for awhile and fear is a weird name for it anyway. But it says this creature can't be blocked except by artifact creatures and red creature or red creature. It's not recreation or black preachers</v>
+
+00:02:05.640 --> 00:02:35.500
+<v Mark Rosewater>normal fear is right. You can only black by artifact creatures or black preachers in planar chaos. We said, well, what if fear instead of being a black thing, was a red thing? So the idea is, you know, but we did change so it can only be black artifacts or red creatures. Interestingly, I think the reason we did that was red has a lot of panic effects that can affect emotions. Well, what does this representative you sort of the reason you're not blockable is you're manipulating their emotions. But you know, maybe fellow</v>
+
+00:02:35.570 --> 00:03:06.000
+<v Mark Rosewater>that mages, it's harder to manipulate their emotions than than everybody else. And then I guess artifact creatures don't have emotions. But anyway, interestingly, fear would later become intimidate and intimidate was exactly this before we said, well, let's just make fear into let's apply to all colors. And so intimidate just said I can't be blocked by artifact creatures or my color, whatever my color is. And interestingly, we put intimidate in black and red. So this this is very much</v>
+
+00:03:06.070 --> 00:03:08.570
+<v Mark Rosewater>I started hinting at where we would go</v>
+
+00:03:09.380 --> 00:03:39.370
+<v Mark Rosewater>Next up first strike. So first strike is normally in white and red in planar chaos. We moved into black. Now black has always been like tertiary and 1st strike. It showed up actually an alpha on black knight and occasionally on like usually it's on nights we do it every once in a while we do it on black. The idea here is what if just that was, you know what I first like in red and white? It's more like prowess, right? The reason that I'm I hit you first that I'm a better fighter than you like. Well, maybe in black</v>
+
+00:03:39.490 --> 00:03:46.270
+<v Mark Rosewater>we're more like I, I'm not so honorable and how I fight and I, I, I get that cheap shot in fast before you realize what's going on.</v>
+
+00:03:48.060 --> 00:04:18.010
+<v Mark Rosewater>First records kind of stayed tertiary and black. So this this is something that we, well, we didn't play our chaos. We do occasionally, but it didn't, it hasn't really changed since then. Flying normally flying was primary blue and we decided in planar chaos, really what we did is not so much that we changed what flying was. We kind of needed flying to exist in the colors that existed. Really what we did is we shifted kind of the color</v>
+
+00:04:18.090 --> 00:04:47.990
+<v Mark Rosewater>that was worse at flying from green to red. And so we did let green have some flying in planar chaos and green normally doesn't get much flying. Once again, flying tertiary and green every once in a while when it really makes sense, there's a cycle of Dragons or something, green gets flying every once in a blue moon. But here we gave green a little bit more. So we instead of blue being number one, we made everybody but red kind of equally. And really what that meant was blue, white and black that normally get flying had it, but green had flying.</v>
+
+00:04:48.100 --> 00:04:49.410
+<v Mark Rosewater>A lot of times it doesn't.</v>
+
+00:04:50.490 --> 00:05:00.900
+<v Mark Rosewater>Next up haste. So haste at the time was just in red and so we changed it to green haha. And I think we were playing with the idea of</v>
+
+00:05:02.360 --> 00:05:32.430
+<v Mark Rosewater>part of the way we we tend to play haste is you're so focused that you're not, you know, somebody sickness doesn't disorient you. And we're like, OK, green could do that as well as red. Interestingly, after this, we ended up putting hey secondary in black and then we put hey tertiary in green. And then recently, a couple years ago, we just said, you know what? Green can be secondary in haste. So green. So green is the #2 black. Black still has its secondary, but not as much as green. So green is kind of #2 at in black #3</v>
+
+00:05:32.840 --> 00:05:56.730
+<v Mark Rosewater>so This Is Us definitely hinting at the future. Not that we, not that we always knew the future, but us hinting at what made sense. And that turned out to be the future regeneration, which is something we didn't black and green we did in white. I mean, I think white has a lot of defensive qualities to it. And white had a lot of healing flavor. So if you think of her generation as healing, which is what we, how we flavor it in green, it makes just as much sense in white.</v>
+
+00:05:57.930 --> 00:06:17.620
+<v Mark Rosewater>And so, and in some ways we've now we've got rid of regeneration. Instead we do a temporary indestructible and white is one of the colors that does indestructible. Black is more the temporary indestructible color than white, but it is something white can do. So This Is Us, you know, it's playing in space that we we still play with a little bit.</v>
+
+00:06:18.510 --> 00:06:39.980
+<v Mark Rosewater>Next up, it's funny, at the time we just called this spirit link. We now know his life link and life link was thought as being a white thing. So in this set we put it in black. Interestingly, the the very first creature that ever had the lifelink ability was in a Arabian Nights on a black card. El Hajjaj, I think it was called.</v>
+
+00:06:41.520 --> 00:07:08.450
+<v Mark Rosewater>So the flavor here was Hey, spirit link has a lot of similar flavor to draining life. What if we put it in black? Interestingly, in future sight, which would be the next set, we would keyword this ability and we did ended up putting in we put lifelink in black. So in some ways This Is Us teasing of something that we pay off right away, which is what if it were black and then the next set is it could be it's black. So,</v>
+
+00:07:09.860 --> 00:07:39.050
+<v Mark Rosewater>but I guess we were just playing around something that we knew we were going to introduce trample. So trample at the time was agreement still primary in green. Here we changed it to red. And the idea being that, you know, red is probably second most in size and it has an aggressive quality that makes sense with trample, ironically and ironically. But this is another case where we would later go on to make red secondary and trample. So red just trample all the time now. So you know, this isn't such a weird thing.</v>
+
+00:07:39.950 --> 00:07:45.220
+<v Mark Rosewater>Next, what what we that at a time called untargeted ability, we now would probably call hex proof</v>
+
+00:07:46.600 --> 00:07:52.190
+<v Mark Rosewater>or actually sorry at the time Untouchable is more like shroud. I mean, nobody can target me.</v>
+
+00:07:53.510 --> 00:08:02.420
+<v Mark Rosewater>So I think when we first made the card at the time, blue and green were kind of were hex proof types of spells went and we put in white.</v>
+
+00:08:03.960 --> 00:08:33.650
+<v Mark Rosewater>It is interesting that hex proof, which is sort of the modern day or war war, I guess. I guess it's better question ward, which is kind of the modern day in this. I mean, hexproof as well, hexproof stills and green and blue. But we have started putting award in white. And so the idea of white having protection qualities to keep getting targeted. There's plenty flavorful and white next vigilance. So Vigilance at the time was in white. We decided to put it in blue in Planar Chaos,</v>
+
+00:08:33.970 --> 00:08:47.390
+<v Mark Rosewater>and the idea was blue had had vigilance really early on. There was a card I think in like Legends where it had vigilance and blue has the ability to untap itself. It can have creatures that can untap itself, so vigilance isn't that far away from untapping yourself.</v>
+
+00:08:48.800 --> 00:09:05.910
+<v Mark Rosewater>Interestingly, in Future Sight, we then looked. We did. Keyword or not. Sorry, Vigilance wasn't keyword. Vigilance was already keyword. But in Future Sight we started talking about do we want to branch out? What could have certain abilities and vigilance. We ended up making secondary and green,</v>
+
+00:09:07.380 --> 00:09:38.730
+<v Mark Rosewater>but very recently, although it's not encouraged yet, but I, I talked about this in my color pie, the mechanical copy article. We are planning or we are, we are currently putting blue vigilance into blue as secondary. So both green and blue will keep vigilant secondary. White will have it private primary, but we are letting blue have some access to vigilance, something play design felt it needed. Like I said, blue can untap itself, so it wasn't that far away from having vigilance. But anyway. So this idea of blue having vigilance once again, us teasing something would come to be</v>
+
+00:09:39.100 --> 00:09:54.410
+<v Mark Rosewater>finally what we of the creature keywords, what we called web at the time, which now we would call reach normally was a green thing. We moved it to red. So the idea at the time was</v>
+
+00:09:55.760 --> 00:10:14.350
+<v Mark Rosewater>we, so we shifted around so that instead of green being the weekend flying color, red was the weakest at flying color. And then to supplement that we gave red reach. So a kind of what we did is we exchanged red and green where red didn't have flying but had reached and green had a little bit of flying. So those two colors were sort of swapped.</v>
+
+00:10:15.980 --> 00:10:26.030
+<v Mark Rosewater>We do interestingly, we do reach red is secondary in reach. We do occasionally do reach in red. So it's interesting to note so that like of all the abilities</v>
+
+00:10:28.030 --> 00:10:56.960
+<v Mark Rosewater>Gregory Cap here, fear which now is menace. So fear got replaced by menace. Menace is core in black and red. So red does have that ability. First strike is still red and white. So black is tertiary, but we have not moved there. Haste is now primary red, secondary green and tertiary, not tertiary, secondary black, but green. Once a green is now doing that, generation has gone away. Spirit link is now white and black. The life link is not white and black. Trample is now red and green.</v>
+
+00:10:58.780 --> 00:11:28.050
+<v Mark Rosewater>We have various untamed Wilds like Ward. So white does have access to untargeted some kinds of untouchability. Vigilance is now in blue. Reach now is secondary in red. So it's interesting that a lot of what we did on the on the creature keywords would come to pass because one of the things that was interesting at the time was early on in Magic, we really put creature keywords in one color. Like black is fear, vigilance is white, haste is red.</v>
+
+00:11:28.170 --> 00:11:58.470
+<v Mark Rosewater>And what we learned overtime was it was just more valuable to have keywords in more colors. It just gave us more flexibility to do more designs. And we made sure it's not in every color with a few exceptions like flying or flash. Really 3 is where we cap like 3 colors will do something and usually we won't let the other two do it just so it feels like it's, it's mean something in those colors. And even if it's in three colors, usually there's a primary and some secondaries that there's some ranking to how often they do it. But it is interesting</v>
+
+00:11:58.550 --> 00:12:28.210
+<v Mark Rosewater>as we talk about all the creature keywords, how almost all of them, like maybe not first, right, but almost all of them. And interestingly, their first trip was already in two colors. It was one the one that's already in two colors. So we didn't really need the other color. But it is neat to talk about how many of these did eventually go there. OK. But now we get to the half that was a little more us pushing in areas that we didn't follow up on, which is talking about spell abilities. OK, so first up is what we'll bounce</v>
+
+00:12:28.560 --> 00:12:58.520
+<v Mark Rosewater>returning a creature from the battlefield to its owner's hand. So what we we did something interesting on bounce in planar chaos is we said, let's chop it up. What if instead of bounce being one color, saying what if it was two colors? What if white was defensive bounce, meaning could bounce your own stuff and red was offensive bounce. So the idea we liked in white was, well, what if white used to protectively? What if white bunch was a way to sort of save his creatures because whites very defensive and what</v>
+
+00:12:58.590 --> 00:13:28.740
+<v Mark Rosewater>of red use bounce as sort of a means of short-term fixing of problems, right. Red is all about the short term answer. It doesn't think long term. So we're like, OK, it it sort of makes some sense in, you know, the philosophically makes some sense, right. Red trying to solve the problem now, not worrying about tomorrow and and bouncing things is very much worrying about it now like it's going to come back. It's not it's not a long term answer. So philosophically we we thought it made a lot of sense. So interestingly, I just said that not a lot of this</v>
+
+00:13:28.810 --> 00:13:59.070
+<v Mark Rosewater>all things move, but this one did. While blue obviously bounced is still in blue, that that hasn't changed. We have started doing defensive bouts in white. We do let white bounce your own stuff. So that part that we were experimenting with did become part of magic red doing aggressive bounce. When we ended up finding out was it was just too synergistic with red. One Reds things is that I'm the Admiral color and I'm trying to hit you and I'm trying to just get things out of my way, like red trying to do as much damage as fast as possible</v>
+
+00:13:59.150 --> 00:14:29.130
+<v Mark Rosewater>and that tempo based things are just better in red than they are in other places. Blue legged temple, but Blues a slower based deck. So Blues tempo is about getting to a state of control, not about winning quickly. And So what we found was red bounce was just it was it was a little bit too synergistic with what red did philosophically and made a lot of sense, right. It made sense that red did it like philosophically, but it it it mechanically didn't work well. And that's another thing to remember is it's not</v>
+
+00:14:29.200 --> 00:14:41.190
+<v Mark Rosewater>hard to find a way to flavor something. The color pie is pretty flavorful and and there's a lot of flexibility to flavour, but fundamentally the things have to work mechanically or else you know it. It just, it doesn't work out.</v>
+
+00:14:42.220 --> 00:14:49.720
+<v Mark Rosewater>OK, car drawing. Ah, car drawing. Here's one of the ones we went a little off. So car drawing traditionally in blue,</v>
+
+00:14:52.040 --> 00:15:20.300
+<v Mark Rosewater>we use it in blue to represent knowledge. I'm gaining knowledge. But we said, OK, what if instead we put it in green green Green is, I mean, green and black are secondary in car drawing. Normally green car drawing is tied to its creatures for awhile is also tied to land. We stopped doing that just because it made a little too easy to draw things. But anyway, we're like, OK, what if card drawing represented growth rather than represented knowledge</v>
+
+00:15:20.490 --> 00:15:50.080
+<v Mark Rosewater>and greens all about growth. And like I said, green was #2 but it turns out that Green's weakness is its over reliance on creatures or warms weaknesses. And like tying its car drawing as well as its creature destruction to creatures really says, hey, green starts having problems if it doesn't have creatures, it has trouble card flow, it is trouble with answers. And so it really says, OK, green really is over reliant on its creatures. And so giving caring Green without his creatures</v>
+
+00:15:50.490 --> 00:15:59.740
+<v Mark Rosewater>just made it too good. And you can tell like, you know, the card we did card drawing on Harmonized is just a staple in,</v>
+
+00:16:00.710 --> 00:16:30.660
+<v Mark Rosewater>in, in the commander. Like it's, it's, it's, it's a break really. It's not something like what we learned is we let green, I mean, this is one of the lessons of, of, of planar chaos is like, ohh, well, green secondary and car drawing, we'll just change this one aspect like, no, no, no, that one aspect, that restriction, that creature restriction is a big point of, of being green being what it is. And so this is a good example where we were trying to flavor something and flavorwise made sense, but it kind of broke things a little bit and the like green do something that really</v>
+
+00:16:30.730 --> 00:16:32.130
+<v Mark Rosewater>was problematic for green</v>
+
+00:16:34.200 --> 00:16:58.270
+<v Mark Rosewater>next counter spells. So we did something interesting in counter spells, which was we didn't take it out of blue because it was so iconic to blue. What we did instead was we added it to a second color and that color was white. And the basically the idea was, look, white does taxing, so white should be able to do counterspells attacks. I think mana tithe, for example, was in the set. So</v>
+
+00:16:59.630 --> 00:17:29.440
+<v Mark Rosewater>what's that called? It's been one man. They have to pay one or gets countered. 4 spike is the blue, the blue version of the card. And we also did a ohh, we tried to do memory lapse. I think we later did maps in a different set. The idea that I'm countering it, but I'm putting it back in your hand. So I'm not forever stopping, I'm just temporarily stopping. It felt like a very delayed thing. Interestingly, I believe white. I believe white can and is capable color pie wise of doing both those things. Right now</v>
+
+00:17:29.550 --> 00:17:42.140
+<v Mark Rosewater>outside of Planar Chaos, the play design isn't real fond of it and so it's become this thing where I think white can do it color pie wise. Like it doesn't really break anything color pie wise, but</v>
+
+00:17:43.140 --> 00:17:56.750
+<v Mark Rosewater>counterspells have sort of enough issues that just spreading out Congress. The second color decided play design really didn't want to do that. So we haven't done it. I do think it's kind of thing from time to time we can sort of dip our toe in, but it's not something we're really dedicating ourselves to doing</v>
+
+00:17:57.790 --> 00:18:28.020
+<v Mark Rosewater>next damage prevention. So this was something that was was white, white, you know, stopping damage. We ended up putting in green. The reason there is that green has a strong flavor of healing and we're like, OK, well, green can gain life. How how how horrible is it? If you let green stop, you know, stop damage function like healing leaves was healing salve, right? You can either stop damage or gain life. And we're like, OK, we're going. You gain life,</v>
+
+00:18:28.130 --> 00:18:40.280
+<v Mark Rosewater>you know, if we prevent damage. Now this does let you save creatures, but green can like giant growth creatures and green can hexproof creature like Green has ways to sort of already save his creatures from stuff. So</v>
+
+00:18:41.660 --> 00:18:48.430
+<v Mark Rosewater>not what it turned out on that, I mean, but really turned on in this is we've we've moved away from doing damage prevention all that much.</v>
+
+00:18:49.720 --> 00:19:07.820
+<v Mark Rosewater>It's just slows the game down. And it I mean, it's something we do from time to time. It's not something that needs to be in a second color. So while green makes some thematic sense and mechanically it's fine, we just don't we we barely do in white these days. So I do think green would be where we went if it's not in white. It's just not really necessary to do that.</v>
+
+00:19:08.680 --> 00:19:09.370
+<v Mark Rosewater>Um,</v>
+
+00:19:10.360 --> 00:19:18.020
+<v Mark Rosewater>next deflection. So the changing of a spell, normally we do that in red or blue,</v>
+
+00:19:20.040 --> 00:19:33.700
+<v Mark Rosewater>but we decided to let we, we decided there's kind of a mean quality to redirecting. And so we decided to do in black that black deathly does a decent amount of manipulation. And so we decided to let Black do that.</v>
+
+00:19:35.160 --> 00:19:37.020
+<v Mark Rosewater>This is another one of those things where</v>
+
+00:19:38.250 --> 00:20:08.090
+<v Mark Rosewater>in general, part of keeping the color pie unique and different is making sure that each color does something that's unique and so on. Creature abilities, we're willing to stretch a little more. A lot of them are on, I mean, a bunch are on 2, some are on three, like a few like flying, I show up on 4. But but the idea is there's a lot of creatures we have to make the spell effects. Usually there's not as many of them as we need to use. And so we want to be careful. Like how often do you use deflection?</v>
+
+00:20:08.260 --> 00:20:24.390
+<v Mark Rosewater>Maybe once or twice in a year. I'm like, we don't do a lots of deflection effects. So like the fact that two colors already have deflection really means the black that doesn't need it and it just fits better in red and blue. So we put it here in black and it's it's kind of</v>
+
+00:20:25.080 --> 00:20:27.280
+<v Mark Rosewater>a little out of place where we want it to be</v>
+
+00:20:28.150 --> 00:20:49.420
+<v Mark Rosewater>next dehydration effect. So that is an aura that keeps things from untapping it. It's something we do in blue. We need answers in blue, especially in limited to creatures and dehydration is kind of Blues limited answers, creatures that I can put on the creature and sort of locks it down so it can't attack. Often it'll also tap it when it puts it down.</v>
+
+00:20:51.880 --> 00:21:12.730
+<v Mark Rosewater>So we ended up putting in black. I mean, black had had paralyzed in alpha and the idea of like I'm draining your energy or I mean the the reason you like blue is sort of like I'm either I'm freezing you or I'm tiring you out black and just sort of be fatigue, but sort of the idea. So anyway, it made some sense in black. I mean, black</v>
+
+00:21:13.370 --> 00:21:43.600
+<v Mark Rosewater>black doesn't really need this effect. The reason why you really haven't seen this in black is black and kind of just kill things. So like, why, like why do something that maybe can be answered? So black doesn't do a lot of temper answers. White smart king of like I answered it now, but maybe you've answered my answer black just like you know what I'd rather do. I'd rather just kill the creature. And so and dehydration is a pretty important part of blue. Blue doesn't have lots of good answers in limited for creature answers. I mean, it can counter things and bounce things and stuff.</v>
+
+00:21:43.920 --> 00:21:51.260
+<v Mark Rosewater>It is. It's probably Blues number one sort of permanent answer in in limited</v>
+
+00:21:52.430 --> 00:22:04.480
+<v Mark Rosewater>next discard. OK, so discard is a black ability, something that's pretty core to black. We moved in in planar chaos to blue. The idea being</v>
+
+00:22:05.650 --> 00:22:35.840
+<v Mark Rosewater>Lou is the other mental color that you know, interacts with the brain like it mills you, it can lobotomy you, it can extract you take the car out of your. Although blacks is more strict than blue, but blue can definitely, you know, mess with the other player their their mental state and we're like, OK, I guess it makes sense. Blue is like probably a black like the most likely to do a black number one primary in discard. Blue is like, I'll call it tertiary because it's so far away from</v>
+
+00:22:35.910 --> 00:22:52.950
+<v Mark Rosewater>fact that I wouldn't call it secondary. Usually when Blues doing discard, it's like I make you draw and discard cards or something like I'm making you sort of filter cards. Blue doesn't do much straight up discarding and this this sets one of the few places where just did a straight up discard spell.</v>
+
+00:22:54.370 --> 00:23:08.170
+<v Mark Rosewater>Thematically makes some sense. Blues kind of has counter spells and counterspells and discard playing similar space in the sense that I can pre actively answer things before the threats on the board. And so</v>
+
+00:23:09.070 --> 00:23:24.720
+<v Mark Rosewater>there really hasn't been. And then discard is like a counter spelling. We want it in the game. There's it has function in the game. There's some flavor there. It's not particularly fun in large volume. And so we really don't want it in second color. So we've sort of just kept it black.</v>
+
+00:23:25.660 --> 00:23:35.250
+<v Mark Rosewater>Next, gating. So gating is the nickname is the idea of when a creature enters the battlefield, I need to unsummon another creature.</v>
+
+00:23:36.730 --> 00:24:07.080
+<v Mark Rosewater>And this is something that we made a white thing saying that it's something that wasn't even a staple ability, but we decided in planar chaos. So what have white did this a little more and it ended up being something that did stick around. The idea of white creatures and they enter the battlefield, you have to return another creature is a means we've let white use its resources, a small creatures as a tool. Oh, I'll play one drop and then I play something that's bigger than it should be. And oh, I can return my OneDrive in my hand, but it's easy to play again</v>
+
+00:24:07.150 --> 00:24:12.300
+<v Mark Rosewater>because it's so small and cheap. So this is something that interestingly, we have moved into the color</v>
+
+00:24:13.060 --> 00:24:43.210
+<v Mark Rosewater>Next Giant Growth. So just boosting power and toughness. Normally it's a green thing. We made it a red thing here. The idea that red is a combat color and we like red sort of surprising things in combat, it made a lot of sense. In fact, it's funny. We essentially have let red have those kind of facts. Usually the rule of thumb now is that power is greater than toughness, just to give it a feel that's a little bit different. Greens obviously primary in it,</v>
+
+00:24:43.310 --> 00:24:58.570
+<v Mark Rosewater>but we have made red I guess secondary, although we don't, we don't use it tons in red, red, red will do plus N + O a lot, but we've now let it to do more, you know, plus n + n -, 1 + n -, 2. We've done a little bit more of that type of stuff.</v>
+
+00:24:59.630 --> 00:25:09.640
+<v Mark Rosewater>OK, next mass creature destruction. Probably one of the most iconic of the the the alternate reality cards is Damnation</v>
+
+00:25:11.130 --> 00:25:41.080
+<v Mark Rosewater>white. Basically Wrath of God had been sort of like white had been primary in just destroy all creatures. Black and red both have some million to do it. Red can do lots of damage and black and can kill all creatures. Usually black will do stuff like -X -, X you know minus n -, n to all creatures or make creature player sacrifice their creatures. But this is something black can do and has done. It is primary and white, but</v>
+
+00:25:41.150 --> 00:26:09.500
+<v Mark Rosewater>he didn't like this is one of the things we stretch, but like it's not that much of A stretch. Black does. Black is king of killing things. It can kill one thing, it can kill all things. I will say that black is more likely. Black is the color where I kill all your things, and white is a little more the color that kills everybody's things. That was a little more balanced, although obviously it gets to be cheaper. And so white is very good at creature destruction because it has the most efficient form of it. And yes, you show your own creatures, but you can build around that.</v>
+
+00:26:10.810 --> 00:26:11.620
+<v Mark Rosewater>Um,</v>
+
+00:26:13.320 --> 00:26:30.250
+<v Mark Rosewater>OK, Next up, pacifism. So pacifism is an aura in white that keeps things from attacking or blocking. Sometimes we do like a restrike. Also can't do this is activated abilities. Normally we do that in white. We did that in green in this set.</v>
+
+00:26:31.680 --> 00:27:00.550
+<v Mark Rosewater>I'm not sure why. This is another one of the things where, OK, well, who would do this? It's interestingly that makes more sense in blue, actually that makes in green cause of blue can sort of lock you down or blue could overwrite you and make you lose your abilities. So ironically, we should have put this in blue, not in green. But we didn't. And this is one of those things where green really isn't supposed to do like green greens answers to creatures should be other creatures, and this contradicts that. So this actually was another.</v>
+
+00:27:01.610 --> 00:27:15.720
+<v Mark Rosewater>The planar casts probably gave green more breaks than any other color because it gave green more answers. It gave green card drawing and answers to creatures, two things that were supposed to be locked to creatures and that because the planar chaos aren't and that that is a problem.</v>
+
+00:27:16.580 --> 00:27:46.350
+<v Mark Rosewater>Uh, Next up, power toughness changing black and red does a bunch of Plex minus X green would occasionally do minus X + X not too much. We did it in blue with sort of this color, this shape shifting thing. Ironically, it is something we on rare occasion doing blue, like when we're trying to shape shifting blue. Sometimes we'll do that like obviously morphling did it. So this is something we do a little bit in blue. So this wasn't all that out blue. The thing that blue doesn't do that it does</v>
+
+00:27:46.470 --> 00:28:17.360
+<v Mark Rosewater>here is that blue cannot give other creatures plus n -, n because Blues not supposed to kill other creatures and like shape or parasite let you give turn creature plus 2 -, 2, which will let you kill something. And so blue. That part of blue is a little bit of a break. The blue shouldn't have done, but blue can't do it to itself. We did punisher effects and normally punish affection. Red punisher is hey, opponent shoot, let me do thing A thing B and thing B is I do damage to you.</v>
+
+00:28:17.520 --> 00:28:47.270
+<v Mark Rosewater>So do you want on that? Do you think a or do you wanna take the damage we did in black with loss of life? It flavorfully makes sense in black. It's the kind of thing we don't really need in a second color and it's a little bit more flavor for red. We sort of like do thing X right punch in the face, and so it's fine in black. Another black couldn't do it, but it's more that it makes more sense in red. Raise debt. Raise debt is normally a black thing. So put a creature card in graveyard in your hand. Green can</v>
+
+00:28:47.520 --> 00:29:18.440
+<v Mark Rosewater>regrowth any car in the graveyard, so we let green do raise debt effects. It really it's not a problem for green to do it. We don't tend to spout out in green. Usually the place you see it nowadays is when we're doing like hybrid type effects in black green because it's a subset of something green can do. So it made sense here. Didn't really mess with thing too much stealing creatures. Normally we do that in blue and red. We did it in black. Black is tertiary in stealing. We do occasionally black steel. It's one of those things that Blew does permit stealing and red just temporary stealing and like</v>
+
+00:29:18.630 --> 00:29:30.320
+<v Mark Rosewater>we don't do enough of it really to be in a third color, but every once in a while they just flavorful and black. Black is kind of the idea of black taking things. There's some flavor there. So we do do it a little bit.</v>
+
+00:29:31.110 --> 00:29:42.380
+<v Mark Rosewater>And finally, tapping creatures. This is something we normally do in white or blue or the blue often will tap or untap things or tap and freeze things so they don't untap in this that we put it in black</v>
+
+00:29:44.650 --> 00:30:14.400
+<v Mark Rosewater>made some flavor sense, sort of like I'm dealing with it, but it's not. I mean, because blue and white bowl tap things and every once in a blue moon, but mostly it's white and blue. We really have no need to put this in black. So it's not it's not a problem in black. Black can kill things, so tapping them is a lot tamer than killing them. So it wasn't a break or anything. So real recap on the effects here. Bounce we did</v>
+
+00:30:14.700 --> 00:30:43.040
+<v Mark Rosewater>later on bounce would be bounce your own stuff in white. We did do that car drunk didn't change counter spells. We let way do a little tiny bit, but we haven't done very much with that demonstration too much anymore. Deflection we did not move dehydration. We did not move discard. We did not move. Gating We did let white. White has done more gating now as as a regular thing. Giant growth we did now let red do some giant growth effects on their normally power higher than toughness.</v>
+
+00:30:45.140 --> 00:31:15.950
+<v Mark Rosewater>Mass destruction yeah black and new math struction it actually do before it can still do it. It tends to do more like -10 - n but it it can't just destroy things. Pacifism still in white. Occasionally we'll do in blue where we lock things down or change the power or something, but we don't we don't do it in green. Power toughness changing blue is a lot of changes on power toughness. It can't change other creatures power toughness. Punisher really sucks in red. We don't do much in black and then raise dad we occasionally doing green and hybrid situations, stealing creatures of tertiary and black. So we do it occasionally</v>
+
+00:31:16.020 --> 00:31:45.460
+<v Mark Rosewater>perfectly tapping creatures. We really just do in white and in blue. Anyway, I hope this gave you a little sense of sort of what we did and why we did it. And interestingly, hopefully you'll see a lot of what we played around with did become something we do. There was a lot of testing and playing with color pie that would later become actually the reality. But there's a few things. The two biggest breaks in green in car drawing and in pacifism are things we don't want to do and really aren't something so</v>
+
+00:31:46.180 --> 00:32:16.780
+<v Mark Rosewater>there are. Planar Chaos did a pretty good job of playing in space in which mechanically we could adjust to. In a lot of cases we did, but there were few mistakes and so it is not a great place to strike precedent. If the only place we've ever done it is Planar Chaos, that is not the place to go see you can do it. Planar Chaos did it. Although come to my blog that happens every week. Anyway, I hope you guys enjoy. This was an interesting for you. But I see my desk so we all know that means this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. I'll see you guys next time.</v>

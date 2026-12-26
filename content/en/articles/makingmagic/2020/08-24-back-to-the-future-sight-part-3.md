@@ -395,13 +395,11 @@ Until then, may your future include some of your past.
 
 ##### #767: Ethan Fleischer
 
-##### #767: Ethan Fleischer
-
 33:09
 
 In this podcast, I talk with designer Ethan Fleischer about all the premier sets he's led or co-led the design for.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork767_ethanfleischer_8HAs23aD.mp3)
+[Listen and read the transcript](/podcasts/6a628caba869a0c473dad70999919e72a5c5306fb2db0eba71d140a2f50a0d7f) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork767_ethanfleischer_8HAs23aD.mp3)
 
   
 
@@ -409,14 +407,12 @@ In this podcast, I talk with designer Ethan Fleischer about all the premier sets
 
 ##### #768: Ikoria, Part 1
 
-##### #768: Ikoria, Part 1
-
 30:55
 
 In this podcast, I begin telling the in-depth story of *Ikoria: Lair of Behemoths*'s design.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork768_ikoriapart1_suw32kai.mp3)
+[Listen and read the transcript](/podcasts/7153795e39fb0bce58f3a9d74036a38360387ef8fae0d0f539020f0aeab7d894) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork768_ikoriapart1_suw32kai.mp3)
 
 *   [**Episode 766**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork766_blackgreen_7HS2dhsA.mp3) Black-Green
-*   [**Episode 765**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork765_graemehopkins_j238saDW.mp3) Graeme Hopkins
-*   [**Episode 764**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork764_brianschneider_sd2D8sdU.mp3) Brian Schneider
+*   [**Episode 765**](/podcasts/63b1f7de587700d717cf477302dad0fcc15919d694f0931700281147350a0d20) Graeme Hopkins · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork765_graemehopkins_j238saDW.mp3)
+*   [**Episode 764**](/podcasts/c2ec2c0e4fff927bdc4d29a34c9a2197c56f4c28b9df9a260afabfd094594482) Brian Schneider · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork764_brianschneider_sd2D8sdU.mp3)

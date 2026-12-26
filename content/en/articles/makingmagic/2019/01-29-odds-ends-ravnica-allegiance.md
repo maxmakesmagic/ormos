@@ -252,13 +252,11 @@ Until then, may you play more *Ravnica Allegiance* to come up with even more que
 
 ##### #605: Market Research
 
-##### #605: Market Research
-
 55:30
 
 In this podcast, I talk about the many ways we learn about what the players like and don't like.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork605_marketresearch_jkH4d3D3.mp3)
+[Listen and read the transcript](/podcasts/077d449be57e12b219dadecad619583add7fbb2b0c71930f8b1adc8fa9a3a69f) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork605_marketresearch_jkH4d3D3.mp3)
 
   
 
@@ -266,13 +264,11 @@ In this podcast, I talk about the many ways we learn about what the players like
 
 ##### #606: Lessons Learned – Dominaria
 
-##### #606: Lessons Learned – Dominaria
-
 41:39
 
 This is another in my "Lessons Learned" series where I talk about sets I led (or co-led) and explore the many lessons I learned while doing the design.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork606_lessonslearneddominaria_lkL76t3U.mp3)
+[Listen and read the transcript](/podcasts/7a366b5560ac97b7e0658369b87580d12ea08317855930cb7e0193f795023a9f) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork606_lessonslearneddominaria_lkL76t3U.mp3)
 
 *   [**Episode 604**](https://media.wizards.com/2019/podcasts/magic/drivetowork604_designingcounterspells_l4M2ji5d.mp3) Designing Counterspells
 *   [**Episode 603**](https://media.wizards.com/2019/podcasts/magic/drivetowork603_lorwyn_gO3tZhu1.mp3) *Lorwyn*

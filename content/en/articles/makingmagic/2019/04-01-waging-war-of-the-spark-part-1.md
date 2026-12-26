@@ -198,11 +198,9 @@ Until then, may you enjoy playing with your favorite Planeswalker.
 
 ##### #623: Mailbag Columns
 
-##### #623: Mailbag Columns
-
 One of the things I enjoy doing is answering questions from the fans. In this podcast, I explore the many ways I do that.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork623_mailbagcolumns_8Id1LdP2.mp3)
+[Listen and read the transcript](/podcasts/6c55c21fc0d0e2d567436bfcf2b83865ab951e50da17dc742e7c0d53a76ac515) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork623_mailbagcolumns_8Id1LdP2.mp3)
 
   
 
@@ -210,14 +208,12 @@ One of the things I enjoy doing is answering questions from the fans. In this po
 
 ##### #624: Play Days
 
-##### #624: Play Days
-
 55:02
 
 About once a month, R&D takes the day off to play with an upcoming set. In this podcast, I talk all about R&D play days and how they work.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork624_playdays_yh0y1AF3.mp3)
+[Listen and read the transcript](/podcasts/895589a3d9c40ff4cb9ad9ecb5eb1aa57cdc0d5b3f9adc3d25853d8f03b0aed4) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork624_playdays_yh0y1AF3.mp3)
 
-*   [**Episode 622**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork622_briandavidmarshall_1yOdji30.mp3) Brian David-Marshall
+*   [**Episode 622**](/podcasts/c042c4850953be71851e192294b5369acdc13ac75dfd0b0d85a031945257c6fc) Brian David-Marshall · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork622_briandavidmarshall_1yOdji30.mp3)
 *   [**Episode 621**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork621_simic_hTd9301L.mp3) Simic
 *   [**Episode 620**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork620_orzhov_b34Fd0aD.mp3) Orzhov

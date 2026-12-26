@@ -175,13 +175,11 @@ Until then, may *Theros Beyond Death* be as fun to play as it is to talk about.
 
 ##### #707: Tempest Cards, Part 3
 
-##### #707: Tempest Cards, Part 3
-
 42:53
 
 This is part three of a four-part series of card-by-card design stories from *Tempest*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork707_tempestcardspart3_kLd2UdsE.mp3)
+[Listen and read the transcript](/podcasts/ec6aabdf057dea7273c80fe80a4df501dcf1f8320aad7eb0d018b094112d4bad) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork707_tempestcardspart3_kLd2UdsE.mp3)
 
   
 
@@ -189,14 +187,12 @@ This is part three of a four-part series of card-by-card design stories from *Te
 
 ##### #708: Tempest Cards, Part 4
 
-##### #708: Tempest Cards, Part 4
-
 43:49
 
 This is part four of a four-part series of card-by-card design stories from *Tempest*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork708_tempestcardspart4_JhT39OlI.mp3)
+[Listen and read the transcript](/podcasts/782933d65bd09cd097f855cf02da30b8851e952d0bff16e1b59b1b9da37d1e41) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork708_tempestcardspart4_JhT39OlI.mp3)
 
 *   [**Episode 706**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork706_blueblack_lsk73Ud9.mp3) Blue-Black
-*   [**Episode 705**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork705_tempestcardspart2_KldmS03D.mp3) *Tempest* Cards, Part 2
-*   [**Episode 704**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork704_tempestcardspart1_dU39DeiO.mp3) *Tempest* Cards, Part 1
+*   [**Episode 705**](/podcasts/80e2cf2e3571ec0991b1a3e092b1ffa170151007715537bd618b74a24bebb8bd) *Tempest* Cards, Part 2 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork705_tempestcardspart2_KldmS03D.mp3)
+*   [**Episode 704**](/podcasts/d868ba41612df38d686ecc072b3c58ae2c227b35afb054b52f6f104a0cac5add) *Tempest* Cards, Part 1 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork704_tempestcardspart1_dU39DeiO.mp3)

@@ -1,0 +1,541 @@
+WEBVTT
+
+00:00:01.310 --> 00:00:16.210
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, I'm using my time at home to talk with people all about Magic design. So today I have Erik Lauer and we're going to talk about cons of Tarkir. Eric.</v>
+
+00:00:17.180 --> 00:00:18.730
+<v Erik Lauer>Hi, Mark, how are you?</v>
+
+00:00:18.920 --> 00:00:46.410
+<v Mark Rosewater>OK, so this is a set where I led the design. I hand it off to you who did the development. This is back when we had design development and I've talked a bit about making this out of my side. So I want to really pick up from where you got involved in this ad, which would have been divine back when we did design and development. There's like a 2 month window where development would give comments, but design were still adapt to the comments from development. So let's what what is your first memory upon seeing kinds of Turkey or?</v>
+
+00:00:47.400 --> 00:00:59.720
+<v Erik Lauer>My first memory is that it was a three color set and the last fall set before I joined the development of fall sets was Shards of War, which was also a three colored set.</v>
+
+00:01:00.760 --> 00:01:14.840
+<v Erik Lauer>And I had some opinions which the development team didn't share. And so to me, this was an opportunity to see, well, how would things turn out if we kind of went in a different, somewhat different direction where I thought</v>
+
+00:01:16.410 --> 00:01:32.530
+<v Erik Lauer>shards had the problem that very strong players were playing four and five color decks. So the so they weakened the manna. And my view was, well, you should find the cards that are leading people to play four and five color decks, the strong players,</v>
+
+00:01:33.160 --> 00:01:50.660
+<v Erik Lauer>and change those. So it was like my example was Resounding Thunder. There was a 2R Bolt and if you had a lot of mana, including black, red and green, it would do more damage and draw you a card. And I said, well, every red player plays that. And if you're not playing those three colors, you add a little bit more man into your deck.</v>
+
+00:01:51.320 --> 00:02:03.420
+<v Erik Lauer>So that was my first thought was how to make the man is strong enough that most players would have a good time. They're manner works without the strong players constantly going into four and five colors,</v>
+
+00:02:04.580 --> 00:02:07.840
+<v Erik Lauer>and my next memory was Morphism, the set</v>
+
+00:02:08.870 --> 00:02:17.140
+<v Erik Lauer>and more. If it's tricky because the three minute 22 doesn't tend to do very much. So I asked you to try to manage 22</v>
+
+00:02:18.120 --> 00:02:19.720
+<v Erik Lauer>and we did one play test</v>
+
+00:02:20.500 --> 00:02:40.660
+<v Erik Lauer>and I built my deck and I put it every borf in my deck and every powerful card and every manufacturer and just played A5 color deck. And then I played against Dave Humpherys and noticed he did he did the exact same thing. And to me this was just like a great result because it was complete failure. My my thing I asked for</v>
+
+00:02:41.370 --> 00:03:06.160
+<v Erik Lauer>was just turned out exactly how he didn't want it. And I felt I learned so much that I was very excited by that. And I was really delighted that you shared my enthusiasm for running an experiment and finding stuff out. And even if when you found out was totally wrong, at least you resolved. You got an answer to your question. Yeah, this is the wrong thing to do. And here's why it's wrong. We can learn things about that</v>
+
+00:03:07.640 --> 00:03:08.170
+<v Erik Lauer>of memory.</v>
+
+00:03:08.230 --> 00:03:34.460
+<v Mark Rosewater>The absolute worst thing that a playtest can happen like my the play test that I hate are when you finish, you're going it wasn't great. It wasn't horrible like like you just didn't learn anything. And when it it goes spectacularly well or horribly wrong, you learn things and you improve this ad. So I agree with you. A place that going horribly wrong usually is super educational and will help you get to the set to a much better place and the.</v>
+
+00:03:35.490 --> 00:03:37.780
+<v Erik Lauer>Theory of game design, which is what you don't</v>
+
+00:03:37.850 --> 00:04:04.660
+<v Erik Lauer>produce, what I call designed by veto, which each person says something they don't like and you try and make something that no one objects to. And it's like, well, there are a lot of things they don't object to. They didn't have to play your game to not object to your game. I was hoping that there be something exciting and fun going on, even if some people didn't like it. You know, this isn't like rations. So that was my first memory. And then of course there are</v>
+
+00:04:05.370 --> 00:04:06.410
+<v Erik Lauer>be 5</v>
+
+00:04:07.070 --> 00:04:10.970
+<v Erik Lauer>plans and each one has their mechanic and</v>
+
+00:04:12.860 --> 00:04:41.920
+<v Erik Lauer>ohh no, there was more to it than we debated more than than it was more. And then there was each client has its own mechanic, but that six mechanics and it felt like too much. And I didn't understand the block structure and the motivation for the block. So it really seemed wrong to me to have such a complicated mechanic as your 6th manner. And it didn't even fix your manner or really help at all in that respect, which is the obvious thing to do in A5 color set. So this was</v>
+
+00:04:41.990 --> 00:04:46.450
+<v Erik Lauer>big debate, but you really had a view which you, I don't know, I guess you should describe your why.</v>
+
+00:04:46.460 --> 00:05:12.120
+<v Mark Rosewater>So, so the, the, the, when the set started the whole block, originally the idea was we were trying out a new sort of block structure for to do something innovative with draft. And the idea was there be a large set of small set and a large set and a large set in the first in the middle, small stuff. The second set would play together. But then when you got to the third set, you would draft just the 2nd and the 3rd set. And I wanted to come up with, well, why was that the case?</v>
+
+00:05:12.190 --> 00:05:43.390
+<v Mark Rosewater>They came up this whole time travel idea and that, you know, it's the president and then that's the path and the alternate future timeline. And we took a mechanic that the idea was we'll show you the current mechanic and the past mechanic and a tweaked version of it. And that was more. And so like we built everything around morph and it wasn't even a three color set when we started. That all came later. Like the three colonists at get it ended up getting added on top to the factions. And so like everything was built around it. So it's like hard to take it out. It was really integral to all the things that were the the block</v>
+
+00:05:43.460 --> 00:05:50.470
+<v Mark Rosewater>except we're built around. So I gave you a problem because I gave you something that's kind of complicated and not an easy way to just take it out.</v>
+
+00:05:52.730 --> 00:06:09.660
+<v Erik Lauer>Right. So then there were six mechanics and there was morph and your solution was to not have much morph in per booster or as we call it as fan. And you were seemed surprised when I worked out for a while</v>
+
+00:06:10.340 --> 00:06:14.390
+<v Erik Lauer>and you're back in Every common three color card was a morph</v>
+
+00:06:15.750 --> 00:06:20.960
+<v Erik Lauer>and I wasn't really. And why, given this feedback of this, that's gonna be too complex.</v>
+
+00:06:22.050 --> 00:06:37.260
+<v Erik Lauer>Once we decided to have morph, I decided, well, what is the best thing to do with morph? Not how to diminish its presence, but how to make it feel integral to this that like, of course, the morph cards are awesome. They're filling a good role. And to me it was</v>
+
+00:06:39.220 --> 00:06:44.590
+<v Erik Lauer>if you have a three color card and you don't have three colors of mana, you played face down as a bluff,</v>
+
+00:06:45.960 --> 00:06:55.100
+<v Erik Lauer>your opponent doesn't know this is what's going on, so they treat them morph totally with respect, not knowing. Now it's diminished because I am missing a color of mana</v>
+
+00:06:55.930 --> 00:07:16.440
+<v Erik Lauer>and you get the bluffing aspect and maybe they use removal card on it and you feel really clever when you you get them to to do that. So that was that was I felt that it really gotten a lot of value out of morph, although it wouldn't have been there if not for the block structure.</v>
+
+00:07:18.730 --> 00:07:24.630
+<v Erik Lauer>And so then, then there are the five clans, each with their own aspect in each with their own</v>
+
+00:07:25.530 --> 00:07:31.380
+<v Erik Lauer>panic. So I think the first one in the normal order is Abzan. Is that right?</v>
+
+00:07:31.390 --> 00:07:34.120
+<v Mark Rosewater>Abzan is first. So Abzan was white, black, green.</v>
+
+00:07:36.060 --> 00:07:36.940
+<v Erik Lauer>Right and.</v>
+
+00:07:36.950 --> 00:07:49.540
+<v Mark Rosewater>So, so real quickly, each each of the houses was modeled after, had a symbol of the dragon, was a part of the dragon, and it had a certain quality of the dragon. So Abzan was the scale of the dragon and represented endurance,</v>
+
+00:07:51.030 --> 00:07:53.050
+<v Mark Rosewater>and then Outlast was this mechanic.</v>
+
+00:07:53.940 --> 00:07:57.130
+<v Erik Lauer>Right out last was mechanic and</v>
+
+00:07:57.780 --> 00:08:07.700
+<v Erik Lauer>this the thing about the development team was there were five of us. And so let me see, I think there was Dave Humpherys,</v>
+
+00:08:09.060 --> 00:08:18.990
+<v Erik Lauer>Doug Boyer, Tom LaPille and Sean Mean at the time. And so I asked each one of them to write down on a sheet of paper and their favorite 3</v>
+
+00:08:20.340 --> 00:08:25.650
+<v Erik Lauer>claims to work on if we each were to make lead one of them temporarily.</v>
+
+00:08:26.390 --> 00:08:36.530
+<v Erik Lauer>And then I would try and give it take a week and actually do that. And no one had EMS absent in their top three. So I let ABS in,</v>
+
+00:08:37.970 --> 00:08:56.850
+<v Erik Lauer>and my theory was they need some synergy. So I came up with this idea. They could refer to, hey, all your creatures with plus 1 + 1 counters get ability the keyword as a way of kind of unifying the idea that we're all sitting around getting plus 1 + 1 counters potentially,</v>
+
+00:08:58.570 --> 00:09:17.270
+<v Erik Lauer>but it was it. It definitely plays into my feeling of what white green, possibly with black likes to do. I call this the tower defense player. They like sitting around and building up their stuff. They, they're very attached to their creatures living and they need a way to win eventually once they've accumulated enough.</v>
+
+00:09:18.420 --> 00:09:21.150
+<v Erik Lauer>So, so that was that one,</v>
+
+00:09:21.850 --> 00:09:22.800
+<v Erik Lauer>OK and.</v>
+
+00:09:22.870 --> 00:09:28.790
+<v Mark Rosewater>Next is Jessica, Guy I of the Dragon. All about cunning and prowess. Was this mechanic?</v>
+
+00:09:29.940 --> 00:09:34.530
+<v Erik Lauer>Yeah, prowess. I remember reading this and just thinking. Plus 1 + 1.</v>
+
+00:09:35.550 --> 00:09:43.270
+<v Erik Lauer>But we have Wee Dragonauts and that's plus 2 + O and that's so much more exciting. Why don't we go down to plus 1 + 1?</v>
+
+00:09:44.580 --> 00:09:45.060
+<v Erik Lauer>So</v>
+
+00:09:45.750 --> 00:10:15.740
+<v Erik Lauer>we tried the the thing at various values and I've been told by Mark he had tried there. He said yeah, but sometimes we want to try that as well. Turn over every rock, break Overy chest, trial the things out. It was immediately clear. Nope. What happens is we drag it off to school because it's one creature that gets +2 plus though. But if you have a lot of creatures getting plus 2 + O, the game just comes to a sudden end. Plus 1 + 1 was totally right and that was for a mechanic</v>
+
+00:10:15.810 --> 00:10:26.110
+<v Erik Lauer>there are a lot of creatures have and that was that was a very interesting thing to notice to find out that the no change that absolutely it was just dead on correct.</v>
+
+00:10:28.230 --> 00:10:37.130
+<v Mark Rosewater>OK, now next is Salt Sultai, the Sultai brood fame of the dragon. They're all about ruthlessness, and Delve was their mechanic.</v>
+
+00:10:38.070 --> 00:11:08.640
+<v Erik Lauer>Yeah, I think it went at the beginning of Divine, it was not Delve and this kind of was talking to Sean and you about Delve. I believe Sean was on both teams. It was isn't that risky And he said, yeah, it's pretty risky, but it's also we should try in some sense at some point we should go back to this Future Sight mechanic and try Delve and see what happens. And I think this is needs to be set with a lot of mechanics because Dell is really risky.</v>
+
+00:11:09.830 --> 00:11:17.090
+<v Erik Lauer>So we tried and of course we broke some cards in Modern. We didn't even exist when you're making this set though, so yeah.</v>
+
+00:11:17.980 --> 00:11:23.910
+<v Mark Rosewater>It definitely was a very strong mechanic in larger format and I don't think standard had any problem with it, right?</v>
+
+00:11:25.900 --> 00:11:31.140
+<v Erik Lauer>It had a little bit of issue, but it played right about right.</v>
+
+00:11:31.800 --> 00:11:38.230
+<v Erik Lauer>I think it was pretty cool. It was definitely stronger with the fetchlands and one man a blue cantrips,</v>
+
+00:11:39.880 --> 00:11:42.360
+<v Erik Lauer>but it was a lot stronger with fiction and something.</v>
+
+00:11:44.540 --> 00:11:47.500
+<v Mark Rosewater>OK, next, Next up, are you done with Sultai?</v>
+
+00:11:48.250 --> 00:11:49.400
+<v Erik Lauer>Yeah, let's go to Margie.</v>
+
+00:11:49.410 --> 00:11:55.200
+<v Mark Rosewater>OK the Mardu horde, so wing of the dragon all about speed and raid was their mechanic.</v>
+
+00:11:56.510 --> 00:12:05.530
+<v Erik Lauer>Yes, I think they always had something to do with the tacking. And before it was a mechanic which punished your opponent for blocking.</v>
+
+00:12:06.330 --> 00:12:35.990
+<v Erik Lauer>And they gave feedback in Divine that the punishment was so large that it was more of an invasion mechanic where your opponent just would be afraid to plot. And I was curious to see what this was 1 Mark just changed. He was like, OK, we'll figure out what they want to do and came up with Raid and a lot of raid cards and Raid was really awesome. Like wow, this was that to me was the highlight of Divine was Raid. This mechanic is great. It's super fun,</v>
+
+00:12:36.680 --> 00:12:43.630
+<v Erik Lauer>uh, plays in give makes them really different, especially from Abzan, who wants to hang around. And</v>
+
+00:12:44.650 --> 00:12:46.300
+<v Erik Lauer>I thought, I thought that this one was</v>
+
+00:12:47.280 --> 00:12:48.360
+<v Erik Lauer>it was just like</v>
+
+00:12:49.380 --> 00:12:51.520
+<v Erik Lauer>perfect for the color set as well.</v>
+
+00:12:52.630 --> 00:13:00.360
+<v Mark Rosewater>OK, and finally we have the teamer Frontier Claw the Dragon, all about savagery and ferocious with their mechanic.</v>
+
+00:13:01.470 --> 00:13:06.600
+<v Erik Lauer>Great. So Ferocious required you to have creatures with power 4 or greater</v>
+
+00:13:07.460 --> 00:13:13.040
+<v Erik Lauer>to get a reward. Rewarded you for doing that. So it's sort of rewarded you for building a deck, but</v>
+
+00:13:15.030 --> 00:13:43.810
+<v Erik Lauer>it has the issue which is hard to work with. Uh, what are the correct cards to be fun when you have power 4 creatures? Because often when you have big creatures on the board, if your opponent isn't killing them, you're already winning the game. And so this plays into something called snowballing or Windmoor where you're already in a really good position before your mechanic could possibly do anything. So mostly focused on reactive cards. Cards</v>
+
+00:13:44.490 --> 00:13:45.000
+<v Erik Lauer>which</v>
+
+00:13:45.980 --> 00:13:51.480
+<v Erik Lauer>if you did have a power for creature, but you weren't winning, this would be a good reward.</v>
+
+00:13:52.180 --> 00:13:53.400
+<v Erik Lauer>And</v>
+
+00:13:54.520 --> 00:13:58.520
+<v Erik Lauer>and I think that that played pretty well with the the colors involved.</v>
+
+00:13:59.460 --> 00:14:02.310
+<v Erik Lauer>So yeah, those were those were the clans.</v>
+
+00:14:02.660 --> 00:14:16.360
+<v Mark Rosewater>OK, So what were the challenge like I know when you make a faction set, you have to sort of balance the the them against each other knowing that people will play cards from colors that overlap. But in the three color set, that's a lot more complicated than in A2 color set.</v>
+
+00:14:17.510 --> 00:14:19.730
+<v Erik Lauer>Right. So in a three color set,</v>
+
+00:14:20.490 --> 00:14:34.260
+<v Erik Lauer>uh, the overlap actually are two. Instead of being overlapping colors, they're overlapping color pairs. And in this case they are the overlapping enemy color pairs. So for example,</v>
+
+00:14:35.820 --> 00:14:40.250
+<v Erik Lauer>blue and red will both be in</v>
+
+00:14:41.090 --> 00:15:11.100
+<v Erik Lauer>Jess guy and timer. And so you figure out what what do those do have in common? And what is your blue red deck about? And if you can figure out what your blue red deck is about, then you can figure out why Jess guy put cards playing to that potentially why teamer cards playing to that and put the right cards in Jessica and teamer. So blue and red make sense together, which first of all allows someone to say, you know what? I didn't get any three color cards. I'm just going to play an enemy color pair and get some</v>
+
+00:15:11.170 --> 00:15:19.460
+<v Erik Lauer>extra manic consistency. It's not gonna be a frequent thing because there are a lot of cool 3 colored cards and three colors. The theme of this set,</v>
+
+00:15:20.300 --> 00:15:31.070
+<v Erik Lauer>but the other thing it does is you can think about that. And if you do that for each clan, it's going to have two of those. And if you balance those two, two color pairs with each other,</v>
+
+00:15:33.100 --> 00:15:58.270
+<v Erik Lauer>then you can flow in either direction where you're like, ohh, I'm playing chess guy. I think, ohh, this isn't working out. I could either go to Marju, keeping red and white or go to teamwork keeping blue and red. Kind of gives you a little bit of flow to the draft and a little bit of balance and a little bit of what why you would add a fourth color to a three colored X? Sometimes four colors</v>
+
+00:15:59.850 --> 00:16:08.470
+<v Erik Lauer>doesn't have all the problems that five color has. Five color has a problem where if you're drafting 5 colors, you just always take the strongest card and it's not fun to sit next to you. So</v>
+
+00:16:09.600 --> 00:16:13.510
+<v Erik Lauer>that was a lot of the challenge, figuring out what the two color decks were</v>
+
+00:16:14.260 --> 00:16:16.730
+<v Erik Lauer>and balancing those with each other.</v>
+
+00:16:18.110 --> 00:16:18.750
+<v Mark Rosewater>OK, So</v>
+
+00:16:19.630 --> 00:16:25.120
+<v Mark Rosewater>what? What else? And what else was challenging? I mean kinds of Turkey has a lot of moving pieces. So what? What else did you have to solve?</v>
+
+00:16:27.170 --> 00:16:32.260
+<v Erik Lauer>Well, there, there always is constructed aspect where it's like what is going on</v>
+
+00:16:32.970 --> 00:16:34.890
+<v Erik Lauer>with the constructed cards</v>
+
+00:16:36.340 --> 00:16:44.130
+<v Erik Lauer>and they constructed cards are more in a three color set. Here's the challenge. The three color cards</v>
+
+00:16:44.840 --> 00:16:50.280
+<v Erik Lauer>people are gonna the the play design group is gonna balance really the decks more than the cards,</v>
+
+00:16:51.050 --> 00:16:54.010
+<v Erik Lauer>which means if you have these three color rares,</v>
+
+00:16:54.630 --> 00:17:03.350
+<v Erik Lauer>they're not going to be the same. One colors cards will be stronger than another because they're trying to bounce the decks against each other, not the cards.</v>
+
+00:17:04.060 --> 00:17:24.930
+<v Erik Lauer>And then there's always give me this thing where, yeah, but when it reaches the real world, they don't have a they have a way more people playing than just our internal group. So the problem is, even though we're going to be off somewhat, why is this going to turn out fun? It's not going to turn out completely balanced</v>
+
+00:17:25.720 --> 00:17:56.450
+<v Erik Lauer>and I think Abzan was stronger than the others in construction, but close enough that has its vulnerabilities. So planning out what are the vulnerabilities going to be? And abs in is going to be vulnerable to some combo DX. It's just playing big tough creatures is not going to protect you against a combo deck. So each deck, each kill, each clan has to have its own weaknesses. So if it turns out that this is the one that's too strong there, there's some place that other people can go to</v>
+
+00:17:56.570 --> 00:18:01.120
+<v Erik Lauer>and formats can do what we sell. It's called self correct words. Well, this is stronger than.</v>
+
+00:18:03.960 --> 00:18:05.510
+<v Mark Rosewater>Sorry, keep going.</v>
+
+00:18:06.420 --> 00:18:09.940
+<v Erik Lauer>So, so that that was the additional challenge. It was constructed in standard.</v>
+
+00:18:13.150 --> 00:18:13.650
+<v Mark Rosewater>So</v>
+
+00:18:14.390 --> 00:18:22.310
+<v Mark Rosewater>one of the things that I know the audience like it's kind of funny, when we built this, we originally thought that we were making this sort of warlord world.</v>
+
+00:18:23.060 --> 00:18:34.030
+<v Mark Rosewater>This time would change and then out would come this dragon world. And like, people love Dragons, but man, they fell in love with the clan version of the of this that more so than the dragon version.</v>
+
+00:18:35.480 --> 00:18:42.020
+<v Mark Rosewater>Yeah. I'm sort of curious what your take on what is the charm of of concerted care? Why do you think people like it so much?</v>
+
+00:18:44.060 --> 00:19:06.050
+<v Erik Lauer>I think it's because you can identify with whichever clan you like the the different personalities of the dragon. And then it's not saying you're a dragon, it's saying you're you, but you have an aspect of a dragon. And I think that that's much cooler to most adults than just saying you're a dragon. And I think that's a lot of the chart that like,</v>
+
+00:19:07.020 --> 00:19:10.340
+<v Erik Lauer>you know what, I'm really tough. I'm I'm like ABS in</v>
+
+00:19:11.210 --> 00:19:26.140
+<v Erik Lauer>or I'm really smart. I'm like the Jess guy and I have I have the I have the eye of the dragon, which I guess is sort of a rockish thing with the eye of the tiger. But I think I think that that's a lot of the charm that this, it's</v>
+
+00:19:26.780 --> 00:19:33.690
+<v Erik Lauer>people more relate to being a person and have being awesome like a dragon, not just being a dragon.</v>
+
+00:19:34.420 --> 00:19:38.660
+<v Mark Rosewater>So do you find faction sets easier or harder to make?</v>
+
+00:19:40.980 --> 00:19:44.190
+<v Erik Lauer>Well, of course, in some ways both.</v>
+
+00:19:45.800 --> 00:19:50.380
+<v Erik Lauer>So they're easier to make appealing and things people want to play.</v>
+
+00:19:51.210 --> 00:19:53.460
+<v Erik Lauer>They are harder to make the.</v>
+
+00:19:56.510 --> 00:19:57.620
+<v Mark Rosewater>They're harder to make.</v>
+
+00:20:01.180 --> 00:20:01.610
+<v Mark Rosewater>OK.</v>
+
+00:20:02.630 --> 00:20:03.340
+<v Mark Rosewater>So Eric,</v>
+
+00:20:05.630 --> 00:20:10.480
+<v Mark Rosewater>OK, yes, sorry we lost one second. So there, how are they harder to make?</v>
+
+00:20:11.550 --> 00:20:22.980
+<v Erik Lauer>They're harder to make what I call replayable that it doesn't just turn out the same way every time. We're ohh, the little creatures are evasive in the big creatures can't stop them or some little thing like that</v>
+
+00:20:23.770 --> 00:20:24.970
+<v Erik Lauer>is how they're harder,</v>
+
+00:20:25.710 --> 00:20:34.500
+<v Erik Lauer>right it It's appealing to see how it turns out, but you need it to turn out differently from game to game to be replayable. And Magic is about playing your game a lot of times,</v>
+
+00:20:36.030 --> 00:20:37.250
+<v Erik Lauer>so that's how it's harder.</v>
+
+00:20:38.900 --> 00:20:43.590
+<v Mark Rosewater>OK, So what is your when you look back at concert here, what are you proudest of?</v>
+
+00:20:48.350 --> 00:20:49.720
+<v Erik Lauer>One of my proudest of</v>
+
+00:20:51.930 --> 00:21:04.560
+<v Erik Lauer>that it worked this I know it sounds weird, but like a three color set can turn previously did not turn out that well. So that's really what I'm proudest of is just yeah, it played like a three color set. Not like,</v>
+
+00:21:05.290 --> 00:21:19.470
+<v Erik Lauer>uh, there wasn't, it didn't work well enough to be a three color set and not like, ohh, you just jam all the all the strong cards, ignore the color pie. It was really a three color set and I feel we delivered that and that's what I'm most proud of.</v>
+
+00:21:21.020 --> 00:21:50.820
+<v Mark Rosewater>Yeah, one of the interesting things looking at the sort of the history of magic is we did a lot of multi colored sets over the years, but it really took us like in some ways contract here is the first time we sort of really understood a multi colored set. Like a lot of our earlier multicolor set speed invasion, be it shards of Alara that like we hadn't quite understood the manna. We hadn't quite understood how to balance things. And I mean, a lot of this is O to you, Eric, but I really think that kind of cons is like the</v>
+
+00:21:50.990 --> 00:21:53.690
+<v Mark Rosewater>the modern philosophy of how to do multicolor sets.</v>
+
+00:21:55.640 --> 00:21:56.060
+<v Erik Lauer>Yeah,</v>
+
+00:21:56.710 --> 00:22:00.140
+<v Erik Lauer>yeah, that, that that's what comes to my mind. And yeah.</v>
+
+00:22:01.690 --> 00:22:03.560
+<v Mark Rosewater>Yeah, it's it's funny because</v>
+
+00:22:04.500 --> 00:22:30.430
+<v Mark Rosewater>this of the sets, I mean, there are sets that I started on that changed, but this is one that sets that really in some ways from where I thought it was going to go to where it ended up was kind of one of the biggest journeys. Like I said, it did not start as a three color set at all. That wasn't even a thing like the the most defining quality of it wasn't even a thing when the set started. But I agree with you. I'm very proud how it how it ended up.</v>
+
+00:22:31.750 --> 00:22:52.310
+<v Erik Lauer>Oh, see, that's that's the difference of perspective because what I like giving you your time really and not. And so I didn't even look at it during the period where it wasn't a three color set. Like by the time I was really looking at it already, you'd already gone through that journey. So to me, I was always delivering on your vision of a three color set that happened to have morphs.</v>
+
+00:22:52.750 --> 00:23:01.320
+<v Mark Rosewater>Right. I mean, obviously the whole point is by the end of it, I'm trying to right hand off something. Here's what we're trying to make and early on we're experimenting.</v>
+
+00:23:01.510 --> 00:23:09.090
+<v Mark Rosewater>It's just funny from my perspective of this is when the sets that just went through the greatest amount of change from where I thought it was going.</v>
+
+00:23:10.400 --> 00:23:37.250
+<v Mark Rosewater>And I mean, one of the things that's fun, like one that enjoyable parts of design is that you don't know where you're going. I'm saying like you, you learn along the way, and you discover along the way, and that you, the designer, are as much kind of entertained by where you end up as the audience is that you're trying to solve problems, and as you solve them, you find solutions, but they're not necessarily solutions you knew you were going to find until you look for them.</v>
+
+00:23:39.130 --> 00:23:46.120
+<v Erik Lauer>Right, yes, the the the constraints create breed creativity that you you bring up a lot yes.</v>
+
+00:23:47.620 --> 00:23:48.240
+<v Mark Rosewater>OK. So</v>
+
+00:23:49.290 --> 00:23:58.700
+<v Mark Rosewater>what is there any aspect you'd love to talk like something that we haven't talked about yet on Abzan they have done on cons in general that you think it's interesting to discuss?</v>
+
+00:24:00.740 --> 00:24:01.240
+<v Erik Lauer>Well,</v>
+
+00:24:04.300 --> 00:24:06.970
+<v Erik Lauer>I know that internally</v>
+
+00:24:07.780 --> 00:24:20.230
+<v Erik Lauer>some people really had their doubts about three colors, so that was interesting. I meant was that Aaron who thought this should be a three color world? And where did the confidence to do that come from? Well, something I.</v>
+
+00:24:20.480 --> 00:24:38.570
+<v Mark Rosewater>What here's what here's how it happened is I was building a world and I knew I wanted factions because the world we had set up was like this world of the warlords, right? And I'm like, OK, well grab warlords. I guess we need to have like you need to have different groups so they,</v>
+
+00:24:38.650 --> 00:25:09.380
+<v Mark Rosewater>you could have different warlords. Otherwise it didn't, it didn't make sense. Like the world wanted groups. And so we had planned it to be a faction set. But what happened was we made, we originally we made 4 factions and I, I, I balanced the colors. In fact, I balance them the way we ended up doing an Exelon where there were two, two color and two, three color. And then at the last minute, like Brady wanted to add a fifth one. And I go, OK, Brady, we can add a fifth one, but then I'm going to like, I can't do a power of five</v>
+
+00:25:09.490 --> 00:25:31.900
+<v Mark Rosewater>and not reflect that. And then we figured out that if we could make it so that all of them were wedge called and we hadn't done wedge. Alara had been had been, you know, the shards. And so it just kind of like once we had five, I knew we had a color balance it. And then it just became apparent that I could I could make it wedge. So I'm like, OK, we've never done wedge. People keep asking for wedge. I guess we'll make it like this. Seems like it wants to be that.</v>
+
+00:25:33.820 --> 00:25:40.390
+<v Erik Lauer>Ohh, that's so interesting. Yeah, 4. From a development point of view, 4 is much harder to do than 5.</v>
+
+00:25:40.440 --> 00:25:43.590
+<v Mark Rosewater>Yeah. I mean, it's like taught us that that's really hard to do.</v>
+
+00:25:44.020 --> 00:25:58.240
+<v Erik Lauer>Well, yeah, I came up with a solution that it's a little off topic, but for Z&amp;R it was like, I think the way to do 5 is to just 4 is to kind of kick one color out and I pick green</v>
+
+00:25:59.420 --> 00:26:03.100
+<v Erik Lauer>and just have the other four colors mix and match the four.</v>
+
+00:26:03.380 --> 00:26:05.780
+<v Mark Rosewater>Right. And then the fifth color, sort of just a little of everything.</v>
+
+00:26:06.780 --> 00:26:08.110
+<v Erik Lauer>Right I just this.</v>
+
+00:26:08.380 --> 00:26:15.350
+<v Mark Rosewater>Was my solution. No, no, it's a good solution. OK, but let's stay on top of it. We're getting on to other stuff.</v>
+
+00:26:16.980 --> 00:26:44.560
+<v Mark Rosewater>OK, So the, I mean, like I said, yeah. The the three colonists shine through. Morph ended up playing like, like it's kind of funny for all. Like I had a lot of people who told me to take out more that that was a very common note I got, you know, the end of design just because there's a lot going on. But I I felt like I couldn't. But I love how integrated you made more like more like it feels very integrated into what the site is doing in a way that doesn't feel added on or anything. It feels very organic.</v>
+
+00:26:46.170 --> 00:26:49.750
+<v Erik Lauer>Yeah, so we actually Aaron ran a meeting to just</v>
+
+00:26:50.600 --> 00:26:55.110
+<v Erik Lauer>straighten this out and just say we're gonna do more. Basically was the end result of his meeting.</v>
+
+00:26:55.920 --> 00:27:18.530
+<v Erik Lauer>And so yeah, to me wasn't like, ohh, I'm not, I thought that was very, that was really great where it was like, yeah, it's not like maybe we're doing more, maybe we're not, let's do a little more, but was like we're doing more. OK, what then? My thought pattern was just on what is the best thing to do with morph and what are the most fun morphs there seems to?</v>
+
+00:27:18.540 --> 00:27:25.750
+<v Mark Rosewater>Be a theme through some of the steps I handed off to you, where I hand something off. I really wanted to do it. There's a big debate in</v>
+
+00:27:25.850 --> 00:27:31.950
+<v Mark Rosewater>in the R and whether we should do it. I go to, I go to Aaron and convince Aaron we should do an Aaron just like puts his foot down goes we're doing this.</v>
+
+00:27:33.640 --> 00:27:36.310
+<v Erik Lauer>Yes, the biggest of those was definitely in Australia.</v>
+
+00:27:36.380 --> 00:27:37.330
+<v Mark Rosewater>Yeah, yeah, the double.</v>
+
+00:27:37.340 --> 00:27:40.650
+<v Erik Lauer>Face. But what was more riskier? Yes. And</v>
+
+00:27:41.280 --> 00:28:02.310
+<v Erik Lauer>yeah, I thought that was really great. So yeah, I also put more in a color pair of green blue, that part of the way. And like I said, you want 5 things for the five enemy color pairs. So green blue was about morph. The teamer could have big creatures with morph. Makes a lot of sense</v>
+
+00:28:03.900 --> 00:28:05.970
+<v Erik Lauer>and Delve.</v>
+
+00:28:06.040 --> 00:28:07.350
+<v Mark Rosewater>Inside, yeah.</v>
+
+00:28:07.740 --> 00:28:21.660
+<v Erik Lauer>Delve is like, well, you killed my my, my more and now later that's gonna fuel my graveyard. So they both had their reasons for wanting more, but it's a good color pair for it. So yeah, we definitely plan it more of a lot.</v>
+
+00:28:22.470 --> 00:28:42.970
+<v Mark Rosewater>Oh, here's another thing, just as a little tiny story that happened originally, my plan for the block had been dragged into her care was going to be an enemy color set and not an alley color set. And you were the one that said you can't do that because it'll be too like the way you draft contract here is drafting enemy first, so it'll be too similar. And so we had Audible to make it ally.</v>
+
+00:28:43.950 --> 00:28:48.520
+<v Erik Lauer>Right was I didn't go so far, so you can't do it. Just said it wouldn't be very different.</v>
+
+00:28:49.190 --> 00:29:01.290
+<v Mark Rosewater>No, I mean, but you said right, the, the whole point of the whole block was, you know, the times change and now it's radically different. And so I didn't want it to draft the same. I wanted to draft differently. So it was a good note I thought.</v>
+
+00:29:02.160 --> 00:29:09.610
+<v Erik Lauer>Yeah, maybe. Maybe it was too hard to work. I hadn't really thought it through. Is like, well, if you wanna make it really different, has to be this way. It really hadn't thought through,</v>
+
+00:29:10.220 --> 00:29:16.670
+<v Erik Lauer>but it's also harder because I forgot about the middle set that the middle set needs to bridge the enemy in the allied.</v>
+
+00:29:16.740 --> 00:29:19.490
+<v Mark Rosewater>Yeah, that's true. That was Dave's problem.</v>
+
+00:29:20.300 --> 00:29:21.650
+<v Erik Lauer>That was Dave's problem.</v>
+
+00:29:21.660 --> 00:29:23.430
+<v Mark Rosewater>Yeah, I mean, the</v>
+
+00:29:24.160 --> 00:29:27.170
+<v Mark Rosewater>So anyway, Eric, I, I, this is</v>
+
+00:29:27.990 --> 00:29:42.600
+<v Mark Rosewater>when I look back at all the Sats that I've done, I've I've, I've done a lot of sets. This is definitely one of the ones I'm proudest of. I mean, a lot of that is owed to you and all the work you did. Like I I think the finished product of concerted care was just one of the best magic since we've ever made a really strong set.</v>
+
+00:29:43.330 --> 00:29:56.720
+<v Erik Lauer>Yeah, I agree. I definitely think this is one of the best ever and this is an industry out or the ones that come to mind from that era as let me. I like the others. I'd like the Eros, like RTR, but those two really come to mind.</v>
+
+00:29:57.600 --> 00:30:03.210
+<v Mark Rosewater>So I want to thank you, Eric, for joining us. It's it's always fun talking with people about making sets. And this was a fun set to make.</v>
+
+00:30:04.290 --> 00:30:05.680
+<v Erik Lauer>Thank you, I enjoyed this a lot.</v>
+
+00:30:05.690 --> 00:30:16.350
+<v Mark Rosewater>Mark So anyway, guys, I I can see my desk, so we all know what that means. It means at the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you so much, Eric, for being with us.</v>
+
+00:30:17.490 --> 00:30:19.020
+<v Erik Lauer>Thank you, Mark. Goodbye.</v>
+
+00:30:19.090 --> 00:30:21.470
+<v Mark Rosewater>And all the rest. I'll see you next time. Bye bye.</v>

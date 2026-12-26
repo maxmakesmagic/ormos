@@ -210,11 +210,9 @@ Until then, may you have your own monster tales to tell.
 
 ##### #733: Ari Nieh
 
-##### #733: Ari Nieh
-
 In another of my interview series, I interview Ari Nieh, winner of the *Great Designer Search 3* and someone I work closely with on the Vision Design team. We talk about his early days of *Magic*, *GDS3*, and what it's like to work in R&D.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork733_arinieh_Hue827sa.mp3)
+[Listen and read the transcript](/podcasts/7d7860906e4c984bd034e5b8d79aefe53220cf1acc93f0718bea0859847ff062) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork733_arinieh_Hue827sa.mp3)
 
   
 
@@ -222,14 +220,12 @@ In another of my interview series, I interview Ari Nieh, winner of the *Great De
 
 ##### #734: Chris Mooney
 
-##### #734: Chris Mooney
-
 32:55
 
 I also interview Chris who is another *GDS3* alum and another person I work closely with on the Vision Design team. As with Ari, we talk about what it's like being a *Magic* player from the outside who became an insider.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork734_chrismooney_8Uds9uYt.mp3)
+[Listen and read the transcript](/podcasts/2a97bfc3901859de7fc70192f9fad586fae29d3fe541763bef91009f12a25b9e) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork734_chrismooney_8Uds9uYt.mp3)
 
-*   [**Episode 732**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork732_anniesardelis_akU32Hsd.mp3) Annie Sardelis
-*   [**Episode 731**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork731_aaronforsythe_Jsn28yg6.mp3) Aaron Forsythe
-*   [**Episode 730**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork730_michaelryanp2_Hujs77yY.mp3) Michael Ryan, Part 2
+*   [**Episode 732**](/podcasts/6b13e8789182c77243a0ef5acd3a0dd5d3e22184af9e538ed2d5587ff188b0e9) Annie Sardelis · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork732_anniesardelis_akU32Hsd.mp3)
+*   [**Episode 731**](/podcasts/23146b8a146fdb773b452fc5c9ee40423d61529c17c987611b37e909e9b8e0a6) Aaron Forsythe · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork731_aaronforsythe_Jsn28yg6.mp3)
+*   [**Episode 730**](/podcasts/a244b60e256d15d42c4cba5827f02c55d8d87500638ce770569b32f53a5a512b) Michael Ryan, Part 2 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork730_michaelryanp2_Hujs77yY.mp3)

@@ -150,7 +150,7 @@ The magical school genre lent itself well to factions, which would let us do an 
 
 In 1998, *Unglued* premiered. It was successful out of the gate, and I was assigned to make *Unglued 2: The Obligatory Sequel*. That project got shelved close to completion. In it, I had a wacky idea for a type of card that had two cards on it, and you could cast either one, which I called split cards. It had been inspired by the success of the card [B.F.M.](https://web.archive.org/web/20210329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=9780), which was one card so big that it went onto two different cards. I thought doing the opposite would be cool. I would later pitch split cards to Bill Rose for inclusion in *Invasion*. At the start of the set's development, Bill, Richard Garfield, and I were literally the only ones in the building who wanted to do them. Henry Stern, the set's lead developer, tried to kill them day one of development. The brand team asked us to remove them. The editing team asked us to remove them. Customer service asked us to remove them. Bill and I were tireless, though, and managed to get them to print, where they were a huge hit with the audience.
 
-In 2011, original *Innistrad* came out. As I explained above, one of our goals with the set was to make Werewolves as cool as possible (*Magic* had only had three up until then, and all were pretty lackluster), and team member Tom LaPille had suggested using double-faced technology that *Duel Masters*, another trading card game Wizards makes, was using. The double-faced cards were very controversial inside R&D. Erik Lauer, the set's lead designer, explained ([in a recent podcast](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork744_eriklauer_Ke3u8eUd.mp3)) that the development team only got eight drafts in because so many people were reluctant to play with the set with the double-faced cards in it. In the end, despite significant internal resistance, the double-faced cards stayed and were received well by the audience.
+In 2011, original *Innistrad* came out. As I explained above, one of our goals with the set was to make Werewolves as cool as possible (*Magic* had only had three up until then, and all were pretty lackluster), and team member Tom LaPille had suggested using double-faced technology that *Duel Masters*, another trading card game Wizards makes, was using. The double-faced cards were very controversial inside R&D. Erik Lauer, the set's lead designer, explained ([in a recent podcast](/podcasts/6af5e5d625632bb90edfe62feb6f620bde1172ae8bf93c94f5cedc8ee8f8938f)) that the development team only got eight drafts in because so many people were reluctant to play with the set with the double-faced cards in it. In the end, despite significant internal resistance, the double-faced cards stayed and were received well by the audience.
 
 Modal double-faced cards were clearly the marriage of split cards and double-faced cards, both of which had overcome significant reluctance within R&D to make it to print with much player fanfare. Surely, this time, I wouldn't have to put up a fight to keep them in the set. I mean, we'd proven that both split cards and double-faced cards were beloved by the audience. Combining them couldn't be an issue, right? Sadly, no. Some of R&D didn't feel they belonged and campaigned pretty hard against their inclusion in the set. This caused some rumblings in upper management ("I hear there's some people unhappy with this mechanic"), so Aaron suggested I put together a design mini team to create some MDFC designs. He felt if people could see concrete cards, it would help win the mechanic some favor in the department.
 
@@ -232,13 +232,11 @@ Until then, may you have fun learning about everything *Strixhaven* has to offer
 
 ##### #819: Champions of Kamigawa with Brian Tinsman
 
-##### #819: Champions of Kamigawa with Brian Tinsman
-
 30:41
 
 I sit down with former *Magic* designer Brian Tinsman to talk about the design of *Champions of Kamigawa*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork819_chkwithbrian_Js37dhwy.mp3)
+[Listen and read the transcript](/podcasts/3db4513e0007a4487e8b6a379959d9871a29a92b057cd77a4e130dbf7feb4c0b) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork819_chkwithbrian_Js37dhwy.mp3)
 
   
 
@@ -246,14 +244,12 @@ I sit down with former *Magic* designer Brian Tinsman to talk about the design o
 
 ##### #820: Legendary Artifacts, Part 1
 
-##### #820: Legendary Artifacts, Part 1
-
 31:31
 
 In this podcast, I share card-by-card stories about various legendary artifacts.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork820_legendaryartifactspt1_d27dHweu.mp3)
+[Listen and read the transcript](/podcasts/765703b3bf20734af311b609e2a001886a2086a28747d8ad7e8eb361c6d01082) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork820_legendaryartifactspt1_d27dHweu.mp3)
 
-*   [**Episode 818**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork818_fromthevault_Jsu73yDh.mp3) *From the Vault*
-*   [**Episode 817**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork817_invasionwithbill_su76f6sD.mp3) *Invasion* with Bill Rose
-*   [**Episode 816**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork816_innsitradwitherik_sh36dSse.mp3) *Innistrad* with Erik Lauer
+*   [**Episode 818**](/podcasts/7db34020f91159ef7058921e6767d32eefa6223cb6de2492759f1cd21fd34604) *From the Vault* · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork818_fromthevault_Jsu73yDh.mp3)
+*   [**Episode 817**](/podcasts/6ea39c26eafe8d80c1aefdd14d9e62ab46d8a77b68617c914bdc045c5ffe593c) *Invasion* with Bill Rose · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork817_invasionwithbill_su76f6sD.mp3)
+*   [**Episode 816**](/podcasts/14066eb28d60523a2c4f2c5442c27d36b1b48049b8acc3001ad79e02b6cc5cfd) *Innistrad* with Erik Lauer · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork816_innsitradwitherik_sh36dSse.mp3)

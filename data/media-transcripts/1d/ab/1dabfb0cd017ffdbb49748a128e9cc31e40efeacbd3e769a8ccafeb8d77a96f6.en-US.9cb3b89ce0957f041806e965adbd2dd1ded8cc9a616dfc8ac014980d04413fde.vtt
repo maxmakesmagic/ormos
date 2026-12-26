@@ -1,0 +1,646 @@
+WEBVTT
+
+00:00:01.090 --> 00:00:17.030
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK. So today's interview, we're going way back into the past to do an R&amp;D, a classic member of R&amp;D from from days gone by. So Henry Stern with us</v>
+
+00:00:19.360 --> 00:00:20.990
+<v Mark Rosewater>that that make you feel old there with.</v>
+
+00:00:22.790 --> 00:00:23.750
+<v Henry Stern>That's not too bad.</v>
+
+00:00:24.520 --> 00:00:33.650
+<v Mark Rosewater>I I'm also from the same time period to study to be clear. So yes. OK, so I started the question I ask everybody, which is how did you get into magic?</v>
+
+00:00:34.500 --> 00:00:50.560
+<v Henry Stern>Yeah. So for me, I was in college at the time, I think, or maybe just out of college, but I remember looking for like a Christmas gift when I was in the game store and the people, this was 94,</v>
+
+00:00:51.340 --> 00:00:51.650
+<v Henry Stern>90.</v>
+
+00:00:51.660 --> 00:00:56.750
+<v Mark Rosewater>49493 is when the game came out did that's when alpha and beta came in 93.</v>
+
+00:00:58.240 --> 00:00:58.810
+<v Henry Stern>OK, so this.</v>
+
+00:00:58.820 --> 00:01:02.630
+<v Mark Rosewater>Is unlimited is 94 and and end of 93 early 94.</v>
+
+00:01:02.980 --> 00:01:05.150
+<v Henry Stern>Yeah, I think so. This is Christmas the 93.</v>
+
+00:01:05.160 --> 00:01:05.970
+<v Mark Rosewater>Is OK.</v>
+
+00:01:06.030 --> 00:01:23.370
+<v Henry Stern>Yeah. Is it the game store? And people were all huddled about the counter talking about this and that and this new card game. It was really exciting. And I bought some packs and I guess so the packs I bought were unlimited, but they still had beta cards in them. So maybe that you know, those packs those early.</v>
+
+00:01:23.460 --> 00:01:24.830
+<v Mark Rosewater>Yeah, that's early unlimited.</v>
+
+00:01:24.840 --> 00:01:28.190
+<v Henry Stern>Data cards, yeah, still had some of them were blackboard, but some of their white.</v>
+
+00:01:28.300 --> 00:01:38.980
+<v Henry Stern>It's kind of weird, but that's how they were back then and that's how I got myself into a friend into the game and got sucked in pretty quickly to that and to the whole</v>
+
+00:01:40.260 --> 00:01:50.710
+<v Henry Stern>a little bit of tournament scene. And there was this crazy guy that worked at a game store near where I worked to let you trade like any rare card or any other card the game store.</v>
+
+00:01:51.120 --> 00:01:55.290
+<v Mark Rosewater>Yeah, so, so real quickly, so the audience knows he's talking about me.</v>
+
+00:01:57.080 --> 00:02:18.380
+<v Henry Stern>So that's how that work is. Mark worked at at a game store at the time and he was totally into magic and he was selling magic like like hotcakes to people. And I don't know if you've told all those hilarious stories about how they they resented your doing such a good job of moving product for them. But anyways, I saw Mark and I became friends as well. Like and that was just have been also early 94 before, but this is before.</v>
+
+00:02:18.390 --> 00:02:26.290
+<v Mark Rosewater>You know, there might have been 93, there might have actually been 93. So what happened was I was working part time at is called the gamekeeper was in the store and I,</v>
+
+00:02:26.560 --> 00:02:49.960
+<v Mark Rosewater>I open, I would always open up some product. We were allowed to open up some products so we could demo it so we could teach people. And what I realized was because it was a trading card game, I said to anybody who came in that they wanted, as long as they traded for rarity and I knew what the rarities were, you could trade any card for the same rarity because I didn't care which cards I was demoing with. And Henry came in and you came back multiple times. You were very excited to.</v>
+
+00:02:51.500 --> 00:02:58.210
+<v Henry Stern>It's over because there was some very different values of some areas versus other rares back in back in the day.</v>
+
+00:02:59.620 --> 00:03:22.070
+<v Henry Stern>Anyways, yeah, that's how Mark and I became became friends from that still are this day. And that's how I started getting the magic. And the tournament scene sort of was very mom and pop run at the time. It wasn't like it wasn't nearly as organized as things are now, obviously. But even back then, it was like Wizards was just starting to like, organize things.</v>
+
+00:03:22.820 --> 00:03:29.050
+<v Mark Rosewater>The DCI started in something like February or March of 94, I believe, when they first started.</v>
+
+00:03:29.920 --> 00:03:46.440
+<v Mark Rosewater>Yeah. In fact, I remember I just had on my previous podcast, I had on Scott, Scott Larabee and he was talking about how he had met me at some early magic convention that I introduced him to you so.</v>
+
+00:03:46.490 --> 00:03:59.480
+<v Henry Stern>Yeah, here's a really good chairman organizer back in the day, one of the first ones who is like competent at what he was doing. Yeah, remember I have a four digit DCI number that kind of dates as to how far.</v>
+
+00:03:59.490 --> 00:03:59.760
+<v Mark Rosewater>Back</v>
+
+00:03:59.830 --> 00:04:01.410
+<v Mark Rosewater>you remember your What's your number?</v>
+
+00:04:01.680 --> 00:04:04.350
+<v Henry Stern>Ohh 2924 or something like?</v>
+
+00:04:04.360 --> 00:04:08.130
+<v Mark Rosewater>That yeah, I was I, I was 4 digits too.</v>
+
+00:04:08.580 --> 00:04:09.910
+<v Henry Stern>Yeah, awesome.</v>
+
+00:04:10.010 --> 00:04:11.670
+<v Mark Rosewater>But I started with one</v>
+
+00:04:13.190 --> 00:04:13.430
+<v Mark Rosewater>very.</v>
+
+00:04:13.440 --> 00:04:34.940
+<v Henry Stern>Nice. And so then when you then you got your job at A at WATC through you I was able to start doing some play testing with some of the people and the sort of the high end Magic players such as we were back in the day. And I think the first set we playtested was alliances.</v>
+
+00:04:35.720 --> 00:04:38.680
+<v Mark Rosewater>That's the first set that I worked on while I was there, so yes, that makes sense to have.</v>
+
+00:04:38.690 --> 00:04:43.950
+<v Henry Stern>The first so that makes sense. So we had a lot of feedback that was a fun set too. Lights is you know, is a fun set. Had some fun things for now.</v>
+
+00:04:44.140 --> 00:04:53.250
+<v Mark Rosewater>You guys have a lot of good feedback. I remember I recommended your team to do and then you guys get the feedback and like they give really good feedback, so yeah.</v>
+
+00:04:53.700 --> 00:05:00.770
+<v Henry Stern>For sure, you know, leaks like nobody's business, like some of the people were not,</v>
+
+00:05:02.220 --> 00:05:17.190
+<v Henry Stern>I don't say trustworthy, but just like couldn't keep their mouths quiet about like what was coming and we're leaving cards and they thought they were helping like ohh, no, still be great for magic. I'm like, yeah, maybe, but we can't do that. You can't just give out the cards to people. But anyways, so.</v>
+
+00:05:17.240 --> 00:05:23.390
+<v Mark Rosewater>So, OK, so while you were placed, another thing that happened during this. Was we started the pro tour so.</v>
+
+00:05:24.770 --> 00:05:35.610
+<v Henry Stern>Yeah, even before the Pro Tour, like the World Championships and I mean what's he had organized tournaments prior to the Pro Tour, there was like the national championships, which and this is 94 I guess or.</v>
+
+00:05:35.620 --> 00:05:38.280
+<v Mark Rosewater>999495.</v>
+
+00:05:38.290 --> 00:05:45.860
+<v Henry Stern>95 Yeah, that was in Philadelphia, I think. And yeah, I wound up coming in second place to Our Justice.</v>
+
+00:05:47.510 --> 00:06:05.200
+<v Henry Stern>That was fun. And then from there it got too little Worlds, and worlds did really well and came in I think 3rd or 4th in that year's Worlds in 95. And then again in 96 World Championships, again, came in like third or fourth in that year's World Championships. And that's 96 is when the Pro Tour started I think.</v>
+
+00:06:06.660 --> 00:06:23.290
+<v Mark Rosewater>25 In February of 9596, Worlds was held at Wizards, that the actual Worlds was held at the Wizards offices and I had been asked by R&amp;D do I know any other people that might be good fits for R&amp;D and so I gave them your name.</v>
+
+00:06:24.590 --> 00:06:26.510
+<v Henry Stern>Well, it makes sense too. I mean,</v>
+
+00:06:27.250 --> 00:06:57.140
+<v Henry Stern>and look, any game that's, and we, we get this all the time building like I, I make mobile games now, a lot of them are like strategy games. And look, any game that is sufficiently complex, the best players of that game are not going to be the people that make the game. It's going to be the people that play it and think about it more than the people that make it. Like, for example, I, I can guarantee you the world's best, like say Overwatch player probably does not work at Blizzard. He's some guy in Korea or, or somewhere else, you know, who's really good at the game. But</v>
+
+00:06:57.220 --> 00:07:12.770
+<v Henry Stern>if Blizzard is smart, and I know they are, they're probably looking to hire some of those best players to come help them make the game better for players like that. And so that I mean, at least that's what I see that like Watson, he hired me to come help me make Magic be better for players like.</v>
+
+00:07:12.780 --> 00:07:17.990
+<v Mark Rosewater>Me and you were the first RND hire off the pro tour. Essentially, you were the first sort of pro we hired.</v>
+
+00:07:18.650 --> 00:07:50.160
+<v Henry Stern>Yeah, for sure. And like and sort of like I was bringing a very different perspective on things, been a much fresher perspective on things. And then like, look, we repeated that when, you know, later we hired, you know, Randy and hired Worth and Mike turn a lot of people. It really doesn't make sense. Now, unfortunately, that pro tour edge kind of like gets dulled off over time and and and as it should, because I think as a game maker, you need to grow to understand not just hey, what what is the what is the spike think about this card? Because that's what the pro tour players thinking, right?</v>
+
+00:07:50.440 --> 00:08:02.350
+<v Henry Stern>Hey, what does Timmy think about? What does Johnny think? What do other what does everyone think about this card? And that sort of led to a lot of growth, which makes you less, you know, apps know exactly what the new hotness is and therefore you need to hire new people.</v>
+
+00:08:02.420 --> 00:08:10.240
+<v Mark Rosewater>Exactly. So one of my claim to fame is by the way, is I believe I'm one of the few armed people that when I leave R&amp;D I will be a better Magic player than when I started RND.</v>
+
+00:08:11.750 --> 00:08:12.880
+<v Henry Stern>Yeah, I can believe it.</v>
+
+00:08:13.080 --> 00:08:26.170
+<v Mark Rosewater>That's funny. OK, so so you come in Wizard. So the first set you let, I mean you were on some sets for the first set you led was the first set I LED, although I led the design that you led the development, which was Tempest. So what's your memories of Tempest?</v>
+
+00:08:26.930 --> 00:08:38.620
+<v Henry Stern>Ah, I remember slivers. I remember the was that from that Tempest was interesting because while you were the designer and a lot of Mike Elliott's mechanics.</v>
+
+00:08:38.690 --> 00:08:53.930
+<v Mark Rosewater>Yeah, Mike was on the team, Mike was on the design team. And what happened was Mike and I both really wanted me designers. And so this was like I I convinced them to let me lead us out and then I brought Mike on the team and then Mike and I just fire hose of designs. We just made infinite cards so.</v>
+
+00:08:54.690 --> 00:09:04.860
+<v Henry Stern>Yeah, I remember. I seem to remember it also like during development that we had to cut a bunch out too. Yeah, we had slivers, we had kickers, which were awesome. And there was.</v>
+
+00:09:04.870 --> 00:09:12.980
+<v Mark Rosewater>Poison no kick kicks kickers invasions you're getting yourself kickers invasion. So here I'll run through The Tempest had slivers, it had</v>
+
+00:09:14.430 --> 00:09:28.090
+<v Mark Rosewater>back, it had shadow and then it had and this was the two major mechanics for shadow and buyback and then it had slivers and it had what else did have in it. Those are the major mechanics.</v>
+
+00:09:28.180 --> 00:09:29.810
+<v Henry Stern>Did it originally have poison I think?</v>
+
+00:09:29.820 --> 00:09:32.790
+<v Mark Rosewater>It did, yeah. Yes, Yes, it originally had poison.</v>
+
+00:09:33.220 --> 00:09:44.350
+<v Henry Stern>And that's one of the things, the development team, which I was like, there's just too much stuff going on here. It's just too much stuff to think about. And that was one of the things like, look, this could be its own set. And so that got cut.</v>
+
+00:09:44.450 --> 00:09:56.580
+<v Mark Rosewater>Also both echo and cycling both were in the set and got pushed off and the next year Or is the socket? Those were his mechanics from Urza Saga so.</v>
+
+00:09:56.750 --> 00:10:14.480
+<v Henry Stern>Yeah, well, I mean, look, listen, it's nice when you're sort of leading development team to have, you know, a plethora of riches from which to choose from and to sort of like having that problem, like, look, there's too much stuff we need to cut back because we've got more than up is way better than like, you know, there's not enough here. This is kind of dull.</v>
+
+00:10:14.550 --> 00:10:16.310
+<v Henry Stern>We need some more sore things to go on.</v>
+
+00:10:16.960 --> 00:10:18.110
+<v Mark Rosewater>OK, so.</v>
+
+00:10:18.180 --> 00:10:26.870
+<v Henry Stern>Go ahead. It was Tempest. Sorry, was Tempest the weather like was part of that whole like trying to tell a story well right through the cards?</v>
+
+00:10:26.880 --> 00:10:39.680
+<v Mark Rosewater>Yes. What happened was Michael, Ryan and I pitched the Weatherlight saga. The story started in Weatherlight and then it ran for four years, although Michael, Mike and I weren't there for the full four years.</v>
+
+00:10:41.110 --> 00:10:47.130
+<v Henry Stern>Like this, like the first part was like a big part of it. Like was it kind of dabbled in weather light and major intentional or was it major in?</v>
+
+00:10:47.140 --> 00:10:57.470
+<v Mark Rosewater>Weather light was like the the like the precursor, like watching them get together, like let's gather our team, like Sissy gets kidnapped, let's gather our team. But there's like kind of start of the adventure was Tempest.</v>
+
+00:10:57.880 --> 00:10:59.930
+<v Henry Stern>Yeah, that was kind of different too</v>
+
+00:11:01.720 --> 00:11:15.040
+<v Henry Stern>call the results mixed. There's some awesome things, some things you're like, wow, it really like was tough to put this square peg in this round hole to make it work story wise. Like has that still continued as much? I mean, I know we stopped it a little bit after, but is that?</v>
+
+00:11:15.100 --> 00:11:31.860
+<v Mark Rosewater>The story, it's an it's an ever going wave of it's a lot in the card, it's not that much in the card, it's a lot in the car, it's not that much in the card. So we've gone back and forth. I did appreciate in Tempest, we did this little thing where we made a storyboard where you could sort of see the story and it's all the cards put in order to show the story.</v>
+
+00:11:32.070 --> 00:11:50.280
+<v Mark Rosewater>It's in the duelist. So I was very proud of that. So but anyway, if you want to hear when we talk about the weather, Tyga, Mike, Ryan and I did a bunch of podcasts on it. You guys can go listen to that. OK, The next set you led, and this was I think just you. I think you were the only person to work on this was Portal 3 Kingdoms.</v>
+
+00:11:51.030 --> 00:11:56.150
+<v Henry Stern>Ohh yeah, 14 years. That's an interesting 1. So this came from Bill Rose</v>
+
+00:11:56.780 --> 00:12:06.890
+<v Henry Stern>came to me and said like that they wanted to make an introductory set for the called Asian market, you know, China, Japan, Korea, Hong Kong, Taiwan, etcetera.</v>
+
+00:12:08.180 --> 00:12:38.370
+<v Henry Stern>But they wanted to make it like a version of portal that made sense for that market. And like while the Western fantasy of magic is OK, maybe wasn't resonating quite as well. And there was the thought that maybe we could do a version of magic based on the Three Kingdom Saga. And for those of you that don't know, the Three Kingdom Saga is like, think of it, it is to Asia, kind of like what the Arthurian legends are to the West, but it's also like 1/3 history and 1/3 fantasy.</v>
+
+00:12:38.450 --> 00:13:01.640
+<v Henry Stern>And well, I don't the other is history and half and half has yet these battles really happened. There really were these three different kingdoms, but there wasn't necessarily the magic and the other stuff going on there. But the the social impact of those stories is way more important even than the Arthur legends are to the West. Like people still think about those leaders. They still quote the proverbs and things from those stories,</v>
+
+00:13:02.820 --> 00:13:12.210
+<v Henry Stern>but learning those, if you didn't grow up with them, there's quite, quite a lot to learn. There was a like a read the there was like a 10</v>
+
+00:13:12.990 --> 00:13:21.340
+<v Henry Stern>book graphic novel to go through and after that the actual translated real novel which is like a paperback that was like yay, yay.</v>
+
+00:13:21.350 --> 00:13:25.540
+<v Mark Rosewater>Thick Henry Chung many inches which they can't see you so.</v>
+
+00:13:26.930 --> 00:13:28.150
+<v Henry Stern>You think, Oh, I,</v>
+
+00:13:29.550 --> 00:13:52.820
+<v Henry Stern>I recommend anybody who's interested in sort of Chinese culture, Asian culture, it's a, it's a unbelievable resource. And there have been, if you know about these things, like a million video games now have been based on the the Three Kingdoms. There's all kinds of strategy games and fighting games. There's all these characters. There are a ton of Three Kingdoms games out there, almost all of them exclusively done by by Asian companies.</v>
+
+00:13:53.090 --> 00:13:53.770
+<v Mark Rosewater>So</v>
+
+00:13:54.490 --> 00:13:55.090
+<v Mark Rosewater>right. Good.</v>
+
+00:13:55.910 --> 00:14:13.010
+<v Henry Stern>Factory so the task was like, alright, how do we get that into magic? Like how does that work like with the mechanics of like what magic is in portal, which is kind of like magic but maybe not quite as complex as on what magic. So the first thing is like, all right, how do we deal with flying? Like, hey, yeah, they have birds.</v>
+
+00:14:13.690 --> 00:14:43.920
+<v Henry Stern>Maybe you could stretch and say Dragons are there kind of sort of, but not really. So what we settled on was a horsemanship that like there's a lot of people riding horses all the time. So like people riding on horses, if you're not on a horse, you can't block someone like that. So, and that actually kind of sort of works. OK. But now it turns out if you put a horsemanship into real magic, it's even better than flying, right? Because the horsemanship said they can only block by other creatures with horsemanship and nobody real magic has horsemanship. So they're like super Flyers almost when you take them into</v>
+
+00:14:44.010 --> 00:15:01.930
+<v Henry Stern>into real magic. Yeah. I'd also like deciding what colors represented which kingdoms was a little bit tricky to do. And I think we settled on blue. White and black were the ones that made sense, and green was nature and red was kind of like destruction and fire is how we wound up doing it.</v>
+
+00:15:02.640 --> 00:15:13.000
+<v Mark Rosewater>OK, so the next set you worked on was Urza's Legacy, which was the middle set of the Urza Saga block, which is famous for being a somewhat broken block.</v>
+
+00:15:14.080 --> 00:15:15.220
+<v Mark Rosewater>And in fact, here's the.</v>
+
+00:15:15.370 --> 00:15:16.400
+<v Henry Stern>Broke it bad or broken?</v>
+
+00:15:16.410 --> 00:15:39.240
+<v Mark Rosewater>Good. Well, here's the factoid I'll give. So I led the design for's destiny. And so one day we were talking in the pit about which is the most broken of the Urza's Saga sets. And Erik Lauer said that if you go by percentage, meaning obviously there's like is bigger than two or smaller sets, but he said by percentage, like percentage, he thought he's legacy was the most broken of three sets so.</v>
+
+00:15:39.640 --> 00:15:42.080
+<v Henry Stern>Broken or most exciting? Is that what he said the most?</v>
+
+00:15:42.090 --> 00:15:44.010
+<v Mark Rosewater>Exciting. He's also the most exciting</v>
+
+00:15:44.080 --> 00:15:46.180
+<v Mark Rosewater>with a lot of very memorable cards in it.</v>
+
+00:15:46.750 --> 00:15:51.190
+<v Henry Stern>Yeah, No, for sure. Yeah, that wasn't great. It it's</v>
+
+00:15:53.130 --> 00:15:59.920
+<v Henry Stern>I, I think that was the time, at least in my memory, that we stepped most over the line and a set and I remember we got yelled at a lot for that.</v>
+
+00:15:59.930 --> 00:16:01.900
+<v Mark Rosewater>Too, We got chewed out by Peter.</v>
+
+00:16:02.210 --> 00:16:23.310
+<v Henry Stern>Yeah. But as I look back on it, really it's like, listen, if that's not happening from time to time, then you're not really doing your job as designers too. Like you're not sort of finding out where, where that line is. So now you can argue, yeah, that was a a too much of A leap over the line instead of a stroll over the line. But I really don't look back</v>
+
+00:16:23.380 --> 00:16:42.400
+<v Henry Stern>with a lot of regrets because I felt like we as a design team, as a development team, we learned a lot as well. You know, I think that led to kind of the second wave of Pro Tour Rd. hires. Like I think Urza's legacy is what led to Mike Turian coming in, which is what led to Randy Bueller coming in. That led to forthcoming.</v>
+
+00:16:42.410 --> 00:16:52.930
+<v Mark Rosewater>In 100% yes that the response to us is to go more full court and hiring a lot more pro tour pros that would keep us from having broken stuff like that. Do you remember anything else For's legacy?</v>
+
+00:16:53.650 --> 00:16:54.270
+<v Henry Stern>Uh,</v>
+
+00:16:56.700 --> 00:17:01.440
+<v Henry Stern>not specifically like I'm trying to remember if there's any cards that were that like stood out</v>
+
+00:17:02.290 --> 00:17:04.440
+<v Henry Stern>that wasn't like Dodecapod was from that was.</v>
+
+00:17:04.450 --> 00:17:05.560
+<v Mark Rosewater>It No, no, no.</v>
+
+00:17:05.570 --> 00:17:06.540
+<v Henry Stern>Just like say it was that later.</v>
+
+00:17:06.550 --> 00:17:12.480
+<v Mark Rosewater>Yeah, later. OK, OK. We'll we'll move on next set. You did. It was Mercadian masks</v>
+
+00:17:15.740 --> 00:17:36.210
+<v Mark Rosewater>well, but I'll set this one up and then you can. So we get chewed out by Peter, who was the CEO of the time for Urza Saga. And he says to us, if the next fall Sat is as broken as Urza Sagal, we were going to be fired. So we made sure that the next large that was not as broken as Erza Saga.</v>
+
+00:17:38.670 --> 00:18:02.370
+<v Henry Stern>That's why I like, I think, yeah, I mean, that was not a great set. You know, I'll just maybe maybe leave it at that. Even from the name, you know, like the name was bad too. In addition, the it's kind of funny that like how do I sure how quite how you rank names, but like that's not a good name. And the theme was weird. Like, you know, carnival sort of, you know, Venetian carnival kind of family thing. It was all</v>
+
+00:18:03.490 --> 00:18:04.120
+<v Henry Stern>yeah.</v>
+
+00:18:04.510 --> 00:18:28.900
+<v Mark Rosewater>So I'll tell a little behind the scenes story the audience might appreciate. So when they first named the set, we didn't name it already had nothing to do with the name. And they spelled masks, MASQUES. And we were like, could we just spell it MA SKS, please? And no, no, no, they mean different things and like, but no one's going to know. So we went in the file and we every time the word Kay appeared, we replaced it with a QU. Remember?</v>
+
+00:18:28.910 --> 00:18:30.200
+<v Henry Stern>This yes.</v>
+
+00:18:30.210 --> 00:18:30.840
+<v Mark Rosewater>And so</v>
+
+00:18:32.070 --> 00:18:38.860
+<v Mark Rosewater>and just in the file just like weird things. And really they just was, we thought it was funny and so whenever we were doing it. So anyway.</v>
+
+00:18:38.870 --> 00:18:41.040
+<v Henry Stern>It was funny because we were kind of jerky back then, but.</v>
+
+00:18:41.050 --> 00:18:42.780
+<v Mark Rosewater>We were, we were a little jerky, that is true.</v>
+
+00:18:43.440 --> 00:18:44.010
+<v Henry Stern>Yeah.</v>
+
+00:18:44.560 --> 00:18:53.690
+<v Mark Rosewater>OK, the next set. This is a good set. Now we go to a little better set. You you had mentioned earlier so invasion this was the multicolor this were kicker was so.</v>
+
+00:18:55.080 --> 00:19:01.790
+<v Henry Stern>This is, I think, honestly maybe the favorite, my favorite set of all the sets that I worked on when there.</v>
+
+00:19:02.530 --> 00:19:07.870
+<v Henry Stern>It might be between that and Tempest, I suppose. But yeah, no, invasion was awesome with Kicker was</v>
+
+00:19:08.610 --> 00:19:18.600
+<v Henry Stern>I think maybe the best mechanic that that that I worked on or that look, not that I created, but that was handed to me and I I grew into something that was awesome, to put it.</v>
+
+00:19:18.610 --> 00:19:24.320
+<v Mark Rosewater>That way, yeah, Bill. Bill made kicker. I mean kicker. Only problem is it's so expansive like.</v>
+
+00:19:25.620 --> 00:19:45.110
+<v Henry Stern>Actually the the the error mechanic, yeah, that like you can have anything like kicker could do. I'm sure that you've thought like, Oh well, kicker and you have this other mechanic, right. If the kicker is instead of extra data, but the kicker is like, you know, discard a card. OK, now you've got an alternative casting casts, whatever. Yes, it is.</v>
+
+00:19:45.200 --> 00:19:55.300
+<v Mark Rosewater>So here's a fun story that has to do with me and you is you and I independently each went to Bill and pitched the same idea, completely unaware the other person had gone and pitched it.</v>
+
+00:19:55.630 --> 00:19:56.890
+<v Mark Rosewater>You know what the idea was.</v>
+
+00:19:57.140 --> 00:19:58.230
+<v Henry Stern>No, no. Was it?</v>
+
+00:19:58.300 --> 00:20:02.310
+<v Mark Rosewater>Was apocalypse of let's save the enemy stuff and put it at the end of the block?</v>
+
+00:20:03.180 --> 00:20:07.290
+<v Henry Stern>Ohh yeah, the the the colors of the the colors and harmony versus the colors.</v>
+
+00:20:07.300 --> 00:20:17.850
+<v Mark Rosewater>Right. Originally Invasion was all the colors and it was too much. And then you and I each independently went to Bill and goes, there's just too much. What if we just save the enemy stuff for the end of the block and you know.</v>
+
+00:20:18.240 --> 00:20:30.040
+<v Henry Stern>That's good. I, you know, I had to remember that. But I, I like the great mystical life. And, you know, credits a bill too, for being receptive enough to listen. You know, he's always been good in that way that he will listen to to people.</v>
+
+00:20:30.740 --> 00:20:33.050
+<v Mark Rosewater>Actually, it's one of Bill strengths I think. Is he actually like</v>
+
+00:20:33.160 --> 00:20:57.220
+<v Mark Rosewater>this is everybody has to say and and and, you know, feels very, very, I mean, he he he's been our VP forever or so, but uh, yeah. So OK, next that you worked on was torment. So this was us trying something a little different. What if one color was more in the South than every other? So there was more black than anything else than there was less white and green and I think red and blue were the same as normal. Do you remember this?</v>
+
+00:20:58.550 --> 00:21:00.680
+<v Henry Stern>Now, theoretically that should have worked</v>
+
+00:21:02.490 --> 00:21:32.460
+<v Henry Stern>in theory, like, OK, yeah, there's more black and if you draft, yeah, more people will be drafting black. But that means that the other cards, you know, there'll be fewer people drafting them. That means they'll be deeper in what they get. But it really, that's nice in theory, but I, I think in practice, at least in terms of drafting, it really was more of a miss that it hit, although we did have some fun cards. There is some very fun cards like, yeah, yeah. What was the? There was like the, I forget its name, like B for 2/1 and it was B + 1</v>
+
+00:21:32.530 --> 00:21:34.530
+<v Henry Stern>plus one. It was like the.</v>
+
+00:21:35.840 --> 00:21:38.010
+<v Mark Rosewater>Ohh yeah.</v>
+
+00:21:38.060 --> 00:21:39.290
+<v Henry Stern>Yeah, yeah, talking about.</v>
+
+00:21:39.300 --> 00:21:50.430
+<v Mark Rosewater>Right. I know you're talking about I'm about on naming names, but the the audience is whenever I do this, I know they're screaming at the thing, yelling out the name of the card. So yeah, for sure. Yeah, the shade it was a shade it was.</v>
+
+00:21:52.450 --> 00:21:54.630
+<v Mark Rosewater>No, no. Isn't shades from Homeland not Eastern shades?</v>
+
+00:21:54.640 --> 00:21:56.190
+<v Henry Stern>Ohk OK ohh.</v>
+
+00:21:57.670 --> 00:21:59.010
+<v Mark Rosewater>Is what will come to us.</v>
+
+00:21:59.540 --> 00:22:02.290
+<v Henry Stern>Like I was that guy was good. That guy was really good.</v>
+
+00:22:02.490 --> 00:22:04.380
+<v Mark Rosewater>He was, he was very, he was very good.</v>
+
+00:22:04.390 --> 00:22:06.470
+<v Henry Stern>But there's a lot of everybody's playing a lot of black.</v>
+
+00:22:06.620 --> 00:22:21.790
+<v Mark Rosewater>OK, so next set you worked on was another middle set was Dark Steel which was in the Mirrodin block. So that Erza Sada was us doing broken things, but it wasn't the only block of us doing broken things. Mirrored in block also us due to broken things.</v>
+
+00:22:22.510 --> 00:22:36.640
+<v Mark Rosewater>Yeah, that was the dark still had introduced. Indestructible was introduced in Darksteel Axe. It had the nightmare mechanic where creatures came in and removed something as long as they were in play and they came back. Richard made that mechanic.</v>
+
+00:22:38.780 --> 00:22:41.210
+<v Mark Rosewater>What else was in that said that that? That's the main ones that come to mind.</v>
+
+00:22:41.870 --> 00:22:50.600
+<v Mark Rosewater>I know the big problem with it was mirrored. We made Mirrodin, it was broken, and then we had to make the next two sets and we were trying to like not make his broken things, but</v>
+
+00:22:52.430 --> 00:22:59.560
+<v Mark Rosewater>ohh, Modular was in that set. Creatures that came with artifact creatures, campus encounters, and when they died you moved the plus 1 + 1 counters.</v>
+
+00:22:59.630 --> 00:23:07.710
+<v Henry Stern>OK, sure. Yeah, Yeah. I don't, yeah, I don't specifically remember like a ton is that where did a backward from seeing that?</v>
+
+00:23:08.050 --> 00:23:09.000
+<v Mark Rosewater>Which which? Which one?</v>
+
+00:23:09.670 --> 00:23:11.180
+<v Henry Stern>That one the the Murden</v>
+
+00:23:12.130 --> 00:23:13.910
+<v Henry Stern>or the the the.</v>
+
+00:23:15.020 --> 00:23:15.600
+<v Mark Rosewater>Which which?</v>
+
+00:23:15.610 --> 00:23:17.660
+<v Henry Stern>Card do decapod.</v>
+
+00:23:18.540 --> 00:23:22.650
+<v Mark Rosewater>I want some Decapod from, I don't remember Depot is from. I can look it up.</v>
+
+00:23:24.780 --> 00:23:26.980
+<v Mark Rosewater>Let's see, we'll see where Decapod is from.</v>
+
+00:23:28.880 --> 00:23:29.890
+<v Mark Rosewater>I remember the card</v>
+
+00:23:31.650 --> 00:23:32.840
+<v Mark Rosewater>so dodecapod.</v>
+
+00:23:34.180 --> 00:23:37.940
+<v Mark Rosewater>Since I can't do when I'm driving, I can't just look things up. It was from Apocalypse.</v>
+
+00:23:38.670 --> 00:23:42.450
+<v Mark Rosewater>OK, so it wasn't. It wasn't even gonna set. You lied. Yeah.</v>
+
+00:23:42.460 --> 00:23:43.120
+<v Henry Stern>I just said it was on.</v>
+
+00:23:43.130 --> 00:23:55.660
+<v Mark Rosewater>Though, Yeah, I mean, we're just talking the sense that you let you were on lots of other sets, so yeah. OK, so there's two more sets here. Next set that you worked on was Guild Pact. So this was</v>
+
+00:23:57.480 --> 00:24:00.570
+<v Mark Rosewater>from Ravnica block, the original Ravnica block. It was the middle set.</v>
+
+00:24:01.950 --> 00:24:05.510
+<v Mark Rosewater>There was a Ravnica Guildpact dissension, so this was the middle set. Sure.</v>
+
+00:24:07.200 --> 00:24:37.610
+<v Mark Rosewater>So I just taken over the I became head designer during Ravnica or right before Ravnica and I pitched the idea of a block in which the whole block like was kind of chopped up. I called the pie model at the time like chop up the pie in this. It gets this part of the pie. And this is like so and and I know that going into this, the Mike Elliott was the lead designer for Gil packing. He wasn't really bought into this whole idea that we were going to continue what we were doing in Ravnica. And so I know you had a lot of work to kind of</v>
+
+00:24:37.730 --> 00:24:39.280
+<v Mark Rosewater>and justice make sure they did a.</v>
+
+00:24:39.970 --> 00:24:43.420
+<v Henry Stern>For sure. Were these like these were like little three gills, right? We did.</v>
+
+00:24:43.430 --> 00:24:53.800
+<v Mark Rosewater>Yeah, you are. The three guilds in yours was black, white, the Orzhov it was, red, green, the gruel. And it was</v>
+
+00:24:54.860 --> 00:24:55.570
+<v Mark Rosewater>um,</v>
+
+00:24:56.990 --> 00:25:07.600
+<v Mark Rosewater>black, black, white, red, green, blue something uh, not blue white, not blue-green. Ohh, blue red is is it? So is blue, red, white, black and red. Green were the set you?</v>
+
+00:25:07.610 --> 00:25:11.830
+<v Henry Stern>Were yeah, that was a fun set. Like I mean the whole Ravnica block was</v>
+
+00:25:12.530 --> 00:25:15.470
+<v Henry Stern>fun and obviously you guys are like to that to that Guild land.</v>
+
+00:25:15.530 --> 00:25:16.570
+<v Mark Rosewater>Yes, yes, we.</v>
+
+00:25:17.840 --> 00:25:29.530
+<v Henry Stern>That was like, I mean, it was nice because like we're trading sort of. I mean, so wasn't the first multicolor set they've ever done, obviously, but it was it felt like the first time through the whole running thing that we really gone deep into into multi color. Or at least</v>
+
+00:25:30.240 --> 00:25:32.790
+<v Henry Stern>to me, it felt like it was in a much deeper way than previously.</v>
+
+00:25:32.840 --> 00:25:43.230
+<v Mark Rosewater>Well, chopping it up also like saying this set, it's just these three color combinations really lets you go really deep because it wasn't everything. It was just these three color combinations, so.</v>
+
+00:25:43.300 --> 00:25:50.350
+<v Henry Stern>It's better too. It's like, because like you can go deeper. It's kind of what we talked about before, like when you have too many things to do,</v>
+
+00:25:51.480 --> 00:25:57.930
+<v Henry Stern>like a sprinkling of all the little things and you can't really, it's hard to like build out of the cars that you'd like to do in a setting like that.</v>
+
+00:25:58.900 --> 00:26:08.380
+<v Mark Rosewater>OK, so the last that you worked on interestingly was Zendikar and we the our third trip to Zendikar just came out. So what do you remember about original Zendikar?</v>
+
+00:26:09.040 --> 00:26:14.510
+<v Henry Stern>Yeah, so so look over for Zendikar. Someone else had hit and took over.</v>
+
+00:26:14.620 --> 00:26:17.450
+<v Mark Rosewater>Yeah, I think Devin started center and then you took over for Devin.</v>
+
+00:26:17.950 --> 00:26:20.350
+<v Henry Stern>Yeah, but I think some of might have taken over for.</v>
+
+00:26:20.360 --> 00:26:28.710
+<v Mark Rosewater>Me, yeah, Aaron took over for you Yeah, three different people worked on this at and it's really the numbers. It was a running joke for a while. How many developers that said add so?</v>
+
+00:26:28.800 --> 00:26:34.740
+<v Henry Stern>Yeah. But still, I mean, I feel like it turned out in the end actually the the product being quite good.</v>
+
+00:26:36.270 --> 00:26:37.770
+<v Mark Rosewater>Some most popular world so.</v>
+
+00:26:37.900 --> 00:26:41.070
+<v Henry Stern>Yeah, it's interesting. I mean like the whole model that</v>
+
+00:26:42.600 --> 00:26:53.870
+<v Henry Stern>that Watts uses for designing cards of having a design team that hands off to development team. Yeah, it makes you wonder if, like with things be better if that development team handed it off to the final development team.</v>
+
+00:26:53.980 --> 00:27:07.190
+<v Mark Rosewater>We've changed how we do things, Henry. We kind of do that now, yeah. We have a vision design, which hands off to set design, which hands off to play design. So we, you, you on your own have created the system. We've we've now got to.</v>
+
+00:27:08.120 --> 00:27:12.470
+<v Henry Stern>So sorry people probably know this, but I don't see you get to tell me. Maybe people don't, but</v>
+
+00:27:12.540 --> 00:27:15.760
+<v Henry Stern>like what is the responsibilities of vision design versus car design versus?</v>
+
+00:27:15.770 --> 00:27:36.430
+<v Mark Rosewater>Well, I mean, vision design, we work on four months. It's setting up basically the main thrust of what the set is. We're making the blueprints for the set. If we pick the themes, we pick the mechanics, we're sort of, if we're building a house, we're making the blueprints. Set design is actually building it. They're the ones are actually making and building it. And then play design is doing all the testing and balancing and, you know, making sure that.</v>
+
+00:27:36.750 --> 00:27:41.260
+<v Henry Stern>So, so the the first design that are you guys actually making cards or you're not making?</v>
+
+00:27:41.270 --> 00:27:42.580
+<v Mark Rosewater>Cars, we make cards</v>
+
+00:27:42.650 --> 00:27:49.970
+<v Mark Rosewater>as a template to show what we can do. They're like proof of concept and they're free to keep them, but often they change a lot of the cards so.</v>
+
+00:27:50.150 --> 00:27:59.810
+<v Henry Stern>And then the actual set design team, if it's a big set, they could they still do their thing of like, hey, here's our here's our vision. If this was done, we think this is good. Here's our full set.</v>
+
+00:28:00.030 --> 00:28:11.250
+<v Mark Rosewater>Set design will build the house that I mean, the metaphor always uses vision makes the blueprints and set design builds the house. But you know, the the blueprints do a lot to guide you what kind of house it is and what's going to look like and stuff like that for sure.</v>
+
+00:28:11.300 --> 00:28:12.590
+<v Henry Stern>So the play design</v>
+
+00:28:12.660 --> 00:28:15.020
+<v Henry Stern>actually makes don't know if you that furniture.</v>
+
+00:28:15.030 --> 00:28:21.390
+<v Mark Rosewater>Or interior designs, what we said is like they're making the house look, look nice and you know, there's a lot of touches, a lot of</v>
+
+00:28:22.030 --> 00:28:22.440
+<v Mark Rosewater>so.</v>
+
+00:28:22.630 --> 00:28:27.400
+<v Henry Stern>Yeah, I think that undersells it a little bit because a lot of times or at least in the old.</v>
+
+00:28:27.490 --> 00:28:29.700
+<v Mark Rosewater>I think you're underselling interior design is what I think you're.</v>
+
+00:28:31.510 --> 00:28:33.140
+<v Henry Stern>Yeah, maybe.</v>
+
+00:28:34.790 --> 00:28:44.300
+<v Henry Stern>Alright, because they'd be like this, you know, who was the architect? This wall does not belong here, you know, like this wall should be here. But yeah, whatever it's it's. And The thing is like,</v>
+
+00:28:45.010 --> 00:28:58.530
+<v Henry Stern>it's tough because like this process is a really good process. And I've tried a lot of the software companies that I've been at to institute a little bit something closer to that. But a lot of times the cycles are just so much faster that.</v>
+
+00:28:58.970 --> 00:28:59.720
+<v Mark Rosewater>It doesn't work.</v>
+
+00:28:59.790 --> 00:29:14.610
+<v Henry Stern>It doesn't happen it often, often to detriment, honestly. Or, you know, sometimes, you know, companies will let their players be their set designer, sort of, and use testing on players to try to find out what's best, which is can work, but it's fraught with peril as well.</v>
+
+00:29:15.400 --> 00:29:24.510
+<v Mark Rosewater>OK, so Henry, as we wrap up, I'm almost to work here. So yeah. What is your thoughts? I mean, you spent how many? You were Wizards for 10 years.</v>
+
+00:29:25.870 --> 00:29:55.580
+<v Henry Stern>Maybe right around that much yeah. I'm super thankful for everything that I learned to watch and it's really how I became a game designer and prior to we mentioned, but prior to working at Watts Ayalas happily working as an aerospace engineer, you know designing and building spacecraft. Fun job and through Watsi and the your encouragement and the vision of, you know, Richard and Peter and Scaff and the other people who understood, they're like, hey, you know, it's</v>
+
+00:29:55.690 --> 00:30:02.120
+<v Henry Stern>person with an engineering background can come in here and become a good designer and sort of like open the world of design to me. And I learned,</v>
+
+00:30:02.940 --> 00:30:26.290
+<v Henry Stern>I mean, I learned a lot of other jobs since then, but I learned a ton about what makes the game good and good processes for making games and even things like color pie. Like I talk about color pie now with people by work and they get what I'm talking about. Like they understand, like magic is given us so much sort of common vocabulary as game makers too, that it's it's super awesome. But I'm very proud to have been a part of it.</v>
+
+00:30:26.650 --> 00:30:32.990
+<v Mark Rosewater>Well, anyway, it was great talking to you, Henry. But I see I'm at my desk, which means I've gotten to work. So we all know that means</v>
+
+00:30:33.140 --> 00:30:40.100
+<v Mark Rosewater>this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you for coming with us, Henry. Thanks for being here.</v>
+
+00:30:40.410 --> 00:30:41.620
+<v Henry Stern>Thanks, Mark. Good talking to.</v>
+
+00:30:41.630 --> 00:30:45.300
+<v Mark Rosewater>You OK? Everybody else? I will see you all next time. Bye bye.</v>

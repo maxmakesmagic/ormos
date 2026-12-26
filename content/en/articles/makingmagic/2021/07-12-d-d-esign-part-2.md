@@ -266,13 +266,11 @@ Until then, may you have glorious adventures playing *Adventures in the Forgotte
 
 ##### #849: Future Sight with Mike Turian
 
-##### #849: Future Sight with Mike Turian
-
 36:16
 
 I sit down with R&D member Mike Turian to talk about the making of *Future Sight*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork849_futwithmike_j3sdy7sd.mp3)
+[Listen and read the transcript](/podcasts/c840b0bde8a9367cd8e85d17ca05ea93bffd3428439c8aa9dcedcd7a4e185abf) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork849_futwithmike_j3sdy7sd.mp3)
 
   
 
@@ -280,14 +278,12 @@ I sit down with R&D member Mike Turian to talk about the making of *Future Sight
 
 ##### #850: Faeries
 
-##### #850: Faeries
-
 30:16
 
 In this podcast, I talk about the history of the Faerie creature type in *Magic*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork850_faeries_suwed76D.mp3)
+[Listen and read the transcript](/podcasts/6cfaf0d3fb5eb0a99129990334bbac06b31050bdf57ec15836e4187bbf0492c7) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork850_faeries_suwed76D.mp3)
 
-*   [**Episode 848**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork848_minimaster_J3hsdyfw.mp3) Mini-Master
-*   [**Episode 847**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork847_ustwithben_n23sdyse.mp3) *Unstable* with Ben Hayes
-*   [**Episode 846**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork846_planeswalkerspart3_wnfy8sdy.mp3) Planeswalkers, Part 3
+*   [**Episode 848**](/podcasts/4f1b6439bd339b471935ab30786f63ac351b3615840c3b7941071ee80af26ad6) Mini-Master · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork848_minimaster_J3hsdyfw.mp3)
+*   [**Episode 847**](/podcasts/6b176182cfd3553194aa6b42a13afd204fb6ceb5f2324a2c3bfe3cbe1b368606) *Unstable* with Ben Hayes · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork847_ustwithben_n23sdyse.mp3)
+*   [**Episode 846**](/podcasts/aaee3a4186c9f9b4b8b58973a963387f001809cafb524d51ca356332127b4715) Planeswalkers, Part 3 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork846_planeswalkerspart3_wnfy8sdy.mp3)

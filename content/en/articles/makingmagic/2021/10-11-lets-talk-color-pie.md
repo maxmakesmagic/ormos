@@ -299,13 +299,11 @@ Until then, may you have many hours of info to absorb.
 
 ##### #875: Modern Horizons with Adam Prosak
 
-##### #875: Modern Horizons with Adam Prosak
-
 33:16
 
 I sit down with Designer Adam Prosak to talk about the design of *Modern Horizons*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork875_mh1withadam_k2838sjd.mp3) 
+[Listen and read the transcript](/podcasts/182eaf0cb19459fbfcf1622f03410b31f1762742f131cd67f9c58cd24b54cb1b) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork875_mh1withadam_k2838sjd.mp3)
 
   
 
@@ -313,14 +311,12 @@ I sit down with Designer Adam Prosak to talk about the design of *Modern Horizon
 
 ##### #876: World Enchantments
 
-##### #876: World Enchantments
-
 31:07
 
 In this podcast, I talk all about World Enchantments (originally called "Enchant Worlds").
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork876_worldenchantments_j2sddhyw.mp3) 
+[Listen and read the transcript](/podcasts/1c40d6bc9e7339f91764ab6f9c1aee23a7876ac3988d5a1a4e7711d112b8fb4f) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork876_worldenchantments_j2sddhyw.mp3)
 
-*   [**Episode 874**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork874_zombiespart2_8sdf737e.mp3) Zombies, Part 2
-*   [**Episode 873**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork873_ptkwithhenry_J283sdhy.mp3) *Portal Three Kingdoms* with Henry Stern
-*   [**Episode 872**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork872_zombiespart1_suw3s7df.mp3) Zombies, Part 1
+*   [**Episode 874**](/podcasts/2acc84e391f78316a2ca9a4bc55df0dcfa0b83c530a13e20393b9d27d0e457a4) Zombies, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork874_zombiespart2_8sdf737e.mp3)
+*   [**Episode 873**](/podcasts/bf8442c89ed22a1a429e057ed24e0f4e2754c322ff5b243e6d52a3f16f183705) *Portal Three Kingdoms* with Henry Stern · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork873_ptkwithhenry_J283sdhy.mp3)
+*   [**Episode 872**](/podcasts/46718393232538b88a4e58b5d911977227d529bcacdbbfc438e70e9aff69c9b6) Zombies, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork872_zombiespart1_suw3s7df.mp3)

@@ -271,13 +271,11 @@ Until then, may you have as much fun playing *Time Spiral* block as we had makin
 
 ##### #813: TSP with Aaron Forsythe
 
-##### #813: TSP with Aaron Forsythe
-
 32:18
 
 Aaron Forsythe and I share memories about working on the design of *Time Spiral*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork813_tspwithaaron_u37AswaS.mp3)
+[Listen and read the transcript](/podcasts/ab65256bb7b2d28a4e385ea10f09875fe98bdae80a0000e84f241dd9601d2fce) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork813_tspwithaaron_u37AswaS.mp3)
 
   
 
@@ -285,14 +283,12 @@ Aaron Forsythe and I share memories about working on the design of *Time Spiral*
 
 ##### #814: Trivia – Shortest Names
 
-##### #814: Trivia – Shortest Names
-
 30:11
 
 This is another of my trivia podcasts where I give clues and you try to guess the card before I reveal it. This podcast's topic—the shortest names in *Magic*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork814_triviashortestnames_us32AsdD.mp3)
+[Listen and read the transcript](/podcasts/f9a33015549d6e1a52250c1a86d64c79f6a5b393cef1d05bf84b290027515f2c) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork814_triviashortestnames_us32AsdD.mp3)
 
-*   [**Episode 812**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork812_timeshiftedsheets_TsSUsDp3.mp3) Timeshifted Sheets
-*   [**Episode 811**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork811_marktedin_y38SuD0D.mp3) Mark Tedin
-*   [**Episode 810**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork810_arabiannightswithrichardpart2_hsye63Ad.mp3) Arabian Nights with Richard, Part 2
+*   [**Episode 812**](/podcasts/9da9f0692b069709ed3e0764b53af9cb03948ca4cc623219af859bfc4d266d87) Timeshifted Sheets · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork812_timeshiftedsheets_TsSUsDp3.mp3)
+*   [**Episode 811**](/podcasts/15bc3c8e4d56d4068b3917ccc08fe656ac4f11e5341f02d9177a31472822325c) Mark Tedin · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork811_marktedin_y38SuD0D.mp3)
+*   [**Episode 810**](/podcasts/ab0a4ae1ffe5c36fe1c9a3e204d6ee06b4b97c224406c25542bfb02d55d5c4a7) Arabian Nights with Richard, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork810_arabiannightswithrichardpart2_hsye63Ad.mp3)

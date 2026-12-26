@@ -1,0 +1,547 @@
+WEBVTT
+
+00:00:01.350 --> 00:00:16.530
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so I've been doing fun interviews while I've been stuck at home, and I've dug into the path to find somebody that worked on magic a while ago. So, Brian Schneider, say hello.</v>
+
+00:00:17.330 --> 00:00:18.100
+<v Brian Schneider>Hello everybody.</v>
+
+00:00:19.550 --> 00:00:25.480
+<v Mark Rosewater>So, uh, there's a, let me ask you the question I ask everybody when we start, which is how did you get into magic?</v>
+
+00:00:27.380 --> 00:00:37.650
+<v Brian Schneider>Yeah, I got into Magic during a revised my friends in high school. My girlfriend actually wanted to play and so we got some decks to play with our friends and that's how I got into it.</v>
+
+00:00:38.360 --> 00:00:44.760
+<v Mark Rosewater>OK. And so that that can revise, did you play continually up till Wizards or did you have a stopgap or something?</v>
+
+00:00:46.120 --> 00:01:02.830
+<v Brian Schneider>I played from 1995 to 1998 and then the year before I joined Wizards I actually had started to stop playing and was pretty much on the breakup being coming out last player which I didn't really mention when I worked there.</v>
+
+00:01:03.420 --> 00:01:07.270
+<v Mark Rosewater>So how did you get to Wizards? What brought you to Wizards of the Coast?</v>
+
+00:01:08.760 --> 00:01:27.630
+<v Brian Schneider>Yeah, I ended up being a prominent deck builder in the 90s in the early days of Magic. And one of my teammates, Randy Bueller, got the job at Wizards, I think a year or two before me. And so he went into R&amp;D on the development side and asked me if I was interested. So it was really just fortuitous.</v>
+
+00:01:28.140 --> 00:01:36.810
+<v Mark Rosewater>OK, he really got a lot of people in. Definitely a lot of stories are. Randy got me. OK, so you came to Wizard. So what is the first thing you did when you came to Wizards?</v>
+
+00:01:38.610 --> 00:01:51.620
+<v Brian Schneider>Ohh. I ran the future Future league. I did a lot of funny things. I worked on our internal play testing organization to try and figure out how to evaluate cards. I think before I got there</v>
+
+00:01:52.930 --> 00:01:56.480
+<v Brian Schneider>a lot of things broke. Things broke while I was there. They probably still do.</v>
+
+00:01:57.910 --> 00:02:03.070
+<v Brian Schneider>But yeah, I was there to help try to figure out how to get the card balance part of the game right. And then</v>
+
+00:02:03.860 --> 00:02:13.590
+<v Brian Schneider>I did all kinds of things. I wrote scripts for ESPN when, you know, we had esport aspirations and worked on Harry Potter and Star Wars and all kinds of different things.</v>
+
+00:02:13.780 --> 00:02:17.330
+<v Mark Rosewater>OK, so the first set that you led was 5th on,</v>
+
+00:02:19.220 --> 00:02:42.220
+<v Mark Rosewater>which interestingly from a trust standpoint, Aaron Forsythe had been hired at Wizards to run the website and we brought him on 5th Dawn as he was going to write an article about the experience and we just give him an opportunity to try to design stuff. And he did such a great job we hired him into R&amp;D. But anyway, you let. So I led the design, you led the development. So let's talk about 15 a little bit. What do you remember about 50 on?</v>
+
+00:02:43.730 --> 00:02:44.980
+<v Brian Schneider>I remember</v>
+
+00:02:47.490 --> 00:02:49.180
+<v Brian Schneider>we have this pressure, I think</v>
+
+00:02:50.820 --> 00:02:59.650
+<v Brian Schneider>a lot of mirrored in I think was about playing within like one or two colors. And then we tried to force people to, you know, also like have this option of playing five colors,</v>
+
+00:03:00.340 --> 00:03:03.070
+<v Brian Schneider>um, which I don't think everybody loved,</v>
+
+00:03:04.630 --> 00:03:11.240
+<v Brian Schneider>but I think it was, you know, still worth trying. I think there a lot of really unique, iconic cards from that set that</v>
+
+00:03:13.150 --> 00:03:16.290
+<v Brian Schneider>I remember pretty fondly. But I also like I</v>
+
+00:03:17.090 --> 00:03:21.640
+<v Brian Schneider>if you were to like name 5 cards from 5th Don, I don't know that I could.</v>
+
+00:03:22.350 --> 00:03:27.770
+<v Mark Rosewater>Well, I mean, one of the things so the audience understands behind the scenes what was going on is we made Mirrodin block,</v>
+
+00:03:29.060 --> 00:03:55.630
+<v Mark Rosewater>let's just say not our finest hour of development and it broke pretty badly. And both so mired in and dark steel 5th dawn. By the time we were working on 5th Dawn, we kind of understood that we had messed up. And so 5th on what they said to us when I can design is, you know, all that stuff we did earlier on the block, don't do any of that stuff. And that's why we went to the five color thing was we were just trying to like</v>
+
+00:03:56.380 --> 00:04:07.010
+<v Mark Rosewater>we had to do something different because everything, everything early life was breaking. And so so you, you, you led the development for the least broken set in in American black.</v>
+
+00:04:07.080 --> 00:04:26.570
+<v Brian Schneider>Yeah, I think that was sort of a sea change, I think. Yeah, I remember, like mirroring conversations where one person in particular was like, we're gonna push artifacts really hard. This the artifact theme. There has to be an artifact deck. We have to make sure that out of the, you know, thousands of artifacts that are in in this set, like, or in this block, like something has to be good. And that just like didn't go the right way at all.</v>
+
+00:04:26.640 --> 00:04:41.480
+<v Brian Schneider>And I think you see a transition between 5th on Kamigawa Ravnica and Time Spiral. Like we moved away from doing really powerful cards and created formats that played much Better Together. But it also we took some lumps along the.</v>
+
+00:04:41.490 --> 00:04:45.460
+<v Mark Rosewater>Way. So at some point along the way, when did you become the head developer? Do you remember?</v>
+
+00:04:46.350 --> 00:04:47.020
+<v Brian Schneider>Um,</v>
+
+00:04:47.710 --> 00:04:49.020
+<v Brian Schneider>I would say when I.</v>
+
+00:04:54.900 --> 00:05:12.530
+<v Brian Schneider>I took over at Champions around the point where there was a handoff range was supposed to lead Kamigawa. There's like a long story there where Kamigawa is designed. Didn't come in very well. Yeah. And so Randy ended up leading a month long sojourn into trying to improve that design. And then I took over development from him and that's when I pretty much took.</v>
+
+00:05:12.540 --> 00:05:23.550
+<v Mark Rosewater>Over yeah, OK so let's talk a little chance to come Agawa. So you led the development for the main set, which really back in the day that the main set did such a strong</v>
+
+00:05:23.750 --> 00:05:38.780
+<v Mark Rosewater>determining what the rest of the block was doing that usually I was that well, I became the head designer around that. But I I tended to do the fall sets and you for a period of time when you were there, I would do the fall set and then you would leave, I believe the design, you leave the development. So</v>
+
+00:05:39.940 --> 00:05:57.560
+<v Mark Rosewater>all it's funny, I realized that champions wasn't mine. Champions was done by Brian, Brian Tinsman. But the other stuff we'll talk about later today. So all of the stuff you led three of the things I led the design for. So anyway, so. OK, so champions, let's talk about champs before we get to we.</v>
+
+00:05:58.960 --> 00:06:00.740
+<v Mark Rosewater>What do you remember of Champions of Tamagawa?</v>
+
+00:06:02.040 --> 00:06:33.750
+<v Brian Schneider>Yeah, I think it was a challenging set. I think it was tough from the design perspective. I don't think the team bought into the notion of doing it. Japan theme set, they didn't work really well together. And so you just, you just kind of felt it from the development side that like what was going to come in wasn't going to be loved fully. And so working on the development team like that same sentiment I think translated where it's really nice to work on a product like Ravnica or even with Onslaught and Muradin, there were things you could immediately love about it. And I think it took us a while to get</v>
+
+00:06:33.830 --> 00:06:34.710
+<v Brian Schneider>the place where we were like</v>
+
+00:06:36.110 --> 00:06:43.740
+<v Brian Schneider>pretty happy with it, or at least happy with what it could be. Again, like it wasn't kind of an unpopular theme, which didn't help</v>
+
+00:06:45.670 --> 00:06:48.970
+<v Brian Schneider>set wise. Yeah. I, I think</v>
+
+00:06:50.320 --> 00:07:07.580
+<v Brian Schneider>eventually in the last couple of months, I think the team came to appreciate the design much more, partly because I think we started cutting casting costs, but I think there was some missed opportunities, partly because we didn't challenge sort of prevailing opinion at the time. Like there was a logic that you couldn't</v>
+
+00:07:09.790 --> 00:07:28.230
+<v Brian Schneider>make things strictly better or strictly worse than something else. So we ended up having casting costs that were just kind of inflated because there was this weird parasitic design all over the place with spirit and Mystic and et cetera. And so we ended up making a set that kind of tailored to itself instead of like the whole of magic. And it's just,</v>
+
+00:07:28.930 --> 00:07:33.280
+<v Brian Schneider>it was really like fun to play in isolation, but it would have been a better one offset and</v>
+
+00:07:34.160 --> 00:07:46.790
+<v Brian Schneider>certainly a good learning experience. But I think if we had another month or two, we probably would have viewed it from that a bit more. Maybe put instant and sorcery on Splice instead of putting it on whatever that mechanic was, you know, just wasn't.</v>
+
+00:07:48.290 --> 00:07:57.360
+<v Mark Rosewater>The funny thing is, I came to you with the idea of doing splits on instant or sorcery, and you're like, hey dude, just come three months ago, you could have talked.</v>
+
+00:07:58.030 --> 00:08:08.650
+<v Brian Schneider>I totally agree with that. Like, I wish we had done it. And afterwards, like I thought about like, how do I wish we would have done these blocks better? Yeah, it's not that hard to figure out how to do Champions better, except like the theme was kind of tough.</v>
+
+00:08:09.580 --> 00:08:27.410
+<v Brian Schneider>I wish we would put more power level into it. You know, if you're gonna put in these fun new mechanics, like I think you need to make them sing the split cards with the flip card. I think we have done a better job with. We just, we were a little bit scared of our own mistakes and mirrored in and that's its own mistake when you did another month or two and you didn't have it.</v>
+
+00:08:27.560 --> 00:08:39.350
+<v Mark Rosewater>So it turns out that chance, block, interestingly, was kind of the changing of the guard in some ways. So what happened was Randy, Randy had been overseeing developed, even though he was valid, he had been overseeing development.</v>
+
+00:08:39.470 --> 00:09:09.640
+<v Mark Rosewater>He was the director and Bill who was the VP with was doing design. And it was during this block that they they Randy find said fine, you be head developer. And he said to me, you be head designer and you and I sort of took it like in the middle. It didn't really happen during the because happen in the middle of the block, but the first block you and I sort of our reigns. What's Ravnica? So that that went a little better than enough. You have to go. So let's talk about Ravnica. So what?</v>
+
+00:09:09.720 --> 00:09:13.290
+<v Mark Rosewater>What is your memory of rapping? I've talked about wrapping on my podcast infinite times, but</v>
+
+00:09:13.950 --> 00:09:15.620
+<v Mark Rosewater>what was your memory of Ravnica?</v>
+
+00:09:16.150 --> 00:09:28.040
+<v Brian Schneider>Yeah, I think everyone really liked the idea which made it. The energy around it was really good. And so people were very supportive of what it was trying to do. And from a development perspective, it was pretty easy like to try to build</v>
+
+00:09:29.120 --> 00:09:44.590
+<v Brian Schneider>an environment around letting people cast their gold cards in thematic ways. I think from a development perspective, we try to avoid having like anything be overly powerful. And if you look at like the constructed formats and even the limited formats of that time,</v>
+
+00:09:45.380 --> 00:09:50.440
+<v Brian Schneider>they were probably the most diverse that I ever saw it. Maybe it's been, you know, beaten.</v>
+
+00:09:51.490 --> 00:09:52.020
+<v Brian Schneider>No,</v>
+
+00:09:54.250 --> 00:10:02.850
+<v Brian Schneider>I'm from versity perspective and from a play perspective. I think it was kind of a special block and a special window of time like the sets that surround the Ravnica. Ended up having very fun</v>
+
+00:10:04.090 --> 00:10:08.450
+<v Brian Schneider>formats that that went along with it, so we just partnered really well with everything around it.</v>
+
+00:10:09.160 --> 00:10:26.970
+<v Mark Rosewater>So one of the things I know they were nervous development was a bit nervous about when I first sort of pitched the Guild model, was that the block draft was a really weird ask from you guys. Do you want to talk a little bit of that? Like what is it like when each set has different color pairs? How did you guys figure out how to make that work?</v>
+
+00:10:27.280 --> 00:10:32.020
+<v Brian Schneider>I remember there being a big fight about whether he needed to be 4 guilds or five guilds in the beginning.</v>
+
+00:10:34.020 --> 00:10:35.970
+<v Brian Schneider>I think ultimately we trusted you, but</v>
+
+00:10:36.890 --> 00:10:42.470
+<v Brian Schneider>I think it's because we play tested both and then just concluded that 433 was going to be more elegant. Yeah.</v>
+
+00:10:43.800 --> 00:10:52.850
+<v Brian Schneider>It could have blown up in our faces like with bit Don. I think it was kind of unpopular. Yeah. But, you know, I think that was a case where, you know, your instincts were right and</v>
+
+00:10:53.490 --> 00:10:55.520
+<v Brian Schneider>we got out of our own way.</v>
+
+00:10:56.840 --> 00:11:01.130
+<v Mark Rosewater>Do you have any? What is your What is your favorite memory of Ragnar is working on Ravnica?</v>
+
+00:11:05.510 --> 00:11:09.770
+<v Brian Schneider>I think my favorite memory of Ravnica,</v>
+
+00:11:11.880 --> 00:11:20.150
+<v Brian Schneider>my favorite, my favorite memory from that. Is kind of similar from my favorite memory. We worked on Star Wars game at some point, yeah.</v>
+
+00:11:20.240 --> 00:11:22.360
+<v Mark Rosewater>So we had a Star Wars trading card game that we did, yeah.</v>
+
+00:11:22.370 --> 00:11:38.270
+<v Brian Schneider>Yeah, you and Richard designed it. And it's kind of a similar story where there was like on the Guild Pact design team, there was a blocker like preventing like good ideas from getting across. And like, I ended up being the person to like break the hold. And so in my mind, it's like helping people who have good ideas, like</v>
+
+00:11:38.960 --> 00:11:46.950
+<v Brian Schneider>get them over the finish line. For me, that's what I remember best. It's more like enable enabling others to like do the best work in terms of the sets.</v>
+
+00:11:47.960 --> 00:11:50.270
+<v Brian Schneider>I don't, and that's a long time ago.</v>
+
+00:11:50.320 --> 00:12:04.330
+<v Mark Rosewater>Yeah, the IT was very funny that like, it's sort of like in the beginning when you you do new ideas, there's people that are kind of opposed to them, but then after they're successful, like everybody loved them, like history gets rewritten and, you know, so.</v>
+
+00:12:05.060 --> 00:12:17.210
+<v Brian Schneider>Yeah, I think for me, the memories of like working with with you and Aaron and Devin and and the team on making something people really loved, I think that's what I remember. The people stick with me more than the the game.</v>
+
+00:12:18.340 --> 00:12:36.160
+<v Mark Rosewater>And one of the things that's not, I mean, Ravnica at war in some ways was really a watershed kind of set in the sense that it really, it reshaped a lot of how we thought about things and how we made things. I mean, the fact that we've been back there twice already, I mean, it's clearly a fan favorite. So there's something about it. It's funny because</v>
+
+00:12:37.000 --> 00:13:06.850
+<v Mark Rosewater>one of the things that as a designer that tags me is I always want to keep innovating. And every time we go back to Ravnica, everyone like don't change it. That's, that's what, that's what it is like. But please, can I make something? Could I further evolve it? It's like, no, no, we love it like it is. So it definitely is this thing we, we, we keep revisiting and we very much revisit as it is. And one of these days, let me, I keep wanting to revamp it a little bit. Like, come on, let me, let me shake it up a little bit. So OK, Speaking of shaking things up the next block, Holy moly</v>
+
+00:13:06.920 --> 00:13:12.690
+<v Mark Rosewater>he shook things up. Time Spiral Block. So what are your memories of Time Spiral Block?</v>
+
+00:13:13.370 --> 00:13:22.340
+<v Brian Schneider>And it was, you know, so complicated to try and build something that would. It was basically like building an entire block out of cube.</v>
+
+00:13:23.760 --> 00:13:32.190
+<v Brian Schneider>And so like, the way I tried to work was like very intuitively and empathically. And so I'm trying to like take all of this like crazy information and make it make sense.</v>
+
+00:13:33.720 --> 00:13:45.270
+<v Mark Rosewater>Something I say something I didn't I didn't design Time spiral Brian design time spiral I I did I did a Future Sight, but I did not do Time spiral. So I did 5th on. I did Ravnica, but champions in Time Spiral were Brian.</v>
+
+00:13:45.920 --> 00:13:48.180
+<v Brian Schneider>Yeah. I think with Time Spiral, it was a, it was again like</v>
+
+00:13:48.800 --> 00:14:00.110
+<v Brian Schneider>we were in development, it was about a month in or it's early days. And like there were developers who were like, this isn't workable. And it was just a really hard design to work with in the start.</v>
+
+00:14:01.380 --> 00:14:14.710
+<v Brian Schneider>And I think we kind of leaned in on like the nostalgia and the complexity in a way that like, certainly in retrospect, I wouldn't have done again. But that's what I think. You know, me, Devin, Aaron, probably you were like draws to you at the time. And so we took a gamble there and</v>
+
+00:14:16.250 --> 00:14:17.710
+<v Brian Schneider>I wish we had put dual lands in the set.</v>
+
+00:14:18.240 --> 00:14:46.390
+<v Mark Rosewater>But I mean, we, we, yeah, we, we, we definitely leaned in. I think what happened was we wanted to make a nostalgia set and just said, I mean, we, we had, we had such fun making this, that it was so fun to design. It's funny because Modern Horizons is that like, we kind of revisited this idea. And I, I had so much fun on Horizon just remembering like there's something about designing and just, you can do whatever you want. You know you have all the tools at your disposal.</v>
+
+00:14:46.500 --> 00:14:50.870
+<v Mark Rosewater>That is a little intoxicating, especially when you have all nostalgia mixed in. And</v>
+
+00:14:52.460 --> 00:15:17.360
+<v Mark Rosewater>but here's my big member of Time Spiral was we had a lot of cool concepts, but it was a little rough. Brian turned in a set that was structurally like there are a lot of cool ideas, but it wasn't structurally all there. And I know you spent a lot of time sort of building a lot of structure in. That's my memory of Time Spiral is you did a lot of reworking, of taking a lot of Ryan's cool concepts and the team's cool concepts, but give me a little more structure to it.</v>
+
+00:15:18.140 --> 00:15:30.020
+<v Brian Schneider>Yeah, I think if you played for Magic for five or ten years, like you really appreciated that set in that block. Yeah. And I think you can see the love that went into it. But certainly the bar was way too high for anyone who</v>
+
+00:15:30.730 --> 00:15:31.720
+<v Brian Schneider>was new to the game.</v>
+
+00:15:32.170 --> 00:15:35.580
+<v Mark Rosewater>Yeah, it definitely taught us some stuff,</v>
+
+00:15:37.170 --> 00:15:43.280
+<v Mark Rosewater>but OK, so the thing back, so you were how long were you at Wizards for?</v>
+
+00:15:43.770 --> 00:15:44.450
+<v Brian Schneider>Six years.</v>
+
+00:15:44.530 --> 00:15:54.120
+<v Mark Rosewater>Six years. Yeah. OK, So what what? What are other fond memories you have? What are What's the Magic card that you're proudest of having made?</v>
+
+00:15:56.200 --> 00:15:57.050
+<v Brian Schneider>Yeah,</v>
+
+00:15:57.840 --> 00:16:13.200
+<v Brian Schneider>I think on on Kamigawa, I realized driving into work one morning that you could use the legend rule to make for really interesting effects. So the Dragons ended up coming from me or I was inspiration for all the Kamigawa Dragons.</v>
+
+00:16:14.490 --> 00:16:31.870
+<v Brian Schneider>Um, but you know, it's funny, like I remember at the time, like designing over 100 cards or, but I couldn't tell you most of them. It's funny when I'm like at working at one of these tech companies and there's a bunch of people playing Magic and like, ohh, I made that, but I recognize more than I recall, if that makes sense.</v>
+
+00:16:32.490 --> 00:16:45.660
+<v Mark Rosewater>But what was your SO one thing that's fine when I go back to talk to people from from long ago, I talk a lot about Wizards now in my podcast and stuff, but I don't talk as much. So you were there from 90</v>
+
+00:16:45.730 --> 00:16:47.550
+<v Mark Rosewater>998?</v>
+
+00:16:47.800 --> 00:16:49.150
+<v Brian Schneider>2002 thousand.</v>
+
+00:16:49.160 --> 00:16:55.990
+<v Mark Rosewater>Six OHH 2000, 2006 OK, So what what was R&amp;D like? What is your memory of Magic R&amp;D?</v>
+
+00:16:59.020 --> 00:17:21.710
+<v Brian Schneider>You know, I think a lot of it was asking ridiculous theoretical questions and then talking about it half the day, right? And so there there were how many, how many IQ points would you give up for height and the basketball and things like that. And so there was always this kind of like, it's almost a humor style that I don't encounter anymore, but.</v>
+
+00:17:23.010 --> 00:17:32.860
+<v Mark Rosewater>Wait, I should give the actual question to the audience? Can the actual question was this was a scaff question? How many IQ for? What was it? I guess for giving.</v>
+
+00:17:32.870 --> 00:17:34.520
+<v Brian Schneider>Up 10 points for an inch.</v>
+
+00:17:35.830 --> 00:17:38.660
+<v Mark Rosewater>10 points for an inch vertical leap I think.</v>
+
+00:17:38.670 --> 00:17:39.940
+<v Brian Schneider>It's or height or just the.</v>
+
+00:17:39.950 --> 00:18:05.870
+<v Mark Rosewater>Height, No, no, it wasn't. It wasn't height. It was the question was how many IQ points would you give up? I think it was for a certain amount of vertical leap in basketball. That's the original question. I think there was extrapolations of that and and scaff Anyway, one of the things that you have, I do a comic strip and I'm a comic strip. I I there's a reoccurring comic I do where people in the pit are just asking random questions</v>
+
+00:18:05.950 --> 00:18:13.340
+<v Mark Rosewater>and we're wasting our day answering silly questions about like if you could clone of the seven dwarfs to fight a war, which one would be? And stuff like that.</v>
+
+00:18:14.390 --> 00:18:23.990
+<v Brian Schneider>Yeah, it was definitely a silly and playful environment. I definitely felt like one of the more serious folks in terms of like trying to keep everything on the rails. But it was fun for sure.</v>
+
+00:18:25.240 --> 00:18:29.110
+<v Mark Rosewater>Umm, OK, so we talked about the stuff you led</v>
+
+00:18:30.380 --> 00:18:37.090
+<v Mark Rosewater>What what what team we in the teams on there Interesting. Let's see you what was the first year, the first team you were on?</v>
+
+00:18:39.010 --> 00:18:40.260
+<v Brian Schneider>I worked on Odyssey.</v>
+
+00:18:40.270 --> 00:18:42.070
+<v Mark Rosewater>Maybe Odyssey. OK.</v>
+
+00:18:42.430 --> 00:18:45.320
+<v Brian Schneider>I think that's a long time ago. Do you have any?</v>
+
+00:18:46.390 --> 00:18:50.310
+<v Mark Rosewater>Do you memories of odysseys? That said, I led the design for</v>
+
+00:18:51.020 --> 00:18:51.530
+<v Mark Rosewater>OHH,</v>
+
+00:18:53.870 --> 00:18:56.650
+<v Mark Rosewater>that was Randy led the development for that I believe.</v>
+
+00:18:57.630 --> 00:18:58.580
+<v Brian Schneider>Yeah, I think</v>
+
+00:19:00.020 --> 00:19:01.600
+<v Brian Schneider>I ended up breaking</v>
+
+00:19:02.620 --> 00:19:08.260
+<v Brian Schneider>some cards that people probably never saw. There was a card called the Tap. I think it was Unsummon, but you could unsummon</v>
+
+00:19:09.020 --> 00:19:14.480
+<v Brian Schneider>two creatures very quickly for like you and one you. And I ended up having like</v>
+
+00:19:15.540 --> 00:19:28.510
+<v Brian Schneider>kind of absurd decks you could do really crazy things with, like things going to the graveyard that in development you get to, you know, kill on turn 1 and 2 much more reasonably than you do in the real world. So I got to do a lot of card breaking.</v>
+
+00:19:29.230 --> 00:19:30.830
+<v Brian Schneider>Couple of things still got through, but.</v>
+
+00:19:30.870 --> 00:19:45.880
+<v Mark Rosewater>So that's interesting. So one of the things I mean still this today is we like to hire people that are very good at deck building because you guys have the skill of identifying things in the file that might be problematic and then you build decks to prove that the problematic.</v>
+
+00:19:47.380 --> 00:19:58.820
+<v Mark Rosewater>Now did you ever One thing I always find not that I do a lot of that, but I always whenever I had a card I really liked, I always felt bad putting index because I didn't want it to get nerfed. So I remember.</v>
+
+00:19:58.960 --> 00:20:00.410
+<v Brian Schneider>That's a pretty common designer.</v>
+
+00:20:00.460 --> 00:20:17.340
+<v Mark Rosewater>Yeah, I remember though I once when I was what was it? It was 4 Urza's Destiny. I made a mono white play test deck that had 4 copies or some number of copies of Yawgmoth's Bargain in it. And if there if there replenish deck basically and I know it, I know it to cast them. I just was,</v>
+
+00:20:17.720 --> 00:20:33.600
+<v Mark Rosewater>I discarded them to like whatever the the white discard game life. There's like a a cycle in in that thing. But anyway, I remember I mentioned it once on online that I made that and people were mocking me for it. And I'm like, it was a brutally good deck. I don't know, everyone was mocking me for it.</v>
+
+00:20:35.250 --> 00:20:38.910
+<v Brian Schneider>Yeah, I think it was funny coming to Odyssey. It just seemed like a lot of the stuff that,</v>
+
+00:20:40.380 --> 00:20:43.290
+<v Brian Schneider>you know, a lot of stuff hadn't been caught yet. So it was a lot of</v>
+
+00:20:43.890 --> 00:20:48.040
+<v Brian Schneider>found to be people. I think my initial record was really good, but that that changed.</v>
+
+00:20:48.050 --> 00:21:14.770
+<v Mark Rosewater>Over time, yeah, one of the things that I think your track record, I mean, you and Randy and a bunch of people that the early development and magic was not our strength. And really there was a period of kind of ramping up development of which you were a key player there of just right. Like, for example, talking about just getting things into place, like systems into place so that you could figure out and evaluate,</v>
+
+00:21:14.840 --> 00:21:34.090
+<v Mark Rosewater>though I think you were the progenitors and then Erik Lauer did a lot after you. But the nowadays they have all of these tools and all these things that they do about, you know, one of my quotes, I, I say a lot is that I feel like the early part of magic is very art in the later part of magic is very science.</v>
+
+00:21:34.740 --> 00:21:44.810
+<v Mark Rosewater>You know that, you know, I'm making whatever I want to make. But later on, it's like you have to make sure everything works and put it through the system and you know, there's a lot of calibration that goes on.</v>
+
+00:21:45.140 --> 00:21:48.940
+<v Brian Schneider>Yeah, I think in terms of creation, the world has changed everywhere in that regard.</v>
+
+00:21:51.990 --> 00:22:01.680
+<v Mark Rosewater>Is there any? So we have a little bit of time here. So I'm curious what what magic memories? What you have a good magic memory, something you your time at Wizards or six years?</v>
+
+00:22:05.120 --> 00:22:06.280
+<v Brian Schneider>Yeah, I, you know,</v>
+
+00:22:07.250 --> 00:22:13.700
+<v Brian Schneider>there were a series of pranks. I didn't prank you, but there were a series of pranks that happened in the.</v>
+
+00:22:14.120 --> 00:22:16.610
+<v Mark Rosewater>Early. Did you do them? Did you do the Franks?</v>
+
+00:22:18.260 --> 00:22:19.690
+<v Brian Schneider>I may or may not have pulled the brakes.</v>
+
+00:22:20.940 --> 00:22:22.470
+<v Mark Rosewater>But you didn't. Did you do my prank?</v>
+
+00:22:23.200 --> 00:22:40.310
+<v Brian Schneider>I didn't, I don't know. I I think I have an idea of who did your prank, but like the one related to goldfish in farming I'm familiar with, but the one where the eggs that like cracked and yeah, we all, we all had to smell it for weeks. Not, not not vetted by development.</v>
+
+00:22:40.360 --> 00:22:42.910
+<v Mark Rosewater>So real quickly for the audience, I know the story. So</v>
+
+00:22:44.130 --> 00:22:58.000
+<v Mark Rosewater>in R&amp;D for a while there was a prank. Turns out I think there's not one prank I think was a series of Frank shirts cause numerous people have now over the years said, ohh, I did some of it. So I think it was multiple people by Mike Donais. Has, has has.</v>
+
+00:22:59.300 --> 00:23:12.250
+<v Mark Rosewater>Yeah. What? Yeah. So anyway, one day I'm about to leave town, I think, and I'm stopping the office to grab something, and my desk is cut. Every, every inch of my desk is covered with eggs.</v>
+
+00:23:14.090 --> 00:23:31.840
+<v Mark Rosewater>My desk, my chair, every just eggs, my shelves, everything's covered eggs. And then there's a live bird in a bird cage on the eggs. And The funny thing was I had to leave to go on vacation, so I couldn't even clean it up. So I'm like, I took a picture with it and then I had to go and then other people cleaned it up and then</v>
+
+00:23:33.170 --> 00:23:44.840
+<v Mark Rosewater>they put eggs in this a card box that no one realized when they cleaned up their eggs in the card box. And then months later, there's a smell that we were trying to figure where the smell was coming from and it was that egg box. So.</v>
+
+00:23:45.980 --> 00:23:47.310
+<v Mark Rosewater>So which pranks did you do?</v>
+
+00:23:48.040 --> 00:23:52.060
+<v Brian Schneider>Um, I was tied to the the farm Henry's. The first one was Henry's farm.</v>
+
+00:23:52.070 --> 00:23:59.320
+<v Mark Rosewater>Alright, there's bales of hay and right Henry's desk. The trick was they pick somebody's desk and they would do stuff right, So.</v>
+
+00:23:59.950 --> 00:24:01.480
+<v Brian Schneider>Yeah, I think Andy Collins,</v>
+
+00:24:03.010 --> 00:24:05.960
+<v Brian Schneider>we, we essentially built an aquarium in</v>
+
+00:24:07.120 --> 00:24:17.300
+<v Brian Schneider>cups and put them all over his desk and he had I think like 100 goldfish to to deal with, but the the eggs I'll.</v>
+
+00:24:18.350 --> 00:24:23.520
+<v Mark Rosewater>There we go. So yeah, it's funny. I, I've, I've referenced this</v>
+
+00:24:24.680 --> 00:24:36.290
+<v Mark Rosewater>I, I, I, I, I say we caught we, we refer to it as the mad farmer because it started with the farm. And so, but there was a mystery for a long time now see you listen to my podcast, you learn.</v>
+
+00:24:36.620 --> 00:24:37.580
+<v Brian Schneider>Who still happened?</v>
+
+00:24:37.590 --> 00:24:40.350
+<v Mark Rosewater>Who was the mad farmer? Well, part of it was Brian.</v>
+
+00:24:41.310 --> 00:24:41.980
+<v Brian Schneider>That is correct.</v>
+
+00:24:43.690 --> 00:24:55.420
+<v Mark Rosewater>Yeah, one of the things that's a fun thing to talk about the after hour, you know, the, the sort of one of the things that I like R&amp;D is it's a group of gamers. And so there's a lot of gaming that goes on.</v>
+
+00:24:57.720 --> 00:25:08.480
+<v Mark Rosewater>And it's even to today, although I miss a lot of because I go home for my family, but there's a lot of after hours gaming that goes on at Wizard. Well, back when we could actually go to the office for letting you know.</v>
+
+00:25:08.840 --> 00:25:09.710
+<v Brian Schneider>Yeah, I remember that.</v>
+
+00:25:11.660 --> 00:25:15.140
+<v Mark Rosewater>What? What else? What? I'm just trying to get the people a sense of, I guess this is</v>
+
+00:25:16.340 --> 00:25:18.270
+<v Mark Rosewater>sort of 2000, 2006 Wizards.</v>
+
+00:25:19.550 --> 00:25:48.350
+<v Brian Schneider>Nothing my time. You know, there was an active basketball game. A lot of people from the company would go and play basketball everyday. I think one thing I liked about Wizards is it was very inclusive. So like the whole team would like say, hey, we're doing lunch today and they'll be different groups that would go off and either play games or have like funny conversations about just a very creative vibe. But it was very open and not very exclusive or niche or everyone was just there to have fun. And that's rare.</v>
+
+00:25:49.000 --> 00:25:50.160
+<v Brian Schneider>I think that's actually really special.</v>
+
+00:25:51.510 --> 00:26:02.160
+<v Mark Rosewater>So I'm trying to think, but I'm almost almost I'm almost to work. Is there any final sort of thoughts on your time on magic or or or on Wizards in general?</v>
+
+00:26:06.210 --> 00:26:06.710
+<v Brian Schneider>It's funny,</v>
+
+00:26:10.340 --> 00:26:18.600
+<v Brian Schneider>I I definitely liked working in that medium a lot. Having worked in tech for the last decade, I think magic is really special medium to design for. You can essentially just like</v>
+
+00:26:19.180 --> 00:26:31.550
+<v Brian Schneider>change a couple of knobs, right in some words, and you have like an entirely new object that you can like understand really quickly. So the pace of being able to make game or work in a game where you can feel it really fast. I think</v>
+
+00:26:32.940 --> 00:26:47.330
+<v Brian Schneider>he was pretty unique. And there aren't that many formats where that's true. Maybe technology will improve and we'll be able to make experiences that you can like make as an empath more quickly, but as an intuitive person like Magic. Magic was like</v>
+
+00:26:48.330 --> 00:26:57.920
+<v Brian Schneider>bar none in terms of mediums that were fun to work with in a very human way. It's just not the way technology works at this point. So I do miss that.</v>
+
+00:26:58.070 --> 00:27:00.720
+<v Mark Rosewater>Yeah. One thing you mentioned, which is very interesting to me is</v>
+
+00:27:02.160 --> 00:27:11.220
+<v Mark Rosewater>whenever you go to tech companies that there's always people that play magic there. Yeah, there there's something, there's some correlation between</v>
+
+00:27:12.510 --> 00:27:22.750
+<v Mark Rosewater>the desire to create something and the love of magic that I find that, you know, is a high correlation between that truth game. Like whenever I go to GDC or something,</v>
+
+00:27:23.390 --> 00:27:26.900
+<v Mark Rosewater>every game design studio has a has a magically, you know, just the thing that.</v>
+
+00:27:27.090 --> 00:27:35.120
+<v Brian Schneider>Every tech company has a magic league. Yeah, It's like, it's just there's something about like how the engineering mind works and how magic works. Like there's a real symbiosis there.</v>
+
+00:27:36.430 --> 00:27:42.180
+<v Mark Rosewater>So any umm, so I'm going to wrap up now because I'm at my desk. Any last thoughts? Any final</v>
+
+00:27:43.270 --> 00:27:46.710
+<v Mark Rosewater>think things you looking back on magic and in your past?</v>
+
+00:27:48.770 --> 00:27:54.260
+<v Brian Schneider>Yeah, I think for me it's like, whereas whereas Magic going to fit in. I haven't played a lot over the last</v>
+
+00:27:54.890 --> 00:28:03.420
+<v Brian Schneider>since I left, but with I have two kids and nephews and so there'll be a point where like I probably reenter on their behalf and so.</v>
+
+00:28:03.690 --> 00:28:05.940
+<v Mark Rosewater>Ohh the next generation will pull you back.</v>
+
+00:28:06.070 --> 00:28:19.360
+<v Brian Schneider>Yeah. So it probably five years from now, maybe I'll send you an e-mail about what you do here. But I guess there's some kind of like in my mind, there's a horizon where I'll probably see what you've been up to.</v>
+
+00:28:19.630 --> 00:28:24.850
+<v Mark Rosewater>OK, well I'm excited to find out when let me know when she do so. Anyway, I'm now at</v>
+
+00:28:24.920 --> 00:28:33.560
+<v Mark Rosewater>my desk, so we all know that means means at the end of my drive to work. So instead of talking about magic, it's time for me to be making Magic. So thank you, Brian, for joining us.</v>
+
+00:28:34.240 --> 00:28:35.730
+<v Brian Schneider>Alright, thanks everybody. Thanks, Mark.</v>
+
+00:28:35.840 --> 00:28:38.320
+<v Mark Rosewater>OK. I'll see you guys next time. Bye bye.</v>

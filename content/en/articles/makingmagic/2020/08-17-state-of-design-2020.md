@@ -310,13 +310,11 @@ Until then, may you look back at your own year with a critical eye.
 
 ##### #765: Graeme Hopkins
 
-##### #765: Graeme Hopkins
-
 31:18
 
 In this podcast, I talk with Graeme Hopkins, one of the finalists from the first *Great Designer Search* and someone who currently works on *Magic: The Gathering Arena*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork765_graemehopkins_j238saDW.mp3)
+[Listen and read the transcript](/podcasts/63b1f7de587700d717cf477302dad0fcc15919d694f0931700281147350a0d20) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork765_graemehopkins_j238saDW.mp3)
 
   
 
@@ -332,6 +330,6 @@ The pandemic is lasting a little longer than expected, so I've decided to have o
 
 [Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork766_blackgreen_7HS2dhsA.mp3)
 
-*   [**Episode 764**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork764_brianschneider_sd2D8sdU.mp3) Brian Schneider
-*   [**Episode 763**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork763_witneywilliams_kD3s9oaA.mp3) Witney Williams
-*   [**Episode 762**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork762_miketurian_Js39DJs0.mp3) Mike Turian
+*   [**Episode 764**](/podcasts/c2ec2c0e4fff927bdc4d29a34c9a2197c56f4c28b9df9a260afabfd094594482) Brian Schneider · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork764_brianschneider_sd2D8sdU.mp3)
+*   [**Episode 763**](/podcasts/2e82a7b3df94000e9c1f9a52bb4b13c2e01142bc753f20d7961ffbd39f7dc342) Witney Williams · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork763_witneywilliams_kD3s9oaA.mp3)
+*   [**Episode 762**](/podcasts/fc07a9ecd0388a89c55f2ca1f46f87035f7b5d1618666c1c4523f41fef93d6ec) Mike Turian · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork762_miketurian_Js39DJs0.mp3)

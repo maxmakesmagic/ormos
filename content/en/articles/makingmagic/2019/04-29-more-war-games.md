@@ -238,13 +238,11 @@ Until then, may you reenact the *War of the Spark* story however you see fit.
 
 ##### #631: Morningtide, Part 1
 
-##### #631: Morningtide, Part 1
-
 34:00
 
 This is part one of my three-part series on card-by-card design stories from *Morningtide*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork631_morningtidepart1_weU34YIL.mp3)
+[Listen and read the transcript](/podcasts/30554f72f2edafc5bf5ad8f38ca4310440f1179a60166f5294e0d1ea652de858) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork631_morningtidepart1_weU34YIL.mp3)
 
   
 
@@ -252,14 +250,12 @@ This is part one of my three-part series on card-by-card design stories from *Mo
 
 ##### #632: Morningtide, Part 2
 
-##### #632: Morningtide, Part 2
-
 39:19
 
 This is part two of my three-part series on card-by-card design stories from *Morningtide*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork632_morningtidepart2_fjDe93Ii.mp3)
+[Listen and read the transcript](/podcasts/c8c05d56e3fbf068716f9db293dec286e3589c929a97548a80b2395e6c581f5d) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork632_morningtidepart2_fjDe93Ii.mp3)
 
-*   [**Episode 630**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork630_fiverequestsiignore_fj7U8IiL.mp3) Five Requests I Ignore
-*   [**Episode 629**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork629_designingdestruction_YiP3L2i9.mp3) Designing Destruction
-*   [**Episode 628**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork628_gregweisman_sdf8ds93.mp3) Greg Weisman
+*   [**Episode 630**](/podcasts/1dfb1e9bd51d5dd298ab57ba73f704124f2bc471cbdce032ec6eb99acfc3ba96) Five Requests I Ignore · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork630_fiverequestsiignore_fj7U8IiL.mp3)
+*   [**Episode 629**](/podcasts/8c922d41da0a804442123b8a7c3406d23a66cbcb844f687426904d5d04e4eb24) Designing Destruction · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork629_designingdestruction_YiP3L2i9.mp3)
+*   [**Episode 628**](/podcasts/f62d199602ecde151ba989e6f450837f32292bdafd1fdfaaa2948d8925826b11) Greg Weisman · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork628_gregweisman_sdf8ds93.mp3)

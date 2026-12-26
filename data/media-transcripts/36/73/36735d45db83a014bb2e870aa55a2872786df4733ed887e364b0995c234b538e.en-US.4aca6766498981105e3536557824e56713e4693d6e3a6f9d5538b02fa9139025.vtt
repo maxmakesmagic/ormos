@@ -1,0 +1,415 @@
+WEBVTT
+
+00:00:01.010 --> 00:00:19.030
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So using my time at home to interview people. So today I've Daniel Holt, probably the most super fan Kamigawa super fan in all of R&amp;D. So, hello, Daniel.</v>
+
+00:00:20.030 --> 00:00:20.620
+<v Daniel Holt>Hello.</v>
+
+00:00:20.620 --> 00:00:45.170
+<v Mark Rosewater>OK, so Daniel, Daniel was on the vision design team, the set design team, the vision design team for commander, the set design team for commander, the exploratory will world building team, the world building team, the art review for the main set and booster fan. And it's always he works on the UX, the frames and symbols. So like you did all of that. OK, so let's talk a little bit about your your love of Kamigawa.</v>
+
+00:00:46.630 --> 00:01:15.110
+<v Daniel Holt>Yeah, so it all started back when I started Magic. You know, I started playing back in 2004 with the original Champions of Kamigawa block. I think I got one draft of 5th Dawn and a myriad of before it rotated. And then it was all Kamigawa all the time. And you know, when you're a teenager, you can't just continue to get new product every weekend. So me and my friends would just hang out all the time and just use the cards we had on hand and it was all change. It's a common gala block, so we would just rebuild decks and play those.</v>
+
+00:01:15.860 --> 00:01:16.480
+<v Mark Rosewater>OK, So what?</v>
+
+00:01:17.030 --> 00:01:32.100
+<v Mark Rosewater>So when the set started, it wasn't even Kamigawa yet. So when you first got involved, it was for sure Japanese world, but not yet Kamigawa. So what? What got you? What got you involved in the 1st place? It wasn't even necessarily coming out.</v>
+
+00:01:33.090 --> 00:02:03.210
+<v Daniel Holt>Yeah, so I've been pitching, gawa since the day I walked into the building. You know, our creatively, it's definitely got tired of me requesting that over and over. But we were in one meeting where we had the whole for this set and they didn't know what they wanted there. And I pitched Kamogawa because it fit what we wanted. We wanted a bright, colorful world coming out of in Australia and going into the streets of Mccanna. And it didn't really take off. You know, they said we'll we'll think about Kamigawa, but let's let's explore another trope we've been wanting to test out,</v>
+
+00:02:03.280 --> 00:02:14.030
+<v Daniel Holt>which is what you said, the Japanese inspired futuristic world and then it eventually became Kamigawa because we didn't want to eat into Kamigawa creative space if we chose that instead of a return to.</v>
+
+00:02:15.120 --> 00:02:41.940
+<v Mark Rosewater>So one of the things that's really interesting is there are a lot of people like when I talk to different people, like for example, I came into this, my blog really hammered into me that there was an audience for Kamigawa. And I know like, I, I was looking out for like, OK, how could this be Kamigawa? And I know that a lot of a lot of different people were all like, could we make this comment Like it's, it's funny that behind the scenes, these people, could this be comical? And then so talk a little bit about</v>
+
+00:02:43.260 --> 00:02:45.900
+<v Mark Rosewater>stuff you like. How did you help push it toward Kamigawa?</v>
+
+00:02:46.900 --> 00:03:16.810
+<v Daniel Holt>Yeah, the 1200 year gap really helps. You know, canonically it's been 1200 years can kind of be whatever we need it to be. And you know, we we set the we set the tone of the set to be that tradition versus modernity. And there was even that kind of split in the building. You know, a lot of world building folks wanted to push it more more tech, more cyber where, you know, super fans like me were like, oh, I still want I still want to make sure this is comic. Oh, I need my could sue name and Azumi and things like that. And I think we hit</v>
+
+00:03:16.900 --> 00:03:27.580
+<v Daniel Holt>hit a nice blend there when we did push it, you know, we got the callbacks on the set that made it feel like Kamigawa. The setting is still Kamigawa, but it's it's a more modern era. And so everything just kind of fit into place.</v>
+
+00:03:28.230 --> 00:03:46.780
+<v Mark Rosewater>OK, so let's talk a little bit about how you, I mean you being all of us, but how we got as much Kamigawa into this set as possible because I know you were a main driver of of making the Kamigawa content as high as possible. So let's walk through sort of how you did that. So what are some of the things that were done?</v>
+
+00:03:47.750 --> 00:04:18.580
+<v Daniel Holt>Yeah, flavor. Let's start with flavor. A lot of the characters are dead. It's been 1200 years. A lot of the mortals, you know, just aren't here anymore. So we got to lean on, you know, the commie or immortal to a certain degree. So they're still here. You know, we got to do the dragon cycle. We got some Yogen callbacks. Kyodai is still around. But then once we made sagas, I think that really let us be like, oh, we can tell the stories of the past through the voices of today. And so the living historians are running around telling the stories of the past</v>
+
+00:04:18.650 --> 00:04:49.170
+<v Daniel Holt>so that fans still get to hear about Toshiro and Masala, about Michiko Konda Kiki Jiki, Mirror Breaker is still in there, You know, just fan favorites all over. And we in regards to mechanics, we did explore, you know, bringing back a lot of them. The first day of set design, once you handed it off to Dave, I sat everybody down and we drafted champions of Karma Gawa. I wanted to kind of set the tone for set design and, you know, we got to bring back things like ninjitsu and channel,</v>
+
+00:04:49.560 --> 00:04:58.770
+<v Daniel Holt>whereas the other abilities didn't really fit. But we we we made some callbacks, you know, Discover the impossible is a love letter to</v>
+
+00:04:59.720 --> 00:05:08.090
+<v Daniel Holt>the unspeakable because I couldn't get the whole set in the cycle. The original and speaker will being casts these three arcane spells and some in the unspeakable.</v>
+
+00:05:09.090 --> 00:05:23.620
+<v Mark Rosewater>Yeah, the Unspeakable gets referenced in a car. Like one of the things that's really interesting is how much we managed to reference that. Like, not everything even was around anymore, but we can make references to things and there were a lot of of references to different cards and I think that was really cool.</v>
+
+00:05:24.840 --> 00:05:25.320
+<v Daniel Holt>Hmm.</v>
+
+00:05:26.420 --> 00:05:45.750
+<v Daniel Holt>As a flavouring, the sagas was one of my favorite things. You know, we did all the research in early world building where, you know, I read the 21 short stories we had available, the all three novels. And I just had a list of things I wanted to like, shove in there. And every time Dave would make a new saga, I'd be like, OK, this could be this flavor, let's tweak it a little bit, bits, things like that.</v>
+
+00:05:45.760 --> 00:05:51.440
+<v Mark Rosewater>So what was your favorite saga? Which saga are you like proudest of? What story are you proudest of getting getting in there?</v>
+
+00:05:52.550 --> 00:05:53.420
+<v Daniel Holt>Ohh man.</v>
+
+00:05:54.190 --> 00:05:56.180
+<v Mark Rosewater>And you can have more than one answer, doesn't be 1.</v>
+
+00:05:56.590 --> 00:06:10.460
+<v Daniel Holt>Yeah, I mean, it's any of the big names. I think Tashira Misawa being one of my favorite characters from the set, him and Michiko Konda. So getting them sagas was pretty like early on. We got them, you know, Alusa and Kiki Jiki.</v>
+
+00:06:11.310 --> 00:06:22.500
+<v Mark Rosewater>One of them is Life of toshiro Umezawa, who's the main character, the main character of the original Champions block. So it's a saga, One in a black. Choose one. So chapter 1</v>
+
+00:06:22.570 --> 00:06:50.030
+<v Mark Rosewater>into is choose one tiger creature gets plus 2 + 2 end of turn. Tiger creature gets -1 -, 1 till end of turn you gain 2 life. We'll talk about that in a second. Chapter 3 is exile this saga, then return it to the battlefield transformed under your control. And then on the backside memory of Toshiro A, it's a 2/3 in shaming creature human samurai tap pay one life at black mana spend this manner only the casts an instant or sorcery spell. So let's talk about how how this brought to life to share Umezawa.</v>
+
+00:06:51.360 --> 00:07:22.340
+<v Daniel Holt>Well, the front abilities may seem a little familiar from a, a card in the past that is a direct reference to to Shiro's Jette and Azaleas Jette. I wish I was the one to say let's put that on a card, but I'm pretty sure Ethan Pleasure beat me to it and put it on there in the early card file. It's it just made sense and it stuck since the day we put it on there. And then it flips into actual Toshiro's likeness. And my only request when we were designing that was that we make it work with the actual toshiro Umezawa card,</v>
+
+00:07:22.440 --> 00:07:23.750
+<v Daniel Holt>which is all about casting</v>
+
+00:07:24.810 --> 00:07:28.720
+<v Daniel Holt>instance from your graveyard. So the fact that it taps to add black and does that.</v>
+
+00:07:29.370 --> 00:07:40.860
+<v Mark Rosewater>And also we made we made it to all the the backside of all of them are enchantment creatures. That's plays into the the theme of our sat of enchantments, artifacts and stuff. So what was the other one you said was the other side you said?</v>
+
+00:07:41.930 --> 00:07:42.770
+<v Daniel Holt>And she kinda</v>
+
+00:07:44.290 --> 00:07:44.770
+<v Daniel Holt>it's.</v>
+
+00:07:45.720 --> 00:07:47.530
+<v Mark Rosewater>Ah, where is it The fall of Lord Konda?</v>
+
+00:07:49.520 --> 00:07:50.990
+<v Daniel Holt>Ohh that's actually one of my favorites.</v>
+
+00:07:51.000 --> 00:08:15.660
+<v Mark Rosewater>We OK the falvor kinda is 2 in a white. It's a saga Chairman Saga Chapter 1 Excel target creature and opponent controls now Man of value 4 greater Chapter 2 Each player gains control of all permits they own. Chapter 3 XL The Saga the return of the battlefield transformed under your control and then on the backside it's Fragment of Konda 1 into 3 enchantment creature, Human noble defender. When Fragment of Konda dies, draw a card.</v>
+
+00:08:16.860 --> 00:08:18.690
+<v Mark Rosewater>OK, so let's talk about kinda.</v>
+
+00:08:20.000 --> 00:08:50.030
+<v Daniel Holt>This is this is the end of the the novels. Condas punished for what he did where he stole Kyodai from the spirit realm and just caused a lot of trouble for Kamigawa. So the first one is it exiles in he was put into stone and we made sure that this first ability hit the original condo, which is a 17 or 7 mana value creature. And then the second one shows Kyodai. Second chapter shows Kyodai being returned. You know, set free. You gain control of everything that was taken</v>
+
+00:08:50.340 --> 00:08:58.430
+<v Daniel Holt>and then it flips over and he's in his rock form and he he does get smashed at the end of the story and that's what happens. He smashed him and you draw your card.</v>
+
+00:08:59.140 --> 00:09:20.770
+<v Mark Rosewater>Yeah, I should point out, by the way, something kind of clever that Virtual Champions did is the main protagonist of it was a black character, you know, in magic colors, and the main antagonist was a white character. So like, normally a lot of people think of like white is good and black as evil, but we sort of put it on his head and kind of like the good guy</v>
+
+00:09:20.840 --> 00:09:31.780
+<v Mark Rosewater>was the black character on the bad guy was kind of the white character, though once again, kind of had his reasons for doing what he did. I mean, he he thought he he thought he was doing good. Obviously he was caused lots of problems, but.</v>
+
+00:09:32.070 --> 00:09:37.320
+<v Daniel Holt>And you know, in the same way Toshiro was kind of out for himself still, he was still very</v>
+
+00:09:38.680 --> 00:09:39.460
+<v Daniel Holt>in ways.</v>
+
+00:09:40.420 --> 00:09:44.700
+<v Mark Rosewater>OK, so there are third saga you I I think I went to the wrong side was 1/3 saga you were referencing.</v>
+
+00:09:45.770 --> 00:09:52.500
+<v Daniel Holt>Yeah, we can talk about macOS, the reign of Machico, reign of truth.</v>
+
+00:09:52.770 --> 00:09:53.240
+<v Mark Rosewater>Ohh, hold on.</v>
+
+00:09:53.250 --> 00:09:54.740
+<v Daniel Holt>Man, I forgot the actual name of it.</v>
+
+00:09:55.070 --> 00:10:15.440
+<v Mark Rosewater>Ohh reign of truth, Machiko's reign of truth. So one in a white chairman saga. Chapter 1 and chapter 2 target creature gets plus 1 + 1 until end of turn for each artifact and orange shaming you control Chapter 3 exile the saga, the turn it to the battlefield transformed under your control. The backside is Portrait of Michiko and champion creature human noble.</v>
+
+00:10:15.570 --> 00:10:25.770
+<v Mark Rosewater>Ah, but Portrait of Machico gets plus 1 + 1 for each artifact and enchantment you control and it's a 00 creature. So essentially it's it's power touch is equal to artifacts enchantments. So what's going on here?</v>
+
+00:10:26.670 --> 00:10:57.120
+<v Daniel Holt>So this actually points to one of the mechanic or one of the things you teased in your article about an unnamed mechanic. This one was called balance and a lot of our testing and it cares about having both artifacts and enchantments. It's kind of being that centerpiece of the war of tech versus tradition. And Machiko is the becomes the emperor at the end of the story after her father condos death. And she's hoping with Heidi to help restore balance to the world.</v>
+
+00:10:57.250 --> 00:11:05.920
+<v Daniel Holt>And that's kind of what this card is doing. You know she's, she's in, she's influencing with her reign and then tells the story of her becoming a symbol of balance.</v>
+
+00:11:07.460 --> 00:11:15.570
+<v Mark Rosewater>Well that's cool. I mean one of the things that's needed is literally every saga in this that is telling. Like all of them are referencing something from the original</v>
+
+00:11:16.960 --> 00:11:47.260
+<v Mark Rosewater>and the original champions block. And so that's kind of cool. Like one of the things that's really interesting for me and sort of my behind the scenes ploy to get us to Kamigawa was that the neat thing about new versus old is old mean something. If if old, it actually is old, right, That we could have made a world where the there's a new and there's an old we just make up the old. But that doesn't have the same umm of no, no, literally 20 years ago there these things in real magic time happened, you know, and I think that</v>
+
+00:11:47.330 --> 00:11:55.780
+<v Mark Rosewater>is that's why the the it's a lot of fun for me to sort of like we get to sort of look back much like they the people of the world look back, and that's kind of cool.</v>
+
+00:11:56.600 --> 00:12:13.370
+<v Daniel Holt>You know, it's kind of like, you know, compare it to Kaldheim where it's cool to get those deep, insightful lores of the sagas there. But it was our first time I called time. It's like everybody was learning about that lure for the first time. You come to Neo Neon Dynasty and pick up a saga. You might just know the story because you played 18 years ago.</v>
+
+00:12:13.440 --> 00:12:14.140
+<v Mark Rosewater>Personally,</v>
+
+00:12:15.960 --> 00:12:24.270
+<v Mark Rosewater>OK, so other than the sagas, what's with some other ways We, you, we all of us imbued the set with with more Kamigawa?</v>
+
+00:12:26.110 --> 00:12:33.380
+<v Daniel Holt>Ohh man, so all the, all the like, favorite creature types like I mentioned earlier are back. You know, they're the Kitsune Moon folk.</v>
+
+00:12:34.150 --> 00:12:38.020
+<v Mark Rosewater>Let's go one at a time. Let's go one at a time. So let's start the cartoon Katsuni. Let's talk at Suni.</v>
+
+00:12:38.920 --> 00:13:02.350
+<v Daniel Holt>It's the mayor back Light Pause is one of the main characters at the Imperial capital, working with the Emperor and originally Kaito. I actually found out from the art director Zack Stella that he commissioned this as a callback to 8 and half tells, which all could soon have tells, but he specifically wanted the kind of the look of the card to be a reference to that</v>
+
+00:13:03.220 --> 00:13:07.590
+<v Daniel Holt>8 have does being a popular Fox commander from original Kamigawa.</v>
+
+00:13:07.700 --> 00:13:33.730
+<v Mark Rosewater>So another fun thing, one of the things that we were always so there were two parts of the set going on at once. So today we're talking a lot about sort of the ancient set, right? Look at the look back the Kamigawa references. Meanwhile, we were also the other half of the set was doing something we hadn't done last time We were there. When we when Brady Dominic and the creative team did the original champions, they really went into sort of Japanese mythology, Shinto and a lot of</v>
+
+00:13:33.970 --> 00:14:00.880
+<v Mark Rosewater>like real world things, but things that were maybe not really well known by people outside of Japan or people who are fans of Japanese mythology. So one of the things we did in this set is we really take a look at pop culture. Like Japan has a lot of very popular pop culture that the rest of the world has seen. And so one of the things we also looked at is whether fun opportunities to make make cool references. So like as we talked the the Katsuni,</v>
+
+00:14:02.160 --> 00:14:04.260
+<v Mark Rosewater>you know, like that, where is it? It's</v>
+
+00:14:06.150 --> 00:14:30.000
+<v Mark Rosewater>what's the ohh, a hotshot mechanic, right? You know, or you know, the fact that we could do Fox pilots. In fact, there's a couple Fox pilots, Katsuni Ace like that. That's something that just is making sort of subtle references to something that that is a popular thing. And there's a lot of that is in the set too. So it was fun to find where we could take existing Kamigawa stuff and cross it with sort of cool references so that that also happens as well.</v>
+
+00:14:30.230 --> 00:14:33.960
+<v Daniel Holt>Right. It just still feels natural because it's, you know, flavored as Kamogawa.</v>
+
+00:14:34.510 --> 00:14:35.740
+<v Mark Rosewater>OK, so we talk as soon</v>
+
+00:14:35.870 --> 00:14:36.780
+<v Mark Rosewater>we want to talk next.</v>
+
+00:14:37.930 --> 00:14:39.320
+<v Daniel Holt>Uh, let's do them in folk.</v>
+
+00:14:39.410 --> 00:14:40.170
+<v Mark Rosewater>OK, so.</v>
+
+00:14:40.180 --> 00:14:41.420
+<v Daniel Holt>He's gonna order.</v>
+
+00:14:41.430 --> 00:14:43.170
+<v Mark Rosewater>OK, let's talk move folks. So</v>
+
+00:14:45.740 --> 00:15:14.250
+<v Mark Rosewater>what? So the moon folk. So here's a challenge to the moon folk in the original Kamigawa. In fact, this was true of most of the creatures is we did a lot of one for one mechanics. So for example, all the the samurai had Bushido, all the ninja had ninjitsu, all the moon folk had of you bounced land to your hand to, you know, generate effects. You know, the the snakes all locked you down. Like there was</v>
+
+00:15:14.320 --> 00:15:37.440
+<v Mark Rosewater>a lot of one for one time of mechanics. And I'll let people in on the secret. Not great design. It's very hard when everything of something has to do the same mechanical thing. It is very, very hard to, I mean you can do it a little bit and if certain mechanics allow you to do it easier. The moon folk mechanic was not an easy mechanic to replicate. I think we did do one in the set.</v>
+
+00:15:39.100 --> 00:15:47.430
+<v Daniel Holt>Yeah, I I specifically requested this. It's Tamesha Reality Architect. I designed this legend to play well with.</v>
+
+00:15:47.440 --> 00:16:08.950
+<v Mark Rosewater>Them let me read that bro quick so they know what it is OK. Tamisha Reality architect two in the blue legendary creature Moon Folk wizard to 23. Whenever one or more noncreature permanents are returned to hand, draw a card. This ability triggers only once each turn. X and white return to land you control to owners hand. Return target artifact or enchantment car with mana value extra less</v>
+
+00:16:09.050 --> 00:16:11.920
+<v Mark Rosewater>from your graveyard to the battlefield. Activate only as a sorcery.</v>
+
+00:16:13.470 --> 00:16:42.870
+<v Daniel Holt>OK, so the first ability is what was what I really pitched. I was like, hey, let's get something that triggers when you return lands to your hand. But originally it was just anything like let's make a bounce commander basically. So it also would work with Ninjitsu. I was just trying to get a good slide on the set and Dave's like no, that's interesting enough on its own. Let's make let's make the cool second ability that goes with the 1st and still plays well with them folks. So now it is just noncreature permanents, but still works with the original poke.</v>
+
+00:16:43.480 --> 00:17:08.390
+<v Mark Rosewater>And yeah, the moon folk were interesting in that a lot of the creature types, like we had them in the set, but they they were, we picked the animal they were closest to. So, you know, fox or rat or snake or whatever. But moon folk, we actually made a creature type, like moon folk is its own creature type because I guess we like felt they weren't close enough to something. Like we didn't call them. Yeah, they weren't quite rabid, so we didn't call them rabbit,</v>
+
+00:17:10.490 --> 00:17:40.280
+<v Mark Rosewater>but yeah, it it is. I know that it's funny when I went to that film, when we I knew we were doing this at but the audience didn't know this yet. On my blog, people ask questions all the time. So I'm constantly asking questions so the audience doesn't know what I'm asking. I care versus when I'm just curious. So I actually asked what if we did Kamigawa because return Kamala was a big theme on my blog. What's the most important thing to come back? And the number one answer by actually have a decent margin was the the races, the specific racist.</v>
+
+00:17:41.540 --> 00:17:44.970
+<v Mark Rosewater>OK, so we'll talk soon folks. Let's go to Black the Nezumi.</v>
+
+00:17:47.740 --> 00:17:53.650
+<v Daniel Holt>You wanna talk about here? There's a lot of good ones, you know, we have. We finally see Nashi on a card.</v>
+
+00:17:54.400 --> 00:17:58.620
+<v Mark Rosewater>Let's talk about him. OK, let's talk. Hold on, let me read. Let me read Nashi's card.</v>
+
+00:17:59.320 --> 00:18:25.110
+<v Mark Rosewater>Okay? Nashi Moon Sage Nashi Nashi Moon Sages Scion 1 black black legendary creature Rat Ninja 32 Ninjitsu for three in a black. Whenever Nashi Moon Sage's Scion deals combat damage to a player, exile the top card of each player's library until end of turn. You may play one of those cards if you cast a spell this way. Pay life equal to the man of value rather than paying its mana cost. OK, so who's matchy? Why? Why is he here?</v>
+
+00:18:26.360 --> 00:18:57.040
+<v Daniel Holt>Actually meant nasi on in a ather revolt story where a Johnny goes to visit Tamiyo and we found out Nashi is this adopted Nezumi sign of Tamiyo because now she's village was destroyed by Tezzeret and his parents were killed and it's really tragic. But she takes him in, raises him as her own and there's just a loving connection there. And so we wanted to give him a character and he actually played a much larger role in the story.</v>
+
+00:18:57.340 --> 00:19:14.830
+<v Daniel Holt>The original story pitch. I think he did a lot of what Kaido was doing in the final story. But we realized canonically he was just a little too young for that. I think. I think he's around like 12 or so and a little dangerous endeavor Kaito gets in. So we shifted the character focus there.</v>
+
+00:19:16.190 --> 00:19:22.690
+<v Mark Rosewater>OK, so we get to red. Red was the yaki, the aki. Yeah, OK.</v>
+
+00:19:23.600 --> 00:19:24.590
+<v Mark Rosewater>Our God. Our God.</v>
+
+00:19:24.600 --> 00:19:26.910
+<v Daniel Holt>My favorite card in the set. Yeah, Gora, Gora.</v>
+
+00:19:27.360 --> 00:19:34.640
+<v Mark Rosewater>OK, let let's let's talk. Goro Goro, give me a second. OK, so Goro Goro, disciple of Ryusei.</v>
+
+00:19:36.250 --> 00:19:36.530
+<v Daniel Holt>Where you.</v>
+
+00:19:36.540 --> 00:19:56.330
+<v Mark Rosewater>Say really say one in a red 22 legendary creature Goblin Samurai Red Red activation creatures you control gain hastened the end of turn 3 red red activation create a 55 red Dragon Spirit creature token with flying Activate only if you controlled an attacking modified creature and equipment or as you control the counters are modifications.</v>
+
+00:19:57.780 --> 00:20:27.760
+<v Daniel Holt>Yeah, this little guy I pitched was a disciple of recite. This is before we knew that the Dragons were gonna be reborn. So in my head where you say was still here, he makes a 55 Dominic where you say and then we found out they were being reborn and I was like, can we actually keep this? Like it's actually really funny if this goblin is still worshipping a dragon that doesn't around anymore. And so creative really rolled with it. And they made they made him follow at sushi the new.</v>
+
+00:20:28.280 --> 00:20:39.500
+<v Daniel Holt>New reborn red dragon still singing worship to reuse and that's she just tolerates them because at she gets enough things of value as a tribute to them.</v>
+
+00:20:40.730 --> 00:20:49.620
+<v Mark Rosewater>OK, so the the last creature type, the most controversial 1 here we'll talk about is this snake folk? So let's talk about the Orochi.</v>
+
+00:20:50.810 --> 00:20:52.110
+<v Daniel Holt>Yeah.</v>
+
+00:20:52.910 --> 00:21:06.860
+<v Mark Rosewater>So, OK, first of all, let me explain what what the the controversy was. So the in the original version of Champagne Block, the Orochi had six appendages, 2 of which were legs. And there was a lot of,</v>
+
+00:21:08.110 --> 00:21:26.830
+<v Mark Rosewater>when we first talked about going back, it was the one race that we were talking about maybe having died off because the snake with legs was not very popular within the, you know, world building team. And we eventually decided to come back and we, well, OK, they lost their legs. I'm not even sure the explanation of the story, but it's 1200 years later and somehow they evolved.</v>
+
+00:21:28.320 --> 00:21:29.460
+<v Daniel Holt>There is. There's a saga.</v>
+
+00:21:29.470 --> 00:21:31.340
+<v Mark Rosewater>For that, what's what's the saga for that?</v>
+
+00:21:32.390 --> 00:22:02.180
+<v Daniel Holt>Teachings of the Quran teachings, well, you pull that up the there was a, there was a decision that had to be made about if the OR if you were returning or not. I would certainly on the side fighting for them to return because, you know, some people just love them as a favorite creature type. But because of the artistic choices, we just didn't know. We didn't even know going into concept push the art director was trying to learn another way and we were testing both at the same time. Eventually we decided, hey, let's just cosmetically change them a little. They have evolved over time,</v>
+
+00:22:02.380 --> 00:22:17.310
+<v Daniel Holt>like about to read in the saga and they did stick. But another feature top that came out of it was the Nintendo Orchid Mantis creature. There's it's one card in the set. Zach Stella loved it so much that he put it on the rare Ninja card.</v>
+
+00:22:17.920 --> 00:22:32.410
+<v Mark Rosewater>OK, so teachings of the Koran when in a green chapter one, this enchantment saga Chapter 1 mill 3 cards. Create a one one color spirit creature token Chapter 2 put a + 1 + 1 counter on target creature you control. Chapter 3 XL the saga</v>
+
+00:22:32.500 --> 00:22:55.330
+<v Mark Rosewater>turn the battlefield transformed under your control and then it's Kirin touched Orochi enchantment creature snake monk 11. Whenever Kirin touched Orochi attacks, choose one exile target creature card from a graveyard. When you do, create a 11 called a spirit creature token or XL target noncreature card from graveyard. When you do put a + 1 + 1 counter on target creature you control. So what? What stories being told here?</v>
+
+00:22:56.550 --> 00:23:15.270
+<v Daniel Holt>OK, this is a weird saga. It's actually a mesh of two. There's an original story about the five monocolored Kieran there having a meeting and they talk about the how they interfere with mortal lives. They're just all telling these like ghost stories almost around the campfire of oh, I did this before to the mortal. And so they're they're really like</v>
+
+00:23:16.070 --> 00:23:45.920
+<v Daniel Holt>inner they they met a lot. So the first side is making the spirit and then it meddles with something. But then the backside is actually an opportunity we took to tell the story of how like Kieran and the spirits touched the Orochi because the Hirochi were kicked from the Duka forest just like everyone else. When to washy was spread. The city was spreading so much and the spirits were angry, but the error she started losing their powers and to get a connection back to the forest and to their magic.</v>
+
+00:23:46.010 --> 00:24:11.620
+<v Daniel Holt>They were like, Hey, we'll, we'll offer anything you want all this stuff. And the, the spirits didn't really believe them. So they tested. They're like, Hey, give us your arms and your legs. And they're like, oh, take everything. We don't care. And they're like, oh, you really want this? And I'm summarizing really quick, obviously, But they eventually just gave them this new form of the, the long tail, but they still have their arms. And now they're more connected with the forest like they once were.</v>
+
+00:24:13.200 --> 00:24:27.620
+<v Mark Rosewater>So I can see my desk from here. So we're we're wrapping up so I want to get to a few final stories before we finish. So is there any other like thing from Kamigawa that you had to make sure it happened in this set that you did?</v>
+
+00:24:30.100 --> 00:24:31.610
+<v Daniel Holt>Ohh, man, we covered a lot of it.</v>
+
+00:24:33.250 --> 00:24:50.650
+<v Daniel Holt>I think it just had to, it had to feel that Kamogawa, you know, every card has to be like, OK, I know what setting I'm on. I, I care about this. The story ended up so much cooler than I expected when I was proofreading that, you know, Grace Long and Emily Tang let a lot of efforts there.</v>
+
+00:24:51.660 --> 00:24:52.130
+<v Daniel Holt>Um,</v>
+
+00:24:53.610 --> 00:25:11.360
+<v Daniel Holt>the callbacks is really what, what had to do it. You know, it's been 1200 years that that's my final answer. We had to get references to the original characters that people knew from 18 years ago in our time but 1200 years ago in cannon that I'm glad we had a nice solution for that with the sagas.</v>
+
+00:25:11.770 --> 00:25:24.450
+<v Mark Rosewater>Yeah, like I said, it was one of the big challenges was 1200 years later. Like I remember we sat in a meeting were like who would still be alive when possible, you know, like, OK, you know, it's magic. So they're magical creatures and some</v>
+
+00:25:24.520 --> 00:25:54.660
+<v Mark Rosewater>passes sometime, but 1200 years is a long time. So, and then we said, OK, there ancestors or you know, like how, how do we make reference to it? And we had done this before on our in Dominaria, right when we had gone to Dominaria. Dominaria has a long history of magic, just, you know, as well. And so we did a lot of callbacks in Dominaria. And so I think we learned some techniques there. We applied here and then, right, we had some new technology that we applied as well to try to get it. And but it's funny, I think we sagas were designed in</v>
+
+00:25:54.740 --> 00:26:01.350
+<v Mark Rosewater>Dominaria because we knew we needed to talk about the past and then it ended up being the same tool we needed to tell about the past. So</v>
+
+00:26:02.580 --> 00:26:24.360
+<v Mark Rosewater>OK, SO11 last story I want to talk about here, since this is a controversial story, is Tamiyo. So let's talk a little bit about. So the interesting thing and I've mentioned this before, is we knew that Tamiyo is going to be completed like super early. Like I think before, like we knew was Gala, we knew she was going get completed, right?</v>
+
+00:26:25.860 --> 00:26:42.020
+<v Daniel Holt>Pretty early on, it might have comes shortly. I don't know which one actually came first. Man, that that's probably been the hardest secret about like it's been hard to keep Kamigawa coming back bottled up like in my social media with my friend circles. It's been real hard. But then like knowing also Tammy was going to be completed, like just on top of it.</v>
+
+00:26:42.170 --> 00:26:56.300
+<v Mark Rosewater>Yeah, So my, my memory is, I'm pretty sure we knew that before I started a vision design. Like I, I believe that was a known thing, like we started vision design. My big thing at the time was OK, let's decide later with his</v>
+
+00:26:56.380 --> 00:27:26.170
+<v Mark Rosewater>My God, this is make an awesome Japanese inspired sad. And then we'll come back to the question, is it Kamigawa? But I going in that we knew, I believe we knew is Tamiyo. I think we there's a point where we reexamined it like, Oh, does it have to be Tamiyo and looked at other options. But it turned out like the other options were like Tesla. It makes no sense. And you know, like we just introduced Cato. So he's a brand new character and the wonder and the one in the wonder. We just had this giant reveal already for the Wanderers.</v>
+
+00:27:26.850 --> 00:27:47.980
+<v Mark Rosewater>Two big reveals didn't make sense. And so like it just none of the other like we. And the other big thing about it is from a storytelling standpoint, it's like, look, this was a big moment. We needed the audience to care. We needed to be something that was endemic to this world. Like it felt weird to bring a character that had nothing to do with Kamigawa and then change that character they like. That didn't feel right so.</v>
+
+00:27:48.930 --> 00:27:56.610
+<v Daniel Holt>And remember what I was saying earlier, Nashi was originally one of the main characters involved with the story. It was so much more gut wrenching for Nausha</v>
+
+00:27:56.680 --> 00:28:03.200
+<v Daniel Holt>to be there when Tamiyo gets captured and completed. Like, that was one of the original story pitches and that was rough.</v>
+
+00:28:05.150 --> 00:28:31.860
+<v Mark Rosewater>Yeah, I think it's interesting is right. We we had pitched early on, we liked the we had wanted to find a home for a ninja planeswalker and I mean for years had been on our like, could we possibly find a place to do this? And then like we're going back to comic power like that seems like the place to do it. So I'm happy that finally happened. So any last thoughts were we're wrapping up here? Any final thoughts about Kamigawa as AS or Neon Dynasty as as a set?</v>
+
+00:28:34.010 --> 00:28:45.500
+<v Daniel Holt>Yeah, I'm, I'm, I'm glad we finally got to go back. This is such a huge passion project, you know, slaving over it for two year, 2, three years. I still feel like it's not out the door even though it's releasing in a week or two,</v>
+
+00:28:47.000 --> 00:28:47.470
+<v Daniel Holt>but</v>
+
+00:28:48.370 --> 00:29:08.450
+<v Daniel Holt>I'm glad we have a new modern Kamigawa to reference for in the future. Like maybe it won't be 18 years before we go back again. Maybe in supplemental products we get some more nods to it a little more frequently than we got things like Gucci and Eurico and those side products. It's just it's more accessible now that we've spent the time to visualize what it looks like in modern day.</v>
+
+00:29:08.500 --> 00:29:18.390
+<v Mark Rosewater>Yeah, and one of the things for the I've got asked this in the audience a lot right now, which is I've constantly said how hard it was to go back Kamigawa just because the first one didn't do well. And they're like,</v>
+
+00:29:18.460 --> 00:29:38.500
+<v Mark Rosewater>well, this one does. Well, does that make it easier to go back? And like 100% he makes it easier to go back. You know, like whenever I when I'm going to higher ups and pitching someone like Kamigawa, like they look at the last Kamigawa. But if this one successful, we just pushed, we pointed this one, they go, OK, so success breeds repetition, as I like to say. So it makes it a lot easier.</v>
+
+00:29:39.440 --> 00:29:50.750
+<v Daniel Holt>Yeah, the fans reaction is probably my favorite part. It's so heartwarming to see everyone loving the set, new and old. They love the throwbacks, they love all the new stuff they're seeing. It's just it's really nice to see this work finally paying off.</v>
+
+00:29:51.280 --> 00:30:07.030
+<v Mark Rosewater>Yeah, I got a tweet a couple days ago or maybe on my blog, maybe the post, my blog. And the person said, look, I'll be honest, I hated the old Kamigawa. I know interest coming back to Kamigawa, I was upset when you said we're going to become Agawa, but now that I've seen the set, I love it.</v>
+
+00:30:09.680 --> 00:30:25.630
+<v Mark Rosewater>So I'm I'm I'm the, the, the the fair response has been awesome. And so that's that's great. I mean, I I'm not even as big a chemical fan as you, but it is exciting to see the fans all excited And like I said, this was the number one request on my blog. So it is it is nice to be able to finally, like</v>
+
+00:30:26.550 --> 00:30:38.880
+<v Mark Rosewater>after years and years of saying it'll never happen. I mean, I for years that guys, it's never going to happen. And then I had to keep saying it's never going to happen since I knew was going to happen, but I I had to continued as not to change my my story. So.</v>
+
+00:30:39.150 --> 00:30:42.620
+<v Daniel Holt>We can't leave it anymore. That's probably the best part. That's the biggest relief.</v>
+
+00:30:42.970 --> 00:30:56.770
+<v Mark Rosewater>Yeah, by the way, when you when something big happens and you want to tell people what you can and you have to wait for two years before you can tell people. I mean, this is my life forever. So I'm used to it. But it it is so it is so nice when you can finally tell people.</v>
+
+00:30:57.010 --> 00:31:10.680
+<v Mark Rosewater>So I like I like I always get excited the night before a big release from her finally telling people something, something. I'm so excited to see the audience reaction to it. So and I'm sure like the day before we announced Kamogawa, you were you were just waiting to waiting to see so.</v>
+
+00:31:11.260 --> 00:31:12.420
+<v Daniel Holt>Oh yeah. Oh yeah.</v>
+
+00:31:12.890 --> 00:31:22.790
+<v Mark Rosewater>But anyway, I am at my desk so we all know what that means. Means the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So I want to thank you for being with us, Daniel.</v>
+
+00:31:23.770 --> 00:31:24.560
+<v Daniel Holt>Yeah, thanks for having.</v>
+
+00:31:24.570 --> 00:31:28.090
+<v Mark Rosewater>Me and for all you. I will see you next time. Bye bye.</v>

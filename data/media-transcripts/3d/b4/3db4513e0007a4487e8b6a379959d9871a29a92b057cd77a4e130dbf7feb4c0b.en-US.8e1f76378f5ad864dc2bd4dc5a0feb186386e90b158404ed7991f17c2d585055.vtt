@@ -1,0 +1,568 @@
+WEBVTT
+
+00:00:01.240 --> 00:00:22.530
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been doing some interviews with past and present R&amp;D folk about sets we worked on together. And so today I have Brian Tinsman and we're going to talk about Champions of Kamigawa. So, hey, Brian.</v>
+
+00:00:23.410 --> 00:00:25.000
+<v Brian Tinsman>Hey, everybody. Hey, Mark.</v>
+
+00:00:25.050 --> 00:00:42.170
+<v Mark Rosewater>So this is a weird sat in which you led the design team. And I wasn't on the design team. I was on the development team. So I did work on the set. I definitely contributed to it, but I was not on the design team. So it'll be interesting. I'll be talking development stories today. You can tell the design stories.</v>
+
+00:00:42.820 --> 00:01:13.270
+<v Brian Tinsman>Yeah, a lot of people touch this set throughout. It's it's journey through R&amp;D. It occupied kind of a weird spot because it was in between OG Mirrodin and OG Ravnica and it had this mandate to be like a really flavorful top down design. And, you know, my memory is that people in R&amp;D didn't really use the terms top down, bottom up</v>
+
+00:01:13.340 --> 00:01:40.430
+<v Brian Tinsman>before Kamigawa came along. I I remember being in meetings and having people talk about, OK, a top down set is where you're starting with the, the story, the characters, the world, the theme, the flavor. And that is going to inform the mechanics and people in the media going. Ohh, yeah. OK. Like nodding like it was a new thing that they were getting used to. So, you know, maybe maybe it's the first time that that really became an idea in R&amp;D. I'm not sure if you remember that.</v>
+
+00:01:40.510 --> 00:01:43.460
+<v Mark Rosewater>Well So what is your memory of How</v>
+
+00:01:43.540 --> 00:01:49.470
+<v Mark Rosewater>chance to come and go and like came to be? Like what? What made it happen? Why? Why did we do in the 1st place? What is your memory of that?</v>
+
+00:01:50.990 --> 00:01:55.560
+<v Brian Tinsman>I think we had been doing a number of kind of</v>
+
+00:01:56.960 --> 00:02:15.160
+<v Brian Tinsman>really mechanic related sets that had started with, you know, we're going to do another artifact set, we're going to do a creatures and creature type matters set. That was the onslaught block. And there was an idea. I think they came from you and and.</v>
+
+00:02:15.310 --> 00:02:21.820
+<v Mark Rosewater>Wasn't this wasn't this wasn't my friend. Do you know who it was? All Bill. Bill. Bill Rose</v>
+
+00:02:23.220 --> 00:02:28.940
+<v Mark Rosewater>just wanted to do a like start with the creative and then build a set.</v>
+
+00:02:30.700 --> 00:02:47.620
+<v Brian Tinsman>Yeah. And there was always a question of could we do a Japanese mythology related set too, when like nobody in R&amp;D or on the team was really an expert in Japanese mythology. And we all thought it was an awesome idea. But you know,</v>
+
+00:02:48.280 --> 00:03:09.140
+<v Brian Tinsman>how, how are we gonna do justice to the, the concept and, and the deaths? And so we, we took our best shot at it and came away with the version that I think it, it really tried to be true to the, the, the tropes of the mythology, but you know, with, with the magic twist on it. So</v>
+
+00:03:10.490 --> 00:03:28.780
+<v Brian Tinsman>we kind of spent a while early in design trying to get by in from this idea that it was going to be a flavor 1st and it was going to be a legendary set and which hadn't really been done since legends set. Like that was a theme. And so now that was largely</v>
+
+00:03:30.000 --> 00:03:35.260
+<v Brian Tinsman>ever driven also. And so this is gonna have like 1 foot in legends</v>
+
+00:03:36.700 --> 00:03:38.560
+<v Brian Tinsman>and it came out with</v>
+
+00:03:39.610 --> 00:03:43.240
+<v Brian Tinsman>70 or 80 legends of I think 75 legends were in.</v>
+
+00:03:43.350 --> 00:03:51.850
+<v Mark Rosewater>All the rare creatures were legends, and there are some uncommon legends. Every single creature at rare was a legend legendary, and then some of the uncommons were also legendary.</v>
+
+00:03:52.560 --> 00:03:55.720
+<v Brian Tinsman>Yeah. And I think for Contra, in contrast,</v>
+
+00:03:56.920 --> 00:04:16.160
+<v Brian Tinsman>in Mirrodin, the the large set before it, I think there are 5 legends and, and half of those were artifacts. So there's only like, you know, two or three actual legendary creatures. So that was a huge change that was kind of like made people's eyes pop out when they first heard about it.</v>
+
+00:04:16.370 --> 00:04:27.600
+<v Mark Rosewater>And I think it's funny, one of the reasons we're talking about Tamagawa is I think the Commander format really kind of breathed life into this set because it was a set full of all these legendary creatures.</v>
+
+00:04:27.670 --> 00:04:34.130
+<v Mark Rosewater>And so a lot of them quite quirky. Cause when you make 80 or sold engineered creatures, some of them can get pretty quirky.</v>
+
+00:04:35.360 --> 00:04:48.110
+<v Mark Rosewater>And I think that definitely has taken on sort of a, a, a fondness after the fact. Like the, the, the modern day people talk about with me all about Champions League, Definitely one of the best. Think it's brought up a lot.</v>
+
+00:04:49.070 --> 00:05:19.160
+<v Brian Tinsman>Yeah, ohh, bless those people because I think champions, go was in in some ways unfortunate spot because Mirrodin was kind of plagued by balance issues, you know, in broken formats and and there was an overreaction I think to make some of the cards in champions Kingwa over costed and they didn't want to have that problem again. And on the other side of it was OG Ravnica,</v>
+
+00:05:19.240 --> 00:05:19.860
+<v Brian Tinsman>which is,</v>
+
+00:05:20.710 --> 00:05:50.160
+<v Brian Tinsman>you know, good Lord, one of the maybe the outstanding set of the whole decade. And so I think, you know, in my perception, there were some players that kind of got fed up in Mirrodin Block and took a break from Magic for a while and then came back in Ravnica. And then, you know, sales for champions was not great comparatively to those students. So with internally Rd., there was a perception that like players didn't like this very much. Today, you know, we shouldn't do this type of thing very much,</v>
+
+00:05:50.700 --> 00:05:52.190
+<v Brian Tinsman>but looking back on it,</v>
+
+00:05:54.180 --> 00:06:10.340
+<v Brian Tinsman>there's really nothing like it. There's it has kind of like this confidence to be weird and quirky and it's not, it's not shying away at all from what what it wants to be. And that's the stuff that has so much character and personality that we don't really see things like it anymore.</v>
+
+00:06:10.410 --> 00:06:24.370
+<v Mark Rosewater>So here's the name I want to bring up. So Brady Dummermuth was the head of the creative team at the time, and he and his team went, went whole hog. Like they, they researched and, you know, really, really tried to go as deep as they could.</v>
+
+00:06:24.450 --> 00:06:39.170
+<v Mark Rosewater>And one interesting one of the criticisms we get sometimes on the set was it was a little too faithful to Japanese mythology to the point at which a lot of a Western audience don't even get the references. And it's,</v>
+
+00:06:40.500 --> 00:06:47.670
+<v Mark Rosewater>I know, so talk a little bit about working with Brady and like, what was it like trying to bring, you know, very Japanese mythology to, to life?</v>
+
+00:06:48.930 --> 00:06:54.220
+<v Brian Tinsman>Yeah, he, he did a very thorough story Bible with</v>
+
+00:06:55.530 --> 00:07:25.450
+<v Brian Tinsman>all kinds of concepts that that were, you know, straight out of very traditional Japanese mythology. And and he was a little aware of that too. Like I know that in I think Betrayers, it's there's one called card called Shell of the last Kappa, which sort of makes no sense if you're not familiar. But there's like a mythological race of creatures that are sort of like the turtle people and they balance water on their head. And if you spill the water, then</v>
+
+00:07:26.670 --> 00:07:42.780
+<v Brian Tinsman>something bad happens. And he he said, We're putting that in there just to show that we're not exactly traditional Japanese mythology because that race doesn't exist anymore. Maybe used to, but they're gone, right? And so there's several,</v>
+
+00:07:43.480 --> 00:07:49.010
+<v Brian Tinsman>several items that were like intentionally excluded so that it wasn't like a totally on the nose, just pulled directly.</v>
+
+00:07:49.020 --> 00:08:15.160
+<v Mark Rosewater>From mythology, yeah. And another problem I know was this was the set was not multicolor at the time, way back then, multicolor wasn't something that every set had. And this set was was allocated not to have multicolor, very little multicolor, I think. In fact, I think there's no multicolor. But anyway, there are a lot of concepts in Japanese mythology, like I remember, I remember bring talk about this. There's like these birds that are on fire,</v>
+
+00:08:15.250 --> 00:08:38.620
+<v Mark Rosewater>but they'll but like they're not red. Like a red doesn't tend a lot of Flyers, but like there are these things that like probably blue red, except they didn't make total sense in blue and then it make total sense in red and we didn't have blue red. And so there was a lot of like it's really hard when you're starting with flavor and you limit yourself or how you can reflect it. I know that. I know that was one of the big problems of trying to capture some of the stuff.</v>
+
+00:08:41.180 --> 00:08:42.690
+<v Brian Tinsman>Yeah, for sure.</v>
+
+00:08:44.350 --> 00:09:01.620
+<v Brian Tinsman>And, and another issue that we had was the, the, the theme and this, this came, he had Brandy's work too, was a, the storyline was this idea of spirits versus mortals. And so some of our, our mechanics and</v>
+
+00:09:02.410 --> 00:09:19.790
+<v Brian Tinsman>card design choice came out of wanting to show, really illustrate that like, look, there's a spirit side and there's a, I guess today it would have been a human side, but humans weren't really an emphasized future type back then. So it was spirits versus everything else, I guess.</v>
+
+00:09:20.470 --> 00:09:21.740
+<v Brian Tinsman>And umm,</v>
+
+00:09:22.400 --> 00:09:52.410
+<v Brian Tinsman>that came out with in like the Soulshift and a lot of legend cards were, you know, one side or the other, the Myogen. I think in today's interpretation, they probably would have been gods. They were, they had indestructible mechanic. And it was only like the second block when we had been, we, we had been doing indestructible. We didn't really quite know how to balance it back then. So yeah, pretty, pretty conservative with how we used it.</v>
+
+00:09:52.550 --> 00:09:53.330
+<v Mark Rosewater>Yeah.</v>
+
+00:09:53.530 --> 00:09:57.970
+<v Brian Tinsman>Have the potential to like lock up a board state and so it only went on super expensive.</v>
+
+00:09:57.980 --> 00:10:09.050
+<v Mark Rosewater>Creatures. So you brought up the soulshift, so let's talk to the mechanics. OK, So soulshift, you remember You remember that? The soulshift. I mean, do you remember what soulshift did exactly?</v>
+
+00:10:09.970 --> 00:10:12.120
+<v Brian Tinsman>Yeah. So shift is when this dies you get to</v>
+
+00:10:12.790 --> 00:10:18.820
+<v Brian Tinsman>we raise dead and another spirit of of 1 less mana cost from your regular.</v>
+
+00:10:18.830 --> 00:10:20.710
+<v Mark Rosewater>To your hand. OK, where did that come from?</v>
+
+00:10:22.460 --> 00:10:28.430
+<v Brian Tinsman>That was Mike Elliott, I believe, trying to tie together</v>
+
+00:10:30.280 --> 00:10:43.310
+<v Brian Tinsman>a number, a number of different mechanics showing that this the, this the spirits were relentless and, and the, the mortals were in a fight for their lives against them. And, and</v>
+
+00:10:44.700 --> 00:10:48.030
+<v Brian Tinsman>I think that was the one that went out as being flavorful and cool.</v>
+
+00:10:48.390 --> 00:10:54.620
+<v Mark Rosewater>So also I compared this wasn't named but spirit craft was also another spirit related thing. So what was Spirit Craft?</v>
+
+00:10:57.860 --> 00:10:59.710
+<v Brian Tinsman>Was that they? Couldn't forget that was the code name.</v>
+
+00:10:59.720 --> 00:11:01.890
+<v Mark Rosewater>For when you played a spirit arcane spell,</v>
+
+00:11:02.640 --> 00:11:06.030
+<v Mark Rosewater>the things that triggered off the playing of spirit hurricanes, bells.</v>
+
+00:11:06.180 --> 00:11:28.690
+<v Brian Tinsman>Yeah, OK, so that was like some kind of a ability. I think the the Kirin all have that whenever you play a spirit or arcane spell. And I believe arcane spells originally were seemed as spirit spells and then they didn't want to put a spirit creature type on onto a non creature card and it got changed over to arcane</v>
+
+00:11:29.450 --> 00:11:30.300
+<v Brian Tinsman>type.</v>
+
+00:11:30.390 --> 00:11:32.460
+<v Mark Rosewater>Right. We didn't have tribal, I mean.</v>
+
+00:11:32.520 --> 00:11:35.420
+<v Brian Tinsman>Yeah, yeah. We discovered tribal technology at that.</v>
+
+00:11:35.430 --> 00:11:51.290
+<v Mark Rosewater>Point right, Laura went have to do tribal. We pulled back from it a bit, but so those originally spirit spells. So what's your memory of how? Explain what's placed onto Arcane, what Splice onto Arcane is, and we'll talk about where Splice came from.</v>
+
+00:11:52.360 --> 00:11:57.770
+<v Brian Tinsman>Sure, so splice onto Arcane is an ability that is on</v>
+
+00:11:59.260 --> 00:12:16.710
+<v Brian Tinsman>instance or sorceries and when when you play another instant or sorcery that has arcane you can pay an extra cost, show the card that would splice from your hand and get that ability well keeping it in your hand to play later or splicing splice again later if you want to.</v>
+
+00:12:17.080 --> 00:12:24.090
+<v Mark Rosewater>So right, sort of staples on that ability onto another spell. And so then you got to keep it, though you still get a cast the card itself later.</v>
+
+00:12:25.480 --> 00:12:27.850
+<v Mark Rosewater>Do you know where splice on Jane came from?</v>
+
+00:12:29.580 --> 00:12:32.060
+<v Brian Tinsman>I remember Randy Bueller was pushing that quite a bit.</v>
+
+00:12:32.400 --> 00:12:35.620
+<v Mark Rosewater>You know who designed it? Don't me.</v>
+
+00:12:36.550 --> 00:12:49.610
+<v Mark Rosewater>Oh, I did that originally. So here's originally it was you splice it out the graveyard. It wasn't your hand. It's placed it out of your graveyard. So the idea is like you would cast a spell and then you could reuse the spells from your graveyard,</v>
+
+00:12:50.910 --> 00:12:54.470
+<v Mark Rosewater>but it ended up working better in your hand. So we we changed it to your hand.</v>
+
+00:12:55.840 --> 00:13:03.560
+<v Mark Rosewater>When I was, we were trying to find, I was on the development team. This splice actually came a little bit later because it happened I think in early development.</v>
+
+00:13:04.620 --> 00:13:07.390
+<v Mark Rosewater>I know I came up with. I thought really document could have been late design.</v>
+
+00:13:07.940 --> 00:13:12.040
+<v Brian Tinsman>That's probably Randy was on the development team. He probably was trying to sell me on your.</v>
+
+00:13:12.050 --> 00:13:32.090
+<v Mark Rosewater>Idea yes, but anyway, we were trying to like I think you had the spirit spells and the spirit creatures and we were trying to figure out like cuz obviously we had Arcane for spiritcraft, but we needed like it seemed like lame to just be on spiritcraft and so like, oh, is there some mechanic that can make use of it? And that and then we sort of ended up with splice onto Arcane,</v>
+
+00:13:33.600 --> 00:13:35.740
+<v Mark Rosewater>I think. Rand, did Randy leave the development team?</v>
+
+00:13:36.730 --> 00:13:46.820
+<v Mark Rosewater>Yeah, OK. Yeah, I was on the development. I did not leave it. I've not LED development teams, but I was on the development team. OK, here's another mechanic in the set, Bushido.</v>
+
+00:13:48.000 --> 00:13:51.850
+<v Mark Rosewater>What's your memory of Bushido? So tell the audience what Pacino does for starters.</v>
+
+00:13:51.900 --> 00:14:13.880
+<v Brian Tinsman>Alright, so Bushido is a keyword ability that was on samurai, of which we had a lot of samurai in the set. They were sort of like representing the the fighting forces of the mortals. And Bushido said that whenever this thing is in combat with an adversary, it gets plus 1 + 1</v>
+
+00:14:14.710 --> 00:14:18.370
+<v Brian Tinsman>for whatever whatever it's blocked by. Every adversary gets possible plus one.</v>
+
+00:14:20.460 --> 00:14:22.460
+<v Mark Rosewater>So what was the inspiration for Bushido?</v>
+
+00:14:25.730 --> 00:14:29.280
+<v Brian Tinsman>We wanted a mechanic that was</v>
+
+00:14:30.830 --> 00:14:37.190
+<v Brian Tinsman>very simple and straightforward and that would play well in in limited and</v>
+
+00:14:38.790 --> 00:14:47.680
+<v Brian Tinsman>that would kind of express the this the spirit of of these mortals that we're fighting for their lives, fighting to save their plane.</v>
+
+00:14:49.190 --> 00:14:56.140
+<v Mark Rosewater>OK, so it got borrowed from a card in Magic. Do you know the card it was borrowed from? Like if the card that we made it home mechanic out of what you know the card was.</v>
+
+00:14:57.120 --> 00:14:57.480
+<v Brian Tinsman>What?</v>
+
+00:14:57.490 --> 00:15:02.350
+<v Mark Rosewater>Chuck Todd. Chuck Todd. Very good. I'm impressed, Brian.</v>
+
+00:15:04.530 --> 00:15:15.520
+<v Brian Tinsman>Yeah, and I mean, don't get me wrong, I love Chub Toad, but I wouldn't have thought it would have been the inspiration for all mechanics so if I didn't make the connection in my mind.</v>
+
+00:15:15.570 --> 00:15:33.080
+<v Mark Rosewater>Yeah, but I think that you guys were looking for just a combat mechanic cuz it made sense that the samurai recorded fighting. So you give them a combat mechanic. Like one of the things was a big part of the set was the spirits versus the humans, right? So you wanted to get the spirit some stuff and give the humans some stuff.</v>
+
+00:15:34.310 --> 00:15:42.260
+<v Mark Rosewater>So there there is one other big mechanical thing This was, I don't know, there's technically named, but it did that mechanic has a name flip cards.</v>
+
+00:15:43.010 --> 00:15:45.470
+<v Mark Rosewater>What is your memory of the origin of flip cards?</v>
+
+00:15:45.870 --> 00:16:05.790
+<v Brian Tinsman>Ohh, flip cards. Good old R&amp;D has been in love with this idea of cards that transform themselves for as long as I can remember. I'll always trying to find different ways to change, change cards from one functional state to another. And</v>
+
+00:16:07.430 --> 00:16:10.660
+<v Brian Tinsman>this was one of the earliest attempts and I was</v>
+
+00:16:11.860 --> 00:16:17.830
+<v Brian Tinsman>bound and determined to get some kind of card face change happening because it was</v>
+
+00:16:19.320 --> 00:16:37.910
+<v Brian Tinsman>so different and so novel. And there's so much potential there. Like I I could see that changes to the card face really made people eyes open wide when when they first saw something that looked different and there weren't too many changes in in card face layout.</v>
+
+00:16:38.530 --> 00:16:42.200
+<v Mark Rosewater>I think the only thing that predates flipcards would be split cards.</v>
+
+00:16:44.100 --> 00:16:47.140
+<v Mark Rosewater>As far as like having a frame, that's just not your normal magic frame, right?</v>
+
+00:16:48.260 --> 00:16:50.130
+<v Brian Tinsman>Yeah, right. That's invasion.</v>
+
+00:16:50.140 --> 00:16:51.450
+<v Mark Rosewater>Right. That's invasion. Yeah,</v>
+
+00:16:52.730 --> 00:17:00.990
+<v Mark Rosewater>I think you're right. So I think you're right. So I'll give you. Here's a little history. I remember split cards. So Richard Garfield and I worked together on Odyssey</v>
+
+00:17:01.920 --> 00:17:04.460
+<v Mark Rosewater>and Odyssey. Richard had made a mechanical threshold</v>
+
+00:17:05.490 --> 00:17:34.340
+<v Mark Rosewater>and the, the flavour of threshold we did a lot of wear, wear like a like anthropy flavour in Odyssey, like wear bear, you know, like it's, it's a man, you know, but now he's a wear bear or whatever. And Richard, I had talked about was there a way to represent it? And we decided no, it didn't need to. But Richard and I had this discussion about was there a way to show 2 states on one card? And we we didn't do it because we thought it was too much, you know,</v>
+
+00:17:35.370 --> 00:17:43.960
+<v Mark Rosewater>and we like we didn't feel we needed it, like threshold didn't need it. We just showed the end state and not the beginning state. So where bear is a bear, but you don't see the man that once that becomes the wear bear</v>
+
+00:17:45.470 --> 00:17:45.940
+<v Mark Rosewater>and I.</v>
+
+00:17:45.950 --> 00:17:47.920
+<v Brian Tinsman>Think the example transformational cards.</v>
+
+00:17:47.990 --> 00:18:07.190
+<v Mark Rosewater>Right. So I think we had talked to you at some point. It'd come up and then you got very excited by the idea. Yeah. To like Richard and I, we, we talked, I talked you through Richard, I talked about and and your eyes like lit up. You're like, we're doing that. You, you, you were very excited once we told you the idea. And then you fought very hard for them. I remember that.</v>
+
+00:18:07.470 --> 00:18:15.640
+<v Brian Tinsman>Yeah, index super high on the explorer mentality and and I value novelty</v>
+
+00:18:16.320 --> 00:18:32.610
+<v Brian Tinsman>and and so I pushed hard to do new things and and you know, I think it was a worthwhile like the flip cards are not probably not the best execution of that transformational type of mechanic, but like we were not ready to do dual sided cards, yes.</v>
+
+00:18:32.620 --> 00:18:33.850
+<v Mark Rosewater>We had to work our way there.</v>
+
+00:18:35.110 --> 00:18:45.660
+<v Brian Tinsman>In in fact, I led the charge for dual sided cards in some other products that we did that kind of proved out that they were possible to do in in Magic. So Yep.</v>
+
+00:18:46.290 --> 00:18:47.660
+<v Mark Rosewater>And this was the precursor.</v>
+
+00:18:48.600 --> 00:19:00.470
+<v Brian Tinsman>Yeah, yeah. So this this was an early ancestor of dual sided cards. Yeah. And dual sided cards even came up in discussions when we were talking about the flipcards and there was sort of</v>
+
+00:19:01.460 --> 00:19:09.950
+<v Brian Tinsman>immediately dismissed as being ridiculous. Ohh, that's and then don't be silly. But here we are, years later, and yeah, nobody thinks twice.</v>
+
+00:19:09.960 --> 00:19:16.130
+<v Mark Rosewater>About it, it is funny conversations will have in the past like we could never do that. It flash forward like 10 years later, we're doing it.</v>
+
+00:19:19.720 --> 00:19:28.130
+<v Mark Rosewater>OK, So I'm going to ask you, there's a few cycles I want to talk a little bit about, see if you have memory of the cycles. OK, The Honden, do you remember the handin?</v>
+
+00:19:28.620 --> 00:19:40.690
+<v Brian Tinsman>Yeah, for sure are legendary enchantments. I don't think legendary enchantments had been done. There's there had been enchant worlds before, but not straight up legendary enchantments and they all</v>
+
+00:19:42.460 --> 00:19:43.550
+<v Brian Tinsman>beat each other up.</v>
+
+00:19:43.620 --> 00:19:48.810
+<v Mark Rosewater>Yeah, the shrines. So yeah, how did they, how did they come about? How did that come about?</v>
+
+00:19:52.180 --> 00:19:58.590
+<v Brian Tinsman>Umm, I don't have good memory of who who was pushing them.</v>
+
+00:19:58.630 --> 00:20:02.680
+<v Mark Rosewater>I mean I my my best guess is legendary was the theme.</v>
+
+00:20:03.310 --> 00:20:11.660
+<v Mark Rosewater>And so knowing you, you're like, what else could be legendary? Let's figure how to make other things legendary. And that's my guess how you got there.</v>
+
+00:20:12.780 --> 00:20:36.220
+<v Brian Tinsman>I think they ended up having the this is sort of like a a a sliver mechanic where they all increase each other's ability because they were legendary. And so we knew that it would be more difficult for people like, you know, stack them up in a standard deck and get a whole bunch of the same ones out all buffing each other up. I mean again, here we are years later with more hand Hondurans</v>
+
+00:20:37.670 --> 00:20:38.340
+<v Brian Tinsman>shrines.</v>
+
+00:20:38.350 --> 00:20:45.600
+<v Mark Rosewater>Available, yeah, people ask all the time for more shrine so they and I know they're excited when we made the last batch so.</v>
+
+00:20:46.210 --> 00:20:49.740
+<v Brian Tinsman>Yeah, I'm glad we did that.</v>
+
+00:20:50.490 --> 00:20:53.870
+<v Mark Rosewater>OK. Next, the Myogen, you talked about these little earlier.</v>
+
+00:20:54.550 --> 00:20:56.260
+<v Brian Tinsman>Yeah, these mugen.</v>
+
+00:20:57.600 --> 00:20:58.540
+<v Mark Rosewater>And you didn't them.</v>
+
+00:20:58.960 --> 00:21:18.190
+<v Brian Tinsman>God, God like spirits that if you play them from your hand, they'll come in with a divinity counter and as long as they have the divinity counter, they are indestructible. And then you remove it to do something of of each color, such as make your opponent discard their whole hand or</v>
+
+00:21:19.400 --> 00:21:22.650
+<v Brian Tinsman>have anything you want on the battlefield. And</v>
+
+00:21:23.870 --> 00:21:26.500
+<v Brian Tinsman>the red one, The red one is blowing up all the lands.</v>
+
+00:21:27.170 --> 00:21:29.090
+<v Mark Rosewater>So do you remember the history of these?</v>
+
+00:21:31.840 --> 00:21:33.650
+<v Brian Tinsman>I remember how they designed no.</v>
+
+00:21:34.630 --> 00:21:38.350
+<v Mark Rosewater>OK, well we'll jump to another one. The spirit Dragons. Remember the spirit Dragons?</v>
+
+00:21:38.660 --> 00:21:41.580
+<v Brian Tinsman>Ohh I love the spirit Dragons. Yeah,</v>
+
+00:21:43.550 --> 00:22:05.260
+<v Brian Tinsman>this is let me see how you do. You say Kaiga Kokusho, where you say and Yugang very good green the triple green dragon that I don't know how we got that through. The other four were so strong that they, you know, they they let the triple green dragon into the club somehow.</v>
+
+00:22:06.010 --> 00:22:06.970
+<v Mark Rosewater>So how did this come about?</v>
+
+00:22:09.280 --> 00:22:18.820
+<v Brian Tinsman>We knew that we wanted to have like a whole bunch of these are like these representations of the various factions of the Spirit</v>
+
+00:22:20.200 --> 00:22:39.780
+<v Brian Tinsman>enemies that were that were warring against immortals. And a lot of them were like really weird. Like it just go look and gather or something at spirits in common and come and go and they're just like super bizarre concepts. The</v>
+
+00:22:41.010 --> 00:23:01.700
+<v Brian Tinsman>a couple of the coming of the painted Rd. is like this big hand with an eyeball and and makes no sense, but we knew that we wanted to have something that was like really recognizable. People would really identify it and think they were cool. And so like, fragments were definitely going to fit the bill there. And</v>
+
+00:23:02.800 --> 00:23:25.090
+<v Brian Tinsman>they all had a Wendy's ability to tie back into this idea that like, yeah, you can defeat these spirits, but they're they're still going to be relentless and unstoppable. You know, whether you defeat them or not, you'll pay a heavy price there. There was an old mechanic called</v>
+
+00:23:28.350 --> 00:23:42.620
+<v Brian Tinsman>Blood Vein, I think in a very early version of of the set in which which said you cannot damage this creature unless any player pays to life.</v>
+
+00:23:43.240 --> 00:24:08.000
+<v Brian Tinsman>And so this was an idea that like, yeah, you fight these things, but you're going to give up part of your, you know, part of your health, your, of your, your soul in order to you pay a price for fighting them. And eventually it never made it into the set, but it was found on a lot of Commons in like early design play testing. I don't think we've ever done that before too. Maybe. I guess I didn't play that well.</v>
+
+00:24:08.990 --> 00:24:38.500
+<v Mark Rosewater>I actually, I think I do think it plays well, but we didn't do it there. I don't think it plays poorly, but OK, so I'm here's a mechanic. I remember that it was an early play testing that never got made. Hopefully you remember more than I just remember like a very. So you had this martial arts mechanic where players would throw cards back and forth and like I'm throwing a punch and you're blocking and like it was it was a martial arts battle. Do you remember this?</v>
+
+00:24:39.070 --> 00:24:40.620
+<v Brian Tinsman>Yeah, yeah, for sure.</v>
+
+00:24:40.670 --> 00:24:45.020
+<v Mark Rosewater>Because I know you, you like martial arts. I mean, I know you. You're a black though, right?</v>
+
+00:24:45.910 --> 00:24:56.620
+<v Brian Tinsman>Yeah, I've, I've got two. I've got the black belt in karate and I got a black belt in Brazilian Jiu Jitsu. And that's the hard 1 to get, man. Like you're going to get a black belt that takes all hell of a long.</v>
+
+00:24:56.630 --> 00:24:59.600
+<v Mark Rosewater>Time. OK, so do you remember this mechanic I'm talking about?</v>
+
+00:25:00.950 --> 00:25:06.340
+<v Brian Tinsman>Vaguely remember it. I remember playing those cards. I don't remember the names or mechanics of it.</v>
+
+00:25:08.020 --> 00:25:32.210
+<v Mark Rosewater>So here's my here's my memory. Maybe I can jog your memory of it that the cards would have moves on it. So like the card would do is normal thing, but it would have a special little box that would have like this is a jab or what, I don't know, karate moves or but you know, this is some sort of move. And then you would get in the fight and then you would you would use your hand, but it wouldn't. You weren't throwing the cards away. Just you could only use each card once and you have this little battle based on what was in your hand.</v>
+
+00:25:33.190 --> 00:25:42.440
+<v Brian Tinsman>Yeah, you you have to like reveal if you had a a block or yeah, a counter strike or something like that in your in your hand. And then</v>
+
+00:25:44.150 --> 00:25:55.220
+<v Brian Tinsman>if you have the right one, then you would counter the guys spell and do some damage to him. I think it was like a little sub game happening on instance and sorceries.</v>
+
+00:25:55.230 --> 00:25:55.920
+<v Mark Rosewater>Yeah.</v>
+
+00:25:56.050 --> 00:25:57.900
+<v Brian Tinsman>That you could</v>
+
+00:25:59.230 --> 00:26:11.540
+<v Brian Tinsman>trying to set this dilemma of like I want to bolt this creature, but I also want to keep this in reserving my hand so I can review it and counter his move if he if he tries to bolt my guy first.</v>
+
+00:26:12.770 --> 00:26:14.710
+<v Brian Tinsman>That was cool. I I I forgot about.</v>
+
+00:26:14.720 --> 00:26:17.020
+<v Mark Rosewater>That so here's another question.</v>
+
+00:26:17.490 --> 00:26:19.660
+<v Brian Tinsman>So probably too fussy though like.</v>
+
+00:26:19.720 --> 00:26:28.930
+<v Mark Rosewater>Yeah, a little too fussy, I think. Like you're kind of excited by it and then you're like, OK, doesn't play that well, but it was exciting and concept, OK.</v>
+
+00:26:28.940 --> 00:26:31.500
+<v Brian Tinsman>Lot of things get get left on the cutting room floor.</v>
+
+00:26:31.510 --> 00:26:35.170
+<v Mark Rosewater>Yeah, that's part of the. That's how design works. He try stuff, some work stuff doesn't.</v>
+
+00:26:35.960 --> 00:26:43.100
+<v Mark Rosewater>OK so here's my question for you. Do you remember how all the rares ended up being legendary?</v>
+
+00:26:44.830 --> 00:26:45.210
+<v Brian Tinsman>No.</v>
+
+00:26:46.180 --> 00:26:47.570
+<v Mark Rosewater>I do, so I'll tell you the story.</v>
+
+00:26:48.850 --> 00:27:18.350
+<v Mark Rosewater>I'm curious sometimes if you know the story, just I'm curious to hear your advantage. Find the story. But so one of the I was on the development team, I wasn't on the design team and one of my pet peeves on the development team is is I wanted it to be like, what is the SAT like? What is the main focus? Is it top down Japan? Is it a set that cares about legends? Is it a war between the spirits and the humans? Like we had to pick one thing to be the major focus. What's and like this that had a lot of things like, well, what's our main focus?</v>
+
+00:27:18.440 --> 00:27:35.880
+<v Mark Rosewater>That's the main thing that's important. And I kept bugging the development team. Like we keep saying, all these things are important. Some has to be the most important, What's the most important? And so one day we're in a meeting and Randy goes, okay, legends matter. That's the most important. And I go fine. Then all the layers are legends.</v>
+
+00:27:37.130 --> 00:27:49.120
+<v Mark Rosewater>I just, I'm just like, I was getting frustrated and I literally was my OK, if, if that's the theme, then here blow it out, do the theme. And, and it it came from me just being frustrated with Randy and Randy's like, OK, we'll do that.</v>
+
+00:27:49.440 --> 00:27:53.100
+<v Brian Tinsman>OK, yeah, I get that. And then, and then there's a little moment</v>
+
+00:27:54.640 --> 00:28:02.510
+<v Brian Tinsman>situation when everybody sort of like, wait, can we really do that like that? That's happened a lot of times before in design meetings. Yeah. Well,</v>
+
+00:28:03.320 --> 00:28:07.580
+<v Brian Tinsman>what? What for? Not being facetious here, What if we actually try to do it?</v>
+
+00:28:08.080 --> 00:28:09.420
+<v Mark Rosewater>Yeah, I think that.</v>
+
+00:28:10.160 --> 00:28:10.690
+<v Brian Tinsman>Yeah,</v>
+
+00:28:12.060 --> 00:28:14.730
+<v Brian Tinsman>I think that happened in the</v>
+
+00:28:15.940 --> 00:28:17.530
+<v Brian Tinsman>last set of</v>
+
+00:28:18.450 --> 00:28:24.480
+<v Brian Tinsman>they started the lower block when we were sort of like everything's goal or Legions, Everything's features.</v>
+
+00:28:24.670 --> 00:28:28.360
+<v Mark Rosewater>Yeah, but both of those that started with that as a premise before they built design,</v>
+
+00:28:29.900 --> 00:28:37.600
+<v Mark Rosewater>I think the so OK, so we're I, I'm I'm almost at my desk here. So let's wrap up what is what is your any finishing thoughts on Champions of Kamigawa</v>
+
+00:28:38.420 --> 00:28:40.190
+<v Mark Rosewater>looking back many years later?</v>
+
+00:28:41.630 --> 00:28:42.310
+<v Brian Tinsman>Umm,</v>
+
+00:28:43.150 --> 00:28:52.490
+<v Brian Tinsman>there's so many great cards that that came out of there that like, I don't know if they, if they would,</v>
+
+00:28:53.210 --> 00:28:57.480
+<v Brian Tinsman>if they would have come out in a different kind of themes set.</v>
+
+00:28:59.130 --> 00:29:24.300
+<v Brian Tinsman>Kiki Jiki and all the snakes matters sets are cards in there that, you know, didn't really have snake support. They're just like weird and quirky and that's divining top and time stop was one of the first turn matter like messing with the the turn other than taking extra turns, but like messing with that little piece of the rules.</v>
+
+00:29:26.360 --> 00:29:32.750
+<v Brian Tinsman>And I, you know, I feel really lucky and privileged to have gotten to meddle around so much with</v>
+
+00:29:33.590 --> 00:29:41.630
+<v Brian Tinsman>weird spaces that hadn't been entered in too much before in design and probably won't again for a long time, if ever.</v>
+
+00:29:42.890 --> 00:29:43.560
+<v Brian Tinsman>So</v>
+
+00:29:44.920 --> 00:30:05.950
+<v Brian Tinsman>it, it's great that it exists, even though, you know, for a while I was sort of feeling like, man, was this a good idea to try all this weird stuff. But now I'm really glad. I'm really glad we did. And I'm proud of this set. And thanks to everybody out there who's loved and enjoyed it and, you know, fist bumped to all you guys.</v>
+
+00:30:06.690 --> 00:30:14.900
+<v Mark Rosewater>There is a contingent that bugs me constantly at for us to return. So much so it's like a running joke on my blog about people bugging me about it.</v>
+
+00:30:14.970 --> 00:30:21.850
+<v Mark Rosewater>So there there is a there is a diehard group of fans out there that that really did love it, Brian. They really love Kamigawa.</v>
+
+00:30:22.900 --> 00:30:23.710
+<v Brian Tinsman>That's awesome.</v>
+
+00:30:23.920 --> 00:30:34.530
+<v Mark Rosewater>So anyway guys, I'm at my desk so we all know that means means the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you, Brian for being with us today.</v>
+
+00:30:35.610 --> 00:30:37.140
+<v Brian Tinsman>Thanks, Mark. Thanks everybody.</v>
+
+00:30:37.230 --> 00:30:40.520
+<v Mark Rosewater>And guys, I'll see you all next time. Bye bye.</v>

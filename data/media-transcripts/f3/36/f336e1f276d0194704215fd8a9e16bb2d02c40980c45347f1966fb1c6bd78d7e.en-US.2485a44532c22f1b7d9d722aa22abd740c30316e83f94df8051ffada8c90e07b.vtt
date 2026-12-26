@@ -1,0 +1,463 @@
+WEBVTT
+
+00:00:00.780 --> 00:00:31.250
+<v Mark Rosewater>And part of my driveway. We all know what that means. It's time for another Drive to Work. OK, so today is all about milling. OK, so for those that might not know what milling is, milling is when you take the top some some number of cards off a library and put it into its owners library. Milling is slang. It comes from millstone, but we'll get to that. I'll explain where the where the slang came from and all that. OK, so</v>
+
+00:00:31.410 --> 00:00:32.120
+<v Mark Rosewater>um,</v>
+
+00:00:33.500 --> 00:01:03.100
+<v Mark Rosewater>milling was not in alpha. There was no card in alpha that made people put the top card of the library into the graveyard. But the the source behind it actually does go all the way back to alpha, which is Richard Garfield was, was making the game and what he realized was is there was a win condition in the game. You need to do 20 damage. But Richard realized that there was potential that something could happen, a board stall could happen or all the creatures get wiped out, or</v>
+
+00:01:03.240 --> 00:01:32.160
+<v Mark Rosewater>there could be a situation that could come up where nobody could do 20 damage to the other player. And the question was, OK, well, what do, what do I do about that? What happens when we wrath away all the creatures or whatever? For whatever reason, neither player can do 20 damage to the other player. And Rich is like, OK, I need an answer to that. Because if that happens, I don't, I don't want that to be. And the game never ends. And, you know, so he came up with the idea. Well, what if</v>
+
+00:01:32.880 --> 00:01:55.810
+<v Mark Rosewater>the deck when it got completed, meaning when So the the actual rule was when you draw card every turn, you have to draw card. If you're ever, if you ever have to draw a card and are unable to draw a card, you lose the game. And that was added in mostly as a backup, mostly as a you know, we want we we need to make sure the game ends. And so it was put in as a thing to</v>
+
+00:01:57.530 --> 00:02:08.700
+<v Mark Rosewater>just be kind of a safety valve that that's how it started. Just, well, if somehow things go horribly wrong, at least this thing will make the game end. That that's how that started.</v>
+
+00:02:09.730 --> 00:02:31.560
+<v Mark Rosewater>Like I said, nothing in alpha. Well OK, there were cards in alpha that made you draw cards and such. A recall was an A1 Blue Man to draw 3 cards. Brain guys. There was an Alpha X and the blue draw X cards and both of those I believe were targeted, meaning you could use them on your opponent as well as you could use them on yourself.</v>
+
+00:02:32.910 --> 00:02:36.930
+<v Mark Rosewater>And So what happened was in the early days</v>
+
+00:02:38.570 --> 00:03:08.490
+<v Mark Rosewater>when people were first building sort of controlled acts. So for example, the classic control deck, the first build would be the deck Brian Weissman. The the first deck that we got a name and got copied online. It was called the deck. Obviously deck names got a little more exciting after that, but it was a control deck. And one of the things about it is there weren't a lot of wind conditions in the deck. I think like the original deck had one Serra Angel in it. But</v>
+
+00:03:08.560 --> 00:03:39.040
+<v Mark Rosewater>one of the things that the early control decks found out was that if I stall out the game, if things go along, that one of the win conditions could be if you have a small enough number of cards that I can make you draw one more than the number of cards you have. So if you have two or less cards in your library and I cast ancestral recall on you or if you of you know X -, 1 or less than ICAST brain guys are on you. I can make you lose the game because I can make you draw. And if you can't draw</v>
+
+00:03:39.110 --> 00:03:44.380
+<v Mark Rosewater>hard, you'll lose. Now, one of the reasons that was very valuable was that car drawing.</v>
+
+00:03:45.620 --> 00:04:16.580
+<v Mark Rosewater>It's just a good tool in a control deck. A control deck wants to make sure that I'm outlasting my opponent. And so card advantage is a big deal. So drawing cards is a big deal. So the control that already was blue, usually blue, white, and it was going to need to draw cards. Those cards were going to be in the deck anyway. So the idea that these cards could double late game as a win condition became very valuable. And so in the earliest days, there wasn't really milling per se, but there was the equivalent</v>
+
+00:04:16.710 --> 00:04:33.180
+<v Mark Rosewater>which as I kind of force you to take cars off the top of your library to the point where you're going to lose the game, given they were draws spells. But once again, if you are low enough in cards, if when I make you draw some number of cards, you can't draw them all, you have lost the game.</v>
+
+00:04:34.470 --> 00:04:37.580
+<v Mark Rosewater>OK, so that was going on. That was the thing.</v>
+
+00:04:38.330 --> 00:04:38.770
+<v Mark Rosewater>Umm,</v>
+
+00:04:39.610 --> 00:04:48.000
+<v Mark Rosewater>and then we get to Antiquities. So Antiquities was the second expansion. So what had happened real quickly, for those who don't know your Magic history,</v>
+
+00:04:49.380 --> 00:05:14.380
+<v Mark Rosewater>Magic comes out in August of 1993. They print enough cards that they think will last six months and they sell out of it very quickly. So that's what they called alpha. So then they make another supply of cars where they think, well, again, be a six month supply now a much larger supply. But what what are they really think realistically will be a six month supply that's beta, that's that sold out in a week. So</v>
+
+00:05:15.030 --> 00:05:45.440
+<v Mark Rosewater>they realized very fast that the game, there was a lot of demand for the game. The alpha and beta just sold almost instantaneously. So what happens was they hadn't planned to make expansions right away. They had long-term plans. There were people working on stuff, but they quickly had a scramble. So Richard did the first expansion, which the Arabian Knights, he was inspired by a Sandman comic he had read. And so he based the first expansion on it was top down based on, you know, a real,</v>
+
+00:05:45.540 --> 00:05:49.330
+<v Mark Rosewater>I mean, in public domain, but are a real literary source.</v>
+
+00:05:50.770 --> 00:06:21.440
+<v Mark Rosewater>So then for the second set, they went to the East Coast plate afters. So that is scandalized. Jim Lin, Dave Petty, Chris Page. Also, I think for this particular one for 20 is Joel Mick, who was one of the bridge club group, the people that made Mirage envisions. I think Joe also helped on antiquity. So anyway, they had to quickly make something. And so the idea they had was what if it had a mechanical theme, you know, maybe night that had a flavor theme. What if had mechanical theme? So the mechanical theme was artifacts players that really seem to take into artifacts.</v>
+
+00:06:21.640 --> 00:06:48.320
+<v Mark Rosewater>You ever listened before I talked about how clockwork beast in the hive or like the thing that everybody needed to have. So artifacts out of the gate were quite popular and you know, in the power 9 Black Lotus and boxes and stuff. And there was a lot of of attention toward artifacts that never all disk there. There are a lot of exciting artifacts to people. So they decided to make a set with the artifact theme and the way it worked is every card in the set either was an artifact,</v>
+
+00:06:49.160 --> 00:07:03.630
+<v Mark Rosewater>mention artifacts in its rules text, or was a land that Tapper colas that you could use to play artifacts with that had usually other utility beyond just happened for college. That was it. Every single card was one of those three things in the in the set.</v>
+
+00:07:05.620 --> 00:07:16.020
+<v Mark Rosewater>And so one of the things they were looking for in the artifacts is just making artifacts that did new and different things. So one of the artifacts they made was called Millstone.</v>
+
+00:07:16.810 --> 00:07:18.740
+<v Mark Rosewater>In millstone cost 2</v>
+
+00:07:19.700 --> 00:07:26.440
+<v Mark Rosewater>you for 2 N 2 untap. Target player put the top 2 cards with their library into their graveyard.</v>
+
+00:07:27.090 --> 00:07:58.180
+<v Mark Rosewater>Now the interesting thing about this was while there were controlled acts that occasionally as a Plan B were decking people that that wasn't really a primary deck strategy. It was kind of a backup in a very near, you know, like in in in control. It was a backup when you got in trouble when you know you're one or two routes for victory somehow didn't happen or got destroyed or whatever. You know, if the deck had played it Sarah Angel, and then the Sarah Angel got destroyed. Like, OK, what's my backup</v>
+
+00:07:58.270 --> 00:08:09.640
+<v Mark Rosewater>if my my source of damage gets destroyed? But no one really had made no one had concentrated on the idea that I'm going to run you out of cards as the main thing the deck did.</v>
+
+00:08:10.990 --> 00:08:39.440
+<v Mark Rosewater>So a millstone right away found an audience. Like I said, I when I lived down in LA, we had a player tier was the thing with French, who was like known for being the millstone guy that loved playing this milestone that there was definitely a it became something that players started to do. The existence of the card said, OK, here's the thing you can do. And since Millstone was the first car that specifically did this, that said, OK, you're you're putting cars directly from library into graveyard</v>
+
+00:08:40.300 --> 00:09:10.630
+<v Mark Rosewater>was called milling because the card that did it was a millstone. Now be aware, by the way, the reason they went with Millstone, and this is me guessing a little bit, the flavor, at least on the car, according to the flavor text, was we've defined your hand and library. Your library is kind of your memory and your hand is kind of your conscious thought. And so the idea is if you were going after the library, you're kind of driving somebody insane. And the flavor text</v>
+
+00:09:10.710 --> 00:09:18.200
+<v Mark Rosewater>on the millstone said that, you know, the noise of the millstone drove people crazy. Now a millstone, for those who don't know, is</v>
+
+00:09:19.750 --> 00:09:49.790
+<v Mark Rosewater>it's basically a stone wheel, or at least the original one for stone wheels that you use to crush grain, like for wheat and barley and things like that, so that you could mill it, I guess so you could break it down so that you could start processing it to make dough and stuff out of. So anyway, a millstone is a device to do that and milling or to mill in in vernacular English is the process of breaking things down.</v>
+
+00:09:51.310 --> 00:10:02.520
+<v Mark Rosewater>Usually stone wheel, but I guess it doesn't have to be made of stone. The old ones made the original ones made of stone. So anyway, the effect called milling, and the interesting thing about it is</v>
+
+00:10:03.980 --> 00:10:15.790
+<v Mark Rosewater>originally it was just on this one artifact and that was the only card that really did it. But when people started building, sorry, started building mill decks, they tended to be blue.</v>
+
+00:10:17.170 --> 00:10:44.520
+<v Mark Rosewater>The idea essentially in a mill deck is what you did is it would usually have some sort of control aspect to it. I would counter threats and things and then sometimes it would also have some bounce, but things back in your hand. And the idea was I'm just going to stall with my wind condition is I'm filling up a library now. Remember when Magic first started deck constraints for 40 cards and then when the</v>
+
+00:10:45.310 --> 00:11:15.300
+<v Mark Rosewater>the DC I started off, it changed over to 60 cards. So one of the things that's also interesting, by the way, about millstone. Well, I guess I'm gonna hit myself. It it it varies differently in limited instruction. We'll get there. Actually, I'm jumping ahead. Yeah, back in history when it was made, limited wasn't a thing yet. So that wasn't my point will come out, but it's not relevant yet. So early on, Milan wasn't something that happened a lot. In fact, I think the second effect that mill things was in Homeland with a card called Reef Pirates.</v>
+
+00:11:15.640 --> 00:11:21.320
+<v Mark Rosewater>So it's 1 blue blue. So three man in total, two of which were blue. It's a 22. It was a ship</v>
+
+00:11:22.810 --> 00:11:48.110
+<v Mark Rosewater>common shipworm in back when we get summons and whenever it did damage to the opponent they mill too. Now it turns out it wasn't a particularly well designed card because I'm going to have to mill you more times than I'm going to have to damage you. So every time I'm damage you, I'm doing 2 damage and I'm telling you 2 cards. So usually I'm going to beat you on damage before I beat you on milling. Umm,</v>
+
+00:11:48.670 --> 00:12:02.710
+<v Mark Rosewater>so the car wasn't super efficient and because I had to get through with the creature and it had no evasion to it, it's like, well, I, yeah, maybe I hit you once or twice, but I'm not hitting you enough that I'm milling you enough to matter. And so</v>
+
+00:12:03.430 --> 00:12:09.200
+<v Mark Rosewater>not a particularly effective car. Other early cards that did milling were</v>
+
+00:12:10.640 --> 00:12:33.810
+<v Mark Rosewater>tended to be very small effects. So for example, in Ice Age we have ray of erasure so that if the incident that caused the single blue mana and then you mild one card and then you add it was a cantrip, I say Chad with the delayed cantrips. So you drew a car the beginning in the next turn. Eventually we just, we just can't draw card now, but they were worried about it then. So he used to be draws again in the next turn.</v>
+
+00:12:35.960 --> 00:12:44.550
+<v Mark Rosewater>So, but the idea there is like it's a little tiny mini effect. Uh, I'm not like milling one I like. It's just not the kind of card you're gonna win with. It's not enough</v>
+
+00:12:46.890 --> 00:12:55.320
+<v Mark Rosewater>envisions. You could see a little bit of messing around. So foreshadow was 1 blue. So two men, one of which is blue. It's an instant. You named a card</v>
+
+00:12:56.900 --> 00:13:11.210
+<v Mark Rosewater>and then you milled one card. And if you of anybody a target player, and then if you milled the named card, you got to draw card and then there's a delayed cantrip, you got a card off it. So it was kind of like rave erasure, but if you guessed correctly, you got an extra card out of it.</v>
+
+00:13:12.180 --> 00:13:42.070
+<v Mark Rosewater>But the interesting one was vision charm. So vision charm was interested for one blue mana. It allowed you to do one of three things. So the charms always that you you could phase out an artifact. All lands become the basic land type of your choice will end of turn or you could mail 4 cards. So this is the first card that's straight up is a spell that's a one shot mill spell. The reason they put it on a charm was I think the belief of the time was, well, why would you want to do that?</v>
+
+00:13:42.150 --> 00:13:43.070
+<v Mark Rosewater>I would like, you know,</v>
+
+00:13:44.380 --> 00:14:14.490
+<v Mark Rosewater>millstones repeatable and you know it's on an artifact, so it's a little harder to destroy. The idea is, you know, over time, maybe I can build them out. Plus you could afford in your deck. The problem with the spell is look, this spell is only going to mill so many in a vacuum. It's not. You know, the chance of milling somebody out is hard with A1 shot spound. Now later what you would see is it's funny because envisions it's you mill 5. Later on, in March 2010,</v>
+
+00:14:14.580 --> 00:14:27.460
+<v Mark Rosewater>we'd make Tome Scour, which is a sorcery blue mill 5, right? So like later on we realized some value of it. The other thing, by the way, that we eventually realized was that</v>
+
+00:14:29.410 --> 00:14:30.080
+<v Mark Rosewater>less</v>
+
+00:14:30.900 --> 00:14:49.230
+<v Mark Rosewater>players with a little less experience really like milling because they see it as being a destruction spell. So for example, if I mill 5 cars and one of them is a Shivan dragon, well I've gotten rid of the Shivan Dragon now. As you get more advanced, you realize that</v>
+
+00:14:49.940 --> 00:15:20.350
+<v Mark Rosewater>while you you kept them from drawing that Shivan Dragon, for all intents and purposes, it's a randomized deck. The ship dragon could been on the bottom. You're not really stopping this drawing cards. So while there might be a little bit of like I'm excited that the one the cards I milled, I'm glad you don't draw it. It's not quite as effective as it feels like. It feels a lot more potent than it actually is because you're kind of just in some level you're reshuffling their deck. You know, if you reshuffle their deck and the card that would have been on the top now is on the bottom,</v>
+
+00:15:20.430 --> 00:15:22.020
+<v Mark Rosewater>they're not going to draw it. But</v>
+
+00:15:22.660 --> 00:15:39.600
+<v Mark Rosewater>I don't think people would nearly as excited over, you know, shuffle target player stack that that feels much more meaningless. And the reality is, milling cards when you're not trying to mill them out is kind of similar to shuffling their library, just you happen to know what cards were going on the bottom, essentially</v>
+
+00:15:41.380 --> 00:15:42.990
+<v Mark Rosewater>anyway. Um,</v>
+
+00:15:44.710 --> 00:15:45.620
+<v Mark Rosewater>weather light</v>
+
+00:15:47.050 --> 00:16:16.310
+<v Mark Rosewater>does the milling but does self milling or Tyson Miller is A11 in a blue, so two men and 1 blue 22 illusion. It has phasing and every time it leaves play. So phasing is if it's out of play, gets exiled and exiled comes back and plays. It's there every other turn and whenever it leaves play, it mills you for three, but you can spend a blue manner so it doesn't mill. And the idea was at the time, A22 flying creature for two mana was just not something that you normally got.</v>
+
+00:16:18.130 --> 00:16:46.850
+<v Mark Rosewater>Actually, I'm I'm sure doesn't have flying. My name is like, you know, it's a bad card. And there's Talarian Serpent, which was a seven man of 7/7 and it's upkeeping mildew 7. So what you learn here is a creatures were way, way worse back during weatherlight. But you can see milling as a cost in saying so playing around there. So the interesting thing is when we get to Tempest. So the important thing of Tempest is enter the picture. I mean</v>
+
+00:16:47.090 --> 00:17:17.010
+<v Mark Rosewater>I I started working at Wizards of alliances but Tempest was the first step that I led the design for and in it I make the card alter of dementia. So altar of dementia says that you can sacrifice a creature and if you do so also dementia. What's the cost? Ultra dementia cost 2 sacred creature and then you mild equal to the power of the creature and and Alton mentioned self cost too. So the reason I made Altar of Dementia is I had friends that had millstone decks.</v>
+
+00:17:17.190 --> 00:17:25.360
+<v Mark Rosewater>I recognize the fun of millstone. And so I said, hey, I wanna make a new millstone. And so,</v>
+
+00:17:28.450 --> 00:17:39.480
+<v Mark Rosewater>but the millstone that I I had always seen had always been played in a control deck really, and it that it tended to not have any creatures. So I said, you know what, I want to give you a cool millstone,</v>
+
+00:17:40.790 --> 00:18:01.260
+<v Mark Rosewater>but I'm going to build in restriction that says, hey, you can't build the Miller deck like you have before to use this card. This card I'm milling based on creature power, right? So it just was a very different animal. It lets you mill somebody, but it had to be in a creature based deck and that was not how mill decks worked. And I was just very excited to do that.</v>
+
+00:18:02.010 --> 00:18:05.480
+<v Mark Rosewater>Umm. So then in</v>
+
+00:18:06.970 --> 00:18:07.950
+<v Mark Rosewater>here is the saga.</v>
+
+00:18:09.150 --> 00:18:09.840
+<v Mark Rosewater>Um,</v>
+
+00:18:10.810 --> 00:18:13.640
+<v Mark Rosewater>is that right? Earth, McKinney, Mass. Next, um,</v>
+
+00:18:14.880 --> 00:18:40.990
+<v Mark Rosewater>or the cycles next, sorry, in order the saga I made Whetstone. Whetstone is an artifact that cost 3 and for three: each player mills 2. And so the idea there is OK, well, what have something where you can do more repeatable milling, a little more expensive, but you can do repeatable milling, but it's milling you now maybe that's a positive, maybe that's a negative. Either I got to get ahead of them on cards or I have to somehow care about the fact that I'm mailing my own cards.</v>
+
+00:18:41.400 --> 00:19:11.030
+<v Mark Rosewater>Um, in Mercadian masks, I made worry bead, which was an artifact that caused 3 the beginning of each players turn. They mill too. So someone, they just milled somebody every turn. So the train you're seeing here is that I really liked. I thought milling was fun. And so I started putting every, every large set at least, or you know, about once a year I try to make sure there was a new variant to</v>
+
+00:19:11.510 --> 00:19:41.840
+<v Mark Rosewater>the millstone. OK. And then an Odyssey. So Odyssey was Tempest was the 1st that I LED, then I did Urza's Destiny, then I did on Unglued, and then I did Odyssey as my 4th set. I guess I decided that I wanted to make a milling spell and we had messed around with small incremental milling, but I wanted to make a milling spell. That was a spell that like said, because one of the problems with all the mills we had done was there wasn't any sense that really you were going to kill somebody out.</v>
+
+00:19:42.660 --> 00:20:02.710
+<v Mark Rosewater>And I wanted to spell that middle people and said, hey, this is serious. You want to make a milling deck. You could put spells in your deck that mill not just repeatable artifacts. So I made a card called traumatized. So traumatized cost 3 blue blue. So five man a total gives a sorcery and you milled half a library.</v>
+
+00:20:03.380 --> 00:20:13.240
+<v Mark Rosewater>Now the idea behind it was it couldn't really. It'd be hard to win just with that milling half is really good early on, and then gets repeatedly worse as the library gets smaller and smaller.</v>
+
+00:20:15.140 --> 00:20:21.320
+<v Mark Rosewater>But one of the things that I really wanted to introduce was the idea that, look, milling was a viable thing.</v>
+
+00:20:22.080 --> 00:20:33.910
+<v Mark Rosewater>Now, the interesting thing is I, as I started making more milling cards, there's an interesting thing we found from the audience. Milling was quite popular. People really liked milling. I'm not, I'm not, I'm not saying everybody</v>
+
+00:20:35.340 --> 00:20:39.440
+<v Mark Rosewater>saying that it was something that we we recognized was</v>
+
+00:20:40.870 --> 00:20:47.600
+<v Mark Rosewater>was exciting to subset of players. And so let me talk a little bit about why I really liked,</v>
+
+00:20:49.550 --> 00:20:56.470
+<v Mark Rosewater>I like milling and why I think milling appealed to other players. So I was a very Johnny Builder, right? I was</v>
+
+00:20:58.120 --> 00:21:05.990
+<v Mark Rosewater>I loved building a deck where I would play somebody and and and they would start the game going, what does he do and how is he going to win?</v>
+
+00:21:07.360 --> 00:21:25.440
+<v Mark Rosewater>And I loved coming up with weird ways to win. I I really loved not doing, you know, a lot of people were like, I'm going to get creatures and attack you or I'm going to, you know, very straightforward sort of things. I'm like, I'm going to be a little more circumstance. I'm going to try to do things that are a little different. And one of the things nearly days that I loved is just</v>
+
+00:21:26.140 --> 00:21:28.420
+<v Mark Rosewater>sort of making my own wind condition sense of</v>
+
+00:21:29.790 --> 00:21:52.810
+<v Mark Rosewater>like one of the classes start talking about was I said to myself, OK, here's what I want to have happen. I want to make a deck where the way I win the game is by casting the card tunnel. So tunnel for those to know is a red. I think it's sorcery. Destroy target wall might be innocent. Destroy target wall. OK, so how exactly do you win the game by casting your card that says destroy target wall?</v>
+
+00:21:53.480 --> 00:21:54.870
+<v Mark Rosewater>And the answer was</v>
+
+00:21:55.600 --> 00:22:25.930
+<v Mark Rosewater>I play a wall and I beef it up and I make it a very, very tough wall. And then I give it to my opponent and I put creature bond on it. And then when the creature dies, it does damage equal to the toughness of the creature. And then I tunnel it, I kill it, and then they they lose. Yeah, Yeah, that was a long. I mean, you get a sense of my deck building where I'm like, I'm going to win with tunnel. And I had a lot of different ways, a lot of fun. So one of the things I liked early on was I loved alternate wind conditions because</v>
+
+00:22:26.030 --> 00:22:27.730
+<v Mark Rosewater>it just played the sensibility where</v>
+
+00:22:28.830 --> 00:22:54.740
+<v Mark Rosewater>ohh, this a different way you can win. And I remember when I first saw Millstone, I don't think I really thought about million people out, even though it was the backup Plan B for some control decks. I didn't really think about. I saw millstone and once I saw Millstone, I'm like, Oh yeah, that's a that's a route to victory. And so I built a bunch of various decks. My biggest problem, the reason I made things like Alter Dimension and other things, is</v>
+
+00:22:55.400 --> 00:23:13.750
+<v Mark Rosewater>the millstone deck early on was really straightforward, just was a control deck with Milton. There wasn't a lot to do. There wasn't a lot of variance to it. And so one of the things you can tell I did is I've been introduced is trying to mix it up a little bit, try to definitely make it so there is more ways to do milling</v>
+
+00:23:14.890 --> 00:23:32.810
+<v Mark Rosewater>and that there's more ways to build a deck around it. Also, by the way, I equally was fascinated by poison, which showed up in Legends. That's another all wind condition that I really latched on to. So one of the things about me is I like the old wind conditions And so but what I found was is I started putting more</v>
+
+00:23:34.380 --> 00:23:40.830
+<v Mark Rosewater>milestones in the set. They were pretty popular that that there was an audience that really enjoyed that. And as I</v>
+
+00:23:42.050 --> 00:24:01.420
+<v Mark Rosewater>more push the milling agenda, there was just an audience that enjoyed that. And the other thing that happened now I can talk about this part is at some point starting around Mirage So real quickly, the history of Limited. When Richard first made the game of Magic, he had the idea of Limited in mind</v>
+
+00:24:02.710 --> 00:24:07.630
+<v Mark Rosewater>and it was something that he. I think that the alpha playtesters occasionally did limited,</v>
+
+00:24:09.130 --> 00:24:12.680
+<v Mark Rosewater>but when Magic first came out there was such a</v>
+
+00:24:14.300 --> 00:24:34.590
+<v Mark Rosewater>The problem magic had was there is such demand that Wizards for a while couldn't keep up with demand. So it wasn't until Fallen Empires that there were the the set came out and said didn't disappear overnight like up until falling up. I remember Falling Empires came out in the fall of 94.</v>
+
+00:24:35.930 --> 00:25:06.310
+<v Mark Rosewater>So I mean, we're talking over a year into Magic's life. You know, I remember, for example, going to the store when Arabian Nights came out, when Antiquities came out, when Legends came out, when the Dark came out. And the problem always had been that if you didn't buy cards right then, right there, they were going to be gone soon. I bought boxes of Legends because I knew that if I didn't, it would just disappear overnight. And so one of the things that</v>
+
+00:25:06.610 --> 00:25:34.970
+<v Mark Rosewater>what happened was while Richard had the idea of doing limited, limited made no sense when you couldn't get your hands on on cards. Now, eventually they they got printing figured out me meaning they were able to print out the demand because, you know, a lot of the problems were having never really done this before of understanding what's the audience, what's the appetite, how many cards they need to produce? How do they produce that many cards? It took them about a year to get the point where they were able to make as many cars as people wanted.</v>
+
+00:25:35.870 --> 00:25:36.420
+<v Mark Rosewater>Um,</v>
+
+00:25:37.590 --> 00:25:50.800
+<v Mark Rosewater>and then once that happened, they started to introduce limit. I think the first set that Wizards that all push limited with was Ice Age, which was the summer of 95.</v>
+
+00:25:52.700 --> 00:26:21.860
+<v Mark Rosewater>And uh, I know at nationals of 95 and worlds of 95, Wizards insisted on having a limited element of, you know, a sealed portion of the tournament. And at the time that was radical thoughts. Like people were the the players were very against it because the idea at the time was limited, was just pure luck, you know, absolute luck. And draft wasn't a thing yet.</v>
+
+00:26:22.390 --> 00:26:35.090
+<v Mark Rosewater>Although interestingly, they did draft during play, original play testing. They just hadn't, it took time to get there. So what happened was it wasn't really till Mirage that we were</v>
+
+00:26:35.810 --> 00:26:45.500
+<v Mark Rosewater>developing in in any like we were definitely thinking about limited as the thing when we were balancing sets. I mean, I say Ice Age</v>
+
+00:26:46.130 --> 00:27:01.630
+<v Mark Rosewater>for example, I did play limited with Ice Age. For those that have never had the experience, it is a painful experience. And the reason was does that wasn't really balanced for limited. There aren't enough creatures. The removal is a little wonky in places it it's just not.</v>
+
+00:27:02.520 --> 00:27:18.760
+<v Mark Rosewater>I mean it works fine to construct it, but it definitely has issues and limited and you know, one of the things would happen Ice Age limited is you sometimes play 3 or 4 colors just to get enough creatures that you had a chance to win. And it it, it, it, it didn't warp you weird things.</v>
+
+00:27:19.860 --> 00:27:32.010
+<v Mark Rosewater>So anyway, when we made Mirage, we were very conscious of being, you know, I've definitely thinking more in lines of of limited now. The reason I bring limited U is</v>
+
+00:27:33.990 --> 00:27:39.800
+<v Mark Rosewater>it's not to limited becomes a thing that the</v>
+
+00:27:41.680 --> 00:27:44.720
+<v Mark Rosewater>IT starts making a lot of sense to making milling spells.</v>
+
+00:27:46.300 --> 00:27:52.760
+<v Mark Rosewater>Mostly our milling early on. Most of it was Sorry puppy let me take a break.</v>
+
+00:27:56.390 --> 00:28:01.670
+<v Mark Rosewater>Most of the million early on was made for constructed and that required repeatable milling.</v>
+
+00:28:03.230 --> 00:28:33.180
+<v Mark Rosewater>But once limited came along. So here's the important thing about Limited. Limited, you don't have 60 cards, you have 40 cards. And limited tends to be just a little bit slower. In constructed, you're optimizing what you're doing. The game play just can go a little bit faster. So in in constructed, you know, you can win by turn 4, by 5, by 6, you know, sometimes earlier, but normally we like to make a truck. And so you don't normally win between before the 4th turn, but in limited</v>
+
+00:28:33.260 --> 00:28:52.070
+<v Mark Rosewater>it is almost unheard of to win by the fourth term. Limited takes a lot more turns. So the combination of the smaller deck size with the fact that it goes later started making milling and attractive thing because in limited it starts becoming something that has, you know, there's more</v>
+
+00:28:53.210 --> 00:28:55.220
+<v Mark Rosewater>it could make some more sense to use.</v>
+
+00:28:56.720 --> 00:29:06.480
+<v Mark Rosewater>And then as we started building from limited, we then started getting into drafting. So drafting happened the very first pro tour, which happened in</v>
+
+00:29:07.290 --> 00:29:37.540
+<v Mark Rosewater>well, the the the first pro tour was in February of 96. The second pro tour I think was in March of 96. The second Pro Tory in Los Angeles was the first pro tour that had limited in it. The first pro tour in New York was just instructed. The second one though was a limited pro tour back in the day. By the way, when the protest started, they alternated between a constructive pro tour and the limited pro tour. We introduced drafting. I think the first thing we did was Rochester. Rochester draft was we originally had two draft formats. We inserted the Pro Tour.</v>
+
+00:29:37.630 --> 00:30:02.170
+<v Mark Rosewater>One was Boosted reform, sure you're familiar with. The other was Rochester, where you would open up a pack, layout all 15 cards, and then take turns picking cards and that you would go One Direction, the person picked 8th would pick the ninth card and then go you'd go back. So you'd sort of go clockwise and counterclockwise and then you'd rotate now, now the next, the next person opens up the next pack. And so that way everybody got a chance at every position.</v>
+
+00:30:04.390 --> 00:30:11.020
+<v Mark Rosewater>So as we started doing draft, so Mirage,</v>
+
+00:30:13.870 --> 00:30:16.710
+<v Mark Rosewater>Mirage we were thinking about limited to certain extent</v>
+
+00:30:18.200 --> 00:30:32.740
+<v Mark Rosewater>and I, I think we were starting I guess with Mirage we were starting to think about draft. So yeah, that instructs. Sorry, drafting. So if we started drafting in March of oh right, Alliances was coming out around then. So</v>
+
+00:30:33.510 --> 00:30:35.020
+<v Mark Rosewater>I think that, umm,</v>
+
+00:30:37.010 --> 00:30:57.940
+<v Mark Rosewater>probably, I mean alliance, I guess barrage, barrage was question first thing we were thinking about draft though, because at the time we were doing that draft was happening. So yeah, OK, so marriage was the first thing we thought about limited and we were thinking about draft. One of the things that we started thinking about draft is it did start saying to us that milling could be a thing in</v>
+
+00:30:58.670 --> 00:31:28.990
+<v Mark Rosewater>not just in constructed, but in limited. Because if you made something, if you put something that's repeatable that did milling, you could in fact make it a strategy in draft. And once again, what I'm saying is because limited is slower and because limited is less cards, you know, if you gave somebody milling. So we started thinking about milling as being something that was not just a constructed thing and not just a casual sort of thing, but also a limited things actually for draft. So essentially what that meant</v>
+
+00:31:29.060 --> 00:31:37.620
+<v Mark Rosewater>was we had to find colors for it. So originally, like I said, the the earliest was on artifacts, but then as they started putting into color</v>
+
+00:31:38.930 --> 00:31:44.050
+<v Mark Rosewater>once again, the flavor we liked of milling is the idea of making you forget stuff.</v>
+
+00:31:45.020 --> 00:32:15.830
+<v Mark Rosewater>That the reason that you're losing stuff out of your library is you're losing memories. And So what we did was blue was doing sort of the mill and then with black we were doing what I called the body effects and lobotomy effects, that the first one, lobotomy was in Tempest where I go into your life effect lobotomy. The original lobotomy spell was blue and black. And I go into your library and I literally take cards out of it. And so for a while we were doing milling in blue.</v>
+
+00:32:15.900 --> 00:32:23.770
+<v Mark Rosewater>They were Blues making you forget by just generally forgetting and block was making you specifically forget things going inside and taking things out of your brain.</v>
+
+00:32:24.470 --> 00:32:25.050
+<v Mark Rosewater>Um,</v>
+
+00:32:25.860 --> 00:32:34.100
+<v Mark Rosewater>and eventually what we realized was that we needed a secondary milling code. So one of the problems in general is</v>
+
+00:32:35.820 --> 00:32:37.680
+<v Mark Rosewater>we need overlap between colors.</v>
+
+00:32:38.820 --> 00:33:09.180
+<v Mark Rosewater>Blue and black, although their ally colors is probably the color combination with the least overlap. So we were always looking for ways to overlap blue and black and blue and black tend to overlap in library. If you look at like Demir wanted, Demir's themes was the idea that blue and black are library focused. So already blue head milling effects and blackened lobotomy style effects. So he said OK, we started letting black just do milling as well. Black had done some self milling as cost and had done some</v>
+
+00:33:10.680 --> 00:33:41.420
+<v Mark Rosewater>through lobotomy style effects done loose milling type stuff and and obviously it already has card denial or goes into your hand makes you lose stuff. So we realized because of the functionality milling, we started adding it to black so that milling now is primary blue secondary black and then also shows up in artifacts. Umm, one of the things that we tend to do now is we are very conscious of often having building as a either a direct supportable draft type. Like</v>
+
+00:33:41.510 --> 00:34:11.780
+<v Mark Rosewater>if you ever look at Tamir, um, when we make Damir, we always make drafting like the thing we like to do for Guild sets is have a primary and secondary way to play and milling. Usually it's the secondary way. Playing Dimir, although interesting thing was in gate crash, we actually the mechanic for a while, what we call we called it grind. And the way it worked is it had a number and then you milled cards into you milled that many lands. And the idea behind grind</v>
+
+00:34:11.870 --> 00:34:42.140
+<v Mark Rosewater>was we liked the idea that it was milling, but had a little bit of an unknown to it, which made it just a little more suspenseful because if I say mill too well, you know, I know exactly what a million. If I say grind to OHH, is that 2 cards? Because it's 2 lands, then it'll be two cards, but it's probably more than two cards. It's unlikely that top 2 cards are exactly to land. But how how long before I get to 2 lands? You know, with and you could do math and figure out the averages and stuff. But anyway, we ended up not using grind as the mechanic</v>
+
+00:34:42.220 --> 00:35:01.270
+<v Mark Rosewater>because it didn't play well with the other mechanics around it. And so we we grind us into set. It's not keyworded, but there are some individual cars that grind if not keeper though. And then although in Guilds of Ravnica, when we came back with Amir,</v>
+
+00:35:02.520 --> 00:35:04.930
+<v Mark Rosewater>we did play around a little more like,</v>
+
+00:35:06.830 --> 00:35:17.120
+<v Mark Rosewater>although interestingly, the mechanic and guilds Ravnica was self milling, not milling the opponent. But you know, we, one of the things in general that we like is</v>
+
+00:35:19.230 --> 00:35:48.940
+<v Mark Rosewater>one of the things we tend to do is, uh, sometimes there'll be a mill theme, sometimes there'll be a graveyard theme where self milling is valuable to the graveyard theme. Like an introd, the, the zombies tended to build things out of creature parts. So it wanted a creature cards in the graveyard. So it had self milling. Normally we do self milling. Sometimes we'll just make it targeted. And that way if someone wants an opt into doing a mill strategy, they can. Another real common thing that will do</v>
+
+00:35:49.040 --> 00:36:20.170
+<v Mark Rosewater>when designing is we like making uncommon build arounds for draft and usually it blew uncommon. We tend to make a repeatable milling card. There's a couple different ways we do it. One is it's activated, but another fun way to do it is to play into whatever the themes of the set are. So like we're on Zendikar. Oh, it's landfall milling, like the crab, which was very popular or you know, whatever it is we're doing, we like to say, OK, here's the trigger condition that's playing to the themes that that's already doing.</v>
+
+00:36:20.270 --> 00:36:30.920
+<v Mark Rosewater>But hey, if you get this card early, now you have a strategy where milling could be a thing. And then we always put some milling cards in now A we found out because there's millions strategies in B</v>
+
+00:36:31.640 --> 00:37:01.910
+<v Mark Rosewater>players really like milling guard like even when they're like, even though you know you shouldn't be playing one tome scour in most decks, they're still players that really enjoy that and and play it. And one of the things about making cars is if you make cards that players enjoy, even if not optimal for winning, but they're enjoying it. Those are fine cards to make. One of the things that's good about the game of Magic is that as you get better, you learn and you grow. And so one of the ways that we like to do that is</v>
+
+00:37:02.010 --> 00:37:32.050
+<v Mark Rosewater>put cards in that we know people have fun playing, that they enjoy playing, that they learn overtime that there's better cards to play. And the middle is kind of nice because it both is the discriminator cards we call them and that, you know, you kind of don't want to play one tome scour most of the time, But a there's times you can combine things where you do want tome scour. So there's strategies where you do want that card. And it's also this card that you know, early on, like early players who don't know better at have fun with it. And like I said,</v>
+
+00:37:32.150 --> 00:38:02.600
+<v Mark Rosewater>they tend to treat it like destruction, like what did I get, what did I get? Ohh, I got these cards, you know, and that's fine, it's fine. They enjoy themselves knowing one of the things that's important is it is not crucial that everybody optimized their play. That the thing that we try to optimize, that they're enjoying themselves and that if they want to place the optical cards and have fun doing so, that's fine. You know, like I said, it just gives them opportunity later on as they get better to learn maybe that this card isn't as good as I think it is, or this card is better than I think it is. And we like having that. We like having a learning curve built into the game.</v>
+
+00:38:03.520 --> 00:38:11.660
+<v Mark Rosewater>And so affects like milling are nice in that regard. And that they, they, they definitely make people happy early on.</v>
+
+00:38:12.630 --> 00:38:42.460
+<v Mark Rosewater>OK, So, um, milling has now become a staple. I mean, I, I don't think we mix that anymore with 0 milling. Ohh. The other reason we like milling, by the way, is one of the problems we have in blue is we don't have a lot of scalable effects in blue. And what I mean by that is oftentimes we have mechanics or, or cycles and things where you want to pick something and then care about something. You know, look at the top grade, your library and you care about the converted mana cost.</v>
+
+00:38:43.020 --> 00:39:00.230
+<v Mark Rosewater>I'm somehow doing something a creature and I care about his power or, you know, I'm something in which or it's ex it's got excited. Like there's something in which I'm caring about some unknown variable that's gonna change. And that one of the problems is some colors like red does direct damage. Direct damage is very scalable.</v>
+
+00:39:01.850 --> 00:39:17.360
+<v Mark Rosewater>Blue does not have a lot of scalable effects. One of the few ones it has is milling. And so often, sometimes you also will see us use milling because we're trying to cycle things out and then milling allows us to do that in blue on a scalable fact. Let's say there's</v>
+
+00:39:19.310 --> 00:39:22.660
+<v Mark Rosewater>other places we might use milling. Is, um,</v>
+
+00:39:23.800 --> 00:39:29.090
+<v Mark Rosewater>that sometimes we use milling as a means to</v>
+
+00:39:29.800 --> 00:39:46.970
+<v Mark Rosewater>there was some randomness built into something you can mill and then care about what gets milled. That's a common way. So the so when I say milling is blue and black, blue and black have the ability to make target opponent or make another player put cars on top of library into the graveyard.</v>
+
+00:39:48.460 --> 00:40:01.150
+<v Mark Rosewater>Green and red do allow you to mill yourself like mulch. For example the very green card where I take the top 4 cards in my library, I look at them, all the lands go in my hand, all the rest go to the graveyard for example.</v>
+
+00:40:02.560 --> 00:40:08.480
+<v Mark Rosewater>And red will also do a factual like mill some number of cards and then you get a boost based on something that shows up,</v>
+
+00:40:10.040 --> 00:40:17.560
+<v Mark Rosewater>right? By the way, is the one card that we make that it's not that easy to get things into your graveyard? It's one of whites. I mean</v>
+
+00:40:18.410 --> 00:40:44.080
+<v Mark Rosewater>every card is major week. It's one of the minor weaknesses of white, but we make it not as easy for white to get stuff into the graveyard as just one of the things that white is a little trickier having time to do so we don't do a lot of self milling in white. We might do a little tiny bit. We don't we don't do much like green and red will is much going to do more. Oh, the other thing that blue does that is milling related is blue can</v>
+
+00:40:47.450 --> 00:41:17.860
+<v Mark Rosewater>blue will do this thing where it will look at some number of cards in the discard, some number of cards as a means to sort of filtering, I think is what we call it, where you're sort of optimizing, trying to get what you want to get. And as part of doing that, like looting is I draw card, discard a card that. So looting is another way to sort of self mill. And then filtering is another way to self mill where I dropped them cars, the next discard some number cards. So sometimes we also will combine</v>
+
+00:41:18.000 --> 00:41:28.110
+<v Mark Rosewater>that like like if, if, for example, we're trying to do a mill strategy, one of the nice things is not only will milling carts help you, but filtering carts will help you</v>
+
+00:41:30.340 --> 00:42:01.030
+<v Mark Rosewater>looting. A lot of times we make target so you can make the opponent lose themselves and card drawing. So one of the things that's interesting that if you're playing blue, there's a bunch of different things you might want to put on those decks that you won't always use on your phone. Like once again, you're not going to make them draw cards early in the game, but it's a tool that if you're trying to mail them out late in the game, can double as it means to help deck them. And so blue has a bunch of different tools that we use. And so that's there's a lot of synergies there. So when I say we put milling a lot of seats, there's a combination of different,</v>
+
+00:42:01.160 --> 00:42:08.030
+<v Mark Rosewater>some of it is mildly opponents even self mill. We make things targeted where we can. Usually if</v>
+
+00:42:09.320 --> 00:42:29.510
+<v Mark Rosewater>there's a mill strategy that is something that's a big enough thing to worry about, we will make stuff like hard drawing targeted and other stuff targeted so that you can use it. Car drawing by default is not targeted, but if we're, for example, making to me or something in which milling is a legit strategy in the environment, that's when we'll talk about doing targeted drawing stuff.</v>
+
+00:42:30.510 --> 00:43:01.160
+<v Mark Rosewater>Anyway, I'm now at work. I hope today give you a good insight of sort of a lot of the different things we think about in and doing milling. And like I said, milling started as kind of this one quirky, like quirky one of card, and then over time became something that really became an ongoing thing in a regular part of Magic. And so for those out there, ohh, the one last thing before I leave something that comes up all the time is why don't we name it? Why don't we call it something</v>
+
+00:43:01.490 --> 00:43:31.480
+<v Mark Rosewater>we have tried many times. Shadows over Industrial had a milling theme in it. We we went through a whole bunch of words there. I do believe. I think one day, one day we'll probably get there on a set. The care. I don't know. We keep trying and some of the people keep asking for it's, it's a matter of finding the right word and but anyway, that is it. That's why it hasn't been keyword yet. We haven't found quite the right mix yet. But what I if you asked me if I was a gambling man, I I bet one day we keyworded</v>
+
+00:43:31.550 --> 00:43:49.130
+<v Mark Rosewater>but I I don't know I don't know winter wear, but it is something that that comes up from time to time. Anyway, I'm now at work and away some preference. You guys got a little extra talk on milling today, but it's time for me to go. So instead of talking Magic, it's time for me to be making Magic. I'll see you guys next time. Bye bye.</v>

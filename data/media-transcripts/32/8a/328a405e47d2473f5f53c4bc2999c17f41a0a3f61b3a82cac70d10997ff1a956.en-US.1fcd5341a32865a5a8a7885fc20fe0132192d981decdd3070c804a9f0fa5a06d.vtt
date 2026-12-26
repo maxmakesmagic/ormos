@@ -1,0 +1,496 @@
+WEBVTT
+
+00:00:01.070 --> 00:00:17.980
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work at Home edition. So I'm using my time at home to interview people about past sets that we've worked on together. So today I have Ethan Fleischer and we're going to talk about Oath of the Gatewatch. Ethan.</v>
+
+00:00:19.130 --> 00:00:20.190
+<v Ethan Fleischer>Hi how you doing?</v>
+
+00:00:20.200 --> 00:00:23.970
+<v Mark Rosewater>Mark OK, so most of the game fried. Was this your second design?</v>
+
+00:00:24.500 --> 00:00:34.550
+<v Ethan Fleischer>Yeah, it was my second design. It was actually my third design lead. I LED Journey into Next and then Commander 2014. OK, and then oh of the Game Watch.</v>
+
+00:00:34.880 --> 00:00:40.350
+<v Mark Rosewater>OK so I LED this app before it which was Battle for Zendikar. So this was</v>
+
+00:00:41.760 --> 00:00:47.600
+<v Mark Rosewater>small set that went with the big set. The battle of presented car was the big set. This was the companion, Small sat.</v>
+
+00:00:48.450 --> 00:00:49.900
+<v Ethan Fleischer>Two set blocks at that.</v>
+
+00:00:49.910 --> 00:00:54.150
+<v Mark Rosewater>Time. Yes, this was during the time where all the blocks were large. Small.</v>
+
+00:00:54.920 --> 00:00:59.510
+<v Mark Rosewater>OK, so let's start from the beginning. So like you're assigned Oath of the Gatewatch, So what?</v>
+
+00:01:00.560 --> 00:01:05.480
+<v Mark Rosewater>In fact, this set changed a bit. So let's let's talk a little bit about what you originally assigned to do.</v>
+
+00:01:06.630 --> 00:01:07.990
+<v Ethan Fleischer>Right. So</v>
+
+00:01:08.950 --> 00:01:12.700
+<v Ethan Fleischer>at first it was very much focused on like</v>
+
+00:01:13.720 --> 00:01:14.290
+<v Ethan Fleischer>what</v>
+
+00:01:15.070 --> 00:01:41.800
+<v Ethan Fleischer>are these Eldrazi up to? Cause there were three alter Aussie brood lineages and Battle for Zendikar focused on Hulu Mogs brewed lineage which were hungry all the time. So you had those processors that were that were eating things and coasts. Alec were weird all the time and they were doing crazy radiation stuff and transforming things. And then Emrakul's lineage was all about like mutating biological form.</v>
+
+00:01:42.890 --> 00:01:52.170
+<v Ethan Fleischer>So I really focused early on in design on figuring out what made Kozal X Brood lineage different from Omagh Brood lineage.</v>
+
+00:01:53.430 --> 00:02:19.970
+<v Ethan Fleischer>And what we came up with was an idea that another game designer, John Labs, came up with during the Great Designer Search 2, which was colorless mana costs, you know, costs that could only be paid with a colorless man. They couldn't use couldn't use red mana. It's not generic, but and we had to come up with a whole new symbol for that. So this set changed Magic forever because now there's a colorless, Mana said. Well.</v>
+
+00:02:20.050 --> 00:02:23.060
+<v Mark Rosewater>OK, so real quickly I just explained the audience. They understand this.</v>
+
+00:02:23.820 --> 00:02:53.190
+<v Mark Rosewater>So when the game got created in in alpha, this is from the very beginning we use there's Amanda symbol we use that meant 2 completely different things. So there's what we call it generic mana symbol. You would see that in like, you know, a lot of artifacts like in alpha for example, or you know, most spells had some colored mana and some generic mana. So the generic mana symbol means you can spend anything you want. It can be colored, it could be colorists, it doesn't care. Just give me</v>
+
+00:02:53.270 --> 00:03:11.400
+<v Mark Rosewater>man of any kind. So so for example, Sol ring will be my example. Soul ring costs one right? And it's and it's mana cost. So you needed to spend 1 of anything. But also on the card if you tapped it, it showed you a little too. That looked a lot like a generic manner symbol.</v>
+
+00:03:11.450 --> 00:03:13.860
+<v Ethan Fleischer>I will point out that alpha did not do this.</v>
+
+00:03:13.910 --> 00:03:15.000
+<v Mark Rosewater>Ohh cause alpha.</v>
+
+00:03:15.080 --> 00:03:16.900
+<v Ethan Fleischer>The words colorless mana.</v>
+
+00:03:16.910 --> 00:03:18.150
+<v Mark Rosewater>OK, fair. Fair enough. Fair.</v>
+
+00:03:18.160 --> 00:03:21.750
+<v Ethan Fleischer>Enough. Yes, eventually. I think it was in Mirage block.</v>
+
+00:03:21.760 --> 00:03:22.540
+<v Mark Rosewater>Right, but.</v>
+
+00:03:23.280 --> 00:03:26.190
+<v Ethan Fleischer>Change to that so those numbers with the Gray circles.</v>
+
+00:03:26.200 --> 00:03:53.320
+<v Mark Rosewater>I'll find a fine point, but so there was a point at which it for much of Magic where we would use that symbol to show the generation of colorless mana. So like a soul ring would tap for two colorless mana. That wasn't colored mana. You couldn't pay colored costs. That was colorless mana. And we had used the same symbol to mean generic manner and colors mana. And then along comes Ethan Fleischer and he says, what if mana cost</v>
+
+00:03:53.390 --> 00:04:10.040
+<v Mark Rosewater>that colorless mana or but based on John Locke, obviously. And the problem was we couldn't have the same symbol because then if a if a man, a symbol said, you know, one in a circle and a blue, is that a colorist manner? Is that a generic manner? Who knows, you know?</v>
+
+00:04:11.630 --> 00:04:41.860
+<v Ethan Fleischer>So, yeah, so we we corrected the mistakes of the past and rationalized our symbols. Of course, it was a big, a big to do and caused a lot of repercussions in a lot of ways. I know that the Magic Online team had to spend a tremendous amount of time implementing it. They had to like rebuild the whole way, man it was implemented. And of course, because this was backward compatible, as you said, Soul Ring, that's a card that makes colorless mana.</v>
+
+00:04:41.980 --> 00:05:06.240
+<v Ethan Fleischer>So all of the cards that made colorless mana from Magic's past could work with these new Eldrazi with their colorless mana costs. And in a few cases, those interactions turned out to be too powerful, right? Like in Modern, especially the modern format was broken when through the Gatewatch came out and then we had to ban some cards to fix it. Other formats like Vintage and Legacy, like</v>
+
+00:05:07.310 --> 00:05:12.080
+<v Ethan Fleischer>the cards were strong, but they didn't they didn't cause any serious problems.</v>
+
+00:05:12.150 --> 00:05:33.390
+<v Mark Rosewater>I mean, one of the cool things real quickly, I just want to say that one of the cool things about this mechanic is it did this neat thing where it kind of made something kind of like a six color, but a completely backward compatible. And that, that was really neat in that it, it, it allowed us to do something that would be normally hard to do in a way that hey, there's all these cards, Magic, they already do it.</v>
+
+00:05:34.340 --> 00:05:53.640
+<v Ethan Fleischer>Right. The problem with just adding a six color to Magic is that there's there's no old cards that would work with that deck. But by sort of sneaking in a pseudo 6 color this way, we got to, you know, have have a bunch of support for the for the mechanic sort of built-in to Magic.</v>
+
+00:05:55.190 --> 00:05:58.420
+<v Mark Rosewater>OK. So college was pretty early, right?</v>
+
+00:05:59.310 --> 00:06:29.340
+<v Ethan Fleischer>Yeah, that was very early that I decided on that. And and there were a lot of execution things that we had to decide. Like we sort of had to come up with a whole special color pie for these colorless cards because they weren't they weren't generic cards, which normally a an artifact that has that cost generic mana just needs to be an inefficient card. But for these cards, you really did need a specific type of mana to cast these cards. So we ended up finding</v>
+
+00:06:29.410 --> 00:06:44.130
+<v Ethan Fleischer>that's a sort of strange effects that we didn't normally put on cars, but we're nevertheless, you know, useful just a little on the weird side, right? Sort of the the watchword for the Eldrazi in that block was like,</v>
+
+00:06:44.830 --> 00:06:52.620
+<v Ethan Fleischer>it's incomprehensible alien, right? So putting weird mechanics on them was a way to express that.</v>
+
+00:06:52.930 --> 00:06:54.530
+<v Mark Rosewater>Yeah, and we definitely</v>
+
+00:06:55.290 --> 00:07:10.520
+<v Mark Rosewater>like, and also the gate watch as well as in battle for them to college, we were, we were trying to be kind of weird, like it was the Eldrazi, there's a war with Eldrazi. They're unfathomable alien creatures from who knows where, you know? And we were definitely leaning into that.</v>
+
+00:07:11.920 --> 00:07:23.010
+<v Mark Rosewater>OK, So my question, here's my question for you, Ethan, is at some point you get approached by the brand team. Are there mechanics that were added before this point in the story happens?</v>
+
+00:07:24.940 --> 00:07:29.230
+<v Ethan Fleischer>Uh, maybe, but it's not important for the purposes of the.</v>
+
+00:07:29.240 --> 00:07:33.990
+<v Mark Rosewater>Story OK, OK, so you get you get approached by the brand team. What do they say to you?</v>
+
+00:07:34.830 --> 00:07:52.300
+<v Ethan Fleischer>They said that the story is really important, the overall magic story is really important. This was during the Gatewatch storyline and that a critical story beat happens in Oath of the Gatewatch, which at the time</v>
+
+00:07:53.500 --> 00:07:58.260
+<v Ethan Fleischer>just had a code name. I don't remember what it was now. Was it sweat?</v>
+
+00:07:59.700 --> 00:08:01.670
+<v Mark Rosewater>What was the code name? The code name was.</v>
+
+00:08:01.680 --> 00:08:02.090
+<v Ethan Fleischer>Yeah, it.</v>
+
+00:08:02.100 --> 00:08:07.740
+<v Mark Rosewater>Was a sweat, blood, blood, sweat and tears, tears and fears.</v>
+
+00:08:07.790 --> 00:08:24.840
+<v Ethan Fleischer>OK, yeah, so in In sweat, the superhero team, as we were calling it, is going to form the Planeswalker superhero team. And that of course was Gideon, Jays, Chandra, Anissa. So before Liliana joined,</v>
+
+00:08:26.230 --> 00:08:33.350
+<v Ethan Fleischer>so they were all going to to form the Justice League of Magic: The Gathering essentially. So</v>
+
+00:08:34.360 --> 00:08:45.990
+<v Ethan Fleischer>it was important to really emphasize that. And I wanted to, you know, I really love the sort of fusion of flavor and game play that Magic sets can</v>
+
+00:08:47.280 --> 00:09:17.100
+<v Ethan Fleischer>can achieve when everything's pulling in, you know, the mechanics and the creative or pulling in the in the same direction. And so I kind of jumped on this idea like this. This seems like it has a lot of potential. So there are a lot of mechanics and specific choices about how mechanics work that were inspired by this idea. One of them is the the actual oath cards, right? These are cards that help your planes</v>
+
+00:09:17.200 --> 00:09:26.550
+<v Ethan Fleischer>walkers. Each of the four planeswalkers that that joins the game watch in the storyline hasn't both card and they're all legendary enchantments.</v>
+
+00:09:26.560 --> 00:09:28.340
+<v Mark Rosewater>Let me read one. Let me rewind to.</v>
+
+00:09:28.350 --> 00:09:28.940
+<v Ethan Fleischer>Them.</v>
+
+00:09:30.150 --> 00:09:34.370
+<v Mark Rosewater>Let me read 1 to the audience. They get a sense of what what what example of an oath card is.</v>
+
+00:09:34.460 --> 00:09:35.440
+<v Ethan Fleischer>Yeah, read them an oath.</v>
+
+00:09:35.450 --> 00:09:52.470
+<v Mark Rosewater>Card OK, so Oath of Chandra costs one in a red. It's a legendary enchantment. When Oath of Chandra enters the battlefield, it deals 3 damage to target creature and opponent controls at the beginning of each end step. If a planeswalker enter the battlefield under control of this turn off, the Chandra deals 2 damage to each opponent.</v>
+
+00:09:53.470 --> 00:10:09.460
+<v Ethan Fleischer>Right. So each one is a legendary enchantment that has some generically useful enters the battlefield trigger, and then some other ability that helps your planeswalkers in some way, in a way that's appropriate to the color involved.</v>
+
+00:10:10.940 --> 00:10:25.060
+<v Ethan Fleischer>And this played into something that people were already doing, which was putting lots of planeswalkers together in a deck. That's a play style that's very appealing to some players. So I was like, alright, let's give people some tools for that. So that was one way.</v>
+
+00:10:26.840 --> 00:10:56.480
+<v Ethan Fleischer>Another way was playing into the 2 headed giant format. So this is a format that's primarily played in limited and basically each it's a four player game with two players on each team. So you have a teammate, your opponent has teammate and you have a shared life total and a shared turn. And so, and this is this is pretty fun and popular</v>
+
+00:10:56.860 --> 00:11:19.980
+<v Ethan Fleischer>format and limited, and it's a really good way for less experienced players to experience the game right. Like, ohh, I'm going to team up with my buddy who's really good at the game and I don't need to I don't need to know all the rules as well. It's a it's a good way for people to get into it. So I thought it would be great if we could emphasize 2 Headed giant at the pre release and support it with some mechanics.</v>
+
+00:11:20.910 --> 00:11:38.820
+<v Ethan Fleischer>And there were a couple of mechanics in particular I said support and that's because support is one of those mechanics. It is. This is a mechanic that allows you to put plus 1 + 1 counters on things and it encourages you to sort of spread those counters around because you can.</v>
+
+00:11:39.930 --> 00:11:40.680
+<v Ethan Fleischer>What does it do?</v>
+
+00:11:40.730 --> 00:11:47.300
+<v Mark Rosewater>Well, so support and here I can actually read actual support text for you. Sounds good.</v>
+
+00:11:47.920 --> 00:12:10.550
+<v Mark Rosewater>So OK, so there's a vortex says support N and it's a number. Put a, you know, n + 1 + 1 counters on each of up to two other target creatures. Put aside. Put a + 1 + 1 counter on each of up to two other target creatures for support 2 for example. I see. So you can only put one per creature, but you get to put it on up to that many creatures.</v>
+
+00:12:10.960 --> 00:12:17.810
+<v Ethan Fleischer>Right. So this you could put some on your partners creatures, you could put some on your sorry, teammates creatures,</v>
+
+00:12:17.900 --> 00:12:40.720
+<v Ethan Fleischer>partner is a whole different thing. Could put some on your teammates creatures. You could put some on your own creatures. And then actually, as I originally designed it, support was also going to be able to put loyalty counters on planeswalkers. But at the last minute we we got rid of that ability because it was just, there's just a little too much weirdness going on the set.</v>
+
+00:12:41.170 --> 00:12:48.610
+<v Mark Rosewater>And and when you say last minute, it was post slideshow like it was very above the latest we could pull something from the set.</v>
+
+00:12:49.510 --> 00:12:53.670
+<v Ethan Fleischer>Yeah, so we have a slideshow at basically</v>
+
+00:12:54.320 --> 00:13:24.320
+<v Ethan Fleischer>while the set is being typeset, it's partially typeset and we look at all the cards and if there's any last minute changes that need to be made, that's when they get made. So you know, we looked at the site and was like, wow, there's just a little too much going on here. So we got rid of the Planeswalker rider and I was a little disappointed, but seeing how support was used again in the Battle Bond set made me feel like we've made the right choice. Like,</v>
+
+00:13:24.390 --> 00:13:29.350
+<v Ethan Fleischer>so here's a here's a mechanic we can use again. Maybe we wouldn't have used it again if it had been a little weirder.</v>
+
+00:13:30.790 --> 00:13:31.400
+<v Mark Rosewater>OK, so.</v>
+
+00:13:31.450 --> 00:13:37.010
+<v Ethan Fleischer>The other the other mechanic that supported 2 headed giant play was the surge mechanic.</v>
+
+00:13:37.810 --> 00:13:50.230
+<v Mark Rosewater>OK, I'll read it. I'll read this one real quick. So it has surge cost, which is usually cheaper than the normal cost. You may cast the spell for its surge cost if you or a teammate has cast another spell this turn.</v>
+
+00:13:52.380 --> 00:13:57.770
+<v Ethan Fleischer>This encourages sort of storm style gameplay in,</v>
+
+00:13:59.870 --> 00:14:29.730
+<v Ethan Fleischer>I guess in in regular 1, you know, two player magic or in a 2 headed giant game, right, because casting more spells makes this one cheaper. Storm is a little different and that casting more spells makes more copies of the storm card. But this sort of style of deck that you build is is pretty similar with lots of spells that don't cost very much mana. So this was, I thought, a really fun mechanic and and I got to put the word</v>
+
+00:14:29.820 --> 00:14:33.970
+<v Ethan Fleischer>teammate on the card, which was like very loudly says</v>
+
+00:14:34.660 --> 00:14:46.400
+<v Ethan Fleischer>hey, 2 headed giant. This is a format you can play and it's a lot of fun. I believe only one card had had the word teammate on it before this and it was from future sight. Was like imperial mask or?</v>
+
+00:14:46.410 --> 00:14:49.610
+<v Mark Rosewater>Something one black border card. Thank you very much.</v>
+
+00:14:50.090 --> 00:14:52.080
+<v Ethan Fleischer>Excuse me, You're right. There was a cycle.</v>
+
+00:14:52.760 --> 00:14:55.990
+<v Mark Rosewater>Cycle of cards that reference teammates specifically on them, but.</v>
+
+00:14:56.400 --> 00:15:02.270
+<v Ethan Fleischer>I did forget about that. I have a little blind spot when it comes to silver bordered cards I guess.</v>
+
+00:15:03.020 --> 00:15:04.580
+<v Mark Rosewater>What's the opposite of blind spot I have?</v>
+
+00:15:04.650 --> 00:15:05.020
+<v Mark Rosewater>Yep.</v>
+
+00:15:08.170 --> 00:15:21.980
+<v Mark Rosewater>So the so anyway, I by the way, I do like search. I think search should come back. I like search, but OK, so there was there was another mechanic that also implied teamwork, right, The cohort mechanic, so.</v>
+
+00:15:22.150 --> 00:15:25.800
+<v Ethan Fleischer>Instead of players teaming up with cohort right your creatures that were.</v>
+
+00:15:25.810 --> 00:15:36.840
+<v Mark Rosewater>Teaming up. So the way cohort works is it only went on allies and it said tap and tap an untapped allies. You have tap this creature and another ally and then it and discarded.</v>
+
+00:15:37.380 --> 00:15:44.730
+<v Mark Rosewater>Oh no, sorry. And then you generate a fact you didn't have discount card that just the one I was reading. So you you would tap this another creature to generate an effect.</v>
+
+00:15:45.790 --> 00:15:57.780
+<v Ethan Fleischer>Right. Yeah, This one was not terribly popular. I think it was, no. It was pretty hard to get. It's pretty hard to get 2 preachers on the battlefield,</v>
+
+00:15:58.990 --> 00:16:00.130
+<v Ethan Fleischer>22 allies.</v>
+
+00:16:00.140 --> 00:16:01.510
+<v Mark Rosewater>Yeah, 2 allies on the battlefield.</v>
+
+00:16:01.550 --> 00:16:19.430
+<v Ethan Fleischer>And get to your next turn with without one of them getting destroyed. So it's a it's an uphill battle for a mechanic like that to work and constructed. It was, it was OK in limited, but I don't think it really, I don't think it really excited very many people.</v>
+
+00:16:21.410 --> 00:16:38.180
+<v Mark Rosewater>One of the things I always look at it, I'll do reviews of stuff, I'll talk about how the mechanics did and I always talk about whether they're which of the four quadrants they were in as far as you know were there in the top 25%, the next 25 and I believe cohorts in the bottom 25. One of the mechanics people like you cannot do that again, that be OK with us.</v>
+
+00:16:38.650 --> 00:16:45.000
+<v Ethan Fleischer>Yeah, Yep, it was a thing. But yeah.</v>
+
+00:16:45.900 --> 00:16:46.350
+<v Mark Rosewater>Yeah, I.</v>
+
+00:16:46.360 --> 00:16:47.850
+<v Ethan Fleischer>Thought the greatest mechanic.</v>
+
+00:16:48.200 --> 00:16:49.190
+<v Mark Rosewater>Well, we try things.</v>
+
+00:16:50.140 --> 00:17:05.540
+<v Ethan Fleischer>It's true, it's true. And we wanted, I wanted like the goal there was just like, what's something else we could do with our allies? Because we had had the rally mechanic and battle for Zendikar and I thought it might be fun to try something that encouraged a different style of gameplay with your allies.</v>
+
+00:17:06.360 --> 00:17:28.820
+<v Mark Rosewater>Yeah, by the way, I think it's important we always try things. Like sometimes when things don't work out, like I shouldn't have done that. Like, well, I think part of magic is exploring and trying things. And there are plenty of things that we thought maybe it wouldn't work out. There were huge successes. So you never really know you you do want to experiment and try things. And I, I never begrudge us trying things because a lot of cool things came about because yeah, let's try this and ends up being popular.</v>
+
+00:17:29.700 --> 00:17:38.160
+<v Ethan Fleischer>Yeah. And I, I certainly don't mind putting, you know, a mechanic in a set that's only particularly the useful in limited. I think that's fine.</v>
+
+00:17:39.650 --> 00:17:49.880
+<v Mark Rosewater>So I think those are the three new mechanics, um, both Devoid and Landfall, which were from about for Thenar were in Oath of the Gatewatch.</v>
+
+00:17:50.190 --> 00:18:09.420
+<v Ethan Fleischer>Right. There were a lot of devoid cards. There were only actually 2 landfall cards, just sort of the the bare minimum to carry the the mechanic up forward. I just didn't find that there was a lot of design space left for landfall cards that hadn't already been used in Battle for Zendikar, so I just</v>
+
+00:18:09.660 --> 00:18:12.470
+<v Ethan Fleischer>just made a couple of cards that did something different.</v>
+
+00:18:13.130 --> 00:18:19.780
+<v Mark Rosewater>Yeah, and Devoid. For those who remember Devoid, Devoid is just their colorless cards with a colored mana cost.</v>
+
+00:18:21.020 --> 00:18:35.370
+<v Mark Rosewater>Use them to represent the the Eldrazi because they'll Drazi have a very weird feel to them. So we represented the Eldrazi with either true colors cards or Devoid cards, which allowed us to then care about callousness.</v>
+
+00:18:36.710 --> 00:18:52.210
+<v Mark Rosewater>Devoid. Also, devoid was never really supposed to be a keyword. It was just supposed to be a reminder that this would tell you that. But we had a keyword for like rules, reasons. And then the audience, like it doesn't do anything. Why is this a keyword? So I think it should have been.</v>
+
+00:18:52.220 --> 00:19:05.640
+<v Ethan Fleischer>A Super. I think your original idea was like, oh, it'll have a little color indicator blip, yeah, on the type line. But then the graphic designers had to figure out what a colorless color indicator should look like, and</v>
+
+00:19:06.710 --> 00:19:09.210
+<v Ethan Fleischer>afraid that that's a hard.</v>
+
+00:19:09.250 --> 00:19:32.140
+<v Mark Rosewater>Challenge in in retrospect, I wish we had made it a super type because a super type would have done the work we needed. But people don't. Super types don't always have rules baggage where mechanics traditionally always have rules baggage. So I I think it would have accomplished our task in a way that wouldn't have sort of set people off like Devoid did. It's my belief.</v>
+
+00:19:32.150 --> 00:19:35.160
+<v Ethan Fleischer>Yeah, I I think that would have been a better solution there. I agree.</v>
+
+00:19:36.570 --> 00:19:40.040
+<v Mark Rosewater>So OK, so let's talk a little bit about telling the story because</v>
+
+00:19:40.770 --> 00:20:11.000
+<v Mark Rosewater>what had happened was Magic kind of goes in and out of how much the story is in the cards, right? You know, early Magic, not much story was in the cards. And then Michael and I pitched the Weatherlight saga in here's all over the cards. And then we pulled back and like we sort of go in and out of how much stories in the cards. And this was us sort of crushed like it was crushing a little bit. Like we were like, OK, we're starting a new story. Let's get it in the cards a little more. So what? What was that like trying to get sort of?</v>
+
+00:20:11.100 --> 00:20:12.810
+<v Mark Rosewater>Telling this story in the cards.</v>
+
+00:20:13.990 --> 00:20:44.440
+<v Ethan Fleischer>Ohh, It was a very satisfying exercise. And like this story continued all the way to to War of the Spark, which was sort of the ultimate expression of that concept where like, yeah, this this is a set that's all about an important plot point and is almost nothing about a setting right to the gate Watch, you know, was kind of a compromise was like, here's this setting. It's it's Zendikar. There's Eldrazi here,</v>
+
+00:20:44.720 --> 00:20:51.890
+<v Ethan Fleischer>but also these, these story events are here and we want to emphasize that with mechanics. But no, I, I like</v>
+
+00:20:53.310 --> 00:21:23.280
+<v Ethan Fleischer>taking different approaches to, to making different sets. And so, you know, making a set that's very culturally inspired, like Kaldheim is great for one reason. Making a set that is very mechanically inspired, like Tarkir is another approach. And then making us that that is, you know, inspired by, by its story genres like Innistrad is another satisfying approach. And so</v>
+
+00:21:23.370 --> 00:21:34.360
+<v Ethan Fleischer>to me, making a set that is very inspired by a story, our own magic story, is just a 1/4 equally valid approach. And</v>
+
+00:21:36.070 --> 00:21:51.250
+<v Ethan Fleischer>taking different, you know, using different sources of inspiration for design just ensures that our sets are, are fresh and different from each other. And so I really, I really enjoy being able to approach sets from different directions that way.</v>
+
+00:21:52.670 --> 00:22:02.140
+<v Mark Rosewater>I realized something we didn't talk about. We we we got near this, but we didn't talk specifically about it. So also the gate wash, but beside introducing a new symbol,</v>
+
+00:22:02.850 --> 00:22:08.120
+<v Mark Rosewater>also introduced a new type of basic land,</v>
+
+00:22:08.780 --> 00:22:12.170
+<v Mark Rosewater>right? So do I talk a little bit about the making of waste?</v>
+
+00:22:12.680 --> 00:22:38.370
+<v Ethan Fleischer>Right. OK, so waste originally for from my standpoint, wastes were related to the set invasion actually was kind of there was this mechanic and invasion that was called domain and domain when on cards that had scaling effects based on the number of basic land types among</v>
+
+00:22:38.720 --> 00:22:39.500
+<v Ethan Fleischer>Lance you control.</v>
+
+00:22:40.330 --> 00:22:47.200
+<v Ethan Fleischer>So that could go anywhere from zero to five, adorably. But the original designer for the sort of</v>
+
+00:22:49.550 --> 00:23:01.840
+<v Ethan Fleischer>first draft version of Invasion named Barry Reich, I believe, Yeah, designed a card called Barry's Land, which was 1/6 basic land that tapped for colorless mana. Is that correct?</v>
+
+00:23:02.010 --> 00:23:20.840
+<v Mark Rosewater>Yeah, that's correct. I mean, you're close to correct. Barry made when Richard was first like thinking we need expansions. He had hit all his the people he was working with make an expansion so that they would be expansions later on. And there are three different teams, one team made Ice Age,</v>
+
+00:23:20.920 --> 00:23:50.870
+<v Mark Rosewater>one team made mirage and Barry the team, but Barry was his own team made a thing called spectral chaos was the code name. And then when we went to make invasion, Bill decided to look through spectral chaos because it had a multi colored theme to see if we could pull anything out of it to use in the set. So we there was stuff that like we were trying to see, like invasion was to set to set. Is there anything good here that we can use? And our favorite thing was domain, which we called berries, mechanic in design</v>
+
+00:23:51.010 --> 00:23:56.440
+<v Mark Rosewater>and that one of the things was Barry's land, right, which was A6 basic land type.</v>
+
+00:23:57.570 --> 00:24:01.260
+<v Mark Rosewater>But interestingly, waste is not Barry's land.</v>
+
+00:24:01.630 --> 00:24:23.310
+<v Ethan Fleischer>No it is not. So the the next part of the story is where I come in, which was when I was working on Commander 2014 before I decided to make 5 mono color decks. There I was exploring lots of different options, and one of the options that I was considering was a colorless deck.</v>
+
+00:24:24.020 --> 00:24:52.830
+<v Ethan Fleischer>The problem with making a colorless preconstructed Commander deck is that because Commander is a Singleton format, you would have to have only one of each land, and you would start to get into some really weird lands that had a lot of text that didn't really mean anything from a gameplay standpoint. So I asked the rules manager at the time, Matt Tabak. Oh, what about Barry's land? Can we make that? He said</v>
+
+00:24:54.340 --> 00:25:06.510
+<v Ethan Fleischer>it's it's hard to make Barry's land, uh, with a with a new basic land type because it causes a bunch of cards to behave in unexpected ways.</v>
+
+00:25:07.880 --> 00:25:15.650
+<v Ethan Fleischer>But it's very easy to make a basic land that taps for coalesced mana and has no basic land type. So</v>
+
+00:25:17.390 --> 00:25:48.220
+<v Ethan Fleischer>when I was when I was working on Oath of the Gatewatch, I remember this, I was like, OK, this is a great opportunity to make this new basic land that taps for colorless mana and has no, no basic land type. I think I even named it, I named it Wastes and we put it in the set. And then the last part of the saga is Jeremy Jarvis, who was the art director at the time, really wanted the lands to look the same</v>
+
+00:25:48.500 --> 00:25:53.340
+<v Ethan Fleischer>as the rest of the basic lands where it didn't have any rules text,</v>
+
+00:25:54.680 --> 00:26:06.490
+<v Ethan Fleischer>just had this, the big symbol, the mana symbol of the color that generates, or in this case, the colorless manner that it generates. And I was like, oh, that won't work. The the whole way that that</v>
+
+00:26:07.130 --> 00:26:18.300
+<v Ethan Fleischer>regular basic lands work is that the basic land type defines what kind of man it produces. These ones have to have rules text, and eventually the editors decided that we could just print those</v>
+
+00:26:19.680 --> 00:26:44.550
+<v Ethan Fleischer>wastes that looked at the way Jeremy Jarvis wanted them to and basically issued day 0 errata that put the the rules text back in the Oracle text for the cards. So officially they all have the rules tax tap, ADC, but as printed they look the same as as normal basic lands do.</v>
+
+00:26:45.320 --> 00:26:52.310
+<v Mark Rosewater>That's pretty cool. Ohh, so interesting little story here that, uh, just to tell that since we're telling stories, people might not know</v>
+
+00:26:53.620 --> 00:27:23.650
+<v Mark Rosewater>when you guys made the colors Mannosyl, there was a big conversation about whether cards in battle for Zendikar that had it should have the symbol and I think it was Aaron. I was fighting very hard for that to be true. And I believe Aaron in the end said, we want it to be a cool new thing for the new sad. So let's, we don't want to show it off till the new set. And I remember arguing with him. I'm like, well, what if we just use it? And</v>
+
+00:27:23.720 --> 00:27:28.910
+<v Mark Rosewater>like people go, ohh, look at this, and then the next time we make use of it, would that be cool? But he said no, so I lost that fight.</v>
+
+00:27:29.600 --> 00:27:43.630
+<v Ethan Fleischer>Yeah, no, I mean, I I definitely can see arguments both ways. Certainly it was very exciting when people saw Cozy like for the first time or like, what the hell is this? Oh my God, this is crazy.</v>
+
+00:27:45.000 --> 00:27:52.760
+<v Ethan Fleischer>So yeah, surely the excitement was there. It it did make playing with the two sets together and limited a little confusing though. A little,</v>
+
+00:27:55.000 --> 00:28:02.930
+<v Ethan Fleischer>but yeah, I have to say that like, of all the cards in Oath, the Gatewatch Wastes is my favorite one. I'm just like, look what we did.</v>
+
+00:28:05.220 --> 00:28:12.650
+<v Mark Rosewater>It is a thing of simplicity. When you look at the actual printed guard, it's like there's no words on it, but it does things.</v>
+
+00:28:12.980 --> 00:28:13.620
+<v Ethan Fleischer>Yeah.</v>
+
+00:28:14.000 --> 00:28:27.910
+<v Mark Rosewater>So, so I can see my desk from here so we don't have too much time left before I get to work. Any any any last thoughts on an Oath of the Gatewatch? Any final things you wanted to mention that you haven't had a chance to?</v>
+
+00:28:29.670 --> 00:28:44.970
+<v Ethan Fleischer>I mean, it's definitely a crazy set and if I, I don't know if I would have done it the same way if I knew then what I know now, but it was pretty exciting to work on. It certainly made a lot of waves.</v>
+
+00:28:45.770 --> 00:28:54.860
+<v Mark Rosewater>Yeah, no, it was, uh, it was, it was a it definitely got people's attention. And it's funny how right, like just a new symbol makes people sit up and go what?</v>
+
+00:28:57.360 --> 00:29:10.690
+<v Ethan Fleischer>Yeah, I think in in retrospect, I wish I had fought a little harder to get those colorless mana symbols, that whole mechanic into the whole block on Battle for Zendikar and with the Gate Watch. I think that that would have been.</v>
+
+00:29:11.480 --> 00:29:14.450
+<v Ethan Fleischer>I think that's a cool enough mechanic to support a whole block, actually.</v>
+
+00:29:14.500 --> 00:29:33.720
+<v Mark Rosewater>Yeah, I agree. I agree. I, I we had talked about after the fact, like if we had to do it all over again, that we would introduce it like up front, but like as part of part of everything. But it the the timing of the way things worked out, that battle for settlers way, way, way too far along to be able to sort of put that in. It was just wasn't possible.</v>
+
+00:29:34.380 --> 00:29:34.730
+<v Ethan Fleischer>Yeah.</v>
+
+00:29:35.750 --> 00:29:42.260
+<v Mark Rosewater>But I agree, I agree with you. I In retrospect it would have been great if the whole block, you know, that was just the Eldrazi thing and the whole block edit.</v>
+
+00:29:43.220 --> 00:29:43.480
+<v Ethan Fleischer>Yep.</v>
+
+00:29:44.840 --> 00:29:52.310
+<v Mark Rosewater>And now on my blog I get people ask me all the time for when are waste coming back. We see more waste. Can we get more waste please? Where a snow waste?</v>
+
+00:29:52.320 --> 00:29:57.890
+<v Ethan Fleischer>Where the symbol kind of generic so that it's not it's not creatively tied to the Eldrazi.</v>
+
+00:29:57.900 --> 00:29:58.930
+<v Mark Rosewater>So yeah.</v>
+
+00:29:58.940 --> 00:30:07.990
+<v Ethan Fleischer>Bring it back whenever we decide it's the right time. When we come up with a cool reason to do it, we will do it again.</v>
+
+00:30:08.000 --> 00:30:14.620
+<v Mark Rosewater>Yeah, I mean, it's it's in our back pocket. The one thing I make sure the audience understands is there's a lot of infrastructure</v>
+
+00:30:14.720 --> 00:30:35.820
+<v Mark Rosewater>needed to make colors costs a thing that it, you can't just throw one in the set and have it work out that it really requires some dedication. So it's not that we can't do it again. I'm I'm sure we will do it again, but it it is not something you can just throw an asset. It the set really has to have certain qualities that allow it to happen.</v>
+
+00:30:36.520 --> 00:30:40.630
+<v Ethan Fleischer>Right, it's a mechanic. I like to say a mechanic like that requires structural support.</v>
+
+00:30:40.700 --> 00:30:57.790
+<v Mark Rosewater>Yes, yes it does. So anyway, Ethan, it was fine. It's fun talking with you about Oath of the Gatewatch. But I see my desk, so we all know that means this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. Thanks for being with us, Ethan.</v>
+
+00:30:58.220 --> 00:30:59.080
+<v Ethan Fleischer>Thanks for having me.</v>
+
+00:30:59.860 --> 00:31:03.720
+<v Mark Rosewater>And for all of you, I will see you all next time. Bye bye.</v>

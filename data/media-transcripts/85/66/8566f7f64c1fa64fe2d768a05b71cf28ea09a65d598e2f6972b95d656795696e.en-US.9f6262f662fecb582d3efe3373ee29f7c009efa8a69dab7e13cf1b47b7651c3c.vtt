@@ -1,0 +1,655 @@
+WEBVTT
+
+00:00:00.990 --> 00:00:06.940
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition,</v>
+
+00:00:07.960 --> 00:00:20.220
+<v Mark Rosewater>so continue on in my series of interviewing people to talk about sets we made together. Today I have Matt Tabak and we're going to talk about Unsanctioned. Welcome, Matt.</v>
+
+00:00:21.090 --> 00:00:47.990
+<v Matt Tabak>Thank you Mark. So I too brought my own special guest. I have allergies along with me today so apologies for that as my voice is a little scratchy this morning. So as I understand things you go through and introduction that you introduce me, I start talking and then 30 minutes from now I have to stop talking. And I admit that's going to be a challenge because I talk a lot, but I'm pretty confident I can do it now. You want to talk about. OK, sorry. Hi, Mark, glad to be.</v>
+
+00:00:48.000 --> 00:00:49.720
+<v Mark Rosewater>Here. OK, so</v>
+
+00:00:51.320 --> 00:00:57.110
+<v Mark Rosewater>I have told the story of Unsanctioned. So we're gonna start from Utah on the story. So what is your earliest memory of Unsanctioned?</v>
+
+00:00:58.170 --> 00:01:23.640
+<v Matt Tabak>Ohh, I remember there being conversations of we wanted to put some new silver bordered content into the universe, especially for our fans that enjoy commander with silver bordered cards. So I kind of remember this is just sort of like something you were talking about and like hallway conversations back when we existed in hallways.</v>
+
+00:01:25.370 --> 00:01:26.260
+<v Matt Tabak>And then</v>
+
+00:01:27.000 --> 00:01:33.650
+<v Matt Tabak>I did not get the opportunity to be the editor for Unstable. But I'm a great lover of silver bordered sets</v>
+
+00:01:35.210 --> 00:01:59.990
+<v Matt Tabak>as opposed to my back when I was the rules manager, my public persona was anti silver bordered sets because I was the rules, the black border rules manager and I hated, you know, fun. So, but secretly, privately, I'm a huge fan of them and I love working on them. So I got I was not the editor for Unstable, but I jumped at the chance to be the editor for Unsanctioned knowing that there going to be new cards.</v>
+
+00:02:00.100 --> 00:02:05.210
+<v Mark Rosewater>OK, so real quick, just to fill the audience in, this project was originally called Parachute</v>
+
+00:02:05.490 --> 00:02:26.170
+<v Mark Rosewater>Parachute. And the reason it was called Parachute was Gavin Verhey was assigned the task of making a project that was not tied to anything, could come out anytime, and that it would just sit there and when we needed something in an emergency, we could pull the ripcord on the parachute and we could print this that.</v>
+
+00:02:26.620 --> 00:02:31.990
+<v Matt Tabak>If you imagine the year's schedule as an airplane, we could jump out of the airplane whenever we felt like it to.</v>
+
+00:02:32.000 --> 00:02:35.990
+<v Mark Rosewater>Fill a gap. And so he came up with the idea of doing</v>
+
+00:02:36.070 --> 00:02:38.400
+<v Mark Rosewater>silver bordered box set.</v>
+
+00:02:39.810 --> 00:03:10.160
+<v Mark Rosewater>He came and talked to me. I was all bored because I always like to make more silver border cards. And it was kind of this, but we had a couple of different products where we had matched half decks together. It's something we had done well. We had a couple different projects we tried to do it on. But anyway, the idea was for this thing is, imagine we had five half decks, one of each color, and then you could smash them together and you and your friends could play. And the idea was it would be a lot of old on Unseats, uncared ads, but that we would make some new stuff.</v>
+
+00:03:10.230 --> 00:03:12.910
+<v Mark Rosewater>But it's, you know, to help sell the thing, we'd have some new things in it.</v>
+
+00:03:14.910 --> 00:03:34.660
+<v Matt Tabak>Yeah, this was the the idea, Like you said, two half decks. So it's 530 card decks and you and a friend or an enemy or a relative or whomever you chose would grab two of them, smash them together and play each other. That was sort of the recommended way to play.</v>
+
+00:03:36.180 --> 00:03:44.210
+<v Matt Tabak>But you could really, you could do whatever you wanted. You could, you know, grab 2 decks and split up the third one. You could go one on 4. You could play them as individual DX.</v>
+
+00:03:45.030 --> 00:04:02.710
+<v Mark Rosewater>So, so in some ways there were, there were two different challenges in making this. That one was originally they were going to be 15 unique cards, 3 of each color. We ended up adding a 16th. We, we ended up making a land. So there was a making of new content and then there was wrangling of old content.</v>
+
+00:04:03.410 --> 00:04:13.480
+<v Mark Rosewater>So I want to start. I've actually spent some time talking about making of new content, but I've not talked at all about wrangling of old content. So why don't you start there? So what? What did this project entail?</v>
+
+00:04:14.320 --> 00:04:34.130
+<v Matt Tabak>Well, so obviously, so we, we grabbed a bunch of old cards from previous sunsets and the biggest kind of challenge there is in between when we were putting this set together and when there's those older sets came out is we've had several frame updates, right? Magic cards look differently now than they did then.</v>
+
+00:04:34.790 --> 00:05:04.850
+<v Matt Tabak>And a lot of the gags on on cards are visual and a lot of them kind of rely on the card frames in different ways, right? Either breaking the frame or, you know, modifying it in some way to kind of sell a visual gag. So a lot of these, unlike, you know, when we take a reprint and throw it into like a blackboard reprint and throw it into a product, it's generally just putting the data into a new, you know, putting the art, putting all the text into a new frame. It's a pretty straightforward process. We do it all the time for silver</v>
+
+00:05:04.920 --> 00:05:31.000
+<v Matt Tabak>ordered. There's just a wide variety of weird stuff you have to deal with, including in some cases cards were not taken for unsanctioned because there were, you know, parts to the visual gag that we didn't have anymore. Like the art is stored on different layers for different effects and such. I'm not a graphics person, so apologies there. They're expert people who do this</v>
+
+00:05:32.250 --> 00:05:52.550
+<v Matt Tabak>that we just, we didn't have and we didn't have the means to recreate. Like given enough time and resources share, we could have recreated them. But you know that this project was a lot at a certain amount of time and resources. We have to work with what we got. We're all very busy. So we just had to disqualify certain cards because we couldn't recreate the visual gag that they held. I wish I could think of an example.</v>
+
+00:05:52.560 --> 00:06:01.510
+<v Mark Rosewater>Of why you're thinking, let me, I want to point something out. So both unglued and unhinged. The first two onsets, the way we made it is each</v>
+
+00:06:02.550 --> 00:06:32.090
+<v Mark Rosewater>face of the card essentially was one piece of art for all intensive purposes that I mean, we had an artist draw the actual art, but we had a graphic designer sort of hand make each frame individually, like literally put it together. So it was like the whole of the card was kind of a graphical piece of art, if you will. And now Unstable didn't do the Unstable sort of dropped them into the frames kind of how normal Magic does it. And this product had frames it didn't. So when we're trying to recreate</v>
+
+00:06:32.190 --> 00:06:45.220
+<v Mark Rosewater>old stuff, it, as Matt says, there was a lot of complexity because we couldn't just reprint what we had, let alone updating to new frames, even of just the component pieces of what we had was not something we could just bring over easily all the time.</v>
+
+00:06:46.160 --> 00:07:09.360
+<v Matt Tabak>And we ran into a few cards, my favorite of which is probably look at me I'm R&amp;D, where, you know, when you reprint a card that's been around for a while, if there's been changes to its Oracle tax, like it's official card tax, you just print the new text on the card and you're good to go. Like, and we do this in almost every Magic set there is. Look at me, I'm R&amp;B kind of</v>
+
+00:07:10.110 --> 00:07:20.560
+<v Matt Tabak>has a cool thing. So the original printing of it in Unhinged, it has some text and it's got a bunch of handwriting on it changing.</v>
+
+00:07:20.870 --> 00:07:40.260
+<v Mark Rosewater>The text, well, let me read it for the audience. So you know what? So look at me R&amp;D 2 and a white enchantment as well. It's actually hard to read this because it's it's got changed rating on it. The the official Oracle text, I guess is look at me I'm Rd. enters the battlefield. Choose a number and a second number, one higher or one</v>
+
+00:07:40.390 --> 00:07:50.270
+<v Mark Rosewater>more than the first number. All instances of the chosen number in the full text of each permanent spell and card in any zone are changed to the second chosen number.</v>
+
+00:07:51.500 --> 00:07:55.530
+<v Mark Rosewater>But it's it's. It looks like a. It looks like a playtest card.</v>
+
+00:07:56.060 --> 00:08:20.590
+<v Matt Tabak>Yeah, it looks like a play test card. It's it looks like a sticker on a a Moat, a silver bordered Moat, which doesn't make a whole lot of sense, but whatever. We sold the joke. So the original printing, like on the original printing, it says 2 WW for the mana cost and it's crossed out and 2 dub is written next to it. And there's some like an instant is printed on the sticker and it's crossed out and it says enchantment.</v>
+
+00:08:21.040 --> 00:08:22.970
+<v Matt Tabak>They believe that handwriting is Randy Bueller's.</v>
+
+00:08:23.030 --> 00:08:24.130
+<v Mark Rosewater>It is. It is Randy Builders.</v>
+
+00:08:24.140 --> 00:08:51.000
+<v Matt Tabak>Yes, OK, cool. I thought it was Randy Beers. So, and it also has at the bottom it has written Spork because Unhinged had a gimmick where there was a hidden message spoilers at the bottom of each card, that one word per card, you put them in collector number order and it spells out a message. Well, taken out of context, none of that makes sense. So we're reprinting the card. So what we did for Unsanctioned is we basically recreated the gag.</v>
+
+00:08:51.300 --> 00:09:17.370
+<v Matt Tabak>We put it on Moat. We did a new sticker with some updated look as to how you know, stickers. Look at the time we started the printing with the modified text that Randy wrote. And then we made a bunch of changes to to represent its Oracle text. Now on look at me now I'm R&amp;D, the unsanctioned version. It's my handwriting. And I'll tell you, it's hard because I did it with like a,</v>
+
+00:09:18.330 --> 00:09:48.000
+<v Matt Tabak>uh, what do you call it? A pen on screen, a stylus. So it's not, it's, it's my handwriting, but it's not exactly my hand. It's like when you sign for a credit card statement or something, you know, when you use your credit card and it looks like you're a three-year old. So it starts, you know, so we started with the older wording and then like comes into play, is crossed out for, enters the battlefield, things like that. And I believe at the bottom there's a little Easter egg for you.</v>
+
+00:09:48.460 --> 00:10:09.100
+<v Matt Tabak>Uh, there's a date and time at the bottom. The time is 10851 AM MD is next to it. That is digital artist Mike Demaine, who was an enormous help in this sad. Put all that together. I believe that's his birthday. OK, then there are some numbers after it. I believe that is his PIN,</v>
+
+00:10:09.930 --> 00:10:17.230
+<v Matt Tabak>so if you can find mic domain and acquire one of his debit cards, I believe you're good to go. No, I think that's the art ID actually.</v>
+
+00:10:19.610 --> 00:10:27.380
+<v Mark Rosewater>Right. So, OK, so we went through a lot. So the idea on this set was we wanted to reprint things. I know.</v>
+
+00:10:29.080 --> 00:10:38.130
+<v Mark Rosewater>I know. Chris Mooney worked a lot on this project, sort of helping put decks together. I know Gabby worked on this project. I know</v>
+
+00:10:39.520 --> 00:11:07.390
+<v Mark Rosewater>Max worked on this project and anyway, a part of of this was trying to make decks that were each deck had its theme, but it blend together with the other colors. Each color kind of did something, but they blended when you mix them together. And we were trying to trying to sort of hit that. We're trying to show off all of the fun of on over the time. So like we wanted someone glued miss and some unhinged Ness and some unstableness and then so obviously some new stuff that was I guess unsanctioned Ness.</v>
+
+00:11:08.500 --> 00:11:18.770
+<v Matt Tabak>Yeah, this it was kind of a cool opportunity to make like, you know, there was host Augment, so let's make a new card that plays with that. That's one of them.</v>
+
+00:11:18.780 --> 00:11:27.510
+<v Mark Rosewater>Right, right. So what we did is we made a new host, a new augment, and a new A5 color commander that you could play with host augment,</v>
+
+00:11:29.060 --> 00:11:31.910
+<v Mark Rosewater>which is tricky when you can only make monocolored cards, but we did it.</v>
+
+00:11:33.140 --> 00:11:55.590
+<v Matt Tabak>Yeah, Surgeon General Commander, which has the line of rules tax, tap, add WUBRORG as a clever. I mean I'll say clever, but as a workaround to the commander rules that looks for mana symbols in your mana Costco rules text to determine what decks you can go into instead of just saying tap, add one mana of any color.</v>
+
+00:11:55.890 --> 00:12:03.140
+<v Mark Rosewater>You'll notice in the flavor text it says light. So surgeons surgeon commander says surgeon general general</v>
+
+00:12:03.210 --> 00:12:33.860
+<v Mark Rosewater>stuffed up commander 3 in a green 33 legendary creature Wombat bat chameleon. Whenever you augment, enchant or mutated creature you control draw card, tap add white, blue, black, red or green. And the flavor text is lights, augmentation, fluffy animals and creative templating. So that's a joke, by the way, because it's not how we template the card. As Matt just said. We would normally say tap add one man of any color, except that wouldn't allow this to be A5 car commander. So we we templated it differently to do that. And then our flavor text is US going,</v>
+
+00:12:33.930 --> 00:12:36.570
+<v Mark Rosewater>well, hey, we, we know that we didn't do this correctly.</v>
+
+00:12:37.370 --> 00:12:50.220
+<v Matt Tabak>I have been told I I won't. I can't vouch for this completely, but I have been told that the surgeon commander is female and the only way you can tell are the buttons on the lab coat.</v>
+
+00:12:50.450 --> 00:12:51.530
+<v Mark Rosewater>Ohh, that's.</v>
+
+00:12:51.540 --> 00:12:53.720
+<v Matt Tabak>I don't know if that's true, but that's what somebody told.</v>
+
+00:12:53.730 --> 00:13:07.420
+<v Mark Rosewater>Me so here's another story about this card. So mutate came out it mutate didn't exist yet when this set came out. The very next set after Unsanctioned came out was like Korea and originally this</v>
+
+00:13:07.490 --> 00:13:30.830
+<v Mark Rosewater>or just whenever you augment or enchant a creature. But I knew mutate was coming out and I said you know it, it works really well with mutate. So I went and got permission to put mutate on the card knowing that it would be like a teaser because the music didn't mean anything. But everybody seems the thought, everyone thought it was a fun gag and you know it was a cute little teaser for things to come so.</v>
+
+00:13:32.160 --> 00:13:43.700
+<v Matt Tabak>Really, for those rules minded, template minded folks, whenever you mutate a creature you control is not at all the wording we would use in black border for that. But you know.</v>
+
+00:13:43.710 --> 00:13:44.200
+<v Mark Rosewater>There's.</v>
+
+00:13:45.560 --> 00:13:49.170
+<v Matt Tabak>For what we knew with the mechanic at the time, it was a reasonable attempt.</v>
+
+00:13:49.220 --> 00:14:15.760
+<v Mark Rosewater>Right, we, we did a little early. The other thing that's funny, by the way. So this thing is a wombat bat chameleon. So we did not, we didn't decide it was a wombat chameleon ahead of time. We just let the artists draw whatever they wanted. That's what they drew. And then we just we said, well, what, what is it mostly seem like I'm like, well, you can see the wombat in the head and has like the bat wings and had like a chameleon tail. So we just like named the things we could see</v>
+
+00:14:16.980 --> 00:14:17.510
+<v Mark Rosewater>the thing.</v>
+
+00:14:17.580 --> 00:14:21.810
+<v Matt Tabak>Yeah, if that were a blackboard card, it'd be Legendary Creature Beast.</v>
+
+00:14:23.290 --> 00:14:26.990
+<v Matt Tabak>Beast is often shorthand for We don't know they drew something.</v>
+
+00:14:28.750 --> 00:14:34.520
+<v Mark Rosewater>Um, so do you have any other memories of cards that cause you problems and putting together?</v>
+
+00:14:35.620 --> 00:14:48.680
+<v Matt Tabak>Brother, I can't even remember what I worked on yesterday. I'm supposed to some of the more more problematic ones as far as the graphics go. Like we had to recreate growth spurt.</v>
+
+00:14:49.820 --> 00:15:11.500
+<v Mark Rosewater>So whether the growth spurt real quickly growth spurt one in the green instant roll A6 sided die target creature gets plus flex into end of turn where X is the result. The tricky part probably is the reminder that the flavor tax. The flavor text looks like a personal ad. It says more to love friendly nature loving Bunyan esque. SEM seeks SF looking for a huge commitment.</v>
+
+00:15:12.190 --> 00:15:15.180
+<v Mark Rosewater>SEM is single elf male I believe.</v>
+
+00:15:15.610 --> 00:15:16.760
+<v Matt Tabak>Ohh OK that makes sense.</v>
+
+00:15:18.720 --> 00:15:23.810
+<v Matt Tabak>So that one was a fun one. Interestingly, so on Magic cards, if</v>
+
+00:15:24.940 --> 00:15:33.820
+<v Matt Tabak>there's enough room, the highest, the largest text size we use for rules text and flavor text is 9 point</v>
+
+00:15:34.910 --> 00:15:38.120
+<v Matt Tabak>growth spurt that rules text is 10 point</v>
+
+00:15:38.940 --> 00:15:42.690
+<v Matt Tabak>because I thought we could get away with it, and we did.</v>
+
+00:15:44.200 --> 00:16:11.140
+<v Mark Rosewater>Yeah, the other thing about the card for those, I just can't see it since this is an audio podcast, is the it's an elf that's growing bigger because it's a giant growth effect so big that he's breaking the top of the of the card, which once again was all built with an old frame, right, That this was unglued. So it was like, you know, several frames back. And so they had to sort of take all the pieces and recreate it. So it was a it's a lot of work because there's a lot going on.</v>
+
+00:16:12.180 --> 00:16:42.070
+<v Matt Tabak>We encourage you to visit gatherer.wizards.com and play along with us as we take a walk down memory lane. What's it? Another interesting fact, kind of in addition to the visual gags, is that because so much time has passed since the previous sunsets, sometimes the meaning of cards has changed. This doesn't happen very often, but one notable place where that happened, Not old fogey, it's blast from the past. I'm sorry, it's</v>
+
+00:16:42.150 --> 00:16:44.010
+<v Matt Tabak>it is old fogey. Old fogey</v>
+
+00:16:44.700 --> 00:16:45.370
+<v Matt Tabak>is a.</v>
+
+00:16:45.410 --> 00:16:47.110
+<v Mark Rosewater>Well, let me read all foggy first.</v>
+
+00:16:47.380 --> 00:16:49.900
+<v Matt Tabak>2 green OK that is GG.</v>
+
+00:16:50.690 --> 00:17:09.500
+<v Matt Tabak>Summon Dinosaur Phasing Cumulative upkeep 1E Fading 3 Bands with other dinosaurs Protection from Homer roads Snow covered plains walk flanking Rampage 2. It is a cornucopia of old, sometimes difficult to understand keywords.</v>
+
+00:17:10.610 --> 00:17:13.220
+<v Mark Rosewater>This car is designed, by the way, by Mark Gottlieb.</v>
+
+00:17:13.750 --> 00:17:14.880
+<v Matt Tabak>Who is</v>
+
+00:17:16.350 --> 00:17:17.450
+<v Matt Tabak>of a certain age?</v>
+
+00:17:18.800 --> 00:17:21.380
+<v Matt Tabak>I believe I might be older than he is. That's fine.</v>
+
+00:17:23.100 --> 00:17:29.320
+<v Matt Tabak>So Old Fogey has a couple interesting abilities, and this was pointed out in the unsanctioned FAQ,</v>
+
+00:17:30.020 --> 00:17:47.430
+<v Matt Tabak>which we called the FAQ TI KPW Amo BSI THT ASTM OTW STA. That stands for Frequently Asked Questions that I know players will ask me on my blog, so I'll answer them here to try to save them the trouble, even though many of them won't see this and ask anyway.</v>
+
+00:17:49.230 --> 00:17:57.560
+<v Mark Rosewater>There's a running joke. For those who don't know, every FAQ gets longer in its name. Like the original FAQ from Unglued was</v>
+
+00:17:58.960 --> 00:18:04.160
+<v Mark Rosewater>FAQ with like three or four other letters and then each one just has been getting longer and longer so.</v>
+
+00:18:04.870 --> 00:18:34.860
+<v Matt Tabak>So because of changes in the way phasing works and the way echo works well, the change echo isn't really that important. The change echo is that instead of just saying echo and now says echo and a cost. So if it just said echo on an older card, it's the mana cost. That's not the weird part. So old fogey is actually phased out when it's echo ability would trigger. So it doesn't trigger that turn, and then by the time the next turn comes around when old fogey faces in, it's</v>
+
+00:18:35.000 --> 00:18:58.270
+<v Matt Tabak>too late for Echo to have triggered. You've controlled it for too long. So in effect, Echo does nothing on that card. It doesn't actually work, except in the rare cases where like someone gains control. Vote for the old fogey. But in the base case of just playing it, Echo doesn't do anything. So that's just kind of a fun consequence of time proceeding since these cards were released.</v>
+
+00:18:58.560 --> 00:19:04.910
+<v Mark Rosewater>So another little a little Easter egg. People might not catch it. So old Fogey got made along with a car called Blast from the Past. Godly</v>
+
+00:19:05.010 --> 00:19:27.150
+<v Mark Rosewater>both of them and Blast of the Past is another card that just throws a lot of keywords onto the card. On blast from the past there's a goblin in a time machine. This the same set had an artifact called time machine and the goblins flying The Time Machine and it'll fogey. The Time Machine has crashed and you can see it in the back. The Time Machine has crashed because the goblin went back in the past where old Fogey was in crashed.</v>
+
+00:19:29.680 --> 00:19:36.950
+<v Mark Rosewater>OK so here's I have another card to talk about. No idea. I have another card to talk about. Let's talk about chicken Ala King.</v>
+
+00:19:37.000 --> 00:19:37.470
+<v Matt Tabak>Chicken, Ala.</v>
+
+00:19:37.480 --> 00:19:39.190
+<v Mark Rosewater>King so.</v>
+
+00:19:40.020 --> 00:19:48.650
+<v Matt Tabak>Was it was an opportunity to also to get in Oracle changes. So one of the big ones was we decided chickens should just be birds.</v>
+
+00:19:49.000 --> 00:19:50.590
+<v Mark Rosewater>Right. So what happened was</v>
+
+00:19:51.940 --> 00:20:22.870
+<v Mark Rosewater>we had a thing called the grand creature update, which was many, many years ago and at the time in blackboard because we didn't apply it to silver border in black border, everything that was a bird got updated to a bird. So like early magic had like Falcons and things and they're just all became birds. But we had never. So one of the things about in sanction was we had never updated at least especially in print any of the I think the Oracle text during unstable Matt actually I think you.</v>
+
+00:20:22.960 --> 00:20:27.450
+<v Mark Rosewater>Updated or that that that happened for this? When did you update Oracle for the?</v>
+
+00:20:27.460 --> 00:20:29.410
+<v Matt Tabak>Civil War cards this update, Yeah, that was</v>
+
+00:20:30.280 --> 00:20:32.190
+<v Matt Tabak>ohh, it was prior.</v>
+
+00:20:32.200 --> 00:21:00.610
+<v Mark Rosewater>I don't know. And anyway, So what happened was this was the first chance for us to really update unglued and unhinged. I mean unstable what's what's mostly contemplating, but there's a lot of things. And one of the things was there's a chicken theme and unglued and we're like, well, if we really updated it, they wouldn't be chickens, they'd be birds. And chicken Ala King is a lot more powerful if you can reference birds than if you can rush into chicken. So when we were printed it and changed it to bird, which we did and changed its ability.</v>
+
+00:21:00.700 --> 00:21:28.740
+<v Mark Rosewater>So chicken on the king is 1 blue blue 22 creature bird. Whenever A6 is rolled on A6 sided die, put a + 1 + 1 counter on each bird. You may roll dice, illumin instructor 2, tap an untapped bird you control, roll 6 sided die. Like now is reminder text. During the chicken revolution, the king managed to keep his head while the others, well, just ran around. That's one of my favorites. But anyway, we made this card a lot more powerful. And there's a lot of debate, by the way, behind the scenes of whether it was OK to change chickens to birds.</v>
+
+00:21:29.670 --> 00:21:33.940
+<v Mark Rosewater>I think I think both you and I were on the Make the Change camp, but.</v>
+
+00:21:34.050 --> 00:21:43.020
+<v Matt Tabak>Yeah, I was on team Bird. A chicken is funnier, like the specificity of chicken is funnier than bird. But at the end of the day,</v>
+
+00:21:44.370 --> 00:21:55.790
+<v Matt Tabak>there's an entire flock of commander players with bird decks. I imagine that that appreciated this change. And yeah, I like the compatibility with more cards.</v>
+
+00:21:57.900 --> 00:21:58.350
+<v Matt Tabak>I mean,</v>
+
+00:21:59.800 --> 00:22:02.580
+<v Matt Tabak>it's it, it's probably not something</v>
+
+00:22:03.190 --> 00:22:12.790
+<v Matt Tabak>like it's something we do in black border right when there's a creature type update if we decide and bird is effectively a new silver bordered type, I don't know.</v>
+
+00:22:13.490 --> 00:22:25.560
+<v Mark Rosewater>Yeah, but anyway, we, we, we updated so all the all the chicken. There's a few other chickens in the set, I believe, but all of them are updated bird and chicken Ala King matters because it's rules text got updated a bird. It now affects birds. Before he didn't.</v>
+
+00:22:27.110 --> 00:22:30.800
+<v Matt Tabak>Yeah, there were a number of birds in the reprints.</v>
+
+00:22:32.260 --> 00:22:36.570
+<v Matt Tabak>I'm scanning the the new cards now. I don't remember if we made any new.</v>
+
+00:22:36.580 --> 00:22:44.210
+<v Mark Rosewater>Birds. Yeah, strutting Turkey is a new bird. Ohh and and circadian and circadian night owl. Both of those are birds, but neither are chickens. But both are birds.</v>
+
+00:22:44.320 --> 00:22:45.190
+<v Matt Tabak>Well, there you go.</v>
+
+00:22:45.520 --> 00:23:02.480
+<v Mark Rosewater>But we also brought back I think there's some old chickens that we I think there was that we broke anyway, we updated it. So part of what part of doing this at was trying to take old cards and and bring them update to new standards, trying to any other cards you can think of that kind of had weird changes when we</v>
+
+00:23:02.550 --> 00:23:03.330
+<v Mark Rosewater>rated them.</v>
+
+00:23:03.640 --> 00:23:19.900
+<v Matt Tabak>So I'm looking through the set right now. A more prepared podcast cast, of course, would have a list ready to go. I did have a short list ready to go, but I've exhausted all those stories so and there's so much time you have to fill. So I'm just going to keep talking and scrolling and talking and scrolling.</v>
+
+00:23:19.910 --> 00:23:28.170
+<v Mark Rosewater>And So what you look, I will tell a quick story. So one of the things that we did with the new cards was when Unstable came out.</v>
+
+00:23:29.700 --> 00:23:49.330
+<v Mark Rosewater>Well, basically the new cards one do a couple things. One is there are a bunch of things people have been asking for that we we didn't deliver unstable, for example, like inferring inferring Infernus Bonnington, the third Esquire we had made in Furnace an infernal spawn of evil in Unglued we made infernal spawn of infernal spawn of evil in</v>
+
+00:23:50.740 --> 00:24:00.120
+<v Mark Rosewater>Unhinged and we didn't, we talked about making it unstable and we ended up not making it, but a lot of people were sad that we didn't make it, so we decided to make it here, for example.</v>
+
+00:24:01.460 --> 00:24:12.790
+<v Matt Tabak>So infernus spawn action the third Esquire, nay, infernal spawn of infernal spawn of infernal spawn of evil. I believe we didn't go with that name. I think the frame was a factor.</v>
+
+00:24:12.800 --> 00:24:20.920
+<v Mark Rosewater>There, yes, we couldn't fit it and we didn't have the ability that the previous sets could change frame a little more than we could. So yeah, we couldn't fit it in.</v>
+
+00:24:21.720 --> 00:24:25.810
+<v Matt Tabak>Yeah, I believe that name came from Chris. No.</v>
+
+00:24:25.820 --> 00:24:27.180
+<v Mark Rosewater>Ari came from Ari. Ari.</v>
+
+00:24:27.460 --> 00:24:29.210
+<v Matt Tabak>Ohh, came from Ari. OK. Sorry, Ari.</v>
+
+00:24:30.890 --> 00:24:33.760
+<v Matt Tabak>Alright, I will try not to apologize.</v>
+
+00:24:33.870 --> 00:24:57.280
+<v Mark Rosewater>The the thing that's super cute about this car, so this card real quick is 10 into black creature. It says demon beast grandchild, but demons crossed off for beast and beast is crossed off for demon flying first right trample haste. This spell costs three left to cast for each card you revealed this turn when Infernus Bonnington, the third Esquire enters the battlefield. You may say I'm here if you do a deals 3 damage to target player and then says see evil, hear evil, speak evil.</v>
+
+00:24:58.000 --> 00:24:58.850
+<v Mark Rosewater>So the real true.</v>
+
+00:24:58.980 --> 00:25:21.320
+<v Matt Tabak>Go ahead to kind of go through the whole gag there. The original Infernal spawn of evil in Unglued had demon crossed out. It said summon demon and demon was crossed out for beast and that we revisited that joke for infernal spawn of infernal spawn of evil in Unhinged where it was beast child and then beast was crossed out for demon.</v>
+
+00:25:22.080 --> 00:25:28.850
+<v Mark Rosewater>But real quickly behind the scenes magic way back when had demon when it started. And for reasons I won't</v>
+
+00:25:28.920 --> 00:25:35.320
+<v Mark Rosewater>into but we decided to stop doing demon. And so we stopped doing demon for a while. And instead of demon, we called them beasts.</v>
+
+00:25:35.950 --> 00:25:49.800
+<v Mark Rosewater>So when the first card came out, I was making fun of that, the fact that we weren't doing demon anymore, right? And then the second card came out, we had gone back to calling them demons again. So we were making fun that we had done that. And then the 3rd Congress is making fun of the 1st 2 cards.</v>
+
+00:25:51.310 --> 00:25:57.320
+<v Matt Tabak>What we're allowed to say about why we stopped using demon, but it probably was because the demons we communicate with requested it</v>
+
+00:25:58.720 --> 00:26:14.840
+<v Matt Tabak>and we should placate them if we can. So for Infernus find from the third, of course we wanted to revisit the gag So, and I believe this was a joke I came up with. It's creature Demon, beast, grandchild and the demon is crossed out for beast and the beast is crossed out for demon.</v>
+
+00:26:15.250 --> 00:26:19.210
+<v Mark Rosewater>Yes, and then his grandchild instead of child because it the the second one was child the.</v>
+
+00:26:19.300 --> 00:26:25.820
+<v Matt Tabak>Grandchildren in my chicken scratch. Playing the role of penmanship there.</v>
+
+00:26:25.910 --> 00:26:28.450
+<v Mark Rosewater>Are all the writings all the writing you're writing?</v>
+
+00:26:28.730 --> 00:26:30.610
+<v Matt Tabak>All of the writing is my writing.</v>
+
+00:26:30.800 --> 00:26:58.930
+<v Mark Rosewater>The other thing about this courage is like little little subtle things is like the first card cost 6 black black black. So it was 9 mana total. The second card cost 8 black black. So it was 10 mana total, but only two black mana symbols. So obviously the third one had it cost 10 in a block, which is 11 manner, but only one black symbol. And then the power toughness went 778899. So there's lots of patterns and then the first one had flying in first, right. The second one had flying first truck and trample and the third one had flying for trample. Haste We</v>
+
+00:26:59.110 --> 00:27:00.200
+<v Mark Rosewater>adding things to it.</v>
+
+00:27:00.950 --> 00:27:20.680
+<v Matt Tabak>It's not very common where names and mana costs will fight for space and this happens like when it does happen, it can happen. It happens in black border sets. It happens everywhere where if it if a name is real long, like if a mana cost is long, it has like 4 or five mana symbols. The name can only be so long.</v>
+
+00:27:21.800 --> 00:27:40.730
+<v Matt Tabak>In this one, the name wanted to be super long, so of course the mana cost needed to be two symbols to fight for space. Like you can have Esquire or you can have eight third or fourth man assemble choose. And of course Esquire is funny and we're making sunsets. You always do The funny thing.</v>
+
+00:27:40.800 --> 00:27:46.650
+<v Mark Rosewater>Also, luckily it followed the patterns. I mean it, it worked out, everything worked out. It followed the pattern that we needed so.</v>
+
+00:27:48.050 --> 00:27:51.360
+<v Matt Tabak>Did not have to be a a lawyer.</v>
+
+00:27:52.440 --> 00:27:55.360
+<v Matt Tabak>He didn't have to be an Esquire. That is true. Funnier has an Esquire.</v>
+
+00:27:55.370 --> 00:28:15.170
+<v Mark Rosewater>Right. Esquire is fun. Esquire is funnier, right? I do want to point out before we move on to different card that Ron Spencer did the art for all three cards did an amazing job and each art refers to the art that came before it. So the art also plays really nicely in the evolution of these cards and all three of the cards were in the product. By the way, Unsanctioned had all three of the informal spawns.</v>
+
+00:28:17.330 --> 00:28:28.240
+<v Matt Tabak>So really this was just an opportunity, especially on the reprints, to update text if we could. We also added in some reminder text gags where we could.</v>
+
+00:28:29.580 --> 00:28:31.570
+<v Mark Rosewater>So what's a new reminder text gag?</v>
+
+00:28:32.220 --> 00:28:40.490
+<v Matt Tabak>The one you actually the one you read a little bit ago. The for chicken Ala King. You may roll dice only when instructed 2 and then like now.</v>
+
+00:28:40.500 --> 00:28:41.390
+<v Mark Rosewater>Those are new.</v>
+
+00:28:41.860 --> 00:28:47.170
+<v Matt Tabak>That was new. There's a couple new ones. Of course, there's a new wording card,</v>
+
+00:28:48.480 --> 00:28:55.650
+<v Matt Tabak>so adding a reminder text is in some cases a functional change. I don't worry. Does word?</v>
+
+00:28:55.800 --> 00:28:57.960
+<v Mark Rosewater>No word word. He doesn't count reminder text if.</v>
+
+00:28:57.970 --> 00:28:59.750
+<v Matt Tabak>That doesn't text, never mind.</v>
+
+00:29:03.330 --> 00:29:07.580
+<v Mark Rosewater>Yeah, so Alexander Clamilton Estate. Wordy, Alexander.</v>
+
+00:29:07.590 --> 00:29:11.850
+<v Matt Tabak>Clanton That was, of course, that was my favorite card. I was,</v>
+
+00:29:12.790 --> 00:29:28.400
+<v Matt Tabak>of course, we all regret the the amount of time it took to make that card. We we would have liked it a little closer to Hamilton's premiere, but so the big challenge with that one, someone said they were going to try to get Lin Manuel Miranda to sign 1 and I never saw if they.</v>
+
+00:29:28.410 --> 00:29:31.990
+<v Mark Rosewater>Were I like to believe somebody managed to do that, but I haven't seen it so.</v>
+
+00:29:32.280 --> 00:29:34.820
+<v Matt Tabak>If you're a listener and you did that, please tweet.</v>
+
+00:29:34.860 --> 00:29:42.760
+<v Mark Rosewater>So Alexander Hamilton real quick, Turn the blue. It's a legendary creature. Clam folk advisor Rebel. It's a 04 whenever you cast a wordy spell,</v>
+
+00:29:42.830 --> 00:29:57.850
+<v Mark Rosewater>try 2A spell is word if it has four more lines of rule text. 1 red tap, choose target creature you don't control. Reveal the top card of your library. Alexander Hamilton gives plus X plus until end of turn, where X is the number of lines of rule text on the revealed card. Alexander Hamilton fights that creature.</v>
+
+00:29:58.600 --> 00:30:00.610
+<v Matt Tabak>Alexander Clamilton.</v>
+
+00:30:01.160 --> 00:30:01.330
+<v Mark Rosewater>Estate</v>
+
+00:30:02.000 --> 00:30:27.070
+<v Mark Rosewater>I remember on the beach. So so this card came about because we wanted to have a clamp. We were trying to riff off old Sats Unglued had done this joke. I was trying to play in the idea that there are we we humanize animals all the time. So I'm trying to come up with the silliest way to possibly do that. And that ended up being clam folk. And so we wanted to do a clam folk. I think Gabby had originally pitched</v>
+
+00:30:28.400 --> 00:30:31.060
+<v Mark Rosewater>Calamity Jane. I think was the the first thing they got pitched.</v>
+
+00:30:31.070 --> 00:30:32.000
+<v Matt Tabak>Calamity.</v>
+
+00:30:32.090 --> 00:30:41.060
+<v Mark Rosewater>Yeah, which is Calamity Jane was a Wild West character for from the not character, but a real person from the Wild West</v>
+
+00:30:42.390 --> 00:30:58.410
+<v Mark Rosewater>that our fear was not enough people knew who Calamity Jane was. And it's also a little American centric and so I guess Alexander claims is also American septic, but at least there's a major musical about him. So we decided to,</v>
+
+00:30:59.600 --> 00:31:22.790
+<v Mark Rosewater>we decided to, we said to the the pit, OK, we need another clam pun for a character. And I think it was Chris Mooney that came up with Alexander Clamilton And we literally, I think he said it like we're done looking. Let's figure out how to do Alexander Hamilton. And Chris was also the one that had Chris also got us at Rebel. I thought that was it up so.</v>
+
+00:31:23.320 --> 00:31:28.170
+<v Matt Tabak>Yeah, Rebel was as this card moved through development. Like there are so many</v>
+
+00:31:29.180 --> 00:31:36.540
+<v Matt Tabak>Hamilton related gags you want to do, like the dueling part of it, the</v>
+
+00:31:37.550 --> 00:31:45.030
+<v Matt Tabak>the the the wordy joke. They're just so many kind of aspects you trying to work into the design. Unfortunately only have room for a couple.</v>
+
+00:31:45.930 --> 00:31:55.550
+<v Mark Rosewater>Yeah. Well, so the big thing about it is we ended up saying, OK, he's wordy so that it references a writer and that his activated ability is that basically a dueling ability since he died in a duel.</v>
+
+00:31:57.490 --> 00:32:03.120
+<v Matt Tabak>Like I, you like, yeah, I, I want him to have like vanishing. So you'd be like, why does he write? He's running out of time.</v>
+
+00:32:04.280 --> 00:32:06.090
+<v Matt Tabak>Yeah, there's so many, so many ways you can go.</v>
+
+00:32:06.100 --> 00:32:07.810
+<v Mark Rosewater>There and Chris had a great flavor.</v>
+
+00:32:07.820 --> 00:32:19.970
+<v Matt Tabak>Tax the a a card that was pretty simple in in idea, but actually executing this a second time was really tricky. And that's who, what, where, when, why?</v>
+
+00:32:20.870 --> 00:32:26.000
+<v Matt Tabak>So who, what, where, when, Why is A5 way split card?</v>
+
+00:32:26.690 --> 00:32:43.660
+<v Matt Tabak>So for those of you who did not follow my advice and are not looking at gathering, cannot see the card, imagine a four way split card. But the upper left card is itself a two way split card between who and what? No. So yeah.</v>
+
+00:32:43.720 --> 00:32:57.300
+<v Mark Rosewater>So real quickly who is X and white, target player gains X life? What is 2 in red destroy target artifact? When is 2IN blue counter target creature spell? Where is 3 in black destroy target land? Why is 1 in green destroy target enchantment?</v>
+
+00:32:57.400 --> 00:32:59.510
+<v Mark Rosewater>So it doesn't they they deal with all the car.</v>
+
+00:32:59.520 --> 00:33:27.830
+<v Matt Tabak>Types, but you know, it's a five way split card so we had to put this into the new frame. This required a lot of actual manual work and the result is pretty good like the modern magic frame that information at the bottom, the set code and the language code and the artist credit and the collector number that the positions of those are locked for production purposes. Everything else on this is kind of a custom mic domain job. So shout out Mike Domain, who's a digital artist</v>
+
+00:33:28.220 --> 00:33:38.760
+<v Matt Tabak>here at Wizards. We had to basically just rebuild this from scratch with the modern card frame and it I think it came out really well. It looks good.</v>
+
+00:33:39.090 --> 00:33:58.320
+<v Mark Rosewater>Yeah, the reason we included it was it's a very popular for cube and one of those products we wanted to get some uncles out there. We knew people like playing in cube and so we we made sure to include it. I think I forget what we had to go in one of the deck. So we're like it's it's five colors, but one of the next play that so whatever deck was in could</v>
+
+00:33:58.420 --> 00:34:01.350
+<v Mark Rosewater>play. I don't remember which color deck we put it in. Do you remember?</v>
+
+00:34:02.280 --> 00:34:28.290
+<v Matt Tabak>I don't off on my head it's like it's definitely one of the more black border silver bordered cards, like the the foundation of it just being a five way split card is something that the black border rules could handle. Obviously it has some presentation challenges, but all of the spells themselves are really like simple utility type effects that are good in cube because you gives you a lot of options and a lot of, you know, contingencies like sometimes you need to nuke an enchantment,</v>
+
+00:34:28.400 --> 00:34:29.800
+<v Matt Tabak>sometimes encounter spell.</v>
+
+00:34:30.030 --> 00:34:43.580
+<v Mark Rosewater>Yeah, Blast from the past, that's similar qualities where it's actually pretty unlike old fogey that's not very functional. Blast from the past is just super functional. And so that's another uncover that people like to drop in that black border can handle. It is just very weird and complex and.</v>
+
+00:34:43.810 --> 00:34:44.270
+<v Matt Tabak>Yeah,</v>
+
+00:34:45.470 --> 00:34:48.210
+<v Matt Tabak>so we also sort of Dungeons and Dragons.</v>
+
+00:34:48.830 --> 00:34:51.630
+<v Mark Rosewater>Is our last card and then we got. We gotta wrap up OK.</v>
+
+00:34:51.670 --> 00:34:52.670
+<v Matt Tabak>So mentioning</v>
+
+00:34:55.440 --> 00:35:02.810
+<v Matt Tabak>sort of the Andy was a regionally one of the Hascon promos that is incorrect.</v>
+
+00:35:02.940 --> 00:35:07.630
+<v Mark Rosewater>No, wait, no, it was. It was. It has. It wasn't Hascon. It wasn't originally.</v>
+
+00:35:07.640 --> 00:35:11.870
+<v Matt Tabak>Sorry, it was one of the Hascon promos right through in the word originally there. That's not right.</v>
+
+00:35:11.880 --> 00:35:13.110
+<v Mark Rosewater>Right. So what happened was</v>
+
+00:35:14.580 --> 00:35:40.020
+<v Mark Rosewater>stable made sort of dungeon Dragons. Like we went to the we went to the dungeon dragon team and got permission and made sort of dungeon Dragons. Meanwhile, Hascon was making three cards for the Hascon back and one of them for reasons I cannot get into, but we couldn't end up making it. And so like, what are we going to do? And we'll, and they, we said, well, we do have another product with the Magic card. It's sitting in unstable. And so they pulled it and put it into Hascon.</v>
+
+00:35:41.460 --> 00:35:46.130
+<v Mark Rosewater>Did it get new order? Did it have different art in has kind of in must have different art or no?</v>
+
+00:35:46.460 --> 00:36:12.090
+<v Matt Tabak>No same art. The the treatment that the hascon promos used makes it, you know, it's shiny. It looks a little different, but it's the same basic art. So it was an unstable, it was a house common promo. It came back in unsanctioned. All of this, of course, is a way for me to pitch and or not pitch sell to you, the listener.</v>
+
+00:36:12.510 --> 00:36:25.000
+<v Matt Tabak>There's a lot of Magic sets fighting for your time and attention. I'm not exactly sure when you're gonna be listening to this, but I do want to mention an upcoming set, Adventures in the Forgotten Realms,</v>
+
+00:36:26.390 --> 00:36:39.920
+<v Matt Tabak>which is hopefully a thing I can say. Otherwise we have already stopped recording and nothing I say matters. Yeah, it's it's thoughtfully speaking. You could argue nothing I say matters. In any case, what am I really doing here? I.</v>
+
+00:36:39.930 --> 00:36:41.800
+<v Mark Rosewater>Don't Does anybody listen to you, Mattie?</v>
+
+00:36:43.420 --> 00:36:49.330
+<v Matt Tabak>So that's just way to kind of bring it into the future into into the the now.</v>
+
+00:36:50.620 --> 00:36:51.170
+<v Mark Rosewater>Right the.</v>
+
+00:36:51.180 --> 00:36:52.520
+<v Matt Tabak>Fr is coming and it's.</v>
+
+00:36:52.530 --> 00:37:04.100
+<v Mark Rosewater>Awesome, We often say that onsets really pave the way for black border products. And what I want to believe this is my head cannon is we made sort of dungeon Dragons. It came out unstable.</v>
+
+00:37:04.860 --> 00:37:06.730
+<v Mark Rosewater>Everybody saw it and they're like, ohh,</v>
+
+00:37:07.610 --> 00:37:17.140
+<v Mark Rosewater>we could do Dungeon Dragons theme Magic cards, we should do a whole set. And so they did. So I I want to believe that this inspired the whole set of Dungeon Dragons.</v>
+
+00:37:17.590 --> 00:37:32.100
+<v Matt Tabak>Wizards of the Coast, a bastion of innovation, had these two major entertainment properties, Magic: The Gathering and Dungeons and Dragons, for 1/4 of a century, and it finally occurred to us that we could probably do some sort of crossover.</v>
+
+00:37:32.240 --> 00:37:33.590
+<v Mark Rosewater>They saw, they saw.</v>
+
+00:37:34.280 --> 00:37:37.240
+<v Matt Tabak>The benefit? The beneficiary of this innovation?</v>
+
+00:37:37.840 --> 00:37:54.660
+<v Mark Rosewater>Anyway, by the way, definitely pick up a Fr eventually. Forgotten Realm. Done. Direct Venture Firm Realm is really, really cool. We previewed a few cards yesterday at the taping of this, but a few weeks ago as of when you hear this. But anyway, Matt, you know what? I see my desk.</v>
+
+00:37:55.360 --> 00:37:57.710
+<v Matt Tabak>So it will slow down because I have one more thing.</v>
+
+00:37:57.720 --> 00:37:59.020
+<v Mark Rosewater>To say, OK, one more thing.</v>
+
+00:37:59.150 --> 00:38:25.250
+<v Matt Tabak>Walk slowly back to Unsanctioned. If you have not, I implore you please do an Internet search on the worldwide web for Unsanctioned FAQ or Unsanctioned Release notes. We packed so many jokes into that thing. We think you will really enjoy it if you're revisiting these cards thanks to this podcast. Read through this thing. I think it's a fun read.</v>
+
+00:38:25.830 --> 00:38:28.960
+<v Matt Tabak>Mark did a great job. I pitched in a little bit.</v>
+
+00:38:30.380 --> 00:38:34.620
+<v Matt Tabak>I don't think it got enough play at the time that it should have. So read that thing. It's awesome.</v>
+
+00:38:35.740 --> 00:38:47.710
+<v Mark Rosewater>Now, now that that's out of the way, I could see my desk. I made it to work. So we all know what that means. I mean, this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you for being with us, Matt.</v>
+
+00:38:48.770 --> 00:38:51.010
+<v Matt Tabak>My pleasure, Mark. Anytime.</v>
+
+00:38:51.450 --> 00:38:55.480
+<v Mark Rosewater>OK guys, that's it for today and I'll see you all next time. Bye bye.</v>

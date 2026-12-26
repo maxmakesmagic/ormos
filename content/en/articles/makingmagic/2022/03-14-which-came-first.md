@@ -436,13 +436,11 @@ Until then, may you have fun with all the stuff we've added to the game over the
 
 ##### #913: Magic Copywriting with Ari Zirulnik
 
-##### #913: Magic Copywriting with Ari Zirulnik
-
 37:29
 
 I sit down with Senior Copywriter Ari Zirulnik to talk about what exactly *Magic* copywriting is. He and I also lightly touch on writing the names and flavor text for *Unfinity*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork913_copywritingwithari_Nn27sbyw.mp3)
+[Listen and read the transcript](/podcasts/64bbcc3c1e7a5af1a920db320a27b0b6835468de7f8ec5dd8479825f1ad6a500) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork913_copywritingwithari_Nn27sbyw.mp3)
 
   
 
@@ -450,14 +448,12 @@ I sit down with Senior Copywriter Ari Zirulnik to talk about what exactly *Magic
 
 ##### #914: Initial Ideation
 
-##### #914: Initial Ideation
-
 30:31
 
 This podcast is about [my latest Nuts & Bolts article on initial ideation](/en/articles/makingmagic/2022/03-07-nuts-bolts-14-initial-ideation). In it, I explain how one starts designing a *Magic* set around an idea.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork914_initialideation_3ww2uysh.mp3)
+[Listen and read the transcript](/podcasts/28d92f06913cfa6fb2d234f817a05bae075ac064cb1c6b67e4206c519fdf5cb5) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork914_initialideation_3ww2uysh.mp3)
 
-*   [**Episode 912**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork912_watermarks_27nbdyw1.mp3) Watermarks
-*   [**Episode 911**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork911_gmmwithgavin_yn23ubsd.mp3) Good Morning *Magic* with Gavin
-*   [**Episode 910**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork910_thebigpicture_p27sdhbD.mp3) The Big Picture
+*   [**Episode 912**](/podcasts/5ec30b54ebeb75b50f224dcc8dd081dab7242790c60eeec202bc896f613bfd53) Watermarks · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork912_watermarks_27nbdyw1.mp3)
+*   [**Episode 911**](/podcasts/b5fc6797690419d889eb49e11828025d0a941c44ae64625cc705ed1c3c9983d1) Good Morning *Magic* with Gavin · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork911_gmmwithgavin_yn23ubsd.mp3)
+*   [**Episode 910**](/podcasts/06d2c25b42e1556c398f764fefb4839ae78d1d29afab2bf47e92592fe820346b) The Big Picture · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork910_thebigpicture_p27sdhbD.mp3)

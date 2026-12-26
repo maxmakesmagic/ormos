@@ -186,13 +186,11 @@ Until then, may you have much fun waging war.
 
 ##### #627: Empathy
 
-##### #627: Empathy
-
 35:00
 
 This podcast is based on a recent article I did talking about the importance of empathy in game design (and life).
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork627_empathy_h89H2iJa.mp3)
+[Listen and read the transcript](/podcasts/4c76121cd7152f74e137c632a88edc66c2a7c558a4d549405494afe759c53845) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork627_empathy_h89H2iJa.mp3)
 
   
 
@@ -200,14 +198,12 @@ This podcast is based on a recent article I did talking about the importance of 
 
 ##### #628: Greg Weisman
 
-##### #628: Greg Weisman
-
 39:28
 
 I had the pleasure to have a carpool guest, Greg Weisman, the author of the upcoming *War of the Spark* novel, *Ravnica*. He and I talked all about what went into writing a story with over 100 named characters.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork628_gregweisman_sdf8ds93.mp3)
+[Listen and read the transcript](/podcasts/f62d199602ecde151ba989e6f450837f32292bdafd1fdfaaa2948d8925826b11) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork628_gregweisman_sdf8ds93.mp3)
 
-*   [**Episode 626**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork626_magicgoldenrules_u2U5gSjI.mp3) *Magic* Golden Rules
-*   [**Episode 625**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork625_lessonslearned_grnrna_0opL43Ur.mp3) Lessons Learned – GRN & RNA
-*   [**Episode 624**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork624_playdays_yh0y1AF3.mp3) Play Days
+*   [**Episode 626**](/podcasts/844b05c398c28c8b7e95ef2a21888e09e712c9abcc703e730aa8ef61e8ffb4bf) *Magic* Golden Rules · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork626_magicgoldenrules_u2U5gSjI.mp3)
+*   [**Episode 625**](/podcasts/c84348ec159cce11f1e7791263a5d93f9f8aca3fb1da2f7b7fb82135ea846020) Lessons Learned – GRN & RNA · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork625_lessonslearned_grnrna_0opL43Ur.mp3)
+*   [**Episode 624**](/podcasts/895589a3d9c40ff4cb9ad9ecb5eb1aa57cdc0d5b3f9adc3d25853d8f03b0aed4) Play Days · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork624_playdays_yh0y1AF3.mp3)

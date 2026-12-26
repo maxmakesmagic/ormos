@@ -1,0 +1,763 @@
+WEBVTT
+
+00:00:01.050 --> 00:00:18.670
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been doing this thing recently where I'm getting together with designers and talking about sets that we worked on. So today I have Bill Rose and we're going to talk about invasion. So, hey, Bill.</v>
+
+00:00:19.670 --> 00:00:21.300
+<v Bill Rose>Hey, how you doing, Mark?</v>
+
+00:00:21.390 --> 00:00:25.080
+<v Mark Rosewater>OK, this has gone way back. Show how old we are,</v>
+
+00:00:26.290 --> 00:00:36.210
+<v Mark Rosewater>how many years. So Invasion came out in 2000, I believe. So this is over 20 years ago. We worked on it. It came out 20 years ago. Actually came out over 20 years ago. So a while.</v>
+
+00:00:37.620 --> 00:00:37.930
+<v Bill Rose>OK.</v>
+
+00:00:38.390 --> 00:00:46.340
+<v Mark Rosewater>OK, So what is your earliest memory like what you were the impetus for this happening? So what? What got you to pitch Invasion in the first place?</v>
+
+00:00:46.410 --> 00:01:07.480
+<v Bill Rose>I mean, invasion to me is multi. I've always, always been a fan of multicolor magic from like the get go from the earliest designs, and I've loved multicolor creatures, spells, the lands and I just wanted to commit to a full set of</v>
+
+00:01:07.630 --> 00:01:15.590
+<v Bill Rose>let's color cards like that, that it's really that simple. Like Magic at the time never didn't have enough multicolor in my</v>
+
+00:01:16.460 --> 00:01:17.190
+<v Bill Rose>for me.</v>
+
+00:01:17.240 --> 00:01:26.070
+<v Mark Rosewater>Yeah, I mean something I should explain. I mean, you know this, but back in Once Upon a time we would like withhold multicolor and so whole sets would have no multicolor.</v>
+
+00:01:26.500 --> 00:01:42.390
+<v Bill Rose>It was like, like we were like, you know, we're going to withhold food from you so that you appreciate food more. It was kind of ridiculous, but like, who? We didn't know back then. Yeah. But I mean, I always. And we had people who were like always</v>
+
+00:01:43.410 --> 00:01:51.950
+<v Bill Rose>uncertain about multicolor, right? Like there was always like there was more of a divide if I can recall, an R&amp;D if people who liked it and people who didn't.</v>
+
+00:01:52.610 --> 00:01:54.300
+<v Mark Rosewater>Yeah, you, you and I liked it. I know.</v>
+
+00:01:54.310 --> 00:01:56.740
+<v Bill Rose>That back, yeah, yeah, Like</v>
+
+00:01:57.520 --> 00:02:01.870
+<v Bill Rose>there's so much that we did back then. It just doesn't make any sense by today's.</v>
+
+00:02:02.720 --> 00:02:04.790
+<v Mark Rosewater>Yeah, well, what did we know? We were.</v>
+
+00:02:04.840 --> 00:02:08.070
+<v Bill Rose>It was really like the Middle Ages of TCG design.</v>
+
+00:02:08.300 --> 00:02:08.720
+<v Mark Rosewater>Yeah.</v>
+
+00:02:09.510 --> 00:02:22.820
+<v Mark Rosewater>Oh, OK. So we block design had started with Mirage. That was really sort of the first modern, I mean block as we think of them. I mean, I Ice Age kind of retroactively kind of did one, but it Mirage was the first time we sort of meant for it to be blocked, right?</v>
+
+00:02:23.530 --> 00:02:38.860
+<v Bill Rose>Marriage was Mirage started design outside of the block concept, but when we finished design, we already had worked on Invasion and we had we had created the block concept, so it was designed to be.</v>
+
+00:02:39.320 --> 00:02:45.530
+<v Mark Rosewater>And was I think the premise was we started was it's gonna be the first multi color block. We we did not have a multi color block.</v>
+
+00:02:45.640 --> 00:02:46.040
+<v Bill Rose>Right.</v>
+
+00:02:47.020 --> 00:02:52.630
+<v Mark Rosewater>OK, so let's talk a little bit about spectral chaos. So what do you know about spectral chaos?</v>
+
+00:02:53.780 --> 00:02:57.450
+<v Bill Rose>Spectral Chaos. Balor Barry Rakes Set.</v>
+
+00:02:58.500 --> 00:03:24.040
+<v Bill Rose>Yeah, I mean, I it was a a submission. Barry was one of the plate. Barry is my understanding is he is the first person to play a form of magic with Richard. I mean, it was it was way different. There was one deck. But you know, Barry, in my mind, is the first person to play the game with Richard Garfield.</v>
+
+00:03:25.140 --> 00:03:46.100
+<v Mark Rosewater>OK, So what happened was the early plate after is all broke off and made sats. So you and Joel and Charlie and a bunch of others made Mirage Menagerie right at the time. And then Scaff and Jim and Dave and Chris made Ice Age. Barry went off on his own. So what do you know of of Garry's of Garry's venture?</v>
+
+00:03:48.150 --> 00:03:52.900
+<v Bill Rose>You know, so he went off on his own and he, like me, liked multi color.</v>
+
+00:03:54.630 --> 00:03:59.500
+<v Bill Rose>You know, this is where who now what's the mechanic where all?</v>
+
+00:03:59.710 --> 00:04:00.980
+<v Mark Rosewater>Domain. Domain, yeah.</v>
+
+00:04:00.990 --> 00:04:12.000
+<v Bill Rose>He was the creator of Domain and that was one of the mechanics. I just I fell in love with Domain the moment I saw it.</v>
+
+00:04:12.960 --> 00:04:13.350
+<v Mark Rosewater>Yeah, we.</v>
+
+00:04:13.360 --> 00:04:19.750
+<v Bill Rose>We to me like I I can't remember specific cards from Spectral chaos. I mean, it had a lot of</v>
+
+00:04:20.610 --> 00:04:31.620
+<v Bill Rose>it had too much, I'll say like that. It had like it did have too much chaos. But when I saw domain I was just like this is beautiful. Like this is beautiful design.</v>
+
+00:04:32.290 --> 00:04:37.940
+<v Mark Rosewater>And so domain, that was the one main thing we took from Spectral Chaos. We called it Berries Mechanic for a long long time.</v>
+
+00:04:38.270 --> 00:04:50.490
+<v Bill Rose>Remember we had Barry Garry's land that at the time they told me we couldn't do. It was like a non basic land that produced colorless mana that counted as a basic land. And people are like, Oh my God,</v>
+
+00:04:50.560 --> 00:05:01.160
+<v Bill Rose>little break magic. I was like, I wish we had that back back. That's one of that's the I guess my biggest regret from invasion is that I didn't force that thing.</v>
+
+00:05:01.170 --> 00:05:20.540
+<v Mark Rosewater>Did they various land happen? OK, so, so we the idea was we looked at spectral casts. We took some things from it. Most of the biggest thing we took was Barry's mechanic as a domain. And then, OK, so here's my earliest memory. I mean, you, you asked me and Mike Elliott to be on the team and then our first week of design</v>
+
+00:05:20.610 --> 00:05:21.180
+<v Mark Rosewater>was.</v>
+
+00:05:22.080 --> 00:05:22.590
+<v Bill Rose>At your dad.</v>
+
+00:05:22.600 --> 00:05:24.930
+<v Mark Rosewater>'S place if my dad's house. Yeah, it's my dad's house.</v>
+
+00:05:24.940 --> 00:05:47.950
+<v Bill Rose>In Tahoe was so chaotic back then where we were doing so much that it was really hard to find time to like, work on the future. And we just like, it was crazy back then. We're like, let's go off, let's go off in the middle of the winter to your Stad ski cabin and will work. We actually did work. We we skied some and we worked some.</v>
+
+00:05:47.960 --> 00:05:48.790
+<v Mark Rosewater>Yeah, we did.</v>
+
+00:05:48.890 --> 00:05:51.900
+<v Bill Rose>Like it was a really good time. It was crazy. Like we just</v>
+
+00:05:52.550 --> 00:05:57.010
+<v Bill Rose>with design for hours and hours and hours at a time.</v>
+
+00:05:57.690 --> 00:05:59.650
+<v Mark Rosewater>Yeah, no, I remember it. It's.</v>
+
+00:05:59.910 --> 00:06:07.200
+<v Bill Rose>Like putting the set together. And I will say between you, me and Mike Elliott, there were three egos in that room.</v>
+
+00:06:10.330 --> 00:06:27.970
+<v Bill Rose>Yeah, that's great. I mean, it was like it was a really I I just really have a fond memory of debating everything and debating the cards and like everybody was on board with multicolor and everybody was pitching their own ideas. It was. It was a really fun time.</v>
+
+00:06:28.770 --> 00:06:46.280
+<v Mark Rosewater>OK, so I'm gonna talk about one of the ideas I pitched. OK, so I had made, we had made Unglued, then we made the second unglued. That didn't happen. But there's a mechanic in that that I really liked that I pitched to you, which are split cards.</v>
+
+00:06:47.830 --> 00:06:54.250
+<v Mark Rosewater>Ohh, yeah. So talk a little bit. I wanna get, I mean, I've told the story from my perspective. What is your story of me pitching you split cards? What is your?</v>
+
+00:06:54.260 --> 00:06:59.090
+<v Bill Rose>Story so I'll say this like split cards are something where</v>
+
+00:07:00.100 --> 00:07:00.730
+<v Bill Rose>play</v>
+
+00:07:01.520 --> 00:07:19.360
+<v Bill Rose>I didn't you you 100% design split cards. I I see myself as the split card champion like you design split cards and like half the company just attacked you. I don't know why. And I was like Mark,</v>
+
+00:07:20.120 --> 00:07:50.290
+<v Bill Rose>like domain. I saw the split card day one and I was like, this is it, we have to publish it. And then I just started banging on people. I Oh my</v>
+
+00:07:50.370 --> 00:08:20.360
+<v Bill Rose>I remember one time talking with Joel Mick like a year later, and I just said, because Joel at the time was he saw he's a very good friend of mine now and and somebody who I to design mirage with me. We were friends before we started working on magic together and he was the vice president of marketing at the magic brand marketing at the time. And afterwards I was able to say to Joel, like I, I know I was fighting with everybody loves them now that they're published, but I remember I was fighting with a lot of people, but nobody will admit they were fighting with me now. So I just, you know, it was one of those things that it was</v>
+
+00:08:20.430 --> 00:08:34.410
+<v Bill Rose>just like so out-of-the-box and then people are arguing, ohh, invasion has too much. But you know, I, I just, it was one of it was just, it was so clean. It was so classic. I I knew it</v>
+
+00:08:35.190 --> 00:08:49.460
+<v Bill Rose>like as soon as it was, as soon it was as it was presented. And I'll say Mike came around pretty quickly. Mike at first was like, yeah, but then he, he was, he was very, he was supportive. The person who wasn't was Henry Stern.</v>
+
+00:08:49.690 --> 00:08:50.010
+<v Mark Rosewater>Ohh.</v>
+
+00:08:50.020 --> 00:08:57.160
+<v Bill Rose>He, Henry, did not like split cards, and at the time, of course, I'm Henry's boss.</v>
+
+00:08:58.650 --> 00:09:01.150
+<v Mark Rosewater>Henry was the lead. He was the lead developer of this at. He was.</v>
+
+00:09:01.160 --> 00:09:09.850
+<v Bill Rose>He developer, right, right. And, and for everybody, like we definitely like, even to this day, we have designers and we have developers</v>
+
+00:09:10.570 --> 00:09:20.290
+<v Bill Rose>and the designers can't tell the developers what to do. Like you hand over the set and it's like, you know, you, you hand over your baby and you have no more say</v>
+
+00:09:21.430 --> 00:09:24.130
+<v Bill Rose>you can lobby them. So I went to Henry</v>
+
+00:09:24.970 --> 00:09:49.290
+<v Bill Rose>to absolutely hated them. And I said, Henry, you must keep them in for a month. And it's like after a month, we'll talk. And he was not happy. But it was like I and I rarely went. I rarely, like used my power and ordered people to do something. But I remember like I ordered him. I was like, you will play testes for a month. And then like a month later, Henry was like, yeah, we love these.</v>
+
+00:09:51.020 --> 00:09:55.180
+<v Bill Rose>So no, I do. I do remember. That was one of the I I I had.</v>
+
+00:09:56.690 --> 00:10:06.560
+<v Bill Rose>I had forgotten the association of split cards with invasion. But as soon as you said split cards, yes, I remember. I remember those things OK.</v>
+
+00:10:06.950 --> 00:10:13.030
+<v Mark Rosewater>So here's here's another mechanic that I believe you create. I mean, I think it was your brainchild kicker.</v>
+
+00:10:14.100 --> 00:10:18.480
+<v Mark Rosewater>So yeah, where to kicker come from? The kicker invasion Premier kicker. That's the first sticker in it.</v>
+
+00:10:19.770 --> 00:10:23.130
+<v Bill Rose>Yeah, You know, for me it's just</v>
+
+00:10:24.760 --> 00:10:31.450
+<v Bill Rose>I, I can't say exactly, but I just, you know, allowed. So</v>
+
+00:10:33.250 --> 00:11:04.620
+<v Bill Rose>for wonder. So kicker is a term from Cosmic Encounters. OK, I don't know people played the game, but you would play a kicker and it would just like it would double the value of your car. Like so I would play kicker and it would increase the value of my combat card. I was thinking like, OK, well, like we have Magic cards. Like how do I increase the value of the card? Like I want to be able to pay more and increase the value. And the original kicker idea was just</v>
+
+00:11:04.710 --> 00:11:22.580
+<v Bill Rose>simply not giving you something addition additional, just magnifying like 3 damage kick to five damage, draw a card kick to draw 2 cards. And then we, we of course it, it evolved afterwards, but that was just the simple thing of like, like sort of</v>
+
+00:11:23.530 --> 00:11:47.720
+<v Bill Rose>being able to, you know, have your, have your, you know, I've always loved multicolor and I've always been more a somewhat of a Timmy player. Like I love the big creatures, but I, but I'm enough of a gamer that I just know, like, you're going to lose if you just stick your deck full of big creatures. So I'd love, you know, the idea of you can have this</v>
+
+00:11:48.690 --> 00:12:19.120
+<v Bill Rose>playable creature for early in the game and be very competitive and then have something that you can drop your man into later in the game. It really makes it good. I, I will say personally, I fall into the trap that I'm like one man is short of being able to cast my creature where the kicker? So I wait to draw land, which I know is just a total, total mistake. And it lets the the pro tour players in in the group laugh at me. But I, I just can't help myself.</v>
+
+00:12:19.660 --> 00:12:22.490
+<v Bill Rose>It feels so good to play a card that's kicked.</v>
+
+00:12:23.610 --> 00:12:33.600
+<v Mark Rosewater>So here's something interesting that I one thing I appreciate an invasion was how we had a whole philosophy behind kicker remember this of whether it was in color or off color and.</v>
+
+00:12:34.380 --> 00:12:39.180
+<v Bill Rose>Yeah, I, I, I sort of do what I don't like. I</v>
+
+00:12:40.190 --> 00:12:52.280
+<v Bill Rose>I remember, I remember more of people demanding A philosophy and I was just like, I just want kicker and like, yeah, alright, the philosophy works with what we want to produce. So have your philosophy. I don't care.</v>
+
+00:12:54.330 --> 00:13:04.460
+<v Mark Rosewater>Yeah. But the thing that we did was in color meant you could make it bigger. So instead of 2, you could do 4. But if you wanted to add another ability, we made you go, we made you go to a second caller to to get the second ability. Yeah.</v>
+
+00:13:04.510 --> 00:13:23.870
+<v Bill Rose>I mean, at that intuitively makes sense to me because like you don't need another color to do what you can already do. I know that we wanted to make sure that when we added another color that there was a like we weren't taking monocolor cards and just forcing you to use another color mana like there was an advent. There was some reason that you</v>
+
+00:13:23.950 --> 00:13:28.690
+<v Bill Rose>needed to pay or get an advantage for using your second color or your third color.</v>
+
+00:13:29.720 --> 00:13:30.590
+<v Mark Rosewater>OK, so here's.</v>
+
+00:13:32.230 --> 00:13:33.180
+<v Bill Rose>OK, go ahead.</v>
+
+00:13:34.270 --> 00:13:44.800
+<v Mark Rosewater>OK, so here's a question, something that I'm curious to get your your memory of. Alright, OK, so Original Invasion actually didn't just have the ally colors for a while. We had all 10,</v>
+
+00:13:45.460 --> 00:13:50.610
+<v Mark Rosewater>yes. And then we ended up moving the enemy to Apocalypse. What is your memory of how that happened?</v>
+
+00:13:52.170 --> 00:13:52.890
+<v Bill Rose>Um,</v>
+
+00:13:55.240 --> 00:14:07.750
+<v Bill Rose>well, I guess my memory is there are a group of people that were really there are there are definitely people who just didn't want to do multi off color, enemy color</v>
+
+00:14:09.580 --> 00:14:12.550
+<v Bill Rose>multicolor at all. So there was that group.</v>
+
+00:14:14.070 --> 00:14:20.350
+<v Bill Rose>I kind of remember there was a group that was against it. It I remember playing it, it was too much</v>
+
+00:14:21.120 --> 00:14:32.600
+<v Bill Rose>like I don't really remember like I remember at first, like say like, no, we're not changing it. We're gonna just keep everything there. But I remember play testing the set</v>
+
+00:14:34.090 --> 00:14:48.960
+<v Bill Rose>and trying to get 10 colors in and having it work. It was just chaos. It was, it was too much like Spectrum. It was just too chaotic. And that's when I don't know. Do you remember who had the idea to push it off to Apocalypse?</v>
+
+00:14:49.020 --> 00:14:54.100
+<v Mark Rosewater>I do, I do. I was thinking if you don't remember if two people actually.</v>
+
+00:14:54.450 --> 00:14:55.200
+<v Bill Rose>OK.</v>
+
+00:14:55.470 --> 00:14:57.600
+<v Mark Rosewater>It was me and Henry Stern.</v>
+
+00:14:57.930 --> 00:15:04.200
+<v Bill Rose>OK, Henry, make that totally makes sense. I'll tell you when we go back in the day, like</v>
+
+00:15:04.480 --> 00:15:26.110
+<v Bill Rose>there's some stuff like I can remember a lot what I did and I can remember stuff like like this happened and I know I didn't do it. And then sometimes I'll remember who did it and sometimes I'll remember who didn't. So I, I just like, I know that I was being pushed. I know that after we played, I was like, I would agree, but I was not the person who was driving it.</v>
+
+00:15:26.220 --> 00:15:35.540
+<v Mark Rosewater>If I remember the story correctly, Henry and I just independent of each other. We didn't discuss it. Both came to you independently and pitched the idea and then we realized the other one had pitched the idea</v>
+
+00:15:35.610 --> 00:15:37.180
+<v Mark Rosewater>view and so.</v>
+
+00:15:37.420 --> 00:15:42.230
+<v Bill Rose>Yeah, no, it made sense and right. It really, I mean, it made Apocalypse really good.</v>
+
+00:15:42.300 --> 00:15:43.610
+<v Mark Rosewater>Yeah, yeah.</v>
+
+00:15:43.680 --> 00:15:47.630
+<v Bill Rose>Apocalypse Apocalypse was an exciting set at the time.</v>
+
+00:15:47.720 --> 00:16:00.860
+<v Mark Rosewater>Yeah, yeah. In fact, I think in some ways invasion block was the predate for like the planned block. Like we would later on, we did more block planning. That was kind of the first block plan we ever did where like we we saved something for later on the block.</v>
+
+00:16:01.530 --> 00:16:13.920
+<v Bill Rose>I know. Like there were times where I remember. Yes, well, it was what, marriage Tempest. Maybe it was Tempest. There is one of them where we just got to the third set. We were like, what the hell are you gonna do?</v>
+
+00:16:15.670 --> 00:16:19.370
+<v Bill Rose>You know, it's like we didn't even plan. We just made the first set. We'll.</v>
+
+00:16:19.380 --> 00:16:20.670
+<v Mark Rosewater>Keep making make more.</v>
+
+00:16:21.900 --> 00:16:29.300
+<v Bill Rose>We'll just make more Yeah. But I mean, I thought that yeah, it was it was it was a fun time. I, I will say like, I just,</v>
+
+00:16:30.130 --> 00:16:40.480
+<v Bill Rose>I remember like skiing during the day and then going back to your dad's place and then just like sitting, just</v>
+
+00:16:41.260 --> 00:16:48.770
+<v Bill Rose>going over cards and ideas and the file to like the early hours of the morning. I think it's just it was a really fun time Mark.</v>
+
+00:16:48.860 --> 00:16:54.410
+<v Mark Rosewater>OK, so I'm gonna pitch another mechanic. This one didn't have a name, but we called it the Divvy Mechanic.</v>
+
+00:16:54.600 --> 00:16:55.350
+<v Bill Rose>The white, the.</v>
+
+00:16:55.360 --> 00:17:02.750
+<v Mark Rosewater>Divvy mechanic putting things in piles and choosing piles like factor fiction is probably the most famous of the devil cards. Do you remember where that came from?</v>
+
+00:17:04.320 --> 00:17:09.070
+<v Bill Rose>Off the top it it like Joe's? I think Joel was doing something with it.</v>
+
+00:17:09.280 --> 00:17:12.950
+<v Mark Rosewater>I mean, I don't know where, I don't know where it came from. I'm asking you, I don't remember where it came from.</v>
+
+00:17:13.000 --> 00:17:17.730
+<v Bill Rose>I don't I know so I know that I didn't. I did not create.</v>
+
+00:17:17.740 --> 00:17:19.110
+<v Mark Rosewater>It yeah, I didn't create it.</v>
+
+00:17:19.260 --> 00:17:30.140
+<v Bill Rose>I, I, I associated my I could be wrong. Somebody else could have created and I could have found it through Joel, but I, I think Joel did that</v>
+
+00:17:31.580 --> 00:17:32.150
+<v Bill Rose>OK.</v>
+
+00:17:32.160 --> 00:17:36.070
+<v Mark Rosewater>Sorry, I'm not as interested. I didn't know. I didn't remember who made that I.</v>
+
+00:17:36.280 --> 00:17:46.710
+<v Bill Rose>Ohh, you know what if some if a former designer is listening to this podcast and I'm wrong, I apologize, but that's that's like off the top of my head. I haven't thought about it in years.</v>
+
+00:17:46.780 --> 00:17:49.130
+<v Mark Rosewater>I can imagine, like Kelly going, I made them.</v>
+
+00:17:49.580 --> 00:17:54.070
+<v Bill Rose>I couldn't. You know what? Like if Mike made it, I wouldn't have been surprised.</v>
+
+00:17:54.080 --> 00:17:56.010
+<v Mark Rosewater>Like, yeah, Mike could have easily made them, obviously.</v>
+
+00:17:56.080 --> 00:18:00.130
+<v Bill Rose>Yeah, yeah, yeah. I mean, it's it's it's a really good mechanic. Yeah.</v>
+
+00:18:00.900 --> 00:18:13.160
+<v Bill Rose>You know, it's the way that both of them kind of like it's the type of mechanic that they both would think in that, in that design space interests them. Yeah. And it was, you know, it was a real, it was a nice splashy mechanic.</v>
+
+00:18:14.810 --> 00:18:20.000
+<v Mark Rosewater>Yeah, it was a, it was. I mean, it wasn't cycled or anything. It was kind of just sprinkled about the satin like.</v>
+
+00:18:20.070 --> 00:18:27.920
+<v Bill Rose>Well, was you couldn't do a lot like it's one of those where I I, I think that it was a a</v>
+
+00:18:28.760 --> 00:18:38.330
+<v Bill Rose>of more love mechanic and a splashier mechanic with just a few cards. Yeah. Like if we did 20, if we did 20 cards, like it would have just been a pain, yes.</v>
+
+00:18:39.380 --> 00:18:40.270
+<v Mark Rosewater>OK, so Bell.</v>
+
+00:18:40.980 --> 00:18:41.650
+<v Bill Rose>What?</v>
+
+00:18:43.020 --> 00:18:47.310
+<v Mark Rosewater>What is your name of Let's talk about some cards making some cards so.</v>
+
+00:18:47.400 --> 00:18:47.650
+<v Bill Rose>Oh my.</v>
+
+00:18:47.660 --> 00:18:49.090
+<v Mark Rosewater>God, when you think of invasion.</v>
+
+00:18:50.090 --> 00:18:53.740
+<v Bill Rose>Did you do any card games? Give me some names of invasion I don't even like.</v>
+
+00:18:55.720 --> 00:18:56.290
+<v Mark Rosewater>OK, I'll.</v>
+
+00:18:56.300 --> 00:18:57.660
+<v Bill Rose>Tell this for everything.</v>
+
+00:18:57.840 --> 00:18:59.490
+<v Mark Rosewater>I'll give you I'll give you some names of cards here.</v>
+
+00:18:59.560 --> 00:19:22.550
+<v Bill Rose>One of the things that I like, one, I'm bad with names, and two, I would remember the play test name, so even after a card was published, I would still refer to it by the playtest game. And then my friends who were not part of Magic would be, what are you talking about? I'd be like scared. And they be like, there's no card like that. And it's like, ohh, OK, I'll give you a real name.</v>
+
+00:19:22.660 --> 00:19:26.010
+<v Mark Rosewater>So OK, so I'm going to name just some famous cards. I'm gonna do gold card just</v>
+
+00:19:26.080 --> 00:19:45.050
+<v Mark Rosewater>this that's known for multi color and we'll see if either you or I remember where the card came from so and I'll read the cards for the audience who might know the card is so armadillo cloak 1 green white. It's an enchant creature enchantress plus 2 + 2 and has trample. Whenever Chan creature deals damage, you gain that much life. So it has something very similar to life. Like</v>
+
+00:19:45.880 --> 00:19:47.920
+<v Mark Rosewater>do you remember where Armadillo came from?</v>
+
+00:19:50.000 --> 00:19:51.830
+<v Bill Rose>I I don't,</v>
+
+00:19:52.820 --> 00:20:16.450
+<v Bill Rose>it's the type of design I could do, but I don't remember doing it. I do remember pushing on people of like we enchantments are terrible. We just keep making terrible, terrible creature enchantments. And I want invasion to have really good increase. So it could be like maybe I said I want really good creature enchantments. And then you made Armadillo clerk because that's.</v>
+
+00:20:17.230 --> 00:20:19.560
+<v Bill Rose>That design cycle happened a lot.</v>
+
+00:20:19.620 --> 00:20:22.460
+<v Mark Rosewater>Yeah, I think, I would say, I think I might have made armadillo cloak.</v>
+
+00:20:22.710 --> 00:20:27.420
+<v Bill Rose>Come back the next day and go like, here it is and I'd be like perfect.</v>
+
+00:20:28.350 --> 00:20:28.720
+<v Mark Rosewater>Yeah, it.</v>
+
+00:20:28.730 --> 00:20:29.040
+<v Bill Rose>Seems.</v>
+
+00:20:29.050 --> 00:20:37.530
+<v Mark Rosewater>Rememory it seems very much like, OK I need a green light aura. What does green add to the picture? What does white add to the picture? Ohh yeah that seems like goes.</v>
+
+00:20:37.540 --> 00:20:43.570
+<v Bill Rose>Together, like invasion, we were definitely trying to make creature or as good,</v>
+
+00:20:45.410 --> 00:20:54.420
+<v Bill Rose>right? Like, you know, does Invasion Not like one of the first sets that just had good, I won't say across the board, but we had some good, you know.</v>
+
+00:20:54.470 --> 00:20:54.960
+<v Mark Rosewater>Yeah.</v>
+
+00:20:55.770 --> 00:20:56.840
+<v Bill Rose>Good creature wars.</v>
+
+00:20:57.210 --> 00:20:57.720
+<v Mark Rosewater>OK,</v>
+
+00:20:59.060 --> 00:21:02.250
+<v Mark Rosewater>next see if you remember that this one Fires of Yavimaya</v>
+
+00:21:03.070 --> 00:21:10.590
+<v Mark Rosewater>one red and green enchantment creatures you control have haste, sacrifice fighters, Yama Tiger creature gets plus 2 + 2 and end of turn</v>
+
+00:21:12.440 --> 00:21:14.670
+<v Mark Rosewater>you remember. So I know one thing about this card.</v>
+
+00:21:16.090 --> 00:21:29.020
+<v Mark Rosewater>It was a cycle. I know that it was part of a cycle. This was the, this was the famous 1. Like this is the one that was good. But we had a, we had a whole cycle of enchantments that had a global effect, and then you could stack them to do something.</v>
+
+00:21:29.450 --> 00:21:39.080
+<v Bill Rose>Right. And again, it was just like, if you destroy my enchantment, I got something to to counter like I don't. Yeah, that one. I don't remember why we tried this cycle.</v>
+
+00:21:39.850 --> 00:21:41.870
+<v Mark Rosewater>Yeah, I think we were just trying to do something cool.</v>
+
+00:21:43.120 --> 00:21:45.550
+<v Mark Rosewater>Yes. OK, here's what.</v>
+
+00:21:45.620 --> 00:21:48.260
+<v Bill Rose>Times where we were like, I remember being like</v>
+
+00:21:49.210 --> 00:21:57.600
+<v Bill Rose>in some of our our better cards, maybe even more, or maybe we're powerful cards, but maybe not better designs where we were like, yeah, we, we had</v>
+
+00:21:58.200 --> 00:22:05.110
+<v Bill Rose>4/5 of a cycle and we were like, we need a common card that's a creature enchantment. That's these two colors. Next</v>
+
+00:22:06.400 --> 00:22:08.090
+<v Bill Rose>we'd go and put it together.</v>
+
+00:22:08.580 --> 00:22:15.770
+<v Mark Rosewater>OK here, here's one that I think I think this is you absorb. So it's white, blue, blue counter target spell, you gain 3 life.</v>
+
+00:22:19.620 --> 00:22:21.590
+<v Bill Rose>I to be honest, I don't.</v>
+
+00:22:21.600 --> 00:22:26.870
+<v Mark Rosewater>Remember. And there was a mirror. There's a mirror, right? There's one where you gained 3 life and one where they lose 3 life.</v>
+
+00:22:27.770 --> 00:22:28.270
+<v Bill Rose>Yes.</v>
+
+00:22:29.120 --> 00:22:29.760
+<v Mark Rosewater>Um,</v>
+
+00:22:31.150 --> 00:22:32.980
+<v Mark Rosewater>well, I'll run across that in a second.</v>
+
+00:22:34.320 --> 00:22:36.940
+<v Bill Rose>He was black, yes, those kind of like.</v>
+
+00:22:37.230 --> 00:22:40.040
+<v Mark Rosewater>I think there was. I think that was your design. By the way, that's my memory.</v>
+
+00:22:40.050 --> 00:22:43.920
+<v Bill Rose>Of it like I mean it makes sense. I like the mirror designs.</v>
+
+00:22:45.560 --> 00:22:50.860
+<v Bill Rose>Like if I could do like the ad, we'll we'll, we'll lose 3 life. We'll gain 3 life back and forth.</v>
+
+00:22:51.550 --> 00:22:53.260
+<v Bill Rose>What was the What was the blue black one?</v>
+
+00:22:53.270 --> 00:22:55.020
+<v Mark Rosewater>With the undermine, it's called Undermine.</v>
+
+00:22:55.870 --> 00:22:59.380
+<v Mark Rosewater>Yeah. Blue blue black counter target spell. Troll loses 3 life. It was a mirror.</v>
+
+00:23:00.020 --> 00:23:01.070
+<v Mark Rosewater>It was a straight up mirror.</v>
+
+00:23:02.160 --> 00:23:02.570
+<v Bill Rose>Right.</v>
+
+00:23:03.980 --> 00:23:05.990
+<v Mark Rosewater>OK, do you remember the Dragons?</v>
+
+00:23:07.420 --> 00:23:29.410
+<v Mark Rosewater>So the Dragons are cycle, so I'll just I'll read one of them the closest the perjurer 3 generic blue black red. It's a creature, a dragon legend flying 66 flying. When Crosis the purger deals combat damage to player, you may pay 2 black. If you do choose a color, that player reveals his hand and discards all colors, all cards of that color from it.</v>
+
+00:23:30.180 --> 00:23:30.630
+<v Bill Rose>Yes.</v>
+
+00:23:31.420 --> 00:23:42.950
+<v Mark Rosewater>Do you have any memory? So these are all six creatures. They all cost 6 mana, three generic, and three of the appropriate color. They all flew and then when they hit you, I think all of you spent two and a color to do some effect.</v>
+
+00:23:43.000 --> 00:23:44.470
+<v Bill Rose>Yeah, we we cycled them.</v>
+
+00:23:44.520 --> 00:23:45.630
+<v Mark Rosewater>Yeah, we cycled them.</v>
+
+00:23:45.680 --> 00:23:48.530
+<v Bill Rose>Because we wanted, and I remember there was 1,</v>
+
+00:23:49.450 --> 00:23:50.480
+<v Bill Rose>um,</v>
+
+00:23:53.610 --> 00:23:58.820
+<v Bill Rose>like at first, like they were gonna make the black, red, green dragon not fly. But we</v>
+
+00:23:59.580 --> 00:24:00.800
+<v Bill Rose>we said no to that.</v>
+
+00:24:00.810 --> 00:24:01.510
+<v Mark Rosewater>Yeah.</v>
+
+00:24:02.530 --> 00:24:09.940
+<v Bill Rose>But yeah, no, I don't remember. I specifically, I do remember like we wanted, we wanted Dragons, we wanted to make</v>
+
+00:24:11.490 --> 00:24:22.150
+<v Bill Rose>sort of more expensive three colors so that your deck would work. Umm now like the CDE cards are are fun to play with at times, but they're they're really hard to balance.</v>
+
+00:24:23.670 --> 00:24:35.240
+<v Mark Rosewater>OK, here's a weird one. Coalition V3 colonists. White, blue, black, red green sorcery. You win the game if you control land of each basic land type in a creature of each color.</v>
+
+00:24:36.410 --> 00:24:38.560
+<v Bill Rose>I believe that came from spectral chaos.</v>
+
+00:24:38.610 --> 00:24:39.920
+<v Mark Rosewater>Did that come from Central Chaos?</v>
+
+00:24:40.230 --> 00:24:48.410
+<v Bill Rose>I do believe that came from spectral chaos. Again, I'm not I, I, I'm not gonna say I'm 100% certain, but I believe that came from spectral chaos.</v>
+
+00:24:48.650 --> 00:24:50.480
+<v Mark Rosewater>Yeah, that's, that's a good guess.</v>
+
+00:24:50.710 --> 00:24:53.280
+<v Bill Rose>I don't know if you remember like I don't even</v>
+
+00:24:54.400 --> 00:25:04.540
+<v Bill Rose>back in the day when we were designing Mirage and Ice Age, we always designed an anti card and we always designed an alternative victory card.</v>
+
+00:25:05.260 --> 00:25:05.800
+<v Mark Rosewater>OK.</v>
+
+00:25:06.580 --> 00:25:21.760
+<v Bill Rose>So that was just kind of like, I don't even know where it came from. Maybe it was something that Richard had said, but Ice Age, Mirage, Spectral Chaos, they all had these cards. I believe Marriage is the last set that was published with an anti card.</v>
+
+00:25:23.060 --> 00:25:26.130
+<v Mark Rosewater>Ah, yeah, I think so around then.</v>
+
+00:25:26.580 --> 00:25:27.480
+<v Bill Rose>Yeah.</v>
+
+00:25:27.490 --> 00:25:29.010
+<v Mark Rosewater>Angie didn't last that long.</v>
+
+00:25:30.200 --> 00:25:31.460
+<v Mark Rosewater>It did not last that long.</v>
+
+00:25:32.930 --> 00:25:38.000
+<v Bill Rose>No, but keep in mind like spectral, like spectral chaos came in with an anti card.</v>
+
+00:25:38.050 --> 00:25:40.160
+<v Mark Rosewater>I'm sure it did right because there's an earlier set.</v>
+
+00:25:40.210 --> 00:25:44.160
+<v Bill Rose>Right, but it also came in with an alternative win condition.</v>
+
+00:25:44.710 --> 00:26:02.760
+<v Mark Rosewater>So this is where I'll just cuz So these are two popular cards, Captain Sisay and hand shift navigator. Captain Sisay 2 green white for a 22 legendary creature. Tap search your library for a legendary legendary card. Reveal that card, put in your hand and then shuffle your library. And Hannah was 1</v>
+
+00:26:02.840 --> 00:26:34.850
+<v Mark Rosewater>hand the ship navigator 1 white blue 12 legendary creature 1 white blue tap return target artifact or and shaman card for your graveyard to your hand. I made both of these cards. The reason they're in this set is we were trying to do all the weather like crew and I felt these two characters were multi colored. So I saved them for the multicolor set. So we didn't do them earlier. Like obviously Tempest introduced the weather like we were doing the crew along the times. And Captain Sisay was just a top down. She's the people that gathered together all the people for the crew.</v>
+
+00:26:34.950 --> 00:26:58.170
+<v Mark Rosewater>So I like the idea of her searching for a legend. And Hanna, ship's navigator. There was a card in antiquities that got you back or giving archaeologists that got you back an artifact. And I loved that card. And I said, I'm going to make a new, I'll give you an archaeologist and then we'll add an enchantments. Why not? And so that would just me remaking a card I loved and putting it on hand. I like the character of Hand a lot, so.</v>
+
+00:27:00.150 --> 00:27:03.530
+<v Bill Rose>School. Yes, I remember. I remember the</v>
+
+00:27:04.270 --> 00:27:09.900
+<v Bill Rose>you adding a lot. You and Mike Ryan, I think was writing. We're writing the story at the time.</v>
+
+00:27:09.970 --> 00:27:16.940
+<v Mark Rosewater>Ohh, well, we, we, we were at that point, we were no longer doing the story, but we, we had created the story Once Upon a time. So</v>
+
+00:27:18.950 --> 00:27:27.240
+<v Mark Rosewater>ohh, the other stuff, this little bit. So the story of the invasion, like when we made this set, we had no idea what story with like we weren't trying to make a set that was the invasion set, right?</v>
+
+00:27:27.630 --> 00:27:28.150
+<v Bill Rose>Right.</v>
+
+00:27:28.860 --> 00:27:41.160
+<v Bill Rose>Alright. Yeah. We were making a multicolor set back then. We, I mean, again, it's like we were in the dark ages. We like made the set and then we made the story and then we tried to make the match.</v>
+
+00:27:42.350 --> 00:27:45.340
+<v Mark Rosewater>Yeah, right. The set was not made at all with the</v>
+
+00:27:45.990 --> 00:27:47.100
+<v Mark Rosewater>with that in mind.</v>
+
+00:27:47.170 --> 00:27:50.020
+<v Bill Rose>It was. It was made to be multicolor and fun, just like,</v>
+
+00:27:50.860 --> 00:27:52.080
+<v Bill Rose>you know, standard magic.</v>
+
+00:27:53.860 --> 00:27:56.740
+<v Bill Rose>See, it's not not today's technology, that's for sure.</v>
+
+00:27:56.750 --> 00:27:58.570
+<v Mark Rosewater>Well, it was an earlier time.</v>
+
+00:27:58.640 --> 00:28:01.050
+<v Bill Rose>No, as I said, it was, you know, it, it, it,</v>
+
+00:28:02.700 --> 00:28:05.450
+<v Bill Rose>it was cutting technology for the moment.</v>
+
+00:28:05.780 --> 00:28:11.020
+<v Mark Rosewater>Yeah. I mean, like you look back in the Model T and like, hey, it's pretty impressive with modern, the Model T came out.</v>
+
+00:28:11.790 --> 00:28:17.960
+<v Bill Rose>It was like Invasion was state-of-the-art for 2000.</v>
+
+00:28:18.030 --> 00:28:24.890
+<v Mark Rosewater>So what is your memory of it coming out? What is your memory of invasion like? What do you remember of seeing the public interact with it?</v>
+
+00:28:27.330 --> 00:28:32.340
+<v Bill Rose>I just remember it, it, it came out was very positive.</v>
+
+00:28:33.620 --> 00:28:49.760
+<v Bill Rose>You know, I, I do remember if there is any grumblings, there is a little bit of grumbling on the pro tour because of the manabase and it made things more, a little bit more random. But but, but the general Magic fan was very, very happy with it.</v>
+
+00:28:50.760 --> 00:28:58.220
+<v Mark Rosewater>Yeah, it's funny looking back like we we really didn't understand manabase it like this. This set does not do the greatest job of giving the mana base you need to play in.</v>
+
+00:28:58.930 --> 00:29:23.560
+<v Bill Rose>I you know, one of one of my pure joys in play testing was to play like, well, like we would do a draft and to play A5 color deck and like on turn 6 to have a basic land of each color and to be casting a domain spell and to our player on the other side would just be wanted to strangle me.</v>
+
+00:29:25.780 --> 00:29:26.760
+<v Mark Rosewater>Yeah.</v>
+
+00:29:26.800 --> 00:29:33.910
+<v Bill Rose>No, for every story that that works out right, the I drew 3 swamps in an island and I have a handful of red and white cards.</v>
+
+00:29:35.380 --> 00:29:43.140
+<v Mark Rosewater>So I'm I'm almost to my desk here. So as we wrap up, any final thoughts of invasion, you know, I mean on the 20 plus years later.</v>
+
+00:29:44.460 --> 00:29:45.950
+<v Bill Rose>No, I, I think that</v>
+
+00:29:47.750 --> 00:29:49.300
+<v Bill Rose>invasion really,</v>
+
+00:29:50.210 --> 00:30:04.720
+<v Bill Rose>I don't know that we're going to go back or, you know, do Invasion 2, but I think it had a lot of positive influences on magic and on what we did with, with multicolor. Like I think it just it opened another door and like now</v>
+
+00:30:06.280 --> 00:30:13.830
+<v Bill Rose>that multicolor is just part of magic. I mean Can you imagine commander without multicolor? Like he would be careful,</v>
+
+00:30:15.590 --> 00:30:45.280
+<v Bill Rose>right? It's just, you know, I, you know, I look back on it and it's, it's, it's one of the, the invasion is one of the building blocks of magic. I think, you know, when you, when I look back, it the sets in the early days. If, if a, if a block didn't exist, how different would magic be? And some blocks had a lot of impact and some blocks didn't. And invasions won where invasion didn't exist. Magic would be very different today.</v>
+
+00:30:45.570 --> 00:30:45.950
+<v Mark Rosewater>Yeah, I.</v>
+
+00:30:45.960 --> 00:30:51.460
+<v Bill Rose>Agree. Multicolor kicker. Yeah, you know, split cards</v>
+
+00:30:52.580 --> 00:31:11.650
+<v Bill Rose>and everything else like double faced cards, sagas, like are they split cards? Well, not exactly, but I think split cards in my mind like unlocked the ability to think in that direction. So there is a lot of just, there's just a lot of positives with Invasion.</v>
+
+00:31:12.300 --> 00:31:20.950
+<v Mark Rosewater>Yeah, I agree. I I think there are certain sets that really sort of touchstone sets that really like a lot built off them. And I agree, I think Invasion is one of those sets.</v>
+
+00:31:21.130 --> 00:31:38.520
+<v Bill Rose>Testing at the time because we had all, we had all worked together and worked apart and we had all like led our own sets at different times. And I think it was like it was the one time, like, is this, is this the only set that you, me and Mike</v>
+
+00:31:39.190 --> 00:31:42.080
+<v Bill Rose>worked on together really as leads?</v>
+
+00:31:42.150 --> 00:31:51.360
+<v Mark Rosewater>For sure it's the only one the three of us alone did. I don't think the three of us even were on another team together. I'm other than there were some sense maybe that a lot for lots of people were on the all of us were on at some.</v>
+
+00:31:51.370 --> 00:32:08.380
+<v Bill Rose>Point, but I mean, everybody worked on everything and I was like, you know, at some point I was like overseeing all sets. But yeah, I mean, invasion it's it's it's funny. It's like from the early days, the big like you, me and Mike got together. Yeah. You know, it makes me go back in hindsight if like, why didn't we ever do that again?</v>
+
+00:32:09.140 --> 00:32:11.250
+<v Mark Rosewater>No, I don't know.</v>
+
+00:32:11.260 --> 00:32:18.310
+<v Bill Rose>You know, we were all like off leading stuff and doing things. So yeah, that was it was good times, good times, good set, good memories.</v>
+
+00:32:18.580 --> 00:32:29.270
+<v Mark Rosewater>OK, well with that I'm now at my desk, so we all know that means means the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you, Bill, for being on the show.</v>
+
+00:32:29.340 --> 00:32:31.270
+<v Bill Rose>Hey, thanks for having me, Mark.</v>
+
+00:32:31.320 --> 00:32:36.250
+<v Mark Rosewater>It's to be honest, I have so much fun just talking all the time with people, so it's just a lot of fun.</v>
+
+00:32:36.760 --> 00:32:39.310
+<v Bill Rose>It's fun. It's so much I didn't even remember.</v>
+
+00:32:40.570 --> 00:32:44.820
+<v Mark Rosewater>OK. Well, thanks Bill and everyone. I will see you next time. Bye bye.</v>

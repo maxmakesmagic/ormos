@@ -198,13 +198,11 @@ Until then, may your Shrines shine.
 
 ##### #747: Dawn Murin
 
-##### #747: Dawn Murin
-
 32:04
 
 In this podcast, I talk with Dawn Murin, one of the art directors for *Magic*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork747_dawnmurin_6Ydsn28H.mp3)
+[Listen and read the transcript](/podcasts/8f042b77f9cb18b652f3cedd422c08d305cfa2442cadcc2c1fe32aca71028226) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork747_dawnmurin_6Ydsn28H.mp3)
 
   
 
@@ -212,14 +210,12 @@ In this podcast, I talk with Dawn Murin, one of the art directors for *Magic*.
 
 ##### #748: Blake Rasmussen
 
-##### #748: Blake Rasmussen
-
 30:11
 
 In this podcast, I talk with Blake Rasmussen, one of the people in charge of communications for *Magic*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork748_blakerasmussen_gs62Yhs0.mp3)
+[Listen and read the transcript](/podcasts/1492f9a48dfb2c63842b870edf58db7f631ffb295886826a9798aa50ca838d34) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork748_blakerasmussen_gs62Yhs0.mp3)
 
-*   [**Episode 746**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork746_briantinsman_7Hdu82ju.mp3) Brian Tinsman
-*   [**Episode 745**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork745_matttabak_pjwj99Ed.mp3) Matt Tabak
-*   [**Episode 744**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork744_eriklauer_Ke3u8eUd.mp3) Erik Lauer
+*   [**Episode 746**](/podcasts/d1cc3930a2d53a8fd4b88357bb0252769e96f712ef71856b5d99a2c2df2267ad) Brian Tinsman · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork746_briantinsman_7Hdu82ju.mp3)
+*   [**Episode 745**](/podcasts/542da04c56fc5ca4908afd20d02d05ac2c2a20de02a0113bcd5687024416d58b) Matt Tabak · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork745_matttabak_pjwj99Ed.mp3)
+*   [**Episode 744**](/podcasts/6af5e5d625632bb90edfe62feb6f620bde1172ae8bf93c94f5cedc8ee8f8938f) Erik Lauer · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork744_eriklauer_Ke3u8eUd.mp3)

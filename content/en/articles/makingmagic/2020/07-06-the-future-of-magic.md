@@ -218,13 +218,11 @@ Until then, may you dream of where you want the game to go.
 
 ##### #753: Gaby Spartz
 
-##### #753: Gaby Spartz
-
 31:07
 
 In this podcast, I talk with Gaby Spartz about streaming and doing commentary.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork753_gabyspartz_sYbs832s.mp3)
+[Listen and read the transcript](/podcasts/6832cbdc8b6c5373298b3f8c59cf565cc9512777706d17200e0e367b29fd3ad7) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork753_gabyspartz_sYbs832s.mp3)
 
   
 
@@ -232,14 +230,12 @@ In this podcast, I talk with Gaby Spartz about streaming and doing commentary.
 
 ##### #754: Cedric Phillips
 
-##### #754: Cedric Phillips
-
 31:04
 
 In this podcast, I talk with Cedric Phillips about streaming and doing commentary.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork754_cedricphillips_sjsYg72s.mp3)
+[Listen and read the transcript](/podcasts/d52f87fed42dac75ed8587941a62ce350298647a578501b19c7d95d584bb3ed3) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork754_cedricphillips_sjsYg72s.mp3)
 
-*   [**Episode 752**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork752_aprilking_ksYw82uY.mp3) April King
-*   [**Episode 751**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork751_christinesprankle_s29UshaA.mp3) Christine Sprankle
-*   [**Episode 750**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork750_skaffelias_j12SdP20.mp3) Skaff Elias
+*   [**Episode 752**](/podcasts/c86b5cadbe7091dfd0e8cd60c719ec69930d2ec65fb24001dcaadb8c272a588a) April King · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork752_aprilking_ksYw82uY.mp3)
+*   [**Episode 751**](/podcasts/7fa4c2b79c53bcc4fcc698aae9314a44efa4251ba14d3a6482e4d2872bdec0bb) Christine Sprankle · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork751_christinesprankle_s29UshaA.mp3)
+*   [**Episode 750**](/podcasts/6e009c2422794e5d050804f38bd2d3bfc86a0dffa103311d5c6f5b314f6b186a) Skaff Elias · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork750_skaffelias_j12SdP20.mp3)

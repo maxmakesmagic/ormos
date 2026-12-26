@@ -1,0 +1,685 @@
+WEBVTT
+
+00:00:01.750 --> 00:00:16.790
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so I've been doing a lot of interviews now and I have a a very fun interview. So it is Richard Garfield.</v>
+
+00:00:17.810 --> 00:00:20.140
+<v Richard Garfield>Hi, this is Richard.</v>
+
+00:00:20.410 --> 00:00:42.000
+<v Mark Rosewater>So I've been doing a bunch of these interviews and I you are my number one request. By the way, back when my interviews were all people that were writing in my car with me, people used to request you being on my podcast and I'm like, Richard doesn't live anywhere near me. So this doesn't work. But now that we have a chance to do on the phone, so the coronavirus, some good will come of it. I finally get interview you.</v>
+
+00:00:42.850 --> 00:00:44.990
+<v Richard Garfield>Ohh, OK well happy.</v>
+
+00:00:45.000 --> 00:01:09.480
+<v Mark Rosewater>To be here. OK, so I thought it would be fun. I get a lot of questions from the public and a lot of them I know the answers for the things that I worked on, but I get a lot of questions about alpha and magic in general that I I don't know the answers because they were something you did. So I thought I would ask you all about alpha and just some questions that I get all the time. OK, OK. So question number one, why 5 colors?</v>
+
+00:01:11.740 --> 00:01:12.350
+<v Richard Garfield>Ohh,</v>
+
+00:01:13.660 --> 00:01:43.820
+<v Richard Garfield>Five colors. It's it's rooted in games that I was making in the early 80s of some friends and I were making a bunch of card games based on based on each other. And one, there was a book that was going around then called The Master of the Five Magics. I think it was. Now, I never read it, but one of my friends did. And so that probably is where the number 5 came from originally.</v>
+
+00:01:44.150 --> 00:02:07.710
+<v Richard Garfield>I probably would have changed it, except it works really well for a lot of things. So the the way the that you can get this interesting arrangement of allies and enemies you can't do for it just becomes a lot more predictable. But there's so many different combinations with five that works really nicely.</v>
+
+00:02:08.740 --> 00:02:11.280
+<v Mark Rosewater>So we're all was it always those five colors?</v>
+
+00:02:12.830 --> 00:02:15.280
+<v Richard Garfield>Uh, yes, yes, it was always those five colors.</v>
+
+00:02:16.670 --> 00:02:24.200
+<v Richard Garfield>There were some earlier prototypes where I began relating the colors to the lands, and it was always</v>
+
+00:02:24.870 --> 00:02:31.610
+<v Richard Garfield>those lands as well. I think I might have done something different for islands for a while</v>
+
+00:02:32.260 --> 00:02:41.720
+<v Richard Garfield>for blue because it felt weird that that you had some a bunch of land that could be connected in one type that wasn't really connected. So but I forget what it was.</v>
+
+00:02:42.980 --> 00:02:45.950
+<v Richard Garfield>Maybe lakes. I don't know if it had something to do with water so.</v>
+
+00:02:46.040 --> 00:02:50.570
+<v Mark Rosewater>OK. OK. So next question, why 20 life?</v>
+
+00:02:52.180 --> 00:03:14.810
+<v Richard Garfield>Uh, yeah, I don't know, 20 Life was just the, the very first number that that I put down and it gave a good, good game length and so entirely intuition and the rest of the game was probably designed largely around it. So it ends up becoming the best choice retroactively.</v>
+
+00:03:15.090 --> 00:03:17.080
+<v Mark Rosewater>You didn't try any other life total.</v>
+
+00:03:18.400 --> 00:03:32.580
+<v Richard Garfield>I mean, after after the game was well play tested and it was definitely going to be 20 life. We did play around with the 10 life and 30 life and 40 life just as variant so and they were interesting but</v>
+
+00:03:33.970 --> 00:03:37.800
+<v Richard Garfield>but but twenty were was was work.</v>
+
+00:03:37.810 --> 00:03:42.460
+<v Mark Rosewater>Really. Well, OK, next question, why 7 card hand?</v>
+
+00:03:47.820 --> 00:03:49.910
+<v Richard Garfield>That that's a good question.</v>
+
+00:03:51.370 --> 00:03:57.030
+<v Richard Garfield>That's probably something in my game that I was thinking of where 7 was standard.</v>
+
+00:03:58.310 --> 00:03:59.000
+<v Richard Garfield>Um,</v>
+
+00:04:00.710 --> 00:04:02.240
+<v Richard Garfield>I can't think of what it was though.</v>
+
+00:04:02.760 --> 00:04:06.130
+<v Mark Rosewater>Did did you ever try anything other than 7 or 7 is what you tried and that's what you stayed with?</v>
+
+00:04:06.850 --> 00:04:09.020
+<v Richard Garfield>7 is what I tried and that's what I stayed with.</v>
+
+00:04:11.610 --> 00:04:15.200
+<v Richard Garfield>I in my games I often</v>
+
+00:04:16.710 --> 00:04:32.950
+<v Richard Garfield>take these numbers by intuition so so for example my recent game Keyforge has 6 card hands and I pick 6 early and I have no idea why I did it and it just works pretty well for that game.</v>
+
+00:04:33.980 --> 00:04:43.330
+<v Mark Rosewater>OK, OK, so next one, why a 40 card deck? And just to remind the audience, originally in Magic's original rules, it was a 40 card deck. It later became 60.</v>
+
+00:04:45.530 --> 00:05:14.940
+<v Richard Garfield>That one I can actually, I actually have a, a, a reason that doesn't just say I forget or it was intuition. In the early days, we expected people to get one deck and maybe, maybe a booster or two, but we didn't expect people as a rule to get a lot more than that. We we saw the upper end purchasers we thought would be like 5 decks. So 40 cards</v>
+
+00:05:15.020 --> 00:05:19.890
+<v Richard Garfield>is just, if you're get you're 60 card deck and you strip down, how</v>
+
+00:05:21.330 --> 00:05:45.660
+<v Richard Garfield>where do you end up? It has to be so 60 is unreasonable because then you gotta play your entire purchase. 40 cards allows you to strip down to something which is it wouldn't be playable by these days standards. But back in that in those it was fine. So and then we wanted to be as large as possible because I didn't want to. Because the more cards in your deck, the more variety you have.</v>
+
+00:05:46.050 --> 00:05:51.050
+<v Mark Rosewater>Just remind from the audience may not know this. When Magic first was sold, it was not only sold in 15</v>
+
+00:05:51.140 --> 00:05:54.160
+<v Mark Rosewater>our boosters, but also 60 card decks. That's what Richard was talking about.</v>
+
+00:05:54.690 --> 00:05:55.960
+<v Richard Garfield>That is what I'm talking about.</v>
+
+00:05:56.670 --> 00:06:02.530
+<v Mark Rosewater>OK, next let's talk a little bit about the card types. So Magic started with seven card types.</v>
+
+00:06:04.100 --> 00:06:09.770
+<v Mark Rosewater>So it started with artifact, creature, enchantment, land, sorcery, instant and interrupt.</v>
+
+00:06:10.830 --> 00:06:14.600
+<v Mark Rosewater>So which what what Carter came first? Creature Land.</v>
+
+00:06:15.890 --> 00:06:25.420
+<v Richard Garfield>Land, Land, and I mean land, creature and spell were pretty much all all at once. They were packaged. Deal.</v>
+
+00:06:25.490 --> 00:06:25.970
+<v Mark Rosewater>OK.</v>
+
+00:06:27.670 --> 00:06:35.510
+<v Richard Garfield>The if I had to put an order on it as a land creature spell, but the. But the idea that</v>
+
+00:06:37.010 --> 00:06:46.970
+<v Richard Garfield>the land was what you paid for, what you used to pay for your cards, was the dawn of Magic as it exists today. And</v>
+
+00:06:47.810 --> 00:07:03.920
+<v Richard Garfield>I wanted two types of cards, one which stayed in play and had was an investment in the future, but didn't pay off immediately. And that's what a creature is. And one that had an effect right now, but then it wasn't there anymore, and that was what a spell was.</v>
+
+00:07:05.350 --> 00:07:10.800
+<v Mark Rosewater>Spell originally sorcerer wasn't an instant, meaning could you at anytime or was it limited in the first version?</v>
+
+00:07:11.590 --> 00:07:16.310
+<v Richard Garfield>I think the probably the very first version I was, they were all</v>
+
+00:07:18.930 --> 00:07:19.690
+<v Richard Garfield>umm,</v>
+
+00:07:22.520 --> 00:07:30.690
+<v Richard Garfield>I probably distinguish between those really early because I know I had things like counterspells. You obviously have to play those at any time. And I have things like</v>
+
+00:07:32.080 --> 00:07:36.370
+<v Richard Garfield>fireballs which you could play as an instant or tsunami or whatever. But</v>
+
+00:07:37.760 --> 00:07:44.970
+<v Richard Garfield>so probably, probably that was very early. And if I had to pick one, I don't know, probably instant, OK,</v>
+
+00:07:45.830 --> 00:07:58.680
+<v Richard Garfield>But it was clear you needed if you wanted to have it so you could do something on other people's terms, which I did with again counterspell that you needed, you needed two different classes of of spell.</v>
+
+00:07:58.770 --> 00:08:02.340
+<v Mark Rosewater>How early did that come in? Instant sorcery? How early did that happen?</v>
+
+00:08:03.820 --> 00:08:34.000
+<v Richard Garfield>Boy, very early probably I, I, I'm, I guess I'm guessing the 1st 128 card, the very, very first version of Magic, which looks like modern Magic. I called alpha Magic, which is confusing because later on is something we published, but that was 120 cards done on like half of each one was maybe half a three by 5 card. And and I would split it into two parts and play. And so we each get a random 60,</v>
+
+00:08:34.100 --> 00:08:41.710
+<v Richard Garfield>60 cards from this deck. And in that there were there were instances and and and sorcerers.</v>
+
+00:08:42.180 --> 00:08:47.510
+<v Mark Rosewater>OK, but in that original version there was creatures land, instant sorcery, but none of the other car types existed yet.</v>
+
+00:08:47.600 --> 00:08:49.250
+<v Richard Garfield>There was probably artifacts too.</v>
+
+00:08:49.780 --> 00:08:51.330
+<v Mark Rosewater>OK, well how artifacts come about?</v>
+
+00:08:51.600 --> 00:08:53.410
+<v Richard Garfield>Artifacts, artifacts</v>
+
+00:08:55.170 --> 00:09:25.260
+<v Richard Garfield>are less certainly like the others. I think we're kind of at the same time. It's like building a building a bridge. You, you kind of got to do it, you know, all at once. But but the artifacts probably did come a little later, even though it was in there at the very beginning. Again, they, these these are things where I wanted something that was going to be a long term payback for the player, which creatures are, but they weren't going to be creatures so they could explore other mechanics</v>
+
+00:09:25.580 --> 00:09:26.980
+<v Richard Garfield>and that's where artifacts were.</v>
+
+00:09:27.780 --> 00:09:30.050
+<v Mark Rosewater>OK, but the artifacts predated enchantments.</v>
+
+00:09:31.400 --> 00:09:35.950
+<v Richard Garfield>No, no, enchantments were probably before that. Also, I forgot about treatments.</v>
+
+00:09:36.260 --> 00:09:40.070
+<v Mark Rosewater>OK, so didn't champions come first or artifacts come first? Do you remember?</v>
+
+00:09:41.350 --> 00:09:42.090
+<v Richard Garfield>Go to come first.</v>
+
+00:09:42.180 --> 00:09:51.550
+<v Mark Rosewater>OK, So what what prompted enchantments? Like So what you were playing with creatures and spells and land what what got you to enchantments in the first place?</v>
+
+00:09:53.090 --> 00:09:55.380
+<v Richard Garfield>I I think probably something</v>
+
+00:09:56.870 --> 00:09:59.130
+<v Richard Garfield>and exploring what you could do with the spell.</v>
+
+00:10:00.450 --> 00:10:04.820
+<v Richard Garfield>It's natural to come up with effects like, well, I'd like to spell to make my creature bigger.</v>
+
+00:10:06.090 --> 00:10:24.210
+<v Richard Garfield>So call it call it giant Growth. And then then it'll go away if it's an instant. But what if it was permanent? And then the and then say, well, you can make it permanent, but that's a problem for memory. So let's use the spell to remind us what's been done, and that that's where the enchantment comes from.</v>
+
+00:10:24.880 --> 00:10:30.650
+<v Mark Rosewater>So when you made in shamans, do you think they first were global in shamans or they were like aura sitting on things?</v>
+
+00:10:31.570 --> 00:10:34.620
+<v Richard Garfield>I think there will probably both. I'd have to go back and check.</v>
+
+00:10:36.100 --> 00:10:41.430
+<v Richard Garfield>I know that there were things like in the very the very beginning there things like circle of protections, which are</v>
+
+00:10:43.610 --> 00:10:46.170
+<v Richard Garfield>that's like that's</v>
+
+00:10:46.960 --> 00:10:53.810
+<v Richard Garfield>not, I mean, that's that's not neither sitting on anything particular nor is a global since it only effects one player or would you consider that global?</v>
+
+00:10:54.160 --> 00:10:59.430
+<v Mark Rosewater>Global, when we in the game term global just means it has a general effect that's considered global.</v>
+
+00:11:01.350 --> 00:11:08.920
+<v Mark Rosewater>Yes, some enchantments affect everybody, but when we use global, it just means it's a it's a effect that's not located to one thing.</v>
+
+00:11:09.090 --> 00:11:14.000
+<v Richard Garfield>Yeah, I'm pretty sure. Very beginning, very beginning. There were circles of protection. There was things like karma</v>
+
+00:11:15.480 --> 00:11:18.720
+<v Richard Garfield>and things like unholy strength in holy strength.</v>
+
+00:11:19.710 --> 00:11:22.720
+<v Mark Rosewater>So you bring up Karma where color hosers very early.</v>
+
+00:11:23.760 --> 00:11:24.760
+<v Richard Garfield>They were, yeah.</v>
+
+00:11:25.830 --> 00:11:26.240
+<v Mark Rosewater>OK,</v>
+
+00:11:27.780 --> 00:11:43.880
+<v Mark Rosewater>OK, so let's talk a little bit about interrupt. When when an interrupt show up. Ohh, for real quickly, just for the audience, because some of the audience does not know whether world an interrupt is early, early magic counter spells and things that couldn't be reacted to except by other interrupts or a different card type called interrupt. Sorry. Go ahead, Richard.</v>
+
+00:11:44.150 --> 00:11:58.520
+<v Richard Garfield>Yeah, interrupt was certainly the one that came last, and it came as a consequence of beginning to look under the hood at the timing of certain things in the game, like playing cards</v>
+
+00:11:58.590 --> 00:12:28.600
+<v Richard Garfield>and counter spelling and and and other things and realize that that some things had to be faster than other things. Some some instance had to be faster than other instance, otherwise you couldn't counterspell them. That was what we were thinking, what I was thinking at the time, and I talked myself into believing that really to make it work, you needed, you needed something at an interrupt speed, something that was faster than an instant later on, you know,</v>
+
+00:12:28.680 --> 00:12:32.660
+<v Richard Garfield>decided with, with proper timing and so forth that we didn't actually have to go there</v>
+
+00:12:34.130 --> 00:12:37.550
+<v Richard Garfield>once we started doing the stack, I guess, and more formal terms.</v>
+
+00:12:37.600 --> 00:12:38.190
+<v Mark Rosewater>Yes.</v>
+
+00:12:39.080 --> 00:12:43.330
+<v Mark Rosewater>OK. So next, let's talk a little bit about Evergreen keywords.</v>
+
+00:12:44.330 --> 00:12:49.550
+<v Mark Rosewater>So we'll start with flying. So my guess is flying was the first keyword. It's my guess.</v>
+
+00:12:51.090 --> 00:12:53.410
+<v Richard Garfield>Uh, I think that's right, yeah.</v>
+
+00:12:54.770 --> 00:12:59.900
+<v Mark Rosewater>With that Jeff Flake and with that just solely flavor, like it makes sense people can't black birds or something.</v>
+
+00:13:00.090 --> 00:13:13.620
+<v Richard Garfield>Yeah, well, a lot of, a lot of my design in general, when I once I've got a theme for the game I'm working on, I, I begin to think about what I want</v>
+
+00:13:14.940 --> 00:13:45.150
+<v Richard Garfield>what, what is in that theme and how it should be reflected in the game. And so, you know, when, when you start saying, OK, I'm gonna have a, a game where Wizards or casting spells at each other and they're summoning creatures. What are the different characteristics that create, you know, what sort of creatures are you going with? I came up with a bunch that that pretty clearly they're defining characteristic was that they flew and that and, and, and so I tried to figure out what that would mean within the context of this game</v>
+
+00:13:45.470 --> 00:13:47.800
+<v Richard Garfield>and and came up with the no blocking rule.</v>
+
+00:13:48.610 --> 00:13:49.280
+<v Mark Rosewater>OK,</v>
+
+00:13:50.700 --> 00:14:06.100
+<v Mark Rosewater>so I'm gonna list all the creature keywords that were there in alpha and I'm curious what flying. My guess was flying came first, so I'm going to name them and tell me what you think is the second one. First strike, trample protection, regeneration, banding and land walk.</v>
+
+00:14:12.620 --> 00:14:13.820
+<v Richard Garfield>I would say.</v>
+
+00:14:16.270 --> 00:14:16.900
+<v Richard Garfield>I would say</v>
+
+00:14:18.950 --> 00:14:32.200
+<v Richard Garfield>probably weirdly, regeneration might have been because again, it was something where creatures in the, in these games, in these worlds regenerate and I was trying to figure out what that would mean.</v>
+
+00:14:33.610 --> 00:14:46.200
+<v Richard Garfield>So, uh, but land walk came very early. Land walk could have been second because once once I had the flying mechanic, it becomes a very natural mechanic</v>
+
+00:14:46.900 --> 00:15:06.750
+<v Richard Garfield>to explore. So regeneration would have been a power designed based on the the world and land walk would definitely have been one which is designed from mechanics. So that's an example of the two different directions you're designing from world or mechanics.</v>
+
+00:15:07.520 --> 00:15:09.570
+<v Richard Garfield>Um, the both of those are pretty early,</v>
+
+00:15:12.340 --> 00:15:15.110
+<v Richard Garfield>I think. Yeah, first strike probably would have been pretty, pretty late.</v>
+
+00:15:15.980 --> 00:15:16.660
+<v Mark Rosewater>OK.</v>
+
+00:15:17.430 --> 00:15:18.270
+<v Richard Garfield>And.</v>
+
+00:15:18.480 --> 00:15:19.230
+<v Mark Rosewater>Trample.</v>
+
+00:15:19.640 --> 00:15:25.330
+<v Richard Garfield>Trample. Trample was probably pretty early I think. I think I had this</v>
+
+00:15:26.650 --> 00:15:30.400
+<v Richard Garfield>probably before 1st strike but but yeah.</v>
+
+00:15:31.690 --> 00:15:34.240
+<v Mark Rosewater>When did banding happen? You think for that later?</v>
+
+00:15:34.850 --> 00:15:35.580
+<v Richard Garfield>Banding,</v>
+
+00:15:38.830 --> 00:15:40.280
+<v Richard Garfield>bending was</v>
+
+00:15:40.970 --> 00:15:50.650
+<v Richard Garfield>probably it was on the later side as well. And that was one that was being driven from the world point of view, not a mechanical, which is why it's so</v>
+
+00:15:51.320 --> 00:16:11.890
+<v Richard Garfield>sort of pieced together because I had this idea of what what I was looking for. I wanted creatures to be able to team up in some way and and was trying to figure out a mechanical method for them to do it, as opposed to me having a good mechanic and then figuring out what the what that would be in the world.</v>
+
+00:16:13.300 --> 00:16:21.120
+<v Mark Rosewater>So what was the? How did you decide what got a name and what didn't? Like how do you figure out what keyworded and what just was written out?</v>
+
+00:16:22.680 --> 00:16:23.270
+<v Richard Garfield>Ohh</v>
+
+00:16:26.500 --> 00:16:29.700
+<v Richard Garfield>I I guess I had this idea of how</v>
+
+00:16:30.800 --> 00:16:38.700
+<v Richard Garfield>more common the mechanics we're going to be, even though it wasn't often reflect. There weren't too many tramplers, for example or example, there are a lot of Flyers.</v>
+
+00:16:40.250 --> 00:16:41.220
+<v Richard Garfield>So</v>
+
+00:16:43.740 --> 00:16:45.760
+<v Richard Garfield>you know, I think, I think, I think,</v>
+
+00:16:47.620 --> 00:16:50.330
+<v Richard Garfield>I think I have inconsistent idea about it.</v>
+
+00:16:51.860 --> 00:16:58.430
+<v Richard Garfield>But but in the long run, certainly one of the things I've always liked is when you have a good mechanic,</v>
+
+00:16:59.440 --> 00:17:15.790
+<v Richard Garfield>whether or not you write it out, having a name associated with it was powerful. So. So calling trample trample, rather than writing it out, the real thing it did was give this this valuable</v>
+
+00:17:17.530 --> 00:17:21.900
+<v Richard Garfield>way to imagine it and this flavor that it would be attached to in the world.</v>
+
+00:17:23.120 --> 00:17:26.460
+<v Richard Garfield>And, and I don't know how</v>
+
+00:17:27.190 --> 00:17:38.680
+<v Richard Garfield>I chose which ones got that and which didn't. But over the years I became sort of much more sensitive to that because I think those are those keywords are really add a lot to the game.</v>
+
+00:17:38.770 --> 00:17:53.930
+<v Mark Rosewater>Well, it's funny because modern, you know, modern magic, we've a lot more Evergreen keywords. Like a lot of the ideas existed in Alpha. You know, vigilance existed, it just wasn't didn't have a name and haste existed. It just didn't have a name. So it's interesting that we look at modern like we have. I don't know, but</v>
+
+00:17:55.010 --> 00:18:04.000
+<v Mark Rosewater>1213 sort of Evergreen creature keywords. So we we've gone up a lot, I think because what you're talking about is the flavours is pretty powerful having a word.</v>
+
+00:18:04.070 --> 00:18:04.670
+<v Richard Garfield>It is</v>
+
+00:18:06.200 --> 00:18:32.890
+<v Richard Garfield>one of the things I really like about that development. I remember vigilance being added and, and yeah, it's a, I mean, in some ways, I guess I'm glad that I didn't name it originally because of digital launches an excellent name. And I don't know if I would have come up with that and but but yeah, the, the, the, the names are, are really good. And then to I know that when I work on set, I'm always advocating</v>
+
+00:18:34.540 --> 00:18:47.730
+<v Richard Garfield>like every mechanic I come up with is like, what I really want is a keyword there, even if you have to say what the mechanic is afterwards, just because it gives some people a single word to talk about and add so much flavor.</v>
+
+00:18:49.550 --> 00:19:01.060
+<v Mark Rosewater>One of the things we do in early then video design in early design is we we name everything, even if in the end it doesn't get named because it just we want to talk about it and having a name on it just allows us to have all that conversation.</v>
+
+00:19:01.450 --> 00:19:14.720
+<v Richard Garfield>Yeah. You know, back in the day I didn't have the tech of writing a keyword and then writing what came after. I don't know that. I don't think I ever did that.</v>
+
+00:19:15.980 --> 00:19:17.180
+<v Mark Rosewater>They did not do reminder text.</v>
+
+00:19:17.250 --> 00:19:24.320
+<v Richard Garfield>Right. And so and so if, if you don't have reminder text, that puts an upper limit to how many keywords you will have.</v>
+
+00:19:25.630 --> 00:19:43.720
+<v Richard Garfield>And so that's, that's while I can't say why I chose some things to be keywords and other things not with any conviction. I can say that the reason why they some things weren't keyword it just because you just can't do too many keywords unless you do reminder text as well. And I I hadn't thought of that.</v>
+
+00:19:44.670 --> 00:19:55.640
+<v Mark Rosewater>OK. So next question is you added a rule to the game that decking, you know, running out of cards, you lose the game. How early was that? Or was that a later edition?</v>
+
+00:19:56.020 --> 00:20:00.180
+<v Richard Garfield>That was very early. It's probably probably in our very first play test.</v>
+
+00:20:00.510 --> 00:20:01.860
+<v Mark Rosewater>Because that happened right away.</v>
+
+00:20:02.830 --> 00:20:10.160
+<v Richard Garfield>Well, the we did not deck right away, but I think I had said, you know, that if you run,</v>
+
+00:20:11.620 --> 00:20:16.130
+<v Richard Garfield>the question came up is like how what's going to happen when you run on the cards? I guess you lose.</v>
+
+00:20:17.530 --> 00:20:20.420
+<v Richard Garfield>That's a a</v>
+
+00:20:21.700 --> 00:20:22.790
+<v Richard Garfield>sort of a very</v>
+
+00:20:24.060 --> 00:20:54.310
+<v Richard Garfield>typical thing in in games is pretty common as that is that if you can't make a move, you lose. So a lot of mathematical games work that way, for example. Yeah. So it seemed like a natural place to start, even though lots of other things you could do, like you could reshuffle and keep going. But so so I think it was a natural thing for me to think of because there's so many examples that way. And then once once we were playing with it became pretty exciting as this this long shot alternative way to win that. And I also like the way</v>
+
+00:20:56.280 --> 00:20:58.690
+<v Richard Garfield>there's a lot of deck construction</v>
+
+00:21:00.210 --> 00:21:17.540
+<v Richard Garfield>push towards making a smaller deck. And even though, even though if debt constructors had their druthers, they would still make very small decks, having it so that when you when you're deck do you lose puts some small impetus towards making a larger deck, especially back in the day.</v>
+
+00:21:19.620 --> 00:21:28.340
+<v Mark Rosewater>Yes, OK. I've talked a lot about sort of system system design so far. So I want to get a little bit into like Alpha itself. So</v>
+
+00:21:29.170 --> 00:21:43.250
+<v Mark Rosewater>what do you remember? Like what were the the early cards that really sort of were the signposts that I'm doing something right? This is what you are the ones that really were the early markers of, you know, they existed really early and they really set the tone for what you were making.</v>
+
+00:21:45.100 --> 00:21:46.340
+<v Richard Garfield>Ohh,</v>
+
+00:21:49.280 --> 00:21:50.160
+<v Richard Garfield>well, I guess the</v>
+
+00:21:51.380 --> 00:21:53.910
+<v Richard Garfield>the relationship between land and</v>
+
+00:21:54.890 --> 00:22:02.260
+<v Richard Garfield>uh, spell or and the rest of the cards was, was just just worked very well right off the bat.</v>
+
+00:22:04.540 --> 00:22:05.670
+<v Richard Garfield>The,</v>
+
+00:22:06.570 --> 00:22:06.990
+<v Richard Garfield>uh,</v>
+
+00:22:08.700 --> 00:22:09.690
+<v Richard Garfield>then then</v>
+
+00:22:11.480 --> 00:22:12.130
+<v Richard Garfield>the</v>
+
+00:22:12.800 --> 00:22:15.830
+<v Richard Garfield>interesting stuff that came out of</v>
+
+00:22:16.860 --> 00:22:32.050
+<v Richard Garfield>like the fact that in the in blue I was sticking all these sort of wacky effects, even though in those days wacky effects was just like draw 2 cards. That's a wacky effect. The the how</v>
+
+00:22:33.330 --> 00:22:40.280
+<v Richard Garfield>it led to these unexpected things was was assigned that I think that the game was on the right path.</v>
+
+00:22:41.140 --> 00:22:50.240
+<v Mark Rosewater>So is there a card that like is like one of the early cars that you really think is like the the putting the stake in the ground, the car that really sort of made you realize this was going the right direction?</v>
+
+00:22:52.220 --> 00:22:52.830
+<v Richard Garfield>Umm.</v>
+
+00:22:58.060 --> 00:23:01.030
+<v Richard Garfield>I can't think of a particular card, no.</v>
+
+00:23:01.180 --> 00:23:01.810
+<v Mark Rosewater>OK.</v>
+
+00:23:03.220 --> 00:23:10.280
+<v Mark Rosewater>Was there a card that got added very, very late that that you're glad you added in, but it got it added very late in the process?</v>
+
+00:23:11.200 --> 00:23:14.770
+<v Richard Garfield>Oh yeah, I could probably think of several of those</v>
+
+00:23:15.990 --> 00:23:17.540
+<v Richard Garfield>of the,</v>
+
+00:23:20.330 --> 00:23:23.340
+<v Richard Garfield>but I think I want to pull up a list.</v>
+
+00:23:28.630 --> 00:23:29.460
+<v Richard Garfield>You know there's.</v>
+
+00:23:34.070 --> 00:23:41.280
+<v Mark Rosewater>Like for example, I know that Bird of Paradise happened late because it was based on a piece of art for a different card. That's true.</v>
+
+00:23:41.290 --> 00:23:48.090
+<v Richard Garfield>That would be, in fact, probably the latest, the latest card that was in because of that that was designed on the fly.</v>
+
+00:23:48.810 --> 00:23:59.520
+<v Richard Garfield>Umm, and I guess there's certainly no reason for me not to nominate that, since that turned out to be a an excellent and loved card.</v>
+
+00:24:01.370 --> 00:24:16.660
+<v Richard Garfield>I think there were some rather strange examples floating around though, Like there was some goblin would Balloon Brigade or something like that that you had to pay a red Mannat lie.</v>
+
+00:24:16.850 --> 00:24:17.740
+<v Mark Rosewater>Yes, yes.</v>
+
+00:24:17.750 --> 00:24:23.860
+<v Richard Garfield>So, so that was pretty late in design and it was beginning to, it was, it was where</v>
+
+00:24:25.050 --> 00:24:30.510
+<v Richard Garfield>like the design was really beginning to open up where you could look at it and it was more than just</v>
+
+00:24:31.700 --> 00:24:41.800
+<v Richard Garfield>the mechanic wasn't particularly complicated, but it all it told a story with its little mechanics and and I thought there was a lot of possibility along those lines.</v>
+
+00:24:43.520 --> 00:24:55.290
+<v Mark Rosewater>So I mean, obviously I'm sure that all of Alpha, as someone who creates Magic cards, you know, soft spot for all the whole set, but is there any one card that sort of just from Alpha that's kind of your pet favorite?</v>
+
+00:24:57.220 --> 00:24:57.680
+<v Richard Garfield>Hmm.</v>
+
+00:24:58.770 --> 00:24:59.360
+<v Richard Garfield>Uh.</v>
+
+00:25:07.370 --> 00:25:16.290
+<v Richard Garfield>Yeah, this would be this would be would be helping easier if I had alpha sitting in front of me. But the</v>
+
+00:25:18.230 --> 00:25:19.930
+<v Richard Garfield>you know what? I really liked</v>
+
+00:25:21.560 --> 00:25:22.890
+<v Richard Garfield>the the Nightmare.</v>
+
+00:25:23.120 --> 00:25:30.680
+<v Mark Rosewater>Ohh nightmare. OK. The nightmare is a a flying. It's a horse on fire that flies. Power truck is equal to the number of swaps you have.</v>
+
+00:25:31.470 --> 00:25:40.740
+<v Richard Garfield>And and I thought the the the Force of Nature, Lord of the pit were pretty exciting.</v>
+
+00:25:42.730 --> 00:25:43.860
+<v Richard Garfield>The big big,</v>
+
+00:25:45.520 --> 00:25:50.830
+<v Richard Garfield>big creatures which which had big downsides were were a lot of fun.</v>
+
+00:25:51.000 --> 00:25:58.920
+<v Mark Rosewater>Ohh, we didn't really. Let's talk about power toughness for a second. How did you, how did you come up with the definition of deciding to do a power and a toughness? How did that come about?</v>
+
+00:26:00.910 --> 00:26:01.420
+<v Richard Garfield>Um,</v>
+
+00:26:03.130 --> 00:26:33.210
+<v Richard Garfield>I don't know, I probably, I probably was thinking about a you need a power, how hard you're going to hit. And then I was probably thinking along the terms of hit points. We never did play the game with how they, how do they call it sticky hit points or sticky damage? We never, I never played the game with that because I didn't know I didn't want to play with counters, but but I was probably just looking for an analog of hit points and and settled</v>
+
+00:26:33.490 --> 00:26:34.060
+<v Richard Garfield>toughness</v>
+
+00:26:34.990 --> 00:26:38.480
+<v Richard Garfield>and and so it was a pretty much as close as you can get.</v>
+
+00:26:39.690 --> 00:26:43.720
+<v Mark Rosewater>And it was always too. The Staffs were always 2 numbers. And that was true the whole time.</v>
+
+00:26:45.710 --> 00:26:59.630
+<v Richard Garfield>Yeah, I don't think I, I, I'm pretty sure I never played with a single number and I don't think I was ever tempted to go up to three later on with like Battletech, we we added armor and things like that.</v>
+
+00:26:59.640 --> 00:27:01.280
+<v Mark Rosewater>Yeah, Star Wars had a speed as well.</v>
+
+00:27:01.760 --> 00:27:08.530
+<v Richard Garfield>It's not, it's not like you can't add extra stats. But but I was for Magic. I was never, never tempted.</v>
+
+00:27:11.420 --> 00:27:16.080
+<v Mark Rosewater>So is there looking back, you know, with, with 2020 hindsight,</v>
+
+00:27:16.760 --> 00:27:37.210
+<v Mark Rosewater>uh, what is the thing you most wish you had thought in the moment to do? Like, like it's clear not looking back, but at the time, just you missed what, what is your OHF? I, if I've just done this, that something you know, is something that you look back and, and I know when I look at early writing and always little things I do will annoy me because like, oh, why didn't I do this a little bit differently?</v>
+
+00:27:37.480 --> 00:27:39.790
+<v Richard Garfield>Ohh, well, certainly</v>
+
+00:27:41.210 --> 00:27:48.120
+<v Richard Garfield>looking looking back, my, yeah, my biggest change would hands down be getting the getting the rules right.</v>
+
+00:27:49.400 --> 00:28:18.970
+<v Richard Garfield>The rules were a mess because because there was this idea of how the cards worked and they worked that way in casual play almost all the time. But when you began looking, you know, thinking about some of the timing, then you realize, oh, maybe it should work a different way. And then you. And then that led to the first several years of Magic being sort of just a bunch of band-aids put on it to make the cards work. If</v>
+
+00:28:19.430 --> 00:28:37.380
+<v Richard Garfield>I had, if I were designing it, designing it today from scratch, I, I would be designing it as a computer game in the sense that I would be making sure that a computer could resolve all the different interactions and, and, and, and it would work a lot better,</v>
+
+00:28:39.410 --> 00:28:53.230
+<v Richard Garfield>which all that has been done in the interim. Yes. But it was a, it was a major, major task for the developers over the years. And yeah, so, so I wish, I wish I had thought that through a little more.</v>
+
+00:28:54.070 --> 00:29:00.460
+<v Mark Rosewater>So we're we're coming near the I'm almost to work. So I'm curious, is there any?</v>
+
+00:29:00.550 --> 00:29:01.060
+<v Richard Garfield>Coffee.</v>
+
+00:29:01.110 --> 00:29:02.740
+<v Mark Rosewater>What I did not stop for coffee</v>
+
+00:29:04.500 --> 00:29:15.910
+<v Mark Rosewater>the is there anything I've sort of open-ended question for you, is there any cool story about alpha? Something that I didn't get into that is a neat sort of maybe some you haven't talked a lot before about creating some aspect of the game.</v>
+
+00:29:16.340 --> 00:29:34.390
+<v Richard Garfield>Sure, like one of the people have asked me in the past what cards didn't make it into the final cut and for the most part most of the cards made it from the beginning to the end. When we added them in, they stayed, although they did</v>
+
+00:29:34.480 --> 00:30:04.970
+<v Richard Garfield>get varied in cost from time to time and affect the one major category of cards that that got dropped was cards which messed with the ownership of your cards with the exception of ante. That was the one part that was left. So in the not in alpha, well, actually probably in in my alpha, but certainly in beta, which is my second playtest version. There were, there was like a card called eco shift where,</v>
+
+00:30:05.120 --> 00:30:16.340
+<v Richard Garfield>uh, you, when you play it, you shuffle together your lands and your opponents lands and then you deal them back. So everybody gets the same amount and</v>
+
+00:30:17.010 --> 00:30:20.000
+<v Richard Garfield>and then there was a card of Pixie which</v>
+
+00:30:20.800 --> 00:30:26.190
+<v Richard Garfield>had an effect. I think when it hit you, it's flying. You would swap cards randomly from between your hands.</v>
+
+00:30:27.520 --> 00:30:32.490
+<v Richard Garfield>So you know, there were maybe half a dozen different things like that where ownership would change.</v>
+
+00:30:34.070 --> 00:30:35.870
+<v Richard Garfield>But there were</v>
+
+00:30:36.980 --> 00:30:46.050
+<v Richard Garfield>players that began to not care about about winning or losing. They were just playing for these changing ownerships</v>
+
+00:30:47.490 --> 00:31:03.560
+<v Richard Garfield>and, uh, and Scaff is certainly one of them. I remember. And so for instance, they would make their Pixie deck and, and they would just have their deck filled with the trash they wanted to get rid of. And they were just fishing and they didn't really care whether they want or lost. And, and, and sort of</v>
+
+00:31:05.080 --> 00:31:25.430
+<v Richard Garfield>really struck me that even though I really liked what those cards were trying to do, which was to make it so that the car. Because I again, I viewed the cards, the card playback in the day as being something where people would be getting a few decks. And that was it. Or what we say a handful of boosters and that's it. And</v>
+
+00:31:26.510 --> 00:31:30.720
+<v Richard Garfield>and so and I didn't think everybody would be comfortable trading even though that was part of the game.</v>
+
+00:31:31.970 --> 00:31:42.690
+<v Richard Garfield>And so I wanted some way for carts to circulate without needing people to negotiate. And so that's what I was thinking for these Pixies and Eco Shift and eventually what, what only,</v>
+
+00:31:43.490 --> 00:31:44.020
+<v Richard Garfield>uh,</v>
+
+00:31:45.140 --> 00:31:57.830
+<v Richard Garfield>anti was left left to do. But I decided it was unhealthy for people to not care who won or lost the game and and so got rid of those.</v>
+
+00:31:58.300 --> 00:32:13.910
+<v Mark Rosewater>It's funny, I mean, you and I have talked about this a lot, but one of the, I know there's a lot of different things that influence magic and that marbles, that you played a lot of marbles as a kid. And I think a lot of this kind of play, I think, came from your love of marbles.</v>
+
+00:32:15.090 --> 00:32:15.420
+<v Richard Garfield>Yeah,</v>
+
+00:32:16.490 --> 00:32:33.150
+<v Richard Garfield>there's a certain magic to marbles. Everybody's different, different collections and the ones that had the different sizes and weights meant something. But mostly it was about their history and and and the good luck you attributed to it.</v>
+
+00:32:34.650 --> 00:32:37.070
+<v Mark Rosewater>You can walk away with other people's marbles that that's a.</v>
+
+00:32:37.440 --> 00:32:37.960
+<v Richard Garfield>Yes,</v>
+
+00:32:39.660 --> 00:32:42.210
+<v Richard Garfield>both by trade, by playing for keeps.</v>
+
+00:32:44.500 --> 00:32:46.670
+<v Richard Garfield>Then if you're bullied, it's just taking them.</v>
+
+00:32:48.170 --> 00:33:03.120
+<v Mark Rosewater>So anyway, Richard, it was awesome having you on. You were always welcome back, but it was fun. I, I, it's, it's as a, as a, a fan of Magic history, it's always fun to sort of dive deep into sort of the housing wise or how magic came to be. So thank you very much for being here.</v>
+
+00:33:03.810 --> 00:33:07.520
+<v Richard Garfield>It's a lot of fun talking about it walking down the magic memory lane.</v>
+
+00:33:07.870 --> 00:33:18.280
+<v Mark Rosewater>So anyway, I'm now in my den, so we all know that means means the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. I'll see you guys all next time. Bye bye.</v>

@@ -1,0 +1,562 @@
+WEBVTT
+
+00:00:01.090 --> 00:00:21.860
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So in my time at home, I've been getting to do a lot of interviews, which is hard to do in my car. So I've been asking people from Magic's past and present to come talk about making sets. So today I have Mark Globus talking about the first Modern Horizons. Welcome, Mark.</v>
+
+00:00:22.730 --> 00:00:24.240
+<v Mark Globus>Thank you. I'm glad to be here.</v>
+
+00:00:24.360 --> 00:00:49.220
+<v Mark Rosewater>OK, so let's just jump into the fray and and talk so so people know sort of what you did. You were the Co designer and Co lead developer, lead designer and lead developer for the whole process. So you worked with Ethan on vision design, you worked with Adam Prozac on the the set design. So you're there for the whole process. So. So anyways, you're going to tell the whole story and you were there for all of it.</v>
+
+00:00:50.550 --> 00:00:53.350
+<v Mark Globus>Going back before that to the the hackathon which birthed the whole.</v>
+
+00:00:53.360 --> 00:00:56.880
+<v Mark Rosewater>Problem, right? So let's let's start with the hackathon. Let let's talk about the hackathon.</v>
+
+00:00:57.580 --> 00:00:58.150
+<v Mark Globus>Sure.</v>
+
+00:00:58.950 --> 00:01:06.420
+<v Mark Globus>So the the hackathon actually I think was an idea that originally came from Mark Gottlieb.</v>
+
+00:01:07.110 --> 00:01:16.960
+<v Mark Globus>And the idea was let's shut down Magic R&amp;D for a week and let people jam on new products.</v>
+
+00:01:17.670 --> 00:01:47.540
+<v Mark Globus>And given that that was that was my main job, I was director of product design, this sounded awesome to me. And so we gather in a bunch of different ideas and set up some teams and people would have a week to to prove out their ideas and make some make some cool products. And you know, a bunch of those have come to fruition. You know, the things like Battle Bond and Jumpstart and of course Modern Horizons came out of this process.</v>
+
+00:01:47.630 --> 00:01:52.650
+<v Mark Rosewater>OK, so what's your earliest memory of anybody pitching to you what would become Modern Horizons?</v>
+
+00:01:54.910 --> 00:01:59.240
+<v Mark Globus>It was simultaneous. Both you and Ethan</v>
+
+00:02:00.410 --> 00:02:04.190
+<v Mark Globus>both had kind of a different take on this</v>
+
+00:02:05.580 --> 00:02:08.000
+<v Mark Globus>time spiral to space.</v>
+
+00:02:08.920 --> 00:02:20.700
+<v Mark Globus>And so I remember when I got those two pitches, I went to you and Ethan and said, hey, these sound really cool, but they also sound about the same. How about you guys work together</v>
+
+00:02:22.410 --> 00:02:32.520
+<v Mark Globus>and I forget exactly what the the distinguishing parts were of the focus. They weren't 100% the same, but I kind of said you guys get to go work.</v>
+
+00:02:32.530 --> 00:02:51.500
+<v Mark Rosewater>That out. Yeah. So here, here's the difference is that I both agreed on the idea of a complex heavy nostalgia rich set lifetime spiral that that as a supplemental product. Like the problem with Time Spiral was the audience that loved it, loved it, but a lot of the audience was like, what you know,</v>
+
+00:02:51.750 --> 00:03:22.350
+<v Mark Rosewater>here's here's 50 mechanics during the course of the block. Have fun. And there was overwhelmed and they didn't get all the references and the there's people that just wasn't for them. But like, OK, there is an audience and supplemental sets, like maybe that's the audience. So even pitch, I think times by rule 2, meaning let's just do another time spiral sent. It's what he pitched. I pitched future sight too, which is let's peek again into the future, like future sight did and sort of play in that space. And so really what we were both saying</v>
+
+00:03:22.420 --> 00:03:53.280
+<v Mark Rosewater>was, Hey, there's a place for this complex. You know, I, I said that has a lot of complexity in it. Really looking in the past, it has a lot of nostalgia in it. Sort of take the essence of time spiral and redo it. The product that we did, I think leaned a little bit more towards what Ethan was pitching when I was pitching, although we were agreed in similar space. So OK, so Ethan, I spent a week making the we were in the hackathon. Ally Steele was on her team, Nat Moses was on her team. So we had to make</v>
+
+00:03:53.800 --> 00:04:01.430
+<v Mark Rosewater>a play tag we had you had a play test, so we made a play test for you. So come Friday, you sat down and did a play test. What do you remember the play test?</v>
+
+00:04:02.330 --> 00:04:10.610
+<v Mark Globus>That's right. So that was one of the things that everybody in the hackathon had to do. By the end of the week there had to be a play test and they could do any kind of slice</v>
+
+00:04:12.580 --> 00:04:16.490
+<v Mark Globus>and some people may drafts. I believe you guys made</v>
+
+00:04:18.110 --> 00:04:19.660
+<v Mark Globus>kind of like a fixed sealed deck.</v>
+
+00:04:20.570 --> 00:04:24.680
+<v Mark Rosewater>Yes, we gave you a seal deck, but we hand picked what we gave you like it was a right.</v>
+
+00:04:24.970 --> 00:04:35.840
+<v Mark Globus>Right. So that way you didn't have to make all set, which I thought was a really innovative way of trying to boil down the impossible task of making a complete set in a week.</v>
+
+00:04:36.630 --> 00:04:53.720
+<v Mark Globus>And I remember getting that stack of cards and just grinning from ear to ear as I go through the things just, you know, there's, there's so much rich potential that was so visible from just that week. I was very excited.</v>
+
+00:04:55.160 --> 00:04:55.950
+<v Mark Globus>Um,</v>
+
+00:04:56.790 --> 00:05:05.080
+<v Mark Globus>I don't remember a whole lot about the games other than laughing at times as seeing, you know, different things coming up.</v>
+
+00:05:06.660 --> 00:05:14.670
+<v Mark Globus>It was, it was clear very early that this was something that I wanted to pursue and see what if we could turn into a product.</v>
+
+00:05:15.290 --> 00:05:16.800
+<v Mark Rosewater>Do you remember the code name we gave it?</v>
+
+00:05:19.960 --> 00:05:24.690
+<v Mark Globus>The code name that we had at some point became contemporary.</v>
+
+00:05:24.850 --> 00:05:29.260
+<v Mark Rosewater>But before that, Ethan and I named it for hackathon week. We gave it a name.</v>
+
+00:05:29.300 --> 00:05:29.900
+<v Mark Globus>I don't remember.</v>
+
+00:05:29.910 --> 00:05:31.690
+<v Mark Rosewater>That one, we called it decadent.</v>
+
+00:05:32.000 --> 00:05:37.230
+<v Mark Globus>Yes, yes, OK, Yep, Yep. The code name, when it became a real product, was contemporary.</v>
+
+00:05:37.240 --> 00:05:49.050
+<v Mark Rosewater>Right, right. Yeah, That was the actual code name. That was our hackathon code, not the actual code name contemporary with the real code name. OK, so so you picked, I mean, we did a hackathon. There was a slot for an upcoming supplemental set</v>
+
+00:05:49.220 --> 00:05:55.010
+<v Mark Rosewater>you picked. That's this one you picked. So OK, how did it? How did it go from the hackathon to starting to become a real product?</v>
+
+00:05:56.290 --> 00:06:08.730
+<v Mark Globus>So the, the, the thing that basically happens anytime we go to create a real product is there are a lot of stakeholders across the company who need to come together to make a product. And</v>
+
+00:06:10.030 --> 00:06:24.040
+<v Mark Globus>so the, the next thing that happens when I've got some things that seem like they have a lot of promise to start talking to different people. And the the the biggest conversation I remember having about the product was when I</v>
+
+00:06:24.890 --> 00:06:33.110
+<v Mark Globus>was discussing the product with Bill Rose. He asked if the product could be modern legal</v>
+
+00:06:35.390 --> 00:06:36.700
+<v Mark Globus>and</v>
+
+00:06:37.450 --> 00:06:43.270
+<v Mark Globus>I said I don't know, let me go find out. Sound sounds fascinating</v>
+
+00:06:44.560 --> 00:06:53.020
+<v Mark Globus>and I remember coming back to you and Ethan as well as other people and Magic R&amp;D and started to explore that space.</v>
+
+00:06:54.840 --> 00:06:55.460
+<v Mark Globus>Um,</v>
+
+00:06:56.340 --> 00:06:59.380
+<v Mark Globus>once the answer came back as a</v>
+
+00:07:00.720 --> 00:07:01.980
+<v Mark Globus>yeah,</v>
+
+00:07:04.250 --> 00:07:12.330
+<v Mark Globus>that was when the product really took on some additional scope and size.</v>
+
+00:07:13.010 --> 00:07:38.110
+<v Mark Globus>We knew that if it were going to be modern legal, that the potential for the product was much larger than the potential for the the slot that I was looking for. And therefore would basically get a lot more both resources complexity and demands from the entire company.</v>
+
+00:07:40.880 --> 00:07:41.700
+<v Mark Globus>Um,</v>
+
+00:07:42.480 --> 00:07:44.310
+<v Mark Globus>so at that point</v>
+
+00:07:45.570 --> 00:07:53.120
+<v Mark Globus>really started looking at all right, if we're going to make this modern legal, what are the additional things that need to happen here?</v>
+
+00:07:54.430 --> 00:08:01.170
+<v Mark Globus>And that included things like getting additional play testers available,</v>
+
+00:08:02.620 --> 00:08:13.370
+<v Mark Globus>working with Magic Online to both mine data on Magic on on the modern environment and figure out ways to use it.</v>
+
+00:08:14.460 --> 00:08:20.010
+<v Mark Globus>So there were a lot of things that needed to come together to make the product</v>
+
+00:08:21.020 --> 00:08:23.500
+<v Mark Globus>real given this additional parameter.</v>
+
+00:08:24.900 --> 00:08:43.750
+<v Mark Rosewater>So one of the things that's important, I mean, one of the reasons I like having a lot of different guests is that the audience can see there's a lot of different people that make magic. So explain a little bit. What is a producer? What, what, what do they do? Like what, what is, we've called them architects, producers. They've had different names, but what is the job that you were doing? What essentially is that?</v>
+
+00:08:44.500 --> 00:08:46.040
+<v Mark Globus>Sure. So</v>
+
+00:08:46.900 --> 00:08:51.530
+<v Mark Globus>I was as director of product design. My job was to</v>
+
+00:08:52.380 --> 00:09:02.870
+<v Mark Globus>figure out all the the the high level pieces of what needs to go into a particular product. So these would might be things like, hey, we're going to have</v>
+
+00:09:03.560 --> 00:09:34.150
+<v Mark Globus>260 card decks and it's gonna be a fixed deck product and they're going to play against each other. OK, well, you got something like duel decks. Ohh. OK. Well, now we want it to be more aimed at a new player or we want to have something that can be a presence and have a lot of excitement at mass retailers. So really looking at a variety of</v>
+
+00:09:34.220 --> 00:09:41.880
+<v Mark Globus>different needs from the business standpoint at the same time as constantly</v>
+
+00:09:43.600 --> 00:09:53.130
+<v Mark Globus>trying to encourage R&amp;D and other parts of the company to come up with innovative and exciting ideas.</v>
+
+00:09:54.140 --> 00:10:10.860
+<v Mark Globus>So, you know, as an example, in that space, Jumpstart came about because one of the opportunities that I saw from working with some of the production teams was that we could do things with different kinds of collation.</v>
+
+00:10:11.680 --> 00:10:23.480
+<v Mark Globus>And so one of the things I asked of the hackathon teams were, hey, is, are there cool things that you can do if you had more control over what you could put in a particular booster pack?</v>
+
+00:10:24.590 --> 00:10:25.570
+<v Mark Globus>And</v>
+
+00:10:26.890 --> 00:10:29.070
+<v Mark Globus>that was that was how Jumpstart was born.</v>
+
+00:10:30.250 --> 00:11:00.380
+<v Mark Rosewater>I mean, the one thing for the audience understand is because I'm always telling the perspective of the designers, you're designing the set, But it's a big company and there's a lot of moving pieces and there's a lot of other sections that have to make things happen. And it's really the producer slash architect that interacts with all the other parts of the company. You know, when I'm working on a set, I'm I'm working with my architect is, is like, well, hey, there's lots of other things going on and they're sort of lining all that up. You know, there there's marketing and digital and</v>
+
+00:11:00.480 --> 00:11:22.160
+<v Mark Rosewater>organized play and anyway, infinite things. So like, let's get back a little bit to modern Horizons. OK, so we're making modern Horizons and you're like, OK, well, there might have different digital implications. It might have organized play implications. What how do we print it? You know, there's a lot of things you have to figure out. And So what what was the challenge of modern Horizons? What made Modern Horizons?</v>
+
+00:11:23.140 --> 00:11:25.560
+<v Mark Rosewater>You know what? What, what stood out to you of the challenges of it?</v>
+
+00:11:27.000 --> 00:11:34.690
+<v Mark Globus>The biggest challenges for Modern Horizons was just how large of a scope the product could have.</v>
+
+00:11:35.830 --> 00:11:42.500
+<v Mark Globus>The fact that it was impacting modern meant that it was going to be interesting to</v>
+
+00:11:43.830 --> 00:12:01.470
+<v Mark Globus>more players, and at the same time that meant that there were more groups within Wizards who cared about it. So things like organized play is gonna care a lot more about a set that's modern</v>
+
+00:12:02.130 --> 00:12:03.830
+<v Mark Globus>and then a,</v>
+
+00:12:04.910 --> 00:12:07.930
+<v Mark Globus>a, a product that's coming out that</v>
+
+00:12:08.840 --> 00:12:10.150
+<v Mark Globus>say like</v>
+
+00:12:11.750 --> 00:12:26.200
+<v Mark Globus>conspiracy or battle bond, which may just have a little bit of in store to place in store support. So things like this where we had conversations with this go to Grand Prix,</v>
+
+00:12:28.760 --> 00:12:30.060
+<v Mark Globus>how</v>
+
+00:12:33.460 --> 00:12:37.810
+<v Mark Globus>how would people receive a modern set</v>
+
+00:12:38.590 --> 00:12:45.650
+<v Mark Globus>that didn't go through standard? What would player expectations be and how do you</v>
+
+00:12:46.450 --> 00:12:53.210
+<v Mark Globus>manage that type of uncertainty of players</v>
+
+00:12:54.250 --> 00:13:00.780
+<v Mark Globus>given that things are going direct into modern? What are the challenges with</v>
+
+00:13:02.530 --> 00:13:07.690
+<v Mark Globus>hitting the right power level and excitement? How do you make it so that it's both</v>
+
+00:13:08.900 --> 00:13:16.250
+<v Mark Globus>exciting for modern and you're not making it so that standard is not exciting?</v>
+
+00:13:17.330 --> 00:13:24.800
+<v Mark Globus>And then on top of all of that, Commander was growing at this point in time. And So what are they</v>
+
+00:13:26.150 --> 00:13:42.420
+<v Mark Globus>the implications for cards that are going to be commander relevant and not? So lots of people have lots of opinions on all of this and part of my job was to bring this all together and make sure that we were</v>
+
+00:13:46.230 --> 00:13:49.140
+<v Mark Globus>that that we were all working towards a common goal</v>
+
+00:13:49.750 --> 00:13:50.770
+<v Mark Globus>for this product.</v>
+
+00:13:50.850 --> 00:14:03.860
+<v Mark Rosewater>OK. So I'm going to get into the design a little bit that my area. OK. So one of the things that happened pretty early on is you actually gave us some scope mechanically.</v>
+
+00:14:05.240 --> 00:14:09.440
+<v Mark Rosewater>So the rules that you, that you would line, you lined up for us was,</v>
+
+00:14:10.280 --> 00:14:14.620
+<v Mark Rosewater>uh, the set could have any mechanic that was already in modern,</v>
+
+00:14:16.210 --> 00:14:28.230
+<v Mark Rosewater>but you, you, we, we drew a line that we, we stopped at Dragons of Tarkir. So we can use any mechanic up to dragging. So explain to the audience, why did we stop? Why? Why did we make a line drawings or Turkey here?</v>
+
+00:14:28.590 --> 00:14:43.580
+<v Mark Globus>You bet. So we needed to figure out different parameters for the set because we thought that there was potential for there to be a Modern Horizons too. Which, hey, it turns out that there there is one.</v>
+
+00:14:44.890 --> 00:14:55.540
+<v Mark Globus>And at that point in time, we didn't really know where that was going to go, but we wanted to make sure that we saved space.</v>
+
+00:14:57.560 --> 00:15:13.960
+<v Mark Globus>So there were a couple of different places where we made definitions. One of them was what mechanics to use. And then that would provide some opportunity for perhaps then Modern Horizons too would go after other mechanics.</v>
+
+00:15:15.940 --> 00:15:23.540
+<v Mark Globus>Another rule that we ended up using was that all of the reprints would be new to Modern,</v>
+
+00:15:24.930 --> 00:15:37.760
+<v Mark Globus>so figuring out some of these base rules gave the the set both structure as well as set some space, in particular for follow-up sets.</v>
+
+00:15:38.410 --> 00:15:54.680
+<v Mark Rosewater>So you brought something up, so I'll bring it up. Now there is one exception to your rule of reprints not being currently in modern and that was the cycle of snow covered lands. So how did the snow covered lands? Because we in design,</v>
+
+00:15:54.750 --> 00:15:59.880
+<v Mark Rosewater>in in, in vision, we did not put snow covered lands in. So how did that happen? How did snow covered lands get into that?</v>
+
+00:16:01.410 --> 00:16:11.210
+<v Mark Globus>Yeah, snow covered lands were a late addition. They came in in set design. We had originally looked at some</v>
+
+00:16:11.930 --> 00:16:25.280
+<v Mark Globus>other lands to go into that set or into that space that we're new, and ultimately we decided during set design that those lands were not.</v>
+
+00:16:25.950 --> 00:16:26.530
+<v Mark Globus>We're not right.</v>
+
+00:16:27.270 --> 00:16:28.260
+<v Mark Globus>And so we had the whole</v>
+
+00:16:29.400 --> 00:16:30.430
+<v Mark Globus>and</v>
+
+00:16:31.840 --> 00:16:39.360
+<v Mark Globus>we were trying to figure out what we were going to fill that hole with. And we were looking for something that could be</v>
+
+00:16:40.540 --> 00:16:46.810
+<v Mark Globus>exciting, something that would only be in,</v>
+
+00:16:47.640 --> 00:16:50.960
+<v Mark Globus>that would make sense for this product. It would be hard to place elsewhere,</v>
+
+00:16:51.860 --> 00:17:03.610
+<v Mark Globus>and we realized that not only with snow would we be able to provide some solutions to limited play,</v>
+
+00:17:04.320 --> 00:17:04.940
+<v Mark Globus>but</v>
+
+00:17:06.830 --> 00:17:14.980
+<v Mark Globus>people love full art lands and we really didn't have a good space to reprint</v>
+
+00:17:16.490 --> 00:17:21.060
+<v Mark Globus>snow lands as full art. And so kind of ended up being this</v>
+
+00:17:22.610 --> 00:17:35.970
+<v Mark Globus>great solution to a bunch of a bunch of little problems that we had. It gave us some limited play. It gave us an outlet for our printing these full ark snow lands</v>
+
+00:17:38.570 --> 00:17:43.860
+<v Mark Globus>and gave some different texture to the set that really fit in with other things that we were doing.</v>
+
+00:17:46.290 --> 00:18:04.740
+<v Mark Rosewater>OK, so let's talk some some other themes are in this that and see what your memories of these themes. So one of the big things about the first modern Horizons was there's this pretty strong tribal component. You know, there was ninjas, there was goblins, there was slivers, there was changelings. How did that come come across? How did that come about?</v>
+
+00:18:06.180 --> 00:18:22.250
+<v Mark Globus>One of the things we wanted to do with Modern Horizons one was make sure that tribes that people loved but weren't being played in modern got some, got some love. So</v>
+
+00:18:23.370 --> 00:18:37.940
+<v Mark Globus>goblins and ninjas are a great example of that space. People love goblins, people ask for more ninjas. There's there's definitely player excitement in this space. But if you wanted to go and play</v>
+
+00:18:38.610 --> 00:18:41.400
+<v Mark Globus>goblins at your local</v>
+
+00:18:42.720 --> 00:18:43.690
+<v Mark Globus>modern events,</v>
+
+00:18:44.480 --> 00:18:47.070
+<v Mark Globus>you really didn't have the tools to</v>
+
+00:18:47.930 --> 00:18:50.970
+<v Mark Globus>to be even somewhat competitive.</v>
+
+00:18:51.670 --> 00:18:57.260
+<v Mark Globus>And so we identified a few different tribes that could use that that kind of help.</v>
+
+00:18:58.330 --> 00:19:14.370
+<v Mark Globus>We then looked at making sure that those tribes had proper support within the limited environment. And generally tribal works better in limited when you've got some type of glue in between them. And changelings are an awesome fit for that.</v>
+
+00:19:15.410 --> 00:19:18.620
+<v Mark Rosewater>Yeah. Another thing, another reason we like changelings was</v>
+
+00:19:20.050 --> 00:19:24.050
+<v Mark Rosewater>we definitely wanted to do, especially at higher rarities, some 1 of tribal stuff,</v>
+
+00:19:24.720 --> 00:19:34.040
+<v Mark Rosewater>umm and it allowed us to sort of put some in the set and the try the changelings allowed those cards to matter and limited in a way that would be very hard for them to matter normally.</v>
+
+00:19:34.350 --> 00:19:36.130
+<v Mark Globus>That's right, I'd forgotten that. You're absolutely right.</v>
+
+00:19:37.350 --> 00:19:53.090
+<v Mark Rosewater>Because I know one of the things that's funny that we did, I know is we made a list. We had, I remember this, the giant whiteboard of what do people want? What what does, what does the audience asking for, especially in modern, but in general, what's the audience asking for that maybe we can deliver</v>
+
+00:19:54.230 --> 00:20:03.120
+<v Mark Rosewater>and like stuff like slivers and ninjas and they're just people like ohh, make more ninjas, make more slivers, stuff like that. But one of the real common things we get is tribal Lords.</v>
+
+00:20:03.830 --> 00:20:10.170
+<v Mark Rosewater>You know, because obviously stuff like goblins we support from time to time. So there's got there's plenty of goblin tribal stuff, but</v>
+
+00:20:11.340 --> 00:20:42.530
+<v Mark Rosewater>I want a bear Lord. I want, you know, people come up with things that are much more and it's like, well, what else can we do? Something like that? And so we definitely lean toward that. And I know a lot of a lot of modern horizons one was built around, OK, we we want some fanservice here. This is the set where we can deliver stuff that's really hard to deliver elsewhere. And Modernism 2 really has been a place for us to sort of do high level enfranchise fan service. We're like, man, they want this. This is a hard thing to put in a normal set,</v>
+
+00:20:42.640 --> 00:20:44.380
+<v Mark Rosewater>but maybe here we can make it.</v>
+
+00:20:45.060 --> 00:20:47.110
+<v Mark Globus>It was super fun making that bear Lord.</v>
+
+00:20:47.450 --> 00:20:48.130
+<v Mark Rosewater>Yeah,</v>
+
+00:20:49.990 --> 00:21:19.460
+<v Mark Rosewater>I thought the whole problem, one of the things that I, I mean, I was obviously involved with original Time Spiral, but one of the fun things about making Time Spiral and Modern Horizons and modernizes too that these kind of sets is that as someone who's played Magic Forever, you know, since 93, yeah, it's so fun to kind of like go like to go very fanboy, you know, to like, like for example, in moderations too, we made the chub toad. We finally like we finally turned chub toad</v>
+
+00:21:19.630 --> 00:21:36.880
+<v Mark Rosewater>the game Rashida, like we've been wanting to do that forever, you know, and so it's just by modern sets are fun and that you can just sort of do stuff that you just and there's a lot in the cutting room floor. So there any memories or anything, they end up the cutting room floor that that you particularly were sad to see on the cutting room floor.</v>
+
+00:21:39.710 --> 00:21:43.390
+<v Mark Globus>Wow. You know, there were so many things I was excited to see.</v>
+
+00:21:44.940 --> 00:21:47.880
+<v Mark Globus>What was I sad that didn't make it?</v>
+
+00:21:49.960 --> 00:22:00.800
+<v Mark Rosewater>I'll I'll pick, I'll pitch one. Give you time to think here. OK, so I made us A10 card cycle of Guild cards in which they used two of the Guild mechanics.</v>
+
+00:22:01.750 --> 00:22:32.670
+<v Mark Rosewater>Yeah, but the problem was to make it work, I needed access to all three. Like I, according to our rules, I had access to the first and second visit, but not the third visit. And I really kind of needed the third because not every, you know. And so I made this set and I, I borrowed some from the 3rd. And so the reason it got cut was I didn't follow the rules, but I, I love the idea of mix and match Guild cards where it's the Guild, but they're using two of the mechanics from two different times we visited. And I was. I was really sad to see that mechanic.</v>
+
+00:22:32.760 --> 00:22:38.860
+<v Mark Rosewater>No, I wasn't on Roman Reigns 2. I would have reached it from Morrisons too, if I had been on the team. But I wasn't so.</v>
+
+00:22:39.480 --> 00:22:40.120
+<v Mark Globus>Sir.</v>
+
+00:22:40.300 --> 00:22:44.290
+<v Mark Rosewater>Maybe, maybe I'll find it someplace to do them. I think they were cool.</v>
+
+00:22:44.760 --> 00:22:51.510
+<v Mark Globus>Yeah, I don't. I don't remember things that I was in particular sad to see go. I do remember things that I was</v>
+
+00:22:52.470 --> 00:22:54.900
+<v Mark Globus>tickled to to make.</v>
+
+00:22:54.950 --> 00:22:57.220
+<v Mark Rosewater>Work OK, gives like.</v>
+
+00:22:59.040 --> 00:23:00.790
+<v Mark Globus>Like one of the things that</v>
+
+00:23:01.600 --> 00:23:06.650
+<v Mark Globus>the favorite car that I designed is a is a common OK find, like OK.</v>
+
+00:23:06.700 --> 00:23:07.380
+<v Mark Rosewater>What does mine right?</v>
+
+00:23:07.390 --> 00:23:12.390
+<v Mark Globus>Do mine rake Is tuna black for mind rod?</v>
+
+00:23:13.290 --> 00:23:17.930
+<v Mark Globus>Alright well every set needs a mind rot but it has overload. It's cheaper.</v>
+
+00:23:18.740 --> 00:23:28.270
+<v Mark Globus>OK, So you know coming up with a way to make an overload card where the overload cost was cheaper</v>
+
+00:23:30.070 --> 00:23:39.430
+<v Mark Globus>while filling a need for the set. Yeah, we need, we need some type of mind rot effect for a limited. This came together very, very nicely.</v>
+
+00:23:41.840 --> 00:23:53.030
+<v Mark Globus>So, you know, finding those places where you could take a mechanic and use it in a different way. That one was different, both for its colors.</v>
+
+00:23:53.090 --> 00:23:53.570
+<v Mark Rosewater>Yeah.</v>
+
+00:23:53.580 --> 00:24:07.070
+<v Mark Globus>It's black instead of being. And is it? Yeah. And having its overload cost be cheaper because. All right, well, now I'm making myself discard cards. And it was fun to have that kind of</v>
+
+00:24:09.190 --> 00:24:10.410
+<v Mark Globus>design come together.</v>
+
+00:24:10.420 --> 00:24:26.720
+<v Mark Rosewater>Yeah, it's funny. We we talk a lot about vore those design meaning top down flavor design, like ooh, I I'm making a character and look, I made the character, but I don't talk a lot about Mel design, which is like making something that's just crafted really well. That's like that's your card is a perfect example of</v>
+
+00:24:27.430 --> 00:24:43.460
+<v Mark Rosewater>it's a very clever cat for all these pieces come together and it's just very well designed and Modern Horizons lets us do those as well. Like those are not that we don't do good meal cards in every set, but like the kind of stuff that we can do here that yes, you have tools that you don't have access to a lot of the time.</v>
+
+00:24:43.630 --> 00:24:45.370
+<v Mark Globus>Absolutely. Absolutely. Yeah,</v>
+
+00:24:46.760 --> 00:24:49.640
+<v Mark Globus>yeah, it was a lot of fun. I was trying to see if there was a</v>
+
+00:24:50.300 --> 00:24:59.460
+<v Mark Globus>a burn spell to kind of do that way as well, but it didn't quite work out. And this this ended up being, this ended up being perfect and we really only needed one in that space, so that was fine.</v>
+
+00:24:59.820 --> 00:25:07.510
+<v Mark Rosewater>Yeah, the one that I remember that I really liked is Segovian Angel,</v>
+
+00:25:08.980 --> 00:25:16.480
+<v Mark Rosewater>which had a funny, had a funny story, which is in the hackathon. I made a cycle of mini creatures</v>
+
+00:25:17.160 --> 00:25:26.130
+<v Mark Rosewater>and it was like mini Angel, mini dragon, you know, And they were just, I took iconic creatures from magic that were famous and then just made miniature versions of them.</v>
+
+00:25:27.500 --> 00:25:56.900
+<v Mark Rosewater>And then Ethan later had the idea in vision that to make him Segovian. Because for those who don't know, real quick, there's a car called Segovian Leviathan that showed up in early magic. And it shows like in the picture is this giant creature. You see like a little whale swimming by them. They look like tiny fish. And then and then you realize it's a 3 three. You're like, what, like what, what is this art with a three, three? And then we made this whole like, well, there's the plaintiffs Segovia where everything's tiny.</v>
+
+00:25:58.230 --> 00:26:26.790
+<v Mark Rosewater>It just is running Joe. I mean, literally, that's just making up something funny to answer a mistake we made. And the new thing came out, the idea of making the mini creature Segovia and only the Angel stayed. But it's a it's a W11 flying vigilance creature because it's a little mini center Angel that that tickled me to no end to this. The the coming together both on the creative and mechanics to make something that's just this very and one of the challenges in modern horizons is it's not</v>
+
+00:26:27.570 --> 00:26:49.840
+<v Mark Rosewater>it's easier to make rare cards that are complex and whatever, but trying to make really cards that feel right, but that are common is a lot trickier in, in a set like this, you know, because in a normal set, look, hey, the comments are just only so complex. But in, in this set, we, we still had to keep the comments not too complex, but in the set that was filled with complexity. So it's more of a challenge.</v>
+
+00:26:51.290 --> 00:26:58.560
+<v Mark Globus>Yeah, that was, that was definitely a fun one. Other one that I remembered kind of playing in that. How do you find the</v>
+
+00:26:59.680 --> 00:27:06.790
+<v Mark Globus>the the lower complexity but still feels like it fits the the environment? Was the</v>
+
+00:27:10.050 --> 00:27:12.210
+<v Mark Globus>green white hybrid disenchant?</v>
+
+00:27:13.160 --> 00:27:14.350
+<v Mark Rosewater>Oh, right, right, right.</v>
+
+00:27:15.810 --> 00:27:45.850
+<v Mark Rosewater>Yeah. So that that was originally part of a cycle. We actually made a cycle in which we found cards that existed in two different colors in Magic's past and then printed them with hybrid cards. So you could cast either version. And so the the poster child of it was that card because Disenchant naturalized obviously are two famous cards that are the same, but color shifted. And it turns out that sometimes we do this. We we make a card and try to make a whole cycle out of it. And the answer is not just one card, really. The cool part that nothing else</v>
+
+00:27:45.940 --> 00:27:48.390
+<v Mark Rosewater>as cool as that, so we just included that card,</v>
+
+00:27:50.370 --> 00:27:52.100
+<v Mark Rosewater>but I do that is yeah, it's.</v>
+
+00:27:52.110 --> 00:28:02.400
+<v Mark Globus>Cool have fun one. I definitely felt like it fit the vibe and the set and it it hit that nice. Ohh, we've got a a simple execution that works out perfect for comment.</v>
+
+00:28:03.010 --> 00:28:15.280
+<v Mark Rosewater>So anyway, I can almost see my desk here. So we're close to wrapping up. Any last thoughts on the making as the person who sort of oversaw the project? Any less thoughts on the making of Modern Horizons?</v>
+
+00:28:16.360 --> 00:28:23.910
+<v Mark Globus>You know, it was definitely one of the both most ambitious and fun products that I worked on.</v>
+
+00:28:25.420 --> 00:28:27.180
+<v Mark Globus>And it's rare that</v>
+
+00:28:29.530 --> 00:28:40.180
+<v Mark Globus>I had the opportunity to get to be involved in so many different parts of of the coming together of our product. And</v>
+
+00:28:42.360 --> 00:28:49.180
+<v Mark Globus>he was just a ton of fun. There was always a lot of excitement. There are a lot of passion for the product</v>
+
+00:28:49.860 --> 00:28:57.320
+<v Mark Globus>and I I can only imagine that that that came through again on modern horizons too.</v>
+
+00:28:57.890 --> 00:29:20.340
+<v Mark Rosewater>Ohh, yeah, they are insanely fundamental mean. Having had my hand in a bunch of them, they're very, very fun to design. In fact, it you, you get to go a little crazy and like, you know, you have to raise yourself back in, but it's just fun making things and, and then you try to see how far you can push things and most times you get rained in a little quicker. And here you, you get to go a little bit farther. So that, that's,</v>
+
+00:29:20.420 --> 00:29:21.190
+<v Mark Rosewater>that's a lot of fun.</v>
+
+00:29:22.660 --> 00:29:35.290
+<v Mark Rosewater>Yeah. Every time we make a a Future Sight or make a modern prisons, people always look like it's, it's like an unset And I always feel like, well, you know, it's it's, it's just us pushing in space. You're not used to us pushing. So that's always fun.</v>
+
+00:29:37.190 --> 00:29:48.640
+<v Mark Rosewater>But anyway, um, I see my desk here. So we all know that means, I mean, this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. But I want to thank you for being with us, Mark.</v>
+
+00:29:49.490 --> 00:29:51.240
+<v Mark Globus>It's my pleasure. Thanks for having me.</v>
+
+00:29:51.370 --> 00:29:53.580
+<v Mark Rosewater>And it was so fun talking modern horizons.</v>
+
+00:29:53.890 --> 00:29:54.550
+<v Mark Globus>I love it.</v>
+
+00:29:54.950 --> 00:30:01.620
+<v Mark Rosewater>OK guys for less you, I will see you all next week. So thanks for listening and bye bye.</v>

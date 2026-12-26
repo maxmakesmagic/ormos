@@ -1,0 +1,568 @@
+WEBVTT
+
+00:00:01.070 --> 00:00:16.920
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been doing this fun thing where I've been inviting designers, new and old to come talk about sets we worked on together. So today I have Tom LaPille. Hey, Tom.</v>
+
+00:00:17.190 --> 00:00:17.720
+<v Tom LaPille>Hello.</v>
+
+00:00:17.730 --> 00:00:30.670
+<v Mark Rosewater>And we're going to talk about Dark Ascension. That's Tom that I led the design, Tom led the development. But before we jump into that, before we go, there's a story. Your name comes up.</v>
+
+00:00:30.820 --> 00:00:45.530
+<v Mark Rosewater>There's one story where your name comes up more than any other stories that I tell, which is the creation of the double faced cards as in industry. So I would love to tell your side of story What, what is your version of how that came to be?</v>
+
+00:00:45.740 --> 00:00:48.970
+<v Tom LaPille>So I know a lot of people hate these things. I think they are</v>
+
+00:00:49.950 --> 00:00:53.770
+<v Tom LaPille>there. There's a lot of things in Magic where I think they are basically inevitable.</v>
+
+00:00:54.440 --> 00:00:57.970
+<v Tom LaPille>No matter how much you do or don't like them, they must happen.</v>
+
+00:00:59.100 --> 00:01:04.310
+<v Tom LaPille>I think, Mark, you've described magic as a shark. It must keep moving or it will die. And</v>
+
+00:01:05.270 --> 00:01:10.620
+<v Tom LaPille>all card games eventually will have double faced cards if they live long enough is my strong opinion.</v>
+
+00:01:10.850 --> 00:01:14.520
+<v Mark Rosewater>OK, but how? What did you what is your version of the story of how they came to be in the set?</v>
+
+00:01:14.830 --> 00:01:16.180
+<v Tom LaPille>Yeah, so</v>
+
+00:01:16.940 --> 00:01:31.980
+<v Tom LaPille>well they they came about in duel masters because the Japanese marketing team was like, hey, a thing we could do that would make us look neat is double faced cards. So Charlie Catino figure out what that means and then make them. So it was like very</v>
+
+00:01:33.530 --> 00:01:51.000
+<v Tom LaPille>commercially minded decision there. And I, I like been involved in making some of those. So then we get to Innistrad and we're in the design room and you keep talking about transformation and I'm just like, well, I've like, I've worked on things that transform the, do you want to try this? And</v>
+
+00:01:51.770 --> 00:01:59.040
+<v Tom LaPille>I don't remember exactly what the reaction was from like the entire room, but I know you were just kind of like, umm, and</v>
+
+00:01:59.660 --> 00:02:01.390
+<v Tom LaPille>there were definitely wheels spinning.</v>
+
+00:02:01.820 --> 00:02:25.550
+<v Mark Rosewater>Yeah, and so it was important to me that where I want I wanted werewolf to shine because prior to industry there have been like 3 wearable like Magic had done zombies and vampires and Spears and stuff that had been done before. But I felt like if we could put our mark on werewolves, that would really give us, you know, they make the set stand out and right. You pitched, you pitched double faced cards as your answer for werewolves.</v>
+
+00:02:27.150 --> 00:02:35.130
+<v Mark Rosewater>And I was intrigued. I mean, I, I'll be honest, I was, I didn't know whether they work or not, but I was, I was in, I was like, OK, let's try it, you know.</v>
+
+00:02:36.520 --> 00:03:03.490
+<v Mark Rosewater>And the way they originally worked is that you had a card in your deck that was the single sided card and then you played that card and it went and got you the double sided card. But it turned out we couldn't do collation. So they could actually be together. I think they said they could do it like 90% of the time and we're like 90% wasn't good enough. So we had to figure out how to do them without, without the, the one sided card. And we just said, OK, just usually or we made the checklist card I think is how we did it.</v>
+
+00:03:03.760 --> 00:03:06.610
+<v Tom LaPille>This was actually one thing that made me happy was that in Duel Masters</v>
+
+00:03:06.680 --> 00:03:12.990
+<v Tom LaPille>they're like, you could play something and it was, it was more like a like learn in some ways because you had like</v>
+
+00:03:13.730 --> 00:03:22.700
+<v Tom LaPille>basically lessons that were the double faced cards. But we were like, no, we want you to put like this specific double faced card in your deck. Yeah, we thought that was just way better.</v>
+
+00:03:23.480 --> 00:03:38.010
+<v Mark Rosewater>And it, it turned out quite well. People, people are, I mean, I, I know there are people who don't like the double faced cards, but they are crazy popular in our market research. So, OK, So what happened was you were not on industrial, right? Or did you work on the development for industry?</v>
+
+00:03:38.020 --> 00:03:39.400
+<v Tom LaPille>Yeah, I was on industrial.</v>
+
+00:03:39.410 --> 00:03:46.140
+<v Mark Rosewater>Development you in the OK, so you were on the development team for Industrywide and was this the first that you led the development for?</v>
+
+00:03:47.470 --> 00:03:50.980
+<v Tom LaPille>Do you remember Magic 2012 before that? OK, this is the second.</v>
+
+00:03:50.990 --> 00:04:16.040
+<v Mark Rosewater>One, OK, so first non core set that you had LED? Yeah. OK. So what was that like? So I mean, I LED I I normally by the way, do not lead second sets. This is one of just a handful of second sets that I led. The following year we were going back to to Ravnica. And so I let Ken Nagle like lead the normally I did the fall sets by let Ken do it. And so let me do the small. I don't normally do second small sets. It's not something I've done much of, yeah.</v>
+
+00:04:16.090 --> 00:04:17.430
+<v Tom LaPille>I mean, working</v>
+
+00:04:17.500 --> 00:04:26.360
+<v Tom LaPille>with you is incredible, like the the creativity that you bring to the big sets. I felt like I was really glad I was able to tap into that. Working on my first one of these things.</v>
+
+00:04:28.080 --> 00:04:30.350
+<v Tom LaPille>I think my biggest lesson was like</v>
+
+00:04:31.490 --> 00:04:38.050
+<v Tom LaPille>it was around pushing on the designer to like make sure that the thing they're giving me really is the best thing that they have.</v>
+
+00:04:39.290 --> 00:04:41.990
+<v Tom LaPille>And I think the the origin of</v>
+
+00:04:43.300 --> 00:04:48.970
+<v Tom LaPille>Undying is like probably the best story of that for me, where it was like</v>
+
+00:04:49.750 --> 00:05:00.230
+<v Tom LaPille>the the point of dark ascension was like things get worse. And when we were in Divine, there wasn't really any new mechanic that like, made creatures really scary.</v>
+
+00:05:00.910 --> 00:05:04.190
+<v Tom LaPille>And I was like, hey, Mark, like,</v>
+
+00:05:04.930 --> 00:05:10.620
+<v Tom LaPille>so this is supposed to be about like, creatures getting more scary. Can you like make something that does that maybe?</v>
+
+00:05:11.230 --> 00:05:17.560
+<v Tom LaPille>And you were like, OK, I gotta think about this. And then I think the rest of this is your story to tell. But.</v>
+
+00:05:17.610 --> 00:05:41.440
+<v Mark Rosewater>Right, so let me give a little more parameter what you're saying. So what happened was you gave me really good advice and this was the first time you and I have worked together. I mean, me handing off to you, I've been really focused because in the story it's kind of like the humans last gasp, right? Like like when we start the story, humans are not in a good place and monsters are everywhere. But like as the story progresses, Part 2 of the story is and it gets even worse</v>
+
+00:05:41.540 --> 00:05:55.770
+<v Mark Rosewater>and it looks like the end of humanity, right? It's looking really bad. And I was really caught up in like the end of humanity. And you just said, hey, the fun part of this is not humans dying. It's you get to be big monster, big scary monsters.</v>
+
+00:05:57.100 --> 00:06:27.230
+<v Mark Rosewater>Could we please do something that lets you be a big scary monster? And I thought that was really, really, I was very impressed. It was, it was great advice from you. And so the thing I wanted to do is I said, OK, what, what is the monster trope we could tap into? Right? And the trope that I was really fascinated by was in a, in a horror film, you killed the monster, or so you think. And then the monster comes back. It's not dead like that. That was a very like, the monster is bigger and badder and scarier,</v>
+
+00:06:27.300 --> 00:06:31.260
+<v Mark Rosewater>you know, and I said, OK, how can we tap into that? So the story is</v>
+
+00:06:32.630 --> 00:06:35.610
+<v Mark Rosewater>I'm really having trouble figuring it out. And I'm talking to my wife Laura,</v>
+
+00:06:36.360 --> 00:06:37.450
+<v Mark Rosewater>and I say to her,</v>
+
+00:06:38.090 --> 00:07:07.960
+<v Mark Rosewater>I know I want to do this trope, but I just don't know how to do it. And I know the worst part is we did it already. We we made a mechanical persist And so Lord as well just use persist and I go, but I can't use persist. It uses -1 -, 1 counters and this set doesn't have -1 - 1 counters. It is plus 1 + 1 counters and then lower is like, why can't you use plus 1 + 1 counters? And like I can't, I can. And I said, OK, we'll just make persist. I mean it's better than persist because it comes back stronger, but thematically in the monster set that that seem cool.</v>
+
+00:07:08.720 --> 00:07:13.410
+<v Mark Rosewater>And so I came with you and said what do you think of persist with plus 1 + 1 counters? So what was your response?</v>
+
+00:07:13.880 --> 00:07:25.350
+<v Tom LaPille>I yeah, I was in. I think the warning I had was that it was going to be more challenging to make the cards look naively appealing because so much more power is on it coming back.</v>
+
+00:07:26.050 --> 00:07:46.800
+<v Tom LaPille>And like when Strangleroot Geist comes back as a three two, like it doesn't say 32 on the card anywhere. So like you have to think really hard to see everything that's there. But like it certainly makes the feeling that you were talking about be what happens. So I mean, there, there's some really weird card designs in there because</v>
+
+00:07:47.510 --> 00:08:07.760
+<v Tom LaPille>of the development issues with it. Like there's some undying stuff that like can't block or is like really hard to cast or only has one toughness. So that like it's not impossible to deal with in combat. But I think it worked. I mean, for a for a set that size, there was enough design space to make those creatures that</v>
+
+00:08:08.610 --> 00:08:09.860
+<v Tom LaPille>I think it was cool.</v>
+
+00:08:09.990 --> 00:08:13.740
+<v Mark Rosewater>Yeah, you bring up a good point, which is interesting to sort of talk about in that</v>
+
+00:08:14.680 --> 00:08:17.570
+<v Mark Rosewater>sometimes you've mechanics that play fine,</v>
+
+00:08:18.250 --> 00:08:48.880
+<v Mark Rosewater>but they have a what I call an image problem, right? That that when people look at them for the first time, they they can't quite understand. Like, I mean, really good players might get it, but the average player can't look at it and see the power that sometimes why something is good, you have to play it before you really get it. And we can have some of that in sets because I mean, it's fine to have some things that look weaker and and actually are better when you play it them, but we have to be careful. And it's definitely especially from what we wanted was here's an awesome monster mechanic. It definitely, on the surface,</v>
+
+00:08:49.200 --> 00:08:54.270
+<v Mark Rosewater>didn't seem like it it the cards didn't necessarily seem as scary as they really were.</v>
+
+00:08:54.420 --> 00:08:57.760
+<v Tom LaPille>Yeah, they when you play with them, that's you certainly feel it when</v>
+
+00:08:59.010 --> 00:09:05.070
+<v Tom LaPille>the four one undying red vampire comes back as a 5/2 at that moment is like ohh, hello.</v>
+
+00:09:06.650 --> 00:09:15.780
+<v Tom LaPille>I mean it is funny too that you talk about mechanics with image problems cause like I think my single biggest regret on Dark Ascension is that I let Fateful Hour go through.</v>
+
+00:09:16.690 --> 00:09:46.780
+<v Mark Rosewater>Well, let's talk about Faithful Hour. This is my doing. I mean, you, you let it through, but I'm the one that made it so. OK, so let's go back to mana burn for a second. So when Magic premiered back in alpha, Richard had created a mechanical mana burn that was part of the game. And the idea was if you had extra mana floating in your mana pool at certain times when I got cleared, you'd lose life based on how much man I was sitting there. And the idea was like for stuff like mana flair, it is possible to get extra man and not be able to spend it</v>
+
+00:09:46.900 --> 00:10:00.900
+<v Mark Rosewater>all. And there was a there was flavor there, but it was a lot to learn and like never came up. And the story was we had talked about getting rid of it in 6th edition and for some reason I convince build not to get rid of it. But then many years later, like,</v>
+
+00:10:01.680 --> 00:10:32.060
+<v Mark Rosewater>do we need this? Like the Magic keeps adding stuff, Can we take things away just to keep magic from getting overwhelming? And it was like it was a rule that didn't seem like it mattered that much. And so my team, I know in design, we said, OK, let's just play with no mana burn. And then 30 days later, we got together, said, OK, how is it like playing no man to burn? And it hadn't come up in any games we had played. And we're like, OK, maybe maybe this doesn't need to be. So manager ended up going away. But one of the things that happened when Mandarin went away is I was very fascinated by, OK, well, what can you do now?</v>
+
+00:10:32.140 --> 00:11:02.120
+<v Mark Rosewater>Mana burn's not there. And this is, by the way, the danger of, like, I'm explaining how I got here, but it's the danger of being enamored by like, untapped space. And I said, oh, well, why would mana? Why would it matter? And I realized that life, it was hard to make a life matter, life totals matter when mana burn existed because you could just man burn yourself. So it wasn't really hard to get there. But now that Mandarin was away, I was interested in trying it. And so the premise was, well, how do you show that the humans are in trouble? Well,</v>
+
+00:11:02.190 --> 00:11:16.960
+<v Mark Rosewater>what if when things are at their worst, they get better? They, they're, they're, they, they double down when things are at their worst? That, that was the idea behind Fateful Hour. So the way it works, by the way, is it has an effect. And if you're at 5 or less life, it has a larger effect.</v>
+
+00:11:17.770 --> 00:11:20.110
+<v Tom LaPille>You wanna talk about mechanics with image problems?</v>
+
+00:11:20.120 --> 00:11:20.870
+<v Mark Rosewater>Yeah.</v>
+
+00:11:21.010 --> 00:11:24.220
+<v Tom LaPille>You close to losing and then maybe we'll give you something.</v>
+
+00:11:24.290 --> 00:11:31.280
+<v Mark Rosewater>Like, OK, go ahead. So I made this mechanic, I it was flavorful. I agree with you. Go ahead. So.</v>
+
+00:11:31.970 --> 00:11:40.550
+<v Tom LaPille>You know, I didn't love it. It clearly was like, OK, in some sense you could have done it without an ability word on a couple of cards and it would have been fine.</v>
+
+00:11:40.950 --> 00:11:45.300
+<v Mark Rosewater>Which is what we should have done, by the way. Should have existed, but not as a keyword in less cards, I think.</v>
+
+00:11:45.310 --> 00:11:45.950
+<v Tom LaPille>But yeah,</v>
+
+00:11:46.890 --> 00:12:18.210
+<v Tom LaPille>I think that was the other lesson about me on like pushing on the designer. It's like that's a spot where like I think in hindsight, like this Dark Ascension was the 1st place that we put sacrifice a human: do something on like a lot of cards. It's like, OK, we can show that it's bad for humans by like making you want to eat them. And that probably would have been fine. But I thought that like with someone as as powerful as Mark Rosewater as my lead designer, I only had so many political points to spend</v>
+
+00:12:18.280 --> 00:12:21.760
+<v Tom LaPille>is like the baby lead developer or whatever. So</v>
+
+00:12:22.810 --> 00:12:26.480
+<v Tom LaPille>I think I spent my points on the most important thing, but maybe I should have gone.</v>
+
+00:12:26.490 --> 00:12:36.950
+<v Mark Rosewater>Further, I mean, the the irony is I want the best that if it wasn't the best thing, I mean like I honest to God, if you had killed because it wasn't working, I would OK, you know, I would help you find something else. So.</v>
+
+00:12:37.740 --> 00:12:38.060
+<v Tom LaPille>Sure.</v>
+
+00:12:38.780 --> 00:12:44.170
+<v Tom LaPille>And I mean who knows if it would have needed anything else really. Like I think we could have made the set with like</v>
+
+00:12:45.560 --> 00:12:49.230
+<v Tom LaPille>maybe you put an ability word on sacrifice of human or something. I don't know, there's</v>
+
+00:12:50.020 --> 00:12:53.490
+<v Tom LaPille>like they set out and had plenty of fun things going on I think even without that.</v>
+
+00:12:53.580 --> 00:13:20.920
+<v Mark Rosewater>But me and my God is we would have we usually had two new things at the time. We probably would. I mean, even if it's a smaller thing, we probably would have a second name things, I guess. Sure. So let's talk about a few other themes in the set. So one of the things that I pushed some and you pushed some as well is the idea when we made original Innistrad, I, I put in a tribal component, but it was, it was very low level, like</v>
+
+00:13:20.990 --> 00:13:36.870
+<v Mark Rosewater>was there and you, you can build her like you can build around it. Maybe, maybe you could draft around if you got lucky, but it was at a very low level. And so in the second set, I'm like, ohh, let's maybe wanna up that a little bit. And so we put a little bit more into sort of in limited to maybe make you want to play tribal.</v>
+
+00:13:38.160 --> 00:13:41.160
+<v Mark Rosewater>There was like the uncommon cycle monsters, monster Lords.</v>
+
+00:13:41.550 --> 00:13:59.720
+<v Tom LaPille>Yeah, I think the Lords in hindsight were like so powerful that almost anytime you open one, you were just supposed to take it. And I think I would make those rare in hindsight so that like fewer of your drafts were on rails to that degree. But like those individual card designs I think were</v>
+
+00:14:00.800 --> 00:14:02.290
+<v Tom LaPille>they did really good work I thought.</v>
+
+00:14:02.360 --> 00:14:08.110
+<v Mark Rosewater>Yeah, I agree. I think if they'd been rare, they would have done everything we wanted and right, less limited would have been on rails.</v>
+
+00:14:08.480 --> 00:14:09.700
+<v Tom LaPille>Yeah, but</v>
+
+00:14:10.800 --> 00:14:10.990
+<v Tom LaPille>yeah,</v>
+
+00:14:11.720 --> 00:14:14.080
+<v Tom LaPille>second set can't all be perfect, so.</v>
+
+00:14:15.580 --> 00:14:25.230
+<v Mark Rosewater>OK, let's talk a little bit. So there's mechanics that were in the first set that we did in the second set. So let's talk a little bit some of those. So let's start with transform. So I know what.</v>
+
+00:14:25.240 --> 00:14:26.190
+<v Tom LaPille>Her rules?</v>
+
+00:14:26.260 --> 00:14:26.870
+<v Mark Rosewater>What?</v>
+
+00:14:27.160 --> 00:14:28.510
+<v Tom LaPille>We had more werewolves.</v>
+
+00:14:28.580 --> 00:14:35.430
+<v Mark Rosewater>We did have more werewolves, but we experimented, I mean like it was the second set. So we definitely experimented a little bit with our with our transforming.</v>
+
+00:14:36.590 --> 00:14:39.260
+<v Mark Rosewater>Like I think in the shroud was all creature, creature, right?</v>
+
+00:14:41.570 --> 00:14:42.310
+<v Mark Rosewater>I'm pretty sure it was.</v>
+
+00:14:42.320 --> 00:14:43.510
+<v Tom LaPille>Yeah, I'm gonna. I'm gonna have to look.</v>
+
+00:14:43.520 --> 00:14:55.770
+<v Mark Rosewater>This up I I think it was I think industry was all creatures, So the front side was always a creature of the backside was always a creature. Now given over half of them were werewolves but we did have you know vampire turning bat and little girl turned to demon and stuff.</v>
+
+00:14:57.270 --> 00:15:03.500
+<v Mark Rosewater>But in the in Dark Ascension we started experimenting a little more like well why do both sides have to be creatures?</v>
+
+00:15:05.250 --> 00:15:09.710
+<v Mark Rosewater>So do the the one I always remember is the the knife that turns into the demon.</v>
+
+00:15:10.440 --> 00:15:12.420
+<v Tom LaPille>Yeah, that one's cool.</v>
+
+00:15:13.140 --> 00:15:16.430
+<v Tom LaPille>I like, I like the control magic,</v>
+
+00:15:17.870 --> 00:15:22.820
+<v Tom LaPille>but there's a a flying creature that when you hit someone with it, you've it flips into a control magic.</v>
+
+00:15:23.010 --> 00:15:24.020
+<v Mark Rosewater>Ohh yeah, that was cool.</v>
+
+00:15:25.430 --> 00:15:33.020
+<v Tom LaPille>I mean, I think like there's a lot of fun to the idea of control magic, but I think there is not a lot of fun to the play of just instantly having it happen</v>
+
+00:15:33.860 --> 00:15:35.950
+<v Tom LaPille>and turning it into a little quest.</v>
+
+00:15:37.280 --> 00:15:38.810
+<v Tom LaPille>I thought help some of that.</v>
+
+00:15:39.970 --> 00:16:04.940
+<v Mark Rosewater>And it's fun cause the audience, like one of the things that's interesting to think about in design is what I call mini games, which is when you're like everybody that like, OK, there's a little thing that's going to go on and we're all aware of what's happening. And there's this little mini game with inside the bigger game and the card sort of like, OK, if you let this hit you, I'm going to steal something. So don't let this hit you. And you have this little game back and forth. They're trying to you. Can you optimize and make the card work?</v>
+
+00:16:08.070 --> 00:16:12.430
+<v Mark Rosewater>What else? Do you have anything on flashback? I tried to what we did.</v>
+
+00:16:13.060 --> 00:16:15.770
+<v Tom LaPille>Flashback was is. That's when I always</v>
+
+00:16:16.880 --> 00:16:24.130
+<v Tom LaPille>I guess the thing to talk about with flashback is lingering souls and faithless looting. Probably OK, like</v>
+
+00:16:24.760 --> 00:16:46.980
+<v Tom LaPille>flashbacks and other image problem mechanic, I think it wasn't as bad like in the second set of a block where you've just seen it. And also it's like even a returning mechanic from before that. But like some of the flashback costs you have to make are like so high in comparison. And I think the the two largest numerical errors in the set are the flashback costs of Lingering Souls and</v>
+
+00:16:47.810 --> 00:16:48.790
+<v Tom LaPille>Faithless Looting.</v>
+
+00:16:49.750 --> 00:17:13.590
+<v Tom LaPille>Eric told me later that like, if he had understood what his role was, he would have just came to me and said, I am the Erik Lauer and this card cost one more to flashback. And I would have said OK. And then we would not have had to like, ban it in in a strong block constructed or whatever. You know, I think the card is kind of adorable. I like that it hit constructed. I don't like that. It was so ridiculous.</v>
+
+00:17:15.170 --> 00:17:16.010
+<v Tom LaPille>And then</v>
+
+00:17:17.250 --> 00:17:21.630
+<v Tom LaPille>I think it's just clear looking back, I I don't really enjoy making</v>
+
+00:17:22.600 --> 00:17:45.620
+<v Tom LaPille>standard legal cards that like completely obliterate old formats in weird ways out of nowhere. And I think the interaction between faithless Looting and Lions Eye diamond with dredge cards in particular as one that like, I'm not proud of having added to Magic. Like I think faithless looting is really cool. I think it fits in like legacy reanimator decks. I love it. I do not love like</v>
+
+00:17:46.440 --> 00:17:51.160
+<v Tom LaPille>discard my Golgari grave Troll instinctly didn't with LED to flashback</v>
+
+00:17:51.770 --> 00:17:53.720
+<v Tom LaPille>faithless looting. That is not something I'm.</v>
+
+00:17:53.730 --> 00:17:56.160
+<v Mark Rosewater>Proud. I mean, the thing didn't remember is</v>
+
+00:17:56.940 --> 00:18:13.130
+<v Mark Rosewater>magic is like 20,000 plus car, you know, saying like it's yeah, you you make things that are cool in the moment and like, look, things are interaction weird ways. We we like the audience always. Well, why don't you test everything? And I'm like, do you know how long it takes to test 20,000 card interactions? Like it's, you know?</v>
+
+00:18:13.140 --> 00:18:15.830
+<v Tom LaPille>The Erik Lauer test that has always stuck with me is like,</v>
+
+00:18:17.150 --> 00:18:28.270
+<v Tom LaPille>so someone this I see, I see this happen over and over again. When I was at Wizards, you would, he would make a card slightly weaker. Someone would come to him and come to complain and he would say, did you cut any of the copies of that card from your deck?</v>
+
+00:18:29.590 --> 00:18:47.370
+<v Tom LaPille>And if their answer was no, then they would walk away sadly and Eric would know that he did the right thing. This is a spot where like every standard deck that was cool that had Faithless Looting would still have played for if I had made the flashback card cost 4. So like that, as far as I'm concerned, that's just a strict error like.</v>
+
+00:18:48.030 --> 00:18:58.560
+<v Mark Rosewater>No, I mean, I'm sure. I mean, I it's very easy to 2020 hindsight with perfect knowledge. And you know, I mean, it's funny. One of the things I always say is that on some level, a Magic designer,</v>
+
+00:19:00.110 --> 00:19:06.040
+<v Mark Rosewater>your mistakes have as much history as anything else. You're right. Like the things that tend to be the things you can remembered for.</v>
+
+00:19:07.980 --> 00:19:14.490
+<v Mark Rosewater>And I mean like I I have the honor of having more band restricted cards that I made than any other designer.</v>
+
+00:19:15.150 --> 00:19:22.370
+<v Tom LaPille>That's on you though. Like it's, it's like I'm the one who is supposed to like put things at responsible rates or whatever. So.</v>
+
+00:19:22.600 --> 00:19:37.450
+<v Mark Rosewater>I mean, still, I'm saying, though, is I mean, even on design level, I've made plenty of lenders over the years. I mean that the nature of making this is doing the best you can. And I I don't think we should beat ourselves up because I mean, yes, could something accosted one more? Sure,</v>
+
+00:19:37.780 --> 00:19:53.910
+<v Mark Rosewater>but on some level maybe it costing one more, it would have been played a little bit in standard and just not played another formats and wouldn't be the card that people love now. You know, saying like in some ways some of the cars that go into people loved are cards that like for example, I love when people talking about necropotence.</v>
+
+00:19:54.730 --> 00:20:09.160
+<v Mark Rosewater>OK, yeah, that's a crazy mistake. I mean, a lot of people love the card because it gets played in places, but it was like it was a crazy, crazy mistake. It's like, and not even close to normal mistake. Like way way over the line mistake which we somehow reprinted IN20IN in a corset but.</v>
+
+00:20:10.690 --> 00:20:18.730
+<v Mark Rosewater>But I mean, there's something about, I mean, a lot of lovable things that people like are things that, OK, well, maybe we could have done it differently, but we didn't. So one.</v>
+
+00:20:18.740 --> 00:20:24.440
+<v Tom LaPille>Thing you haven't talked about is the sacrifice of human was actually like kind of a thing to put in Magic sets.</v>
+
+00:20:24.450 --> 00:20:26.760
+<v Mark Rosewater>Ohh yeah. Let let, let's let's talk about that.</v>
+
+00:20:27.570 --> 00:20:33.780
+<v Tom LaPille>For a while, like the pentagram on unholy strength wasn't the thing you could do because like demons and whatever.</v>
+
+00:20:33.790 --> 00:20:40.400
+<v Mark Rosewater>Yeah, so it's interesting. So humans as a creature type did not exist until we did the race class.</v>
+
+00:20:40.720 --> 00:21:11.550
+<v Mark Rosewater>Like we decided to do a race class for creature types where they're they would be what race? You know, it's a goblin, it's an for water. And then what does it do? And when we did that, we said, well, OK, because before that humans were just always be their class. So I'm a soldier, I'm a warrior, whatever. But once we did the race class model for the creature types we had. And so I think Mirage, Mirage Amiruddin was introduction of sort of the race class creature typing. Ironically, the set after Onslaught that was all about creature types and it introduced human</v>
+
+00:21:11.980 --> 00:21:20.890
+<v Mark Rosewater>and we were told when we first made human, when Brady and I first pitched it, they're like, OK, we'll do it, but never make it mechanically relevant.</v>
+
+00:21:22.020 --> 00:21:35.630
+<v Mark Rosewater>And I said fine, because I want, we wanted human in the game. So I said fine, we won't make a mechanically relevant. And then when in the Shroud came along, I had to have a conversation with Bill Rose, the VP, saying, OK, Bill, many years ago, I promise not to make human</v>
+
+00:21:37.170 --> 00:22:07.120
+<v Mark Rosewater>a creature that matters mechanically, I go, but this set really wants it. I mean, it's one of our five things. And can I do that? You know, and Bills, like, I don't care if you do that. I'm like, I don't care if I do it. So we did it. So into stride was the first time I think we're human tribal was a thing where matter mechanically matters existed in mirrored, but it mattered. And so along comes along comes Dark Ascension and it's a set all about making creatures matter and humans are in trouble and it makes total sense</v>
+
+00:22:07.210 --> 00:22:16.260
+<v Mark Rosewater>they have sacrifice of human and holy moly that make the amount of controversy that caused a lot of meetings we had. And what is your memory of it?</v>
+
+00:22:17.360 --> 00:22:21.030
+<v Tom LaPille>I I just felt very strongly like we had to do it. Like if you wanna,</v>
+
+00:22:22.290 --> 00:22:34.990
+<v Tom LaPille>I think if we want to show that, like humans are in trouble in a way that's fun for the player, like make them like, I don't know, throw their little human token at their Skirsdag Flayer and kill something or like,</v>
+
+00:22:35.950 --> 00:22:41.940
+<v Tom LaPille>I don't know, like the line sacrifice a human:. It transform ravenous demon is just like</v>
+
+00:22:42.920 --> 00:22:45.430
+<v Tom LaPille>that's good. That's that's telling you what's going on.</v>
+
+00:22:45.440 --> 00:22:52.030
+<v Mark Rosewater>It's very flavorful. I mean, obviously it happened. So like in in the end we said, OK, it's it's cool, it's flavorful.</v>
+
+00:22:53.280 --> 00:23:06.570
+<v Mark Rosewater>But it was, yeah, you're right, it was, it's kind of funny. Like behind the scenes, sometimes we do things and the audience doesn't blink twice. And like behind the scenes with the major, major deal, that's a good example of something I've forgotten. I forgot how big a deal that was until you reminded me of it.</v>
+
+00:23:06.720 --> 00:23:20.010
+<v Tom LaPille>Yeah, I mean, the thing that makes me happiest about this set, when I look back at it, like, I'm fairly proud of it. There's not many things that make me grumpy, but I think my favorite thing are that like, I wanted to make a really awesome mythic werewolf</v>
+
+00:23:20.700 --> 00:23:25.430
+<v Tom LaPille>and I wanted to make a really awesome mythic vampire, mythic vampire. And like,</v>
+
+00:23:27.530 --> 00:23:37.660
+<v Tom LaPille>so we ended up pulling like you, Aaron Forsythe and I think Gottlieb into a little room and I'm like, I need cooler mythic monsters. Like, let's make some stuff. And</v>
+
+00:23:38.400 --> 00:23:44.610
+<v Tom LaPille>Aaron Forsythe in like a crazy fever dream dreamed up Huntmaster of the Fells.</v>
+
+00:23:45.270 --> 00:24:08.210
+<v Tom LaPille>And it was like, because I was excited about werewolves that did something when you flipped on either side. Previously, we had only done like when you flipped to the backside. Yeah. So it's like, I'll do it both or whatever, but and then that card goes and wins Pro Tour Dark Ascension. And people are just kind of like, Oh yeah, Like, of course there's an awesome powerful werewolf in the Pro Tour deck. And I'm like,</v>
+
+00:24:09.090 --> 00:24:10.590
+<v Tom LaPille>ohh, thank God</v>
+
+00:24:11.230 --> 00:24:34.120
+<v Tom LaPille>like a year later pro tour Gatecrash gets won by Falconer atheistic Crat while he is ohh, she is happily sacrificing humans to get plus 1 + 1 counters and be indestructible. And everyone's like, of course there's a powerful vampire. There's just like, OK, alright, that's, that's a relief because that that's, that's not a given until you do it the first time. So.</v>
+
+00:24:34.170 --> 00:24:38.100
+<v Mark Rosewater>No, no. And it's one of the other tensions that we have is</v>
+
+00:24:38.830 --> 00:25:04.300
+<v Mark Rosewater>you kind of, there's things you kind of want to be good, but you also don't want the pressure something be good to push something that shouldn't be pushed. And so like there's a weird of, hey, we want good this or good that, but we don't want to sort of make a not fun card that's pushed. And so part of making a good card is, is designing something really fun that has good game play. And then that encourages the developer now the plate designers to sort of, you know, push it a little more.</v>
+
+00:25:04.630 --> 00:25:08.540
+<v Tom LaPille>And both of those cards also, I think an important ways</v>
+
+00:25:08.770 --> 00:25:38.510
+<v Tom LaPille>are like the mini game thing that you're talking about. Yeah, like Huntmaster of the fellows has like are you casting spells or does the opponent get to flip it and make it bigger and deal 2 damage to something? Or maybe you can't let them flip it back because you don't can't let them get a token that would give you an them another blocker. Or with Falcon or atheistic cat, it's like, OK, well that's out. I can't like wrath the board, but I can like wrath it and then next turn in their upkeep, I can shock the aristocrat or whatever. So</v>
+
+00:25:38.790 --> 00:25:39.090
+<v Tom LaPille>there's</v>
+
+00:25:39.670 --> 00:25:44.520
+<v Tom LaPille>there's just a lot going on with both of those cards that I think leads to interesting games. So.</v>
+
+00:25:44.570 --> 00:25:58.430
+<v Mark Rosewater>I mean, I, I did enjoy, we talked about this earlier. I did enjoy that dark ascension really upped the tribal components of the monster. You know, like, like one of the things that was neat was I always had wanted industry to have a tribal component. I just,</v>
+
+00:25:59.090 --> 00:26:06.400
+<v Mark Rosewater>I think I was a little burned my lower wind that I I didn't want to make the the limited 2 on rails and so we were trying to do a light touch so.</v>
+
+00:26:06.630 --> 00:26:11.030
+<v Tom LaPille>One thing that I think is probably underappreciated about Dark Ascension too, is that like</v>
+
+00:26:11.850 --> 00:26:21.550
+<v Tom LaPille>back when we were making that stuff, we didn't have a set skeleton like you did the nuts and Bolts article recently that's like, yeah, this is exactly what this said is like that didn't exist. Like</v>
+
+00:26:22.500 --> 00:26:46.230
+<v Tom LaPille>I thought in a straight like me as an individual developer, I thought in Australia didn't have enough like 2 manner creatures that could put pressure on people. So like one of the reasons you could actually draft a real tribal deck a little better in Dark Ascension was that like there were some spirits and werewolves and vampires that cost 2 mana that like could beat down better. So like,</v>
+
+00:26:47.270 --> 00:26:55.220
+<v Tom LaPille>I don't know, I like it when there is some pressure early in the game. I think I went slightly overboard, like I cut one of the three green 2 drops that I put in, but</v>
+
+00:26:56.440 --> 00:27:02.880
+<v Tom LaPille>I thought that was an important piece to like making someone follow a tribal component actually turn out well so.</v>
+
+00:27:03.920 --> 00:27:16.590
+<v Mark Rosewater>So another thing I want to bring up just for people, it's interesting. One of the things that designers do is you look back at your old stuff and you're like, oh, I have much more knowledgeable now. I would have done this in this and like, you know,</v>
+
+00:27:17.890 --> 00:27:46.930
+<v Mark Rosewater>sometimes I go back like 10 puts with my first set and I look at Tempest and like it in a lot of ways. Like, you know, we're making cars and it's like a Model T like like it's quaint in its, you know, like one of the stories I always tell is I had the innovation to take the common expel and add 2 red mana to it. Like that. That was my innovation in the comics, the common expel that your direct damage expel was like, Oh, well, let's make it a little bit harder, just flash right rather than how about we don't make a common X spell,</v>
+
+00:27:48.410 --> 00:27:49.080
+<v Mark Rosewater>but.</v>
+
+00:27:49.430 --> 00:27:51.560
+<v Tom LaPille>When the creatures were so small, then like.</v>
+
+00:27:51.630 --> 00:27:52.460
+<v Mark Rosewater>They were.</v>
+
+00:27:52.530 --> 00:28:03.900
+<v Tom LaPille>It was so much Rolling Thunder. Is it? It's hilarious to me that like Rolling Thunder is like fine in Battle for Zendikar and in Tempest it is the best thing in the entire universe.</v>
+
+00:28:03.940 --> 00:28:07.420
+<v Mark Rosewater>Yeah, well, everything so tiny, all the shadow creatures.</v>
+
+00:28:08.150 --> 00:28:14.100
+<v Mark Rosewater>Yep. So so anyway I'm I'm almost to my desk so any last thoughts on on Dark Ascension?</v>
+
+00:28:15.200 --> 00:28:23.540
+<v Tom LaPille>It was really a treat to work with you on this set. I mean, I think I didn't realize at the time what a historical aberration it was that</v>
+
+00:28:24.280 --> 00:28:26.200
+<v Tom LaPille>like, you made a small set at all.</v>
+
+00:28:27.110 --> 00:28:27.670
+<v Tom LaPille>And</v>
+
+00:28:28.370 --> 00:28:31.170
+<v Tom LaPille>I, I don't know, I'm really proud of Dark Ascension and</v>
+
+00:28:32.080 --> 00:28:35.370
+<v Tom LaPille>an enormous piece of that is that like I got a handoff that</v>
+
+00:28:36.440 --> 00:28:39.200
+<v Tom LaPille>was really nice and was full of good big ideas, so.</v>
+
+00:28:39.910 --> 00:28:41.610
+<v Mark Rosewater>But you should have taken Fateful Hour out.</v>
+
+00:28:43.530 --> 00:28:44.900
+<v Tom LaPille>That's true, but.</v>
+
+00:28:45.890 --> 00:28:49.670
+<v Mark Rosewater>That's on me, flowers on me, by the way, I, I believe, not on you. I I.</v>
+
+00:28:49.720 --> 00:29:05.590
+<v Tom LaPille>Like when I saw the Modern Horizons card that had Fateful hour I was just so depressed. It's like Adam Prosak made this thing and he's like slapping me in the face for like the worst named mechanic. I let through and just ohh God Adam why? But anyway.</v>
+
+00:29:06.510 --> 00:29:31.590
+<v Mark Rosewater>But yeah, so it was, I mean, one of the things that's a lot of fun for me, one of the reasons I've been enjoying doing on these talks is it one of the neat things about making Magic is it's not an in like it's not a solo activity that you're working with teams. And it's one of the cool things for me. I mean, like I said, I'm now in year 25 is I've had a chance to work with so many different people and it was a lot of fun working in Utah. This is really the one hand off you and I did together. So I I do. I also have fond memories of this.</v>
+
+00:29:32.290 --> 00:29:33.110
+<v Tom LaPille>Yeah, I mean, it's,</v>
+
+00:29:33.770 --> 00:29:51.640
+<v Tom LaPille>I feel, I feel like I, I went to the, there's a cathedral in Spain, in Barcelona where it's like just very clear that thousands of people have worked on this thing and there's something really special about that. It's like I I will always treasure the time working on magic knowing that like I put a couple of hammer dents in in that cathedral.</v>
+
+00:29:51.730 --> 00:29:55.120
+<v Mark Rosewater>So, well, anyway, thank you so much for joining us, Tom.</v>
+
+00:29:55.430 --> 00:29:56.460
+<v Tom LaPille>Yeah, you're welcome.</v>
+
+00:29:56.510 --> 00:30:03.600
+<v Mark Rosewater>And guys, I'm at my desk so we all know what that means. That means at the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic.</v>
+
+00:30:03.710 --> 00:30:05.130
+<v Mark Rosewater>Well, thank you so much, Tom.</v>
+
+00:30:05.600 --> 00:30:06.490
+<v Tom LaPille>You're welcome.</v>
+
+00:30:06.560 --> 00:30:09.370
+<v Mark Rosewater>And y'all, I'll see you next time. Bye bye.</v>

@@ -244,13 +244,11 @@ Until then, may you draft the most awesome Commander deck.
 
 ##### #787: Henry Stern
 
-##### #787: Henry Stern
-
 30:45
 
 In this podcast, I interview Henry Stern, a longtime member of R&D and former pro player.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork787_henrystern_Uw3Due9w.mp3)
+[Listen and read the transcript](/podcasts/1dabfb0cd017ffdbb49748a128e9cc31e40efeacbd3e769a8ccafeb8d77a96f6) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork787_henrystern_Uw3Due9w.mp3)
 
   
 
@@ -258,14 +256,12 @@ In this podcast, I interview Henry Stern, a longtime member of R&D and former pr
 
 ##### #788: 25 Years
 
-##### #788: 25 Years
-
 32:06
 
 October 30, 2020 was my 25th anniversary of working at Wizards. In this podcast, I talk about the many things I've done in those 25 years.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork788_25years_J2dUs09D.mp3)
+[Listen and read the transcript](/podcasts/3a423b3a2e554eee091fbc782a8bf9781046e440874c60e5b3df5ec8616b872b) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork788_25years_J2dUs09D.mp3)
 
-*   [**Episode 786**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork786_oozes_Si93Usd0.mp3) Oozes
-*   [**Episode 785**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork785_scottlarabee_js39Aasi.mp3) Scott Larabee
-*   [**Episode 784**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork784_itsallmagic_M2Sds8iU.mp3) It's All Magic
+*   [**Episode 786**](/podcasts/151c6a0b941e6361a7a24d04bb83cfc6da347959527de34169b8f367250118df) Oozes · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork786_oozes_Si93Usd0.mp3)
+*   [**Episode 785**](/podcasts/b4319bda198696d6f0df33d7d14d4160c607a2683e80bcd72bd7e7fa980c138d) Scott Larabee · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork785_scottlarabee_js39Aasi.mp3)
+*   [**Episode 784**](/podcasts/7464682e8a46b403481d454704fb00a3615da4db14173d2c6e10a0efe0665343) It's All Magic · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork784_itsallmagic_M2Sds8iU.mp3)

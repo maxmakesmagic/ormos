@@ -1,0 +1,418 @@
+WEBVTT
+
+00:00:01.230 --> 00:00:20.440
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so I've been doing a lot of interviews recently where I talked to people, R&amp;D people past and present, about sets we worked on together. So today I have Ben Hayes with me and we're going to talk about working on Unstable. Hey, Ben.</v>
+
+00:00:22.100 --> 00:00:23.680
+<v Ben Hayes>Hey Mark, happy to be here.</v>
+
+00:00:23.960 --> 00:00:29.250
+<v Mark Rosewater>OK, so I'm going to set the scene and then you can jump in. So</v>
+
+00:00:30.490 --> 00:00:57.620
+<v Mark Rosewater>basically what happened was this product took like 70 years to get made. It got pushed back three different times. And so I did the design, it got handed off to development. Originally Billy Moreno did the development, but then he left Wizards. So like he got passed to Dave Humpherys and then he did it for a while, but then he got another project and then it got handed to you. Although you, I think you were on for all three, right? You were on the whole development, just you only led the third part of it.</v>
+
+00:00:58.670 --> 00:01:04.510
+<v Ben Hayes>Yeah, it wasn't on from the very beginning of development, but I was on when each of those people were the lead. Yep.</v>
+
+00:01:05.480 --> 00:01:16.750
+<v Mark Rosewater>OK, so let's let's talk making of unstable. So what what are the challenges? I mean, I've talked a lot about designing it, So let's talk about the developing end of it. What are the challenges of developing a set like Unstable?</v>
+
+00:01:19.240 --> 00:01:34.870
+<v Ben Hayes>Well, probably the biggest thing is just how many parts of the car you need to be thinking about while you're making changes and tuning and and getting the set together that you don't have to think about on a normal Magic set,</v>
+
+00:01:36.140 --> 00:02:01.740
+<v Ben Hayes>kind of, you know, standard black border Magic set. So when you're working on a standard black border Magic set, you're worrying about mana cost and thinking about, you know, whether something's an instant or sorcery and power and toughness and how it ability is how its abilities work. But in an unset and in Unstable, you're thinking about the art because that has implications on the gameplay. You're thinking about</v>
+
+00:02:03.570 --> 00:02:11.140
+<v Ben Hayes>the flavor texts, whether or not the card has a reminder text, how many capital letters there are in the title, a whole bunch of things that just</v>
+
+00:02:11.950 --> 00:02:39.780
+<v Ben Hayes>you need to be aware of as your as your king and building different parts of the of the set and putting different things together. Or changing cards, especially you could, you might make a change to a card that seems totally innocuous that either totally messes something up in how it mechanically relates to another card, or maybe it kind of undermines what the joke of that card is. So just a lot of things to keep in mind.</v>
+
+00:02:39.990 --> 00:02:41.840
+<v Mark Rosewater>Yeah, I mean, it's really interesting. Like</v>
+
+00:02:42.910 --> 00:02:48.390
+<v Mark Rosewater>I'll use a couple of cards, example like Goblin Haberdasher cares about whether or not the creature has a hat.</v>
+
+00:02:49.120 --> 00:03:19.050
+<v Mark Rosewater>So all of a sudden the art like what normally, for example, in a normal Magic set, while the art enhances the card, the art, the arts awesome and a big part of magic, but it doesn't mechanically matter. Like what is in the art doesn't change how the card functions. And all of a sudden, like we would get art back from the artists were like, oh, the artist put a hat on this creature. Oh, now that you're like it, it changes things. And I know that there was a past we did late on where we had to count all the creatures that had hats to figure out what to cost. Galvin</v>
+
+00:03:19.120 --> 00:03:20.070
+<v Mark Rosewater>Haberdasher, that right?</v>
+
+00:03:21.660 --> 00:03:22.630
+<v Ben Hayes>Yeah, totally.</v>
+
+00:03:23.650 --> 00:03:28.010
+<v Ben Hayes>Yeah, it's a great example of of one of those, one of those cards I was talking about.</v>
+
+00:03:29.240 --> 00:03:41.870
+<v Mark Rosewater>And like Phoebe had a sneak can't be blocked by creatures with flavor text. So like if we put flavor text on something like whether or not it has flavor texts determines like how it interacts with this card</v>
+
+00:03:42.560 --> 00:04:03.960
+<v Mark Rosewater>and capital offense cares about like capital letter. There's like templating matters aren't matters. Names matters. Flavor text matters. There's no such thing. Like one of the I mean this is there's good and bad, but more good, I think is that the unset just say, hey, anything goes, anything can matter. But when you're making the set, when anything can matter and you have to care about it, it just,</v>
+
+00:04:04.740 --> 00:04:10.930
+<v Mark Rosewater>it's just a very weird thing, like you just caring about things that you never, ever have to care about from a design standpoint.</v>
+
+00:04:12.430 --> 00:04:43.190
+<v Ben Hayes>Yeah, You have to get more people involved. You have to sort of be more methodical, making sure that you're considering all the different parts of the card. I think my favorite, or well, one of my favorites is called Old Guard. They'll want the common white Tapper that taps creatures without reminder text, and then it has reminder text. It says reminder text is still any italicized text in parentheses. That explains rules you already know.</v>
+
+00:04:43.470 --> 00:04:54.880
+<v Mark Rosewater>And that's a callback that we did that joke, I think in Unhinge where we defined reminder text. And then this is making a joke in the fact that we went and did that. So there's a lot of throwbacks too in nonsense.</v>
+
+00:04:56.120 --> 00:04:56.460
+<v Ben Hayes>Yeah,</v>
+
+00:04:57.650 --> 00:05:24.520
+<v Ben Hayes>yeah. And that, I mean, every, right, every discipline gets involved in that, right. It's like editing is, is both imparting, you know, their own, you know, touch on the cards to make them come together in that way, but then also trying to, you know, think about things being presented clearly without cutting those jokes out. It's just like there's a there's a lot of moving pieces and everyone really has to work together very carefully.</v>
+
+00:05:26.200 --> 00:05:32.040
+<v Mark Rosewater>And like I said, it's. I think one of the real fun things about working on an unset is</v>
+
+00:05:32.680 --> 00:06:03.650
+<v Mark Rosewater>that you you just are forced to deal with things you've never had to deal with before. And while there's challenges of that, like, you know, I've worked, I mean, this is my 25th year working on magic. Like I've I've made a lot of Magic sets. So a lot of the time when I'm doing something, I've done it before, you know, there's a lot of callbacks for me. There's a lot of like, oh, this is like that. But what I love in the onsets and just more most Magic sets do this sum, but unseats do it more is I just find myself in the situation that I've never had ever think about that</v>
+
+00:06:03.720 --> 00:06:12.420
+<v Mark Rosewater>four and it's it's it's very entertaining to go and that's OK. Like who's wearing a hat? You're like all of a sudden have to start thinking about that. So that's cool.</v>
+
+00:06:13.860 --> 00:06:40.010
+<v Ben Hayes>Yeah, solving those new problems is fun. I I lie like that in the first few years that I was at Wizards, right, I got to work on like Conspiracy, which has all kinds of considerations for multiplayer and draft matters that normal Magic sets don't have and about to work a stable with you and duels of the planeswalkers. And just like, yeah, things where you have new questions that you're trying to answer, new challenges. It's it's really fun.</v>
+
+00:06:40.700 --> 00:06:43.330
+<v Mark Rosewater>OK, so let's the the set gets</v>
+
+00:06:43.550 --> 00:06:53.080
+<v Mark Rosewater>hand it off to you. So what this is, so this is late in the process. So when I said it's like a seven-year, this is probably Year 5 or something, right, that you, you got handed this,</v>
+
+00:06:54.400 --> 00:07:07.560
+<v Mark Rosewater>what did you have to do? Like what, what? Let's talk a little bit about the, I talk a lot about the early part of design. So this is a chance to talk a little bit later part of design. What, what's going on in, in the later part of making a set? What do you have to worry about?</v>
+
+00:07:09.580 --> 00:07:26.400
+<v Ben Hayes>Yeah. So as you mentioned, you know, I took this set over from two other previously developers and so some things were already in place. I think all or most of the limited color pairs were in. So I didn't really have to solve that.</v>
+
+00:07:27.690 --> 00:07:37.660
+<v Ben Hayes>A lot of the cards were either totally or mostly designed and we're just kind of a matter of tweaking things here or there.</v>
+
+00:07:39.190 --> 00:07:39.980
+<v Ben Hayes>And then</v>
+
+00:07:41.590 --> 00:07:43.180
+<v Ben Hayes>the</v>
+
+00:07:44.230 --> 00:08:14.040
+<v Ben Hayes>so contraptions and how they work, we're pretty far along. We had the the basic 3 sprocket structure and sort of how they how you cranked and moved along to triggered that. But there were certain elements of contraptions that we hadn't figured out yet. Things like how exactly do they work in draft? Do you have to play all the ones that you pick in the draft? Do we have them</v>
+
+00:08:14.920 --> 00:08:45.690
+<v Ben Hayes>contraption deck size? We have a maximum contraption deck size. So that that was one of the things that I had to figure out when I took the set over. The other thing is like exactly what all the contraptions did. I, I think changed quite a bit there. They're very hard to balance just given that they're this repeated effect that you're going to get over and over. Even if the card that generated them goes away, you can generate them for very little manna in some cases in the set</v>
+
+00:08:45.820 --> 00:08:54.950
+<v Ben Hayes>to generate lots of them at the same time with some cards in the set. So they they were one of the areas that required some tuning</v>
+
+00:08:56.170 --> 00:09:00.950
+<v Ben Hayes>and, and, and then yeah, a lot of the high rarity cards, exactly how those came together.</v>
+
+00:09:01.620 --> 00:09:32.010
+<v Mark Rosewater>Well, one of the things just so the audience understands, one of the things with contraptions we worked really hard to do was we wanted synergy. Like the whole point of the contraption is you build it, right? We wanted like we wanted you to go, ohh, I wanna put both these cards in the same sprocket so they happen together. And so we, it was very, very modularly built. It was built so cards did interact with one another in a way. So like that was also very challenging from to developmentally right. Like they weren't just effects,</v>
+
+00:09:32.130 --> 00:09:37.660
+<v Mark Rosewater>they were synergistic effects that were designed to work with each other so that you had cool interactions that happen.</v>
+
+00:09:39.320 --> 00:09:40.150
+<v Ben Hayes>Yeah, exactly.</v>
+
+00:09:41.120 --> 00:10:11.190
+<v Mark Rosewater>And synergy, so it's interesting we don't talk a lot about developing synergy is very challenging. Like you can determine whether a card is powerful or not, right In a vacuum you can figure how powerful a car it is. But part of building a Magic set is understanding how the cards work with each other and when do cards get powerful through synergy, not just sort of standalone. And like we have to, we have to make sure we understand the power level as cards interact with each other. And that that is a very</v>
+
+00:10:11.280 --> 00:10:13.070
+<v Mark Rosewater>complex thing because there are a lot of cards.</v>
+
+00:10:14.530 --> 00:10:34.060
+<v Ben Hayes>Yeah. And that was one of the big things. That was one of the big differences between Unstable and previous sunsets, with Unstable really having a focus on being a great limited experience that incorporate all of our limited best practices and all those types of things.</v>
+
+00:10:35.360 --> 00:10:35.860
+<v Mark Rosewater>And one of the.</v>
+
+00:10:35.870 --> 00:10:38.280
+<v Ben Hayes>Things game play is, is synergy right?</v>
+
+00:10:38.350 --> 00:11:05.520
+<v Mark Rosewater>Right. What one of the things real quickly for the audience is both Unglued and Unhinged weren't designed to be played by themselves. They were designed to be mixed in with existing magic. The idea was you would take two boosters of normal magic and mix in one pack of an of an unsat was the idea originally. And then what we finally came to was that's not how people played it. So for Unstable, I'm like, OK, I'm just building a limited environment. They're going to play it by itself, and so</v>
+
+00:11:05.650 --> 00:11:09.950
+<v Mark Rosewater>it was really the first step where we built a limited environment that was unto itself.</v>
+
+00:11:12.650 --> 00:11:36.760
+<v Ben Hayes>Yeah, yeah. And and figuring out how you're gonna do silver border mechanics, but have them be robust enough that they can actually support a limited environment was was really interesting. Contraptions work really well for that host AUGMENT works really well for that, although it does have challenges being developed for limited.</v>
+
+00:11:37.540 --> 00:12:07.700
+<v Mark Rosewater>Yeah, so let's talk about hosted augment because they're they're so we have something in our and we refer to as ads fan, which talks, it stands for Ads fan and it means if I open up a magic pack, what percentage am I going to see if something? And the reason that's so important is host augment is what we call an AB mechanic, which means you need part A, which is the host, and Part B, which is the augment. Now you can play the host by itself. So the A works by itself, but B is meaningless if you don't have a host creature in augmented</v>
+
+00:12:07.770 --> 00:12:22.200
+<v Mark Rosewater>blank card. And so we had to make sure that you had there was enough hosts out in the environment that by the time you got an augment, you already had a host. And so if you want to talk a little bit about that, about as fans and other, how do we make that work?</v>
+
+00:12:23.560 --> 00:12:55.660
+<v Ben Hayes>Yeah. So I mean, there's this sort of level 1, there's the level 1 of figuring it out, which is, you know, how many host cards do we have? What rarities are they at, how many augments do we have, what rarities are those at? And sort of mapping out, you know, how many hosts are going to appear relative to how many augments. But then there's the more nuanced level of, OK, make sure that the host cards are things that you are going to want to play</v>
+
+00:12:55.740 --> 00:13:13.030
+<v Ben Hayes>most of your decks. You don't feel like you're you don't feel like you're hurrying a big cost to play these these cards. So they're they're not only getting picked, but they're also making it into your deck, which then makes it that much easier to include some augment cards. And then there's another level of</v>
+
+00:13:14.210 --> 00:13:44.040
+<v Ben Hayes>cards that don't have host or augment, but in either subtle or explicit ways support the mechanic. So a raised that effect where you can bring back a creature from your graveyard to your hand is in many cases going to count as an extra host preacher if you want it to, or more explicitly like are the tutors for from your library a host and an augmented creature? So there's kind of like many layers to making them the mechanic work. And that</v>
+
+00:13:44.130 --> 00:14:03.280
+<v Ben Hayes>tends to happen with synergistic mechanics where you're like, here's level 1, here's the more nuanced level 2, here's the support cards that are in to make that mechanic work even better. And then, you know, you hope that in the end you've done enough that it, you know, just naturally works for players.</v>
+
+00:14:04.250 --> 00:14:12.900
+<v Mark Rosewater>Yeah. So so I will talk about a certain aspect of onsets that play host augment plays into this quite a bit is what we call variance.</v>
+
+00:14:13.910 --> 00:14:43.550
+<v Mark Rosewater>So the idea of variance is how different does the gameplay from from game to game. If I I have the exact same deck, I'm not changing the cards in my deck at all. How similar or dissimilar is the gameplay from one to the next? And normally in Magic, we were careful on ovaries because there's tournaments we want skilled the matter. But when we do a more casual product like the, the onsets are we, we, we turn up variance because variance is very fun, but it,</v>
+
+00:14:43.640 --> 00:15:13.390
+<v Mark Rosewater>it lowers skill. But when you're just trying to have fun, it's OK. So like contraptions and host augment were both picked because they're high variance mechanics that, hey, if my, if I play a host with a different augment, that's a very different, you know, different experience. Or if I cast contraptions and put, you know, I just, I get two different things to put on the same sprocket that might make it just a very different experience from another game with the exact same deck.</v>
+
+00:15:15.240 --> 00:15:22.910
+<v Ben Hayes>Yeah, exactly right. Like if you think of it this way, normally the main way that you get variance in a game is which cards you draw</v>
+
+00:15:23.560 --> 00:15:49.900
+<v Ben Hayes>and in what order you draw them in. But if you take contraptions, you could draw exactly the same hand of seven birds and let's say some of them assemble contraptions. Well, you play those cards out exactly the same, but you get different contraptions that you draw in or different contraptions in different combinations, and that's going to make the game play out potentially totally differently. So</v>
+
+00:15:50.640 --> 00:15:53.190
+<v Ben Hayes>you it's just adding another layer of</v>
+
+00:15:54.300 --> 00:16:03.990
+<v Ben Hayes>even these cards, even if you drew the same cards, you're still going to have interesting different outcome on, you know, different from what you would have last game with those cards.</v>
+
+00:16:04.480 --> 00:16:24.150
+<v Mark Rosewater>And one of the challenges of development is high variance is trickier to develop because you, you, the developer, don't know what's going to happen. Like when when you can predict what's going to happen, you you have more control of making sure it happens, correct? But when there's this high variance and high combinatorics, meaning lots of things in common different ways, it's just a lot harder to predict things.</v>
+
+00:16:25.920 --> 00:16:30.910
+<v Ben Hayes>Yeah, Yeah, you kind of have to, you have to approach it differently with looking at</v>
+
+00:16:31.770 --> 00:16:34.480
+<v Ben Hayes>like what the the edge cases are,</v>
+
+00:16:35.560 --> 00:16:39.450
+<v Ben Hayes>OK, in any of the different systems of like, OK, what's the,</v>
+
+00:16:40.170 --> 00:16:56.360
+<v Ben Hayes>what's the thing on the far end of the spectrum host augment combination that's, you know, going to be the most powerful or what are gonna be the ones that work the least well together. Same with contraptions. Ohh. OK, if I get contraption exactly contraption A and exactly contraption B,</v>
+
+00:16:57.260 --> 00:17:08.510
+<v Ben Hayes>you know, that's probably the peak of of power for a card that assembles 2 contraptions. And it's like, OK, well, if the peak is here and everything is in between, it's just like a lot more,</v>
+
+00:17:09.910 --> 00:17:12.840
+<v Ben Hayes>a lot more things to figure out, which is a theme with this side.</v>
+
+00:17:12.910 --> 00:17:16.920
+<v Mark Rosewater>So another thing that happened just so talk about like how variants played out a little bit.</v>
+
+00:17:18.300 --> 00:17:48.070
+<v Mark Rosewater>It turns out that it was very hard for us to make the set work in sealed and work in draft because the numbers we needed to work in one were very different than numbers we needed to work in the other. So for example, the set didn't have a pre release, but it had a release event. We just said to people drafted this, this is not meant for seal, don't play sealed drafted. We designed it for draft because we couldn't get the numbers right to do both, which is</v>
+
+00:17:48.810 --> 00:17:51.080
+<v Mark Rosewater>very indicative of of of a high variance set.</v>
+
+00:17:53.470 --> 00:18:08.920
+<v Ben Hayes>Yeah, host thought were right. We're a big part of that where it's like, if you're, if you're able to pick and choose host creatures throughout the course of a draft, you can build a deck with enough host creatures to to satisfy</v>
+
+00:18:10.320 --> 00:18:30.210
+<v Ben Hayes>the augment requirements. But if you're just randomly getting them in sealed, you run into too many situations where like, oh, I got this, I got this amazing rare augment card in green, but all my host cards are in black and red. And it's like, oh, Yep, that's not fun.</v>
+
+00:18:31.840 --> 00:18:33.950
+<v Ben Hayes>But in draft, that's not gonna happen, so.</v>
+
+00:18:35.500 --> 00:18:37.010
+<v Mark Rosewater>So let's talk a little bit about</v>
+
+00:18:38.530 --> 00:18:45.490
+<v Mark Rosewater>what what do you think were the the big challenges for you are developing this at like what were what were the what do you remember spending your time on?</v>
+
+00:18:47.490 --> 00:18:48.720
+<v Ben Hayes>Yeah. So</v>
+
+00:18:50.870 --> 00:19:11.780
+<v Ben Hayes>some things that I spent my time on host and augment definitely sort of smoothing out how those worked and limited making sure that the numbers there were right and there was enough support since we knew that a AB mechanics are are tricky in that way to get those right.</v>
+
+00:19:14.370 --> 00:19:25.920
+<v Ben Hayes>Figuring out, you know, and fine tuning what all the contraptions we're going to do was a big part of it with their them being unlimited repeatable effects.</v>
+
+00:19:27.460 --> 00:19:43.380
+<v Ben Hayes>They inherently that type of things very powerful and limited because you're just generating infinite value over time. So figuring out how to how to tune those and how to tune those contraption making cards to be satisfying.</v>
+
+00:19:44.840 --> 00:19:47.190
+<v Ben Hayes>A lot of the higher rarity cards,</v>
+
+00:19:47.980 --> 00:19:53.750
+<v Ben Hayes>well not a lot in terms of not, maybe not the majority, but many of the higher rarity cards,</v>
+
+00:19:55.300 --> 00:20:05.580
+<v Ben Hayes>figuring out exactly how those worked or what they would do, like Baron Von Count, are going back and forth for awhile on exactly how that card would work.</v>
+
+00:20:06.280 --> 00:20:06.890
+<v Ben Hayes>Uh,</v>
+
+00:20:08.190 --> 00:20:10.240
+<v Ben Hayes>better than one. The</v>
+
+00:20:10.970 --> 00:20:16.900
+<v Ben Hayes>person outside the game becomes your teammate. There were a lot of, while the like</v>
+
+00:20:17.550 --> 00:20:42.340
+<v Ben Hayes>meat and potatoes structure of the set, the limited color pair were in pretty good shape and pretty solid when I took it over. There were some higher rarity concepts, sort of Dungeons and Dragons that were like, we know we we love this concept and we have the shape of a card, but we haven't really hammered it into exactly what we want the final card to be. So so a few of those as well.</v>
+
+00:20:43.670 --> 00:21:10.250
+<v Mark Rosewater>Here's a good example of that. I and I know this was a card you worked a lot on. So Urza Academy headmaster. So basically it's our planeswalker in the set. It's Wolberg. So it's white, blue, black, red, green. And it just basically says he has a loyalty of four and his three abilities are go to this website and click a button and we'll tell you what it does. So talk a little bit about making that that that's a very not normal Magic card.</v>
+
+00:21:11.390 --> 00:21:40.840
+<v Ben Hayes>Yeah, that is not an oral Magic card at all. So right in play testing it was very easy to just sort of hand wave that and say, OK, I plus one, I'll just, you know, roll the die and look at my phone and pick up planeswalker or whatever. Like, you know, just figure out how to kind of get get by with play testing it. But then when, you know, when it actually came time to print the card and somebody was actually making a website that had to do something when you clicked those</v>
+
+00:21:40.930 --> 00:22:11.290
+<v Ben Hayes>buttons, uh, you know, I mean, and figure out, OK, what should be on the list of pluses? What should be on the list of minuses? Do we want it to just be everything that's a plus or minus or an, or, you know, an ultimate? Do we want to curate the list? How much do we want to make the list short enough that if somebody prints it out, they could manually do this? And then working with, you know, something that isn't a part of normal Magic set development and all like working with the web team that's actually making the website,</v>
+
+00:22:11.440 --> 00:22:20.210
+<v Ben Hayes>them showing us sketches of, hey, we're thinking of laying it out like this and having these buttons here. Do you think that, you know, what do you think of that? And just</v>
+
+00:22:21.640 --> 00:22:28.800
+<v Ben Hayes>lots of considerations outside just the gameplay of the card. Could the gameplay of the card extended to</v>
+
+00:22:29.780 --> 00:22:40.200
+<v Ben Hayes>a website with a random number generating abilities? And you know, all those decisions have to get made before the website was built, so.</v>
+
+00:22:40.540 --> 00:22:54.030
+<v Mark Rosewater>And that's an important part of where units are a little bit different from a normal Magic set is there are just component pieces that other people are working on that matter mechanically in a way that's just not true normally.</v>
+
+00:22:56.110 --> 00:23:09.580
+<v Ben Hayes>Yeah, one example of that, like I know that I worked really closely with the editing team over the long period of time that the set was edited. Because anytime they would want to significantly change a text box,</v>
+
+00:23:10.280 --> 00:23:22.410
+<v Ben Hayes>I would sit down with them and and gauge whether it was changing the card in a way that was undermining the the humor of the card or something like that. And then</v>
+
+00:23:23.070 --> 00:23:24.540
+<v Ben Hayes>in my role, I was kind of</v>
+
+00:23:25.300 --> 00:23:41.100
+<v Ben Hayes>working with editing and then pinging Mark and being like, Hey, Mark, editing wants to make this change. Can you come over? Can we all look together? Is this too much of A change or does it keep the the spirit and the joke of the card? So a lot of that where</v>
+
+00:23:42.060 --> 00:23:54.550
+<v Ben Hayes>that's not normal with, you know, maybe, maybe sometimes editing wants to change something in a way that makes the rules very, very slightly different, but nothing to the level and the scale of what it is on unstable.</v>
+
+00:23:54.640 --> 00:24:11.970
+<v Mark Rosewater>Yeah, I use this is actually an unhinged story, but it makes this point really well where I remember at one point there's a card called Shoe Tree in Unhinged and which it's a tree folk. And then part of the mechanics of the cards, you have to put your shoes on it. You have shoe counters on it. And at one point I was arguing with</v>
+
+00:24:12.090 --> 00:24:15.760
+<v Mark Rosewater>creative of the name and they wanted to change the name. And I'm like,</v>
+
+00:24:16.510 --> 00:24:47.460
+<v Mark Rosewater>the car doesn't. The only reason the car holds together, the only reason that a tree folk would shoot counters on it makes any sense is is called shoe tree, which is, you know, an expression. And the second you stop calling it shoe tree, the audience is going to go, what weird, crazy card is this? You know, and that the the thing about onsets is the cards have a holistic Ness. That is, I mean, not that normal Magic cards don't have some of that, but everything's got to work together in a way that is organic. That really right? You change one thing in one part of the card</v>
+
+00:24:47.560 --> 00:24:58.010
+<v Mark Rosewater>and it can throw everything off because a lot of times things all sort of hinge on each other. And that the, the combined, the combined, this of it is what makes the card the card. And so</v>
+
+00:24:59.120 --> 00:25:16.140
+<v Mark Rosewater>the units are a little bit different from an average set in that there's more, you know, you wouldn't think changing flavor texts would matter, but it can or, or changing the sometimes changing the template can matter in ways you couldn't expect. And that's that's something very unique about working on on on sets.</v>
+
+00:25:18.470 --> 00:25:36.960
+<v Ben Hayes>Yeah, yeah. And fun, I mean, like it's, it's I, it's harder and it takes more time and effort, but it's fun to work together on all that stuff and to feel like, right. Everyone has to be In Sync to to get this thing to, you know, sing and come out exactly the way we're planning.</v>
+
+00:25:40.000 --> 00:25:40.720
+<v Mark Rosewater>So</v>
+
+00:25:41.860 --> 00:25:45.470
+<v Mark Rosewater>we talked about contraptions, we talked about host and augment.</v>
+
+00:25:47.380 --> 00:25:53.270
+<v Mark Rosewater>Did you find die rolling or outside assistance that didn't need that thing provide any unique challenges?</v>
+
+00:25:55.580 --> 00:26:08.720
+<v Ben Hayes>Um, outside assistance was pretty straightforward and, and simple, I would say as to develop like the, I mean, the cards,</v>
+
+00:26:09.680 --> 00:26:18.790
+<v Ben Hayes>the cards had a lot of variance that you couldn't really get around. And if you were playing those cards, you were buying into that to some degree which I think made it</v>
+
+00:26:20.000 --> 00:26:26.130
+<v Ben Hayes>made them not need to be that precise. And the, the outside assistance cards had the benefit that</v>
+
+00:26:26.800 --> 00:26:57.060
+<v Ben Hayes>whenever somebody played one in a game, everyone was just super happy. It was like, it was like, ohh, somebody played it outside assistance card. Yeah, it's like the person who played it was happy. The person who had it played against them was happy. It's like, okay, yay, somebody's high fiving me or somebody's answering a question. So those were those were easy for that reason because they were just, I mean, every time in play testing they came up, it was just a very fun happy thing for everyone. Die rolling</v>
+
+00:26:57.650 --> 00:27:02.320
+<v Ben Hayes>some of those cards were a bit challenging. I think I remember like</v>
+
+00:27:03.700 --> 00:27:04.770
+<v Ben Hayes>the red.</v>
+
+00:27:05.430 --> 00:27:08.420
+<v Ben Hayes>I wanna say it was the red host common.</v>
+
+00:27:09.290 --> 00:27:20.340
+<v Mark Rosewater>Right, there's the host cycle. Now there's the host cycle, where ETB enter the battlefield, you roll the die. What was it? It was, it did damage, right? Ohh, feisty stegosaur.</v>
+
+00:27:20.380 --> 00:27:21.360
+<v Ben Hayes>Stegosaur.</v>
+
+00:27:21.410 --> 00:27:28.820
+<v Mark Rosewater>Stegosaurus, so it's 421 when the scriptures the battlefield roll 6 sided die. This creature deals damage equal to the result to target creature and opponent controls.</v>
+
+00:27:29.980 --> 00:27:34.050
+<v Ben Hayes>Yeah, that one was one of the harder guy rolling</v>
+
+00:27:36.560 --> 00:28:02.430
+<v Ben Hayes>when you have a common that's sort of a a key piece of how limited's gonna work since they show up so often. And then you have that card where there's a huge amount of variance where, you know, if if I'm trying to destroy A33 flying creature that I can't block, there's a lot on the line of whether I actually destroy it or whether I roll a one or two in. This card has has effectively essentially no effect.</v>
+
+00:28:04.060 --> 00:28:26.650
+<v Ben Hayes>And so, yeah, I would say there were definitely some debates about whether cards like that were too much variance. But we we, you know, we leaned into it and I think that card is fun to play with. And you, you often have multiple things you can target and are sort of it's on you of how much risk you're buying into to try to kill larger creatures And, and that's OK.</v>
+
+00:28:28.850 --> 00:28:52.580
+<v Mark Rosewater>So one last, we're almost out of time here, but one, one last part of the set that I just curious to get your take on South. We did something weird where we did variants where certain cards, there wasn't one version of them, there was multiple versions of them and some of some of them were multiple rule. Like I think there were 6 cards that the rules were different on them. What was it like working with variants? Because that's nothing Magic normally does.</v>
+
+00:28:54.630 --> 00:29:01.190
+<v Ben Hayes>Yeah, that was, I mean, the card that immediately comes to mind is the everything. I'm a jig.</v>
+
+00:29:02.260 --> 00:29:12.540
+<v Ben Hayes>Figuring out all the different combinations of classic artifact abilities and how to put them together on the card was a really fun puzzle.</v>
+
+00:29:13.440 --> 00:29:29.820
+<v Mark Rosewater>Real quickly I just tell people the everything would cost 5 and it would have 3 abilities, 2 of which had showed up previously on a normal, you know, a non Ungard and one that had previously shown up on an on card. And then we made a whole bunch of them in right. We had to figure out what went with what.</v>
+
+00:29:32.120 --> 00:29:42.810
+<v Ben Hayes>Right. And figuring out right how to how to make them work together. That was just a a super interesting, fun and interesting challenge. The one that's most memorable to me is</v>
+
+00:29:44.260 --> 00:30:01.770
+<v Ben Hayes>the one that has one man of flip a coin. If you win the flip, add 2 mana and then X everything in the jig becomes an XX until end of turn, X creature until end of turn. So theoretically, right, you could just win a bunch of flips and make a 2020 or make 3030.</v>
+
+00:30:03.250 --> 00:30:08.130
+<v Ben Hayes>Yeah. Putting those two abilities on the same card was fun. Figuring out, yeah, how to mix and match them was</v>
+
+00:30:09.450 --> 00:30:13.350
+<v Ben Hayes>from like a huge pool of possible abilities was was really interesting.</v>
+
+00:30:13.970 --> 00:30:20.620
+<v Mark Rosewater>Well, any final thoughts? I could see my desk here so we're I'm almost to work. Any final thoughts on making unstable?</v>
+
+00:30:21.790 --> 00:30:31.960
+<v Ben Hayes>It was just really fun and it was a really great. It's a really great experience, really great learning experience, working so much with all the different teams and working with you. And</v>
+
+00:30:33.820 --> 00:30:37.350
+<v Ben Hayes>yeah, I'm super proud of how it came out. And</v>
+
+00:30:38.390 --> 00:30:42.180
+<v Ben Hayes>I mean, I love playing it myself. So that's that's nice. And</v>
+
+00:30:42.860 --> 00:30:43.150
+<v Ben Hayes>yeah,</v>
+
+00:30:44.260 --> 00:30:45.430
+<v Ben Hayes>this was a fun chat.</v>
+
+00:30:45.620 --> 00:30:56.900
+<v Mark Rosewater>Well thanks, thanks for being here Ben. But I see my desk so we all know that means and this is my end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you, Ben. Thanks for being with us and sharing all this information.</v>
+
+00:30:57.990 --> 00:30:59.980
+<v Ben Hayes>Yeah, you too. Thanks for having me.</v>
+
+00:31:00.410 --> 00:31:04.090
+<v Mark Rosewater>And everybody else, I will see you all next time. Bye bye.</v>
