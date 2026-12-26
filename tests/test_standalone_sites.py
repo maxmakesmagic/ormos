@@ -22,6 +22,13 @@ def test_build_standalone_sites(tmp_path: Path) -> None:
     write_new(source / "sites/first/map.js", module)
     write_new(source / "sites/first/controls.js", "export const zoom = 2;\n")
     write_new(source / "sites/first/story.md", "# Story\n")
+    video = f"https://media.ormos.uk/ab/cd/abcd{'0' * 60}.mp4"
+    write_new(
+        source / "sites/first/movie.md",
+        "# Trailer\n\n"
+        f'<video src="{video}" controls playsinline preload="metadata" aria-label="Trailer" '
+        'poster="https://i.ormos.uk/poster.png" autoplay onplay="discard()"></video>\n',
+    )
     css = "figure { margin: 0 }\n"
     write_new(source / "sites/first.css", css)
 
@@ -59,6 +66,14 @@ def test_build_standalone_sites(tmp_path: Path) -> None:
     assert "map.js" not in first
     story = site_file(output, "/first/story").read_text(encoding="utf-8")
     assert "map.js" not in story
+    assert "media-src" not in story
+    movie = site_file(output, "/first/movie").read_text(encoding="utf-8")
+    assert "media-src 'self' https://media.ormos.uk" in movie
+    assert f'<video src="{video}"' in movie
+    assert "controls" in movie and "playsinline" in movie
+    assert 'preload="metadata"' in movie and 'aria-label="Trailer"' in movie
+    assert 'poster="https://i.ormos.uk/poster.png"' in movie
+    assert "autoplay" not in movie and "onplay" not in movie
     another = site_file(output, "/another").read_text(encoding="utf-8")
     assert "/assets/sites/" not in another
     assert '<h1 data-pagefind-meta="title">Another page</h1>' in another

@@ -3,6 +3,9 @@ title: Odyssey
 released: '2001-10-01'
 category: Expansion
 code: ODY
+related:
+- label: MagicOdyssey.com
+  path: /magic-odyssey
 archive: /en/articles/card-set-archive/undated/odyssey-card-set-archive-products-game-info
 source:
   captured_at: '2007-09-30T07:05:21+00:00'
@@ -54,7 +57,7 @@ The *Odyssey* expansion includes randomly inserted foil-finished premium cards i
 Have questions about the new mechanics? In a rules quandry? Check out the [Odyssey Frequently Asked Questions](https://web.archive.org/web/20070930070521/http://www.wizards.com/magic/expert/odyssey/OdysseyFAQ.txt).
 
 <img class="archive-float-left" src="https://i.ormos.uk/7f/74/7f74fef3c4e2127a03d90c55d117892906fe5d6d994c91576988d19d3cd93e79.jpg" width="50" height="82" alt="Odyssey novel">[Odyssey](/sets/odyssey/story)\
-Read the story summary and download a sample chapter of the novel by Vance Moore.
+Read the story summary and download a [sample chapter](https://web.archive.org/web/20040830212025/http://www.wizards.com/books/magic/samples/WTC21900.pdf) of the novel by Vance Moore.
 
 ## Cardlists
 
@@ -76,12 +79,12 @@ Read the story summary and download a sample chapter of the novel by Vance Moore
 - [![Ancestral Tribute](https://i.ormos.uk/ef/23/ef2328a363f3c3230f2adfa63e160ff432b8ce4307c37d23c6a911ff25b927e5.jpg) Ancestral Tribute](https://i.ormos.uk/f6/cc/f6cc1fc6e3f222f65880d123356eda872e6d7b39e79c3b4db4b79383cee2792c.jpg)
 - [![Mirari](https://i.ormos.uk/6d/73/6d734069eb871828038fd473db22714d88b1bb878fc86a467e20f4438675d2ab.jpg) Mirari](https://i.ormos.uk/71/e4/71e42844ef17c63e70230fd783ec2fc760ac7b7fcc96ac17f5aa65b46874ac17.jpg)
 
-[![go to www.MagicOdyssey.com](https://i.ormos.uk/1b/18/1b18e82ec3e2f71cdb4aeeceec3311bec0c22789f3777493fb8490e12e7ae214.jpg)](https://web.archive.org/web/20070930070521/http://www.wizards.com/magic/expert/odyssey/magicodyssey/welcome.asp)
+[![go to www.MagicOdyssey.com](https://i.ormos.uk/1b/18/1b18e82ec3e2f71cdb4aeeceec3311bec0c22789f3777493fb8490e12e7ae214.jpg)](/magic-odyssey)
 
 **Features**
 
-- Online Movie
-- Wallpaper Downloads
-- Preview Cards
-- Preview Art
-- Novel Sample Chapter
+- [Online Movie](/magic-odyssey/game-trailer)
+- [Wallpaper Downloads](/magic-odyssey/downloads)
+- [Preview Cards](/magic-odyssey/pit-arena)
+- [Preview Art](/magic-odyssey/art-preview)
+- [Novel Sample Chapter](/magic-odyssey/novel)

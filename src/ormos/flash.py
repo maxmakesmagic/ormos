@@ -108,7 +108,7 @@ class FlashItem:
         # A movie extracted from an installer has no direct SWF URL.
         extracted = "archive_urls" in row
         urls = row.get("archive_urls" if extracted else "original_urls")
-        extensions = (".zip", ".sit") if extracted else (".swf",)
+        extensions = (".zip", ".sit", ".exe") if extracted else (".swf",)
         title = row.get("title")
         image = row.get("image_sha256", "")
         if (

@@ -605,6 +605,14 @@
       ]
     },
     {
+      "sha256": "a80015f87c84b52979528d65d4a76ac4e5ec07ff93bbf1d37ba4e8f6bad67a02",
+      "title": "Odyssey screensaver",
+      "filename": "odyssey-screensaver.swf",
+      "archive_urls": [
+        "http://www.wizards.com/magic/expert/odyssey/magicodyssey/ODYSSEY2.EXE"
+      ]
+    },
+    {
       "sha256": "d9af4fa89cc156caaa95b3f8c697d140c6f191e06463dfcde5b2c71daeabc6fe",
       "title": "Planeshift Battlemage Contest",
       "filename": "planeshift_contest.swf",

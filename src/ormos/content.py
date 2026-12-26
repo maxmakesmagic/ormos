@@ -105,6 +105,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "tr",
         "u",
         "ul",
+        "video",
     },
     clean_content_tags={"script", "style", "iframe", "object", "svg", "template"},
     attributes={
@@ -119,6 +120,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "section": {"data-deck"},
         "td": {"colspan", "rowspan"},
         "th": {"colspan", "rowspan", "scope"},
+        "video": {"aria-label", "controls", "playsinline", "poster", "src", "width"},
     },
     tag_attribute_values={
         "a": {"class": {"archive-deck-card-name"}},
@@ -146,6 +148,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "span": {"class": {"archive-deck-quantity"}},
         "td": {"align": {"left", "center", "right"}},
         "th": {"align": {"left", "center", "right"}},
+        "video": {"preload": {"none", "metadata"}},
     },
     url_schemes={"https", "http", "mailto"},
     link_rel=None,
@@ -241,6 +244,7 @@ def render_content_page(
         if 'data-deck="' in body
         else "",
         flash_after_body=Markup(extra),
+        video_player="<video " in body,
         flash_player=bool(embeds),
         flash_puzzle=any(item.image_digest for item in embeds),
         table_sort=sortable and "<table" in body,

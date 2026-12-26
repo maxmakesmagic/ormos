@@ -5945,6 +5945,18 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/7f/db/7fdb9ff39b4f77de528934ac0e0ba1b8f45710d35e76ad92130f682d9da4bf5b.mp4",
+      "title": "ODYSSEYlg",
+      "segment": "Odyssey Game Trailer · Hi Bandwidth",
+      "article_ids": [],
+      "filenames": [
+        "ODYSSEYlg.mov",
+        "ODYSSEYlg.mp4"
+      ],
+      "duration_seconds": 122,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/80/3b/803bcbe081a5822681c26a6691befd699736ba760cbf783636f6c4a522728721.mp4",
       "title": "day 1 wrap",
       "event": "Pro Tour Prague (2006)",
@@ -9667,6 +9679,18 @@
       ],
       "duration_seconds": 20,
       "alternate": false
+    },
+    {
+      "url": "https://media.ormos.uk/d1/7e/d17ed4fea9fe4e5c03cd3a9237e9e552a7a7ffc6e7916cd52af9f5b753e74c77.mp4",
+      "title": "ODYSSEYsm",
+      "segment": "Odyssey Game Trailer · Lo Bandwidth",
+      "article_ids": [],
+      "filenames": [
+        "ODYSSEYsm.mov",
+        "ODYSSEYsm.mp4"
+      ],
+      "duration_seconds": 122,
+      "alternate": true
     },
     {
       "url": "https://media.ormos.uk/d1/b6/d1b6f9cc0869c11fdc1de2db1b558f55e90f2ed299945e44950c6cb130639eea.mp4",
