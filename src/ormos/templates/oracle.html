@@ -1,0 +1,34 @@
+{% extends "page.html" %}
+{% set logo = "https://i.ormos.uk/f1/b7/f1b7d5b7f7dc4c1b2f077c16c3094f7754b030ba4236238a9ef194daf9c9506c.gif" %}
+{% set part = path.removeprefix(root_path).strip('/').split('/')[0] %}
+{% block metadata %}
+<link rel="stylesheet" href="/assets/minisite.css">
+<link rel="stylesheet" href="/assets/oracle.css">
+<meta data-pagefind-meta="title[content]" property="og:title" content="{{ title }}">
+<meta property="og:image" content="{{ logo }}">
+{% endblock %}
+{% block content %}
+<article class="oracle" data-part="{{ part }}" data-pagefind-body>
+<nav aria-label="Visions: The Oracle" data-pagefind-ignore>
+  <a href="{{ product.path }}/minisite">← Visions</a>
+  {% for slug, label in [
+    ('', 'The Oracle'), ('a-city-besieged', 'The siege'), ('consultation', 'Advisors'),
+    ('endings', 'Endings'), ('rules-and-prizes', 'Rules and prizes'), ('credits', 'Credits')
+  ] %}
+  <a href="{{ root_path }}{% if slug %}/{{ slug }}{% endif %}"{% if part == slug %} aria-current="page"{% endif %}>{{ label }}</a>
+  {% endfor %}
+</nav>
+<div class="account">
+{% if not part %}
+<h1><img src="{{ logo }}" width="307" height="125" alt="Visions: The Oracle"></h1>
+{% else %}
+<h1>{{ current.label }}</h1>
+{% endif %}
+{{ body }}
+</div>
+<footer class="record-meta" data-pagefind-ignore>
+  <a href="{{ product.path }}">Visions set page</a>
+  <a href="{{ current.source.get('wayback_url', current.source.url) }}">Wizards capture{% if current.source.get('captured_at') %} · {{ current.source.captured_at[:10] }}{% endif %}</a>
+</footer>
+</article>
+{% endblock %}
