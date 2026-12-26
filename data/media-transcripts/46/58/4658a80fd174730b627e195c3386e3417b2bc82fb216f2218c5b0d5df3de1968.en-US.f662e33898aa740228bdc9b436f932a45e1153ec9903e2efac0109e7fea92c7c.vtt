@@ -1,0 +1,1732 @@
+WEBVTT
+
+00:00:01.360 --> 00:00:03.360
+<v Speaker 1>Welcome to the Magic Story Podcast.</v>
+
+00:00:03.360 --> 00:00:06.560
+<v Speaker 1>I'm Ethan Fleischer, one of the game designers with Magic R&amp;D.</v>
+
+00:00:06.560 --> 00:00:10.080
+<v Speaker 2>And I'm Kelly Digges, one of the worldbuilding leads for Dominaria the set.</v>
+
+00:00:10.080 --> 00:00:14.320
+<v Speaker 1>This is part four of our five-part series on Dominaria.</v>
+
+00:00:14.320 --> 00:00:17.680
+<v Speaker 1>Today we're going to cover the Church of Serra.</v>
+
+00:00:17.680 --> 00:00:18.960
+<v Speaker 2>Yeah, the Church of Serra.</v>
+
+00:00:18.960 --> 00:00:24.480
+<v Speaker 2>So this was one of the topics that I dug into during worldbuilding and was able to find</v>
+
+00:00:24.480 --> 00:00:26.000
+<v Speaker 2>some really neat stuff.</v>
+
+00:00:26.000 --> 00:00:29.600
+<v Speaker 2>The history of the Church of Serra is complicated because the history of Dominaria is</v>
+
+00:00:29.600 --> 00:00:35.360
+<v Speaker 2>complicated because it's played out in so many different places over so much time.</v>
+
+00:00:35.360 --> 00:00:40.480
+<v Speaker 2>It feels, you know, a little more like a real religion than some fantasy religions do</v>
+
+00:00:40.480 --> 00:00:43.830
+<v Speaker 2>because it has these kind of schisms and</v>
+
+00:00:44.240 --> 00:00:46.470
+<v Speaker 2>different ideologies within it.</v>
+
+00:00:47.140 --> 00:00:52.660
+<v Speaker 2>So there are at least four separate strands that united to form the modern Serran</v>
+
+00:00:52.660 --> 00:00:56.810
+<v Speaker 2>faith. All of them trace back ultimately to the Planeswalker Serra.</v>
+
+00:00:57.380 --> 00:00:58.660
+<v Speaker 2>There's been some confusion.</v>
+
+00:00:58.660 --> 00:01:03.930
+<v Speaker 2>Some scholars on Dominaria, as well as some fans who are scholars of Dominaria,</v>
+
+00:01:04.100 --> 00:01:07.540
+<v Speaker 2>have come to the conclusion that there was an ancient goddess named Serra and then a</v>
+
+00:01:07.540 --> 00:01:10.420
+<v Speaker 2>Planeswalker Serra who was a human who was named after her.</v>
+
+00:01:10.420 --> 00:01:12.180
+<v Speaker 2>As far as we know, this is false.</v>
+
+00:01:12.180 --> 00:01:13.860
+<v Speaker 2>The Planeswalker and Goddess are the same.</v>
+
+00:01:13.860 --> 00:01:16.900
+<v Speaker 2>All references to the goddess Serra are talking about the Planeswalker Serra.</v>
+
+00:01:16.900 --> 00:01:19.700
+<v Speaker 2>Planeswalkers got mistaken for gods a lot back then.</v>
+
+00:01:19.700 --> 00:01:24.100
+<v Speaker 1>Freyalise is worshipped as a goddess by the Llanowar elves, for instance.</v>
+
+00:01:24.100 --> 00:01:26.890
+<v Speaker 2>That's right. A practice which she did not discourage.</v>
+
+00:01:26.920 --> 00:01:28.920
+<v Speaker 2>So the first and oldest strand,</v>
+
+00:01:28.920 --> 00:01:32.120
+<v Speaker 2>the one that is sometimes attributed to this separate goddess figure,</v>
+
+00:01:32.120 --> 00:01:33.320
+<v Speaker 2>it's mostly lost to history.</v>
+
+00:01:33.320 --> 00:01:34.600
+<v Speaker 2>We don't know much about it.</v>
+
+00:01:34.600 --> 00:01:40.120
+<v Speaker 2>It was probably on the continent of Terisiare during the Ice Age or</v>
+
+00:01:40.120 --> 00:01:41.320
+<v Speaker 2>maybe earlier.</v>
+
+00:01:41.320 --> 00:01:43.960
+<v Speaker 1>Do we know how old Serra is?</v>
+
+00:01:43.960 --> 00:01:47.470
+<v Speaker 2>We don't. We don't know how old she is, where she's from.</v>
+
+00:01:47.720 --> 00:01:49.240
+<v Speaker 2>We know very little about her.</v>
+
+00:01:49.240 --> 00:01:53.710
+<v Speaker 2>I hope one day to dig into that more because I think she's a really interesting character</v>
+
+00:01:54.040 --> 00:01:57.390
+<v Speaker 2>whose stories have added up in kind of an odd way.</v>
+
+00:01:57.400 --> 00:01:59.630
+<v Speaker 2>And I'd love to dive into it more.</v>
+
+00:01:59.800 --> 00:02:01.560
+<v Speaker 2>But for now, we know very little about her.</v>
+
+00:02:01.560 --> 00:02:05.560
+<v Speaker 2>We don't know when she might have been on Dominaria or where.</v>
+
+00:02:05.560 --> 00:02:09.880
+<v Speaker 2>Like I said, because we know Serra worship was common in Terisiare,</v>
+
+00:02:09.880 --> 00:02:11.790
+<v Speaker 2>it seems likely that it was there.</v>
+
+00:02:12.040 --> 00:02:15.750
+<v Speaker 2>It was certainly by the end of the Ice Age, may have been earlier,</v>
+
+00:02:15.750 --> 00:02:17.110
+<v Speaker 2>might have been before the Ice Age began.</v>
+
+00:02:17.110 --> 00:02:21.740
+<v Speaker 2>We don't know. Certainly, it's not mentioned in the Dark period at all.</v>
+
+00:02:23.350 --> 00:02:29.740
+<v Speaker 2>And we know that it was also a factor in Aerona, across the sea, shortly after the Ice Age.</v>
+
+00:02:30.150 --> 00:02:35.590
+<v Speaker 2>Serra presumably came to Dominaria, created some number of Serra Angels,</v>
+
+00:02:35.590 --> 00:02:40.070
+<v Speaker 2>or summoned them, whatever she was doing with angels at that time, who helped people.</v>
+
+00:02:40.070 --> 00:02:45.340
+<v Speaker 2>A faith, eventually a church grew up around her and or them.</v>
+
+00:02:45.430 --> 00:02:47.830
+<v Speaker 2>It's not clear how directly involved she may have been.</v>
+
+00:02:47.830 --> 00:02:50.620
+<v Speaker 2>She might have just magicked up some angels and left.</v>
+
+00:02:51.270 --> 00:02:52.310
+<v Speaker 2>That's entirely possible.</v>
+
+00:02:52.310 --> 00:02:56.620
+<v Speaker 2>We don't know. But that's strand one, this ancient Church of Serra on Terisiare.</v>
+
+00:02:56.630 --> 00:03:00.530
+<v Speaker 2>Its most prominent temple was at Epityr, which we talked about a couple weeks ago.</v>
+
+00:03:00.530 --> 00:03:05.170
+<v Speaker 1>Right, there's an entire mountain carved in her likeness, in Serra's likeness,</v>
+
+00:03:05.170 --> 00:03:10.680
+<v Speaker 1>and there is, I believe, the largest Serran church in the entire plane</v>
+
+00:03:10.690 --> 00:03:11.890
+<v Speaker 1>is at the base of it.</v>
+
+00:03:11.890 --> 00:03:15.010
+<v Speaker 2>Yeah, certainly, yeah, certainly it's the physically largest Serran temple,</v>
+
+00:03:15.010 --> 00:03:17.880
+<v Speaker 2>and I think it is also the most populous.</v>
+
+00:03:18.210 --> 00:03:20.370
+<v Speaker 2>That is something, the Temple at Epityr,</v>
+
+00:03:20.370 --> 00:03:24.130
+<v Speaker 2>this statue of Serra is something that was established in lore ages ago,</v>
+
+00:03:24.130 --> 00:03:29.250
+<v Speaker 2>I mean 20 more than 20 years ago, and that we never had seen.</v>
+
+00:03:29.250 --> 00:03:33.170
+<v Speaker 2>And now finally it is on a card, Clifftop Retreat by Christine Choi.</v>
+
+00:03:33.170 --> 00:03:36.040
+<v Speaker 2>That is, yes, the Temple at Epityr,</v>
+
+00:03:36.290 --> 00:03:39.880
+<v Speaker 2>and it was really exciting to get to actually show it.</v>
+
+00:03:39.890 --> 00:03:42.530
+<v Speaker 2>You'll notice that it now has some modern Serran flourishes,</v>
+
+00:03:42.530 --> 00:03:44.130
+<v Speaker 2>some of the stained glass and stuff.</v>
+
+00:03:44.130 --> 00:03:46.680
+<v Speaker 2>We'll get to how that synthesis all happened.</v>
+
+00:03:46.730 --> 00:03:52.010
+<v Speaker 2>So you want to recap the situation with Epityr and the Sheoltun Empire real quick?</v>
+
+00:03:52.010 --> 00:03:57.610
+<v Speaker 1>Oh sure. The Sheoltun Empire was this intercontinental empire that was based in</v>
+
+00:03:57.610 --> 00:04:04.000
+<v Speaker 1>Benfosa, which is a city that's located where Benalia City is currently located.</v>
+
+00:04:04.730 --> 00:04:07.120
+<v Speaker 1>They had annexed</v>
+
+00:04:07.450 --> 00:04:08.720
+<v Speaker 1>New Argive</v>
+
+00:04:09.050 --> 00:04:12.970
+<v Speaker 1>and this Sumifan song mage, Thabit of Almaaz,</v>
+
+00:04:12.970 --> 00:04:18.570
+<v Speaker 1>arrived and stirred up rebellion and summoned Serra Angels</v>
+
+00:04:18.570 --> 00:04:22.240
+<v Speaker 1>to battle the Sheoltun occupation forces.</v>
+
+00:04:22.570 --> 00:04:27.840
+<v Speaker 1>The Sheoltun withdrew eventually and their empire collapsed</v>
+
+00:04:28.130 --> 00:04:30.050
+<v Speaker 1>relatively quickly after that.</v>
+
+00:04:30.050 --> 00:04:30.840
+<v Speaker 1>And so</v>
+
+00:04:31.170 --> 00:04:35.810
+<v Speaker 1>the people of Epityr and New Argive were very grateful, you know,</v>
+
+00:04:35.810 --> 00:04:39.810
+<v Speaker 1>not only to the song mage, but also to Serra herself.</v>
+
+00:04:39.810 --> 00:04:43.570
+<v Speaker 1>And Serra worship became very popular in that country at that point.</v>
+
+00:04:43.570 --> 00:04:45.650
+<v Speaker 2>Right. And they built this, yeah, this giant temple.</v>
+
+00:04:45.650 --> 00:04:49.810
+<v Speaker 2>Now, the Sheoltun Empire could have done something useful after all this.</v>
+
+00:04:49.810 --> 00:04:52.690
+<v Speaker 2>Instead, they outlawed Serra worship within their borders.</v>
+
+00:04:52.690 --> 00:04:55.250
+<v Speaker 2>They thought, well, you know, if Serra messed us up,</v>
+
+00:04:55.250 --> 00:04:59.320
+<v Speaker 2>they embraced the superficially similar Church of Angelfire.</v>
+
+00:04:59.730 --> 00:05:00.280
+<v Speaker 2>And</v>
+
+00:05:00.610 --> 00:05:06.850
+<v Speaker 2>Serra worship remained illegal after the Sheoltun Empire fell and re-emerged as Benalia.</v>
+
+00:05:06.850 --> 00:05:12.200
+<v Speaker 2>Enforcement of that illegality varied in various times and places,</v>
+
+00:05:13.170 --> 00:05:16.050
+<v Speaker 2>but it was outlawed by the Benalish.</v>
+
+00:05:16.050 --> 00:05:17.960
+<v Speaker 2>Then we have this second strand.</v>
+
+00:05:17.970 --> 00:05:22.210
+<v Speaker 2>After Serra left Dominaria, she built a place called Serra's Realm.</v>
+
+00:05:22.210 --> 00:05:26.610
+<v Speaker 2>Artificial plane of sky, clouds, angels, very nice things.</v>
+
+00:05:26.610 --> 00:05:31.960
+<v Speaker 2>We saw that in the Urza's Saga set when Urza went there and, of course, ruined it.</v>
+
+00:05:32.130 --> 00:05:32.680
+<v Speaker 2>Because</v>
+
+00:05:33.010 --> 00:05:34.760
+<v Speaker 2>that was kind of his thing.</v>
+
+00:05:34.770 --> 00:05:38.610
+<v Speaker 2>There were angels and humans living there, and this is where Serra herself really codified</v>
+
+00:05:38.610 --> 00:05:40.850
+<v Speaker 2>a religion, where she sat down and said, Hey,</v>
+
+00:05:40.850 --> 00:05:44.610
+<v Speaker 2>we're going to have a church and we're going to sing songs and we're going to talk about</v>
+
+00:05:44.610 --> 00:05:47.730
+<v Speaker 2>our values and what we believe in.</v>
+
+00:05:47.730 --> 00:05:52.130
+<v Speaker 2>This is where you get the emergence of the four virtues of the Church of Serra,</v>
+
+00:05:52.130 --> 00:05:55.330
+<v Speaker 2>which are art, discourse, freedom, and peace.</v>
+
+00:05:55.330 --> 00:05:58.040
+<v Speaker 2>This is buried in one of the old novels.</v>
+
+00:05:58.730 --> 00:06:04.410
+<v Speaker 2>That those are represented by the quartered circle that is one of the symbols of</v>
+
+00:06:04.410 --> 00:06:05.450
+<v Speaker 2>the Serran faith.</v>
+
+00:06:05.450 --> 00:06:11.200
+<v Speaker 1>Right, we've seen this on a bunch of Magic cards from Urza's Saga all the way up through</v>
+
+00:06:11.290 --> 00:06:14.010
+<v Speaker 1>Masters 25 and into the Dominaria set.</v>
+
+00:06:14.010 --> 00:06:16.890
+<v Speaker 2>That's right, which some eagle-eyed folks noticed.</v>
+
+00:06:16.890 --> 00:06:21.850
+<v Speaker 2>Those do, at least I believe the quartered circle represents the four virtues because that</v>
+
+00:06:21.850 --> 00:06:24.000
+<v Speaker 2>is a thing that Serra had four of.</v>
+
+00:06:24.330 --> 00:06:29.530
+<v Speaker 2>You also have the Song of All, this tremendously long thousand-plus canto choral piece that</v>
+
+00:06:29.530 --> 00:06:32.970
+<v Speaker 2>chronicles the creation of Serra's Realm, lays out a bunch of theological and moral</v>
+
+00:06:32.970 --> 00:06:38.410
+<v Speaker 2>principles. It's got some prophecies in it, some actual history, some kind of parables.</v>
+
+00:06:38.410 --> 00:06:42.330
+<v Speaker 1>We've seen a lot of quotations from the Song of All in flavor text over the years.</v>
+
+00:06:42.330 --> 00:06:45.450
+<v Speaker 2>Including some new ones in Masters 25 and in Dominaria.</v>
+
+00:06:45.450 --> 00:06:46.640
+<v Speaker 2>Not an accident.</v>
+
+00:06:47.030 --> 00:06:49.830
+<v Speaker 2>Among these theological and moral principles,</v>
+
+00:06:49.830 --> 00:06:54.310
+<v Speaker 2>there's a particular canto of the Song of All that lays out the idea that life's balance is</v>
+
+00:06:54.310 --> 00:06:59.740
+<v Speaker 2>as a star, you know, five things, which is a more common number for us to have.</v>
+
+00:07:00.230 --> 00:07:05.030
+<v Speaker 2>The Voice cycle from Urza block of Law, Grace, Reason, Duty,</v>
+
+00:07:05.030 --> 00:07:10.870
+<v Speaker 2>and Truth corresponding to protection from red, black, blue,</v>
+
+00:07:10.870 --> 00:07:12.390
+<v Speaker 2>green, and white.</v>
+
+00:07:12.390 --> 00:07:14.620
+<v Speaker 2>More on that in a bit.</v>
+
+00:07:14.710 --> 00:07:19.110
+<v Speaker 2>Serra's Realm was destroyed in 3360 AR,</v>
+
+00:07:19.110 --> 00:07:22.070
+<v Speaker 2>3360 by the Argivian Reckoning Calendar.</v>
+
+00:07:22.070 --> 00:07:25.750
+<v Speaker 2>So that's sometime after the fall of the Sheoltun Empire, the establishment of Benalia.</v>
+
+00:07:25.750 --> 00:07:30.340
+<v Speaker 2>It was Urza's fault, but Urza also rescued people from it,</v>
+
+00:07:30.340 --> 00:07:34.740
+<v Speaker 2>used the Weatherlight along with Jhoira and his ability to bring people with him when he</v>
+
+00:07:34.740 --> 00:07:39.780
+<v Speaker 2>planeswalked to resettle angels and humans who survived Serra's Realm to Dominaria.</v>
+
+00:07:39.780 --> 00:07:42.410
+<v Speaker 2>We don't know how many, hundreds, maybe a thousand.</v>
+
+00:07:43.700 --> 00:07:45.060
+<v Speaker 2>They settled all over the place.</v>
+
+00:07:45.060 --> 00:07:47.220
+<v Speaker 2>There were some who settled in Equatorial Zhalfir,</v>
+
+00:07:47.220 --> 00:07:49.850
+<v Speaker 2>which at the time was being overseen by Teferi.</v>
+
+00:07:49.860 --> 00:07:54.100
+<v Speaker 2>There were some who ended up as refugees fleeing Benalish religious persecution.</v>
+
+00:07:54.100 --> 00:07:55.620
+<v Speaker 2>It's kind of a bummer.</v>
+
+00:07:55.620 --> 00:08:00.740
+<v Speaker 2>Some of them, in the novel Bloodlines, end up in Benalia itself, kind of undercover.</v>
+
+00:08:00.740 --> 00:08:02.020
+<v Speaker 2>They're very bad at being undercover.</v>
+
+00:08:02.020 --> 00:08:02.980
+<v Speaker 2>When someone says, who are you?</v>
+
+00:08:02.980 --> 00:08:05.140
+<v Speaker 2>They say, oh, we're worshipers of Serra.</v>
+
+00:08:05.140 --> 00:08:05.380
+<v Speaker 2>Right.</v>
+
+00:08:05.380 --> 00:08:06.420
+<v Speaker 1>What are they going to do? Lie?</v>
+
+00:08:06.420 --> 00:08:07.050
+<v Speaker 1>Right.</v>
+
+00:08:07.140 --> 00:08:07.380
+<v Speaker 2>Right.</v>
+
+00:08:07.380 --> 00:08:08.410
+<v Speaker 1>There's no</v>
+
+00:08:08.740 --> 00:08:09.930
+<v Speaker 1>way. One of</v>
+
+00:08:10.400 --> 00:08:13.040
+<v Speaker 1>their five things, their Voices, is the Voice of Truth.</v>
+
+00:08:13.040 --> 00:08:14.550
+<v Speaker 2>The Voice of Truth. Yeah, no.</v>
+
+00:08:15.600 --> 00:08:19.200
+<v Speaker 2>So, you know, but they were able to remain undercover.</v>
+
+00:08:19.200 --> 00:08:21.670
+<v Speaker 2>They weren't exposed, or at least they weren't rooted out.</v>
+
+00:08:21.760 --> 00:08:26.390
+<v Speaker 2>And with Urza's help, they actually ended up becoming the allies of the Capashen family,</v>
+
+00:08:26.480 --> 00:08:30.400
+<v Speaker 2>one of Benalia's ruling families who would later go on to produce Gerrard,</v>
+
+00:08:30.400 --> 00:08:32.560
+<v Speaker 2>one of the great heroes of Dominaria.</v>
+
+00:08:32.560 --> 00:08:34.720
+<v Speaker 2>Serra herself did not come with them.</v>
+
+00:08:34.720 --> 00:08:36.640
+<v Speaker 2>She fled to Ulgrotha.</v>
+
+00:08:36.640 --> 00:08:38.470
+<v Speaker 1>That's where the Homelands set</v>
+
+00:08:39.040 --> 00:08:39.760
+<v Speaker 1>took place.</v>
+
+00:08:39.760 --> 00:08:40.710
+<v Speaker 2>That's right.</v>
+
+00:08:41.120 --> 00:08:44.320
+<v Speaker 2>Her decision not to come with them is an interesting one that I would love to dig in more.</v>
+
+00:08:44.320 --> 00:08:45.840
+<v Speaker 2>It's not what we're doing today, though.</v>
+
+00:08:45.840 --> 00:08:47.590
+<v Speaker 2>So these Serrans,</v>
+
+00:08:47.920 --> 00:08:49.280
+<v Speaker 2>Serra's not with them.</v>
+
+00:08:49.280 --> 00:08:52.640
+<v Speaker 2>They may not know if she's alive or not, but they're coming to Dominaria with direct</v>
+
+00:08:52.640 --> 00:08:53.680
+<v Speaker 2>personal knowledge of Serra.</v>
+
+00:08:53.680 --> 00:08:55.200
+<v Speaker 2>They walked with her. They sang with her.</v>
+
+00:08:55.200 --> 00:08:56.390
+<v Speaker 2>They knew her.</v>
+
+00:08:57.530 --> 00:09:00.090
+<v Speaker 2>That, I have to imagine, was a little bit chaotic.</v>
+
+00:09:00.090 --> 00:09:04.490
+<v Speaker 2>That you have people on Dominaria who've been worshiping this vague memory of Serra</v>
+
+00:09:04.490 --> 00:09:08.970
+<v Speaker 2>codified as a church, you know, in a place that has this enmity,</v>
+
+00:09:08.970 --> 00:09:13.530
+<v Speaker 2>this ancient enmity with Benalia, or at least with its predecessor,</v>
+
+00:09:13.530 --> 00:09:17.930
+<v Speaker 2>versus people who are now settling in Benalia who knew her, who are saying, Oh, yeah, no,</v>
+
+00:09:17.930 --> 00:09:19.130
+<v Speaker 2>yeah, we know her, she's cool.</v>
+
+00:09:19.130 --> 00:09:20.490
+<v Speaker 2>Do you want to hear what she actually said?</v>
+
+00:09:20.490 --> 00:09:21.530
+<v Speaker 2>Like, we got it.</v>
+
+00:09:21.530 --> 00:09:22.810
+<v Speaker 2>We can sing it.</v>
+
+00:09:22.810 --> 00:09:23.850
+<v Speaker 2>We talked to her last week.</v>
+
+00:09:23.850 --> 00:09:27.840
+<v Speaker 2>Yeah, it's a thousand cantos, so sit down, but you know, yeah, we'll sing it to you.</v>
+
+00:09:28.250 --> 00:09:32.400
+<v Speaker 2>Now, they have literal angels backing them up, going, Yep, that's now that's what she said.</v>
+
+00:09:32.540 --> 00:09:33.500
+<v Speaker 2>Yep, that's how it was.</v>
+
+00:09:33.500 --> 00:09:36.380
+<v Speaker 2>So that went a little more smoothly than it might have in our world,</v>
+
+00:09:36.380 --> 00:09:41.820
+<v Speaker 2>and it resulted in a synthesis, in a syncretism, rather than in a real schism.</v>
+
+00:09:41.820 --> 00:09:45.900
+<v Speaker 2>So this synthesis begins to emerge, and the Song of All in particular is embraced by all</v>
+
+00:09:45.900 --> 00:09:49.810
+<v Speaker 2>Dominarian Serra worshipers in many different, many different branches,</v>
+
+00:09:49.820 --> 00:09:52.540
+<v Speaker 2>including over in the original temple at Epityr.</v>
+
+00:09:52.540 --> 00:09:54.060
+<v Speaker 2>All right, so that's two.</v>
+
+00:09:54.060 --> 00:09:55.420
+<v Speaker 2>There's a third strand.</v>
+
+00:09:55.420 --> 00:09:57.260
+<v Speaker 1>Right, you said she went to Ulgrotha.</v>
+
+00:09:57.260 --> 00:09:58.700
+<v Speaker 2>She went to Ulgrotha.</v>
+
+00:09:58.700 --> 00:10:00.610
+<v Speaker 2>That did not go so well.</v>
+
+00:10:01.020 --> 00:10:03.580
+<v Speaker 2>Her husband, right, they were actually married.</v>
+
+00:10:03.580 --> 00:10:08.140
+<v Speaker 2>Boyfriend, her dude, her fella, her friend, Feroz, died.</v>
+
+00:10:08.140 --> 00:10:13.580
+<v Speaker 2>And she fled once again, this time back to Dominaria in a place called Sursi.</v>
+
+00:10:13.580 --> 00:10:16.060
+<v Speaker 1>Right, that's where the Cathedral of Serra is.</v>
+
+00:10:16.060 --> 00:10:17.870
+<v Speaker 2>That's right. It wasn't at the time.</v>
+
+00:10:17.870 --> 00:10:21.780
+<v Speaker 2>At the time, Sursi was famous only for its pegasuses.</v>
+
+00:10:22.190 --> 00:10:26.820
+<v Speaker 2>Mesa Pegasus refers to the village of Sursi in its flavor text.</v>
+
+00:10:26.910 --> 00:10:29.870
+<v Speaker 2>So this would have been around 3800 AR.</v>
+
+00:10:29.870 --> 00:10:30.990
+<v Speaker 2>We don't know for sure.</v>
+
+00:10:30.990 --> 00:10:35.230
+<v Speaker 2>There's these cryptic comments by Nicol Bolas in the Time Spiral novel that allow us to</v>
+
+00:10:35.230 --> 00:10:36.660
+<v Speaker 2>kind of place it.</v>
+
+00:10:36.750 --> 00:10:39.790
+<v Speaker 2>Around 3800 AR is when I believe that happened.</v>
+
+00:10:39.790 --> 00:10:43.950
+<v Speaker 2>And she finds herself, this is in the comic, she finds herself among a bunch of refugees.</v>
+
+00:10:43.950 --> 00:10:48.260
+<v Speaker 2>And digging into the timeline a little, it's plausible that those could actually have been</v>
+
+00:10:48.350 --> 00:10:52.350
+<v Speaker 2>Serra worshipers fleeing Benalia because of religious persecution.</v>
+
+00:10:52.350 --> 00:10:53.230
+<v Speaker 2>The timing works out.</v>
+
+00:10:53.230 --> 00:10:54.670
+<v Speaker 2>It could have been her own people.</v>
+
+00:10:54.670 --> 00:11:00.190
+<v Speaker 2>They could have had her name on their lips begging for protection from this time of</v>
+
+00:11:00.190 --> 00:11:01.300
+<v Speaker 2>trial.</v>
+
+00:11:02.830 --> 00:11:04.350
+<v Speaker 2>I find that idea very interesting.</v>
+
+00:11:04.350 --> 00:11:08.270
+<v Speaker 2>Again, no confirmation on that, but she certainly was among these refugees who are fleeing</v>
+
+00:11:08.270 --> 00:11:11.300
+<v Speaker 2>from some unknown disaster or crisis.</v>
+
+00:11:11.870 --> 00:11:14.910
+<v Speaker 2>She's attacked by some guy who calls her [unclear].</v>
+
+00:11:14.910 --> 00:11:17.310
+<v Speaker 2>Bad move. She's a Planeswalker, man.</v>
+
+00:11:17.310 --> 00:11:19.710
+<v Speaker 2>But she's seeing all this misery around her,</v>
+
+00:11:19.710 --> 00:11:22.910
+<v Speaker 2>and she doesn't want to use her power to heal herself.</v>
+
+00:11:22.910 --> 00:11:26.430
+<v Speaker 2>I think when you read the comic, it's easy to interpret it as grief.</v>
+
+00:11:26.430 --> 00:11:27.470
+<v Speaker 2>I see it differently.</v>
+
+00:11:27.470 --> 00:11:29.700
+<v Speaker 2>I think she wants to help these people.</v>
+
+00:11:30.190 --> 00:11:31.060
+<v Speaker 2>And so</v>
+
+00:11:31.390 --> 00:11:33.140
+<v Speaker 2>instead, she</v>
+
+00:11:33.550 --> 00:11:38.820
+<v Speaker 2>expels her Planeswalker powers into the land, into the land of Sursi, and</v>
+
+00:11:39.230 --> 00:11:42.590
+<v Speaker 2>just blasts it with white mana and kind of sanctifies it.</v>
+
+00:11:42.590 --> 00:11:46.270
+<v Speaker 1>Right, we've seen this kind of move in the past with pre-Mending Planeswalkers.</v>
+
+00:11:46.270 --> 00:11:51.810
+<v Speaker 1>Sometimes they give up their immortal powers to infuse the land</v>
+
+00:11:51.810 --> 00:11:52.930
+<v Speaker 1>with energy, right?</v>
+
+00:11:52.930 --> 00:11:54.690
+<v Speaker 1>And revitalize the land.</v>
+
+00:11:54.690 --> 00:11:56.930
+<v Speaker 2>Right, Greensleeves being the big example there.</v>
+
+00:11:56.930 --> 00:11:59.170
+<v Speaker 2>Yeah, so this has happened before.</v>
+
+00:11:59.170 --> 00:12:03.010
+<v Speaker 2>This monk named Brother Angus tends to her as she dies.</v>
+
+00:12:03.010 --> 00:12:05.490
+<v Speaker 2>She kind of tells him her parting wisdom.</v>
+
+00:12:05.490 --> 00:12:11.000
+<v Speaker 2>This is memorialized in a new addendum to the Song of All, the Cantos Beyond 1000,</v>
+
+00:12:11.090 --> 00:12:14.360
+<v Speaker 2>that are known informally as Brother Angus's Lament,</v>
+
+00:12:14.930 --> 00:12:16.280
+<v Speaker 2>that talks about</v>
+
+00:12:17.410 --> 00:12:21.800
+<v Speaker 2>this beautiful, graceful person who comes and gives her wisdom and dies,</v>
+
+00:12:22.050 --> 00:12:26.690
+<v Speaker 2>using some of the same language that is used about her in the early cantos of the Song of</v>
+
+00:12:26.690 --> 00:12:29.640
+<v Speaker 2>All when it's describing the creation of the world and everything.</v>
+
+00:12:30.470 --> 00:12:31.430
+<v Speaker 2>So she dies.</v>
+
+00:12:31.430 --> 00:12:36.230
+<v Speaker 2>Brother Angus spends most of the rest of his life building the Cathedral of Serra at Sursi</v>
+
+00:12:36.230 --> 00:12:38.620
+<v Speaker 2>on the spot where she died, more or less.</v>
+
+00:12:38.710 --> 00:12:41.670
+<v Speaker 2>Sursi becomes a holy land under Serra's literal blessing.</v>
+
+00:12:41.670 --> 00:12:46.700
+<v Speaker 2>New angels still appear there occasionally in the cathedral at Sursi.</v>
+
+00:12:46.950 --> 00:12:51.270
+<v Speaker 2>It's entirely possible that the temple at Epityr and the Cathedral at Sursi spent some time</v>
+
+00:12:51.270 --> 00:12:53.430
+<v Speaker 2>as rival power centers to one another.</v>
+
+00:12:53.430 --> 00:12:54.940
+<v Speaker 2>These things happen.</v>
+
+00:12:55.190 --> 00:12:56.310
+<v Speaker 2>They have since reconciled.</v>
+
+00:12:56.310 --> 00:12:59.750
+<v Speaker 2>Again, it helps a lot when you have literal angels going like, guys, guys, guys,</v>
+
+00:12:59.750 --> 00:13:00.630
+<v Speaker 2>it's the same thing.</v>
+
+00:13:00.630 --> 00:13:01.820
+<v Speaker 2>It's all cool.</v>
+
+00:13:02.390 --> 00:13:03.820
+<v Speaker 2>Helps a ton.</v>
+
+00:13:03.910 --> 00:13:09.190
+<v Speaker 2>By the time of the Phyrexian invasion, Serra Angels are openly aiding Benalia in the fight</v>
+
+00:13:09.190 --> 00:13:10.940
+<v Speaker 2>against Phyrexia.</v>
+
+00:13:11.270 --> 00:13:16.220
+<v Speaker 2>We don't know exactly how that shift took place, but by</v>
+
+00:13:17.990 --> 00:13:22.160
+<v Speaker 2>that time, that's what, 40, 420, 4205 AR.</v>
+
+00:13:22.160 --> 00:13:25.360
+<v Speaker 2>You've got Serrans on good terms with Benalia.</v>
+
+00:13:25.360 --> 00:13:29.600
+<v Speaker 2>I mean, possibly it's just silly to outlaw angels who are trying to protect you from</v>
+
+00:13:29.600 --> 00:13:31.920
+<v Speaker 2>biomechanical zombie monsters.</v>
+
+00:13:31.920 --> 00:13:36.880
+<v Speaker 1>I mean, the Benalish did like arrest Gerrard for trying to warn them about the Phyrexian</v>
+
+00:13:36.880 --> 00:13:38.560
+<v Speaker 1>invasion. They are somewhat silly.</v>
+
+00:13:38.560 --> 00:13:39.600
+<v Speaker 2>That's true. That's true.</v>
+
+00:13:39.600 --> 00:13:42.550
+<v Speaker 2>But regardless, the Serra Angels were able to help.</v>
+
+00:13:42.880 --> 00:13:45.430
+<v Speaker 2>So that's three strands.</v>
+
+00:13:46.080 --> 00:13:48.870
+<v Speaker 2>And I think those are the three obvious ones.</v>
+
+00:13:49.120 --> 00:13:51.520
+<v Speaker 2>But while we were working on Dominaria worldbuilding,</v>
+
+00:13:51.520 --> 00:13:54.790
+<v Speaker 2>I found what I believe is a fourth strand of Serra worship.</v>
+
+00:13:55.440 --> 00:13:56.800
+<v Speaker 2>This is where it gets interesting.</v>
+
+00:13:56.800 --> 00:13:58.560
+<v Speaker 2>I had way too much fun with this.</v>
+
+00:13:58.560 --> 00:14:03.330
+<v Speaker 2>So let's look across the ocean to Otaria just after the invasion.</v>
+
+00:14:03.330 --> 00:14:05.330
+<v Speaker 2>What's going on there right after the invasion?</v>
+
+00:14:05.330 --> 00:14:08.530
+<v Speaker 1>Well, Otaria was relatively untouched by the invasion.</v>
+
+00:14:08.530 --> 00:14:14.050
+<v Speaker 1>The Phyrexians did not deal nearly as much damage to that continent as they did to most</v>
+
+00:14:14.050 --> 00:14:15.170
+<v Speaker 1>of the other ones.</v>
+
+00:14:15.170 --> 00:14:19.410
+<v Speaker 1>So a lot of people ended up settling there when their homes were destroyed.</v>
+
+00:14:19.410 --> 00:14:22.770
+<v Speaker 1>There were a lot of refugees that moved to Otaria.</v>
+
+00:14:22.770 --> 00:14:27.170
+<v Speaker 2>Yeah, there's some references to like Hurloon and Talruum, you know,</v>
+
+00:14:27.170 --> 00:14:30.040
+<v Speaker 2>being left behind by the Minotaurs and that kind of thing.</v>
+
+00:14:30.770 --> 00:14:31.320
+<v Speaker 2>And</v>
+
+00:14:31.810 --> 00:14:36.770
+<v Speaker 2>on Otaria, it's established in Odyssey and Onslaught Block that the Plains Nomads and the</v>
+
+00:14:36.770 --> 00:14:40.520
+<v Speaker 2>aven, these bird people, worship the Ancestor,</v>
+
+00:14:40.800 --> 00:14:45.600
+<v Speaker 2>who is this white-aligned goddess associated with the sky and with rebirth.</v>
+
+00:14:45.600 --> 00:14:47.990
+<v Speaker 2>That sounds kind of familiar.</v>
+
+00:14:48.240 --> 00:14:50.160
+<v Speaker 2>You know, it's common tropes, whatever.</v>
+
+00:14:50.160 --> 00:14:53.440
+<v Speaker 2>But it gets, there's much more, there's a much more specific clue.</v>
+
+00:14:53.440 --> 00:14:59.030
+<v Speaker 2>Odyssey has this cycle of spheres that prevent damage of a certain color.</v>
+
+00:14:59.040 --> 00:15:01.200
+<v Speaker 2>Sphere of Grace, Sphere of Law, etc.</v>
+
+00:15:01.200 --> 00:15:04.480
+<v Speaker 2>Without necessarily thinking about the deep spiritual implications,</v>
+
+00:15:04.480 --> 00:15:08.800
+<v Speaker 2>the people working on Magic at the time named those cards using the same five words from</v>
+
+00:15:08.800 --> 00:15:12.080
+<v Speaker 2>the Voice cycle. We have words for protection from red and protection from blue and</v>
+
+00:15:12.080 --> 00:15:14.720
+<v Speaker 2>whatever. It's not exactly protection, but it's the same kind of thing.</v>
+
+00:15:14.720 --> 00:15:16.080
+<v Speaker 2>So they use the same words.</v>
+
+00:15:16.080 --> 00:15:20.880
+<v Speaker 2>The ones that come straight from the source of Serran theology, the Song of All.</v>
+
+00:15:20.880 --> 00:15:21.430
+<v Speaker 1>So</v>
+
+00:15:21.920 --> 00:15:23.110
+<v Speaker 1>these people,</v>
+
+00:15:23.440 --> 00:15:29.270
+<v Speaker 1>the Northern Order and the aven and the other bird people had some sort of</v>
+
+00:15:29.450 --> 00:15:33.530
+<v Speaker 1>contact with the Serran church or Serra herself?</v>
+
+00:15:33.530 --> 00:15:34.650
+<v Speaker 2>Pretty definitely.</v>
+
+00:15:34.650 --> 00:15:38.570
+<v Speaker 2>There's also the reprinted Disciple of Grace in Onslaught,</v>
+
+00:15:38.570 --> 00:15:41.770
+<v Speaker 2>which finds an evil Cabal counterpart in Disciple of Malice.</v>
+
+00:15:41.770 --> 00:15:46.170
+<v Speaker 2>As a pairing, we continued in Dominaria with the Serran Knight of Grace and the Cabal</v>
+
+00:15:46.170 --> 00:15:47.290
+<v Speaker 2>Knight of Malice.</v>
+
+00:15:47.290 --> 00:15:50.320
+<v Speaker 1>So if I recall correctly, the aven</v>
+
+00:15:50.730 --> 00:15:53.370
+<v Speaker 1>are not from Dominaria originally.</v>
+
+00:15:53.370 --> 00:15:58.000
+<v Speaker 1>They are refugees from some other plane where a war or something</v>
+
+00:15:58.330 --> 00:15:59.530
+<v Speaker 1>drove them out.</v>
+
+00:15:59.530 --> 00:16:00.160
+<v Speaker 2>Yeah,</v>
+
+00:16:00.970 --> 00:16:04.970
+<v Speaker 2>I don't know much about that, but there was a lot of movement of whole populations between</v>
+
+00:16:04.970 --> 00:16:06.410
+<v Speaker 2>planes at that time, certainly.</v>
+
+00:16:06.410 --> 00:16:09.120
+<v Speaker 1>It makes it very uncertain where they could have picked up</v>
+
+00:16:09.510 --> 00:16:10.060
+<v Speaker 1>this</v>
+
+00:16:10.470 --> 00:16:11.510
+<v Speaker 1>faith, right?</v>
+
+00:16:11.510 --> 00:16:16.870
+<v Speaker 1>Because maybe it was on their original home plane, maybe it was after they came to Otaria.</v>
+
+00:16:16.870 --> 00:16:20.070
+<v Speaker 1>There are so many possibilities and very little information.</v>
+
+00:16:20.070 --> 00:16:24.700
+<v Speaker 2>Yeah, yeah. Otaria's got these refugees from all over this world and other worlds.</v>
+
+00:16:24.710 --> 00:16:26.380
+<v Speaker 2>You know, they could have arrived</v>
+
+00:16:27.030 --> 00:16:29.670
+<v Speaker 2>from some other world where Serra had been that we don't even know about.</v>
+
+00:16:29.670 --> 00:16:33.590
+<v Speaker 2>They could have arrived from Terisiare and the Temple at Epityr there.</v>
+
+00:16:33.590 --> 00:16:37.270
+<v Speaker 2>They could have arrived from Benalia, from Sursi, even from Jamuraa,</v>
+
+00:16:37.270 --> 00:16:39.670
+<v Speaker 2>where some of them settled in Zhalfir.</v>
+
+00:16:39.670 --> 00:16:41.340
+<v Speaker 1>Sure, just there's.</v>
+
+00:16:41.350 --> 00:16:44.780
+<v Speaker 1>We never see bird people in,</v>
+
+00:16:45.110 --> 00:16:49.270
+<v Speaker 1>we didn't see bird people in Magic until the camera moved to Otaria.</v>
+
+00:16:49.270 --> 00:16:52.470
+<v Speaker 2>Yeah, sorry. I mean, Serra worshipers could have arrived from all these different places.</v>
+
+00:16:52.470 --> 00:16:56.150
+<v Speaker 2>The aven, wherever the aven came from, Serra worship could have arrived through any of</v>
+
+00:16:56.150 --> 00:17:00.550
+<v Speaker 2>these different vectors, or maybe Serra herself came to Otaria on her earlier visit to</v>
+
+00:17:00.550 --> 00:17:03.260
+<v Speaker 2>Dominaria, the same way that she came to Terisiare.</v>
+
+00:17:03.350 --> 00:17:04.310
+<v Speaker 2>We really don't know.</v>
+
+00:17:04.310 --> 00:17:08.380
+<v Speaker 2>Their version of the theology seems a little more distant from the source.</v>
+
+00:17:08.390 --> 00:17:12.470
+<v Speaker 2>They don't have Serra's name, and they ascribe to her some qualities that the physical,</v>
+
+00:17:12.470 --> 00:17:14.780
+<v Speaker 2>literal Serra didn't necessarily have.</v>
+
+00:17:14.870 --> 00:17:18.150
+<v Speaker 2>But there was so much upheaval going on after the invasion that that might not be a</v>
+
+00:17:18.150 --> 00:17:23.020
+<v Speaker 2>function of time. That might be just a function of the chaos and lost information.</v>
+
+00:17:23.440 --> 00:17:28.320
+<v Speaker 2>So, you have this worship of the Ancestor, which I believe there's a very convincing case,</v>
+
+00:17:28.320 --> 00:17:30.640
+<v Speaker 2>is in fact a form of Serra worship.</v>
+
+00:17:30.640 --> 00:17:32.720
+<v Speaker 2>It is a little different from other Serra worship.</v>
+
+00:17:32.720 --> 00:17:35.030
+<v Speaker 2>The Ancestor is much less personified.</v>
+
+00:17:35.040 --> 00:17:37.270
+<v Speaker 2>She kind of lives in the sky.</v>
+
+00:17:37.280 --> 00:17:40.240
+<v Speaker 2>She is purported to have made the entire world,</v>
+
+00:17:40.240 --> 00:17:44.400
+<v Speaker 2>which I think is a reasonable misunderstanding of the early cantos of the Song of All,</v>
+
+00:17:44.400 --> 00:17:49.750
+<v Speaker 2>which are about Serra literally making Serra's Realm, making a world, just not this one.</v>
+
+00:17:50.240 --> 00:17:56.310
+<v Speaker 2>So, all in all, this strongly suggests to me that these Northern Order and these aven</v>
+
+00:17:56.640 --> 00:17:57.190
+<v Speaker 2>are</v>
+
+00:17:57.520 --> 00:18:00.870
+<v Speaker 2>a distant branch of the Serran faith.</v>
+
+00:18:00.950 --> 00:18:04.070
+<v Speaker 2>So after Karona's war and all of the mess there,</v>
+
+00:18:04.070 --> 00:18:09.030
+<v Speaker 2>refugees flee from Otaria because their refuge has become just another crisis point.</v>
+
+00:18:09.030 --> 00:18:14.070
+<v Speaker 2>That includes nomads and especially the aven who left the continent in huge flocks looking</v>
+
+00:18:14.070 --> 00:18:14.870
+<v Speaker 2>for a place to live.</v>
+
+00:18:14.870 --> 00:18:17.350
+<v Speaker 2>And they brought worship of the Ancestor with them.</v>
+
+00:18:17.350 --> 00:18:22.380
+<v Speaker 2>Some of those nomads and a lot of aven settled in Benalia, which took them in.</v>
+
+00:18:22.790 --> 00:18:27.750
+<v Speaker 2>Aven brought this distinctive claw staff thing as part of their religious order.</v>
+
+00:18:27.750 --> 00:18:32.460
+<v Speaker 2>You can see that on cards like Serra Disciple and Teshar, Ancestor's Apostle.</v>
+
+00:18:33.110 --> 00:18:35.830
+<v Speaker 2>So they're in Benalia and then after the Mending,</v>
+
+00:18:35.830 --> 00:18:39.670
+<v Speaker 2>when Benalia is rebuilding itself and the church is rebuilding itself and they're literally</v>
+
+00:18:39.670 --> 00:18:43.110
+<v Speaker 2>building a new Serra's Realm in the skies above Benalia,</v>
+
+00:18:43.110 --> 00:18:45.340
+<v Speaker 2>all these strands of history are coming together.</v>
+
+00:18:45.460 --> 00:18:50.250
+<v Speaker 2>Serran theologians come to believe that the Ancestor was Serra in a different guise.</v>
+
+00:18:50.340 --> 00:18:54.340
+<v Speaker 2>The various teachings about the Ancestor and Serra came to be applied to both.</v>
+
+00:18:54.340 --> 00:18:58.420
+<v Speaker 2>Some modern Serra worshipers believe that Serra created this world, the world,</v>
+
+00:18:58.420 --> 00:18:59.460
+<v Speaker 2>maybe every world.</v>
+
+00:18:59.460 --> 00:19:00.580
+<v Speaker 2>Who knows?</v>
+
+00:19:00.580 --> 00:19:06.340
+<v Speaker 2>The Capashens, one of the Benalish ruling families, openly embrace Serra worship.</v>
+
+00:19:06.340 --> 00:19:09.540
+<v Speaker 2>By the present day, the Serran Church is the state religion in Benalia.</v>
+
+00:19:09.540 --> 00:19:13.780
+<v Speaker 2>Other religions are still legal, other than demonic cults like the Cabal.</v>
+
+00:19:13.780 --> 00:19:16.340
+<v Speaker 2>And there are still adherents of the Church of Angelfire,</v>
+
+00:19:16.340 --> 00:19:19.300
+<v Speaker 2>particularly among traditionalists like House Croger.</v>
+
+00:19:19.300 --> 00:19:23.140
+<v Speaker 1>Church of Angelfire worships Gabriel Angelfire.</v>
+
+00:19:23.140 --> 00:19:27.380
+<v Speaker 1>That's certainly the Magic card that can sometimes have Rampage from Legends.</v>
+
+00:19:27.380 --> 00:19:28.740
+<v Speaker 2>Occasionally it does have Rampage.</v>
+
+00:19:28.740 --> 00:19:32.020
+<v Speaker 2>Yes. That was pretty clearly a reference to Gabriel Angelfire.</v>
+
+00:19:32.020 --> 00:19:34.660
+<v Speaker 2>I like the idea that it is superficially similar.</v>
+
+00:19:34.660 --> 00:19:38.970
+<v Speaker 2>And, you know, Benalish history now is very tangled up with Serran history.</v>
+
+00:19:38.980 --> 00:19:43.050
+<v Speaker 2>The Benalish have this long-standing rivalry with the Avenant</v>
+
+00:19:43.540 --> 00:19:46.650
+<v Speaker 2>or the D'Avenant from the Isle of Avenant.</v>
+
+00:19:46.900 --> 00:19:49.700
+<v Speaker 1>That's the island just off the coast of Benalia.</v>
+
+00:19:49.700 --> 00:19:52.170
+<v Speaker 2>That's right. They're a matriarchal</v>
+
+00:19:52.820 --> 00:19:55.210
+<v Speaker 2>society with a lot of archers.</v>
+
+00:19:55.620 --> 00:19:56.960
+<v Speaker 2>They...</v>
+
+00:19:56.960 --> 00:20:01.520
+<v Speaker 2>I'm guessing. I'm guessing that they were already Serra worshipers because they are rivals</v>
+
+00:20:01.520 --> 00:20:03.920
+<v Speaker 2>of Benalia. Benalia hates Serra worship.</v>
+
+00:20:03.920 --> 00:20:10.080
+<v Speaker 2>They are matriarchal and Serra worship has a female deity versus the Church of Angelfire's</v>
+
+00:20:10.080 --> 00:20:15.920
+<v Speaker 2>male deity. I'm guessing that the Avenant were Serra worshipers all along</v>
+
+00:20:15.920 --> 00:20:22.160
+<v Speaker 2>and have watched with some amusement as their cousins across the channel</v>
+
+00:20:22.160 --> 00:20:25.830
+<v Speaker 2>adopt Serra worship wholeheartedly.</v>
+
+00:20:26.160 --> 00:20:27.910
+<v Speaker 2>I like that thought.</v>
+
+00:20:27.920 --> 00:20:31.680
+<v Speaker 2>So now the modern Church of Serra is this sprawling organization.</v>
+
+00:20:31.680 --> 00:20:33.750
+<v Speaker 2>You have different orders.</v>
+
+00:20:34.000 --> 00:20:37.120
+<v Speaker 2>Some of them are devoted to the worship of Serra as the Ancestor.</v>
+
+00:20:37.120 --> 00:20:40.150
+<v Speaker 2>Many aven join the Order of the Ancestor.</v>
+
+00:20:40.240 --> 00:20:44.800
+<v Speaker 2>There are also all of these other orders around the four virtues,</v>
+
+00:20:44.800 --> 00:20:47.990
+<v Speaker 2>around the five points of balance.</v>
+
+00:20:48.950 --> 00:20:53.270
+<v Speaker 2>There's even an Order of Akroma, which inaccurately regards Akroma as a Serra Angel.</v>
+
+00:20:53.270 --> 00:20:54.780
+<v Speaker 2>She is, of course, not.</v>
+
+00:20:55.430 --> 00:21:00.150
+<v Speaker 2>There are Serran stories that hold that Serra's blessing played some direct role in the</v>
+
+00:21:00.150 --> 00:21:04.540
+<v Speaker 2>defeat of Yawgmoth during the Phyrexian invasion, that she guided Gerrard's hand</v>
+
+00:21:05.110 --> 00:21:07.260
+<v Speaker 2>when he struck against Yawgmoth.</v>
+
+00:21:07.270 --> 00:21:13.430
+<v Speaker 2>Lots of beliefs that aren't true, but all of it traces back ultimately to this Planeswalker</v>
+
+00:21:13.430 --> 00:21:18.950
+<v Speaker 2>who really lived and really died and really did try to make things better for all these</v>
+
+00:21:18.950 --> 00:21:19.510
+<v Speaker 2>people.</v>
+
+00:21:19.510 --> 00:21:21.430
+<v Speaker 1>Very interesting stuff.</v>
+
+00:21:21.430 --> 00:21:25.750
+<v Speaker 1>All right. Today we're going to have two history questions of the week because they're</v>
+
+00:21:25.750 --> 00:21:27.500
+<v Speaker 1>smaller questions.</v>
+
+00:21:27.750 --> 00:21:31.340
+<v Speaker 1>These are both from Baranellos.</v>
+
+00:21:31.430 --> 00:21:35.110
+<v Speaker 1>When the heck did Hazezon Tamar live?</v>
+
+00:21:35.110 --> 00:21:38.490
+<v Speaker 1>We've never been able to properly place that on a timeline.</v>
+
+00:21:38.490 --> 00:21:44.170
+<v Speaker 2>Okay, so this is a small continuity crash that bugs all heck out of</v>
+
+00:21:44.170 --> 00:21:48.170
+<v Speaker 2>people who have really, really dug into Magic continuity.</v>
+
+00:21:48.170 --> 00:21:51.290
+<v Speaker 1>Right, well, I guess briefly, who is Hazezon Tamar?</v>
+
+00:21:51.290 --> 00:21:52.730
+<v Speaker 2>Oh, gosh, you want to... You want me to answer that?</v>
+
+00:21:52.730 --> 00:21:54.090
+<v Speaker 2>Yeah, you've read these books more recently.</v>
+
+00:21:54.090 --> 00:21:56.480
+<v Speaker 1>So Hazezon Tamar was a</v>
+
+00:21:57.370 --> 00:22:02.240
+<v Speaker 1>former pirate who set himself up as sort of a</v>
+
+00:22:02.730 --> 00:22:08.330
+<v Speaker 1>merchant, but could magically summon sand warriors, warriors made out of sand.</v>
+
+00:22:08.330 --> 00:22:14.170
+<v Speaker 1>He fought a sort of rebellion against the evil tyrant Johan.</v>
+
+00:22:14.170 --> 00:22:15.690
+<v Speaker 1>But when did this happen, Kelly?</v>
+
+00:22:15.690 --> 00:22:20.410
+<v Speaker 2>So we're talking about the Legends I cycle, which was released long after the set Legends,</v>
+
+00:22:20.410 --> 00:22:21.520
+<v Speaker 2>trying to kind of tie</v>
+
+00:22:22.250 --> 00:22:26.240
+<v Speaker 2>some of those people and places mentioned in Legends together.</v>
+
+00:22:27.200 --> 00:22:30.630
+<v Speaker 2>Johan, Jedit, Hazezon are the three books.</v>
+
+00:22:30.640 --> 00:22:32.000
+<v Speaker 2>Those books are pretty clear.</v>
+
+00:22:32.000 --> 00:22:34.480
+<v Speaker 2>They take place about 400 years after the Ice Age.</v>
+
+00:22:34.480 --> 00:22:35.360
+<v Speaker 2>That's just in the books.</v>
+
+00:22:35.360 --> 00:22:36.800
+<v Speaker 2>They're very clear about it.</v>
+
+00:22:36.800 --> 00:22:42.240
+<v Speaker 2>400 years after the Ice Age puts them in the 3300s AR around the same time that Serra's</v>
+
+00:22:42.240 --> 00:22:43.200
+<v Speaker 2>Realm was collapsing.</v>
+
+00:22:43.200 --> 00:22:44.320
+<v Speaker 2>That's settled. So that's settled.</v>
+
+00:22:44.320 --> 00:22:46.960
+<v Speaker 2>Next question. So, well, so the issue is, the issue is,</v>
+
+00:22:46.960 --> 00:22:50.800
+<v Speaker 2>and the reason for the question is that this creates a small discrepancy because the</v>
+
+00:22:50.800 --> 00:22:54.960
+<v Speaker 2>Legends II books definitely take place around 300 years later.</v>
+
+00:22:54.960 --> 00:23:00.470
+<v Speaker 2>We know their placement in relation to some events involving Nicol Bolas.</v>
+
+00:23:00.640 --> 00:23:06.070
+<v Speaker 2>They star several legends who are briefly mentioned in epithets</v>
+
+00:23:06.420 --> 00:23:08.260
+<v Speaker 2>back in Legends I.</v>
+
+00:23:08.260 --> 00:23:13.060
+<v Speaker 1>No, yeah, and there's even some characters like Xira Arien is,</v>
+
+00:23:13.060 --> 00:23:18.660
+<v Speaker 1>there's a character named Xira Arien in the Legends I series who's a human warrior who's</v>
+
+00:23:18.660 --> 00:23:20.650
+<v Speaker 1>taken a vow of chastity, I think.</v>
+
+00:23:20.660 --> 00:23:25.140
+<v Speaker 1>And then there's Xira Arien in the Legends II cycle who's a much more important character.</v>
+
+00:23:25.140 --> 00:23:29.940
+<v Speaker 1>She's a Eumidian, which is a wasp person from Jamuraa.</v>
+
+00:23:29.940 --> 00:23:32.372
+<v Speaker 2>There's also a Tor Wauki in,</v>
+
+00:23:32.372 --> 00:23:36.660
+<v Speaker 1>Tor Wauki in both series that they're just incompatible.</v>
+
+00:23:36.660 --> 00:23:40.890
+<v Speaker 2>Yeah, in the second series, Xira Arien lays her eggs in Tor Wauki.</v>
+
+00:23:41.220 --> 00:23:43.130
+<v Speaker 2>You know, was it Tor?</v>
+
+00:23:43.140 --> 00:23:44.340
+<v Speaker 2>She lays her eggs in somebody.</v>
+
+00:23:44.340 --> 00:23:46.100
+<v Speaker 1>Yeah, it was. I don't remember.</v>
+
+00:23:46.100 --> 00:23:48.260
+<v Speaker 2>It wasn't Tor. She definitely lays her eggs in somebody.</v>
+
+00:23:48.260 --> 00:23:49.770
+<v Speaker 2>It wasn't Tor. You're right.</v>
+
+00:23:50.020 --> 00:23:50.570
+<v Speaker 2>But</v>
+
+00:23:50.900 --> 00:23:54.010
+<v Speaker 2>yeah, so those are just different people.</v>
+
+00:23:54.020 --> 00:23:58.500
+<v Speaker 2>We have to assume that there were other people with those names who lived earlier.</v>
+
+00:23:58.500 --> 00:23:59.700
+<v Speaker 2>It does happen on occasion.</v>
+
+00:23:59.700 --> 00:24:02.340
+<v Speaker 2>In Magic history, you have like a hundred King Dariens.</v>
+
+00:24:02.340 --> 00:24:04.740
+<v Speaker 2>It's not a hundred, but there were a bunch of 43.</v>
+
+00:24:04.740 --> 00:24:06.170
+<v Speaker 2>43, thank you.</v>
+
+00:24:06.420 --> 00:24:08.010
+<v Speaker 2>King Dariens.</v>
+
+00:24:08.100 --> 00:24:11.540
+<v Speaker 2>You know, in our own history, obviously, more than one person can have the same name.</v>
+
+00:24:11.540 --> 00:24:12.420
+<v Speaker 2>It happens on occasion.</v>
+
+00:24:12.420 --> 00:24:17.540
+<v Speaker 2>So we just have to assume, with very, very clear timeline cues in both of these series of</v>
+
+00:24:17.540 --> 00:24:21.580
+<v Speaker 2>books, we have to assume there were just multiple people with the same name.</v>
+
+00:24:21.590 --> 00:24:24.390
+<v Speaker 1>And some of the random references in epithets,</v>
+
+00:24:24.390 --> 00:24:26.550
+<v Speaker 1>like you can chalk that up to continuity errors.</v>
+
+00:24:26.550 --> 00:24:27.340
+<v Speaker 2>It's</v>
+
+00:24:27.750 --> 00:24:28.790
+<v Speaker 2>what? How dare you?</v>
+
+00:24:28.790 --> 00:24:29.830
+<v Speaker 1>Continuity errors.</v>
+
+00:24:29.830 --> 00:24:33.660
+<v Speaker 1>Sometimes continuity errors just happen, and you have to be like, ugh.</v>
+
+00:24:34.310 --> 00:24:35.580
+<v Speaker 2>That is true.</v>
+
+00:24:36.150 --> 00:24:39.430
+<v Speaker 2>Yes, as I mentioned on an earlier episode, the deep,</v>
+
+00:24:39.430 --> 00:24:43.030
+<v Speaker 2>dark secret at the heart of all this is that Dominaria is not, in fact, a real place.</v>
+
+00:24:43.030 --> 00:24:47.270
+<v Speaker 2>It is written by human people in our world who are trying very hard to be consistent with</v>
+
+00:24:47.270 --> 00:24:47.830
+<v Speaker 2>one another.</v>
+
+00:24:47.830 --> 00:24:50.630
+<v Speaker 1>Right, but you look at real history,</v>
+
+00:24:50.630 --> 00:24:53.830
+<v Speaker 1>and there are plenty of inconsistencies to be found there.</v>
+
+00:24:53.830 --> 00:24:58.460
+<v Speaker 1>Yes. And nobody quite knows what the real story is in many cases.</v>
+
+00:24:58.470 --> 00:25:01.030
+<v Speaker 2>That is true. And that's actually, that is one of the things I find charming about</v>
+
+00:25:01.030 --> 00:25:04.390
+<v Speaker 2>Dominaria: often there is no exact answer.</v>
+
+00:25:04.390 --> 00:25:05.820
+<v Speaker 1>So, our other question.</v>
+
+00:25:06.060 --> 00:25:11.580
+<v Speaker 1>So, there's been much speculation regarding Crovax and his familial home as it relates to</v>
+
+00:25:11.580 --> 00:25:13.100
+<v Speaker 1>Lord Windgrace.</v>
+
+00:25:13.100 --> 00:25:16.300
+<v Speaker 1>Anything that might be worth mentioning in that regard?</v>
+
+00:25:16.300 --> 00:25:21.900
+<v Speaker 2>Okay, so Lord Windgrace is a pantherfolk Planeswalker from</v>
+
+00:25:21.900 --> 00:25:24.050
+<v Speaker 2>the island of Urborg.</v>
+
+00:25:24.780 --> 00:25:29.260
+<v Speaker 2>And Crovax is a dude also from Urborg who was born much,</v>
+
+00:25:29.260 --> 00:25:31.260
+<v Speaker 2>much later who sailed aboard the Weatherlight.</v>
+
+00:25:31.260 --> 00:25:37.100
+<v Speaker 2>At some point, this belief sprung up that Crovax's family name is Windgrace,</v>
+
+00:25:37.100 --> 00:25:39.890
+<v Speaker 2>or that he is from the Windgrace estate.</v>
+
+00:25:40.140 --> 00:25:40.690
+<v Speaker 2>As</v>
+
+00:25:41.030 --> 00:25:43.990
+<v Speaker 2>far as we can tell, that's just not true.</v>
+
+00:25:43.990 --> 00:25:47.830
+<v Speaker 2>That was a fan thing that got concatenated at some point.</v>
+
+00:25:47.830 --> 00:25:49.350
+<v Speaker 2>It is a false connection.</v>
+
+00:25:49.350 --> 00:25:52.550
+<v Speaker 2>There is no direct connection between Crovax and Windgrace,</v>
+
+00:25:52.550 --> 00:25:56.470
+<v Speaker 2>besides both being from Urborg and kind of being jerks.</v>
+
+00:25:56.470 --> 00:25:58.470
+<v Speaker 2>Although Crovax turned out to be a much bigger jerk.</v>
+
+00:25:58.470 --> 00:26:01.110
+<v Speaker 2>Berend Boer of Multiverse in Review, who we've mentioned before,</v>
+
+00:26:01.110 --> 00:26:07.500
+<v Speaker 2>did a great write-up of this in his review of some of the material about Crovax's youth,</v>
+
+00:26:07.830 --> 00:26:11.510
+<v Speaker 2>making clear that despite this widespread belief, there's no there there,</v>
+
+00:26:11.510 --> 00:26:12.470
+<v Speaker 2>there is no connection.</v>
+
+00:26:12.470 --> 00:26:16.390
+<v Speaker 1>So Crovax does not have the surname Windgrace, as far as you know.</v>
+
+00:26:16.390 --> 00:26:19.510
+<v Speaker 2>No, and as far as we know, he is not related to the Panther Man.</v>
+
+00:26:19.510 --> 00:26:20.550
+<v Speaker 1>That would be surprising.</v>
+
+00:26:20.550 --> 00:26:21.670
+<v Speaker 2>That would be surprising.</v>
+
+00:26:21.670 --> 00:26:22.700
+<v Speaker 2>All right, so.</v>
+
+00:26:23.350 --> 00:26:25.270
+<v Speaker 2>Geography question of the week.</v>
+
+00:26:25.270 --> 00:26:27.350
+<v Speaker 2>Narciso Bizarro asks,</v>
+
+00:26:27.350 --> 00:26:32.940
+<v Speaker 2>What things live in the southeastern subcontinent of Jamuraa?</v>
+
+00:26:32.950 --> 00:26:37.270
+<v Speaker 1>So, Jamuraa is divided up into three subcontinents.</v>
+
+00:26:37.270 --> 00:26:42.790
+<v Speaker 1>You have western Jamuraa, which includes the area from the Mirage block and also</v>
+
+00:26:42.790 --> 00:26:45.030
+<v Speaker 1>the Legends I novels.</v>
+
+00:26:45.030 --> 00:26:49.190
+<v Speaker 2>Jamuraa is unreasonably huge for a place where relatively little of Magic history has</v>
+
+00:26:49.190 --> 00:26:50.070
+<v Speaker 2>actually taken place.</v>
+
+00:26:50.070 --> 00:26:53.340
+<v Speaker 1>Northern Jamuraa is where Prophecy takes place,</v>
+
+00:26:53.350 --> 00:26:57.020
+<v Speaker 1>where the Keldon try to invade.</v>
+
+00:26:57.270 --> 00:27:00.710
+<v Speaker 1>But Eastern Jamuraa is totally unknown.</v>
+
+00:27:00.710 --> 00:27:04.070
+<v Speaker 1>Nobody knows anything about it, except I know a few things,</v>
+
+00:27:04.070 --> 00:27:08.230
+<v Speaker 1>because I am the geography expert of all of Dominaria.</v>
+
+00:27:08.230 --> 00:27:09.110
+<v Speaker 2>It's true, he is.</v>
+
+00:27:09.110 --> 00:27:14.060
+<v Speaker 1>All right. So, Eastern Jamuraa is dominated by the Tivan Desert.</v>
+
+00:27:14.150 --> 00:27:19.670
+<v Speaker 1>There were all of these cyclones that were planar portals to Rabiah and</v>
+
+00:27:19.670 --> 00:27:24.790
+<v Speaker 1>dumped huge amounts of hot sand all over Eastern Jamuraa for millennia.</v>
+
+00:27:24.790 --> 00:27:30.470
+<v Speaker 1>It also deposited quite a few Rabians who settled down in that</v>
+
+00:27:30.470 --> 00:27:32.230
+<v Speaker 1>desert rather comfortably.</v>
+
+00:27:32.230 --> 00:27:33.430
+<v Speaker 1>Okay. We're used to it.</v>
+
+00:27:33.430 --> 00:27:38.070
+<v Speaker 2>And that's explaining the cultural similarities between the people of that region and</v>
+
+00:27:38.070 --> 00:27:38.790
+<v Speaker 2>Rabiah?</v>
+
+00:27:38.790 --> 00:27:42.070
+<v Speaker 1>Yeah, yeah, they have myths of djinns and efreets.</v>
+
+00:27:42.070 --> 00:27:42.550
+<v Speaker 1>Okay.</v>
+
+00:27:42.550 --> 00:27:45.990
+<v Speaker 2>And they also have actual djinns and efreets who also came through the portals.</v>
+
+00:27:45.990 --> 00:27:48.070
+<v Speaker 1>Yeah, yeah. Yeah, the djinns and efreets are there.</v>
+
+00:27:48.070 --> 00:27:51.350
+<v Speaker 1>You know, the architecture is very similar to what you'd find in Rabiah.</v>
+
+00:27:51.350 --> 00:27:55.670
+<v Speaker 1>Some of the places have names that might sound familiar.</v>
+
+00:27:55.670 --> 00:28:00.177
+<v Speaker 1>So north of Eastern Jamuraa is this enormous inland sea,</v>
+
+00:28:00.177 --> 00:28:05.500
+<v Speaker 1>variously called the Jamuraan Sea or the Midmercian Sea,</v>
+
+00:28:05.590 --> 00:28:07.350
+<v Speaker 1>depending on who you are.</v>
+
+00:28:07.350 --> 00:28:11.830
+<v Speaker 1>So there's a little tiny isthmus connecting eastern Jamuraa to western Jamuraa.</v>
+
+00:28:11.830 --> 00:28:13.670
+<v Speaker 1>This is called the Onyx Bridge.</v>
+
+00:28:13.670 --> 00:28:20.070
+<v Speaker 1>So that goes across the Jamuraan Sea to the north and the Bight of Ishan to the south.</v>
+
+00:28:20.070 --> 00:28:23.590
+<v Speaker 1>And on the Onyx Bridge is a port city called Gallidi,</v>
+
+00:28:23.590 --> 00:28:28.150
+<v Speaker 1>which does a brisk trade in people who want to get stuff across that isthmus.</v>
+
+00:28:28.150 --> 00:28:29.590
+<v Speaker 2>And where's all this coming from?</v>
+
+00:28:29.590 --> 00:28:32.380
+<v Speaker 1>This stuff is from the Legends I series.</v>
+
+00:28:32.390 --> 00:28:37.050
+<v Speaker 1>The Tivan Desert was mentioned in passing in Ashes of the Sun, I believe.</v>
+
+00:28:37.050 --> 00:28:43.210
+<v Speaker 1>So following the southern coastline along, there's a peninsula.</v>
+
+00:28:43.210 --> 00:28:45.210
+<v Speaker 1>On it is Karakas.</v>
+
+00:28:45.210 --> 00:28:47.370
+<v Speaker 2>Ah, I hear battles no longer served a purpose.</v>
+
+00:28:47.370 --> 00:28:49.690
+<v Speaker 1>That's right, that's right. That's about all we know about that.</v>
+
+00:28:49.690 --> 00:28:51.600
+<v Speaker 2>Literally all we know about Karakas.</v>
+
+00:28:51.930 --> 00:28:52.960
+<v Speaker 1>So yeah.</v>
+
+00:28:53.850 --> 00:28:55.280
+<v Speaker 2>Except that where it is.</v>
+
+00:28:55.370 --> 00:28:56.560
+<v Speaker 1>Now we know where it is.</v>
+
+00:28:57.450 --> 00:29:02.410
+<v Speaker 1>Now going all the way along to the southeastern corner of eastern Jamuraa,</v>
+
+00:29:02.410 --> 00:29:04.330
+<v Speaker 1>we see the Mayar Mountains.</v>
+
+00:29:04.330 --> 00:29:07.530
+<v Speaker 1>And along that area there, it's filled with jungle.</v>
+
+00:29:07.530 --> 00:29:11.930
+<v Speaker 1>And you'd find various people like the Eumidians there.</v>
+
+00:29:11.930 --> 00:29:17.130
+<v Speaker 1>And that was where our earliest encounter with the Nekoru,</v>
+
+00:29:17.130 --> 00:29:20.090
+<v Speaker 1>the cat dragon, Wasitora, occurred.</v>
+
+00:29:20.090 --> 00:29:24.560
+<v Speaker 1>Wasitora spent her youth there, separated from the other cat dragons.</v>
+
+00:29:24.670 --> 00:29:25.220
+<v Speaker 1>But</v>
+
+00:29:25.550 --> 00:29:31.070
+<v Speaker 1>they eventually came to find her because their mating grounds were near those</v>
+
+00:29:31.070 --> 00:29:32.340
+<v Speaker 1>jungles.</v>
+
+00:29:32.510 --> 00:29:36.910
+<v Speaker 1>They spend most of their time kind of in the middle of Eastern Jamuraa.</v>
+
+00:29:36.910 --> 00:29:41.150
+<v Speaker 1>There's a forested area that's pretty near the sea there.</v>
+
+00:29:41.150 --> 00:29:46.190
+<v Speaker 2>Wasitora is a character from The Legends II cycle and from at least one short story besides</v>
+
+00:29:46.190 --> 00:29:48.900
+<v Speaker 2>that, which I assume is where this information is coming from.</v>
+
+00:29:48.910 --> 00:29:49.630
+<v Speaker 1>“Who Is Queen?”</v>
+
+00:29:49.630 --> 00:29:51.950
+<v Speaker 2>is the name of the story.</v>
+
+00:29:51.950 --> 00:29:55.380
+<v Speaker 2>And she got a card in C17, which was</v>
+
+00:29:55.790 --> 00:29:58.430
+<v Speaker 2>one of my prouder dumb Vorthos achievements.</v>
+
+00:29:58.430 --> 00:30:00.750
+<v Speaker 1>I was very happy when that card came along.</v>
+
+00:30:00.750 --> 00:30:04.180
+<v Speaker 1>So, some other people that you might find in Eastern Jamuraa,</v>
+
+00:30:04.270 --> 00:30:07.780
+<v Speaker 1>there are jungle kingdoms all along the southern coast there.</v>
+
+00:30:08.300 --> 00:30:11.020
+<v Speaker 1>Suq'Atan caravans make it all the way out here.</v>
+
+00:30:11.020 --> 00:30:16.930
+<v Speaker 1>Apparently, that sounds like a really long journey, but Wasitora encountered some of them.</v>
+
+00:30:17.260 --> 00:30:22.620
+<v Speaker 1>And you might find sea traders and pirates from the east, from Madara, Fysmatan, Lucrezia,</v>
+
+00:30:22.620 --> 00:30:25.660
+<v Speaker 1>Bryce, Shaibara, or the city of Yerkoy.</v>
+
+00:30:25.660 --> 00:30:29.420
+<v Speaker 1>That's all I've got on eastern Jamuraa, which it's not bad.</v>
+
+00:30:29.420 --> 00:30:32.700
+<v Speaker 2>That's not bad. I mean, for a place where nothing has ever happened,</v>
+
+00:30:32.700 --> 00:30:34.860
+<v Speaker 2>that's actually quite a few named locations.</v>
+
+00:30:34.860 --> 00:30:36.940
+<v Speaker 2>All right, so I think that does it.</v>
+
+00:30:36.940 --> 00:30:41.020
+<v Speaker 1>Join us next week when we'll talk about Otaria and the Cabal.</v>
+
+00:30:41.020 --> 00:30:42.460
+<v Speaker 2>And probably some other stuff.</v>
+
+00:30:42.460 --> 00:30:43.900
+<v Speaker 1>Yeah. Thanks for listening.</v>
+
+00:30:43.900 --> 00:30:45.020
+<v Speaker 1>I'm Ethan Fleischer.</v>
+
+00:30:45.020 --> 00:30:45.900
+<v Speaker 2>I'm Kelly Digges.</v>
+
+00:30:45.900 --> 00:30:47.890
+<v Speaker 1>See you next week.</v>

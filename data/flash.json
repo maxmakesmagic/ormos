@@ -588,6 +588,14 @@
       ]
     },
     {
+      "sha256": "dc2c7664dca0b41dc2f31201f2873b153fa27b8d1b3c7b7ecdfdee4c21e4cceb",
+      "title": "Invasion storybook",
+      "filename": "storybook.swf",
+      "original_urls": [
+        "http://www.wizards.com/magic/expert/invasion/magicinvasion/storybook.swf"
+      ]
+    },
+    {
       "id": "fba996a03e928b3133857614bdfb759e2a92029ea3b64f339132fcf542b2c15a",
       "sha256": "4624fc05875ab02998080f250c5f9496149d99dc2c994d27d70cc0c15f636ca0",
       "title": "Alara Reborn puzzle 1",

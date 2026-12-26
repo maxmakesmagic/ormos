@@ -17186,6 +17186,30 @@
       "vtt_sha256": "9b1d23ef173f8ffc8f83dc59df683d7765431abad43928701c38e1ff360f151d"
     },
     {
+      "id": "b31934d715c128e2ea4a9d6b2dd413df6f52a94144f44318d23bb471b0df717d",
+      "url": "https://media.ormos.uk/b3/19/b31934d715c128e2ea4a9d6b2dd413df6f52a94144f44318d23bb471b0df717d.mp3",
+      "title": "The Magic Story Podcast: Reintroducing Dominaria",
+      "published": "2018-04-19",
+      "duration_seconds": 2344.656,
+      "description": "Kelly and Ethan know everything about Dominaria lore. In Part 1 of 5, they share what Dominaria looks like now.",
+      "original_urls": [
+        "https://media.wizards.com/2018/podcasts/magic/MS_Podcast_20180419_x9JW2v.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2018/podcasts/magic/MS_Podcast_20180419_x9JW2v.mp3",
+      "locale": "en-US",
+      "filename": "MS_Podcast_20180419_x9JW2v.mp3",
+      "article_ids": [],
+      "text_sha256": "8c33f2aefe7c4af142494f81dfea60463548d3968e05db1581b5f0da9e579c72",
+      "vtt_sha256": "cc9e1b4c60ac1197b647922cb0750723aebbec84222c1349fcf168e98d445a47",
+      "publication_evidence": {
+        "rule": "wizards_podcast_listing",
+        "capture_id": 1113705,
+        "wayback_url": "https://web.archive.org/web/20180521115001/https://magic.wizards.com/en/articles/media/podcasts",
+        "sha256": "5c349bf1cbf0715fc4724761c6e99080ab8061b7c8469c534a4efce18c0954cd",
+        "original_audio_url": "https://media.wizards.com/2018/podcasts/magic/MS_Podcast_20180419_x9JW2v.mp3"
+      }
+    },
+    {
       "id": "51d7c21ec5f598d8bea0dbd7bd3a7981bec9e781760f721c2104e2481a444cd9",
       "url": "https://media.ormos.uk/51/d7/51d7c21ec5f598d8bea0dbd7bd3a7981bec9e781760f721c2104e2481a444cd9.mp3",
       "title": "#529: 20 Lessons: Creativity",
@@ -17228,6 +17252,31 @@
       "vtt_sha256": "d39c44d0a7ca601dd1de13129f273eb24f24bc8fb5b02ec67397ec949d52923d"
     },
     {
+      "id": "b638f550c518be102399798418caf6eadc71fe3ee1f8b9f1bb1ac632b4764d9a",
+      "url": "https://media.ormos.uk/b6/38/b638f550c518be102399798418caf6eadc71fe3ee1f8b9f1bb1ac632b4764d9a.mp3",
+      "title": "The Magic Story Podcast: Dominaria Geography",
+      "published": "2018-04-26",
+      "duration_seconds": 1986.48,
+      "description": "In Part 2 of 5 of a series on Dominaria, Kelly and Ethan go deep into the geography of Dominaria.",
+      "original_urls": [
+        "http://media.wizards.com/2018/podcasts/magic/MS_Podcast_20180426_n64y4k.mp3",
+        "https://media.wizards.com/2018/podcasts/magic/MS_Podcast_20180426_n64y4k.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2018/podcasts/magic/MS_Podcast_20180426_n64y4k.mp3",
+      "locale": "en-US",
+      "filename": "MS_Podcast_20180426_n64y4k.mp3",
+      "article_ids": [],
+      "text_sha256": "e6c37d5330afb7f2b9b0a293b31fa8ef7493179cb63a707d1a57453a4ae6dc93",
+      "vtt_sha256": "60d6efff910314656153c8fc860cd2c2d4f92c98feec6081ac7823e6bc1db781",
+      "publication_evidence": {
+        "rule": "wizards_podcast_listing",
+        "capture_id": 1113705,
+        "wayback_url": "https://web.archive.org/web/20180521115001/https://magic.wizards.com/en/articles/media/podcasts",
+        "sha256": "5c349bf1cbf0715fc4724761c6e99080ab8061b7c8469c534a4efce18c0954cd",
+        "original_audio_url": "http://media.wizards.com/2018/podcasts/magic/MS_Podcast_20180426_n64y4k.mp3"
+      }
+    },
+    {
       "id": "f540c3a880095dbf2c61dc1479b5f1dbdca4bb3fc498dc37c4220a29d22bd4eb",
       "url": "https://media.ormos.uk/f5/40/f540c3a880095dbf2c61dc1479b5f1dbdca4bb3fc498dc37c4220a29d22bd4eb.mp3",
       "title": "#531: Magic Evolution, Part 3",
@@ -17267,6 +17316,31 @@
       ],
       "text_sha256": "6d3b767ef087600bc87519f09595dd937d48dc2a67a80fa44f01c040656db734",
       "vtt_sha256": "5a792c3e4f4f5070dc9485204d213cf43777f3b8880c70a1009ad338b5662f6e"
+    },
+    {
+      "id": "fc72b5b11c8f98e56fbed60a5433da1a69acef0cd4c96be04d6ea8895484a505",
+      "url": "https://media.ormos.uk/fc/72/fc72b5b11c8f98e56fbed60a5433da1a69acef0cd4c96be04d6ea8895484a505.mp3",
+      "title": "The Magic Story Podcast: The Mending",
+      "published": "2018-05-03",
+      "duration_seconds": 1629.96,
+      "description": "In Part 3 of 5 of a series on Dominaria, Kelly and Ethan talk about the event that changed the multiverse.",
+      "original_urls": [
+        "http://media.wizards.com/2018/podcasts/magic/MS_Podcast_20180503_8xaU1g.mp3",
+        "https://media.wizards.com/2018/podcasts/magic/MS_Podcast_20180503_8xaU1g.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2018/podcasts/magic/MS_Podcast_20180503_8xaU1g.mp3",
+      "locale": "en-US",
+      "filename": "MS_Podcast_20180503_8xaU1g.mp3",
+      "article_ids": [],
+      "text_sha256": "db506d87902087e0a27005530dce537fd255304e2caf61a129bc091a9c7f5105",
+      "vtt_sha256": "176149f651bfc7ebc681f76077ca17b40f4ca4931420352b83545ed0a535d4fe",
+      "publication_evidence": {
+        "rule": "wizards_podcast_listing",
+        "capture_id": 1113705,
+        "wayback_url": "https://web.archive.org/web/20180521115001/https://magic.wizards.com/en/articles/media/podcasts",
+        "sha256": "5c349bf1cbf0715fc4724761c6e99080ab8061b7c8469c534a4efce18c0954cd",
+        "original_audio_url": "http://media.wizards.com/2018/podcasts/magic/MS_Podcast_20180503_8xaU1g.mp3"
+      }
     },
     {
       "id": "bf2ea8dc7925cd189df997d2234472cffc205802748455f4b883b773b3e9574a",
@@ -17311,6 +17385,31 @@
       "vtt_sha256": "883c79b69b9eda28b94326194ad4a2efb8da927e98bf0063d41229985eb2159b"
     },
     {
+      "id": "4658a80fd174730b627e195c3386e3417b2bc82fb216f2218c5b0d5df3de1968",
+      "url": "https://media.ormos.uk/46/58/4658a80fd174730b627e195c3386e3417b2bc82fb216f2218c5b0d5df3de1968.mp3",
+      "title": "The Magic Story Podcast: The Church of Serra",
+      "published": "2018-05-10",
+      "duration_seconds": 1848.6,
+      "description": "In Part 4 of 5 of a series on Dominaria, Kelly and Ethan explore the angelic religion inspired by the Planeswalker Serra.",
+      "original_urls": [
+        "http://media.wizards.com/2018/podcasts/magic/MSPodcast_20180510_d8axGQ5.mp3",
+        "https://media.wizards.com/2018/podcasts/magic/MSPodcast_20180510_d8axGQ5.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2018/podcasts/magic/MSPodcast_20180510_d8axGQ5.mp3",
+      "locale": "en-US",
+      "filename": "MSPodcast_20180510_d8axGQ5.mp3",
+      "article_ids": [],
+      "text_sha256": "ec35e4a5e4363d3b04751f91ff7ddc684e63d7d594a37eb4925266094e8a3dfa",
+      "vtt_sha256": "f662e33898aa740228bdc9b436f932a45e1153ec9903e2efac0109e7fea92c7c",
+      "publication_evidence": {
+        "rule": "wizards_podcast_listing",
+        "capture_id": 1113705,
+        "wayback_url": "https://web.archive.org/web/20180521115001/https://magic.wizards.com/en/articles/media/podcasts",
+        "sha256": "5c349bf1cbf0715fc4724761c6e99080ab8061b7c8469c534a4efce18c0954cd",
+        "original_audio_url": "http://media.wizards.com/2018/podcasts/magic/MSPodcast_20180510_d8axGQ5.mp3"
+      }
+    },
+    {
       "id": "c256bc4a42a9a3da6d8e2cc286ffed0a65b70ff1571e284ddffda17c46afee75",
       "url": "https://media.ormos.uk/c2/56/c256bc4a42a9a3da6d8e2cc286ffed0a65b70ff1571e284ddffda17c46afee75.mp3",
       "title": "#535: Constructive Criticism",
@@ -17350,6 +17449,31 @@
       ],
       "text_sha256": "9adf765e963763a8984d3fba884cf7be08e214025d4ad8e16469a7af3a82ad48",
       "vtt_sha256": "60964d2cad3c1e976560bf20205afc4304d40fcac25e1784dfec9086cb5bb75b"
+    },
+    {
+      "id": "673835ab553c4416e6aa36f841cb7d99e955444fe9ebd60b6033b49c9be0bcb7",
+      "url": "https://media.ormos.uk/67/38/673835ab553c4416e6aa36f841cb7d99e955444fe9ebd60b6033b49c9be0bcb7.mp3",
+      "title": "The Magic Story Podcast: Otaria and the Cabal",
+      "published": "2018-05-17",
+      "duration_seconds": 2034.0,
+      "description": "In Part 5 of 5 of a series on Dominaria, Kelly and Ethan look at the history of the Cabal, the evil that is spreading throughout Dominaria.",
+      "original_urls": [
+        "http://media.wizards.com/2018/podcasts/magic/MSPodcast_20180517_j9mnR2.mp3",
+        "https://media.wizards.com/2018/podcasts/magic/MSPodcast_20180517_j9mnR2.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2018/podcasts/magic/MSPodcast_20180517_j9mnR2.mp3",
+      "locale": "en-US",
+      "filename": "MSPodcast_20180517_j9mnR2.mp3",
+      "article_ids": [],
+      "text_sha256": "0b2617abc3d31f6b40333272806d590b85752894aec0a02e0b85b10c73a063ea",
+      "vtt_sha256": "938d94336d815c6710bfc2e3d0ce5286de9cb4c425630e6704468466f40824db",
+      "publication_evidence": {
+        "rule": "wizards_podcast_listing",
+        "capture_id": 1113705,
+        "wayback_url": "https://web.archive.org/web/20180521115001/https://magic.wizards.com/en/articles/media/podcasts",
+        "sha256": "5c349bf1cbf0715fc4724761c6e99080ab8061b7c8469c534a4efce18c0954cd",
+        "original_audio_url": "http://media.wizards.com/2018/podcasts/magic/MSPodcast_20180517_j9mnR2.mp3"
+      }
     },
     {
       "id": "78119057d96270bcb523d463f290df5bfef70a52c71fe3da3c777c21312a80bf",
