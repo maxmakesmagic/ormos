@@ -71,9 +71,12 @@ def test_podcast_playback_routes(
         f'href="{_ORIGINAL_URL}?download={version}" download="grand-prix-example.mp3"'
         in page
     )
-    captions = f"podcast-transcripts/{_STEM}.en-US.{podcast_record['vtt_sha256']}.vtt"
-    assert f'href="/{captions}"' in page
+    stem = f"assets/podcast-transcripts/{_STEM}.en-US"
+    captions = f"{stem}.{podcast_record['vtt_sha256']}.vtt"
+    text = f"{stem}.{podcast_record['text_sha256']}.txt"
+    assert f'href="/{captions}" download=""' in page
     assert (output / captions).is_file()
+    assert (output / text).read_bytes() == b"The final round."
 
 
 @pytest.mark.parametrize(
