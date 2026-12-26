@@ -367,7 +367,8 @@ class Site:
                     slug = "index"
                 else:
                     slug = source.relative_to(features).with_suffix("").as_posix()
-                    target = route(f"{path}/{slug}")
+                    # A section index stays in this minisite and uses its folder URL.
+                    target = route(f"{path}/{slug.removesuffix('/index')}")
                 targets.add(target)
                 self.content_page(
                     "standalone.html",

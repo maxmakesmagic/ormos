@@ -1,6 +1,6 @@
 # Author Profile: Scott McGough
 
-[Books](/books) · Wizards of the Coast · [January 21, 2002](https://web.archive.org/web/20020614131209/http://www.wizards.com/books/main.asp?x=archives/magic_archive,2&b=magic)
+[Books](/books) · [Author biography](/books/bio/scott-mcgough) · Wizards of the Coast · [January 21, 2002](https://web.archive.org/web/20020614131209/http://www.wizards.com/books/main.asp?x=archives/magic_archive,2&b=magic)
 
 <img class="archive-float-left" src="https://i.ormos.uk/59/ce/59ce3e02d4fad86a5f795b65a14be630c12d254bcf4f1d0c4e1460ee19794364.jpg" width="180" height="240" alt="Chainer&#x27;s Torment"> Scott McGough tells us a bit about his novel <em>[Chainer's Torment](/sets/torment/story),</em> his influences, and what to expect from him in the next year or so.
 

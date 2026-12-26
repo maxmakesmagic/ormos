@@ -212,6 +212,8 @@ The archive builder publishes the page at `/<slug>` with the shared archive layo
 
 For a minisite with several pages, put the menu in `sites/<slug>.md` and each feature in `sites/<slug>/<feature>.md`. Only the menu appears in the Minisites directory. Link to each feature at `/<slug>/<feature>` and add its path to the search plan.
 
+For a section within a minisite, put `index.md` in the section folder. For example, [the author directory](../sites/books/bio/index.md) appears at `/books/bio` and shares the Books stylesheet. Add `/books/bio` to the search plan. Only Books appears in the Minisites directory.
+
 To put a minisite inside another section, give the menu and its directory the same name. For example, [Encyclopedia Dominia](../sites/the-duelist/encyclopedia-dominia.md) has its own directory at `sites/the-duelist/encyclopedia-dominia/`. Its menu appears at `/the-duelist/encyclopedia-dominia`.
 
 To embed a video, use a `<video>` element with `controls playsinline preload="metadata"` and an `aria-label`. Point `src` at the MP4 on `media.ormos.uk`. See the [Odyssey trailer](../sites/magic-odyssey/trailer-hi.md).
