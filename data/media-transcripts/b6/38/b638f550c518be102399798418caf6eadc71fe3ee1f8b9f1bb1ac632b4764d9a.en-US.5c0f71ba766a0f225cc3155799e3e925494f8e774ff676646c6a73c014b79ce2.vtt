@@ -1,0 +1,1864 @@
+WEBVTT
+
+00:00:00.720 --> 00:00:02.720
+<v Ethan Fleischer>Welcome to the Magic Story Podcast.</v>
+
+00:00:02.720 --> 00:00:04.080
+<v Ethan Fleischer>I'm Ethan Fleischer.</v>
+
+00:00:04.080 --> 00:00:05.360
+<v Kelly Digges>And I'm Kelly Digges.</v>
+
+00:00:05.360 --> 00:00:07.120
+<v Ethan Fleischer>I'm one of the designers.</v>
+
+00:00:07.120 --> 00:00:09.920
+<v Ethan Fleischer>I ran the exploratory design team for Dominaria.</v>
+
+00:00:09.920 --> 00:00:12.640
+<v Ethan Fleischer>Kelly is on the worldbuilding team.</v>
+
+00:00:12.640 --> 00:00:18.240
+<v Kelly Digges>Yeah. Now, Ethan also did a lot of work on the worldbuilding and knows</v>
+
+00:00:18.240 --> 00:00:22.640
+<v Kelly Digges>more about some big chunks of Dominaria's geography in particular than I do.</v>
+
+00:00:22.640 --> 00:00:24.880
+<v Kelly Digges>And I like to think I know a fair amount.</v>
+
+00:00:24.880 --> 00:00:27.110
+<v Ethan Fleischer>That's why I get to be on this podcast.</v>
+
+00:00:27.280 --> 00:00:28.000
+<v Kelly Digges>That is right.</v>
+
+00:00:28.000 --> 00:00:33.200
+<v Ethan Fleischer>Oh, I should mention this is part two of our five-part series on Dominaria.</v>
+
+00:00:33.200 --> 00:00:35.510
+<v Kelly Digges>So, Ethan, you were on the</v>
+
+00:00:35.920 --> 00:00:41.990
+<v Kelly Digges>World Guide Writing team and really sunk your teeth into a couple particular</v>
+
+00:00:42.190 --> 00:00:43.710
+<v Kelly Digges>portions of the globe.</v>
+
+00:00:43.710 --> 00:00:47.470
+<v Kelly Digges>One of the ones that you did the most detailed work on was the continent of Terisiare.</v>
+
+00:00:47.470 --> 00:00:52.910
+<v Ethan Fleischer>Right, Terisiare, which is the setting of a lot of the early Magic sets: Antiquities,</v>
+
+00:00:52.910 --> 00:00:56.500
+<v Ethan Fleischer>The Dark, Ice Age, Alliances,</v>
+
+00:00:56.510 --> 00:00:59.710
+<v Ethan Fleischer>and then Coldsnap was a bit later.</v>
+
+00:00:59.710 --> 00:01:04.430
+<v Ethan Fleischer>But and then obviously we go there a little bit in Invasion and Time Spiral and stuff.</v>
+
+00:01:04.430 --> 00:01:09.790
+<v Ethan Fleischer>But the exciting thing for me is how much time passed in between all those sets.</v>
+
+00:01:09.790 --> 00:01:13.790
+<v Ethan Fleischer>And so when I started working on it, I started to realize that, like, you know,</v>
+
+00:01:13.790 --> 00:01:19.310
+<v Ethan Fleischer>it would be really interesting if I had a map of Terisiare during the Brothers' War and a</v>
+
+00:01:19.310 --> 00:01:23.710
+<v Ethan Fleischer>map of Terisiare during the Ice Age and a map of Terisiare in modern times.</v>
+
+00:01:23.710 --> 00:01:28.260
+<v Ethan Fleischer>And I overlaid them and looked at like where the different things were.</v>
+
+00:01:29.030 --> 00:01:31.670
+<v Ethan Fleischer>Is the capital of Argive important?</v>
+
+00:01:31.670 --> 00:01:35.020
+<v Ethan Fleischer>Like, does it turn out that it's in the same place where</v>
+
+00:01:35.910 --> 00:01:37.590
+<v Ethan Fleischer>the capital of Kjeldor is?</v>
+
+00:01:37.590 --> 00:01:39.020
+<v Ethan Fleischer>Yes, yes, it did.</v>
+
+00:01:39.030 --> 00:01:43.110
+<v Ethan Fleischer>Interesting. So all these cities were built on top of the ruins of each other,</v>
+
+00:01:43.110 --> 00:01:44.950
+<v Ethan Fleischer>just like real ancient cities.</v>
+
+00:01:44.950 --> 00:01:47.830
+<v Ethan Fleischer>And it was very interesting to dig my teeth into that.</v>
+
+00:01:47.830 --> 00:01:50.700
+<v Kelly Digges>This is where it's good to mention, I think, to bear in mind that</v>
+
+00:01:51.270 --> 00:01:54.380
+<v Kelly Digges>sorry, but Dominaria is not a real place.</v>
+
+00:01:55.270 --> 00:01:59.740
+<v Kelly Digges>There's no real actual Dominaria where those things you just said are true.</v>
+
+00:01:59.830 --> 00:02:05.830
+<v Kelly Digges>The reason that that is true is through the diligent work of prior creative teams,</v>
+
+00:02:05.830 --> 00:02:09.030
+<v Kelly Digges>most particularly Pete Venters, head of the continuity team,</v>
+
+00:02:09.030 --> 00:02:12.630
+<v Kelly Digges>who made the globe that we talked about last week, this globe of Dominaria,</v>
+
+00:02:12.630 --> 00:02:13.610
+<v Kelly Digges>a custom-made globe.</v>
+
+00:02:13.610 --> 00:02:16.090
+<v Kelly Digges>I know that when Pete first came onto Continuity,</v>
+
+00:02:16.090 --> 00:02:21.450
+<v Kelly Digges>the canonical map of Terisiare was what he and I both independently called the potato map.</v>
+
+00:02:21.450 --> 00:02:24.250
+<v Kelly Digges>And so he set about kind of whipping that into shape.</v>
+
+00:02:24.250 --> 00:02:28.490
+<v Kelly Digges>And if you look at the various maps of Terisiare in various eras as the, you know,</v>
+
+00:02:28.490 --> 00:02:34.570
+<v Kelly Digges>empires rise and fall, sea levels rise and fall, glaciers, you know, retreat and expand,</v>
+
+00:02:34.570 --> 00:02:38.970
+<v Kelly Digges>all of the coastlines line up because everyone was looking at this globe.</v>
+
+00:02:38.970 --> 00:02:40.970
+<v Kelly Digges>This globe was and is, by the way,</v>
+
+00:02:40.970 --> 00:02:45.530
+<v Kelly Digges>the canonical source of geographical information about Dominaria.</v>
+
+00:02:45.530 --> 00:02:47.850
+<v Kelly Digges>And it's really, really cool.</v>
+
+00:02:47.850 --> 00:02:53.530
+<v Kelly Digges>One of the things I love in worldbuilding is when people do dig that deep and build that</v>
+
+00:02:53.530 --> 00:02:57.850
+<v Kelly Digges>thoroughly to remain consistent in a way that feels like a real world, even though, again,</v>
+
+00:02:57.850 --> 00:02:58.810
+<v Kelly Digges>it's not.</v>
+
+00:02:58.810 --> 00:03:02.820
+<v Ethan Fleischer>So in a lot of ways, Terisiare, the continent of Terisiare,</v>
+
+00:03:02.820 --> 00:03:04.980
+<v Ethan Fleischer>because of how much history it's had,</v>
+
+00:03:04.980 --> 00:03:07.460
+<v Ethan Fleischer>feels more like a real place than anywhere else in Dominaria.</v>
+
+00:03:07.460 --> 00:03:11.540
+<v Ethan Fleischer>It's had these waves of migration from different directions and different people from</v>
+
+00:03:11.540 --> 00:03:13.860
+<v Ethan Fleischer>different cultures over the years.</v>
+
+00:03:13.860 --> 00:03:16.100
+<v Ethan Fleischer>And yeah, the coastline's changed.</v>
+
+00:03:16.100 --> 00:03:18.980
+<v Ethan Fleischer>I figured out like what's underwater, what's not underwater.</v>
+
+00:03:18.980 --> 00:03:23.860
+<v Ethan Fleischer>Because we weren't really able to use much of that research in the art book or in the set</v>
+
+00:03:23.860 --> 00:03:28.900
+<v Ethan Fleischer>even, there's very few cards set in Terisiare and so and the art book is kind of reflective</v>
+
+00:03:28.900 --> 00:03:30.660
+<v Ethan Fleischer>of what ended up in the set.</v>
+
+00:03:30.660 --> 00:03:34.660
+<v Ethan Fleischer>So I thought it would be great to be able to share some of that fun stuff with you guys and</v>
+
+00:03:34.660 --> 00:03:39.220
+<v Ethan Fleischer>just kind of talk through the history of this continent where so many important events</v>
+
+00:03:39.220 --> 00:03:44.800
+<v Ethan Fleischer>happened. So the earliest civilizations that we know about in Dominaria actually</v>
+
+00:03:44.800 --> 00:03:46.640
+<v Ethan Fleischer>aren't even human civilizations.</v>
+
+00:03:46.640 --> 00:03:48.720
+<v Ethan Fleischer>There were dragons that ruled the earth.</v>
+
+00:03:48.720 --> 00:03:54.080
+<v Ethan Fleischer>These would be the first the Elder Dragons, Nicol Bolas and his relatives,</v>
+
+00:03:54.080 --> 00:03:56.720
+<v Ethan Fleischer>and then later the Primeval Dragons.</v>
+
+00:03:56.720 --> 00:03:59.990
+<v Kelly Digges>Right, Darigaaz and Crosis and that gang.</v>
+
+00:04:00.320 --> 00:04:02.870
+<v Ethan Fleischer>So they ruled over everyone.</v>
+
+00:04:02.880 --> 00:04:06.000
+<v Ethan Fleischer>There were some races that existed before humanity.</v>
+
+00:04:06.000 --> 00:04:10.480
+<v Ethan Fleischer>The elves and the dwarves, for instance, were around before humans ever showed up.</v>
+
+00:04:10.480 --> 00:04:15.910
+<v Ethan Fleischer>Early on, the Primevals ruled over everyone very cruelly, and eventually</v>
+
+00:04:16.230 --> 00:04:19.990
+<v Ethan Fleischer>they were overthrown by this group of wizards called the Numena.</v>
+
+00:04:19.990 --> 00:04:21.830
+<v Kelly Digges>Where on the timeline are we at this point?</v>
+
+00:04:21.830 --> 00:04:24.220
+<v Ethan Fleischer>We're probably around, well let's see.</v>
+
+00:04:24.230 --> 00:04:27.670
+<v Ethan Fleischer>The usual dating system is called Argivian Reckoning,</v>
+
+00:04:27.670 --> 00:04:30.870
+<v Ethan Fleischer>which is based on the birth year of Urza and Mishra.</v>
+
+00:04:30.870 --> 00:04:34.230
+<v Kelly Digges>Right, who were born in the same year but not at the same time.</v>
+
+00:04:34.230 --> 00:04:38.230
+<v Ethan Fleischer>Right, I believe Urza was born on the first day of the year and Mishra was born on the last</v>
+
+00:04:38.230 --> 00:04:39.260
+<v Ethan Fleischer>day of the year.</v>
+
+00:04:39.670 --> 00:04:45.510
+<v Ethan Fleischer>So we're about 16,000 years before the birth of Urza and Mishra.</v>
+
+00:04:45.510 --> 00:04:47.750
+<v Ethan Fleischer>I'm sorry, 17,000.</v>
+
+00:04:47.750 --> 00:04:50.380
+<v Ethan Fleischer>They trapped the Primeval Dragons.</v>
+
+00:04:50.380 --> 00:04:54.460
+<v Ethan Fleischer>At this point, I'm not really sure what the Elder Dragons were up to,</v>
+
+00:04:54.460 --> 00:04:56.300
+<v Ethan Fleischer>but they're still around somewhere.</v>
+
+00:04:56.300 --> 00:04:59.420
+<v Ethan Fleischer>Yes. At this point, the Primevals have been ruling humanity.</v>
+
+00:04:59.420 --> 00:05:02.860
+<v Ethan Fleischer>The Numena stole their powers and trapped them.</v>
+
+00:05:02.860 --> 00:05:07.740
+<v Ethan Fleischer>And one of the places that one of them was trapped is in the present-day location of the</v>
+
+00:05:07.740 --> 00:05:09.420
+<v Ethan Fleischer>city of Argivia.</v>
+
+00:05:09.420 --> 00:05:12.290
+<v Ethan Fleischer>That's where Treva, I believe, was</v>
+
+00:05:12.860 --> 00:05:13.900
+<v Ethan Fleischer>trapped.</v>
+
+00:05:13.900 --> 00:05:19.660
+<v Ethan Fleischer>So there was a monastery built on top of the underground vault where she was buried.</v>
+
+00:05:19.660 --> 00:05:21.660
+<v Ethan Fleischer>Eventually a library was built there.</v>
+
+00:05:21.660 --> 00:05:24.140
+<v Ethan Fleischer>The Phyrexians destroyed it.</v>
+
+00:05:24.140 --> 00:05:25.730
+<v Ethan Fleischer>And then later,</v>
+
+00:05:26.300 --> 00:05:31.580
+<v Ethan Fleischer>Rith and the other dragons came and brought Treva out of there where she wreaked havoc</v>
+
+00:05:31.580 --> 00:05:33.180
+<v Ethan Fleischer>briefly during the invasion.</v>
+
+00:05:33.180 --> 00:05:36.690
+<v Kelly Digges>Right, and that was during the Planeshift novel, which elaborated on</v>
+
+00:05:37.260 --> 00:05:39.420
+<v Kelly Digges>a lot of the history of the Primeval Dragons.</v>
+
+00:05:39.420 --> 00:05:42.750
+<v Kelly Digges>Right. So, a quick note for the obsessive timeline keepers,</v>
+
+00:05:42.750 --> 00:05:47.550
+<v Kelly Digges>there have been a couple different dates given for the Primeval Dragons' rule.</v>
+
+00:05:47.550 --> 00:05:51.550
+<v Kelly Digges>We're more or less using the dates that come from the Legions novel.</v>
+
+00:05:51.550 --> 00:05:53.870
+<v Kelly Digges>That is the more recent source than others,</v>
+
+00:05:53.870 --> 00:05:57.870
+<v Kelly Digges>and it meshes best with what we know of some of Dominaria's later history.</v>
+
+00:05:57.870 --> 00:06:03.070
+<v Ethan Fleischer>Yeah, it makes it so that the Primeval Dragons aren't ruling at the same time that the</v>
+
+00:06:03.070 --> 00:06:04.750
+<v Ethan Fleischer>Thran Empire existed.</v>
+
+00:06:04.750 --> 00:06:08.270
+<v Ethan Fleischer>That would be weird if there were dragons ruling over the Thran Empire,</v>
+
+00:06:08.270 --> 00:06:12.030
+<v Ethan Fleischer>because that's certainly not reflected in anything that I know about.</v>
+
+00:06:12.030 --> 00:06:13.550
+<v Kelly Digges>Which brings us to the Thran Empire.</v>
+
+00:06:13.550 --> 00:06:17.150
+<v Ethan Fleischer>Right. So, Terisiare was inhabited by humans and elves and dwarves,</v>
+
+00:06:17.150 --> 00:06:19.390
+<v Ethan Fleischer>and then these Thran came in.</v>
+
+00:06:19.390 --> 00:06:22.820
+<v Ethan Fleischer>These were some different people that migrated in, probably</v>
+
+00:06:23.150 --> 00:06:23.700
+<v Ethan Fleischer>from</v>
+
+00:06:24.110 --> 00:06:24.750
+<v Ethan Fleischer>the east.</v>
+
+00:06:24.750 --> 00:06:26.250
+<v Kelly Digges>The Thran were human.</v>
+
+00:06:26.250 --> 00:06:27.530
+<v Ethan Fleischer>They were humans, yes.</v>
+
+00:06:27.530 --> 00:06:31.930
+<v Ethan Fleischer>They were an ethnic group of humans from probably somewhere in the east.</v>
+
+00:06:31.930 --> 00:06:37.370
+<v Ethan Fleischer>They kind of pushed the elves and dwarves out and they built a great empire.</v>
+
+00:06:37.370 --> 00:06:41.450
+<v Ethan Fleischer>They carved out this huge empire that covered about two-thirds of the continent of</v>
+
+00:06:41.450 --> 00:06:42.490
+<v Ethan Fleischer>Terisiare.</v>
+
+00:06:42.490 --> 00:06:44.250
+<v Ethan Fleischer>They had eight great cities.</v>
+
+00:06:44.250 --> 00:06:46.970
+<v Ethan Fleischer>There were eight patriarchs of the Thran,</v>
+
+00:06:46.970 --> 00:06:52.570
+<v Ethan Fleischer>and each of them founded a city or took over a city that was already there, perhaps.</v>
+
+00:06:52.570 --> 00:06:56.480
+<v Ethan Fleischer>And there was a frontier in the west where there were other people.</v>
+
+00:06:56.570 --> 00:06:59.200
+<v Ethan Fleischer>But yeah, they ruled over</v>
+
+00:06:59.610 --> 00:07:01.090
+<v Ethan Fleischer>most of the continent.</v>
+
+00:07:01.090 --> 00:07:03.010
+<v Ethan Fleischer>They even had colonies in other places.</v>
+
+00:07:03.010 --> 00:07:05.250
+<v Ethan Fleischer>So we've seen like the Thran Mana Rig, I think,</v>
+
+00:07:05.250 --> 00:07:11.170
+<v Ethan Fleischer>is probably the most notable example of some sort of Thran facility way out over in Shiv,</v>
+
+00:07:11.170 --> 00:07:13.250
+<v Ethan Fleischer>which was thousands and thousands of miles away.</v>
+
+00:07:13.250 --> 00:07:15.880
+<v Ethan Fleischer>So the Thran had very good</v>
+
+00:07:16.610 --> 00:07:18.530
+<v Ethan Fleischer>transportation capabilities.</v>
+
+00:07:18.530 --> 00:07:20.370
+<v Ethan Fleischer>They could travel vast distances.</v>
+
+00:07:20.370 --> 00:07:23.330
+<v Ethan Fleischer>There was a Thran colony founded in Caliman.</v>
+
+00:07:23.330 --> 00:07:26.760
+<v Ethan Fleischer>We saw some of their artifacts in the Portal Second Age set.</v>
+
+00:07:27.010 --> 00:07:31.490
+<v Ethan Fleischer>And we've seen various other evidence of Thran society elsewhere.</v>
+
+00:07:31.490 --> 00:07:34.450
+<v Ethan Fleischer>And there were other civilizations elsewhere in the world also.</v>
+
+00:07:34.450 --> 00:07:37.410
+<v Kelly Digges>None of them were as technologically advanced as the Thran.</v>
+
+00:07:37.410 --> 00:07:39.810
+<v Ethan Fleischer>The Thran specialized in artifacts.</v>
+
+00:07:39.810 --> 00:07:45.160
+<v Kelly Digges>Yeah. It's worth noting that the culture of Zhalfir is almost as old as the Thran culture.</v>
+
+00:07:45.490 --> 00:07:51.080
+<v Kelly Digges>And they mastered the use of magic in a wizardly way long before the Thran did.</v>
+
+00:07:51.590 --> 00:07:55.590
+<v Kelly Digges>They found the division of magic into five colors and created these these disciplines based</v>
+
+00:07:55.590 --> 00:07:57.350
+<v Kelly Digges>on that long before the Thran did.</v>
+
+00:07:57.350 --> 00:08:01.670
+<v Kelly Digges>The Thran instead were treating all mana kind of the same and capturing it in these</v>
+
+00:08:01.670 --> 00:08:02.950
+<v Kelly Digges>powerstones.</v>
+
+00:08:02.950 --> 00:08:05.670
+<v Ethan Fleischer>Right, they didn't channel mana the way a wizard would do.</v>
+
+00:08:05.670 --> 00:08:07.990
+<v Ethan Fleischer>Yes, they would capture magic, mana,</v>
+
+00:08:07.990 --> 00:08:11.830
+<v Ethan Fleischer>and powerstones and then use those powerstones to power their machines.</v>
+
+00:08:11.830 --> 00:08:14.550
+<v Ethan Fleischer>Right. So then there was a huge war.</v>
+
+00:08:14.550 --> 00:08:17.260
+<v Ethan Fleischer>There was a Thran named Yawgmoth</v>
+
+00:08:17.590 --> 00:08:23.430
+<v Ethan Fleischer>basically took power in the capital of Halcyon and got a hold of a planar</v>
+
+00:08:23.430 --> 00:08:29.350
+<v Ethan Fleischer>portal to Phyrexia and started bringing people there and turning them into cyborg</v>
+
+00:08:29.350 --> 00:08:32.550
+<v Ethan Fleischer>zombies. And so then there was a big fight.</v>
+
+00:08:32.550 --> 00:08:33.910
+<v Kelly Digges>Yep, that's bad.</v>
+
+00:08:33.910 --> 00:08:34.790
+<v Kelly Digges>That's bad.</v>
+
+00:08:34.790 --> 00:08:37.430
+<v Ethan Fleischer>So at the climax of this battle,</v>
+
+00:08:37.430 --> 00:08:43.350
+<v Ethan Fleischer>Yawgmoth bombed all eight of the Thran cities with aerial bombardment and destroyed them.</v>
+
+00:08:43.350 --> 00:08:48.470
+<v Ethan Fleischer>And he and his followers escaped into Phyrexia, where they remained for millennia,</v>
+
+00:08:48.470 --> 00:08:54.630
+<v Ethan Fleischer>constantly trying to get back to Dominaria, which was their original homeland.</v>
+
+00:08:54.630 --> 00:08:59.910
+<v Kelly Digges>And the destruction of Halcyon in particular is immortalized in a Thran metal engraving on</v>
+
+00:08:59.910 --> 00:09:01.820
+<v Kelly Digges>the card Fall of the Thran.</v>
+
+00:09:01.830 --> 00:09:06.680
+<v Kelly Digges>And then you've also got Evra, Halcyon Witness, this kind of avatar thing</v>
+
+00:09:07.330 --> 00:09:11.250
+<v Kelly Digges>that witnessed the demise of Thran civilization at Halcyon.</v>
+
+00:09:11.250 --> 00:09:15.730
+<v Kelly Digges>So there are echoes even way back, you know, almost 10,000 years later,</v>
+
+00:09:15.730 --> 00:09:17.810
+<v Kelly Digges>of those apocalyptic events.</v>
+
+00:09:17.810 --> 00:09:20.450
+<v Kelly Digges>I'd say it was Dominaria's first apocalypse, but it probably wasn't.</v>
+
+00:09:20.450 --> 00:09:22.210
+<v Kelly Digges>I'm sure the dragons had some apocalypse.</v>
+
+00:09:22.210 --> 00:09:25.970
+<v Ethan Fleischer>They probably did. They seem like just the sort of people who would cause apocalypses.</v>
+
+00:09:25.970 --> 00:09:30.130
+<v Ethan Fleischer>They sure do. So we see some other people move in around this period,</v>
+
+00:09:30.130 --> 00:09:32.290
+<v Ethan Fleischer>either before or after the Thran.</v>
+
+00:09:32.290 --> 00:09:36.770
+<v Ethan Fleischer>One of the most notable groups to come into Terisiare at this point are the Fallaji.</v>
+
+00:09:36.770 --> 00:09:38.770
+<v Ethan Fleischer>These are desert dwellers.</v>
+
+00:09:38.770 --> 00:09:41.490
+<v Ethan Fleischer>Some of them are nomads, some of them found cities,</v>
+
+00:09:41.490 --> 00:09:46.050
+<v Ethan Fleischer>but the interior of the continent is very arid and hot.</v>
+
+00:09:46.050 --> 00:09:48.610
+<v Ethan Fleischer>And so they live there mostly.</v>
+
+00:09:48.610 --> 00:09:54.380
+<v Ethan Fleischer>And then along the eastern coasts come some new seafaring people who found</v>
+
+00:09:54.390 --> 00:10:00.300
+<v Ethan Fleischer>cities like Penregon, the capital of Argive, and Korlis, maybe</v>
+
+00:10:01.110 --> 00:10:01.990
+<v Ethan Fleischer>Kroog.</v>
+
+00:10:01.990 --> 00:10:07.510
+<v Ethan Fleischer>So you have these seafaring merchant kind of types and these desert</v>
+
+00:10:07.510 --> 00:10:11.190
+<v Ethan Fleischer>dwellers. They have an uneasy peace.</v>
+
+00:10:11.190 --> 00:10:13.270
+<v Ethan Fleischer>Sometimes war breaks out between them.</v>
+
+00:10:13.270 --> 00:10:15.270
+<v Ethan Fleischer>Sometimes somebody does a land grab.</v>
+
+00:10:15.270 --> 00:10:21.030
+<v Ethan Fleischer>But the thing that really sets things off are these two Argivian brothers named Urza</v>
+
+00:10:21.030 --> 00:10:21.910
+<v Ethan Fleischer>and Mishra.</v>
+
+00:10:21.910 --> 00:10:25.590
+<v Kelly Digges>Yeah, and the Brothers' War or The Antiquities War between Urza and Mishra,</v>
+
+00:10:25.590 --> 00:10:30.450
+<v Kelly Digges>even if you knew nothing else about Magic Story, you know, in 1995 or whatever,</v>
+
+00:10:30.450 --> 00:10:33.010
+<v Kelly Digges>when I started playing, if you knew one thing about Magic Story,</v>
+
+00:10:33.010 --> 00:10:34.370
+<v Kelly Digges>that was the thing you knew.</v>
+
+00:10:34.370 --> 00:10:39.010
+<v Kelly Digges>Yeah, I didn't know much about it at all, but I still named my hamsters Urza and Mishra.</v>
+
+00:10:39.010 --> 00:10:42.690
+<v Kelly Digges>Nice. One of them was kind of spunkier, and one of them was a little more dull.</v>
+
+00:10:42.690 --> 00:10:44.690
+<v Kelly Digges>And I knew that I knew somehow, I don't know how,</v>
+
+00:10:44.690 --> 00:10:49.560
+<v Kelly Digges>but I just kind of had divined from somewhere that Urza had won the Brothers' War.</v>
+
+00:10:49.570 --> 00:10:52.120
+<v Kelly Digges>So I named the spunkier hamster Urza.</v>
+
+00:10:52.370 --> 00:10:54.610
+<v Kelly Digges>He did not survive their first escape attempt,</v>
+
+00:10:54.610 --> 00:11:00.290
+<v Kelly Digges>and it turned out that Mishra was a mastermind of escape and a zombie hamster who survived</v>
+
+00:11:00.290 --> 00:11:05.320
+<v Kelly Digges>crippling injuries and was just a complete terror creature.</v>
+
+00:11:05.490 --> 00:11:10.040
+<v Kelly Digges>So kind of appropriate, except for the part where Urza died early.</v>
+
+00:11:10.440 --> 00:11:12.040
+<v Kelly Digges>Anyway, sorry, that was my hamster story.</v>
+
+00:11:12.040 --> 00:11:17.560
+<v Ethan Fleischer>Yeah, well, how it ended up was Mishra ended up being enslaved by the Fallaji, actually,</v>
+
+00:11:17.560 --> 00:11:22.120
+<v Ethan Fleischer>but he rose within the ranks due to his great abilities at artifice,</v>
+
+00:11:22.120 --> 00:11:24.440
+<v Ethan Fleischer>aided by this powerstone called the Weakstone.</v>
+
+00:11:24.440 --> 00:11:27.950
+<v Kelly Digges>Yeah, yeah. So Urza and Mishra traveled</v>
+
+00:11:28.360 --> 00:11:32.440
+<v Kelly Digges>into the Caves of Koilos with their mentor Tokasia.</v>
+
+00:11:32.440 --> 00:11:36.190
+<v Kelly Digges>The Caves of Koilos are another one of those places built on top of another place</v>
+
+00:11:36.600 --> 00:11:41.080
+<v Kelly Digges>that they were at the site of Halcyon, the Thran capital.</v>
+
+00:11:41.080 --> 00:11:44.360
+<v Kelly Digges>And they found this powerstone, and in fact, it was the powerstone that was holding shut</v>
+
+00:11:44.360 --> 00:11:49.560
+<v Kelly Digges>the gate to Phyrexia that was keeping Yawgmoth and his horrible cyborg zombie creatures,</v>
+
+00:11:49.560 --> 00:11:51.240
+<v Kelly Digges>the Phyrexians, from coming back.</v>
+
+00:11:51.240 --> 00:11:54.020
+<v Kelly Digges>So they took that, pulled it apart, split it between them,</v>
+
+00:11:54.020 --> 00:11:55.220
+<v Kelly Digges>the Mightstone and the Weakstone.</v>
+
+00:11:55.220 --> 00:11:56.580
+<v Ethan Fleischer>So Urza got the Mightstone.</v>
+
+00:11:56.580 --> 00:11:57.850
+<v Ethan Fleischer>I think he named them.</v>
+
+00:11:57.860 --> 00:11:59.380
+<v Kelly Digges>He probably did. He probably did.</v>
+
+00:11:59.380 --> 00:12:00.250
+<v Kelly Digges>Yeah, and</v>
+
+00:12:00.740 --> 00:12:05.540
+<v Kelly Digges>that moment of them splitting the powerstone is shown on The Antiquities War.</v>
+
+00:12:05.540 --> 00:12:12.250
+<v Kelly Digges>So, you know, kind of emphasizing the fact that their enmity became inevitable</v>
+
+00:12:12.340 --> 00:12:13.140
+<v Kelly Digges>on that day.</v>
+
+00:12:13.140 --> 00:12:17.700
+<v Ethan Fleischer>Because they both wanted the other half and thought that the other half belonged to them by</v>
+
+00:12:17.700 --> 00:12:18.490
+<v Ethan Fleischer>right.</v>
+
+00:12:18.820 --> 00:12:21.220
+<v Ethan Fleischer>But yeah, Mishra fell in with the Fallaji.</v>
+
+00:12:21.220 --> 00:12:23.850
+<v Ethan Fleischer>Urza rose within the ranks of</v>
+
+00:12:24.340 --> 00:12:29.860
+<v Ethan Fleischer>the kingdom of Kroog, which eventually became part of a federation of nations that were</v>
+
+00:12:29.860 --> 00:12:31.220
+<v Ethan Fleischer>united against the Fallaji.</v>
+
+00:12:31.220 --> 00:12:34.250
+<v Ethan Fleischer>It was Argive and Korlis and Kroog.</v>
+
+00:12:34.520 --> 00:12:38.840
+<v Ethan Fleischer>Huge war. They exhausted all of the resources of the continent.</v>
+
+00:12:38.840 --> 00:12:40.360
+<v Ethan Fleischer>They mined up all the metal.</v>
+
+00:12:40.360 --> 00:12:42.040
+<v Ethan Fleischer>They cut down all the trees.</v>
+
+00:12:42.040 --> 00:12:43.720
+<v Ethan Fleischer>They were out of resources.</v>
+
+00:12:43.720 --> 00:12:48.990
+<v Ethan Fleischer>And so they turned their eyes to the island of Argoth, which was off the</v>
+
+00:12:49.560 --> 00:12:53.960
+<v Ethan Fleischer>southeastern coast, which was covered in beautiful forests.</v>
+
+00:12:53.960 --> 00:12:58.520
+<v Ethan Fleischer>They went there, they despoiled it, destroyed everything there,</v>
+
+00:12:58.520 --> 00:13:04.280
+<v Ethan Fleischer>and eventually Urza detonated an ancient magical artifact</v>
+
+00:13:04.280 --> 00:13:10.040
+<v Ethan Fleischer>called the Golgothian Sylex, which blew up the entire island that he was standing</v>
+
+00:13:10.040 --> 00:13:10.830
+<v Ethan Fleischer>on,</v>
+
+00:13:11.480 --> 00:13:16.200
+<v Ethan Fleischer>cracked the tectonic plates nearby, caused huge amounts of damage,</v>
+
+00:13:16.200 --> 00:13:19.640
+<v Ethan Fleischer>not only to the nearby continent of Terisiare,</v>
+
+00:13:19.640 --> 00:13:24.830
+<v Ethan Fleischer>but ultimately to the entire plane of Dominaria, which</v>
+
+00:13:25.160 --> 00:13:27.320
+<v Ethan Fleischer>we'll get to the results there shortly.</v>
+
+00:13:27.320 --> 00:13:33.160
+<v Kelly Digges>Yeah, yeah. That moment is depicted in kind of an abstract way on Urza's Ruinous Blast.</v>
+
+00:13:33.160 --> 00:13:35.080
+<v Kelly Digges>You see him detonating the Golgothian Sylex.</v>
+
+00:13:35.080 --> 00:13:36.760
+<v Kelly Digges>The Sylex itself is kind of mysterious.</v>
+
+00:13:36.760 --> 00:13:39.640
+<v Kelly Digges>My understanding, at least, is that it was already ancient when Urza found it.</v>
+
+00:13:39.640 --> 00:13:41.870
+<v Ethan Fleischer>Yeah, I do have a theory about it.</v>
+
+00:13:42.040 --> 00:13:46.190
+<v Ethan Fleischer>I believe it was made to destroy an empire, to wipe the slate clean.</v>
+
+00:13:46.200 --> 00:13:52.280
+<v Ethan Fleischer>And it has writing from various cultures on it, including Sumifans who live in Terisiare.</v>
+
+00:13:52.280 --> 00:13:55.400
+<v Ethan Fleischer>We haven't really talked about them too much yet, but we'll get to them a little later.</v>
+
+00:13:55.400 --> 00:13:58.600
+<v Ethan Fleischer>And also, it has Fallaji script on it as well.</v>
+
+00:13:58.600 --> 00:14:03.130
+<v Ethan Fleischer>So I believe that this was created by some of the people that lived to the west of the</v>
+
+00:14:03.130 --> 00:14:08.570
+<v Ethan Fleischer>Thran to destroy the Thran Empire, but Yawgmoth got to them before they did.</v>
+
+00:14:08.570 --> 00:14:10.090
+<v Kelly Digges>And so the Sylex was still there.</v>
+
+00:14:10.090 --> 00:14:14.250
+<v Ethan Fleischer>Yeah, it was just lying around waiting for somebody to blow up an empire with it.</v>
+
+00:14:14.250 --> 00:14:15.450
+<v Kelly Digges>Did it? Yep. Yep.</v>
+
+00:14:15.450 --> 00:14:17.850
+<v Kelly Digges>So that went very badly for Dominaria.</v>
+
+00:14:17.850 --> 00:14:22.970
+<v Kelly Digges>It fractured civilization on Terisiare, leading to this era known as the Dark Age,</v>
+
+00:14:22.970 --> 00:14:24.730
+<v Kelly Digges>shown in a set called The Dark.</v>
+
+00:14:24.730 --> 00:14:29.770
+<v Kelly Digges>During the Dark Age, a little bit after 400 Argivian Reckoning, Jodah is born.</v>
+
+00:14:29.770 --> 00:14:35.690
+<v Kelly Digges>Jodah is a direct descendant of Urza or possibly Mishra.</v>
+
+00:14:35.690 --> 00:14:37.610
+<v Ethan Fleischer>It's very, very ambiguous.</v>
+
+00:14:37.610 --> 00:14:39.440
+<v Kelly Digges>It's deliberately ambiguous.</v>
+
+00:14:39.450 --> 00:14:42.810
+<v Ethan Fleischer>The father of Urza's legal son is.</v>
+
+00:14:42.810 --> 00:14:45.300
+<v Kelly Digges>Yes. Urza and Mishra aren't even the only candidates.</v>
+
+00:14:45.300 --> 00:14:47.140
+<v Ethan Fleischer>It could have been Tawnos.</v>
+
+00:14:47.140 --> 00:14:49.220
+<v Kelly Digges>Tawnos, yeah. So Urza's apprentice.</v>
+
+00:14:49.220 --> 00:14:51.300
+<v Kelly Digges>Urza, not a great husband, it turns out.</v>
+
+00:14:51.300 --> 00:14:52.020
+<v Kelly Digges>Or a great husband.</v>
+
+00:14:52.020 --> 00:14:54.500
+<v Ethan Fleischer>Actually, we definitely know it wasn't Tawnos.</v>
+
+00:14:54.500 --> 00:14:55.770
+<v Ethan Fleischer>Yeah, that's right. Because</v>
+
+00:14:56.500 --> 00:14:58.900
+<v Ethan Fleischer>when Urza and Jodah finally meet,</v>
+
+00:14:58.900 --> 00:15:03.700
+<v Ethan Fleischer>Urza is able to perceive that they have some genes in common.</v>
+
+00:15:03.700 --> 00:15:09.380
+<v Kelly Digges>That's right, that's right. So Jodah is the oldest of the people who are still alive</v>
+
+00:15:09.380 --> 00:15:11.460
+<v Kelly Digges>on Dominaria today by a lot.</v>
+
+00:15:11.460 --> 00:15:13.540
+<v Kelly Digges>He's like 4,000 years old and then some.</v>
+
+00:15:13.540 --> 00:15:14.900
+<v Ethan Fleischer>Well, not counting Nicol Bolas.</v>
+
+00:15:14.900 --> 00:15:15.860
+<v Kelly Digges>Not counting Nicol Bolas.</v>
+
+00:15:15.860 --> 00:15:18.020
+<v Ethan Fleischer>So I guess he's not on Dominaria this minute.</v>
+
+00:15:18.020 --> 00:15:19.770
+<v Kelly Digges>Not right now, yeah.</v>
+
+00:15:19.860 --> 00:15:24.020
+<v Kelly Digges>But of the people who have cards in Dominaria this set, a lot of them are immortal,</v>
+
+00:15:24.020 --> 00:15:25.690
+<v Kelly Digges>but Jodah is the most.</v>
+
+00:15:25.700 --> 00:15:27.860
+<v Kelly Digges>The oldest. The oldest by far.</v>
+
+00:15:27.860 --> 00:15:31.160
+<v Kelly Digges>He's also by a long shot the closest living relative of Urza,</v>
+
+00:15:31.160 --> 00:15:35.800
+<v Kelly Digges>a great-grandson or possibly second cousin several times removed, depending.</v>
+
+00:15:35.800 --> 00:15:38.520
+<v Kelly Digges>Anyway, after the Dark Age, we have the Ice Age.</v>
+
+00:15:38.520 --> 00:15:44.040
+<v Ethan Fleischer>The Ice Age went on for a long time and sources differ a little bit about exactly how</v>
+
+00:15:44.040 --> 00:15:46.920
+<v Ethan Fleischer>the Sylex blast caused the Ice Age.</v>
+
+00:15:46.920 --> 00:15:49.960
+<v Ethan Fleischer>Some say that it changed the axial tilt of the planet.</v>
+
+00:15:49.960 --> 00:15:52.680
+<v Ethan Fleischer>Some say that it caused the mana to flow badly.</v>
+
+00:15:52.680 --> 00:15:56.120
+<v Ethan Fleischer>Something really bad happened to the environment as a result of the Sylex blast.</v>
+
+00:15:56.120 --> 00:15:58.520
+<v Kelly Digges>It may just have been more like a magical nuclear winter.</v>
+
+00:15:58.520 --> 00:15:59.800
+<v Kelly Digges>That's always how I've described it.</v>
+
+00:15:59.800 --> 00:16:01.240
+<v Ethan Fleischer>Yeah, that's good. I like that.</v>
+
+00:16:01.240 --> 00:16:06.280
+<v Ethan Fleischer>So Ice Age went on for thousands of years and it caused a lot of disruption.</v>
+
+00:16:06.280 --> 00:16:10.020
+<v Ethan Fleischer>A lot of people had to move because glaciers were coming and, you know,</v>
+
+00:16:10.020 --> 00:16:12.020
+<v Ethan Fleischer>Freezing out their food supplies and things.</v>
+
+00:16:12.020 --> 00:16:16.900
+<v Ethan Fleischer>So, you had people coming down into Terisiare from the Northland,</v>
+
+00:16:16.900 --> 00:16:18.820
+<v Ethan Fleischer>which was the north polar continent.</v>
+
+00:16:18.820 --> 00:16:21.140
+<v Ethan Fleischer>And that's why you have, you know, all these strange creatures.</v>
+
+00:16:21.140 --> 00:16:24.740
+<v Ethan Fleischer>Like, all of a sudden, woolly mammoths are here, and saber-toothed tigers are here,</v>
+
+00:16:24.740 --> 00:16:26.020
+<v Ethan Fleischer>and dinosaurs and stuff.</v>
+
+00:16:26.020 --> 00:16:27.220
+<v Ethan Fleischer>They used to live up there.</v>
+
+00:16:27.220 --> 00:16:28.420
+<v Kelly Digges>People named Bjorn.</v>
+
+00:16:28.420 --> 00:16:30.020
+<v Ethan Fleischer>Yeah, people with Nordic names.</v>
+
+00:16:30.020 --> 00:16:34.820
+<v Ethan Fleischer>Yes. And then we also had people coming from far away places like Sarpadia.</v>
+
+00:16:34.820 --> 00:16:39.220
+<v Ethan Fleischer>You had Icatian refugees coming all the way up, you know,</v>
+
+00:16:39.220 --> 00:16:45.430
+<v Ethan Fleischer>up north from the southern hemisphere and settling down in a kingdom called Storgard.</v>
+
+00:16:45.430 --> 00:16:52.310
+<v Ethan Fleischer>But eventually even Storgard was swallowed by the glaciers and a few brave Storgardians</v>
+
+00:16:52.310 --> 00:16:55.590
+<v Ethan Fleischer>set out and founded the kingdom of Kjeldor.</v>
+
+00:16:55.590 --> 00:16:57.830
+<v Kelly Digges>Kjeldor, which is distinct from Keld.</v>
+
+00:16:57.830 --> 00:17:03.190
+<v Kelly Digges>Right. There's actually an apology about that in one of the Ice Age novels.</v>
+
+00:17:03.190 --> 00:17:06.310
+<v Kelly Digges>I believe it's in The Eternal Ice by Jeff Grubb that begins,</v>
+
+00:17:06.310 --> 00:17:08.950
+<v Kelly Digges>History is not always kind to those who record it.</v>
+
+00:17:08.950 --> 00:17:14.070
+<v Ethan Fleischer>So yeah, we have a place called Kjeldor and a place called Keld.</v>
+
+00:17:14.070 --> 00:17:17.590
+<v Ethan Fleischer>We also have many, many characters whose name begins with J.</v>
+
+00:17:17.590 --> 00:17:20.710
+<v Kelly Digges>Yeah, yeah, just working on the set, trying to keep straight.</v>
+
+00:17:20.710 --> 00:17:25.180
+<v Kelly Digges>Jodah, Jhoira, Jaya, and Josu that we were all stuck with.</v>
+
+00:17:25.180 --> 00:17:27.740
+<v Kelly Digges>And there's a famous family from Terisiare.</v>
+
+00:17:27.740 --> 00:17:28.540
+<v Ethan Fleischer>Right, I was very excited.</v>
+
+00:17:28.540 --> 00:17:31.010
+<v Ethan Fleischer>I was like, can we put a Carthalion?</v>
+
+00:17:31.020 --> 00:17:31.980
+<v Ethan Fleischer>We have all these lineages.</v>
+
+00:17:31.980 --> 00:17:37.100
+<v Ethan Fleischer>We have an Umezawa, we have this descendant of Urza, we have Sisay's descendant.</v>
+
+00:17:37.100 --> 00:17:39.020
+<v Ethan Fleischer>Yep. And I was like, oh, can we put a Carthalion?</v>
+
+00:17:39.020 --> 00:17:41.820
+<v Ethan Fleischer>There are all these Carthalions in the old comic books.</v>
+
+00:17:41.820 --> 00:17:42.860
+<v Kelly Digges>I was willing to go for it.</v>
+
+00:17:42.860 --> 00:17:44.300
+<v Kelly Digges>I was like, yep, you know what?</v>
+
+00:17:44.300 --> 00:17:47.020
+<v Kelly Digges>That's going to make Ethan and like three other people super happy.</v>
+
+00:17:47.020 --> 00:17:48.300
+<v Kelly Digges>Hi, guys. You're probably listening.</v>
+
+00:17:48.300 --> 00:17:50.300
+<v Kelly Digges>Yeah. You know, that's great.</v>
+
+00:17:50.300 --> 00:17:54.300
+<v Kelly Digges>Let's do it. What kind of names do Carthalions have, Ethan?</v>
+
+00:17:54.300 --> 00:17:55.500
+<v Ethan Fleischer>Mostly starting with J.</v>
+
+00:17:55.500 --> 00:17:56.700
+<v Kelly Digges>They mostly start with J.</v>
+
+00:17:56.700 --> 00:17:57.730
+<v Kelly Digges>That's kind of the family.</v>
+
+00:17:57.740 --> 00:17:59.100
+<v Ethan Fleischer>Like one or two exceptions.</v>
+
+00:17:59.100 --> 00:18:01.980
+<v Ethan Fleischer>And just like all the famous ones that you've heard of start with J.</v>
+
+00:18:01.980 --> 00:18:03.500
+<v Kelly Digges>Yeah. So that was a no.</v>
+
+00:18:03.500 --> 00:18:04.380
+<v Kelly Digges>Maybe next time.</v>
+
+00:18:04.380 --> 00:18:06.610
+<v Ethan Fleischer>Yeah. Yeah. Too bad.</v>
+
+00:18:06.940 --> 00:18:07.740
+<v Ethan Fleischer>What else happened?</v>
+
+00:18:07.740 --> 00:18:10.020
+<v Ethan Fleischer>Oh, oh. Marit Lage.</v>
+
+00:18:10.020 --> 00:18:11.460
+<v Kelly Digges>Marit Lage.</v>
+
+00:18:11.460 --> 00:18:16.660
+<v Ethan Fleischer>So the location of where Marit Lage was buried was inside ice.</v>
+
+00:18:16.660 --> 00:18:17.780
+<v Kelly Digges>Well, let's hold on.</v>
+
+00:18:17.780 --> 00:18:19.300
+<v Ethan Fleischer>All right, you're right. What is Marit Lage?</v>
+
+00:18:19.300 --> 00:18:20.660
+<v Kelly Digges>What's the Lage? That's the obvious question.</v>
+
+00:18:20.660 --> 00:18:23.780
+<v Ethan Fleischer>Well, we don't know what Marit Lage is exactly.</v>
+
+00:18:23.780 --> 00:18:26.740
+<v Ethan Fleischer>We sure. But we do know a few things that Marit Lage is not.</v>
+
+00:18:26.740 --> 00:18:28.980
+<v Ethan Fleischer>Marit Lage is not a Planeswalker.</v>
+
+00:18:28.980 --> 00:18:31.210
+<v Ethan Fleischer>Correct. Marit Lage is not</v>
+
+00:18:31.620 --> 00:18:32.660
+<v Ethan Fleischer>mortal.</v>
+
+00:18:32.660 --> 00:18:36.020
+<v Kelly Digges>Right. Marit Lage, of course, is on the card Dark Depths.</v>
+
+00:18:36.020 --> 00:18:39.540
+<v Kelly Digges>There's this card that makes her or possibly her avatar.</v>
+
+00:18:39.540 --> 00:18:40.980
+<v Kelly Digges>She is female by convention.</v>
+
+00:18:40.980 --> 00:18:45.940
+<v Ethan Fleischer>The Avatar is a gigantic mass of tentacles shrouded in darkness.</v>
+
+00:18:45.940 --> 00:18:49.610
+<v Kelly Digges>Yep, it's a 20/20 black indestructible creature.</v>
+
+00:18:49.780 --> 00:18:53.240
+<v Kelly Digges>It's astonishing how little we actually know about Marit Lage,</v>
+
+00:18:53.240 --> 00:18:57.640
+<v Kelly Digges>how little there actually is in the text about Marit Lage, what she was, what she did,</v>
+
+00:18:57.640 --> 00:18:58.760
+<v Kelly Digges>what she was capable of.</v>
+
+00:18:58.760 --> 00:19:03.150
+<v Kelly Digges>She wasn't a Planeswalker, but she is reported to have appeared on multiple planes.</v>
+
+00:19:03.880 --> 00:19:05.000
+<v Kelly Digges>Who knows?</v>
+
+00:19:05.000 --> 00:19:08.760
+<v Kelly Digges>But she was entombed beneath the sea.</v>
+
+00:19:08.760 --> 00:19:12.840
+<v Ethan Fleischer>In the Endless Sea, which is north of Terisiare,</v>
+
+00:19:12.840 --> 00:19:17.630
+<v Ethan Fleischer>in between the Terisiare and the sort of big peninsula that pokes down near it.</v>
+
+00:19:17.640 --> 00:19:18.840
+<v Ethan Fleischer>We're not even sure.</v>
+
+00:19:18.840 --> 00:19:19.720
+<v Ethan Fleischer>Is she still there?</v>
+
+00:19:19.720 --> 00:19:20.280
+<v Ethan Fleischer>Maybe.</v>
+
+00:19:20.280 --> 00:19:21.560
+<v Kelly Digges>I think she's still there.</v>
+
+00:19:21.560 --> 00:19:22.280
+<v Ethan Fleischer>Probably still there.</v>
+
+00:19:22.280 --> 00:19:23.640
+<v Kelly Digges>I don't think anybody checked.</v>
+
+00:19:23.640 --> 00:19:24.840
+<v Ethan Fleischer>Nobody checked.</v>
+
+00:19:24.840 --> 00:19:28.440
+<v Ethan Fleischer>Somebody may have, you know, sacrificed Vampire Hexmage or something.</v>
+
+00:19:28.440 --> 00:19:29.780
+<v Kelly Digges>I sure hope not.</v>
+
+00:19:29.780 --> 00:19:33.140
+<v Ethan Fleischer>Yeah, I don't know. So, yeah, that's really all I'm gonna say about Marit Lage because</v>
+
+00:19:33.140 --> 00:19:34.740
+<v Ethan Fleischer>honestly, I want to do something with her later.</v>
+
+00:19:34.740 --> 00:19:35.860
+<v Ethan Fleischer>I don't want to ruin anything.</v>
+
+00:19:35.860 --> 00:19:36.820
+<v Ethan Fleischer>I mean, yeah, I don't know.</v>
+
+00:19:36.820 --> 00:19:37.940
+<v Ethan Fleischer>I think it sounds cool.</v>
+
+00:19:37.940 --> 00:19:43.460
+<v Ethan Fleischer>All right, so Jaya Ballard was another famous Ice Age personality who is</v>
+
+00:19:43.460 --> 00:19:47.700
+<v Ethan Fleischer>probably a little more relevant to Dominaria, given that she's in the set.</v>
+
+00:19:47.700 --> 00:19:50.260
+<v Kelly Digges>Yes, things she was a Planeswalker.</v>
+
+00:19:50.260 --> 00:19:51.930
+<v Kelly Digges>Things she is mortal.</v>
+
+00:19:52.180 --> 00:19:54.340
+<v Kelly Digges>She's a little different from Marit Lage in those regards.</v>
+
+00:19:54.340 --> 00:19:58.740
+<v Kelly Digges>She's about 1500 years old, making her one of our older, one of our older characters,</v>
+
+00:19:58.740 --> 00:20:00.260
+<v Kelly Digges>but not as old as Jodah.</v>
+
+00:20:00.260 --> 00:20:04.100
+<v Ethan Fleischer>All right, I'm going to run through more historical events now.</v>
+
+00:20:04.100 --> 00:20:05.450
+<v Ethan Fleischer>All right, so.</v>
+
+00:20:05.460 --> 00:20:09.290
+<v Ethan Fleischer>Freyalise, who you may remember from Commander 2014, was</v>
+
+00:20:09.940 --> 00:20:10.490
+<v Ethan Fleischer>another</v>
+
+00:20:10.900 --> 00:20:12.340
+<v Ethan Fleischer>person born during the Ice Age.</v>
+
+00:20:12.340 --> 00:20:13.300
+<v Ethan Fleischer>She was a Planeswalker.</v>
+
+00:20:13.300 --> 00:20:16.660
+<v Ethan Fleischer>She cast a huge spell called the World Spell that ended the Ice Age,</v>
+
+00:20:16.660 --> 00:20:18.580
+<v Ethan Fleischer>brought in the Flood Age.</v>
+
+00:20:18.580 --> 00:20:21.140
+<v Ethan Fleischer>This had a big impact on the geography.</v>
+
+00:20:21.140 --> 00:20:27.300
+<v Ethan Fleischer>Everything had been so weakened by the Sylex blast and all of the sea levels rising caused</v>
+
+00:20:27.300 --> 00:20:32.180
+<v Ethan Fleischer>vast areas of the continent to be covered in sea.</v>
+
+00:20:32.180 --> 00:20:37.060
+<v Ethan Fleischer>So now instead of having a continent, we have several great islands.</v>
+
+00:20:37.060 --> 00:20:41.460
+<v Ethan Fleischer>So over in the east, we have the biggest one, which is New Argive,</v>
+
+00:20:41.460 --> 00:20:46.600
+<v Ethan Fleischer>which politically was the Balduvians and the Kjeldorans.</v>
+
+00:20:46.600 --> 00:20:50.120
+<v Ethan Fleischer>You know, had a dynastic marriage and formed a new kingdom of New Argive.</v>
+
+00:20:50.120 --> 00:20:54.360
+<v Kelly Digges>That's right, thus, the son of Lovisa Coldeyes and the daughter of King Darien.</v>
+
+00:20:54.360 --> 00:20:55.390
+<v Ethan Fleischer>And then over</v>
+
+00:20:56.040 --> 00:20:59.960
+<v Ethan Fleischer>in the northwest, we have the great island of Gulmany,</v>
+
+00:20:59.960 --> 00:21:05.160
+<v Ethan Fleischer>which was the setting of a lot of the action of the novel Planeswalker when Urza and</v>
+
+00:21:05.160 --> 00:21:06.750
+<v Ethan Fleischer>Xantcha were</v>
+
+00:21:07.240 --> 00:21:08.200
+<v Ethan Fleischer>finding themselves.</v>
+
+00:21:08.200 --> 00:21:10.760
+<v Kelly Digges>The parts where they weren't Planeswalking were mostly in Gulmany.</v>
+
+00:21:10.760 --> 00:21:13.160
+<v Ethan Fleischer>Not much else has happened there in recent years.</v>
+
+00:21:13.160 --> 00:21:16.920
+<v Ethan Fleischer>Obviously, a lot of action happened during the Brothers' War and stuff in that area.</v>
+
+00:21:16.920 --> 00:21:22.440
+<v Ethan Fleischer>South of Gulmany, we have Almaaz, which was the scene of the action in the novel Song</v>
+
+00:21:22.440 --> 00:21:28.360
+<v Ethan Fleischer>of Time. This is home most famously to Sumifan song mages who had a sort of primitive</v>
+
+00:21:28.360 --> 00:21:33.620
+<v Ethan Fleischer>form of magic where you had to sing in order to cast the spells,</v>
+
+00:21:33.620 --> 00:21:38.980
+<v Ethan Fleischer>but uh they didn't have nearly as good of a control over mana as you know the Jamuraan</v>
+
+00:21:38.980 --> 00:21:41.700
+<v Ethan Fleischer>wizards or the the more recent wizards.</v>
+
+00:21:41.700 --> 00:21:46.980
+<v Ethan Fleischer>Uh and then the uh the island of Yavimaya, which we see a lot of in Dominaria,</v>
+
+00:21:46.980 --> 00:21:49.780
+<v Ethan Fleischer>uh which is kind of in between Almaaz and New Argive.</v>
+
+00:21:49.780 --> 00:21:54.420
+<v Kelly Digges>Yeah, and in the wake of the World Spell, Yavimaya woke up and became a sentient thing.</v>
+
+00:21:54.420 --> 00:21:55.130
+<v Kelly Digges>Um</v>
+
+00:21:55.540 --> 00:21:59.690
+<v Kelly Digges>and Moltani is its is its voice, is sort of its uh its its</v>
+
+00:22:02.180 --> 00:22:07.300
+<v Kelly Digges>same way that Titania uh was the avatar of Argoth, in fact in exactly the same way.</v>
+
+00:22:07.300 --> 00:22:08.820
+<v Kelly Digges>They were both Maro sorcerers.</v>
+
+00:22:08.820 --> 00:22:12.420
+<v Kelly Digges>Right. Uh okay, so as the floods happened and the geography changed,</v>
+
+00:22:12.420 --> 00:22:15.460
+<v Kelly Digges>there were there were plagues, there were all kinds of rearrangements.</v>
+
+00:22:15.460 --> 00:22:18.340
+<v Kelly Digges>Um one of those involved the Sheoltun Empire.</v>
+
+00:22:18.340 --> 00:22:20.810
+<v Ethan Fleischer>Right. This was an empire.</v>
+
+00:22:20.810 --> 00:22:24.330
+<v Ethan Fleischer>Its capital is basically where Benalia is right now.</v>
+
+00:22:24.330 --> 00:22:27.050
+<v Ethan Fleischer>So it's sort of a precursor to Benalia.</v>
+
+00:22:27.050 --> 00:22:31.130
+<v Ethan Fleischer>They controlled quite a lot of the area to their west.</v>
+
+00:22:31.130 --> 00:22:34.490
+<v Kelly Digges>Benalia isn't even on Terisiare, it's on the continent of Aerona,</v>
+
+00:22:34.490 --> 00:22:38.010
+<v Kelly Digges>several thousand miles to the east.</v>
+
+00:22:38.010 --> 00:22:42.640
+<v Kelly Digges>But they were able to island hop across the Spice Isles and kind of overextend themselves</v>
+
+00:22:42.650 --> 00:22:44.170
+<v Kelly Digges>into this empire.</v>
+
+00:22:44.170 --> 00:22:48.880
+<v Ethan Fleischer>And they took over New Argive for not very long, about 40 years.</v>
+
+00:22:48.970 --> 00:22:54.010
+<v Ethan Fleischer>There was a rebellion against them, and it was ably assisted by one of these Sumifan song</v>
+
+00:22:54.010 --> 00:22:59.630
+<v Ethan Fleischer>mages who prayed to Serra and the Serra Angels came and drove</v>
+
+00:22:59.630 --> 00:23:05.700
+<v Ethan Fleischer>the Sheoltuns out of their occupational capital in the city of Epityr.</v>
+
+00:23:05.710 --> 00:23:09.630
+<v Ethan Fleischer>And their empire collapsed relatively soon after.</v>
+
+00:23:09.630 --> 00:23:13.150
+<v Kelly Digges>Yeah, we'll actually talk about that a little more in a future podcast because it</v>
+
+00:23:13.150 --> 00:23:15.550
+<v Kelly Digges>intersects the history of the Serran Church.</v>
+
+00:23:15.550 --> 00:23:18.590
+<v Ethan Fleischer>Right. So at that point, the Argivians, you know, again,</v>
+
+00:23:18.590 --> 00:23:20.990
+<v Ethan Fleischer>had control over their own destiny.</v>
+
+00:23:20.990 --> 00:23:24.420
+<v Ethan Fleischer>But within a mere millennium...</v>
+
+00:23:24.510 --> 00:23:27.310
+<v Kelly Digges>Yeah, we don't know much about the next millennium, do we?</v>
+
+00:23:27.310 --> 00:23:29.860
+<v Ethan Fleischer>Yeah, the Phyrexians invaded.</v>
+
+00:23:29.870 --> 00:23:34.440
+<v Ethan Fleischer>There was one big force led by Tsabo Tavoc over at Koilos,</v>
+
+00:23:34.440 --> 00:23:36.760
+<v Ethan Fleischer>which was where the portal to Phyrexia was.</v>
+
+00:23:36.760 --> 00:23:40.760
+<v Ethan Fleischer>And then there was this other force that just kind of marched through,</v>
+
+00:23:40.760 --> 00:23:43.560
+<v Ethan Fleischer>led by a Phyrexian priest named Godfrey.</v>
+
+00:23:43.560 --> 00:23:45.880
+<v Kelly Digges>That is true. That is accurate.</v>
+
+00:23:45.880 --> 00:23:50.040
+<v Ethan Fleischer>He marched through the various Argivian cities, just killing every man, woman,</v>
+
+00:23:50.040 --> 00:23:53.080
+<v Ethan Fleischer>and child until he came to the capital of Argivia.</v>
+
+00:23:53.080 --> 00:23:54.440
+<v Kelly Digges>Was he a compleated Argivian?</v>
+
+00:23:54.440 --> 00:23:55.160
+<v Kelly Digges>Was he that guy?</v>
+
+00:23:55.160 --> 00:23:57.560
+<v Ethan Fleischer>He was. He was an Argivian archivist.</v>
+
+00:23:57.560 --> 00:24:01.720
+<v Ethan Fleischer>And when he came to his former place of employment, which was the great library,</v>
+
+00:24:01.720 --> 00:24:06.520
+<v Ethan Fleischer>the greatest library in the world, the Library of Argivia, he burned the entire library,</v>
+
+00:24:06.520 --> 00:24:07.480
+<v Ethan Fleischer>every book but one.</v>
+
+00:24:07.480 --> 00:24:12.200
+<v Ethan Fleischer>That's harsh. Which happened to be the book that explained that the Phyrexians had</v>
+
+00:24:12.200 --> 00:24:14.460
+<v Ethan Fleischer>originally been the Thran.</v>
+
+00:24:14.460 --> 00:24:18.300
+<v Ethan Fleischer>Right. That's how anybody in modern times knows about that.</v>
+
+00:24:18.300 --> 00:24:21.180
+<v Kelly Digges>That's right. So then you've got the Mending,</v>
+
+00:24:21.180 --> 00:24:24.860
+<v Kelly Digges>which we're also going to talk a little bit more in a future podcast about.</v>
+
+00:24:24.860 --> 00:24:25.900
+<v Kelly Digges>The Mending.</v>
+
+00:24:25.900 --> 00:24:29.900
+<v Kelly Digges>That was the events of Time Spiral and how things stopped being quite so awful on</v>
+
+00:24:29.900 --> 00:24:31.180
+<v Kelly Digges>Dominaria.</v>
+
+00:24:31.180 --> 00:24:35.820
+<v Kelly Digges>And in the time since then, Yavimaya has spread across the sea.</v>
+
+00:24:35.820 --> 00:24:39.260
+<v Kelly Digges>Moltani was rendered inert, I think not for the first time,</v>
+
+00:24:39.260 --> 00:24:40.780
+<v Kelly Digges>during the events of Time Spiral.</v>
+
+00:24:40.780 --> 00:24:42.780
+<v Ethan Fleischer>Right, and by spread across the sea,</v>
+
+00:24:42.780 --> 00:24:47.580
+<v Ethan Fleischer>like there are literally the Yavimaya has these giant trees called magnigoths that are a</v>
+
+00:24:47.580 --> 00:24:49.650
+<v Ethan Fleischer>thousand feet tall or more.</v>
+
+00:24:49.650 --> 00:24:55.490
+<v Ethan Fleischer>They're rooted in the seabed, in the uh in the the shallow seabed between</v>
+
+00:24:55.490 --> 00:25:00.370
+<v Ethan Fleischer>uh Yavimaya and the adjoining islands, and have even spread onto those islands.</v>
+
+00:25:00.370 --> 00:25:05.570
+<v Ethan Fleischer>So the the the forest has exceeded the bounds of the landmass that it is located on.</v>
+
+00:25:05.570 --> 00:25:09.410
+<v Kelly Digges>Yeah, it's basically like a gigantic scale mangrove swamp.</v>
+
+00:25:09.410 --> 00:25:12.600
+<v Kelly Digges>So as Moltani is waking up, um</v>
+
+00:25:13.170 --> 00:25:15.970
+<v Kelly Digges>Yavimaya is kind of aggressively expanding.</v>
+
+00:25:15.970 --> 00:25:19.010
+<v Kelly Digges>It has his will and his drive, but he's not all there.</v>
+
+00:25:19.010 --> 00:25:20.600
+<v Kelly Digges>He's not all put together.</v>
+
+00:25:20.610 --> 00:25:22.600
+<v Kelly Digges>And Yavimaya gets kind of mean,</v>
+
+00:25:23.330 --> 00:25:25.890
+<v Kelly Digges>kicks out sapient life, not for the first time.</v>
+
+00:25:25.890 --> 00:25:28.290
+<v Kelly Digges>This happened very early on in Yavimaya's existence.</v>
+
+00:25:28.290 --> 00:25:31.640
+<v Kelly Digges>So as Moltani puts himself together and wakes up,</v>
+
+00:25:33.090 --> 00:25:38.120
+<v Kelly Digges>his anger at what happened to him is kind of channeling as anger at sentient life,</v>
+
+00:25:38.370 --> 00:25:39.970
+<v Kelly Digges>which comes into the story a bit.</v>
+
+00:25:39.970 --> 00:25:40.600
+<v Kelly Digges>And then, then</v>
+
+00:25:41.100 --> 00:25:42.700
+<v Kelly Digges>we have we have the present day.</v>
+
+00:25:42.700 --> 00:25:47.260
+<v Ethan Fleischer>Great. Well, um, we're not going to tell you too much about what is happening on the other</v>
+
+00:25:47.260 --> 00:25:52.210
+<v Ethan Fleischer>islands of Terisiare because we'd like to save something for the future.</v>
+
+00:25:52.300 --> 00:25:55.340
+<v Ethan Fleischer>But uh, you did get to see what's going on in Yavimaya.</v>
+
+00:25:55.340 --> 00:25:58.940
+<v Kelly Digges>Yep. And uh, on a little bit in New Argive, our one dude, Baird.</v>
+
+00:25:58.940 --> 00:25:59.260
+<v Kelly Digges>That's true.</v>
+
+00:25:59.260 --> 00:26:01.660
+<v Ethan Fleischer>We got our one and the Sage of Lat-Nam,</v>
+
+00:26:01.660 --> 00:26:03.980
+<v Ethan Fleischer>which is one of the uh one of the islands to the west.</v>
+
+00:26:03.980 --> 00:26:07.660
+<v Kelly Digges>Yeah, Lat-Nam has a very complicated history that we're not going to get into.</v>
+
+00:26:07.660 --> 00:26:12.060
+<v Ethan Fleischer>Yeah, I recommend reading Berend Boer's Multiverse in Review blog.</v>
+
+00:26:12.060 --> 00:26:13.730
+<v Ethan Fleischer>He has a very good uh</v>
+
+00:26:14.380 --> 00:26:17.720
+<v Ethan Fleischer>discussion of what all happened in Lat-Nam.</v>
+
+00:26:17.720 --> 00:26:20.840
+<v Kelly Digges>Yeah, which is a great segue to our history question of the week.</v>
+
+00:26:20.840 --> 00:26:24.510
+<v Ethan Fleischer>All right. This is from Berend himself.</v>
+
+00:26:24.520 --> 00:26:28.600
+<v Ethan Fleischer>What is the relation between the Elder Dragons and the Primeval Dragons?</v>
+
+00:26:28.600 --> 00:26:33.560
+<v Ethan Fleischer>What are the dates for the Elder Dragon War and the rule of the Primevals in the Numena?</v>
+
+00:26:33.560 --> 00:26:36.600
+<v Kelly Digges>First off, I do want to give a shout out to Berend's work on his blog,</v>
+
+00:26:36.600 --> 00:26:37.880
+<v Kelly Digges>Multiverse in Review.</v>
+
+00:26:37.880 --> 00:26:39.560
+<v Ethan Fleischer>It was absolutely invaluable to us.</v>
+
+00:26:39.560 --> 00:26:41.640
+<v Ethan Fleischer>It really was like, we have all these books.</v>
+
+00:26:41.640 --> 00:26:44.920
+<v Ethan Fleischer>We have a library that has all the stuff in it,</v>
+
+00:26:44.920 --> 00:26:47.640
+<v Ethan Fleischer>but how would we know where to look for this or that thing?</v>
+
+00:26:47.640 --> 00:26:51.560
+<v Ethan Fleischer>Well, looking at Berend's blog was extremely helpful to know where to look.</v>
+
+00:26:51.560 --> 00:26:53.550
+<v Kelly Digges>How we found our sources.</v>
+
+00:26:54.040 --> 00:26:57.640
+<v Kelly Digges>So my answer to these questions are going to be a bit of a cop-out because the answers in</v>
+
+00:26:57.640 --> 00:27:00.120
+<v Kelly Digges>both cases are really we don't know exactly.</v>
+
+00:27:00.120 --> 00:27:01.950
+<v Kelly Digges>I can tell you what we do now.</v>
+
+00:27:03.660 --> 00:27:06.300
+<v Kelly Digges>The Elder Dragon War has never been given a date.</v>
+
+00:27:06.300 --> 00:27:08.850
+<v Kelly Digges>The whole thing is shrouded in mystery.</v>
+
+00:27:09.020 --> 00:27:09.570
+<v Kelly Digges>It</v>
+
+00:27:09.900 --> 00:27:14.140
+<v Kelly Digges>happened sometime between when Bolas came into existence,</v>
+
+00:27:14.140 --> 00:27:16.130
+<v Kelly Digges>which he claims was like</v>
+
+00:27:16.460 --> 00:27:21.250
+<v Kelly Digges>negative 20,000 AR, and when other stuff happened,</v>
+
+00:27:21.580 --> 00:27:26.540
+<v Kelly Digges>which was in like the 18,000, 17,000 before the birth of Urza and Mishra.</v>
+
+00:27:26.540 --> 00:27:28.780
+<v Kelly Digges>So that's maybe the span, or maybe not.</v>
+
+00:27:28.780 --> 00:27:31.810
+<v Kelly Digges>We don't even know really what the Elder Dragon War was.</v>
+
+00:27:32.220 --> 00:27:33.820
+<v Kelly Digges>Maybe someday we'll find out.</v>
+
+00:27:33.820 --> 00:27:38.540
+<v Kelly Digges>But as Berend himself really did an excellent survey of,</v>
+
+00:27:38.540 --> 00:27:43.330
+<v Kelly Digges>the actual information on the Elder Dragon War is extremely lacking.</v>
+
+00:27:43.420 --> 00:27:47.420
+<v Kelly Digges>Similarly, the exact relationship between the Elders and the Primevals isn't known for</v>
+
+00:27:47.420 --> 00:27:52.440
+<v Kelly Digges>sure. We already had the Elder Dragons who have this special type, Elder, you know,</v>
+
+00:27:52.440 --> 00:27:56.440
+<v Kelly Digges>that they are ancient, they're primal, they're connected to the Ur-Dragon,</v>
+
+00:27:56.440 --> 00:27:59.480
+<v Kelly Digges>the source of all dragonkind.</v>
+
+00:27:59.480 --> 00:28:01.640
+<v Kelly Digges>And then you have the Primevals, who also, you know,</v>
+
+00:28:01.640 --> 00:28:03.960
+<v Kelly Digges>much was made of their connection to the Ur-Dragon, you know,</v>
+
+00:28:03.960 --> 00:28:07.160
+<v Kelly Digges>that they each represented a phase in the dragon life cycle and everything.</v>
+
+00:28:07.160 --> 00:28:11.070
+<v Kelly Digges>The Ur-Dragon, of course, we finally saw as a card in C17.</v>
+
+00:28:11.720 --> 00:28:15.960
+<v Kelly Digges>My best guess is that the Primevals are the second generation after the Elders,</v>
+
+00:28:15.960 --> 00:28:20.440
+<v Kelly Digges>that they are still incredibly powerful, kind of, you know, not quite godlike, but very,</v>
+
+00:28:20.440 --> 00:28:24.430
+<v Kelly Digges>very powerful, but a little bit further removed from that kind of</v>
+
+00:28:25.070 --> 00:28:28.670
+<v Kelly Digges>pure draconic essence that is the Ur-Dragon.</v>
+
+00:28:28.670 --> 00:28:30.420
+<v Kelly Digges>That is a guess.</v>
+
+00:28:30.590 --> 00:28:33.870
+<v Kelly Digges>Don't call it a retcon if we contradict that in a future story.</v>
+
+00:28:33.870 --> 00:28:38.430
+<v Ethan Fleischer>We do know that Chromium had a mate that was one of the other Elder Dragons, Piru,</v>
+
+00:28:38.430 --> 00:28:39.870
+<v Ethan Fleischer>who never appeared on a card.</v>
+
+00:28:39.870 --> 00:28:42.670
+<v Kelly Digges>Yes, who was slain by the Black Blade.</v>
+
+00:28:42.670 --> 00:28:44.990
+<v Kelly Digges>Right. Which is referenced in the flavor text of the Black Blade.</v>
+
+00:28:44.990 --> 00:28:49.550
+<v Ethan Fleischer>That's right. Yeah, we got that little reference to that time Dakkon Blackblade killed an</v>
+
+00:28:49.550 --> 00:28:50.350
+<v Ethan Fleischer>Elder Dragon.</v>
+
+00:28:50.350 --> 00:28:51.380
+<v Kelly Digges>That's right.</v>
+
+00:28:51.710 --> 00:28:53.630
+<v Kelly Digges>Our geography question of the week.</v>
+
+00:28:53.630 --> 00:28:58.270
+<v Kelly Digges>Kaburi asks, Where did the various bits of Rath overlay onto the plane?</v>
+
+00:28:58.270 --> 00:29:01.790
+<v Kelly Digges>Were they concentrated on one particular region or sprinkled all over the world?</v>
+
+00:29:01.790 --> 00:29:03.310
+<v Kelly Digges>Rathi Overlay.</v>
+
+00:29:03.310 --> 00:29:05.070
+<v Kelly Digges>Let's start with what the heck is that?</v>
+
+00:29:05.070 --> 00:29:11.220
+<v Ethan Fleischer>So there was an artificial plane called Rath that was created by the Phyrexians</v>
+
+00:29:11.310 --> 00:29:16.910
+<v Ethan Fleischer>and the way it worked was they had this gigantic machine the size of a city in the middle</v>
+
+00:29:16.910 --> 00:29:22.270
+<v Ethan Fleischer>of it, and it created this substance called flowstone that would obey the mental commands</v>
+
+00:29:22.270 --> 00:29:26.900
+<v Ethan Fleischer>of the evincar of Rath, who was the leader, sort of the appointed governor</v>
+
+00:29:27.230 --> 00:29:29.550
+<v Ethan Fleischer>of the Phyrexian forces there.</v>
+
+00:29:29.550 --> 00:29:34.740
+<v Ethan Fleischer>And the plan was to make this plane and make it big enough that</v>
+
+00:29:35.150 --> 00:29:41.630
+<v Ethan Fleischer>they could stage all of their armies there and then use some sort of powerful,</v>
+
+00:29:41.630 --> 00:29:42.500
+<v Ethan Fleischer>you know,</v>
+
+00:29:42.830 --> 00:29:48.830
+<v Ethan Fleischer>powerful interplanar teleportation device to overlay the entire plane physically</v>
+
+00:29:48.830 --> 00:29:51.220
+<v Ethan Fleischer>on top of Dominaria.</v>
+
+00:29:51.870 --> 00:29:58.030
+<v Ethan Fleischer>You had all of these chunks of Rath essentially teleporting in various locations</v>
+
+00:29:58.030 --> 00:30:02.350
+<v Ethan Fleischer>on Dominaria covered with Phyrexian death machines,</v>
+
+00:30:02.350 --> 00:30:07.470
+<v Ethan Fleischer>and then they would just be able to attack the totally unprepared Dominarians wherever they</v>
+
+00:30:07.470 --> 00:30:08.990
+<v Ethan Fleischer>happen to end up.</v>
+
+00:30:08.990 --> 00:30:14.750
+<v Ethan Fleischer>So we do know where a few specific things ended up and some places where Phyrexians</v>
+
+00:30:14.750 --> 00:30:17.540
+<v Ethan Fleischer>and pieces of flowstone and things went.</v>
+
+00:30:17.630 --> 00:30:21.550
+<v Ethan Fleischer>The most important location is that machine that makes the flowstone.</v>
+
+00:30:21.550 --> 00:30:23.230
+<v Ethan Fleischer>That's called the Stronghold.</v>
+
+00:30:23.230 --> 00:30:25.550
+<v Ethan Fleischer>That's where the evincar lives.</v>
+
+00:30:25.550 --> 00:30:32.260
+<v Ethan Fleischer>And the Stronghold and the mountain that it was in were landed in Urborg.</v>
+
+00:30:32.260 --> 00:30:34.020
+<v Ethan Fleischer>Which, you know, we see a lot of that,</v>
+
+00:30:34.020 --> 00:30:37.220
+<v Ethan Fleischer>and that's where that's where Belzenlok has set up his headquarters.</v>
+
+00:30:37.220 --> 00:30:38.010
+<v Ethan Fleischer>That's right.</v>
+
+00:30:38.660 --> 00:30:43.450
+<v Kelly Digges>That's right. So the Stronghold landed in Urborg and was a super important</v>
+
+00:30:44.500 --> 00:30:47.700
+<v Kelly Digges>location in the battles during the invasion itself.</v>
+
+00:30:47.700 --> 00:30:50.340
+<v Kelly Digges>During the invasion, it was pretty well wrecked.</v>
+
+00:30:50.340 --> 00:30:53.530
+<v Kelly Digges>There were some dwarven lavamancers who</v>
+
+00:30:53.940 --> 00:30:54.810
+<v Kelly Digges>kind of</v>
+
+00:30:55.780 --> 00:30:59.300
+<v Kelly Digges>wrecked the place with lava, but Belzenlok got that sorted out.</v>
+
+00:30:59.300 --> 00:31:03.060
+<v Kelly Digges>He's got some wizards of his own to fix things up.</v>
+
+00:31:03.060 --> 00:31:07.220
+<v Kelly Digges>And yeah, so we have the Cabal inside the Stronghold in Urborg,</v>
+
+00:31:07.220 --> 00:31:10.500
+<v Kelly Digges>which is a nice little turducken of evil things from Magic's past.</v>
+
+00:31:10.500 --> 00:31:16.020
+<v Ethan Fleischer>Yeah, so a bunch of armies showed up in Koilos over in Terisiare and caused a lot</v>
+
+00:31:16.020 --> 00:31:18.500
+<v Ethan Fleischer>of trouble for the Metathran armies there.</v>
+
+00:31:18.500 --> 00:31:20.500
+<v Ethan Fleischer>By the time we get to the Time Spiral Block,</v>
+
+00:31:20.500 --> 00:31:26.010
+<v Ethan Fleischer>there are Flowstone Channelers who have learned to master, to an extent, the flowstone.</v>
+
+00:31:26.010 --> 00:31:30.080
+<v Ethan Fleischer>They don't have it's very risky and dangerous stuff, but they do it.</v>
+
+00:31:30.090 --> 00:31:32.240
+<v Ethan Fleischer>And then one other little thing:</v>
+
+00:31:33.210 --> 00:31:36.810
+<v Ethan Fleischer>there's a card called Kor Haven that isn't really referenced in the fiction anywhere,</v>
+
+00:31:36.810 --> 00:31:41.530
+<v Ethan Fleischer>but it's clearly like this is the place where the kor hang out to be safe from the</v>
+
+00:31:41.530 --> 00:31:43.130
+<v Ethan Fleischer>evincar's evil minions.</v>
+
+00:31:43.130 --> 00:31:44.330
+<v Kelly Digges>It's actually legendary, isn't it?</v>
+
+00:31:44.330 --> 00:31:45.530
+<v Ethan Fleischer>Yeah, it's a legendary land.</v>
+
+00:31:45.530 --> 00:31:47.610
+<v Ethan Fleischer>So it existed in Rath.</v>
+
+00:31:47.610 --> 00:31:48.160
+<v Ethan Fleischer>And</v>
+
+00:31:48.570 --> 00:31:49.600
+<v Ethan Fleischer>when I was</v>
+
+00:31:50.490 --> 00:31:55.370
+<v Ethan Fleischer>working on making the map for Dominaria, I discovered that one of the Magic:</v>
+
+00:31:55.370 --> 00:31:59.520
+<v Ethan Fleischer>The Gathering Tactics game had a map of Terisiare.</v>
+
+00:31:59.560 --> 00:32:03.880
+<v Ethan Fleischer>And I could kind of figure out what each of the little things on the map corresponded with.</v>
+
+00:32:03.880 --> 00:32:06.040
+<v Ethan Fleischer>And I, you know, I was looking at all my different overlays.</v>
+
+00:32:06.040 --> 00:32:09.880
+<v Ethan Fleischer>Oh, this must be Argivia, and this is the ruins of Kroog.</v>
+
+00:32:09.880 --> 00:32:13.320
+<v Kelly Digges>There's the angel statue that is the statue of Serra at Epityr.</v>
+
+00:32:13.320 --> 00:32:13.640
+<v Kelly Digges>Right.</v>
+
+00:32:13.640 --> 00:32:15.640
+<v Ethan Fleischer>Right. Yeah, that was great because it was like, oh,</v>
+
+00:32:15.640 --> 00:32:18.520
+<v Ethan Fleischer>this is clearly somebody was thinking about this.</v>
+
+00:32:18.520 --> 00:32:19.640
+<v Ethan Fleischer>This is right where it should be.</v>
+
+00:32:19.640 --> 00:32:20.440
+<v Kelly Digges>This is an obscure reference.</v>
+
+00:32:20.440 --> 00:32:21.630
+<v Ethan Fleischer>But there was something</v>
+
+00:32:21.960 --> 00:32:27.080
+<v Ethan Fleischer>that was in the Balduvian steppe that didn't correspond with any city from any period that</v>
+
+00:32:27.080 --> 00:32:28.280
+<v Ethan Fleischer>I was aware of.</v>
+
+00:32:28.280 --> 00:32:30.600
+<v Ethan Fleischer>And I thought, I was like, what is this?</v>
+
+00:32:30.600 --> 00:32:32.030
+<v Ethan Fleischer>There's nothing here.</v>
+
+00:32:33.320 --> 00:32:38.200
+<v Ethan Fleischer>Nobody set up a city during the Ice Age here or during the Brothers' War period or anything</v>
+
+00:32:38.200 --> 00:32:39.240
+<v Ethan Fleischer>that I'm aware of.</v>
+
+00:32:39.240 --> 00:32:44.280
+<v Ethan Fleischer>I thought to myself, well, what if it's the Kor Haven deposited there during the Rathi</v>
+
+00:32:44.280 --> 00:32:49.920
+<v Ethan Fleischer>Overlay? And so now there are a bunch of kor living in the Balduvian steppe,</v>
+
+00:32:49.920 --> 00:32:53.840
+<v Ethan Fleischer>and they've got a city sitting at a 45-degree angle in the middle of it, or something.</v>
+
+00:32:53.840 --> 00:32:55.120
+<v Kelly Digges>Something. I like that.</v>
+
+00:32:55.120 --> 00:32:55.830
+<v Kelly Digges>Yeah.</v>
+
+00:32:55.920 --> 00:33:00.720
+<v Ethan Fleischer>Thanks for listening to the Magic Story Podcast and tune in next week.</v>
+
+00:33:00.720 --> 00:33:02.240
+<v Ethan Fleischer>I'm Ethan Fleischer.</v>
+
+00:33:02.240 --> 00:33:03.440
+<v Kelly Digges>And I am Kelly Digges.</v>
+
+00:33:03.440 --> 00:33:05.750
+<v Ethan Fleischer>We'll talk to you next week.</v>

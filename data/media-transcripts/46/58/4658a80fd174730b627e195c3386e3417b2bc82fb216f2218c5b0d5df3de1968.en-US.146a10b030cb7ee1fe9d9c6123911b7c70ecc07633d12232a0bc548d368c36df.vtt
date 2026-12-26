@@ -1,0 +1,1732 @@
+WEBVTT
+
+00:00:01.360 --> 00:00:03.360
+<v Ethan Fleischer>Welcome to the Magic Story Podcast.</v>
+
+00:00:03.360 --> 00:00:06.560
+<v Ethan Fleischer>I'm Ethan Fleischer, one of the game designers with Magic R&amp;D.</v>
+
+00:00:06.560 --> 00:00:10.080
+<v Kelly Digges>And I'm Kelly Digges, one of the worldbuilding leads for Dominaria the set.</v>
+
+00:00:10.080 --> 00:00:14.320
+<v Ethan Fleischer>This is part four of our five-part series on Dominaria.</v>
+
+00:00:14.320 --> 00:00:17.680
+<v Ethan Fleischer>Today we're going to cover the Church of Serra.</v>
+
+00:00:17.680 --> 00:00:18.960
+<v Kelly Digges>Yeah, the Church of Serra.</v>
+
+00:00:18.960 --> 00:00:24.480
+<v Kelly Digges>So this was one of the topics that I dug into during worldbuilding and was able to find</v>
+
+00:00:24.480 --> 00:00:26.000
+<v Kelly Digges>some really neat stuff.</v>
+
+00:00:26.000 --> 00:00:29.600
+<v Kelly Digges>The history of the Church of Serra is complicated because the history of Dominaria is</v>
+
+00:00:29.600 --> 00:00:35.360
+<v Kelly Digges>complicated because it's played out in so many different places over so much time.</v>
+
+00:00:35.360 --> 00:00:40.480
+<v Kelly Digges>It feels, you know, a little more like a real religion than some fantasy religions do</v>
+
+00:00:40.480 --> 00:00:43.830
+<v Kelly Digges>because it has these kind of schisms and</v>
+
+00:00:44.240 --> 00:00:46.470
+<v Kelly Digges>different ideologies within it.</v>
+
+00:00:47.140 --> 00:00:52.660
+<v Kelly Digges>So there are at least four separate strands that united to form the modern Serran</v>
+
+00:00:52.660 --> 00:00:56.810
+<v Kelly Digges>faith. All of them trace back ultimately to the Planeswalker Serra.</v>
+
+00:00:57.380 --> 00:00:58.660
+<v Kelly Digges>There's been some confusion.</v>
+
+00:00:58.660 --> 00:01:03.930
+<v Kelly Digges>Some scholars on Dominaria, as well as some fans who are scholars of Dominaria,</v>
+
+00:01:04.100 --> 00:01:07.540
+<v Kelly Digges>have come to the conclusion that there was an ancient goddess named Serra and then a</v>
+
+00:01:07.540 --> 00:01:10.420
+<v Kelly Digges>Planeswalker Serra who was a human who was named after her.</v>
+
+00:01:10.420 --> 00:01:12.180
+<v Kelly Digges>As far as we know, this is false.</v>
+
+00:01:12.180 --> 00:01:13.860
+<v Kelly Digges>The Planeswalker and Goddess are the same.</v>
+
+00:01:13.860 --> 00:01:16.900
+<v Kelly Digges>All references to the goddess Serra are talking about the Planeswalker Serra.</v>
+
+00:01:16.900 --> 00:01:19.700
+<v Kelly Digges>Planeswalkers got mistaken for gods a lot back then.</v>
+
+00:01:19.700 --> 00:01:24.100
+<v Ethan Fleischer>Freyalise is worshipped as a goddess by the Llanowar elves, for instance.</v>
+
+00:01:24.100 --> 00:01:26.890
+<v Kelly Digges>That's right. A practice which she did not discourage.</v>
+
+00:01:26.920 --> 00:01:28.920
+<v Kelly Digges>So the first and oldest strand,</v>
+
+00:01:28.920 --> 00:01:32.120
+<v Kelly Digges>the one that is sometimes attributed to this separate goddess figure,</v>
+
+00:01:32.120 --> 00:01:33.320
+<v Kelly Digges>it's mostly lost to history.</v>
+
+00:01:33.320 --> 00:01:34.600
+<v Kelly Digges>We don't know much about it.</v>
+
+00:01:34.600 --> 00:01:40.120
+<v Kelly Digges>It was probably on the continent of Terisiare during the Ice Age or</v>
+
+00:01:40.120 --> 00:01:41.320
+<v Kelly Digges>maybe earlier.</v>
+
+00:01:41.320 --> 00:01:43.960
+<v Ethan Fleischer>Do we know how old Serra is?</v>
+
+00:01:43.960 --> 00:01:47.470
+<v Kelly Digges>We don't. We don't know how old she is, where she's from.</v>
+
+00:01:47.720 --> 00:01:49.240
+<v Kelly Digges>We know very little about her.</v>
+
+00:01:49.240 --> 00:01:53.710
+<v Kelly Digges>I hope one day to dig into that more because I think she's a really interesting character</v>
+
+00:01:54.040 --> 00:01:57.390
+<v Kelly Digges>whose stories have added up in kind of an odd way.</v>
+
+00:01:57.400 --> 00:01:59.630
+<v Kelly Digges>And I'd love to dive into it more.</v>
+
+00:01:59.800 --> 00:02:01.560
+<v Kelly Digges>But for now, we know very little about her.</v>
+
+00:02:01.560 --> 00:02:05.560
+<v Kelly Digges>We don't know when she might have been on Dominaria or where.</v>
+
+00:02:05.560 --> 00:02:09.880
+<v Kelly Digges>Like I said, because we know Serra worship was common in Terisiare,</v>
+
+00:02:09.880 --> 00:02:11.790
+<v Kelly Digges>it seems likely that it was there.</v>
+
+00:02:12.040 --> 00:02:15.750
+<v Kelly Digges>It was certainly by the end of the Ice Age, may have been earlier,</v>
+
+00:02:15.750 --> 00:02:17.110
+<v Kelly Digges>might have been before the Ice Age began.</v>
+
+00:02:17.110 --> 00:02:21.740
+<v Kelly Digges>We don't know. Certainly, it's not mentioned in the Dark period at all.</v>
+
+00:02:23.350 --> 00:02:29.740
+<v Kelly Digges>And we know that it was also a factor in Aerona, across the sea, shortly after the Ice Age.</v>
+
+00:02:30.150 --> 00:02:35.590
+<v Kelly Digges>Serra presumably came to Dominaria, created some number of Serra Angels,</v>
+
+00:02:35.590 --> 00:02:40.070
+<v Kelly Digges>or summoned them, whatever she was doing with angels at that time, who helped people.</v>
+
+00:02:40.070 --> 00:02:45.340
+<v Kelly Digges>A faith, eventually a church grew up around her and or them.</v>
+
+00:02:45.430 --> 00:02:47.830
+<v Kelly Digges>It's not clear how directly involved she may have been.</v>
+
+00:02:47.830 --> 00:02:50.620
+<v Kelly Digges>She might have just magicked up some angels and left.</v>
+
+00:02:51.270 --> 00:02:52.310
+<v Kelly Digges>That's entirely possible.</v>
+
+00:02:52.310 --> 00:02:56.620
+<v Kelly Digges>We don't know. But that's strand one, this ancient Church of Serra on Terisiare.</v>
+
+00:02:56.630 --> 00:03:00.530
+<v Kelly Digges>Its most prominent temple was at Epityr, which we talked about a couple weeks ago.</v>
+
+00:03:00.530 --> 00:03:05.170
+<v Ethan Fleischer>Right, there's an entire mountain carved in her likeness, in Serra's likeness,</v>
+
+00:03:05.170 --> 00:03:10.680
+<v Ethan Fleischer>and there is, I believe, the largest Serran church in the entire plane</v>
+
+00:03:10.690 --> 00:03:11.890
+<v Ethan Fleischer>is at the base of it.</v>
+
+00:03:11.890 --> 00:03:15.010
+<v Kelly Digges>Yeah, certainly, yeah, certainly it's the physically largest Serran temple,</v>
+
+00:03:15.010 --> 00:03:17.880
+<v Kelly Digges>and I think it is also the most populous.</v>
+
+00:03:18.210 --> 00:03:20.370
+<v Kelly Digges>That is something, the Temple at Epityr,</v>
+
+00:03:20.370 --> 00:03:24.130
+<v Kelly Digges>this statue of Serra is something that was established in lore ages ago,</v>
+
+00:03:24.130 --> 00:03:29.250
+<v Kelly Digges>I mean 20 more than 20 years ago, and that we never had seen.</v>
+
+00:03:29.250 --> 00:03:33.170
+<v Kelly Digges>And now finally it is on a card, Clifftop Retreat by Christine Choi.</v>
+
+00:03:33.170 --> 00:03:36.040
+<v Kelly Digges>That is, yes, the Temple at Epityr,</v>
+
+00:03:36.290 --> 00:03:39.880
+<v Kelly Digges>and it was really exciting to get to actually show it.</v>
+
+00:03:39.890 --> 00:03:42.530
+<v Kelly Digges>You'll notice that it now has some modern Serran flourishes,</v>
+
+00:03:42.530 --> 00:03:44.130
+<v Kelly Digges>some of the stained glass and stuff.</v>
+
+00:03:44.130 --> 00:03:46.680
+<v Kelly Digges>We'll get to how that synthesis all happened.</v>
+
+00:03:46.730 --> 00:03:52.010
+<v Kelly Digges>So you want to recap the situation with Epityr and the Sheoltun Empire real quick?</v>
+
+00:03:52.010 --> 00:03:57.610
+<v Ethan Fleischer>Oh sure. The Sheoltun Empire was this intercontinental empire that was based in</v>
+
+00:03:57.610 --> 00:04:04.000
+<v Ethan Fleischer>Benfosa, which is a city that's located where Benalia City is currently located.</v>
+
+00:04:04.730 --> 00:04:07.120
+<v Ethan Fleischer>They had annexed</v>
+
+00:04:07.450 --> 00:04:08.720
+<v Ethan Fleischer>New Argive</v>
+
+00:04:09.050 --> 00:04:12.970
+<v Ethan Fleischer>and this Sumifan song mage, Thabit of Almaaz,</v>
+
+00:04:12.970 --> 00:04:18.570
+<v Ethan Fleischer>arrived and stirred up rebellion and summoned Serra Angels</v>
+
+00:04:18.570 --> 00:04:22.240
+<v Ethan Fleischer>to battle the Sheoltun occupation forces.</v>
+
+00:04:22.570 --> 00:04:27.840
+<v Ethan Fleischer>The Sheoltun withdrew eventually and their empire collapsed</v>
+
+00:04:28.130 --> 00:04:30.050
+<v Ethan Fleischer>relatively quickly after that.</v>
+
+00:04:30.050 --> 00:04:30.840
+<v Ethan Fleischer>And so</v>
+
+00:04:31.170 --> 00:04:35.810
+<v Ethan Fleischer>the people of Epityr and New Argive were very grateful, you know,</v>
+
+00:04:35.810 --> 00:04:39.810
+<v Ethan Fleischer>not only to the song mage, but also to Serra herself.</v>
+
+00:04:39.810 --> 00:04:43.570
+<v Ethan Fleischer>And Serra worship became very popular in that country at that point.</v>
+
+00:04:43.570 --> 00:04:45.650
+<v Kelly Digges>Right. And they built this, yeah, this giant temple.</v>
+
+00:04:45.650 --> 00:04:49.810
+<v Kelly Digges>Now, the Sheoltun Empire could have done something useful after all this.</v>
+
+00:04:49.810 --> 00:04:52.690
+<v Kelly Digges>Instead, they outlawed Serra worship within their borders.</v>
+
+00:04:52.690 --> 00:04:55.250
+<v Kelly Digges>They thought, well, you know, if Serra messed us up,</v>
+
+00:04:55.250 --> 00:04:59.320
+<v Kelly Digges>they embraced the superficially similar Church of Angelfire.</v>
+
+00:04:59.730 --> 00:05:00.280
+<v Kelly Digges>And</v>
+
+00:05:00.610 --> 00:05:06.850
+<v Kelly Digges>Serra worship remained illegal after the Sheoltun Empire fell and re-emerged as Benalia.</v>
+
+00:05:06.850 --> 00:05:12.200
+<v Kelly Digges>Enforcement of that illegality varied in various times and places,</v>
+
+00:05:13.170 --> 00:05:16.050
+<v Kelly Digges>but it was outlawed by the Benalish.</v>
+
+00:05:16.050 --> 00:05:17.960
+<v Kelly Digges>Then we have this second strand.</v>
+
+00:05:17.970 --> 00:05:22.210
+<v Kelly Digges>After Serra left Dominaria, she built a place called Serra's Realm.</v>
+
+00:05:22.210 --> 00:05:26.610
+<v Kelly Digges>Artificial plane of sky, clouds, angels, very nice things.</v>
+
+00:05:26.610 --> 00:05:31.960
+<v Kelly Digges>We saw that in the Urza's Saga set when Urza went there and, of course, ruined it.</v>
+
+00:05:32.130 --> 00:05:32.680
+<v Kelly Digges>Because</v>
+
+00:05:33.010 --> 00:05:34.760
+<v Kelly Digges>that was kind of his thing.</v>
+
+00:05:34.770 --> 00:05:38.610
+<v Kelly Digges>There were angels and humans living there, and this is where Serra herself really codified</v>
+
+00:05:38.610 --> 00:05:40.850
+<v Kelly Digges>a religion, where she sat down and said, Hey,</v>
+
+00:05:40.850 --> 00:05:44.610
+<v Kelly Digges>we're going to have a church and we're going to sing songs and we're going to talk about</v>
+
+00:05:44.610 --> 00:05:47.730
+<v Kelly Digges>our values and what we believe in.</v>
+
+00:05:47.730 --> 00:05:52.130
+<v Kelly Digges>This is where you get the emergence of the four virtues of the Church of Serra,</v>
+
+00:05:52.130 --> 00:05:55.330
+<v Kelly Digges>which are art, discourse, freedom, and peace.</v>
+
+00:05:55.330 --> 00:05:58.040
+<v Kelly Digges>This is buried in one of the old novels.</v>
+
+00:05:58.730 --> 00:06:04.410
+<v Kelly Digges>That those are represented by the quartered circle that is one of the symbols of</v>
+
+00:06:04.410 --> 00:06:05.450
+<v Kelly Digges>the Serran faith.</v>
+
+00:06:05.450 --> 00:06:11.200
+<v Ethan Fleischer>Right, we've seen this on a bunch of Magic cards from Urza's Saga all the way up through</v>
+
+00:06:11.290 --> 00:06:14.010
+<v Ethan Fleischer>Masters 25 and into the Dominaria set.</v>
+
+00:06:14.010 --> 00:06:16.890
+<v Kelly Digges>That's right, which some eagle-eyed folks noticed.</v>
+
+00:06:16.890 --> 00:06:21.850
+<v Kelly Digges>Those do, at least I believe the quartered circle represents the four virtues because that</v>
+
+00:06:21.850 --> 00:06:24.000
+<v Kelly Digges>is a thing that Serra had four of.</v>
+
+00:06:24.330 --> 00:06:29.530
+<v Kelly Digges>You also have the Song of All, this tremendously long thousand-plus canto choral piece that</v>
+
+00:06:29.530 --> 00:06:32.970
+<v Kelly Digges>chronicles the creation of Serra's Realm, lays out a bunch of theological and moral</v>
+
+00:06:32.970 --> 00:06:38.410
+<v Kelly Digges>principles. It's got some prophecies in it, some actual history, some kind of parables.</v>
+
+00:06:38.410 --> 00:06:42.330
+<v Ethan Fleischer>We've seen a lot of quotations from the Song of All in flavor text over the years.</v>
+
+00:06:42.330 --> 00:06:45.450
+<v Kelly Digges>Including some new ones in Masters 25 and in Dominaria.</v>
+
+00:06:45.450 --> 00:06:46.640
+<v Kelly Digges>Not an accident.</v>
+
+00:06:47.030 --> 00:06:49.830
+<v Kelly Digges>Among these theological and moral principles,</v>
+
+00:06:49.830 --> 00:06:54.310
+<v Kelly Digges>there's a particular canto of the Song of All that lays out the idea that life's balance is</v>
+
+00:06:54.310 --> 00:06:59.740
+<v Kelly Digges>as a star, you know, five things, which is a more common number for us to have.</v>
+
+00:07:00.230 --> 00:07:05.030
+<v Kelly Digges>The Voice cycle from Urza block of Law, Grace, Reason, Duty,</v>
+
+00:07:05.030 --> 00:07:10.870
+<v Kelly Digges>and Truth corresponding to protection from red, black, blue,</v>
+
+00:07:10.870 --> 00:07:12.390
+<v Kelly Digges>green, and white.</v>
+
+00:07:12.390 --> 00:07:14.620
+<v Kelly Digges>More on that in a bit.</v>
+
+00:07:14.710 --> 00:07:19.110
+<v Kelly Digges>Serra's Realm was destroyed in 3360 AR,</v>
+
+00:07:19.110 --> 00:07:22.070
+<v Kelly Digges>3360 by the Argivian Reckoning Calendar.</v>
+
+00:07:22.070 --> 00:07:25.750
+<v Kelly Digges>So that's sometime after the fall of the Sheoltun Empire, the establishment of Benalia.</v>
+
+00:07:25.750 --> 00:07:30.340
+<v Kelly Digges>It was Urza's fault, but Urza also rescued people from it,</v>
+
+00:07:30.340 --> 00:07:34.740
+<v Kelly Digges>used the Weatherlight along with Jhoira and his ability to bring people with him when he</v>
+
+00:07:34.740 --> 00:07:39.780
+<v Kelly Digges>planeswalked to resettle angels and humans who survived Serra's Realm to Dominaria.</v>
+
+00:07:39.780 --> 00:07:42.410
+<v Kelly Digges>We don't know how many, hundreds, maybe a thousand.</v>
+
+00:07:43.700 --> 00:07:45.060
+<v Kelly Digges>They settled all over the place.</v>
+
+00:07:45.060 --> 00:07:47.220
+<v Kelly Digges>There were some who settled in Equatorial Zhalfir,</v>
+
+00:07:47.220 --> 00:07:49.850
+<v Kelly Digges>which at the time was being overseen by Teferi.</v>
+
+00:07:49.860 --> 00:07:54.100
+<v Kelly Digges>There were some who ended up as refugees fleeing Benalish religious persecution.</v>
+
+00:07:54.100 --> 00:07:55.620
+<v Kelly Digges>It's kind of a bummer.</v>
+
+00:07:55.620 --> 00:08:00.740
+<v Kelly Digges>Some of them, in the novel Bloodlines, end up in Benalia itself, kind of undercover.</v>
+
+00:08:00.740 --> 00:08:02.020
+<v Kelly Digges>They're very bad at being undercover.</v>
+
+00:08:02.020 --> 00:08:02.980
+<v Kelly Digges>When someone says, who are you?</v>
+
+00:08:02.980 --> 00:08:05.140
+<v Kelly Digges>They say, oh, we're worshipers of Serra.</v>
+
+00:08:05.140 --> 00:08:05.380
+<v Kelly Digges>Right.</v>
+
+00:08:05.380 --> 00:08:06.420
+<v Ethan Fleischer>What are they going to do? Lie?</v>
+
+00:08:06.420 --> 00:08:07.050
+<v Ethan Fleischer>Right.</v>
+
+00:08:07.140 --> 00:08:07.380
+<v Kelly Digges>Right.</v>
+
+00:08:07.380 --> 00:08:08.410
+<v Ethan Fleischer>There's no</v>
+
+00:08:08.740 --> 00:08:09.930
+<v Ethan Fleischer>way. One of</v>
+
+00:08:10.400 --> 00:08:13.040
+<v Ethan Fleischer>their five things, their Voices, is the Voice of Truth.</v>
+
+00:08:13.040 --> 00:08:14.550
+<v Kelly Digges>The Voice of Truth. Yeah, no.</v>
+
+00:08:15.600 --> 00:08:19.200
+<v Kelly Digges>So, you know, but they were able to remain undercover.</v>
+
+00:08:19.200 --> 00:08:21.670
+<v Kelly Digges>They weren't exposed, or at least they weren't rooted out.</v>
+
+00:08:21.760 --> 00:08:26.390
+<v Kelly Digges>And with Urza's help, they actually ended up becoming the allies of the Capashen family,</v>
+
+00:08:26.480 --> 00:08:30.400
+<v Kelly Digges>one of Benalia's ruling families who would later go on to produce Gerrard,</v>
+
+00:08:30.400 --> 00:08:32.560
+<v Kelly Digges>one of the great heroes of Dominaria.</v>
+
+00:08:32.560 --> 00:08:34.720
+<v Kelly Digges>Serra herself did not come with them.</v>
+
+00:08:34.720 --> 00:08:36.640
+<v Kelly Digges>She fled to Ulgrotha.</v>
+
+00:08:36.640 --> 00:08:38.470
+<v Ethan Fleischer>That's where the Homelands set</v>
+
+00:08:39.040 --> 00:08:39.760
+<v Ethan Fleischer>took place.</v>
+
+00:08:39.760 --> 00:08:40.710
+<v Kelly Digges>That's right.</v>
+
+00:08:41.120 --> 00:08:44.320
+<v Kelly Digges>Her decision not to come with them is an interesting one that I would love to dig in more.</v>
+
+00:08:44.320 --> 00:08:45.840
+<v Kelly Digges>It's not what we're doing today, though.</v>
+
+00:08:45.840 --> 00:08:47.590
+<v Kelly Digges>So these Serrans,</v>
+
+00:08:47.920 --> 00:08:49.280
+<v Kelly Digges>Serra's not with them.</v>
+
+00:08:49.280 --> 00:08:52.640
+<v Kelly Digges>They may not know if she's alive or not, but they're coming to Dominaria with direct</v>
+
+00:08:52.640 --> 00:08:53.680
+<v Kelly Digges>personal knowledge of Serra.</v>
+
+00:08:53.680 --> 00:08:55.200
+<v Kelly Digges>They walked with her. They sang with her.</v>
+
+00:08:55.200 --> 00:08:56.390
+<v Kelly Digges>They knew her.</v>
+
+00:08:57.530 --> 00:09:00.090
+<v Kelly Digges>That, I have to imagine, was a little bit chaotic.</v>
+
+00:09:00.090 --> 00:09:04.490
+<v Kelly Digges>That you have people on Dominaria who've been worshiping this vague memory of Serra</v>
+
+00:09:04.490 --> 00:09:08.970
+<v Kelly Digges>codified as a church, you know, in a place that has this enmity,</v>
+
+00:09:08.970 --> 00:09:13.530
+<v Kelly Digges>this ancient enmity with Benalia, or at least with its predecessor,</v>
+
+00:09:13.530 --> 00:09:17.930
+<v Kelly Digges>versus people who are now settling in Benalia who knew her, who are saying, Oh, yeah, no,</v>
+
+00:09:17.930 --> 00:09:19.130
+<v Kelly Digges>yeah, we know her, she's cool.</v>
+
+00:09:19.130 --> 00:09:20.490
+<v Kelly Digges>Do you want to hear what she actually said?</v>
+
+00:09:20.490 --> 00:09:21.530
+<v Kelly Digges>Like, we got it.</v>
+
+00:09:21.530 --> 00:09:22.810
+<v Kelly Digges>We can sing it.</v>
+
+00:09:22.810 --> 00:09:23.850
+<v Kelly Digges>We talked to her last week.</v>
+
+00:09:23.850 --> 00:09:27.840
+<v Kelly Digges>Yeah, it's a thousand cantos, so sit down, but you know, yeah, we'll sing it to you.</v>
+
+00:09:28.250 --> 00:09:32.400
+<v Kelly Digges>Now, they have literal angels backing them up, going, Yep, that's now that's what she said.</v>
+
+00:09:32.540 --> 00:09:33.500
+<v Kelly Digges>Yep, that's how it was.</v>
+
+00:09:33.500 --> 00:09:36.380
+<v Kelly Digges>So that went a little more smoothly than it might have in our world,</v>
+
+00:09:36.380 --> 00:09:41.820
+<v Kelly Digges>and it resulted in a synthesis, in a syncretism, rather than in a real schism.</v>
+
+00:09:41.820 --> 00:09:45.900
+<v Kelly Digges>So this synthesis begins to emerge, and the Song of All in particular is embraced by all</v>
+
+00:09:45.900 --> 00:09:49.810
+<v Kelly Digges>Dominarian Serra worshipers in many different, many different branches,</v>
+
+00:09:49.820 --> 00:09:52.540
+<v Kelly Digges>including over in the original temple at Epityr.</v>
+
+00:09:52.540 --> 00:09:54.060
+<v Kelly Digges>All right, so that's two.</v>
+
+00:09:54.060 --> 00:09:55.420
+<v Kelly Digges>There's a third strand.</v>
+
+00:09:55.420 --> 00:09:57.260
+<v Ethan Fleischer>Right, you said she went to Ulgrotha.</v>
+
+00:09:57.260 --> 00:09:58.700
+<v Kelly Digges>She went to Ulgrotha.</v>
+
+00:09:58.700 --> 00:10:00.610
+<v Kelly Digges>That did not go so well.</v>
+
+00:10:01.020 --> 00:10:03.580
+<v Kelly Digges>Her husband, right, they were actually married.</v>
+
+00:10:03.580 --> 00:10:08.140
+<v Kelly Digges>Boyfriend, her dude, her fella, her friend, Feroz, died.</v>
+
+00:10:08.140 --> 00:10:13.580
+<v Kelly Digges>And she fled once again, this time back to Dominaria in a place called Sursi.</v>
+
+00:10:13.580 --> 00:10:16.060
+<v Ethan Fleischer>Right, that's where the Cathedral of Serra is.</v>
+
+00:10:16.060 --> 00:10:17.870
+<v Kelly Digges>That's right. It wasn't at the time.</v>
+
+00:10:17.870 --> 00:10:21.780
+<v Kelly Digges>At the time, Sursi was famous only for its pegasuses.</v>
+
+00:10:22.190 --> 00:10:26.820
+<v Kelly Digges>Mesa Pegasus refers to the village of Sursi in its flavor text.</v>
+
+00:10:26.910 --> 00:10:29.870
+<v Kelly Digges>So this would have been around 3800 AR.</v>
+
+00:10:29.870 --> 00:10:30.990
+<v Kelly Digges>We don't know for sure.</v>
+
+00:10:30.990 --> 00:10:35.230
+<v Kelly Digges>There's these cryptic comments by Nicol Bolas in the Time Spiral novel that allow us to</v>
+
+00:10:35.230 --> 00:10:36.660
+<v Kelly Digges>kind of place it.</v>
+
+00:10:36.750 --> 00:10:39.790
+<v Kelly Digges>Around 3800 AR is when I believe that happened.</v>
+
+00:10:39.790 --> 00:10:43.950
+<v Kelly Digges>And she finds herself, this is in the comic, she finds herself among a bunch of refugees.</v>
+
+00:10:43.950 --> 00:10:48.260
+<v Kelly Digges>And digging into the timeline a little, it's plausible that those could actually have been</v>
+
+00:10:48.350 --> 00:10:52.350
+<v Kelly Digges>Serra worshipers fleeing Benalia because of religious persecution.</v>
+
+00:10:52.350 --> 00:10:53.230
+<v Kelly Digges>The timing works out.</v>
+
+00:10:53.230 --> 00:10:54.670
+<v Kelly Digges>It could have been her own people.</v>
+
+00:10:54.670 --> 00:11:00.190
+<v Kelly Digges>They could have had her name on their lips begging for protection from this time of</v>
+
+00:11:00.190 --> 00:11:01.300
+<v Kelly Digges>trial.</v>
+
+00:11:02.830 --> 00:11:04.350
+<v Kelly Digges>I find that idea very interesting.</v>
+
+00:11:04.350 --> 00:11:08.270
+<v Kelly Digges>Again, no confirmation on that, but she certainly was among these refugees who are fleeing</v>
+
+00:11:08.270 --> 00:11:11.300
+<v Kelly Digges>from some unknown disaster or crisis.</v>
+
+00:11:11.870 --> 00:11:14.910
+<v Kelly Digges>She's attacked by some guy who calls her [unclear].</v>
+
+00:11:14.910 --> 00:11:17.310
+<v Kelly Digges>Bad move. She's a Planeswalker, man.</v>
+
+00:11:17.310 --> 00:11:19.710
+<v Kelly Digges>But she's seeing all this misery around her,</v>
+
+00:11:19.710 --> 00:11:22.910
+<v Kelly Digges>and she doesn't want to use her power to heal herself.</v>
+
+00:11:22.910 --> 00:11:26.430
+<v Kelly Digges>I think when you read the comic, it's easy to interpret it as grief.</v>
+
+00:11:26.430 --> 00:11:27.470
+<v Kelly Digges>I see it differently.</v>
+
+00:11:27.470 --> 00:11:29.700
+<v Kelly Digges>I think she wants to help these people.</v>
+
+00:11:30.190 --> 00:11:31.060
+<v Kelly Digges>And so</v>
+
+00:11:31.390 --> 00:11:33.140
+<v Kelly Digges>instead, she</v>
+
+00:11:33.550 --> 00:11:38.820
+<v Kelly Digges>expels her Planeswalker powers into the land, into the land of Sursi, and</v>
+
+00:11:39.230 --> 00:11:42.590
+<v Kelly Digges>just blasts it with white mana and kind of sanctifies it.</v>
+
+00:11:42.590 --> 00:11:46.270
+<v Ethan Fleischer>Right, we've seen this kind of move in the past with pre-Mending Planeswalkers.</v>
+
+00:11:46.270 --> 00:11:51.810
+<v Ethan Fleischer>Sometimes they give up their immortal powers to infuse the land</v>
+
+00:11:51.810 --> 00:11:52.930
+<v Ethan Fleischer>with energy, right?</v>
+
+00:11:52.930 --> 00:11:54.690
+<v Ethan Fleischer>And revitalize the land.</v>
+
+00:11:54.690 --> 00:11:56.930
+<v Kelly Digges>Right, Greensleeves being the big example there.</v>
+
+00:11:56.930 --> 00:11:59.170
+<v Kelly Digges>Yeah, so this has happened before.</v>
+
+00:11:59.170 --> 00:12:03.010
+<v Kelly Digges>This monk named Brother Angus tends to her as she dies.</v>
+
+00:12:03.010 --> 00:12:05.490
+<v Kelly Digges>She kind of tells him her parting wisdom.</v>
+
+00:12:05.490 --> 00:12:11.000
+<v Kelly Digges>This is memorialized in a new addendum to the Song of All, the Cantos Beyond 1000,</v>
+
+00:12:11.090 --> 00:12:14.360
+<v Kelly Digges>that are known informally as Brother Angus's Lament,</v>
+
+00:12:14.930 --> 00:12:16.280
+<v Kelly Digges>that talks about</v>
+
+00:12:17.410 --> 00:12:21.800
+<v Kelly Digges>this beautiful, graceful person who comes and gives her wisdom and dies,</v>
+
+00:12:22.050 --> 00:12:26.690
+<v Kelly Digges>using some of the same language that is used about her in the early cantos of the Song of</v>
+
+00:12:26.690 --> 00:12:29.640
+<v Kelly Digges>All when it's describing the creation of the world and everything.</v>
+
+00:12:30.470 --> 00:12:31.430
+<v Kelly Digges>So she dies.</v>
+
+00:12:31.430 --> 00:12:36.230
+<v Kelly Digges>Brother Angus spends most of the rest of his life building the Cathedral of Serra at Sursi</v>
+
+00:12:36.230 --> 00:12:38.620
+<v Kelly Digges>on the spot where she died, more or less.</v>
+
+00:12:38.710 --> 00:12:41.670
+<v Kelly Digges>Sursi becomes a holy land under Serra's literal blessing.</v>
+
+00:12:41.670 --> 00:12:46.700
+<v Kelly Digges>New angels still appear there occasionally in the cathedral at Sursi.</v>
+
+00:12:46.950 --> 00:12:51.270
+<v Kelly Digges>It's entirely possible that the temple at Epityr and the Cathedral at Sursi spent some time</v>
+
+00:12:51.270 --> 00:12:53.430
+<v Kelly Digges>as rival power centers to one another.</v>
+
+00:12:53.430 --> 00:12:54.940
+<v Kelly Digges>These things happen.</v>
+
+00:12:55.190 --> 00:12:56.310
+<v Kelly Digges>They have since reconciled.</v>
+
+00:12:56.310 --> 00:12:59.750
+<v Kelly Digges>Again, it helps a lot when you have literal angels going like, guys, guys, guys,</v>
+
+00:12:59.750 --> 00:13:00.630
+<v Kelly Digges>it's the same thing.</v>
+
+00:13:00.630 --> 00:13:01.820
+<v Kelly Digges>It's all cool.</v>
+
+00:13:02.390 --> 00:13:03.820
+<v Kelly Digges>Helps a ton.</v>
+
+00:13:03.910 --> 00:13:09.190
+<v Kelly Digges>By the time of the Phyrexian invasion, Serra Angels are openly aiding Benalia in the fight</v>
+
+00:13:09.190 --> 00:13:10.940
+<v Kelly Digges>against Phyrexia.</v>
+
+00:13:11.270 --> 00:13:16.220
+<v Kelly Digges>We don't know exactly how that shift took place, but by</v>
+
+00:13:17.990 --> 00:13:22.160
+<v Kelly Digges>that time, that's what, 40, 420, 4205 AR.</v>
+
+00:13:22.160 --> 00:13:25.360
+<v Kelly Digges>You've got Serrans on good terms with Benalia.</v>
+
+00:13:25.360 --> 00:13:29.600
+<v Kelly Digges>I mean, possibly it's just silly to outlaw angels who are trying to protect you from</v>
+
+00:13:29.600 --> 00:13:31.920
+<v Kelly Digges>biomechanical zombie monsters.</v>
+
+00:13:31.920 --> 00:13:36.880
+<v Ethan Fleischer>I mean, the Benalish did like arrest Gerrard for trying to warn them about the Phyrexian</v>
+
+00:13:36.880 --> 00:13:38.560
+<v Ethan Fleischer>invasion. They are somewhat silly.</v>
+
+00:13:38.560 --> 00:13:39.600
+<v Kelly Digges>That's true. That's true.</v>
+
+00:13:39.600 --> 00:13:42.550
+<v Kelly Digges>But regardless, the Serra Angels were able to help.</v>
+
+00:13:42.880 --> 00:13:45.430
+<v Kelly Digges>So that's three strands.</v>
+
+00:13:46.080 --> 00:13:48.870
+<v Kelly Digges>And I think those are the three obvious ones.</v>
+
+00:13:49.120 --> 00:13:51.520
+<v Kelly Digges>But while we were working on Dominaria worldbuilding,</v>
+
+00:13:51.520 --> 00:13:54.790
+<v Kelly Digges>I found what I believe is a fourth strand of Serra worship.</v>
+
+00:13:55.440 --> 00:13:56.800
+<v Kelly Digges>This is where it gets interesting.</v>
+
+00:13:56.800 --> 00:13:58.560
+<v Kelly Digges>I had way too much fun with this.</v>
+
+00:13:58.560 --> 00:14:03.330
+<v Kelly Digges>So let's look across the ocean to Otaria just after the invasion.</v>
+
+00:14:03.330 --> 00:14:05.330
+<v Kelly Digges>What's going on there right after the invasion?</v>
+
+00:14:05.330 --> 00:14:08.530
+<v Ethan Fleischer>Well, Otaria was relatively untouched by the invasion.</v>
+
+00:14:08.530 --> 00:14:14.050
+<v Ethan Fleischer>The Phyrexians did not deal nearly as much damage to that continent as they did to most</v>
+
+00:14:14.050 --> 00:14:15.170
+<v Ethan Fleischer>of the other ones.</v>
+
+00:14:15.170 --> 00:14:19.410
+<v Ethan Fleischer>So a lot of people ended up settling there when their homes were destroyed.</v>
+
+00:14:19.410 --> 00:14:22.770
+<v Ethan Fleischer>There were a lot of refugees that moved to Otaria.</v>
+
+00:14:22.770 --> 00:14:27.170
+<v Kelly Digges>Yeah, there's some references to like Hurloon and Talruum, you know,</v>
+
+00:14:27.170 --> 00:14:30.040
+<v Kelly Digges>being left behind by the Minotaurs and that kind of thing.</v>
+
+00:14:30.770 --> 00:14:31.320
+<v Kelly Digges>And</v>
+
+00:14:31.810 --> 00:14:36.770
+<v Kelly Digges>on Otaria, it's established in Odyssey and Onslaught Block that the Plains Nomads and the</v>
+
+00:14:36.770 --> 00:14:40.520
+<v Kelly Digges>aven, these bird people, worship the Ancestor,</v>
+
+00:14:40.800 --> 00:14:45.600
+<v Kelly Digges>who is this white-aligned goddess associated with the sky and with rebirth.</v>
+
+00:14:45.600 --> 00:14:47.990
+<v Kelly Digges>That sounds kind of familiar.</v>
+
+00:14:48.240 --> 00:14:50.160
+<v Kelly Digges>You know, it's common tropes, whatever.</v>
+
+00:14:50.160 --> 00:14:53.440
+<v Kelly Digges>But it gets, there's much more, there's a much more specific clue.</v>
+
+00:14:53.440 --> 00:14:59.030
+<v Kelly Digges>Odyssey has this cycle of spheres that prevent damage of a certain color.</v>
+
+00:14:59.040 --> 00:15:01.200
+<v Kelly Digges>Sphere of Grace, Sphere of Law, etc.</v>
+
+00:15:01.200 --> 00:15:04.480
+<v Kelly Digges>Without necessarily thinking about the deep spiritual implications,</v>
+
+00:15:04.480 --> 00:15:08.800
+<v Kelly Digges>the people working on Magic at the time named those cards using the same five words from</v>
+
+00:15:08.800 --> 00:15:12.080
+<v Kelly Digges>the Voice cycle. We have words for protection from red and protection from blue and</v>
+
+00:15:12.080 --> 00:15:14.720
+<v Kelly Digges>whatever. It's not exactly protection, but it's the same kind of thing.</v>
+
+00:15:14.720 --> 00:15:16.080
+<v Kelly Digges>So they use the same words.</v>
+
+00:15:16.080 --> 00:15:20.880
+<v Kelly Digges>The ones that come straight from the source of Serran theology, the Song of All.</v>
+
+00:15:20.880 --> 00:15:21.430
+<v Ethan Fleischer>So</v>
+
+00:15:21.920 --> 00:15:23.110
+<v Ethan Fleischer>these people,</v>
+
+00:15:23.440 --> 00:15:29.270
+<v Ethan Fleischer>the Northern Order and the aven and the other bird people had some sort of</v>
+
+00:15:29.450 --> 00:15:33.530
+<v Ethan Fleischer>contact with the Serran church or Serra herself?</v>
+
+00:15:33.530 --> 00:15:34.650
+<v Kelly Digges>Pretty definitely.</v>
+
+00:15:34.650 --> 00:15:38.570
+<v Kelly Digges>There's also the reprinted Disciple of Grace in Onslaught,</v>
+
+00:15:38.570 --> 00:15:41.770
+<v Kelly Digges>which finds an evil Cabal counterpart in Disciple of Malice.</v>
+
+00:15:41.770 --> 00:15:46.170
+<v Kelly Digges>As a pairing, we continued in Dominaria with the Serran Knight of Grace and the Cabal</v>
+
+00:15:46.170 --> 00:15:47.290
+<v Kelly Digges>Knight of Malice.</v>
+
+00:15:47.290 --> 00:15:50.320
+<v Ethan Fleischer>So if I recall correctly, the aven</v>
+
+00:15:50.730 --> 00:15:53.370
+<v Ethan Fleischer>are not from Dominaria originally.</v>
+
+00:15:53.370 --> 00:15:58.000
+<v Ethan Fleischer>They are refugees from some other plane where a war or something</v>
+
+00:15:58.330 --> 00:15:59.530
+<v Ethan Fleischer>drove them out.</v>
+
+00:15:59.530 --> 00:16:00.160
+<v Kelly Digges>Yeah,</v>
+
+00:16:00.970 --> 00:16:04.970
+<v Kelly Digges>I don't know much about that, but there was a lot of movement of whole populations between</v>
+
+00:16:04.970 --> 00:16:06.410
+<v Kelly Digges>planes at that time, certainly.</v>
+
+00:16:06.410 --> 00:16:09.120
+<v Ethan Fleischer>It makes it very uncertain where they could have picked up</v>
+
+00:16:09.510 --> 00:16:10.060
+<v Ethan Fleischer>this</v>
+
+00:16:10.470 --> 00:16:11.510
+<v Ethan Fleischer>faith, right?</v>
+
+00:16:11.510 --> 00:16:16.870
+<v Ethan Fleischer>Because maybe it was on their original home plane, maybe it was after they came to Otaria.</v>
+
+00:16:16.870 --> 00:16:20.070
+<v Ethan Fleischer>There are so many possibilities and very little information.</v>
+
+00:16:20.070 --> 00:16:24.700
+<v Kelly Digges>Yeah, yeah. Otaria's got these refugees from all over this world and other worlds.</v>
+
+00:16:24.710 --> 00:16:26.380
+<v Kelly Digges>You know, they could have arrived</v>
+
+00:16:27.030 --> 00:16:29.670
+<v Kelly Digges>from some other world where Serra had been that we don't even know about.</v>
+
+00:16:29.670 --> 00:16:33.590
+<v Kelly Digges>They could have arrived from Terisiare and the Temple at Epityr there.</v>
+
+00:16:33.590 --> 00:16:37.270
+<v Kelly Digges>They could have arrived from Benalia, from Sursi, even from Jamuraa,</v>
+
+00:16:37.270 --> 00:16:39.670
+<v Kelly Digges>where some of them settled in Zhalfir.</v>
+
+00:16:39.670 --> 00:16:41.340
+<v Ethan Fleischer>Sure, just there's.</v>
+
+00:16:41.350 --> 00:16:44.780
+<v Ethan Fleischer>We never see bird people in,</v>
+
+00:16:45.110 --> 00:16:49.270
+<v Ethan Fleischer>we didn't see bird people in Magic until the camera moved to Otaria.</v>
+
+00:16:49.270 --> 00:16:52.470
+<v Kelly Digges>Yeah, sorry. I mean, Serra worshipers could have arrived from all these different places.</v>
+
+00:16:52.470 --> 00:16:56.150
+<v Kelly Digges>The aven, wherever the aven came from, Serra worship could have arrived through any of</v>
+
+00:16:56.150 --> 00:17:00.550
+<v Kelly Digges>these different vectors, or maybe Serra herself came to Otaria on her earlier visit to</v>
+
+00:17:00.550 --> 00:17:03.260
+<v Kelly Digges>Dominaria, the same way that she came to Terisiare.</v>
+
+00:17:03.350 --> 00:17:04.310
+<v Kelly Digges>We really don't know.</v>
+
+00:17:04.310 --> 00:17:08.380
+<v Kelly Digges>Their version of the theology seems a little more distant from the source.</v>
+
+00:17:08.390 --> 00:17:12.470
+<v Kelly Digges>They don't have Serra's name, and they ascribe to her some qualities that the physical,</v>
+
+00:17:12.470 --> 00:17:14.780
+<v Kelly Digges>literal Serra didn't necessarily have.</v>
+
+00:17:14.870 --> 00:17:18.150
+<v Kelly Digges>But there was so much upheaval going on after the invasion that that might not be a</v>
+
+00:17:18.150 --> 00:17:23.020
+<v Kelly Digges>function of time. That might be just a function of the chaos and lost information.</v>
+
+00:17:23.440 --> 00:17:28.320
+<v Kelly Digges>So, you have this worship of the Ancestor, which I believe there's a very convincing case,</v>
+
+00:17:28.320 --> 00:17:30.640
+<v Kelly Digges>is in fact a form of Serra worship.</v>
+
+00:17:30.640 --> 00:17:32.720
+<v Kelly Digges>It is a little different from other Serra worship.</v>
+
+00:17:32.720 --> 00:17:35.030
+<v Kelly Digges>The Ancestor is much less personified.</v>
+
+00:17:35.040 --> 00:17:37.270
+<v Kelly Digges>She kind of lives in the sky.</v>
+
+00:17:37.280 --> 00:17:40.240
+<v Kelly Digges>She is purported to have made the entire world,</v>
+
+00:17:40.240 --> 00:17:44.400
+<v Kelly Digges>which I think is a reasonable misunderstanding of the early cantos of the Song of All,</v>
+
+00:17:44.400 --> 00:17:49.750
+<v Kelly Digges>which are about Serra literally making Serra's Realm, making a world, just not this one.</v>
+
+00:17:50.240 --> 00:17:56.310
+<v Kelly Digges>So, all in all, this strongly suggests to me that these Northern Order and these aven</v>
+
+00:17:56.640 --> 00:17:57.190
+<v Kelly Digges>are</v>
+
+00:17:57.520 --> 00:18:00.870
+<v Kelly Digges>a distant branch of the Serran faith.</v>
+
+00:18:00.950 --> 00:18:04.070
+<v Kelly Digges>So after Karona's war and all of the mess there,</v>
+
+00:18:04.070 --> 00:18:09.030
+<v Kelly Digges>refugees flee from Otaria because their refuge has become just another crisis point.</v>
+
+00:18:09.030 --> 00:18:14.070
+<v Kelly Digges>That includes nomads and especially the aven who left the continent in huge flocks looking</v>
+
+00:18:14.070 --> 00:18:14.870
+<v Kelly Digges>for a place to live.</v>
+
+00:18:14.870 --> 00:18:17.350
+<v Kelly Digges>And they brought worship of the Ancestor with them.</v>
+
+00:18:17.350 --> 00:18:22.380
+<v Kelly Digges>Some of those nomads and a lot of aven settled in Benalia, which took them in.</v>
+
+00:18:22.790 --> 00:18:27.750
+<v Kelly Digges>Aven brought this distinctive claw staff thing as part of their religious order.</v>
+
+00:18:27.750 --> 00:18:32.460
+<v Kelly Digges>You can see that on cards like Serra Disciple and Teshar, Ancestor's Apostle.</v>
+
+00:18:33.110 --> 00:18:35.830
+<v Kelly Digges>So they're in Benalia and then after the Mending,</v>
+
+00:18:35.830 --> 00:18:39.670
+<v Kelly Digges>when Benalia is rebuilding itself and the church is rebuilding itself and they're literally</v>
+
+00:18:39.670 --> 00:18:43.110
+<v Kelly Digges>building a new Serra's Realm in the skies above Benalia,</v>
+
+00:18:43.110 --> 00:18:45.340
+<v Kelly Digges>all these strands of history are coming together.</v>
+
+00:18:45.460 --> 00:18:50.250
+<v Kelly Digges>Serran theologians come to believe that the Ancestor was Serra in a different guise.</v>
+
+00:18:50.340 --> 00:18:54.340
+<v Kelly Digges>The various teachings about the Ancestor and Serra came to be applied to both.</v>
+
+00:18:54.340 --> 00:18:58.420
+<v Kelly Digges>Some modern Serra worshipers believe that Serra created this world, the world,</v>
+
+00:18:58.420 --> 00:18:59.460
+<v Kelly Digges>maybe every world.</v>
+
+00:18:59.460 --> 00:19:00.580
+<v Kelly Digges>Who knows?</v>
+
+00:19:00.580 --> 00:19:06.340
+<v Kelly Digges>The Capashens, one of the Benalish ruling families, openly embrace Serra worship.</v>
+
+00:19:06.340 --> 00:19:09.540
+<v Kelly Digges>By the present day, the Serran Church is the state religion in Benalia.</v>
+
+00:19:09.540 --> 00:19:13.780
+<v Kelly Digges>Other religions are still legal, other than demonic cults like the Cabal.</v>
+
+00:19:13.780 --> 00:19:16.340
+<v Kelly Digges>And there are still adherents of the Church of Angelfire,</v>
+
+00:19:16.340 --> 00:19:19.300
+<v Kelly Digges>particularly among traditionalists like House Croger.</v>
+
+00:19:19.300 --> 00:19:23.140
+<v Ethan Fleischer>Church of Angelfire worships Gabriel Angelfire.</v>
+
+00:19:23.140 --> 00:19:27.380
+<v Ethan Fleischer>That's certainly the Magic card that can sometimes have Rampage from Legends.</v>
+
+00:19:27.380 --> 00:19:28.740
+<v Kelly Digges>Occasionally it does have Rampage.</v>
+
+00:19:28.740 --> 00:19:32.020
+<v Kelly Digges>Yes. That was pretty clearly a reference to Gabriel Angelfire.</v>
+
+00:19:32.020 --> 00:19:34.660
+<v Kelly Digges>I like the idea that it is superficially similar.</v>
+
+00:19:34.660 --> 00:19:38.970
+<v Kelly Digges>And, you know, Benalish history now is very tangled up with Serran history.</v>
+
+00:19:38.980 --> 00:19:43.050
+<v Kelly Digges>The Benalish have this long-standing rivalry with the Avenant</v>
+
+00:19:43.540 --> 00:19:46.650
+<v Kelly Digges>or the D'Avenant from the Isle of Avenant.</v>
+
+00:19:46.900 --> 00:19:49.700
+<v Ethan Fleischer>That's the island just off the coast of Benalia.</v>
+
+00:19:49.700 --> 00:19:52.170
+<v Kelly Digges>That's right. They're a matriarchal</v>
+
+00:19:52.820 --> 00:19:55.210
+<v Kelly Digges>society with a lot of archers.</v>
+
+00:19:55.620 --> 00:19:56.960
+<v Kelly Digges>They...</v>
+
+00:19:56.960 --> 00:20:01.520
+<v Kelly Digges>I'm guessing. I'm guessing that they were already Serra worshipers because they are rivals</v>
+
+00:20:01.520 --> 00:20:03.920
+<v Kelly Digges>of Benalia. Benalia hates Serra worship.</v>
+
+00:20:03.920 --> 00:20:10.080
+<v Kelly Digges>They are matriarchal and Serra worship has a female deity versus the Church of Angelfire's</v>
+
+00:20:10.080 --> 00:20:15.920
+<v Kelly Digges>male deity. I'm guessing that the Avenant were Serra worshipers all along</v>
+
+00:20:15.920 --> 00:20:22.160
+<v Kelly Digges>and have watched with some amusement as their cousins across the channel</v>
+
+00:20:22.160 --> 00:20:25.830
+<v Kelly Digges>adopt Serra worship wholeheartedly.</v>
+
+00:20:26.160 --> 00:20:27.910
+<v Kelly Digges>I like that thought.</v>
+
+00:20:27.920 --> 00:20:31.680
+<v Kelly Digges>So now the modern Church of Serra is this sprawling organization.</v>
+
+00:20:31.680 --> 00:20:33.750
+<v Kelly Digges>You have different orders.</v>
+
+00:20:34.000 --> 00:20:37.120
+<v Kelly Digges>Some of them are devoted to the worship of Serra as the Ancestor.</v>
+
+00:20:37.120 --> 00:20:40.150
+<v Kelly Digges>Many aven join the Order of the Ancestor.</v>
+
+00:20:40.240 --> 00:20:44.800
+<v Kelly Digges>There are also all of these other orders around the four virtues,</v>
+
+00:20:44.800 --> 00:20:47.990
+<v Kelly Digges>around the five points of balance.</v>
+
+00:20:48.950 --> 00:20:53.270
+<v Kelly Digges>There's even an Order of Akroma, which inaccurately regards Akroma as a Serra Angel.</v>
+
+00:20:53.270 --> 00:20:54.780
+<v Kelly Digges>She is, of course, not.</v>
+
+00:20:55.430 --> 00:21:00.150
+<v Kelly Digges>There are Serran stories that hold that Serra's blessing played some direct role in the</v>
+
+00:21:00.150 --> 00:21:04.540
+<v Kelly Digges>defeat of Yawgmoth during the Phyrexian invasion, that she guided Gerrard's hand</v>
+
+00:21:05.110 --> 00:21:07.260
+<v Kelly Digges>when he struck against Yawgmoth.</v>
+
+00:21:07.270 --> 00:21:13.430
+<v Kelly Digges>Lots of beliefs that aren't true, but all of it traces back ultimately to this Planeswalker</v>
+
+00:21:13.430 --> 00:21:18.950
+<v Kelly Digges>who really lived and really died and really did try to make things better for all these</v>
+
+00:21:18.950 --> 00:21:19.510
+<v Kelly Digges>people.</v>
+
+00:21:19.510 --> 00:21:21.430
+<v Ethan Fleischer>Very interesting stuff.</v>
+
+00:21:21.430 --> 00:21:25.750
+<v Ethan Fleischer>All right. Today we're going to have two history questions of the week because they're</v>
+
+00:21:25.750 --> 00:21:27.500
+<v Ethan Fleischer>smaller questions.</v>
+
+00:21:27.750 --> 00:21:31.340
+<v Ethan Fleischer>These are both from Baranellos.</v>
+
+00:21:31.430 --> 00:21:35.110
+<v Ethan Fleischer>When the heck did Hazezon Tamar live?</v>
+
+00:21:35.110 --> 00:21:38.490
+<v Ethan Fleischer>We've never been able to properly place that on a timeline.</v>
+
+00:21:38.490 --> 00:21:44.170
+<v Kelly Digges>Okay, so this is a small continuity crash that bugs all heck out of</v>
+
+00:21:44.170 --> 00:21:48.170
+<v Kelly Digges>people who have really, really dug into Magic continuity.</v>
+
+00:21:48.170 --> 00:21:51.290
+<v Ethan Fleischer>Right, well, I guess briefly, who is Hazezon Tamar?</v>
+
+00:21:51.290 --> 00:21:52.730
+<v Kelly Digges>Oh, gosh, you want to... You want me to answer that?</v>
+
+00:21:52.730 --> 00:21:54.090
+<v Kelly Digges>Yeah, you've read these books more recently.</v>
+
+00:21:54.090 --> 00:21:56.480
+<v Ethan Fleischer>So Hazezon Tamar was a</v>
+
+00:21:57.370 --> 00:22:02.240
+<v Ethan Fleischer>former pirate who set himself up as sort of a</v>
+
+00:22:02.730 --> 00:22:08.330
+<v Ethan Fleischer>merchant, but could magically summon sand warriors, warriors made out of sand.</v>
+
+00:22:08.330 --> 00:22:14.170
+<v Ethan Fleischer>He fought a sort of rebellion against the evil tyrant Johan.</v>
+
+00:22:14.170 --> 00:22:15.690
+<v Ethan Fleischer>But when did this happen, Kelly?</v>
+
+00:22:15.690 --> 00:22:20.410
+<v Kelly Digges>So we're talking about the Legends I cycle, which was released long after the set Legends,</v>
+
+00:22:20.410 --> 00:22:21.520
+<v Kelly Digges>trying to kind of tie</v>
+
+00:22:22.250 --> 00:22:26.240
+<v Kelly Digges>some of those people and places mentioned in Legends together.</v>
+
+00:22:27.200 --> 00:22:30.630
+<v Kelly Digges>Johan, Jedit, Hazezon are the three books.</v>
+
+00:22:30.640 --> 00:22:32.000
+<v Kelly Digges>Those books are pretty clear.</v>
+
+00:22:32.000 --> 00:22:34.480
+<v Kelly Digges>They take place about 400 years after the Ice Age.</v>
+
+00:22:34.480 --> 00:22:35.360
+<v Kelly Digges>That's just in the books.</v>
+
+00:22:35.360 --> 00:22:36.800
+<v Kelly Digges>They're very clear about it.</v>
+
+00:22:36.800 --> 00:22:42.240
+<v Kelly Digges>400 years after the Ice Age puts them in the 3300s AR around the same time that Serra's</v>
+
+00:22:42.240 --> 00:22:43.200
+<v Kelly Digges>Realm was collapsing.</v>
+
+00:22:43.200 --> 00:22:44.320
+<v Kelly Digges>That's settled. So that's settled.</v>
+
+00:22:44.320 --> 00:22:46.960
+<v Kelly Digges>Next question. So, well, so the issue is, the issue is,</v>
+
+00:22:46.960 --> 00:22:50.800
+<v Kelly Digges>and the reason for the question is that this creates a small discrepancy because the</v>
+
+00:22:50.800 --> 00:22:54.960
+<v Kelly Digges>Legends II books definitely take place around 300 years later.</v>
+
+00:22:54.960 --> 00:23:00.470
+<v Kelly Digges>We know their placement in relation to some events involving Nicol Bolas.</v>
+
+00:23:00.640 --> 00:23:06.070
+<v Kelly Digges>They star several legends who are briefly mentioned in epithets</v>
+
+00:23:06.420 --> 00:23:08.260
+<v Kelly Digges>back in Legends I.</v>
+
+00:23:08.260 --> 00:23:13.060
+<v Ethan Fleischer>No, yeah, and there's even some characters like Xira Arien is,</v>
+
+00:23:13.060 --> 00:23:18.660
+<v Ethan Fleischer>there's a character named Xira Arien in the Legends I series who's a human warrior who's</v>
+
+00:23:18.660 --> 00:23:20.650
+<v Ethan Fleischer>taken a vow of chastity, I think.</v>
+
+00:23:20.660 --> 00:23:25.140
+<v Ethan Fleischer>And then there's Xira Arien in the Legends II cycle who's a much more important character.</v>
+
+00:23:25.140 --> 00:23:29.940
+<v Ethan Fleischer>She's a Eumidian, which is a wasp person from Jamuraa.</v>
+
+00:23:29.940 --> 00:23:32.372
+<v Kelly Digges>There's also a Tor Wauki in,</v>
+
+00:23:32.372 --> 00:23:36.660
+<v Ethan Fleischer>Tor Wauki in both series that they're just incompatible.</v>
+
+00:23:36.660 --> 00:23:40.890
+<v Kelly Digges>Yeah, in the second series, Xira Arien lays her eggs in Tor Wauki.</v>
+
+00:23:41.220 --> 00:23:43.130
+<v Kelly Digges>You know, was it Tor?</v>
+
+00:23:43.140 --> 00:23:44.340
+<v Kelly Digges>She lays her eggs in somebody.</v>
+
+00:23:44.340 --> 00:23:46.100
+<v Ethan Fleischer>Yeah, it was. I don't remember.</v>
+
+00:23:46.100 --> 00:23:48.260
+<v Kelly Digges>It wasn't Tor. She definitely lays her eggs in somebody.</v>
+
+00:23:48.260 --> 00:23:49.770
+<v Kelly Digges>It wasn't Tor. You're right.</v>
+
+00:23:50.020 --> 00:23:50.570
+<v Kelly Digges>But</v>
+
+00:23:50.900 --> 00:23:54.010
+<v Kelly Digges>yeah, so those are just different people.</v>
+
+00:23:54.020 --> 00:23:58.500
+<v Kelly Digges>We have to assume that there were other people with those names who lived earlier.</v>
+
+00:23:58.500 --> 00:23:59.700
+<v Kelly Digges>It does happen on occasion.</v>
+
+00:23:59.700 --> 00:24:02.340
+<v Kelly Digges>In Magic history, you have like a hundred King Dariens.</v>
+
+00:24:02.340 --> 00:24:04.740
+<v Kelly Digges>It's not a hundred, but there were a bunch of 43.</v>
+
+00:24:04.740 --> 00:24:06.170
+<v Kelly Digges>43, thank you.</v>
+
+00:24:06.420 --> 00:24:08.010
+<v Kelly Digges>King Dariens.</v>
+
+00:24:08.100 --> 00:24:11.540
+<v Kelly Digges>You know, in our own history, obviously, more than one person can have the same name.</v>
+
+00:24:11.540 --> 00:24:12.420
+<v Kelly Digges>It happens on occasion.</v>
+
+00:24:12.420 --> 00:24:17.540
+<v Kelly Digges>So we just have to assume, with very, very clear timeline cues in both of these series of</v>
+
+00:24:17.540 --> 00:24:21.580
+<v Kelly Digges>books, we have to assume there were just multiple people with the same name.</v>
+
+00:24:21.590 --> 00:24:24.390
+<v Ethan Fleischer>And some of the random references in epithets,</v>
+
+00:24:24.390 --> 00:24:26.550
+<v Ethan Fleischer>like you can chalk that up to continuity errors.</v>
+
+00:24:26.550 --> 00:24:27.340
+<v Kelly Digges>It's</v>
+
+00:24:27.750 --> 00:24:28.790
+<v Kelly Digges>what? How dare you?</v>
+
+00:24:28.790 --> 00:24:29.830
+<v Ethan Fleischer>Continuity errors.</v>
+
+00:24:29.830 --> 00:24:33.660
+<v Ethan Fleischer>Sometimes continuity errors just happen, and you have to be like, ugh.</v>
+
+00:24:34.310 --> 00:24:35.580
+<v Kelly Digges>That is true.</v>
+
+00:24:36.150 --> 00:24:39.430
+<v Kelly Digges>Yes, as I mentioned on an earlier episode, the deep,</v>
+
+00:24:39.430 --> 00:24:43.030
+<v Kelly Digges>dark secret at the heart of all this is that Dominaria is not, in fact, a real place.</v>
+
+00:24:43.030 --> 00:24:47.270
+<v Kelly Digges>It is written by human people in our world who are trying very hard to be consistent with</v>
+
+00:24:47.270 --> 00:24:47.830
+<v Kelly Digges>one another.</v>
+
+00:24:47.830 --> 00:24:50.630
+<v Ethan Fleischer>Right, but you look at real history,</v>
+
+00:24:50.630 --> 00:24:53.830
+<v Ethan Fleischer>and there are plenty of inconsistencies to be found there.</v>
+
+00:24:53.830 --> 00:24:58.460
+<v Ethan Fleischer>Yes. And nobody quite knows what the real story is in many cases.</v>
+
+00:24:58.470 --> 00:25:01.030
+<v Kelly Digges>That is true. And that's actually, that is one of the things I find charming about</v>
+
+00:25:01.030 --> 00:25:04.390
+<v Kelly Digges>Dominaria: often there is no exact answer.</v>
+
+00:25:04.390 --> 00:25:05.820
+<v Ethan Fleischer>So, our other question.</v>
+
+00:25:06.060 --> 00:25:11.580
+<v Ethan Fleischer>So, there's been much speculation regarding Crovax and his familial home as it relates to</v>
+
+00:25:11.580 --> 00:25:13.100
+<v Ethan Fleischer>Lord Windgrace.</v>
+
+00:25:13.100 --> 00:25:16.300
+<v Ethan Fleischer>Anything that might be worth mentioning in that regard?</v>
+
+00:25:16.300 --> 00:25:21.900
+<v Kelly Digges>Okay, so Lord Windgrace is a pantherfolk Planeswalker from</v>
+
+00:25:21.900 --> 00:25:24.050
+<v Kelly Digges>the island of Urborg.</v>
+
+00:25:24.780 --> 00:25:29.260
+<v Kelly Digges>And Crovax is a dude also from Urborg who was born much,</v>
+
+00:25:29.260 --> 00:25:31.260
+<v Kelly Digges>much later who sailed aboard the Weatherlight.</v>
+
+00:25:31.260 --> 00:25:37.100
+<v Kelly Digges>At some point, this belief sprung up that Crovax's family name is Windgrace,</v>
+
+00:25:37.100 --> 00:25:39.890
+<v Kelly Digges>or that he is from the Windgrace estate.</v>
+
+00:25:40.140 --> 00:25:40.690
+<v Kelly Digges>As</v>
+
+00:25:41.030 --> 00:25:43.990
+<v Kelly Digges>far as we can tell, that's just not true.</v>
+
+00:25:43.990 --> 00:25:47.830
+<v Kelly Digges>That was a fan thing that got concatenated at some point.</v>
+
+00:25:47.830 --> 00:25:49.350
+<v Kelly Digges>It is a false connection.</v>
+
+00:25:49.350 --> 00:25:52.550
+<v Kelly Digges>There is no direct connection between Crovax and Windgrace,</v>
+
+00:25:52.550 --> 00:25:56.470
+<v Kelly Digges>besides both being from Urborg and kind of being jerks.</v>
+
+00:25:56.470 --> 00:25:58.470
+<v Kelly Digges>Although Crovax turned out to be a much bigger jerk.</v>
+
+00:25:58.470 --> 00:26:01.110
+<v Kelly Digges>Berend Boer of Multiverse in Review, who we've mentioned before,</v>
+
+00:26:01.110 --> 00:26:07.500
+<v Kelly Digges>did a great write-up of this in his review of some of the material about Crovax's youth,</v>
+
+00:26:07.830 --> 00:26:11.510
+<v Kelly Digges>making clear that despite this widespread belief, there's no there there,</v>
+
+00:26:11.510 --> 00:26:12.470
+<v Kelly Digges>there is no connection.</v>
+
+00:26:12.470 --> 00:26:16.390
+<v Ethan Fleischer>So Crovax does not have the surname Windgrace, as far as you know.</v>
+
+00:26:16.390 --> 00:26:19.510
+<v Kelly Digges>No, and as far as we know, he is not related to the Panther Man.</v>
+
+00:26:19.510 --> 00:26:20.550
+<v Ethan Fleischer>That would be surprising.</v>
+
+00:26:20.550 --> 00:26:21.670
+<v Kelly Digges>That would be surprising.</v>
+
+00:26:21.670 --> 00:26:22.700
+<v Kelly Digges>All right, so.</v>
+
+00:26:23.350 --> 00:26:25.270
+<v Kelly Digges>Geography question of the week.</v>
+
+00:26:25.270 --> 00:26:27.350
+<v Kelly Digges>Narciso Bizarro asks,</v>
+
+00:26:27.350 --> 00:26:32.940
+<v Kelly Digges>What things live in the southeastern subcontinent of Jamuraa?</v>
+
+00:26:32.950 --> 00:26:37.270
+<v Ethan Fleischer>So, Jamuraa is divided up into three subcontinents.</v>
+
+00:26:37.270 --> 00:26:42.790
+<v Ethan Fleischer>You have western Jamuraa, which includes the area from the Mirage block and also</v>
+
+00:26:42.790 --> 00:26:45.030
+<v Ethan Fleischer>the Legends I novels.</v>
+
+00:26:45.030 --> 00:26:49.190
+<v Kelly Digges>Jamuraa is unreasonably huge for a place where relatively little of Magic history has</v>
+
+00:26:49.190 --> 00:26:50.070
+<v Kelly Digges>actually taken place.</v>
+
+00:26:50.070 --> 00:26:53.340
+<v Ethan Fleischer>Northern Jamuraa is where Prophecy takes place,</v>
+
+00:26:53.350 --> 00:26:57.020
+<v Ethan Fleischer>where the Keldon try to invade.</v>
+
+00:26:57.270 --> 00:27:00.710
+<v Ethan Fleischer>But Eastern Jamuraa is totally unknown.</v>
+
+00:27:00.710 --> 00:27:04.070
+<v Ethan Fleischer>Nobody knows anything about it, except I know a few things,</v>
+
+00:27:04.070 --> 00:27:08.230
+<v Ethan Fleischer>because I am the geography expert of all of Dominaria.</v>
+
+00:27:08.230 --> 00:27:09.110
+<v Kelly Digges>It's true, he is.</v>
+
+00:27:09.110 --> 00:27:14.060
+<v Ethan Fleischer>All right. So, Eastern Jamuraa is dominated by the Tivan Desert.</v>
+
+00:27:14.150 --> 00:27:19.670
+<v Ethan Fleischer>There were all of these cyclones that were planar portals to Rabiah and</v>
+
+00:27:19.670 --> 00:27:24.790
+<v Ethan Fleischer>dumped huge amounts of hot sand all over Eastern Jamuraa for millennia.</v>
+
+00:27:24.790 --> 00:27:30.470
+<v Ethan Fleischer>It also deposited quite a few Rabians who settled down in that</v>
+
+00:27:30.470 --> 00:27:32.230
+<v Ethan Fleischer>desert rather comfortably.</v>
+
+00:27:32.230 --> 00:27:33.430
+<v Ethan Fleischer>Okay. We're used to it.</v>
+
+00:27:33.430 --> 00:27:38.070
+<v Kelly Digges>And that's explaining the cultural similarities between the people of that region and</v>
+
+00:27:38.070 --> 00:27:38.790
+<v Kelly Digges>Rabiah?</v>
+
+00:27:38.790 --> 00:27:42.070
+<v Ethan Fleischer>Yeah, yeah, they have myths of djinns and efreets.</v>
+
+00:27:42.070 --> 00:27:42.550
+<v Ethan Fleischer>Okay.</v>
+
+00:27:42.550 --> 00:27:45.990
+<v Kelly Digges>And they also have actual djinns and efreets who also came through the portals.</v>
+
+00:27:45.990 --> 00:27:48.070
+<v Ethan Fleischer>Yeah, yeah. Yeah, the djinns and efreets are there.</v>
+
+00:27:48.070 --> 00:27:51.350
+<v Ethan Fleischer>You know, the architecture is very similar to what you'd find in Rabiah.</v>
+
+00:27:51.350 --> 00:27:55.670
+<v Ethan Fleischer>Some of the places have names that might sound familiar.</v>
+
+00:27:55.670 --> 00:28:00.177
+<v Ethan Fleischer>So north of Eastern Jamuraa is this enormous inland sea,</v>
+
+00:28:00.177 --> 00:28:05.500
+<v Ethan Fleischer>variously called the Jamuraan Sea or the Midmercian Sea,</v>
+
+00:28:05.590 --> 00:28:07.350
+<v Ethan Fleischer>depending on who you are.</v>
+
+00:28:07.350 --> 00:28:11.830
+<v Ethan Fleischer>So there's a little tiny isthmus connecting eastern Jamuraa to western Jamuraa.</v>
+
+00:28:11.830 --> 00:28:13.670
+<v Ethan Fleischer>This is called the Onyx Bridge.</v>
+
+00:28:13.670 --> 00:28:20.070
+<v Ethan Fleischer>So that goes across the Jamuraan Sea to the north and the Bight of Ishan to the south.</v>
+
+00:28:20.070 --> 00:28:23.590
+<v Ethan Fleischer>And on the Onyx Bridge is a port city called Gallidi,</v>
+
+00:28:23.590 --> 00:28:28.150
+<v Ethan Fleischer>which does a brisk trade in people who want to get stuff across that isthmus.</v>
+
+00:28:28.150 --> 00:28:29.590
+<v Kelly Digges>And where's all this coming from?</v>
+
+00:28:29.590 --> 00:28:32.380
+<v Ethan Fleischer>This stuff is from the Legends I series.</v>
+
+00:28:32.390 --> 00:28:37.050
+<v Ethan Fleischer>The Tivan Desert was mentioned in passing in Ashes of the Sun, I believe.</v>
+
+00:28:37.050 --> 00:28:43.210
+<v Ethan Fleischer>So following the southern coastline along, there's a peninsula.</v>
+
+00:28:43.210 --> 00:28:45.210
+<v Ethan Fleischer>On it is Karakas.</v>
+
+00:28:45.210 --> 00:28:47.370
+<v Kelly Digges>Ah, I hear battles no longer served a purpose.</v>
+
+00:28:47.370 --> 00:28:49.690
+<v Ethan Fleischer>That's right, that's right. That's about all we know about that.</v>
+
+00:28:49.690 --> 00:28:51.600
+<v Kelly Digges>Literally all we know about Karakas.</v>
+
+00:28:51.930 --> 00:28:52.960
+<v Ethan Fleischer>So yeah.</v>
+
+00:28:53.850 --> 00:28:55.280
+<v Kelly Digges>Except that where it is.</v>
+
+00:28:55.370 --> 00:28:56.560
+<v Ethan Fleischer>Now we know where it is.</v>
+
+00:28:57.450 --> 00:29:02.410
+<v Ethan Fleischer>Now going all the way along to the southeastern corner of eastern Jamuraa,</v>
+
+00:29:02.410 --> 00:29:04.330
+<v Ethan Fleischer>we see the Mayar Mountains.</v>
+
+00:29:04.330 --> 00:29:07.530
+<v Ethan Fleischer>And along that area there, it's filled with jungle.</v>
+
+00:29:07.530 --> 00:29:11.930
+<v Ethan Fleischer>And you'd find various people like the Eumidians there.</v>
+
+00:29:11.930 --> 00:29:17.130
+<v Ethan Fleischer>And that was where our earliest encounter with the Nekoru,</v>
+
+00:29:17.130 --> 00:29:20.090
+<v Ethan Fleischer>the cat dragon, Wasitora, occurred.</v>
+
+00:29:20.090 --> 00:29:24.560
+<v Ethan Fleischer>Wasitora spent her youth there, separated from the other cat dragons.</v>
+
+00:29:24.670 --> 00:29:25.220
+<v Ethan Fleischer>But</v>
+
+00:29:25.550 --> 00:29:31.070
+<v Ethan Fleischer>they eventually came to find her because their mating grounds were near those</v>
+
+00:29:31.070 --> 00:29:32.340
+<v Ethan Fleischer>jungles.</v>
+
+00:29:32.510 --> 00:29:36.910
+<v Ethan Fleischer>They spend most of their time kind of in the middle of Eastern Jamuraa.</v>
+
+00:29:36.910 --> 00:29:41.150
+<v Ethan Fleischer>There's a forested area that's pretty near the sea there.</v>
+
+00:29:41.150 --> 00:29:46.190
+<v Kelly Digges>Wasitora is a character from The Legends II cycle and from at least one short story besides</v>
+
+00:29:46.190 --> 00:29:48.900
+<v Kelly Digges>that, which I assume is where this information is coming from.</v>
+
+00:29:48.910 --> 00:29:49.630
+<v Ethan Fleischer>“Who Is Queen?”</v>
+
+00:29:49.630 --> 00:29:51.950
+<v Kelly Digges>is the name of the story.</v>
+
+00:29:51.950 --> 00:29:55.380
+<v Kelly Digges>And she got a card in C17, which was</v>
+
+00:29:55.790 --> 00:29:58.430
+<v Kelly Digges>one of my prouder dumb Vorthos achievements.</v>
+
+00:29:58.430 --> 00:30:00.750
+<v Ethan Fleischer>I was very happy when that card came along.</v>
+
+00:30:00.750 --> 00:30:04.180
+<v Ethan Fleischer>So, some other people that you might find in Eastern Jamuraa,</v>
+
+00:30:04.270 --> 00:30:07.780
+<v Ethan Fleischer>there are jungle kingdoms all along the southern coast there.</v>
+
+00:30:08.300 --> 00:30:11.020
+<v Ethan Fleischer>Suq'Atan caravans make it all the way out here.</v>
+
+00:30:11.020 --> 00:30:16.930
+<v Ethan Fleischer>Apparently, that sounds like a really long journey, but Wasitora encountered some of them.</v>
+
+00:30:17.260 --> 00:30:22.620
+<v Ethan Fleischer>And you might find sea traders and pirates from the east, from Madara, Fysmatan, Lucrezia,</v>
+
+00:30:22.620 --> 00:30:25.660
+<v Ethan Fleischer>Bryce, Shaibara, or the city of Yerkoy.</v>
+
+00:30:25.660 --> 00:30:29.420
+<v Ethan Fleischer>That's all I've got on eastern Jamuraa, which it's not bad.</v>
+
+00:30:29.420 --> 00:30:32.700
+<v Kelly Digges>That's not bad. I mean, for a place where nothing has ever happened,</v>
+
+00:30:32.700 --> 00:30:34.860
+<v Kelly Digges>that's actually quite a few named locations.</v>
+
+00:30:34.860 --> 00:30:36.940
+<v Kelly Digges>All right, so I think that does it.</v>
+
+00:30:36.940 --> 00:30:41.020
+<v Ethan Fleischer>Join us next week when we'll talk about Otaria and the Cabal.</v>
+
+00:30:41.020 --> 00:30:42.460
+<v Kelly Digges>And probably some other stuff.</v>
+
+00:30:42.460 --> 00:30:43.900
+<v Ethan Fleischer>Yeah. Thanks for listening.</v>
+
+00:30:43.900 --> 00:30:45.020
+<v Ethan Fleischer>I'm Ethan Fleischer.</v>
+
+00:30:45.020 --> 00:30:45.900
+<v Kelly Digges>I'm Kelly Digges.</v>
+
+00:30:45.900 --> 00:30:47.890
+<v Ethan Fleischer>See you next week.</v>
