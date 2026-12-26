@@ -71,7 +71,11 @@ class SetPage:
                 _check_url(link["href"])
                 if hover := link.get("hover"):
                     _check_url(hover)
-        aliases = [*data.get("aliases", []), source["url"]]
+        aliases = list(data.get("aliases", []))
+        if not source.get("dated_only"):
+            aliases.append(source["url"])
+        elif not source.get("wayback_url"):
+            raise ValueError(f"Missing dated capture at {path}")
         if replay := source.get("wayback_url"):
             aliases.append(replay)
         destinations = cls._aliases(aliases)

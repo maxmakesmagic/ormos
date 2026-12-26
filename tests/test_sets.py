@@ -293,6 +293,38 @@ Jumpstart
         assert links.destination(replay) == (f"/sets/jumpstart-{year}", False)
 
 
+def test_dated_set_source(tmp_path: Path) -> None:
+    """Keep a recurring event URL available for other releases."""
+    file = tmp_path / "sets/innistrad/index.md"
+    url = (
+        "http://www.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/prerelease-facts"
+    )
+    replay = f"https://web.archive.org/web/20110923145025/{url}"
+    write_new(
+        file,
+        f"""---
+title: Innistrad
+released: '2011-09-30'
+category: Expansion
+source:
+  url: {url}
+  dated_only: true
+  wayback_url: {replay}
+---
+Prerelease
+""",
+    )
+    links = MediaLinks.read(tmp_path, page_urls=SetCollection.read(tmp_path).urls)
+    assert links.destination(replay) == ("/sets/innistrad", False)
+    assert links.destination(url) == (None, False)
+    other = f"https://web.archive.org/web/20130701000000/{url}"
+    assert links.destination(other) == (None, False)
+
+    file.write_text(file.read_text().replace(f"  wayback_url: {replay}", ""))
+    with pytest.raises(ValueError, match="Missing dated capture"):
+        SetCollection.read(tmp_path)
+
+
 def test_unsafe_product_link(tmp_path: Path) -> None:
     """Reject executable links in original button metadata."""
     path = tmp_path / "unsafe/index.md"
