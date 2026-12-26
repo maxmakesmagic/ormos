@@ -11,6 +11,12 @@ aliases:
 - http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/eventide/home
 - http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/eventide/home
 - http://www.wizards.com/default.asp?x=magic/eventide/home
+supplemental_sources:
+- url: http://www.wizards.com/default.asp?x=magic/eventide/home
+  wayback_url: https://web.archive.org/web/20080628092201id_/http://www.wizards.com/default.asp?x=magic/eventide/home
+  captured_at: '2008-06-28T09:22:01+00:00'
+  capture_id: 1809045
+  sha256: d2fbccc6bbd0232d7b185aab04042398daeaffe528d14d66a3ea3ff259996696
 layout:
   width: 910
   height: 686
@@ -184,3 +190,4 @@ layout:
 - [Visual spoiler](/sets/eventide/minisite/spoiler)
 - [Product information](/sets/eventide/minisite/product)
 - [Release events](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4)
+- [Prerelease events (July 12–13)](/sets/eventide/prerelease)
