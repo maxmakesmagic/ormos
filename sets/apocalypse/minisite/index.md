@@ -55,7 +55,7 @@ For more info, check out the [*Apocalypse* Prerelease Kit](/sets/apocalypse/mini
 
 Have questions about the new mechanics? In a rules quandry? Check out the *Apocalypse* [Frequently Asked Questions](/sets/apocalypse/faq).
 
-[![go to www.MagicInvasion.com](https://i.ormos.uk/1c/2a/1c2aefb76e7e7af4572021eab2c13cbb93133297250164f48b2c06501a7245fa.jpg)](https://web.archive.org/web/20030302202736/http://www.magicinvasion.com)
+[![go to www.MagicInvasion.com](https://i.ormos.uk/1c/2a/1c2aefb76e7e7af4572021eab2c13cbb93133297250164f48b2c06501a7245fa.jpg)](/magic-invasion#apocalypse)
 
 **Animated Storybook**
 
@@ -63,7 +63,7 @@ Have questions about the new mechanics? In a rules quandry? Check out the *Apoca
 
 View the *Apocalypse* **Story Book**
 
-featuring original art by Greg Staples only at [www.MagicInvasion.com](https://web.archive.org/web/20030302202736/http://www.magicinvasion.com)
+featuring original art by Greg Staples only at [www.MagicInvasion.com](/magic-invasion/apocalypse-storybook)
 
 ![Apocalypse Novel](https://i.ormos.uk/be/0d/be0dc2b63dfd750cc70b6e031c752ec83d442a52ec42d12d3221f88ffbe8d0eb.jpg)
 
@@ -99,7 +99,7 @@ Spoiler PDF
 
 **Online Now!**
 
-Build your own *Visual Card Spoiler* by opening [**Virtual Booster Packs**](https://web.archive.org/web/20030302202736/http://www.wizards.com/magic/expert/invasion/magicinvasion/apocalypse_booster.asp)!
+Build your own *Visual Card Spoiler* by opening [**Virtual Booster Packs**](/magic-invasion/apocalypse-booster)!
 
 ***Apocalypse* Preview**
 
@@ -141,7 +141,7 @@ Cardlists and Deck Strategies
 
 ![Download Desktop Images](https://i.ormos.uk/24/f4/24f4885ec46c2ebf1bdb4cd58a531f76147e533ff3f719c3d87cba1796331e10.jpg)
 
-Download Desktop **Backgrounds** at [www.MagicInvasion.com](https://web.archive.org/web/20030302202736/http://www.magicinvasion.com)
+Download Desktop **Backgrounds** at [www.MagicInvasion.com](/magic-invasion/apocalypse-downloads)
 
 **Order Online**
 

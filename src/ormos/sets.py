@@ -183,7 +183,10 @@ class Release:
             if data.get(key):
                 _check_url(data[key])
         for link in data.get("related", []):
-            route(link["path"])
+            destination, marker, fragment = link["path"].partition("#")
+            route(destination)
+            if marker:
+                component(fragment)
         return cls(
             path,
             data["title"],

@@ -1,5 +1,10 @@
 {% extends "page.html" %}
 
+{% block metadata -%}
+{% if stylesheet | default("") %}<link rel="stylesheet" href="{{ stylesheet }}">
+{% endif -%}
+{% endblock %}
+
 {% block content %}
 <article data-pagefind-body>
 <header class="article-header">

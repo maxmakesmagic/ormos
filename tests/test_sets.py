@@ -54,7 +54,8 @@ def test_product_hubs(tmp_path: Path) -> None:
     )
     rider = "[Wingsteed Rider](https://web.archive.org/web/20131001/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingsteed+Rider)"
     write_new(
-        root / "sites/standalone.md", f"# Standalone\n\n{rider} [Set]({_REPLAY})\n"
+        root / "sites/standalone.md",
+        f'# Standalone\n\n<h2 id="cards">Cards</h2>\n\n{rider} [Set]({_REPLAY})\n',
     )
     thumb = "https://i.ormos.uk/theros-thumb.webp"
     art = "https://i.ormos.uk/theros.jpg"
@@ -70,6 +71,9 @@ code: THS
 thumb: {thumb}
 art: {art}
 archive: {path}
+related:
+- label: Cards
+  path: /standalone#cards
 aliases:
 - {_URL}#story
 source:
@@ -145,6 +149,7 @@ layout:
     assert '<a href="/sets/theros">Set</a>' in page(path)
     assert f'href="{_URL}/cig"' in page(path)
     hub = page("/sets/theros")
+    assert '<a href="/standalone#cards">Cards</a>' in hub
     assert '<a href="/sets/theros">Set</a>' in page("/standalone")
     for result in (hub, page("/standalone")):
         assert f'href="{card}"' in result

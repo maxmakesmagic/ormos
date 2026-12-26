@@ -17,6 +17,13 @@ def test_build_standalone_sites(tmp_path: Path) -> None:
     )
     for slug, title in (("first", "First & Second"), ("another", "Another page")):
         write_new(source / "sites" / f"{slug}.md", f"# {title}\n\n**Page body**\n")
+    write_new(source / "sites/first/map.md", "# Map\n\n[Menu](/first)\n")
+    module = 'import "./controls.js";\n'
+    write_new(source / "sites/first/map.js", module)
+    write_new(source / "sites/first/controls.js", "export const zoom = 2;\n")
+    write_new(source / "sites/first/story.md", "# Story\n")
+    css = "figure { margin: 0 }\n"
+    write_new(source / "sites/first.css", css)
 
     output = tmp_path / "site"
     ArchiveBuilder(source, data, output, 1).build()
@@ -37,9 +44,26 @@ def test_build_standalone_sites(tmp_path: Path) -> None:
     assert 'class="site-header"' in first
     assert '<li><a href="/minisites">Minisites</a></li>' in first
     assert "<strong>Page body</strong>" in first
+    assert '<link rel="stylesheet" href="/assets/sites/first.css">' in first
+    assert (output / "assets/sites/first.css").read_text(encoding="utf-8") == css
+    assert "/first/map" not in minisites
+    feature = site_file(output, "/first/map").read_text(encoding="utf-8")
+    assert '<link rel="canonical" href="/first/map">' in feature
+    assert '<link rel="stylesheet" href="/assets/sites/first.css">' in feature
+    assert '<a href="/first">Menu</a>' in feature
+    assert '<script type="module" src="/assets/sites/first/map.js"></script>' in feature
+    scripts = output / "assets/sites/first"
+    assert (scripts / "map.js").read_text(encoding="utf-8") == module
+    assert (scripts / "controls.js").is_file()
+    assert "controls.js" not in feature
+    assert "map.js" not in first
+    story = site_file(output, "/first/story").read_text(encoding="utf-8")
+    assert "map.js" not in story
     another = site_file(output, "/another").read_text(encoding="utf-8")
+    assert "/assets/sites/" not in another
     assert '<h1 data-pagefind-meta="title">Another page</h1>' in another
     sitemap = (output / "sitemap-001.xml").read_text(encoding="utf-8")
     assert "<loc>https://archive.ormos.uk/minisites</loc>" in sitemap
     assert "<loc>https://archive.ormos.uk/first</loc>" in sitemap
+    assert "<loc>https://archive.ormos.uk/first/map</loc>" in sitemap
     assert "<loc>https://archive.ormos.uk/another</loc>" in sitemap

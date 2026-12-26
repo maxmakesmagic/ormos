@@ -37,7 +37,9 @@ WIZARDS_MEDIA_HOSTS = {
 FlashURL = tuple[str, str, tuple[tuple[str, str], ...]]
 
 
-def _reference_url(target: str, base: str = "") -> FlashURL | None:
+def _reference_url(
+    target: str, base: str = "", *, extensions: tuple[str, ...] = (".swf",)
+) -> FlashURL | None:
     try:
         url = urlsplit(urljoin(base, target))
         host = url.hostname
@@ -46,7 +48,7 @@ def _reference_url(target: str, base: str = "") -> FlashURL | None:
     if not host or url.scheme not in {"http", "https"}:
         return None
     path = unquote(url.path)
-    if not path.lower().endswith(".swf"):
+    if not path.lower().endswith(extensions):
         return None
     if host in WIZARDS_MEDIA_HOSTS:
         host = "wizards.com"
@@ -103,7 +105,10 @@ class FlashItem:
         """Validate the source, movie checksum, and any jigsaw parameters."""
         digest = row.get("sha256")
         identifier = row.get("id", digest)
-        urls = row.get("original_urls")
+        # A movie extracted from an installer has no direct SWF URL.
+        extracted = "archive_urls" in row
+        urls = row.get("archive_urls" if extracted else "original_urls")
+        extensions = (".zip", ".sit") if extracted else (".swf",)
         title = row.get("title")
         image = row.get("image_sha256", "")
         if (
@@ -111,16 +116,29 @@ class FlashItem:
             or not CHECKSUM.fullmatch(digest)
             or not isinstance(identifier, str)
             or not CHECKSUM.fullmatch(identifier)
+            or (extracted and "original_urls" in row)
             or not isinstance(urls, list)
             or not urls
-            or not all(isinstance(url, str) and _reference_url(url) for url in urls)
+            or not all(
+                isinstance(url, str) and _reference_url(url, extensions=extensions)
+                for url in urls
+            )
             or not isinstance(title, str)
             or not title.strip()
         ):
             raise ValueError(f"Invalid Flash catalog entry: {digest!r}")
         source = urlsplit(urls[0])
-        filename = unquote(source.path.rsplit("/", 1)[-1])
-        if not filename.lower().endswith(".swf") or "/" in filename or "\\" in filename:
+        filename = (
+            row.get("filename", "")
+            if extracted
+            else unquote(source.path.rsplit("/", 1)[-1])
+        )
+        if (
+            not isinstance(filename, str)
+            or not filename.lower().endswith(".swf")
+            or "/" in filename
+            or "\\" in filename
+        ):
             raise ValueError(f"Invalid Flash filename: {filename!r}")
         query = parse_qs(source.query, keep_blank_values=True)
         if any(len(values) != 1 for values in query.values()):

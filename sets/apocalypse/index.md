@@ -3,6 +3,9 @@ title: Apocalypse
 released: '2001-06-04'
 category: Expansion
 code: APC
+related:
+- label: MagicInvasion.com
+  path: /magic-invasion#apocalypse
 archive: /en/articles/card-set-archive/undated/apocalypse-card-set-archive-products-game-info
 source:
   captured_at: '2007-09-30T06:48:47+00:00'

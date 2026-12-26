@@ -3,6 +3,9 @@ title: Invasion
 released: '2000-10-02'
 category: Expansion
 code: INV
+related:
+- label: MagicInvasion.com
+  path: /magic-invasion#invasion
 archive: /en/articles/card-set-archive/undated/invasion-card-set-archive-products-game-info
 source:
   captured_at: '2007-09-30T01:30:54+00:00'
