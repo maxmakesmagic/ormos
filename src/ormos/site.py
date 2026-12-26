@@ -319,13 +319,23 @@ class Site:
         """Render each minisite and its feature pages. List only the front pages."""
         links = []
         # A menu and its feature directory share a name, even inside another site.
-        roots = {
-            page
-            for page in directory.rglob("*.md")
+        pages = sorted(directory.rglob("*.md"))
+        menus = {
+            page.with_suffix(""): [page]
+            for page in pages
             if page.parent == directory or page.with_suffix("").is_dir()
         }
-        for root in sorted(roots):
-            features = root.with_suffix("")
+        # A folder without its own menu belongs to the nearest enclosing minisite.
+        for page in pages:
+            if page.with_suffix("") in menus:
+                continue
+            for parent in page.parents:
+                if parent in menus:
+                    menus[parent].append(page)
+                    break
+
+        for features, site_pages in menus.items():
+            root = site_pages[0]
             relative = features.relative_to(directory)
             path = route(f"/{relative.as_posix()}")
             css = root.with_suffix(".css")
@@ -342,7 +352,7 @@ class Site:
                 scripts[module.stem] = f"/{destination.as_posix()}"
 
             targets = set()
-            for source in (root, *sorted(set(features.glob("*.md")) - roots)):
+            for source in site_pages:
                 heading, _, markdown = source.read_text(encoding="utf-8").partition(
                     "\n"
                 )
@@ -354,8 +364,10 @@ class Site:
                 if source == root:
                     links.append((path, title))
                     target = path
+                    slug = "index"
                 else:
-                    target = f"{path}/{component(source.stem)}"
+                    slug = source.relative_to(features).with_suffix("").as_posix()
+                    target = route(f"{path}/{slug}")
                 targets.add(target)
                 self.content_page(
                     "standalone.html",
@@ -365,7 +377,7 @@ class Site:
                     media,
                     cards,
                     stylesheet=stylesheet,
-                    script=scripts.get("index" if source == root else source.stem, ""),
+                    script=scripts.get(slug, ""),
                 )
             sources = features / "sources.jsonl"
             if sources.is_file():

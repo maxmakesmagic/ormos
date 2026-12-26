@@ -131,6 +131,6 @@ Kamahl finds Seton (or rather the druid finds him), but the barbarian soon reali
 
 Well, I hope you enjoyed this travelogue across Otaria, and if I have raised more questions than I have answered with this little slideshow, then I believe I have done my job well. For you can't expect snapshots of a place (or a novel) to provide the depth of experience you can get from actually visiting the place (or reading the novel) and immersing yourself in that world. *Judgment,* the novel, will be out in May. You will find that more surprises await you between the covers. Then, when the *Judgment* card set comes out, you can look for other people, places, and actions that spark a memory of something you saw in the novel. Enjoy.
 
-*Go to the [books main news page](https://web.archive.org/web/20020513000000/http://archive.wizards.com/books/main.asp?x=welcome,3&b=main&ab=t) for more Wizards Book Publishing news, or the **Magic: The Gathering** [novel page](/books) for **Magic: The Gathering** novel features*
+*Go to the [books main news page](/books/news) for more Wizards Book Publishing news, or the **Magic: The Gathering** [novel page](/books) for **Magic: The Gathering** novel features*
 
 *Send comments and questions to editor@wizards.com.*

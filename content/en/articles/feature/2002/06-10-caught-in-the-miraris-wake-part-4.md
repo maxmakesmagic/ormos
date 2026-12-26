@@ -150,6 +150,6 @@ If you missed the first two articles in this four-part series, catch up by readi
 [Part Two: A New World Order](https://web.archive.org/web/20020610000000/https://magic.wizards.com/en/articles/archive/caught-miraris-wake-part-2-2002-05-27)  
 [Part Three: Character Building Exercise](https://web.archive.org/web/20020610000000/https://magic.wizards.com/en/articles/archive/you-make-card-step-13-2002-06-06)
 
-*Go to the [books main news page](https://web.archive.org/web/20020610000000/http://archive.wizards.com/books/main.asp?x=welcome,3&b=main&ab=t) for more Wizards Book Publishing news, or the **Magic: The Gathering** [novel page](/books) for **Magic: The Gathering** novel features.*
+*Go to the [books main news page](/books/news) for more Wizards Book Publishing news, or the **Magic: The Gathering** [novel page](/books) for **Magic: The Gathering** novel features.*
 
 *Send questions and comments to editor@wizards.com.*

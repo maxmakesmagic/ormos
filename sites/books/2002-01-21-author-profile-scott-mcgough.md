@@ -56,7 +56,7 @@ Pleasant dreams....
 
 <em>[<strong>Magic: The Gathering</strong> expansions](https://web.archive.org/web/20020423022915/http://www.wizards.com/magic) (as "Story Guy")</em>
 
-<em>Go to the books main [news page](https://web.archive.org/web/20020803044154/http://www.wizards.com/books/main.asp?ab=t&b=main&x=welcome,3) for more Wizards Book Publishing news, the <strong>Magic: The Gathering</strong> [novel page](/books) for <strong>Magic: The Gathering</strong> novel features, or the <strong>Magic: The Gathering</strong> [trading card game page](https://web.archive.org/web/20020423022915/http://www.wizards.com/magic/) for more <strong>Magic: The Gathering</strong> game features.</em>
+<em>Go to the books main [news page](/books/news) for more Wizards Book Publishing news, the <strong>Magic: The Gathering</strong> [novel page](/books) for <strong>Magic: The Gathering</strong> novel features, or the <strong>Magic: The Gathering</strong> [trading card game page](https://web.archive.org/web/20020423022915/http://www.wizards.com/magic/) for more <strong>Magic: The Gathering</strong> game features.</em>
 
 ---
 

@@ -129,6 +129,6 @@ Much later, as R&D was working on the *[Torment](https://web.archive.org/web/200
 
 So now we had a protagonist, an antagonist, and plot twists galore provided by a powerful, enigmatic artifact. What we needed next was a world within which the plot could unfold. Next time, I'll discuss the creation of Otaria and the politics of a new continent.
 
-*Go to the [books main news page](https://web.archive.org/web/20020520000000/http://archive.wizards.com/books/main.asp?x=welcome,3&b=main&ab=t) for more Wizards Book Publishing news or the **Magic: The Gathering** [novel page](/books) for **Magic: The Gathering** novel features.*
+*Go to the [books main news page](/books/news) for more Wizards Book Publishing news or the **Magic: The Gathering** [novel page](/books) for **Magic: The Gathering** novel features.*
 
 *Send comments and questions to editor@wizards.com.*
