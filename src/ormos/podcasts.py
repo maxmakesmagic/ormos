@@ -17,7 +17,8 @@ from .videos import VIDEO_SCRIPT, VideoTranscript, duration_label
 if TYPE_CHECKING:
     from .site import Site
 
-PODCAST_TRANSCRIPT_ROUTE = "/podcast-transcripts"
+# Cloudflare serves /assets/ directly and appends /index.html to page routes.
+PODCAST_TRANSCRIPT_ROUTE = "/assets/podcast-transcripts"
 _AUDIO_URL = re.compile(
     rf"{re.escape(MEDIA_ORIGIN)}/([0-9a-f]{{2}})/([0-9a-f]{{2}})/"
     r"(\1\2[0-9a-f]{60})\.(mp3|m4a)\Z"
