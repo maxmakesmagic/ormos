@@ -1706,7 +1706,9 @@
 {"path": "/en/articles/event-coverage/1969/12-31-world-championships-introduction", "target": "/en/articles/event-coverage/undated/world-championships-introduction", "kind": "path-history"}
 {"path": "/en/articles/faq/2003/02-03-legions-frequently-asked-questions-2", "target": "/en/articles/faq/2003/02-03-legions-frequently-asked-questions", "kind": "path-history"}
 {"path": "/en/articles/feature/1969/12-31-finals-decks", "target": "/en/articles/feature/undated/finals-decks", "kind": "path-history"}
+{"path": "/en/articles/feature/2001/04-02-author-profile-clayton-emery", "target": "/books/2001-04-02-author-profile-clayton-emery", "kind": "path-history"}
 {"path": "/en/articles/feature/2002/01-02-in-the-beginning-2", "target": "/en/articles/feature/2002/01-02-in-the-beginning", "kind": "path-history"}
+{"path": "/en/articles/feature/2002/01-21-author-profile-scott-mcgough", "target": "/books/2002-01-21-author-profile-scott-mcgough", "kind": "path-history"}
 {"path": "/en/articles/feature/2002/04-19-drafting-seventh-edition-2", "target": "/en/articles/feature/2002/04-19-drafting-seventh-edition", "kind": "path-history"}
 {"path": "/en/articles/feature/2002/04-26-magic-online-and-regionals-2", "target": "/en/articles/magiconline/2002/04-26-magic-online-and-regionals", "kind": "path-history"}
 {"path": "/en/articles/feature/2002/05-17-completing-the-winning-cycle-2", "target": "/en/articles/feature/2002/05-17-completing-the-winning-cycle", "kind": "path-history"}
@@ -16664,6 +16666,7 @@
 {"path": "/id/25etqcbg", "target": "/en/events/2003/natjp03/top-8-profile-tooru-maegawa", "kind": "permanent-id"}
 {"path": "/id/25ex96dr", "target": "/tgl/events/2010/gpsen10/grand-prix-sendai-round-7-results", "kind": "permanent-id"}
 {"path": "/id/25f047ep", "target": "/en/articles/event-coverage/2011/11-17-round-1-going-wilde-over-olivia-voldaren", "kind": "permanent-id"}
+{"path": "/id/25f18603", "target": "/books/2001-04-02-author-profile-clayton-emery", "kind": "permanent-id"}
 {"path": "/id/25f5pxy1", "target": "/en/articles/magic-online-results/2009/12-28-standard-daily-80937009", "kind": "permanent-id"}
 {"path": "/id/25ffmtz1", "target": "/en/articles/magic-online-results/2010/08-04-standard-daily-146248610", "kind": "permanent-id"}
 {"path": "/id/25gpb0hq", "target": "/en/events/2003/masterschi03/2003-chicago-masters-decklists", "kind": "permanent-id"}
@@ -33242,6 +33245,7 @@
 {"path": "/id/57b2gnny", "target": "/en/articles/buildingonabudget/2005/01-07-rats-without-honor", "kind": "permanent-id"}
 {"path": "/id/57bep8cy", "target": "/en/articles/event-coverage/2015/12-16-round-12-pairings-by-table-3", "kind": "permanent-id"}
 {"path": "/id/57c3cagz", "target": "/en/articles/feature/2009/01-14-grand-prixrotterdam-planeswalkers-challenges", "kind": "permanent-id"}
+{"path": "/id/57cee863", "target": "/books/2002-01-21-author-profile-scott-mcgough", "kind": "permanent-id"}
 {"path": "/id/57cnht1j", "target": "/es/events/2020/gpmad17/round-11-pairings", "kind": "permanent-id"}
 {"path": "/id/57cpssse", "target": "/en/events/2015/ptbng/video-deck-tech-pod-with-conley-woods", "kind": "permanent-id"}
 {"path": "/id/57cqtrpf", "target": "/en/articles/magic-online-results/2011/03-29-som-block-constructed-daily-220277911", "kind": "permanent-id"}

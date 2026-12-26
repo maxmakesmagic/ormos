@@ -22,3 +22,5 @@ But before Laquatus can make his big move, tragedy strikes in the Pardic Mountai
 So Kamahl begins his journey, unaware that Laquatus, the Order, and the Cabal are all descending upon the Krosan Forest at the same time, all in search of the Mirari. As Balthor and the forest’s denizens stand alone against the combined might of all three groups, Kamahl talks to Thriss, a conversation that will change the young barbarian forever. He’ll need all the help he can get, because Laquatus and his allies are determined to get the Mirari over Kamahl’s dead body.
 
 Will Kamahl be the final holder of the Mirari? If not, who? And what will this mean for the rest of Otaria? Some of these questions must wait until <em>Onslaught</em> for answers, but you can be sure that <em>Judgment</em> will provide an explosive ending to the block, and bring many key events, not to mention key characters, to their final conclusions.
+
+[Download a sample chapter (PDF)](https://web.archive.org/web/20020807230052/http://mi.wizards.com/books/magic/samples/88603.pdf)

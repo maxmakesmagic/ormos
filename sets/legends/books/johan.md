@@ -25,7 +25,7 @@ supplemental_sources:
 
 The city of Bryce is being watched by unfriendly eyes. A mysterious prophesy, a desperate wizard, and an extraordinary tiger man are somehow caught up in the city's destiny. One man must race against time to understand how -- and why -- or risk the enslavement of his people.
 
-[Read a sample chapter (ZIP)](https://web.archive.org/web/20050301040808/http://www.wizards.com/books/downloads/products_magicnovel_880930000.zip)
+[Read a sample chapter (PDF)](https://web.archive.org/web/20040106080438/http://shadow.wizards.com/books/magic/samples/TSR21803.pdf) | [Read a sample chapter (ZIP)](https://web.archive.org/web/20050301040808/http://www.wizards.com/books/downloads/products_magicnovel_880930000.zip)
 
 | Book | Johan |
 |---|---|
@@ -38,6 +38,7 @@ The city of Bryce is being watched by unfriendly eyes. A mysterious prophesy, a 
 
 ### Related Links
 
+- [Author Profile: Clayton Emery](/books/2001-04-02-author-profile-clayton-emery)
 - [Author Bio: Clayton Emery](https://web.archive.org/web/20050301040808/http://www.wizards.com/default.asp?x=books/bio/ClaytonEmery)
 
 ### Other Books in This Series

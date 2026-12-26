@@ -20,3 +20,7 @@ Llawan has returned from her long exile to take control of the cephalid empire, 
 Meanwhile, Jeska, Kamahl’s sister, and Balthor, the gruff dwarf who served as his mentor, descend from the Pardic Mountains in search of the barbarian. They will find more than they bargained for, as Chainer’s power over dementia creatures grows. The Patriarch allows him to use the Mirari to create ever more vicious horrors, and just as with all its other users, the Mirari chips away at Chainer’s sanity. As the dementia summoner sinks deeper into madness, Kamahl will soon be faced with a decision: his friend, or the survival of Otaria.
 
 The story continues in the novel <em>Chainer's Torment</em> by Scott McGough.
+
+[Download a sample chapter (PDF)](https://web.archive.org/web/20020614130954/http://mi.wizards.com/magic/expert/torment/to_sample_chapter.pdf)
+
+[Author Profile: Scott McGough](/books/2002-01-21-author-profile-scott-mcgough)

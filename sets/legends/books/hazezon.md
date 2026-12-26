@@ -25,7 +25,7 @@ The denizens of the desert live in the shadow of the sacred, where battles are w
 
 The prophecy of None, One, and Two will finally be fulfilled.
 
-[Read a sample chapter (ZIP)](https://web.archive.org/web/20050301040812/http://www.wizards.com/books/downloads/products_magicnovel_886150000.zip)
+[Read a sample chapter (PDF)](https://web.archive.org/web/20040106074631/http://shadow.wizards.com/books/magic/samples/88615.pdf) | [Read a sample chapter (ZIP)](https://web.archive.org/web/20050301040812/http://www.wizards.com/books/downloads/products_magicnovel_886150000.zip)
 
 | Book | Hazezon |
 |---|---|
@@ -38,6 +38,7 @@ The prophecy of None, One, and Two will finally be fulfilled.
 
 ### Related Links
 
+- [Author Profile: Clayton Emery](/books/2001-04-02-author-profile-clayton-emery)
 - [Author Bio: Clayton Emery](https://web.archive.org/web/20050301040812/http://www.wizards.com/default.asp?x=books/bio/ClaytonEmery)
 
 ### Other Books in This Series

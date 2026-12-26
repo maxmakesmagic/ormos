@@ -23,7 +23,7 @@ supplemental_sources:
 
 Revealing the previously untold story of one of the Magic: The Gathering game's most popular characters, this book will give fans a glimpse into the history of the Magic universe and provide an alternative storyline to the current stories being told in the Invasion trilogy and the Odyssey Cycle series.
 
-[Read a sample chapter (ZIP)](https://web.archive.org/web/20050301040818/http://www.wizards.com/books/downloads/products_magicnovel_886980000.zip)
+[Read a sample chapter (PDF)](https://web.archive.org/web/20040106070849/http://shadow.wizards.com/books/magic/samples/WTC21907.pdf) | [Read a sample chapter (ZIP)](https://web.archive.org/web/20050301040818/http://www.wizards.com/books/downloads/products_magicnovel_886980000.zip)
 
 | Book | Jedit |
 |---|---|
@@ -36,6 +36,7 @@ Revealing the previously untold story of one of the Magic: The Gathering game's 
 
 ### Related Links
 
+- [Author Profile: Clayton Emery](/books/2001-04-02-author-profile-clayton-emery)
 - [Author Bio: Clayton Emery](https://web.archive.org/web/20050301040818/http://www.wizards.com/default.asp?x=books/bio/ClaytonEmery)
 
 ### Other Books in This Series
