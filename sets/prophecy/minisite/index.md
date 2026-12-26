@@ -6,6 +6,12 @@ source:
   captured_at: '2000-06-19T00:25:24+00:00'
   capture_id: 3686278
   sha256: 8cf529a90d3cf8162b20ac14e45abee8d9d1763ea7d97a1f279b35847f921256
+supplemental_sources:
+- url: http://wizards.com/magic/expert/Prophecy/Welcome.asp
+  wayback_url: https://web.archive.org/web/20001008172217id_/http://wizards.com/magic/expert/Prophecy/Welcome.asp
+  captured_at: '2000-10-08T17:22:17+00:00'
+  capture_id: 3686296
+  sha256: 54fe1cb4fb82b0c91646a647b71241f0340488eeaee96d53fc6b2846ded6aa5c
 ---
 ![Prophecy Booster Display Box](https://i.ormos.uk/38/39/38394773a125adafc516975543d6be06c64c4d1e3562c731afe2a9f275273c31.jpg)
 
@@ -95,21 +101,23 @@ Spoiler List · Checklist · Other Languages
 
 **Coming Soon**: Decklists and strategy for each theme deck. Plus free deck downloads for ***Magic**: Interactive Encyclopedia* owners!
 
-![Pummel Theme Deck](https://i.ormos.uk/f7/e1/f7e1821857c1793569d83cbb37212fbdb3c0437948701b8c50e717ee6e9e92d5.jpg)
+<div class="archive-note">
 
-Pummel
+The [October 2000 edition](https://web.archive.org/web/20001008172217/http://wizards.com/magic/expert/Prophecy/Welcome.asp) linked to these decklists, strategy guides and downloads.
 
-![Slither Theme Deck](https://i.ormos.uk/31/ef/31efc8bf065ff1effb16da073616d18e162c63b4d822e8485ac2075237b73438.jpg)
+</div>
 
-Slither
+<div class="archive-image-links">
 
-![Turnaround Theme Deck](https://i.ormos.uk/c9/89/c98928343a70d4a91d5d346c9bb06ac3a047c5f2e5bb0c97c0960bdd4eeb035b.jpg)
+[![](https://i.ormos.uk/f7/e1/f7e1821857c1793569d83cbb37212fbdb3c0437948701b8c50e717ee6e9e92d5.jpg)<br>Pummel](/sets/prophecy/minisite/pummel)
 
-Turnaround
+[![](https://i.ormos.uk/31/ef/31efc8bf065ff1effb16da073616d18e162c63b4d822e8485ac2075237b73438.jpg)<br>Slither](/sets/prophecy/minisite/slither)
 
-![Distress Theme Deck](https://i.ormos.uk/22/59/2259a0cd77a8488299af531514d99cdaa6b0ccc0952c9d15dbe56995ffc3c63c.jpg)
+[![](https://i.ormos.uk/c9/89/c98928343a70d4a91d5d346c9bb06ac3a047c5f2e5bb0c97c0960bdd4eeb035b.jpg)<br>Turnaround](/sets/prophecy/minisite/turnaround)
 
-Distress
+[![](https://i.ormos.uk/22/59/2259a0cd77a8488299af531514d99cdaa6b0ccc0952c9d15dbe56995ffc3c63c.jpg)<br>Distress](/sets/prophecy/minisite/distress)
+
+</div>
 
 ## Art Preview
 
