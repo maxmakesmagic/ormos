@@ -1,0 +1,724 @@
+WEBVTT
+
+00:00:03.370 --> 00:00:13.280
+<v Blake Rasmussen>To a very special edition of Weekly MTG. They're all special persons. This one special in a special way I have with me today friend of the show Mark Heggen.</v>
+
+00:00:13.330 --> 00:00:14.520
+<v Mark Heggen>Hello everyone. Who Blake?</v>
+
+00:00:14.530 --> 00:00:33.460
+<v Blake Rasmussen>Who's gonna tell us about a new thing? And if you are reading ahead or looking in this general area, you may see that it's called Jumpstart. That's it. Yeah. We're gonna get there in a second, though. Before we get there, I have some news. So this is the week of the World</v>
+
+00:00:33.550 --> 00:01:03.760
+<v Blake Rasmussen>Championship. Normally Steve does this section, but she's not here today. He's traveling. I just got back from Hawaii where the World championship took place and it was it was one of the best shows we've ever put on, if not the best show. So let's show the top 8 bracket and talk through a bit about what happened. These eight players showed up Saturday afternoon and whittled it down to four. On Sunday, the final four came down</v>
+
+00:01:03.830 --> 00:01:10.430
+<v Blake Rasmussen>to Polo Vitor Domador, Rosa Marcio, Carvalho, Gabriel in the CF and Seth Manfield</v>
+
+00:01:11.920 --> 00:01:18.650
+<v Blake Rasmussen>who are just are some of the best players of the game has ever seen. So the IT worked, it worked. We did it, we did it. Everyone</v>
+
+00:01:20.020 --> 00:01:32.870
+<v Blake Rasmussen>winning the whole thing, as you can see there under the finals, Brazilian superstar Paulo Vitor Damo Narosa earning the one title that has eluded him his entire career. He's done it all now. He's got everything and a lot of people are talking about him</v>
+
+00:01:33.650 --> 00:02:03.940
+<v Blake Rasmussen>as if he might be the greatest ever. He certainly up in the conversation for the top three. Let's take a look at the decks that made it to the finals. First up, Marcio Carvalho, who has gotten second at Worlds before. He's very good at getting 2nd place, which, you know, he gets a little ribbing for that, but getting second is really hard. So he played just guy fires, as you can see here, and this was a relatively popular choice for the tournament. He had a few</v>
+
+00:02:04.060 --> 00:02:33.950
+<v Blake Rasmussen>twists on it that other place didn't, but he came up against Paulo Vitor, Domino Rosa in the finals, who just beat just about everyone. Marcio actually took one match off Paulo earlier in the weekend, but it wasn't enough to stop him. So Paulo was playing blue white control and we can put that up on the screen and he played a lot of counterspells. He played just a few wind conditions and a light enchantment</v>
+
+00:02:34.070 --> 00:02:41.380
+<v Blake Rasmussen>theme that took him all the way to his first World Championship. So congratulations to Paulo.</v>
+
+00:02:42.870 --> 00:02:44.080
+<v Blake Rasmussen>He is also now,</v>
+
+00:02:45.090 --> 00:03:15.420
+<v Blake Rasmussen>he was already the lifetime money leader. He is now the lifetime money earning leader in Magic by like a magnitude. So congratulations, Paul, Congratulations to everyone who participated that weekend and congratulations to everyone who got to go to Hawaii because it was well done. Thank you. Next up, we're going to move from this past week into the next weekend. Dream Hack Anaheim is taking place this weekend and there is an Arena open happening at the event.</v>
+
+00:03:15.510 --> 00:03:45.660
+<v Blake Rasmussen>It is a best of three standard event happening February 21st to 23rd with the total prize pool of $100,000 with first first place taking home $30,000 and an invite to the Mythic Invitational happening May 14th through 17th. It will be played on arenayoucangetmoreinformation@dreamhack.com/anaheim, which you see at the bottom of the screen there, and it's going to be streamed all weekend with some pretty fantastic talents.</v>
+
+00:03:45.740 --> 00:04:13.690
+<v Blake Rasmussen>So Admirable. Riley Knight, Maria Bartoli and Martin USA are going to be heading the broadcast booth and bringing you all the action all weekend. The event is capped at 350 people. You do have to have a Dream Hack ticket to get to register for the event, so if you're in the Anaheim area or want to make it out there, make sure you check out dreamhack.com Anaheim for all the information that you could possibly need.</v>
+
+00:04:14.340 --> 00:04:15.700
+<v Blake Rasmussen>And that is all the news I have</v>
+
+00:04:16.330 --> 00:04:21.830
+<v Blake Rasmussen>before the other news. That is the entire point of this show. Uh, so Mark,</v>
+
+00:04:22.580 --> 00:04:27.870
+<v Blake Rasmussen>we are talking about something called jumpstart? Yep. What is Jumpstart?</v>
+
+00:04:28.000 --> 00:04:40.810
+<v Mark Heggen>Jumpstart is a new booster product. Jumpstart is something we've been working on for years now. It was born out of some early ideas we had going back to some early kind of hackathon, internal development, brainstorming we did.</v>
+
+00:04:42.850 --> 00:05:12.810
+<v Mark Heggen>One of the most exciting, most kind of the deepest parts of Magic is the deck building. The idea that your deck is different today than it was yesterday. You can pick up something new, be surprised by how it plays out, what you're playing against. You can accomplish that. You can build your own decks from scratch. You can play a format like draft or sealed and kind of create a version of that experience incredibly powerful. But we've always known that there's kind of people and moments in our lives where that doesn't quite fit right? There's some people who don't enjoy the kind of</v>
+
+00:05:12.880 --> 00:05:35.060
+<v Mark Heggen>back building element of sealed or draft. There's also people who maybe like steel the draft, but you don't always have time, right? You can take a whole afternoon to kind of fire a draft and play it through. And sometimes you're looking for kind of a more bite sized experience that you can fit in between rounds or in a shorter period of time. So for both those people, we've been looking for a long time for some way to kind of create that kind of combinatorial</v>
+
+00:05:36.290 --> 00:05:41.220
+<v Mark Heggen>hammocks that that deck building can provide, but without requiring you to kind of go through a whole draft or sealed pool.</v>
+
+00:05:42.760 --> 00:06:02.070
+<v Mark Heggen>So early on in in kind of one of these brainstorming processes, we came up with this idea of kind of half decks that you could mix together in different ways. So we started playing around Doug Beyer, a designer here, shout out to Doug Beyer. He really saw the vision of this early and kind of just kept, he just stayed on this thing. He kept trying new</v>
+
+00:06:03.730 --> 00:06:33.120
+<v Mark Heggen>mockups and examples and tests, and we realized we were onto something. So all of that, We've been working on that for years, and we are now proud to announce Jumpstart. So Jumpstart is booster product, but it works unlike any booster we've ever made. The cards inside each booster connect to each other. They speak to a single theme. They're not randomized from across a large pool kind of picking at random to build your packet. They are kind of collated by design, by thought</v>
+
+00:06:33.190 --> 00:06:39.710
+<v Mark Heggen>and figure out cards that work together. And so as a result, every every booster you open of Jumpstart speaks to a single theme.</v>
+
+00:06:39.760 --> 00:06:41.430
+<v Blake Rasmussen>OK, so for what are some of the themes?</v>
+
+00:06:41.440 --> 00:07:01.180
+<v Mark Heggen>Yeah, so some are kind of tribal. So for example, there's a goblin theme. So you might open a jumpstart booster and all of the cards in there work with goblins. They are goblins, or they make sense in a goblin deck, or they're even land. So we went ahead and put the lands in there as well. So you might open some mountains and some goblin cards and instant. That works well with goblins, that kind of thing. So you have 20 cards total,</v>
+
+00:07:02.910 --> 00:07:32.340
+<v Mark Heggen>but there's a lot of different themes. And so you, as a result, you can take any 2 Jumpstart boosters, shuffle them together, and they're designed so that it just works. So the simplest way to play is to just do it blind. You just grab any 2 Jumpstart boosters, you open them up, you shuffle them together and you've made zero decisions. But you have a deck which is one of a huge number of possible combinations. So you might do that and you might end up with goblins and vampires. And now you have a red black deck that is doing dumb goblin vampire things. Or maybe you had grabbed goblins and</v>
+
+00:07:32.900 --> 00:07:46.850
+<v Mark Heggen>above the clouds and now you have a deck which is goblet red goblins and then in chains and things that are helping your creatures fly and they have flying goblin. So it's a very different kind of deck than goblin vampires, but it just kind of happens and there's a ton of combinations.</v>
+
+00:07:46.900 --> 00:08:00.050
+<v Blake Rasmussen>OK, so you basically you take two of these packs, shuffle them together and you have a 40 card deck with some kind of theme. Now how does that work with the packs? Do you know what your theme is? How is that package and put together?</v>
+
+00:08:00.100 --> 00:08:02.540
+<v Mark Heggen>So as we started playing around with early play tests</v>
+
+00:08:02.610 --> 00:08:29.120
+<v Mark Heggen>of this, we realized that there's kind of different actual ways to get to the 40 card deck that are fun for different people. So some people just like doing it totally blind like I described, just taking two shuffling together, maybe not even looking at their deck. You just shuffle them and you're surprised as you go for other people or other kind of situations. We found that sometimes it's fun to have a moment of kind of mixing and matching of deciding do I want to pair goblins with vampires or do I wanna pair goblins with walls, right?</v>
+
+00:08:29.160 --> 00:08:32.580
+<v Blake Rasmussen>Or make my foreskin cat deck and just combine all the evil things.</v>
+
+00:08:32.650 --> 00:08:35.610
+<v Mark Heggen>Get it all in. Yeah, yeah. OK. So we actually designed.</v>
+
+00:08:35.680 --> 00:08:38.540
+<v Blake Rasmussen>Actual themes are yeah yeah. Using casts? Yeah, why not?</v>
+
+00:08:39.000 --> 00:08:44.130
+<v Mark Heggen>So we designed some brand new packaging to enable that. So I'll show you a.</v>
+
+00:08:44.250 --> 00:08:45.330
+<v Blake Rasmussen>These are mock.</v>
+
+00:08:45.340 --> 00:09:02.910
+<v Mark Heggen>Just a mockup. So it'll look like a booster packet comes in a flow Rep. But when you open that up, what we've done is we have the cards inside are then sealed. So if you can see they're like seller wrap together. And then the front facing card you see here isn't a Magic card, but instead it's a theme card. OK, so all it does is communicate</v>
+
+00:09:02.980 --> 00:09:32.820
+<v Mark Heggen>what the theme of this package. So this one is spooky. So there's a theme that's spooky. And so it just it's a picture and the word spooky. And then down in the corner we have a little manic hip. So that's a little black manip. So if you open up one way I like to play this is you open up four of these. So imagine you opened four and you lay them on the table And now you know that the four things you're working with are, let's say spooky and cats and walls and forextv means you get to take a minute and decide it's a very simple choice, but you want to go spooky flexions wanna go walls and</v>
+
+00:09:32.990 --> 00:09:57.820
+<v Mark Heggen>you know, walls and cats, however you wanna do it. So you make the two combinations you want. So you've made kind of 242 piles and then at that point you just unwrap this, remove this face card and shuffle the remaining cards together. So those are two ways to play kind of totally blind or mix and match before. But frankly, we're excited to see what people do with this. Like there's other ways to play that look a little bit more like a traditional draft. There's ways that we haven't even thought of until we built this tool to let people kind of take it where they.</v>
+
+00:09:57.830 --> 00:10:03.310
+<v Blake Rasmussen>Will yeah, one of the ways we were, I think actually Steve and I were talking about the other day was it'd be kind of fun.</v>
+
+00:10:03.380 --> 00:10:08.760
+<v Blake Rasmussen>You just open a box, open all the packs so that the themes are out there, right. And then</v>
+
+00:10:10.240 --> 00:10:21.050
+<v Blake Rasmussen>like Rochester draft the theme, right? Like, ohh, I'm, I, I, I want that Unicorn one, right? And then also, ohh, there's what is that? That's that's all draws. I'm gonna take that one.</v>
+
+00:10:22.340 --> 00:10:23.180
+<v Blake Rasmussen>Yeah, there are a lot of ways.</v>
+
+00:10:23.190 --> 00:10:39.310
+<v Mark Heggen>To do it. Yeah, exactly. So we had a ton of fun playing around with this. And like I say, there's we're confident that a year from now people will have invented ways to play with this that we're not even doing today. One thing I should point out is that some of the themes actually have different variations, OK. So for example,</v>
+
+00:10:41.470 --> 00:10:56.680
+<v Mark Heggen>goblins deck, which I've mentioned, the goblins pack, there are multiple goblins lists, but they all look the same from the front. So they all say goblins and they have read and you don't know what you're getting. But kind of under the hood once you crack it open, there's different ones. And So what that allows for is</v>
+
+00:10:58.780 --> 00:11:28.150
+<v Mark Heggen>once you, it enables you to kind of not know exactly what you're even in for. There's not really a correct answer. Even if you know you're dealing with a goblins pack, you don't know exactly what your rare might be could because they're different versions of that pack, right? And so it enabled us to kind of keep the mystery going further. And so, yeah, super fun. Like I said, it's a brand new thing. It's a brand new way to think about boosters and opening boosters and playing with boosters that we had to kind of build all from the ground up to support this vision of this kind of deck building without the deck</v>
+
+00:11:28.220 --> 00:11:33.320
+<v Mark Heggen>building that. We're just really excited to see how that fits into people's Magic ecosystem.</v>
+
+00:11:33.370 --> 00:11:35.240
+<v Blake Rasmussen>Now, is it new cards? Is it reprints?</v>
+
+00:11:35.310 --> 00:11:58.260
+<v Mark Heggen>That's a great question. So it's a big set Overall, there's 500 plus cards that go into Jumpstart. It is a combination of reprints, all the reprints card from 21 and then a few brand new cards. OK, So the way it breaks down is there's 37 brand new cards that we developed for this largely that were scenarios where we had a theme we wanted to deliver on. We looked throughout Magic and we just</v>
+
+00:11:58.330 --> 00:12:10.990
+<v Mark Heggen>didn't quite find the thing we needed. So in a few cases, in 37 cases, we built a brand new card to do that. Umm, those cards are not standard legal. They have a Jumpstart expansion symbol on them. So they're legal in Commander or Vintage, but.</v>
+
+00:12:11.030 --> 00:12:16.230
+<v Blake Rasmussen>They get the commander treatment. So eternal formats, eternal formats, legacy, vintage commander.</v>
+
+00:12:16.540 --> 00:12:28.390
+<v Mark Heggen>But mostly those are some of them are do have fun kind of commander implications. Mostly those are there to make this work. So it's 30, seven of those. Then there's 120 odd cards from M21,</v>
+
+00:12:28.490 --> 00:12:58.670
+<v Mark Heggen>and those cards have the M21 expansion symbol. They just are M21 cards for legality purposes, Sure. And so if you open a card from Jumpstart that says I'm 21, it's just an M21 card, you can do it with it. Everything you'd expect with an M21 card. And then the last part is just raw reprint. There's more than 400 reprints from before I'm 21 that we're reprinting here. They get the Jumpstart expansion symbol. So we're not entering Standard, but they're wonderful cards that we love that work perfectly. Some of these teams</v>
+
+00:12:58.750 --> 00:13:00.170
+<v Mark Heggen>have been doing something like</v>
+
+00:13:01.330 --> 00:13:12.350
+<v Mark Heggen>walls. We've been doing walls for years, and so this is a chance for us to reach back and get a bunch of fun walls that we haven't seen in a while. Put them into here. It feels great. You can get those cool reprints in your hands and we didn't have to worry about</v>
+
+00:13:12.930 --> 00:13:15.340
+<v Mark Heggen>forcing them into Standard or or anything like that.</v>
+
+00:13:15.410 --> 00:13:23.940
+<v Blake Rasmussen>OK. Couple questions from chat that that seemed good. Can you tell us a little bit about the lands? There's something special in there.</v>
+
+00:13:24.010 --> 00:13:41.380
+<v Mark Heggen>There is. So there's, like I said, there's lands built into these that enable you to just to play. You don't have to worry about picking your mana base. The basic lands are largely reprint lands, land that you've seen before. But for each of these themes, we developed 1 brand new basic land</v>
+
+00:13:42.720 --> 00:14:13.380
+<v Mark Heggen>for that theme and you will get one copy of that version of that land in each in each pack. So in the goblin, if you open a goblin pack like this, Yep, there will be 1 mountain, which is what we call the Goblin Mountain. It's new art, it's thematically relevant to goblins. We developed it specifically for this and it's the only place to get it. So if you want, you can. Then it's fun when you play Jumpstart. And also if you have a goblin deck somewhere else, maybe you're excited to take an extra goblin Mountaineer and put it into another deck you have. So there's one of those for each of the themes</v>
+
+00:14:13.470 --> 00:14:14.200
+<v Mark Heggen>done.</v>
+
+00:14:15.420 --> 00:14:18.960
+<v Mark Heggen>And they are, Yeah. Like is it available only here?</v>
+
+00:14:19.010 --> 00:14:23.000
+<v Blake Rasmussen>OK, now there are some themes that are,</v>
+
+00:14:24.150 --> 00:14:29.000
+<v Blake Rasmussen>correct me if I'm getting this wrong, they're they're rarer or they're they only have one variation.</v>
+
+00:14:29.060 --> 00:14:36.880
+<v Mark Heggen>Right, so there's 121 possible lists you can think of. Think of it as 121 different groups of cards.</v>
+
+00:14:38.340 --> 00:14:57.620
+<v Mark Heggen>Some of those, some of the themes appear only once on on that list of 121. OK, so for example, for Xian, there's a flexion packet, but there's only one version of it. So essentially mythic rare to open the parexel in Group. And so ever seeing the Forex Xian cards at all is kind of a bit of a rare experience.</v>
+
+00:14:58.320 --> 00:15:28.320
+<v Mark Heggen>Other ones we have more. So there's there's also a cats theme, which has a few versions that appear essentially twice in that list of 121. Yeah, if that makes sense. Two or three, they appear different numbers of times. And so as a result, it's more common to get some of these themes. But yes, some of the themes are essentially mythic rare. And that's where we were able to put stuff which is quirkier, weirder. Again, something like walls. As a wolf in myself, I was so thrilled to have that as part of this. But you don't want that to be a common occurrence that is just walls fighting walls all the time. So we can kind of put them at mythic rare</v>
+
+00:15:28.460 --> 00:15:47.820
+<v Mark Heggen>potentially, sure. And get that kind of that kind of longevity of combinations. And it creates those kind of fun moments where you're playing and you look over and you've literally never seen a Unicorn pack. You've been playing all afternoon. You've never, you didn't even know unicorns were in this thing until you sit down across from someone who has it. So yeah, so we were able to do fun stuff with.</v>
+
+00:15:47.830 --> 00:15:59.200
+<v Blake Rasmussen>Rarity OK, then why don't you go and put the packaging up there and while he's doing that we are doing a pre release for this event, but it's a different sort of set. So it's a different sort of pre release,</v>
+
+00:15:59.270 --> 00:16:00.010
+<v Blake Rasmussen>it's going on with the pre.</v>
+
+00:16:00.020 --> 00:16:25.830
+<v Mark Heggen>Release. So we're gonna do a jump for pre-release. One week preceding M21. Pre-release. OK, so again, Jumpstart is not part of M21, but it has an overlap, right? There's 21 cards in here. We realize that that's a time of year where it's actually, it works well to kind of release these two things. They kind of work in tandem. People can go back and forth, you can play 1 and then get ready for the other. So one week preceding M21.</v>
+
+00:16:25.840 --> 00:16:27.270
+<v Blake Rasmussen>June 20th to 20.</v>
+
+00:16:27.280 --> 00:16:29.280
+<v Mark Heggen>1st June, 20th to 21st you can go</v>
+
+00:16:29.350 --> 00:17:00.210
+<v Mark Heggen>to your local game store and play at the Jumpstart pre-release. It's gonna, as you can imagine this, you have to play this differently. You're not gonna do a traditional sealed with this. So the way it's gonna work there is we're gonna do the kind of the most straightforward modes you're at that pre release. You will pay your entry fee and you will be given 2 wrapped boosters. Unwrap them, shuffle them together and that will be your deck. You'll then play games and once you'll just be doing it, kind of what we call like a dance card where it's not about winning, you're losing, it's more about</v>
+
+00:17:00.470 --> 00:17:02.700
+<v Mark Heggen>seeing other games and playing some magic.</v>
+
+00:17:02.750 --> 00:17:04.410
+<v Blake Rasmussen>So how we do our employee pre-release?</v>
+
+00:17:04.420 --> 00:17:21.520
+<v Mark Heggen>Right. It's what we do here when we're just trying to celebrate a new set, so we decided to replicate that there. Yep. So you'll play a series of matches, win or lose, it doesn't matter. You'll record those, you'll turn that in and you'll receive a promo card and then actually you're welcome to jump back in. You can then just buy back in and get another two another 2 packs, shuffle them together and keep.</v>
+
+00:17:21.530 --> 00:17:25.220
+<v Blake Rasmussen>Playing so kind of like on demand pre releases well supplies last.</v>
+
+00:17:25.230 --> 00:17:27.520
+<v Mark Heggen>That's it. Yeah. So that'll be the jumpstart pre released.</v>
+
+00:17:28.720 --> 00:17:58.610
+<v Mark Heggen>Really it's it's fun to be able to do a different kind of event. I really speaks to the kind of casual fun mode of this. I I wanna be clear that this while kind of deck building with jumpstart is very easy. You're not thinking about your curve or valuing removal or any of that. It's kind of done for you. The game play is not simple. Like there's a lot of cool, crazy, weird magic cards in here. A lot of cards that are very interesting in have depth to them. So while this thing is quick to fire and kind of get going, even our most</v>
+
+00:17:58.680 --> 00:18:15.220
+<v Mark Heggen>grizzled play design veterans, people who have just played, you know, 10s of thousands of games of Magic, and there's all kinds of stuff for them and these as well. So it's the kind of thing where, yeah, it's kind of a change of pace. Give it a shot, see what you think. And we think this will really speak to some people, some Magic players.</v>
+
+00:18:15.270 --> 00:18:21.270
+<v Blake Rasmussen>OK, couple more questions from chat. Are there any foils in?</v>
+
+00:18:21.280 --> 00:18:29.010
+<v Mark Heggen>These, there's no foils. This. Yeah, it's. I cannot explain how complicated this thing was to produce on every level.</v>
+
+00:18:29.080 --> 00:18:41.320
+<v Mark Heggen>This is a weird product. And so foils are not able to be in the car. So there's no foils in this. But there are lots of other exciting things. Reprints new cards, the special basically, and so no foils.</v>
+
+00:18:41.610 --> 00:18:48.740
+<v Blake Rasmussen>And we are getting questions about price now. We don't do MSRP anymore, but we can guess.</v>
+
+00:18:49.170 --> 00:18:49.810
+<v Mark Heggen>If.</v>
+
+00:18:50.110 --> 00:18:50.760
+<v Blake Rasmussen>How much we expect?</v>
+
+00:18:50.770 --> 00:18:58.600
+<v Mark Heggen>This we expect a booster of Jumpstart to sell for a little more than a Jumpstart than an M21 booster. OK, Slightly more</v>
+
+00:18:59.090 --> 00:19:29.500
+<v Mark Heggen>cards versus fights, 20 cards instead of 15. Sure. There's a little bit more going on. So we expect them to sell for a little bit more, but not dramatically more. Sure. I can also say we even though the price is a little higher, there are one in three Jumpstart boosters, has an extra rare, has two years instead of one, OK. And so if you open up a bunch of these, you will actually end up with more rares than boosters you opened. And so that's just kind of part of the fun thing we're able to factor in here. Again, since we're building these</v>
+
+00:19:29.570 --> 00:19:37.260
+<v Mark Heggen>lists and building the 1:21, we're able to craft them and kind of tune them in ways which enabled us to do stuff like two rares where it made sense and that kind of.</v>
+
+00:19:37.270 --> 00:19:49.880
+<v Blake Rasmussen>Stuff. And even though so I've seen this question a couple of times and even though I think it's, I think they're trying to be sneaky and get us to reveal something, I'm gonna ask it anyway. Will all the reprints be in the modern card frame?</v>
+
+00:19:50.220 --> 00:19:53.050
+<v Mark Heggen>Well, the reprints be in the modern card frame.</v>
+
+00:19:53.100 --> 00:19:55.360
+<v Blake Rasmussen>So the example would OK, they are yeah,</v>
+
+00:19:56.710 --> 00:20:01.980
+<v Blake Rasmussen>because we did a an old card frame slot for mystery booster I think is why the.</v>
+
+00:20:01.990 --> 00:20:05.240
+<v Mark Heggen>Question. Yeah, this is not a place where we're doing a lot of</v>
+
+00:20:06.610 --> 00:20:08.800
+<v Mark Heggen>quirky frames or gag, OK, Yep.</v>
+
+00:20:08.870 --> 00:20:11.440
+<v Blake Rasmussen>The quirkiness is in the gameplay. Yeah,</v>
+
+00:20:12.630 --> 00:20:17.880
+<v Blake Rasmussen>to do new art reprints, or as are all the reprints, old art.</v>
+
+00:20:17.940 --> 00:20:25.030
+<v Mark Heggen>Yeah, most of this, most of the New York went into the new lands and the brand new cards. So this is not a place where we have a ton of new arts,</v>
+
+00:20:26.290 --> 00:20:27.500
+<v Mark Heggen>yeah, but a lot of great reprints.</v>
+
+00:20:27.510 --> 00:20:27.980
+<v Blake Rasmussen>OK,</v>
+
+00:20:29.520 --> 00:20:35.220
+<v Blake Rasmussen>let's do. Let's see. Make sure we've got the release date July 3rd.</v>
+
+00:20:35.230 --> 00:20:59.530
+<v Mark Heggen>July 3rd, Yep. So again, it's just it's kind of like one week before I'm 21. Yep. And so you can come to the Jumpstart pre-release, come back the next weekend when the set will be released. And also M21 pre release is happening. So they're kind of like, we just like the idea of lots of stuff going on in the store that time of year. And again, you come for one, you can kind of sample the other. It enables you to do a draft of 21</v>
+
+00:20:59.600 --> 00:21:03.560
+<v Mark Heggen>and then a couple rounds of this and then one more draft of them 21, yeah, and kind of fill up your afternoon that.</v>
+
+00:21:03.570 --> 00:21:29.790
+<v Blake Rasmussen>Way well and that's you know, we do get people asking I wanna answer this one. We get people asking for card contact. Can you show this card? Can you show us card? We will do a preview season for this. It's not gonna be super robust preview season cuz there's only 37 new cards but we'll talk through the reprints. We'll talk through the new cards. So there will be a preview season. We're not going to show you anything. Although anyone who looked closely at the packaging, there's one card at least that you'll recognize, because that's</v>
+
+00:21:29.860 --> 00:21:30.800
+<v Blake Rasmussen>that new art.</v>
+
+00:21:30.850 --> 00:21:31.430
+<v Mark Heggen>Sharp eyes.</v>
+
+00:21:31.440 --> 00:21:32.180
+<v Blake Rasmussen>Yep,</v>
+
+00:21:34.140 --> 00:21:43.610
+<v Blake Rasmussen>let's see, what other questions do we have? Oh, this is a good one. Are the 20 card packs Singleton? So are there multiple copies of cards?</v>
+
+00:21:43.620 --> 00:21:45.710
+<v Mark Heggen>There's a few cases where we actually have</v>
+
+00:21:46.790 --> 00:22:14.720
+<v Mark Heggen>2 cards in the pack, but in it's a lot, it's a lot of Singleton. There's very, there's no for OBS, there's very little of that. But there's a couple cases where we wanted to give you a few copies of a single card. OK. But like I said, it's a very big set, 500 plus cards. So this was definitely a place where we were able to kind of go back and just check a lot of boxes, hit a lot of fun stuff, beloved cards that mean a lot to us or that we remember from trying to build a wall deck as a kid or a cat deck or whatever. So there's a lot of cards.</v>
+
+00:22:16.190 --> 00:22:28.890
+<v Blake Rasmussen>And we mentioned this earlier, but we've gotten enough questions about it since then that I want to reiterate legality. We're giving these what we call the Commander set legality where they're legal in Vintage, Legacy and Commander.</v>
+
+00:22:28.940 --> 00:22:46.330
+<v Mark Heggen>Exactly. Yeah, and just one more time. There's actually two kinds of expansion symbols you'll see on the cards in here. It's always either Jumpstart, which works the way Blake just said, Commander legality, so to speak, or it literally just is an M21 expansion symbol. Those cards are just M 21 cards for legality purposes.</v>
+
+00:22:46.400 --> 00:22:53.180
+<v Mark Heggen>OK, so that's how you'll know what to do with these cards. You just look to the expansion symbol like you do expect.</v>
+
+00:22:53.430 --> 00:22:55.220
+<v Blake Rasmussen>How many themes are there?</v>
+
+00:22:55.270 --> 00:23:03.040
+<v Mark Heggen>There are, we have 46 themes. OK, so there's a huge number of themes.</v>
+
+00:23:04.540 --> 00:23:18.270
+<v Mark Heggen>He Yeah, once we started, we couldn't stop ourselves. We just fell in love with this thing and all of the goofball ideas that we thought you probably couldn't pull off this or that. We found a way to make it.</v>
+
+00:23:18.280 --> 00:23:33.860
+<v Blake Rasmussen>All the one that got me and this is so we're gonna be publishing an article with all this information. So if you've been keeping up or but not you haven't been taking notes. You don't need to take notes. OK, have the dailymtg.com. After the stream is over, I'll be pushing the publish button</v>
+
+00:23:34.550 --> 00:23:47.890
+<v Blake Rasmussen>and so all the details will be there. You'll be able to read the article, check out all the stuff that Mark has said, plus maybe a couple other additional details like for example the. I love this one. In the article, there's a theme called Doctor.</v>
+
+00:23:48.180 --> 00:23:56.410
+<v Mark Heggen>Yeah, some of them are just things like Doctor, and I'll be honest, a lot of the fun is just combining that with other things. Doctor Garrick. Dr. Garrick.</v>
+
+00:23:56.740 --> 00:23:59.060
+<v Blake Rasmussen>Garrick is the theme that I enjoyed.</v>
+
+00:24:00.470 --> 00:24:30.990
+<v Mark Heggen>Created these these little label cards that I mentioned before and very quickly we started looking around the office and people had were like collecting their favorite combination or something they opened and just like tucking it up by their desk. So yeah, a lot of the fun is just showing off the crazy combinations you can make here. Surprising yourself realizing Dr. Garrick is actually a very strong because these synergies and whatever it's light and it's fun and surprising. Every game is different. You can play a lot of I've played entire days of Jumpstart.</v>
+
+00:24:31.060 --> 00:24:34.540
+<v Mark Heggen>They never repeated the same combination. It's it's pretty fun.</v>
+
+00:24:34.590 --> 00:24:35.160
+<v Blake Rasmussen>OK,</v>
+
+00:24:36.410 --> 00:24:41.400
+<v Blake Rasmussen>question we're getting the most right now. Are all of the themes mono colored or any of the multi colored?</v>
+
+00:24:41.670 --> 00:24:53.660
+<v Mark Heggen>Almost all of them are monocolored, as you can imagine, as you're combining these things and trying to make the mana base work. We had versions before where we're really trying to get clever with that. And yeah, so in general they are monocolored</v>
+
+00:24:55.080 --> 00:25:05.720
+<v Mark Heggen>today is particularly to get to the higher rarities and some of those kind of mythic themes we start playing around with with multiple colors and some fun ways. OK, in general, multi mono color is mostly what you'll.</v>
+
+00:25:05.730 --> 00:25:17.250
+<v Blake Rasmussen>See OK and just to reiterate for those who came late, the pre release is happening June 20th through 21st. Release is July 3rd for Jumpstart.</v>
+
+00:25:19.520 --> 00:25:21.130
+<v Blake Rasmussen>Let's see how many packs in a box.</v>
+
+00:25:21.520 --> 00:25:23.430
+<v Mark Heggen>There are 30.</v>
+
+00:25:24.090 --> 00:25:34.760
+<v Mark Heggen>How does it work? There's 3036. I forget. We'll tell you. Blake will to. I'll tell him. We'll tweet it out. Yeah. How many fit? Because they're they're 20 cards. It's.</v>
+
+00:25:34.770 --> 00:25:37.280
+<v Blake Rasmussen>They're thicker and so that works. I don't know.</v>
+
+00:25:37.290 --> 00:25:39.030
+<v Mark Heggen>Who's in charge of this? Get whoever's in charge.</v>
+
+00:25:39.040 --> 00:25:40.120
+<v Blake Rasmussen>Someone on your team?</v>
+
+00:25:40.170 --> 00:25:42.750
+<v Mark Heggen>It's me. Don't tell anybody, OK? Will tell you.</v>
+
+00:25:44.110 --> 00:25:52.180
+<v Blake Rasmussen>Headed out later, we'll update the article with how many are there. Yeah, I didn't think about that. But for production right there if they're thicker packed.</v>
+
+00:25:52.190 --> 00:25:57.620
+<v Mark Heggen>Extra thicker that they're double wrapped. Yeah, I don't know plenty enough. Enough for a good time. That's your answer. OK.</v>
+
+00:26:00.040 --> 00:26:06.920
+<v Blake Rasmussen>Ohh, let's see, set symbol. We don't have the set symbol for you today. Oh, we did go to the. Was it on the?</v>
+
+00:26:06.960 --> 00:26:09.120
+<v Mark Heggen>Graphic and look in the lower left. Did you have it?</v>
+
+00:26:09.860 --> 00:26:10.330
+<v Blake Rasmussen>Oh, did he?</v>
+
+00:26:11.050 --> 00:26:14.360
+<v Blake Rasmussen>Oh, there it is. Yeah, alright. Like lower left there's the set symbol.</v>
+
+00:26:15.660 --> 00:26:24.170
+<v Blake Rasmussen>Yeah, it's it's the no product I think before has had the set symbol and logo tell you how to play it.</v>
+
+00:26:24.260 --> 00:26:26.330
+<v Mark Heggen>Yeah, you mash them up. Just start put.</v>
+
+00:26:26.340 --> 00:26:26.510
+<v Blake Rasmussen>Them.</v>
+
+00:26:26.520 --> 00:26:33.150
+<v Mark Heggen>There. Yeah. And there you go. You just look at the symbol. Take two, mix them together, swirl it around. Yeah. I love to endure in business. Yeah.</v>
+
+00:26:35.500 --> 00:26:39.190
+<v Blake Rasmussen>You talked, you mentioned it. Let's do this. What languages is this available?</v>
+
+00:26:39.200 --> 00:26:42.010
+<v Mark Heggen>In this is English only. We tried so hard</v>
+
+00:26:43.590 --> 00:26:59.240
+<v Mark Heggen>to to go bigger, but this thing is just so hard to produce. Yep, it's so specialized. We literally had to build we to work with our printing partners to build new machines, like literally new machines made of metal. OK, to pull this together and to collate it and to put them into the thing. So in English only.</v>
+
+00:26:59.290 --> 00:27:02.740
+<v Blake Rasmussen>OK, you heard it here first. Our printing presses are made of.</v>
+
+00:27:02.750 --> 00:27:05.000
+<v Mark Heggen>Metal. Metal. Real metal. Only the best.</v>
+
+00:27:06.420 --> 00:27:24.810
+<v Blake Rasmussen>Alright, you can keep putting your questions in chat. We do have a Q&amp;A section at the end where I will try to get to questions. But in the meantime, I have a little bit of a Courier News. It is not as big as the Jumpstart news, but it's a little bit of a Corian News. SO2 bits of a Corian news,</v>
+
+00:27:26.380 --> 00:27:53.370
+<v Blake Rasmussen>as you may or may not know there are we have a bunch of trade shows we have specifically Toy Fair is going on this week and things always come out and get released during that time. A little bits here and there that we want to show people. And so you know what we figured? We tell you, you know what, you're the fans. We do this for you. So we're going to tell you a couple little tidbits that are going to come out in those shows right here. The first is that with Acoria, we are doing a box Topper.</v>
+
+00:27:54.370 --> 00:28:03.400
+<v Blake Rasmussen>What that means is it is a card that is inside the box. So it's sealed inside the box, right? Yep. And that is in addition to the buy box.</v>
+
+00:28:03.450 --> 00:28:12.530
+<v Mark Heggen>Yeah, this works separately. So regardless of where you got this thing, there'll be the card in the box and then there will be a promotion while supplies last at your WWPN, as you'd expect.</v>
+
+00:28:13.870 --> 00:28:15.010
+<v Mark Heggen>Yeah, those are two separate so.</v>
+
+00:28:15.240 --> 00:28:20.360
+<v Blake Rasmussen>Every box will come with a box top every box the buy box promotion is while supplies last at your.</v>
+
+00:28:20.370 --> 00:28:22.590
+<v Mark Heggen>Local games. Exactly. OK, exactly. Cool.</v>
+
+00:28:22.880 --> 00:28:29.850
+<v Blake Rasmussen>Got it. So that's all that. We're not telling you anything else about the box Topper, but there is a box Topper in Acoria</v>
+
+00:28:31.090 --> 00:28:49.430
+<v Blake Rasmussen>and it's it's super cool. I'll tell you that it's super cool. The next bit of aquarium news in the last bit of a grain is I only have two bits of Aquarian news for you here. The with Acoria, as you know, we are releasing commander decks, so this is our C20 release. It's really cool. It works really well with the Coria,</v>
+
+00:28:50.760 --> 00:28:57.250
+<v Blake Rasmussen>and the only bit of news we have about those for you today is the five names of the decks.</v>
+
+00:28:58.030 --> 00:29:28.100
+<v Blake Rasmussen>Look at the names, make guesses what it means, speculate away. We're not going to tell you, but we will give you the names. We're going to show those to you. Right now on the screen there are 5 decks. We have Ruthless Regiment, Arcane Maelstrom, Symbiotic Swarm, Timeless Wisdom, and Enhanced Evolution. That's it, that's all you get 5 DAC names. Commander 2020, those are Commander 2020. Previews are going to be part of Korea previews. They will have their own week</v>
+
+00:29:28.170 --> 00:29:30.280
+<v Blake Rasmussen>so that it's clear what's what,</v>
+
+00:29:32.200 --> 00:29:36.140
+<v Blake Rasmussen>5 decks, 5 names. Yeah, start. Start guessing away.</v>
+
+00:29:36.150 --> 00:29:37.090
+<v Mark Heggen>There you go. Good luck.</v>
+
+00:29:37.100 --> 00:29:38.010
+<v Blake Rasmussen>Good luck</v>
+
+00:29:39.880 --> 00:29:51.280
+<v Blake Rasmussen>in the meantime, that is actually all the news we have. If you have some questions, go ahead and throw them in chat. I mean the questions of what? What are in these Commander X is not gonna be answered.</v>
+
+00:29:51.320 --> 00:29:52.430
+<v Mark Heggen>Unfortunately, no.</v>
+
+00:29:54.520 --> 00:29:58.290
+<v Blake Rasmussen>Do to do, to do. We'll give that a second mark. How you doing? I'm good.</v>
+
+00:29:58.930 --> 00:30:03.970
+<v Mark Heggen>Looking good, great, great. It's a beautiful sunny day here in Seattle and.</v>
+
+00:30:04.020 --> 00:30:05.750
+<v Blake Rasmussen>It is sunny, which is weird</v>
+
+00:30:06.520 --> 00:30:09.180
+<v Blake Rasmussen>because that's not normal. Uh, let's see that</v>
+
+00:30:11.050 --> 00:30:25.930
+<v Blake Rasmussen>do to do to do. Please don't be a unique box Topper. We're not going to say anything about the box Topper. I'm not saying either way. What are pre-release packs going to look like? Just yeah, so jump start talking again about the pre-release experience. It's different.</v>
+
+00:30:25.940 --> 00:30:31.590
+<v Mark Heggen>Yeah, so the you'll show up the dates here June 20th and 20.</v>
+
+00:30:31.600 --> 00:30:32.540
+<v Blake Rasmussen>1st 21st Yep.</v>
+
+00:30:33.390 --> 00:30:34.420
+<v Mark Heggen>You will</v>
+
+00:30:35.610 --> 00:30:41.220
+<v Mark Heggen>be given 2 unopened jumpstart boosters. Mm-hmm. And you will just open them,</v>
+
+00:30:42.590 --> 00:30:47.840
+<v Mark Heggen>take off the the the theme cards and shuffle the rest together. You're certainly welcome to look through your deck.</v>
+
+00:30:49.570 --> 00:31:19.870
+<v Mark Heggen>People don't even bother. They just kind of let the cars go. They may, but of course, look through your cards. That's your 40 card deck. No decisions to make. And then just dive in. And then you'll start playing games against other people who are there and you will be given a card to record basically the games you've played. But the event isn't interest. Doesn't matter if you win or lose. It's not a tournament with one winner. It's just a bunch of people playing Magic together. So you'll fill out your card by just playing games. You'll take it in, turn it in. Once you've completed enough games, if you want, you'll get a promo card</v>
+
+00:31:20.780 --> 00:31:40.660
+<v Mark Heggen>as kind of your reward for being part of the event. And then actually we said, and then you can just dive right back in if you want. If you had a good time, you can just buy two more packs, shuffle them together and keep going. So it's like I said, it's a much more kind of casual, open, friendly approach to a pre release, which we hope speaks to people is kind of a little bit of a change of pace.</v>
+
+00:31:41.560 --> 00:31:51.410
+<v Mark Heggen>And yeah, and then the the packs are there. If if supplies last to the store, you can even buy additional packs of Jumpstart that same day and just play however you want. So thank you.</v>
+
+00:31:52.100 --> 00:32:05.450
+<v Blake Rasmussen>So we're getting questions about both Acoria and Jumpstart. We're gonna stick with Jumpstart for now. Can you clarify the LAN situation? The question was basically, are the lands tied thematically, artwise, or mechanics?</v>
+
+00:32:05.460 --> 00:32:06.970
+<v Mark Heggen>Wise art wise, so</v>
+
+00:32:08.060 --> 00:32:20.720
+<v Mark Heggen>this is these are basic lands. So for example, we have a pirate theme, Hmm, pack that comes it's a blue, it's a mono blue pack. And so it comes with islands. And if it's seven or eight, most of these have 7 or 8. Yep.</v>
+
+00:32:21.920 --> 00:32:51.870
+<v Mark Heggen>Of those islands, one of them, exactly one of them has a special version of island art that we created to speak to pirates. So it's a Piraty island art. Sure, it's a basic island. It's just an island mechanically, but it's the the debut of the only place we've ever produced this special pirate version of arts. And so you'll get one, one pirate pirate island and then a handful of other assorted reprints islands. And that's true of every theme. So the cats pack has 1 cat basic land, the disk</v>
+
+00:32:51.940 --> 00:32:55.050
+<v Mark Heggen>third pack has one discard basic swamp, that kind of thing.</v>
+
+00:32:55.090 --> 00:32:58.800
+<v Blake Rasmussen>OK. Will you be able to jumpstart on arena?</v>
+
+00:33:00.170 --> 00:33:03.180
+<v Mark Heggen>I yes, yes. OK. I wasn't sure what we like to say.</v>
+
+00:33:03.430 --> 00:33:04.260
+<v Blake Rasmussen>Yes you can.</v>
+
+00:33:04.330 --> 00:33:14.360
+<v Mark Heggen>Jump starters aren't working on some super cool ways that Jumpstart can live there. It'll probably look a little bit different than how it looks in paper because they can frankly do stuff that we can't. So yes.</v>
+
+00:33:14.430 --> 00:33:16.660
+<v Blake Rasmussen>Jumpstart and the date might be different.</v>
+
+00:33:16.710 --> 00:33:17.980
+<v Mark Heggen>Yeah, I think it'll yes.</v>
+
+00:33:18.510 --> 00:33:26.440
+<v Blake Rasmussen>So it's happening this year, we'll be able to jump start this year. That bits in the article as well. But yes, you will be able to jumpstart on Arena.</v>
+
+00:33:26.650 --> 00:33:29.320
+<v Mark Heggen>There cooking up some very cool things that we're excited.</v>
+
+00:33:31.220 --> 00:33:32.190
+<v Blake Rasmussen>Let's see,</v>
+
+00:33:34.510 --> 00:33:39.340
+<v Blake Rasmussen>I'll ask this. We'll jumpstart Shift overtime about which themes can be found in booster boxes.</v>
+
+00:33:39.410 --> 00:34:04.620
+<v Mark Heggen>Oh, that's a good question. So right now Jumpstart is it's a single printing, right? It's these 46 themes. They're all kind of mixed randomly into the pool. So when you open a box of Jumpstart, you can get any of the 46 themes. In theory we have, we don't have any plans for a Jumpstart 2 or have this might evolve over time, but we have a lot of ideas. And so if this goes well, if people are interested in it and it's something that people enjoy playing, we were prepared to, we have a bunch of ways that we might be able to kind of update</v>
+
+00:34:04.690 --> 00:34:09.890
+<v Mark Heggen>or roll with it or do a sequel. So ideas, but nothing is currently on the schedule.</v>
+
+00:34:09.940 --> 00:34:10.530
+<v Blake Rasmussen>Great,</v>
+
+00:34:13.560 --> 00:34:18.730
+<v Blake Rasmussen>let's see, there are more questions. I'm trying to see what the jumpstart ones are.</v>
+
+00:34:21.360 --> 00:34:24.770
+<v Blake Rasmussen>Unique lands? Or will they unique lands be full art?</v>
+
+00:34:25.120 --> 00:34:32.490
+<v Mark Heggen>They are not. So it's a traditional frame, but some amazing new arts that we put in there, so.</v>
+
+00:34:32.540 --> 00:34:33.150
+<v Blake Rasmussen>Cool.</v>
+
+00:34:34.420 --> 00:34:35.540
+<v Blake Rasmussen>What do</v>
+
+00:34:37.130 --> 00:34:38.120
+<v Blake Rasmussen>uh,</v>
+
+00:34:39.680 --> 00:34:53.940
+<v Blake Rasmussen>let's see a lot of people are very excited about it coming to arena, which is great. I'm sorry, Chad, I'm catching up. In the mean time, I do have a question for you about Korea, which gears a little bit. So we talked about it having a box Topper. Yep. Will it still have collector boosters?</v>
+
+00:34:54.340 --> 00:34:56.340
+<v Mark Heggen>Yes, Cory will have collector boosters.</v>
+
+00:34:56.670 --> 00:34:57.040
+<v Blake Rasmussen>Great.</v>
+
+00:34:57.880 --> 00:35:04.290
+<v Mark Heggen>They are beautiful. We've gotten some print tests in UMM, they're fantastic. Yes, it'll have collective boosters.</v>
+
+00:35:04.340 --> 00:35:09.310
+<v Blake Rasmussen>Cool, we're not gonna show you cards. It's not happening yet. Jumpstart will have its own previous season,</v>
+
+00:35:10.740 --> 00:35:12.500
+<v Blake Rasmussen>the Let's see,</v>
+
+00:35:14.050 --> 00:35:15.420
+<v Blake Rasmussen>I'm telling you right now you can answer.</v>
+
+00:35:15.430 --> 00:35:16.720
+<v Mark Heggen>This OK? OK.</v>
+
+00:35:16.730 --> 00:35:19.000
+<v Blake Rasmussen>We'll jump start, have a limited print run.</v>
+
+00:35:19.470 --> 00:35:43.130
+<v Mark Heggen>Jumpstart. No, we have Jumpstart does not print to demand. I think we are, frankly, this is new for us. We honestly don't know how this is gonna go. We know we love it. We know there's something here. We know that it's a format and a release that we play a lot of in the office. So we're prepared to see if that's true of you all out there. So yeah, if this goes well, we'll reprint it and</v>
+
+00:35:43.360 --> 00:35:44.180
+<v Mark Heggen>that would be great.</v>
+
+00:35:44.250 --> 00:35:44.900
+<v Blake Rasmussen>Yeah,</v>
+
+00:35:46.130 --> 00:35:48.260
+<v Blake Rasmussen>to do.</v>
+
+00:35:48.360 --> 00:36:02.960
+<v Blake Rasmussen>Let's see. No, a lot of questions about fetchlands. I have no news for you about fetchlands today. No news about fetchlands. How many? We talked about this earlier, but we've gotten a couple of questions. How many Lans per pack in Jumpstart?</v>
+
+00:36:03.010 --> 00:36:14.410
+<v Mark Heggen>So it depends on the theme. So if you can imagine some of the themes just play out in more aggressive or more controlling way. They need different numbers. So it's usually 7 or 8.</v>
+
+00:36:15.800 --> 00:36:24.940
+<v Mark Heggen>And yeah, they're each a little bit different, but it's it's it works such that when you shuffle two of them together, we can basically ensure that you'll have an appropriate number of lands for your 40 card.</v>
+
+00:36:24.950 --> 00:36:31.760
+<v Blake Rasmussen>Deck. OK, yeah. Are any of the Jumpstart packs going to come with tokens?</v>
+
+00:36:32.230 --> 00:36:45.240
+<v Mark Heggen>No, unfortunately we're not. We do not have tokens in these. We actually see a lot of people using the theme card as like a token placeholder, right? You can imagine if your goblin theme card worked pretty well as a goblin</v>
+
+00:36:45.810 --> 00:36:49.230
+<v Mark Heggen>kind of stand in token, but no, they're not tokens in these packs.</v>
+
+00:36:49.300 --> 00:36:55.890
+<v Blake Rasmussen>OK. And just to reiterate, the format of cards in Jumpstart is what are they legal in?</v>
+
+00:36:55.940 --> 00:37:15.550
+<v Mark Heggen>Right. So the cards with the Jumpstart expansion symbol, which is most of the cards in the set, most of those you'll open, they have the little Jumpstart expansion table. Those essentially what we call commander legality. So eternal formats, Commander Lacy Vintage, not Standard, not Modern, not Pioneer. And then additionally, some of the cards in Jumpstart are just</v>
+
+00:37:15.830 --> 00:37:23.080
+<v Mark Heggen>in one cards. They literally have an M21 expansion symbol and they're legal everywhere that M 21 is. So including Standard OK.</v>
+
+00:37:24.560 --> 00:37:39.760
+<v Blake Rasmussen>I am not ignoring the questions about Acoria collector boosters. We're just not going to talk about the contents of that. We're going to talk about Korea so much, so much in March and April, probably May.</v>
+
+00:37:41.590 --> 00:37:42.800
+<v Mark Heggen>You will hear, you will get it.</v>
+
+00:37:42.810 --> 00:37:54.340
+<v Blake Rasmussen>Yeah, yeah. Today we just had those 2 little bits of information because of Toy Fair and a couple other trade shows we had coming up and we wanted to make sure you heard it first. So we are going to. Let's see,</v>
+
+00:37:55.790 --> 00:37:56.110
+<v Blake Rasmussen>the</v>
+
+00:38:00.020 --> 00:38:04.310
+<v Blake Rasmussen>jumpstart as of now is not coming to Magic Online correct?</v>
+
+00:38:04.600 --> 00:38:05.160
+<v Mark Heggen>Correct.</v>
+
+00:38:05.200 --> 00:38:05.510
+<v Blake Rasmussen>OK.</v>
+
+00:38:07.500 --> 00:38:15.910
+<v Mark Heggen>Is coming to Arena, is coming to arena sometime this year, sometime this year, maybe a little bit different, but umm, but yeah, the jumpstart experience will be on Arena.</v>
+
+00:38:15.980 --> 00:38:26.150
+<v Blake Rasmussen>Yep, the preview season for Aquaria will start, I'll say, in March, we'll talk more about it. We will announce that announcement as we get closer.</v>
+
+00:38:26.220 --> 00:38:26.970
+<v Mark Heggen>They love.</v>
+
+00:38:26.980 --> 00:38:37.690
+<v Blake Rasmussen>That they love when we announce announcements. It's just like, hey, could you announce some more announcements? And we're like, yes, we got you. We will announce when we will announce that. In fact, right now I'm actually what I just did.</v>
+
+00:38:37.770 --> 00:38:40.320
+<v Blake Rasmussen>I just announced that we're going to announce the announcement.</v>
+
+00:38:40.910 --> 00:38:42.500
+<v Mark Heggen>They got it, I did it, they got us.</v>
+
+00:38:42.510 --> 00:39:08.230
+<v Blake Rasmussen>I did it, everyone. Alright, on that note, we're going to call it for today. Thank you for tuning in. Again, all of the information on Jumpstart is going to be in an article on Daily MTG that as soon as we get off the air, I'm going to go push publish on and it'll be up for your viewing pressure. Head to pleasure. Head to either one. Either one. Yeah, I gotta be done. Head to daily</v>
+
+00:39:08.300 --> 00:39:14.350
+<v Blake Rasmussen>mtg.com and just a reminder that this weekend is DreamHack Anaheim.</v>
+
+00:39:15.050 --> 00:39:41.190
+<v Blake Rasmussen>You can head to dreamhack.com Anaheim. I'm doing that off the top of my head. I think that sounds right for all the information on either how to play or how to watch all weekend big event. I would definitely TuneIn this weekend if you haven't gotten enough magic since the world championship. So thanks again to Mark. Thanks to all of you for tuning in and we will see you next week. Thanks everyone.</v>

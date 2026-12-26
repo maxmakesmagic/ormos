@@ -1062,3 +1062,5 @@ To view the variant and promo versions of cards, check out our [Variant Card Ima
 
 [WHITE](#) | [BLUE](#) | [BLACK](#) | [RED](#) | [GREEN](#)  
  [MULTICOLORED](#) | [ARTIFACT](#) | [LAND](#) | [ALL CARDS](#)
+
+*[Weekly MTG, May 20, 2021: Modern Horizons 2 Previews (audio and transcript)](/podcasts/64fe62676fa1d6780880ee7971d4b69c68312dff55ce110cb20b72d9621c4d96).*

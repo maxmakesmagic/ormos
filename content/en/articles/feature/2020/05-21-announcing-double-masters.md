@@ -119,7 +119,7 @@ So, what is *Double Masters*? Let's get into it!
 
 * * *
 
-We've doubled everything about *Double Masters*. Double the rare slots, double the box toppers, double the first-picks in Draft. We'll talk more about the draft experience on Weekly MTG this afternoon at 2:30 p.m. on [twitch.tv/magic](https://twitch.tv/magic).
+We've doubled everything about *Double Masters*. Double the rare slots, double the box toppers, double the first-picks in Draft. We'll talk more about the draft experience on [Weekly MTG](/podcasts/1c83c65ba991560f53c8edaea7f2bfbb85de853e07a3a30dab9183d56f2296fb) this afternoon at 2:30 p.m. on [twitch.tv/magic](https://twitch.tv/magic).
 
 And keeping in the spirit of doubling your experience, we'll be replacing Collector Boosters with something we're calling VIP Edition (for this product only). We'll have more details on what that is as we get a little closer to release, but it will be filled to the brim with awesome stuff.
 

@@ -1,0 +1,1114 @@
+WEBVTT
+
+00:00:02.900 --> 00:00:28.760
+<v Blake Rasmussen>Hello and welcome to Weekly MTG. We've got a very special show this week. We've got 2 guests from outside Wizards of the Coast, Sam Black and Brad Nelson. Two people you probably recognize are here to talk everything about Modern Horizons too. And they've got a unique perspective because they actually worked on the set ahead of its release for like, what was it, a month? You guys were in the building?</v>
+
+00:00:29.900 --> 00:00:32.890
+<v Brad Nelson>Yeah, I would say 3 1/2 weeks.</v>
+
+00:00:33.260 --> 00:00:33.810
+<v Blake Rasmussen>3 1/2.</v>
+
+00:00:33.820 --> 00:00:34.450
+<v Brad Nelson>Weeks, Yeah,</v>
+
+00:00:35.280 --> 00:00:43.270
+<v Brad Nelson>well, it was, it was 4 weeks, but but we spent some time actually starting to, to to work from home. It was. It was raped before COVID.</v>
+
+00:00:43.600 --> 00:00:44.170
+<v Blake Rasmussen>Right.</v>
+
+00:00:44.810 --> 00:01:14.960
+<v Blake Rasmussen>Yeah. So they're gonna bring a unique perspective. We're gonna ask them a bunch of questions, we're gonna talk about a bunch of cards. We'll do a cracker pack where we open up some collector boosters and they can just share some stories and insights from their time testing the set. And we're going to take your questions as well. So if you have questions for Sam or Brad about Modern Horizons too, let's be a little specific, put them in chat and we'll get to them either at the end of the show or when it makes sense</v>
+
+00:01:15.030 --> 00:01:20.320
+<v Blake Rasmussen>before then. But before we get to all of that, we're gonna do a little bit of news.</v>
+
+00:01:21.170 --> 00:01:51.740
+<v Blake Rasmussen>So first up this weekend is the Strix Haven Championship. You'll see the broadcast team here. It's happening June 4th to 6th on twitch.tv/magic all weekend. Big event. Make sure you are tuning in to see standard and historic action. Next up for something more Modern Horizons related. Loading Ready Run held their pre pre release yesterday.</v>
+
+00:01:51.830 --> 00:02:21.940
+<v Blake Rasmussen>I was on a Wednesday which is a little different so you might have missed it. If you missed it, you can still check out the VOD on twitch.tv/loadingreadyrun/videos. A lot of cool stuff. They they played modern horizons, they built decks, they cracked packs was good time. Check it out if you're in the Modern Horizons and really it's it's the first place to see people play Modern Horizons Limited. Modern Horizons is a reminder is available on Magic Online</v>
+
+00:02:22.030 --> 00:02:22.330
+<v Blake Rasmussen>today.</v>
+
+00:02:23.480 --> 00:02:37.280
+<v Blake Rasmussen>So let's let's move back to Sam and Brad. So Brad, like overall, tell us what was your experience testing? How how did you get brought in? What did they ask you to do? That sort of deal?</v>
+
+00:02:38.140 --> 00:02:45.060
+<v Brad Nelson>Well, I didn't know what project we were working on until we got there on the first day. And so I assumed I was gonna be working on standard.</v>
+
+00:02:46.710 --> 00:02:59.130
+<v Brad Nelson>So, So when we get there and they say it's modern Horizons too. At first I didn't look at modern for the last like year. So I had to just crunch and learn a bunch a bunch of what was going on in modern, but the best experience was</v>
+
+00:02:59.930 --> 00:03:03.060
+<v Brad Nelson>initially just getting to read a file. I've never read a</v>
+
+00:03:03.840 --> 00:03:10.610
+<v Brad Nelson>they sent file before and that's. That is a huge data dump, right? Like, there's so many cards and so many</v>
+
+00:03:12.000 --> 00:03:20.360
+<v Brad Nelson>conversations happening and, and I'm a slow reader, so it took me way longer than Sam to get through that entire file. He was already like building decks by the time I got through half of it.</v>
+
+00:03:22.500 --> 00:03:25.010
+<v Sam Black>Well, I had a head start. OK,</v>
+
+00:03:26.650 --> 00:03:30.700
+<v Sam Black>my my history here is a little bit different than Brads. I had actually</v>
+
+00:03:32.040 --> 00:03:38.570
+<v Sam Black>how to contract the previous like September to work remotely on the set.</v>
+
+00:03:40.150 --> 00:04:10.110
+<v Sam Black>And so they sent me the file at home and I read it and gave some feedback. And then that was supposed to be like a four week long remote contract. But after like the second week, I just stopped hearing from anyone. And then I was like, so what's going on? And they were like, ohh, sorry, we've been really busy and we had to like rearrange everything and we're not actually working on Modern Horizons 2 anymore. We're going to do that later. Your contract will be over by then. So we don't have any more work for you. We'll talk</v>
+
+00:04:10.180 --> 00:04:13.730
+<v Sam Black>you again when we get back to actually working on this set.</v>
+
+00:04:15.140 --> 00:04:45.090
+<v Sam Black>And so I, I knew what was up. I had seen an older version of the file when I got there and I had to just like come in and see what had changed and, you know, refresh my memory on everything and stuff. And also, Zach Elsick had prepared a list of cards that were like a supplementary file to the set. There were the cards that he thought were going to be relevant in modern that were in upcoming sets that hadn't been released yet. So that rather than having</v>
+
+00:04:45.190 --> 00:04:55.090
+<v Sam Black>they wanted to minimize the amount of like extraneous information that we had. So rather than having us look at like everything that was known about every standard set, he was like, this is the stuff that I think might matter in modern.</v>
+
+00:04:56.080 --> 00:05:22.900
+<v Brad Nelson>Mm-hmm, Yeah. And it also helped with, you know, tiptoeing around the the fact that like, I, I personally didn't want to get a bunch of extra information about new sets, being a competitor in these championships. And so getting these full lists would be a thing. But yeah, that, that does remind me of Companion Day. I sure did love the day that Sam jumped, leaped out of his seat and it was like, did you check out these things? And I was still looking at MH2, but companion there was a lot of fun.</v>
+
+00:05:24.580 --> 00:05:34.190
+<v Blake Rasmussen>Why don't you tell that? Yeah, Why don't you tell that story? And Sam or Brad, you can take it because I know Brad. Brad wrote about it in his article and and we've talked about it a little bit. So tell us about Companion DAY.</v>
+
+00:05:34.900 --> 00:05:35.590
+<v Brad Nelson>Well.</v>
+
+00:05:35.660 --> 00:05:47.170
+<v Sam Black>I was like reading this supplementary file and I got to like a companion and read the words and it just didn't make sense without like the rules context. I just like,</v>
+
+00:05:47.820 --> 00:05:57.900
+<v Sam Black>what is this? I just turned his actors that was dusk to my desk was next to mine and I'm just like, what am I looking at here? What does this card mean? And he explained it and I was like,</v>
+
+00:05:59.610 --> 00:06:06.280
+<v Sam Black>so you get, you just get an 8 card hand, that's all you have. All I have to do is build my deck in a certain way and I get an extra card in my hand.</v>
+
+00:06:07.360 --> 00:06:08.820
+<v Sam Black>Brad, did you know about this?</v>
+
+00:06:09.180 --> 00:06:32.210
+<v Brad Nelson>Like, yeah, I mean, I I mean, I I, my mind was still being blown. Like, like Sam was starting to. Sam was probably on his fifth Yuri on deck, and they were just stacking up on his desk by the time I was just going around being like, have you checked out this Ragavan card? It's adorable. You know, this this is how our attitudes were in the first day. You know, I was like, ignoble Hierarch. I love it.</v>
+
+00:06:33.760 --> 00:06:43.870
+<v Brad Nelson>Well, yeah, we caught up. I mean, it was it was. It was fun to work on them, but also work on all of the other stuff because who knows? Like Sam, you definitely thought that they were broken, and you were correct.</v>
+
+00:06:45.020 --> 00:07:08.470
+<v Sam Black>I had to, I mean, so Zach didn't even like Zach pulled enough of them that I could find out that they existed. But he had like some opinions about like which ones would be relevant and which ones wouldn't be. And I was like, if I get rewarded for building my deck in certain ways, I want to know all the ways that I might want to build my deck. So I just like went into the stuff to search that wasn't presented to us. And I'm just like, you know, if there are more of these, I need to know about them. And that's why I found the Orient.</v>
+
+00:07:09.360 --> 00:07:30.510
+<v Brad Nelson>Ohh and then and then if I've had it eventually in in the first like day or two or it wasn't the first day or two, I guess week maybe time just doesn't exist anymore for me about this. But I I5 headed it and and just decided, you know what? If Sam's right, then these won't even matter by the time. So then I just started ignoring them completely and I don't have to worry about building all these like weird decks</v>
+
+00:07:31.770 --> 00:07:34.560
+<v Brad Nelson>and and it all worked out. I got to test these cards.</v>
+
+00:07:36.360 --> 00:07:55.070
+<v Blake Rasmussen>So you're, so when you guys were testing, you weren't there till the final, final set. You, you, your contracts ended a little bit before that. So was there anything when the set was finally revealed now during previews, that surprised you or that really peaked your interest?</v>
+
+00:07:55.640 --> 00:07:56.310
+<v Blake Rasmussen>We'll start with Sam.</v>
+
+00:07:57.270 --> 00:08:01.960
+<v Sam Black>Yes, uh, so Grief I think was a design that we just never saw.</v>
+
+00:08:03.420 --> 00:08:04.020
+<v Sam Black>We had,</v>
+
+00:08:04.920 --> 00:08:23.800
+<v Sam Black>you know, Workshop did a lot and like for a while it was 3 mana, so it was abusable With Unearth, it did different things. It wasn't Thoughtseize, but I felt like, you know, the most important change, I think was making sure that it cost at least four mana so you couldn't unearth it because that's just like too easy to reuse the ability.</v>
+
+00:08:25.890 --> 00:08:52.400
+<v Sam Black>And uh yeah, thoughtseize was or I mean coercion, I guess, because you don't lose life was I I don't even remember like what we had come to as like the most likely solution to well, this is not really fun to have in the format If it's on Morty go like, I have no idea what like our work in progress was when I last saw it, but I don't remember this design. But I mean I also might just forgotten.</v>
+
+00:08:53.580 --> 00:09:23.320
+<v Brad Nelson>I, I, I think we did play with this card, this exact version of it, but it was, it was later on. And I mean, it was, it was chaos, right? Like there was, there were so many cards to work on it. I'm pretty sure we got to something similar to that and was like, well, this is way safer. It's actually kind of fun and interactive. It's punishing, right? Like the the other versions, especially at three mana, didn't feel like there was much of A cost in any matchup. And and so like if you look at a card like I think I believe it's called Fury the Red 1:00 AM I right?</v>
+
+00:09:24.090 --> 00:09:39.220
+<v Brad Nelson>Alright, yes, I am. Yeah. Fury Fury is not gonna have an impact in some matches, right? So it's not really, you know, there's matchups that it's not going to, but in the ones that it will, it's going to have a devastating impact. And so it's super powerful. And that's just what</v>
+
+00:09:41.290 --> 00:09:45.920
+<v Brad Nelson>that that's just what grief felt like in every matchup. So it got to a safe space and then I think we moved on.</v>
+
+00:09:46.940 --> 00:10:06.350
+<v Sam Black>Sure. And then the other card that I knew I was anticipating was Territorial Kavu, because when I left, I kind of left with a desperate plea to make it a little bit weaker. I don't remember exactly what abilities it had when we left, but they were stronger. The attack triggers were stronger.</v>
+
+00:10:06.820 --> 00:10:08.120
+<v Brad Nelson>I think they're.</v>
+
+00:10:08.160 --> 00:10:14.770
+<v Sam Black>I think it like naturalized something and maybe just like straight up your card. Brad probably knows. Brad, I think, played with it more than I did.</v>
+
+00:10:15.080 --> 00:10:17.000
+<v Blake Rasmussen>Yeah, Brad, this was your preview card, right?</v>
+
+00:10:17.910 --> 00:10:44.520
+<v Brad Nelson>Yeah, well, so, so I, I, I, I, I messaged everyone and I'm like, give me space, Lewin, please. And they're like, well, we can't. And I'm like, OK, that's fine. And then they gave me territorial Kavu, which is pretty cool because I played a lot with it. But that was before I knew that they actually did take our suggestion. There was the third ability on this. And I think Sam and I both, you know, left our final notes on the last day. They're like anything that you feel strongly about. And one of them was removing that ability for me.</v>
+
+00:10:45.240 --> 00:10:45.860
+<v Brad Nelson>Umm</v>
+
+00:10:46.700 --> 00:11:02.630
+<v Brad Nelson>and and so this card at this spot, I felt was was, I mean, it's still very powerful, but if you look at a lot of the creatures that these decks already play and they're also very powerful. And the other ability would have, I think, pushed it over the edge. So right now I I like where this ended up.</v>
+
+00:11:03.860 --> 00:11:07.950
+<v Sam Black>I think I wanted it to have must attack, but whatever.</v>
+
+00:11:08.020 --> 00:11:11.270
+<v Brad Nelson>Yes, yeah, but but we ran out of space, right?</v>
+
+00:11:16.130 --> 00:11:17.460
+<v Blake Rasmussen>Alright, Brad, what surprised you?</v>
+
+00:11:21.750 --> 00:11:52.450
+<v Brad Nelson>I I, I don't know if anything like super surprised me. I think the biggest thing that surprised me is like cards that are in the set that I totally forgot existed. Like I forgot about upheaval. I forgot about Titania even. I even had to like reread some of the cards that I put a lot of work into because I don't remember them like like Khasta or or thruster Prosta Prosta. Like I, I couldn't remember all of these abilities. Like I was like planes trample over planes Walker. That's like, Oh yeah, I remember playing this. I remember getting beat up</v>
+
+00:11:52.520 --> 00:11:53.380
+<v Brad Nelson>by this card</v>
+
+00:11:54.930 --> 00:12:00.540
+<v Brad Nelson>and that's kind of what happens, right? It's like a year later, especially this last year, a lot happens.</v>
+
+00:12:00.790 --> 00:12:02.850
+<v Sam Black>It's kind of weird that both of us forgot up people.</v>
+
+00:12:04.200 --> 00:12:09.210
+<v Brad Nelson>Yeah, well, that that should say something, right? You Brewers, you gotta break it.</v>
+
+00:12:11.160 --> 00:12:25.840
+<v Brad Nelson>I think. I think my favorite thing was Saloon looked a lot like how I worked on it. That was one of the cards that I probably put too much work into. I I played a lot of fish, played a lot of Merfolk while I was there, and that card looked very similar to how we left it and I was really happy about it.</v>
+
+00:12:26.990 --> 00:12:46.340
+<v Blake Rasmussen>OK, well, that actually is a nice bridge into our next question. And there's Saloon up on the screen the the legendary creature Merfolk God. So one of the questions I had was which archetypes do you think got the biggest boost from this set? So, Brad, you can expand a little bit on fish and then we can open it up to other archetypes.</v>
+
+00:12:47.510 --> 00:13:16.640
+<v Brad Nelson>Yeah, I, I definitely think that that Marfell got a, a big boon with saloon and especially hide shaper. I think tide shaper is one of the bigger upgrades because, you know, spreading seas has always been something that merfolk always had to play. But now you get this tide shaper that kind of represents that same slot. But you can also double down now against X like colorless or, or certain, you know, archetypes. So I I'm a big fan that merfolk will at least get</v>
+
+00:13:17.620 --> 00:13:30.780
+<v Brad Nelson>2 upgrades. I I hope Spay loon is awesome. It was a lot of fun to play with. I I particularly liked that the God ability was unique as opposed to like maybe like Theros block ads where it's devotion based or it turns off and it's always indestructible.</v>
+
+00:13:32.070 --> 00:13:52.410
+<v Brad Nelson>But I found a I found a lot of fun with these decks also like tide shaper having air in Forsyth added this kicker mechanic to this card and I just loved it because in blue matchups you can, you can just play it on one and be way more aggressive with it. But then you you have this kicker effect in other matches where you actually want to have that spreading these effect.</v>
+
+00:13:53.240 --> 00:13:53.680
+<v Speaker 4>Mm-hmm.</v>
+
+00:13:55.100 --> 00:14:00.310
+<v Blake Rasmussen>Alright Sam, what other archetypes do you think got stronger thanks to MH2?</v>
+
+00:14:00.380 --> 00:14:25.970
+<v Sam Black>Well, I mean, I think reanimator was basically created wholesale like, yeah, you know, before it's like on burial rates might be a package in a deck or whatever. And now it's like, well, we have like persist and unmarked grave and our kind of cruelty and the white black thing that contact to return something that I don't remember the name of that has on earth,</v>
+
+00:14:26.310 --> 00:14:26.880
+<v Sam Black>Um.</v>
+
+00:14:27.720 --> 00:14:30.140
+<v Blake Rasmussen>Yeah, it's a priestess.</v>
+
+00:14:30.150 --> 00:14:33.240
+<v Sam Black>The thing that's kind of like a Doom necromancer, but way, way better in every way.</v>
+
+00:14:33.640 --> 00:14:34.800
+<v Brad Nelson>Christian film rights.</v>
+
+00:14:35.330 --> 00:14:35.880
+<v Blake Rasmussen>Yeah, there you.</v>
+
+00:14:35.890 --> 00:14:36.620
+<v Sam Black>Are</v>
+
+00:14:37.560 --> 00:14:48.130
+<v Sam Black>that's just like, I don't know it it was. I was very scared of how much we gave to like a whole new archetype that's known to be like</v>
+
+00:14:49.040 --> 00:15:01.470
+<v Sam Black>legit competitive deck in legacy. And I think we put it into modern at like comparable to legacy type power level, including like two different essentially like 2 mannery animation spells.</v>
+
+00:15:03.040 --> 00:15:22.830
+<v Sam Black>I argued for persistent cost 3. But I I do think that reanimator is relatively easy to hate out. But I definitely think that this is a scary duck if you don't respect graveyards. And you know, there had been less reason to care about graveyards because of faithless looting span, but this is really going to force players to pay attention to graveyards again.</v>
+
+00:15:23.860 --> 00:15:24.210
+<v Speaker 4>OK.</v>
+
+00:15:24.920 --> 00:15:28.840
+<v Sam Black>And then also, I think Hardened scales got a lot of tools,</v>
+
+00:15:29.620 --> 00:15:30.340
+<v Sam Black>um,</v>
+
+00:15:31.550 --> 00:15:37.730
+<v Sam Black>and Enchantress was another deck that like basically didn't exist that now maybe has enough support.</v>
+
+00:15:40.720 --> 00:15:41.970
+<v Brad Nelson>It was a ton of fun.</v>
+
+00:15:42.720 --> 00:15:46.000
+<v Brad Nelson>I think Domain Zoo definitely got a facelift.</v>
+
+00:15:46.660 --> 00:15:55.230
+<v Brad Nelson>It it it was always this, I mean, the well, the truth is right now, like death Shadow has been working with, you know, these five color aggro decks 2</v>
+
+00:15:57.050 --> 00:16:27.000
+<v Brad Nelson>make these are types. And so I do think that for a while there were these domain archetypes that didn't lean on that that life lost death shadow variant. And now maybe that can branch away from that. But still, even there, like all of these hyper aggressive decks always have like these two drops that are either Tarmogoyf or brush fire elemental and they they have their downsides where territorial Kavu really doesn't. So I think that right there, right then and there and then I don't know, Sign of Draco might might</v>
+
+00:16:27.090 --> 00:16:34.280
+<v Brad Nelson>see some action in these decks, but they're they're so lean already. Who knows? But I definitely think territory cover will be killing people a lot.</v>
+
+00:16:35.830 --> 00:16:36.340
+<v Blake Rasmussen>Alright.</v>
+
+00:16:37.530 --> 00:16:49.810
+<v Blake Rasmussen>Next up, what cards did you each feel most responsible for, whether you design them wholesale or made a really important tweak or or advocated for them? Let's start with you, Brad.</v>
+
+00:16:52.670 --> 00:16:53.770
+<v Brad Nelson>Ohh</v>
+
+00:16:55.300 --> 00:17:02.210
+<v Brad Nelson>sure. I don't. I don't really wanna say I don't want, I don't want responsibility at this point. Like, I don't want people to to accuse me of anything.</v>
+
+00:17:02.220 --> 00:17:03.320
+<v Sam Black>You wanna wait to see?</v>
+
+00:17:03.330 --> 00:17:03.760
+<v Sam Black>It.</v>
+
+00:17:04.250 --> 00:17:05.490
+<v Brad Nelson>What? What was that, Sam?</v>
+
+00:17:05.770 --> 00:17:07.090
+<v Sam Black>How could it not be spelling?</v>
+
+00:17:08.240 --> 00:17:26.110
+<v Brad Nelson>Well, say Luna definitely I I had a a an impact on on working on that. But also Scion of Draco might be there too. Sure. I think I think scion of Draco was a card that was very difficult to get right because knob that you do could show how powerful it actually is.</v>
+
+00:17:27.700 --> 00:17:42.440
+<v Brad Nelson>And so that was a difficult 1 to get correct. And but yeah, saloon, it's definitely saloon. I played a lot with fish and I like the story. Aaron has has said that he forced me to do it, but I I just did it. I just spent a lot of company time just playing with fishies and</v>
+
+00:17:43.630 --> 00:17:44.680
+<v Brad Nelson>that's what I did.</v>
+
+00:17:45.110 --> 00:17:48.400
+<v Blake Rasmussen>Time well spent. It was examined by your card.</v>
+
+00:17:49.380 --> 00:17:50.450
+<v Blake Rasmussen>It is. It is.</v>
+
+00:17:50.880 --> 00:17:52.120
+<v Sam Black>Uh, I mean</v>
+
+00:17:52.990 --> 00:18:01.620
+<v Sam Black>moderation and the Underworld cookbook I guess most directly. Mostly what I did is just make cards a lot weaker.</v>
+
+00:18:03.140 --> 00:18:19.560
+<v Sam Black>There are a bunch of cards that cost more mana now, or are smaller, or aren't in asset or whatever. Umm, you know, every day I would just have like a hit list of cards that I was trying to demonstrate were too strong and make them weaker.</v>
+
+00:18:20.600 --> 00:18:20.980
+<v Blake Rasmussen>Hmm.</v>
+
+00:18:21.890 --> 00:18:25.220
+<v Blake Rasmussen>Alright, yeah, moderation for those who yeah. Ohh, go ahead.</v>
+
+00:18:25.770 --> 00:18:27.770
+<v Brad Nelson>No, no, no, keep. Keep it on moderation.</v>
+
+00:18:29.070 --> 00:18:47.920
+<v Blake Rasmussen>I was going to have John put up moderation. It's a it's an interesting one. It's a three man enchantment. You can't cast more than one spell each turn and whenever you cast a spell draw card. Now Sam, you actually in your article today on Star City Games that said you what you submitted was similar to this but had a a key difference.</v>
+
+00:18:48.230 --> 00:18:58.760
+<v Sam Black>Yeah, it was actually more different than I remembered. So the version that I submitted was one in a blue, not 1A white and a blue. So it only costs two mana</v>
+
+00:18:58.830 --> 00:19:20.850
+<v Sam Black>and it was mono blue, but it only it drew a card at the beginning your turn now whenever you cast a spell, but it still had the only one spell for turn restriction, which is interesting because so when we got there and saw it in the file, it was blue white, no colorless. So still 2 mana, but gold and draw card when you cast a spell, not draw card once per turn. And</v>
+
+00:19:21.950 --> 00:19:52.000
+<v Sam Black>I think Brad and Brian, some combination of the two of them, I don't remember exactly. Like got a little spooked by this one and decided that it was too strong at 2 mana and so we just added a mana to it to make sure it didn't do anything crazy. I actually kind of wish we had just reverted to the original design or made it blue white but kept it at 2 mana and made it just only draw one card at turn. I'm worried about at three mana, the setup cost. On the other hand,</v>
+
+00:19:52.150 --> 00:19:56.500
+<v Sam Black>this version is also probably more interesting in multiplayer, so there are tradeoffs.</v>
+
+00:19:58.350 --> 00:20:18.640
+<v Brad Nelson>Yeah, Speaking of being spooked about this card, I just remember building Brian, building decks around it with, you know, all the incarnations and packed them negation and and and and things were just taking a a a really bad turn in the mid game. The deck was just dominating a lot of decks. That might be on me for just building bad decks against him, you know?</v>
+
+00:20:19.640 --> 00:20:22.690
+<v Brad Nelson>I'll take some of that blame, but the card was a lot of fun to play with.</v>
+
+00:20:25.940 --> 00:20:33.380
+<v Blake Rasmussen>Uh, Next up, what does it change that was made that you are most proud of, that you're really glad you pushed through?</v>
+
+00:20:34.570 --> 00:20:35.560
+<v Blake Rasmussen>We'll go to Brad first.</v>
+
+00:20:36.260 --> 00:20:39.110
+<v Brad Nelson>Ohh, no, no, Sam. Let's go to Sam. Let me think.</v>
+
+00:20:41.530 --> 00:20:43.180
+<v Blake Rasmussen>Caracas isn't in the set.</v>
+
+00:20:44.280 --> 00:20:45.440
+<v Blake Rasmussen>Yep. Yeah,</v>
+
+00:20:47.380 --> 00:20:48.100
+<v Blake Rasmussen>Skype, Brad.</v>
+
+00:20:48.740 --> 00:20:50.390
+<v Brad Nelson>Oh, Oh no.</v>
+
+00:20:50.880 --> 00:20:52.650
+<v Blake Rasmussen>That's all. That's all the time you have to think.</v>
+
+00:20:54.530 --> 00:20:58.170
+<v Brad Nelson>I think this one was a combination of Brian and I</v>
+
+00:20:59.450 --> 00:21:27.800
+<v Brad Nelson>working on this card but we worked on general Ferris rockwork lot for anyone that knows Brian run doing a a big fan of Esper hero hero of precinct 1 and so started playing with general and the multi colored Ness and initially this card had protection for mono color and not hexproof. And so we we kept playing it against mono colored aggressive decks and to just see how powerful it was and it being able to dominate combat. The turn comes to play and then untap and then create more 4 fours. What's problematic?</v>
+
+00:21:28.670 --> 00:21:33.680
+<v Brad Nelson>And so I think that that was a good change because this card is very powerful. It it it might not be</v>
+
+00:21:35.740 --> 00:21:45.700
+<v Brad Nelson>a staple on the format, but we found it to be exceptionally powerful and that and that change I think at least helped against some of the at least giving mono colored aggressive decks a fighting chance against the guard.</v>
+
+00:21:46.900 --> 00:22:01.440
+<v Sam Black>This also does a lot of work to keep cards like Abrupt Decay, uh, relevant in the format where we're getting a bunch of really strong monocolored removal spells. But if people like lean on those monocolored removal spells, this card super punishing.</v>
+
+00:22:03.300 --> 00:22:04.910
+<v Brad Nelson>Yeah, yeah, that's for sure.</v>
+
+00:22:06.280 --> 00:22:10.300
+<v Blake Rasmussen>All right, favorite card in the set. You get to go first this time, Brad.</v>
+
+00:22:11.140 --> 00:22:41.070
+<v Brad Nelson>Alright, my mine is by far just Ragavan. It's just not close. Like I I just it's not even for the abilities. I just the moment that I saw the card, I I mean, I played a lot of carriers that have red black aggressive decks and played against it. Reagan was just always either attacking my opponents or attacking me for a year and a half straight. And so when I saw it actually got its own card, it had the flavor of dash, which is is the haste and and the ability is is pretty awesome. I was just all about</v>
+
+00:22:41.140 --> 00:22:50.950
+<v Brad Nelson>this card. I I, I, I loved it, I played with it, I thought it was really good and I think it all, it'll be a fun card of modern, but it's just the flavor of it, it, it just cuts deep for me.</v>
+
+00:22:52.580 --> 00:22:52.950
+<v Blake Rasmussen>Hey.</v>
+
+00:22:53.440 --> 00:22:54.450
+<v Blake Rasmussen>Sam favorite card?</v>
+
+00:22:55.520 --> 00:23:02.050
+<v Sam Black>I mean, I think Brad gave the best answer. I think Ragavan is just absolutely like delightful card in every way.</v>
+
+00:23:03.280 --> 00:23:06.260
+<v Sam Black>I like biased favorite is the Underworld cookbook.</v>
+
+00:23:07.630 --> 00:23:09.450
+<v Sam Black>Hmm, I</v>
+
+00:23:11.080 --> 00:23:37.330
+<v Sam Black>I really, really like asthma and Martica Asmarani Marcassin cold Ekari story, and I think I also just really like one man artifact engines. Like I'm a big fan of Lantern control and I might be something of like a which is of an apologist, if not all of the cards around it were quite as strong as they are.</v>
+
+00:23:38.840 --> 00:24:03.700
+<v Sam Black>And so I like the idea of just having like another different, like one mana innocuous looking build around artifact that can just kind of turn on a whole deck. I think it'll be fun to see how people manage to use like combine the like weirdly different things that this deck does. Like how do you combine? I want to discard cards and I want to make food.</v>
+
+00:24:05.040 --> 00:24:11.600
+<v Sam Black>So I think it's a like fun puzzle. Like do you drive to play this with Kat and Alvin or do you go different way and stuff?</v>
+
+00:24:12.630 --> 00:24:13.000
+<v Blake Rasmussen>Hmm.</v>
+
+00:24:14.350 --> 00:24:23.260
+<v Blake Rasmussen>Yeah, we're actually getting a a couple questions in chat about say their name again, Sam as Asmo.</v>
+
+00:24:23.790 --> 00:24:24.510
+<v Sam Black>Notification.</v>
+
+00:24:26.330 --> 00:24:28.420
+<v Blake Rasmussen>Yeah, Sam's got it.</v>
+
+00:24:30.430 --> 00:24:38.270
+<v Blake Rasmussen>So talk a little bit about this car, the development of it, that weird first line of text. Sam, I I think you had a little story about this.</v>
+
+00:24:38.340 --> 00:24:59.490
+<v Sam Black>Yeah, so this card used to just have madness, which I thought was absolutely awesome because it's like, oh, it makes total sense because madness is a theme in red black in this set. But this card obviously can't have a casting cost. So it has like a work around that is just like a known mechanic that gives a cardinal alternate casting cost.</v>
+
+00:25:00.090 --> 00:25:30.280
+<v Sam Black>The problem is because it's a legend, we wanted it to be usable by commander or commander players as their companion, as their commander. And so it had to have this other weird text about like some kind of ability to like cast it from the command zone or discard it from the like something. I don't even remember exactly what the work around was, but there was some way that you could like get this from your command zone into somewhere relevant. I think it might have been like,</v>
+
+00:25:30.360 --> 00:25:33.630
+<v Sam Black>yeah. And it had weird stuff about like leaving the graveyard, I think.</v>
+
+00:25:35.330 --> 00:25:40.700
+<v Sam Black>And it this card went through a lot of different designs. It was always a 33</v>
+
+00:25:41.970 --> 00:25:49.200
+<v Sam Black>and it was always a red black hybrid to cast if you could cast it. But I really didn't like</v>
+
+00:25:50.160 --> 00:25:56.210
+<v Sam Black>referencing the command zone on not a commander product. So I'm really glad we were able to move away from that.</v>
+
+00:25:57.400 --> 00:26:05.570
+<v Sam Black>But I'm really sad that we had to lose madness aesthetically to do that. Again. There are trade-offs and</v>
+
+00:26:07.020 --> 00:26:34.070
+<v Sam Black>I yeah, this card could be more elegant, but it would keep it away from a lot of players who I think might have a lot of fun with it, so might be for the best. And yeah, it it the first version of it wasn't as directly tied to the Underworld Cookbook. It is just like the Underworld Cookbook was a way to discard cards and this hat madness. So like you wanted to play them together but they weren't like, it's not like this card specifically called out the other one.</v>
+
+00:26:36.630 --> 00:26:37.040
+<v Blake Rasmussen>Alright.</v>
+
+00:26:38.840 --> 00:26:47.210
+<v Blake Rasmussen>You guys shared a couple of stories with me when we were prepping this and so I, I think people want to hear about Squirrel Day, Brad.</v>
+
+00:26:47.800 --> 00:27:07.820
+<v Brad Nelson>Squirrel day. I don't even remember what the cards were, how they looked, but after after a lot of the initial excitement, like we, we poured over some of the the mythics and some of the the build arounds, we finally were like, alright, let's, let's check out these squirrels now that they're like being added to the file. And I don't know who did it. It might have been</v>
+
+00:27:07.890 --> 00:27:33.040
+<v Brad Nelson>back. It was probably Zach Elsec, but built a squirrel deck and we sat down and then we're like, oh, it's just beating every Modern deck. Like just the squirrel deck is way too overpowered. We call Aaron over. Aaron starts watching. He's enjoying himself for about an hour. He's like, alright, yeah, we'll change some things, you know? Well, like the squirrels were just like killing like tier one modern decks on turn 4 with ease. So we're like, yeah, we should push the tokens back a little bit.</v>
+
+00:27:34.280 --> 00:27:44.080
+<v Brad Nelson>Ohh. It's a fun day though. Just just get like, I loved just getting paid to do this nonsense, you know? And it was work. We were working, but it was just so much fun.</v>
+
+00:27:45.150 --> 00:27:45.700
+<v Blake Rasmussen>Good.</v>
+
+00:27:47.150 --> 00:28:07.620
+<v Blake Rasmussen>Another story that you guys shared with me beforehand. So we we generally don't talk about designs that didn't make it into the set because they could show up in a future set. But we we got permission for Sam to share the story of one such card because it was so ridiculous. It's it's likely never going to make it.</v>
+
+00:28:08.240 --> 00:28:27.690
+<v Sam Black>Yeah. So I mentioned that I did like an earlier remote contract with a previous version of this set. And so this was even less refined and even more powerful than what we were working on in the building. And so some of the cards were just like, I, I just couldn't believe that it was a serious consideration.</v>
+
+00:28:29.200 --> 00:28:43.170
+<v Sam Black>So one of the two most egregious cards, and I'll just leave it as a teaser like that, but one of the two most egregious cards was an island fish of some sort. I I think it felt, I think it was like somehow a reference to island fish, just Colonius,</v>
+
+00:28:44.570 --> 00:28:47.740
+<v Sam Black>but it was an island like Dryad Arbor.</v>
+
+00:28:49.200 --> 00:29:05.290
+<v Sam Black>So it, it was, you know, the same kind of structure where it is a creature with the basic land types. You can like fetch for it with a fetch land and stuff, but because it's a creature that has something sickness, but instead of being a 1/1, it had defender. So it got to be a little bit bigger. So it was a 3/4</v>
+
+00:29:07.370 --> 00:29:09.620
+<v Sam Black>and so I was just like,</v>
+
+00:29:10.330 --> 00:29:15.940
+<v Sam Black>so like if your opponent plays like a goblin guide or a swift spear or something and attacks into your Flooded Strand,</v>
+
+00:29:16.660 --> 00:29:22.380
+<v Sam Black>you just block with A3 four and they put their creature in the graveyard. And we think that like.</v>
+
+00:29:23.910 --> 00:29:26.970
+<v Brad Nelson>You have to make it a 3/4 so it can't get lightning bolted.</v>
+
+00:29:27.110 --> 00:29:28.420
+<v Sam Black>Yeah, no, I mean you wanna.</v>
+
+00:29:28.430 --> 00:29:29.180
+<v Brad Nelson>Be sure you can use.</v>
+
+00:29:29.190 --> 00:29:31.200
+<v Sam Black>Their creature even after turn 1.</v>
+
+00:29:31.750 --> 00:29:32.860
+<v Brad Nelson>Yes, of course.</v>
+
+00:29:33.270 --> 00:29:40.640
+<v Sam Black>Right, Yeah. So that, that was just, I, I don't, I don't know if it was just a prank or what, but it was in the file that I saw.</v>
+
+00:29:42.580 --> 00:29:58.140
+<v Sam Black>And I, I have no, I have no explanation as to how it got there or what it was doing there. But I, I was sent to file that had that card in it. And then when I got to the building, it wasn't there anymore. And that seemed like an improvement to me.</v>
+
+00:29:58.920 --> 00:30:01.130
+<v Brad Nelson>Look, it was a test and you passed, OK.</v>
+
+00:30:05.990 --> 00:30:29.990
+<v Blake Rasmussen>Alright, let's so chat. I've been grabbing questions, keep them coming. I've got a little notepad here to ask them. I'm going to ask them some questions and then we're going to move on to crack a pack. Just to follow up on a couple things you guys said earlier that chat was wondering about. Sam, what was your issue with Caracas being in the set?</v>
+
+00:30:31.050 --> 00:30:37.830
+<v Sam Black>Ohh. My issue with Caracas is that I think that it is really strong against legends that you don't control.</v>
+
+00:30:39.870 --> 00:30:54.380
+<v Sam Black>You've ever tried putting a Castlegar in a legacy deck? It doesn't have a lot of impact on the game if your opponent controls paracas. And so I think that if Caracas is legal, it's very difficult to register any legend that.</v>
+
+00:30:54.390 --> 00:30:55.200
+<v Blake Rasmussen>Costs.</v>
+
+00:30:55.370 --> 00:31:10.300
+<v Sam Black>Three or more mana or that needs to stay on the battlefield, or let's just say basically any legendary creature. It's really hard to like put one of those in your deck. If it doesn't do something with energy the battlefield, it's OK if it does something when it enters the battlefield because you can be sure that it</v>
+
+00:31:10.380 --> 00:31:16.380
+<v Sam Black>do a lot of that. But if you need it to stay on the battlefield, you can also be sure that that won't happen.</v>
+
+00:31:17.410 --> 00:31:40.130
+<v Sam Black>And it seemed like the way that Magic design is going with, you know, interest in appealing to commander players and stuff, There are more and more relevant, interesting creatures that happen to end up being legends for one reason or another. And it felt like if this card were in modern, it would be really hard to like create a space for those new, new and interesting cards to ever show up.</v>
+
+00:31:41.760 --> 00:31:52.120
+<v Brad Nelson>It's also, well, I mean, all of that is true and, and, and I think the big one is that lands are not a place where you interact. It's not an interaction point that often in modern.</v>
+
+00:31:52.860 --> 00:32:04.650
+<v Brad Nelson>And so so that that's a very powerful place to put that like just a, a some kind of white based control deck just has this tool that costs them nothing to really add. So every deck is going to have that now.</v>
+
+00:32:04.690 --> 00:32:13.210
+<v Sam Black>Right. It's like somewhat kept in check and legacy by Wasteland, but without that it's really just your legends are just done.</v>
+
+00:32:16.200 --> 00:32:19.530
+<v Blake Rasmussen>All right, Next up, let's do</v>
+
+00:32:22.460 --> 00:32:49.570
+<v Blake Rasmussen>let's move on to crack a pack and then we'll get back to some questions. So the game here is pretty easy. I've got some collector boosters here. I'm just going to open it up. We're going to look at some random cards and if Brad or Sam have stories behind these or, you know, if they changed in any interesting way, we're going to we're going to skip mostly to the well here. Actually,</v>
+
+00:32:50.470 --> 00:32:59.060
+<v Blake Rasmussen>here is an uncommon that I'm I'm pretty sure you can expand on Squirrel Day. So ravenous Squirrel used to look a little bit different, right?</v>
+
+00:32:59.590 --> 00:33:00.110
+<v Sam Black>Yeah,</v>
+
+00:33:00.830 --> 00:33:03.140
+<v Sam Black>it used to get bigger when you crack the fetch land.</v>
+
+00:33:06.220 --> 00:33:07.890
+<v Brad Nelson>I tried to put it in a zoo deck.</v>
+
+00:33:12.670 --> 00:33:19.180
+<v Sam Black>Yeah, I I don't remember if I think the last ability might have always been the same or something, but it definitely grew when you crack fetch lands.</v>
+
+00:33:20.190 --> 00:33:20.820
+<v Blake Rasmussen>Yeah, OK.</v>
+
+00:33:24.440 --> 00:33:25.010
+<v Blake Rasmussen>All right.</v>
+
+00:33:25.140 --> 00:33:27.130
+<v Sam Black>Brad, do you remember if anything else about it changed?</v>
+
+00:33:28.940 --> 00:33:44.390
+<v Brad Nelson>Ohh, no, I mean, I, I remember just all of the squirrels changing aggressively. Sure. Yeah. I don't, I don't remember. I don't I, I kind of like after squirrel day, I kind of just was like that somebody else's job. I'm gonna go work on my merfolk. Yeah.</v>
+
+00:33:44.400 --> 00:33:47.990
+<v Sam Black>The Ravenous Squirrel was really good and like my Bloodghast decks.</v>
+
+00:33:48.340 --> 00:33:48.890
+<v Brad Nelson>Yeah,</v>
+
+00:33:49.690 --> 00:33:50.740
+<v Brad Nelson>Hmm. Yeah,</v>
+
+00:33:53.150 --> 00:33:53.700
+<v Brad Nelson>what else is in?</v>
+
+00:33:53.710 --> 00:34:12.570
+<v Blake Rasmussen>There Next up, Next up, this one matches a question we just got. So we've got a an extended border profane tutor. So talk not only just about this one, but just generally the suspend spells that mirror powerful effects that are not currently in modern. So that one's obviously a take on Demonic Tutor.</v>
+
+00:34:14.770 --> 00:34:16.230
+<v Brad Nelson>I mean, I, I,</v>
+
+00:34:17.190 --> 00:34:23.850
+<v Brad Nelson>I tested a decent amount with the suspend cards because that's really like one of those spots where if you're wrong, you're really wrong. Umm,</v>
+
+00:34:24.670 --> 00:34:25.420
+<v Brad Nelson>but they</v>
+
+00:34:26.130 --> 00:34:35.420
+<v Brad Nelson>with given the, the, the types of effects that they are, I, I, I was struggling to really do anything busted with them because as we found in the format, you know,</v>
+
+00:34:36.410 --> 00:34:42.050
+<v Brad Nelson>whatever you wanna say, cheating suspend into play in certain ways. It's more of like the permanent based ones are</v>
+
+00:34:42.920 --> 00:34:58.110
+<v Brad Nelson>exploit in the game because you're doing it so fast. So like you know, suspending or using these cascade mechanics to go to turning up a deck tutor in India deck always felt fine to me. Like I think searching and putting something in your hand in modern is a is totally reasonable effect.</v>
+
+00:34:59.830 --> 00:35:00.380
+<v Blake Rasmussen>Alright.</v>
+
+00:35:01.930 --> 00:35:04.700
+<v Blake Rasmussen>Already talked to Go ahead, I was gonna say.</v>
+
+00:35:04.710 --> 00:35:09.240
+<v Sam Black>Already. Yeah, I was gonna say I don't think Demonic Tutor is the dangerous one in that cycle.</v>
+
+00:35:09.410 --> 00:35:09.860
+<v Blake Rasmussen>No.</v>
+
+00:35:09.930 --> 00:35:11.540
+<v Blake Rasmussen>OK. Which do you think is?</v>
+
+00:35:11.550 --> 00:35:15.570
+<v Sam Black>The data work on the blue in particular because the blue 1 was tinker for a long time.</v>
+
+00:35:16.640 --> 00:35:19.740
+<v Blake Rasmussen>Sure. And it's now a bribery, Yeah.</v>
+
+00:35:20.790 --> 00:35:21.120
+<v Blake Rasmussen>Yep.</v>
+
+00:35:22.370 --> 00:35:32.450
+<v Blake Rasmussen>Alright, I think Sam, you've got some info on liquid metal torque here, which I've got is foiled old.</v>
+
+00:35:32.460 --> 00:35:35.160
+<v Brad Nelson>Board. Oh, that's beautiful, right?</v>
+
+00:35:35.170 --> 00:35:41.640
+<v Sam Black>Actually, I'm going to say that I don't. I remember arguing about this in some capacity where I was worried about it,</v>
+
+00:35:42.790 --> 00:35:54.810
+<v Sam Black>Aaron tells me. So. Aaron read my article and said there were a couple of things that he remembered differently than me, and he claims that local metal torque was never strictly better than liquimetal coating.</v>
+
+00:35:55.560 --> 00:36:19.040
+<v Sam Black>Um, I remember being worried about some part of this, but apparently like, so I thought my memory was that it could target lands because I remember being worried about this in terms of supplementing the like Karn liquid metal coating package. Aaron tells me he remembers it differently, so I'm not sure exactly what the real story is here.</v>
+
+00:36:21.420 --> 00:36:22.490
+<v Blake Rasmussen>Alright, fair enough.</v>
+
+00:36:22.500 --> 00:36:32.810
+<v Sam Black>But yeah, it's, I mean, this is a weird design, just like a, you know, it's not a normal secondary ability for a man Iraq.</v>
+
+00:36:33.640 --> 00:36:33.970
+<v Blake Rasmussen>Yeah,</v>
+
+00:36:35.770 --> 00:36:40.900
+<v Blake Rasmussen>yeah. Alright. Next up, so we've got Mishra's factory</v>
+
+00:36:41.570 --> 00:36:50.280
+<v Blake Rasmussen>added to the format now. So in a format which already has Mutavault, how much of an impact you expect measures factory to have?</v>
+
+00:36:52.830 --> 00:36:53.570
+<v Brad Nelson>Umm.</v>
+
+00:36:55.110 --> 00:37:02.240
+<v Sam Black>I I mean I think that Mishra's Factory is a stronger card if you are not doing any tribal synergies in your deck. But</v>
+
+00:37:03.310 --> 00:37:19.370
+<v Sam Black>in modern we very rarely see Mutavault played except by decks that are trying to exploit tribal synergies. So the question is, is Mutavault and or is Mysterious Factory enough better than Mutavault to make people who don't want care about tribal synergies start playing a card like this?</v>
+
+00:37:20.910 --> 00:37:30.940
+<v Sam Black>Mistress Factory is also kind of unique in that it's like specifically a card that you want to play for of like it's better in multiples so they can pump each other and</v>
+
+00:37:31.650 --> 00:37:56.340
+<v Sam Black>it's tricky to find a duck that's like looking for that many colorless lands outside of like affinity. I think this is a big upgrade potentially for decks that are specifically looking to turn their lands into artifacts. So like where if entity uses like Ink Moth and Blinkmoth Nexus, Mistress Factory is competing in that kind of space where Mutavault doesn't become an artifact, so it gets fewer synergies there.</v>
+
+00:37:57.880 --> 00:38:05.830
+<v Sam Black>Mistress Factory does like considerably better work if you're trying to block in like a mono blue control deck or something where it can block as a 33.</v>
+
+00:38:07.030 --> 00:38:33.020
+<v Sam Black>But I don't know if like the manabase in a world where like Archmage's Charm and Counterspell are courage that you can try to cast if anyone's gonna end up with a manabase that's interested in Mishra's Factory. But I do I think that it's a good way to provide more comparable options to players in Modern without really increasing the overall power level that much since it is I think like comparable or competitive with other cards you can play in a similar spot.</v>
+
+00:38:34.580 --> 00:38:34.900
+<v Blake Rasmussen>Sure.</v>
+
+00:38:37.320 --> 00:38:44.730
+<v Blake Rasmussen>We're not gonna spend time talking about the last two cards because they've been talked about in other places and one that's just a reprint, but they're pretty, so I thought.</v>
+
+00:38:44.740 --> 00:38:45.430
+<v Blake Rasmussen>I'd ohh wow.</v>
+
+00:38:45.440 --> 00:38:53.200
+<v Blake Rasmussen>Off Yeah, we got out of time. That's a favorite of mine from the set. And then the Sissay Captain Weatherlight, both in the.</v>
+
+00:38:53.210 --> 00:38:53.560
+<v Blake Rasmussen>Old.</v>
+
+00:38:53.570 --> 00:39:06.900
+<v Blake Rasmussen>Frame, which is great, or the retro frame? Alright, let's go through some chat questions. We're getting a number of questions about Evoke, which is not getting power level</v>
+
+00:39:07.040 --> 00:39:07.420
+<v Blake Rasmussen>data.</v>
+
+00:39:08.700 --> 00:39:23.050
+<v Blake Rasmussen>Don't know where that came from, but let's just say no. But, but here, here's a here's a question you 2 can answer. Are you concerned about the the the synergy between Ephemerate and some of the Evoke creatures?</v>
+
+00:39:23.710 --> 00:39:31.920
+<v Brad Nelson>Whoa. I mean, why didn't we test that? That sounds amazing. That's such an amazing idea. We should have really thought about that one.</v>
+
+00:39:32.810 --> 00:39:37.770
+<v Brad Nelson>No, it's it's it's it is super good, but at the same time,</v>
+
+00:39:39.040 --> 00:39:39.420
+<v Brad Nelson>there's</v>
+
+00:39:40.190 --> 00:40:07.470
+<v Brad Nelson>the the way magic kind of is going is repeatable effects at the same time kind of lose their muster, right. Like, you know, sometimes you're presented by one threat. So do you wait for the second threat so you can solitude ephemerate or do you deal with it now? Because if you don't deal with it now, the game might change. And so there there there's proactive ways, right, with grief, but you're still down a card in in some effect. You do have a 32.</v>
+
+00:40:09.830 --> 00:40:21.040
+<v Brad Nelson>But I, I, I do think that, that these effects are interesting, but through interaction, we found them to sometimes just kind of rotten your hand. And you're trying to find a situation that doesn't present itself.</v>
+
+00:40:21.770 --> 00:40:29.110
+<v Brad Nelson>And so it's good, and it's good when it's going to be good or great when it's gonna be good, but the situations aren't always gonna show up.</v>
+
+00:40:32.050 --> 00:40:33.010
+<v Blake Rasmussen>Makes sense?</v>
+
+00:40:33.490 --> 00:40:34.370
+<v Brad Nelson>That's my opinion.</v>
+
+00:40:35.560 --> 00:40:35.810
+<v Blake Rasmussen>Yeah.</v>
+
+00:40:37.250 --> 00:40:43.660
+<v Blake Rasmussen>Next question, this, this wasn't really a question, but just sort of a general. Can you talk about Garth One Eye?</v>
+
+00:40:46.710 --> 00:41:00.420
+<v Brad Nelson>I have nothing to say about it. I saw Garth in the original. I don't even remember what it looked like, but there was definitely a few cards in this file that we're not for me to dabble in. I could tell. So I stayed as far away from those possible, and Garth was one of them.</v>
+
+00:41:01.690 --> 00:41:32.160
+<v Sam Black>Yeah, Garth, I think when we first saw it, it had different texts that called out sets from like cards from the Alpha or, you know, limited edition or whatever sets. It went through a few different designs. All of us, the, you know, Brad, Brian and I had very little to do with this card in that our job specifically was to make sure that nothing in this set broke Modern. And so I think we just looked at Garth and we were like,</v>
+
+00:41:32.550 --> 00:41:45.280
+<v Sam Black>yeah, I mean, I could just cast New Visit Reborn and that would be better. So this isn't going to break any Modern decks. So if someone wants this card do exist, more power to them, But this has nothing to do with us.</v>
+
+00:41:47.730 --> 00:41:50.080
+<v Brad Nelson>Now the the end result does look cool.</v>
+
+00:41:51.720 --> 00:41:59.400
+<v Brad Nelson>I definitely know the first version of this card made no sense to me and I didn't even know what it was referencing because I haven't played since the beginning, so I just ignored it.</v>
+
+00:42:00.410 --> 00:42:11.420
+<v Blake Rasmussen>That's that I'm I, I said this last week, but I'm a I'm a big fan of the book that that's from, which is arena, which is the first Magic. Now you see, I've got it. I've got literally right here.</v>
+
+00:42:11.530 --> 00:42:12.430
+<v Brad Nelson>Ohh cool.</v>
+
+00:42:12.990 --> 00:42:16.640
+<v Blake Rasmussen>Yeah, it's it's actually a really enjoyable book. It's a little</v>
+
+00:42:17.940 --> 00:42:31.270
+<v Blake Rasmussen>it comes from a different time and so the IT is cannon. I confirmed for all the the lure folks out there, but it's like hand WAVY cannon like things worked a little bit differently back then. Anyway, more questions.</v>
+
+00:42:32.230 --> 00:42:36.880
+<v Blake Rasmussen>Yeah, it it was. It is a book more than any other. Where</v>
+
+00:42:37.610 --> 00:42:43.800
+<v Blake Rasmussen>it is very clearly referencing casting cards and then that's where the the card came from.</v>
+
+00:42:45.090 --> 00:42:55.420
+<v Blake Rasmussen>OK Next up, any question for either of you, How do you justify having Bridge from below banned but still printing Magus of the bridge which is the same thing but with the 44 body?</v>
+
+00:42:58.150 --> 00:43:13.960
+<v Sam Black>One of them you have to cast and keep an object on the battlefield. They're just totally different cards like bridge is like. The issue with bridge is that it's abusable because you never have to draw it. You can just mill a bunch of cards and it ends up in your graveyard and does things whereas.</v>
+
+00:43:13.970 --> 00:43:14.580
+<v Blake Rasmussen>Like.</v>
+
+00:43:14.660 --> 00:43:24.060
+<v Sam Black>While Magus of the Bridge is like a card with similar text, it's not a card that functions similarly and it's like</v>
+
+00:43:25.090 --> 00:43:46.020
+<v Sam Black>the difference between like lightning bolt there shut in shock or whatever. Like cards power level isn't really directly tied to like their output. It's a whole package. And like the fact that you have to actually like devote mana to casting this thing means it's just like a creature with an ability. Whereas like Underworld Bridge is just its own kind of magic card that functions differently from almost every other magic card.</v>
+
+00:43:48.920 --> 00:43:49.430
+<v Sam Black>Bridge from below.</v>
+
+00:43:49.440 --> 00:43:58.300
+<v Blake Rasmussen>Rather Next up, what madness payoff or enabler do you think is the most powerful in the set?</v>
+
+00:44:00.420 --> 00:44:00.710
+<v Brad Nelson>Hmm.</v>
+
+00:44:03.780 --> 00:44:05.670
+<v Brad Nelson>Like most powerful for modern</v>
+
+00:44:06.470 --> 00:44:07.280
+<v Brad Nelson>specifically,</v>
+
+00:44:10.450 --> 00:44:25.680
+<v Brad Nelson>I, I'm, I'm gonna pass it to Sam because I was, I would just like throw out like Rootwalla cause I don't even remember all of them. I did start drafting and I have the, the one that returns an instant or sorcery to your hand. And I just returned hunting pack back to my hand right before this. So that that was powerful.</v>
+
+00:44:27.070 --> 00:44:28.990
+<v Sam Black>Good in draft, Yeah.</v>
+
+00:44:29.800 --> 00:44:46.520
+<v Sam Black>I think the most powerful for modern outlet is either bone shards or the underworld cookbook, and the most powerful spell to cast is probably the Rula. Like just getting free value when you discard without needing to commit manna to. It's really a big deal.</v>
+
+00:44:47.640 --> 00:44:52.710
+<v Blake Rasmussen>Yeah, you know, we can even show we can she even show old border or retro border foil bone shards?</v>
+
+00:44:53.080 --> 00:44:53.900
+<v Blake Rasmussen>We'll talk about it.</v>
+
+00:44:55.820 --> 00:45:04.140
+<v Blake Rasmussen>Next up for either of you, do you think Leopold, Emissary of Trest is too powerful for modern?</v>
+
+00:45:10.310 --> 00:45:13.480
+<v Sam Black>I would prefer not to see it. I think that card is pretty messed up, yeah.</v>
+
+00:45:14.960 --> 00:45:20.840
+<v Brad Nelson>Yeah, I mean, it's one of my favorites go to is when I play Legacy because I like all of its effects. But yeah, it does.</v>
+
+00:45:21.500 --> 00:45:22.880
+<v Brad Nelson>It does seem a little</v>
+
+00:45:23.810 --> 00:45:38.520
+<v Brad Nelson>frustrated and I've been living in the historic world, preparing for the strict saving championship and there's been so many narcissists in my way already. I do not want, I don't not want Joe's Leopold in my way as well. So. So I would say that I would I would rather live in a world without it than with it.</v>
+
+00:45:40.710 --> 00:45:41.550
+<v Blake Rasmussen>Fair enough.</v>
+
+00:45:43.490 --> 00:45:56.300
+<v Blake Rasmussen>This is for both of you. Was a card that you knew was made for Casual or commander that you tried to make for work for modern anyway because it was so cool or fun.</v>
+
+00:46:03.610 --> 00:46:05.540
+<v Brad Nelson>I guess I mean, I would,</v>
+
+00:46:06.360 --> 00:46:11.940
+<v Brad Nelson>I would say a stress tested braids and then continue working on it for a little bit more cause I was enjoying myself,</v>
+
+00:46:12.590 --> 00:46:17.320
+<v Brad Nelson>but we didn't tune it or all at all. So I guess that doesn't count because we can't change that card.</v>
+
+00:46:18.200 --> 00:46:18.850
+<v Brad Nelson>Umm.</v>
+
+00:46:20.150 --> 00:46:24.630
+<v Sam Black>I was thinking Carth the Lion is one that I, you know, just like</v>
+
+00:46:25.790 --> 00:46:29.370
+<v Sam Black>built a deck around just as a like, let's be thorough type test.</v>
+
+00:46:31.890 --> 00:46:34.330
+<v Brad Nelson>Alright, I did really try to push grist</v>
+
+00:46:37.310 --> 00:46:44.970
+<v Brad Nelson>I I I definitely did try to push Christ and I gave it the two powerful. I was trying 2 powerful things and then I think we brought it back.</v>
+
+00:46:46.020 --> 00:46:46.390
+<v Blake Rasmussen>OK.</v>
+
+00:46:48.560 --> 00:47:01.740
+<v Blake Rasmussen>Next up, this is for both of you. Do you think Goblin Lackey would be too strong for modern A11 with so many Lava Dart and Wrenn and Six type effects in the format? What do you think?</v>
+
+00:47:03.570 --> 00:47:12.400
+<v Brad Nelson>Well I think after hearing how much everyone is scared of Ragavan that I I don't want another one. One man, a red creature that might ruin everyone's day.</v>
+
+00:47:13.050 --> 00:47:15.140
+<v Brad Nelson>But I, I don't know,</v>
+
+00:47:15.960 --> 00:47:21.690
+<v Brad Nelson>goblins. Goblins is this weird thing if if you give it too many tools it becomes super powerful, but it is still a creature deck.</v>
+
+00:47:22.820 --> 00:47:24.150
+<v Brad Nelson>OK, what do you think, Sam?</v>
+
+00:47:24.760 --> 00:47:27.150
+<v Sam Black>I think Ragavan is a good test for this question.</v>
+
+00:47:28.060 --> 00:47:28.420
+<v Speaker 4>Umm,</v>
+
+00:47:31.920 --> 00:47:32.410
+<v Blake Rasmussen>alright.</v>
+
+00:47:35.210 --> 00:47:57.680
+<v Blake Rasmussen>What kind of stick on the goblin theme? The question was how is it that there is no good goblin in the set? I'm I'm going to say that's probably not true considering we have Ignoble hierarch and Goblin anarchomancer. But let's let's twist it a little bit and say, did you guys play much goblins in testing?</v>
+
+00:48:00.970 --> 00:48:02.780
+<v Brad Nelson>No, I I don't think I did.</v>
+
+00:48:03.570 --> 00:48:26.740
+<v Sam Black>I mean, goblin medics attack wasn't really pushed by the set and we were mostly trying to test cards that were in the set. And like I don't think that like exactly how strong goblins is. Adak was gonna make her break Ignoble Hierarch existing. So it didn't feel like a particularly productive use of our time to like, spend time on goblins, since it wasn't like one of the primary decks this set was supporting.</v>
+
+00:48:29.960 --> 00:48:30.690
+<v Blake Rasmussen>Makes sense.</v>
+
+00:48:33.660 --> 00:48:38.550
+<v Blake Rasmussen>Next up, I think we touched on this a little bit earlier, but we can, we can talk about it again</v>
+
+00:48:39.270 --> 00:48:44.770
+<v Blake Rasmussen>and we'll, we'll go to Sam. Do you feel like Reanimator got all the tools now to be a modern archetype?</v>
+
+00:48:45.840 --> 00:48:46.300
+<v Sam Black>Yes.</v>
+
+00:48:48.520 --> 00:48:51.020
+<v Blake Rasmussen>Cool. Done. Alright.</v>
+
+00:48:55.860 --> 00:48:57.330
+<v Brad Nelson>We're not the best. The best</v>
+
+00:48:58.100 --> 00:49:12.430
+<v Brad Nelson>I was just gonna say the best thing about reanimated though is if it's really good, there's there's so much good hate out there for it. Graveyards. Graveyards can be exploited much easier than maybe other spell based decks. So I'm excited to see it happen and see how we fight it.</v>
+
+00:49:14.800 --> 00:49:15.280
+<v Blake Rasmussen>All right.</v>
+
+00:49:17.550 --> 00:49:24.510
+<v Blake Rasmussen>What decks in Modern are you most itching to sleeve up once the set hits? We can start with Brad.</v>
+
+00:49:26.560 --> 00:49:29.180
+<v Brad Nelson>Uh, I, I think,</v>
+
+00:49:29.890 --> 00:49:35.820
+<v Brad Nelson>I think the first thing I wanna do is actually play Marfo cause I, I did, you know that that's near and dear to my heart.</v>
+
+00:49:37.490 --> 00:49:39.920
+<v Brad Nelson>But I'm, I'm gonna be looking into</v>
+
+00:49:41.520 --> 00:50:08.700
+<v Brad Nelson>maybe some like green red land death decks for fun, mostly because I think the card I enjoyed the, the most casting was Fury. And, and if it there. And I don't think fury is like the, the NFL best card in the set, but it was the one that when I cast, I felt the best about myself. And so I want that feeling back. Like your opponent plays two creatures and you pitch your card and you get a 2 for two trade for no mana. It's chef's kiss.</v>
+
+00:50:09.690 --> 00:50:22.610
+<v Blake Rasmussen>Mm-hmm. Well, that's when I think some people have pointed out, when initial reactions to Fury were that it were was the weakest of the cycle. It's the only one that can actually be even or better on card advantage.</v>
+
+00:50:24.930 --> 00:50:25.390
+<v Brad Nelson>Yes,</v>
+
+00:50:26.100 --> 00:50:27.090
+<v Brad Nelson>yeah, you could even.</v>
+
+00:50:28.360 --> 00:50:29.030
+<v Sam Black>On their creature</v>
+
+00:50:30.020 --> 00:50:30.960
+<v Sam Black>and then you and.</v>
+
+00:50:30.970 --> 00:50:31.810
+<v Brad Nelson>Yeah, there's.</v>
+
+00:50:32.220 --> 00:50:33.690
+<v Blake Rasmussen>Yeah, yeah, yeah, yeah.</v>
+
+00:50:33.760 --> 00:50:34.370
+<v Brad Nelson>True. No.</v>
+
+00:50:35.670 --> 00:50:38.710
+<v Brad Nelson>Yep. Yeah. And one of these two can kill an Emer. Cool, right?</v>
+
+00:50:41.180 --> 00:50:42.770
+<v Blake Rasmussen>Yeah, the the white one, yeah.</v>
+
+00:50:43.460 --> 00:50:44.860
+<v Blake Rasmussen>Yep, Yep.</v>
+
+00:50:46.580 --> 00:51:05.770
+<v Blake Rasmussen>Next up I'll I'll read the whole thing but mostly you can just talk about the card specifically. There are not many cards in the reprint to modern that have really surprised me, but one of them is Zuran Orb. Was this decided to make modern legal because it was thought it could be an interesting card to have in the format or there other considerations like a reprint being necessary?</v>
+
+00:51:08.140 --> 00:51:13.540
+<v Blake Rasmussen>So I guess just just talk about did you guys play with CERN or much? Do you think it has a spot in the format?</v>
+
+00:51:16.570 --> 00:51:18.660
+<v Brad Nelson>No, I I didn't play with her normal.</v>
+
+00:51:20.700 --> 00:51:24.060
+<v Sam Black>Out on the limb and guess that Brad give absolutely no thoughts as.</v>
+
+00:51:24.070 --> 00:51:27.640
+<v Brad Nelson>Her did not was in the set until this very moment.</v>
+
+00:51:30.390 --> 00:51:58.250
+<v Sam Black>So the thing about the reprint list is basically, you know, like I read it when I first got there to just like say, alright, which of these cards do I think might be a serious problem for Modern and Zurn Orb? I think that it can have some fringe applications. I think that it potentially makes tax with Karn a little bit better against tax have burn spells. I think that it has some potential interactions with Titania protector of Argoth. But like, I don't think that, you know,</v>
+
+00:51:59.150 --> 00:52:28.400
+<v Sam Black>I'm not worried about this card being the thing that makes like restore balance like an unbeatable deck or something. And because the reprint cards, either you reprint them or you don't, you can't tweak the numbers at all. Like that's how both of us forgot that up people is in the set is we thought about it. We tried to think of like, whether there are some way that we could, you know, break it, decided and a counterspell exists and moved on to like, other questions. And</v>
+
+00:52:29.070 --> 00:52:51.970
+<v Sam Black>like, is there an Arab? Didn't seem like a card that really demanded a lot of attention. And we weren't involved in the process of originally selecting which cards were in the reprint list. And so I think that we assumed that whichever team or people or whatever had already done that did it for reasons. And we weren't going to like rock the boat unless there was like a serious concern with the card.</v>
+
+00:52:53.490 --> 00:53:24.100
+<v Brad Nelson>Yeah, and, and it's and it's worth bringing up one quick thing is that, you know, Sam might have worked on this for a lot longer than us or at a different time, but coming into the building, we had 20 days and that's not a lot of time. And this that was very established. So, you know, there's a lot of words on a lot of these rares and mythics and, and I focused a lot of my time on those. So like, you know, unless somebody directed me to to a certain card on the reprint list, I was, you know, just trying to check out all of these cards with all these words and see if they</v>
+
+00:53:24.290 --> 00:53:25.300
+<v Brad Nelson>did anything silly.</v>
+
+00:53:27.610 --> 00:53:36.820
+<v Blake Rasmussen>Makes sense. Next question, do you think Affinity could return as a solid option in modern thought? Monitor is so sweet.</v>
+
+00:53:39.130 --> 00:54:04.700
+<v Brad Nelson>I I definitely worked on artifact decks, both heart and scales and blue based affinity ones. The cards very good. It's just that once you get start getting interacted with, things fall apart. So it's a high variance strategy. But I did think that both like these artifacts, hardened scales and blue based ones definitely got a lot of new toys. And I'll just be the first to say that they're fun to play with.</v>
+
+00:54:05.970 --> 00:54:21.230
+<v Brad Nelson>I I thoroughly enjoy all the math in these decks and all of these strategies. And I don't know how great thought monitor is gonna be, but I definitely think that hardened scales got some competitive upgrades that you might have to, you know,</v>
+
+00:54:22.730 --> 00:54:25.700
+<v Brad Nelson>get dirty and working and and figure out in the set.</v>
+
+00:54:27.150 --> 00:54:29.490
+<v Brad Nelson>I don't know the numbers but I I did love the deck.</v>
+
+00:54:30.650 --> 00:54:31.140
+<v Blake Rasmussen>OK.</v>
+
+00:54:32.660 --> 00:54:55.450
+<v Blake Rasmussen>Next up, so I think we have a slide for this one showing all the Colorless and Tron hate. Did you guys feel like the Colorless decks were too good and that's why so much hate was printed against them? So we have Break the Ice, Void Mirror and Obsidian Charmal as some some pretty powerful examples of this. Thoughts on that, guys? We'll start with yeah.</v>
+
+00:54:56.270 --> 00:55:25.960
+<v Sam Black>Umm, so it's not so much about what the independent contractors thought about the power of colorless decks, but I know that people in the building who have access to like the Magic online statistics about like you know, what does well in the modern queues had had the feeling is that Eldrazi Tron specifically was really</v>
+
+00:55:26.150 --> 00:55:45.410
+<v Sam Black>not given proper respect by the community relative to like its actual numbers that that's act just like one a lot, despite the fact that a lot of like players didn't take it very seriously. And I think that they were kind of just like always afraid that people might notice how good that tech is and wanted some tools there. Plus</v>
+
+00:55:47.330 --> 00:55:57.640
+<v Sam Black>Claire's having an interest in having better tools to beat mono green. Tron is not exactly. People know that that's something that people want.</v>
+
+00:55:59.030 --> 00:56:01.640
+<v Sam Black>The Tron hate that exists on the Internet is real.</v>
+
+00:56:02.960 --> 00:56:16.660
+<v Sam Black>And I think that, you know, just in general, when there's a dock that's been good for a really long time and people have like tried to beat it and struggled in some cases, especially with the upgrade this deck got due to the new Mulligan rules,</v>
+
+00:56:17.920 --> 00:56:21.120
+<v Sam Black>I think it's reasonable to give people better tools to fight and that's what they're looking for.</v>
+
+00:56:23.210 --> 00:56:30.800
+<v Blake Rasmussen>Makes sense. All right. We've only got about four minutes left, so we're going to try to hit a couple of these last questions.</v>
+
+00:56:32.250 --> 00:56:39.830
+<v Blake Rasmussen>Well, we'll do this one for Sam. What non legend, What non legendary targets were you testing in your reanimator decks?</v>
+
+00:56:41.290 --> 00:56:42.150
+<v Sam Black>Our kind of cruelty.</v>
+
+00:56:43.490 --> 00:56:44.120
+<v Brad Nelson>Yep.</v>
+
+00:56:46.130 --> 00:57:15.840
+<v Sam Black>The the the, the reason like I do not like that design. I think that it's too good. I think that it solves the question of what you should try to reanimate by itself. I think that it is good against basically everyone in all spots and it should always be your go to reanimator target. I think that if your deck is working in a way where you have like a good tool, like if you have unmarked grave that gives you some like toolbox type stuff. And so you could put like a tide spent a tide tide</v>
+
+00:57:16.070 --> 00:57:30.110
+<v Sam Black>out tyrant or a couple other like specific like narrow bullets in your dock or whatever action rider or whatever is another reasonable one. But you're the go to should always be our kind of cruelty.</v>
+
+00:57:32.660 --> 00:57:33.350
+<v Blake Rasmussen>All right.</v>
+
+00:57:36.110 --> 00:57:48.520
+<v Blake Rasmussen>Pretty we're going to make this I think the last question. Apologies to everyone who's question questions we didn't quite get to. Did you do any testing with Shardless agent?</v>
+
+00:57:51.340 --> 00:57:54.770
+<v Brad Nelson>I'm pretty sure we did. I don't remember it being.</v>
+
+00:57:54.780 --> 00:57:55.080
+<v Sam Black>That.</v>
+
+00:57:56.760 --> 00:57:57.450
+<v Brad Nelson>OK.</v>
+
+00:57:57.780 --> 00:58:03.450
+<v Sam Black>Because Brian was like stress testing like the tinker and other free spells with this.</v>
+
+00:58:03.500 --> 00:58:06.630
+<v Brad Nelson>Yes, yes, yes, I do remember that now.</v>
+
+00:58:08.830 --> 00:58:10.490
+<v Brad Nelson>I mean, we definitely tested it. I I</v>
+
+00:58:12.570 --> 00:58:13.800
+<v Brad Nelson>should be fine.</v>
+
+00:58:17.170 --> 00:58:18.120
+<v Sam Black>It's a strong card.</v>
+
+00:58:19.060 --> 00:58:19.490
+<v Brad Nelson>Yeah,</v>
+
+00:58:21.880 --> 00:58:25.550
+<v Brad Nelson>great. I mean, I, I I'm personally excited to play this in</v>
+
+00:58:26.420 --> 00:58:33.990
+<v Brad Nelson>the the crashing footsteps I think archetype. I definitely wanna footballs. Yeah, crashing footfalls. That that seems interesting to me.</v>
+
+00:58:36.690 --> 00:58:38.260
+<v Blake Rasmussen>Which ones? Crashing footfalls.</v>
+
+00:58:38.520 --> 00:58:40.530
+<v Sam Black>The Modern 21244.</v>
+
+00:58:42.410 --> 00:58:44.480
+<v Blake Rasmussen>Sure. Yeah, yeah, the suspenseful. Yep,</v>
+
+00:58:45.930 --> 00:59:16.140
+<v Blake Rasmussen>got it. Yeah, Alright, well, we are just about out of time. So first I want to thank Sam and Brad for joining us and for answering a bunch of questions. If you want to learn a little bit more about their time testing, modernizing Sue, both of them have written articles on starcitygames.com talking a little bit about the background. They shared some of the stories that we talked about here. They they shared some additional stuff there. So if you really want more information, go check out</v>
+
+00:59:16.220 --> 00:59:44.090
+<v Blake Rasmussen>there are articles. If you're able, next week on Weekly MTG, we're gonna take that part of the show where I opened a pack and held up a couple cards. And we're just gonna do that the whole show. So I've got a collector booster box, I've got a set booster box, I got draft boosters. We're just going to come and hang out next week and crack a bunch of packs. So TuneIn, if you like pack opening shows. Otherwise, thank you all for joining in and we'll see you next week.</v>

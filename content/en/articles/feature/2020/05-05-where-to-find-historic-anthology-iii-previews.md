@@ -76,7 +76,7 @@ render_recovery:
 ---
 Historic, *Magic: The Gathering Arena*'s nonrotating format, is quickly approaching its third release, bringing with it even more cards from *Magic*'s past to unlock new and interesting strategies.
 
-To celebrate, we're revealing every card in Historic Anthology III on May 8 at outlets around the internet. We've already given you a sneak peek at two cards included in Historic last week on Weekly MTG. Take a look:
+To celebrate, we're revealing every card in Historic Anthology III on May 8 at outlets around the internet. We've already given you a sneak peek at two cards included in Historic last week on [Weekly MTG](/podcasts/d6fcbdd7668d1464db7371498644a33f685cc76811bc4c776c3e388cdca5e264). Take a look:
 
 Or, if you're in a hurry, you can check out the cards here:
 

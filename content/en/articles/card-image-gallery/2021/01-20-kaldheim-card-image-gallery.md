@@ -1026,3 +1026,7 @@ Hengegate Pathway
 
 [WHITE](#) | [BLUE](#) | [BLACK](#) | [RED](#) | [GREEN](#)  
  [MULTICOLORED](#) | [ARTIFACT](#) | [LAND](#) | [MODAL DOUBLE-FACED CARDS](#) | [ALL CARDS](#)
+
+*[Weekly MTG, January 7, 2021: KHM Debut Day (audio and transcript)](/podcasts/db9e5255ec616e6f20548f269e3db4a26d48c95897486a080ee0f2792c568145).*
+
+*[Weekly MTG, January 14, 2021: KHM Previews So Far (audio and transcript)](/podcasts/ae295de88e504a68fa0045cd257cd849146c520260122fab92143bdcfa0cec71).*

@@ -109,7 +109,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 *   DailyMTG: [*Adventures in the Forgotten Realms* Mechanics Article](/en/articles/feature/2021/07-02-adventures-in-the-forgotten-realms-mechanics)
 *   [Idle Champions of the Forgotten Realms](http://www.codenameentertainment.com/?page=blog&post_id=1240#blog)
 *   [Polygon](https://www.polygon.com/2021/6/24/22546070/dungeons-dragons-magic-the-gathering-crossover-afr-preview-cards-venture-release-date)
-*   [Weekly MTG](https://www.youtube.com/watch?v=UAUpA7Sub2A)
+*   [Weekly MTG](https://www.youtube.com/watch?v=UAUpA7Sub2A) · [Audio and transcript](/podcasts/13e505e48bad9555b20dc0482f0124b7c84982c57d823eb905b792e1c4e88bf9)
 
 **June 29**
 
@@ -231,7 +231,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 *   [Rebb Ford](https://twitter.com/rebbford/status/1410733095561560070)
 *   [Skybilz](https://www.twitch.tv/skybilz)
 *   [SpellTable](https://twitter.com/SpellTable/status/1410642649187426307)
-*   [Weekly MTG](https://www.twitch.tv/videos/1073767683)
+*   [Weekly MTG](https://www.twitch.tv/videos/1073767683) · [Audio and transcript](/podcasts/48e61a5d49b5e959213255e950450c4da99398d76a1a508bfb7c09168108c545)
 *   Wizards Fan Email
 
 **July 2**

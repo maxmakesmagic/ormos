@@ -1,0 +1,880 @@
+WEBVTT
+
+00:00:08.010 --> 00:00:27.870
+<v Steve Sunu>Hello friends. Welcome to another installment of Weekly MTG. I'm Steve Sunu. Blake Rasmussen is out this week, but I'm joined by two illustrious guests whose name you might recognize. We've got Bryan Hawley and of course Gavin Verhey from Magic the Gathering. R&amp;D like welcome to the show, Gavin, welcome back, Brian. Welcome. First time. First time guest here.</v>
+
+00:00:27.910 --> 00:00:33.580
+<v Gavin Verhey>Glad to be on here. I think I've seen Brian's name a lot of times coming up because it's on a box.</v>
+
+00:00:33.590 --> 00:00:37.420
+<v Steve Sunu>Yes, it is on a box. It's on this box, in fact. Thank you for that throw, Gavin. I appreciate.</v>
+
+00:00:37.430 --> 00:00:37.660
+<v Bryan Hawley>It.</v>
+
+00:00:37.950 --> 00:00:53.010
+<v Steve Sunu>See, that's how that's how you know, Gavin's a veteran of the show that he knows how to throw like that. We've got Heroes of Dominaria here. It's the new board game that's going to be coming out December 5th, so that's really cool. It's coming up pretty soon, just in time for the holidays.</v>
+
+00:00:53.200 --> 00:01:08.050
+<v Gavin Verhey>And like everything we do in R&amp;D, we finish things so long ago that when everything comes out, we're all so excited because it's finally time to play. We finished this, what, a year, year and a half ago? Something like that. Something like that. Yeah, ages ago. We're on to future far-flung wild</v>
+
+00:01:08.120 --> 00:01:10.180
+<v Gavin Verhey>things, but super stoked for this.</v>
+
+00:01:10.190 --> 00:01:38.820
+<v Steve Sunu>One, so I'm really excited about this product. It is. So for a little bit of background on this product for our viewers, it is a board game. It's a magic board game. There are two editions. There's the standard edition which is 4999 and the premium edition which is 6999. And the premium edition has prepainted figures in it. So that's the difference between the two. Here's a Dominaria was the latest in a series, I think of different ways to explore match. We called them Annex products.</v>
+
+00:01:38.890 --> 00:01:56.770
+<v Steve Sunu>I think last year we had Arch Enemy Nicol Bolas, right. This year we've had explorers of Exelon and tell me and of course our viewers about what's different about Heroes of Dominaria. What distinguishes this game from not just those products, but other magic products as.</v>
+
+00:01:56.780 --> 00:01:57.510
+<v Bryan Hawley>Well,</v>
+
+00:01:58.250 --> 00:02:28.330
+<v Bryan Hawley>I'll take that one, sure. So here's a common area is very much a game that is Magic, but it is not Magic with trading cards. It's a game that is trying to capture what is cool about Magic, what is exciting about Magic. And like it captures much of Magic history and lore, but it does it in a totally unique way. So like when I was like designing Nicholas again, we're trying to capture this feeling of like this is what's Bolus is doing. This is what this clash is about and kind of</v>
+
+00:02:28.400 --> 00:02:44.580
+<v Bryan Hawley>bring show this epic moment in time. Here's a Dominaria tries to do a very similar thing, just kind of showing you this is what Dominaria is about. And this is like it refers to a lot of different things for Magic history from different cards and characters, but it does it in entirely in a board game experience.</v>
+
+00:02:45.520 --> 00:02:48.320
+<v Steve Sunu>So let's talk about the board game itself really quick.</v>
+
+00:02:50.090 --> 00:03:07.270
+<v Steve Sunu>I will confess I haven't had a chance to play it yet. This is one of the first times I'm actually seeing a copy, which is really cool. It looks really good. Tell me a little bit about that board game experience. What was the what was the sort of vision for what you want to game play to be like?</v>
+
+00:03:07.310 --> 00:03:16.140
+<v Bryan Hawley>So the original concept for the game, kind of the idea that started it all came from Peter Lee and Rodney Thompson. And I think it came</v>
+
+00:03:17.110 --> 00:03:27.160
+<v Bryan Hawley>almost 5 or 6 years ago. It had been the game that they had been kind of designing and working on kind of in their spare time back when they were working on DND.</v>
+
+00:03:28.720 --> 00:03:34.470
+<v Bryan Hawley>And for various reasons, it took quite a long time to like kind of get it to come to fruition. As we</v>
+
+00:03:36.610 --> 00:04:05.740
+<v Bryan Hawley>as we're looking into it, we were kind of looking for this core feeling of you're a planeswalker exploring the plane of Dominaria. You're kind of going around collecting mana with kind of these ties to the land. And then just kind of looking for what does each color do in a board game setting that doesn't have cards, doesn't have a life total, doesn't have many of these things that define the Magic trading card game. And kind of translating those into different types of cards, different types of experiences. And just</v>
+
+00:04:05.810 --> 00:04:13.460
+<v Bryan Hawley>of trying to come up with different ways to kind of build an empire and kind of both express yourself and compete with your friends.</v>
+
+00:04:14.190 --> 00:04:24.650
+<v Steve Sunu>Hi Gavin, How? How does Heroes of Dominaria provide a different way for people to interact with magic? Because it is a very different way. How does it do that?</v>
+
+00:04:24.700 --> 00:04:44.390
+<v Gavin Verhey>Well, you mentioned those Annex products earlier, right? And we started off with Archie Nicolas, which is Magic as you know it, with a small little 3 versus 1 Paradigm explores. Exelon went into the board game space a little bit more. You had those tiles that you flipped up. Well, you played through Game of Magic, and this is really the first time we've gone whole hog. Here's a board game.</v>
+
+00:04:44.470 --> 00:05:15.730
+<v Gavin Verhey>It's doesn't have the pieces of magic that you normally play with, you know, doesn't have a life total things like that, but uses all the creative concepts, uses all the characters that you recognize, has many cards. This we'll find out in a little bit that are emojis to things that you would know very well from magic like the black blade or things like that. And it has kind of a really good Euro game feel. Brian and I are both big board gamers who play a lot of board games. I played through like Lords of Water Deep. I can't tell you how many times. And this game is very much made in that kind of Euro game feel, which</v>
+
+00:05:15.810 --> 00:05:18.040
+<v Gavin Verhey>I think it turned out really nice.</v>
+
+00:05:18.330 --> 00:05:19.220
+<v Steve Sunu>Well, always.</v>
+
+00:05:19.230 --> 00:05:36.640
+<v Bryan Hawley>The Water Deep is actually a very good analog in the sense that Lords of Water Deep captures a lot of what is cool about D&amp;D. Kind of shows this setting that is very important to that game and just has a lot of flavor in history to it, but kind of does it in a very different way than playing a tabletop game telling a story with your friends.</v>
+
+00:05:37.090 --> 00:05:45.800
+<v Gavin Verhey>And Dominaria talk about playing so much rich history for players to check out. In fact, you'll see it in a little bit. But the board just a huge map of Dominaria.</v>
+
+00:05:45.910 --> 00:05:48.730
+<v Gavin Verhey>Use actually wander around the map. There it is up on the screen.</v>
+
+00:05:48.740 --> 00:05:52.840
+<v Steve Sunu>Right now, check that screen. Thanks to Sean for throwing that up. Thank you, Sean.</v>
+
+00:05:52.850 --> 00:06:03.080
+<v Gavin Verhey>You have to walk around the map and actually go to the places of Dominaria, kind of walk the planes as you've always wanted to do, and of course establish Manabond and fight off the Cabal. It's a good time.</v>
+
+00:06:03.320 --> 00:06:14.770
+<v Steve Sunu>Well, a lot of people probably haven't seen what's in the box. I've only barely seen what's in the box. But we have a box here, There's stuff in it. Why don't we sort of take it out and go through some of the components and you guys can talk about the game? Absolutely. All right.</v>
+
+00:06:14.780 --> 00:06:15.440
+<v Gavin Verhey>Let's do it for it</v>
+
+00:06:15.930 --> 00:06:19.660
+<v Gavin Verhey>and as named on the box, let's open this thing up.</v>
+
+00:06:19.710 --> 00:06:28.440
+<v Steve Sunu>So this is a new copy. We opened up the shrink wrap on the box before we started, but all the components are still in there.</v>
+
+00:06:28.510 --> 00:06:32.240
+<v Gavin Verhey>So what do we have here? We've got a rulebook. Have a look. Very important. Very.</v>
+
+00:06:32.250 --> 00:06:46.200
+<v Bryan Hawley>Important. So the component pieces have a lot to kind of look over in them. So they have each player is going to get one of these cards that kind of tells you what character you're playing.</v>
+
+00:06:46.280 --> 00:06:48.910
+<v Bryan Hawley>We have it's a character board. Has it's a character board.</v>
+
+00:06:48.960 --> 00:06:51.340
+<v Gavin Verhey>I hear there's pretty strong these days so.</v>
+
+00:06:51.380 --> 00:06:52.250
+<v Bryan Hawley>It's a very great I'm gonna.</v>
+
+00:06:52.260 --> 00:06:53.510
+<v Steve Sunu>Take. There's always very.</v>
+
+00:06:53.520 --> 00:06:55.850
+<v Gavin Verhey>Powerful mage and who are the four cars you get to play as?</v>
+
+00:06:55.860 --> 00:07:01.390
+<v Bryan Hawley>Brian, so we have Teferi, we have Shondra, we have JIRA and we have Karn.</v>
+
+00:07:02.360 --> 00:07:03.170
+<v Gavin Verhey>Take your pick.</v>
+
+00:07:03.240 --> 00:07:12.230
+<v Bryan Hawley>Each of them are mechanically similar, but you can kind of choose which person which planeswalker is most like you.</v>
+
+00:07:14.170 --> 00:07:20.740
+<v Gavin Verhey>Now, Brian, are there any differences to the four, the four characters? If I play Chandra, I'll get a different experience and playing with the.</v>
+
+00:07:20.750 --> 00:07:21.930
+<v Steve Sunu>Very good question, Gavin.</v>
+
+00:07:22.430 --> 00:07:37.620
+<v Bryan Hawley>No, you will not. Each one of the four is mechanically identical. You'll make the same decisions, have the same abilities, but they do like different colors, have different. Each character has its own unique story and place in magic. Explore.</v>
+
+00:07:37.670 --> 00:07:44.240
+<v Steve Sunu>So talk to me a little bit about some of the other pieces on these boards. So we have the character boards. What are these larger square pieces here?</v>
+
+00:07:44.560 --> 00:08:14.470
+<v Bryan Hawley>So kind of the main thrust of Dominaria here is a Dominaria is completing quests. So for each color and kind of each strategy and type of manna, there are public quests. The first person to complete the public quest, which in this case is to collect 5 or more Cabal tokens, which we'll get to in a moment. We'll get 10 victory points and this plaque. The second person to do it still gets something. They get less,</v>
+
+00:08:15.420 --> 00:08:17.630
+<v Bryan Hawley>but you will</v>
+
+00:08:18.920 --> 00:08:19.940
+<v Bryan Hawley>everyone will have access to these.</v>
+
+00:08:19.950 --> 00:08:26.040
+<v Steve Sunu>Quests. So I'm going to go out on a limb and say at the end of the game the person with the most victory points is the one that won the game. Yep.</v>
+
+00:08:26.050 --> 00:08:49.240
+<v Gavin Verhey>It's a strange and unusual board game ever. But, and once again, this is really highlighting kind of that Eurogame feel of we're all trying to compete to get to these quests first. We're not like directly fighting each other, not attacking each other, but we're trying to do these things simultaneously and who's going to get there first. There's a big pressure and maybe kind of like a booster draft almost. One player is going for one thing, and the other players kind of maneuver around them.</v>
+
+00:08:49.330 --> 00:09:07.970
+<v Gavin Verhey>You go for another thing. So if I see Brian's trying to get Kabal tokens to pick up Dark Conglomeration, Conglomerate Conglomeration, that word, then I might go for, I don't know, Prismatic Domain to try and get a bunch of mantlets. So it's a totally different kind of gameplay.</v>
+
+00:09:08.220 --> 00:09:14.010
+<v Steve Sunu>So we've got all these components. There are some cabal tokens on here as well. These tokens here.</v>
+
+00:09:14.300 --> 00:09:15.070
+<v Gavin Verhey>Cabal.</v>
+
+00:09:15.110 --> 00:09:19.710
+<v Bryan Hawley>One of the things that's been true of Dominaria, or at least parts of Dominaria since</v>
+
+00:09:20.200 --> 00:09:37.710
+<v Bryan Hawley>very early in magic, was the kind of shadowy organization that is the Cabal. They make an appearance here. They are up to their usual nefarious tricks. So just kind of influencing locations. In this case, they lock away manner so that it cannot be collected while they have presence in a location.</v>
+
+00:09:38.240 --> 00:09:39.210
+<v Gavin Verhey>What about jerks?</v>
+
+00:09:39.220 --> 00:09:41.190
+<v Bryan Hawley>Yeah, their thing,</v>
+
+00:09:42.530 --> 00:09:54.420
+<v Bryan Hawley>uh, and one of the kind of axes that players can try to go down is removing the Cabal fighting back against their influence and of collecting rewards for doing so.</v>
+
+00:09:54.650 --> 00:10:06.780
+<v Steve Sunu>So we're going to keep unboxing, we're going to keep describing some of the components that are in here. But if you out there in Internet land and Twitch chat land, have a question for Brian and Gavin about Heroes of Dominaria, please put in the Twitch chat. Armads are watching and we'll pass the questions on to.</v>
+
+00:10:06.790 --> 00:10:13.240
+<v Gavin Verhey>Me, and I really can't stress just how nice of these components are. They have a great heft of them. They're printed fully printed in color</v>
+
+00:10:13.310 --> 00:10:24.800
+<v Gavin Verhey>on both sides, like these, these mana pieces super cool. Like you can just like yes, use them for the game. That's what they're intended for. But you can also just put them around as decoration or whatever. They're really, really neat.</v>
+
+00:10:25.000 --> 00:10:33.570
+<v Steve Sunu>And we've got very nice, we've got a couple more boards that's some good way too. And we've got even these tokens with to represent, I'm going to guess, the different colors of mana that you can acquire.</v>
+
+00:10:34.000 --> 00:10:43.820
+<v Bryan Hawley>As the game progresses, the mana will show up around Dominaria and one of the main mechanics of the game. That has been true since the very beginning, when Peter and Rodney</v>
+
+00:10:43.890 --> 00:10:54.330
+<v Bryan Hawley>were kind of prototyping and exploring the space was the characters, through their heroes, exploring Dominaria and collecting the manna that's being generated by the land.</v>
+
+00:10:54.660 --> 00:11:14.490
+<v Gavin Verhey>Yeah, we spent ages trying all kinds of different configurations with the game, like moving a lot of pieces around, changing how it works. But the managed system kind of stayed pretty core, which makes sense. It's a huge part of Magic, and an important thing for us was coming into Heroes of Dominaria, we wanted it to still feel like Magic. Like, not like the card game Magic, but like the world of Magic. It's got artifacts,</v>
+
+00:11:14.600 --> 00:11:23.100
+<v Gavin Verhey>it's got mana, it's got a world that you recognize, it's got characters you recognize all these things that you've come to know in a board game.</v>
+
+00:11:23.310 --> 00:11:26.470
+<v Steve Sunu>So I'd love to take a look at this board because I know I was talking with</v>
+
+00:11:27.190 --> 00:11:39.620
+<v Steve Sunu>with Brian before the stream started and the people kind of got to see an image of the board, but you really get to get a good idea of what Dominaria looks like, right? And.</v>
+
+00:11:40.810 --> 00:11:42.160
+<v Bryan Hawley>What we want to bring them up.</v>
+
+00:11:42.210 --> 00:12:00.240
+<v Steve Sunu>Yeah, we can bring them back up on the screen as well. We have so many things on this table. This actually does lie flat. So I know that you mentioned, Brian, that there were a lot of subtle references both to Magic history and Dominaria history, and some of those are even on this map, right?</v>
+
+00:12:00.460 --> 00:12:02.160
+<v Bryan Hawley>So one of the things that was</v>
+
+00:12:03.530 --> 00:12:21.310
+<v Bryan Hawley>returning to non area in general and making this board game specifically gave us an opportunity to do, it's kind of look at the actual geography of Dominaria and kind of piercing together. There are lots of old maps. There is a kind of fun exploration into what</v>
+
+00:12:22.790 --> 00:12:46.580
+<v Bryan Hawley>parts of Dominaria are kind of the most iconic, which of them should be here and kind of so this map comes from another endeavor that we were doing to just kind of show what actually is Dominaria look like. What is the actual map of Dominaria? Because there are various pieces of parts of it from long ago in Magic Explore, but this one</v>
+
+00:12:47.820 --> 00:12:50.980
+<v Bryan Hawley>is kind of the map of record of what Dominaria is.</v>
+
+00:12:51.390 --> 00:12:55.480
+<v Gavin Verhey>And Ethan Fleischer did a lot of work on this, I believe, right in addition with the Magic creative team.</v>
+
+00:12:55.530 --> 00:13:17.770
+<v Bryan Hawley>Yeah, Ethan Fletcher and Kelly Diggs did a lot of very early work on kind of fleshing out what is particularly cool about different locations in Dominaria. Like many of these are very cool, like from just references on cards when you have things like Llanowar or Bogarin or Kels that have been around since Magic very early days and have very iconic cards built around</v>
+
+00:13:19.050 --> 00:13:28.500
+<v Bryan Hawley>Urborg. And like other places, some are more recent, like the Caligo Morass we recently learned is Liliana's birthplace or where she came after</v>
+
+00:13:29.940 --> 00:13:30.430
+<v Bryan Hawley>I've heard</v>
+
+00:13:31.080 --> 00:13:32.970
+<v Bryan Hawley>kind of journey with her brother.</v>
+
+00:13:33.100 --> 00:14:00.030
+<v Gavin Verhey>Yeah, I love looking at this because it's kind of a mix of like, magic trivia, right? They're like, yeah, linework. We've all heard of linear tactical Lenore elves in my day. And you go all the way back to like, Shannon and Dryads and Sewers of Estark, right? Some really, really deep cuts that are pretty fun to look at as an experienced player, which kind of mirrors what we did with the Dominaria set, right? You could, no matter how experienced, you could look at it and see a bunch of cool new things for the first time, or find those cute little references back to a time long past.</v>
+
+00:14:00.100 --> 00:14:01.350
+<v Bryan Hawley>And it was very important to us</v>
+
+00:14:01.420 --> 00:14:21.080
+<v Bryan Hawley>that you don't actually need to be able to understand any of the like. You don't need to know what Shannon is. You don't need to know the card Sewers of Estark to enjoy this game. All of the references are there, and they're definitely Easter eggs kind of sprinkled throughout the deck, still on the board and then the lore, but you don't need to know any of them.</v>
+
+00:14:21.140 --> 00:14:24.490
+<v Steve Sunu>I do want to show off some of these miniatures that come with the premium.</v>
+
+00:14:24.500 --> 00:14:25.460
+<v Gavin Verhey>Edition. These are awesome.</v>
+
+00:14:25.530 --> 00:14:31.180
+<v Steve Sunu>These are the fully painted versions that come with the premium edition. The regular edition still has these, they're just not fully painted. So</v>
+
+00:14:31.430 --> 00:14:38.930
+<v Steve Sunu>going to go and put these on the board if you guys want to place them on there. So we have a couple of questions from Twitch chat that I think some of which we can answer pretty quickly.</v>
+
+00:14:40.320 --> 00:14:48.830
+<v Steve Sunu>So the first question is, are we going to be playing a sample game? No, we will not be playing a sample game here on stream today. Or will any content creator play sample game? You should ask them.</v>
+
+00:14:50.350 --> 00:15:00.330
+<v Steve Sunu>Sure, I'm sure there's a content creator out there that would love to play a game of here's a Dominaria. So here's a question that you guys can answer. So is it more like a traditional board game or are there decks with it?</v>
+
+00:15:00.740 --> 00:15:02.190
+<v Bryan Hawley>So there are decks of cards.</v>
+
+00:15:02.680 --> 00:15:04.300
+<v Steve Sunu>But not Magic the Gathering.</v>
+
+00:15:04.310 --> 00:15:05.910
+<v Bryan Hawley>They're not Magic the Gathering cards.</v>
+
+00:15:05.980 --> 00:15:10.370
+<v Gavin Verhey>But they are very much inspired by very well known Magic cards and in some cases.</v>
+
+00:15:10.620 --> 00:15:20.490
+<v Bryan Hawley>So we have the Dominaria deck is the deck of cards that introduces some amount of randomness. It tells you where mana is being</v>
+
+00:15:20.560 --> 00:15:30.780
+<v Bryan Hawley>graded. It also shows you where the cabal shows up. So just to give a few examples. I guess it's pretty hard to see.</v>
+
+00:15:30.820 --> 00:15:32.600
+<v Steve Sunu>I think we can zoom in on the board.</v>
+
+00:15:32.610 --> 00:15:34.320
+<v Bryan Hawley>Down. Yeah, that might be worthwhile.</v>
+
+00:15:35.530 --> 00:15:51.380
+<v Bryan Hawley>So these have art from put it at the bottom corner. Yeah, that's closer to Steve. OK, so we have these different cards will show where man is being created. It will show where artifacts and kickball being created.</v>
+
+00:15:52.770 --> 00:15:55.850
+<v Bryan Hawley>Then there are also decks of quest cards.</v>
+
+00:15:57.360 --> 00:16:06.220
+<v Gavin Verhey>Look through some of these here. So yeah, you have one art for each color, right? So you can kind of get a little glance around the various locations.</v>
+
+00:16:06.610 --> 00:16:17.830
+<v Bryan Hawley>Yep, and each player's turn you'll flip some cards off of the Dominaria deck to kind of tell you how the game is progressing and give you the information you need to decide where you're going to go.</v>
+
+00:16:19.870 --> 00:16:24.740
+<v Gavin Verhey>So that's how the manager shows up. But I keep talk about these artifacts. Brian, let's show off some of these. Cool.</v>
+
+00:16:24.750 --> 00:16:25.570
+<v Bryan Hawley>Skip straight to the artifact.</v>
+
+00:16:25.580 --> 00:16:27.060
+<v Steve Sunu>Cool. Yeah, I want to see some of these.</v>
+
+00:16:27.070 --> 00:16:32.250
+<v Gavin Verhey>These are so exciting because these are really, really iconic pieces of magic history right here. Check.</v>
+
+00:16:32.260 --> 00:16:48.570
+<v Bryan Hawley>These out so the artifacts show up in a deck with this card back. If we could zoom in again and each of these artifacts are references to different cards from Magic, the trading card game, but they operate</v>
+
+00:16:48.650 --> 00:16:57.050
+<v Bryan Hawley>very differently in this world. So some of them are references to old cards that show up in the Dominaria set. I played the Blackblade Reforged. Let's see if I can get this.</v>
+
+00:16:57.640 --> 00:17:02.580
+<v Gavin Verhey>Now, if the chat was the guest, one of the most famous and well known artifacts in magic, what do you think that?</v>
+
+00:17:02.590 --> 00:17:05.630
+<v Steve Sunu>Guess I'm pretty sure Twitch chat is already exploding with</v>
+
+00:17:07.010 --> 00:17:08.790
+<v Steve Sunu>the correct answer, but let's go ahead and show them.</v>
+
+00:17:08.800 --> 00:17:14.400
+<v Bryan Hawley>Anyway, yeah, so there are some of the more powerful cards for metrics history.</v>
+
+00:17:17.170 --> 00:17:21.950
+<v Bryan Hawley>We have some that are just kind of favorites from decks around the world,</v>
+
+00:17:24.910 --> 00:17:27.400
+<v Bryan Hawley>and then we have, of course, to go along with Black Lotus.</v>
+
+00:17:27.410 --> 00:17:28.540
+<v Steve Sunu>We've got some mocks in.</v>
+
+00:17:28.630 --> 00:17:30.120
+<v Bryan Hawley>We have the full cycle of five.</v>
+
+00:17:30.130 --> 00:17:32.500
+<v Steve Sunu>Oh my goodness. Great.</v>
+
+00:17:32.510 --> 00:17:37.660
+<v Bryan Hawley>With all five blocks, and there are also other cards from just around Magic history.</v>
+
+00:17:37.700 --> 00:17:38.900
+<v Gavin Verhey>Time. Vault time.</v>
+
+00:17:38.910 --> 00:17:39.420
+<v Bryan Hawley>Vault.</v>
+
+00:17:39.510 --> 00:17:46.620
+<v Steve Sunu>So before we go any further, a lot of people in Twitch chat are asking how do you win? How do you win the game? And that's a valid question, but</v>
+
+00:17:47.980 --> 00:17:50.030
+<v Steve Sunu>at the end of the game has the most victory points.</v>
+
+00:17:50.040 --> 00:17:53.590
+<v Bryan Hawley>Right. So the number of turns the player will</v>
+
+00:17:54.700 --> 00:18:01.840
+<v Bryan Hawley>players will play is determined by the number of players in the game. So as there are fewer players, you play more turns of the game,</v>
+
+00:18:03.110 --> 00:18:13.710
+<v Bryan Hawley>and so the game will end after either 910 or 11 turns depending on how many players you're playing. And at the end of those, it is just the player with the most victory points wins.</v>
+
+00:18:13.750 --> 00:18:33.430
+<v Gavin Verhey>And there's different strategies you can take, right? You can have a strategy all about getting artifacts, or you can go around and fight the Cabal, or maybe you're all about collecting mana and completing quests, or you combine them in some way. So like in Magic, your goal is always, unless you are decking your opponent, trying to reduce their left total to 0 in this game, trying to have the most victory points. But just like in Magic, how you might play a control</v>
+
+00:18:33.520 --> 00:18:45.340
+<v Gavin Verhey>like an aggressive deck or a mid range deck. And here there's all kinds of different strategies that are good at different points of the game that you might be trying to go after. And depending on what your opponents are doing, maybe you'll pick a different one each time.</v>
+
+00:18:45.630 --> 00:19:03.340
+<v Bryan Hawley>So most of the things that you can do in the game will generate victory points in some fashion or another. For instance, artifacts you can see in the lower right hand corner. Each artifact is just worth a certain number of victory points. Time Vault is worth 4. Likelihood is worth 5 other actions that you can take, such as completing quests,</v>
+
+00:19:03.820 --> 00:19:06.070
+<v Bryan Hawley>either the public quests or.</v>
+
+00:19:06.220 --> 00:19:07.710
+<v Steve Sunu>The request from the quest deck.</v>
+
+00:19:07.780 --> 00:19:18.020
+<v Bryan Hawley>There's a quest deck which has various different quests that will send you off on different missions. Different. It will ask different things if you</v>
+
+00:19:19.450 --> 00:19:21.800
+<v Bryan Hawley>so completing these quests will provide you with victory points.</v>
+
+00:19:22.590 --> 00:19:24.460
+<v Gavin Verhey>Some of this quest cards look like Brian. Sure.</v>
+
+00:19:24.510 --> 00:19:38.220
+<v Steve Sunu>So to answer to answer another twitch chat question somebody asked, I'm guessing this is 12. It's the box actually says I believe that it's 14 and up. So age is 14 plus about how long does a game take?</v>
+
+00:19:38.470 --> 00:19:49.740
+<v Bryan Hawley>It definitely is a as with every board game, is a little bit slower the first time you play. I think that when we were first playing the game with people that have not played before, it was taking around an hour or an hour and a half.</v>
+
+00:19:50.870 --> 00:19:59.340
+<v Bryan Hawley>Once people were more experienced and we had a few games under our belt, we pretty consistently able to finish a game in about 10 or 15 minutes per player.</v>
+
+00:20:00.240 --> 00:20:12.100
+<v Gavin Verhey>Player count of course impacts that as you mentioned, right. So with four players looking at about an hour, I would say, but as people know what's going on, you cut it down. You can even play a nice little cut throughout two player game and maybe 1/2 hour or so.</v>
+
+00:20:13.030 --> 00:20:30.600
+<v Bryan Hawley>So these quests, many of them tie into a lot of the other things you can do. For instance, like the Sage of Lat Nam quest will ask you to discover 2 artifacts in the same turn, whereas Druidic Counsel is going to ask you to send here is from one location to another.</v>
+
+00:20:33.050 --> 00:20:40.020
+<v Bryan Hawley>You will get quests through various means and they are in many ways what kind of indicates the strategy that you should pursue for that game.</v>
+
+00:20:40.470 --> 00:20:41.510
+<v Steve Sunu>So</v>
+
+00:20:42.410 --> 00:21:09.710
+<v Steve Sunu>we've, we've shown pretty much everything in the box. There's some meatballs in here that you can see here that we're not, we can't unbox and we can set up the board to make it look kind of cool. But given that we've unboxed all of these things and looking at the other annex products that we've seen in the past, it really feels like Heroes of Dominaria is playing in a very different space than those other products. Was this a goal for this annex product when you started thinking about?</v>
+
+00:21:09.720 --> 00:21:12.440
+<v Gavin Verhey>It yeah very much Annex line is relatively new</v>
+
+00:21:12.510 --> 00:21:43.330
+<v Gavin Verhey>he started it with arch enemy Nicol Bolas and like anything new we want to try we want to kind of like search the space right we'll try some things that are very close to magic like our Jeremy now we'll try something that's on the other end of magic not even a full card experience, but something very different and new heroes of Dominaria and going forward. Your feedback is super, super helpful and important for this. So please go out and give it a try. Let us know what you think. Did you like it, not like it? What did you like? What would you change? And based on that, we can go forward and craft new experiences for that's going forward. And if people love</v>
+
+00:21:43.400 --> 00:21:48.520
+<v Gavin Verhey>Magic, even board games, I predict you'll see a lot more of these in the future. And I know I love this game. That's a lot of fun.</v>
+
+00:21:48.570 --> 00:21:57.390
+<v Steve Sunu>So hey guys, something that chat is wondering is about how game play progresses. What do you think would be possible for us to try to demo out like what turn might look like? Sure.</v>
+
+00:21:57.430 --> 00:21:58.020
+<v Bryan Hawley>Yeah.</v>
+
+00:21:59.270 --> 00:22:01.140
+<v Bryan Hawley>So let me hold on a second.</v>
+
+00:22:02.730 --> 00:22:04.160
+<v Bryan Hawley>Let me just tidy up some of these.</v>
+
+00:22:04.170 --> 00:22:06.060
+<v Gavin Verhey>Clean up the board a little bit. You on this player board?</v>
+
+00:22:06.930 --> 00:22:14.720
+<v Steve Sunu>So yeah, I'm getting a lot of questions about how actions are performed, dice or cards, and hopefully that will come up during this sample turn.</v>
+
+00:22:15.010 --> 00:22:15.900
+<v Gavin Verhey>No dice.</v>
+
+00:22:16.450 --> 00:22:16.740
+<v Bryan Hawley>Yep.</v>
+
+00:22:16.750 --> 00:22:19.120
+<v Steve Sunu>There goes all the cards and.</v>
+
+00:22:19.190 --> 00:22:32.800
+<v Gavin Verhey>Places we show something off really fast while Brian setting up sure, there's kind of I can talk about setting up. There you go. So there's kind of a few different extra kind of components in here. These are Manolis. There's different colors, different players, but you get to place these in locations to get permanent manner</v>
+
+00:22:32.920 --> 00:22:54.790
+<v Gavin Verhey>in that location, which is pretty nice. There are these heroes which you're of course the fairy or Chandra, Jora or Karn, but you might recruit some more heroes as you go along, which looked like these fine little nice meeples. And then these long road looking pieces are lay lines where you get to actually connect places around the map to draw mana into yourself, which is pretty exciting.</v>
+
+00:22:56.760 --> 00:22:57.380
+<v Bryan Hawley>Alright.</v>
+
+00:22:57.920 --> 00:23:02.490
+<v Gavin Verhey>So Brian, setting up the board here to kind of give you an example of how this might.</v>
+
+00:23:02.500 --> 00:23:05.710
+<v Bryan Hawley>Work So That's a Fairy has been building an impressive labeling network.</v>
+
+00:23:05.980 --> 00:23:06.390
+<v Gavin Verhey>Totally.</v>
+
+00:23:08.010 --> 00:23:23.950
+<v Gavin Verhey>Working on this board was really fun. There's Brian I'm sure still had his desk has a version with all kinds of names scribbled out and locations that changed around because we were trying to get the balance just right. But of course, we were confined by dominarian geography, so we had to carefully map out where we wanted certain things.</v>
+
+00:23:24.910 --> 00:23:25.540
+<v Gavin Verhey>It's pretty fun.</v>
+
+00:23:26.210 --> 00:23:26.620
+<v Steve Sunu>All right.</v>
+
+00:23:26.910 --> 00:23:28.140
+<v Bryan Hawley>Let's put.</v>
+
+00:23:29.270 --> 00:23:32.520
+<v Steve Sunu>So it really feels like you worked hard to capture the feel of Dominaria in this.</v>
+
+00:23:32.530 --> 00:23:34.910
+<v Gavin Verhey>Game. Ohh absolutely. We really, really wanted it.</v>
+
+00:23:35.390 --> 00:23:36.320
+<v Bryan Hawley>Just be honest. Scattered.</v>
+
+00:23:36.830 --> 00:23:37.250
+<v Gavin Verhey>Around on the.</v>
+
+00:23:37.260 --> 00:23:49.740
+<v Steve Sunu>Board for the people that are listening to the audio version of this on a podcast after the fact, I apologize that you can't see these visual aids. I definitely would encourage you to check out the replay on YouTube or twitch.tv.</v>
+
+00:23:49.750 --> 00:23:54.110
+<v Gavin Verhey>Slash, just imagine the coolest looking forward to give you've ever seen. And it's right here,</v>
+
+00:23:56.340 --> 00:23:59.310
+<v Gavin Verhey>alright. Just popping a few Pete Manner pieces around where the action is.</v>
+
+00:24:00.660 --> 00:24:04.100
+<v Steve Sunu>I think we put on the board over the character cards too, so I think.</v>
+
+00:24:04.110 --> 00:24:04.720
+<v Gavin Verhey>We need to.</v>
+
+00:24:05.630 --> 00:24:09.340
+<v Steve Sunu>Reach under here really quickly. Here we go, alright?</v>
+
+00:24:12.380 --> 00:24:12.890
+<v Gavin Verhey>Alright.</v>
+
+00:24:14.460 --> 00:24:16.180
+<v Gavin Verhey>All right, Brian, take us away.</v>
+
+00:24:16.220 --> 00:24:22.930
+<v Bryan Hawley>Great. So as the game progresses, as Kevin is kind of scattered Samana around, at the beginning of each turn,</v>
+
+00:24:24.750 --> 00:24:44.550
+<v Bryan Hawley>Dominaria deck will flip one card. So let's say that I'm taking a turn, so I have this Dominaria deck flip top the top card. So it is a this one is a Banalia which is a white card. So that will cause 1 white manna to appear on every white location.</v>
+
+00:24:44.590 --> 00:24:51.380
+<v Gavin Verhey>So I take a little white chip and be like, oh, but now it gets one, Parma gets 1, is going to get one. That's all</v>
+
+00:24:52.850 --> 00:24:53.700
+<v Gavin Verhey>three of each color.</v>
+
+00:24:55.150 --> 00:24:56.540
+<v Steve Sunu>In the Dominaria door.</v>
+
+00:24:56.610 --> 00:25:24.460
+<v Bryan Hawley>Yes, so the this also indicates that a cabal will show up on Banalia itself. So we'll need a cabal token and I'll show up on Banalia. So the cabal token will stop us from being able to collect mana in Banalia until it's finished book. So on a players turn they have they start with the ability to move twice</v>
+
+00:25:25.420 --> 00:25:47.580
+<v Bryan Hawley>and collect manna from one location. You'll only ever be able to collect manna from one location unless you have an artifact or something else that says that you can do it a second time. But as you recruit more heroes, you'll be able to move faster. So we'll imagine that I'm playing to Ferry, and so I have a hero in the Caligo Morass, and let's say that I'm also in Esterin. So</v>
+
+00:25:48.420 --> 00:26:06.290
+<v Bryan Hawley>if I wanted to, I can take my turn in any order and I can spend, I can spend mana as freely as I want. So we could imagine that I wanted to move once to Lanor, then I would collect the Manna here so I'd get 4 green mana.</v>
+
+00:26:06.540 --> 00:26:07.420
+<v Steve Sunu>Seems like a lot.</v>
+
+00:26:07.460 --> 00:26:18.850
+<v Bryan Hawley>It is a lot of choice. Trying to find locations that have a lot of extra mana on them is kind of one of the core kind of competing for resources, mechanics of the game,</v>
+
+00:26:18.960 --> 00:26:24.810
+<v Bryan Hawley>kind of trying to explore and position so that you can get as much mana as you can to fuel what you're trying to do great.</v>
+
+00:26:26.270 --> 00:26:34.440
+<v Gavin Verhey>It's interesting because sometimes we all clustered over here and then a lot of men will show up over there like over time, right, and kind of race over to get that man if it's been piling up anyway.</v>
+
+00:26:34.530 --> 00:26:47.720
+<v Bryan Hawley>Yep. So then we could say that I wanted to spend 3 of this green mana, which for each color of mana there is a different action that you can take.</v>
+
+00:26:48.960 --> 00:26:53.430
+<v Steve Sunu>Let's go ahead and I'll get another. I'll get Joy's character right so so people can see.</v>
+
+00:26:53.440 --> 00:26:55.580
+<v Gavin Verhey>It everyone. Everyone.</v>
+
+00:26:55.590 --> 00:26:57.130
+<v Steve Sunu>We zoom in on this character card.</v>
+
+00:26:57.380 --> 00:27:08.890
+<v Gavin Verhey>Yeah, everyones gonna start one of these character cards and you're going to have a bunch of abilities you can activate using your mana. You can spend your mana to use the abilities and then it lets you place things on the board or gain unlock extra stuff.</v>
+
+00:27:10.340 --> 00:27:29.910
+<v Bryan Hawley>So the each color has one ability. You can spend 4 mana of any color and 1 white manna to recruit next to your hero. You can spend 4 mana, which includes a blue to discover an artifact. Artifact will appear much the same way that Cabal token did in our sample turn.</v>
+
+00:27:30.840 --> 00:27:32.060
+<v Gavin Verhey>Can you prop it up?</v>
+
+00:27:32.510 --> 00:27:33.950
+<v Bryan Hawley>I think we still have these.</v>
+
+00:27:34.280 --> 00:27:36.470
+<v Gavin Verhey>I think it will work. There we go. Perfect.</v>
+
+00:27:36.640 --> 00:27:38.480
+<v Bryan Hawley>Let's see if that will do it.</v>
+
+00:27:41.830 --> 00:27:42.920
+<v Bryan Hawley>Yeah, great.</v>
+
+00:27:44.590 --> 00:27:54.120
+<v Bryan Hawley>And when you go to a location that has an artifact token that's been created by the Dominaria deck, you can spend some mana to discover which artifact was there.</v>
+
+00:27:54.190 --> 00:27:56.680
+<v Steve Sunu>And that just means drawing one from the top of the artifact.</v>
+
+00:27:56.690 --> 00:28:00.120
+<v Bryan Hawley>Deck. Yeah, and then you'll have access to that artifact and all of its powers.</v>
+
+00:28:02.350 --> 00:28:13.040
+<v Bryan Hawley>The black ability is defeating the Cabal. When you do that, you can just remove and capture the Cabal token that is on a space with one of your heroes.</v>
+
+00:28:14.540 --> 00:28:28.530
+<v Bryan Hawley>One nice thing about that is that because of the couple all locks away mana and you cannot collect manna from a space with a ball, it will often pile up underneath them and so if you're able to defeat them, you'll often get a large payoff of man that's been accumulating for some time.</v>
+
+00:28:28.570 --> 00:28:36.040
+<v Steve Sunu>So probably before we get back to the sample turn. So it looks like there are different tracks on each of these character cards. What do these all mean?</v>
+
+00:28:36.270 --> 00:28:39.100
+<v Bryan Hawley>So these are essentially victory point tracks. As you do,</v>
+
+00:28:40.180 --> 00:28:42.420
+<v Bryan Hawley>you perform different actions and as you</v>
+
+00:28:43.520 --> 00:28:58.890
+<v Bryan Hawley>either recruit heroes or place your monoliths or place lay lines which allow you to collect manna at range or As you defeat the Cabal, you'll fill up these tracks and they will give you victory points at the end of the game. Some of them will also give you</v>
+
+00:29:00.290 --> 00:29:12.480
+<v Bryan Hawley>things along the way. For instance, you'll get extra requests, the lay line track will give you extra mana, and the hero track will give you extra movement so you'll have more ability around the board.</v>
+
+00:29:12.530 --> 00:29:16.660
+<v Gavin Verhey>Right. And so over here you get to see the mana cost, what all those abilities</v>
+
+00:29:18.200 --> 00:29:23.120
+<v Gavin Verhey>cost to use, and then you see the various bonuses written in on each of the levels.</v>
+
+00:29:23.210 --> 00:29:25.740
+<v Steve Sunu>And the symbols all mean something.</v>
+
+00:29:25.810 --> 00:29:26.630
+<v Bryan Hawley>Yeah, they do.</v>
+
+00:29:26.670 --> 00:29:36.580
+<v Gavin Verhey>Right. So there's a symbol next to each of the mana costs, and then that corresponds to the symbol on the player board of which track you're moving. On The top would be heroes, the second one being mantlets, and so on.</v>
+
+00:29:36.870 --> 00:29:45.160
+<v Steve Sunu>So let's go back to the board. You just grabbed your just moved your hero and grabbed your 4 green manna from Lenoir.</v>
+
+00:29:45.810 --> 00:29:48.600
+<v Bryan Hawley>So then I've used one of my movements,</v>
+
+00:29:48.670 --> 00:30:08.210
+<v Bryan Hawley>I've already used my mana collection, I've spent my 3 green mana, and so I have one manner remaining. Since I don't have enough mana left to use any other plain Walker abilities, I could just move to where I want to be next turn. Let's imagine that I wanted to go to hammer him and then my turn would be over.</v>
+
+00:30:08.380 --> 00:30:10.170
+<v Gavin Verhey>And you spend that 3 Green Man to build a lay.</v>
+
+00:30:10.180 --> 00:30:11.870
+<v Bryan Hawley>Line. Yes, I did, which I forgot to place.</v>
+
+00:30:11.880 --> 00:30:12.930
+<v Gavin Verhey>Right. And how do lay lines?</v>
+
+00:30:12.940 --> 00:30:19.190
+<v Bryan Hawley>Work. So lay lines allow you to build a network of lay lines where you have kind of spread these lay lines</v>
+
+00:30:19.280 --> 00:30:44.320
+<v Bryan Hawley>to adjacent locations. If you have if you're connected to a location at range through lay lines, even if it's multiple locations away with different lines, you'll be able to collect Manna from that location. So for instance, even though I'm in Hammer Heim, if I have not collected mana that turn, I would be able to collect Manna from Tolaria W which is several spaces away on the board.</v>
+
+00:30:44.390 --> 00:30:48.940
+<v Steve Sunu>Because you can draw an unbroken line from the place that you are all the way to the cost of the.</v>
+
+00:30:49.300 --> 00:31:02.950
+<v Gavin Verhey>It kind of it increases your range. So like as the game goes along, you build up where you can collect manna from and you use these manolis to be able to permanently get manna from that location. So there's all kinds of ways you can kind of just like in Magic, build up your mana stores as the game goes.</v>
+
+00:31:03.040 --> 00:31:17.410
+<v Bryan Hawley>Yeah, there are. Also, with Leylines in particular, there are a lot of quests in the quest deck that will ask you to build lay lines and specific patterns, like forming an unbroken loop where you connect five locations that are all in a circle with each other.</v>
+
+00:31:17.420 --> 00:31:19.310
+<v Steve Sunu>Like the one that's right here</v>
+
+00:31:19.400 --> 00:31:20.580
+<v Steve Sunu>that to ferry is built.</v>
+
+00:31:20.630 --> 00:31:22.240
+<v Gavin Verhey>Yep, well done to Fairy. Well done.</v>
+
+00:31:22.310 --> 00:31:26.420
+<v Bryan Hawley>Yes, the powerful layline mage is not actually,</v>
+
+00:31:28.340 --> 00:31:37.590
+<v Bryan Hawley>and some of the other strategies have similar things. For instance, there's a quest from analysts that asks you to put one Manalith on a location of all five colors.</v>
+
+00:31:39.040 --> 00:31:52.630
+<v Bryan Hawley>And so a lot of the strategy in the game is kind of adapting to those quests that you've drawn to build your lines in a different pattern in this game than you would in the last because of the things that you're trying to accomplish.</v>
+
+00:31:52.760 --> 00:32:09.150
+<v Gavin Verhey>And a really fun part to me speaking to that is just how every game plays out a little bit differently depending on what each player does. It really changes what you want to do in the game. So the cards might show up differently. For example, maybe you play a game where a lot of white man shows up early and everyone's using their hero abilities. Or you have onwards evenly spread and we split up our</v>
+
+00:32:09.220 --> 00:32:22.560
+<v Gavin Verhey>abilities or Blue manner shows up. It's a mad rush on artifacts. Maybe there's a lot of Cabal. Maybe there's a little bit of Cabal. Maybe Steve is going to try and build off his lay lines and I'm like, Oh my gosh, like she's got the lay line thing covered. I gotta go for the ball strategy. Like there's so many different factors.</v>
+
+00:32:22.570 --> 00:32:24.100
+<v Steve Sunu>That does sound like something you and I would.</v>
+
+00:32:24.110 --> 00:32:29.430
+<v Gavin Verhey>Do Yeah, yeah, There's so many different things each time that will make you play a little differently.</v>
+
+00:32:29.470 --> 00:32:38.980
+<v Steve Sunu>So one of the things I really like about this game is it really gives me a chance to engage with Magic with some of my friends that may not be as familiar</v>
+
+00:32:39.230 --> 00:33:04.550
+<v Steve Sunu>with with Magic in terms of the card game. Like it seems like I could just sit down with this game and while we're playing, talk about what's really cool about Domino. Like that location is so cool because in the card game like Lana worlds come from there and like stuff like that. It seems like the type of thing that I would want to do with my non Magic friends. Hopefully maybe bring them into the card game a little bit more.</v>
+
+00:33:04.660 --> 00:33:09.710
+<v Bryan Hawley>Having that feeling of familiarity of like, oh, I recognize what Lanora is. I know what that means.</v>
+
+00:33:10.270 --> 00:33:19.180
+<v Bryan Hawley>Like I've heard this story about Lana, oral elves, and it means something to me. It's definitely something that we're trying to capture in this game.</v>
+
+00:33:21.740 --> 00:33:36.300
+<v Steve Sunu>So we've talked a little bit about the subtle references that you have to Magic and Dominaria history talk a little bit because it really it does feel like now that we've gone through the sample turn and we've seen the board, it feels like</v>
+
+00:33:37.800 --> 00:33:46.230
+<v Steve Sunu>it feels like what Dominaria would feel like, if that makes sense. I'm sure that was a goal for you. So I'm glad, I'm sure that me stating it is a good thing, but</v>
+
+00:33:48.080 --> 00:33:49.410
+<v Steve Sunu>how? How did you,</v>
+
+00:33:50.090 --> 00:33:57.020
+<v Steve Sunu>how did you go through the process of trying to capture that feel of what Dominaria was like, not just through theming, but through game play as well?</v>
+
+00:33:57.120 --> 00:33:59.820
+<v Bryan Hawley>So definitely one of the things that is</v>
+
+00:34:01.310 --> 00:34:31.280
+<v Bryan Hawley>long been true of Dominaria is just how much of a kind of an open world it is. Dominaria is as much defined by its kind of diversity of locations and places and characters and history and just kind of that feeling of exploration and openness. So one of the things that we really liked about the core gameplay system that Peter and Rodney came up with was just how it like how much it feels like just kind of moving around the world and kind of trying to like having your own goals,</v>
+
+00:34:31.350 --> 00:34:37.400
+<v Bryan Hawley>everyone having their own goals, and like you're trying to kind of explore and gather resources to accomplish them.</v>
+
+00:34:38.670 --> 00:34:46.290
+<v Bryan Hawley>And I think that that feeling of this is a large place where I can just kind of do what I want to do was the most important thing to capture.</v>
+
+00:34:47.620 --> 00:34:48.910
+<v Bryan Hawley>And</v>
+
+00:34:51.750 --> 00:34:54.380
+<v Bryan Hawley>I say that's the largest mechanical thing we were trying to accomplish.</v>
+
+00:34:55.860 --> 00:35:27.150
+<v Gavin Verhey>No, I mean, absolutely. The game feels like not just Dominaria to me, but like magic. You're walking around the world collecting mana, gathering powerful artifacts, and you know, so many heroes to fight by your side. Like, it feels like a lot of magic to me, flavorfully, with a whole new look at it. And one of my big excitement, exciting things about this game is that I can take it and play it with someone who doesn't normally play Magic. I have a lot of friends who love love love games but don't normally play Magic, and this is a great way to bring them into the world</v>
+
+00:35:27.260 --> 00:35:41.670
+<v Gavin Verhey>in the universe and also explains the basic concepts you'll notice on these player boards right here. These are written like mana costs. It's 4 dubbed to activate this, three and a blue to activate this, and you can kind of learn a few basics of magic as you're playing this game too, which is a nice little bonus.</v>
+
+00:35:42.880 --> 00:35:59.870
+<v Steve Sunu>I really love that we not only not only do the quest cards have match card on them in many in many instances, the art matches up with the card name in real magic. So we've got Magic the card game. We've got down this bodyguard over here, which I think is really cool. I'll put it</v>
+
+00:36:00.640 --> 00:36:07.950
+<v Steve Sunu>so don't the bodyguard, a card that Magic players are very familiar with this standard season, right? It's</v>
+
+00:36:08.450 --> 00:36:16.600
+<v Steve Sunu>it's cool that we get to use all of these things in a different way and for people to get a different look at what magic is.</v>
+
+00:36:18.080 --> 00:36:18.600
+<v Gavin Verhey>Absolutely.</v>
+
+00:36:19.620 --> 00:36:29.310
+<v Gavin Verhey>I know I had a blast working on this and we worked on it for so long. It was a great. The team was you, me, Matt Tabak and Peter Lee were the four. Pete Ingram and Pete Ingram were the.</v>
+
+00:36:29.320 --> 00:36:49.350
+<v Bryan Hawley>Four, Peter Lee was definitely heavily involved throughout the whole process and some other people from either the early design or or attached through creative Kelly Diggs was a huge resource to talking to like what could fit in Dominaria. Like what</v>
+
+00:36:49.460 --> 00:37:16.420
+<v Bryan Hawley>characters were exciting to show off? We worked extensively on the artifact deck to try and kind of match the mechanical, more mechanical designs and the more top down designs that we had. And kind of the more mechanical designs that were more there for just game play. Trying to figure out like, is there either a clean artifact that we could tie this to or is there like some small tweak that we could make so that it closely matches the flavor of the card?</v>
+
+00:37:18.290 --> 00:37:31.480
+<v Bryan Hawley>And Peter is a very experienced board game designer and was just a huge resource such as kind of a an outside perspective and one who deeply understood the game.</v>
+
+00:37:31.650 --> 00:37:39.340
+<v Gavin Verhey>And then at the end, we actually just kind of new here where we worked with Wiz kids to help create this game. Do you want to talk about that process and kind of how it all worked out? Yeah, sure.</v>
+
+00:37:40.600 --> 00:37:41.490
+<v Bryan Hawley>So</v>
+
+00:37:42.610 --> 00:37:46.550
+<v Bryan Hawley>kids is, I mean, they are also very experienced at producing games.</v>
+
+00:37:48.090 --> 00:38:06.010
+<v Bryan Hawley>OK, by the time that we had finished our design team, we had a very solid grasp of like what we wanted the mechanics to be, what we wanted the cards to do, what we wanted, like how we wanted the Manor system to work and all of that. But then there's still a lot of open questions in terms of how we</v>
+
+00:38:07.150 --> 00:38:12.200
+<v Bryan Hawley>like, how do we want to present this to people? How do we want to make it in terms of like,</v>
+
+00:38:13.400 --> 00:38:22.250
+<v Bryan Hawley>like, is there a scoring track? Is there are the character cards or like the planeswalker abilities unique? Are they, do they change between different characters?</v>
+
+00:38:23.710 --> 00:38:47.480
+<v Bryan Hawley>Sounds like what are the differences between the two player game, A3 player game of four player game. And so like, they're still kind of some fuzzier and Gray areas where we were trying to kind of work out the details of how we were going to produce it. And a lot of it was just working with them very closely on what our intentions were like, what the flavor we were trying to convey. They did a lot of work on the graphic design of the game.</v>
+
+00:38:48.800 --> 00:38:49.210
+<v Bryan Hawley>Great.</v>
+
+00:38:49.450 --> 00:38:52.580
+<v Steve Sunu>And components are all really cool. Yeah, they turned out. Really.</v>
+
+00:38:52.590 --> 00:38:56.530
+<v Bryan Hawley>Well, I'm very pleased with the components turned out, especially yes as.</v>
+
+00:38:56.540 --> 00:39:12.210
+<v Steve Sunu>We start to wrap up here final thoughts. Here's a Dominaria Brian for fans that are thinking about picking up this game, are excited about this game. What do you most want them to take away from the experience after they play a game with?</v>
+
+00:39:12.220 --> 00:39:18.570
+<v Bryan Hawley>This, I think the thing that is most exciting to me when I've seen people play this game that I would</v>
+
+00:39:18.870 --> 00:39:43.650
+<v Bryan Hawley>love and what kind of expects to see happen every time is kind of that feeling of like, oh, I tried to do this one thing. It was super cool. I got to learn some things about how artifacts work. I got to kind of build my strategy around these quests, but this other person did something also really cool. I want to try and do that and just kind of that feeling of like there's a lot of stuff to explore and a lot of things to do</v>
+
+00:39:44.860 --> 00:39:48.920
+<v Bryan Hawley>is like, I would say the thing that I most want people to take away from.</v>
+
+00:39:48.930 --> 00:40:15.550
+<v Gavin Verhey>It well in springboarding off of that, I think one of the great things about Magic is kind of that easy to learn, difficult to master thing right. And with here's a Dominaria, I totally feel that as well. Like you went through a turn there just right on your turn you get 3 things move, move, collect. That's all you have to know to do necessarily, right? And you have your abilities. But as the game goes on, you see all these cards show up. It becomes deeper and deeper and there's so much to do, but we're sitting down and teaching someone for the first time. It only took a few minutes to teach.</v>
+
+00:40:15.620 --> 00:40:23.020
+<v Gavin Verhey>Know how to play, which was awesome, and that cannot be understated. Like come on, come check this game out. You learn about the intricacies as we go along.</v>
+
+00:40:23.610 --> 00:40:45.800
+<v Steve Sunu>I'm going to review some information here so people that came late have a chance to hear it. The standard edition here is a Dominaria first of all, available December 5th. Ask your local game store about it. Standard edition is 4999 and the Premium edition is 6999. The 6999 edition comes with these prepainted figures. The figures come with all of them.</v>
+
+00:40:45.870 --> 00:41:07.070
+<v Steve Sunu>If you want them prepainted, you have to spring for the premium edition. They look really good. We actually, before we go, I know if people want to see it closer up version of it, we have some computer renderings of what they look like as well. So Sean, if you want to pull some of those up, we can definitely run through those. We've got Shandra there and then Joya,</v>
+
+00:41:09.730 --> 00:41:10.180
+<v Steve Sunu>Corn</v>
+
+00:41:11.410 --> 00:41:17.110
+<v Steve Sunu>and of course to Ferry. So those are renderings, but the mini</v>
+
+00:41:17.180 --> 00:41:22.150
+<v Steve Sunu>pictures look very, very close to that. They do. We can have them zoom in. Let's.</v>
+
+00:41:22.190 --> 00:41:28.470
+<v Gavin Verhey>Put over in this corner of the board and then maybe just zoom in on the corner. Yeah, see what they look like. Get the whole band back together over here.</v>
+
+00:41:29.400 --> 00:41:30.630
+<v Gavin Verhey>I love it, looks so good.</v>
+
+00:41:31.560 --> 00:41:34.340
+<v Steve Sunu>So we're gonna have, and Sean will cut to that in just a moment.</v>
+
+00:41:35.000 --> 00:41:35.510
+<v Steve Sunu>Here we go.</v>
+
+00:41:37.640 --> 00:41:38.430
+<v Steve Sunu>There they are.</v>
+
+00:41:40.020 --> 00:41:41.040
+<v Steve Sunu>Yeah, those look really good.</v>
+
+00:41:42.050 --> 00:41:42.660
+<v Gavin Verhey>Nice.</v>
+
+00:41:44.590 --> 00:42:01.380
+<v Steve Sunu>Brian, Gavin, thank you so much for being here. Talking about here as a Dominaria, like I said, releases December 5th. Go ask your local game store about it and they should be able to give you more information about its availability and preordering. Yeah, you can see the detail on those miniatures as Sean zooms in there for us.</v>
+
+00:42:02.260 --> 00:42:13.170
+<v Gavin Verhey>I'm just excited to play. Like I can't wait to go to my local store and just sit down with people who never played, teach them and go for a game. Like it's gonna be a blast having something on my shelf that I can pull out for years to come.</v>
+
+00:42:13.840 --> 00:42:21.760
+<v Steve Sunu>Well, thank you so much for being here, thank you for all your work on this game and looking forward for our fans to get their hands on this new experience that celebrates Dominaria.</v>
+
+00:42:22.020 --> 00:42:22.690
+<v Gavin Verhey>Thanks for having us.</v>
+
+00:42:22.700 --> 00:42:31.870
+<v Steve Sunu>Steve, absolutely. Thank you for stopping by Weekly MTG this week. You'll have one more week to go without us, unfortunately, but because we are taking a break for American Thanksgiving,</v>
+
+00:42:32.010 --> 00:42:38.100
+<v Steve Sunu>we will see you in the last week of November. And be sure to stick around for Kenji right here on twitch.tv/magic. Thanks. So.</v>
+
+00:42:38.110 --> 00:42:39.590
+<v Gavin Verhey>Much thanks everyone. Thank you.</v>

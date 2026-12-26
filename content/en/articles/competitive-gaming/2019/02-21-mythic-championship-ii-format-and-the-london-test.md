@@ -77,7 +77,7 @@ First up, we've said we'll be announcing the formats for Mythic Championships ei
 
 You can watch the announcement video below or check out the text under the video for the details of these updates.
 
-[Watch Weekly MTG: Mythic Championship London & Annualized Products from Magic on www.twitch.tv](https://www.twitch.tv/videos/384498794?tt_content=text_link&tt_medium=vod_embed)
+[Watch Weekly MTG: Mythic Championship London & Annualized Products from Magic on www.twitch.tv](https://www.twitch.tv/videos/384498794?tt_content=text_link&tt_medium=vod_embed) · [Audio and transcript](/podcasts/2d15dfb8a413eda8e44432c9ab24e0cab52b0490b9d5e3a4dc1126cfb36b9cb8)
 
 # Mythic Championship II Formats
 

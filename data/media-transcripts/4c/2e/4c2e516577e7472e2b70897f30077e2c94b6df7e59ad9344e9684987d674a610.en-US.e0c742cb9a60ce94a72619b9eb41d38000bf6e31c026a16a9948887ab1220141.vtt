@@ -1,0 +1,673 @@
+WEBVTT
+
+00:00:01.710 --> 00:00:32.120
+<v Blake Rasmussen>Hello and welcome to Weekly MTG. It's a special episode for a couple reasons. One, I say that every Week 2, Jay Parker is here from the MTGA Arena team and he's someone you're going to want to get to know and ask many questions about arena. Put your questions in chat for Jay. I've also got a bunch of questions here that are social media team has been pulling for the past week that are about arena, that are about Jay and everything in between.</v>
+
+00:00:32.300 --> 00:00:35.090
+<v Blake Rasmussen>But it's also special because we've been doing this show for a year,</v>
+
+00:00:35.880 --> 00:00:53.390
+<v Blake Rasmussen>and Steve stepped out on me this week. And so we're not really celebrating that this week. But that's OK because Jay and I are gonna spend this whole time talking about arena and all the cool things happening there and about James Self. Yeah. Jay, why are we talking to you? What's your new position? New role?</v>
+
+00:00:53.440 --> 00:01:05.920
+<v Jay Parker>So yeah, I've been with the Arena team for a while now, a little bit over 2 years, but recently I've been promoted up to be the game director for Arena and so really eager to talk to people and let</v>
+
+00:01:06.020 --> 00:01:09.780
+<v Jay Parker>everybody know, you know, a little bit more about me and a little bit more about what we've got planned for Arena.</v>
+
+00:01:09.830 --> 00:01:12.460
+<v Blake Rasmussen>OK, And So what does it mean to be game director?</v>
+
+00:01:13.050 --> 00:01:16.160
+<v Jay Parker>Basically means that it's all my problem.</v>
+
+00:01:17.790 --> 00:01:33.860
+<v Jay Parker>So it kind of just need to watch over the both the development of the game and the way that fans are reacting to it and the way that players are engaging with it and make sure that that's all going in the ways that we like. Making sure that we're getting Magic out to more players and letting them have a lot of fun with the game.</v>
+
+00:01:33.900 --> 00:01:39.780
+<v Blake Rasmussen>OK, so if anyone's angry at you for anything arena related, that's probably my fault. You probably your fault. OK, cool.</v>
+
+00:01:39.790 --> 00:01:40.960
+<v Jay Parker>Probably all my fault.</v>
+
+00:01:41.410 --> 00:01:44.320
+<v Blake Rasmussen>So in that case, why is the shuffler?</v>
+
+00:01:44.330 --> 00:01:47.160
+<v Jay Parker>Broken. Well, it's probably because you're a bad person.</v>
+
+00:01:47.290 --> 00:01:47.630
+<v Blake Rasmussen>That's</v>
+
+00:01:47.700 --> 00:01:48.060
+<v Blake Rasmussen>correct.</v>
+
+00:01:49.190 --> 00:01:58.540
+<v Jay Parker>No. We've actually spent a lot of time looking at the shuffler and as long as my draws were going well, like they were this morning, then I believe that it's perfectly fine.</v>
+
+00:01:58.870 --> 00:02:11.540
+<v Blake Rasmussen>That was a joke question by the way. We get it all the time. We got it from magic online before. And the answer we often see too is that humans are not actually very good at randomizing in real life. So when something</v>
+
+00:02:12.260 --> 00:02:13.950
+<v Blake Rasmussen>actually randomize, it doesn't</v>
+
+00:02:15.100 --> 00:02:16.480
+<v Blake Rasmussen>jive with our previous.</v>
+
+00:02:16.490 --> 00:02:30.830
+<v Jay Parker>Experience, in fact, friend of mine from a past job was delivering a paper on that very subject just the other day and he had a fun poll up on Facebook where he was asking people give a random sequence of 10</v>
+
+00:02:32.420 --> 00:02:36.500
+<v Jay Parker>coin flips. Just don't actually flip coins, just</v>
+
+00:02:37.840 --> 00:02:48.970
+<v Jay Parker>imagine what it would be. And almost everybody gave a sequence that had either 5 or 4 of each heads or tails.</v>
+
+00:02:48.980 --> 00:02:49.660
+<v Blake Rasmussen>Sure.</v>
+
+00:02:50.030 --> 00:03:00.560
+<v Jay Parker>That's not the way randomization randomization works. Yep, and as any Magic player knows, you will experience the other ends of that bell curve and get those other draws.</v>
+
+00:03:01.090 --> 00:03:02.330
+<v Blake Rasmussen>That was my experience yesterday.</v>
+
+00:03:02.340 --> 00:03:02.680
+<v Jay Parker>Where?</v>
+
+00:03:03.110 --> 00:03:07.970
+<v Blake Rasmussen>A lot, but what's your experience with magic? So you've been here for 2</v>
+
+00:03:08.040 --> 00:03:09.480
+<v Blake Rasmussen>years? Did you play Magic before?</v>
+
+00:03:09.490 --> 00:03:37.760
+<v Jay Parker>That Oh yeah, actually started playing Magic back in mid 94. Okay. Fallen Empires was the first expansion. Jesus. He kept playing mostly after I got into the game industry, I got a little bit busy for some reason. I don't really know how that happened. So I wasn't able to play nearly as much as I wanted. It's actually one of the reasons that makes me super excited to be working on Arena, because this is kind of exactly the product that I wanted that whole time.</v>
+
+00:03:38.050 --> 00:03:49.210
+<v Jay Parker>A way that made it a lot easier when I didn't have the time to get out to my legs or get friends together for a fun night. Yeah, but still a way to touch in with the game and keep being able to keep playing.</v>
+
+00:03:49.280 --> 00:03:53.470
+<v Blake Rasmussen>OK, So what were your first decks and favorite cards back then?</v>
+
+00:03:54.020 --> 00:04:08.350
+<v Jay Parker>My favorite thing back then was I loved Icy Manipulator and I really loved Icy manipulator in Royal Assassin which hardly the strongest thing but it just repeatable removal. Just</v>
+
+00:04:08.420 --> 00:04:09.020
+<v Jay Parker>give me smile.</v>
+
+00:04:09.030 --> 00:04:24.320
+<v Blake Rasmussen>Yeah, back then it was like, unbeatable. Yeah. I mean, you could sometimes kill the royal Assassin, but yeah. So how would you describe yourself? Are you a spike? Are you a timid? Do you play a lot casually? Do you play hardcore?</v>
+
+00:04:24.370 --> 00:04:38.540
+<v Jay Parker>So I'm kind of an odd duck in that equation where I really love games. I spent a lot of time playing all different kinds of games, just getting into games as much as I can,</v>
+
+00:04:38.640 --> 00:05:06.860
+<v Jay Parker>all different kinds. And so really, when it comes to Magic, like many other games, I want to fill out the mechanical space. I wanna play a little bit of everything. I wanna see how that deck works. I wanna see how this other thing works. Yeah, I wanna just get a chance to try all the cool toys, see how all the crazy combos work, see how the straightforward linear strategies play out. The weird stuff works. I kind of really just enjoy seeing all the different things that it can.</v>
+
+00:05:06.870 --> 00:05:08.620
+<v Blake Rasmussen>Do OK, so how much of your job</v>
+
+00:05:08.690 --> 00:05:09.650
+<v Blake Rasmussen>is actually,</v>
+
+00:05:11.070 --> 00:05:23.370
+<v Blake Rasmussen>and I know you're kind of leading the arena team, but how much of your job is actually playing arena that you have to sit down and be like, OK, I need to test out this thing or I need to play this interaction to make sure everything's working?</v>
+
+00:05:23.380 --> 00:05:41.020
+<v Jay Parker>There's a good bit of that, a lot of one of the things that sort of part of my role as game director is making sure that everything has the right level of final Polish and all before it goes out to players. So there's a lot of reviewing things that way. And of course we spend a lot of time at home</v>
+
+00:05:41.130 --> 00:05:42.550
+<v Jay Parker>playing it just so that I</v>
+
+00:05:43.810 --> 00:06:05.500
+<v Jay Parker>it's really easy when you're working on a game to lose sight of the way that players are interacting with the game. And so I like to spend a lot of time at home playing it as well, just so I make sure that I keep that player perspective as much in my mind as I can. Also touch in with forums and Reddit and all the other kind of social medias so that I can understand how other players are engaging with it too.</v>
+
+00:06:05.540 --> 00:06:08.590
+<v Blake Rasmussen>OK, so how long have you been making games?</v>
+
+00:06:08.910 --> 00:06:13.910
+<v Jay Parker>I've been making games for about 20 years now. OK. It started off as a programmer</v>
+
+00:06:14.240 --> 00:06:25.950
+<v Jay Parker>way back in the day and did that for five or six years, then was a designer for a long time, and then more recently it's been kind of a mix between being a designer and leading teams.</v>
+
+00:06:26.000 --> 00:06:28.940
+<v Blake Rasmussen>OK, where were you before Wizards of the Coast?</v>
+
+00:06:30.380 --> 00:06:47.230
+<v Jay Parker>Immediately before here I was working in mobile gaming with Sourdough and company in Seattle called Z2 that then got acquired by King and before that I was a couple of other companies doing console gaming, PC gaming kind of all over the space.</v>
+
+00:06:48.730 --> 00:07:15.640
+<v Blake Rasmussen>So now we're going to get into some game specifics, programming specific kind of stuff. Again, if you have questions, put them in chat. I've written down a couple so far, but I'll throw them at J so he doesn't expect them. We briefed him on these ones beforehand, so if you want to throw any curveballs, put them in chat and I will throw them right at Jay's face. Let's start with this. What has been the hardest card to implement on Arena? Certainly.</v>
+
+00:07:15.650 --> 00:07:18.870
+<v Jay Parker>One of the trickiest was nickel.</v>
+
+00:07:19.000 --> 00:07:29.460
+<v Jay Parker>All this from war, Obviously the card has a lot going on. He's got everything that every other planeswalker has going on, as long as they're on the battlefield alongside him.</v>
+
+00:07:30.730 --> 00:07:31.150
+<v Jay Parker>Image,</v>
+
+00:07:31.770 --> 00:08:03.150
+<v Jay Parker>you know, the complexities in getting the almost every aspect of the card, complexities in getting him to be performant in the 1st place, particularly when you're pulling off the Bolus J Cunning castaway combo. And so you get lots and lots of him around early on, each of them had a copy of all of the abilities that the other ones had, and then those had a copy of all the oh, I see. Yeah. Yeah. So that was something we needed to fix because that didn't really work out</v>
+
+00:08:03.220 --> 00:08:24.100
+<v Jay Parker>very well. So there's a lot that needed to happen there. For a long time, Bolus was playing ventriloquist and stealing other planes, walkers, voices when he was using their abilities because of the way that we were tagging the yellow lines onto the abilities. OK, so he would steal other people's lines, and that wasn't quite right either.</v>
+
+00:08:25.090 --> 00:08:26.200
+<v Blake Rasmussen>Might be entertaining.</v>
+
+00:08:26.210 --> 00:08:33.360
+<v Jay Parker>Yeah, yeah, it was definitely different. And then just lots of other tiny little pieces of that card that</v>
+
+00:08:34.250 --> 00:08:54.650
+<v Jay Parker>there were a lot of details to get polished off, right. Obviously he was kind of an important card to get right for this set a little bit. Yeah. Yeah. It was a little bit of a prominent member in the set and the story. And so we felt like if he had evil plans for the Gatewatch and for Ravnica and some evil plans for our dev team as well. But in the end it seems like the.</v>
+
+00:08:54.660 --> 00:08:55.560
+<v Blake Rasmussen>Good ones, everything.</v>
+
+00:08:57.260 --> 00:08:58.610
+<v Blake Rasmussen>What other cards were?</v>
+
+00:08:58.620 --> 00:09:02.810
+<v Jay Parker>Problematic. Another one from war was Finale of Promise.</v>
+
+00:09:02.860 --> 00:09:03.430
+<v Blake Rasmussen>Okay.</v>
+
+00:09:03.880 --> 00:09:27.290
+<v Jay Parker>Bolus was one of the ones that we largely saw coming. You can just read the card and we're like, OK, yeah, that's going to be a long period of time for somebody. But Finale of Promise was one that surprised us. But there was a lot of complexities, particularly with getting the multiple copies up on the stack and being able. Initially you couldn't tell which cards you were targeting for when you had multiple</v>
+
+00:09:27.430 --> 00:09:28.960
+<v Jay Parker>copies up there on the stack.</v>
+
+00:09:29.030 --> 00:09:30.080
+<v Blake Rasmussen>Ohh, sure.</v>
+
+00:09:30.150 --> 00:09:54.140
+<v Jay Parker>Just lots of other details around that card as well, making it work right, making sure that we got all the bugs ironed out and making sure that it was clear for players what they were doing at what part of the process. That was another one that we like to tease people around because we were looking over future sets. We were saying, OK, where's the hardest card? OK, well let's make sure to give that to Aaron, the same guy who had Finale of Promise, because he deserves it.</v>
+
+00:09:55.410 --> 00:09:56.430
+<v Blake Rasmussen>Nice of you.</v>
+
+00:09:57.870 --> 00:10:11.230
+<v Blake Rasmussen>What now talk a little bit about you're talking about some of these card interactions J and Nickel Bolis, Finale of Promise and Instance and sorceries. What</v>
+
+00:10:12.540 --> 00:10:18.180
+<v Blake Rasmussen>what is the games rule engine help you guys identify problematic interactions?</v>
+
+00:10:18.470 --> 00:10:24.380
+<v Jay Parker>Yeah. We're getting to a place where we can leverage that more and more. We have actually,</v>
+
+00:10:25.620 --> 00:10:55.250
+<v Jay Parker>so it's helping both us where we've got a system where the rules engine, we call it the GRE. Hmm. We'll run thousands of games each night against itself making ridiculously bad decisions. But that's fine because really what we're looking for there is having it squeeze out bugs and things like that. We'll throw all the sort of top deck lists at it and have it run through thousands of those matches every night and use that as a way to</v>
+
+00:10:55.540 --> 00:11:03.750
+<v Jay Parker>see what problems we need to get in front of. It's also been helping out more broadly around the studio. We're starting to do</v>
+
+00:11:06.110 --> 00:11:33.900
+<v Jay Parker>ingest the new sets from R&amp;D earlier and earlier in the process. And that's helping call out some places where like, hey, templating on this kind of ability changed a little bit because Jerry knows how to understand these cards but doesn't quite read this one. Was that a change that we wanted to make here for some beneficial reason? Is that something that we need to fix up in editing, things like that? So it's also helping more broadly in the studio identify different ways that we can make cards more clear and work better for players.</v>
+
+00:11:33.950 --> 00:11:34.340
+<v Blake Rasmussen>OK,</v>
+
+00:11:36.620 --> 00:11:38.990
+<v Blake Rasmussen>now let's go back to things that have caused you.</v>
+
+00:11:39.000 --> 00:11:39.750
+<v Jay Parker>Problems.</v>
+
+00:11:39.760 --> 00:11:41.450
+<v Blake Rasmussen>Yes. What about mechanics?</v>
+
+00:11:42.500 --> 00:11:57.390
+<v Jay Parker>Let's see, split cards are something that we always have a lot of fun with. OK, It always seems like we'll fix a bug and then we'll see something similar to it happened again. And we're like, wait, wait, we fixed it.</v>
+
+00:11:58.210 --> 00:12:01.920
+<v Jay Parker>We didn't check that with split cards. Ah, well, that's different.</v>
+
+00:12:03.310 --> 00:12:17.240
+<v Jay Parker>You know, it's a different time split cards need to be treated as sort of the whole card. They need to be treated as left half, right half. Lots of different ways that you have to make sure you're looking at them in the proper context. Yeah. And so that is definitely been tricky to deal with.</v>
+
+00:12:19.130 --> 00:12:47.870
+<v Jay Parker>Another one that's really sort of interesting and sort of arena specific is the all the different ways that cards can change and paper. We've got all these different cards that look different. You know, planes walkers look different than a creature that a legendary creature, etc. And in arena they look different that way as well. And all of these things can change. So you can take a planeswalker and then you activate a Sarkin and now it's a creature. And then I've</v>
+
+00:12:47.970 --> 00:13:15.460
+<v Jay Parker>made that guy, you know, legendaries and always got a different frame. Or I took a token creature that previously was a full art token, and I grafted an ability onto it. And so now he's got a text box. Yeah. And I made him legendary too. And it turns out there's a wide array of different combinations of the ways that these different abilities can interact and different ways that the card can need to look right.</v>
+
+00:13:16.940 --> 00:13:33.600
+<v Jay Parker>Been down to like getting the ordering on the pin lines just right for different kinds of lands and things like that as they shift and change what kinds of manna they can produce. There's a lot of different complexities there in keeping all of that dynamic and accurate to the well players are familiar with from the cards.</v>
+
+00:13:33.710 --> 00:13:44.030
+<v Blake Rasmussen>OK, now when you're layering those different visual effects on cards, were there any that stuck out to you as funny or entertaining? Kind of like the Nicol Bolas voice thing.</v>
+
+00:13:44.710 --> 00:13:46.080
+<v Jay Parker>Wow, We've had.</v>
+
+00:13:46.960 --> 00:14:13.290
+<v Jay Parker>There's been a lot of really weird combinations that things get to text appearing and weird random places around the card. Sometimes cards that we had a bug not too long ago where, what was it? If you took a full art token and you graphed in certain combinations of abilities onto it, then suddenly it's like, Nope, I'm just going to be a full card on the battlefield because that's how I want to be.</v>
+
+00:14:14.410 --> 00:14:18.930
+<v Jay Parker>So yeah, lots of complexities there in getting those to end up in the right place.</v>
+
+00:14:19.020 --> 00:14:19.470
+<v Blake Rasmussen>OK,</v>
+
+00:14:21.370 --> 00:14:32.260
+<v Blake Rasmussen>let's talk bugs. Yeah, what you've mentioned. You mentioned a few with the visual effects and with Nicol Bolas, but what bugs have really given you a hard time?</v>
+
+00:14:32.390 --> 00:14:51.100
+<v Jay Parker>So there's one bug that we've has come back two or three times. Luckily we're fairly certain that we squashed it for good, but the kind of ridiculous deals with the localization. So obviously we've got Arena and a wide variety of different languages. And like</v>
+
+00:14:51.170 --> 00:15:03.650
+<v Jay Parker>a lot of companies as they do this, we use Excel to manage, you know, all the different languages. So for any given string, there's 8910 different copies of it for the different languages. And Excel is usually a pretty nice tool for that, but</v>
+
+00:15:04.340 --> 00:15:12.870
+<v Jay Parker>you can run into some tricky spots, for example, when we're thinking about the text for different kinds of counters. Well, when Excel sees</v>
+
+00:15:14.410 --> 00:15:18.740
+<v Jay Parker>cell that has plus 1 + 1 in it, yeah,</v>
+
+00:15:19.580 --> 00:15:23.630
+<v Jay Parker>Excel's got thoughts about what that ought to be. It's like, hey, I can help you out.</v>
+
+00:15:23.640 --> 00:15:25.010
+<v Blake Rasmussen>Why did I +1?</v>
+
+00:15:25.060 --> 00:15:49.470
+<v Jay Parker>I know what that is. I can simplify this down. That's just the number one. Yeah. And so on multiple occasions our the text for plus 1 + 1 counters has turned into just being 1 counters. And I think it was the second or third time I saw that I chatted to one of the engineers on the team. Just flames on the side of my face and we feel like</v>
+
+00:15:49.540 --> 00:15:52.780
+<v Jay Parker>we've gotten that link so that it's never gonna come back. We've actually put in</v>
+
+00:15:54.170 --> 00:16:07.790
+<v Jay Parker>oddly large amount of logic into our lock file ingestion process to make sure that things like that can't happen, but it's just a great example of how complexity lies in interesting and unexpected places.</v>
+
+00:16:07.800 --> 00:16:12.010
+<v Blake Rasmussen>Well, especially in something that is designed to help you out and make things.</v>
+
+00:16:12.020 --> 00:16:13.390
+<v Jay Parker>Easier exactly.</v>
+
+00:16:13.400 --> 00:16:14.650
+<v Blake Rasmussen>Excel knows what you mean.</v>
+
+00:16:14.700 --> 00:16:17.030
+<v Jay Parker>Yeah, knows exactly what you wanted there.</v>
+
+00:16:18.450 --> 00:16:24.320
+<v Blake Rasmussen>How much time does it take to implement a whole card set so you can use?</v>
+
+00:16:24.370 --> 00:16:43.390
+<v Jay Parker>Ward, for example, it's a pretty big process. And WAR in particular, that was a larger set, yeah. Lots of the planes, walkers there, new things like their static abilities, just even down to the new frames for them to support the static abilities. The average set, it takes most of the time</v>
+
+00:16:44.400 --> 00:17:14.210
+<v Jay Parker>between the sets. So it's generally it's a multi month process to get the sets built. Lot of different groups involved. We've got the rules back end engineers making sure that all the rules of the game are followed properly. We've got the engineering team and the UX team that works with the presentation of the cards and the client to make sure that, hey, is your casting this card is you're using these new mechanics like when you go to proliferate, right? Using WAR as an example,</v>
+
+00:17:14.900 --> 00:17:44.740
+<v Jay Parker>you know, how do we make sure that players understand what's going on here? How do we make sure that if you're proliferating and you've got a really wide board, you don't have to click 85 different times to get all of your little SAP rulings or whatever, getting their counters properly. So lots of complexities that come in there. And of course, a huge amount of work for the art team, especially with a set like WAR with all those planes walkers, getting all of the effects across all of those planeswalkers was a really huge task. And I feel like the team pulled that off really beautifully.</v>
+
+00:17:45.440 --> 00:17:53.150
+<v Jay Parker>It's a lot of fun to play and I was very excited to see all the planeswalkers sort of be shown off in the proper glory.</v>
+
+00:17:53.200 --> 00:18:00.730
+<v Blake Rasmussen>Yeah. What set would you say of the ones that Arena has done has given you guys the most trouble?</v>
+
+00:18:01.740 --> 00:18:14.830
+<v Jay Parker>It's either WAR or Dominaria. Dominaria, of course, with all the legendaries, had a lot of stuff at uncommon that players were like, wait, wait, this isn't uncommon. And so all of that complexity is more fun for us.</v>
+
+00:18:16.010 --> 00:18:32.960
+<v Jay Parker>And then War, like I said as well, that was another one that there's just a lot going on with the set, both from particularly tricky cards. We were talking about Bolus and Finale of Promise before the different set mechanics, all the different planeswalkers, and it was</v>
+
+00:18:34.030 --> 00:18:54.560
+<v Jay Parker>culmination of a whole lot of story build up for for magic in general. And so also really wanted to set a really high bar for making sure that the the set came off really well. And we always like to throw in little touches like I'm not sure how many players have noticed, but when planeswalkers die on the war battlefield, you can actually see their spark escape and fly off into the.</v>
+
+00:18:54.570 --> 00:18:55.540
+<v Blake Rasmussen>Sky that is a really cool.</v>
+
+00:18:55.550 --> 00:18:59.800
+<v Jay Parker>Touch and so like to get into those little features as well just to help sell things.</v>
+
+00:19:00.830 --> 00:19:06.880
+<v Blake Rasmussen>All right, we've got a couple questions coming in from chat.</v>
+
+00:19:09.130 --> 00:19:32.650
+<v Blake Rasmussen>What what is the news on rotation? What's happening with rotation? Sure, that's coming up for those who are newer, maybe started playing with arena and you've never been through rotation before. So the standard format every year and the fall is time when we release the new fall set fall in the Northern Hemisphere. So that's our code name, Archery. Right now</v>
+
+00:19:34.960 --> 00:19:47.100
+<v Blake Rasmussen>Standard rotates, so a year's worth of cards rotates out of the format. They're no longer legal to play in Standard and we add a new set. So we've never dealt arenas relative that's new. So we've never dealt with the rotation.</v>
+
+00:19:48.730 --> 00:19:49.760
+<v Blake Rasmussen>What's happening?</v>
+
+00:19:49.850 --> 00:20:08.120
+<v Jay Parker>Yeah. Well, there's going to be a lot that's happening with Arena for rotation where we've got a lot of fun things planned. Don't want to get into all the details around that just yet. There'll be more stuff coming, some with M 20s launch and some shortly thereafter, but just for a couple of top lines.</v>
+
+00:20:09.610 --> 00:20:39.250
+<v Jay Parker>Of course, you're going to be keeping all of your cards. You're still gonna be able to play with all of your cards however you want to. We'll be introducing a new format for Arena when rotation hits that will allow you to continue playing with all of those other cards. And we've got a lot of other fun Surprises plans to help make sure that you get a little bit of a jump start on building out that new collection, getting into the new Standard and helping you explore some of the fun that's going to be there</v>
+
+00:20:39.620 --> 00:20:41.300
+<v Jay Parker>in that new set hits in the fall.</v>
+
+00:20:41.350 --> 00:20:56.230
+<v Blake Rasmussen>OK. And I'll add that I know I was talking to Megan and social media and communications person for Arena and the regular update with M20. There's going to be a lot more information.</v>
+
+00:20:56.240 --> 00:21:00.820
+<v Jay Parker>That's retails at that point and then more following quickly thereafter.</v>
+
+00:21:03.830 --> 00:21:12.500
+<v Blake Rasmussen>I don't know what this is referring to, but I'm gonna ask it anyway because it seems like an innocuous question. All right, what's your favorite hat to wear?</v>
+
+00:21:13.470 --> 00:21:14.450
+<v Jay Parker>I don't wear hats.</v>
+
+00:21:14.590 --> 00:21:15.220
+<v Blake Rasmussen>OK.</v>
+
+00:21:15.290 --> 00:21:16.180
+<v Jay Parker>I look terrible in a.</v>
+
+00:21:16.190 --> 00:21:24.600
+<v Blake Rasmussen>Hat I do too they don't I have I have a large head and nothing fits and then once it does we have issues pretty.</v>
+
+00:21:24.610 --> 00:21:29.060
+<v Jay Parker>Permanently. I'm wearing a hoodie but don't get along with me.</v>
+
+00:21:29.110 --> 00:21:29.880
+<v Blake Rasmussen>OK,</v>
+
+00:21:34.520 --> 00:21:37.270
+<v Blake Rasmussen>just leak the autoset name no?</v>
+
+00:21:37.620 --> 00:21:38.510
+<v Jay Parker>Archery, you just.</v>
+
+00:21:38.520 --> 00:21:42.410
+<v Blake Rasmussen>Said it, it is not called archery. That is the code name.</v>
+
+00:21:44.220 --> 00:21:53.780
+<v Blake Rasmussen>So how closely do you work with the Tabletop Studio when it comes to set design? So do they ever come to you and say we're thinking about this mechanic? What?</v>
+
+00:21:53.790 --> 00:22:08.990
+<v Jay Parker>Do you guys? Yeah, we definitely talk a lot about what mechanics are going to be in the upcoming sets, largely so that we can get ahead of some of the stuff that's gonna be trickier. We knew that we were gonna have a lot of different planes, walkers in war, for example, for a while.</v>
+
+00:22:10.370 --> 00:22:40.150
+<v Jay Parker>And so as we were working on the sets leading up, we started figuring out, hey, what kind of things are we gonna need to do in order to better support that? So for example, there are some of the improvements we made to choosing how creatures attack, right? So that when you all attack, rather than declaring everything against the player, you can select whether or not you were going for a player or playing Walker or one of the subtler features like the batch attacking. When you're declaring creatures to attack and you click on one guy, you can just click on a couple of other creatures as well</v>
+
+00:22:40.380 --> 00:23:05.660
+<v Jay Parker>and then pick your target. So you can kind of say, hey, this whole group, they're going that way. And those are some of the features that we added actually for WAR, but a good bit before WAR came out. So yeah, we talk a lot with the tabletop studio and so that we can be aware of what's coming up so that they can understand. And we can kind of talk through what kind of situations we need to be considering with the new sets and</v>
+
+00:23:06.570 --> 00:23:13.910
+<v Jay Parker>figure out how we can give the best interface onto those cards for players in Arena. Make sure that we can make it clear and work well.</v>
+
+00:23:13.960 --> 00:23:14.480
+<v Blake Rasmussen>OK,</v>
+
+00:23:15.960 --> 00:23:24.980
+<v Blake Rasmussen>question from chat. There's a couple versions of this question, so that's the generic one. When is Arena coming to other platforms?</v>
+
+00:23:25.430 --> 00:23:45.660
+<v Jay Parker>So don't have anything specific to say about that right now, but as Rosewater would say, that's a win, not an if. We are definitely interested in getting Arena out on more platforms. Basically wherever you guys want to play Magic, we want you able to play Magic. It will take some time to get there.</v>
+
+00:23:45.970 --> 00:24:05.590
+<v Jay Parker>Have worked on mobile and console and other platforms good bit in the past. So we've got a good understanding of the complexities that are involved in the space. And so we are definitely thinking in that fashion and will let players know as there's more to get directly excited about there.</v>
+
+00:24:05.640 --> 00:24:06.170
+<v Blake Rasmussen>OK</v>
+
+00:24:07.580 --> 00:24:17.820
+<v Blake Rasmussen>to do to do. Let's see. Do you have any plans on adding an option to disable all animation to make the game easier to play on not top computers?</v>
+
+00:24:17.930 --> 00:24:37.700
+<v Jay Parker>Now, the place where we want to go with that, the disabling all the animations, actually gets really rough, because if you look at what's going on with the animations, there's a lot of information that's being signaled and conveyed there as well. For example, like I was talking about making proliferate work, right? Yeah. One of the things we do differently with proliferate</v>
+
+00:24:37.770 --> 00:25:07.810
+<v Jay Parker>than most any other mechanic is proliferate basically auto selects the targets that it thinks you're probably going to want to use. Because in most cases we can be pretty sure that hey, all of your guys that can get additional beneficial counters, you probably want that to happen. And so to help make sure that it's clear in the players that is what's happening here, we've got proliferate VFX going off off of all those permanents that are targeted while you're making your selections of what's going to be proliferated. In other cases, we'll use the VFX</v>
+
+00:25:07.880 --> 00:25:37.280
+<v Jay Parker>to help clearly signal, hey, this card, doing this to that other card. So really the answer there from the Arena side is less about turning off the animations and it's more about making sure, number one, that they perform as well as possible and #2 they're not blocking game play. Sure. And definitely we listened to a lot of feedback from players. So if there are any of the animations in particular that are slowing you guys down, complain about it. And any of the places that you guys regularly complain, we'll hear</v>
+
+00:25:37.890 --> 00:25:40.170
+<v Jay Parker>and we'll continue to make improvements that way.</v>
+
+00:25:40.240 --> 00:25:51.720
+<v Blake Rasmussen>OK. Speaking of complaining about cards, yes, had a couple things on command. The Dreadhorde UI, Mm-hmm. Any changes or updates to that or?</v>
+
+00:25:54.100 --> 00:26:00.190
+<v Jay Parker>So I'm not sure exactly what the issue they're concerned about. There is, there's no but,</v>
+
+00:26:01.580 --> 00:26:31.800
+<v Jay Parker>so if you let us know what parts of that are causing problems, I know that there's some issues sometimes I'm not certain which bugs actually made it out to players and which bugs we fixed before. I know that on some of the builds that I've seen, there have been issues with it kind of flipping back and forth between graveyards as you're pulling out from different ones. So that has been fixed or will be fixed soon. OK. And anything else that's going on with Commandlet, Dreadfort, or really any other</v>
+
+00:26:31.920 --> 00:26:40.160
+<v Jay Parker>card, just let us know what kind of issues you guys are experiencing. And as I hope you guys have seen in the past, we make a priority on getting those addressed.</v>
+
+00:26:40.550 --> 00:26:48.050
+<v Blake Rasmussen>Yeah, jump in the forums. Yeah, even responding to the arena Twitter account. Yep, that'll get.</v>
+
+00:26:48.060 --> 00:27:02.100
+<v Jay Parker>Your attention feedback stuff in game as well. I know some players are sometimes dubious whether or not anybody actually reads that stuff. Trust me, they do. I do regularly. And we've got other people on the QA team,</v>
+
+00:27:02.190 --> 00:27:11.250
+<v Jay Parker>they'll run through any of the bug reports there and check out what's happening there, get those bugs into our system. So that's another great way to give us feedback as well.</v>
+
+00:27:12.520 --> 00:27:15.370
+<v Blake Rasmussen>How important is that feedback to your workflow?</v>
+
+00:27:15.380 --> 00:27:19.630
+<v Jay Parker>To creating the product it's really critical and it's really the</v>
+
+00:27:20.450 --> 00:27:50.310
+<v Jay Parker>it's really one of the things that I try to prioritize as much as we can. Obviously there's a new set that's coming out there's always a new set that's coming out so we have to put a lot of effort and emphasis into getting those new sets working well there's also new features that we're always working on improving for players, but I always try to cram as much of those fixes, as much of those improvements as possible into every build. Regularly get yelled at by our QA team and our</v>
+
+00:27:50.430 --> 00:28:20.590
+<v Jay Parker>build team about pushing things right up to the limit so that we can get that one extra fix into the build so that we can get that out to players. So yeah, getting that feedback is really critical because we really need to know there's so many different ways to play Magic. There's so many different combinations of things that can happen, and everybody's got their own different decks that they like to play, different kind of mechanics they really lean on. And so understanding where players are feeling those rough spots is really beneficial in making sure that we can send those down.</v>
+
+00:28:21.630 --> 00:28:24.540
+<v Blake Rasmussen>Speaking of feedback, where that question go</v>
+
+00:28:27.480 --> 00:28:33.710
+<v Blake Rasmussen>Will popular one of events become permanent if players demand it, kind of like Singleton has?</v>
+
+00:28:34.950 --> 00:29:05.140
+<v Jay Parker>Well, that's definitely something that we are thinking a lot about. There's a lot of complexities that come into what we have available when one of the things that we really like about the way that Arena is working right now is that you can find matches really quickly, really easily. The more different ways that we split the player base, the harder that can become. There's a lot of different factors we have to be concerned about behind the scenes, but we're definitely thinking and talking a lot about how we can make</v>
+
+00:29:05.210 --> 00:29:09.610
+<v Jay Parker>here that there are more ways for players to play Magic in the ways that they like to. Yeah.</v>
+
+00:29:11.030 --> 00:29:17.900
+<v Blake Rasmussen>We've gotten a couple variations of this question so, but I think the base question is when are friendless.</v>
+
+00:29:17.910 --> 00:29:25.680
+<v Jay Parker>Coming. That's another one that's win, not an if. And the win is, Oh my gosh, soon, really hopefully.</v>
+
+00:29:27.100 --> 00:29:33.010
+<v Jay Parker>Again, nothing specific to announce around timing, but that's one that we understand is really important.</v>
+
+00:29:34.290 --> 00:29:49.230
+<v Jay Parker>A lot of players have a lot of friends who play Magic. They want to be able to usually play Magic with those friends, and we definitely want to make that easier for players. So that's one that we're also, again, not announcing anything about any specifics, but it's one that's very high on our priority list.</v>
+
+00:29:49.270 --> 00:29:54.530
+<v Blake Rasmussen>OK, we've had a couple people asking what was in today's.</v>
+
+00:29:54.540 --> 00:29:59.030
+<v Jay Parker>Update Today's update was a couple of bug fixes.</v>
+
+00:30:00.600 --> 00:30:30.130
+<v Jay Parker>It was the a fix for one that the community is definitely let us know their feedback around with this a little buzzing sound that can get stuck on. So that's fixed in this update. OK, a couple other bug fixes, but mainly we also put out the M20 pre-order and this update. So you guys can much like you could with war get in there preorder rim 20. You can get sweet Chandra card, some of the premium art for that,</v>
+
+00:30:30.580 --> 00:30:32.590
+<v Jay Parker>and a really nice looking card back</v>
+
+00:30:33.930 --> 00:30:49.020
+<v Jay Parker>and the card back you can actually start using right away. And of course the cards will come When I'm 20 itself comes out, which will be July 2nd for Arena because releasing it right before the 4th of July didn't really seem like the best approach.</v>
+
+00:30:49.370 --> 00:30:53.790
+<v Blake Rasmussen>This office gets a little empty the day before holidays.</v>
+
+00:30:53.800 --> 00:31:04.700
+<v Jay Parker>Yeah. Well, and there's often we want to have people on hand to be able to rapidly respond right after a new build comes out so that we can make sure that anything that might have gone a little bit sideways gets addressed</v>
+
+00:31:04.770 --> 00:31:05.150
+<v Jay Parker>exactly.</v>
+
+00:31:05.190 --> 00:31:07.730
+<v Blake Rasmussen>Yep. Are you on Twitter?</v>
+
+00:31:08.840 --> 00:31:10.990
+<v Jay Parker>I am not. That is one place where I.</v>
+
+00:31:11.000 --> 00:31:14.370
+<v Blake Rasmussen>Hide. Yeah, that's is fair, but you're listening in a lot of.</v>
+
+00:31:14.380 --> 00:31:38.630
+<v Jay Parker>Absolutely. And I'm pretty active on the forums, on our Reddit, different places like that, and I communicate a lot with Megan, with Lexie, with all the other different voices that you guys do here on Twitter. We're talking multiple times a day. And so definitely I'm aware of what concerns are getting brought up in that Channel and a lot of the messaging that we're putting out on that Channel is</v>
+
+00:31:38.710 --> 00:31:39.980
+<v Jay Parker>coming from those conversations.</v>
+
+00:31:39.990 --> 00:31:43.480
+<v Blake Rasmussen>So the MPG Arena Twitter account Yep, basically is a Direct Line to.</v>
+
+00:31:43.490 --> 00:31:47.540
+<v Jay Parker>You. Yeah, absolutely. Yeah, absolutely. Things that players are talking about there, I'm definitely gonna hear about.</v>
+
+00:31:47.590 --> 00:31:50.230
+<v Blake Rasmussen>OK, let's see.</v>
+
+00:31:52.010 --> 00:31:58.500
+<v Blake Rasmussen>This is an interesting question. Are there any plans to allow changing keybinds? For example, control full control.</v>
+
+00:31:58.510 --> 00:32:03.300
+<v Jay Parker>Modes, yeah, that's absolutely one that we want to get to as well. That's</v>
+
+00:32:04.570 --> 00:32:19.280
+<v Jay Parker>something that I know can make a lot of difference in making it more comfortable and convenient for how you play a game, and that's one that has been on our list for a very long time. Some other priorities have been fighting with it, but hopefully we'll be able to get to it soon.</v>
+
+00:32:19.680 --> 00:32:20.050
+<v Blake Rasmussen>OK,</v>
+
+00:32:21.020 --> 00:32:27.170
+<v Blake Rasmussen>ohh, let's see. There are a couple of questions that are more paper questions. What about multiplayer?</v>
+
+00:32:28.020 --> 00:32:50.910
+<v Jay Parker>In terms of more than two players, that's gonna be a really big lift, yeah. It's something that we'd be really interested in doing, but there are a lot of changes from updating things on the back end to be able to properly support that from how we manage the UI. If you look at one of those pretty full board states that</v>
+
+00:32:51.010 --> 00:33:13.620
+<v Jay Parker>you can get to on Arena, there aren't that many pixels that we're not using to do a thing right. And so improving the way that the UI is laid out so that we can get four players onto a game, that'll be a little bit before we can get to something like that. Definitely a place that we'd like to go perhaps one day, but that's not something that's going to be imminent on the road map.</v>
+
+00:33:13.630 --> 00:33:19.110
+<v Blake Rasmussen>Yeah, OK. What about all human drafts?</v>
+
+00:33:20.010 --> 00:33:22.440
+<v Jay Parker>Ah, that's one that we talk a good bit about</v>
+
+00:33:23.910 --> 00:33:24.680
+<v Jay Parker>the</v>
+
+00:33:25.860 --> 00:33:30.550
+<v Jay Parker>from the ways that we're parsing the back end data, the</v>
+
+00:33:31.610 --> 00:33:59.880
+<v Jay Parker>without something like friends lists and game to be able to help better coordinate around those, they would have trouble firing off it. The rapidity that players are gonna want them to. OK. And so right now we're focusing on the draft experience that we can deliver really well on, but that's definitely something that we will be getting to in not too distant future. It's something that we have relatively high on our priority list as well as being able to get to more ways to play like that.</v>
+
+00:33:59.930 --> 00:34:01.860
+<v Blake Rasmussen>So again, not an if but a when.</v>
+
+00:34:01.930 --> 00:34:02.450
+<v Jay Parker>Yeah, it's a win.</v>
+
+00:34:02.460 --> 00:34:03.550
+<v Blake Rasmussen>There are some steps.</v>
+
+00:34:03.560 --> 00:34:04.890
+<v Jay Parker>Beforehand. Exactly.</v>
+
+00:34:04.940 --> 00:34:05.990
+<v Blake Rasmussen>It makes sense</v>
+
+00:34:07.560 --> 00:34:09.260
+<v Blake Rasmussen>do</v>
+
+00:34:09.350 --> 00:34:14.360
+<v Blake Rasmussen>with that. I don't want to say that that's all the questions there are because they've been,</v>
+
+00:34:15.540 --> 00:34:19.710
+<v Blake Rasmussen>they've been scrolling by pretty fast, but I think</v>
+
+00:34:20.460 --> 00:34:26.990
+<v Blake Rasmussen>we've gotten too most of them. How about this? What deck are you playing right now on Arena?</v>
+
+00:34:27.640 --> 00:34:31.370
+<v Jay Parker>Mostly I like to play limited on arena. Hmm,</v>
+
+00:34:32.530 --> 00:34:35.620
+<v Jay Parker>I played particularly in RNA</v>
+
+00:34:37.270 --> 00:34:57.490
+<v Jay Parker>data. Guy actually pulled some numbers and shortly after RNA sealed closed there were 23 people who had played more RNA field than I had. Jesus. So I like to play a lot of limited. I actually took the Friday after war released off so I could play a bunch of war sealed which was really fun.</v>
+
+00:34:57.500 --> 00:34:57.880
+<v Blake Rasmussen>That is.</v>
+
+00:34:57.890 --> 00:35:07.870
+<v Jay Parker>Dedicated I've taken I've gotten to take days off before to play key video game launches, but having it be the game that I'm working on, it was pretty neat. So play a lot of limited, and of course</v>
+
+00:35:07.950 --> 00:35:28.730
+<v Jay Parker>they all play whatever, whatever's working in the pool. Yeah, and constructed right now I'm playing Mardu aristocrats. OK, so Judith, cruel celebrant, some gutter bones and recently skeleton for the recursion there. Priest of the Forgotten God, some of that kind of thing. Generally, Orzhov or Golgari are gonna be the colors that I'm playing around in.</v>
+
+00:35:28.820 --> 00:35:34.930
+<v Blake Rasmussen>OK, so how often do you go to your stats guys and like, hey, tell me my winrate, how am I doing?</v>
+
+00:35:34.940 --> 00:35:38.220
+<v Jay Parker>No, I don't even want to know. I don't even want to know that kind of stuff.</v>
+
+00:35:40.270 --> 00:35:45.480
+<v Blake Rasmussen>Let's see, we answered the in game chat question a little bit ago and that's.</v>
+
+00:35:45.490 --> 00:35:54.670
+<v Jay Parker>Just like chatting with random players on Arena, that's not something that we really see happening yet, but when we get friends chatting with your friends, that's definitely gonna be a thing You'll.</v>
+
+00:35:54.680 --> 00:35:57.970
+<v Blake Rasmussen>Do Yep, Yep. All right. I think</v>
+
+00:35:59.990 --> 00:36:12.840
+<v Blake Rasmussen>that is all the questions. So thank you, Jay for coming on next week. We've got M20 previews. So yeah, so we're going to start talking about</v>
+
+00:36:13.500 --> 00:36:44.070
+<v Blake Rasmussen>Core Set 2020, which again comes to Arena on July 2nd. That's right. But you can preorder it now. That's right. So you can preorder the bundle and get the cool Shondra card. Card sells back 50 packs. It's pretty good deal. But yeah, July 2nd is when of course that 2020 comes out. Next week we're going to have Mark Heggen and Yanni Skolnick. I'm sorry if I butchered your last name. Yanni coming on to talk about Corset 2020 and we will preview a card here.</v>
+
+00:36:45.070 --> 00:36:47.690
+<v Blake Rasmussen>The week after that we're gonna have, I'll call it a,</v>
+
+00:36:48.350 --> 00:37:19.140
+<v Blake Rasmussen>a medium sized announcement. That'll be interesting. I'm not going to say anymore about it, but two weeks from now you'll definitely want to tune in for that. Steve will be back next week, so you won't have to just listen to me. There will be other people with bad puns and it's you do you. Also in the next two weeks, so not this weekend, but the following weekend starting on Friday the 21st is Mythic Championship 3, which is big for you guys. Absolutely, because that is our first Mythic Championship</v>
+
+00:37:19.220 --> 00:37:49.400
+<v Blake Rasmussen>held entirely on Arena. We did the Mythic Invitational, but this is the Mythic Championship. We've got 68 players competing for a lot of prizes and playing standard. So that's going to be exciting right here on this channel. twitch.tv, Magic, and then also The Chronicles. Events on Arena are ongoing right now. We've got a new one starting tomorrow.</v>
+
+00:37:49.480 --> 00:37:50.210
+<v Blake Rasmussen>Yeah, Yep.</v>
+
+00:37:50.880 --> 00:37:54.210
+<v Blake Rasmussen>So that is the counters format. What is the counters format?</v>
+
+00:37:54.220 --> 00:38:21.430
+<v Jay Parker>Change. It's kind of a playoff of sort of combining mechanics that are pretty close to proliferate in a mass. We had to structure them a little bit differently to make it work right as an emblem event, but it's basically playing off of that. So you'll want to have things that like to have counters and just one of our sort of different takes on constructed deck building that we like to do. Also like the Ravnica block which is going to be following it for the next chronicle.</v>
+
+00:38:21.500 --> 00:38:28.560
+<v Jay Parker>Yep. Just to give players a way to play something a little bit different. Way to see a different slice of the meta game and get the.</v>
+
+00:38:28.570 --> 00:38:30.040
+<v Blake Rasmussen>Right card styles.</v>
+
+00:38:30.050 --> 00:38:51.410
+<v Jay Parker>Yeah, absolutely. We've got some more of those stained glass planeswalkers available there and another thing to announce for the upcoming Chronicles, if players didn't see it already, listen to some feedback from players there. And we're actually reducing the top end win count from 15 to 10 to get all the rewards. So it's all the same,</v>
+
+00:38:51.510 --> 00:39:01.100
+<v Jay Parker>the rewards that you were getting across fifteen wins before, but now compressed into ten wins. So you can get through and get all the rewards a little bit more quickly, a little more easily.</v>
+
+00:39:01.140 --> 00:39:10.770
+<v Blake Rasmussen>OK, very cool. Well, thank you, Jay. Thank you everyone for tuning in. We'll be back next week. See you next week on Weekly MTG. All right.</v>

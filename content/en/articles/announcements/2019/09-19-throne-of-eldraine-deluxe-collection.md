@@ -78,7 +78,7 @@ Introducing the *Throne of Eldraine* Deluxe Collection.
 
 ![ELD Deluxe Collection](https://media.wizards.com/2019/images/daily/G6mnUHeKnD.png)
 
-We unboxed and explained the product a bit on Weekly MTG. Check out the video below to see what this collectible, premium product contains.
+We unboxed and explained the product a bit on [Weekly MTG](/podcasts/67959cbfcf9ffef7b1df5894b4f7fcedcb8822586b7ff48170b09a72b342aab0). Check out the video below to see what this collectible, premium product contains.
 
 Each Deluxe Collection—which will be available only on magicstore.wizards.com starting October 2—will contain the following, all packaged in a premium box:​
 

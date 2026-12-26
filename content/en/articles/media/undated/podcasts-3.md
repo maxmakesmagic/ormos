@@ -185,11 +185,9 @@ Aug 19 2021
 
 ##### August 19, 2021: Top 100 Creatures
 
-##### August 19, 2021: Top 100 Creatures
-
 Blake is joined by Gavin Verhey to discuss the unquestionably 100% factually correct list of the top 100 creatures from *Magic*'s history.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/weeklymtg_20210819_top100creatures.mp3) 
+[Listen and read the transcript](/podcasts/3e0a555d325e883a457a1bc6fc50bbf083ed770d672e2fb16464375ea7c5e7f8) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/weeklymtg_20210819_top100creatures.mp3)
 
 Aug 13 2021 
 
@@ -219,13 +217,11 @@ Aug 6 2021
 
 ##### August 5, 2021: Innistrad: Midnight Hunt Sneak Peek
 
-##### August 5, 2021: Innistrad: Midnight Hunt Sneak Peek
-
 44:23
 
 Get a sneak peek at what's in store with the upcoming release of *Innistrad: Midnight Hunt* in this episode of Weekly MTG.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/weeklymtg_20210805_midsneakpeek.mp3) 
+[Listen and read the transcript](/podcasts/4dbf870eacb89c5df9849cc09a8738ceeeec3bd66ace5e4dfce32b81ab133a86) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/weeklymtg_20210805_midsneakpeek.mp3)
 
 Aug 6 2021 
 
@@ -279,11 +275,9 @@ Jul 30 2021
 
 ##### July 29, 2021: Jumpstart: Historic Horizons
 
-##### July 29, 2021: Jumpstart: Historic Horizons
-
 Blake is joined by Aaron Forsythe (vice president of R&D) and Ian Adams (senior game designer for *MTG Arena*) to discuss and reveal a new packet in the upcoming *MTG Arena-*exclusive release, *Jumpstart: Historic Horizons*, before answering a host of viewer questions.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/weeklymtg_20210729_j21.mp3) 
+[Listen and read the transcript](/podcasts/f25bea6e6cd15b812b2404c937012addce813e6feec2f1297d8b399b9556a001) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/weeklymtg_20210729_j21.mp3)
 
 Jul 23 2021 
 

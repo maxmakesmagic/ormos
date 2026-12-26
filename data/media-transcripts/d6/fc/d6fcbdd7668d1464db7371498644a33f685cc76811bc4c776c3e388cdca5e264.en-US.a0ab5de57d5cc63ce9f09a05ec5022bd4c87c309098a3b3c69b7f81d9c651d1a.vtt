@@ -1,0 +1,826 @@
+WEBVTT
+
+00:00:03.290 --> 00:00:33.190
+<v Blake Rasmussen>Hello and welcome back to Weekly MTG. We have a great show for you today are doing an arena focused show and we have a lot to talk about. We've got Acoria arena events and more as you can see at the bottom. So there's more, so much more. So we've got Andy on the program today. Who's going to he, he does a lot of the event management, so he's going to talk about that. As you've</v>
+
+00:00:33.260 --> 00:00:36.960
+<v Blake Rasmussen>seen elsewhere, we're gonna have a little bit of historic news.</v>
+
+00:00:37.370 --> 00:00:44.420
+<v Steve Sunu>News about the format historic. Not necessarily like news of a historic variety, but it could be that it could be. It could be. We have no way of really knowing.</v>
+
+00:00:44.430 --> 00:00:52.290
+<v Blake Rasmussen>We don't. Yeah, and my cat's gonna sit at the door and asked to be let out. That's all going to happen on today's episode of Weekly MTG. But first</v>
+
+00:00:53.000 --> 00:00:53.710
+<v Blake Rasmussen>Steve does the.</v>
+
+00:00:53.720 --> 00:01:23.100
+<v Steve Sunu>News I do I have some news today. This week was the announcement of a of the new season of Red Bull untapped. For those of you in the no Red Bull untapped was a Magic the gathering arena a tournament played on Magic the gathering arena. It's coming back $200,000 in prize prize pool and international tournament takes place on May 16th and there are already registration for qualifiers has already started. You can go to Melee MELE dot G to sign up</v>
+
+00:01:23.170 --> 00:01:39.970
+<v Steve Sunu>for some of those qualifiers for Red Bull Untapped. It is an international tournament. You can enter, anybody can enter, so go ahead and check it out. You can also find more information on Red Bulls Gaming Portal, so check that out as well. Red Bull Untapped coming back for a second season, $200,000 prize pool. Definitely want to check that out.</v>
+
+00:01:40.260 --> 00:01:47.150
+<v Blake Rasmussen>Yeah. And I think I saw like after the even just the first two hours, there were like 500 people signed up for the qualifiers.</v>
+
+00:01:47.160 --> 00:01:53.150
+<v Steve Sunu>Already, Yeah, yeah, it's big, so. And it's all played on Magic the Gathering Arena. And we're talking, ironically, we're talking about that</v>
+
+00:01:53.220 --> 00:02:04.420
+<v Steve Sunu>program today on Weekly MTG. So that's cool. But yeah, Red Bull on top. Check it out. That's the big news from this week. So we can jump right into what it is that we're doing. And Blake, who's our guest today again.</v>
+
+00:02:04.790 --> 00:02:07.820
+<v Blake Rasmussen>His name is Andy. Andy, come on.</v>
+
+00:02:08.310 --> 00:02:09.220
+<v Steve Sunu>There he is.</v>
+
+00:02:09.290 --> 00:02:10.160
+<v Andy Clautice>I guess.</v>
+
+00:02:10.390 --> 00:02:11.240
+<v Steve Sunu>Hey, Andy, how's?</v>
+
+00:02:11.250 --> 00:02:23.980
+<v Blake Rasmussen>It going in confession time the reason I'm just calling you Andy. I don't actually know how to pronounce your last name properly and I didn't want to embarrass myself. So why don't why don't you tell us which how do you pronounce your last name and then</v>
+
+00:02:24.050 --> 00:02:25.830
+<v Blake Rasmussen>else what you actually do for Arena?</v>
+
+00:02:26.200 --> 00:02:41.190
+<v Andy Clautice>My name is Andy Clautice. I am an events designer for Arena. I work on the events team. I help schedule and plan the content for the specialty events that you see coming in and out every week on the platform.</v>
+
+00:02:41.850 --> 00:02:49.380
+<v Andy Clautice>We try to provide a lot of different variety of game modes and it's my job to try to make those as fun as possible for the players.</v>
+
+00:02:49.830 --> 00:03:12.390
+<v Steve Sunu>Well, let's talk about those events. Let's jump right into it. First of all, thanks for joining us today all the way from your from your home. Thank you for joining us. What let's talk about events. What goes into making an event on Magic the Gathering arena? Because I don't actually know. I'll be honest, I don't know what goes into it. I don't know how much planning goes into it. So I take us, take us through it. Like where does the team start? And then what goes into making an actual event come to life?</v>
+
+00:03:12.470 --> 00:03:13.170
+<v Steve Sunu>Magic Arena.</v>
+
+00:03:13.650 --> 00:03:23.800
+<v Andy Clautice>Usually starts when we are preparing the release of a new set. We deal with the calendar in approximately set sized chunks. That's where we like to begin.</v>
+
+00:03:24.690 --> 00:03:55.500
+<v Andy Clautice>There's a certain amount of time that each set will be the per meter set on Arena and in the world, so we try to schedule out week to week. What's something new and interesting that we can show people that makes use of the card from the new set or leans into themes from the new set, or is just something that people have shown that they enjoy in the past? Once we've scheduled things out, we work with a variety of the other teams in Arena to make sure that everything's functioning</v>
+
+00:03:55.570 --> 00:04:05.550
+<v Andy Clautice>exactly. We have a squad of awesome developers who can whip up new emblem effects for us to play with. Create new</v>
+
+00:04:06.620 --> 00:04:08.490
+<v Andy Clautice>event structures where.</v>
+
+00:04:08.900 --> 00:04:12.910
+<v Steve Sunu>This was not the the show that we planned at the start of the day. It was.</v>
+
+00:04:12.920 --> 00:04:23.350
+<v Blake Rasmussen>Exactly the show that we planned. This is to see who the true fans are that will stick with us through computer errors. You all passes the test.</v>
+
+00:04:23.360 --> 00:04:24.550
+<v Steve Sunu>Well done. Thank you very.</v>
+
+00:04:24.560 --> 00:04:36.890
+<v Blake Rasmussen>Much for us, because we're going to tell you things that we're not going to tell other people. And you have to now keep it between just you and us, just a few of you who are here. We're going to tell you secrets.</v>
+
+00:04:37.240 --> 00:04:37.610
+<v Steve Sunu>That's.</v>
+
+00:04:37.620 --> 00:04:39.580
+<v Blake Rasmussen>Going to tell you all the secrets, OK?</v>
+
+00:04:39.630 --> 00:05:07.690
+<v Steve Sunu>So we were we were talking about what goes into making events and there there's a big team behind it that works behind the scenes on all this stuff. Let's go through the upcoming Acoria events that are coming down the line. We have some graphics for you. Hopefully giving out the days going with technical problems. We'll we'll find out. But let's let's start off with the first Acoria event for Arena that's coming up on May 9th. This will run between May 9th and May 11th. This is called Mountains of Mana. Andy, tell us a little bit</v>
+
+00:05:07.770 --> 00:05:12.220
+<v Steve Sunu>about Mountains of Manna and sort of what it's all about, how it relates to a choreo, What's going on?</v>
+
+00:05:13.070 --> 00:05:22.170
+<v Andy Clautice>This is a format that longtime Arena players have seen before. They're going to be able to bring in any Standard deck,</v>
+
+00:05:23.160 --> 00:05:53.230
+<v Andy Clautice>but every turn, each player gets to put a treasure token into play, a token that you can sacrifice for a mana of any color. And the idea with a Coria, it's all about these big, huge monsters, these splashy effects, these gigantic multicolor cards. So what better way to move things along than just to give everybody a bunch more mana of a variety of colors? We expect the Ultimatums are going to feature heavily in this. It is going to be big and impressive</v>
+
+00:05:53.320 --> 00:06:08.970
+<v Andy Clautice>and pretty splashy. I was going to say, I like how the art for the event just tells you what you should do. Just you just Genesis Ultimatum. There are a variety of options. Some options are more correct than others. I mean.</v>
+
+00:06:09.060 --> 00:06:09.790
+<v Steve Sunu>Like it's so.</v>
+
+00:06:09.800 --> 00:06:16.820
+<v Blake Rasmussen>Cool ultimatum it's not. The Ruinous Ultimatum happens to also destroy all the treasures that your opponent would be storing.</v>
+
+00:06:16.830 --> 00:06:20.930
+<v Steve Sunu>Ohh God, we got. Let's go on to the next event to the next.</v>
+
+00:06:20.940 --> 00:06:22.290
+<v Blake Rasmussen>Event that's next level.</v>
+
+00:06:22.550 --> 00:06:23.040
+<v Steve Sunu>Next level.</v>
+
+00:06:23.320 --> 00:06:25.280
+<v Blake Rasmussen>People playing next leveling people.</v>
+
+00:06:25.990 --> 00:06:33.800
+<v Steve Sunu>We're going to the next. The next event is going to be called Battle Royale. It takes place between May 16 and May 18. Andy what's what's the deal with Battle Royale?</v>
+
+00:06:34.070 --> 00:06:53.180
+<v Andy Clautice>So this is a change of pace. You will notice across these three festival events, we try to present a variety of sort of templates with mountains of mana. You're bringing your own standard deck with this. You do not have to do that with Battle Royale. You show up, we have the deck already locked and loaded for you. This is an Omniscience.</v>
+
+00:06:53.330 --> 00:07:05.520
+<v Andy Clautice>Different people who have played our omniscience drafts in the past will remember this. You get to play all your cards for free. It is like the card omniscience. The deck that you are loading up is just full of gigantic monsters.</v>
+
+00:07:06.160 --> 00:07:06.820
+<v Andy Clautice>It is</v>
+
+00:07:07.540 --> 00:07:31.500
+<v Andy Clautice>an event where you show up, you throw these huge monsters at each other, you see who comes out on top. It is fast and furious. This is the tiniest event that I think we have ever done. It is a lot of fun. It is an absolute riot to see these gigantic cards that you usually don't see until very late in the game or haven't been played very much because they're so expensive. But now is their time to shine.</v>
+
+00:07:32.320 --> 00:07:53.920
+<v Steve Sunu>So Battle Royale, you're going to get a chance to throw some huge haymakers at everybody. It features all the science, that is to say, omniscience, omniscience, and you're going to get to play a lot of really great cards there. Third event, 3rd and final event that we're going to talk about today is Clever reflection, and that takes place between May 22nd and May 25th. What's so clever about these reflections, Andy? What's going on here?</v>
+
+00:07:54.280 --> 00:08:02.640
+<v Andy Clautice>So this event actually will take place after our May game update, which is when Historic Anthology 3 drops will be talking about that a little bit</v>
+
+00:08:02.710 --> 00:08:32.890
+<v Andy Clautice>or later. But the significant part of that is that this is when Arenas focus turns back to historic. Historic is a much bigger part of Arena during this release. So this is a historic cardpool event. You can use any cards from arena, not just standard cards. And this is an artisan event. This is again you will bring your own deck, but this has much, much easier collection requirements. So this is a lot easier for newer players to get into, whereas the Standard event with the Mountains of Mana</v>
+
+00:08:32.960 --> 00:08:47.860
+<v Andy Clautice>may require a lot more rares and mythics that not all players have. We like to spice up what we're asking of players, how much you need to invest in these events to have a really good time. This one is going to be a lot easier for people to get into and hopefully have a lot of fun.</v>
+
+00:08:48.810 --> 00:08:51.660
+<v Steve Sunu>Amazing, and I think there are some questions in.</v>
+
+00:08:51.670 --> 00:08:52.760
+<v Blake Rasmussen>General some questions.</v>
+
+00:08:52.770 --> 00:08:53.980
+<v Steve Sunu>From Stuff.</v>
+
+00:08:54.110 --> 00:09:20.180
+<v Andy Clautice>Yeah, So Andy, what do we have? What the entry is for these are, are these free? Do they cost gold? What's the story on entry? These are the same model for festival events that we've been using for the past few sets. So entry is going to be 2500 gold or 500 gems. And in each event, you can earn five of these showcase styles, the awesome alternate art pieces from Aquaria for various</v>
+
+00:09:20.280 --> 00:09:21.780
+<v Andy Clautice>mutating monsters.</v>
+
+00:09:22.820 --> 00:09:53.530
+<v Steve Sunu>OK, very cool. And so just to go back over those those events that are coming down the line, you got Mountains of Mana where you bring bring a deck and you get treasure tokens one every turn. That's from May 9th to May 11th Battle Royale. That's where we provide you a deck full of massive, massive monsters and it's an omniscience event. And then you got that's from May 16 to May 18 and Clever reflection from May 22nd to May 25th. That'll be a historic cardpool event. Andy, as part of the events team, what kind of events are the most popular on Magic?</v>
+
+00:09:53.600 --> 00:09:57.790
+<v Steve Sunu>You know, like what, what do you see having the most engagement? Like what are what's really popular?</v>
+
+00:09:57.800 --> 00:10:18.040
+<v Andy Clautice>There, so we get a variety of different players playing our events. Everybody likes different types of things, but the ones that are the most popular tend to be the ones that are experiences you've just really can't have in other ways. We recently had Cube sealed up for the first time on Arena and it was hugely popular. I played so much.</v>
+
+00:10:19.620 --> 00:10:21.040
+<v Steve Sunu>Surprising nobody.</v>
+
+00:10:21.050 --> 00:10:22.460
+<v Blake Rasmussen>So much cube sealed.</v>
+
+00:10:22.930 --> 00:10:47.900
+<v Andy Clautice>Omniscience drafts, Like I mentioned before, any kind of variant draft format often gets a lot of foot traffic. Momir, the specialty event where you discard a card to create a random creature of a certain cost. It has tons of people who really enjoy it, a lot of people who it frustrates sometimes, but it is definitely a winner when we get to run it. So</v>
+
+00:10:48.550 --> 00:11:02.180
+<v Andy Clautice>it's really the things that can't be done in other ways or you don't get to do at other times. So the omniscience event, the battle Royale event from this festival? If I had to guess, it's probably going to see the most traffic.</v>
+
+00:11:02.310 --> 00:11:19.660
+<v Steve Sunu>Awesome. You mentioned cube. I like cube. Blake likes cube. There are some people in chat that like cube. Let's talk about Cube. That is, That is an event that was really popular when we brought in Magic the Gathering Arena. What? What's the development process like for that? What? What's the process like of bringing a cube</v>
+
+00:11:19.730 --> 00:11:21.670
+<v Steve Sunu>to a platform like Magic the Gathering Arena?</v>
+
+00:11:22.350 --> 00:11:52.290
+<v Andy Clautice>So we did have to do a fair amount of technical back end. Uh, the teams, all the teams that I was talking about earlier, which maybe people caught or didn't, they all helped to make sure that we could actually run a cube the way that people expect. But a lot of the work is exactly what you or anyone else who's ever done a cube thinks about, which is what cards are you going to use? We've got several years worth of cards on Arena now. We've got some extra additions from the various historic anthologies and other</v>
+
+00:11:52.700 --> 00:12:00.390
+<v Andy Clautice>special cards that we've included. And building the cube out is just a very,</v>
+
+00:12:02.080 --> 00:12:17.990
+<v Andy Clautice>it's a dedicated process where you get to invest a lot of effort and love into the cards that you want people to get to play with and have fun with. That's got to be one of the more fun parts. Your job though, right? It is a real treat, I will not lie.</v>
+
+00:12:18.200 --> 00:12:27.550
+<v Steve Sunu>Well, you know, I was going to I was going to wait to tell people about this, but we do have something Q related that is coming to Magic the Gathering Arena. Andy, what is the that thing that's coming?</v>
+
+00:12:27.760 --> 00:12:31.420
+<v Andy Clautice>So that thing is cube draft. As mentioned, we did do Cube</v>
+
+00:12:31.510 --> 00:13:01.900
+<v Andy Clautice>sealed earlier. That was before Acoria came out, before we had player draft into the game. Now that we've got it, we're going to use it. So the next Arena Cube event is going to be Arena Cube Draft. You will sit at a table with seven other players, you will draft the deck against them, and you will get to really figure out where you want to be in that draft table. We did have conversations before this about whether we ever wanted to do queue with a bot draft and we just,</v>
+
+00:13:01.980 --> 00:13:26.190
+<v Andy Clautice>it's not worth it. We went with sealed the first time. It was really good. People really had a good time and it was as successful as we could have hoped for. But I expect that Q draft is going to be a lot more popular. We have seen that already with Aquaria coming out and offering player draft. Now, part of that was that we did give everybody a free entry into the Aquarium player draft, so</v>
+
+00:13:27.260 --> 00:13:36.870
+<v Andy Clautice>we're gonna run it back. Everybody's gonna get their first Cube draft entry for free as well, and hopefully they will get to have all the fun that we know Q can offer.</v>
+
+00:13:36.980 --> 00:13:41.850
+<v Steve Sunu>And our Cuba still is still you're not going to be able to keep the cards that you dropped afterwards still Phantom event.</v>
+
+00:13:41.860 --> 00:13:56.490
+<v Andy Clautice>Correct, That is correct. These packs are chockablock with rares. We can't give away that many cards, but the structure will be set up so that you can still win a good amount of currency. Some extra cards too to fill out your collection. It should still be a lot of fun.</v>
+
+00:13:56.560 --> 00:13:57.030
+<v Steve Sunu>So</v>
+
+00:13:57.210 --> 00:14:08.520
+<v Steve Sunu>that for those of you that missed it, it's cube Cube draft in player draft will be drafting against real people and that'll be a phantom event and you'll get to have one entry for free, correct?</v>
+
+00:14:08.690 --> 00:14:09.330
+<v Andy Clautice>That's right,</v>
+
+00:14:10.730 --> 00:14:11.890
+<v Andy Clautice>June 12.</v>
+
+00:14:11.960 --> 00:14:19.470
+<v Steve Sunu>Amazing. So what can players expect from a cube draft? Is this going to be the same cube that we saw for Cube Sealed? They're going to be tweaks. What's going?</v>
+
+00:14:19.480 --> 00:14:41.110
+<v Andy Clautice>On there are definitely changes. Obviously Aquaria has come out. We are including a whole bunch of Aquaria cards, but we're also just including some cards that we didn't think we could do in sealed. Some cards where you really have to draft a specialized deck around it. Even just a card like Benalish Marshal that costs 3 white mana to play, the chances that you're going to get</v>
+
+00:14:41.180 --> 00:14:56.710
+<v Andy Clautice>the cube sealed pool that can support something like that, it's just really low. We didn't even include it. But now that it's draft, now that you can try to draft that mono white deck and be able to support that and have that be the thing that you're doing, a lot of cards like that are now going to be in there.</v>
+
+00:14:57.950 --> 00:15:15.360
+<v Steve Sunu>Awesome. So let's move on. We're going to we're going to put a pin in this and please, if you have questions about Q, put them in chat. Blake is going to go ahead and gather those. He's continuing to watch chat. Let's talk about historic. So there are a lot of fans of historic and chat. Thank you very much.</v>
+
+00:15:15.370 --> 00:15:16.900
+<v Blake Rasmussen>For I don't think anybody wants to talk.</v>
+
+00:15:16.910 --> 00:15:18.920
+<v Steve Sunu>About I don't think anybody wants nobody.</v>
+
+00:15:18.930 --> 00:15:22.600
+<v Blake Rasmussen>Wants to. I think they want us to not for a little bit longer.</v>
+
+00:15:23.030 --> 00:15:27.910
+<v Steve Sunu>Let's let's talk about broadly about historic. So Historic is of course for people</v>
+
+00:15:27.990 --> 00:15:47.740
+<v Steve Sunu>I don't know, you know, it is the one format that is unique to Magic the Gathering Arena. It's only available on Arena, you can only play it on Arena. And it features a lot of older cards from a lot of different formats that are introduced gradually. And what is talk a little bit broadly about historic as a format and sort of the Arena teams goals behind it?</v>
+
+00:15:48.570 --> 00:16:13.170
+<v Andy Clautice>So as you said, Historic is the Arena only format. It is kind of our native non rotating format. It is every card from Arena. So it's really in a way our version of Legacy. Obviously, we are many, many years away from the number of cards in the depth of play that Paper Legacy has, but we are working our way there.</v>
+
+00:16:13.820 --> 00:16:24.030
+<v Andy Clautice>We have done Historic Anthology cards, as you mentioned, that really expand some of the possibilities and there will be a lot more additional cards coming to it</v>
+
+00:16:24.820 --> 00:16:44.520
+<v Andy Clautice>this year alone. You know, we're going to be talking about Historic Anthology 3, but we're also gonna be adding all the cards from Jumpstart in July. That's 300 new cards going straight to Historic. We'll have other remastered sets coming later down the line as part of our Pioneer push. Pioneer is definitely something that we will be getting, but</v>
+
+00:16:45.320 --> 00:17:00.660
+<v Andy Clautice>Historic is bigger than that. There's plenty of cards from the anthologies and from Jumpstart that are not going to be Pioneer legal, but will be part of Historic. It is our format that we kind of get to sculpt and make it look like something that we think is really cool.</v>
+
+00:17:01.520 --> 00:17:13.550
+<v Steve Sunu>So Historic Anthology, he mentioned that that's one of the methods that Arena has used to get more cards into this historic format in a more purposeful way. Had two installments so far, a lot of new different cards</v>
+
+00:17:14.930 --> 00:17:21.910
+<v Steve Sunu>to shake up play. How does the team go about selecting what's gonna be in these historic anthology products? What's what's the process there?</v>
+
+00:17:22.320 --> 00:17:47.220
+<v Andy Clautice>It is not totally dissimilar from, you know, building a cube. A lot of the first things that we look at are just like, what are some cool cards that we would like to include that we think are really interesting. Once we've got a big list, we start narrowing that down. We consult with the paper side of things. We talk with the people upstairs about like, OK, well, what do you think this would do in the format? Or is this going to be problematic</v>
+
+00:17:47.300 --> 00:17:52.230
+<v Andy Clautice>in terms of power level? We know that players are pretty sensitive to how much do we</v>
+
+00:17:52.840 --> 00:18:23.360
+<v Andy Clautice>disrupt things by forcing people to play with the cards that we put in versus making them a possibility. In Historic Anthology one, for instance, we included Soul Warden and Sarah Ascended. These are cards that really filled out this life gain thematic deck that wouldn't really have existed otherwise. This created a new possibility and it's a good deck. It's not the only deck going around by any means, but it is something new that wouldn't necessarily have happened otherwise. Treasure Hunt from Historic Anthology 1 is another</v>
+
+00:18:23.470 --> 00:18:30.460
+<v Andy Clautice>sweet card that people really enjoy. The people who are into Treasure Hunt decks are near and dear to my heart, certainly.</v>
+
+00:18:31.470 --> 00:18:36.820
+<v Andy Clautice>So once we've figured out what some of those cards that we like are we,</v>
+
+00:18:37.460 --> 00:18:55.450
+<v Andy Clautice>do you play test them internally? We put some time into them. Several cards have not made the cut because we think they're, you know, it's, it's a bit much, it's too disruptive. It's not right for right now. But once the cards get out in the wild, the players will really show us what's going on.</v>
+
+00:18:55.660 --> 00:19:02.370
+<v Steve Sunu>Well, Speaking of getting cards out in the wild, I think we've we've had people wait long enough to see some, some new stuff that's coming down the line.</v>
+
+00:19:03.770 --> 00:19:33.210
+<v Steve Sunu>We're gonna show some cards. Historic Anthology 3 is coming. Not only is it coming, it's coming quickly. And we'll tell you when very, very soon. But first, let's get to some some of the cards that are coming. Here's an oldie, but a goodie that some people might recognize. Sean, why don't you go ahead and put up that graphic? That's right. It's by Rexan. Obliterator coming to his erection. Obliterator. Andy, let's talk about erecting Obliterator. Oh, my God. What? What's going on? What? I mean, it's coming. It's coming to historic cards. Insane.</v>
+
+00:19:33.780 --> 00:20:03.440
+<v Andy Clautice>Well, Francine Obliterator is a card that has come up a lot in our discussions both internally and out in the wild when people talk about what cards would you want to see, and it really serves the deck that is not super prevalent in historic right now. There's not a strong mono black pillar that is really making a lot of waves, and one way to try to strengthen a pillar like that is to give them something that is just for them. This card is.</v>
+
+00:20:04.580 --> 00:20:12.420
+<v Andy Clautice>I have some memories about this card. I think a lot of other people do too, and I'm excited to see whether it can make a big splash in what we've got going on.</v>
+
+00:20:12.760 --> 00:20:34.810
+<v Steve Sunu>Well, and you can see on the on the graphic that Sean just just, I think he actually just took it off. But there are two versions of that card. There's the regular Arena version and then there's the the card style that is the extended art as well. RX Innovator going to be in Historic Anthology 3. But we're not stopping with just one card today. We have one more for you. And I think I'm just going to let it speak for itself</v>
+
+00:20:34.960 --> 00:20:55.920
+<v Steve Sunu>and put up that graphic. Put up that graphic. Ulamog the Ceaseless Hunger originally showed up in Battle for Zendikar. It's come into Historic Anthology coming to Historic. Hey, Andy, this card is ridiculous. I have, I have memories of this card, some good, some bad, depending on which side of the table I was on. What this card talked to me about it? What's going on?</v>
+
+00:20:56.330 --> 00:21:05.490
+<v Andy Clautice>So this is a card that's actually been creeping around in Arena for a little while already. It was already part of our Momir pool. So if you were playing Momir and you got up</v>
+
+00:21:05.570 --> 00:21:35.340
+<v Andy Clautice>10 mana, you could generate Ulamog, but now you're going to actually be able to put it into decks. Ulamog is obviously a huge, huge impact card if you can make the mana for it. There are ramp decks that already exist in Arena, but this is the really dedicated card for if you don't want to hedge on like, Oh well, maybe I'll end up making a medium sized crisis. Nope, Nope. We're going straight to the top. This card</v>
+
+00:21:35.570 --> 00:22:06.470
+<v Andy Clautice>is actually also part of Pioneer format, obviously, so this gives us one step closer there. We're always happy to help out in making that a little bit closer reality, but I am super excited to see how people use language in Historic. Now this we've shown 2 cards. How many cards are going to be in Historic Anthology 3, Andy, the full anthology is 27 cards. That's two more than the last time. We had a couple extras that we just really wanted to get in there at the end.</v>
+
+00:22:06.590 --> 00:22:23.630
+<v Andy Clautice>So this card, this is 27 cards, it is the same price as Historic Anthology 2. So that is 4000 gems or 25,000 gold and that will get you 4 copies of every card from the Anthology so that you can play with whatever you want to play with from it immediately.</v>
+
+00:22:24.290 --> 00:22:30.860
+<v Steve Sunu>So we have one more graphic that will tell you when you can get Historic Anthology 3. Sean put up that graphic</v>
+
+00:22:31.770 --> 00:23:02.030
+<v Steve Sunu>Historic Anthology value, that Historic 3 coming to Magic the Gathering Arena May 21st, and there are 25 other cars that you guys haven't seen yet. But we want to do something a little special with Historic Anthology this time around, and we wanted to give it its own preview season. So it's only 25 cards left, but you're going to be able to see every single card in a very special preview day on May 8th. So May 8th is Historic Anthology 3 Preview Day. You'll be able to see</v>
+
+00:23:02.100 --> 00:23:21.200
+<v Steve Sunu>them across a bunch of different channels, influencers, press, the Magic the Gathering, Arena, Twitter, etcetera. So you'll get to have that hype for preview season that we normally have for regular sets. We're really excited about it. There will be a list of where to find those previews on Daily MTG next week. Yeah. So you so you'll be able to check that.</v>
+
+00:23:21.210 --> 00:23:22.360
+<v Blake Rasmussen>Out Tuesday.</v>
+
+00:23:22.430 --> 00:23:28.640
+<v Steve Sunu>Tuesday on May, Yeah, that's May. May 5th, so May May 5th. I'm good at dates and math.</v>
+
+00:23:29.990 --> 00:23:52.230
+<v Steve Sunu>So that's, uh, that's historic Anthology 3. We're really excited about it. We're excited to have you get to see these cards and start brewing with them immediately. But you know, Andy, I know that you, we talked a lot about the features that we're bring historic, especially with Historic Anthology 3, Fire urchin Obliterator, Ulamog, the Ceaseless hunger. What other historic related features are coming up in the next game update that you can talk about?</v>
+
+00:23:52.570 --> 00:24:00.200
+<v Andy Clautice>So the May update has Historic Anthology 3. That's the beginning of our historic focus. Obviously the ranked queues will be coming back on, but as we</v>
+
+00:24:00.280 --> 00:24:21.490
+<v Andy Clautice>proceed through the rest of the year, we are going to have a lot more historic content coming up. Jumpstart, Amonkhet Remastered, Pioneer Masters and the way that we've been rotating historic and standard doesn't really make sense for the content that we're going to be putting out for the rest of the year. So that ranked queue after it comes on in the May update, it's just staying on,</v>
+
+00:24:22.320 --> 00:24:23.700
+<v Andy Clautice>it's here for for good.</v>
+
+00:24:23.800 --> 00:24:37.790
+<v Steve Sunu>You heard it here first, the the ranked queue is coming back. It's staying on all the time. So you guys will have permanent historic queues always on. Enjoy it and that'll be coming up with the May update coming down the line.</v>
+
+00:24:38.430 --> 00:24:39.310
+<v Blake Rasmussen>Chat like that?</v>
+
+00:24:39.350 --> 00:24:44.690
+<v Steve Sunu>Yeah, just exploded. Glad you got glad we were able to tell you guys.</v>
+
+00:24:44.700 --> 00:24:47.110
+<v Blake Rasmussen>Thanks for sticking with us. Like we said</v>
+
+00:24:48.500 --> 00:24:53.500
+<v Blake Rasmussen>after that, we made that decision. When Shawn's computer came down, we were like Andy, we gotta give him something.</v>
+
+00:24:53.510 --> 00:24:54.380
+<v Steve Sunu>We gotta we have they.</v>
+
+00:24:54.390 --> 00:24:59.870
+<v Blake Rasmussen>Want historic on all the time. Can you just and he was like, yeah, I got you. He didn't check with.</v>
+
+00:24:59.880 --> 00:25:02.850
+<v Andy Clautice>Anybody glass? I picked up the red phone. We made it happen.</v>
+
+00:25:02.860 --> 00:25:06.540
+<v Blake Rasmussen>We made it happen. Everyone say thank you Andy.</v>
+
+00:25:06.930 --> 00:25:18.560
+<v Steve Sunu>So we're, I'm, I'm really excited to see what people do with these cards. I'm excited for people to see the cards next week. So you'll be able to see a lot more about all the things that we talked about here today in State of the Game</v>
+
+00:25:18.640 --> 00:25:24.100
+<v Steve Sunu>for Magic the Gathering Arena when it hits on Blake went to state of the game hit believe it's May 19th.</v>
+
+00:25:24.110 --> 00:25:27.070
+<v Blake Rasmussen>To May 19th is going to be the state of the game.</v>
+
+00:25:27.080 --> 00:25:42.920
+<v Steve Sunu>Correct, right. So you'll be able to see more details on cube draft, more details on the events, more details on historic and you'll know all the cards for Historic Anthology on May 8th. So 27 cards, you've seen two of them. Sean, let's put up, let's put up those cards again, starting with the the first preview card,</v>
+
+00:25:44.640 --> 00:26:07.000
+<v Steve Sunu>hopefully. There we go. So we got this, this 4 black pip boy. It's it's a Phyrexian Obliterator. And of course, the second preview card we had today was Ulamog the Ceaseless Hunger. And both of those are available in in regular card and in showcase, sorry, card style with full extended art bleed.</v>
+
+00:26:07.820 --> 00:26:15.490
+<v Steve Sunu>So yeah, I'm sure we're going to keep people guessing. I hope that you guys are really, really excited to see the rest of Historic Anthology 3. I know I'm excited for you to see it.</v>
+
+00:26:16.930 --> 00:26:20.480
+<v Steve Sunu>Blake, do we have any questions? We're we're now in the question answer portion of.</v>
+
+00:26:20.490 --> 00:26:26.020
+<v Blake Rasmussen>You so So Andy, I'm going to preface some of these by saying I'm I'm asking</v>
+
+00:26:26.770 --> 00:26:40.360
+<v Blake Rasmussen>pretty much any question that is respectful. That does not mean you have to answer them. OK, if you if you want to say, hey, can't answer that, please, please say that. Please don't say things that you're not supposed to say just because I asked.</v>
+
+00:26:40.690 --> 00:26:47.440
+<v Steve Sunu>In this case, Ulamog the Ceaseless Hunger says destroy 2 target streams. I don't know what the other stream was, but apparently one of them was.</v>
+
+00:26:47.450 --> 00:26:49.200
+<v Blake Rasmussen>Our was our stream twice.</v>
+
+00:26:49.250 --> 00:26:50.600
+<v Steve Sunu>Yeah, that's exactly.</v>
+
+00:26:50.610 --> 00:26:51.150
+<v Andy Clautice>What it was?</v>
+
+00:26:51.370 --> 00:26:56.340
+<v Steve Sunu>One preemptively before it got revealed. We are still going to answer your questions. Thank you for putting your questions.</v>
+
+00:26:56.740 --> 00:27:27.190
+<v Blake Rasmussen>It actually gave me time to write down a bunch of questions, so that's good. That's good. OK, just in case we our stream dies again, let's just jump right into these questions. So back up to the events we started talking about, Andy, I'm taking a question from way back in the stream. Mountains of Mana, is Lavinia going to be banned? Yes. OK. We try to knock out cards that really go against the spirit of these kind of specialty events, so.</v>
+
+00:27:27.320 --> 00:27:30.730
+<v Andy Clautice>Things that just make it so you can't even use it. No, definitely not.</v>
+
+00:27:30.900 --> 00:27:31.360
+<v Blake Rasmussen>OK,</v>
+
+00:27:34.910 --> 00:27:38.850
+<v Blake Rasmussen>is there going to be an Acoria Omniscience draft?</v>
+
+00:27:39.920 --> 00:27:54.570
+<v Andy Clautice>There will not be an omniscience draft of a Courier cards, at least not while Aquaria is the front list set. If you want to draft to Korea, you can still draft normal Korea, but I would say keep your eyes open for it once we've rotated to other sets. OK.</v>
+
+00:27:55.920 --> 00:27:59.670
+<v Blake Rasmussen>Any chance of a more permanent Historic Brawl queue?</v>
+
+00:27:59.940 --> 00:28:08.970
+<v Andy Clautice>This is something that we keep our eyes on a lot. We don't have anything to announce at this time, but it's something that we're definitely aware of that there's a lot of big fans playing the game.</v>
+
+00:28:09.320 --> 00:28:10.050
+<v Blake Rasmussen>OK.</v>
+
+00:28:11.390 --> 00:28:13.800
+<v Blake Rasmussen>And kept remastered.</v>
+
+00:28:14.170 --> 00:28:15.660
+<v Steve Sunu>It is coming, We've said that.</v>
+
+00:28:15.750 --> 00:28:17.930
+<v Andy Clautice>Roman Kent Remastered.</v>
+
+00:28:18.880 --> 00:28:20.210
+<v Andy Clautice>It's going to be coming.</v>
+
+00:28:20.220 --> 00:28:21.150
+<v Steve Sunu>In the summer,</v>
+
+00:28:22.580 --> 00:28:23.970
+<v Steve Sunu>coming in the summer. Nice.</v>
+
+00:28:24.720 --> 00:28:27.530
+<v Blake Rasmussen>Does multiplayer have a future on Arena?</v>
+
+00:28:28.810 --> 00:28:36.750
+<v Andy Clautice>That is more on the tech side than I can speak to. I know that conversations happen about it with some frequency. OK.</v>
+
+00:28:38.570 --> 00:28:47.820
+<v Blake Rasmussen>So, and I, I think I just want to reiterate because I've seen this question for times when do all these historic changes happen, Historic Anthology 3, the Q turning on that sort of stuff.</v>
+
+00:28:47.890 --> 00:28:54.040
+<v Andy Clautice>That is with our May game update, which is May 21st. OK, Is that right? That is right.</v>
+
+00:28:54.110 --> 00:28:55.060
+<v Steve Sunu>OK, you did.</v>
+
+00:28:55.070 --> 00:28:56.440
+<v Blake Rasmussen>It good job.</v>
+
+00:28:58.910 --> 00:28:59.580
+<v Blake Rasmussen>Are you going to?</v>
+
+00:28:59.590 --> 00:29:06.600
+<v Andy Clautice>Be able to earn daily quests in Historic queues. The Historic Rank queues supports all of our various earn modes.</v>
+
+00:29:07.660 --> 00:29:08.870
+<v Steve Sunu>So yes, the answer is yes.</v>
+
+00:29:08.880 --> 00:29:23.450
+<v Blake Rasmussen>So yes, I, I'm, I'm really nervous about asking this question, but I've seen it a couple times and maybe from the same player, mostly because I don't understand these words, Andy, so I apologize. This may be an arena thing that I just haven't hasn't crossed my desk.</v>
+
+00:29:24.270 --> 00:29:42.110
+<v Andy Clautice>Any news on the Play Blade rework? I do not have news on that. That is the Play Blade is how you find the various game modes that you want to play in arena. And we want to kind of rehaul it, make it a little bit easier to navigate. But I do not have any news on that right now. OK.</v>
+
+00:29:43.210 --> 00:30:02.200
+<v Blake Rasmussen>I've seen a couple questions. Are there going to be? You don't have to say if there are going to now kind of undercuts the question I suppose. How about this? Do you there's a good version of it from Booze shoes? Do you plan to keep suspending unsuspending cards and historic to make it feel fresh since you have the capability of digital only format?</v>
+
+00:30:02.530 --> 00:30:12.620
+<v Andy Clautice>We definitely intend to keep doing that as a matter of course. I do not have any announcements for this patch to make, but it is absolutely still a tool in our toolbox.</v>
+
+00:30:12.710 --> 00:30:24.210
+<v Andy Clautice>We keep an eye on the format every day. There's right now a lot of different decks scrapping around at the top of Historic, so we'll kind of see how it plays out.</v>
+
+00:30:24.280 --> 00:30:25.590
+<v Blake Rasmussen>Yeah, stupid. Cruel</v>
+
+00:30:28.850 --> 00:30:31.900
+<v Blake Rasmussen>they actually be growth fair amount. But anyway, moving on.</v>
+
+00:30:33.320 --> 00:30:47.690
+<v Andy Clautice>Do you for axing Obliterator and Ulamog have Mythic rare enters the battlefield animations? We don't have special animations for these guys. Our our team is hard at work just keeping up with all of the normal sets that we put out so not.</v>
+
+00:30:47.860 --> 00:30:57.440
+<v Steve Sunu>So for people that do play historic and taking a look at the previous historic anthology and I'm pretty sure that there are not any animations for any historic anthology cards. Is that right, Andy?</v>
+
+00:30:57.620 --> 00:30:58.340
+<v Andy Clautice>That's accurate.</v>
+
+00:31:00.240 --> 00:31:16.870
+<v Blake Rasmussen>I see a couple of questions about companions that's not really Andy's area. So we're not going to ask those. OK. I, I don't know how do we feel about hints about historic cards. The answer this question if you want or not. Andy, up to you</v>
+
+00:31:18.410 --> 00:31:23.480
+<v Blake Rasmussen>any where'd it go? Any good disruption in Historic Anthology 3?</v>
+
+00:31:25.490 --> 00:31:26.310
+<v Steve Sunu>Now I'm thinking.</v>
+
+00:31:26.320 --> 00:31:29.640
+<v Andy Clautice>Because yeah, thinking through the list.</v>
+
+00:31:30.410 --> 00:31:32.280
+<v Steve Sunu>Depends on your definition of disruption.</v>
+
+00:31:32.330 --> 00:31:37.300
+<v Andy Clautice>Yeah, I might have to know comment this just because I don't feel like I can.</v>
+
+00:31:37.470 --> 00:31:39.710
+<v Blake Rasmussen>You can no comment it, yeah.</v>
+
+00:31:39.720 --> 00:31:42.420
+<v Steve Sunu>You'll find out on May. Find out on May.</v>
+
+00:31:43.930 --> 00:31:56.590
+<v Blake Rasmussen>Uh boy, Ohh, here's a here's a good question because I'm I was wondering it myself. Is there any discussion of banning Dranoff magistrate from brawl so that that is happening? Ohh, that's happening.</v>
+
+00:31:57.520 --> 00:31:58.770
+<v Steve Sunu>Discussion is happening or?</v>
+
+00:31:58.780 --> 00:32:01.590
+<v Blake Rasmussen>Discussion, OK. Discussion is happening. It's like, OK, yeah.</v>
+
+00:32:01.640 --> 00:32:05.390
+<v Andy Clautice>We were a little slow out of the gate on that one, but yes, it is happening, OK.</v>
+
+00:32:06.450 --> 00:32:07.380
+<v Blake Rasmussen>Cool, cool cool.</v>
+
+00:32:09.050 --> 00:32:10.660
+<v Blake Rasmussen>Lots of great questions, chat.</v>
+
+00:32:12.220 --> 00:32:16.270
+<v Blake Rasmussen>Let's see. Any word on a possible Ashiok avatar?</v>
+
+00:32:17.060 --> 00:32:19.450
+<v Andy Clautice>I do not have any news on that.</v>
+
+00:32:19.500 --> 00:32:33.250
+<v Steve Sunu>You can get that sweet Tamio avatar though throughout the the promo booster packs that you can get from F&amp;M at home by partnering with a local game store though. So maybe, maybe maybe someday we'll have we'll have a new avatar put in there.</v>
+
+00:32:34.380 --> 00:32:35.540
+<v Steve Sunu>That'd be cool. I would.</v>
+
+00:32:35.550 --> 00:32:38.270
+<v Blake Rasmussen>Love that. Yeah. Yeah. All right, Let's see.</v>
+
+00:32:40.640 --> 00:32:46.470
+<v Blake Rasmussen>Do to do to do. I'm trying to keep these to Andy's area of expertise.</v>
+
+00:32:47.650 --> 00:32:59.040
+<v Blake Rasmussen>Well, how about this? Will there be human drafts for other standard legal sets? So they were just introduced with the Coria. Will we do them with other sets that have already come out? Oh.</v>
+
+00:33:00.380 --> 00:33:23.680
+<v Andy Clautice>They don't know what our schedule is like for back listed sets. Obviously every time a new set comes out, you know when M 21 comes out or whatnot, we will have player drafts in premier draft, in quick draft, just the same as not quick draft in traditional draft, the same as we do right now for Aquaria. I don't know what our plans are for back listed sets.</v>
+
+00:33:26.560 --> 00:33:45.070
+<v Blake Rasmussen>OK. I'm going to ask this question though it might be too far out for you to answer, Andy. So, but it's a good question. With Pioneer Masters coming out later this year, will it be differentiated from his, it's jumping will be differentiated from historic in the Oh my God, in the fact that has cards that are not in Pioneer. If So, what then happens to historic?</v>
+
+00:33:46.230 --> 00:33:48.210
+<v Blake Rasmussen>So basically, what happens to Historic</v>
+
+00:33:48.990 --> 00:33:50.860
+<v Blake Rasmussen>once Arena catches up to Pioneer?</v>
+
+00:33:52.330 --> 00:34:10.910
+<v Andy Clautice>That's will exist. Even right now there's cards in Historic that will not be legal in Pioneer. Once it eventually comes to Arena, we will carry both formats. You know, they will both be available and have different metas going on, different players probably dedicated to each one. But yeah, they'll both be.</v>
+
+00:34:10.920 --> 00:34:12.200
+<v Blake Rasmussen>There, OK,</v>
+
+00:34:13.710 --> 00:34:15.550
+<v Blake Rasmussen>Umm</v>
+
+00:34:16.640 --> 00:34:20.230
+<v Blake Rasmussen>that is. And think that's really Andy's area.</v>
+
+00:34:22.570 --> 00:34:34.190
+<v Blake Rasmussen>Are there any new keywords on cards that will come to Historic Anthology 3? So there would be, there would be no, there would be no new keywords because they're all cars that exist reprints.</v>
+
+00:34:34.200 --> 00:34:35.140
+<v Andy Clautice>Magic.</v>
+
+00:34:35.810 --> 00:34:37.540
+<v Blake Rasmussen>Just not on Arena yet.</v>
+
+00:34:37.550 --> 00:34:39.820
+<v Andy Clautice>Yeah, if you're asking if there's.</v>
+
+00:34:40.940 --> 00:34:42.950
+<v Steve Sunu>Keywords that do not exist yet in this.</v>
+
+00:34:42.960 --> 00:34:44.620
+<v Blake Rasmussen>PR way out of that question.</v>
+
+00:34:44.630 --> 00:34:45.270
+<v Andy Clautice>Yeah.</v>
+
+00:34:45.940 --> 00:34:46.690
+<v Blake Rasmussen>You can yell at me.</v>
+
+00:34:46.700 --> 00:34:52.270
+<v Andy Clautice>Later Twitter, I would just be ready to check things out on May 8th.</v>
+
+00:34:53.570 --> 00:34:59.510
+<v Steve Sunu>You're gonna you're gonna see every single card on May 8th. It's it's only about a week chat so you could see every single card on May.</v>
+
+00:34:59.520 --> 00:35:23.510
+<v Andy Clautice>8th, what is the goal for the pace of, I think they said historically master, but I think historic Anthology, yeah. Is there any goal on pace? So we like to do 1 historic content drop during each set cycle. So right now we're during the Aquarius set, we're doing Historic Anthology 3 for the rest of this year. Those drops, those content drops,</v>
+
+00:35:23.600 --> 00:35:35.480
+<v Andy Clautice>are taken up by Jumpstart, by Amonkhet Remastered, and by Pioneer Masters. So the next anthology is probably not going.</v>
+
+00:35:35.490 --> 00:35:36.980
+<v Blake Rasmussen>To be for a little while, OK.</v>
+
+00:35:39.170 --> 00:35:41.860
+<v Steve Sunu>All right, what else we got, Blake? Anything else?</v>
+
+00:35:41.900 --> 00:35:49.230
+<v Blake Rasmussen>Oh man, there's so many questions. I'm I'm trying to keep up with it. What will be the entry fee for cube draft?</v>
+
+00:35:50.640 --> 00:35:52.920
+<v Andy Clautice>We do not have that to announce yet.</v>
+
+00:35:52.980 --> 00:35:53.630
+<v Blake Rasmussen>OK.</v>
+
+00:35:54.440 --> 00:35:57.330
+<v Steve Sunu>You will. You will find out with the state of the game on May 19th.</v>
+
+00:35:58.990 --> 00:36:04.300
+<v Blake Rasmussen>Anymore plans for avatars released in the normal shop instead of just mastery passes?</v>
+
+00:36:04.370 --> 00:36:05.980
+<v Andy Clautice>I do not know actually.</v>
+
+00:36:06.070 --> 00:36:06.450
+<v Blake Rasmussen>OK,</v>
+
+00:36:07.370 --> 00:36:11.340
+<v Blake Rasmussen>that's OK. You don't have all the jobs. You can't know all the things</v>
+
+00:36:12.880 --> 00:36:19.010
+<v Blake Rasmussen>here. See if you you may or may not want to answer this question, but it's a question again. I'm just going to keep prompting.</v>
+
+00:36:19.020 --> 00:36:20.890
+<v Steve Sunu>Every good questions.</v>
+
+00:36:21.130 --> 00:36:26.960
+<v Blake Rasmussen>Any examples of cards that were cut from Historic Anthology 1, two or three?</v>
+
+00:36:28.590 --> 00:36:39.060
+<v Steve Sunu>I think the answer, the answer is probably there's a good, but like also those cards might come to historic at some point, so we probably don't really want to talk about them just in case they do, right?</v>
+
+00:36:39.100 --> 00:36:45.340
+<v Andy Clautice>I mean, they can be cut now but still make the cut later, right?</v>
+
+00:36:45.750 --> 00:36:46.460
+<v Steve Sunu>That's the thing.</v>
+
+00:36:46.470 --> 00:36:46.780
+<v Andy Clautice>Right.</v>
+
+00:36:48.380 --> 00:37:02.940
+<v Andy Clautice>So this is not to say that this card or a card like it will never come to Historic, certainly, but a card that we considered and did not do this time was Wildfire. The big red spell deals a bunch of damage. Sacrifice a bunch of lands.</v>
+
+00:37:04.450 --> 00:37:06.680
+<v Blake Rasmussen>Like I just put it in the commander deck.</v>
+
+00:37:06.690 --> 00:37:09.310
+<v Steve Sunu>Like the blackest red card? Oh my God.</v>
+
+00:37:12.300 --> 00:37:19.930
+<v Andy Clautice>Yeah, we looked at it. It's very disruptive in a lot of ways and we decided it wasn't really the time for it.</v>
+
+00:37:20.420 --> 00:37:30.740
+<v Blake Rasmussen>Yeah, that's fair. I just jammed it in a commander deck because it makes you sacrifice for lands, which goes really well with Core Volt. And I was just, you know, was a thing.</v>
+
+00:37:32.210 --> 00:37:40.250
+<v Steve Sunu>I remember I have fond memories of playing Wildfire in Powered Cube back when that card was in cubes. That so gross, so disgusting.</v>
+
+00:37:41.720 --> 00:37:43.470
+<v Steve Sunu>What else we got Blake? Anything else in chat?</v>
+
+00:37:45.280 --> 00:37:59.750
+<v Blake Rasmussen>There are, there are. So there are a bunch of good questions that I just know for a fact are not Andy's area of expertise. So I appreciate the questions, but they're not they're not really his area. So I don't want to throw that on him.</v>
+
+00:37:59.800 --> 00:38:07.770
+<v Steve Sunu>And the the answer to all like will this car to be in historic anthology is tuning maybe May 8th on the Internet.</v>
+
+00:38:07.840 --> 00:38:12.090
+<v Blake Rasmussen>May 8th and we'll let you know where all those previews are going to come from.</v>
+
+00:38:13.590 --> 00:38:40.730
+<v Blake Rasmussen>425 K. Any plans bring chill to historic? Probably not. That's there was a time and if and if you come in with arena, but there was a time when cards that were against their enemy color were just just brutal. Basically like you play them and you win the game and chill was one of those. So I'm not going to speak for Andy, but I'm going to kind of speak for Andy. Still is probably not coming to Historic Anthology and</v>
+
+00:38:44.790 --> 00:38:46.500
+<v Blake Rasmussen>OK we're done.</v>
+
+00:38:48.100 --> 00:38:52.760
+<v Blake Rasmussen>Will we ever get a skip animations option on arena? I don't think that's your area</v>
+
+00:38:55.250 --> 00:38:56.140
+<v Blake Rasmussen>I'm trying to find.</v>
+
+00:38:57.810 --> 00:39:02.820
+<v Blake Rasmussen>Will Arena make cues and events for Gladiator?</v>
+
+00:39:04.340 --> 00:39:07.310
+<v Blake Rasmussen>So Gladiator? Andy, do you know what Gladiator is?</v>
+
+00:39:07.360 --> 00:39:10.510
+<v Andy Clautice>I think I just saw something about it today.</v>
+
+00:39:10.520 --> 00:39:28.010
+<v Blake Rasmussen>Yeah, it's so it is a it is a fan created format that I only looked at it quickly, but it reads to me like Arenas version of Canadian Highlander but with a ban list. And I think the ban list is just OCO at this point.</v>
+
+00:39:29.360 --> 00:39:31.210
+<v Blake Rasmussen>So the IT is a fan.</v>
+
+00:39:32.040 --> 00:39:52.230
+<v Andy Clautice>Created format, so no obviously queues or events on Arena right now, but you know, sometimes these things become real voice. That's how we got Commander. Absolutely. If a new kind of format catches fire in the the player base, you know, we're always interested in what people want to be playing. So</v>
+
+00:39:53.230 --> 00:39:55.580
+<v Andy Clautice>I will certainly keep my eyes open.</v>
+
+00:39:56.930 --> 00:39:57.640
+<v Steve Sunu>All right.</v>
+
+00:39:57.700 --> 00:39:58.420
+<v Blake Rasmussen>All right.</v>
+
+00:39:58.930 --> 00:40:00.520
+<v Steve Sunu>I want to do a quick recap.</v>
+
+00:40:00.530 --> 00:40:05.320
+<v Blake Rasmussen>Before, why don't we do that? Because I think we're running out of questions that are in Andy's area.</v>
+
+00:40:05.370 --> 00:40:09.340
+<v Steve Sunu>Yeah. And a lot of the, I'm sure, I'm sure at this point there are a lot of the same questions.</v>
+
+00:40:09.350 --> 00:40:11.100
+<v Blake Rasmussen>Being asked there, they're great questions.</v>
+
+00:40:11.790 --> 00:40:26.920
+<v Steve Sunu>By the way, yeah, they are great questions, 100% Well done you guys. So let's recap events coming to Arena. We've got, we maybe put the graphics back up. We got Mountains of Manna coming up on May 9th through May 11th.</v>
+
+00:40:27.250 --> 00:40:57.920
+<v Steve Sunu>We have Battle Royale coming May 16 through May 18 and Clever Reflections coming May 22nd through May 25th. So those three events will all be available to play on Magic the Gathering Arena for Aquarius event season, Cube draft, player Draft coming down the line for MTG Arena. It'll be a new cube different from the cube that you saw for Cube Seal. And there will be some tweaks. You'll get to see some new Korea cards. And then of course, we've got historic news. First of all, we've got Historic</v>
+
+00:40:57.990 --> 00:41:13.310
+<v Steve Sunu>Biology 3 coming May 21. We'll be able to get that from 27 new cards, two of which we showed on stream today by Rexine Obliterator and Ulamog the Ceaseless Hunger. Both cards going to be in that historic anthology package Unimog, which literally.</v>
+
+00:41:13.920 --> 00:41:14.620
+<v Blake Rasmussen>I'm going to die.</v>
+
+00:41:16.670 --> 00:41:34.300
+<v Steve Sunu>The the full preview day for Historic Anthology 3 will be Friday, May 8th. You'll be able to see a full list of where you can find those previews on Tuesday, May 5th on Daily MTG. And of course, and it was nice enough to reveal the day that there will be an always on Historic ranked queue starting with the May update.</v>
+
+00:41:34.310 --> 00:41:35.630
+<v Blake Rasmussen>So we didn't chat.</v>
+
+00:41:35.640 --> 00:41:46.360
+<v Steve Sunu>You'll be able to play historic to your hearts content whenever you want on that always on historic ranked queue. Enjoy it. And that is what we've got today. Andy,</v>
+
+00:41:46.430 --> 00:41:50.910
+<v Steve Sunu>thanks so much for being here to talk historic talk events. We're definitely going have you back on the show. It was a lot of fun.</v>
+
+00:41:51.200 --> 00:41:52.850
+<v Andy Clautice>Thanks for having me, it was great.</v>
+
+00:41:53.260 --> 00:41:54.710
+<v Steve Sunu>And like, what have we got coming up next?</v>
+
+00:41:54.720 --> 00:42:18.990
+<v Blake Rasmussen>Week, next week, we've got Baron Ben from the esports team. Obviously the disruptions with COVID-19 have had a big impact on our our professional level events and they're going to come and talk about some of the stuff that they've been working on. It won't be. They won't be announcing anything, but they will be talking about what they're working</v>
+
+00:42:19.070 --> 00:42:35.550
+<v Blake Rasmussen>towards. We're looking at a kind of mid-May announcement for official stuff, but they want to, we want to see their smiling faces and also hear what they've been working on so that they can let us know what direction professional magic is moving in, in a world with COVID-19.</v>
+
+00:42:36.660 --> 00:42:41.370
+<v Steve Sunu>So until then, thank you so much for joining us here on Weekly MTG. Thanks, Andy. Thanks Chat.</v>
+
+00:42:41.420 --> 00:42:43.230
+<v Blake Rasmussen>Love the questions. Thank you so much.</v>
+
+00:42:43.920 --> 00:42:45.750
+<v Steve Sunu>And we'll see you next week.</v>
+
+00:42:46.080 --> 00:42:47.490
+<v Blake Rasmussen>Bye everyone.</v>

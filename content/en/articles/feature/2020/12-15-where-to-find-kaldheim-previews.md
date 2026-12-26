@@ -263,7 +263,7 @@ Debut Day!
 *   [Raphaël Lévy](https://twitter.com/raphlevymtg/status/1349727828531576835)
 *   [Tim Willoughby](https://twitter.com/timswheelbarrow/status/1349771633561636864)
 *   [Sjow](https://twitter.com/LiquidSjow/status/1349750042350022656)
-*   [Weekly MTG](https://www.twitch.tv/videos/873761389)
+*   [Weekly MTG](https://www.twitch.tv/videos/873761389) · [Audio and transcript](/podcasts/ae295de88e504a68fa0045cd257cd849146c520260122fab92143bdcfa0cec71)
 
 **January 15**
 

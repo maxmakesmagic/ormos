@@ -1,0 +1,865 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:30.770
+<v Blake Rasmussen>Hello and welcome to Weekly MTG. The only show coming to you. Well, not, not so much inside the building today. Today we are streaming from home. I'm here with Gavin Verhey. He's also streaming from his home. We have a ton of stuff on today's show. The main attraction is of course the pumper bands that we are going to be unveiling today. But we actually have a ton of stuff to talk about. News we have Popper, we're going to reveal</v>
+
+00:00:30.850 --> 00:00:56.340
+<v Blake Rasmussen>the secret layer Aquarius drop coming up and then I'm gonna crack some double feature packs because we have heard a lot of conversation about confusion around what's exactly in those packs. We're just going to show you. We're just going to open some packs. I got a box right here. We'll do that at the end, but we're going to spend most of the show visiting with Gavin and talking pauper. Welcome, Gavin.</v>
+
+00:00:57.470 --> 00:01:14.680
+<v Gavin Verhey>Hey, so glad to be here. Hey everybody, I see there's almost 2000 people in the chat right now ready to hear all about Popper. So, so excited to be able to talk with everyone about this. The PFP has been a lot of fun and we've been hard at work over the past week and 1/2 or so. And really excited to announce the BNR update today.</v>
+
+00:01:16.590 --> 00:01:45.410
+<v Blake Rasmussen>Now, before we get to that, I do have several news items that I want to go over and including a few things that are going to be new to people. The first one is an unfortunate bit of news. Unfortunate. I'm really trying not to joke with that, but it's just right there. So due to some ongoing supply chain complications and challenges associated with COVID-19, we are unfortunately pushing the release of Infinity,</v>
+
+00:01:46.340 --> 00:02:16.250
+<v Blake Rasmussen>which was set to release on April 1st. It's going to be delayed until the second-half of 2022. That is a significant delay. The delay is specific to Infinity. Other sets around it are not affected at this time, and we will share more information in the coming months. For more details, of which there aren't a ton, you can check out Daily MTG in a few minutes to see that. But Infinity delayed from April 1st</v>
+
+00:02:16.340 --> 00:02:25.620
+<v Blake Rasmussen>to the second-half of the year, and we'll have more information about that as we get a little bit closer and know a little bit more about exactly what that new release date will be.</v>
+
+00:02:26.930 --> 00:02:41.440
+<v Blake Rasmussen>Next up, as Gavin alluded to earlier in the month, we announced the Popper format panel, so I wanted to put their names up on the screen just to introduce them. And hey, Gavin, that's you.</v>
+
+00:02:43.490 --> 00:02:48.900
+<v Gavin Verhey>I like that my country is Wizards. It's like, which country are you from? The Wizard Country,</v>
+
+00:02:50.510 --> 00:03:20.120
+<v Gavin Verhey>Yeah. So this is the proper format panel. We announced it last week and it's a group of seven people, me from Wizards and six others from around the world who are all Popper fans. And we are all talking about the format and working on making changes to the format with the idea that we can both make them quicker than before. Because we'll have a bunch of experts talking about and know the format really, really well, and people who are once again, really well versed in the format, who get to work on it</v>
+
+00:03:20.300 --> 00:03:23.440
+<v Gavin Verhey>and with a very wide variety of opinions. It's been really great chatting so far.</v>
+
+00:03:26.030 --> 00:03:54.800
+<v Blake Rasmussen>Additional News items So this weekend is the Alchemy Arena EDA Alchemy Magic Arena Qualifier weekend, so be sure to check that out. If you're interested in in Kamigawa, specifically Kamigawa Neon Dynasty. Take note that the debut is next week on the 27th. If you're interested in learning a little bit more or quizzing yourself a bit, Mark Rosewater's teaser</v>
+
+00:03:54.880 --> 00:04:24.800
+<v Blake Rasmussen>is going to go up on Monday. So if you're a fan of the teasers and trying to guess what is coming, definitely check that out on Monday. Finally, before we get to the Pauper BNR, I want to call out that we are highlighting the Popper BNR announcement today. Specifically because of the paper format panel's work. We wanted to spotlight them a little bit ago. Normally paper is going to be part of our regular BNR announcements and we are going to have one of those regular BNR announcements</v>
+
+00:04:24.890 --> 00:04:41.850
+<v Blake Rasmussen>next Tuesday. So for those of you who are asking questions like what about this format, what about this format, stay tuned for next Tuesday where we will address many of those. In the meantime, let's do that spotlight, let's talk Popper. So Gavin,</v>
+
+00:04:42.820 --> 00:04:45.500
+<v Blake Rasmussen>there are some paper bands. What can you tell us about them?</v>
+
+00:04:47.100 --> 00:05:06.680
+<v Gavin Verhey>Yeah. So you know, as we talked about a little bit ago, the Popper format panel really got up and running last week and we started investigating the format in earnest using both people's experience community notes and also the Magic online data as well. We were able to dig into a lot of information around leagues and challenges and kind of look at what was beginning played there.</v>
+
+00:05:07.360 --> 00:05:35.970
+<v Gavin Verhey>And the first thing that was apparent to us by a long shot in the community knows this as well was affinity was extremely powerful, extremely prevalent and played a lot. In fact, affinity was played twice as much as any other, actually over twice as much as any other deck. So quite, quite impact is making on the format. It was at the point where cards like Dust to Dust were hitting main decks where Ancient Grudge, Annual all matters of of hate cards. Which Gorilla Shaman.</v>
+
+00:05:36.040 --> 00:05:37.020
+<v Blake Rasmussen>Artifact inside</v>
+
+00:05:37.280 --> 00:05:39.550
+<v Blake Rasmussen>6 cards which are normally in sideboard, yeah.</v>
+
+00:05:40.740 --> 00:06:07.570
+<v Gavin Verhey>Right, exactly. And sometimes they're showing up in main decks there's but regardless of a lot in the sideboards and that was that was definitely one red flag for us is the win rate and prevalence. The second one was kind of the play pattern of the deck. It had the ability for a lot of very unattractive kills. If you get a start with disciple of the Vault and Atog or Atog and fling, you can end the game in the first few turns. You can set it for a really, really quick kill, which is which is extraordinarily powerful.</v>
+
+00:06:08.810 --> 00:06:11.810
+<v Gavin Verhey>And so we decided to make a make a change to the deck</v>
+
+00:06:14.570 --> 00:06:15.610
+<v Gavin Verhey>and it.</v>
+
+00:06:15.620 --> 00:06:16.580
+<v Blake Rasmussen>Changes.</v>
+
+00:06:17.410 --> 00:06:46.330
+<v Gavin Verhey>Yes. So we, we're going to ban ATOG. I know this is a beloved card. A lot of people really have enjoyed this card since it showed up in antiquities, Mr. Teeth right here. But it is time for ATOG to go. And we know it's beloved. So we did a lot of investigation in the format, see what else we could touch. And I kind of want to walk through our reasoning and there'll be an article up talking about this soon and have a video up about it in the next 15 minutes or so.</v>
+
+00:06:47.430 --> 00:06:51.980
+<v Gavin Verhey>But you know, a couple other cards we looked at 1 was Disciple of the Vault,</v>
+
+00:06:52.790 --> 00:07:09.770
+<v Gavin Verhey>which is not getting banned. But I, I'm gonna bring it up here as a card that we looked at and talked about and how how it is strong at fueling keels with ATOG. But really, ATOG was the core of that engine and previous versions of affinity didn't even play a disciple at all. We also looked into the Modern Horizons two bridges,</v>
+
+00:07:10.610 --> 00:07:40.400
+<v Gavin Verhey>which were a I know many people were asking about these cards, but there's a few things going on here. One, they've actually unlocked some other cool things you can do in the format. For example, the interaction with Cleansing Wildfire has been a really enjoyable for a lot of people. We think there are potentially newer builds of affinity that could use these cards to power out cards like Carapace Forger and to help fix its colors. And you know, we could be surgical and hit just a few, but there's no guarantee that's going to work. So we decided to leave the bridges for now</v>
+
+00:07:40.600 --> 00:08:00.470
+<v Gavin Verhey>and then the the last card that we wanted to talk about that we did look into is Deadly Dispute. This is a a pretty understated card that showed up in Adventures in the Forgotten Realms last year, but it gives the deck more draw twos and really helps fuel some of those powerful, powerful starts. But really this is a great card for resiliency.</v>
+
+00:08:01.290 --> 00:08:14.050
+<v Gavin Verhey>So we were just decided that we would leave dead dispute for now. So after, you know, we looked at a lot of ways to not hit ATOG, but really it just kept coming back to ATOG and that is why ATOG is going to be leaving us.</v>
+
+00:08:15.160 --> 00:08:22.060
+<v Blake Rasmussen>OK, so 88 dog was really like the centerpiece of that deck. What does that mean for affinity in pauper?</v>
+
+00:08:23.440 --> 00:08:53.550
+<v Gavin Verhey>Yeah, so Atog has been a big part of the Affinity to act for a long time. I mean, it's been a card that you've used along with Fling to be able to kill people and deal damage quickly. But we think there's still a lot of tools for Affinity to adapt and still be used. For example, the old Carapace Forger versions have fallen out of favor now, but cards like that we think could still make a three or even more color Affinity deck show up. So, you know, we don't know exactly what the future is going to look like for Affinity, but in some of our initial looking</v>
+
+00:08:53.620 --> 00:09:09.180
+<v Gavin Verhey>and testing, we feel like there is still a deck out there. I know some people out there will probably be wondering what about Sojourner's Companion, which is a card that we banned in the last update. We're not returning that card at this time, but depending on how Affinity goes, it's a card that could potentially, potentially come back to the.</v>
+
+00:09:10.370 --> 00:09:15.830
+<v Blake Rasmussen>OK, now we're not only banning a dog, correct? We're we're taking action on some other cards.</v>
+
+00:09:17.280 --> 00:09:47.750
+<v Gavin Verhey>That's right. So I think a lot of people expected the ATOG ban, or at least unofficially banned. That's what everyone's been asking for. But as we were digging into the formats, there's some other stuff that we found and we wanted to be really holistic about it and not just look at Affinity, because that's what everyone was talking about, but also about whether any other issues in the format. And there's one deck in particular that was showing up as a problem and that deck is actually the Urza Tron deck</v>
+
+00:09:47.820 --> 00:10:18.260
+<v Gavin Verhey>powered by the three Urza Tron lands, believe it or not, actually has higher winrate that yes, yes, of course, one of the mini mold drifter decks out there, Blake, a 4X mold Drifters played in most Tron decks. Tron actually had a higher win rate than affinity in league. So even though the granted there was an artifact taken sideboard for affinity and so on, but Tron was actually a more successful deck and after side boarding, it had almost no bad matchups. There were very few that were advantage against drawn. It was also dominant before Modern Horizons 2, which is the last time that a lot of people thought</v>
+
+00:10:18.370 --> 00:10:20.270
+<v Gavin Verhey>there was a kind of stable Popper format.</v>
+
+00:10:21.040 --> 00:10:46.440
+<v Gavin Verhey>So we are taking action against two cards in Tron, and they're a little unconventional, so we're going to show them to you in a second. But before we get there, I want to really suggest you walk through the kind of explanation I give afterwards as to how we got here. So we're not looking at getting rid of the Tron deck, we're looking right at changing how the deck plays a little bit. So we're going to ban 2 cards from the Iron deck. Those cards are Bonder's Ornament and Prophetic Prism.</v>
+
+00:10:47.570 --> 00:11:00.550
+<v Gavin Verhey>Now, once again, this sounds a little unconventional, although a few people guessed this, so I'm gonna walk through now exactly why we got here. No, we looked at a lot of other a lot of other cards for the Tron decks.</v>
+
+00:11:01.320 --> 00:11:31.360
+<v Gavin Verhey>We looked at a Moments piece, which is a card that is very good at stopping the aggressive decks, but for one, that only hurts Tron against aggressive decks. And secondly, it there's a lot of good replacements. Tango, for example, is a card that you would replace Moments Peace with. So we're not banning Moment's Peace. We looked at Mystical Teachings, which is very powerful, especially in conjunction with Moment's Peace at being able to tutor up whatever answers you need, get cards out of your sideboard or once you</v>
+
+00:11:31.470 --> 00:12:02.130
+<v Gavin Verhey>toward them, and get your one of us out of your sideboard. And also, yeah, let you fog multiple times with Moment's Peace Tutor tutor with flashback is an extremely powerful effect. But we also think know this card is loved and it wasn't really the source of the main problem. So we decided to leave this here. We looked at Crop Rotation, which is a card that they played two copies of usually to help go find your Tron. That can be found with Moment's Peace, but that only really helps them when they're not finding their Tron pieces early. It's kind of a niche card. And then finally we looked at cards</v>
+
+00:12:02.210 --> 00:12:20.840
+<v Gavin Verhey>that would impact the flickered acts or the flicker aspect of this. So the kind of ghostly flicker, ephemerate style stuff. It's kind of just a long game plan though. So we didn't we didn't want to touch that at this time. It wasn't really the core of what made Tron problematic. The issue with Tron, going back to Bonder's Ornament and Prophetic Prism, is that you get to play.</v>
+
+00:12:21.990 --> 00:12:32.950
+<v Gavin Verhey>You're gonna have so much manner, but you have all this manna off Tron, but you have absolutely no restraint in what colors you can play. You can play whatever colors you want. You can play cards from all five colors.</v>
+
+00:12:33.760 --> 00:13:03.630
+<v Gavin Verhey>Bonders Ornament in particular is kind of card that was never designed with one-on-one play in mind. It's only a common by technicality of how it was released in the commander decks and it allows Tron to keep on pace with the Monarch decks. Any control deck and control decks used to have a shot against Tron. A Monarch decks used to have a shot against Tron. But since Bonder's Ornament showed up, those matchups have been really rough because Tron has endless amounts of cards. Prophetic Prism is not that much unlike another card we saw</v>
+
+00:13:03.700 --> 00:13:10.160
+<v Gavin Verhey>and in many formats recently, Arcum's Astrolabe, which let you just play whatever colors you want and give you a ton of flexibility.</v>
+
+00:13:11.600 --> 00:13:41.660
+<v Gavin Verhey>And although this costs one more mana in a Tron deck, that extra mana is is pretty is pretty low. So we're hitting these two cards. We really feel like this will help the Tron decks change their form a little bit. They're still going to be around. They're still gonna be able to accelerate into all the colors of mana. There's a player or all the man they need to cast spells. There's a player called Horobi on Magic Online who's been playing like a deck with Annoyed Ultrasaur and Maelstrom Colossus and these big cascade cards sort of that ramp into</v>
+
+00:13:41.800 --> 00:14:03.860
+<v Gavin Verhey>Withdrawn that we think will still be powerful. But the kind of five colored gameplay of Tron is what we want to move away from here. And we're really excited to see what happens next. Now these changes are gonna go live tomorrow on Magic Online, so they'll be up at around 10:00 AM or so. So this weekend's challenges, we'll have them ready to go. And I know we're really excited to see what impact, what impact this has on the format.</v>
+
+00:14:05.090 --> 00:14:30.780
+<v Blake Rasmussen>Yeah, absolutely. So that was a lot. There you have it. I'm sure you have that was a lot. It's it's 3 cards. There was a little bit of a sych for chat after we talked about a dog thinking that was it. But yeah, 3 cards. Atog, Bonder's Ornament and Prophetic Prism banned in Pauper. So Gavin, what? What is the proper format panel going to be watching for as the format develops from these bannings?</v>
+
+00:14:32.000 --> 00:15:01.190
+<v Gavin Verhey>Yeah, that's a, that's a great question, Blake. You know, we looked into the data. We wanted to kind of make the Tron bands because that seemed like the clear next step just based on the current data and pretty modernizations too. But we know they're strong decks that were not hit by these such as fairies, Blink, Monarch. But rather than try and make too many bands early and too many bands preemptively, would rather really see how the format shakes out. I mean, this changed the Tron is gigantic and might really change how the format looks. So we're going to be monitoring how things look after this and,</v>
+
+00:15:01.610 --> 00:15:19.280
+<v Gavin Verhey>you know, watching it kind of throughout the Comic Gawa Neon Dynasty preview season and after the set comes out, if there are more changes to be made, you'd probably hear from us sometime after that, maybe March, April, something in that range. But I think there's a good chance for it could also just settle on its own. So we'll kind of have to wait and see what happens, what happens.</v>
+
+00:15:20.800 --> 00:15:43.760
+<v Blake Rasmussen>Alright, and just to reiterate for everyone in chat asking about other formats again, we have a BNR announcement coming next Tuesday that will cover other non paper formats. We just kind of wanted to spotlight the work of the proper format panel this week a little bit earlier, give it its own little space because that group is new. So Gavin, how how is working with that team?</v>
+
+00:15:44.900 --> 00:16:14.410
+<v Gavin Verhey>Yeah, I wanna say they've been really fantastic. They have been incredible to work with and it's so great working with people who know the format at such a deep level. And we'll go back and test some of these changes out and talk about their own experiences. And you know, if you talk about them each about their favorite decks, they all have different favorite decks basically. So they all have very varied perspectives. And you know, for example, Mirko Heisen, 01, if you've ever faced him on Magic online, is a big Tron player himself. So like he was able to weigh in on the impact of a lot of these changes.</v>
+
+00:16:14.950 --> 00:16:28.390
+<v Gavin Verhey>So a really well-rounded discussion from the whole group. And I just want to give a big shout out to all of them for and you know, about a week and a half really turning and doing the work to make this happen. And I'm super excited to work with them going forward.</v>
+
+00:16:29.550 --> 00:16:59.760
+<v Blake Rasmussen>Yeah. And if you miss it in chat, Gavins write up of the three paper bands is live on daily IMDG right now. A lot of what he talked about talked about in the article he said here. So it'll be a little redundant, but make it a little additional insight by reading that article and and quoting things and having that discussion with your other paper friends. Great. So that is it for the pauper bands for now. We are going to do the Q&amp;A</v>
+
+00:16:59.830 --> 00:17:28.260
+<v Blake Rasmussen>session at the end, so if there are additional questions about Pauper or for Gavin generally, we can talk about those then. Next up, let's talk about the next astrology drop in the secret layer. If you're paying attention at the start of the stream, the art went up, but Secret Lair Aquarius is coming next month, so let's put that up on the screen here.</v>
+
+00:17:28.950 --> 00:17:29.580
+<v Blake Rasmussen>There we go</v>
+
+00:17:30.580 --> 00:17:34.830
+<v Blake Rasmussen>islands of course for the the Aquarius drop</v>
+
+00:17:36.800 --> 00:18:05.910
+<v Blake Rasmussen>and it comes with five per and there are a number of bundles. There's the Azure, the Aquaria Azorius. Now these will go into some Azorius next. There's the Aquarius foil edition for $39.99, Aquarius for 2999, the Aquarius foil bundle for $159.99 and the Aquarius non foil bundle for $119.99. So following a lot of the same stuff from the previous drop</v>
+
+00:18:05.980 --> 00:18:24.990
+<v Blake Rasmussen>reminder, we're going to be releasing one of these roughly every month. It's it's slated to the start of the actual astrology sign. So it's not directly on the 1st, but if you're interested in the Aquarius astrology lands, this is what they look like. They're lovely.</v>
+
+00:18:28.360 --> 00:18:31.770
+<v Blake Rasmussen>Uh, Next up in terms of showing things off,</v>
+
+00:18:34.060 --> 00:18:36.220
+<v Blake Rasmussen>we are going to, I have this box here.</v>
+
+00:18:36.950 --> 00:19:07.040
+<v Blake Rasmussen>It's, it's unopened, it's double feature. So we've heard a lot of the conversation about people being confused about what's in double feature. Reminder that double feature is releasing not this weekend, but next weekend. But there are in some stores are going to be holding preview events, which are kind of like pre releases. Many stores are holding them remotely if that's how they feel comfortable doing so. So check with your local game store</v>
+
+00:19:07.110 --> 00:19:09.450
+<v Blake Rasmussen>about how they're holding those preview events.</v>
+
+00:19:10.990 --> 00:19:15.520
+<v Blake Rasmussen>We wanted to make sure to open a couple of these packs to give you a look</v>
+
+00:19:16.210 --> 00:19:17.900
+<v Blake Rasmussen>at exactly what's in here.</v>
+
+00:19:19.100 --> 00:19:23.810
+<v Gavin Verhey>Doesn't we saw a lot of I'm even excited Blake, cuz I haven't seen these in person yet right? Like I mean, I've seen pictures.</v>
+
+00:19:23.820 --> 00:19:24.540
+<v Blake Rasmussen>Online I have.</v>
+
+00:19:24.550 --> 00:19:26.130
+<v Gavin Verhey>To do this, I'm I'm stoked.</v>
+
+00:19:26.140 --> 00:19:41.530
+<v Blake Rasmussen>Yeah, this, these are the first packs I've I've opened. You know, normally before these openings I do like a test opening just so I can speak intelligently about the order and and all that stuff. But this one seems kind of fun to just open for the first time. All right, so here's the fact.</v>
+
+00:19:44.480 --> 00:19:48.850
+<v Blake Rasmussen>So we're going to move a little closer here. OK, so here you go</v>
+
+00:19:51.610 --> 00:19:56.460
+<v Blake Rasmussen>to make sure and get this right in there. So a reminder this is not there we go.</v>
+
+00:19:57.570 --> 00:20:07.020
+<v Blake Rasmussen>So a reminder that this is a combination of Midnight Hunt and Crimson Valve. So cards that are in both sets.</v>
+
+00:20:07.700 --> 00:20:08.490
+<v Blake Rasmussen>Can appear</v>
+
+00:20:09.300 --> 00:20:12.430
+<v Blake Rasmussen>and they appear in this black and white.</v>
+
+00:20:13.600 --> 00:20:15.350
+<v Blake Rasmussen>It's kind of autofocusing</v>
+
+00:20:16.100 --> 00:20:20.440
+<v Blake Rasmussen>this is This is why we do these pack openings in in the office. But that didn't work out today.</v>
+
+00:20:26.060 --> 00:20:48.850
+<v Gavin Verhey>You can kind of see there's like a tinge of color on the right and left side of the frames. You know, in early in design we were talking about should there be all black and white, but really something to queue you into what color the card is was so important. So we end up with this really cool kind of treatment where you see a bit of the color, but you know, the core of the card is still gets that cool black and white style feel. So it really feels like a like a bit of a monster movie with a tiny bit of color they're thrown in.</v>
+
+00:20:53.250 --> 00:20:58.300
+<v Blake Rasmussen>All right. And then when you get to the end of the pack, so we're still, we're still hitting some uncommons here,</v>
+
+00:21:00.710 --> 00:21:01.240
+<v Blake Rasmussen>30.</v>
+
+00:21:01.250 --> 00:21:01.780
+<v Gavin Verhey>4.</v>
+
+00:21:04.530 --> 00:21:08.920
+<v Blake Rasmussen>Well see that's the thing, I gotta keep this in front of the camera. More uncommons,</v>
+
+00:21:10.230 --> 00:21:15.820
+<v Blake Rasmussen>so the pack is a little bit super sized. So this is now the 4th uncommon</v>
+
+00:21:17.610 --> 00:21:23.840
+<v Blake Rasmussen>and then our ooh, that's a good one. Nice. We got Lisa. And then there are actually</v>
+
+00:21:24.780 --> 00:21:25.830
+<v Blake Rasmussen>2 rares.</v>
+
+00:21:27.400 --> 00:21:29.070
+<v Gavin Verhey>Double feature makes sense.</v>
+
+00:21:29.360 --> 00:21:32.810
+<v Blake Rasmussen>Double feature, so 2 rares per pack and</v>
+
+00:21:34.040 --> 00:21:40.190
+<v Blake Rasmussen>ooh we got 3 rows in this one. You get this. You get the foil in each pack as well.</v>
+
+00:21:42.380 --> 00:21:44.210
+<v Blake Rasmussen>So yeah, there are</v>
+
+00:21:45.540 --> 00:21:46.990
+<v Blake Rasmussen>up to three rares,</v>
+
+00:21:48.340 --> 00:21:59.620
+<v Blake Rasmussen>at least 2. So in this one we got high heart Sham and Lisa forgotten Angel and a foil winged portent, which is nice. All right, let's open. Let's open a couple,</v>
+
+00:22:00.650 --> 00:22:06.300
+<v Blake Rasmussen>open a couple packs. Why not? Yeah. We'll open a couple and then we'll get to the</v>
+
+00:22:08.340 --> 00:22:09.860
+<v Blake Rasmussen>Q&amp;A section.</v>
+
+00:22:10.760 --> 00:22:14.690
+<v Blake Rasmussen>Right now we have double faced card in the back because I already saw it alright</v>
+
+00:22:15.580 --> 00:22:16.210
+<v Blake Rasmussen>them.</v>
+
+00:22:22.390 --> 00:22:40.450
+<v Gavin Verhey>Yeah, seeing some of this art in black and white, I mean, it's amazing how much color or lack thereof can just change the whole tone of an art piece. Seeing some of these, you get those shivers almost looking at them, like, wow, it really feels like it is a still from some movie somewhere, you know? It's really cool stuff. I want to get some of these in black and white as posters for my wall or something.</v>
+
+00:22:46.330 --> 00:22:48.880
+<v Blake Rasmussen>And they do still carry their original set symbol,</v>
+
+00:22:50.150 --> 00:22:55.350
+<v Blake Rasmussen>but the three letter code you can see at the bottom is DBL. For double feature</v>
+
+00:22:57.060 --> 00:22:57.720
+<v Blake Rasmussen>we've got.</v>
+
+00:22:57.730 --> 00:22:59.460
+<v Gavin Verhey>We got a dual 1 rare. Nice.</v>
+
+00:22:59.590 --> 00:23:01.860
+<v Blake Rasmussen>You got dual land, we got a headless rider</v>
+
+00:23:03.000 --> 00:23:08.730
+<v Blake Rasmussen>zombie fans out there and then another 3 rear pack Denic Pious Apprentice.</v>
+
+00:23:09.400 --> 00:23:10.370
+<v Blake Rasmussen>So this is the foil.</v>
+
+00:23:11.190 --> 00:23:11.730
+<v Gavin Verhey>Cool</v>
+
+00:23:12.990 --> 00:23:15.780
+<v Gavin Verhey>foiled double face card rare. No complaints here.</v>
+
+00:23:16.280 --> 00:23:20.560
+<v Blake Rasmussen>Not, not bad, not bad at all.</v>
+
+00:23:21.580 --> 00:23:25.630
+<v Blake Rasmussen>Alright, we'll do. We'll do a couple more and then we'll do</v>
+
+00:23:26.960 --> 00:23:28.110
+<v Blake Rasmussen>so Q&amp;A.</v>
+
+00:23:35.400 --> 00:23:36.900
+<v Gavin Verhey>And what day does this hit stores play?</v>
+
+00:23:39.050 --> 00:23:41.890
+<v Blake Rasmussen>This hits stores and releases on the 28th.</v>
+
+00:23:42.630 --> 00:24:12.540
+<v Blake Rasmussen>So not this Friday, not tomorrow, but a week from tomorrow. Uh, there are preview events at WPN retailers. Again, talk to your WPN retailer about what they're doing for their preview events. Different stores have different comfort levels or local restrictions. And so we are allowing stores to do things still like take home pre releases. So there may be an opportunity to stop by your local store, pick something up,</v>
+
+00:24:13.040 --> 00:24:14.800
+<v Blake Rasmussen>head home, and still get the experience.</v>
+
+00:24:20.180 --> 00:24:22.640
+<v Gavin Verhey>I mean that Drake in black and white, that's so cool.</v>
+
+00:24:23.700 --> 00:24:24.070
+<v Blake Rasmussen>Yeah.</v>
+
+00:24:28.260 --> 00:24:28.690
+<v Gavin Verhey>They.</v>
+
+00:24:28.700 --> 00:24:29.440
+<v Blake Rasmussen>Fortunately.</v>
+
+00:24:29.450 --> 00:24:30.550
+<v Gavin Verhey>Like it's been great for me.</v>
+
+00:24:31.610 --> 00:24:33.740
+<v Blake Rasmussen>Ohh this card it's so good in limited.</v>
+
+00:24:34.750 --> 00:24:37.800
+<v Gavin Verhey>Yeah. And in commander, honestly, I'm yeah, had a lot of good stuff.</v>
+
+00:24:41.350 --> 00:24:43.360
+<v Blake Rasmussen>All the things</v>
+
+00:24:44.900 --> 00:24:48.060
+<v Blake Rasmussen>now we we didn't continue our streak of three rares, but.</v>
+
+00:24:48.920 --> 00:24:52.300
+<v Gavin Verhey>Still pretty. I'll settle for three years in two out of three packs.</v>
+
+00:24:53.220 --> 00:25:07.450
+<v Blake Rasmussen>Yeah. And it's again, this is not the ideal camera for opening this. This is why we moved to doing the product openings back in the studio. But it's tough to see. But the foiling on these has kind of a</v>
+
+00:25:08.240 --> 00:25:13.680
+<v Blake Rasmussen>a pin line feature to it. Let's see if I can highlight that. And it is tough to see on this camera,</v>
+
+00:25:15.970 --> 00:25:20.300
+<v Blake Rasmussen>but it gives it a really clean feeling. Alright, we'll do one more.</v>
+
+00:25:21.360 --> 00:25:23.590
+<v Blake Rasmussen>We'll do one more and then.</v>
+
+00:25:32.290 --> 00:25:41.060
+<v Blake Rasmussen>For for people asking why we don't have a different setup. So we've been streaming in the office for a little bit now, couple months</v>
+
+00:25:42.210 --> 00:25:50.080
+<v Blake Rasmussen>we because of the holidays, because we're just coming back because of COVID, unfortunately, we decided to do this one</v>
+
+00:25:51.510 --> 00:25:57.720
+<v Blake Rasmussen>at home. I will be back in the studio next week. Our guests will be at home.</v>
+
+00:26:07.120 --> 00:26:07.480
+<v Blake Rasmussen>This</v>
+
+00:26:08.350 --> 00:26:10.950
+<v Blake Rasmussen>I worked my arm workout for the day just holding this up.</v>
+
+00:26:23.430 --> 00:26:26.280
+<v Gavin Verhey>All right, I think we're almost the rare here.</v>
+
+00:26:26.330 --> 00:26:27.520
+<v Blake Rasmussen>Almost.</v>
+
+00:26:27.710 --> 00:26:28.860
+<v Gavin Verhey>Eggers awakening looks cool.</v>
+
+00:26:29.820 --> 00:26:30.290
+<v Blake Rasmussen>Yeah,</v>
+
+00:26:31.280 --> 00:26:32.660
+<v Blake Rasmussen>innocent travelers. Pretty</v>
+
+00:26:33.730 --> 00:26:35.280
+<v Blake Rasmussen>dark and ominous. It's kind of cool.</v>
+
+00:26:36.010 --> 00:26:36.930
+<v Gavin Verhey>Angel Fire.</v>
+
+00:26:36.940 --> 00:26:38.800
+<v Blake Rasmussen>Angel Fire ignition.</v>
+
+00:26:38.970 --> 00:26:46.040
+<v Gavin Verhey>I remember trying to get a red white flashback card was was that we liked was tough so really happy with how that turned out. By invitation only. Sweet card.</v>
+
+00:26:46.190 --> 00:26:46.950
+<v Blake Rasmussen>Cards real.</v>
+
+00:26:46.960 --> 00:26:47.710
+<v Gavin Verhey>Love that one.</v>
+
+00:26:48.420 --> 00:27:02.880
+<v Blake Rasmussen>And the snarling wolf. Alright, so yeah, check with your local game store about what sort of preview events they are running this weekend, and otherwise look for the release on the 28th.</v>
+
+00:27:03.540 --> 00:27:27.320
+<v Blake Rasmussen>Now we've got about 30 minutes left. We are going to take questions basically as long as you all have them. I'm gonna prioritize Popper questions because we have Gavin here because that was the main topic of the show. But we'll answer anything that we can answer in any reasonable way.</v>
+
+00:27:28.100 --> 00:27:28.900
+<v Blake Rasmussen>So</v>
+
+00:27:30.200 --> 00:27:31.290
+<v Blake Rasmussen>let's see.</v>
+
+00:27:32.700 --> 00:27:37.500
+<v Blake Rasmussen>All right. First question, Gavin, what were the win rates for Affinity and Tron?</v>
+
+00:27:38.100 --> 00:27:39.040
+<v Blake Rasmussen>How much can you share about?</v>
+
+00:27:39.050 --> 00:27:39.730
+<v Gavin Verhey>That, you know,</v>
+
+00:27:40.380 --> 00:28:11.270
+<v Gavin Verhey>yeah, I don't have the numbers in front of me, but they were they were two among the two most winning decks in the format. You know, definitely. There's actually a pretty widespread of decks that's played in Popper, which is really encouraging. But Affinity and Tron were yeah, near the top. And like I said, Tron's winrate actually beat beat Affinities. I don't want to get into what the exact numbers are. I don't have them in front of me anyway. But it was it was pretty substantial and they wanted bannings for sure. And as I mentioned, decks like fairies, Blink, Monarch, that kind of stuff might be on the table for future</v>
+
+00:28:11.340 --> 00:28:42.260
+<v Gavin Verhey>that you know, when you make one change, when you do something like change how strong Tron is, it can have ripple effects through the whole format, right? And rather than try and guess too many steps ahead, it made a lot of sense to take the action that made sense given what we see right now and then reevaluate. I'll give you 1 great example. Fairy is is one of the only matchups that is advantage against Tron throughout the whole matchup, pretty sideboard and post side boarding. And with Tron becoming weaker, well, that also means that fairies might see less play because it has less of a predator</v>
+
+00:28:42.500 --> 00:28:50.840
+<v Gavin Verhey>or has a duckett can't prey on as well that's less popular. So I mean there's a lot of different things can move around mid range might be more popular, etcetera, etcetera. So a lot of move there to happen.</v>
+
+00:28:51.970 --> 00:29:21.940
+<v Blake Rasmussen>Yep, and because it's been the most common question I've received lately and people are gonna keep asking until I answer it. The arena economy stream that I have promised for a while, so it is coming. I don't have a date for you or anything like that now. So we have met myself, our communications manager on the digital side and the arena people, I guess several people from the arena team. We met and talked about it and</v>
+
+00:29:22.010 --> 00:29:38.330
+<v Blake Rasmussen>discussed when to do it, that sort of thing. What we are doing is we are going to wait until after Neo. The team wants Neo as another data point in looking at Alchemy's effect on all of Arena.</v>
+
+00:29:39.410 --> 00:29:53.410
+<v Blake Rasmussen>But we are moving towards and discussing holding that stream. I don't have a date for you yet, but we are working in the background to make that happen. So it's coming. I just don't have a date. It will not be before Neo Kamigawa releases.</v>
+
+00:29:55.600 --> 00:29:58.740
+<v Blake Rasmussen>All right, let's see Gavin. Favorite Pauper card.</v>
+
+00:30:00.830 --> 00:30:30.370
+<v Gavin Verhey>Favorite paper card? Ooh, that's a toughie. I mean, I'll say one of my favorite decks is has been for a long time, Blue black control and all the different flavors of that. So Gurmag Angler is usually my kill condition there, and I really like that card. Because paper doesn't have a lot of big creatures. It's kind of hard to get big creatures sometimes, especially in control decks. So by being able to play a bunch of stuff, slimmed down your angler and then hold on to your 55 while you control the game, it really gives it a kind of unique play pattern for controlling.</v>
+
+00:30:30.710 --> 00:30:37.280
+<v Gavin Verhey>It hasn't been very good recently so haven't been playing that one a lot, but maybe with the the Tron Band it'll have more of a of an opportunity.</v>
+
+00:30:38.890 --> 00:30:41.980
+<v Blake Rasmussen>To the surprise of no one, my favorite paper card is Mulldrifter.</v>
+
+00:30:43.030 --> 00:30:43.620
+<v Blake Rasmussen>That that's.</v>
+
+00:30:43.660 --> 00:30:44.620
+<v Gavin Verhey>It's so hard to go.</v>
+
+00:30:44.630 --> 00:31:03.800
+<v Blake Rasmussen>Wrong with it. It's my favorite. Yeah, it's my favorite card that happened. It also happens to be legal in Pauper. Can we get some info on what formats are getting DNR updates next week? We'll share that next week. It's not the focus of this stream. We'll share what formats are affected next week. It is multiple formats, I can give you that.</v>
+
+00:31:05.230 --> 00:31:11.590
+<v Blake Rasmussen>Bah Bah Bah Bah Bah Gavin. Was it an easier decision to ban Bonder's ornament or Prophetic prism?</v>
+
+00:31:13.420 --> 00:31:43.750
+<v Gavin Verhey>The first card we knew we wanted to knock was Bonder's Ornament. And by the way, if you were curious about any of this stuff, a lot of this is actually covered in the article that's up on Daily MTG right now and my correspondent, Good Morning Magic video. So go check those out. Some of those pieces of information might be there, but Bonderman was the card that we knew we wanted to hit first. That was the more recent addition to the deck and has really helped it keep on pace with the control decks and the monarch decks and everything. And it was never really intended, as I mentioned, for one-on-one play. It's only common because of a quirk of how Commander works.</v>
+
+00:31:43.850 --> 00:31:45.800
+<v Gavin Verhey>Prism we there was plenty of discussion about,</v>
+
+00:31:46.480 --> 00:32:07.120
+<v Gavin Verhey>but ultimately all seven of us unanimously agreed to hit it because really it does allow the deck to play whatever colors it wants. It's helped the Tron deck be on top for a long time. And the comparisons to Arkham's Astrolabe I think are, are pretty apt. And like I said, you can go check out the article for a little more in depth information. But that was the order they went in, but they were kind of wrapped up together pretty closely, I would say.</v>
+
+00:32:08.450 --> 00:32:09.100
+<v Blake Rasmussen>OK.</v>
+
+00:32:10.680 --> 00:32:13.080
+<v Blake Rasmussen>Next question now I'm kind of.</v>
+
+00:32:13.430 --> 00:32:15.580
+<v Gavin Verhey>Can I answer one question that I see in?</v>
+
+00:32:15.590 --> 00:32:17.640
+<v Blake Rasmussen>Chaps. Yeah, sure. Yeah.</v>
+
+00:32:17.810 --> 00:32:23.300
+<v Gavin Verhey>Yeah, Zero Shift 1990 and a couple others have asked about Swords to Plowshares. Currently I get.</v>
+
+00:32:23.310 --> 00:32:24.300
+<v Blake Rasmussen>Things about this on Twitter.</v>
+
+00:32:24.310 --> 00:32:40.890
+<v Gavin Verhey>All the time. Yeah. Currently source the plowshares is showing up on gather at common because of a quirk of how arena works and it's covered in a spellbook. It's not actually intended to be common. There's I've even checked as of yesterday. There's a fix in the queue to get that changed, but no, source of plowshares is not actually legal and proper. Please do not include it in your property.</v>
+
+00:32:41.690 --> 00:32:46.890
+<v Blake Rasmussen>That there is a ticket. We've seen it in the system, it will get fixed, but yet not</v>
+
+00:32:47.830 --> 00:32:49.130
+<v Blake Rasmussen>right at the moment.</v>
+
+00:32:50.430 --> 00:32:51.240
+<v Blake Rasmussen>Um,</v>
+
+00:32:52.740 --> 00:32:55.560
+<v Blake Rasmussen>let's see. Sure.</v>
+
+00:32:55.650 --> 00:32:56.920
+<v Gavin Verhey>This is for Gabby.</v>
+
+00:32:58.770 --> 00:33:01.990
+<v Blake Rasmussen>Who is your favorite Co commentator back when you did coverage?</v>
+
+00:33:03.100 --> 00:33:24.930
+<v Gavin Verhey>Ohh, it's gotta be Brad Nelson. I mean, as have as you know, it's this question coming from F Freak, right? So I think, I think I'm gonna say Brad Nelson sounds like a safe choice here. No, I mean, I, I love doing, I love doing coverage back in the day. I would happily do it again. And working with Brad, who I believe is 1. Asking this question was a total delight. And seeing him grow in his role in Magic and Negro in my role in Magic has both been a great time.</v>
+
+00:33:26.900 --> 00:33:48.820
+<v Gavin Verhey>One question I wanted to ask or answer that I saw here in chat was about Expedition Map. Is there a chance we could get Matt back now that those other two cards are banned? Much like the answer I gave for Sojourners Companion earlier? We kind of want to see what impact this has, right? You don't wanna change your variables too much at once. So we're going to see what impact banning the ornament and Prism has and then maybe Map could come back in a future be in our update.</v>
+
+00:33:50.510 --> 00:33:51.160
+<v Blake Rasmussen>Sure.</v>
+
+00:33:53.320 --> 00:34:04.220
+<v Blake Rasmussen>Additional question on banned considerations. Was there any look at banning? Well it says Chromatic Lantern, but I think they mean a different card or Lotus Petal for affinity.</v>
+
+00:34:05.660 --> 00:34:08.190
+<v Gavin Verhey>I apologize I missed the first card was. Can you repeat that?</v>
+
+00:34:08.820 --> 00:34:11.880
+<v Blake Rasmussen>I think you're talking about they said chromatic Lantern. I think they mean chromatic sphere.</v>
+
+00:34:12.770 --> 00:34:42.580
+<v Gavin Verhey>Oh, chromatic sphere, chromatic star or Lotus petal? Yeah, we you know, we did look into those, but we're not as worried about the one shot fixing those cards entail. Really. It was the more, hey, you play this once and your man has all unlocked. I mean, prophetic prism and Arkhams Astrolab before it. Part of the challenge is you play one card and then you go from zero colors to all the colors forever. And the fact normally that comes with a cost either only happens once or you have to go down a card at least to cast it, like a Prismatic Lens.</v>
+
+00:34:42.750 --> 00:35:01.220
+<v Gavin Verhey>But with Prophetic Prism, you just cast it and then you get your card back right away. So you don't, it doesn't even cost you that. And that was part of the of the strength there. If Lotus Petal and those cards are a problem in the future, I mean, certainly Lotus Petal looks like a card that could be quite scary in the right decks. We could look at hitting them, but there's no plans to do that at this time.</v>
+
+00:35:02.450 --> 00:35:13.330
+<v Blake Rasmussen>OK, again, I think you've answered this question elsewhere, but if the Pauper panel is successful, do you expect that panels for other constructed formats would pop up?</v>
+
+00:35:14.380 --> 00:35:44.970
+<v Gavin Verhey>You know, this is a great question. I've got this one a lot since we announced the proper format panel last week, specifically from legacy players. And my answer is let's see how the proper one does. You know, this is the first time we're trying anything like this. If it's awesome and successful and things go well, I think there's certainly a much higher chance we could adopt it for other formats. And if it doesn't, then I probably shouldn't, right? So let's give this a run, maybe check in six months in a year and see how things have kind of gone. But it's not off the table. I actually did a great podcast yesterday with Leaving a Legacy, which will be out</v>
+
+00:35:45.050 --> 00:35:53.110
+<v Gavin Verhey>later this week, where they were asked the same question. I know there's a lot of excitement from the legacy community about this potentially. And, you know, let's kind of wait and see how the popular one does.</v>
+
+00:35:54.530 --> 00:36:26.220
+<v Blake Rasmussen>Sounds good. This one's for me, This type of BNR announcement stream is great. Thoughts on doing this for other formats? Yeah, absolutely. We needed, sometimes we need the timing to line up where the show isn't already spoken for. But I absolutely love giving this sort of analysis over video and and talking about it. Being able to answer questions live. You know, an article is great. It gives you everything that we have to share at the time and but you know, there's not a ton of interaction.</v>
+
+00:36:26.300 --> 00:36:55.530
+<v Blake Rasmussen>You can ask questions like what do you think of chromatic sphere, Lotus, petal. So I love these. They don't always work out for the BNR. And it's also worth noting that Gavin is here talking about Popper specifically because he's on the pauper format panel. When we do a BNR, if it's multiple formats, B&amp;R's are are put together by a whole team of people. Often those meetings have 20</v>
+
+00:36:56.300 --> 00:37:11.690
+<v Blake Rasmussen>ish people in them and so there's a lot of different expertise coming from different areas. So absolutely. But it might be something like if we if we have bands in three formats, maybe we talk specifically about one or something like that. But yeah, I think.</v>
+
+00:37:11.700 --> 00:37:26.450
+<v Gavin Verhey>It's and one thing I'll say that too is if people in chat are interested, something we could look at doing in the future is having a good morning magic episode that covers the bands with someone chatting about them not making any promises. But if that's the thing you would like, drop that in the chat and</v>
+
+00:37:26.540 --> 00:37:28.600
+<v Gavin Verhey>maybe I'll look into seeing if we can make that happen in the future.</v>
+
+00:37:29.650 --> 00:37:45.820
+<v Blake Rasmussen>Yeah, absolutely. Yeah. For those who don't know, Gavin has a YouTube channel called Good Morning Magic where he talks about a variety of topics from design and development to just tricks with things and kind of whatever. Whatever Gavin wants to talk about, he have fun.</v>
+
+00:37:46.490 --> 00:37:47.480
+<v Blake Rasmussen>We have fun.</v>
+
+00:37:48.930 --> 00:37:52.350
+<v Blake Rasmussen>Let's see, we'll pauper still be a PTQ format.</v>
+
+00:37:53.950 --> 00:38:07.350
+<v Gavin Verhey>You know, I I don't work on the OP side of things, so I can't really speak to what the plans are for Popper there. I'll say that the creation of the proper format panel should not impact whether or not there's a PDF format or not, but I can't speak to what the future plans for the format are.</v>
+
+00:38:08.350 --> 00:38:12.150
+<v Blake Rasmussen>Yeah, I I haven't heard any changes yet. That doesn't mean</v>
+
+00:38:12.840 --> 00:38:16.160
+<v Blake Rasmussen>some might not happen, but I haven't heard anything about it being moved away.</v>
+
+00:38:20.260 --> 00:38:28.980
+<v Blake Rasmussen>Any thoughts about adding a permanent historic artisan popper Q2 arena? It's a great thought. I don't have any knowledge or information about that.</v>
+
+00:38:30.010 --> 00:38:41.580
+<v Gavin Verhey>Yeah, and on that note, I guess I didn't say this earlier, but these Popper bands are specifically for the Magic Online and Paper Popper format. Your prophetic prisms are still safe in Magic Arena Popper, so go nuts with those.</v>
+
+00:38:42.600 --> 00:38:43.070
+<v Blake Rasmussen>Hmm,</v>
+
+00:38:44.680 --> 00:38:48.340
+<v Blake Rasmussen>yeah, Art artisans are slightly different format because it uses the Arena</v>
+
+00:38:49.000 --> 00:38:49.830
+<v Blake Rasmussen>cardpool.</v>
+
+00:38:53.310 --> 00:38:54.440
+<v Blake Rasmussen>Let's see</v>
+
+00:38:56.370 --> 00:39:02.340
+<v Blake Rasmussen>again the questions about other formats. So just like why not fix Standard or Modern that are both broken right now?</v>
+
+00:39:03.770 --> 00:39:14.100
+<v Blake Rasmussen>The questions like that more formats will be addressed next Tuesday. We just wanted to give the proper format panel. It's time to shine because it's new. It's new and shiny.</v>
+
+00:39:15.920 --> 00:39:46.360
+<v Gavin Verhey>Can I ask, can I answer a question about Monarch, please? This up here somewhere there was a question from Jay Marzy Harris about the Monarch mechanic and Popper. You know, that's a that's a definitely a weighty discussion and more than I could cover the full extent of in just a couple minutes here. But the monarch is someone's really unique for Popper and something that really only comes up in that format a little bit legacy maybe, but mostly just in in Popper in constructed formats. It's also very powerful. But the one thing that I like about Monarch is it encourages attacking,</v>
+
+00:39:46.440 --> 00:40:15.720
+<v Gavin Verhey>right? Encourages you to play jacks that attack people. And there is a a built in answer to the mechanic. With that said, it's a very powerful the cast and hold on to and then just, you know, wall up and howling mine yourself every turn. So it's not off the table. We could remove the mechanic in its entirety or individual cards in the future. But really for this series of bands, we wanted to kind of look at addressing these immediate problems. And then when it comes to crafting the format and doing things like maybe taking Monarch out, we could look at that in a future BNR update. But no plans to do that at this time, although certainly the conversation has come up.</v>
+
+00:40:16.940 --> 00:40:35.760
+<v Blake Rasmussen>Yep. And Gavin, I think you talked a little bit about this in your article announcing the proper format panel. The question is why treat bans differently for different formats? Having some is panel driven and others direct doesn't make much sense. So can you talk about what the impetus was for creating the panel for the proper format?</v>
+
+00:40:36.590 --> 00:41:06.590
+<v Gavin Verhey>Yeah, that's a really great question, Blake. So the creation of the panel, you know, for a long time we've managed it totally in house and had no real external work done there. But there's a few challenges. 1 is that to properly ban a card, you really need to do research on the format, understand how the format works, play games of the format. And, you know, understandably we have a lot of other formats to work on, standard, modern, draft and so on. And so, you know, paper is a great format that I love, but it's also much smaller than those formats. And so it didn't make a ton of sense.</v>
+
+00:41:06.680 --> 00:41:11.570
+<v Gavin Verhey>Constantly divert resources into going from zero to 60 on paper. And</v>
+
+00:41:12.650 --> 00:41:42.720
+<v Gavin Verhey>in the past year and a half, there's been a number of times where Popper has kind of lingered because cards haven't gotten banned fast enough for people, for example, fall from favor Chatter, Storm and even recently as of right now, Atog. And so by creating the panel, we're hoping to have a much quicker turnaround here. And kind of it really goes to getting a dedicated group of people who know the format well, which doesn't really exist so much inside the walls of Wizards, but definitely exist on the outside. I also want to clarify one very important thing that unlike, say, the Commander Rules Committee,</v>
+
+00:41:42.810 --> 00:42:12.900
+<v Gavin Verhey>it's not like this group's word unilaterally goes and there's no checks and balances on the inside. The difference here is the proper format panel comes up with a recommendation and then that still goes and gets vetted through all the appropriate people. So in this case, we came up with our recommendation, all seven of us agreed. And then I ran it through the normal channels of talking with people like Ian Duke and Dave Humpherys and Aaron Forsyth to all get their approval on it. They all said, yeah, sounds great. You're reasoning seems sound, but I could imagine a time in the future where we give them a recommendation and they're like, oh, hey, actually have you thought about this?</v>
+
+00:42:12.980 --> 00:42:22.120
+<v Gavin Verhey>And given that they're experts at, you know, banning cards, taking that into consideration would be certainly wise on our part. So this kind of a a slight difference there in how things are.</v>
+
+00:42:23.360 --> 00:42:24.070
+<v Blake Rasmussen>Makes sense.</v>
+
+00:42:25.550 --> 00:42:55.760
+<v Blake Rasmussen>This question is good and I'll take a swing at it. Can we get quarterly being artist discussing the formats even if there are no changes? So I'm gonna kind of break that into two questions, one, doing BNR's on a regular cadence and two, discussing formats even when there are no changes. So I'll take the second one first I guess, because I think it's easier. Whenever we have a BNR announcement or say there's going to be a B&amp;R, there's a, there's a great disturbance in the community. People talk about it, what should, what</v>
+
+00:42:55.830 --> 00:43:03.390
+<v Blake Rasmussen>wouldn't be. So I'm I would be unlikely to ever do a BNR announcement where the body of the BNR announcement is just no changes</v>
+
+00:43:04.840 --> 00:43:19.030
+<v Blake Rasmussen>we did several years ago we had regular BNR. So they would happen effectively with the release of the four premium sets each or premier sets each year</v>
+
+00:43:19.790 --> 00:43:32.880
+<v Blake Rasmussen>on the same cadence. We moved away from that for a variety of reasons. We want it to be more flexible. The timing didn't exactly line up. We need to be able to address different sets of different times.</v>
+
+00:43:34.260 --> 00:43:45.940
+<v Blake Rasmussen>So we moved away from those sorts of regular runs tied to those would often say no changes, but we would always see this churn in conversation about like this should be banned. That should be banned and</v>
+
+00:43:47.150 --> 00:44:11.060
+<v Blake Rasmussen>the, the no changes being ours is not something I'm super interested in revisiting. That said, the idea of just having like a state of the format discussion is something we've actually talked about and Gavin's talked about and we've talked about utilizing that here on weekly or or Good Morning Magic and, and just bringing in some of our internal format experts to talk about the, the format generally. So that's certainly possible.</v>
+
+00:44:12.450 --> 00:44:16.240
+<v Blake Rasmussen>Now the question of doing them on a regular cadence</v>
+
+00:44:17.100 --> 00:44:47.510
+<v Blake Rasmussen>possibly, but I don't see that happening honestly during during the pandemic. And and the reason is that so much play right now is focused on digital. There there is in person play happening, but that's not the focus of a lot of people as they as they try to stay safe during the pandemic. And digital play by its very nature needs more flexible fast ability to make changes. And so I think there may be a day where we</v>
+
+00:44:47.580 --> 00:44:52.900
+<v Blake Rasmussen>get back to regular BNR announcements, but I don't think we're there anytime soon.</v>
+
+00:44:55.130 --> 00:44:57.720
+<v Blake Rasmussen>All right, Next up.</v>
+
+00:44:57.730 --> 00:45:09.980
+<v Gavin Verhey>Yeah. And once again, I'll mention that, yeah, Blake alluded to maybe on Good Morning Magic, we can do that sometime. So if you'd love to see a an episode that's bringing someone on to talk through just the health of every format, that could be a fun episode. So let me know.</v>
+
+00:45:10.820 --> 00:45:12.490
+<v Blake Rasmussen>Yeah, absolutely.</v>
+
+00:45:14.670 --> 00:45:36.540
+<v Blake Rasmussen>Yeah. And actually, so I'm going to, I'm going to plug something here. There's not really a question, it's a statement, but it's a good one. It says more communication is so much better than radio silence. Totally agreed. So I am going to plug and I wasn't prepared for this. I have a link for anybody, but maybe someone who has it can do it in the chat. We have an official Magic the Gathering Discord that is run by my team</v>
+
+00:45:38.030 --> 00:46:07.100
+<v Blake Rasmussen>where we are doing we are working to do exactly that. So we have community managers who are on their regularly. We're doing something on a semi regular basis. We've done a couple of them. We're working to do a few more that we're sort of calling office hours where we basically have a topic and we let people ask much questions much like we're doing right now. And the goal there is to have that additional communication and to talk about that. In fact, we are probably</v>
+
+00:46:07.450 --> 00:46:16.080
+<v Blake Rasmussen>when I threw this on idea on my team the other day was was doing one about communication. Like, what do you want to see out of us communicating with you? Talking</v>
+
+00:46:17.320 --> 00:46:34.990
+<v Blake Rasmussen>as someone whose job is communication, I agree more communication is better, but we also want to have that back and forth. So yeah, definitely check out the official Magic Discord and maybe someone can put a link in chat because we're going to try to do quite a lot of that. It's also a place that you can find games and online playing that sort of stuff.</v>
+
+00:46:36.730 --> 00:46:39.700
+<v Blake Rasmussen>OK, next question,</v>
+
+00:46:44.120 --> 00:46:52.000
+<v Blake Rasmussen>when do Kamigawa previews begin? The debut is next week on Thursday the 27th.</v>
+
+00:46:53.280 --> 00:47:16.880
+<v Blake Rasmussen>Iterate what I said at the beginning. We are also doing Rose Waters teaser on Monday. So that's the one where you gives some hints as to what's coming up in the set. If you're really interested in Neo content generally, we've been running these stories, these short stories every day that are tied to a certain piece of art</v>
+
+00:47:18.810 --> 00:47:44.970
+<v Blake Rasmussen>that might be Tartary, certain type of card, um, every day that gives you kind of a view of Kamigawa at high points over the last 1200 years from original Kamigawa to now. And then the full story for the set begins on Monday as well. So check out the story Monday, Tuesday, Wednesday into Thursday to get more of that Kamigawa content.</v>
+
+00:47:47.750 --> 00:47:49.030
+<v Blake Rasmussen>Next up,</v>
+
+00:47:51.400 --> 00:47:52.970
+<v Blake Rasmussen>let's see</v>
+
+00:47:54.050 --> 00:47:54.790
+<v Blake Rasmussen>umm,</v>
+
+00:47:58.330 --> 00:48:03.560
+<v Blake Rasmussen>I don't think we're going to rank the members of the PFP from tallest to shortest, but it made me giggle. Thank you.</v>
+
+00:48:03.750 --> 00:48:09.820
+<v Gavin Verhey>No, I actually couldn't even tell you because I've only met a bunch of them via video. So I mean, I guess, but.</v>
+
+00:48:11.040 --> 00:48:20.060
+<v Blake Rasmussen>Yeah, Game, do you want to talk a little bit about one thing we haven't touched on for the proper format panel and the reason it's virtual like is they're from all around the world.</v>
+
+00:48:22.110 --> 00:48:52.980
+<v Gavin Verhey>Yeah, and to me, it was so important to be able to show off the range that Popper players that there are, right? There's people who play online, people love playing in paper, people who play in Italy, Brazil, Japan, and really getting that universal view of all of the format for a lot of different angles. And let us do a lot of really cool things too. In fact, Ryuji, who is our Japanese member of the popular format panel, actually translated my BNR update into Japanese and is going to be sharing that on Twitter as well for like the Japanese audience. So there's a lot of really cool stuff</v>
+
+00:48:53.060 --> 00:49:06.710
+<v Gavin Verhey>that we're able to do because we are global and it was really important to me to pick them. But as a result, I mean, a lot of they only know from online, right? Like it's like I know Heisen 01 these crushed me and matching online leagues before, but like I've never met her in real life. So is he tall? Is he short? Sorry I couldn't tell you.</v>
+
+00:49:08.050 --> 00:49:08.870
+<v Blake Rasmussen>Is a giant.</v>
+
+00:49:10.700 --> 00:49:15.630
+<v Gavin Verhey>I know that gives him and Andrea Marcucci know each other, so I'm sure he's got great cooking sense. That's what I'm I'm sure about.</v>
+
+00:49:17.670 --> 00:49:26.340
+<v Blake Rasmussen>Gavin, are there ever card slots in products that are designed for Popper, or will the curation of the proper format primarily be via bands?</v>
+
+00:49:28.220 --> 00:49:57.330
+<v Gavin Verhey>Popper mostly by the vast, vast, vast, vast, vast majority of the time is a place where the car just kind of just fall into right. It's like, hey, we make cards. There are comments, they show up in the format. One thing that has happened a little bit with sets like Modern Horizons and Commander Legends and even reprints that's like Masters is that these sets have a higher power level at common than the normal or are targeting different things. And I think that's been really cool. So with Commander Legends</v>
+
+00:49:57.400 --> 00:50:27.320
+<v Gavin Verhey>as the lead designer of that product, one of my very sub goals was hey, we should make some cool cards for Popper that are interesting for that format. Fiery Cannonade is one that I was particularly interested in. I originally had a steam blast, but it got turned into fiery cannonade with the addition of pirate theme as a red sweeper, which the format was really missing and I'm glad that it has now. I'm glad we got some big creatures in there. Popper has had a dirt a big creatures you could cast for a long time. And so cards like Annoyed Altisaur, Boarding Party, Maelstrom Colossus,</v>
+
+00:50:27.430 --> 00:50:48.570
+<v Gavin Verhey>all really cool to have into the format. So not most of the time, but it's something that we think about. And in fact, recently I was going through the Kamigawa Neon Dynasty list to see if there's any cars in there that I thought wanna make make popper. So I think there is one card that will be at least a strong contender for playing the format. So have to wait and see what that is.</v>
+
+00:50:50.050 --> 00:50:50.420
+<v Blake Rasmussen>OK,</v>
+
+00:50:51.860 --> 00:51:08.970
+<v Blake Rasmussen>Speaking of the BNR, why are things never restricted anymore? As an old Type One player way back when, I was always fine with restrictions. Fans are so big and seem overcorrecting. So I can share what Aaron Forsyth has said publicly a number of times is effectively that</v>
+
+00:51:10.620 --> 00:51:13.610
+<v Blake Rasmussen>we don't like the inherent</v>
+
+00:51:15.280 --> 00:51:35.080
+<v Blake Rasmussen>volatility of having one powerful card in your deck and it being erased to who draws that copy first. So, you know, we'll use OCO as as an example of a super powerful card. That card was board dominating. Super powerful, got banned in Standard,</v>
+
+00:51:35.920 --> 00:51:55.520
+<v Blake Rasmussen>has been a powerhouse in other formats and banned in other formats as well. And if it was just like who drew your OCO first or oops, I actually had my OCO on turn two or three, the one copy it's, it's actually far more frustrating than just not being able to play it at all. That's what he said publicly. Gavin, do you have any additional insight?</v>
+
+00:51:56.440 --> 00:52:26.290
+<v Gavin Verhey>No, you basically said exactly what I was going to say. It's both very frustrating to lose to when you're like, ohh, they drew there one of Oco and and crushed me or whatever. And also, I mean, doesn't move the needle that when it comes to like deck defining archetype defining card doesn't really move the needle that much. You know, if I'm like, hey, you could play with one ATOG in your deck now. Well, that doesn't really change if you gonna play affinity that much or not. It just means that sometimes you randomly draw your one Atog. So yeah, we're not super huge on restricting formats, with the exception of Vintage, of course, where that's kind of a key element</v>
+
+00:52:26.380 --> 00:52:27.650
+<v Gavin Verhey>of making sure everything is legal.</v>
+
+00:52:28.490 --> 00:52:32.780
+<v Blake Rasmussen>Yep. Is there a color in Popper you think could get some help?</v>
+
+00:52:35.080 --> 00:53:04.330
+<v Gavin Verhey>Yeah, I mean, I'll tell you what color doesn't need help and it's blue. Blue has. I know. I mean I love Mulldrifter 2 Blake Blue is pretty well set. But I think what I think less of colors needing help and more of strategies needing help. And definitely various control strategies could use a bit of work and mid range are strategies that have had a real tough time thriving for a long time. Popper has been so polarized. Either you're playing like Tron, which is going to play a huge spells</v>
+
+00:53:04.480 --> 00:53:23.050
+<v Gavin Verhey>or gonna be low to the ground with fairies and or burn or even the white aggressive detective boggles or something like that. I would love to see more stuff exist in that middle and my hope is that with this these changes to Tron, we will see some more stuff that can exist in the middle there. But but time will tell. And certainly Monarch is a huge factor to those dexes existing too. So.</v>
+
+00:53:24.370 --> 00:53:53.900
+<v Blake Rasmussen>Sure thing. All right. This is a question for me. A few weeks ago you talked about working on the announcement organized play or is there any further news about that others not it's it's still moving forward. For those who don't know, we just hired a new director of play whose name you might recognize William Jensen. So he officially started three days ago. So he's just in the building. We're letting him get his feet a little bit wet and we're he's going to be obviously reviewing that the plant, reviewing the plan that was</v>
+
+00:53:54.290 --> 00:53:59.000
+<v Blake Rasmussen>in progress and we are still marching towards announcing that</v>
+
+00:53:59.930 --> 00:54:10.420
+<v Blake Rasmussen>sometime in the next few months. So yeah, it's still on track, still still going forward. Everything's good there. But I don't have any additional information on that.</v>
+
+00:54:13.600 --> 00:54:29.270
+<v Blake Rasmussen>Here's a good question. In the bands, you mentioned considerations to altering certain decks in the format. Does the panel intend to shift the format into some ideal form that they're looking for? So does the panel have a goal that you're working towards or what is the ideal?</v>
+
+00:54:30.370 --> 00:55:00.900
+<v Gavin Verhey>Yeah, we've been working on talking about our vision for the format. Absolutely. But kind of the, the number one pressing thing at the moment was, hey, there's this affinity problem. Let's try and address it as quickly and as effectively as we can. And we're still talking about overall vision and that might help craft some of the direction that we want to take with some of these things. But you know, we certainly don't have anything like, nor do I think we should have something at this point that's like, hey, our vision is the of the format includes no blue cantrips and no monarch and, and whatever, right? We're not there. And I think that something like that</v>
+
+00:55:00.970 --> 00:55:31.490
+<v Gavin Verhey>can almost be more damaging than it is helpful sometimes. But trying to create a vision, a consistent line, we can say something that really speaks to what paper is, is something I'm literally actively in in conversations with right now. Because paper is a format that for a long time hasn't really had a pitch besides just it's all Commons. But something that gets at what the identity of the format is, kind of like how commander has to robustly got an identity or even standard and to maybe a lesser extent modern has an identity are all things that would like to be able to do. So it's something we're talking about</v>
+
+00:55:31.600 --> 00:55:33.290
+<v Gavin Verhey>and I have some ideas, but nothing to share at this.</v>
+
+00:55:34.410 --> 00:56:04.220
+<v Blake Rasmussen>Yep, and then the people asking to repeat the bands. I suggest if you want to head to dailymtg.com right now, Gavin's article is up. We're not only does it list the three banned cards, but actually can we put the graphic back up on the screen? Enough people are asking for it. Not only does he name the three cards, but goes through his whole discussion. So if you missed his discussion earlier, you can get a sample of it on dailyempg.com.</v>
+
+00:56:06.040 --> 00:56:10.730
+<v Blake Rasmussen>All right. We've only got about four minutes left, so I want to make sure that we grab,</v>
+
+00:56:11.510 --> 00:56:12.450
+<v Blake Rasmussen>um,</v>
+
+00:56:13.260 --> 00:56:17.400
+<v Blake Rasmussen>one or two more questions before we go.</v>
+
+00:56:18.750 --> 00:56:20.030
+<v Blake Rasmussen>That didn't turn.</v>
+
+00:56:25.520 --> 00:56:41.880
+<v Gavin Verhey>And as a reminder for everyone on those bands, they'll go into effect on Magic Online tomorrow morning at 10 AM. So they will be live for the challenges this weekend. That's something we were really excited about. So I know we'll be following all weekend and many of people on the panel will be playing in them with the with with cool decks. So see what happens there.</v>
+
+00:56:43.180 --> 00:56:55.390
+<v Blake Rasmussen>Alright, lot of great questions. We aren't able to get to the mall, but let's do this one. Gavin, do you have any recommendations, recommendations or recommended guides for getting into Popper if someone's interested now?</v>
+
+00:56:56.230 --> 00:57:26.380
+<v Gavin Verhey>You know, I don't have a link off hand, but I'll say that Paige Smith, one of the members of the Popper format panel, writes articles over on Cool Stuff Inc that that talk about the format and length. If you speak Italian, Hysen 01 makes awesome YouTube videos and in fact, most people on the panel do content in their respective language. Alex Ullman has a great website, Nerd of the Core, where he updates people with decks as well as format stuff. So I don't have any links at the moment, but if you search around on popular websites, you know</v>
+
+00:57:26.470 --> 00:57:56.530
+<v Gavin Verhey>that normal Culprits Channel, Fireball, Cool Stuff Inc, Star City Games, you can find all kinds of articles talking about Popper if you look a little bit. And then also we post decklists from Magic Online on our own website. And I don't have exactly the URL, but if you Google Magic Online challenge decklists for Magic Online League Pop or decklists, you'll find them and you'll see what's getting played right now. I'll of course give you the caveat that things are going to change a little bit with Affinity gone. So maybe you want to wait till the weekend to see what's going on, but it's a really wide format</v>
+
+00:57:56.660 --> 00:57:57.810
+<v Gavin Verhey>with a lot of different ways you can.</v>
+
+00:57:59.040 --> 00:58:00.390
+<v Blake Rasmussen>Yep, absolutely.</v>
+
+00:58:01.520 --> 00:58:17.520
+<v Blake Rasmussen>All right, let's see, umm 22222. A number of questions again about the nature of the BNR announcement next Tuesday. What formats will there be unbanned? Stay tuned. We're given paper its moment to shine today and we will get back to that.</v>
+
+00:58:19.020 --> 00:58:25.230
+<v Blake Rasmussen>Which of us is better at Wordle? I I don't, I don't honestly know if Gavin even plays Wordle. I sort of assume he does, but.</v>
+
+00:58:25.920 --> 00:58:29.070
+<v Gavin Verhey>I've I've been whirling. I wake up with a little a little while in the morning.</v>
+
+00:58:29.080 --> 00:58:30.570
+<v Blake Rasmussen>That's I don't know.</v>
+
+00:58:30.620 --> 00:58:40.510
+<v Gavin Verhey>Yeah, I'm usually about a 4A4. I've gotten some threes. I say I'm like 3 to 4 guesser. I'm not one of those people who like just gets it into. I'm no Sheldon Menery or whatever, you know.</v>
+
+00:58:42.960 --> 00:58:45.540
+<v Blake Rasmussen>I feel like you have to be a little lucky to hit on 2.</v>
+
+00:58:46.470 --> 00:59:09.560
+<v Blake Rasmussen>OK, that's gonna be it cause I gotta do my outro as well. So big thanks to Gavin for coming on and sharing some pauper knowledge again. If you want to head to dailymtg.com right now you can see Gavin's thoughts on the bands reasoning. You can also go back and watch the show again because he talked about a lot of it.</v>
+
+00:59:10.820 --> 00:59:24.650
+<v Blake Rasmussen>These secret layer Aquarius drop is coming up soon. They are islands. They are lovely. Sean, if we can throw those back up on the screen. Thank you very much. So this is the Aquarius drop</v>
+
+00:59:26.350 --> 00:59:57.070
+<v Blake Rasmussen>and then Double Feature is releasing next week on the 28th and there are preview events happening at select WPN stores this weekend. So get in touch with your local game store to see what they're doing and take part. Other than that, Neo content is starting in force next week. Monday will be Mark Rose Waters teaser as well as the first of the main stories</v>
+
+00:59:57.320 --> 01:00:20.150
+<v Blake Rasmussen>on the website, all leading into the debut on the 27th right here on twitch.tv/magic. I'll be back with a show after the debut with Dave Humpherys and Maris Molly, and we will talk about all things Neo Kamigawa. So thank you for tuning in and we'll see you next week.</v>
+
+01:00:21.310 --> 01:00:21.960
+<v Gavin Verhey>Thanks everybody.</v>

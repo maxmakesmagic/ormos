@@ -93,7 +93,7 @@ Read the [*Alchemy: Kamigawa* State of the Game article](/en/articles/mtg-arena/
 
 # *MTG Arena* Economy Discussion on Weekly MTG
 
-[Tune in to Weekly MTG on Twitch](https://www.twitch.tv/magic) this Thursday, March 17, at 2:30 p.m. PT for a discussion of the *MTG Arena* economy—how it works, the whys behind its design, and goals driving it. There will also be a Q&A session, so get your questions ready!
+[Tune in to Weekly MTG on Twitch](https://www.twitch.tv/magic) ([audio and transcript](/podcasts/e255fbb612d1d9fe32e23600f5d0031fe0dc6bc813d8e5eb70a73f496a3218e6)) this Thursday, March 17, at 2:30 p.m. PT for a discussion of the *MTG Arena* economy—how it works, the whys behind its design, and goals driving it. There will also be a Q&A session, so get your questions ready!
 
 # The Unbroken Blade Begins This Friday
 

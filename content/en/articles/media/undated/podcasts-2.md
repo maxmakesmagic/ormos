@@ -113,11 +113,9 @@ Dec 17 2021
 
 ##### December 16, 2021: NEO First Look
 
-##### December 16, 2021: NEO First Look
-
 Blake Rasmussen, joined by Grace Fong and Mark Rosewater, take a first look at *Kamigawa: Neon Dynasty* details on today's Weekly MTG.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/weeklymtg_20211216_neofirstlook.mp3) 
+[Listen and read the transcript](/podcasts/3a0f1b276d4aa8ebb40cfac8e10e52d3467e7005f6cf9c68c445bd43b2051ef3) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/weeklymtg_20211216_neofirstlook.mp3)
 
 Dec 10 2021 
 
@@ -171,13 +169,11 @@ Dec 3 2021
 
 ##### December 2, 2021: Alchemy on MTG Arena
 
-##### December 2, 2021: Alchemy on MTG Arena
-
 1:32:14
 
 Blake has Designer Dave Humpherys and *MTG Arena*'s Ian Adams on the show to talk about the upcoming digital format Alchemy.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/weeklymtg_20211202_alchemy.mp3) 
+[Listen and read the transcript](/podcasts/27e4f12b147faea8366a1c60589c362a0fcd403dd509c06569b9cade64a5b60c) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/weeklymtg_20211202_alchemy.mp3)
 
 Nov 24 2021 
 

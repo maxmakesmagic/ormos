@@ -94,3 +94,5 @@ The tabletop studio will watch the development of the updated format closely and
 *Magic Online* will implement the new format with its *Core Set 2020* update and will launch new leagues with the new format starting July 2.
 
 For more on the Pauper changes, the bannings, and the new format, check out the video below featuring Ian Duke and Gavin Verhey discussing the updated format.
+
+*[Weekly MTG, June 27, 2019: MC III & Pauper News (audio and transcript)](/podcasts/21c3913e6b1161a654b1f688e35532673217da1b1306f9b11db60a30657f6e93).*

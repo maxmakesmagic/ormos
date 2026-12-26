@@ -1,0 +1,1141 @@
+WEBVTT
+
+00:00:03.240 --> 00:00:33.280
+<v Blake Rasmussen>Welcome to Weekly MTG, the only show coming to you from inside Wizards of the Coast. I'm your host, Blake Rasmussen, and today we have the show I've been promising for a while now, the arena economy, a talk. So I have with me today executive producer Chris Kiritz, and we're going to have a little conversation about the MTG arena economy, and that's what this show is going to be. This is going to be a conversation. And just to frame things before we get started, we consider</v>
+
+00:00:33.350 --> 00:01:03.490
+<v Blake Rasmussen>this is the start of a conversation. This isn't an end point. We're not gonna come in here and solve everybody's problems immediately. It started a conversation. We're going to talk about a number of things. We're going to talk about the economy, how and why it was built the way it was built. We're going to talk about pain points from you, the fans, the ones we've seen, the ones we've heard. We're going to talk a little bit about some small tweaks we're making soon, some things we're exploring for the future. And then we're going to take your questions. So you can see</v>
+
+00:01:03.560 --> 00:01:34.740
+<v Blake Rasmussen>down at the bottom there, we have just just empty G Arena. And then Q&amp;A, we are going to take your questions in chat. If you put questions in chat now we do have someone who's kind of gathering them, so we'll see them, but you're also more likely to get them on the air if you put them in when we get to that Q&amp;A section. And then we're going to answer as many of those questions as we can before the hour is up. I really appreciate all of you being here and I really appreciate Chris Kiritz being here. Yeah, So Chris is, as I said, the executive</v>
+
+00:01:34.810 --> 00:01:40.010
+<v Blake Rasmussen>producer for MTG Arena. So he's the man with all the answers. Every single answer.</v>
+
+00:01:40.560 --> 00:01:43.620
+<v Chris Kiritz>Most of most of the answers we are a team, but.</v>
+
+00:01:43.630 --> 00:02:05.730
+<v Blake Rasmussen>Yeah, so we've got Chris in the hot seat today. So I'm gonna start off asking a bunch of questions. Some we've seen in the community, some we're kind of setting them up to talk about some stuff. So stick with us. We're just going to get started. No more to do. You don't want to hear me talk, you want to hear Chris talk So real quick, so we're talking today about the economy. So just</v>
+
+00:02:05.810 --> 00:02:09.720
+<v Blake Rasmussen>we're all on the same page. First of all, what do we mean when we're talking about the economy?</v>
+
+00:02:09.770 --> 00:02:24.280
+<v Chris Kiritz>Sure. So when we talk about the economy, I want to go back one step further and talk a little bit about what Arena is designed to do right. And our vision for Arena is fun, fast, magic for everyone anywhere. And so when we look at that, that includes</v>
+
+00:02:24.970 --> 00:02:47.510
+<v Chris Kiritz>players who may be less familiar with Magic, people who are just starting out on digital, but also includes veterans and people who have been playing Magic for almost 30 years. So it's a balancing act between all types of players. In addition, you have, you know, constructive players and limited players. And we're trying to present something that is fast and fun for a wide range of players. With that philosophy,</v>
+
+00:02:48.520 --> 00:03:17.500
+<v Chris Kiritz>we knew that we were going to also have to make some concessions. And so some of the things that we know that Arena is not is when we talk about it, is authentic Magic, but it's not necessarily going to be a simulation of Magic all the time. Either the game play or some of the other trappings around Magic in general, how you collect cards or trading and all that stuff. We knew those were things we were going to do up front that we're going to be slightly different. But the goal, again, is fast, fun and accessible. OK, so</v>
+
+00:03:18.200 --> 00:03:41.020
+<v Chris Kiritz>with that in mind, when we talk about the economy itself, the economy is actually all of the ways that players interact with the game, you know, collecting and spending cards and resources, whether it's CR or gold or gem and time, OK. We look at all of these things as part of that economy. And then again we try to make create paths for all of the different player types as best we can.</v>
+
+00:03:41.070 --> 00:03:48.540
+<v Blake Rasmussen>OK, so there's a pretty broad definition of economy here where it's every way essentially that players interact with the game</v>
+
+00:03:48.610 --> 00:04:01.500
+<v Blake Rasmussen>and see bits move around and get to do more things. OK, Yep. So when we built Arena and built it from the ground up a few years back, what</v>
+
+00:04:02.280 --> 00:04:07.790
+<v Blake Rasmussen>when the economy was built, what was its structured around? What was the focus? What was the goal?</v>
+
+00:04:08.850 --> 00:04:13.600
+<v Chris Kiritz>So the original goal of Arena again was really about</v>
+
+00:04:14.540 --> 00:04:44.460
+<v Chris Kiritz>current Magic, right front list, what we call front list, which is, you know, current releases, standard play. And in that what we really wanted to focus on is if you are coming to Arena, you know, how do you build a deck and get to a couple decks and get to what you want to play sooner rather than later. And so the primary economy is built around this idea of building and iterating on a on a deck or a few decks at a time slowly over the course of using the,</v>
+
+00:04:45.270 --> 00:05:04.580
+<v Chris Kiritz>you know, the in game systems, whether it's the weekly quests or the daily wins or purchasing packs, whatever it is, you can kind of take your own pace to build the deck. If you want to accelerate it, obviously you can spend a little bit more up front, but if you don't want to spend, you can earn everything in game just by playing over time.</v>
+
+00:05:05.970 --> 00:05:24.860
+<v Chris Kiritz>And again, that was in the service of somebody who was like, ohh, I'm gonna have decks to play without of the gate. We provide a bunch of starter decks that we expect to be kind of the building blocks, iterating on some of those or taking that as the core and then adding to it and finding your favorite deck that's out in the wild in standard or in the meta and then building towards that. OK.</v>
+
+00:05:26.160 --> 00:05:38.190
+<v Chris Kiritz>You know, one of the things that when we look at if that's the target, you know, kind of where some of the areas where we maybe knowingly didn't target and you know, those kinds of areas are things like</v>
+
+00:05:39.350 --> 00:05:41.900
+<v Chris Kiritz>I am a person who wants to collect a full set.</v>
+
+00:05:43.010 --> 00:06:03.160
+<v Chris Kiritz>This economy doesn't support that particularly well. We know that, we know that and it's a thing that we want to work on improving. We'll talk a little bit about, you know, some of the things we're talking about later, but we know that that was going to be a point because again, this is built mostly around play and play involves primarily decks. Now we know that if you have a robust collection that you can build more decks.</v>
+
+00:06:03.950 --> 00:06:16.640
+<v Chris Kiritz>That's one of the reasons why collecting cards is a core piece of the economy and one of the reasons, you know, when people talk about the idea of dusting right, change, changing, destroying some cards to build other cards.</v>
+
+00:06:17.830 --> 00:06:31.020
+<v Chris Kiritz>We never factored that in because we wanted players to build collections between collections are valuable and are the way you get to more variety overtime. OK. So now we know that again, in building this economy, you know that</v>
+
+00:06:32.380 --> 00:06:36.410
+<v Chris Kiritz>being able to trade those resources and and focus on the things you want is very important.</v>
+
+00:06:37.110 --> 00:06:44.560
+<v Chris Kiritz>So that's where the wild card system comes from, right? And the wild card system is built to</v>
+
+00:06:45.610 --> 00:06:59.660
+<v Chris Kiritz>effectively be that dusting system, but rather than tying it to destroying cards and destroying your collection, we tie it to something that's inherently part of Magic and inherently supposed to be fun, which is opening boosters, right? So.</v>
+
+00:07:00.030 --> 00:07:01.480
+<v Blake Rasmussen>So that's the progress bar.</v>
+
+00:07:01.490 --> 00:07:14.780
+<v Chris Kiritz>The turn right now, obviously you've been around for a long time. You know, that progress bar didn't always exist. It was that we added as we got feedback from players. And like, I don't originally wild cards were completely random and he didn't know when you're going to get your next one outside of this broad window of</v>
+
+00:07:15.510 --> 00:07:39.060
+<v Chris Kiritz>padlock protection. Yeah. So one of the things was like, let's make this very explicit. Let's make it very upfront. You know that every time you open 6 boosters, you're going to get a wild card, which is anyone card that you need, anyone rare card that you need for your deck. And then the sixth time you do that, you'll get anyone mythic that you need for that deck. That is built off of the idea of like, ohh, opening the pack is the way that you're getting the dust, the things you would have destroyed. We're just giving you that up front.</v>
+
+00:07:39.120 --> 00:07:39.490
+<v Blake Rasmussen>OK.</v>
+
+00:07:40.690 --> 00:07:41.250
+<v Chris Kiritz>So.</v>
+
+00:07:41.590 --> 00:07:58.740
+<v Blake Rasmussen>Alright, so you, you started to touch on it. You, you mentioned that completing a collection is, is not, this economy is not especially well suited for that, correct. And you know that's a pain point. So what are some of the other pain points, areas of concern that you see with the economy, right?</v>
+
+00:07:58.750 --> 00:08:10.500
+<v Chris Kiritz>Now, so beyond kind of like set completion, we know that if you are a person who likes to dabble in a lot of decks, build a lot of decks or try a lot of things,</v>
+
+00:08:10.750 --> 00:08:12.310
+<v Chris Kiritz>that sometimes there can be some</v>
+
+00:08:12.980 --> 00:08:26.470
+<v Chris Kiritz>hurdles for you. Again, the way it's built is you have to have a pretty robust collection to be able to bounce around like that. Sure. We know that that is a pain point and can be problematic. We know that</v>
+
+00:08:27.760 --> 00:08:52.790
+<v Chris Kiritz>if you're trying to build your collection, limit is a really good way to do that because as part of the game experience, you're opening a bunch of cards, filling your collection. You're also playing and earning prizes. If you don't like limited, you don't have that option to you, right? And so that there's, there's a pain point there, which is how do I build the collection as a constructed player when this kind of viable path isn't the one for me because it's not something that I enjoy.</v>
+
+00:08:54.580 --> 00:09:01.490
+<v Chris Kiritz>So those are kind of a couple of the big ones that we know about and are you know going to be exploring ways to address and.</v>
+
+00:09:01.960 --> 00:09:05.950
+<v Blake Rasmussen>OK, what about how players do or do not spend wildcards?</v>
+
+00:09:07.420 --> 00:09:13.030
+<v Chris Kiritz>So one of the, you know, when you go back to trying things out, wild cards are a valuable commodity in this</v>
+
+00:09:13.860 --> 00:09:28.460
+<v Chris Kiritz>economy, right? You want to make sure that you're spending them because they are, you know, a little bit slower to come by compared to like, you know, you have to open, you know, a handful of packs and earn them. And then you don't want to make sure that you're sending them on the right things. And so we do see a little bit of</v>
+
+00:09:29.130 --> 00:09:34.060
+<v Chris Kiritz>will say and anxiety and wildfire spends. So people will hold on to them until we know exactly what they want to build,</v>
+
+00:09:34.990 --> 00:09:42.290
+<v Chris Kiritz>but that also prevents them from just kind of diving into some of the things that they want to do. So that is another point where we're aware of and our</v>
+
+00:09:42.930 --> 00:09:45.530
+<v Chris Kiritz>we'll talk about solutions for us as we move along.</v>
+
+00:09:45.540 --> 00:09:49.100
+<v Blake Rasmussen>Well, you know, let's let's dive into some of those solutions right now. So sure,</v>
+
+00:09:50.380 --> 00:10:02.140
+<v Blake Rasmussen>I know your team has to think kind of what what's happening in the next build and then what can we work towards long term. So why don't we first start with some of the stuff you've got coming up sooner?</v>
+
+00:10:02.180 --> 00:10:21.750
+<v Chris Kiritz>Sure. So we'll tackle set completion, right. So in set completion, we know that as you get closer it's going to be easier to get more of the rares and mythics become a problem over time. And the way we have duplicate protection in the packs is that as you</v>
+
+00:10:21.820 --> 00:10:23.880
+<v Chris Kiritz>get closer to rare compete, complete</v>
+
+00:10:24.880 --> 00:10:42.230
+<v Chris Kiritz>opening boosters just feels worse because you're really just looking for the mythics in there. And if you have other errors, you're getting the duplicate duplicate protection gems instead. Hmm. So one of the things that we're going to be introducing here shortly, and I believe it's, I don't have the exact timeline, but it's around SNC, maybe sooner, is</v>
+
+00:10:44.210 --> 00:10:57.530
+<v Chris Kiritz>we're going to sell a pack that is mythic guaranteed. OK, so when you buy this pack, it'll cost 1300 gold. Yeah, there will be a gem bundle that you can get like 10 of them for gems instead. Hmm. But you know, the baseline is 1300 gold. When you open that,</v>
+
+00:10:58.430 --> 00:11:19.980
+<v Chris Kiritz>the rare or mythic slot will be either a wild card of a rare mythic wild card, or it will be a mythic from that set. OK. And we're going to start that with Neo and then we'll see how that goes. And if again, if it's something that people are super interested in, it is working the way we hope it works, then we will continue to have those as part of the set offering moving forward.</v>
+
+00:11:20.050 --> 00:11:20.430
+<v Blake Rasmussen>OK.</v>
+
+00:11:21.010 --> 00:11:29.060
+<v Chris Kiritz>So that is 1, you know, when we're looking at all, right, how do we help people who want to complete sets? That's one of the things we're looking at.</v>
+
+00:11:29.150 --> 00:11:29.500
+<v Chris Kiritz>OK,</v>
+
+00:11:30.600 --> 00:11:45.300
+<v Chris Kiritz>On the other side of that, you have somebody who's who's looking to build a deck quickly. Hmm. We know that there is kind of an inefficiency sometimes in buying a bunch of boosters and then opening them all to get the wild card.</v>
+
+00:11:45.310 --> 00:11:56.680
+<v Blake Rasmussen>Team right you talked earlier about how the economy was built around kind of slowly progressing your deck and building and you're building it and your collection over time but yeah, you're you're referring to someone who wants to day one play the.</v>
+
+00:11:56.690 --> 00:12:00.560
+<v Chris Kiritz>Latest I I am a veteran. I know, like I know exactly what</v>
+
+00:12:00.630 --> 00:12:15.800
+<v Chris Kiritz>they wanna build. I don't wanna go buy packs and try and buy the right assortment of packs from a bunch of different sets to kind of maximize my chances to get the rares while trying to get wild cards. So we're going to offer a wild card bundle that you can just buy in the store.</v>
+
+00:12:15.840 --> 00:12:17.030
+<v Blake Rasmussen>OK, the direct purchase.</v>
+
+00:12:17.040 --> 00:12:23.170
+<v Chris Kiritz>Direct purchase. It'll be 12 rare wildcards and four mythic rare wildcards. The theory is that again, if you</v>
+
+00:12:23.940 --> 00:12:39.730
+<v Chris Kiritz>pretty, pretty good along the way to having a deck that you like that's you know, you think is going to be pretty good, you just want to just finish it off right there. You can buy this from the store. It's 4999, gives you everything you need to just kind of finish your deck or if you wanted to kick start a deck, you'll be able to do that right out of the gate and not have.</v>
+
+00:12:39.740 --> 00:12:41.070
+<v Blake Rasmussen>Can you buy that for gems? Is it?</v>
+
+00:12:41.080 --> 00:12:42.290
+<v Chris Kiritz>Just it is going to be</v>
+
+00:12:43.410 --> 00:12:45.350
+<v Chris Kiritz>RMT only. So real money only</v>
+
+00:12:46.710 --> 00:12:47.190
+<v Chris Kiritz>the</v>
+
+00:12:48.660 --> 00:13:03.130
+<v Chris Kiritz>when we look at that again, it's primarily A Kickstarter and primarily getting around the inefficiency of opening a bunch of packs. You know, I talked earlier about we think collections are, are good, right? So if you try to get to that number of wild cards and rares,</v>
+
+00:13:04.670 --> 00:13:06.460
+<v Chris Kiritz>you will have a bigger collection. But it's</v>
+
+00:13:07.470 --> 00:13:24.500
+<v Chris Kiritz>more inefficient and you will, the bundle gives you slightly better amount of rares and wild cards than you would get just by opening those 50 packs. But you're losing out on maybe some of the randomness that might help build your collection. So it's a trade off that I think players get to make on how they want to interact with the system.</v>
+
+00:13:24.550 --> 00:13:37.810
+<v Blake Rasmussen>OK. I'm going to jump. We're going to get to medium and long-term stuff in a second. I'm going to jump to a question that I'm sure we're seeing a bunch in chat right now and I know we've seen before. So you're talking about</v>
+
+00:13:37.880 --> 00:13:46.600
+<v Blake Rasmussen>elections being important and and also being able to jump around being important. So why is dusting not on the menu for Arena?</v>
+
+00:13:48.550 --> 00:14:00.900
+<v Chris Kiritz>Partly for the reason that I talked about earlier, which is we account for that when you open packs. So we built the system to reward the fun of opening packs and then you build towards your wild cards.</v>
+
+00:14:02.390 --> 00:14:08.580
+<v Chris Kiritz>Dust. The reason we don't do dusting is, again, it was a decision we made early on. Where what we</v>
+
+00:14:09.370 --> 00:14:11.590
+<v Chris Kiritz>wanted to prevent is the</v>
+
+00:14:12.330 --> 00:14:13.920
+<v Chris Kiritz>looking through your collection,</v>
+
+00:14:14.590 --> 00:14:40.350
+<v Chris Kiritz>trying to decide what you want to destroy and for something. And I don't want to. Like, for some people, that's gonna be an easy decision. They know exactly what they want. They'll be able to destroy it. Yeah, something. But for a lot of our players, that's actually a hard decision. It's going to be going to Reddit and like, here's my collection. What should I destroy? Yeah, right. What is the best thing? How do I make sure I don't make a mistake? And with Magic, you know that whenever a new set releases,</v>
+
+00:14:41.570 --> 00:14:58.230
+<v Chris Kiritz>everything can change. You can destroy cards that, you know, six months ago weren't seeing a lot of play and were not valuable. Hmm. And now you you won't have those When the next thing comes along and starts making pieces of your collection more interesting, You those will be you'll have to then</v>
+
+00:14:58.890 --> 00:15:08.700
+<v Chris Kiritz>recreate those or recraft those or how destroy different swath of things to get the thing that you already got rid of once. So one of the things we're trying to do in this is,</v>
+
+00:15:09.360 --> 00:15:11.340
+<v Chris Kiritz>you know, make it fun. Give you that</v>
+
+00:15:12.180 --> 00:15:13.780
+<v Chris Kiritz>dusting experience up front.</v>
+
+00:15:14.460 --> 00:15:17.330
+<v Chris Kiritz>We're obviously it's not called dusting, but do that up front.</v>
+
+00:15:17.560 --> 00:15:18.810
+<v Blake Rasmussen>And get a fraction of a card.</v>
+
+00:15:18.820 --> 00:15:30.010
+<v Chris Kiritz>Up front yeah right. Each pack is very much a a tick towards your next wild card and prevent the just, you know, the feel bads that can have happen when you destroy collections, particularly in those,</v>
+
+00:15:32.340 --> 00:15:39.790
+<v Chris Kiritz>you know, anybody who's not an expert, right, it's going to struggle a little bit more than the, you know, the top tier players who know exactly what they want.</v>
+
+00:15:40.710 --> 00:16:11.800
+<v Chris Kiritz>Hopefully, you know, again, in the in the economy that we have that a lot of those players are playing and engaging in the systems and have a a fairly robust collection. Hmm, So getting to there again, getting to their next deck is hopefully not too much of a problem. The big problem comes when wild swings and deck like, Oh, I've been playing some, you know, Boros deck forever, and now I want to jump into, you know, something simic And now there's not a lot of overlap there. That's where some of the pain is. And that's where, again, we hope that something like, Ohh, wild card bundle will just kick start that you'll have a bunch of the Commons and uncommons.</v>
+
+00:16:11.890 --> 00:16:13.750
+<v Chris Kiritz>Mm-hmm. And now you're just looking for</v>
+
+00:16:14.470 --> 00:16:15.390
+<v Chris Kiritz>OK the rest of it.</v>
+
+00:16:15.540 --> 00:16:45.520
+<v Blake Rasmussen>Alright, so let let's let's jump back to the the things you all are thinking for for kind of medium and long term. So just we got a little sidetrack there, although I know that that was something that the audience wanted to hear. So we talked about wild card spend anxiety, the difficulty in dabbling and exploring, difficulty completing a collection, those sorts of things and and other issues you've seen. So medium and long-term obviously that it gets a little hazy the further out</v>
+
+00:16:45.630 --> 00:16:54.820
+<v Blake Rasmussen>we get on what's actually going to happen. But what is your team thinking about for solutions in those areas and the the sort of medium and longer term?</v>
+
+00:16:54.970 --> 00:16:55.720
+<v Chris Kiritz>So,</v>
+
+00:16:56.440 --> 00:17:11.310
+<v Chris Kiritz>uh, we'll go back to a couple pain points because that's again, how we want to try and focus on things is like, what are the obvious pain points And then what are some things we can do to address those? Umm, so I think we talked about one of the things we talked about is if you're a limited player, you have a very real</v>
+
+00:17:12.200 --> 00:17:26.670
+<v Chris Kiritz>event path that gets you a bunch of cards. You open the cards, you have prizes, they give you gems and boosters. Those boosters that you get you can open in again, accelerate your wild cards and all of those things. Graph builder collection. Yeah, constructive events don't do the same thing, right? They're very.</v>
+
+00:17:27.910 --> 00:17:28.970
+<v Blake Rasmussen>The golden eyes.</v>
+
+00:17:28.980 --> 00:17:50.560
+<v Chris Kiritz>Here golden ICR is you get a handful of IFRS and that doesn't do anything to like the ICR as you get aren't tied to a specific set. They're just the format. So standard as a whole, So you don't know which boosts are going to come from. They don't do anything to progress wild card tracks, so you're not getting any benefit there and it's just a light touch on your collection. So one of the things we're doing here soon,</v>
+
+00:17:52.370 --> 00:18:22.320
+<v Chris Kiritz>probably April May time frame is going to update some of the constructed events to be more similar to what we do with draft. You'll get gems, you'll get boosters as part of doing well. We'll we'll have a slightly different structures for best of 1 and best of three. But the hope there is that by changing what the rewards look like and how you're playing, you're going to have more meaningful progress for collection for opting into a constructed event that might you might currently have right. So, so that's</v>
+
+00:18:22.390 --> 00:18:23.630
+<v Chris Kiritz>one of the things that's coming.</v>
+
+00:18:25.500 --> 00:18:36.130
+<v Chris Kiritz>The other one I think we've talked about a little bit. And again, this goes kind of slightly off topic, but we've heard when we talk about, I'm sure we'll talk a bit more about alchemy, right?</v>
+
+00:18:36.180 --> 00:18:37.770
+<v Blake Rasmussen>Yes, we have a whole alchemy.</v>
+
+00:18:37.780 --> 00:18:46.290
+<v Chris Kiritz>Effective whole alchemy is actually, yeah, So maybe this is best saved there. So I'll skip that one. We'll talk about that a little bit later. But one of the other things is that when we look at</v>
+
+00:18:47.720 --> 00:19:02.760
+<v Chris Kiritz>this is more mid to long term. When we look at one of the concerns is when we look at people who don't know what to spend their wild cards are on or are afraid to spend a wild cards on decks for decks that they haven't tested yet and they don't know if they're any good. We really want to provide a way for people to</v>
+
+00:19:03.710 --> 00:19:04.580
+<v Chris Kiritz>test decks</v>
+
+00:19:05.250 --> 00:19:35.340
+<v Chris Kiritz>to experiment with things they might not be able to build yet. Umm, in a way that is readily accessible. We do this a little bit from time to time with what we call the all Access events. Sure, where you can join an event, you can build whatever you want. We've done it for Historic, we've done it for I think the Alchemy and Standard. We do it on and off. We want something along those lines in a way that can, that isn't just a point in time event, but is part of a process like that. You can go test event now, whether that's against,</v>
+
+00:19:35.450 --> 00:19:57.330
+<v Chris Kiritz>you know, Sparky and you're just, you know, to use a term that maybe not everyone was gold fishing. Just trying to see how well your deck does in a short amount of time and make sure that it feels right. Or if it's some other way for you to, we'll say borrow cards in some form. You know, we don't have the exact form that we want this to take, but this is the kind of thing that.</v>
+
+00:19:57.340 --> 00:20:01.850
+<v Blake Rasmussen>We tried before you buy it kind of situation correct that's that's around more often.</v>
+
+00:20:01.940 --> 00:20:04.910
+<v Chris Kiritz>That's around not just more often, but just available.</v>
+
+00:20:05.460 --> 00:20:32.650
+<v Chris Kiritz>Like ideally it's available just all of the time. It's part of, you know, maybe something like this is actually in your collection, right. When you're put together a deck that you don't have cards for, there's a try it out. Yeah. And then you can play in the play queue or you can play, he said, playing Sparky or something for some amount of time. And again, we don't have all the specifics, but we know that that kind of thing will help reduce some of the fear about spending wildcards. We'll make sure that your deck idea works. You know, there's nothing worse than, you know, building a deck that you think is going to be</v>
+
+00:20:33.440 --> 00:20:53.010
+<v Chris Kiritz>awesome and then you start playing in, you realize, ohh, this doesn't work the way I thought it did and now I'm sad. So we want to kind of reduce those regret moments, right? And then we talked about this with again with dusting like reducing regret is a part of our philosophy on we would rather have you try things and have fun and not regret the decisions.</v>
+
+00:20:53.020 --> 00:21:03.450
+<v Blake Rasmussen>That you make OK, so I'm going to go. We mentioned Alchemy, we said the Alchemy word and I'm sure there are a bunch of questions in chat right now related to,</v>
+
+00:21:03.560 --> 00:21:33.610
+<v Blake Rasmussen>I mean, so we're just going to jump ahead to our, our section on Alchemy, especially because I want to make sure that we get to, we've got a bunch of great questions being fed to me from chat and I want to make sure we get to all of those. OK, so let's start with this. So we introduced Alchemy last December. When we were introducing Alchemy, we were thinking about Alchemy. What kind of considerations were made for the economy in in that discussion? And what about when future formats are added</v>
+
+00:21:33.780 --> 00:21:34.140
+<v Blake Rasmussen>well?</v>
+
+00:21:35.810 --> 00:21:39.530
+<v Chris Kiritz>So with Alchemy specifically, because we knew it was gonna have</v>
+
+00:21:40.260 --> 00:21:50.810
+<v Chris Kiritz>cards to acquire at a slightly different rate than the set, we had a conversation around, you know, what's the best way to distribute cards in this manner? Obviously historic</v>
+
+00:21:52.430 --> 00:21:55.380
+<v Chris Kiritz>anthologies have a model which was, you know, you can buy</v>
+
+00:21:56.330 --> 00:22:15.980
+<v Chris Kiritz>one of all the cards at once and you won't have any bill for can use craft wild cards. Yep. There is a little bit of an appeal to like, ohh, I can get one of everything. Yeah. But one of the things again, what we talked about was there's something satisfying about opening a booster, making progress towards wildcards so you can open,</v>
+
+00:22:17.840 --> 00:22:29.120
+<v Chris Kiritz>you know, tying into that normal magic field. So that's where we leaned into alchemy boosters. Now, because this is new, we've we've tried a couple of different things overtime. We're going to continue to do experiment on how we,</v>
+
+00:22:30.500 --> 00:22:44.010
+<v Chris Kiritz>you know, allow people to acquire those cards, expand the options, maybe tweak some things or yeah or or change some of the offerings. You know, we've, we've tried to bundle, we've tried some other things, we've tried some events where you can play.</v>
+
+00:22:45.250 --> 00:22:55.840
+<v Blake Rasmussen>There's one I think there's one up today that is. You can try a couple pre made decks with alchemy cards in them and then the it's free. Yep, and the rewards are random Alchemy card.</v>
+
+00:22:55.850 --> 00:23:08.380
+<v Chris Kiritz>Correct. Yeah, right. The previous one was again in all Access style I believe, or maybe it was built around, I can't remember which one, but it was alchemy packs for the rewards and that was also free. So we're still playing around with exactly what the right</v>
+
+00:23:09.510 --> 00:23:17.060
+<v Chris Kiritz>distribution there. So we know that there was going to be extra things to collect. What is the right way to get them out? How do we make people excited again? Excited about?</v>
+
+00:23:17.130 --> 00:23:21.020
+<v Blake Rasmussen>OK. So you're still exploring like kind of what the right touch is on that?</v>
+
+00:23:21.030 --> 00:23:40.320
+<v Chris Kiritz>With every argument, but we did again, we did. And there's no, doesn't mean we won't change, but we were committed again to the benefits of what a booster does and how it again can reward you with wild cards and and that kind of thing. When you talk about formats, which is slightly, I mean Alchemy is a format but also has a product, we talk about</v>
+
+00:23:40.390 --> 00:23:43.970
+<v Chris Kiritz>comments in general. Yeah, we it.</v>
+
+00:23:45.200 --> 00:23:47.950
+<v Chris Kiritz>We know how our economy works and we know that</v>
+
+00:23:48.700 --> 00:23:53.870
+<v Chris Kiritz>depending on the format, there may be different pain points like so we talk about historic. Yep. You know, historic is</v>
+
+00:23:54.500 --> 00:24:10.880
+<v Chris Kiritz>all of the sets. If you've been around from the beginning, it's going to be and played pretty regularly. You're going to have a pretty reasonable historic collection. We've gone through a couple of rotations. You've got a bunch of cards, but we know that historic itself is harder to get into. It's not. Wasn't frontlist part of the</v>
+
+00:24:11.880 --> 00:24:12.840
+<v Chris Kiritz>economy? Right.</v>
+
+00:24:13.750 --> 00:24:37.520
+<v Chris Kiritz>We have work to do there just in in some regard. But we also know that it's just like a modern or like, you know, any of the non rotating formats. It just has a higher barrier to entry. Yeah, right. So as a new player, again, we expect most new players to be in standard or Alchemy, something that's more frontless to gets their feet under them, start building their collection. Yeah. And then eventually pivot to an Alchemy or to a historic</v>
+
+00:24:38.160 --> 00:24:38.790
+<v Chris Kiritz>when</v>
+
+00:24:40.130 --> 00:24:48.940
+<v Chris Kiritz>that's right for them. We know that just jumping into this Torcal Bart now a wild card bundle will help again, because it does one of the key things, which is</v>
+
+00:24:49.610 --> 00:25:13.890
+<v Chris Kiritz>you're gonna get 12 rares and four medics and you can doesn't matter which sets they're from and doesn't matter if their historic or standard or whatever it is you want, you can just craft those. So your ability to good to a deck will be faster up front, you know, if you want to take that route. OK. And then I think the other thing, this is a good place to mention this other thing, one of the other things. When we launched Alchemy, we had</v>
+
+00:25:16.540 --> 00:25:19.950
+<v Chris Kiritz>the intent again. There is. We want something that</v>
+
+00:25:21.640 --> 00:25:22.430
+<v Chris Kiritz>is</v>
+
+00:25:24.160 --> 00:25:36.430
+<v Chris Kiritz>meets the needs of digital players. Sure, right. And so when we when we launched that we talked about we're gonna have live formats, which are our digital first formats, Alchemy and Historic. And we're gonna have, you know, tabletop or print formats that more closely match</v>
+
+00:25:37.130 --> 00:25:38.040
+<v Chris Kiritz>tabletop. Yeah,</v>
+
+00:25:39.330 --> 00:25:40.980
+<v Chris Kiritz>when we launched that</v>
+
+00:25:42.180 --> 00:26:02.750
+<v Chris Kiritz>we have three of the quadrants. Yeah, we have standard which matches table top. We have Alchemy, which is your very fast digital lab format. You have Historic, which you know takes everything that's printed or almost everything that's ever been printed on Arena and is again a live format. It has rebalances and takes the Alchemy card changes, but we don't have is a non rotating</v>
+
+00:26:04.310 --> 00:26:05.040
+<v Chris Kiritz>print format.</v>
+
+00:26:05.090 --> 00:26:12.140
+<v Blake Rasmussen>Right, which actually addresses the question I just got fed in chat from Mountain Goat Gigi. Is there anything in the pipe to bring in external format that isn't tied to Alchemy?</v>
+
+00:26:12.870 --> 00:26:30.010
+<v Chris Kiritz>There is, and it's coming relatively soon. Yeah, we will. We don't have the name or the exact definition, but you've seen some previews. If you've been playing, we've run a couple different events. We'll look at the data and make sure we're picking the right one, but we will have here in the next,</v>
+
+00:26:30.920 --> 00:26:31.910
+<v Chris Kiritz>you know, month or two,</v>
+
+00:26:32.730 --> 00:26:51.730
+<v Chris Kiritz>a non rotating format that you can play with tabletop print cards. Yep, no digital only cards, no digital rebalances. It will just be printed or not printed and it will be, you know, it is a, you know, we talked about Pioneer and I'm sure this is also in.</v>
+
+00:26:51.740 --> 00:26:58.150
+<v Blake Rasmussen>The question was actually my next. It's along the lines of my next question. So yeah, continue on Pioneer.</v>
+
+00:26:58.190 --> 00:27:02.640
+<v Chris Kiritz>Right. This will be kind of that bridge to what we hope to get to Pioneer. It's OK.</v>
+
+00:27:03.770 --> 00:27:09.860
+<v Chris Kiritz>I if I'm gonna guess, you guess your question is something along the lines of why we didn't do Pioneer.</v>
+
+00:27:10.390 --> 00:27:15.890
+<v Blake Rasmussen>It, yes, it's the white alchemy instead of pioneer question that we've seen a lot, yeah.</v>
+
+00:27:15.950 --> 00:27:32.210
+<v Chris Kiritz>Yeah. So why Alchemy instead of Pioneer? And this goes back to why we're gonna launch the table format. At the time we launch Alchemy, Historic Hit started to do a lot of the things we would want out of Pioneer, a nonrotating format for players to play the cars that they've collected over time,</v>
+
+00:27:33.700 --> 00:27:44.710
+<v Chris Kiritz>and Historic was filling that niche very well at the time. Yep, it had grown continually since and actually continues to grow as a very popular format</v>
+
+00:27:46.220 --> 00:27:51.510
+<v Chris Kiritz>and so the more pressing need at the time we launched Alchemy was alright. How we have standard,</v>
+
+00:27:52.280 --> 00:27:56.870
+<v Chris Kiritz>we have this non rotating format, but we don't have is something for</v>
+
+00:27:57.530 --> 00:27:58.950
+<v Chris Kiritz>digital players who want</v>
+
+00:27:59.650 --> 00:28:08.890
+<v Chris Kiritz>a more regular balances, more regular iterations on what's popular. Umm, at at the speed that you know, makes sense for a game that has</v>
+
+00:28:09.760 --> 00:28:14.510
+<v Chris Kiritz>lots of play. Right. One of the things we're trying to address is that feeling of, OHH,</v>
+
+00:28:15.220 --> 00:28:17.890
+<v Chris Kiritz>I'm running into the same kinds of decks for,</v>
+
+00:28:18.590 --> 00:28:39.080
+<v Chris Kiritz>you know, sure, weeks to months. Yeah, right. Which can happen. And so we wanted to be able to have something that was much more flexible that we could pivot in real time or close to real time. And right now the cadence we have is every two or three weeks is probably every three weeks is roughly our kind of like, oh, here's a, here's a thing, here's a rebalance or here's an Alchemy dropper. Here's something else.</v>
+
+00:28:40.710 --> 00:29:00.710
+<v Chris Kiritz>Again, historic was filling that non rotating format well, but with the addition of digital, with the addition of the live portion of that, umm, we realized pretty quickly, thank you everybody, that there is still a need for a non rotating format that was just print cards. So you can just use the cards that you have in your you've seen in your tabletop collections and you don't have to worry about.</v>
+
+00:29:00.720 --> 00:29:05.520
+<v Blake Rasmussen>Well, there's something we said for the mental space too, of just keeping track of yeah.</v>
+
+00:29:05.590 --> 00:29:07.870
+<v Chris Kiritz>So, OK, that will be coming very soon.</v>
+
+00:29:10.360 --> 00:29:13.960
+<v Blake Rasmussen>I'm going to run through a couple more of my</v>
+
+00:29:14.500 --> 00:29:19.050
+<v Blake Rasmussen>redone questions and then we're gonna get to Q&amp;A because there's a bunch of good questions that we've got here.</v>
+
+00:29:20.560 --> 00:29:28.720
+<v Blake Rasmussen>Let's see, how about let's, let's stick with Alchemy for a little bit. Umm, can we have more Alchemy focused draft and sealed events to help build collections? Is that a possibility?</v>
+
+00:29:29.810 --> 00:29:35.770
+<v Chris Kiritz>So we knew that when we talk about adding cards, we knew that the amount of cards would be,</v>
+
+00:29:36.520 --> 00:29:37.020
+<v Chris Kiritz>uh,</v>
+
+00:29:38.050 --> 00:30:10.700
+<v Chris Kiritz>something we have to to manage very closely. The first alchemy drop was kind of a double drop because mid and Val was kind of a double set. So we tied into that yeah. And Dave enough to launch the format. Well, sure. Our regular drops are always gonna be right at that 30 card range and it's really hard to have anything with that few cards have some sort of limited experience to go along with that. When we talked, when we had settled on boosters, we had talked about, all right, is there an opportunity to include alchemy in a draft of some sort? And there still is an opportunity, but it wouldn't be a regular thing. It would be</v>
+
+00:30:10.800 --> 00:30:18.240
+<v Chris Kiritz>sometimes thing if we went down that route, sure. One of the things we wanted to be very cautious of again when we talk about authentic Magic is keeping,</v>
+
+00:30:19.260 --> 00:30:30.710
+<v Chris Kiritz>you know, a draft format as close to the tabletop version of something that we value very highly. Again, it's an expectations thing. So Yep, what we want to be cautious of if we do something like this where, ohh, maybe now there's</v>
+
+00:30:31.460 --> 00:30:56.130
+<v Chris Kiritz>a mix of Alchemy boosters and, and you know, for NEO, because NEO was outright NEO Alchemy and, and regular NEO boosters in a draft that people who join that know what they're getting into. We don't want to surprise people. Sure, right. So I'm not saying never, but and we talked about the possibility that we aired on the side of keeping draft authentic. OK, maybe in the future we'll do something again as we explore different ways to distribute cards. Maybe that is an option that we pursue.</v>
+
+00:30:56.220 --> 00:30:56.650
+<v Blake Rasmussen>OK,</v>
+
+00:30:57.590 --> 00:31:11.180
+<v Blake Rasmussen>alright. I am I, I do have more questions that I had written down before the show, but you all have put so many great questions in chat that my team is sharing with me. So we are going to start tackling some of those</v>
+
+00:31:13.140 --> 00:31:17.980
+<v Blake Rasmussen>they have been feeding them as the show's been going on. So some of these we've answered, but let's try</v>
+
+00:31:19.330 --> 00:31:37.280
+<v Blake Rasmussen>Papa, that was answered. OK, so the the wild card bundle, yeah, $50, twelve rares, 4 mythics. The question from unpronounceable username, how was that $50 price tag for the wild card bundle determined?</v>
+
+00:31:38.990 --> 00:32:03.340
+<v Chris Kiritz>Uh, it was based off of the normal acquisition rate of wild cards by opening packs. OK, is the short answer. OK, great. So the rate at which you open packs and bill collections. And then like I said, if you were to open all of your packs, you would the same equivalent impacts. You'd end up with probably a couple fewer rare wildcards, but a lot more just cards in general.</v>
+
+00:32:03.450 --> 00:32:03.840
+<v Blake Rasmussen>OK,</v>
+
+00:32:05.340 --> 00:32:11.580
+<v Blake Rasmussen>the next question from Vincelles here. I should stop trying to pronounce these names. It's just not going to go well.</v>
+
+00:32:12.990 --> 00:32:29.110
+<v Blake Rasmussen>So this is a question we've seen come up a few times, so I'll read it and then I'll clarify a little bit for for people who don't quite follow it. The question is, it feels really bad when we get our eighth plus copy of the same rare from two different sets with the exact same art. Even this was an issue I think with Jumpstart.</v>
+
+00:32:29.540 --> 00:32:32.010
+<v Chris Kiritz>Particularly and happens whenever we reprint.</v>
+
+00:32:32.060 --> 00:32:34.890
+<v Blake Rasmussen>Yeah, it says. Why not auto dust those for us?</v>
+
+00:32:38.710 --> 00:32:44.580
+<v Chris Kiritz>The short answer is technology. OK, but this is a nice thing. So</v>
+
+00:32:45.830 --> 00:32:54.030
+<v Chris Kiritz>I believe we have announced and if we haven't, I'm going to preview it now. Things the ability to like set your favorite land. Hmm.</v>
+
+00:32:54.350 --> 00:32:56.950
+<v Blake Rasmussen>And we haven't announced that. So continue.</v>
+
+00:32:56.990 --> 00:32:59.780
+<v Chris Kiritz>Great. So that's coming.</v>
+
+00:33:00.990 --> 00:33:16.480
+<v Chris Kiritz>And some of the tech that was required to do that to, you know, kind of clean up some, you know, maybe some assumptions that were made a while ago and like, oh, we're gonna have this issue where we're going. Like we don't want you to have to sort through, you know, scroll through every land, just set a favorite and that'll be your default.</v>
+
+00:33:18.720 --> 00:33:35.990
+<v Chris Kiritz>That tech also will help us solve this other problem. OK, now we don't, we don't have a solution right now. OK, but that helps us go, alright, how do we solve for when there is a reprint and people don't need 12 copies of Duress right to to be like one of the more common examples</v>
+
+00:33:36.960 --> 00:33:37.390
+<v Chris Kiritz>both.</v>
+
+00:33:37.480 --> 00:33:39.950
+<v Blake Rasmussen>Yeah, sorry about that both comment, Yeah.</v>
+
+00:33:40.000 --> 00:33:51.680
+<v Chris Kiritz>Dumb. But so we know. We know that's the problem, you know, reprinted rare lands or another one of those that those come back every so often. Yeah, right. How do we solve for that? Yeah,</v>
+
+00:33:52.350 --> 00:33:55.130
+<v Chris Kiritz>this stack lets us start solving for that. I don't know</v>
+
+00:33:55.770 --> 00:33:57.240
+<v Chris Kiritz>exactly what the solution will be,</v>
+
+00:33:58.600 --> 00:34:00.880
+<v Chris Kiritz>but it is more possible now than it was,</v>
+
+00:34:01.730 --> 00:34:10.380
+<v Chris Kiritz>you know, a month ago. OK, so but we are aware of it and we will make progress towards figuring out alright, how do we prevent this from happening?</v>
+
+00:34:10.510 --> 00:34:27.190
+<v Blake Rasmussen>OK, all right, Inferno Storm 1, I can pronounce that one says OK, no dusting. But what about converting common and uncommon wildcards for a rare mythic? So not dusting, but like trading up. I know a lot of people end up with a lot of common, a lot of uncommon wildcards.</v>
+
+00:34:27.940 --> 00:34:29.030
+<v Blake Rasmussen>That is the question, yeah.</v>
+
+00:34:29.120 --> 00:34:52.570
+<v Chris Kiritz>So, uh, the lot of common and uncommon wildcards is part of how we design the economy. OK, once again we talk about regrets and feel bads. One other things we wanted to prevent is anybody ever being unable to create a deck that they wanted because they didn't have uncommons like</v>
+
+00:34:53.760 --> 00:35:01.770
+<v Chris Kiritz>so we over index on command on wild common and uncommon wildcards in the distribution of wild cards. OK, which is why that's</v>
+
+00:35:02.650 --> 00:35:13.120
+<v Chris Kiritz>we haven't even talked about that as a possibility, OK. If we were going to do that, we would have to change a big chunk of how we distribute things. OK, so and insists again we're</v>
+
+00:35:14.480 --> 00:35:16.430
+<v Chris Kiritz>aren't talking about that right now. Sure.</v>
+
+00:35:17.690 --> 00:35:36.270
+<v Blake Rasmussen>Alright, from Scott is Lost, will mythic packs, the packs that only come with a mythic rather than a rare, be duplicate protected? Yes, that's Part 1. OK great. If so, can mythic packs replace mythic ICR's on future mastery passes?</v>
+
+00:35:37.850 --> 00:35:41.670
+<v Chris Kiritz>Maybe there maybe there's no technological reason why we can't do that. OK.</v>
+
+00:35:43.090 --> 00:35:44.000
+<v Chris Kiritz>So we would</v>
+
+00:35:46.280 --> 00:35:52.450
+<v Chris Kiritz>have to talk to the product team, but yeah, I don't think, I won't say yes, we're just going to do that. Yeah, but it is definitely a possibility.</v>
+
+00:35:53.170 --> 00:36:04.850
+<v Blake Rasmussen>Alright, Peregrine, 23, wrote. The economy is especially harsh to newer players because most rewards are tied to wins. Are there any plans to reward players more for playing even if they don't win?</v>
+
+00:36:07.520 --> 00:36:10.030
+<v Chris Kiritz>Two parts. So the</v>
+
+00:36:10.920 --> 00:36:13.570
+<v Chris Kiritz>if you're playing in events, yes, you have</v>
+
+00:36:14.820 --> 00:36:43.150
+<v Chris Kiritz>more pressure to win. Yes, agreed. And then the daily win bonus is also a portion of that. Umm, the rotating quests are not built around that. And very specifically, again, we didn't want everything to be based on wins. That said, we also know that there is an opportunity and again, I can't have problems with it. We talk about mid to long-term types of things we're talking about. There is an opportunity to reward additional behaviors of playing that provide</v>
+
+00:36:44.530 --> 00:37:14.500
+<v Chris Kiritz>instead of wins, there'll be like partial wins, like ohh, did you do a thing or play a type of card or whatever can reward you for some of those behaviors. And that is something we've been talking about. What does that look like to reduce? Like winning gets you there faster, but playing continues to make progress. That's the style of thing that we would be looking at to replace or to help those newer players who are starting out and, and you know, the, the premise is absolutely correct. Like if you're just learning how to play Magic, you are learning so many things and winning</v>
+
+00:37:14.620 --> 00:37:24.960
+<v Chris Kiritz>is going to be harder as you learn cards and interface and all the other things. So we are aware and it is the kind of thing that we want to address</v>
+
+00:37:25.640 --> 00:37:26.770
+<v Chris Kiritz>down, down the road.</v>
+
+00:37:29.190 --> 00:37:47.570
+<v Blake Rasmussen>Alright, next question from Marvel Leaf. These usernames are getting easier. Alright, what about reimbursements for nerfed cards? So cards that are rebalanced to be less powerful in Historic, can we get our wild cards back? So before you launch into that, I will,</v>
+
+00:37:48.270 --> 00:38:13.200
+<v Blake Rasmussen>I'm gonna I'm gonna be corporate shill for a second. It it is worth pointing out that there were a bunch of nerf cards, rebalanced cards and it was alchemy. So a little different, but that did show up in the event that the championship this past weekend. So they they do still get played, but it's still, you know, a reasonable question. This card that I had that I exchanged the wild card for maybe no longer does what I have to do. So is there any discussion in that area?</v>
+
+00:38:14.820 --> 00:38:15.370
+<v Chris Kiritz>That one</v>
+
+00:38:16.080 --> 00:38:17.540
+<v Chris Kiritz>slightly more complicated</v>
+
+00:38:19.080 --> 00:38:26.960
+<v Chris Kiritz>in the. The goal again of having a fast digital format was for us to be able to make changes quickly. Yeah, both positive and negatively. We've had,</v>
+
+00:38:28.280 --> 00:38:33.690
+<v Chris Kiritz>you know, some, some of the rebalances were very heavily skewed towards just cards got better, a couple of them got.</v>
+
+00:38:33.700 --> 00:38:35.280
+<v Blake Rasmussen>Worse, the whole dungeon.</v>
+
+00:38:35.350 --> 00:38:49.780
+<v Chris Kiritz>Correct. Yeah, Hey, let's find cards that we think have interesting potential, but may have missed the mark. Yep. And make them better. And we thought with Venture, we saw that and it actually did well in the SEC Championship. In order to maintain that,</v>
+
+00:38:50.780 --> 00:38:59.870
+<v Chris Kiritz>we needed to be able to free designers to make changes without like what's the cost, right, right. It is a thing that we have to be aware of.</v>
+
+00:39:00.540 --> 00:39:02.530
+<v Chris Kiritz>So that's part of that</v>
+
+00:39:03.300 --> 00:39:13.160
+<v Chris Kiritz>equation on why we as we launch, we're, we don't do refunds. Now I'm not saying that won't change overtime. We're we're still again learning as we go in a lot of these things like</v>
+
+00:39:14.190 --> 00:39:28.820
+<v Chris Kiritz>outside of, you know, ancient history, long ago, digital only cards are new. Yeah. And how they interact with the ecosystem are new. Hmm. The philosophy around all changes that we make is, you know, when we're talking rebalance,</v>
+
+00:39:29.600 --> 00:39:36.230
+<v Chris Kiritz>we're trying to find the right level of power so the card is still playable. Mm-hmm.</v>
+
+00:39:37.150 --> 00:39:44.840
+<v Chris Kiritz>But isn't, doesn't create a situation where it's the only card you should play. OK, right. And so when you look at some of the changes and, and particularly</v>
+
+00:39:45.740 --> 00:40:10.360
+<v Chris Kiritz>we do balance primarily for Alchemy and some of those changes will hit historic overtime. Like sometimes you're rebalancing a card that doesn't see any historic play and it still doesn't see any historic play and nobody cares about those particularly, right? But you know, the kinds of ones we've seen are ones where the balance is more felt in historic than in Alchemy. And how do we manage those. So there's a couple of things. Again, we continue. We'll look at the.</v>
+
+00:40:11.150 --> 00:40:30.520
+<v Chris Kiritz>Play rate, how they, how they perform index. We have a lot of data on, you know, what is the win rate of Dexit include these cards and did it go up or down? You know, from the data side, we've been pretty happy with the changes we've made. Most of the time, I'm going to say every time because it's not always going to be true, but most of the time when we made a change like that,</v>
+
+00:40:31.780 --> 00:40:33.030
+<v Chris Kiritz>win rates stay pretty,</v>
+
+00:40:33.710 --> 00:40:54.010
+<v Chris Kiritz>pretty even with the the balance card and the the change card. A lot of what sometimes it will happen, it may go down and how often it's played a little bit as people find alternatives that we just weren't viable at the time. But now you have a conversation or a consideration to make. Do I want this ability, ability or benefit or this one? And that's where some of the interesting choices get made.</v>
+
+00:40:56.010 --> 00:41:25.940
+<v Chris Kiritz>When we're talking about historic specifically, we're also talking about what's the long term plan if I'm balancing something for a rotating format? Yep. What happens when those cards rotate? Yeah. Do they just go back to normal? It's very likely that, you know, that's kind of something we will pursue. We haven't gotten to that point yet, so we don't know for sure. But that is on our mind too. Is like, it's very easy for us to be like, oh, it is rotated out. It's a historical only car. Great. Full power. Yeah. Go have at it in the short term between now and then. Is there a feel bad to some degree, absolutely. We</v>
+
+00:41:26.010 --> 00:41:28.800
+<v Chris Kiritz>understand that that's part of it, but what we hope</v>
+
+00:41:29.450 --> 00:41:40.290
+<v Chris Kiritz>happens in, you know, some of that is that the format is more balanced and more fun to play overtime that that kind of balances out a little bit. And again, we'll continue to work on it, iterate on it and see what</v>
+
+00:41:41.600 --> 00:41:45.970
+<v Chris Kiritz>you know, what changes can we make or what changes we need to make, and then start rolling those out as well.</v>
+
+00:41:46.100 --> 00:41:46.630
+<v Blake Rasmussen>OK</v>
+
+00:41:49.010 --> 00:41:52.150
+<v Blake Rasmussen>from OK best username so far Turtle power MTG.</v>
+
+00:41:52.160 --> 00:41:52.650
+<v Chris Kiritz>That's pretty.</v>
+
+00:41:52.660 --> 00:41:59.370
+<v Blake Rasmussen>Good. Yeah, we'll constructed events either impact rank or have some other meaningful organized play path.</v>
+
+00:42:02.820 --> 00:42:05.340
+<v Chris Kiritz>Short answer is yes. OK. And we're not ready to talk about?</v>
+
+00:42:05.350 --> 00:42:09.170
+<v Blake Rasmussen>It we're not probably next month. Yeah, yes, yeah.</v>
+
+00:42:09.960 --> 00:42:10.700
+<v Blake Rasmussen>Um,</v>
+
+00:42:11.580 --> 00:42:21.110
+<v Blake Rasmussen>yeah, for those who don't know, we're doing the tabletop premier play announcement later this month on the 31st on this show will have Billy Jensen just doing a plug for my own show in the middle of this interview.</v>
+
+00:42:22.160 --> 00:42:28.640
+<v Chris Kiritz>And then and while we won't have all of the details for digital at that time, we digital is a part of those and we will announce those over time.</v>
+
+00:42:28.650 --> 00:42:41.230
+<v Blake Rasmussen>Yes, and then and all those details will be on the 31st, you'll see it then. But it's all it's all happening, all happening. OK, not a question, but just a plug we'll give it for</v>
+
+00:42:41.560 --> 00:42:44.180
+<v Blake Rasmussen>dark at. We've gone back to difficult Anyway,</v>
+
+00:42:46.130 --> 00:42:49.460
+<v Blake Rasmussen>Please sell the Alchemy cards as a bundle. There's one vote for that.</v>
+
+00:42:49.530 --> 00:42:50.380
+<v Chris Kiritz>One vote for bundles.</v>
+
+00:42:50.390 --> 00:42:51.030
+<v Blake Rasmussen>Got alright,</v>
+
+00:42:53.120 --> 00:43:03.010
+<v Blake Rasmussen>OK page, Lazarus asks. In terms of trying before you buy, are there any plans to enable deck sharing between friends for using direct challenge to test cards you don't own?</v>
+
+00:43:04.230 --> 00:43:33.580
+<v Chris Kiritz>Are there plans? Definitely a feature that we've talked about and we know the value of K historically over the long history of Magic. Hmm. The best way for players to learn is to play with their friends. Yes, that is something that we are very much aware of and have talked about when is just a different conversation. But yes, that kind of thing is something we're very interested in. We think that's a very powerful and we would like to get there at some point. OK.</v>
+
+00:43:34.870 --> 00:43:38.500
+<v Blake Rasmussen>The Man with the Cat asks, will we get more historic anthologies?</v>
+
+00:43:39.310 --> 00:43:39.820
+<v Chris Kiritz>Yes.</v>
+
+00:43:40.310 --> 00:43:40.760
+<v Blake Rasmussen>Great.</v>
+
+00:43:41.900 --> 00:43:45.330
+<v Blake Rasmussen>Um, I don't know that you're gonna know the answer to this, but I'll.</v>
+
+00:43:45.340 --> 00:43:45.990
+<v Chris Kiritz>Ask it anyway.</v>
+
+00:43:47.610 --> 00:43:52.620
+<v Blake Rasmussen>Uh, is there a code for free packs for the new Alchemy release? If So, what is it?</v>
+
+00:43:53.420 --> 00:43:57.060
+<v Chris Kiritz>The answer is yes, but I don't know.</v>
+
+00:43:57.070 --> 00:44:01.580
+<v Blake Rasmussen>Which one? Don't know what is off at it. Maybe. Maybe one of our community managers will put it in chat, I don't know.</v>
+
+00:44:03.370 --> 00:44:05.640
+<v Blake Rasmussen>That's me looking at the community managers in the camera.</v>
+
+00:44:07.770 --> 00:44:11.700
+<v Blake Rasmussen>Uh, let's see, we already answered the eternal format that isn't tied to Alchemy.</v>
+
+00:44:13.470 --> 00:44:44.040
+<v Blake Rasmussen>OK, we'll get, we'll get back to a question about some of the philosophy. So Adam Wyhi asks, beyond drafting, why does your company think opening packs is such a big part of the experience of playing Magic? So I'll actually talk to that first part of that question Is that to affirm, yes, our company does think opening packs is a big part of the experience. That's why we've introduced things like set boosters, for example, which we explicitly say are meant to be open rather than drafted. But now talk about that</v>
+
+00:44:44.110 --> 00:44:45.530
+<v Blake Rasmussen>from the digital side.</v>
+
+00:44:47.050 --> 00:44:57.890
+<v Chris Kiritz>It's very, it's very similar. It's again, when we talk about authentic magic, part of the magic experience, like the possibilities of opening a booster is, is something that we wanted to</v>
+
+00:44:59.230 --> 00:44:59.650
+<v Chris Kiritz>continue.</v>
+
+00:45:00.890 --> 00:45:02.240
+<v Chris Kiritz>And it's part of, you know,</v>
+
+00:45:03.090 --> 00:45:03.870
+<v Chris Kiritz>when we look at the,</v>
+
+00:45:04.880 --> 00:45:12.630
+<v Chris Kiritz>the types of things we want in arena, it's very much like ohh, the opening of a pack. It should be an exciting and fun experience. Now again,</v>
+
+00:45:13.660 --> 00:45:18.740
+<v Chris Kiritz>every player has their own spectrum of wants and needs. It's not everybody is going to be,</v>
+
+00:45:19.440 --> 00:45:28.080
+<v Chris Kiritz>you know, Yeah, super excited by that. Yep. But we think that it that process and that powerful is worked for magic for 30 years and it's important part of magic,</v>
+
+00:45:28.810 --> 00:45:29.100
+<v Chris Kiritz>sure.</v>
+
+00:45:30.510 --> 00:45:31.270
+<v Blake Rasmussen>Um,</v>
+
+00:45:32.430 --> 00:45:38.840
+<v Blake Rasmussen>if I'm not gonna try to pronounce this user name, but if you want Alchemy to be faster, why don't you rebalance and band cards faster?</v>
+
+00:45:41.830 --> 00:45:51.660
+<v Chris Kiritz>Rebalancing band cards. So the hope and alchemy is never band cards. Mm-hmm. Only rebalance. Yep. Yeah. And rebalances are a combination of</v>
+
+00:45:52.770 --> 00:46:04.530
+<v Chris Kiritz>data and then effort to deliver, Yeah. So we have to see some of the results and some of the things that we want to balance before we can balance them. And then any changes we make to cards are still</v>
+
+00:46:05.600 --> 00:46:07.050
+<v Chris Kiritz>coding changes that have to be</v>
+
+00:46:07.700 --> 00:46:31.610
+<v Chris Kiritz>built, tested, deployed. Yeah. And so about every three weeks is a cadence that we're relatively comfortable with. And when you look 3 or 4 weeks roughly, right, that's the cadence we've tried to establish. We've gotten pretty close to that. It's going to shift time to time depending on what releases are coming out and what other things are going on, but that's roughly where we want to be. OK. We do also try to manage between</v>
+
+00:46:33.610 --> 00:47:03.480
+<v Chris Kiritz>major events, right? Trying not to necessarily disrupt something, right? You know, now we're gonna miss sometimes. Sometimes we're gonna make a change that's very close to an event. And honestly, that's gonna be an opportunity. We learn and grow and try and figure out what is the right cadence. Is it right before an event is really exciting because people get to brew? Or are people sad because they were testing for one thing and now they have to test for another? And so that's, you know, as, you know, as well as anybody, that's a balancing act that we try and manage. So we may shift something a week or two depending on that.</v>
+
+00:47:03.570 --> 00:47:09.850
+<v Chris Kiritz>It's one of the reasons why Alchemy is releasing after the SEC Championship, right? We didn't want to interrupt.</v>
+
+00:47:09.860 --> 00:47:11.270
+<v Blake Rasmussen>That is released today.</v>
+
+00:47:11.280 --> 00:47:12.760
+<v Chris Kiritz>It did. Yeah, it is available.</v>
+
+00:47:12.770 --> 00:47:14.430
+<v Blake Rasmussen>Today, there's your plug, everyone.</v>
+
+00:47:14.440 --> 00:47:17.030
+<v Chris Kiritz>So when you get your code community managers</v>
+
+00:47:18.790 --> 00:47:20.100
+<v Chris Kiritz>you will use it right away. Yep.</v>
+
+00:47:21.680 --> 00:47:32.060
+<v Blake Rasmussen>Um, OK, let's see from crime and net is the normal acquisition rate of wild cards something that is open to change?</v>
+
+00:47:35.430 --> 00:47:40.230
+<v Chris Kiritz>If you're talking about the rate at which we currently distribute wild cards, is it open to change?</v>
+
+00:47:41.050 --> 00:47:44.550
+<v Chris Kiritz>Yes. Do we plan on changing it? Right now the answer is no.</v>
+
+00:47:46.190 --> 00:48:11.130
+<v Blake Rasmussen>Um, from six streaming. One of the big issues in making multiple decks is the rare land requirement. My screen just moved. Has there been any thought on just giving players a set of rare land cycles? That set comes out so people don't have to use wild cards on not fun cards. That deck needs And and I think you can probably talk more about just like rare lands generally rather than specific suggestion.</v>
+
+00:48:12.640 --> 00:48:15.970
+<v Chris Kiritz>I don't look at the context of every deck, but we update our decks</v>
+
+00:48:17.800 --> 00:48:22.490
+<v Chris Kiritz>with rotation at least. Are this is the index that you acquire as a new player? Yeah.</v>
+
+00:48:22.500 --> 00:48:24.240
+<v Blake Rasmussen>Yeah, the rotation renewal.</v>
+
+00:48:24.250 --> 00:48:29.090
+<v Chris Kiritz>Is right rotation renewal, Yeah. So we update those at the rotation to be good for a year</v>
+
+00:48:30.590 --> 00:48:45.340
+<v Chris Kiritz>and I believe that some of those will include some of those lands so that we do it in that way, but we don't do it for every set. OK, Like could we? I don't know. I don't know what the what would look good in that world. We haven't talked about it. We know that that's a pain point, but it's also part of the set. Sure. So</v>
+
+00:48:46.900 --> 00:48:47.820
+<v Chris Kiritz>certainly</v>
+
+00:48:51.760 --> 00:49:03.410
+<v Chris Kiritz>a decision that people make is like, do I, do I get the lands which are not the big fun splashy spells, but are kind of like that Evergreen growth. We know that that that is a pain point too. And maybe we can look at additional</v>
+
+00:49:05.580 --> 00:49:08.660
+<v Chris Kiritz>conversations around around that, but I don't have anything specific, right, OK.</v>
+
+00:49:09.390 --> 00:49:12.020
+<v Blake Rasmussen>Um, will ICR has ever get duplicate protection?</v>
+
+00:49:13.190 --> 00:49:15.980
+<v Chris Kiritz>Well, ICR has ever get duplicate protection.</v>
+
+00:49:18.010 --> 00:49:18.710
+<v Chris Kiritz>The answer is</v>
+
+00:49:19.530 --> 00:49:28.980
+<v Chris Kiritz>maybe there's some technical challenges with how we deliver across that makes duplicate protection hard. OK, so in some spaces they are actually duplicate protected, but because it's not everywhere, we don't advertise that.</v>
+
+00:49:29.170 --> 00:49:29.520
+<v Blake Rasmussen>OK,</v>
+
+00:49:31.470 --> 00:49:34.710
+<v Blake Rasmussen>will there be more remastered draft sets added?</v>
+
+00:49:36.090 --> 00:49:40.180
+<v Chris Kiritz>Will there be more remaster draft sets not currently on our radar?</v>
+
+00:49:40.290 --> 00:49:40.560
+<v Blake Rasmussen>OK.</v>
+
+00:49:41.270 --> 00:49:49.140
+<v Chris Kiritz>That doesn't mean never. There's a lot of space available in the history, you know it's but there's nothing the currently playing currently planned. OK.</v>
+
+00:49:49.830 --> 00:49:58.440
+<v Blake Rasmussen>Any current plans to this is from alpha cream one? Any plans to remove or improve Sorry the vault rewards?</v>
+
+00:49:59.900 --> 00:50:27.170
+<v Chris Kiritz>So let's talk about both. So vault was our original swing at duplicate protection. Sure. Way back when, Yeah. And then we came up with the current version of duplicate reduction and said we were going to remove the vault. Yeah. And then we just didn't because what happens in the values that you open up duplicate Commons and uncommons, which happens quite a bit. You just get progress in your vault and eventually it shows up on your screen and you can open it from wild cards.</v>
+
+00:50:28.390 --> 00:50:31.540
+<v Chris Kiritz>For us, we think that that's just a nice little bonus. We don't. Sure, it's</v>
+
+00:50:32.230 --> 00:50:46.760
+<v Chris Kiritz>not an integral part of the economy anymore, but we leave it as a bonus for people who end up opening a bunch of things. Yeah. And when you talk about, again, why packs over things like, yeah, when you open packs, you do make progress towards that fault eventually over time, and it's a nice little bonus.</v>
+
+00:50:46.870 --> 00:50:48.040
+<v Blake Rasmussen>And</v>
+
+00:50:48.970 --> 00:50:49.650
+<v Blake Rasmussen>little trick,</v>
+
+00:50:50.370 --> 00:51:02.310
+<v Blake Rasmussen>if when a set comes out you spend all those common and uncommon wildcards that you think are extra on new Commons and uncommons before you open packs, then all of those go into the vault correct when you open them</v>
+
+00:51:03.630 --> 00:51:04.180
+<v Blake Rasmussen>filtering.</v>
+
+00:51:04.550 --> 00:51:05.560
+<v Chris Kiritz>So Blake approach it.</v>
+
+00:51:05.830 --> 00:51:07.160
+<v Blake Rasmussen>I did not come up with that.</v>
+
+00:51:10.770 --> 00:51:14.390
+<v Blake Rasmussen>OK, here's an interesting question from SO311.</v>
+
+00:51:15.220 --> 00:51:21.160
+<v Blake Rasmussen>Any consideration to allowing wild cards to convert to other currency we could use for something like drafts?</v>
+
+00:51:22.610 --> 00:51:23.380
+<v Chris Kiritz>We</v>
+
+00:51:24.460 --> 00:51:27.810
+<v Chris Kiritz>since I've been on the team, that is not a conversation we've had, OK.</v>
+
+00:51:28.710 --> 00:51:33.160
+<v Blake Rasmussen>Fair enough. So, well, there you go, there is an idea. So for your brain whole.</v>
+
+00:51:33.210 --> 00:51:34.890
+<v Chris Kiritz>It has not been a consideration, OK.</v>
+
+00:51:36.150 --> 00:51:39.950
+<v Blake Rasmussen>Uh, next question.</v>
+
+00:51:41.000 --> 00:51:42.080
+<v Blake Rasmussen>Let's see</v>
+
+00:51:43.770 --> 00:51:50.300
+<v Blake Rasmussen>from Asriel! Why do Brawl and Historic Brawl not have a ranking?</v>
+
+00:51:54.680 --> 00:51:55.260
+<v Chris Kiritz>So</v>
+
+00:51:56.430 --> 00:52:01.540
+<v Chris Kiritz>mostly from again, when we talk about intent of what some of those formats are for, mm-hmm.</v>
+
+00:52:02.910 --> 00:52:04.760
+<v Chris Kiritz>We look at Brawl and</v>
+
+00:52:05.890 --> 00:52:07.310
+<v Chris Kiritz>Historic Role as</v>
+
+00:52:08.150 --> 00:52:10.280
+<v Chris Kiritz>additional formats for fun, for variation,</v>
+
+00:52:11.460 --> 00:52:37.500
+<v Chris Kiritz>and less competitive. So we don't want competitive pressure on formats where we hope that the primary goal is fun. OK. You know, competitive pressure just does some odd things. Now obviously they're going to be people who are competitive who still play those formats. So it doesn't, it's not immune to that. But if you start putting Rancor rewards on those, you start, I think, compressing what is experience.</v>
+
+00:52:38.200 --> 00:52:39.060
+<v Blake Rasmussen>That makes sense.</v>
+
+00:52:39.330 --> 00:52:42.110
+<v Chris Kiritz>The other thing is we also have a special we do some</v>
+
+00:52:42.880 --> 00:52:45.280
+<v Chris Kiritz>a different match. We have to change our matchmaking for the issues as.</v>
+
+00:52:45.290 --> 00:52:46.980
+<v Blake Rasmussen>Well, yeah, because if you play those,</v>
+
+00:52:47.720 --> 00:52:52.460
+<v Blake Rasmussen>you know who you are for all players who played those decks, correct? Yeah, I'm one of them.</v>
+
+00:52:54.280 --> 00:53:23.410
+<v Blake Rasmussen>OK, this, I really like this question because it asks honestly the flip side of a lot of what we've been talking about, because a lot of what we've been talking about has been focusing on constructed players. Yeah. And so this question is about limited players. And maybe the idea we stuck in your ear hole is, is part of this. Are there any economic considerations for limited players with hundreds of spare wild cards and unopened packs? So someone who goes on Arena to play limited the rewards they get, they're not interested in constructed?</v>
+
+00:53:26.080 --> 00:53:32.320
+<v Chris Kiritz>That's a really good question. Umm, you know, some of it stems from</v>
+
+00:53:33.020 --> 00:53:34.380
+<v Chris Kiritz>are does, you know, we</v>
+
+00:53:35.520 --> 00:53:47.450
+<v Chris Kiritz>think having a collection of valuable, we know that not everybody, not every player wants a collection. Yeah. You know, one of the things that you would talk about like what are ways that you would prevent some of that, which is,</v>
+
+00:53:48.830 --> 00:53:54.450
+<v Chris Kiritz>you know, a phantom event or a different reward structure or whatever. Umm, but we do want to be cautious about</v>
+
+00:53:55.200 --> 00:54:04.020
+<v Chris Kiritz>who is, who is playing in, in the formats and what, what the, you know, their ultimate goal is. Yeah, I'll say that right. Right now, if your only goal is to chain</v>
+
+00:54:05.070 --> 00:54:17.540
+<v Chris Kiritz>limited and you're getting boosters that's, you know, not necessarily going to be a thing that's super rewarding for you, right? We don't have any specific plans to address that or address that at this time, OK. But it is</v>
+
+00:54:18.320 --> 00:54:24.810
+<v Chris Kiritz>again, as we think about the different types of players we have and how we meet their needs and certainly we're</v>
+
+00:54:25.540 --> 00:54:26.310
+<v Chris Kiritz>talking about.</v>
+
+00:54:26.440 --> 00:54:26.910
+<v Blake Rasmussen>Alright,</v>
+
+00:54:28.060 --> 00:54:34.760
+<v Blake Rasmussen>um, a Taku Gamer 13 asks. Why don't you include pack codes in physical packs?</v>
+
+00:54:36.350 --> 00:54:37.920
+<v Chris Kiritz>Why don't we do that?</v>
+
+00:54:37.990 --> 00:54:42.620
+<v Blake Rasmussen>Yes. So it's like we do include some codes and we just.</v>
+
+00:54:42.630 --> 00:54:46.680
+<v Chris Kiritz>We do. Some we do So primarily we do</v>
+
+00:54:48.720 --> 00:54:58.880
+<v Chris Kiritz>so primarily what one of the things we do is we like to reward experiences Yep, a lot of the times over you know just raw product yeah. So when you do pre release.</v>
+
+00:54:58.890 --> 00:55:00.970
+<v Blake Rasmussen>I was gonna say I opened a pre-release pack today and yeah.</v>
+
+00:55:01.030 --> 00:55:07.750
+<v Chris Kiritz>Those have codes because we've have this experience, and then you go do the thing and then you're going to experience other things.</v>
+
+00:55:09.180 --> 00:55:18.000
+<v Chris Kiritz>The problem with just bulk packs is that the tabletop audience is much larger than</v>
+
+00:55:18.730 --> 00:55:28.260
+<v Chris Kiritz>they are in audience. And so a lot of people who get those just, they're not useful to them. Yeah. So I always want to be, you know, careful about how we distribute things and who gets what.</v>
+
+00:55:28.330 --> 00:55:30.380
+<v Blake Rasmussen>So this this scale is different does.</v>
+
+00:55:30.390 --> 00:55:32.340
+<v Chris Kiritz>What you're saying? Yeah, it's very different, OK.</v>
+
+00:55:34.960 --> 00:55:57.970
+<v Blake Rasmussen>Alright, next question from Eddie Ramirez. We do only have 5 minutes. I'm going to try to get through as many questions as we can in the last five minutes with band or wait our bands gone for historic or are you only going to do rebalances? And are there any plans to improve any historic only cards?</v>
+
+00:55:59.370 --> 00:55:59.810
+<v Chris Kiritz>Uh,</v>
+
+00:56:00.690 --> 00:56:02.160
+<v Chris Kiritz>so historic is</v>
+
+00:56:03.710 --> 00:56:15.470
+<v Chris Kiritz>there will likely be bands in historic. OK, there is one of our philosophies is that we want to rebalance cards that we think are rebalance table. There are certain cards</v>
+
+00:56:16.150 --> 00:56:21.340
+<v Chris Kiritz>that aren't replaceable. You can't rebalance a lightning bolt.</v>
+
+00:56:21.670 --> 00:56:23.020
+<v Blake Rasmussen>Dark ritual Demonic.</v>
+
+00:56:23.030 --> 00:56:37.780
+<v Chris Kiritz>Tutor because Lightning Bolt has been rebalanced. Yeah, Infinite times. Yeah. All of the versions of Lightning Bolt rebalancing have happened. Yeah. Or you have a card that it's so iconic</v>
+
+00:56:38.520 --> 00:56:54.870
+<v Chris Kiritz>that if you lightning Bolt, if you rebalanced it, it just isn't that card anymore. So there are a couple kinds of cards that we will just like if something were to come up, we would just ban that card. Yeah, rather than try and do the impossible. OK. Oh, is this the second-half of that question? There's a second.</v>
+
+00:56:54.880 --> 00:57:08.650
+<v Blake Rasmussen>Half any plans? So rather than re making banned cards weaker, any plans to improve any historic only cards? So the the rebalance, the positive rebalances we've done for Alchemy, any plans to do</v>
+
+00:57:08.720 --> 00:57:09.790
+<v Blake Rasmussen>that for historical?</v>
+
+00:57:09.830 --> 00:57:20.970
+<v Chris Kiritz>I certainly think that there is an opportunity to do that for historical only in a for similar reasons. OK, which is in and again if once we get split to have that non rotating</v>
+
+00:57:21.610 --> 00:57:23.880
+<v Chris Kiritz>print format, Yep we might see that more.</v>
+
+00:57:23.950 --> 00:57:29.170
+<v Blake Rasmussen>Where the expectation is that, yeah, it's not trickling down from alchemy Historic may actually get.</v>
+
+00:57:29.290 --> 00:57:51.880
+<v Chris Kiritz>Right. We've, we've been again, we've limited a lot of those to either Alchemy cards or previously banned historic cards that we think we can rebalance and then unbanned, right. As we again get those 4 quadrants of play, the two non rotating formats, one for digital, one for print and the two you know, rotating formats, then yeah, we'll probably look at more rebalances</v>
+
+00:57:51.960 --> 00:57:53.050
+<v Chris Kiritz>history. OK.</v>
+
+00:57:54.490 --> 00:57:56.700
+<v Blake Rasmussen>Um, let's see,</v>
+
+00:57:58.380 --> 00:58:10.210
+<v Blake Rasmussen>uh, real quick, I can answer this question. Is there going to be an article with these updates? There is an article going up shortly that will not only house this video, but we'll have a lot of this in written form that that curates put together.</v>
+
+00:58:11.770 --> 00:58:34.080
+<v Blake Rasmussen>Not everything that we talked about here will be in that article because a lot of what we're doing is answering your questions and kind of talking off the cuff. So a lot of the main points are going to be in that article. The short term stuff that we talked about that is coming soon that is going to be in that article. But a lot of the just sort of answering your questions not there because we just got them.</v>
+
+00:58:34.860 --> 00:58:52.680
+<v Blake Rasmussen>Uh, next question, let's go. Can we get wild card track progression from opening limited packs? So the same way you the way you do it for when you open a booster pack separately, they're asking could you get that track progression from opening packs by playing limited.</v>
+
+00:58:55.040 --> 00:58:58.840
+<v Chris Kiritz>In theory, yes, but again, it's something that we're talking about, OK.</v>
+
+00:59:00.050 --> 00:59:02.940
+<v Blake Rasmussen>Uh, alright last question,</v>
+
+00:59:04.510 --> 00:59:11.150
+<v Blake Rasmussen>we'll do this one. Um, any plans to bring back sealed tokens with the pre release code instead of the six boosters?</v>
+
+00:59:13.730 --> 00:59:29.770
+<v Chris Kiritz>So one of the problems with sealed tokens is that seal just isn't currently available all of the time. Mm-hmm. So in a world, particularly in a pandemic world, where there was a lot of variance and when and how people are opening those packs, sure, We didn't want to have somebody open something.</v>
+
+00:59:29.780 --> 00:59:30.630
+<v Blake Rasmussen>That and not be able.</v>
+
+00:59:30.640 --> 00:59:36.980
+<v Chris Kiritz>To use. Didn't know when they were going to be able to use it, so we moved to PAX because again, 22 components</v>
+
+00:59:38.130 --> 00:59:46.780
+<v Chris Kiritz>move. You can use them whenever you get it. You open the packs, doesn't matter. Yep. Also, again, for all the benefits of opening packs, moves the wild card, yeah.</v>
+
+00:59:47.110 --> 01:00:09.380
+<v Blake Rasmussen>Alright, that is all the time we have. I know there are more questions in chat and you all have more questions and thoughts and everything We are, you know, I mentioned the, the community managers all, all huddled in a room sharing questions with me. They are listening, they're watching, they're going to be responding as they can and and continuing the conversation with you.</v>
+
+01:00:09.620 --> 01:00:23.510
+<v Blake Rasmussen>I want to thank Chris Kiritz for coming on and, and starting this conversation. Like I said at the top of the show, we aren't done. We'll, we'll have carrots back on the show and we'll, we'll do this again sometime, you know, in the nearest future.</v>
+
+01:00:24.680 --> 01:00:26.590
+<v Blake Rasmussen>Obviously I've already promised the next economy there.</v>
+
+01:00:26.600 --> 01:00:27.620
+<v Chris Kiritz>They're like.</v>
+
+01:00:27.670 --> 01:00:55.610
+<v Blake Rasmussen>Damn it. Alright. But I appreciate all of you tuning in. I appreciate the questions. And next week, so I kind of announced the upcoming schedule last week, but next week we have a monthly announcement day where we're going to be talking about a bunch of stuff. But most of what we're going to be talking about is Commander Legends. Battle for Baldur's Gate will be doing the pre beat for that. So you'll have a couple card previews. We'll talk about some upcoming digital stuff. We may have some more digital news</v>
+
+01:00:55.680 --> 01:01:10.240
+<v Blake Rasmussen>at that point. Um, and then the week after that 331 is our premier play announcement. That one will be focused on tabletop. We're going to do the digital path likely later in April. So that is it. Thank you, everybody, and we'll see you next week.</v>
+
+01:01:10.550 --> 01:01:10.910
+<v Chris Kiritz>Thanks.</v>

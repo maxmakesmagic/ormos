@@ -567,3 +567,5 @@ Rahilda, Wanted Cutthroat
 *   [Sigiled Starfish](https://web.archive.org/web/20211208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigiled+Starfish)
 *   [Riptide Turtle](https://web.archive.org/web/20211208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Turtle)
 *   [Ruin Crab](https://web.archive.org/web/20211208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruin+Crab)
+
+*[Weekly MTG, December 2, 2021: Alchemy on MTG Arena (audio and transcript)](/podcasts/27e4f12b147faea8366a1c60589c362a0fcd403dd509c06569b9cade64a5b60c).*

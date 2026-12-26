@@ -1,0 +1,751 @@
+WEBVTT
+
+00:00:01.030 --> 00:00:07.500
+<v Steve Sunu>Hello and welcome to Weekly MTG. How's everybody doing today? I'm Steve Sunu right here with Chris Peeler. Chris, what's up? How's it going?</v>
+
+00:00:08.370 --> 00:00:12.980
+<v Chris Peeler>Hey, going alright. It is certainly preview season. Let me tell you what.</v>
+
+00:00:13.650 --> 00:00:31.020
+<v Steve Sunu>Boy, is it ever preview season. That's true. It is Weekly MTG. We are here on April 1st, 2021. And I mentioned that because April 1st is a holiday that is widely recognized as April Fools Day, a holiday that I personally loathe. I'm loathe to even call it a holiday. That is why</v>
+
+00:00:31.110 --> 00:01:01.200
+<v Steve Sunu>we will not be playing any April Fools pranks on the show. Everything that you hear, all the information that you get will be 100% accurate. Everything that you hear today will be true tomorrow. It'll be true. It would have been true yesterday. It is just as true today. So none of the art has been tampered with in any of the cards. None of the card text has been tampered with. Every single preview card that we have today is 100% accurate. So no April Fools jokes today. If you're staying for the April Fools jokes, I'm sorry, you should probably just leave the stream now because we're not actually going to be doing any of that today.</v>
+
+00:01:01.520 --> 00:01:13.160
+<v Steve Sunu>While I appreciate good fun and informational stream for our favorite card game in the middle of previous season, is is really just not the appropriate place to do it. So thank you so much if you. Yeah, go ahead. Yeah, go ahead.</v>
+
+00:01:13.170 --> 00:01:27.520
+<v Chris Peeler>Clarify real quick, Steve, there's going to be no, no intentional deception or jokes going on here. Everything will be accurate to the best of our ability. Steve and I are only human. We're going to do our best to keep everybody informed and in the clear. But yeah.</v>
+
+00:01:30.090 --> 00:01:58.220
+<v Steve Sunu>Stibbs in chats saying that we're playing a joke out we are not playing a joke on anybody so we're going to get right into it with the new segment. We got some some cool news coming down the line some stuff that you probably heard of some stuff that you might have might not. So here we go the first thing congratulations to our Kaldheim champion, Arna Hush Annabeth, who took down an amazing series with a incredible top eight. Really encourage you to go watch the Vaud call time championship. Really fun to watch all the way through great matches of</v>
+
+00:01:58.310 --> 00:02:30.200
+<v Steve Sunu>historic, great matches of standard. And you know, he he finished in the finals against Gregor Kovalsky with some really, really amazing plays. So congratulations Arena, very excited to have you as our called HEIM championship champion and really looking forward to seeing what you have in the future. Moving on, we have a partner announcement, kind of not announcement, but sort of a, a, a educational moment where magic legends, the open beta is going on right now. We've got Magic Legends if you are interested in that</v>
+
+00:02:30.310 --> 00:03:00.770
+<v Steve Sunu>RPG from Cryptic and Perfect World. You can go ahead and check out the open beta now. I encourage you to head on over to those websites to check it out and see what it's all about and if you enjoy it, stick with it. Next up we have the Boom Studios comic book series, Magic number one, first issue coming online. It's coming out on April 7 in comic shops everywhere and you might have seen the news, you might have not. That first issue was actually sold out at the distributor level, so they are going back to print</v>
+
+00:03:00.860 --> 00:03:18.520
+<v Steve Sunu>on that issue and the second print will be available on April 28th. So please, if you haven't managed to reserve your copy of magic #1 yet, please do call up your local comic book shop, let them know that you'd like to reserve it if they have any copies left to reserve. But yeah, that first issue has sold out. So</v>
+
+00:03:19.280 --> 00:03:32.970
+<v Steve Sunu>if you're able to get your hands on one, make sure you do. If not, and you still want to read it, it will be available digitally and it will be available in a second printing if you want a physical copy on April 28th. And that is actually the cover for the second printing right there.</v>
+
+00:03:34.170 --> 00:04:04.490
+<v Steve Sunu>Finally. Ohh. And also, if you want to know more about the Magic magic #1 Boom Studios comic, do check out our episode where we interviewed Amanda Lofranco, the editor on the book, and Jed McKay, the writer. Next up, we have some really cool images of jewelry from a collaboration we're doing with Rock Love. They've put together some really incredible pieces of jewelry. This is Black Vice. They've also got this great magic pip pendant. They've got a ring one as well that I think we're going to show.</v>
+
+00:04:04.580 --> 00:04:07.570
+<v Steve Sunu>This is Mana Vault. It actually glows in the dark when you open it up.</v>
+
+00:04:08.530 --> 00:04:38.500
+<v Steve Sunu>Uh, this is the signet ring with the five pips and I think there are a couple of more. There's Mox Diamond, which I'm sure a lot of people will recognize and of course, one of my personal favorites, Sensei's divining top. So all of these pieces will be available on rocklove.com and they will launch on Thursday, April 15th at 9:00 AM Pacific Time. And you can sign up for alerts on any of these if you go to rocklove.com. The, there are certain ones that are limited, the Mox Diamond, the Mana Vault, the senses</v>
+
+00:04:38.580 --> 00:05:08.480
+<v Steve Sunu>spinning top in the block of ice necklaces are all limited. So when those sell out, they are gone. But the ones that are not limited are the pit medallion necklace and the pip signet ring. So if you're interested in any of the the those iconic pieces, please do head on over to rocklove.com, see what they're all about. The listings are up now. You can take a look at what they're made of and all of that stuff. Really, really fun and really great work from our collaborators over at Rock love. So thank you so much for that. And with that, we are going to get right over to Strict,</v>
+
+00:05:08.590 --> 00:05:14.390
+<v Steve Sunu>even get right over to Strixhaven. This is a crazy, crazy time. We are right in the middle of preview season. I'm sorry. Go ahead, Chris.</v>
+
+00:05:14.440 --> 00:05:30.680
+<v Chris Peeler>Really, ohh notice really quick, Steve. I'm just hoping that anybody who ends up picking up the Senseis Divining top necklace will use it as an excuse to like buy time and slow down conversation whenever they feel like they need just an extra minute of breather. Just like it's been tough. You know one of those sort of.</v>
+
+00:05:30.690 --> 00:05:38.670
+<v Steve Sunu>Things I mean, well, from what I understand, you can actually spin the some of the parts of that top there. It's a little bit functional, which is really cool.</v>
+
+00:05:38.900 --> 00:06:08.910
+<v Steve Sunu>I'm very excited about it. Let's go ahead and talk about Strixhaven. Moving on to the main, the main course of today's show, we have a lot of preview cards for you. We're really excited to talk about them. But before we do, what a preview season it's been. I mean, there are so many people that have gotten really into all of the colleges and seen sort of how they're different than some of the more traditional Guild pairings that we've seen in the past. We've talked about that on this very show as recently as last week. So, Chris, what so far has been your favorite part</v>
+
+00:06:08.980 --> 00:06:09.840
+<v Steve Sunu>of review season?</v>
+
+00:06:11.020 --> 00:06:27.430
+<v Chris Peeler>Ohh, man, well, I mean, I always just love seeing new content creators get out there and, and new faces in the Magic community showing off these preview cards. It's been really great to see, you know, everyone sort of come together and showcase something new and different to this previous season. And I'm really happy that we've been able to</v>
+
+00:06:28.710 --> 00:06:48.420
+<v Chris Peeler>show off preview cards and places that people maybe wouldn't have expected before. And to that end, that effort is not over. And there's going to be some some more streamers around the Internet and cool folks that are going to be giving preview content all throughout the rest of this week here. But if we're in terms of cards, I don't know is that you're getting, are you talking about cards?</v>
+
+00:06:48.430 --> 00:07:00.070
+<v Steve Sunu>No, no, I wanted, I just wanted to know how you, how you've enjoyed because often we set all this stuff up and we we don't get a chance to really enjoy it and revel in it. But this has been a really great preview season for us and that we've really gotten to enjoy seeing all the content</v>
+
+00:07:00.140 --> 00:07:30.000
+<v Steve Sunu>that are incredible creators have been putting out. And very, very happy to be a part of that here on this show as well. Although our content is not going to be nearly as exciting or fun as any of the things that we've seen so far. But with that, let's show off some cards. We're going to start with the very, very expected cards, the things that I'm sure a lot of people know are coming. So we're just going to get those out of the way at first so that we can talk about them a little bit. We're going to show Silver Coral Pledge Mage, which completes the cycle and Silver Cool Campus, which also completes a cycle.</v>
+
+00:07:30.190 --> 00:08:00.240
+<v Steve Sunu>Uh, so silver cool pet pledge manage is 1 and a hybrid white black. Hybrid white black is a vampire cleric that has three power and one toughness. Its ability box says magecraft. Whenever you cast or copy an instant or sorcery spell, silver quill pledge mage gains your choice of flying or life link until end of turn. And silver cool campus is, of course, a land that entered the battlefield. Tap taps for either white or black, the silver quill colors, and for for for and tapping it you get the active activated ability of Scri</v>
+
+00:08:00.380 --> 00:08:00.840
+<v Steve Sunu>1.</v>
+
+00:08:02.320 --> 00:08:25.840
+<v Chris Peeler>Yeah, no, this is, I mean, the the campus cycle has been really cool to see. Hey, I always love in limited games, especially when you're you're drafting up a deck and it's a relevant choice whether or not you take color fixing compared to like a playable card. I just feel like that adds such a nice extra sort of texture to the draft format. And I have a feeling we're going to see that quite a bit in Strixhaven Limited.</v>
+
+00:08:26.910 --> 00:08:56.880
+<v Steve Sunu>Uh, silver cool camp is also notable for being a comment. I'm sure I've seen a few popper players really excited that there's a dual land cycle that breaks the mold a little bit for what you can expect from a comes into play tapped dual land. I mean, pay for tap scry 1 is a pretty powerful ability, not just in limited, but in I'm sure some constructed formats as well. So, you know, I'm really excited to see how that ends up getting used by some paper Brewers and excited to see it play a role in limited silver</v>
+
+00:08:56.950 --> 00:09:19.310
+<v Steve Sunu>Will pledge manage? This is a part of a pledge mage cycle at common with, you know, pledge majors that have hybrid mana costs in the colors of their college. This one has magecraft of course, and a three one when you cast a little cantrip or cast a removal spell with either flying or lifelink depending on what you need. Can be a pretty powerful role player.</v>
+
+00:09:20.790 --> 00:09:50.530
+<v Chris Peeler>Yeah, what I what I like about this is that I think it sort of gets at what Silver Quill is trying to do in limited here, where, you know, setting something up for a defensive play with that life link mode is bound to be a really huge tempo swing. And then sometimes just getting in for flying damage is going to be what the deck wants to do. So it's sort of expressing both halves of sort of the like combo Ocus that Silver Quill has. And then, yeah, that going down all the way to the common level of this cycle is just, it's cool to see.</v>
+
+00:09:51.790 --> 00:10:21.680
+<v Steve Sunu>So you can find all of these cards and more as the card image gallery updates on magicthegathering.com. So be sure to keep your eyes peeled for that for anything you might have missed the day after. But we have more cards for you. It's not just those that complete cycles. That wouldn't be very exciting for us and it wouldn't be very exciting for you. Yeah. So let's show a little bit more. Yeah, we gotta, we gotta give a little bit more. So let's show off a card that I think people are also kind of expecting. It isn't another part of a of a semi cycle. So let's go ahead and put up our next preview</v>
+
+00:10:21.750 --> 00:10:53.190
+<v Steve Sunu>card on the screen. And it's actually 2 cards because it is the rare modal double faced card for silver quill. So the first side, the front side is selfless glyph Weaver, which costs two and a white. It is a human cleric that has two power and three toughness. And the text box says exile selfless Glyphweaver creatures you control gain indestructible until end of turn on the backside of it for its modal double faced backside is deadly vanity. It costs five colorless and three black. It is a sorcery that reads choose a creature or planes</v>
+
+00:10:53.260 --> 00:11:00.620
+<v Steve Sunu>Walker than destroy all other creatures and planeswalkers. This is a pretty crazy card. This is pretty.</v>
+
+00:11:00.630 --> 00:11:23.040
+<v Chris Peeler>Insane No, I mean, this is really sort of getting at the heart of what a lot of the modal double faced cards in this set are about, right? Where it's providing that flexibility and sort of the relevance at different stages of the game that this card might have. You know, being able to really just, you know, potentially just close out the game after casting deadly vanity. That's sort of like plague wind sort of effect</v>
+
+00:11:23.640 --> 00:11:46.080
+<v Chris Peeler>where, you know, it's nominally A symmetrical effect, but you're always going to come out a little bit ahead in most cases. And then, yeah, Glyph Weaver here, being able to just, you know, set up a big roadblock and make your opponents combat math really, really difficult. It's a it's a great one and also slots nicely into my Alesha deck. So I'm looking forward to that.</v>
+
+00:11:47.350 --> 00:12:03.290
+<v Chris Peeler>Also just need need to point out here that I have to imagine that was an intentional sort of naming joke we have between Selfless Glyphweaver and Selfless Spirit that also has that ability to sort of give creatures indestructible at the cost of sacrificing itself.</v>
+
+00:12:04.160 --> 00:12:29.910
+<v Steve Sunu>It does. And you know, I'll also say that it's it's easy to to gloss over some of the stuff in the text box where Magic players, we see these effects a lot. We kind of have a general idea of how it is that they work. Selfless glyph Weaver notably says exile, selfless Glyphweaver not sacrificed. So you do get that effect, but you only really get it once. There aren't a whole lot of ways to get cards back from exile, at least in standard. There of course other formats where if you want to try to abuse this, please do.</v>
+
+00:12:31.370 --> 00:13:01.320
+<v Steve Sunu>Vanity is not targeted. Also, that is a that's another thing that chat is noting Deadly Vanity is not targeted. It says choose a creature or planeswalker, then destroy all others. So yeah, it's a pretty crazy modal double faced card. I mean, I think since we started seeing these back in Zendikar Rising, we've seen a lot of different effects and a lot of different ways to implement it. And the honestly, the raw value that you get from from all of this is just really, really</v>
+
+00:13:01.410 --> 00:13:28.070
+<v Steve Sunu>great. I'm a big fan of modal double faced cards. It's really cool to see how they are continuing to evolve and stuff like that. So selfless glyph Weaver, deadly vanity. This is of course a rare card in the set and you'll be able to get this in. You'll be able to see it in limited and this may even be a role player in standard. Humans are definitely relevant tribe and modern as well. So, you know, lots, lots to think about here. Lots to think about.</v>
+
+00:13:28.080 --> 00:13:28.430
+<v Chris Peeler>Yeah.</v>
+
+00:13:32.280 --> 00:14:00.810
+<v Steve Sunu>Let's let's go ahead and move on to another card that's surprisingly or unsurprisingly completes a cycle. That is what kind of what we're doing here. We're sort of completing or not completing because there's still a lot of cards to come, but doing the the versions of the cycle for a particular school. I don't know if you figured out what it is, but let's go ahead and take a look at the uncommon legendary student. Let's put them up on the screen. This is Killian Ink Duelist, which costs a white and a black. It's a legendary creature. Human Warlock has Life, Link</v>
+
+00:14:00.880 --> 00:14:30.560
+<v Steve Sunu>and menace with the spell text with the rules text. Spells you cast that target a creature cost 2 generic mana left less to cast. It's got 2 power and two toughness. This is an uncommon uncommon legendary creature and we can put it into context for you. This is a part of a cycle that has that we can we can show it amongst the other cards that are have been revealed so far, Quintarius, Rutha, Simone. And the one that's missing is of course, the Wither Bloom Legendary student.</v>
+
+00:14:30.890 --> 00:14:43.750
+<v Steve Sunu>So that's a that's a pretty spicy effect. I mean, all of these these uncommon legendary students have some pretty unique effects that you don't necessarily see other places.</v>
+
+00:14:44.740 --> 00:15:16.840
+<v Chris Peeler>Yeah, no, the, the uncommon cycle here is super cool because it, you know, this sort of continues the tradition that we've seen in a couple of different recent sets where you have these legendary creatures that both fulfill a need for the limited archetype while also being sort of a potential commander that you want want to build around and build a complete deck around. So really putting in work and, and serving both purposes there. I think what I like the most about Gillian is I just feel like the the flavor of being a duelist is like</v>
+
+00:15:16.910 --> 00:15:17.610
+<v Chris Peeler>so,</v>
+
+00:15:19.720 --> 00:15:45.120
+<v Chris Peeler>so eloquently captured here by just having the cost reduction feature on spells, right? You know, like you're going to be pumping Killian with combat tricks, you're going to be targeting your opponents creatures with removal spells, all these things that feel very like tit for tat kind of dualist like. And I think doing that in the form of a cost reduction effect is just it's, it's a very simple and very, very clean way of doing that, which I think is really cool.</v>
+
+00:15:47.040 --> 00:15:56.370
+<v Steve Sunu>Yeah, it is a really, really cool card, a really cool implementation of that. And on top of that, it's a warlock. We could always use more Warlocks in as creature types, right?</v>
+
+00:15:57.090 --> 00:16:18.300
+<v Steve Sunu>I really, really excellent implementation of of that sort of uncommon legendary creature thing that started with, I guess it was Dominaria where we really, really started pushing, yeah, uncommon legendary creatures. So yes, it does die to Bonecrusher Giant. There are very few things that don't die to Bone Crusher Giant these days, including players.</v>
+
+00:16:18.310 --> 00:16:19.260
+<v Chris Peeler>Gosh Dang giant.</v>
+
+00:16:19.710 --> 00:16:20.600
+<v Steve Sunu>Yeah,</v>
+
+00:16:22.610 --> 00:16:40.800
+<v Steve Sunu>So that yes, you will be able to find all of these cards later on in the card image gallery tomorrow for Strixhaven. We will also show them at the end of the show so that you can take another look at them just in case you came late and you missed them. Let's move on to the next card. Oh, sorry. Go ahead, Chris. What's going on?</v>
+
+00:16:40.850 --> 00:16:52.090
+<v Chris Peeler>Oh yeah, just real quick, I've seen a couple of different questions about Wither Bloom. Elder Dragon. That is another sort of card in a cycle that has yet to be revealed. Tomorrow is Wither Wither Bloom</v>
+
+00:16:52.160 --> 00:17:02.420
+<v Chris Peeler>review day, so expect to see those cards revealed at some point tomorrow. Can't, can't say, can't say exactly when, but yeah, you'll you'll figure it out then.</v>
+
+00:17:04.540 --> 00:17:11.460
+<v Steve Sunu>Excellent. Uh, let's go ahead and show another card. I think we should show another card. Let's do it.</v>
+
+00:17:13.180 --> 00:17:43.930
+<v Steve Sunu>Let's put it up on the screen. Sean. This is Melvindale Students Advocate. This is a mythic rare that costs two generic mana and 1 white manna. It's a legendary creature bird advisor with two power and three toughness. It has flying and for an activated ability. For 00 generic mana, you may cast a target or instant sorcery card from your graveyard this turn. If that spell doesn't target a creature you control, it costs eight more to cast this way. If that spell would be put into your graveyard, exile it instead. Activate only once each turn. You still pay the spells</v>
+
+00:17:44.020 --> 00:17:58.320
+<v Steve Sunu>cost. Timing rules for the spell still apply. First of all, let's talk about how amazing this art is and the fact that this is a bird advisor like the I. I have to imagine this is some kind of Strixhaven guidance counselor. I love this.</v>
+
+00:18:00.580 --> 00:18:30.050
+<v Chris Peeler>Yeah, no, that's I just the the sort of interpretation of like even humanoids in this set being owl people is just I, I love it so much. And look at look at this guy like this is this is someone who is just such a nice comforting, warm owl friend. I don't know, I just it's a great it's a great vibe that the whole card is putting out. And yes, such a such a unique effect here, right. Like again, sort of a little bit talking about what we were saying with Killian,</v>
+
+00:18:30.140 --> 00:18:38.140
+<v Chris Peeler>sort of these these cards that incentivize you to really play and recycle combat tricks and doing little things that I'll,</v>
+
+00:18:41.530 --> 00:18:58.580
+<v Chris Peeler>you know, make make those small minute moments of moment to moment combat that much more interesting. I think it's I think it's just super cool. And yeah, I mean, if you, if you happen to have that much mantle lying around and you just want to go go to town with all of your other spells, that's an option.</v>
+
+00:18:59.870 --> 00:19:23.190
+<v Steve Sunu>For sure, and you know this is something that I don't think we've seen white do all that often, which is getting to recur spells directly from the graveyard. Granted, there is a pretty massive, massive tax on that if it doesn't actually target a creature you control, but this is a pretty unique effect generally. You know, this is this is something that</v>
+
+00:19:24.190 --> 00:19:52.340
+<v Steve Sunu>I I'm happy to in limited. For example, I'm happy to play a 23 flyer for three. Like this is something that I'd happily put into any limited deck without the other text. But you know, all the other text is basically upside, I feel like. So this is really great. Really love the flavor. Really happy to see a bird advisor make it into a standard set. You know, very, very, very excited about this card. Hopefully some people and some commander players are going to find something cool to do with it.</v>
+
+00:19:54.250 --> 00:20:11.420
+<v Steve Sunu>It is certainly a way to cast ultimatums for 15 mana. That's true. Let's let's go ahead and so you know that those are the silver cool cards that we have today. It's quite a few of them, quite a few to get through. We'll cycle back through them towards the end of the show. We do have.</v>
+
+00:20:12.930 --> 00:20:30.230
+<v Steve Sunu>You have another card to show you, We're not going to do it just yet. Also going to let you all know that if you have questions about Strixhaven, about previews, if we can answer them, we would love to try. So if you have questions, please do put them into chat. Happy to answer them if we can.</v>
+
+00:20:31.640 --> 00:21:01.530
+<v Steve Sunu>All righty. So let's go to a card that I've seen a lot of people in chat asking for. And this is a card that's been conspicuously missing since we did the debut date, right, Chris? We revealed a lot of planes, walkers, a lot of them, and we didn't reveal one of them. And we're going to maybe give you a little look at that card today, potentially right now, but you're gonna have to wait just a second because we got to show something else first.</v>
+
+00:21:01.650 --> 00:21:03.850
+<v Steve Sunu>Let's go ahead and put the card up onto the screen.</v>
+
+00:21:04.920 --> 00:21:35.170
+<v Steve Sunu>It's Mila Crafty Companion. This is a double modal double faced card. Mila Crafty Companion costs one generic and two white mana. It is a legendary creature, Fox. Whenever an opponent attacks one or more planeswalkers you control, put a loyalty counter on each planeswalker you control. Whenever a permanent you control becomes the target of a spell or ability an opponent controls, you may draw a card. This is a 23A2 power 3 toughness creature and once again is a front side of the modal double faced</v>
+
+00:21:35.240 --> 00:21:56.600
+<v Steve Sunu>hard. And if you see on the bottom left hand corner, it does say Luca down there. So this is not the first time there has been a creature front planes Walker back, of course, bulky Tibalt in call time, but Mila crafty companion. That's certainly implies some things for the story and and what Luca is going to be doing on Arcadios and at Strixhaven.</v>
+
+00:21:57.720 --> 00:22:19.390
+<v Chris Peeler>Yeah, be sure we have a new Magic Story episodes going up every Wednesday. I think the first two have been released and there's three more to come alongside the strict Haven side stories that go up on Fridays. So yeah, hopefully we will get our get a look at what Lucas up to and maybe we'll maybe we'll meet Mila too. That would be nice.</v>
+
+00:22:19.780 --> 00:22:25.790
+<v Steve Sunu>So before we even look at Luca, this card's insane, right? Like, this card's great, right? Like it's just really, really good.</v>
+
+00:22:27.270 --> 00:22:27.710
+<v Steve Sunu>It's.</v>
+
+00:22:27.720 --> 00:22:28.200
+<v Chris Peeler>Actually.</v>
+
+00:22:29.860 --> 00:22:31.220
+<v Steve Sunu>Yeah, go ahead, Go ahead, please.</v>
+
+00:22:31.640 --> 00:23:00.350
+<v Chris Peeler>Ohh, no, just a sort of a classic rattlesnake effect, right where, you know, it disincentivizes attacking, lets you, you know, sort of recoup some of your losses if your opponents do go in on some of your planeswalkers. And then yeah, I really, I really love more of these sort of white rule setting card draw effects that we've been seeing lately. You know, this and Mangara the Diplomat in the previous course that like being able to accrue value while your opponents are, you know, messing with your stuff</v>
+
+00:23:00.440 --> 00:23:05.560
+<v Chris Peeler>feels very white. And I'm I'm happy to see that kind of effect here once again.</v>
+
+00:23:06.590 --> 00:23:36.290
+<v Steve Sunu>Well, and you know, if Mila does actually hit the battlefield, which you know, in depending on what format you're playing, is is a hefty statement. Whenever permanent you control becomes the target of a spell or ability and opponent controls, you may draw a card. If Mila gets removed, you're getting the card back. You know this is this is pretty pretty good for a this is an extremely good fox friend and you can see the incredible regular art from curing Yanner on the left hand side and the borderless art from</v>
+
+00:23:36.370 --> 00:23:41.530
+<v Steve Sunu>yongjae Choi on uh on the other side on the right. So</v>
+
+00:23:42.690 --> 00:24:13.180
+<v Steve Sunu>yeah, really, really great pieces. This is of course a red white color pair. But because it is a modal double faced card, you can play it in a white deck. You can play it in a red deck, but for commander purposes, this is this does have the color identity of both red and white. Speaking of red, let's go ahead and take a look at the new Luca Plains Walker, which is the back face of this modal double faced card. This is Lukka Wayward Bonder costs 4 colorless and two red. It's a legendary Luca Planeswalker. Starts out with five loyalty</v>
+
+00:24:13.320 --> 00:24:38.750
+<v Steve Sunu>plus one. You may discard a card if you do, Draw card. If a creature card was discarded this way, draw 2 cards instead -2 Return target creature card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of your next upkeep -7 You gain an emblem with Whenever a creature enters the battlefield under your control, it deals damage equal to its power to any target. There's a lot to unpack here, Chris. You want to kick us off?</v>
+
+00:24:39.860 --> 00:24:47.200
+<v Chris Peeler>Yeah, no, I mean, I, I love that. Just sort of generally speaking, this is like a collection of a lot of different red effects that like</v>
+
+00:24:47.960 --> 00:24:52.600
+<v Chris Peeler>don't tend to get the spotlight, but I but I love all of them right. You know, this sort of like</v>
+
+00:24:54.750 --> 00:25:23.260
+<v Chris Peeler>unearth effect that we've started seeing a little bit more in red cards. You know, putting getting that as a minus ability on the planes Walker is cool. I am a huge fan of warstorm surge. So seeing the ultimate here that basically gives you an emblem form of that just like that that will very it. It will not take a whole lot of work to end the game if you're able to to get that card out there and then just being able to continue to filter and fill up your graveyard. It's sort of cool how we have,</v>
+
+00:25:23.330 --> 00:25:23.650
+<v Chris Peeler>uh,</v>
+
+00:25:24.920 --> 00:25:47.390
+<v Chris Peeler>red and white in particular just has so many different graveyard synergies in Strixhaven and a big focus on that is sort of it's limited game plan. So having a the planeswalker, having Luca sort of slipstream right into that as sort of your premier mythic for the color pair, I think is a really a really cool way to tie the whole the whole package together.</v>
+
+00:25:47.920 --> 00:25:54.780
+<v Steve Sunu>Well, I think it's really interesting that this is on. You know, if you look at this in a vacuum, you think, wow, 6 mana, you know, maybe I</v>
+
+00:25:54.880 --> 00:26:25.210
+<v Steve Sunu>have to get a little bit more, maybe I expect it to do a little bit more. But the important thing to remember is this is the backside of a modal double faced card at at right baseline. If you are playing white, you also get to cast Mila. So the fact that it has a front side is a huge advantage to something like this. I think there are certainly certainly schools of thought where if you look at a six man of planes Walker, you do expect it to do quite a bit more. But you know, there, there are some subtleties here that I think are worth calling out. First of all, like you mentioned,</v>
+
+00:26:25.280 --> 00:26:55.360
+<v Steve Sunu>yes, you can absolutely discard a card, get some get some card advantage back. If you discard, say you know, a, a mana generating creature or an excess legendary creature or something that you actually want in the graveyard. Drawing those cards is great. But the the -2 says return target creature from your graveyard to the battlefield. It gains haste exiled at the beginning of your next upkeep, not the next end step. So that does defend Luca against if you could,</v>
+
+00:26:55.430 --> 00:27:06.230
+<v Steve Sunu>that's not to attack. That's possible. You can have a really, really great blocker. You know, there there are some pretty great flicker effects that were in called Heim that could allow you to keep the creature around. So,</v>
+
+00:27:07.460 --> 00:27:16.480
+<v Steve Sunu>you know, I think that this is something that people should keep an eye on, that that creature stays until the next turn. Yeah.</v>
+
+00:27:16.550 --> 00:27:28.780
+<v Chris Peeler>Yeah, I hadn't even considered that until the next upkeep. That's just a slight tweak on something that we're already familiar with. That should provide some fun new wrinkles to to that sort of effect.</v>
+
+00:27:29.900 --> 00:28:00.070
+<v Steve Sunu>Yeah, so this is a card that I'm really excited to sleeve up or virtually sleeve up in Magic the Gathering Arena and and go a couple rounds with. I think obviously unlimited. This is going to be an absolute All Star of a card. Really, really, really amazing. Mostly because again, you can always just cast Mila, right? You can always just cast Mila. You don't have to wait until 6 to cast Luca. I really, really love cards like this that are super flexible, really, really powerful in the right hands</v>
+
+00:28:00.170 --> 00:28:31.190
+<v Steve Sunu>and in the right situation, but has a really, really high floor right. So certainly this isn't this is no bulky Tibalt, right? Like we know it's not a bulky Tibalt, but I think I think given given the set and looking at the limited format that's come up so far, I'm really excited to play this card. I think this is going to be a lot of fun and I think commander players are also going to to find a lot to do with this particular model. Double faced card is the hope and I'm and because it is as a creature side it can be some people's commander as well.</v>
+
+00:28:32.090 --> 00:28:53.710
+<v Chris Peeler>Yeah, exactly. I know I have a difficult time personally sort of evaluating the cards that are this flexible, that have this disparate of like mana cost that you can play on the curve. Always, always tough to evaluate, right. But like that, flexibility is also one of the biggest strengths of the card. You know, having it be relevant at two different points of the game.</v>
+
+00:28:55.750 --> 00:28:59.030
+<v Chris Peeler>It's never going to be a dead card, which is something that</v>
+
+00:28:59.690 --> 00:29:08.460
+<v Chris Peeler>it's always difficult to evaluate. Maybe it's not going to be the thing that like immediately closes out of game in in the way that you know, you're terror of the Peaks might.</v>
+
+00:29:08.970 --> 00:29:09.550
+<v Steve Sunu>Right.</v>
+
+00:29:09.800 --> 00:29:14.520
+<v Chris Peeler>But yeah, but being being able to have that flexibility, I think is is super relevant.</v>
+
+00:29:16.220 --> 00:29:31.970
+<v Steve Sunu>Uh, so I want to clear, clarify a couple of things. We've seen many modal double faced cards by many, I mean we've seen two, we've seen 2 double faced cards today. Model double faced cards occur at uncommon and sorry, I think it's rare and higher. Is that right? Rare and higher.</v>
+
+00:29:32.770 --> 00:29:33.050
+<v Chris Peeler>Yeah.</v>
+
+00:29:33.700 --> 00:29:53.880
+<v Steve Sunu>Yeah, in this model, double faced cards are rare or mythic rare. You won't see them in common and you won't see them uncommon. It's similar to how they were handled in Call Time where you only saw them as rares or mythic rares. So that is the last preview card we have for today's stream. No Fallen. That is the last preview card. So we're happy to answer some questions.</v>
+
+00:29:54.740 --> 00:30:24.940
+<v Steve Sunu>If you have them, please do put them in chat. There's a lot I've I've seen a lot of things about maybe some technical issues with Magic the Gathering Arena. We can't do anything about that. We're currently streaming. However, if there you are experiencing issues, please do tweet at the Magic the gathering Arena Twitter account on social. They'll be able to get to your issue much quicker than we will. So, you know, thank you for bringing it up. Obviously, we're we're happy to take that back when we can, but we are currently streaming. We can't really do anything to circulate that up just now.</v>
+
+00:30:25.170 --> 00:30:32.940
+<v Steve Sunu>We will see the preview cards again. That's a good question. We will make sure to show those very soon. Uh, let's see here.</v>
+
+00:30:33.300 --> 00:30:38.140
+<v Chris Peeler>At least one questioned about how old the Elder Dragons on this plane are.</v>
+
+00:30:39.540 --> 00:31:06.100
+<v Chris Peeler>I think we have more information about that in the planeswalkers guide districts have an article that just went up this morning. But if I remember right from from Doug on stream last week, I think he said that there are like several 100 years old. Like they've been around for like 700 years since the the war sort of ravaged our Cavazos prior to the founding of Strixhaven. So not, not the most ancient, I guess by elder dragon standards, but you know, like,</v>
+
+00:31:06.820 --> 00:31:09.450
+<v Chris Peeler>you know, they're probably collecting retirement, you know.</v>
+
+00:31:09.540 --> 00:31:36.920
+<v Steve Sunu>If they weren't, I do also want to shout out that that our very own Blake Rasmussen is in the chat. Say hi to Blake. It's always good to see him. You will see his face again. I promise it will happen. Somebody asked, is there any particular reason we didn't get any Ora cards on the Mystical Archives? Yes. So the Mystical Archives only have instants and sorceries. They have no other card types. It's just instants and sorceries. So that is the reason there are no areas, creatures, other enchantments, artifacts. It's only</v>
+
+00:31:36.990 --> 00:31:47.810
+<v Steve Sunu>instance in sorceries, no lands. So only instants and sorceries. When will the full card image gallery be up? I believe on the 7th. I think that's right.</v>
+
+00:31:48.200 --> 00:32:06.950
+<v Chris Peeler>So the full card image gallery for the main set is going to be live actually over the weekend on the third OK, the last of the main set cards are going to be revealed tomorrow and then Saturday is going to be when all of those get added to the card image gallery. Next week is the start of Commander season previews. So we have</v>
+
+00:32:07.300 --> 00:32:15.570
+<v Chris Peeler>different outlets, one every day, each week that are going to showcase a complete deck. So that should be super cool and I hope you look forward to seeing those.</v>
+
+00:32:16.540 --> 00:32:36.920
+<v Steve Sunu>Have all the guidepost on comments been shown? I assume that you mean guideposts for limited. For those that don't know that term, it's usually there are uncommons that show you sort of a direction to go for limited in what the deck is gonna that color pair is all about. No, because Wither Bloom most of those cards are getting shown tomorrow and you'll be able to see some signpost on comments for that there.</v>
+
+00:32:37.570 --> 00:32:46.370
+<v Chris Peeler>That all being said, you know, Strict Haven is a little bit different in that it's a little bit heavier on multi colored cards than usual. So where some limited formats</v>
+
+00:32:46.470 --> 00:33:17.290
+<v Chris Peeler>might only have like 1 multicolor uncommon card for the different two color pairs, Strict Haven instead has several different cards in both common, uncommon and rare that are all sort of playing around in that sort of signpost space. So it's maybe a little bit closer to something like Guilds of Ravnica, Ravnica Allegiance in that regard, where you're going to see certain multicolor cards that you're going to want to gravitate towards, but not quite the same. Like oh hey, this red black ogre is is getting passed to me 6th</v>
+
+00:33:17.370 --> 00:33:22.290
+<v Chris Peeler>guess I better be the red black deck. Yeah, it's going to function a little bit differently in strict saving.</v>
+
+00:33:23.490 --> 00:33:33.920
+<v Steve Sunu>Uh, there is a question about the legality of Mystical Archive cards in Historic and Historic Brawl. So here I'm gonna tell you what I know. Here are the things that I know</v>
+
+00:33:35.290 --> 00:33:44.180
+<v Steve Sunu>there are going to be some cards that are banned on day one from the Mystical Archive in Historic. A list of that can be found on the Magic the Gathering website anddailymtg.com.</v>
+
+00:33:45.360 --> 00:34:11.140
+<v Steve Sunu>I don't actually know what their plans are for historic role. I'll, I'll tell you that 100% honestly, I I do not know what their plans are. I would suspect that Historic Brawl goes with the same banlist as historic, but they may make an exception here. I don't actually know. So the best way to get your answer to that is to once again ask your question to Magic the Gathering Arena on Twitter and hopefully they'll be able to come up with an answer for you. But unfortunately I don't have an answer for you right now. Sorry about that. Let's see,</v>
+
+00:34:11.850 --> 00:34:12.710
+<v Steve Sunu>UH</v>
+
+00:34:13.740 --> 00:34:20.160
+<v Steve Sunu>Borehole has two extra commander options compared to the other schools. Why the extra love for red white? Do they have</v>
+
+00:34:20.880 --> 00:34:22.770
+<v Steve Sunu>more options? I mean, I think.</v>
+
+00:34:22.780 --> 00:34:27.700
+<v Chris Peeler>I think, I think between Mila and a few other things that we've showed, there's technically</v>
+
+00:34:28.690 --> 00:34:32.150
+<v Chris Peeler>more cards with the red, white color identity.</v>
+
+00:34:32.720 --> 00:34:42.320
+<v Steve Sunu>Ohh, that are legendary. That can be your commander. Yeah, that's right. Because Tasmina is a planes Walker, that is that slots into the mythic rare, whereas yeah, OK, yeah.</v>
+
+00:34:42.330 --> 00:34:42.830
+<v Chris Peeler>Yeah, right.</v>
+
+00:34:42.840 --> 00:34:44.240
+<v Steve Sunu>Yeah, I don't actually know the.</v>
+
+00:34:44.250 --> 00:34:45.040
+<v Chris Peeler>Circus, Good question.</v>
+
+00:34:46.150 --> 00:34:49.610
+<v Chris Peeler>Yeah, could just be sort of a side effect of</v>
+
+00:34:50.290 --> 00:35:10.530
+<v Chris Peeler>the way that, you know, we have different multi colored mythics and sort of a slightly different color breakdown between all the different mythic rares in the set. And some things need to be legendary creatures, some things don't need to be. So it's gives a little bit of extra texture and it's not quite symmetrical all the way around.</v>
+
+00:35:12.430 --> 00:35:13.710
+<v Steve Sunu>Let's see here,</v>
+
+00:35:15.370 --> 00:35:43.270
+<v Steve Sunu>is there going to be something similar to Mystical Archive in the future, like for enchantments, artifacts, etcetera? I don't actually know. That's cool idea. I'd like to see that. But we are not in charge of any of those things. But if it's something you wanna see, let let us know. Let us know on social outlets. We'll report up. And certainly with the comments that we get on this show, we always let people know what what our audience is thinking and what it is that they're they're talking about. So if that's something that you want to see, let us know. Seriously. And that's a good way to do it.</v>
+
+00:35:44.290 --> 00:36:10.510
+<v Chris Peeler>I got a question here about when Strixhaven is coming to Arena and that should be the 15th. That'll be sort of a similar timing that we've seen for other set releases where the full product is going to be released on the 23rd. Pre-release weekends where pre releases are are available are the weekend of the 16th, 17th and 18th. And then yeah, you can start firing up limited events in Arena starting on the 15.</v>
+
+00:36:12.050 --> 00:36:14.840
+<v Steve Sunu>Uh, there's a question about</v>
+
+00:36:16.160 --> 00:36:46.450
+<v Steve Sunu>mascot exhibition actually a car that was revealed today and we can put it up on the screen For those of you that haven't seen it mascot exhibition, let's go ahead and put it up there When producer Sean is able to, we put him on the spot a lot for the Yeah. So yeah, we we've been telling the question is the question is why are fractals and pests missing from these seven mana mascot exhibition lesson? So this is a lesson. This is something you can get from learn It is 7 colorless mana. It reads Created 21 white and black inkling creature token with flying,</v>
+
+00:36:46.570 --> 00:36:55.060
+<v Steve Sunu>A32 red and white spirit creature token and A44 blue and red elemental creature token. I don't actually know the answer from that. That's a great question.</v>
+
+00:36:56.440 --> 00:37:02.460
+<v Steve Sunu>First, do you have any idea why the fractals in the pests would be missing from that particular that particular you know?</v>
+
+00:37:03.420 --> 00:37:33.430
+<v Chris Peeler>I'm not positive. I have to imagine it was just a matter of, of play balance and, you know, sort of creating the right mix of large evasive creatures and small creatures. And also, you know, they probably really wanted to feature this card as a lesson. And that sort of adds an extra wrinkle to things, you know, being that it's a card that can be effectively tutored up in some situations. So yeah, I, I have to imagine it's a play design sort of consideration or could even be related to the text</v>
+
+00:37:33.500 --> 00:37:39.430
+<v Chris Peeler>talks on the card. But yeah, you can. You can exhibit some of the mascots, but not all of the mascots</v>
+
+00:37:40.100 --> 00:37:40.450
+<v Chris Peeler>again.</v>
+
+00:37:41.550 --> 00:37:44.610
+<v Steve Sunu>Let's see here. What else</v>
+
+00:37:46.060 --> 00:37:48.470
+<v Steve Sunu>can we put up? The modal double faced card</v>
+
+00:37:50.690 --> 00:37:53.010
+<v Steve Sunu>deadly vanity and selfless Glyph Weaver Sean</v>
+
+00:37:54.040 --> 00:38:22.110
+<v Steve Sunu>one more time. So there I've seen this question a couple of times in chat. It's essentially if you if you don't have any creatures, do you still have to choose a creature or planeswalker that that is on the battlefield? And the answer is yes. So when you cast deadly vanity, you must choose a creature or planeswalker. It doesn't say that you control and it's not a may ability. So yes, by by the text of the card, you do have to choose a creature or planeswalker that's on the battlefield. You can choose one you control, but if you don't control 1, you have to choose one of them,</v>
+
+00:38:23.260 --> 00:38:24.530
+<v Steve Sunu>so that is.</v>
+
+00:38:25.780 --> 00:38:31.990
+<v Chris Peeler>In in theory it could be your opponents creature that is the most vain creature on the battlefield that needs to be,</v>
+
+00:38:32.760 --> 00:38:37.180
+<v Chris Peeler>you know, the the the single shining star on the battlefield, not just one of your own.</v>
+
+00:38:39.530 --> 00:38:57.870
+<v Steve Sunu>Uh, looks like there are some, some very well-intentioned questions about the bannings for historic with the mystical archive. And we are not game designers. We don't have any say in what is or is not banned. We're not necessarily akin to those processes either. But what I can tell you is that the</v>
+
+00:38:59.100 --> 00:39:20.000
+<v Steve Sunu>ability of Magic the Gathering Arena to be able to replicate the limited format that you know and love, the one that you play in tabletop, is one of the big priorities for the team. It is something that is very important to not just the internal team, but the the people at large as well, people that really want to play limited. And so the cards for Mystical Archive are a big part of that limited format.</v>
+
+00:39:21.480 --> 00:39:52.000
+<v Steve Sunu>Arena also has a format called Historic that has a lot of different cards in it that is constantly getting new cards added through, you know, digital first sets or digital only sets like Almond Cat Remastered and Kaladesh Remastered and as well as Historic Anthologies. So I know that the teams across the tabletop design studio and the Arena studio do a lot of work trying to balance that format. And when you put a lot of cards like the powerful ones that you're going to see in Mystical Archive into a format like that, they're they're going to be some balance</v>
+
+00:39:52.070 --> 00:40:22.670
+<v Steve Sunu>considerations that need to get made. So I don't want to speak for the design team. Obviously I'm not on that design team. I don't work on Magic the Gathering Arena, Chris doesn't either. We're just here to talk to you guys. But I can tell you that they're constantly looking at that format and seeing what works and what doesn't. So there may very well be a point in the future where some of those cards that were banned from day one are deemed to be fine for Historic. I don't actually know if that'll be the case, but it's certainly possible. The the thing here is trying to maintain that balance.</v>
+
+00:40:22.740 --> 00:40:33.220
+<v Steve Sunu>Between offering the as authentic and Magic experience as possible with limited, while also acknowledging that there is a format there that may have some balance issues with some of those cards coming in. So</v>
+
+00:40:34.380 --> 00:41:00.480
+<v Steve Sunu>that's a really long winded way of saying that limited is important and it's important to a lot of Magic players, myself included. And I really I would as a player, I would really like to make sure that I get that authentic limited experience, even if unfortunately it is the expense of some of these cards getting banned day one and internal format. Any news on Pioneer Masters? No, no, no news on Pioneer Masters, at least not this week. Nobody told me anything.</v>
+
+00:41:00.490 --> 00:41:04.560
+<v Chris Peeler>You know, we're we're very close to the end of previous</v>
+
+00:41:04.850 --> 00:41:15.510
+<v Chris Peeler>that I've seen the question come up a couple of times here and I think I think it's fair for me just to say it. I don't need to give a whole lot of extra context. There's no Jin Gitaxias.</v>
+
+00:41:16.210 --> 00:41:17.260
+<v Steve Sunu>Just OK.</v>
+
+00:41:17.330 --> 00:41:22.820
+<v Chris Peeler>That's it. Yeah. You know what? I'll just, I'll just say it. Fine. I'll. I'll break the news. There is none.</v>
+
+00:41:24.260 --> 00:41:25.350
+<v Chris Peeler>Next question.</v>
+
+00:41:27.210 --> 00:41:52.340
+<v Steve Sunu>Oh, somebody asking about the Japanese alt art versions of the Mystical Archive cards. They are extremely gorgeous, and they're asking me if they can, if they can, if there's going to be a printing of the Japanese art with English text. There is no planned plans for that at this time. There are no plans for that at this time. The only time you can get those are printed in the Japanese language. So sorry about that, but that's sort of the way it is right now. Let's see here</v>
+
+00:41:55.500 --> 00:42:01.550
+<v Steve Sunu>lots of lots of questions, lots of comments. Thanks so much for being here everybody. We appreciate you celebrating this with us while.</v>
+
+00:42:01.560 --> 00:42:12.170
+<v Chris Peeler>I like the the follow up question that I got about asking about Gene Gitaxian OS, which you know, I'm going to I'm going to throw it out there not also.</v>
+
+00:42:13.820 --> 00:42:33.430
+<v Steve Sunu>No, uh, let's see, I and I'm trying to, a lot of the questions I am, I'm having to skip because I actually can't answer them. I don't have the information or we're not ready to answer them yet. So know that your questions are getting read. Unfortunately, I just can't answer them. So it's not really, it's not really worth it for you to, for me to call them out. Let's see here.</v>
+
+00:42:34.560 --> 00:42:35.440
+<v Steve Sunu>Uh</v>
+
+00:42:38.310 --> 00:43:04.310
+<v Steve Sunu>ohh yeah. Questions about the Blake answered question in chat about the where to find article. You know, Blake is out. He is the one that normally does that. The team is working as hard as we can to make sure it continues to get updated. So thank you for your patience with us. We really do appreciate it. Let's see, if you're talking about the card image gallery, we don't update the card image gallery until 24 hours, essentially until the day after all the things have been proved, because we don't want to scoop anybody that has a has a preview.</v>
+
+00:43:05.600 --> 00:43:21.460
+<v Chris Peeler>Yeah, one of the nice things we like to do is make sure that people who receive preview cards have a little bit of time in the sun where they can be the the the 1st place to show those cards off. So we'd like to give a little bit of time to make sure that those preview outlets get all the love they deserve.</v>
+
+00:43:24.110 --> 00:43:35.720
+<v Steve Sunu>Fun, fun questions about about Phyrexian craters. There are no Phyrexian craters in this set. I can I can say that with a very high level of confidence. Let's see here.</v>
+
+00:43:39.420 --> 00:43:41.290
+<v Chris Peeler>See, we got, we got the question about</v>
+
+00:43:42.490 --> 00:43:47.340
+<v Chris Peeler>what? What when our MFC is going to show up in a set. Steve, you and I.</v>
+
+00:43:47.970 --> 00:43:48.480
+<v Steve Sunu>Like what?</v>
+
+00:43:50.050 --> 00:43:51.460
+<v Steve Sunu>Someday, maybe.</v>
+
+00:43:51.850 --> 00:43:55.780
+<v Chris Peeler>Yeah, I think I might be like the Dean of coffee breaks, maybe.</v>
+
+00:43:56.460 --> 00:44:03.710
+<v Steve Sunu>Is that is that something that you want to see tell, tell at Wizards_magic that you want to see a model double faced Steve Sunu Chris, Peeler Card</v>
+
+00:44:04.740 --> 00:44:05.630
+<v Steve Sunu>yeah,.</v>
+
+00:44:05.860 --> 00:44:14.770
+<v Chris Peeler>Some sort of copy break card that gives other creatures haste? No, but that being said, yeah, we don't. We don't tend to do cards that depict employees or anything like that.</v>
+
+00:44:15.080 --> 00:44:15.550
+<v Steve Sunu>It's very.</v>
+
+00:44:15.560 --> 00:44:18.200
+<v Chris Peeler>True. Really. What we're the game of doing these days?</v>
+
+00:44:19.820 --> 00:44:31.090
+<v Steve Sunu>How would you rate the complexity level of this set compared to call time and Zendikar Rising? Uh, it's a good question. I'm going to think about it for a second and pivot to Chris and make him answer.</v>
+
+00:44:32.520 --> 00:45:02.950
+<v Chris Peeler>You know, looking, looking at the set, it feels like, you know, the, I know that that was something that we heard a lot during call time preview season was that, you know, there's just a lot of text on a lot of these cards and there's lots of individual knobs that sort of impact the power level of all these different cards and effects. I feel like that is somewhat true of Strixhaven, though maybe slightly less so. I feel like the complexity just comes in the fact that there's so many cards that are going to be relevant at different points in the game,</v>
+
+00:45:03.050 --> 00:45:33.980
+<v Chris Peeler>right? Like Sean, if you have the time to put up a RIP apart as one of the cards that I called out before we started, like just because there's just strong focus on instance and sorceries in this set and you want to make sure that you have different effects at different costs that are relevant at more than one point in the game. I feel like there's some additional complexity that just happens because like these cards are super flexible. So like the choices are always going to be live. So even if the effects themselves are slightly</v>
+
+00:45:34.060 --> 00:45:51.880
+<v Chris Peeler>more simple, like the gameplay function of them is going to be more complicated, which for me is super exciting. I love always having relevant decision points at at different times of the game, especially for something like limited. So yeah, I'm I'm a huge fan of RIP Apart and other cards of its ilk that are in the set.</v>
+
+00:45:53.100 --> 00:46:24.370
+<v Steve Sunu>I haven't actually played this set yet. I haven't, I haven't really had a chance to dive into the limited format, so I don't actually know how complicated it's gonna be from my just looking at the preview cards and seeing what's come out so far. Certainly it is going to be a format similar to a lot of the Guild formats that we've seen, right? Some of the two color pair formats that we've seen where you can play one color pair and potentially splash a second. And that's a thing that's gonna be really fun. But I don't know how much more complicated it's going to be than something like a Guilds of Ravnica,</v>
+
+00:46:24.440 --> 00:46:40.740
+<v Steve Sunu>right? I don't know how much more complicated it's gonna be than, say, a original Ravnica, which by today's standards is very complicated. So I don't know yet. And I'm excited to find out. Matt Tabak in the chat. Hello. Matt Tabak. If we really want a vanity card, you know, a guy. Is that guy you? Is are you the guy that you know?</v>
+
+00:46:42.030 --> 00:46:42.620
+<v Chris Peeler>For now.</v>
+
+00:46:43.460 --> 00:46:52.190
+<v Steve Sunu>Question about any of those special Japanese alternate art treatments in Magic the Gathering Arena? Yes, they will be available as card styles.</v>
+
+00:46:53.080 --> 00:46:55.910
+<v Steve Sunu>Uh, let's keep looking.</v>
+
+00:46:56.020 --> 00:47:07.380
+<v Chris Peeler>Looking for mission win against a Strix haven elder dragon in a one-on-one fight. Now I am one of the biggest fans of hypothetical who would win in a fight scenario questions, and</v>
+
+00:47:08.140 --> 00:47:20.090
+<v Chris Peeler>this is not Canon at all. I am not on the creative team I I do not have ultimate power over how these characters function. But with no context and no explanation I would say</v>
+
+00:47:21.670 --> 00:47:23.000
+<v Chris Peeler>reborn live music</v>
+
+00:47:23.780 --> 00:47:24.350
+<v Chris Peeler>wins.</v>
+
+00:47:25.250 --> 00:47:29.240
+<v Chris Peeler>Pre reborn if miss it. Original nib misit. No way,</v>
+
+00:47:30.050 --> 00:47:33.370
+<v Chris Peeler>and I'm not gonna provide any explanation. You just interpret that as you will.</v>
+
+00:47:35.810 --> 00:48:05.120
+<v Steve Sunu>A question about Brawl support for learn and lesson cards. So this is a question that we've gotten a lot in terms of Commander. So the way that the rules work, in order for you to get a card from outside the game, you need to have a sideboard, and neither Brawl nor Commander support sideboard. So when you play a card that has learned, you will not be able to go get a lesson. You will however, be able to do the alternative action, which is to discard a card and draw a card, but you will not be able to go fetch lessons from outside</v>
+
+00:48:05.200 --> 00:48:23.810
+<v Steve Sunu>game in either Brawl or Commander. For Commander, if you were playing over spell Table or you were lucky enough to be amongst a pod that has been fully vaccinated and play together. You can essentially do whatever you want if you if you agree with your play group. But in terms of the way that the rules are written, in the way that the rules work, that is not a thing that you're going to be able to do.</v>
+
+00:48:24.770 --> 00:48:29.640
+<v Steve Sunu>Uh, let's keep looking, Looking, looking, looking. Uh,</v>
+
+00:48:31.670 --> 00:48:32.720
+<v Steve Sunu>let's see. Matt does not.</v>
+
+00:48:33.350 --> 00:48:34.370
+<v Chris Peeler>Feel the most?</v>
+
+00:48:35.310 --> 00:48:40.110
+<v Chris Peeler>What? Wait, what do I prefer to peel the most? Nothing. Nothing interesting. Honestly,</v>
+
+00:48:41.230 --> 00:48:41.580
+<v Chris Peeler>no</v>
+
+00:48:42.600 --> 00:48:43.050
+<v Chris Peeler>kind of thing.</v>
+
+00:48:43.240 --> 00:49:05.510
+<v Steve Sunu>OK, it looks like we are looks like we're coming to the end of questions, so I'll wait for a few more questions to come in. But let's go ahead and cycle through the previews that we did today so that anybody that came late can see them. So we're cool Pledge major and Silver Cool Campus, two parts of a cycle. Let's go on to the next one, which we showed a little bit earlier. That's Selfless Glyphweaver and Deadly Vanity.</v>
+
+00:49:06.880 --> 00:49:08.350
+<v Steve Sunu>And then let's go to the next one,</v>
+
+00:49:09.390 --> 00:49:22.150
+<v Steve Sunu>Killian Ink duelist to the next in the cycle of the legendary uncommon creatures. So those students. And then we get on to the Rares Mythic Rare, which is Mavinda Students Advocate.</v>
+
+00:49:22.980 --> 00:49:30.210
+<v Steve Sunu>And finally, we have the Modal Double faced card for Mila Crafty Companion and Lukka Wayward Bonder.</v>
+
+00:49:31.480 --> 00:49:34.680
+<v Steve Sunu>Somebody asked what our colleges and why. Chris, what's your college?</v>
+
+00:49:35.510 --> 00:50:03.670
+<v Chris Peeler>Ohh, man. OK, so I've talked about it before. I mean by trade and by vocation. I'm more of a strict or you know, more of a silver quill person. However, I just wither bloom speaks to me and I love I love the bog. I even love the detention bog and those those critters are just so gross and cute and I want to hang out with them. Also, I feel like I've always had a strong affinity for like being kind of the dweeby person among</v>
+
+00:50:03.840 --> 00:50:13.920
+<v Chris Peeler>people that are way cooler than me. And that's just kind of the vibe that I'm picking up from Wither Bloom generally. So I'll I'll say Wither Bloom in my heart, even if it is silver quill by trade.</v>
+
+00:50:15.240 --> 00:50:28.670
+<v Steve Sunu>Personality wise, I am most assuredly Prismari Charm, however gameplay wise, I get the feeling I'm probably going to be more quadrics, but but if I had to choose my field of study, it was 100 percent, 100% primary. So</v>
+
+00:50:30.480 --> 00:50:50.350
+<v Steve Sunu>it looks like we've gotten to the end of questions we can actually answer as as a sort of like housekeeping thing sort of housekeeping thing right here we've got next week we'll be an unboxing stream for the commander product. So you'll get to see some of the cool new eco friendly</v>
+
+00:50:51.620 --> 00:50:54.620
+<v Steve Sunu>packaging that we're doing for that and that's going to be really cool.</v>
+
+00:50:55.540 --> 00:51:20.090
+<v Steve Sunu>Uh, next week is also going to be the start end, end, I believe, of commander previews. So you're gonna get a lot of commander previews next week as well. There are no more previews today. Thank you for asking the question. No more previews. However, the other thing that I want to make sure everybody is aware of that will happen moving forward is this is actually my last show as host and I said no April fools joke jokes up front. I meant it. This is my last show as host, so</v>
+
+00:51:21.300 --> 00:51:34.160
+<v Steve Sunu>Chris Peeler, you're going to be in really capable hands with Chris. He's gonna take over hosting duties for me until Blake gets back. Blake asked the question earlier if I would host this show with him forever and he knew the answer was going to be no. So there is not. Why?</v>
+
+00:51:34.170 --> 00:51:35.450
+<v Chris Peeler>Would he? Why would he say that?</v>
+
+00:51:36.860 --> 00:51:55.310
+<v Steve Sunu>I've really enjoyed hosting this show. It's been a really great time since we started it probably I think like 3 years ago. I've really enjoyed my time here. I've really enjoyed hosting and I hope that you've enjoyed it too. So hopefully everybody is going to. I'm going to, I'm going to raise my mug with Blake's face on it. So he's here in spirit,</v>
+
+00:51:57.350 --> 00:52:27.290
+<v Steve Sunu>but know that I've appreciated all of your questions and I've really enjoyed being on getting to make jokes and puns. It is slightly ironic that my last show is on April 1st. I am. I'm very well. Chris is better. Chris is better. I agree. I agree with you. You're in really great hands with Chris Peeler. No, and so he and actually Adam Styborski are going to be hosting next week for opening that sweet, sweet Commander product. And so you'll get to see that and everything is going to be excellent for Strixhaven. I'm so excited for you to experience the set. I'm so excited for you to continue watching</v>
+
+00:52:27.360 --> 00:52:43.380
+<v Steve Sunu>show. Thank you everybody who watched and laughed at all of my dumb jokes. I appreciate it and and Chris, good luck to you man. I think you're gonna do really great here and I'm I'm very excited to see the show from the from the from the chat actually get to just be in chat and watch the show so.</v>
+
+00:52:43.710 --> 00:52:57.270
+<v Chris Peeler>Yeah, I mean, your presence is going to be missed here, Steve. You've been a fantastic host and it's great just to have or just have a little Steve Sunu, like a little security blanket once a week just to chill out and warm up and hang out and talk about magic stuff. It's been, it's</v>
+
+00:52:57.380 --> 00:53:03.130
+<v Chris Peeler>a lot of fun and it's not going to be the same show without you. So thank you so much for being here for us.</v>
+
+00:53:03.760 --> 00:53:11.930
+<v Steve Sunu>Well, hopefully, hopefully it'll be a great new show. People are really excited. Oh my gosh. Oh my gosh. Blake said it. Thank you Blake,</v>
+
+00:53:13.370 --> 00:53:45.520
+<v Steve Sunu>really, really thank you to everybody who's watched the show. I've had the time of my life hosting and Co hosting this show with Blake and with Chris and with so many of the other people on the community team. I will definitely, definitely see all of you later, I'm sure. But for now, thank you so much for joining us today for our Strixhaven preview show. Very exciting. And next week, please come back and see how awesome the commander decks are when they unbox them. They are really, really excellent and I can't wait for people to see them and make sure that you send in really great questions for Chris and Adams</v>
+
+00:53:45.630 --> 00:54:01.850
+<v Steve Sunu>Korsky. Be nice to them, be nice to each other, be good to each other. And we're gonna we're gonna sign off here with the lovely new ad for Magic the Gathering Arena mobile starring some really familiar faces. Thank you all so much. Have a lovely April 1st and may it be not full of practical jokes.</v>
+
+00:54:03.130 --> 00:54:04.020
+<v Chris Peeler>Have a good one folks.</v>
+
+00:54:11.850 --> 00:54:16.720
+<v Patton Oswalt>Sean just slowed down. Got to let the game come to you.</v>
+
+00:54:16.770 --> 00:54:21.020
+<v Danny Trejo>No, no. You got attacked, man. You got him on the ropes right now. You got it. Thank you.</v>
+
+00:54:21.710 --> 00:54:23.110
+<v Sean Plott>Thanks. Thanks.</v>
+
+00:54:23.120 --> 00:54:24.400
+<v Patton Oswalt>Guys, it's almost like Zen.</v>
+
+00:54:26.720 --> 00:54:30.110
+<v Danny Trejo>You've got to channel your anger. You turn it into rage and violence.</v>
+
+00:54:31.540 --> 00:54:33.990
+<v Sean Plott>Dude, Danny, where did you come from?</v>
+
+00:54:34.060 --> 00:54:38.730
+<v Patton Oswalt>Born claim that you should add to your debt for the late game.</v>
+
+00:54:39.980 --> 00:54:46.580
+<v Danny Trejo>A great idea, just save cards for the late game. None of this would be happening if you would just use a torpor and red aggro deck.</v>
+
+00:54:46.590 --> 00:54:50.830
+<v Sean Plott>Guys, guys, seriously, stop eating my cereal.</v>
+
+00:54:52.800 --> 00:54:54.230
+<v Danny Trejo>Oh wait, that's you.</v>
+
+00:54:54.890 --> 00:54:56.000
+<v Patton Oswalt>Boring flex.</v>
+
+00:54:56.190 --> 00:54:58.100
+<v Danny Trejo>I would like to proudly present</v>
+
+00:54:59.570 --> 00:55:07.350
+<v Danny Trejo>Rumble. Rumble. Yeah, I give you the chore wheel. Ohh. Come on.</v>
+
+00:55:07.440 --> 00:55:08.250
+<v Patton Oswalt>I made that.</v>
+
+00:55:08.320 --> 00:55:17.210
+<v Danny Trejo>Look at that. See this way we can keep track of things that are going on in the house. OK, let's see what's going to be who's going to be who's going to be John Wash?</v>
+
+00:55:17.220 --> 00:55:18.610
+<v Danny Trejo>The dishes.</v>
+
+00:55:19.700 --> 00:55:20.340
+<v Sean Plott>But I'm the.</v>
+
+00:55:20.350 --> 00:55:21.840
+<v Sean Plott>Only name on here.</v>
+
+00:55:22.000 --> 00:55:25.660
+<v Patton Oswalt>I don't. I'm not sure we'll has spoken.</v>
+
+00:55:28.420 --> 00:55:29.220
+<v Sean Plott>OK.</v>
+
+00:55:29.690 --> 00:55:31.960
+<v Patton Oswalt>Hey I found these under my bed.</v>
+
+00:55:32.760 --> 00:55:34.030
+<v Patton Oswalt>Might want to let him soak</v>
+
+00:55:36.630 --> 00:55:37.050
+<v Patton Oswalt>OK.</v>
+
+00:55:37.370 --> 00:55:43.400
+<v Danny Trejo>Hey. Hey, Sean. Sean turn 2. Old growth troll turn 5.</v>
+
+00:55:43.590 --> 00:55:45.310
+<v Sean Plott>Victory.</v>
+
+00:55:46.290 --> 00:55:47.800
+<v Danny Trejo>What happens when you play aggressive?</v>
+
+00:55:48.940 --> 00:55:51.770
+<v Danny Trejo>Ohh dude let these soap let's go play a game.</v>
+
+00:55:52.900 --> 00:55:55.620
+<v Sean Plott>That's a great idea. I'll let these soak.</v>
+
+00:55:57.830 --> 00:55:59.940
+<v Danny Trejo>No, no, no.</v>
+
+00:56:00.620 --> 00:56:05.980
+<v Sean Plott>Magic the Gathering Arena on mobile You can play Arena wherever you go. Whether it's at home or</v>
+
+00:56:06.680 --> 00:56:13.340
+<v Sean Plott>if you're heading out for some peace and quiet, Arena is the perfect game to keep in your pocket and play anywhere.</v>
+
+00:56:26.060 --> 00:56:30.390
+<v Patton Oswalt>Become the game. The goblin will not hurt you.</v>
+
+00:56:33.430 --> 00:56:34.800
+<v Danny Trejo>It's hurting my feelings.</v>

@@ -1,0 +1,1741 @@
+WEBVTT
+
+00:00:37.520 --> 00:00:53.510
+<v Blake Rasmussen>Hello and welcome to Weekly MTG. I'm your host Blake Rasmussen. Co-host Steve is off this week, but that's OK because the real stars of the show are to my right. We have Melissa DeTora and Andrew Brown, both from R&amp;D. How you guys doing today?</v>
+
+00:00:53.820 --> 00:00:54.290
+<v Melissa DeTora>Great.</v>
+
+00:00:54.380 --> 00:00:56.510
+<v Blake Rasmussen>Yeah, pretty excited about Guilds of Ravnica.</v>
+
+00:00:56.580 --> 00:00:58.640
+<v Andrew Brown>Super excited for Guilds of Ravnica, yeah.</v>
+
+00:00:58.680 --> 00:01:01.410
+<v Blake Rasmussen>When did you guys start working on the set?</v>
+
+00:01:03.520 --> 00:01:04.810
+<v Melissa DeTora>Since the beginning of.</v>
+
+00:01:05.660 --> 00:01:06.310
+<v Blake Rasmussen>Time.</v>
+
+00:01:06.420 --> 00:01:07.090
+<v Melissa DeTora>Yeah, pretty.</v>
+
+00:01:07.100 --> 00:01:10.110
+<v Andrew Brown>Much. Yes, about a year and a half ago.</v>
+
+00:01:10.120 --> 00:01:33.360
+<v Blake Rasmussen>A year and a half ago. OK, so then you must be pretty excited to share the mechanics. So what we're doing today, we're not showing any Guilds of Ravnica cards, but this is the first place you're going to get a look at the mechanics of all 5 guilds. And then after that, we're going to run through the Guild kits. For anyone who doesn't know what the Guild kits are, these are not standard legal decks that collect</v>
+
+00:01:33.470 --> 00:02:03.870
+<v Blake Rasmussen>a bunch of cool cards from each of the guilds in Guilds of Ravnica across all of Ravnica, from the original Ravnica to Return to Ravnica, and including our return to Return to Ravnica, Guilds of Ravnica, Guilds of Ravnica. So you'll be able to get, for example, a Golgari Guild kit and it will have some cards from the new set. It will have some cards from the original set, and you'll just play a Golgari deck against the Izzet deck or the Boros deck or whatever. So we'll get to that, and then we're gonna have a little fun with the pronunciation guide.</v>
+
+00:02:03.970 --> 00:02:09.700
+<v Blake Rasmussen>Ravnica is full of words that are not necessarily easy. They don't just roll off the tongue.</v>
+
+00:02:09.710 --> 00:02:10.560
+<v Andrew Brown>Not really. Not really.</v>
+
+00:02:10.610 --> 00:02:13.410
+<v Blake Rasmussen>Yeah. So Melissa is going to help us out with that and.</v>
+
+00:02:13.450 --> 00:02:14.370
+<v Melissa DeTora>Good luck to me.</v>
+
+00:02:14.410 --> 00:02:34.280
+<v Blake Rasmussen>Yeah. And then at the end of the stream, we'll be answering your questions. So we've got some questions from the internets already, but if you have questions along the way, put them in the chat. And then my good friend who's moderating chat will be feeding them to me. And then I'll ask them of them. And it will be this whole symbiotic circle after they give you the answers. But let's start</v>
+
+00:02:34.390 --> 00:02:40.700
+<v Blake Rasmussen>with the Guilds of Ravnica mechanics, and we're going to start with the only returning mechanic.</v>
+
+00:02:40.710 --> 00:02:42.120
+<v Andrew Brown>The only returning mechanic.</v>
+
+00:02:42.210 --> 00:02:44.040
+<v Blake Rasmussen>What is this first mechanic, Andrew?</v>
+
+00:02:44.150 --> 00:02:46.610
+<v Andrew Brown>All right, so the first returning mechanic we have.</v>
+
+00:02:46.730 --> 00:02:48.240
+<v Blake Rasmussen>The only returning we.</v>
+
+00:02:48.250 --> 00:03:04.320
+<v Andrew Brown>Have is going to be Convoke. So in the storyline, Ravnica is in peril right now. Everybody's questioning what's going on in the guilds are kind of closing up within each other. So Convoke is the Selesnya Guild just kind of closing its doors.</v>
+
+00:03:04.390 --> 00:03:10.660
+<v Andrew Brown>We're only gonna work with our cell as new friends. Only green and White and Vocaloid. So most of what it's invoked do.</v>
+
+00:03:10.700 --> 00:03:34.710
+<v Melissa DeTora>All right, well, so as you can see on the screen, Convoke says your creatures can help you pay for an expensive spell by tapping a creature for one mana. And we've seen Convoke before plenty of times. We all know how it plays, and we wanted to do something a little different with skills of Ravnica. So there's a slightly new take on Convoke. Instead of just like playing your creatures, tapping them, playing a giant guy, we now have a few Convoke rewards.</v>
+
+00:03:34.970 --> 00:03:48.240
+<v Melissa DeTora>So for example, there might be a card that says whenever you invoke, do a thing for each time a creature convoked it, right? So if you tap 4 creatures, you get to do that thing four times. I don't know what that thing is. You'll have to.</v>
+
+00:03:48.290 --> 00:03:49.860
+<v Andrew Brown>Find out you do know what that thing?</v>
+
+00:03:49.870 --> 00:03:51.160
+<v Melissa DeTora>Is yeah, OK, I'm.</v>
+
+00:03:51.170 --> 00:04:05.460
+<v Blake Rasmussen>Gonna spend this entire show trying not to give things away. So far so good. Now this is the third time we've seen Convoke correct? What's besides that? What's different from the last time we saw it when it was in a corset?</v>
+
+00:04:05.560 --> 00:04:16.590
+<v Andrew Brown>So previously in M15, convoke was in every single color. It was in blue, black, red. But here in Guilds of Ravnica, it's only the Selesnya Guild which is convoking its cards.</v>
+
+00:04:16.660 --> 00:04:25.990
+<v Blake Rasmussen>OK, OK. Let's look at our second mechanic now and this is the Boros mechanic. Melissa, what do we have on tab for Boros?</v>
+
+00:04:26.000 --> 00:04:35.910
+<v Melissa DeTora>Here, right, So Boros is the aggressive Guild. They're all about attacking. So here we have mentor. So mentor means when a creature with mentor attacks, it can give another attacking</v>
+
+00:04:35.990 --> 00:04:40.390
+<v Melissa DeTora>feature with lesser power plus 1 + 1 counter. So it's like you're helping out your,</v>
+
+00:04:41.570 --> 00:04:43.150
+<v Melissa DeTora>you're mentoring someone.</v>
+
+00:04:43.240 --> 00:05:02.730
+<v Andrew Brown>Right, so if A31 attacked with A22, then the attacking 2 two would get 1 + 1 + 1 counter making unit 3 three. So as I said earlier about the guilds kind of sticking to themselves more, this is the Boros really trying to teach up the younger recruits, the younger soldiers to get them into fighting strength.</v>
+
+00:05:03.120 --> 00:05:07.330
+<v Blake Rasmussen>And it's still a very aggressive mechanic that keeps you wanting to attack and.</v>
+
+00:05:07.340 --> 00:05:11.750
+<v Melissa DeTora>Go. It only works when attacking. So if you're playing Boros, you want to attack. If you're</v>
+
+00:05:11.820 --> 00:05:13.880
+<v Melissa DeTora>blocking, you're probably not winning that game.</v>
+
+00:05:15.050 --> 00:05:20.970
+<v Blake Rasmussen>All right, let's move on to the Demir mechanic. What do we have? What do we have here, Andrew?</v>
+
+00:05:21.060 --> 00:05:44.770
+<v Andrew Brown>So the damier mechanic has called Surveil. In our internal testing, we called it Graveyard Scribe. But essentially what it is is it's Scribe, but instead of putting the card on the bottom of your library, you can put it on your graveyard. And this is really to signify the Demir kind of looking at everybody. Well, there's a lot of turmoil going on, so you're definitely going to see the Dimir spies everywhere in Guilds of Ravnica.</v>
+
+00:05:45.190 --> 00:05:48.880
+<v Andrew Brown>But Melissa, how does Surveil kind of synergize with other?</v>
+
+00:05:48.890 --> 00:06:04.440
+<v Melissa DeTora>Cards all right, so surveil is a card filtering mechanic, so it kind of like as a Damir player, it lets you feel kind of clever it's like all right, let me plan out my next few turns. Also, since the car is going into your graveyard instead of on the bottom of your library, it enables some graveyard synergies that you might see.</v>
+
+00:06:04.970 --> 00:06:14.910
+<v Blake Rasmussen>Now, Andrew, before the show we were talking a little bit about this mechanic similarity to Scry. Can you talk a little bit about why you do these mechanics and return</v>
+
+00:06:15.070 --> 00:06:18.830
+<v Blake Rasmussen>annex like invoke in a set like this that keeps the complexity low?</v>
+
+00:06:18.880 --> 00:06:31.980
+<v Andrew Brown>Right. So in Guilds of Ravnica and most Ravnica sets, we split up the guilds per set. So in Guilds of Ravnica there are five different guilds, and given that there's five guilds, there has to be 5 mechanics. So generally we want to</v>
+
+00:06:32.830 --> 00:06:50.900
+<v Andrew Brown>pare down the complexity of a mechanic so that more players can understand the entirety of the set as a whole. Because there's is it, there's Golgari, there's Damir, there's Boros, there's Selena, you have to remember all these mechanics. So the easier the mechanics are to understand, the more the less complexity there is as a whole.</v>
+
+00:06:50.950 --> 00:06:51.360
+<v Blake Rasmussen>OK.</v>
+
+00:06:53.490 --> 00:06:58.520
+<v Blake Rasmussen>So Surveil works pretty well with the next two mechanics that we're going to talk.</v>
+
+00:06:58.530 --> 00:06:59.220
+<v Andrew Brown>About they might.</v>
+
+00:06:59.230 --> 00:07:04.900
+<v Blake Rasmussen>They might the is it mechanic. This one's my favorite because of course it is.</v>
+
+00:07:04.910 --> 00:07:05.520
+<v Melissa DeTora>Because this is.</v>
+
+00:07:05.530 --> 00:07:06.860
+<v Blake Rasmussen>It because it is.</v>
+
+00:07:06.870 --> 00:07:08.120
+<v Melissa DeTora>Who doesn't love? Is it everyone?</v>
+
+00:07:08.130 --> 00:07:10.580
+<v Andrew Brown>Loves is it? I'll let you do the is it Puns? It's fine.</v>
+
+00:07:10.670 --> 00:07:11.180
+<v Blake Rasmussen>OK,</v>
+
+00:07:12.550 --> 00:07:15.110
+<v Blake Rasmussen>How do we start with Melissa? What do we have for him is.</v>
+
+00:07:15.120 --> 00:07:39.850
+<v Melissa DeTora>It alright, so for is it we have Jumpstart. So this is a mechanic that allows you to play instance and sorceries with Jumpstart from your graveyard by discarding a card. So it's kind of like flashbacks. You may play this card from your graveyard if you discard a card as additional costs and the jumpstart card gets removed. So it's like a way to cast a lot of a flurry of spells and like have some really cool synergies, but playing a lot of spells in one turn and stuff like that.</v>
+
+00:07:39.900 --> 00:07:42.640
+<v Blake Rasmussen>OK and why this mechanic?</v>
+
+00:07:42.710 --> 00:07:51.970
+<v Andrew Brown>Andrew Well, as I said, Ramnik has kind of in turmoil right now and I don't know, is it or just always experimenting? Yeah, that's just what they do, right?</v>
+
+00:07:52.010 --> 00:07:52.850
+<v Blake Rasmussen>It's just all the time.</v>
+
+00:07:52.860 --> 00:07:53.710
+<v Melissa DeTora>That's all they do.</v>
+
+00:07:53.750 --> 00:07:56.580
+<v Blake Rasmussen>OK, And so how does this one play well with Surveil?</v>
+
+00:07:56.860 --> 00:08:08.410
+<v Andrew Brown>So you can definitely cast jumpstart cards out of your graveyard. So when you are surveilling and looking at these cards on the top of your library, you can just put them into your graveyard as extra fuel and gas for.</v>
+
+00:08:08.420 --> 00:08:12.810
+<v Blake Rasmussen>You OK? So are these mostly on spells?</v>
+
+00:08:12.890 --> 00:08:14.150
+<v Blake Rasmussen>They aren't creatures or anything.</v>
+
+00:08:14.160 --> 00:08:14.890
+<v Andrew Brown>Like that only on.</v>
+
+00:08:14.900 --> 00:08:17.910
+<v Blake Rasmussen>Spells only on spells. OK, so they have a very spell focused.</v>
+
+00:08:17.920 --> 00:08:19.670
+<v Andrew Brown>Mechanic and they can be on instance and.</v>
+
+00:08:19.680 --> 00:08:25.300
+<v Blake Rasmussen>Sorceries too. OK, great. And then let's look at our fifth mechanic.</v>
+
+00:08:26.030 --> 00:08:34.530
+<v Blake Rasmussen>This is for the Golgari. Golgari fans out there, get ready, Undergrowth. Undergrowth is the Golgari. It's not really a mechanic. It's more of a keyword, right? Yeah.</v>
+
+00:08:34.840 --> 00:08:56.160
+<v Melissa DeTora>Right. Yeah, so Undergrowth, it gives you a bonus for the number of creatures you have in your graveyard. So it's like a scaling reward. The more creatures you have in your graveyard, the stronger your Undergrowth card is. And one of the coolest things about is how well it works with other mechanics in the set. So when you surveil, you can just dump creatures into your graveyard to fuel your Undergrowth and even jumpstart. You casts</v>
+
+00:08:56.240 --> 00:09:01.400
+<v Melissa DeTora>jumpstart card, discard your creature, and then now you're under Growth gets better.</v>
+
+00:09:01.630 --> 00:09:01.960
+<v Blake Rasmussen>OK.</v>
+
+00:09:02.760 --> 00:09:18.670
+<v Andrew Brown>Yeah, and since the Golgari are always, they're just counting the dead, but especially right now in a turmoil heavy Ravnica, the Golgari are, they're counting them up. They're making sure they have enough resources for the impending conflict.</v>
+
+00:09:18.820 --> 00:09:32.470
+<v Blake Rasmussen>And this mechanics a little bit different than the others and there's not actual rules behind Undergrowth. Undergrowth is just kind of a signifier that says count the number of creatures in your graveyard and then you'll do something, something something is different depending on.</v>
+
+00:09:32.680 --> 00:09:36.640
+<v Blake Rasmussen>And that makes sense. Exactly. OK, which of these mechanics is your favorite?</v>
+
+00:09:39.450 --> 00:09:40.170
+<v Melissa DeTora>Should I go first?</v>
+
+00:09:40.180 --> 00:09:40.910
+<v Andrew Brown>Yeah, you go first.</v>
+
+00:09:41.770 --> 00:10:00.100
+<v Melissa DeTora>I like jumpstart. I really like the way is it plays. It just cares about casting spells like so there are cards that might say every time you cast a non creature spell do a thing so and like this just gives you 2 spells. Also it gives you something to do with your excess lands to like mitigate manifold and stuff. Just like</v>
+
+00:10:01.010 --> 00:10:06.320
+<v Melissa DeTora>I manifested. Ohh wait but I have all these sweet spells in my graveyard that I can just cast for value.</v>
+
+00:10:07.140 --> 00:10:07.630
+<v Blake Rasmussen>OK.</v>
+
+00:10:08.160 --> 00:10:19.730
+<v Andrew Brown>I think I got to say my favorite surveil just because there's no better feeling than getting a free card when you surveil and you put a jumpstart card in your award, you put a creature in your graveyard for Undergrowth. It's just.</v>
+
+00:10:20.360 --> 00:10:25.530
+<v Melissa DeTora>So much value. It feels really good. I like playing the. Is it in Dimir mechanics together? Yeah.</v>
+
+00:10:25.580 --> 00:10:32.650
+<v Andrew Brown>That's great. Another sweet thing is discarding a jump start spell to a jump start spell so you can jump start your jumpstart when you're jump starting.</v>
+
+00:10:32.700 --> 00:10:37.150
+<v Blake Rasmussen>OK. In case you like jump starting Exactly. Yeah. OK. So it sounds like</v>
+
+00:10:37.220 --> 00:10:44.740
+<v Blake Rasmussen>surveil is probably maybe the spike kiest of the mechanics. Is that accurate? OK, is there one that you had more fun playing?</v>
+
+00:10:44.750 --> 00:11:00.180
+<v Andrew Brown>With Oh, definitely. I really love playing the green white convoke deck in Limited the most because everybody's, they're being schema, they're jumpstarting, they're doing all these fancy things and I'm just like everything sideways. And here's my largest creature. Your turn.</v>
+
+00:11:02.260 --> 00:11:10.320
+<v Blake Rasmussen>So we have a question from chat from variant human. With these mechanics, would it be correct to call Guilds of Ravnica graveyard set?</v>
+
+00:11:11.770 --> 00:11:23.600
+<v Andrew Brown>Uh, no, I wouldn't say so. There's the Boro skill makes you want to have creatures in play, Convoke once you have creatures in play. So yeah, there's definitely a lot of angles going on there.</v>
+
+00:11:23.730 --> 00:11:34.700
+<v Blake Rasmussen>And it sounds like convoking Undergrowth just sort of both. Award you, reward you for having creatures. Exactly. Eventually they end up in your graveyard, but maybe, maybe not.</v>
+
+00:11:35.970 --> 00:11:40.500
+<v Blake Rasmussen>But yeah, there's a lot of it. Sounds like there are a lot of cool synergies between the different guilds.</v>
+
+00:11:40.670 --> 00:11:52.260
+<v Andrew Brown>Yeah, one of the biggest difficulties when designing like a Ravnica set with five different guilds is making sure that they all kind of play together, and that's what some of the girls around the mechanics do.</v>
+
+00:11:52.410 --> 00:12:05.040
+<v Blake Rasmussen>Now, when you were testing future Standard, were there any of these guilds or not these guilds, these mechanics that particularly popped for you, that you built decks around or that you paid close attention to?</v>
+
+00:12:05.110 --> 00:12:05.840
+<v Melissa DeTora>Yeah, so</v>
+
+00:12:05.980 --> 00:12:19.270
+<v Melissa DeTora>as I already said is super fun. So definitely and I built a lot of convoked decks as well. Okay, Convoke is doing just has a little bit more depth than previous Convoke cards that have already been printed.</v>
+
+00:12:19.760 --> 00:12:22.170
+<v Blake Rasmussen>OK, yeah, because Convoke has not.</v>
+
+00:12:23.150 --> 00:12:27.320
+<v Blake Rasmussen>I I can count maybe on one hand how many can vote cards have been tournament</v>
+
+00:12:28.080 --> 00:12:30.900
+<v Blake Rasmussen>playable. We've got court of calling, of course.</v>
+
+00:12:30.910 --> 00:12:34.220
+<v Melissa DeTora>Calling was the one that jumped out to me, but I don't.</v>
+
+00:12:34.490 --> 00:12:35.640
+<v Andrew Brown>Stoke the Flames stoked the.</v>
+
+00:12:35.650 --> 00:12:37.680
+<v Melissa DeTora>Flames. Flames or red card?</v>
+
+00:12:37.690 --> 00:12:39.100
+<v Blake Rasmussen>Yeah, a red card, yeah.</v>
+
+00:12:39.930 --> 00:12:42.800
+<v Andrew Brown>And if you're feeling extra spicy, there's Chief engineer one of my.</v>
+
+00:12:42.810 --> 00:12:47.590
+<v Blake Rasmussen>Favorites. Some people did occasionally play that in tournament.</v>
+
+00:12:48.780 --> 00:12:55.550
+<v Blake Rasmussen>OK, I got another question from chat. It's surveil always going to be 1 card? Or will there be cards with surveil two or three?</v>
+
+00:12:55.560 --> 00:13:04.430
+<v Andrew Brown>For example, yes there will be surveilled. It can go up to any number you want. But yeah we have tons of cards in the set with surveillance. Fail 2. Surveil 3.</v>
+
+00:13:04.560 --> 00:13:05.890
+<v Blake Rasmussen>What's the highest it goes in the set?</v>
+
+00:13:05.940 --> 00:13:08.200
+<v Andrew Brown>I'm not going to reveal that number, OK?</v>
+
+00:13:08.970 --> 00:13:09.910
+<v Blake Rasmussen>That is a higher than three.</v>
+
+00:13:10.840 --> 00:13:12.720
+<v Melissa DeTora>Wait, we can't reveal the?</v>
+
+00:13:12.730 --> 00:13:13.930
+<v Blake Rasmussen>Number. OK, fair enough.</v>
+
+00:13:14.360 --> 00:13:15.070
+<v Andrew Brown>Nice try, Blake.</v>
+
+00:13:15.080 --> 00:13:16.150
+<v Melissa DeTora>They're going to have to wait.</v>
+
+00:13:16.160 --> 00:13:17.570
+<v Andrew Brown>Thanks the all self sabotage.</v>
+
+00:13:17.580 --> 00:13:19.050
+<v Blake Rasmussen>Good move. Yeah,</v>
+
+00:13:20.570 --> 00:13:38.570
+<v Blake Rasmussen>I'm testing you guys. I'm seeing if they've been paying attention. You passed. Good job. Thank you. All right, so we will come back. If you have more questions about the mechanics, we'll come back to those questions at the end, so feel free to keep dropping them in chat. For now, we're going to move on to a little bit of a preview of the Guild kits. So</v>
+
+00:13:39.260 --> 00:13:46.540
+<v Blake Rasmussen>well, the card we're going to show you, I want to be very clear, very clear, very clear. The cards we're about to show you are not going to be standard legal.</v>
+
+00:13:47.150 --> 00:14:11.700
+<v Blake Rasmussen>So the reason for doing this is so that the Guild cuts contain all kinds of sweet cards exactly. Cards from past Ramas that maybe are too powerful for some formats that are even more powerful than standard. Who knows? We'll get to that in a second. But the way we thought it'd be a fun way to show you these by doing a live M files. Melissa, what's you've done some of these M files things. What does M files?</v>
+
+00:14:11.710 --> 00:14:17.480
+<v Melissa DeTora>For those OK, so M files. First of all, M stands for Multiverse, which is our old card database.</v>
+
+00:14:17.580 --> 00:14:46.190
+<v Melissa DeTora>We don't have Multiverse anymore. Now our card database is called Drake. But M files was cool enough name so the name kind of stuck. But anyway, this is like our every magic card in existence is in this database and the cards that are currently in design. We go and read the cards, make comments on them and stuff. And it's a way to communicate with set leads and people on the team of like our thoughts about the cards. This, of course, is not the only way we communicate with thoughts about our thoughts on the cards, but just one of the many.</v>
+
+00:14:46.320 --> 00:14:48.090
+<v Blake Rasmussen>OK, so we're going to do a little</v>
+
+00:14:48.160 --> 00:15:03.340
+<v Blake Rasmussen>them files and as part of it, every one of the cards that we're going to be commenting on and looking up the comments for is going to be in one of these Guild kits. So let's start with maybe the most powerful card in all of the Guild kits. We've certainly banded in enough formats.</v>
+
+00:15:03.410 --> 00:15:03.700
+<v Andrew Brown>Enough.</v>
+
+00:15:03.710 --> 00:15:10.800
+<v Blake Rasmussen>Formats. Enough formats. Let's take a look at our first preview card from the Golgari Guild Kit.</v>
+
+00:15:11.840 --> 00:15:13.090
+<v Blake Rasmussen>Death Right Shaman.</v>
+
+00:15:13.940 --> 00:15:24.910
+<v Blake Rasmussen>So these were the comments. I left the names off of these to protect the guilty or innocent. So death rate was for a time of 11 and became a 12.</v>
+
+00:15:26.370 --> 00:15:33.290
+<v Blake Rasmussen>Ability changes from Eric now deals in life loss or gain. I guess it was maybe damaged beforehand. None of us were here.</v>
+
+00:15:33.300 --> 00:15:35.440
+<v Melissa DeTora>At that, yeah, we have no idea what it used to do.</v>
+
+00:15:35.610 --> 00:15:56.980
+<v Blake Rasmussen>And then an activated ability with two different targets is a little awkward. This is referring to exiling target thing in a graveyard or exiling target spell in a graveyard and then apparently dealing 2 damage or target player loses to life. Yeah, and so that's why it went to each opponent. None of the comments were about this</v>
+
+00:15:57.050 --> 00:15:59.650
+<v Blake Rasmussen>being terribly busted. So many.</v>
+
+00:15:59.660 --> 00:16:01.890
+<v Melissa DeTora>People, it wasn't terribly busted in Standard.</v>
+
+00:16:01.940 --> 00:16:04.820
+<v Blake Rasmussen>It was not terribly busted in standard. Where</v>
+
+00:16:05.760 --> 00:16:08.140
+<v Blake Rasmussen>talk a little bit about where this card has seen play.</v>
+
+00:16:08.790 --> 00:16:14.100
+<v Melissa DeTora>I played it a lot in modern in modern Jund because it has a really</v>
+
+00:16:15.420 --> 00:16:18.470
+<v Melissa DeTora>good synergy with fetchlands, so.</v>
+
+00:16:18.720 --> 00:16:19.610
+<v Blake Rasmussen>You don't say.</v>
+
+00:16:19.620 --> 00:16:29.200
+<v Melissa DeTora>So instead of playing a Birds of Paradise, instead you can play a 12 creature that can add mana early in the game and then late the game it can win.</v>
+
+00:16:29.910 --> 00:16:31.540
+<v Melissa DeTora>You don't even need to attack.</v>
+
+00:16:31.770 --> 00:16:49.420
+<v Andrew Brown>So one of my favorite memories with Deathrite Shaman is when I tried playing legacy for the first time and I got into a death right shaman fight where it really depends on who uses their death right trauma in first and I felt very unequipped for after my opponent used.</v>
+
+00:16:49.430 --> 00:16:54.360
+<v Melissa DeTora>His death right Shaman. That was a flaw card for sure. The mirrors were just not fun.</v>
+
+00:16:54.440 --> 00:17:00.510
+<v Andrew Brown>Yeah. And after that I tried to cast Brainstorm and also failed at that. So that was my foray into legacy. Didn't really go very good.</v>
+
+00:17:00.600 --> 00:17:11.680
+<v Blake Rasmussen>OK, well what? We banned Deathrite Shaman from Legacy, so you don't have to worry about that anymore. You can still play it in Vintage. You can still play it in Commander Canadian Highlander if you party that way.</v>
+
+00:17:12.130 --> 00:17:14.180
+<v Andrew Brown>Do you party that way? I do party that way, OK.</v>
+
+00:17:14.190 --> 00:17:15.680
+<v Blake Rasmussen>Have 3 Canadian Highlander decks.</v>
+
+00:17:17.270 --> 00:17:36.210
+<v Blake Rasmussen>Yeah no, I enjoy that right yeah and of course you can play in the Guild kits. They're all kind of built to play against each other, so this card will definitely play pretty well in that one. But let's look at the next card from the Golgari deck. This one has not been banned in any formats, but it was pretty powerful in its day and standard</v>
+
+00:17:36.970 --> 00:17:50.640
+<v Blake Rasmussen>lot with troll. Removed life link, put back on trample, regenerate to be added discard outlet. That's they clearly did a lot with this card. This card has a ton of abilities for two mana. How good was this back in the day in standard?</v>
+
+00:17:50.690 --> 00:17:56.280
+<v Melissa DeTora>All right, so I played a lot of this. Actually. One of my favorite decks in this standard was the Mulch reanimator deck.</v>
+
+00:17:56.530 --> 00:17:57.680
+<v Andrew Brown>Yeah, that was so much fun.</v>
+
+00:17:57.730 --> 00:18:08.280
+<v Melissa DeTora>Yeah, yeah. So you just get a lot of stuff in your graveyard with Mulch and like this card is a good discard outlet too. And then you play Unburial Rites and randomly like your Craterhoof Behemoth and just</v>
+
+00:18:08.570 --> 00:18:08.960
+<v Melissa DeTora>when that.</v>
+
+00:18:08.970 --> 00:18:10.580
+<v Andrew Brown>Turn or you're thragtusk.</v>
+
+00:18:10.710 --> 00:18:21.250
+<v Melissa DeTora>Yeah, I didn't animate that sometimes. It was mostly Angel of Serenity is what I really needed a lot. It's just pretty good one. It's like, oh, you have creatures. All right, well, here's this Angel. Now you have no more creatures.</v>
+
+00:18:22.110 --> 00:18:25.240
+<v Andrew Brown>My favorite thing with this card was</v>
+
+00:18:26.470 --> 00:18:32.370
+<v Andrew Brown>I would always ask my opponent, so how many creatures do you have in your hand? And then I'd respond for them, Oh, they probably have a lot left.</v>
+
+00:18:33.600 --> 00:18:35.130
+<v Melissa DeTora>Ohh nice.</v>
+
+00:18:35.640 --> 00:18:41.310
+<v Blake Rasmussen>He didn't run that joke by me before the stream. I might have nixed it, but that's OK. He's still staring at the camera</v>
+
+00:18:43.090 --> 00:19:12.810
+<v Blake Rasmussen>let's move on to our next our next card from the Golgari deck so we're showing off roughly 3 cards from every deck. So this is the third one that we're showing off from the Golgari deck. This one's more of a commander card. Savra queen of the Golgari. Then the comments here. Dev changes affect of second ability was each other player sacrifices a creature first ability made optional and then the mana cost and the power and toughness were tinkered with a bunch. Now how much when you</v>
+
+00:19:13.000 --> 00:19:21.600
+<v Blake Rasmussen>is there crafting cards that you want people to play with that are cool? How often do you guys tinker? Just one mana here, one power toughness here.</v>
+
+00:19:21.830 --> 00:19:38.840
+<v Andrew Brown>Oh, so much right now, yeah. Yeah. With the inception of the play design team, we really have a lot more play testing resources. So we're definitely changing cards by 1, taking off a toughness, adding a power. There's so many tiny knobs on cards that we really like to turn them a lot, given that we have so many resources.</v>
+
+00:19:39.250 --> 00:19:43.710
+<v Blake Rasmussen>So when someone's doing this, because this is just the same person commenting over and over again,</v>
+
+00:19:43.840 --> 00:19:53.590
+<v Blake Rasmussen>dev changes menopause from one BG, Dev changes mana cost from 2 BG. Is that just tinkering around and seeing what works? Is there something intentional behind it? What's the story there?</v>
+
+00:19:53.700 --> 00:20:05.290
+<v Andrew Brown>Normally we do kind of by committee. So we'll talk with Melissa, we'll come up with solution, we'll pitch it to whoever is leading the set, and then we'll make the change and then playtest more with it and report back.</v>
+
+00:20:06.050 --> 00:20:24.760
+<v Melissa DeTora>I imagine that this set of changes on this card happened over a longer period of time, like maybe it changed from one BG and then a few days later it changed to something else and they test more like, oh, this is a little too weak, let's change it. Let's give it a toughness play more now this is</v>
+
+00:20:25.450 --> 00:20:30.210
+<v Melissa DeTora>it's a little too strong, Adamana. That's what it looks like happened here. Yep.</v>
+
+00:20:31.060 --> 00:20:36.170
+<v Blake Rasmussen>OK, so let's move on to at least some of our favorites.</v>
+
+00:20:36.180 --> 00:20:37.390
+<v Andrew Brown>Wait, but another thing I want to.</v>
+
+00:20:37.400 --> 00:20:38.370
+<v Blake Rasmussen>Mention. Oh, there's more.</v>
+
+00:20:38.420 --> 00:20:43.090
+<v Andrew Brown>OK, yeah, we got that awesome new frame on it that it didn't have.</v>
+
+00:20:43.140 --> 00:20:50.040
+<v Blake Rasmussen>That's true. That is the first time with the legendary frame and we've got that is not the last one of those we're going to show off, not the last is.</v>
+
+00:20:50.050 --> 00:20:51.460
+<v Melissa DeTora>Not the spoilers.</v>
+
+00:20:52.520 --> 00:20:55.230
+<v Blake Rasmussen>Spoilers for about 2 1/2 three minutes.</v>
+
+00:20:56.720 --> 00:21:00.730
+<v Blake Rasmussen>Let's look at the next card which is is it deck?</v>
+
+00:21:01.750 --> 00:21:13.340
+<v Blake Rasmussen>I love this comment. Are we still OK with this? It rare? I don't mind. So Char Char came from somewhere. This was not the first card that looked like this. There was this.</v>
+
+00:21:13.350 --> 00:21:31.840
+<v Melissa DeTora>Coming yes, so this is a color shifted Zionic blast and I remember being younger and seeing Cynic blast for the first time. My mind was blown and also you could only see this actually, that's a really good point. Like that person mine was definitely blown but also this card</v>
+
+00:21:31.910 --> 00:21:48.630
+<v Melissa DeTora>I only saw versions in like alpha beta are unlimited and I was not playing magic back then so the only time I ever saw this deal 4 damage spell was on an older card so I didn't think a card like it could ever exist again. And then I saw Char and I was like, it's Zionic Blast and I was so amazed.</v>
+
+00:21:49.680 --> 00:22:05.790
+<v Andrew Brown>My favorite thing about Char is it created that awesome moment where Randy Buehler was calling the semifinals of the Pro Tour and him and Mike Flores were talking about where to point the char, what to do it at, and then you just got to char the face sometimes.</v>
+
+00:22:05.800 --> 00:22:14.200
+<v Blake Rasmussen>You just got to chair the face. That's the, if you want to look it up on YouTube, that's the Lightning Helix moment. Char is the less famous portion of that, but actually that was the decision.</v>
+
+00:22:14.210 --> 00:22:18.650
+<v Andrew Brown>That was the huge decision there, yeah. So sometimes you just got to.</v>
+
+00:22:18.860 --> 00:22:19.460
+<v Blake Rasmussen>Play in red</v>
+
+00:22:19.600 --> 00:22:20.480
+<v Blake Rasmussen>tells you. Just go for the.</v>
+
+00:22:20.490 --> 00:22:23.380
+<v Andrew Brown>Face. Yeah, you just got to kill creatures. You got to trust your deck.</v>
+
+00:22:23.440 --> 00:22:28.580
+<v Blake Rasmussen>Yeah, this is not a removal spell everyone. This is 1/5 of your opponents life total and 110th of yours</v>
+
+00:22:30.010 --> 00:22:30.740
+<v Blake Rasmussen>so.</v>
+
+00:22:30.810 --> 00:22:32.160
+<v Andrew Brown>Did you did you do the math there?</v>
+
+00:22:32.210 --> 00:22:34.050
+<v Blake Rasmussen>I did. I maybe</v>
+
+00:22:35.220 --> 00:22:36.460
+<v Blake Rasmussen>yeah, checks out. OK. Thank you.</v>
+
+00:22:37.430 --> 00:22:49.620
+<v Blake Rasmussen>I don't know what I'm saying on the air half the time. Next up, the next one is a removal spell. Sometimes it's a burn spell, but I'm counting this as a removal spell. This is one of my favorite cards. This is</v>
+
+00:22:51.040 --> 00:23:10.130
+<v Blake Rasmussen>electrolytes. I've played this card so many times, but electrolytes, Yeah. So the one comment is changed from shock to fire. So this describes the ability changing from deal 2 damage to a target to deal one damage and one damage. This card is seeing a ton of play, and not just in standard.</v>
+
+00:23:11.170 --> 00:23:21.200
+<v Melissa DeTora>Yeah, this is one of my favorite cards in all these Guild kits. Like it's super sweet. I've been playing it since the beginning. Played in block constructed first picked it in limited all the time.</v>
+
+00:23:22.430 --> 00:23:31.090
+<v Melissa DeTora>I love that it deals one in one damage because it's very unlikely that you're going to miss drawing a card with it. It's like, are they gonna remove their target? I'll just target them.</v>
+
+00:23:32.110 --> 00:23:44.700
+<v Andrew Brown>Yeah, one of my favorite decks in Modern is the Jeskai control deck, and that deck plays some amount of Electrolyze. Fluctuated from 2:00 to 3:00. On a Sunday it will be two. On Monday it will be 4.</v>
+
+00:23:44.750 --> 00:23:48.040
+<v Blake Rasmussen>It's rarely for these days, but 2/3 is pretty.</v>
+
+00:23:48.050 --> 00:23:53.320
+<v Andrew Brown>Common, but there's no better feeling than getting a birds, getting a Noble Hierarch, and drawing a card.</v>
+
+00:23:54.770 --> 00:23:56.260
+<v Melissa DeTora>How do you lose at that point?</v>
+
+00:23:56.310 --> 00:23:57.350
+<v Andrew Brown>I don't know, it's impossible.</v>
+
+00:23:57.390 --> 00:24:02.660
+<v Blake Rasmussen>I mean, this is so going back to my Canadian Highlander promo spot that I apparently am doing.</v>
+
+00:24:04.220 --> 00:24:26.430
+<v Blake Rasmussen>It's a really high-powered format. I have a great control deck. I play Library of Alexandria in that deck and Demonic Tutor and all these busted cards. I also play electrolytes. It's just that good. So you can pick it up now, not now later in your Guild kits. Let's look at the next card from the is a deck. This guy is going to look familiar.</v>
+
+00:24:26.500 --> 00:24:27.810
+<v Andrew Brown>Well, he's pretty.</v>
+
+00:24:27.820 --> 00:24:34.150
+<v Blake Rasmussen>Popular. This is that legendary frame that we were talking about. I love this commentary.</v>
+
+00:24:34.320 --> 00:24:42.760
+<v Blake Rasmussen>I hope this is placeholder flavor text. Unfortunately, no. This is what the creative team thinks math looks like.</v>
+
+00:24:43.760 --> 00:24:50.800
+<v Blake Rasmussen>I love this flavor text so much and so does the community. This is some of the most famous flavor texts we've ever printed.</v>
+
+00:24:51.250 --> 00:24:59.260
+<v Melissa DeTora>Yeah, this card's super popular. Most is it decks have in commander have this as the commander because there are just so many infinite combos with this card.</v>
+
+00:24:59.710 --> 00:25:03.480
+<v Blake Rasmussen>It's a little broken with curiosity. Yeah, little bit, a little bit.</v>
+
+00:25:03.490 --> 00:25:12.100
+<v Melissa DeTora>Yeah, that's the thing. I remember when I first saw this card, I was just like, Oh my God, it's curiosity, just like when an extended. But it turns out it was not that good an extended.</v>
+
+00:25:12.290 --> 00:25:14.420
+<v Andrew Brown>Yeah, there's that whole part where you have to</v>
+
+00:25:14.490 --> 00:25:15.320
+<v Andrew Brown>resolve your 6.</v>
+
+00:25:15.330 --> 00:25:17.070
+<v Blake Rasmussen>Or 6 minutes before.</v>
+
+00:25:17.080 --> 00:25:22.750
+<v Melissa DeTora>Yeah, and then untap with it and then you have to resolve a spell. Hope they don't have removal.</v>
+
+00:25:22.760 --> 00:25:25.340
+<v Andrew Brown>It sure looks nice on paper though.</v>
+
+00:25:25.660 --> 00:25:34.480
+<v Blake Rasmussen>I mean, it looks really nice on paper here, nice on cardboard. It does look nice on cardboard, Very nice because it's got the new legendary frame, which is the first time we've done it that.</v>
+
+00:25:34.490 --> 00:25:36.390
+<v Andrew Brown>Way and that awesome. Is it watermark?</v>
+
+00:25:36.400 --> 00:25:42.670
+<v Blake Rasmussen>Yep, and you will see watermarks are going to be a feature of not only the Guild kits but also of guilds of Ravnica.</v>
+
+00:25:42.720 --> 00:25:44.010
+<v Andrew Brown>Exactly. Spoiler alert.</v>
+
+00:25:44.550 --> 00:25:45.320
+<v Blake Rasmussen>Not really.</v>
+
+00:25:46.570 --> 00:25:49.130
+<v Blake Rasmussen>Let's go on to,</v>
+
+00:25:49.850 --> 00:26:10.770
+<v Blake Rasmussen>OK, apparently we're getting a lot of this is Tolsimir Wolfblood. We're getting a lot of questions in chat about are these cards standard legal? Let me reemphasize, none of the cards we are showing you today are standard legal. None of them. None of them, Not any of them. They're in a reprint, cool play against your friends kind of Guild kit thing. They are not, however, standard legal.</v>
+
+00:26:11.430 --> 00:26:21.350
+<v Melissa DeTora>Think of it like a dual deck. You just buy a preconstructed deck that has all these sweet powerful cards. Then you can play against your friends who bought a different deck. Yeah, exactly.</v>
+
+00:26:21.360 --> 00:26:35.090
+<v Blake Rasmussen>You'll battle the Golgari deck against the Izzet deck against the Dimir deck, and you'll have a blast doing so. Let's talk about Tolsimir Wolfblood, though. So Tolmer is in the Selesnya deck and apparently Kickstand's butt. Who's?</v>
+
+00:26:35.100 --> 00:26:41.400
+<v Melissa DeTora>Staying. Staying, you know. Yeah, I know him. He's like a really expensive red green creature.</v>
+
+00:26:41.760 --> 00:26:53.500
+<v Melissa DeTora>I think he's maybe a five man at 3-4 or something. Yeah. When he enters the battlefield, you create a token copy that is of him, and then if either one of them ever leaves the battlefield, the other one just dies.</v>
+
+00:26:53.510 --> 00:26:59.210
+<v Blake Rasmussen>Yep, yeah, and this one tool meanwhile, makes a friend, and then if the friend dies.</v>
+
+00:26:59.220 --> 00:27:00.910
+<v Melissa DeTora>He makes another friend.</v>
+
+00:27:01.280 --> 00:27:03.670
+<v Andrew Brown>Infinite Friends, What is it like? Tulsa, Amir.</v>
+
+00:27:05.000 --> 00:27:12.510
+<v Blake Rasmussen>This still happens. He's also. I've seen some people use this as a commander because it buffs your entire team on both the green side and the white side.</v>
+
+00:27:13.290 --> 00:27:16.550
+<v Blake Rasmussen>Of course, it's got the cool new legendary frame as well. Yeah, I love it. Love it.</v>
+
+00:27:17.690 --> 00:27:23.420
+<v Blake Rasmussen>Now the next Celestia card is a card with quite the pedigree. Glare of Subdual</v>
+
+00:27:24.430 --> 00:27:42.960
+<v Blake Rasmussen>this was apparently 2 WG? I don't know if that's we should change it or I guess based on the next comment. Dev changes mana cost from one GW to two GWU. Thank goodness, because playing against this card in a format with Birds of Paradise, which is when it existed.</v>
+
+00:27:43.090 --> 00:27:43.850
+<v Andrew Brown>Yikes.</v>
+
+00:27:43.930 --> 00:27:49.720
+<v Blake Rasmussen>Would have been trouble. So what? This card was a terror in Standard. What was this card then?</v>
+
+00:27:50.090 --> 00:27:55.020
+<v Melissa DeTora>Yes, it was very strong and standard. You had to just play maindeck enchantment removal to beat it</v>
+
+00:27:55.090 --> 00:28:02.720
+<v Melissa DeTora>really. Or just play not a creature strategy. But it was not the most fun card to play against. But at least it was not opposition.</v>
+
+00:28:02.730 --> 00:28:07.840
+<v Blake Rasmussen>Though I remember people main decking seed spark at the time, especially for the mirror. Yeah,</v>
+
+00:28:08.690 --> 00:28:21.700
+<v Blake Rasmussen>Seed Spark, for those who don't know, was a white spell that could destroy an artifact or enchantment, and if you paid green mana as part of the four mana, you'd get 2 Saproling tokens, which just happened to go well with your own Glare of Subdual.</v>
+
+00:28:21.750 --> 00:28:25.980
+<v Andrew Brown>Ooh yeah, I would not really enjoy a glare of subdual mirror.</v>
+
+00:28:25.990 --> 00:28:31.690
+<v Blake Rasmussen>Match No, I believe that Deck one world's that year Ghazi Glare was what the heck was?</v>
+
+00:28:31.700 --> 00:28:31.950
+<v Melissa DeTora>Called.</v>
+
+00:28:31.960 --> 00:28:38.480
+<v Blake Rasmussen>Yeah, yeah. It used V2 gauze, which was a land that could make saplings. And then it would go all the way up to, you,</v>
+
+00:28:38.550 --> 00:28:58.480
+<v Blake Rasmussen>say, the morning star, actually, and sometimes sacrifice that to try to tap on your phone. And it was, yeah, it was not fun to play against. I bet it was a bit of thing. Let's move on to another legendary creature, this one of the Boros Guild. In fact, at one point, Aurelia was the leader of the Boro scale. I actually don't know</v>
+
+00:28:59.160 --> 00:29:10.890
+<v Blake Rasmussen>what point that is, but Aurelia has cool new art, cool new frame that looks sweet and according to the comments, cool new powers. This is back when. This is back when things were powers new.</v>
+
+00:29:10.900 --> 00:29:12.890
+<v Melissa DeTora>Powers. Abilities. It had powers.</v>
+
+00:29:13.000 --> 00:29:29.650
+<v Blake Rasmussen>Had powers, well it's original power was when card name enters the battlefield, you may return each creature card with converted mana cost 2 or lesser in graveyard to the battlefield. They get Hazel intern. That is very different than what it ended up being. The next comment is Godo texted</v>
+
+00:29:29.740 --> 00:29:50.160
+<v Blake Rasmussen>so that's go to text. Go to bandit word. Bandit warlord was the one that would attack and then untap. It would basically relentless assault so would give you a second attack step in that turn, which is now what a Relia does. Go to text you first time to eliminate infinite combos so that you can't get multiple tax steps into turn.</v>
+
+00:29:50.270 --> 00:29:50.680
+<v Andrew Brown>Pesky.</v>
+
+00:29:50.690 --> 00:29:59.540
+<v Blake Rasmussen>Infinite combos. And then there's this comment in here. Added vigilance, moved from 5/4 to 3/4 to make it white. What do you guys make of that comment?</v>
+
+00:29:59.750 --> 00:30:20.630
+<v Andrew Brown>So one of the things that we do when we're designing multi color cards is we have to make sure that each color is represented kind of in the card design itself. So I would imagine that they're thinking at the time was like, oh, this could just be a mono red card. There's nothing really white about it at this point. So the 5/4 to 3/4 is to make it a little more white. Gotcha.</v>
+
+00:30:21.000 --> 00:30:30.200
+<v Melissa DeTora>Adding the vigilance as well because on a mono red card flying is OK on like a dragon or phoenix or something. So they probably looked at, it was like, can we just print a dragon</v>
+
+00:30:30.270 --> 00:30:36.220
+<v Melissa DeTora>with this text? Right. So they probably just made a little smaller, added vigilance. Now it feels more like a white card. OK.</v>
+
+00:30:37.180 --> 00:30:40.610
+<v Blake Rasmussen>All right, let's move on to another</v>
+
+00:30:42.380 --> 00:30:48.350
+<v Blake Rasmussen>Boros card. And Melissa, I know you've had a lot of experience with this next borrows card.</v>
+
+00:30:48.400 --> 00:30:59.480
+<v Melissa DeTora>Oh yeah sure I've borrows record. I do have a lot of experience with Boros Reckoner. So the pro tour that I taught baited was Pro Tour Gatecrash and one of the most popular decks was Jess guy that played 4 copies of this</v>
+
+00:31:00.100 --> 00:31:25.810
+<v Melissa DeTora>and it was just like a value 2 for one deck just like kind of mid rangey. So I played against my fair share of Boros reckoners. I remember one time I think Jerry Thompson tried to kill me by playing this card called harvest pyre. So harvest pyre you can exile cards from your graveyard and for each card exiled you can deal X damage to a creature. So you just target this creature and try and deal a lot of damage to your opponent. But</v>
+
+00:31:26.490 --> 00:31:29.680
+<v Melissa DeTora>it did not work out very well because I was gaining a million life with Rattus.</v>
+
+00:31:31.160 --> 00:31:39.930
+<v Blake Rasmussen>And that's actually the comments on Boros Reckoner. Kind of important to that. Can't wait to blasphemous act with this guy. A lot of people did that.</v>
+
+00:31:39.940 --> 00:31:41.440
+<v Melissa DeTora>13 damage to the face.</v>
+
+00:31:41.450 --> 00:32:00.880
+<v Blake Rasmussen>Yeah, I also enjoyed this part of the comments. Why does a creature that wants to be dealt damage gained for a strike and the response was the threat, so your opponent has to block it with more stuff in order to kill it, in which case it's controller won't first strike. How often do you guys put that? I mean, that's several levels deep on how this game play is going to be. How often are you guys thinking</v>
+
+00:32:01.180 --> 00:32:02.310
+<v Blake Rasmussen>about that on cards like?</v>
+
+00:32:02.320 --> 00:32:15.790
+<v Andrew Brown>This Yeah. Normally we try to think about that with cards that we think we'll see play in Standard, because we definitely want to deliver to the player playing Standard who wants that high level of mastery in those deep, interesting games. Yeah, OK,</v>
+
+00:32:17.300 --> 00:32:35.430
+<v Andrew Brown>not another note. Ohh, more more notes. OK, so Boros Reckoner is a hybrid card. So one of our rules when designing hybrid cards is to make sure that it can either be a mono red card or a mono white card. So First Strike is one of those abilities that can port over to red and white.</v>
+
+00:32:35.480 --> 00:32:44.770
+<v Blake Rasmussen>OK, so is the obviously you guys weren't around when this card was designed, but how is the damage redirection white flavored?</v>
+
+00:32:45.820 --> 00:32:53.470
+<v Melissa DeTora>White does damage redirection, but it doesn't usually do it to the opponents face, so I'm not sure this follows the rule of hybrid cards.</v>
+
+00:32:53.880 --> 00:32:54.690
+<v Andrew Brown>Not to at.</v>
+
+00:32:55.970 --> 00:32:57.630
+<v Blake Rasmussen>But it's pretty cool, so.</v>
+
+00:32:58.630 --> 00:32:59.920
+<v Melissa DeTora>Things are way different back then.</v>
+
+00:33:00.680 --> 00:33:07.210
+<v Blake Rasmussen>We did get the question if hybrid and or split cards are returning for GRN. That's a great question.</v>
+
+00:33:07.260 --> 00:33:08.850
+<v Andrew Brown>That is an excellent question that we're not.</v>
+
+00:33:08.860 --> 00:33:09.810
+<v Melissa DeTora>Going that's a great question.</v>
+
+00:33:09.820 --> 00:33:10.890
+<v Blake Rasmussen>Yeah.</v>
+
+00:33:11.000 --> 00:33:11.650
+<v Andrew Brown>It's great.</v>
+
+00:33:11.660 --> 00:33:12.320
+<v Blake Rasmussen>You'll find out.</v>
+
+00:33:12.990 --> 00:33:41.030
+<v Blake Rasmussen>OK, the next card that we're going to look at, again, I'd like to reemphasize these cards are not legal in standard. Legion Loyalist is the next borrows card. So this went through a lot of changes. Right now it's A11 with Battalion. It started off 4 mana to one, 1 + 2 to plus one and trample. This guy seems way over the curve most games he came out four to six power and the team tramples for one mana.</v>
+
+00:33:41.730 --> 00:33:50.290
+<v Blake Rasmussen>Cut haste added, can't be blocked by tokens. Gave him haste and then cut the plus 1 + 0 bonus. Probably needs templating help. Templated blah blah blah. So</v>
+
+00:33:51.430 --> 00:33:53.130
+<v Blake Rasmussen>four mana to one mana.</v>
+
+00:33:53.140 --> 00:34:11.430
+<v Andrew Brown>Yeah, definitely one of the bigger changes, sometimes you'll kind of see this when we're making in some of the M files comments where we're not really happy with the design and we just kind of put our foot on the gas and don't really stop, OK, Just to kind of see where it is at the moment.</v>
+
+00:34:11.440 --> 00:34:13.620
+<v Blake Rasmussen>Because how far you can push it exactly OK.</v>
+
+00:34:13.810 --> 00:34:21.380
+<v Melissa DeTora>So from reading these comments, I'm thinking that this card used to be a format, a haste card that gave itself plus one plus</v>
+
+00:34:21.620 --> 00:34:27.610
+<v Melissa DeTora>zero for each creature you controlled. Just by reading the comments and the changes, that's what it looks like it did to me.</v>
+
+00:34:27.920 --> 00:34:28.300
+<v Blake Rasmussen>OK.</v>
+
+00:34:28.970 --> 00:34:29.940
+<v Blake Rasmussen>So</v>
+
+00:34:31.300 --> 00:34:37.280
+<v Blake Rasmussen>when balancing occurred like this is, do you already have in mind we want this to be a turn because this is all tournament play</v>
+
+00:34:38.740 --> 00:34:57.240
+<v Blake Rasmussen>that didn't see electrolyzed level of turn and play, but it's all tournament play and still occasionally sees play in modern goblins. Do you already have a card like this pegged as we want this to be a tournament card and then you tweak the numbers that way? Or do you start playing with it and then decide you want chicken egg kind of question I guess.</v>
+
+00:34:57.630 --> 00:35:09.390
+<v Melissa DeTora>Well, I would say like years ago, yeah, that was the case. It was like here are these cards that we are targeting at standard. Like one example of when I was here was during Eldritch Moon Emrakul, Face of the Set, got to make</v>
+
+00:35:09.460 --> 00:35:32.520
+<v Melissa DeTora>sure it's standard to make sure it's awesome. But with the play design team, we kind of changed our philosophy about that. Like now we just play test decks, figure out what's fun, what looks fun, and then we just make the fun cards awesome. And if anything is not fun, like we'll make it a little not as awesome so it doesn't show up in high level tournament play.</v>
+
+00:35:32.970 --> 00:35:39.800
+<v Andrew Brown>OK. Yeah, it's definitely a philosophy shift. Generally when we're starting the FFL process or</v>
+
+00:35:39.910 --> 00:35:50.190
+<v Andrew Brown>testing new standard cards, we kind of put everything at the rate that we think would about show up. And then from there we either go up or down based on how fun the card is deploy.</v>
+
+00:35:50.240 --> 00:35:50.590
+<v Blake Rasmussen>OK,</v>
+
+00:35:51.890 --> 00:35:56.680
+<v Blake Rasmussen>next we're going to take a look at. We're only looking at one Dimir card today because.</v>
+
+00:35:56.750 --> 00:35:58.180
+<v Andrew Brown>They're secretive. They're secretive.</v>
+
+00:35:58.190 --> 00:36:04.070
+<v Blake Rasmussen>They're gonna comment they're actually were not common killed Damir. They're known. Everyone knows who they are.</v>
+
+00:36:04.820 --> 00:36:10.430
+<v Blake Rasmussen>We've done the joke, Andrew. Nightvale Spectre is our next card.</v>
+
+00:36:11.760 --> 00:36:22.420
+<v Blake Rasmussen>And it was actually kind of ironic that Demir was the Guild where the card most of the cards that are in the Guild get. They just didn't have comments on them. Apparently nobody wanted to exactly what they were. Yeah,</v>
+
+00:36:23.660 --> 00:36:32.480
+<v Blake Rasmussen>new card changed to hybrid, change to HHH. So that means hybrid, hybrid, hybrid mana cost. Apparently somebody thought it was awesome. Another person thought it was cool</v>
+
+00:36:34.890 --> 00:36:50.480
+<v Blake Rasmussen>and then now a 2 three so it can survive a lingering souls better. So I'm guessing this card was a 2/2 at first and then again at the bottom you see 2/3 to 3333 to 3232 to two three. Life is circular, yeah.</v>
+
+00:36:50.490 --> 00:37:02.080
+<v Andrew Brown>This looks a lot like the last comments part, looks a lot like how our current dev comments look. But yeah, it seems like they play tested this card a lot and those are the numbers that they kind of came to.</v>
+
+00:37:02.130 --> 00:37:04.440
+<v Blake Rasmussen>OK, Melissa, where did this card C play?</v>
+
+00:37:04.900 --> 00:37:12.880
+<v Melissa DeTora>In two different decks, actually. So it's a hybrid card. It can be in a mono blue deck or a mono black deck or a blue black deck, but it was mostly in mono blue and mono black.</v>
+
+00:37:13.120 --> 00:37:17.970
+<v Blake Rasmussen>And it really it was kind of under the radar when Return to Ravnica was out.</v>
+
+00:37:18.020 --> 00:37:32.130
+<v Melissa DeTora>Oh yeah, it did not see any play in that standard at all. But it wasn't until Devotion became a thing and Theros. So then it was like, well this has three pips for Devotion, so it just became a super strong three mana card for either of the Devotion decks.</v>
+
+00:37:32.640 --> 00:37:34.430
+<v Blake Rasmussen>Yeah. So it was a standard where you'd see</v>
+
+00:37:35.190 --> 00:37:43.720
+<v Blake Rasmussen>a blue deck that randomly has a swamp and a pack rat in play for some reason, or a black deck that had an island in a thassa because that's.</v>
+
+00:37:43.730 --> 00:37:48.600
+<v Andrew Brown>What they did Wow Thassa is a good make my desecration demon unblockable.</v>
+
+00:37:48.610 --> 00:38:01.860
+<v Blake Rasmussen>Yes, as if that card needed any help. We're going to look at two more cards that do not have any comments with them. They didn't have any comments, but they're cool, powerful cards and I wanted to show them to you.</v>
+
+00:38:03.370 --> 00:38:12.320
+<v Blake Rasmussen>Abrupt Decay and locks it on hiring. So these are obviously in the Golgari and the Celestine Index, and both have seen more than their fair share of play. Yeah, definitely.</v>
+
+00:38:12.330 --> 00:38:31.310
+<v Andrew Brown>A huge fan of Abrupt Decay. I really enjoyed the can't be Countered cycle in Return to Ravnica, and most of those cards saw lots of play in many different formats. So the Selesnya version was locked in on Snyder, the Reactos version was Slaughter Games. Abrupt Decay was the Golgari 1.</v>
+
+00:38:32.000 --> 00:38:36.270
+<v Andrew Brown>Azorius has Supreme Verdict and the.</v>
+
+00:38:36.310 --> 00:38:37.130
+<v Melissa DeTora>Counterspell.</v>
+
+00:38:37.240 --> 00:38:39.150
+<v Andrew Brown>Right. Is it 1 was counterflux?</v>
+
+00:38:39.160 --> 00:38:40.040
+<v Melissa DeTora>Yeah, yeah.</v>
+
+00:38:40.050 --> 00:38:50.830
+<v Blake Rasmussen>The overload counterspell, Yeah, just missed the cut in my Grixis Highlander. Just in case in case you were wondering, I know everyone out there was eagerly anticipating updates on that.</v>
+
+00:38:50.840 --> 00:38:52.990
+<v Andrew Brown>Deck Are you writing updates for your deck?</v>
+
+00:38:53.340 --> 00:38:54.450
+<v Blake Rasmussen>No,</v>
+
+00:38:55.830 --> 00:39:25.820
+<v Blake Rasmussen>we are later. So there was a conversation on Twitter about what decks Wizards of the Coast people play, and we had some great suggestions from some Twitter people to put together an article on basically Wizard the Code, favorite decks, and you guys both submitted decks. I got yours just before the show 20 minutes ago, 20 minutes ago. I put mine in there. We've got others from Aaron Forsythe and a couple other people. Will be a fun article. I have no idea when it's going up yet, but we're working on it. So those are all the previews</v>
+
+00:39:25.910 --> 00:39:32.780
+<v Blake Rasmussen>you have for the Guild kits. Let me reemphasize, none of those cards are standard legal. None of them None of them are standard legal.</v>
+
+00:39:34.890 --> 00:39:50.000
+<v Blake Rasmussen>Next up we have our pronunciation guide. This is fun. So guilds of Ravnica has a lot of words that are not necessarily they don't just roll off the tone they're not they don't it's not birds of paradise. It's</v>
+
+00:39:50.990 --> 00:39:57.540
+<v Blake Rasmussen>is it or is it? Is it, is it, is it is it? We had to get that one earlier least.</v>
+
+00:39:57.610 --> 00:39:58.900
+<v Melissa DeTora>But yeah, we're gonna.</v>
+
+00:39:58.910 --> 00:40:00.240
+<v Blake Rasmussen>Keep doing it. It just.</v>
+
+00:40:01.700 --> 00:40:09.920
+<v Blake Rasmussen>Anyway, so we're going to throw some words up on the screen from Guilds of Ravnica and old Ravnica sets.</v>
+
+00:40:10.550 --> 00:40:16.690
+<v Blake Rasmussen>Andrew and I are gonna try to pronounce them try. Melissa knows the actual answer. And yeah, we'll go from.</v>
+
+00:40:16.700 --> 00:40:21.970
+<v Melissa DeTora>There, thank you so much to Matt Tabak for telling me all the answers because I definitely wasn't sure on some of them.</v>
+
+00:40:22.080 --> 00:40:32.820
+<v Blake Rasmussen>Yep. And again, keep putting your questions in chat. We are going to answer them after this segment. First one, I got this one Boros. That's easy.</v>
+
+00:40:33.050 --> 00:40:35.210
+<v Andrew Brown>You nailed it, Thanks. Yep. How did we do?</v>
+
+00:40:35.260 --> 00:40:35.760
+<v Melissa DeTora>A plus.</v>
+
+00:40:35.820 --> 00:40:40.000
+<v Blake Rasmussen>All right, all right, next we're going to do the guilds first. What have we got next?</v>
+
+00:40:40.050 --> 00:40:40.820
+<v Andrew Brown>Golgari.</v>
+
+00:40:41.680 --> 00:40:44.270
+<v Melissa DeTora>Yeah, that sounds about right to me, Golgari.</v>
+
+00:40:44.310 --> 00:40:45.810
+<v Andrew Brown>Thanks, I should be the Alex Trebek.</v>
+
+00:40:45.820 --> 00:40:49.790
+<v Blake Rasmussen>Replacement. You should be. We'll write to somebody about that. Sounds good.</v>
+
+00:40:51.310 --> 00:40:53.390
+<v Blake Rasmussen>Is it pronounced? Is it?</v>
+
+00:40:54.860 --> 00:40:57.350
+<v Melissa DeTora>Is it good it is pronounced?</v>
+
+00:40:57.360 --> 00:40:59.230
+<v Blake Rasmussen>OK, great, wonderful. I.</v>
+
+00:40:59.240 --> 00:41:06.030
+<v Andrew Brown>Apologize. Normally when I like to say a pun, I just do it once and then I deadpan and then you still over the camera, then it's over, right?</v>
+
+00:41:06.080 --> 00:41:09.190
+<v Blake Rasmussen>No, Melissa and I are from the beta Dead Horse.</v>
+
+00:41:09.240 --> 00:41:09.730
+<v Andrew Brown>OK.</v>
+
+00:41:09.740 --> 00:41:18.310
+<v Melissa DeTora>School, of course. Is that even true? You're always going around saying which member, which figure, which spell. You know that happens all.</v>
+
+00:41:18.320 --> 00:41:20.650
+<v Andrew Brown>Dismember, dispel, and.</v>
+
+00:41:21.840 --> 00:41:22.580
+<v Blake Rasmussen>Disfigure.</v>
+
+00:41:22.590 --> 00:41:23.930
+<v Andrew Brown>Which gainful stroke?</v>
+
+00:41:24.000 --> 00:41:26.630
+<v Blake Rasmussen>Disdainful. Distinctly</v>
+
+00:41:28.250 --> 00:41:36.240
+<v Blake Rasmussen>welcome to the Weekly MTG Comedy Hour. What do we have next to pronounce another guilt? Andrew, you can take this one.</v>
+
+00:41:36.310 --> 00:41:37.120
+<v Andrew Brown>Selesnya.</v>
+
+00:41:37.630 --> 00:41:38.220
+<v Melissa DeTora>You did it.</v>
+
+00:41:38.270 --> 00:41:43.920
+<v Blake Rasmussen>Yeah. So this is like AZ sound on that second assa little bit of a soft selesnya.</v>
+
+00:41:45.390 --> 00:41:47.370
+<v Blake Rasmussen>Next up, I don't see.</v>
+
+00:41:47.380 --> 00:41:49.350
+<v Andrew Brown>Anything I don't What is that God?</v>
+
+00:41:49.360 --> 00:41:50.140
+<v Melissa DeTora>We're.</v>
+
+00:41:50.150 --> 00:41:51.490
+<v Blake Rasmussen>We're not funny people.</v>
+
+00:41:53.190 --> 00:41:54.660
+<v Blake Rasmussen>Demir. Demir.</v>
+
+00:41:54.670 --> 00:41:56.040
+<v Melissa DeTora>Demir Demir is correct.</v>
+
+00:41:56.050 --> 00:42:08.460
+<v Blake Rasmussen>OK, cool. All right, So those are the guilds that we're going to cover on this one. We're not going to cover the other five guilds. We'll get to that. We'll do another pronounce. Wait three months. Yeah. What do we have next here?</v>
+
+00:42:09.810 --> 00:42:11.120
+<v Andrew Brown>These ones you, this ones you.</v>
+
+00:42:11.190 --> 00:42:12.680
+<v Blake Rasmussen>Me. Yeah,</v>
+
+00:42:14.440 --> 00:42:15.140
+<v Blake Rasmussen>Amara.</v>
+
+00:42:15.990 --> 00:42:17.700
+<v Melissa DeTora>Amara, Amara, Amara.</v>
+
+00:42:17.750 --> 00:42:21.800
+<v Blake Rasmussen>Cool legendary character. She had a card.</v>
+
+00:42:21.850 --> 00:42:22.580
+<v Andrew Brown>Had a card.</v>
+
+00:42:22.630 --> 00:42:23.160
+<v Blake Rasmussen>Had a card?</v>
+
+00:42:24.310 --> 00:42:25.980
+<v Blake Rasmussen>Yep, Guild. I mean, still has a card.</v>
+
+00:42:25.990 --> 00:42:27.060
+<v Melissa DeTora>Person.</v>
+
+00:42:28.410 --> 00:42:32.170
+<v Blake Rasmussen>Most famous, famous, famous rap friend of Jason. Yeah, yeah. Good.</v>
+
+00:42:32.180 --> 00:42:34.910
+<v Andrew Brown>Friend's famous Ravens for 200 Blake.</v>
+
+00:42:35.020 --> 00:42:39.640
+<v Blake Rasmussen>Amara, right? Who do we have next? This is actually a character we've talked about already.</v>
+
+00:42:39.680 --> 00:42:41.850
+<v Andrew Brown>Aurelia Aurelia favorite.</v>
+
+00:42:41.860 --> 00:42:44.810
+<v Melissa DeTora>Angel. All relief, Boros Angel.</v>
+
+00:42:46.350 --> 00:42:47.770
+<v Blake Rasmussen>Next up is</v>
+
+00:42:48.670 --> 00:42:49.440
+<v Blake Rasmussen>Lazov.</v>
+
+00:42:50.320 --> 00:42:51.030
+<v Andrew Brown>Was off.</v>
+
+00:42:51.040 --> 00:42:52.170
+<v Melissa DeTora>Was Dave is correct?</v>
+
+00:42:52.180 --> 00:42:53.950
+<v Blake Rasmussen>OK, we're too good at this game. Yep,</v>
+
+00:42:56.370 --> 00:42:57.910
+<v Blake Rasmussen>this one. This one's tougher.</v>
+
+00:42:57.920 --> 00:42:59.140
+<v Andrew Brown>OK, this one is a doozy.</v>
+
+00:43:01.300 --> 00:43:03.030
+<v Andrew Brown>I like the quick way tactic.</v>
+
+00:43:04.570 --> 00:43:05.480
+<v Blake Rasmussen>Tragic, tragic.</v>
+
+00:43:05.560 --> 00:43:07.120
+<v Andrew Brown>Tragic. Cool. It's not Tajik.</v>
+
+00:43:07.370 --> 00:43:08.220
+<v Melissa DeTora>It's not Tajik.</v>
+
+00:43:08.430 --> 00:43:09.400
+<v Blake Rasmussen>Magic tactic.</v>
+
+00:43:09.450 --> 00:43:11.210
+<v Melissa DeTora>Just say it like how you read it.</v>
+
+00:43:11.710 --> 00:43:12.680
+<v Andrew Brown>Gotcha. OK.</v>
+
+00:43:14.140 --> 00:43:14.950
+<v Blake Rasmussen>Next up.</v>
+
+00:43:15.980 --> 00:43:16.630
+<v Andrew Brown>You said this one.</v>
+
+00:43:16.640 --> 00:43:17.500
+<v Melissa DeTora>Already we know him.</v>
+
+00:43:17.510 --> 00:43:18.130
+<v Blake Rasmussen>Didn't miss it.</v>
+
+00:43:18.140 --> 00:43:18.790
+<v Andrew Brown>Miss it, he's our.</v>
+
+00:43:18.800 --> 00:43:20.370
+<v Melissa DeTora>Favorite isn't combo dragon.</v>
+
+00:43:20.380 --> 00:43:23.010
+<v Blake Rasmussen>He is our favorite infinite combo dragon. Curious.</v>
+
+00:43:25.750 --> 00:43:28.600
+<v Blake Rasmussen>Next up? That's on you.</v>
+
+00:43:28.810 --> 00:43:29.550
+<v Andrew Brown>Esperia.</v>
+
+00:43:30.430 --> 00:43:30.800
+<v Melissa DeTora>Yep.</v>
+
+00:43:30.890 --> 00:43:32.160
+<v Blake Rasmussen>Is Spiria.</v>
+
+00:43:32.210 --> 00:43:32.920
+<v Melissa DeTora>Esperia.</v>
+
+00:43:32.970 --> 00:43:37.200
+<v Blake Rasmussen>Esperia. OK, short I Esperia.</v>
+
+00:43:37.610 --> 00:43:39.680
+<v Andrew Brown>Big Sphinx, head of the Azorius.</v>
+
+00:43:40.640 --> 00:43:42.010
+<v Blake Rasmussen>Like she was. Is he still?</v>
+
+00:43:42.220 --> 00:43:42.900
+<v Andrew Brown>Who knows? I don't.</v>
+
+00:43:42.910 --> 00:43:44.630
+<v Melissa DeTora>Know I don't know if it keeps changing.</v>
+
+00:43:44.640 --> 00:43:47.680
+<v Blake Rasmussen>It does. Next up we have</v>
+
+00:43:48.880 --> 00:43:50.570
+<v Blake Rasmussen>Mormaer Vig</v>
+
+00:43:51.380 --> 00:43:51.790
+<v Blake Rasmussen>more.</v>
+
+00:43:51.800 --> 00:43:52.950
+<v Andrew Brown>More No, no, no, no.</v>
+
+00:43:52.960 --> 00:43:53.830
+<v Melissa DeTora>No, Mervis.</v>
+
+00:43:53.840 --> 00:43:59.370
+<v Blake Rasmussen>Momir Vig So you know, you're getting, you know, do you not? Oh wait, is that just? Is it just misspelled?</v>
+
+00:43:59.790 --> 00:44:02.870
+<v Andrew Brown>Yeah, I think that was intentional. Blake, are you trying to sabotage me again?</v>
+
+00:44:02.880 --> 00:44:03.790
+<v Blake Rasmussen>I don't even know how to spell.</v>
+
+00:44:03.800 --> 00:44:04.270
+<v Andrew Brown>It self.</v>
+
+00:44:04.280 --> 00:44:09.950
+<v Blake Rasmussen>Sabotage on me. I wrote these. Yeah, screwing with you. Except I said it.</v>
+
+00:44:10.980 --> 00:44:12.170
+<v Andrew Brown>One of my favorite formats by.</v>
+
+00:44:12.180 --> 00:44:18.140
+<v Melissa DeTora>The way cares a lot about basic lands. I don't think. The actual card cares nothing about basically I think.</v>
+
+00:44:18.150 --> 00:44:19.370
+<v Blake Rasmussen>Don't care about creatures.</v>
+
+00:44:19.380 --> 00:44:21.230
+<v Melissa DeTora>Yeah, did it search for a land?</v>
+
+00:44:21.340 --> 00:44:27.060
+<v Melissa DeTora>I want to say a surge for creature. Creature search for creatures. OK, my favorite. He doesn't care about basic lands at all then.</v>
+
+00:44:27.070 --> 00:44:32.260
+<v Andrew Brown>No, in Momir is you play A1 drop and just yell birds of Paradise and then you don't get it and.</v>
+
+00:44:32.270 --> 00:44:33.200
+<v Blake Rasmussen>Then you never.</v>
+
+00:44:33.510 --> 00:44:34.000
+<v Andrew Brown>You never.</v>
+
+00:44:34.010 --> 00:44:35.720
+<v Melissa DeTora>Get. What do you get instead usually?</v>
+
+00:44:35.770 --> 00:44:40.540
+<v Andrew Brown>I've gotten Icatian Moneychanger. Yeah, yeah. That's not a good one, no.</v>
+
+00:44:41.810 --> 00:44:42.140
+<v Blake Rasmussen>Yeah.</v>
+
+00:44:42.430 --> 00:44:43.220
+<v Andrew Brown>A lot of the ones.</v>
+
+00:44:43.230 --> 00:44:46.280
+<v Blake Rasmussen>Ain't great. What's next? This next one? This next one always trips me up.</v>
+
+00:44:47.960 --> 00:44:48.800
+<v Andrew Brown>Domri raid.</v>
+
+00:44:49.430 --> 00:44:51.460
+<v Blake Rasmussen>Is it RAID and not Roddy?</v>
+
+00:44:51.510 --> 00:45:02.220
+<v Melissa DeTora>Yeah, it's Don Ray Raid. This is the one that I wasn't sure of because I've heard Domri, I've heard Domery, I've heard Rod Raid rode, but Nope, Domri raid. That's it. Domri Rade. Easy peasy.</v>
+
+00:45:02.270 --> 00:45:03.680
+<v Blake Rasmussen>OK. All right,</v>
+
+00:45:05.040 --> 00:45:06.580
+<v Blake Rasmussen>let's see what we got next</v>
+
+00:45:07.460 --> 00:45:10.110
+<v Blake Rasmussen>are elephant friends. Andrew, you got this.</v>
+
+00:45:10.410 --> 00:45:12.530
+<v Andrew Brown>Locks it on locks.</v>
+
+00:45:12.540 --> 00:45:13.020
+<v Melissa DeTora>It on.</v>
+
+00:45:13.030 --> 00:45:16.650
+<v Andrew Brown>Yeah, you can Packie, derm, a lot of stuff.</v>
+
+00:45:16.660 --> 00:45:18.550
+<v Blake Rasmussen>And wow, that was a stretch.</v>
+
+00:45:19.960 --> 00:45:20.820
+<v Andrew Brown>Yeah, not my finest.</v>
+
+00:45:20.830 --> 00:45:23.880
+<v Blake Rasmussen>Work. All right, this next one.</v>
+
+00:45:25.200 --> 00:45:28.910
+<v Blake Rasmussen>So these are the insect folks that are part of the Golgari, the</v>
+
+00:45:29.550 --> 00:45:35.810
+<v Blake Rasmussen>crawl, crawl, crawl. Like you're crawling on your hands and knees. OK, alright, alright.</v>
+
+00:45:35.860 --> 00:45:37.930
+<v Andrew Brown>I get it. It's kind of like crawling on your.</v>
+
+00:45:37.940 --> 00:45:39.300
+<v Melissa DeTora>Hands. Maybe that's why they named.</v>
+
+00:45:39.310 --> 00:45:40.730
+<v Blake Rasmussen>It Yeah, they do OK,</v>
+
+00:45:41.580 --> 00:45:44.990
+<v Blake Rasmussen>I buy it, I buy it. Next up we have</v>
+
+00:45:45.710 --> 00:45:48.640
+<v Blake Rasmussen>the rubble belt, rubble belt, rubble belt.</v>
+
+00:45:48.690 --> 00:45:49.980
+<v Melissa DeTora>You see psy rubble belt?</v>
+
+00:45:50.030 --> 00:45:50.730
+<v Blake Rasmussen>Say it 3.</v>
+
+00:45:50.740 --> 00:45:53.590
+<v Andrew Brown>Times just two words Rubble belt, Rubber belt, Rubble belt. Rubble belt.</v>
+
+00:45:53.910 --> 00:45:58.770
+<v Blake Rasmussen>Those four, that's pretty good. The rubble belt is where.</v>
+
+00:45:58.780 --> 00:46:03.180
+<v Andrew Brown>It's on the outskirts of Ravnica. It's where the gruel stomp on a bunch of stuff, Yeah.</v>
+
+00:46:03.220 --> 00:46:04.080
+<v Blake Rasmussen>That sounds about right.</v>
+
+00:46:05.390 --> 00:46:06.510
+<v Blake Rasmussen>OK, this is</v>
+
+00:46:07.570 --> 00:46:13.970
+<v Blake Rasmussen>this is tough. This next one is a tough one, not that one. This one I think I can do muzium muzium.</v>
+
+00:46:14.020 --> 00:46:16.690
+<v Melissa DeTora>Muzium muzium, part of my favorite mortars.</v>
+
+00:46:17.360 --> 00:46:19.370
+<v Andrew Brown>Great part of my favorite skin care.</v>
+
+00:46:19.380 --> 00:46:20.050
+<v Melissa DeTora>Product.</v>
+
+00:46:21.750 --> 00:46:24.100
+<v Blake Rasmussen>And Next up, this is the one I always trip over</v>
+
+00:46:25.880 --> 00:46:27.570
+<v Blake Rasmussen>Corrosive Coraza.</v>
+
+00:46:27.580 --> 00:46:28.510
+<v Andrew Brown>Coraza.</v>
+
+00:46:28.740 --> 00:46:29.450
+<v Blake Rasmussen>Coraza.</v>
+
+00:46:29.460 --> 00:46:30.150
+<v Melissa DeTora>Coraza.</v>
+
+00:46:30.200 --> 00:46:34.970
+<v Blake Rasmussen>Coraza OK carrazeda mean it is a place in the undercity.</v>
+
+00:46:35.040 --> 00:46:36.520
+<v Andrew Brown>OK, don't quote me on that.</v>
+
+00:46:37.100 --> 00:46:37.940
+<v Blake Rasmussen>I am we're.</v>
+
+00:46:37.950 --> 00:46:46.210
+<v Melissa DeTora>Recording this, there are Golgari cards in the past that have had this name in front, like the Corazza Guildmage, right? So right, so Golgari related thing.</v>
+
+00:46:46.420 --> 00:46:46.990
+<v Blake Rasmussen>Yeah.</v>
+
+00:46:48.490 --> 00:46:55.750
+<v Blake Rasmussen>Next up and our last word for the day, Nevix, Nevix, Nevix. I think this is also a place.</v>
+
+00:46:55.800 --> 00:46:56.510
+<v Andrew Brown>It's also a place.</v>
+
+00:46:56.520 --> 00:46:57.820
+<v Blake Rasmussen>I think yeah, it is because there was.</v>
+
+00:46:57.830 --> 00:46:58.740
+<v Melissa DeTora>A land. There was a land.</v>
+
+00:46:59.700 --> 00:47:02.090
+<v Andrew Brown>Area to the Firemind, Yes, lovely.</v>
+
+00:47:02.150 --> 00:47:09.070
+<v Blake Rasmussen>Yeah. So that is it for today's pronunciation guide. Good job. Thank you too.</v>
+
+00:47:09.160 --> 00:47:10.810
+<v Melissa DeTora>Well done, not as hard as I thought it would.</v>
+
+00:47:10.820 --> 00:47:18.530
+<v Blake Rasmussen>Be no, no. We've been doing this for a while. Let's move on to the Q&amp;A. We've got a bunch of questions, both from</v>
+
+00:47:18.600 --> 00:47:32.740
+<v Blake Rasmussen>before the show and from the Twitch channel. Right now we've got about 10 minutes, so keep throwing them in chat. My good friend will keep sending them to me and I'll keep giving them to them. They'll keep giving you answers and the circle will continue. So let's see</v>
+
+00:47:36.770 --> 00:47:39.490
+<v Blake Rasmussen>how will multiple mentor triggers work.</v>
+
+00:47:41.020 --> 00:47:58.070
+<v Melissa DeTora>OK, so let's say that you have A5 power creature and a four power creature and they both have mentor. So when you go to target, you have to target each one with. It has to be a legal target and it also has the target has to remain legal once it resolves. OK.</v>
+
+00:47:59.000 --> 00:47:59.780
+<v Andrew Brown>That is.</v>
+
+00:47:59.870 --> 00:48:11.740
+<v Blake Rasmussen>Completely accurate. OK. So if you say had a 55 with mentor and A4 four with mentor and a three, three and you attacked, you'd have to stack the triggers in a way that the yeah for four is mentor resolved?</v>
+
+00:48:11.750 --> 00:48:13.980
+<v Andrew Brown>1st 5 mentors onto the four and the four mentors.</v>
+
+00:48:13.990 --> 00:48:29.340
+<v Melissa DeTora>On the three, but let's say that for example, you target the 3/3 with both of the triggers, right? And then the 55 resolves first makes it a four, four. Well, now the four, four and the other four, it's no longer true, it's no longer bigger. So it will not. The counter will not go on the.</v>
+
+00:48:29.350 --> 00:48:29.700
+<v Blake Rasmussen>Creature</v>
+
+00:48:29.780 --> 00:48:32.270
+<v Blake Rasmussen>checks on targeting and resolution. OK good question,</v>
+
+00:48:33.740 --> 00:48:41.720
+<v Blake Rasmussen>will the golgari mechanic that's undergrowth MMM only buff creature stats or will it do other things like draw cards or?</v>
+
+00:48:41.760 --> 00:48:43.850
+<v Andrew Brown>It'll do tons of different things OK.</v>
+
+00:48:44.690 --> 00:48:45.580
+<v Blake Rasmussen>No one thing.</v>
+
+00:48:45.650 --> 00:48:46.480
+<v Andrew Brown>No one thing.</v>
+
+00:48:46.530 --> 00:48:47.040
+<v Blake Rasmussen>OK.</v>
+
+00:48:48.120 --> 00:48:50.980
+<v Blake Rasmussen>Next question from Montagnon.</v>
+
+00:48:51.860 --> 00:49:01.760
+<v Blake Rasmussen>Nice name does Ravnica strongly, and I'm assuming they're referring to this. Ravnica strongly encourage players to stick to 2 colored decks rather than three color combinations.</v>
+
+00:49:03.000 --> 00:49:03.500
+<v Melissa DeTora>Well,</v>
+
+00:49:04.590 --> 00:49:06.750
+<v Melissa DeTora>I mean, that's giving a little away, isn't it? Like,</v>
+
+00:49:08.150 --> 00:49:22.390
+<v Melissa DeTora>all right, well, so here's an answer. Like as you can see from what we were talking about with the mechanics, a lot of the mechanics play really nicely with one another. Like Damir fuels Necro bloom. It fuels the isn't mechanic.</v>
+
+00:49:23.680 --> 00:49:27.270
+<v Andrew Brown>Undergrowth and Convoke kind of just require you have a ton of creatures.</v>
+
+00:49:27.280 --> 00:49:38.420
+<v Melissa DeTora>In your deck, like Boros wants you to have little creatures you can mentor onto them. The Selesnya creatures are like naturally little because you play them early, Invoke later. So it's very likely that you'll be playing more</v>
+
+00:49:38.500 --> 00:49:59.450
+<v Melissa DeTora>just the five guilds. And another thing actually is like if you have a normal draft format, there are 10 color pairs for eight players in the draft pod, but here there are only 5. So if you think about like having eight players fight over 5 color pairs, it doesn't sound very interesting. So like, you're going to want to naturally just branch out into more colors so you have more.</v>
+
+00:49:59.740 --> 00:50:08.610
+<v Blake Rasmussen>Options flashing Celestia kind of thing. Exactly. OK from Lord of Ironforge, with the Guild kits coming out,</v>
+
+00:50:08.690 --> 00:50:13.620
+<v Blake Rasmussen>did you make sure new Guild mechanics worked well with older cards from the same Guild?</v>
+
+00:50:15.070 --> 00:50:23.320
+<v Melissa DeTora>Yeah, like, I mean, I didn't personally like build or play test the decks, but I know that the team did make sure that all the mechanics did work nicely with each other.</v>
+
+00:50:23.610 --> 00:50:27.880
+<v Andrew Brown>OK. Yeah, I would imagine Dredge works pretty well with under growth.</v>
+
+00:50:28.030 --> 00:50:29.320
+<v Melissa DeTora>That makes a lot of sense, yeah.</v>
+
+00:50:30.990 --> 00:50:40.530
+<v Blake Rasmussen>This is from Data stolen Goods. Does Jumpstart have an alternate casting cost from the graveyard like Flashback? Or is it more like Retrace?</v>
+
+00:50:42.390 --> 00:50:46.000
+<v Melissa DeTora>You are casting the spell, but you're casting with retrace also, so.</v>
+
+00:50:47.250 --> 00:50:49.000
+<v Blake Rasmussen>He's asking is it the casting clusters?</v>
+
+00:50:49.110 --> 00:50:52.120
+<v Andrew Brown>It's the same casting costs as the up front side.</v>
+
+00:50:52.170 --> 00:50:55.070
+<v Blake Rasmussen>OK, so if a spell costs three and a red</v>
+
+00:50:55.730 --> 00:50:59.460
+<v Blake Rasmussen>it just you just discard a card and you play 3 in a red? Exactly. There's no alternate.</v>
+
+00:51:00.110 --> 00:51:00.990
+<v Melissa DeTora>Yep, OK.</v>
+
+00:51:01.030 --> 00:51:01.820
+<v Andrew Brown>Other hoops to jump?</v>
+
+00:51:01.830 --> 00:51:07.420
+<v Blake Rasmussen>Through OK can you surveil targeting any player or just yourself?</v>
+
+00:51:07.530 --> 00:51:08.780
+<v Andrew Brown>Only you can surveil.</v>
+
+00:51:08.840 --> 00:51:09.870
+<v Blake Rasmussen>OK, so you're.</v>
+
+00:51:09.880 --> 00:51:18.860
+<v Melissa DeTora>Just think of it like scry, which only you are doing, except instead of cards going on the bottom, they're going in the graveyard. Works the exact same way rules wise.</v>
+
+00:51:18.910 --> 00:51:25.860
+<v Blake Rasmussen>OK. And then we had a question on Twitter from Delong.</v>
+
+00:51:26.020 --> 00:51:29.930
+<v Blake Rasmussen>See this, I can't pronounce these. I can puts all the Ravnica words but Twitter handles not.</v>
+
+00:51:29.940 --> 00:51:31.410
+<v Melissa DeTora>So much, they're really tough.</v>
+
+00:51:32.360 --> 00:51:38.640
+<v Blake Rasmussen>Which Guild do you identify with the most? Let's do this in two parts, as a player or as a person.</v>
+
+00:51:39.510 --> 00:51:58.830
+<v Melissa DeTora>OK, sure. So as a person I would say is it because I like to innovate on things? I guess as a player? Oh man, I like so many guilds. I really like. Is it? I also really like the way that Orzhov plays, like sacrificing creatures for value and stuff like that.</v>
+
+00:51:59.950 --> 00:52:02.040
+<v Melissa DeTora>It's too hard. I just love magic.</v>
+
+00:52:03.590 --> 00:52:19.590
+<v Andrew Brown>Andrew, will you? Definitely. As a player, I really love Damir, just the blue and black cards. I really like having a lot of agency in games and just kind of the more spiky game play. That's definitely what I gravitate to as a player, but not necessarily as designer but as a person. I think</v>
+
+00:52:20.290 --> 00:52:26.090
+<v Andrew Brown>very gravitate towards the Boros. You know, it's all about what the law should be, and we all follow that</v>
+
+00:52:27.110 --> 00:52:28.200
+<v Andrew Brown>and justice.</v>
+
+00:52:29.500 --> 00:52:41.740
+<v Blake Rasmussen>I would say for myself, I'm going to go Azorius on both. I like following the rules and making sure my opponent can't do anything. I'm really fun to play Magic with. I'm super fun to play Magic with. Granby, Arbiter Augustin, you're.</v>
+
+00:52:41.750 --> 00:52:43.870
+<v Andrew Brown>So on time to every single meeting I am.</v>
+
+00:52:43.980 --> 00:52:48.690
+<v Blake Rasmussen>I'm always the first person in the room. Yeah, let's see.</v>
+
+00:52:50.660 --> 00:52:51.270
+<v Blake Rasmussen>OK,</v>
+
+00:52:52.890 --> 00:52:55.080
+<v Blake Rasmussen>I know you guys can't answer this but I'm going to throw it up. There</v>
+
+00:52:55.990 --> 00:52:57.580
+<v Blake Rasmussen>are shock lands in this set.</v>
+
+00:52:58.430 --> 00:52:59.480
+<v Melissa DeTora>We can't answer that.</v>
+
+00:52:59.530 --> 00:53:00.620
+<v Blake Rasmussen>No, you can't answer that.</v>
+
+00:53:00.680 --> 00:53:01.850
+<v Melissa DeTora>Thank you for your question.</v>
+
+00:53:05.360 --> 00:53:10.650
+<v Blake Rasmussen>So this is a question, this one from Vengeance author that's cool on Twitter</v>
+
+00:53:11.430 --> 00:53:41.120
+<v Blake Rasmussen>and this one's for me actually. Will we be getting an extra long spoiler season or will it die off after this weekend until the normal time frame? I'm going to lay it all out for you. Here's how preview season is going to work. We are going to have preview cards this weekend in packs. That was a little coy in the announcement article, but there are going to be preview cards at the PAX panel. So let me make sure I have the time and everything. If you're in town, 4 packs and you have the time. Saturday night evening, 6:30 PM</v>
+
+00:53:41.600 --> 00:53:50.180
+<v Blake Rasmussen>in Sasquatch Theater. So if you're at PAX, you'll be able to find Sasquatch Theater. We will have a panel you're going to be on.</v>
+
+00:53:50.190 --> 00:53:51.850
+<v Andrew Brown>It I'll be on the panel.</v>
+
+00:53:52.020 --> 00:53:55.050
+<v Blake Rasmussen>Yeah, so come see more terrible puns at the panel.</v>
+
+00:53:56.530 --> 00:53:57.710
+<v Melissa DeTora>Sweet Ravnica.</v>
+
+00:53:57.720 --> 00:54:11.290
+<v Blake Rasmussen>And also sweet Ravnica cards. So we will be providing A mainly bun come for the puns, stay for the preview cards. So we'll be previewing a bunch of cards there. If you cannot make it to packs, which is probably most people on the planet,</v>
+
+00:54:12.440 --> 00:54:34.100
+<v Blake Rasmussen>because that we will just follow at Wizards_Magic on Twitter, and we will be live tweeting the entire panel, including preview cards. And there are that. No, I'm not going to stop being coy. There will also be a couple of preview cards just on Twitter from at Wizards Magic over the course of the weekend. After that,</v>
+
+00:54:35.840 --> 00:54:38.760
+<v Blake Rasmussen>we are not publishing anything on our website on Monday.</v>
+
+00:54:39.520 --> 00:54:55.650
+<v Blake Rasmussen>On Tuesday, we'll be showing off all the promo cards from the set, which may or may not overlap with a lot of stuff from PAX Weekend. So if you miss PAX Weekend and you tune into daily MTG on Tuesday, you'll mostly be able to catch up. After that.</v>
+
+00:54:57.090 --> 00:55:12.690
+<v Blake Rasmussen>There will be one other sort of preview in there coming from a member of our community. Mike Lineman is going to be previewing some cool art between or working with people to preview some art over the course of the weekend.</v>
+
+00:55:13.520 --> 00:55:14.360
+<v Blake Rasmussen>And then</v>
+
+00:55:15.220 --> 00:55:45.250
+<v Blake Rasmussen>things are on pause until we hit September 10th. So September 10th is the full on kickoff of previews. We'll have them on daily MTG. We'll have them add a bunch of third party outlets. They'll be on social media, they'll be on websites, they'll be on streams. We're going to have a lot of people streaming this preview season and revealing cards that way from around the world. And then previous season will go up through the following Wednesday the 19th, which is when the full card image</v>
+
+00:55:45.320 --> 00:56:01.480
+<v Blake Rasmussen>Hillary will be available. And that's the same day that we will actually have the loading ready run pre pre release. So you'll get to see the set in action on the 19th as well. So yeah, so that is what the entire season looks like. We have another question</v>
+
+00:56:02.990 --> 00:56:08.500
+<v Blake Rasmussen>from Smallville, Buffy. Will the Urza lands be in the block?</v>
+
+00:56:09.690 --> 00:56:10.240
+<v Andrew Brown>No.</v>
+
+00:56:10.970 --> 00:56:12.040
+<v Blake Rasmussen>Thank you for that.</v>
+
+00:56:13.460 --> 00:56:19.160
+<v Blake Rasmussen>Ohh let's see from flavor. Flavorful flavorful</v>
+
+00:56:19.900 --> 00:56:31.620
+<v Blake Rasmussen>on Twitter. Now that we know the new returning ratio for mechanics and Guild Ceramica, which is 1 returning for new, is it safe to assume Ravnica Allegiance mechanics will have a similar ratio?</v>
+
+00:56:32.670 --> 00:56:36.000
+<v Melissa DeTora>It's never safe to assume anything, anything could happen.</v>
+
+00:56:36.170 --> 00:56:36.960
+<v Blake Rasmussen>In other words.</v>
+
+00:56:37.050 --> 00:56:38.880
+<v Melissa DeTora>When you business, just just wait.</v>
+
+00:56:38.890 --> 00:56:39.720
+<v Blake Rasmussen>Just wait, wait.</v>
+
+00:56:39.730 --> 00:56:42.320
+<v Melissa DeTora>Wait three months. Patience. Not that much time.</v>
+
+00:56:43.590 --> 00:56:49.680
+<v Blake Rasmussen>Campaigner, 80 asks will drafting the other five color combos be feasible, or should one stay away from them?</v>
+
+00:56:50.350 --> 00:57:02.120
+<v Andrew Brown>I would definitely recommend staying away from them given the amount of gold cards in the regular guilds of that set. So drafting a red green deck in Guilds of Round Rica going to be a little tough.</v>
+
+00:57:04.490 --> 00:57:09.300
+<v Blake Rasmussen>Liam MTG asks what are the challenges of doing 5 guilds in one set?</v>
+
+00:57:10.190 --> 00:57:13.780
+<v Blake Rasmussen>We'll take that. He had two questions. We'll take that one first. We're the challenges of doing 5 guilty in one set.</v>
+
+00:57:14.740 --> 00:57:18.040
+<v Melissa DeTora>So as I was saying earlier about the</v>
+
+00:57:18.760 --> 00:57:48.770
+<v Melissa DeTora>the eight players in the draft and the 10 color pairs, I think one of the challenges is limited because it's like if there's only 5 guilds, 8 players are going to be fighting over 5 different decks. So we had to make sure that there are enough decks to go around for the eight players and even more than 8 because we want to have a lot of depth and limited. So that's why it was really important for us to make sure that the mechanics like played with each other nicely. And you'll also see like most limited formats have this, but like build arounds</v>
+
+00:57:49.080 --> 00:57:49.850
+<v Melissa DeTora>that could go in</v>
+
+00:57:50.510 --> 00:57:56.240
+<v Melissa DeTora>either in any Guild, right? So like for example a black build around that could go in Golgari or Damir and stuff like that.</v>
+
+00:57:56.390 --> 00:58:01.900
+<v Blake Rasmussen>OK. And then they asked again, what's your favorite deck to draft and limited?</v>
+
+00:58:02.590 --> 00:58:03.600
+<v Andrew Brown>Five color control.</v>
+
+00:58:04.490 --> 00:58:06.610
+<v Melissa DeTora>OK, I have so many favorites like.</v>
+
+00:58:07.890 --> 00:58:08.390
+<v Blake Rasmussen>Is it?</v>
+
+00:58:09.880 --> 00:58:11.450
+<v Blake Rasmussen>That was a statement, not a question.</v>
+
+00:58:11.790 --> 00:58:30.680
+<v Melissa DeTora>Well my favorite draft format was triple block original Ravnica. I really like multi colored draft formats because you can just draft suite lands and manifesting and just take all the bomb rares. That was what I liked about it. Like when I first started drafting. But like I just like all the options you have when it's a multi colored format.</v>
+
+00:58:30.720 --> 00:58:31.270
+<v Andrew Brown>Definitely.</v>
+
+00:58:31.430 --> 00:58:33.050
+<v Melissa DeTora>You're always learning something new.</v>
+
+00:58:34.510 --> 00:58:41.620
+<v Blake Rasmussen>And the final question we have, and I just noticed that Twitter handle on this one. I enjoyed this question, but I didn't realize. So it's from</v>
+
+00:58:42.300 --> 00:58:43.810
+<v Blake Rasmussen>at meows a lot.</v>
+
+00:58:44.400 --> 00:58:44.670
+<v Melissa DeTora>OK.</v>
+
+00:58:44.680 --> 00:58:48.090
+<v Blake Rasmussen>That's the Twitter handle obligatory. Are there any cats?</v>
+
+00:58:48.100 --> 00:58:49.840
+<v Melissa DeTora>Wow, great.</v>
+
+00:58:49.850 --> 00:59:12.040
+<v Blake Rasmussen>So we're not going to tell you the answer to that, but I will share a story. We were going over the PAX panel yesterday and we were looking at some art and someone in the back was like, should we zoom in on that cat? Everyone was like, everyone looked around and said, what cat are you talking about? And they zoomed in way up in the upper right hand. Of course there's a cat in there. And there was</v>
+
+00:59:12.200 --> 00:59:15.750
+<v Blake Rasmussen>as a boy fishing, and a cat next to him. And it was</v>
+
+00:59:16.800 --> 00:59:21.940
+<v Blake Rasmussen>it, it tied into the art, but it was a little random and we're OK. So now there's at least one cat in the art.</v>
+
+00:59:22.000 --> 00:59:24.190
+<v Melissa DeTora>So now you guys have to figure out what does this card?</v>
+
+00:59:24.200 --> 00:59:24.730
+<v Blake Rasmussen>Where is.</v>
+
+00:59:25.130 --> 00:59:28.930
+<v Melissa DeTora>The card with the boy fishing with a cat weigh in the background.</v>
+
+00:59:29.110 --> 00:59:32.550
+<v Blake Rasmussen>Good luck on that, all right? We are out of time.</v>
+
+00:59:33.910 --> 00:59:40.590
+<v Blake Rasmussen>Thank you, Andrew and Melissa for joining us and spilling some of the secrets from Guilds of Ravnica and keeping the rest of</v>
+
+00:59:42.310 --> 01:00:12.480
+<v Blake Rasmussen>yourselves after this, we've got Kenji Egashira coming up to Place MTG Arena. Make sure that you're following at Wizards_Magic this weekend, especially if you aren't able to make the PAX panel to get all of the previews and all of the news that's going to be coming out of that panel or just because we're good people and it's nice to chat with us sometimes. If you want to catch up on Weekly MTG, this show here. Past shows, future shows. We're on both YouTube and iTunes.</v>
+
+01:00:12.980 --> 01:00:16.150
+<v Blake Rasmussen>And we're going to be back next week</v>
+
+01:00:17.520 --> 01:00:18.570
+<v Blake Rasmussen>or an announcement</v>
+
+01:00:19.520 --> 01:00:24.110
+<v Blake Rasmussen>then. I'm not going to talk about right now. It will be a big show, but we're not.</v>
+
+01:00:24.120 --> 01:00:24.470
+<v Melissa DeTora>Ready the.</v>
+
+01:00:24.480 --> 01:00:36.890
+<v Blake Rasmussen>Announcement of the announcement. It's what we do. We're Wizards of the Coast. We let you know when we're going to let you know about letting you know stuff. So stick around for Kenji Egashira and we'll see you on the Internet. Thanks everyone.</v>

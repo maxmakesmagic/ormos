@@ -87,7 +87,7 @@ Meanwhile, our silence has probably made things more difficult. This is a tough 
 
 This is the start of that conversation. This is not a day where we're going to solve every problem the community has raised. We're going to discuss the core vision for *MTG Arena* and how that translates to the economy we have today. We'll discuss some of the issues we've seen, both in our data and from the community. Finally, we'll discuss a few more short-term things we are doing to address some of the feedback.
 
-All of that can be found below, but we also held an open conversation with *MTG Arena* Executive Producer Chris Kiritz on Weekly MTG, and you can watch the [full video of that economy discussion](https://www.youtube.com/watch?v=x8ZM0HIlJUg). Kiritz spoke to not only what can be found in this document but also answered some additional questions live from fans.
+All of that can be found below, but we also held an open conversation with *MTG Arena* Executive Producer Chris Kiritz on [Weekly MTG](/podcasts/e255fbb612d1d9fe32e23600f5d0031fe0dc6bc813d8e5eb70a73f496a3218e6), and you can watch the [full video of that economy discussion](https://www.youtube.com/watch?v=x8ZM0HIlJUg). Kiritz spoke to not only what can be found in this document but also answered some additional questions live from fans.
 
 We appreciate you watching, asking questions, and reading through our side of the conversation, and we look forward to reading more of your thoughts.
 

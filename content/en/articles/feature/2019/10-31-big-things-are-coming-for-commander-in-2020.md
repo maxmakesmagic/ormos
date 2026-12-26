@@ -281,3 +281,5 @@ Email: BeyondBasicsMagic@gmail.com
 Instagram: [GavinVerhey](https://www.instagram.com/gavinverhey/)  
 Tumblr: [GavInsight](https://gavinverhey.tumblr.com/)  
 Twitter: [@GavinVerhey](https://twitter.com/gavinverhey)
+
+*[Weekly MTG, October 31, 2019: Commander in 2020 (audio and transcript)](/podcasts/0c12158724a235396dcf7099ead00b610a3013a957855e1c2f47a4ffaae37289).*

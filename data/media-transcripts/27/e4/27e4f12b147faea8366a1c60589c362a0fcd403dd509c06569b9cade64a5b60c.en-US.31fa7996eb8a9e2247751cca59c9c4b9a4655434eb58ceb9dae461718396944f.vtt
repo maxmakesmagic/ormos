@@ -1,0 +1,1294 @@
+WEBVTT
+
+00:00:01.180 --> 00:00:30.490
+<v Blake Rasmussen>Hello and welcome to Weekly MTG. I'm your host Blake and I have two very special guests with me today we have Ian Adams and Dave Humpherys. Ian is on the Magic the Gathering Arena team. Dave Humpherys is with Studio X. They designed all the cards and do that's all. Oh my gosh, already tripping over my tongue over like 2 seconds into the show. Let's let other people talk. Ian, tell the people a little bit about what you</v>
+
+00:00:30.560 --> 00:00:30.890
+<v Blake Rasmussen>you.</v>
+
+00:00:32.120 --> 00:00:46.170
+<v Ian Adams>I am the product owner of Card Set and basically that means that when it comes to the part of Arena where you play Magic, that is my responsibility. So cards going in, UI for that, the server side stuff around rule enforcement,</v>
+
+00:00:47.440 --> 00:00:49.670
+<v Ian Adams>getting new cards made, all that kind of things.</v>
+
+00:00:50.200 --> 00:00:51.210
+<v Blake Rasmussen>Alright. And Dave?</v>
+
+00:00:52.560 --> 00:01:09.930
+<v Dave Humpherys>I'm a magic game design architect, which part of part of my job and my main part of my job is to once a year roughly put out a a new set. I'll put out a new set. I'm the set design lead once a year and most recently on call time at Korea, Dominaria,</v>
+
+00:01:11.250 --> 00:01:13.800
+<v Dave Humpherys>stuff like that. We're the Spark Cool 1 coming up.</v>
+
+00:01:15.220 --> 00:01:45.650
+<v Blake Rasmussen>Well, one of the cool ones we've got coming up is what we are talking about today. So all of the things that that Ian and Dave just named that they do all of that is coming into play because we are introducing something new on Magic Gathering Arena today called Alchemy. If you look down on the bottom, it says introducing Alchemy and then there's some other words after that that that may hint at what's coming up. But let's let's start off, this is going to be a long show. I figure there's going to be a lot of questions. So we're going have a Q&amp;A session at the end.</v>
+
+00:01:45.860 --> 00:02:15.630
+<v Blake Rasmussen>Hold your questions till then if you can. You can put them in chat if you want, but I may not see them. So let's just start out. Let's talk about what is Alchemy and then we'll dive into what that means for you, what that means for the game and all of that jazz. So we've got a handy little graphic that will list all the things Alchemy. Alchemy is a new digital first format that is launching on Magic the Gathering Arena on December 9th. That's next week, ladies and gentlemen. That is in seven</v>
+
+00:02:15.760 --> 00:02:46.560
+<v Blake Rasmussen>days from now, Alchemy launches. So Alchemy is going to include all Standard sets, and it's going to rotate when Standard does, with a few caveats. Alchemy will regular regularly rebalance cards. This is something a lot of other digital games do, and Alchemy is going to enable Arena to do that as well. You can see at the bottom we're going to be talking about rebalancing below. Alchemy will incorporate digital only mechanics, so we already saw some of this with Jumpstart Historic Horizons.</v>
+
+00:02:46.770 --> 00:02:48.590
+<v Blake Rasmussen>How we're going to see more of this with Alchemy,</v>
+
+00:02:49.600 --> 00:02:58.420
+<v Blake Rasmussen>and then Alchemy will add a handful of supplemental cards with each premier set. We're going to talk some more about some of those today as well.</v>
+
+00:02:59.530 --> 00:03:29.600
+<v Blake Rasmussen>Couple important caveats. Alchemy is not replacing anything. Standard will continue to exist on Arena and it will be aligned with the paper format. And we're going to talk a little bit about the difference between paper formats and what we're calling live formats on Arena. And then owning A rebalanced card will give you every version of that card. We're going to hit that topic a few times during this show, but I wanted to put it right up top because it's going to be the first question. So</v>
+
+00:03:29.690 --> 00:03:40.110
+<v Blake Rasmussen>let's let's start by talking about, well, first of all, Ian, what was your role in creating Alchemy, getting it up and running?</v>
+
+00:03:42.010 --> 00:04:00.240
+<v Ian Adams>Uh, on my end, a big part of it was, I mean, you know, obviously it was all the technical side of stuff. It was working with Studio ex to define what we could feasibly do within the time frame that we had. It was building digital only cards. It was building new UI and UX around using them. It was</v>
+
+00:04:02.390 --> 00:04:15.060
+<v Ian Adams>rebuilding things so that the game knows that you're using or rebalanced version of a card, so that when you mouse over something, the right face hanger comes up and it shows the rebalanced version instead of the old version. It was 1,000,000 Little Things,</v>
+
+00:04:15.800 --> 00:04:22.530
+<v Ian Adams>uh, just sort of building the technical pathways to be able to do something as big as Alchemy and support it correctly.</v>
+
+00:04:23.230 --> 00:04:25.440
+<v Blake Rasmussen>Alright. And then Dave, what was your role on Alchemy?</v>
+
+00:04:27.270 --> 00:04:57.080
+<v Dave Humpherys>So yeah, I was involved in, you know, just really a lot of the higher level stuff in terms of, you know, what are our goals for the format? Who is gonna appeal to who? You know, who's gonna be looking for this? What is what is kind of a digital Magic format want to be? What can it be? And then just beyond that, I was also the lead on the, yeah, the new, the new 6063 cards that we'll see today. So yeah, I, I was the lead on, you know, basically constructing what it is and what is a cool new digital card? What does that look like? How is it going?</v>
+
+00:04:57.340 --> 00:05:24.150
+<v Dave Humpherys>What's gonna feel feel novel about it? But yeah, just trying to, yeah, have a have a starting point where like, why is this enticing to someone? I mean, like you can jump into this like if you have a standard deck, you're gonna be able to play this on day one in many ways, like in, in some shape or form, right. And then from there, we do want the format to diverge and to play a different from standard. And a lot of the changes that we're creating are to make it play different from standard. So you're getting a new and different experience out of it.</v>
+
+00:05:24.840 --> 00:05:27.310
+<v Blake Rasmussen>So what we're going to talk through today as we talk</v>
+
+00:05:27.380 --> 00:05:58.440
+<v Blake Rasmussen>you're the format such as you can see at the bottom, we have a section on rebalanced cards. So there are 11 cards that are being rebalanced. So these are existing cards in standard that are going to be rebalanced for the Alchemy format. We'll talk a little bit more about how that works in that section. And then you heard Dave Wright, there are 63 new cards that are these are digital only cards much like they were in Jumpstart Historic Horizons that will be released with Alchemy on December 9th. That will be legal in the Alchemy format</v>
+
+00:05:58.510 --> 00:06:26.320
+<v Blake Rasmussen>and an historic We're not revealing all 63 today. We're gonna do about 10. And then there's a previews over the the next few days up through Tuesday that some people in the community will be doing. So let's start by talking about the rebalanced cards because this is going to be the familiar stuff to a lot of people. So let's start with the big one of the biggest players in standard right now is Seek his chariot. So a couple things we're going to point out</v>
+
+00:06:27.020 --> 00:06:57.030
+<v Blake Rasmussen>on this one. One up at the top right by the name. You see that little stylized A. That is the indicator that this is the rebalanced Alchemy version of this card. The difference between these two is that the Alchemy version of a circus chariot, when it enters the battlefield, creates exactly 1 cat and then it crews for 2. So it's a bit of a different experience. So, Dave, why don't you start out by telling us what the goal was with this</v>
+
+00:06:57.100 --> 00:06:58.570
+<v Blake Rasmussen>rebalance on the Chariot?</v>
+
+00:07:00.270 --> 00:07:30.220
+<v Dave Humpherys>Right, so seek has chariot, you know, especially in standard has been a, it's a, it's a challenging card to answer one for one, right? Like you, if you play it, you can remove the chariot and then they're left with two cats or, you know, or, or they're even cards that like maybe take out a cat and the chariot at the same time. But but it, you know, it, it's really creating card advantage that's kind of hard to overcome. So in large part we just wanted to make it more easy to kind of answer one for one in some sorts of ways where you're, you're only getting 1 cat out of it. So if you answer the chariot,</v>
+
+00:07:30.290 --> 00:08:00.250
+<v Dave Humpherys>they want things left behind. But in terms of philosophy, I mean we did move to crew 2IN part. I mean we still wanted the thing that it came with to be able to crew it, but also we're not necessarily looking, you know, strictly speaking to do you know, nerfs to a card? I think overall this is but right. The goal here is to make it play, you know, make it play better within this the card full of other cards, right, That's that's our main goal. We're not really looking to take out of the format. I think this card still plenty strong enough to play. I'm right. So overall, that's our</v>
+
+00:08:00.320 --> 00:08:05.760
+<v Dave Humpherys>rules just to put the cards in a a better overall spot for the health of the format.</v>
+
+00:08:06.090 --> 00:08:14.710
+<v Blake Rasmussen>All right, Ian, and we touched on this a little bit before, but I already have 4 Secas Chariots on my Arena account. How do I get the Alchemy version?</v>
+
+00:08:15.890 --> 00:08:27.440
+<v Ian Adams>Uh, you have them already. Every Every copy of a card comes with both the standard version and the rebalanced version. For any live formats there's no</v>
+
+00:08:28.840 --> 00:08:37.300
+<v Ian Adams>if you open an asset casts chariot and you play it in standard deck, it is the exact same printing that is in paper. If you play an alchemy you get the modified version.</v>
+
+00:08:39.060 --> 00:08:50.680
+<v Blake Rasmussen>Let's look at one of the next rebalances. Another car that's not gonna be surprised anyone. Goldspan dragon. So goldspan dragon. The difference is that</v>
+
+00:08:51.810 --> 00:08:59.270
+<v Blake Rasmussen>the alchemy version will only create a treasure when it attacks, not when it becomes the target of a spell. Dave, what was the goal here?</v>
+
+00:09:01.190 --> 00:09:30.760
+<v Dave Humpherys>A lot of it was just in the gold fans Dragons ability to attack and then on the same turn protect itself for like even if your opponents targeting it with the removal card to counter it with something like negate or, you know, or or foretold counterspell type card. Just it could be really impressive that you could set up that play pattern and could fall could fall so far behind again. We we think the card is plenty strong enough and just creating the token on attacking and looking to open up yeah more more avenues for counterplay</v>
+
+00:09:30.830 --> 00:09:31.550
+<v Dave Humpherys>credit card.</v>
+
+00:09:32.870 --> 00:10:02.680
+<v Blake Rasmussen>Alright, let's take a look at the next card. Another card that's gonna come as no surprise all runs a piphany. This one got a few more tweaks. You'll note the foretell cost has gone up, so you no longer get a discount for foretelling it. But the bigger tweak is if this spell was foretold, create 211 Bluebird tokens with flying. So a couple things to point out. One, if you copy all rounds epiphany that copy was not foretold. It won't make the birds.</v>
+
+00:10:03.080 --> 00:10:09.960
+<v Blake Rasmussen>And if you cast this directly through your hand, of course, it will not make the birds. So, Dave, tell us about the goals with this one.</v>
+
+00:10:11.420 --> 00:10:41.170
+<v Dave Humpherys>Right. So again, yeah, this one I feel is a bit more of a nerf in many ways. I mean, this is a a card we did want to be more cautious with in particular, right? We we've moved up the foretell costs. We we make you need to foretell it to get the birds and that costs more, right? That that we were hoping to reduce the number of times in which someone like could draw one of these and then draw into another one of these and write that they they kind of cascade one after the other on reducing those situations from coming up a little and just</v>
+
+00:10:41.380 --> 00:10:42.550
+<v Dave Humpherys>pouring down the card a little bit.</v>
+
+00:10:43.640 --> 00:10:58.210
+<v Blake Rasmussen>All right, Next up we have a card that is omnipresent in mono colored aggressive decks, Faceless Haven. This was a slight tweak. It was a four three. It's now a three three in the Alchemy formats, Dave.</v>
+
+00:11:00.260 --> 00:11:30.290
+<v Dave Humpherys>Right, so here I'm faceless savings just a big part of Humana white and mono green aggressive decks in particular, as well as some other decks in standard, right. So the thought here is an alchemy that this this this creature lands going to just be putting a little bit less pressure on people that there's yeah, there are more a wider range of creatures that can block this on the other games aren't going to close out just quite as fast as they are with some of the the other decks in the format. Just to give a little bit more breathing room and to open up avenues for some of the other creature centric</v>
+
+00:11:30.360 --> 00:11:46.240
+<v Dave Humpherys>effects to be more more competitive players in the in the media game. Like we, you know, we do have stuff like vampires and zombies and all sorts of other stuff that are that are somewhat competitive. But potentially those two colored X fall a little bit short of not having a land quite as fast doing things as the slam.</v>
+
+00:11:48.410 --> 00:12:13.750
+<v Blake Rasmussen>Next up is a big one, Arnath, locus of creation. So this is going to be the only car in this list that is currently banned in standard and historic. A couple tweaks here. It costs an additional manner up front and then when it enters the battlefield, rather than drawing a card, it scries 1. So Dave, let's start with you first on what the goals were with this card.</v>
+
+00:12:15.070 --> 00:12:36.780
+<v Dave Humpherys>Right. I'm realizing I should mention before I go on through all these like Donald Smith wasn't in charge with a lot of these changes internally and working with play design to come up with good options and choosing our best ones at any rate here, right. So the part of the problem I wanna resist, same problem, even though I've probably said it a bunch of times. I mean, one of the things we're trying to address here is just that Amath Amath was</v>
+
+00:12:37.540 --> 00:13:07.350
+<v Dave Humpherys>basically recouping its mana cost and recouping the card itself with the card drawn initially. So we were trying to decrease how much it was sort of just, you know, covering its own costs. Like, you know, everything was coming back here, getting your manna and the card right back. So we took that approach with the card. You know, we're we're very curious to see how it will play out again where you're not, you know, it costs one more mano, so you're not getting all your mana back. It's coming back. You know, it's entering the game a little bit later and yeah, you're getting sort of card selection rather than</v>
+
+00:13:07.610 --> 00:13:08.750
+<v Dave Humpherys>immediate card replacement.</v>
+
+00:13:10.060 --> 00:13:18.270
+<v Blake Rasmussen>Now, Ian, this card is currently banned in Historic. What happens now that there's a rebalanced version?</v>
+
+00:13:19.820 --> 00:13:29.300
+<v Ian Adams>Now the card will be unbanned in Historic and you will be able to play the rebalanced version there. Historic, like Alchemy, it's going to be a live format</v>
+
+00:13:30.710 --> 00:13:42.820
+<v Ian Adams>and so it will see these rebalanced cards and we'll be hopefully getting some cards that were too disruptive back into the format in a format in a way that people can play with them and</v>
+
+00:13:43.950 --> 00:13:45.040
+<v Ian Adams>still enjoy the cards.</v>
+
+00:13:45.430 --> 00:13:56.230
+<v Blake Rasmussen>OK. Now you said a word there that I want to expand on. So you said it's a live format. So we've got correct two kinds of formats on Arena. We've got live and we've got paper. Can you talk a little bit more about that division?</v>
+
+00:13:57.120 --> 00:14:26.400
+<v Ian Adams>Uh, so it's really comes down to a philosophy thing. Paper formats are things like draft standard. In the future, there's potentially possible that we were able to get more paper formats on there. And paper formats are paper formats. They're the same cards. They have followed the exact same band list. The cards are not modified. They rotate. When they rotate in those formats, we are one to one matching what you would play at your LGS or a tournament.</v>
+
+00:14:27.030 --> 00:14:31.230
+<v Ian Adams>Uh, live formats are us trying to leverage the fact that,</v>
+
+00:14:32.230 --> 00:14:32.600
+<v Ian Adams>you know,</v>
+
+00:14:33.440 --> 00:14:51.450
+<v Ian Adams>there were significantly more than a billion games of Magic played on Arena last year. Uh, and being live means that we can try to keep what people are doing a little bit more dynamic for that those billions of over a billion matches getting played,</v>
+
+00:14:52.760 --> 00:15:08.060
+<v Ian Adams>that we can make adjustments a little more quickly, that we can introduce more cards. And it just adds variety that standard is still there. If you want to play standard, you can. If you want to play historic, you can. And now we've got 1/3 option that lets us be a little bit more reactive,</v>
+
+00:15:09.120 --> 00:15:09.500
+<v Ian Adams>uh,</v>
+
+00:15:10.720 --> 00:15:20.110
+<v Ian Adams>to what's happening. And our design timelines are a lot tighter. So it's a lot easier for us to make cards responding to what is and isn't hitting in standard.</v>
+
+00:15:21.730 --> 00:15:27.370
+<v Blake Rasmussen>OK. And all of these formats are gonna exist together. You're not adding Alchemy and removing something else.</v>
+
+00:15:27.380 --> 00:15:39.990
+<v Ian Adams>Right. Nope. Every it's, it's all it's more. Nothing is being taken away or removed. We're just adding another option for people who are excited about that option. Great. If you're not, the standard queue is right where you left it.</v>
+
+00:15:40.350 --> 00:15:51.520
+<v Blake Rasmussen>All right, great. OK. We still have a couple more rebalances to get through, plus previews of the Alchemy size. We've got one more card that has arguably been made</v>
+
+00:15:51.650 --> 00:16:11.530
+<v Blake Rasmussen>a little bit worse, and then we've got 5 cards that look to have been made a little bit better, so let's continue with the rebalances. Next up is Luminarc Aspirant. The main difference here is that the plus 1 + 1 counter gets put on the creature at the beginning of the end step in the Alchemy version, rather than the beginning of Comment or Combat Dave.</v>
+
+00:16:13.470 --> 00:16:44.320
+<v Dave Humpherys>Right, so, you know, mono white aggro is extremely competitive deck, especially in best of one. This card was identified as the card that we felt was just yeah, a little bit too much. It was a little bit too aggressive and in games quickly sort of sort of in the faceless saving space. But like by moving it to end step, like right, you're still in many ways getting a lot of value. You have like potentially a good blocker to the extent that that you know, matters with your aggressive deck. I mean, certainly sometimes it does, but yeah, you're you're kind of getting a little bit of a delay in how much</v>
+
+00:16:44.390 --> 00:16:48.720
+<v Dave Humpherys>how much you're going to your opponent. But otherwise the cards functioning pretty equivalently to how it used to.</v>
+
+00:16:49.650 --> 00:17:18.280
+<v Blake Rasmussen>Alright, let's look at some of the cards that were improved. The Next up is a card that's been kind of a cute favorite of mine. I know, but it hasn't really seen any play because it isn't it wasn't really good enough, but it got a little bit of a boost. Let's see. Cosmos Elixir. The main difference between these is if you gain the two life instead of drawing a guard, you also get to Scribe 1. Dave, what was the goal here?</v>
+
+00:17:19.620 --> 00:17:49.540
+<v Dave Humpherys>Right. So speaking in general, the philosophy like it's a little bit tricky in terms of like we have such a huge card pool of like, yeah, which cars are we supposed to buff? I feel like almost no matter how we did this, it would feel a little bit arbitrary. Donald also was working on this and you know, Donald kind of looked through like what what are some of the most played cards, some of the most redeemed cards on Arena that people really seem to be wanting to enjoy but are are not necessarily being all that particularly competitive with. And so, yeah, that this was amongst those we felt like that,</v>
+
+00:17:49.620 --> 00:18:19.740
+<v Dave Humpherys>right by adding scry in here into that and that it, you know, might help you get to some other like life game cards in your deck that would help you get to the other to the other functionality of the card. But yeah, just a card that people seem to adore that we felt like we could reasonably make stronger, right? Like with this card and a lot of others, it's not necessarily that we're like, this is like this is the change that we need to make to like, you know, this is going to be tier, you know, top tier deck or anything like that. This is just, you know, these are some fun cards people are playing with. If they be</v>
+
+00:18:19.810 --> 00:18:42.670
+<v Dave Humpherys>become more competitive, that's great. But right, that's not that's not necessarily the primary motivation. And like a lot of this is, you know, as we launched, just trying to understand like what's, you know, we're going to learn from this and figure out how much some of these things make a difference and don't. And, you know, at least, if nothing else, we're hopefully making a wide variety of people who have been trying this card and the others here happier.</v>
+
+00:18:43.590 --> 00:18:52.610
+<v Blake Rasmussen>OK, that's interesting. So so you looked at cards people were redeeming, but that weren't necessarily seeing as much play as that redemption would indicate.</v>
+
+00:18:53.610 --> 00:19:02.260
+<v Dave Humpherys>Well, I mean, these these were cards that were actually seen quite a bit of play, just the the win rates of the decks that these cards in had had some room to improve so.</v>
+
+00:19:02.390 --> 00:19:23.380
+<v Blake Rasmussen>OK, well let's look at the next of these cards. Druid class. I know I've played this card in a number of my Brawl decks. So the biggest change here, the only change here is that the cost for Level 3 when you make the land creature has been reduced from 5:00 to 3:00.</v>
+
+00:19:23.700 --> 00:19:24.780
+<v Blake Rasmussen>What was the goal here, Dave?</v>
+
+00:19:26.740 --> 00:19:51.380
+<v Dave Humpherys>It just overall, this was a a lot of managed to invest in this card in terms of what you're getting out. This is again just a a relatively popular, you know, I don't necessarily want to call it casual, but a relatively popular card amongst our players and a card that we again feel like in general, the classes have been pretty well received from Fr. And this looked like an opportunity to to move this card closer to a place where it could have a bigger impact on on Alchemy.</v>
+
+00:19:52.310 --> 00:20:01.210
+<v Blake Rasmussen>All right, Next up, another class, Wizard class. The difference here is again that Level 3 cost is reduced, Dave.</v>
+
+00:20:02.830 --> 00:20:16.570
+<v Dave Humpherys>Yeah, I don't, I don't have a lot to add on turn. Like really again, very similar philosophy, right? Similar type of cards, similar, right, that there was just so much investment to get to the payoff and that we felt like we could reduce the the overall work you needed to do.</v>
+
+00:20:17.740 --> 00:20:39.320
+<v Blake Rasmussen>Alright, Next up, a big splashy card that hasn't quite hit as well, Philanthropic World Sculptor. Couple tweaks, Philat itself gets trample, and then additionally the landfall ability not only puts 4 + 1 + 1 counters on the plants, but it also gives the plant trample as well. Dave.</v>
+
+00:20:40.870 --> 00:21:11.340
+<v Dave Humpherys>Yeah, so right without without basically on this one, by giving it trample, we felt like it it gave it a room that maybe some other cards and then vironment won't necessarily do. I mean, we do have like some other strong 6 drops including like, you know, new new werewolf and such, right. By giving trample, maybe this gives us a place that maybe lets people re explore the landfall mechanic in general, which was, you know, something something that yeah, people were excited about and just right with with both some of the new cards, we'll see. And with some of the rebalancing,</v>
+
+00:21:11.410 --> 00:21:27.130
+<v Dave Humpherys>they were certainly looking like, you know, what are some of the old mechanics from last year or this year even to the extent that we could figure it out that like, you know, what could maybe lose use a little help, What could, you know, maybe reinvigorate some interest in that mechanic or set of mechanics.</v>
+
+00:21:28.100 --> 00:21:41.310
+<v Blake Rasmussen>All right. And the last rebalance and other personal favorite of mine, Demi Lich, slight improvement. It was a four three, it's now A4 four. Dave, what is that toughness</v>
+
+00:21:41.420 --> 00:21:42.080
+<v Blake Rasmussen>just gonna do?</v>
+
+00:21:43.470 --> 00:22:07.160
+<v Dave Humpherys>I I think it, it largely makes the deck more worth trying to build around or make make the card more worth trying to build a deck around. I mean, this is actually a, a rather competitive card, but we felt like that here. There was still room, especially in Standard, to give it a fourth toughness just to work around more, more removal cards to yeah to to largely make it worth exploring that deck more.</v>
+
+00:22:09.040 --> 00:22:34.010
+<v Blake Rasmussen>Alright, alright. So that covers all the rebalanced cards. We're now going to spend some time. We're going to preview about 10 cards and these are all digital mechanic focused cards, completely new. They'll be released with Alchemy on the 9th. That full list is 63 cards. Ian, is it normally going to be 63 cards with each of these releases?</v>
+
+00:22:34.660 --> 00:22:38.530
+<v Ian Adams>It will not be 63 cards going forward. This first set is</v>
+
+00:22:39.870 --> 00:22:52.840
+<v Ian Adams>doing the work of being both sort of the Vow set and integrating cards from the entire standard year leading up to Val. Going forward you'll be looking at more like 30 cards</v>
+
+00:22:53.560 --> 00:22:56.610
+<v Ian Adams>somewhere in that range for each new Alchemy release.</v>
+
+00:22:57.860 --> 00:23:00.190
+<v Ian Adams>Although I would say that the</v>
+
+00:23:01.400 --> 00:23:09.320
+<v Ian Adams>the types of cards are aimed at a pretty similar space, like they, these are usually some pretty exciting cards and fun stuff.</v>
+
+00:23:10.130 --> 00:23:21.790
+<v Ian Adams>Uh yeah. It'll be 63 for this one and then every other set will just be 30 cards associated with the premier set that they come out alongside. So starting with</v>
+
+00:23:22.490 --> 00:23:24.560
+<v Ian Adams>our next set, that'll be 30.</v>
+
+00:23:24.790 --> 00:23:38.590
+<v Blake Rasmussen>OK, so these cards are sort of themed after. Typically they'll be themed after the set they're coming out, right? Immediately after, but this particular drop of Alchemy cards is gonna have stuff from kind of the full previous year.</v>
+
+00:23:39.870 --> 00:23:45.690
+<v Ian Adams>I'd say it's skews Innistrad OK, but has stuff for the entire year.</v>
+
+00:23:45.810 --> 00:23:47.420
+<v Blake Rasmussen>I bring that up because our first one,</v>
+
+00:23:48.090 --> 00:24:12.020
+<v Blake Rasmussen>it's called Toralf's Disciple. Toral his a character from Kaldheim back then. But this is a pretty powerful card. So we have a three, three for two, and a red human warrior with haste. Whenever Toralf's Disciple attacks, conjure 4 cards named Lightning Bolt into your library, then shuffle. So, Ian, we've seen Conjure before, but remind people what Conjure is.</v>
+
+00:24:13.020 --> 00:24:30.800
+<v Ian Adams>Uh, so control is something that we can do in digital where we make full on non token real cards from nothing and then put them somewhere. I believe this is the first card we're seeing where the cards that are conjured are shuffled into your library rather than going into your hand or on the battlefield.</v>
+
+00:24:32.420 --> 00:24:37.750
+<v Ian Adams>Alright, so yeah, this is basically a card that each time it attacks, it starts stuff in your deck with lightning bolts.</v>
+
+00:24:38.180 --> 00:24:40.950
+<v Blake Rasmussen>Alright, Dave talked a little bit about where this card came from.</v>
+
+00:24:42.250 --> 00:25:12.080
+<v Dave Humpherys>Yeah, well, it's funny, like I, I've actually through the years, like through 10 years and plus now, like there have been many sets like where in paper we've actually like toyed with that idea. Like how, you know, how can we give somebody a lightning bolt, right? Like, you know, maybe even like with stuff like companion, maybe it's like, ohh, if you meet a condition, you could have lightning bolts in your deck. And so many times in the end we're like, Oh no, this, this just seems too hard to get all the pieces together. And so a lot of this stems from some of those earlier designs were like, hey, here's a card where, you know, in a digital format, it's very easy to</v>
+
+00:25:12.360 --> 00:25:25.420
+<v Dave Humpherys>give people light and bolts and, and, and other, you know, as we'll see other memorable iconic cards in the future, certainly we will hope to be doing similar stuff like this where you get to play with some really, you know, nostalgic type of cards.</v>
+
+00:25:26.190 --> 00:25:34.460
+<v Blake Rasmussen>Alright. And Ian, ohh, I did see a question in chat that I think is really pertinent before we dive too far into these. How will people acquire these cards?</v>
+
+00:25:36.270 --> 00:25:45.480
+<v Ian Adams>Uh, so these cards are available in special booster packs that are the Alchemy booster packs. The Alchemy booster packs have the same sort of</v>
+
+00:25:47.810 --> 00:26:15.660
+<v Ian Adams>duplicate protection that we normally have and are tied to the set that they're associated with, so this one is associated with Val. Once you've collected all of the rares from this, you start getting rares from Vow to replace those slots. Once you get all the mythics from this, you get mythics from Val and then once those are once you've tried through both, then you would go back to getting gyms. There are also available for wild cards at the normal rate.</v>
+
+00:26:16.790 --> 00:26:39.260
+<v Blake Rasmussen>All right, Next up we have one of my favorite cars in this this new drop. So absorb energy. It's an instant for one of blue and a blue counter target spell cards in your hand that share a card type with that spell perpetually gain this spell costs one left less to cast. Ian, tell us about perpetually.</v>
+
+00:26:40.630 --> 00:27:10.440
+<v Ian Adams>Uh, so perpetually does a couple fun things. One of the most important things it does really when it comes down to the rules of Magic is it lets us change a card in your hand and have that change survive the card changing zones. Normally in Magic, it's a very firm rule that when a card changes zones, it's becoming new objects and things that you've done to it in hand don't last to the battlefield. This also lets us change a card without your opponent having seen it. They don't need to see</v>
+
+00:27:10.540 --> 00:27:17.170
+<v Ian Adams>there's no reveal and and say, Yep, that's the one that I'm going to be able to cast more cheaply. This keeps that hidden information hidden,</v>
+
+00:27:18.720 --> 00:27:20.990
+<v Ian Adams>uh, which we can really only do digitally.</v>
+
+00:27:22.540 --> 00:27:24.510
+<v Blake Rasmussen>All right, Dave, tell us about the design of this car.</v>
+
+00:27:25.980 --> 00:27:55.650
+<v Dave Humpherys>Yeah, So I guess 11 overlapping theme on cards like this, like first of all, I think perpetually is great. Perpetually has a lot of flexibility and like you can you can continue to just kind of modify your cards ever so slightly changes the way games play a game to game depending on which card, which card in your hand or some other zones affected by these things provides quite a bit of variety from game to game, which is what we're looking for. And also just in terms of other choices we we could make, right. So that it's like in this case, the the cards</v>
+
+00:27:55.730 --> 00:28:17.670
+<v Dave Humpherys>they're getting their costs reduced to sharing a type of what you counter, which isn't, you know, which isn't going to be the same game to game. And like, you know, if you're counting encountering a creature, right, you better, you know, play some creatures in your deck to make sure that you're you're able to get sort of like full value of the the range of things you might do. But overall, like, I feel like the way some digital cards sort of feel like they kind of</v>
+
+00:28:18.430 --> 00:28:33.030
+<v Dave Humpherys>feel like they might otherwise operate in might might lead to like what could be repetitive gameplay. So we, we tried as much as possible to make things like, you know, this card is gonna vary each time you you play it depending on what sorts of other cards are played against it or with it.</v>
+
+00:28:34.480 --> 00:28:54.580
+<v Blake Rasmussen>All right, Next up, another card that says perpetually. This is Begin Anew. This one's pretty splashy. For a green, green and a white white, you get a sorcery that says destroy all creatures. So it's another four man or wrath creature cards in your hand. Perpetually get plus 1 + 1. Dave, tell us about this card.</v>
+
+00:28:56.180 --> 00:29:00.570
+<v Dave Humpherys>Right, so this is sort of the, you know, the the four Manor wrath sort of the</v>
+
+00:29:01.290 --> 00:29:31.160
+<v Dave Humpherys>which can be a really certainly a big staple in a format. I mean this we we put this in green and white, which your colors that don't necessarily want to avoid playing with creatures. So yeah, we we've tried to make make this appealing, enticing, other than just a control deck by putting some of the power in the car to making you want to play a lot of creatures yourself or play, you know, at least some number of creatures to to gain the benefits of the the other stuff, right, That all your stuff is going to get bigger. So it's it's more about, you know, whether this is sideboard card or something main deck that you can</v>
+
+00:29:31.560 --> 00:29:35.130
+<v Dave Humpherys>generate a lot of value and trying to time this the best.</v>
+
+00:29:36.710 --> 00:30:06.920
+<v Blake Rasmussen>All right, Next up we have Ishkanah Broodmother, which has a new keyword on it For three in a green, you get a Legendary creatures spider. We've seen other version of Ishkhan before. This is a 3/5. It's got reach, of course. It says other spiders. You control kit plus 1 + 2, and then it has an activated ability for one and either a black or a green. Exile 2 cards from your graveyard. Draft a card from Mikana brewed Mother's Spellbook. Alright, Ian,</v>
+
+00:30:07.040 --> 00:30:08.080
+<v Blake Rasmussen>what does draft mean?</v>
+
+00:30:09.950 --> 00:30:33.020
+<v Ian Adams>So draft is a mechanic that leverages conjure when you draft. It's very similar to what we did with the Daviel and Jumpstart Historic Horizons where you are given three options from a larger list and you choose 1. And in the case of draft cards by default, but if it's say anything else, that card then goes to your hand</v>
+
+00:30:33.820 --> 00:30:41.560
+<v Ian Adams>bike Gavriel. Each time you draft, you're drafting from the full list. There's no like chipping away at the list until you've only got 1 card left.</v>
+
+00:30:43.130 --> 00:30:47.900
+<v Ian Adams>And yeah, it's it's randomized each time which of the three you get to choose between.</v>
+
+00:30:48.450 --> 00:30:53.610
+<v Blake Rasmussen>All right, we've got Ishkanian's spellbook here, and you may notice a theme.</v>
+
+00:30:55.680 --> 00:31:01.860
+<v Blake Rasmussen>It's it's got some spiders. So Dave, how did you end up with this for Ishkhan's spellbook?</v>
+
+00:31:03.690 --> 00:31:33.310
+<v Dave Humpherys>Right, so I think one of the things I'm most excited about this is just right. This isn't entirely novel like game design space for digital TCGS, but like I do feel like we're doing we're able to do very cool stuff here, especially because we have such a large history and catalog of magic cards that right, like I think we can do very flavorful stuff where like, ohh, the the spell book of this is like we have enough spiders and magic there spider related things, right, like the the prey upon uses art with a spider on it. So yeah,</v>
+
+00:31:33.450 --> 00:32:03.580
+<v Dave Humpherys>it's you know, it's kind of fun in terms of just like thematically there's, there's resonance there, but yeah, then then you just get a lot of variety. It's kind of fun to be playing with some of these cards that don't aren't what you'd normally expect to see on a constructed battlefield that, but that just might be appropriate if you need you need a 5 drop or you need a, you know, a way to boost your creature with a Ragna form or whatever else. So like, it just it creates some very novel play patterns and like, right, each game you're going to you choosing,</v>
+
+00:32:03.680 --> 00:32:19.400
+<v Dave Humpherys>when you use this, you're gonna be choosing from three of these 15. So what you're choosing is going to be different. And yeah, again, as with many of the goals here, it just it's it's allowing for a variety of game play from experience to experience beyond what you'd normally just put in your 60 or 60 plus card deck.</v>
+
+00:32:20.070 --> 00:32:50.000
+<v Blake Rasmussen>All right, Next up we have another familiar legend associated with Innistrad. We have Gitrog Horror of Zhava. So this has a lot of words on it. Let's get going. It is to a black and a green for a 66 legendary creature, Frog Horror. It has menace and at the beginning of each combat, if it is untapped, any opponent may sacrifice a creature. If they do tap it, then</v>
+
+00:32:50.070 --> 00:33:03.970
+<v Blake Rasmussen>seek a land card and put it on the battlefield tapped. Whenever a land enters the battlefield under control, it perpetually gains Black green. Sacrifice this land draw card. Seek Ian. We've seen this before, but it may be new to some players.</v>
+
+00:33:04.880 --> 00:33:10.270
+<v Ian Adams>Yeah, I think this is also our first seek to his own rather than just seeking into your hand.</v>
+
+00:33:11.370 --> 00:33:17.470
+<v Ian Adams>And yet so would seek does is look through your deck, uh, instantly without</v>
+
+00:33:18.180 --> 00:33:29.900
+<v Ian Adams>any, you know, search step by you find a card that matches the given criteria and then put it into your hand, or in this case, puts it into your hand and then on to the battlefield.</v>
+
+00:33:32.400 --> 00:33:43.870
+<v Ian Adams>Seek does not shuffle and moves very quickly and it's in a lot of ways mechanically it's very similar. Reveal cards until you reveal a land, then</v>
+
+00:33:45.290 --> 00:33:49.700
+<v Ian Adams>that being digital, we can sort of skip all of the in between steps and just get the land.</v>
+
+00:33:51.270 --> 00:33:55.610
+<v Blake Rasmussen>Nice date. There's a lot of words on this card. Where? Where did it come from?</v>
+
+00:33:56.590 --> 00:34:26.230
+<v Dave Humpherys>Yeah, I, I think I designed this card actually, if, if I'm getting all my card names right. I think Desecration Demon from way back when everyone was playing mono black or such a bit of the inspiration of this. Just a big, a big monster that your your opponent could keep it Bay, but that they'd be doing so at a reasonably steep cost. Right in that. Yeah, that it was keeping the land. And like, you know, we certainly we tweaked a lot of the things on this, like we, we actually. And in the end, it was only the land that you were seeking out that way</v>
+
+00:34:26.310 --> 00:34:56.420
+<v Dave Humpherys>got this ability. And then like JC Tao was leading like an NFL team for alchemy. That was like, oh, how about, you know, can it right, You know, either he or someone else working on that team was suggesting maybe it can just affect any lands that we're entering the battlefield under your control. And you know, and again, it's just, I think it's really cool that we have the opportunity with sets like these to deliver on stuff that ohh, like, you know, I'm sure there were some number of people that were sad that like we didn't deliver on some favorite legend of theirs from, from whatever world they're playing, we're visiting. And that this gave us</v>
+
+00:34:56.490 --> 00:35:03.310
+<v Dave Humpherys>opportunity to go back and hit on some of those favorite personalities from from from their favorite planes.</v>
+
+00:35:03.970 --> 00:35:28.230
+<v Blake Rasmussen>Alright, we've got one more legend. This one may be a bit more obscure to people, but will nonetheless be recognizable. It's also pretty powerful. Captain Eberhart is A2 mana one and a white 11 Human soldier with double strike that says spells cast from among cards you drew this turn cost 1 less to cast.</v>
+
+00:35:28.900 --> 00:35:38.450
+<v Blake Rasmussen>Spells casts from cards your opponent drew this turn cost one more to cast. Dave, tell us the story behind this card.</v>
+
+00:35:39.910 --> 00:36:10.440
+<v Dave Humpherys>Right so with a lot of these right this is this is exploring the the digital space. You know there there was a lot of explorations many of these end up just being one offs, but something we could certainly revisit as if people really enjoy stuff that's yeah that the turn you you know right this is specifically caring about whether you do that spell this turn. I was definitely trying to make a call back to Miracles in some sense, not not quite as extreme as Miracles, but capturing that vibe from this plane and and then along that just in terms of trying to make this strong enough it</v>
+
+00:36:10.530 --> 00:36:18.470
+<v Dave Humpherys>it made sense to tax your opponent and the sort of an admiring way to that where there's stuff they drew that turn cost cost more instead of less.</v>
+
+00:36:20.510 --> 00:36:21.000
+<v Blake Rasmussen>Alright</v>
+
+00:36:22.550 --> 00:36:49.320
+<v Blake Rasmussen>ohh, Next up we have a pretty cool card if I do say so myself. Something we've never seen before, Patient Zero. So Patient Zero is 1 in a black for a 2 two life link zombie. Nothing special there so far, but the ability says damage isn't removed from creatures your opponents control during cleanup steps. Tell us about the genesis of this card.</v>
+
+00:36:51.520 --> 00:37:12.550
+<v Dave Humpherys>So yeah, I maybe better not try to miss attribute to this. I think Ian actually designed this card, which is kind of great when like when you have people from the arena team helping design stuff because I would never pitch this card because I figured right, it might be it might be too challenging or too much work for a one off card. But I if I'm not mistaken, I think Ian actually designed this card. I did, yeah. The numbers in the keyboard and stuff.</v>
+
+00:37:13.720 --> 00:37:20.540
+<v Ian Adams>Yeah, I, I pitched the card and your reaction was pretty much ohh, I didn't think I'd be allowed to do this. Ohh, good.</v>
+
+00:37:22.680 --> 00:37:38.730
+<v Dave Humpherys>So yeah, I think this card sweet, right? Yeah, it's yeah, definitely right. It it can definitely change the way you'd wanted to change the way the games play here. Like what what other stuff you couple with this kind of having persistent damage? What does persistent damage in Magic like? Yeah, it's kind of a</v>
+
+00:37:39.490 --> 00:37:42.160
+<v Dave Humpherys>cool concept. It's different than what? Whether?</v>
+
+00:37:43.930 --> 00:38:07.870
+<v Blake Rasmussen>Now one thing I want to spend a little bit of time talking about when we hit this card, is it this is a zombie. It's it's a powerful zombie with the unique ability and zombies is a deck you could try to play in standard, but it hasn't really hit. How much are are these alchemy sets? Is this alchemy set being used to improve some of those lower tier archetypes in in standard?</v>
+
+00:38:08.500 --> 00:38:09.750
+<v Blake Rasmussen>Moving to Alchemy, obviously.</v>
+
+00:38:10.870 --> 00:38:29.550
+<v Dave Humpherys>Yeah, it's definitely a hope that the creature to like many, many of the creature types are on relevant tribal, you know, tribal type zombies, spirits where wolves like, yeah, where possible, you know, even on some of the stuff like, you know, it'll be like an Angel cleric to maybe call back to party, right. A lot of this is yeah,</v>
+
+00:38:30.200 --> 00:39:00.340
+<v Dave Humpherys>with whatever tools we have, just giving giving more options to some of the decks that we either suspected or knew had already, you know, were underperforming in the standard environment. Again, it's yeah, we're gonna have to wait and see what happens now. The outcome is still pretty, pretty hard to guess exactly what the meta game would look like. Again, our goal is certainly to have it be divergent from Standard, but it's, you know, it's really hard to know if we went far enough with rebalancings or we'll need to keep doing more. I mean, yeah, like we we definitely want it to not</v>
+
+00:39:00.450 --> 00:39:30.440
+<v Dave Humpherys>be the same old experience for a lot of people. This is all about like, right. I, you know, I, I play, play standard a lot and you know, I like I I've tired of this and I wanna just a different format. And so we, we are trying to provide like really, you know, something that's new, something that will keep evolving. You know, we can do that both by rebalancing and by introducing this digital only content, which in itself, like the digital only content right there, there's not a limited format you're not drafting with is not playing field with it like these are. We are trying to put these at</v>
+
+00:39:30.510 --> 00:40:00.710
+<v Dave Humpherys>competitive rates, right? There's not there's not a lot of fluff here. It's like if, if, if I make a card that's just seriously underpowered, that's not serving really serving any use. Like a bad card here is not doing anything for anyone. Like we're we're trying to put these at levels where they're at least enticing the play it at a competitive level. Or, or if not, at least they're they're doing something for like historic role or something where like, ohh, at least this is super, super fun in some competitive format. If it's not actually.</v>
+
+00:40:00.780 --> 00:40:01.580
+<v Dave Humpherys>Competitive</v>
+
+00:40:03.040 --> 00:40:03.920
+<v Dave Humpherys>or Alchemy?</v>
+
+00:40:06.650 --> 00:40:35.840
+<v Blake Rasmussen>And I just want to point out that the people in chat who are saying that they didn't test this, it might not have been listening earlier. Dave was talking about a future future league, which is their version of testing. And they did have a future future league for league for Alchemy. So no, these were not brain to program ideas that went untested. Next up, we have Forsaken Crossroads, a cool land. So when it enters the battlefield, it enters tapped, sort of.</v>
+
+00:40:36.040 --> 00:40:52.870
+<v Blake Rasmussen>As Forsaken Crossroads enters the battlefield, choose a color. When Forsaken Crossroads enters the battlefield, Scribe one. If you weren't the starting player, you may untap Forsaken Crossroads instead, and then you can add one mana of the chosen color. Dave, tell us about this card.</v>
+
+00:40:54.770 --> 00:41:22.760
+<v Dave Humpherys>Yeah, the the genesis of this comes later, right? You know, I've, I've certainly been to many events that, you know, I I hear all the ways and like which people will like, maybe lament like, ohh, I wish this was a little bit different or that we could somehow address an issue. And somewhere in Magic, one of the things that comes up a fair bit is that they're they're especially at least in some meta games, there can be a pretty big, I guess I'd call like a polarity. There's there's a big difference whether you're on the player, the draw. This this is especially true, You know, the more aggro format maybe is</v>
+
+00:41:24.220 --> 00:41:54.900
+<v Dave Humpherys>where, right, if you're on the play, your win percentage is higher than it is on the draw. I think in some ways that's healthy, but sometimes that that difference can get larger than we think is ideal. So, so it's things like that. I'm like, oh, well, now we're doing digital only designs. How can I like, is there a way to tackle that in digital? And right, like, you know, what makes a digital only design is kind of a murky area like this. This card could exist in paper, but it's, it's, it's a thing to track. Like how well are you going to remember who was on the player draw and you given game</v>
+
+00:41:54.970 --> 00:42:10.150
+<v Dave Humpherys>unless you're writing that down and maybe as a one off, that's fine, one off mechanic that's fine. But like sort of cumulatively, if we made a lot of cards like these, it would be a lot of lot of tracking for paper, whereas in digital, digital can just kind of handle this for you. So</v>
+
+00:42:11.230 --> 00:42:41.410
+<v Dave Humpherys>a lot of the genesis was like, Ohh, look, you know, how, you know, can I make a card that sort of balances the play draw disparity? And that's that's what led to this. Like there, you know, and this set, this is, I think the only card that mentions this. And so a lot of it like I didn't want to make like 10 cards that were caring about play draw. Like I, you know, especially for this first offering, I was trying to explore the space. Let people tell us what, what they liked and what they didn't like. And then we can we can make more of those, right? This is this is like if I'm going to try to make</v>
+
+00:42:41.490 --> 00:43:11.280
+<v Dave Humpherys>content in this play draw thing, the best place to do it I felt was like on a land. So right on a land it's gonna be really easy to get into decks right? That that that that in itself can make a pretty big difference to have something that's kind of like vaguely playing in like kind of a fabled passage sort of power level. So yeah, I'm definitely excited to see see where this goes right. I mean, it is tricky in that this goes in multi colored X and some of the play draws stuff happens the most maybe in monocolored X, but</v>
+
+00:43:11.500 --> 00:43:15.980
+<v Dave Humpherys>I think yeah, again with a lot of this, I think we'll learn a ton from from cards like this.</v>
+
+00:43:16.320 --> 00:43:38.770
+<v Blake Rasmussen>All right, Next up we have a card called Geist Channeler. Geistchanneler is a 1/3 for one in a blue human wizard. When Geistchanneler enters the battlefield, choose an instant or sorcery card in your hand with mana value 3 or greater. It perpetually gains. This spell costs two less to cast, Dave.</v>
+
+00:43:41.820 --> 00:44:05.330
+<v Dave Humpherys>Yeah, I mean, this is, again, this is just kind of a, a fun, fun use of perpetual in terms of Speaking of the earlier question about FL, I guarantee you I didn't write man of value 3 or greater on this card when I designed it. So, right. Again, a lot of this stuff is coming out of people play testing and realizing you can double spell or whatever in in ways that are problematic. So yeah, this this car, it's cool. Fortunately, we have</v>
+
+00:44:06.510 --> 00:44:10.820
+<v Dave Humpherys>nerfed all runs. Epiphany. Umm. Or you know, maybe this would be more of a problem.</v>
+
+00:44:12.120 --> 00:44:42.630
+<v Blake Rasmussen>Alright, And our last preview for the day before we get to that again, notice we've got that Q&amp;A section at the end. I have seen a lot of questions in chat. I have not been writing them down because we've been talking through all of this, but we are going to spend a good amount of time. Normally the show goes till 3:30. If we're still getting good questions at 3:30, we're going to keep going. If we're done with questions by 3:30, then we're done. But we'll we'll keep going. We want to answer a bunch of questions. It's a big new format,</v>
+
+00:44:42.830 --> 00:45:14.290
+<v Blake Rasmussen>a lot of weird things. People have a lot of questions, so we want to make sure that we answer as many of them as possible so you can go ahead and start putting them in chat. It helps me a little bit if you do tag at Magic just so that I can see them, but I will try to get to as many as possible before our after our last card here, Ominous Traveler. So Ominous Traveler is 2 mana for A11 human creature. When Ominous Traveler enters the battlefield, draft a card from Ominous Traveler Spellbook.</v>
+
+00:45:14.400 --> 00:45:25.370
+<v Blake Rasmussen>The card perpetually gains. You may spend mana as we're men of any color to cast a spell, and when you cast this spell, return a creature named Ominous Traveler you control to its owners hand.</v>
+
+00:45:26.780 --> 00:45:28.840
+<v Blake Rasmussen>Dave, tell us about this card.</v>
+
+00:45:30.140 --> 00:45:33.240
+<v Dave Humpherys>Right. I mean, the origin of this card, I think largely came out of</v>
+
+00:45:34.340 --> 00:46:04.240
+<v Dave Humpherys>like, I feel like it when we, when we explore the tropes of like, ohh, what, what is that thing? And then Astrada, like, I feel it's always like a little bit like, ohh, you look on the back to know what it is. And so this is just me trying to like play up some sort of like, Oh, well, you know, you kind of don't know what it is. Like what is this mysterious thing? And right, so that it can, it can put this unknown thing into your hand. And then like, I mean, eventually your opponent does find out what it is when you play that card. And then right, rather than that just happened once, once a game or whatever, we we added the additional text like that, this would then come back to your hand.</v>
+
+00:46:04.310 --> 00:46:15.200
+<v Dave Humpherys>You could do it all again. And um, right. So certainly we can go to the spellbook here. But yeah, the spellbooks pretty much a mix of various and Austrade</v>
+
+00:46:15.840 --> 00:46:21.290
+<v Dave Humpherys>creature type track, you know, the main tribal types, many of which care about others and themselves. So,</v>
+
+00:46:22.130 --> 00:46:41.620
+<v Dave Humpherys>you know, it's, it's, it's pretty powerful if you can keep it going in terms of doing this over and over. Not exactly sure what deck it'll end up in. But the hope was that it it could mix into the decks that are trying to build the tribals type in, either trying to trying to get the the cards that match their tribe, or maybe you end up with kind of a silly mix of hodgepodge</v>
+
+00:46:42.730 --> 00:46:45.340
+<v Dave Humpherys>that is effective if you can keep this going.</v>
+
+00:46:46.230 --> 00:46:46.510
+<v Blake Rasmussen>Alright,</v>
+
+00:46:47.950 --> 00:47:18.040
+<v Blake Rasmussen>cool. Well that is all the previews we had today. Now I will note that there are previews coming Friday, Monday, Tuesday from the following folks. Here's where you can find those previews. So tomorrow we'll get previews from Covert, Go Blue and Amazonian. On Monday, Newmont, Tanami and Cookies will have previews and then on Tuesday MTG Nerd Girl and Ali Eldrazi will round everything</v>
+
+00:47:18.110 --> 00:47:23.960
+<v Blake Rasmussen>off and we will have a card image gallery of course showing off everything along the way. OK,</v>
+
+00:47:24.880 --> 00:47:33.730
+<v Blake Rasmussen>chats going 1,000,000 miles a minute. I'm gonna try to get through some questions. Let's start here.</v>
+
+00:47:34.610 --> 00:47:46.790
+<v Blake Rasmussen>Sort of an arbitrary place. I apologize to everyone who's been putting questions in chat. It's going very fast. Can you play the rebalanced cards in Brawl and Historic Brawl, Ian?</v>
+
+00:47:48.360 --> 00:47:55.460
+<v Ian Adams>Uh, they will be in Historic Brawl because that uses the historic card list. Brawl still uses the standard card list.</v>
+
+00:47:56.530 --> 00:47:56.890
+<v Blake Rasmussen>OK,</v>
+
+00:47:58.170 --> 00:47:58.540
+<v Blake Rasmussen>uh,</v>
+
+00:48:00.450 --> 00:48:07.790
+<v Blake Rasmussen>I saw this question a couple different places. I think we answered it earlier, but let's go over it again. Ian, how will you acquire Alchemy cards?</v>
+
+00:48:09.300 --> 00:48:21.350
+<v Ian Adams>Alchemy cards will be acquired pretty much the exact same way things do normally. About a month after a set comes out, there will be an Alchemy variant of the booster pack for that set that adds Alchemy cards</v>
+
+00:48:22.090 --> 00:48:47.940
+<v Ian Adams>and as your rares and mythics. Most of the time if you have more of those than there were rares and mythics, you start getting rares and mythics from that set that you haven't yet collected. It will also be available with wildcards and acquisition just the same as we normally can. There's also going to be just as a kickoff for the format. Everybody gets a pretty big pile of Alchemy cards to get things started.</v>
+
+00:48:48.120 --> 00:48:48.620
+<v Blake Rasmussen>OK,</v>
+
+00:48:50.340 --> 00:48:55.950
+<v Blake Rasmussen>again, we we touched on this earlier, but I've seen the question multiple times. Will Alchemy cards be historic legal?</v>
+
+00:48:56.970 --> 00:49:01.240
+<v Ian Adams>Yes, as a live format and Alchemy cards go into live formats.</v>
+
+00:49:01.390 --> 00:49:06.280
+<v Blake Rasmussen>Great. Are we planning to rebalance</v>
+
+00:49:07.050 --> 00:49:10.700
+<v Blake Rasmussen>previously banned historic cards in the same way that we did with Omni?</v>
+
+00:49:13.310 --> 00:49:25.450
+<v Ian Adams>Um, Ammath definitely shows that it's on the table. I wouldn't say that I've got like a list in front of me waiting for cards to rebalance, but depending on how this is received and how effective it is and</v>
+
+00:49:26.180 --> 00:49:30.390
+<v Ian Adams>that side of things, uh, it's definitely a tool in our box.</v>
+
+00:49:31.580 --> 00:49:32.230
+<v Blake Rasmussen>Now</v>
+
+00:49:33.500 --> 00:49:33.990
+<v Blake Rasmussen>that I'm</v>
+
+00:49:34.650 --> 00:49:50.910
+<v Blake Rasmussen>giving, I'm doing this question, but I've seen elements of it from other people. What is sort of the philosophy behind between like choosing to rebalance a card and then versus choosing to ban a card when you're talking standard Alchemy area?</v>
+
+00:49:53.120 --> 00:50:23.070
+<v Dave Humpherys>I think, I mean, where possible we're going to look to rebalance cards. I think we've discussed how there, there are some cases if, if a card is iconic, like say we, we have like done a reprint in a set and it's it's a card that would would somehow be problematic. Like, yeah, we we don't want to like rebalance lightning bolt or whatever lightning bolts, lightning bolt, like we're not going to make the do some variant of that, right? Some stuff just too iconic to rebalance and our opinions right there. Again, there's no obvious line on some of that stuff,</v>
+
+00:50:23.140 --> 00:50:33.450
+<v Dave Humpherys>but I think where, where possible, we're going to look to rebalance cards. So that right, so that cards we make in cardio and you can, you can keep playing in the in the formats where they're legal.</v>
+
+00:50:33.530 --> 00:50:44.550
+<v Blake Rasmussen>OK, And now if a card is rebalanced, Evan, will players receive wildcards for it being rebalanced?</v>
+
+00:50:45.960 --> 00:50:54.510
+<v Ian Adams>We do not do wild cards around rebalance, uh, in part because you know in Standard that card continues to be the exact same card it always was.</v>
+
+00:50:55.540 --> 00:51:03.210
+<v Blake Rasmussen>OK and if a card is banned in a non alchemy format but rebalanced in an alchemy format, will they get wild cards?</v>
+
+00:51:04.200 --> 00:51:23.160
+<v Ian Adams>Uh, the ban rules will follow what they are now. Uh, you know, there can already be some complexity around, like the copies you had when a card got banned in standard get refunded, and if you craft more and then it gets banned in Historic, you get refunded for the difference. Those kind of rules all apply the same way to Alchemy.</v>
+
+00:51:23.380 --> 00:51:23.750
+<v Blake Rasmussen>OK</v>
+
+00:51:25.440 --> 00:51:25.620
+<v Blake Rasmussen>who?</v>
+
+00:51:30.560 --> 00:51:41.780
+<v Blake Rasmussen>Where can I use the original version of a card on arena? So using this because chariot as an example, if I wanna play the version and makes 2 cats, where do I go to play that?</v>
+
+00:51:43.150 --> 00:51:46.340
+<v Ian Adams>Uh, you can do that in standard and I,</v>
+
+00:51:47.920 --> 00:52:08.970
+<v Ian Adams>I believe direct challenge will let you use the original odd rebalance versions of cards. I don't, I am not in charge of ban lists for individual formats, but that's not part of what happens while you're playing Magic, which is said is what I'm in charge of. But I believe Direct Challenge will still let you use those cards.</v>
+
+00:52:10.710 --> 00:52:41.760
+<v Blake Rasmussen>I, I'm gonna just think acknowledge this question, even though we don't really have anything new today. A lot of people asking about Pioneer, why, why this instead of Pioneer, etcetera, etcetera. Pioneer is still a thing that the team wants to do. It is in the, we'll say distant future. It's, it's, there's no timeline or anything like that. It is still something the team is working towards. You could see some of that with Jumpstart Historic Corazones, if I'm thinking correctly, where a certain percentage of the cards</v>
+
+00:52:41.860 --> 00:52:55.110
+<v Blake Rasmussen>were put in because they were part of the Pioneer format. The team is working towards it, it's just not like now. And it's also they're they're not the same resources. Exactly.</v>
+
+00:52:55.640 --> 00:53:05.930
+<v Ian Adams>Yeah, yeah. I think one of the things people might not understand is if I said right when we started working on Alchemy, let's put all of these resources on Pioneer, you would not be looking at Pioneer this year.</v>
+
+00:53:06.840 --> 00:53:09.730
+<v Ian Adams>You would probably not be looking at Pioneer next year,</v>
+
+00:53:10.780 --> 00:53:12.160
+<v Ian Adams>but you can't play Alchemy now.</v>
+
+00:53:12.800 --> 00:53:18.290
+<v Ian Adams>That's something we were able to finish within the year and then give you new gameplay and new</v>
+
+00:53:19.490 --> 00:53:21.330
+<v Ian Adams>got a new experiences.</v>
+
+00:53:23.050 --> 00:53:29.430
+<v Blake Rasmussen>All right, how will alchemy work with constructed ranking?</v>
+
+00:53:31.600 --> 00:53:37.550
+<v Ian Adams>Uh, I believe ranked alchemy, like historic and standard all uses the same ranking.</v>
+
+00:53:39.030 --> 00:53:46.680
+<v Blake Rasmussen>So if I play a match of Historic, then a match of Standard, then a match of Alchemy, that will all contribute to the same constructed ranking.</v>
+
+00:53:47.540 --> 00:53:47.710
+<v Ian Adams>Yep.</v>
+
+00:53:48.470 --> 00:53:49.120
+<v Blake Rasmussen>Alright,</v>
+
+00:53:51.470 --> 00:54:00.590
+<v Blake Rasmussen>sorry chat it's Chad is moving quite fast still so I am trying to keep check captcha Yeah catch up and make sure I'm getting</v>
+
+00:54:01.800 --> 00:54:05.800
+<v Blake Rasmussen>a good broad stroke of all of the</v>
+
+00:54:08.620 --> 00:54:21.390
+<v Blake Rasmussen>questions. OK Will so now they're asking if you rebalance an alchemy only card like Geist channel art as they say, will there be a wild card refund?</v>
+
+00:54:23.610 --> 00:54:24.020
+<v Ian Adams>Uh,</v>
+
+00:54:25.220 --> 00:54:27.560
+<v Ian Adams>that is not the plan right now,</v>
+
+00:54:29.150 --> 00:54:36.700
+<v Ian Adams>but I will again go back to me being not being the total expert on outside the playing arena part of the game, OK.</v>
+
+00:54:41.160 --> 00:54:45.350
+<v Blake Rasmussen>Something something we haven't gotten to yet. So under under consideration, but we don't know.</v>
+
+00:54:46.630 --> 00:54:47.240
+<v Blake Rasmussen>Cool,</v>
+
+00:54:49.990 --> 00:55:00.290
+<v Blake Rasmussen>I'm seeing this question asked a couple different ways. So rebalanced cards. If you are playing draft or sealed a limited format, would you see the rebalanced version or the original version?</v>
+
+00:55:01.790 --> 00:55:09.480
+<v Ian Adams>Draft and sealed our paper formats and they will match paper formats. They will be just like what you would play walking into an LGS,</v>
+
+00:55:10.960 --> 00:55:12.760
+<v Ian Adams>right? No rebalanced cards there.</v>
+
+00:55:12.950 --> 00:55:17.560
+<v Blake Rasmussen>So all the things that you can play in paper are going to continue to match paper.</v>
+
+00:55:18.440 --> 00:55:18.640
+<v Ian Adams>Yep.</v>
+
+00:55:19.290 --> 00:55:19.570
+<v Blake Rasmussen>OK.</v>
+
+00:55:23.010 --> 00:55:28.180
+<v Blake Rasmussen>OK. So a couple questions again about the draft mechanic.</v>
+
+00:55:29.890 --> 00:55:34.150
+<v Blake Rasmussen>Why don't we just, why don't you, why don't you just go over again how the giraffe mechanic works again?</v>
+
+00:55:35.090 --> 00:55:48.600
+<v Ian Adams>Sure. Uh, if you've played with the Devil card from Jumpstart Historic Horizons, it's very similar to that. You cards that allow you to draft have a spellbook. It is a list of I believe generally 15 cards.</v>
+
+00:55:49.190 --> 00:55:50.320
+<v Dave Humpherys>For this that it's all 15.</v>
+
+00:55:51.380 --> 00:56:01.850
+<v Ian Adams>Yeah, uh, you are randomly select three of them and from those three you choose the card and that card goes into your hand.</v>
+
+00:56:03.580 --> 00:56:03.930
+<v Ian Adams>As</v>
+
+00:56:04.740 --> 00:56:18.650
+<v Ian Adams>you can see with that seat card that goes on to the battlefield. You know, other things could potentially happen through drafted card, but right, the default behavior is you draft it and it goes into your hand. Each time you draft, you're looking at the full list of 15 cards.</v>
+
+00:56:19.890 --> 00:56:25.950
+<v Ian Adams>Uh, there's no due protection or anything. We just each time we grab three from the list, we show you that 3.</v>
+
+00:56:26.750 --> 00:56:27.570
+<v Blake Rasmussen>Alright.</v>
+
+00:56:27.710 --> 00:56:32.460
+<v Dave Humpherys>Your opponent doesn't know what it is unless the card does so or something. OK.</v>
+
+00:56:34.420 --> 00:56:39.020
+<v Blake Rasmussen>Ian will the Alchemy booster pack cost the same as a regular booster pack?</v>
+
+00:56:42.170 --> 00:56:49.610
+<v Ian Adams>I haven't asked. I believe so it's the same number of cards. I believe there will be exactly like regular booster packs, but</v>
+
+00:56:52.290 --> 00:56:52.740
+<v Ian Adams>I.</v>
+
+00:56:53.490 --> 00:57:23.560
+<v Blake Rasmussen>So I'll, I will note that in approximately 3 minutes, we have a bunch of content going up on daily MTG, which I probably should have said earlier that's going to have all the details. So literally 3 minutes. It is currently 327 at 3:30. We're going to have a couple articles that'll give Alchemy format overviews. They'll talk about things like cost and direct implementation, all that sort of stuff. There's a state of the game that will be going up. So there's going to be a lot of details in those</v>
+
+00:57:23.640 --> 00:57:37.520
+<v Blake Rasmussen>articles. So if there's anything that Ian or Dave or myself can't answer right here, I highly check out. I highly recommend you check out those articles and they may have the answers that you are looking for.</v>
+
+00:57:43.230 --> 00:57:51.940
+<v Blake Rasmussen>Wet when will we get previews for Kamigawa? You know what, at the end of the show I will actually tell you when that is going to happen. That'll, that'll be part of my sign off.</v>
+
+00:57:54.540 --> 00:58:02.340
+<v Blake Rasmussen>I think we touched on this, but we'll reiterate it. Ian, are there any plans on separating the ranked letters?</v>
+
+00:58:03.890 --> 00:58:31.090
+<v Ian Adams>Uh, there aren't plans on separating ranked ladders right now. I understand why some people want them to be separated, especially if you're just jumping into a new format. Doesn't always feel great to if you've really ranked up in standard. Jumping into historic where you don't feel like you've got a platinum to your deck is pretty intimidating. At the same time, we've gotten a lot of feedback that people want to work toward the better prices at the top of the ladder,</v>
+
+00:58:31.840 --> 00:58:39.490
+<v Ian Adams>and forcing them to start over again was not something that was that made sense to us.</v>
+
+00:58:41.760 --> 00:58:42.230
+<v Blake Rasmussen>Alright</v>
+
+00:58:44.420 --> 00:58:56.060
+<v Blake Rasmussen>Dave, this is I think is a question for you. So why? Why only do 5? The question is why only 5 minor buffs? Why not more? There are lots of cards that aren't played.</v>
+
+00:58:58.470 --> 00:59:28.300
+<v Dave Humpherys>Ohh, I think the main answer is we don't sort of want to overwhelm people with like a bunch of cards behaving in ways that you're not used to from paper. Like, you know, like we, we could change, yeah, dozens or, you know, hundreds of cards at some point right there. There's something to be said just for familiarity of how cards work. If we if we change too much stuff, especially at launch, I think that could alienate a lot of players. I think we do very much have an interest in going back.</v>
+
+00:59:28.370 --> 00:59:58.350
+<v Dave Humpherys>I'm looking at like, say like venture into a dungeon or something where like, you know, this, this is not something that's done anything and constructed what are like, you know, a handful of changes just to like venture into a dungeon that we can make to make that a more competitive mechanic. But yeah, it launched. We kind of just did it, did it, did a sampling of things. We definitely do want to go back. And you know, I think anytime we're making changes, we're going to be looking for opportunities to buff stuff.</v>
+
+00:59:58.430 --> 01:00:14.580
+<v Dave Humpherys>A lot of it was yeah, good does not really wanting to be changing too much at once in that respect, especially when we're releasing 60 that are gonna otherwise, you know, people need to learn and are gonna change the format away from from standard, which is kind of the closest comparison point.</v>
+
+01:00:14.930 --> 01:00:15.410
+<v Blake Rasmussen>OK,</v>
+
+01:00:17.570 --> 01:00:33.680
+<v Blake Rasmussen>Ian, I think this questions for you and you may or may not be able to answer it, but we'll give it a go. Arena already has cards that are only legal in best of 1 Standard, so the Arena standard guards. Will those cards also be available for play in Alchemy</v>
+
+01:00:34.650 --> 01:00:37.520
+<v Blake Rasmussen>and will they be best of three legal in Alchemy?</v>
+
+01:00:39.070 --> 01:00:49.790
+<v Ian Adams>I know, I know the answer to one part of that question. Unfortunately, I know that those cards will be playable in Alchemy. OK, that I can say for certain.</v>
+
+01:00:51.370 --> 01:01:00.550
+<v Ian Adams>Don't know if they're legal and best of three, I would guess yes, but I don't want to promise it. And then beyond that, we get into real cloudy areas for me where?</v>
+
+01:01:02.560 --> 01:01:04.070
+<v Blake Rasmussen>Sure there.</v>
+
+01:01:04.080 --> 01:01:05.210
+<v Ian Adams>Are in that article.</v>
+
+01:01:05.360 --> 01:01:08.110
+<v Blake Rasmussen>There are, believe it or not, limits to Ian's knowledge</v>
+
+01:01:10.250 --> 01:01:25.560
+<v Blake Rasmussen>when improving or making cards worse. This is for Dave I think. What formats are you considering? And does how good a card is in Historic Brawl matter if they are legal there as well?</v>
+
+01:01:27.800 --> 01:01:57.710
+<v Dave Humpherys>I mean, we try to take into account all the formats as much as we can. I mean, again, you are referring to the FL testing. The FL testing was focused on Alchemy, especially since that's the new thing here. So, you know, much like paper, like a lot of our FL testing focuses on standard here. Much of our testing as it relates to the new content was focused on Alchemy itself. But you know, so that's not to say like a lot of the rebalancing, we're certainly considering historic every every</v>
+
+01:01:57.780 --> 01:02:19.160
+<v Dave Humpherys>change we're making, we're considering historic and we're also considering historic Brawl. Again, just in terms of like, you know, how much expertise any of the individuals working on that have with those formats is going to vary a lot to a lot. But we do try to ask people around the around the teams like if they have any input or concerns on any of these changes for all the various formats.</v>
+
+01:02:20.980 --> 01:02:21.650
+<v Blake Rasmussen>Um,</v>
+
+01:02:22.590 --> 01:02:53.170
+<v Blake Rasmussen>I, so I want to acknowledge a whole string of questions that are about economy, economy questions. Economy is not exactly Ian's area. So we're not going to dive into it today because as you like, he was, he wasn't sure on the price of booster packs and, and that sort of thing. So I don't want to put Ian on the spot and ask him a bunch of economy questions. We definitely recognize those are important to all of you and I personally owe you all</v>
+
+01:02:53.270 --> 01:03:17.730
+<v Blake Rasmussen>a show where we do talk about the arena economy as a whole. That is not this show. So but I do want to acknowledge, for example, these are brain pry asked a really good question about the economy and and and pressures on wild cards and that sort of thing. There are good questions. We just don't have anyone on the show today that has that area of expertise to really dive into that. But we do owe you a show on that topic.</v>
+
+01:03:21.450 --> 01:03:22.560
+<v Blake Rasmussen>Let's see,</v>
+
+01:03:26.190 --> 01:03:26.960
+<v Blake Rasmussen>um,</v>
+
+01:03:31.690 --> 01:03:57.080
+<v Blake Rasmussen>I will not forget about when we, you know, OK, it is, it is 333. And though we are gonna keep asking questions, I know a lot of people think of this show as a show that ends at 3:30. So I'll talk about Comic Gobble real quick. So Weekly MTG will be off next week, but we will have one more show before the year is out. On December 16th. We will have a a day to talk about Kamigawa.</v>
+
+01:03:58.390 --> 01:04:15.550
+<v Blake Rasmussen>We are going to show off some cards, we're going to talk about the set and we'll talk about the whole all the beats where the debut is, all the dates. I'm kind of stumbling through that. But December 16th is the answer that you're looking for when you're going to learn more about Kamigawa.</v>
+
+01:04:17.820 --> 01:04:32.940
+<v Blake Rasmussen>While we're on that topic, any information about organized play? Not today, but I will tell you that I have literally started writing an article. So be aware that we are working on it, but not today and not before the holidays.</v>
+
+01:04:34.590 --> 01:04:35.070
+<v Blake Rasmussen>OK,</v>
+
+01:04:36.280 --> 01:04:37.780
+<v Blake Rasmussen>let's see.</v>
+
+01:04:43.330 --> 01:04:46.490
+<v Blake Rasmussen>So there's a question that kind of gets</v>
+
+01:04:47.460 --> 01:04:59.870
+<v Blake Rasmussen>is kind of getting asked over and over again and I'm going to try to take a stab at answering it. So there's versions of this. Will we be able to play traditional historic again or is it completely gone with these digital cards?</v>
+
+01:05:02.310 --> 01:05:32.200
+<v Blake Rasmussen>I, there's, there's a couple things in there that seem to be misunderstandings. So traditional historic has been using digital cards already. Historic has digital only cards in it and has for a bit now. Additionally, historic has always been envisioned as a digital first format. When we, I know because I wrote the article when we launched historic, we, we put it as a digital first format. It is not</v>
+
+01:05:32.280 --> 01:06:02.200
+<v Blake Rasmussen>format that is, that exists in paper, the dividing lines. So Historic Anthologies insert cards into the format in different ways. There are those digital cards, digital only cards that exist from Jumpstart Historic Horizons. This isn't even the first time that we have changed and rebalanced cards for Historic because we rebalance some cards from Jumpstart Historic Horizons. So I understand that this</v>
+
+01:06:02.280 --> 01:06:15.560
+<v Blake Rasmussen>is definitely, it feels like a bigger change for Historic than it necessarily is. Certainly some cards are being rebalanced and that will affect some decks. You know all rents Epiphany is played in Historic, for example,</v>
+
+01:06:16.740 --> 01:06:29.570
+<v Blake Rasmussen>and and there are a couple other cards on this list that see see some play. Omnipath is the biggest one, but you're going to get to play Arnath now instead of not getting to play Ammath at all. So.</v>
+
+01:06:30.710 --> 01:06:31.540
+<v Dave Humpherys>Aspirin and stuff.</v>
+
+01:06:31.550 --> 01:06:34.510
+<v Blake Rasmussen>Too. Yep. Yeah, absolutely. So</v>
+
+01:06:35.610 --> 01:06:46.880
+<v Blake Rasmussen>this is sort of, this is really just a ramping up of what historic has always been rather than a change, even though I understand emotionally it doesn't necessarily feel that way.</v>
+
+01:06:48.280 --> 01:06:49.200
+<v Blake Rasmussen>Let's see.</v>
+
+01:07:00.250 --> 01:07:01.360
+<v Blake Rasmussen>Hmm. OK,</v>
+
+01:07:04.400 --> 01:07:15.670
+<v Blake Rasmussen>Dave, here's a question for you. You, like me, have been around for a while. So you remember that cards used to be restricted to one copy instead of banning. Why do we not do that anymore?</v>
+
+01:07:18.110 --> 01:07:22.620
+<v Dave Humpherys>I, I think the main reason is just that creates a,</v>
+
+01:07:24.300 --> 01:07:53.750
+<v Dave Humpherys>an imbalance in games when the person draws that one card, right? Like if again, that, that, that works clearly for at least one of our formats. But right. If, if we have a card that just for whatever reason we put out too strong, like say I'm the original owner, there's something if, if somebody, if one of the players draws that card on the other one doesn't, there's just a big disparity and how strong each of those players draws is going to be. And it's, it's, we do talk about stuff somewhat in that space from time to time, but I, I feel like overall</v>
+
+01:07:55.290 --> 01:08:00.220
+<v Dave Humpherys>that that's just not the solution that we see is creating the most fun and fair game play.</v>
+
+01:08:03.400 --> 01:08:11.100
+<v Blake Rasmussen>How often this is for you, Ian? How often will cards be changed or added into Alchemy?</v>
+
+01:08:12.880 --> 01:08:21.920
+<v Ian Adams>Uh, cards will be added with the release of each premier set. About a month later, we will do an Alchemy drop that adds, as we said, about 30 cards each time</v>
+
+01:08:22.800 --> 01:08:27.190
+<v Ian Adams>after this initial drop of 63. Uh, as far as changes,</v>
+
+01:08:28.290 --> 01:08:28.990
+<v Ian Adams>um,</v>
+
+01:08:30.070 --> 01:08:39.240
+<v Ian Adams>the scope right now is really intended to be more along the lines of like BNR announcement where we'll be watching the format. I think we'll be</v>
+
+01:08:40.090 --> 01:08:47.700
+<v Ian Adams>freer with it than it be in our announcement. Like I think we'll be quicker to move on, making a card that's</v>
+
+01:08:49.590 --> 01:08:52.900
+<v Ian Adams>maybe not crushingly good, but just not fun to play against</v>
+
+01:08:53.780 --> 01:09:05.580
+<v Ian Adams>changes around stuff like that a little bit more quickly. But it will be like BNR in that it's not something that we have a rigid schedule for. When we see the need for it, we'll make the call.</v>
+
+01:09:06.760 --> 01:09:13.600
+<v Dave Humpherys>Yeah. I, I do, I, I do see us like every month, month and a half. Like I, I think we will be looking to</v>
+
+01:09:14.250 --> 01:09:17.820
+<v Dave Humpherys>mix stuff up if we feel it needs to, to have that churn. Yeah.</v>
+
+01:09:20.350 --> 01:09:31.320
+<v Blake Rasmussen>Umm let's see, will there be a way to get alchemy packs as part of the battle pass and event rewards in this? Might not be your area, but.</v>
+
+01:09:32.290 --> 01:09:38.220
+<v Ian Adams>I happen to know the answer to this one. Great. I was in a meeting where he got talked about, uh, it's, it's not my expertise, but</v>
+
+01:09:39.470 --> 01:09:46.290
+<v Ian Adams>at least for the remainder of Vow, alchemy packs are not being. Nothing's being done to the the mastery pass. OK,</v>
+
+01:09:47.610 --> 01:09:51.130
+<v Ian Adams>Future decisions are future decisions that will be announced when</v>
+
+01:09:51.830 --> 01:09:55.010
+<v Ian Adams>future Battle Mastery Passes are shown off.</v>
+
+01:09:55.990 --> 01:09:56.420
+<v Blake Rasmussen>Alright,</v>
+
+01:09:58.210 --> 01:10:00.010
+<v Blake Rasmussen>uh, let's see</v>
+
+01:10:02.640 --> 01:10:11.380
+<v Blake Rasmussen>Ian. Will historic still get historic anthologies? I like getting iconic cards from paper formats and non area sets.</v>
+
+01:10:12.520 --> 01:10:24.870
+<v Ian Adams>Yeah, there's nothing about this that takes away from the possibility of historic anthologies or from the possibility of remastered sets, things like that. None of that is suddenly off the table.</v>
+
+01:10:26.310 --> 01:10:26.960
+<v Ian Adams>Uh,</v>
+
+01:10:27.930 --> 01:10:28.260
+<v Ian Adams>so</v>
+
+01:10:28.980 --> 01:10:30.080
+<v Ian Adams>those are all still</v>
+
+01:10:31.680 --> 01:10:34.770
+<v Ian Adams>things that we like doing and want to be able to do.</v>
+
+01:10:35.120 --> 01:10:35.620
+<v Blake Rasmussen>Alright</v>
+
+01:10:36.840 --> 01:10:46.250
+<v Blake Rasmussen>Dave, are you going to use rebalancing cards to nerf decks instead of banning them at a B&amp;R for formats like Historic?</v>
+
+01:10:48.980 --> 01:10:55.840
+<v Dave Humpherys>For historic, For historic, yes, I I think we would very much try to rebalance stuff instead of banning stuff. Yeah,</v>
+
+01:10:56.960 --> 01:10:59.290
+<v Dave Humpherys>not sure if that format is trying to get other stuff right</v>
+
+01:11:00.820 --> 01:11:16.870
+<v Dave Humpherys>each. Yeah. I mean, in terms of paper formats, I mean, we're gonna we're gonna make the best decisions for paper formats that we think are the best decisions for paper formats 3 kind of regardless of what we're doing here. I mean, I on the bright side, I think Alchemy does right. We get to see what happens with some of these changes in Alchemy. We get to see</v>
+
+01:11:17.690 --> 01:11:35.640
+<v Dave Humpherys>like if a card's been nerfed, we get to learn from Alchemy what the format might look like more with that card not in the environment. Does that look better? It might, might help us inform our BN our decisions. But we're gonna, we're still gonna make the decisions that are best for tabletop, you know, based on, based on the tabletop format.</v>
+
+01:11:36.710 --> 01:11:37.150
+<v Blake Rasmussen>OK,</v>
+
+01:11:40.940 --> 01:11:47.650
+<v Blake Rasmussen>let's see. I'm not anyone who's not seeing their question answered. I I'm not</v>
+
+01:11:48.340 --> 01:11:51.490
+<v Blake Rasmussen>ignoring you necessarily. I'm either missing it</v>
+
+01:11:52.910 --> 01:12:03.660
+<v Blake Rasmussen>or we may have answered it earlier. And I wanna try to get as to as many new questions as possible as well as the ones that are are specifically about Alchemy</v>
+
+01:12:05.540 --> 01:12:11.400
+<v Blake Rasmussen>here. We'll try this. Dave, what happens if you rebalance a card and it becomes rebroken?</v>
+
+01:12:13.050 --> 01:12:36.640
+<v Dave Humpherys>And we'd rebalance it again. At least that's that's my first answer. Yeah, I think yeah, like there there is a chance we'll overshoot or undershoot or I mean, yeah. I mean, even if we like over nurse something, we we might take a tactic of trying to buff it, you know, a little bit back more towards, you know, realizing we've like we've just completely taken this card out of the meta game and didn't mean to nerf it that much. So, yeah, I, I think</v>
+
+01:12:37.940 --> 01:13:07.630
+<v Dave Humpherys>going back to the earlier question, like why did, why didn't we buff more cards? I mean, I, I do feel like there, there is a mental tax on people if we're, we're changing too much stuff like I don't, we don't want to just keep changing cards like, ohh, which, you know, which version is this? I'm losing track, right? We're going to try to do this in a responsible way, where right, that our players are going to be able to keep track of what's going on. But yeah, if, if we break something, you know, if, if like, you know, take on Nathan example, if Somnath is still broken, then we'll change Somnath again. We</v>
+
+01:13:07.770 --> 01:13:36.240
+<v Dave Humpherys>at least that would be the goal. We might I, I think there are worlds in could speak to this more maybe, but I think there are worlds in which if like it's immediately broken or if any of these new alchemy cards are immediately broken, we like would potentially just suspend them for a period of time while we have time to reintroduce a rebalance card, right? That that that might be easier than rather trying to rebalance the card quickly. We could just suspend it until until we could come up and and have the time to think about what we'd want the new card to look like.</v>
+
+01:13:38.160 --> 01:14:00.290
+<v Blake Rasmussen>Ian, this next question is going to be for you. I think it's got a little misunderstanding of how the wild card rebates work, but I'll I'll read it directly. If a previously banned card such as Somnath is rebalanced and unbanned, do we receive the copies of the card back if we were previously refunded the wild cards?</v>
+
+01:14:02.040 --> 01:14:05.360
+<v Ian Adams>So if you were refunded wild cards for math, you still have it.</v>
+
+01:14:06.350 --> 01:14:17.360
+<v Ian Adams>We we never take your cards away. That's that's a hard and fast rule. When we give wild cards back, you keep the cards if you want to play it in direct challenge, if you are</v>
+
+01:14:18.710 --> 01:14:30.740
+<v Ian Adams>big, if you're playing Gladiator and you've got a different band list from the mainline list, those cards all still work. You can do with them what you will. So if we unban a card, you always had it.</v>
+
+01:14:32.970 --> 01:14:33.850
+<v Blake Rasmussen>All right.</v>
+
+01:14:40.970 --> 01:14:45.840
+<v Blake Rasmussen>In Historic Brawl, will we have to play the rebalanced cards? Can we use the original?</v>
+
+01:14:48.680 --> 01:14:54.100
+<v Ian Adams>Historic Brawl should be using the Historic Legality list, which would mean rebalanced cards.</v>
+
+01:14:54.380 --> 01:15:04.510
+<v Blake Rasmussen>OK, will the rebalanced OMAF show up in normal Zendikar rising boosters? It currently doesn't do to the standard banning.</v>
+
+01:15:06.170 --> 01:15:19.520
+<v Ian Adams>Uh, while Zendikar Rising is in standard cards that are banned in standard, she don't show up in the booster until you've collected every other card of the same rarity. Once Zendikar Rising rotates out of standard,</v>
+
+01:15:21.020 --> 01:15:27.100
+<v Ian Adams>that just becomes a normal mythic for a not in standard set and</v>
+
+01:15:27.820 --> 01:15:32.120
+<v Ian Adams>uh, would go back to being in the boosters without having collected all the other mythics.</v>
+
+01:15:32.590 --> 01:15:41.650
+<v Blake Rasmussen>OK, can I use the original cards for direct challenge decks? Ian said he earlier that he believes yes.</v>
+
+01:15:42.290 --> 01:15:43.550
+<v Blake Rasmussen>That is not 100%.</v>
+
+01:15:44.870 --> 01:15:49.040
+<v Ian Adams>Hopefully the articles that we posted at 3:30 have the answer to that question.</v>
+
+01:15:49.110 --> 01:16:03.310
+<v Blake Rasmussen>Yeah, we'll do it. We'll do another call out like the the article should be up and visible right now on dailymtg.com. They have a ton of detailed information in there. Definitely read those. Definitely check them out. They will give you more information,</v>
+
+01:16:04.700 --> 01:16:05.530
+<v Blake Rasmussen>Papa.</v>
+
+01:16:09.330 --> 01:16:09.780
+<v Blake Rasmussen>Alright,</v>
+
+01:16:11.590 --> 01:16:20.080
+<v Blake Rasmussen>thank you for hanging around longer to give clarity. Absolutely happy to. What will happen if you buff a card for Alchemy? Lost it ready to go.</v>
+
+01:16:21.480 --> 01:16:24.080
+<v Blake Rasmussen>Alright, I think we're that question was going.</v>
+
+01:16:25.320 --> 01:16:38.050
+<v Blake Rasmussen>I'm trying to pause chat and read but I flipped it. What happens if you buff a card from alchemy but then it becomes too strong? I think was when that question was going. Sorry to that person, I I missed the last part of your question.</v>
+
+01:16:40.470 --> 01:16:48.820
+<v Dave Humpherys>Yeah, we, we would then, right? We we we would then I don't know either. Maybe just revert the card to the normal card or try to try to find something that a lower power level.</v>
+
+01:16:49.480 --> 01:16:50.040
+<v Blake Rasmussen>OK,</v>
+
+01:16:52.600 --> 01:16:53.170
+<v Blake Rasmussen>um.</v>
+
+01:16:54.380 --> 01:16:54.710
+<v Dave Humpherys>I sent.</v>
+
+01:16:57.190 --> 01:16:57.760
+<v Blake Rasmussen>OK.</v>
+
+01:16:59.450 --> 01:17:07.370
+<v Blake Rasmussen>Here's another question and we'll see what producer Sean Sammy, how will multiple versions of a card appear in the collection? Great question, Ian.</v>
+
+01:17:09.040 --> 01:17:33.160
+<v Ian Adams>Um, they depends on what format you're filtering for as your deck building. When you're deck building, you get to choose your format and based on which one you've chosen, that's what you'll see when you open a pack. You see the cards kind of stacked on each other. So the standard version of the card will be up in front, and the Alchemy version will be behind it, and you can mouse over both to see,</v>
+
+01:17:33.910 --> 01:17:34.270
+<v Ian Adams>uh,</v>
+
+01:17:35.110 --> 01:17:36.040
+<v Ian Adams>both versions.</v>
+
+01:17:36.230 --> 01:17:41.460
+<v Blake Rasmussen>OK, and I believe the article may have some actual pictures of the way that looks.</v>
+
+01:17:43.090 --> 01:17:47.560
+<v Blake Rasmussen>And then Producer Sean sent me this so we can confirm Ian was correct</v>
+
+01:17:48.590 --> 01:18:11.730
+<v Blake Rasmussen>from the article. Again, I recommend you definitely go check this out because it has all these great answers. Players will be able to purchase Alchemy boosters either individually for 1000 gold or 15 for 3000 gems, the same price as Standard set boosters. There is also a special Alchemy bundle containing Alchemy Boosters that will be available for 3000 gems or 15,000 gold. Limit one purchase per player.</v>
+
+01:18:17.080 --> 01:18:40.180
+<v Blake Rasmussen>Alright, here's an interesting question. If a card is made worse for standard, is there any chance the version goes back to the original after it rotates out of standard? So let's take Chariot for example. While Chariots in standard it is rebalanced to these single cat crew 2 when it rotates. Would we consider on rebalancing it?</v>
+
+01:18:42.490 --> 01:19:11.790
+<v Dave Humpherys>Yeah, that's, that's an excellent question. I'm not sure how much we've talked about it. I I do think that's something that we would look at. Yeah, right. Like if in many ways, a lot of the changes we're making, the main, the primary motivator is making work in a, you know, a format that's similar to standard in a power level that's similar to standard. So once they're not in Standard, yeah, I think we could definitely look at right, Yeah, like a Secas Chariots totally fine as a card in historic</v>
+
+01:19:11.890 --> 01:19:20.730
+<v Dave Humpherys>and we could look at having it behave that way once once it's no longer part of the Alchemy format. It's a good question. I don't think we've talked about it a lot.</v>
+
+01:19:21.450 --> 01:19:38.300
+<v Blake Rasmussen>OK, great. OK, here's the end of that question that I missed. Thanks. Thanks for sharing it again. Arbitrary choice. OK, so you rebalance a card or actually no. What if a card is fine in the Alchemy format but too strong in Historic?</v>
+
+01:19:43.060 --> 01:20:01.200
+<v Ian Adams>Uh, if we ran into that situation, we would have, I mean, it's, it's not that different from where we are now where our card might be fine and standard and too powerful and an eternal format because of card interactions. And we've got a number of tools to deal with that.</v>
+
+01:20:02.760 --> 01:20:06.810
+<v Ian Adams>A rebalance that happens in one live format applies to all formats, so</v>
+
+01:20:07.950 --> 01:20:08.360
+<v Ian Adams>there's a</v>
+
+01:20:09.500 --> 01:20:18.910
+<v Ian Adams>that's a possibility, uh, suspending in historic until we can rebalance. Their bands are on the table. It's</v>
+
+01:20:20.010 --> 01:20:26.570
+<v Ian Adams>have a bunch of choices and it's going to be very context dependent on which tool we use to address the problem.</v>
+
+01:20:27.660 --> 01:20:29.730
+<v Ian Adams>What's the card? What's the problem?</v>
+
+01:20:31.370 --> 01:20:38.420
+<v Dave Humpherys>Yeah, I mean, I certainly could see us trying to rebalance the card in a different way to address the issue and historic, for example.</v>
+
+01:20:38.590 --> 01:21:01.320
+<v Blake Rasmussen>All right, we've also late entrance to the question answering party, Jay Parker sending me a bunch of answers that we didn't quite have the answers to. So chat, if you stuck around, you're going to be rewarded. We have a couple answers that we couldn't quite answer before. OK, so one direct challenge will offer people the options to use rebalanced</v>
+
+01:21:01.520 --> 01:21:24.470
+<v Blake Rasmussen>or non rebalanced cards. So for you gladiator fans out there, you can use rebalanced or non rebalanced cards or just, you know, direct challenge fans. Booster packs are the same price which we talked about. The Arena only cards are playable in both best of 1 and best of three in Alchemy.</v>
+
+01:21:27.000 --> 01:21:37.380
+<v Blake Rasmussen>And then Jay also says for the question, we just talked about, if a card is fine and Alchemy but too strong and historic, it will likely be suspended or banned as normal.</v>
+
+01:21:40.310 --> 01:21:41.400
+<v Blake Rasmussen>Great. Thanks, Jay.</v>
+
+01:21:42.720 --> 01:21:45.000
+<v Ian Adams>Thanks Jay. Go back to being on your day off.</v>
+
+01:21:45.730 --> 01:21:52.810
+<v Blake Rasmussen>Jay's off today. Day's off. I I mean, I'm not surprised he's watching, but that's, that's pretty funny. Yeah,</v>
+
+01:21:53.510 --> 01:21:54.680
+<v Blake Rasmussen>enjoy your day off, Jay.</v>
+
+01:21:56.160 --> 01:21:57.650
+<v Blake Rasmussen>PPP</v>
+
+01:21:58.790 --> 01:22:07.890
+<v Blake Rasmussen>Alright. Will there ever be rebalancing of cards aimed at Historic Brawl for example? Dranoff, Magistrate.</v>
+
+01:22:10.960 --> 01:22:26.210
+<v Ian Adams>Um, I'm going to be honest, at least I don't know about other people. I had never thought about it before you said that, and my immediate thought was is long as it was something that didn't break it in other live formats, it would be OK.</v>
+
+01:22:28.280 --> 01:22:53.920
+<v Ian Adams>But again, the important thing to consider is that we don't want there to be the standard version, the Alchemy version, the historic version of the Brawl version, the historic Brawl version of these cards. That's way too much cognitive load. It's a lot. We are aware already to say there's a standard version and a rebalanced version. So if we did that, it would be in all live formats that works this way. In all paper formats it works this way.</v>
+
+01:22:54.830 --> 01:22:55.240
+<v Blake Rasmussen>Cool.</v>
+
+01:22:56.120 --> 01:23:09.380
+<v Blake Rasmussen>Um, next question about the the land that cares about going first or second. Will there be any sort of reminder text or or Sprite or something so that the players could remember if they went first or second?</v>
+
+01:23:10.600 --> 01:23:15.170
+<v Blake Rasmussen>So basically will the card like show you before you play it what it'll do?</v>
+
+01:23:16.590 --> 01:23:20.770
+<v Ian Adams>I believe yeah. Umm, if the card,</v>
+
+01:23:21.910 --> 01:23:34.490
+<v Ian Adams>if you didn't go first, the card has a different highlight and I think we get a hanger on it, but I don't want to promise that without having tested. And if we didn't have a hanger on it, then I'm going to fix that in the next update because it should have a hanger on it.</v>
+
+01:23:35.730 --> 01:23:36.900
+<v Blake Rasmussen>Fair enough. There you go,</v>
+
+01:23:37.730 --> 01:23:40.640
+<v Blake Rasmussen>talk right to the designers, get get solutions,</v>
+
+01:23:45.150 --> 01:23:45.490
+<v Blake Rasmussen>let's.</v>
+
+01:23:54.400 --> 01:24:24.480
+<v Blake Rasmussen>So I think I'm gonna I'm gonna raise this question again because a couple of people answered, but I think Ian sort of just addressed it. So why can't historic play the original card if it doesn't matter breaking there? So again, we'll use the seekers chariot there because keeping track of it's this card in this format, this card in this format, this card in this format 2 is already, you know, I I've seen other questions that are like, how do you know which is which? And that's just two versions. If there are multiple versions that gross multiple formats,</v>
+
+01:24:24.550 --> 01:24:26.310
+<v Blake Rasmussen>it gets even more. So</v>
+
+01:24:30.280 --> 01:24:58.500
+<v Blake Rasmussen>Ohh, let's see. Will you be rebalancing non banned cards, such as cards in Tier 1 historic decks? I think people are a bit afraid of that. So I think that's actually a good way to reframe a lot of the questions that we've gotten about historic cards being rebalanced. So so Dave can Orion, can you talk a little about when you're rebalancing cards? Are you, are you going to be aiming a lot for historic or are you primarily looking at standard?</v>
+
+01:25:01.080 --> 01:25:05.030
+<v Dave Humpherys>I think, I mean, we're primarily looking at alchemy, right? Yeah, the the standard analog,</v>
+
+01:25:06.260 --> 01:25:16.010
+<v Dave Humpherys>right? Yeah, I mean, historic has many more means to shake up its meta game, right? We have historic anthologies like Jumpstart type products, like all sorts of</v>
+
+01:25:16.940 --> 01:25:35.880
+<v Dave Humpherys>stuff That's, yeah, not, not traditionally and entering into a standard like format. So historic has many other ways to shake things up. So for this, most of the changes we're looking at are mostly motivated by shaking up the Alchemy format. Certainly, at least for now, You know, things could certainly change down the road.</v>
+
+01:25:38.500 --> 01:25:39.670
+<v Blake Rasmussen>Alright,</v>
+
+01:25:40.530 --> 01:25:41.400
+<v Blake Rasmussen>let's see.</v>
+
+01:25:51.430 --> 01:26:07.710
+<v Blake Rasmussen>Yeah, again, I I see the economy. There are a lot of economic questions. I see the economy questions. I personally owe you the the fans, the viewers, a show about the arena economy. But this is not that show. Ian's not that guy.</v>
+
+01:26:08.790 --> 01:26:13.430
+<v Blake Rasmussen>Um, Ian has many other skills and talents and knowledge.</v>
+
+01:26:15.820 --> 01:26:26.180
+<v Ian Adams>If you wanted to dive deep on why certain card UI is the way it is, that is a conversation I can get into, but economy is not my area.</v>
+
+01:26:26.290 --> 01:26:27.650
+<v Blake Rasmussen>Yeah, we have other people for that.</v>
+
+01:26:29.210 --> 01:26:29.620
+<v Blake Rasmussen>Uh,</v>
+
+01:26:31.240 --> 01:26:36.410
+<v Blake Rasmussen>weird number of players. People asking for the three men at to ferry to be unbanned.</v>
+
+01:26:39.210 --> 01:26:42.880
+<v Blake Rasmussen>I I love a good blue white guard, but that is that card is</v>
+
+01:26:45.210 --> 01:26:46.520
+<v Blake Rasmussen>it's a lot. That's not it.</v>
+
+01:26:47.240 --> 01:26:48.350
+<v Blake Rasmussen>That's not it.</v>
+
+01:26:49.770 --> 01:26:58.660
+<v Blake Rasmussen>Ian. You may know this one Will, this isn't an alchemy question, but you know what, it's a good question. And people said we only have 3 minutes left. By the way, chat, we are gonna end at 4:00.</v>
+
+01:27:00.060 --> 01:27:07.370
+<v Blake Rasmussen>I eventually have to pick up my children from daycare. OK. The question anyway, Ian, will we get more deck slots?</v>
+
+01:27:09.490 --> 01:27:18.670
+<v Ian Adams>Um, I have to be a little circumspect about this because I've seen some things that are in the works, but there are changes coming to deck slots,</v>
+
+01:27:19.570 --> 01:27:22.800
+<v Ian Adams>which is as specific as I am allowed to be</v>
+
+01:27:24.080 --> 01:27:25.120
+<v Ian Adams>with what's coming there.</v>
+
+01:27:26.380 --> 01:27:32.250
+<v Ian Adams>I did see one that I'd like to call out since I I said it earlier, but it looks like it was something someone missed in chat</v>
+
+01:27:33.680 --> 01:27:41.820
+<v Ian Adams>about other paper formats coming to Arena. Pioneer Modern was the question.</v>
+
+01:27:43.310 --> 01:27:55.170
+<v Ian Adams>Any additional paper formats that come to Arena are paper formats the same way that Draft and Sealed and Standard all due on rebalanced cards? Any additional paper formats that come would be</v>
+
+01:27:55.800 --> 01:27:57.710
+<v Ian Adams>the on rebalanced versions of those cards,</v>
+
+01:27:58.560 --> 01:27:59.860
+<v Ian Adams>everything as printed.</v>
+
+01:28:01.010 --> 01:28:06.100
+<v Blake Rasmussen>Cool. All right. We're going to end on this question because I think it's a good question.</v>
+
+01:28:07.430 --> 01:28:17.610
+<v Blake Rasmussen>This is probably mostly for Dave. Dave, what can you say to people who think Wizards will now design broken cards on purpose with the we can always balance them later mentality?</v>
+
+01:28:20.540 --> 01:28:49.880
+<v Dave Humpherys>I mean, I can tell you as a designer, like there, there is no pride to be taken and designing a card that's breaking the format right there is having unhealthy formats isn't I don't know, it isn't helping our bottom line, I don't think in any sort of way. I mean, I know some people feel otherwise, right, like, you know, we're trying to get cards the right spot. We're trying. I mean, we part of our job is to take risks. Part of our job is to like, right, like what's what's going to get this to kind of just the right spot where it shows up. A lot of cards</v>
+
+01:28:49.950 --> 01:29:19.850
+<v Dave Humpherys>maybe just don't show up at all, even though we think they are. So yeah, I right, yeah, we to the question. Yes, we can. If we make a mistake, we can fix it later. Or certainly that that can be a philosophy. But like, I certainly don't feel like anyone's trying to go overboard on stuff. We're trying to, we're trying to take our best educated guesses at how the card should be accurately costed. I mean, we want we want our formats to be fun more than anything. We don't right. Like it's, we want to push the cards that we think are fun,</v>
+
+01:29:19.960 --> 01:29:21.640
+<v Dave Humpherys>but I,</v>
+
+01:29:22.710 --> 01:29:32.260
+<v Dave Humpherys>I don't think just because we're kind of living in this new digital world of, you know what, you know what is digital magic again? Yeah. Like I, I don't, I, I don't think we want to be taking</v>
+
+01:29:33.080 --> 01:30:01.150
+<v Dave Humpherys>particularly bigger risks anyways. And I, I think, right, like we, there's still a cost of anytime we're changing the card and we're, we're, you know, we still want to be as responsible as we can and having the card come out at the right spot and people, right. We don't want people to have to rebuild their decks or, you know, tear, tear apart a deck that they built because some card was costed and correctly by us. That's, that's certainly not where I'm coming from. And there's not pressure from other people to do that upon me.</v>
+
+01:30:01.500 --> 01:30:02.790
+<v Blake Rasmussen>And that's, you know, I'm,</v>
+
+01:30:03.030 --> 01:30:26.040
+<v Blake Rasmussen>I'm not one of the people who makes the decisions, but I'm a fly on the wall and everyone of the BNR discussions. And that is, that is always at the forefront of everyone's minds and the discussion of like, if we do this, if we ban this card, all these cards are unplayable. I, I think it's, I think it's worth noting that rebalance is more than likely can take a peg down without necessarily destroying it. So</v>
+
+01:30:27.060 --> 01:30:57.430
+<v Blake Rasmussen>I'm excited for it. I'm Michael. This is I work for Wizards of the Coast, believe it or not, but I do think it's gonna be a good time. Alchemy releases December 9th. Thank you, Ian. Thank you, Dave for sticking around, answering so many questions and telling us about everything. Thank you to everyone watching and everyone in chat for sharing your questions and concerns, hearing us out and learning about the Alchemy format today there was a comment in chat. Just a moment,</v>
+
+01:30:57.500 --> 01:31:27.680
+<v Blake Rasmussen>you know, that speaks to exactly how I think about these things. Thanks for the answers. Don't take chat too harshly, we are all passionate fans. And you know what? We're passionate on this side too. We all love magic and we think Alchemy is going to be awesome. So stay tuned for previews tomorrow, Monday, and Tuesday. I'll read those off one more time. So Covert go blue and Amazonian go tomorrow, Newmont, the NUMMI and cookies go on Monday. MTG, Nerd girl and all</v>
+
+01:31:27.750 --> 01:31:31.500
+<v Blake Rasmussen>little draws. I will share their previews on Tuesday.</v>
+
+01:31:32.410 --> 01:31:55.540
+<v Blake Rasmussen>Weekly MTG is off next week, but we will be back on December 16th where you will get a first look at Kamigawa Neon Dynasty. If you're in the mood to watch a little bit more Magic this weekend, don't forget that the Innistrad Championship played on MTG Arena and featuring both standard Historic will be taking place this weekend.</v>
+
+01:31:57.060 --> 01:32:13.530
+<v Blake Rasmussen>Additionally, there's an arena open this weekend. There is if you wanna play in your local game store. Store Championships are playing this weekend. Lot going on for Magic right now. So anyway, you wanna play, there's probably a way to have fun doing it. Thanks for tuning in and we'll see you in two weeks.</v>

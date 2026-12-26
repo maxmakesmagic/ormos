@@ -1,0 +1,1324 @@
+WEBVTT
+
+00:00:02.260 --> 00:00:07.080
+<v Blake Rasmussen>Hello and welcome to Weekly MTG. I'm one of your hosts, Blake.</v>
+
+00:00:07.090 --> 00:00:08.710
+<v Steve Sunu>Rasmussen, I'm your other host, Steve.</v>
+
+00:00:08.720 --> 00:00:14.670
+<v Blake Rasmussen>Sunu and we have two very special guests in the studio today. They're very special every week, but.</v>
+
+00:00:14.680 --> 00:00:15.070
+<v Steve Sunu>You know.</v>
+
+00:00:15.680 --> 00:00:16.410
+<v Blake Rasmussen>They're very.</v>
+
+00:00:16.420 --> 00:00:17.080
+<v Steve Sunu>Special.</v>
+
+00:00:18.400 --> 00:00:25.290
+<v Blake Rasmussen>On the far right, we've got Trick Jarrett, who's here for very previewing reason, as I said on Twitter earlier.</v>
+
+00:00:25.360 --> 00:00:26.950
+<v Trick Jarrett>It's a card with a story.</v>
+
+00:00:27.010 --> 00:00:28.340
+<v Blake Rasmussen>It is a card with a story.</v>
+
+00:00:28.350 --> 00:00:30.790
+<v Steve Sunu>You are uniquely positioned to tell, or so I'm told.</v>
+
+00:00:30.840 --> 00:00:42.430
+<v Blake Rasmussen>So we are previewing one card on this episode, but we're also going to talk a lot about just the set as a whole, tell a lot of stories from behind the scenes, which is Where and Your Name was Mars.</v>
+
+00:00:42.440 --> 00:00:44.650
+<v Steve Sunu>MM Ross, Water, right.</v>
+
+00:00:45.500 --> 00:00:48.330
+<v Blake Rasmussen>Macros are is going to tell all kinds of stories.</v>
+
+00:00:48.490 --> 00:01:11.380
+<v Blake Rasmussen>We've all compiled our top five and so we're going to talk a little bit about our top five cards from the set, why we like them. Mark has a bunch of stories about all the cards from behind the scenes. We're gonna talk about those. We're also going to be taking your questions, so make sure you put them in chat. I'm going to look at them on this little device here and I will ask them probably mostly of Mark, but of anyone else who can or wants to.</v>
+
+00:01:11.430 --> 00:01:15.930
+<v Steve Sunu>Yes, I'll answer questions that Mark is uniquely positioned to answer. That sounds great.</v>
+
+00:01:17.390 --> 00:01:19.570
+<v Blake Rasmussen>But first, first.</v>
+
+00:01:19.660 --> 00:01:20.290
+<v Steve Sunu>We got some.</v>
+
+00:01:20.300 --> 00:01:47.660
+<v Blake Rasmussen>Stuff. We have a little something. So it came to our attention that we have not fully talked about everything that you get in the pack. So we talked about you get art cards in the packs. You get Basic Snowland in every pack. You get tokens in every pack. Now the tokens we showed off last week were double sided, but that's not the only type of token you can get in a Modern Horizons pack. So we got some. We can zoom in on these here. So one out of every 4 tokens</v>
+
+00:01:47.730 --> 00:01:51.340
+<v Blake Rasmussen>is going to be foil. Steve's going to my lovely assistant here is going to move.</v>
+
+00:01:51.350 --> 00:01:52.650
+<v Steve Sunu>That you can see look at.</v>
+
+00:01:52.660 --> 00:02:07.530
+<v Blake Rasmussen>That they are shiny, so any token in the set yes, that includes merit lage can come in a foil version. These versions are not double faced, no. But if it is not foil then they do come double faced. Good job.</v>
+
+00:02:07.540 --> 00:02:08.550
+<v Steve Sunu>Steve, thank you.</v>
+
+00:02:10.040 --> 00:02:20.910
+<v Blake Rasmussen>But yeah, know that you can get it's it's I believe roughly one in every four, yeah, tokens comes as this foil. So that is a very cool addition to the modern Horizons.</v>
+
+00:02:20.920 --> 00:02:25.470
+<v Steve Sunu>Pack I love me some foil tokens, love them in when we included them in Unstable and it's cool to see him come back.</v>
+
+00:02:25.480 --> 00:02:25.900
+<v Mark Rosewater>Unstable.</v>
+
+00:02:25.910 --> 00:02:27.960
+<v Steve Sunu>Yeah, I heard you all. You.</v>
+
+00:02:27.970 --> 00:02:29.590
+<v Blake Rasmussen>Have to do is say that in earshot of.</v>
+
+00:02:29.600 --> 00:02:30.590
+<v Steve Sunu>Mark, he's like.</v>
+
+00:02:31.830 --> 00:02:37.250
+<v Blake Rasmussen>So let's move on to some stories. So like I said, we're all going to go through our top five.</v>
+
+00:02:38.420 --> 00:02:51.840
+<v Blake Rasmussen>If you have questions about any of the cards in particular that we throw up, like if you want a cool story behind the scenes, Sparks probably just going to chime in and say them, but he will definitely chime in. But feel free to ask questions in the chat and we'll get to them if we can.</v>
+
+00:02:51.910 --> 00:03:03.070
+<v Trick Jarrett>And I think we should also temper because you and I both know how Twitch chat gets about previews. Yes, we should tell you it's a fun preview card. I don't want. I don't want unreal expectations or people.</v>
+
+00:03:03.970 --> 00:03:05.380
+<v Blake Rasmussen>It is very sensitive about this.</v>
+
+00:03:07.210 --> 00:03:11.080
+<v Trick Jarrett>Stick around, it's a cool card, it's a fun story, but don't expect nobody's.</v>
+
+00:03:11.090 --> 00:03:18.520
+<v Blake Rasmussen>Breaking Modern with this card. OK, so let's go to top five lists. So we're starting with mine because it's my show.</v>
+
+00:03:21.290 --> 00:03:33.480
+<v Blake Rasmussen>Steve described us as the bleakest top five, and I don't know why I would do anything else. Many of these cards say draw card or gift card advantage in some way, but so force integration obviously.</v>
+
+00:03:33.490 --> 00:03:34.640
+<v Steve Sunu>Or you don't get to do.</v>
+
+00:03:34.650 --> 00:03:50.450
+<v Blake Rasmussen>Things or you don't get to do things, which is also my favorite thing to do in Magic. Force of Negation is obviously a riff on Force of Will. My favorite thing about Force of Will is just that it's in Alliances, which was the first new set. I started with Ice Age and then Alliances.</v>
+
+00:03:50.640 --> 00:03:52.030
+<v Mark Rosewater>That's the first set I worked on.</v>
+
+00:03:52.110 --> 00:03:58.150
+<v Blake Rasmussen>Nice, thank you for that. And then Wall of Blossoms actually came in Stronghold.</v>
+
+00:03:58.240 --> 00:04:20.410
+<v Mark Rosewater>OK, German stories from histories, too. Yeah. So the fourth cycle actually got added very, very late. It was in set design during the later part of set design. I think Eric Lauer was the person who got these added. But it was a cycle that we felt the site needed a little something extra. And so Eric came up with this idea for cycle. So this was something that was a lot of the stories I'll talk about</v>
+
+00:04:20.610 --> 00:04:24.750
+<v Mark Rosewater>act like the hackathon we first started. This was one of the later editions was the four cycle.</v>
+
+00:04:24.820 --> 00:04:51.630
+<v Blake Rasmussen>OK, I'm glad they were in because this car, there was a lot of conversation with Modern Horizons was first announced that Force of Will is coming to Modern, and that was a little ambitious. Let's say Forcible is a very powerful card, but it is in Legacy and Vintage where it belongs. For some, negation is a good solution. For Modern, it's a very powerful card. We'll see how it shakes up the format.</v>
+
+00:04:51.800 --> 00:04:57.280
+<v Blake Rasmussen>And I just, I don't, I like to be able to tap my mana and still interact with my opponent. Call me crazy.</v>
+
+00:04:57.290 --> 00:05:01.200
+<v Steve Sunu>So nice formal way. It's like force of William instead of force of Will.</v>
+
+00:05:01.850 --> 00:05:06.480
+<v Blake Rasmussen>Speaking of William, William Jensen actually previewed Wall of Blossoms. It's.</v>
+
+00:05:06.490 --> 00:05:08.820
+<v Steve Sunu>Like, yeah, it's like I set you up for that.</v>
+
+00:05:08.830 --> 00:05:22.760
+<v Blake Rasmussen>Plan So Wall of Blossoms is a really cool card. So yes, Wall of Omens is already in Modern, but Wall of Blossoms was the original version of this effect and it actually was an incredibly powerful tournament</v>
+
+00:05:22.830 --> 00:05:52.490
+<v Blake Rasmussen>card back in the day where it started out. I remember one of the earliest stacks with it was a 5 colored green deck that used wall of blossoms to stabilize earlier and then a trade awakening deck which used tradewind rider various creatures. And then the enchantment awakening which lets you both players actually untap each turn and you use it to bounce all your opponents permanence. And Wall of Blossoms was great because it just it replaced itself</v>
+
+00:05:52.840 --> 00:05:54.270
+<v Blake Rasmussen>pretty simply and blocked very well.</v>
+
+00:05:55.730 --> 00:06:13.720
+<v Blake Rasmussen>And then Astral Drift is just a really cool card. Although I anyone who knows Rashad Miller. So Rashad Miller has longtime coverage team person. He does a lot of behind the scenes work and he has a commander deck that everyone hates to play against and the whole point.</v>
+
+00:06:13.730 --> 00:06:14.720
+<v Trick Jarrett>I find it hysterical.</v>
+
+00:06:14.730 --> 00:06:15.360
+<v Blake Rasmussen>It's</v>
+
+00:06:16.590 --> 00:06:18.300
+<v Blake Rasmussen>whole point of this deck.</v>
+
+00:06:18.310 --> 00:06:19.130
+<v Steve Sunu>But it's to.</v>
+
+00:06:19.140 --> 00:06:34.560
+<v Blake Rasmussen>Get Astral Slide into place so he plays a bunch of cascade cards and Astral Slide is the only three casting casts spell that well, I guarantee you he's going to have two in the deck now. That's right, because of Astral drift. Kess dissident mage. Yeah.</v>
+
+00:06:34.570 --> 00:06:45.980
+<v Mark Rosewater>So one of the things that we wanted to do with the set was it had a lot of time to sort of qualities to it that we wanted to do a lot of old rifts on it. And some of the stuff the cards were a little bit too good for Modern.</v>
+
+00:06:46.090 --> 00:07:16.130
+<v Mark Rosewater>So what we would do then is we say, OK, we can't do this exact card, but we could play off and do something a little bit different. And so this was one of those cards that like, OK, how can we do Astral slide, but not exactly after slide and the tie, the cycling we thought was really cool. So because most sets we only get to do a couple of mechanics. This set we were allowed to do any mechanically. Well, the rule was had to be in modern already, couldn't be passed Dragons of Tarkir, but that's a lot of mechanics. And so we had a lot of fun sort of riffing off things and figuring out how to do a mechanic</v>
+
+00:07:16.200 --> 00:07:17.910
+<v Mark Rosewater>that was like a car, but not exactly that.</v>
+
+00:07:17.920 --> 00:07:24.900
+<v Blake Rasmussen>Card and there were there were a couple of those. So the the new Giver of Ruins is very close to Mother of Runes.</v>
+
+00:07:24.910 --> 00:07:31.680
+<v Mark Rosewater>That's another card coming up I won't spoil, but there's another card that is very much a popular old card, but slightly redone.</v>
+
+00:07:32.010 --> 00:07:46.180
+<v Blake Rasmussen>Well, let's go on to the other two cards. On my top five are casts this image and future site, and they're just both grindy blue cards that get a ton of card advantage. I actually believe both those cards are destined to be played in Modern, but</v>
+
+00:07:46.270 --> 00:07:50.730
+<v Blake Rasmussen>let's see. So let's move on to Steve's top five, which is a bit of a different.</v>
+
+00:07:50.740 --> 00:08:11.020
+<v Steve Sunu>Take yeah, just a little bit. I love limited so very much. So Man O war is of course on my list. I love casting the amount of war unlimited deep forest hermit. I love the throwback to deranged hermit right. This is talking about so great Mark. What's the story behind deep form? Because I actually think I know the story. I just think it's cool.</v>
+
+00:08:11.060 --> 00:08:16.240
+<v Mark Rosewater>Well, I mean, one of the things is so deranged. Hermit's a little bit too good, and also it might be the reserve,</v>
+
+00:08:16.320 --> 00:08:36.940
+<v Mark Rosewater>but umm, it's a little bit too good for Modern, so we wanted to do a twist on it. And so that card has Echo. So the idea there is you have to pay to keep it around. This card is like, OK, well you get that card, but you don't get it forever. It's vanishing. So you get it for a little while. And so it was us trying to sort of do a deranged Hermit, but with a tweak to make it a little bit different all.</v>
+
+00:08:36.950 --> 00:08:40.670
+<v Steve Sunu>I want to do is flicker this card every day all the time. Get all the squirrels.</v>
+
+00:08:40.900 --> 00:08:46.550
+<v Mark Rosewater>And Speaking of which, we've been making an effort to try to get squirrels returning to black border magic.</v>
+
+00:08:46.620 --> 00:08:47.940
+<v Steve Sunu>Yeah.</v>
+
+00:08:48.090 --> 00:08:54.970
+<v Mark Rosewater>I will say this, the forces, the anti squirrel forces, we've slowly beaten them down. And so I do.</v>
+
+00:08:54.980 --> 00:08:55.510
+<v Blake Rasmussen>Have some?</v>
+
+00:08:55.550 --> 00:08:56.400
+<v Mark Rosewater>Very.</v>
+
+00:08:56.410 --> 00:09:01.800
+<v Blake Rasmussen>Very strong squirrel advocates in the building. Not not just you. There are multiples.</v>
+
+00:09:01.810 --> 00:09:03.620
+<v Mark Rosewater>And we are multiplying like.</v>
+
+00:09:03.630 --> 00:09:16.960
+<v Steve Sunu>Squirrels impostor. The six prod is also on my list because I loved that it was a throwback to Blade of the 6th Pride from future site. This is, and I was joking with Mark before the show that obviously this is just us printing plate with the six pride.</v>
+
+00:09:17.070 --> 00:09:21.820
+<v Steve Sunu>This is where it shows up in the set, because it was an impostor the entire time, obviously.</v>
+
+00:09:22.530 --> 00:09:47.340
+<v Mark Rosewater>Yeah, this guy real quickly is one of the things we did very early in design was we made a lot of cards that we knew players have been asking for. And it turns out a lot of those cars were tribal cards. And the problem was this cares about cats and this cares about ninja. How do you tie that all together? And so the proposal I made was, hey, we had solved this problem once before in Lorwyn, let's use changelings. And so change Things were inspired by</v>
+
+00:09:47.450 --> 00:10:16.410
+<v Mark Rosewater>it's from ultimates, Yep, from way back in Champs Kamigawa block the the miss forms got to change their shapes, lesions, lesions, lesions, Sorry, legions, the mist forms change the shape that right. And then this was the legendary one. Didn't have to pay to change it shape. It just it just was. And then we put that into lower win and we put it here. And the reason we put it here was it let us make simple cards that didn't glued everything together. So like our vanilla creatures here could be changeling and all of a sudden now they're simple, but they they make this that.</v>
+
+00:10:16.420 --> 00:10:17.390
+<v Blake Rasmussen>Work well, and it's,</v>
+
+00:10:17.480 --> 00:10:45.150
+<v Blake Rasmussen>we hinted at it last week and we're going to talk more about it next week, but one of the arc actual archetypes in Modern Horizons Limited is black white Lords. Yeah, which is just, there are a scattered number of Lords. There's a vampire Lord, a zombie Lord Lord, there's a cat Lord. And the point and limit is you just have to all of those and you grab some black and white changelings and they buff all your changelings #tribal, tribal, tribal.</v>
+
+00:10:45.160 --> 00:10:47.650
+<v Steve Sunu>Tribal, tribal. I love it. The last</v>
+
+00:10:47.740 --> 00:10:58.990
+<v Steve Sunu>cards on my list are also on other people's lists, but sort of truth and justice. I really love me some swords. I play a lot of cube. This is for me is like one of those really fun cube cards and.</v>
+
+00:10:59.080 --> 00:11:17.990
+<v Mark Rosewater>Well, quickly sort of truth and justice. So we had made an original mirrored in block. We made the first two swords when we went back and Scars of Mirrodin, we made the next three swords and that block. So players have been begging us for the allied swords, we the enemy swords and we spent a lot of time talking about this. We talked about maybe they should be Shields or</v>
+
+00:11:18.080 --> 00:11:48.170
+<v Mark Rosewater>something different, but we realize that players wanted swords and the biggest problem was the power level is a little more than we want for standard. But when we made Modern Horizons, we're like, well this is the set we could put swords in. So we decided to put it in two swords, saying like no other set has ever had more than two swords. And we call it throw forward, which is make some stuff so the audience has some stuff we can make later that they want. So yes, so we put two swords in and more along the way. Some of them have been planned, some of them have been planned yet, but we will get there.</v>
+
+00:11:48.360 --> 00:11:54.170
+<v Blake Rasmussen>Interestingly enough, sort of. Truth and Justice, the only card that's on more than one of our lists.</v>
+
+00:11:54.220 --> 00:11:56.240
+<v Steve Sunu>So we just went, that's not true. There's one.</v>
+
+00:11:56.250 --> 00:11:57.330
+<v Blake Rasmussen>Ohh yeah, there is one more.</v>
+
+00:11:57.340 --> 00:11:59.610
+<v Steve Sunu>So yeah, the next one is on 2 lists, but.</v>
+
+00:12:00.000 --> 00:12:05.840
+<v Blake Rasmussen>I actually find it really interesting that we basically came up with 18 cards that we all thought were among the top five.</v>
+
+00:12:05.880 --> 00:12:08.870
+<v Steve Sunu>Well, our and of course the.</v>
+
+00:12:08.880 --> 00:12:09.610
+<v Blake Rasmussen>Last, you're all wrong.</v>
+
+00:12:09.620 --> 00:12:15.280
+<v Steve Sunu>Speaking of tribal, tribal Moroff on the bound list is my last card and I'm sure we'll be talking about that whole lot more in.</v>
+
+00:12:17.400 --> 00:12:18.460
+<v Trick Jarrett>Speaking of changelings.</v>
+
+00:12:18.470 --> 00:12:20.450
+<v Steve Sunu>Yes, and tribal. Tribal hashtag.</v>
+
+00:12:20.460 --> 00:12:24.320
+<v Blake Rasmussen>Tribal, tribal. So let's take a look then at tricks top five.</v>
+
+00:12:24.330 --> 00:12:25.380
+<v Trick Jarrett>Mine is an interesting.</v>
+
+00:12:25.390 --> 00:12:28.450
+<v Blake Rasmussen>List. It's objectively worse than mine, but that's OK Let's continue.</v>
+
+00:12:28.700 --> 00:12:31.590
+<v Trick Jarrett>First off I start with versa, which you have to.</v>
+
+00:12:31.600 --> 00:12:36.070
+<v Blake Rasmussen>Love I do, actually. Erza is a fantastic card and it's going to go into several.</v>
+
+00:12:36.080 --> 00:12:46.250
+<v Trick Jarrett>Commanders I loved this card because one it delivers on a big wanted players. They have been asking for an Urza card. He's super powerful and this</v>
+
+00:12:46.900 --> 00:12:59.780
+<v Trick Jarrett>rivers on putting Erza in a playable black border card with a powerful effect. So I just love that. I know I'm going to see a bajillion or as a commander decks. That's fine. I accept that as the cost of delivering on this.</v>
+
+00:12:59.910 --> 00:13:06.490
+<v Mark Rosewater>So there's a story. So obviously players been asking for us to do or is it forever and unstable? We did in Urza. We did Urza.</v>
+
+00:13:06.870 --> 00:13:07.440
+<v Steve Sunu>Academy.</v>
+
+00:13:07.450 --> 00:13:16.870
+<v Mark Rosewater>Headmaster Academy Headmaster. But we also won Earth in Black Border. So when we were making the set, we were looking and making a lot of old flavorful throwbacks. And so</v>
+
+00:13:16.940 --> 00:13:46.660
+<v Mark Rosewater>he said is, look, let's set ourselves up here. So instead of making one Erza, let's allow ourselves to make mini Urzas. So we decided to carve things up. So we went very early with, OK, what's the simplest, earliest herbs that we could do? And we said, ohh, mono blue. He's, I think he's just got married and he's the war hasn't quite it's about to start. So anyway, we thought that's a good moment in time and that allows us to make more horses down the road. And Yawgmoth we did the same thing with. By the way. We started Yuggoth very early,</v>
+
+00:13:46.950 --> 00:13:48.270
+<v Mark Rosewater>allow ourselves room later to make more.</v>
+
+00:13:48.280 --> 00:13:50.490
+<v Blake Rasmussen>Yoga class and by the way, yog moth also very.</v>
+
+00:13:50.500 --> 00:13:50.790
+<v Steve Sunu>Strong.</v>
+
+00:13:50.800 --> 00:13:52.730
+<v Mark Rosewater>Yeah, yeah, almost on my list. It was like my.</v>
+
+00:13:52.740 --> 00:13:56.150
+<v Blake Rasmussen>Six kids, it says draw a card on it, so I'm interested.</v>
+
+00:13:57.240 --> 00:13:58.390
+<v Mark Rosewater>Proliferate on it. That's why I'm.</v>
+
+00:13:59.060 --> 00:13:59.870
+<v Blake Rasmussen>Fair enough.</v>
+
+00:14:01.180 --> 00:14:07.460
+<v Blake Rasmussen>Let's continue with tricks list which this one's a goblin, although chat is saying there are not enough goblins on your list. Trek.</v>
+
+00:14:07.590 --> 00:14:08.020
+<v Trick Jarrett>Well,</v>
+
+00:14:08.700 --> 00:14:27.910
+<v Trick Jarrett>we will talk more about goblins throughout this episode, but Goblin Matron is by far one of my favorite goblins. And I for those who don't know, I have a Kiki Jiki monitored commander deck that we'll talk more about, but Goblin Matron has a special place as being a utility card. I love this art for it, and I just love this reprint, so I threw it on there.</v>
+
+00:14:27.960 --> 00:14:31.990
+<v Blake Rasmussen>Also, it kind of represents all the goblins because it is whatever goblin you want it to be.</v>
+
+00:14:32.000 --> 00:14:39.150
+<v Trick Jarrett>In it fetches whatever goblin you wants in the set. Sword of Truth and Justice we already talked about, but I specifically put it on there because</v>
+
+00:14:39.220 --> 00:14:59.380
+<v Trick Jarrett>of the representation of blue and white on this. It's just such a clean and wonderful implementation with ADA Token and Proliferate being so clearly representative of those colors. Iola Queen among beers. I mean, First off, I love this card for being the bearer queen that we all wanted. Also, I had to throw it on there as a shout out to our friend Graham Stark.</v>
+
+00:14:59.530 --> 00:14:59.940
+<v Steve Sunu>Air Force.</v>
+
+00:14:59.950 --> 00:15:09.130
+<v Trick Jarrett>One Air Force One, which he already let this out so I'm not spoiling anything but the next episode of Game Nights he's on playing with Modern</v>
+
+00:15:09.230 --> 00:15:11.360
+<v Trick Jarrett>Horizons and Bear Force One will be making an.</v>
+
+00:15:11.370 --> 00:15:11.790
+<v Steve Sunu>Appearance.</v>
+
+00:15:11.800 --> 00:15:14.690
+<v Trick Jarrett>I will fly high from what I hear. We'll see how it goes.</v>
+
+00:15:14.760 --> 00:15:19.350
+<v Mark Rosewater>So the story behind this card is Ethan Fleischer loves bears.</v>
+
+00:15:19.440 --> 00:15:20.210
+<v Blake Rasmussen>He has a bear.</v>
+
+00:15:20.220 --> 00:15:39.490
+<v Mark Rosewater>Commands he has a bear commander deck and he loves bears much like I love doubling, he loves bears. And so in core 20/19 he ended up making a legendary bear, but it ended up not helping bears and he's like, what have I done? I made a legendary bear and it doesn't help bears. And so he saw the other opportunity because Ethan, Ethan Coed this vision of the set</v>
+
+00:15:39.570 --> 00:16:09.640
+<v Mark Rosewater>and he saw an opportunity. He said, I'm gonna take it. And so he finally made the barrel Lord that he's wanted for so long. So one of the things that we do sometimes as designers is a lot of time we're making cards that other people want and making cards we think might plays happy. But every once in a while you make a card for yourself. It's what I call the sort of the I've always wanted such a cartoon. It's like doubling season. Like when I made doubling season, not that I didn't think Ingress would like it, but I made that for me. I wanted doubling season. This is sort of Ethan's version of that. He made it for himself. Now he knew other people would like a bear</v>
+
+00:16:09.710 --> 00:16:14.050
+<v Mark Rosewater>board, but he made it for himself. And so finally, finally, the Barrel Lord is.</v>
+
+00:16:14.150 --> 00:16:39.150
+<v Blake Rasmussen>Well, it's not even the only bear card in the set, right? He was. Influence is a take on Seismic Assault that instead of dealing damage, makes bears. And there's another bear, Mother Bears Common, that is the saddest card in the entire set. If you don't know what it does, it is a bear. It is A1 green for a 22, and if it's in your graveyard you can exile it for five mana. Three and two green to make 2 bear Cubs.</v>
+
+00:16:40.210 --> 00:16:45.960
+<v Blake Rasmussen>And then the flavor text. God, what was the flavor text? It's something like even I don't remember even when.</v>
+
+00:16:45.970 --> 00:16:48.770
+<v Trick Jarrett>She's got it tells a story, it tells us, not necessarily a happy story.</v>
+
+00:16:48.780 --> 00:16:50.550
+<v Steve Sunu>Though it tells a sad, sad story.</v>
+
+00:16:50.560 --> 00:16:51.140
+<v Blake Rasmussen>Sad, sad.</v>
+
+00:16:51.150 --> 00:16:54.420
+<v Steve Sunu>Story way to bring the entire show down.</v>
+
+00:16:54.460 --> 00:16:57.860
+<v Trick Jarrett>Let me bring us back to God by talking about the canopy lands.</v>
+
+00:16:57.870 --> 00:16:58.260
+<v Mark Rosewater>Or the.</v>
+
+00:16:58.450 --> 00:17:00.020
+<v Trick Jarrett>Lands or whatever the community has.</v>
+
+00:17:00.030 --> 00:17:03.180
+<v Mark Rosewater>Something that horizon lands, it's in horizons and there.</v>
+
+00:17:04.660 --> 00:17:08.280
+<v Blake Rasmussen>One, we'll call it what they call they'll be canned plans. They'll be Horizon lands. Either way, they're.</v>
+
+00:17:08.290 --> 00:17:09.140
+<v Steve Sunu>The draw card.</v>
+
+00:17:09.150 --> 00:17:11.300
+<v Trick Jarrett>Land. What they actually are are commander lands.</v>
+
+00:17:12.000 --> 00:17:12.290
+<v Blake Rasmussen>Are.</v>
+
+00:17:12.300 --> 00:17:13.610
+<v Trick Jarrett>They maybe.</v>
+
+00:17:13.680 --> 00:17:21.530
+<v Blake Rasmussen>I think these are these are better. I mean they will certainly played in commander, but you know what played in commander is such a meme at this point? Everything. Everything is playable in commander.</v>
+
+00:17:21.590 --> 00:17:23.800
+<v Trick Jarrett>I'm just excited to play them in Commander is what I'm saying.</v>
+
+00:17:23.810 --> 00:17:27.630
+<v Blake Rasmussen>Yeah, there are a lot of people excited to play these in Modern too, especially in aggressive.</v>
+
+00:17:27.640 --> 00:17:27.920
+<v Trick Jarrett>Detective.</v>
+
+00:17:27.930 --> 00:17:36.770
+<v Blake Rasmussen>Absolutely. Horizon Canopy gets played in a ton of places whether or not the deck includes both colors or not, so I expect these will see a ton of black.</v>
+
+00:17:36.860 --> 00:17:42.200
+<v Mark Rosewater>Absolutely, so the origin of this real quickly and come back to future site. So in future site I came up with the idea that I just</v>
+
+00:17:42.280 --> 00:17:51.170
+<v Mark Rosewater>entertain me to no end because we were doing future shifted cards of let's do a cycle of dual lands in which each dual land hints at a different cycle.</v>
+
+00:17:51.820 --> 00:18:07.190
+<v Mark Rosewater>I remember I was trying to sell this to R&amp;D and they were like what? Like it's a cycle of cycles of things that don't. Anyway, yeah, and people have been bugging us to finish out some of the lands we started. Not all of them have, some of them have, some of them not. But finally, at least some of them are, we get more of the candy behind.</v>
+
+00:18:07.230 --> 00:18:10.090
+<v Blake Rasmussen>So this is the second cycle I believe that we finished.</v>
+
+00:18:10.220 --> 00:18:11.690
+<v Mark Rosewater>We finished one right away.</v>
+
+00:18:13.230 --> 00:18:14.250
+<v Mark Rosewater>Cycle finish right away.</v>
+
+00:18:14.320 --> 00:18:15.570
+<v Blake Rasmussen>So what are the other ones coming?</v>
+
+00:18:15.880 --> 00:18:26.950
+<v Mark Rosewater>I don't know. And here's one by the one that the original blue black in that cycle, it was blue or black and you tap for poison when you tapped it. And then they would let me make that one.</v>
+
+00:18:26.960 --> 00:18:29.510
+<v Steve Sunu>So I wonder why? Wow.</v>
+
+00:18:29.520 --> 00:18:32.170
+<v Blake Rasmussen>The other ones in that cycle, for those who don't know, is River of.</v>
+
+00:18:32.860 --> 00:18:33.300
+<v Mark Rosewater>Tears.</v>
+
+00:18:33.310 --> 00:18:34.930
+<v Blake Rasmussen>Which taps for</v>
+
+00:18:35.830 --> 00:18:49.080
+<v Blake Rasmussen>Blue Man, a normally black if a land has come into play that turn? Yeah, Nimbus Maze taps, which has been reprinted, but not in a second. Yeah, not the cycle. Which taps for white if you control an island.</v>
+
+00:18:49.090 --> 00:18:49.980
+<v Steve Sunu>Blue if you control.</v>
+
+00:18:49.990 --> 00:18:54.400
+<v Blake Rasmussen>Planes and then fire lit thicket. No, not fire lit thicket.</v>
+
+00:18:54.570 --> 00:18:56.000
+<v Steve Sunu>Growth burn willows.</v>
+
+00:18:56.390 --> 00:19:03.140
+<v Blake Rasmussen>Which is broken so that one may not be a candidate for rewriting. We'll see.</v>
+
+00:19:04.650 --> 00:19:06.360
+<v Blake Rasmussen>Hold on to Mark's top five.</v>
+
+00:19:06.430 --> 00:19:07.760
+<v Steve Sunu>Yeah, here we go.</v>
+
+00:19:07.890 --> 00:19:34.640
+<v Mark Rosewater>I know I got Yeah. So we'll start with morphine on the the boundless. OK, so the way this came about is I made a list of everything that people have been asking me for. I knew we were doing this set. And in fact, I went on my blog mini back when we were making this. And I actually just asked them, what do you guys want me to? I just asked the question if we can make anything, what would you like? And so I wrote down all the answers and a lot of them are just I want a commander for name the creature type.</v>
+
+00:19:34.720 --> 00:20:04.910
+<v Mark Rosewater>I want a commander for goats. I wanna commander for whatever. There's a lot of, there's a lot of creature types we've never ever made a commander for. And what I realized was I could make all those individually, but they wouldn't fit in the set, or I could make one that would be them all. And so I set out to make the tribal Lord that your tribal commander or that whatever your tribe is, he will help you out. And so the idea was we wanted to make something we knew we wanted him to be 5 color.</v>
+
+00:20:04.980 --> 00:20:35.280
+<v Mark Rosewater>So that you can go in anything. And we knew that we wanted him to be universal so that what would how do you help your tribe? So we boosted them. We get plus 1 + 1. And we ended up coming with making things cheaper for the mana as a sneaky way to get the five manas in so that it was commander of all five colors. And so that was our clever way of doing that. And what it does now is it allows you to play 5 color cards such as my next card for free. So that's for fun. So the First Sliver, the story behind the First Sliver is. So we decided early on we wanted to do slivers.</v>
+
+00:20:35.350 --> 00:21:05.370
+<v Mark Rosewater>Blair has been asking for us to have slivers return. The normal problem with slivers is that you need a lot of keywords for them, and we've used most of the Evergreen. So it's tricky to put slivers in normal sets because we've made most of those cards. Yeah, but in a set where we could do whatever mechanics we wanted, seemed like a perfect place for slivers. And there's a lot of nostalgia. So it seemed like the perfect spot to slivers. So we put them in and we had a meeting where the goal of the meeting was to come up with ideas for what could we do with slivers, with existing mechanics.</v>
+
+00:21:05.590 --> 00:21:15.510
+<v Mark Rosewater>And we just kept one upping each other. Like what of all slivers have unearth? OK, what have they all have Exalted. OK, what if they all have cascade? And then we printed them. So here's.</v>
+
+00:21:16.070 --> 00:21:19.870
+<v Steve Sunu>My favorite thing about that is pulled out three mechanics that were just in charts of Alara block.</v>
+
+00:21:19.880 --> 00:21:26.690
+<v Mark Rosewater>Yes, there's a lot of fun in that. We came up with crazy things and then like the craziest ones we printed. So it was.</v>
+
+00:21:27.250 --> 00:21:31.100
+<v Trick Jarrett>The last time we saw slivers in a booster set where its origins.</v>
+
+00:21:31.170 --> 00:21:35.730
+<v Mark Rosewater>No Core 20/14/2015 by the way, they're back to their.</v>
+
+00:21:35.910 --> 00:21:45.240
+<v Mark Rosewater>So we experimented in CORE 2014. We went to Chandler and Chandler slivers look a little bit different. We're back to the old school, Rathi slivers the other little.</v>
+
+00:21:46.510 --> 00:21:59.700
+<v Blake Rasmussen>More on that Cynthia Sheppard wrote an article, not yesterday but the previous Wednesday that talked a lot about the art direction of the new slivers. So check that out if you're interested in why we went back and how we went back in that sort of.</v>
+
+00:21:59.710 --> 00:22:04.440
+<v Steve Sunu>Deal, Mark. What I want to know is the first sliver the first in a cycle where we're also going to see the second?</v>
+
+00:22:04.450 --> 00:22:07.310
+<v Mark Rosewater>The second Sliver on the 3rd, it's an endless.</v>
+
+00:22:07.320 --> 00:22:09.710
+<v Steve Sunu>Cycle. Endless cycle. You just have more and more of the.</v>
+
+00:22:09.920 --> 00:22:11.780
+<v Blake Rasmussen>2 doesn't have the Second sliver.</v>
+
+00:22:12.260 --> 00:22:12.760
+<v Steve Sunu>Come on.</v>
+
+00:22:12.770 --> 00:22:13.610
+<v Blake Rasmussen>By the way, that's not me.</v>
+
+00:22:13.620 --> 00:22:14.350
+<v Steve Sunu>Confirming</v>
+
+00:22:18.070 --> 00:22:19.900
+<v Steve Sunu>Internet loses its mind.</v>
+
+00:22:21.670 --> 00:22:22.690
+<v Blake Rasmussen>Doing that.</v>
+
+00:22:23.100 --> 00:22:23.660
+<v Trick Jarrett>OK.</v>
+
+00:22:23.670 --> 00:22:51.110
+<v Mark Rosewater>Joe next card is Sisay weatherlight captain. So I have a warm spot in my heart for the weatherlight saga as one of the Co creators of light saga a while back. Was it Miri like we made when we were originally doing the weather life cycle? We made sure it made cards for all of them, but what we've done recently is we've been going back and sort of redoing some of them. And so we made another Mirri and commander we made</v>
+
+00:22:51.530 --> 00:23:21.490
+<v Mark Rosewater>Yep. And the one thing about this is actually very fun card actually is played as a commander quite a bit, but she is what? White green, yes. And so the problem with this is you can't you can't get all the crew. You can't get all the weather like crew. So we said we'd fix this. And so we made a card that we used the old trick like we did on orphan is we used an activation so that it has all five colors for color identity, but it doesn't require all that to cast it. So anyway, we sort of redid it to say it really was inspired by the original,</v>
+
+00:23:21.570 --> 00:23:30.090
+<v Mark Rosewater>say, just trying to change it around a little bit, updated a little bit, and make it A5 color commander so that you can truly do weatherlight shenanigans.</v>
+
+00:23:30.100 --> 00:23:37.340
+<v Trick Jarrett>I don't recall who I saw talking about, but I also love the call out on her outfit being such a close return to that original outfit.</v>
+
+00:23:38.790 --> 00:23:44.100
+<v Blake Rasmussen>I just want to point out, so there was a question in chat actually asking how can we ask questions for the Q&amp;A?</v>
+
+00:23:44.980 --> 00:23:46.310
+<v Blake Rasmussen>Put them in chat, I'm reading.</v>
+
+00:23:46.320 --> 00:23:49.610
+<v Steve Sunu>Chat, that was a great, that was a great question. Yes, excellent question.</v>
+
+00:23:49.620 --> 00:24:01.910
+<v Blake Rasmussen>Question. Yeah, ask any questions you want in chat. I'm writing them down as we go along and saving some up for the end. I'll throw them in if they're relevant at the moment, but yeah, just put them in chat and we'll get to them. We'll get them.</v>
+
+00:24:01.950 --> 00:24:14.950
+<v Mark Rosewater>OK, card number 4 #4 twist the reflection. So Susa was like Captain is a great example of us really trying to deliver to the orthoses of the world that. Do you love flavor and magic is flavor. What makes you excited? We have stuff like this say,</v>
+
+00:24:15.260 --> 00:24:43.260
+<v Mark Rosewater>but are you a male? Do you love mechanical, like just beauty of mechanical design? Well, I've got a card for you. So the beautiful thing about this card is it is the card with Entwine. It does 2 blue things. But The thing is if you combine them, it does something blue doesn't normally do, it's something black does. So the idea is you can do either these two abilities separately, but if you want to combine them, oh you can't do that with blue. You now need black and this</v>
+
+00:24:44.830 --> 00:25:04.880
+<v Mark Rosewater>someone who's design machine for a long time. This is a thing of beauty. One of the things I really, really like about this whole set is there's lots and lots of what I would call Mel designs. There's lots of really clever like what's the one that has cascade and retread right? Just two words. We also.</v>
+
+00:25:04.970 --> 00:25:06.440
+<v Steve Sunu>And reminder text.</v>
+
+00:25:06.690 --> 00:25:11.800
+<v Mark Rosewater>Where the card is a black card that drains you but then you kick it for red white.</v>
+
+00:25:13.530 --> 00:25:15.740
+<v Trick Jarrett>Audible. That's something. Bolt of something.</v>
+
+00:25:15.750 --> 00:25:39.740
+<v Mark Rosewater>Yeah. Anyway, we want to know the people out there that love design, the Mels of the world. We have not forgotten you. The set has a lot of really cool and clever designs that really look at sort of how we can design things that are fun from the people who appreciate the sort of the mechanics of things. And there's a lot of really cool designs. I picked a Twitter reflection as my favorite of those because it's a very, very neat design. The final.</v>
+
+00:25:39.750 --> 00:25:41.060
+<v Steve Sunu>Card I love this card.</v>
+
+00:25:41.070 --> 00:25:43.820
+<v Mark Rosewater>This card is a great, great, so go be an Angel.</v>
+
+00:25:43.940 --> 00:26:13.860
+<v Mark Rosewater>So this card goes all the way back to the hackathon. So the story of this set is we did we do these things called hackathons where R&amp;D takes a week off from doing our normal stuff and we work on a singular project. So the very first hackathon, like a year and a half or so ago or maybe two years ago was for the 2019 innovation product, which is ends up being my horizons. And Ethan and I individually both pitched, Ethan pitched Time Spiral to I pitched Future Sight 2. But they realized that our ideas</v>
+
+00:26:13.950 --> 00:26:44.460
+<v Mark Rosewater>so close that we both wanted a supplemental set that's geared toward experienced players, that is complex, that has a lot of nostalgia in it that the average player that might not get all the components of it, but there is an audience that wants that. Like Time Spiral was this very interesting set where organized play was really good. The differential players loved the set, but it didn't sell all that well. And that what we found was this was better suited for a supplemental set than a main set. And so we pitched the idea. Ethan and I, we had a team along with Alli Medwin</v>
+
+00:26:44.560 --> 00:27:14.550
+<v Mark Rosewater>and that Moses and we had one week to prove our concept. And So what we did is we designed an entire set in one week, a set worth of cards and then we drafted it or we think we played sealed, sealed with it. Anyway, 1 the hackathon that ended up being the product we made and boom. So anyway, the reason I picked this card is when I was making cards in the hackathon, one of the problems we were running into is how do you make common cards that are simple but flavorful and having the Stalgia</v>
+
+00:27:14.620 --> 00:27:44.930
+<v Mark Rosewater>for them. So I came up with a cycle that I called the Wii cycle. So I took iconic creatures and I made small versions of them. So in white I made Wee Sarah Angel, which originally was a 2W22 Flying Vigilance and like I had Wiesinger and like we Shivan and stuff like that. And anyway what happened was when we went to Visions I turned them in again and Ethan put it in. But then Kelly Diggs came up with the idea of calling it Segovian Angel because back in Legends we had made a three,</v>
+
+00:27:45.020 --> 00:28:14.740
+<v Mark Rosewater>we creature called Segovian Leviathan. But in the art it was this giant, giant creature. Like there are little whale swimming next it looks like tiny fishes. And we're like, how is this giant crusher 3 three? And then the continuity at the time said, well, what comes from the plaintiff Segovia where everything is shrunk tiny. So clearly that's why it's a 3 three. And so once Kelly made the change Segovian Angel, Ethan changed it from a 2W2 to W11 because he thought that the smaller the funnier. And that's the only card that made it of the cycle,</v>
+
+00:28:15.130 --> 00:28:19.130
+<v Mark Rosewater>but it's it's the one card that made it. So anyway, have one place in my heart for so go get.</v>
+
+00:28:19.140 --> 00:28:20.110
+<v Steve Sunu>Angel, that's awesome.</v>
+
+00:28:21.100 --> 00:28:22.280
+<v Blake Rasmussen>OK, so</v>
+
+00:28:22.950 --> 00:28:27.220
+<v Blake Rasmussen>I'm seeing a ton of questions in chat which is awesome. I've got a list, we're working on it.</v>
+
+00:28:27.330 --> 00:28:29.640
+<v Steve Sunu>It's like a beautiful mind on his clipboard. It's like.</v>
+
+00:28:29.650 --> 00:28:40.040
+<v Blake Rasmussen>Yeah, no one else can read this. Yeah, so I am writing all of them down. So keep them coming, we will get to them. But first trick.</v>
+
+00:28:40.050 --> 00:28:41.440
+<v Trick Jarrett>Time for me to tell my story.</v>
+
+00:28:41.450 --> 00:28:43.060
+<v Steve Sunu>Story time with Trick Jarrett.</v>
+
+00:28:43.290 --> 00:28:52.750
+<v Trick Jarrett>So I've been at Wizards for 7 1/2 years and in that time I have helped out an R&amp;D. I've done a couple of small things. I have</v>
+
+00:28:52.890 --> 00:29:05.810
+<v Trick Jarrett>contributed ideas and I tend to, on days when I have little meetings and have some time, wander down to R&amp;D and just talk to folks down there, go and bug them, see what they're doing, gives some look at some cards, tell them what I think and</v>
+
+00:29:06.710 --> 00:29:18.560
+<v Trick Jarrett>I've contributed to some cards. The first card I ever got printed was printed as Sage Eye Avengers. It was in Fate Reforged and it was a mono blue card, which is very off brand for me, but it got in.</v>
+
+00:29:20.080 --> 00:29:45.310
+<v Trick Jarrett>But actually before that card, the card that we're about to talk about was already had been pitched to RMD and had made it into files and been removed. I learned one of the keys to getting a card picked for whole filling, which is the process of when in the design process R&amp;D is like, OK, we don't like what's currently going on in these different spots. So they send out to a list of people in the building for</v>
+
+00:29:46.410 --> 00:29:53.740
+<v Trick Jarrett>submit your ideas for a black rare that can't do X but should do Y or you know, that sort of thing. And</v>
+
+00:29:54.880 --> 00:30:24.930
+<v Trick Jarrett>that was where the sage eye of injuries came from. I submitted that card as Tricky Djin for the theme of the world and that sort of feel and because also my name and it fit flavorfully had prowess. So what I ended up submitting or talking to people about was tricks Goblin because as chat has already mentioned, I am a fan of goblins. And so this card has literally been in and out of I think we've identified three other sets that was partially in the design</v>
+
+00:30:25.000 --> 00:30:55.020
+<v Trick Jarrett>while at some point and then remember that Yep, because it was a goblin, not every set has goblin. So we got pulled out and I also learned was getting people in R&amp;D to buy in on the idea. Ethan Fleischer, Adam Prozac, Mark have all liked this card idea and it was just looking for where it was going to land. So tricks Goblin was in sets and actually became a joke in one set because it went from tricks goblins when they changed it to tricks consolation prize. They've got changed again to tricks parking ticket. Then it got changed.</v>
+
+00:30:55.220 --> 00:30:59.510
+<v Trick Jarrett>Tricks, overdue library fee or something? Some absurd and silly.</v>
+
+00:30:59.520 --> 00:31:00.170
+<v Mark Rosewater>Iteration.</v>
+
+00:31:00.820 --> 00:31:01.570
+<v Trick Jarrett>Yeah,</v>
+
+00:31:02.450 --> 00:31:31.210
+<v Trick Jarrett>so it finally made it into Modern Horizons and it's stuck. They made some changes to it and the card is. I'll show you the final and we'll talk about the journey that I went through. So the final, the real card is Alpine Guide A33 for three. When it enters the building to search your library for mountain card, put that card onto the tab and then shuffle your library. Alpine Guide attacks each combat. If able. When Alpine Guide leaves the battlefield, sacrifice a mountain.</v>
+
+00:31:32.300 --> 00:31:48.990
+<v Trick Jarrett>So obviously this is not a goblin. But again, as they were messing around with things and shifting concepts around, they found that this idea of a human scout worked well. So I'm sad it's not a goblin, I'm going to be honest. But it is still a cool card and a fun card.</v>
+
+00:31:49.760 --> 00:32:19.070
+<v Trick Jarrett>And this idea came from originally from my own commander deck. I was toying around with the idea of how do I help mono red ramp, what can I do to move a little bit faster searching for Lans, and I actually asked this trivia of the folks in here before the stream. Searching for lands in monored is extremely rare. Before Modern Horizons, there were only two cards that referenced you searching for a land or your opponent searching for a land out of their libraries.</v>
+
+00:32:19.720 --> 00:32:23.680
+<v Trick Jarrett>And Modern Horizons has now doubled that number, of which my card is one of them.</v>
+
+00:32:24.990 --> 00:32:32.090
+<v Trick Jarrett>So my original version was it was a three two and it did not have the must attack step. I'm gonna pull up my notes.</v>
+
+00:32:33.100 --> 00:32:35.160
+<v Trick Jarrett>Which phone is it on? Yes, I have two phones.</v>
+
+00:32:37.930 --> 00:33:05.920
+<v Trick Jarrett>It was originally A32 and it just searched for the mountain, and then at the end of that turn you sacrificed the mountain. So it was a riff on the idea of Red having the mechanic of making temporary mana seething song or whatever like that, but it involves searching for a mountain, being able to use it that turn. But then that land went away and that idea tickled me. I thought it was a fun idea. I thought it was an interesting way to riff on Reds already</v>
+
+00:33:05.990 --> 00:33:14.430
+<v Trick Jarrett>and color pie way of generating mana. And also with my Kiki Jiki deck, which happens to have a certain mountain legendary lands that</v>
+
+00:33:15.110 --> 00:33:36.600
+<v Trick Jarrett>benefits from mountains entering the battlefield. I thought it was a fun way to with Kiki Jiki get repeated valet triggers and then my deck out and things like that. But yeah, so this card has this long story history was in a set that marked it was in the set that Ethan led. And then it ended up here in Modern Horizons to finally come out with that amazing Wayne Reynolds art as Alpine guide.</v>
+
+00:33:37.670 --> 00:33:39.520
+<v Trick Jarrett>And that is my preview card from Modern Horizons.</v>
+
+00:33:39.530 --> 00:33:40.040
+<v Steve Sunu>Nice.</v>
+
+00:33:40.210 --> 00:33:42.320
+<v Mark Rosewater>Quick start here, just notice this is a snow card.</v>
+
+00:33:42.450 --> 00:33:43.570
+<v Trick Jarrett>Ohh, that's right. And it's a snow.</v>
+
+00:33:43.580 --> 00:34:06.940
+<v Mark Rosewater>Card So snow actually was not in the set for quite a while. It was for none of visions and in the middle of set design, I believe the idea was to put snow in once again. We were looking for the players been asking for they've been asking for snow covered lands for quite a while. And we realized it was an opportunity to do some stuff. And so it got added in and then set design made a bunch of cars and actually turned a bunch of cards into snow that hadn't been before.</v>
+
+00:34:06.980 --> 00:34:07.480
+<v Blake Rasmussen>So</v>
+
+00:34:07.750 --> 00:34:11.240
+<v Blake Rasmussen>that answered one of the questions in the chat and we'll stick with Snow for a second.</v>
+
+00:34:11.280 --> 00:34:12.390
+<v Steve Sunu>Snow problem.</v>
+
+00:34:12.910 --> 00:34:13.580
+<v Blake Rasmussen>So that's.</v>
+
+00:34:13.590 --> 00:34:14.550
+<v Steve Sunu>How nice to meet you.</v>
+
+00:34:14.720 --> 00:34:15.500
+<v Blake Rasmussen>Oh my gosh,</v>
+
+00:34:16.740 --> 00:34:17.700
+<v Blake Rasmussen>keep your fired.</v>
+
+00:34:17.710 --> 00:34:18.480
+<v Steve Sunu>Stay cool.</v>
+
+00:34:20.030 --> 00:34:26.000
+<v Blake Rasmussen>So that's how Snow got into this set, Yes. One of the questions was could snow ever come back to standard?</v>
+
+00:34:26.330 --> 00:34:38.220
+<v Mark Rosewater>It is possible. It would need to be the right set. Yeah, yeah, it's not off the table. I will admit that snow has a lot of requirements and stuff and so it would need to be a really, really good flavor fit. But yes, it is not off the table.</v>
+
+00:34:38.270 --> 00:34:50.030
+<v Blake Rasmussen>OK, so let's use that to segue into answering some questions from chat. We've got a bunch of them here. First of all, let's go to. We've got a couple of</v>
+
+00:34:50.100 --> 00:34:59.880
+<v Blake Rasmussen>questions about Renin 6. So that's the part back there and I don't know obviously where this card came in and the process, but do you have a story about how this?</v>
+
+00:34:59.890 --> 00:35:20.160
+<v Mark Rosewater>Card I do I do so one of the things that we do is we do what we call blue sky work, where you come up with things that don't exist yet and the creative team did that with planeswalkers they said let's do some work let's try to design cool planes walkers. We don't necessarily know where to go, but let's just do some work so maybe we can brainstorm and come and stuff. And I don't know who made</v>
+
+00:35:20.340 --> 00:35:50.400
+<v Mark Rosewater>but somebody made this Tom Ross, Tom Ross. And once they saw it, they're like what in the world is that thing? So what it is, is Ren is a dryad and she bonds with a tree, a tree folk and they kind of become one. There's sort of an interconnecting and that she goes through the tree folk and that she doesn't, she stopped naming them I guess because it was too hard. So she doesn't numbers them. So this is the sixth tree folk that she's connected with. So it's Ran and her tree folk 6 cuz it's the 6th.</v>
+
+00:35:50.690 --> 00:35:53.110
+<v Blake Rasmussen>OK. So we could in the future see like ran in eight.</v>
+
+00:35:53.840 --> 00:35:56.550
+<v Steve Sunu>Or even renan one go back and.</v>
+
+00:35:56.590 --> 00:35:57.960
+<v Mark Rosewater>Go back and maybe the 1st.</v>
+
+00:35:58.540 --> 00:35:59.230
+<v Steve Sunu>The first.</v>
+
+00:35:59.400 --> 00:36:20.610
+<v Mark Rosewater>One of the things that we've been asked for by the players quite a bit is for some more non humanoid planes walkers. And this seemed like a good opportunity to do. We were doing Sarah, we already having a planes Walker that was a throwback in the set and so we thought we'd do a planeswalker have 1 old and one new. But do some of the players have been asking for which is just a really more out there planes Walker? I think Brandon,</v>
+
+00:36:20.750 --> 00:36:22.050
+<v Mark Rosewater>Brandon 6 is that, yeah.</v>
+
+00:36:23.500 --> 00:36:24.050
+<v Blake Rasmussen>Let's see.</v>
+
+00:36:24.990 --> 00:36:55.500
+<v Blake Rasmussen>So one of the comments I saw a lot in the chat was the four of us happened to pick a bunch of cars that we were excited about. Yeah, Commander, obviously there's a lot in this set that is for Modern. We just happen to be kind of Commander players. But how much? Well, designing this set, obviously the goal was for it to skip to monitor, but how much thought was given to other formats? Because there's obviously a lot of cards in here for Popper as well that changed that. So how much when designing this set, how much did you look at and go, OK, we also want to give something to the Popper.</v>
+
+00:36:55.570 --> 00:36:56.850
+<v Blake Rasmussen>We also want to give something.</v>
+
+00:36:56.900 --> 00:37:25.650
+<v Mark Rosewater>So one of things explain, First off, the name of the product. I mean, one of the unique things about the product was it was going straight to modern, but it was never really in our intent to just be only modern things. Now we had play testing, We physically got play design and made a modern play testing group and we brought in contractors and Mike Majors was on the team specifically so we could guide us on modern. So we spent a lot of time on figuring modern out, but we knew we wanted commander stuff, we knew we wanted Popper stuff,</v>
+
+00:37:25.720 --> 00:37:55.780
+<v Mark Rosewater>we knew we wanted just Forthose and Mel. We knew that this that was kind of what we wanted a time spiral 2 to be, which is like I said, when it was in the hackathon or code name for it was decadence because it was like a rich chocolate cake where you don't normally get this, but it's kind of good in once in a while to sort of stuff your face with chocolate cake. And designing this set was exactly like that, that we were just looking for really fun ways to capture stuff that's kind of hard to do elsewhere. And so there's a lot of</v>
+
+00:37:55.910 --> 00:38:07.050
+<v Mark Rosewater>players been asking for a thing X. It's hard to do that in normal sets. It's hard to fit them into normal sets. And this, that was just like, hey, the rules weren't nearly as strict as they normally are, so we could do all sorts of things.</v>
+
+00:38:07.060 --> 00:38:11.830
+<v Trick Jarrett>Yeah, having known the code name, now understanding the reasoning behind the code name, that's very funny.</v>
+
+00:38:14.630 --> 00:38:41.910
+<v Blake Rasmussen>There was a question about if anyone buys Modern Horizon product, you get anything for Arena? No, for those who don't know, and some products we do codes that get you the equivalent or some version of that same product in Arena. So for example, if you went to a WAR pre-release, you would get a code to do an event on Arena. Modern Horizons is not coming to Arena, so there's not that same connection. So no, there are no Arena codes in the Modern Horizon product</v>
+
+00:38:43.530 --> 00:38:52.740
+<v Blake Rasmussen>room to do to do question. I've been getting a lot and honestly I don't remember if it's from the same person or multiple people just asking the same question. When are we printing ambulette?</v>
+
+00:38:53.820 --> 00:39:18.030
+<v Mark Rosewater>So, so here's the problem with Ovulate is it currently doesn't fit in a text box. Like one of the things we have to figure out is how to template it so we physically can print it. And I mean, for that to happen, we have to solve that problem. It is something we're well aware. We know the popular community really wants Juliet. We have to find the right place to put it, but we have to solve the problem of how to print it.</v>
+
+00:39:18.040 --> 00:39:18.690
+<v Blake Rasmussen>Out actually.</v>
+
+00:39:18.700 --> 00:39:20.360
+<v Mark Rosewater>Print the card. That's a big part.</v>
+
+00:39:20.370 --> 00:39:22.260
+<v Trick Jarrett>Of this big just put a URL.</v>
+
+00:39:23.930 --> 00:39:25.220
+<v Steve Sunu>Here's a bit Laird.</v>
+
+00:39:25.230 --> 00:39:26.720
+<v Mark Rosewater>Worth no art card?</v>
+
+00:39:26.730 --> 00:39:27.610
+<v Blake Rasmussen>Yeah.</v>
+
+00:39:28.570 --> 00:39:30.450
+<v Blake Rasmussen>OK. So that's, and I know</v>
+
+00:39:31.560 --> 00:39:36.350
+<v Blake Rasmussen>Gavin has said a couple times that it is on his radar and he's trying to get it.</v>
+
+00:39:36.400 --> 00:39:53.190
+<v Mark Rosewater>Yeah, we we have lists of things that we know players want. It is not like the players have not communicated to us they would like it. We know they like it. There are some issues we have to solve, but it's not that we don't know they want it. We're gonna, if we can solve these problems, we'd like to find a place for it. Hopefully we will find a place or just. There are things to solve that need to get.</v>
+
+00:39:53.200 --> 00:40:01.610
+<v Blake Rasmussen>Solved now. So you're kind of the retina, kind of you are the resident color pie guru is still within blacks color pie.</v>
+
+00:40:01.700 --> 00:40:31.820
+<v Mark Rosewater>Not really. I mean, I, I would argue it's a severe bend rather than a break because it's not black. It's all about killing things. So it's not undermining black weakness or anything, but it is not really at all what black currently does, right. One of the things we also try to do and one of the reasons that we may not have been in this product is we try not to introduce color pie severe bends in formats that don't already have them. OK. So we didn't necessarily want to introduce it to Modern because that's not what black does in Modern.</v>
+
+00:40:32.580 --> 00:40:45.230
+<v Mark Rosewater>But any sort of reprint product, that's the place we can do that. Cuz reprint products don't introduce it to any new format. Just any form that have it can play it. And so it is more likely to show up in that kind of product than in a product that's introducing it to a new format.</v>
+
+00:40:45.280 --> 00:40:45.620
+<v Blake Rasmussen>OK,</v>
+
+00:40:47.830 --> 00:40:56.640
+<v Blake Rasmussen>All right, Mark, putting you on the spot, why no merfolk in the set? And before you say changelings, the question acknowledged that, so why not just straight merfolk?</v>
+
+00:40:56.690 --> 00:41:01.420
+<v Mark Rosewater>I mean, to be honest, if you would ask me if there were more focused this product, my answer wouldn't. Maybe</v>
+
+00:41:03.260 --> 00:41:06.430
+<v Mark Rosewater>there are a lot of things that players want and</v>
+
+00:41:07.650 --> 00:41:20.370
+<v Mark Rosewater>like the Seattle has so many cards, you know, I'm saying and that for example, the players been asking for ninjas forever. They really want ninjas. And so we went all in on ninjas and made a lot of ninjas, for example. And so that ate up some blue space. And so</v>
+
+00:41:21.510 --> 00:41:51.530
+<v Mark Rosewater>will we make more more folk? Yes. I mean, we merfolk are are one of our go to blue races. So like we do make a lot of merfolk. So this product like it's harder to make ninjas the average set. It's hard to just stick ninjas in the average set where merfolk are a lot easier to put in. So we tended to lean toward things that were harder to do because this product let us do things that were a little trickier to do for merfolk lovers. We will make more merfolk. There's more and more folk and magics history. We like merfolk. We make a lot of merfolk have No Fear. But we just couldn't put everything in this product. There</v>
+
+00:41:51.600 --> 00:41:53.280
+<v Mark Rosewater>so many things we wanted to put in, so</v>
+
+00:41:54.150 --> 00:41:54.860
+<v Mark Rosewater>no more folks.</v>
+
+00:41:54.870 --> 00:42:00.360
+<v Blake Rasmussen>Speaking of things you wanted to put in, were there any reprints that you really wanted to get in the set but didn't make it?</v>
+
+00:42:02.810 --> 00:42:32.140
+<v Mark Rosewater>Early on in vision, we tried a lot of crazy reprints to see like part of what we wanted to do was test things to see what they thought. There was a lot of play testing going on. So a lot of times we're like, what do you think of this card? They're like, Nope. And sometimes what do you think this car? Well, let's play it. And so there was a lot of playing. We tried a lot of different things. Now the play design part is in my area, so I don't remember all the cards that we tried. We did talk about Counterspell. That was talked about. That was something that was discussed.</v>
+
+00:42:32.850 --> 00:42:47.660
+<v Mark Rosewater>It ended up being something we chose not to do. But I mean, it wasn't honest discussion. Bringing Counterspell to a format has huge ramifications, so it is not something we'll do lightly, but it was something that discussed. It wasn't honest discussion, but we ended up choosing not to do it.</v>
+
+00:42:47.670 --> 00:42:57.230
+<v Trick Jarrett>What role of reprints in your original pitch versus or in addition to Ethan's original pitch? Was that part of that original pitch when you guys were at the hackathon?</v>
+
+00:42:57.240 --> 00:43:02.950
+<v Mark Rosewater>When Ethan and I originally pitched the idea was Time Sparkle 2. So what we were looking for was reprints that were</v>
+
+00:43:03.040 --> 00:43:33.280
+<v Mark Rosewater>time spirally. Once we decided to make it A to modern product, then the parameter was all the reprints would be cards that had never before been in modern. So by reprinting them we were adding them to modern. We made it in exception for the snow covered land, but other than that every single report in the set is something that we were. It meant something that we were printed at, but now modern players could play it and so that was a conscious choice. But the modern part wasn't in the hackathon. Ethan, I guess, had pitched the idea that it could be direct to modern,</v>
+
+00:43:33.370 --> 00:43:37.390
+<v Mark Rosewater>but they said no, don't worry about that. And that didn't happen until we got divisions. That didn't happen later.</v>
+
+00:43:37.430 --> 00:43:47.110
+<v Blake Rasmussen>OK. And then we'll say Adam, Adam Prosak was on the show last week and we talked about the same counterspell deal and what his response was if you didn't catch the show last week.</v>
+
+00:43:47.160 --> 00:43:51.220
+<v Steve Sunu>And you should. You should go watch. You should go watch it, though. It's available on demand. Go back and watch.</v>
+
+00:43:51.230 --> 00:44:03.360
+<v Blake Rasmussen>It talk about the fact that counterspell really restricted the other types of counter spells you could print in the set because it just overshadows everything. You could basically if you wanted to excite people about another counterspell at half before</v>
+
+00:44:03.430 --> 00:44:12.490
+<v Blake Rasmussen>that will level or something like that. So instead the decision was made to print a bunch of interesting counters. That's how force negation got on the set.</v>
+
+00:44:12.940 --> 00:44:33.390
+<v Mark Rosewater>There's a real problem. Whenever we do a super iconic, super powerful card, it really cuts our ability to do new space and new things right. Like when Lightning Bolt we printed in standard legends, we couldn't be innovative at all with any of the direct damage because lightning bolts there. And that we had new ideas for cool compress valves and that it would be hard to do so we could push them at all</v>
+
+00:44:33.490 --> 00:44:34.360
+<v Mark Rosewater>if counterspell sitting.</v>
+
+00:44:34.370 --> 00:44:34.930
+<v Trick Jarrett>There, Yeah.</v>
+
+00:44:34.970 --> 00:44:38.740
+<v Blake Rasmussen>So exactly. And that's not to say that a future product couldn't do it at.</v>
+
+00:44:38.750 --> 00:44:41.980
+<v Mark Rosewater>Some point that we discussed it. It wasn't off the table, we discussed it.</v>
+
+00:44:41.990 --> 00:44:42.560
+<v Blake Rasmussen>Yeah</v>
+
+00:44:43.730 --> 00:44:46.140
+<v Blake Rasmussen>ohh I'd see. Next up,</v>
+
+00:44:47.570 --> 00:44:52.360
+<v Blake Rasmussen>do you guys have plans to finish the canopy land cycle? They called it the Canopy.</v>
+
+00:44:52.370 --> 00:44:53.330
+<v Mark Rosewater>Land the canopy lands that's.</v>
+
+00:44:53.340 --> 00:44:58.620
+<v Blake Rasmussen>What we're going to go with, which by the way now is super weird in that it's six of the 10 cards.</v>
+
+00:44:58.730 --> 00:45:00.850
+<v Mark Rosewater>They're called the Horizon cycle. Would have finished it, but now,</v>
+
+00:45:03.200 --> 00:45:23.300
+<v Mark Rosewater>I mean, yes, obviously we've done 6 out of 10. Yeah, I mean, I, I can't tell you what, we have immediate plans, but I do understand the importance of finishing cycles and stuff. So when we start a cycle, especially once we printed the enemy ones, the implication is someday we'll print the only ones. I can't say when or where, but it's something we're aware of that needs to get done.</v>
+
+00:45:25.640 --> 00:45:31.900
+<v Blake Rasmussen>Can't read my own handwriting. There were there were a couple of nice people who just wanted to thank you for a few things. OK,</v>
+
+00:45:32.730 --> 00:45:35.360
+<v Blake Rasmussen>drive your Drive to Work podcast, which they said was an inspiration.</v>
+
+00:45:35.370 --> 00:45:36.680
+<v Steve Sunu>Well, thank you, Astral.</v>
+
+00:45:36.690 --> 00:45:38.260
+<v Blake Rasmussen>Drift, which I don't know if you.</v>
+
+00:45:38.330 --> 00:45:40.660
+<v Trick Jarrett>Were directly How did you post in chat, Blake?</v>
+
+00:45:42.950 --> 00:45:46.120
+<v Mark Rosewater>I made actual slide but I did not make after drift so.</v>
+
+00:45:46.170 --> 00:45:46.400
+<v Blake Rasmussen>Fair.</v>
+
+00:45:46.410 --> 00:45:47.710
+<v Mark Rosewater>Enough I feel I'm.</v>
+
+00:45:47.750 --> 00:45:49.240
+<v Trick Jarrett>I think you can still take some credit.</v>
+
+00:45:50.840 --> 00:45:51.810
+<v Mark Rosewater>I didn't directly make that.</v>
+
+00:45:51.820 --> 00:45:58.610
+<v Blake Rasmussen>Card. Yep. Another question I'm seeing right now is when is the full card image gallery coming out?</v>
+
+00:45:58.620 --> 00:45:59.440
+<v Steve Sunu>Tomorrow.</v>
+
+00:45:59.450 --> 00:46:00.110
+<v Mark Rosewater>Tomorrow morning.</v>
+
+00:46:00.160 --> 00:46:04.830
+<v Blake Rasmussen>Very soon, yes, sometime between 7:38 AM Pacific Time.</v>
+
+00:46:05.000 --> 00:46:06.170
+<v Mark Rosewater>How many cards haven't they seen?</v>
+
+00:46:07.010 --> 00:46:13.960
+<v Blake Rasmussen>Ohh, that's a good question. It's probably in the ohh, I don't want, I don't know. Alright, I.</v>
+
+00:46:13.970 --> 00:46:18.260
+<v Steve Sunu>Honestly, you've seen some cards, you'll see the rest of them tomorrow. Yep.</v>
+
+00:46:18.270 --> 00:46:20.100
+<v Mark Rosewater>And the ones missing are more common and stuff I think.</v>
+
+00:46:20.110 --> 00:46:24.940
+<v Blake Rasmussen>Right. Was there any consideration to bringing back the tribal card type?</v>
+
+00:46:25.560 --> 00:46:26.090
+<v Mark Rosewater>No.</v>
+
+00:46:26.560 --> 00:46:28.300
+<v Steve Sunu>No, just immediate no.</v>
+
+00:46:28.760 --> 00:46:50.420
+<v Mark Rosewater>We've decided we've abandoned the tribal card type and we decided to stop doing it. We stopped doing it. So bringing it back once is just like reintroducing it. And so we decided not to do it. In the end, it was an experiment we tried in Laura Win, which we intended to be an ongoing thing, but we found that it tied our hands more than it helped us and so we ended up abandoning it so.</v>
+
+00:46:50.480 --> 00:46:55.050
+<v Blake Rasmussen>OK, I'm going to read. This is Joel Larson. Hey Joel,</v>
+
+00:46:55.530 --> 00:47:10.620
+<v Blake Rasmussen>I don't know if that's the same Joel Larson, but it would be old if it's the same deal. Anyway, do you feel like you had the chance to redo mechanics and keywords that had a lot of crazy cards but this time make them right? For example, a delve removal spell in red.</v>
+
+00:47:11.250 --> 00:47:25.640
+<v Mark Rosewater>Well, one of the things we did specifically was because we were trying to open up new space, we looked at mechanics that had only been done in certain colors and specifically different colors. They hadn't been done before. We took a mechanics that were Guild mechanics and just did</v>
+
+00:47:25.710 --> 00:47:47.190
+<v Mark Rosewater>going to call that wasn't that Guild or we took something that was put in certain colors for, for draft archetypes and just put them in other colors. And part of that was look, we're just trying to expand with these mechanics can do, Hey, when you go to a new color, there's all this open space cuz if you take a Guild mechanic and put it in a non Guild color, what we've never done that. And so we did a lot of that in the set.</v>
+
+00:47:47.240 --> 00:47:47.700
+<v Blake Rasmussen>OK,</v>
+
+00:47:52.580 --> 00:47:56.160
+<v Blake Rasmussen>that's not OK. You already answered that one, so</v>
+
+00:47:57.170 --> 00:48:01.520
+<v Blake Rasmussen>you may not be able to answer this question. So for anyone who's not</v>
+
+00:48:02.320 --> 00:48:16.630
+<v Blake Rasmussen>aware, so markets questions about literally everything on Magic but he doesn't actually know everything. True story. You alluded to it earlier that you're the play design team is more concerned with.</v>
+
+00:48:17.060 --> 00:48:17.670
+<v Mark Rosewater>Power balance.</v>
+
+00:48:17.680 --> 00:48:26.660
+<v Blake Rasmussen>Of power balance, modern, that sort of thing. But are you aware of any issues in modern that we're specifically trying to be solved through?</v>
+
+00:48:26.670 --> 00:48:32.630
+<v Mark Rosewater>This so one of the things that we did so Mike Majors was on the design team, both the vision design team and the set design team.</v>
+
+00:48:32.710 --> 00:49:02.880
+<v Mark Rosewater>And there were a specific there's some contractors and some normal play design people that were had allocated time to do play testing for modern. Yep. And then they would gather information and there's two ways it would work. Sometimes we would come up with stuff and then Michael would take it and see whether or not it made sense for modern. And sometimes they would come to us and said, oh, this deck is really like it's a Tier 2 deck. We'd like to see it tier 10. Could you make something that fits this thing? And then we would design stuff for that. So there was a lot of work,</v>
+
+00:49:02.950 --> 00:49:32.970
+<v Mark Rosewater>spent a lot of time trying to fine tune and make things. Now look, we don't know. We don't wanna make cards that we know for sure are we wanna complex enough system that you're not gonna figure out two seconds later. Cuz look, there's only 20 bus and there's millions of you. So we make cards and we try to push them in directions we think they'll get played. And so we very constantly looked at current archetypes, archetypes we thought they were close or Tier 2 things we could push up. We made some new cards without maybe you could build new archetypes around.</v>
+
+00:49:33.300 --> 00:49:34.990
+<v Mark Rosewater>So there was a lot of, like</v>
+
+00:49:35.650 --> 00:50:05.260
+<v Mark Rosewater>I earlier said, that this wasn't made just for the modern player. That doesn't mean we didn't spend a lot of time and energy thinking about the modern player and play design in particular. Play tested a lot. This was not an insignificant amount of time. One of the major things we did when we signed up for this product is signed up a whole bunch of time for people, including contractors that we brought in, people from outside that we brought in to play tabs to make sure that we were really trying to make some honest things from modern. I mean, I don't know what will or won't hidden modern. It's hard for us to tell, but</v>
+
+00:50:05.590 --> 00:50:06.410
+<v Mark Rosewater>did a lot of.</v>
+
+00:50:06.500 --> 00:50:07.970
+<v Steve Sunu>Yeah, ohh.</v>
+
+00:50:07.980 --> 00:50:20.080
+<v Mark Rosewater>Not we made a lot of real honest attempts. So I mean, I think this will impact Modern. I don't 100 know what will, what won't, but we made some real honest attempts to do it and we really looked at what Modern was doing and making some of our cards.</v>
+
+00:50:20.120 --> 00:50:25.250
+<v Blake Rasmussen>Makes sense. Will we ever see Garrick again? Yes. Cool.</v>
+
+00:50:27.510 --> 00:50:39.650
+<v Mark Rosewater>I publicly said in the near future, near being vague, but we have plans for him. It is something in which, for example, I know exactly where he is, I know where he's coming up, he's coming up. You guys can't know.</v>
+
+00:50:39.660 --> 00:50:42.200
+<v Steve Sunu>He's right behind you. Right behind.</v>
+
+00:50:42.210 --> 00:50:43.450
+<v Blake Rasmussen>You like 7 years?</v>
+
+00:50:43.460 --> 00:50:48.670
+<v Mark Rosewater>In the work way ahead of time, so I know where he's coming. He's coming eventually, so.</v>
+
+00:50:48.710 --> 00:50:49.300
+<v Blake Rasmussen>Cool.</v>
+
+00:50:51.890 --> 00:51:01.010
+<v Blake Rasmussen>Were there? Was there any talk of this question? Was specifically about a two man enchantress in the back, but any enchantress supports in this set Was there ever?</v>
+
+00:51:01.020 --> 00:51:20.230
+<v Mark Rosewater>Mobile, I don't. I mean, I know there's a lot of talk. Mike made a whole chart of all the different archetypes and stuff they were looking at. That was not the area that I was super involved in. So I don't know whether they at any point talked about in chanter stuff. Modern has a lot of different decks, so while we made a lot of throws, a lot of them,</v>
+
+00:51:20.570 --> 00:51:50.090
+<v Mark Rosewater>but not Merfolk, there's just not every deck we could hit. Yeah, but but if players enjoy Modern Horizons, if you all go out and buy a lot of modern Horizons and communicate to the people that I report to that you like this, I'm happy to make more. Just you have to convince people you want more of this. So please go buy it. If you like Modern rises, the more support you chose for both in buying product and in voicing your how much you like it, that will.</v>
+
+00:51:50.650 --> 00:52:01.200
+<v Mark Rosewater>We were teasing before about another modern responds. I would love to do another another modern Horizon, but we need you guys to show us that you like it and want it and that I'm happy to make more. It was very fun to make.</v>
+
+00:52:01.990 --> 00:52:13.540
+<v Blake Rasmussen>It's kind of like how we got another unset. Yes, yeah, yeah. I think there are other questions in here, but they are either repeats of old ones or things we can't answer.</v>
+
+00:52:13.550 --> 00:52:14.100
+<v Steve Sunu>Sorry.</v>
+
+00:52:16.000 --> 00:52:30.470
+<v Blake Rasmussen>So I think we're gonna call that it. So, Mark, thank you for joining us. Trick, thank you for joining us. And chat was very appreciative of your card. They were like, you upset it wasn't a goblin but that's OK.</v>
+
+00:52:31.870 --> 00:52:33.710
+<v Blake Rasmussen>Question are you still gonna put in your Kiki?</v>
+
+00:52:33.720 --> 00:52:40.810
+<v Trick Jarrett>It is still gonna go on Kijiji. I don't. I have to remember if allocate is actually still on the deck. I think it's still is. If it's not, I'll put it back in with it.</v>
+
+00:52:40.880 --> 00:52:42.070
+<v Steve Sunu>OK, Yeah.</v>
+
+00:52:42.080 --> 00:52:46.290
+<v Blake Rasmussen>That's fair enough. We've got a couple cool things coming.</v>
+
+00:52:46.340 --> 00:52:48.890
+<v Steve Sunu>Up, yeah, big, big next couple of weeks.</v>
+
+00:52:49.280 --> 00:53:01.650
+<v Blake Rasmussen>Couple weeks, couple days, yeah, lots of things happening. So first up tomorrow is the loading ready run pre pre release for Modern Horizons. We've got some really great guests. Kenji</v>
+
+00:53:01.970 --> 00:53:10.640
+<v Blake Rasmussen>Numorphan, Nummy, you sure will be there. Brittany MTG nerd girl Hamilton will be there. Brian David-Marshall of fresh off his retirement, I guess from.</v>
+
+00:53:10.650 --> 00:53:11.440
+<v Trick Jarrett>Coverage is.</v>
+
+00:53:11.450 --> 00:53:15.600
+<v Blake Rasmussen>Coming on camera again, can't keep them away from the camera and then Michael.</v>
+
+00:53:15.610 --> 00:53:16.810
+<v Mark Rosewater>Majors I was just talking about.</v>
+
+00:53:16.820 --> 00:53:17.920
+<v Blake Rasmussen>It's just talking about was.</v>
+
+00:53:18.090 --> 00:53:19.920
+<v Trick Jarrett>It's almost like we sent him on purpose.</v>
+
+00:53:19.930 --> 00:53:27.120
+<v Mark Rosewater>What? What? Michael worked really, really hard in this project. This was amazing. His major responsibility for.</v>
+
+00:53:27.620 --> 00:53:27.720
+<v Steve Sunu>A.</v>
+
+00:53:27.730 --> 00:53:28.050
+<v Blake Rasmussen>Year and a.</v>
+
+00:53:28.060 --> 00:53:28.850
+<v Mark Rosewater>Half.</v>
+
+00:53:29.370 --> 00:53:38.910
+<v Blake Rasmussen>Yeah. So if you have actually, if you have questions about the modern balance in this set and hitting the format, I would watch that show. I guarantee he'll talk.</v>
+
+00:53:38.920 --> 00:53:48.600
+<v Trick Jarrett>About some of that stuff, we'll be hosting on our channel, of course, but you'll want to be in the loading Ready Run Twitch channel around starting at 11 AM tomorrow to watch their event. They're going to be drafting that playing sealed.</v>
+
+00:53:48.610 --> 00:53:59.260
+<v Blake Rasmussen>Yeah, we also have this is ongoing. So this started this past week. We have a series of events being played on Arena</v>
+
+00:53:59.370 --> 00:54:13.450
+<v Blake Rasmussen>by some of our fans favorite streamers all going through the Chronicles event that is ongoing. So we already had Merchant playing. The Momir event, which is almost ended, is very.</v>
+
+00:54:13.460 --> 00:54:14.530
+<v Steve Sunu>Close. Today is the last day.</v>
+
+00:54:14.540 --> 00:54:25.770
+<v Blake Rasmussen>Is the last day so and then William Jensen is going to be streaming the Popper event on June 3rd, which is next week from 4:00 to 6:00 PM Pacific Time.</v>
+
+00:54:26.220 --> 00:54:27.910
+<v Trick Jarrett>Following R&amp;D plays MTG.</v>
+
+00:54:28.220 --> 00:54:29.090
+<v Blake Rasmussen>Immediately after</v>
+
+00:54:29.380 --> 00:54:35.720
+<v Blake Rasmussen>that's fun. So just you know, just start watching Rd. plays MTG starting at just keep going trick. Who are these other?</v>
+
+00:54:35.730 --> 00:55:00.000
+<v Trick Jarrett>People bloody another one of our magic streamers also streaming this weekend from DreamHack, but she'll be streaming for us on June 10th for the Singleton format. Amazonian Amy Awesome wonderful has also been a guest to the pre pre release in the past. She'll be playing the counters format. If you aren't aware that is counters as in like proliferates, but it's not exactly proliferate on the implementation.</v>
+
+00:55:00.160 --> 00:55:03.590
+<v Trick Jarrett>Not counters as in counter spell or negation or anything like that.</v>
+
+00:55:03.600 --> 00:55:05.290
+<v Steve Sunu>Sounds prolific. Great trick.</v>
+
+00:55:06.650 --> 00:55:07.240
+<v Trick Jarrett>I counter.</v>
+
+00:55:07.250 --> 00:55:08.720
+<v Steve Sunu>You. I don't know.</v>
+
+00:55:08.880 --> 00:55:20.000
+<v Trick Jarrett>And the Death Scene will be streaming for us on June 24th playing Ravnica Constructed. And so they'll all be streaming following R&amp;D plays on Mondays for the next 4 weeks.</v>
+
+00:55:20.370 --> 00:55:24.300
+<v Blake Rasmussen>Great. And then probably for Great Steve</v>
+
+00:55:25.820 --> 00:55:27.490
+<v Blake Rasmussen>next week, Steve's running.</v>
+
+00:55:27.500 --> 00:55:29.570
+<v Steve Sunu>This. Yes I am. Yes, I am.</v>
+
+00:55:29.580 --> 00:55:30.370
+<v Blake Rasmussen>Be here.</v>
+
+00:55:31.180 --> 00:55:34.630
+<v Steve Sunu>Don't worry, don't worry. It's a real show. It is a real, it's a real show.</v>
+
+00:55:34.640 --> 00:55:38.810
+<v Blake Rasmussen>Yeah. So next week we have some great guests. It's still Modern Horizons focus.</v>
+
+00:55:38.820 --> 00:55:50.550
+<v Steve Sunu>So, but the pre release from Modern Horizons is next Friday and we have a show of the day before. What better way to get people prepared than running a pre-release primer with some really cool guests? So we've got even Flesher is going to be on.</v>
+
+00:55:50.640 --> 00:55:51.650
+<v Mark Rosewater>This was a baby.</v>
+
+00:55:51.820 --> 00:55:55.710
+<v Steve Sunu>So, and then Mark Higgins is going to be on and we're also going to have Cache Marsh</v>
+
+00:55:55.780 --> 00:55:56.460
+<v Steve Sunu>back on the show.</v>
+
+00:55:56.510 --> 00:56:04.540
+<v Blake Rasmussen>Absolutely. So that show is going to be an hour later, Yes. No. So it's gonna start at 3:00 PM Pacific Time. So whatever time you tuned in today.</v>
+
+00:56:04.630 --> 00:56:05.330
+<v Steve Sunu>One hour later.</v>
+
+00:56:05.340 --> 00:56:08.180
+<v Blake Rasmussen>Caught the beginning of the show 1 hour later.</v>
+
+00:56:08.230 --> 00:56:12.070
+<v Trick Jarrett>If you do TuneIn at 2:00, we'll be running this show probably.</v>
+
+00:56:12.080 --> 00:56:13.950
+<v Steve Sunu>Yeah, probably. And we'll be going.</v>
+
+00:56:13.960 --> 00:56:15.170
+<v Trick Jarrett>Over I can make that happen.</v>
+
+00:56:15.180 --> 00:56:26.320
+<v Steve Sunu>We'll be going over what you're going to do. It modernizes, release the stuff you're going to get, sort of how it's going to go, the archetypes, what it is that you can build. I'm really excited about it because I want to play Modern Horizons.</v>
+
+00:56:26.390 --> 00:56:27.660
+<v Steve Sunu>Sounds really cool. And you get to.</v>
+
+00:56:27.670 --> 00:56:29.980
+<v Blake Rasmussen>Throw off the shackles of me holding you back.</v>
+
+00:56:30.800 --> 00:56:35.010
+<v Steve Sunu>Oh, oh, Blake, you act like you act like you hold me back regularly.</v>
+
+00:56:36.360 --> 00:56:36.790
+<v Blake Rasmussen>Not.</v>
+
+00:56:36.800 --> 00:56:37.080
+<v Steve Sunu>Fair.</v>
+
+00:56:37.090 --> 00:56:43.740
+<v Blake Rasmussen>Enough. And then the other thing we have going on is Saturday is another episode.</v>
+
+00:56:43.800 --> 00:56:44.470
+<v Trick Jarrett>Week 4.</v>
+
+00:56:44.480 --> 00:56:48.850
+<v Blake Rasmussen>Week 4 of MPL weekly that always trips me up cuz we're weekly I'm.</v>
+
+00:56:48.860 --> 00:56:52.250
+<v Steve Sunu>Teaching MPL weekly, believe me for the spark split.</v>
+
+00:56:52.320 --> 00:57:01.020
+<v Blake Rasmussen>Yes. So it's coming down to the wire. We could see some people clinch some spots this week. Maybe, maybe not.</v>
+
+00:57:01.060 --> 00:57:06.630
+<v Trick Jarrett>I don't honestly recall the matchups and how it plays out, but we're definitely getting down to that point where we will soon.</v>
+
+00:57:07.010 --> 00:57:12.780
+<v Trick Jarrett>Next week, we'll definitely know, yeah. Who are the four people who get that valuable</v>
+
+00:57:13.970 --> 00:57:18.230
+<v Trick Jarrett>the trip directly to Day 2 of MCC 3? But yeah, it's.</v>
+
+00:57:18.240 --> 00:57:19.970
+<v Blake Rasmussen>Starting what time was that episode?</v>
+
+00:57:19.980 --> 00:57:44.030
+<v Trick Jarrett>Start. That will start at noon on Saturday Pacific, 12:00 PM. If you didn't, you missed last week. We will be directly proceeding. Yeah, I'll probably that too. Thank you. We'll be directly leading into this week's broadcast with last week's broadcast. So if you want to start your Saturday morning watching MPL play, you're welcome to come in and hang out and watch that leading into week fours. Also notable for this week</v>
+
+00:57:44.110 --> 00:57:50.010
+<v Trick Jarrett>is a Savage and Jess will be entering catching up on their matches, so you'll finally.</v>
+
+00:57:50.020 --> 00:57:51.570
+<v Blake Rasmussen>Get the newest members of the.</v>
+
+00:57:51.580 --> 00:57:52.800
+<v Trick Jarrett>MPL. Yep, absolutely.</v>
+
+00:57:52.840 --> 00:58:13.890
+<v Blake Rasmussen>Interesting to see how they do so thank you everyone for tuning in again. Tomorrow is both the pre pre release and the full card image gallery. So you'll get to see so much Modern Horizons tomorrow and then the actual pre release is the following week. Yes, Modern Horizon has a pre release so check with your local store, see when</v>
+
+00:58:14.130 --> 00:58:15.150
+<v Blake Rasmussen>they're running events</v>
+
+00:58:16.040 --> 00:58:18.790
+<v Blake Rasmussen>and then it releases the week following.</v>
+
+00:58:18.800 --> 00:58:23.990
+<v Trick Jarrett>That and those pre releases are sealed or draft. Yes, so you can draft Modern Horizons next week.</v>
+
+00:58:24.040 --> 00:58:25.710
+<v Blake Rasmussen>Yeah, looking forward to that.</v>
+
+00:58:25.910 --> 00:58:26.710
+<v Steve Sunu>Would be great.</v>
+
+00:58:27.040 --> 00:58:34.010
+<v Blake Rasmussen>So thank you for tuning in. I won't see you next week, Steve, but yeah, thanks everyone. Have a good one.</v>
+
+00:58:34.200 --> 00:58:34.580
+<v Trick Jarrett>Thanks.</v>

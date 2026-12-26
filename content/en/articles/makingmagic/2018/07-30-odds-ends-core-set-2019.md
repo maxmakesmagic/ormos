@@ -110,7 +110,7 @@ The problem from a card perspective was this happened late in set design. (The i
 
 And that is why Ugin, who seems like such a perfect fit for the set, doesn't have a card.
 
-If you'd like to learn more about this from the Narrative team's perspective, be sure to watch the episode of Weekly MTG featuring Principle Entertainment Designer Nic Kelman and Senior Franchise Art Director Daniel Ketchum.
+If you'd like to learn more about this from the Narrative team's perspective, be sure to watch the episode of Weekly MTG featuring Principle Entertainment Designer Nic Kelman and Senior Franchise Art Director Daniel Ketchum. [Listen to the episode and read the transcript](/podcasts/c6d01b331ddc56e7b2b708507c57a7596a2c19b183491e0a25617685d16d6dde).
 
 * * *
 

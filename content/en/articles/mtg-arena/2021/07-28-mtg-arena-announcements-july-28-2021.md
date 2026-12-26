@@ -110,7 +110,7 @@ Arriving August 26 on *MTG Arena*, [*Jumpstart: Historic Horizons*](/en/articles
 
 [Get the scoop on IGN](https://www.ign.com/articles/jumpstart-historic-horizons-spoilers-mtg-arena-digital-only-card-reveal-details) from Vice President of Design Aaron Forsythe and *MTG Arena* Game Director Jay Parker. Then stop back in tomorrow for the State of the Game article covering the upcoming August 24 release to find out what's coming in *MTG Arena*.
 
-Plus, tune in tomorrow for the *MTG Arena*-focused "Weekly MTG" starting at 2 p.m. PT at [twitch.tv/magic](http://twitch.tv/magic).
+Plus, tune in tomorrow for the *MTG Arena*-focused "[Weekly MTG](/podcasts/f25bea6e6cd15b812b2404c937012addce813e6feec2f1297d8b399b9556a001)" starting at 2 p.m. PT at [twitch.tv/magic](http://twitch.tv/magic).
 
 # Welcome to the Yawning Portal
 

@@ -1,0 +1,1456 @@
+WEBVTT
+
+00:00:01.720 --> 00:00:11.220
+<v Blake Rasmussen>Welcome to Weekly MTG, the only magic news show coming to you from inside Wizards of the Coast. And today we have two amazing guests from</v>
+
+00:00:11.970 --> 00:00:34.980
+<v Blake Rasmussen>groups outside the company, but they're inside now working here doing things for us. But but they're here because of what they do outside, which is work on the Commander Rules Committee. Committee knew I was going to do that and the Commander Advisory Group. So we've got Sheldon Menery, godfather of Commander here, and we've got Adam Styborski</v>
+
+00:00:35.700 --> 00:00:59.610
+<v Blake Rasmussen>on the Commander Advisory Group. So we're going to talk today about the big announcement that we made yesterday with The Command Zone. Gavin Verhey was on there. A bunch of you have watched it. A bunch of you have read the article. We're gonna go through that today, get their reactions because true story, Stibbs, as we call him, didn't actually know what the announcement was going to be. Really.</v>
+
+00:00:59.620 --> 00:01:00.360
+<v Steve Sunu>Happy here.</v>
+
+00:01:00.370 --> 00:01:06.330
+<v Blake Rasmussen>He works here now. No idea, but first step does the news.</v>
+
+00:01:06.750 --> 00:01:36.680
+<v Steve Sunu>That's right, we have news this week, lots of news, so much news, incredible news, but first of all, uh fractional invites went up today. That information about fractional invites for next year's players tour and you can find that on magic dot G. I'm not going to go over it here because there are a lot of aspects to it that I would not be able to do in the time it usually takes to do the news, but magic dot G go check it out and if you have questions, please tweet at magic esports. We also have Ponies the Galloping still going on as a special charity</v>
+
+00:01:36.750 --> 00:02:06.730
+<v Steve Sunu>product benefiting Extra Life, as it says right there on the slide, in the spirit of love, friendship and beyond. Each purchase of Ponies the Galloping raises funds for Seattle Children's Hospital and it is available from October 22nd to November 5th, 2019. November 5th is next week. So if you are interested in picking up one of these lovely sets of silver border, double silver bordered cards based on My Little Pony in collaboration with My Little Pony Team and Wizards of the Coast, go ahead and do that. They are $50 apiece on Hasbro</v>
+
+00:02:06.800 --> 00:02:37.270
+<v Steve Sunu>pulse.com. Also benefiting Extra Life, we have our Magic Extra Life Charity stream going on on Saturday, November 2nd at starting at 4:00 PM Pacific. Right after MPL Weekly. Special guest MTG Nerd Girl, the Asian Avenger and Riot Skarsgard come into play. With us here in the building going to do some pretty sweet Magic related things and maybe some not Magic related things. I don't know what the schedule is. It's a surprise. It's going to be amazing. People inside the building, people outside the building doing some crazy things to help benefit Extra Life, a great charity.</v>
+
+00:02:37.460 --> 00:02:42.190
+<v Steve Sunu>And Speaking of MPL Weekly, let's take a look at that bracket that you're going to be able to see this Saturday.</v>
+
+00:02:42.910 --> 00:03:13.230
+<v Steve Sunu>As you'll see, we have a special wild card slot at the very bottom there. This wild card slot is to help determine tiebreakers, not just based on the traditional tie breaker system. We're actually having all of the folks with Tide records to get that last slot actually play. So you'll see there will be a wild card playoff between Andrew Cuneo and Andrea Mengucci to see who gets that final lower semifinals bracket slot. The winner of that match will play Matt Nass in the lower semifinals. The winner of that, of course, will play the loser of the upper finals between Shoto Yasa, Oka and Sharsha</v>
+
+00:03:13.300 --> 00:03:13.750
+<v Steve Sunu>Hard,</v>
+
+00:03:14.620 --> 00:03:16.680
+<v Steve Sunu>and then we'll go on to the grand finals.</v>
+
+00:03:18.710 --> 00:03:36.640
+<v Steve Sunu>Something, something, yes, yes, indeed. So let's go ahead. And that's the news. Ohh, wait, no, we've got one more thing, Ben and restricted list coming up. Pioneer coming on Monday. We're going to have a B&amp;R for Pioneer. So I know a lot of you like Pioneer. We're going to do that. It's going to be great.</v>
+
+00:03:38.970 --> 00:03:43.340
+<v Blake Rasmussen>Thanks, Steve. You may have seen me throw something in our producer, Sean. Are we hosting someone right now?</v>
+
+00:03:45.320 --> 00:03:45.670
+<v Sheldon Menery>Shouldn't.</v>
+
+00:03:47.210 --> 00:03:48.960
+<v Blake Rasmussen>We're checking that real quick.</v>
+
+00:03:48.970 --> 00:03:56.000
+<v Steve Sunu>Are we hosting someone? Can they? Can they hear us and not? I have no idea. That would be hilarious if they could hear us and it was over. It was over somebody else's.</v>
+
+00:03:56.050 --> 00:04:09.000
+<v Blake Rasmussen>We're checking on that. Well, we check on that a little bit more about today's show. We're gonna do a Q&amp;A session with Sheldon and Adam at the end of the show, so make sure you put your questions in chat</v>
+
+00:04:10.080 --> 00:04:15.510
+<v Blake Rasmussen>and we will get to them. And Sean is going to let me know if we are good to go.</v>
+
+00:04:16.460 --> 00:04:26.450
+<v Steve Sunu>We gotta go. Fun show. Yeah. Love it. You've never had this issue before? But this never happened before. Yeah. Hey, man, we're good. We're good. Yeah.</v>
+
+00:04:26.490 --> 00:04:26.910
+<v Blake Rasmussen>OK,</v>
+
+00:04:27.800 --> 00:04:29.130
+<v Blake Rasmussen>in that case ignore me.</v>
+
+00:04:29.260 --> 00:04:30.310
+<v Steve Sunu>So let's.</v>
+
+00:04:30.320 --> 00:04:43.710
+<v Blake Rasmussen>Talk about the Commander 2020 announcements yesterday. So steps you didn't know much about it, Sheldon, did you know going in? OK, so Adam, let's start with you since it was it was a surprise to you. What was your reaction? What was your initial reaction?</v>
+
+00:04:45.040 --> 00:04:57.730
+<v Adam Styborski>Wow. There's a lot of cool things coming. So I like to have all the cool commander stuff, and that's something that I'm really big on doing. I just tried to keep at least one copy of the cool things. So it's a lot of cool things to kind of take in and I'm trying to</v>
+
+00:04:57.800 --> 00:05:11.680
+<v Adam Styborski>envision just how much more storage I'm going to need after next year is it feels like it feels like I'm gonna double up on like all these awesome legendary creatures I want to build next 4 or and getting copies of the cards that I need for other decks already.</v>
+
+00:05:12.570 --> 00:05:13.620
+<v Blake Rasmussen>Well, you, Sheldon.</v>
+
+00:05:13.710 --> 00:05:18.960
+<v Sheldon Menery>I learned about most of it after I got into the building at the beginning of October.</v>
+
+00:05:20.060 --> 00:05:23.670
+<v Sheldon Menery>And I was excited then. But I got to tell you yesterday,</v>
+
+00:05:24.400 --> 00:05:53.790
+<v Sheldon Menery>about four or 5:00 in the afternoon, I was chatting online with my wife. She's like, how's your day going? And he said, well, there was, you know, some big kind of commander announcements today. And it's a bunch stuff you don't care about. But my pulse is still pounding, not from the announcement, but from everybody's reaction to the announcement. You know, I was paying attention to the social media escape, and everybody was just jazzed. And I could like, I could still feel that I was excited about their excitement.</v>
+
+00:05:54.390 --> 00:05:57.590
+<v Blake Rasmussen>So let's walk through exactly what we announced yesterday.</v>
+
+00:05:58.240 --> 00:06:23.730
+<v Blake Rasmussen>So we announced everything we're doing in 2024. Commander 4, Commander, 4 Commander 4 Commander, commander. And it was big because in past years we've done a focused commander said every year. And then the other sets were released always have some little goodies here and there for commander. But these are, it's the year of commander essentially next year. So we announced 4 things. So we announced the Acoria.</v>
+
+00:06:23.770 --> 00:06:25.110
+<v Steve Sunu>Good job. Thank you. That's.</v>
+
+00:06:25.120 --> 00:06:26.970
+<v Blake Rasmussen>Correct. It is pronounced Acoria</v>
+
+00:06:28.210 --> 00:06:55.960
+<v Blake Rasmussen>Commander product. So this is five decks. This is essentially what you've come to know and love as the Commander release every year, and it is going to be themed after Acoria. Now the reprints can come from anywhere, but all the new cards are going to be themed after a query. There will be 5 decks. Otherwise it will be pretty close to the Commander products that you are used to. The next one that we announced is Commander Collection Green.</v>
+
+00:06:56.690 --> 00:06:59.140
+<v Blake Rasmussen>So this is kind of a</v>
+
+00:06:59.990 --> 00:07:07.720
+<v Blake Rasmussen>from vault signature spellbook ish kind of deal that'll have I believe it's 8 green cards.</v>
+
+00:07:07.730 --> 00:07:08.810
+<v Steve Sunu>What green cards?</v>
+
+00:07:08.820 --> 00:07:10.020
+<v Blake Rasmussen>Green cards, that's.</v>
+
+00:07:10.030 --> 00:07:10.870
+<v Steve Sunu>Crazy. I never would have.</v>
+
+00:07:10.880 --> 00:07:25.110
+<v Blake Rasmussen>Guessed that. And there'll be special green cards that are among the most heavily played in the format, all with new arts. In fact, Speaking of art, we showed off some of that art. We didn't say what the cards were,</v>
+
+00:07:26.240 --> 00:07:29.540
+<v Blake Rasmussen>but we did show off. Some are for people to take some guesses.</v>
+
+00:07:31.990 --> 00:07:36.190
+<v Blake Rasmussen>I've seen a lot of people making guesses about this one. I don't remember what this one is, so</v>
+
+00:07:36.910 --> 00:07:40.280
+<v Blake Rasmussen>I'm guessing right along with you even though I picked out this art.</v>
+
+00:07:41.090 --> 00:07:43.140
+<v Steve Sunu>For the implant has a very short memory.</v>
+
+00:07:43.150 --> 00:07:44.540
+<v Blake Rasmussen>Short memory, yeah.</v>
+
+00:07:46.610 --> 00:07:46.950
+<v Blake Rasmussen>See you</v>
+
+00:07:47.630 --> 00:07:51.630
+<v Blake Rasmussen>take your guesses. The Internet has a lot of guesses that I'm sure people can find.</v>
+
+00:07:53.850 --> 00:08:06.590
+<v Blake Rasmussen>So let me let me unpack this a little bit. Because the existence of Commander Collection Green implies that there's probably maybe some other colors in the future, maybe I don't know. What do you guys think about this product?</v>
+
+00:08:07.850 --> 00:08:08.100
+<v Sheldon Menery>Good.</v>
+
+00:08:11.450 --> 00:08:14.940
+<v Adam Styborski>I play green in a lot of commander decks, yeah. So yeah, I think it's.</v>
+
+00:08:14.950 --> 00:08:16.500
+<v Steve Sunu>Better than me too. Yeah, it's.</v>
+
+00:08:16.510 --> 00:08:27.440
+<v Adam Styborski>Crazy. Yeah. So I'm excited to find out what's in it because I probably need some copies of those cards and I want to get them into some decks. And I like cool new cards with shiny art. It's cool.</v>
+
+00:08:27.710 --> 00:08:30.370
+<v Blake Rasmussen>Sheldon, what would you say you, I know you have</v>
+
+00:08:31.740 --> 00:08:38.310
+<v Blake Rasmussen>more decks than I care to count, but what would you say you're most played color is green, green.</v>
+
+00:08:38.380 --> 00:08:46.370
+<v Sheldon Menery>Green, green, green, probably green and black together. OK, like a really close to each other. But yeah, green, I mean, green is</v>
+
+00:08:47.120 --> 00:09:02.910
+<v Sheldon Menery>the flexible color in magic and there's, there are a lot of tools in your, in your green toolbox, so it makes sense. And of course, I like to turn creature sideways. So, well, who doesn't? Green is a good color for that. People like Blake who hate fun.</v>
+
+00:09:03.420 --> 00:09:07.070
+<v Blake Rasmussen>I'll have you know that most of my commander decks are green</v>
+
+00:09:08.520 --> 00:09:10.570
+<v Blake Rasmussen>except for the green, Blue specifically.</v>
+
+00:09:10.580 --> 00:09:12.560
+<v Sheldon Menery>Yeah, still stands.</v>
+
+00:09:15.080 --> 00:09:43.390
+<v Blake Rasmussen>The third, the third product we announced is the Zendikar Rising Commander docs. So these are going to be, as Gavin said on the announcement, there shouldn't just be one good time to start commander during the year when the commander decks on. It should be a good time to start all the time. And so this is another on ramp for particularly newer players looking to get into Commander.</v>
+
+00:09:44.400 --> 00:10:00.660
+<v Blake Rasmussen>There will be two decks and yeah, they will have they have new cards, but fewer new cards than the Equirria decks. Thank you. Still have a bunch of reprints, a bunch of staples that you need to get into it. And then finally Commander Legends.</v>
+
+00:10:01.050 --> 00:10:03.720
+<v Steve Sunu>This is the thing that I think most people have. Like, really?</v>
+
+00:10:03.730 --> 00:10:05.960
+<v Blake Rasmussen>Also the furthest away, which was the biggest tease.</v>
+
+00:10:05.970 --> 00:10:07.130
+<v Steve Sunu>Yeah, yeah.</v>
+
+00:10:07.170 --> 00:10:08.880
+<v Blake Rasmussen>Sorry, we did that.</v>
+
+00:10:09.690 --> 00:10:10.700
+<v Steve Sunu>It's Blix fault.</v>
+
+00:10:10.710 --> 00:10:14.400
+<v Blake Rasmussen>It's kind of. The thing is, we wanted to give context for the full</v>
+
+00:10:14.480 --> 00:10:32.870
+<v Blake Rasmussen>here. This was it was a big announcement, and just talking about the Acoria decks leaves a lot of questions. Well, what about characters I love that aren't themed after Aquaria? I wanna see new versions of old legends like this art that we also showed off.</v>
+
+00:10:32.940 --> 00:10:36.330
+<v Steve Sunu>And that Gavin confirmed. So it's OK for us to say this is Baron.</v>
+
+00:10:36.340 --> 00:10:37.630
+<v Blake Rasmussen>Singer. This is Baron Singer.</v>
+
+00:10:39.190 --> 00:10:46.420
+<v Blake Rasmussen>So what does that mean to you guys and the Commander community to be able to revisit first of all these old legends?</v>
+
+00:10:48.040 --> 00:11:10.390
+<v Adam Styborski>I mean, at least at least for me, like I've had 20 years of on and off magic. Awesome. And so when I see like old kind of planes, walkers come back or other characters come back, like it reminds me of some of the stuff. Like I remember Baron Sengir being a big giant card that my buddy could like beat me over the head with, like when I learned magic. So now maybe I can do it to him. That would be fun.</v>
+
+00:11:11.520 --> 00:11:12.410
+<v Sheldon Menery>Yeah, I mean,</v>
+
+00:11:13.250 --> 00:11:14.250
+<v Sheldon Menery>we have professional</v>
+
+00:11:14.970 --> 00:11:39.880
+<v Sheldon Menery>card developed designers and developers now and we didn't really back then because we were just sort of making it up as we went along. And getting a play design team to really sharpen and hone these new cards is great because you get the nostalgia that steps talking about because I'm like, man, they're singer seems like it'd be a cool card.</v>
+
+00:11:39.930 --> 00:11:43.040
+<v Blake Rasmussen>It's so cool and it's just not that good the original.</v>
+
+00:11:44.530 --> 00:11:45.460
+<v Sheldon Menery>It's less good.</v>
+
+00:11:45.510 --> 00:11:48.770
+<v Blake Rasmussen>It is less good than other eight mana options.</v>
+
+00:11:48.780 --> 00:11:50.060
+<v Steve Sunu>Yeah.</v>
+
+00:11:50.190 --> 00:11:53.240
+<v Sheldon Menery>Creatures. Creatures in the 21st century are decidedly.</v>
+
+00:11:53.250 --> 00:12:10.210
+<v Blake Rasmussen>Better here, Yeah. I mean, to be honest, even creatures around that time were better. Baron took a backseat to Autumn Willow during that time, but that's a different story. Yeah. So those are the four things that we announced. It's going to be a big year.</v>
+
+00:12:12.920 --> 00:12:13.990
+<v Blake Rasmussen>There was a fifth thing.</v>
+
+00:12:14.000 --> 00:12:17.030
+<v Sheldon Menery>I thought there were decks that were going along with commanders, Commander legends.</v>
+
+00:12:17.040 --> 00:12:25.590
+<v Blake Rasmussen>Too. Ohh, yes, there will be. Yeah, yeah, it's, it's all kind of one thing. But Commander Lender Legends will also have the preconstructed decks that will go along with.</v>
+
+00:12:25.600 --> 00:12:28.330
+<v Steve Sunu>It thank you for keeping us honest shelter yeah that's why we like you on the.</v>
+
+00:12:28.340 --> 00:12:29.960
+<v Blake Rasmussen>Show he works here now he knows these.</v>
+
+00:12:29.970 --> 00:12:31.630
+<v Sheldon Menery>Things is my brand.</v>
+
+00:12:31.640 --> 00:12:32.710
+<v Steve Sunu>Yeah, exactly.</v>
+
+00:12:34.190 --> 00:12:51.950
+<v Blake Rasmussen>So we are going to continue to talk about these products and stuff, but I also want to talk, we've got a member of the Rules Committee, we've got a member of the commander advisory group here. So we want to talk about broad commander strokes. We want to talk about rules, including the rule that shall not be named because we.</v>
+
+00:12:51.960 --> 00:12:53.530
+<v Steve Sunu>Also are in a jar.</v>
+
+00:12:53.600 --> 00:13:03.550
+<v Blake Rasmussen>We'll get to that in a moment. We also want to take your questions though, so put any command or question you can think of and chat. This is your chance to ask Sheldon or Stibbs</v>
+
+00:13:04.200 --> 00:13:23.180
+<v Blake Rasmussen>your thoughts are and they can kind of reflect on what the other parts of their groups might think as well. But all opinions are their own. So let's start by talking about, I've talked about the two groups. What is the difference between the Commander Advisory Group and the Rules Committee with regards to managing commander?</v>
+
+00:13:23.890 --> 00:13:24.580
+<v Sheldon Menery>Gonna start.</v>
+
+00:13:24.910 --> 00:13:32.220
+<v Adam Styborski>Sure. So in kind of, I think my words, the commander advisory group is the group of people that everyone thinks makes the commander rolls.</v>
+
+00:13:32.290 --> 00:13:33.900
+<v Steve Sunu>And gets yeah.</v>
+
+00:13:34.010 --> 00:13:34.840
+<v Adam Styborski>So,</v>
+
+00:13:36.200 --> 00:13:58.310
+<v Adam Styborski>but more straightforwardly, it's really, it really is an advisory body and it functions exactly like an advisory body does. We hear feedback, like I wanna hear feedback. I've gotten lots of cool feedback hearing from players and friends and mostly things that they want to change or don't change. And all of these things kind of give us the ability to take some of these things and think about them, distill what we hear,</v>
+
+00:13:59.070 --> 00:14:25.760
+<v Adam Styborski>uh, and, and bring a broader range and a broader depth of feedback to the Rules Committee than the Rules Committee would get by themselves. And it's just really this passes through conduit where we can argue fervently over the things we're really passionate about, but also provide really even handed, like you're worried about this on the Rules Committee, but honestly, that's not what the community is worried about. They're worried about this other thing. And it really helps bring some additional dimension to the things the Rules Committee is going to discuss.</v>
+
+00:14:26.750 --> 00:14:33.590
+<v Sheldon Menery>Yeah. And just to piggyback on what Skip said, so the advisory group advises and the RC</v>
+
+00:14:34.320 --> 00:15:03.730
+<v Sheldon Menery>makes the rules. You know, the four of us are the ones that will take their advice. And there are 6 very smart people who know a lot about magic. And then we'll take what they had to say. And then, you know, we'll go through our decision making process, which is the, the decision making process is exactly the same as it was before the keg. But now we just have piles more data. And, you know, I started thinking, I started conceiving the keg</v>
+
+00:15:04.430 --> 00:15:06.680
+<v Sheldon Menery>late last year because</v>
+
+00:15:07.370 --> 00:15:16.990
+<v Sheldon Menery>I knew all for a long time. One of the criticisms of the RC was that we were sort of ivory tower kind of people. Yeah. And we're like, well, we</v>
+
+00:15:18.010 --> 00:15:22.910
+<v Sheldon Menery>with the changes to organized play, especially at the professional level,</v>
+
+00:15:24.060 --> 00:15:28.730
+<v Sheldon Menery>Toby and Scott weren't getting to as many events. So, you know,</v>
+
+00:15:29.700 --> 00:15:44.090
+<v Sheldon Menery>they weren't interfacing as what the community as much. You know, I had a few challenges in my own, certainly hadn't traveled to an event since like 2015. And we just weren't, we weren't getting the kind of</v>
+
+00:15:44.910 --> 00:16:07.800
+<v Sheldon Menery>data that we wanted to get. Yeah, we weren't getting the kind of impressions that we wanted to get. So it was like, well, who's gonna be best to do that? And we talked about it internally and said, well, let's let's get people who hear a lot of voices. So you'll see that the the first six members of the Keg and you know, there's there's</v>
+
+00:16:08.480 --> 00:16:14.100
+<v Sheldon Menery>a hard limit on the number because any group at any advisory group will get 2 unwieldly.</v>
+
+00:16:14.770 --> 00:16:16.420
+<v Blake Rasmussen>That's why our show only has four people.</v>
+
+00:16:16.430 --> 00:16:17.480
+<v Steve Sunu>That's true, yeah.</v>
+
+00:16:17.530 --> 00:16:38.520
+<v Sheldon Menery>But the, the six members of the CAG are people with really broad social media profiles, people that either bunch of people watch or a bunch of people listen to. So we get and distill is the perfect word, right? We get the sort of distilled voice voices and the</v>
+
+00:16:38.620 --> 00:16:46.700
+<v Sheldon Menery>the keg. I don't mind saying demographically the arc is a little limited. You know, we're all 40 plus.</v>
+
+00:16:47.420 --> 00:16:49.090
+<v Sheldon Menery>Actually, three of us are 50.</v>
+
+00:16:49.100 --> 00:16:49.690
+<v Blake Rasmussen>Plus.</v>
+
+00:16:51.210 --> 00:16:52.140
+<v Sheldon Menery>And you don't get.</v>
+
+00:16:52.150 --> 00:16:55.700
+<v Blake Rasmussen>The two godfathers. Anything by being like the young whippersnapper.</v>
+
+00:16:55.710 --> 00:17:01.360
+<v Steve Sunu>Involved, yeah, you can be 40 plus and 50 plus. The groups overlap like you can still say 40 plus.</v>
+
+00:17:03.510 --> 00:17:06.680
+<v Sheldon Menery>And, and it was, we really wanted this,</v>
+
+00:17:08.230 --> 00:17:25.100
+<v Sheldon Menery>this very diverse group of very diverse voices, both socially diverse and magic diverse, right? We, we have, you know, like Shivam is like the king of all casuals. And nobody's going to confuse Rachel</v>
+
+00:17:25.730 --> 00:17:26.860
+<v Sheldon Menery>for a casual player.</v>
+
+00:17:26.950 --> 00:17:27.540
+<v Blake Rasmussen>Nope.</v>
+
+00:17:28.310 --> 00:17:29.240
+<v Steve Sunu>So yeah, that's.</v>
+
+00:17:29.250 --> 00:17:45.970
+<v Sheldon Menery>True. So, so we have, yeah, we have this broad swath of voices from different people with differing opinions, but all are giant Commander fans and understand and agree with the formats vision.</v>
+
+00:17:47.610 --> 00:17:58.020
+<v Blake Rasmussen>Cool. Now as we alluded to earlier, both of you work here. It's currently you're both Sheldon, I think you're here for a limited.</v>
+
+00:17:58.070 --> 00:17:59.420
+<v Sheldon Menery>Time. Yeah, 2 month.</v>
+
+00:17:59.430 --> 00:18:03.330
+<v Blake Rasmussen>Contract, 2 month contract. OK, Yeah. What are you working on?</v>
+
+00:18:03.750 --> 00:18:05.580
+<v Sheldon Menery>I'm working on Commander product.</v>
+
+00:18:05.770 --> 00:18:06.940
+<v Steve Sunu>I'm shocked.</v>
+
+00:18:06.950 --> 00:18:07.560
+<v Blake Rasmussen>What's?</v>
+
+00:18:08.970 --> 00:18:10.510
+<v Sheldon Menery>Really working on Brawl product too.</v>
+
+00:18:10.560 --> 00:18:10.740
+<v Steve Sunu>Ohh.</v>
+
+00:18:10.750 --> 00:18:11.230
+<v Sheldon Menery>Cool.</v>
+
+00:18:11.480 --> 00:18:15.170
+<v Blake Rasmussen>So, Stibbs, what are you doing here?</v>
+
+00:18:15.240 --> 00:18:28.160
+<v Adam Styborski>I work on the Magic dot GG website, so all of the event content, the articles, things like that that go through as well as working with the team to help make the website better. So if you're looking for someone else to yell at about things on the website, I'm.</v>
+
+00:18:28.170 --> 00:18:29.050
+<v Steve Sunu>Good place to start.</v>
+
+00:18:30.420 --> 00:18:32.990
+<v Blake Rasmussen>That website you can still yell at me about the other.</v>
+
+00:18:33.000 --> 00:18:36.380
+<v Steve Sunu>Web you can yell at like you can yell at me for whatever you want like.</v>
+
+00:18:36.550 --> 00:18:47.600
+<v Blake Rasmussen>It happens, Yeah. So this is a question from chat that is Apple here. What's the coolest thing you've seen at Wizards of the Coast headquarters that you can talk about?</v>
+
+00:18:48.310 --> 00:18:51.950
+<v Steve Sunu>You can say this show, that's OK. You can totally say that.</v>
+
+00:18:52.230 --> 00:18:52.840
+<v Sheldon Menery>Well,</v>
+
+00:18:54.850 --> 00:19:08.960
+<v Sheldon Menery>the, the first after the first week was here, I wrote an article about the, you know, my top ten impressions from my first week. And the coolest thing for me is the, the work environment, the, the, the,</v>
+
+00:19:09.870 --> 00:19:39.730
+<v Sheldon Menery>the mood, the, the, the zeitgeist of Studio X is insane. It's not, it's certainly not the first time I've been in the building. Certainly the first time I went on the 3rd floor. But when you're, when you're sort of on the fringes, on the periphery of something, you don't get the feeling of it getting into like getting a desk and getting work and then feeling all of it happen around you. It's amazing. It's it's there's this quiet, but</v>
+
+00:19:39.800 --> 00:19:52.130
+<v Sheldon Menery>at the same time this, this tension of creative energy that's happening. But my favorite thing, my absolute favorite thing is the meerkat effect because, you know, it's a cube farm. Yeah. And</v>
+
+00:19:52.770 --> 00:19:53.100
+<v Sheldon Menery>you'll</v>
+
+00:19:53.870 --> 00:20:00.980
+<v Sheldon Menery>turn to somebody and start having a philosophical conversation, you know, about magic mechanics or whatever.</v>
+
+00:20:01.990 --> 00:20:15.220
+<v Sheldon Menery>Head will pop up over the queue, throw something in, yeah, and it'll start and it'll hit, it'll pop back down. And maybe, you know, 5 minutes later in the conversation, another head will pop up. And then of course, there are the grades that are always lobbed over that.</v>
+
+00:20:15.730 --> 00:20:19.440
+<v Blake Rasmussen>Here's why you can't do that. It's usually one of the rules, people.</v>
+
+00:20:19.450 --> 00:20:19.680
+<v Sheldon Menery>I'm.</v>
+
+00:20:21.690 --> 00:20:22.340
+<v Steve Sunu>Not gonna point.</v>
+
+00:20:22.350 --> 00:20:24.720
+<v Blake Rasmussen>Something with the templating background.</v>
+
+00:20:24.770 --> 00:20:31.940
+<v Sheldon Menery>In my little section of four people, there's Ethan Fleischer, but then Eli Shiffrin,</v>
+
+00:20:32.010 --> 00:20:33.370
+<v Sheldon Menery>Mark Gottlieb. Yeah, alright.</v>
+
+00:20:33.380 --> 00:20:33.950
+<v Adam Styborski>My back.</v>
+
+00:20:34.020 --> 00:20:36.710
+<v Blake Rasmussen>Yeah, so here's why you can't do.</v>
+
+00:20:36.720 --> 00:20:38.170
+<v Sheldon Menery>That I can't do that.</v>
+
+00:20:40.140 --> 00:21:00.000
+<v Blake Rasmussen>Let's get back to talking about the Rules Committee Commander advisory group. You guys are both generally agreeable, gentleman, but can you talk about, so as you said, the Rules Committee actually makes the rules, takes the information and does that. There's an area where you guys disagree on something.</v>
+
+00:21:00.270 --> 00:21:02.950
+<v Adam Styborski>So I'll just go ahead and jump on this grenade.</v>
+
+00:21:04.530 --> 00:21:34.750
+<v Adam Styborski>The the one the one part that I'm very articulate about and I'm public about it too, is I believe in a smaller band list for commander. Not because it necessarily introduces healthy cards to the format, because Homeboy is recurring Nightmare does some good work, but there are already so many cards that let you do incredibly powerful things, amazingly powerful things. Competitive commander is a thing. And I've seen the things that those decks can do. You really can't tune them up too much more other than give them more things to do with the</v>
+
+00:21:34.830 --> 00:21:59.020
+<v Adam Styborski>23 turn engines they have. But having a longer band list is something that makes it difficult to know if cards are banned or not. And one of the examples I'll go to is actually great with you. Steve is we're playing commander and all of a sudden Worldfire drops out because the whole deck is a riff off of Smash Mouth All Star, which is an amazing theme and spot on for Steve. But I had to go Wildfires beyond Steve.</v>
+
+00:21:59.030 --> 00:22:03.770
+<v Steve Sunu>And like, great, I'll just put that away and I'll draw another card and we'll continue the game. Yeah, it's fine. But.</v>
+
+00:22:03.780 --> 00:22:05.070
+<v Adam Styborski>It didn't end the game,</v>
+
+00:22:05.140 --> 00:22:34.760
+<v Adam Styborski>but it is one of the things where it's like, I wouldn't have thought that. And so the the difficulty isn't that you can't have cards on the banlist. And I certainly will argue let's ban some cards, but the mind space and the difficulty of navigating an only increasing banlist becomes cumbersome in of itself. And so I would love to just RIP some of these Band-aids off or duct tape or super glue, whatever analogy Sheldon would want to use. But that's kind of where I stand. And that is not shared among the Rules Committee. Yeah, well.</v>
+
+00:22:35.160 --> 00:22:40.550
+<v Sheldon Menery>At the same time, we also believe in a small agile band list</v>
+
+00:22:41.980 --> 00:23:10.200
+<v Sheldon Menery>because 100 card ban lists, which you could probably easily get into. And one of the reasons we don't do what I call cascading bands. If this, then that because because if you let that roll it, there will be 75 or 100 cards. Yeah. Well, why is this band if that's spanned or not in words, why is this unbanned if that's spanned? And well, we don't compare cards to each other unless they're functionally identical, really. I mean, you know, if there was a</v>
+
+00:23:10.970 --> 00:23:32.250
+<v Sheldon Menery>white, white 6 wildfire varied, we ban that too. Yeah, but we we believe, you know, in an agile bandwidth because it's better for the players, right? You don't, I don't ever want there to be a situation where somebody has to pull out a piece of paper to remember what's on the band list. It's just, and messaging is really difficult. So</v>
+
+00:23:33.480 --> 00:23:39.650
+<v Sheldon Menery>we're of a similar mind. We're just now we're, I think we're just talking incrementalism.</v>
+
+00:23:40.860 --> 00:23:46.290
+<v Blake Rasmussen>So Stibbs, I'm going to put you to it here. What are some cards you'd take off the banlist?</v>
+
+00:23:46.500 --> 00:23:49.070
+<v Adam Styborski>Recurring nightmare. OK, yeah, that'd be a good start.</v>
+
+00:23:49.340 --> 00:23:50.770
+<v Sheldon Menery>That's the gods ears my friend.</v>
+
+00:23:52.630 --> 00:24:03.330
+<v Adam Styborski>You know, training some other cartoonists. I proposed Sundering Titan not because again, I would enjoy getting Blake Sundering tightening me with a blank deck, because that sounds like a very bleak thing.</v>
+
+00:24:03.340 --> 00:24:04.380
+<v Steve Sunu>To do it would definitely.</v>
+
+00:24:04.390 --> 00:24:05.410
+<v Blake Rasmussen>Happen it would.</v>
+
+00:24:05.420 --> 00:24:05.620
+<v Adam Styborski>Be.</v>
+
+00:24:05.790 --> 00:24:06.880
+<v Steve Sunu>100%.</v>
+
+00:24:06.890 --> 00:24:09.280
+<v Blake Rasmussen>Currently it would go in yarik probably but.</v>
+
+00:24:09.290 --> 00:24:12.220
+<v Steve Sunu>Yeah, go on again. Right. 100% to happen.</v>
+
+00:24:13.050 --> 00:24:20.720
+<v Adam Styborski>But for seven mana, like I could literally already RIP away everybody else's lands with much lower, much lower level of.</v>
+
+00:24:20.730 --> 00:24:21.880
+<v Sheldon Menery>Effort. Sylvan Primordial.</v>
+
+00:24:22.800 --> 00:24:45.920
+<v Adam Styborski>Yeah, I mean, I I have some primordial and I remember, you know, getting to right of replication kicked it and that was a very disappointing end of the game for everyone else, right. And so it didn't surprise me it was banned. But I've also been on the business end of I think Keldon Firebombers is kind of my favorite example where it just nukes everybody except for three lands. And it's very, very similar, in fact, but</v>
+
+00:24:46.720 --> 00:25:09.200
+<v Adam Styborski>it's less expensive. And it's just, you know, I don't think that there's any particularly healthy and there's no healthy cards on the banned list. There are no health care, no healthy cards. But in a comparative state, if I see similar effects or I feel things are like I've got easier ways of already doing this very unfair, unfun really thing, I don't want to take the mindspace to knock it out.</v>
+
+00:25:09.700 --> 00:25:16.390
+<v Sheldon Menery>I mean, and it's a reasonable, reasonable point from the beginning of the format. One of the things about the banned list,</v>
+
+00:25:16.710 --> 00:25:29.360
+<v Sheldon Menery>unlike Bandless in any other format, was that we wanted these cards to also serve as exemplars of other cards that you might really want to think about not playing. And</v>
+
+00:25:30.240 --> 00:25:40.330
+<v Sheldon Menery>the the smaller the Commander community, the easier that messaging was. Yeah, now that we are immense, there are just a significant number of people who are like, Nope,</v>
+
+00:25:41.570 --> 00:25:47.140
+<v Sheldon Menery>I don't. I don't care that you want them to be exemplars. Yeah, they're not on the list. I'm playing them.</v>
+
+00:25:47.210 --> 00:26:01.080
+<v Blake Rasmussen>So let's explore that because we've got commander fests coming up this weekend. We've got one in Seattle, one in Chicago, and then next month there's one in DC. If these are successful, I can imagine them continuing. We've got command zone</v>
+
+00:26:02.390 --> 00:26:15.990
+<v Blake Rasmussen>magic fests, so there are a lot of people playing a lot of commander against people that they don't know that aren't in their commander groups. So does that change your philosophy at all? Does it have you guys thinking you're talking in any of those directions?</v>
+
+00:26:17.310 --> 00:26:18.560
+<v Sheldon Menery>There's a yes and a no there.</v>
+
+00:26:18.610 --> 00:26:19.200
+<v Steve Sunu>OK.</v>
+
+00:26:20.410 --> 00:26:26.800
+<v Sheldon Menery>It doesn't change our philosophy, but certainly it's got us talking because it would be hopelessly naive to not.</v>
+
+00:26:26.860 --> 00:26:27.330
+<v Blake Rasmussen>Talk about.</v>
+
+00:26:27.340 --> 00:26:27.600
+<v Sheldon Menery>It</v>
+
+00:26:29.020 --> 00:26:30.730
+<v Sheldon Menery>rule 0 in</v>
+
+00:26:31.590 --> 00:26:45.090
+<v Sheldon Menery>in today's commander is way more important than it's ever been Yeah, talking about the game that you would like to play with the people that you're going to play with. It's easy for local groups gets a little harder in</v>
+
+00:26:46.190 --> 00:26:52.590
+<v Sheldon Menery>I think Gavin Dugan was the one that came up with the term untrusted settings. Umm. But</v>
+
+00:26:53.520 --> 00:26:54.170
+<v Sheldon Menery>I think what</v>
+
+00:26:56.030 --> 00:27:10.780
+<v Sheldon Menery>Channel Fireball figured out for the Las Vegas Magic Fest was put up some signs. Yeah, here's, you know, if you want to play competitive, there's your, there's your spot. You wanna play casual, here's your spot. Now there are, obviously.</v>
+
+00:27:11.070 --> 00:27:12.370
+<v Steve Sunu>It's a great, great.</v>
+
+00:27:12.380 --> 00:27:13.680
+<v Blake Rasmussen>Yeah.</v>
+
+00:27:14.070 --> 00:27:23.280
+<v Sheldon Menery>You know, because I know that there are people who play highly optimized decks, but they think if they're drinking beer, it's casual, right? Right.</v>
+
+00:27:24.950 --> 00:27:41.410
+<v Sheldon Menery>So just talking about the experience you want to have is the most important. Yeah, again, it's it's a philosophy and commanders the only format that actually has a philosophy and it governs how we think about managing the format.</v>
+
+00:27:42.370 --> 00:27:43.220
+<v Blake Rasmussen>That makes sense.</v>
+
+00:27:44.760 --> 00:27:49.720
+<v Blake Rasmussen>There's a bunch of people in chat who wants you to unpack unbanned Paradox engine. How do you feel about that?</v>
+
+00:27:51.650 --> 00:27:52.980
+<v Blake Rasmussen>Our producer Sean</v>
+
+00:27:54.520 --> 00:28:02.130
+<v Blake Rasmussen>I I also, I'll have to say I was getting decked ready for this week and I was just going through like OHH, Paradox and Gene still in this deck Paradox engine still in this.</v>
+
+00:28:02.140 --> 00:28:06.670
+<v Steve Sunu>Deck and everybody was so surprised that Blake had a paradox hand and a bunch of decks.</v>
+
+00:28:07.020 --> 00:28:10.270
+<v Blake Rasmussen>Two decks, both broken creature decks but gone.</v>
+
+00:28:10.330 --> 00:28:11.990
+<v Sheldon Menery>You seem to have answered the question.</v>
+
+00:28:12.000 --> 00:28:12.390
+<v Steve Sunu>For me.</v>
+
+00:28:14.800 --> 00:28:15.740
+<v Blake Rasmussen>Alright.</v>
+
+00:28:17.270 --> 00:28:31.560
+<v Adam Styborski>And the kind of put a lid on things. Like I was very, very excited when Kaladesh came out and I got a masterpiece Paradox engine and I've had it forever. And I had a very sorrowfully move it from my commander box to my</v>
+
+00:28:32.210 --> 00:28:35.800
+<v Adam Styborski>binder of things that I'm just holding on to because they're pretty and nice and I love them.</v>
+
+00:28:38.340 --> 00:28:42.870
+<v Sheldon Menery>Let me tell you about the stack of foil primeval Titans that I have.</v>
+
+00:28:44.390 --> 00:28:53.070
+<v Sheldon Menery>Because one thing, one thing that that we make sure we don't do is in any fashion signal a move that we're going to make. Yeah.</v>
+
+00:28:53.750 --> 00:28:55.960
+<v Sheldon Menery>And if the, if that means it</v>
+
+00:28:56.810 --> 00:29:02.660
+<v Sheldon Menery>and you know, it's, if that means it's bad for me, then that's, that's OK. Umm. But you know, I I wouldn't wanna.</v>
+
+00:29:03.190 --> 00:29:05.880
+<v Blake Rasmussen>So I shouldn't ask you what's next on your chopping block.</v>
+
+00:29:07.580 --> 00:29:25.740
+<v Steve Sunu>I've had, I have a question for you actually. I know you mentioned earlier in the show you get a lot of feedback and it's understandable being on both of you, I'm sure you get a lot of feedback. How many times have you gotten a piece of feedback and then in that same feedback loop with another person's, gotten exactly the opposite feedback?</v>
+
+00:29:27.450 --> 00:29:44.190
+<v Adam Styborski>I think I think the paradox in Japan is a great example of that. Yeah, I heard from people who were really disappointed and like, hey, I'd love to play with this car. And it does really cool stuff in this stack and I like it. And I think there's a fan of every Magic card. And if you don't think there is, you clearly not met enough Magic pans there's a card for.</v>
+
+00:29:44.200 --> 00:29:48.420
+<v Steve Sunu>Everyone including like weird vanilla creatures that like that.</v>
+
+00:29:48.430 --> 00:29:56.330
+<v Adam Styborski>Apparently world Unicorn and everybody has a home, everybody has a friend. But I also heard from a lot of people who are like, thank you,</v>
+
+00:29:57.310 --> 00:30:08.310
+<v Adam Styborski>I'm tired of seeing that card or like, I don't want to play against that anymore. It's just I've seen it all the time. I want to see something different. And again, every lay groups a little bit different. And when you travel to events, you get a little more variety.</v>
+
+00:30:09.630 --> 00:30:27.480
+<v Adam Styborski>And I honestly hadn't seen a lot of Paradox Engine, but I heard from a lot of people who had. And it kind of, again, that's kind of why the Commander Victor group exists is because I heard from all the people who had seen that card and it's kind of ubiquitously in a lot of decks. And it was kind of at a point where it was problematic for a lot of other people.</v>
+
+00:30:27.530 --> 00:30:39.780
+<v Sheldon Menery>One of the things we really trust about the folks that are on the keg is that we understand their personal styles and we also understand that they're going to give us the honest feedback</v>
+
+00:30:39.850 --> 00:30:43.310
+<v Sheldon Menery>of what they're hearing in the community. And</v>
+
+00:30:44.670 --> 00:31:03.620
+<v Sheldon Menery>I mean, you have, I think you have to have that kind of relationship. You have to have the inherent trust of each other that that you're operating in the best interest of magic. Not just, you know, Stibbs isn't on the keg just for Sibs. He's on the four on it for all the people who are going to talk to him about the format. Yeah, I'll say that</v>
+
+00:31:04.720 --> 00:31:17.910
+<v Sheldon Menery>it was maybe 2 weeks before Jemcon that the bandwidth that the band came out. And I understand my sampling is colored by the fact that not a lot of people are gonna walk up to you in an event and tell you</v>
+
+00:31:19.160 --> 00:31:35.850
+<v Sheldon Menery>that they didn't like what you did. Yeah, they'll save that for online. But thank you for banning Paradox Engine Exo Gen. Con for me. And then and there were several dozen people that just walked up while it's playing a game or something and said it so.</v>
+
+00:31:36.120 --> 00:31:43.310
+<v Blake Rasmussen>Fair enough. For anybody missing Paradox Engine, there's a format called Canadian Highlander. It's perfectly legal. It's appointed, you can play it.</v>
+
+00:31:43.320 --> 00:31:47.450
+<v Sheldon Menery>It's got points, right? No, really. No. Oh my goodness.</v>
+
+00:31:47.540 --> 00:31:48.600
+<v Blake Rasmussen>No, it's</v>
+
+00:31:49.170 --> 00:31:59.560
+<v Blake Rasmussen>played in Canadian Highlander in like artifact combo edex but it's not. It's not broken. It's a five man artifact in a format where mana drain is legal and ancestral recall.</v>
+
+00:31:59.570 --> 00:32:03.620
+<v Steve Sunu>And Blake? Blake really, really likes Canadian Highlander. Like he loves it.</v>
+
+00:32:03.810 --> 00:32:04.420
+<v Blake Rasmussen>He would playing.</v>
+
+00:32:04.430 --> 00:32:09.230
+<v Steve Sunu>He would love it if you put together a Canadian Highlander and came up to me and events and said, hey, I want to.</v>
+
+00:32:09.240 --> 00:32:19.000
+<v Blake Rasmussen>Challenge you to bring one or two to command best but I'm there commander. But anyway, we're gonna talk about that. Just saying. What we are gonna do is we're gonna move on to questions from chat because I've</v>
+
+00:32:19.130 --> 00:32:29.320
+<v Blake Rasmussen>accumulated quite the list here and I want to make sure we get to a bunch. I have other questions that I wrote down, but this is for you. We do this for the fans, so let's talk.</v>
+
+00:32:29.330 --> 00:32:30.340
+<v Steve Sunu>Also, happy Halloween.</v>
+
+00:32:30.350 --> 00:32:32.060
+<v Blake Rasmussen>Also, happy Halloween, we didn't dress.</v>
+
+00:32:32.070 --> 00:32:35.070
+<v Steve Sunu>Up I did. I thought last week was Halloween. Halloween.</v>
+
+00:32:35.080 --> 00:32:35.710
+<v Blake Rasmussen>Show no you.</v>
+
+00:32:35.720 --> 00:32:36.820
+<v Steve Sunu>Did last week was Halloween.</v>
+
+00:32:36.830 --> 00:32:40.480
+<v Blake Rasmussen>Show he dressed up like a pioneer for the pioneer announcement. It was delightful.</v>
+
+00:32:41.960 --> 00:33:03.830
+<v Blake Rasmussen>Uh, let's, I've gotten this question in a couple different ways. I'm gonna ask 2 versions of it, but let's just start with the broader question. There's been some conversation about green being too good. We talked a little bit about that with the Commander collection. Green, how many of your decks, how many cards, how many staples are green And then white not being good enough. First of all, do you guys agree?</v>
+
+00:33:06.320 --> 00:33:14.750
+<v Sheldon Menery>I think I like white a little better than most folks, but for the most part I yes, I agree. Why? Why? Could use quite some help.</v>
+
+00:33:16.470 --> 00:33:22.070
+<v Adam Styborski>I mean one of my long state indexes Reese the redeemed and I've never had an issue playing white in commander.</v>
+
+00:33:22.470 --> 00:33:29.440
+<v Sheldon Menery>Yeah. I mean, one of my favorite decks is Corridor and the white parts of that are pretty significant to the deck, so.</v>
+
+00:33:29.560 --> 00:33:32.820
+<v Blake Rasmussen>OK. And then the question as it was written was,</v>
+
+00:33:34.090 --> 00:33:45.460
+<v Blake Rasmussen>are you in position to fix it or do anything about it? And you're not. You work on the youth sports team. I mean, you can whisper in people's ears, but you're not actually designing cards. Are you in a position to do?</v>
+
+00:33:45.470 --> 00:33:46.470
+<v Sheldon Menery>Something 100%.</v>
+
+00:33:46.510 --> 00:33:50.560
+<v Blake Rasmussen>OK. So maybe we'll see. We'll see.</v>
+
+00:33:50.990 --> 00:33:51.870
+<v Steve Sunu>100%.</v>
+
+00:33:54.530 --> 00:33:59.840
+<v Blake Rasmussen>Now, along those lines, what's your favorite white card? And this was a question for all of us. All good online.</v>
+
+00:34:02.250 --> 00:34:03.040
+<v Adam Styborski>So I got.</v>
+
+00:34:03.190 --> 00:34:06.340
+<v Steve Sunu>Like hold on hold on includes white or only white.</v>
+
+00:34:06.390 --> 00:34:09.970
+<v Blake Rasmussen>You if you answer includes what you also have to give a mono.</v>
+
+00:34:09.980 --> 00:34:11.060
+<v Steve Sunu>White answer, OK.</v>
+
+00:34:11.530 --> 00:34:31.420
+<v Adam Styborski>So my favorite white card is an old I believe versus legacy staple martyrs cause. So it's a three man enchantment and you can sacrifice a creature to prevent damage to a creature or per player of damage from a source of your choice. Note the wording to create your player</v>
+
+00:34:31.740 --> 00:34:33.130
+<v Adam Styborski>and basically yeah.</v>
+
+00:34:33.140 --> 00:34:34.270
+<v Steve Sunu>I told you you could pull up any.</v>
+
+00:34:34.280 --> 00:34:52.690
+<v Adam Styborski>Card so so told you goes into this goes into I learned about it in my race 3 deck a decade ago yeah and because basically now you deal damage to my army, I sacrifice half to save the other half Yeah, I have an infinite way of soaking damage. I just sacrifice 31 ones and your 1010 doesn't matter if in fact doesn't matter if it.</v>
+
+00:34:52.700 --> 00:34:54.100
+<v Blake Rasmussen>Tramples, I just might.</v>
+
+00:34:54.110 --> 00:35:02.130
+<v Adam Styborski>Taste. I just ignore it and it's a really kind of strong way to just play an aggro strategy. You don't care about the crack</v>
+
+00:35:02.210 --> 00:35:04.130
+<v Adam Styborski>back until they disenchanted but you.</v>
+
+00:35:04.140 --> 00:35:04.850
+<v Steve Sunu>Don't care about the.</v>
+
+00:35:04.860 --> 00:35:06.770
+<v Adam Styborski>Crackdown as long as you have an army.</v>
+
+00:35:06.820 --> 00:35:10.930
+<v Sheldon Menery>It's also untargeted, so nuts to you are all the missed stalker.</v>
+
+00:35:13.100 --> 00:35:14.080
+<v Steve Sunu>That's a good pick. That's.</v>
+
+00:35:14.090 --> 00:35:15.880
+<v Blake Rasmussen>Alright, yeah, solid choice, Sheldon.</v>
+
+00:35:18.350 --> 00:35:25.960
+<v Sheldon Menery>Come uppance. Umm, yeah, I'm a big fan, obviously. Sort of my I think my most well known deck is you did this to.</v>
+
+00:35:25.970 --> 00:35:26.500
+<v Blake Rasmussen>Yourself.</v>
+
+00:35:26.510 --> 00:35:30.040
+<v Sheldon Menery>Yeah, and you're up and will come.</v>
+
+00:35:32.000 --> 00:35:33.170
+<v Adam Styborski>You were there. I was.</v>
+
+00:35:33.180 --> 00:35:34.170
+<v Steve Sunu>There it was.</v>
+
+00:35:34.620 --> 00:35:38.470
+<v Adam Styborski>That this is a deck I have not been inflicted with in quite a while.</v>
+
+00:35:38.480 --> 00:35:40.510
+<v Sheldon Menery>It is a gem we were at.</v>
+
+00:35:42.070 --> 00:35:42.400
+<v Steve Sunu>And there.</v>
+
+00:35:42.410 --> 00:35:50.200
+<v Sheldon Menery>It is. We were Gen. Con and it was there was 5 player game. It was Eric Klug, Stibbs, BDM,</v>
+
+00:35:51.120 --> 00:36:04.910
+<v Sheldon Menery>maybe Dave Williams. I'm I'm blanking on who the fifth was. Was it was it the W? So anyway, we were we either Dave or Bob and we were playing the star format and club was one of my allies and he was playing a heartless hit it Sugu</v>
+
+00:36:06.350 --> 00:36:16.220
+<v Sheldon Menery>and I'm like, you're not you know, we're allies. You're not going to activate that thing like you guess you'll find out. And he activated. It was like Eric</v>
+
+00:36:17.630 --> 00:36:18.110
+<v Sheldon Menery>did this to.</v>
+
+00:36:18.120 --> 00:36:18.800
+<v Adam Styborski>Yourself. You're.</v>
+
+00:36:18.810 --> 00:36:19.860
+<v Steve Sunu>All Princess Calm.</v>
+
+00:36:19.990 --> 00:36:21.280
+<v Sheldon Menery>I played reflect damage.</v>
+
+00:36:23.960 --> 00:36:25.860
+<v Blake Rasmussen>Ohh man, Steve about you.</v>
+
+00:36:26.570 --> 00:36:52.350
+<v Steve Sunu>It's not, it's not a commander staple, but it is my favorite white card. Also Wharton. OK, so is my favorite white card. I am one of the few people I know left that still plays mono white soul Sisters in modern, so I love me some Soul Warden action. If I have to pick one that I really like in Commander, that's mono white. It's hard to go wrong with the card. Like various protection. Yeah, very hard to go wrong. That card is Goros.</v>
+
+00:36:55.130 --> 00:36:58.790
+<v Adam Styborski>Does he, do you ever, do you ever do it just to like, say alright, I'm gonna go get pizza, I'll be back.</v>
+
+00:36:58.930 --> 00:37:01.000
+<v Steve Sunu>Yeah, yeah, 100% it's me of.</v>
+
+00:37:01.010 --> 00:37:03.700
+<v Blake Rasmussen>Course I do. Something's happening right now, but I'm.</v>
+
+00:37:03.710 --> 00:37:06.080
+<v Steve Sunu>Just gonna do this just like I'll be back.</v>
+
+00:37:07.920 --> 00:37:09.750
+<v Blake Rasmussen>Does children outpost count?</v>
+
+00:37:10.610 --> 00:37:14.160
+<v Blake Rasmussen>Yeah. Well, it's not technically white, but you're not. You can't put it in.</v>
+
+00:37:14.170 --> 00:37:15.210
+<v Adam Styborski>It's a white.</v>
+
+00:37:15.220 --> 00:37:19.360
+<v Sheldon Menery>Card, it has a white color identity, Yes, it does. So for our purposes, sure.</v>
+
+00:37:19.420 --> 00:37:19.960
+<v Blake Rasmussen>OK,</v>
+
+00:37:21.350 --> 00:37:22.950
+<v Blake Rasmussen>my, my favorite</v>
+
+00:37:24.410 --> 00:37:38.080
+<v Blake Rasmussen>card with white in it is Rubinia Soul Singer, which was the commander for my first, my first. Yeah, yeah, I've still got the deck, but it moved in such an enchantress way that I switched commanders.</v>
+
+00:37:39.750 --> 00:37:43.080
+<v Blake Rasmussen>So if the if neither of those count,</v>
+
+00:37:44.410 --> 00:37:48.490
+<v Blake Rasmussen>then it's probably going to be something like hallowed burial because I'm that guy.</v>
+
+00:37:48.550 --> 00:37:49.490
+<v Steve Sunu>Yeah, you are.</v>
+
+00:37:49.690 --> 00:37:51.620
+<v Blake Rasmussen>You know what it is? No, it's catastrophe.</v>
+
+00:37:53.200 --> 00:37:54.050
+<v Sheldon Menery>So flexible.</v>
+
+00:37:54.060 --> 00:38:00.440
+<v Blake Rasmussen>Because it's so flexible, you have the option to reck everybody's creatures or to wreck everyone's lands. Like, it's just great, yeah.</v>
+
+00:38:01.650 --> 00:38:02.730
+<v Steve Sunu>The results are.</v>
+
+00:38:02.740 --> 00:38:07.100
+<v Blake Rasmussen>Fantastic. It's got the old order, which I like. Yeah, I really like Trophy.</v>
+
+00:38:07.410 --> 00:38:07.780
+<v Adam Styborski>And.</v>
+
+00:38:07.790 --> 00:38:13.250
+<v Blake Rasmussen>It bounces in and out of decks because I feel bad using the destroy all lands mode.</v>
+
+00:38:14.870 --> 00:38:16.130
+<v Blake Rasmussen>Sometimes you just gotta do it</v>
+
+00:38:16.780 --> 00:38:42.730
+<v Blake Rasmussen>anyway. I really enjoyed it. Someone else in chat mentioned Cataclysm and yes that is absolutely a favorite. Except everyone hates you after that so it has not stayed in any of my decks. It was cataclysm when I had a narset like I don't care if you hate me kind of deck with all the time walks and everything. It was that had cataclysm in it, and that would.</v>
+
+00:38:43.960 --> 00:38:45.120
+<v Steve Sunu>Yeah, probably concession for.</v>
+
+00:38:45.130 --> 00:38:46.530
+<v Blake Rasmussen>Everybody. Everybody around.</v>
+
+00:38:46.540 --> 00:38:47.780
+<v Steve Sunu>The table it would.</v>
+
+00:38:47.790 --> 00:39:07.540
+<v Blake Rasmussen>Prompt a concession. OK, let's move on to some of the other questions. One of the questions we got earlier was Commander obviously encompasses the entire history of the game. Has there ever been any discussion of any kind of modern or pioneer ish analog for commander that is a smaller cardpool?</v>
+
+00:39:07.850 --> 00:39:13.510
+<v Sheldon Menery>Back when Modern was first announced, I built a modern only a really a deck,</v>
+
+00:39:14.420 --> 00:39:26.190
+<v Sheldon Menery>but they're yeah, there hasn't been any real serious thought about it because one of the big draws to the format is playing a bunch of those old cards, some of them extremely strong, some of them extremely janky</v>
+
+00:39:27.090 --> 00:39:45.390
+<v Sheldon Menery>that people wanna play. Ohh, I can play my And you know, there have been a bunch of times when, especially in the earlier days when somebody we knew from the rotor or whatever would he was like, what are you guys playing? Guys like, oh, you know, we haven't actually sit down and they shuffle up and draw their hand. Like you can play that.</v>
+
+00:39:46.550 --> 00:40:01.620
+<v Sheldon Menery>Well, that was my favorite card in Standard in 2002. Yeah. And I wouldn't wanna take that away. I certainly fully support people getting together and doing it that way. I would play modern forward or a Pioneer commander. Why not?</v>
+
+00:40:03.270 --> 00:40:29.180
+<v Blake Rasmussen>Um, so I actually, I, I like that because I'm like, you have been playing for a very long time. In fact, one of my new decks for this weekend is a Rasputin Dreamweaver deck whose theme is just old bordered cards. It's literally white and blue cards from back in the day, some of them very strong, some of them not. It was an excuse to play with children Outpost and the Browse Digger digger combo. Yeah.</v>
+
+00:40:30.210 --> 00:41:00.730
+<v Blake Rasmussen>OK. Next question. And this is, it kind of goes along with that last one because someone brought up Brawl as well. So we know what Wizards thinks. Brawl is in the broader spectrum of thing that it is a place for people who have smaller standard collections to play. They may only have one of these cool rares rather than the full set and it gives them a place to play, but it also has space in the larger command or community. So before you guys got in the building,</v>
+
+00:41:00.820 --> 00:41:05.110
+<v Blake Rasmussen>where did you see brawls place in the spectrum of commander play?</v>
+
+00:41:06.590 --> 00:41:07.840
+<v Adam Styborski>Yeah, A</v>
+
+00:41:08.640 --> 00:41:34.790
+<v Adam Styborski>well, Brock came out, I built, I built a Brawl deck. It was a Patra ZA Poisons, I think, trying to remember her name. Poisons. Yeah. And it was awesome because there was this card in the Liliana Planeswalker deck that gave all of your opponents creatures a -, 1 -, 1 counter, which with Hyponatremia meant I gotta that touch snake for every single creature somebody else had. It turns out it was a pretty nice little 1/2 in the deck and it was a lot of fun, but I wouldn't say it was the most powerful broad deck then.</v>
+
+00:41:36.470 --> 00:41:53.920
+<v Adam Styborski>And kind of, you know, I didn't have as much chance to play to play any Magic really for a little while kind of after that. But when the Courtside Brawl hit for Arena, that was a really super fun event. Like I remember it complained to Blake because I complained to Blake about a lot and we.</v>
+
+00:41:53.930 --> 00:41:54.840
+<v Steve Sunu>All complained to Blake.</v>
+
+00:41:54.850 --> 00:42:06.000
+<v Adam Styborski>About a lot I lost. It took a while, but I lost a lot more games. But I won a lot of the rewards from that event and that was a lot of fun. I'm excited to see kind of how Brawl continues to evolve</v>
+
+00:42:06.280 --> 00:42:16.450
+<v Adam Styborski>with a little, you know, with more support and kind of like kind of off the shelf decks. So yeah, I don't kind of scramble and try to figure out how to put together a Standard deck, but I don't play Standard as much as kind of some of my friends do.</v>
+
+00:42:17.650 --> 00:42:30.710
+<v Adam Styborski>I want to see some of that stuff. And like I'm I don't have a brawl back together because I specifically want to borrow other people's Brawls decks this weekend. Yeah, there's a Brawl game. I want to see what other people are doing so I can kind of get a sense on how that's going for them.</v>
+
+00:42:31.970 --> 00:42:34.070
+<v Sheldon Menery>For the record, I've never complained of Bleak.</v>
+
+00:42:34.750 --> 00:42:35.900
+<v Sheldon Menery>That's true. Just want to put that out.</v>
+
+00:42:35.910 --> 00:42:36.450
+<v Blake Rasmussen>There he has.</v>
+
+00:42:36.460 --> 00:42:37.240
+<v Sheldon Menery>It never.</v>
+
+00:42:37.250 --> 00:42:43.720
+<v Blake Rasmussen>Once that I can remember, we used to do GSP coverage together, so who knows what happened back then. But yeah.</v>
+
+00:42:43.760 --> 00:42:45.060
+<v Sheldon Menery>I might have complained about.</v>
+
+00:42:45.070 --> 00:42:45.800
+<v Blake Rasmussen>Blake, that's.</v>
+
+00:42:45.990 --> 00:42:46.600
+<v Sheldon Menery>Yeah,</v>
+
+00:42:49.050 --> 00:42:59.130
+<v Sheldon Menery>to me and and again, like I mentioned, I'm working on a a broad product right now. Brawl is a place where people can play planeswalkers as their commanders. Hmm. That's my favorite thing about it. OK.</v>
+
+00:43:00.240 --> 00:43:01.110
+<v Blake Rasmussen>That makes sense,</v>
+
+00:43:03.790 --> 00:43:25.500
+<v Blake Rasmussen>unless this this most recent question. Has there been any thought given to changing the infect number for victory condition? If you don't know, life totals and commanders start at 40, which is twice the normal total. In fact is you get to 10 and you lose, which is the same as normalizing. So has that been discussed at?</v>
+
+00:43:25.510 --> 00:43:27.410
+<v Sheldon Menery>All did that come up in the first meeting?</v>
+
+00:43:28.290 --> 00:43:29.980
+<v Sheldon Menery>In the first with the keg.</v>
+
+00:43:30.170 --> 00:43:33.120
+<v Adam Styborski>I think very quickly, but we all kind of, yeah, moved on.</v>
+
+00:43:33.170 --> 00:43:58.730
+<v Sheldon Menery>So what was really interesting about the first joint CAG ARC meeting was like, OK, there's ten of us. We can't get 10 people to agree on the same restaurant, right? So I went in thinking, OK, we're going to be some discriminants. Let's figure out ways to manage where we disagree. And on issues, we had a list of issues that we wanted to make sure that we sort of had our fingers on the pulse</v>
+
+00:43:59.430 --> 00:44:02.810
+<v Sheldon Menery>and the every issue 10 anode</v>
+
+00:44:05.250 --> 00:44:20.300
+<v Sheldon Menery>and and that was one of them. And there's never, there's never been a real serious thought about changing effect, mostly because it just doesn't matter, OK? Like it's changing it from 10 to 15. It just it really would change very, very little. So why</v>
+
+00:44:21.790 --> 00:44:26.250
+<v Sheldon Menery>moving away from the way magic is played if it's important?</v>
+
+00:44:27.180 --> 00:44:30.420
+<v Sheldon Menery>I mean the you know the way other magic is played is important, but if it's</v>
+
+00:44:31.220 --> 00:44:35.160
+<v Sheldon Menery>if it doesn't bring you that much then stay closer to the source material.</v>
+
+00:44:35.220 --> 00:44:36.770
+<v Blake Rasmussen>Sure, makes sense.</v>
+
+00:44:38.300 --> 00:44:46.100
+<v Blake Rasmussen>The next question. Have either of you in the past played a command or cube or a commander draft format before?</v>
+
+00:44:48.080 --> 00:44:49.840
+<v Sheldon Menery>I've cubed once or twice. OK.</v>
+
+00:44:51.100 --> 00:44:55.440
+<v Sheldon Menery>No, I think I've drafted OK. I've never had. I mean not keep drafted, sorry.</v>
+
+00:44:55.450 --> 00:45:20.890
+<v Adam Styborski>Yeah, no, yeah, I've, I've never played a Commander cube, unfortunately. That's part of why I'm so excited for Commander Legends. Like that is kind of the thing that I've seen other people put together and I know that there's interest in that and that's really cool. And now I have a chance to get something off the shelf. I don't already maintain one cube. And that I used to, I should say, actually that is true. I used to maintain a cube. Now to follow those people that fix it</v>
+
+00:45:21.000 --> 00:45:21.360
+<v Adam Styborski>this,</v>
+
+00:45:22.780 --> 00:45:28.940
+<v Adam Styborski>but I would love I'd love to like draft like commander set like this is this sounds awesome.</v>
+
+00:45:29.480 --> 00:45:31.980
+<v Steve Sunu>I have not dropped in Commander cube. I have seen a command or.</v>
+
+00:45:31.990 --> 00:45:51.610
+<v Blake Rasmussen>Queue. I've seen them before. Seen them. Well, yeah, you usually do one round where you draft a commander or like you get a pack that is literally just commanders and then they you go through it and you get 3 or something like that and then you draft a queue semi normally and obviously.</v>
+
+00:45:51.620 --> 00:45:52.790
+<v Steve Sunu>Higher pool of cards.</v>
+
+00:45:52.860 --> 00:46:00.760
+<v Blake Rasmussen>Yeah, it's, they're, they're various ways to do it. I, I'm gonna, I honestly, I don't know how Commander Legends works. I'm gonna be very interested to see how that draft format works.</v>
+
+00:46:00.810 --> 00:46:20.380
+<v Steve Sunu>I will say the one thing that I've had opportunities drop command. I love cube, by the way. I've had opportunities drop Commander cube, but the thing that always made it so that I couldn't was the amount of time that it takes to draft a commander queue. It takes a lot of time, more so even than a regular queue with all the shuffling because you're dropping a 100 card deck</v>
+
+00:46:21.810 --> 00:46:22.160
+<v Steve Sunu>it takes.</v>
+
+00:46:22.170 --> 00:46:38.480
+<v Blake Rasmussen>Time it's it's a Saturday. If you, I mean, yeah, playing, playing commander on just by itself can be A and undertake yeah, it can take it can take 20 minutes, it can take 4 hours. It depends on what everybody's doing and where you're at.</v>
+
+00:46:38.490 --> 00:46:39.780
+<v Steve Sunu>It's a cool concept though sometimes.</v>
+
+00:46:39.790 --> 00:46:51.920
+<v Blake Rasmussen>People are just hanging out and having fun. But yeah, you had a draft component to it. It's gonna it's gonna take a little bit longer. So I think it happens less often. But I remember actually at Magic Fest Vegas</v>
+
+00:46:52.240 --> 00:47:06.920
+<v Blake Rasmussen>that in The Command Zone there was somebody walking around trying to grab people for a commander draft. So they do exist. I guarantee someone will bring one to Command Fest this weekend. And if you may get the opportunity to draft if.</v>
+
+00:47:06.930 --> 00:47:09.400
+<v Steve Sunu>You're going to command Fest Chicago or Seattle? Ask around.</v>
+
+00:47:10.490 --> 00:47:23.830
+<v Blake Rasmussen>Uh, Next up, let's let's see going down my list of questions. So this is, I'll answer this one because this is about Commander Legends and that's not a product you worked on, right?</v>
+
+00:47:25.410 --> 00:47:26.720
+<v Blake Rasmussen>Yeah, Yeah, OK.</v>
+
+00:47:28.470 --> 00:47:37.460
+<v Blake Rasmussen>I, I don't remember. We, I know we dragged some people into to give it a little try everyone. So I wasn't sure if you were one of those or not. So we announced that there would.</v>
+
+00:47:37.470 --> 00:47:37.920
+<v Sheldon Menery>Be.</v>
+
+00:47:38.950 --> 00:47:39.540
+<v Steve Sunu>Yes.</v>
+
+00:47:39.550 --> 00:47:42.590
+<v Blake Rasmussen>Yeah, OK. I was gonna say I thought you said.</v>
+
+00:47:42.600 --> 00:47:43.360
+<v Steve Sunu>OK.</v>
+
+00:47:44.190 --> 00:47:45.840
+<v Sheldon Menery>I think you and I sat next to each other.</v>
+
+00:47:45.850 --> 00:48:09.010
+<v Blake Rasmussen>Even I I haven't tried it so I wasn't it yet. But anyway, I'll still answer the question. So we did announce there be upwards of 70 new legendary creatures in this product. And the question was will there, will they be redone old legends like Baron Singh Gear and the other one that we did not name but showed the art for, or will</v>
+
+00:48:09.080 --> 00:48:14.180
+<v Blake Rasmussen>maybe new. And the answer is it's gonna be a mix. Yeah, it's gonna be a mix. It's not. It's not one thing,</v>
+
+00:48:15.770 --> 00:48:22.260
+<v Blake Rasmussen>so check that one off then. Ohh, this was an interesting question</v>
+
+00:48:23.930 --> 00:48:29.040
+<v Blake Rasmussen>is let me make sure that I get this right because there was. It was a very interesting question</v>
+
+00:48:29.990 --> 00:48:34.670
+<v Blake Rasmussen>that I clearly took poor notes on.</v>
+
+00:48:38.090 --> 00:48:38.550
+<v Blake Rasmussen>Here we go.</v>
+
+00:48:39.590 --> 00:48:45.590
+<v Blake Rasmussen>Umm, is homogenization of the format a factor you are looking at? When you make bands,</v>
+
+00:48:46.430 --> 00:48:58.440
+<v Blake Rasmussen>for instance Sol Ring, they use the example of Sol Ring in Command Tower being in every deck. But I actually very distinctly remember a couple bands that were along these lines, so go ahead and speak towards that.</v>
+
+00:48:58.570 --> 00:49:00.330
+<v Sheldon Menery>It's not</v>
+
+00:49:01.400 --> 00:49:06.100
+<v Sheldon Menery>just the ubiquity of a card, it's problematic ubiquity of UMM and</v>
+
+00:49:06.880 --> 00:49:07.770
+<v Sheldon Menery>Command Tower.</v>
+
+00:49:08.430 --> 00:49:21.240
+<v Sheldon Menery>Nobody can argue is problematic. Yeah. Solemn Simulacrum, nobody can argue is problematic. Yeah. They're just, you know, they don't. They don't sort of break the format. Obviously there are some people with some very, very strong opinions about solving.</v>
+
+00:49:23.600 --> 00:49:26.620
+<v Sheldon Menery>We don't believe that it breaks the format because if we did,</v>
+
+00:49:27.470 --> 00:49:30.350
+<v Sheldon Menery>we would have said already, let's ban that.</v>
+
+00:49:30.430 --> 00:49:31.200
+<v Blake Rasmussen>And not make it the.</v>
+
+00:49:31.210 --> 00:49:35.540
+<v Sheldon Menery>Mascot and not make it the mascot for the format. Yeah, but it's, you know, for</v>
+
+00:49:36.340 --> 00:49:41.630
+<v Sheldon Menery>a decade and a half, it's been, it's been that one card where people like I can play my soul.</v>
+
+00:49:41.640 --> 00:49:42.180
+<v Blake Rasmussen>Ring, yeah.</v>
+
+00:49:43.190 --> 00:49:52.680
+<v Sheldon Menery>I'm in like, like like it's it's, it's gets it gets them the first step. Yeah, unfortunately, you don't realize that the second step is actually weighed up, Cliff,</v>
+
+00:49:54.150 --> 00:49:56.230
+<v Sheldon Menery>but yeah, yeah.</v>
+
+00:49:57.630 --> 00:50:13.760
+<v Sheldon Menery>So it's it, Yeah, it's, it's, I think we used to call it problematic omnipresence. Yeah. So if it, if it's everywhere, if you feel like you can't play the format without it, then it becomes it becomes the kind of thing that we'll take it.</v>
+
+00:50:13.850 --> 00:50:28.100
+<v Blake Rasmussen>Yeah. And I remember, and I can't remember if it was Sylvan Primordial or Primeval Titan, but that was kind of the reasoning there was not only did it become omnipresent, but once it hit the table, it was everything became about copying it</v>
+
+00:50:28.180 --> 00:50:33.350
+<v Blake Rasmussen>or taking control of it or cloning it or just making more of it. And that was the.</v>
+
+00:50:33.360 --> 00:50:35.150
+<v Steve Sunu>Issue. It was a Primeval Titan arms race.</v>
+
+00:50:35.260 --> 00:50:58.110
+<v Sheldon Menery>Yeah, it became, yeah, the games became devolutionary at that point. That's why Kokusho had gotten banned in the 1st place way back when. Then obviously we realized that at a certain point, well is going to hit the table and it's not going to have that effect. And when we unbanned it, it didn't because creatures were a lot better a decade later.</v>
+
+00:50:58.200 --> 00:51:11.650
+<v Sheldon Menery>Yeah. But yeah, Primeval Titan to some sense, to some extent the Sylvan Primordial as well. They're just as soon as they hit the table, the game becomes all about them. Profit. Crovax is definitely the same.</v>
+
+00:51:11.660 --> 00:51:12.340
+<v Blake Rasmussen>Answer Yeah,</v>
+
+00:51:13.200 --> 00:51:17.790
+<v Blake Rasmussen>No, I miss Profit of Perfect. Of course she was. It was right. It was the right band. But man, I missed that.</v>
+
+00:51:17.800 --> 00:51:18.690
+<v Adam Styborski>Card and so.</v>
+
+00:51:18.740 --> 00:51:19.100
+<v Blake Rasmussen>So my.</v>
+
+00:51:19.110 --> 00:51:19.410
+<v Steve Sunu>Son.</v>
+
+00:51:20.020 --> 00:51:34.210
+<v Adam Styborski>Something about ubiquitous cards though. And so here's the secret. If you want to know a secret, listen up. Just because a card is used a lot doesn't mean you should actually use it a lot. Not every deck actually wants Sol Ring. That sounds weird.</v>
+
+00:51:35.750 --> 00:51:41.080
+<v Adam Styborski>Not a lot of decks actually need command tower 2 colored X monocolored decks. That's really not.</v>
+
+00:51:41.090 --> 00:51:44.820
+<v Steve Sunu>Doing a lot for you. I did put a command tower in my mono blue deck to mess with Blake.</v>
+
+00:51:44.830 --> 00:51:45.260
+<v Adam Styborski>Once.</v>
+
+00:51:45.370 --> 00:51:47.060
+<v Steve Sunu>Yep, you did. Yeah, it was great.</v>
+
+00:51:47.170 --> 00:51:48.440
+<v Blake Rasmussen>I don't have one in.</v>
+
+00:51:48.450 --> 00:51:50.210
+<v Sheldon Menery>My and then you were one. He killed you with an.</v>
+
+00:51:50.220 --> 00:51:51.490
+<v Steve Sunu>Answer Yeah, it was amazing.</v>
+
+00:51:52.350 --> 00:52:06.020
+<v Adam Styborski>And as good as it doesn't actually fit perfectly as an optimal card in every single commander. So something to keep in mind is some of the homogenization. Take a step back and think about your deck holistically and go, do I actually,</v>
+
+00:52:06.120 --> 00:52:21.150
+<v Adam Styborski>what does this do for me on turn 5, on turn 10? Because soldering, you're gonna draw on turn 10. And boy, sometimes you would really like something else, like something that fetches a land instead. And that subtle difference in similar effect but different way of doing it makes a huge difference.</v>
+
+00:52:21.400 --> 00:52:28.510
+<v Sheldon Menery>I would actually advise seeing what the most commonly played cards are and then play something else.</v>
+
+00:52:29.000 --> 00:52:36.000
+<v Blake Rasmussen>And that's my first draft of a lot of my decks is 100 and 5200 cards or something unwieldy</v>
+
+00:52:36.120 --> 00:52:58.040
+<v Blake Rasmussen>like that. And a lot of the time it's fun just to cut the things that you know you're already playing with another decks. Solemn doesn't make a lot of my decks these days because it goes in my artifact decks, in my decks that care about when things come into play and they care about when things leave play. It's not going to make the cut in my Dragon deck even though it's five color. I don't think that deck has any basic lands.</v>
+
+00:53:00.470 --> 00:53:01.750
+<v Steve Sunu>OK, so everybody played Blood.</v>
+
+00:53:01.760 --> 00:53:03.080
+<v Blake Rasmussen>Moon, yeah, plays Dragon, yeah.</v>
+
+00:53:03.090 --> 00:53:03.580
+<v Steve Sunu>Yeah.</v>
+
+00:53:04.090 --> 00:53:05.640
+<v Blake Rasmussen>Don't don't ghost quarter me.</v>
+
+00:53:07.800 --> 00:53:08.330
+<v Blake Rasmussen>OK,</v>
+
+00:53:09.950 --> 00:53:16.840
+<v Blake Rasmussen>that was a great question. Here is another great question, maybe the greatest question ever. Candy corn. Best or worst Halloween?</v>
+
+00:53:16.850 --> 00:53:17.920
+<v Steve Sunu>Candy. Ohh wow.</v>
+
+00:53:17.970 --> 00:53:18.890
+<v Adam Styborski>Best don't argue.</v>
+
+00:53:21.110 --> 00:53:22.900
+<v Sheldon Menery>I don't gotta listen to my advisors.</v>
+
+00:53:26.630 --> 00:53:31.040
+<v Blake Rasmussen>Um, steps. I'm gonna ask, I'm gonna, I'm gonna ask you this next question</v>
+
+00:53:33.610 --> 00:53:37.670
+<v Blake Rasmussen>because I know you have a different opinion than than Sheldon here.</v>
+
+00:53:39.660 --> 00:53:53.150
+<v Blake Rasmussen>If cards like Soul Ring don't break the format, which we've said they don't, and cards like Time Twister and Mishra's Workshop are legal, is there really a good reason that the mocks in our band? Because I think before the show you were saying you would actually unban them.</v>
+
+00:53:53.260 --> 00:53:54.270
+<v Adam Styborski>Yeah,</v>
+
+00:53:55.290 --> 00:54:06.790
+<v Adam Styborski>I use that as kind of like the like the like the most aggressive example of a card I would unban just because like I think Manuscript is just actually stronger than some of those cards and a lot of texts. So</v>
+
+00:54:07.940 --> 00:54:25.710
+<v Adam Styborski>I can't speak to the specifics of what keeps some of those cards there because I don't make that decision. But what I do know is that I've never had the opportunity to trade for one of those cards. And so I think if I was trying to find them for one of my decks, I would struggle to find one for the deck that might want it. But</v>
+
+00:54:26.950 --> 00:54:28.860
+<v Adam Styborski>I would love to see a much smaller band list.</v>
+
+00:54:29.710 --> 00:54:51.820
+<v Sheldon Menery>There was a bandless criterion that we basically got rid of called perceived barrier to entry. And in the beginning days of the format, we wanted to make sure that people understood. Remember I was talking earlier about how cards were banned as exemplars. We wanted to make sure that people understood. This was not all vintage,</v>
+
+00:54:52.870 --> 00:54:57.100
+<v Sheldon Menery>so power. Power was one of the first things that like just.</v>
+
+00:54:57.150 --> 00:54:58.510
+<v Blake Rasmussen>Library of Alexandria.</v>
+
+00:54:58.550 --> 00:54:59.570
+<v Sheldon Menery>Was on the chopping.</v>
+
+00:54:59.580 --> 00:55:00.540
+<v Blake Rasmussen>Block playing Canadian.</v>
+
+00:55:00.550 --> 00:55:14.110
+<v Sheldon Menery>Highland. And then once the card is on the band list, yeah, you might think this is unfair to those cards, but once cards on the banlist it bears are heavier burden of proof of getting off</v>
+
+00:55:15.040 --> 00:55:18.910
+<v Sheldon Menery>than it would have if it were legal. And maybe going on, umm,</v>
+
+00:55:19.650 --> 00:55:30.560
+<v Sheldon Menery>perceived barrier entry still, you know, tickles at the back of our minds. There's no, at this point, there's really no good reason, Yeah, to unban</v>
+
+00:55:31.680 --> 00:55:34.450
+<v Sheldon Menery>those cards. I mean, so few people have them</v>
+
+00:55:35.720 --> 00:55:36.380
+<v Sheldon Menery>and.</v>
+
+00:55:36.690 --> 00:55:39.470
+<v Blake Rasmussen>They don't add fun to the format, yeah.</v>
+
+00:55:39.480 --> 00:55:40.170
+<v Sheldon Menery>They're gonna.</v>
+
+00:55:40.180 --> 00:55:41.380
+<v Steve Sunu>Unless you're Blake.</v>
+
+00:55:41.430 --> 00:55:41.840
+<v Sheldon Menery>They would.</v>
+
+00:55:41.850 --> 00:55:42.660
+<v Blake Rasmussen>I don't even know that I'd.</v>
+
+00:55:42.670 --> 00:55:55.920
+<v Sheldon Menery>Play them. Yeah, they would certainly, they would certainly want to tilt people in a certain direction, right. And we're we're happier when the format is a few turns longer, not a few turns.</v>
+
+00:55:55.930 --> 00:56:06.030
+<v Blake Rasmussen>Shorter, that makes sense. All right, we are just about out of time, so I'm going to ask what are you guys playing right now? What decks are at the front of your</v>
+
+00:56:06.390 --> 00:56:08.020
+<v Blake Rasmussen>giant box of decks?</v>
+
+00:56:08.770 --> 00:56:15.180
+<v Adam Styborski>I just finished making I think my greatest commander deck ever. Ohh boy. And I say it with both that.</v>
+
+00:56:15.190 --> 00:56:16.450
+<v Steve Sunu>Is that's a bold.</v>
+
+00:56:17.310 --> 00:56:36.200
+<v Adam Styborski>Strategy full of salt, but also like the number if you're a data person. Numbers don't lie. So I made slime foot and slime foot has outperformed any commander that I've made since I've made this weird tricky primal surge all permanents combo weird deck that I accidentally stumbled into a couple of years ago.</v>
+
+00:56:36.320 --> 00:57:03.290
+<v Adam Styborski>So it sits back and it flies under the radar and it always looks like it's like in second or third or even 4th place. And then suddenly I have 20 several links that when they die, everyone gets 33 drain life figure on the stock from 8 different sources. And I'm literally putting out 60 or 80 points of life damage combined across multiple players. But it just I've won in mid combat and our I think our producer remembers that like just blocking and then all of a sudden.</v>
+
+00:57:05.190 --> 00:57:06.820
+<v Blake Rasmussen>Wait, yeah, wait, I'm.</v>
+
+00:57:06.830 --> 00:57:35.660
+<v Adam Styborski>So it's it's this is weird, you know, deck where where I don't, I don't run any the classic tutor effects like vampiric tutor is not in there. Demonic tutor is not in there. Like I can tutor for some basic lands. That's it. It just does rock hard draws and makes saplings And it's like if you don't tend the garden, it just will get you. And I really like that deck. I'm wrapping up Air Force One, the Yuli bear deck. I need to actually finish that for this weekend. So that's kind of my project tonight, but that's kind of what's on my radar.</v>
+
+00:57:35.800 --> 00:57:41.140
+<v Sheldon Menery>OK, I'm playing currently Queen Marchesa. Long may she long this.</v>
+
+00:57:41.150 --> 00:57:41.740
+<v Steve Sunu>Year.</v>
+
+00:57:43.100 --> 00:58:05.870
+<v Sheldon Menery>That has it's basically I wanna be the monarch and then I wanna stop you from being the monarch. So it's got some sort of you did this to yourself elements because it's got white and red and attacking, you know, attacking into me could be could be deadly if you if you do too much of it. So that's that's</v>
+
+00:58:06.260 --> 00:58:13.010
+<v Sheldon Menery>generally a fun kind of thing. I have a very deadly Muldrow the deck and I mean really directly,</v>
+
+00:58:14.530 --> 00:58:19.250
+<v Sheldon Menery>you know, there's no infant combos or anything like that. I mean, it does have rubric, rubric helping because.</v>
+
+00:58:19.430 --> 00:58:20.310
+<v Blake Rasmussen>Because.</v>
+
+00:58:20.320 --> 00:58:23.790
+<v Sheldon Menery>Have rubric kelpie. Yeah, and</v>
+
+00:58:24.940 --> 00:58:29.400
+<v Sheldon Menery>and then I think my most fun recent 1 is a Yarok energy deck.</v>
+
+00:58:30.130 --> 00:58:31.600
+<v Steve Sunu>Wow, OK.</v>
+
+00:58:31.610 --> 00:58:51.440
+<v Sheldon Menery>That Gavin Verhey played, he took down to LA when he was down last time, yeah. And played with the with Josh and Jimmy and he said it was a blast that play. And there were like dice every he he tweeted the pictures like there were dice everywhere. You guess which ones my life total and which which ones my energy count,</v>
+
+00:58:52.960 --> 00:58:56.490
+<v Sheldon Menery>and I have all three of those decks here this weekend. So nice.</v>
+
+00:58:56.680 --> 00:58:57.330
+<v Steve Sunu>Good stuff.</v>
+
+00:58:57.420 --> 00:58:58.090
+<v Blake Rasmussen>Steve.</v>
+
+00:58:58.560 --> 00:59:23.050
+<v Steve Sunu>This weekend I'll be a command fest on Saturday afternoon, so if anybody wants to come say hi, I'm going to be bringing 2 decks. I'm gonna be bringing Golos Maze's End because I love me some mazes in Love me some mazes and it's one of the only times I've ever won against Blake. And I'll be bringing Ishkanian Graph Widow, which is spider tribal and the. Winning through attacking is difficult. Winning through Ishkhan is activated ability is not. So the idea is</v>
+
+00:59:23.120 --> 00:59:27.200
+<v Steve Sunu>to make a lot of spiders and cause my opponents to actually have a recopia.</v>
+
+00:59:27.210 --> 00:59:28.930
+<v Sheldon Menery>Brian David-Marshall will love your.</v>
+
+00:59:28.940 --> 00:59:29.980
+<v Steve Sunu>Neck. Yes, he will.</v>
+
+00:59:30.930 --> 00:59:51.820
+<v Blake Rasmussen>I've got 2 new decks that I've just three new decks that I've actually put together and not played the rest butin deck, the recipe in Dreamweaver, all old borders deck. And then I've got a Corval Brawl Mander deck, which is I've got a Corval Brawl deck. And then I've got the additional 40 cards to make it a commander down.</v>
+
+00:59:53.860 --> 01:00:23.550
+<v Blake Rasmussen>So I'm going to be trying both halves of that deck out this weekend. And then the other deck I built that I didn't even realize I had built until I was going through the pile of cars that I'd started put together. And I just noticed it added up to 100 and it was good. Is a King Henrik cycling deck. And it started because I happened upon a fluctuator in my collection and I was like, I like this card. This card is sweet. There's been more cycling card since then. Let's see what we can do.</v>
+
+01:00:23.670 --> 01:00:46.420
+<v Blake Rasmussen>And so I have no idea how it plays. It looks nothing. If you're familiar with Rashad cycling deck, it looks nothing like that. It's yeah, it's not that cascade nonsense, but yeah, those are the three. Plus I'm gonna be bringing my all foil Azami deck which got an upgrade in Gatwick, and my Enchantress deck and that sort of stuff this weekend.</v>
+
+01:00:47.170 --> 01:00:47.940
+<v Sheldon Menery>Who does that?</v>
+
+01:00:48.110 --> 01:00:51.520
+<v Blake Rasmussen>I just have that one. I enjoyed my one.</v>
+
+01:00:52.170 --> 01:00:53.060
+<v Adam Styborski>I feel attacked, right?</v>
+
+01:00:53.070 --> 01:00:53.420
+<v Steve Sunu>Now.</v>
+
+01:00:55.490 --> 01:01:14.320
+<v Blake Rasmussen>So that is all the time we have. Thank you, Sheldon. Thank you, Adam, for joining us this week. Thank you for tuning in next week. We've got a really cool show. So Steve is gonna be at Richmond for Mythic Championship 6. He's gonna be there and we are going to talk to him live via satellite issues via his.</v>
+
+01:01:14.330 --> 01:01:17.860
+<v Steve Sunu>Phone via via our satellite phones are phones connect to start.</v>
+
+01:01:17.870 --> 01:01:25.040
+<v Blake Rasmussen>Going hope this works. So he's gonna be talking to players during registration, showing people around. So TuneIn to watch.</v>
+
+01:01:25.110 --> 01:01:47.690
+<v Blake Rasmussen>He talked to Steve about Mythic Championship 6:00 And then of course, obviously that means Mythic Championship Six starts next week, not this weekend, the following weekend. And it'll go Friday, Saturday, Sunday here on twitch.tv Magic. And we have a short promo coming up just about that. So thank you for tuning in and we'll see you next.</v>
+
+01:01:47.700 --> 01:01:48.790
+<v Steve Sunu>Week, Happy Halloween.</v>

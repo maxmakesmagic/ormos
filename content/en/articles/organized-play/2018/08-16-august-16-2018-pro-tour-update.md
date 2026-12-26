@@ -69,7 +69,7 @@ Here's what we'll cover today:
 *   The first Pro Tour in 2019 will be February 22–24 in Cleveland, Ohio, United States. The format will be announced eight to twelve weeks prior to the tournament.
 *   Achieving a level in the Pro Club will now grant you that level for two cycles, rather than one.
 *   Team Series rules have been [posted here](https://media.wizards.com/2018/downloads/2018-19_Team%20Series_Eligibility_and_Rules.pdf), including updates to invites for the Top 8 teams.
-*   The full Pro Tour schedule will be announced in early September on Weekly MTG.
+*   The full Pro Tour schedule will be announced in early September on [Weekly MTG](/podcasts/e20e289d7653cb2301a8220751dc0addc74e7dfbf06692aa7b875c36785fc35f).
 *   We will be hiring three pro players as advisers to help us work on more details for next season and beyond.
 
 Let's go a bit more into detail on each of these.

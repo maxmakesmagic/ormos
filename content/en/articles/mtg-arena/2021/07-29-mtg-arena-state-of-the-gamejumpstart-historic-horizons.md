@@ -195,7 +195,7 @@ Seek is a streamlined way to get a card out of your library. It describes some s
 
 Digital-only formats like Historic let us do things we can't do in formats like Standard that need to keep parity with the tabletop game. We know that some players want a faithful recreation of tabletop *Magic*, and Standard, as well as Premier Draft, on *MTG Arena*, and we will continue to provide that. And if you want to play with mechanics that can only work in a digital game, to explore the expanded design space this brings, Historic will now give you that chance.
 
-For more info on this set, the design process behind it, and what this means for *Magic*'s digital future, check out [today's "Weekly MTG"](https://twitch.tv/magic) for a discussion with *Magic* R&D and some of the designers behind the set. You can also find more info in [our *Jumpstart: Historic Horizons* interview with IGN](https://www.ign.com/articles/jumpstart-historic-horizons-spoilers-mtg-arena-digital-only-card-reveal-details) featuring Aaron Forsythe (VP of design for *Magic*) and me (Jay Parker, game director for *MTG Arena*).
+For more info on this set, the design process behind it, and what this means for *Magic*'s digital future, check out [today's "Weekly MTG"](https://twitch.tv/magic) ([audio and transcript](/podcasts/f25bea6e6cd15b812b2404c937012addce813e6feec2f1297d8b399b9556a001)) for a discussion with *Magic* R&D and some of the designers behind the set. You can also find more info in [our *Jumpstart: Historic Horizons* interview with IGN](https://www.ign.com/articles/jumpstart-historic-horizons-spoilers-mtg-arena-digital-only-card-reveal-details) featuring Aaron Forsythe (VP of design for *Magic*) and me (Jay Parker, game director for *MTG Arena*).
 
 # Stirring Address
 

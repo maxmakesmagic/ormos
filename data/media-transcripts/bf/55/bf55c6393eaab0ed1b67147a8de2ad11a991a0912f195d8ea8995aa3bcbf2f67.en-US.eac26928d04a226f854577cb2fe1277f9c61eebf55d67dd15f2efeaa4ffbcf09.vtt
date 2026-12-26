@@ -1,0 +1,1138 @@
+WEBVTT
+
+00:00:01.130 --> 00:00:09.880
+<v Blake Rasmussen>Hello and welcome to Weekly MTG where we talk about all things Magic Gathering. I'm one of your hosts, Blake Rasmussen. With me today is.</v>
+
+00:00:09.890 --> 00:00:11.500
+<v Steve Sunu>Steve Sunu, I'm also here.</v>
+
+00:00:11.570 --> 00:00:19.500
+<v Blake Rasmussen>He's also here. Then with us we have Chris Cao and Megan O'Malley. We're gonna talk about all things Magic Gathering Arena if.</v>
+
+00:00:19.510 --> 00:00:20.340
+<v Steve Sunu>You did. Back to the show.</v>
+
+00:00:20.390 --> 00:00:23.180
+<v Chris Cao>Yeah, finally, I'm here to set the scale of the entire.</v>
+
+00:00:23.190 --> 00:00:23.760
+<v Blake Rasmussen>World.</v>
+
+00:00:25.020 --> 00:00:25.970
+<v Chris Cao>Sorry, sorry.</v>
+
+00:00:28.470 --> 00:00:29.920
+<v Megan O'Malley>Where's my booster seat?</v>
+
+00:00:30.180 --> 00:00:32.340
+<v Steve Sunu>Yeah, pretend that I don't like. Yeah, it was.</v>
+
+00:00:32.450 --> 00:00:49.440
+<v Blake Rasmussen>Very, very tall. He's a tall man. We're gonna get to them in a moment. We're gonna talk to them about the rotation renewal and historic announcement that we made today. But first, we're starting a new segment that I'm calling Steve Does the News. Possibly Blake's biggest mistake ever on this show.</v>
+
+00:00:49.810 --> 00:00:51.540
+<v Steve Sunu>Hopefully. Come on, just take possibly out.</v>
+
+00:00:51.550 --> 00:00:57.800
+<v Blake Rasmussen>Of that it is definitely. I'm giving Steve a segment to talk about things that have happened this week. So if you haven't</v>
+
+00:00:57.930 --> 00:01:07.530
+<v Blake Rasmussen>have been paying attention, just catching you up real quick on things that have happened already up to this point this week and it's been a busy week even before we get to the arena news.</v>
+
+00:01:07.540 --> 00:01:28.550
+<v Steve Sunu>Super has there's a lot to go over. We'll go through it pretty quickly because we know you have questions about all the stuff that we talked about for Arena this morning. But first this, this week's BNR announcement shook things up. Hogback, more like Nogat. No more Hogback in modern. We had standard and vintage shake UPS as well. As you can see from the graphic, Rampaging Ferocidon gets its time and standard until Rotation</v>
+
+00:01:28.660 --> 00:01:59.230
+<v Steve Sunu>Modern. No more Hogatt, no more Faithless Looting, but Stoneforge Mystic comes on back. Live Your call, Blade Dreams In Modern Vintage, we've got Karn the Great Creator, Mystic Forge, Mental Misstep, and Golgari Grave Troll all restricted, but Fastbond comes off the unrestricted list for ridiculous land shenanigans, not to be confused with the card shenanigans. On top of that, we've got the State of Design 2019 that came out this week. Mark Rosewater on Daily MTG, going over all the design feedback and lessons that they learned so far in 2019. That includes guilds</v>
+
+00:01:59.300 --> 00:02:30.300
+<v Steve Sunu>romanico, ravnica, allegiance, war of the spark, modern horizons and M20. We also introduced a new planes Walker this week. Trickster planeswalker Oco revealed yesterday by Forbes gives a little more detail about him. You can actually find out more at that Forbes article and you can read the whole story in the wild quest by Kate Elliott available for pre-order now from Penguin Random House. On top of that, Dragons and game at Wizards Magic on Twitter revealed that the 2019 convention exclusive Dragon end game going to be available for online sales for US and Canadian customers starting on September 10th,</v>
+
+00:02:30.410 --> 00:03:01.460
+<v Steve Sunu>so stay tuned for more details about that. Finally, Eleague Showdown MTG Arena presented by Intel Gamer Days, the league is starting up a new Weekly MTG Arena competition series starting next Wednesday, September 4th at 8:00 PM on Twitch on the E League Twitch channel. According to the press release that was sent out, the event will highlight popular community influencers and emerging star players through weekly quote UN quote survive and advance battles. So look forward to checking that out 8:00 PM on September 4 and it'll proceed weekly.</v>
+
+00:03:01.550 --> 00:03:10.020
+<v Steve Sunu>But that's not the only empty G Arena knows that came out this week. We've also got something that happened this morning and that's what y'all are here to talk with us about.</v>
+
+00:03:10.090 --> 00:03:10.640
+<v Chris Cao>Yeah, yeah.</v>
+
+00:03:10.650 --> 00:03:14.750
+<v Blake Rasmussen>Do it. Yeah. So why don't we start if you haven't read the announcement?</v>
+
+00:03:16.200 --> 00:03:16.550
+<v Megan O'Malley>It's been.</v>
+
+00:03:16.560 --> 00:03:29.330
+<v Blake Rasmussen>Dropped. It's this that happened. OK, if you haven't seen the announcement, why don't we do a quick overview, Megan, what we were talking about the announcement is rotation renewal and historic. What are those three things and what did we announce today?</v>
+
+00:03:29.340 --> 00:03:47.490
+<v Megan O'Malley>All right, so first and foremost, rotation, as most of our enfranchised players are aware, the false set rotation is quickly approaching. It's going to happen with the Throne of Eldrine release and on Arena that means September 26th. So this is one of our another one of those educational moments where for either a reminder for older players</v>
+
+00:03:47.560 --> 00:04:17.360
+<v Megan O'Malley>or for players who may have been introduced to Magic through Magic the Gathering Arena, like, hey, heads up, this is coming. And that is what this means. The second part of that was renewal, which is our way of sort of like sort of like sending out the current standard meta with a bang, as well as giving players a way to sort of dive right into the sort of standard 2020 meta once rotation happens. And last but certainly not least is his sorc. We first started,</v>
+
+00:04:17.570 --> 00:04:27.630
+<v Megan O'Malley>we first talked about this back in the June state of the beta for the M20 update. We got a lot of feedback, we did a lot of deliberations, and then we decided to change</v>
+
+00:04:28.360 --> 00:04:42.070
+<v Megan O'Malley>basically everything we had previously said. Basically everything. So if you missed this morning's state of the Beta and you're coming in here thinking you're gonna hear what we talked about back in July, very, very different.</v>
+
+00:04:42.120 --> 00:04:51.310
+<v Blake Rasmussen>Yep. So we are going to get to your questions, put them in chat. I've got one of my lovely assistants back upstairs, Chris. He's a good guy.</v>
+
+00:04:51.740 --> 00:04:52.510
+<v Steve Sunu>He is.</v>
+
+00:04:52.600 --> 00:04:56.110
+<v Megan O'Malley>Which you got about like have a lot of two dozen.</v>
+
+00:04:57.330 --> 00:04:59.940
+<v Steve Sunu>Since Chris Cao, that's right literally on his phone just.</v>
+
+00:04:59.950 --> 00:05:01.520
+<v Blake Rasmussen>Texting, doing all the things.</v>
+
+00:05:01.590 --> 00:05:02.420
+<v Steve Sunu>Right now.</v>
+
+00:05:02.490 --> 00:05:27.520
+<v Blake Rasmussen>Chris has 12 jobs. We are getting your questions from chat. We're gonna get to those towards the end, unless I might pepper in some here there if we're on the topic, but keep putting them in chat. Just because I haven't asked them on air yet doesn't mean we're not writing them down, getting them ready. But we're going to start with historic. That is, in terms of questions we've been getting today, the most questions that we've gotten have been about historic</v>
+
+00:05:27.650 --> 00:05:51.960
+<v Blake Rasmussen>and we might as well just come right out and talk about the two times wild card right off. Yeah. So we know that not only from player feedback, but kind of what we expected is that 2 times wild card is a tough number certainly to swallow into understand it's coming in from fans. We knew that it was going to be difficult kind of coming in, but can you talk about some of the other ways that players can get historic cards?</v>
+
+00:05:52.030 --> 00:05:57.540
+<v Chris Cao>Yeah, like you said, we definitely have heard the feedback there and it's just sort of a reminder explanation of the</v>
+
+00:05:57.650 --> 00:06:27.680
+<v Chris Cao>other ways that these historic cards are coming in. So First off, we're going to run a historic event every month and that historic event many times will most likely have an individual card reward series that's based on historic cards. So just sort of kind of for playing in the historic events, they'll be there and they'll be something you can get. We are also going to look at in not right away, but as historic matures, how we bring draft experiences that are unique to historic, that bring historic draft</v>
+
+00:06:27.750 --> 00:06:34.050
+<v Chris Cao>experiences to the game where you get a bunch of cards because of course we have that side of how to acquire cards in our game.</v>
+
+00:06:34.100 --> 00:06:37.250
+<v Blake Rasmussen>OK, so kind of similar to how right now you can play War of the Spark.</v>
+
+00:06:37.260 --> 00:06:37.890
+<v Chris Cao>Draft right?</v>
+
+00:06:37.900 --> 00:06:41.400
+<v Blake Rasmussen>It might be something like that where a couple months from now you could play a Dominaria.</v>
+
+00:06:41.410 --> 00:06:57.840
+<v Chris Cao>Draft, yeah, and we'll figure out where that makes, where that timing makes sense. But of course, that will be part of this, what we're gonna do with November, because that's when Historic actually starts. In other words, that's when the two times wild card thing cost goes in. That's when we'll</v>
+
+00:06:57.910 --> 00:07:28.070
+<v Chris Cao>actually have an event. And that event we're talking about the different types of events while we want to choose from, but it's going to be different than the other kinds of events we've created. Specifically, when you pay the entry fee to this event, you're going to get a full playset of all of the historic cards we're dropping at that time. So the first one, we're looking at about 20 cards, and those 20 cards, you pay the entry to this event, you get those cards and you build your decks and you get to play in this event. Once that event expires, we'll then move those cards as a bundle to the store</v>
+
+00:07:28.160 --> 00:07:58.110
+<v Chris Cao>where you can craft them for wild cards. Now, a lot of this is our starting point, and we'll continue to sort of evolve how we go from there and maybe offer different ways to continue to get those historic cards. But it will be different than traditionally we do with Standard because we're a Standard focused game. So that's the Standard model sort of established. And with Historic, we're starting here. And then we really want this to be a conversation with the community because Historic is actually something pretty exciting for us all as players on the dev team. It is</v>
+
+00:07:58.180 --> 00:08:28.060
+<v Chris Cao>a living format. In other words, we can we will have its own BNR list if we need to and something's getting especially bad, we will ban something right then or we'll restrict it or maybe we'll even come up with ideas like suspending a card. Hey, let's see what happens if we pull this out for right now. Did the meta change? Does it get we'll do our analytics, we'll take player feedback, we'll see how it goes. And the reason that's so exciting is I as a Magic player have never experienced something where I'm that much a part of what's going on. And it's changing in that way, right? Because</v>
+
+00:08:28.190 --> 00:08:58.300
+<v Chris Cao>historic for us is a lot like some of the other formats we've added. It's something we want to do as standard sort of begins to wind down. You've played it for a month or two, and it's starting to get a little bit less interesting. We always want to provide you fun Magic experiences. Historic is our way to do that, but it's the way to do that for very experienced players. It's gonna require a lot of skill to know enough of the cards to understand what's going on, right, To be able to build a deck in this dynamic environment. So it's really for the Masters, it's sort of the deepest</v>
+
+00:08:58.370 --> 00:09:28.810
+<v Chris Cao>than most engaged, best skilled players are going to be looking to this. Now, the other events will have historic Popper, historic Singleton. We'll add historic to different types of events to sort of as a flavor, right, for the kinds of cards you can use. Those can be for other folks depending on the type it is. And this really speaks to what we've discovered this last year working on our events. We want a breadth of events that are appealing to lots of different people, right? Momir was one of our early ones and it's appealing to folks. You don't have to deck.</v>
+
+00:09:29.110 --> 00:09:58.960
+<v Chris Cao>It's very random. Maybe some people say it doesn't have as much skill, right, but it's maybe a little bit more fun. Our pre cons are definitely aimed at new players, right? Or they're aimed at players who are like, I don't have the time to go research a deck or build it. I just wanna play what's happening right now. Again, that's a different kind of audience. Historic is at the other end of that spectrum. This is something where the players are working with the devs where playing it. We're watching the data, we're seeing what goes on and we can react to it in a very different way, right? We can go to all of Magic's</v>
+
+00:09:59.030 --> 00:10:06.690
+<v Chris Cao>history and go, what card do we think is gonna make the difference? Try it out. If it works, great. If it doesn't work, change up the meta again.</v>
+
+00:10:06.780 --> 00:10:18.390
+<v Blake Rasmussen>So I want to talk about those a little bit more because that to me is kind of the coolest part of historic is that we're adding these cards. When you say adding historic cards from history, can you give a few examples?</v>
+
+00:10:18.400 --> 00:10:29.070
+<v Chris Cao>So I had of them in an e-mail here so that I don't get them wrong. We have this sort of approach. We do, I think I've mentioned it before, which is the dreaming thinking and working right. So like dreaming is like,</v>
+
+00:10:29.140 --> 00:10:58.760
+<v Chris Cao>wouldn't it be cool if yeah, thinking is OK, what are the implications of what's going on? How do we want to turn this into something that we ourselves as players and the player community will really enjoy? And then working is executing on it and actually playing it. So right now we are somewhere between the sort of dreaming and thinking on what the historic content will be, the structure and what sort of how we want to approach it with our first experiment is set. But these cards are cards like what we would put in and when we say from across magics history. Hopefully these are good examples.</v>
+
+00:10:59.150 --> 00:11:16.200
+<v Chris Cao>He may or may not put these specific cards in. We actually want to try some stuff out, see what people think here, the feedback and see what goes on. But I will mention some names so that hopefully everybody can get a taste and see this example. So the first one is Brainstorm. Yep. So you're talking about when we say Magic history, we're talking one of the.</v>
+
+00:11:16.210 --> 00:11:19.720
+<v Blake Rasmussen>Magical History Commons every printed. Yeah, right, right.</v>
+
+00:11:19.980 --> 00:11:22.030
+<v Chris Cao>Clearly, it might have an impact in historic Popper.</v>
+
+00:11:22.100 --> 00:11:22.530
+<v Megan O'Malley>What?</v>
+
+00:11:23.460 --> 00:11:23.800
+<v Chris Cao>I don't.</v>
+
+00:11:23.810 --> 00:11:27.090
+<v Blake Rasmussen>Know right, I think it would have a flash impact in historic.</v>
+
+00:11:27.960 --> 00:11:29.570
+<v Steve Sunu>Right, I'm rubbing off on you</v>
+
+00:11:29.650 --> 00:11:29.880
+<v Steve Sunu>that.</v>
+
+00:11:29.890 --> 00:11:31.140
+<v Chris Cao>Was good. That was a good.</v>
+
+00:11:31.150 --> 00:11:32.520
+<v Blake Rasmussen>One nice. That wasn't a pun. That was.</v>
+
+00:11:32.530 --> 00:11:33.920
+<v Chris Cao>Good, I'll keep moving to the other cards.</v>
+
+00:11:33.930 --> 00:11:37.200
+<v Megan O'Malley>Just yeah, that's that's one, that's one card. Well.</v>
+
+00:11:37.210 --> 00:11:51.880
+<v Chris Cao>Filtering is another one that OK for cards like that Firebolt, right? Yeah, with pretty classic for what folks are expecting. One of my favorites is Imperial Armor. Remember both the art and the card itself, right? Yeah, definitely sort.</v>
+
+00:11:51.890 --> 00:11:54.040
+<v Blake Rasmussen>Of won a world championship way back in the.</v>
+
+00:11:54.050 --> 00:11:54.940
+<v Steve Sunu>Day right along time.</v>
+
+00:11:54.950 --> 00:11:58.020
+<v Blake Rasmussen>Ago feels like sorry, Nationals. Nationals, I think it.</v>
+
+00:11:58.030 --> 00:11:59.560
+<v Chris Cao>Was very everybody can</v>
+
+00:11:59.650 --> 00:12:07.520
+<v Chris Cao>think of this kind worm coil engine yeah just in case you like making worms Yep just touch your life worms they told you was.</v>
+
+00:12:07.530 --> 00:12:09.870
+<v Megan O'Malley>Downstairs, this is how their fault.</v>
+
+00:12:10.180 --> 00:12:30.320
+<v Chris Cao>And then the last one we were talking about is dark, confident, OK, or confidant. I'm sorry. So when we're giving these, the reason we're giving them is because if you've been playing Magic a long time, you know how exciting these cards are. Or imagine the space that they encompass just by these examples. We'll see if these cards are the ones that make the most sense. But we have all of Magic's history to draw on.</v>
+
+00:12:30.490 --> 00:12:42.250
+<v Chris Cao>We're going to go with it. And for the masters, the people who are really like, I want to take and try to make this new nonrotating format to Magic, not just to arena work. That's the kind of thing we're looking.</v>
+
+00:12:42.260 --> 00:12:45.430
+<v Blake Rasmussen>At OK and there's going to be a variety of rarities too from.</v>
+
+00:12:45.470 --> 00:12:47.540
+<v Chris Cao>Completely. Exactly.</v>
+
+00:12:47.910 --> 00:13:00.800
+<v Megan O'Malley>I know when we first announced historic and then we went back to the drawing board, it's one of the criterias we had set for ourselves was historic should feel distinct from standard. And a big part of that was adding adding cards that currently</v>
+
+00:13:00.870 --> 00:13:15.250
+<v Megan O'Malley>aren't in standard or just don't. So it just doesn't feel like old standard. Someone looking at these great point out these cards is not just about adding new cards. It is adding cards that are distinctly historic and in we'll be defining.</v>
+
+00:13:15.340 --> 00:13:31.360
+<v Chris Cao>Like, yeah, and I think it's important to make a distinction that people may not realize right now. You'll be able to play in the play queue with all of your cards. Like play queue is just if Professor Knox wants to go and do his jank in the Plaku, he can. If you would do something more serious</v>
+
+00:13:31.430 --> 00:13:58.830
+<v Chris Cao>standard, you can write like that is a place which isn't inherently historic. It's kind of like just play with the magic cards if you're there starter decks. The reason that is, is we use deck based matchmaking in that queue. So a lot of it is about the cards, not necessarily about your win rate and skill and all the rest, right. And so that itself, we don't even like I said, C as historic, but all of your historic cards are playable there because any card that's not standard in Arena right now is considered historic.</v>
+
+00:14:00.320 --> 00:14:20.960
+<v Megan O'Malley>I interject. We mentioned next, we mentioned matchmaking. There will be, behind the scenes, a separate queue. So if you're going in there with your, your whatever standard deck, you're only going to match against other standard decks. If you're going in there with a historic deck, you're only going to match against other decks with historic cards.</v>
+
+00:14:21.170 --> 00:14:30.640
+<v Chris Cao>Right. And that's more just, it makes it easy for folks if you come in and you're playing and you've been away for a while, you just hit the play button and use the decks you have and can play. But Historic</v>
+
+00:14:30.800 --> 00:14:44.660
+<v Chris Cao>where we're adding these new cards, where we're creating these events, where we're having this conversation, we really see that as another now experience we've added to Arena along with all of the other formats that we've added. The omniscience draft that I think is running right now are very.</v>
+
+00:14:45.090 --> 00:14:45.620
+<v Megan O'Malley>Friday.</v>
+
+00:14:45.690 --> 00:14:59.300
+<v Chris Cao>Friday. Yeah, those are. That's what we're really after. How can we just keep making new, cool, rotating events for all of you? Right. Historic isn't just old standard. It's not just their side by side. It's another part of this sort of</v>
+
+00:15:00.880 --> 00:15:06.610
+<v Chris Cao>meal we have for you, with standard being the main dish and all these other things sort of adding to that Magic experience in arena.</v>
+
+00:15:06.620 --> 00:15:31.120
+<v Megan O'Malley>Yeah. OK. And then and another sort of point that we've had to clarify a lot today after the announcement is from a development standpoint, we do consider the launch of Historic to be November because that's when we're adding those new cards, that's when we're adding new events. However, once rotation happens that the the play queue will still allow you to use Historic cards. You're not going to have to wait until November to continue</v>
+
+00:15:31.190 --> 00:15:42.750
+<v Megan O'Malley>playing some of those cards from Dominaria or Exelon. You'll still be able to use what will be effectively historic decks in the play queue, and you also still be able to play them via direct challenge with your friends. So.</v>
+
+00:15:42.760 --> 00:15:55.930
+<v Chris Cao>In similar veins through that time giving everybody a heads up, craft whatever you'd like to craft for the one time crafting cost, and then every card that is not a standard card will become the 2X as of the launch or start of the.</v>
+
+00:15:55.940 --> 00:16:00.650
+<v Blake Rasmussen>Story. So let's touch on that because that's the question we're getting most in chat right now.</v>
+
+00:16:01.250 --> 00:16:15.580
+<v Blake Rasmussen>So we've gone with the 2 to one wild card ratio in the article. We put that kind of in the long term health of the game as the way we phrased it. What is the long term health of the game mean to you and how did that lead to this wild?</v>
+
+00:16:15.590 --> 00:16:31.190
+<v Chris Cao>Card, right. So let me talk about the health that we care the most about, which is when you log in, it's fun to play Magic. Now that sounds really general, but there's parts to that that are required. One of the biggest parts that we have is because we are a head-to-head Game, Match</v>
+
+00:16:31.260 --> 00:17:01.440
+<v Chris Cao>making is absolutely essential for that, right? There has to be enough other people and enough other diversity to actually match you and create an experience that's fun. So when we say health, that's actually the thing that we're the most interested in because that's what tends to make arena itself the best experience. So since we're standard focused, we spend most of our time doing that for standard. That doesn't mean we don't spend also other time to make any of our given other experiences fun, But what we have to be careful of is</v>
+
+00:17:01.510 --> 00:17:31.370
+<v Chris Cao>the number of them that we run at one time or how many people are playing any given one at one time. Because what can happen is it can get diluted very easily, right? Sometimes you get the longer queue times as the only result, but an actual worse result is if you just get bad matchmaking and suddenly it's just a blowout or suddenly something else just isn't fun. And it's with Arena, there's so many people playing it and it's such a fun experience that I think we've done a pretty good job. Sometimes it's late at night and it's not as easy to do it</v>
+
+00:17:31.520 --> 00:18:01.390
+<v Chris Cao>giving you that on demand fast fund Magic. We wanna make sure that that keeps happening as the core value of the game. So that's why we want to make sure that historic is part of our overall rotation of events like what we bring in and move around. And the 2X wild card is part of our strategy to do that. It's also part, like I said, this is about a master sort of approach to things. So our hope is new players. We have a great onboarding process that would continually refine, would give you lots of cards, you continue to grow in your</v>
+
+00:18:01.530 --> 00:18:11.610
+<v Chris Cao>experience and as you want to opt into one of these, then we're able to focus the play enough so that there's enough people with the right things to make that experience a fun match made experience.</v>
+
+00:18:11.620 --> 00:18:12.010
+<v Blake Rasmussen>OK,</v>
+
+00:18:13.550 --> 00:18:20.840
+<v Blake Rasmussen>I want to there was a a good question we had in chat that just wanted to clear up some confusion on on the historic cards,</v>
+
+00:18:21.920 --> 00:18:27.660
+<v Blake Rasmussen>all reprints from Magic's history. And when I say reprints, I mean paper. Or are there going to be brand new cards?</v>
+
+00:18:27.670 --> 00:18:29.070
+<v Chris Cao>That since she asked me this all.</v>
+
+00:18:29.400 --> 00:18:30.030
+<v Megan O'Malley>Megan.</v>
+
+00:18:30.040 --> 00:18:32.430
+<v Chris Cao>Answer the the many details. Do you want me?</v>
+
+00:18:32.440 --> 00:18:37.310
+<v Megan O'Malley>To I am what's what's the question if you have if you have question turned into a.</v>
+
+00:18:37.320 --> 00:18:38.770
+<v Chris Cao>Statement The luminous bonds.</v>
+
+00:18:38.840 --> 00:18:40.150
+<v Megan O'Malley>Yes. OK, OK, OK. Yeah.</v>
+
+00:18:40.160 --> 00:18:51.960
+<v Chris Cao>Yeah, it's printed in multiple sets. Yeah. Really the way it works is if it's in standard, it's one wild card. If you want the alternate art version or for something else and that is in historic</v>
+
+00:18:52.060 --> 00:18:55.340
+<v Chris Cao>at that time, we've moved it to historic, then that's going to be two, yeah.</v>
+
+00:18:55.410 --> 00:19:22.030
+<v Megan O'Malley>However, however on the flip side, so example of Luminous Bonds currently right now both the M19 and the Guilds of Ravnica Luminous Bonds are both standard playable. It's both 1 uncommon wild card or common rarity shifted at some point. And so come the changes to the both rotation and the wild card redemption. The Guilds of Ravnica Luminous Bonds is still only going to be 1 wild card. If you</v>
+
+00:19:22.100 --> 00:19:33.130
+<v Megan O'Malley>wanted one of the ones from the sets that rotated at that November date, that version. So that artwork, that flavor text, that set symbol, that one will be the two uncommon wildcards.</v>
+
+00:19:34.420 --> 00:19:36.230
+<v Blake Rasmussen>If you're both, will be playable.</v>
+
+00:19:36.240 --> 00:19:59.050
+<v Megan O'Malley>Both will be playable in either format if it is standard. Yeah, legal, Yep. You can play whatever version of the card you want in standard. And if it is historic legal, you can play whatever version of the courage you want. And historically did something similar last year with the holiday event where we introduced the the the sort of the older Lennar War.</v>
+
+00:20:00.590 --> 00:20:19.660
+<v Megan O'Malley>Laurels artwork and the older Duress artwork, and even though it's using a version of that card from Magic history, since both of those cards are standard legal, you can either use the Dominaria version or the Set the order version. Same with dress So.</v>
+
+00:20:19.740 --> 00:20:22.090
+<v Chris Cao>It's a good clarification as a wrinkle, yeah.</v>
+
+00:20:22.100 --> 00:20:27.000
+<v Blake Rasmussen>Things go. So that is a good answer to a different question, yeah.</v>
+
+00:20:28.500 --> 00:20:29.750
+<v Megan O'Malley>That this was.</v>
+
+00:20:29.760 --> 00:20:48.730
+<v Blake Rasmussen>A question we were coming up to great clarification. I think what this person was asking is, let's say we look at Brainstorm to put it in the format of Historic, but we decide Brainstorm is just a little too powerful. Could we print Barnstorm? That's the same card, but it costs two mana.</v>
+
+00:20:49.020 --> 00:20:54.670
+<v Chris Cao>So it's Barnstorm in the whole dreaming, thinking, working on things.</v>
+
+00:20:56.070 --> 00:21:25.570
+<v Chris Cao>They have talked about, Hey, what does it mean if we arena balances something? Sure, whatever else is. And what we realized is we have all of this history to stand on first. Yes, go there. First, let's talk about things people know, people value, they remember, they understand because the story of Magic is just as important as the cards, right? Like I remember when I played with Brainstorm to the new friend and explaining why that's important. You have a whole, you know, it's almost like an old song from the radio. It's a memory and an experience there.</v>
+
+00:21:25.620 --> 00:21:26.010
+<v Steve Sunu>So</v>
+
+00:21:26.080 --> 00:21:27.460
+<v Steve Sunu>video is the thing that people.</v>
+
+00:21:27.470 --> 00:21:29.660
+<v Chris Cao>Used to listen to. It's like streaming.</v>
+
+00:21:31.280 --> 00:21:54.010
+<v Chris Cao>Yes, it's but yes, I agree. But you see where we're coming from is it's we thought, yeah, we have the standard focus is a lot of time and energy, but it provides a great experience because we work so closely with the rest of the organization here. We said let's keep extending that. We've dreamt about those kinds of things. But generally we're like, well, let's start with this first because we know players in ourselves would love this.</v>
+
+00:21:54.460 --> 00:21:54.800
+<v Megan O'Malley>And.</v>
+
+00:21:54.810 --> 00:21:56.850
+<v Chris Cao>Versus Barnstorm could be cool.</v>
+
+00:21:56.860 --> 00:21:57.690
+<v Megan O'Malley>But I don't know</v>
+
+00:21:59.150 --> 00:22:29.600
+<v Megan O'Malley>when it comes to introducing new cards to Arena, it's also what makes looking at cards and not sets so interesting because if there are some of those cards like again, just an example, what would historic look like if we added some of those creature lands? We don't have to go and add an additional 200 odd cards just because we're interested in what the format or we think it would be good for the format if we added these 5 or 10</v>
+
+00:22:29.680 --> 00:22:30.250
+<v Megan O'Malley>Pacific.</v>
+
+00:22:30.260 --> 00:22:55.850
+<v Chris Cao>Car, yeah, yeah. And that's actually speaks to it really. When we looked at this, we said the cards in adding the cards gives us something new for Magic overall. We are part of the Magic ecosystem. We are not a separate thing, right? We're just how you play Magic on your computer. So we wanted to add something to the overall Magic possibility space and player space. That doesn't mean we don't do those other things as well, but that's really what this is about for those mastery level players.</v>
+
+00:22:55.920 --> 00:23:00.030
+<v Blake Rasmussen>OK. So we're going to take a break on historic for a moment. I know there are a lot of</v>
+
+00:23:00.100 --> 00:23:12.850
+<v Blake Rasmussen>questions and chat about historic, so we are going to come back to them. But I do wanna move on and make sure that we spend some time talking about rotation and renewal. Yeah, rotate those. Gosh,</v>
+
+00:23:14.060 --> 00:23:15.920
+<v Blake Rasmussen>Steve here, Steve here, everyone.</v>
+
+00:23:17.320 --> 00:23:18.470
+<v Chris Cao>Is that water?</v>
+
+00:23:20.110 --> 00:23:22.270
+<v Megan O'Malley>Yes, Chris.</v>
+
+00:23:23.180 --> 00:23:27.030
+<v Blake Rasmussen>MTG Arena has been through a rotation once. Kind.</v>
+
+00:23:27.040 --> 00:23:27.930
+<v Chris Cao>Of kind of.</v>
+
+00:23:28.000 --> 00:23:30.540
+<v Blake Rasmussen>What is different about this time?</v>
+
+00:23:30.550 --> 00:23:50.010
+<v Chris Cao>Well, the most important thing is all of your cards are playable. And by playable, we mean you can earn finished quests with them, earn daily rewards, earn weekly rewards with them. So your play experience can be just the same if you want it to be, right? There's nothing different there, and they're not going anywhere. This is actually what is sort of interesting</v>
+
+00:23:50.080 --> 00:24:04.820
+<v Chris Cao>unique about our product is work collection based game. We want you to have bigger and bigger collections, more diverse things so that you can get to those places where when you're still in your collection are there. You're like, alright, I'm ready to bite off historic, so no worries. Rotation does not mean things go.</v>
+
+00:24:04.830 --> 00:24:06.500
+<v Blake Rasmussen>Away there's no account wipe.</v>
+
+00:24:06.510 --> 00:24:10.360
+<v Chris Cao>No account wipe, nothing there. Yep, hit the play button, keep playing</v>
+
+00:24:11.720 --> 00:24:24.760
+<v Chris Cao>Standard. Ranked itself will require standard decks and any we were going to relabel some of the different things that are in the game as far as so you can clearly tell what is required for each of those things. So that'll hopefully help everybody. OK.</v>
+
+00:24:24.770 --> 00:24:42.070
+<v Megan O'Malley>With that, yeah, just because you mentioned is like, right, So something like the constructed event be known as the standard constructed event because we are going to have to add that sort of clarification in there for like now that standard is a thing. And it's not the only thing. There's also</v>
+
+00:24:42.170 --> 00:24:48.210
+<v Megan O'Malley>historic being as clear as we can through either the event names or with the UX. You know what is standard, what is not standard.</v>
+
+00:24:48.220 --> 00:24:58.090
+<v Chris Cao>Right. We're doing things like with deck building, making it more clear for how to build each of the kinds of decks. Yep, Just basically making sure that this gets added right Standard and then all of the other types that we have, OK.</v>
+
+00:24:58.100 --> 00:25:12.400
+<v Megan O'Malley>And not just standard in historic, technically it's already in there that has been hidden in the deck builder that you can select. Like this is meant to be a Singleton deck, right? And then you go back to your collection, suddenly all the cards only have one pip because you're only allowed to add one of them. But</v>
+
+00:25:12.470 --> 00:25:30.390
+<v Megan O'Malley>that is kind of hidden right now. So we're bringing that to the forefront and then we will also be adding historic in there. So to just make it both as we look to develop standard and non standard formats, but also as we continue to support these other event types, making it easier for players to know OK which deck is what and what is legal and which format.</v>
+
+00:25:30.810 --> 00:25:37.570
+<v Blake Rasmussen>OK, let's put the rotation graphic up there real quick because it's snappy, it's kind of cool. It's pretty so.</v>
+
+00:25:38.830 --> 00:25:45.450
+<v Blake Rasmussen>Ah, yes, Megan took us through what exactly? What? What goes away? What comes, What happens here? Rotation.</v>
+
+00:25:45.520 --> 00:26:08.630
+<v Megan O'Malley>Alright, so this is actually pulled directly from what we plan to have in game starting with the update on September 4th. So the first time you log in and you only see it the first time you log on is going to be this infographic which shows you very distinctly. OK, so these are the cards that are currently in. Come September 26, we're adding Throne of Eldraine. However, we are also removing</v>
+
+00:26:08.820 --> 00:26:14.100
+<v Megan O'Malley>Excellon rivals of Exillon corset 2019 in Dominaria from standard so.</v>
+
+00:26:14.170 --> 00:26:16.400
+<v Blake Rasmussen>I know many people are happy to see to Ferry go.</v>
+
+00:26:16.610 --> 00:26:17.290
+<v Megan O'Malley>One of them.</v>
+
+00:26:17.300 --> 00:26:17.860
+<v Blake Rasmussen>Not one.</v>
+
+00:26:17.870 --> 00:26:21.340
+<v Megan O'Malley>Of them and it's but. And, well, he's not.</v>
+
+00:26:21.350 --> 00:26:21.680
+<v Chris Cao>Going.</v>
+
+00:26:21.690 --> 00:26:22.350
+<v Megan O'Malley>Fair.</v>
+
+00:26:22.870 --> 00:26:23.340
+<v Chris Cao>Yeah.</v>
+
+00:26:23.350 --> 00:26:24.320
+<v Megan O'Malley>There's still another</v>
+
+00:26:25.820 --> 00:26:35.950
+<v Megan O'Malley>ohh God 1112 fairy is going to be in historic and there is still going to be a standard legal to fairy from war of the spark. So Nope to ferry. Still around, can't escape.</v>
+
+00:26:35.960 --> 00:26:42.040
+<v Blake Rasmussen>Them and then talk about renewal, we've talked about renewal rewards a lot. What does that mean?</v>
+
+00:26:42.050 --> 00:26:55.840
+<v Chris Cao>So specifically we wanted to make this time of year sort of one of the best times of year to play, almost like a little bit of a party so your friends come back, see what's new, what's exciting. So when you first log in, the renewal reward will open. It's kind of like</v>
+
+00:26:55.910 --> 00:27:08.870
+<v Chris Cao>is Acorn egg mystical chest. Yeah, there will be 10 random standard individual card rewards in there, some of them from L drain, some of them from whatever else is in standard. And it's just to go, hey, here's 10 rares, start building.</v>
+
+00:27:08.880 --> 00:27:10.430
+<v Blake Rasmussen>Some stuff that will happen after September 20.</v>
+
+00:27:10.440 --> 00:27:22.520
+<v Chris Cao>6th that is sorry, that is on September 26th when we do the release, all of the renewal stuff happens that I'm talking about here happens at that time. We do see the other events that we're doing right now, like the standard</v>
+
+00:27:24.040 --> 00:27:52.860
+<v Chris Cao>money as part of Renewal writ large, because what it's doing is getting everybody sort of used to the new standard transition there, both through play rewards, just so you know what's going on. Yeah. Also what will happen is that everybody will get rewards added to the 1st 25 levels of the Free to Play mastery track. So right now there's an empty level for rewards. Every other level we're going to put new rewards in there. Icrs, other things you'll see them believe we have information for.</v>
+
+00:27:52.870 --> 00:27:54.320
+<v Megan O'Malley>That fun little graphic</v>
+
+00:27:54.390 --> 00:27:56.660
+<v Megan O'Malley>in the state of the beta that outlines all of it?</v>
+
+00:27:56.740 --> 00:28:19.670
+<v Chris Cao>And really what that's meant to do is, hey, come in, you get these 10 new rares to help you go on. You have these events going on. We even have some other events that we haven't necessarily announced, sort of in the same vein of like try stuff out, help out standard, right? And then the 1st 25 levels are all powered up. And so you play those, you get even more rewards, and you're welcoming back all of those other people, as well as giving everybody else just a little more juice to help with the transition.</v>
+
+00:28:19.720 --> 00:28:24.130
+<v Megan O'Malley>OK. So with next week's game update as a continuation of that,</v>
+
+00:28:24.410 --> 00:28:46.780
+<v Megan O'Malley>what is rotation information, There is going to be a brief explanation of what is renewal as well. And that's you're going to see the the egg that Kayo is talking about. And if you go to your profile page, you will see the egg there as well to just be like, hey, heads up, there's a rank reminder, this is coming. This is where you're going to get your rewards. And then the standard 2020 events, I believe they start on September 9th.</v>
+
+00:28:46.830 --> 00:28:47.120
+<v Chris Cao>That's.</v>
+
+00:28:47.130 --> 00:28:54.860
+<v Megan O'Malley>Correct. Yeah. So that's something that we'll start before rotation is the ability to play in these standard 20 events,</v>
+
+00:28:55.300 --> 00:29:15.910
+<v Megan O'Malley>2020 events. Those are the events where you'll be able to earn unlimited mastery paths, not mastery pass XP, mastery XP just for the mastery system. So for those of you who are, you know, just have a few levels to finish out or some of you who may have fallen like very, very far behind Steve, there is a chance for players to.</v>
+
+00:29:15.920 --> 00:29:17.140
+<v Steve Sunu>Either personally.</v>
+
+00:29:17.150 --> 00:29:17.730
+<v Blake Rasmussen>Talked about this.</v>
+
+00:29:17.740 --> 00:29:25.290
+<v Megan O'Malley>Concept you mentioned you mentioned it when we were going over when we're going over the runner show. He's just like, ohh, sweet, so I can get the other 60 levels and</v>
+
+00:29:25.450 --> 00:29:26.530
+<v Megan O'Malley>actually yes, yes, you.</v>
+
+00:29:26.540 --> 00:29:28.220
+<v Steve Sunu>40 I'm not very good at.</v>
+
+00:29:28.230 --> 00:29:55.360
+<v Megan O'Malley>It OK, so, so as a way for it, it's trying to address rotation and renewal in like the current standard and the the upcoming standard where it's just like, alright, so here's where we're going to help you sort of like hit the ground running. You'll get a bunch of cards on your collection right as Throne of Eldraine releases. Here's a little bit of prep area for you to sort of brew and come up with some deck ideas that might be fun to play. All right, as we</v>
+
+00:29:55.430 --> 00:30:13.850
+<v Megan O'Malley>get into the Throne of Eldraine preview season. And so in in playing in those, and simultaneously, as we were finishing up the course at 2020 mastery, here's also a chance for you to catch up on any of those levels and earn as many of those rewards as you can before that mastery set ends.</v>
+
+00:30:14.140 --> 00:30:14.770
+<v Blake Rasmussen>Gotcha.</v>
+
+00:30:14.840 --> 00:30:15.440
+<v Chris Cao>It's a lot.</v>
+
+00:30:15.520 --> 00:30:18.530
+<v Megan O'Malley>It's a lot. There is a lot. There is a reason.</v>
+
+00:30:18.600 --> 00:30:19.210
+<v Blake Rasmussen>That's what.</v>
+
+00:30:19.740 --> 00:30:21.510
+<v Chris Cao>No, it's great. It's fun and it's plays.</v>
+
+00:30:21.520 --> 00:30:25.730
+<v Megan O'Malley>Players of the game and there is there's a lot going into this</v>
+
+00:30:25.800 --> 00:30:34.240
+<v Megan O'Malley>update and there is a reason why I just like alright, we're going to need an infographic. We're also going to need a timeline. There's there's a lot to look forward to both.</v>
+
+00:30:34.250 --> 00:30:35.980
+<v Chris Cao>So Speaking of a lot, did we cover it all?</v>
+
+00:30:36.310 --> 00:30:38.200
+<v Blake Rasmussen>Well, I have many many questions.</v>
+
+00:30:38.210 --> 00:30:39.360
+<v Steve Sunu>A lot of questions. We have a.</v>
+
+00:30:39.370 --> 00:30:40.630
+<v Chris Cao>Lot of things, all the covering.</v>
+
+00:30:40.640 --> 00:30:44.560
+<v Blake Rasmussen>We've got about half an hour left in the stream, so we're gonna get 2 questions.</v>
+
+00:30:44.570 --> 00:30:45.920
+<v Steve Sunu>We'll get to 2 questions.</v>
+
+00:30:45.930 --> 00:30:48.560
+<v Blake Rasmussen>We're gonna get some Morgan 2 questions, so</v>
+
+00:30:49.930 --> 00:31:11.800
+<v Blake Rasmussen>let's do this questions. OK, I have a big list of questions. I'm taking them roughly in chronological order, so if you don't hear your question, I'm skipping over some that I feel we've answered. And I'm gonna be paraphrasing, so if I don't ask precisely your question, please forgive me. But Turbo Cop asked why only the 45 pack bundles of the historic sets.</v>
+
+00:31:12.050 --> 00:31:19.310
+<v Chris Cao>They just happen to be the most popular for people who are developing their collections. Since Historic overall is about the mastery experience</v>
+
+00:31:19.380 --> 00:31:31.220
+<v Chris Cao>about those types of players, we just decided to simplify. That wears a lot of stuff in the store as it goes and we want to make sure people have a great experience getting to what they want and this is the thing that is focused on those players.</v>
+
+00:31:31.270 --> 00:31:36.060
+<v Blake Rasmussen>OK. Are there any changes to the best of three clock in arena planned?</v>
+
+00:31:37.130 --> 00:31:45.320
+<v Chris Cao>Right now we've been talking internally, just seeing how it goes and going with the metrics, but definitely shoot us feedback specifically on it. I don't think there's.</v>
+
+00:31:45.330 --> 00:31:45.840
+<v Megan O'Malley>Anything.</v>
+
+00:31:46.160 --> 00:31:46.700
+<v Chris Cao>Immediately.</v>
+
+00:31:46.710 --> 00:31:49.380
+<v Megan O'Malley>Coming. No, We did make some</v>
+
+00:31:49.450 --> 00:32:11.560
+<v Megan O'Malley>changes to the when the timer automatically appears, but right now it's still each player has a 30 minute clock that runs when they have priority, does not include side boarding. And right now there are no changes because we're trying to again, the the matchlock was intended with the idea of sort of parity with what happens on tabletop. And if you've played in a sort of a</v>
+
+00:32:12.280 --> 00:32:19.010
+<v Megan O'Malley>sanctioned tabletop event, rounds are usually about 50 minutes, so 50 or minutes to an hour.</v>
+
+00:32:19.020 --> 00:32:21.260
+<v Chris Cao>Depending with the traditional modes, we wanna try to keep him.</v>
+
+00:32:21.270 --> 00:32:35.460
+<v Megan O'Malley>Close, yeah, it's intended for parity so we try and like when we're when we're determining how long does the match clock is available for players it's with the idea of OK, how long are players typically given at a similar event in tabletop so.</v>
+
+00:32:35.500 --> 00:32:39.490
+<v Blake Rasmussen>OK. And I apologize if I'm jumping around topics.</v>
+
+00:32:41.030 --> 00:32:46.820
+<v Blake Rasmussen>They went right back to the 45 pack bundle. Are they gonna be the same price for the historic as standard? OK.</v>
+
+00:32:48.000 --> 00:32:50.010
+<v Chris Cao>They also have the Biobox promo.</v>
+
+00:32:50.020 --> 00:32:52.770
+<v Blake Rasmussen>On there's the buy box, the exact same thing. OK,</v>
+
+00:32:54.330 --> 00:32:58.220
+<v Blake Rasmussen>I'm I'm just gonna paraphrase this one as friends list.</v>
+
+00:32:59.790 --> 00:33:01.790
+<v Blake Rasmussen>So have you been asked that question before?</v>
+
+00:33:01.850 --> 00:33:20.280
+<v Chris Cao>Yeah. And definitely. And we're officially in the working on it part of it, OK. We don't wanna announce more than that. And my marketing guy might already punch me for saying that, but we want it. We want to put those types of things in an even more coming in. I would love to tell you all the things, but he'll probably punch me. But yeah.</v>
+
+00:33:20.590 --> 00:33:21.070
+<v Blake Rasmussen>I'm one of.</v>
+
+00:33:21.080 --> 00:33:23.540
+<v Megan O'Malley>Your I'm waiting for the door to get kicked in.</v>
+
+00:33:23.950 --> 00:33:29.540
+<v Blake Rasmussen>Good. How much so? There were a couple of people who asked variations of this question.</v>
+
+00:33:29.770 --> 00:33:37.890
+<v Blake Rasmussen>Much was will be played the play design team slash the tabletop studio involved with shaping the historic format.</v>
+
+00:33:37.940 --> 00:33:45.920
+<v Chris Cao>So when we told Aaron Forsythe and his group about this, Aaron like paused and looked at me and said, so do you want us to help with that?</v>
+
+00:33:45.930 --> 00:33:47.450
+<v Blake Rasmussen>And it wasn't really a question.</v>
+
+00:33:49.010 --> 00:33:51.600
+<v Megan O'Malley>The question, but we've also a statement.</v>
+
+00:33:51.610 --> 00:34:19.080
+<v Chris Cao>Well, it was because we were proposing something really new, right? We were actually saying, hey, you guys have to make these decisions years in advance for where they are and for the production timelines of tabletop. So we're proposing something. We are great partners with them. We follow their lead on a lot of this stuff. They are the masters of what goes on, but we also wanna see what happens. Like what we did with Nexus was actually a big discussion between both groups. It was really like, OK, we have to sort of crack the door on this</v>
+
+00:34:19.180 --> 00:34:49.730
+<v Chris Cao>and thing like a really can offer a different experience, but we don't want it to be not magic, right? But that said, we really are gonna use analytics. One of the things that Rina gives us is really fast, really good information on what people are playing, what the win rates are, who's going on. And that actually the Aaron and his group use a lot of to sort of help form their own ideas about standard. And with this, we're going to use that. So I would say part of that conversation with them, part analytics and part conversation with the fans,</v>
+
+00:34:49.850 --> 00:34:59.510
+<v Chris Cao>streamers, whoever else just going like, hey, maybe it's even that this isn't fun. Like it might be that historic gets stale. Yeah, we'll change it for that reason just as much as it's not balanced.</v>
+
+00:34:59.520 --> 00:35:06.350
+<v Megan O'Malley>Sure. And to that point, the step one is working with Aaron Forsythe, another</v>
+
+00:35:07.560 --> 00:35:31.500
+<v Megan O'Malley>members of the design team to sort of like look at what you know and and narrow the list down a bit. There's a lot of cards over 25 years of Magic history, but we are sincere. That's like as we get closer to trying to determine, OK, So what are the cars we want to add first reaching out to the community. So that will probably come somewhere more so in the October closer to November timeline just being like, hey.</v>
+
+00:35:31.510 --> 00:35:37.830
+<v Chris Cao>We'll probably take a first stab at it with this event, do some conversation, but we really want to get it launched in living. So when I say</v>
+
+00:35:37.910 --> 00:35:51.690
+<v Chris Cao>living, I mean that there's a thing that will change. Yeah, it is inherently built to change. And that is what it's hopefully it's appeal should be to expert players and maybe people watching those expert players and going, wow, I can't believe they came up with X. Yeah, right.</v>
+
+00:35:51.880 --> 00:35:57.970
+<v Blake Rasmussen>OK, Speaking of cards, are any cards off limit for adding to historic?</v>
+
+00:35:59.130 --> 00:36:29.320
+<v Chris Cao>They're currently having conversations about that. There's as much as there is history for Magic. There's also cards that some people are more sensitive about than others, about traditions that have come around. If you remember last year, again, talking about the Nexus of Fate ban, there was a lot of consternation in ourselves and in the community. What are you doing right? So we just want to go with this, but we don't want to blow everything up. So yes, there may be, we don't know what they are yet. And we're sort of just looking at what's gonna make</v>
+
+00:36:29.440 --> 00:36:45.370
+<v Chris Cao>this starting point fund and also say to everybody, this isn't modern or vintage or legacy, right? Like this is its own thing. That's really where we're starting from. So yeah, I would say probably, but we haven't really defined that and it's we're really early.</v>
+
+00:36:45.410 --> 00:36:48.050
+<v Steve Sunu>So you're saying Shahrazad is on the table then?</v>
+
+00:36:48.060 --> 00:36:51.470
+<v Megan O'Malley>We're saying that technically, technically nothing.</v>
+
+00:36:51.480 --> 00:36:52.010
+<v Chris Cao>Is after.</v>
+
+00:36:52.020 --> 00:36:53.190
+<v Megan O'Malley>The show the table.</v>
+
+00:36:53.200 --> 00:36:54.250
+<v Chris Cao>All the memes are Steve.</v>
+
+00:36:54.260 --> 00:36:57.010
+<v Megan O'Malley>Memes nothing is it's it's it's it's.</v>
+
+00:36:58.190 --> 00:36:58.930
+<v Blake Rasmussen>Exceptionally.</v>
+
+00:36:58.940 --> 00:37:06.970
+<v Megan O'Malley>Not Rodgers Cardpool where everything is both simultaneously. Nothing is on nor off the table at this point.</v>
+
+00:37:07.040 --> 00:37:08.760
+<v Steve Sunu>It's both on and off. The IT is.</v>
+
+00:37:08.800 --> 00:37:10.010
+<v Chris Cao>Well, you see in a lot of that's.</v>
+
+00:37:10.020 --> 00:37:11.050
+<v Megan O'Malley>Always satisfying.</v>
+
+00:37:11.060 --> 00:37:28.210
+<v Chris Cao>You see in a lot of digital lifestyle games like We are, that they will sometimes just suspend something for a time and see how it goes, or they'll mix something up. That's the place we're playing in. So it's not just about those cards, it's about the rules and how things are applied. Fundamentally, we're going to stay Magic in the phases of</v>
+
+00:37:28.430 --> 00:37:37.940
+<v Chris Cao>right, all of that. We're just starting with the cards themselves and cards that people already know a lot about so that we can make the most fun experience. Again, that fun experience is the target. Cool.</v>
+
+00:37:39.370 --> 00:37:48.850
+<v Blake Rasmussen>Now, I think this was addressed in the article a little bit and we talked about it, but we've gotten a bunch of questions. So let's reiterate. How often can players play best of three historic?</v>
+
+00:37:49.040 --> 00:37:50.040
+<v Chris Cao>So</v>
+
+00:37:51.660 --> 00:37:58.150
+<v Chris Cao>the answer we're starting with for right now is essentially in December, you'll be able to play</v>
+
+00:37:59.390 --> 00:38:00.060
+<v Chris Cao>historic</v>
+
+00:38:01.020 --> 00:38:06.220
+<v Chris Cao>ranked. I forget, is that the name we're calling it? Sorry. We're renaming everything right now to be more clear and I'm trying to remember how we're.</v>
+
+00:38:06.230 --> 00:38:19.710
+<v Megan O'Malley>Calling it is like it's yeah, traditional historic ranked. I I believe because traditional best of three, historic the non rotating format ranked because it's ranked.</v>
+
+00:38:19.760 --> 00:38:31.030
+<v Chris Cao>Are designers know all of this? I'm trying to remember exactly because there's a few moving pieces we wanna start there and that's actually going to contribute to your constructed rank. So if you wanna qualify, if you want</v>
+
+00:38:31.100 --> 00:39:01.040
+<v Chris Cao>would go up to mythic, you can do it through this as well as anything else. We want to be careful with this though, because we don't know much about historic yet. We actually don't know how volatile it is. We don't know how it might turn and do things. So that's why we're starting with that limited period of time. You can always play with your cards. Best of one in play queue. And actually the majority of our players by far, like 90 plus percent games in our game are best of one. We totally understand that. That's more of who's the real who's moving to expertise</v>
+
+00:39:01.110 --> 00:39:14.040
+<v Chris Cao>every time. There's a lot of reasons why that is, but we wanna start there for that reason and just be careful about kicking the barn doors open on this on historic and not really actually making sure we're part of growing the format.</v>
+
+00:39:14.050 --> 00:39:23.580
+<v Megan O'Malley>Right. So sort of to round that all up together, in November, we're going to be introducing those new cards. We're also going to be introducing the event where you can earn those cards and play with those cards for the first.</v>
+
+00:39:23.590 --> 00:39:28.270
+<v Chris Cao>Time where you will be able to part of an entry fee get the card. You're not earning the cards this first.</v>
+
+00:39:28.280 --> 00:39:31.130
+<v Megan O'Malley>One. Yeah, no, this first one, we're going to introduce new cards. You can join</v>
+
+00:39:31.200 --> 00:39:39.280
+<v Megan O'Malley>event where you get placed, have all those cards. Sometime after that event ends, we're going to add the traditional more best of three ranked</v>
+
+00:39:40.900 --> 00:39:54.740
+<v Megan O'Malley>play Q because at that point we've introduced a cards prayers have gotten a chance to add those cards to collections. They've had a chance to play around and deck build with them a little bit. And then we're going to go into the ranked portion of it after that.</v>
+
+00:39:56.130 --> 00:40:26.940
+<v Chris Cao>Yeah, it will probably, it will probably always be in the space, at least for the foreseeable future when we reverse. Always, at least for the next little while, a few sets in those times where we try it out, where we turn something on and try out the event. Because Historic is part of what you do in Arena. If you would like to just do that and play with those cards, you can in the play queue, but it's really more in the space of Singleton or a Popper as far as an additional thing for very experienced players to do versus something like Standard, which is always there, always on, and it's the core focus of Arena.</v>
+
+00:40:27.030 --> 00:40:34.870
+<v Blake Rasmussen>Mm-hmm. Next question, are the rare ICR's offered in the renewal pack duplicate protected?</v>
+
+00:40:35.760 --> 00:40:38.810
+<v Megan O'Malley>They will follow the same duplicate protection.</v>
+
+00:40:38.820 --> 00:40:39.220
+<v Chris Cao>Rules.</v>
+
+00:40:39.230 --> 00:40:43.550
+<v Megan O'Malley>I believe they have as as current standards as the current cards.</v>
+
+00:40:43.560 --> 00:40:44.310
+<v Chris Cao>They are, yes.</v>
+
+00:40:44.620 --> 00:40:45.090
+<v Blake Rasmussen>OK.</v>
+
+00:40:45.540 --> 00:40:47.990
+<v Chris Cao>And there's El Drain cards in there as well. So</v>
+
+00:40:49.120 --> 00:40:51.360
+<v Chris Cao>yeah, that won't be because it'll be the first time you log in.</v>
+
+00:40:51.400 --> 00:40:52.750
+<v Megan O'Malley>Yeah, yeah. Yeah. No, I was.</v>
+
+00:40:52.760 --> 00:40:53.630
+<v Chris Cao>Literally be.</v>
+
+00:40:54.970 --> 00:41:03.630
+<v Megan O'Malley>OK. But what happens if the the you know all these things and has all the heard they're set complete before the renewal rewards and they're just like that's going to happen.</v>
+
+00:41:03.970 --> 00:41:07.650
+<v Chris Cao>All those details out with the make sure we post those two so all that information.</v>
+
+00:41:09.040 --> 00:41:16.920
+<v Blake Rasmussen>So this question kind of gets back to working with Studio X, but do you have experienced Magic players among your devs?</v>
+
+00:41:17.390 --> 00:41:24.040
+<v Chris Cao>We do. We have people who've made Magic cards among other devices, so</v>
+
+00:41:25.380 --> 00:41:51.550
+<v Chris Cao>both on the design team and the engineering team, actually. OK, so there's a lot of Magic in this building. I think we're yeah. I think what we're good at on Arena is making a digital Magic experience. And so actually what will make this interesting is not just the cards themselves, but also the types of events, the way the reward structures should go, how all of that sort of happens. And that's going to be a lot of our influence on what's occurring.</v>
+
+00:41:51.840 --> 00:41:55.530
+<v Megan O'Malley>OK. And there's also there's always play tests. Those tests that we have aren't,</v>
+
+00:41:55.600 --> 00:41:58.100
+<v Megan O'Malley>just to the arena team. Yeah, they're open to.</v>
+
+00:41:58.210 --> 00:42:09.290
+<v Chris Cao>As a team, play test at least two or three times a week on the whole thing on different features and different. Our actual designers play all the time, every day, OK. And they play with the Studio X people, yeah.</v>
+
+00:42:10.150 --> 00:42:15.300
+<v Blake Rasmussen>Is there any status update on mobile development after the announcement of Mac?</v>
+
+00:42:17.040 --> 00:42:19.420
+<v Megan O'Malley>We are. I don't make these.</v>
+
+00:42:21.520 --> 00:42:22.920
+<v Blake Rasmussen>Look just in case, man.</v>
+
+00:42:22.930 --> 00:42:24.770
+<v Chris Cao>Jump at me and go like, no,</v>
+
+00:42:26.850 --> 00:42:50.200
+<v Chris Cao>we have definitely been like a lot of people in the dreaming phase of this. We are now in the fully in the thinking phase of this. OK, this is a fun game. We want you to be able to play it wherever you can, but we don't want to go too fast and get too far ahead of ourselves. So while Mac is a for sure and a go, we just know that we have that desire, but we're not we're not ready to announce anything. We don't have any plans anything like that.</v>
+
+00:42:51.110 --> 00:42:54.380
+<v Blake Rasmussen>Are there any details you could share about historic drafts?</v>
+
+00:42:55.130 --> 00:43:00.050
+<v Chris Cao>So part of this is the thinking part we're going through right now. So</v>
+
+00:43:01.130 --> 00:43:30.920
+<v Chris Cao>when you're looking at a draft and we're actually working with Studio X quite a bit on this, we're like, what is actually some of the best draft experiences that have been in Magic, right? Because that's the actual question we want to answer. Not necessarily because since the cards are going to historical ultimately into this new non rotating format, we go, OK, what are the favorites? What are the ones that do X things are the best because they were the most fun, right? And we're looking at those and going, OK, So what is necessary to make that best draft experience</v>
+
+00:43:31.060 --> 00:44:01.780
+<v Chris Cao>versus literally make that set? So one of the things that because Magic has always been printed as it has been and developed as it has been, we all are very wired for this is how this is done. However, cubes are a thing, right? There are remastered possibilities. There are how do you make the best draft from a mashup, right? Like we are not restricting ourselves because historic is a format that is inherently dynamic and change. That means we can experiment a lot with what goes there. Now, of course, if one is just to knock it out of the park hit, we're going to go after it.</v>
+
+00:44:01.890 --> 00:44:12.980
+<v Chris Cao>So right now we're actually in the process of vetting those kinds that we would use and looking at some of the sets that we haven't brought into the game like Kaladesh and Almond Cat Blocks and how we can best bring those in.</v>
+
+00:44:13.150 --> 00:44:20.820
+<v Megan O'Malley>OK, So sets like Dominaria, which usually end up so if somebody has written a top ten draft formats that all time Dominaria</v>
+
+00:44:21.520 --> 00:44:27.990
+<v Megan O'Malley>tends to be on there somewhere like that's a relatively speaking, a sort of like an an easy one to address.</v>
+
+00:44:28.000 --> 00:44:28.870
+<v Chris Cao>Well, yeah, for sure.</v>
+
+00:44:28.880 --> 00:44:30.250
+<v Megan O'Malley>For sure, for sure, right?</v>
+
+00:44:30.260 --> 00:44:44.690
+<v Chris Cao>But, you know, going back even further, what are those best draft experiences? Because that's really what that is about. Again, the master. Yeah. And I think those would be more to that point too. Very master level draft experiences, right? Very skill based.</v>
+
+00:44:45.120 --> 00:44:50.630
+<v Blake Rasmussen>Here's another question that you've gotten before and that you're marketing people will jump at you. Is</v>
+
+00:44:51.690 --> 00:44:57.700
+<v Blake Rasmussen>are real people draft still in the pipeline? So drafts with eight people drafting rather than bots.</v>
+
+00:44:57.770 --> 00:45:03.220
+<v Chris Cao>Yeah, we are actually still talking about it actively as we look at what we're doing</v>
+
+00:45:04.690 --> 00:45:34.530
+<v Chris Cao>again, my marketing people jump at me next year. We always make plans. You make budgets for the next year and you make plans for the next year. This is a classic Magic experience. We want to figure out how to best bring it to arena. We don't have any plans to. It's not in the thinking category yet, but it's definitely in the well, we gotta do it. So how do we do it right? More than the we will never do it. And it's not a technical thing so much as it is drafting itself. And especially pod drafting is this really unique social experience which you can make digitally, but it's</v>
+
+00:45:34.600 --> 00:45:56.000
+<v Chris Cao>not gonna be the same kind of fun as sitting there and passing packs and laughing and all the rest, right? So what do we need to do to make sure that it stays fun and is actually more fun than the bot drafting, right? Because if it Nets out being the same phone as the bot drafting, then we didn't really serve what we could there. So that's really why we have been thinking about it versus just acting to make it so.</v>
+
+00:45:56.060 --> 00:45:56.540
+<v Blake Rasmussen>OK,</v>
+
+00:45:57.990 --> 00:46:03.360
+<v Blake Rasmussen>we haven't announced any details yet on the Mastery pass. Once we hit L drain,</v>
+
+00:46:04.880 --> 00:46:08.990
+<v Blake Rasmussen>let's just ask this question. Will there be changes from the 2020 design?</v>
+
+00:46:09.500 --> 00:46:34.630
+<v Chris Cao>Yes. So we've taken into feedback into account in a variety of ways. There will still be XP on events. So there's still a great way to do that. We've added some things that don't think we're yet ready to specifically talk about that will help you if you just play a ton and you reach the end too fast. I'll put it that way, those folks. But the main issue a lot of people had was, hey, am I going to be able to get everything I need to out of this</v>
+
+00:46:34.850 --> 00:47:05.040
+<v Chris Cao>for 2020? We're helping that with the standard 2020 events where you can just play a lot. Yeah. We want to also change the balance of things so that it's actually achievable versus the set of the span of the set. OK. And so we're doing those types of things. We're also looking at how codes play in and how we do other ways to get players XP. We like XP. We put this out there so people can get it. We actually think it's better than the original weekly pack system because if you miss time, it's not gone forever.</v>
+
+00:47:05.120 --> 00:47:14.230
+<v Chris Cao>Actually can get that by, you know, playing a little more later. So we wanna keep making it basically more fun and more valuable for folks, whether it's the free to play track or the pass.</v>
+
+00:47:14.240 --> 00:47:35.610
+<v Megan O'Malley>Track yeah. And when we the corset 2020 mastery is the first time that we've done a mastery. So there is plenty of ways we can iterate on it. And now that we've, we've released it and players have experienced it again, looking at the, the, the metrics, the analytics and, and like looking around with like, OK, how, how quickly or slowly are people progressing?</v>
+
+00:47:35.750 --> 00:47:50.210
+<v Megan O'Malley>Where like changing, like what reward should players earn when? And a lot of ways we've done a lot. We can, we can, we can toy around with OK. And so like, So what happens if now that we actually have had an experience of it? So there are going to be.</v>
+
+00:47:50.250 --> 00:47:50.860
+<v Chris Cao>Better at it.</v>
+
+00:47:51.990 --> 00:47:55.660
+<v Megan O'Malley>There are going to be some changes that are going to be some iterations based on.</v>
+
+00:47:55.730 --> 00:48:05.890
+<v Chris Cao>It's all in. It's nothing in the negative. It's all in the making it smoother, making it more achievable for folks to play across a set of lifespan. What do you do for the folks who have used it?</v>
+
+00:48:06.350 --> 00:48:08.060
+<v Chris Cao>We're basically robust defying it.</v>
+
+00:48:08.110 --> 00:48:09.540
+<v Megan O'Malley>Sure. Yeah. So like what happened?</v>
+
+00:48:11.040 --> 00:48:11.810
+<v Steve Sunu>Bubble cap work.</v>
+
+00:48:11.820 --> 00:48:15.470
+<v Chris Cao>We actually use it in dev quite a bit when we're that features like. That feature needs some robust.</v>
+
+00:48:15.480 --> 00:48:17.070
+<v Steve Sunu>Tification got robust defied.</v>
+
+00:48:18.110 --> 00:48:34.970
+<v Megan O'Malley>Yeah, so it's it's sort of like, and this might not all happen specifically with Throne of all Drain, but it's just like sort of trying to answer those okays what if questions with the mass racism. So what happens when a player reaches level 1?</v>
+
+00:48:34.980 --> 00:48:35.540
+<v Chris Cao>100.</v>
+
+00:48:37.260 --> 00:48:49.150
+<v Megan O'Malley>Or yeah, we could, we could, you know, or what, what happens if somebody, you know, they for somewhat reason, they can't play for a bit, you know, what happens when we're nearing the.</v>
+
+00:48:49.160 --> 00:48:52.360
+<v Chris Cao>End totally leave them as well for now.</v>
+
+00:48:53.920 --> 00:48:59.040
+<v Chris Cao>This ain't like we're working on it. We got it. Yeah. And please give us feedback. I think is the most important thing.</v>
+
+00:48:59.050 --> 00:49:00.140
+<v Megan O'Malley>Was jumping out who?</v>
+
+00:49:00.150 --> 00:49:02.680
+<v Chris Cao>Man, I just a little I've tried to give. I'm not subtle.</v>
+
+00:49:02.690 --> 00:49:07.600
+<v Megan O'Malley>You're like twice my size. You're little subtleness. I'm just like, should I? Should I leave? Should I?</v>
+
+00:49:07.640 --> 00:49:15.100
+<v Chris Cao>No and all that. It's nothing bad. It's just we have to keep watching how everybody plays it. Yeah, and react to it. That's really the answer.</v>
+
+00:49:15.610 --> 00:49:23.840
+<v Blake Rasmussen>Well, and that's to get away from the questions for a second. That's one of the factors that people out there may not realize is that, yes, we're taking in feedback,</v>
+
+00:49:23.960 --> 00:49:29.760
+<v Blake Rasmussen>but we're also looking at play data. And if they say two different things, we have to weigh those differently.</v>
+
+00:49:29.870 --> 00:49:31.380
+<v Megan O'Malley>Or figure out where the disconnect.</v>
+
+00:49:31.390 --> 00:49:48.820
+<v Chris Cao>Or figure out where 5 or 6 people whose full time job it is to analyze what goes on, figure out how to make it work better. And our focus is always about engagement. How do we make sure that people are having fun playing? That's actually where it goes. There are other factors, right, that go into that, but that's where their job is focused.</v>
+
+00:49:50.750 --> 00:49:53.950
+<v Blake Rasmussen>Here we haven't covered this question. What about NPE decks?</v>
+
+00:49:54.250 --> 00:50:20.140
+<v Chris Cao>So we are giving everyone the NPE decks that we put into the new player tutorial in July with corsets. So when you come in, there will actually be extra decks. So if you've maxed out your deck count, these will be on top of that. So we just want to give everybody those decks. They do not give vault progress because we're really just about giving you the cards and so that you have those decks to play. It's sort of our way to catch up everybody who already has been playing, who didn't go through the NPE. Again,</v>
+
+00:50:20.540 --> 00:50:32.450
+<v Chris Cao>if you're still in the NPE and doing some, doing the leveling progress there, the experience will differ a little bit, but the net of it is everybody's gonna end up with those decks. Those are just sort of base table stakes to play Arena.</v>
+
+00:50:32.660 --> 00:50:45.410
+<v Blake Rasmussen>OK, do you intend to provide access to any and all cosmetics that are no longer in the store? It feels bad to just never be able to access the nurses sleeves or shockland styles anymore.</v>
+
+00:50:45.480 --> 00:50:50.490
+<v Chris Cao>So really what we're trying to do there is we're having to learn from the store and from</v>
+
+00:50:50.630 --> 00:51:20.110
+<v Chris Cao>cosmetic specifically what different players like at different times. So there's actually some coming back with El Drain itself just to sort of go, hey, these were in a bundle. What happens if we don't sell them in a bundle, right? Because they have enough time has passed really we look as cosmetics and go, hey, we want them valuable for those people. We want people to have a significant amount of time with that, right? Like months and months of time of like, yeah, this is my thing, I got it. I spent the money or the effort or whatever it is. But then we also want to make sure other people have opportunities to get those,</v>
+
+00:51:20.650 --> 00:51:50.940
+<v Chris Cao>have a formula for that. We try different things out. We give them out as event rewards. Sometimes we put them in the store for gold, sometimes we put them in for gems. So there's not really a formula there so much as we're trying different things out. And when we say what works, it's really about the type of player you are, right? So we try to give a breadth for different types of players. People who are like, yeah, I would like to be all gilded, all in on guilds and get everything with the kids at once, right? Or hey, I just want to have this thing or I don't know this one thing or the other.</v>
+
+00:51:51.040 --> 00:52:08.350
+<v Chris Cao>What we have to be careful of, and we're already at this point a little bit ourselves, is there's so much stuff available because every card style will eventually probably have a style, right? I don't know exactly how or when that we will do that, but we want to be careful not to just over saturate everything. So we're trying to manage it a little. But yeah, definitely.</v>
+
+00:52:08.360 --> 00:52:12.740
+<v Megan O'Malley>Yeah. And to address the core underlying question is</v>
+
+00:52:14.430 --> 00:52:16.440
+<v Megan O'Malley>nothing that we have removed has gone forever.</v>
+
+00:52:20.650 --> 00:52:21.300
+<v Chris Cao>I'm not. I didn't.</v>
+
+00:52:21.310 --> 00:52:22.280
+<v Blake Rasmussen>Say that so she.</v>
+
+00:52:22.290 --> 00:52:22.860
+<v Chris Cao>Said that.</v>
+
+00:52:23.210 --> 00:52:28.240
+<v Megan O'Malley>Alright, fine, let me rephrase the There is nothing that necessarily stops us. It's just.</v>
+
+00:52:28.250 --> 00:52:49.270
+<v Chris Cao>The planning, yeah. Let me put it this way. We don't wanna make promises to you guys we can't live up to Yeah, we don't wanna set the wrong expectations and confuse things. And I don't want to bring things back just to. So I want to be careful because Magic players are incredibly precise, right? We literally have a lifestyle game we all play that trains us to be like precision machines. Yeah. So this is more of a</v>
+
+00:52:49.450 --> 00:52:57.510
+<v Chris Cao>we want to bring back the fun stuff. If you guys like stuff, then it's not coming back. Tell us, right, That's the route we want to go. Yeah, Versus promise, everything will always be.</v>
+
+00:52:57.520 --> 00:53:02.520
+<v Blake Rasmussen>Available. Well, and that's if something, if nobody buys a thing, then clearly nobody wants it.</v>
+
+00:53:02.530 --> 00:53:03.040
+<v Chris Cao>Successfully.</v>
+
+00:53:03.050 --> 00:53:13.560
+<v Blake Rasmussen>Exactly. Will there be any tweak to the wild card earning weekly potential compared to the current weekly ability to accumulate wildcards through free play?</v>
+
+00:53:14.520 --> 00:53:40.800
+<v Chris Cao>Not right now. Right now we're the renewal events give more rewards out of that, but it's not wild cards directly. We're gonna continue to run different kinds of events that have different kinds of rewards. And what we essentially do is we say, hey, what would be fun and what would be fulfilling as a player to play this experience. And then we look at all the analytics and go, OK, here's where the rates are, maybe let's try moving this a little, moving that a little, but there's no current plans to do that now.</v>
+
+00:53:41.000 --> 00:53:41.450
+<v Blake Rasmussen>OK.</v>
+
+00:53:43.200 --> 00:53:50.050
+<v Blake Rasmussen>Can you fall? Can you play historic and use that to help you get to the MPL eventually?</v>
+
+00:53:50.320 --> 00:53:52.970
+<v Chris Cao>Yes, for this one, this</v>
+
+00:53:54.400 --> 00:54:15.590
+<v Chris Cao>I wanna say yes for this one time we're doing it because we don't know what's going to happen with it. Like sure, we potentially might split the two ranks and make a historic ranked versus a standard constructed rank. We may keep them together. We may have it more frequently or not. But as of this one that's happening in December, yes, it's just adding to your constructive right. And I just for clarity.</v>
+
+00:54:15.600 --> 00:54:23.930
+<v Megan O'Malley>Yeah. And to further clarify the when we do the historic ranked queue, it's going to contribute to your</v>
+
+00:54:25.410 --> 00:54:42.580
+<v Megan O'Malley>constructed rank and that will qualify you for the whatever the the mythic qualifier. Yeah, the mythic qualifier event, we're not going to differentiate or just because you could theoretically reach top mythic with historic and you also qualify for the.</v>
+
+00:54:42.590 --> 00:54:44.260
+<v Blake Rasmussen>Week, but you can play a mix.</v>
+
+00:54:44.270 --> 00:54:45.040
+<v Megan O'Malley>But you can also play.</v>
+
+00:54:45.050 --> 00:54:46.410
+<v Blake Rasmussen>Mix standard and you.</v>
+
+00:54:46.420 --> 00:54:47.800
+<v Chris Cao>Can switch between different games.</v>
+
+00:54:47.810 --> 00:54:52.070
+<v Steve Sunu>Of it, but if you wanted to you could you could play historic and that would contribute to a constructive.</v>
+
+00:54:52.080 --> 00:54:54.460
+<v Chris Cao>Yeah. Basically that's where we're starting because we feel</v>
+
+00:54:54.600 --> 00:54:59.970
+<v Chris Cao>why not, this is about those really experienced, very masterful players, so let's try it out.</v>
+
+00:55:00.800 --> 00:55:16.490
+<v Blake Rasmussen>This is a hard one. OK, morning redhead. So you've talked a few times about the game being standard focused. The question is, why are you a standard focused game instead of a Magic focused game? But I think what they're really getting at is what do you mean when you're saying you're a standard focused game?</v>
+
+00:55:16.540 --> 00:55:24.440
+<v Chris Cao>So what we want to do is provide the experiences that are the most top of mind, this</v>
+
+00:55:24.540 --> 00:55:55.160
+<v Chris Cao>sort of current what's going on, because digital moves really fast. Digital as an overall expression moves really fast. And by having that focus, it lets us make sure we're really good at that. Yeah, If we try to be good at everything, there's 2526 years of that making that very, very hard. And that goal itself means, sure, we're not saying we're not going to add other things, but we're not going to add other formats. I don't wanna really name anything specifically to set expectations, but we're not leaving those out.</v>
+
+00:55:55.260 --> 00:56:13.200
+<v Chris Cao>But those aren't the main thing you do when you play arena. The main thing you do when you play arena and it's a free to play game is that standard focus, What's exciting, what's in the news, what streamers are streaming a lot about. It's not that. It's not magic, it's just we've chosen that to focus on cuz we feel like the most people would pay attention to that and like that.</v>
+
+00:56:13.370 --> 00:56:13.800
+<v Blake Rasmussen>OK,</v>
+
+00:56:15.220 --> 00:56:23.910
+<v Blake Rasmussen>I think I know what this question is asking. Will the Vault grant more progress for historic cards?</v>
+
+00:56:24.940 --> 00:56:29.880
+<v Chris Cao>Ohh. For the for any of the duplication of them, yeah, no, it's the same amount. OK,</v>
+
+00:56:30.650 --> 00:56:31.540
+<v Chris Cao>good question.</v>
+
+00:56:32.790 --> 00:56:38.720
+<v Blake Rasmussen>I think that covers all. Well, it's about almost all the time we have anyway.</v>
+
+00:56:39.110 --> 00:56:40.770
+<v Steve Sunu>There's more than two. We got two more 2.</v>
+
+00:56:40.780 --> 00:56:51.200
+<v Blake Rasmussen>More we got two more than two questions. Good job. Everyone did it. So I want to thank everyone for watching now. If you've still got more questions, we will still answer them. Where Megan?</v>
+
+00:56:51.470 --> 00:56:55.880
+<v Megan O'Malley>You should add US MTG_arena</v>
+
+00:56:57.560 --> 00:57:09.210
+<v Megan O'Malley>Will be not only that you've tuned in late or haven't had a chance to check it out a. LOT of this information is in the state of the beta that went out this morning however. You can</v>
+
+00:57:09.960 --> 00:57:16.910
+<v Megan O'Malley>at us on Twitter, you can ask questions on the forums, basically anywhere and everywhere that.</v>
+
+00:57:16.980 --> 00:57:27.450
+<v Chris Cao>Yeah, and there's a lot happening. So go at it, right? Yeah, especially as we as historic comes about for those players who are there, this is hopefully just keeps that conversation even more powerful and meaningful to.</v>
+
+00:57:27.460 --> 00:57:40.070
+<v Megan O'Malley>People, yeah. And asking these questions as from the community team is really helpful because it's just like, OK, So what do we need to clarify? What are the things, what are the pieces of information that we may have missed and going through and making</v>
+
+00:57:40.870 --> 00:57:51.120
+<v Megan O'Malley>whether it's good and, and where else can we have this information available as, as we figure out what are those questions that we have answers to that aren't out there so.</v>
+
+00:57:51.190 --> 00:57:57.400
+<v Blake Rasmussen>Yeah, absolutely. Well, that is it. Thank you everyone for watching. Thank you, Megan. Thank you, Chris. Thank you.</v>
+
+00:57:57.410 --> 00:57:58.320
+<v Steve Sunu>Guys, I was also.</v>
+
+00:57:58.330 --> 00:58:03.360
+<v Blake Rasmussen>He was also here. We'll be back next week with a very special stream that I'm not gonna.</v>
+
+00:58:03.370 --> 00:58:06.000
+<v Steve Sunu>Talk about Yeah, we can't talk about it. Talk about it. Don't talk about it.</v>
+
+00:58:06.010 --> 00:58:10.180
+<v Blake Rasmussen>But we will see you next week right here on Weekly MTG</v>
+
+00:58:10.280 --> 00:58:11.570
+<v Blake Rasmussen>by doing in. Thanks.</v>

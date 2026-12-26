@@ -143,7 +143,7 @@ So bookmark this page and check back regularly. *Modern Horizons* preview season
 *   [Nalguidan](https://twitter.com/Nalguidan/status/1131664532626116610)
 *   [NGA](https://bbs.nga.cn/read.php?tid=17335931&rand=338)
 *   [Rei Sato](https://www.twitch.tv/videos/428530247?t=02h30m39s)
-*   [Weekly MTG](https://www.twitch.tv/videos/428860046)
+*   [Weekly MTG](https://www.twitch.tv/videos/428860046) · [Audio and transcript](/podcasts/87c611b8fd83df916479fa3642d55b2e7ac640e4ced40d02ee004dee42bc88bf)
 
 **May 24**
 
@@ -250,5 +250,5 @@ So bookmark this page and check back regularly. *Modern Horizons* preview season
 *   [Shota Yasooka](https://www.twitch.tv/videos/431984603?t=55m28s)
 *   [Tolarian Community College](https://www.youtube.com/watch?v=KUE_nI7dRRc&feature=youtu.be)
 *   [The Vorthos Cast](https://twitter.com/TheVorthosCast/status/1134105463262470144)
-*   [Weekly MTG](https://www.twitch.tv/videos/432202090?t=00h36m21s)
+*   [Weekly MTG](https://www.twitch.tv/videos/432202090?t=00h36m21s) · [Audio and transcript](/podcasts/22f9ea219464f7366e80efcdf28b6fffb28e7e7c264bcc0eff68108defce48f8)
 *   [William Jensen](https://www.twitch.tv/videos/432113154)

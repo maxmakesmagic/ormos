@@ -1127,3 +1127,5 @@ Wooded Bastion
 
 [WHITE](#) | [BLUE](#) | [BLACK](#) | [RED](#) | [GREEN](#)  
 [MULTICOLORED](#) | [COLORLESS](#) | [ARTIFACT](#) | [LAND](#) | [ALL CARDS](#)
+
+*[Weekly MTG, July 30, 2020: Final 2XM Previews (audio and transcript)](/podcasts/8d19074c3cbbc2cf3217d312584de43b61736beac90b8b6ba5bfa6a5e9f3f3d8).*

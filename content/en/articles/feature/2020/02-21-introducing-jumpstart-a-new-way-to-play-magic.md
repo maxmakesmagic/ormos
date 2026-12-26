@@ -102,3 +102,5 @@ Themes range from the familiar ("Garruk") to the curious ("Doctor"), and two the
 We also plan to bring this fun play experience to *MTG Arena* sometime this year! *Jumpstart* cards on *MTG Arena* will be legal in Historic.
 
 So check with your [local store](https://web.archive.org/web/20200221000000/https://locator.wizards.com/) and break out your Elf Wizard playmat. *Jumpstart* is coming July 17.
+
+*[Weekly MTG, February 20, 2020: Jumpstart (audio and transcript)](/podcasts/27012291856aa9205455bd8cd97254e0d9f215418fcd678f16b70327c39b35b5).*
