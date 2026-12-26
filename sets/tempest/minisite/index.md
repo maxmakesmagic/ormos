@@ -6,6 +6,12 @@ source:
   captured_at: '2009-06-03T11:41:11+00:00'
   capture_id: 3689321
   sha256: 036c51408b7f3a897dc527aea573746a6c5ee5f2c136e173acbff909c9583cdc
+supplemental_sources:
+- url: http://www.wizards.com/magic/expert/Tempest/Tempest.asp
+  wayback_url: https://web.archive.org/web/20000621230218id_/http://www.wizards.com/magic/expert/Tempest/Tempest.asp
+  captured_at: '2000-06-21T23:02:18+00:00'
+  capture_id: 3689174
+  sha256: 8d6f60915044a2be6110a201511e280ed595fcc0a4c6241efffdd68fd12f2f70
 ---
 ![](https://i.ormos.uk/45/35/45352f235b8d49e9888ef06ca69d79ea8b805e2fcc675e13a8c5d522ff981e1c.jpg)
 
@@ -34,6 +40,16 @@ The *Tempest* Preconstructed Deck listings:
 ["The Slivers"](/en/articles/feature/2008/08-18-tempest-theme-decks#deck3)
 
 ["The Swarm"](/en/articles/feature/2008/08-18-tempest-theme-decks#deck4)
+
+<div class="archive-note">
+
+The [June 2000 site](https://web.archive.org/web/20000621230218/http://www.wizards.com/magic/expert/Tempest/Tempest.asp) also linked to these articles from *The Duelist*.
+
+- [Single Card Strategies: Contempt](/sets/tempest/minisite/contempt) (issue 25)
+- [Duelist Picks and Tricks](/sets/tempest/minisite/picks-and-tricks) (issue 21)
+- [Before the Storm: The Making of *Tempest*](/en/articles/feature/2008/11-24-before-the-storm) (issue 20)
+
+</div>
 
 ![](https://i.ormos.uk/90/f2/90f263ad11bb2837373e80a9af0c3c8e22b7a94276f0bf9ebf1648b8131d2a41.gif)
 
