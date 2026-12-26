@@ -79,4 +79,10 @@ render_recovery: []
 
 ![The Seeker's Fall Part 1: Page 9](https://i.ormos.uk/fd/03/fd030a72c56207fd6827caa833bd7c89fdfa23735fee7857664da22e0add4222.jpg)
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20090120000000/http://archive.wizards.com/Magic/Multiverse/planeswalkers.aspx?x=mtg/multiverse/webcomics/main"><img alt="All Web Comics" src="https://i.ormos.uk/a3/cf/a3cfff115a0f979f01b2d61a545270f36e90a82737503b99bcb79230078e5211.gif"></a><a href="https://web.archive.org/web/20090120000000/http://archive.wizards.com/magic/multiverse/article.aspx?x=mtgcom/feature2/23b"><img alt="Part 2" src="https://i.ormos.uk/ab/7b/ab7b7802e1d489a423e29fcd3d056edd75824bfeeeb12c21ad0d56e29d04e1b7.png"></a></td>&#10;	    </tr></tbody></table>
+<table><tbody><tr><td><a href="/story/webcomics#the-seekers-fall"><img alt="All Web Comics" src="https://i.ormos.uk/a3/cf/a3cfff115a0f979f01b2d61a545270f36e90a82737503b99bcb79230078e5211.gif"></a><a href="/en/articles/feature/2009/01-27-the-seekers-fall-part-2"><img alt="Part 2" src="https://i.ormos.uk/ab/7b/ab7b7802e1d489a423e29fcd3d056edd75824bfeeeb12c21ad0d56e29d04e1b7.png"></a></td>&#10;	    </tr></tbody></table>
+
+<div class="archive-note">
+
+[All webcomics](/story/webcomics#the-seekers-fall) · **Part 1** · [Part 2](/en/articles/feature/2009/01-27-the-seekers-fall-part-2) · [Part 3](/en/articles/feature/2009/02-04-the-seekers-fall-part-3)
+
+</div>

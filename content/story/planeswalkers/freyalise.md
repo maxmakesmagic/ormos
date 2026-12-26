@@ -8,6 +8,9 @@ published: null
 authors: []
 image: https://i.ormos.uk/4c/c0/4cc08922ef2ca61b7b953dca6074289d3d86aff737845c1c99c375a63af90a17.jpg
 description: "Freyalise was a half-elf Planeswalker who hailed from the plane of Dominaria. Ancient and powerful, Freyalise was venerated as a god among the elves of the plane, and rose to protect and ultimately die for their kind."
+source_aliases:
+- https://magic.wizards.com/en/story/freyalise-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/freyalise
 detected_lang: en
 metadata_evidence:
   title:
@@ -37,10 +40,29 @@ archive_source:
   sha256: afa492c4127dec6bbbf996bd0649c2b80227c212ad6189c20303d50c2eeebd01
 render_recovery:
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/freyalise-planeswalker
+  wayback_url: https://web.archive.org/web/20221205103148id_/https://magic.wizards.com/en/story/freyalise-planeswalker
+  captured_at: '2022-12-05T10:31:48+00:00'
+  sha256: dc27bd31d4cd6408faa1add64106c4031cf64c5ec7ea6927a92bb7e79ee3bb8c
 ---
 ## Biography
 
 During the long ice age that gripped the plane of Dominaria for generations, a young half-elf orphan named Freyalise found her way to the kingdom of Storgard. There she grew to become a court mage, adept in a variety of elemental disciplines. And there she became a Planeswalker. As the years passed and Freyalise's power grew, she protected the elves of Llanowar and Fyndhorn from the evils that sought to prolong the ice age. The elves came to revere her as a god who gave life to her followers and swift destruction to her enemies, and Freyalise reluctantly accepted that role as she sought a way to bring the ice age to an end. With the help of other mages and Planeswalkers, she eventually cast the World Spell, an elaborate magical ritual that ended the ice age and restored Dominaria's natural climate. Centuries later, when the Phyrexians invaded Dominaria, the Planeswalker Urza convinced Freyalise to help him fight the nightmare machines of Yawgmoth. Freyalise never trusted Urza, knowing he cared for little beyond his own goals, but she fought by his side to protect her people and her home plane. Together, they and other Planeswalkers fought not just Phyrexian troops but the magical threat of another world under Phyrexian control colliding and merging with Dominaria. At last, Freyalise and her fellow Planeswalkers took the fight to Phyrexia, detonating powerful weapons that left the plane in shambles. Freyalise was one of only two survivors of the nine Planeswalkers who traveled to Phyrexia, and she built the Martyr's Tomb to commemorate her fallen companions and all those who died in the invasion. For three centuries more, Freyalise kept her protective vigil over the elves of Dominaria, using her own essence to shield the elf refuge of Skyshroud from the dangers of the world beyond. But then the fabric of time itself began to unravel, and a rift opened above Freyalise's domain. In the end, realizing that her magic could not protect the elves any longer, she sacrificed her essence and her life to seal the rift in a final act to protect her plane and her people.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-05</summary>
+
+A half-elven Planeswalker from a bygone era, Freyalise was a leader of elven clans who used her incredible power to protect their forest home. She heroically sacrificed her life to save her people and prevented a catastrophe that threatened to destroy Dominaria.
+
+[Archived capture · 2022-12-05](https://web.archive.org/web/20221205103148id_/https://magic.wizards.com/en/story/freyalise-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

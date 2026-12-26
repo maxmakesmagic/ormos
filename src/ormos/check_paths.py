@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 
 from .content import ArticleSource
+from .html import STORY_DIRECTORIES
 
 
 def expected_path(article: ArticleSource) -> Path:
@@ -15,12 +16,13 @@ def expected_path(article: ArticleSource) -> Path:
     parts = document.path.strip("/").split("/")
     filename = parts[-1] + ".md"
     if document.kind == "story":
-        if (
-            parts[:2] != ["story", "planeswalkers"]
-            or len(parts) > 3
-            or document.column_slug
+        parent = document.path.rpartition("/")[0]
+        if document.column_slug or (
+            document.path not in STORY_DIRECTORIES and parent not in STORY_DIRECTORIES
         ):
-            raise ValueError("Expected a Planeswalkers page without an article column")
+            raise ValueError(
+                "Expected a story directory or page without an article column"
+            )
         return Path(*parts[:-1], filename)
     if document.kind == "deck":
         return lang / "decks" / filename

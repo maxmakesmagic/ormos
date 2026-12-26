@@ -8,6 +8,9 @@ published: null
 authors: []
 image: https://i.ormos.uk/2d/03/2d036eee513c6646c0446809c2716553fab5f26f15e615392017a9f21b57301b.jpg
 description: "Ugin is a powerful and ancient dragon planeswalker. Able to shift matter into energy, Ugin has found power using magic others would not have thought possible. He plans to study the multiverse and the greatest mystery he has encountered — the Eldrazi."
+source_aliases:
+- https://magic.wizards.com/en/story/planeswalkers/ugin-spirit-dragon
+- https://magic.wizards.com/en/story/ugin-planeswalker
 detected_lang: en
 metadata_evidence:
   title:
@@ -37,6 +40,15 @@ archive_source:
   sha256: 2a177494645f8f4a70e6f0fcfc4bb2c6e02bed471ef16e79f1e0ab469cb176ad
 render_recovery:
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/ugin-spirit-dragon
+  wayback_url: https://web.archive.org/web/20150124193951id_/http://magic.wizards.com:80/en/story/planeswalkers/ugin-spirit-dragon
+  captured_at: '2015-01-24T19:39:51+00:00'
+  sha256: d5463ef7a2c6fd953fbd65acf966315e45d5fd18ecd5e8680914638e586f8b46
+- url: https://magic.wizards.com/en/story/ugin-planeswalker
+  wayback_url: https://web.archive.org/web/20221208030255id_/https://magic.wizards.com/en/story/ugin-planeswalker
+  captured_at: '2022-12-08T03:02:55+00:00'
+  sha256: 94449eeafea842aa6cfed4d1156775ce64ea5bd4f97525139954785c9f2115b4
 ---
 ## Biography
 
@@ -45,6 +57,32 @@ Ugin, the Spirit Dragon is a Planeswalker, and he is ancient beyond measure. His
 The Eldrazi are another enigma that Ugin has dedicated his life to understanding. He has tracked and documented these great titans in an attempt to comprehend their purpose and nature, and has frowned upon any who have sought to destroy them. Working with the Planeswalkers Sorin Markov and Nahiri, the Lithomancer, the three trapped the Eldrazi on Zendikar. Eventually, Ugin returned to Tarkir to continue his research on his unique form of magic.
 
 Over a thousand years ago, Ugin ran afoul of the ancient and evil dragon Planeswalker Nicol Bolas. Though it is unknown why the two battled to the death, they fought each other in the skies of Tarkir. This fight would be the most important event in Tarkir's history. Bolas defeated Ugin and left the plane. As one Planeswalker had been his end, another would be Ugin's salvation. The dragon shaman Planeswalker Sarkhan Vol found a way to travel back in time to this pivotal event and save Ugin's life using one the very hedrons the dragon had made on Zendikar.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-08</summary>
+
+Over his unfathomably long life, Ugin has shaped entire planes, vanquished cataclysmic forces, and been reborn at least twice. He's as cunning and powerful as his twin, Nicol Bolas, but luckily much less interested in world domination.
+
+[Archived capture · 2022-12-08](https://web.archive.org/web/20221208030255id_/https://magic.wizards.com/en/story/ugin-planeswalker)
+
+</details>
+
+<details><summary>More from the 2015-01-24 profile</summary>
+
+### PLANES VISITED
+
+#### TARKIR
+
+Tarkir is a world driven by battle. The plane is dominated by five powerful clans that vie for supremacy in a land where dragons have been hunted to extinction. Led by the five khans, the clans clash with each constantly. Each khan seeks to win territory from the others—and some wish to rule it all.
+
+[Archived capture · 2015-01-24](https://web.archive.org/web/20150124193951id_/http://magic.wizards.com:80/en/story/planeswalkers/ugin-spirit-dragon)
+
+</details>
+
+</section>
 
 <section id="cards">
 

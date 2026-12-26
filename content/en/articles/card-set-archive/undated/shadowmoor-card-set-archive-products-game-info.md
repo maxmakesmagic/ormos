@@ -105,7 +105,7 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 This plane has two states: one is a sunny utopia with a thriving storybook community, while the other is a battle-wrought land cursed to perpetual gloom.
 
-[READ MORE](/en/articles/uncategorised/undated/lorwyn-shadowmoor)
+[READ MORE](/story/planes/lorwyn-shadowmoor)
 
 ## MECHANICS
 

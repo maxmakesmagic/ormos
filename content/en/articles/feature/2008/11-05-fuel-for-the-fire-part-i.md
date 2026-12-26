@@ -93,4 +93,10 @@ render_recovery: []
 
  
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20081105000000/https://magic.wizards.com/en/node/626671"><img alt="" id="comicpage" src="https://i.ormos.uk/ab/7b/ab7b7802e1d489a423e29fcd3d056edd75824bfeeeb12c21ad0d56e29d04e1b7.png"></a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/feature/2008/11-12-fuel-for-the-fire-part-ii-2"><img alt="" src="https://i.ormos.uk/ab/7b/ab7b7802e1d489a423e29fcd3d056edd75824bfeeeb12c21ad0d56e29d04e1b7.png"></a></td>&#10;		</tr></tbody></table>
+
+<div class="archive-note">
+
+[All webcomics](/story/webcomics#fuel-for-the-fire) · **Part 1** · [Part 2](/en/articles/feature/2008/11-12-fuel-for-the-fire-part-ii-2) · [Part 3](/en/articles/feature/2008/11-19-fuel-for-the-fire-part-iii)
+
+</div>

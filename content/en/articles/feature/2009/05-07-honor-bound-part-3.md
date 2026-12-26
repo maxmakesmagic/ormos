@@ -91,4 +91,8 @@ render_recovery: []
 
 ![Honor Bound, Part 3: Page 8](https://i.ormos.uk/70/e6/70e64520eacbd1edfa11c2239cd9e27019252aa1df3440aad1b878cdbd15ebfd.jpg)
 
- 
+<div class="archive-note">
+
+[All webcomics](/story/webcomics#honor-bound) · [Part 1](/en/articles/feature/2009/04-23-honor-bound-part-1-3) · [Part 2](/en/articles/feature/2009/04-30-honor-bound-part-2) · **Part 3**
+
+</div>

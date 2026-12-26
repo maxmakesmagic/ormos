@@ -1,13 +1,16 @@
 ---
 id: 5sa2s8g2
-kind: article
+kind: story
 lang: en
-path: /en/articles/uncategorised/undated/alara
+path: /story/planes/alara
 title: ALARA
 published: null
-column_slug: uncategorised
-column: uncategorised
 authors: []
+image: https://i.ormos.uk/80/0b/800b7c648bbf49dab54bf938ae68a8515a0ce24736dda1e7dde756a59cff0031.jpg
+source_aliases:
+- https://magic.wizards.com/en/story/alara-plane
+- https://magic.wizards.com/en/story/planes/alara
+- http://magic.wizards.com/content/plane/alara
 detected_lang: en
 metadata_evidence:
   title:
@@ -37,9 +40,16 @@ archive_source:
   sha256: c537dcbf39bac985c28643b9518c3ea3bbf13b01eed2437303b130b7c6913b10
 render_recovery:
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planes/alara
+  wayback_url: https://web.archive.org/web/20161215132831id_/http://magic.wizards.com:80/en/story/planes/alara
+  captured_at: '2016-12-15T13:28:31+00:00'
+  sha256: f6e401551ae18287202896968e9ff51859ef306a28b565c6a9a3a87202dc16a2
+- url: https://magic.wizards.com/en/story/alara-plane
+  wayback_url: https://web.archive.org/web/20221128193458id_/https://magic.wizards.com/en/story/alara-plane
+  captured_at: '2022-11-28T19:34:58+00:00'
+  sha256: f008c6dc312a779ae2cfbacca78b605a7a0720797b40fdc44fca4beacd74277a
 ---
-## ALARA
-
 Alara's five shards are one again, igniting new magics and mayhem. It's all as Nicol Bolas planned. But can he be stopped before this plane is destroyed?
 
 The five shards of Alara were separate worlds for centuries, each one flowing with only three colors of mana. Their worlds and cultures evolved independently: Bant, an orderly, sunlit kingdom; Esper, a hegemony of wizards and sphinxes; Grixis, an undead-infested hellscape; Jund, a primordial hunting-ground ruled by dragons; and Naya, a lush jungle paradise.
@@ -55,6 +65,44 @@ At each front, the shards' legions pummel one another with powerful magics, call
 Nicol Bolas, the ancient dragon Planeswalker, planned this all along. He came to Alara to feed on its rich mana and, in one massive ritual, restore its lost power as part of his multiplanar plan. Only a fellow Planeswalker has hope of discovering his schemes—but even a Planeswalker would likely die trying to stop him.
 
 Alara has become a single plane once more.
+
+<div class="archive-note">
+
+[Planes of Existence: Alara (2008)](/en/articles/feature/2008/07-25-planes-of-existence-alara)
+
+</div>
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>More from the 2016-12-15 profile</summary>
+
+### LEGENDARY CREATURES
+
+#### Breya, Etherium Shaper
+
+The Esper shard of Alara strives to augment all living things with etherium, an aether-infused alloy. Esperites believed the etherium supply was finite. But, while exploring Jund, Breya discovered carmot, the red stone necessary to create etherium. Breya replaced most of her body with etherium she created. Then her etherium was influenced by the wild magic of Jund and she gained powerful abilities.
+
+[View Card](https://web.archive.org/web/20161215132831/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=420646)
+
+#### Silas Renn, Seeker Adept
+
+The House of Renn is one of the most influential families among the elite of Esper, and Silas is its heir. A gifted mage, Silas trained to join the Seekers of Carmot, an order of mages who claim to know the true nature of etherium and how to create more of the precious metal. Silas rose quickly through their ranks, and he was honored with the first etherium heart ever produced.
+
+[View Card](https://web.archive.org/web/20161215132831/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=420660)
+
+#### Yidris, Maelstrom Wielder
+
+An ogre from the Grixis shard of Alara, Yidris was afflicted with unstable mutations that threatened to shatter his mind. No magic could relieve his curse. After Grixis collided with the other shards during the Conflux, knights from Bant drove Yidris into a volatile storm of raw mana. The unpredictable power of this Maelstrom stabilized his mutations and made Yidris a conduit for its own chaos.
+
+[View Card](https://web.archive.org/web/20161215132831/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=420667)
+
+[Archived capture · 2016-12-15](https://web.archive.org/web/20161215132831id_/http://magic.wizards.com:80/en/story/planes/alara)
+
+</details>
+
+</section>
 
 ## LEGENDARY CREATURES
 
@@ -210,4 +258,9 @@ The first-ever 100% multicolored Magic set! Nicol Bolas's violent plans have rea
 
 [LEARN MORE](https://web.archive.org/web/20160701121542/http://magic.wizards.com/content/productpageshardsofalara3alarareborn)
 
-[![ALARA](https://i.ormos.uk/ce/b4/ceb4774d4aa23479d7e5edc85bd2b2a2405aa6a1e115d7436ce04dbc2ab69557.jpg) ALARA](/en/articles/uncategorised/undated/alara) [![DOMINARIA](https://i.ormos.uk/85/cc/85ccf86dbcc75ce7f2d2c3cb9846a452ca088351dca5ddc1f48bd10026115048.jpg) DOMINARIA](/en/articles/uncategorised/undated/dominaria) [![FIORA](https://i.ormos.uk/79/06/7906f2f861f27a1a2bd888ddf2a48c954fe8dfd91ec3927b58ad5002ca1390e2.jpg) FIORA](/en/articles/uncategorised/undated/fiora) [![INNISTRAD](https://i.ormos.uk/93/4e/934e887846510025de67fc434b44a3d64d34cb70387e192b9a0400812946c0a9.jpg) INNISTRAD](/en/articles/uncategorised/undated/innistrad) [![KAMIGAWA](https://i.ormos.uk/db/96/db96ef4e5decfcb7a6ebd066e35ff9b05765a9aceae41675d5c3bae7797ac1c3.jpg) KAMIGAWA](/en/articles/uncategorised/undated/kamigawa) [![LORWYN / SHADOWMOOR](https://i.ormos.uk/6d/14/6d14425bd604e9920331a7952d8c446c0443ed75d820c3a702d6fa2196bd6bb3.jpg) LORWYN / SHADOWMOOR](/en/articles/uncategorised/undated/lorwyn-shadowmoor) [![MIRRODIN](https://i.ormos.uk/e6/3a/e63a19052f3eb6e4fda268b5c56b2535e0e65ba2e198c9e364912d402ac205ba.jpg) MIRRODIN](/en/articles/uncategorised/undated/mirrodin) [![NEW PHYREXIA](https://i.ormos.uk/3f/90/3f90cad958727395848bcf520a9508c9daeb4cb7b85abf35783e1c56810fd5bb.jpg) NEW PHYREXIA](/en/articles/uncategorised/undated/new-phyrexia) [![RAVNICA](https://i.ormos.uk/3c/48/3c487c57ee856cbc961ebdedee341203dd7a28724c86c6e46b2efc991b6bb9e2.jpg) RAVNICA](/en/articles/uncategorised/undated/ravnica) [![SHANDALAR](https://i.ormos.uk/de/f9/def9b265077e5a5c59c6297a7a326ca4f301afc2cb8b3a1b707e39b82a5f8f2c.jpg) SHANDALAR](/en/articles/uncategorised/undated/shandalar) [![TARKIR'S PAST](https://i.ormos.uk/3a/5c/3a5c7b7d5c4b73be336f48f527bde68ac9d98f77d7dcfc70f1dbd2c7c163547c.jpg) TARKIR'S PAST](/en/articles/uncategorised/undated/tarkirs-past) [![THEROS](https://i.ormos.uk/95/e2/95e210a0c84ac989e9338a116a9becd9fad7e7cb1730ee8983c4ea1442edc157.jpg) THEROS](/en/articles/uncategorised/undated/theros) [![ZENDIKAR](https://i.ormos.uk/8b/81/8b8169cffe893d3452269b2039947d3aa823f2a7af87178fc5d7db11ea35af6e.jpg) ZENDIKAR](/en/articles/uncategorised/undated/zendikar)
+
+<section id="other-planes">
+
+[![ALARA](https://i.ormos.uk/ce/b4/ceb4774d4aa23479d7e5edc85bd2b2a2405aa6a1e115d7436ce04dbc2ab69557.jpg) ALARA](/story/planes/alara) [![DOMINARIA](https://i.ormos.uk/85/cc/85ccf86dbcc75ce7f2d2c3cb9846a452ca088351dca5ddc1f48bd10026115048.jpg) DOMINARIA](/story/planes/dominaria) [![FIORA](https://i.ormos.uk/79/06/7906f2f861f27a1a2bd888ddf2a48c954fe8dfd91ec3927b58ad5002ca1390e2.jpg) FIORA](/story/planes/fiora) [![INNISTRAD](https://i.ormos.uk/93/4e/934e887846510025de67fc434b44a3d64d34cb70387e192b9a0400812946c0a9.jpg) INNISTRAD](/story/planes/innistrad) [![KAMIGAWA](https://i.ormos.uk/db/96/db96ef4e5decfcb7a6ebd066e35ff9b05765a9aceae41675d5c3bae7797ac1c3.jpg) KAMIGAWA](/story/planes/kamigawa) [![LORWYN / SHADOWMOOR](https://i.ormos.uk/6d/14/6d14425bd604e9920331a7952d8c446c0443ed75d820c3a702d6fa2196bd6bb3.jpg) LORWYN / SHADOWMOOR](/story/planes/lorwyn-shadowmoor) [![MIRRODIN](https://i.ormos.uk/e6/3a/e63a19052f3eb6e4fda268b5c56b2535e0e65ba2e198c9e364912d402ac205ba.jpg) MIRRODIN](/story/planes/mirrodin) [![NEW PHYREXIA](https://i.ormos.uk/3f/90/3f90cad958727395848bcf520a9508c9daeb4cb7b85abf35783e1c56810fd5bb.jpg) NEW PHYREXIA](/story/planes/new-phyrexia) [![RAVNICA](https://i.ormos.uk/3c/48/3c487c57ee856cbc961ebdedee341203dd7a28724c86c6e46b2efc991b6bb9e2.jpg) RAVNICA](/story/planes/ravnica) [![SHANDALAR](https://i.ormos.uk/de/f9/def9b265077e5a5c59c6297a7a326ca4f301afc2cb8b3a1b707e39b82a5f8f2c.jpg) SHANDALAR](/story/planes/shandalar) [![TARKIR'S PAST](https://i.ormos.uk/3a/5c/3a5c7b7d5c4b73be336f48f527bde68ac9d98f77d7dcfc70f1dbd2c7c163547c.jpg) TARKIR'S PAST](/story/planes/tarkirs-past) [![THEROS](https://i.ormos.uk/95/e2/95e210a0c84ac989e9338a116a9becd9fad7e7cb1730ee8983c4ea1442edc157.jpg) THEROS](/story/planes/theros) [![ZENDIKAR](https://i.ormos.uk/8b/81/8b8169cffe893d3452269b2039947d3aa823f2a7af87178fc5d7db11ea35af6e.jpg) ZENDIKAR](/story/planes/zendikar)
+
+</section>

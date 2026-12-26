@@ -10,6 +10,8 @@ image: https://i.ormos.uk/48/2e/482e23b78ce934480ea468f4005ec774033eb3475f599776
 description: "This ancient vampire planeswalker is a master of blood magic and the reclusive, enigmatic Lord of Innistrad."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/sorin-markov
+- https://magic.wizards.com/en/story/planeswalkers/sorin-markov
+- https://magic.wizards.com/en/story/sorin-markov-planeswalker
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,15 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/sorin-markov
+  wayback_url: https://web.archive.org/web/20140622160107id_/http://magic.wizards.com:80/en/story/planeswalkers/sorin-markov
+  captured_at: '2014-06-22T16:01:07+00:00'
+  sha256: 2b13f834dc5cd59125b395aaf1ecc10a164dbf11708e6681879bd734dd52536e
+- url: https://magic.wizards.com/en/story/sorin-markov-planeswalker
+  wayback_url: https://web.archive.org/web/20221126113840id_/https://magic.wizards.com/en/story/sorin-markov-planeswalker
+  captured_at: '2022-11-26T11:38:40+00:00'
+  sha256: e218a3873772d27e1c8f91ff74308ddcf5c1d084edf4d69b8d716556a432c5b2
 ---
 > "I have seen planes leveled and all life rendered to dust. It brought no pleasure, even to a heart as dark as mine."
 
@@ -58,6 +69,40 @@ The vampire Planeswalker Sorin Markov was one of three Planeswalkers who trapped
 But the Lithomancer's whereabouts are unknown, and Sorin has not encountered Ugin for over a thousand years. In an attempt to track Ugin down, Sorin has traveled to Tarkir, where the spirit dragon formed an important part of the planar ecosystem.
 
 In one version of history, Sorin found Ugin's bones in an icy chasm on Tarkir. But in the altered timeline created by Sarkhan Vol, Ugin is alive, encased in a protective cocoon for many centuries. Sorin's quest to find Ugin ends in success, and the two agree to combat the Eldrazi menace together on Zendikar.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2014-06-22</summary>
+
+This ancient vampire Planeswalker is not welcomed by his kin. Vampires revile him as a traitor, while (unknown to Innistrad’s humans), he’s a savior.
+
+Hailing from the Markov vampires—some of the most powerful on Innistrad—Sorin was raised in a “life” of utmost privilege. Over the centuries, he witnessed the growing strength of his kin, as they fed to such extremes that the continued existence of humans was in danger. Sorin, already a powerful Planeswalker by then, recognized this threat to humans and vampires alike and took it upon himself to prevent the extinction of both races.
+
+Disappearing for months or even years at a time, Sorin was presumed a eccentric, antisocial hermit prince. Unknown to his kin, Sorin was traveling the Multiverse, searching for a solution to the grave situation at home. After years of research, he returned with a revolutionary plan … one that would make him a pariah to the very vampires he would save.
+
+Sorin established a religion with the power to help humans hold their own against the forces of darkness. In actuality, Sorin’s faith was a series of enchantments and spells designed to protect the humans of the plane.
+
+His work was successful. It gave the humans the edge they needed to come back and repopulate. Over centuries, the religion developed and flourished, becoming more layered and complex than Sorin originally anticipated.
+
+Knowing he wouldn’t stay on Innistrad to permanently maintain the enchantments himself, he set up a way to “refresh” the magic in his absence. He devised a system of wards and spells that, when cast repeatedly, added strength to the overall protective magic of the faith. In order to encourage the humans and keep the enchantments strong, he made the angel, Avacyn, to be the focal point of worship.
+
+But for many years, Avacyn vanished, leaving Innistrad’s humans questioning and defenseless. Until now … Avacyn has returned, backed by a flight of angels. Will Sorin’s plans to save Innistrad prove successful after all?
+
+[Archived capture · 2014-06-22](https://web.archive.org/web/20140622160107id_/http://magic.wizards.com:80/en/story/planeswalkers/sorin-markov)
+
+</details>
+
+<details><summary>Biography · 2022-11-26</summary>
+
+Sorin Markov is a powerful vampire and one of the oldest surviving Planeswalkers in the Multiverse. Born over 7,000 years ago, he lorded over his home plane of Innistrad for millennia, preserving the balance between humanity and the monsters who prey upon them. Though often arrogant and sometimes cruel, Sorin feels a sense of responsibility to the Multiverse that has driven him to become an unlikely protector to many planes over the course of his long life.
+
+[Archived capture · 2022-11-26](https://web.archive.org/web/20221126113840id_/https://magic.wizards.com/en/story/sorin-markov-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

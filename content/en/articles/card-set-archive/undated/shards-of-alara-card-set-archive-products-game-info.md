@@ -129,7 +129,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 
 Alara’s five shards are one again, igniting new magics and mayhem. It’s all as Nicol Bolas planned. But can he be stopped before this plane is destroyed?
 
-[READ MORE](/en/articles/uncategorised/undated/alara)
+[READ MORE](/story/planes/alara)
 
 ## MECHANICS
 

@@ -141,11 +141,15 @@ Keep the original links and labels in Markdown. For a link to a specific printin
 
 For a Gatherer `Image.ashx` URL, match the scan to the printing shown on the page. The image and its link can refer to different printings. Upload the scan to `i.ormos.uk` and record both its source and the Gatherer image URL in `data/media-urls.jsonl`. On the Gatherer row, set `inline_on` to the list of page paths that use this scan. If a set page reuses an article, use the article path.
 
-## Add a Planeswalker profile
+## Add a story page
 
-Save the profile as `content/story/planeswalkers/<slug>.md`. Use the slug from the original Wizards page, set `kind: story`, and set `path` to `/story/planeswalkers/<slug>`. Keep the original capture details. Use `image` for the portrait on `i.ormos.uk`. See [Garruk Wildspeaker](../content/story/planeswalkers/garruk-wildspeaker.md).
+The builder lists each story directory under `/minisites`. Register a new directory under `story_directories` in [config.toml](../src/ormos/config.toml). Use its public path as the key and the text of the return link as the value. Put the directory and its children in `content/story/`, for example `multiverse.md` and `multiverse/faq.md`.
 
-Keep the original link text and URLs in Markdown. The builder recognizes the profile path and its Drupal node with or without the English prefix. List any other verified Wizards addresses under `source_aliases`. Add profiles from later captures under “Later profiles” in the [directory](../content/story/planeswalkers.md).
+Use `kind: story` and omit the article column. Put plane profiles in `content/story/planes/` and Planeswalker profiles in `content/story/planeswalkers/`. Match the `path` to the file and set `image` to the portrait on `i.ormos.uk`. Link each new profile from [Planes](../content/story/planes.md) or [Planeswalkers](../content/story/planeswalkers.md).
+
+Keep the original capture details and list other verified Wizards addresses under `source_aliases`. Include the full query string for addresses such as `default.asp?x=magic/products/storylineFAQ`. The builder recognizes Drupal nodes with or without the English prefix.
+
+If a profile changed, keep each distinct text under a dated “Other versions” entry. Record its source under `supplemental_sources`. The builder preserves a citation that matches the exact `wayback_url` there. Other links to the same profile open its Ormos page. See [Karn](../content/story/planeswalkers/karn.md).
 
 If you move a page, keep its ID and replace its old path in the search plan. Update the Wizards URL map, redirect the old path and point the permanent link at the new path.
 

@@ -11,6 +11,8 @@ description: "Ajani Goldmane is torn between his leonin ferocity and his sense o
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/ajani-goldmane
 - http://magic.wizards.com/story/Planeswalkers/ajani-goldmane
+- https://magic.wizards.com/en/story/ajani-goldmane-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/ajani-goldmane
 detected_lang: en
 metadata_evidence:
   title:
@@ -47,6 +49,19 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/ajani-goldmane
+  wayback_url: https://web.archive.org/web/20140622115334id_/http://magic.wizards.com:80/en/story/planeswalkers/ajani-goldmane
+  captured_at: '2014-06-22T11:53:34+00:00'
+  sha256: e53f3c29285d98b8286b9ee94a4f3876c1074c49d0be352016da0534a41c530f
+- url: http://magic.wizards.com:80/en/story/planeswalkers/ajani-goldmane
+  wayback_url: https://web.archive.org/web/20161214153341id_/http://magic.wizards.com:80/en/story/planeswalkers/ajani-goldmane
+  captured_at: '2016-12-14T15:33:41+00:00'
+  sha256: b9ca15713926c8756c17948ad32fef58c9c1d765656a77993953c29120ca0f44
+- url: https://magic.wizards.com/en/story/ajani-goldmane-planeswalker
+  wayback_url: https://web.archive.org/web/20221126123340id_/https://magic.wizards.com/en/story/ajani-goldmane-planeswalker
+  captured_at: '2022-11-26T12:33:40+00:00'
+  sha256: 09485cc1dfb4e4e4b1955af1a7b41ea533e2345c0372677b6249bfd59932fac7
 ---
 > "Duty, honor, and valor are either in your heart or they are not. You will never know for certain until you are tested."
 
@@ -57,6 +72,48 @@ Ajani Goldmane is torn between his leonin ferocity and his sense of justice. He 
 No longer could Ajani worry about his problems with his pride. His quest to discover his brother's killer has led him into a tangle of intrigue woven by mysterious forces, forcing him to broaden his skills as a warrior and to unlock new potential within himself. After thwarting Nicol Bolas’s plans on Alara, Ajani set aside his anger and began to travel the Multiverse. He became a mentor to leonin communities on many planes, including Theros.
 
 Ajani travels to Theros in search of his old friend, Elspeth. With the help of King Brimaz, he searches the plane for the woman who has become known as the Hydra Killer. When he finally finds Elspeth, the situation is far more dangerous than he realized. The gods blame Elspeth for the state of the world. To set things right, Ajani and Elspeth journey into Nyx and battle Xenagos. Elspeth kills the God of Revels, but with dire consequences. Theros is restored to its natural state, but Ajani is furious at the gods who wronged his friend.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2014-06-22</summary>
+
+Ajani Goldmane is torn between his leonin ferocity and his sense of justice. He was born on Naya and became an outcast within his own family, an albino leonin never accepted by the rest of his pride. The only person who cared about him was his brother Jazal, the leader of their pride and Ajani's inspiration. Ajani had always shown potential as a mage and healer, but had assumed his main calling was to be a warrior in Jazal's service. The day that Ajani's brother was assassinated by unknown forces was the day that Ajani's Planeswalker spark ignited, and everything changed.
+
+No longer could Ajani worry about his problems with his pride. His quest to discover his brother's killer led him into a tangle of intrigue woven by mysterious forces, forcing him to broaden his skills as a warrior and to unlock new potential within himself. After thwarting Nicol Bolas's plans on Alara, Ajani set aside his anger and began to travel the Multiverse. He became a mentor to leonin communities on many planes, including Theros.
+
+Ajani traveled to Theros in search of his old friend, Elspeth. With the help of King Brimaz, he searched the plane for the woman who had become known as The Hydra Killer. Against the backdrop of Xenagos's ascension and increasing instability among the gods, Ajani feared his friend was in danger. When he finally found Elspeth, the situation was far more dangerous than he realized. The gods blame Elspeth for the state of the world.
+
+To set things right, Ajani and Elspeth must embark on a journey into Nyx itself.
+
+[Archived capture · 2014-06-22](https://web.archive.org/web/20140622115334id_/http://magic.wizards.com:80/en/story/planeswalkers/ajani-goldmane)
+
+</details>
+
+<details><summary>Biography · 2016-12-14</summary>
+
+Ajani Goldmane is torn between his leonin ferocity and his sense of justice. He was born on Naya and became an outcast within his own family, an albino leonin never accepted by the rest of his pride. The only person who cared about him was his brother Jazal, the leader of their pride and Ajani's inspiration. Ajani had always shown potential as a mage and healer, but had assumed his main calling was to be a warrior in Jazal's service. The day that Ajani's brother was assassinated by unknown forces was the day that Ajani's Planeswalker spark ignited, and everything changed.
+
+No longer could Ajani worry about his problems with his pride. His quest to discover his brother's killer has led him into a tangle of intrigue woven by mysterious forces, forcing him to broaden his skills as a warrior and to unlock new potential within himself. After thwarting Nicol Bolas's plans on Alara, Ajani set aside his anger and began to travel the Multiverse. He became a mentor to leonin communities on many planes, including Theros.
+
+While on Theros, Ajani set out to find his old friend, Elspeth. With the help of King Brimaz, he searched the plane for the woman who had become known as the Hydra Killer. When he finally found Elspeth, the situation was far more dangerous than he could have imagined. The gods blamed Elspeth for the unstable state of the world. To set things right, Ajani and Elspeth journeyed into Nyx and battled Xenagos. Elspeth killed the God of Revels, but with dire consequences; she was fatally wounded by the god Heliod. Though Theros was restored to its natural state, Ajani was furious with the gods for what they did to his friend.
+
+Seeking a place to grieve, Ajani journeyed to Kamigawa and to the home of his friend Tamiyo. There he mourned the loss of Elspeth and began to heal. He learned from Tamiyo of the horrors that the Planeswalker Tezzeret committed against the innocent. Unwilling to allow such a man to cause more pain, Ajani set out to track him down, traveling to the plane on which the artificer was last seen: Kaladesh.
+
+[Archived capture · 2016-12-14](https://web.archive.org/web/20161214153341id_/http://magic.wizards.com:80/en/story/planeswalkers/ajani-goldmane)
+
+</details>
+
+<details><summary>Biography · 2022-11-26</summary>
+
+Ajani is a leonin warrior who aids his allies with potent healing and protective powers. Known across the Multiverse as a noble hero and compassionate friend, Ajani devotes himself to protecting the weak and fighting against those who seek to oppress others. As a member of the Gatewatch, Ajani often provides mentorship to his fellow Planeswalkers, seeking to help them master their gifts and grow into their best selves.
+
+[Archived capture · 2022-11-26](https://web.archive.org/web/20221126123340id_/https://magic.wizards.com/en/story/ajani-goldmane-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

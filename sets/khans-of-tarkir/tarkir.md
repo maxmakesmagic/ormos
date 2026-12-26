@@ -8,7 +8,13 @@ source:
   sha256: 0092a896260ea79d643d9c235aeb3da86824a374ea6bc36d25a115479b1277fc
 aliases:
 - http://magic.wizards.com/en/story/planes/tarkir-present
+- http://magic.wizards.com:80/en/story/planes/tarkir-present
 - http://magic.wizards.com/node/325876
+- https://magic.wizards.com/en/story/planes/tarkir-present
+- http://magic.wizards.com/story/planes/tarkir-present
+- https://magic.wizards.com/story/planes/tarkir-present
+- https://magic.wizards.com/en/node/325876
+- https://magic.wizards.com/node/325876
 ---
 ![Tarkir](https://i.ormos.uk/a5/50/a550955bf36a0cb2a3d1e5a25831c6ad150f71d917794d2f61105ea04bd2779e.jpg)
 
@@ -24,7 +30,7 @@ For many years, the clans fought a war against the dragons for their own surviva
 
 Over a thousand years before the present day, the skies of Tarkir teem with dragons. They spawn from mighty elemental storms, fill the sky with their destructive breath, and terrorize the five warrior clans. The clans fight a war against the dragons for their own survival, hoping for some way to gain an advantage in the struggle.
 
-[LEARN MORE](/en/articles/uncategorised/undated/tarkirs-past)
+[LEARN MORE](/story/planes/tarkirs-past)
 
 ## CLANS
 
@@ -212,16 +218,16 @@ Travel back in time to a war-torn Tarkir where five clans clash with the mighty 
 
 ## Planes
 
-- [ALARA](/en/articles/uncategorised/undated/alara)
-- [DOMINARIA](/en/articles/uncategorised/undated/dominaria)
-- [FIORA](/en/articles/uncategorised/undated/fiora)
-- [INNISTRAD](/en/articles/uncategorised/undated/innistrad)
-- [KAMIGAWA](/en/articles/uncategorised/undated/kamigawa)
-- [LORWYN / SHADOWMOOR](/en/articles/uncategorised/undated/lorwyn-shadowmoor)
-- [MIRRODIN](/en/articles/uncategorised/undated/mirrodin)
-- [NEW PHYREXIA](/en/articles/uncategorised/undated/new-phyrexia)
-- [RAVNICA](/en/articles/uncategorised/undated/ravnica)
-- [SHANDALAR](/en/articles/uncategorised/undated/shandalar)
-- [TARKIR'S PAST](/en/articles/uncategorised/undated/tarkirs-past)
-- [THEROS](/en/articles/uncategorised/undated/theros)
-- [ZENDIKAR](/en/articles/uncategorised/undated/zendikar)
+- [ALARA](/story/planes/alara)
+- [DOMINARIA](/story/planes/dominaria)
+- [FIORA](/story/planes/fiora)
+- [INNISTRAD](/story/planes/innistrad)
+- [KAMIGAWA](/story/planes/kamigawa)
+- [LORWYN / SHADOWMOOR](/story/planes/lorwyn-shadowmoor)
+- [MIRRODIN](/story/planes/mirrodin)
+- [NEW PHYREXIA](/story/planes/new-phyrexia)
+- [RAVNICA](/story/planes/ravnica)
+- [SHANDALAR](/story/planes/shandalar)
+- [TARKIR'S PAST](/story/planes/tarkirs-past)
+- [THEROS](/story/planes/theros)
+- [ZENDIKAR](/story/planes/zendikar)

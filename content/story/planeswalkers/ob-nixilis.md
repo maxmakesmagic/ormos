@@ -8,6 +8,9 @@ published: null
 authors: []
 image: https://i.ormos.uk/3e/be/3ebeab2e88a822b01fd2beae0e7de03da8364c397a529dfc13ec36b07049ec56.jpg
 description: "A cruel, demonic Planeswalker, Ob Nixilis was drawn to Zendikar by its powerful mana, with which he hoped to break the curse that robbed him of his humanity. But when he arrived, another Planeswalker magically snuffed out his spark."
+source_aliases:
+- https://magic.wizards.com/en/story/ob-nixilis-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/ob-nixilis
 detected_lang: en
 metadata_evidence:
   title:
@@ -44,12 +47,31 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/ob-nixilis-planeswalker
+  wayback_url: https://web.archive.org/web/20221205122438id_/https://magic.wizards.com/en/story/ob-nixilis-planeswalker
+  captured_at: '2022-12-05T12:24:38+00:00'
+  sha256: a3d7af6fa165805d6d7a2a9dd40618d111903a6d4503fa077c7f71ab9e26e427
 ---
 > "Morality is just shorthand for the constraints of being powerless."
 
 ## Biography
 
 Centuries ago, Ob Nixilis was a ruthless human tyrant on a hellish plane of unending war. No tactics were too merciless—and no magic too dark—to secure his ascendancy. By the time he was forty years old, he had dominated the entire world. With nothing more to conquer, he was left without purpose…until his Planeswalker spark ignited. Infinite worlds opened to him, undreamed-of vistas just waiting to bow before the vast new power he had unlocked. Soon, however, he learned that there were others like him—other Planeswalkers—whose power and ambition equaled his own. To best these new rivals, Ob Nixilis would do what he had always done: betray any trust, commit any blasphemy, and pay any price for power. He thought himself invincible, but then he suffered a cruel defeat. He sought to seize the power of the legendary Chain Veil for himself, but instead suffered its curse, which stripped him of his humanity, transforming him into a monstrous demon. At last, he found a price he was not willing to pay. In search of a cure for this curse, he made his way to Zendikar, a world of powerful but unpredictable mana. Before he could begin to draw on this power, however, he was met by Zendikar's self-appointed protector—the Planeswalker Nahiri, the Lithomancer. As the creator of the hedrons that covered the plane and kept the Eldrazi in stasis, Nahiri kept watch over Zendikar to make sure no Planeswalkers' meddling would awaken the titans. And she bound Ob Nixilis with the same magic, placing a hedron in his skull and suppressing his Planeswalker spark. Trapped on Zendikar, powerless, Ob Nixilis became obsessed with recovering his spark and escaping his imprisonment. He schemed and scraped to acquire the relics he needed to unlock the merest fraction of the power he once wielded, nursing a fury toward Zendikar that grew over the course of centuries. Eventually, Nixilis began channeling dark magic even other demons feared. After years of plotting, he was finally able to remove the hedron that bound him to the plane. Now, Ob Nixilis is unshackled, and he's directing his energies toward his next goal: rekindling his spark.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-05</summary>
+
+As a human, Ob Nixilis was a warlord obsessed with conquest. In his pursuit of power, an ancient magical artifact transformed him into a demon. Although he initially sought to remove the curse, he eventually embraced his new form and the power it gave him. Although he has conquered many worlds over his long life, he grows bored quickly and is often seeking a new conquest. Ob Nixilis wields deadly magic that saps the life force of his enemies to enhance his own abilities—yet another way he claims dominion over others.
+
+[Archived capture · 2022-12-05](https://web.archive.org/web/20221205122438id_/https://magic.wizards.com/en/story/ob-nixilis-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

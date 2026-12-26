@@ -83,7 +83,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 A worldwide cityscape of grand halls, decrepit slums, and ancient ruins. Looming over it all presides the vast—and vastly powerful—City of Ravnica.
 
-[READ MORE](/en/articles/uncategorised/undated/ravnica)
+[READ MORE](/story/planes/ravnica)
 
 ## MECHANICS
 

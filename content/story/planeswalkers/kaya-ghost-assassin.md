@@ -8,6 +8,7 @@ published: null
 authors: []
 source_aliases:
 - http://magic.wizards.com/en/node/1034451
+- https://magic.wizards.com/en/story/kaya-planeswalker
 image: https://i.ormos.uk/0d/3f/0d3f43d36ecba1644c1c3e370b30771629c15f5fa2186e2245c14b07ece0cd87.jpg
 detected_lang: en
 metadata_evidence:
@@ -33,6 +34,15 @@ archive_source:
   captured_at: '2016-08-27 12:50:44+00'
   template: drupal
   sha256: 835b67780867bf99cad5b150660b1d042c95f9bcb9f37d228e047cef246c9987
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/planeswalkers/kaya-ghost-assassin
+  wayback_url: https://web.archive.org/web/20171123153253id_/https://magic.wizards.com/en/story/planeswalkers/kaya-ghost-assassin
+  captured_at: '2017-11-23T15:32:53+00:00'
+  sha256: edfb1c79c5daf2ad9b54c9acfbb4f5711544a288e79af86968d8d376ea753e86
+- url: https://magic.wizards.com/en/story/kaya-planeswalker
+  wayback_url: https://web.archive.org/web/20221203221153id_/https://magic.wizards.com/en/story/kaya-planeswalker
+  captured_at: '2022-12-03T22:11:53+00:00'
+  sha256: ec73638870c48ed7fdf30f432dbb071f3497abb9c8a773e388ab929ee57f2c10
 ---
 ## Biography
 
@@ -41,6 +51,34 @@ A confident, roguish duelist with a mysterious past, Kaya has the ability to bec
 Kaya is a firm believer that life is for the living. The living should make the most of their lives and pursue what they want while they've still got time, and find their own peace before death. If you die with unfinished business, well, that's probably your fault. And if it's not...perhaps she could help you...for a price.
 
 In Paliano, she accepted a contract from Marchesa to assassinate the city's previous sovereign, King Brago. Her actions catapulted Marchesa to power and caused the current chaos in the city—but also opened the way for others to make their claims to their throne and shake up the Paliano's ancient political order.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Kaya Cassir · 2022-12-03</summary>
+
+Kaya is an unconventional assassin for hire who kills ghosts for a living. She can phase her body into the spirit realm, allowing her to pass through solid objects and interact with ethereal beings. Though Kaya claims money is all that matters to her, she never takes a contract unless she believes the target deserves their fate. Kaya loves the freedom of being a Planeswalker and avoids commitments that tie her down. Yet no matter how often she tries to walk away from other peoples’ problems, her penchant for grudging heroism always ends up drawing her back in.
+
+[Archived capture · 2022-12-03](https://web.archive.org/web/20221203221153id_/https://magic.wizards.com/en/story/kaya-planeswalker)
+
+</details>
+
+<details><summary>More from the 2017-11-23 profile</summary>
+
+### PLANES VISITED
+
+#### FIORA
+
+Fiora is a world of political intrigue, where government factions vie for power and hope to control Paliano, the High City. Despite its scenic vistas, Fiora is one of the most dangerous planes a Planeswalker can visit.
+
+[READ MORE](/story/planes/fiora)
+
+[Archived capture · 2017-11-23](https://web.archive.org/web/20171123153253id_/https://magic.wizards.com/en/story/planeswalkers/kaya-ghost-assassin)
+
+</details>
+
+</section>
 
 <section id="gallery">
 

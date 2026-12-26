@@ -10,6 +10,8 @@ image: https://i.ormos.uk/31/8f/318fa0404363e4a26f0ca967f0d59c9d1b829a593d5db874
 description: "A mechanical savant, Venser relies on artifact making and teleportation to guide his travels, satisfying his insatiable intellect along the way."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/venser
+- https://magic.wizards.com/en/story/planeswalkers/venser
+- https://magic.wizards.com/en/story/venser-planeswalker
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,11 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/venser-planeswalker
+  wayback_url: https://web.archive.org/web/20221203230010id_/https://magic.wizards.com/en/story/venser-planeswalker
+  captured_at: '2022-12-03T23:00:10+00:00'
+  sha256: 4acb70a8180e2de7a54628f965d41b4197c7eb2bd133e1146daa024d8db77f67
 ---
 > "Two magi could trade spells all day and never crown a victor. The real battle is not one of power but of will. If your confidence breaks, so too shall you."
 
@@ -60,6 +67,20 @@ The Planeswalker Teferi sought out Venser’s help and used his devices to rapid
 Venser’s talent at teleportation eventually ignited his spark, making him a Planeswalker and giving him direct access to the planes beyond the boundaries of Dominaria.
 
 Relying on his knowledge of artifice and teleportation, Venser now travels the universe, satisfying his boundless curiosity of all things mechanical along the way.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-03</summary>
+
+Venser is a brilliant inventor able to think fast on his feet. He wields blue and white magic, building unique and powerful artifacts with an emphasis on teleportation. Venser’s talent eventually ignited his spark, making him a Planeswalker and giving him direct access to the planes beyond the boundaries of Dominaria. Relying on his knowledge of artifice and teleportation, Venser now travels the universe, satisfying his boundless curiosity of all things mechanical along the way.
+
+[Archived capture · 2022-12-03](https://web.archive.org/web/20221203230010id_/https://magic.wizards.com/en/story/venser-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

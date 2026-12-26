@@ -28,6 +28,7 @@ from .html import (
     MINISITES_ROUTE,
     PODCAST_ROUTE,
     SETS_ROUTE,
+    STORY_DIRECTORIES,
     render_page,
 )
 from .media_links import MEDIA_NOT_FOUND_ROUTE, MEDIA_NOT_FOUND_SCRIPT, MediaLinks
@@ -190,9 +191,12 @@ class ArchiveBuilder:
             if sealed_paths:
                 copytree(ASSETS / "sealed-deck", site.output / "assets/sealed-deck")
             minisites = site.standalone_pages(source / "sites", media_links, card_links)
-            if (content / "story/planeswalkers.md").is_file():
-                minisites.append(("/story/planeswalkers", "Planeswalkers"))
-                minisites.sort()
+            minisites.extend(
+                (entry.path, entry.title)
+                for entry in site.entries.values()
+                if entry.kind == "story" and entry.path in STORY_DIRECTORIES
+            )
+            minisites.sort()
             collection.write(site, media_links, card_links)
             site.navigation(
                 library,

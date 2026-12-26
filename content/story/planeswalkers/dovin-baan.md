@@ -8,6 +8,7 @@ published: null
 authors: []
 source_aliases:
 - http://magic.wizards.com/en/node/1051201
+- https://magic.wizards.com/en/story/dovin-baan-planeswalker
 image: https://i.ormos.uk/c4/a6/c4a643fe217891f2bc1c59ea4a5004148d0b11a43e639ffd22f8d1eb9af1d028.jpg
 detected_lang: en
 metadata_evidence:
@@ -32,6 +33,11 @@ archive_source:
   captured_at: '2016-09-01 17:09:18+00'
   template: drupal
   sha256: 95c2b07ac76e171d1b3da331eef7521a415dfa612b81a4a1a1fa76d2f403da3b
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/dovin-baan-planeswalker
+  wayback_url: https://web.archive.org/web/20221206200656id_/https://magic.wizards.com/en/story/dovin-baan-planeswalker
+  captured_at: '2022-12-06T20:06:56+00:00'
+  sha256: fac072c4ec80211a08d437aa242cd450982c8b624f501f19a6ec6c363830cae2
 ---
 ## Biography
 
@@ -40,6 +46,20 @@ Kaladesh's vedalken subscribe to the philosophy that nothing is perfect-and noth
 Dovin's talents earned him notice by Ghirapur's governing body, the Consulate, and landed him on the fast-track to a high-ranking position as Senior Inspector. Now, the vast majority of new Consulate inventions are funneled through him. Each design must pass his discerning evaluation before being cleared for mass-market production. He sets the standard for safety and quality, and his vigilant oversight has led to a reduction of consumer injuries, a decrease in the number of recalls, and a rise in general satisfaction with Consulate products.
 
 His admirable success made him the obvious candidate to serve as inspector of the highly anticipated Inventors' Fair, a month-long event to be held in Ghirapur that is expected to draw inventors and fans from across the world. In the preparations leading up to the event, Dovin mitigated hundreds of hazards-in the structural integrity of new architecture, the curves of race-tracks, and the sharpness of ribbon edges. And he crafted a plan to significantly reduce the risk of gremlin infestation. But when he came up against an unexpected and unpredictable renegade threat, he found he did not have the resources to manage it-at least not on Kaladesh. He turned to his powers as a Planeswalker and requested the aid of the Gatewatch: a group of other Planeswalkers whose oath to keep the planes of the Multiverse safe aligned with his own principles.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-06</summary>
+
+Dovin can clearly see the flaws in any system or machine and predict with startling accuracy exactly how and when it will fail. He frequently uses his powers to worm his way into positons of authority where his will can be done.
+
+[Archived capture · 2022-12-06](https://web.archive.org/web/20221206200656id_/https://magic.wizards.com/en/story/dovin-baan-planeswalker)
+
+</details>
+
+</section>
 
 <section id="planes">
 

@@ -10,6 +10,8 @@ image: https://i.ormos.uk/6e/e2/6ee2411c6e10f7f0ab370d63e74c4cb746388685f5d465c4
 description: "Elder dragon and tyrant of worlds, Nicol Bolas is one of the oldest known beings in the Multiverse. His malevolence is matched only by his boundless intellect."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/nicol-bolas
+- https://magic.wizards.com/en/story/nicol-bolas-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/nicol-bolas
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,15 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/planeswalkers/nicol-bolas
+  wayback_url: https://web.archive.org/web/20171026133059id_/https://magic.wizards.com/en/story/planeswalkers/nicol-bolas
+  captured_at: '2017-10-26T13:30:59+00:00'
+  sha256: 39d9f742729f7fa05763cfb9567cc01047a2fe6b6fab64de7fadc00242532af1
+- url: https://magic.wizards.com/en/story/nicol-bolas-planeswalker
+  wayback_url: https://web.archive.org/web/20221208035503id_/https://magic.wizards.com/en/story/nicol-bolas-planeswalker
+  captured_at: '2022-12-08T03:55:03+00:00'
+  sha256: 7e26b5cd30c7f48ae2c9b086b2915d4eafd3c1aabdb3e04da762235df23fb015
 ---
 > "Birth and death are both reversible."
 
@@ -64,6 +75,34 @@ In fact, he had already begun plotting his next scheme for power. His “suitabl
 Why? His obsessive need to regain the godlike powers he had before The Mending. Back then, Planeswalkers were ageless shapeshifters whose supremacy was limited only by their experience and knowledge.
 
 This elder dragon had that power torn away from him, and he will go to any lengths to get it back. For Nicol Bolas, all the power in the universe is not enough.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-08</summary>
+
+A 25,000-year-old dragon, Nicol Bolas poses a greater threat to the Multiverse than almost any other creature alive. In addition to his natural draconic strength, Bolas also possesses extensive magical abilities. Yet neither his physical might nor his magical prowess compare to the power of his intellect. A schemer of extraordinary depth, Bolas’ machinations have touched countless planes and the seeds of his elaborate plots sometimes lie dormant for decades before they come to fruition.
+
+[Archived capture · 2022-12-08](https://web.archive.org/web/20221208035503id_/https://magic.wizards.com/en/story/nicol-bolas-planeswalker)
+
+</details>
+
+<details><summary>More from the 2017-10-26 profile</summary>
+
+### PLANES VISITED
+
+#### AMONKHET
+
+Five deadly trials await the people of this plane as they hope for a glorious death—and eternal glory in the afterlife. But their true fate lies in the hands of the sinister Nicol Bolas.
+
+[READ MORE](/story/planes/amonkhet)
+
+[Archived capture · 2017-10-26](https://web.archive.org/web/20171026133059id_/https://magic.wizards.com/en/story/planeswalkers/nicol-bolas)
+
+</details>
+
+</section>
 
 <section id="cards">
 

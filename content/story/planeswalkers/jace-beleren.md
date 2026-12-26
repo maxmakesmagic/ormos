@@ -10,6 +10,8 @@ image: https://i.ormos.uk/47/83/478302d3572bd9e630b475b6d7de624631d482aac9274224
 description: "Brilliant, curious, and always in control, Jace is a master of mental magic: spells of illusion, deception, and mind reading. An adept analyst, he has an optimized plan (and a backup plan) for every situation."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/jace-beleren
+- https://magic.wizards.com/en/story/jace-beleren-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/jace-beleren
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,27 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/jace-beleren
+  wayback_url: https://web.archive.org/web/20140623021537id_/http://magic.wizards.com:80/en/story/planeswalkers/jace-beleren
+  captured_at: '2014-06-23T02:15:37+00:00'
+  sha256: 7ec4bfb3c0bd672cab75a172f176fbc166493d6f980aea1573ab90b84aa923fd
+- url: http://magic.wizards.com:80/en/story/planeswalkers/jace-beleren
+  wayback_url: https://web.archive.org/web/20151226132938id_/http://magic.wizards.com:80/en/story/planeswalkers/jace-beleren
+  captured_at: '2015-12-26T13:29:38+00:00'
+  sha256: 4100d28bf44b9f39819054d255f2b6f534546f7768857455e363b3341d0156a3
+- url: http://magic.wizards.com:80/en/story/planeswalkers/jace-beleren
+  wayback_url: https://web.archive.org/web/20161204220033id_/http://magic.wizards.com:80/en/story/planeswalkers/jace-beleren
+  captured_at: '2016-12-04T22:00:33+00:00'
+  sha256: 387a60396a64d53817c09ad121b0c6bf762ae7bd3b7b2cfe979950d41bff297f
+- url: http://magic.wizards.com:80/en/story/planeswalkers/jace-beleren
+  wayback_url: https://web.archive.org/web/20170819044259id_/http://magic.wizards.com:80/en/story/planeswalkers/jace-beleren
+  captured_at: '2017-08-19T04:42:59+00:00'
+  sha256: ef7a99b33ec845ee5679c6150911c58060369d6b848c96f7653dd2a12ab6f7e5
+- url: https://magic.wizards.com/en/story/jace-beleren-planeswalker
+  wayback_url: https://web.archive.org/web/20221205141127id_/https://magic.wizards.com/en/story/jace-beleren-planeswalker
+  captured_at: '2022-12-05T14:11:27+00:00'
+  sha256: f7c4a069b42a48c92bdc6afc1948bed343eecdb55f96eb47a4ee630f2002c33f
 ---
 > "It's good to learn from your failures, but I prefer to learn from the failures of others."
 
@@ -62,6 +85,76 @@ Jace's absence of memory now fuels his insatiable appetite for knowledge and tru
 After aiding in the defeat of two of the Eldrazi titans on Zendikar, Jace took an oath to keep watch over the planes of the Multiverse as part of the Gatewatch. The Gatewatch offers him the opportunity to think and act on a larger scale, which intrigues him as a mental challenge in addition to appealing to his sense of responsibility. Jace can't walk away from an unsolved mystery. He believes everything that exists can be understood, and he dreams of one day knowing everything there is to know.
 
 On Zendikar, he learned the history of the Eldrazi from Ugin, the Spirit Dragon, and he burned with the desire to know more about them—which brought him to Innistrad in search of Sorin Markov. His visit to the plane is complicated by his relationship with Liliana Vess, who has a close connection to Innistrad. Given their past romance, he is attracted to her and cares about her, but he doesn't trust her at all.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2014-06-23</summary>
+
+Jace wields blue mental magic: spells of illusion, deception, and mind reading. With nearly unlimited access to knowledge comes the temptation of power …
+
+Curiosity has always gotten the better of Jace Beleren. As a magical prodigy, he delved into lessons of sorcery deeper than his fellow students, succeeding to the point that even his instructors were suspicious.
+
+As a specialist in mind magic, he can gaze into the minds of others, discovering even closely guarded secrets. This has led him down dangerous paths more than once, and as a Planeswalker, there’s a whole multiverse of secrets to discover.
+
+His skills in illusion, mind reading, and even memory modification have flourished during his travels, giving him ever broader access to the hidden knowledge he craves.
+
+On a return trip to Ravnica, Jace honed his abilities as a mind mage while working for the interplanar organization Infinite Consortium. With Ravnica’s ten guilds back in power, guild intrigue has reached new heights. Jace suspects a deep conspiracy involving the dragon Niv-Mizzet—a plot with secrets so dangerous that Jace's mind magic might get him into more trouble than even he can handle.
+
+[Archived capture · 2014-06-23](https://web.archive.org/web/20140623021537id_/http://magic.wizards.com:80/en/story/planeswalkers/jace-beleren)
+
+</details>
+
+<details><summary>Biography · 2015-12-26</summary>
+
+Brilliant, curious, and always in control, Jace is a master of mental magic: spells of illusion, deception, and mind reading. His powers allow him to manipulate enemy mages by countering their own magic or using their spells against them. An adept analyst, he has an optimized plan (and a backup plan) for every situation.
+
+Growing up as a magical prodigy on his home plane, Jace Beleren sought out the training of the mysterious sphinx Alhammarret. Under the sphinx's training, Jace learned to control his abilities. However, when Jace discovered that Alhammarret had been using him for political manipulations, he confronted his master in a fierce mental battle. The battle badly damaged Jace's memories and caused him excruciating pain. This distress ignited his Planeswalker spark, tearing him away from his home plane. Jace awoke on Ravnica, his memories shattered and his former identity forgotten. Jace's absence of memory now fuels his insatiable appetite for knowledge and truth. His need to uncover and understand the unknown has lead him to Zendikar and back to Ravnica, where he solved his greatest puzzle yet: the Implicit Maze. His achievements earned him the title of Ravnica's Living Guildpact, where he serves as the magically empowered arbiter between the city's many guilds.
+
+Although his title binds him to Ravnica, Jace can't help but wonder about what mysteries beckon. There are many unanswered questions in the Multiverse, but those are Jace's favorite kind.
+
+[Archived capture · 2015-12-26](https://web.archive.org/web/20151226132938id_/http://magic.wizards.com:80/en/story/planeswalkers/jace-beleren)
+
+</details>
+
+<details><summary>Biography · 2022-12-05</summary>
+
+Jace Beleren may be the most talented mind mage in the Multiverse. Able to read thoughts, erase memories, induce sleep, and immerse others within illusions, he is a strategic genius of exceptional intelligence and insatiable curiosity. For many years, Jace had no memory of his childhood. Although those memories are now restored, the search to discover his past left him with a fascination for mysteries and puzzles. It also made him cautious, guarded, and at times frustratingly cerebral. Jace could easily read the true intentions of those around him, but he recognizes that doing so would erode the trust of his friends and rob him of the genuine connection he desires.
+
+[Archived capture · 2022-12-05](https://web.archive.org/web/20221205141127id_/https://magic.wizards.com/en/story/jace-beleren-planeswalker)
+
+</details>
+
+<details><summary>More from the 2016-12-04 profile</summary>
+
+### PLANES VISITED
+
+#### KALADESH
+
+On this vibrant plane, aether powers thousands of brilliant inventions from clockwork automatons to massive airships. Genius inventors have come from all over the world to compete at the Inventors' Fair. Who will most impress the mysterious Head Judge?
+
+[READ MORE](/story/planes/kaladesh)
+
+[Archived capture · 2016-12-04](https://web.archive.org/web/20161204220033id_/http://magic.wizards.com:80/en/story/planeswalkers/jace-beleren)
+
+</details>
+
+<details><summary>More from the 2017-08-19 profile</summary>
+
+### PLANES VISITED
+
+#### AMONKHET
+
+Five deadly trials await the people of this plane as they hope for a glorious death—and eternal glory in the afterlife. But their true fate lies in the hands of the sinister Nicol Bolas.
+
+[READ MORE](/story/planes/amonkhet)
+
+[Archived capture · 2017-08-19](https://web.archive.org/web/20170819044259id_/http://magic.wizards.com:80/en/story/planeswalkers/jace-beleren)
+
+</details>
+
+</section>
 
 <section id="cards">
 

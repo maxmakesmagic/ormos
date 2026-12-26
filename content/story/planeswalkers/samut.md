@@ -8,6 +8,7 @@ published: null
 authors: []
 source_aliases:
 - http://magic.wizards.com/en/node/1180091
+- https://magic.wizards.com/en/story/samut-planeswalker
 image: https://i.ormos.uk/ea/24/ea24a3b06a346b619cb68082729232853dfc2f34fd90614d8e49270608462b7b.jpg
 detected_lang: en
 metadata_evidence:
@@ -32,6 +33,11 @@ archive_source:
   captured_at: '2017-07-20 13:21:49+00'
   template: drupal
   sha256: cae0a3d37650636c09c344ddc9796765fb11237f5641a43df041457a82a155f2
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/samut-planeswalker
+  wayback_url: https://web.archive.org/web/20221205220136id_/https://magic.wizards.com/en/story/samut-planeswalker
+  captured_at: '2022-12-05T22:01:36+00:00'
+  sha256: 0b2cae2bf971dd2296d3e7c95c9c6c159a0acd375889ea595097ef5848aca913
 ---
 ## Biography
 

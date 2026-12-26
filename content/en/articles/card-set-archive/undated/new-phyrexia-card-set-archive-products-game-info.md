@@ -116,7 +116,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 Once known as Mirrodin, the metallic plane has since been transformed by the vile Phyrexian corruption. Its natives fought and lost the war for their world, and now struggle to survive each day.
 
-[READ MORE](/en/articles/uncategorised/undated/new-phyrexia)
+[READ MORE](/story/planes/new-phyrexia)
 
 ## MECHANICS
 

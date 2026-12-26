@@ -8,6 +8,7 @@ published: null
 authors: []
 source_aliases:
 - https://magic.wizards.com/en/node/1316241
+- https://magic.wizards.com/en/story/vivien-reid-planeswalker
 image: https://i.ormos.uk/17/77/1777cb9797dc6f3cfeafc122e7d0a321a9d69864d890e420f5286b2564ced51f.jpg
 detected_lang: en
 metadata_evidence:
@@ -32,6 +33,11 @@ archive_source:
   captured_at: '2018-08-10 04:38:06+00'
   template: drupal
   sha256: 21ddd8d8889f07dd3109740b4d11e7339449e3e794d5f00106fe79157a31a05f
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/vivien-reid-planeswalker
+  wayback_url: https://web.archive.org/web/20221209222154id_/https://magic.wizards.com/en/story/vivien-reid-planeswalker
+  captured_at: '2022-12-09T22:21:54+00:00'
+  sha256: 52e71fe597ab25d927088bcedea7c215d3efdefcc084dee14b33f65df5d89740
 ---
 ## Biography
 
@@ -42,6 +48,20 @@ Nicol Bolas took an interest in the Nura and their innovations, and though its a
 In her early days as a Planeswalker, Vivien struggled to understand the Arkbow, which seemed to have a life of its own. At first, the creatures called through the bow were weakly incorporeal–ferocious but dim, ghostly versions of themselves. But as Vivien traveled to new planes, encountered new creatures, and added them to her menagerie, the Arkbow grew in power. Soon she could call the magical spirit forms of creatures from myriad planes, beasts greater than anything that had ever lived on Skalla.
 
 Now an experienced interplanar wanderer, Vivien has a new mission: destroy the cancer of civilization. Skalla's fate solidified her belief that either you stand with her-or you are her enemy. She wields a weapon of immense predatory power that intensifies with each passing day. One day soon-against the perfect enemy-she will unleash its awesome power and restore the natural order to the Multiverse.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-09</summary>
+
+Vivien Reid is a magical archer who wants to honor the lessons of her home plane. She is the last survivor of Skalla, a plane where advocates of progress and guardians of nature failed to find balance. She works tirelessly to ensure that her peoples’ mistakes are not repeated elsewhere in the Multiverse. She considers herself a conservationist and has a strong connection to wild animals. Her magical weapon, the Arkbow, is able to preserve the life force of dying beasts and summon powerful spirit incarnations to do battle.
+
+[Archived capture · 2022-12-09](https://web.archive.org/web/20221209222154id_/https://magic.wizards.com/en/story/vivien-reid-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

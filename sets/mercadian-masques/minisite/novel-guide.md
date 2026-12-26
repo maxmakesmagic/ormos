@@ -7,6 +7,7 @@ source:
   capture_id: 3678706
   sha256: 6817d356201c531135cf75cd1fba4901f09bc2d3a72fdb1fefd7a0106365243c
 aliases:
+- http://www.wizards.com/magic/expert/mercadianmasques/story1.asp
 - http://www.wizards.com/magic/expert/MercadianMasques/story1.asp
 sections:
   page-2:

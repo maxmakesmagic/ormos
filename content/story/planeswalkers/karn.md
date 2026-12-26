@@ -10,6 +10,8 @@ image: https://i.ormos.uk/fb/7c/fb7c59498027b8c9fe2b7b19cf488a46cbd531d808545888
 description: "Planeswalker Urza created the golem Karn as a weapon and artifact. A Planeswalker himself, Karn has built—and is now trying to save—the metal world of Argentum, which has been contaminated and corrupted."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/karn
+- https://magic.wizards.com/en/story/karn-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/karn
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,15 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/planeswalkers/karn
+  wayback_url: https://web.archive.org/web/20180822103635id_/https://magic.wizards.com/en/story/planeswalkers/karn
+  captured_at: '2018-08-22T10:36:35+00:00'
+  sha256: af0b64b48a2644c067a18c6975f5e9724b6a1b6aba3f669e7e9d5266beed9138
+- url: https://magic.wizards.com/en/story/karn-planeswalker
+  wayback_url: https://web.archive.org/web/20221208035351id_/https://magic.wizards.com/en/story/karn-planeswalker
+  captured_at: '2022-12-08T03:53:51+00:00'
+  sha256: 6c00a125b490aea538827ff3f668d486f52afdc009bc140d08c430fefcca6f70
 ---
 > "One cannot cleanse the wounds of failure."
 
@@ -62,6 +73,38 @@ During Dominaria's temporal crisis, Karn allied with Jhoira and the Planeswalker
 The Planeswalker Koth sought allies to help save Mirrodin, his native world. He recruited Elspeth Tirel as well as Karn's friend Venser. When the trio arrived, they found the plane poisoned beyond saving. To help prevent the corruption from spread to other worlds, Venser sacrificed himself, giving Karn his immunity to the contagion.
 
 Grief-stricken by the fate of Argentum and the death of his friend, Karn travels the universe, retracing his steps to find the contagion’s source and finally defeat it.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2018-08-22</summary>
+
+The Planeswalker Urza created Karn as a war weapon. But he’s had many other purposes to serve. Able to control all five colors of mana, this silver golem is a time-travelling Planeswalker, powerful artifact, world builder, and unstoppable ally.
+
+Karn was the first artifact of the Legacy, a collection of objects whose arcane might could be used against Phyrexia, an artificial, all-mechanical plane. Decades later, when Phyrexia invaded the plane of Dominaria, Karn fulfilled his destiny, joining with the other artifacts of the Legacy to destroy Phyrexia's Father of Machines. At that moment, Karn became a Planeswalker, inheriting the spark from his creator.
+
+Karn then created a plane of his own: a metal world called Argentum. While Karn was off exploring the universe, a contagion took hold, reshaping the plane and corrupting the mind of the Warden that Karn created to watch over it.
+
+During Dominaria's temporal crisis, Karn allied with Jhoira and the Planeswalkers Teferi and Venser to prevent time itself from collapsing. In the process, he became susceptible to the contagion on his created planet. His mind addled and broken by the corruption, Karn escaped to Mirrodin, where we was hailed as the next Father of Machines by the new Phyrexians.
+
+The Planeswalker Koth sought allies to help save Mirrodin, his native world. He recruited Elspeth Tirel as well as Karn's friend Venser. When the trio arrived, they found the plane poisoned beyond saving. To help prevent the corruption from spread to other worlds, Venser sacrificed himself, giving Karn his immunity to the contagion.
+
+Grief-stricken by the fate of Argentum and the death of his friend, Karn has traveled to Dominaria, retracing the ancient steps of his maker to find a solution to the Phyrexian menace once and for all.
+
+[Archived capture · 2018-08-22](https://web.archive.org/web/20180822103635id_/https://magic.wizards.com/en/story/planeswalkers/karn)
+
+</details>
+
+<details><summary>Biography · 2022-12-08</summary>
+
+Karn is a sentient, silver golem who has near-complete mastery over artifacts. He can understand most technological devices with a single touch, and quickly create artifacts or automatons without the need for components or materials. Created over 1200 years ago by the Planeswalker Urza, Karn’s existence was defined for centuries by whatever “purpose” his father assigned to him. After finding true friends, saving the Multiverse, and becoming a Planeswalker, Karn set off to create his own legacy. He created his own world, becoming the “father” to an entire plane. Tragically, and through his own accidental actions, that world became twisted by the influence of Phyrexia. Determined to prevent the Phyrexians from usurping his legacy, Karn will stop at nothing until they are destroyed.
+
+[Archived capture · 2022-12-08](https://web.archive.org/web/20221208035351id_/https://magic.wizards.com/en/story/karn-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

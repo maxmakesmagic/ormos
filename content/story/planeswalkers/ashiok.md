@@ -8,6 +8,9 @@ published: null
 authors: []
 image: https://i.ormos.uk/2d/7b/2d7bef9f6fbd99705e12fc6a577d163b8277d1a1bf8c2aa52073480bfc144835.jpg
 description: "Ashiok terrorizes foes with their darkest, most closely guarded nightmares. Ashiok delights in fear mongering and reducing superior beings to quaking cowards."
+source_aliases:
+- https://magic.wizards.com/en/story/ashiok-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/ashiok
 detected_lang: en
 metadata_evidence:
   title:
@@ -44,6 +47,15 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/ashiok
+  wayback_url: https://web.archive.org/web/20161205020905id_/http://magic.wizards.com:80/en/story/planeswalkers/ashiok
+  captured_at: '2016-12-05T02:09:05+00:00'
+  sha256: 6177de7b5a029a5fbb20072b920171f3fdfa611381e7ff4b285b4875d847427a
+- url: https://magic.wizards.com/en/story/ashiok-planeswalker
+  wayback_url: https://web.archive.org/web/20221209001349id_/https://magic.wizards.com/en/story/ashiok-planeswalker
+  captured_at: '2022-12-09T00:13:49+00:00'
+  sha256: 98fb7b31be52aaa3124a3e1ae8a81f0249bb1d2abe350532afd8bb498f6d08fb
 ---
 > "Every nightmare is a caged bird that yearns to be set free."
 
@@ -56,6 +68,34 @@ Because all sentient beings feel fear, Ashiok believes this power is the great e
 Once Ashiok's Planeswalker spark ignited, it was discovered that in addition to culling the nightmares of others, Ashiok could also make their fears manifest in reality. As such, Ashiok embodies the role of a dark engineer, constructing twisted architectures of torment and sorrow. The dread vapors that emanate from Ashiok are an extension of this magic, enabling easy access and manipulation of the fears of those they enshroud.
 
 Ashiok now travels the Multiverse in search of designs for the perfect embodiment of fear. In this search, Ashiok came to Theros, where dreams seem more vibrant than the other planes Ashiok has visited.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-09</summary>
+
+Ashiok is an elegant being of nightmare who draws on fear, creating twisted physical manifestations of each victim's darkest dreams. Ashiok's motives and origin are unknown, but most who encounter this sinister entity quickly conclude that some mysteries are better left untouched.
+
+[Archived capture · 2022-12-09](https://web.archive.org/web/20221209001349id_/https://magic.wizards.com/en/story/ashiok-planeswalker)
+
+</details>
+
+<details><summary>More from the 2016-12-05 profile</summary>
+
+### PLANESWALKER ALLIES AND ENEMIES
+
+#### DACK FAYDEN
+
+Dack Fayden is the self-proclaimed "greatest thief in the Multiverse." Using his skills in psychometry and deception magic, Dack is able to find anyone or anything in the Multiverse, but searching for his next great challenge puts him at odds with locals and law enforcement every step of the way.
+
+[LEARN MORE](/story/planeswalkers/dack-fayden)
+
+[Archived capture · 2016-12-05](https://web.archive.org/web/20161205020905id_/http://magic.wizards.com:80/en/story/planeswalkers/ashiok)
+
+</details>
+
+</section>
 
 <section id="cards">
 

@@ -10,6 +10,8 @@ image: https://i.ormos.uk/65/cb/65cba8af67045a538014b513c6175200d430aeef88946a62
 description: "This self-sufficient orphan trusts creatures more than authority. Rather than slaying beasts, as many Gruul warriors do, he summons and controls them."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/domri-rade
+- https://magic.wizards.com/en/story/domri-rade-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/domri-rade
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,11 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/domri-rade-planeswalker
+  wayback_url: https://web.archive.org/web/20221209230828id_/https://magic.wizards.com/en/story/domri-rade-planeswalker
+  captured_at: '2022-12-09T23:08:28+00:00'
+  sha256: 47180fcaf07f74c4f55009b9d723b044183aec5bc82db48565b94e37151fabf2
 ---
 ## Biography
 
@@ -56,6 +63,20 @@ Native to the plane of Ravnica, Domri was orphaned to the broken streets and dec
 Domri’s affinity for wild creatures grew out of his natural distrust of rules, hierarchies, and authority figures. While he has little talent in hunting and slaying beasts as many Gruul warriors do, he can weave magic that summons, commands, and enhances these beasts. He proved his mettle in combat by spurring a herd of ragebeasts to defend his home turf, nearly singlehandedly destroying an Orzhov procession that sought to exploit the denizens of the region. After the battle, Borborygmos named him an honorary member of the Gruul Clans.
 
 Domri is now a Planeswalker, but he still has much to learn. As his abilities grow, his restraint fades. Seeing that there are multiple planes has made him even more reckless about the state of his home world. He summons ever more monstrous creatures, revering ferocity over discipline, never curbing his rash impulses.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-09</summary>
+
+Domri's affinity for wild creatures grew out of his natural distrust of rules, hierarchies, and authority figures. He can weave magic that summons, commands, and enhances these beasts. As leader of the Gruul on Ravnica, Domri revels in chaos and destruction.
+
+[Archived capture · 2022-12-09](https://web.archive.org/web/20221209230828id_/https://magic.wizards.com/en/story/domri-rade-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

@@ -83,4 +83,8 @@ render_recovery: []
 
 ![The Hunter and the Veil Part 2: Page 6](https://i.ormos.uk/a0/ab/a0ab13b562f224597dae5d5680578c709bd5607231f614d6c126c865415ee4b2.jpg)
 
- 
+<div class="archive-note">
+
+[All webcomics](/story/webcomics#the-hunter-and-the-veil) · [Part 1](/en/articles/feature/2008/07-30-the-hunter-and-the-veil-part-1) · **Part 2** · [Part 3](/en/articles/feature/2008/08-13-the-hunter-and-the-veil-part-3)
+
+</div>

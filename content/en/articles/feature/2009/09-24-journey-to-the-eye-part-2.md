@@ -91,4 +91,8 @@ render_recovery: []
 
 ![Journey to the Eye, Part 2: Page 8](https://i.ormos.uk/8e/8b/8e8b3e27beeafb165d0843e15b12047f0c323078bdcdaed87ab560bec35b8ea9.jpg)
 
- 
+<div class="archive-note">
+
+[All webcomics](/story/webcomics#journey-to-the-eye) · [Part 1](/en/articles/feature/2009/09-17-journey-to-the-eye-part-1) · **Part 2** · [Part 3](/en/articles/feature/2009/10-01-journey-to-the-eye-part-3)
+
+</div>

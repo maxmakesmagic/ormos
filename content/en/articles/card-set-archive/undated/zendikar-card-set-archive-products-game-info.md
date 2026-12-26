@@ -126,7 +126,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 
 This land of primal mana was lethal before its Eldrazi prisoners escaped. Now colossal predators from the Æther are devouring everything in their path.
 
-[READ MORE](/en/articles/uncategorised/undated/zendikar)
+[READ MORE](/story/planes/zendikar)
 
 ## MECHANICS
 

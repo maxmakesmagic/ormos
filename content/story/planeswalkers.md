@@ -8,6 +8,9 @@ published: null
 authors: []
 source_aliases:
 - http://magic.wizards.com/game-info/story/planeswalkers
+- https://magic.wizards.com/en/story/planeswalkers/
+- http://magic.wizards.com/content/planeswalkers
+- http://magic.wizards.com/en/story/planeswalkers
 detected_lang: en
 metadata_evidence:
   title:
@@ -304,15 +307,37 @@ MORE TO COME!
 
 ## Later profiles
 
+*   [![](https://i.ormos.uk/56/ff/56ffd57243e1ca7e7428d1b524ffa11f4d7cd152cec31d27011f4dcc40e83b28.jpg) Aminatou](/story/planeswalkers/aminatou)
 *   [![](https://i.ormos.uk/7f/15/7f1513ccec3887f245b9f282a270314575bcb1402147624687dcea9577471e71.jpg) Angrath](/story/planeswalkers/angrath)
+*   [![](https://i.ormos.uk/12/b2/12b2c6ee20a974c5422e1afa13116cdcd5342ee51ec5a4d613d1a45a70b46fd9.jpg) Basri Ket](/story/planeswalkers/basri-ket)
+*   [![](https://i.ormos.uk/3d/53/3d5393a496e34e7d17abf75bf459e0bdad8131b3f1bd2e34f02927dbe954a779.jpg) Calix](/story/planeswalkers/calix)
+*   [![](https://i.ormos.uk/29/68/296819f0dd49fa7ee8dca07abbefadd5c3224f62e884c233cd01d12469af2057.jpg) Dakkon Blackblade](/story/planeswalkers/dakkon-blackblade)
+*   [![](https://i.ormos.uk/3f/03/3f03d7e11a4975a6d7b503d629156c1e1d9d7e1a4d7644aa5ab26d06ceea24f6.jpg) Davriel Cane](/story/planeswalkers/davriel-cane)
 *   [![](https://i.ormos.uk/c4/a6/c4a643fe217891f2bc1c59ea4a5004148d0b11a43e639ffd22f8d1eb9af1d028.jpg) Dovin Baan](/story/planeswalkers/dovin-baan)
+*   [![](https://i.ormos.uk/b1/be/b1be4ad91ba2f2eb905a7d437f047073840c2ba61ca221d18a59284451e4bb43.jpg) Geyadrone Dihada](/story/planeswalkers/geyadrone-dihada)
+*   [![](https://i.ormos.uk/80/0d/800d0c462f0fe2f7ff861e9cd7ac8eaaeeb53cdd1f330b2a2f0080d1d49a39b0.jpg) Grist](/story/planeswalkers/grist)
 *   [![](https://i.ormos.uk/32/43/3243b0f48af14b42c78c9ec384ccbf249e616a40d90b4f131f345471aef0c6f7.jpg) HUATLI](/story/planeswalkers/huatli)
 *   [![](https://i.ormos.uk/a0/d3/a0d3ad62b84d83b2b532107bdfd39afe362efa45e22f042b87899fde750707f5.jpg) Jaya Ballard](/story/planeswalkers/jaya-ballard)
 *   [![](https://i.ormos.uk/f9/85/f985ef015979bbd3c598c439438278a5c8dc397bd255aad9f4e75bf043658022.jpg) JIANG YANGGU](/story/planeswalkers/jiang-yanggu)
+*   [![](https://i.ormos.uk/f0/9f/f09f5ca86e09b743f90c6924440dcd869355343e1c7a16df4a2cd39339ee4a98.jpg) Kaito Shizuki](/story/planeswalkers/kaito-shizuki)
+*   [![](https://i.ormos.uk/d4/03/d40398f69d3987804944e4434165a1d9a0fa6bc1ed29baaedd774ec55489f5a6.jpg) Kasmina](/story/planeswalkers/kasmina)
 *   [![](https://i.ormos.uk/0d/3f/0d3f43d36ecba1644c1c3e370b30771629c15f5fa2186e2245c14b07ece0cd87.jpg) Kaya, Ghost Assassin](/story/planeswalkers/kaya-ghost-assassin)
 *   [![](https://i.ormos.uk/b1/6e/b16e94f08ad02b52be5e5c7b4705e364b8e21016b31a6f63e58fa161f7188a7a.jpg) MU YANLING](/story/planeswalkers/mu-yanling)
+*   [![](https://i.ormos.uk/6a/2f/6a2f1c0eb77a701741d7187b014a6d510af0c10aae830e58f2a4c85a0206f275.jpg) Niko Aris](/story/planeswalkers/niko-aris)
+*   [![](https://i.ormos.uk/a1/2d/a12dfc77c39133cc34b679add40fccdd7168cb17514a1491e0070121a3fd57b6.jpg) Oko](/story/planeswalkers/oko)
+*   [![](https://i.ormos.uk/8f/b3/8fb3cc736811a03fb37de11b007300a566f2bbc37d31d5eb6ccb4c4eef7feca7.jpg) Rowan & Will Kenrith](/story/planeswalkers/rowan-will-kenrith)
+*   [![](https://i.ormos.uk/42/5b/425b1852cca5fa9966ff7927149bda76b06c41ee60b2db91a2436ebddc01e090.jpg) Rowan Kenrith](/story/planeswalkers/rowan-kenrith)
 *   [![](https://i.ormos.uk/85/f0/85f0eba3b1ce70b94b7f7ca0b92277406422a3f1ca40f60dc8ac843d640763ae.jpg) Saheeli](/story/planeswalkers/saheeli)
 *   [![](https://i.ormos.uk/ea/24/ea24a3b06a346b619cb68082729232853dfc2f34fd90614d8e49270608462b7b.jpg) Samut](/story/planeswalkers/samut)
+*   [![](https://i.ormos.uk/e8/34/e834f192a6f6308a6fd6c2506ea2aa1004124654375a3d18f89021ae8ec27e2d.jpg) Serra](/story/planeswalkers/serra)
+*   [![](https://i.ormos.uk/b3/7b/b37bf2711e8e501bcfa04e39fd99628831f27f7a84c3debca932e82cde1831a5.jpg) Tevesh Szat](/story/planeswalkers/tevesh-szat)
+*   [![](https://i.ormos.uk/49/dd/49ddf1a31c3cfa7e68d3833d903f930995decb0afd951104e7e194a082d4fb49.jpg) Teyo Verada](/story/planeswalkers/teyo-verada)
+*   [![](https://i.ormos.uk/f3/e8/f3e882fcca5cfc2b907b78166cec547ae45f6391e33ec0572b3f12b55bf464a7.jpg) The Wanderer](/story/planeswalkers/the-wanderer)
+*   [![](https://i.ormos.uk/3c/ac/3cac8bee9d0bf55d6238e9e6c9e9ac83596f0d4b8a08b56d41b02034031426aa.jpg) Tyvar Kell](/story/planeswalkers/tyvar-kell)
+*   [![](https://i.ormos.uk/91/51/915120be4b7d82c8cc351140901f889cdedd1ad1962ad6ede1549d562343ca3a.jpg) Urza](/story/planeswalkers/urza)
 *   [![](https://i.ormos.uk/17/77/1777cb9797dc6f3cfeafc122e7d0a321a9d69864d890e420f5286b2564ced51f.jpg) Vivien Reid](/story/planeswalkers/vivien-reid)
+*   [![](https://i.ormos.uk/df/76/df7646d21a57cff8d9557cc840ad7447ca3e94d789c706f054c480c54d215ba3.jpg) Will Kenrith](/story/planeswalkers/will-kenrith)
+*   [![](https://i.ormos.uk/88/5c/885c017edea0915ce071211a26d5fdf1700f792915d35c7e9f3103d0a4e3f4e8.jpg) Windgrace](/story/planeswalkers/windgrace)
+*   [![](https://i.ormos.uk/cf/80/cf80f053d2f7ec701e90f0a23eeaccb9507935592f390a47f62725aa73c93bf5.jpg) Wrenn](/story/planeswalkers/wrenn)
 
 </section>

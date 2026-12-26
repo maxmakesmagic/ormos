@@ -110,7 +110,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 A dark contagion is taking over this metal planet, breeding wave after wave of Phyrexian horrors. Will any Mirrans survive, or will this infection spread to planes beyond?
 
-[READ MORE](/en/articles/uncategorised/undated/mirrodin)
+[READ MORE](/story/planes/mirrodin)
 
 ## MECHANICS
 

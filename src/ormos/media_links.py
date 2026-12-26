@@ -236,6 +236,7 @@ class MediaLinks:
         cards: CardLinks | None = None,
         page: str = "",
         article_id: str = "",
+        citations: tuple[str, ...] = (),
     ) -> str:
         """Replace reviewed links and Gatherer images without changing their labels."""
         videos = self.video_pages.get(article_id)
@@ -250,7 +251,7 @@ class MediaLinks:
         ) or not (_WIZARDS.search(body) or (videos and MEDIA_ORIGIN in body)):
             return body
         return _ArchiveLinkRewriter(
-            self, body, cards, self.inline_images.get(page), videos
+            self, body, cards, self.inline_images.get(page), videos, citations
         ).rewrite()
 
 
@@ -262,10 +263,12 @@ class _ArchiveLinkRewriter(HTMLParser):
         cards: CardLinks | None,
         images: dict[str, str] | None,
         videos: dict[str, str] | None,
+        citations: tuple[str, ...],
     ) -> None:
         super().__init__(convert_charrefs=False)
         self.images = images
         self.videos = videos
+        self.citations = citations
         self.links = links
         self.cards = cards
         self.body = body
@@ -283,6 +286,10 @@ class _ArchiveLinkRewriter(HTMLParser):
             target = self.images.get(url) if self.images else None
             card = None
         else:
+            # A citation identifies a specific capture, even when the original
+            # Wizards URL now resolves to this same profile.
+            if url in self.citations:
+                return
             target, self.warn, card = self.links.resolve(url, self.cards)
             if self.videos and (video := self.videos.get(target or url)):
                 label = self.tag_offset + len(self.get_starttag_text() or "")

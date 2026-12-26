@@ -1,5 +1,7 @@
 ---
 label: Storybook
+aliases:
+- http://www.wizards.com/magic/expert/Urzas_Destiny/UD_Backstory.asp
 source:
   url: http://www.wizards.com/Magic/expert/Urzas_Destiny/UD_Backstory.asp
   wayback_url: https://web.archive.org/web/20000309033617/http://www.wizards.com/Magic/expert/Urzas_Destiny/UD_Backstory.asp

@@ -8,6 +8,7 @@ published: null
 authors: []
 source_aliases:
 - https://magic.wizards.com/en/node/1203481
+- https://magic.wizards.com/en/story/huatli-planeswalker
 image: https://i.ormos.uk/32/43/3243b0f48af14b42c78c9ec384ccbf249e616a40d90b4f131f345471aef0c6f7.jpg
 detected_lang: en
 metadata_evidence:
@@ -32,12 +33,31 @@ archive_source:
   captured_at: '2019-07-15 17:58:17+00'
   template: drupal
   sha256: 93c3f3496e1ac11e5a93883cd39edfbc73206802d093b179ad8a23fb2be36071
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/huatli-planeswalker
+  wayback_url: https://web.archive.org/web/20221205121056id_/https://magic.wizards.com/en/story/huatli-planeswalker
+  captured_at: '2022-12-05T12:10:56+00:00'
+  sha256: f80591f2ae6fb4ffa5d63efd8c45ae27d8569fe0c3dc30b9c94f922de358039c
 ---
 ## Biography
 
 Huatli was raised in the Sun Empire. Thanks to her martial skill and talent as an orator, she rose to a station just short of nobility. The course of her life changed during one such raid, when she confronted a terrifying beast—the minotaur pirate Angrath the Flame-Chained. An incredibly powerful foe, he pressed her to the limit of her abilities. At the moment of her greatest desperation her planeswalker spark ignited. She saw a glimpse of a faraway place, but was suddenly yanked back to where she began. Inexplicably, Angrath failed to press his advantage and instead withdrew, leaving her to contemplate her experience. Under instruction from her Emperor, Huatli adventures to locate the Golden City and secure her title as Warrior-Poet of the Sun Empire.
 
 **Huatli's story continues in "War of the Spark: Ravnica" -- the new novel from Greg Weisman available [here](https://web.archive.org/web/20190715175817/https://www.amazon.com/Ravnica-Magic-Gathering-War-Spark/dp/1984817450/)**
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-05</summary>
+
+A renowned Warrior Poet from Ixalan, Huatli is a master of mounted warfarewith the ability to summon dinosaur alliesand lead them in devastating cavalry strikes. After spending many years trapped on her home plane by a magical artifact, Huatli was only recently freed to explore her powers as a Planeswalker. However, she has already proven her courage and prowess defending the innocent from some of the Multiverse’s deadliest threats. Huatli hopes to return home with stories of a larger universethat will enrich the lives of her people on Ixalan.
+
+[Archived capture · 2022-12-05](https://web.archive.org/web/20221205121056id_/https://magic.wizards.com/en/story/huatli-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

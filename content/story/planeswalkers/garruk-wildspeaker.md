@@ -10,6 +10,8 @@ image: https://i.ormos.uk/fe/9a/fe9a9f94d63477cd3524dd7e5e8c836dbdba9a8f8cb0785f
 description: "This beast summoner was cursed by fellow Planeswalker Liliana Vess, tainting his green spells with black. Now he’s a predator on the hunt for brutal revenge."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/garruk-wildspeaker
+- https://magic.wizards.com/en/story/garruk-wildspeaker-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/garruk-wildspeaker
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,15 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/garruk-wildspeaker
+  wayback_url: https://web.archive.org/web/20140622155800id_/http://magic.wizards.com:80/en/story/planeswalkers/garruk-wildspeaker
+  captured_at: '2014-06-22T15:58:00+00:00'
+  sha256: 63eb86c927510b4014730c3fd75165e04606fb3e0cd96ed93fbc0145c473a9c5
+- url: https://magic.wizards.com/en/story/garruk-wildspeaker-planeswalker
+  wayback_url: https://web.archive.org/web/20221126134109id_/https://magic.wizards.com/en/story/garruk-wildspeaker-planeswalker
+  captured_at: '2022-11-26T13:41:09+00:00'
+  sha256: c0e8795e6af7f0b8644a59e872e8bfc03949a8ec74ee99e964776eba0718d8aa
 ---
 > "The predator knows the true way of the world. Life is conflict. Only the strong survive."
 
@@ -58,6 +69,34 @@ Garruk has always been a skilled hunter, and his calling has been a plane-spanni
 Liliana still carries the Chain Veil, and Garruk won't stop until he's cured of his intolerable death-tainted state. After failing to corner and defeat Liliana Vess on Innistrad, Garruk was captured by a commander of the Gavony Riders named Odric. Accused of a crime he did not commit, Garruk became enraged and escaped his captors. The Curse of the Veil had taken hold.
 
 Now, Garruk continues his search not just for Liliana, but all Planeswalkers. The curse transforms him into a creature more unrecognizable with every kill. He embraces his newfound darkness and considers every Planeswalker to be his prey.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2014-06-22</summary>
+
+This green mage originally specialized in creature magic: spells that coax mana from the land, summon wild beasts, and unleash the powers of summoned creatures. That was, until he was cursed … Now his nature spells are tainted by black magic.
+
+Garruk is a hunter to the core, a planeswalking predator whose hunting ground is the entire multiverse. Gripped with a need to test his might against greater and greater challenges, his life's calling is to triumph over the most dangerous game each plane can offer. These dangers have pushed his magic and creature summoning abilities far past their prior limits, and each day his collection of trophies grows.
+
+But now he's faced a new kind of prey: a fellow Planeswalker. The death-witch Liliana Vess used the power of the Chain Veil artifact to curse Garruk, corrupting his power to summon wild beasts. As the curse takes hold, his fierce predator companions are becoming sickly fiends, while Garruk gains new, chilling powers of death. This only enrages him more.
+
+Garruk won't stop until he's cured of this intolerable death-tainted state … if he can survive it.
+
+[Archived capture · 2014-06-22](https://web.archive.org/web/20140622155800id_/http://magic.wizards.com:80/en/story/planeswalkers/garruk-wildspeaker)
+
+</details>
+
+<details><summary>Biography · 2022-11-26</summary>
+
+Garruk is a towering mountain of a man who turned his back on civilization long ago, preferring a solitary life in the wilds. A tenacious hunter and tracker, Garruk can be a brutal and unforgiving enemy of those who threaten the wilderness he loves. He shares an intuitive connection with beasts, often enlisting them as allies and magically enhancing their size, strength, and ferocity.
+
+[Archived capture · 2022-11-26](https://web.archive.org/web/20221126134109id_/https://magic.wizards.com/en/story/garruk-wildspeaker-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

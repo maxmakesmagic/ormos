@@ -91,4 +91,8 @@ render_recovery: []
 
 ![Scarred, Part 1: Page 8](https://i.ormos.uk/bb/3d/bb3db33b130e5e921e3e43262793302097cffb35ac6ed4cdc3172eb073b4e4b0.jpg)
 
- 
+<div class="archive-note">
+
+[All webcomics](/story/webcomics#scarred) · **Part 1** · [Part 2](/en/articles/feature/2011/01-13-scarred-part-ii) · [Part 3](/en/articles/feature/2011/01-20-scarred-part-iii)
+
+</div>

@@ -7,6 +7,7 @@ source:
   capture_id: 3697496
   sha256: 06843083ab7cb651a4f26fdf1847f965ed76f46716d3e3ef00791ec0df86ed6b
 aliases:
+- http://www.wizards.com/magic/expert/Visions/Backstory.asp
 - http://wizards.com/magic/expert/Visions/Backstory.asp
 ---
 <div><h2>Backstory</h2>

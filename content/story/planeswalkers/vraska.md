@@ -11,6 +11,8 @@ description: "Vraska is the Gorgon assassin of the Golgari guild. A mysterious P
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/vraska
 - http://magic.wizards.com/story/planeswalkers/Vraska
+- https://magic.wizards.com/en/story/planeswalkers/vraska
+- https://magic.wizards.com/en/story/vraska-planeswalker
 detected_lang: en
 metadata_evidence:
   title:
@@ -47,6 +49,15 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/vraska
+  wayback_url: https://web.archive.org/web/20161220213429id_/http://magic.wizards.com:80/en/story/planeswalkers/vraska
+  captured_at: '2016-12-20T21:34:29+00:00'
+  sha256: 02ad3c170eb4e2ce1bec2ffee2099b8b7ad8ef93a22efe8030a05011eb7b0142
+- url: https://magic.wizards.com/en/story/vraska-planeswalker
+  wayback_url: https://web.archive.org/web/20221128040457id_/https://magic.wizards.com/en/story/vraska-planeswalker
+  captured_at: '2022-11-28T04:04:57+00:00'
+  sha256: fdfc2a50fcdc1e54b652a725f58cfecb53ddd22e58002df56c280e490e54b026
 ---
 > "I have seen things that would reduce a weaker person to blubbering and raving. Want to hear about them?"
 
@@ -59,6 +70,34 @@ During her time on Ravnica, Vraska has provided certain dark services to the Gol
 The Golgari see her as a useful enigma: a shadowy death specialist who only responds to the jobs she wants in exchange for strange favors and obscure trophies. Vraska stays largely out of guild politics and cares little about the inner workings of the Golgari Swarm. She gets the job done and departs again, not to be seen until another mission interests her.
 
 Vraska's power is clear, but her true motivations are a mystery, even to other gorgons. Unknown to the Golgari Swarm, she spends a significant portion of her time on planes other than Ravnica, using her death-dealing powers to slowly build a collection of petrified victims from across the universe.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-11-28</summary>
+
+As a gorgon, Vraska has been an outcast for most of her life. The abuse and discrimination she faced in her youth shaped her into a revolutionary dedicated to overthrowing unjust systems and leveling the playing field for the downtrodden on her home plane of Ravnica. A formidable physical fighter capable of petrifying her enemies with a glance, she leads the Golgari guild toward a better future by whatever means necessary.
+
+[Archived capture · 2022-11-28](https://web.archive.org/web/20221128040457id_/https://magic.wizards.com/en/story/vraska-planeswalker)
+
+</details>
+
+<details><summary>More from the 2016-12-20 profile</summary>
+
+### PLANESWALKER ALLIES AND ENEMIES
+
+#### JACE BELEREN
+
+A prodigy with a sometimes dangerous appetite for knowledge, Jace’s skills in illusion, mind-reading, and memory modification are nearly limitless as a Planeswalker.
+
+[LEARN MORE](/story/planeswalkers/jace-beleren)
+
+[Archived capture · 2016-12-20](https://web.archive.org/web/20161220213429id_/http://magic.wizards.com:80/en/story/planeswalkers/vraska)
+
+</details>
+
+</section>
 
 <section id="cards">
 

@@ -1,5 +1,7 @@
 ---
 label: Storybook
+aliases:
+- http://www.wizards.com/magic/expert/Dark/DA_story.asp
 source:
   url: https://www.wizards.com/magic/expert/Dark/DA_story.asp
   wayback_url: https://web.archive.org/web/20191013202904/https://www.wizards.com/magic/expert/Dark/DA_story.asp

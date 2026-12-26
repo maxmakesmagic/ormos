@@ -91,4 +91,8 @@ render_recovery: []
 
 ![Awakenings, Part 3: Page 8](https://i.ormos.uk/c9/2c/c92cb82785fd5c27c7ddb9e380a39d5a98add7d6afff752a043c8dce34269f8f.jpg)
 
- 
+<div class="archive-note">
+
+[All webcomics](/story/webcomics#awakenings) · [Part 1](/en/articles/feature/2010/03-11-awakenings-part-1-3) · [Part 2](/en/articles/feature/2010/03-18-awakenings-part-2-3) · **Part 3**
+
+</div>

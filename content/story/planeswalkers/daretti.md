@@ -8,6 +8,9 @@ published: null
 authors: []
 image: https://i.ormos.uk/1d/28/1d280b5320b51926adea3db061ae8eee83f04b10e19e44c24cb1b95a7bfd7fe2.jpg
 description: "The goblin Planeswalker Daretti is a master artificer skilled at finding treasure where others see only trash. Daretti is a native of Fiora, and the spirit of inquisition and discovery pervades his scientific efforts."
+source_aliases:
+- https://magic.wizards.com/en/story/daretti-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/daretti
 detected_lang: en
 metadata_evidence:
   title:
@@ -37,12 +40,45 @@ archive_source:
   sha256: e149c08cb7dd4563b06651967ace4a164ce6c36748494a1d4d5d7ab09813891a
 render_recovery:
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/daretti
+  wayback_url: https://web.archive.org/web/20161204105323id_/http://magic.wizards.com:80/en/story/planeswalkers/daretti
+  captured_at: '2016-12-04T10:53:23+00:00'
+  sha256: 528efd5c603e0e6204e37f3e0a84a811e06959d7eef77a1de9dc373d5a2137ec
+- url: https://magic.wizards.com/en/story/daretti-planeswalker
+  wayback_url: https://web.archive.org/web/20221126121614id_/https://magic.wizards.com/en/story/daretti-planeswalker
+  captured_at: '2022-11-26T12:16:14+00:00'
+  sha256: 90779e82f1433008f5022839373646cbcfb44d0be0eb539d91a5e602316fd728
 ---
 > "I can build it…. For the right price."
 
 ## Biography
 
 On his home plane of Fiora, Daretti was known as a goblin of uncommon intellect, talent, and ambition. His goal was both simple and audacious: to become a master artificer at the Academy in the High City of Paliano. As he rose through the ranks, the city's mage elite tittered, then scoffed, then protested. In the end, it was not their plotting but Daretti's own experiments that proved his downfall. One of Daretti's famed creations exploded, leaving a blasted crater with no sign of the goblin's body. In truth, the shock of the explosion ignited Daretti's latent Planeswalker spark, hurling him across the planes to relative safety. He lost his legs in the blast, but he survived…with his eyes opened to the infinite worlds of knowledge and artifice he could explore. He built himself an elaborate cogwork conveyance and continued his experiments in artifice, both on Fiora and in the worlds beyond.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2016-12-04</summary>
+
+On his home plane of Fiora, Daretti was known as a goblin of uncommon intellect, talent, and ambition. His goal was both simple and audacious: to become a master artificer at the Academy in the High City of Paliano. As he rose through the ranks, the city's mage elite tittered, then scoffed, then protested. In the end, it was not their plotting but Daretti's own experiments that proved his downfall. One of Daretti's famed creations exploded, leaving a blasted crater with no sign of the goblin's body. In truth, the shock of the explosion ignited Daretti's latent Planeswalker spark, hurling him across the planes to relative safety. He lost his legs in the blast, but he survived...with his eyes opened to the infinite worlds of knowledge and artifice he could explore. He built himself an elaborate cogwork conveyance and continued his experiments in artifice, both on Fiora and in the worlds beyond.
+
+After some time away, Daretti has returned to Fiora to reshape the power structures of Paliano that denied him his aspirations. His schemings were responsible for the disbanding of the Academy, as he tipped Grenzo, the palace's goblin prison warden, off to Muzzio's storehouse of cogwork warriors. He was also instrumental in instigating the goblin riots, both to overturn Paliano's current leadership and to root out former members of the Academy who are now lying low in the city.
+
+[Archived capture · 2016-12-04](https://web.archive.org/web/20161204105323id_/http://magic.wizards.com:80/en/story/planeswalkers/daretti)
+
+</details>
+
+<details><summary>Biography · 2022-11-26</summary>
+
+After some time away, Daretti returned to Fiora to reshape the power structures of Paliano that denied him his aspirations. His schemings were responsible for the disbanding of the Academy, and were instrumental in instigating the goblin riots, both to overturn Paliano's current leadership and to root out former members of the Academy who are now lying low in the city.
+
+[Archived capture · 2022-11-26](https://web.archive.org/web/20221126121614id_/https://magic.wizards.com/en/story/daretti-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

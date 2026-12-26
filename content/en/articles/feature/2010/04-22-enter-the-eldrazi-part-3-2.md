@@ -91,4 +91,8 @@ render_recovery: []
 
 ![Enter the Eldrazi, Part 3: Page 8](https://i.ormos.uk/ca/43/ca438af1f075a5f1bbefed9788afdf051819a58a53232229daa1b9221c5beb6e.jpg)
 
- 
+<div class="archive-note">
+
+[All webcomics](/story/webcomics#enter-the-eldrazi) · [Part 1](/en/articles/feature/2010/04-08-enter-the-eldrazi-part-1-2) · [Part 2](/en/articles/feature/2010/04-15-enter-the-eldrazi-part-2) · **Part 3**
+
+</div>

@@ -1,13 +1,15 @@
 ---
 id: 89stv4e0
-kind: article
+kind: story
 lang: en
-path: /en/articles/uncategorised/undated/tarkirs-past
+path: /story/planes/tarkirs-past
 title: TARKIR'S PAST
 published: null
-column_slug: uncategorised
-column: uncategorised
 authors: []
+image: https://i.ormos.uk/3a/5c/3a5c7b7d5c4b73be336f48f527bde68ac9d98f77d7dcfc70f1dbd2c7c163547c.jpg
+source_aliases:
+- https://magic.wizards.com/en/story/planes/tarkirs-past
+- http://magic.wizards.com/en/story/planes/tarkirpast
 detected_lang: en
 metadata_evidence:
   title:
@@ -38,17 +40,21 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-## TARKIR'S PAST
-
 Over a thousand years before the present day, Tarkir is a rugged place, fraught with perils for dragon and human alike.
 
 The skies of Tarkir teem with dragons. They spawn from mighty elemental storms, fill the sky with their destructive breath, and terrorize the five warrior clans. There are five dragon broods, named for their biggest and oldest surviving members. Each has a distinct look, disposition, and breath weapon, but all are dangerous foes to the humanoid races of Tarkir.
 
 In the past, the five clans of Tarkir still exist. They fight a war against the dragons for their own survival, hoping for some way to gain an advantage in the struggle. They train as dragonslayers, devoting their lives to defending themselves and their families from these predators of the sky.
 
+<div class="archive-note">
+
+[Tarkir (Khans of Tarkir)](/sets/khans-of-tarkir/tarkir) · [Tarkir (Dragons of Tarkir)](/story/planes/tarkir)
+
+</div>
+
 ## TARKIR PAST AND PRESENT
 
-![](https://i.ormos.uk/f9/50/f9500af324484545d1b97c6a7431663cab53af9baa27530d369a7777c3e5b4a7.png) 
+![](https://i.ormos.uk/f9/50/f9500af324484545d1b97c6a7431663cab53af9baa27530d369a7777c3e5b4a7.png)
 
 ### TARKIR
 
@@ -188,45 +194,45 @@ The ancient khans have long since fallen, and Tarkir is now a world ruled by dra
 
 ## IMAGE GALLERY
 
-[![](https://i.ormos.uk/53/6d/536dd081cd213c6d88e2ed731efa2d8f1cf7b46d2017ebc1e328b644896afcab.jpg)](https://i.ormos.uk/53/6d/536dd081cd213c6d88e2ed731efa2d8f1cf7b46d2017ebc1e328b644896afcab.jpg "") 
+[![](https://i.ormos.uk/53/6d/536dd081cd213c6d88e2ed731efa2d8f1cf7b46d2017ebc1e328b644896afcab.jpg)](https://i.ormos.uk/53/6d/536dd081cd213c6d88e2ed731efa2d8f1cf7b46d2017ebc1e328b644896afcab.jpg "")
 
-[![](https://i.ormos.uk/22/85/228527c861a2573bba76d422e6d9fbf52333d79f99046174f8b42d3b7a3aef58.jpg)](https://i.ormos.uk/22/85/228527c861a2573bba76d422e6d9fbf52333d79f99046174f8b42d3b7a3aef58.jpg "") 
+[![](https://i.ormos.uk/22/85/228527c861a2573bba76d422e6d9fbf52333d79f99046174f8b42d3b7a3aef58.jpg)](https://i.ormos.uk/22/85/228527c861a2573bba76d422e6d9fbf52333d79f99046174f8b42d3b7a3aef58.jpg "")
 
-[![](https://i.ormos.uk/70/06/7006d09783ec5dd05f4225e714f1b6da12c47b5445f2d98ab71bccaf2bd2d2f0.jpg)](https://i.ormos.uk/70/06/7006d09783ec5dd05f4225e714f1b6da12c47b5445f2d98ab71bccaf2bd2d2f0.jpg "") 
+[![](https://i.ormos.uk/70/06/7006d09783ec5dd05f4225e714f1b6da12c47b5445f2d98ab71bccaf2bd2d2f0.jpg)](https://i.ormos.uk/70/06/7006d09783ec5dd05f4225e714f1b6da12c47b5445f2d98ab71bccaf2bd2d2f0.jpg "")
 
-[![](https://i.ormos.uk/f7/b8/f7b8432f6e7869d21312af63c099d203f943857180749aab3ece3a9c14543bbb.jpg)](https://i.ormos.uk/f7/b8/f7b8432f6e7869d21312af63c099d203f943857180749aab3ece3a9c14543bbb.jpg "") 
+[![](https://i.ormos.uk/f7/b8/f7b8432f6e7869d21312af63c099d203f943857180749aab3ece3a9c14543bbb.jpg)](https://i.ormos.uk/f7/b8/f7b8432f6e7869d21312af63c099d203f943857180749aab3ece3a9c14543bbb.jpg "")
 
-[![](https://i.ormos.uk/7f/9a/7f9aec619ec21c603a5ed1d7bef1d8d316405991d93218a47e3a71ca1eba3b0c.jpg)](https://i.ormos.uk/7f/9a/7f9aec619ec21c603a5ed1d7bef1d8d316405991d93218a47e3a71ca1eba3b0c.jpg "") 
+[![](https://i.ormos.uk/7f/9a/7f9aec619ec21c603a5ed1d7bef1d8d316405991d93218a47e3a71ca1eba3b0c.jpg)](https://i.ormos.uk/7f/9a/7f9aec619ec21c603a5ed1d7bef1d8d316405991d93218a47e3a71ca1eba3b0c.jpg "")
 
-[![](https://i.ormos.uk/07/c2/07c2162b560aeb893b0f89f3942d180671bcf35dcaad89ffbe431acde9e32990.jpg)](https://i.ormos.uk/07/c2/07c2162b560aeb893b0f89f3942d180671bcf35dcaad89ffbe431acde9e32990.jpg "") 
+[![](https://i.ormos.uk/07/c2/07c2162b560aeb893b0f89f3942d180671bcf35dcaad89ffbe431acde9e32990.jpg)](https://i.ormos.uk/07/c2/07c2162b560aeb893b0f89f3942d180671bcf35dcaad89ffbe431acde9e32990.jpg "")
 
-[![](https://i.ormos.uk/5d/59/5d59528fb0da469a23cb68a6a3232f3f1b122710eca60e9b97a9fc97033b567e.jpg)](https://i.ormos.uk/5d/59/5d59528fb0da469a23cb68a6a3232f3f1b122710eca60e9b97a9fc97033b567e.jpg "") 
+[![](https://i.ormos.uk/5d/59/5d59528fb0da469a23cb68a6a3232f3f1b122710eca60e9b97a9fc97033b567e.jpg)](https://i.ormos.uk/5d/59/5d59528fb0da469a23cb68a6a3232f3f1b122710eca60e9b97a9fc97033b567e.jpg "")
 
-[![](https://i.ormos.uk/2e/aa/2eaadf6949b18ba9c2ad822ad0172477faaddc370be172ec88561da4afe26a90.jpg)](https://i.ormos.uk/2e/aa/2eaadf6949b18ba9c2ad822ad0172477faaddc370be172ec88561da4afe26a90.jpg "") 
+[![](https://i.ormos.uk/2e/aa/2eaadf6949b18ba9c2ad822ad0172477faaddc370be172ec88561da4afe26a90.jpg)](https://i.ormos.uk/2e/aa/2eaadf6949b18ba9c2ad822ad0172477faaddc370be172ec88561da4afe26a90.jpg "")
 
-[![](https://i.ormos.uk/b2/b1/b2b146b472f9cf864e40ae996a3378b0643d8464a8a3259848ee3f4b9b00f8df.jpg)](https://i.ormos.uk/b2/b1/b2b146b472f9cf864e40ae996a3378b0643d8464a8a3259848ee3f4b9b00f8df.jpg "") 
+[![](https://i.ormos.uk/b2/b1/b2b146b472f9cf864e40ae996a3378b0643d8464a8a3259848ee3f4b9b00f8df.jpg)](https://i.ormos.uk/b2/b1/b2b146b472f9cf864e40ae996a3378b0643d8464a8a3259848ee3f4b9b00f8df.jpg "")
 
-[![](https://i.ormos.uk/9c/1d/9c1d409b875111c2101aa6fc4341c1f2752bc9e901e2204e0f8823c479ef1336.jpg)](https://i.ormos.uk/9c/1d/9c1d409b875111c2101aa6fc4341c1f2752bc9e901e2204e0f8823c479ef1336.jpg "") 
+[![](https://i.ormos.uk/9c/1d/9c1d409b875111c2101aa6fc4341c1f2752bc9e901e2204e0f8823c479ef1336.jpg)](https://i.ormos.uk/9c/1d/9c1d409b875111c2101aa6fc4341c1f2752bc9e901e2204e0f8823c479ef1336.jpg "")
 
-[![](https://i.ormos.uk/fe/0c/fe0cdccc266d33636ad57721adee969b89773a4e5ae1c01fcff6ab0d94a2cad6.jpg)](https://i.ormos.uk/fe/0c/fe0cdccc266d33636ad57721adee969b89773a4e5ae1c01fcff6ab0d94a2cad6.jpg "") 
+[![](https://i.ormos.uk/fe/0c/fe0cdccc266d33636ad57721adee969b89773a4e5ae1c01fcff6ab0d94a2cad6.jpg)](https://i.ormos.uk/fe/0c/fe0cdccc266d33636ad57721adee969b89773a4e5ae1c01fcff6ab0d94a2cad6.jpg "")
 
-[![](https://i.ormos.uk/6e/db/6edb688ffc3d34fcb7bdfa5b950f08d8c1c2bd4f031c4da75ad84e6ee3a187b4.jpg)](https://i.ormos.uk/6e/db/6edb688ffc3d34fcb7bdfa5b950f08d8c1c2bd4f031c4da75ad84e6ee3a187b4.jpg "") 
+[![](https://i.ormos.uk/6e/db/6edb688ffc3d34fcb7bdfa5b950f08d8c1c2bd4f031c4da75ad84e6ee3a187b4.jpg)](https://i.ormos.uk/6e/db/6edb688ffc3d34fcb7bdfa5b950f08d8c1c2bd4f031c4da75ad84e6ee3a187b4.jpg "")
 
-[![](https://i.ormos.uk/ab/9a/ab9adb697189be5c6232f18107be09cb0cc24893e3689ac0e4c1fa8131a55117.jpg)](https://i.ormos.uk/ab/9a/ab9adb697189be5c6232f18107be09cb0cc24893e3689ac0e4c1fa8131a55117.jpg "") 
+[![](https://i.ormos.uk/ab/9a/ab9adb697189be5c6232f18107be09cb0cc24893e3689ac0e4c1fa8131a55117.jpg)](https://i.ormos.uk/ab/9a/ab9adb697189be5c6232f18107be09cb0cc24893e3689ac0e4c1fa8131a55117.jpg "")
 
-[![](https://i.ormos.uk/4a/00/4a00ce46c43d999433fb5162c750c103e09bb08c8583ab513b069a9546af496e.jpg)](https://i.ormos.uk/4a/00/4a00ce46c43d999433fb5162c750c103e09bb08c8583ab513b069a9546af496e.jpg "") 
+[![](https://i.ormos.uk/4a/00/4a00ce46c43d999433fb5162c750c103e09bb08c8583ab513b069a9546af496e.jpg)](https://i.ormos.uk/4a/00/4a00ce46c43d999433fb5162c750c103e09bb08c8583ab513b069a9546af496e.jpg "")
 
-[![](https://i.ormos.uk/e7/75/e775c96c2bceea2f8836a280cf35677d92f0cf29360938b26fb7d57761020358.jpg)](https://i.ormos.uk/e7/75/e775c96c2bceea2f8836a280cf35677d92f0cf29360938b26fb7d57761020358.jpg "") 
+[![](https://i.ormos.uk/e7/75/e775c96c2bceea2f8836a280cf35677d92f0cf29360938b26fb7d57761020358.jpg)](https://i.ormos.uk/e7/75/e775c96c2bceea2f8836a280cf35677d92f0cf29360938b26fb7d57761020358.jpg "")
 
-[![](https://i.ormos.uk/77/7c/777c42d439e488e44cbe6ff3a9a7137909fe15c2a0f71e05cff61b62e94b1b19.jpg)](https://i.ormos.uk/77/7c/777c42d439e488e44cbe6ff3a9a7137909fe15c2a0f71e05cff61b62e94b1b19.jpg "") 
+[![](https://i.ormos.uk/77/7c/777c42d439e488e44cbe6ff3a9a7137909fe15c2a0f71e05cff61b62e94b1b19.jpg)](https://i.ormos.uk/77/7c/777c42d439e488e44cbe6ff3a9a7137909fe15c2a0f71e05cff61b62e94b1b19.jpg "")
 
-[![](https://i.ormos.uk/12/ad/12ad299b5bf4fadf545e6f396eba37defd45d58d9f6e98d989c769a657934078.jpg)](https://i.ormos.uk/12/ad/12ad299b5bf4fadf545e6f396eba37defd45d58d9f6e98d989c769a657934078.jpg "") 
+[![](https://i.ormos.uk/12/ad/12ad299b5bf4fadf545e6f396eba37defd45d58d9f6e98d989c769a657934078.jpg)](https://i.ormos.uk/12/ad/12ad299b5bf4fadf545e6f396eba37defd45d58d9f6e98d989c769a657934078.jpg "")
 
-[![](https://i.ormos.uk/60/f2/60f2120f489786524ba64d79464a7da648efdc615207284ec1d641024fdcee07.jpg)](https://i.ormos.uk/60/f2/60f2120f489786524ba64d79464a7da648efdc615207284ec1d641024fdcee07.jpg "") 
+[![](https://i.ormos.uk/60/f2/60f2120f489786524ba64d79464a7da648efdc615207284ec1d641024fdcee07.jpg)](https://i.ormos.uk/60/f2/60f2120f489786524ba64d79464a7da648efdc615207284ec1d641024fdcee07.jpg "")
 
-[![](https://i.ormos.uk/c8/fd/c8fd321c121e2ff4349fefcdcf649151381adbc041af64f31eb797a345ebe0ed.jpg)](https://i.ormos.uk/c8/fd/c8fd321c121e2ff4349fefcdcf649151381adbc041af64f31eb797a345ebe0ed.jpg "") 
+[![](https://i.ormos.uk/c8/fd/c8fd321c121e2ff4349fefcdcf649151381adbc041af64f31eb797a345ebe0ed.jpg)](https://i.ormos.uk/c8/fd/c8fd321c121e2ff4349fefcdcf649151381adbc041af64f31eb797a345ebe0ed.jpg "")
 
-[![](https://i.ormos.uk/6a/c1/6ac13ac8090fd26f9a12b58d79fce07ccdba23f4c344c428b062bdcb778cd6bb.jpg)](#) [![](https://i.ormos.uk/ea/99/ea992f9fabe289f2e2f709982868cedadaf334fe001aa78d314238017a01a404.jpg)](#) [![](https://i.ormos.uk/d3/1b/d31bc196eaff3aef2c921b8947a0707c9264f3877079fe1d70c15ad6a44e9780.jpg)](#) [![](https://i.ormos.uk/f3/fa/f3fa67ad0e9ac5ddb4a8460fded1d68d6cad35281f91b338ad26338994d41e99.jpg)](#) [![](https://i.ormos.uk/c1/fc/c1fc8e3da548ccb06053872d141c255ad4dcd6580822713f254dc67e3b39610b.jpg)](#) [![](https://i.ormos.uk/38/ba/38ba9222fd439336b95944bb5513c43d516fe3126b2e8906063e9118b856cbdb.jpg)](#) [![](https://i.ormos.uk/7a/d7/7ad7831d4a394205ce63b9ff2f24083971bad30e32eacbea65bb359c3aaca6f8.jpg)](#) [![](https://i.ormos.uk/de/1c/de1ce200b06650b951e958be035d21bdcb5c1ef941c6b648b4e37c0b12745a05.jpg)](#) [![](https://i.ormos.uk/0d/f4/0df47ae52a2ec68f0a6f3e4ee51315701061451f9e4558074dad5d32afae3918.jpg)](#) [![](https://i.ormos.uk/1f/f8/1ff8af54605452b8930354105d8c4b7544ece0bb9190b25020c325d1f148e820.jpg)](#) [![](https://i.ormos.uk/6b/47/6b470ef509f09df15728f8bb1dbf13d9c6d782f1e18deaafa203ddbfbc2477f9.jpg)](#) [![](https://i.ormos.uk/53/36/5336117daa303468c42a31cbf1b03843d1772a677e0f049ece8dd36afc17dda0.jpg)](#) [![](https://i.ormos.uk/ea/78/ea78601d4a673a0d13f80d09c693c4fdd657700c15ecec87aad55e2275732f04.jpg)](#) [![](https://i.ormos.uk/ae/5a/ae5a1088c736d9ee28a911a6114dff6f5035728f79e500f9097fcb6f49d25c16.jpg)](#) [![](https://i.ormos.uk/e9/2f/e92f799aa0aa3eafb2f25d61f9af2c5166e0ab3789f7a80f6114631ee6a51283.jpg)](#) [![](https://i.ormos.uk/6b/f9/6bf946ddcd6c86fada07643d4bf9a69d8b0444f1b1ca72960ac549aa8910614f.jpg)](#) [![](https://i.ormos.uk/eb/21/eb213fe0c99786d737b57a98ac23c63543db1aef77290baf57fb0a042d1be46a.jpg)](#) [![](https://i.ormos.uk/79/a7/79a76bf95f8a8d701ed62e5001b961b9d17b80570c34b4989d35615b27ab5e7b.jpg)](#) [![](https://i.ormos.uk/de/ef/deefbbb341a1ff730422071c00d2b1de327f333fc8c462e127dd2a53c93d2a78.jpg)](#) 
+![](https://i.ormos.uk/6a/c1/6ac13ac8090fd26f9a12b58d79fce07ccdba23f4c344c428b062bdcb778cd6bb.jpg) ![](https://i.ormos.uk/ea/99/ea992f9fabe289f2e2f709982868cedadaf334fe001aa78d314238017a01a404.jpg) ![](https://i.ormos.uk/d3/1b/d31bc196eaff3aef2c921b8947a0707c9264f3877079fe1d70c15ad6a44e9780.jpg) ![](https://i.ormos.uk/f3/fa/f3fa67ad0e9ac5ddb4a8460fded1d68d6cad35281f91b338ad26338994d41e99.jpg) ![](https://i.ormos.uk/c1/fc/c1fc8e3da548ccb06053872d141c255ad4dcd6580822713f254dc67e3b39610b.jpg) ![](https://i.ormos.uk/38/ba/38ba9222fd439336b95944bb5513c43d516fe3126b2e8906063e9118b856cbdb.jpg) ![](https://i.ormos.uk/7a/d7/7ad7831d4a394205ce63b9ff2f24083971bad30e32eacbea65bb359c3aaca6f8.jpg) ![](https://i.ormos.uk/de/1c/de1ce200b06650b951e958be035d21bdcb5c1ef941c6b648b4e37c0b12745a05.jpg) ![](https://i.ormos.uk/0d/f4/0df47ae52a2ec68f0a6f3e4ee51315701061451f9e4558074dad5d32afae3918.jpg) ![](https://i.ormos.uk/1f/f8/1ff8af54605452b8930354105d8c4b7544ece0bb9190b25020c325d1f148e820.jpg) ![](https://i.ormos.uk/6b/47/6b470ef509f09df15728f8bb1dbf13d9c6d782f1e18deaafa203ddbfbc2477f9.jpg) ![](https://i.ormos.uk/53/36/5336117daa303468c42a31cbf1b03843d1772a677e0f049ece8dd36afc17dda0.jpg) ![](https://i.ormos.uk/ea/78/ea78601d4a673a0d13f80d09c693c4fdd657700c15ecec87aad55e2275732f04.jpg) ![](https://i.ormos.uk/ae/5a/ae5a1088c736d9ee28a911a6114dff6f5035728f79e500f9097fcb6f49d25c16.jpg) ![](https://i.ormos.uk/e9/2f/e92f799aa0aa3eafb2f25d61f9af2c5166e0ab3789f7a80f6114631ee6a51283.jpg) ![](https://i.ormos.uk/6b/f9/6bf946ddcd6c86fada07643d4bf9a69d8b0444f1b1ca72960ac549aa8910614f.jpg) ![](https://i.ormos.uk/eb/21/eb213fe0c99786d737b57a98ac23c63543db1aef77290baf57fb0a042d1be46a.jpg) ![](https://i.ormos.uk/79/a7/79a76bf95f8a8d701ed62e5001b961b9d17b80570c34b4989d35615b27ab5e7b.jpg) ![](https://i.ormos.uk/de/ef/deefbbb341a1ff730422071c00d2b1de327f333fc8c462e127dd2a53c93d2a78.jpg)
 
 ## MERCHANDISE
 
@@ -234,4 +240,9 @@ The ancient khans have long since fallen, and Tarkir is now a world ruled by dra
 
 [PURCHASE NOW](http://www.mtgmerch.com/)
 
-[![ALARA](https://i.ormos.uk/ce/b4/ceb4774d4aa23479d7e5edc85bd2b2a2405aa6a1e115d7436ce04dbc2ab69557.jpg) ALARA](/en/articles/uncategorised/undated/alara) [![DOMINARIA](https://i.ormos.uk/85/cc/85ccf86dbcc75ce7f2d2c3cb9846a452ca088351dca5ddc1f48bd10026115048.jpg) DOMINARIA](/en/articles/uncategorised/undated/dominaria) [![FIORA](https://i.ormos.uk/79/06/7906f2f861f27a1a2bd888ddf2a48c954fe8dfd91ec3927b58ad5002ca1390e2.jpg) FIORA](/en/articles/uncategorised/undated/fiora) [![INNISTRAD](https://i.ormos.uk/93/4e/934e887846510025de67fc434b44a3d64d34cb70387e192b9a0400812946c0a9.jpg) INNISTRAD](/en/articles/uncategorised/undated/innistrad) [![KAMIGAWA](https://i.ormos.uk/db/96/db96ef4e5decfcb7a6ebd066e35ff9b05765a9aceae41675d5c3bae7797ac1c3.jpg) KAMIGAWA](/en/articles/uncategorised/undated/kamigawa) [![LORWYN / SHADOWMOOR](https://i.ormos.uk/6d/14/6d14425bd604e9920331a7952d8c446c0443ed75d820c3a702d6fa2196bd6bb3.jpg) LORWYN / SHADOWMOOR](/en/articles/uncategorised/undated/lorwyn-shadowmoor) [![MIRRODIN](https://i.ormos.uk/e6/3a/e63a19052f3eb6e4fda268b5c56b2535e0e65ba2e198c9e364912d402ac205ba.jpg) MIRRODIN](/en/articles/uncategorised/undated/mirrodin) [![NEW PHYREXIA](https://i.ormos.uk/3f/90/3f90cad958727395848bcf520a9508c9daeb4cb7b85abf35783e1c56810fd5bb.jpg) NEW PHYREXIA](/en/articles/uncategorised/undated/new-phyrexia) [![RAVNICA](https://i.ormos.uk/3c/48/3c487c57ee856cbc961ebdedee341203dd7a28724c86c6e46b2efc991b6bb9e2.jpg) RAVNICA](/en/articles/uncategorised/undated/ravnica) [![SHANDALAR](https://i.ormos.uk/de/f9/def9b265077e5a5c59c6297a7a326ca4f301afc2cb8b3a1b707e39b82a5f8f2c.jpg) SHANDALAR](/en/articles/uncategorised/undated/shandalar) [![TARKIR'S PAST](https://i.ormos.uk/3a/5c/3a5c7b7d5c4b73be336f48f527bde68ac9d98f77d7dcfc70f1dbd2c7c163547c.jpg) TARKIR'S PAST](/en/articles/uncategorised/undated/tarkirs-past) [![THEROS](https://i.ormos.uk/95/e2/95e210a0c84ac989e9338a116a9becd9fad7e7cb1730ee8983c4ea1442edc157.jpg) THEROS](/en/articles/uncategorised/undated/theros) [![ZENDIKAR](https://i.ormos.uk/8b/81/8b8169cffe893d3452269b2039947d3aa823f2a7af87178fc5d7db11ea35af6e.jpg) ZENDIKAR](/en/articles/uncategorised/undated/zendikar)
+
+<section id="other-planes">
+
+[![ALARA](https://i.ormos.uk/ce/b4/ceb4774d4aa23479d7e5edc85bd2b2a2405aa6a1e115d7436ce04dbc2ab69557.jpg) ALARA](/story/planes/alara) [![DOMINARIA](https://i.ormos.uk/85/cc/85ccf86dbcc75ce7f2d2c3cb9846a452ca088351dca5ddc1f48bd10026115048.jpg) DOMINARIA](/story/planes/dominaria) [![FIORA](https://i.ormos.uk/79/06/7906f2f861f27a1a2bd888ddf2a48c954fe8dfd91ec3927b58ad5002ca1390e2.jpg) FIORA](/story/planes/fiora) [![INNISTRAD](https://i.ormos.uk/93/4e/934e887846510025de67fc434b44a3d64d34cb70387e192b9a0400812946c0a9.jpg) INNISTRAD](/story/planes/innistrad) [![KAMIGAWA](https://i.ormos.uk/db/96/db96ef4e5decfcb7a6ebd066e35ff9b05765a9aceae41675d5c3bae7797ac1c3.jpg) KAMIGAWA](/story/planes/kamigawa) [![LORWYN / SHADOWMOOR](https://i.ormos.uk/6d/14/6d14425bd604e9920331a7952d8c446c0443ed75d820c3a702d6fa2196bd6bb3.jpg) LORWYN / SHADOWMOOR](/story/planes/lorwyn-shadowmoor) [![MIRRODIN](https://i.ormos.uk/e6/3a/e63a19052f3eb6e4fda268b5c56b2535e0e65ba2e198c9e364912d402ac205ba.jpg) MIRRODIN](/story/planes/mirrodin) [![NEW PHYREXIA](https://i.ormos.uk/3f/90/3f90cad958727395848bcf520a9508c9daeb4cb7b85abf35783e1c56810fd5bb.jpg) NEW PHYREXIA](/story/planes/new-phyrexia) [![RAVNICA](https://i.ormos.uk/3c/48/3c487c57ee856cbc961ebdedee341203dd7a28724c86c6e46b2efc991b6bb9e2.jpg) RAVNICA](/story/planes/ravnica) [![SHANDALAR](https://i.ormos.uk/de/f9/def9b265077e5a5c59c6297a7a326ca4f301afc2cb8b3a1b707e39b82a5f8f2c.jpg) SHANDALAR](/story/planes/shandalar) [![TARKIR'S PAST](https://i.ormos.uk/3a/5c/3a5c7b7d5c4b73be336f48f527bde68ac9d98f77d7dcfc70f1dbd2c7c163547c.jpg) TARKIR'S PAST](/story/planes/tarkirs-past) [![THEROS](https://i.ormos.uk/95/e2/95e210a0c84ac989e9338a116a9becd9fad7e7cb1730ee8983c4ea1442edc157.jpg) THEROS](/story/planes/theros) [![ZENDIKAR](https://i.ormos.uk/8b/81/8b8169cffe893d3452269b2039947d3aa823f2a7af87178fc5d7db11ea35af6e.jpg) ZENDIKAR](/story/planes/zendikar)
+
+</section>

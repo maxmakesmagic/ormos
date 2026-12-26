@@ -10,6 +10,8 @@ image: https://i.ormos.uk/46/66/46661193a902edad32d7fbfbb5329688af8501b4e8b11487
 description: "This fierce tribal leader uses red mana to shape earth and rock into weapons. His ultimate goal: peace for his people, and liberation for his plane from the Phyrexians."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/koth
+- https://magic.wizards.com/en/story/koth-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/koth-hammer
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,11 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/koth-planeswalker
+  wayback_url: https://web.archive.org/web/20221126135646id_/https://magic.wizards.com/en/story/koth-planeswalker
+  captured_at: '2022-11-26T13:56:46+00:00'
+  sha256: 2cf26cf646097c016d23a6d2818e4b27dd4c1a7b456a64de75e068f9a66387ac
 ---
 > "If there can be no victory, then I will fight forever."
 
@@ -62,6 +69,20 @@ Believing he could use his ability to purify the ore, Koth committed himself to 
 Wise beyond his years, this passionate leader values counsel before rushing headlong into action. But if action is required, Koth is a decisive man of few words. He can—and will—bring a mountain down on anyone who dares threaten his home.
 
 In fact, Koth battled the Phyrexians, who took over his plane, and he now serves as the leader of a resistance.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-11-26</summary>
+
+Koth of the Hammer is a freedom fighter waging war against an extra-planar evil that conquered his native plane. Though his cause appears lost, he refuses to abandon the remnants of his people. He continues to fight against overwhelming odds, burying foes beneath avalanches of stone or incinerating them in rivers of molten lava, hoping to protect survivors and punish the monsters who destroyed his home.
+
+[Archived capture · 2022-11-26](https://web.archive.org/web/20221126135646id_/https://magic.wizards.com/en/story/koth-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

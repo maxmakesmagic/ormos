@@ -8,6 +8,7 @@ published: null
 authors: []
 source_aliases:
 - http://magic.wizards.com/en/node/1051256
+- https://magic.wizards.com/en/story/saheeli-rai-planeswalker
 image: https://i.ormos.uk/85/f0/85f0eba3b1ce70b94b7f7ca0b92277406422a3f1ca40f60dc8ac843d640763ae.jpg
 detected_lang: en
 metadata_evidence:
@@ -32,6 +33,11 @@ archive_source:
   captured_at: '2016-10-10 07:16:17+00'
   template: drupal
   sha256: 047e44d2ba9fc38b203a2e6ac54d98258c117138fecdffb1b18d68077fb98029
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/saheeli-rai-planeswalker
+  wayback_url: https://web.archive.org/web/20221205210236id_/https://magic.wizards.com/en/story/saheeli-rai-planeswalker
+  captured_at: '2022-12-05T21:02:36+00:00'
+  sha256: f8eff21424cdba3fdc4ec6b53106e5b2896b8ac02d56a95d7ab3b66c552a64b7
 ---
 ## Biography
 
@@ -40,6 +46,20 @@ On her home plane of Kaladesh, Saheeli is a famous inventor renowned as the most
 Her innate, effortless talent has made her the envy of many fellow inventors, especially lifecrafters who look to her both for inspiration and as a formidable rival. Saheeli doesn't shy away from competition; when it comes to defending her hard-earned reputation, she is fiercely cutthroat. But when not in contest, she's wholly supportive of the efforts of other inventors, happy to share advice, a kind word, or an encouraging smile. She thrills at the prospect of innovation, and basks in the creative spirit that surrounds her in Ghirapur. Her bright, optimistic personality draws others to her, and her genuine, thoughtful nature resonates with her fans, who hail from all corners of Kaladesh.
 
 Saheeli's talents extend beyond what the people of Kaladesh realize or understand. She's a Planeswalker with a powerful magical command over metal. She can access seemingly endless threads of metal, which she can then weave into one of her creations. And once created, Saheeli's magic allows her to compel her metal constructs to do her bidding. Thanks to her abilities, she's never at a loss for an artifact companion.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-05</summary>
+
+Saheeli is a master inventor. Her brilliant mind is a never-ending font of innovative ideas, and her magical command over metal allows her to bring them into reality. She's a fierce competitor who loves a good challenge, but nothing can dampen her bright, optimistic spirit.
+
+[Archived capture · 2022-12-05](https://web.archive.org/web/20221205210236id_/https://magic.wizards.com/en/story/saheeli-rai-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

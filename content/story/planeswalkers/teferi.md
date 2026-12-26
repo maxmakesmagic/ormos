@@ -8,6 +8,9 @@ published: null
 authors: []
 image: https://i.ormos.uk/f7/40/f740b6dfb28f7c46728931d03949fc7ba6c7d690a2c8a9596e7a4a28d4eed940.jpg
 description: "Even among the godlike Planeswalkers who arose before the Mending stripped away much of their power, Teferi wielded enormous power. A sorcerer who could manipulate the flow of time, Teferi played a key role in the history of Dominaria and in many of the events that scarred that plane."
+source_aliases:
+- https://magic.wizards.com/en/story/planeswalkers/teferi
+- https://magic.wizards.com/en/story/teferi-planeswalker
 detected_lang: en
 metadata_evidence:
   title:
@@ -37,12 +40,45 @@ archive_source:
   sha256: 9876a8092a902f91264c937ecfb13508126890de6d90d0e0a9d1bf338afa89d4
 render_recovery:
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/planeswalkers/teferi
+  wayback_url: https://web.archive.org/web/20180822085000id_/https://magic.wizards.com/en/story/planeswalkers/teferi
+  captured_at: '2018-08-22T08:50:00+00:00'
+  sha256: cec2d9da51da43112ac292d63b051998047fe803c7211c7ed389f75b5927394b
+- url: https://magic.wizards.com/en/story/teferi-planeswalker
+  wayback_url: https://web.archive.org/web/20221119182654id_/https://magic.wizards.com/en/story/teferi-planeswalker
+  captured_at: '2022-11-19T18:26:54+00:00'
+  sha256: c4e47c0ed9053cedaf14c7e4983ed89a16ade6eb7a6843bcf253ce4c56d4c3e1
 ---
 > "We define the boundaries of reality; they don't define us."
 
 ## Biography
 
 Born in the nation of Zhalfir on Dominaria, Teferi was recognized as a magical prodigy at a young age. He studied at the Tolarian Academy, where the Planeswalker Urza was preparing gifted young mages to fight the horrific machine empire known as Phyrexia. With a talent for temporal magic and a fondness for practical jokes, Teferi became one of the academy's most renowned—and confounding—students. Then a Phyrexian attack on the academy left Teferi trapped in a bubble of slow-flowing time for two decades. After he was freed from the bubble, he helped Urza prepare for war against the Phyrexians, despite his concern that Urza's judgment was clouded by a desire for war. Eventually, Teferi returned to his homeland and became a royal mage, protecting Zhalfir and finding common ground among splintered factions. He established five guilds to help lead his country to prosperity and maintain its stability while he continued his research into temporal anomalies on a secluded island. This research led him to the discovery that he could phase the entire island, with all its inhabitants, out of the time stream completely. But this magic was unstable, and Teferi disappeared—with his island home and every creature on it—for hundreds of years. When Phyrexia launched another attack upon Dominaria, Urza sought Teferi's assistance in fighting off Yawgmoth's terrible forces. But Teferi knew Urza well enough to understand that he would become a mere pawn in the other Planeswalker's arsenal. Instead of joining in the war effort, Teferi drew on the lessons he learned from his earlier failure, protecting Zhalfir and other parts of the plane from the invasion by phasing them out of the time stream for centuries. Three centuries later, Teferi returned to Dominaria to see if it was safe for Zhalfir to return. Although the Phyrexian threat was long gone, he found the plane—and indeed the whole Multiverse—imperiled by rifts in the fabric of time, some of which were caused by his own meddling. Desperate to repair this damage, Teferi sought help from other Planeswalkers—Freyalise, Venser, and even the dragon Nicol Bolas—to seal the rifts, with only partial success. Teferi sacrificed his Planeswalker spark, using its energy to close one of the temporal storms. Dominaria survived, but Zhalfir was lost outside of time, and Teferi was left as a powerful but merely mortal mage.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2018-08-22</summary>
+
+Born in the nation of Zhalfir on Dominaria, Teferi was recognized as a magical prodigy at a young age. He studied at the Tolarian Academy, where the Planeswalker Urza was preparing gifted young mages to fight the horrific machine empire known as Phyrexia. With a talent for temporal magic and a fondness for practical jokes, Teferi became one of the academy's most renowned—and confounding—students. Then a Phyrexian attack on the academy left Teferi trapped in a bubble of slow-flowing time for two decades. After he was freed from the bubble, he helped Urza prepare for war against the Phyrexians, despite his concern that Urza's judgment was clouded by a desire for war. Eventually, Teferi returned to his homeland and became a royal mage, protecting Zhalfir and finding common ground among splintered factions. He established five guilds to help lead his country to prosperity and maintain its stability while he continued his research into temporal anomalies on a secluded island. This research led him to the discovery that he could phase the entire island, with all its inhabitants, out of the time stream completely. But this magic was unstable, and Teferi disappeared—with his island home and every creature on it—for hundreds of years. When Phyrexia launched another attack upon Dominaria, Urza sought Teferi's assistance in fighting off Yawgmoth's terrible forces. But Teferi knew Urza well enough to understand that he would become a mere pawn in the other Planeswalker's arsenal. Instead of joining in the war effort, Teferi drew on the lessons he learned from his earlier failure, protecting Zhalfir and other parts of the plane from the invasion by phasing them out of the time stream for centuries. Three centuries later, Teferi returned to Dominaria to see if it was safe for Zhalfir to return. Although the Phyrexian threat was long gone, he found the plane—and indeed the whole Multiverse—imperiled by rifts in the fabric of time, some of which were caused by his own meddling. Desperate to repair this damage, Teferi sought help from other Planeswalkers—Freyalise, Venser, and even the dragon Nicol Bolas—to seal the rifts, with only partial success. Teferi sacrificed his Planeswalker spark, using its energy to close one of the temporal storms. Dominaria survived, but Zhalfir was lost outside of time, and Teferi was left as a powerful but merely mortal mage.
+
+Now, having lived a quiet (if immortal) life for many years, including marriage and the birth of a daughter, Teferi is faced with major decisions about his past...and his future in the Multiverse.
+
+[Archived capture · 2018-08-22](https://web.archive.org/web/20180822085000id_/https://magic.wizards.com/en/story/planeswalkers/teferi)
+
+</details>
+
+<details><summary>Teferi Akosa · 2022-11-19</summary>
+
+A centuries-old hero from a bygone era, Teferi was a Planeswalker of such incredible power that he once saved his homeland from war by phasing it out of time. Tragically, during the conflict that followed, Teferi lost his Planeswalker spark along with much of his power, rendering him incapable of restoring his home. Teferi eventually moved on to raise a family, but after many years they grew old while he remained almost untouched by age. Still troubled by the mistakes of his past, Teferei felt a growing responsibility to atone, and new threats to the Multiverse finally inspired him to reclaim his Planeswalker spark. While he may never reach the apex of his powers again, Teferi is still a formidable time mage who approaches conflict with a wry sense of humor shaped by years of experience.
+
+[Archived capture · 2022-11-19](https://web.archive.org/web/20221119182654id_/https://magic.wizards.com/en/story/teferi-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

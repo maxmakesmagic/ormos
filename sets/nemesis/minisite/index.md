@@ -60,7 +60,7 @@ Find out about the new Game Features in *Nemesis* and the *Mercadian Masques* bl
 
 Learn how a new enemy has emerged in the
 
-[*Nemesis* Novel Guide](https://web.archive.org/web/20000229184818/http://www.wizards.com/Magic/expert/Nemesis/story1.asp).
+[*Nemesis* Novel Guide](/sets/nemesis/minisite/novel-guide).
 
 ## Cardlists:
 

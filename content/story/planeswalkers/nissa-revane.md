@@ -10,6 +10,8 @@ image: https://i.ormos.uk/15/a1/15a1339aaf45ef51dc0994ebd2fd0c5c7270950c7c1e576b
 description: "Driven, devoted, and deeply connected to the land, Nissa Revane wields powerful elemental magic. Her compassion and fierce determination to defend her embattled home of Zendikar drive her to seek aid from other planes across the Multiverse."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/nissa-revane
+- https://magic.wizards.com/en/story/nissa-revane-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/nissa-revane
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,23 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/nissa-revane
+  wayback_url: https://web.archive.org/web/20140623173539id_/http://magic.wizards.com:80/en/story/planeswalkers/nissa-revane
+  captured_at: '2014-06-23T17:35:39+00:00'
+  sha256: 68fe176caa43afda1ca565dd2cbdb06dc0374110af7317347a85ed25c7556729
+- url: http://magic.wizards.com:80/en/story/planeswalkers/nissa-revane
+  wayback_url: https://web.archive.org/web/20161205021223id_/http://magic.wizards.com:80/en/story/planeswalkers/nissa-revane
+  captured_at: '2016-12-05T02:12:23+00:00'
+  sha256: 79d1f10e01445470d403c7f75f189eb49f96605a6db537d4164fcce43af4391b
+- url: https://magic.wizards.com/en/story/planeswalkers/nissa-revane
+  wayback_url: https://web.archive.org/web/20171121151339id_/https://magic.wizards.com/en/story/planeswalkers/nissa-revane
+  captured_at: '2017-11-21T15:13:39+00:00'
+  sha256: 1a0cd76b7f4603bc21124cb897c5ea13a5b037b6571c37e004abcf4926a8fe34
+- url: https://magic.wizards.com/en/story/nissa-revane-planeswalker
+  wayback_url: https://web.archive.org/web/20221209230644id_/https://magic.wizards.com/en/story/nissa-revane-planeswalker
+  captured_at: '2022-12-09T23:06:44+00:00'
+  sha256: d4f6784e25de14d2ff0ba85d2443068515f1d77b8ce35346cf170ec9cc04ab3c
 ---
 > "Life grows everywhere. My kin merely find those places where it grows strongest."
 
@@ -56,6 +75,130 @@ Driven, devoted, and deeply connected to the land, Nissa Revane wields elemental
 Shunned by her native elven village for her fearful visions and druidic powers, Nissa left to follow the voice of the land itself—Zendikar—which was asking for her help to cleanse the dangers that slept within it. Zendikar sent its elemental embodiment to teach Nissa to connect with the land and channel its power. Armed with these new abilities, she attempted to commune with the dangers within Zendikar—the Eldrazi titans. Their immense power bent her mind, and in that moment of danger she made her first planeswalk to safety. Haunted by the memory of the Eldrazi's power, she still traverses the planes of the Multiverse in search of answers to save her beloved plane.
 
 Though her path has been long and difficult, Nissa has returned to Zendikar to wage what seems like an unending battle against the Eldrazi and their spawn, who threaten to devour the plane. She has learned from her past and commands even greater power. She will fight to the end.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2014-06-23</summary>
+
+This proud and beautiful elf uses green magic to assemble her people and amplify their might. Covertly, she’s also experimenting with black magic. It’s simply a necessary means to her ultimate goal: ensuring that her people control the entire universe.
+
+Stern and ruthless, Nissa is convinced elves are the rightful heirs to universe, and she will not relent until they’ve regained stewardship of the planes. Preferring deeds to words, she’s become a master at summoning elvish allies, letting their blades and arrows do the talking for her.
+
+Nissa hails from Zendikar, where her own race fights for survival against an increasingly savage ecosystem. The elves of Zendikar span many of its continents, and Nissa leads a large tribe of them, known as the Joraga.
+
+Weakness is not luxury one can afford on this fierce home world, and thus, Nissa despises weakness in others.
+
+Nissa’s travels have taken her to other planes, too, where she found elves thriving and even ruling. On the sunny world of Lorwyn, she met elves who fully embraced their role as the pinnacle of nature, using both life magic and its shadow to assert their supremacy. This encounter led Nissa to experiment with black mana in secret, using it to complement her elvish teachings.
+
+Nissa will need all the magic at her disposal because the Eldrazi are ravaging her plane. Her quest for elvish domination may have to be put on hold, while she and her tribe battle for survival.
+
+[Archived capture · 2014-06-23](https://web.archive.org/web/20140623173539id_/http://magic.wizards.com:80/en/story/planeswalkers/nissa-revane)
+
+</details>
+
+<details><summary>Biography · 2016-12-05</summary>
+
+Driven, devoted, and deeply connected to the land, Nissa Revane wields elemental magic. She's able to channel the mana leylines of a plane and to bring the land to life.
+
+When she was young, Nissa was shunned by her native elven village for her fearful visions and druidic powers. She left to follow the voice of the land itself-Zendikar-which was asking for her help to cleanse the dangers that slept within it. Zendikar sent its elemental embodiment to teach Nissa to connect with the land and channel its power. Armed with these new abilities, she attempted to commune with the dangers within Zendikar-the Eldrazi titans. Their immense power bent her mind, and in that moment of danger she made her first planeswalk to safety.
+
+Her compassion and fierce determination to defend Zendikar drove her to seek aid from other planes across the Multiverse. After returning home, she began to wage what seemed like an unending battle against the Eldrazi and their spawn, who threatened to devour the plane. It was a battle she couldn't win alone, and she will forever be grateful for the help of the other Planeswalkers who arrived to fight at her side.
+
+Now she has sworn an oath and joined the group of Planeswalkers known as the Gatewatch. Together with Gideon Jura, Jace Beleren, Liliana Vess, and Chandra Nalaar, Nissa travels the Multiverse fighting for the sake of the myriad worlds and all the life that inhabits them.
+
+[Archived capture · 2016-12-05](https://web.archive.org/web/20161205021223id_/http://magic.wizards.com:80/en/story/planeswalkers/nissa-revane)
+
+</details>
+
+<details><summary>Biography · 2022-12-09</summary>
+
+Nissa Revane is a powerful elven animist capable of awakening the land itself to fight at her side. Her innate connection to the primal magic of the Multiverse gives her profound respect for all life and the systems that support it. Despite her kind and soft-spoken demeanor, she fights both fiercely and relentlessly to defend the natural world wherever it is threatened.
+
+[Archived capture · 2022-12-09](https://web.archive.org/web/20221209230644id_/https://magic.wizards.com/en/story/nissa-revane-planeswalker)
+
+</details>
+
+<details><summary>More from the 2016-12-05 profile</summary>
+
+### PLANES VISITED
+
+#### INNISTRAD
+
+On this plane, humanity is terrorized by vampires, werewolves, zombies, and ghouls. Their angel has finally returned, but what new evils were released with her?
+
+[READ MORE](/story/planes/innistrad)
+
+#### RAVNICA
+
+A worldwide cityscape of grand halls, decrepit slums, and ancient ruins. Looming over it all presides the vast—and vastly powerful—City of Ravnica.
+
+[READ MORE](/story/planes/ravnica)
+
+#### KALADESH
+
+On this vibrant plane, aether powers thousands of brilliant inventions from clockwork automatons to massive airships. Genius inventors have come from all over the world to compete at the Inventors' Fair. Who will most impress the mysterious Head Judge?
+
+[READ MORE](/story/planes/kaladesh)
+
+### PLANESWALKER ALLIES AND ENEMIES
+
+#### CHANDRA NALAAR
+
+Impulsive, passionate, and short-tempered, this fire mage is as ready to explode as the pyromantic spells in her ever-growing repertoire.
+
+[LEARN MORE](/story/planeswalkers/chandra-nalaar)
+
+#### GIDEON JURA
+
+Fiercely loyal, unyielding, just, and charismatic, Gideon Jura doesn't hesitate to enter combat to defend the innocent. A powerful warrior-mage with the ability to make himself invulnerable, he wields a four-bladed surral and hieromancy magic against his foes.
+
+[LEARN MORE](/story/planeswalkers/gideon-jura)
+
+#### JACE BELEREN
+
+Brilliant, curious, and always in control, Jace is a master of mental magic: spells of illusion, deception, and mind reading. An adept analyst, he has an optimized plan (and a backup plan) for every situation.
+
+[LEARN MORE](/story/planeswalkers/jace-beleren)
+
+#### KIORA
+
+The merfolk Planeswalker Kiora believes that only by summoning the fierce krakens, serpents, and other terrors of the deep can she defeat the titans who now rule her home plane of Zendikar.
+
+[LEARN MORE](/story/planeswalkers/kiora)
+
+#### LILIANA VESS
+
+Beautiful, cunning, and ambitious to a fault, Liliana has mastered the dark art of necromancy. Her spells reanimate the dead and corrupt the living. Ageless, charismatic, she’s sharp as the edge of a razor and lives for the pursuit of power.
+
+[LEARN MORE](/story/planeswalkers/liliana-vess)
+
+#### TAMIYO
+
+A member of the secretive moonfolk, Tamiyo is driven to understand the Multiverse. She believes every plane holds a mystery, and she eagerly seeks to understand them all.
+
+[LEARN MORE](/story/planeswalkers/tamiyo)
+
+[Archived capture · 2016-12-05](https://web.archive.org/web/20161205021223id_/http://magic.wizards.com:80/en/story/planeswalkers/nissa-revane)
+
+</details>
+
+<details><summary>More from the 2017-11-21 profile</summary>
+
+### PLANES VISITED
+
+#### AMONKHET
+
+Five deadly trials await the people of this plane as they hope for a glorious death—and eternal glory in the afterlife. But their true fate lies in the hands of the sinister Nicol Bolas.
+
+[READ MORE](/story/planes/amonkhet)
+
+[Archived capture · 2017-11-21](https://web.archive.org/web/20171121151339id_/https://magic.wizards.com/en/story/planeswalkers/nissa-revane)
+
+</details>
+
+</section>
 
 <section id="cards">
 

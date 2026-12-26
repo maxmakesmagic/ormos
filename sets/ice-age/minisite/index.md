@@ -1,5 +1,7 @@
 ---
 label: Original website
+aliases:
+- http://www.wizards.com/magic/expert/Ice_Age/ice_age.asp
 source:
   url: http://www.wizards.com/magic/expert/ice_age/ice_age.asp
   wayback_url: https://web.archive.org/web/19991128190018/http://www.wizards.com/magic/expert/ice_age/ice_age.asp
