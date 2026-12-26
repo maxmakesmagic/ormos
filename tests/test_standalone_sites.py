@@ -1,6 +1,10 @@
 """Check that the archive build discovers standalone pages."""
 
+import json
+from hashlib import sha1
 from pathlib import Path
+
+import pytest
 
 from ormos.build import ArchiveBuilder
 from ormos.paths import site_file, write_new
@@ -82,3 +86,51 @@ def test_build_standalone_sites(tmp_path: Path) -> None:
     assert "<loc>https://archive.ormos.uk/first</loc>" in sitemap
     assert "<loc>https://archive.ormos.uk/first/map</loc>" in sitemap
     assert "<loc>https://archive.ormos.uk/another</loc>" in sitemap
+
+
+def test_nested_minisite(tmp_path: Path) -> None:
+    """Keep a nested menu distinct from the feature pages of either site."""
+    source = tmp_path / "source"
+    output = tmp_path / "site"
+    data = tmp_path / "data"
+    data.mkdir()
+    write_new(
+        source / "content/sample.md",
+        "---\nid: sample\npath: /en/articles/sample\nkind: article\ntitle: Sample\n---\n",
+    )
+    sites = source / "sites"
+    write_new(sites / "journal.md", "# Journal\n")
+    write_new(sites / "journal/library.md", "# Library\n")
+    write_new(sites / "journal/library.css", "#notes { color: brown }\n")
+    library = sites / "journal/library"
+    write_new(library / "index.js", "export const menu = true;\n")
+    write_new(library / "history.md", '# History\n\n<p id="note">A note</p>\n')
+    write_new(library / "history.js", "export const notes = true;\n")
+    url = "http://www.wizards.com/history/note.html"
+    capture = f"https://web.archive.org/web/19990101000000/{url}"
+    note = "/journal/library/history#note"
+    sources = library / "sources.jsonl"
+    write_new(sources, json.dumps({"url": url, "wayback_url": capture, "path": note}))
+
+    ArchiveBuilder(source, data, output, 1).build()
+    listing = site_file(output, "/minisites").read_text()
+    assert '<a href="/journal/library">Library</a>' in listing
+    assert "/journal/library/history" not in listing
+    home = site_file(output, "/journal/library").read_text()
+    history = site_file(output, "/journal/library/history").read_text()
+    assert "/assets/sites/journal/library/index.js" in home
+    assert "index.js" not in history
+    assert "/assets/sites/journal/library/history.js" in history
+    assert "history.js" not in home
+    assert "/assets/sites/journal/library.css" in home
+    assert "/assets/sites/journal/library.css" in history
+    assert (output / "assets/sites/journal/library.css").is_file()
+    assert "/journal/library/history</loc>" in (output / "sitemap-001.xml").read_text()
+    for address in (url, capture):
+        key = sha1(address.encode(), usedforsecurity=False).hexdigest()
+        bucket = output / "assets/url-lookup" / f"{key[:2]}.json"
+        assert json.loads(bucket.read_text())[key[2:]] == note
+
+    sources.write_text(sources.read_text().replace(note, "/journal/unknown"))
+    with pytest.raises(ValueError, match="Unknown minisite page"):
+        ArchiveBuilder(source, data, tmp_path / "invalid", 1).build()

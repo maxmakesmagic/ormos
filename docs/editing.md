@@ -212,11 +212,15 @@ The archive builder publishes the page at `/<slug>` with the shared archive layo
 
 For a minisite with several pages, put the menu in `sites/<slug>.md` and each feature in `sites/<slug>/<feature>.md`. Only the menu appears in the Minisites directory. Link to each feature at `/<slug>/<feature>` and add its path to the search plan.
 
+To put a minisite inside another section, give the menu and its directory the same name. For example, [Encyclopedia Dominia](../sites/the-duelist/encyclopedia-dominia.md) has its own directory at `sites/the-duelist/encyclopedia-dominia/`. Its menu appears at `/the-duelist/encyclopedia-dominia`.
+
 To embed a video, use a `<video>` element with `controls playsinline preload="metadata"` and an `aria-label`. Point `src` at the MP4 on `media.ormos.uk`. See the [Odyssey trailer](../sites/magic-odyssey/trailer-hi.md).
 
 For styles that apply only to this minisite, save a stylesheet in `sites/<slug>.css`. The menu and its feature pages share it.
 
-For interactive features, put `<feature>.js` next to `<feature>.md`. The builder loads the module on that page. You can import shared modules from the same directory with relative paths.
+For interactive features, put `<feature>.js` next to `<feature>.md`. The builder loads the module on that page. Put the menu script in `<slug>/index.js`. You can import shared modules from the same directory with relative paths.
+
+To support lookup by the original URL, add `sources.jsonl` in the feature directory. Use one row per capture with the original `url`, the `wayback_url` and the Ormos `path`. The path can include a fragment such as `#note-1`. Keep the SHA-256 of the original file in `sha256`.
 
 ## Find a page by its old URL
 

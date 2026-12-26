@@ -17,6 +17,7 @@ from .content import (
     linked_flash_ids,
     render_body,
     render_content_page,
+    web_url,
 )
 from .flash import FlashItem, FlashLibrary, FlashReferences
 from .html import (
@@ -32,7 +33,7 @@ from .html import (
 )
 from .media_links import MediaLinks
 from .media_search import MediaSearchRecord
-from .paths import component, route, site_file, write_new
+from .paths import component, read_json_lines, route, site_file, write_new
 from .podcasts import PodcastLibrary
 from .profiles import AuthorProfile
 from .search import SearchIndex
@@ -239,6 +240,7 @@ class Site:
         self.author_profiles = dict(author_profiles or {})
         self.entries: dict[str, Document] = {}
         self.site_pages: list[Document] = []
+        self.standalone_urls: dict[str, str] = {}
         self.search_targets: dict[str, tuple[str, str]] = {}
         self.flash = flash
         self.flash_pages: defaultdict[str, list[tuple[str, str]]] = defaultdict(list)
@@ -316,23 +318,31 @@ class Site:
     ) -> list[tuple[str, str]]:
         """Render each minisite and its feature pages. List only the front pages."""
         links = []
-        for root in sorted(directory.glob("*.md")):
-            path = f"/{component(root.stem)}"
+        # A menu and its feature directory share a name, even inside another site.
+        roots = {
+            page
+            for page in directory.rglob("*.md")
+            if page.parent == directory or page.with_suffix("").is_dir()
+        }
+        for root in sorted(roots):
+            features = root.with_suffix("")
+            relative = features.relative_to(directory)
+            path = route(f"/{relative.as_posix()}")
             css = root.with_suffix(".css")
             stylesheet = ""
             if css.is_file():
-                destination = Path("assets/sites") / css.name
+                destination = Path("assets/sites") / css.relative_to(directory)
                 write_new(self.output / destination, css.read_text(encoding="utf-8"))
                 stylesheet = f"/{destination.as_posix()}"
 
-            features = root.with_suffix("")
             scripts = {}
             for module in sorted(features.glob("*.js")):
-                destination = Path("assets/sites") / root.stem / component(module.name)
+                destination = Path("assets/sites") / relative / component(module.name)
                 write_new(self.output / destination, module.read_text(encoding="utf-8"))
                 scripts[module.stem] = f"/{destination.as_posix()}"
 
-            for source in (root, *sorted(features.glob("*.md"))):
+            targets = set()
+            for source in (root, *sorted(set(features.glob("*.md")) - roots)):
                 heading, _, markdown = source.read_text(encoding="utf-8").partition(
                     "\n"
                 )
@@ -346,6 +356,7 @@ class Site:
                     target = path
                 else:
                     target = f"{path}/{component(source.stem)}"
+                targets.add(target)
                 self.content_page(
                     "standalone.html",
                     title,
@@ -354,8 +365,24 @@ class Site:
                     media,
                     cards,
                     stylesheet=stylesheet,
-                    script=scripts.get(source.stem, "") if source != root else "",
+                    script=scripts.get("index" if source == root else source.stem, ""),
                 )
+            sources = features / "sources.jsonl"
+            if sources.is_file():
+                for row in read_json_lines(sources):
+                    target = row["path"]
+                    if target.partition("#")[0] not in targets:
+                        raise ValueError(
+                            f"Unknown minisite page in {sources}: {target}"
+                        )
+                    for url in (row["url"], row["wayback_url"]):
+                        if (
+                            not web_url(url)
+                            or self.standalone_urls.setdefault(url, target) != target
+                        ):
+                            raise ValueError(
+                                f"Invalid or conflicting minisite URL: {url}"
+                            )
         return links
 
     def add_document(self, document: Document) -> None:

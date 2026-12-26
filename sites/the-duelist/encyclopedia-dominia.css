@@ -1,0 +1,189 @@
+main:has(#banner, #benalia) {
+  width: min(100% - 2rem, 64rem);
+}
+article:has(#banner) {
+  background: white;
+  border: 1px solid var(--line);
+  padding: clamp(.8rem, 3vw, 2.5rem);
+}
+article:has(#banner) .article-header {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+#contents, #related, #back, #originals, #journal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.4rem;
+  clear: both;
+}
+#contents, #related, #back, #originals {
+  font: .92rem/1.6 var(--sans);
+}
+#contents {
+  margin-bottom: 1.4rem;
+}
+#contents a:first-child {
+  margin-right: auto;
+}
+#related, #back {
+  margin-top: 1.6rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+#banner img {
+  display: block;
+  margin: auto;
+}
+#intro {
+  max-width: 43rem;
+  margin: .8rem auto 1.8rem;
+  text-align: center;
+  line-height: 1.5;
+}
+.article-body:has(#banner) h2 {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin: 1em 0 .5em;
+  color: #593420;
+  font-weight: 500;
+}
+.article-body:has(#banner) h2::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid var(--line);
+}
+#fables, #volumes, #early-menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+:is(#fables, #volumes, #early-menu) a {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  padding: .5rem;
+  width: 33.333%;
+  min-height: 5.5rem;
+  border: 1px solid transparent;
+}
+#fables a:nth-child(-n+4) {
+  width: 25%;
+}
+:is(#fables, #volumes, #early-menu) a:is(:hover, :focus-visible) {
+  border-color: var(--line);
+  box-shadow: 0 2px 6px #66430b18;
+}
+#journal {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  padding: 1rem .5rem;
+  margin: 1.6rem 0;
+  border-block: 1px solid var(--line);
+}
+#journal img { width: 4.875rem; }
+#journal > div { flex: 1; }
+.article-body #journal h2 { margin-top: 0; }
+#entry-search {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6rem;
+  color: var(--muted);
+  font: .92rem/1.4 var(--sans);
+}
+#entry-search input {
+  box-sizing: border-box;
+  width: min(100%, 21rem);
+  border: 1px solid #b29979;
+  border-radius: 3px;
+  padding: .5rem .75rem;
+  font: 1.05rem/1.5 var(--serif);
+}
+#subjects {
+  columns: 3;
+  column-gap: 2rem;
+  margin: 1rem 0 2rem;
+}
+#subjects a:not([hidden]), #journal-index a {
+  display: block;
+  break-inside: avoid;
+  margin-bottom: .5rem;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+#originals + details {
+  margin-top: 1rem;
+  font-size: 1rem;
+}
+#originals + details summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+#duelist-menu p {
+  display: flow-root;
+}
+.article-body figure {
+  text-align: center;
+}
+.article-body figcaption, .article-body small {
+  color: var(--muted);
+  font-size: .95rem;
+}
+.article-body dt { margin-top: .6em; }
+#benalia {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 2rem;
+}
+#history sup {
+  font: .75em var(--sans);
+  vertical-align: super;
+  margin-left: .15em;
+}
+#history a[aria-expanded="true"] { background: #f6e1aa; }
+#notes {
+  font-size: 1.05rem;
+  line-height: 1.5;
+  padding: 1rem;
+  background: white;
+  border: 1px solid var(--line);
+  align-self: start;
+}
+#notes[aria-live] {
+  position: sticky;
+  top: 1rem;
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+}
+#notes h2 { margin: 0; font-size: 1.35rem; }
+#note-help { margin: 0; }
+#notes img { display: block; margin: 1rem auto; }
+#notes p:last-child { margin-bottom: 0; font-size: .92rem; }
+#notes button { float: right; cursor: pointer; }
+
+@media (width <= 48rem) {
+  #contents { justify-content: center; gap: .4rem 1rem; }
+  #contents a:first-child { margin-right: 0; }
+  :is(#fables, #volumes, #early-menu) a, #fables a:nth-child(-n+4) {
+    width: 50%;
+    min-height: 4.5rem;
+    padding: .25rem;
+  }
+  #journal { gap: 1rem; padding-inline: 0; }
+  #journal img { width: 3.5rem; }
+  #journal-links { column-gap: 1rem; font-size: 1.05rem; }
+  #subjects { columns: 2; column-gap: 1rem; }
+  #benalia { display: block; }
+  #notes[aria-live]:has(#note-help[hidden]) {
+    top: auto;
+    bottom: 0;
+    max-height: 32dvh;
+  }
+  #notes:has(#note-help:not([hidden])) { position: static; }
+}

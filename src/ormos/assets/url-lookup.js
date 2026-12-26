@@ -2,9 +2,8 @@ const form = document.querySelector("#url-lookup");
 const input = document.querySelector("#lookup-address");
 const button = form.querySelector("button");
 const status = document.querySelector("#url-lookup-status");
-const permalink = /^\/id\/[A-Za-z0-9_~-][A-Za-z0-9._~-]*$/;
-const duelistPage = /^\/the-duelist(?:\/issue-[1-9][0-9]*)?$/;
-const setPage = /^\/sets(?:\/[A-Za-z0-9_~-][A-Za-z0-9._~-]*)+(?:#[A-Za-z0-9_~-][A-Za-z0-9._~-]*)?$/;
+// Archive links can point to an article ID or a section of a minisite.
+const archivePage = /^(?:\/[A-Za-z0-9_~-][A-Za-z0-9._~-]*)+(?:#[A-Za-z0-9_~-][A-Za-z0-9._~-]*)?$/;
 const replay = /^https?:\/\/web\.archive\.org\/web\/\d{1,14}(?:[a-z]{1,8}_)?\/(https?:\/\/.+)$/i;
 
 function urlSpellings(address) {
@@ -50,7 +49,7 @@ async function lookup(candidates, {hashed = false, replace = false} = {}) {
       if (!shards.has(prefix)) shards.set(prefix, await loadShard(prefix));
       const destination = shards.get(prefix)[hash.slice(2)];
       if (destination === undefined) continue;
-      if (typeof destination !== "string" || !(permalink.test(destination) || setPage.test(destination) || duelistPage.test(destination))) {
+      if (typeof destination !== "string" || !archivePage.test(destination)) {
         throw new Error("Invalid archive permalink.");
       }
       if (replace) location.replace(destination);
