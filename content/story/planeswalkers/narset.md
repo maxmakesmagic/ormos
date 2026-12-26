@@ -10,6 +10,7 @@ image: https://i.ormos.uk/eb/31/eb31ac720c9ee3b0771dccf870d811d3e831b1b5c61808e6
 description: "Narset is a learned monk and one of the favorite students of her dragonlord, Ojutai. Narset channels her inner will to give her mastery over the physical and spiritual world. She is also one of the few who know the true history of Tarkir."
 source_aliases:
 - http://magic.wizards.com/node/351011
+- https://magic.wizards.com/en/story/narset-planeswalker
 detected_lang: en
 metadata_evidence:
   title:
@@ -34,6 +35,11 @@ archive_source:
   captured_at: '2016-07-18 09:54:38+00'
   template: drupal
   sha256: 8b06f00f43cd350d1bafb8ebd26bec80a5724e64a71b276b353f7ea86f7d6533
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/narset-planeswalker
+  wayback_url: https://web.archive.org/web/20221206210035id_/https://magic.wizards.com/en/story/narset-planeswalker
+  captured_at: '2022-12-06T21:00:35+00:00'
+  sha256: f8314ece5b64e38c4cc814ab0cf05e1347c4209bf62f801df851887f7289d5f5
 ---
 > "Our own selves are the greatest obstacles to enlightenment."
 
@@ -48,6 +54,20 @@ When, in relatively short order, Narset achieved the status of master, she cared
 She discovered the truth of the past of Tarkir. It was not always a world ruled by dragons as the teachings of Ojutai claimed; at one time humanoid khans led mighty clans that dominated the land. Narset also learned of a powerful spirit dragon from whom all dragons were formed. It was this being that most interested her. She could feel something more in the histories that described him, something similar to her own wanderlust. She took to meditating in these secret chambers, spending hours that crept into days and even weeks without making an appearance above.
 
 Now that her Planeswalker spark has ignited, she has the ability to walk the Blind Eternities, the space between planes, and discover new worlds, but her devotion is to her home plane of Tarkir. Narset knows that the mysterious past might hold the key to long-lost magic, power that might not just benefit her clan, but the whole of Tarkir. So she carefully and painstakingly continues her research. She will wait, ever patient, for her time.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-06</summary>
+
+Now that Narset's Planeswalker spark has ignited, she has the ability to walk the Blind Eternities, the space between planes, and discover new worlds—but her devotion is to her home plane of Tarkir. Narset knows that the mysterious past might hold the key to long-lost magic, power that might not just benefit her clan, but the entire Plane. So she carefully and painstakingly continues her research. She will wait, ever patient, for her time.
+
+[Archived capture · 2022-12-06](https://web.archive.org/web/20221206210035id_/https://magic.wizards.com/en/story/narset-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

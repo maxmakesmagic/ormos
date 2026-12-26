@@ -10,6 +10,8 @@ image: https://i.ormos.uk/85/4b/854b1c375eadf9dbf3a718450ae7bf8793503d3723db0049
 description: "Lacking talent and discipline as a necromancy student, Tibalt was consumed with hatred, isolation, and failure. Now half devil, his pain is his power."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/tibalt
+- https://magic.wizards.com/en/story/planeswalkers/tibalt
+- https://magic.wizards.com/en/story/tibalt-planeswalker
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,15 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/tibalt
+  wayback_url: https://web.archive.org/web/20140622162254id_/http://magic.wizards.com:80/en/story/planeswalkers/tibalt
+  captured_at: '2014-06-22T16:22:54+00:00'
+  sha256: 2fff2186b572b116340493f15eeebc8441717fb43613f172e1108b645e413a71
+- url: https://magic.wizards.com/en/story/tibalt-planeswalker
+  wayback_url: https://web.archive.org/web/20221206020142id_/https://magic.wizards.com/en/story/tibalt-planeswalker
+  captured_at: '2022-12-06T02:01:42+00:00'
+  sha256: 76dd4fa298fa4193bf050d9610dc035bb413d087382111ca0cde1f764be396dd
 ---
 > "Pained defiance or shameful surrender—every reaction is a pleasant surprise."
 
@@ -62,6 +73,38 @@ As if summoned by the evil nature of these new experiments, devils began to gath
 Filled with a new sense of power, Tibalt grew more sadistic and careless, oblivious to the whisperings of the townsfolk. It was only a matter of time before inquisitors kicked down the door of his lab. Cornered in a room of torture devices, Tibalt should have been executed or jailed for life. Instead, he invoked a potent and hateful spell, from the devil's utterances and his own grim discoveries. The spell fused his own essence with theirs, at the cost of experiencing all the pain he had inflicted on others.
 
 In that moment, Tibalt's Planeswalker spark ignited, flinging him across the universe and away from the inquisitors' blades. Now half-devil, Tibalt is free to practice his "art" from plane to plane.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2014-06-22</summary>
+
+Lacking talent and discipline in his necromancy studies, Tibalt became consumed with hatred. His only joys were that of torture and inflicting pain. Counseled by dark forces, he fused his soul with those of demons. Now he delights in hellish agony across the planes.
+
+The student of an Innistrad necromancer, Tibalt tried to follow in his master's footsteps, cobbling together and reanimating corpses. But he lacked the necessary skills for such exacting work.
+
+Nursing a growing seed of hatred, fed by his failure and isolation, he started turning his talents toward the realm of the living. His experiments tested the ability of living organisms to withstand pain, using only vermin at first, but eventually moving on to humans.
+
+As if summoned by the evil nature of these new experiments, devils began to gather near Tibalt's laboratory at night, whispering in their strange chittering tongue. They offered Tibalt insights into what fascinated him most: the true nature of pain.
+
+Filled with a new sense of power, Tibalt grew more sadistic and careless, oblivious to the whisperings of the townsfolk. It was only a matter of time before inquisitors kicked down the door of his lab. Cornered in a room of torture devices, Tibalt should have been executed or jailed for life. Instead, he invoked a potent and hateful spell, from the devil's utterances and his own grim discoveries. The spell fused his own essence with theirs, at the cost of experiencing all the pain he had inflicted on others.
+
+In that moment, Tibalt's Planeswalker spark ignited, flinging him across the universe and away from the inquisitors' blades. Now half-devil, Tibalt is free to practice his "art" from plane to plane.
+
+[Archived capture · 2014-06-22](https://web.archive.org/web/20140622162254id_/http://magic.wizards.com:80/en/story/planeswalkers/tibalt)
+
+</details>
+
+<details><summary>Biography · 2022-12-06</summary>
+
+A sadistic, interplanar menace who revels in the suffering of others, Tibalt brings misery and conflict wherever he goes. Though born human on Innistrad, his fascination with pain drove him to explore fiendish magic that ultimately transformed him into a half-devil.
+
+[Archived capture · 2022-12-06](https://web.archive.org/web/20221206020142id_/https://magic.wizards.com/en/story/tibalt-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

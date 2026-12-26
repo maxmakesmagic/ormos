@@ -10,6 +10,8 @@ image: https://i.ormos.uk/93/47/934766730a026790981f9f8ede755a3166edbcac41947d5e
 description: "A member of the secretive moonfolk, Tamiyo is driven to understand the Multiverse. She believes every plane holds a mystery, and she eagerly seeks to understand them all."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/tamiyo
+- https://magic.wizards.com/en/story/planeswalkers/tamiyo
+- https://magic.wizards.com/en/story/tamiyo-planeswalker
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,15 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/tamiyo
+  wayback_url: https://web.archive.org/web/20161231170206id_/http://magic.wizards.com:80/en/story/planeswalkers/tamiyo
+  captured_at: '2016-12-31T17:02:06+00:00'
+  sha256: 8590faf78a6889ba3f524de89c71587da45a8c330f5e2edac48b8e76ed9a79e5
+- url: https://magic.wizards.com/en/story/tamiyo-planeswalker
+  wayback_url: https://web.archive.org/web/20221127021546id_/https://magic.wizards.com/en/story/tamiyo-planeswalker
+  captured_at: '2022-11-27T02:15:46+00:00'
+  sha256: c1eba1f44dfdf5b2dd33abd2543e54c01041579bdd1512da4e8ff083fe1a7480
 ---
 > "True riches are found in the mazes of the mind."
 
@@ -60,6 +71,62 @@ Tamiyo is particularly enamored with the mysteries of Innistrad and its silver m
 Her curiosity eventually led her to the door of the famed astronomancer Jenrik, where she spent months poring over his countless charts and adding her own observations.
 
 Later, when Innistrad’s guardian angel finally returned to the realm, Tamiyo wrote extensive theories about the angel's effects on the land, its creatures, and its moon. The nature of the Helvault, the creation of the wolfir, the appearance of the gryffs, and the origins of the newly empowered holy wards are all filling her scrolls with more questions than she has answers.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2016-12-31</summary>
+
+When the field scholar Tamiyo became a Planeswalker, the potential knowledge of the Multiverse was greater than any power she could ever desire. A blue mage, she doesn't use brute force to get what she wants, but rather knowledge, defense, persistence, and the mind.
+
+Her moonfolk, the soratami of Kamigawa, are a secretive and inquisitive race. Their knowledge of the metaphysical forces on their world is unparalleled. As a Planeswalker, Tamiyo sees each new plane as an unexplored treasure trove of knowledge to be brought back to her people's great scroll towers. She maintains relationships with other planeswalkers across the Multiverse and trades stories from travel.
+
+Tamiyo is particularly enamored with the mysteries of Innistrad and its silver moon. Observing them for many cycles, she carefully charted the forces at work, including the moon's influence on the lycanthropic curse and the ebb and flow of the vampire frenzies. Her curiosity eventually led her to the door of the famed astronomancer Jenrik, where she spent months poring over his countless charts and adding her own observations.
+
+Later, when Innistrad's guardian angel finally returned to the realm, Tamiyo wrote extensive theories about the angel's effects on the land, its creatures, and its moon. The nature of the Helvault, the creation of the wolfir, the appearance of the gryffs, and the origins of the newly empowered holy wards filled her scrolls with more questions than she had answers.
+
+One day, Tamiyo discovered Nahiri's work in manipulating the flow of mana on the plane. She sent Jenrik to Stensia to confirm her theories, entrusting her journal to him while she investigated the effects of the altered mana flow. After Jenrik's untimely demise, Jace Beleren found the journal, returning it to Tamiyo when he encountered her at Thraben Cathedral, where the two Planeswalkers battled Avacyn. Tamiyo witnessed the archangel's unmaking and the subsequent emergence of the Eldrazi titan Emrakul. She risked much to aid the Planeswalkers of the Gatewatch in their battle against Emrakul, and lent the power of her scrolls to help trap the titan in Innistrad's silver moon.
+
+[Archived capture · 2016-12-31](https://web.archive.org/web/20161231170206id_/http://magic.wizards.com:80/en/story/planeswalkers/tamiyo)
+
+</details>
+
+<details><summary>Biography · 2022-11-27</summary>
+
+The story of the Multiverse spans countless planes and stretches back thousands of generations—and Tamiyo won’t rest until she’s documented it all. An intrepid researcher in search of deep truths and hidden secrets, she tries to avoid interfering in the history she studies. Yet despite her efforts to remain impartial, she has an uncanny knack for putting herself at the center of events that will define the Multiverse for generations to come.
+
+[Archived capture · 2022-11-27](https://web.archive.org/web/20221127021546id_/https://magic.wizards.com/en/story/tamiyo-planeswalker)
+
+</details>
+
+<details><summary>More from the 2016-12-31 profile</summary>
+
+### PLANESWALKER ALLIES AND ENEMIES
+
+#### JACE BELEREN
+
+A prodigy with a sometimes dangerous appetite for knowledge, Jace’s skills in illusion, mind-reading, and memory modification are nearly limitless as a Planeswalker.
+
+[LEARN MORE](/story/planeswalkers/jace-beleren)
+
+#### CHANDRA NALAAR
+
+Impulsive, passionate, and short-tempered, this fire mage is as ready to explode as the pyromantic spells in her ever-growing repertoire.
+
+[LEARN MORE](/story/planeswalkers/chandra-nalaar)
+
+#### NISSA REVANE
+
+Beautiful, proud, and ruthless, this nature mage believes elves are the rightful heirs of all planes of the Multiverse—and she’s determined to make it so.
+
+[LEARN MORE](/story/planeswalkers/nissa-revane)
+
+[Archived capture · 2016-12-31](https://web.archive.org/web/20161231170206id_/http://magic.wizards.com:80/en/story/planeswalkers/tamiyo)
+
+</details>
+
+</section>
 
 <section id="cards">
 

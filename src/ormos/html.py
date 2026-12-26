@@ -14,6 +14,7 @@ with files("ormos").joinpath("config.toml").open("rb") as stream:
     _CONFIG = tomli.load(stream)
 
 HISTORIES: dict[str, dict[str, str]] = _CONFIG["histories"]
+STORY_DIRECTORIES: dict[str, str] = _CONFIG["story_directories"]
 SITE_NAME: str = _CONFIG["site"]["name"]
 PUBLIC_ARCHIVE_ORIGIN: str = _CONFIG["site"]["archive_origin"]
 VIDEO_ROUTE: str = _CONFIG["media"]["route"]

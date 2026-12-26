@@ -10,6 +10,8 @@ image: https://i.ormos.uk/e5/15/e51545186496ce65cf2fbb24c8e59b2e8f9a0490010c8222
 description: "This brilliant, daring mage is master of lightning storms. Both talented and loyal, he was used by his own guild, the Izzet. But Ral never gives up without a fight…"
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/ral-zarek
+- https://magic.wizards.com/en/story/planeswalkers/ral-zarek
+- https://magic.wizards.com/en/story/ral-zarek-planeswalker
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,11 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/ral-zarek-planeswalker
+  wayback_url: https://web.archive.org/web/20221203212923id_/https://magic.wizards.com/en/story/ral-zarek-planeswalker
+  captured_at: '2022-12-03T21:29:23+00:00'
+  sha256: af8022a57d86fa14457e90e7b83676923712e62a72f5bc8412d6fc7d88dd17ed
 ---
 ## Biography
 
@@ -62,6 +69,20 @@ Ral and his team of mages diligently tracked down every clue they could discover
 Ral believes he was the more deserving choice. And his resentment runs deep.
 
 Now Ral is determined to prove his worth, in his defiance of his guildmaster. He will show everyone what a brilliant storm-wielding Planeswalker can do, at any cost—even the guild loyalty he once cherished.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-03</summary>
+
+Brilliant, unpredictable, and daring, Ral Zarek was always testing boundaries (and nerves) as a young mage. His bright, fearless skill made him a natural at harnessing the chaotic power of lightning and storms.
+
+[Archived capture · 2022-12-03](https://web.archive.org/web/20221203212923id_/https://magic.wizards.com/en/story/ral-zarek-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

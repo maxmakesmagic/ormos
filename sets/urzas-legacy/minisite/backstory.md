@@ -7,6 +7,7 @@ source:
   capture_id: 3694131
   sha256: c1dd421fefdd4832f29d89a69466d1a0a105b267dd5fda0dbfb76a31c9e2fc65
 aliases:
+- http://www.wizards.com/magic/expert/Urzas_Legacy/UZL_Backstory.asp
 - https://www.wizards.com/magic/expert/urzas_legacy/UZL_Backstory.asp
 sections:
   image-1:

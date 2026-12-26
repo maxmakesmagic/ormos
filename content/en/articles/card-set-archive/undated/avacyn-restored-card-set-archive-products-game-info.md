@@ -125,7 +125,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 On this plane, humanity is terrorized by vampires, werewolves, zombies, and ghouls. Their angel has finally returned, but what new evils were released with her?
 
-[READ MORE](/en/articles/uncategorised/undated/innistrad)
+[READ MORE](/story/planes/innistrad)
 
 ## MECHANICS
 

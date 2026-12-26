@@ -8,6 +8,7 @@ published: null
 authors: []
 source_aliases:
 - https://magic.wizards.com/en/node/1268131
+- https://magic.wizards.com/en/story/jaya-planeswalker
 image: https://i.ormos.uk/a0/d3/a0d3ad62b84d83b2b532107bdfd39afe362efa45e22f042b87899fde750707f5.jpg
 detected_lang: en
 metadata_evidence:
@@ -32,12 +33,31 @@ archive_source:
   captured_at: '2018-05-08 01:47:57+00'
   template: drupal
   sha256: a2ac9869aeb349dcda50b4425150838d9c3180d3353a720f511a6cac3b743bc6
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/jaya-planeswalker
+  wayback_url: https://web.archive.org/web/20221206020207id_/https://magic.wizards.com/en/story/jaya-planeswalker
+  captured_at: '2022-12-06T02:02:07+00:00'
+  sha256: 23d3786a7c000885f2a2a18ca7c02e2b5e80a1ab21d8812aa09cac0753789932
 ---
 > "So a while ago I go to Regatha, have a few drinks, talk too much, and apparently help some folks with some really impressive pyromancy. 200 years later, I find out they founded a religion about me. Frankly, it’s all a little embarrassing."
 
 ## Biography
 
 Jaya Ballard is a native of Dominaria and a prominent part of both its past and its present. In her reckless youth, she sold her considerable pyromantic talents to the highest bidder as a task mage. After her spark ignited, as a Planeswalker, her influence has spread through the Multiverse across generations and her mastery of fire magic has inspired the practice of monks and mercenaries alike. During her adventures on Dominaria, Jaya—along with the Planeswalker Freyalise and the immortal wizard Jodah—played an instrumental role in ending the Ice Age. For fifteen centuries, Jaya wielded the same incredible power as other Planeswalkers of her era, but it was not to last. Following the Mending, Jaya is now “merely” human. Though rumors suggested that her wild and impetuous nature had caused her death, Jaya remains very much alive. Unlike the temporal adept Teferi and the artificial Planeswalker Karn, Jaya is aging normally, fully accepting that she is near the end of a long and productive life. The Planeswalker Chandra Nalaar trained at Keral Keep, a pyromantic monastery founded by Jaya herself on the plane of Regatha. Chandra has arrived on Dominaria with Jaya’s trademark goggles in-hand, hoping to learn from the ultimate master of pyromancy.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-06</summary>
+
+Jaya Ballard is among the oldest Planeswalkers in the Multiverse. Born on Dominaria more than 1,500 years ago, she was a hot-headed, sarcastic hero who played an important part in the plane’s early history before disappearing for centuries. In recent years, she resurfaced as an older, wiser mentor to fledgling pyromancers, including her most promising student: Chandra Nalaar.
+
+[Archived capture · 2022-12-06](https://web.archive.org/web/20221206020207id_/https://magic.wizards.com/en/story/jaya-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

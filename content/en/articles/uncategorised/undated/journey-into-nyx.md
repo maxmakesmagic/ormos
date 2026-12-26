@@ -113,7 +113,7 @@ Includes a player's guide with pictures of all cards in the set, nine 15-card bo
 
 Theros is ruled by an awe-inspiring pantheon of gods. Mortals tremble before them, feel the sting of their petty whims, and live in terror of their wrath.
 
-[READ MORE](/en/articles/uncategorised/undated/theros)
+[READ MORE](/story/planes/theros)
 
 ## MECHANICS
 

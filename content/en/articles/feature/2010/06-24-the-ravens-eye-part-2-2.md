@@ -91,4 +91,8 @@ render_recovery: []
 
 ![The Raven's Eye, Part 2: Page 8](https://i.ormos.uk/05/38/05385481c798d1f25677e69fd19ec16c2e5b0a219bcad0312f11173ce4bf8d93.jpg)
 
- 
+<div class="archive-note">
+
+[All webcomics](/story/webcomics#the-ravens-eye) · [Part 1](/en/articles/feature/2010/06-17-the-ravens-eye-part-1-3) · **Part 2** · [Part 3](/en/articles/feature/2010/07-01-the-ravens-eye-part-3)
+
+</div>

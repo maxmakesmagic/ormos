@@ -91,4 +91,8 @@ render_recovery: []
 
 ![The Wild Son, Part 2: Page 8](https://i.ormos.uk/16/80/1680ec46564bbc1a656a9761cdf33b67443acdcbe1f0bd076dc081e122b279f2.jpg)
 
- 
+<div class="archive-note">
+
+[All webcomics](/story/webcomics#the-wild-son) · [Part 1](/en/articles/feature/2009/12-03-the-wild-son-part-1) · **Part 2** · [Part 3](/en/articles/feature/2009/12-17-the-wild-son-part-3)
+
+</div>

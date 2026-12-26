@@ -8,6 +8,9 @@ published: null
 authors: []
 image: https://i.ormos.uk/2b/14/2b1455bb8497c7035f8c0907d22e4866809ba4f089a64a295d8c05347a026e81.jpg
 description: "The merfolk Planeswalker Kiora believes that only by summoning the fierce krakens, serpents, and other terrors of the deep can she defeat the titans who now rule her home plane of Zendikar."
+source_aliases:
+- https://magic.wizards.com/en/story/kiora-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/kiora
 detected_lang: en
 metadata_evidence:
   title:
@@ -37,6 +40,11 @@ archive_source:
   sha256: bc0e73fba6cd724fc8e0659d35a05fe4dfda828f880fad3540221036fb2bc348
 render_recovery:
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/kiora-planeswalker
+  wayback_url: https://web.archive.org/web/20221209233001id_/https://magic.wizards.com/en/story/kiora-planeswalker
+  captured_at: '2022-12-09T23:30:01+00:00'
+  sha256: ae210235dbc48a9595c6741e5306c3e57dfe2229e844dd7de89fc0bf75df4ef4
 ---
 ## Biography
 
@@ -47,6 +55,20 @@ Kiora has come to Theros in search of the immense sea creatures that dwell here.
 Some tritons believe that Kiora is an avatar or herald of Thassa, god of the sea. Kiora does not disabuse them of this notion—in fact, she rather enjoys the attention. Thassa, however, might take offense if Kiora continues to appropriate her proper worship.
 
 * * *
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-09</summary>
+
+Cocky, brash, and occasionally selfish, Kiora is a merfolk Planeswalker who wields a magical bident she once stole from a god. She shares a close bond with creatures of the ocean, especially the titanic leviathans that lurk deep beneath the waves.
+
+[Archived capture · 2022-12-09](https://web.archive.org/web/20221209233001id_/https://magic.wizards.com/en/story/kiora-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

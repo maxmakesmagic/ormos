@@ -1,13 +1,16 @@
 ---
 id: nznhnn2h
-kind: article
+kind: story
 lang: en
-path: /en/articles/uncategorised/undated/zendikar
+path: /story/planes/zendikar
 title: ZENDIKAR
 published: null
-column_slug: uncategorised
-column: uncategorised
 authors: []
+image: https://i.ormos.uk/09/46/0946f039ef39651307ca3a6600602ec3ebb5305f0aebf38b86320555e08d22df.jpg
+source_aliases:
+- https://magic.wizards.com/en/story/planes/zendikar
+- https://magic.wizards.com/en/story/zendikar-plane
+- http://magic.wizards.com/content/plane/zendikar
 detected_lang: en
 metadata_evidence:
   title:
@@ -44,14 +47,125 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planes/zendikar
+  wayback_url: https://web.archive.org/web/20140622143532id_/http://magic.wizards.com:80/en/story/planes/zendikar
+  captured_at: '2014-06-22T14:35:32+00:00'
+  sha256: 47eecc087164673df8d07dd5fd0cb1ed5d79abaf16efefed379e41d91dd6b033
+- url: http://magic.wizards.com:80/en/story/planes/zendikar
+  wayback_url: https://web.archive.org/web/20161216094224id_/http://magic.wizards.com:80/en/story/planes/zendikar
+  captured_at: '2016-12-16T09:42:24+00:00'
+  sha256: 3fb5a3bd32542a1ce0a7bb29f7bab93c83c8bb6584be8b7fedae86e4ce7b50d2
+- url: http://magic.wizards.com:80/en/story/planes/zendikar
+  wayback_url: https://web.archive.org/web/20170904140758id_/http://magic.wizards.com:80/en/story/planes/zendikar
+  captured_at: '2017-09-04T14:07:58+00:00'
+  sha256: dd40d858728b730dfe67184167626468afcf1ac659f46e9d1979bf67a29c886a
+- url: https://magic.wizards.com/en/story/zendikar-plane
+  wayback_url: https://web.archive.org/web/20221206010729id_/https://magic.wizards.com/en/story/zendikar-plane
+  captured_at: '2022-12-06T01:07:29+00:00'
+  sha256: e7ba771ee8b0969e7e85df4df9f7b22624413534449c80805d7bd6c0c52375ae
 ---
-## ZENDIKAR
-
 A tumultuous plane of wild mana, unstable weather, and floating terrain, Zendikar is a world of incomparable natural beauty and danger. A dynamic plane, the landscape is affected by volatile seismic movements known as "the Roil," whose violent shifts make life there precarious, unpredictable, and full of adventure. Rivers cascade down from above the skyline. Craggy peaks lurch to crush those who would scale their heights. Lush forests and murky swamps grow over upturned ruins, which hide ancient secrets. Large and mysterious stone formations known as hedrons, the ancient handiwork of the Lithomancer Nahiri, remain as a reminder of calmer days on the plane. Days before the Eldrazi returned. . .
 
 The Eldrazi titans are inscrutable entities of the Blind Eternities, able to travel between planes to devour worlds. Unable to defeat them, the Planeswalkers Nahiri, Sorin, and Ugin used the hedrons to contain and immobilize the titans. They remained trapped in stasis and hidden for millenia until three new Planeswalkers—Chandra Nalaar, Jace Beleren, and Sarkhan Vol—inadvertently released them.
 
 Freed from their imprisonment, the Eldrazi titans summoned forth their spawn and spread throughout the plane, consuming two of Zendikar's seven continents and leaving dust in their wake. But after their long imprisonment and rapid encroachment, the titans still needed to feed and recover their strength. Sightings of the titans themselves subsided, then ceased entirely. Zendikari inhabitants who survived the destruction then adapted, reformed alliances, and battled the remaining Eldrazi spawn. But in recent days, the waves of spawn have emerged stronger than before, targeting Zendikari settlements and destroying the land itself. Leaderless and hounded by inscrutable and increasingly strong enemies, the Zendikari are now under desperate pressure to find allies, defenses, and the means to survive.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Profile · 2014-06-22</summary>
+
+This land of rare, primal mana is precarious, unpredictable, and lethal. And that was before the Eldrazi…
+
+Large and mysterious stone hedrons litter the plane and sky, remnants of a strange and ancient civilization that wielded unimaginable arcane power. Long ago, that civilization collapsed for reasons few know.
+
+Unlike other planes, Zendikar hosts a unique spell-like mana that seems nearly alive to those who wield it. This raw power makes Zendikar a dynamic world, ever changing and crackling with intense magical effects. Seas blast forth geysers of elemental water. Mountains lurch up and down to crush those who would scale their heights. Forests alter their flow of gravity or patterns of growth. The land and its botanical life sometimes writhe, as though in pain. This volatility is called "The Roil."
+
+It's known as a deathtrap—a place of deadly perils, where mana-hungry Planeswalkers and explorers risk their lives to exploit its treasurers. But now the perils have taken an even deadlier turn.
+
+Unknown to the plane's denizens, there's a sinister reason for Zendikar's danger. For millennia, the depths of this plane have imprisoned the Eldrazi, astral monstrosities from between the planes. Now the Eldrazi have awakened—and they're devouring everything in their path.
+
+As if that weren't enough, the presence of the Eldrazi has caused a host of bizarre, lesser drone creatures to spring into existence: the brood lineages. They, too, were imprisoned, along with their Eldrazi hosts.
+
+Unable to escape back into the Æther, the Eldrazi turn their dread appetite on the plane to which they are trapped.
+
+The cunning explorers and survivors who once learned to coexist with Zendikar's wild dangers now face an unfathomable force. Petty squabbles across the continents die in irrelevance. Elves and humans, goblins and merfolk, kor and vampires, rush to defend Zendikar from its astral inmates. Hope is scarce.
+
+The cruelest joke of all? The fate of Zendikar may rest in the hands of two Planeswalkers, Nissa Revane and Sorin Markov, both enemies to the core.
+
+[Archived capture · 2014-06-22](https://web.archive.org/web/20140622143532id_/http://magic.wizards.com:80/en/story/planes/zendikar)
+
+</details>
+
+<details><summary>Profile · 2017-09-04</summary>
+
+A tumultuous plane of wild mana, unstable weather, and floating terrain, Zendikar is a world of incomparable natural beauty and danger. The plane is wracked by volatile seismic movements known as “the Roil.” Violent shifts in the landscape make life precarious, unpredictable, and full of adventure. Rivers cascaded down from above the skyline. Craggy peaks lurch to crush those who would scale their heights. Lush forests and murky swamps grow over upturned ruins hiding ancient secrets. Massive stone formations known as hedrons, the ancient handiwork of the Planeswalkers Ugin, Sorin, and Nahiri the Lithomancer, remain as a reminder of calmer days on the plane. Days before the Eldrazi escaped.
+
+The Eldrazi were three inscrutable entities of the Blind Eternities, able to travel between planes to devour worlds. Unable to defeat the titans, the ancient Planeswalkers used the hedrons to lure, contain, and immobilize them. They remained trapped in stasis and hidden for millennia until younger Planeswalkers inadvertently released them.
+
+Freed from their imprisonment, the Eldrazi titans summoned their spawn and spread throughout the plane, consuming two of Zendikar's seven continents and leaving chalk deserts and warped Escher-scapes in their wake. The Zendikari who endured the destruction adapted and built alliances; kor and merfolk, elves and humans, even the proud and deadly vampire families of Guul Draz. With the help of the four founding Planeswalkers of the Gatewatch – Gideon Jura, Nissa Revane, Jace Beleren, and Chandra Nalaar – the titans Ulamog and Kozilek were destroyed near the city of Sea Gate. Zendikar struggles to recover, with vast areas depopulated and devastated.
+
+[Archived capture · 2017-09-04](https://web.archive.org/web/20170904140758id_/http://magic.wizards.com:80/en/story/planes/zendikar)
+
+</details>
+
+<details><summary>More from the 2016-12-16 profile</summary>
+
+### LEGENDARY CREATURES
+
+#### Akiri, Line-Slinger
+
+Akiri once guided a kor band on Zendikar, but she struck out on her own when an Eldrazi attack killed her comrades. Now she uses her line-slinging expertise to safeguard travelers from Ulamog. Death won't catch Akiri off-guard—she believes preparation and self-reliance are the keys to survival in a hostile world, and they've kept her alive so far.
+
+[View Card](https://web.archive.org/web/20161216094224/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=420643)
+
+#### Bruse Tarl, Boorish Herder
+
+A Zendikar native, Bruse Tarl was once a humble nomadic herder known for the colorful manner in which he motivated his oxen. When swarms of Eldrazi monsters spread across the continent of Akoum, threatening to annihilate his caravan, Bruse organized a resistance. After dozens of battles, the fame of his feats against the Eldrazi is only exceeded by the creativity of the insults he hurls at them.
+
+[View Card](https://web.archive.org/web/20161216094224/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=420647)
+
+[Archived capture · 2016-12-16](https://web.archive.org/web/20161216094224id_/http://magic.wizards.com:80/en/story/planes/zendikar)
+
+</details>
+
+<details><summary>More from the 2017-09-04 profile</summary>
+
+### CREATURE RACES
+
+#### ELDRAZI
+
+Once released from their prison inside Zendikar, the three Eldrazi titans spawned many lesser Eldrazi, which consumed all energy and matter as they expanded across Zendikar. Despite the defeat of the titans, many of their bizarre and vicious creations still wander the plane, seeking only to devour.
+
+[VIEW CARDS](https://web.archive.org/web/20170904140758/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&sort=color+&action=advanced&block=+%5b%22Zendikar+Block%22%5d&subtype=+%5b%22Eldrazi%22%5d)
+
+#### VAMPIRES
+
+The vampires of Zendikar hid a terrible secret: ages ago, they were thralls of the Eldrazi. When their masters returned, many fell back under their sway – either as a conscious decision or through magical compulsion. Others, led by Bloodchief Drana, fled to Tazeem, where they joined the resistance armies under General Tazri and Gideon Jura.
+
+[VIEW CARDS](https://web.archive.org/web/20170904140758/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&sort=color+&action=advanced&block=+%5b%22Zendikar+Block%22%5d&subtype=+%5b%22vampire%22%5d)
+
+#### ELVES
+
+Most elves lived in the treetops of Ondu and Bela Ged. When the Eldrazi were released, the nations of Bala Ged – the Joraga and Mul Daya – were virtually exterminated. Some survivors joined the Tajuru nation in Ondu; others continue to fight alone against the remaining Eldrazi spawn.
+
+[VIEW CARDS](https://web.archive.org/web/20170904140758/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&sort=color+&action=advanced&block=+%5b%22Zendikar+Block%22%5d&subtype=+%5b%22Elf%22%5d)
+
+### CARD SETS
+
+#### Battle for Zendikar
+
+Return to the wild plane of Zendikar, where the monstrous Eldrazi threaten the entire world with destruction. The plane's inhabitants, and even the land itself, stand united to oppose them.
+
+[LEARN MORE](/sets/battle-for-zendikar)
+
+[Archived capture · 2017-09-04](https://web.archive.org/web/20170904140758id_/http://magic.wizards.com:80/en/story/planes/zendikar)
+
+</details>
+
+</section>
 
 ## LEGENDARY CREATURES
 
@@ -209,21 +323,21 @@ There's a sinister reason for Zendikar's dangers and rare mana. For millennia, t
 
 ## ARTICLE ARCHIVE
 
-[![](https://i.ormos.uk/d6/94/d694a6e00a6f88a00b756f88ad48382c33f47599da5ac2490a61bd4e28694fb4.jpg)](/en/articles/magic-story/2014/08-06-dreams-of-the-damned) 
+[![](https://i.ormos.uk/d6/94/d694a6e00a6f88a00b756f88ad48382c33f47599da5ac2490a61bd4e28694fb4.jpg)](/en/articles/magic-story/2014/08-06-dreams-of-the-damned)
 
-[article UNCHARTED REALMS](/en/articles/magic-story/2014/08-06-dreams-of-the-damned) 
+[article UNCHARTED REALMS](/en/articles/magic-story/2014/08-06-dreams-of-the-damned)
 
-[Dreams of the Damned](/en/articles/magic-story/2014/08-06-dreams-of-the-damned) 
+[Dreams of the Damned](/en/articles/magic-story/2014/08-06-dreams-of-the-damned)
 
 [by Nik Davidson](/en/articles/magic-story/2014/08-06-dreams-of-the-damned)
 
 The demon Ob Nixilis prepares to set the next part of his plan in motion.
 
-[![](https://i.ormos.uk/26/52/26528403ba74381777b4e5e4c88cf4f561c6d968b04033fe39d2066acbb67c60.jpg)](/en/articles/magic-story/2014/06-25-nissa-worldwaker) 
+[![](https://i.ormos.uk/26/52/26528403ba74381777b4e5e4c88cf4f561c6d968b04033fe39d2066acbb67c60.jpg)](/en/articles/magic-story/2014/06-25-nissa-worldwaker)
 
-[article UNCHARTED REALMS](/en/articles/magic-story/2014/06-25-nissa-worldwaker) 
+[article UNCHARTED REALMS](/en/articles/magic-story/2014/06-25-nissa-worldwaker)
 
-[Nissa, Worldwaker](/en/articles/magic-story/2014/06-25-nissa-worldwaker) 
+[Nissa, Worldwaker](/en/articles/magic-story/2014/06-25-nissa-worldwaker)
 
 [by Adam Lee](/en/articles/magic-story/2014/06-25-nissa-worldwaker)
 
@@ -231,4 +345,9 @@ Nissa lay pinned on her back. Piece by piece, she began to remember. Ulamog had 
 
 show more articles
 
-[![ALARA](https://i.ormos.uk/ce/b4/ceb4774d4aa23479d7e5edc85bd2b2a2405aa6a1e115d7436ce04dbc2ab69557.jpg) ALARA](/en/articles/uncategorised/undated/alara) [![DOMINARIA](https://i.ormos.uk/85/cc/85ccf86dbcc75ce7f2d2c3cb9846a452ca088351dca5ddc1f48bd10026115048.jpg) DOMINARIA](/en/articles/uncategorised/undated/dominaria) [![FIORA](https://i.ormos.uk/79/06/7906f2f861f27a1a2bd888ddf2a48c954fe8dfd91ec3927b58ad5002ca1390e2.jpg) FIORA](/en/articles/uncategorised/undated/fiora) [![INNISTRAD](https://i.ormos.uk/93/4e/934e887846510025de67fc434b44a3d64d34cb70387e192b9a0400812946c0a9.jpg) INNISTRAD](/en/articles/uncategorised/undated/innistrad) [![KAMIGAWA](https://i.ormos.uk/db/96/db96ef4e5decfcb7a6ebd066e35ff9b05765a9aceae41675d5c3bae7797ac1c3.jpg) KAMIGAWA](/en/articles/uncategorised/undated/kamigawa) [![LORWYN / SHADOWMOOR](https://i.ormos.uk/6d/14/6d14425bd604e9920331a7952d8c446c0443ed75d820c3a702d6fa2196bd6bb3.jpg) LORWYN / SHADOWMOOR](/en/articles/uncategorised/undated/lorwyn-shadowmoor) [![MIRRODIN](https://i.ormos.uk/e6/3a/e63a19052f3eb6e4fda268b5c56b2535e0e65ba2e198c9e364912d402ac205ba.jpg) MIRRODIN](/en/articles/uncategorised/undated/mirrodin) [![NEW PHYREXIA](https://i.ormos.uk/3f/90/3f90cad958727395848bcf520a9508c9daeb4cb7b85abf35783e1c56810fd5bb.jpg) NEW PHYREXIA](/en/articles/uncategorised/undated/new-phyrexia) [![RAVNICA](https://i.ormos.uk/3c/48/3c487c57ee856cbc961ebdedee341203dd7a28724c86c6e46b2efc991b6bb9e2.jpg) RAVNICA](/en/articles/uncategorised/undated/ravnica) [![SHANDALAR](https://i.ormos.uk/de/f9/def9b265077e5a5c59c6297a7a326ca4f301afc2cb8b3a1b707e39b82a5f8f2c.jpg) SHANDALAR](/en/articles/uncategorised/undated/shandalar) [![TARKIR'S PAST](https://i.ormos.uk/3a/5c/3a5c7b7d5c4b73be336f48f527bde68ac9d98f77d7dcfc70f1dbd2c7c163547c.jpg) TARKIR'S PAST](/en/articles/uncategorised/undated/tarkirs-past) [![THEROS](https://i.ormos.uk/95/e2/95e210a0c84ac989e9338a116a9becd9fad7e7cb1730ee8983c4ea1442edc157.jpg) THEROS](/en/articles/uncategorised/undated/theros) [![ZENDIKAR](https://i.ormos.uk/8b/81/8b8169cffe893d3452269b2039947d3aa823f2a7af87178fc5d7db11ea35af6e.jpg) ZENDIKAR](/en/articles/uncategorised/undated/zendikar)
+
+<section id="other-planes">
+
+[![ALARA](https://i.ormos.uk/ce/b4/ceb4774d4aa23479d7e5edc85bd2b2a2405aa6a1e115d7436ce04dbc2ab69557.jpg) ALARA](/story/planes/alara) [![DOMINARIA](https://i.ormos.uk/85/cc/85ccf86dbcc75ce7f2d2c3cb9846a452ca088351dca5ddc1f48bd10026115048.jpg) DOMINARIA](/story/planes/dominaria) [![FIORA](https://i.ormos.uk/79/06/7906f2f861f27a1a2bd888ddf2a48c954fe8dfd91ec3927b58ad5002ca1390e2.jpg) FIORA](/story/planes/fiora) [![INNISTRAD](https://i.ormos.uk/93/4e/934e887846510025de67fc434b44a3d64d34cb70387e192b9a0400812946c0a9.jpg) INNISTRAD](/story/planes/innistrad) [![KAMIGAWA](https://i.ormos.uk/db/96/db96ef4e5decfcb7a6ebd066e35ff9b05765a9aceae41675d5c3bae7797ac1c3.jpg) KAMIGAWA](/story/planes/kamigawa) [![LORWYN / SHADOWMOOR](https://i.ormos.uk/6d/14/6d14425bd604e9920331a7952d8c446c0443ed75d820c3a702d6fa2196bd6bb3.jpg) LORWYN / SHADOWMOOR](/story/planes/lorwyn-shadowmoor) [![MIRRODIN](https://i.ormos.uk/e6/3a/e63a19052f3eb6e4fda268b5c56b2535e0e65ba2e198c9e364912d402ac205ba.jpg) MIRRODIN](/story/planes/mirrodin) [![NEW PHYREXIA](https://i.ormos.uk/3f/90/3f90cad958727395848bcf520a9508c9daeb4cb7b85abf35783e1c56810fd5bb.jpg) NEW PHYREXIA](/story/planes/new-phyrexia) [![RAVNICA](https://i.ormos.uk/3c/48/3c487c57ee856cbc961ebdedee341203dd7a28724c86c6e46b2efc991b6bb9e2.jpg) RAVNICA](/story/planes/ravnica) [![SHANDALAR](https://i.ormos.uk/de/f9/def9b265077e5a5c59c6297a7a326ca4f301afc2cb8b3a1b707e39b82a5f8f2c.jpg) SHANDALAR](/story/planes/shandalar) [![TARKIR'S PAST](https://i.ormos.uk/3a/5c/3a5c7b7d5c4b73be336f48f527bde68ac9d98f77d7dcfc70f1dbd2c7c163547c.jpg) TARKIR'S PAST](/story/planes/tarkirs-past) [![THEROS](https://i.ormos.uk/95/e2/95e210a0c84ac989e9338a116a9becd9fad7e7cb1730ee8983c4ea1442edc157.jpg) THEROS](/story/planes/theros) [![ZENDIKAR](https://i.ormos.uk/8b/81/8b8169cffe893d3452269b2039947d3aa823f2a7af87178fc5d7db11ea35af6e.jpg) ZENDIKAR](/story/planes/zendikar)
+
+</section>

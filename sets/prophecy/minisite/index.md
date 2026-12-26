@@ -65,6 +65,12 @@ Even with Teferi's help, can the Jamuraan League hold back the might of Keld?
 
 **(novel guide coming soon!)**
 
+<div class="archive-note">
+
+Wizards later published the [Prophecy Novel Guide](/sets/prophecy/minisite/novel-guide).
+
+</div>
+
 **Also:** Check out the BOOKS section to read the [*Prophecy* Sample Chapter](https://web.archive.org/web/20000619002524/http://www.wizards.com/books/magic/product.asp?TSR21570)
 
 ## Cardlists:

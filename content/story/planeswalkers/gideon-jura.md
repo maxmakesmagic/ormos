@@ -10,6 +10,8 @@ image: https://i.ormos.uk/96/85/96854dc07fe3e35f33cb6699caf0752cfcece29486c42119
 description: "Fiercely loyal, unyielding, just, and charismatic, Gideon Jura doesn't hesitate to enter combat to defend the innocent. A powerful warrior-mage with the ability to make himself invulnerable, he wields a four-bladed surral and hieromancy magic against his foes."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/gideon-jura
+- https://magic.wizards.com/en/story/gideon-jura-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/gideon-jura
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,23 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/gideon-jura
+  wayback_url: https://web.archive.org/web/20140806024529id_/http://magic.wizards.com:80/en/story/planeswalkers/gideon-jura
+  captured_at: '2014-08-06T02:45:29+00:00'
+  sha256: 28d43d679aae2e53178cfa7f913db47c3e7ccd65d47701c108bc48527ede0eed
+- url: http://magic.wizards.com:80/en/story/planeswalkers/gideon-jura
+  wayback_url: https://web.archive.org/web/20161205192112id_/http://magic.wizards.com:80/en/story/planeswalkers/gideon-jura
+  captured_at: '2016-12-05T19:21:12+00:00'
+  sha256: aa31b3f897c9ec1f903f77d7f6769d82ca6239fbd4d7e2df3505a742db46621c
+- url: https://magic.wizards.com/en/story/planeswalkers/gideon-jura
+  wayback_url: https://web.archive.org/web/20171121200415id_/https://magic.wizards.com/en/story/planeswalkers/gideon-jura
+  captured_at: '2017-11-21T20:04:15+00:00'
+  sha256: e3aa98e0e8a49fc2f8a6e6398f65921085a4d7b2e4f21af0b5804d74895facb8
+- url: https://magic.wizards.com/en/story/gideon-jura-planeswalker
+  wayback_url: https://web.archive.org/web/20221205101108id_/https://magic.wizards.com/en/story/gideon-jura-planeswalker
+  captured_at: '2022-12-05T10:11:08+00:00'
+  sha256: aa11f7d509f1f815fe60a1834031604acb6ce7f553592aa1d5790eeeea2f3e7a
 ---
 > "‘Invincible' is just a word."
 
@@ -56,6 +75,64 @@ Fiercely loyal, unyielding, just, and charismatic, Gideon Jura (known as "Kytheo
 Though he is now one of the foremost warriors in the multiverse, Gideon came from humble beginnings, leading a gang of street kids struggling to make a living. Imprisoned by the local guards, he honed his leadership, self-discipline, weapon use, and hieromancy under the watchful eye of the prison warden, Hixus. His newfound strength was put to the test while defending his city. But when he tried to overstep his abilities, he unintentionally doomed the rest of his soldiers. The impact of his failure to protect his own comrades ignited his Planeswalker spark, and he found himself on a new plane, able to begin atoning for his past by dedicating himself to protecting the denizens of the Multiverse from planar threats.
 
 His quest has lead him the planes of Alara, Ravnica, and Zendikar, where he's encountered powerful Planeswalker allies including the telepath Jace and the pyromancer Chandra, as well as strange, otherworldly foes. . .
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2014-08-06</summary>
+
+Unlike most Planeswalkers, Gideon doesn’t hesitate to enter combat. This powerful white mage is driven by loyalty and practices hieromancy, the magic of holy justice.
+
+Gideon’s strong morals and sense of duty have served him well as an agent for the Order of Heliud, an organization that sought to bring law to the plane of Regatha. When the pyromancer Chandra Nalaar became an obstacle to the Order’s goals, they sent Gideon to intercept her on the plane of Kephalai. She was attempting to steal—for a second time—a powerful fire spell with a map to the Eye of Ugin, hidden away on the plane of Zendikar.
+
+Never before had Gideon’s quarry been so crafty, resourceful, and elusive. On Kephalai, Gideon briefly apprehended her, but she escaped. Tracking her down to on the dark plane of Diraden, he then became Chandra’s unlikely ally as the two joined forces to escape the predations of the plane’s vampire ruler, Velrav.
+
+Only on returning to Regatha did Chandra learn that Gideon served the Order and that she would have to surrender to prevent her adopted home from being destroyed. With Gideon’s help, Chandra survived this persecution, giving him reason to question the Order’s true motives. It wasn’t long before she departed again, once more in search of the Eye of Ugin.
+
+After some soul searching, Gideon decided to follow Chandra to Zendikar, believing he could help her stay alive on that treacherous, unpredictable plane. By the time he arrived, Chandra was gone and Zendikar was under siege from the ancient world-eating beings known as the Eldrazi. Now Gideon searches the Multiverse for allies to help him save Zendikar from being consumed.
+
+[Archived capture · 2014-08-06](https://web.archive.org/web/20140806024529id_/http://magic.wizards.com:80/en/story/planeswalkers/gideon-jura)
+
+</details>
+
+<details><summary>Biography · 2022-12-05</summary>
+
+A powerful warrior-mage with the ability to make himself invulnerable, Gideon is fiercely loyal, unyielding, just, charismatic and never hesitates to enter combat to defend the innocent.
+
+[Archived capture · 2022-12-05](https://web.archive.org/web/20221205101108id_/https://magic.wizards.com/en/story/gideon-jura-planeswalker)
+
+</details>
+
+<details><summary>More from the 2016-12-05 profile</summary>
+
+### PLANES VISITED
+
+#### KALADESH
+
+On this vibrant plane, aether powers thousands of brilliant inventions from clockwork automatons to massive airships. Genius inventors have come from all over the world to compete at the Inventors' Fair. Who will most impress the mysterious Head Judge?
+
+[READ MORE](/story/planes/kaladesh)
+
+[Archived capture · 2016-12-05](https://web.archive.org/web/20161205192112id_/http://magic.wizards.com:80/en/story/planeswalkers/gideon-jura)
+
+</details>
+
+<details><summary>More from the 2017-11-21 profile</summary>
+
+### PLANES VISITED
+
+#### AMONKHET
+
+Five deadly trials await the people of this plane as they hope for a glorious death—and eternal glory in the afterlife. But their true fate lies in the hands of the sinister Nicol Bolas.
+
+[READ MORE](/story/planes/amonkhet)
+
+[Archived capture · 2017-11-21](https://web.archive.org/web/20171121200415id_/https://magic.wizards.com/en/story/planeswalkers/gideon-jura)
+
+</details>
+
+</section>
 
 <section id="cards">
 

@@ -61,7 +61,7 @@ archive_source:
   sha256: fc7b3733be148df7724bb73f0a02cdc3f00b483da3087b6eafbeda12969c1088
 render_recovery: []
 ---
-![The Veil's Curse, Part 1: Title Page](https://i.ormos.uk/97/d1/97d1aeed9169b68eb0d374ba053f63cf147fbf939e1fb454616a3e6f01807513.jpg)
+![The Veil's Curse, Part 3: Title Page](https://i.ormos.uk/97/d1/97d1aeed9169b68eb0d374ba053f63cf147fbf939e1fb454616a3e6f01807513.jpg)
 
   
 
@@ -91,4 +91,8 @@ render_recovery: []
 
 ![The Veil's Curse, Part III: Page 8](https://i.ormos.uk/1a/13/1a13a7e2da13f49751451970c2db561ab89eb60d8c9fc6e328bd4fe793295c31.jpg)
 
- 
+<div class="archive-note">
+
+[All webcomics](/story/webcomics#the-veils-curse) · [Part 1](/en/articles/feature/2009/07-28-the-veils-curse-part-i) · [Part 2](/en/articles/feature/2009/08-04-the-veils-curse-part-ii) · **Part 3**
+
+</div>

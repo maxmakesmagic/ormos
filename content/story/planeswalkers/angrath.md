@@ -8,6 +8,7 @@ published: null
 authors: []
 source_aliases:
 - https://magic.wizards.com/en/node/1235881
+- https://magic.wizards.com/en/story/angrath-planeswalker
 image: https://i.ormos.uk/7f/15/7f1513ccec3887f245b9f282a270314575bcb1402147624687dcea9577471e71.jpg
 detected_lang: en
 metadata_evidence:
@@ -32,6 +33,11 @@ archive_source:
   captured_at: '2019-04-02 16:48:56+00'
   template: drupal
   sha256: 58da551dfabd5dceef5aeb62020c766d360adbe557379d64ceec230ac6c2b647
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/angrath-planeswalker
+  wayback_url: https://web.archive.org/web/20221204062533id_/https://magic.wizards.com/en/story/angrath-planeswalker
+  captured_at: '2022-12-04T06:25:33+00:00'
+  sha256: e14cadd9f26c2b3ccec98958629751b217eaf4dd153876e75bbc88e80977a972
 ---
 > "Gold without freedom might as well be lead."
 

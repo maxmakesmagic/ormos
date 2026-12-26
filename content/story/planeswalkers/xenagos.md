@@ -10,6 +10,8 @@ image: https://i.ormos.uk/03/3b/033bbf090faecd27597dee8c304cea90c374c815e772a1b4
 description: "Xenagos is renowned for his satyr charisma and ability to whip revelers into a frenzy. But where will his endless pursuit of pleasure lead?"
 source_aliases:
 - http://magic.wizards.com/story/planeswalkers/Xenagos
+- https://magic.wizards.com/en/story/planeswalkers/xenagos
+- https://magic.wizards.com/en/story/xenagos-planeswalker
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,11 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/xenagos-planeswalker
+  wayback_url: https://web.archive.org/web/20221205233420id_/https://magic.wizards.com/en/story/xenagos-planeswalker
+  captured_at: '2022-12-05T23:34:20+00:00'
+  sha256: fe9b1f402fa83a34a95dade4fcacb9799b5c5039497748f9ce0788e8a8caf41a
 ---
 > "Why pray to the gods, who feed on your worship? Dissolve your illusions and see the true nature of things."
 

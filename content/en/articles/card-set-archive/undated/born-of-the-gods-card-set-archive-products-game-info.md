@@ -120,7 +120,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 
 Theros is ruled by an awe-inspiring pantheon of gods. Mortals tremble before them, feel the sting of their petty whims, and live in terror of their wrath.
 
-[READ MORE](/en/articles/uncategorised/undated/theros)
+[READ MORE](/story/planes/theros)
 
 ## MECHANICS
 

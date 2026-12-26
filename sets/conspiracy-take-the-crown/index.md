@@ -63,7 +63,7 @@ The ingenious goblin inventor Daretti fought through rejection and prejudice to 
 
 Fiora is a world of political intrigue, where government factions vie for power and hope to control Paliano, the High City. Despite its scenic vistas, Fiora is one of the most dangerous planes a Planeswalker can visit.
 
-[READ MORE](/en/articles/uncategorised/undated/fiora)
+[READ MORE](/story/planes/fiora)
 
 ## PRODUCTS
 

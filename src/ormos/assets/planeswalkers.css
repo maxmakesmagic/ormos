@@ -1,7 +1,7 @@
 main:has(.directory-page, .profile-page) {
   width: min(calc(100% - 2.5rem), 72rem);
 }
-.planeswalkers .article-header > a {
+.story-page .article-header > a {
   display: inline-block;
   margin-bottom: 1rem;
 }
@@ -12,13 +12,15 @@ main:has(.directory-page, .profile-page) {
   margin-bottom: 1.25rem;
 }
 .profile-page .article-header h1 { font-size: clamp(2rem, 4vw, 3.4rem); }
-.profile-page .article-body > p { max-width: 66ch; }
+.profile-page .article-body > p, #other-versions p { max-width: 66ch; }
+#other-versions summary { cursor: pointer; padding-block: .3rem; }
+#other-versions summary:hover { color: var(--accent); }
 .planeswalkers section {
   border-top: 1px solid var(--line);
   margin-top: 2.5rem;
   padding-top: .5rem;
 }
-.planeswalkers :is(.article-body > ul, section > ul), #planeswalkers p {
+.planeswalkers :is(.article-body > ul, section > ul), :is(#planeswalkers, #other-planes) p {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
   gap: 1.6rem;
@@ -31,7 +33,7 @@ main:has(.directory-page, .profile-page) {
 .planeswalkers li :is(h2, h3, p) { margin: 0 0 .65rem; }
 .planeswalkers li h2 { font-size: 1.35rem; }
 .planeswalkers li :is(h2, h3) { text-wrap: balance; }
-.planeswalkers li > p > a:only-child, #planeswalkers a {
+.planeswalkers li > p > a:only-child, :is(#planeswalkers, #other-planes) a {
   font: 600 .88rem/1.4 var(--sans);
 }
 .directory-page .article-body li {
@@ -62,7 +64,7 @@ main:has(.directory-page, .profile-page) {
 }
 .profile-page .article-body > p a img { width: 4rem; vertical-align: middle; }
 #related-cards ul { grid-template-columns: repeat(auto-fill, minmax(min(100%, 10.5rem), 1fr)); gap: .9rem; }
-#related-cards li, #planeswalkers a { text-align: center; }
+#related-cards li, :is(#planeswalkers, #other-planes) a { text-align: center; }
 #related-cards img, #gallery img { display: block; width: 100%; }
 #gallery ul { grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: .8rem; }
 #articles li p:has(img) + p a, #articles li p:has(img) + p + p + p a {
@@ -70,9 +72,9 @@ main:has(.directory-page, .profile-page) {
   color: var(--muted);
 }
 #articles li p:has(img) + p + p a { font: 600 1.25rem/1.25 var(--serif); }
-#planeswalkers p { grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); gap: 1rem; }
-#planeswalkers img { display: block; margin: 0 auto .5rem; }
-#planeswalkers a { font-size: .78rem; }
+:is(#planeswalkers, #other-planes) p { grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); gap: 1rem; }
+:is(#planeswalkers, #other-planes) img { display: block; margin: 0 auto .5rem; }
+:is(#planeswalkers, #other-planes) a { font-size: .78rem; }
 @media (min-width: 52rem) {
   .profile-page .article-header { min-height: 7rem; }
   .profile-page .article-header img {
@@ -84,7 +86,19 @@ main:has(.directory-page, .profile-page) {
 }
 .directory-page .article-body > h2 { font-size: 1.25rem; letter-spacing: .04em; }
 .directory-page .article-body > p { max-width: 66ch; }
-#later-profiles img { display: block; width: 100%; margin-bottom: .5rem; }
+#later-profiles img { display: block; width: 100%; margin-bottom: .5rem; object-fit: contain; }
 #later-profiles a { font-size: 1.3rem; font-weight: 600; }
 .profile-page blockquote { max-width: 60ch; font-style: italic; color: var(--muted); }
 #cards li p:first-child img:only-child { max-width: 14rem; }
+.webcomics .article-body ul {
+  display: grid;
+  /* The three links form one 620 × 200 illustration. */
+  grid-template-columns: 202fr 211fr 207fr;
+  max-width: 620px;
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+.webcomics li { min-width: 0; }
+.webcomics li a { display: block; font: 600 1rem/2 var(--sans); }
+.webcomics li img { display: block; width: 100%; }

@@ -10,6 +10,8 @@ image: https://i.ormos.uk/b2/fd/b2fdd52146cccce6bdecb9c1fcf87272bbbeda1a35208e9b
 description: "Impulsive, passionate, and short-tempered, this fire mage is as ready to explode as the pyromantic spells in her ever-growing repertoire."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/chandra-nalaar
+- https://magic.wizards.com/en/story/chandra-nalaar-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/chandra-nalaar
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,23 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/chandra-nalaar
+  wayback_url: https://web.archive.org/web/20140623173534id_/http://magic.wizards.com:80/en/story/planeswalkers/chandra-nalaar
+  captured_at: '2014-06-23T17:35:34+00:00'
+  sha256: 065bfe539bff6491814232227b69a585bfcfab6d1b601fe6351d60e15502f310
+- url: http://magic.wizards.com:80/en/story/planeswalkers/chandra-nalaar
+  wayback_url: https://web.archive.org/web/20161205192057id_/http://magic.wizards.com:80/en/story/planeswalkers/chandra-nalaar
+  captured_at: '2016-12-05T19:20:57+00:00'
+  sha256: 2041b690f71cfc477bb62c5d0c4f64d7f37330b9976bc6e669d4aaf21585ad24
+- url: https://magic.wizards.com/en/story/planeswalkers/chandra-nalaar
+  wayback_url: https://web.archive.org/web/20171026133057id_/https://magic.wizards.com/en/story/planeswalkers/chandra-nalaar
+  captured_at: '2017-10-26T13:30:57+00:00'
+  sha256: c657762377765b697fc028b3277f12fe9e5605e1e846da3d5b8a97b194e9a393
+- url: https://magic.wizards.com/en/story/chandra-nalaar-planeswalker
+  wayback_url: https://web.archive.org/web/20221206103313id_/https://magic.wizards.com/en/story/chandra-nalaar-planeswalker
+  captured_at: '2022-12-06T10:33:13+00:00'
+  sha256: d27cb19fb854f4a4ca2302dce7b8e3c1dfe16992242e499f3814d66cf3abe1c0
 ---
 > "Spontaneous combustion is a myth. If you burst into flame, someone wanted you to."
 
@@ -56,6 +75,98 @@ There is no virtue in subtlety—at least not as far as Chandra Nalaar is concer
 Growing up as a magic-user on a plane of inventors, she's used to being the black sheep. In fact, she grew to embrace and celebrate her independence from her renegade parents. But she and her parents were hunted by the local consuls for transgressions against their oppressive rule. Her parents were brutally punished, and Chandra herself sentenced to execution for crimes she didn't commit. Outraged, panicked, and grief-stricken, Chandra's spark ignited along with her pyromancy, and she bathed her punishers in flames before being transported to a new plane. There she was welcomed into the plane's order of monks, pyromancers like herself. There Chandra learned how to channel her impulses and to control her gift.
 
 Now Chandra travels the planes of the Multiverse in pursuit of new adventures away from responsibilities. Recently her thirst for adventure brought her to Zendikar, where she met other Planeswalkers—the mind mage, Jace Beleren, and the dragon speaker, Sarkhan Vol. But true to her mercurial desires and impulsive nature, Chandra is still searching for the new big adventures. As her wild inner fire encounters world after world of rules and restrictions, the results are sure to be explosive.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2014-06-23</summary>
+
+There is no virtue in subtlety—at least not as far as Chandra Nalaar is concerned. She’s a red-magic-wielding Planeswalker, and her specialty is pyromancy: spells of fire, fire, and more fire.
+
+Chandra's spark ignited when she was still quite young. As she’s grown, so have her magic and planeswalking abilities. Impulsive, passionate, and short-tempered, Chandra is just as ready to explode as her ever-growing arsenal of spells.
+
+Given her immense and unpredictable power, authority figures have sought to restrict and control Chandra, directly challenging her heated desire for independence and freedom. As Chandra's wild inner fire encounters world after world of rules and restrictions, the results are sure to be explosive.
+
+[Archived capture · 2014-06-23](https://web.archive.org/web/20140623173534id_/http://magic.wizards.com:80/en/story/planeswalkers/chandra-nalaar)
+
+</details>
+
+<details><summary>Biography · 2016-12-05</summary>
+
+There is no virtue in subtlety-at least not as far as Chandra Nalaar is concerned. She's a confident, ardent, defiant Planeswalker whose specialty is pyromancy: spells of fire, fire, and more fire.
+
+Growing up as a magic-user on a plane of inventors, she's used to being the black sheep. In fact, she learned to embrace and celebrate her independence through the example set by her renegade parents. But she and her parents were hunted by the local consuls for transgressions against the Consulate's oppressive rule. Her parents were brutally punished, and Chandra herself was sentenced to execution for crimes she didn't commit. Outraged, panicked, and grief-stricken, Chandra's spark ignited along with her pyromancy, and she bathed her punishers in flames before being transported to a new plane. Believing her parents to be dead, Chandra felt lost and alone until she was welcomed into an order of monks, pyromancers like herself, who taught her how to channel her impulses and control her gift.
+
+Now Chandra uses her pyromantic talents in ways she never could have imagined. She took an oath to protect and defend and joined a group of Planeswalkers known as the Gatewatch. Together with Gideon Jura, Jace Beleren, Liliana Vess, and Nissa Revane, she travels the planes of the Multiverse, battling monstrous threats and fighting for freedom.
+
+[Archived capture · 2016-12-05](https://web.archive.org/web/20161205192057id_/http://magic.wizards.com:80/en/story/planeswalkers/chandra-nalaar)
+
+</details>
+
+<details><summary>Biography · 2022-12-06</summary>
+
+Free-spirited, impulsive, and incredibly powerful, Chandra Nalaar is still growing into the hero she is destined to become. The art of conjuring fire comes to her naturally and, when faced with a challenge, she tends to act first and think later. Chandra believes that everyone deserves the freedom to make their own choices. In fact, she’s almost incapable of standing aside when confronted by oppression. While her heart is in the right place, sometimes Chandra’s hot-headed nature compounds the problems she attempts to solve—but the occasional misstep is not nearly enough to quench her passion, optimism, and smart-mouthed levity.
+
+[Archived capture · 2022-12-06](https://web.archive.org/web/20221206103313id_/https://magic.wizards.com/en/story/chandra-nalaar-planeswalker)
+
+</details>
+
+<details><summary>More from the 2016-12-05 profile</summary>
+
+### PLANES VISITED
+
+#### KALADESH
+
+On this vibrant plane, aether powers thousands of brilliant inventions from clockwork automatons to massive airships. Genius inventors have come from all over the world to compete at the Inventors' Fair. Who will most impress the mysterious Head Judge?
+
+[READ MORE](/story/planes/kaladesh)
+
+### PLANESWALKER ALLIES AND ENEMIES
+
+#### LILIANA VESS
+
+Beautiful, cunning, and ambitious to a fault, Liliana has mastered the dark art of necromancy. Her spells reanimate the dead and corrupt the living. Ageless, charismatic, she’s sharp as the edge of a razor and lives for the pursuit of power.
+
+[LEARN MORE](/story/planeswalkers/liliana-vess)
+
+#### NISSA REVANE
+
+Driven, devoted, and deeply connected to the land, Nissa Revane wields powerful elemental magic. Her compassion and fierce determination to defend her embattled home of Zendikar drive her to seek aid from other planes across the Multiverse.
+
+[LEARN MORE](/story/planeswalkers/nissa-revane)
+
+#### KIORA
+
+The merfolk Planeswalker Kiora believes that only by summoning the fierce krakens, serpents, and other terrors of the deep can she defeat the titans who now rule her home plane of Zendikar.
+
+[LEARN MORE](/story/planeswalkers/kiora)
+
+#### TAMIYO
+
+A member of the secretive moonfolk, Tamiyo is driven to understand the Multiverse. She believes every plane holds a mystery, and she eagerly seeks to understand them all.
+
+[LEARN MORE](/story/planeswalkers/tamiyo)
+
+[Archived capture · 2016-12-05](https://web.archive.org/web/20161205192057id_/http://magic.wizards.com:80/en/story/planeswalkers/chandra-nalaar)
+
+</details>
+
+<details><summary>More from the 2017-10-26 profile</summary>
+
+### PLANES VISITED
+
+#### AMONKHET
+
+Five deadly trials await the people of this plane as they hope for a glorious death—and eternal glory in the afterlife. But their true fate lies in the hands of the sinister Nicol Bolas.
+
+[READ MORE](/story/planes/amonkhet)
+
+[Archived capture · 2017-10-26](https://web.archive.org/web/20171026133057id_/https://magic.wizards.com/en/story/planeswalkers/chandra-nalaar)
+
+</details>
+
+</section>
 
 <section id="cards">
 

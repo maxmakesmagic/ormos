@@ -8,6 +8,9 @@ published: null
 authors: []
 image: https://i.ormos.uk/b0/91/b091a10eb87c56d86fe7d5d275687d8ebf54021347fcbd0b7dd40cd7cd7f506e.jpg
 description: "Dack Fayden is the self-proclaimed \"greatest thief in the Multiverse.\" Using his skills in psychometry and deception magic, Dack is able to find anyone or anything in the Multiverse, but searching for his next great challenge puts him at odds with locals and law enforcement every step of the way."
+source_aliases:
+- https://magic.wizards.com/en/story/dack-fayden-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/dack-fayden
 detected_lang: en
 metadata_evidence:
   title:
@@ -44,6 +47,11 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/dack-fayden-planeswalker
+  wayback_url: https://web.archive.org/web/20221206200116id_/https://magic.wizards.com/en/story/dack-fayden-planeswalker
+  captured_at: '2022-12-06T20:01:16+00:00'
+  sha256: c8570b06c3791a44f354f1332ec018e65deaab990c00697bc1fab9b96945438a
 ---
 > "Some treasures aren't worth finding, let alone stealing."
 
@@ -54,6 +62,20 @@ Dack Fayden is a human mage from Drakeston, a village on the plane of Fiora. As 
 Dack soon found he could walk the planes and sought out challenges that could both test his abilities and line his pockets. On the plane of Alkabah, Dack got his hands on a cursed artifact, which resulted in his arrest. By the law of that society, his right hand was stained red, forever branding him a thief. He was eventually able to return to Fiora, but in his absence, another Planeswalker named Sifa Grent had massacred Drakeston and all those Dack cared for.
 
 Dack then turned to use psychometry—the ability to absorb the magic, memories, and uses of an artifact—to track Sifa. His psychometry allowed him to follow her trail from plane to plane, even through the Blind Eternities. He survived his final encounter with Sifa on Ravnica, and was forced to realize that as a Planeswalker, he could help or hurt more than an average person should be able. Although Dack now considers Ravnica home, he will never forget what happened to his people on Fiora.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-06</summary>
+
+Dack Fayden is a human mage from Drakeston, a village on the plane of Fiora. As a youth, Dack and his friend Marsh were adept mages who excelled at their abilities but lacked judgment. One night, their genius got the best of them and they picked a fight with brutes, resulting in the death of Marsh. In that moment, Dack’s spark ignited and he became a Planeswalker—and the greatest thief in the Multiverse.
+
+[Archived capture · 2022-12-06](https://web.archive.org/web/20221206200116id_/https://magic.wizards.com/en/story/dack-fayden-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

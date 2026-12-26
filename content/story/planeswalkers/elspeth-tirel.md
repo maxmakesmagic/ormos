@@ -10,6 +10,8 @@ image: https://i.ormos.uk/be/86/be86dc3a1fd9d3c327df9d75de9f612650df5c245e9e32b0
 description: "White knight of community and fortification, Elspeth left her embattled homeland in search of a new place to call home."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/elspeth-tirel
+- https://magic.wizards.com/en/story/elspeth-tirel-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/elspeth-tirel
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,11 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/elspeth-tirel-planeswalker
+  wayback_url: https://web.archive.org/web/20221206020117id_/https://magic.wizards.com/en/story/elspeth-tirel-planeswalker
+  captured_at: '2022-12-06T02:01:17+00:00'
+  sha256: 1f278bbe4eddfc884e68063f72f0019e68fcc33ed0c9d2ef318b8695bd30f783
 ---
 > "Only by the bravery of those who put loyalty above glory is our home kept safe."
 
@@ -58,6 +65,20 @@ Elspeth wants nothing more than to sheathe her sword for the last time, and find
 Elspeth came to Theros from a war-ravaged plane, hoping to find the one thing that has eluded her—peace. Under the watchful protection of gods, she hoped that Theros would not be in need of guardians like her. But when she arrived, Elspeth was quickly identified as an outsider with powers and skills that further distanced her from the natives of Theros. In the wilderness between two city-states, Elspeth was attacked by a monstrous hydra, which had been responsible for the deaths of countless warriors. Elspeth engaged the hydra alone and, after a bitter fight, emerged triumphant. Afterward, she wanted nothing more than to fade into anonymity.
 
 But on the Theros, the best laid plans of mortals often come second to those of the gods. Her feat of heroism has captured the attention of Heliod, god of the sun, who seeks to make her his champion.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-06</summary>
+
+Elspeth Tirel is a brave knight with a strong sense of duty and a mastery of powerful radiant magic. As a child, her plane was invaded by the horrifying Phyrexians. Taken captive, she escaped when her Spark ignited and has since searched for a new home. While she wants nothing more than to find peace, sometimes it seems all she can find is trouble. When an opportunity presents itself, she believes it is her moral responsibility to save the day—something she is quite adept at. Elspeth has literally been to hell and back and emerges from each conflict a greater hero than before.
+
+[Archived capture · 2022-12-06](https://web.archive.org/web/20221206020117id_/https://magic.wizards.com/en/story/elspeth-tirel-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

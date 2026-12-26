@@ -8,6 +8,9 @@ published: null
 authors: []
 image: https://i.ormos.uk/63/7b/637b080c280689b54075862de7f92ad9220985f823f94e53644abf9ec140fcec.jpg
 description: "Nahiri is a kor Planeswalker from Zendikar. At the height of her power, she shaped the massive stone hedrons that cover Zendikar today. Her ability to shape and craft stone earned her the title \"the Lithomancer.\""
+source_aliases:
+- https://magic.wizards.com/en/story/nahiri-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/nahiri-lithomancer
 detected_lang: en
 metadata_evidence:
   title:
@@ -37,10 +40,29 @@ archive_source:
   sha256: 20da7d77a32564dc920d12ccd6d88f49e2066832050453400148c142eb4bf79b
 render_recovery:
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/nahiri-planeswalker
+  wayback_url: https://web.archive.org/web/20221201004836id_/https://magic.wizards.com/en/story/nahiri-planeswalker
+  captured_at: '2022-12-01T00:48:36+00:00'
+  sha256: 1c068634490665769448893bde902cb0d1cd74b72a7e4888407f770c9a008987
 ---
 ## Biography
 
 The kor Planeswalker Nahiri was a master of the stoneforge technique, using magic to coax exquisitely crafted weapons and tools fully formed from ordinary rock. After her ascension to Planeswalker status, many knew her simply as "the Lithomancer." Along with two other Planeswalkers—the vampire Sorin Markov and the spirit dragon Ugin—she trapped the monstrous, world-devouring Eldrazi on her home world of Zendikar. With her power over stone, she created the extensive network of floating stone hedrons on the plane—a vital component in the effort to contain the Eldrazi threat. For centuries, Nahiri served as Zendikar's guardian, ensuring that the Eldrazi remained in confinement and swiftly addressing any other threats that arose.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-01</summary>
+
+Nahiri is bold, fearless, and unpredictable. Though she is several thousand years old, she spent much of that time in stasis and has retained a youthful quality that her ancient contemporaries like Teferi or Sorin do not. Nahiri has frequently set aside traveling the Multiverse for the greater good of her homeland. This may be because the Kor (and many of the denizens of Zendikar) are known for their adventurous spirit and lifestyles, making Planeswalking less of a novelty for Nahiri than it might be for a native to another plane.
+
+[Archived capture · 2022-12-01](https://web.archive.org/web/20221201004836id_/https://magic.wizards.com/en/story/nahiri-planeswalker)
+
+</details>
+
+</section>
 
 <section id="cards">
 

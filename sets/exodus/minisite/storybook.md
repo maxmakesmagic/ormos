@@ -7,6 +7,7 @@ source:
   capture_id: 3670466
   sha256: e78ab29648c4b26ee7530af909a2cddf24443479b98ad93dfbd13bd70d6800b1
 aliases:
+- http://www.wizards.com/magic/expert/Exodus/Exodus_Backstory.asp
 - https://www.wizards.com/magic/expert/Exodus/Exodus_Backstory.asp
 ---
 <div> <br> <b>Storybook</b> <p> When last we joined the crew of the <i>Weatherlight</i>, the ship had emerged from the Death Pits and docked at Volrath's stronghold. They faced the daunting prospect of recovering all that Rath has taken from them: the <i>Weatherlight</i>'s former captain, Sisay, and Starke's daughter, Takara; their captured companions Tahngarth and Karn; and the stolen pieces of the Legacy. Gerrard, Starke, Mirri, and Crovax begin their search of the stronghold while Hanna and the others stay with the ship. </p>

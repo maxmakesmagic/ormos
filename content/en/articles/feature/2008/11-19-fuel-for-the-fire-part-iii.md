@@ -61,50 +61,56 @@ archive_source:
   sha256: 6f49cd09ffb901079f92bcccf5aff73aff834924b541146c8d7a5aa66f17f34b
 render_recovery: []
 ---
-![Fuel for the Fire Part 3: Title Page](https://i.ormos.uk/d9/d3/d9d3b8110497d34116f187d328e5ffb01654f3a38f62639aa03803d0b36717e9.jpg)
+<img id="page-1" src="https://i.ormos.uk/d9/d3/d9d3b8110497d34116f187d328e5ffb01654f3a38f62639aa03803d0b36717e9.jpg" alt="Fuel for the Fire, Part 3: Title Page">
 
  
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20081119000000/https://magic.wizards.com/en/node/626671"><img src="https://i.ormos.uk/90/25/90259425491d00b41d11d14d268bf1ba8593370363e967d1e19e0ca0abbd72cc.gif"></a></td>&#10;			<td> </td>&#10;			<td><a href="#"><img alt="Next" src="https://i.ormos.uk/cc/f5/ccf5fafe6851df739f6296f37d01a8e839fbde070fa4e6dbf8e4a33cb7c67dc2.jpg"></a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/feature/2008/11-12-fuel-for-the-fire-part-ii-2"><img alt="Part 2" src="https://i.ormos.uk/90/25/90259425491d00b41d11d14d268bf1ba8593370363e967d1e19e0ca0abbd72cc.gif"></a></td>&#10;			<td> </td>&#10;			<td><a href="#page-2"><img alt="Next" src="https://i.ormos.uk/cc/f5/ccf5fafe6851df739f6296f37d01a8e839fbde070fa4e6dbf8e4a33cb7c67dc2.jpg"></a></td>&#10;		</tr></tbody></table>
 
-![Fuel for the Fire Part 3: Page 2](https://i.ormos.uk/db/41/db412ffe492d1bec2bbd26788bdee0385a1c20f0ea24ef55a4e13abce7082543.jpg)
-
- 
-
-<table><tbody><tr><td><a href="#"><img alt="Previous" src="https://i.ormos.uk/05/0c/050c0b9c731d56f81747f010c1c4f272d50fafa9aab6c08647496ba31f19ad6b.jpg"></a></td>&#10;			<td> </td>&#10;			<td><a href="#"><img alt="Next" src="https://i.ormos.uk/cc/f5/ccf5fafe6851df739f6296f37d01a8e839fbde070fa4e6dbf8e4a33cb7c67dc2.jpg"></a></td>&#10;		</tr></tbody></table>
-
-![Fuel for the Fire Part 3: Page 3](https://i.ormos.uk/c6/fc/c6fcf32245e43e0c76fffbdd706442e0562e01a7b8325ad1b200d05a6248f2cd.jpg)
+<img id="page-2" src="https://i.ormos.uk/db/41/db412ffe492d1bec2bbd26788bdee0385a1c20f0ea24ef55a4e13abce7082543.jpg" alt="Fuel for the Fire, Part 3: Page 2">
 
  
 
-<table><tbody><tr><td><a href="#"><img alt="Previous" src="https://i.ormos.uk/05/0c/050c0b9c731d56f81747f010c1c4f272d50fafa9aab6c08647496ba31f19ad6b.jpg"></a></td>&#10;			<td> </td>&#10;			<td><a href="#"><img alt="Next" src="https://i.ormos.uk/cc/f5/ccf5fafe6851df739f6296f37d01a8e839fbde070fa4e6dbf8e4a33cb7c67dc2.jpg"></a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="#page-1"><img alt="Previous" src="https://i.ormos.uk/05/0c/050c0b9c731d56f81747f010c1c4f272d50fafa9aab6c08647496ba31f19ad6b.jpg"></a></td>&#10;			<td> </td>&#10;			<td><a href="#page-3"><img alt="Next" src="https://i.ormos.uk/cc/f5/ccf5fafe6851df739f6296f37d01a8e839fbde070fa4e6dbf8e4a33cb7c67dc2.jpg"></a></td>&#10;		</tr></tbody></table>
 
-![Fuel for the Fire Part 3: Page 4](https://i.ormos.uk/be/64/be64c066ccc8652270db71157ce1a576eca6dd469472a07757b63b56d93b1492.jpg)
-
- 
-
-<table><tbody><tr><td><a href="#"><img alt="Previous" src="https://i.ormos.uk/05/0c/050c0b9c731d56f81747f010c1c4f272d50fafa9aab6c08647496ba31f19ad6b.jpg"></a></td>&#10;			<td> </td>&#10;			<td><a href="#"><img alt="Next" src="https://i.ormos.uk/cc/f5/ccf5fafe6851df739f6296f37d01a8e839fbde070fa4e6dbf8e4a33cb7c67dc2.jpg"></a></td>&#10;		</tr></tbody></table>
-
-![Fuel for the Fire Part 3: Page 5](https://i.ormos.uk/f7/0f/f70fa84f08a5ca3e83f41d7e0d97ed45a08dba79ff1aa0b40b6cd5abffafb41d.jpg)
+<img id="page-3" src="https://i.ormos.uk/c6/fc/c6fcf32245e43e0c76fffbdd706442e0562e01a7b8325ad1b200d05a6248f2cd.jpg" alt="Fuel for the Fire, Part 3: Page 3">
 
  
 
-<table><tbody><tr><td><a href="#"><img alt="Previous" src="https://i.ormos.uk/05/0c/050c0b9c731d56f81747f010c1c4f272d50fafa9aab6c08647496ba31f19ad6b.jpg"></a></td>&#10;			<td> </td>&#10;			<td><a href="#"><img alt="Next" src="https://i.ormos.uk/cc/f5/ccf5fafe6851df739f6296f37d01a8e839fbde070fa4e6dbf8e4a33cb7c67dc2.jpg"></a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="#page-2"><img alt="Previous" src="https://i.ormos.uk/05/0c/050c0b9c731d56f81747f010c1c4f272d50fafa9aab6c08647496ba31f19ad6b.jpg"></a></td>&#10;			<td> </td>&#10;			<td><a href="#page-4"><img alt="Next" src="https://i.ormos.uk/cc/f5/ccf5fafe6851df739f6296f37d01a8e839fbde070fa4e6dbf8e4a33cb7c67dc2.jpg"></a></td>&#10;		</tr></tbody></table>
 
-![Fuel for the Fire Part 3: Page 6](https://i.ormos.uk/44/dc/44dc6eeab75ea2b7d18cb4182ad615568643b54b839915a55b185bcce9afa5e1.jpg)
-
- 
-
-<table><tbody><tr><td><a href="#"><img alt="Previous" src="https://i.ormos.uk/05/0c/050c0b9c731d56f81747f010c1c4f272d50fafa9aab6c08647496ba31f19ad6b.jpg"></a></td>&#10;			<td> </td>&#10;			<td><a href="#"><img alt="Next" src="https://i.ormos.uk/cc/f5/ccf5fafe6851df739f6296f37d01a8e839fbde070fa4e6dbf8e4a33cb7c67dc2.jpg"></a></td>&#10;		</tr></tbody></table>
-
-![Fuel for the Fire Part 3: Page 7](https://i.ormos.uk/a4/10/a4107d89d07d6675c84736bfce8656714cfa416f067a30bc49558fd776846a17.jpg)
+<img id="page-4" src="https://i.ormos.uk/be/64/be64c066ccc8652270db71157ce1a576eca6dd469472a07757b63b56d93b1492.jpg" alt="Fuel for the Fire, Part 3: Page 4">
 
  
 
-<table><tbody><tr><td><a href="#"><img alt="Previous" src="https://i.ormos.uk/05/0c/050c0b9c731d56f81747f010c1c4f272d50fafa9aab6c08647496ba31f19ad6b.jpg"></a></td>&#10;			<td> </td>&#10;			<td><a href="#"><img alt="Next" src="https://i.ormos.uk/cc/f5/ccf5fafe6851df739f6296f37d01a8e839fbde070fa4e6dbf8e4a33cb7c67dc2.jpg"></a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="#page-3"><img alt="Previous" src="https://i.ormos.uk/05/0c/050c0b9c731d56f81747f010c1c4f272d50fafa9aab6c08647496ba31f19ad6b.jpg"></a></td>&#10;			<td> </td>&#10;			<td><a href="#page-5"><img alt="Next" src="https://i.ormos.uk/cc/f5/ccf5fafe6851df739f6296f37d01a8e839fbde070fa4e6dbf8e4a33cb7c67dc2.jpg"></a></td>&#10;		</tr></tbody></table>
 
-![Fuel for the Fire Part 3: Page 8](https://i.ormos.uk/35/72/35728e454031e062ce48d57fed2cc88b5d364eea319ed458ee9776f1b7085034.jpg)
+<img id="page-5" src="https://i.ormos.uk/f7/0f/f70fa84f08a5ca3e83f41d7e0d97ed45a08dba79ff1aa0b40b6cd5abffafb41d.jpg" alt="Fuel for the Fire, Part 3: Page 5">
 
  
 
-<table><tbody><tr><td><a href="#"><img alt="Previous" src="https://i.ormos.uk/05/0c/050c0b9c731d56f81747f010c1c4f272d50fafa9aab6c08647496ba31f19ad6b.jpg"></a></td>&#10;			<td> </td>&#10;			<td><a href="https://web.archive.org/web/20081119000000/http://archive.wizards.com/Magic/Multiverse/planeswalkers.aspx?x=mtg/multiverse/webcomics/main"><img alt="All" src="https://i.ormos.uk/f4/d9/f4d99a8fed95daad443daa320cec33c983ffba287f40b4fbd1272c1508f0b555.png"></a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="#page-4"><img alt="Previous" src="https://i.ormos.uk/05/0c/050c0b9c731d56f81747f010c1c4f272d50fafa9aab6c08647496ba31f19ad6b.jpg"></a></td>&#10;			<td> </td>&#10;			<td><a href="#page-6"><img alt="Next" src="https://i.ormos.uk/cc/f5/ccf5fafe6851df739f6296f37d01a8e839fbde070fa4e6dbf8e4a33cb7c67dc2.jpg"></a></td>&#10;		</tr></tbody></table>
+
+<img id="page-6" src="https://i.ormos.uk/44/dc/44dc6eeab75ea2b7d18cb4182ad615568643b54b839915a55b185bcce9afa5e1.jpg" alt="Fuel for the Fire, Part 3: Page 6">
+
+ 
+
+<table><tbody><tr><td><a href="#page-5"><img alt="Previous" src="https://i.ormos.uk/05/0c/050c0b9c731d56f81747f010c1c4f272d50fafa9aab6c08647496ba31f19ad6b.jpg"></a></td>&#10;			<td> </td>&#10;			<td><a href="#page-7"><img alt="Next" src="https://i.ormos.uk/cc/f5/ccf5fafe6851df739f6296f37d01a8e839fbde070fa4e6dbf8e4a33cb7c67dc2.jpg"></a></td>&#10;		</tr></tbody></table>
+
+<img id="page-7" src="https://i.ormos.uk/a4/10/a4107d89d07d6675c84736bfce8656714cfa416f067a30bc49558fd776846a17.jpg" alt="Fuel for the Fire, Part 3: Page 7">
+
+ 
+
+<table><tbody><tr><td><a href="#page-6"><img alt="Previous" src="https://i.ormos.uk/05/0c/050c0b9c731d56f81747f010c1c4f272d50fafa9aab6c08647496ba31f19ad6b.jpg"></a></td>&#10;			<td> </td>&#10;			<td><a href="#page-8"><img alt="Next" src="https://i.ormos.uk/cc/f5/ccf5fafe6851df739f6296f37d01a8e839fbde070fa4e6dbf8e4a33cb7c67dc2.jpg"></a></td>&#10;		</tr></tbody></table>
+
+<img id="page-8" src="https://i.ormos.uk/35/72/35728e454031e062ce48d57fed2cc88b5d364eea319ed458ee9776f1b7085034.jpg" alt="Fuel for the Fire, Part 3: Page 8">
+
+ 
+
+<table><tbody><tr><td><a href="#page-7"><img alt="Previous" src="https://i.ormos.uk/05/0c/050c0b9c731d56f81747f010c1c4f272d50fafa9aab6c08647496ba31f19ad6b.jpg"></a></td>&#10;			<td> </td>&#10;			<td><a href="/story/webcomics#fuel-for-the-fire"><img alt="All" src="https://i.ormos.uk/f4/d9/f4d99a8fed95daad443daa320cec33c983ffba287f40b4fbd1272c1508f0b555.png"></a></td>&#10;		</tr></tbody></table>
+
+<div class="archive-note">
+
+[All webcomics](/story/webcomics#fuel-for-the-fire) · [Part 1](/en/articles/feature/2008/11-05-fuel-for-the-fire-part-i) · [Part 2](/en/articles/feature/2008/11-12-fuel-for-the-fire-part-ii-2) · **Part 3**
+
+</div>

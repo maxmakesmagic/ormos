@@ -8,6 +8,9 @@ published: null
 authors: []
 image: https://i.ormos.uk/a2/3b/a23b034c7a73bf32df7e4e522da822d8b565fc69694d346b4644457aa2181f85.jpg
 description: "Arlinn Kord is a tormented werewolf, originally from Avabruck, who has a gift unique among her kind: she is a Planeswalker."
+source_aliases:
+- https://magic.wizards.com/en/story/arlinn-kord-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/arlinn-kord
 detected_lang: en
 metadata_evidence:
   title:
@@ -44,6 +47,11 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/arlinn-kord-planeswalker
+  wayback_url: https://web.archive.org/web/20221205105643id_/https://magic.wizards.com/en/story/arlinn-kord-planeswalker
+  captured_at: '2022-12-05T10:56:43+00:00'
+  sha256: 4dae4fb423fdda0af0a1c05cfd59cb8d858d65e33fb5598fe5d77ccc2483f0f9
 ---
 ## Biography
 
@@ -54,6 +62,20 @@ Arlinn was a teenager when the howls of the Mondronen werewolf pack summoned her
 To her horror, she regained her senses in the morning—but not her human form. For better or worse, the experience of retaining her human mind in wolf form gave her a new appreciation for the wild spirit that shared her body. The only way she could return to her human form was to planeswalk back to Innistrad, but now she finds that she can control the transformation, in both directions, with relative ease. And though she is still horrified by the slaughter she wrought in the church, she is embracing the power she wields in wolf form as a natural complement to her magic.
 
 Above all else, Arlinn is desperate to ensure the survival of her kind. She has come to think of herself as part of the pack. And in a world where Avacyn either cursemuted or killed hundreds of werewolves, and where the angel's church is launching a new inquisition more terrifying than anything they've done before, Arlinn fears that if she does not act, the lycanthropes of Innistrad could meet a very real and permanent end very soon.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2022-12-05</summary>
+
+Arlinn Kord was a teenager when she first succumbed to the primal call of the werewolf inside her. For years she attempted to hide what she was, but after becoming a Planeswalker she discovered the power to control her transformations. Now, she has become an ambassador and protector of her kind, using her ability to walk among both humans and werewolves as an avenue to broker a tentative peace.
+
+[Archived capture · 2022-12-05](https://web.archive.org/web/20221205105643id_/https://magic.wizards.com/en/story/arlinn-kord-planeswalker)
+
+</details>
+
+</section>
 
 <section id="gallery">
 

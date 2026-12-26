@@ -1,13 +1,16 @@
 ---
 id: s9vp4bta
-kind: article
+kind: story
 lang: en
-path: /en/articles/uncategorised/undated/kamigawa
+path: /story/planes/kamigawa
 title: KAMIGAWA
 published: null
-column_slug: uncategorised
-column: uncategorised
 authors: []
+image: https://i.ormos.uk/76/d7/76d752b303013929b377b96114d4e43212b414fbfa1e923ca52d9a1656d8f1c9.jpg
+source_aliases:
+- https://magic.wizards.com/en/story/kamigawa-plane
+- https://magic.wizards.com/en/story/planes/kamigawa
+- http://magic.wizards.com/content/plane/kamigawa
 detected_lang: en
 metadata_evidence:
   title:
@@ -37,9 +40,12 @@ archive_source:
   sha256: 48346bcd0032bccd00f1503c6975e350c8306dcbae56d9f7c649297653e49769
 render_recovery:
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/kamigawa-plane
+  wayback_url: https://web.archive.org/web/20221205102427id_/https://magic.wizards.com/en/story/kamigawa-plane
+  captured_at: '2022-12-05T10:24:27+00:00'
+  sha256: 91424f5413a77421376e6ee9951ade90b2edfd0e5edfdb8114086f4ab3647835
 ---
-## KAMIGAWA
-
 For many hundreds of years, Kamigawa's denizens peacefully worshipped the spirits of their world. Then suddenly their gods attacked, forcing the world into brutal war.
 
 Reminiscent of *sengoku*-era Japan, this plane contains two symbiotic worlds: the *utsushiyo*, or material realm, and the *kakuriyo*, or *kami* spirit realm. Each *kami* was a divinity, and the way to happiness was to honor these gods and live by their ways. The inhabitants of Kamigawa were content with this life of devotion. Then the unimaginable happened. Their gods turned on them.
@@ -212,4 +218,9 @@ Konda's crime against the kami is revealed: He stole a living spirit. The abduct
 
 [LEARN MORE](https://web.archive.org/web/20160711200532/http://magic.wizards.com/content/productpagekamigawa3saviorsofkamigawa)
 
-[![ALARA](https://i.ormos.uk/ce/b4/ceb4774d4aa23479d7e5edc85bd2b2a2405aa6a1e115d7436ce04dbc2ab69557.jpg) ALARA](/en/articles/uncategorised/undated/alara) [![DOMINARIA](https://i.ormos.uk/85/cc/85ccf86dbcc75ce7f2d2c3cb9846a452ca088351dca5ddc1f48bd10026115048.jpg) DOMINARIA](/en/articles/uncategorised/undated/dominaria) [![FIORA](https://i.ormos.uk/79/06/7906f2f861f27a1a2bd888ddf2a48c954fe8dfd91ec3927b58ad5002ca1390e2.jpg) FIORA](/en/articles/uncategorised/undated/fiora) [![INNISTRAD](https://i.ormos.uk/93/4e/934e887846510025de67fc434b44a3d64d34cb70387e192b9a0400812946c0a9.jpg) INNISTRAD](/en/articles/uncategorised/undated/innistrad) [![KAMIGAWA](https://i.ormos.uk/db/96/db96ef4e5decfcb7a6ebd066e35ff9b05765a9aceae41675d5c3bae7797ac1c3.jpg) KAMIGAWA](/en/articles/uncategorised/undated/kamigawa) [![LORWYN / SHADOWMOOR](https://i.ormos.uk/6d/14/6d14425bd604e9920331a7952d8c446c0443ed75d820c3a702d6fa2196bd6bb3.jpg) LORWYN / SHADOWMOOR](/en/articles/uncategorised/undated/lorwyn-shadowmoor) [![MIRRODIN](https://i.ormos.uk/e6/3a/e63a19052f3eb6e4fda268b5c56b2535e0e65ba2e198c9e364912d402ac205ba.jpg) MIRRODIN](/en/articles/uncategorised/undated/mirrodin) [![NEW PHYREXIA](https://i.ormos.uk/3f/90/3f90cad958727395848bcf520a9508c9daeb4cb7b85abf35783e1c56810fd5bb.jpg) NEW PHYREXIA](/en/articles/uncategorised/undated/new-phyrexia) [![RAVNICA](https://i.ormos.uk/3c/48/3c487c57ee856cbc961ebdedee341203dd7a28724c86c6e46b2efc991b6bb9e2.jpg) RAVNICA](/en/articles/uncategorised/undated/ravnica) [![SHANDALAR](https://i.ormos.uk/de/f9/def9b265077e5a5c59c6297a7a326ca4f301afc2cb8b3a1b707e39b82a5f8f2c.jpg) SHANDALAR](/en/articles/uncategorised/undated/shandalar) [![TARKIR'S PAST](https://i.ormos.uk/3a/5c/3a5c7b7d5c4b73be336f48f527bde68ac9d98f77d7dcfc70f1dbd2c7c163547c.jpg) TARKIR'S PAST](/en/articles/uncategorised/undated/tarkirs-past) [![THEROS](https://i.ormos.uk/95/e2/95e210a0c84ac989e9338a116a9becd9fad7e7cb1730ee8983c4ea1442edc157.jpg) THEROS](/en/articles/uncategorised/undated/theros) [![ZENDIKAR](https://i.ormos.uk/8b/81/8b8169cffe893d3452269b2039947d3aa823f2a7af87178fc5d7db11ea35af6e.jpg) ZENDIKAR](/en/articles/uncategorised/undated/zendikar)
+
+<section id="other-planes">
+
+[![ALARA](https://i.ormos.uk/ce/b4/ceb4774d4aa23479d7e5edc85bd2b2a2405aa6a1e115d7436ce04dbc2ab69557.jpg) ALARA](/story/planes/alara) [![DOMINARIA](https://i.ormos.uk/85/cc/85ccf86dbcc75ce7f2d2c3cb9846a452ca088351dca5ddc1f48bd10026115048.jpg) DOMINARIA](/story/planes/dominaria) [![FIORA](https://i.ormos.uk/79/06/7906f2f861f27a1a2bd888ddf2a48c954fe8dfd91ec3927b58ad5002ca1390e2.jpg) FIORA](/story/planes/fiora) [![INNISTRAD](https://i.ormos.uk/93/4e/934e887846510025de67fc434b44a3d64d34cb70387e192b9a0400812946c0a9.jpg) INNISTRAD](/story/planes/innistrad) [![KAMIGAWA](https://i.ormos.uk/db/96/db96ef4e5decfcb7a6ebd066e35ff9b05765a9aceae41675d5c3bae7797ac1c3.jpg) KAMIGAWA](/story/planes/kamigawa) [![LORWYN / SHADOWMOOR](https://i.ormos.uk/6d/14/6d14425bd604e9920331a7952d8c446c0443ed75d820c3a702d6fa2196bd6bb3.jpg) LORWYN / SHADOWMOOR](/story/planes/lorwyn-shadowmoor) [![MIRRODIN](https://i.ormos.uk/e6/3a/e63a19052f3eb6e4fda268b5c56b2535e0e65ba2e198c9e364912d402ac205ba.jpg) MIRRODIN](/story/planes/mirrodin) [![NEW PHYREXIA](https://i.ormos.uk/3f/90/3f90cad958727395848bcf520a9508c9daeb4cb7b85abf35783e1c56810fd5bb.jpg) NEW PHYREXIA](/story/planes/new-phyrexia) [![RAVNICA](https://i.ormos.uk/3c/48/3c487c57ee856cbc961ebdedee341203dd7a28724c86c6e46b2efc991b6bb9e2.jpg) RAVNICA](/story/planes/ravnica) [![SHANDALAR](https://i.ormos.uk/de/f9/def9b265077e5a5c59c6297a7a326ca4f301afc2cb8b3a1b707e39b82a5f8f2c.jpg) SHANDALAR](/story/planes/shandalar) [![TARKIR'S PAST](https://i.ormos.uk/3a/5c/3a5c7b7d5c4b73be336f48f527bde68ac9d98f77d7dcfc70f1dbd2c7c163547c.jpg) TARKIR'S PAST](/story/planes/tarkirs-past) [![THEROS](https://i.ormos.uk/95/e2/95e210a0c84ac989e9338a116a9becd9fad7e7cb1730ee8983c4ea1442edc157.jpg) THEROS](/story/planes/theros) [![ZENDIKAR](https://i.ormos.uk/8b/81/8b8169cffe893d3452269b2039947d3aa823f2a7af87178fc5d7db11ea35af6e.jpg) ZENDIKAR](/story/planes/zendikar)
+
+</section>

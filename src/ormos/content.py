@@ -549,6 +549,8 @@ class ArticleSource:
     description: str = ""
     image_url: str = ""
     source_url: str = ""
+    capture_day: date | None = None
+    supplemental_captures: tuple[str, ...] = ()
 
     @classmethod
     def read(cls, source: Path) -> ArticleSource:
@@ -585,6 +587,14 @@ class ArticleSource:
             description=description.strip() if isinstance(description, str) else "",
             image_url=image_url.strip() if isinstance(image_url, str) else "",
             source_url=str(archive_source.get("url") or ""),
+            capture_day=publication_day(str(archive_source.get("captured_at") or ""))
+            if metadata["kind"] == "story"
+            else None,
+            supplemental_captures=tuple(
+                item["wayback_url"]
+                for item in metadata.get("supplemental_sources") or ()
+                if isinstance(item, dict) and item.get("wayback_url")
+            ),
         )
 
     def render(
@@ -614,6 +624,7 @@ class ArticleSource:
             lang=document.lang,
             document=document,
             day=document.day,
+            capture_day=self.capture_day,
             embeds=embeds,
             event_path=event_path,
             event_label=event_label,
@@ -653,7 +664,11 @@ def render_document(
         )
     if media_links is not None or card_links is not None:
         body = (media_links or MediaLinks(frozenset(), {})).rewrite(
-            body, cards=card_links, page=document.path, article_id=document.id
+            body,
+            cards=card_links,
+            page=document.path,
+            article_id=document.id,
+            citations=article.supplemental_captures,
         )
     body = mark_unknown_decks(
         body, document.title, sealed_pools.get(document.id) if sealed_pools else None

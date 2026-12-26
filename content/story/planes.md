@@ -1,13 +1,15 @@
 ---
 id: e5hj2j0c
-kind: article
+kind: story
 lang: en
-path: /en/articles/uncategorised/undated/planes-story-game-info
-title: PLANES - STORY - GAME INFO
+path: /story/planes
+title: Planes
 published: null
-column_slug: uncategorised
-column: uncategorised
 authors: []
+source_aliases:
+- http://magic.wizards.com/content/planes
+- http://magic.wizards.com/en/story/planes
+- http://magic.wizards.com/game-info/story/planes
 detected_lang: en
 metadata_evidence:
   title:
@@ -38,7 +40,11 @@ archive_source:
 render_recovery:
 - code: broad_content_selector
 ---
-## PLANES
+<div class="archive-note">
+
+[Planes of Existence (2008)](/en/articles/feature/2008/07-25-mtg-multiverse-planes-main)
+
+</div>
 
 *   ![ALARA](https://i.ormos.uk/80/0b/800b7c648bbf49dab54bf938ae68a8515a0ce24736dda1e7dde756a59cff0031.jpg)
 
@@ -144,4 +150,17 @@ render_recovery:
 
     [READ MORE](https://web.archive.org/web/20160627095319/http://magic.wizards.com/node/116687)
 
-*   ### MORE TO COME!
+MORE TO COME!
+
+<section id="later-profiles">
+
+## More profiles
+
+*   [![](https://i.ormos.uk/86/88/868816d091c6d82d976c63d33af7fcdc9119a8b5455ffe39934afe325018cedb.jpg) Amonkhet](/story/planes/amonkhet)
+*   [![](https://i.ormos.uk/50/22/50226cb68ab6b22f39b9758f997334293069c494f458e603eeda3d135ff35c50.jpg) Avishkar](/story/planes/avishkar)
+*   [![](https://i.ormos.uk/f2/c9/f2c91a3caec07c587bd9704ee5286a38d467683b6f58253a7775db69c15623ce.jpg) Ixalan](/story/planes/ixalan)
+*   [![](https://i.ormos.uk/b5/b2/b5b22e2c4cc66fc0945ef74f2fba8c7ac4b03e9468e57f4de2239e9d707aca61.jpg) Kaladesh](/story/planes/kaladesh)
+*   [![](https://i.ormos.uk/a5/50/a550955bf36a0cb2a3d1e5a25831c6ad150f71d917794d2f61105ea04bd2779e.jpg) Tarkir (Khans of Tarkir)](/sets/khans-of-tarkir/tarkir)
+*   [![](https://i.ormos.uk/3a/5c/3a5c7b7d5c4b73be336f48f527bde68ac9d98f77d7dcfc70f1dbd2c7c163547c.jpg) Tarkir's Past](/story/planes/tarkirs-past)
+
+</section>

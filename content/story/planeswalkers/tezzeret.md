@@ -11,6 +11,8 @@ description: "This artificer’s body is enhanced by the magical alloy etherium.
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/tezzeret
 - http://magic.wizards.com/story/planeswalkers/Tezzeret
+- https://magic.wizards.com/en/story/planeswalkers/tezzeret
+- https://magic.wizards.com/en/story/tezzeret-planeswalker
 detected_lang: en
 metadata_evidence:
   title:
@@ -47,6 +49,19 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/tezzeret
+  wayback_url: https://web.archive.org/web/20161209052652id_/http://magic.wizards.com:80/en/story/planeswalkers/tezzeret
+  captured_at: '2016-12-09T05:26:52+00:00'
+  sha256: edfa0bcf13fd97fb1ebd176a2cab585ad43bdb44f7185c2e8e4699457f2d09a1
+- url: https://magic.wizards.com/en/story/planeswalkers/tezzeret
+  wayback_url: https://web.archive.org/web/20171026133051id_/https://magic.wizards.com/en/story/planeswalkers/tezzeret
+  captured_at: '2017-10-26T13:30:51+00:00'
+  sha256: 33751743e169b2ba9590611ba6018559598e4ea49ce6e1bc093de3fd9414a3b1
+- url: https://magic.wizards.com/en/story/tezzeret-planeswalker
+  wayback_url: https://web.archive.org/web/20221203232007id_/https://magic.wizards.com/en/story/tezzeret-planeswalker
+  captured_at: '2022-12-03T23:20:07+00:00'
+  sha256: 63c24aa6dff97b0070580df72a3b447b180bc65351d7d0fc67b56f3d0a4828a0
 ---
 > "As long as I pull the strings, you will dance."
 
@@ -63,6 +78,50 @@ Mortally wounded by the guards, Tezzeret's spark ignited, hurling his battered b
 Tezzeret then went on to seize control of the cabal known as the Infinite Consortium (or at least Bolas allowed him to think he had). On the plane of Ravnica, from which Tezzeret led the Consortium, he recruited fellow Planeswalker Jace Beleren, hoping to use him as a powerful pawn. But Jace had other ideas and defeated Tezzeret in combat, erasing his mind almost completely. Bolas retrieved Tezzeret’s body, rebuilding it for a sinister new task.
 
 Later, the elder dragon sent him to the plane of Mirrodin to observe the growth of New Phyrexia and report on its progress. Tezzeret, using his inherent guile and wit, established himself within the Phyrexian hierarchy. As always, he watches for an opportunity to gain power and turn the situation to his advantage.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2017-10-26</summary>
+
+Tezzeret seeks perfection of body and mind. He specializes in blue artifice magic: spells that forge and manipulate artifacts, sometimes even bringing them to life.
+
+A talented artificer from the Alara shard of Esper, his body is enhanced with the magical alloy etherium, a practice common among Esperites. The most obvious enhancement is his right arm, which is entirely crafted of etherium and suffused with glowing red energy. His midsection and legs are also hollow frameworks of etherium, but he more easily covers those when moving about a world where such enhancements are unusual.
+
+Tezzeret became an initiate of a mage sect called the Seekers of Carmot, hoping to gain access to the sacred Codex Etherium tome. When he intruded into the sanctum of the Seekers, however, he uncovered truths others didn't want him to find … and a conspiracy much larger than himself. Mortally wounded by the guards, Tezzeret's spark ignited, hurling his battered body between the planes to Grixis, where he laid dying. Revived by the scheming elder dragon Nicol Bolas, Tezzeret was forced into servitude in exchange for his life.
+
+Tezzeret then went on to seize control of the cabal known as the Infinite Consortium (or at least Bolas allowed him to think he had). On the plane of Ravnica, from which Tezzeret led the Consortium, he recruited fellow Planeswalker Jace Beleren, hoping to use him as a powerful pawn. But Jace had other ideas and defeated Tezzeret in combat, erasing his mind almost completely. Bolas retrieved Tezzeret's body, rebuilding it for a sinister new task. Later, the elder dragon sent him to the plane of Mirrodin to observe the growth of New Phyrexia and report on its progress.
+
+Now, Tezzeret is on Kaladesh, a world where his affinity for artifacts makes him feel right at home. He has wormed his way into a prominent position in the Consulate, and his influence can be felt in Ghirapur's new curfew, aether quota, and crackdown on inventions. As always, he watches for an opportunity to gain power and turn the situation to his advantage.
+
+[Archived capture · 2017-10-26](https://web.archive.org/web/20171026133051id_/https://magic.wizards.com/en/story/planeswalkers/tezzeret)
+
+</details>
+
+<details><summary>Biography · 2022-12-03</summary>
+
+A devious inventor capable of manipulating metal, Tezzeret can create complex devices or deadly mechanical servants with remarkable speed. Though he has spent years in service to more powerful masters, Tezzeret has slowly but surely accumulated power and influence, biding his time for an opportunity to emerge from the shadows as a force to be reckoned with.
+
+[Archived capture · 2022-12-03](https://web.archive.org/web/20221203232007id_/https://magic.wizards.com/en/story/tezzeret-planeswalker)
+
+</details>
+
+<details><summary>More from the 2016-12-09 profile</summary>
+
+### PLANES VISITED
+
+#### KALADESH
+
+On this vibrant plane, aether powers thousands of brilliant inventions from clockwork automatons to massive airships. Genius inventors have come from all over the world to compete at the Inventors' Fair. Who will most impress the mysterious Head Judge?
+
+[READ MORE](/story/planes/kaladesh)
+
+[Archived capture · 2016-12-09](https://web.archive.org/web/20161209052652id_/http://magic.wizards.com:80/en/story/planeswalkers/tezzeret)
+
+</details>
+
+</section>
 
 <section id="cards">
 

@@ -1,13 +1,16 @@
 ---
 id: 1w3001nk
-kind: article
+kind: story
 lang: en
-path: /en/articles/uncategorised/undated/mirrodin
+path: /story/planes/mirrodin
 title: MIRRODIN
 published: null
-column_slug: uncategorised
-column: uncategorised
 authors: []
+image: https://i.ormos.uk/b2/6d/b26d9b090be87e0e160c6d673df1fe4067c01643d0c622e3c2986b5fa3ff3fc3.jpg
+source_aliases:
+- https://magic.wizards.com/en/story/mirrodin-plane
+- https://magic.wizards.com/en/story/planes/mirrodin
+- http://magic.wizards.com/content/plane/mirrodin
 detected_lang: en
 metadata_evidence:
   title:
@@ -37,9 +40,12 @@ archive_source:
   sha256: fd86fbf095538b22307a5b69f9538a26f59cf6e1d1831ace1d06399591756ee7
 render_recovery:
 - code: broad_content_selector
+supplemental_sources:
+- url: https://magic.wizards.com/en/story/mirrodin-plane
+  wayback_url: https://web.archive.org/web/20221126122322id_/https://magic.wizards.com/en/story/mirrodin-plane
+  captured_at: '2022-11-26T12:23:22+00:00'
+  sha256: a75584e28bbabd8a3296a4f5172e15be804f81e5e0bf2db30d95c57c06552ef3
 ---
-## MIRRODIN
-
 On Mirrodin, everything is made of metal—from forests to mountains to grass. Five suns cast their light on the plane, one for each color of mana.
 
 Long ago, this metal plane was created by Karn, the silver golem built by the Planeswalker Urza. But something went wrong with Karn's creation. He unwittingly introduced a dark contagion: Phyrexian oil. Over the centuries, this oil has taken hold, infecting the land and breeding wave after wave of new horrors.
@@ -162,25 +168,25 @@ Planeswalker Urza created the golem Karn as a weapon and artifact. A Planeswalke
 
 White knight of community and fortification, Elspeth left her embattled homeland in search of a new place to call home.
 
-[LEARN MORE](https://web.archive.org/web/20160713052729/http://magic.wizards.com/story/planeswalkers/elspeth-tirel) 
+[LEARN MORE](https://web.archive.org/web/20160713052729/http://magic.wizards.com/story/planeswalkers/elspeth-tirel)
 
 ### KOTH OF THE HAMMER
 
 This fierce tribal leader uses red mana to shape earth and rock into weapons. His ultimate goal: peace for his people, and liberation for his plane from the Phyrexians.
 
-[LEARN MORE](https://web.archive.org/web/20160713052729/http://magic.wizards.com/story/planeswalkers/koth-hammer) 
+[LEARN MORE](https://web.archive.org/web/20160713052729/http://magic.wizards.com/story/planeswalkers/koth-hammer)
 
 ### VENSER
 
 A mechanical savant, Venser relies on artifact making and teleportation to guide his travels, satisfying his insatiable intellect along the way.
 
-[LEARN MORE](https://web.archive.org/web/20160713052729/http://magic.wizards.com/story/planeswalkers/venser) 
+[LEARN MORE](https://web.archive.org/web/20160713052729/http://magic.wizards.com/story/planeswalkers/venser)
 
 ### TEZZERET
 
 This artificer’s body is enhanced by the magical alloy etherium. Enslaved by one Planeswalker and mind-wasted by another, he continues to seek perfection of body and mind.
 
-[LEARN MORE](https://web.archive.org/web/20160713052729/http://magic.wizards.com/story/planeswalkers/tezzeret) 
+[LEARN MORE](https://web.archive.org/web/20160713052729/http://magic.wizards.com/story/planeswalkers/tezzeret)
 
 ## CARD SETS
 
@@ -220,4 +226,9 @@ It came not in a fair contest of warriors, but as a wave of unstoppable slaughte
 
 [LEARN MORE](https://web.archive.org/web/20160713052729/http://magic.wizards.com/node/115254)
 
-[![ALARA](https://i.ormos.uk/ce/b4/ceb4774d4aa23479d7e5edc85bd2b2a2405aa6a1e115d7436ce04dbc2ab69557.jpg) ALARA](/en/articles/uncategorised/undated/alara) [![DOMINARIA](https://i.ormos.uk/85/cc/85ccf86dbcc75ce7f2d2c3cb9846a452ca088351dca5ddc1f48bd10026115048.jpg) DOMINARIA](/en/articles/uncategorised/undated/dominaria) [![FIORA](https://i.ormos.uk/79/06/7906f2f861f27a1a2bd888ddf2a48c954fe8dfd91ec3927b58ad5002ca1390e2.jpg) FIORA](/en/articles/uncategorised/undated/fiora) [![INNISTRAD](https://i.ormos.uk/93/4e/934e887846510025de67fc434b44a3d64d34cb70387e192b9a0400812946c0a9.jpg) INNISTRAD](/en/articles/uncategorised/undated/innistrad) [![KAMIGAWA](https://i.ormos.uk/db/96/db96ef4e5decfcb7a6ebd066e35ff9b05765a9aceae41675d5c3bae7797ac1c3.jpg) KAMIGAWA](/en/articles/uncategorised/undated/kamigawa) [![LORWYN / SHADOWMOOR](https://i.ormos.uk/6d/14/6d14425bd604e9920331a7952d8c446c0443ed75d820c3a702d6fa2196bd6bb3.jpg) LORWYN / SHADOWMOOR](/en/articles/uncategorised/undated/lorwyn-shadowmoor) [![MIRRODIN](https://i.ormos.uk/e6/3a/e63a19052f3eb6e4fda268b5c56b2535e0e65ba2e198c9e364912d402ac205ba.jpg) MIRRODIN](/en/articles/uncategorised/undated/mirrodin) [![NEW PHYREXIA](https://i.ormos.uk/3f/90/3f90cad958727395848bcf520a9508c9daeb4cb7b85abf35783e1c56810fd5bb.jpg) NEW PHYREXIA](/en/articles/uncategorised/undated/new-phyrexia) [![RAVNICA](https://i.ormos.uk/3c/48/3c487c57ee856cbc961ebdedee341203dd7a28724c86c6e46b2efc991b6bb9e2.jpg) RAVNICA](/en/articles/uncategorised/undated/ravnica) [![SHANDALAR](https://i.ormos.uk/de/f9/def9b265077e5a5c59c6297a7a326ca4f301afc2cb8b3a1b707e39b82a5f8f2c.jpg) SHANDALAR](/en/articles/uncategorised/undated/shandalar) [![TARKIR'S PAST](https://i.ormos.uk/3a/5c/3a5c7b7d5c4b73be336f48f527bde68ac9d98f77d7dcfc70f1dbd2c7c163547c.jpg) TARKIR'S PAST](/en/articles/uncategorised/undated/tarkirs-past) [![THEROS](https://i.ormos.uk/95/e2/95e210a0c84ac989e9338a116a9becd9fad7e7cb1730ee8983c4ea1442edc157.jpg) THEROS](/en/articles/uncategorised/undated/theros) [![ZENDIKAR](https://i.ormos.uk/8b/81/8b8169cffe893d3452269b2039947d3aa823f2a7af87178fc5d7db11ea35af6e.jpg) ZENDIKAR](/en/articles/uncategorised/undated/zendikar)
+
+<section id="other-planes">
+
+[![ALARA](https://i.ormos.uk/ce/b4/ceb4774d4aa23479d7e5edc85bd2b2a2405aa6a1e115d7436ce04dbc2ab69557.jpg) ALARA](/story/planes/alara) [![DOMINARIA](https://i.ormos.uk/85/cc/85ccf86dbcc75ce7f2d2c3cb9846a452ca088351dca5ddc1f48bd10026115048.jpg) DOMINARIA](/story/planes/dominaria) [![FIORA](https://i.ormos.uk/79/06/7906f2f861f27a1a2bd888ddf2a48c954fe8dfd91ec3927b58ad5002ca1390e2.jpg) FIORA](/story/planes/fiora) [![INNISTRAD](https://i.ormos.uk/93/4e/934e887846510025de67fc434b44a3d64d34cb70387e192b9a0400812946c0a9.jpg) INNISTRAD](/story/planes/innistrad) [![KAMIGAWA](https://i.ormos.uk/db/96/db96ef4e5decfcb7a6ebd066e35ff9b05765a9aceae41675d5c3bae7797ac1c3.jpg) KAMIGAWA](/story/planes/kamigawa) [![LORWYN / SHADOWMOOR](https://i.ormos.uk/6d/14/6d14425bd604e9920331a7952d8c446c0443ed75d820c3a702d6fa2196bd6bb3.jpg) LORWYN / SHADOWMOOR](/story/planes/lorwyn-shadowmoor) [![MIRRODIN](https://i.ormos.uk/e6/3a/e63a19052f3eb6e4fda268b5c56b2535e0e65ba2e198c9e364912d402ac205ba.jpg) MIRRODIN](/story/planes/mirrodin) [![NEW PHYREXIA](https://i.ormos.uk/3f/90/3f90cad958727395848bcf520a9508c9daeb4cb7b85abf35783e1c56810fd5bb.jpg) NEW PHYREXIA](/story/planes/new-phyrexia) [![RAVNICA](https://i.ormos.uk/3c/48/3c487c57ee856cbc961ebdedee341203dd7a28724c86c6e46b2efc991b6bb9e2.jpg) RAVNICA](/story/planes/ravnica) [![SHANDALAR](https://i.ormos.uk/de/f9/def9b265077e5a5c59c6297a7a326ca4f301afc2cb8b3a1b707e39b82a5f8f2c.jpg) SHANDALAR](/story/planes/shandalar) [![TARKIR'S PAST](https://i.ormos.uk/3a/5c/3a5c7b7d5c4b73be336f48f527bde68ac9d98f77d7dcfc70f1dbd2c7c163547c.jpg) TARKIR'S PAST](/story/planes/tarkirs-past) [![THEROS](https://i.ormos.uk/95/e2/95e210a0c84ac989e9338a116a9becd9fad7e7cb1730ee8983c4ea1442edc157.jpg) THEROS](/story/planes/theros) [![ZENDIKAR](https://i.ormos.uk/8b/81/8b8169cffe893d3452269b2039947d3aa823f2a7af87178fc5d7db11ea35af6e.jpg) ZENDIKAR](/story/planes/zendikar)
+
+</section>

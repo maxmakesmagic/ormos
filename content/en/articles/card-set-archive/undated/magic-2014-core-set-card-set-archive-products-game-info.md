@@ -165,7 +165,7 @@ The support you need to build your own **Magic: The Gathering** decks. Includes 
 
 Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers seek out this plane for its plentiful, powerful magic.
 
-[READ MORE](/en/articles/uncategorised/undated/shandalar)
+[READ MORE](/story/planes/shandalar)
 
 ## MECHANICS
 

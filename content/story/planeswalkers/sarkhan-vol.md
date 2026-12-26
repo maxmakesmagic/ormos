@@ -10,6 +10,8 @@ image: https://i.ormos.uk/8a/0f/8a0f058a68c2a0591674ec1ae3deefe819da4cc496955ffa
 description: "A red-green shaman, Sarkhan is from a plane where warlords hunted dragons to extinction. He now searches the Multiverse for a dragon worthy of his worship."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/sarkhan-vol
+- https://magic.wizards.com/en/story/planeswalkers/sarkhan-vol
+- https://magic.wizards.com/en/story/sarkhan-vol-planeswalker
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,15 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/sarkhan-vol
+  wayback_url: https://web.archive.org/web/20140623054642id_/http://magic.wizards.com:80/en/story/planeswalkers/sarkhan-vol
+  captured_at: '2014-06-23T05:46:42+00:00'
+  sha256: 59528efdede3477ad1076ee1771cd99706fd6275f604c9dc8f2a7a27aa70a0fe
+- url: https://magic.wizards.com/en/story/sarkhan-vol-planeswalker
+  wayback_url: https://web.archive.org/web/20221203224117id_/https://magic.wizards.com/en/story/sarkhan-vol-planeswalker
+  captured_at: '2022-12-03T22:41:17+00:00'
+  sha256: e23e57de740aacb82410c113b560d08cbf2963ad3c8d30295ba423c309cf3ece
 ---
 > "Words are a waste of time. Destruction is a language everyone understands."
 
@@ -62,6 +73,30 @@ Thereafter, Sarkhan traveled from plane to plane, looking for a dragon to whom h
 Disillusioned by his servitude to the villainous, conniving, woefully undragonlike Bolas, Sarkhan fell into madness. He was led back to Tarkir by a voice in his mind, a voice he believed belonged to the long-dead spirit dragon Ugin. At the spot where Ugin died, aided by the Jeskai khan Narset at the cost of her life, Sarkhan found what he did not even know he was seeking: a way to travel back through time to the moment of Ugin's death at Nicol Bolas's hands and prevent the spirit dragon from falling. Instantly pulled back to the present, Sarkhan found himself in a world ruled by mighty dragonlords, a world in which both Ugin and Narset were still alive.
 
 The Tarkir of Sarkhan's birth, the world that seemed to him bereft of dragons, is gone. In its place is a vibrant world where dragons fill the skies. Sarkhan himself is now utterly unique, free in ways that few people are: a man who was never born, a Planeswalker without a home world, a human who can take the form of a dragon. Most importantly, his mind is once again his own, free of the influences of both Bolas and Ugin.
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2014-06-23</summary>
+
+Sarkhan Vol wields red-green shamanic magic, specifically spells that summon dragons and evoke their rage. He follows the commands of the elder dragon Nicol Bolas … but will he live to regret his choice of masters?
+
+Sarkhan and his shamanic circle venerated the dragon on his home world, a place where dragons are now extinct. There, territorial warlords hunted them for sport and glory in a brutal, unending struggle for territorial dominance.
+
+During a deep shamanic trance, Sarkhan had a vision of an ancient dragon spirit. It was during that transcendental moment that he became a Planeswalker. With his transformation came the realization that other planes existed beyond his own, and Sarkhan spent many years traveling the planes searching for the dragons he revered.
+
+He eventually discovered Jund, a world tyrannized by the flying fire breathers. It was here that Sarkhan sought an exemplar of dragonhood, an ultimate predator worthy of his worship. He found it in the ruthless elder dragon and Planeswalker Nicol Bolas.
+
+But servitude to Nicol has taken its toll on the sanity of Sarkhan Vol, and the consequences of his fealty weigh heavily on his soul. As Sarkhan planeswalks through the universe, keeping tabs on other Planeswalkers for Nicol and doing other obscure errands, voices of doubt plague his mind.
+
+Sarkhan’s latest mission was to guard the Eye of Ugin, an ancient subterranean chamber of the Eldrazi. Rival Planeswalkers thwarted his cause, and the Eldrazi have been unleashed. Now Sarkhan must answer for his apparent failure at the Eye—and Nicol Bolas is not a forgiving master.
+
+[Archived capture · 2014-06-23](https://web.archive.org/web/20140623054642id_/http://magic.wizards.com:80/en/story/planeswalkers/sarkhan-vol)
+
+</details>
+
+</section>
 
 <section id="cards">
 

@@ -10,6 +10,8 @@ image: https://i.ormos.uk/b7/39/b739c80302784c1ca1a60a4a163a98508eada83708968061
 description: "Beautiful, cunning, and ambitious to a fault, Liliana has mastered the dark art of necromancy. Her spells reanimate the dead and corrupt the living. Ageless, charismatic, she’s sharp as the edge of a razor and lives for the pursuit of power."
 source_aliases:
 - http://magic.wizards.com/content/planeswalker/liliana-vess
+- https://magic.wizards.com/en/story/liliana-vess-planeswalker
+- https://magic.wizards.com/en/story/planeswalkers/liliana-vess
 detected_lang: en
 metadata_evidence:
   title:
@@ -46,6 +48,23 @@ render_recovery:
   - show more articles
   occurrences: 1
 - code: broad_content_selector
+supplemental_sources:
+- url: http://magic.wizards.com:80/en/story/planeswalkers/liliana-vess
+  wayback_url: https://web.archive.org/web/20140622155802id_/http://magic.wizards.com:80/en/story/planeswalkers/liliana-vess
+  captured_at: '2014-06-22T15:58:02+00:00'
+  sha256: 78f82bde05a61a9baa28a838a6886f167dc3d23387a3adf7931f8e0e0ddcc183
+- url: http://magic.wizards.com:80/en/story/planeswalkers/liliana-vess
+  wayback_url: https://web.archive.org/web/20161205192105id_/http://magic.wizards.com:80/en/story/planeswalkers/liliana-vess
+  captured_at: '2016-12-05T19:21:05+00:00'
+  sha256: cd310c34cc17ffb0ec7530b87595d28d61923b843c0731cd503c0acdce1df14e
+- url: https://magic.wizards.com/en/story/planeswalkers/liliana-vess
+  wayback_url: https://web.archive.org/web/20171230143648id_/https://magic.wizards.com/en/story/planeswalkers/liliana-vess
+  captured_at: '2017-12-30T14:36:48+00:00'
+  sha256: 4b04bb8e4b9c9835fb7d5ee6153461dd3b6879c2a5533a1e8fd252fe2b87e686
+- url: https://magic.wizards.com/en/story/liliana-vess-planeswalker
+  wayback_url: https://web.archive.org/web/20221208030216id_/https://magic.wizards.com/en/story/liliana-vess-planeswalker
+  captured_at: '2022-12-08T03:02:16+00:00'
+  sha256: cba3e23184faab92bf87fc9abaca01f95aef218f049ad6cb9b4f2bf9a14794c3
 ---
 > "When you find yourself teetering on the edge of oblivion, mine will be the hands taking pleasure in giving you the final push."
 
@@ -56,6 +75,66 @@ Beautiful, cunning, and ambitious to a fault, Liliana has mastered the dark art 
 Once a noble-born healer on the plane of Dominaria, Liliana Vess first encountered necromancy in an attempt to heal her sick brother—but she inadvertently doomed him to spend eternity as one of the undead. The terror of death and the pain of her guilt ignited her Planeswalker spark, and she found herself on the plane of Innistrad. More than a century later, Liliana tried to forever remain at the height of her power and conquer death by forging a pact with four of the Multiverse's most powerful demons. The words of this pact remain written indelibly on her skin. But Liliana has never been one for servitude, and she's taken up regaining her freedom by defeating the four who bound her. Her quest for freedom led her to the demonic Chain Veil, which she wrestled from Garruk after cursing him. The Chain Veil amplifies her powers, but at great cost to her health and sanity. With the power of the Chain Veil, she has conquered the first two of her demons, but she still has two others to hunt.
 
 Liliana's ambition has led her to interact with beings from all over the Multiverse, but ultimately, Liliana's greatest love and first priority is herself. She's convinced that everyone else is in it for themselves too, she's just better at playing the game than they are. . .
+
+<section id="other-versions">
+
+## Other versions
+
+<details><summary>Biography · 2014-06-22</summary>
+
+Beautiful, cunning, and ambitious to a fault, Liliana is quietly becoming one of the Multiverse’s most magnetic dangers. She wields the blackest of black magic: necromancy. Her spells reanimate the dead and corrupt the living.
+
+Liliana's dark charisma is undeniable. She's agelessly striking and sharp as the edge of a razor.
+
+Faced the limits of her human lifespan and not content to accept her lot, she made a pact with demon lords to forever remain at the height of her health and power.
+
+One of the demons tasked Liliana with obtaining a powerful artifact for him known as the Chain Veil. Once the object was in her possession, she felt its power instantly. She refused to give it up, and used it kill the demon, starting her on a path to destroy the remaining demons to whom she is beholden.
+
+Liliana's ambition has led her to interact with beings from all over the universe. But ultimately, Liliana’s greatest love and first priority is herself.
+
+She's convinced that everyone else is in it for themselves, too. She just thinks that she's better at playing the game than everyone else—and maybe she is …
+
+[Archived capture · 2014-06-22](https://web.archive.org/web/20140622155802id_/http://magic.wizards.com:80/en/story/planeswalkers/liliana-vess)
+
+</details>
+
+<details><summary>Biography · 2022-12-08</summary>
+
+Liliana Vess is a master necromancer who commands the dead and manipulates the living to achieve her own ends. Ambitious, cunning, and supremely confident, she plays a dangerous game of shifting loyalties, aligning herself with whoever offers the surest path to fulfilling her desires.
+
+[Archived capture · 2022-12-08](https://web.archive.org/web/20221208030216id_/https://magic.wizards.com/en/story/liliana-vess-planeswalker)
+
+</details>
+
+<details><summary>More from the 2016-12-05 profile</summary>
+
+### PLANES VISITED
+
+#### KALADESH
+
+On this vibrant plane, aether powers thousands of brilliant inventions from clockwork automatons to massive airships. Genius inventors have come from all over the world to compete at the Inventors' Fair. Who will most impress the mysterious Head Judge?
+
+[READ MORE](/story/planes/kaladesh)
+
+[Archived capture · 2016-12-05](https://web.archive.org/web/20161205192105id_/http://magic.wizards.com:80/en/story/planeswalkers/liliana-vess)
+
+</details>
+
+<details><summary>More from the 2017-12-30 profile</summary>
+
+### PLANES VISITED
+
+#### AMONKHET
+
+Five deadly trials await the people of this plane as they hope for a glorious death—and eternal glory in the afterlife. But their true fate lies in the hands of the sinister Nicol Bolas.
+
+[READ MORE](/story/planes/amonkhet)
+
+[Archived capture · 2017-12-30](https://web.archive.org/web/20171230143648id_/https://magic.wizards.com/en/story/planeswalkers/liliana-vess)
+
+</details>
+
+</section>
 
 <section id="cards">
 

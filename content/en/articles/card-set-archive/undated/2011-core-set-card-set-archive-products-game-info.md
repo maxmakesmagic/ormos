@@ -93,7 +93,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 
 Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers seek out this plane for its plentiful, powerful magic.
 
-[READ MORE](/en/articles/uncategorised/undated/shandalar)
+[READ MORE](/story/planes/shandalar)
 
 ![](https://i.ormos.uk/a3/fb/a3fba7323a6d31295199efb30ca6145834ac0ff52fd7a186365805f53f3a3197.png)
 

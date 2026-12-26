@@ -21,6 +21,12 @@ landing_route = "/media"
 flash_route = "/flash"
 podcast_route = "/podcasts"
 
+[story_directories]
+"/story/multiverse" = "The Magic Multiverse"
+"/story/planes" = "All Planes"
+"/story/planeswalkers" = "All Planeswalkers"
+"/story/webcomics" = "Webcomics"
+
 [histories.treasure-chests]
 intro = "Browse Magic Online card lists and drop rates by their “Last Updated” date. When two copies share a date, open either to compare them."
 guide = "/en/articles/treasure-chests/undated/announcements"

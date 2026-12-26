@@ -173,7 +173,7 @@ Designed to complement the cards included with every new *Magic Online* account,
 
 Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers seek out this plane for its plentiful, powerful magic.
 
-[READ MORE](/en/articles/uncategorised/undated/shandalar)
+[READ MORE](/story/planes/shandalar)
 
 ## MECHANICS
 

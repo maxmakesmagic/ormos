@@ -54,6 +54,8 @@ def test_archive_layouts(tmp_path: Path) -> None:
         ("/fr/decks/test", "kind: deck"),
         ("/story/misplaced", "kind: story"),
         ("/story/planeswalkers/ajani", "kind: story\ncolumn_slug: uncategorised"),
+        ("/story/planes/alara/revision", "kind: story"),
+        ("/story/unknown/karn", "kind: story"),
     ],
 )
 def test_inconsistent_metadata(tmp_path: Path, route: str, fields: str) -> None:

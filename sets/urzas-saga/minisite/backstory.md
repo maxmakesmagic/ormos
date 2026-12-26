@@ -7,6 +7,7 @@ source:
   capture_id: 3695988
   sha256: ccf1a65aaaae90d8054dc2bdd15a51dd7a3b5c11879b86482cfaabc351493505
 aliases:
+- http://www.wizards.com/magic/expert/Urzas_Saga/UZ_Backstory.asp
 - https://www.wizards.com/magic/expert/Urzas_Saga/UZ_Backstory.asp
 sections:
   image-1:
