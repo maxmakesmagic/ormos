@@ -236,7 +236,7 @@ class ArchiveBuilder:
             )
             self._add_redirects(site, data)
             site.search_navigation(media_records)
-            self._add_url_lookup(site, data, pages)
+            self._add_url_lookup(site, data, pages | site.standalone_urls)
             Sitemap(site.output).write(
                 chain(
                     ("/", MEDIA_ROUTE, MINISITES_ROUTE, URL_LOOKUP_ROUTE),

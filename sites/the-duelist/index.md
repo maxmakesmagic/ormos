@@ -8,3 +8,5 @@ aliases:
 - http://www.wizards.com/duelist/DOL_Back_Issues.asp
 ---
 Wizards published articles from *The Duelist* online alongside reports written for the website, including Will McDermott’s [Barcelona Diary](/columns/duelist-barcelona-diary). Browse by issue or [by column](#columns).
+
+In [Encyclopedia Dominia](/the-duelist/encyclopedia-dominia), the planeswalker Taysir collects stories and histories from the worlds he visits.
