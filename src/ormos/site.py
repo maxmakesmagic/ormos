@@ -11,8 +11,14 @@ from pathlib import Path
 from typing import Any, Literal
 
 from .card_links import CardLinks
-from .content import Document, linked_flash_ids, render_body, render_content_page
-from .flash import FlashLibrary
+from .content import (
+    Document,
+    flash_marker_ids,
+    linked_flash_ids,
+    render_body,
+    render_content_page,
+)
+from .flash import FlashItem, FlashLibrary, FlashReferences
 from .html import (
     FLASH_ROUTE,
     MEDIA_ROUTE,
@@ -225,6 +231,7 @@ class Site:
         output: Path,
         event_names: Mapping[str, str] | None = None,
         author_profiles: Mapping[str, AuthorProfile] | None = None,
+        flash: FlashReferences | None = None,
     ):
         """Start with an empty page registry for the output directory."""
         self.output = output
@@ -233,6 +240,7 @@ class Site:
         self.entries: dict[str, Document] = {}
         self.site_pages: list[Document] = []
         self.search_targets: dict[str, tuple[str, str]] = {}
+        self.flash = flash
         self.flash_pages: defaultdict[str, list[tuple[str, str]]] = defaultdict(list)
         self.paths: set[str] = set()
         self.redirects: dict[str, Redirect] = {}
@@ -265,7 +273,12 @@ class Site:
         body = media.rewrite(
             render_body(markdown), cards=cards, page=source_path or path
         )
-        html = render_content_page(template, title, path, body, **context)
+        embeds: tuple[FlashItem, ...] = ()
+        if self.flash and (markers := flash_marker_ids(body)):
+            embeds = self.flash.matches("", (), marker_ids=markers)
+        html = render_content_page(
+            template, title, path, body, embeds=embeds, **context
+        )
         self.page(path, html)
         if article := search_article or source_path:
             # An article can appear on more than one set page. Index it once.

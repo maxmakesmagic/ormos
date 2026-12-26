@@ -171,13 +171,16 @@ class ArchiveBuilder:
             media_search = MediaSearchIndex(Path(staging_directory))
             media_records = media_search.records(library, podcasts)
             site = Site(
-                Path(staging_directory), event_names, read_author_profiles(data)
+                Path(staging_directory),
+                event_names,
+                read_author_profiles(data),
+                flash=flash.references() if flash.items else None,
             )
             self._copy_assets(site.output, library, flash, podcasts)
             self._render_documents(
                 site,
                 files,
-                flash.references() if flash.items else None,
+                site.flash,
                 replace(media_links, video_pages=library.article_links()),
                 card_links,
                 sealed_decks.by_article(),

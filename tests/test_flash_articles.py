@@ -216,7 +216,7 @@ def test_flash_links_back_to_sets_and_minisites(tmp_path: Path) -> None:
         }
     )
     source = tmp_path / "source"
-    site = Site(tmp_path / "site")
+    site = Site(tmp_path / "site", flash=FlashLibrary((puzzle,)).references())
     write_new(
         source / "sites" / "standalone.md",
         f"# Standalone & friends\n\n[Play](https://archive.ormos.uk{puzzle.path}#play)\n",
@@ -260,7 +260,7 @@ layout:
   areas:
   - {{href: {puzzle.path}, label: Play, left: 0, top: 0, width: 100, height: 100}}
 ---
-[Play again]({puzzle.path})
+![Play again]({puzzle.path})
 """,
     )
     links = MediaLinks(frozenset(), {})
@@ -273,5 +273,13 @@ layout:
     assert '<a href="/sets/future-sight">Future Sight</a>' in player
     assert 'href="/sets/future-sight/minisite"' not in player
     child = "/sets/future-sight/minisite/glimmers"
+    page = site_file(site.output, child).read_text(encoding="utf-8")
+    assert page.count(f'data-flash-player="{puzzle.movie_url}"') == 1
+    assert "/assets/ruffle/ruffle.js" in page
+    assert "/assets/flash-player.js" in page
+    assert (
+        "/assets/ruffle/"
+        not in site_file(site.output, "/sets/future-sight").read_text()
+    )
     assert player.count(f'href="{child}"') == 1
     assert f'href="{child}">Future Sight · Glimmers of Hope</a>' in player
