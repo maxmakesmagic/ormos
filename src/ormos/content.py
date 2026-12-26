@@ -136,7 +136,9 @@ _BODY_CLEANER = nh3.Cleaner(
                 "archive-deck-lists",
                 "archive-deck-main",
                 "archive-deck-section",
+                "illustrated-story",
                 "image-reveals",
+                "story-art",
             }
         },
         "figure": {

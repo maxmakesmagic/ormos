@@ -9,6 +9,14 @@ source:
 aliases:
 - http://www.wizards.com/magic/expert/apocalypse/ap_novel.asp
 supplemental_sources:
+- url: http://mi.wizards.com/magic/images/mtg_main_upper_bar.jpg
+  wayback_url: https://web.archive.org/web/20020310043434id_/http://mi.wizards.com/magic/images/mtg_main_upper_bar.jpg
+  captured_at: '2002-03-10T04:34:34+00:00'
+  sha256: 7af1d09b1cd40933fad8e36bad9f4cb3a0daeacc5c2097f256930553e2e724e7
+- url: http://mi.wizards.com/magic/images/mtg_main_lower_bar.jpg
+  wayback_url: https://web.archive.org/web/20090602022952id_/http://mi.wizards.com/magic/images/mtg_main_lower_bar.jpg
+  captured_at: '2009-06-02T02:29:52+00:00'
+  sha256: 822062c8eccd894fc75ef5c8b4ae9f73fda8fe44bee4a14df67657b42648a7a1
 - url: http://www.wizards.com/magic/expert/apocalypse/ap_novel.asp
   wayback_url: https://web.archive.org/web/20010519082648/http://www.wizards.com/magic/expert/apocalypse/ap_novel.asp
   captured_at: '2001-05-19T08:26:48+00:00'
@@ -29,14 +37,86 @@ supplemental_sources:
   captured_at: '2001-06-05T00:13:51+00:00'
   capture_id: 3666555
   sha256: 6e0c59cbede7c1daa9ecd872ab14948314e269d755acb0b65b3669ca20d351cd
+- url: http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_jaded.jpg
+  wayback_url: https://web.archive.org/web/20030621111909id_/http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_jaded.jpg
+  captured_at: '2003-06-21T11:19:09+00:00'
+  sha256: bfa410c920ff0272b93d2c61cc17de45ae6ae83886994c9fdad6680c7ea720aa
+- url: http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_evasive.jpg
+  wayback_url: https://web.archive.org/web/20090602022955id_/http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_evasive.jpg
+  captured_at: '2009-06-02T02:29:55+00:00'
+  sha256: af8c556e598c7f15201fde9b69943ec16694bd5ec3ff9aba1546b2cc89294774
+- url: http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_lay.jpg
+  wayback_url: https://web.archive.org/web/20090602022957id_/http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_lay.jpg
+  captured_at: '2009-06-02T02:29:57+00:00'
+  sha256: 136cf19bd9fbd4e5d58a97f8e21efac4d65e0a33e19211ffff7d709133d13720
+- url: http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_gerrard.jpg
+  wayback_url: https://web.archive.org/web/20030621111129id_/http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_gerrard.jpg
+  captured_at: '2003-06-21T11:11:29+00:00'
+  sha256: 8091bc4b4ca860263b9ae560666627b7830026782bea2b73c0915ab22cf898fb
+- url: http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_suppress.jpg
+  wayback_url: https://web.archive.org/web/20030621164443id_/http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_suppress.jpg
+  captured_at: '2003-06-21T16:44:43+00:00'
+  sha256: 44e6426cfc5acf407e4dd05c0fe2d22cba6dc85ebd164bb799ee79c36eccbd02
+- url: http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_last.jpg
+  wayback_url: https://web.archive.org/web/20030621122540id_/http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_last.jpg
+  captured_at: '2003-06-21T12:25:40+00:00'
+  sha256: 056a622654282b13b147222a323c674f60e17e1684283e930903a9003aa6ab9f
+- url: http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_dodecapod.jpg
+  wayback_url: https://web.archive.org/web/20090602022953id_/http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_dodecapod.jpg
+  captured_at: '2009-06-02T02:29:53+00:00'
+  sha256: 0ca26274c9592605388a2b3a84464630d9a1d94909db1a771b459f7a2dddacb5
+- url: http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_charge.jpg
+  wayback_url: https://web.archive.org/web/20090602023006id_/http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_charge.jpg
+  captured_at: '2009-06-02T02:30:06+00:00'
+  sha256: e407f88c092f70306e0c6e7da7f6efca4b95d7c30ed4b59d3922e7b0a6154a32
+- url: http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_diversionary.jpg
+  wayback_url: https://web.archive.org/web/20090602023002id_/http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_diversionary.jpg
+  captured_at: '2009-06-02T02:30:02+00:00'
+  sha256: 5e278f3b7a5e9cff8b44aa102dbe4b733135f52d795d9f4c71559a7e6089357a
+- url: http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_arena.jpg
+  wayback_url: https://web.archive.org/web/20090602023009id_/http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_arena.jpg
+  captured_at: '2009-06-02T02:30:09+00:00'
+  sha256: 955310555dc44cc4b29b972147e9f96e2962837eeafbb8709e301015e965c4ba
+- url: http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_stand.jpg
+  wayback_url: https://web.archive.org/web/20030621154242id_/http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_stand.jpg
+  captured_at: '2003-06-21T15:42:42+00:00'
+  sha256: 1a4a2e161355f125d163db3b027e5ff5d6df80dac44eeb15b86f8cf8a1b50610
+- url: http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_legacy.jpg
+  wayback_url: https://web.archive.org/web/20090602023005id_/http://mi.wizards.com/magic/expert/apocalypse/images/ap_story_legacy.jpg
+  captured_at: '2009-06-02T02:30:05+00:00'
+  sha256: 205ced9ce353ff090c0ef74145f1f49820f402b785045447b67be411105ed736
 ---
+## The story behind *Apocalypse*
+
+*by Jesse Decker*
+
+<div class="illustrated-story">
+<div>
+
 ![Apocalypse by J. Robert King](https://i.ormos.uk/57/ea/57eaf4f1bd7184cae67d51df6be37ddff611bfc1534b9e58c804dde38fabe7f7.jpg)
 
 [Download the first chapter (PDF)](https://web.archive.org/web/20010519082648/http://www.wizards.com/magic/expert/apocalypse/ap_samplechapter.pdf)
 
-## The story behind *Apocalypse*
+[![MagicInvasion.com](https://i.ormos.uk/6e/0c/6e0c59cbede7c1daa9ecd872ab14948314e269d755acb0b65b3669ca20d351cd.jpg)](/magic-invasion/apocalypse-storybook)
 
-*by Jesse Decker*
+Don't miss the *Apocalypse* Online Story Book featuring original art by Greg Staples **Online Now!** [www.MagicInvasion.com](/magic-invasion/apocalypse-storybook)
+
+</div>
+<div class="story-art">
+<figure><img src="https://i.ormos.uk/bf/a4/bfa410c920ff0272b93d2c61cc17de45ae6ae83886994c9fdad6680c7ea720aa.jpg" width="160" height="125" alt="A woman in red looks over her shoulder at two figures behind her."></figure>
+<figure><img src="https://i.ormos.uk/af/8c/af8c556e598c7f15201fde9b69943ec16694bd5ec3ff9aba1546b2cc89294774.jpg" width="160" height="125" alt="Flying ships weave between stone arches."></figure>
+<figure><img src="https://i.ormos.uk/13/6c/136cf19bd9fbd4e5d58a97f8e21efac4d65e0a33e19211ffff7d709133d13720.jpg" width="160" height="125" alt="Three companions study a map."></figure>
+<figure><img src="https://i.ormos.uk/80/91/8091bc4b4ca860263b9ae560666627b7830026782bea2b73c0915ab22cf898fb.jpg" width="160" height="125" alt="Gerrard swings from the rigging with his sword drawn."></figure>
+<figure><img src="https://i.ormos.uk/44/e6/44e6426cfc5acf407e4dd05c0fe2d22cba6dc85ebd164bb799ee79c36eccbd02.jpg" width="160" height="125" alt="Troops assemble below a towering fortress."></figure>
+<figure><img src="https://i.ormos.uk/05/6a/056a622654282b13b147222a323c674f60e17e1684283e930903a9003aa6ab9f.jpg" width="160" height="125" alt="An armored figure reaches toward a seated woman."></figure>
+<figure><img src="https://i.ormos.uk/0c/a2/0ca26274c9592605388a2b3a84464630d9a1d94909db1a771b459f7a2dddacb5.jpg" width="160" height="125" alt="A many-legged machine towers over a crowd of soldiers."></figure>
+<figure><img src="https://i.ormos.uk/e4/07/e407f88c092f70306e0c6e7da7f6efca4b95d7c30ed4b59d3922e7b0a6154a32.jpg" width="160" height="125" alt="A warrior charges between the jaws of giant beasts."></figure>
+<figure><img src="https://i.ormos.uk/5e/27/5e278f3b7a5e9cff8b44aa102dbe4b733135f52d795d9f4c71559a7e6089357a.jpg" width="160" height="125" alt="Three fighters stand back to back with weapons drawn."></figure>
+<figure><img src="https://i.ormos.uk/95/53/955310555dc44cc4b29b972147e9f96e2962837eeafbb8709e301015e965c4ba.jpg" width="160" height="125" alt="Spectators crowd the tiers of an arena."></figure>
+<figure><img src="https://i.ormos.uk/1a/4a/1a4a2e161355f125d163db3b027e5ff5d6df80dac44eeb15b86f8cf8a1b50610.jpg" width="160" height="125" alt="A minotaur fights off a swarm of attackers."></figure>
+<figure><img src="https://i.ormos.uk/20/5c/205ced9ce353ff090c0ef74145f1f49820f402b785045447b67be411105ed736.jpg" width="160" height="125" alt="A flying ship glows in a shaft of light."></figure>
+</div>
+<div>
 
 <strong>Apocalypse is Coming</strong>
 
@@ -76,10 +156,9 @@ Back inside the fortress, Gerrard finds his way out of the Stronghold, but then,
 
 The answers, who lives, who dies, and what comes next, await in <em>Apocalypse</em>.
 
+</div>
+</div>
+
 ---
-
-[![MagicInvasion.com](https://i.ormos.uk/6e/0c/6e0c59cbede7c1daa9ecd872ab14948314e269d755acb0b65b3669ca20d351cd.jpg)](/magic-invasion/apocalypse-storybook)
-
-Don't miss the *Apocalypse* Online Story Book featuring original art by Greg Staples **Online Now!** [www.MagicInvasion.com](/magic-invasion/apocalypse-storybook)
 
 [Back to the *Apocalypse* main page](/sets/apocalypse/minisite)

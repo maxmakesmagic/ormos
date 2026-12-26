@@ -60,6 +60,30 @@ def test_illustrated_links_and_wrapped_images() -> None:
     assert "display:none" not in html
 
 
+def test_illustrated_story_preserves_the_sidebar_and_renders_markdown() -> None:
+    """Keep the original portrait captions beside the story text."""
+    html = render_body(
+        dedent("""\
+        <div class="illustrated-story" style="display:none">
+        <div><a href="/chapter.pdf">Sample chapter</a></div>
+        <div class="story-art">
+        <figure><img src="/art.jpg" alt="Illus by Mark Zug"><figcaption>Kamahl</figcaption></figure>
+        </div>
+        <div>
+
+        The story continues in the novel *Odyssey*.
+
+        </div>
+        </div>
+        """)
+    )
+
+    assert '<div class="illustrated-story">' in html
+    assert '<div class="story-art">' in html
+    assert "<figcaption>Kamahl</figcaption>" in html
+    assert "<p>The story continues in the novel <em>Odyssey</em>.</p>" in html
+
+
 def test_picture_puzzle_keeps_both_images_and_the_answer_link() -> None:
     """Leave the puzzle closed until the reader opens it."""
     html = render_body(
