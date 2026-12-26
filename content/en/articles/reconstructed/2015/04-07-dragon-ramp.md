@@ -59,13 +59,6 @@ archive_source:
   template: drupal
   sha256: 13667ac6e8645a07ce7dcc614ad37d4a9bcf24eaf26c516b8993f9f9e3dbb6ea
 render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 12
 - code: unsupported_link
   element: a
   target: mailto:reconstructeddecks@gmail.com
@@ -73,6 +66,15 @@ render_recovery:
   labels:
   - reconstructeddecks@gmail.com
   occurrences: 1
+deck_sources:
+- capture_id: 1147758
+  url: http://magic.wizards.com/en/articles/archive/reconstructed/dragon-ramp-2015-04-07
+  wayback_url: https://web.archive.org/web/20170615170526id_/http://magic.wizards.com/en/articles/archive/reconstructed/dragon-ramp-2015-04-07
+  captured_at: '2017-06-15 17:05:26+00'
+  sha256: 0ad16aa810f354a151a20680c70820054643b97180422204505d61780c8dd0ab
+incomplete_deck_download_links:
+- deck: 2
+  wayback_url: https://web.archive.org/web/20150407000000/http://magic.wizards.com/en/decklist/?n=Gavin%20Verhey%27s%20Dragon%20Ramp
 ---
 Pro Tour *Dragons of Tarkir* is just around the corner! This weekend, some of the best minds in *Magic* will convene in Brussels and compete to see who has the sharpest set of skills—and also who has the strongest decklist.
 
@@ -255,25 +257,59 @@ Ugin, while more expensive to cast, is strong enough that I'm interested in one 
 
 With all of those changes made, that brings the decklist to:
 
-#### Gavin Verhey's Dragon Ramp
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150407000000/http://magic.wizards.com/en/decklist/?n=Gavin%20Verhey%27s%20Dragon%20Ramp)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-0 Cards 
-
-0 Cards 
-
-0 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[Deal Another Hand](https://web.archive.org/web/20150407000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="gavin_verheys_dragon_ramp">
+<h2>Gavin Verhey's Dragon Ramp</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D">Ugin, the Spirit Dragon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXenagos,%5D+%5Bthe%5D+%5BReveler%5D">Xenagos, the Reveler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D">Rattleclaw Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D">Dragonlord Atarka</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D">Hornet Queen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BVegetation%5D">Explosive Vegetation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoast%5D">Roast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BSiege%5D">Frontier Siege</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D">Temple of Abandon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFountain%5D">Radiant Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaven%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D">Haven of the Spirit Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This kind of deck gets the job done. If your opponent doesn't stop your accelerating immediately, you can have access to seven mana on turn four with reasonably high consistency. At that point, it's going to be tricky for them to shut you down.
 

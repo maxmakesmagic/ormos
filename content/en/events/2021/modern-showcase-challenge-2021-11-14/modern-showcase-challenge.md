@@ -58,14 +58,6 @@ archive_source:
   captured_at: '2021-11-28 11:47:19+00'
   template: drupal
   sha256: 2d1a04582170ffe46f675fd602a90a2dfe25ade03cfd8f757f7b5ab7c22eb0c2
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 12
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -978,24 +970,41 @@ render_recovery:
 </div>
 </section>
 
-#### SoulStrong (12th Place)
-
-##### Modern Challenge #12355688 on 11/13/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-4 [Death's Shadow](https://web.archive.org/web/20211114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BShadow%5D) 4 [Dragon's Rage Channeler](https://web.archive.org/web/20211114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRage%5D+%5BChanneler%5D) 1 [Kroxa, Titan of Death's Hunger](https://web.archive.org/web/20211114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKroxa,%5D+%5BTitan%5D+%5Bof%5D+%5BDeath%5D+%5BHunger%5D) 4 [Ragavan, Nimble Pilferer](https://web.archive.org/web/20211114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagavan,%5D+%5BNimble%5D+%5BPilferer%5D) 
-
-##### Sorcery (10)
-
-4 [Expressive Iteration](https://web.archive.org/web/20211114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpressive%5D+%5BIteration%5D) 2 [Inquisition of Kozilek](https://web.archive.org/web/20211114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisition%5D+%5Bof%5D+%5BKozilek%5D) 4 [Thoughtseize](https://web.archive.org/web/20211114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Instant (11)
-
-4 [Drown in the Loch](https://web.archive.org/web/20211114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrown%5D+%5Bin%5D+%5Bthe%5D+%5BLoch%5D) 1 [Kolaghan's Command](https://web.archive.org/web/20211114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan%5D+%5BCommand%5D) 2 [Lightning Bolt](https://web.archive.org/web/20211114000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4
+<section class="archive-deck" id="soulstrong_th_place">
+<h2>SoulStrong (12th Place)</h2>
+<p class="archive-deck-subtitle">Modern Challenge #12355688 on 11/13/2021</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (34)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BShadow%5D">Death's Shadow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRage%5D+%5BChanneler%5D">Dragon's Rage Channeler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKroxa,%5D+%5BTitan%5D+%5Bof%5D+%5BDeath%5D+%5BHunger%5D">Kroxa, Titan of Death's Hunger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagavan,%5D+%5BNimble%5D+%5BPilferer%5D">Ragavan, Nimble Pilferer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpressive%5D+%5BIteration%5D">Expressive Iteration</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisition%5D+%5Bof%5D+%5BKozilek%5D">Inquisition of Kozilek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrown%5D+%5Bin%5D+%5Bthe%5D+%5BLoch%5D">Drown in the Loch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan%5D+%5BCommand%5D">Kolaghan's Command</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BHeat%5D">Unholy Heat</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

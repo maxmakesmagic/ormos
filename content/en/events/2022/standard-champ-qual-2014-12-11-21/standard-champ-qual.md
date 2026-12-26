@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-06-29 00:06:41+00'
   template: drupal
   sha256: b3d300a42591a892e8ca2dfb3342a4883e22e56f091fcb34be26dfa52514ec78
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -1021,28 +1013,44 @@ render_recovery:
 </div>
 </section>
 
-#### mluttermoser1 (2-3)
-
-##### Standard Champs #7704434 on 11/25/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan,%5D+%5Bthe%5D+%5BDragonspeaker%5D) 2 [Sorin, Solemn Visitor](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin,%5D+%5BSolemn%5D+%5BVisitor%5D) 
-
-##### Creature (13)
-
-4 [Butcher of the Horde](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D) 4 [Goblin Rabblemaster](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 3 [Seeker of the Way](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 2 [Wingmate Roc](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingmate%5D+%5BRoc%5D) 
-
-##### Sorcery (4)
-
-4 [Hordeling Outburst](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D) 
-
-##### Instant (11)
-
-4 [Crackling Doom](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BDoom%5D) 4
+<section class="archive-deck" id="mluttermoser_-">
+<h2>mluttermoser1 (2-3)</h2>
+<p class="archive-deck-subtitle">Standard Champs #7704434 on 11/25/2014</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (29)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan,%5D+%5Bthe%5D+%5BDragonspeaker%5D">Sarkhan, the Dragonspeaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin,%5D+%5BSolemn%5D+%5BVisitor%5D">Sorin, Solemn Visitor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D">Butcher of the Horde</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D">Goblin Rabblemaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D">Seeker of the Way</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingmate%5D+%5BRoc%5D">Wingmate Roc</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D">Hordeling Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BDoom%5D">Crackling Doom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

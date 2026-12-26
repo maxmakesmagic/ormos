@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-01-23 16:28:23+00'
   template: drupal
   sha256: dc2ea536b1d17607336a24dba241d6f92b759862b5549cca9e0002d6dfb437e6
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 16
 ---
 <section class="archive-deck" data-deck id="butakov_-">
 <h2>Butakov (5-0)</h2>
@@ -1102,20 +1094,27 @@ render_recovery:
 </div>
 </section>
 
-#### Docfleming (3-2)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Vraska the Unseen](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5Bthe%5D+%5BUnseen%5D) 
-
-##### Creature (11)
-
-4 [Desecration Demon](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BDemon%5D) 4 [Pack Rat](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPack%5D+%5BRat%5D)
+<section class="archive-deck" id="docfleming_-">
+<h2>Docfleming (3-2)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (9)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5Bthe%5D+%5BUnseen%5D">Vraska the Unseen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BDemon%5D">Desecration Demon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPack%5D+%5BRat%5D">Pack Rat</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

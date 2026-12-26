@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-12-09 12:42:10+00'
   template: drupal
   sha256: 11caaf1072ba09108e50c5a911dee9aad1537710cb69343ca8c014000eb4f239
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -940,28 +932,49 @@ render_recovery:
 </div>
 </section>
 
-#### \_XuXa\_ (3-2)
-
-##### Standard Champs #8987730 on 11/10/2015
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20151111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-##### Creature (7)
-
-4 [Dragonlord Ojutai](https://web.archive.org/web/20151111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BOjutai%5D) 2 [Dragonlord Silumgar](https://web.archive.org/web/20151111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D) 1 [Silumgar, the Drifting Death](https://web.archive.org/web/20151111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilumgar,%5D+%5Bthe%5D+%5BDrifting%5D+%5BDeath%5D) 
-
-##### Sorcery (5)
-
-1 [Crux of Fate](https://web.archive.org/web/20151111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrux%5D+%5Bof%5D+%5BFate%5D) 2 [Languish](https://web.archive.org/web/20151111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D) 2 [Ruinous Path](https://web.archive.org/web/20151111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 
-
-##### Instant (20)
-
-3 [Complete Disregard](https://web.archive.org/web/20151111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplete%5D+%5BDisregard%5D) 4 [Dig Through Time](https://web.archive.org/web/20151111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 3 [Foul-Tongue Invocation](https://web.archive.org/web/20151111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul-Tongue%5D+%5BInvocation%5D) 1 [Murderous Cut](https://web.archive.org/web/20151111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 1 [Negate](https://web.archive.org/web/20151111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Scatter to the Winds](https://web.archive.org/web/20151111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bto%5D+%5Bthe%5D+%5BWinds%5D) 4
+<section class="archive-deck" id="_xuxa__-">
+<h2>_XuXa_ (3-2)</h2>
+<p class="archive-deck-subtitle">Standard Champs #8987730 on 11/10/2015</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (31)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D">Ugin, the Spirit Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BOjutai%5D">Dragonlord Ojutai</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BSilumgar%5D">Dragonlord Silumgar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilumgar,%5D+%5Bthe%5D+%5BDrifting%5D+%5BDeath%5D">Silumgar, the Drifting Death</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrux%5D+%5Bof%5D+%5BFate%5D">Crux of Fate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D">Languish</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D">Ruinous Path</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (18)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplete%5D+%5BDisregard%5D">Complete Disregard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D">Dig Through Time</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul-Tongue%5D+%5BInvocation%5D">Foul-Tongue Invocation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D">Murderous Cut</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bto%5D+%5Bthe%5D+%5BWinds%5D">Scatter to the Winds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilumgar%5D+%5BScorn%5D">Silumgar's Scorn</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

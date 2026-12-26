@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-09-28 16:54:09+00'
   template: drupal
   sha256: 2c35b69e8d909f9a58dfcf1e232f90b7da2985d1837932c97ccf4ac52bb68d5e
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -918,24 +910,42 @@ render_recovery:
 </div>
 </section>
 
-#### misonikomi (3-1)
-
-##### Modern Daily #7815897 on 12/27/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-4 [Delver of Secrets](https://web.archive.org/web/20141228000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Monastery Swiftspear](https://web.archive.org/web/20141228000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D) 1 [Snapcaster Mage](https://web.archive.org/web/20141228000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 4 [Young Pyromancer](https://web.archive.org/web/20141228000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 
-
-##### Sorcery (13)
-
-2 [Forked Bolt](https://web.archive.org/web/20141228000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked%5D+%5BBolt%5D) 3 [Gitaxian Probe](https://web.archive.org/web/20141228000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Serum Visions](https://web.archive.org/web/20141228000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 4 [Treasure Cruise](https://web.archive.org/web/20141228000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreasure%5D+%5BCruise%5D) 
-
-##### Instant (16)
-
-1 [Electrolyze](https://web.archive.org/web/20141228000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 1 [Izzet Charm](https://web.archive.org/web/20141228000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BCharm%5D) 4 [Lightning Bolt](https://web.archive.org/web/20141228000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 1 [Mana Leak](https://web.archive.org/web/20141228000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 1
+<section class="archive-deck" id="misonikomi_-">
+<h2>misonikomi (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7815897 on 12/27/2014</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (33)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D">Delver of Secrets</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D">Monastery Swiftspear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D">Snapcaster Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D">Young Pyromancer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked%5D+%5BBolt%5D">Forked Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D">Gitaxian Probe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D">Serum Visions</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreasure%5D+%5BCruise%5D">Treasure Cruise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D">Electrolyze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BCharm%5D">Izzet Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

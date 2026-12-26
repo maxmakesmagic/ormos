@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-12-08 09:27:55+00'
   template: drupal
   sha256: fc8dfdb30a69f94e3d99ca1a5f41a8551c8719e924f249bada39bfaa80664357
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 16
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -1058,16 +1050,24 @@ See the draft viewer for this event [here](https://web.archive.org/web/201407070
 </div>
 </section>
 
-#### dobthebod (3-1)
-
-##### Standard Daily #7263447 on 07/06/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-4 [Cloudfin Raptor](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudfin%5D+%5BRaptor%5D) 4 [Frostburn Weird](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 1 [Hypnotic Siren](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D) 4 [Judge's Familiar](https://web.archive.org/web/20140707000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5BFamiliar%5D)
+<section class="archive-deck" id="dobthebod_-">
+<h2>dobthebod (3-1)</h2>
+<p class="archive-deck-subtitle">Standard Daily #7263447 on 07/06/2014</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (13)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudfin%5D+%5BRaptor%5D">Cloudfin Raptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D">Frostburn Weird</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D">Hypnotic Siren</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJudge%5D+%5BFamiliar%5D">Judge's Familiar</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

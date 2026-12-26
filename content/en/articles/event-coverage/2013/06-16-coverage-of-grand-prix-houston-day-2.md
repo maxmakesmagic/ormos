@@ -42,14 +42,12 @@ archive_source:
   captured_at: '2022-09-25 09:05:46+00'
   template: drupal
   sha256: c77a64328b00cd0e5d16e682096bbad6ea0a0c1c8b9f7eb062d2c348f22a6eb5
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 6
+deck_sources:
+- capture_id: 336163
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/coverage-grand-prix-houston-day-2-2013-06-16
+  wayback_url: https://web.archive.org/web/20161008080756id_/http://magic.wizards.com/en/articles/archive/event-coverage/coverage-grand-prix-houston-day-2-2013-06-16
+  captured_at: '2016-10-08 08:07:56+00'
+  sha256: 8fc3864a7233996cfabe425549e0afa24c1a1ee8dbd42373edc202974b4a63b0
 ---
 [Top 8 Coverage](/en/articles/event-coverage/undated/shenhar-punishes-his-enemies-in-houston) [Day 1 Coverage](/en/articles/event-coverage/2013/06-15-coverage-of-grand-prix-houston-day-1) 
 
@@ -765,28 +763,61 @@ Ross was apparently very pleased with his strategy, even if he wasn't so with hi
 
  
 
-#### Jon Stern
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Concordia Pegasus](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcordia%5D+%5BPegasus%5D) 1 [Fencing Ace](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFencing%5D+%5BAce%5D) 1 [Lyev Skyknight](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyev%5D+%5BSkyknight%5D) 1 [Hussar Patrol](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHussar%5D+%5BPatrol%5D) 1 [Court Street Denizen](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BStreet%5D+%5BDenizen%5D) 1 [Dutiful Thrull](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDutiful%5D+%5BThrull%5D) 1 [Syndic of Tithes](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyndic%5D+%5Bof%5D+%5BTithes%5D) 1 [Bane Alley Broker](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5BAlley%5D+%5BBroker%5D) 1 [Consuming Aberration](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BAberration%5D) 1 [Boros Mastiff](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BMastiff%5D) 3 [Sunspire Gatekeepers](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspire%5D+%5BGatekeepers%5D) 1 [Saruli Gatekeepers](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaruli%5D+%5BGatekeepers%5D) 
-
-##### Instant (4)
-
-1 [Sphinx's Revelation](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BRevelation%5D) 1 [Dramatic Rescue](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BRescue%5D) 1 [Riot Control](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiot%5D+%5BControl%5D) 1 [Warped Physique](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarped%5D+%5BPhysique%5D) 
-
-##### Enchantment (4)
-
-2 [Knightly Valor](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnightly%5D+%5BValor%5D) 1 [Gift of Orzhova](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BOrzhova%5D) 1 [One Thousand Lashes](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BThousand%5D+%5BLashes%5D) 
-
-##### Land (18)
-
-1 [Thespian's Stage](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThespian%5D+%5BStage%5D) 4 [Island](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Swamp](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Azorius Guildgate](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BGuildgate%5D) 2 [Selesnya Guildgate](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildgate%5D) 1 [Orzhov Guildgate](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BGuildgate%5D) 1 [Izzet Guildgate](https://web.archive.org/web/20130616000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildgate%5D) 1
+<section class="archive-deck" data-deck id="jon_stern">
+<h2>Jon Stern</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Criatura (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcordia%5D+%5BPegasus%5D">Concordia Pegasus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFencing%5D+%5BAce%5D">Fencing Ace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyev%5D+%5BSkyknight%5D">Lyev Skyknight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHussar%5D+%5BPatrol%5D">Hussar Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BStreet%5D+%5BDenizen%5D">Court Street Denizen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDutiful%5D+%5BThrull%5D">Dutiful Thrull</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyndic%5D+%5Bof%5D+%5BTithes%5D">Syndic of Tithes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5BAlley%5D+%5BBroker%5D">Bane Alley Broker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BAberration%5D">Consuming Aberration</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BMastiff%5D">Boros Mastiff</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspire%5D+%5BGatekeepers%5D">Sunspire Gatekeepers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaruli%5D+%5BGatekeepers%5D">Saruli Gatekeepers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Mágica Instantânea (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BRevelation%5D">Sphinx's Revelation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BRescue%5D">Dramatic Rescue</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiot%5D+%5BControl%5D">Riot Control</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarped%5D+%5BPhysique%5D">Warped Physique</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Encantamento (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnightly%5D+%5BValor%5D">Knightly Valor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BOrzhova%5D">Gift of Orzhova</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BThousand%5D+%5BLashes%5D">One Thousand Lashes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Terreno (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThespian%5D+%5BStage%5D">Thespian's Stage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BGuildgate%5D">Azorius Guildgate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildgate%5D">Selesnya Guildgate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BGuildgate%5D">Orzhov Guildgate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildgate%5D">Izzet Guildgate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildgate%5D">Rakdos Guildgate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

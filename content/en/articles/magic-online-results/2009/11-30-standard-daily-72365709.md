@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-01-29 13:45:48+00'
   template: drupal
   sha256: 8033b059300a33e47df99c509d3eb832fb61cfad7afcd9b40020fc75216667ce
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 16
 ---
 <section class="archive-deck" data-deck id="lucchesibr_-">
 <h2>lucchesibr (4-0)</h2>
@@ -1041,28 +1033,45 @@ render_recovery:
 </div>
 </section>
 
-#### RedDragonLand (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-3 [Acidic Slime](https://web.archive.org/web/20091130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 2 [Baneslayer Angel](https://web.archive.org/web/20091130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaneslayer%5D+%5BAngel%5D) 4 [Bloodbraid Elf](https://web.archive.org/web/20091130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodbraid%5D+%5BElf%5D) 4 [Enlisted Wurm](https://web.archive.org/web/20091130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlisted%5D+%5BWurm%5D) 4 [Rhox War Monk](https://web.archive.org/web/20091130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BWar%5D+%5BMonk%5D) 
-
-##### Sorcery (8)
-
-4 [Blightning](https://web.archive.org/web/20091130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightning%5D) 4 [Captured Sunlight](https://web.archive.org/web/20091130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptured%5D+%5BSunlight%5D) 
-
-##### Instant (8)
-
-4 [Bituminous Blast](https://web.archive.org/web/20091130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBituminous%5D+%5BBlast%5D) 4 [Esper Charm](https://web.archive.org/web/20091130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCharm%5D) 
-
-##### Land (28)
-
-2 [Arcane Sanctum](https://web.archive.org/web/20091130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSanctum%5D) 1
+<section class="archive-deck" id="reddragonland_-">
+<h2>RedDragonLand (3-1)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (36)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D">Acidic Slime</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaneslayer%5D+%5BAngel%5D">Baneslayer Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodbraid%5D+%5BElf%5D">Bloodbraid Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlisted%5D+%5BWurm%5D">Enlisted Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BWar%5D+%5BMonk%5D">Rhox War Monk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightning%5D">Blightning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptured%5D+%5BSunlight%5D">Captured Sunlight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBituminous%5D+%5BBlast%5D">Bituminous Blast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCharm%5D">Esper Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BSanctum%5D">Arcane Sanctum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D">Arid Mesa</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

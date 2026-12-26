@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-01-23 07:18:52+00'
   template: drupal
   sha256: ebe28cfc4a03d7db83e553e45a413a301f0a5fe9d2d28583b49202f02e495609
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 15
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -1018,10 +1010,8 @@ render_recovery:
 </div>
 </section>
 
-#### Warmarco (3-1)
-
-##### Pauper Daily #8439743 on 07/05/2015
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none)
+<section class="archive-deck" id="warmarco_-">
+<h2>Warmarco (3-1)</h2>
+<p class="archive-deck-subtitle">Pauper Daily #8439743 on 07/05/2015</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

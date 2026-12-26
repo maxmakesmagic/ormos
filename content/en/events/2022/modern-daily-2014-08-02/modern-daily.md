@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-10-01 17:04:05+00'
   template: drupal
   sha256: d9a20717c5f5afb03a72ea678ba386a42826d739c0c8c2e7d3efe431b9918283
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -936,16 +928,24 @@ render_recovery:
 </div>
 </section>
 
-#### Lyserg (3-1)
-
-##### Modern Daily #7332766 on 08/01/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-1 [Archangel of Thune](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BThune%5D) 4 [Birds of Paradise](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 1 [Eternal Witness](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 2 [Kitchen Finks](https://web.archive.org/web/20140802000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 1
+<section class="archive-deck" id="lyserg_-">
+<h2>Lyserg (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7332766 on 08/01/2014</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (8)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BThune%5D">Archangel of Thune</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D">Kitchen Finks</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

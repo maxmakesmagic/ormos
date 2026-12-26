@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-06-25 23:18:27+00'
   template: drupal
   sha256: 94db575903218a9bf3e832807b694f905e116fae89342791325023d8b1e00c5c
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 5
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -709,16 +701,21 @@ render_recovery:
 </div>
 </section>
 
-#### Spencerbot15 (5th Place)
-
-##### Commander (1 v 1) Challenge #11209916 on 03/03/2018
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-1 [Jace, Architect of Thought](https://web.archive.org/web/20180304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BArchitect%5D+%5Bof%5D+%5BThought%5D)
+<section class="archive-deck" id="spencerbot_th_place">
+<h2>Spencerbot15 (5th Place)</h2>
+<p class="archive-deck-subtitle">Commander (1 v 1) Challenge #11209916 on 03/03/2018</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (1)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BArchitect%5D+%5Bof%5D+%5BThought%5D">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

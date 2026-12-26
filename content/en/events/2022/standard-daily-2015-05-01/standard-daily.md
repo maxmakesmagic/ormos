@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-01-19 07:49:59+00'
   template: drupal
   sha256: 08a56e175e635d461e85c82816d632f9fb1b2449cc619ec6ddc980bb6c31a949
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -973,32 +965,63 @@ render_recovery:
 </div>
 </section>
 
-#### Bradikal (3-1)
-
-##### Standard Daily #8217057 on 04/30/2015
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-1 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshiok,%5D+%5BNightmare%5D+%5BWeaver%5D) 1 [Nissa, Worldwaker](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-##### Creature (20)
-
-4 [Frost Walker](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BWalker%5D) 4 [Polukranos, World Eater](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 4 [Reaper of the Wilds](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 2 [Sidisi, Undead Vizier](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi,%5D+%5BUndead%5D+%5BVizier%5D) 2 [Tasigur, the Golden Fang](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D) 4 [Warden of the First Tree](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarden%5D+%5Bof%5D+%5Bthe%5D+%5BFirst%5D+%5BTree%5D) 
-
-##### Instant (12)
-
-3 [Bile Blight](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D) 2 [Dig Through Time](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 1 [Feed the Clan](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeed%5D+%5Bthe%5D+%5BClan%5D) 4 [Hero's Downfall](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 2 [Sultai Charm](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BCharm%5D) 
-
-##### Artifact (2)
-
-2 [Whip of Erebos](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 
-
-##### Land (24)
-
-2 [Island](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Llanowar Wastes](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Opulent Palace](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpulent%5D+%5BPalace%5D) 4 [Polluted Delta](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 2 [Swamp](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Temple of Malady](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 3 [Temple of Mystery](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 2
+<section class="archive-deck" id="bradikal_-">
+<h2>Bradikal (3-1)</h2>
+<p class="archive-deck-subtitle">Standard Daily #8217057 on 04/30/2015</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshiok,%5D+%5BNightmare%5D+%5BWeaver%5D">Ashiok, Nightmare Weaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D">Nissa, Worldwaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BWalker%5D">Frost Walker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D">Polukranos, World Eater</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D">Reaper of the Wilds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi,%5D+%5BUndead%5D+%5BVizier%5D">Sidisi, Undead Vizier</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D">Tasigur, the Golden Fang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarden%5D+%5Bof%5D+%5Bthe%5D+%5BFirst%5D+%5BTree%5D">Warden of the First Tree</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D">Bile Blight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D">Dig Through Time</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeed%5D+%5Bthe%5D+%5BClan%5D">Feed the Clan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BCharm%5D">Sultai Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D">Whip of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpulent%5D+%5BPalace%5D">Opulent Palace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D">Temple of Malady</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D">Temple of Mystery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

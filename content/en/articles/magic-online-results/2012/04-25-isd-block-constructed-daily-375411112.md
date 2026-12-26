@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-08-10 10:55:38+00'
   template: drupal
   sha256: 5a6a6149feeb234c45e65675cd23f416b477c49092f3f46283f7070367f395a1
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 17
 ---
 <section class="archive-deck" data-deck id="headfone_-">
 <h2>Headfone22 (4-0)</h2>
@@ -1075,16 +1067,23 @@ render_recovery:
 </div>
 </section>
 
-#### okzdidi1 (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120425000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 3 [Cloistered Youth](https://web.archive.org/web/20120425000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120425000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 3
+<section class="archive-deck" id="okzdidi_-">
+<h2>okzdidi1 (3-1)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (14)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D">Champion of the Parish</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D">Cloistered Youth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D">Doomed Traveler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -67,14 +67,6 @@ archive_source:
   captured_at: '2022-01-26 22:44:17+00'
   template: drupal
   sha256: 1ff47a6c0c7bd2095421b61970379324575f001964c04c915f82e1f43a07aa16
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 9
 ---
 <section class="archive-deck" data-deck id="jerry_yang_vintage">
 <h2>Jerry Yang, Vintage</h2>
@@ -835,20 +827,40 @@ render_recovery:
 
   
 
-#### Mark Trogdon, Vintage
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-1 [Duplicant](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 4 [Goblin Welder](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWelder%5D) 1 [Solemn Simulacrum](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 
-
-##### Artifact (33)
-
-4 [Chalice of the Void](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChalice%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 4 [Crucible of Worlds](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrucible%5D+%5Bof%5D+%5BWorlds%5D) 3 [Null Rod](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BRod%5D) 4 [Smokestack](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokestack%5D) 4 [Tangle Wire](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BWire%5D) 1 [Trinisphere](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinisphere%5D) 4 [Uba Mask](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUba%5D+%5BMask%5D) 1 [Black Lotus](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BLotus%5D) 1 [Mana Crypt](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BCrypt%5D) 1 [Mana Vault](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BVault%5D) 1 [Mox Emerald](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BEmerald%5D) 1 [Mox Jet](https://web.archive.org/web/20080828000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BJet%5D) 1
+<section class="archive-deck" id="mark_trogdon_vintage">
+<h2>Mark Trogdon, Vintage</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (36)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D">Duplicant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWelder%5D">Goblin Welder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D">Solemn Simulacrum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChalice%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D">Chalice of the Void</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrucible%5D+%5Bof%5D+%5BWorlds%5D">Crucible of Worlds</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BRod%5D">Null Rod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmokestack%5D">Smokestack</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BWire%5D">Tangle Wire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinisphere%5D">Trinisphere</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUba%5D+%5BMask%5D">Uba Mask</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BLotus%5D">Black Lotus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BCrypt%5D">Mana Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BVault%5D">Mana Vault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BEmerald%5D">Mox Emerald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BJet%5D">Mox Jet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BPearl%5D">Mox Pearl</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

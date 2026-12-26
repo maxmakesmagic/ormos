@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2020-08-15 11:58:28+00'
   template: drupal
   sha256: 9091f877aae6dd53f0205615ccb003523e2eb37feca0043d23c1eb9b6dbdb6e4
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 11
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -898,32 +890,52 @@ render_recovery:
 </div>
 </section>
 
-#### Call1Me1Dragon (11th Place)
-
-##### Vintage Challenge #11987082 on 10/05/2019
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (3)
-
-3 [Life from the Loam](https://web.archive.org/web/20191006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 
-
-##### Instant (5)
-
-4 [Crop Rotation](https://web.archive.org/web/20191006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 1 [Enlightened Tutor](https://web.archive.org/web/20191006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 
-
-##### Artifact (14)
-
-1 [Black Lotus](https://web.archive.org/web/20191006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BLotus%5D) 4 [Crucible of Worlds](https://web.archive.org/web/20191006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrucible%5D+%5Bof%5D+%5BWorlds%5D) 2 [Mox Diamond](https://web.archive.org/web/20191006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D) 1 [Mox Emerald](https://web.archive.org/web/20191006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BEmerald%5D) 1 [Null Rod](https://web.archive.org/web/20191006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BRod%5D) 4 [Sphere of Resistance](https://web.archive.org/web/20191006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 1 [Trinisphere](https://web.archive.org/web/20191006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinisphere%5D) 
-
-##### Enchantment (4)
-
-4 [Fastbond](https://web.archive.org/web/20191006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFastbond%5D) 
-
-##### Land (34)
-
-4 [Bazaar of Baghdad](https://web.archive.org/web/20191006000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBazaar%5D+%5Bof%5D+%5BBaghdad%5D) 1
+<section class="archive-deck" id="callmedragon_th_place">
+<h2>Call1Me1Dragon (11th Place)</h2>
+<p class="archive-deck-subtitle">Vintage Challenge #11987082 on 10/05/2019</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (30)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D">Life from the Loam</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D">Crop Rotation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D">Enlightened Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BLotus%5D">Black Lotus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrucible%5D+%5Bof%5D+%5BWorlds%5D">Crucible of Worlds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D">Mox Diamond</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BEmerald%5D">Mox Emerald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BRod%5D">Null Rod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D">Sphere of Resistance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinisphere%5D">Trinisphere</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFastbond%5D">Fastbond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBazaar%5D+%5Bof%5D+%5BBaghdad%5D">Bazaar of Baghdad</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

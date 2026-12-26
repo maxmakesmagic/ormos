@@ -58,14 +58,6 @@ archive_source:
   captured_at: '2016-05-05 05:00:23+00'
   template: drupal
   sha256: 93a53c31e3f5a2bcbe3af9a66dd39a210a0c03a781c815769f43b2fe9797823f
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 8
 ---
 *   [Pro Tour *Shadows over Innistrad* Regional Pro Tour Qualifier Top 8 Decklists](https://web.archive.org/web/20160221000000/http://magic.wizards.com/en/articles/archive/organized-play/rptq-decklists-and-GP-Houston-2016-02-25)
 
@@ -147,25 +139,10 @@ Thanks to [Face-to-Face Games](http://www.facetofacegames.com/) for organizing t
 </div>
 </section>
 
-#### Samuel Tyler - 2nd Place
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-0 Cards 
-
-0 Cards 
-
-0 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[Deal Another Hand](https://web.archive.org/web/20160221000000/http://magic.wizards.com/en)
+<section class="archive-deck" id="samuel_tyler_-_nd_place">
+<h2>Samuel Tyler - 2nd Place</h2>
+<div class="archive-note"><p>The archived decklist contains no cards.</p></div>
+</section>
 
 <section class="archive-deck" data-deck id="erik_traikov_-_rd_place">
 <h2>Erik Traikov - 3rd Place</h2>

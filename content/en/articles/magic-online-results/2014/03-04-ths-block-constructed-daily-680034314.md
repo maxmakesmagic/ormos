@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-01-18 04:28:22+00'
   template: drupal
   sha256: d98b4dc7ae3e79a059c6595ecf5de8f9ccc86d2249656a6f9b5fc8b9a3ea4f19
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 17
 ---
 <section class="archive-deck" data-deck id="xenamten_-">
 <h2>xenamten (4-0)</h2>
@@ -1084,32 +1076,51 @@ render_recovery:
 </div>
 </section>
 
-#### DarkestMage (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-3 [Abhorrent Overlord](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbhorrent%5D+%5BOverlord%5D) 2 [Ashen Rider](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen%5D+%5BRider%5D) 3 [Herald of Torment](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 4 [Nemesis of Mortals](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemesis%5D+%5Bof%5D+%5BMortals%5D) 4 [Nighthowler](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNighthowler%5D) 4 [Satyr Wayfinder](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 3 [Sylvan Caryatid](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 
-
-##### Sorcery (4)
-
-4 [Commune with the Gods](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 
-
-##### Instant (6)
-
-3 [Hero's Downfall](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 3 [Rescue from the Underworld](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRescue%5D+%5Bfrom%5D+%5Bthe%5D+%5BUnderworld%5D) 
-
-##### Artifact (3)
-
-3 [Whip of Erebos](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 
-
-##### Land (24)
-
-7 [Forest](https://web.archive.org/web/20140304000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9
+<section class="archive-deck" id="darkestmage_-">
+<h2>DarkestMage (3-1)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (43)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbhorrent%5D+%5BOverlord%5D">Abhorrent Overlord</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen%5D+%5BRider%5D">Ashen Rider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D">Herald of Torment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemesis%5D+%5Bof%5D+%5BMortals%5D">Nemesis of Mortals</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNighthowler%5D">Nighthowler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D">Satyr Wayfinder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D">Commune with the Gods</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRescue%5D+%5Bfrom%5D+%5Bthe%5D+%5BUnderworld%5D">Rescue from the Underworld</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D">Whip of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (7)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

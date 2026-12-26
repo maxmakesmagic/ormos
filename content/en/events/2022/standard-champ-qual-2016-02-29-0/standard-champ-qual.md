@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-07-02 17:42:11+00'
   template: drupal
   sha256: 83d876b8cb5f9423892e1d6aa3b7264fe75c3e927d94755cbdee6d4fb3b1daef
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -940,16 +932,25 @@ render_recovery:
 </div>
 </section>
 
-#### hudunit (2-3)
-
-##### Standard Champs #9434086 on 02/28/2016
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Dimensional Infiltrator](https://web.archive.org/web/20160229000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimensional%5D+%5BInfiltrator%5D) 2 [Eldrazi Mimic](https://web.archive.org/web/20160229000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BMimic%5D) 4 [Eldrazi Skyspawner](https://web.archive.org/web/20160229000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BSkyspawner%5D) 4 [Matter Reshaper](https://web.archive.org/web/20160229000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatter%5D+%5BReshaper%5D) 4
+<section class="archive-deck" id="hudunit_-">
+<h2>hudunit (2-3)</h2>
+<p class="archive-deck-subtitle">Standard Champs #9434086 on 02/28/2016</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (18)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimensional%5D+%5BInfiltrator%5D">Dimensional Infiltrator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BMimic%5D">Eldrazi Mimic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BSkyspawner%5D">Eldrazi Skyspawner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatter%5D+%5BReshaper%5D">Matter Reshaper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D">Reality Smasher</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

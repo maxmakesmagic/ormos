@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-06-25 10:34:24+00'
   template: drupal
   sha256: 7d565d775d06c3bf51afda751a02486afceb5166d10b45de252dbcef5f6393ee
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 17
 ---
 <section class="archive-deck" data-deck id="mamurphy_-">
 <h2>mamurphy (4-0)</h2>
@@ -1051,34 +1043,61 @@ render_recovery:
 </div>
 </section>
 
-#### xMiMx (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Garruk Relentless](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 
-
-##### Creature (26)
-
-4 [Dawntreader Elk](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 4 [Daybreak Ranger](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 2 [Flayer of the Hatebound](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5Bof%5D+%5Bthe%5D+%5BHatebound%5D) 4 [Huntmaster of the Fells](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 4 [Predator Ooze](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Vorapede](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D) 
-
-##### Sorcery (4)
-
-2 [Blasphemous Act](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 2 [Devil's Play](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-##### Land (26)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 15 [Forest](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 5 [Mountain](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Blasphemous Act](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 2 [Devil's Play](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Heretic's Punishment](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 1 [Island](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Rolling Temblor](https://web.archive.org/web/20120417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 2
+<section class="archive-deck" data-deck id="xmimx_-">
+<h2>xMiMx (3-1)</h2>
+<div class="archive-note"><p>The capture includes 11 of the 15 sideboard cards.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D">Garruk Relentless</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D">Dawntreader Elk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D">Daybreak Ranger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5Bof%5D+%5Bthe%5D+%5BHatebound%5D">Flayer of the Hatebound</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D">Huntmaster of the Fells</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D">Predator Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D">Strangleroot Geist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D">Vorapede</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D">Kessig Wolf Run</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (11)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D">Heretic's Punishment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D">Rolling Temblor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D">Tree of Redemption</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

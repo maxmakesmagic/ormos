@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-09-26 02:47:06+00'
   template: drupal
   sha256: ba5e1932c739052a3f98aa4cf04dc988afb16ffd89c690714651bd6d269bfcc8
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 16
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -1019,24 +1011,38 @@ render_recovery:
 </div>
 </section>
 
-#### jeremycullermayeno (3-1)
-
-##### Pauper Daily #7797358 on 12/21/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Fireslinger](https://web.archive.org/web/20141222000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireslinger%5D) 4 [Immolating Souleater](https://web.archive.org/web/20141222000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmolating%5D+%5BSouleater%5D) 4 [Porcelain Legionnaire](https://web.archive.org/web/20141222000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D) 4 [Rubblebelt Maaka](https://web.archive.org/web/20141222000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BMaaka%5D) 4 [Splatter Thug](https://web.archive.org/web/20141222000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D) 4 [Vulshok Sorcerer](https://web.archive.org/web/20141222000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D) 
-
-##### Sorcery (4)
-
-4 [Chain Lightning](https://web.archive.org/web/20141222000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5BLightning%5D) 
-
-##### Instant (8)
-
-4 [Lightning Bolt](https://web.archive.org/web/20141222000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D)
+<section class="archive-deck" id="jeremycullermayeno_-">
+<h2>jeremycullermayeno (3-1)</h2>
+<p class="archive-deck-subtitle">Pauper Daily #7797358 on 12/21/2014</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (32)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireslinger%5D">Fireslinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmolating%5D+%5BSouleater%5D">Immolating Souleater</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D">Porcelain Legionnaire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BMaaka%5D">Rubblebelt Maaka</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D">Splatter Thug</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D">Vulshok Sorcerer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5BLightning%5D">Chain Lightning</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

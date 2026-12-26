@@ -42,14 +42,6 @@ archive_source:
   captured_at: '2022-08-15 16:27:36+00'
   template: drupal
   sha256: c48b562e719cedd388b6c27b0f4411eb664a026317a50e06be478a61322ae0f1
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 19
 ---
 <section class="archive-deck" data-deck id="bob_maher">
 <h2>Bob Maher</h2>
@@ -1185,24 +1177,37 @@ render_recovery:
 
   
 
-#### Eugene Harvey
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-3 [Eternal Dragon](https://web.archive.org/web/20030713000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 4 [Exalted Angel](https://web.archive.org/web/20030713000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 3 [Gempalm Incinerator](https://web.archive.org/web/20030713000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 
-
-##### Sorcery (7)
-
-4 [Akroma's Vengeance](https://web.archive.org/web/20030713000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BVengeance%5D) 2 [Decree of Justice](https://web.archive.org/web/20030713000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BJustice%5D) 1 [Decree of Annihilation](https://web.archive.org/web/20030713000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 
-
-##### Instant (10)
-
-2 [Wing Shards](https://web.archive.org/web/20030713000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D) 4
+<section class="archive-deck" id="eugene_harvey">
+<h2>Eugene Harvey</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (23)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D">Eternal Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D">Exalted Angel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D">Gempalm Incinerator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BVengeance%5D">Akroma's Vengeance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BJustice%5D">Decree of Justice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D">Decree of Annihilation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWing%5D+%5BShards%5D">Wing Shards</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D">Starstorm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-01-19 11:56:53+00'
   template: drupal
   sha256: 14b1a71ef3d119b6fde87358d568327d700d5604e5fe58ff932cbe1ee71cb67c
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Decklists](#decklists)
 
@@ -947,12 +939,7 @@ render_recovery:
 </div>
 </section>
 
-#### ModiSapiras (5-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="modisapiras_-">
+<h2>ModiSapiras (5-0)</h2>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

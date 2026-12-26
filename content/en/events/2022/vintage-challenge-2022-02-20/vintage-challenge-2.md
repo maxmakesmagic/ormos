@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-05-16 08:48:53+00'
   template: drupal
   sha256: 178ee663df9bb692d41d7ef55adb53967973d8e7d5dd1e543a33b360a2da04ad
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 9
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -878,24 +870,41 @@ render_recovery:
 </div>
 </section>
 
-#### AWepp (9th Place)
-
-##### Vintage Challenge #12389846 on 02/19/2022
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-1 [Narset, Parter of Veils](https://web.archive.org/web/20220220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset,%5D+%5BParter%5D+%5Bof%5D+%5BVeils%5D) 2 [Oko, Thief of Crowns](https://web.archive.org/web/20220220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko,%5D+%5BThief%5D+%5Bof%5D+%5BCrowns%5D) 
-
-##### Creature (13)
-
-3 [Collector Ouphe](https://web.archive.org/web/20220220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollector%5D+%5BOuphe%5D) 4 [Deathrite Shaman](https://web.archive.org/web/20220220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 2 [Leovold, Emissary of Trest](https://web.archive.org/web/20220220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeovold,%5D+%5BEmissary%5D+%5Bof%5D+%5BTrest%5D) 1 [Opposition Agent](https://web.archive.org/web/20220220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpposition%5D+%5BAgent%5D) 3 [Tarmogoyf](https://web.archive.org/web/20220220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 
-
-##### Sorcery (6)
-
-1 [Demonic Tutor](https://web.archive.org/web/20220220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 1 [Gitaxian Probe](https://web.archive.org/web/20220220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 1 [Ponder](https://web.archive.org/web/20220220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 1
+<section class="archive-deck" id="awepp_th_place">
+<h2>AWepp (9th Place)</h2>
+<p class="archive-deck-subtitle">Vintage Challenge #12389846 on 02/19/2022</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (20)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset,%5D+%5BParter%5D+%5Bof%5D+%5BVeils%5D">Narset, Parter of Veils</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko,%5D+%5BThief%5D+%5Bof%5D+%5BCrowns%5D">Oko, Thief of Crowns</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollector%5D+%5BOuphe%5D">Collector Ouphe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D">Deathrite Shaman</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeovold,%5D+%5BEmissary%5D+%5Bof%5D+%5BTrest%5D">Leovold, Emissary of Trest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpposition%5D+%5BAgent%5D">Opposition Agent</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D">Tarmogoyf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D">Demonic Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D">Gitaxian Probe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D">Preordain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

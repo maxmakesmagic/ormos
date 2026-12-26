@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-07-06 11:20:30+00'
   template: drupal
   sha256: b9efef2b2b719bb5290a900f856099d7191c2f641faf912653713303d817785c
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 12
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -934,16 +926,28 @@ render_recovery:
 </div>
 </section>
 
-#### eXavie (3-2)
-
-##### Legacy Preliminary #12071825 on 01/16/2020
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Baleful Strix](https://web.archive.org/web/20200117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BStrix%5D) 1 [Brazen Borrower](https://web.archive.org/web/20200117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D) 1 [Charming Prince](https://web.archive.org/web/20200117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharming%5D+%5BPrince%5D) 1 [Flickerwisp](https://web.archive.org/web/20200117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlickerwisp%5D) 2 [Giver of Runes](https://web.archive.org/web/20200117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiver%5D+%5Bof%5D+%5BRunes%5D) 1 [Leonin Relic-Warder](https://web.archive.org/web/20200117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BRelic-Warder%5D) 4 [Meddling Mage](https://web.archive.org/web/20200117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D) 1
+<section class="archive-deck" id="exavie_-">
+<h2>eXavie (3-2)</h2>
+<p class="archive-deck-subtitle">Legacy Preliminary #12071825 on 01/16/2020</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (15)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BStrix%5D">Baleful Strix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D">Brazen Borrower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharming%5D+%5BPrince%5D">Charming Prince</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlickerwisp%5D">Flickerwisp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiver%5D+%5Bof%5D+%5BRunes%5D">Giver of Runes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BRelic-Warder%5D">Leonin Relic-Warder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D">Meddling Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D">Mother of Runes</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

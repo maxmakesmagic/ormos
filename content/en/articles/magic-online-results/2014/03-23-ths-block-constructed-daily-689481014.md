@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-01-25 17:59:50+00'
   template: drupal
   sha256: aa30c4c76bf79f49e4ece56e385a2fb437faecf6872d3a7b1612740c86d68a39
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 17
 ---
 <section class="archive-deck" data-deck id="duofanel_-">
 <h2>duofanel (4-0)</h2>
@@ -1124,28 +1116,41 @@ render_recovery:
 </div>
 </section>
 
-#### pg8 (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Agent of the Fates](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5Bthe%5D+%5BFates%5D) 1 [Fate Unraveler](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFate%5D+%5BUnraveler%5D) 4 [Herald of Torment](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 3 [Mogis's Marauder](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogis%5D+%5BMarauder%5D) 2 [Nighthowler](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNighthowler%5D) 4 [Pain Seer](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BSeer%5D) 4 [Spiteful Returned](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BReturned%5D) 4 [Tormented Hero](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D) 
-
-##### Sorcery (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Instant (7)
-
-2 [Bile Blight](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D) 1 [Boon of Erebos](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5Bof%5D+%5BErebos%5D) 4 [Hero's Downfall](https://web.archive.org/web/20140323000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Land (23)
-
-23
+<section class="archive-deck" id="pg_-">
+<h2>pg8 (3-1)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (37)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5Bthe%5D+%5BFates%5D">Agent of the Fates</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFate%5D+%5BUnraveler%5D">Fate Unraveler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D">Herald of Torment</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogis%5D+%5BMarauder%5D">Mogis's Marauder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNighthowler%5D">Nighthowler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BSeer%5D">Pain Seer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BReturned%5D">Spiteful Returned</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D">Tormented Hero</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D">Bile Blight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5Bof%5D+%5BErebos%5D">Boon of Erebos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

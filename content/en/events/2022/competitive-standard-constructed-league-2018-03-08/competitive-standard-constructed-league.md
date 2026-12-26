@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-07-03 00:51:12+00'
   template: drupal
   sha256: 9527ba8da7d54752f969aad52802d744a1c9cd4e324173e84890ca4eee57a19d
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 15
 ---
 *   [Decklists](#decklists)
 
@@ -993,36 +985,67 @@ render_recovery:
 </div>
 </section>
 
-#### AzraelComplex (5-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (1)
-
-1 [Carnage Tyrant](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BTyrant%5D) 
-
-##### Sorcery (14)
-
-3 [Battle at the Bridge](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5Bat%5D+%5Bthe%5D+%5BBridge%5D) 4 [Doomfall](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomfall%5D) 4 [Hour of Promise](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHour%5D+%5Bof%5D+%5BPromise%5D) 3 [Mastermind's Acquisition](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastermind%5D+%5BAcquisition%5D) 
-
-##### Instant (11)
-
-4 [Fatal Push](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 3 [Moment of Craving](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BCraving%5D) 4 [Vraska's Contempt](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BContempt%5D) 
-
-##### Artifact (2)
-
-2 [Thaumatic Compass](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThaumatic%5D+%5BCompass%5D) 
-
-##### Enchantment (6)
-
-4 [Gift of Paradise](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D) 1 [Profane Procession](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProfane%5D+%5BProcession%5D) 1 [Sandwurm Convergence](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandwurm%5D+%5BConvergence%5D) 
-
-##### Land (26)
-
-1 [Arch of Orazca](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArch%5D+%5Bof%5D+%5BOrazca%5D) 4 [Blooming Marsh](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D) 1 [Cascading Cataracts](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascading%5D+%5BCataracts%5D) 2 [Desert of the Glorified](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BGlorified%5D) 3 [Desert of the Indomitable](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BIndomitable%5D) 1 [Fetid Pools](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D) 1 [Field of Ruin](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5Bof%5D+%5BRuin%5D) 2 [Forest](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Hashep Oasis](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHashep%5D+%5BOasis%5D) 4 [Ifnir Deadlands](https://web.archive.org/web/20180308000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIfnir%5D+%5BDeadlands%5D) 1
+<section class="archive-deck" id="azraelcomplex_-">
+<h2>AzraelComplex (5-0)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (55)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BTyrant%5D">Carnage Tyrant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5Bat%5D+%5Bthe%5D+%5BBridge%5D">Battle at the Bridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomfall%5D">Doomfall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHour%5D+%5Bof%5D+%5BPromise%5D">Hour of Promise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastermind%5D+%5BAcquisition%5D">Mastermind's Acquisition</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D">Fatal Push</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BCraving%5D">Moment of Craving</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BContempt%5D">Vraska's Contempt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThaumatic%5D+%5BCompass%5D">Thaumatic Compass</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D">Gift of Paradise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProfane%5D+%5BProcession%5D">Profane Procession</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandwurm%5D+%5BConvergence%5D">Sandwurm Convergence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArch%5D+%5Bof%5D+%5BOrazca%5D">Arch of Orazca</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlooming%5D+%5BMarsh%5D">Blooming Marsh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascading%5D+%5BCataracts%5D">Cascading Cataracts</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BGlorified%5D">Desert of the Glorified</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BIndomitable%5D">Desert of the Indomitable</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D">Fetid Pools</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5Bof%5D+%5BRuin%5D">Field of Ruin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHashep%5D+%5BOasis%5D">Hashep Oasis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIfnir%5D+%5BDeadlands%5D">Ifnir Deadlands</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D">Scavenger Grounds</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-09-25 00:33:58+00'
   template: drupal
   sha256: f3e99b4e8fa674722926b649ce7831bcf050a315d19439b301eb027d3aabb58a
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 15
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -1029,24 +1021,37 @@ render_recovery:
 </div>
 </section>
 
-#### Ravager.pe (15th Place)
-
-##### Pauper Challenge #12333338 on 08/28/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Atog](https://web.archive.org/web/20210829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtog%5D) 4 [Frogmite](https://web.archive.org/web/20210829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D) 3 [Gearseeker Serpent](https://web.archive.org/web/20210829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearseeker%5D+%5BSerpent%5D) 4 [Myr Enforcer](https://web.archive.org/web/20210829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BEnforcer%5D) 4 [Sojourner's Companion](https://web.archive.org/web/20210829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSojourner%5D+%5BCompanion%5D) 
-
-##### Sorcery (4)
-
-4 [Thoughtcast](https://web.archive.org/web/20210829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 
-
-##### Instant (6)
-
-2
+<section class="archive-deck" id="ravagerpe_th_place">
+<h2>Ravager.pe (15th Place)</h2>
+<p class="archive-deck-subtitle">Pauper Challenge #12333338 on 08/28/2021</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (25)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtog%5D">Atog</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D">Frogmite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearseeker%5D+%5BSerpent%5D">Gearseeker Serpent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BEnforcer%5D">Myr Enforcer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSojourner%5D+%5BCompanion%5D">Sojourner's Companion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D">Thoughtcast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D">Fling</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

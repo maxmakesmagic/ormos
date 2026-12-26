@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-09-29 18:45:56+00'
   template: drupal
   sha256: a1d9f47e2b8174595d01540382e7b88b6174ddf1da605b908e0acb38f24e8115
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -967,14 +959,8 @@ See the draft viewer for this event [here](https://web.archive.org/web/201407080
 </div>
 </section>
 
-#### blastoids (3-1)
-
-##### Modern Daily #7263484 on 07/07/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
+<section class="archive-deck" id="blastoids_-">
+<h2>blastoids (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7263484 on 07/07/2014</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

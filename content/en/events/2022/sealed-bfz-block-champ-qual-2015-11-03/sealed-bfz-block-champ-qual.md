@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-05-20 07:51:14+00'
   template: drupal
   sha256: ee747fffeb31ce9d7bd2fed5a7b7c587efb45767fbf0bb81e1ce3dddbc45aa7f
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 6
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -663,20 +655,37 @@ render_recovery:
 </div>
 </section>
 
-#### Demonic Penguin (4-1)
-
-##### Sealed BFZx6 Champs #8953848 on 11/02/2015
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Culling Drone](https://web.archive.org/web/20151103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDrone%5D) 1 [Eldrazi Skyspawner](https://web.archive.org/web/20151103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BSkyspawner%5D) 2 [Eyeless Watcher](https://web.archive.org/web/20151103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeless%5D+%5BWatcher%5D) 1 [Halimar Tidecaller](https://web.archive.org/web/20151103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BTidecaller%5D) 1 [Incubator Drone](https://web.archive.org/web/20151103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncubator%5D+%5BDrone%5D) 1 [Mist Intruder](https://web.archive.org/web/20151103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5BIntruder%5D) 1 [Ruin Processor](https://web.archive.org/web/20151103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuin%5D+%5BProcessor%5D) 1 [Tajuru Stalwart](https://web.archive.org/web/20151103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BStalwart%5D) 1 [Ulamog's Despoiler](https://web.archive.org/web/20151103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BDespoiler%5D) 2 [Windrider Patrol](https://web.archive.org/web/20151103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindrider%5D+%5BPatrol%5D) 
-
-##### Sorcery (5)
-
-2 [Bone Splinters](https://web.archive.org/web/20151103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 1 [Clutch of Currents](https://web.archive.org/web/20151103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D)
+<section class="archive-deck" id="demonic_penguin_-">
+<h2>Demonic Penguin (4-1)</h2>
+<p class="archive-deck-subtitle">Sealed BFZx6 Champs #8953848 on 11/02/2015</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (15)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDrone%5D">Culling Drone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BSkyspawner%5D">Eldrazi Skyspawner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeless%5D+%5BWatcher%5D">Eyeless Watcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BTidecaller%5D">Halimar Tidecaller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncubator%5D+%5BDrone%5D">Incubator Drone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5BIntruder%5D">Mist Intruder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuin%5D+%5BProcessor%5D">Ruin Processor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BStalwart%5D">Tajuru Stalwart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BDespoiler%5D">Ulamog's Despoiler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindrider%5D+%5BPatrol%5D">Windrider Patrol</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D">Bone Splinters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D">Clutch of Currents</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

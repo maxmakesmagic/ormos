@@ -58,14 +58,6 @@ archive_source:
   captured_at: '2022-05-17 22:10:17+00'
   template: drupal
   sha256: 2686cf1b93d70faeac5de4a51b2f26c9c76fc108dfbb52715f81d4c09aeb1d28
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -1031,28 +1023,60 @@ render_recovery:
 </div>
 </section>
 
-#### Slasher21 (13th Place)
-
-##### Standard Challenge #12409665 on 04/16/2022
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Goldspan Dragon](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldspan%5D+%5BDragon%5D) 4 [Lier, Disciple of the Drowned](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLier,%5D+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BDrowned%5D) 
-
-##### Sorcery (6)
-
-2 [Alchemist's Gambit](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BGambit%5D) 1 [Burn Down the House](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5BDown%5D+%5Bthe%5D+%5BHouse%5D) 3 [Expressive Iteration](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpressive%5D+%5BIteration%5D) 
-
-##### Instant (26)
-
-1 [Behold the Multiverse](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBehold%5D+%5Bthe%5D+%5BMultiverse%5D) 3 [Galvanic Iteration](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BIteration%5D) 2 [Jwari Disruption](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJwari%5D+%5BDisruption%5D) 1 [Kazuul's Fury](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BFury%5D) 2 [March of Swirling Mist](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5BSwirling%5D+%5BMist%5D) 2 [Prismari Command](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismari%5D+%5BCommand%5D) 1 [Sejiri Shelter](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BShelter%5D) 2 [Show of Confidence](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShow%5D+%5Bof%5D+%5BConfidence%5D) 4 [Spikefield Hazard](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikefield%5D+%5BHazard%5D) 1 [Thirst for Discovery](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BDiscovery%5D) 4 [Unexpected Windfall](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnexpected%5D+%5BWindfall%5D) 2 [Voltage Surge](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltage%5D+%5BSurge%5D) 1 [You See a Guard Approach](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYou%5D+%5BSee%5D+%5Ba%5D+%5BGuard%5D+%5BApproach%5D) 
-
-##### Land (20)
-
-1 [Hall of Storm Giants](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHall%5D+%5Bof%5D+%5BStorm%5D+%5BGiants%5D) 1 [Hengegate Pathway](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHengegate%5D+%5BPathway%5D) 3 [Island](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Needleverge Pathway](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedleverge%5D+%5BPathway%5D) 1 [Otawara, Soaring City](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtawara,%5D+%5BSoaring%5D+%5BCity%5D) 4 [Riverglide Pathway](https://web.archive.org/web/20220417000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiverglide%5D+%5BPathway%5D)
+<section class="archive-deck" id="slasher_th_place">
+<h2>Slasher21 (13th Place)</h2>
+<p class="archive-deck-subtitle">Standard Challenge #12409665 on 04/16/2022</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (55)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldspan%5D+%5BDragon%5D">Goldspan Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLier,%5D+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BDrowned%5D">Lier, Disciple of the Drowned</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BGambit%5D">Alchemist's Gambit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5BDown%5D+%5Bthe%5D+%5BHouse%5D">Burn Down the House</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpressive%5D+%5BIteration%5D">Expressive Iteration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (26)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBehold%5D+%5Bthe%5D+%5BMultiverse%5D">Behold the Multiverse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BIteration%5D">Galvanic Iteration</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJwari%5D+%5BDisruption%5D">Jwari Disruption</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazuul%5D+%5BFury%5D">Kazuul's Fury</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5BSwirling%5D+%5BMist%5D">March of Swirling Mist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismari%5D+%5BCommand%5D">Prismari Command</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BShelter%5D">Sejiri Shelter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShow%5D+%5Bof%5D+%5BConfidence%5D">Show of Confidence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikefield%5D+%5BHazard%5D">Spikefield Hazard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BDiscovery%5D">Thirst for Discovery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnexpected%5D+%5BWindfall%5D">Unexpected Windfall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltage%5D+%5BSurge%5D">Voltage Surge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYou%5D+%5BSee%5D+%5Ba%5D+%5BGuard%5D+%5BApproach%5D">You See a Guard Approach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHall%5D+%5Bof%5D+%5BStorm%5D+%5BGiants%5D">Hall of Storm Giants</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHengegate%5D+%5BPathway%5D">Hengegate Pathway</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedleverge%5D+%5BPathway%5D">Needleverge Pathway</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtawara,%5D+%5BSoaring%5D+%5BCity%5D">Otawara, Soaring City</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiverglide%5D+%5BPathway%5D">Riverglide Pathway</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

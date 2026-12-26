@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-06-27 16:23:11+00'
   template: drupal
   sha256: ef6bc46ca5348381d5b47183c1912ffd310414208259d2ad0e966a56d528459e
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 11
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -947,16 +939,27 @@ render_recovery:
 </div>
 </section>
 
-#### HappyNewyear (11th Place)
-
-##### Vintage Challenge #10927735 on 10/14/2017
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Cursecatcher](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursecatcher%5D) 1 [Kopala, Warden of Waves](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D) 3 [Kumena's Speaker](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D) 4 [Lord of Atlantis](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BAtlantis%5D) 4 [Master of the Pearl Trident](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BPearl%5D+%5BTrident%5D) 2 [Merrow Reejerey](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D) 4 [Silvergill Adept](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D) 2
+<section class="archive-deck" id="happynewyear_th_place">
+<h2>HappyNewyear (11th Place)</h2>
+<p class="archive-deck-subtitle">Vintage Challenge #10927735 on 10/14/2017</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (22)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursecatcher%5D">Cursecatcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D">Kopala, Warden of Waves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D">Kumena's Speaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BAtlantis%5D">Lord of Atlantis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BPearl%5D+%5BTrident%5D">Master of the Pearl Trident</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D">Merrow Reejerey</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D">Silvergill Adept</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

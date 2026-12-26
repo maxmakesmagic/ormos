@@ -58,14 +58,6 @@ archive_source:
   captured_at: '2022-07-01 21:16:49+00'
   template: drupal
   sha256: f19e2459be3c6987c012833f9123339289369df8483e65c79f8a1b319d4beb17
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 6
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -682,16 +674,25 @@ render_recovery:
 </div>
 </section>
 
-#### 7720 (4-1)
-
-##### Sealed KTKx6 Champs #7679378 on 11/19/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-2 [Alpine Grizzly](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlpine%5D+%5BGrizzly%5D) 2 [Archers' Parapet](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchers%27%5D+%5BParapet%5D) 2 [Disowned Ancestor](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D) 1 [Jeskai Elder](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BElder%5D) 1
+<section class="archive-deck" id="_-">
+<h2>7720 (4-1)</h2>
+<p class="archive-deck-subtitle">Sealed KTKx6 Champs #7679378 on 11/19/2014</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (8)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlpine%5D+%5BGrizzly%5D">Alpine Grizzly</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchers'%5D+%5BParapet%5D">Archers' Parapet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D">Disowned Ancestor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BElder%5D">Jeskai Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BWindscout%5D">Jeskai Windscout</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

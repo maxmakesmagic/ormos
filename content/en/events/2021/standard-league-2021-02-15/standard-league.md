@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-12-02 22:56:52+00'
   template: drupal
   sha256: f77ac163db970366e47f60cc3cfbe92212eacfa331f671b9f4e5597927e8b34f
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 15
 ---
 *   [Decklists](#decklists)
 
@@ -1054,46 +1046,76 @@ render_recovery:
 </div>
 </section>
 
-#### jboggie (5-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Ugin, the Spirit Dragon](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-##### Creature (10)
-
-3 [Koma, Cosmos Serpent](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoma,%5D+%5BCosmos%5D+%5BSerpent%5D) 3 [Stonecoil Serpent](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonecoil%5D+%5BSerpent%5D) 4 [Yidaro, Wandering Monster](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYidaro,%5D+%5BWandering%5D+%5BMonster%5D) 
-
-##### Sorcery (4)
-
-4 [Genesis Ultimatum](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BUltimatum%5D) 
-
-##### Instant (4)
-
-4 [Tibalt's Trickery](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTibalt%5D+%5BTrickery%5D) 
-
-##### Artifact (4)
-
-4 [Tormod's Crypt](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 
-
-##### Enchantment (4)
-
-4 [Kiora Bests the Sea God](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BBests%5D+%5Bthe%5D+%5BSea%5D+%5BGod%5D) 
-
-##### Land (30)
-
-4 [Cragcrown Pathway](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragcrown%5D+%5BPathway%5D) 6 [Mountain](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Riverglide Pathway](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiverglide%5D+%5BPathway%5D) 4 [Rugged Highlands](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 4 [Swiftwater Cliffs](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 4 [Temple of Abandon](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 4 [Temple of Epiphany](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Fire Prophecy](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BProphecy%5D) 2 [Footfall Crater](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFootfall%5D+%5BCrater%5D) 3 [Mystical Dispute](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BDispute%5D) 4 [Negate](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 3 [Scorching Dragonfire](https://web.archive.org/web/20210215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorching%5D+%5BDragonfire%5D) 1
+<section class="archive-deck" data-deck id="jboggie_-">
+<h2>jboggie (5-0)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D">Ugin, the Spirit Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoma,%5D+%5BCosmos%5D+%5BSerpent%5D">Koma, Cosmos Serpent</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonecoil%5D+%5BSerpent%5D">Stonecoil Serpent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYidaro,%5D+%5BWandering%5D+%5BMonster%5D">Yidaro, Wandering Monster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BUltimatum%5D">Genesis Ultimatum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTibalt%5D+%5BTrickery%5D">Tibalt's Trickery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D">Tormod's Crypt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BBests%5D+%5Bthe%5D+%5BSea%5D+%5BGod%5D">Kiora Bests the Sea God</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCragcrown%5D+%5BPathway%5D">Cragcrown Pathway</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiverglide%5D+%5BPathway%5D">Riverglide Pathway</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D">Rugged Highlands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D">Swiftwater Cliffs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D">Temple of Abandon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D">Temple of Epiphany</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BProphecy%5D">Fire Prophecy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFootfall%5D+%5BCrater%5D">Footfall Crater</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BDispute%5D">Mystical Dispute</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorching%5D+%5BDragonfire%5D">Scorching Dragonfire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikefield%5D+%5BHazard%5D">Spikefield Hazard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

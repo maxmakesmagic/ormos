@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-09-27 05:09:32+00'
   template: drupal
   sha256: c86eacbefbdffdf9b697b11cfd0cebc30402cadb716d3914a67ead4aacfaa1be
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 16
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -1056,16 +1048,21 @@ See the draft viewer for this event [here](https://web.archive.org/web/201407110
 </div>
 </section>
 
-#### Bcane (3-1)
-
-##### Standard Daily #7282991 on 07/10/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (5)
-
-3
+<section class="archive-deck" id="bcane_-">
+<h2>Bcane (3-1)</h2>
+<p class="archive-deck-subtitle">Standard Daily #7282991 on 07/10/2014</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (3)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani,%5D+%5BMentor%5D+%5Bof%5D+%5BHeroes%5D">Ajani, Mentor of Heroes</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

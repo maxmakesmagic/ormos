@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-01-21 07:42:45+00'
   template: drupal
   sha256: 72f76185b9bb67f7882447dfb129af65dfdf46b31dbe04e6c93a6a6d984a1da7
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 15
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -985,10 +977,8 @@ render_recovery:
 </div>
 </section>
 
-#### basking\_devil (3-1)
-
-##### Pauper Daily #8418493 on 06/29/2015
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none)
+<section class="archive-deck" id="basking_devil_-">
+<h2>basking_devil (3-1)</h2>
+<p class="archive-deck-subtitle">Pauper Daily #8418493 on 06/29/2015</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

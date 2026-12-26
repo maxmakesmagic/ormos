@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-08-17 04:34:21+00'
   template: drupal
   sha256: db33c4263ae98f84b16531297001dacf6a4d8a0f5be562d8ccafd43002523ee7
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 17
 ---
 <section class="archive-deck" data-deck id="ahbvispizza_-">
 <h2>ahbvispizza1989 (4-0)</h2>
@@ -1110,16 +1102,24 @@ render_recovery:
 </div>
 </section>
 
-#### TacomenX (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 3 [Cloistered Youth](https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 3 [Doomed Traveler](https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 3 [Fiend Hunter](https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 2 [Geist-Honored Monk](https://web.archive.org/web/20120419000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4
+<section class="archive-deck" id="tacomenx_-">
+<h2>TacomenX (3-1)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (15)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D">Champion of the Parish</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D">Cloistered Youth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D">Doomed Traveler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D">Geist-Honored Monk</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-11-28 11:31:36+00'
   template: drupal
   sha256: 2fbfb2d59fc810dcd8d392b0557c713678769d2bcd2fbf1ad76ad69f4e9daeb2
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 15
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -1102,24 +1094,38 @@ render_recovery:
 </div>
 </section>
 
-#### telsacow (15th Place)
-
-##### Standard Challenge #12351489 on 10/31/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Smoldering Egg](https://web.archive.org/web/20211101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BEgg%5D) 
-
-##### Sorcery (8)
-
-4 [Alrund's Epiphany](https://web.archive.org/web/20211101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlrund%5D+%5BEpiphany%5D) 4 [Burn Down the House](https://web.archive.org/web/20211101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5BDown%5D+%5Bthe%5D+%5BHouse%5D) 
-
-##### Instant (24)
-
-4 [Behold the Multiverse](https://web.archive.org/web/20211101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBehold%5D+%5Bthe%5D+%5BMultiverse%5D) 4 [Demon Bolt](https://web.archive.org/web/20211101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BBolt%5D) 4 [Divide by Zero](https://web.archive.org/web/20211101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivide%5D+%5Bby%5D+%5BZero%5D) 4 [Galvanic Iteration](https://web.archive.org/web/20211101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BIteration%5D) 4
+<section class="archive-deck" id="telsacow_th_place">
+<h2>telsacow (15th Place)</h2>
+<p class="archive-deck-subtitle">Standard Challenge #12351489 on 10/31/2021</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (32)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BEgg%5D">Smoldering Egg</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlrund%5D+%5BEpiphany%5D">Alrund's Epiphany</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5BDown%5D+%5Bthe%5D+%5BHouse%5D">Burn Down the House</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBehold%5D+%5Bthe%5D+%5BMultiverse%5D">Behold the Multiverse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BBolt%5D">Demon Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivide%5D+%5Bby%5D+%5BZero%5D">Divide by Zero</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BIteration%5D">Galvanic Iteration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikefield%5D+%5BHazard%5D">Spikefield Hazard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

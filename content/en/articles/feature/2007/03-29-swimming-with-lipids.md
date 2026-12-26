@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2021-12-03 05:09:37+00'
   template: drupal
   sha256: 5d397a23448b55d0f622ef7874925db9e85bb2236c2b1570c96ce7cb293ab0b8
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 I know that I don't participate in every theme week, but I really enjoy them when I think that I can do a good job. Sometimes theme weeks give writers the opportunity to do some cool stuff with form; we don't have to generate the ideas, so we can concentrate on execution. This time around, I decided to figure out what the best fat creature is at every power/toughness combination. I started out this article by going through all of Gatherer, looking at every creature – then every creature legal in Vintage – sorted by size. I ran the Vintage filter to cut out the sets like Unhinged... It's a theme week, but this is still Swimming With Sharks.
 
@@ -1172,16 +1164,20 @@ I had no choice but to pick the 6/5 that has absolutely no World Championship ti
 
 Rorix, unlike either of the other 6/5 contenders, has versatility on his side, as well as *two sets of wings*. Rorix was played at the top end of *Onslaught* Block Goblins decks, and was a staple reanimation target for graveyard decks. 
 
-#### Tomi Walamies
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-4 [Skirk Prospector](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D)
+<section class="archive-deck" id="tomi_walamies">
+<h2>Tomi Walamies</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (4)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D">Skirk Prospector</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

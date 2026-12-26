@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-12-04 22:53:11+00'
   template: drupal
   sha256: 513306b23e6e329a7d81d3d4253a44f32d0b03000565b11c57bfba95ad92915f
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -999,16 +991,8 @@ render_recovery:
 </div>
 </section>
 
-#### Amoras27 (14th Place)
-
-##### Pauper Challenge #12094314 on 02/23/2020
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4
+<section class="archive-deck" id="amoras_th_place">
+<h2>Amoras27 (14th Place)</h2>
+<p class="archive-deck-subtitle">Pauper Challenge #12094314 on 02/23/2020</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

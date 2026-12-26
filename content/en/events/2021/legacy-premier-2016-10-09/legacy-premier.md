@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-12-04 14:23:51+00'
   template: drupal
   sha256: 3e24f4d009faab8b953657a3e7d43616f17360ecf425fd29ba0e848d4fab4618
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -1028,16 +1020,8 @@ render_recovery:
 </div>
 </section>
 
-#### AntzzzOnALog (13th Place)
-
-##### Legacy Challenge #10140754 on 10/08/2016
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4
+<section class="archive-deck" id="antzzzonalog_th_place">
+<h2>AntzzzOnALog (13th Place)</h2>
+<p class="archive-deck-subtitle">Legacy Challenge #10140754 on 10/08/2016</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

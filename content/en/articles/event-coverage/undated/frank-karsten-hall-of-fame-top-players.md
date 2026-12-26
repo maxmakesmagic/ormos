@@ -36,13 +36,6 @@ archive_source:
   template: drupal
   sha256: 0c3d9e9cf5f2a485da7bc592aca0ef50d1baeddde64a4d4b40213d48852fd6d1
 render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 - code: broad_content_selector
 ---
 ### FRANK KARSTEN
@@ -212,111 +205,68 @@ Select a Deck
 </div>
 </section>
 
-#### Frank Karsten - White Weenie
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Meddling Mage](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D) 4 [Mother of Runes](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Ramosian Sergeant](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSergeant%5D) 4 [Soltari Priest](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Steadfast Guard](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BGuard%5D) 
-
-##### Instant (12)
-
-4 [Brainstorm](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 4 [Tithe](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTithe%5D) 
-
-##### Artifact (4)
-
-4 [Cursed Scroll](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-##### Enchantment (4)
-
-4 [Seal of Cleansing](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 
-
-##### Land (18)
-
-4 [Flood Plain](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlood%5D+%5BPlain%5D) 8 [Plains](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Scrubland](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 4 [Tundra](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 
-
-##### (2)
-
-2 [](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Bottle Gnomes](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 3 [Disenchant](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 3 [Erase](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 2 [Hydroblast](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 3 [Perish](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D) 
-
-##### White (34)
-
-4 [Mother of Runes](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Ramosian Sergeant](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSergeant%5D) 4 [Soltari Priest](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Steadfast Guard](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BGuard%5D) 4 [Seal of Cleansing](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 4 [Tithe](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTithe%5D) 3 [Disenchant](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 3 [Erase](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 
-
-##### Blue (6)
-
-4 [Brainstorm](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 2 [Hydroblast](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 
-
-##### Black (3)
-
-3 [Perish](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D) 
-
-##### Multi colored (4)
-
-4 [Meddling Mage](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D) 
-
-##### Colorless (28)
-
-4 [Flood Plain](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlood%5D+%5BPlain%5D) 8 [Plains](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Scrubland](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 4 [Tundra](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 2 [](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%5D) 4 [Cursed Scroll](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 4 [Bottle Gnomes](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 
-
-75 Cards 
-
-##### 1 (29)
-
-4 [Mother of Runes](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Ramosian Sergeant](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSergeant%5D) 4 [Brainstorm](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Cursed Scroll](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 4 [Tithe](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTithe%5D) 3 [Erase](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 2 [Hydroblast](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 
-
-##### 2 (19)
-
-4 [Meddling Mage](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D) 4 [Soltari Priest](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Steadfast Guard](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BGuard%5D) 4 [Seal of Cleansing](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 3 [Disenchant](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### 3 (7)
-
-4 [Bottle Gnomes](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 3 [Perish](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D) 
-
-55 Cards 
-
-##### Common (38)
-
-8 [Plains](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Ramosian Sergeant](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSergeant%5D) 4 [Soltari Priest](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Steadfast Guard](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BGuard%5D) 4 [Brainstorm](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 2 [](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%5D) 4 [Seal of Cleansing](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 3 [Disenchant](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 3 [Erase](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 2 [Hydroblast](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D) 
-
-##### Uncommon (15)
-
-4 [Flood Plain](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlood%5D+%5BPlain%5D) 4 [Mother of Runes](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Bottle Gnomes](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 3 [Perish](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D) 
-
-##### Rare (18)
-
-2 [Scrubland](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 4 [Tundra](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 4 [Meddling Mage](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D) 4 [Cursed Scroll](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 4 [Tithe](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTithe%5D) 
-
-##### Mythic (4)
-
-4 [Swords to Plowshares](https://web.archive.org/web/20220122234120/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flood+Plain)
-
-[Deal Another Hand](https://web.archive.org/web/20220122234120/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flood+Plain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steadfast+Guard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mother+of+Runes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://i.ormos.uk/6e/a0/6ea0b1168c672419020b99c05a50737a000427c31abcd38600816add24adfb71.jpg)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tithe)
+<section class="archive-deck" id="frank_karsten_-_white_weenie">
+<h2>Frank Karsten - White Weenie</h2>
+<div class="archive-note"><p>The source omits the name of a card that appears twice.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (58)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D">Meddling Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D">Mother of Runes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamosian%5D+%5BSergeant%5D">Ramosian Sergeant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D">Soltari Priest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteadfast%5D+%5BGuard%5D">Steadfast Guard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D">Swords to Plowshares</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTithe%5D">Tithe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D">Cursed Scroll</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D">Seal of Cleansing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlood%5D+%5BPlain%5D">Flood Plain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D">Scrubland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D">Tundra</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D">Bottle Gnomes</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D">Erase</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroblast%5D">Hydroblast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D">Perish</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 <section class="archive-deck" data-deck id="frank_karsten_-_meloku-go">
 <h2>Frank Karsten - Meloku-Go</h2>

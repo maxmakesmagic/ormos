@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2021-12-07 10:15:50+00'
   template: drupal
   sha256: f780d2dcfa2e2de59fbc0d788e5b2f5b3bb782d3e1e7c7a35066ee70b5189167
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 17
 ---
 <section class="archive-deck" data-deck id="justmyrage_-">
 <h2>Just4myrage (4-0)</h2>
@@ -1133,12 +1125,7 @@ render_recovery:
 </div>
 </section>
 
-#### \_Soku\_ (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="_soku__-">
+<h2>_Soku_ (3-1)</h2>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

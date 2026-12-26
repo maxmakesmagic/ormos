@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-09-16 21:30:55+00'
   template: drupal
   sha256: 27a77e80d9de0aca125bd7d52f1d722470f497ee7cdb4cd6fec64b9d3478405b
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 15
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -1081,28 +1073,47 @@ render_recovery:
 </div>
 </section>
 
-#### O\_danielakos (15th Place)
-
-##### Standard Challenge #12250169 on 01/17/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (6)
-
-2 [Teferi, Master of Time](https://web.archive.org/web/20210118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMaster%5D+%5Bof%5D+%5BTime%5D) 4 [The Royal Scions](https://web.archive.org/web/20210118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BRoyal%5D+%5BScions%5D) 
-
-##### Creature (11)
-
-1 [Bonecrusher Giant](https://web.archive.org/web/20210118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonecrusher%5D+%5BGiant%5D) 3 [Brazen Borrower](https://web.archive.org/web/20210118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D) 4 [Irencrag Pyromancer](https://web.archive.org/web/20210118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrencrag%5D+%5BPyromancer%5D) 3 [Phoenix of Ash](https://web.archive.org/web/20210118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhoenix%5D+%5Bof%5D+%5BAsh%5D) 
-
-##### Sorcery (4)
-
-2 [Boon of the Wish-Giver](https://web.archive.org/web/20210118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5Bof%5D+%5Bthe%5D+%5BWish-Giver%5D) 2 [Shatterskull Smashing](https://web.archive.org/web/20210118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatterskull%5D+%5BSmashing%5D) 
-
-##### Instant (14)
-
-4 [Fire Prophecy](https://web.archive.org/web/20210118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BProphecy%5D) 4 [Opt](https://web.archive.org/web/20210118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 2 [Shock](https://web.archive.org/web/20210118000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2
+<section class="archive-deck" id="o_danielakos_th_place">
+<h2>O_danielakos (15th Place)</h2>
+<p class="archive-deck-subtitle">Standard Challenge #12250169 on 01/17/2021</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (33)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMaster%5D+%5Bof%5D+%5BTime%5D">Teferi, Master of Time</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BRoyal%5D+%5BScions%5D">The Royal Scions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonecrusher%5D+%5BGiant%5D">Bonecrusher Giant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D">Brazen Borrower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrencrag%5D+%5BPyromancer%5D">Irencrag Pyromancer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhoenix%5D+%5Bof%5D+%5BAsh%5D">Phoenix of Ash</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5Bof%5D+%5Bthe%5D+%5BWish-Giver%5D">Boon of the Wish-Giver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatterskull%5D+%5BSmashing%5D">Shatterskull Smashing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BProphecy%5D">Fire Prophecy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D">Opt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShredded%5D+%5BSails%5D">Shredded Sails</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

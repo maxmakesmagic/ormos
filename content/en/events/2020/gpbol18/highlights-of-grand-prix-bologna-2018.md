@@ -51,13 +51,6 @@ archive_source:
   template: drupal
   sha256: af6c3847da0c7e4215067b51efbd037bb56b92b70d4c9675e3fddfab21bca371
 render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 2
 - code: unsupported_embedded_media
   element: iframe
   target: https://player.twitch.tv/?autoplay=false&t=09h56m52s&video=v255337531
@@ -111,227 +104,136 @@ It was a long weekend with decklists of all colours and flavours, but if you are
 
 ![](http://media.wizards.com/2018/events/gpbol18/Black-White-1.jpg)
 
-#### Usama Sajjad
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Arvad the Cursed](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArvad%5D+%5Bthe%5D+%5BCursed%5D) 1 [Aryel, Knight of Windgrace](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAryel,%5D+%5BKnight%5D+%5Bof%5D+%5BWindgrace%5D) 2 [D'Avenant Trapper](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BTrapper%5D) 2 [Kwende, Pride of Femeref](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKwende,%5D+%5BPride%5D+%5Bof%5D+%5BFemeref%5D) 1 [Mesa Unicorn](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BUnicorn%5D) 1 [Serra Disciple](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BDisciple%5D) 1 [Dread Shade](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BShade%5D) 1 [Urgoros, the Empty One](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgoros,%5D+%5Bthe%5D+%5BEmpty%5D+%5BOne%5D) 1 [Windgrace Acolyte](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindgrace%5D+%5BAcolyte%5D) 1 [Yargle, Glutton of Urborg](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYargle,%5D+%5BGlutton%5D+%5Bof%5D+%5BUrborg%5D) 1 [Skittering Surveyor](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BSurveyor%5D) 1 [Voltaic Servant](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BServant%5D) 
-
-##### Sorcery (1)
-
-1 [Soul Salvage](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSalvage%5D) 
-
-##### Instant (3)
-
-1 [Blessed Light](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BLight%5D) 1 [Healing Grace](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealing%5D+%5BGrace%5D) 1 [Blessing of Belzenlok](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessing%5D+%5Bof%5D+%5BBelzenlok%5D) 
-
-##### Artifact (1)
-
-1 [Short Sword](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D) 
-
-##### Enchantment (4)
-
-1 [Seal Away](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5BAway%5D) 1 [Chainer's Torment](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BTorment%5D) 1 [The Eldest Reborn](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BEldest%5D+%5BReborn%5D) 1 [Lich's Mastery](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLich%5D+%5BMastery%5D) 
-
-##### Land (17)
-
-1 [Isolated Chapel](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D) 7 [Plains](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### White (9)
-
-1 [Blessed Light](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BLight%5D) 2 [D'Avenant Trapper](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BTrapper%5D) 1 [Healing Grace](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealing%5D+%5BGrace%5D) 2 [Kwende, Pride of Femeref](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKwende,%5D+%5BPride%5D+%5Bof%5D+%5BFemeref%5D) 1 [Mesa Unicorn](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BUnicorn%5D) 1 [Seal Away](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5BAway%5D) 1 [Serra Disciple](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BDisciple%5D) 
-
-##### Black (9)
-
-1 [Blessing of Belzenlok](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessing%5D+%5Bof%5D+%5BBelzenlok%5D) 1 [Chainer's Torment](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BTorment%5D) 1 [Dread Shade](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BShade%5D) 1 [The Eldest Reborn](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BEldest%5D+%5BReborn%5D) 1 [Lich's Mastery](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLich%5D+%5BMastery%5D) 1 [Soul Salvage](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSalvage%5D) 1 [Urgoros, the Empty One](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgoros,%5D+%5Bthe%5D+%5BEmpty%5D+%5BOne%5D) 1 [Windgrace Acolyte](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindgrace%5D+%5BAcolyte%5D) 1 [Yargle, Glutton of Urborg](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYargle,%5D+%5BGlutton%5D+%5Bof%5D+%5BUrborg%5D) 
-
-##### Multi colored (2)
-
-1 [Arvad the Cursed](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArvad%5D+%5Bthe%5D+%5BCursed%5D) 1 [Aryel, Knight of Windgrace](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAryel,%5D+%5BKnight%5D+%5Bof%5D+%5BWindgrace%5D) 
-
-##### Colorless (20)
-
-1 [Short Sword](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D) 1 [Skittering Surveyor](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BSurveyor%5D) 1 [Voltaic Servant](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BServant%5D) 1 [Isolated Chapel](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D) 7 [Plains](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Healing Grace](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealing%5D+%5BGrace%5D) 1 [Blessing of Belzenlok](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessing%5D+%5Bof%5D+%5BBelzenlok%5D) 1 [Short Sword](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D) 
-
-##### 2 (4)
-
-1 [Mesa Unicorn](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BUnicorn%5D) 1 [Seal Away](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5BAway%5D) 1 [Serra Disciple](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BDisciple%5D) 1 [Voltaic Servant](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BServant%5D) 
-
-##### 3 (5)
-
-2 [D'Avenant Trapper](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BTrapper%5D) 1 [Dread Shade](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BShade%5D) 1 [Soul Salvage](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSalvage%5D) 1 [Skittering Surveyor](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BSurveyor%5D) 
-
-##### 4 (4)
-
-1 [Aryel, Knight of Windgrace](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAryel,%5D+%5BKnight%5D+%5Bof%5D+%5BWindgrace%5D) 2 [Kwende, Pride of Femeref](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKwende,%5D+%5BPride%5D+%5Bof%5D+%5BFemeref%5D) 1 [Chainer's Torment](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BTorment%5D) 
-
-##### 5 (5)
-
-1 [Arvad the Cursed](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArvad%5D+%5Bthe%5D+%5BCursed%5D) 1 [Blessed Light](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BLight%5D) 1 [The Eldest Reborn](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BEldest%5D+%5BReborn%5D) 1 [Windgrace Acolyte](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindgrace%5D+%5BAcolyte%5D) 1 [Yargle, Glutton of Urborg](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYargle,%5D+%5BGlutton%5D+%5Bof%5D+%5BUrborg%5D) 
-
-##### 6 (2)
-
-1 [Lich's Mastery](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLich%5D+%5BMastery%5D) 1 [Urgoros, the Empty One](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgoros,%5D+%5Bthe%5D+%5BEmpty%5D+%5BOne%5D) 
-
-23 Cards 
-
-##### Common (28)
-
-1 [Blessed Light](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BLight%5D) 2 [D'Avenant Trapper](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BTrapper%5D) 1 [Healing Grace](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealing%5D+%5BGrace%5D) 1 [Mesa Unicorn](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BUnicorn%5D) 1 [Serra Disciple](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BDisciple%5D) 1 [Blessing of Belzenlok](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessing%5D+%5Bof%5D+%5BBelzenlok%5D) 1 [Soul Salvage](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSalvage%5D) 1 [Windgrace Acolyte](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindgrace%5D+%5BAcolyte%5D) 1 [Short Sword](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D) 1 [Skittering Surveyor](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BSurveyor%5D) 1 [Voltaic Servant](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BServant%5D) 7 [Plains](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (8)
-
-1 [Arvad the Cursed](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArvad%5D+%5Bthe%5D+%5BCursed%5D) 2 [Kwende, Pride of Femeref](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKwende,%5D+%5BPride%5D+%5Bof%5D+%5BFemeref%5D) 1 [Seal Away](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5BAway%5D) 1 [Chainer's Torment](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BTorment%5D) 1 [The Eldest Reborn](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BEldest%5D+%5BReborn%5D) 1 [Urgoros, the Empty One](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgoros,%5D+%5Bthe%5D+%5BEmpty%5D+%5BOne%5D) 1 [Yargle, Glutton of Urborg](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYargle,%5D+%5BGlutton%5D+%5Bof%5D+%5BUrborg%5D) 
-
-##### Rare (4)
-
-1 [Aryel, Knight of Windgrace](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAryel,%5D+%5BKnight%5D+%5Bof%5D+%5BWindgrace%5D) 1 [Dread Shade](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BShade%5D) 1 [Lich's Mastery](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLich%5D+%5BMastery%5D) 1 [Isolated Chapel](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arvad+the+Cursed)
-
-[Deal Another Hand](https://web.archive.org/web/20180429000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kwende%2C+Pride+of+Femeref)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windgrace+Acolyte)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urgoros%2C+the+Empty+One)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Arvad the Cursed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Aryel, Knight of Windgrace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blessed Light";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"D'Avenant Trapper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Healing Grace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kwende, Pride of Femeref";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mesa Unicorn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Seal Away";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Serra Disciple";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Blessing of Belzenlok";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Chainer's Torment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dread Shade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"The Eldest Reborn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lich's Mastery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Soul Salvage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Urgoros, the Empty One";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Windgrace Acolyte";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Yargle, Glutton of Urborg";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Short Sword";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Skittering Surveyor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Voltaic Servant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Isolated Chapel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}} 
+<section class="archive-deck" data-deck id="usama_sajjad">
+<h2>Usama Sajjad</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArvad%5D+%5Bthe%5D+%5BCursed%5D">Arvad the Cursed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAryel,%5D+%5BKnight%5D+%5Bof%5D+%5BWindgrace%5D">Aryel, Knight of Windgrace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BTrapper%5D">D'Avenant Trapper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKwende,%5D+%5BPride%5D+%5Bof%5D+%5BFemeref%5D">Kwende, Pride of Femeref</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BUnicorn%5D">Mesa Unicorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BDisciple%5D">Serra Disciple</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BShade%5D">Dread Shade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgoros,%5D+%5Bthe%5D+%5BEmpty%5D+%5BOne%5D">Urgoros, the Empty One</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindgrace%5D+%5BAcolyte%5D">Windgrace Acolyte</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYargle,%5D+%5BGlutton%5D+%5Bof%5D+%5BUrborg%5D">Yargle, Glutton of Urborg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BSurveyor%5D">Skittering Surveyor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BServant%5D">Voltaic Servant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSalvage%5D">Soul Salvage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BLight%5D">Blessed Light</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealing%5D+%5BGrace%5D">Healing Grace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessing%5D+%5Bof%5D+%5BBelzenlok%5D">Blessing of Belzenlok</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D">Short Sword</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5BAway%5D">Seal Away</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BTorment%5D">Chainer's Torment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BEldest%5D+%5BReborn%5D">The Eldest Reborn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLich%5D+%5BMastery%5D">Lich's Mastery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D">Isolated Chapel</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](http://media.wizards.com/2018/events/gpbol18/Black-White-2.jpg)
 
-#### Matthew Foulkes
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Benalish Marshal](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BMarshal%5D) 1 [Teshar, Ancestor's Apostle](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeshar,%5D+%5BAncestor%5D+%5BApostle%5D) 1 [Evra, Halcyon Witness](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvra,%5D+%5BHalcyon%5D+%5BWitness%5D) 1 [Windgrace Acolyte](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindgrace%5D+%5BAcolyte%5D) 1 [Arvad the Cursed](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArvad%5D+%5Bthe%5D+%5BCursed%5D) 2 [Jhoira's Familiar](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhoira%5D+%5BFamiliar%5D) 1 [Sergeant-at-Arms](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSergeant-at-Arms%5D) 1 [Caligo Skin-Witch](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaligo%5D+%5BSkin-Witch%5D) 1 [Knight of Malice](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMalice%5D) 2 [Knight of Grace](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BGrace%5D) 1 [Benalish Honor Guard](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHonor%5D+%5BGuard%5D) 1 [Dauntless Bodyguard](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BBodyguard%5D) 
-
-##### Sorcery (1)
-
-1 [Call the Cavalry](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BCavalry%5D) 
-
-##### Instant (4)
-
-1 [Blessed Light](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BLight%5D) 2 [Adamant Will](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdamant%5D+%5BWill%5D) 1 [Fungal Infection](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BInfection%5D) 
-
-##### Artifact (3)
-
-1 [Weatherlight](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeatherlight%5D) 1 [Jousting Lance](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJousting%5D+%5BLance%5D) 1 [Bloodtallow Candle](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodtallow%5D+%5BCandle%5D) 
-
-##### Enchantment (1)
-
-1 [Phyrexian Scriptures](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BScriptures%5D) 
-
-##### Land (17)
-
-1 [Isolated Chapel](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D) 10 [Plains](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Swamp](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### White (12)
-
-1 [Benalish Marshal](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BMarshal%5D) 1 [Teshar, Ancestor's Apostle](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeshar,%5D+%5BAncestor%5D+%5BApostle%5D) 1 [Evra, Halcyon Witness](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvra,%5D+%5BHalcyon%5D+%5BWitness%5D) 1 [Blessed Light](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BLight%5D) 1 [Call the Cavalry](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BCavalry%5D) 2 [Adamant Will](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdamant%5D+%5BWill%5D) 1 [Sergeant-at-Arms](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSergeant-at-Arms%5D) 2 [Knight of Grace](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BGrace%5D) 1 [Benalish Honor Guard](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHonor%5D+%5BGuard%5D) 1 [Dauntless Bodyguard](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BBodyguard%5D) 
-
-##### Black (5)
-
-1 [Phyrexian Scriptures](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BScriptures%5D) 1 [Fungal Infection](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BInfection%5D) 1 [Windgrace Acolyte](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindgrace%5D+%5BAcolyte%5D) 1 [Caligo Skin-Witch](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaligo%5D+%5BSkin-Witch%5D) 1 [Knight of Malice](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMalice%5D) 
-
-##### Multi colored (1)
-
-1 [Arvad the Cursed](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArvad%5D+%5Bthe%5D+%5BCursed%5D) 
-
-##### Colorless (22)
-
-1 [Weatherlight](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeatherlight%5D) 1 [Jousting Lance](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJousting%5D+%5BLance%5D) 1 [Bloodtallow Candle](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodtallow%5D+%5BCandle%5D) 2 [Jhoira's Familiar](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhoira%5D+%5BFamiliar%5D) 1 [Isolated Chapel](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D) 10 [Plains](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Swamp](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Bloodtallow Candle](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodtallow%5D+%5BCandle%5D) 1 [Fungal Infection](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BInfection%5D) 1 [Dauntless Bodyguard](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BBodyguard%5D) 
-
-##### 2 (8)
-
-1 [Jousting Lance](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJousting%5D+%5BLance%5D) 2 [Adamant Will](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdamant%5D+%5BWill%5D) 1 [Caligo Skin-Witch](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaligo%5D+%5BSkin-Witch%5D) 1 [Knight of Malice](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMalice%5D) 2 [Knight of Grace](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BGrace%5D) 1 [Benalish Honor Guard](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHonor%5D+%5BGuard%5D) 
-
-##### 3 (2)
-
-1 [Benalish Marshal](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BMarshal%5D) 1 [Sergeant-at-Arms](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSergeant-at-Arms%5D) 
-
-##### 4 (6)
-
-1 [Teshar, Ancestor's Apostle](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeshar,%5D+%5BAncestor%5D+%5BApostle%5D) 1 [Weatherlight](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeatherlight%5D) 1 [Phyrexian Scriptures](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BScriptures%5D) 1 [Call the Cavalry](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BCavalry%5D) 2 [Jhoira's Familiar](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhoira%5D+%5BFamiliar%5D) 
-
-##### 5 (3)
-
-1 [Blessed Light](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BLight%5D) 1 [Windgrace Acolyte](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindgrace%5D+%5BAcolyte%5D) 1 [Arvad the Cursed](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArvad%5D+%5Bthe%5D+%5BCursed%5D) 
-
-##### 6 (1)
-
-1 [Evra, Halcyon Witness](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvra,%5D+%5BHalcyon%5D+%5BWitness%5D) 
-
-23 Cards 
-
-##### Common (27)
-
-1 [Blessed Light](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BLight%5D) 1 [Call the Cavalry](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BCavalry%5D) 1 [Jousting Lance](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJousting%5D+%5BLance%5D) 2 [Adamant Will](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdamant%5D+%5BWill%5D) 1 [Bloodtallow Candle](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodtallow%5D+%5BCandle%5D) 1 [Fungal Infection](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BInfection%5D) 1 [Windgrace Acolyte](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindgrace%5D+%5BAcolyte%5D) 1 [Sergeant-at-Arms](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSergeant-at-Arms%5D) 1 [Caligo Skin-Witch](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaligo%5D+%5BSkin-Witch%5D) 1 [Benalish Honor Guard](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHonor%5D+%5BGuard%5D) 10 [Plains](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Swamp](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (7)
-
-1 [Arvad the Cursed](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArvad%5D+%5Bthe%5D+%5BCursed%5D) 2 [Jhoira's Familiar](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhoira%5D+%5BFamiliar%5D) 1 [Knight of Malice](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMalice%5D) 2 [Knight of Grace](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BGrace%5D) 1 [Dauntless Bodyguard](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BBodyguard%5D) 
-
-##### Rare (4)
-
-1 [Benalish Marshal](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BMarshal%5D) 1 [Teshar, Ancestor's Apostle](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeshar,%5D+%5BAncestor%5D+%5BApostle%5D) 1 [Evra, Halcyon Witness](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvra,%5D+%5BHalcyon%5D+%5BWitness%5D) 1 [Isolated Chapel](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D) 
-
-##### Mythic (2)
-
-1 [Weatherlight](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeatherlight%5D) 1 [Phyrexian Scriptures](https://web.archive.org/web/20180429000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BScriptures%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Benalish+Marshal)
-
-[Deal Another Hand](https://web.archive.org/web/20180429000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evra%2C+Halcyon+Witness)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adamant+Will)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blessed+Light)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+of+Malice)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Benalish+Marshal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+the+Cavalry)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Benalish Marshal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Teshar, Ancestor's Apostle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Weatherlight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Evra, Halcyon Witness";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Phyrexian Scriptures";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blessed Light";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Call the Cavalry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Jousting Lance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Adamant Will";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bloodtallow Candle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Fungal Infection";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Windgrace Acolyte";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Arvad the Cursed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Jhoira's Familiar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sergeant-at-Arms";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Caligo Skin-Witch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Knight of Malice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Knight of Grace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Benalish Honor Guard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Dauntless Bodyguard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Isolated Chapel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}} 
+<section class="archive-deck" data-deck id="matthew_foulkes">
+<h2>Matthew Foulkes</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BMarshal%5D">Benalish Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeshar,%5D+%5BAncestor%5D+%5BApostle%5D">Teshar, Ancestor's Apostle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvra,%5D+%5BHalcyon%5D+%5BWitness%5D">Evra, Halcyon Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindgrace%5D+%5BAcolyte%5D">Windgrace Acolyte</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArvad%5D+%5Bthe%5D+%5BCursed%5D">Arvad the Cursed</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhoira%5D+%5BFamiliar%5D">Jhoira's Familiar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSergeant-at-Arms%5D">Sergeant-at-Arms</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaligo%5D+%5BSkin-Witch%5D">Caligo Skin-Witch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMalice%5D">Knight of Malice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BGrace%5D">Knight of Grace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHonor%5D+%5BGuard%5D">Benalish Honor Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BBodyguard%5D">Dauntless Bodyguard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bthe%5D+%5BCavalry%5D">Call the Cavalry</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlessed%5D+%5BLight%5D">Blessed Light</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdamant%5D+%5BWill%5D">Adamant Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFungal%5D+%5BInfection%5D">Fungal Infection</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeatherlight%5D">Weatherlight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJousting%5D+%5BLance%5D">Jousting Lance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodtallow%5D+%5BCandle%5D">Bloodtallow Candle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BScriptures%5D">Phyrexian Scriptures</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D">Isolated Chapel</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Karn Walks and Talks in Bologna
 

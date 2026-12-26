@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-06-25 20:00:20+00'
   template: drupal
   sha256: cd6c79d7df9700fcc66750317cb88a41866e0d319b9d796698d419f07b84395f
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 6
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -660,12 +652,8 @@ render_recovery:
 </div>
 </section>
 
-#### Twinbeard (4-1)
-
-##### Sealed KTKx6 Champs #7679369 on 11/18/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="twinbeard_-">
+<h2>Twinbeard (4-1)</h2>
+<p class="archive-deck-subtitle">Sealed KTKx6 Champs #7679369 on 11/18/2014</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

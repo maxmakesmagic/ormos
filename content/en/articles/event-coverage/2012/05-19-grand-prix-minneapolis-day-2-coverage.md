@@ -42,14 +42,12 @@ archive_source:
   captured_at: '2021-12-02 10:36:21+00'
   template: drupal
   sha256: c106c75dadbfc5d101bd9dbb18a5cd704f1110173e765c4c384f2cd9a63cc1af
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
+deck_sources:
+- capture_id: 413424
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-minneapolis-day-2-coverage-2012-05-19
+  wayback_url: https://web.archive.org/web/20210503014105id_/https://magic.wizards.com/en/articles/archive/event-coverage/grand-prix-minneapolis-day-2-coverage-2012-05-19
+  captured_at: '2021-05-03 01:41:05+00'
+  sha256: f43b5eaf6225e1734c3c45c2c1752b61502c32779a2342e9eb8e9f7a65238aba
 ---
 [Top 8 Coverage](https://web.archive.org/web/20120519000000/http://magic.wizards.com/en/events/coverage/calcano-triumphant-aberrant-delver-deck) [Day 1 Coverage](/en/articles/event-coverage/2012/05-19-grand-prix-minneapolis-day-1-coverage) 
 
@@ -990,16 +988,60 @@ So we didn't want to post these lists yesterday, so we wouldn't take away the co
 
 And yes, just for funsies, there was one Sealed Grinder. Please do not net-deck this an bring it to your next FNM. It will not win.
 
-#### Tim Laubach - Sealed RW
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Angel of Glory's Rise](https://web.archive.org/web/20120519000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BGlory%5D+%5BRise%5D) 1 [Goldnight Redeemer](https://web.archive.org/web/20120519000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldnight%5D+%5BRedeemer%5D) 1 [Herald of War](https://web.archive.org/web/20120519000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BWar%5D) 1 [Midnight Duelist](https://web.archive.org/web/20120519000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BDuelist%5D) 2 [Moonlight Geist](https://web.archive.org/web/20120519000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlight%5D+%5BGeist%5D) 1 [Moorland Inquisitor](https://web.archive.org/web/20120519000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoorland%5D+%5BInquisitor%5D) 1 [Riders of Gavony](https://web.archive.org/web/20120519000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiders%5D+%5Bof%5D+%5BGavony%5D) 1 [Thraben Valiant](https://web.archive.org/web/20120519000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BValiant%5D) 1 [Falkenrath Exterminator](https://web.archive.org/web/20120519000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BExterminator%5D) 2 [Hanweir Lancer](https://web.archive.org/web/20120519000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BLancer%5D) 1 [Kessig Malcontents](https://web.archive.org/web/20120519000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BMalcontents%5D) 2 [Kruin Striker](https://web.archive.org/web/20120519000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKruin%5D+%5BStriker%5D) 1 [Mad Prophet](https://web.archive.org/web/20120519000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BProphet%5D) 1
+<section class="archive-deck" data-deck id="tim_laubach_-_sealed_rw">
+<h2>Tim Laubach - Sealed RW</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (41)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BGlory%5D+%5BRise%5D">Angel of Glory's Rise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldnight%5D+%5BRedeemer%5D">Goldnight Redeemer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BWar%5D">Herald of War</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BDuelist%5D">Midnight Duelist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlight%5D+%5BGeist%5D">Moonlight Geist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoorland%5D+%5BInquisitor%5D">Moorland Inquisitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiders%5D+%5Bof%5D+%5BGavony%5D">Riders of Gavony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BValiant%5D">Thraben Valiant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BExterminator%5D">Falkenrath Exterminator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BLancer%5D">Hanweir Lancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BMalcontents%5D">Kessig Malcontents</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKruin%5D+%5BStriker%5D">Kruin Striker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMad%5D+%5BProphet%5D">Mad Prophet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BVigilante%5D">Somberwald Vigilante</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5BFlame%5D">Pillar of Flame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BStrike%5D">Zealous Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderbolt%5D">Thunderbolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderous%5D+%5BWrath%5D">Thunderous Wrath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathars%27%5D+%5BCrusade%5D">Cathars' Crusade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuise%5D+%5Bof%5D+%5BFire%5D">Guise of Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

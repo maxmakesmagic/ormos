@@ -42,14 +42,6 @@ archive_source:
   captured_at: '2022-06-28 09:10:55+00'
   template: drupal
   sha256: 672b277e00bb881c2e82613c8bf6d656ff1780ca3dc25ea09fff9a407100da55
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 11
 ---
 ## EVENT COVERAGE
 
@@ -1668,20 +1660,35 @@ Round 6の記事中でも触れたように、現在PoYレースを独走中の�
 </div>
 </section>
 
-#### Daisuke Muramatsu
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-1 [Esper Battlemage](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BBattlemage%5D) 1 [Archdemon of Unx](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchdemon%5D+%5Bof%5D+%5BUnx%5D) 1 [Dregscape Zombie](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDregscape%5D+%5BZombie%5D) 1 [Caldera Hellion](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaldera%5D+%5BHellion%5D) 1 [Rockslide Elemental](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockslide%5D+%5BElemental%5D) 2 [Thorn-Thrash Viashino](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThorn-Thrash%5D+%5BViashino%5D) 1 [Thunder-Thrash Elder](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunder-Thrash%5D+%5BElder%5D) 1 [Vithian Stinger](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D) 
-
-##### Sorcery (4)
-
-1 [Bone Splinters](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 1 [Infest](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 1 [Blightning](https://web.archive.org/web/20081121000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightning%5D)
+<section class="archive-deck" id="daisuke_muramatsu">
+<h2>Daisuke Muramatsu</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BBattlemage%5D">Esper Battlemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchdemon%5D+%5Bof%5D+%5BUnx%5D">Archdemon of Unx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDregscape%5D+%5BZombie%5D">Dregscape Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaldera%5D+%5BHellion%5D">Caldera Hellion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockslide%5D+%5BElemental%5D">Rockslide Elemental</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThorn-Thrash%5D+%5BViashino%5D">Thorn-Thrash Viashino</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunder-Thrash%5D+%5BElder%5D">Thunder-Thrash Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D">Vithian Stinger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D">Bone Splinters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D">Infest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightning%5D">Blightning</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

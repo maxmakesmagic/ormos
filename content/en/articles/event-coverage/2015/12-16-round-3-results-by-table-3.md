@@ -42,33 +42,5 @@ archive_source:
   captured_at: '2022-06-27 08:12:49+00'
   template: drupal
   sha256: 0e1d28f28d79ace1998ac7bac6df17e836c38f4cfd8f51e700c9bf262b62be8f
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 1
 ---
-#### 
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-0 Cards 
-
-0 Cards 
-
-0 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[Deal Another Hand](https://web.archive.org/web/20151216000000/https://magic.wizards.com/en)
-
-a:0:{}
+<div class="archive-note"><p>The archived page contains an empty decklist.</p></div>

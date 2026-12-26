@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-01-21 12:19:31+00'
   template: drupal
   sha256: 6569216713ff1826e1c3f495cf5fbba78878898dc5474e56a9e391c9f5f1966b
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 16
 ---
 <section class="archive-deck" data-deck id="shadowest_-">
 <h2>Shadowest (4-0)</h2>
@@ -1113,10 +1105,7 @@ render_recovery:
 </div>
 </section>
 
-#### Crash\_CZ (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none)
+<section class="archive-deck" id="crash_cz_-">
+<h2>Crash_CZ (3-1)</h2>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

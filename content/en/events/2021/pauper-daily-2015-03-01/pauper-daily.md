@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-12-08 04:48:54+00'
   template: drupal
   sha256: c0718cb3b9c06db7c9ea28d65576bdeb4f7dc89fb2a2e4e74612dc257f521af8
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 16
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -1036,16 +1028,21 @@ See the draft viewer for this event [here](https://web.archive.org/web/201503010
 </div>
 </section>
 
-#### elevatorrider (3-1)
-
-##### Pauper Daily #8022237 on 02/28/2015
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (12)
-
-4
+<section class="archive-deck" id="elevatorrider_-">
+<h2>elevatorrider (3-1)</h2>
+<p class="archive-deck-subtitle">Pauper Daily #8022237 on 02/28/2015</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (4)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5BLightning%5D">Chain Lightning</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

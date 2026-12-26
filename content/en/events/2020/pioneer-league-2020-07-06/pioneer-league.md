@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2020-09-21 10:10:12+00'
   template: drupal
   sha256: 33b985be655e1560d17fea1aa79561065b1b36b86de412a9dd74624276289955
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 15
 ---
 *   [Decklists](#decklists)
 
@@ -989,12 +981,7 @@ render_recovery:
 </div>
 </section>
 
-#### billsive (5-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="billsive_-">
+<h2>billsive (5-0)</h2>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

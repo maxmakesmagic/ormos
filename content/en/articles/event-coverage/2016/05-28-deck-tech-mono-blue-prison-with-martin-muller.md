@@ -58,14 +58,6 @@ archive_source:
   captured_at: '2016-06-13 04:00:54+00'
   template: drupal
   sha256: 32db65eeb485c58a4bef2f23f11ad916093602acf36c5728bfa4dfb22d799b1b
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 1
 ---
 Many players opted for more traditional strategies here at Grand Prix Manchester, but Platinum Pro Martin Müller showed up with a crazy concoction. Can you imagine an opening hand with 3 [Prism Ring](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prism+Ring), 3 Island, and [Day's Undoing](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day%27s+Undoing)? That's insane!
 
@@ -80,25 +72,10 @@ Müller is currently ranked 7th in the Top 25, and with 56 pro points in this se
 
 # The Deck
 
-#### Martin Müller's Mono Blue Prison – Grand Prix Manchester 2016
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-0 Cards 
-
-0 Cards 
-
-0 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[Deal Another Hand](https://web.archive.org/web/20160528000000/http://magic.wizards.com/en)
+<section class="archive-deck" id="martin_mllers_mono_blue_prison__grand_prix_manchester_">
+<h2>Martin Müller's Mono Blue Prison – Grand Prix Manchester 2016</h2>
+<div class="archive-note"><p>The archived decklist contains no cards.</p></div>
+</section>
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%27s+Sanctum)](https://web.archive.org/web/20160528000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%27s+Sanctum)
 

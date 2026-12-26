@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-08-18 17:45:23+00'
   template: drupal
   sha256: d0d8b2fd9316a95af65c4c42b9c9fc3b31271e0a7fc0a95f715a5b965f431541
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 12
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -934,12 +926,8 @@ See the draft viewer for this event [here](https://web.archive.org/web/201504060
 </div>
 </section>
 
-#### JordanTheJew (3-1)
-
-##### Legacy Daily #8124815 on 04/03/2015
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="jordanthejew_-">
+<h2>JordanTheJew (3-1)</h2>
+<p class="archive-deck-subtitle">Legacy Daily #8124815 on 04/03/2015</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

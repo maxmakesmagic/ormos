@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-07-07 03:51:20+00'
   template: drupal
   sha256: 6951a4213a721839e01881037d278ac019a2f9b32e1c73143d778fa657b50629
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -976,12 +968,8 @@ render_recovery:
 </div>
 </section>
 
-#### Ninjaneer83 (13th Place)
-
-##### Modern Challenge #10878902 on 09/16/2017
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="ninjaneer_th_place">
+<h2>Ninjaneer83 (13th Place)</h2>
+<p class="archive-deck-subtitle">Modern Challenge #10878902 on 09/16/2017</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

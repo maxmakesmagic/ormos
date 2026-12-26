@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2021-12-08 04:20:10+00'
   template: drupal
   sha256: ef300e4714328960832ec80652023e4d84fcc94207e5d45c8e56a6d2a47521bc
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 16
 ---
 <section class="archive-deck" data-deck id="leandrito_-">
 <h2>leandrito (4-0)</h2>
@@ -1064,12 +1056,7 @@ render_recovery:
 </div>
 </section>
 
-#### Debonair86 (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="debonair_-">
+<h2>Debonair86 (3-1)</h2>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

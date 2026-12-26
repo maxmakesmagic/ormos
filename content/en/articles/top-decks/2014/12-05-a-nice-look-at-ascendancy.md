@@ -58,14 +58,12 @@ archive_source:
   captured_at: '2015-12-30 10:15:37+00'
   template: drupal
   sha256: 14fdf8c2d191747a55903d59d691b29cb20e37c8029ddaf7832746d3f6473a9d
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 4
+deck_sources:
+- capture_id: 1208125
+  url: http://magic.wizards.com/en/articles/archive/top-decks/nice-look-ascendancy-2014-12-05
+  wayback_url: https://web.archive.org/web/20151006003319id_/http://magic.wizards.com/en/articles/archive/top-decks/nice-look-ascendancy-2014-12-05
+  captured_at: '2015-10-06 00:33:19+00'
+  sha256: 4846dea239f4ac9a7ba92d72bc5d96100a96e50694bc06056cc1d353cf055756
 ---
 We finally get to see what in the worlds is going on this week, as all the [Standard](https://web.archive.org/web/20141205000000/http://magic.wizards.com/en/events/coverage/2014WC/standarddecklists) and [Modern](https://web.archive.org/web/20141203152658/http://magic.wizards.com/en/events/coverage/2014WC/moderndecklists) decklists from the [World Championship](/en/events/2014/legacy-daily-2014-11-22/legacy-daily) are out. Seeing what these 24 players chose to take into battle is very interesting, and there are definitely a few standouts in the lists. The Worlds metagame isn't that different from a normal metagame, now that there are 24 players invited instead of 16. Adding 50% more competitors makes the field that much harder to predict, and you can no longer rule out decks with quite as much confidence. As a result, these decks are pretty "real," which has not always been the case in small-attendance events. Among these decks, there were more decks based on ascending than I thought there'd be, with Ascensions and Ascendancies of both the Pyromancer and Jeskai variety making an appearance.
 
@@ -168,25 +166,76 @@ There are a few reasons that this deck is so good:
 
 Tom, Josh, and Paulo went 8–4 combined with this deck, which is an impressive feat at the World Championship. I played games against the deck prior to Worlds, and it soundly crushed my Pod deck, even when I had [Abrupt Decay](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrupt+Decay) and [Thoughtseize](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) at the ready. I've also been playing the deck online since Worlds, and it's pretty sweet, although if the [Pyromancer Ascension](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) deck that Owen Turtenwald, Reid Duke, and William Jensen played gets more popular, that isn't great for Ascendancy. When two combo decks clash, speed is usually the most important quality, and the Ascension deck feels like it's a half-turn or turn faster than Ascendancy.
 
-#### Owen Turtenwald's Pyromancer Ascension
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-0 Cards 
-
-0 Cards 
-
-0 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[Deal Another Hand](https://web.archive.org/web/20141205000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="owen_turtenwalds_pyromancer_ascension">
+<h2>Owen Turtenwald's Pyromancer Ascension</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Electromancer]">Goblin Electromancer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (20)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]">Treasure Cruise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grapeshot]">Grapeshot</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Past]+[in]+[Flames]">Past in Flames</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sleight]+[of]+[Hand]">Sleight of Hand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]">Gitaxian Probe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]">Serum Visions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Manamorphose]">Manamorphose</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desperate]+[Ritual]">Desperate Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyretic]+[Ritual]">Pyretic Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thought]+[Scour]">Thought Scour</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyromancer]+[Ascension]">Pyromancer Ascension</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]">Shivan Reef</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]">Scalding Tarn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]">Steam Vents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]">Treasure Cruise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]">Hallowed Fountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Empty]+[the]+[Warrens]">Empty the Warrens</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wear]+[&amp;]+[Tear]">Wear // Tear</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]">Lightning Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shatterstorm]">Shatterstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meddling]+[Mage]">Meddling Mage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 This is very similar to Storm decks of past that this team has enjoyed playing, but the updated list takes full advantage of [Treasure Cruise](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise)'s printing. No longer does the deck have to rely on [Desperate Ravings](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ravings) to draw extra cards, and Cruise does a fantastic job of combining with the various red rituals and blue cantrips. It conflicts a little bit with [Pyromancer Ascension](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) and [Past in Flames](https://web.archive.org/web/20141205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Past+in+Flames), but it doesn't seem like an actual issue from watching the games (and playing against it online).
 
