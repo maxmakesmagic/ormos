@@ -212,6 +212,8 @@ The archive builder publishes the page at `/<slug>` with the shared archive layo
 
 For a minisite with several pages, put the menu in `sites/<slug>.md` and each feature in `sites/<slug>/<feature>.md`. Only the menu appears in the Minisites directory. Link to each feature at `/<slug>/<feature>` and add its path to the search plan.
 
+To embed a video, use a `<video>` element with `controls playsinline preload="metadata"` and an `aria-label`. Point `src` at the MP4 on `media.ormos.uk`. See the [Odyssey trailer](../sites/magic-odyssey/trailer-hi.md).
+
 For styles that apply only to this minisite, save a stylesheet in `sites/<slug>.css`. The menu and its feature pages share it.
 
 For interactive features, put `<feature>.js` next to `<feature>.md`. The builder loads the module on that page. You can import shared modules from the same directory with relative paths.

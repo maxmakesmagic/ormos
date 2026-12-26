@@ -17,7 +17,11 @@ from ormos.site import Site
 
 def test_movie_inside_download() -> None:
     """Keep links to downloads distinct from the extracted movie."""
-    archives = ("https://wizards.com/saver.zip", "https://wizards.com/saver.sit")
+    archives = (
+        "https://wizards.com/saver.zip",
+        "https://wizards.com/saver.sit",
+        "https://wizards.com/saver.EXE",
+    )
     row = {
         "sha256": "f" * 64,
         "title": "Screensaver",
@@ -31,6 +35,14 @@ def test_movie_inside_download() -> None:
     assert references.matches("", archives) == ()
     assert references.matches("", (), marker_ids=(movie.id,)) == (movie,)
 
+    with pytest.raises(ValueError, match="Invalid Flash catalog entry"):
+        FlashItem.read(
+            {
+                "sha256": movie.digest,
+                "title": movie.title,
+                "original_urls": [archives[-1]],
+            }
+        )
     with pytest.raises(ValueError, match="Invalid Flash filename"):
         FlashItem.read({**row, "filename": "saver.zip"})
     with pytest.raises(ValueError, match="Invalid Flash catalog entry"):

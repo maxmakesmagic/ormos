@@ -1,0 +1,143 @@
+/* The menu and features originally opened in a 750 × 400 window. */
+main#main { width: min(750px, 100% - 2rem); }
+.article-header h1 { font-size: clamp(1.8rem, 7vw, 3.25rem); text-wrap: balance; }
+.article-body { container-type: inline-size; }
+.article-body > p:last-child, #earlier { font: 1rem/1.6 var(--sans); }
+#menu, #welcome, #stage {
+  position: relative;
+  background: #000;
+  color: #eee;
+  font: 1rem/1.4 Arial, Helvetica, sans-serif;
+}
+:is(#menu, #stage, #welcome) a { color: #eee; }
+:is(#menu, #stage, #welcome) a:is(:hover, :focus-visible) { color: #fc0; }
+:is(#menu, #stage, #welcome) a:focus-visible { outline: 2px solid #fc0; }
+:is(#menu, #stage, #earlier) img { display: block; width: 100%; margin: 0; }
+#menu, #welcome { text-align: center; }
+#welcome { padding: 12% 0 5%; font-weight: bold; }
+#welcome img { display: block; margin: 0 auto 1rem; width: 74.27%; }
+:is(#menu, #welcome) small { display: block; padding: .75rem; font: 11px Arial, sans-serif; }
+#menu-top, #menu-bottom, #menu a:has(img) { display: grid; }
+#menu-top { grid-template-columns: 165fr 119fr 126fr 109fr 212fr 19fr; }
+#menu-bottom { grid-template-columns: 130fr 130fr 84fr 406fr; }
+#menu a img { grid-area: 1 / 1; }
+#menu a img + img { opacity: 0; }
+#menu a:is(:hover, :focus-visible) img + img { opacity: 1; }
+#menu-links { display: none; }
+
+#stage p { margin: .8em 0 0; }
+#stage strong { font-size: 1.3em; color: #fc0; }
+#stage a { font-weight: bold; }
+#navigation, #sets, #trailer, #files, #wallpaper > div { display: grid; }
+#navigation a, #sets a, #wallpaper a, #files a, #trailer a { text-decoration: none; }
+#navigation a:first-child, #sets b { color: #fc0; }
+#prerelease strong:last-child { display: block; margin-top: .6em; }
+#art, #pit { display: grid; grid-template-columns: 330fr 395fr 25fr; }
+#theater { display: grid; grid-template-columns: 55fr minmax(0, 640fr) 55fr; }
+:is(#art, #pit, #theater) > img:is(:first-child, :last-child) { grid-column: 1 / -1; }
+#choices, #previews > div { position: relative; }
+#previews > div { display: none; scroll-margin-top: 10rem; }
+#previews > :target, #previews:not(:has(> :target)) > :first-child { display: block; }
+#reset { display: none; }
+#pit:has(#previews > :target:not(#intro)) #reset { display: block; }
+#theater video { place-self: center; min-width: 0; aspect-ratio: 2 / 1; }
+#trailer-files { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin: 1rem 0; font: 1rem/1.6 var(--sans); }
+#earlier { margin-top: 1rem; }
+#earlier summary { cursor: pointer; text-decoration: underline; color: var(--accent); }
+#earlier img { margin: 1rem 0; }
+#first-wallpapers > div { display: flex; gap: .8em; flex-wrap: wrap; }
+#first-wallpapers b { min-width: 3em; }
+
+/* Place the links over the thumbnails cut into the original artwork. */
+@container (min-width: 650px) {
+  #stage { font-size: 1.6cqi; line-height: 1.13; }
+  #navigation, #trailer, #prerelease, #novel, #sets, #buttons, #card-guide,
+  #reset, #previews > div > div, #wallpaper, #desktop, #files { position: absolute; }
+  #navigation {
+    top: 71.5%;
+    left: 5.33%;
+    font-size: .92em;
+    line-height: 1.16;
+  }
+  #navigation a:first-child { font-size: 1.16em; }
+  #theater + #navigation {
+    top: 91%;
+    left: 2%;
+    width: 64%;
+    font-size: .81em;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+  }
+  #trailer { left: 6%; top: 33%; gap: .45em; font-size: .94em; }
+  #trailer strong { font-size: 1.15em; }
+  #prerelease { top: 34.5%; left: 68.27%; width: 25.33%; }
+  #novel { top: 34.5%; left: 50.5%; width: 44%; }
+  #sets { left: 45%; top: 5%; gap: .55em; }
+  #buttons { display: flex; }
+  #buttons a { overflow: hidden; white-space: nowrap; text-indent: 110%; }
+  #buttons a:is(:hover, :focus-visible) { outline: 2px solid #fc0; }
+  #art #buttons {
+    flex-direction: column;
+    justify-content: space-between;
+    left: 67%;
+    width: 23%;
+    top: 5%;
+    height: 57%;
+  }
+  #art #buttons a { height: 17%; }
+  #card-guide { top: 7%; left: 15%; width: 79%; font-size: .95em; }
+  #pit #buttons {
+    justify-content: space-between;
+    left: 17.27%;
+    width: 69%;
+    top: 28.89%;
+    height: 24%;
+  }
+  #pit #buttons a { width: 20%; }
+  #reset { right: 6%; bottom: 28%; }
+  #intro > div { left: 7%; top: 8%; width: 86%; }
+  #previews > div:not(#intro) > div { left: 51.65%; top: 8%; width: 43%; }
+  #wallpaper {
+    display: flex;
+    width: 53.1%;
+    left: 40.95%;
+    top: 54.7%;
+    font-size: .92em;
+    text-align: center;
+  }
+  #wallpaper > div { width: 20%; }
+  #wallpaper b { position: absolute; overflow: hidden; width: 1px; height: 1px; }
+  #desktop { top: 67%; left: 42.67%; width: 21%; }
+  #files { top: 80%; right: 22.5%; gap: .25em; }
+}
+
+/* Give each choice a text label and a larger touch target on narrow screens. */
+@container (width < 650px) {
+  #stage { background: #330e09; }
+  #stage a, #sets b, #files span { padding: .65rem .4rem; }
+  #menu-links, #navigation, #sets, #buttons, #files, #wallpaper > div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0 .7rem;
+    padding: .4rem;
+  }
+  #menu-links a { padding: .6rem .25rem; }
+  #navigation { background: #160604; }
+  #navigation a:first-child { flex-basis: 100%; text-align: center; }
+  #art, #pit { display: block; }
+  #choices > img, #intro img, :is(#pit, #art) > img:not(:first-child), #desktop { display: none; }
+  #stage :is(#trailer, #prerelease, #novel, #card-guide), #previews > div > div { padding: 1rem; }
+  #buttons, #trailer, #reset { text-align: center; }
+  #art #buttons { gap: 0; font-size: clamp(.8rem, 4.3cqi, 1rem); }
+  #art #buttons a { padding-inline: 1.6cqi; }
+  #pit #previews img { width: 195px; height: 270px; object-fit: cover; object-position: left; }
+  #wallpaper { padding-top: .8rem; }
+  #wallpaper b { flex-basis: 100%; color: #fc0; text-align: center; }
+  #wallpaper > div { padding: 0; }
+  #previews { background: #130302; }
+  #previews img { max-width: 395px; margin: auto; }
+  #theater { background: #000; }
+}

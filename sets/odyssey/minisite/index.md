@@ -48,15 +48,15 @@ The *Odyssey* expansion includes randomly inserted foil-finished premium cards i
 
 Have questions about the new mechanics? In a rules quandry? Check out the [***Odyssey* Frequently Asked Questions**](https://web.archive.org/web/20040518041453/http://www.wizards.com/magic/expert/odyssey/OdysseyFAQ.txt).
 
-[![go to www.MagicOdyssey.com](https://i.ormos.uk/1b/18/1b18e82ec3e2f71cdb4aeeceec3311bec0c22789f3777493fb8490e12e7ae214.jpg)](https://web.archive.org/web/20040518041453/http://www.magicodyssey.com)
+[![go to www.MagicOdyssey.com](https://i.ormos.uk/1b/18/1b18e82ec3e2f71cdb4aeeceec3311bec0c22789f3777493fb8490e12e7ae214.jpg)](/magic-odyssey)
 
 **Features**
 
-- Online Movie (premiere 9/4!)
-- Wallpaper Downloads
-- Preview Cards
-- Preview Art
-- Novel Sample Chapter
+- [Online Movie](/magic-odyssey/game-trailer) (premiere 9/4!)
+- [Wallpaper Downloads](/magic-odyssey/downloads)
+- [Preview Cards](/magic-odyssey/pit-arena)
+- [Preview Art](/magic-odyssey/art-preview)
+- [Novel Sample Chapter](/magic-odyssey/novel)
 
 ## Famous Cards
 
@@ -72,4 +72,4 @@ Have questions about the new mechanics? In a rules quandry? Check out the [***Od
 
 ![Download Wallpapers](https://i.ormos.uk/9e/62/9e62184755e84f8d908c50628210ab657a66293a4c69040518ff64cbb2a4220e.jpg)
 
-Download exclusive Odyssey Wallpaper at [www.MagicOdyssey.com](https://web.archive.org/web/20040518041453/http://www.wizards.com/magic/expert/odyssey/magicodyssey/welcome.asp)
+Download exclusive Odyssey Wallpaper at [www.MagicOdyssey.com](/magic-odyssey/downloads)
