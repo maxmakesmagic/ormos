@@ -202,6 +202,7 @@ def render_content_page(
     body: str,
     *,
     sortable: bool = True,
+    embeds: tuple[FlashItem, ...] = (),
     **context: Any,
 ) -> str:
     """Use the same controls for article, set and standalone page content."""
@@ -216,6 +217,7 @@ def render_content_page(
             puzzle = kind
             body = render_puzzle(body, kind)
             break
+    body, extra = _place_flash(body, embeds)
     return render_page(
         template,
         title,
@@ -228,9 +230,17 @@ def render_content_page(
         sample_hand_script=f"/assets/{SAMPLE_HAND_SCRIPT}"
         if 'data-deck="' in body
         else "",
+        flash_after_body=Markup(extra),
+        flash_player=bool(embeds),
+        flash_puzzle=any(item.image_digest for item in embeds),
         table_sort=sortable and "<table" in body,
         **context,
     )
+
+
+def flash_marker_ids(body: str) -> tuple[str, ...]:
+    """Find explicit Flash embeds in the order they appear."""
+    return tuple(marker[1] for marker in _FLASH_MARKER.finditer(body))
 
 
 def linked_flash_ids(html: str) -> tuple[str, ...]:
@@ -593,7 +603,6 @@ class ArticleSource:
             description = f"{document.byline_prefix} {document.byline}"
         if body is None:
             body = render_body(self.markdown)
-        body, extra = _place_flash(body, embeds)
         random_branches = tuple(
             page.path for page in document.associated_pages if not page.label
         )
@@ -605,9 +614,7 @@ class ArticleSource:
             lang=document.lang,
             document=document,
             day=document.day,
-            flash_after_body=Markup(extra),
-            flash_player=bool(embeds),
-            flash_puzzle=any(item.image_digest for item in embeds),
+            embeds=embeds,
             event_path=event_path,
             event_label=event_label,
             # The Markdown filename under content/ mirrors the canonical route.
@@ -642,7 +649,7 @@ def render_document(
         embeds = flash.matches(
             article.source_url,
             linked,
-            marker_ids=tuple(marker[1] for marker in _FLASH_MARKER.finditer(body)),
+            marker_ids=flash_marker_ids(body),
         )
     if media_links is not None or card_links is not None:
         body = (media_links or MediaLinks(frozenset(), {})).rewrite(

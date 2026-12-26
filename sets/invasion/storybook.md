@@ -13,7 +13,7 @@ supplemental_sources:
   capture_id: 3676189
   sha256: dc2c7664dca0b41dc2f31201f2873b153fa27b8d1b3c7b7ecdfdee4c21e4cceb
 ---
-[Open the *Invasion* storybook in the Flash player](/flash/dc2c7664dca0b41dc2f31201f2873b153fa27b8d1b3c7b7ecdfdee4c21e4cceb)
+![Invasion storybook](/flash/dc2c7664dca0b41dc2f31201f2873b153fa27b8d1b3c7b7ecdfdee4c21e4cceb)
 
 <div class="archive-note">Use the arrows in the lower corners to turn the pages. The player blocks the original menu button. The “Back to Menu” link below opens the archived menu.</div>
 
