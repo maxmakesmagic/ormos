@@ -3,6 +3,9 @@ title: Visions
 released: '1997-02-03'
 category: Expansion
 code: VIS
+related:
+- label: 'Visions: The Oracle'
+  path: /sets/visions/minisite/oracle
 archive: /en/articles/card-set-archive/undated/visions-card-set-archive-products-game-info
 source:
   captured_at: '2007-06-17T03:15:29+00:00'

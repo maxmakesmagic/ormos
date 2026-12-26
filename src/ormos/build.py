@@ -40,7 +40,7 @@ from .profiles import read_author_profiles
 from .sealed_decks import SealedDecks
 from .search import SearchIndex
 from .search_order import write_search_order
-from .sets import OASIS_ROUTE, OASIS_TITLE, SetCollection
+from .sets import SET_MINISITES, SetCollection
 from .site import Site
 from .sitemap import Sitemap
 from .story import story_urls
@@ -53,8 +53,10 @@ SITE_ASSETS = (
     "history.css",
     "history-search.js",
     "sets.css",
+    "minisite.css",
     "oasis.css",
     "oasis.js",
+    "oracle.css",
     "duelist.css",
     "planeswalkers.css",
     "sets.js",
@@ -209,8 +211,11 @@ class ArchiveBuilder:
             if duelist.issues:
                 duelist.write(site, media_links, card_links)
                 minisites.append(("/the-duelist", "The Duelist"))
-            if OASIS_ROUTE in collection.urls.values():
-                minisites.append((OASIS_ROUTE, OASIS_TITLE))
+            minisites.extend(
+                (path, title)
+                for path, (title, _) in SET_MINISITES.items()
+                if path in collection.urls.values()
+            )
             minisites.sort()
             collection.write(site, media_links, card_links)
             site.navigation(

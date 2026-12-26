@@ -1,15 +1,4 @@
 main:has(.oasis) { width: min(100% - 2rem, 62rem); padding-block: 0 1rem; }
-.oasis > nav, .oasis > footer {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem 1.5rem;
-  align-items: center;
-  padding-block: 1rem;
-  font-size: .94rem;
-}
-.oasis > nav a:first-child { margin-right: auto; }
-.oasis > nav a[aria-current] { color: var(--ink); font-weight: 600; text-decoration: none; }
-.oasis > footer { justify-content: space-between; }
 
 /* The original used a different paper and border for each storyteller. */
 .novel {
@@ -113,34 +102,10 @@ main:has(.oasis) { width: min(100% - 2rem, 62rem); padding-block: 0 1rem; }
 .oasis[data-thread="map"] h2 { margin-bottom: .4rem; }
 .oasis[data-thread="map"] ol { margin-top: 0; padding-left: 1.5rem; }
 
-/* The designer's notes used the card art, rules and mana symbols as a card. */
 .oasis[data-thread="notes"] ol { list-style-type: upper-alpha; }
-.novel figure[id^="card-"] {
-  color: white;
-  background: #50351e;
-  border: .18rem double #e2cea8;
-  width: 14rem;
-  padding: .5rem;
-  font-size: .95rem;
-  text-align: left;
-}
-.novel #card-green { background: #164021; }
-.novel #card-blue { background: #143c72; }
-.novel #card-red { background: #731916; }
-.novel #card-black { background: #151316; }
-.novel #card-white { background: #dbc49d; color: #24190a; }
-.novel #card-gold { background: #d7a944; color: #261404; }
-.novel figure[id] div:has(span) { display: flex; align-items: center; justify-content: space-between; gap: .2rem; }
-.novel figure[id] span + span { flex-shrink: 0; font-weight: 700; }
-.novel figure[id] div:first-child { margin-bottom: .3rem; font-weight: 700; }
-.novel figure[id] div:nth-last-child(2) { margin-block: .4rem; padding: .4rem; background: #f6ecd7; color: #221904; font-size: .85rem; }
-.novel figure[id] div:last-child span:first-child { font-size: .73rem; }
-.novel figure div img { display: inline; margin: 0; }
 
 @media (max-width: 46rem) {
   main:has(.oasis) { width: calc(100% - 1rem); }
-  .oasis > nav { gap: .6rem 1rem; justify-content: center; }
-  .oasis > nav a:first-child { margin: 0; }
   .oasis .novel section { display: block; }
   .novel section > :first-child {
     flex-flow: row wrap;

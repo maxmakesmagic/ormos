@@ -31,6 +31,8 @@ Or refer to the [Oracle](https://web.archive.org/web/20000229050040/http://www.w
 
 [*Visions* Storyline](https://web.archive.org/web/20000229050040/http://www.wizards.com/magic/expert/visions/Welcome.asp)
 
+In [*Visions: The Oracle*](/sets/visions/minisite/oracle), Sidar Jabari asks the leaders of Tefemburu how to defend the city against Kaervek’s army.
+
 [Artist List](https://web.archive.org/web/20000229050040/http://nafsasp.wizards.com/artists_list/welcome.asp)
 
 ### Famous Cards

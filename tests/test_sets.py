@@ -437,3 +437,65 @@ def test_mirage_oasis(tmp_path: Path) -> None:
     assert text[start]["meta"]["title"] == "Mirage: Oasis · Tales in the Sand"
     assert "The first tale" in text[start]["content"]
     assert "Map and chapters" not in text[start]["content"]
+
+
+def test_visions_oracle(tmp_path: Path) -> None:
+    """Resolve the original frames and link to the reading edition from Visions."""
+    root = tmp_path / "source"
+    output = tmp_path / "web"
+    data = root / "data"
+    data.mkdir(parents=True)
+    base = "/sets/visions/minisite/oracle"
+    url = "http://www.wizards.com/Web_Fun/Oracle"
+    article = "/en/articles/feature/1997/visions"
+    write_new(
+        root / f"content{article}.md",
+        f"---\nid: vis\npath: {article}\nkind: article\ntitle: Visions\n---\n"
+        f"[Read the story]({url}/Story.html)\n",
+    )
+    write_new(
+        root / "sets/visions/index.md",
+        "---\ntitle: Visions\nreleased: '1997-02-03'\ncategory: Expansion\n"
+        f"related:\n- label: 'Visions: The Oracle'\n  path: {base}\n"
+        f"source:\n  url: {_URL}/visions\n---\nThe expansion.\n",
+    )
+    write_new(
+        root / "sets/visions/minisite/index.md",
+        f"---\nlabel: Original website\nsource:\n  url: {_URL}/launch\n---\n"
+        f"[The Oracle]({url}/Welcome.html)\n[Hakim]({url}/Sidebar.html)\n",
+    )
+    write_new(
+        root / f"{base[1:]}/index.md",
+        f"---\nlabel: The Oracle\nsource:\n  url: {url}/Welcome.html\n"
+        f"sections:\n  sidebar:\n    url: {url}/Sidebar.html\n---\n"
+        '<div id="sidebar">Hakim, Loreweaver</div>\n\n'
+        f"[The fate of the city]({url}/Story.html)\n",
+    )
+    write_new(
+        root / f"{base[1:]}/endings.md",
+        f"---\nlabel: Endings\nsource:\n  url: {url}/Story.html\n---\n"
+        "<details><summary>The emissaries</summary><p>The battle begins.</p></details>\n",
+    )
+    ArchiveBuilder(root, data, output, 1).build()
+
+    def page(path: str) -> str:
+        return site_file(output, path).read_text()
+
+    for path in ("/minisites", "/sets/visions"):
+        assert f'href="{base}">Visions: The Oracle</a>' in page(path)
+        assert "oracle.css" not in page(path)
+    assert f'href="{base}/endings">Read the story</a>' in page(article)
+    launch = page("/sets/visions/minisite")
+    assert f'href="{base}">The Oracle</a>' in launch
+    assert f'href="{base}#sidebar">Hakim</a>' in launch
+    assert f'href="{base}/endings">The fate of the city</a>' in page(base)
+    endings = page(f"{base}/endings")
+    assert 'href="/sets/visions/minisite"' in endings
+    assert 'href="/assets/oracle.css"' in endings
+    assert 'href="/assets/minisite.css"' in endings
+    assert "oasis.js" not in endings
+    assert "<details><summary>The emissaries</summary>" in endings
+    text = _search_records(output, titles=False)[f"{base}/endings"]
+    assert text["meta"]["title"] == "Visions: The Oracle · Endings"
+    assert "The battle begins" in text["content"]
+    assert "Rules and prizes" not in text["content"]

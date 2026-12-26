@@ -1,0 +1,84 @@
+main:has(.oracle) { width: min(100% - 2rem, 52rem); padding-block: 0 1rem; }
+main:has(.oracle[data-part=""]) { width: min(100% - 2rem, 62rem); }
+
+/* Wizards used goldenrod for the cover, tan for the story and a color for each advisor. */
+.oracle {
+  --paper: #e3c59c;
+  --text: #251907;
+  --link: #25327f;
+  --pad: clamp(1rem, 3.5vw, 2.25rem);
+}
+.oracle:is([data-part=""], [data-part="rules-and-prizes"], [data-part="credits"]) { --paper: #e9b846; }
+.oracle[data-part="hakim-loreweaver"] { --paper: #a4d7eb; }
+.oracle[data-part="askari-commander"] { --paper: #812e20; }
+.oracle[data-part="civic-guildmaster"] { --paper: #135623; }
+.oracle[data-part="shadow-guildmaster"] { --paper: #120f14; }
+.oracle:is([data-part="askari-commander"], [data-part="civic-guildmaster"], [data-part="shadow-guildmaster"]) {
+  --text: #fffbea;
+  --link: #ffdf80;
+}
+.account {
+  display: flow-root;
+  color: var(--text);
+  background: var(--paper);
+  font: 1.17rem/1.6 var(--serif);
+  overflow-wrap: anywhere;
+  padding: var(--pad);
+}
+.account > :last-child { margin-bottom: 0; }
+.account h1 { margin: 0 auto 1.25rem; font-size: clamp(1.95rem, 4.3vw, 2.8rem); text-align: center; text-wrap: balance; }
+.account h2 { font-size: 1.48rem; margin: 1.65rem 0 .75rem; text-wrap: balance; }
+.account img { max-width: 100%; height: auto; vertical-align: middle; }
+.account a { color: var(--link); }
+.account summary { cursor: pointer; text-decoration: underline; text-underline-offset: .18em; }
+.account details { padding-block: .32rem; }
+.account details[open] { margin-bottom: .6rem; }
+.account .archive-note { margin: 1.35rem 0 .6rem; font: .96rem/1.6 var(--sans); }
+.account #continue { text-align: center; margin: 1.5rem 0 0; }
+.account #continue a { display: inline-block; padding: .3rem 1rem; border: .25rem double; font-weight: 700; }
+.account blockquote {
+  display: flow-root;
+  margin: 1rem auto;
+  padding: 1.1rem;
+  border: .25rem double #282518;
+  background: #fffdf4;
+  color: #151316;
+  font: 1rem/1.55 var(--mono, monospace);
+}
+.account blockquote img { float: right; margin-left: 1rem; }
+.account blockquote p { margin: 0; }
+.account blockquote p + p { text-align: right; margin-top: .85rem; }
+.account #introduction { display: grid; grid-template-columns: 1fr 16rem; gap: var(--pad); }
+.account #introduction h2 { margin-top: 0; text-align: center; }
+.account #sidebar { align-self: start; background: #0f5a23; padding: 1.1rem; }
+.account #sidebar blockquote { margin: 0; }
+.account #notice { font-size: 1rem; }
+.account #advisors { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; padding: 0; list-style: none; }
+.account #advisors a { display: inline-block; padding: .15rem 0; }
+.account #advisors img { margin-right: .25rem; }
+.account #oracle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--pad);
+  padding: 1.4rem;
+  background: #0f5a23;
+  border: .25rem double #eed18c;
+  color: #fffdf4;
+}
+.account #oracle h2 { margin-top: 0; }
+.account #oracle ul { margin-block: .6rem; padding-left: 1.3rem; }
+.account #oracle blockquote { font-size: .95rem; margin-bottom: 0; }
+.account > p:has(a img) { display: flow-root; }
+.account > p > a img { float: left; margin: .3rem 1rem .25rem 0; outline: 1px solid; }
+.account figure { margin: 1rem auto; }
+.account figure > img { display: block; margin: 0 auto .45rem; }
+.account figcaption { text-align: center; font-size: .95rem; }
+.oracle[data-part="credits"] figure { float: right; margin: 0 0 1rem 1rem; }
+@media (max-width: 46rem) {
+  .account #introduction { display: block; }
+  .account #sidebar { margin-top: 1.4rem; }
+  .account #oracle { flex-direction: column; padding: 1rem; }
+  .account #oracle img { width: 7rem; }
+  .account blockquote img, .oracle[data-part="credits"] figure { display: block; float: none; margin: 0 auto 1rem; }
+}

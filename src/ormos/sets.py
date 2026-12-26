@@ -19,8 +19,10 @@ if TYPE_CHECKING:
     from .site import Site
 
 
-OASIS_ROUTE = f"{SETS_ROUTE}/mirage/minisite/oasis"
-OASIS_TITLE = "Mirage: Oasis"
+SET_MINISITES = {
+    f"{SETS_ROUTE}/mirage/minisite/oasis": ("Mirage: Oasis", "oasis.html"),
+    f"{SETS_ROUTE}/visions/minisite/oracle": ("Visions: The Oracle", "oracle.html"),
+}
 
 
 def _check_url(url: str) -> None:
@@ -281,8 +283,9 @@ class SetCollection:
                 self.releases[index + 1] if index + 1 < len(self.releases) else None
             )
             for page in item.pages:
-                if page.path == OASIS_ROUTE or page.path.startswith(f"{OASIS_ROUTE}/"):
-                    template, root, title = "oasis.html", OASIS_ROUTE, OASIS_TITLE
+                for root, (title, template) in SET_MINISITES.items():
+                    if page.path == root or page.path.startswith(f"{root}/"):
+                        break
                 else:
                     template, root, title = "set.html", item.path, item.title
                 if page.path != root:

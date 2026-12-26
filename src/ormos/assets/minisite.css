@@ -1,0 +1,40 @@
+:is(.oasis, .oracle) > nav, :is(.oasis, .oracle) > footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  align-items: center;
+  padding-block: 1rem;
+  font-size: .94rem;
+}
+:is(.oasis, .oracle) > nav a:first-child { margin-right: auto; }
+:is(.oasis, .oracle) > nav a[aria-current] { color: var(--ink); font-weight: 600; text-decoration: none; }
+:is(.oasis, .oracle) > footer { justify-content: space-between; }
+
+/* Both sites use the period card text and illustrations. */
+:is(.novel, .account) figure[id^="card-"] {
+  color: white;
+  background: #50351e;
+  border: .18rem double #e2cea8;
+  width: 14rem;
+  max-width: 100%;
+  padding: .5rem;
+  font: .95rem/1.4 var(--serif);
+  text-align: left;
+}
+#card-green { background: #164021; }
+#card-blue { background: #143c72; }
+#card-red { background: #731916; }
+#card-black { background: #151316; }
+#card-white { background: #dbc49d; color: #24190a; }
+#card-gold { background: #d7a944; color: #261404; }
+figure[id^="card-"] div:has(span) { display: flex; align-items: center; justify-content: space-between; gap: .2rem; }
+figure[id^="card-"] span + span { flex-shrink: 0; font-weight: 700; }
+figure[id^="card-"] div:first-child { margin-bottom: .3rem; font-weight: 700; }
+figure[id^="card-"] div:nth-last-child(2) { margin-block: .4rem; padding: .4rem; background: #f6ecd7; color: #221904; font-size: .85rem; }
+figure[id^="card-"] div:last-child span:first-child { font-size: .73rem; }
+figure[id^="card-"] div img { display: inline; margin: 0; }
+
+@media (max-width: 46rem) {
+  :is(.oasis, .oracle) > nav { gap: .6rem 1rem; justify-content: center; }
+  :is(.oasis, .oracle) > nav a:first-child { margin: 0; }
+}
