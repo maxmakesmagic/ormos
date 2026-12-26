@@ -26,6 +26,30 @@ main:has(.product-index, .product-hub) { width: min(100% - 2.5rem, 68rem); }
 .product-hub { max-width: 63.75rem; margin: auto; }
 .product-hub .article-body, .product-hub > footer { max-width: 72ch; margin: 1.75rem auto; }
 .product-hub > footer { border-top: 1px solid var(--line); padding-top: 1rem; }
+.product-hub .article-body:has(> .illustrated-story) { max-width: calc(72ch + 160px + 2rem); }
+.illustrated-story {
+  display: grid; grid-template-columns: 160px minmax(0, 1fr); grid-template-rows: auto 1fr;
+  gap: 1.25rem 2rem;
+}
+.illustrated-story > :first-child { text-align: center; font: .8rem/1.6 var(--sans); }
+.illustrated-story > :last-child { grid-column: 2; grid-row: 1 / -1; }
+.illustrated-story > div > :first-child { margin-top: 0; }
+.illustrated-story > div > :last-child { margin-bottom: 0; }
+.illustrated-story figure img { display: block; margin-inline: auto; }
+.story-art { display: grid; align-content: start; justify-items: center; gap: 1rem; }
+.story-art figure {
+  width: min(100%, 160px); margin: 0; padding-block: 15px;
+  background:
+    url("https://i.ormos.uk/7a/f1/7af1d09b1cd40933fad8e36bad9f4cb3a0daeacc5c2097f256930553e2e724e7.jpg") top / 100% 15px no-repeat,
+    url("https://i.ormos.uk/82/20/822062c8eccd894fc75ef5c8b4ae9f73fda8fe44bee4a14df67657b42648a7a1.jpg") bottom / 100% 15px no-repeat;
+  background-color: var(--paper); background-blend-mode: multiply;
+}
+.story-art figcaption { text-align: center; font: 600 .85rem/1.6 var(--sans); background: silver; }
+@media (max-width: 42rem) {
+  .illustrated-story { display: flex; flex-direction: column; }
+  .illustrated-story > :first-child { order: 1; }
+  .story-art { grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr)); gap: .5rem; }
+}
 .product-banner { display: block; width: 100%; height: auto; max-height: 24rem; object-fit: cover; object-position: top; }
 .product-related { border-bottom: 1px solid var(--line); padding-block: 1rem; }
 .product-related h2 { font-size: 1.25rem; margin: 0 0 .35rem; }
