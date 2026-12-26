@@ -42,14 +42,6 @@ archive_source:
   captured_at: '2022-05-26 02:03:05+00'
   template: drupal
   sha256: 60c40e8eabfdf3c10da5e78b972b4d4897d22dbb8813b5c56e15e4fea6aa2ee8
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 6
 ---
 Thanks to tournament organizer Mark Morimoto for the decklists. Each decklist shows the Sealed Deck the player built for the Swiss rounds. Finish information includes Top 8 performance.
 
@@ -663,16 +655,30 @@ Thanks to tournament organizer Mark Morimoto for the decklists. Each decklist sh
 
   
 
-#### Scott Lopez
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Spelltithe Enforcer](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelltithe%5D+%5BEnforcer%5D) 1 [Tin Street Hooligan](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTin%5D+%5BStreet%5D+%5BHooligan%5D) 1 [Souls of the Faultless](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSouls%5D+%5Bof%5D+%5Bthe%5D+%5BFaultless%5D) 1 [Thundersong Trumpeter](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundersong%5D+%5BTrumpeter%5D) 1 [Ghost Warden](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BWarden%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Golgari Guildmage](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 1 [Mourning Thrull](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMourning%5D+%5BThrull%5D) 1 [Stinkweed Imp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Viashino Fangtail](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D) 1
+<section class="archive-deck" id="scott_lopez">
+<h2>Scott Lopez</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelltithe%5D+%5BEnforcer%5D">Spelltithe Enforcer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTin%5D+%5BStreet%5D+%5BHooligan%5D">Tin Street Hooligan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSouls%5D+%5Bof%5D+%5Bthe%5D+%5BFaultless%5D">Souls of the Faultless</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundersong%5D+%5BTrumpeter%5D">Thundersong Trumpeter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BWarden%5D">Ghost Warden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D">Golgari Rotwurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D">Golgari Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMourning%5D+%5BThrull%5D">Mourning Thrull</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D">Viashino Fangtail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D">Courier Hawk</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

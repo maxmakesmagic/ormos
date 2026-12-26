@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-06-25 20:30:54+00'
   template: drupal
   sha256: a9111078a5f13417548afe8812e7a0dce2183b9261318e7dc80c8b0daedb0bf7
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Decklists](#decklists)
 
@@ -991,34 +983,66 @@ render_recovery:
 </div>
 </section>
 
-#### tinkersparadise (5-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Goldspan Dragon](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldspan%5D+%5BDragon%5D) 4 [Hinata, Dawn-Crowned](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinata,%5D+%5BDawn-Crowned%5D) 
-
-##### Sorcery (4)
-
-4 [Expressive Iteration](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpressive%5D+%5BIteration%5D) 
-
-##### Instant (26)
-
-1 [Dragon's Fire](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFire%5D) 4 [Flame-Blessed Bolt](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Blessed%5D+%5BBolt%5D) 4 [Jwari Disruption](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJwari%5D+%5BDisruption%5D) 4 [Magma Opus](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BOpus%5D) 2 [Make Disappear](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMake%5D+%5BDisappear%5D) 3 [March of Swirling Mist](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5BSwirling%5D+%5BMist%5D) 2 [Negate](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Spikefield Hazard](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikefield%5D+%5BHazard%5D) 2 [Valorous Stance](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 2 [Voltage Surge](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltage%5D+%5BSurge%5D) 
-
-##### Land (22)
-
-4 [Deserted Beach](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeserted%5D+%5BBeach%5D) 4 [Frostboil Snarl](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostboil%5D+%5BSnarl%5D) 4 [Furycalm Snarl](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurycalm%5D+%5BSnarl%5D) 2 [Island](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Sundown Pass](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundown%5D+%5BPass%5D) 4 [Xander's Lounge](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXander%5D+%5BLounge%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Dragon's Fire](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFire%5D) 2 [Voltage Surge](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltage%5D+%5BSurge%5D) 2 [Archon of Emeria](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchon%5D+%5Bof%5D+%5BEmeria%5D) 1 [Behold the Multiverse](https://web.archive.org/web/20220620000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBehold%5D+%5Bthe%5D+%5BMultiverse%5D) 2
+<section class="archive-deck" data-deck id="tinkersparadise_-">
+<h2>tinkersparadise (5-0)</h2>
+<div class="archive-note"><p>The capture includes 9 of the 15 sideboard cards.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldspan%5D+%5BDragon%5D">Goldspan Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinata,%5D+%5BDawn-Crowned%5D">Hinata, Dawn-Crowned</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpressive%5D+%5BIteration%5D">Expressive Iteration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (26)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFire%5D">Dragon's Fire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Blessed%5D+%5BBolt%5D">Flame-Blessed Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJwari%5D+%5BDisruption%5D">Jwari Disruption</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BOpus%5D">Magma Opus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMake%5D+%5BDisappear%5D">Make Disappear</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5BSwirling%5D+%5BMist%5D">March of Swirling Mist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikefield%5D+%5BHazard%5D">Spikefield Hazard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D">Valorous Stance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltage%5D+%5BSurge%5D">Voltage Surge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeserted%5D+%5BBeach%5D">Deserted Beach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostboil%5D+%5BSnarl%5D">Frostboil Snarl</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurycalm%5D+%5BSnarl%5D">Furycalm Snarl</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundown%5D+%5BPass%5D">Sundown Pass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BXander%5D+%5BLounge%5D">Xander's Lounge</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (9)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFire%5D">Dragon's Fire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltage%5D+%5BSurge%5D">Voltage Surge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchon%5D+%5Bof%5D+%5BEmeria%5D">Archon of Emeria</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBehold%5D+%5Bthe%5D+%5BMultiverse%5D">Behold the Multiverse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D">Disdainful Stroke</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

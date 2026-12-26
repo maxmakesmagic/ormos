@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2021-10-23 05:09:41+00'
   template: drupal
   sha256: 6ff25ae4e69d4241ec1489f216099323c342b2cadb3165e61defc184508dc2da
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 5
 ---
 ## top 8 bracket
 
@@ -702,28 +694,80 @@ Vazdru, 2-0
 </div>
 </section>
 
-#### Naoto (5th Place)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-1 [Garruk Wildspeaker](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 1 [Jace Beleren](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BBeleren%5D) 1 [Jace, the Mind Sculptor](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5Bthe%5D+%5BMind%5D+%5BSculptor%5D) 
-
-##### Creature (28)
-
-1 [Aquamoeba](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D) 1 [Arrogant Wurm](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 1 [Basking Rootwalla](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 1 [Birds of Paradise](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 1 [Bloodbraid Elf](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodbraid%5D+%5BElf%5D) 1 [Fauna Shaman](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFauna%5D+%5BShaman%5D) 1 [Flametongue Kavu](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D) 1 [Glen Elendra Archmage](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlen%5D+%5BElendra%5D+%5BArchmage%5D) 1 [Grim Lavamancer](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 1 [Kitchen Finks](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 1 [Lorescale Coatl](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLorescale%5D+%5BCoatl%5D) 1 [Lotus Cobra](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BCobra%5D) 1 [Masticore](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 1 [Mulldrifter](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 1 [Noble Hierarch](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BHierarch%5D) 1 [Quirion Dryad](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BDryad%5D) 1 [Reckless Wurm](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Sower of Temptation](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSower%5D+%5Bof%5D+%5BTemptation%5D) 1 [Tarmogoyf](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 1 [Trinket Mage](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 1 [Trygon Predator](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D) 1 [Vendilion Clique](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendilion%5D+%5BClique%5D) 1 [Vengevine](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengevine%5D) 1 [Venser, Shaper Savant](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D) 1 [Wild Mongrel](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 1 [Wonder](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWonder%5D) 
-
-##### Sorcery (7)
-
-1 [Ancestral Vision](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BVision%5D) 1 [Capture of Jingzhou](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapture%5D+%5Bof%5D+%5BJingzhou%5D) 1 [Careful Study](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 1 [Deep Analysis](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 1 [Ponder](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 1 [Roar of the Wurm](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 1 [Temporal Manipulation](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BManipulation%5D) 
-
-##### Instant (18)
-
-1 [Brainstorm](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Burst Lightning](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D) 1 [Circular Logic](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 1 [Counterspell](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 1 [Cryptic Command](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BCommand%5D) 1 [Fact or Fiction](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 1 [Fiery Temper](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Force of Will](https://web.archive.org/web/20100903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D)
+<section class="archive-deck" id="naoto_th_place">
+<h2>Naoto (5th Place)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (46)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D">Garruk Wildspeaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BBeleren%5D">Jace Beleren</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5Bthe%5D+%5BMind%5D+%5BSculptor%5D">Jace, the Mind Sculptor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D">Aquamoeba</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D">Arrogant Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D">Basking Rootwalla</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodbraid%5D+%5BElf%5D">Bloodbraid Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFauna%5D+%5BShaman%5D">Fauna Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D">Flametongue Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlen%5D+%5BElendra%5D+%5BArchmage%5D">Glen Elendra Archmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D">Grim Lavamancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D">Kitchen Finks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLorescale%5D+%5BCoatl%5D">Lorescale Coatl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BCobra%5D">Lotus Cobra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D">Masticore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D">Mulldrifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D">Ninja of the Deep Hours</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BHierarch%5D">Noble Hierarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BDryad%5D">Quirion Dryad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D">Reckless Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSower%5D+%5Bof%5D+%5BTemptation%5D">Sower of Temptation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D">Tarmogoyf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D">Trinket Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D">Trygon Predator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendilion%5D+%5BClique%5D">Vendilion Clique</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengevine%5D">Vengevine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D">Venser, Shaper Savant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D">Wild Mongrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWonder%5D">Wonder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BVision%5D">Ancestral Vision</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapture%5D+%5Bof%5D+%5BJingzhou%5D">Capture of Jingzhou</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D">Careful Study</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D">Deep Analysis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D">Roar of the Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BManipulation%5D">Temporal Manipulation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5BLightning%5D">Burst Lightning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D">Circular Logic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BCommand%5D">Cryptic Command</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D">Fact or Fiction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D">Force of Will</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

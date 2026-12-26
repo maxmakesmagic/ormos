@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-01-21 16:42:45+00'
   template: drupal
   sha256: a9cb83be5a204fc4b5274768ffb4bd35398681730a710bb47ca245821e8c73ac
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 16
 ---
 <section class="archive-deck" data-deck id="mushwars_-">
 <h2>mushwars (4-0)</h2>
@@ -1049,32 +1041,50 @@ render_recovery:
 </div>
 </section>
 
-#### manu\_chao (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Sorin Markov](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin%5D+%5BMarkov%5D) 
-
-##### Creature (3)
-
-3 [Sphinx of Jwar Isle](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BJwar%5D+%5BIsle%5D) 
-
-##### Sorcery (9)
-
-3 [Cruel Ultimatum](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BUltimatum%5D) 3 [Divination](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 3 [Earthquake](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthquake%5D) 
-
-##### Instant (16)
-
-3 [Essence Scatter](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 3 [Flashfreeze](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfreeze%5D) 4 [Lightning Bolt](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Negate](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 4 [Terminate](https://web.archive.org/web/20091214000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### Artifact (4)
-
-4
+<section class="archive-deck" id="manu_chao_-">
+<h2>manu_chao (3-1)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (34)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin%5D+%5BMarkov%5D">Sorin Markov</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BJwar%5D+%5BIsle%5D">Sphinx of Jwar Isle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BUltimatum%5D">Cruel Ultimatum</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D">Divination</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthquake%5D">Earthquake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D">Essence Scatter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfreeze%5D">Flashfreeze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D">Terminate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BCapsule%5D">Courier's Capsule</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -42,14 +42,6 @@ archive_source:
   captured_at: '2022-01-18 18:05:58+00'
   template: drupal
   sha256: c04fab02925f72f47eaa0f90a6728a031a014b998ddf6becbf81fdf6b5d8228d
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 [Top 8 Coverage](/en/articles/event-coverage/undated/parker-perfect) [Day 1 Coverage](/en/articles/event-coverage/2012/03-03-grand-prix-lille-day-1-blog) 
 
@@ -1167,20 +1159,27 @@ As requested on the Cover-It-Live-stream: two more bonus decklists! By popular d
 
 Nassif's list (designed by Sylvain Lauriol) is very similar to Mark Dictus' Zombie deck, which was featured yesterday. There are a few small differences, however. Firstly, Nassif has [Vault Skirge](https://web.archive.org/web/20120303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge) where Dictus has [Fume Spitter](https://web.archive.org/web/20120303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fume+Spitter). Secondly, Nassif has extra lands along with additional copies of the fearsome [Lashwrithe](https://web.archive.org/web/20120303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lashwrithe) and [Phyrexian Obliterator](https://web.archive.org/web/20120303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Obliterator), where Dictus has reactive cards in [Liliana of the Veil](https://web.archive.org/web/20120303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) and [Ratchet Bomb](https://web.archive.org/web/20120303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratchet+Bomb). And finally, Nassif has extra [Sword of War and Peace](https://web.archive.org/web/20120303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+War+and+Peace) instead of Dictus' [Cemetery Reaper](https://web.archive.org/web/20120303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cemetery+Reaper)s. The prospect of suiting up a [Vault Skirge](https://web.archive.org/web/20120303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vault+Skirge) with [Sword of War and Peace](https://web.archive.org/web/20120303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+War+and+Peace) is pretty exciting. With Nassif having overtaken Dictus in the standings, it is very well possible that the above card choices will become the standard for Mono Black zombies in the future.
 
-#### Robert van Medevoort (Mono Green Aggro)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (5)
-
-3 [Garruk Relentless](https://web.archive.org/web/20120303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 2 [Garruk, Primal Hunter](https://web.archive.org/web/20120303000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk,%5D+%5BPrimal%5D+%5BHunter%5D) 
-
-##### Creature (24)
-
-1
+<section class="archive-deck" id="robert_van_medevoort_mono_green_aggro">
+<h2>Robert van Medevoort (Mono Green Aggro)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (6)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D">Garruk Relentless</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk,%5D+%5BPrimal%5D+%5BHunter%5D">Garruk, Primal Hunter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D">Acidic Slime</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

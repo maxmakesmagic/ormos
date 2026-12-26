@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-01-28 11:29:57+00'
   template: drupal
   sha256: 89fae710725dce050ab2dac413436bf9f4c4bd6526f10231d0f6b2d54ef97187
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 15
 ---
 <section class="archive-deck" data-deck id="antzzzonalog_-">
 <h2>AntzzzOnALog (5-0)</h2>
@@ -1060,42 +1052,77 @@ render_recovery:
 </div>
 </section>
 
-#### criptyc91 (3-2)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BSun%5D+%5BChampion%5D) 1 [Vraska the Unseen](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5Bthe%5D+%5BUnseen%5D) 
-
-##### Creature (18)
-
-2 [Archangel of Thune](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BThune%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 2 [Obzedat, Ghost Council](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObzedat,%5D+%5BGhost%5D+%5BCouncil%5D) 2 [Polukranos, World Eater](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 4 [Scavenging Ooze](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenging%5D+%5BOoze%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 
-
-##### Sorcery (5)
-
-1 [Read the Bones](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 4 [Thoughtseize](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Instant (8)
-
-4 [Abrupt Decay](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D) 4 [Hero's Downfall](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Enchantment (1)
-
-1 [Underworld Connections](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BConnections%5D) 
-
-##### Land (25)
-
-3 [Forest](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Godless Shrine](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Golgari Guildgate](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D) 4 [Overgrown Tomb](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 3 [Swamp](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Temple Garden](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Temple of Plenty](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 4 [Temple of Silence](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Underworld Connections](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BConnections%5D) 1 [Dark Betrayal](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBetrayal%5D) 2 [Doom Blade](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 3 [Duress](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Golgari Charm](https://web.archive.org/web/20140411000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BCharm%5D) 3
+<section class="archive-deck" data-deck id="criptyc_-">
+<h2>criptyc91 (3-2)</h2>
+<div class="archive-note"><p>The capture includes 10 of the 15 sideboard cards.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BSun%5D+%5BChampion%5D">Elspeth, Sun's Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5Bthe%5D+%5BUnseen%5D">Vraska the Unseen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BThune%5D">Archangel of Thune</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObzedat,%5D+%5BGhost%5D+%5BCouncil%5D">Obzedat, Ghost Council</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D">Polukranos, World Eater</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenging%5D+%5BOoze%5D">Scavenging Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D">Read the Bones</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D">Abrupt Decay</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BConnections%5D">Underworld Connections</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D">Golgari Guildgate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D">Temple of Plenty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D">Temple of Silence</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (10)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BConnections%5D">Underworld Connections</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBetrayal%5D">Dark Betrayal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BCharm%5D">Golgari Charm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-08-17 20:04:32+00'
   template: drupal
   sha256: 80633dcc97bc2ad97ea946d98c3a018090788e7124056922303b7f0b1615171e
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 16
 ---
 <section class="archive-deck" data-deck id="ceikzm_-">
 <h2>ceik0zm0 (4-0)</h2>
@@ -1055,20 +1047,29 @@ render_recovery:
 </div>
 </section>
 
-#### hanekin (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Garruk Relentless](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 
-
-##### Creature (14)
-
-4 [Dawntreader Elk](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 3 [Evil Twin](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvil%5D+%5BTwin%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 3
+<section class="archive-deck" id="hanekin_-">
+<h2>hanekin (3-1)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (18)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D">Garruk Relentless</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D">Dawntreader Elk</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvil%5D+%5BTwin%5D">Evil Twin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D">Strangleroot Geist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D">Vorapede</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -76,14 +76,6 @@ archive_source:
   captured_at: '2022-05-28 06:45:38+00'
   template: drupal
   sha256: cb7e6daf014cd3235ab148db570ca0e11ee80e7761a4e1b120fb300017e1091b
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 18
 ---
 Summer means different things to different people. For some, it's a herald of adventure, of long days and gorgeous nights. For others, it might mean evenings with the barbeque, getting that infamous burger of yours just right. But for many of you this year, it highlights something else entirely: Modern season!
 
@@ -1187,12 +1179,7 @@ As we've seen, Modern has some pretty cool stuff going on—and there's plenty m
 </div>
 </section>
 
-#### Tony Youssef's Black Heartbeat
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="tony_youssefs_black_heartbeat">
+<h2>Tony Youssef's Black Heartbeat</h2>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

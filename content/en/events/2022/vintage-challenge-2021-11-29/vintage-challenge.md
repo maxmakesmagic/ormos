@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-01-22 15:38:49+00'
   template: drupal
   sha256: bcfb4ab5484d4abc6f13dbe8577c4042d6e1bd5521adcd0877fff6122815fa66
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 10
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -901,28 +893,53 @@ render_recovery:
 </div>
 </section>
 
-#### Ozymandias17 (10th Place)
-
-##### Vintage Challenge #12359644 on 11/28/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-1 [Narset, Parter of Veils](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset,%5D+%5BParter%5D+%5Bof%5D+%5BVeils%5D) 3 [Oko, Thief of Crowns](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko,%5D+%5BThief%5D+%5Bof%5D+%5BCrowns%5D) 
-
-##### Creature (16)
-
-4 [Collector Ouphe](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollector%5D+%5BOuphe%5D) 4 [Deathrite Shaman](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 3 [Endurance](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndurance%5D) 3 [Leovold, Emissary of Trest](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeovold,%5D+%5BEmissary%5D+%5Bof%5D+%5BTrest%5D) 2 [Tarmogoyf](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 
-
-##### Sorcery (4)
-
-1 [Demonic Tutor](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 1 [Gitaxian Probe](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 1 [Ponder](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 1 [Time Walk](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BWalk%5D) 
-
-##### Instant (15)
-
-1 [Ancestral Recall](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BRecall%5D) 2 [Assassin's Trophy](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassin%5D+%5BTrophy%5D) 1 [Brainstorm](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 3 [Flusterstorm](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 1 [Force of Negation](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 2 [Force of Vigor](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BVigor%5D) 4 [Force of Will](https://web.archive.org/web/20211129000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 1
+<section class="archive-deck" id="ozymandias_th_place">
+<h2>Ozymandias17 (10th Place)</h2>
+<p class="archive-deck-subtitle">Vintage Challenge #12359644 on 11/28/2021</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (38)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset,%5D+%5BParter%5D+%5Bof%5D+%5BVeils%5D">Narset, Parter of Veils</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOko,%5D+%5BThief%5D+%5Bof%5D+%5BCrowns%5D">Oko, Thief of Crowns</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollector%5D+%5BOuphe%5D">Collector Ouphe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D">Deathrite Shaman</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndurance%5D">Endurance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeovold,%5D+%5BEmissary%5D+%5Bof%5D+%5BTrest%5D">Leovold, Emissary of Trest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D">Tarmogoyf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D">Demonic Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D">Gitaxian Probe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BWalk%5D">Time Walk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BRecall%5D">Ancestral Recall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassin%5D+%5BTrophy%5D">Assassin's Trophy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D">Flusterstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D">Force of Negation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BVigor%5D">Force of Vigor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D">Force of Will</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

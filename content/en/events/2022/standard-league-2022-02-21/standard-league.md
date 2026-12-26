@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-05-17 00:12:31+00'
   template: drupal
   sha256: 0f821654048c07c59116308354b115100de0ac4fb443879a34f8e54437d29afb
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Decklists](#decklists)
 
@@ -956,40 +948,76 @@ render_recovery:
 </div>
 </section>
 
-#### LukasDusek (5-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (6)
-
-2 [Kaito Shizuki](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaito%5D+%5BShizuki%5D) 2 [Teferi, Who Slows the Sunset](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BWho%5D+%5BSlows%5D+%5Bthe%5D+%5BSunset%5D) 2 [The Wandering Emperor](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BWandering%5D+%5BEmperor%5D) 
-
-##### Creature (3)
-
-2 [Iymrith, Desert Doom](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIymrith,%5D+%5BDesert%5D+%5BDoom%5D) 1 [Legion Angel](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BAngel%5D) 
-
-##### Sorcery (5)
-
-4 [Doomskar](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomskar%5D) 1 [Starnheim Unleashed](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarnheim%5D+%5BUnleashed%5D) 
-
-##### Instant (15)
-
-2 [Disdainful Stroke](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Jwari Disruption](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJwari%5D+%5BDisruption%5D) 2 [March of Otherworldly Light](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5BOtherworldly%5D+%5BLight%5D) 2 [Memory Deluge](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BDeluge%5D) 3 [Negate](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 4 [Vanishing Verse](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanishing%5D+%5BVerse%5D) 
-
-##### Artifact (3)
-
-2 [Reckoner Bankbuster](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckoner%5D+%5BBankbuster%5D) 1 [The Celestus](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BCelestus%5D) 
-
-##### Enchantment (4)
-
-4 [Wedding Announcement](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWedding%5D+%5BAnnouncement%5D) 
-
-##### Land (24)
-
-2 [Brightclimb Pathway](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightclimb%5D+%5BPathway%5D) 2 [Cave of the Frost Dragon](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCave%5D+%5Bof%5D+%5Bthe%5D+%5BFrost%5D+%5BDragon%5D) 2 [Clearwater Pathway](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClearwater%5D+%5BPathway%5D) 4 [Deserted Beach](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeserted%5D+%5BBeach%5D) 1 [Eiganjo, Seat of the Empire](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo,%5D+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BEmpire%5D) 4 [Hengegate Pathway](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHengegate%5D+%5BPathway%5D) 1 [Island](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Otawara, Soaring City](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtawara,%5D+%5BSoaring%5D+%5BCity%5D) 1 [Plains](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Shattered Sanctum](https://web.archive.org/web/20220221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattered%5D+%5BSanctum%5D) 2
+<section class="archive-deck" id="lukasdusek_-">
+<h2>LukasDusek (5-0)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (59)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaito%5D+%5BShizuki%5D">Kaito Shizuki</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BWho%5D+%5BSlows%5D+%5Bthe%5D+%5BSunset%5D">Teferi, Who Slows the Sunset</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BWandering%5D+%5BEmperor%5D">The Wandering Emperor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIymrith,%5D+%5BDesert%5D+%5BDoom%5D">Iymrith, Desert Doom</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BAngel%5D">Legion Angel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomskar%5D">Doomskar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarnheim%5D+%5BUnleashed%5D">Starnheim Unleashed</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D">Disdainful Stroke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJwari%5D+%5BDisruption%5D">Jwari Disruption</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5BOtherworldly%5D+%5BLight%5D">March of Otherworldly Light</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BDeluge%5D">Memory Deluge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanishing%5D+%5BVerse%5D">Vanishing Verse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckoner%5D+%5BBankbuster%5D">Reckoner Bankbuster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BCelestus%5D">The Celestus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWedding%5D+%5BAnnouncement%5D">Wedding Announcement</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightclimb%5D+%5BPathway%5D">Brightclimb Pathway</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCave%5D+%5Bof%5D+%5Bthe%5D+%5BFrost%5D+%5BDragon%5D">Cave of the Frost Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClearwater%5D+%5BPathway%5D">Clearwater Pathway</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeserted%5D+%5BBeach%5D">Deserted Beach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo,%5D+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BEmpire%5D">Eiganjo, Seat of the Empire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHengegate%5D+%5BPathway%5D">Hengegate Pathway</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtawara,%5D+%5BSoaring%5D+%5BCity%5D">Otawara, Soaring City</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattered%5D+%5BSanctum%5D">Shattered Sanctum</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShipwreck%5D+%5BMarsh%5D">Shipwreck Marsh</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

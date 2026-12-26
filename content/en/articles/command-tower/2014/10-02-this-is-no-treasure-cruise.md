@@ -50,13 +50,6 @@ archive_source:
   template: drupal
   sha256: f6f49ee27d256ec6bf4a263c310d440c4e075b87ae52057ab139cd6588b8afbd
 render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 4
 - code: unsupported_link
   element: a
   target: mailto:commandtowerstybs@gmail.com
@@ -64,6 +57,15 @@ render_recovery:
   labels:
   - Feedback via email
   occurrences: 1
+deck_sources:
+- capture_id: 270861
+  url: http://magic.wizards.com/en/articles/archive/ct/no-treasure-cruise
+  wayback_url: https://web.archive.org/web/20141105034402id_/http://magic.wizards.com/en/articles/archive/ct/no-treasure-cruise
+  captured_at: '2014-11-05 03:44:02+00'
+  sha256: 3f7578f8b99b2e85698d9ba5f77599c63daa4b00ed7de6a9d53d3d2b111fe053
+incomplete_deck_download_links:
+- deck: 2
+  wayback_url: https://web.archive.org/web/20141002000000/http://magic.wizards.com/en/decklist/?n=Bobby%27s%20Xira%20Arien
 ---
 When *Return to Ravnica* rolled around I was annoyed: It wasn't until *Gatecrash* that I could celebrate the return of my guild, the Boros. Learning about *Khans of Tarkir* and taking [the clan quiz](https://web.archive.org/web/20141002000000/http://promos.wizards.com/chooseyourclan/) confirmed I had a new group of heroes to play as: the Abzan.
 
@@ -251,27 +253,121 @@ Lands are great, and my Xira deck is based around churning the lands out as fast
 
 My absolute favorite card-generating card in the deck is [Deathreap Ritual](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathreap+Ritual). I believe it is common knowledge that creatures will die in a Commander game, which means this morbid card will continue to draw me cards. It works incredibly well with [Grim Backwoods](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grim+Backwoods) or [Perilous Forays](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Forays), which turn my little land-ramp guys into cards, which in turn generates more cards.
 
-#### Bobby's Xira Arien
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141002000000/http://magic.wizards.com/en/decklist/?n=Bobby%27s%20Xira%20Arien)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-COMMANDER: Xira Arien
-
-0 Cards
-
-0 Cards
-
-0 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Xira+Arien)
-
-[Deal Another Hand](https://web.archive.org/web/20141002000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="bobbys_xira_arien">
+<h2>Bobby's Xira Arien</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (99)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Chandra%2BAblaze">Chandra Ablaze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Liliana%2BVess">Liliana Vess</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sorin%2BMarkov">Sorin Markov</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Vraska%2Bthe%2BUnseen">Vraska the Unseen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Burnished%2BHart">Burnished Hart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Civic%2BWayfinder">Civic Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dawntreader%2BElk">Dawntreader Elk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Diligent%2BFarmhand">Diligent Farmhand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Eternal%2BWitness">Eternal Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Farhaven%2BElf">Farhaven Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Fertilid">Fertilid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Frontier%2BGuide">Frontier Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Maga%252C%2BTraitor%2Bto%2BMortals">Maga, Traitor to Mortals</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mistcutter%2BHydra">Mistcutter Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ondu%2BGiant">Ondu Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Quirion%2BTrailblazer">Quirion Trailblazer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sakura-Tribe%2BElder">Sakura-Tribe Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Seedguide%2BAsh">Seedguide Ash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Silverglade%2BElemental">Silverglade Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Skullmulcher">Skullmulcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Solemn%2BSimulacrum">Solemn Simulacrum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sylvan%2BRanger">Sylvan Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Viridian%2BEmissary">Viridian Emissary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wood%2BElves">Wood Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Yavimaya%2BDryad">Yavimaya Dryad</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banefire">Banefire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Black%2BSun%2527s%2BZenith">Black Sun's Zenith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Boundless%2BRealms">Boundless Realms</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bramblecrush">Bramblecrush</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Clan%2BDefiance">Clan Defiance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cultivate">Cultivate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Devil%2527s%2BPlay">Devil's Play</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Exsanguinate">Exsanguinate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Fade%2Binto%2BAntiquity">Fade into Antiquity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gaze%2Bof%2BGranite">Gaze of Granite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Grim%2BFlowering">Grim Flowering</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Harmonize">Harmonize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kodama%2527s%2BReach">Kodama's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lavalanche">Lavalanche</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Molten%2BDisaster">Molten Disaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nissa%2527s%2BExpedition">Nissa's Expedition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Profane%2BCommand">Profane Command</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rakdos%2527s%2BReturn">Rakdos's Return</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Red%2BSun%2527s%2BZenith">Red Sun's Zenith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Reforge%2Bthe%2BSoul">Reforge the Soul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Savage%2BTwister">Savage Twister</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Toil%2Bto%2BRenown">Toil to Renown</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Treasured%2BFind">Treasured Find</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Violent%2BUltimatum">Violent Ultimatum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Comet%2BStorm">Comet Storm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Deglamer">Deglamer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Krosan%2BGrip">Krosan Grip</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Reverberate">Reverberate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Suffer%2Bthe%2BPast">Suffer the Past</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Volcanic%2BGeyser">Volcanic Geyser</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Deathreap%2BRitual">Deathreap Ritual</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dictate%2Bof%2BKarametra">Dictate of Karametra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BReflection">Mana Reflection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Perilous%2BForays">Perilous Forays</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Primeval%2BBounty">Primeval Bounty</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (39)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Boseiju%252C%2BWho%2BShelters%2BAll">Boseiju, Who Shelters All</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Grim%2BBackwoods">Grim Backwoods</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kessig%2BWolf%2BRun">Kessig Wolf Run</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lavaclaw%2BReaches">Lavaclaw Reaches</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Commander</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Xira+Arien">Xira Arien</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 For two-thirds of the colors of the Abzan Houses, Andrew and Bobby covered a lot of the bases. [Deathreap Ritual](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathreap+Ritual), [Fecundity](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fecundity), and similar effects that key off destruction and death work wonders with decks that can abuse them.
 

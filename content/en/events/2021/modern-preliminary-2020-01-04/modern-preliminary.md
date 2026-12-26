@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-12-08 04:41:49+00'
   template: drupal
   sha256: 582376968226c4e95586bd47124a3d3b6181865c29de023f058ba03fb0e06ee6
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -951,42 +943,79 @@ render_recovery:
 </div>
 </section>
 
-#### Theo\_Jung (3-2)
-
-##### Modern Preliminary #12061212 on 01/03/2020
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (6)
-
-4 [Karn, the Great Creator](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn,%5D+%5Bthe%5D+%5BGreat%5D+%5BCreator%5D) 2 [Ugin, the Ineffable](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BIneffable%5D) 
-
-##### Creature (16)
-
-1 [Endbringer](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndbringer%5D) 1 [Hangarback Walker](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 4 [Matter Reshaper](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatter%5D+%5BReshaper%5D) 4 [Reality Smasher](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D) 4 [Thought-Knot Seer](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 2 [Walking Ballista](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D) 
-
-##### Sorcery (1)
-
-1 [All Is Dust](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAll%5D+%5BIs%5D+%5BDust%5D) 
-
-##### Instant (4)
-
-2 [Dismember](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 2 [Warping Wail](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarping%5D+%5BWail%5D) 
-
-##### Artifact (9)
-
-4 [Chalice of the Void](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChalice%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 4 [Expedition Map](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BMap%5D) 1 [Mind Stone](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 
-
-##### Land (24)
-
-2 [Blast Zone](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlast%5D+%5BZone%5D) 1 [Cavern of Souls](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 4 [Eldrazi Temple](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BTemple%5D) 1 [Ghost Quarter](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 1 [Scavenger Grounds](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D) 1 [Tectonic Edge](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BEdge%5D) 4 [Urza's Mine](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Urza's Tower](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 2 [Wastes](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWastes%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Walking Ballista](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D) 1 [Dismember](https://web.archive.org/web/20200104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 1
+<section class="archive-deck" data-deck id="theo_jung_-">
+<h2>Theo_Jung (3-2)</h2>
+<p class="archive-deck-subtitle">Modern Preliminary #12061212 on 01/03/2020</p>
+<div class="archive-note"><p>The capture includes 3 of the 15 sideboard cards.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarn,%5D+%5Bthe%5D+%5BGreat%5D+%5BCreator%5D">Karn, the Great Creator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BIneffable%5D">Ugin, the Ineffable</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndbringer%5D">Endbringer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D">Hangarback Walker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatter%5D+%5BReshaper%5D">Matter Reshaper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D">Reality Smasher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D">Thought-Knot Seer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D">Walking Ballista</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAll%5D+%5BIs%5D+%5BDust%5D">All Is Dust</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D">Dismember</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarping%5D+%5BWail%5D">Warping Wail</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChalice%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D">Chalice of the Void</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BMap%5D">Expedition Map</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D">Mind Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlast%5D+%5BZone%5D">Blast Zone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D">Cavern of Souls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BTemple%5D">Eldrazi Temple</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D">Ghost Quarter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D">Scavenger Grounds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BEdge%5D">Tectonic Edge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D">Urza's Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D">Urza's Power Plant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D">Urza's Tower</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWastes%5D">Wastes</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (3)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D">Walking Ballista</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D">Dismember</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D">Ensnaring Bridge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

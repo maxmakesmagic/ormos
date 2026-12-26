@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-07-29 12:37:44+00'
   template: drupal
   sha256: 641fba982c50553867d3aaa46e4040dfd65b91f9e483cc7f7873c30b07793ec5
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 12
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -948,12 +940,8 @@ render_recovery:
 </div>
 </section>
 
-#### Snapcaster-Bolt (12th Place)
-
-##### Standard Challenge #12318588 on 07/18/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="snapcaster-bolt_th_place">
+<h2>Snapcaster-Bolt (12th Place)</h2>
+<p class="archive-deck-subtitle">Standard Challenge #12318588 on 07/18/2021</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

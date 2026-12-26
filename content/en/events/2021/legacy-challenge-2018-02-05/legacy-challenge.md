@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-12-02 16:39:22+00'
   template: drupal
   sha256: 726b48553942e76d53141cb36ac615d990f2ce8791ee8e55166fc86c39031bbc
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -983,10 +975,8 @@ render_recovery:
 </div>
 </section>
 
-#### ManamanVanTurk (13th Place)
-
-##### Legacy Challenge #11145577 on 02/04/2018
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none)
+<section class="archive-deck" id="manamanvanturk_th_place">
+<h2>ManamanVanTurk (13th Place)</h2>
+<p class="archive-deck-subtitle">Legacy Challenge #11145577 on 02/04/2018</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

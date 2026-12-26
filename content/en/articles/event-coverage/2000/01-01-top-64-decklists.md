@@ -42,14 +42,6 @@ archive_source:
   captured_at: '2022-01-18 23:46:56+00'
   template: drupal
   sha256: 75b6208dbc0a9a4c20fddc167a7198df608d47cb6202ec4a66671b67f0a8c7f8
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 16
 ---
 <section class="archive-deck" data-deck id="yuudai_yamasaki">
 <h2>Yuudai Yamasaki</h2>
@@ -1158,42 +1150,71 @@ render_recovery:
 </div>
 </section>
 
-#### Masashiro Kuroda
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Birds of Paradise](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 2 [Llanowar Elves](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Wall of Roots](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 4 [Spike Feeder](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D) 4 [Yavimaya Elder](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 4 [Spiritmonger](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiritmonger%5D) 1 [Phyrexian Plaguelord](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 1 [Masticore](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 
-
-##### Sorcery (5)
-
-4 [Duress](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Living Death](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BDeath%5D) 
-
-##### Instant (2)
-
-2 [Vampiric Tutor](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### Enchantment (6)
-
-4 [Pernicious Deed](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D) 2 [Rancor](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 
-
-##### Land (23)
-
-8 [Forest](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Swamp](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Treetop Village](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 4 [Bayou](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 2 [Dust Bowl](https://web.archive.org/web/20000101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D) 
-
-##### Other (3)
-
-1 Extended 2 Spike Waver 
-
-61 Cards 
-
-##### Sideboard (15)
-
-1
+<section class="archive-deck" data-deck id="masashiro_kuroda">
+<h2>Masashiro Kuroda</h2>
+<div class="archive-note"><p>The capture includes 1 of the 15 sideboard cards.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D">Wall of Roots</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D">Spike Feeder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D">Yavimaya Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiritmonger%5D">Spiritmonger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D">Phyrexian Plaguelord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D">Masticore</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BDeath%5D">Living Death</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D">Vampiric Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D">Pernicious Deed</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D">Rancor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D">Treetop Village</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D">Bayou</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D">Dust Bowl</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BWaver%5D">Spike Waver</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (1)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D">Dust Bowl</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

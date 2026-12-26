@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-07-02 09:31:07+00'
   template: drupal
   sha256: f19494e206a9d8cdda2bbbedd2e43ed760438badb95867b16e6f5041d35cca44
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 17
 ---
 <section class="archive-deck" data-deck id="answer_-">
 <h2>answer1982 (4-0)</h2>
@@ -1145,24 +1137,40 @@ render_recovery:
 </div>
 </section>
 
-#### enkur (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-4 [Bala Ged Thief](https://web.archive.org/web/20100329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBala%5D+%5BGed%5D+%5BThief%5D) 4 [Bojuka Brigand](https://web.archive.org/web/20100329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBrigand%5D) 4 [Hada Freeblade](https://web.archive.org/web/20100329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHada%5D+%5BFreeblade%5D) 4 [Hagra Diabolist](https://web.archive.org/web/20100329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHagra%5D+%5BDiabolist%5D) 4 [Kabira Evangel](https://web.archive.org/web/20100329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20100329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 4 [Ondu Cleric](https://web.archive.org/web/20100329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D) 4 [Talus Paladin](https://web.archive.org/web/20100329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalus%5D+%5BPaladin%5D) 
-
-##### Instant (4)
-
-4 [Join the Ranks](https://web.archive.org/web/20100329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoin%5D+%5Bthe%5D+%5BRanks%5D) 
-
-##### Land (24)
-
-2 [Arid Mesa](https://web.archive.org/web/20100329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 4 [Marsh Flats](https://web.archive.org/web/20100329000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D)
+<section class="archive-deck" id="enkur_-">
+<h2>enkur (3-1)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (42)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBala%5D+%5BGed%5D+%5BThief%5D">Bala Ged Thief</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBrigand%5D">Bojuka Brigand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHada%5D+%5BFreeblade%5D">Hada Freeblade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHagra%5D+%5BDiabolist%5D">Hagra Diabolist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D">Kabira Evangel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D">Kazandu Blademaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D">Ondu Cleric</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalus%5D+%5BPaladin%5D">Talus Paladin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoin%5D+%5Bthe%5D+%5BRanks%5D">Join the Ranks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D">Arid Mesa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D">Marsh Flats</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

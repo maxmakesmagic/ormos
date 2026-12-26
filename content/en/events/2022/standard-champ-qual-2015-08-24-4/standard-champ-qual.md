@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-05-16 06:55:09+00'
   template: drupal
   sha256: 0b7ad07386206bd58a786891fd1653b1deb80ff992862e5a5761d1ef161efca0
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -924,28 +916,51 @@ render_recovery:
 </div>
 </section>
 
-#### AgentP (2-3)
-
-##### Standard Champs #8619022 on 08/21/2015
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Sorin, Solemn Visitor](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin,%5D+%5BSolemn%5D+%5BVisitor%5D) 
-
-##### Creature (22)
-
-4 [Anafenza, the Foremost](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnafenza,%5D+%5Bthe%5D+%5BForemost%5D) 3 [Den Protector](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 4 [Fleecemane Lion](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleecemane%5D+%5BLion%5D) 4 [Hangarback Walker](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 4 [Siege Rhino](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BRhino%5D) 3 [Wingmate Roc](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingmate%5D+%5BRoc%5D) 
-
-##### Instant (10)
-
-3 [Abzan Charm](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BCharm%5D) 3 [Dromoka's Command](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 2 [Hero's Downfall](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 1 [Ultimate Price](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUltimate%5D+%5BPrice%5D) 1 [Valorous Stance](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 
-
-##### Land (26)
-
-3 [Caves of Koilos](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 2 [Forest](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Llanowar Wastes](https://web.archive.org/web/20150824000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 1
+<section class="archive-deck" id="agentp_-">
+<h2>AgentP (2-3)</h2>
+<p class="archive-deck-subtitle">Standard Champs #8619022 on 08/21/2015</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (43)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin,%5D+%5BSolemn%5D+%5BVisitor%5D">Sorin, Solemn Visitor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnafenza,%5D+%5Bthe%5D+%5BForemost%5D">Anafenza, the Foremost</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D">Den Protector</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleecemane%5D+%5BLion%5D">Fleecemane Lion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D">Hangarback Walker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BRhino%5D">Siege Rhino</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingmate%5D+%5BRoc%5D">Wingmate Roc</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BCharm%5D">Abzan Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D">Dromoka's Command</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUltimate%5D+%5BPrice%5D">Ultimate Price</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D">Valorous Stance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

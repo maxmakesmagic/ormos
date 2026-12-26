@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-08-16 19:16:12+00'
   template: drupal
   sha256: 7225fd12b2362caaf231938ce714e48333fb7c9cb8777a2db71b0e813bc1df87
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 5
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -697,24 +689,77 @@ render_recovery:
 </div>
 </section>
 
-#### Blinkmoth-Nexus (5th Place)
-
-##### Commander (1 v 1) Challenge #11063099 on 12/23/2017
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (43)
-
-1 [Asylum Visitor](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsylum%5D+%5BVisitor%5D) 1 [Blood Artist](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BArtist%5D) 1 [Blood Seeker](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSeeker%5D) 1 [Bloodcrazed Paladin](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodcrazed%5D+%5BPaladin%5D) 1 [Bloodghast](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 1 [Bloodline Keeper](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BKeeper%5D) 1 [Bloodthrone Vampire](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthrone%5D+%5BVampire%5D) 1 [Bold Impaler](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBold%5D+%5BImpaler%5D) 1 [Brutal Hordechief](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BHordechief%5D) 1 [Captivating Vampire](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BVampire%5D) 1 [Carrier Thrall](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrier%5D+%5BThrall%5D) 1 [Drana, Liberator of Malakir](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D) 1 [Falkenrath Aristocrat](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BAristocrat%5D) 1 [Falkenrath Gorger](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 1 [Gatekeeper of Malakir](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatekeeper%5D+%5Bof%5D+%5BMalakir%5D) 1 [Gifted Aetherborn](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifted%5D+%5BAetherborn%5D) 1 [Guul Draz Assassin](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuul%5D+%5BDraz%5D+%5BAssassin%5D) 1 [Guul Draz Vampire](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuul%5D+%5BDraz%5D+%5BVampire%5D) 1 [Heir of Falkenrath](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5BFalkenrath%5D) 1 [Indulgent Aristocrat](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndulgent%5D+%5BAristocrat%5D) 1 [Insolent Neonate](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 1 [Kalastria Highborn](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHighborn%5D) 1 [Malakir Bloodwitch](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMalakir%5D+%5BBloodwitch%5D) 1 [Mavren Fein, Dusk Apostle](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMavren%5D+%5BFein,%5D+%5BDusk%5D+%5BApostle%5D) 1 [Mirror Entity](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 1 [Olivia, Mobilized for War](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia,%5D+%5BMobilized%5D+%5Bfor%5D+%5BWar%5D) 1 [Olivia's Bloodsworn](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia%5D+%5BBloodsworn%5D) 1 [Pulse Tracker](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5BTracker%5D) 1 [Quag Vampires](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BVampires%5D) 1 [Rakish Heir](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakish%5D+%5BHeir%5D) 1 [Sanctum Seeker](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5BSeeker%5D) 1 [Shadow Alley Denizen](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BAlley%5D+%5BDenizen%5D) 1 [Stoneforge Mystic](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMystic%5D) 1 [Stromkirk Captain](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BCaptain%5D) 1 [Stromkirk Condemned](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BCondemned%5D) 1 [Stromkirk Noble](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BNoble%5D) 1 [Vampire Cutthroat](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BCutthroat%5D) 1 [Vampire Hexmage](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BHexmage%5D) 1 [Vampire Lacerator](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D) 1 [Vampire Nocturnus](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNocturnus%5D) 1 [Vicious Conquistador](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BConquistador%5D) 1 [Viscera Seer](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 1 [Yahenni, Undying Partisan](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYahenni,%5D+%5BUndying%5D+%5BPartisan%5D) 
-
-##### Sorcery (3)
-
-1 [Diabolic Intent](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 1 [Steelshaper's Gift](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 1 [Vindicate](https://web.archive.org/web/20171224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 
-
-##### Instant (8)
-
-1
+<section class="archive-deck" id="blinkmoth-nexus_th_place">
+<h2>Blinkmoth-Nexus (5th Place)</h2>
+<p class="archive-deck-subtitle">Commander (1 v 1) Challenge #11063099 on 12/23/2017</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (47)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (43)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsylum%5D+%5BVisitor%5D">Asylum Visitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BArtist%5D">Blood Artist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSeeker%5D">Blood Seeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodcrazed%5D+%5BPaladin%5D">Bloodcrazed Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D">Bloodghast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BKeeper%5D">Bloodline Keeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthrone%5D+%5BVampire%5D">Bloodthrone Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBold%5D+%5BImpaler%5D">Bold Impaler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BHordechief%5D">Brutal Hordechief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BVampire%5D">Captivating Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrier%5D+%5BThrall%5D">Carrier Thrall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D">Drana, Liberator of Malakir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BAristocrat%5D">Falkenrath Aristocrat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D">Falkenrath Gorger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatekeeper%5D+%5Bof%5D+%5BMalakir%5D">Gatekeeper of Malakir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifted%5D+%5BAetherborn%5D">Gifted Aetherborn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuul%5D+%5BDraz%5D+%5BAssassin%5D">Guul Draz Assassin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuul%5D+%5BDraz%5D+%5BVampire%5D">Guul Draz Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5BFalkenrath%5D">Heir of Falkenrath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndulgent%5D+%5BAristocrat%5D">Indulgent Aristocrat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D">Insolent Neonate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHighborn%5D">Kalastria Highborn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMalakir%5D+%5BBloodwitch%5D">Malakir Bloodwitch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMavren%5D+%5BFein,%5D+%5BDusk%5D+%5BApostle%5D">Mavren Fein, Dusk Apostle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D">Mirror Entity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia,%5D+%5BMobilized%5D+%5Bfor%5D+%5BWar%5D">Olivia, Mobilized for War</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia%5D+%5BBloodsworn%5D">Olivia's Bloodsworn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5BTracker%5D">Pulse Tracker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuag%5D+%5BVampires%5D">Quag Vampires</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakish%5D+%5BHeir%5D">Rakish Heir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5BSeeker%5D">Sanctum Seeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BAlley%5D+%5BDenizen%5D">Shadow Alley Denizen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMystic%5D">Stoneforge Mystic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BCaptain%5D">Stromkirk Captain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BCondemned%5D">Stromkirk Condemned</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BNoble%5D">Stromkirk Noble</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BCutthroat%5D">Vampire Cutthroat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BHexmage%5D">Vampire Hexmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D">Vampire Lacerator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNocturnus%5D">Vampire Nocturnus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BConquistador%5D">Vicious Conquistador</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D">Viscera Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYahenni,%5D+%5BUndying%5D+%5BPartisan%5D">Yahenni, Undying Partisan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D">Diabolic Intent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D">Steelshaper's Gift</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D">Vindicate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D">Abrade</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

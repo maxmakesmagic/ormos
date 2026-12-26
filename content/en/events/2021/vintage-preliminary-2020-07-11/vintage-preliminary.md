@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-12-09 11:20:04+00'
   template: drupal
   sha256: 04200e073e95c93adfaa619a6e31071583b71a547850ccf9811234eeb224ff3f
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 10
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -871,24 +863,43 @@ render_recovery:
 </div>
 </section>
 
-#### karatedom (3-2)
-
-##### Vintage Preliminary #12179956 on 07/10/2020
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-4 [Basking Rootwalla](https://web.archive.org/web/20200711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 4 [Bloodghast](https://web.archive.org/web/20200711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 4 [Collector Ouphe](https://web.archive.org/web/20200711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollector%5D+%5BOuphe%5D) 4 [Deathrite Shaman](https://web.archive.org/web/20200711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 4 [Hogaak, Arisen Necropolis](https://web.archive.org/web/20200711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHogaak,%5D+%5BArisen%5D+%5BNecropolis%5D) 4 [Hollow One](https://web.archive.org/web/20200711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D) 4 [Stitcher's Supplier](https://web.archive.org/web/20200711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStitcher%5D+%5BSupplier%5D) 4 [Vengevine](https://web.archive.org/web/20200711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengevine%5D) 
-
-##### Instant (6)
-
-4 [Force of Vigor](https://web.archive.org/web/20200711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BVigor%5D) 2 [Once Upon a Time](https://web.archive.org/web/20200711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOnce%5D+%5BUpon%5D+%5Ba%5D+%5BTime%5D) 
-
-##### Artifact (4)
-
-1 [Black Lotus](https://web.archive.org/web/20200711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BLotus%5D) 1 [Chalice of the Void](https://web.archive.org/web/20200711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChalice%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 1 [Mox Emerald](https://web.archive.org/web/20200711000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BEmerald%5D) 1
+<section class="archive-deck" id="karatedom_-">
+<h2>karatedom (3-2)</h2>
+<p class="archive-deck-subtitle">Vintage Preliminary #12179956 on 07/10/2020</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (41)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D">Basking Rootwalla</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D">Bloodghast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollector%5D+%5BOuphe%5D">Collector Ouphe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D">Deathrite Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHogaak,%5D+%5BArisen%5D+%5BNecropolis%5D">Hogaak, Arisen Necropolis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D">Hollow One</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStitcher%5D+%5BSupplier%5D">Stitcher's Supplier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengevine%5D">Vengevine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BVigor%5D">Force of Vigor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOnce%5D+%5BUpon%5D+%5Ba%5D+%5BTime%5D">Once Upon a Time</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BLotus%5D">Black Lotus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChalice%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D">Chalice of the Void</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BEmerald%5D">Mox Emerald</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

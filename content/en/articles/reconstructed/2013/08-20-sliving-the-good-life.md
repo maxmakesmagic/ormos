@@ -68,14 +68,6 @@ archive_source:
   captured_at: '2022-05-19 17:41:32+00'
   template: drupal
   sha256: cbd3ea9b5638e47aab81b4277f2634adbf2ded60c28d54b7ffae1967ae741240
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 18
 ---
 The hive's grasp is strong... and even I can't avoid it. I've been wanting to talk about a Sliver deck ever since ***Magic** 2014* was announced—and this week, I finally have that opportunity. 
 
@@ -1190,16 +1182,24 @@ Interested in a sampling of some of the other decks sent in this week? Look no f
 
   
 
-#### Douglas Scheinberg's Séance Combo
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-3 [Armored Skaab](https://web.archive.org/web/20130820000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BSkaab%5D) 1 [Laboratory Maniac](https://web.archive.org/web/20130820000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaboratory%5D+%5BManiac%5D) 1 [Mirror-Mad Phantasm](https://web.archive.org/web/20130820000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror-Mad%5D+%5BPhantasm%5D) 1 [Alchemist's Apprentice](https://web.archive.org/web/20130820000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BApprentice%5D) 1 [Angel of Glory's Rise](https://web.archive.org/web/20130820000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BGlory%5D+%5BRise%5D) 4
+<section class="archive-deck" id="douglas_scheinbergs_sance_combo">
+<h2>Douglas Scheinberg's Séance Combo</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (7)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BSkaab%5D">Armored Skaab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLaboratory%5D+%5BManiac%5D">Laboratory Maniac</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror-Mad%5D+%5BPhantasm%5D">Mirror-Mad Phantasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BApprentice%5D">Alchemist's Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BGlory%5D+%5BRise%5D">Angel of Glory's Rise</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

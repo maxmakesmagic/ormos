@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-08-19 20:45:48+00'
   template: drupal
   sha256: 14a9c7793c30202e23c3c19ac8cf4280f03c624624850e0b91309270cca5e0fa
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -1007,16 +999,21 @@ render_recovery:
 </div>
 </section>
 
-#### Poderosisimo (14th Place)
-
-##### Modern Challenge #11568480 on 08/25/2018
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Death's Shadow](https://web.archive.org/web/20180826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BShadow%5D)
+<section class="archive-deck" id="poderosisimo_th_place">
+<h2>Poderosisimo (14th Place)</h2>
+<p class="archive-deck-subtitle">Modern Challenge #11568480 on 08/25/2018</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (4)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BShadow%5D">Death's Shadow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

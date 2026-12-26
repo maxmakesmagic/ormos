@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-01-23 15:52:25+00'
   template: drupal
   sha256: 6832f81bb677d6f03881bdfa0646cbae056e6dfdc4c4bee02ae790c4e3c3ba8a
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 16
 ---
 <section class="archive-deck" data-deck id="_shipitnugs_-">
 <h2>_shipitnugs (4-0)</h2>
@@ -1067,28 +1059,44 @@ render_recovery:
 </div>
 </section>
 
-#### mankas (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Jace, Architect of Thought](https://web.archive.org/web/20130331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BArchitect%5D+%5Bof%5D+%5BThought%5D) 
-
-##### Creature (11)
-
-2 [Armada Wurm](https://web.archive.org/web/20130331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmada%5D+%5BWurm%5D) 3 [Gatecreeper Vine](https://web.archive.org/web/20130331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatecreeper%5D+%5BVine%5D) 4 [Loxodon Smiter](https://web.archive.org/web/20130331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BSmiter%5D) 2 [Prime Speaker Zegana](https://web.archive.org/web/20130331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrime%5D+%5BSpeaker%5D+%5BZegana%5D) 
-
-##### Sorcery (4)
-
-4 [Supreme Verdict](https://web.archive.org/web/20130331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupreme%5D+%5BVerdict%5D) 
-
-##### Instant (13)
-
-3 [Azorius Charm](https://web.archive.org/web/20130331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BCharm%5D) 2 [Mystic Genesis](https://web.archive.org/web/20130331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BGenesis%5D) 4 [Selesnya Charm](https://web.archive.org/web/20130331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BCharm%5D) 2 [Sphinx's Revelation](https://web.archive.org/web/20130331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BRevelation%5D)
+<section class="archive-deck" id="mankas_-">
+<h2>mankas (3-1)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (29)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BArchitect%5D+%5Bof%5D+%5BThought%5D">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmada%5D+%5BWurm%5D">Armada Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatecreeper%5D+%5BVine%5D">Gatecreeper Vine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BSmiter%5D">Loxodon Smiter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrime%5D+%5BSpeaker%5D+%5BZegana%5D">Prime Speaker Zegana</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupreme%5D+%5BVerdict%5D">Supreme Verdict</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BCharm%5D">Azorius Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BGenesis%5D">Mystic Genesis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BCharm%5D">Selesnya Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BRevelation%5D">Sphinx's Revelation</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

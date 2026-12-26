@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-01-28 07:59:21+00'
   template: drupal
   sha256: de9680f148f98c19763b0e818dcf8c267bbd91aca3ceb29d4371da27867f90bb
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 5
 ---
 *   [Decklists](#decklists)
 
@@ -669,20 +661,36 @@ render_recovery:
 </div>
 </section>
 
-#### ChubbyRain (5-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (7)
-
-1 [Dack Fayden](https://web.archive.org/web/20170630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDack%5D+%5BFayden%5D) 1 [Daretti, Ingenious Iconoclast](https://web.archive.org/web/20170630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaretti,%5D+%5BIngenious%5D+%5BIconoclast%5D) 1 [Daretti, Scrap Savant](https://web.archive.org/web/20170630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaretti,%5D+%5BScrap%5D+%5BSavant%5D) 1 [Jace, the Mind Sculptor](https://web.archive.org/web/20170630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5Bthe%5D+%5BMind%5D+%5BSculptor%5D) 1 [Ral Zarek](https://web.archive.org/web/20170630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRal%5D+%5BZarek%5D) 1 [Tezzeret the Seeker](https://web.archive.org/web/20170630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5Bthe%5D+%5BSeeker%5D) 1 [Tezzeret, Agent of Bolas](https://web.archive.org/web/20170630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret,%5D+%5BAgent%5D+%5Bof%5D+%5BBolas%5D) 
-
-##### Creature (9)
-
-1 [Baleful Strix](https://web.archive.org/web/20170630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BStrix%5D) 1 [Dark Confidant](https://web.archive.org/web/20170630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BConfidant%5D) 1 [Emrakul, the Promised End](https://web.archive.org/web/20170630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BPromised%5D+%5BEnd%5D) 1 [Goblin Welder](https://web.archive.org/web/20170630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWelder%5D) 1
+<section class="archive-deck" id="chubbyrain_-">
+<h2>ChubbyRain (5-0)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDack%5D+%5BFayden%5D">Dack Fayden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaretti,%5D+%5BIngenious%5D+%5BIconoclast%5D">Daretti, Ingenious Iconoclast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaretti,%5D+%5BScrap%5D+%5BSavant%5D">Daretti, Scrap Savant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5Bthe%5D+%5BMind%5D+%5BSculptor%5D">Jace, the Mind Sculptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRal%5D+%5BZarek%5D">Ral Zarek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5Bthe%5D+%5BSeeker%5D">Tezzeret the Seeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret,%5D+%5BAgent%5D+%5Bof%5D+%5BBolas%5D">Tezzeret, Agent of Bolas</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BStrix%5D">Baleful Strix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BConfidant%5D">Dark Confidant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BPromised%5D+%5BEnd%5D">Emrakul, the Promised End</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWelder%5D">Goblin Welder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D">Metalworker</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

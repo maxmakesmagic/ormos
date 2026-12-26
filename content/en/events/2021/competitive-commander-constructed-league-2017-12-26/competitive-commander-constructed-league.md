@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-10-27 10:53:37+00'
   template: drupal
   sha256: c52f668089367f714f354946c150e876b0df18c2838b1c4737fd300798ff63e1
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 5
 ---
 *   [Decklists](#decklists)
 
@@ -663,28 +655,85 @@ render_recovery:
 </div>
 </section>
 
-#### janicestone (5-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-1 [Arbor Elf](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 1 [Birds of Paradise](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 1 [Boreal Druid](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 1 [Copperhorn Scout](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperhorn%5D+%5BScout%5D) 1 [Craterhoof Behemoth](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCraterhoof%5D+%5BBehemoth%5D) 1 [Devoted Druid](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 1 [Elvish Archdruid](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 1 [Elvish Mystic](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 1 [Fyndhorn Elves](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D) 1 [Gigantomancer](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGigantomancer%5D) 1 [Great Oak Guardian](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BOak%5D+%5BGuardian%5D) 1 [Heritage Druid](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeritage%5D+%5BDruid%5D) 1 [Joraga Treespeaker](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BTreespeaker%5D) 1 [Karametra's Acolyte](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra%5D+%5BAcolyte%5D) 1 [Llanowar Elves](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Phyrexian Revoker](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRevoker%5D) 1 [Priest of Titania](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 1 [Quarry Hauler](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarry%5D+%5BHauler%5D) 1 [Quirion Ranger](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BRanger%5D) 1 [Reclamation Sage](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 1 [Regal Force](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegal%5D+%5BForce%5D) 1 [Scryb Ranger](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 1 [Seedborn Muse](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 1 [Seeker of Skybreak](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D) 1 [Sylvan Primordial](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BPrimordial%5D) 1 [Sylvan Safekeeper](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BSafekeeper%5D) 1 [Ulvenwald Tracker](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BTracker%5D) 1 [Wall of Roots](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 1 [Wirewood Symbiote](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 1 [Wood Elves](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 1 [Woodland Bellower](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BBellower%5D) 
-
-##### Sorcery (1)
-
-1 [Green Sun's Zenith](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreen%5D+%5BSun%5D+%5BZenith%5D) 
-
-##### Instant (10)
-
-1 [Benefactor's Draught](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenefactor%5D+%5BDraught%5D) 1 [Blossoming Defense](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Chord of Calling](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 1 [Crop Rotation](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 1 [Heroic Intervention](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroic%5D+%5BIntervention%5D) 1 [Invigorate](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorate%5D) 1 [Mutagenic Growth](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D) 1 [Ranger's Guile](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D) 1 [Vines of Vastwood](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D) 1 [Vitalize](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitalize%5D) 
-
-##### Artifact (8)
-
-1 [Chrome Mox](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 1 [Lightning Greaves](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 1 [Lion's Eye Diamond](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLion%5D+%5BEye%5D+%5BDiamond%5D) 1 [Mox Diamond](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D) 1 [Staff of Domination](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D) 1 [Thousand-Year Elixir](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 1 [Umbral Mantle](https://web.archive.org/web/20171226000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmbral%5D+%5BMantle%5D) 1
+<section class="archive-deck" id="janicestone_-">
+<h2>janicestone (5-0)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (51)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D">Arbor Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D">Azusa, Lost but Seeking</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperhorn%5D+%5BScout%5D">Copperhorn Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCraterhoof%5D+%5BBehemoth%5D">Craterhoof Behemoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D">Devoted Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D">Elvish Archdruid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D">Fyndhorn Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGigantomancer%5D">Gigantomancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BOak%5D+%5BGuardian%5D">Great Oak Guardian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeritage%5D+%5BDruid%5D">Heritage Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BTreespeaker%5D">Joraga Treespeaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra%5D+%5BAcolyte%5D">Karametra's Acolyte</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRevoker%5D">Phyrexian Revoker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D">Priest of Titania</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarry%5D+%5BHauler%5D">Quarry Hauler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BRanger%5D">Quirion Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D">Reclamation Sage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegal%5D+%5BForce%5D">Regal Force</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D">Scryb Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D">Seedborn Muse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D">Seeker of Skybreak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BPrimordial%5D">Sylvan Primordial</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BSafekeeper%5D">Sylvan Safekeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BTracker%5D">Ulvenwald Tracker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D">Wall of Roots</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D">Wirewood Symbiote</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D">Wood Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BBellower%5D">Woodland Bellower</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreen%5D+%5BSun%5D+%5BZenith%5D">Green Sun's Zenith</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenefactor%5D+%5BDraught%5D">Benefactor's Draught</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D">Blossoming Defense</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D">Chord of Calling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D">Crop Rotation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroic%5D+%5BIntervention%5D">Heroic Intervention</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorate%5D">Invigorate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D">Mutagenic Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D">Ranger's Guile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVines%5D+%5Bof%5D+%5BVastwood%5D">Vines of Vastwood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitalize%5D">Vitalize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D">Chrome Mox</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D">Lightning Greaves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLion%5D+%5BEye%5D+%5BDiamond%5D">Lion's Eye Diamond</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D">Mox Diamond</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D">Staff of Domination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D">Thousand-Year Elixir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmbral%5D+%5BMantle%5D">Umbral Mantle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinter%5D+%5BOrb%5D">Winter Orb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-10-27 23:03:32+00'
   template: drupal
   sha256: 1f94b92342e31b9c6919259750fa0bc7fdaeeec718b2f8e3c1a7abd2e46f7b4e
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 15
 ---
 *   [Decklists](#decklists)
 
@@ -1024,38 +1016,71 @@ render_recovery:
 </div>
 </section>
 
-#### astronauts\_ (5-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Gideon of the Trials](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5Bof%5D+%5Bthe%5D+%5BTrials%5D) 
-
-##### Creature (23)
-
-3 [Ghalta, Primal Hunger](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhalta,%5D+%5BPrimal%5D+%5BHunger%5D) 4 [Jadelight Ranger](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 4 [Llanowar Elves](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Lyra Dawnbringer](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyra%5D+%5BDawnbringer%5D) 4 [Merfolk Branchwalker](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D) 2 [Shalai, Voice of Plenty](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShalai,%5D+%5BVoice%5D+%5Bof%5D+%5BPlenty%5D) 4 [Wildgrowth Walker](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildgrowth%5D+%5BWalker%5D) 
-
-##### Artifact (3)
-
-3 [Aethersphere Harvester](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 
-
-##### Enchantment (8)
-
-4 [History of Benalia](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHistory%5D+%5Bof%5D+%5BBenalia%5D) 2 [Ixalan's Binding](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxalan%5D+%5BBinding%5D) 2 [Seal Away](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5BAway%5D) 
-
-##### Land (24)
-
-4 [Aether Hub](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 7 [Forest](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Memorial to Unity](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemorial%5D+%5Bto%5D+%5BUnity%5D) 3 [Plains](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Scattered Groves](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattered%5D+%5BGroves%5D) 4 [Sunpetal Grove](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Lyra Dawnbringer](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyra%5D+%5BDawnbringer%5D) 1 [Shalai, Voice of Plenty](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShalai,%5D+%5BVoice%5D+%5Bof%5D+%5BPlenty%5D) 1 [Angel of Sanctions](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BSanctions%5D) 2 [Blossoming Defense](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 3 [Forsake the Worldly](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForsake%5D+%5Bthe%5D+%5BWorldly%5D) 2 [Heroic Intervention](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroic%5D+%5BIntervention%5D) 3 [Prowling Serpopard](https://web.archive.org/web/20180514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BSerpopard%5D)
+<section class="archive-deck" data-deck id="astronauts__-">
+<h2>astronauts_ (5-0)</h2>
+<div class="archive-note"><p>The capture includes 13 of the 15 sideboard cards.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5Bof%5D+%5Bthe%5D+%5BTrials%5D">Gideon of the Trials</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhalta,%5D+%5BPrimal%5D+%5BHunger%5D">Ghalta, Primal Hunger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D">Jadelight Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyra%5D+%5BDawnbringer%5D">Lyra Dawnbringer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D">Merfolk Branchwalker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShalai,%5D+%5BVoice%5D+%5Bof%5D+%5BPlenty%5D">Shalai, Voice of Plenty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildgrowth%5D+%5BWalker%5D">Wildgrowth Walker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D">Aethersphere Harvester</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHistory%5D+%5Bof%5D+%5BBenalia%5D">History of Benalia</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxalan%5D+%5BBinding%5D">Ixalan's Binding</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5BAway%5D">Seal Away</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D">Aether Hub</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemorial%5D+%5Bto%5D+%5BUnity%5D">Memorial to Unity</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattered%5D+%5BGroves%5D">Scattered Groves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D">Sunpetal Grove</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (13)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyra%5D+%5BDawnbringer%5D">Lyra Dawnbringer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShalai,%5D+%5BVoice%5D+%5Bof%5D+%5BPlenty%5D">Shalai, Voice of Plenty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BSanctions%5D">Angel of Sanctions</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D">Blossoming Defense</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForsake%5D+%5Bthe%5D+%5BWorldly%5D">Forsake the Worldly</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroic%5D+%5BIntervention%5D">Heroic Intervention</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProwling%5D+%5BSerpopard%5D">Prowling Serpopard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

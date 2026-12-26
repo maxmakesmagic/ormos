@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-01-27 01:43:15+00'
   template: drupal
   sha256: 57ac67aa83e142d1d6788739a5bc4e0a46a526f39a7dff46b546235ed96380bd
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 15
 ---
 <section class="archive-deck" data-deck id="hot_milk_-">
 <h2>hot_milk (5-0)</h2>
@@ -1056,30 +1048,54 @@ render_recovery:
 </div>
 </section>
 
-#### LeoBeghine (2-3)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-4 [Ash Zealot](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D) 4 [Chandra's Phoenix](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPhoenix%5D) 4 [Firedrinker Satyr](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D) 4 [Rakdos Cackler](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 2 [Spark Trooper](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BTrooper%5D) 3 [Stormbreath Dragon](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbreath%5D+%5BDragon%5D) 
-
-##### Instant (16)
-
-4 [Boros Charm](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BCharm%5D) 4 [Lightning Strike](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Magma Jet](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 4 [Skullcrack](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D) 
-
-##### Land (23)
-
-13 [Mountain](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sacred Foundry](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 2 [Temple of Silence](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 4 [Temple of Triumph](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Spark Trooper](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BTrooper%5D) 4 [Boros Reckoner](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BReckoner%5D) 4 [Toil // Trouble](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToil%5D+%5B&%5D+%5BTrouble%5D) 4 [Warleader's Helix](https://web.archive.org/web/20140113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarleader%5D+%5BHelix%5D) 1
+<section class="archive-deck" data-deck id="leobeghine_-">
+<h2>LeoBeghine (2-3)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BZealot%5D">Ash Zealot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BPhoenix%5D">Chandra's Phoenix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D">Firedrinker Satyr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D">Rakdos Cackler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BTrooper%5D">Spark Trooper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbreath%5D+%5BDragon%5D">Stormbreath Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BCharm%5D">Boros Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D">Magma Jet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D">Skullcrack</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D">Temple of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D">Temple of Triumph</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BTrooper%5D">Spark Trooper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BReckoner%5D">Boros Reckoner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToil%5D+%5B&amp;%5D+%5BTrouble%5D">Toil // Trouble</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarleader%5D+%5BHelix%5D">Warleader's Helix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5B&amp;amp;%5D+%5BTear%5D">Wear // Tear</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

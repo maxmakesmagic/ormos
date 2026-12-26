@@ -51,14 +51,6 @@ archive_source:
   captured_at: '2021-12-07 04:37:48+00'
   template: drupal
   sha256: 12fc56a9872e85acb6508f51250a8e2d4f6ea64384f65541c01936f93c804ba8
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 16
 ---
 Here at **magicthegathering.com** we billed the weekend past as "A Weekend of Champions" ... and with good reason. For Standard afficionados, four different National Championships were decided. For those slugging it out in the Block Constructed PTQs and unsure what to run this weekend... a Japanese Grand Prix tells us the answer (yet again).
 
@@ -1088,36 +1080,54 @@ The interesting thing about this deck is that 61st card: [Platinum Angel](https:
 
 There are two decks that I want to discuss from the Top 8 of [Italy's National Championship](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/events/coverage/2008-italy-national-championship). The first one is the [Swans of Bryn Argoll](https://web.archive.org/web/20080807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swans+of+Bryn+Argoll) combo deck played by Tommaso Chiodi:
 
-#### Tommaso Chiodi
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-3 [Vendilion Clique](https://web.archive.org/web/20080807000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendilion%5D+%5BClique%5D) 4 [Swans of Bryn Argoll](https://web.archive.org/web/20080807000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwans%5D+%5Bof%5D+%5BBryn%5D+%5BArgoll%5D) 
-
-##### Sorcery (14)
-
-4 [Beseech the Queen](https://web.archive.org/web/20080807000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeseech%5D+%5Bthe%5D+%5BQueen%5D) 4 [Ponder](https://web.archive.org/web/20080807000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Thoughtseize](https://web.archive.org/web/20080807000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 2 [Gaea's Blessing](https://web.archive.org/web/20080807000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 
-
-##### Instant (4)
-
-4 [Telling Time](https://web.archive.org/web/20080807000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 
-
-##### Artifact (4)
-
-4 [Lotus Bloom](https://web.archive.org/web/20080807000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 
-
-##### Enchantment (4)
-
-4 [Seismic Assault](https://web.archive.org/web/20080807000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BAssault%5D) 
-
-##### Land (27)
-
-4
+<section class="archive-deck" id="tommaso_chiodi">
+<h2>Tommaso Chiodi</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (37)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendilion%5D+%5BClique%5D">Vendilion Clique</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwans%5D+%5Bof%5D+%5BBryn%5D+%5BArgoll%5D">Swans of Bryn Argoll</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeseech%5D+%5Bthe%5D+%5BQueen%5D">Beseech the Queen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D">Gaea's Blessing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D">Telling Time</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D">Lotus Bloom</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BAssault%5D">Seismic Assault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDakmor%5D+%5BSalvage%5D">Dakmor Salvage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

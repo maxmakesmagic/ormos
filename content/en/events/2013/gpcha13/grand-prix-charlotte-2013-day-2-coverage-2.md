@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-01-24 22:36:07+00'
   template: drupal
   sha256: 707fcda6a1feb525aca0dbd6355ff66f31cece0d0d8167124e672afaab2655c2
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 6
 ---
 [Top 8 Coverage](/en/articles/event-coverage/undated/skarrens-skarrg-rampage-in-charlotte) [Day 1 Coverage](/en/events/2013/gpcha13/grand-prix-charlotte-2013-day-1-coverage-2) 
 
@@ -727,16 +719,30 @@ What do the undefeated decks from Day 1 look like? While the Sealed Deck Trials 
 
  
 
-#### Vinicius Marcelo - Orzhov
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Assault Griffin](https://web.archive.org/web/20130224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BGriffin%5D) 2 [Basilica Guards](https://web.archive.org/web/20130224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilica%5D+%5BGuards%5D) 3 [Daring Skyjek](https://web.archive.org/web/20130224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BSkyjek%5D) 2 [Syndic of Tithes](https://web.archive.org/web/20130224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyndic%5D+%5Bof%5D+%5BTithes%5D) 1 [Balustrade Spy](https://web.archive.org/web/20130224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalustrade%5D+%5BSpy%5D) 1 [Gutter Skulk](https://web.archive.org/web/20130224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutter%5D+%5BSkulk%5D) 1 [Syndicate Enforcer](https://web.archive.org/web/20130224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyndicate%5D+%5BEnforcer%5D) 1 [Thrull Parasite](https://web.archive.org/web/20130224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrull%5D+%5BParasite%5D) 1 [Alms Beast](https://web.archive.org/web/20130224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlms%5D+%5BBeast%5D) 2 [Kingpin's Pet](https://web.archive.org/web/20130224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKingpin%5D+%5BPet%5D) 1 [Vizkopa Confessor](https://web.archive.org/web/20130224000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizkopa%5D+%5BConfessor%5D) 1
+<section class="archive-deck" id="vinicius_marcelo_-_orzhov">
+<h2>Vinicius Marcelo - Orzhov</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (16)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BGriffin%5D">Assault Griffin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilica%5D+%5BGuards%5D">Basilica Guards</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BSkyjek%5D">Daring Skyjek</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyndic%5D+%5Bof%5D+%5BTithes%5D">Syndic of Tithes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalustrade%5D+%5BSpy%5D">Balustrade Spy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutter%5D+%5BSkulk%5D">Gutter Skulk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyndicate%5D+%5BEnforcer%5D">Syndicate Enforcer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrull%5D+%5BParasite%5D">Thrull Parasite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlms%5D+%5BBeast%5D">Alms Beast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKingpin%5D+%5BPet%5D">Kingpin's Pet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizkopa%5D+%5BConfessor%5D">Vizkopa Confessor</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

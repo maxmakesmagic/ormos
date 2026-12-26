@@ -58,14 +58,6 @@ archive_source:
   captured_at: '2022-05-17 20:31:56+00'
   template: drupal
   sha256: 2cf9a9a092f1828cf37f3189f2732f917faeef52a9dc171f9a7218a7a4a39dc6
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -1072,46 +1064,84 @@ render_recovery:
 </div>
 </section>
 
-#### Misplacedginger (13th Place)
-
-##### Standard Challenge #12407127 on 04/09/2022
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (5)
-
-3 [Lolth, Spider Queen](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLolth,%5D+%5BSpider%5D+%5BQueen%5D) 2 [The Wandering Emperor](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BWandering%5D+%5BEmperor%5D) 
-
-##### Creature (14)
-
-1 [Archon of Emeria](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchon%5D+%5Bof%5D+%5BEmeria%5D) 1 [Edgar, Charmed Groom](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdgar,%5D+%5BCharmed%5D+%5BGroom%5D) 4 [Graveyard Trespasser](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveyard%5D+%5BTrespasser%5D) 2 [Henrika Domnathi](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHenrika%5D+%5BDomnathi%5D) 1 [Legion Angel](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BAngel%5D) 4 [Luminarch Aspirant](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuminarch%5D+%5BAspirant%5D) 1 [Reidane, God of the Worthy](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReidane,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BWorthy%5D) 
-
-##### Sorcery (3)
-
-1 [Bloodchief's Thirst](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodchief%5D+%5BThirst%5D) 2 [Path of Peril](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bof%5D+%5BPeril%5D) 
-
-##### Instant (5)
-
-1 [Infernal Grasp](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BGrasp%5D) 4 [Vanishing Verse](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanishing%5D+%5BVerse%5D) 
-
-##### Artifact (2)
-
-2 [Reckoner Bankbuster](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckoner%5D+%5BBankbuster%5D) 
-
-##### Enchantment (6)
-
-2 [The Meathook Massacre](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BMeathook%5D+%5BMassacre%5D) 4 [Wedding Announcement](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWedding%5D+%5BAnnouncement%5D) 
-
-##### Land (25)
-
-4 [Brightclimb Pathway](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightclimb%5D+%5BPathway%5D) 1 [Cave of the Frost Dragon](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCave%5D+%5Bof%5D+%5Bthe%5D+%5BFrost%5D+%5BDragon%5D) 2 [Eiganjo, Seat of the Empire](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo,%5D+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BEmpire%5D) 1 [Field of Ruin](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5Bof%5D+%5BRuin%5D) 4 [Hive of the Eye Tyrant](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHive%5D+%5Bof%5D+%5Bthe%5D+%5BEye%5D+%5BTyrant%5D) 4 [Plains](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Shattered Sanctum](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattered%5D+%5BSanctum%5D) 4 [Swamp](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Takenuma, Abandoned Mire](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma,%5D+%5BAbandoned%5D+%5BMire%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Archon of Emeria](https://web.archive.org/web/20220410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchon%5D+%5Bof%5D+%5BEmeria%5D) 2
+<section class="archive-deck" data-deck id="misplacedginger_th_place">
+<h2>Misplacedginger (13th Place)</h2>
+<p class="archive-deck-subtitle">Standard Challenge #12407127 on 04/09/2022</p>
+<div class="archive-note"><p>The capture includes 4 of the 15 sideboard cards.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLolth,%5D+%5BSpider%5D+%5BQueen%5D">Lolth, Spider Queen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BWandering%5D+%5BEmperor%5D">The Wandering Emperor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchon%5D+%5Bof%5D+%5BEmeria%5D">Archon of Emeria</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdgar,%5D+%5BCharmed%5D+%5BGroom%5D">Edgar, Charmed Groom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveyard%5D+%5BTrespasser%5D">Graveyard Trespasser</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHenrika%5D+%5BDomnathi%5D">Henrika Domnathi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BAngel%5D">Legion Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuminarch%5D+%5BAspirant%5D">Luminarch Aspirant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReidane,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BWorthy%5D">Reidane, God of the Worthy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodchief%5D+%5BThirst%5D">Bloodchief's Thirst</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bof%5D+%5BPeril%5D">Path of Peril</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BGrasp%5D">Infernal Grasp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanishing%5D+%5BVerse%5D">Vanishing Verse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckoner%5D+%5BBankbuster%5D">Reckoner Bankbuster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BMeathook%5D+%5BMassacre%5D">The Meathook Massacre</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWedding%5D+%5BAnnouncement%5D">Wedding Announcement</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightclimb%5D+%5BPathway%5D">Brightclimb Pathway</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCave%5D+%5Bof%5D+%5Bthe%5D+%5BFrost%5D+%5BDragon%5D">Cave of the Frost Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo,%5D+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BEmpire%5D">Eiganjo, Seat of the Empire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5Bof%5D+%5BRuin%5D">Field of Ruin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHive%5D+%5Bof%5D+%5Bthe%5D+%5BEye%5D+%5BTyrant%5D">Hive of the Eye Tyrant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattered%5D+%5BSanctum%5D">Shattered Sanctum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma,%5D+%5BAbandoned%5D+%5BMire%5D">Takenuma, Abandoned Mire</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (4)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchon%5D+%5Bof%5D+%5BEmeria%5D">Archon of Emeria</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BAngel%5D">Legion Angel</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

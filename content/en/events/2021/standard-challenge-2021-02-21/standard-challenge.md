@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-12-02 09:33:44+00'
   template: drupal
   sha256: d656335a9d6740e73d89ac2b0463865be6707145fc353fd212f43fc4ff79351a
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -1006,24 +998,39 @@ render_recovery:
 </div>
 </section>
 
-#### Lukas261997 (14th Place)
-
-##### Standard Challenge #12263386 on 02/20/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (5)
-
-2 [Archon of Sun's Grace](https://web.archive.org/web/20210221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchon%5D+%5Bof%5D+%5BSun%5D+%5BGrace%5D) 3 [Yorion, Sky Nomad](https://web.archive.org/web/20210221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYorion,%5D+%5BSky%5D+%5BNomad%5D) 
-
-##### Sorcery (8)
-
-1 [Dance of the Manse](https://web.archive.org/web/20210221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bof%5D+%5Bthe%5D+%5BManse%5D) 1 [Doomskar](https://web.archive.org/web/20210221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomskar%5D) 4 [Emeria's Call](https://web.archive.org/web/20210221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmeria%5D+%5BCall%5D) 2 [Extinction Event](https://web.archive.org/web/20210221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtinction%5D+%5BEvent%5D) 
-
-##### Instant (7)
-
-4 [Heartless Act](https://web.archive.org/web/20210221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BAct%5D) 1 [Mystical Dispute](https://web.archive.org/web/20210221000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BDispute%5D) 1
+<section class="archive-deck" id="lukas_th_place">
+<h2>Lukas261997 (14th Place)</h2>
+<p class="archive-deck-subtitle">Standard Challenge #12263386 on 02/20/2021</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (19)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchon%5D+%5Bof%5D+%5BSun%5D+%5BGrace%5D">Archon of Sun's Grace</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYorion,%5D+%5BSky%5D+%5BNomad%5D">Yorion, Sky Nomad</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bof%5D+%5Bthe%5D+%5BManse%5D">Dance of the Manse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomskar%5D">Doomskar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmeria%5D+%5BCall%5D">Emeria's Call</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtinction%5D+%5BEvent%5D">Extinction Event</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BAct%5D">Heartless Act</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BDispute%5D">Mystical Dispute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

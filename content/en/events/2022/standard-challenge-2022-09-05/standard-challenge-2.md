@@ -58,14 +58,6 @@ archive_source:
   captured_at: '2022-10-05 08:38:58+00'
   template: drupal
   sha256: 61af660d78048dbdea2860b84cbe8e6fef97abe3310104f34f956723e0d8d51d
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 15
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -1167,24 +1159,36 @@ render_recovery:
 </div>
 </section>
 
-#### Cabezadebolo (15th Place)
-
-##### Standard Challenge #12468591 on 09/04/2022
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Sorin the Mirthless](https://web.archive.org/web/20220905000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin%5D+%5Bthe%5D+%5BMirthless%5D) 
-
-##### Creature (9)
-
-4 [Bloodtithe Harvester](https://web.archive.org/web/20220905000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodtithe%5D+%5BHarvester%5D) 2 [Henrika Domnathi](https://web.archive.org/web/20220905000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHenrika%5D+%5BDomnathi%5D) 3 [Voldaren Epicure](https://web.archive.org/web/20220905000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoldaren%5D+%5BEpicure%5D) 
-
-##### Sorcery (2)
-
-1 [Duress](https://web.archive.org/web/20220905000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1
+<section class="archive-deck" id="cabezadebolo_th_place">
+<h2>Cabezadebolo (15th Place)</h2>
+<p class="archive-deck-subtitle">Standard Challenge #12468591 on 09/04/2022</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin%5D+%5Bthe%5D+%5BMirthless%5D">Sorin the Mirthless</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodtithe%5D+%5BHarvester%5D">Bloodtithe Harvester</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHenrika%5D+%5BDomnathi%5D">Henrika Domnathi</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoldaren%5D+%5BEpicure%5D">Voldaren Epicure</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BTransfer%5D">Soul Transfer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

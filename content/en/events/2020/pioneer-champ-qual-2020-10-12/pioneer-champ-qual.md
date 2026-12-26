@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-01-20 23:54:27+00'
   template: drupal
   sha256: d102afba53a15bd973d4b59b3edb328afe80a26a42c6a5f92f44d44d2f53a2f3
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -946,20 +938,31 @@ render_recovery:
 </div>
 </section>
 
-#### Runeskjold (13th Place)
-
-##### Pioneer Champs #12216020 on 10/11/2020
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-4 [Arboreal Grazer](https://web.archive.org/web/20201012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArboreal%5D+%5BGrazer%5D) 1 [Thassa's Oracle](https://web.archive.org/web/20201012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BOracle%5D) 4 [Vizier of Tumbling Sands](https://web.archive.org/web/20201012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D) 
-
-##### Sorcery (24)
-
-1 [Approach of the Second Sun](https://web.archive.org/web/20201012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 4 [Bala Ged Recovery](https://web.archive.org/web/20201012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBala%5D+%5BGed%5D+%5BRecovery%5D) 4 [Hidden Strings](https://web.archive.org/web/20201012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BStrings%5D) 3
+<section class="archive-deck" id="runeskjold_th_place">
+<h2>Runeskjold (13th Place)</h2>
+<p class="archive-deck-subtitle">Pioneer Champs #12216020 on 10/11/2020</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (18)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArboreal%5D+%5BGrazer%5D">Arboreal Grazer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BOracle%5D">Thassa's Oracle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D">Vizier of Tumbling Sands</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D">Approach of the Second Sun</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBala%5D+%5BGed%5D+%5BRecovery%5D">Bala Ged Recovery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHidden%5D+%5BStrings%5D">Hidden Strings</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-07-03 11:48:53+00'
   template: drupal
   sha256: b3b1e5ac07f6f3e550523bd55e2b09c7da0c53023110e2a9992e3ac6d21171ce
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 6
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -660,16 +652,28 @@ render_recovery:
 </div>
 </section>
 
-#### kei00 (4-1)
-
-##### Sealed KTKx6 Champs #7679375 on 11/19/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Abzan Battle Priest](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D) 2 [Ainok Bond-Kin](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BBond-Kin%5D) 1 [Armament Corps](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5BCorps%5D) 1 [Bloodsoaked Champion](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 1 [Chief of the Edge](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BEdge%5D) 1 [Disowned Ancestor](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D) 2 [Heir of the Wilds](https://web.archive.org/web/20141211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1
+<section class="archive-deck" id="kei_-">
+<h2>kei00 (4-1)</h2>
+<p class="archive-deck-subtitle">Sealed KTKx6 Champs #7679375 on 11/19/2014</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (10)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D">Abzan Battle Priest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BBond-Kin%5D">Ainok Bond-Kin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5BCorps%5D">Armament Corps</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D">Bloodsoaked Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BEdge%5D">Chief of the Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D">Disowned Ancestor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D">Heir of the Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKheru%5D+%5BBloodsucker%5D">Kheru Bloodsucker</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

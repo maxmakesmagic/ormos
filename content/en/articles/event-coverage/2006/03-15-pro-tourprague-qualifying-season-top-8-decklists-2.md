@@ -42,14 +42,6 @@ archive_source:
   captured_at: '2022-05-21 03:42:25+00'
   template: drupal
   sha256: c0af43a24a5092088c12ae70112c5568c717ea712b177ad7b96ababebb72acb6
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 6
 ---
 Thanks to tournament organizer Merlin Hayes for the decklists. Each decklist shows the Sealed Deck the player built for the Swiss rounds. Finish information includes Top 8 performance.
 
@@ -662,16 +654,31 @@ Thanks to tournament organizer Merlin Hayes for the decklists. Each decklist sho
 
   
 
-#### Brandon Zbierski
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Conclave Equenaut](https://web.archive.org/web/20060315000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 1 [Mausoleum Turnkey](https://web.archive.org/web/20060315000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BTurnkey%5D) 1 [Blind Hunter](https://web.archive.org/web/20060315000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BHunter%5D) 1 [Veteran Armorer](https://web.archive.org/web/20060315000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Vinelasher Kudzu](https://web.archive.org/web/20060315000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D) 1 [Auratouched Mage](https://web.archive.org/web/20060315000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratouched%5D+%5BMage%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20060315000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Daggerclaw Imp](https://web.archive.org/web/20060315000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaggerclaw%5D+%5BImp%5D) 1 [Mourning Thrull](https://web.archive.org/web/20060315000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMourning%5D+%5BThrull%5D) 1 [Stinkweed Imp](https://web.archive.org/web/20060315000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Revenant Patriarch](https://web.archive.org/web/20060315000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D+%5BPatriarch%5D) 1 [Courier Hawk](https://web.archive.org/web/20060315000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1
+<section class="archive-deck" id="brandon_zbierski">
+<h2>Brandon Zbierski</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D">Conclave Equenaut</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BTurnkey%5D">Mausoleum Turnkey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BHunter%5D">Blind Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D">Veteran Armorer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D">Vinelasher Kudzu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratouched%5D+%5BMage%5D">Auratouched Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D">Golgari Rotwurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaggerclaw%5D+%5BImp%5D">Daggerclaw Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMourning%5D+%5BThrull%5D">Mourning Thrull</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D+%5BPatriarch%5D">Revenant Patriarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D">Courier Hawk</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-09-30 03:30:32+00'
   template: drupal
   sha256: 4d2d480cf475e3e94f54f516242298cab38fc7fb560c69df53ad693ea743c801
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -939,10 +931,8 @@ render_recovery:
 </div>
 </section>
 
-#### Second\_Sunrise (3-1)
-
-##### Modern Daily #7484187 on 09/21/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none)
+<section class="archive-deck" id="second_sunrise_-">
+<h2>Second_Sunrise (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7484187 on 09/21/2014</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

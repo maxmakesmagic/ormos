@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-10-06 12:03:11+00'
   template: drupal
   sha256: 1c931c1ab081da7c5b5a4175ecd140db4b6c594b623d531d6d60945bbc0877bb
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Decklists](#decklists)
 
@@ -965,24 +957,49 @@ render_recovery:
 </div>
 </section>
 
-#### HunterBR (5-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-1 [Benevolent Bodyguard](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BBodyguard%5D) 1 [Bladeback Sliver](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladeback%5D+%5BSliver%5D) 4 [Gemhide Sliver](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 1 [Heart Sliver](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5BSliver%5D) 1 [Hunter Sliver](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunter%5D+%5BSliver%5D) 4 [Muscle Sliver](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D) 4 [Plated Sliver](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlated%5D+%5BSliver%5D) 4 [Predatory Sliver](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D) 3 [Sidewinder Sliver](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidewinder%5D+%5BSliver%5D) 4 [Sinew Sliver](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinew%5D+%5BSliver%5D) 1 [Striking Sliver](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D) 4 [Virulent Sliver](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D) 
-
-##### Sorcery (8)
-
-4 [Lead the Stampede](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLead%5D+%5Bthe%5D+%5BStampede%5D) 4 [Winding Way](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BWay%5D) 
-
-##### Land (20)
-
-1 [Ash Barrens](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BBarrens%5D) 7 [Snow-Covered Forest](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 1 [Snow-Covered Mountain](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 7 [Snow-Covered Plains](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 1 [Survivors' Encampment](https://web.archive.org/web/20200812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurvivors%27%5D+%5BEncampment%5D) 3
+<section class="archive-deck" id="hunterbr_-">
+<h2>HunterBR (5-0)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BBodyguard%5D">Benevolent Bodyguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladeback%5D+%5BSliver%5D">Bladeback Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D">Gemhide Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5BSliver%5D">Heart Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunter%5D+%5BSliver%5D">Hunter Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D">Muscle Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlated%5D+%5BSliver%5D">Plated Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D">Predatory Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidewinder%5D+%5BSliver%5D">Sidewinder Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinew%5D+%5BSliver%5D">Sinew Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D">Striking Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D">Virulent Sliver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLead%5D+%5Bthe%5D+%5BStampede%5D">Lead the Stampede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BWay%5D">Winding Way</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsh%5D+%5BBarrens%5D">Ash Barrens</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D">Snow-Covered Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D">Snow-Covered Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D">Snow-Covered Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurvivors'%5D+%5BEncampment%5D">Survivors' Encampment</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D">Thriving Grove</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

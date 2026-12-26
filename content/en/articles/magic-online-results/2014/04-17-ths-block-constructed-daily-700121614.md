@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-01-19 01:22:50+00'
   template: drupal
   sha256: 8cda26e5374682abd1a59c569a44f6f0ce5a2bc37935cf290418d02e91b1557c
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 17
 ---
 <section class="archive-deck" data-deck id="alignak_-">
 <h2>Alignak (4-0)</h2>
@@ -1113,12 +1105,7 @@ render_recovery:
 </div>
 </section>
 
-#### Frungy (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="frungy_-">
+<h2>Frungy (3-1)</h2>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

@@ -42,14 +42,6 @@ archive_source:
   captured_at: '2022-05-27 03:07:58+00'
   template: drupal
   sha256: 859a1f6577dd07315aa650805da4e8e7c020b16335a0547c3a88bd2afeea9f6f
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 6
 ---
 Thanks to tournament organizer Thomas Shea for the decklists. Each decklist shows the Sealed Deck the player built for the Swiss rounds. Finish information includes Top 8 performance.
 
@@ -666,12 +658,7 @@ Thanks to tournament organizer Thomas Shea for the decklists. Each decklist show
 
   
 
-#### Dave Shiels
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="dave_shiels">
+<h2>Dave Shiels</h2>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

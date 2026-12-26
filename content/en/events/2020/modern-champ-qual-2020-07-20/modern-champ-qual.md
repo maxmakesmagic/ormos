@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-03-07 16:22:04+00'
   template: drupal
   sha256: 42439762c9ab30158a52668367d96b00ca87a586d0d2a3ee5bc866d03f545a93
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 12
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -979,16 +971,24 @@ render_recovery:
 </div>
 </section>
 
-#### BERNASTORRES (12th Place)
-
-##### Modern Champs #12182511 on 07/19/2020
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Boggart Harbinger](https://web.archive.org/web/20200720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BHarbinger%5D) 4 [Conspicuous Snoop](https://web.archive.org/web/20200720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspicuous%5D+%5BSnoop%5D) 3 [Dark Confidant](https://web.archive.org/web/20200720000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BConfidant%5D) 1
+<section class="archive-deck" id="bernastorres_th_place">
+<h2>BERNASTORRES (12th Place)</h2>
+<p class="archive-deck-subtitle">Modern Champs #12182511 on 07/19/2020</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BHarbinger%5D">Boggart Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspicuous%5D+%5BSnoop%5D">Conspicuous Snoop</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BConfidant%5D">Dark Confidant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogtosser%5D+%5BBanneret%5D">Frogtosser Banneret</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

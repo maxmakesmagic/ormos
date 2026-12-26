@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-11-27 18:22:28+00'
   template: drupal
   sha256: 4fbdf5544974f8707303636af243265f13818f5db640fd89307e053f32bc3d9f
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 6
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -668,28 +660,49 @@ render_recovery:
 </div>
 </section>
 
-#### CrystalShard (4-1)
-
-##### Sealed ORIx6 Champs #8582248 on 08/15/2015
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Acolyte of the Inferno](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5Bof%5D+%5Bthe%5D+%5BInferno%5D) 1 [Ampryn Tactician](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmpryn%5D+%5BTactician%5D) 1 [Anointer of Champions](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnointer%5D+%5Bof%5D+%5BChampions%5D) 1 [Charging Griffin](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BGriffin%5D) 1 [Cleric of the Forward Order](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleric%5D+%5Bof%5D+%5Bthe%5D+%5BForward%5D+%5BOrder%5D) 2 [Ghirapur Gearcrafter](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGearcrafter%5D) 1 [Heavy Infantry](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeavy%5D+%5BInfantry%5D) 1 [Knight of the Pilgrim's Road](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BPilgrim%5D+%5BRoad%5D) 1 [Kytheon, Hero of Akros](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D) 1 [Kytheon's Irregulars](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon%5D+%5BIrregulars%5D) 2 [Mage-Ring Bully](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage-Ring%5D+%5BBully%5D) 1 [Patron of the Valiant](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BValiant%5D) 1 [Prickleboar](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickleboar%5D) 1 [Subterranean Scout](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubterranean%5D+%5BScout%5D) 1 [Volcanic Rambler](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BRambler%5D) 
-
-##### Sorcery (2)
-
-1 [Exquisite Firecraft](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExquisite%5D+%5BFirecraft%5D) 1 [Lightning Javelin](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BJavelin%5D) 
-
-##### Instant (2)
-
-1 [Fiery Impulse](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BImpulse%5D) 1 [Mighty Leap](https://web.archive.org/web/20150816000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D) 
-
-##### Enchantment (2)
-
-1
+<section class="archive-deck" id="crystalshard_-">
+<h2>CrystalShard (4-1)</h2>
+<p class="archive-deck-subtitle">Sealed ORIx6 Champs #8582248 on 08/15/2015</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (21)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcolyte%5D+%5Bof%5D+%5Bthe%5D+%5BInferno%5D">Acolyte of the Inferno</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmpryn%5D+%5BTactician%5D">Ampryn Tactician</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnointer%5D+%5Bof%5D+%5BChampions%5D">Anointer of Champions</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BGriffin%5D">Charging Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleric%5D+%5Bof%5D+%5Bthe%5D+%5BForward%5D+%5BOrder%5D">Cleric of the Forward Order</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGearcrafter%5D">Ghirapur Gearcrafter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeavy%5D+%5BInfantry%5D">Heavy Infantry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BPilgrim%5D+%5BRoad%5D">Knight of the Pilgrim's Road</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D">Kytheon, Hero of Akros</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon%5D+%5BIrregulars%5D">Kytheon's Irregulars</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage-Ring%5D+%5BBully%5D">Mage-Ring Bully</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BValiant%5D">Patron of the Valiant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickleboar%5D">Prickleboar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubterranean%5D+%5BScout%5D">Subterranean Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BRambler%5D">Volcanic Rambler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExquisite%5D+%5BFirecraft%5D">Exquisite Firecraft</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BJavelin%5D">Lightning Javelin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BImpulse%5D">Fiery Impulse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BLeap%5D">Mighty Leap</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

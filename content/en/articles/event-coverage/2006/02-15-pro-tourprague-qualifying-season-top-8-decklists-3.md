@@ -42,14 +42,6 @@ archive_source:
   captured_at: '2022-05-24 16:32:55+00'
   template: drupal
   sha256: ad99629067412d94bd27059540a2cad52f16bf2d9f8ba27f970b1be2b27ab692
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 6
 ---
 Thanks to tournament organizer Pete Hoefling for the decklists. Each decklist shows the Sealed Deck the player built for the Swiss rounds. Finish information includes Top 8 performance.
 
@@ -667,12 +659,7 @@ Thanks to tournament organizer Pete Hoefling for the decklists. Each decklist sh
 
   
 
-#### Gary Arant
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="gary_arant">
+<h2>Gary Arant</h2>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

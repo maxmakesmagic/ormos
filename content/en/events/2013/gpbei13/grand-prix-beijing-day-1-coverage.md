@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-10-20 09:17:39+00'
   template: drupal
   sha256: 417c29eb891fd00234eb02c928e6c53bca94b21ace9ca45a00bdd53f82d84be6
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 12
 ---
 [Top 8 Coverage](/en/articles/event-coverage/undated/zhou-brings-back-beijing) [Day 2 Coverage](https://web.archive.org/web/20130511000000/http://magic.wizards.com/en/events/coverage/gpbei13/grand-prix-beijing-day-2-coverage-2013-05-11) 
 
@@ -1349,20 +1341,41 @@ The last time a Grand Prix happened in mainland China, Li Bo took it down ruthle
 
 ![](https://media.magic.wizards.com/image_legacy_migration//mtg/images/daily/events/gpbei13/LiBo-Deck1.jpg)
 
-#### Li Bo
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Daggerdrome Imp](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaggerdrome%5D+%5BImp%5D) 1 [Perilous Shadow](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerilous%5D+%5BShadow%5D) 1 [Sewer Shambler](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewer%5D+%5BShambler%5D) 1 [Guttersnipe](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttersnipe%5D) 1 [Lobber Crew](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobber%5D+%5BCrew%5D) 1 [Rakdos Ragemutt](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BRagemutt%5D) 1 [Rakdos Shred-Freak](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BShred-Freak%5D) 1 [Balustrade Spy](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalustrade%5D+%5BSpy%5D) 1 [Ember Beast](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D) 1 [Towering Thunderfist](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BThunderfist%5D) 1 [Viashino Shanktail](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BShanktail%5D) 1 [Rakdos Drake](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BDrake%5D) 1 [Pyrewild Shaman](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrewild%5D+%5BShaman%5D) 
-
-##### Sorcery (5)
-
-1 [Mind Rot](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 1 [Dreadbore](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadbore%5D) 1 [Shadow Slice](https://web.archive.org/web/20130511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BSlice%5D) 1
+<section class="archive-deck" id="li_bo">
+<h2>Li Bo</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (17)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaggerdrome%5D+%5BImp%5D">Daggerdrome Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerilous%5D+%5BShadow%5D">Perilous Shadow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewer%5D+%5BShambler%5D">Sewer Shambler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttersnipe%5D">Guttersnipe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobber%5D+%5BCrew%5D">Lobber Crew</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BRagemutt%5D">Rakdos Ragemutt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BShred-Freak%5D">Rakdos Shred-Freak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalustrade%5D+%5BSpy%5D">Balustrade Spy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D">Ember Beast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BThunderfist%5D">Towering Thunderfist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BShanktail%5D">Viashino Shanktail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BDrake%5D">Rakdos Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrewild%5D+%5BShaman%5D">Pyrewild Shaman</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D">Mind Rot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadbore%5D">Dreadbore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BSlice%5D">Shadow Slice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMugging%5D">Mugging</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

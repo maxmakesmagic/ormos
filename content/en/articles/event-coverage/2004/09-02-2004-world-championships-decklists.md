@@ -42,14 +42,6 @@ archive_source:
   captured_at: '2021-05-03 17:46:22+00'
   template: drupal
   sha256: c3d5ff461b165ae4245fb778e25883a6935c290f6795321d2d09a796aabef4c2
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 30
 ---
 <section class="archive-deck" data-deck id="sasha_zorc">
 <h2>Sasha Zorc</h2>
@@ -688,27 +680,10 @@ render_recovery:
 
   
 
-#### Christoph Hölzl
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-0 Cards 
-
-0 Cards 
-
-0 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[Deal Another Hand](https://web.archive.org/web/20040902000000/https://magic.wizards.com/en)
-
-a:0:{} 
+<section class="archive-deck" id="christoph_hlzl">
+<h2>Christoph Hölzl</h2>
+<div class="archive-note"><p>The archived decklist contains no cards.</p></div>
+</section>
 
   
 

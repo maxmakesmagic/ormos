@@ -50,14 +50,9 @@ archive_source:
   captured_at: '2014-08-26 19:56:11+00'
   template: drupal
   sha256: 5452ee0994f2fdc86bae26b7b6219aa50f134fbcb729ea58a6e482df50e89fef
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 33
+incomplete_deck_download_links:
+- deck: 19
+  wayback_url: https://web.archive.org/web/20140817000000/http://magic.wizards.com/en/decklist/?n=Garrub%20%283-1%29
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -1191,25 +1186,11 @@ render_recovery:
 </div>
 </section>
 
-#### Garrub (3-1)
-
-##### Standard Daily #7379156 on 08/16/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140817000000/http://magic.wizards.com/en/decklist/?n=Garrub%20%283-1%29)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-0 Cards
-
-0 Cards
-
-0 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[Deal Another Hand](https://web.archive.org/web/20140817000000/http://magic.wizards.com/en)
+<section class="archive-deck" id="garrub_-">
+<h2>Garrub (3-1)</h2>
+<p class="archive-deck-subtitle">Standard Daily #7379156 on 08/16/2014</p>
+<div class="archive-note"><p>The archived decklist contains no cards.</p></div>
+</section>
 
 <section class="archive-deck" data-deck id="theimpossibleemu_-">
 <h2>theimpossibleemu (3-1)</h2>

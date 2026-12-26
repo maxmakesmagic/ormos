@@ -58,14 +58,15 @@ archive_source:
   captured_at: '2015-12-17 03:46:56+00'
   template: drupal
   sha256: 4e70da1d2bb4472ec9f4615520328b3188354d1dc527ad904f44bc249ede3357
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 5
+deck_sources:
+- capture_id: 1210639
+  url: http://magic.wizards.com/en/articles/archive/top-decks/using-your-graveyard-fun-and-profit-2015-01-23
+  wayback_url: https://web.archive.org/web/20170716104158id_/http://magic.wizards.com/en/articles/archive/top-decks/using-your-graveyard-fun-and-profit-2015-01-23
+  captured_at: '2017-07-16 10:41:58+00'
+  sha256: 963fdc35c06b988e1154b0f990303507b5ad2712ab12d03581792c23a92a584c
+incomplete_deck_download_links:
+- deck: 2
+  wayback_url: https://web.archive.org/web/20150123000000/http://magic.wizards.com/en/decklist/?n=Abzan%20Control
 ---
 [Last week](/en/articles/top-decks/2015/01-16-reforging-the-pillars-of-standard), I talked about how to update some of the current Top Decks (see, that's my column name, so I'm being synergistic), so this week I want to head in a new direction. That direction is straight to the graveyard, as there are a couple really powerful cards that reward you for heading there. While I do like drawing lots of cards, I have to admit that it's much easier to send cards directly to the graveyard, and cards like [Commune with the Gods](https://web.archive.org/web/20150123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commune+with+the+Gods) and [Satyr Wayfinder](https://web.archive.org/web/20150123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Satyr+Wayfinder) are evidence of that. Therefore, if you can utilize the graveyard well enough, it's like having a hand of 20 cards in the middle of the game. Apparently all I needed to do was translate "cards in graveyard" to "cards in hand" to get excited about graveyard decks, although I guess the efforts of [Tasigur, the Golden Fang](https://web.archive.org/web/20150123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tasigur%2C+the+Golden+Fang) and [Alesha, Who Smiles at Death](https://web.archive.org/web/20150123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alesha%2C+Who+Smiles+at+Death) help.
 
@@ -153,25 +154,65 @@ Between Sidisi and Tasigur, this deck can threaten the opponent much earlier tha
 
 Tasigur isn't guaranteed to show up in the same deck as Wayfinder, Courser, and Caryatid, but just about every time I try to build a Standard deck with Tasigur, those do end up making it in. The combo of self-mill, ramp, and knowing what your top card is when deciding when to activate Tasigur is an appealing one, and Tasigur works very well with this trio. For example, take Abzan Control with Tasigur:
 
-#### Abzan Control
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150123000000/http://magic.wizards.com/en/decklist/?n=Abzan%20Control)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-0 Cards 
-
-0 Cards 
-
-0 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
-
-[Deal Another Hand](https://web.archive.org/web/20150123000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="abzan_control">
+<h2>Abzan Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D">Liliana Vess</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth,%5D+%5BSun%5D+%5BChampion%5D">Elspeth, Sun's Champion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BRhino%5D">Siege Rhino</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D">Satyr Wayfinder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D">Tasigur, the Golden Fang</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnd%5D+%5BHostilities%5D">End Hostilities</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D">Read the Bones</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D">Murderous Cut</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D">Valorous Stance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BCharm%5D">Abzan Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtter%5D+%5BEnd%5D">Utter End</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D">Sandsteppe Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D">Temple of Malady</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D">Temple of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D">Urborg, Tomb of Yawgmoth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The addition of Wayfinder, Tasigur, and [Murderous Cut](https://web.archive.org/web/20150123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) makes this deck play way more efficiently in the middle stages of the game. One of the things I disliked about Abzan Midrange/Control before is that it's pretty much locked in to playing one spell per turn until late in the game, and this build gets around that. You aren't looking to rush out a turn-three Tasigur, although that will happen sometimes, and often you should look to play him on a turn where you can immediately activate him. This deck is all about attrition (and [Siege Rhino](https://web.archive.org/web/20150123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)s; Abzan is always about [Siege Rhino](https://web.archive.org/web/20150123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)), and making Tasigur into a guaranteed two-for-one is huge. Playing him for one or two mana, having him eat a spell of three or more mana, and getting the card back for an additional four mana is a very favorable exchange. It's even better when Tasigur finds you the second Tasigur, or [Abzan Charm](https://web.archive.org/web/20150123000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm)s that help dig, and with Liliana, five card draw spells, and three Tasigurs, it's not all that unlikely.
 

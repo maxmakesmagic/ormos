@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-07-03 23:29:41+00'
   template: drupal
   sha256: 9732d34916b8bdc24e1548fffef48af2f918dd20fbcefb104644b4be5cd3556e
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -1023,12 +1015,8 @@ render_recovery:
 </div>
 </section>
 
-#### \_CaT\_ (3-1)
-
-##### Standard Daily #7776511 on 12/16/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="_cat__-">
+<h2>_CaT_ (3-1)</h2>
+<p class="archive-deck-subtitle">Standard Daily #7776511 on 12/16/2014</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

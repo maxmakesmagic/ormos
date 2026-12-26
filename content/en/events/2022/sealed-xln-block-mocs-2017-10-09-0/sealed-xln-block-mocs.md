@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-07-05 20:28:00+00'
   template: drupal
   sha256: 1e842411c5332325605bed9c2ae969f854538f8ce2067fa420ff44ab6662cafc
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 6
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -669,12 +661,8 @@ render_recovery:
 </div>
 </section>
 
-#### Gemmanite (7-1)
-
-##### Sealed XLNx6 MOCS #10913696 on 10/08/2017
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="gemmanite_-">
+<h2>Gemmanite (7-1)</h2>
+<p class="archive-deck-subtitle">Sealed XLNx6 MOCS #10913696 on 10/08/2017</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

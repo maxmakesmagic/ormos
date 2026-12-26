@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-09-25 04:48:49+00'
   template: drupal
   sha256: 32960d7f4633fac7328b339637d62a1f4f98a7051bb9749dd885254d5e81f664
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 6
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -688,20 +680,38 @@ render_recovery:
 </div>
 </section>
 
-#### Bob12528 (5-1)
-
-##### Sealed M15x6 MOCS #7355969 on 08/08/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Chandra, Pyromaster](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BPyromaster%5D) 
-
-##### Creature (15)
-
-1 [Borderland Marauder](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMarauder%5D) 1 [Chasm Skulker](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChasm%5D+%5BSkulker%5D) 1 [Forge Devil](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForge%5D+%5BDevil%5D) 1 [Foundry Street Denizen](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 1 [Frost Lynx](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BLynx%5D) 1 [Fugitive Wizard](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFugitive%5D+%5BWizard%5D) 1 [Generator Servant](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenerator%5D+%5BServant%5D) 1 [Glacial Crasher](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BCrasher%5D) 1 [Kapsho Kitefins](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKapsho%5D+%5BKitefins%5D) 1 [Master of Predicaments](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BPredicaments%5D) 1 [Scrapyard Mongrel](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapyard%5D+%5BMongrel%5D) 1 [Scuttling Doom Engine](https://web.archive.org/web/20140809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttling%5D+%5BDoom%5D+%5BEngine%5D) 1
+<section class="archive-deck" id="bob_-">
+<h2>Bob12528 (5-1)</h2>
+<p class="archive-deck-subtitle">Sealed M15x6 MOCS #7355969 on 08/08/2014</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (13)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BPyromaster%5D">Chandra, Pyromaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMarauder%5D">Borderland Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChasm%5D+%5BSkulker%5D">Chasm Skulker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForge%5D+%5BDevil%5D">Forge Devil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D">Foundry Street Denizen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BLynx%5D">Frost Lynx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFugitive%5D+%5BWizard%5D">Fugitive Wizard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenerator%5D+%5BServant%5D">Generator Servant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BCrasher%5D">Glacial Crasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKapsho%5D+%5BKitefins%5D">Kapsho Kitefins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BPredicaments%5D">Master of Predicaments</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapyard%5D+%5BMongrel%5D">Scrapyard Mongrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttling%5D+%5BDoom%5D+%5BEngine%5D">Scuttling Doom Engine</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

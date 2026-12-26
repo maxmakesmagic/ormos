@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-05-21 23:19:51+00'
   template: drupal
   sha256: 7d6ae08fda373f82eddcfe8c4fa06d9b7fedbbf0b28deed8486bb82c02fa2a62
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -1011,16 +1003,21 @@ render_recovery:
 </div>
 </section>
 
-#### O\_danielakos (13th Place)
-
-##### Pioneer Challenge #12394232 on 03/05/2022
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-4
+<section class="archive-deck" id="o_danielakos_th_place">
+<h2>O_danielakos (13th Place)</h2>
+<p class="archive-deck-subtitle">Pioneer Challenge #12394232 on 03/05/2022</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (4)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArclight%5D+%5BPhoenix%5D">Arclight Phoenix</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

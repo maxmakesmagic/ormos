@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-01-21 11:21:06+00'
   template: drupal
   sha256: 2adffe8a8283a90d43664f84c62aad42394a09fd034c4997e6818824ffe08a10
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 6
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -670,12 +662,8 @@ render_recovery:
 </div>
 </section>
 
-#### Ivan19 (4-1)
-
-##### Sealed KTKx6 Champs #7679341 on 11/14/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="ivan_-">
+<h2>Ivan19 (4-1)</h2>
+<p class="archive-deck-subtitle">Sealed KTKx6 Champs #7679341 on 11/14/2014</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-10-26 20:52:40+00'
   template: drupal
   sha256: 5c12c99591921e3b03e56cc2f7b90eb48532871100d8950c0ccf0a6f8dab3529
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 10
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -900,10 +892,8 @@ render_recovery:
 </div>
 </section>
 
-#### keeline (10th Place)
-
-##### Vintage Challenge #12342308 on 09/26/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none)
+<section class="archive-deck" id="keeline_th_place">
+<h2>keeline (10th Place)</h2>
+<p class="archive-deck-subtitle">Vintage Challenge #12342308 on 09/26/2021</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

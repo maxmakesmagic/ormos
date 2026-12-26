@@ -58,14 +58,6 @@ archive_source:
   captured_at: '2021-12-09 05:48:38+00'
   template: drupal
   sha256: b6fe293639a9e863d71e2b526cd03daf5cdd6391d935807aefb1b89331f0a85d
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 10
 ---
 Something new and exciting awaited the competitors in the *Magic Online* World Championships on day two, something as yet untouched by members of the public: Masters Edition IV. The Masters Edition series has been a great way to get some of the more memorable cards predating Invasion block into *Magic Online*, and has been a popular format to draft, not only for the chance to pick up some [Force of Will](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)s or dual lands, but also for the unique drafting environment it provides.
 
@@ -831,20 +823,40 @@ Asahara was down to two cards in hand, and was now skipping his draw steps. The 
 </div>
 </section>
 
-#### Jabs (2-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Aesthir Glider](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAesthir%5D+%5BGlider%5D) 1 [Air Elemental](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAir%5D+%5BElemental%5D) 1 [Bird Maiden](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBird%5D+%5BMaiden%5D) 1 [Cloud Spirit](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BSpirit%5D) 1 [Dragon Engine](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BEngine%5D) 1 [Ebony Rhino](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEbony%5D+%5BRhino%5D) 1 [Giant Tortoise](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BTortoise%5D) 1 [Goblin Bully](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBully%5D) 1 [Goblin Firestarter](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFirestarter%5D) 1 [Ogre Taskmaster](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BTaskmaster%5D) 1 [Onulet](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOnulet%5D) 2 [Owl Familiar](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOwl%5D+%5BFamiliar%5D) 1 [Phantasmal Forces](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BForces%5D) 1 [Prodigal Sorcerer](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 1 [Water Elemental](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWater%5D+%5BElemental%5D) 
-
-##### Sorcery (4)
-
-1 [Fireball](https://web.archive.org/web/20101211000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D)
+<section class="archive-deck" id="jabs_-">
+<h2>Jabs (2-1)</h2>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (17)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAesthir%5D+%5BGlider%5D">Aesthir Glider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAir%5D+%5BElemental%5D">Air Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBird%5D+%5BMaiden%5D">Bird Maiden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5BSpirit%5D">Cloud Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BEngine%5D">Dragon Engine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEbony%5D+%5BRhino%5D">Ebony Rhino</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BTortoise%5D">Giant Tortoise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBully%5D">Goblin Bully</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFirestarter%5D">Goblin Firestarter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BTaskmaster%5D">Ogre Taskmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOnulet%5D">Onulet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOwl%5D+%5BFamiliar%5D">Owl Familiar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BForces%5D">Phantasmal Forces</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D">Prodigal Sorcerer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWater%5D+%5BElemental%5D">Water Elemental</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D">Fireball</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

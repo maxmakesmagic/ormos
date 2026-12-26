@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-10-04 23:34:11+00'
   template: drupal
   sha256: 72bfd736fdfabae14b5d52c70c33c5e41828d93c15817870ff5b33bd64e3eee4
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 17
 ---
 <section class="archive-deck" data-deck id="jannea_-">
 <h2>jannea (4-0)</h2>
@@ -1150,10 +1142,7 @@ render_recovery:
 </div>
 </section>
 
-#### CookiesAndAppleJuice (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none)
+<section class="archive-deck" id="cookiesandapplejuice_-">
+<h2>CookiesAndAppleJuice (3-1)</h2>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

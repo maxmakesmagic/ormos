@@ -66,14 +66,6 @@ archive_source:
   captured_at: '2022-05-24 01:14:45+00'
   template: drupal
   sha256: 93cf18815e8f31809a4ae8d07f8ae644ba56d1053bd3eebaaa4afd2afc4d2ac6
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -1063,24 +1055,35 @@ render_recovery:
 </div>
 </section>
 
-#### TonyBarker9 (14th Place)
-
-##### Standard Challenge #12414716 on 04/30/2022
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-4 [Goldspan Dragon](https://web.archive.org/web/20220501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldspan%5D+%5BDragon%5D) 3 [Lier, Disciple of the Drowned](https://web.archive.org/web/20220501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLier,%5D+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BDrowned%5D) 
-
-##### Sorcery (4)
-
-2 [Alchemist's Gambit](https://web.archive.org/web/20220501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BGambit%5D) 2 [Expressive Iteration](https://web.archive.org/web/20220501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpressive%5D+%5BIteration%5D) 
-
-##### Instant (26)
-
-4
+<section class="archive-deck" id="tonybarker_th_place">
+<h2>TonyBarker9 (14th Place)</h2>
+<p class="archive-deck-subtitle">Standard Challenge #12414716 on 04/30/2022</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (15)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldspan%5D+%5BDragon%5D">Goldspan Dragon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLier,%5D+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BDrowned%5D">Lier, Disciple of the Drowned</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BGambit%5D">Alchemist's Gambit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpressive%5D+%5BIteration%5D">Expressive Iteration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBig%5D+%5BScore%5D">Big Score</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

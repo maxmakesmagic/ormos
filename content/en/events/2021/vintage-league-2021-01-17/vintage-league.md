@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-12-02 13:09:53+00'
   template: drupal
   sha256: 3d58999b3dfdf1219667791ea56fae54ab324db6815804ee4b48ead8b951e95c
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 11
 ---
 *   [Decklists](#decklists)
 
@@ -880,12 +872,7 @@ render_recovery:
 </div>
 </section>
 
-#### AnUncannyFish (5-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="anuncannyfish_-">
+<h2>AnUncannyFish (5-0)</h2>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

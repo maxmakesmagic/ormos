@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-01-27 02:09:45+00'
   template: drupal
   sha256: 1de3bc5cc35cb89c48c50b17bbe611fe37bd9f886f142804f98a292a87d1ef5e
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -939,12 +931,8 @@ render_recovery:
 </div>
 </section>
 
-#### \_\_matsugan (3-2)
-
-##### Pioneer Preliminary #12090337 on 02/13/2020
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="__matsugan_-">
+<h2>__matsugan (3-2)</h2>
+<p class="archive-deck-subtitle">Pioneer Preliminary #12090337 on 02/13/2020</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

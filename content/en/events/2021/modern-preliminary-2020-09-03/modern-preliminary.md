@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-10-03 06:05:18+00'
   template: drupal
   sha256: 6e669a5ced9668e7d69a2ef719b01378373e9ca23728b97c6defbe7c9c589c89
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -960,12 +952,8 @@ render_recovery:
 </div>
 </section>
 
-#### BERNASTORRES (3-2)
-
-##### Modern Preliminary #12203348 on 09/02/2020
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="bernastorres_-">
+<h2>BERNASTORRES (3-2)</h2>
+<p class="archive-deck-subtitle">Modern Preliminary #12203348 on 09/02/2020</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

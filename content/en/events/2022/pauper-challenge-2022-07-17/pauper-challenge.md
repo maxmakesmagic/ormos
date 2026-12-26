@@ -66,14 +66,6 @@ archive_source:
   captured_at: '2022-09-30 23:45:52+00'
   template: drupal
   sha256: 5dc9abc35a0d6d14c86eeb92114b88a7f33d366d970d140b0bef18e0d55f5883
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 16
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -1079,12 +1071,8 @@ render_recovery:
 </div>
 </section>
 
-#### Hamuda (16th Place)
-
-##### Pauper Challenge #12442927 on 07/16/2022
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="hamuda_th_place">
+<h2>Hamuda (16th Place)</h2>
+<p class="archive-deck-subtitle">Pauper Challenge #12442927 on 07/16/2022</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

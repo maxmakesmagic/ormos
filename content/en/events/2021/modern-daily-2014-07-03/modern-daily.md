@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-11-30 16:22:20+00'
   template: drupal
   sha256: 8093c45b8c6b6160e4fd16316e40e67c8250b6412fc45e7d38f6fcd150c78b06
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -924,10 +916,8 @@ See the draft viewer for this event [here](https://web.archive.org/web/201407030
 </div>
 </section>
 
-#### Daryl\_Ayers (3-1)
-
-##### Modern Daily #7242083 on 07/02/2014
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none)
+<section class="archive-deck" id="daryl_ayers_-">
+<h2>Daryl_Ayers (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7242083 on 07/02/2014</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

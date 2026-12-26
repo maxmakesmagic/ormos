@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-01-26 03:14:30+00'
   template: drupal
   sha256: 7df104a325ef3d39c033d0ce68ae3eda43b0eb30d94fb1ba42f6b2e3b3106c71
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 13
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -925,16 +917,8 @@ render_recovery:
 </div>
 </section>
 
-#### benchsummer (3-2)
-
-##### Modern Preliminary #12218032 on 10/15/2020
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4
+<section class="archive-deck" id="benchsummer_-">
+<h2>benchsummer (3-2)</h2>
+<p class="archive-deck-subtitle">Modern Preliminary #12218032 on 10/15/2020</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

@@ -59,14 +59,6 @@ archive_source:
   captured_at: '2022-06-26 19:27:38+00'
   template: drupal
   sha256: f2cd4e7ab4c5e636f68ca5d41503d6b4e110cdc61a501a3e13463493f61b102d
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 17
 ---
 <section class="archive-deck" data-deck id="rmac_-">
 <h2>rmac (4-0)</h2>
@@ -1143,12 +1135,7 @@ render_recovery:
 </div>
 </section>
 
-#### Alakaterai (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="alakaterai_-">
+<h2>Alakaterai (3-1)</h2>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2022-05-17 23:57:58+00'
   template: drupal
   sha256: 511a745d91cf0a0c4797b328adbadcc98e3f7d5e30ba1c8137e2fa6fd0127f22
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 14
 ---
 *   [Bracket](#bracket)
 *   [Decklists](#decklists)
@@ -1038,12 +1030,8 @@ render_recovery:
 </div>
 </section>
 
-#### Folero (14th Place)
-
-##### Standard Challenge #12365712 on 12/19/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by:
+<section class="archive-deck" id="folero_th_place">
+<h2>Folero (14th Place)</h2>
+<p class="archive-deck-subtitle">Standard Challenge #12365712 on 12/19/2021</p>
+<div class="archive-note"><p>The capture ends before it lists any cards.</p></div>
+</section>

@@ -50,14 +50,6 @@ archive_source:
   captured_at: '2021-12-09 11:42:04+00'
   template: drupal
   sha256: 1689327b3e1ab060ccb75a99bb262cacab11f70fba645580c040d5467cc010f1
-render_recovery:
-- code: deck_widget_requires_review
-  element: a
-  reason: The archived deck widget has no visible card rows. The source capture may
-    contain data to recover it.
-  labels:
-  - Decklist
-  occurrences: 15
 ---
 *   [Decklists](#decklists)
 *   [Standings](#standings)
@@ -980,16 +972,21 @@ See the draft viewer for this event [here](https://web.archive.org/web/201503080
 </div>
 </section>
 
-#### NazarioBr (3-1)
-
-##### Pauper Daily #8046371 on 03/07/2015
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-4
+<section class="archive-deck" id="nazariobr_-">
+<h2>NazarioBr (3-1)</h2>
+<p class="archive-deck-subtitle">Pauper Daily #8046371 on 03/07/2015</p>
+<div class="archive-note"><p>The capture ends before the main deck total. Only the cards we can identify appear here.</p></div>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (4)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D">Glint Hawk</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
