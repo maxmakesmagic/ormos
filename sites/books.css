@@ -1,0 +1,38 @@
+#book-cycles h3 {
+  margin: 1.5rem 0 1rem;
+  padding-bottom: .35rem;
+  border-bottom: 1px solid var(--line);
+}
+#book-cycles ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+#book-cycles li { line-height: 1.35; }
+#book-cycles img {
+  display: block;
+  width: auto;
+  height: 10rem;
+  margin-bottom: .65rem;
+  box-shadow: 0 .15rem .4rem #0003;
+}
+#book-cycles span {
+  display: block;
+  margin-top: .3rem;
+  font: .95rem/1.4 var(--sans);
+  color: var(--muted);
+}
+#book-cycles span + a { font: .9rem/1.4 var(--sans); }
+
+@media (max-width: 40rem) {
+  #book-cycles ul { grid-template-columns: 1fr; }
+  #book-cycles li { display: flow-root; }
+  #book-cycles img {
+    float: left;
+    width: 4.6rem;
+    height: auto;
+    margin: 0 1rem 0 0;
+  }
+}
