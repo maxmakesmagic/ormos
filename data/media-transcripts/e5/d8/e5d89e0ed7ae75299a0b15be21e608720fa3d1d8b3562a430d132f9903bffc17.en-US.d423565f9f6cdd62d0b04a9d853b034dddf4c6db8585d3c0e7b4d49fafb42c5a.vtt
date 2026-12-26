@@ -1,0 +1,1402 @@
+WEBVTT
+
+00:00:00.320 --> 00:00:04.880
+<v Blake Rasmussen>Hello and welcome to the fifth episode of the Magic Story Podcast,</v>
+
+00:00:04.880 --> 00:00:09.200
+<v Blake Rasmussen>where we go behind the scenes with the people who create the worlds and characters of</v>
+
+00:00:09.200 --> 00:00:10.560
+<v Blake Rasmussen>Magic: The Gathering.</v>
+
+00:00:10.560 --> 00:00:13.200
+<v Blake Rasmussen>I'm Blake Rasmussen and I'll be your host.</v>
+
+00:00:13.200 --> 00:00:16.240
+<v Blake Rasmussen>Today we're here with designer Ari Levitch,</v>
+
+00:00:16.240 --> 00:00:21.760
+<v Blake Rasmussen>the creative lead for Aether Revolt and also one of the members of the Kaladesh</v>
+
+00:00:21.760 --> 00:00:23.360
+<v Blake Rasmussen>World Building Team.</v>
+
+00:00:23.360 --> 00:00:28.400
+<v Blake Rasmussen>He's here to talk about building Kaladesh and then shaking things up for Aether Revolt.</v>
+
+00:00:28.400 --> 00:00:29.280
+<v Blake Rasmussen>Welcome, Ari.</v>
+
+00:00:29.280 --> 00:00:30.950
+<v Ari Levitch>Thank you very much.</v>
+
+00:00:31.440 --> 00:00:36.240
+<v Blake Rasmussen>Let's start. I just rattled off all your titles and all the things you do.</v>
+
+00:00:36.240 --> 00:00:40.640
+<v Blake Rasmussen>Why don't you tell us what it means to be a creative lead for a set and to be on the world</v>
+
+00:00:40.640 --> 00:00:41.770
+<v Blake Rasmussen>building team?</v>
+
+00:00:41.770 --> 00:00:46.810
+<v Ari Levitch>So it's probably easier to start with world building and then kind of ramp up into the</v>
+
+00:00:46.810 --> 00:00:48.960
+<v Ari Levitch>creative lead elements.</v>
+
+00:00:49.050 --> 00:00:55.040
+<v Ari Levitch>To build a world is from our perspective is to essentially figure out kind of how</v>
+
+00:00:55.210 --> 00:00:59.130
+<v Ari Levitch>or what populates this world on kind of in a more simplistic way,</v>
+
+00:00:59.130 --> 00:01:04.090
+<v Ari Levitch>but really how does the essential elements of what makes a magic setting,</v>
+
+00:01:04.090 --> 00:01:05.690
+<v Ari Levitch>how does that make its way into this world?</v>
+
+00:01:05.690 --> 00:01:10.090
+<v Ari Levitch>For example, we know that one of the essential elements of magic is the four or the five</v>
+
+00:01:10.090 --> 00:01:14.090
+<v Ari Levitch>colors. And so we have to account for these things when we're building a world.</v>
+
+00:01:14.090 --> 00:01:17.450
+<v Ari Levitch>And we know there's going to be a variety of creature sizes,</v>
+
+00:01:17.450 --> 00:01:20.480
+<v Ari Levitch>because this game is about tapping creatures and fighting.</v>
+
+00:01:20.540 --> 00:01:25.260
+<v Ari Levitch>So we have to figure out just kind of how do we make this feel like a magic setting,</v>
+
+00:01:25.260 --> 00:01:28.450
+<v Ari Levitch>but also how does it feel like a rich lived in place?</v>
+
+00:01:28.700 --> 00:01:32.540
+<v Ari Levitch>And so one of my jobs as a world builder is to do essentially that.</v>
+
+00:01:32.540 --> 00:01:38.140
+<v Ari Levitch>And on Kaladesh, this was the first world that I was a part of from start to</v>
+
+00:01:38.140 --> 00:01:43.180
+<v Ari Levitch>finish. When I got to Wizards, they were partway through the world building for Tarkir.</v>
+
+00:01:43.180 --> 00:01:45.900
+<v Ari Levitch>So I got kind of got my...</v>
+
+00:01:45.900 --> 00:01:48.450
+<v Ari Levitch>cut my teeth on Tarkir and then</v>
+
+00:01:48.940 --> 00:01:49.810
+<v Ari Levitch>we went to</v>
+
+00:01:50.780 --> 00:01:55.180
+<v Ari Levitch>return-tos. We were on Zendikar, we were on Innistrad and this is really the first time</v>
+
+00:01:55.180 --> 00:01:58.320
+<v Ari Levitch>that I was able to be part of the process from start to finish.</v>
+
+00:01:58.320 --> 00:02:00.310
+<v Ari Levitch>So, it has a special place in my heart.</v>
+
+00:02:00.640 --> 00:02:04.800
+<v Ari Levitch>And then, being able to be the creative lead basically means take the creative vision,</v>
+
+00:02:04.800 --> 00:02:09.680
+<v Ari Levitch>what we see about the world of Kaladesh, particularly in this case, Aether Revolt,</v>
+
+00:02:09.680 --> 00:02:13.920
+<v Ari Levitch>where you have renegades who are still, they take the creative spirit of Kaladesh and</v>
+
+00:02:13.920 --> 00:02:16.320
+<v Ari Levitch>they're pulling that forward toward revolution.</v>
+
+00:02:16.320 --> 00:02:21.350
+<v Ari Levitch>Taking the creative vision of that and ushering it through the design process,</v>
+
+00:02:21.440 --> 00:02:25.920
+<v Ari Levitch>the development process, and then ultimately I'm responsible for writing all the art</v>
+
+00:02:25.920 --> 00:02:27.840
+<v Ari Levitch>descriptions on each of the cards.</v>
+
+00:02:27.840 --> 00:02:28.630
+<v Blake Rasmussen>Okay.</v>
+
+00:02:28.960 --> 00:02:32.320
+<v Blake Rasmussen>Now, you mentioned building this world.</v>
+
+00:02:32.320 --> 00:02:34.320
+<v Blake Rasmussen>Do you start with a blank canvas?</v>
+
+00:02:34.320 --> 00:02:39.360
+<v Blake Rasmussen>Do you start with a line that says, We're going to Chandra's homeworld, end story,</v>
+
+00:02:39.360 --> 00:02:40.640
+<v Blake Rasmussen>figure it out from there?</v>
+
+00:02:40.640 --> 00:02:43.200
+<v Blake Rasmussen>What do you start with when you start building a world?</v>
+
+00:02:43.200 --> 00:02:44.550
+<v Ari Levitch>It really depends.</v>
+
+00:02:44.560 --> 00:02:46.870
+<v Ari Levitch>Sometimes it is.</v>
+
+00:02:47.100 --> 00:02:50.540
+<v Ari Levitch>It is a top-down world, like we want to do the magic version of Greek mythology,</v>
+
+00:02:50.540 --> 00:02:52.300
+<v Ari Levitch>which is how we got to Theros.</v>
+
+00:02:52.300 --> 00:02:57.340
+<v Ari Levitch>Other times, it's more mechanical of just we want to do we want to do an artifact block.</v>
+
+00:02:57.340 --> 00:03:00.620
+<v Ari Levitch>And so Kaladesh was, or is an artifact block,</v>
+
+00:03:00.620 --> 00:03:04.050
+<v Ari Levitch>and we have to figure out how do we interpret that.</v>
+
+00:03:04.380 --> 00:03:09.900
+<v Ari Levitch>Kaladesh is also, you know, it was situated after we were on Innistrad,</v>
+
+00:03:09.900 --> 00:03:13.420
+<v Ari Levitch>so it was very kind of, there was a gloomy, kind of darker tone,</v>
+
+00:03:13.420 --> 00:03:16.700
+<v Ari Levitch>and we knew that we wanted to kind of refresh.</v>
+
+00:03:16.700 --> 00:03:18.300
+<v Ari Levitch>And how do we do an artifact set?</v>
+
+00:03:18.300 --> 00:03:21.010
+<v Ari Levitch>And also the last time we saw an artifact set was</v>
+
+00:03:21.820 --> 00:03:23.100
+<v Ari Levitch>New Phyrexia.</v>
+
+00:03:23.100 --> 00:03:26.610
+<v Ari Levitch>And so we wanted to really kind of delineate that.</v>
+
+00:03:26.830 --> 00:03:30.510
+<v Ari Levitch>Find something, find a uh, find a new space for what artifacts could mean.</v>
+
+00:03:30.510 --> 00:03:34.510
+<v Ari Levitch>And we really quickly arrived at what does an optimistic world look like?</v>
+
+00:03:34.510 --> 00:03:38.670
+<v Ari Levitch>Even though this is a you know game about fighting, how can we still bring in this you know</v>
+
+00:03:38.670 --> 00:03:39.950
+<v Ari Levitch>creative elements?</v>
+
+00:03:39.950 --> 00:03:44.430
+<v Ari Levitch>Artifacts are about creation and really kind of doubling down on that on that part of it.</v>
+
+00:03:44.430 --> 00:03:47.310
+<v Blake Rasmussen>Sure. So, um, Kaladesh, though,</v>
+
+00:03:47.310 --> 00:03:52.270
+<v Blake Rasmussen>was a little bit interesting because it the world kind of had to be built for magic origins</v>
+
+00:03:52.270 --> 00:03:53.870
+<v Blake Rasmussen>before it got its own set.</v>
+
+00:03:53.870 --> 00:03:56.910
+<v Blake Rasmussen>So, what kind of unique challenges did that present?</v>
+
+00:03:56.910 --> 00:04:02.110
+<v Ari Levitch>So, it's interesting because I was also the creative lead for origins, and uh,</v>
+
+00:04:02.110 --> 00:04:07.150
+<v Ari Levitch>I was given the lead on that when back when it was a core set because I was new at the</v>
+
+00:04:07.150 --> 00:04:10.900
+<v Ari Levitch>time, and so they're like, oh, that's fine, you'll just be able to do or you'll do.</v>
+
+00:04:10.940 --> 00:04:13.500
+<v Ari Levitch>You know, the core set, and you'll figure out what it means to be a lead.</v>
+
+00:04:13.500 --> 00:04:16.380
+<v Ari Levitch>And partway through, they're like, this is not a core set really anymore.</v>
+
+00:04:16.380 --> 00:04:19.980
+<v Ari Levitch>Now you're doing Magic Origins and trying to carve out what that means.</v>
+
+00:04:19.980 --> 00:04:22.130
+<v Ari Levitch>But particularly, you know, to</v>
+
+00:04:22.460 --> 00:04:26.220
+<v Ari Levitch>the story of Kaladesh of how we knew we were going to be going to Kaladesh.</v>
+
+00:04:26.220 --> 00:04:28.300
+<v Ari Levitch>Like, that's it was on the docket.</v>
+
+00:04:28.300 --> 00:04:29.660
+<v Ari Levitch>We knew this is Chandra's homeworld.</v>
+
+00:04:29.660 --> 00:04:35.420
+<v Ari Levitch>So there were pretty high stakes to showing it for the first time, debuting it in Origins.</v>
+
+00:04:35.420 --> 00:04:37.740
+<v Ari Levitch>And we had to do a lot of work ahead of time,</v>
+
+00:04:37.740 --> 00:04:40.770
+<v Ari Levitch>much farther ahead of when we were doing normal worlds.</v>
+
+00:04:40.860 --> 00:04:41.410
+<v Ari Levitch>And</v>
+
+00:04:41.740 --> 00:04:46.450
+<v Ari Levitch>essentially, we had to figure out a way to not contradict work we haven't done yet</v>
+
+00:04:46.860 --> 00:04:49.900
+<v Ari Levitch>and still, you know, make it feel like it is a real place.</v>
+
+00:04:49.900 --> 00:04:52.050
+<v Ari Levitch>And I think we got to a really good place.</v>
+
+00:04:52.060 --> 00:04:53.970
+<v Ari Levitch>It really came down to</v>
+
+00:04:54.780 --> 00:04:59.340
+<v Ari Levitch>when it became real for me is when Cynthia created the most Cynthia Sheppard,</v>
+
+00:04:59.340 --> 00:05:01.440
+<v Ari Levitch>who's now an art director for us, but.</v>
+
+00:05:01.440 --> 00:05:03.030
+<v Ari Levitch>At the time, she was doing</v>
+
+00:05:03.360 --> 00:05:05.440
+<v Ari Levitch>contract work, doing concept work for Origins,</v>
+
+00:05:05.440 --> 00:05:08.400
+<v Ari Levitch>and she was pulled off of Origins to work on stuff,</v>
+
+00:05:08.400 --> 00:05:12.320
+<v Ari Levitch>or she was pulled off of Innistrad to work on stuff for Origins, particularly for Kaladesh.</v>
+
+00:05:12.320 --> 00:05:15.280
+<v Ari Levitch>And she created the first Kaladesh gear.</v>
+
+00:05:15.280 --> 00:05:19.670
+<v Ari Levitch>And when I saw that, it started to kind of unfold this whole world of intricacy and</v>
+
+00:05:20.000 --> 00:05:22.560
+<v Ari Levitch>the attention to detail and artistic expression.</v>
+
+00:05:22.560 --> 00:05:25.750
+<v Ari Levitch>And kind of the world blossomed for me</v>
+
+00:05:26.160 --> 00:05:27.040
+<v Ari Levitch>out of that.</v>
+
+00:05:27.040 --> 00:05:27.750
+<v Blake Rasmussen>Okay.</v>
+
+00:05:28.160 --> 00:05:29.440
+<v Blake Rasmussen>Let's talk about that a little bit.</v>
+
+00:05:29.440 --> 00:05:30.230
+<v Blake Rasmussen>So,</v>
+
+00:05:30.640 --> 00:05:36.400
+<v Blake Rasmussen>how much does the art that's created in that development process</v>
+
+00:05:36.400 --> 00:05:37.920
+<v Blake Rasmussen>influence your vision of the world?</v>
+
+00:05:37.920 --> 00:05:41.600
+<v Blake Rasmussen>And how much does your vision of the world influence the art?</v>
+
+00:05:41.600 --> 00:05:43.270
+<v Ari Levitch>It's a back and forth.</v>
+
+00:05:43.280 --> 00:05:45.430
+<v Ari Levitch>There are usually, you know, there's.</v>
+
+00:05:46.010 --> 00:05:51.770
+<v Ari Levitch>There are certain ideas about a world that we have that are either affirmed or redirected</v>
+
+00:05:51.770 --> 00:05:53.920
+<v Ari Levitch>when we start seeing art come out.</v>
+
+00:05:54.170 --> 00:05:58.570
+<v Ari Levitch>And that takes, you know, one thing you could do is resist what comes out of the art and be</v>
+
+00:05:58.570 --> 00:06:00.410
+<v Ari Levitch>like, that's not exactly what I had in mind.</v>
+
+00:06:00.410 --> 00:06:02.330
+<v Ari Levitch>Or you could, for me, you know,</v>
+
+00:06:02.330 --> 00:06:07.210
+<v Ari Levitch>I had a background where I started doing comics and I'm not an artist.</v>
+
+00:06:07.210 --> 00:06:11.530
+<v Ari Levitch>And one of the things that I loved about the collaborative process working on comics is</v>
+
+00:06:11.530 --> 00:06:13.930
+<v Ari Levitch>seeing an artist interpretation of ideas that I had.</v>
+
+00:06:13.930 --> 00:06:18.650
+<v Ari Levitch>And that obviously, I mean, there's feedback there where I would then take some of those</v>
+
+00:06:18.650 --> 00:06:22.490
+<v Ari Levitch>ideas and turn that into part of the narrative or into the world building.</v>
+
+00:06:22.490 --> 00:06:25.920
+<v Ari Levitch>Because it's, you know, you want good ideas to.</v>
+
+00:06:26.170 --> 00:06:27.370
+<v Ari Levitch>to see the light of day.</v>
+
+00:06:27.370 --> 00:06:28.240
+<v Blake Rasmussen>Yeah.</v>
+
+00:06:28.810 --> 00:06:34.570
+<v Blake Rasmussen>Speaking of good ideas, Kaladesh had some unique races in</v>
+
+00:06:34.570 --> 00:06:38.000
+<v Blake Rasmussen>it, and very unique for magic.</v>
+
+00:06:38.010 --> 00:06:39.920
+<v Blake Rasmussen>Let's start with the Aetherborn.</v>
+
+00:06:39.930 --> 00:06:43.770
+<v Blake Rasmussen>Where did the inspiration for the Aetherborn come from?</v>
+
+00:06:43.770 --> 00:06:48.170
+<v Ari Levitch>So the Aetherborn are an example of how we always have to keep the game in mind when we're</v>
+
+00:06:48.170 --> 00:06:49.600
+<v Ari Levitch>creating worlds.</v>
+
+00:06:49.610 --> 00:06:53.040
+<v Ari Levitch>We knew that as optimistic a place as this is,</v>
+
+00:06:53.130 --> 00:06:56.330
+<v Ari Levitch>the color black has to exist in this world.</v>
+
+00:06:56.330 --> 00:06:58.170
+<v Ari Levitch>We're not going to do a world without black.</v>
+
+00:06:58.170 --> 00:07:03.370
+<v Ari Levitch>And so we had to figure out what is the Kaladesh kind of optimistic interpretation of</v>
+
+00:07:03.370 --> 00:07:08.610
+<v Ari Levitch>black. And You know, we started thinking about before we even arrived at Aetherborn, like,</v>
+
+00:07:08.610 --> 00:07:09.240
+<v Ari Levitch>what is</v>
+
+00:07:09.810 --> 00:07:11.250
+<v Ari Levitch>the black philosophy here?</v>
+
+00:07:11.250 --> 00:07:16.770
+<v Ari Levitch>And this idea of self-indulgence, the idea of self-gratification being kind</v>
+
+00:07:16.770 --> 00:07:19.480
+<v Ari Levitch>of the black, what black means here.</v>
+
+00:07:19.490 --> 00:07:25.250
+<v Ari Levitch>And we also knew when we were doing kind of a steampunk-inspired plane that developed</v>
+
+00:07:25.250 --> 00:07:30.520
+<v Ari Levitch>into our concept of aetherpunk, we knew that we didn't want to see kind of the dreary</v>
+
+00:07:31.250 --> 00:07:35.250
+<v Ari Levitch>kind of gray skies over London vibe that we get with a lot of steampunk.</v>
+
+00:07:35.250 --> 00:07:38.290
+<v Ari Levitch>And so we had to figure out: okay, there's not pollution here.</v>
+
+00:07:38.290 --> 00:07:39.160
+<v Ari Levitch>This is</v>
+
+00:07:39.650 --> 00:07:45.810
+<v Ari Levitch>the source of tension in this block is not going to be about, you know, our machines,</v>
+
+00:07:45.810 --> 00:07:49.010
+<v Ari Levitch>the source of, you know, ills of society or anything like that.</v>
+
+00:07:49.010 --> 00:07:50.290
+<v Ari Levitch>It wasn't that kind of conflict.</v>
+
+00:07:50.290 --> 00:07:53.240
+<v Ari Levitch>And so we knew that we didn't want pollution to be a part of it.</v>
+
+00:07:53.250 --> 00:07:55.560
+<v Ari Levitch>And so we realized that.</v>
+
+00:07:55.740 --> 00:08:01.970
+<v Ari Levitch>We have an opportunity here to take the byproduct of the aether refining process</v>
+
+00:08:02.300 --> 00:08:04.700
+<v Ari Levitch>and create life out of that.</v>
+
+00:08:04.700 --> 00:08:09.810
+<v Ari Levitch>And that's the most optimistic thing you could do, or at least what we arrived at, was</v>
+
+00:08:10.140 --> 00:08:10.690
+<v Ari Levitch>even</v>
+
+00:08:13.260 --> 00:08:15.660
+<v Ari Levitch>black here is creative that way.</v>
+
+00:08:15.660 --> 00:08:16.690
+<v Blake Rasmussen>Sure.</v>
+
+00:08:17.100 --> 00:08:19.500
+<v Blake Rasmussen>Did the Aetherborn go through any iterations?</v>
+
+00:08:19.500 --> 00:08:22.130
+<v Blake Rasmussen>Did they kind of come out fully formed?</v>
+
+00:08:22.460 --> 00:08:24.370
+<v Ari Levitch>No, we didn't know anything about them.</v>
+
+00:08:24.460 --> 00:08:28.690
+<v Ari Levitch>I mean, there was nothing really to go on other than this is a race of aether.</v>
+
+00:08:28.700 --> 00:08:30.690
+<v Ari Levitch>This is a race of.</v>
+
+00:08:30.900 --> 00:08:34.580
+<v Ari Levitch>You know, of Kaladesh and like trying to figure out what that meant.</v>
+
+00:08:34.580 --> 00:08:36.170
+<v Ari Levitch>And they went through iterations.</v>
+
+00:08:36.340 --> 00:08:41.290
+<v Ari Levitch>We were, you know, wondering: our creature type conversation that we had over Aetherborn</v>
+
+00:08:41.540 --> 00:08:44.980
+<v Ari Levitch>really demonstrated how much iteration they went through.</v>
+
+00:08:44.980 --> 00:08:47.380
+<v Ari Levitch>You know, are they supposed to be elementals?</v>
+
+00:08:47.380 --> 00:08:48.420
+<v Ari Levitch>Because what is aether?</v>
+
+00:08:48.420 --> 00:08:51.540
+<v Ari Levitch>And we're really getting into kind of metaphysics here.</v>
+
+00:08:51.540 --> 00:08:54.100
+<v Ari Levitch>We ultimately realized that they are their own thing,</v>
+
+00:08:54.100 --> 00:08:57.460
+<v Ari Levitch>that they are something uniquely made of aether.</v>
+
+00:08:57.460 --> 00:09:01.940
+<v Ari Levitch>And, you know, having the creature type Aetherborn just really kind of gave them their own</v>
+
+00:09:01.940 --> 00:09:02.740
+<v Ari Levitch>identity.</v>
+
+00:09:02.740 --> 00:09:03.770
+<v Blake Rasmussen>Sure.</v>
+
+00:09:04.420 --> 00:09:06.020
+<v Blake Rasmussen>What about gremlins?</v>
+
+00:09:06.020 --> 00:09:11.700
+<v Ari Levitch>So gremlins, gremlins, so we're choosing our red-aligned race,</v>
+
+00:09:11.700 --> 00:09:13.980
+<v Ari Levitch>and we kind of had a sense that.</v>
+
+00:09:13.980 --> 00:09:17.890
+<v Ari Levitch>Humans here not are you know they exist in all colors, but they</v>
+
+00:09:19.260 --> 00:09:22.860
+<v Ari Levitch>They they leaned red heavily and so we're like okay,</v>
+
+00:09:22.860 --> 00:09:26.940
+<v Ari Levitch>we want to think of our a red-aligned race We could you know, do we do goblins here?</v>
+
+00:09:26.940 --> 00:09:29.260
+<v Ari Levitch>Goblins have you know trope space of being tinkery here,</v>
+
+00:09:29.260 --> 00:09:34.300
+<v Ari Levitch>but we also had dwarves in the kind of builder space and we had an opportunity to build the</v>
+
+00:09:34.300 --> 00:09:40.140
+<v Ari Levitch>mischief race here being gremlins that are kind of at odds with the creation</v>
+
+00:09:40.140 --> 00:09:42.940
+<v Ari Levitch>aspects here on Kaladesh,</v>
+
+00:09:42.940 --> 00:09:48.620
+<v Ari Levitch>but they are kind of playfully destructive and they were a great outlet for you know</v>
+
+00:09:48.620 --> 00:09:52.700
+<v Ari Levitch>for a little bit of humor here, but also feeling like just part of the world that yeah,</v>
+
+00:09:52.700 --> 00:09:56.380
+<v Ari Levitch>you create. But there's there's always something that could threaten your creations in a</v>
+
+00:09:56.380 --> 00:09:59.180
+<v Ari Levitch>way that is not necessarily nefarious, but is more, you know,</v>
+
+00:09:59.180 --> 00:10:01.650
+<v Ari Levitch>more fun that this is a part of.</v>
+
+00:10:01.870 --> 00:10:03.390
+<v Ari Levitch>Part of living on Kaladesh.</v>
+
+00:10:03.390 --> 00:10:08.580
+<v Blake Rasmussen>Okay. Do you have a favorite gremlin art or a favorite gremlin card?</v>
+
+00:10:08.590 --> 00:10:10.180
+<v Ari Levitch>Oh boy.</v>
+
+00:10:10.270 --> 00:10:12.910
+<v Ari Levitch>The the grubs are adorable.</v>
+
+00:10:12.910 --> 00:10:13.780
+<v Ari Levitch>Um</v>
+
+00:10:14.590 --> 00:10:15.950
+<v Ari Levitch>trying to think of the other one.</v>
+
+00:10:15.950 --> 00:10:17.870
+<v Ari Levitch>Uh there's I forgot the name of it now.</v>
+
+00:10:17.870 --> 00:10:21.540
+<v Ari Levitch>Um the one that is threatening the Sol Ring.</v>
+
+00:10:21.630 --> 00:10:23.390
+<v Blake Rasmussen>Oh uh the intruder.</v>
+
+00:10:23.390 --> 00:10:25.710
+<v Blake Rasmussen>Yeah. The intruder is the ravenous intruder.</v>
+
+00:10:25.710 --> 00:10:27.460
+<v Ari Levitch>The ravenous intruder is uh</v>
+
+00:10:27.950 --> 00:10:29.620
+<v Ari Levitch>is just fantastic.</v>
+
+00:10:29.630 --> 00:10:33.390
+<v Ari Levitch>You know, to me it creates the the exact right amount of tension.</v>
+
+00:10:33.390 --> 00:10:34.910
+<v Ari Levitch>Uh I love Sol Ring.</v>
+
+00:10:34.910 --> 00:10:37.630
+<v Ari Levitch>I anyway I mean that's just I mean who doesn't?</v>
+
+00:10:37.630 --> 00:10:42.340
+<v Ari Levitch>And just seeing especially the masterpiece version of that being threatened in art is</v>
+
+00:10:42.880 --> 00:10:44.640
+<v Ari Levitch>Kind of hits me in the gut.</v>
+
+00:10:44.640 --> 00:10:47.830
+<v Blake Rasmussen>Great. Now you've touched on this a little bit,</v>
+
+00:10:48.240 --> 00:10:53.760
+<v Blake Rasmussen>actually quite a bit, about Kaladesh being a happier, brighter world than we're used to.</v>
+
+00:10:53.760 --> 00:10:56.000
+<v Blake Rasmussen>And it sounds like that was a conscious decision.</v>
+
+00:10:56.000 --> 00:11:01.280
+<v Blake Rasmussen>Can you talk a little bit about why we decided to make a brighter world and how you guys</v>
+
+00:11:01.280 --> 00:11:03.030
+<v Blake Rasmussen>went about making that happen?</v>
+
+00:11:03.040 --> 00:11:07.670
+<v Ari Levitch>Yeah, so the idea comes down to, you know, a big part of...</v>
+
+00:11:08.560 --> 00:11:12.960
+<v Ari Levitch>of our game about the idea of releasing multiple worlds and multiple sets and you know in</v>
+
+00:11:12.960 --> 00:11:18.160
+<v Ari Levitch>succession is the idea of novelty and sometimes that comes in the sense of this is a brand</v>
+
+00:11:18.160 --> 00:11:22.720
+<v Ari Levitch>new world which Kaladesh is but it's also sometimes it's just what is new right now like</v>
+
+00:11:22.720 --> 00:11:24.550
+<v Ari Levitch>what is the breath of fresh air that we want</v>
+
+00:11:24.920 --> 00:11:25.950
+<v Ari Levitch>And again,</v>
+
+00:11:26.600 --> 00:11:29.950
+<v Ari Levitch>coming off of Innistrad or even</v>
+
+00:11:30.440 --> 00:11:36.990
+<v Ari Levitch>kind of the cosmic horror or the monsters that were the Eldrazi on Zendikar,</v>
+
+00:11:37.080 --> 00:11:39.480
+<v Ari Levitch>this felt like the right place to do this.</v>
+
+00:11:39.480 --> 00:11:40.030
+<v Ari Levitch>And</v>
+
+00:11:40.840 --> 00:11:43.870
+<v Ari Levitch>yeah, I mean, we knew, again, setting out to also</v>
+
+00:11:44.280 --> 00:11:47.240
+<v Ari Levitch>create that artifact set that is not New Phyrexia.</v>
+
+00:11:47.240 --> 00:11:50.920
+<v Ari Levitch>And so all of these things converge to this is the right place to deploy this more</v>
+
+00:11:50.920 --> 00:11:52.040
+<v Ari Levitch>optimistic place.</v>
+
+00:11:52.040 --> 00:11:53.150
+<v Blake Rasmussen>Okay, so how</v>
+
+00:11:54.120 --> 00:11:59.800
+<v Blake Rasmussen>through the art and the cards and the creative process were you able to show that optimism?</v>
+
+00:11:59.800 --> 00:12:02.590
+<v Blake Rasmussen>What did you do different from other sets?</v>
+
+00:12:03.480 --> 00:12:07.550
+<v Ari Levitch>A lot of it, I mean, it's a very colorful place, you know, pulling a lot of inspiration</v>
+
+00:12:08.200 --> 00:12:08.750
+<v Ari Levitch>from</v>
+
+00:12:09.400 --> 00:12:12.030
+<v Ari Levitch>India. There's a lot of bright colors there.</v>
+
+00:12:13.090 --> 00:12:16.760
+<v Ari Levitch>The idea of the entire city looks like it's a</v>
+
+00:12:18.210 --> 00:12:21.170
+<v Ari Levitch>singular device, that everything is kind of modular and moving.</v>
+
+00:12:21.170 --> 00:12:23.400
+<v Ari Levitch>There's a sense of motion there.</v>
+
+00:12:24.130 --> 00:12:24.680
+<v Ari Levitch>And</v>
+
+00:12:25.810 --> 00:12:28.530
+<v Ari Levitch>a lot of the spells that would normally do damage,</v>
+
+00:12:28.530 --> 00:12:32.280
+<v Ari Levitch>it's rather than showing the victim of that damage, which we typically show,</v>
+
+00:12:32.770 --> 00:12:34.370
+<v Ari Levitch>we show people with tools.</v>
+
+00:12:34.370 --> 00:12:38.610
+<v Ari Levitch>And these tools, yeah, they could be used to cause harm, but ultimately they're, you know,</v>
+
+00:12:38.610 --> 00:12:40.520
+<v Ari Levitch>creative in function.</v>
+
+00:12:40.850 --> 00:12:44.370
+<v Ari Levitch>And even like having airships, there's this sense of like adventure here.</v>
+
+00:12:44.370 --> 00:12:45.880
+<v Ari Levitch>And just the</v>
+
+00:12:46.450 --> 00:12:47.480
+<v Ari Levitch>yeah, just</v>
+
+00:12:48.130 --> 00:12:51.970
+<v Ari Levitch>when you, when you look at these cards, there's bright blue skies oftentimes and swirling</v>
+
+00:12:51.970 --> 00:12:55.010
+<v Ari Levitch>aether. And it is a place of all the planes in the multiverse,</v>
+
+00:12:55.010 --> 00:12:57.010
+<v Ari Levitch>I actually think I would want to live here.</v>
+
+00:12:57.010 --> 00:12:57.720
+<v Blake Rasmussen>Okay.</v>
+
+00:12:58.220 --> 00:12:59.170
+<v Blake Rasmussen>Okay, so</v>
+
+00:12:59.500 --> 00:13:03.100
+<v Blake Rasmussen>when you were talking about that, one of the examples that came to mind was unlicensed</v>
+
+00:13:03.100 --> 00:13:04.220
+<v Blake Rasmussen>disintegration.</v>
+
+00:13:04.220 --> 00:13:07.820
+<v Blake Rasmussen>So when we print Terminate, we normally show the creature getting killed,</v>
+
+00:13:07.820 --> 00:13:12.540
+<v Blake Rasmussen>but in unlicensed disintegration, it's a guy with a thing that's going to blow up,</v>
+
+00:13:12.540 --> 00:13:15.020
+<v Blake Rasmussen>going to cause a lot of pain, but hasn't yet.</v>
+
+00:13:15.020 --> 00:13:18.370
+<v Ari Levitch>Right. Same in Aether Revolt, there's shock.</v>
+
+00:13:18.460 --> 00:13:22.700
+<v Ari Levitch>You know, the person is not being shocked, but there's a person holding an implement,</v>
+
+00:13:22.700 --> 00:13:23.570
+<v Ari Levitch>you know, with</v>
+
+00:13:25.260 --> 00:13:28.940
+<v Ari Levitch>an arc going between two bits of metal on this gauntlet they're carrying.</v>
+
+00:13:28.940 --> 00:13:32.380
+<v Ari Levitch>And yeah, I mean, we know what that can do, but we know that, oh, wow,</v>
+
+00:13:32.380 --> 00:13:34.620
+<v Ari Levitch>that's an amazing tool that this person created.</v>
+
+00:13:34.620 --> 00:13:36.210
+<v Blake Rasmussen>Okay. Um.</v>
+
+00:13:36.490 --> 00:13:40.250
+<v Blake Rasmussen>So, again, that gets back to the back and forth between you and art.</v>
+
+00:13:40.250 --> 00:13:40.800
+<v Blake Rasmussen>And</v>
+
+00:13:41.130 --> 00:13:44.320
+<v Blake Rasmussen>how collaborative is the world building process?</v>
+
+00:13:44.410 --> 00:13:46.960
+<v Ari Levitch>It's becoming increasingly so.</v>
+
+00:13:47.210 --> 00:13:50.880
+<v Ari Levitch>You know, our game is very visual, and</v>
+
+00:13:51.290 --> 00:13:56.410
+<v Ari Levitch>it could easily be a situation where the people crafting the words of the world building</v>
+
+00:13:56.410 --> 00:13:59.450
+<v Ari Levitch>are doing their thing, and then we have a concept push,</v>
+
+00:13:59.450 --> 00:14:02.970
+<v Ari Levitch>and then the art director has their idea of what this world is.</v>
+
+00:14:02.970 --> 00:14:05.200
+<v Ari Levitch>And you could easily get to a world where</v>
+
+00:14:05.850 --> 00:14:08.000
+<v Ari Levitch>they're just divergent.</v>
+
+00:14:08.090 --> 00:14:08.640
+<v Ari Levitch>And</v>
+
+00:14:09.050 --> 00:14:12.160
+<v Ari Levitch>our creative team has grown over the years, but we're getting</v>
+
+00:14:13.210 --> 00:14:15.290
+<v Ari Levitch>really close. And the idea of having communication,</v>
+
+00:14:15.290 --> 00:14:17.680
+<v Ari Levitch>and particularly between a creative lead and</v>
+
+00:14:19.210 --> 00:14:21.370
+<v Ari Levitch>the art director, is crucial.</v>
+
+00:14:21.370 --> 00:14:25.450
+<v Ari Levitch>And so, just kind of creating a unified vision is really important.</v>
+
+00:14:25.450 --> 00:14:26.240
+<v Blake Rasmussen>Okay.</v>
+
+00:14:27.660 --> 00:14:31.410
+<v Blake Rasmussen>So, when you're doing world creation,</v>
+
+00:14:31.980 --> 00:14:33.900
+<v Blake Rasmussen>how do you divide up who's doing what?</v>
+
+00:14:33.900 --> 00:14:37.500
+<v Blake Rasmussen>Is everybody in a big room talking about everything, or do they say, Ari,</v>
+
+00:14:37.500 --> 00:14:39.500
+<v Blake Rasmussen>you're responsible for the red race?</v>
+
+00:14:39.500 --> 00:14:40.850
+<v Blake Rasmussen>Go figure that out.</v>
+
+00:14:40.860 --> 00:14:42.210
+<v Ari Levitch>It's a mix of the two.</v>
+
+00:14:42.300 --> 00:14:44.130
+<v Ari Levitch>There's a lot of homework where, yeah,</v>
+
+00:14:44.780 --> 00:14:46.860
+<v Ari Levitch>you're given a particular race.</v>
+
+00:14:46.860 --> 00:14:47.890
+<v Ari Levitch>I was given,</v>
+
+00:14:48.380 --> 00:14:53.090
+<v Ari Levitch>I wasn't given, I claimed dwarves so I could do the writing on them.</v>
+
+00:14:53.260 --> 00:14:55.980
+<v Ari Levitch>And each person is given their responsibilities,</v>
+
+00:14:55.980 --> 00:15:00.060
+<v Ari Levitch>whether it's races or it's parts of the world.</v>
+
+00:15:00.060 --> 00:15:02.930
+<v Ari Levitch>One of the things that we did this time around is knowing that.</v>
+
+00:15:03.270 --> 00:15:06.310
+<v Ari Levitch>We're going to need to show a variety of places,</v>
+
+00:15:06.310 --> 00:15:11.030
+<v Ari Levitch>and that we wanted this cosmopolitan aspect of the main city, Ghirapur.</v>
+
+00:15:11.030 --> 00:15:15.590
+<v Ari Levitch>We decided to create these neighborhoods that were each kind of associated with two</v>
+
+00:15:15.590 --> 00:15:20.310
+<v Ari Levitch>different colors. And just to kind of make sure that we're kind of that we're going through</v>
+
+00:15:20.310 --> 00:15:23.030
+<v Ari Levitch>the list of places that we're going to see on cards,</v>
+
+00:15:23.030 --> 00:15:25.110
+<v Ari Levitch>do we have options for all of these things?</v>
+
+00:15:25.110 --> 00:15:28.950
+<v Ari Levitch>And so, yeah, there's a lot of homework, and then it's a lot of taking that homework and</v>
+
+00:15:28.950 --> 00:15:34.310
+<v Ari Levitch>bringing it to our meetings and kind of going over it, making sure we're not, you know,</v>
+
+00:15:34.310 --> 00:15:35.340
+<v Ari Levitch>we're not</v>
+
+00:15:35.670 --> 00:15:40.470
+<v Ari Levitch>stepping on each other's toes or that it's, you know, we're trying to also fill gaps.</v>
+
+00:15:40.470 --> 00:15:43.820
+<v Ari Levitch>Like, does this whole place feel consistent when it's all together?</v>
+
+00:15:44.630 --> 00:15:45.180
+<v Ari Levitch>And</v>
+
+00:15:45.740 --> 00:15:49.180
+<v Ari Levitch>Doug was the creative lead on the world building for Kaladesh,</v>
+
+00:15:49.180 --> 00:15:53.100
+<v Ari Levitch>and it kind of fell to him to really tie it together.</v>
+
+00:15:53.100 --> 00:15:57.020
+<v Blake Rasmussen>Okay. So you said you were particularly responsible for the dwarves.</v>
+
+00:15:57.020 --> 00:16:01.810
+<v Blake Rasmussen>Were there any other areas that you were particularly assigned or claimed?</v>
+
+00:16:03.020 --> 00:16:05.330
+<v Ari Levitch>Mostly it was the dwarves and</v>
+
+00:16:06.060 --> 00:16:07.180
+<v Ari Levitch>things associated with dwarves.</v>
+
+00:16:07.180 --> 00:16:08.620
+<v Ari Levitch>Like they're the build aspect.</v>
+
+00:16:08.620 --> 00:16:11.900
+<v Ari Levitch>I mean, there's a whole aether cycle that Doug explored,</v>
+
+00:16:11.900 --> 00:16:15.340
+<v Ari Levitch>and one of the steps in the aether cycle is the build aspect,</v>
+
+00:16:15.340 --> 00:16:17.260
+<v Ari Levitch>and the dwarves really embody that.</v>
+
+00:16:17.260 --> 00:16:21.810
+<v Ari Levitch>So I kind of did a lot of explorations on what that means and what they excel at.</v>
+
+00:16:21.900 --> 00:16:26.290
+<v Ari Levitch>And then when we carved up the parts of the city, we</v>
+
+00:16:27.610 --> 00:16:29.440
+<v Ari Levitch>I don't remember which ones I did now.</v>
+
+00:16:29.930 --> 00:16:31.360
+<v Ari Levitch>I think one in particular</v>
+
+00:16:31.690 --> 00:16:35.610
+<v Ari Levitch>that I did that I really liked was the writing on Aradara Station,</v>
+
+00:16:35.610 --> 00:16:39.450
+<v Ari Levitch>which is the major kind of train station on Ghirapur.</v>
+
+00:16:39.450 --> 00:16:44.970
+<v Ari Levitch>And it has this, it's a combination of a big arboretum and a train</v>
+
+00:16:44.970 --> 00:16:47.760
+<v Ari Levitch>station. So there's this huge statuary garden</v>
+
+00:16:48.170 --> 00:16:53.450
+<v Ari Levitch>in the train station, and statuary has all basically statues of celebrity inventors.</v>
+
+00:16:53.450 --> 00:16:58.090
+<v Ari Levitch>We loved this idea that the people that are kind of idolized here are other inventors.</v>
+
+00:16:58.090 --> 00:17:01.530
+<v Ari Levitch>So having this place almost like this Hall of Fame of inventors was something that kind of</v>
+
+00:17:01.530 --> 00:17:03.370
+<v Ari Levitch>inspired me.</v>
+
+00:17:03.370 --> 00:17:05.360
+<v Ari Levitch>And kind of just seeing how</v>
+
+00:17:06.570 --> 00:17:10.170
+<v Ari Levitch>all the different writers got to kind of fill out what the city is here.</v>
+
+00:17:10.170 --> 00:17:12.160
+<v Ari Levitch>And so that was a lot of fun.</v>
+
+00:17:12.900 --> 00:17:15.540
+<v Ari Levitch>And then also kind of working on, you know, somebody would get like,</v>
+
+00:17:15.540 --> 00:17:17.530
+<v Ari Levitch>you're working on blue creatures.</v>
+
+00:17:17.620 --> 00:17:20.980
+<v Ari Levitch>What kind of non-humanoid blue creatures are here or whatever.</v>
+
+00:17:20.980 --> 00:17:25.700
+<v Ari Levitch>And so we kind of, you have to kind of look at what goes into a magic set and then making</v>
+
+00:17:25.700 --> 00:17:28.900
+<v Ari Levitch>sure that the world building, making sure that the world building covers all of that.</v>
+
+00:17:28.900 --> 00:17:30.090
+<v Blake Rasmussen>Sure. So</v>
+
+00:17:30.740 --> 00:17:34.970
+<v Blake Rasmussen>for the dwarves, how happy were you with how they turned out?</v>
+
+00:17:35.060 --> 00:17:36.180
+<v Ari Levitch>Really happy.</v>
+
+00:17:36.180 --> 00:17:40.340
+<v Ari Levitch>I actually just played a commander game last week where I was playing a Depala commander</v>
+
+00:17:40.340 --> 00:17:41.130
+<v Ari Levitch>deck.</v>
+
+00:17:41.540 --> 00:17:42.090
+<v Ari Levitch>And</v>
+
+00:17:43.060 --> 00:17:46.660
+<v Ari Levitch>this isn't necessarily a happy tale, but it was an interesting thing where I was looking</v>
+
+00:17:46.660 --> 00:17:49.060
+<v Ari Levitch>at, somebody just did a board wipe and I was looking at my graveyard.</v>
+
+00:17:49.060 --> 00:17:51.300
+<v Ari Levitch>I'm like, these are all dwarves in here.</v>
+
+00:17:51.300 --> 00:17:53.940
+<v Ari Levitch>And I just had this kind of moment of personal triumph that, you know,</v>
+
+00:17:53.940 --> 00:17:56.500
+<v Ari Levitch>dwarves are back in magic.</v>
+
+00:17:56.500 --> 00:18:00.090
+<v Ari Levitch>And that, yeah, I love how they turned out.</v>
+
+00:18:01.040 --> 00:18:04.000
+<v Ari Levitch>I hope we see them again because they're my favorite.</v>
+
+00:18:04.000 --> 00:18:07.280
+<v Ari Levitch>When I played D&amp;D growing up, I was always a dwarf.</v>
+
+00:18:07.280 --> 00:18:08.150
+<v Blake Rasmussen>Okay.</v>
+
+00:18:08.560 --> 00:18:10.480
+<v Blake Rasmussen>So let's pivot a little bit.</v>
+
+00:18:10.480 --> 00:18:12.880
+<v Blake Rasmussen>We've talked a lot about the Kaladesh world building,</v>
+
+00:18:12.880 --> 00:18:17.430
+<v Blake Rasmussen>and let's talk about your creative lead for Aether Revolt.</v>
+
+00:18:17.920 --> 00:18:20.320
+<v Blake Rasmussen>Obviously, you had to take this bright, shiny world,</v>
+
+00:18:20.320 --> 00:18:23.600
+<v Blake Rasmussen>and you had to instill this sense of revolt.</v>
+
+00:18:23.600 --> 00:18:25.200
+<v Blake Rasmussen>How did you go about doing that?</v>
+
+00:18:25.200 --> 00:18:26.640
+<v Ari Levitch>So it was interesting.</v>
+
+00:18:26.640 --> 00:18:29.270
+<v Ari Levitch>One of the big things that I wanted to emphasize</v>
+
+00:18:29.600 --> 00:18:34.080
+<v Ari Levitch>throughout the process was the idea that even though there's this revolution happening</v>
+
+00:18:34.080 --> 00:18:38.720
+<v Ari Levitch>here, that there are renegades, they create their way to revolution.</v>
+
+00:18:38.720 --> 00:18:43.680
+<v Ari Levitch>That the things that they had built for artistic expression or for convenience,</v>
+
+00:18:43.680 --> 00:18:46.000
+<v Ari Levitch>they are now building the tools of revolution.</v>
+
+00:18:46.000 --> 00:18:50.790
+<v Ari Levitch>And so that informed a lot of my decisions when I was writing art descriptions.</v>
+
+00:18:50.950 --> 00:18:54.620
+<v Ari Levitch>But one of the things that really, really helped was</v>
+
+00:18:56.070 --> 00:18:58.940
+<v Ari Levitch>the art team really found a way to show</v>
+
+00:18:59.750 --> 00:19:02.700
+<v Ari Levitch>the consulate's presence in Ghirapur.</v>
+
+00:19:02.710 --> 00:19:07.900
+<v Ari Levitch>There's a transition where the skyline during Kaladesh is...</v>
+
+00:19:09.750 --> 00:19:12.070
+<v Ari Levitch>It's not necessarily a uniform skyline.</v>
+
+00:19:12.070 --> 00:19:13.820
+<v Ari Levitch>There's a lot of different shapes</v>
+
+00:19:14.230 --> 00:19:15.590
+<v Ari Levitch>that make up the city.</v>
+
+00:19:15.590 --> 00:19:19.590
+<v Ari Levitch>But as of Aether Revolt, suddenly all these red banners are unfurled.</v>
+
+00:19:19.590 --> 00:19:24.230
+<v Ari Levitch>And a lot of the building shapes become much more squared.</v>
+
+00:19:24.230 --> 00:19:27.350
+<v Ari Levitch>And there's this sense of consulate presence everywhere,</v>
+
+00:19:27.350 --> 00:19:29.510
+<v Ari Levitch>which allowed a lot of the art descriptions,</v>
+
+00:19:29.510 --> 00:19:34.330
+<v Ari Levitch>or allowed me to play with the idea of Renegades interacting in that space,</v>
+
+00:19:34.330 --> 00:19:36.570
+<v Ari Levitch>where there's this, yeah,</v>
+
+00:19:36.570 --> 00:19:41.210
+<v Ari Levitch>there's a sense of ominousness that the renegades get to play in now, or not play in,</v>
+
+00:19:41.210 --> 00:19:44.000
+<v Ari Levitch>but the art gets to kind of show that contrast.</v>
+
+00:19:44.410 --> 00:19:48.810
+<v Ari Levitch>So, and other pieces of art that really kind of show the consulate presence were like</v>
+
+00:19:48.810 --> 00:19:51.290
+<v Ari Levitch>Watchful Automaton is one of my favorite pieces,</v>
+
+00:19:51.290 --> 00:19:54.730
+<v Ari Levitch>where it's just automaton with this kind of ominous,</v>
+
+00:19:54.730 --> 00:19:58.250
+<v Ari Levitch>almost looks like a surveillance lens, and this idea that, yeah,</v>
+
+00:19:58.250 --> 00:20:00.080
+<v Ari Levitch>the consulate's always watching.</v>
+
+00:20:00.250 --> 00:20:03.690
+<v Ari Levitch>And the renegades have to fight against that.</v>
+
+00:20:03.690 --> 00:20:06.650
+<v Ari Levitch>I think it was Frontline Rebel was one of the first concepts I wrote.</v>
+
+00:20:06.650 --> 00:20:09.200
+<v Ari Levitch>And I was like, yeah, this is the rebel</v>
+
+00:20:09.530 --> 00:20:14.800
+<v Ari Levitch>in the streets on the barricade type thing and kind of raising their wrench, their weapon,</v>
+
+00:20:14.890 --> 00:20:18.730
+<v Ari Levitch>the tool that they would use to build, they're now using again to revolt.</v>
+
+00:20:18.730 --> 00:20:19.520
+<v Blake Rasmussen>Okay.</v>
+
+00:20:20.710 --> 00:20:23.670
+<v Blake Rasmussen>I liked what you were saying about the Aradara station,</v>
+
+00:20:23.670 --> 00:20:29.900
+<v Blake Rasmussen>which is not actually something I knew about the garden and the statues of the inventors.</v>
+
+00:20:30.630 --> 00:20:35.020
+<v Blake Rasmussen>When you're creating the world, all the characters, all the locations,</v>
+
+00:20:35.430 --> 00:20:38.220
+<v Blake Rasmussen>is there a good amount of stuff that doesn't end up</v>
+
+00:20:38.630 --> 00:20:41.430
+<v Blake Rasmussen>true about the world, it's in the world guide,</v>
+
+00:20:41.430 --> 00:20:45.580
+<v Blake Rasmussen>but doesn't make it onto the cards or in the story for whatever reason?</v>
+
+00:20:45.910 --> 00:20:50.070
+<v Ari Levitch>Yeah, sometimes it's heartbreaking, and other times it's a reminder of just, you know,</v>
+
+00:20:50.070 --> 00:20:52.950
+<v Ari Levitch>you have to remember what you're doing this for.</v>
+
+00:20:52.950 --> 00:20:56.230
+<v Ari Levitch>And it's, you know, worlds are, for their own sake,</v>
+
+00:20:56.230 --> 00:20:58.470
+<v Ari Levitch>really entertaining and exciting to build.</v>
+
+00:20:58.470 --> 00:21:01.100
+<v Ari Levitch>And it's also, you always have to remember it's for a game.</v>
+
+00:21:01.270 --> 00:21:04.670
+<v Ari Levitch>And sometimes it doesn't necessarily show up in art.</v>
+
+00:21:04.670 --> 00:21:07.710
+<v Ari Levitch>But if it informs flavor text or informs a card name,</v>
+
+00:21:07.710 --> 00:21:10.510
+<v Ari Levitch>it still adds that level of depth to a world.</v>
+
+00:21:10.510 --> 00:21:15.540
+<v Ari Levitch>So while Aradar Estation, like those details about it, didn't end up in</v>
+
+00:21:16.430 --> 00:21:18.420
+<v Ari Levitch>kind of, I don't know, in</v>
+
+00:21:19.710 --> 00:21:23.470
+<v Ari Levitch>world on the cards, you know, it shows up in the art of Kaladesh book.</v>
+
+00:21:23.470 --> 00:21:26.590
+<v Ari Levitch>Like these are details that do exist for this, that are real for this world,</v>
+
+00:21:26.590 --> 00:21:30.580
+<v Ari Levitch>even though we didn't necessarily see that particular aspect on cards.</v>
+
+00:21:31.470 --> 00:21:34.580
+<v Ari Levitch>Like one of the things that showed up in story that</v>
+
+00:21:35.150 --> 00:21:38.430
+<v Ari Levitch>I wish we could have seen somewhere was the character Rashmi,</v>
+
+00:21:38.430 --> 00:21:40.670
+<v Ari Levitch>who's one of the legendary elf from Kaladesh.</v>
+
+00:21:40.670 --> 00:21:43.230
+<v Ari Levitch>She has this thing called her Inquirium.</v>
+
+00:21:43.230 --> 00:21:46.430
+<v Ari Levitch>And this is her laboratory where that could actually get up and walk around.</v>
+
+00:21:46.430 --> 00:21:48.820
+<v Ari Levitch>So you could see it at different parts of the city.</v>
+
+00:21:48.910 --> 00:21:52.350
+<v Ari Levitch>Maybe sometimes he goes beyond the city to do whatever research he's doing,</v>
+
+00:21:52.350 --> 00:21:54.100
+<v Ari Levitch>whether it's on aether or whatever.</v>
+
+00:21:54.910 --> 00:21:59.790
+<v Ari Levitch>And so that's something that felt very Kaladesh and something I didn't want to remove from</v>
+
+00:21:59.790 --> 00:22:00.590
+<v Ari Levitch>the world building.</v>
+
+00:22:00.590 --> 00:22:03.700
+<v Ari Levitch>I'm just like, yeah, that feels right here.</v>
+
+00:22:03.710 --> 00:22:06.590
+<v Ari Levitch>And if somebody references it, then all the better.</v>
+
+00:22:06.590 --> 00:22:10.980
+<v Ari Levitch>And sometimes it just, these things evoke a sense of a place where</v>
+
+00:22:11.550 --> 00:22:14.190
+<v Ari Levitch>people who write the creative text, which is the names and flavor,</v>
+
+00:22:14.190 --> 00:22:16.830
+<v Ari Levitch>they read this world guide and they go through it.</v>
+
+00:22:16.830 --> 00:22:20.260
+<v Ari Levitch>And sometimes it's enough to get them on the same page of</v>
+
+00:22:20.750 --> 00:22:24.100
+<v Ari Levitch>how did we approach this world and whether or not that detail makes it in,</v>
+
+00:22:24.270 --> 00:22:25.630
+<v Ari Levitch>that sense will make it in.</v>
+
+00:22:25.630 --> 00:22:30.590
+<v Blake Rasmussen>Yeah. Was there anything else from the world guide that you really liked that didn't quite</v>
+
+00:22:30.590 --> 00:22:31.700
+<v Blake Rasmussen>make it in?</v>
+
+00:22:32.990 --> 00:22:37.460
+<v Ari Levitch>A lot of it is probably from the work we did on neighborhoods.</v>
+
+00:22:38.180 --> 00:22:40.500
+<v Ari Levitch>A lot of that informed names and flavor text,</v>
+
+00:22:40.500 --> 00:22:42.980
+<v Ari Levitch>but there were like just little details of that.</v>
+
+00:22:42.980 --> 00:22:45.300
+<v Ari Levitch>I know that I know this place a little bit better.</v>
+
+00:22:45.300 --> 00:22:48.090
+<v Ari Levitch>I'd be a great guide for Ghirapur.</v>
+
+00:22:48.260 --> 00:22:50.900
+<v Ari Levitch>There's a place called Narnam House,</v>
+
+00:22:50.900 --> 00:22:54.820
+<v Ari Levitch>and Narnam House is this kind of place of legend people don't really know if it exists,</v>
+
+00:22:54.820 --> 00:22:59.620
+<v Ari Levitch>but it's this kind of hidden greenhouse area where there are people that cultivate</v>
+
+00:22:59.620 --> 00:23:03.290
+<v Ari Levitch>poisonous plants and it's can have this kind of, you know,</v>
+
+00:23:03.700 --> 00:23:08.100
+<v Ari Levitch>if if there are assassins or there are people who need, you know, to find this place,</v>
+
+00:23:08.100 --> 00:23:10.020
+<v Ari Levitch>then it will find you kind of thing.</v>
+
+00:23:10.020 --> 00:23:14.570
+<v Ari Levitch>Okay. And yeah, just like little details like that to kind of make it rich for me.</v>
+
+00:23:15.460 --> 00:23:19.620
+<v Ari Levitch>Yeah, I just yeah, it's Kaladesh itself is just a world that I want to play in.</v>
+
+00:23:19.620 --> 00:23:23.930
+<v Ari Levitch>So that was a r pretty rewarding experience, but there are a lot of details that</v>
+
+00:23:24.800 --> 00:23:30.320
+<v Ari Levitch>Made it into again the the uh the art book that James Wyatt uh uh wrote you</v>
+
+00:23:30.320 --> 00:23:35.200
+<v Ari Levitch>you'll see a lot of that that made it into there okay um who were some of your favorite</v>
+
+00:23:35.200 --> 00:23:40.080
+<v Ari Levitch>characters that came out of Kaladesh or Aether Revolt I'm not sure this is this is fair but</v>
+
+00:23:40.080 --> 00:23:45.360
+<v Ari Levitch>I would say Kari Zev I was fortunate enough to be able to write the magic story about Kari</v>
+
+00:23:45.360 --> 00:23:50.960
+<v Ari Levitch>Zev and her monkey Ragavan and it was just it was a character that was very easy for</v>
+
+00:23:50.960 --> 00:23:51.990
+<v Ari Levitch>me to write</v>
+
+00:23:52.320 --> 00:23:57.920
+<v Ari Levitch>she was yeah it's very high adventure she's a she's basically a pirate queen I mean what's</v>
+
+00:23:57.920 --> 00:23:58.870
+<v Ari Levitch>not to love</v>
+
+00:23:59.280 --> 00:24:04.800
+<v Ari Levitch>but Yahenni ended up just being unbelievable as a character and I I I wish</v>
+
+00:24:04.800 --> 00:24:07.430
+<v Ari Levitch>we could see more but you know</v>
+
+00:24:08.160 --> 00:24:10.070
+<v Ari Levitch>Yahenni was Yahenni so</v>
+
+00:24:11.040 --> 00:24:13.830
+<v Ari Levitch>but yeah I between Kari and Yahenni</v>
+
+00:24:14.790 --> 00:24:18.870
+<v Ari Levitch>Those are my favorites, but also probably, I don't know who she is,</v>
+
+00:24:18.870 --> 00:24:22.300
+<v Ari Levitch>but whoever the character on Deadeye Harpooner is,</v>
+
+00:24:22.950 --> 00:24:24.940
+<v Ari Levitch>she's one of my favorites.</v>
+
+00:24:25.110 --> 00:24:26.460
+<v Blake Rasmussen>Very cool.</v>
+
+00:24:27.830 --> 00:24:33.020
+<v Blake Rasmussen>So, you obviously love Kaladesh and that world, and you're very well steeped in it.</v>
+
+00:24:33.190 --> 00:24:36.710
+<v Blake Rasmussen>And I know we can't talk about future plans, so we're not talking about future plans.</v>
+
+00:24:36.710 --> 00:24:39.110
+<v Blake Rasmussen>Anyone listening right now, none of this is planned out.</v>
+
+00:24:39.110 --> 00:24:40.790
+<v Blake Rasmussen>We are going to Ari World.</v>
+
+00:24:40.790 --> 00:24:45.260
+<v Blake Rasmussen>He's going to talk about what he wants and he alone.</v>
+
+00:24:45.750 --> 00:24:49.590
+<v Blake Rasmussen>What in Ari World do you think is next for Kaladesh?</v>
+
+00:24:49.590 --> 00:24:50.860
+<v Ari Levitch>Oh, man.</v>
+
+00:24:51.230 --> 00:24:54.270
+<v Ari Levitch>I'm not really sure what I could say, but in my own headcanon,</v>
+
+00:24:54.270 --> 00:24:56.820
+<v Ari Levitch>I think dwarves inherit the earth.</v>
+
+00:24:57.230 --> 00:24:58.270
+<v Blake Rasmussen>Fair enough.</v>
+
+00:24:58.270 --> 00:25:02.830
+<v Blake Rasmussen>All right. Well, thank you, Ari, and thank you to the audience for joining us on this</v>
+
+00:25:02.830 --> 00:25:05.230
+<v Blake Rasmussen>week's episode of the Magic Story Podcast.</v>
+
+00:25:05.230 --> 00:25:10.030
+<v Blake Rasmussen>We'll be back next week with Mark Winters, who was the art director for Aether Revolt.</v>
+
+00:25:10.030 --> 00:25:13.710
+<v Blake Rasmussen>And he's going to talk about his vegetable garden.</v>
+
+00:25:13.710 --> 00:25:15.470
+<v Blake Rasmussen>Wait, nope, sorry, I misread that.</v>
+
+00:25:15.470 --> 00:25:17.950
+<v Blake Rasmussen>He's going to be talking about the art of Aether Revolt.</v>
+
+00:25:17.950 --> 00:25:19.470
+<v Blake Rasmussen>That makes way more sense.</v>
+
+00:25:19.470 --> 00:25:21.220
+<v Blake Rasmussen>Join us then.</v>

@@ -69,10 +69,8 @@ The *Magic* Story Podcast goes behind the scenes with the people who make the wo
 
 ##### The Magic Story Podcast: Ari Levitch
 
-##### The Magic Story Podcast: Ari Levitch
-
 25:22
 
 This week, Blake is joined by Ari Levitch to talk about building *Kaladesh* and shaking things up with *Aether Revolt*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170315_arilevitch.mp3)
+[Listen and read the transcript](/podcasts/e5d89e0ed7ae75299a0b15be21e608720fa3d1d8b3562a430d132f9903bffc17) · [Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170315_arilevitch.mp3)

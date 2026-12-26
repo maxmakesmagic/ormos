@@ -37,6 +37,7 @@ class Podcast:
     notes: str
     article_ids: tuple[str, ...]
     transcript: VideoTranscript
+    download_version: int = 1
 
     @classmethod
     def read(cls, data: Path, row: dict[str, Any]) -> Podcast:
@@ -72,6 +73,10 @@ class Podcast:
             or duration <= 0
         ):
             raise ValueError(f"Invalid podcast duration: {url}")
+        # A new Content-Disposition can change how browsers handle the same bytes.
+        version = row.get("download_version", 1)
+        if type(version) is not int or version < 1:
+            raise ValueError(f"Invalid podcast download version: {url}")
         article_ids = row.get("article_ids", [])
         if not isinstance(article_ids, list):
             raise ValueError(f"Invalid podcast article IDs: {url}")  # noqa: TRY004
@@ -92,6 +97,7 @@ class Podcast:
             notes,
             tuple(map(component, article_ids)),
             transcript,
+            version,
         )
 
     @property
@@ -168,7 +174,7 @@ class PodcastLibrary:
                     podcast.path,
                     script=f"/assets/{VIDEO_SCRIPT}",
                     podcast=podcast,
-                    download_url=f"{podcast.media_url}?download=1",
+                    download_url=f"{podcast.media_url}?download={podcast.download_version}",
                     locale=transcript.locale,
                     captions_path=f"{PODCAST_TRANSCRIPT_ROUTE}/{transcript.captions_key}",
                     transcript=transcript.blocks(),

@@ -74,10 +74,8 @@ Also, since people requested it, our good friend and community member Cary Thoma
 
 ##### The Magic Story Podcast: Ixalan
 
-##### The Magic Story Podcast: Ixalan
-
 19:06
 
 Blake and Alison spent the last four weeks talking about *Commander (2017 Edition)*, but they're switching gears to prepare for *Ixalan*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170830_ixalan.mp3)
+[Listen and read the transcript](/podcasts/1c8634c171f8dd299642cf6127993c3dd2afb3bf0c7f3361c4136618254b7190) · [Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170830_ixalan.mp3)

@@ -1,0 +1,1105 @@
+WEBVTT
+
+00:00:00.720 --> 00:00:03.920
+<v Blake Rasmussen>Hello and welcome to the Magic Story Podcast,</v>
+
+00:00:03.920 --> 00:00:07.840
+<v Blake Rasmussen>where we go behind the scenes with the people who create the worlds and characters of</v>
+
+00:00:07.840 --> 00:00:09.280
+<v Blake Rasmussen>Magic: The Gathering.</v>
+
+00:00:09.280 --> 00:00:12.000
+<v Blake Rasmussen>I'm Blake Rasmussen, and I'll be your host.</v>
+
+00:00:12.000 --> 00:00:16.240
+<v Blake Rasmussen>I'm joined today, as I often am, by story guru Alison Luhrs,</v>
+
+00:00:16.240 --> 00:00:18.310
+<v Blake Rasmussen>also known as Queen of the Dragons,</v>
+
+00:00:18.560 --> 00:00:19.520
+<v Alison Luhrs>Queen of the Cat Dragons,</v>
+
+00:00:19.520 --> 00:00:20.560
+<v Blake Rasmussen>Queen of the Cat Dragons,</v>
+
+00:00:20.560 --> 00:00:22.400
+<v Alison Luhrs>Queen of the Cat Dragons, the Luhrsgoyf.</v>
+
+00:00:22.400 --> 00:00:24.550
+<v Alison Luhrs>I go by many names.</v>
+
+00:00:25.360 --> 00:00:30.480
+<v Blake Rasmussen>So we've been spending the last four weeks talking a lot about Commander 2017.</v>
+
+00:00:30.480 --> 00:00:33.040
+<v Blake Rasmussen>Indeed. But we're past that.</v>
+
+00:00:33.040 --> 00:00:35.350
+<v Blake Rasmussen>We are on to something new and different</v>
+
+00:00:36.000 --> 00:00:37.840
+<v Blake Rasmussen>and forward-looking.</v>
+
+00:00:37.840 --> 00:00:42.400
+<v Blake Rasmussen>So we are talking this week about Ixalan.</v>
+
+00:00:42.400 --> 00:00:48.320
+<v Blake Rasmussen>So next week is going to be the first official Ixalan story on Daily MTG</v>
+
+00:00:48.320 --> 00:00:49.590
+<v Blake Rasmussen>on Wednesday.</v>
+
+00:00:50.490 --> 00:00:55.050
+<v Blake Rasmussen>But in the meantime, we're going to dip our toes into the world of Ixalan before we plant</v>
+
+00:00:55.050 --> 00:00:57.690
+<v Blake Rasmussen>our boots there for the foreseeable future.</v>
+
+00:00:57.690 --> 00:00:59.130
+<v Alison Luhrs>It's boots. That's a good pirate.</v>
+
+00:00:59.130 --> 00:00:59.370
+<v Alison Luhrs>Thanks.</v>
+
+00:00:59.370 --> 00:01:00.080
+<v Blake Rasmussen>Thanks.</v>
+
+00:01:00.490 --> 00:01:02.960
+<v Blake Rasmussen>I worked on that one for a while.</v>
+
+00:01:03.370 --> 00:01:04.890
+<v Blake Rasmussen>Because it's all about exploring.</v>
+
+00:01:04.890 --> 00:01:06.560
+<v Alison Luhrs>I get it. Yeah, yeah, totally.</v>
+
+00:01:06.730 --> 00:01:07.600
+<v Blake Rasmussen>Thanks.</v>
+
+00:01:08.330 --> 00:01:13.530
+<v Blake Rasmussen>Okay, so why don't, you know, it's been about five weeks since the last story.</v>
+
+00:01:13.530 --> 00:01:15.280
+<v Blake Rasmussen>So why don't you catch us up?</v>
+
+00:01:15.290 --> 00:01:18.160
+<v Blake Rasmussen>Okay. How did we get here?</v>
+
+00:01:18.490 --> 00:01:23.130
+<v Alison Luhrs>So if we're talking about we as in like the focus of the story, like what's going on?</v>
+
+00:01:23.130 --> 00:01:24.170
+<v Blake Rasmussen>That is the we I'm talking about.</v>
+
+00:01:24.170 --> 00:01:28.410
+<v Alison Luhrs>Cool. So Nicol Bolas, big, big, bad, big, bad dragon,</v>
+
+00:01:28.410 --> 00:01:31.480
+<v Alison Luhrs>just stomped like all over Amonkhet.</v>
+
+00:01:31.480 --> 00:01:32.830
+<v Alison Luhrs>Like all over.</v>
+
+00:01:32.840 --> 00:01:34.680
+<v Alison Luhrs>It wasn't pretty. A lot of gods died.</v>
+
+00:01:34.680 --> 00:01:36.350
+<v Alison Luhrs>One god survived.</v>
+
+00:01:36.520 --> 00:01:41.960
+<v Alison Luhrs>But the Gatewatch went there without a plan, without any real idea of how to defeat him,</v>
+
+00:01:41.960 --> 00:01:44.830
+<v Alison Luhrs>and got their butts kicked, like really hard.</v>
+
+00:01:45.080 --> 00:01:46.990
+<v Alison Luhrs>So they all,</v>
+
+00:01:47.400 --> 00:01:50.590
+<v Alison Luhrs>yeah, it was kind of a SmackDown.</v>
+
+00:01:50.680 --> 00:01:52.830
+<v Alison Luhrs>Cool. That's pretty much it.</v>
+
+00:01:53.240 --> 00:01:56.030
+<v Blake Rasmussen>Yeah. So what was kind of the</v>
+
+00:01:56.520 --> 00:01:57.480
+<v Blake Rasmussen>they got smacked down.</v>
+
+00:01:57.480 --> 00:01:59.150
+<v Blake Rasmussen>Yep. Then</v>
+
+00:02:00.520 --> 00:02:01.710
+<v Blake Rasmussen>where do we open for</v>
+
+00:02:02.600 --> 00:02:05.640
+<v Alison Luhrs>so Nicol Bolas attacked each member one by one,</v>
+
+00:02:05.640 --> 00:02:09.720
+<v Alison Luhrs>delivering their defeats in charmingly poetic ways, as one is wont to do.</v>
+
+00:02:09.720 --> 00:02:11.870
+<v Alison Luhrs>Nicol Bolas attacked Jace first.</v>
+
+00:02:11.900 --> 00:02:15.020
+<v Alison Luhrs>Splintering his mind, discarding his memories.</v>
+
+00:02:15.020 --> 00:02:18.620
+<v Alison Luhrs>It was excruciating and awful, and oddly familiar.</v>
+
+00:02:18.620 --> 00:02:21.410
+<v Alison Luhrs>This has happened to Jace more than once before.</v>
+
+00:02:21.420 --> 00:02:24.130
+<v Alison Luhrs>And Jace instinctively planes walked away.</v>
+
+00:02:24.460 --> 00:02:28.060
+<v Alison Luhrs>So imagine a vortex of color and light.</v>
+
+00:02:28.060 --> 00:02:32.060
+<v Alison Luhrs>He didn't consciously choose where to go just to get away.</v>
+
+00:02:32.060 --> 00:02:37.100
+<v Alison Luhrs>And his destination was the result of pieces of memory as they fled from his mind.</v>
+
+00:02:37.100 --> 00:02:41.420
+<v Alison Luhrs>More than anything, it was an instinctive urge to just leave that made him get sucked down</v>
+
+00:02:41.420 --> 00:02:43.900
+<v Alison Luhrs>to the one specific, one specific,</v>
+
+00:02:43.900 --> 00:02:48.690
+<v Alison Luhrs>very hidden place with absolutely no memory of who or what he is.</v>
+
+00:02:49.100 --> 00:02:52.860
+<v Alison Luhrs>So this is our chance to re-meet Jace.</v>
+
+00:02:52.860 --> 00:02:56.780
+<v Alison Luhrs>Who is he without his history, his titles, wins, or losses?</v>
+
+00:02:56.780 --> 00:03:01.020
+<v Alison Luhrs>Who is he when he chooses who he wants to be rather than playing by someone else's</v>
+
+00:03:01.020 --> 00:03:03.570
+<v Alison Luhrs>instruction as he has for most of his life?</v>
+
+00:03:03.990 --> 00:03:08.540
+<v Blake Rasmussen>So we're definitely following just Jace right now.</v>
+
+00:03:10.230 --> 00:03:12.550
+<v Blake Rasmussen>This is not really a Gatewatch story, is it?</v>
+
+00:03:12.550 --> 00:03:13.670
+<v Alison Luhrs>It's really not.</v>
+
+00:03:13.670 --> 00:03:17.510
+<v Alison Luhrs>You will not see any of the Gatewatch other than Jace here.</v>
+
+00:03:17.510 --> 00:03:18.300
+<v Blake Rasmussen>Okay.</v>
+
+00:03:19.030 --> 00:03:19.580
+<v Blake Rasmussen>So</v>
+
+00:03:20.870 --> 00:03:23.750
+<v Blake Rasmussen>we do know, however, he's not the only Planeswalker there.</v>
+
+00:03:23.750 --> 00:03:28.540
+<v Blake Rasmussen>I do know that. We've already seen from art and whatnot that</v>
+
+00:03:28.950 --> 00:03:30.220
+<v Blake Rasmussen>Vraska,</v>
+
+00:03:30.710 --> 00:03:35.350
+<v Blake Rasmussen>Jace's old, old nemesis from Ravnica is also on Ixalan.</v>
+
+00:03:35.350 --> 00:03:37.910
+<v Blake Rasmussen>And I'm sure that we're going to find out more about that.</v>
+
+00:03:37.910 --> 00:03:41.900
+<v Blake Rasmussen>I'm not asking you to give away what Vraska is doing there or anything like that.</v>
+
+00:03:42.980 --> 00:03:48.660
+<v Blake Rasmussen>Were there any hints that we might have known Vraska was getting involved in Ixalan before</v>
+
+00:03:48.660 --> 00:03:49.290
+<v Blake Rasmussen>this?</v>
+
+00:03:49.380 --> 00:03:54.740
+<v Alison Luhrs>So, back on Ravnica, Ral Zarek developed a neat device to track planeswalkers entering and</v>
+
+00:03:54.740 --> 00:03:55.780
+<v Alison Luhrs>leaving the plane.</v>
+
+00:03:55.780 --> 00:03:59.300
+<v Alison Luhrs>He recorded the assassin Vraska leaving Ravnica,</v>
+
+00:03:59.300 --> 00:04:01.860
+<v Alison Luhrs>but was unable to tell where she ended up.</v>
+
+00:04:01.860 --> 00:04:04.490
+<v Alison Luhrs>And I swear there's a good reason for that.</v>
+
+00:04:04.580 --> 00:04:08.420
+<v Alison Luhrs>The other clue came from Vraska's dear bug friend, Mazirek.</v>
+
+00:04:08.420 --> 00:04:12.660
+<v Alison Luhrs>He's kraul and the leader of a very marginalized group among the Golgari.</v>
+
+00:04:12.660 --> 00:04:17.380
+<v Alison Luhrs>Vraska cares about people like her, disenfranchised and downtrodden,</v>
+
+00:04:17.380 --> 00:04:19.540
+<v Alison Luhrs>and she and Mazirek became close friends.</v>
+
+00:04:19.540 --> 00:04:24.020
+<v Alison Luhrs>She didn't tell him her plans, but he knows that she's gone and has big plans for whenever</v>
+
+00:04:24.020 --> 00:04:25.140
+<v Alison Luhrs>she returns.</v>
+
+00:04:25.140 --> 00:04:26.020
+<v Blake Rasmussen>Don't, don't, don't.</v>
+
+00:04:26.020 --> 00:04:27.530
+<v Alison Luhrs>Don't, don't, don't.</v>
+
+00:04:27.940 --> 00:04:28.730
+<v Blake Rasmussen>So.</v>
+
+00:04:29.180 --> 00:04:30.300
+<v Blake Rasmussen>We're on Ixalan.</v>
+
+00:04:30.300 --> 00:04:33.740
+<v Blake Rasmussen>Yes. Jace has all kinds of memory things.</v>
+
+00:04:33.740 --> 00:04:34.860
+<v Alison Luhrs>Or lack of.</v>
+
+00:04:34.860 --> 00:04:37.260
+<v Blake Rasmussen>Lack of. Vraska's there for reasons.</v>
+
+00:04:37.260 --> 00:04:38.210
+<v Blake Rasmussen>Reasons.</v>
+
+00:04:39.900 --> 00:04:43.180
+<v Blake Rasmussen>What is this world like that they're coming to?</v>
+
+00:04:43.180 --> 00:04:44.380
+<v Blake Rasmussen>What is Ixalan like?</v>
+
+00:04:44.380 --> 00:04:47.740
+<v Alison Luhrs>Ixalan is one continent on a larger world.</v>
+
+00:04:47.740 --> 00:04:51.900
+<v Alison Luhrs>This story focuses on the actual continent itself of Ixalan.</v>
+
+00:04:51.900 --> 00:04:57.580
+<v Alison Luhrs>It is lush jungle surrounded by rich azure seas, massive dinosaurs,</v>
+
+00:04:57.580 --> 00:05:00.140
+<v Alison Luhrs>and it's a home to empires all its own.</v>
+
+00:05:00.140 --> 00:05:02.060
+<v Alison Luhrs>It's home to two major people:</v>
+
+00:05:02.060 --> 00:05:06.780
+<v Alison Luhrs>the Dinosaur Riding Sun Empire and the Merfolk River Heralds.</v>
+
+00:05:06.780 --> 00:05:07.980
+<v Alison Luhrs>Ooh. Merfolk.</v>
+
+00:05:07.980 --> 00:05:10.860
+<v Alison Luhrs>Merfolk. And to complicate all of this,</v>
+
+00:05:10.860 --> 00:05:14.060
+<v Alison Luhrs>these two groups are encountering two additional forces:</v>
+
+00:05:14.060 --> 00:05:17.170
+<v Alison Luhrs>the pirates of the Brazen Coalition.</v>
+
+00:05:17.510 --> 00:05:21.750
+<v Alison Luhrs>And the vampire conquistadors of the Legion of Dusk.</v>
+
+00:05:21.750 --> 00:05:23.510
+<v Blake Rasmussen>Conquistadors, really fun to say.</v>
+
+00:05:23.510 --> 00:05:24.710
+<v Alison Luhrs>Conquistadors, yes.</v>
+
+00:05:24.710 --> 00:05:26.220
+<v Blake Rasmussen>Conquistadors.</v>
+
+00:05:27.110 --> 00:05:27.660
+<v Blake Rasmussen>So</v>
+
+00:05:28.470 --> 00:05:29.580
+<v Blake Rasmussen>now this,</v>
+
+00:05:30.310 --> 00:05:33.420
+<v Blake Rasmussen>at the time we're recording this, you've written this whole story, right?</v>
+
+00:05:33.430 --> 00:05:36.150
+<v Blake Rasmussen>Yes. Yeah, so you know what's gonna happen.</v>
+
+00:05:36.150 --> 00:05:40.540
+<v Blake Rasmussen>I do. Where, when you were writing this series of stories,</v>
+
+00:05:40.790 --> 00:05:42.630
+<v Blake Rasmussen>where did you draw your inspiration?</v>
+
+00:05:42.630 --> 00:05:47.190
+<v Alison Luhrs>A lot of what inspires both the Sun Empire and the River Heralds comes directly from the</v>
+
+00:05:47.190 --> 00:05:50.950
+<v Alison Luhrs>Aztec and Maya and the succession of control from one to the other.</v>
+
+00:05:50.950 --> 00:05:54.470
+<v Alison Luhrs>One group having been there for much longer, the River Heralds, in our case,</v>
+
+00:05:54.470 --> 00:05:58.790
+<v Alison Luhrs>now on the tail end of their control over the continent of Ixalan, and another,</v>
+
+00:05:58.790 --> 00:06:00.050
+<v Alison Luhrs>the Sun Empire.</v>
+
+00:06:00.050 --> 00:06:02.930
+<v Alison Luhrs>Directly confronting the other on their borders.</v>
+
+00:06:02.930 --> 00:06:08.610
+<v Alison Luhrs>Influence from the Incans can also be seen in the terraced farms near the Sun Empire cities</v>
+
+00:06:08.610 --> 00:06:10.040
+<v Alison Luhrs>of the mountains.</v>
+
+00:06:10.050 --> 00:06:14.760
+<v Alison Luhrs>So there's a lot of real-world inspiration that went to all of this.</v>
+
+00:06:14.850 --> 00:06:20.450
+<v Alison Luhrs>Choosing this setting meant also actively deciding to tackle the imperialist baggage that</v>
+
+00:06:20.450 --> 00:06:21.650
+<v Alison Luhrs>comes along with it.</v>
+
+00:06:21.650 --> 00:06:26.290
+<v Alison Luhrs>The nice thing about fantasy is that we get to look at the real world and decide what stays</v>
+
+00:06:26.290 --> 00:06:27.410
+<v Alison Luhrs>and what goes.</v>
+
+00:06:27.410 --> 00:06:31.890
+<v Alison Luhrs>And those choices in the creative for our set were made actively and thoughtfully with help</v>
+
+00:06:31.890 --> 00:06:33.730
+<v Alison Luhrs>from our Latin American office.</v>
+
+00:06:33.730 --> 00:06:38.600
+<v Alison Luhrs>We look to them and help ask them for help in making this not just</v>
+
+00:06:39.010 --> 00:06:41.970
+<v Alison Luhrs>a story that has a little bit of a foot in reality,</v>
+
+00:06:41.970 --> 00:06:45.570
+<v Alison Luhrs>but also recognizes that these places are real, these people are real,</v>
+
+00:06:45.570 --> 00:06:48.680
+<v Alison Luhrs>and we want to be able to make this about fun.</v>
+
+00:06:49.100 --> 00:06:52.700
+<v Alison Luhrs>Not necessarily about drudging through all of the really heavy,</v>
+
+00:06:52.700 --> 00:06:55.970
+<v Alison Luhrs>awful stuff that we don't think belongs in our game.</v>
+
+00:06:56.140 --> 00:07:01.340
+<v Alison Luhrs>The residents of Ixalan, to kind of go along with this, are technologically advanced.</v>
+
+00:07:01.340 --> 00:07:02.300
+<v Alison Luhrs>They make steel.</v>
+
+00:07:02.300 --> 00:07:05.900
+<v Alison Luhrs>They build immense cities, already have empires of their own.</v>
+
+00:07:05.900 --> 00:07:09.900
+<v Alison Luhrs>Their stories do not involve sacrifice, getting duped by invaders,</v>
+
+00:07:09.900 --> 00:07:11.820
+<v Alison Luhrs>or any other tired trope like that.</v>
+
+00:07:11.820 --> 00:07:14.300
+<v Alison Luhrs>Instead, we wanted to give them a quest of their own.</v>
+
+00:07:14.300 --> 00:07:20.380
+<v Alison Luhrs>The invaders are a delightfully thin metaphor here in the form of vampire conquistadors.</v>
+
+00:07:20.380 --> 00:07:25.500
+<v Alison Luhrs>And those that invade here lack the weapons and diseases that our true history had.</v>
+
+00:07:25.500 --> 00:07:27.820
+<v Alison Luhrs>Instead, the vampires, the Legion of Dusk,</v>
+
+00:07:27.820 --> 00:07:33.460
+<v Alison Luhrs>sail on cathedral-like ships from the east and arrive to a hot Humid jungle</v>
+
+00:07:33.460 --> 00:07:39.540
+<v Alison Luhrs>in very clammy armor, driven by religious fervor to reclaim a relic stolen</v>
+
+00:07:39.540 --> 00:07:41.930
+<v Alison Luhrs>from them centuries before.</v>
+
+00:07:42.260 --> 00:07:45.930
+<v Alison Luhrs>I can't emphasize enough how much the vampires stick out here.</v>
+
+00:07:46.420 --> 00:07:48.970
+<v Alison Luhrs>It's really funny to look at some of these pictures.</v>
+
+00:07:49.140 --> 00:07:54.580
+<v Alison Luhrs>But I really want to emphasize that this is not a story of invasion.</v>
+
+00:07:54.580 --> 00:07:58.900
+<v Alison Luhrs>This is not a let's make a cool place just to blow it up in the next set.</v>
+
+00:07:58.900 --> 00:08:02.820
+<v Alison Luhrs>It is not about one group dominating another and wiping it out,</v>
+
+00:08:02.820 --> 00:08:06.420
+<v Alison Luhrs>but a race to a single goal by all parties.</v>
+
+00:08:06.420 --> 00:08:07.530
+<v Alison Luhrs>It's a race.</v>
+
+00:08:07.700 --> 00:08:11.060
+<v Blake Rasmussen>And I'm sure we will find out what that race is when the story starts.</v>
+
+00:08:11.060 --> 00:08:12.180
+<v Alison Luhrs>Oh, absolutely.</v>
+
+00:08:12.180 --> 00:08:13.930
+<v Blake Rasmussen>So a couple.</v>
+
+00:08:14.490 --> 00:08:17.050
+<v Blake Rasmussen>A couple episodes ago, we talked about vampires.</v>
+
+00:08:17.050 --> 00:08:20.410
+<v Blake Rasmussen>What made them different throughout the Magic Multiverse?</v>
+
+00:08:20.410 --> 00:08:24.410
+<v Blake Rasmussen>What kind of makes these vampires unique or different,</v>
+
+00:08:24.410 --> 00:08:27.210
+<v Blake Rasmussen>or what sets them apart from the rest of the Magic Multiverse?</v>
+
+00:08:27.210 --> 00:08:30.810
+<v Alison Luhrs>So these vampires are part of the Legion of Dusk.</v>
+
+00:08:30.810 --> 00:08:35.600
+<v Alison Luhrs>It is an alliance between a powerful church and an iron-fisted monarch.</v>
+
+00:08:35.610 --> 00:08:39.690
+<v Alison Luhrs>The Legion of Dusk comes from the continent to the east, called Torrezon.</v>
+
+00:08:39.690 --> 00:08:44.570
+<v Alison Luhrs>The vampires who lead the Legion of Dusk are viewed as holy figures, like dark paladins,</v>
+
+00:08:44.570 --> 00:08:48.970
+<v Alison Luhrs>and their undead existence is full of ritual and taboo.</v>
+
+00:08:48.970 --> 00:08:52.590
+<v Alison Luhrs>Most importantly, they feed only on the blood of the guilty.</v>
+
+00:08:52.590 --> 00:08:57.150
+<v Alison Luhrs>Enemies of war, rebels of the state, or heretics who defy the church.</v>
+
+00:08:57.150 --> 00:09:00.270
+<v Alison Luhrs>They seek an item called the Immortal Sun,</v>
+
+00:09:00.270 --> 00:09:04.750
+<v Alison Luhrs>which once belonged to them but was stolen and brought across the sea to Ixalan.</v>
+
+00:09:04.750 --> 00:09:09.870
+<v Alison Luhrs>And they pray its power will allow the hopes of the church to be fulfilled and eternal life</v>
+
+00:09:09.870 --> 00:09:14.180
+<v Alison Luhrs>be available to all without the need to subsist on the blood of the wicked.</v>
+
+00:09:14.190 --> 00:09:16.750
+<v Alison Luhrs>To kind of go into a little bit more history about them,</v>
+
+00:09:16.750 --> 00:09:21.950
+<v Alison Luhrs>the Legion of Dusk began a series of wars centuries ago in Torrezon,</v>
+
+00:09:21.950 --> 00:09:24.510
+<v Alison Luhrs>eventually kind of took over the whole continent.</v>
+
+00:09:24.510 --> 00:09:25.700
+<v Alison Luhrs>So they spread</v>
+
+00:09:26.910 --> 00:09:29.470
+<v Alison Luhrs>their kingdom across this entire place,</v>
+
+00:09:29.470 --> 00:09:31.950
+<v Alison Luhrs>really disrupting pretty much everything else there.</v>
+
+00:09:31.950 --> 00:09:37.070
+<v Alison Luhrs>And they have brought their ships and their conquistadors to find this item that they think</v>
+
+00:09:37.070 --> 00:09:41.870
+<v Alison Luhrs>will allow them to live an eternal existence without needing blood to survive.</v>
+
+00:09:41.870 --> 00:09:43.700
+<v Blake Rasmussen>Okay. Well, let's.</v>
+
+00:09:44.340 --> 00:09:47.060
+<v Blake Rasmussen>We've covered vampires, so we might as well talk about the other four tribes that you</v>
+
+00:09:47.060 --> 00:09:51.620
+<v Blake Rasmussen>mentioned. Let's start with the most awesome of tribes.</v>
+
+00:09:51.620 --> 00:09:52.490
+<v Blake Rasmussen>Yes.</v>
+
+00:09:52.980 --> 00:09:54.740
+<v Blake Rasmussen>I don't even have to tell you what they are.</v>
+
+00:09:54.740 --> 00:09:56.010
+<v Blake Rasmussen>Go for it.</v>
+
+00:09:56.420 --> 00:09:58.580
+<v Alison Luhrs>Sure. So dinosaurs.</v>
+
+00:09:58.580 --> 00:09:59.620
+<v Blake Rasmussen>I meant Merfolk.</v>
+
+00:09:59.620 --> 00:10:00.250
+<v Blake Rasmussen>Oh.</v>
+
+00:10:01.220 --> 00:10:02.020
+<v Alison Luhrs>We could do Merfolk.</v>
+
+00:10:02.020 --> 00:10:03.300
+<v Blake Rasmussen>I'm kidding. We were on the same trip.</v>
+
+00:10:03.300 --> 00:10:03.940
+<v Blake Rasmussen>No, no, no.</v>
+
+00:10:03.940 --> 00:10:05.220
+<v Alison Luhrs>Dinosaurs. Dinosaurs.</v>
+
+00:10:05.220 --> 00:10:06.570
+<v Alison Luhrs>Dinosaurs.</v>
+
+00:10:06.580 --> 00:10:08.660
+<v Alison Luhrs>So dinosaurs are native to Ixalan.</v>
+
+00:10:08.660 --> 00:10:11.690
+<v Alison Luhrs>They have colorful feathers, like in science.</v>
+
+00:10:12.500 --> 00:10:16.340
+<v Alison Luhrs>Like in science. The dinosaurs are closely tied with the Sun Empire,</v>
+
+00:10:16.340 --> 00:10:18.820
+<v Alison Luhrs>one of the four key groups of Ixalan.</v>
+
+00:10:18.820 --> 00:10:22.500
+<v Alison Luhrs>Like South America's great empire, South America and Mesoamerica's great empires,</v>
+
+00:10:22.500 --> 00:10:27.950
+<v Alison Luhrs>the Sun Empire are, well, They're an empire with a capital and a central power structure.</v>
+
+00:10:27.950 --> 00:10:31.710
+<v Alison Luhrs>The Sun Empire has awakened after long years of quiet.</v>
+
+00:10:31.710 --> 00:10:35.150
+<v Alison Luhrs>Besieged by pirate raids and the advance of the Legion of Dusk,</v>
+
+00:10:35.150 --> 00:10:38.590
+<v Alison Luhrs>caught between the invaders from the sea and the wall of jungle behind them,</v>
+
+00:10:38.590 --> 00:10:43.630
+<v Alison Luhrs>the Sun Empire rises with the ferocity of a dinosaur and the righteous light of the radiant</v>
+
+00:10:43.630 --> 00:10:45.870
+<v Alison Luhrs>sun to fight off its eminenemies.</v>
+
+00:10:45.870 --> 00:10:46.910
+<v Blake Rasmussen>Also with actual dinosaurs.</v>
+
+00:10:46.910 --> 00:10:48.270
+<v Alison Luhrs>Also with actual dinosaurs.</v>
+
+00:10:48.270 --> 00:10:50.510
+<v Alison Luhrs>The Sun Empire is in a new era of prosperity,</v>
+
+00:10:50.510 --> 00:10:54.900
+<v Alison Luhrs>fueled by the magic of their Sun Priests and the dinosaurs that they command.</v>
+
+00:10:55.070 --> 00:10:59.390
+<v Alison Luhrs>So their cities are built to accommodate their dinosaur riders with high arches to allow</v>
+
+00:10:59.390 --> 00:11:02.100
+<v Alison Luhrs>their knights to pass through unobstructed.</v>
+
+00:11:02.270 --> 00:11:04.190
+<v Alison Luhrs>And just for some chronological stuff,</v>
+
+00:11:04.190 --> 00:11:07.720
+<v Alison Luhrs>the Legion of Dusk only started arriving like Like maybe two years ago,</v>
+
+00:11:07.720 --> 00:11:09.870
+<v Alison Luhrs>like fairly recently.</v>
+
+00:11:09.960 --> 00:11:15.400
+<v Alison Luhrs>And the Sun Empire is strong enough that they can fight them off fairly, fairly easily.</v>
+
+00:11:15.400 --> 00:11:16.990
+<v Alison Luhrs>Also, they have dinosaurs.</v>
+
+00:11:17.240 --> 00:11:18.200
+<v Blake Rasmussen>And they ride them.</v>
+
+00:11:18.200 --> 00:11:19.480
+<v Alison Luhrs>And they ride them. Yes.</v>
+
+00:11:19.480 --> 00:11:20.680
+<v Blake Rasmussen>Ride the dinosaurs.</v>
+
+00:11:20.680 --> 00:11:22.760
+<v Alison Luhrs>Yep. They can ride dinosaurs.</v>
+
+00:11:22.760 --> 00:11:27.560
+<v Alison Luhrs>They can command them. They are their steeds in their fight to not only rule their own</v>
+
+00:11:27.560 --> 00:11:31.560
+<v Alison Luhrs>empire of Ixalan, but also prevent other people from coming onto it.</v>
+
+00:11:31.560 --> 00:11:33.790
+<v Blake Rasmussen>So are the dinosaurs all</v>
+
+00:11:35.080 --> 00:11:38.520
+<v Blake Rasmussen>domesticated is not quite the right word, but are they all...</v>
+
+00:11:38.520 --> 00:11:40.040
+<v Blake Rasmussen>Are there wild dinosaurs?</v>
+
+00:11:40.040 --> 00:11:40.200
+<v Blake Rasmussen>Oh,</v>
+
+00:11:40.200 --> 00:11:41.720
+<v Alison Luhrs>yes. There's a lot of them.</v>
+
+00:11:41.720 --> 00:11:43.600
+<v Alison Luhrs>Yeah. They are definitely not just like.</v>
+
+00:11:43.600 --> 00:11:44.950
+<v Alison Luhrs>Cows and horses.</v>
+
+00:11:45.600 --> 00:11:47.600
+<v Alison Luhrs>There are definitely wild dinosaurs.</v>
+
+00:11:47.600 --> 00:11:48.640
+<v Alison Luhrs>There are pterosaurs.</v>
+
+00:11:48.640 --> 00:11:53.520
+<v Alison Luhrs>There are all sorts of very familiar-looking dinosaurs to our modern sensibilities.</v>
+
+00:11:53.520 --> 00:11:58.640
+<v Alison Luhrs>And there are also ones that the Sun Empire uses and rides for domestic tasks.</v>
+
+00:11:58.640 --> 00:12:01.200
+<v Blake Rasmussen>Okay. And with feathers, because with feathers,</v>
+
+00:12:01.200 --> 00:12:05.190
+<v Alison Luhrs>because they're pretty and awesome and historically accurate, yes.</v>
+
+00:12:05.840 --> 00:12:10.070
+<v Blake Rasmussen>Let's talk again about Merfolk.</v>
+
+00:12:10.480 --> 00:12:15.830
+<v Alison Luhrs>Yes. So, Merfolk are the River Heralds</v>
+
+00:12:16.720 --> 00:12:18.070
+<v Alison Luhrs>the name of their group. So</v>
+
+00:12:18.400 --> 00:12:19.890
+<v Alison Luhrs>they are people of the water.</v>
+
+00:12:19.890 --> 00:12:24.930
+<v Alison Luhrs>They wield the natural raw force of nature to protect the world from disaster.</v>
+
+00:12:24.930 --> 00:12:30.130
+<v Alison Luhrs>They were once the dominant inhabitants of Ixalan, with like a large power of their own.</v>
+
+00:12:30.130 --> 00:12:34.850
+<v Alison Luhrs>And their strength was once enough to drive the Sun Empire out of the interior.</v>
+
+00:12:34.850 --> 00:12:37.890
+<v Alison Luhrs>Nowadays, that the Sun Empire is a lot bigger and a lot more powerful.</v>
+
+00:12:37.890 --> 00:12:39.880
+<v Alison Luhrs>They live a more nomadic lifestyle.</v>
+
+00:12:39.970 --> 00:12:44.370
+<v Alison Luhrs>Powerful shamans that can shape the rivers and jungles around them,</v>
+
+00:12:44.370 --> 00:12:49.730
+<v Alison Luhrs>and they believe that this place that no one really knows where it is,</v>
+
+00:12:49.730 --> 00:12:55.410
+<v Alison Luhrs>called the Golden City, houses the Immortal Sun and must be kept hidden from all,</v>
+
+00:12:55.410 --> 00:12:56.680
+<v Alison Luhrs>even themselves.</v>
+
+00:12:56.820 --> 00:13:00.970
+<v Alison Luhrs>The Merfolk in this set are visually striking.</v>
+
+00:13:01.060 --> 00:13:04.020
+<v Alison Luhrs>Jade jewelry and weapons and armor,</v>
+
+00:13:04.020 --> 00:13:07.700
+<v Alison Luhrs>and their appearance is one of my favorite depictions of them in magic.</v>
+
+00:13:07.700 --> 00:13:11.850
+<v Alison Luhrs>Their fins are colorful and bright, like tropical freshwater fish.</v>
+
+00:13:11.940 --> 00:13:14.820
+<v Alison Luhrs>And a lot of Ixalan, the continent's history,</v>
+
+00:13:14.820 --> 00:13:18.330
+<v Alison Luhrs>is between the struggle of the Merfolk and the humans who live there.</v>
+
+00:13:18.420 --> 00:13:22.250
+<v Alison Luhrs>Kind of like struggling against each other, like who's in charge, who's not.</v>
+
+00:13:22.340 --> 00:13:24.660
+<v Alison Luhrs>And their history is pretty vast.</v>
+
+00:13:24.660 --> 00:13:26.820
+<v Alison Luhrs>I'm certain a lot of it will bend up in the art book later,</v>
+
+00:13:26.820 --> 00:13:29.210
+<v Alison Luhrs>which you should totally buy because it's really pretty.</v>
+
+00:13:29.460 --> 00:13:33.130
+<v Alison Luhrs>But yeah, so most of Ixalan's history is</v>
+
+00:13:33.460 --> 00:13:35.940
+<v Alison Luhrs>one, like is kind of his power struggle.</v>
+
+00:13:35.940 --> 00:13:41.460
+<v Alison Luhrs>And at the center of it all is this mysterious place known as the Golden City that</v>
+
+00:13:41.460 --> 00:13:45.290
+<v Alison Luhrs>houses that immortal sun that was stolen all those years ago.</v>
+
+00:13:45.810 --> 00:13:47.330
+<v Alison Luhrs>But no one knows where it is.</v>
+
+00:13:47.330 --> 00:13:49.080
+<v Blake Rasmussen>Interesting.</v>
+
+00:13:49.490 --> 00:13:51.090
+<v Blake Rasmussen>So, not even the pirates?</v>
+
+00:13:51.090 --> 00:13:52.050
+<v Alison Luhrs>Not even the pirates.</v>
+
+00:13:52.050 --> 00:13:53.010
+<v Alison Luhrs>Not even the Merfolk.</v>
+
+00:13:53.010 --> 00:13:54.210
+<v Alison Luhrs>Not even the Sun Empire.</v>
+
+00:13:54.210 --> 00:13:55.490
+<v Alison Luhrs>No one knows where it is.</v>
+
+00:13:55.490 --> 00:14:00.210
+<v Alison Luhrs>The Merfolk have kind of taken it on themselves to defend the Golden City since they</v>
+
+00:14:00.210 --> 00:14:04.440
+<v Alison Luhrs>believe that no one should have the power that lies inside of there.</v>
+
+00:14:04.530 --> 00:14:08.770
+<v Alison Luhrs>And so to protect its secrets, they kind of know where it is, but not the exact location.</v>
+
+00:14:08.770 --> 00:14:12.210
+<v Alison Luhrs>So they've been making sure no one gets there for centuries.</v>
+
+00:14:12.210 --> 00:14:13.410
+<v Blake Rasmussen>Gotcha. Yep.</v>
+
+00:14:13.410 --> 00:14:14.520
+<v Blake Rasmussen>Well, let's.</v>
+
+00:14:15.410 --> 00:14:19.410
+<v Blake Rasmussen>We've covered Merfolk, we've covered dinosaurs, we've covered vampires.</v>
+
+00:14:19.410 --> 00:14:20.610
+<v Blake Rasmussen>Let's talk pirates.</v>
+
+00:14:20.610 --> 00:14:25.560
+<v Blake Rasmussen>Pirates. Is it all treasure, walking the plank, and adorable monkeys and parrots?</v>
+
+00:14:25.650 --> 00:14:31.170
+<v Alison Luhrs>So it is, but our pirates are also the descendants of refugees.</v>
+
+00:14:31.170 --> 00:14:34.440
+<v Alison Luhrs>Their ancestors are from Torrezon, the continent to the east.</v>
+
+00:14:34.510 --> 00:14:38.510
+<v Alison Luhrs>The Legion of Dusk conquered the continent over hundreds of years of war,</v>
+
+00:14:38.510 --> 00:14:41.950
+<v Alison Luhrs>and the pirates we see today are the children's children, etc.,</v>
+
+00:14:41.950 --> 00:14:43.950
+<v Alison Luhrs>of those that escaped to the sea.</v>
+
+00:14:43.950 --> 00:14:49.150
+<v Alison Luhrs>They formed the Brazen Coalition, a society that answers to no one but themselves.</v>
+
+00:14:49.150 --> 00:14:53.550
+<v Alison Luhrs>They may not have a land to call theirs, but they own the seas.</v>
+
+00:14:53.550 --> 00:14:55.950
+<v Alison Luhrs>So they seek the Immortal Sun as well,</v>
+
+00:14:55.950 --> 00:15:00.670
+<v Alison Luhrs>an ancient prize rumored to be more valuable and powerful than any other in existence.</v>
+
+00:15:00.670 --> 00:15:04.990
+<v Alison Luhrs>One that could possibly be the key to returning to Torrezon and driving out the Legion of</v>
+
+00:15:04.990 --> 00:15:08.340
+<v Alison Luhrs>Dusk to reclaim their ancestral lands.</v>
+
+00:15:09.250 --> 00:15:13.810
+<v Blake Rasmussen>Okay. But there's definitely adorable monkeys in virus.</v>
+
+00:15:13.810 --> 00:15:14.610
+<v Alison Luhrs>There is. There is.</v>
+
+00:15:14.610 --> 00:15:16.210
+<v Alison Luhrs>Yes, there definitely are.</v>
+
+00:15:16.210 --> 00:15:17.890
+<v Alison Luhrs>Don't worry. Don't worry.</v>
+
+00:15:17.890 --> 00:15:20.920
+<v Alison Luhrs>But yeah, so with those four groups,</v>
+
+00:15:21.250 --> 00:15:25.570
+<v Alison Luhrs>you'll notice a common theme in that all of them want something.</v>
+
+00:15:25.570 --> 00:15:31.090
+<v Alison Luhrs>And there is this mysterious item somewhere in the jungle that can help each of them</v>
+
+00:15:31.090 --> 00:15:32.370
+<v Alison Luhrs>attain that.</v>
+
+00:15:32.370 --> 00:15:33.810
+<v Blake Rasmussen>That sounds like a plot point.</v>
+
+00:15:33.810 --> 00:15:35.080
+<v Blake Rasmussen>Sure does.</v>
+
+00:15:35.890 --> 00:15:38.530
+<v Blake Rasmussen>So let's go back to Vraska.</v>
+
+00:15:38.530 --> 00:15:44.130
+<v Blake Rasmussen>Yes. So now were you pre-rating stories when Return to Ravnica was a thing?</v>
+
+00:15:44.130 --> 00:15:47.890
+<v Blake Rasmussen>I was not. Okay, so this is Vraska's a new character for you,</v>
+
+00:15:47.890 --> 00:15:49.810
+<v Blake Rasmussen>at least as far as writing is concerned.</v>
+
+00:15:49.810 --> 00:15:50.360
+<v Blake Rasmussen>So</v>
+
+00:15:50.850 --> 00:15:53.970
+<v Blake Rasmussen>how did you catch up on Vraska for these stories?</v>
+
+00:15:53.970 --> 00:15:58.530
+<v Alison Luhrs>So I reread her old story appearances in Jenna Helland's The Shadows of Prahv and Doug</v>
+
+00:15:58.530 --> 00:16:00.790
+<v Alison Luhrs>Beyer's The Gorgon and the Guildpact.</v>
+
+00:16:00.790 --> 00:16:05.510
+<v Alison Luhrs>Those provided a great background for her, but not a good bridge to get her from sneaky,</v>
+
+00:16:05.510 --> 00:16:09.110
+<v Alison Luhrs>isolated assassin to brave and bold pirate captain.</v>
+
+00:16:09.110 --> 00:16:12.950
+<v Alison Luhrs>So most of the work that I did was investigating what it would take to get someone with a</v>
+
+00:16:12.950 --> 00:16:18.390
+<v Alison Luhrs>history like hers into a headspace where she would want to take this sort of leadership</v>
+
+00:16:18.390 --> 00:16:22.150
+<v Alison Luhrs>job. The answer was in Jenna's story.</v>
+
+00:16:22.150 --> 00:16:25.110
+<v Alison Luhrs>Vraska's backstory is horribly sad,</v>
+
+00:16:25.110 --> 00:16:29.990
+<v Alison Luhrs>and all of it comes down to things happening to her that she had no choice in.</v>
+
+00:16:29.990 --> 00:16:34.470
+<v Alison Luhrs>So when I think of Vraska, I think of someone who was never allowed to be anything other</v>
+
+00:16:34.470 --> 00:16:36.390
+<v Alison Luhrs>than what they were born to do.</v>
+
+00:16:36.390 --> 00:16:39.180
+<v Alison Luhrs>She's a Gorgon, so what else would, you know,</v>
+
+00:16:39.670 --> 00:16:41.350
+<v Alison Luhrs>what would she be good for than killing?</v>
+
+00:16:41.350 --> 00:16:42.620
+<v Alison Luhrs>I don't buy that.</v>
+
+00:16:42.800 --> 00:16:48.800
+<v Alison Luhrs>Vraska has been imprisoned, been beaten nearly to death, marginalized again and again.</v>
+
+00:16:48.800 --> 00:16:54.080
+<v Alison Luhrs>And until now, she compensated by injecting her sense of justice into which assassin</v>
+
+00:16:54.080 --> 00:16:55.680
+<v Alison Luhrs>contract she would accept.</v>
+
+00:16:55.680 --> 00:16:58.080
+<v Alison Luhrs>But I think she's tired of being unseen.</v>
+
+00:16:58.080 --> 00:17:00.320
+<v Alison Luhrs>She deserves more agency than that.</v>
+
+00:17:00.320 --> 00:17:05.200
+<v Alison Luhrs>And I can't wait to explore what she wants to do when someone believes in her talents.</v>
+
+00:17:05.200 --> 00:17:06.550
+<v Blake Rasmussen>Ooh. Yeah.</v>
+
+00:17:07.520 --> 00:17:09.200
+<v Blake Rasmussen>Someone believes in her talents.</v>
+
+00:17:09.200 --> 00:17:10.320
+<v Blake Rasmussen>Interesting. Interesting.</v>
+
+00:17:10.320 --> 00:17:11.670
+<v Blake Rasmussen>Interesting. Interesting.</v>
+
+00:17:13.120 --> 00:17:14.230
+<v Blake Rasmussen>So, what are</v>
+
+00:17:14.720 --> 00:17:19.280
+<v Blake Rasmussen>we? Obviously, can't go deep into the Ixalan story because that's the point of reading.</v>
+
+00:17:19.280 --> 00:17:21.040
+<v Alison Luhrs>That's the point of doing the thing.</v>
+
+00:17:21.040 --> 00:17:21.990
+<v Blake Rasmussen>Yes.</v>
+
+00:17:22.720 --> 00:17:23.270
+<v Blake Rasmussen>But</v>
+
+00:17:23.920 --> 00:17:27.520
+<v Blake Rasmussen>can you tell us some tidbits that we can maybe look forward to in the Ixalan story?</v>
+
+00:17:27.520 --> 00:17:29.920
+<v Blake Rasmussen>Like, are there vampires riding dinosaurs?</v>
+
+00:17:29.920 --> 00:17:32.360
+<v Blake Rasmussen>Are there. Pirates battling dinosaurs?</v>
+
+00:17:32.360 --> 00:17:34.920
+<v Blake Rasmussen>Are there Merfolk fighting dinosaurs?</v>
+
+00:17:34.920 --> 00:17:37.550
+<v Blake Rasmussen>Are there dinosaurs riding dinosaurs?</v>
+
+00:17:37.880 --> 00:17:43.480
+<v Alison Luhrs>So, when I was trying to workshop how all of these stories would fit together,</v>
+
+00:17:43.480 --> 00:17:48.200
+<v Alison Luhrs>I literally made a chart of pirates versus dinos, dinos versus pirates,</v>
+
+00:17:48.200 --> 00:17:50.840
+<v Alison Luhrs>dinos versus mom folk, dinos versus vampires,</v>
+
+00:17:50.840 --> 00:17:55.960
+<v Alison Luhrs>and made sure that one of those ended up in every like basically every single story that we</v>
+
+00:17:55.960 --> 00:18:00.680
+<v Alison Luhrs>did. That's amazing, or at least in the really like action-heavy parts.</v>
+
+00:18:00.680 --> 00:18:02.680
+<v Alison Luhrs>So, that's not a guarantee, like every single one,</v>
+
+00:18:02.680 --> 00:18:06.360
+<v Alison Luhrs>but like that was definitely like part of it is making sure that we saw all those</v>
+
+00:18:06.360 --> 00:18:11.150
+<v Alison Luhrs>combinations that make the actual gameplay of this set so much fun.</v>
+
+00:18:11.800 --> 00:18:16.200
+<v Alison Luhrs>But as for like an overarching theme to this block,</v>
+
+00:18:16.200 --> 00:18:20.060
+<v Alison Luhrs>or this set rather, this is a story about desire.</v>
+
+00:18:20.060 --> 00:18:24.940
+<v Alison Luhrs>It is desire for power, desire for companionship, desire for approval,</v>
+
+00:18:24.940 --> 00:18:29.740
+<v Alison Luhrs>desire for discovery, and everyone is racing to get what they want first.</v>
+
+00:18:29.740 --> 00:18:31.740
+<v Alison Luhrs>Everyone wants the immortal sun.</v>
+
+00:18:31.740 --> 00:18:36.460
+<v Alison Luhrs>No one knows where it is inside the golden city that no one also doesn't know where it is,</v>
+
+00:18:36.460 --> 00:18:39.500
+<v Alison Luhrs>but everyone needs to be the one to get there first.</v>
+
+00:18:39.500 --> 00:18:43.660
+<v Blake Rasmussen>Cool. Well, as always, thank you for joining us, Alison.</v>
+
+00:18:43.660 --> 00:18:44.700
+<v Alison Luhrs>Thank you for having me.</v>
+
+00:18:44.700 --> 00:18:49.970
+<v Blake Rasmussen>Yeah, and thank you for the download on what we've got coming up in Ixalan.</v>
+
+00:18:50.220 --> 00:18:53.410
+<v Blake Rasmussen>Magic Story will resume next week.</v>
+
+00:18:53.580 --> 00:18:54.930
+<v Alison Luhrs>Yay!</v>
+
+00:18:55.260 --> 00:18:58.460
+<v Blake Rasmussen>Which means the Magic Story Podcast is going on hiatus.</v>
+
+00:18:58.460 --> 00:18:59.410
+<v Blake Rasmussen>So thank you</v>
+
+00:18:59.980 --> 00:19:01.100
+<v Blake Rasmussen>for listening.</v>
+
+00:19:01.100 --> 00:19:03.100
+<v Blake Rasmussen>And enjoy the story next week.</v>
+
+00:19:03.100 --> 00:19:04.380
+<v Alison Luhrs>Enjoy. Thanks for reading, everyone.</v>
+
+00:19:04.380 --> 00:19:05.570
+<v Blake Rasmussen>Bye.</v>

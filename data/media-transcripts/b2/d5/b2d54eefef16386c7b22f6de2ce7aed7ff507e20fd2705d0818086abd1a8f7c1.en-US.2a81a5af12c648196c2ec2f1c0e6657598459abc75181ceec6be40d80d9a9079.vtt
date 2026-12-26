@@ -1,0 +1,1855 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.920
+<v Blake Rasmussen>Hello and welcome to the Magic Story Podcast,</v>
+
+00:00:03.920 --> 00:00:07.840
+<v Blake Rasmussen>where we go behind the scenes with the people who create the worlds and the characters of</v>
+
+00:00:07.840 --> 00:00:09.280
+<v Blake Rasmussen>Magic: The Gathering.</v>
+
+00:00:09.280 --> 00:00:11.430
+<v Blake Rasmussen>Although lately that's pretty much just been</v>
+
+00:00:12.080 --> 00:00:12.720
+<v Blake Rasmussen>Alison.</v>
+
+00:00:12.720 --> 00:00:13.600
+<v Alison Luhrs>Alison Luhrs.</v>
+
+00:00:13.600 --> 00:00:14.080
+<v Alison Luhrs>Hi.</v>
+
+00:00:14.080 --> 00:00:15.840
+<v Blake Rasmussen>Hi. I'm Blake Rasmussen.</v>
+
+00:00:15.840 --> 00:00:17.510
+<v Alison Luhrs>I'm Alison Luhrs.</v>
+
+00:00:17.600 --> 00:00:18.560
+<v Blake Rasmussen>I'm your host.</v>
+
+00:00:18.560 --> 00:00:20.310
+<v Blake Rasmussen>She's the one who knows all the things.</v>
+
+00:00:21.440 --> 00:00:27.510
+<v Blake Rasmussen>So we are in the middle of talking about the tribes of Commander.</v>
+
+00:00:27.920 --> 00:00:33.680
+<v Blake Rasmussen>By now, you have probably already seen the full Commander release.</v>
+
+00:00:33.680 --> 00:00:35.520
+<v Blake Rasmussen>Wasn't that great? It was amazing.</v>
+
+00:00:35.520 --> 00:00:37.430
+<v Blake Rasmussen>It's pre-reading.</v>
+
+00:00:37.520 --> 00:00:39.600
+<v Blake Rasmussen>The excitement is at an all-time high.</v>
+
+00:00:39.600 --> 00:00:42.000
+<v Blake Rasmussen>Everybody said this was the greatest Commander release ever.</v>
+
+00:00:42.000 --> 00:00:43.280
+<v Alison Luhrs>Oh, they sure did.</v>
+
+00:00:43.280 --> 00:00:44.560
+<v Blake Rasmussen>Man, that happened.</v>
+
+00:00:44.560 --> 00:00:46.550
+<v Blake Rasmussen>Yeah. So.</v>
+
+00:00:47.920 --> 00:00:51.200
+<v Blake Rasmussen>We are on to this week dragons.</v>
+
+00:00:51.200 --> 00:00:52.880
+<v Blake Rasmussen>Dargons. Dargons.</v>
+
+00:00:52.880 --> 00:00:54.230
+<v Blake Rasmussen>Dargons.</v>
+
+00:00:54.560 --> 00:00:58.000
+<v Blake Rasmussen>It's one of the most iconic creature types in magic.</v>
+
+00:00:58.000 --> 00:01:03.680
+<v Blake Rasmussen>It is. And since we've already previewed all of C17 and already talked</v>
+
+00:01:03.680 --> 00:01:06.710
+<v Blake Rasmussen>about all of it, all the gloves are off, Alison.</v>
+
+00:01:06.720 --> 00:01:11.430
+<v Blake Rasmussen>You can say all of the things about the C17 dragons.</v>
+
+00:01:11.440 --> 00:01:15.520
+<v Alison Luhrs>I don't have to make you guys picture what the art looks like because you can just look at</v>
+
+00:01:15.520 --> 00:01:16.640
+<v Alison Luhrs>it with your eyeballs.</v>
+
+00:01:16.640 --> 00:01:17.840
+<v Blake Rasmussen>There it is. Just do it.</v>
+
+00:01:17.840 --> 00:01:18.880
+<v Alison Luhrs>Just look at those dargons.</v>
+
+00:01:18.880 --> 00:01:20.230
+<v Alison Luhrs>Aren't they great? Yeah.</v>
+
+00:01:20.320 --> 00:01:21.270
+<v Alison Luhrs>Perfect.</v>
+
+00:01:21.760 --> 00:01:23.190
+<v Alison Luhrs>I feel so free.</v>
+
+00:01:23.510 --> 00:01:25.350
+<v Blake Rasmussen>Well, we'll find out how free you can be.</v>
+
+00:01:25.350 --> 00:01:27.830
+<v Blake Rasmussen>Let's look at this. We've got all kinds of topics here.</v>
+
+00:01:27.830 --> 00:01:29.430
+<v Alison Luhrs>That's a weird challenge, okay.</v>
+
+00:01:29.430 --> 00:01:30.460
+<v Blake Rasmussen>Okay.</v>
+
+00:01:31.030 --> 00:01:32.550
+<v Blake Rasmussen>So, let's start general.</v>
+
+00:01:32.550 --> 00:01:37.750
+<v Blake Rasmussen>Yes. We're going to back off that excitement about the greatest commander release ever.</v>
+
+00:01:37.750 --> 00:01:38.700
+<v Blake Rasmussen>Ever.</v>
+
+00:01:39.670 --> 00:01:43.430
+<v Blake Rasmussen>Start by telling us what defines a dragon in magic.</v>
+
+00:01:43.430 --> 00:01:48.470
+<v Blake Rasmussen>How are they different from drakes, worms, and other various flying lizard thingies?</v>
+
+00:01:48.470 --> 00:01:53.350
+<v Alison Luhrs>So, in magic, worms are large, limbless,</v>
+
+00:01:53.350 --> 00:01:54.950
+<v Alison Luhrs>slithering reptiles.</v>
+
+00:01:54.950 --> 00:01:56.710
+<v Alison Luhrs>They can have different jaw shapes.</v>
+
+00:01:56.710 --> 00:01:59.990
+<v Alison Luhrs>Some of them are more lizard-like, others are more like lampreys,</v>
+
+00:01:59.990 --> 00:02:02.060
+<v Alison Luhrs>but none of them are really sentient.</v>
+
+00:02:02.310 --> 00:02:06.710
+<v Alison Luhrs>They were the real losers of the Elder Dragon Wars.</v>
+
+00:02:06.710 --> 00:02:11.350
+<v Alison Luhrs>So worms used to have limbs and wings, but when they didn't do so hot in the wars,</v>
+
+00:02:11.350 --> 00:02:13.500
+<v Alison Luhrs>their limbs and wings were torn off.</v>
+
+00:02:13.630 --> 00:02:15.470
+<v Alison Luhrs>So, all worms many, many,</v>
+
+00:02:15.470 --> 00:02:20.990
+<v Alison Luhrs>many generations removed are from those elder worms who fought in the elder dragon</v>
+
+00:02:20.990 --> 00:02:22.830
+<v Alison Luhrs>wars back in the day.</v>
+
+00:02:22.830 --> 00:02:25.550
+<v Alison Luhrs>Drakes are smaller, less powerful dragons.</v>
+
+00:02:25.550 --> 00:02:27.150
+<v Alison Luhrs>They are also reptilian.</v>
+
+00:02:27.150 --> 00:02:32.180
+<v Alison Luhrs>They always have flying and are more animal-like than their dragon cousins are.</v>
+
+00:02:32.190 --> 00:02:34.660
+<v Alison Luhrs>Dragons are dragons.</v>
+
+00:02:35.550 --> 00:02:36.820
+<v Alison Luhrs>They are dragons.</v>
+
+00:02:36.910 --> 00:02:38.430
+<v Alison Luhrs>End of podcasts. End of podcasts.</v>
+
+00:02:38.430 --> 00:02:39.710
+<v Alison Luhrs>I'm glad we can all agree.</v>
+
+00:02:39.710 --> 00:02:41.310
+<v Alison Luhrs>Dragons are dragons.</v>
+
+00:02:41.310 --> 00:02:43.310
+<v Alison Luhrs>Sometimes they are super smart.</v>
+
+00:02:43.310 --> 00:02:47.230
+<v Alison Luhrs>Sometimes they're big and dumb, but they're always kick-ass because they're dragons, man.</v>
+
+00:02:47.230 --> 00:02:48.580
+<v Blake Rasmussen>Cool. Yeah.</v>
+
+00:02:48.670 --> 00:02:54.590
+<v Blake Rasmussen>So, how does magic do dragons different from ones that you sometimes see in pop culture?</v>
+
+00:02:54.590 --> 00:02:57.140
+<v Alison Luhrs>Our dragons are jerks.</v>
+
+00:02:57.290 --> 00:03:03.120
+<v Alison Luhrs>Okay. Like, as a rule, there are not many benevolent, nice dragons in magic.</v>
+
+00:03:03.210 --> 00:03:05.850
+<v Alison Luhrs>Their body shape differs from plane to plane,</v>
+
+00:03:05.850 --> 00:03:09.680
+<v Alison Luhrs>but what makes them stand out is how smart they can get.</v>
+
+00:03:09.690 --> 00:03:13.680
+<v Alison Luhrs>In magic, some of our most wise, intelligent,</v>
+
+00:03:13.850 --> 00:03:17.360
+<v Alison Luhrs>and really like scary smart dragons</v>
+
+00:03:18.250 --> 00:03:19.520
+<v Alison Luhrs>are dragons.</v>
+
+00:03:20.330 --> 00:03:26.090
+<v Alison Luhrs>Our most powerful characters are often these like giant elder dragons that have lived</v>
+
+00:03:26.090 --> 00:03:31.770
+<v Alison Luhrs>across centuries and millennia and are so amazingly smart that we cannot see,</v>
+
+00:03:31.770 --> 00:03:35.210
+<v Alison Luhrs>begin to understand their plots and their machinations.</v>
+
+00:03:35.210 --> 00:03:40.090
+<v Alison Luhrs>And the way that they relate to the world around them is something is very alien from how I</v>
+
+00:03:40.090 --> 00:03:44.870
+<v Alison Luhrs>think that most of our other characters and most of our main Planeswalkers would engage</v>
+
+00:03:44.870 --> 00:03:45.910
+<v Alison Luhrs>with the world around them.</v>
+
+00:03:45.910 --> 00:03:48.070
+<v Blake Rasmussen>So we're talking like Nicol Bolas.</v>
+
+00:03:48.070 --> 00:03:51.830
+<v Alison Luhrs>Oh, yeah. We're talking the Ugins, the Nicol Bolas, the Nivs of the world.</v>
+
+00:03:51.830 --> 00:03:53.990
+<v Alison Luhrs>Totally. Yeah. For these dragons,</v>
+
+00:03:53.990 --> 00:03:59.670
+<v Alison Luhrs>they are so smart and so old that they are kind of above everything else</v>
+
+00:03:59.670 --> 00:04:03.420
+<v Alison Luhrs>around them. They see mortals as their little play toys</v>
+
+00:04:03.750 --> 00:04:08.940
+<v Alison Luhrs>to use and whatever they need to to make their plans a reality.</v>
+
+00:04:09.270 --> 00:04:11.110
+<v Blake Rasmussen>Sounds very dragged to me.</v>
+
+00:04:11.110 --> 00:04:11.750
+<v Alison Luhrs>Jerks.</v>
+
+00:04:11.750 --> 00:04:12.550
+<v Blake Rasmussen>They're jerks.</v>
+
+00:04:12.550 --> 00:04:13.910
+<v Alison Luhrs>They're huge jerks.</v>
+
+00:04:13.910 --> 00:04:14.950
+<v Alison Luhrs>Some are nice and others.</v>
+
+00:04:14.950 --> 00:04:16.150
+<v Alison Luhrs>Ugin's pretty chill.</v>
+
+00:04:16.150 --> 00:04:17.740
+<v Alison Luhrs>He's a pretty chill dude.</v>
+
+00:04:18.070 --> 00:04:19.910
+<v Blake Rasmussen>Sometimes, until people don't listen to him.</v>
+
+00:04:19.910 --> 00:04:22.620
+<v Alison Luhrs>Until they don't listen to him, which is frequently.</v>
+
+00:04:22.630 --> 00:04:24.950
+<v Alison Luhrs>You know, Niv's very smart,</v>
+
+00:04:24.950 --> 00:04:29.500
+<v Alison Luhrs>but also killed all the other dragons and is also kind of a jerk.</v>
+
+00:04:29.670 --> 00:04:30.790
+<v Alison Luhrs>It's jerkiness.</v>
+
+00:04:30.790 --> 00:04:32.070
+<v Alison Luhrs>It's a common trait.</v>
+
+00:04:32.070 --> 00:04:34.780
+<v Alison Luhrs>And dear Sarkhan Vol loves them all.</v>
+
+00:04:35.180 --> 00:04:41.020
+<v Blake Rasmussen>So speaking of common traits, what kind of mechanics are often associated with dragons</v>
+
+00:04:41.020 --> 00:04:42.290
+<v Blake Rasmussen>in magic?</v>
+
+00:04:42.380 --> 00:04:46.540
+<v Alison Luhrs>So the nice thing about dragons is that everyone kind of knows what they do.</v>
+
+00:04:46.540 --> 00:04:52.050
+<v Alison Luhrs>Dragons fly, dragons burn, dragons sometimes draw you cards.</v>
+
+00:04:52.060 --> 00:04:57.420
+<v Alison Luhrs>If you like straightforward, stompy, burny aggression, dragons are for you.</v>
+
+00:04:57.420 --> 00:05:01.180
+<v Blake Rasmussen>Oh, so they've got abilities like the fire breathing.</v>
+
+00:05:01.180 --> 00:05:04.700
+<v Blake Rasmussen>Yeah, yeah. Or different ways to deal damage to other creatures.</v>
+
+00:05:04.700 --> 00:05:07.730
+<v Alison Luhrs>Exactly. Sometimes they hoard stuff.</v>
+
+00:05:08.060 --> 00:05:11.580
+<v Alison Luhrs>They might make you things that you can make even more of.</v>
+
+00:05:11.580 --> 00:05:13.340
+<v Alison Luhrs>Sometimes they just barf out more dragons.</v>
+
+00:05:13.340 --> 00:05:14.930
+<v Alison Luhrs>That's always fun.</v>
+
+00:05:15.730 --> 00:05:18.200
+<v Blake Rasmussen>Which they barf out more dragons.</v>
+
+00:05:18.290 --> 00:05:21.490
+<v Alison Luhrs>I think there's a couple that like that like create a token.</v>
+
+00:05:21.490 --> 00:05:22.200
+<v Blake Rasmussen>Yeah.</v>
+
+00:05:22.770 --> 00:05:25.640
+<v Alison Luhrs>I always picture it like barfing, like they just</v>
+
+00:05:26.130 --> 00:05:28.040
+<v Blake Rasmussen>knew other dragons out of their mouth.</v>
+
+00:05:28.370 --> 00:05:29.320
+<v Alison Luhrs>And there's like another</v>
+
+00:05:29.810 --> 00:05:31.170
+<v Alison Luhrs>dragons. There it is. Yeah.</v>
+
+00:05:31.170 --> 00:05:32.200
+<v Alison Luhrs>Yay.</v>
+
+00:05:33.330 --> 00:05:38.290
+<v Blake Rasmussen>So the C17 dragons are all, it's a five-color deck.</v>
+
+00:05:38.290 --> 00:05:43.810
+<v Blake Rasmussen>Yes. And we've kind of talked about the fact that dragons can be a lot of</v>
+
+00:05:43.810 --> 00:05:45.400
+<v Blake Rasmussen>different things, but they're all just</v>
+
+00:05:45.810 --> 00:05:47.090
+<v Blake Rasmussen>jerks. Yep.</v>
+
+00:05:47.090 --> 00:05:52.690
+<v Blake Rasmussen>Besides jerkiness, what did we do for the dragons of C17 to help group</v>
+
+00:05:52.690 --> 00:05:53.880
+<v Blake Rasmussen>them together?</v>
+
+00:05:54.050 --> 00:05:58.200
+<v Alison Luhrs>We made them do cool things when you have other dragons in play.</v>
+
+00:05:58.320 --> 00:06:03.120
+<v Alison Luhrs>So what better way to group a bunch of dragons together than to literally make them all</v>
+
+00:06:03.120 --> 00:06:08.560
+<v Alison Luhrs>playable? There's a lot of fixing in this deck so that if you do want to try and make your</v>
+
+00:06:08.560 --> 00:06:14.070
+<v Alison Luhrs>five color like super duper dragon happen, then your deck can totally support that.</v>
+
+00:06:14.080 --> 00:06:14.950
+<v Alison Luhrs>We just</v>
+
+00:06:15.520 --> 00:06:19.990
+<v Alison Luhrs>shoved as many dragons into that deck as possible, which is super fun.</v>
+
+00:06:20.080 --> 00:06:24.230
+<v Blake Rasmussen>So speaking of shoving as many dragons in there as possible,</v>
+
+00:06:24.240 --> 00:06:29.670
+<v Blake Rasmussen>the dragons deck is five colors, unlike the other commander decks.</v>
+
+00:06:30.080 --> 00:06:34.640
+<v Blake Rasmussen>And even the individual dragon commanders in C17 are mostly five colors.</v>
+
+00:06:34.640 --> 00:06:38.240
+<v Blake Rasmussen>Now, dragons have traditionally been mostly associated with red.</v>
+
+00:06:38.240 --> 00:06:41.280
+<v Blake Rasmussen>Obviously, every color has some at some point.</v>
+
+00:06:41.280 --> 00:06:42.630
+<v Blake Rasmussen>Sure. But</v>
+
+00:06:43.200 --> 00:06:44.930
+<v Blake Rasmussen>why did we go with all five colors?</v>
+
+00:06:44.930 --> 00:06:47.250
+<v Blake Rasmussen>Five colors for dragons.</v>
+
+00:06:47.250 --> 00:06:50.290
+<v Alison Luhrs>We went with all five colors for dragons, I believe,</v>
+
+00:06:50.290 --> 00:06:55.800
+<v Alison Luhrs>because we wanted to feature some of the biggest, baddest, most powerful dragons of all.</v>
+
+00:06:55.890 --> 00:06:58.600
+<v Alison Luhrs>O-Kagachi is a good place to start.</v>
+
+00:06:59.890 --> 00:07:01.880
+<v Blake Rasmussen>So let's start there.</v>
+
+00:07:02.370 --> 00:07:05.010
+<v Blake Rasmussen>Tell us about O-Kagachi.</v>
+
+00:07:05.010 --> 00:07:07.810
+<v Alison Luhrs>Okay, so those of you listening at home,</v>
+
+00:07:07.810 --> 00:07:11.330
+<v Alison Luhrs>you're going to pause this and you're going to go to your kitchen and you're going to get a</v>
+
+00:07:11.330 --> 00:07:15.810
+<v Alison Luhrs>beverage of choice, like stretch your neck out and make sure that you're snacking,</v>
+
+00:07:15.810 --> 00:07:17.410
+<v Alison Luhrs>get hydrated, and then you're going to come back.</v>
+
+00:07:17.410 --> 00:07:18.450
+<v Blake Rasmussen>Take your dog for a walk.</v>
+
+00:07:18.450 --> 00:07:24.130
+<v Alison Luhrs>And you're going to hit play because I'm going to attempt to summarize a good chunk</v>
+
+00:07:24.130 --> 00:07:26.280
+<v Alison Luhrs>of the Kamigawa storyline.</v>
+
+00:07:28.290 --> 00:07:31.480
+<v Alison Luhrs>For those of you playing at home, the Kamigawa storyline is</v>
+
+00:07:31.890 --> 00:07:33.400
+<v Alison Luhrs>complicated.</v>
+
+00:07:33.590 --> 00:07:37.270
+<v Alison Luhrs>It is kind of tricky to follow, so bear with me here.</v>
+
+00:07:37.270 --> 00:07:42.390
+<v Alison Luhrs>So, O-Kagachi is the biggest, baddest kami on Kamigawa.</v>
+
+00:07:42.390 --> 00:07:47.110
+<v Alison Luhrs>So, he's like this big old, like, kind of god-spirit dragon thing.</v>
+
+00:07:47.110 --> 00:07:51.590
+<v Alison Luhrs>Uh, it protected the barrier that divided the physical world from the spirit world.</v>
+
+00:07:51.590 --> 00:07:55.110
+<v Alison Luhrs>Uh, so yeah, very first kami, old as heck.</v>
+
+00:07:55.110 --> 00:08:00.950
+<v Alison Luhrs>Uh, but when Konda did his thing in the spirit world in the storyline,</v>
+
+00:08:00.950 --> 00:08:05.590
+<v Alison Luhrs>he tore out O-Kagachi's heart, uh, which is called That Which Was Taken,</v>
+
+00:08:05.590 --> 00:08:09.580
+<v Alison Luhrs>and it's also like kind of O-Kagachi's child, like kind of.</v>
+
+00:08:09.590 --> 00:08:10.630
+<v Alison Luhrs>So, Konda took that.</v>
+
+00:08:10.630 --> 00:08:11.910
+<v Blake Rasmussen>Oh my god, I forgot about that.</v>
+
+00:08:11.910 --> 00:08:14.790
+<v Alison Luhrs>Yeah, remember? He took that and he used it in his own realm.</v>
+
+00:08:14.790 --> 00:08:19.830
+<v Alison Luhrs>Uh, O-Kagachi was peeved and started the Kami War in response.</v>
+
+00:08:19.830 --> 00:08:22.780
+<v Alison Luhrs>Uh, so That Which Was Taken.</v>
+
+00:08:23.970 --> 00:08:28.450
+<v Alison Luhrs>Which is the title of the thing, was later stolen by Toshiro Umezawa,</v>
+
+00:08:28.450 --> 00:08:31.650
+<v Alison Luhrs>who freed the spirit trapped in That Which Was Taken.</v>
+
+00:08:31.650 --> 00:08:36.370
+<v Alison Luhrs>And that spirit turned into a dragon-y-looking gal named Kyodai.</v>
+
+00:08:36.370 --> 00:08:42.680
+<v Alison Luhrs>Kyodai and her soul sister, which is like the sort of human version of her,</v>
+
+00:08:42.690 --> 00:08:47.880
+<v Alison Luhrs>eventually merged into the Sisters of Flesh and Spirit and destroyed O-Kagachi.</v>
+
+00:08:48.850 --> 00:08:51.880
+<v Alison Luhrs>Kamigawa was super straightforward, gang.</v>
+
+00:08:52.290 --> 00:08:53.410
+<v Alison Luhrs>It's really easy.</v>
+
+00:08:53.410 --> 00:08:57.410
+<v Blake Rasmussen>And that leaves out like the main plot of the story, too,</v>
+
+00:08:57.410 --> 00:09:02.930
+<v Blake Rasmussen>which is following Toshi all around as we because that was our first attempt at</v>
+
+00:09:02.930 --> 00:09:05.090
+<v Blake Rasmussen>making a black-aligned villain.</v>
+
+00:09:05.090 --> 00:09:05.500
+<v Blake Rasmussen>Yeah.</v>
+
+00:09:05.500 --> 00:09:06.780
+<v Alison Luhrs>Oh, white aligned villain.</v>
+
+00:09:06.780 --> 00:09:08.860
+<v Blake Rasmussen>Sorry, white aligned villain and a black-aligned hero.</v>
+
+00:09:08.860 --> 00:09:09.980
+<v Alison Luhrs>Which is red, which is cool.</v>
+
+00:09:09.980 --> 00:09:10.540
+<v Alison Luhrs>I love that.</v>
+
+00:09:10.540 --> 00:09:11.650
+<v Blake Rasmussen>It was cool. Yeah,</v>
+
+00:09:11.980 --> 00:09:15.330
+<v Blake Rasmussen>we did some backflips in there, though, to make that happen.</v>
+
+00:09:15.740 --> 00:09:18.210
+<v Alison Luhrs>But yeah, so that is the B plot.</v>
+
+00:09:23.500 --> 00:09:24.050
+<v Blake Rasmussen>So</v>
+
+00:09:25.660 --> 00:09:28.530
+<v Blake Rasmussen>why is O-Kagachi five colors?</v>
+
+00:09:29.340 --> 00:09:31.730
+<v Alison Luhrs>You know, maybe you can answer that for me.</v>
+
+00:09:32.140 --> 00:09:33.260
+<v Alison Luhrs>Is there a good...</v>
+
+00:09:33.260 --> 00:09:34.380
+<v Blake Rasmussen>I have a theory.</v>
+
+00:09:34.380 --> 00:09:35.980
+<v Alison Luhrs>I would love to hear your theory.</v>
+
+00:09:35.980 --> 00:09:38.530
+<v Alison Luhrs>I don't have an answer, so I would love to know.</v>
+
+00:09:38.780 --> 00:09:41.740
+<v Blake Rasmussen>God, I read those books so long ago, but let's see if I can remember.</v>
+
+00:09:41.740 --> 00:09:42.850
+<v Blake Rasmussen>So, you know,</v>
+
+00:09:43.180 --> 00:09:46.380
+<v Blake Rasmussen>there are five other dragons in Kamigawa.</v>
+
+00:09:46.380 --> 00:09:49.730
+<v Blake Rasmussen>And O-Kagachi is kind of like...</v>
+
+00:09:49.790 --> 00:09:53.070
+<v Blake Rasmussen>The all-dragon, the all-spirit dragon, the one that's over them.</v>
+
+00:09:53.070 --> 00:09:57.550
+<v Blake Rasmussen>So I'm guessing it encompasses aspects of all of them.</v>
+
+00:09:57.550 --> 00:09:58.110
+<v Alison Luhrs>That makes sense.</v>
+
+00:09:58.110 --> 00:09:59.710
+<v Blake Rasmussen>Sure. We'll go with that.</v>
+
+00:09:59.710 --> 00:10:04.270
+<v Alison Luhrs>Sounds good. It's worth mentioning that I joined this team after C17 was made.</v>
+
+00:10:04.270 --> 00:10:05.950
+<v Alison Luhrs>So sometimes there's why was this choice made?</v>
+
+00:10:05.950 --> 00:10:09.870
+<v Alison Luhrs>And I'm just like, ah, my co-workers thought it was cool.</v>
+
+00:10:09.870 --> 00:10:10.350
+<v Alison Luhrs>Yeah.</v>
+
+00:10:10.350 --> 00:10:11.060
+<v Blake Rasmussen>I mean,</v>
+
+00:10:11.710 --> 00:10:15.230
+<v Blake Rasmussen>I heard from Kelly Digges that that's kind of the reason.</v>
+
+00:10:15.230 --> 00:10:16.350
+<v Alison Luhrs>I know that feels like the right answer.</v>
+
+00:10:16.350 --> 00:10:17.620
+<v Blake Rasmussen>Yeah, well, and also</v>
+
+00:10:18.910 --> 00:10:21.950
+<v Blake Rasmussen>there was talk of why isn't O-Kagachi indestructible?</v>
+
+00:10:21.950 --> 00:10:24.350
+<v Blake Rasmussen>Right, right. And so what this,</v>
+
+00:10:24.350 --> 00:10:29.950
+<v Blake Rasmussen>I know what this version of O-Kagachi represents is the period of</v>
+
+00:10:29.950 --> 00:10:33.230
+<v Blake Rasmussen>time after That Which Was Taken was taken.</v>
+
+00:10:33.230 --> 00:10:36.520
+<v Blake Rasmussen>Yes. So anyone, if you remember that card?</v>
+
+00:10:36.520 --> 00:10:37.640
+<v Blake Rasmussen>Kudos. Good job.</v>
+
+00:10:37.640 --> 00:10:39.080
+<v Blake Rasmussen>Nice work. I happen to.</v>
+
+00:10:39.080 --> 00:10:41.640
+<v Blake Rasmussen>I played a lot of Kamigawa, oddly enough.</v>
+
+00:10:41.640 --> 00:10:45.000
+<v Alison Luhrs>Also, That Which Was Taken is just like the best name for such a great name.</v>
+
+00:10:45.000 --> 00:10:48.680
+<v Alison Luhrs>You know, like any time that I lose something and someone's like, Alison,</v>
+
+00:10:48.680 --> 00:10:51.400
+<v Alison Luhrs>what are you looking for? I'll just look at them like deadpan and be like,</v>
+
+00:10:51.400 --> 00:10:52.520
+<v Alison Luhrs>That witch was taken.</v>
+
+00:10:52.520 --> 00:10:54.200
+<v Blake Rasmussen>That witch was taken.</v>
+
+00:10:54.200 --> 00:10:56.030
+<v Blake Rasmussen>Kamigawa had some great names.</v>
+
+00:10:56.360 --> 00:11:00.680
+<v Blake Rasmussen>When people want to return to Kamigawa, that's what they want to return to, in all honesty.</v>
+
+00:11:00.680 --> 00:11:04.510
+<v Blake Rasmussen>Yeah. It's just the naming system in that block.</v>
+
+00:11:04.680 --> 00:11:08.030
+<v Alison Luhrs>Fun memory from other people in this company that I've worked with.</v>
+
+00:11:08.520 --> 00:11:12.040
+<v Alison Luhrs>I can't remember who it was, but someone told me this really great story about trying to</v>
+
+00:11:12.040 --> 00:11:13.550
+<v Alison Luhrs>write like.</v>
+
+00:11:13.590 --> 00:11:18.630
+<v Alison Luhrs>Descriptions of like Pro Tour, like Pro Tour stuff,</v>
+
+00:11:18.630 --> 00:11:22.790
+<v Alison Luhrs>trying to summarize, like remember where commas were in names.</v>
+
+00:11:22.790 --> 00:11:25.260
+<v Alison Luhrs>Oh my god, yeah. Trying to figure out like which,</v>
+
+00:11:25.750 --> 00:11:30.150
+<v Alison Luhrs>where, what is the title and what's the descriptor of like all these hundreds of cards.</v>
+
+00:11:30.150 --> 00:11:31.430
+<v Alison Luhrs>It sounded just like a night.</v>
+
+00:11:31.430 --> 00:11:35.990
+<v Blake Rasmussen>There were more commas per name in Kamigawa than probably the rest of Magic combined.</v>
+
+00:11:35.990 --> 00:11:39.350
+<v Alison Luhrs>I'm so sorry. Those names, some names were so cool, but others were just like, oh,</v>
+
+00:11:39.350 --> 00:11:42.470
+<v Alison Luhrs>I'm so sorry for people who have to write tournament reports on this.</v>
+
+00:11:42.470 --> 00:11:43.190
+<v Alison Luhrs>Oh my gosh.</v>
+
+00:11:43.190 --> 00:11:44.150
+<v Blake Rasmussen>It was confusing.</v>
+
+00:11:44.150 --> 00:11:45.660
+<v Blake Rasmussen>I was one of those people.</v>
+
+00:11:45.670 --> 00:11:46.700
+<v Alison Luhrs>I'm sorry.</v>
+
+00:11:46.950 --> 00:11:48.230
+<v Blake Rasmussen>You know, we managed.</v>
+
+00:11:48.230 --> 00:11:49.660
+<v Alison Luhrs>Still fun. Still managed.</v>
+
+00:11:51.930 --> 00:11:53.600
+<v Blake Rasmussen>Anyway, That Which Was Taken</v>
+
+00:11:54.570 --> 00:11:57.370
+<v Blake Rasmussen>grants indestructibility to things.</v>
+
+00:11:57.370 --> 00:12:03.370
+<v Blake Rasmussen>So once it was taken from O-Kagachi, this is the point in time that the card represents,</v>
+
+00:12:03.370 --> 00:12:05.370
+<v Blake Rasmussen>which is why it's not indestructible.</v>
+
+00:12:05.370 --> 00:12:06.560
+<v Alison Luhrs>Makes sense, makes sense.</v>
+
+00:12:06.650 --> 00:12:10.090
+<v Blake Rasmussen>It's also stupidly strong to have an indestructible commander.</v>
+
+00:12:10.090 --> 00:12:13.050
+<v Blake Rasmussen>Yes. So that's another reason.</v>
+
+00:12:13.050 --> 00:12:15.120
+<v Blake Rasmussen>But mostly story.</v>
+
+00:12:16.090 --> 00:12:17.610
+<v Alison Luhrs>It's all about the marriage, you know?</v>
+
+00:12:17.610 --> 00:12:18.800
+<v Alison Luhrs>Like, it's about</v>
+
+00:12:19.450 --> 00:12:21.600
+<v Alison Luhrs>both both parts of</v>
+
+00:12:22.170 --> 00:12:26.250
+<v Alison Luhrs>R&amp;D, like working together to make the best card possible.</v>
+
+00:12:26.250 --> 00:12:29.130
+<v Alison Luhrs>And when you do have that marriage of mechanics and flavor,</v>
+
+00:12:29.130 --> 00:12:33.850
+<v Alison Luhrs>it's infinitely more satisfying than if one of those things totally outbalances the other.</v>
+
+00:12:33.850 --> 00:12:34.730
+<v Blake Rasmussen>Yep, absolutely.</v>
+
+00:12:34.730 --> 00:12:35.440
+<v Blake Rasmussen>Yeah.</v>
+
+00:12:36.490 --> 00:12:41.530
+<v Blake Rasmussen>So let's move on to the other legends of the dragon commander deck.</v>
+
+00:12:41.530 --> 00:12:44.650
+<v Blake Rasmussen>Let's do it. Tell us about the Ur-Dragon.</v>
+
+00:12:44.650 --> 00:12:47.690
+<v Alison Luhrs>Okay, so I'm going to do what I did a few weeks before,</v>
+
+00:12:47.690 --> 00:12:53.290
+<v Alison Luhrs>and I'm just going to read about what is written for him in the C-17 pamphlet</v>
+
+00:12:53.290 --> 00:12:56.720
+<v Alison Luhrs>that comes with the deck, because it's metal as hell.</v>
+
+00:12:58.330 --> 00:13:02.490
+<v Alison Luhrs>An immensely powerful entity from the dawn of time.</v>
+
+00:13:02.490 --> 00:13:08.090
+<v Alison Luhrs>The Ur-Dragon is a prevailing force in the multiverse with wings that extend across the</v>
+
+00:13:08.090 --> 00:13:11.770
+<v Alison Luhrs>eternities. It stirs the fabric of the cosmos.</v>
+
+00:13:11.770 --> 00:13:16.640
+<v Alison Luhrs>Its breath billows over mortal realms, stealing the essence of life.</v>
+
+00:13:16.660 --> 00:13:20.900
+<v Alison Luhrs>Its krill, its claws rake the ether, sundering ancient bonds.</v>
+
+00:13:20.900 --> 00:13:24.980
+<v Alison Luhrs>Its eyes perceive the deepest truths concealed in wells of time,</v>
+
+00:13:24.980 --> 00:13:30.580
+<v Alison Luhrs>and its bellowing roar summons its brood, echoing through the blood of all dragon kind.</v>
+
+00:13:30.580 --> 00:13:36.730
+<v Alison Luhrs>For the Ur-Dragon is the progenitor from which the dragons of the multiverse spawned.</v>
+
+00:13:36.820 --> 00:13:41.620
+<v Alison Luhrs>Whoever wrote that's getting seriously.</v>
+
+00:13:41.620 --> 00:13:45.210
+<v Alison Luhrs>I read this and was like fist pumping at my desk, like, yeah,</v>
+
+00:13:46.180 --> 00:13:47.860
+<v Blake Rasmussen>that is what the Ur-Dragon is.</v>
+
+00:13:47.860 --> 00:13:49.033
+<v Alison Luhrs>Yeah, it's so metal.</v>
+
+00:13:49.033 --> 00:13:50.500
+<v Blake Rasmussen>I'll get him a Ur-Dragon.</v>
+
+00:13:50.500 --> 00:13:51.210
+<v Blake Rasmussen>Yes.</v>
+
+00:13:52.420 --> 00:13:55.220
+<v Blake Rasmussen>Okay. Let's move on to a less metal dragon.</v>
+
+00:13:55.220 --> 00:13:57.690
+<v Blake Rasmussen>Well, actually, no, technically, a</v>
+
+00:13:58.020 --> 00:13:59.450
+<v Blake Rasmussen>more metal dragon.</v>
+
+00:13:59.940 --> 00:14:01.140
+<v Alison Luhrs>More metal. Yeah.</v>
+
+00:14:01.140 --> 00:14:03.780
+<v Blake Rasmussen>Literally. Ramos, Dragon Engine.</v>
+
+00:14:03.780 --> 00:14:04.490
+<v Blake Rasmussen>Yes.</v>
+
+00:14:04.650 --> 00:14:07.690
+<v Alison Luhrs>So, if you've been skipping ahead to hear about Brothers' War stuff,</v>
+
+00:14:07.690 --> 00:14:10.410
+<v Alison Luhrs>you should probably pause and settle in for this.</v>
+
+00:14:10.410 --> 00:14:15.850
+<v Alison Luhrs>So, Ramos is a godlike mechanical dragon engine from Phyrexia,</v>
+
+00:14:15.850 --> 00:14:17.770
+<v Alison Luhrs>but he's cool now, so don't worry about that part.</v>
+
+00:14:17.770 --> 00:14:19.530
+<v Alison Luhrs>Yeah, yeah, we're friends. We're friends now.</v>
+
+00:14:19.530 --> 00:14:23.930
+<v Alison Luhrs>So, he was built a long time ago and originally served Mishra during the Brothers' War,</v>
+
+00:14:23.930 --> 00:14:26.970
+<v Alison Luhrs>but was reprogrammed by Urza to protect Terisiare.</v>
+
+00:14:26.970 --> 00:14:31.370
+<v Alison Luhrs>He scooped up and protected plenty of humans and merfolk from around Argoth and plane</v>
+
+00:14:31.370 --> 00:14:36.010
+<v Alison Luhrs>shifted them around before crash landing into a Mercadian city.</v>
+
+00:14:36.010 --> 00:14:40.560
+<v Alison Luhrs>They were ultimately okay with that, and over time worshipped Ramos as their creator.</v>
+
+00:14:40.570 --> 00:14:45.210
+<v Alison Luhrs>Many thousands of years later, the Weatherlight crew crash-landed on Mercadia.</v>
+
+00:14:45.210 --> 00:14:49.450
+<v Alison Luhrs>The crew encountered all kinds of myths about Ramos and eventually met the guy.</v>
+
+00:14:49.450 --> 00:14:53.290
+<v Alison Luhrs>He gifted them with five power stones containing his essence.</v>
+
+00:14:53.290 --> 00:14:54.250
+<v Alison Luhrs>Pretty swell guy.</v>
+
+00:14:54.250 --> 00:14:55.040
+<v Blake Rasmussen>Huh.</v>
+
+00:14:55.510 --> 00:14:57.830
+<v Blake Rasmussen>Oh, I knew none of that.</v>
+
+00:14:57.830 --> 00:14:58.950
+<v Blake Rasmussen>Yeah, okay. There you go.</v>
+
+00:14:58.950 --> 00:15:00.380
+<v Blake Rasmussen>Yeah, that's really cool.</v>
+
+00:15:00.630 --> 00:15:04.150
+<v Blake Rasmussen>Finally, let's move on to Wasitora.</v>
+
+00:15:04.150 --> 00:15:05.500
+<v Alison Luhrs>Wasitora.</v>
+
+00:15:05.590 --> 00:15:07.430
+<v Blake Rasmussen>Cat dragon. Cat dragon.</v>
+
+00:15:07.430 --> 00:15:10.550
+<v Blake Rasmussen>So that covers two different C17 tribes.</v>
+
+00:15:10.550 --> 00:15:14.150
+<v Blake Rasmussen>It sure does. But this one's centered on Jund.</v>
+
+00:15:14.150 --> 00:15:15.910
+<v Blake Rasmussen>Sure. What's her story?</v>
+
+00:15:15.910 --> 00:15:20.070
+<v Alison Luhrs>So she's the queen of the cat dragons of Nekoru of Madara.</v>
+
+00:15:20.070 --> 00:15:21.030
+<v Blake Rasmussen>Queen of the Cat Dragons.</v>
+
+00:15:21.030 --> 00:15:26.300
+<v Alison Luhrs>Queen of the Cat Dragons, which is now my new title when I'm introduced to people.</v>
+
+00:15:26.390 --> 00:15:32.710
+<v Alison Luhrs>So after reaching an agreement with Madara's Imperial champion, Tetsuo Umezawa,</v>
+
+00:15:32.710 --> 00:15:38.230
+<v Alison Luhrs>she became the defender of the village of Sakana in exchange for regular offerings of</v>
+
+00:15:38.230 --> 00:15:39.020
+<v Alison Luhrs>fish.</v>
+
+00:15:39.770 --> 00:15:42.480
+<v Alison Luhrs>Fish are delicious. Canonically, what she does.</v>
+
+00:15:42.970 --> 00:15:44.010
+<v Alison Luhrs>Dead serious.</v>
+
+00:15:44.010 --> 00:15:47.690
+<v Alison Luhrs>So she is now the productor in exchange for, like, just bring me fish.</v>
+
+00:15:47.690 --> 00:15:48.250
+<v Alison Luhrs>I'll be cool.</v>
+
+00:15:48.250 --> 00:15:49.610
+<v Blake Rasmussen>Bring me fish. Yes.</v>
+
+00:15:49.610 --> 00:15:51.200
+<v Blake Rasmussen>Such a cat.</v>
+
+00:15:51.850 --> 00:15:53.690
+<v Blake Rasmussen>All right. Now we're going to play a little game.</v>
+
+00:15:53.690 --> 00:15:54.970
+<v Blake Rasmussen>Yes. Alison.</v>
+
+00:15:54.970 --> 00:15:56.250
+<v Blake Rasmussen>This is a fun little game.</v>
+
+00:15:56.250 --> 00:16:01.290
+<v Blake Rasmussen>Okay. It's called Which of These is Not a Real Magic Dragon Name?</v>
+
+00:16:01.290 --> 00:16:04.250
+<v Alison Luhrs>Oh my God. I'm going to do so poorly at this because I've only been here for three years,</v>
+
+00:16:04.250 --> 00:16:05.360
+<v Alison Luhrs>but let's do it.</v>
+
+00:16:05.450 --> 00:16:06.730
+<v Blake Rasmussen>We're going to get through this. Okay, cool.</v>
+
+00:16:06.730 --> 00:16:08.490
+<v Blake Rasmussen>This will be good. All right.</v>
+
+00:16:08.490 --> 00:16:09.930
+<v Blake Rasmussen>So we're going to start off easy.</v>
+
+00:16:09.930 --> 00:16:10.810
+<v Alison Luhrs>All right, let's do it.</v>
+
+00:16:10.810 --> 00:16:12.730
+<v Blake Rasmussen>Okay, I'm going to give you three names for this first one.</v>
+
+00:16:12.730 --> 00:16:16.490
+<v Blake Rasmussen>You tell me which one is not a real dragon in Magic the Galaxy.</v>
+
+00:16:16.490 --> 00:16:18.320
+<v Alison Luhrs>Not the Magic Dragon.</v>
+
+00:16:19.290 --> 00:16:20.960
+<v Blake Rasmussen>Canopy Dragon,</v>
+
+00:16:21.450 --> 00:16:26.240
+<v Blake Rasmussen>Cloud Dragon, Castration Dragon.</v>
+
+00:16:26.870 --> 00:16:29.910
+<v Alison Luhrs>I think I know how all of these questions are going to go.</v>
+
+00:16:29.910 --> 00:16:34.070
+<v Alison Luhrs>So I think, I think it's Castration Dragon.</v>
+
+00:16:34.070 --> 00:16:34.950
+<v Blake Rasmussen>You are correct.</v>
+
+00:16:34.950 --> 00:16:35.990
+<v Alison Luhrs>Oh, thank God.</v>
+
+00:16:35.990 --> 00:16:36.860
+<v Alison Luhrs>Okay.</v>
+
+00:16:37.990 --> 00:16:40.790
+<v Alison Luhrs>Oh, he gets a lot of work at Castration Dragon.</v>
+
+00:16:40.790 --> 00:16:42.380
+<v Blake Rasmussen>He does. He does.</v>
+
+00:16:42.790 --> 00:16:44.230
+<v Blake Rasmussen>Okay. Next one.</v>
+
+00:16:44.230 --> 00:16:45.100
+<v Blake Rasmussen>Okay.</v>
+
+00:16:46.390 --> 00:16:47.750
+<v Blake Rasmussen>Hellkite Regent.</v>
+
+00:16:47.750 --> 00:16:51.020
+<v Blake Rasmussen>Okay. Imperial Dragon.</v>
+
+00:16:51.110 --> 00:16:53.190
+<v Blake Rasmussen>Dragon Tyrant.</v>
+
+00:16:53.190 --> 00:16:55.110
+<v Blake Rasmussen>Or Skyline Despot.</v>
+
+00:16:55.110 --> 00:16:56.300
+<v Alison Luhrs>Ooh.</v>
+
+00:16:56.630 --> 00:16:59.750
+<v Alison Luhrs>Skyline Despot is such a good name.</v>
+
+00:16:59.750 --> 00:17:03.260
+<v Alison Luhrs>Right? It's such a good name, but I think that's real.</v>
+
+00:17:03.670 --> 00:17:04.870
+<v Blake Rasmussen>It is real. Oh, good.</v>
+
+00:17:04.870 --> 00:17:06.150
+<v Blake Rasmussen>Okay. That one is real.</v>
+
+00:17:06.150 --> 00:17:08.230
+<v Alison Luhrs>Good, good, good. Where were the other three again?</v>
+
+00:17:08.230 --> 00:17:09.750
+<v Blake Rasmussen>So Hellkite Regent.</v>
+
+00:17:09.750 --> 00:17:12.390
+<v Blake Rasmussen>Okay. Imperial Dragon.</v>
+
+00:17:12.390 --> 00:17:15.180
+<v Blake Rasmussen>Okay. Dragon Tyrant.</v>
+
+00:17:15.620 --> 00:17:17.380
+<v Blake Rasmussen>And Skyline Despot.</v>
+
+00:17:17.380 --> 00:17:18.980
+<v Alison Luhrs>Dragon Tyrants, very vague.</v>
+
+00:17:18.980 --> 00:17:20.420
+<v Alison Luhrs>I think that's the fake one.</v>
+
+00:17:20.420 --> 00:17:21.540
+<v Blake Rasmussen>That is incorrect.</v>
+
+00:17:21.540 --> 00:17:22.740
+<v Alison Luhrs>Oh, which one was it?</v>
+
+00:17:22.740 --> 00:17:23.700
+<v Blake Rasmussen>Imperial.</v>
+
+00:17:23.700 --> 00:17:24.980
+<v Alison Luhrs>Imperial Dragon.</v>
+
+00:17:24.980 --> 00:17:26.500
+<v Alison Luhrs>Okay. Yes.</v>
+
+00:17:26.500 --> 00:17:29.140
+<v Alison Luhrs>Now I know that that title is free to use on other cards.</v>
+
+00:17:29.140 --> 00:17:29.850
+<v Blake Rasmussen>Yes,</v>
+
+00:17:30.500 --> 00:17:31.770
+<v Blake Rasmussen>if you want to name it,</v>
+
+00:17:32.580 --> 00:17:33.860
+<v Blake Rasmussen>you can go with Imperial.</v>
+
+00:17:33.860 --> 00:17:35.860
+<v Blake Rasmussen>Oh, thank you. That's all I want.</v>
+
+00:17:35.860 --> 00:17:37.860
+<v Blake Rasmussen>No worries. All right, next set.</v>
+
+00:17:37.860 --> 00:17:39.370
+<v Blake Rasmussen>Let's bring it.</v>
+
+00:17:39.460 --> 00:17:43.700
+<v Blake Rasmussen>All right. The theme for this one: Hellkites.</v>
+
+00:17:43.700 --> 00:17:45.210
+<v Alison Luhrs>Hellkites.</v>
+
+00:17:45.300 --> 00:17:46.410
+<v Blake Rasmussen>All right.</v>
+
+00:17:46.740 --> 00:17:49.290
+<v Blake Rasmussen>Your options are Hellkite Igniter.</v>
+
+00:17:50.180 --> 00:17:52.100
+<v Blake Rasmussen>Hellkite Overlord.</v>
+
+00:17:52.100 --> 00:17:52.890
+<v Alison Luhrs>Okay.</v>
+
+00:17:52.980 --> 00:17:55.610
+<v Blake Rasmussen>Hellkite Tyrant.</v>
+
+00:17:55.700 --> 00:17:58.260
+<v Blake Rasmussen>Hellkite Charger.</v>
+
+00:17:58.260 --> 00:18:00.890
+<v Blake Rasmussen>Or Hellkite Hatchling.</v>
+
+00:18:01.380 --> 00:18:04.570
+<v Alison Luhrs>I think I'm going to go with Tyrant on this one.</v>
+
+00:18:04.660 --> 00:18:06.500
+<v Blake Rasmussen>So, trick question.</v>
+
+00:18:06.500 --> 00:18:08.410
+<v Alison Luhrs>Oh, what's the trick?</v>
+
+00:18:09.060 --> 00:18:10.180
+<v Blake Rasmussen>They're all dragon names.</v>
+
+00:18:10.180 --> 00:18:11.220
+<v Alison Luhrs>They're all dragon names.</v>
+
+00:18:11.220 --> 00:18:12.730
+<v Alison Luhrs>You're just trying to trick me, then.</v>
+
+00:18:12.980 --> 00:18:14.020
+<v Blake Rasmussen>That's very cruel.</v>
+
+00:18:14.020 --> 00:18:15.060
+<v Blake Rasmussen>I know. I'm sorry.</v>
+
+00:18:15.060 --> 00:18:18.420
+<v Blake Rasmussen>But I just thought it was funny how many of them started with Hellkite.</v>
+
+00:18:18.420 --> 00:18:22.980
+<v Blake Rasmussen>Hellkites, yeah. So, and actually, there are, let's see.</v>
+
+00:18:22.980 --> 00:18:24.420
+<v Blake Rasmussen>One, two, three.</v>
+
+00:18:24.420 --> 00:18:25.770
+<v Blake Rasmussen>Let's see. How many.</v>
+
+00:18:26.020 --> 00:18:29.220
+<v Blake Rasmussen>There are 15 dragons with Hellkite in their name.</v>
+
+00:18:29.220 --> 00:18:31.460
+<v Blake Rasmussen>Holy cow. I'm going to read through all of them because we're on a dragon podcast.</v>
+
+00:18:31.460 --> 00:18:34.100
+<v Alison Luhrs>Yeah, let's do it. We're getting paid to do this right now.</v>
+
+00:18:34.100 --> 00:18:35.370
+<v Blake Rasmussen>We are.</v>
+
+00:18:36.740 --> 00:18:38.820
+<v Blake Rasmussen>What did you do to work today, honey?</v>
+
+00:18:38.820 --> 00:18:42.090
+<v Blake Rasmussen>I read dragons into a microphone.</v>
+
+00:18:42.180 --> 00:18:43.700
+<v Blake Rasmussen>Akoum Hellkite.</v>
+
+00:18:43.700 --> 00:18:45.700
+<v Blake Rasmussen>I have no idea if I pronounced that correctly.</v>
+
+00:18:45.700 --> 00:18:47.940
+<v Blake Rasmussen>Maybe. Ancient Hellkite.</v>
+
+00:18:47.940 --> 00:18:48.740
+<v Alison Luhrs>Very old.</v>
+
+00:18:48.740 --> 00:18:51.050
+<v Blake Rasmussen>Bogardan Hellkite.</v>
+
+00:18:51.140 --> 00:18:52.740
+<v Blake Rasmussen>Crimson Hellkite.</v>
+
+00:18:52.740 --> 00:18:54.010
+<v Blake Rasmussen>It's red.</v>
+
+00:18:54.100 --> 00:18:57.220
+<v Blake Rasmussen>I'm sorry, there are only 14 things with Hellkite in their name.</v>
+
+00:18:57.220 --> 00:19:00.890
+<v Blake Rasmussen>And I got a false positive on a different card.</v>
+
+00:19:00.900 --> 00:19:02.810
+<v Blake Rasmussen>Hellkite Charger.</v>
+
+00:19:03.210 --> 00:19:05.120
+<v Blake Rasmussen>That was one of the ones in the question.</v>
+
+00:19:05.210 --> 00:19:07.210
+<v Blake Rasmussen>Hellkite Hatchling.</v>
+
+00:19:07.210 --> 00:19:08.490
+<v Blake Rasmussen>Also, one of the ones.</v>
+
+00:19:08.490 --> 00:19:10.410
+<v Blake Rasmussen>Hellkite Igniter.</v>
+
+00:19:10.410 --> 00:19:11.690
+<v Blake Rasmussen>Hellkite Overlord.</v>
+
+00:19:11.690 --> 00:19:12.890
+<v Blake Rasmussen>Hellkite Tyrant.</v>
+
+00:19:12.890 --> 00:19:14.490
+<v Blake Rasmussen>Those are the ones we talked about.</v>
+
+00:19:14.490 --> 00:19:17.760
+<v Blake Rasmussen>Then there's also still an Imperial Hellkite.</v>
+
+00:19:18.570 --> 00:19:21.680
+<v Blake Rasmussen>And a Runehorn Hellkite.</v>
+
+00:19:22.090 --> 00:19:24.560
+<v Blake Rasmussen>A Shivan Hellkite.</v>
+
+00:19:24.650 --> 00:19:26.490
+<v Blake Rasmussen>A Steel Hellkite.</v>
+
+00:19:26.490 --> 00:19:28.080
+<v Blake Rasmussen>Cool. And</v>
+
+00:19:28.890 --> 00:19:31.440
+<v Blake Rasmussen>Thundermaw Hellkite.</v>
+
+00:19:32.010 --> 00:19:33.370
+<v Blake Rasmussen>That is all of the Hellkites.</v>
+
+00:19:33.370 --> 00:19:35.130
+<v Alison Luhrs>Nice. Yeah. Now we know.</v>
+
+00:19:35.130 --> 00:19:36.800
+<v Blake Rasmussen>Now we know.</v>
+
+00:19:36.890 --> 00:19:38.880
+<v Blake Rasmussen>Alright. So,</v>
+
+00:19:39.290 --> 00:19:40.640
+<v Blake Rasmussen>last one.</v>
+
+00:19:41.130 --> 00:19:43.520
+<v Blake Rasmussen>I'm not tricking you on this one.</v>
+
+00:19:43.770 --> 00:19:47.680
+<v Blake Rasmussen>One of these is, in fact, not a real dragon name.</v>
+
+00:19:47.770 --> 00:19:48.480
+<v Blake Rasmussen>So.</v>
+
+00:19:49.110 --> 00:19:51.740
+<v Blake Rasmussen>Scourge of Valkas,</v>
+
+00:19:52.390 --> 00:19:55.100
+<v Blake Rasmussen>Scourge of the Throne,</v>
+
+00:19:55.510 --> 00:20:01.900
+<v Blake Rasmussen>Scourge of Nel Toth, Scourge of Keld,</v>
+
+00:20:01.990 --> 00:20:04.940
+<v Blake Rasmussen>and Scourge of Kher Ridges.</v>
+
+00:20:06.310 --> 00:20:07.430
+<v Alison Luhrs>Oh, God.</v>
+
+00:20:07.430 --> 00:20:09.350
+<v Alison Luhrs>I'm going to go with Scourge of Keld.</v>
+
+00:20:09.350 --> 00:20:11.110
+<v Blake Rasmussen>Correct. Yeah, nice.</v>
+
+00:20:11.110 --> 00:20:12.300
+<v Blake Rasmussen>Correct.</v>
+
+00:20:13.110 --> 00:20:17.830
+<v Blake Rasmussen>All of those other scourges exist, but there is no Scourge of Keld.</v>
+
+00:20:17.830 --> 00:20:19.190
+<v Alison Luhrs>Yes, nice.</v>
+
+00:20:19.190 --> 00:20:20.540
+<v Blake Rasmussen>All right.</v>
+
+00:20:20.630 --> 00:20:22.870
+<v Blake Rasmussen>More dragon trivia.</v>
+
+00:20:22.870 --> 00:20:24.550
+<v Blake Rasmussen>Okay. This one's going to be tough.</v>
+
+00:20:24.550 --> 00:20:28.550
+<v Blake Rasmussen>I would be beyond impressed if you were to get all of this correct.</v>
+
+00:20:28.550 --> 00:20:31.150
+<v Blake Rasmussen>Okay. So C17.</v>
+
+00:20:31.150 --> 00:20:32.900
+<v Blake Rasmussen>Gives us a cat dragon.</v>
+
+00:20:32.910 --> 00:20:34.900
+<v Blake Rasmussen>Thank you, C17.</v>
+
+00:20:34.910 --> 00:20:40.430
+<v Blake Rasmussen>But can you name the other creature types that have been crossed with dragons over</v>
+
+00:20:40.430 --> 00:20:41.780
+<v Blake Rasmussen>the years? Okay.</v>
+
+00:20:41.870 --> 00:20:44.270
+<v Blake Rasmussen>I'm going to have to check off any that you get here.</v>
+
+00:20:44.270 --> 00:20:45.140
+<v Alison Luhrs>Okay.</v>
+
+00:20:45.630 --> 00:20:46.830
+<v Alison Luhrs>Spirit dragon?</v>
+
+00:20:46.830 --> 00:20:48.020
+<v Blake Rasmussen>Correct.</v>
+
+00:20:48.510 --> 00:20:50.030
+<v Alison Luhrs>Zombie dragon.</v>
+
+00:20:50.030 --> 00:20:51.540
+<v Blake Rasmussen>Correct.</v>
+
+00:20:51.630 --> 00:20:52.910
+<v Alison Luhrs>Wizard dragon?</v>
+
+00:20:52.910 --> 00:20:54.260
+<v Blake Rasmussen>Correct.</v>
+
+00:20:57.070 --> 00:20:59.460
+<v Alison Luhrs>Illusion?</v>
+
+00:20:59.550 --> 00:21:00.270
+<v Blake Rasmussen>Correct.</v>
+
+00:21:00.270 --> 00:21:01.070
+<v Alison Luhrs>Wow, cool.</v>
+
+00:21:01.070 --> 00:21:02.910
+<v Blake Rasmussen>Okay. There's only one of those two.</v>
+
+00:21:02.910 --> 00:21:04.590
+<v Blake Rasmussen>Aha! I think there's only one.</v>
+
+00:21:04.590 --> 00:21:05.780
+<v Alison Luhrs>Hell yeah.</v>
+
+00:21:06.270 --> 00:21:06.820
+<v Alison Luhrs>And</v>
+
+00:21:07.390 --> 00:21:08.830
+<v Alison Luhrs>I think that's all I got.</v>
+
+00:21:08.830 --> 00:21:12.020
+<v Blake Rasmussen>All right. So the others are</v>
+
+00:21:12.670 --> 00:21:14.430
+<v Blake Rasmussen>Nightmare Dragon.</v>
+
+00:21:14.430 --> 00:21:14.980
+<v Blake Rasmussen>So</v>
+
+00:21:15.310 --> 00:21:16.830
+<v Blake Rasmussen>that was World Gorger Dragon.</v>
+
+00:21:16.830 --> 00:21:18.030
+<v Blake Rasmussen>It was a nightmare. Oh, yeah, yeah.</v>
+
+00:21:18.030 --> 00:21:18.980
+<v Blake Rasmussen>Yeah, yeah.</v>
+
+00:21:21.160 --> 00:21:23.240
+<v Blake Rasmussen>Worm, oddly enough.</v>
+
+00:21:23.240 --> 00:21:25.320
+<v Blake Rasmussen>Really? W-U-R-M.</v>
+
+00:21:25.320 --> 00:21:26.440
+<v Blake Rasmussen>That's confusing.</v>
+
+00:21:26.440 --> 00:21:30.040
+<v Blake Rasmussen>Yeah. Yeah, there were some Elder Dragon worms, I think.</v>
+
+00:21:30.040 --> 00:21:31.960
+<v Blake Rasmussen>So Elder. Elder is also worth it.</v>
+
+00:21:31.960 --> 00:21:33.950
+<v Blake Rasmussen>Elder is one of them.</v>
+
+00:21:34.040 --> 00:21:35.310
+<v Blake Rasmussen>Demon.</v>
+
+00:21:35.400 --> 00:21:36.280
+<v Alison Luhrs>Demon Dragon.</v>
+
+00:21:36.280 --> 00:21:37.960
+<v Blake Rasmussen>Demon Dragon. That's Malfegor.</v>
+
+00:21:37.960 --> 00:21:39.080
+<v Alison Luhrs>Ah, that makes sense.</v>
+
+00:21:39.080 --> 00:21:41.160
+<v Blake Rasmussen>Yeah. Skeleton.</v>
+
+00:21:41.160 --> 00:21:41.870
+<v Alison Luhrs>Yeah.</v>
+
+00:21:41.880 --> 00:21:43.000
+<v Blake Rasmussen>Skeleton dragon.</v>
+
+00:21:43.000 --> 00:21:46.670
+<v Alison Luhrs>God, I love the skeleton creature type so much.</v>
+
+00:21:47.160 --> 00:21:48.520
+<v Blake Rasmussen>That would be Skithiryx.</v>
+
+00:21:48.520 --> 00:21:53.240
+<v Alison Luhrs>Oh, gosh. It's just a normal whatever it was, but without any meat.</v>
+
+00:21:53.240 --> 00:21:54.440
+<v Alison Luhrs>So therefore, it's a skeleton.</v>
+
+00:21:54.440 --> 00:21:55.240
+<v Blake Rasmussen>It's just bones.</v>
+
+00:21:55.240 --> 00:21:56.190
+<v Alison Luhrs>I love that.</v>
+
+00:21:56.600 --> 00:21:58.110
+<v Blake Rasmussen>And then fittingly,</v>
+
+00:21:59.130 --> 00:22:02.010
+<v Blake Rasmussen>You mentioned wizard and cat, but also vampire.</v>
+
+00:22:02.010 --> 00:22:04.800
+<v Blake Rasmussen>So there is a dragon for every C17</v>
+
+00:22:05.530 --> 00:22:06.090
+<v Blake Rasmussen>tribe.</v>
+
+00:22:06.090 --> 00:22:07.130
+<v Alison Luhrs>Oh, wonderful.</v>
+
+00:22:07.130 --> 00:22:09.370
+<v Blake Rasmussen>Yeah, I wish I could say that was planned.</v>
+
+00:22:09.370 --> 00:22:10.730
+<v Blake Rasmussen>Maybe it was. I have no idea.</v>
+
+00:22:10.730 --> 00:22:12.490
+<v Blake Rasmussen>I didn't make this video. I'm sure someone did.</v>
+
+00:22:12.490 --> 00:22:13.850
+<v Blake Rasmussen>I just talk into a microphone.</v>
+
+00:22:13.850 --> 00:22:15.690
+<v Blake Rasmussen>Yeah. And sometimes write words.</v>
+
+00:22:15.690 --> 00:22:18.720
+<v Alison Luhrs>Yeah, I just know the B plot of Kamigawa.</v>
+
+00:22:19.770 --> 00:22:23.370
+<v Blake Rasmussen>So much brain space is taken up by the B plot of Kamigawa.</v>
+
+00:22:23.370 --> 00:22:25.040
+<v Alison Luhrs>So much brain space.</v>
+
+00:22:25.770 --> 00:22:30.560
+<v Blake Rasmussen>When we retire, we're going to have so much knowledge that is good almost nowhere.</v>
+
+00:22:31.290 --> 00:22:34.810
+<v Alison Luhrs>I've actually found that my knowledge has turned out to be like both a blessing and a</v>
+
+00:22:34.810 --> 00:22:40.410
+<v Alison Luhrs>curse. So my cousin just had a kid, and her daughter is like maybe four years old now.</v>
+
+00:22:40.410 --> 00:22:43.680
+<v Alison Luhrs>And she's super into fairies, like really excited about it.</v>
+
+00:22:43.690 --> 00:22:47.280
+<v Alison Luhrs>And I had to do everything in my power not to tell her like.</v>
+
+00:22:47.320 --> 00:22:51.070
+<v Alison Luhrs>True mythological stories about what fairies were like, actually like</v>
+
+00:22:51.400 --> 00:22:54.600
+<v Alison Luhrs>in mythology, because they're just like terrible, awful little things,</v>
+
+00:22:54.600 --> 00:22:57.640
+<v Alison Luhrs>and they're really fun if you're a mono-blue player.</v>
+
+00:22:57.640 --> 00:23:00.750
+<v Alison Luhrs>And I just knew that would go over the child's head, so I didn't.</v>
+
+00:23:02.280 --> 00:23:06.360
+<v Blake Rasmussen>So you didn't break out any Lorwyn fairies stories for her?</v>
+
+00:23:06.360 --> 00:23:10.440
+<v Alison Luhrs>No, I didn't. I didn't tell her, like, oh, you know, like, that's, yeah, fairies are great,</v>
+
+00:23:10.440 --> 00:23:12.520
+<v Alison Luhrs>but also, don't you think they're a bit of a blight?</v>
+
+00:23:12.520 --> 00:23:14.110
+<v Alison Luhrs>Like, I didn't get to</v>
+
+00:23:15.480 --> 00:23:17.160
+<v Alison Luhrs>get a kid. Kill them, child.</v>
+
+00:23:17.160 --> 00:23:17.880
+<v Alison Luhrs>Yeah, no,</v>
+
+00:23:17.880 --> 00:23:19.160
+<v Blake Rasmussen>it's fine. All right.</v>
+
+00:23:19.160 --> 00:23:24.270
+<v Blake Rasmussen>So I've asked you this same question in the last couple of these podcasts.</v>
+
+00:23:24.760 --> 00:23:29.630
+<v Blake Rasmussen>What dragon would you most like to write a story about that you haven't already?</v>
+
+00:23:30.510 --> 00:23:32.350
+<v Alison Luhrs>Silumgar, I think.</v>
+
+00:23:32.350 --> 00:23:33.470
+<v Blake Rasmussen>Ooh, that's a good one.</v>
+
+00:23:33.470 --> 00:23:36.350
+<v Alison Luhrs>I need to know more about his taste in jewelry.</v>
+
+00:23:36.350 --> 00:23:38.990
+<v Alison Luhrs>I want to know where, I want to know who that is.</v>
+
+00:23:38.990 --> 00:23:40.110
+<v Alison Luhrs>I mean, we know who that is.</v>
+
+00:23:40.110 --> 00:23:42.910
+<v Alison Luhrs>We know that. I want to know how that happens.</v>
+
+00:23:42.910 --> 00:23:44.350
+<v Blake Rasmussen>Like, why? Yeah.</v>
+
+00:23:44.350 --> 00:23:44.900
+<v Blake Rasmussen>And</v>
+
+00:23:45.310 --> 00:23:46.420
+<v Blake Rasmussen>are there others?</v>
+
+00:23:46.750 --> 00:23:48.270
+<v Blake Rasmussen>Is that his party necklace?</v>
+
+00:23:48.270 --> 00:23:53.940
+<v Alison Luhrs>Does Silumgar have an Etsy store where he makes cool trinkets made out of people</v>
+
+00:23:54.030 --> 00:23:55.470
+<v Alison Luhrs>for other dragons to buy it?</v>
+
+00:23:55.470 --> 00:23:57.390
+<v Alison Luhrs>Like, who knows? There's a story there.</v>
+
+00:23:57.390 --> 00:23:58.750
+<v Blake Rasmussen>There is a story there.</v>
+
+00:23:58.750 --> 00:24:02.180
+<v Alison Luhrs>If anyone wants to set up Silumgar's Etsy, please let me know.</v>
+
+00:24:02.510 --> 00:24:06.500
+<v Alison Luhrs>I'll totally buy the tiny people necklaces that you make.</v>
+
+00:24:07.230 --> 00:24:09.140
+<v Blake Rasmussen>All right. Before we go,</v>
+
+00:24:09.550 --> 00:24:12.900
+<v Blake Rasmussen>because we're reaching the end of this podcast.</v>
+
+00:24:13.850 --> 00:24:15.530
+<v Blake Rasmussen>Got any other dragon facts for us?</v>
+
+00:24:15.530 --> 00:24:17.520
+<v Alison Luhrs>Oh, I've got some good ones.</v>
+
+00:24:17.690 --> 00:24:19.530
+<v Alison Luhrs>I've got some really good ones.</v>
+
+00:24:19.530 --> 00:24:24.650
+<v Alison Luhrs>So, over the last year, a couple of my coworkers have started working on internal character</v>
+
+00:24:24.650 --> 00:24:29.130
+<v Alison Luhrs>dossiers, like descriptions of who this character is, how tall they are,</v>
+
+00:24:29.130 --> 00:24:31.520
+<v Alison Luhrs>what their power suite is, what their history is.</v>
+
+00:24:31.530 --> 00:24:35.840
+<v Alison Luhrs>And there's a really, really, really fun section in each of them that talks about</v>
+
+00:24:36.890 --> 00:24:41.530
+<v Alison Luhrs>what music they listen to, do they like performances, like cultural things,</v>
+
+00:24:41.530 --> 00:24:43.850
+<v Alison Luhrs>how they interact with the world around them.</v>
+
+00:24:43.850 --> 00:24:47.920
+<v Alison Luhrs>And so, I pulled up the one for Nicol Bolas, and holy cow, it is so much fun.</v>
+
+00:24:48.170 --> 00:24:51.040
+<v Alison Luhrs>So, these are direct from the document.</v>
+
+00:24:51.270 --> 00:24:52.950
+<v Alison Luhrs>I'm sure they're fine to share.</v>
+
+00:24:52.950 --> 00:24:54.380
+<v Alison Luhrs>Probably. Probably.</v>
+
+00:24:54.390 --> 00:24:59.030
+<v Alison Luhrs>So Nicol Bolas is so far removed from his source culture, wherever he's from,</v>
+
+00:24:59.030 --> 00:25:03.990
+<v Alison Luhrs>and has traveled so broadly, he no longer has any speech patterns distinct to any given</v>
+
+00:25:03.990 --> 00:25:05.190
+<v Alison Luhrs>locale.</v>
+
+00:25:05.190 --> 00:25:07.830
+<v Alison Luhrs>If he has anything like a regional language,</v>
+
+00:25:07.830 --> 00:25:11.580
+<v Alison Luhrs>it takes the form of references no one alive would comprehend.</v>
+
+00:25:11.590 --> 00:25:16.470
+<v Alison Luhrs>He might offhandedly use a metaphor from a civilization that died out 10,000 years ago,</v>
+
+00:25:16.470 --> 00:25:20.300
+<v Alison Luhrs>or quote the philosophers of a species long extinct.</v>
+
+00:25:20.310 --> 00:25:23.430
+<v Alison Luhrs>So basically, he makes like the daddest of like dad jokes,</v>
+
+00:25:23.430 --> 00:25:26.950
+<v Alison Luhrs>but from like thousands and thousands of years before anyone else was alive,</v>
+
+00:25:26.950 --> 00:25:28.380
+<v Alison Luhrs>so no one gets them.</v>
+
+00:25:28.910 --> 00:25:31.790
+<v Blake Rasmussen>So he's like that person who starts speaking Latin in casual conversations.</v>
+
+00:25:31.790 --> 00:25:32.830
+<v Alison Luhrs>Exactly. Absolutely.</v>
+
+00:25:32.830 --> 00:25:36.110
+<v Alison Luhrs>Yes. Like, oh gosh, come on, Brandon, you don't need to do that.</v>
+
+00:25:36.110 --> 00:25:38.500
+<v Blake Rasmussen>I waste so much time in college.</v>
+
+00:25:39.790 --> 00:25:43.470
+<v Alison Luhrs>Most mortal music is too simplistic for Nicol Bolas's taste.</v>
+
+00:25:43.470 --> 00:25:47.630
+<v Alison Luhrs>When your ear is capable of discerning and following every individual instrument in a</v>
+
+00:25:47.630 --> 00:25:52.910
+<v Alison Luhrs>60-piece orchestra simultaneously, enduring the average mortal popular tune is like</v>
+
+00:25:52.910 --> 00:25:57.150
+<v Alison Luhrs>listening to a child say dad over and over and over for three minutes.</v>
+
+00:25:57.150 --> 00:25:59.230
+<v Alison Luhrs>So he doesn't really do music very much.</v>
+
+00:25:59.230 --> 00:26:01.950
+<v Alison Luhrs>And he also doesn't waste time attending performances.</v>
+
+00:26:01.950 --> 00:26:04.350
+<v Alison Luhrs>Few troops are willing to visit him.</v>
+
+00:26:04.350 --> 00:26:05.940
+<v Alison Luhrs>He's a lousy tipper.</v>
+
+00:26:06.500 --> 00:26:08.020
+<v Blake Rasmussen>He's a lousy tipper.</v>
+
+00:26:08.020 --> 00:26:12.570
+<v Blake Rasmussen>Nicol. Wait, so he's a lousy tipper, but that implies that he does tip.</v>
+
+00:26:12.660 --> 00:26:14.580
+<v Alison Luhrs>Yeah, but like just enough.</v>
+
+00:26:14.580 --> 00:26:19.780
+<v Blake Rasmussen>So like he, Nicol Bolas sometimes shows up to places that serve food to dragons,</v>
+
+00:26:19.780 --> 00:26:21.220
+<v Blake Rasmussen>presumably. Sure, sure.</v>
+
+00:26:21.220 --> 00:26:25.460
+<v Blake Rasmussen>And does pay and does leave a tip sometimes, just not a great one.</v>
+
+00:26:25.460 --> 00:26:26.260
+<v Alison Luhrs>Just not a great one.</v>
+
+00:26:26.260 --> 00:26:27.210
+<v Blake Rasmussen>Okay. Yeah.</v>
+
+00:26:27.780 --> 00:26:28.740
+<v Blake Rasmussen>That is canon.</v>
+
+00:26:28.740 --> 00:26:30.730
+<v Blake Rasmussen>It's canon. You've heard it here.</v>
+
+00:26:31.220 --> 00:26:32.100
+<v Blake Rasmussen>Nicol Bolas.</v>
+
+00:26:32.100 --> 00:26:33.530
+<v Alison Luhrs>He's a lousy tipper.</v>
+
+00:26:33.860 --> 00:26:34.980
+<v Alison Luhrs>Don't act like you're surprised.</v>
+
+00:26:34.980 --> 00:26:36.660
+<v Alison Luhrs>He's a genocidal maniac.</v>
+
+00:26:36.660 --> 00:26:38.260
+<v Alison Luhrs>Of course he's a pet tipper.</v>
+
+00:26:38.260 --> 00:26:41.940
+<v Blake Rasmussen>I would just assume that he just storms into a restaurant and takes what he wants and</v>
+
+00:26:41.940 --> 00:26:44.790
+<v Blake Rasmussen>leaves. But no, he at least is like, you know what?</v>
+
+00:26:44.790 --> 00:26:45.430
+<v Blake Rasmussen>Not today.</v>
+
+00:26:45.430 --> 00:26:46.150
+<v Alison Luhrs>I feel like he does.</v>
+
+00:26:46.150 --> 00:26:47.190
+<v Blake Rasmussen>This is my day off.</v>
+
+00:26:47.190 --> 00:26:48.860
+<v Alison Luhrs>Right, right. Like every now and then,</v>
+
+00:26:49.510 --> 00:26:50.550
+<v Alison Luhrs>you know what sounds fun?</v>
+
+00:26:50.550 --> 00:26:52.550
+<v Alison Luhrs>I would love to just destroy someplace.</v>
+
+00:26:52.550 --> 00:26:53.910
+<v Alison Luhrs>Like, he does that for sure.</v>
+
+00:26:53.910 --> 00:26:56.310
+<v Alison Luhrs>But I feel like on other days, like, I'm kind of tired.</v>
+
+00:26:56.310 --> 00:26:57.910
+<v Alison Luhrs>I want someone else to just bring me food.</v>
+
+00:26:57.910 --> 00:26:58.540
+<v Alison Luhrs>Yeah.</v>
+
+00:26:58.710 --> 00:26:59.590
+<v Blake Rasmussen>Yeah, that makes sense.</v>
+
+00:26:59.590 --> 00:27:01.270
+<v Alison Luhrs>Yeah, I'll tip them a little boot.</v>
+
+00:27:01.270 --> 00:27:05.190
+<v Blake Rasmussen>All right, but not a lot because the server is substandard.</v>
+
+00:27:05.190 --> 00:27:08.710
+<v Alison Luhrs>I mean, also, he's huge, so he can't really go many places.</v>
+
+00:27:08.710 --> 00:27:11.190
+<v Blake Rasmussen>That's true. It's probably a very specialized restaurant.</v>
+
+00:27:11.190 --> 00:27:12.780
+<v Alison Luhrs>Yep, yep.</v>
+
+00:27:13.510 --> 00:27:15.340
+<v Alison Luhrs>Okay, there you go.</v>
+
+00:27:15.670 --> 00:27:17.590
+<v Blake Rasmussen>All right, we've gone far enough off track.</v>
+
+00:27:17.590 --> 00:27:18.630
+<v Blake Rasmussen>We're going to shut this down.</v>
+
+00:27:18.630 --> 00:27:24.390
+<v Blake Rasmussen>Still dragons, still dragons before we go further into dragons or the B plot of Kamigawa.</v>
+
+00:27:24.390 --> 00:27:25.750
+<v Alison Luhrs>Don't make me go back,</v>
+
+00:27:25.750 --> 00:27:28.640
+<v Blake Rasmussen>please. Well, thank you very much, Alison,</v>
+
+00:27:28.640 --> 00:27:31.760
+<v Blake Rasmussen>for flying us through all of that dragon information.</v>
+
+00:27:31.760 --> 00:27:32.720
+<v Blake Rasmussen>That might be the worst.</v>
+
+00:27:32.720 --> 00:27:36.320
+<v Alison Luhrs>I'm always happy to scale a new option.</v>
+
+00:27:36.320 --> 00:27:37.360
+<v Blake Rasmussen>So much better.</v>
+
+00:27:37.360 --> 00:27:38.160
+<v Alison Luhrs>Thanks.</v>
+
+00:27:38.160 --> 00:27:39.350
+<v Blake Rasmussen>God.</v>
+
+00:27:40.080 --> 00:27:44.310
+<v Blake Rasmussen>All right. Well, that's it for today's episode.</v>
+
+00:27:44.400 --> 00:27:50.720
+<v Blake Rasmussen>So we're going to be back next Wednesday to talk about our final C17 tribe, Cats.</v>
+
+00:27:50.720 --> 00:27:53.110
+<v Blake Rasmussen>We will see you then.</v>

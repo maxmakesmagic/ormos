@@ -73,12 +73,10 @@ The *Magic* Story Podcast, meanwhile, goes behind the scenes with the people who
 
 ##### The Magic Story Podcast: James Wyatt
 
-##### The Magic Story Podcast: James Wyatt
-
 17:43
 
 This week, the *Magic* Story Podcasts sits down with writer extraordinaire James Wyatt!
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170215_jameswyatt.mp3) 
+[Listen and read the transcript](/podcasts/610c4ccf05dbccdd6c86dcca767e4bca54265917b0d3abc8840513772e6946cd) · [Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170215_jameswyatt.mp3)
 
 Magic Story itself will return with the *Amonkhet* story starting March 29.

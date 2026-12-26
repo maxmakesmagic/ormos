@@ -77,14 +77,10 @@ Today we're talking to Senior Game Designer Doug Beyer about the most requested 
 
 ##### The Magic Story Podcast: Doug Beyer
 
-#### Featured
-
-##### The Magic Story Podcast: Doug Beyer
-
 30:41
 
 Blake sat down with Doug Beyer to learn all about *Magic*'s creative process.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170208_dougbeyer.mp3) 
+[Listen and read the transcript](/podcasts/403bfa427f9f0459d003e4611aea294322f3946597e70ce3b18a9104d98c404a) · [Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170208_dougbeyer.mp3)
 
  

@@ -1,0 +1,919 @@
+WEBVTT
+
+00:00:00.560 --> 00:00:03.680
+<v Blake Rasmussen>Hello, and welcome to the Magic Story Podcast,</v>
+
+00:00:03.680 --> 00:00:07.840
+<v Blake Rasmussen>where we'll go behind the scenes with the people who create the worlds and characters of</v>
+
+00:00:07.840 --> 00:00:09.280
+<v Blake Rasmussen>Magic: The Gathering.</v>
+
+00:00:09.280 --> 00:00:12.320
+<v Blake Rasmussen>I'm Blake Rasmussen, and I'll be your host.</v>
+
+00:00:12.320 --> 00:00:14.560
+<v Blake Rasmussen>Today, we're talking to James Wyatt,</v>
+
+00:00:14.560 --> 00:00:18.240
+<v Blake Rasmussen>senior game designer and the author of the Magic Art Books.</v>
+
+00:00:18.240 --> 00:00:22.000
+<v Blake Rasmussen>We'll talk about those Magic art books: Plane Shift,</v>
+
+00:00:22.000 --> 00:00:24.640
+<v Blake Rasmussen>the interaction between Magic and Dungeons &amp; Dragons,</v>
+
+00:00:24.640 --> 00:00:27.360
+<v Blake Rasmussen>and how he gets his hair so silky smooth.</v>
+
+00:00:27.360 --> 00:00:28.560
+<v Blake Rasmussen>Welcome, James.</v>
+
+00:00:28.560 --> 00:00:30.080
+<v James Wyatt>Thanks, Blake.</v>
+
+00:00:30.080 --> 00:00:32.390
+<v Blake Rasmussen>So, let's start at the beginning.</v>
+
+00:00:32.400 --> 00:00:33.830
+<v Blake Rasmussen>Players have been</v>
+
+00:00:34.320 --> 00:00:37.200
+<v Blake Rasmussen>clamoring and asking for an art book for years.</v>
+
+00:00:37.200 --> 00:00:40.550
+<v Blake Rasmussen>Magic, obviously, is really well known for its art.</v>
+
+00:00:41.440 --> 00:00:46.080
+<v Blake Rasmussen>How did the art book finally come together and how did you kind of become the guy for</v>
+
+00:00:46.080 --> 00:00:47.350
+<v Blake Rasmussen>writing them?</v>
+
+00:00:47.440 --> 00:00:52.320
+<v James Wyatt>Well, I think Adam Colby on the Magic Brand team was really the champion for this project,</v>
+
+00:00:52.320 --> 00:00:54.710
+<v James Wyatt>and he fought tooth and nail</v>
+
+00:00:55.200 --> 00:00:59.350
+<v James Wyatt>as fans were clamoring and asking at every panel we did.</v>
+
+00:00:59.360 --> 00:01:03.920
+<v James Wyatt>Adam kind of took up that cause and I don't know what magic he pulled,</v>
+
+00:01:03.920 --> 00:01:08.880
+<v James Wyatt>but we ended up signing a license with VIZ Media to actually publish the books.</v>
+
+00:01:08.880 --> 00:01:11.680
+<v James Wyatt>And we've had a really great partnership working with them.</v>
+
+00:01:11.680 --> 00:01:15.600
+<v James Wyatt>All of that happened before I moved from the D&amp;D team to the Magic team.</v>
+
+00:01:15.600 --> 00:01:18.710
+<v James Wyatt>So I just kind of came in and.</v>
+
+00:01:19.020 --> 00:01:21.740
+<v James Wyatt>This was my first project dropped on my lap.</v>
+
+00:01:21.740 --> 00:01:24.300
+<v James Wyatt>It's a kind of writing that I had a lot of experience with,</v>
+
+00:01:24.300 --> 00:01:28.450
+<v James Wyatt>having worked on D&amp;D campaign setting source books and that sort of thing.</v>
+
+00:01:29.900 --> 00:01:30.450
+<v James Wyatt>So</v>
+
+00:01:31.660 --> 00:01:36.380
+<v James Wyatt>I got put into that role because of my experience doing similar stuff.</v>
+
+00:01:36.380 --> 00:01:41.730
+<v James Wyatt>And here it's been now we're working on book, well, I shouldn't say.</v>
+
+00:01:42.780 --> 00:01:44.370
+<v Blake Rasmussen>Some number.</v>
+
+00:01:45.980 --> 00:01:49.820
+<v Blake Rasmussen>What was it like when we were, because you obviously worked on the project before we could</v>
+
+00:01:49.820 --> 00:01:51.100
+<v Blake Rasmussen>publicly say that it was coming out.</v>
+
+00:01:51.100 --> 00:01:54.380
+<v Blake Rasmussen>What was it like when you were finally able to acknowledge publicly that this book was</v>
+
+00:01:54.380 --> 00:01:55.260
+<v Blake Rasmussen>coming out?</v>
+
+00:01:55.260 --> 00:01:59.570
+<v James Wyatt>It was a lot of fun to see the fan reaction online.</v>
+
+00:02:00.540 --> 00:02:01.970
+<v James Wyatt>Again, people</v>
+
+00:02:02.300 --> 00:02:05.020
+<v James Wyatt>have been wanting it for so long, there was so much excitement about, yay,</v>
+
+00:02:05.020 --> 00:02:06.140
+<v James Wyatt>we're finally getting it.</v>
+
+00:02:06.140 --> 00:02:09.580
+<v James Wyatt>And the reaction once folks actually saw it was.</v>
+
+00:02:09.580 --> 00:02:11.650
+<v James Wyatt>Even more gratifying.</v>
+
+00:02:12.060 --> 00:02:15.580
+<v Blake Rasmussen>So, tell me, obviously, this was a completely new project.</v>
+
+00:02:15.580 --> 00:02:16.940
+<v Blake Rasmussen>We hadn't done one of these before.</v>
+
+00:02:16.940 --> 00:02:19.500
+<v Blake Rasmussen>There wasn't a template for you to work from.</v>
+
+00:02:19.500 --> 00:02:22.860
+<v Blake Rasmussen>So, how does the writing process work for you?</v>
+
+00:02:22.860 --> 00:02:25.420
+<v Blake Rasmussen>How do you figure out what goes in the books, what's important?</v>
+
+00:02:25.420 --> 00:02:26.780
+<v Blake Rasmussen>That sort of deal.</v>
+
+00:02:26.780 --> 00:02:27.570
+<v James Wyatt>Well,</v>
+
+00:02:28.380 --> 00:02:33.260
+<v James Wyatt>my starting point for each book is the world guide that the story team does for every</v>
+
+00:02:33.260 --> 00:02:35.170
+<v James Wyatt>world. We,</v>
+
+00:02:35.500 --> 00:02:37.650
+<v James Wyatt>in case you don't know, we put together</v>
+
+00:02:38.540 --> 00:02:39.660
+<v James Wyatt>basically a book.</v>
+
+00:02:39.660 --> 00:02:43.570
+<v James Wyatt>It's largely art for the artists to work from, but then also.</v>
+
+00:02:43.870 --> 00:02:49.470
+<v James Wyatt>World information for writers to draw on as they put together card names and flavor</v>
+
+00:02:49.470 --> 00:02:54.820
+<v James Wyatt>text, as well as for internal writers to use as we're writing magic story.</v>
+
+00:02:55.710 --> 00:03:00.260
+<v James Wyatt>So, with that as a starting point, I kind of flesh that out into</v>
+
+00:03:00.990 --> 00:03:04.670
+<v James Wyatt>what's become a more or less standard outline for the books now.</v>
+
+00:03:04.670 --> 00:03:05.780
+<v James Wyatt>I talk about</v>
+
+00:03:06.110 --> 00:03:09.790
+<v James Wyatt>the world in general, I talk about the story of what's going on now,</v>
+
+00:03:09.790 --> 00:03:13.150
+<v James Wyatt>I talk about geography, I talk about races, monsters,</v>
+
+00:03:13.150 --> 00:03:16.340
+<v James Wyatt>and the story of the particular sets in the block.</v>
+
+00:03:17.710 --> 00:03:19.300
+<v Blake Rasmussen>Okay. So,</v>
+
+00:03:19.790 --> 00:03:20.340
+<v Blake Rasmussen>what</v>
+
+00:03:20.750 --> 00:03:25.390
+<v Blake Rasmussen>so every art book seems to get some kind of tidbits of knowledge that you can't get</v>
+
+00:03:25.390 --> 00:03:30.020
+<v Blake Rasmussen>anywhere else? Bits about the races, maybe a little insight into some of the characters.</v>
+
+00:03:30.600 --> 00:03:35.950
+<v Blake Rasmussen>What's your goal with including those little nuggets of exclusive art content in the book?</v>
+
+00:03:35.960 --> 00:03:41.000
+<v James Wyatt>Well, a lot of it is stuff that we put in the world guide and it just never made it onto</v>
+
+00:03:41.000 --> 00:03:46.670
+<v James Wyatt>cards. So it's been secretly true, but nobody ever knew it was true.</v>
+
+00:03:47.320 --> 00:03:52.840
+<v James Wyatt>Sometimes it's stuff that I found that I needed in order to fill out a chapter or</v>
+
+00:03:52.840 --> 00:03:56.750
+<v James Wyatt>provide the information I thought was necessary that we hadn't said before.</v>
+
+00:03:57.480 --> 00:04:00.750
+<v James Wyatt>The best example I know I've mentioned before is</v>
+
+00:04:01.160 --> 00:04:03.230
+<v James Wyatt>humans on Zendikar.</v>
+
+00:04:03.400 --> 00:04:05.790
+<v James Wyatt>We said nothing about them ever</v>
+
+00:04:06.200 --> 00:04:09.720
+<v James Wyatt>in any of the world, either of the previous world guides for Zendikar.</v>
+
+00:04:09.720 --> 00:04:14.990
+<v James Wyatt>So in talking about the races of Zendikar, I couldn't skip over humans entirely.</v>
+
+00:04:15.560 --> 00:04:17.710
+<v James Wyatt>So I made up a lot of stuff.</v>
+
+00:04:18.950 --> 00:04:22.220
+<v Blake Rasmussen>So tell us a little bit about the humans on Zendikar.</v>
+
+00:04:23.750 --> 00:04:26.390
+<v James Wyatt>I drew on things that had been on cards.</v>
+
+00:04:26.390 --> 00:04:31.420
+<v James Wyatt>I looked at all the human cards in five Zendikar sets.</v>
+
+00:04:32.310 --> 00:04:35.750
+<v James Wyatt>You know, there's Kabira Evangel.</v>
+
+00:04:35.750 --> 00:04:39.580
+<v James Wyatt>Clearly, there's some religious motivation among some of these people,</v>
+
+00:04:39.830 --> 00:04:42.470
+<v James Wyatt>as well as a lot of adventurers and explorers.</v>
+
+00:04:42.470 --> 00:04:45.980
+<v James Wyatt>So I decided that they had.</v>
+
+00:04:47.270 --> 00:04:50.620
+<v James Wyatt>The role of angels in Zendikar was kind of weird.</v>
+
+00:04:51.110 --> 00:04:52.460
+<v James Wyatt>There was.</v>
+
+00:04:53.350 --> 00:04:55.820
+<v James Wyatt>Oh, shoot, I'm drawing a blank now.</v>
+
+00:04:56.070 --> 00:04:57.260
+<v James Wyatt>But stuff about</v>
+
+00:04:57.590 --> 00:05:00.460
+<v James Wyatt>Emeria, the Sky Ruin, and.</v>
+
+00:05:02.110 --> 00:05:05.230
+<v James Wyatt>Oh, details are escaping me.</v>
+
+00:05:05.230 --> 00:05:06.820
+<v Blake Rasmussen>Fair enough.</v>
+
+00:05:07.790 --> 00:05:12.100
+<v Blake Rasmussen>So, what has been your favorite bit of lore you've been able to put in the books?</v>
+
+00:05:13.470 --> 00:05:15.950
+<v James Wyatt>Even though I can't remember it very clearly right now,</v>
+
+00:05:15.950 --> 00:05:21.390
+<v James Wyatt>the stuff about the humans' religion and their attitude toward the angels in the Zendikar</v>
+
+00:05:21.390 --> 00:05:22.740
+<v James Wyatt>book is something that I</v>
+
+00:05:23.230 --> 00:05:25.950
+<v James Wyatt>really enjoyed coming up with and putting in there.</v>
+
+00:05:25.950 --> 00:05:30.670
+<v Blake Rasmussen>Okay. Do you have any bit of lore that you really like that you weren't able to get into</v>
+
+00:05:30.670 --> 00:05:32.500
+<v Blake Rasmussen>the art book for any reason?</v>
+
+00:05:33.710 --> 00:05:34.900
+<v James Wyatt>I do.</v>
+
+00:05:35.550 --> 00:05:37.300
+<v James Wyatt>With Innistrad,</v>
+
+00:05:37.790 --> 00:05:41.700
+<v James Wyatt>I know we're going to talk in a minute about the plane shift Innistrad.</v>
+
+00:05:42.780 --> 00:05:48.300
+<v James Wyatt>Project and part of that was figuring out how to take the Curse of Strahd adventure for D&amp;D</v>
+
+00:05:48.300 --> 00:05:50.780
+<v James Wyatt>and put situate it in Innistrad.</v>
+
+00:05:50.780 --> 00:05:52.540
+<v James Wyatt>But part of the work that I did in that,</v>
+
+00:05:52.540 --> 00:05:56.140
+<v James Wyatt>trying to figure out what the Vistani could be in Innistrad,</v>
+
+00:05:56.140 --> 00:05:59.660
+<v James Wyatt>was I landed on the card Bitterheart Witch.</v>
+
+00:05:59.660 --> 00:06:00.450
+<v James Wyatt>Okay.</v>
+
+00:06:01.100 --> 00:06:05.500
+<v James Wyatt>And I decided basically that the Bitterhearts were this group of people who were the</v>
+
+00:06:05.500 --> 00:06:10.220
+<v James Wyatt>survivors of a village that was swallowed into the ashmouth when it opened up some</v>
+
+00:06:10.220 --> 00:06:13.170
+<v James Wyatt>indeterminate amount of time before.</v>
+
+00:06:13.980 --> 00:06:20.140
+<v James Wyatt>So I invented this culture based on one or two cards of witch-like figures</v>
+
+00:06:20.140 --> 00:06:22.530
+<v James Wyatt>in the various Innistrad sets.</v>
+
+00:06:22.540 --> 00:06:26.380
+<v James Wyatt>And it became a neat little bit of lore that is by no means official for Innistrad,</v>
+
+00:06:26.380 --> 00:06:31.730
+<v James Wyatt>but is a nice piece of lore that I worked into that adventure conversion.</v>
+
+00:06:32.230 --> 00:06:34.550
+<v Blake Rasmussen>So let's, yeah, let's talk about Plane Shift.</v>
+
+00:06:34.550 --> 00:06:39.670
+<v Blake Rasmussen>So for listeners who don't know, Plane Shift is kind of the supplement that we've published</v>
+
+00:06:39.670 --> 00:06:45.340
+<v Blake Rasmussen>a few times now that allows Dungeons &amp; Dragons to</v>
+
+00:06:45.430 --> 00:06:47.990
+<v Blake Rasmussen>play in the world of Magic:</v>
+
+00:06:47.990 --> 00:06:53.270
+<v Blake Rasmussen>The Gathering and it uses the art book as kind of a guide to replicate the world of magic.</v>
+
+00:06:53.270 --> 00:06:56.540
+<v Blake Rasmussen>Where did this idea come from?</v>
+
+00:06:57.350 --> 00:07:02.700
+<v James Wyatt>I think it was kind of lurking as a secret agenda in several people's minds as the</v>
+
+00:07:03.110 --> 00:07:04.950
+<v James Wyatt>art book project launched.</v>
+
+00:07:04.950 --> 00:07:08.470
+<v James Wyatt>I know very soon after I came onto the creative team,</v>
+
+00:07:08.470 --> 00:07:12.640
+<v James Wyatt>I sat down with Jeremy Jarvis and was talking about the Zendikar book.</v>
+
+00:07:12.640 --> 00:07:15.670
+<v James Wyatt>And he confessed his secret desire that</v>
+
+00:07:16.080 --> 00:07:20.160
+<v James Wyatt>alongside this art book, we could put up basically exactly what we did:</v>
+
+00:07:20.160 --> 00:07:24.400
+<v James Wyatt>a little online supplement that would help you use the art book as a resource,</v>
+
+00:07:24.400 --> 00:07:27.350
+<v James Wyatt>as a campaign setting for a D&amp;D campaign.</v>
+
+00:07:28.080 --> 00:07:30.710
+<v James Wyatt>Over the course of my working on it, and</v>
+
+00:07:31.760 --> 00:07:37.350
+<v James Wyatt>I actually launched a D&amp;D campaign with the members of the story team set on Zendikar</v>
+
+00:07:37.680 --> 00:07:42.150
+<v James Wyatt>purely for my own amusement and the amusement of my teammates.</v>
+
+00:07:43.200 --> 00:07:47.040
+<v James Wyatt>But over the course of working on it, several other people had conversations.</v>
+
+00:07:47.040 --> 00:07:51.750
+<v James Wyatt>I talked with Jeremy Crawford on the D&amp;D team over lunch one day.</v>
+
+00:07:52.380 --> 00:07:55.420
+<v James Wyatt>Adam Colby, again, as much as he'd advocated for the art books,</v>
+
+00:07:55.420 --> 00:07:57.410
+<v James Wyatt>he also really wanted this to happen.</v>
+
+00:07:57.580 --> 00:08:01.900
+<v James Wyatt>And eventually, you know, we kind of went into it with the attitude of, oh,</v>
+
+00:08:01.900 --> 00:08:03.580
+<v James Wyatt>they'll never let us do this.</v>
+
+00:08:03.580 --> 00:08:05.580
+<v James Wyatt>But we couldn't find anyone to say no.</v>
+
+00:08:05.580 --> 00:08:07.410
+<v James Wyatt>So it happened.</v>
+
+00:08:07.820 --> 00:08:09.100
+<v Blake Rasmussen>So we did it.</v>
+
+00:08:09.100 --> 00:08:10.290
+<v Blake Rasmussen>Yep.</v>
+
+00:08:11.100 --> 00:08:14.620
+<v Blake Rasmussen>So have you run, I'm assuming the answer is yes,</v>
+
+00:08:14.620 --> 00:08:17.420
+<v Blake Rasmussen>but have you run campaigns using Plane Shift?</v>
+
+00:08:17.420 --> 00:08:20.540
+<v James Wyatt>I have. The Zendikar campaign actually didn't last very long,</v>
+
+00:08:20.540 --> 00:08:23.580
+<v James Wyatt>partly because we ended up with nine people who wanted to play.</v>
+
+00:08:23.580 --> 00:08:26.140
+<v James Wyatt>And we were playing on Friday afternoons,</v>
+
+00:08:26.140 --> 00:08:29.090
+<v James Wyatt>alternating weeks with our regular Commander game.</v>
+
+00:08:29.180 --> 00:08:33.500
+<v James Wyatt>And I found that Friday afternoons, I was more interested in playing Commander than I was</v>
+
+00:08:33.500 --> 00:08:35.810
+<v James Wyatt>in DMing a group of nine people.</v>
+
+00:08:36.130 --> 00:08:37.570
+<v James Wyatt>Exhausted people.</v>
+
+00:08:37.570 --> 00:08:38.840
+<v James Wyatt>Fair enough.</v>
+
+00:08:39.250 --> 00:08:39.800
+<v James Wyatt>So</v>
+
+00:08:41.170 --> 00:08:46.520
+<v James Wyatt>I later picked up with a much smaller group running Curse of Strefan Maurer</v>
+
+00:08:46.930 --> 00:08:48.680
+<v James Wyatt>in Innistrad.</v>
+
+00:08:49.650 --> 00:08:50.200
+<v James Wyatt>And</v>
+
+00:08:50.610 --> 00:08:52.370
+<v James Wyatt>that went on for a lot longer.</v>
+
+00:08:52.370 --> 00:08:54.210
+<v James Wyatt>It's kind of on hiatus now.</v>
+
+00:08:54.210 --> 00:08:58.120
+<v James Wyatt>I'm not quite sure whether we're going to pick it up or do something else.</v>
+
+00:08:58.850 --> 00:09:03.810
+<v James Wyatt>But we actually played a session of that campaign for the Extra Life thing a couple months</v>
+
+00:09:03.810 --> 00:09:04.610
+<v James Wyatt>ago now.</v>
+
+00:09:04.610 --> 00:09:05.490
+<v Blake Rasmussen>On stream, right.</v>
+
+00:09:05.490 --> 00:09:06.610
+<v Blake Rasmussen>Yep. Cool.</v>
+
+00:09:06.610 --> 00:09:07.480
+<v Blake Rasmussen>So what</v>
+
+00:09:07.810 --> 00:09:11.250
+<v Blake Rasmussen>in playing around in the World of Magic with D&amp;D,</v>
+
+00:09:11.250 --> 00:09:15.650
+<v Blake Rasmussen>what's been your favorite campaign or your favorite play experience or moment or anything</v>
+
+00:09:15.650 --> 00:09:16.600
+<v Blake Rasmussen>like that?</v>
+
+00:09:16.930 --> 00:09:22.210
+<v James Wyatt>Will Ansell in the Innistrad campaign is a project manager here.</v>
+
+00:09:22.210 --> 00:09:23.640
+<v James Wyatt>And he's.</v>
+
+00:09:23.720 --> 00:09:27.710
+<v James Wyatt>He's a great guy and an amazingly hilarious D&amp;D player.</v>
+
+00:09:28.120 --> 00:09:30.830
+<v James Wyatt>He took on this character who was</v>
+
+00:09:31.880 --> 00:09:35.390
+<v James Wyatt>inspired by one of the</v>
+
+00:09:36.120 --> 00:09:38.840
+<v James Wyatt>blue Innistrad cards that's like a laboratory assistant.</v>
+
+00:09:38.840 --> 00:09:41.320
+<v James Wyatt>I can't remember now the specific card he was looking at.</v>
+
+00:09:41.320 --> 00:09:44.280
+<v James Wyatt>Sure. But he adopted that personality,</v>
+
+00:09:44.280 --> 00:09:49.800
+<v James Wyatt>but he ended up being the companion assigned to help out the Cathar played</v>
+
+00:09:49.800 --> 00:09:51.630
+<v James Wyatt>by Kimberly Kreines.</v>
+
+00:09:52.040 --> 00:09:55.960
+<v James Wyatt>So he adopted this subservient personality, but he would keep saying, Yeah,</v>
+
+00:09:55.960 --> 00:09:57.080
+<v James Wyatt>we should do this awful thing.</v>
+
+00:09:57.080 --> 00:10:00.590
+<v James Wyatt>And she would look at him sternly and say, No, yes, of course not.</v>
+
+00:10:01.080 --> 00:10:06.200
+<v James Wyatt>Then his character was killed, but his spirit stuck around and ended up possessing the</v>
+
+00:10:06.200 --> 00:10:08.590
+<v James Wyatt>bitterheart companion of the group.</v>
+
+00:10:09.280 --> 00:10:11.920
+<v James Wyatt>A lot of hilarious moments came out of that.</v>
+
+00:10:11.920 --> 00:10:12.550
+<v James Wyatt>Will</v>
+
+00:10:13.040 --> 00:10:17.280
+<v James Wyatt>the dynamics among the players in the group, particularly instigated by Will,</v>
+
+00:10:17.280 --> 00:10:19.600
+<v James Wyatt>really made that a delightful campaign.</v>
+
+00:10:19.600 --> 00:10:21.760
+<v Blake Rasmussen>So, what were you the DM for that?</v>
+
+00:10:21.760 --> 00:10:25.190
+<v Blake Rasmussen>Yeah. What were the other characters in that campaign?</v>
+
+00:10:26.240 --> 00:10:27.440
+<v James Wyatt>So, let's see.</v>
+
+00:10:27.440 --> 00:10:32.310
+<v James Wyatt>You know, if we pause for a minute, I bet I can actually find my notes.</v>
+
+00:10:35.200 --> 00:10:37.750
+<v James Wyatt>I'm trying not to pause too long here.</v>
+
+00:10:37.760 --> 00:10:38.720
+<v James Wyatt>Characters.</v>
+
+00:10:38.720 --> 00:10:40.000
+<v James Wyatt>Okay. Yes, I have it.</v>
+
+00:10:40.000 --> 00:10:44.630
+<v James Wyatt>Great. So, Deranged Assistant was the card that Will was looking at.</v>
+
+00:10:45.760 --> 00:10:46.550
+<v James Wyatt>Ari</v>
+
+00:10:46.960 --> 00:10:49.360
+<v James Wyatt>Levitch was Hamlet Captain.</v>
+
+00:10:49.360 --> 00:10:52.550
+<v James Wyatt>He was a warrior from Kessig.</v>
+
+00:10:54.540 --> 00:10:58.290
+<v James Wyatt>Kimberly was Dauntless Cathar.</v>
+
+00:11:00.860 --> 00:11:04.700
+<v James Wyatt>Kelly Digges was Bearer of Overwhelming Truths.</v>
+
+00:11:04.700 --> 00:11:05.490
+<v James Wyatt>Okay.</v>
+
+00:11:06.060 --> 00:11:10.460
+<v James Wyatt>And Jenna Helland was, I guess, a female version of Elite Inquisitor.</v>
+
+00:11:10.460 --> 00:11:14.300
+<v James Wyatt>So one of the things I asked them to do at the start of the campaign was pick a card that</v>
+
+00:11:14.300 --> 00:11:16.450
+<v James Wyatt>represents your character and also</v>
+
+00:11:17.180 --> 00:11:17.730
+<v James Wyatt>some</v>
+
+00:11:18.140 --> 00:11:23.660
+<v James Wyatt>other cards that express your goals, your desires, what you expect out of the adventure,</v>
+
+00:11:23.660 --> 00:11:25.090
+<v James Wyatt>and stuff like that. So</v>
+
+00:11:26.220 --> 00:11:27.570
+<v James Wyatt>there was a lot of</v>
+
+00:11:28.300 --> 00:11:32.940
+<v James Wyatt>fun ways of drawing on stuff in Magic and in Magic cards.</v>
+
+00:11:32.940 --> 00:11:35.490
+<v James Wyatt>I did the same thing with my Zendikar campaign.</v>
+
+00:11:37.200 --> 00:11:41.200
+<v Blake Rasmussen>So, for the Plane Shift supplement, how easy is it for someone, first of all,</v>
+
+00:11:41.200 --> 00:11:45.910
+<v Blake Rasmussen>to pick up that doesn't know magic but does know Dungeons &amp; Dragons?</v>
+
+00:11:45.920 --> 00:11:48.390
+<v James Wyatt>In that direction, I think it's really easy.</v>
+
+00:11:49.200 --> 00:11:52.480
+<v James Wyatt>It's easiest if you have access to the art book as well,</v>
+
+00:11:52.480 --> 00:11:56.390
+<v James Wyatt>because there's a lot more information in there than I can put in the little PDF.</v>
+
+00:11:58.080 --> 00:12:03.120
+<v James Wyatt>But I know that people are kind of cherry-picking information to use from those.</v>
+
+00:12:03.120 --> 00:12:05.040
+<v James Wyatt>Oh, here's a vampire race.</v>
+
+00:12:05.040 --> 00:12:09.600
+<v James Wyatt>Or I actually have adopted the Merfolk race from the Plane Shift Zendikar for my own</v>
+
+00:12:09.600 --> 00:12:10.870
+<v James Wyatt>campaign because</v>
+
+00:12:12.400 --> 00:12:16.070
+<v James Wyatt>it's a watery world, but a Merfolk race, whatever.</v>
+
+00:12:16.240 --> 00:12:20.080
+<v James Wyatt>Merfolk race has never worked really well, but the Merfolk of Zendikar are very amphibious.</v>
+
+00:12:20.080 --> 00:12:21.030
+<v James Wyatt>Sure.</v>
+
+00:12:21.760 --> 00:12:24.790
+<v James Wyatt>So it's definitely lootable in that way.</v>
+
+00:12:26.760 --> 00:12:29.480
+<v James Wyatt>The rules are pretty simple and straightforward,</v>
+
+00:12:29.480 --> 00:12:32.990
+<v James Wyatt>and it's just here's a place to go have an adventure.</v>
+
+00:12:33.080 --> 00:12:36.040
+<v James Wyatt>For Innistrad, having the Ravenloft adventure,</v>
+
+00:12:36.040 --> 00:12:41.480
+<v James Wyatt>the Curse of Strahd adventure to kind of provide conversion for made it even easier,</v>
+
+00:12:41.480 --> 00:12:46.280
+<v James Wyatt>really. Here's a ready-made campaign ready for you to jump into Innistrad and start</v>
+
+00:12:46.280 --> 00:12:46.920
+<v James Wyatt>playing.</v>
+
+00:12:46.920 --> 00:12:51.560
+<v Blake Rasmussen>Okay. So, speaking of going back and forth between Magic and Dungeons &amp; Dragons,</v>
+
+00:12:51.560 --> 00:12:54.600
+<v Blake Rasmussen>you're one of the few people at the company who gets to kind of do that,</v>
+
+00:12:54.600 --> 00:12:56.280
+<v Blake Rasmussen>who has lived in both of the worlds.</v>
+
+00:12:56.280 --> 00:12:57.950
+<v Blake Rasmussen>There are a few other people, but</v>
+
+00:12:58.360 --> 00:13:00.510
+<v Blake Rasmussen>obviously you're one of the more public ones.</v>
+
+00:13:00.600 --> 00:13:04.040
+<v Blake Rasmussen>What's that like, jumping back and forth between Magic and D&amp;D?</v>
+
+00:13:04.040 --> 00:13:06.830
+<v James Wyatt>Well, I don't do a lot of forth anymore.</v>
+
+00:13:08.200 --> 00:13:13.310
+<v James Wyatt>I worked on D&amp;D for 14 years, and I've been on the Magic team now for two and a half.</v>
+
+00:13:16.370 --> 00:13:21.480
+<v James Wyatt>So, Plane Shift is kind of my way of dipping my toe back into the world that I left behind.</v>
+
+00:13:22.050 --> 00:13:22.840
+<v James Wyatt>So,</v>
+
+00:13:23.170 --> 00:13:28.210
+<v James Wyatt>it was very interesting for me to make the move in a place where I was very,</v>
+
+00:13:28.210 --> 00:13:31.090
+<v James Wyatt>very experienced working on D&amp;D and I knew a lot,</v>
+
+00:13:31.090 --> 00:13:36.360
+<v James Wyatt>and I didn't know anything about what I was jumping into, or not very much by comparison.</v>
+
+00:13:37.090 --> 00:13:41.880
+<v James Wyatt>It's really the first time that I've changed jobs without also changing my career.</v>
+
+00:13:42.770 --> 00:13:46.040
+<v James Wyatt>So, I had a lot to learn about the way that magic does things and</v>
+
+00:13:46.370 --> 00:13:50.760
+<v James Wyatt>the assumptions of how things work in magic.</v>
+
+00:13:51.730 --> 00:13:56.920
+<v James Wyatt>And yet, I knew tons about writing books, for example,</v>
+
+00:13:57.330 --> 00:13:59.160
+<v James Wyatt>and the way that</v>
+
+00:13:59.570 --> 00:14:03.000
+<v James Wyatt>fantasy properties work, I guess.</v>
+
+00:14:04.210 --> 00:14:09.810
+<v James Wyatt>So to some extent, I have brought some ideas about things like writing</v>
+
+00:14:09.810 --> 00:14:12.520
+<v James Wyatt>campaign setting books to Magic, but also</v>
+
+00:14:12.930 --> 00:14:16.600
+<v James Wyatt>just my experience in working as a writer, working with teams</v>
+
+00:14:18.370 --> 00:14:23.090
+<v James Wyatt>to take on the role of crazy uncle for some of the members of the team.</v>
+
+00:14:23.090 --> 00:14:24.840
+<v Blake Rasmussen>Uncle Istvan.</v>
+
+00:14:30.450 --> 00:14:32.360
+<v Blake Rasmussen>What is storytelling like</v>
+
+00:14:33.090 --> 00:14:34.530
+<v Blake Rasmussen>different between the two?</v>
+
+00:14:34.530 --> 00:14:36.440
+<v Blake Rasmussen>Or how is it the same?</v>
+
+00:14:36.610 --> 00:14:41.250
+<v Blake Rasmussen>How does the Magic team tell a story versus how does Dungeons &amp; Dragons tell a story?</v>
+
+00:14:41.250 --> 00:14:45.720
+<v James Wyatt>Well, I worked for a while on the team that did D&amp;D novels.</v>
+
+00:14:45.970 --> 00:14:46.760
+<v James Wyatt>And.</v>
+
+00:14:48.070 --> 00:14:52.230
+<v James Wyatt>Novels and the short stories that we do for Magic Story are obviously different beasts,</v>
+
+00:14:52.230 --> 00:14:57.340
+<v James Wyatt>but also in many ways they're basically storytelling, right?</v>
+
+00:14:58.230 --> 00:15:01.100
+<v James Wyatt>Telling fantasy sagas.</v>
+
+00:15:01.510 --> 00:15:06.630
+<v James Wyatt>The episodic nature of Magic Story is really interesting to me in a way that's very</v>
+
+00:15:06.630 --> 00:15:08.780
+<v James Wyatt>different from what we've done on D&amp;D.</v>
+
+00:15:12.310 --> 00:15:13.660
+<v James Wyatt>D&amp;D,</v>
+
+00:15:14.550 --> 00:15:19.830
+<v James Wyatt>the storytelling is interesting in that the rules of the game reflect the way that the</v>
+
+00:15:19.830 --> 00:15:20.950
+<v James Wyatt>world works.</v>
+
+00:15:20.950 --> 00:15:21.820
+<v James Wyatt>Sure.</v>
+
+00:15:22.390 --> 00:15:27.350
+<v James Wyatt>The D&amp;D rule set is designed to model a system of physics and metaphysics and magic,</v>
+
+00:15:27.350 --> 00:15:32.070
+<v James Wyatt>whatever. Whereas magic, the game rules are more abstracted from what is actually happening</v>
+
+00:15:32.070 --> 00:15:34.860
+<v James Wyatt>in the world. So, you know, we don't write about.</v>
+
+00:15:35.100 --> 00:15:37.900
+<v James Wyatt>Characters tapping lands to cast their spells.</v>
+
+00:15:37.900 --> 00:15:38.690
+<v James Wyatt>Right.</v>
+
+00:15:39.740 --> 00:15:40.290
+<v James Wyatt>So</v>
+
+00:15:41.180 --> 00:15:43.420
+<v James Wyatt>that I think was one of the biggest adjustments for me:</v>
+
+00:15:43.420 --> 00:15:47.980
+<v James Wyatt>figuring out how we do tell stories, what the rules of the world are,</v>
+
+00:15:47.980 --> 00:15:51.970
+<v James Wyatt>without a player's handbook to tell me what the rules are.</v>
+
+00:15:53.020 --> 00:15:58.140
+<v James Wyatt>But fundamentally, you know, we're working with characters that are now well established,</v>
+
+00:15:58.140 --> 00:16:01.900
+<v James Wyatt>that we know and the audience knows and loves,</v>
+
+00:16:01.900 --> 00:16:05.660
+<v James Wyatt>and focusing on what their stories are as people,</v>
+
+00:16:05.660 --> 00:16:08.450
+<v James Wyatt>which is what good storytelling is.</v>
+
+00:16:09.500 --> 00:16:10.290
+<v Blake Rasmussen>So,</v>
+
+00:16:11.400 --> 00:16:15.160
+<v Blake Rasmussen>speaking of your work, without giving too much away,</v>
+
+00:16:15.160 --> 00:16:18.190
+<v Blake Rasmussen>we're not spilling all our secrets on this podcast, but</v>
+
+00:16:18.840 --> 00:16:20.510
+<v Blake Rasmussen>what are you working on now?</v>
+
+00:16:20.680 --> 00:16:23.960
+<v James Wyatt>My life is very immersed in Ham right now,</v>
+
+00:16:23.960 --> 00:16:27.710
+<v James Wyatt>which is the code name for our fall 2017 expansion.</v>
+
+00:16:28.040 --> 00:16:33.400
+<v James Wyatt>I'm working on the creative text for Ham and starting a team working on the creative text</v>
+
+00:16:33.400 --> 00:16:36.350
+<v James Wyatt>for Eggs, its second set.</v>
+
+00:16:38.920 --> 00:16:42.040
+<v James Wyatt>Doing art review as that comes in for both sets.</v>
+
+00:16:42.040 --> 00:16:45.240
+<v James Wyatt>So, and other stuff that I can't talk about.</v>
+
+00:16:45.240 --> 00:16:46.910
+<v Blake Rasmussen>Fair enough.</v>
+
+00:16:47.560 --> 00:16:53.080
+<v Blake Rasmussen>Is there anything you can give us a preview of to look forward to in the next art</v>
+
+00:16:53.080 --> 00:16:54.110
+<v Blake Rasmussen>book?</v>
+
+00:16:54.470 --> 00:16:59.660
+<v James Wyatt>So the Art of Magic: The Gathering, Amonkhet will come out in about six months.</v>
+
+00:17:01.270 --> 00:17:05.660
+<v James Wyatt>You know, what there is to look forward to is this awesome new world.</v>
+
+00:17:06.310 --> 00:17:11.190
+<v James Wyatt>But one of the things that I really like about that book that highlights one of the coolest</v>
+
+00:17:11.190 --> 00:17:13.420
+<v James Wyatt>aspects of the world is the racist chapter.</v>
+
+00:17:13.750 --> 00:17:16.700
+<v James Wyatt>I can't really tell you about what's in it.</v>
+
+00:17:17.110 --> 00:17:18.310
+<v Blake Rasmussen>But there's a lot of people.</v>
+
+00:17:18.310 --> 00:17:19.350
+<v James Wyatt>I'm excited for it.</v>
+
+00:17:19.350 --> 00:17:21.340
+<v Blake Rasmussen>Yes. Great.</v>
+
+00:17:21.430 --> 00:17:24.780
+<v Blake Rasmussen>Well, I will stop squeezing you for information.</v>
+
+00:17:25.190 --> 00:17:29.590
+<v Blake Rasmussen>Thank you, James, and thanks to everyone listening for joining us on this week's episode of</v>
+
+00:17:29.590 --> 00:17:31.510
+<v Blake Rasmussen>the Magic Story Podcast.</v>
+
+00:17:31.510 --> 00:17:37.110
+<v Blake Rasmussen>We'll be back next week with Mel Li to talk about building the world of Kaladesh and how</v>
+
+00:17:37.110 --> 00:17:42.070
+<v Blake Rasmussen>real-world inspirations from science and fantasy helped mold Chandra's home plane.</v>
+
+00:17:42.070 --> 00:17:43.900
+<v Blake Rasmussen>Join us then.</v>

@@ -1,0 +1,1210 @@
+WEBVTT
+
+00:00:00.560 --> 00:00:03.920
+<v Blake Rasmussen>Hello, and welcome to the Magic Story Podcast,</v>
+
+00:00:03.920 --> 00:00:07.440
+<v Blake Rasmussen>where we go behind the scenes with the people who create the worlds and characters of</v>
+
+00:00:07.440 --> 00:00:08.800
+<v Blake Rasmussen>Magic: The Gathering.</v>
+
+00:00:08.800 --> 00:00:11.520
+<v Blake Rasmussen>I'm Blake Rasmussen, and I'll be your host.</v>
+
+00:00:11.520 --> 00:00:14.560
+<v Blake Rasmussen>I'm joined today, as I pretty much always am.</v>
+
+00:00:14.560 --> 00:00:15.760
+<v Alison Luhrs>Pretty much always now, yeah,</v>
+
+00:00:15.760 --> 00:00:17.920
+<v Blake Rasmussen>by Queen of the Cat Dragons.</v>
+
+00:00:17.920 --> 00:00:19.270
+<v Alison Luhrs>As we established</v>
+
+00:00:19.840 --> 00:00:21.520
+<v Alison Luhrs>last episode, getting that right.</v>
+
+00:00:21.520 --> 00:00:24.000
+<v Blake Rasmussen>Queen of the Cat Dragons, Alison Luhrs.</v>
+
+00:00:24.000 --> 00:00:24.720
+<v Alison Luhrs>Hi, Blake.</v>
+
+00:00:24.720 --> 00:00:25.680
+<v Blake Rasmussen>How are you doing?</v>
+
+00:00:25.680 --> 00:00:26.640
+<v Alison Luhrs>Doing good.</v>
+
+00:00:26.640 --> 00:00:28.800
+<v Blake Rasmussen>Yeah, now that you've got your title.</v>
+
+00:00:28.800 --> 00:00:30.720
+<v Alison Luhrs>Yes, Cat Dragon.</v>
+
+00:00:30.720 --> 00:00:31.600
+<v Alison Luhrs>Yes.</v>
+
+00:00:31.600 --> 00:00:34.390
+<v Blake Rasmussen>So, we are going to be talking actually today.</v>
+
+00:00:34.570 --> 00:00:35.530
+<v Blake Rasmussen>About cats.</v>
+
+00:00:35.530 --> 00:00:40.090
+<v Alison Luhrs>I promise I'm going to do my best not to break into a rendition of memory from the musical</v>
+
+00:00:40.090 --> 00:00:41.050
+<v Alison Luhrs>cats. Oh man.</v>
+
+00:00:41.050 --> 00:00:41.370
+<v Alison Luhrs>Yeah.</v>
+
+00:00:41.370 --> 00:00:43.120
+<v Blake Rasmussen>I promise. I'm pretty sure we're</v>
+
+00:00:43.850 --> 00:00:46.400
+<v Alison Luhrs>legally not to do that.</v>
+
+00:00:47.050 --> 00:00:48.890
+<v Alison Luhrs>I can't stand that musical.</v>
+
+00:00:48.890 --> 00:00:51.360
+<v Alison Luhrs>Anyway, sorry, go anyway.</v>
+
+00:00:52.570 --> 00:00:53.690
+<v Blake Rasmussen>So, Alison?</v>
+
+00:00:53.690 --> 00:00:55.530
+<v Blake Rasmussen>Yes. Are you a cat or dog person?</v>
+
+00:00:55.530 --> 00:00:56.810
+<v Alison Luhrs>Dogs forever.</v>
+
+00:00:56.810 --> 00:00:57.520
+<v Blake Rasmussen>Why is</v>
+
+00:00:57.930 --> 00:00:58.090
+<v Alison Luhrs>it not?</v>
+
+00:00:58.090 --> 00:01:01.850
+<v Blake Rasmussen>Why is that the first question anyone ever asks when they're talking about either cats or</v>
+
+00:01:01.850 --> 00:01:02.650
+<v Blake Rasmussen>dogs?</v>
+
+00:01:02.650 --> 00:01:04.970
+<v Alison Luhrs>Probably because people have really firm opinions on it.</v>
+
+00:01:04.970 --> 00:01:08.890
+<v Alison Luhrs>Like, I've never met anyone who's like, um, I don't know.</v>
+
+00:01:08.890 --> 00:01:13.930
+<v Alison Luhrs>Like, most people have made up their mind by the time they're over the age of six whether</v>
+
+00:01:13.930 --> 00:01:15.050
+<v Alison Luhrs>they like cats or dogs.</v>
+
+00:01:15.050 --> 00:01:19.370
+<v Alison Luhrs>That's true. I'm a dog person, but I adore my Kemba deck so much.</v>
+
+00:01:19.370 --> 00:01:20.720
+<v Blake Rasmussen>Oh. Yeah.</v>
+
+00:01:20.810 --> 00:01:25.580
+<v Blake Rasmussen>I have, I've been a dog person my whole life, but my wife.</v>
+
+00:01:25.580 --> 00:01:30.690
+<v Blake Rasmussen>Cat person, so now we have a dog and two cats, which means you need to</v>
+
+00:01:31.260 --> 00:01:32.460
+<v Blake Rasmussen>get the playing field, yeah.</v>
+
+00:01:32.460 --> 00:01:33.730
+<v Blake Rasmussen>Um, but I</v>
+
+00:01:34.060 --> 00:01:36.930
+<v Blake Rasmussen>kind of really like our cats, basil and pepper.</v>
+
+00:01:37.020 --> 00:01:39.980
+<v Blake Rasmussen>Your dog is the best, my dog is the best.</v>
+
+00:01:39.980 --> 00:01:41.660
+<v Alison Luhrs>Stella's for everyone at home.</v>
+
+00:01:41.660 --> 00:01:44.220
+<v Blake Rasmussen>Stella's the sweetest, yeah.</v>
+
+00:01:44.220 --> 00:01:45.650
+<v Blake Rasmussen>Stella's an amazing dog.</v>
+
+00:01:45.980 --> 00:01:48.610
+<v Blake Rasmussen>Um, our cats are jerks, but um,</v>
+
+00:01:49.260 --> 00:01:50.130
+<v Blake Rasmussen>they have their</v>
+
+00:01:50.540 --> 00:01:54.300
+<v Blake Rasmussen>moments where they are where they are sweet, sweet and loving, yeah.</v>
+
+00:01:54.300 --> 00:01:56.300
+<v Blake Rasmussen>Uh, yes, or when they attack my dog.</v>
+
+00:01:56.300 --> 00:01:59.010
+<v Blake Rasmussen>The dog is not the alpha in that group, the dog has</v>
+
+00:01:59.660 --> 00:02:02.850
+<v Blake Rasmussen>40 pounds on both of them and just</v>
+
+00:02:03.260 --> 00:02:05.010
+<v Blake Rasmussen>has nothing going for</v>
+
+00:02:06.060 --> 00:02:07.580
+<v Blake Rasmussen>anyway.</v>
+
+00:02:07.580 --> 00:02:09.470
+<v Blake Rasmussen>Um, so.</v>
+
+00:02:09.470 --> 00:02:15.470
+<v Blake Rasmussen>Of the C-17 tribes, cats are the only ones that are actually a real thing on Earth.</v>
+
+00:02:15.470 --> 00:02:17.620
+<v Alison Luhrs>That's a very assumptive thing to say.</v>
+
+00:02:17.790 --> 00:02:20.110
+<v Blake Rasmussen>I mean, I've never seen a dragon.</v>
+
+00:02:20.110 --> 00:02:22.020
+<v Alison Luhrs>Well, we are wizards, so.</v>
+
+00:02:22.190 --> 00:02:23.550
+<v Blake Rasmussen>We are wizards.</v>
+
+00:02:23.550 --> 00:02:24.340
+<v Blake Rasmussen>Yeah.</v>
+
+00:02:24.990 --> 00:02:26.350
+<v Alison Luhrs>Know thyself, Blake.</v>
+
+00:02:26.350 --> 00:02:31.870
+<v Blake Rasmussen>I have no ability to return things to people's hands or cost them</v>
+
+00:02:31.870 --> 00:02:34.580
+<v Blake Rasmussen>an extra mana before countering it.</v>
+
+00:02:34.750 --> 00:02:36.340
+<v Alison Luhrs>I draw my own cards</v>
+
+00:02:36.990 --> 00:02:37.470
+<v Alison Luhrs>frequently.</v>
+
+00:02:37.470 --> 00:02:39.070
+<v Blake Rasmussen>That's true. Yeah. We can draw cards.</v>
+
+00:02:39.070 --> 00:02:41.380
+<v Blake Rasmussen>We can do that. We're wizards.</v>
+
+00:02:41.790 --> 00:02:47.870
+<v Blake Rasmussen>So wizards and cats are the only two C17 tribes that have real counterparts</v>
+
+00:02:47.870 --> 00:02:49.220
+<v Blake Rasmussen>on Earth. Indeed.</v>
+
+00:02:49.330 --> 00:02:54.290
+<v Blake Rasmussen>So tell me about how Magic cats are different from real-world cats.</v>
+
+00:02:54.290 --> 00:02:59.490
+<v Alison Luhrs>It depends. There are house cats, of course, but there are also cat races like the Leonin.</v>
+
+00:02:59.490 --> 00:03:02.680
+<v Alison Luhrs>The latter are sentient, while the former are not,</v>
+
+00:03:03.330 --> 00:03:07.000
+<v Alison Luhrs>no matter what your crazy cat lady thinks.</v>
+
+00:03:08.050 --> 00:03:09.890
+<v Blake Rasmussen>Basil talks to us.</v>
+
+00:03:09.890 --> 00:03:13.240
+<v Blake Rasmussen>Yeah. Yeah, this episode's going to get off the rails as</v>
+
+00:03:13.650 --> 00:03:14.610
+<v Alison Luhrs>for every time it refers to.</v>
+
+00:03:14.610 --> 00:03:15.890
+<v Alison Luhrs>I'm so sorry, people at home.</v>
+
+00:03:15.890 --> 00:03:17.330
+<v Alison Luhrs>I swear we'll be on topic.</v>
+
+00:03:17.330 --> 00:03:17.970
+<v Alison Luhrs>I swear.</v>
+
+00:03:17.970 --> 00:03:19.080
+<v Blake Rasmussen>Back to it.</v>
+
+00:03:19.570 --> 00:03:20.120
+<v Blake Rasmussen>So</v>
+
+00:03:20.450 --> 00:03:24.370
+<v Blake Rasmussen>what, now we just saw cats on Amonkhet.</v>
+
+00:03:24.370 --> 00:03:28.050
+<v Blake Rasmussen>And I think those are the kind of house cat type ones that you're talking about.</v>
+
+00:03:28.050 --> 00:03:33.570
+<v Blake Rasmussen>So how are the Amonkhet and Hour of Devastation cats different from cats in the rest of the</v>
+
+00:03:33.570 --> 00:03:34.840
+<v Blake Rasmussen>known multiverse.</v>
+
+00:03:34.930 --> 00:03:39.720
+<v Alison Luhrs>So, the cats on Amonkhet are the size of Dobermans, which is the</v>
+
+00:03:40.290 --> 00:03:41.800
+<v Alison Luhrs>primary difference.</v>
+
+00:03:42.130 --> 00:03:46.450
+<v Alison Luhrs>But elsewhere, cats can be more like normal cat-sized.</v>
+
+00:03:46.450 --> 00:03:51.010
+<v Alison Luhrs>Sometimes they are leopards or jaguars or lion-looking things.</v>
+
+00:03:51.010 --> 00:03:53.720
+<v Alison Luhrs>They could be just straight-up savannah lions.</v>
+
+00:03:54.210 --> 00:03:57.730
+<v Alison Luhrs>But again, there are still those sentient cat races, too,</v>
+
+00:03:57.730 --> 00:04:01.160
+<v Alison Luhrs>that appear throughout the multiverse on several different planes.</v>
+
+00:04:01.250 --> 00:04:03.970
+<v Alison Luhrs>And one is even the member of the Gatewatch.</v>
+
+00:04:03.970 --> 00:04:05.730
+<v Blake Rasmussen>That would be Ajani.</v>
+
+00:04:05.730 --> 00:04:06.530
+<v Blake Rasmussen>Ajani.</v>
+
+00:04:06.530 --> 00:04:07.570
+<v Alison Luhrs>Good old Ajani.</v>
+
+00:04:07.570 --> 00:04:09.000
+<v Blake Rasmussen>He's so great. Yeah.</v>
+
+00:04:10.530 --> 00:04:16.770
+<v Blake Rasmussen>So, prior to Amonkhet, where else in Magic's story have we seen cats?</v>
+
+00:04:16.770 --> 00:04:17.810
+<v Alison Luhrs>All over the place.</v>
+
+00:04:17.810 --> 00:04:21.330
+<v Alison Luhrs>They're in Kaladesh, they're on Innistrad, Theros, Tarkir.</v>
+
+00:04:21.330 --> 00:04:24.930
+<v Alison Luhrs>Sometimes they're just kind of like pretty, pouncy, window dressing,</v>
+
+00:04:24.930 --> 00:04:27.410
+<v Alison Luhrs>like they're part of the plane, but they're not like the main focus.</v>
+
+00:04:27.410 --> 00:04:31.090
+<v Alison Luhrs>Other times, they're straight-up main characters, like Ajani or Mirri are.</v>
+
+00:04:31.090 --> 00:04:32.120
+<v Blake Rasmussen>Okay.</v>
+
+00:04:33.650 --> 00:04:37.480
+<v Blake Rasmussen>Let's talk a little bit more about Ajani, please, while we're at it.</v>
+
+00:04:39.330 --> 00:04:41.560
+<v Blake Rasmussen>How much of his cat-ness,</v>
+
+00:04:42.210 --> 00:04:44.130
+<v Blake Rasmussen>catness, yeah, we're gonna go with that.</v>
+
+00:04:44.130 --> 00:04:47.240
+<v Blake Rasmussen>Cat-ness goes into his character.</v>
+
+00:04:47.810 --> 00:04:53.410
+<v Alison Luhrs>So remember when I read those like super fun facts about Nicol Bolas from the</v>
+
+00:04:53.410 --> 00:04:54.930
+<v Alison Luhrs>dragon episode?</v>
+
+00:04:54.930 --> 00:04:59.090
+<v Alison Luhrs>So I went back to that same document that we made for Ajani to pull out some just kind of</v>
+
+00:04:59.090 --> 00:05:01.330
+<v Alison Luhrs>like standard facts about him.</v>
+
+00:05:01.330 --> 00:05:04.530
+<v Alison Luhrs>He's Leonin, so he has some talents unique to his race.</v>
+
+00:05:04.530 --> 00:05:08.930
+<v Alison Luhrs>He has better night vision than a human, but a reduced perception of color.</v>
+
+00:05:08.930 --> 00:05:12.840
+<v Alison Luhrs>He can move silently, is easily the best sneaker in the gate wash.</v>
+
+00:05:12.850 --> 00:05:16.850
+<v Alison Luhrs>He has average strength for a Leonin, but that's still like a hell of a lot more than a</v>
+
+00:05:16.850 --> 00:05:19.330
+<v Alison Luhrs>human's. His sense of smell is acute.</v>
+
+00:05:19.330 --> 00:05:22.920
+<v Alison Luhrs>He can tell when a wound is infected just by scent alone.</v>
+
+00:05:23.250 --> 00:05:27.160
+<v Alison Luhrs>And his affection is more house cat than wildcat.</v>
+
+00:05:27.170 --> 00:05:30.920
+<v Alison Luhrs>He can sense when others need help and has a naturally comforting presence.</v>
+
+00:05:31.110 --> 00:05:35.270
+<v Alison Luhrs>So this cat plays more into his personality than into his like physical characteristics.</v>
+
+00:05:35.270 --> 00:05:38.710
+<v Alison Luhrs>But while Ajani was a warrior once, he doesn't kill anymore.</v>
+
+00:05:38.710 --> 00:05:40.390
+<v Alison Luhrs>He wants to comfort and heal.</v>
+
+00:05:40.390 --> 00:05:42.470
+<v Alison Luhrs>And I think that's very house cat-like of him.</v>
+
+00:05:42.470 --> 00:05:46.390
+<v Alison Luhrs>He's kind of gone from being like a wild, like a wild cat to like, no,</v>
+
+00:05:46.390 --> 00:05:50.470
+<v Alison Luhrs>I want to be a part of civilization rather than at this outskirts of it.</v>
+
+00:05:50.470 --> 00:05:52.940
+<v Blake Rasmussen>Man, you don't know house cats very well.</v>
+
+00:05:53.030 --> 00:05:55.420
+<v Alison Luhrs>Yeah, I don't really own house cats.</v>
+
+00:05:56.230 --> 00:05:57.820
+<v Alison Luhrs>I tried to approach this.</v>
+
+00:05:58.070 --> 00:06:02.070
+<v Alison Luhrs>I tried to approach this from how someone who likes cats when talking about that.</v>
+
+00:06:02.070 --> 00:06:03.670
+<v Blake Rasmussen>Fair enough. Fair enough.</v>
+
+00:06:03.670 --> 00:06:05.910
+<v Blake Rasmussen>The scratches on my arm say differently.</v>
+
+00:06:05.910 --> 00:06:07.590
+<v Blake Rasmussen>Right, yeah. I love my cats.</v>
+
+00:06:07.590 --> 00:06:08.550
+<v Blake Rasmussen>They're wonderful.</v>
+
+00:06:08.550 --> 00:06:12.230
+<v Alison Luhrs>If we were asking honest Alison, how is Ajani like a house cat?</v>
+
+00:06:12.230 --> 00:06:14.150
+<v Alison Luhrs>He's got claws.</v>
+
+00:06:14.150 --> 00:06:15.190
+<v Alison Luhrs>He's rude.</v>
+
+00:06:15.190 --> 00:06:16.150
+<v Alison Luhrs>He's not rude at all.</v>
+
+00:06:16.150 --> 00:06:18.300
+<v Alison Luhrs>Like, it would be a disaster.</v>
+
+00:06:18.310 --> 00:06:20.230
+<v Alison Luhrs>I tried to approach this from a fair perspective.</v>
+
+00:06:20.230 --> 00:06:21.830
+<v Blake Rasmussen>No, no, no. We appreciate that.</v>
+
+00:06:21.830 --> 00:06:23.580
+<v Blake Rasmussen>Cats are great. We love cats.</v>
+
+00:06:23.580 --> 00:06:25.100
+<v Blake Rasmussen>We love cats. I love my cats.</v>
+
+00:06:25.100 --> 00:06:25.980
+<v Alison Luhrs>We love cats.</v>
+
+00:06:25.980 --> 00:06:28.610
+<v Blake Rasmussen>They're just not five in the morning.</v>
+
+00:06:28.700 --> 00:06:29.660
+<v Alison Luhrs>I love Ajani, though.</v>
+
+00:06:29.660 --> 00:06:31.170
+<v Alison Luhrs>He's one of my favorite characters.</v>
+
+00:06:31.580 --> 00:06:32.540
+<v Blake Rasmussen>Ajani's great.</v>
+
+00:06:32.540 --> 00:06:35.340
+<v Alison Luhrs>Oh my gosh. Yeah, he's wonderful.</v>
+
+00:06:35.340 --> 00:06:35.890
+<v Blake Rasmussen>So</v>
+
+00:06:36.380 --> 00:06:38.060
+<v Blake Rasmussen>let's talk more generally about cats.</v>
+
+00:06:38.060 --> 00:06:38.930
+<v Blake Rasmussen>Sure.</v>
+
+00:06:39.580 --> 00:06:45.340
+<v Blake Rasmussen>When we're talking about cats in magic, what mechanics do we associate with them?</v>
+
+00:06:45.340 --> 00:06:50.220
+<v Blake Rasmussen>And why are none of them mechanically invoking being lazy, pawing my face for food,</v>
+
+00:06:50.220 --> 00:06:51.820
+<v Blake Rasmussen>or sitting in random boxes?</v>
+
+00:06:51.820 --> 00:06:56.060
+<v Alison Luhrs>The answer to the second part of that question is probably that it didn't really match up</v>
+
+00:06:56.060 --> 00:06:58.530
+<v Alison Luhrs>with how magic is ever played.</v>
+
+00:07:00.140 --> 00:07:00.690
+<v Alison Luhrs>But</v>
+
+00:07:01.100 --> 00:07:05.740
+<v Alison Luhrs>for mechanics that we associate with cats, it's mostly like attacking and blocking buffs.</v>
+
+00:07:05.740 --> 00:07:10.540
+<v Alison Luhrs>So this creature can't be blocked if X, this creature gets Y when attacking, et cetera.</v>
+
+00:07:10.540 --> 00:07:12.210
+<v Alison Luhrs>Not all cats, of course.</v>
+
+00:07:12.250 --> 00:07:16.890
+<v Alison Luhrs>Uh, but the deal with cats is to find ways to either make a lot of them or make one of them</v>
+
+00:07:16.890 --> 00:07:18.410
+<v Alison Luhrs>huge or both.</v>
+
+00:07:18.410 --> 00:07:21.370
+<v Alison Luhrs>Shout out to my Kemba deck.</v>
+
+00:07:21.370 --> 00:07:26.090
+<v Blake Rasmussen>They seem to have, at least some of them, an affinity for equipment.</v>
+
+00:07:26.090 --> 00:07:26.800
+<v Alison Luhrs>Yeah,</v>
+
+00:07:27.130 --> 00:07:31.450
+<v Alison Luhrs>they like items, which is kind of funny because real-life cats also like stealing,</v>
+
+00:07:31.450 --> 00:07:32.330
+<v Alison Luhrs>like stealing things.</v>
+
+00:07:32.330 --> 00:07:34.090
+<v Blake Rasmussen>Yep, that is definitely true.</v>
+
+00:07:34.090 --> 00:07:37.360
+<v Alison Luhrs>Yeah, but equipments and cats go together really, really nicely.</v>
+
+00:07:37.450 --> 00:07:42.160
+<v Blake Rasmussen>I swear I'm going to try not to tell too many cat stories in this one, but we've already</v>
+
+00:07:42.890 --> 00:07:43.610
+<v Blake Rasmussen>crossed that.</v>
+
+00:07:43.610 --> 00:07:44.730
+<v Alison Luhrs>We're past that.</v>
+
+00:07:44.730 --> 00:07:48.800
+<v Blake Rasmussen>But so, speaking of equipment, our cats.</v>
+
+00:07:49.130 --> 00:07:51.610
+<v Blake Rasmussen>They have a bunch of toys scattered throughout the house.</v>
+
+00:07:51.610 --> 00:07:55.930
+<v Blake Rasmussen>Naturally. But they have this one thing in particular, which is a stuffed carrot.</v>
+
+00:07:55.930 --> 00:07:56.480
+<v Blake Rasmussen>And</v>
+
+00:07:57.690 --> 00:08:01.200
+<v Blake Rasmussen>it ends up all over the house, but every night the same thing happens.</v>
+
+00:08:01.210 --> 00:08:02.560
+<v Blake Rasmussen>One of them,</v>
+
+00:08:02.890 --> 00:08:05.760
+<v Blake Rasmussen>usually basil, but sometimes pepper,</v>
+
+00:08:05.770 --> 00:08:09.210
+<v Blake Rasmussen>will hear them meowing as if they've got something stuck in their throat.</v>
+
+00:08:09.210 --> 00:08:10.970
+<v Blake Rasmussen>It's like a deep meow.</v>
+
+00:08:10.970 --> 00:08:15.370
+<v Blake Rasmussen>And they are bringing the carrot to us and presenting it to us as a gift.</v>
+
+00:08:15.370 --> 00:08:20.800
+<v Blake Rasmussen>Like you hear a lot of cats kill mice or birds or something that present them as gifts.</v>
+
+00:08:20.810 --> 00:08:23.280
+<v Blake Rasmussen>They're indoor cats, and so they</v>
+
+00:08:23.610 --> 00:08:27.440
+<v Blake Rasmussen>present us with this carrot every night.</v>
+
+00:08:27.850 --> 00:08:29.690
+<v Blake Rasmussen>And it's the same toy.</v>
+
+00:08:29.690 --> 00:08:30.960
+<v Blake Rasmussen>Oh my gosh.</v>
+
+00:08:30.970 --> 00:08:31.520
+<v Blake Rasmussen>And</v>
+
+00:08:32.490 --> 00:08:33.840
+<v Blake Rasmussen>one time,</v>
+
+00:08:34.620 --> 00:08:36.850
+<v Blake Rasmussen>Shauna, my lovely wife, thought that</v>
+
+00:08:37.420 --> 00:08:41.010
+<v Blake Rasmussen>this happened during the day, so it was not the nighttime presentation.</v>
+
+00:08:41.020 --> 00:08:43.740
+<v Blake Rasmussen>So she thought Basil wanted to play.</v>
+
+00:08:43.740 --> 00:08:48.930
+<v Blake Rasmussen>And so when Basil presented the carrot, she picked it up and threw it across the room.</v>
+
+00:08:48.940 --> 00:08:54.220
+<v Blake Rasmussen>And Basil just, I know they're cats, but he just gave her this look like,</v>
+
+00:08:54.220 --> 00:08:57.500
+<v Blake Rasmussen>I just gave you a present, and you threw it across the room.</v>
+
+00:08:57.500 --> 00:08:58.780
+<v Blake Rasmussen>He didn't move.</v>
+
+00:08:58.780 --> 00:09:01.100
+<v Blake Rasmussen>Oh, no. He did not go after the carrot.</v>
+
+00:09:01.100 --> 00:09:03.500
+<v Blake Rasmussen>He just stood there and stared at her.</v>
+
+00:09:03.500 --> 00:09:06.060
+<v Blake Rasmussen>Oh, my God. And it was the funniest thing.</v>
+
+00:09:06.060 --> 00:09:07.260
+<v Alison Luhrs>Cats are so weird.</v>
+
+00:09:07.260 --> 00:09:08.300
+<v Blake Rasmussen>They're so weird.</v>
+
+00:09:08.300 --> 00:09:09.180
+<v Alison Luhrs>They're so weird.</v>
+
+00:09:09.180 --> 00:09:12.140
+<v Alison Luhrs>Oh, my gosh. I mean, now you accept it, though.</v>
+
+00:09:12.140 --> 00:09:14.460
+<v Alison Luhrs>I know as a willing offering.</v>
+
+00:09:14.460 --> 00:09:19.320
+<v Blake Rasmussen>If I had been part of the unset team, I would have tried to get an equipment carrot.</v>
+
+00:09:19.320 --> 00:09:20.910
+<v Blake Rasmussen>stuffed carrot into it</v>
+
+00:09:22.440 --> 00:09:23.550
+<v Blake Rasmussen>maybe for the next one</v>
+
+00:09:24.200 --> 00:09:27.950
+<v Blake Rasmussen>maybe for the next one okay back to magic the gathering</v>
+
+00:09:29.160 --> 00:09:34.920
+<v Blake Rasmussen>um okay let's uh let's move on to the legends of the c17 deck um</v>
+
+00:09:34.920 --> 00:09:40.760
+<v Blake Rasmussen>let's start with miri so we've had a couple versions of this weatherlight</v>
+
+00:09:40.760 --> 00:09:46.190
+<v Blake Rasmussen>crew member we have uh printed from both pre and post curse</v>
+
+00:09:46.520 --> 00:09:47.790
+<v Blake Rasmussen>um so</v>
+
+00:09:48.440 --> 00:09:52.040
+<v Blake Rasmussen>For those of us who don't know, not us, I know about it.</v>
+
+00:09:52.040 --> 00:09:55.880
+<v Blake Rasmussen>For those of our listeners who don't know what I mean when I say pre and post curse,</v>
+
+00:09:55.880 --> 00:09:58.070
+<v Blake Rasmussen>tell us. Tell us a bit about Mirri's story.</v>
+
+00:09:58.070 --> 00:10:03.990
+<v Alison Luhrs>Well, it's less of a pre and post curse and more of an alternate reality and actual</v>
+
+00:10:03.990 --> 00:10:05.270
+<v Alison Luhrs>reality situation.</v>
+
+00:10:05.270 --> 00:10:07.980
+<v Alison Luhrs>Planar Chaos was wild, y'all.</v>
+
+00:10:08.070 --> 00:10:08.620
+<v Alison Luhrs>So</v>
+
+00:10:09.110 --> 00:10:10.630
+<v Alison Luhrs>Mirri's backstory.</v>
+
+00:10:10.630 --> 00:10:14.860
+<v Alison Luhrs>She was banished from home for having two different eye colors, so that sucks.</v>
+
+00:10:15.110 --> 00:10:19.590
+<v Alison Luhrs>Studied under Multani and had a big ol' crush on Gerrard.</v>
+
+00:10:19.590 --> 00:10:21.580
+<v Alison Luhrs>Who didn't? Am I right?</v>
+
+00:10:21.590 --> 00:10:24.630
+<v Alison Luhrs>She joined the crew of the Weatherlight, went on tons of adventures,</v>
+
+00:10:24.630 --> 00:10:28.790
+<v Alison Luhrs>and later on there was this big final battle sort of thing.</v>
+
+00:10:28.790 --> 00:10:34.150
+<v Alison Luhrs>And Mirri let this dude named Crovax kill her so that Gerrard would save himself instead of</v>
+
+00:10:34.150 --> 00:10:35.660
+<v Alison Luhrs>trying to rescue her.</v>
+
+00:10:35.890 --> 00:10:40.370
+<v Alison Luhrs>So, in Planar Chaos, we see the alternate reality of that situation.</v>
+
+00:10:40.370 --> 00:10:45.250
+<v Alison Luhrs>Mirri strikes the killing blow to their foe instead of Crovax, the other guy,</v>
+
+00:10:45.250 --> 00:10:47.490
+<v Alison Luhrs>leaving her be the one that is cursed.</v>
+
+00:10:47.490 --> 00:10:50.850
+<v Alison Luhrs>She later becomes evincar of Rath,</v>
+
+00:10:50.850 --> 00:10:54.530
+<v Alison Luhrs>and eventually Crovax ends up killing her anyway.</v>
+
+00:10:54.530 --> 00:10:55.080
+<v Alison Luhrs>So</v>
+
+00:10:55.970 --> 00:10:58.120
+<v Alison Luhrs>she dies of heartbreak anyway.</v>
+
+00:10:58.370 --> 00:10:59.810
+<v Alison Luhrs>And in the other situation...</v>
+
+00:10:59.810 --> 00:11:02.930
+<v Alison Luhrs>Like, it's, I have a lot of feelings about how that character was treated.</v>
+
+00:11:02.930 --> 00:11:07.000
+<v Alison Luhrs>Punishing Unrequited Love is a super kind of 90s trope.</v>
+
+00:11:07.250 --> 00:11:10.050
+<v Alison Luhrs>But at her core, Mirri's a really interesting character.</v>
+
+00:11:10.050 --> 00:11:11.250
+<v Alison Luhrs>She's a lot of fun.</v>
+
+00:11:11.250 --> 00:11:12.120
+<v Alison Luhrs>She is</v>
+
+00:11:13.170 --> 00:11:15.250
+<v Alison Luhrs>pretty strong as a card.</v>
+
+00:11:15.250 --> 00:11:17.730
+<v Alison Luhrs>And yeah, so that's the backstory.</v>
+
+00:11:17.730 --> 00:11:19.720
+<v Blake Rasmussen>Okay, so what is...</v>
+
+00:11:19.720 --> 00:11:24.120
+<v Blake Rasmussen>What point in time does this version of her represent?</v>
+
+00:11:24.120 --> 00:11:26.030
+<v Alison Luhrs>So, this is a bit earlier on before</v>
+
+00:11:26.440 --> 00:11:27.230
+<v Alison Luhrs>the whole</v>
+
+00:11:27.640 --> 00:11:31.000
+<v Alison Luhrs>dying and/or cursed thing happened,</v>
+
+00:11:31.000 --> 00:11:33.720
+<v Alison Luhrs>when she is alive and well and a member of the Weatherlight.</v>
+
+00:11:33.720 --> 00:11:34.120
+<v Alison Luhrs>Okay.</v>
+
+00:11:34.120 --> 00:11:34.910
+<v Blake Rasmussen>Yeah.</v>
+
+00:11:35.240 --> 00:11:38.910
+<v Blake Rasmussen>Let's move on to the face of the C-17</v>
+
+00:11:39.480 --> 00:11:41.720
+<v Blake Rasmussen>cat deck, Arahbo.</v>
+
+00:11:41.720 --> 00:11:46.440
+<v Alison Luhrs>Arahbo. Arahbo is a snow leopard lion.</v>
+
+00:11:46.440 --> 00:11:48.830
+<v Alison Luhrs>You can look at all the snow leopards in the background.</v>
+
+00:11:48.840 --> 00:11:50.350
+<v Alison Luhrs>They're pretty badass.</v>
+
+00:11:50.360 --> 00:11:54.920
+<v Alison Luhrs>So he is a primordial being that scales the mountains of his world.</v>
+
+00:11:54.920 --> 00:11:59.560
+<v Alison Luhrs>Independent by nature, but has learned to tolerate the presence of the other cats who come</v>
+
+00:11:59.560 --> 00:12:01.230
+<v Alison Luhrs>to pay respect.</v>
+
+00:12:01.680 --> 00:12:03.600
+<v Blake Rasmussen>I like the independent by nature.</v>
+
+00:12:03.600 --> 00:12:04.390
+<v Blake Rasmussen>That's just</v>
+
+00:12:05.120 --> 00:12:07.120
+<v Alison Luhrs>cats. Just to set it at home.</v>
+
+00:12:07.120 --> 00:12:08.160
+<v Alison Luhrs>Remember, he's a cat.</v>
+
+00:12:08.160 --> 00:12:09.120
+<v Blake Rasmussen>He's a cat. He's a cat, guys.</v>
+
+00:12:09.120 --> 00:12:10.400
+<v Blake Rasmussen>He's a cat. He's a cat.</v>
+
+00:12:10.400 --> 00:12:11.680
+<v Alison Luhrs>He's a cat. He's a cat.</v>
+
+00:12:11.680 --> 00:12:15.360
+<v Alison Luhrs>But lions are social animals, and he is kind of part lion.</v>
+
+00:12:15.360 --> 00:12:18.800
+<v Alison Luhrs>He looks very liony, so it's kind of a weird balance of, well,</v>
+
+00:12:18.800 --> 00:12:23.360
+<v Alison Luhrs>I don't really want to be around others, but these cats keep bringing me metaphorical</v>
+
+00:12:23.360 --> 00:12:24.400
+<v Alison Luhrs>stuffed carrots.</v>
+
+00:12:24.400 --> 00:12:27.590
+<v Alison Luhrs>So fine, you can stay.</v>
+
+00:12:28.000 --> 00:12:31.030
+<v Blake Rasmussen>All right, how about Nazahn?</v>
+
+00:12:31.120 --> 00:12:35.920
+<v Alison Luhrs>So Nazahn is a Leonin from Naya, was once an ordinary blacksmith,</v>
+
+00:12:35.920 --> 00:12:40.000
+<v Alison Luhrs>but his life changed when the Conflux merged his home with Bant.</v>
+
+00:12:40.000 --> 00:12:40.790
+<v Alison Luhrs>He found</v>
+
+00:12:41.120 --> 00:12:44.880
+<v Alison Luhrs>fame as a weaponsmith for the Knightly Order on Bant,</v>
+
+00:12:44.880 --> 00:12:49.430
+<v Alison Luhrs>and now has a hammer of invincibility that comes in handy with metalworking.</v>
+
+00:12:49.660 --> 00:12:54.060
+<v Alison Luhrs>So, sidebar, actually useful magical abilities are my absolute fave.</v>
+
+00:12:54.060 --> 00:12:57.420
+<v Alison Luhrs>Magical realism is my favorite subgenre of anything by far.</v>
+
+00:12:57.420 --> 00:13:01.260
+<v Alison Luhrs>I love seeing people do ordinary things in extraordinary ways.</v>
+
+00:13:01.260 --> 00:13:05.100
+<v Alison Luhrs>And I love that this dude has a hammer of invincibility.</v>
+
+00:13:05.100 --> 00:13:07.250
+<v Alison Luhrs>He could go all Thor, but you know,</v>
+
+00:13:07.900 --> 00:13:09.660
+<v Alison Luhrs>he just wants to practice his metalworking.</v>
+
+00:13:09.660 --> 00:13:11.410
+<v Alison Luhrs>And I love that.</v>
+
+00:13:11.500 --> 00:13:12.290
+<v Blake Rasmussen>So,</v>
+
+00:13:12.620 --> 00:13:15.740
+<v Blake Rasmussen>does Nazahn know Ajani?</v>
+
+00:13:15.740 --> 00:13:17.180
+<v Alison Luhrs>You know, possibly.</v>
+
+00:13:17.180 --> 00:13:22.060
+<v Alison Luhrs>Okay. Yeah, actually, that would be a very interesting story to see in the future.</v>
+
+00:13:22.060 --> 00:13:24.210
+<v Blake Rasmussen>Would be a very interesting story to see.</v>
+
+00:13:26.670 --> 00:13:30.110
+<v Blake Rasmussen>Okay, so there are only so many legendary cats in all of Magic,</v>
+
+00:13:30.110 --> 00:13:34.990
+<v Blake Rasmussen>so I just want to touch on a few of the other ones that are in C17 that are all reprints.</v>
+
+00:13:34.990 --> 00:13:36.020
+<v Blake Rasmussen>Yep.</v>
+
+00:13:36.350 --> 00:13:38.670
+<v Blake Rasmussen>So, what can you tell us about Jareth?</v>
+
+00:13:38.670 --> 00:13:40.590
+<v Alison Luhrs>Jareth is from Dominaria.</v>
+
+00:13:40.590 --> 00:13:46.500
+<v Alison Luhrs>He fought in the Grand Coliseum, which was an attraction on Otaria run by the Cabal.</v>
+
+00:13:46.670 --> 00:13:48.430
+<v Alison Luhrs>He's super buff.</v>
+
+00:13:48.430 --> 00:13:50.260
+<v Alison Luhrs>I've always loved his art.</v>
+
+00:13:50.510 --> 00:13:53.950
+<v Alison Luhrs>Raksha is a kha on Mirrodin.</v>
+
+00:13:53.950 --> 00:13:58.270
+<v Alison Luhrs>She's got some sick, sick metal abs, which I always really loved.</v>
+
+00:13:58.270 --> 00:14:04.270
+<v Alison Luhrs>And Kemba was Kha Regent of the remaining Leonin in the Razorfields, relative of Raksha.</v>
+
+00:14:04.270 --> 00:14:06.180
+<v Alison Luhrs>She fought the Phyrexians</v>
+
+00:14:07.150 --> 00:14:09.940
+<v Alison Luhrs>and is my favorite commander, and I love her.</v>
+
+00:14:11.360 --> 00:14:12.960
+<v Blake Rasmussen>So, does that answer my next question?</v>
+
+00:14:12.960 --> 00:14:14.160
+<v Blake Rasmussen>Your favorite Magic cat?</v>
+
+00:14:14.160 --> 00:14:19.030
+<v Alison Luhrs>It doesn't. I think Ajani, like hands down, is my favorite Magic cat.</v>
+
+00:14:19.040 --> 00:14:24.000
+<v Alison Luhrs>He's one of our most emotionally complex characters and is such a great example of the kind</v>
+
+00:14:24.000 --> 00:14:27.350
+<v Alison Luhrs>of mentor I'd want to teach me about life.</v>
+
+00:14:27.520 --> 00:14:33.280
+<v Alison Luhrs>I love that not only has he had, has he suffered through terrible things,</v>
+
+00:14:33.280 --> 00:14:37.280
+<v Alison Luhrs>but that act of growth from that trauma has affected his character.</v>
+
+00:14:37.280 --> 00:14:41.280
+<v Alison Luhrs>I like that we've been able to see him grow as a person, which,</v>
+
+00:14:41.280 --> 00:14:43.990
+<v Alison Luhrs>while we do get to see with lots of our other characters,</v>
+
+00:14:44.640 --> 00:14:46.630
+<v Alison Luhrs>not so firmly and clearly.</v>
+
+00:14:46.880 --> 00:14:52.790
+<v Alison Luhrs>So, I really, really love the story that we're telling with this character who learns to be</v>
+
+00:14:53.280 --> 00:14:56.160
+<v Alison Luhrs>a better mentor from his mistakes in the past.</v>
+
+00:14:56.160 --> 00:14:56.950
+<v Blake Rasmussen>Yeah.</v>
+
+00:14:57.360 --> 00:15:01.590
+<v Blake Rasmussen>My favorite Magic cat, that one's tough.</v>
+
+00:15:02.960 --> 00:15:05.590
+<v Blake Rasmussen>Black cat is the first one that comes to mind.</v>
+
+00:15:06.160 --> 00:15:10.630
+<v Blake Rasmussen>It's just kind of a cool little fun piece of magic.</v>
+
+00:15:10.640 --> 00:15:11.760
+<v Blake Rasmussen>It's just a black cat.</v>
+
+00:15:11.760 --> 00:15:13.600
+<v Blake Rasmussen>Just a black cat. Unlucky black cat.</v>
+
+00:15:13.600 --> 00:15:17.360
+<v Alison Luhrs>One of the very first cards I remember playing when I first learned how to play Magic.</v>
+
+00:15:17.360 --> 00:15:18.630
+<v Alison Luhrs>Yeah. I started</v>
+
+00:15:20.080 --> 00:15:21.840
+<v Alison Luhrs>back in the old Innistrad days.</v>
+
+00:15:21.840 --> 00:15:25.680
+<v Alison Luhrs>Yeah. And I remember being like, oh, it's just a cat.</v>
+
+00:15:25.680 --> 00:15:26.800
+<v Alison Luhrs>I know what those are.</v>
+
+00:15:26.800 --> 00:15:27.760
+<v Alison Luhrs>Yeah. It's pretty small.</v>
+
+00:15:27.760 --> 00:15:28.800
+<v Alison Luhrs>Makes it easy. Like a cat.</v>
+
+00:15:28.800 --> 00:15:31.200
+<v Blake Rasmussen>I get it. Also, the foils are amazing.</v>
+
+00:15:31.200 --> 00:15:31.760
+<v Blake Rasmussen>Really pretty.</v>
+
+00:15:31.760 --> 00:15:32.560
+<v Alison Luhrs>It's true.</v>
+
+00:15:32.560 --> 00:15:34.550
+<v Blake Rasmussen>Really look good. Super pretty.</v>
+
+00:15:35.520 --> 00:15:38.560
+<v Blake Rasmussen>So, have you written an Ajani story before?</v>
+
+00:15:38.560 --> 00:15:39.760
+<v Alison Luhrs>No, I haven't yet.</v>
+
+00:15:39.760 --> 00:15:40.960
+<v Alison Luhrs>I really want to, though.</v>
+
+00:15:40.960 --> 00:15:43.590
+<v Blake Rasmussen>Okay, so is that your answer to that question?</v>
+
+00:15:43.680 --> 00:15:46.230
+<v Blake Rasmussen>Which cat you'd most like to write a story about?</v>
+
+00:15:46.320 --> 00:15:48.400
+<v Alison Luhrs>I would love to write a story about Ajani.</v>
+
+00:15:48.400 --> 00:15:52.640
+<v Alison Luhrs>I'd really like to write one about Brimaz, king of Oreskos.</v>
+
+00:15:52.640 --> 00:15:56.400
+<v Alison Luhrs>And I would really, really, really, really love to write a story about the both of them</v>
+
+00:15:56.400 --> 00:15:57.440
+<v Alison Luhrs>together.</v>
+
+00:15:57.440 --> 00:15:58.720
+<v Blake Rasmussen>Interesting.</v>
+
+00:15:58.720 --> 00:16:00.950
+<v Blake Rasmussen>Yeah. What do you liked about Brimaz?</v>
+
+00:16:01.120 --> 00:16:02.470
+<v Alison Luhrs>Brimaz,</v>
+
+00:16:04.080 --> 00:16:08.630
+<v Alison Luhrs>I like being able to see a king of the jungle who's also a lion.</v>
+
+00:16:08.800 --> 00:16:14.160
+<v Alison Luhrs>It's very tropey, but I also really like how he played into the rest of the story on</v>
+
+00:16:14.160 --> 00:16:16.950
+<v Alison Luhrs>Theros. Learning what the leonin were up to</v>
+
+00:16:17.520 --> 00:16:21.120
+<v Alison Luhrs>during all the gods stuff was really interesting to me.</v>
+
+00:16:21.120 --> 00:16:22.870
+<v Alison Luhrs>I've always kind of liked...</v>
+
+00:16:23.020 --> 00:16:27.100
+<v Alison Luhrs>Those sorts of like, well, how does this random group deal with what's going on in the rest</v>
+
+00:16:27.100 --> 00:16:28.450
+<v Alison Luhrs>of their universe?</v>
+
+00:16:28.940 --> 00:16:33.020
+<v Alison Luhrs>I would love to check in with what the leonin there are up to now that, you know,</v>
+
+00:16:33.020 --> 00:16:36.700
+<v Alison Luhrs>one of the, there's all there's all sorts of God nonsense that just happened.</v>
+
+00:16:36.700 --> 00:16:40.460
+<v Blake Rasmussen>Yeah. Now, let me ask you a question that actually has nothing to do with cats,</v>
+
+00:16:40.460 --> 00:16:41.980
+<v Blake Rasmussen>but has to do with your answer.</v>
+
+00:16:41.980 --> 00:16:47.490
+<v Blake Rasmussen>Do you hope for or envision a day when we can tell more of those</v>
+
+00:16:47.820 --> 00:16:49.970
+<v Blake Rasmussen>kind of side stories that</v>
+
+00:16:51.340 --> 00:16:53.330
+<v Blake Rasmussen>are fun and slices of life?</v>
+
+00:16:53.340 --> 00:16:54.690
+<v Alison Luhrs>I would love to.</v>
+
+00:16:55.660 --> 00:16:59.490
+<v Alison Luhrs>Those are always my favorite stories to tell are the small ones.</v>
+
+00:16:59.980 --> 00:17:02.220
+<v Alison Luhrs>It's kind of funny. Like in Magic Creative,</v>
+
+00:17:02.220 --> 00:17:04.860
+<v Alison Luhrs>there are different people with different skills for writing things.</v>
+
+00:17:04.860 --> 00:17:06.860
+<v Alison Luhrs>Like Ken Troop is the go-to guy.</v>
+
+00:17:06.860 --> 00:17:11.680
+<v Alison Luhrs>If you want like. Weirdness that is huge and massive and life-affecting.</v>
+
+00:17:11.680 --> 00:17:15.840
+<v Alison Luhrs>I'm the one you go to if you want like two people sitting in a room talking about their</v>
+
+00:17:15.840 --> 00:17:19.280
+<v Alison Luhrs>feelings. I always, I love the small stories.</v>
+
+00:17:19.280 --> 00:17:24.080
+<v Alison Luhrs>I love things that remind me of the life that I lead in extraordinary places and in</v>
+
+00:17:24.080 --> 00:17:25.200
+<v Alison Luhrs>extraordinary ways.</v>
+
+00:17:25.200 --> 00:17:30.550
+<v Alison Luhrs>So I would love to be able to tell those sorts of world-buildy,</v>
+
+00:17:30.720 --> 00:17:31.270
+<v Alison Luhrs>like</v>
+
+00:17:31.680 --> 00:17:35.040
+<v Alison Luhrs>scene-painting kinds of slice-of-life stories.</v>
+
+00:17:35.040 --> 00:17:37.120
+<v Alison Luhrs>And I think a lot of our fans really like those too.</v>
+
+00:17:37.120 --> 00:17:39.200
+<v Alison Luhrs>We definitely heard a lot of that feedback.</v>
+
+00:17:39.200 --> 00:17:43.920
+<v Alison Luhrs>And since I've joined the team, I know that I've made an effort to include as many of those</v>
+
+00:17:43.920 --> 00:17:47.750
+<v Alison Luhrs>kinds of stories as possible while still making like the main plot happen.</v>
+
+00:17:47.920 --> 00:17:50.560
+<v Alison Luhrs>I don't think that those are filler or a distraction.</v>
+
+00:17:50.560 --> 00:17:54.000
+<v Alison Luhrs>I think that they enhance the worlds that we are trying to build.</v>
+
+00:17:54.000 --> 00:17:55.430
+<v Blake Rasmussen>Yeah, I would agree.</v>
+
+00:17:57.020 --> 00:18:00.460
+<v Blake Rasmussen>All right, so I think that's about everything we have for today.</v>
+
+00:18:00.460 --> 00:18:02.130
+<v Blake Rasmussen>But before we go,</v>
+
+00:18:02.540 --> 00:18:04.380
+<v Blake Rasmussen>would you like to subscribe to Cat Facts?</v>
+
+00:18:04.380 --> 00:18:05.580
+<v Blake Rasmussen>No. Okay.</v>
+
+00:18:05.580 --> 00:18:08.130
+<v Blake Rasmussen>Well, do you have any you can share with us?</v>
+
+00:18:09.340 --> 00:18:11.740
+<v Alison Luhrs>Let's see. Let me check my notes really quick.</v>
+
+00:18:11.740 --> 00:18:13.650
+<v Alison Luhrs>Oh, it's on the other sheet.</v>
+
+00:18:13.900 --> 00:18:14.690
+<v Alison Luhrs>Yeah,</v>
+
+00:18:15.500 --> 00:18:20.210
+<v Alison Luhrs>my last cat fact is dogs rule, cats drool, except in commander decks.</v>
+
+00:18:20.620 --> 00:18:22.610
+<v Blake Rasmussen>Okay, we'll accept it.</v>
+
+00:18:22.940 --> 00:18:26.620
+<v Blake Rasmussen>Because otherwise we're going to go into more stories about my cats.</v>
+
+00:18:26.620 --> 00:18:28.690
+<v Blake Rasmussen>Yep. Yep. And we're not going to do that.</v>
+
+00:18:29.340 --> 00:18:31.980
+<v Alison Luhrs>Be sure to tweet Blake for more cat stories or cat factories.</v>
+
+00:18:31.980 --> 00:18:33.730
+<v Blake Rasmussen>More cat stories.</v>
+
+00:18:33.820 --> 00:18:34.690
+<v Blake Rasmussen>Well, thank you</v>
+
+00:18:35.420 --> 00:18:38.780
+<v Blake Rasmussen>for all of the cat knowledge we could possibly fit in this.</v>
+
+00:18:38.780 --> 00:18:42.940
+<v Alison Luhrs>And for everyone listening, be sure to tune in next week because I'm going to be talking a</v>
+
+00:18:42.940 --> 00:18:45.330
+<v Alison Luhrs>lot about Ixalan, like a lot.</v>
+
+00:18:45.330 --> 00:18:47.570
+<v Alison Luhrs>Like a lot of new stuff, like so much.</v>
+
+00:18:47.570 --> 00:18:48.770
+<v Alison Luhrs>Like, I've like a lot.</v>
+
+00:18:48.770 --> 00:18:49.890
+<v Alison Luhrs>So, please tune in.</v>
+
+00:18:49.890 --> 00:18:53.810
+<v Blake Rasmussen>Yes. Um, yeah, so we'll be back next Wednesday to talk about that.</v>
+
+00:18:53.810 --> 00:18:55.570
+<v Blake Rasmussen>We will talk to you then.</v>
+
+00:18:55.570 --> 00:18:57.000
+<v Blake Rasmussen>Thanks. Bye.</v>
