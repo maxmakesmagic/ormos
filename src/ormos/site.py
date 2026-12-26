@@ -314,18 +314,48 @@ class Site:
     def standalone_pages(
         self, directory: Path, media: MediaLinks, cards: CardLinks
     ) -> list[tuple[str, str]]:
-        """Build standalone pages and return links to them."""
+        """Render each minisite and its feature pages. List only the front pages."""
         links = []
-        for source in sorted(directory.glob("*.md")):
-            heading, _, markdown = source.read_text(encoding="utf-8").partition("\n")
-            title = heading.removeprefix("# ").strip()
-            if not heading.startswith("# ") or not title:
-                raise ValueError(
-                    f"Expected a Markdown title on the first line of {source}"
+        for root in sorted(directory.glob("*.md")):
+            path = f"/{component(root.stem)}"
+            css = root.with_suffix(".css")
+            stylesheet = ""
+            if css.is_file():
+                destination = Path("assets/sites") / css.name
+                write_new(self.output / destination, css.read_text(encoding="utf-8"))
+                stylesheet = f"/{destination.as_posix()}"
+
+            features = root.with_suffix("")
+            scripts = {}
+            for module in sorted(features.glob("*.js")):
+                destination = Path("assets/sites") / root.stem / component(module.name)
+                write_new(self.output / destination, module.read_text(encoding="utf-8"))
+                scripts[module.stem] = f"/{destination.as_posix()}"
+
+            for source in (root, *sorted(features.glob("*.md"))):
+                heading, _, markdown = source.read_text(encoding="utf-8").partition(
+                    "\n"
                 )
-            path = f"/{component(source.stem)}"
-            self.content_page("standalone.html", title, path, markdown, media, cards)
-            links.append((path, title))
+                title = heading.removeprefix("# ").strip()
+                if not heading.startswith("# ") or not title:
+                    raise ValueError(
+                        f"Expected a Markdown title on the first line of {source}"
+                    )
+                if source == root:
+                    links.append((path, title))
+                    target = path
+                else:
+                    target = f"{path}/{component(source.stem)}"
+                self.content_page(
+                    "standalone.html",
+                    title,
+                    target,
+                    markdown,
+                    media,
+                    cards,
+                    stylesheet=stylesheet,
+                    script=scripts.get(source.stem, "") if source != root else "",
+                )
         return links
 
     def add_document(self, document: Document) -> None:

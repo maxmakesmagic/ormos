@@ -596,6 +596,31 @@
       ]
     },
     {
+      "sha256": "c1763e6b70218f05a8593bd5fda5168dcde7b83756270be9f22cb7c05a3b5ee3",
+      "title": "Planeshift screensaver",
+      "filename": "screensaver.swf",
+      "archive_urls": [
+        "http://www.wizards.com/magic/expert/invasion/magicinvasion/PSScrSaver.zip",
+        "http://www.wizards.com/magic/expert/invasion/magicinvasion/PSScrSaver.sit"
+      ]
+    },
+    {
+      "sha256": "d9af4fa89cc156caaa95b3f8c697d140c6f191e06463dfcde5b2c71daeabc6fe",
+      "title": "Planeshift Battlemage Contest",
+      "filename": "planeshift_contest.swf",
+      "original_urls": [
+        "http://www.wizards.com/magic/expert/invasion/magicinvasion/planeshift_contest.swf"
+      ]
+    },
+    {
+      "sha256": "40b6e6920da7e852c6d980c879991855dcda0de1f7b16939c1f7bcbf4d33f9a3",
+      "title": "Invasion Coalition Contest",
+      "filename": "coalition.swf",
+      "original_urls": [
+        "http://www.wizards.com/magic/expert/invasion/magicinvasion/coalition.swf"
+      ]
+    },
+    {
       "id": "fba996a03e928b3133857614bdfb759e2a92029ea3b64f339132fcf542b2c15a",
       "sha256": "4624fc05875ab02998080f250c5f9496149d99dc2c994d27d70cc0c15f636ca0",
       "title": "Alara Reborn puzzle 1",

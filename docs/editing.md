@@ -62,6 +62,8 @@ Flash uses the pinned Ruffle package installed by `npm ci`. The Flash catalog in
 To place a Flash player in an article, add `![Animation name](/flash/<catalog-id>)` as a separate paragraph.
 Add a `poster_url` to the catalog entry if readers open the embedded player from a preview image.
 
+If a movie only survives inside a ZIP or StuffIt file, list the downloads in `archive_urls` instead of `original_urls`. Give the extracted movie a `filename` that ends in `.swf`.
+
 ## Card images
 
 Use a `card-frame` figure in Markdown to add a frame around a card image.
@@ -207,6 +209,12 @@ Under `## Clues`, start each clue with a letter in order from `**A.**`. End the 
 Save the page as `sites/<slug>.md`.
 Start the first line with `# ` and the page title.
 The archive builder publishes the page at `/<slug>` with the shared archive layout and adds it to the sitemap.
+
+For a minisite with several pages, put the menu in `sites/<slug>.md` and each feature in `sites/<slug>/<feature>.md`. Only the menu appears in the Minisites directory. Link to each feature at `/<slug>/<feature>` and add its path to the search plan.
+
+For styles that apply only to this minisite, save a stylesheet in `sites/<slug>.css`. The menu and its feature pages share it.
+
+For interactive features, put `<feature>.js` next to `<feature>.md`. The builder loads the module on that page. You can import shared modules from the same directory with relative paths.
 
 ## Find a page by its old URL
 

@@ -111,6 +111,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "*": {"id", "lang"},
         "a": {"data-random-branch", "download", "href", "name", "title"},
         "abbr": {"title"},
+        "details": {"name"},
         "div": {"data-deck-main"},
         "img": {"src", "alt", "title", "width", "height"},
         "li": {"data-quantity"},

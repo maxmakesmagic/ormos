@@ -78,8 +78,8 @@ The answers, who lives, who dies, and what comes next, await in <em>Apocalypse</
 
 ---
 
-[![MagicInvasion.com](https://i.ormos.uk/6e/0c/6e0c59cbede7c1daa9ecd872ab14948314e269d755acb0b65b3669ca20d351cd.jpg)](https://web.archive.org/web/20010519082648/http://www.magicinvasion.com)
+[![MagicInvasion.com](https://i.ormos.uk/6e/0c/6e0c59cbede7c1daa9ecd872ab14948314e269d755acb0b65b3669ca20d351cd.jpg)](/magic-invasion/apocalypse-storybook)
 
-Don't miss the *Apocalypse* Online Story Book featuring original art by Greg Staples **Online Now!** [www.MagicInvasion.com](https://web.archive.org/web/20010519082648/http://www.magicinvasion.com)
+Don't miss the *Apocalypse* Online Story Book featuring original art by Greg Staples **Online Now!** [www.MagicInvasion.com](/magic-invasion/apocalypse-storybook)
 
 [Back to the *Apocalypse* main page](/sets/apocalypse/minisite)

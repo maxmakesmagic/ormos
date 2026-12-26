@@ -3,6 +3,9 @@ title: Planeshift
 released: '2001-02-05'
 category: Expansion
 code: PLS
+related:
+- label: MagicInvasion.com
+  path: /magic-invasion#planeshift
 archive: /en/articles/card-set-archive/undated/planeshift-card-set-archive-products-game-info
 source:
   captured_at: '2006-03-03T06:00:19+00:00'

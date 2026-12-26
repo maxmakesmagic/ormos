@@ -15,7 +15,7 @@ supplemental_sources:
 ---
 ![Invasion storybook](/flash/dc2c7664dca0b41dc2f31201f2873b153fa27b8d1b3c7b7ecdfdee4c21e4cceb)
 
-<div class="archive-note">Use the arrows in the lower corners to turn the pages. The player blocks the original menu button. The “Back to Menu” link below opens the archived menu.</div>
+<div class="archive-note">Use the arrows in the lower corners to turn the pages. The player blocks the original menu button. Use “Back to Menu” below to return to MagicInvasion.com.</div>
 
 <details>
 <summary>Read the storybook text</summary>
@@ -100,4 +100,4 @@ Continued in the novel *Invasion* by J. Robert King on sale now!
 - Story Adaptation - Scott McGough based on the [novel by Rob King](/sets/invasion/book)
 - Web Adaptation - Daniel Stahl
 
-[Back to Menu · www.MagicInvasion.com](https://web.archive.org/web/20060718104223/http://www.wizards.com/magic/expert/invasion/magicinvasion/welcome_menu.asp)
+[Back to Menu · www.MagicInvasion.com](/magic-invasion#invasion)
