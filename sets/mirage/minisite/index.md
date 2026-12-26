@@ -35,7 +35,9 @@ Read the [*Mirage* FAQ List](https://web.archive.org/web/20000118223053/http://w
 
 Or refer to the [Oracle](https://web.archive.org/web/20000118223053/http://www.wizards.com/DCI/Oracle.asp) judges' reference
 
-[Mirage Storyline](https://web.archive.org/web/20000118223053/http://www.wizards.com/magic/expert/Mirage/Story_of_Jamuraa.asp)
+[Mirage Storyline](/sets/mirage/minisite/jamuraa)
+
+In [*Mirage: Oasis*](/sets/mirage/minisite/oasis), Hakim Loreweaver tells the story of the Amber Prison. You choose whose tale to follow.
 
 [Artist List](https://web.archive.org/web/20000118223053/http://nafsasp.wizards.com/artists_list/welcome.asp)
 

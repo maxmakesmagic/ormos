@@ -1,0 +1,158 @@
+main:has(.oasis) { width: min(100% - 2rem, 62rem); padding-block: 0 1rem; }
+.oasis > nav, .oasis > footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  align-items: center;
+  padding-block: 1rem;
+  font-size: .94rem;
+}
+.oasis > nav a:first-child { margin-right: auto; }
+.oasis > nav a[aria-current] { color: var(--ink); font-weight: 600; text-decoration: none; }
+.oasis > footer { justify-content: space-between; }
+
+/* The original used a different paper and border for each storyteller. */
+.novel {
+  --frame: #234e20;
+  --leaf: #fbf1ce;
+  --heading: #ffe693;
+  --text: #201708;
+  --accent: #74200f;
+  --pad: clamp(1rem, 3.2vw, 2.4rem);
+  background: var(--frame);
+  color: var(--heading);
+  font: 1.17rem/1.62 var(--serif);
+  overflow-wrap: anywhere;
+}
+.oasis:is([data-thread=""], [data-thread="hakim"], [data-thread="map"]) .novel {
+  --frame: #1d541d url("https://i.ormos.uk/89/58/89585ac7d1be10f631602d71d4d28adf222e94039e275fbee18b3e68ede25ec0.gif");
+  --leaf: #f4d47c;
+}
+.oasis[data-thread="fola"] .novel { --frame: #225d43; --leaf: #e1ecb0; }
+.oasis[data-thread="jojo"] .novel {
+  --frame: #b7d8ef url("https://i.ormos.uk/a3/87/a38772f1bcdddceb578599a9293204537be35781545e172933790599b5e92468.gif");
+  --leaf: #fff;
+  --heading: #132947;
+}
+.oasis[data-thread="panther"] .novel { --frame: #19194d; --leaf: #cadcf9; }
+.oasis[data-thread="breathstealer"] .novel { --frame: #7e431c; --leaf: #fac48c; }
+.oasis[data-thread="feral-shadow"] .novel { --frame: #09091b; --leaf: #19194e; --text: white; --accent: #fcdf8a; }
+.oasis[data-thread="spirit"] .novel { --frame: #15141a; --leaf: #d2cfd4; }
+.oasis[data-thread="brushwagg"] .novel { --frame: #efbf58; --leaf: #722f22; --heading: #37170f; --text: white; }
+.oasis[data-thread="goblins"] .novel { --frame: #242221; --leaf: #d4cfc4; }
+.oasis[data-thread="lion"] .novel { --frame: #265782; --leaf: #f7c272; }
+.oasis[data-thread="notes"] .novel { --frame: #16140f; --leaf: #f8f1df; }
+.novel header { text-align: center; padding: 1.3rem 1rem; }
+.novel header a { font-size: 1rem; }
+.novel h1 { margin: .3rem 0; font-size: clamp(1.9rem, 4.2vw, 2.8rem); text-wrap: balance; }
+.novel h2 { font-size: 1.4rem; }
+.novel img { max-width: 100%; height: auto; vertical-align: middle; }
+.novel :is(header, figure, #choices, #notes, #byline) a { color: inherit; }
+.novel :is(p, h2):first-child { margin-top: 0; }
+.novel :is(p, ol, ul):last-child { margin-bottom: 0; }
+.novel section { display: grid; grid-template-columns: 16rem minmax(0, 1fr); }
+.novel section > :first-child {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.4rem;
+  padding: 1.5rem 1rem;
+}
+.novel figure { margin: 0; max-width: 100%; text-align: center; font: 1rem/1.4 var(--serif); }
+.novel figure img { display: block; margin: 0 auto .45rem; }
+.novel figure:has(a) img { outline: 1px solid currentColor; outline-offset: 2px; }
+.novel figure:has(a:hover) img { outline-width: 3px; }
+.novel section > :last-child, .novel > :is(p, h2, .archive-note, #screen) {
+  color: var(--text);
+  background: var(--leaf);
+  padding: var(--pad);
+}
+.novel section > :last-child > :first-child { margin-top: 0; }
+.novel section + section > :last-child { padding-top: 0; }
+.novel > :is(p, h2, .archive-note, #screen) { margin: 0; padding-block: .5rem; }
+.novel > header + :is(p, .archive-note) { padding-top: var(--pad); }
+.novel > p:last-child { padding-bottom: var(--pad); }
+.novel > h2 { padding-top: 1.25rem; }
+.novel .archive-note { font: .95rem/1.55 var(--sans); font-style: italic; }
+.oasis[data-thread="hakim"] section > :last-child > div:not([class], [id]) { text-align: center; font-weight: 700; }
+.novel #prison { margin-top: 1.5rem; }
+.novel section > :last-child > p:first-child::first-letter { font-size: 1.4em; line-height: 1; }
+.novel > #choices {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: .4rem;
+  padding: 1.15rem var(--pad);
+}
+.novel #choices a { padding: .25rem; }
+.novel #choices a::before { content: "[ "; }
+.novel #choices a::after { content: " ]"; }
+.novel #byline { margin: -1.25rem auto 0; max-width: 31rem; padding: 0 1rem 1.5rem; text-align: center; }
+.novel #byline p { margin: 0; text-wrap: balance; }
+.novel #byline p:first-child { font-size: 1.4rem; font-style: italic; }
+.novel #byline a {
+  display: inline-block;
+  color: #183d16;
+  background: #f4d47c;
+  border: .25rem double;
+  padding: .38rem 1.55rem;
+  margin-top: 1.1rem;
+  font-weight: 700;
+}
+.novel #byline a:hover { background: #ffedb3; }
+.novel #screen img:first-child { float: left; margin-inline-end: 1rem; height: 325px; }
+.novel #screen img:last-child { height: 5px; max-width: calc(100% - 2rem); }
+.novel summary { cursor: pointer; text-decoration: underline; text-underline-offset: .18em; }
+.novel > details { padding: 1.2rem var(--pad) 0; }
+.novel #notes { columns: 14rem; }
+.novel #notes li { break-inside: avoid; }
+.oasis[data-thread="map"] section { grid-template-columns: minmax(19rem, 1fr) 2fr; }
+.oasis[data-thread="map"] section > :last-child { columns: 14rem; column-gap: 1.75rem; }
+.oasis[data-thread="map"] section > :last-child div { break-inside: avoid; padding-bottom: 1.5rem; }
+.oasis[data-thread="map"] h2 { margin-bottom: .4rem; }
+.oasis[data-thread="map"] ol { margin-top: 0; padding-left: 1.5rem; }
+
+/* The designer's notes used the card art, rules and mana symbols as a card. */
+.oasis[data-thread="notes"] ol { list-style-type: upper-alpha; }
+.novel figure[id^="card-"] {
+  color: white;
+  background: #50351e;
+  border: .18rem double #e2cea8;
+  width: 14rem;
+  padding: .5rem;
+  font-size: .95rem;
+  text-align: left;
+}
+.novel #card-green { background: #164021; }
+.novel #card-blue { background: #143c72; }
+.novel #card-red { background: #731916; }
+.novel #card-black { background: #151316; }
+.novel #card-white { background: #dbc49d; color: #24190a; }
+.novel #card-gold { background: #d7a944; color: #261404; }
+.novel figure[id] div:has(span) { display: flex; align-items: center; justify-content: space-between; gap: .2rem; }
+.novel figure[id] span + span { flex-shrink: 0; font-weight: 700; }
+.novel figure[id] div:first-child { margin-bottom: .3rem; font-weight: 700; }
+.novel figure[id] div:nth-last-child(2) { margin-block: .4rem; padding: .4rem; background: #f6ecd7; color: #221904; font-size: .85rem; }
+.novel figure[id] div:last-child span:first-child { font-size: .73rem; }
+.novel figure div img { display: inline; margin: 0; }
+
+@media (max-width: 46rem) {
+  main:has(.oasis) { width: calc(100% - 1rem); }
+  .oasis > nav { gap: .6rem 1rem; justify-content: center; }
+  .oasis > nav a:first-child { margin: 0; }
+  .oasis .novel section { display: block; }
+  .novel section > :first-child {
+    flex-flow: row wrap;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 1rem;
+    padding: .4rem .75rem 1.2rem;
+  }
+  .novel figure:not(:only-child) { max-width: min(12.5rem, 50% - .5rem); font-size: .9rem; }
+  .novel section + section > :last-child { padding-top: var(--pad); }
+  .oasis[data-thread="map"] section > :last-child { columns: auto; }
+  .oasis[data-thread="map"] figure:not(:only-child) { max-width: 100%; }
+  .novel figure[id] { max-width: 100%; }
+  .novel #byline { margin-bottom: .5rem; }
+}
