@@ -19,9 +19,9 @@ Spoiler List · Checklist · Other Languages
 
 **Articles from *The Duelist***
 
-[Single Card Strategies: Contempt](https://web.archive.org/web/20000229050040/http://www.wizards.com/duelist/Issue_25/SingleCard.html) (*Duelist* 25)
+[Single Card Strategies: Contempt](/en/articles/duelist-single-card-strategies/1998/25-contempt) (*Duelist* 25)
 
-[Visions of Glory: The Making of *Mirage* Jr.](https://web.archive.org/web/20000229050040/http://www.wizards.com/duelist/Issue_15/15-Visions_of_Glory.html) (*Duelist* 15)
+[Visions of Glory: The Making of *Mirage* Jr.](/en/articles/duelist-features/1997/15-visions-of-glory) (*Duelist* 15)
 
 **Frequently Asked Questions**:
 

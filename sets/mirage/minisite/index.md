@@ -19,11 +19,11 @@ Spoiler List · Checklist · Other Languages
 
 **Articles from *The Duelist***
 
-[*Duelist* Picks and Tricks](https://web.archive.org/web/20000118223053/http://www.wizards.com/duelist/Issue_14/Picks_and_Tricks.html) (*Duelist* 14)
+[*Duelist* Picks and Tricks](/en/articles/duelist-picks-and-tricks/1996/14-wotc-picks) (*Duelist* 14)
 
-[The Horizon Shimmers: The Making of *Mirage*](https://web.archive.org/web/20000118223053/http://www.wizards.com/duelist/Issue_13/Mirage_Horizon.html) (*Duelist* 13)
+[The Horizon Shimmers: The Making of *Mirage*](/en/articles/duelist-features/1996/13-the-horizon-shimmers) (*Duelist* 13)
 
-[WotC Picks](https://web.archive.org/web/20000118223053/http://www.wizards.com/duelist/Issue_13/Picks_and_Tricks.html) (*Duelist* 13)
+[WotC Picks](/en/articles/duelist-picks-and-tricks/1996/13-wotc-picks) (*Duelist* 13)
 
 **Rules Changes**:
 

@@ -153,6 +153,16 @@ If a profile changed, keep each distinct text under a dated “Other versions”
 
 If you move a page, keep its ID and replace its old path in the search plan. Update the Wizards URL map, redirect the old path and point the permanent link at the new path.
 
+## Add an article from *The Duelist*
+
+Keep each article in its own [column](../content/en/articles/duelist-the-drafting-table/1998/21-all-the-right-tools.md). Use the magazine's column name with the prefix `The Duelist: `. Put one-off articles in `The Duelist: Features`.
+
+Use the cover year for the directory and the `published` field. Set `duelist_issue` to the issue number and add `duelist_page` if the contents give a page number. The archive uses these fields to list the article under its issue, author, column and year.
+
+The [back issues](../sites/the-duelist/) use the dates and contents from Wizards' site. Link the title in the issue's Markdown file to the article. Leave an entry as plain text if the article is unavailable. Keep the original URL in `source` and record other Wizards addresses for the same page in `source_aliases` on articles or `aliases` on issues.
+
+The Interactive Encyclopedia sometimes includes a different edition of the same article. Compare the texts before you set `encyclopedia_slug` to the directory name under `/library/`. The article links to the CD edition when `site.encyclopedia_origin` is set in [config.toml](../src/ormos/config.toml).
+
 ## Add a set
 
 Save each release in `sets/<slug>/index.md`. The builder lists it once at `/sets` and publishes the main page at `/sets/<slug>`.

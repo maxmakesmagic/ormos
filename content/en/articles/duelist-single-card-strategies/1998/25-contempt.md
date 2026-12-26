@@ -1,13 +1,32 @@
 ---
-label: 'Single-Card Strategies: Contempt'
+id: 578f6226
+kind: article
+lang: en
+path: /en/articles/duelist-single-card-strategies/1998/25-contempt
+title: Contempt
+published: '1998'
+column_slug: duelist-single-card-strategies
+column: 'The Duelist: Single-Card Strategies'
+duelist_issue: 25
+duelist_page: 36
+authors:
+- slug: jeff-franzmann
+  name: Jeff Franzmann
 source:
-  url: http://www.wizards.com/duelist/Issue_25/SingleCard.html
+  url: http://www.wizards.com/Duelist_Online/Issue_25/SingleCard.html
+  wayback_url: https://web.archive.org/web/19981201220211id_/http://www.wizards.com/Duelist_Online/Issue_25/SingleCard.html
+  captured_at: '1998-12-01T22:02:11+00:00'
+  sha256: cf2414376a184f4f48d8fcd5ebc2d906d4fc5cf05c11206e2b4121d892603a03
+source_aliases:
+- http://www.wizards.com/duelist/Issue_25/SingleCard.html
+- http://www.wizards.com/duelist/columns/15-SingleCard.asp
+- https://web.archive.org/web/20000608061058id_/http://www.wizards.com/duelist/Issue_25/SingleCard.html
+supplemental_sources:
+- url: http://www.wizards.com/duelist/Issue_25/SingleCard.html
   wayback_url: https://web.archive.org/web/20000608061058id_/http://www.wizards.com/duelist/Issue_25/SingleCard.html
   captured_at: '2000-06-08T06:10:58+00:00'
   sha256: dc0387bf8ccbd2bd61a74db4c76856a7103ff35c80358fb2cc4a3575d2e95d13
 ---
-*Jeff Franzmann, The Duelist #25*
-
 *"But your grace..."*
 
 *The Magistrate looked down at his quivering servant, dark brows furrowing in an expression of pure disgust. "The worm has some objection to my plan?" he sneered. Without another word, the servant turned on his heels and bolted for the door.*
@@ -19,5 +38,3 @@ Contempt also works well in conjunction with creatures whose abilities diminish 
 Contempt can also be used on creatures your opponent has taken control of with Legacy's Allure, Rootwater Shaman, and similar control cards. After a single attack those creatures return to your hand. Or if you're playing a control deck, place Contempt on an opposing creature to slow down your opponent. If you have Winter Orb or Static Orb in play, your opponent's ability to recast the bounced creature is greatly restricted.
 
 For its cost, Contempt is an effective way to limit your opponent while solidifying your own position. Toss in spells, effects, or even walls that prevent creatures from dealing damage, and your opponent's attacking capabilities are severely diminished. With its varied uses in myriad situations, Contempt is a utility card well worth a look.
-
-[Back to *Tempest*](/sets/tempest/minisite)

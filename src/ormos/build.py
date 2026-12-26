@@ -19,6 +19,7 @@ from .content import (
     Document,
     render_document,
 )
+from .duelist import Duelist
 from .flash import FlashLibrary, FlashReferences
 from .histories import write_histories
 from .html import (
@@ -52,6 +53,7 @@ SITE_ASSETS = (
     "history.css",
     "history-search.js",
     "sets.css",
+    "duelist.css",
     "planeswalkers.css",
     "sets.js",
     "column-sort.js",
@@ -155,7 +157,13 @@ class ArchiveBuilder:
         flash = FlashLibrary.read(data)
         podcasts = PodcastLibrary.read(data)
         collection = SetCollection.read(source)
-        pages = collection.urls | story_urls(content) | column_urls(content, data)
+        duelist = Duelist.read(source)
+        pages = (
+            collection.urls
+            | story_urls(content)
+            | column_urls(content, data)
+            | duelist.urls
+        )
         media_links = MediaLinks.read(data, page_urls=pages)
         card_links = CardLinks.read(data)
         sealed_decks = SealedDecks.read(data)
@@ -196,6 +204,9 @@ class ArchiveBuilder:
                 for entry in site.entries.values()
                 if entry.kind == "story" and entry.path in STORY_DIRECTORIES
             )
+            if duelist.issues:
+                duelist.write(site, media_links, card_links)
+                minisites.append(("/the-duelist", "The Duelist"))
             minisites.sort()
             collection.write(site, media_links, card_links)
             site.navigation(
@@ -223,6 +234,7 @@ class ArchiveBuilder:
                     (SETS_ROUTE,) if collection.releases else (),
                     (page.path for item in collection.releases for page in item.pages),
                     (path for path, _ in minisites),
+                    (issue.path for issue in duelist.issues),
                     sealed_paths,
                     (document.path for document in site.entries.values()),
                     (video.path for video in library.videos),
@@ -240,9 +252,11 @@ class ArchiveBuilder:
             if media_records:
                 media_search.build(media_records)
             dates = {
-                document.path: day.isoformat()
+                document.path: document.published
+                if document.duelist_issue
+                else document.publication_key
                 for document in searchable
-                if (day := document.day) is not None
+                if document.year is not None
             }
             dates.update(
                 (record.url, record.published)

@@ -37,8 +37,7 @@ def expected_path(article: ArticleSource) -> Path:
         raise ValueError(f"Unknown document kind {document.kind!r}")
     if not document.column_slug:
         raise ValueError("Missing column_slug for an article")
-    day = document.day
-    year = str(day.year) if day else "undated"
+    year = str(document.year or "undated")
     return lang / "articles" / document.column_slug / year / filename
 
 

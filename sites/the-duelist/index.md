@@ -1,0 +1,10 @@
+---
+source:
+  url: http://www.wizards.com/Duelist_Online/DOL_Back_Issues.html
+  wayback_url: https://web.archive.org/web/19990422023926id_/http://www.wizards.com/Duelist_Online/DOL_Back_Issues.html
+  captured_at: '1999-04-22T02:39:26+00:00'
+  sha256: fccbb47f63ee39f73951844e9eb6ae257ad9b97955f6b6474ac635f460416404
+aliases:
+- http://www.wizards.com/duelist/DOL_Back_Issues.asp
+---
+Browse the *Magic* articles from *The Duelist* by issue or [by column](#columns).

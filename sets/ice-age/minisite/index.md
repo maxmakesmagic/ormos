@@ -21,7 +21,7 @@ Spoiler List · Checklist · Other Languages
 
 **Articles from *The Duelist***
 
-[In Control: Key Strategies for *Ice Age*](https://web.archive.org/web/19991128190018/http://www.wizards.com/duelist/Issue_8/8-in_control.html) (*Duelist* 8)
+[In Control: Key Strategies for *Ice Age*](/en/articles/duelist-features/1995/08-in-control) (*Duelist* 8)
 
 **Frequently Asked Questions**:
 

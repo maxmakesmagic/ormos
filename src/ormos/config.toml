@@ -1,6 +1,8 @@
 [site]
 name = "Ormos"
 archive_origin = "https://archive.ormos.uk"
+# Set this to https://encyclopedia.ormos.uk once the CD library is public.
+encyclopedia_origin = ""
 
 [home]
 title = "Magic: The Gathering Archive"

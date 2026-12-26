@@ -167,6 +167,15 @@ def publication_day(value: str | None) -> date | None:
     return None if day in _UNKNOWN_PUBLICATION_DAYS else day
 
 
+def read_page(file: Path) -> tuple[dict, str]:
+    """Read the YAML header and Markdown body of a minisite page."""
+    text = file.read_text(encoding="utf-8")
+    header, boundary, body = text.removeprefix("---\n").partition("\n---\n")
+    if not text.startswith("---\n") or not boundary:
+        raise ValueError(f"Missing page metadata in {file}")
+    return yaml.safe_load(header), body
+
+
 def web_url(value: str) -> bool:
     """Return whether the URL uses HTTP or HTTPS and names a host."""
     try:
@@ -386,6 +395,9 @@ class Document:
     byline_prefix: str = "By"
     search_exclusion: str = ""
     history: HistoryVersion | None = None
+    duelist_issue: int | None = None
+    duelist_page: int | None = None
+    encyclopedia_slug: str = ""
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
@@ -396,6 +408,15 @@ class Document:
             not isinstance(exclusion, str) or not exclusion.strip()
         ):
             raise ValueError(f"Expected a search exclusion reason for {metadata['id']}")
+        issue = metadata.get("duelist_issue")
+        page = metadata.get("duelist_page")
+        if issue is not None or page is not None:
+            if not isinstance(issue, int) or isinstance(issue, bool) or issue < 1:
+                raise ValueError(f"Invalid Duelist issue on {metadata['path']}")
+            if page is not None and (
+                not isinstance(page, int) or isinstance(page, bool) or page < 1
+            ):
+                raise ValueError(f"Invalid Duelist page on {metadata['path']}")
         original_publication = metadata.get("reprint_of")
         presentation_date = metadata.get("presentation_date")
         archived_title = str(metadata.get("title") or metadata["id"])
@@ -437,6 +458,11 @@ class Document:
             display_byline=str(metadata.get("display_byline") or ""),
             byline_prefix=str(metadata.get("byline_prefix") or "By"),
             search_exclusion=exclusion.strip(),
+            duelist_issue=issue,
+            duelist_page=page,
+            encyclopedia_slug=component(metadata["encyclopedia_slug"])
+            if "encyclopedia_slug" in metadata
+            else "",
             history=HistoryVersion.read(metadata["history"])
             if metadata.get("history")
             else None,
@@ -510,6 +536,20 @@ class Document:
     def day(self) -> date | None:
         """Return the publication day if it is known."""
         return publication_day(self.published)
+
+    @property
+    def year(self) -> int | None:
+        """A magazine cover can establish a year without an exact publication day."""
+        if self.duelist_issue and re.fullmatch(r"[1-9][0-9]{3}", self.published):
+            return int(self.published)
+        return day.year if (day := self.day) else None
+
+    @property
+    def publication_key(self) -> str:
+        """Sort issues in numerical order within their year."""
+        if self.duelist_issue:
+            return f"{self.published}-issue-{self.duelist_issue:03}"
+        return day.isoformat() if (day := self.day) else ""
 
     @property
     def history_series(self) -> str:

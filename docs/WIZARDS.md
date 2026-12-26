@@ -2,6 +2,12 @@
 
 An old link to a *Magic* article can tell you which version of the Wizards website it came from. These notes grew out of the research for [Ormos](../README.md).
 
+## `www.wizards.com/Duelist_Online/` and `www.wizards.com/duelist/`
+
+Wizards put selected articles from *The Duelist* on the web. A [December 1996 capture of Jim Lin’s “In Control”](https://web.archive.org/web/19961221161309/http://www.wizards.com/Duelist_Online/Issue_8/8-in_control.html) survives from the first of these sites. The [back issues page](https://web.archive.org/web/19990422023926/http://www.wizards.com/Duelist_Online/DOL_Back_Issues.html) links to the magazine’s tables of contents. Those list more articles than Wizards published online.
+
+Wizards later served articles under `/duelist/Issue_*` and grouped them in directories such as `/duelist/columns/`. Ormos links these addresses to the same article. The [back issues directory](https://archive.ormos.uk/the-duelist) uses the date from each issue when it differs from the directory. For example, [issue 14](https://archive.ormos.uk/the-duelist/issue-14) says December 1996, while the directory says November.
+
 ## `www.wizards.com/default.asp` - January 1, 2002
 
 The original magicthegathering.com site served articles through `default.asp`. The `x` query parameter specified the article. For example, `default.asp?x=mtgcom/daily/aa1` took you to Anthony Alongi’s [“On Your Mark... Get Set... Radiate!”](https://archive.ormos.uk/en/articles/seriousfun/2002/01-01-on-your-mark-get-set-radiate).

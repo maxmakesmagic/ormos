@@ -9,9 +9,7 @@ from pathlib import Path
 from typing import TYPE_CHECKING
 from urllib.parse import urlsplit
 
-import yaml
-
-from .content import ArticleSource, web_url
+from .content import ArticleSource, read_page, web_url
 from .html import SETS_ROUTE, render_page
 from .paths import component, route
 
@@ -19,14 +17,6 @@ if TYPE_CHECKING:
     from .card_links import CardLinks
     from .media_links import MediaLinks
     from .site import Site
-
-
-def _read(file: Path) -> tuple[dict, str]:
-    text = file.read_text(encoding="utf-8")
-    header, boundary, body = text.removeprefix("---\n").partition("\n---\n")
-    if not text.startswith("---\n") or not boundary:
-        raise ValueError(f"Missing set metadata in {file}")
-    return yaml.safe_load(header), body
 
 
 def _check_url(url: str) -> None:
@@ -144,7 +134,7 @@ class Release:
         """Read the main page and any companion pages below its directory."""
         path = f"{SETS_ROUTE}/{component(directory.name)}"
         index = directory / "index.md"
-        data, body = _read(index)
+        data, body = read_page(index)
         released = str(data.get("released", ""))
         try:
             day = date.fromisoformat(
@@ -164,7 +154,7 @@ class Release:
                 continue
             name = file.relative_to(directory).with_suffix("").as_posix()
             child = route(f"{path}/{name.removesuffix('/index')}")
-            pages.append(SetPage.from_content(child, *_read(file)))
+            pages.append(SetPage.from_content(child, *read_page(file)))
         if article := data.get("archive"):
             target = f"{path}/archive" if data.get("source") else path
             pages.append(

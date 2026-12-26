@@ -75,14 +75,6 @@ archive_source:
   captured_at: '2021-12-09 03:50:22+00'
   template: drupal
   sha256: 9104942e27cf8ebad386129c21faa41c26fb435b4ba2bd3d89a1e66825007048
-source_aliases:
-- http://www.wizards.com/duelist/Issue_20/20-Before_the_Storm.html
-- https://web.archive.org/web/20000607022414id_/http://www.wizards.com/duelist/Issue_20/20-Before_the_Storm.html
-supplemental_sources:
-- url: http://www.wizards.com/duelist/Issue_20/20-Before_the_Storm.html
-  wayback_url: https://web.archive.org/web/20000607022414id_/http://www.wizards.com/duelist/Issue_20/20-Before_the_Storm.html
-  captured_at: '2000-06-07T02:24:14+00:00'
-  sha256: c04ac7ea0aa484905dc4523b406f690edecfdd0ff1c96fd542f71e5fdd693553
 render_recovery: []
 ---
 To most **Magic** players, card development is a big mystery. Everyone knows that some one makes the cards, but few know how it all happens. The lead designer on *Tempest* takes this opportunity to walk through both design and development in order to explain how a **Magic** expansion is created.
