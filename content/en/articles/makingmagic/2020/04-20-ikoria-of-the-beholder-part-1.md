@@ -206,13 +206,11 @@ Until then, may you make a lot of monsters.
 
 ##### #731: Aaron Forsythe
 
-##### #731: Aaron Forsythe
-
 30:23
 
 In this podcast, I'm interviewing my boss and longtime *Magic* collaborator, Aaron Forsythe.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork731_aaronforsythe_Jsn28yg6.mp3)
+[Listen and read the transcript](/podcasts/23146b8a146fdb773b452fc5c9ee40423d61529c17c987611b37e909e9b8e0a6) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork731_aaronforsythe_Jsn28yg6.mp3)
 
   
 
@@ -220,14 +218,12 @@ In this podcast, I'm interviewing my boss and longtime *Magic* collaborator, Aar
 
 ##### #732: Annie Sardelis
 
-##### #732: Annie Sardelis
-
 30:19
 
 In this podcast, I'm interviewing Annie Sardelis, one of the members of the Creative team.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork732_anniesardelis_akU32Hsd.mp3)
+[Listen and read the transcript](/podcasts/6b13e8789182c77243a0ef5acd3a0dd5d3e22184af9e538ed2d5587ff188b0e9) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork732_anniesardelis_akU32Hsd.mp3)
 
-*   [**Episode 730**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork730_michaelryanp2_Hujs77yY.mp3) Michael Ryan, Part 2
-*   [**Episode 729**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork729_michaelryanp1_82Hyeh76.mp3) Michael Ryan, Part 1
-*   [**Episode 728**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork728_thbpart5_jdj7Y29I.mp3) *Theros Beyond Death* Cards, Part 5
+*   [**Episode 730**](/podcasts/a244b60e256d15d42c4cba5827f02c55d8d87500638ce770569b32f53a5a512b) Michael Ryan, Part 2 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork730_michaelryanp2_Hujs77yY.mp3)
+*   [**Episode 729**](/podcasts/9613da25c4d606c63bb66a24bceed078d45427a23e658db522db4b9eee917040) Michael Ryan, Part 1 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork729_michaelryanp1_82Hyeh76.mp3)
+*   [**Episode 728**](/podcasts/6b81bc943f636658344a6c42e8b98fd9ed75827dffb1d9aa909431d8f330943d) *Theros Beyond Death* Cards, Part 5 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork728_thbpart5_jdj7Y29I.mp3)

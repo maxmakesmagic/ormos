@@ -194,14 +194,12 @@ This podcast is another in my two-color philosophy series. This time, I start ta
 
 ##### #722: Top 10 Blocks
 
-##### #722: Top 10 Blocks
-
 33:22
 
 In this podcast, I talk about what I consider to be my top 10 *Magic* blocks.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork722_top10blocks_msYe29sD.mp3)
+[Listen and read the transcript](/podcasts/07dc3e2322f447e2768aefd728c9266c620d489e3edd0bc2e8284047a4872932) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork722_top10blocks_msYe29sD.mp3)
 
-*   [**Episode 720**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork720_whatwasinalpha_D2maSidj.mp3) What Was in Alpha
-*   [**Episode 719**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork719_broadwaycon_Ikm2D6pD.mp3) Broadwaycon 2020
+*   [**Episode 720**](/podcasts/1d5420f1ddeb6f959f91bcc3b9f7168f239fd812466b55631e67af28da78932a) What Was in Alpha · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork720_whatwasinalpha_D2maSidj.mp3)
+*   [**Episode 719**](/podcasts/255f21a7a35ad02a9a47ff5e98756eccf411efb2c35697e7372174ec7a67eac1) Broadwaycon 2020 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork719_broadwaycon_Ikm2D6pD.mp3)
 *   [**Episode 718**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork718_greenwhite_ksUd39Ud.mp3) Green-White

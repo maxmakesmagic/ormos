@@ -176,13 +176,11 @@ Until then, may you be less intimidated when facing your own blank page.
 
 ##### #691: Throne of Eldraine Cards, Part 3
 
-##### #691: Throne of Eldraine Cards, Part 3
-
 55:20
 
 This is part three of a four-part series on card-by-card design stories from *Throne of Eldraine*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork691_eldcardspart3_w72YuuD2.mp3)
+[Listen and read the transcript](/podcasts/2bda7dd4059e74573849350265c43443e54add42358390a5acbdaa360955b69b) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork691_eldcardspart3_w72YuuD2.mp3)
 
   
 
@@ -190,14 +188,12 @@ This is part three of a four-part series on card-by-card design stories from *Th
 
 ##### #692: Throne of Eldraine Cards, Part 4
 
-##### #692: Throne of Eldraine Cards, Part 4
-
 47:50
 
 This is part four of a four-part series on card-by-card design stories from *Throne of Eldraine*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork692_eldcardspart4_HjdU97Ty.mp3)
+[Listen and read the transcript](/podcasts/6d490d94f81af663431336b6c953d4b2c00c027ef6984e27e2c8337479db5ee0) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork692_eldcardspart4_HjdU97Ty.mp3)
 
-*   [**Episode 690**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork690_thepriorityproblem_Ihfy74De.mp3) The Priority Problem
-*   [**Episode 689**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork689_artifactsandenchantments_jgFhW28U.mp3) Artifacts & Enchantments
-*   [**Episode 688**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork688_subtypes_DhdY28U5.mp3) Subtypes
+*   [**Episode 690**](/podcasts/f18e83d0bf5b21193e147c1fa06db53a58ee8ca50b74b379946d56bca557bee0) The Priority Problem · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork690_thepriorityproblem_Ihfy74De.mp3)
+*   [**Episode 689**](/podcasts/8ba829362f4bce9944cb9686c8e2c5591c2c4ab8f4fa3ba011836431768dd618) Artifacts & Enchantments · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork689_artifactsandenchantments_jgFhW28U.mp3)
+*   [**Episode 688**](/podcasts/2bd394c93d1e0070d1bdc39916922fc848fb05f3dfb01e5c258ebb5afff0ab59) Subtypes · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork688_subtypes_DhdY28U5.mp3)

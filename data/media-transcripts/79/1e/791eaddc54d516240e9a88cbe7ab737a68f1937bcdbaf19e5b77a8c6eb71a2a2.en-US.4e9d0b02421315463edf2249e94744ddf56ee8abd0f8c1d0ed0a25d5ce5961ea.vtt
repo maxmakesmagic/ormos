@@ -1,0 +1,565 @@
+WEBVTT
+
+00:00:00.730 --> 00:00:17.610
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been doing lots of fun interviews. And today it continued that trend with Brian Tinsman. And we're going to talk about Rise of the Eldrazi. Welcome, Brian.</v>
+
+00:00:18.630 --> 00:00:19.940
+<v Brian Tinsman>Hi, Mark. Hi, everybody.</v>
+
+00:00:20.420 --> 00:00:45.800
+<v Mark Rosewater>OK, so let's go back. So it's interesting. Most of the time when I do interviews, I'm the one that was on the design team and I'm talking to people who develop it a lot of the time. But in this particular product, you led the design team and I, I wasn't on the design team at all, I was on the development team. So a little backwards from most of my interviews. So OK, so let's go to the very beginning. Where did the idea do the set come from?</v>
+
+00:00:47.150 --> 00:00:54.620
+<v Brian Tinsman>This was kind of a follow-up in Zendikar block. And you know, Zendikar had kind of like this</v>
+
+00:00:56.130 --> 00:01:26.490
+<v Brian Tinsman>kind of three act storyline where initially it was a lush world full of energy and then worldwake things were starting to get crazy and and some turbulence and and destruction was beginning to be unleashed. And then in the third act, it was Rise of the Eldrazi. And it turns out that the whole plane is getting overrun by these giant interdimensional Kaiju like sized</v>
+
+00:01:26.560 --> 00:01:32.990
+<v Brian Tinsman>features. I'm sure most people listening to this are familiar with Eldrazi at this point, but</v>
+
+00:01:34.290 --> 00:01:37.700
+<v Brian Tinsman>it was also an idea so at this stage.</v>
+
+00:01:37.710 --> 00:01:47.780
+<v Mark Rosewater>So real quickly, just a little background for the audience. Originally, we were only gonna be in Zendikar for two sets, and the third set wasn't gonna be in Zendikar at all, was the original plan.</v>
+
+00:01:48.440 --> 00:02:03.430
+<v Mark Rosewater>And the creative team said whoa, whoa, whoa, we don't time to build another world. What if we create an event that is so dramatic that it makes sense that they're brand new mechanics and everything? And I think the creative team is one that came up with the concept of the Eldrazi.</v>
+
+00:02:04.760 --> 00:02:08.810
+<v Mark Rosewater>But I know you are a huge Cathulu fan, right? So you were super, super excited by this?</v>
+
+00:02:09.540 --> 00:02:27.830
+<v Brian Tinsman>Yeah, right. I, I really wanted to be part of it because I've, I've loved the idea of these like mysterious beings and forces that are just like above the level of our, our dimension and, and inscrutable in their thinking.</v>
+
+00:02:29.220 --> 00:02:56.590
+<v Brian Tinsman>No humans will ever be able to comprehend what goes on in their world. And I know Brady had marked the Dean and a few of the other artists out there to do like a story world Bible and, and put the style guide together. I think it was one of the first times they had ever done that. And they had like a whole bunch of crazy experimental art that they came and showed off and got the entire team excited.</v>
+
+00:02:56.600 --> 00:02:59.860
+<v Mark Rosewater>About, OK, So what, what was your driving</v>
+
+00:02:59.930 --> 00:03:06.810
+<v Mark Rosewater>like? What was your vision of the design? What? What did you what, what sort of led everything that came after it?</v>
+
+00:03:08.470 --> 00:03:21.500
+<v Brian Tinsman>So it, we, we did want to turn the mechanics on there in, in a new and fresh direction. And we had this really strong concept and I gotta say, I'm, I'm really pleased with how it turned out.</v>
+
+00:03:23.200 --> 00:03:44.510
+<v Brian Tinsman>It's, it's a standout, I think, in terms of delivering on the promise, right. We wanted to have a set that, in fact, I think it probably does count as the first battle cruiser magic experience, at least that was like deliberately created that way</v>
+
+00:03:46.910 --> 00:03:47.620
+<v Brian Tinsman>and.</v>
+
+00:03:48.030 --> 00:03:52.380
+<v Mark Rosewater>Do you want to find the battle cruiser means where you say battle cruiser? What do you mean? What do you mean by that?</v>
+
+00:03:52.770 --> 00:03:59.540
+<v Brian Tinsman>Yeah, so is there. It's a reference to StarCraft, and the pro players</v>
+
+00:04:00.830 --> 00:04:31.530
+<v Brian Tinsman>are super focused on efficiency and using the best, most efficient units in the game. But casual players, a lot of times they just want to go build the biggest, most powerful units in the game and then throw them all together at the center and see them crash into each other. And it's Ken Nagle, I think kind of told the story of how him and his friends just, they get so, so much enjoyment out of doing that. And we kind of realized that there</v>
+
+00:04:31.600 --> 00:04:45.100
+<v Brian Tinsman>ever been a set deliberately created to make 8 eights and 1010s come out and be the right play, be good to play. And both in limited and in constructed like you just really</v>
+
+00:04:46.340 --> 00:04:57.380
+<v Brian Tinsman>never had a set that was focused around that. And the experience of resident resident, I think it, it delivered on that. So that's what I really remember about that.</v>
+
+00:04:59.450 --> 00:05:00.480
+<v Mark Rosewater>OK, so</v>
+
+00:05:02.100 --> 00:05:05.200
+<v Mark Rosewater>let's let's jump in and talk about some of the mechanics.</v>
+
+00:05:06.910 --> 00:05:15.600
+<v Mark Rosewater>So why don't we start with Annihilator since that is the most closely tied to the Eldrazi. So we're we're an Annihilator come from.</v>
+
+00:05:17.150 --> 00:05:46.550
+<v Brian Tinsman>So we were talking about how these Eldrazi are going to be different and distinct. And it was Aaron's Forsyth just like kind of casually mentioned it in a meeting. And he and he even said we should we should call this Annihilator or something like that. That's just like super aggressive and scary. And I kind of heard that and looked around the room and said, damn that I want that. Yeah, yeah.</v>
+
+00:05:47.820 --> 00:06:17.990
+<v Brian Tinsman>And and we we put it that up on the white board along with quite a few other ideas and everything else was kind of crossed off the list pretty quickly. And the the great thing about Annihilator is like traditionally the the big creature mechanic has trample and, and I later plays kind of differently and it sort of gives you a few chances while you're you're permanence and in your lands are being eaten by these</v>
+
+00:06:18.610 --> 00:06:45.530
+<v Brian Tinsman>creatures. It gives you some chances to try and hunt for the pacifism or some removal or some some way out. And like occasionally you're going to find it and you're gonna be left with only a few resources left on the board in this desperate situation. And so those are super memorable moments when they when they happen. And that same kind of thing doesn't really happen so much with with trample. So Annihilator turned out to be</v>
+
+00:06:46.270 --> 00:06:49.160
+<v Brian Tinsman>really good for like, creating those dramatic moments.</v>
+
+00:06:49.570 --> 00:06:53.400
+<v Mark Rosewater>And it was very big. I mean, one of the things I know you wanted to do was</v>
+
+00:06:55.300 --> 00:07:05.040
+<v Mark Rosewater>like part of part of the battle cruiser idea was these weren't just little tiny things, they were just huge, gigantic, like large scale things were going on and big things were happening.</v>
+
+00:07:07.570 --> 00:07:15.300
+<v Mark Rosewater>And I, I think Annihilator definitely falls into that. Like just, it feels like this creature attacks and just things fall in its wake as it attacks.</v>
+
+00:07:16.080 --> 00:07:23.120
+<v Brian Tinsman>Yeah, what? What, what are my principles in game design is to leave people with</v>
+
+00:07:24.890 --> 00:07:45.400
+<v Brian Tinsman>an emotional experience and memory, a moment that just sticks out in their minds. And so if you can create an exciting moment or a piece of drama that's never happened before, you've, you've done a good job as a as a designer. And so like a lot of these mechanics are trying to set up like a big epic turn or</v>
+
+00:07:46.300 --> 00:07:58.030
+<v Brian Tinsman>a last minute save or, or something that just like when you are driving home from the game that night, you're you're talking to someone and going like, ohh, man, I can't believe that happened right. We</v>
+
+00:07:59.600 --> 00:08:01.630
+<v Brian Tinsman>that's where a lot of these mechanics are headed.</v>
+
+00:08:02.680 --> 00:08:12.250
+<v Mark Rosewater>OK, so another big player, this one required. Nowadays we do a lot of frame changes. That is not something we did a lot in the time, although</v>
+
+00:08:13.540 --> 00:08:25.770
+<v Mark Rosewater>not only the Eldrazi themselves require reframe change. We'll get to that in a second. But like they'll draws you look different. We had to make a new frame, but we also did level up. So we'll talk a little bit about level up. Where did level up come from?</v>
+
+00:08:27.030 --> 00:08:45.590
+<v Brian Tinsman>Yeah, Level Up came from this idea that we want to make big creatures smash into each other and and make it correct to to have 888 and 10 tens fighting. And we're sort of like, OK, we got the Eldrazi, but how can we</v>
+
+00:08:46.630 --> 00:09:03.050
+<v Brian Tinsman>pump up the, the other creatures in this set and, and give them an epic experience, especially when we're providing all these tools to kind of slow down the early game, make make it safe to ramp your mana for a bit. And then on turn</v>
+
+00:09:03.730 --> 00:09:28.950
+<v Brian Tinsman>789, you've got access to a ton of mana. Alright, what can you do with it? What can you pour into it? And so level up was like kind of mechanically a way to pour in all this manner if you're not playing Eldrazi. And we had a theme of auras and, and, and making your, your little, your little humanoids be able to fight the big guys as.</v>
+
+00:09:28.960 --> 00:09:33.960
+<v Mark Rosewater>Well, I realized I did not explain it quickly as I introduced concepts I should explain to the audience who might know them.</v>
+
+00:09:34.070 --> 00:09:55.550
+<v Mark Rosewater>Annihilate is a mechanic that when you attack, it has a number. Your opponent has to sacrifice that many creatures, whatever the number is a society, that many permanence. And then level up was mechanic where you could pay mana and the the creature had three different sort of text boxes and power toughness CES and you could sort of upgrade the creature by spending mana.</v>
+
+00:09:57.250 --> 00:09:58.010
+<v Brian Tinsman>Right, right.</v>
+
+00:09:59.030 --> 00:09:59.330
+<v Mark Rosewater>And.</v>
+
+00:09:59.340 --> 00:10:01.980
+<v Brian Tinsman>I'm jumping back. Jumping, yeah.</v>
+
+00:10:02.610 --> 00:10:13.420
+<v Mark Rosewater>Real quickly, just because the the Magic historian me has to bring something up. So the the there's a card that inspired this mechanic, which you designed back in Even Tide,</v>
+
+00:10:14.570 --> 00:10:44.440
+<v Mark Rosewater>which was called figure of destiny. Ohh, yeah. And that was a card. So for it was a it was a hybrid set. So it had hybrid red white mana. So for one hybrid mana, all this is red white. You made a 11 and then you spend one more red hybrid man. I became a Tutu and then you spent three more hybrid man. I became A4 four and he spent six more men and became an 88 flying first strike. And so like it kept it. It was the early version of what this mechanic would be, although it didn't have all the frame changes and stuff. And then?</v>
+
+00:10:44.520 --> 00:11:06.250
+<v Brian Tinsman>That's exactly right. And and that card was using creature type to detect whether it was ready to go to the next stage or not, which was kind of like a fun different what use of creature type. And then the level of mechanic was just using a frame change of of you know, the level 1, level 2, Level 3 and how many counters had been</v>
+
+00:11:06.940 --> 00:11:07.870
+<v Brian Tinsman>or not.</v>
+
+00:11:08.940 --> 00:11:13.170
+<v Brian Tinsman>It was using three different text boxes to add abilities onto it. I should.</v>
+
+00:11:13.180 --> 00:11:29.370
+<v Mark Rosewater>Say, right, the way it worked is you would have the level of ability which told you how much man you had to spend, and then it would give you at this level, here's your stats at this level, here's your staff. And so different ones would change a different amount. So how much money you have to spend would change and stuff.</v>
+
+00:11:31.220 --> 00:12:01.050
+<v Brian Tinsman>And I, I was very interested in exploring what we could do to the card frame and to help take the gameplay in different directions. And I, I spent a long time kind of shopping around different layouts that different versions of level up to see if people would like intuitively play it correctly just by looking at it and understanding it. And I think we ended up sort of on the edge of where that's a good idea or not.</v>
+
+00:12:01.120 --> 00:12:10.020
+<v Brian Tinsman>And it's good. I mean, it's good that we found the edge, right. And I don't, I don't think it was quite the right way to do it, but we were pushing the.</v>
+
+00:12:10.030 --> 00:12:29.460
+<v Mark Rosewater>Boundaries So so here's a little a little factor for the audience from behind the scenes. Originally, I think your first version of it went up and not down. So your original ability was the bottom number and then you would level up. You literally would go up as you got got it. And that confused people. They kept thinking the bottom right one was the the power when you cast it.</v>
+
+00:12:30.610 --> 00:12:31.760
+<v Brian Tinsman>Yeah, yeah.</v>
+
+00:12:31.830 --> 00:12:35.140
+<v Mark Rosewater>I'm sorry, the reverse they they thought the highest opponent, the one when you cast it. So,</v>
+
+00:12:36.580 --> 00:12:42.000
+<v Mark Rosewater>but I know for your testing you learned that like going up confused people, so you went down rather than up.</v>
+
+00:12:42.840 --> 00:12:43.330
+<v Brian Tinsman>Right.</v>
+
+00:12:44.350 --> 00:13:01.980
+<v Mark Rosewater>Now the other frame change, that's why I bring this up. The Eldrazi required a frame change because you introduced colorless cards like Magic had artifacts, obviously, so you could you could use generic mana to cast an artifact. But for the first time, Rizzo Drizzy says.</v>
+
+00:13:02.700 --> 00:13:06.910
+<v Mark Rosewater>I'm not a color, but I'm not an artifact. So do you remember where that came from?</v>
+
+00:13:07.780 --> 00:13:34.530
+<v Brian Tinsman>Yeah, it was sort of an attempt to make them different. Like they don't play by the normal rules that that humans understand and they can be everything and nothing all all at once. And we also give them a transparent frame to kind of make them different. And you get to see like little tidbits of the art. It was like kind of an early exploration of of full art and with semi transparent frames.</v>
+
+00:13:35.510 --> 00:13:42.850
+<v Mark Rosewater>Yeah, it was a, I mean, we later would do that. Planeswalkers kind of do that now. But it definitely, yeah, it was</v>
+
+00:13:43.780 --> 00:14:04.770
+<v Mark Rosewater>this, this, this like back in the day, just so people aren't aware, nowadays we make new frames all the time. That's not that's not a thing that magic is afraid to do. But back in the time back at when rising rising came out, we just didn't do a lot of frames. And this, this definitely introduced a bunch of frames and some bold frames, especially like the level up frame. That's a different looking frame. So that's.</v>
+
+00:14:04.780 --> 00:14:13.590
+<v Brian Tinsman>One thing that I spent a good amount of time arguing to try and do some new and different stuff with the card frames, and I'm glad that I did</v>
+
+00:14:13.720 --> 00:14:24.760
+<v Brian Tinsman>because it it gave it a different, different fresh experience. And, and you know what we're talking about colossal draws. Maybe it's a good time to talk about the the three Titans.</v>
+
+00:14:26.340 --> 00:14:52.510
+<v Brian Tinsman>OK, cool, cool. The Lack and Ulamog. And I'm super happy that we did those. You know, we, we sort of wanted that. We we knew we wanted to have some big legendary monsters to represent the El Drazi, but we ended up amping them up really high in terms of their abilities and how big they were and how powerful they were.</v>
+
+00:14:53.240 --> 00:15:05.150
+<v Brian Tinsman>Ulamog and Kozilek have Annihilator for Americold has Annihilator 6 and took and takes you extra turn when you when you play him or her</v>
+
+00:15:06.630 --> 00:15:30.210
+<v Brian Tinsman>is it was just ridiculous. It was ridiculous at the time and it was very, very memorable. If if people remember the set for anything they remember. I think for those 3 Eldrazi Titans and and there's still there's still play. They're still sought after today and seeing those stomp around in all the formats made people really pay attention to this set.</v>
+
+00:15:31.120 --> 00:15:42.970
+<v Mark Rosewater>Yeah, it's one of the things that really does is when you first open it up, it's just, it is so loudly something you're not used to. And we do that from time to time. But it was one of the early sets that really like</v>
+
+00:15:43.660 --> 00:15:47.290
+<v Mark Rosewater>you, right? You would have, I think we had a common 77. Is that right?</v>
+
+00:15:49.660 --> 00:16:09.370
+<v Mark Rosewater>And like that's just not something that you ever see, right? Like normally in Magic we you cut off how big something can be at common. I think I may maybe like blue gets blue gets some giant serpent or something and green would have something. But the idea of a just a generic 7/7 that anybody can play, that is not something you saw.</v>
+
+00:16:10.840 --> 00:16:18.610
+<v Brian Tinsman>Right, right. And, and we made it actually in limited, we made it correct to play 8 men, 8 eights.</v>
+
+00:16:20.040 --> 00:16:28.130
+<v Brian Tinsman>And it was hard to get people to switch their thinking over because everybody kind of assumed that that has to be bad because it always had been bad in the past.</v>
+
+00:16:29.250 --> 00:16:38.330
+<v Mark Rosewater>Yeah, it's funny. Here's a quick. Here's my one development story. My one development story is what I'm trying to which the creature was. So there was a common creature,</v>
+
+00:16:39.110 --> 00:16:48.090
+<v Mark Rosewater>oh oh, Ulamog's Crusher. So Ulamog's Crusher is an 88, Generic 8, manner 88, and there's Annihilator 2.</v>
+
+00:16:48.740 --> 00:16:56.430
+<v Mark Rosewater>And what happened was we people weren't attacking with it. It's a very powerful card, but people just were not attacking with it.</v>
+
+00:16:57.460 --> 00:17:14.450
+<v Mark Rosewater>But no matter what we could do, we just weren't getting people to attack with it. It was an 88 Annihilator 2, and there's nobody would attack with it. So we finally put on it. It must attack each turn, so that player wouldn't have any choice but to attack with it. And then once they did that, they learned, oh, this is really good. I should be attacking with these things.</v>
+
+00:17:15.190 --> 00:17:16.140
+<v Mark Rosewater>So that was a</v>
+
+00:17:17.920 --> 00:17:24.390
+<v Mark Rosewater>oh, OK, so there's some other mechanics I wanna hit before, so let's talk rebound.</v>
+
+00:17:25.110 --> 00:17:38.750
+<v Mark Rosewater>Where did Rebound come from? So for the audience real quick, Rebound says if you cast a spell from your hand, exhale it as a resolved at the beginning of your next upkeep, you may cast this card from exile without paying its mana cost. So it basically sort of did it twice.</v>
+
+00:17:40.500 --> 00:18:10.480
+<v Brian Tinsman>Yeah, you play the spell and then you get a free copy of it on your next turn. And I think this came from this idea that we wanted to make an experience where the early game you could kind of turtle up and be safe. And then once you got to the, you know, turn 7 or 8 or whatever, it's time for the game to start to come to start ending and, and big epic battles to happen. We wanted</v>
+
+00:18:10.560 --> 00:18:11.180
+<v Brian Tinsman>2</v>
+
+00:18:12.600 --> 00:18:17.080
+<v Brian Tinsman>make a huge an epic turn. And so once you</v>
+
+00:18:18.130 --> 00:18:33.260
+<v Brian Tinsman>get your big fighters, your big creatures out on the board and you can start having these free effects kick in to make that turn bigger, better, more powerful when you're going to go to just attack your your opponent.</v>
+
+00:18:33.810 --> 00:18:50.660
+<v Mark Rosewater>Another thing I assume is a lot of your other mechanics were very permanent based, like annihilated by definition only goes in creatures and level up I think only when on creatures. So like we needed you needed a spell mechanic. So there's also served the role of going on instants and sorceries.</v>
+
+00:18:51.190 --> 00:18:51.590
+<v Brian Tinsman>Hmm,</v>
+
+00:18:52.440 --> 00:18:52.720
+<v Brian Tinsman>yeah.</v>
+
+00:18:53.420 --> 00:18:58.780
+<v Mark Rosewater>OK the last named mechanic was totem armor. So let me</v>
+
+00:19:00.330 --> 00:19:13.430
+<v Mark Rosewater>here let me read at a totem armor card for everybody. So totem armor if enchanted creature would be destroyed, instead remove all damage from it and destroy this aura. So it was an aura mechanic when an auras.</v>
+
+00:19:15.120 --> 00:19:44.120
+<v Brian Tinsman>Right. And there there's kind of an age-old problem of creature enchantments that you get card disadvantage when the creature that it's on is killed. You just got automatically 2 for one. And over the time we were trying to solve that with things like equipment. And you and I were both on the Mirrodin design team with that, where we discussed this this issue quite a bit when we created equipment there.</v>
+
+00:19:44.970 --> 00:19:53.200
+<v Brian Tinsman>And this is we knew that again, that we wanted to have the kind of like the, the humanoid, the, the non Eldrazi</v>
+
+00:19:54.490 --> 00:20:24.360
+<v Brian Tinsman>able to have a good fight with the 8 eights that are that we're forcing you to attack with. And so totem armor is both a way to fight against that card disadvantage. It's a way to pump your, your little guys up so that they're able to fight against the big guys. And it, it also creates those moments where you have a second chance, right? Your guy should have gotten killed instead the totem armor falls off.</v>
+
+00:20:24.490 --> 00:20:39.300
+<v Brian Tinsman>Be saved. And now it's possible this that in that battle, everyone was killed except the guy who was received by your your boar Umbra. And now he's going to go in and do the last couple of points of damage all on his own. And what an epic moment.</v>
+
+00:20:40.750 --> 00:20:50.510
+<v Mark Rosewater>Yeah, I mean, a lot of Rise of the Drives. He really was like I said that your vision was we want to get to these giant, you know, epic battles and what can we do to get there.</v>
+
+00:20:51.930 --> 00:21:10.360
+<v Mark Rosewater>I know one of the challenges on the development side of things, so that's the team I was on is making it. So you got to the point where you could do that. There was a lot of things we added. I mean, you had done a lot in design and we had to sort of do more to reinforce that stuff. But like, there's a lot of how do you slow the game down so it doesn't end before you can play your 77 or 88?</v>
+
+00:21:11.550 --> 00:21:13.670
+<v Brian Tinsman>Yeah. And it's funny because</v>
+
+00:21:14.480 --> 00:21:33.830
+<v Brian Tinsman>this is sort of similar, like Commander wasn't super popular at the time. That was popular as it is today. But in Commander you see a lot of people kind of spend early turns ramping and it doesn't reward like fast aggressive attacking most of the time. And then you start playing huge game ending.</v>
+
+00:21:33.840 --> 00:21:35.330
+<v Mark Rosewater>Spells towards.</v>
+
+00:21:35.400 --> 00:21:44.590
+<v Brian Tinsman>The the end of the game. And that's the experience we're trying to create, trying to create here and without without knowing it. And then</v>
+
+00:21:45.770 --> 00:22:11.310
+<v Brian Tinsman>the the Eldrazi themselves became quite good in commander. And we also should touch on the fact that the three Titans reshuffle themselves whenever they go in the graveyard. And and not only we just reshuffle themselves, they reshuffle your entire graveyard back into your library, including themselves, which made them like perfect against mill strategies.</v>
+
+00:22:11.590 --> 00:22:13.270
+<v Mark Rosewater>So do you remember why we did that?</v>
+
+00:22:14.300 --> 00:22:24.730
+<v Brian Tinsman>I mean originally it was because it was perceived they would be too strong in Reanimator, but we had done that mechanic before. Where</v>
+
+00:22:26.280 --> 00:22:30.110
+<v Brian Tinsman>anti reanimator mechanic was to for the card to reshuffle itself,</v>
+
+00:22:30.880 --> 00:22:34.110
+<v Brian Tinsman>but I don't think we had done reshuffle your entire graveyard back.</v>
+
+00:22:35.000 --> 00:22:39.550
+<v Mark Rosewater>I'm just, do you remember why? Why didn't you graveyard? Did you have any memory of why that choice was made?</v>
+
+00:22:41.100 --> 00:22:52.530
+<v Brian Tinsman>I think Matt Place on the development team was pushing for that and I assume he had some devious anti mill</v>
+
+00:22:54.100 --> 00:22:55.030
+<v Brian Tinsman>agenda.</v>
+
+00:22:56.500 --> 00:23:04.970
+<v Brian Tinsman>But you know, we we played with it and we thought it was great and it it was different than what had been done before. So I was a fan of.</v>
+
+00:23:04.980 --> 00:23:22.700
+<v Mark Rosewater>It Yeah, it's funny. For many years, instead of making reanimation more expensive, we just put all this extra text on the big creatures to make them not reanimate table. And then finally we're like, why don't we just basically reanimate spells not quite as good, and then we can stop doing that on the big creatures. So, OK, So what else? Go ahead.</v>
+
+00:23:23.710 --> 00:23:37.660
+<v Brian Tinsman>Yeah, but but it ended up being kind of great, I think. I think it's it's quite fun to throw an Eldrazi Titan into almost any any deck for that can use it in like a commander type of game. Just as a surprise for the middle players.</v>
+
+00:23:39.040 --> 00:23:43.750
+<v Mark Rosewater>Yeah, as someone who loves milling, I definitely don't drive there a little bit. Ohh, curse you all.</v>
+
+00:23:43.760 --> 00:24:08.480
+<v Brian Tinsman>Right, right, right. And in case any of the Rules Committee out there are are listening, I'm I'm still a little salty that America was banned. We sort of had the idea that like if you play a 15 minute spell, you ought to be able to win the game. Come on. And I've never been on the receiving end of degenerate</v>
+
+00:24:08.560 --> 00:24:13.200
+<v Brian Tinsman>amber. Cool commander deck, but just</v>
+
+00:24:14.740 --> 00:24:17.170
+<v Brian Tinsman>do I ever get to appeal that decision?</v>
+
+00:24:18.650 --> 00:24:22.050
+<v Brian Tinsman>At some point we should we, we should try to appeal.</v>
+
+00:24:23.550 --> 00:24:33.360
+<v Mark Rosewater>OK, so my my question for you now is we went through all the mechanics, is there any sort of particular cards or themes, anything else that really you have fond memories of?</v>
+
+00:24:35.950 --> 00:24:38.740
+<v Brian Tinsman>Well, I got to touch on those Eldrazi Titans.</v>
+
+00:24:40.300 --> 00:24:57.860
+<v Brian Tinsman>I, you know, I looking at Emrakul, I remember reading some message board where people were like, try to think of the biggest, dumbest card you possibly could. The new card in Rizal, Drazi is even bigger and Dumber than that. And that was sort of like, ohh, yes, we did our job.</v>
+
+00:24:59.970 --> 00:25:06.670
+<v Mark Rosewater>Yeah, I remember, we remember in development we had a big talk about whether they're supposed to be into the battlefield effects or casts effects.</v>
+
+00:25:07.470 --> 00:25:13.860
+<v Mark Rosewater>And we ended up doing, I think we were just trying to make them a little bit stronger, so we did casts effects rather than enter the battlefield effects.</v>
+
+00:25:14.390 --> 00:25:21.450
+<v Brian Tinsman>Yeah. I mean, I think there's a good balancing decision because you've got to, you know,</v>
+
+00:25:22.760 --> 00:25:25.670
+<v Brian Tinsman>you can't abuse it by bouncing them and</v>
+
+00:25:26.670 --> 00:25:32.090
+<v Brian Tinsman>they're they're has entered the battlefield effects. They would have been a little more degenerate, but.</v>
+
+00:25:32.450 --> 00:25:33.400
+<v Mark Rosewater>Yeah, like I said.</v>
+
+00:25:33.410 --> 00:25:37.040
+<v Brian Tinsman>If you, if you get, if you get all drowsy, tighten on the board, you kind of deserve to start winning.</v>
+
+00:25:37.050 --> 00:25:46.080
+<v Mark Rosewater>Anyway, I also think one of the things is flickering and stuff could cause like it could get kind of generous flickering and that's another reason we did it. Yeah, exactly.</v>
+
+00:25:46.810 --> 00:25:53.680
+<v Brian Tinsman>I remember Eldrazi conscription, that's a fun aura, say 8 man aura that gives a creature plus 10 + 10 and annihilator.</v>
+
+00:25:53.690 --> 00:25:54.170
+<v Mark Rosewater>2.</v>
+
+00:25:56.580 --> 00:25:59.090
+<v Brian Tinsman>Ohh yeah, trample hand annihilator.</v>
+
+00:25:59.100 --> 00:26:00.380
+<v Mark Rosewater>Too, Yeah.</v>
+
+00:26:02.520 --> 00:26:04.170
+<v Brian Tinsman>It that that was</v>
+
+00:26:05.820 --> 00:26:14.510
+<v Brian Tinsman>I don't know if it still is like kind of like the best aura to use in terms of like play auras for free type of effects. And you know, there's,</v>
+
+00:26:15.310 --> 00:26:16.660
+<v Brian Tinsman>there's Ora fans.</v>
+
+00:26:16.730 --> 00:26:30.080
+<v Mark Rosewater>It was the first coalesce enchantment, by the way. We had obviously had, we had coalesced creatures and artifacts because they were artifacts, but we hadn't had a colorless enchantment. And so this was the first set to have coalesce enchantments.</v>
+
+00:26:30.760 --> 00:26:34.730
+<v Brian Tinsman>Yeah ohh we have not mentioned Eldrazi spawn Manor bots.</v>
+
+00:26:34.800 --> 00:26:37.810
+<v Mark Rosewater>OK, let's talk about Eldrazi spawn. So Eldrazi spawn</v>
+
+00:26:39.390 --> 00:26:51.630
+<v Mark Rosewater>a card that has them. They were little creatures I was at 01 Eldrazi spawn and they have the ability sacrifice this creature. Add one generic manager manifold or one color site 1 callous manner.</v>
+
+00:26:53.250 --> 00:27:08.020
+<v Brian Tinsman>Yeah, so that's a way to ramp mana without giving you permanent Manorama. And and you know, now the treasures have existed, they seem sort of archaic. But you know, there there's no such thing as treasures back then. And and so we said</v>
+
+00:27:10.220 --> 00:27:13.200
+<v Brian Tinsman>let's make them a little creatures. And that was nice too, because</v>
+
+00:27:14.450 --> 00:27:31.840
+<v Brian Tinsman>in case somebody was playing like an aggressive attack deck and and you needed a while to ramp up your mana, you could use them as chump blockers. And kind of they, they made you feel safe, like you had at least a couple more turns to get out your big stuff.</v>
+
+00:27:33.420 --> 00:27:49.130
+<v Brian Tinsman>And we had cars that would make two or three of them at a time too. And they could really take you like from turns, you know, 6 now to 9 manner in one turn, put out something giant and then and then keep going so.</v>
+
+00:27:51.100 --> 00:27:51.740
+<v Mark Rosewater>Yeah, it's funny.</v>
+
+00:27:51.750 --> 00:27:53.170
+<v Brian Tinsman>Yeah, I thought played great.</v>
+
+00:27:53.220 --> 00:27:54.910
+<v Mark Rosewater>They they did. They did. They were cool</v>
+
+00:27:56.300 --> 00:28:02.620
+<v Mark Rosewater>and like I said, that they're sort of the precursor to treasures. They maybe treasurer wouldn't have existed if not for the Eldrazi spawn.</v>
+
+00:28:03.460 --> 00:28:14.560
+<v Brian Tinsman>Mm-hmm. Yeah, that's right. And and I remember they they caught on, they were quite popular in R&amp;D in the pit when they the set started getting play tested.</v>
+
+00:28:15.850 --> 00:28:19.040
+<v Mark Rosewater>So any any other fond memories of the set?</v>
+
+00:28:21.540 --> 00:28:22.210
+<v Brian Tinsman>Umm,</v>
+
+00:28:23.490 --> 00:28:25.830
+<v Brian Tinsman>not of this world was a</v>
+
+00:28:27.680 --> 00:28:36.670
+<v Brian Tinsman>counterspell against anybody that tried to mess with your Eldrazi. So that was, that was, you know, a memorable,</v>
+
+00:28:38.310 --> 00:28:39.980
+<v Brian Tinsman>colorless instant.</v>
+
+00:28:40.030 --> 00:28:40.540
+<v Mark Rosewater>Yeah.</v>
+
+00:28:40.550 --> 00:28:48.030
+<v Brian Tinsman>It was it. It was actually a tribal cart type, which wasn't something that we had</v>
+
+00:28:48.740 --> 00:28:49.280
+<v Brian Tinsman>we had done.</v>
+
+00:28:49.290 --> 00:29:02.090
+<v Mark Rosewater>Much. Well, yeah, we had done Laura went, introduced the tribal card type and then we really didn't use it that much, but we decided to use it for they all draws so that we mechanically could tie the spells and other things to the creatures.</v>
+
+00:29:02.810 --> 00:29:03.220
+<v Brian Tinsman>Hmm</v>
+
+00:29:06.870 --> 00:29:30.730
+<v Brian Tinsman>yeah oh and of course all is dust. That's another treble treble. While we're on the topic of tribal sorceries and instants, that's that's a tribal sorcery. Eldrazi Collis 7 mana each player sacrifices all colored permanents he or she controls. That was like a huge statement that</v>
+
+00:29:31.450 --> 00:29:35.100
+<v Brian Tinsman>these, these Eldrazi is serious. They're going to eat everything. That</v>
+
+00:29:36.830 --> 00:29:38.690
+<v Brian Tinsman>is the normal world.</v>
+
+00:29:40.380 --> 00:30:10.470
+<v Mark Rosewater>Yeah, So this so just for a little history buff for people, a little history knowledge, this set went on to be really among the enfranchised drafting crowd, one of the all time favorites. This is when you ask people like old time drafters, what is your favorite set to draft? This is one that comes up a lot. It is different. Like one of the things about this that was I know beginners were a little overwhelmed because it just you didn't know what to do. But once you understood what was going on,</v>
+
+00:30:10.540 --> 00:30:15.500
+<v Mark Rosewater>it was a really elaborate there's it was a very interesting set to draft once you understood what was going on.</v>
+
+00:30:16.220 --> 00:30:16.630
+<v Brian Tinsman>Hmm,</v>
+
+00:30:17.620 --> 00:30:30.300
+<v Brian Tinsman>Yeah, I, I, I feel like I was very lucky you get to work on this set because we had I more freedom than we had had with most sets on average. I feel like there's sort of like a</v>
+
+00:30:31.050 --> 00:30:38.430
+<v Brian Tinsman>of a reactive thing that happened at least back then when you know if you.</v>
+
+00:30:38.440 --> 00:30:39.410
+<v Mark Rosewater>Really push the boundaries.</v>
+
+00:30:39.420 --> 00:30:55.580
+<v Brian Tinsman>In one set and it was perceived as being, you know, popular or unpopular the next years worth of sets or the next two years with the sets would be don't push the boundaries. You know, don't, don't do anything crazy and weird. And then</v>
+
+00:30:56.590 --> 00:31:11.480
+<v Brian Tinsman>a couple years after that, ohh, we've played it safe. Now we can do something crazy and weird. And so this happened to be a on like one of the up cycles when we had more freedom to let's try some new card frames, let's try some new strategies that people may not be familiar with.</v>
+
+00:31:13.490 --> 00:31:15.640
+<v Brian Tinsman>So it it worked out great.</v>
+
+00:31:15.970 --> 00:31:36.650
+<v Mark Rosewater>And it's funny when I sort of think of your legacy as a Magic designer you were kind of known for. You like to push boundaries, you like to be very bold. And to me, Rise of the Eldrazi is kind of like your signature set. Nothing is more a Brian Tinsman set than Rise of the Eldrazi because it it is bold. You don't miss what's going on. It doesn't goof around.</v>
+
+00:31:37.880 --> 00:31:44.590
+<v Brian Tinsman>Ohh, thanks, I I'll, I'll gladly take that. I think I, I think it's great.</v>
+
+00:31:45.930 --> 00:31:51.740
+<v Mark Rosewater>So anyway I I can see my desk here so any final thoughts on Rizal Drazi before I get to work?</v>
+
+00:31:53.600 --> 00:32:20.830
+<v Brian Tinsman>Yeah, I, I hope that Eldrazi, you know, they're, they're an epic villain and I, I hope they come back. I hope they're popular. I hope that people who listen to this, you know, mention them in social media so they'll come back again another time. They they've been back once, but I think I hope their time comes again. So they, they, they're popular, they're amazing, they're fun to play with, so.</v>
+
+00:32:21.610 --> 00:32:25.960
+<v Mark Rosewater>Yes, there, there, there, definitely there. That they're one of Magic's big villains. So</v>
+
+00:32:26.710 --> 00:32:29.820
+<v Mark Rosewater>right now America is hiding it off in the moon on industrial. But</v>
+
+00:32:30.550 --> 00:32:32.440
+<v Mark Rosewater>one day, Maybe one day.</v>
+
+00:32:33.700 --> 00:32:35.600
+<v Brian Tinsman>Put them somewhere on the list, I hope.</v>
+
+00:32:36.780 --> 00:32:43.800
+<v Mark Rosewater>But anyway, I want to thank you, Brian. So it's, it's always fun to share stories of, of sets going by and</v>
+
+00:32:44.480 --> 00:32:50.620
+<v Mark Rosewater>it's not often I can, I can think back to my, my developing days. So that's fun to start talking about.</v>
+
+00:32:50.680 --> 00:32:58.760
+<v Brian Tinsman>Yeah, I, I'd love talking about this stuff too. You, you have an ability to remember things that were said in meetings 15 years ago. And I'm sort of like, ohh, yeah. I.</v>
+
+00:32:58.770 --> 00:32:59.650
+<v Mark Rosewater>Guess I do remember.</v>
+
+00:32:59.660 --> 00:33:03.290
+<v Brian Tinsman>That and somehow that's all still stuck in your head so.</v>
+
+00:33:03.360 --> 00:33:15.370
+<v Mark Rosewater>Well, one of the funny, one of the funny things is because I constantly talk about magic all the time. So I, I keep telling the stories again and again. And then I'll interview people who like, look, I haven't thought about it and you know, 10/15/20 years. And they're like,</v>
+
+00:33:15.460 --> 00:33:21.080
+<v Mark Rosewater>let me think back, you know, And so, but it's fun. I enjoy reminiscing. So thank you for joining me today.</v>
+
+00:33:21.990 --> 00:33:24.340
+<v Brian Tinsman>Alright, great talking to you, Mark. Thanks everybody.</v>
+
+00:33:24.390 --> 00:33:33.380
+<v Mark Rosewater>So guys, I'm at my desk. So we all know that means that means instead of talking Magic, it's time for me to be making Magic. So thank you, everybody, and thank you, Brian for joining us.</v>
+
+00:33:34.530 --> 00:33:35.760
+<v Brian Tinsman>Thanks, Mark. Thanks everybody.</v>
+
+00:33:35.830 --> 00:33:38.630
+<v Mark Rosewater>And I'll see you all next time. Bye bye.</v>

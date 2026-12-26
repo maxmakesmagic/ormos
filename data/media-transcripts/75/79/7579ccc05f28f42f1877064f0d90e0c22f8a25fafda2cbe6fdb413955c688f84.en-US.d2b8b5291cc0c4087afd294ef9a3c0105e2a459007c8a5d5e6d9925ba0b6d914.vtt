@@ -1,0 +1,574 @@
+WEBVTT
+
+00:00:01.090 --> 00:00:21.610
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been having different various R&amp;D folk of present and past to come talk about sets. And here's something I've never done before, talk about the new set with somebody. So I have brought on Ari Nieh. So, Ari, hi.</v>
+
+00:00:22.450 --> 00:00:23.720
+<v Ari Nieh>Hi, Mark, How are you today?</v>
+
+00:00:23.770 --> 00:00:29.960
+<v Mark Rosewater>So we're gonna talk Strixhaven today. So this was the very first set you worked on, correct?</v>
+
+00:00:30.270 --> 00:00:31.000
+<v Ari Nieh>Yes, that is.</v>
+
+00:00:31.010 --> 00:00:33.430
+<v Mark Rosewater>Correct not, but not the first one to come out right.</v>
+
+00:00:34.320 --> 00:00:52.190
+<v Ari Nieh>No, I was, I was on teams for, for sets that have come out before, like I was on Kaldheim, I was on M21. But when I walked into the building and you, you know, got pulled into meetings to start designing stuff like Strix Haven was the first meeting, the first set that I was working on.</v>
+
+00:00:52.420 --> 00:01:00.560
+<v Mark Rosewater>OK. So and you were on, we started on exploratory. So you were on the exploratory design team, you were on the vision design team, you were on the set design team, right? You were.</v>
+
+00:01:01.250 --> 00:01:02.540
+<v Ari Nieh>I was on set just for a.</v>
+
+00:01:02.550 --> 00:01:05.420
+<v Mark Rosewater>Little different OK OK so let's.</v>
+
+00:01:05.650 --> 00:01:07.480
+<v Ari Nieh>All of vision and most of exploratory.</v>
+
+00:01:07.550 --> 00:01:15.120
+<v Mark Rosewater>Bring go way back to the very beginning. So what is your memory of the very beginning of Strixhaven? It's called fencing in design.</v>
+
+00:01:15.830 --> 00:01:41.710
+<v Ari Nieh>Right. So we knew it was going to be opposite color enemy color schools, like 5 schools manage factions within a university. We knew it was going to be a instant and sorcery themed set because that was something people have been asking for for a long time. And it fit the creative really well to have a wizard university that's about instance and sorceries. We knew we wanted these opposite the enemy color factions to be</v>
+
+00:01:42.330 --> 00:02:04.910
+<v Ari Nieh>based on the conflict instead of on the overlap, so that they were going to be pretty, pretty different from the corresponding Ravnica guilds. Because you know what, what's the point in like doing a A5 factions of two colors each if they act exactly like the Ravnica kills them, setting it on a new world, you're, you know, you're not getting as much excitement and novelty out of that. But we didn't know</v>
+
+00:02:05.660 --> 00:02:24.340
+<v Ari Nieh>what the actual mechanics of the set were at all. So that that was one of the big things we didn't exploratory was like try a million different spell mechanics. And also we tried to like nail down, OK, what are the five colleges? What do they study in each college? What is the like mechanical theme of each college?</v>
+
+00:02:26.960 --> 00:02:28.510
+<v Ari Nieh>So that was that was what?</v>
+
+00:02:28.520 --> 00:02:29.290
+<v Mark Rosewater>Is your memory.</v>
+
+00:02:29.300 --> 00:02:30.250
+<v Ari Nieh>During exploratory.</v>
+
+00:02:30.260 --> 00:02:38.330
+<v Mark Rosewater>So I've shared I have podcast where I shared my version of how we made the colleges. I'm curious to get your take on what is your memory of how they came together?</v>
+
+00:02:40.830 --> 00:02:51.920
+<v Ari Nieh>You know, I was looking through sort of our old, our old notes on from the meetings and things like that and they came together sort of at different speeds, right? Like I think we decided</v>
+
+00:02:53.870 --> 00:02:54.960
+<v Ari Nieh>I'm trying to remember</v>
+
+00:02:55.880 --> 00:03:04.270
+<v Ari Nieh>which which ones were immediately the right thing and which ones were not. I know white, black and blue. Green took a little longer.</v>
+
+00:03:06.020 --> 00:03:16.670
+<v Ari Nieh>Red blue being elemental magic, we knew like basically right from the start. It was like, yeah, definitely the red blue people do elemental magic, but we had them on physical sciences instead of art for a while</v>
+
+00:03:17.440 --> 00:03:19.850
+<v Ari Nieh>before they turned into art nerds.</v>
+
+00:03:21.630 --> 00:03:39.350
+<v Ari Nieh>And I think that that was like a ohh. The is it are basically doing blue stuff but in a red way. What if we flip that and we do red stuff but in a blue way, right? What if we have artists, but they do it in this really refined and and like studious and careful way. And that's what the primary can be.</v>
+
+00:03:40.630 --> 00:03:41.330
+<v Ari Nieh>Umm,</v>
+
+00:03:43.570 --> 00:04:08.220
+<v Ari Nieh>black green, I don't remember exactly. I think we knew black Green was gonna be like Biological Sciences pretty early on, but I don't think we came up with the life game theme that early. We knew it was going to be about this, the the central conflict was going to be life versus death, right? So it was, it was clearly going to be sort of somewhere in that space. And we knew it had to stay off of Golgari, so we were going to avoid too much graveyard stuff.</v>
+
+00:04:09.200 --> 00:04:09.710
+<v Ari Nieh>Um,</v>
+
+00:04:11.350 --> 00:04:39.290
+<v Ari Nieh>yeah, blue-green being math came a little later. Like we tried a bunch of things for that. We were thinking about some kind of philosophy maybe because the conflict between blue and green is about real versus unreal. But eventually we came to this like Platonism versus formalism conflict in mathematics, right? This debate over is math created or is math discovered? Which felt like a very blue-green kind of debate.</v>
+
+00:04:40.820 --> 00:04:42.600
+<v Mark Rosewater>I have a Laurel. Where's your memories or hold?</v>
+
+00:04:44.560 --> 00:04:57.690
+<v Ari Nieh>I think originally we it was like a, it was gonna be like the military faction in some sense. Not military, like police, like Boros, but like history of warfare, things like that.</v>
+
+00:04:59.310 --> 00:05:02.340
+<v Ari Nieh>I don't remember when we came up with Laura Hold being</v>
+
+00:05:03.010 --> 00:05:06.290
+<v Ari Nieh>graveyard. We definitely did want it to be, I think</v>
+
+00:05:07.080 --> 00:05:11.530
+<v Ari Nieh>really mechanically distinct from from Boros and I think we were pretty successful there.</v>
+
+00:05:13.050 --> 00:05:15.820
+<v Ari Nieh>But when did we decide that it was history?</v>
+
+00:05:18.280 --> 00:05:20.310
+<v Ari Nieh>That one might have been history fairly</v>
+
+00:05:20.910 --> 00:05:21.920
+<v Ari Nieh>fairly early on.</v>
+
+00:05:21.930 --> 00:05:24.390
+<v Mark Rosewater>I think I think we were history pretty early on.</v>
+
+00:05:24.690 --> 00:05:26.600
+<v Ari Nieh>Yeah, I'd have to. I look back at our notes.</v>
+
+00:05:26.870 --> 00:05:45.940
+<v Mark Rosewater>Yeah, The thing that I remember is the conflict of chaos versus order. You know, the is very organization driven, people driven. And the idea of like red, white caring about society as a whole felt interesting because red and white are the the two colors that have the most connection to people, but in very different ways.</v>
+
+00:05:46.170 --> 00:05:50.830
+<v Ari Nieh>Yeah. I think we might have also been considering like a political science or</v>
+
+00:05:51.080 --> 00:06:02.190
+<v Ari Nieh>kind of kind of area of being the area of study that like that captured the question of like the competing philosophies of like anarchism versus authoritarianism for</v>
+
+00:06:03.090 --> 00:06:07.580
+<v Ari Nieh>for the Red white conflict. But yeah, it was always going to be that conflict.</v>
+
+00:06:07.650 --> 00:06:14.460
+<v Mark Rosewater>OK, so let's talk about exploratory you. I know you looked at the notes, So what are some things we didn't do but we tried?</v>
+
+00:06:14.790 --> 00:06:32.780
+<v Ari Nieh>We tried some wild stuff. So I think we knew fairly early on that what we were going to have something like magecraft. Like it didn't. It ended up being just magecraft, which was very simple and like we, you know, it could have been something weirder,</v>
+
+00:06:32.890 --> 00:06:37.240
+<v Ari Nieh>but we knew we were going to have some mechanic which cared about casting a bunch of instants and sorceries.</v>
+
+00:06:37.890 --> 00:06:54.910
+<v Ari Nieh>And so so then there was this question of how do we get the density of instants and sorceries in people's decks high enough that this is a viable thing? Because normally if you don't have enough creatures in your limited deck, you just kind of lose games randomly from not being able to do enough things,</v>
+
+00:06:55.750 --> 00:06:58.260
+<v Ari Nieh>not being able to be proactive and attack and things.</v>
+
+00:06:59.360 --> 00:07:02.800
+<v Ari Nieh>Uh, so we tried lots and lots of mechanics that let you</v>
+
+00:07:03.560 --> 00:07:13.090
+<v Ari Nieh>cast more instance in sorceries. I think one of the first ones that like maybe this was something that I was trying to push in my first week, there was</v>
+
+00:07:14.500 --> 00:07:21.150
+<v Ari Nieh>cards that would create token sorceries that you would put in your hand and could cast from your hand like a real card.</v>
+
+00:07:21.890 --> 00:07:22.300
+<v Ari Nieh>Umm,</v>
+
+00:07:24.050 --> 00:07:32.870
+<v Ari Nieh>that, that was one of the things we tried and I think that like it. And they had different effects depending on what color of mana you spent on them.</v>
+
+00:07:34.520 --> 00:07:38.900
+<v Ari Nieh>Another thing we tried that was pretty cool was</v>
+
+00:07:39.690 --> 00:08:12.100
+<v Ari Nieh>I, I, this might have been 1 of Georgio's mechanics. Was this a different kind of learning thing where like creatures had study counters on them and they would come in with a study counter and then you could tap them and remove a study counter to cast a spell, right? So if you had some pyromancy student that came in with the study counter, then you could tap it and remove a counter and paste Subbanna and it would cast Searing Spear and it would put an actual copy of the spell Searing Spear on the stack</v>
+
+00:08:12.220 --> 00:08:15.600
+<v Ari Nieh>and do three damage to something and also trigger your magecraft or whatever.</v>
+
+00:08:18.130 --> 00:08:19.230
+<v Ari Nieh>So that was pretty wild.</v>
+
+00:08:20.440 --> 00:08:45.820
+<v Mark Rosewater>Yeah, we later when we turned over the the set, we actually had something called scrolls that were artifact tokens that had spells embedded in them. And when you sacked them, you literally cast the spell that was inside them. And some came preloaded with existing magic spells and some you could like imprint spells on them to sort of save spells that I think that's an offshoot of some stuff you're talking about.</v>
+
+00:08:45.830 --> 00:08:50.210
+<v Ari Nieh>Yeah, This was, this is kind of an offshoot of. I mean, it's kind of an offshoot of both of those ideas in a way.</v>
+
+00:08:50.380 --> 00:08:56.460
+<v Ari Nieh>Yeah, 1 I, I remember like working with, with Donald Smith on</v>
+
+00:08:57.540 --> 00:09:27.140
+<v Ari Nieh>on the cycle that would like casts some really iconic instance or sorcery from the past, like by like they would make a scroll, right. And they all made the scroll under different conditions. And the cycle of spells was Armageddon was the white spell time walk was the blue spell, demonic tutor was the black spell, Wheel of Fortune was red. And then we're like, crap. There isn't a green spell that is anywhere near to being on the level with those</v>
+
+00:09:27.210 --> 00:09:38.100
+<v Ari Nieh>4. So we I think we went with glimpse of nature, but it was like, ohh, that's that's unfortunate. You know, there there's really no green sorcery or instant that that like is a big,</v>
+
+00:09:38.790 --> 00:09:39.140
+<v Ari Nieh>you know,</v>
+
+00:09:39.900 --> 00:09:43.010
+<v Ari Nieh>impact like that They're all enablers like cultivate and things so.</v>
+
+00:09:45.360 --> 00:09:48.390
+<v Mark Rosewater>OK so now here's something else I remember us doing.</v>
+
+00:09:49.710 --> 00:09:58.510
+<v Mark Rosewater>He also. So we messed around a bunch with how to make instant sorceries matter. I know we also messed around with some mechanics that we felt felt like school.</v>
+
+00:10:00.520 --> 00:10:01.080
+<v Ari Nieh>Yep.</v>
+
+00:10:01.580 --> 00:10:16.100
+<v Mark Rosewater>I know we were. So we had one mechanic where the creature had two abilities, but it didn't have them yet and you had to do something and then you would you would open up that ability and then now it has that activated ability.</v>
+
+00:10:17.140 --> 00:10:29.590
+<v Ari Nieh>Yes, so that was that was actually it was literal level up and but instead of spending mana, you just tapped the creature, right. And that that represented studying. It's like, Oh, I'm going to go to the library</v>
+
+00:10:29.740 --> 00:10:40.080
+<v Ari Nieh>and I tap and my my text box doesn't change because I didn't lift weights in the library. But now I have an activated ability where I could look or ping or something. And then I learned how to cast.</v>
+
+00:10:40.090 --> 00:10:46.380
+<v Mark Rosewater>Some, and it wasn't quite level up because you had two options and you could choose which one you wanted first.</v>
+
+00:10:48.060 --> 00:10:48.630
+<v Ari Nieh>Ohh was.</v>
+
+00:10:48.640 --> 00:11:17.270
+<v Mark Rosewater>It Yeah, yeah. So like for example, let's say you have a red creature and maybe it has an activation that tapped to do damage to something and as another activation that's like fire breathing or something. And then you could shoot, you could tap it and and learn what I learned about example, because there's mechanical learn, but you could study or whatever I think we actually called the study, you could study and then you could either get the tapping ability that the damage, or you could get the fire breathing ability and then it you could later studying it the other one, but you could do whatever you wanted.</v>
+
+00:11:18.770 --> 00:11:27.740
+<v Ari Nieh>Interesting, I don't remember that though. I vaguely remember something like that from a different team, but there there's so many mechanics that we tried like it all blurs together.</v>
+
+00:11:27.750 --> 00:11:47.380
+<v Mark Rosewater>Yeah, we, I mean, so that's the audience understand like the role of exploratory design is we're throwing spaghetti at the wall. We're the idea is we don't go deep on anything, we go wide. So we're just trying lots of different things and then envision we start committing to things and start making decisions and start going like down certain paths and go deeper</v>
+
+00:11:48.820 --> 00:11:55.370
+<v Mark Rosewater>and mechanics we're talking about, some of them were exploratory, some of them actually happened in vision, but we try a lot of different things and that</v>
+
+00:11:56.910 --> 00:12:06.120
+<v Mark Rosewater>like one of the things that I ask you this question are what you think what percentage of magic carbs made during the whole course of design. See print what percentage you think.</v>
+
+00:12:10.510 --> 00:12:11.400
+<v Ari Nieh>Over the whole.</v>
+
+00:12:11.410 --> 00:12:17.200
+<v Mark Rosewater>Course the whole course of design Of all the cards we make during the whole course of design, what percentage actually? See print.</v>
+
+00:12:17.470 --> 00:12:19.820
+<v Ari Nieh>I'd say about 15%.</v>
+
+00:12:19.990 --> 00:12:22.900
+<v Mark Rosewater>Wow, That's higher than I would guess. I would guess a little lower than that.</v>
+
+00:12:23.050 --> 00:12:23.800
+<v Ari Nieh>Yeah.</v>
+
+00:12:24.090 --> 00:12:28.550
+<v Mark Rosewater>I mean depends how you count because we also make cards that evolve over time. I'm sure how you count some of those.</v>
+
+00:12:28.590 --> 00:12:39.340
+<v Ari Nieh>Yeah, it's hard to say how you count, but if the question is like what percent of cards like that we're in the Vision design handoff get printed verbatim, I would say like 1%.</v>
+
+00:12:39.570 --> 00:13:09.470
+<v Mark Rosewater>Yeah, yeah. So I think 1 to 2% is more where I put the like of all the cards we make ones that actually end up giving me because we try a lot of different things and we do a lot of play tests and sort of exploratory. One of the ways we do exploratory or it's easier in non pandemic times. But normally what happens is people will come up with mechanic and then the, the designer who comes up with it, or maybe someone else came up with it, but they'll, we'll make decks and then we'll play Jacks and you know, you'll, you'll, you'll take a usually we have simple decks that are like, you know,</v>
+
+00:13:09.600 --> 00:13:38.550
+<v Mark Rosewater>corset cards. And then you make anywhere from like 6 to 8 of the new mechanic and throw them in. Yep, a little more depending on the mechanics sometimes, but, and then we play them and get a sense of how they play. And then there's three buckets in exploratory. It's this is good vision will see it. We don't have, we don't mess with it anymore. This is bad vision knows not to mess with it. You don't worry about it anymore. Or maybe we should look at this little more. And sometimes we'll, we'll play around these things to see if there's a, a tweak that makes it better. And sometimes we'll tweak mechanics some.</v>
+
+00:13:39.280 --> 00:13:39.460
+<v Ari Nieh>Yeah.</v>
+
+00:13:41.000 --> 00:13:46.400
+<v Mark Rosewater>OK. So do you have any memories from any stories from early early either exploratory early vision?</v>
+
+00:13:47.230 --> 00:14:05.870
+<v Ari Nieh>Yeah. So this is this is my favorite story, which is the very last day of exploratory design. We'd like spent a lot of exploratory design working on spell mechanics and a lot working on defining the colleges and deciding, OK, what are they study there? What kind of style of magic do they do? What's their central conflict? Etcetera.</v>
+
+00:14:07.250 --> 00:14:12.220
+<v Ari Nieh>And we had spent a whole lot of time on school tropes. So Mark was like, alright, for the last day,</v>
+
+00:14:13.180 --> 00:14:20.770
+<v Ari Nieh>try to think of, you know, things that deal with school schools and like we can make some decks with those and play test those.</v>
+
+00:14:22.090 --> 00:14:45.310
+<v Ari Nieh>Now, one of the people on this team was George Fan, who was working at Wizards at the time, the designer of Plants versus Zombies and Insane Aquarium and a lot of other really awesome sort of wacky games. And George has kind of a wacky streak. So the school deck that he brought was fish tribal</v>
+
+00:14:46.040 --> 00:14:54.590
+<v Ari Nieh>and it had a bunch of cards like tuna and mackerel and they would like cascade into other fish because they were schools of fish.</v>
+
+00:14:56.320 --> 00:15:06.670
+<v Ari Nieh>But if that did not end up making it into the set, but, you know, maybe maybe someday, you know, if we do an underwater world or something, we'll have we'll have some schools and we'll bust out those George Fan designs.</v>
+
+00:15:06.680 --> 00:15:09.290
+<v Mark Rosewater>When we visit the underwater school of RKS.</v>
+
+00:15:10.740 --> 00:15:15.050
+<v Ari Nieh>Yeah, like we've only visited the land schools. Like who knows what else is on the world?</v>
+
+00:15:15.100 --> 00:15:16.330
+<v Mark Rosewater>Right, the Air School can.</v>
+
+00:15:16.340 --> 00:15:20.170
+<v Ari Nieh>You see the big plane and we're only exploring this, you know, Strixhaven, so.</v>
+
+00:15:21.250 --> 00:15:46.560
+<v Mark Rosewater>Yeah, it was fun, George. George came to work at Wizard for a year, just as a sort of a bucket list thing he always wanted to do. In fact, he was going to work for six months and he had so much fun he stayed for another six months. But George was on the exploratory. So Exploratories, me, you and Sydney. Sydney Adams was exploratory and then Vision was me, you, George Yanni Skolnick went, went, went on to the set design. And I'm feeling one person.</v>
+
+00:15:48.090 --> 00:15:49.710
+<v Mark Rosewater>Andrew. Right, Andrew? Yeah,</v>
+
+00:15:50.470 --> 00:16:01.770
+<v Mark Rosewater>he was my strong second, Andrew, strong second. So that is the five of us in for the majority. I I think a few people rotate in and out at at the beginning and end maybe, but that was the main for the majority of it.</v>
+
+00:16:03.080 --> 00:16:14.060
+<v Mark Rosewater>So this was your first set you really worked on and the first set you had started. So from someone who played match with their whole life, what was it like sort of experiencing</v>
+
+00:16:15.400 --> 00:16:18.600
+<v Mark Rosewater>seeing a Magic set being formed from the from the very beginning?</v>
+
+00:16:20.280 --> 00:16:49.510
+<v Ari Nieh>I mean, it was really exciting because it's because exploratory design is very blue sky blank slate, like anything goes, right? So like I was allowed to try things that I knew perfectly well did not work in the rules of Magic and probably had pretty severe implications for the game, like token sorceries in your hands, right? Like putting tokens in your hands. Just not something Magic does, but like getting to play in that area and like try sort of really</v>
+
+00:16:49.590 --> 00:16:54.670
+<v Ari Nieh>outside the box things. And that was really, that was super fun.</v>
+
+00:16:57.780 --> 00:17:13.590
+<v Ari Nieh>I think I was vaguely aware that like, you know, of all the things that happened in early design, most of them never get used. And and that's just kind of OK, right? That's like part of the part of how the sausage is made. So that wasn't particularly</v>
+
+00:17:14.410 --> 00:17:16.140
+<v Ari Nieh>surprising to me,</v>
+
+00:17:18.370 --> 00:17:18.710
+<v Ari Nieh>but</v>
+
+00:17:19.850 --> 00:17:23.050
+<v Ari Nieh>yeah, it was. It was also really interesting, just like</v>
+
+00:17:23.840 --> 00:17:27.100
+<v Ari Nieh>how much play testing goes on, right? But like</v>
+
+00:17:28.090 --> 00:17:44.090
+<v Ari Nieh>where people think of design as making up cards and then like developers play test them sometime down the road, right? That like play testing happens after design and that's not really the case, right? Like that we're continuously play testing and iterating. Nothing goes in</v>
+
+00:17:44.710 --> 00:17:56.270
+<v Ari Nieh>that hasn't been tried out at some, you know, within a few weeks of it being come up with there, there's no like just make a bunch of cards and then later on we'll see if there are any fun to play with.</v>
+
+00:17:57.040 --> 00:18:01.440
+<v Mark Rosewater>In another very unique thing of the early part of the process is</v>
+
+00:18:02.090 --> 00:18:12.980
+<v Mark Rosewater>a lot of the later part of the process is refined, right? Is something exists and you're trying to make it better, but the early part isn't refined as much as is what is it? What is the thing in the first place?</v>
+
+00:18:14.230 --> 00:18:44.710
+<v Mark Rosewater>And like the interesting thing about Strixhaven is we came in knowing way, way more than we normally know. Like all the things you lifted in our first meeting. We we knew all of that, which is there's a lot of sets where like, you know, when I Courier stars, like it's monsters, that's where we started. It's you know, it's, it's, it's a monster plane. We had very little to go on other than like a basic theme. This one had a lot of structure. You know, we knew his enemy color. We knew it was faction based. We knew it was spells matter.</v>
+
+00:18:44.840 --> 00:18:48.070
+<v Mark Rosewater>We we knew the trope space we were playing in. Yeah.</v>
+
+00:18:48.110 --> 00:19:14.880
+<v Ari Nieh>And like, now that I've been on more teams, I feel like coming out of fencing exploratory, we actually had much more useful stuff to hand off than some exploratory teams have like, or much more I would maybe useful is not the right word, but like more concrete and refined. Like, OK, here's a list of of like what the five colleges do, what they study, what their central conflict is, their magical style, their personality. And we had some, you know,</v>
+
+00:19:15.210 --> 00:19:20.750
+<v Ari Nieh>it's a pretty solid mechanical ideas, although a lot of those changed throughout vision and set design.</v>
+
+00:19:21.430 --> 00:19:25.110
+<v Mark Rosewater>So here's another interesting thing. Your background is in academics.</v>
+
+00:19:25.930 --> 00:19:26.310
+<v Ari Nieh>Yes.</v>
+
+00:19:26.320 --> 00:19:35.940
+<v Mark Rosewater>So, and, and, and Matt, for those I don't know, I mean math being your big thing. So what was it like working on a set? That's the subject matter is, you know, an area of expertise for you.</v>
+
+00:19:36.650 --> 00:19:40.920
+<v Ari Nieh>That was actually, that was a lot of fun because I,</v>
+
+00:19:41.640 --> 00:20:03.970
+<v Ari Nieh>you know, I, I got to try to design cards that specifically evoked some mathematical concepts. I don't, I don't know that any of them made it into the set. Like I, I, I think I had some plant that like made a copy of itself and then put counters of varying amounts depending on which one was bigger. And basically it it it created the Fibonacci sequence.</v>
+
+00:20:06.220 --> 00:20:35.710
+<v Ari Nieh>But yeah, I, I, I think a lot of those didn't make it in, but one thing I remember doing was pestering Doug Beyer at some point and, and being like, Hey, here's a bunch of words that would be really cool to put in the flavor text of, of these quadrics cards or to put in their card names. And I also said, like, could you, could you name a, a card natural transformation? Like just just for the math nerds out there, they, they would love it if there were a card named Natural Transformation, But I think</v>
+
+00:20:35.790 --> 00:20:39.450
+<v Ari Nieh>a lot of these cuts were a little too deep. So they didn't. They didn't get in.</v>
+
+00:20:39.460 --> 00:20:46.490
+<v Mark Rosewater>There, I mean, there, there there's a Qantas does have a decent number of, I mean, I, I think there's not quite as deep, but yeah.</v>
+
+00:20:47.320 --> 00:20:52.740
+<v Ari Nieh>Yes, I mean there there is a good reason that they don't let me don't let me name cards or write flavor text.</v>
+
+00:20:54.070 --> 00:20:54.790
+<v Mark Rosewater>OK, so</v>
+
+00:20:56.190 --> 00:20:59.970
+<v Mark Rosewater>looking back at Strixhaven now you've you've now worked on a bunch of sets. Obviously</v>
+
+00:21:01.270 --> 00:21:05.170
+<v Mark Rosewater>what what stands on your mind is the most unique thing about Strixhaven.</v>
+
+00:21:06.420 --> 00:21:18.680
+<v Ari Nieh>The most unique thing about Strix Haven, I would say lesson learn like this. I think it's a use of the sideboard. That's really pretty unorthodox. I don't,</v>
+
+00:21:19.440 --> 00:21:33.390
+<v Ari Nieh>I can't think of anything in that vein we've done before. I mean companions were were also made use of the sideboard as a reliable thing you could access, but in a very different way. So I think, yeah, I think lesson learned. It's super innovative.</v>
+
+00:21:33.500 --> 00:21:34.770
+<v Mark Rosewater>Were you on set design?</v>
+
+00:21:34.780 --> 00:21:36.100
+<v Ari Nieh>Flavor of a school pretty well.</v>
+
+00:21:36.140 --> 00:21:39.170
+<v Mark Rosewater>Were you on set design when they pulled in? Lesson learned Was that after you left?</v>
+
+00:21:40.760 --> 00:21:49.290
+<v Ari Nieh>I I don't remember I think it was either it was after I left, but also I think I was actually on set design not immediately after vision, but</v>
+
+00:21:50.620 --> 00:21:58.880
+<v Ari Nieh>like a month or two later. Like I think I got randomly pulled in for one month when they needed a person and then I was off the next month just</v>
+
+00:21:59.630 --> 00:22:01.550
+<v Ari Nieh>just because of how scheduling worked out.</v>
+
+00:22:01.870 --> 00:22:05.110
+<v Mark Rosewater>Yeah. The, the interesting thing about lesson learn is the,</v>
+
+00:22:05.950 --> 00:22:17.200
+<v Mark Rosewater>um, in Kaladesh we had made the inventions, which is sort of the precursor to the lesson learned, but it got artifacts rather than getting instance in sorceries. And what's really interesting to me is</v>
+
+00:22:17.890 --> 00:22:31.880
+<v Mark Rosewater>we were trying to make it work and it was complicated and we ended up cutting it because we energy was also complicated. But it turns out that getting instants and sorceries made it easier to develop than getting artifacts, which is not something that like, that's like,</v>
+
+00:22:33.110 --> 00:22:43.860
+<v Mark Rosewater>it's not something I would have even thought of. Like it matters what the the subset that you're getting is. But it turned out that it just, it flowed better for a lot of the dynamics of of what makes that kind of mechanic work.</v>
+
+00:22:43.990 --> 00:22:50.060
+<v Ari Nieh>Now, to what extent do you think that was because we were doing fewer colored artifacts at the time of Kaladesh?</v>
+
+00:22:50.810 --> 00:23:21.040
+<v Mark Rosewater>Ohh, that was part of it. The other part is while you can make artifacts that mimic sorceries to certain extent, you know, like you can definitely it's an artifact that comes and you stack it. So like it, it has a source of feel. We didn't want to do too many of those because then it's they didn't feel super artifact like you get away with some of them. And so just the nature of making them feel artifact. He made us want to have some number of more permanent things. And I think this mechanic just works better where it's more fine pointed. You get something in, you're done, sort of,</v>
+
+00:23:21.140 --> 00:23:23.480
+<v Mark Rosewater>you know, that's why instant sources, I think work a little better.</v>
+
+00:23:24.740 --> 00:23:47.450
+<v Mark Rosewater>But yeah, when cowardice was happening, right, colored artifacts weren't, I mean, obviously the Gearhulks existed, but I mean, it was a minor thing that we did. It wasn't a major thing. You know, it's an Evergreen, we do it all the time thing. I think if we had had colored artifacts, then that would help a little bit, right? The fact that anybody could play anything really complicated some of the balancing of the mechanic.</v>
+
+00:23:47.710 --> 00:23:52.130
+<v Ari Nieh>In fact, that reminds me of a story from fencing exploratory like,</v>
+
+00:23:53.030 --> 00:24:22.980
+<v Ari Nieh>well, before we were talking about lesson and learn, we did spend some time talking about, OK, what are some other magic school tropes? And we were like potions, right? What about brewing potions? And so I think I, I think I made a deck that like fetched potions from your sideboard, right? That were colored artifacts that you could use to gain life or make your opponent lose life or grow a creature or whatever, you know, do things that option would do. And you were like, hey, these are Kaladesh, you know,</v>
+
+00:24:23.580 --> 00:24:24.830
+<v Ari Nieh>in what what it was.</v>
+
+00:24:24.840 --> 00:24:26.170
+<v Mark Rosewater>Inventions. They're called inventions.</v>
+
+00:24:26.180 --> 00:24:31.930
+<v Ari Nieh>Yeah, you just reinvented Kaladesh inventions that did not work out so great for us before.</v>
+
+00:24:32.000 --> 00:24:45.200
+<v Mark Rosewater>I mean, if they weren't bad, it was just, I mean the real problem in Kaladesh was it was very complicated and energy was very complicated. And basically it was like you can't do both. I'm like, well, energy is more important to what does that is so.</v>
+
+00:24:45.410 --> 00:24:53.090
+<v Ari Nieh>And I mean, also that wouldn't really have made sense in fencing because like fetching artifacts from your sideboard in a set that's all about</v>
+
+00:24:53.160 --> 00:25:06.880
+<v Ari Nieh>instance in sorceries, which would just be sort of a mechanical division from the the main point of the set. But the fact that we eventually decided, oh, let's just do this with instants and sorceries and call it learn like that, that made a lot of sense.</v>
+
+00:25:06.930 --> 00:25:23.140
+<v Mark Rosewater>Yeah, it is interesting how one of the cool things about you, we make lot of mechanics as you explain now like an exploratory, we'll make all sorts of things and what happens is most of it doesn't work. I mean, and not the mechanics aren't good, but that's the thing people don't seem to understand. It's not like mechanics, a good mechanic</v>
+
+00:25:23.210 --> 00:25:39.650
+<v Mark Rosewater>or bad mechanic is doesn't fit this set and the needs of this set. And so lifetimes you make really cool things and well, they don't fit here, but you sort of keep them in your mind. And then later on when you're doing other sets, other places, you're like, oh, oh, this, this thing that we did back there maybe would work here.</v>
+
+00:25:39.840 --> 00:25:52.930
+<v Ari Nieh>Yeah, like there's a there's a mechanic in that in marathon right now, right. Which which I believe I first pitched during the hockey exploratory. So, hmm, you know, it's been,</v>
+
+00:25:53.220 --> 00:25:59.480
+<v Ari Nieh>it's been a while and like mechanics changed several times since then. But but yeah, now I think it's a good mechanic.</v>
+
+00:25:59.530 --> 00:26:23.110
+<v Mark Rosewater>Yeah, and like I I had Ethan on talking Kaldheim and like there's mechanic called layaway that I made based on a Star Wars trading card game mechanic that, you know, kind of, I mean was part of Fortel was very similar to what it was. And you know, so it is interesting. I mean, one of the things that as we talk about Strixhaven, it's kind of funny how you're seeing all the sets around it. Like, we'll make things and some of the stuff goes here and some of the stuff we borrow from</v>
+
+00:26:23.230 --> 00:26:23.830
+<v Mark Rosewater>where,</v>
+
+00:26:25.060 --> 00:26:34.180
+<v Mark Rosewater>OK, but we don't do much. I'm almost to my desk. We have too much time. So Strixhaven. Any other interesting vision, exploratory vision, sort of memories of the set?</v>
+
+00:26:36.610 --> 00:26:50.570
+<v Ari Nieh>I think I, I think I told all the all the most interesting stories of mechanics we tried out. Like we had a lot of things which let you copy spells or like circumstantially flashback spells. Ohh. There was one version I liked. This was a</v>
+
+00:26:51.260 --> 00:27:06.150
+<v Ari Nieh>a learning kind of mechanic where like you cast a spell and then you exiled it like with learned by one of your creatures and then you could tap that creature to cast it once more from exile. So sort of like flashback, but they could like kill the creature if they want it getting flash.</v>
+
+00:27:06.210 --> 00:27:11.730
+<v Mark Rosewater>Flash Alright, you taught. You taught this. You taught the creature of the spell, and now the creature could do this spell. I remember that,</v>
+
+00:27:13.110 --> 00:27:30.690
+<v Mark Rosewater>yeah. The other thing that we messed around with a bit is we try to do mechanics that copied spells for a while as a cause. Like part of Maycraft was it it, it triggers not just off the spell being cast, but it's still being copied as well. And I know we try to, uh, do you remember familiars?</v>
+
+00:27:31.380 --> 00:27:35.830
+<v Ari Nieh>Oh yeah, familiars, yes. So those were those were pretty cool. Like you would.</v>
+
+00:27:37.210 --> 00:27:37.850
+<v Ari Nieh>So you would,</v>
+
+00:27:38.790 --> 00:27:46.600
+<v Ari Nieh>uh, pay Samana and discard a or exile a spell from your hand to create a token,</v>
+
+00:27:47.540 --> 00:27:54.200
+<v Ari Nieh>and then you could cast the spell from exile. And it was cheaper I think, depending on how many familiars you controlled.</v>
+
+00:27:54.550 --> 00:28:07.040
+<v Mark Rosewater>Right. Well, there were different. There are a couple different takes on it. The one I'm remembering is we had an ability word called familiar that all it cared about is did you have an artifact creature token and not not artifact. Sorry. Did you have a creature?</v>
+
+00:28:07.050 --> 00:28:07.840
+<v Ari Nieh>Token Oh did you have?</v>
+
+00:28:08.150 --> 00:28:17.920
+<v Mark Rosewater>Did you have a creature token and it gave a ride or to the spell? If you had a creature token? Because one of the things about the because we were trying to expel this matter, you have to keep the density of</v>
+
+00:28:17.990 --> 00:28:41.090
+<v Mark Rosewater>since and sorcery is up, but you still need creatures. So creature tokens made a lot of sense because an instant source, you could make a token, it's still a creature, but accounts for your instance and sorceries. And so for a while we had a mechanic or is an ability word, but it it rewarded you for having creature tokens. And so it sort of said, hey, you're in school, you kind of want to familiar with you. Yeah.</v>
+
+00:28:42.240 --> 00:28:47.950
+<v Mark Rosewater>And and we messed, yeah, we and then we for a while had mechanic where you could kick to make tokens, right.</v>
+
+00:28:49.000 --> 00:28:57.570
+<v Ari Nieh>Yeah, we there was kick to make tokens, there was kick to copy myself just to like get an an extra magecraft trigger out of spells.</v>
+
+00:28:57.580 --> 00:29:05.170
+<v Mark Rosewater>Yeah, yeah. We talked about, we talked about bring replicate back as well and we talked about a one shot replicate where you only ever get one copy</v>
+
+00:29:06.570 --> 00:29:06.760
+<v Mark Rosewater>it's.</v>
+
+00:29:06.770 --> 00:29:08.170
+<v Ari Nieh>Called fork or something.</v>
+
+00:29:08.220 --> 00:29:25.410
+<v Mark Rosewater>And The funny thing is so talk about bringing spells from the back, the we had mechanic for a while where you kicked it to get a creature token that was taken from Exelon. Exelon had used that originally. We didn't end up using Exelon, but so like Exelon tried it, didn't use it strictly hasn't tried it, didn't use it. Maybe one day we'll one day we'll find the.</v>
+
+00:29:25.420 --> 00:29:26.990
+<v Ari Nieh>Place. Yeah, yeah. I feel like</v>
+
+00:29:27.700 --> 00:29:46.390
+<v Ari Nieh>people have this idea that like we work on one set at a time and like come up with mechanics for a set, but it's more like, you know, we're always working on five sets at a time up and down the pipeline. And so it's like a a gigantic kitchen where people are picking up and putting down ingredients. Like what's that game Overcooked? Have you ever seen this game?</v>
+
+00:29:46.680 --> 00:29:49.630
+<v Mark Rosewater>I'm not, but OK, similar thing. So</v>
+
+00:29:51.120 --> 00:29:53.070
+<v Mark Rosewater>yeah, the other thing interesting thing is</v>
+
+00:29:54.590 --> 00:30:07.100
+<v Mark Rosewater>like one of the things that's as the year progresses, like there's a mechanic coming out later in the year that we just made for a completely other purpose somewhere else and the the the set was just looking for something and like, ohh, this looks cool. I think maybe mechanic you made but.</v>
+
+00:30:07.190 --> 00:30:12.790
+<v Ari Nieh>Yes, yeah, it is a mechanic I made and yeah, it it switched from one set to a completely.</v>
+
+00:30:12.800 --> 00:30:17.280
+<v Mark Rosewater>Different one, yes, but, well, I guess we'll talk, we'll tell that story when that set comes out, but.</v>
+
+00:30:17.330 --> 00:30:18.380
+<v Ari Nieh>I'll tell that story later.</v>
+
+00:30:18.390 --> 00:30:26.040
+<v Mark Rosewater>But it's very funny how you made this mechanic is really cool. And then a set that was further along needed a mechanic and they're like, that's cool. We'll take that.</v>
+
+00:30:26.500 --> 00:30:56.400
+<v Mark Rosewater>One of the rules is the the closer you are to release that you have priority. And so if you like, because the idea is the set that's farther back is more time to find a replacement. And so if if a set that's closer needs it, they can steal stuff. I mean, there's some exceptions, but they can steal stuff. And so anyway, that's the story for another day. But anyway, Ari, it was fun. Thank you for coming and talking Strixhaven with me. But I see my desk, so we all know what that means. I mean, this is the end of my drive to work. So instead of talking Magic, it's time for me to be making</v>
+
+00:30:56.480 --> 00:30:58.020
+<v Mark Rosewater>OK. So thank you all for being here.</v>
+
+00:30:58.970 --> 00:31:00.500
+<v Ari Nieh>Thanks, Mark. Have a good day.</v>
+
+00:31:00.570 --> 00:31:03.660
+<v Mark Rosewater>And guys, I'll see all of you next time. Bye bye.</v>

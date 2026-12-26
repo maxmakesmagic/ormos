@@ -1,0 +1,289 @@
+WEBVTT
+
+00:00:00.760 --> 00:00:06.860
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition.</v>
+
+00:00:07.740 --> 00:00:38.710
+<v Mark Rosewater>OK, so today I'm gonna be talking about a topic that I wrote a whole article about, which I called the big picture. But one of the things I enjoy on this podcast is I can take something that I thought was an interesting article and I'd get a garden a little more depth on because I have extra time. 30 minutes of a podcast is a little bit more than 3000 words in an article. OK, so one of the, the whole point behind this article was I often talk about the idea that Magic's not one game, but mini games,</v>
+
+00:00:39.670 --> 00:01:08.790
+<v Mark Rosewater>that really Magic is more of a game system that shares a set of rules and game components. The the gaming components mostly being the cards. So the idea essentially is Magic is not one thing, you know, we make Magic cards, but the end user could play standard commander, modern legacy, pioneer, you know, there's there's so many different ways to play and and that that's just constructive. There's</v>
+
+00:01:08.880 --> 00:01:38.830
+<v Mark Rosewater>minimum wage, you can draft, you can play field, there's just so many different ways to play Magic. And one of the challenges, and this is what I the reason I wrote this article was there's a couple big challenges in making Magic from a design standpoint. And I kind of wanted to walk through them so people understood because I get a lot of feedback from the audience. And while the feedback is very valuable, I want to sort of the whole point behind this article in today's podcast is just trying to explain some fundamental</v>
+
+00:01:38.900 --> 00:01:40.570
+<v Mark Rosewater>things about the making of magic.</v>
+
+00:01:42.620 --> 00:01:45.850
+<v Mark Rosewater>OK, so the first thing I did in the article is I talked a little bit about</v>
+
+00:01:47.840 --> 00:02:19.710
+<v Mark Rosewater>how we got to where we got, and then I examined some sort of problems and then I talk about how leaving philosophy, sort of the guiding philosophies and how we make Magic. OK, so First off, let's a little history. So Richard Garfield and his friend Mike Davis are trying to sell Richard's game Robo Rally. For those that have never played, Wizards does sell this game. It is you're racing robots on a floor. You have cards, you have to program them, but you only have certain cars. You have to figure how to program them correctly.</v>
+
+00:02:19.840 --> 00:02:50.340
+<v Mark Rosewater>Anyway, it's very fun game. So they came to pitch to Peter Adkison, who was the president at the time of Wizard of the Coast, which was a small role-playing game company back then. Peter basically said, hey, this is a really fun game, but I I can't make it. It's too expensive, I'm too small a company. But what he said is the thing I could make is I have access to a printer, I can make cards and I've access to art, so I can make cards, pretty art on them. Richard took that away and came back with a concept of a trading card game.</v>
+
+00:02:50.500 --> 00:03:21.090
+<v Mark Rosewater>So from the very beginning, Richard sort of the, the entire point of a trading card game, Richard would say it's bigger than the box. And what that means is that each person when you open a booster pack, you are just getting elements of the game. Like for example, if I'm going to play Monopoly, if I sit down with someone play Monopoly and I open up, you know, the things I'm going to get are the exact same things anybody else playing Monopoly is going to get. You're getting the same board with the same 40 spaces and the same, even the same pieces to move it around.</v>
+
+00:03:21.190 --> 00:03:21.820
+<v Mark Rosewater>Um,</v>
+
+00:03:22.920 --> 00:03:52.710
+<v Mark Rosewater>but with magic that's not the case. With magic, you're getting components of pieces of it and you, the player are kind of empowered to choose what pieces you want to make your own game. And so that that is important. The reason I bring this up is magic kind of being a game system is nothing new. It is not like it evolved into that from, you know, 1993, from alpha, from the game first existing. Like when the game first came out, within the first year the game came out,</v>
+
+00:03:52.890 --> 00:04:23.180
+<v Mark Rosewater>people started making formats for it instantaneously. You know, there were Star Magic and there was Emperor Magic and there was lots of different ways to play. And even just the idea of do I sit and build a constructed deck or I just open up things. You know, limited formats happened very early on that there was a lot like even from the very, very beginnings, we gave the game players sort of this game that was very flexible and gave them a lot of power to control.</v>
+
+00:04:23.250 --> 00:04:53.960
+<v Mark Rosewater>I mean, one of the things that makes Magic the game it is, is that the audience has so much input into what the game is. I, I like to say that Magic makes you the game designer. And one of the things that's really interesting is whenever I go someplace where there's lots of game designers making lots of different games, how much Magic is popular among that group? Game designers tend to love Magic. And the reason is, is for a lot of them, it was the first time that somebody puts them in the seat of being a game designer, that Magic really has so much</v>
+
+00:04:54.030 --> 00:05:24.460
+<v Mark Rosewater>ability to let you shape the game that a lot of game designers kind of learned their love of game design from just playing Magic. OK, so let me let me talk through some of the problems and then I will talk through sort of general philosophy. OK, so there's a couple major problems and in the article and today I sort of laid them out. OK, first is what I call the priority problem. OK, so this problem is each player sees Magic through the vantage point. That is their vantage point, that what they play,</v>
+
+00:05:24.530 --> 00:05:27.150
+<v Mark Rosewater>how they play is how they see magic.</v>
+
+00:05:28.230 --> 00:05:33.390
+<v Mark Rosewater>And so for each player, there are things that we could do to make their game better,</v>
+
+00:05:35.100 --> 00:05:58.030
+<v Mark Rosewater>but one of the problems is that each player has a different priority. But when you are playing because the game is what it is for you, that's how you tend to think of the game. Now, maybe if you since you listened to my podcast or read my articles, maybe I've opened your mind and you don't necessarily think this way and you see it more as something lots of people do. But for most people, when they play Magic,</v>
+
+00:05:58.850 --> 00:06:28.100
+<v Mark Rosewater>the game is what the game is for them because they don't have, that's the experience they have. You know, magic is what magic is because that's what they do when they play. And so one of the things that happens is people are like, OK, I see a problem. I'd like you to fix the problem. And then from for example, in the article, I used this example for a long time we did not have a legendary creature that was blue and red that cared about artifacts, even though we had done blue red as an artifact themes many times.</v>
+
+00:06:29.140 --> 00:06:39.070
+<v Mark Rosewater>And people were like, how could you not have made this? Why? Why doesn't this exist? And remember when Kaladesh came out, we ended up using our blue red slot to make Saheeli Rai, which was</v>
+
+00:06:40.440 --> 00:07:11.060
+<v Mark Rosewater>James Walker as opposed to legendary creature and people. And cause blue red had a huge artifact theme in Kaladesh, for example, And the people were really upset. And one of the things that that's trying to explain is that this idea that you only want a few things, why can't we make those few things? But when you step back a little bit, everybody wants a few things. And those few things often don't line up and often don't overlap. And that what to you is the most important thing of what magic is to you differs from person to person. And we millions and millions of players.</v>
+
+00:07:11.160 --> 00:07:41.470
+<v Mark Rosewater>So this idea of I can't believe they haven't done X yet. Well, we have a giant list. Like whenever people ask for stuff, we have this giant list of we know things people want, but we have to find the right place to do them. And there's a giant list. I mean, if there are only 5 things we need to do, yeah, we could get them done. But there's, there's millions, there's, there's so many different things that people want that it is not something I mean, and we are constantly like literally, I like to say magics, a hungry monster. We're constantly making new cars and we constantly we are aware of things players want</v>
+
+00:07:41.540 --> 00:08:13.720
+<v Mark Rosewater>and we do slowly get to some of them, but there's more than we could possibly get to. And there are definitely is this sense of this frustration from the players of I recognize the problem. How have you not solved it? Not realizing that the problem is a lot of times very localized and that there's lots of problems essentially for us to solve. There's there's so many different ways to play and even even within the same format, even if you're playing commander, playing competitive two person commander versus really casual multiplayer, those are well, they're the same format. They're very different</v>
+
+00:08:13.840 --> 00:08:14.820
+<v Mark Rosewater>in what they need.</v>
+
+00:08:15.710 --> 00:08:45.620
+<v Mark Rosewater>OK, so this leads to the next problem I call the wasteful problem, which is we're gonna make things for somebody, but that somebody might not be you. I use the onsets. My example for this one, which is if you, for example, if the format you play is like, you know, super border or acorn cards are not allowed, then they might just be this is off limits. This is useless to me. I would never use this product. And so the point is like, why are you wasting time making this product that I would never use? But the point is unstable came out,</v>
+
+00:08:45.750 --> 00:09:15.620
+<v Mark Rosewater>they got played by huge number of people. We were printed in four times. A lot of people are playing the sunsets. And the point is it's for somebody. It might not be for you, but there really is this frustration when you see things because there's so many things that you want. Why we why we making things you don't want? But it comes from the fact that we're making for somebody. We don't make things for nobody. Whenever we make something, there's really is an audience we have in mind. And we spend a lot of energy making sure that every product we make has a big enough audience because</v>
+
+00:09:15.750 --> 00:09:33.130
+<v Mark Rosewater>right, we, we, we don't want to find something so narrow that three people like it. But it's very possible for millions to enjoy something and other millions not to enjoy it because not everything is focused at the same audience. OK, The next is what we call the contamination problem. And this is,</v>
+
+00:09:33.810 --> 00:10:04.320
+<v Mark Rosewater>I define magic as a certain thing. There's lines that I draw of what is magic when it's not magic. And when you cross those lines, I get upset because now what? Well, I might not choose to play with it. Maybe somebody else I play with plays with it like I, I can't not be exposed to it in theory. And so, and Universes Beyond is a good example of this where there's a lot of players very excited, very excited for Universes Beyond that the idea of playing with other properties in their magic is thrilling to them.</v>
+
+00:10:04.540 --> 00:10:32.030
+<v Mark Rosewater>But for some players, it is a line that shouldn't be crossed. It is, you know, I don't want not magic in my magic. And so when we make, I mean, everything from, you know, the Godzilla overlays to Walking Dead to Stranger things, you know, upcoming we have Lord of the Rings that we we did dungeon Dragons and all sorts of things we do that this idea of, and it doesn't even need to be universes beyond. It might just be I don't like,</v>
+
+00:10:32.900 --> 00:10:58.610
+<v Mark Rosewater>I don't like land destruction, I don't like hand discard. I don't like, you know, every person has things in the game that they wish the game wasn't. And whenever they have to come face to face with those things, they don't like it. And so one of the things that's like, hey, this isn't magic, could you please keep it out of my magic? We get that answer a lot. But inherently the problem is it is for somebody. It's not for you, but it is for somebody.</v>
+
+00:11:00.040 --> 00:11:14.500
+<v Mark Rosewater>The the, the, the final problem is what I call the evolution problem, and that is that magic by its nature, this is kind of true for trading card games. Magic in particular is probably, I mean, one of the defining traits of Magic is it evolves is that</v>
+
+00:11:15.490 --> 00:11:45.760
+<v Mark Rosewater>it keeps becoming new things. It's not that it necessarily loses the old things in, in many ways that old things are still there and there there are formats you can play cards from the very beginning of Magic. So it's not necessarily the card to leave the system all that much. I mean, they're banning in things, but but once again, bannings are for formats. You could choose to play what you want and you choose to play, you know, what formats you want. But anytime we introduce stuff that is new, there are people that really rebel against it. And 6 addition</v>
+
+00:11:45.840 --> 00:12:15.390
+<v Mark Rosewater>cards, I'm sorry, 6 edition rules, foil cards, new frame, new rarity booster, fun new types of booster, you know, new types of boosters, you know what whatever it is whenever you make something new people have issued and even new mechanics you know alliances said now you can cast cars when you're tapped out and lower and introduce the planeswalkers and industry introduced double faced cards don't right? Has introduced die rolling in standard. Pick your format, you know,</v>
+
+00:12:15.850 --> 00:12:46.880
+<v Mark Rosewater>Hey, Corey introduced mutate, which some people adored, other people hated. So whenever we do things, whenever we like, Magic is going to keep making new things. Like it's the nature of the game. And once again, a lot of the stuff I'm talking about, it's funny, it's not even as if Magic has changed over time in this regard. In 1993, Magic was the game about change because the very first expansion that came out, Raymond Knights, did things that hadn't been done before. And it was like one of the cool things about Magic is the evolution is that it keeps</v>
+
+00:12:46.970 --> 00:13:17.060
+<v Mark Rosewater>sort of reinventing itself. And The funny thing is a lot of these problems I'm talking about, I mean, I like to say that your greatest weakness is your greatest strength push too far. And I think a lot like some of magic's biggest weaknesses, like for example, one of magic strength is there's 20,000 pieces that there's, there's so much depth that a lot of times I've talked about people who one of the reasons they love magic is how they grow bored of things. And it's hard to grow bored of magic</v>
+
+00:13:17.150 --> 00:13:38.910
+<v Mark Rosewater>because it's so deep and it's constantly changing and you know, it, it is, it is something that you really, it's hard to get bored of. But on the flip side of that is complicated. It's complex. It's intimidating when you first come to a game, like people get intimidated by chess and there's what, 8 pieces, you know, 8 unique pieces.</v>
+
+00:13:41.250 --> 00:14:02.980
+<v Mark Rosewater>Magic has, you know, 20,000 unique be It's intimidating. There's a lot of complexity, there's a lot of wordiness. And you know, one of the things about it is that when you know a lot of the things I'm talking about, like the fact that magic evolves is good, but it means maybe things you don't like show up. Maybe things you love stop becoming as big a part of the game, you know. And</v>
+
+00:14:04.250 --> 00:14:34.070
+<v Mark Rosewater>so a lot of these problems are interesting. Like one of the the sort of meta things today is that Magic is a very unique animal, you know, unique game. And that one of the challenges of it, the the fact that you can make magic your own, the fact that you have such ability to customize it really makes you think of the game in a way that you don't like. When you sit down to play Scrabble or play Clue or play whatever classic game you want to sit down and play, there's a lot of universality to those games.</v>
+
+00:14:34.140 --> 00:15:04.120
+<v Mark Rosewater>Like if I play with my friend who's never played before or sorry, my friend and I who have each played the game, let's we'll take scrabbles example, but we've never played together before. There's just an old, there's a rule system we're gonna play with and that, you know, we're gonna play pretty easily because every time we played individually, look, it's the same basic game, but Magic, maybe I played pauper and you've played, you know, 9394 or whatever. Like are we playing the same 4 minutes? Like I'm playing the same game, like the rule systems the same and there's</v>
+
+00:15:04.190 --> 00:15:34.630
+<v Mark Rosewater>collapse. I mean, it is fundamentally the same game, but it's more of a game system. That's what I'm talking about. OK, so now let's dig in deep into. I wanted to get to the crux of the problem. So there are two things that are fundamentally true about Magic 1 is that it needs to evolve to live. I like to compare Magic to a shark in it needs to keep moving and it's constantly hungry. Like a big defining trait of what Magic is is that we keep making more cards is that it keeps changing. Like a lot of the charm to Magic is that it never sits still,</v>
+
+00:15:34.730 --> 00:16:05.010
+<v Mark Rosewater>is that it's constantly reinventing itself. That is core to the identity of what magic is. You know, the idea that we put out a set and it's a Gothic horror set and then the next set is Greek mythology and then it's Japanese cyberpunk. You know that whatever we're doing, we're putting things out, that there's a lot of different things. And mechanically we keep inventing ourselves and doing new things and every set is new mechanics or maybe there's some old mechanics coming back. You know, there is the fact that magic involves is its lifeblood of what it is.</v>
+
+00:16:05.770 --> 00:16:35.520
+<v Mark Rosewater>OK. The second truism is the audience watched different things. That one of Magic's greatest strengths is that you, the player of the game, get to choose what it wants to be. But with that comes OK, so magic has to involve the live, the players want different things. So how do we do this? How do we make a game that constantly changes with an audience that doesn't know at the same thing and keep everybody happy? OK, so here is the philosophy that we've come to.</v>
+
+00:16:35.680 --> 00:16:43.190
+<v Mark Rosewater>The philosophy is design magic so that each player has the tools to make it the game they love.</v>
+
+00:16:44.550 --> 00:17:05.490
+<v Mark Rosewater>One sentence, but I'm gonna unpack this, but it it, it's an important sentence. Well, that means is it is not our job as the makers of magic to make the whole, the wholeness of magic, what everybody loves. It is to make magic something that each player has the tools to to make it what they want it to be</v>
+
+00:17:06.420 --> 00:17:36.540
+<v Mark Rosewater>that we that it is it there is some amount of work on the players end that like, OK, so let me get into this and talk about sort of how we do it. Like we we the makers of the game, in order to make it such that everybody can love it, have to think in in some different ways. So number one, we must focus on inclusion over exclusion. So in my I give a speech GDC and then I did 20 podcasts on each of those lessons. One of those lessons was if everyone likes your</v>
+
+00:17:36.610 --> 00:18:07.050
+<v Mark Rosewater>game but no one loves it, it will fail. And the whole point behind that lesson is if you want your game to be successful, it's more important that you have things people love in your game then you don't have things people hate. And the reason for that is if you're going to make something that makes somebody fall in love with it, that is that compelling, that just stirs those kind of emotions. It's going to stir emotions good and bad. The very thing that someone just adores about your game, someone else is going to hate with a passion that there's no way.</v>
+
+00:18:07.150 --> 00:18:37.110
+<v Mark Rosewater>Like, yes, you can make a game that nobody sort of has strong feelings about it, but that game's not going to succeed. And so one of the things about Magic that we've decided that's a very important part of making Magic is, look, we are going to find things that we know in audience wants and we are going to include them. It is not our job as makers of Magic, with some exceptions that we'll get to in a moment to exclude things. We are about inclusion and exclusion. You, the audience can exclude things. You, the audience can pick what you want to play,</v>
+
+00:18:37.210 --> 00:19:08.880
+<v Mark Rosewater>but the point is we need to take the things that people love, even if it's not the thing you love, and make sure that each people have the things so that they can make what they want. So we need to fill magic full of lots and lots of different things. So one of the metaphors that came up this article that I will use as I explained this is the idea of magic as a buffet. So we are trying to make this the most awesome buffet in the world. And So what we wanted to do that is offer lots of cool foods. It does not matter that every person loves</v>
+
+00:19:08.950 --> 00:19:33.430
+<v Mark Rosewater>every food. In fact, by definition they won't. You can't even eat all the food. You know, our buffet is so bad you can't possibly eat all the food. And we care more that the food you love is there than the food you hate is excluded. We want to make sure all the food is there. I mean, there's some limits I'll get to, but the idea is, you know, if there's people that love a certain thing, we want that thing to be there.</v>
+
+00:19:34.680 --> 00:20:04.850
+<v Mark Rosewater>And let's say you hate with a passion and some food, OK, don't eat that food. That food is not for you. And I understand that this gets to the the contamination issues like, well, you know, I just choose not to play with, but someone else can play it against me. And I'm like, well, that is the nature of social gaming that you might hate something with a passion and what that thing you hate can be anything. I might hate a certain style of magic, a certain mechanic in magic, a certain creative magic. I might hate it with a passion. I don't.</v>
+
+00:20:04.920 --> 00:20:25.430
+<v Mark Rosewater>Control the wife. I mean, you can control who you play with and that you could pick a play group and your play group makes some decisions. You know, if no one can play group, plays Armageddon, don't play Armageddon and that you'll play. Your play group can decide that. But that doesn't mean that, you know, we're not going to make things that you personally might not make. You know, we focus on inclusion over exclusion</v>
+
+00:20:26.220 --> 00:20:55.910
+<v Mark Rosewater>next. We have to be willing to experiment more. The the idea that we're going to make things and push boundaries and people might like those boundaries. Look, that's inherent to it. Like we're going to cross. But for any one person, we're probably going to make something that you, if you were making Magic, you wouldn't make like we, we're, we're going to cross lines. But the idea is that if by crossing lines, we we excite other people that that I mean,</v>
+
+00:20:56.140 --> 00:21:18.630
+<v Mark Rosewater>the reason we need to experiment is magic means to evolve. Magic needs to change. And we always want to find new things. And you know what? Some new things we find are are gonna make you fall even more in love with the game. Some things you might not like at all. But it is, once again, love over hate. We want you to find things you love. And even if we make things you hate, OK, it's a modular game. You get to pick the things you love and play those things.</v>
+
+00:21:19.820 --> 00:21:20.400
+<v Mark Rosewater>Um,</v>
+
+00:21:21.670 --> 00:21:38.440
+<v Mark Rosewater>so #3 we must default to things being playable. And what I mean by that is I think there's a little bit of misunderstand. Let me talk a little bit about Silver Border, which now is becoming Acorn. When we made Unglued way back when,</v>
+
+00:21:39.930 --> 00:22:02.590
+<v Mark Rosewater>Magic at the time was very different than it was now. Most of Magic was casual kitchen table played home and a little tiny portion was organized play. And at the time, there was, I think 2 formats, Type 1 and Type 2, what we now call standard mintage. And so the idea originally the silver border was we were kind of pushing in space that didn't make sense in tournaments.</v>
+
+00:22:03.580 --> 00:22:33.530
+<v Mark Rosewater>That's the, the whole point of the unset was there's all this fun casual things we can do, but that caused problems in tournaments. Tournaments need a very hard and fast line. And so we make a lot of rules and we're like, we, we can't be, you know, we have to be very exact in the lines. And I think a lot of people's unfortunately looked at the silver border as a means to say what is sort of real magic from not real magic. And that was never the intent or the point of silver border. So border cards are real Magic.</v>
+
+00:22:33.610 --> 00:23:03.950
+<v Mark Rosewater>Maybe they're not playable in the format you most enjoy. So maybe they're not part of your format, but so are band cards. I don't think people think those not being Magic. And so a lot of people think that we are supposed to use this tool as a means of lock out the thing they want. Why? Hey, I don't care if you wanna have universes beyond you want whatever, pick the thing you don't like, fine, fine, fine, just have it, but don't let it in my format. But the point is we want people to be able to play the things they want. So for example, if we make a playable card that absolutely 100% is something that doesn't cause any</v>
+
+00:23:04.030 --> 00:23:34.450
+<v Mark Rosewater>game problems, we're not gonna fence it off. We're not gonna fence things off because they don't work. The only reason we have so we're bordered Acorn is because there's some things that cause functionality issues with the with a hard and fast rule set. The funny things there's a lot of on cards that nobody plays them wrong. No one has trouble understanding them, but they just like a good example might be triple strike or last strike, which everybody plays correctly. It's just it's really hard to make the rules function. It's hard to program in the rules and it's just</v>
+
+00:23:34.520 --> 00:23:36.400
+<v Mark Rosewater>not worth the energy to do so.</v>
+
+00:23:37.550 --> 00:24:08.100
+<v Mark Rosewater>So anyway, we when we make something, we make something new, we are going, we want it to be as playable as we can. I understand there's a place for like Acorn silver border type stuff because it causes problems and rules and there's, so there's fun casual stuff there. And I, I do want to make that stuff. But the vast majority, if I make a card that any format can play like it works in any format, I don't want to limit it from being in that format for reasons outside of does it work in the format. The only thing that determines whether something is civil border slash Acorn is whether it works</v>
+
+00:24:08.200 --> 00:24:09.700
+<v Mark Rosewater>within the rule system.</v>
+
+00:24:10.470 --> 00:24:41.160
+<v Mark Rosewater>If it doesn't, it should be allowed. We want that's the whole reason why Infinity is going to have eternal legal cards because they're cards. There's no reason, especially like for example, with die rolling, like we said with with D&amp;D that we're just going to let die rolling be something you can play in and you know, normal magic and non civil border magic. And OK, well, it's makes no sense to have some die rolling cars you can play and some you can't play. So, you know, when we make new ones, you know, we're gonna say, OK, you can play.</v>
+
+00:24:41.230 --> 00:24:42.040
+<v Mark Rosewater>Yes, this is playable.</v>
+
+00:24:43.110 --> 00:24:52.020
+<v Mark Rosewater>OK, Next we must rely on the players crafting what they enjoy. And this is super important. We as the makers of the game</v>
+
+00:24:52.880 --> 00:25:18.310
+<v Mark Rosewater>don't have the power to craft what people want as much as players do. Because we said, OK, Magic's only gonna be Thing X, and then everything else we don't make. Well, the game can only be Thing X, It can't be Why it can't be Z that one of the things about Magic that is so lovable is that the players has so much power to create what they wanted to be. And what that means is we have to let the players</v>
+
+00:25:19.030 --> 00:25:24.520
+<v Mark Rosewater>craft and make things and us not be the arbiter of things, meaning that,</v>
+
+00:25:26.190 --> 00:25:56.500
+<v Mark Rosewater>you know that we we can't use what we make or don't make. Like if we think that it's something that's fun for the game that people will enjoy, even if other people will hate it with a blinding passion, we need to put that in and then let the players decide how and where they want to play. If we make something you just really dislike, OK, play a format where you don't, you don't play that or play with people that all agree that you won't play that or make a brand new format that doesn't use that. But we, we need to put</v>
+
+00:25:56.570 --> 00:26:26.420
+<v Mark Rosewater>the power of what doesn't, doesn't get played in the players hands and not and on our end, we don't have the ability like we, the makers of the game have to make this. Like once again, let's use my buffet method. If, if we said we're only going to put Italian food out, OK, well, people that love Italian food will love our buffet. But a lot of places to go. That's not my favorite kind of food. I want to have food other than Italian food. So if we, the makers of the buffet, only include Italian food, then all we've done is we've shrunk the game to the game.</v>
+
+00:26:26.770 --> 00:26:44.370
+<v Mark Rosewater>Italian food, right? We don't want to do that. So what we do is make this massive buffet with lots of food and we're going to put foods you wouldn't touch a million years. That's fine, don't eat it. But we, you can't ask for us to not put the food out. There's people that love that food. So we're going to put the food out</v>
+
+00:26:46.110 --> 00:26:51.920
+<v Mark Rosewater>and we're going to let you pick what to eat, not have us determine what you eat by what we put out.</v>
+
+00:26:52.930 --> 00:27:01.360
+<v Mark Rosewater>OK #5 We must generate feedback that helps us. And this is where actually I used the buffet method. One of the things to be aware of is</v>
+
+00:27:04.170 --> 00:27:05.380
+<v Mark Rosewater>I love getting feedback,</v>
+
+00:27:06.970 --> 00:27:36.270
+<v Mark Rosewater>but the most important feedback to me is why somebody loves something. So like, hey, hey you. You may use my buffet metaphor. Your chili was amazing. I loved your chili. It's the best chili ever had that sesame oil. We should make more chili like this or whatever experiment we did with our chili. Maybe try other different kinds of chili like it says, ohh, chili is ripe for more kinds of things. We should we should experiment with chili or do more things like</v>
+
+00:27:36.350 --> 00:27:47.460
+<v Mark Rosewater>really, and especially they love this chili. We should make sure that this chili is something we make from time to time because wow, we're getting feedback. People love this chili, so we should make this chili and chili like the chili.</v>
+
+00:27:48.990 --> 00:27:51.630
+<v Mark Rosewater>It's also really good to get feedback of</v>
+
+00:27:53.080 --> 00:28:22.910
+<v Mark Rosewater>I would like this chili or like I would like, ohh, this carbonara was too peppery. I love carbonara, but you made it a little too peppery. If you made it a little less pepperoni, I would love it. That's really important feedback for us because that says, OK, we were close. There's a way to change what we're making to make somebody fall in love with that. The feedback, and I'm not saying I don't want this feedback, but it's, it's the harder feedback to take advantage of is I hate chili or I hate lasagna or whatever, whatever it is you hate.</v>
+
+00:28:23.770 --> 00:28:53.870
+<v Mark Rosewater>If there are people that really, really love lasagna or love pasta carbonara or love, you know, chili or whatever, pick, pick your food. If you hate it with a blinding passion. I want to know that if enough people hate the chili, how OK, maybe we think twice about how much chili we do or maybe we do chili on special occasions or whatever. But if there are people that love, love, love the chili, I'm less inclined to listen to the haters of the chili than the lovers of the chili. Because the lovers of the chili, people that are eating the chili, they haters the chili, are not</v>
+
+00:28:53.940 --> 00:29:24.020
+<v Mark Rosewater>eating the chili. And as long as there's an audience for the chili, I want to make the chili. And so it's really important in sort of focusing on why and how are people loving things. It's not that we don't know. If you hate something, I wanna know and I wanna know why you hate it. I'm not saying I don't want to know that. And if enough people hate something, that will change their behavior. But the important thing to understand is if you hate something with a blinding passion, but somebody else equally loves it, you're hating it doesn't make us not care about the person loving it. And they explained earlier,</v>
+
+00:29:24.150 --> 00:29:40.400
+<v Mark Rosewater>we care more about somebody loving something than somebody hating something. So if there's a thing we make this part of the game that people absolutely adore and you hate, well, don't play with that thing. But we're not going to not make it because you hate it if other people really are loving it.</v>
+
+00:29:42.680 --> 00:30:11.930
+<v Mark Rosewater>The final thing is let the six lesson was we must understand what hurts the game. So there are two categories of things we do not do. So I wanna make things that everybody love, but there are two categories that we have to be careful of. 1 is what I'll call bad game mechanics, which is there are things that harm the game. My example in the article was the color pie. The color pie exists for a reason that if every color does everything, it hurts the game. We don't like. We want you choosing colors like the colors do a very important function. I turn whole podcasts on the color pie. And why</v>
+
+00:30:12.000 --> 00:30:42.020
+<v Mark Rosewater>Dunbarton? So there are things we don't want to make because it hurts the game. Yes, people might. People might adore a red spell that just destroys enchantments. There's a reason we don't make that, that there's things we do that we do have to make what's right for the game. So there are things that would harm the game. We're not gonna make those. Second is we do not want to make things that violate our values. There are stereotypes that are harmful. There are, you know, there are things that people that people might want us to do that they would enjoy</v>
+
+00:30:42.160 --> 00:31:12.160
+<v Mark Rosewater>that would be harmful to other people in a way that we feel violated our values. And then there's, by the way, there's a difference between I don't like this being part of my game and this thing is, is insulting to me or something that really harms me or what I am. And this second one is tricky. It's hard. It's also, you know, but we Wizards from the very beginning has always said, look, we want to make sure we have diversity. We want to sure, we represent our players and we we don't want to do harmful stereotypes and stuff. So like</v>
+
+00:31:12.230 --> 00:31:28.790
+<v Mark Rosewater>there's a lot of stuff we tried not to do. And so that's the second category. But anyway, the, the real lesson, hopefully of today, if you listen to today's podcast with my article is making Magic is very hard. And that we, the people who make magic</v>
+
+00:31:29.770 --> 00:31:59.620
+<v Mark Rosewater>had this major challenge in our way, which is that the players want such different things. And so we are trying to make, to use my, to use my buffet metaphor, we are trying to make the most awesome buffet ever, the best buffet in the world, the best game in the world. And the way we're going to do that is we're going to offer all sorts of cool foods in our buffet and we're going to keep making new foods and offering new things. And we're going to keep expanding our buffet. And we want you all to find things to eat that that make</v>
+
+00:31:59.710 --> 00:32:01.260
+<v Mark Rosewater>the most amazing meal possible.</v>
+
+00:32:02.470 --> 00:32:32.160
+<v Mark Rosewater>But in doing that, we are going to make things that aren't what you would have at your buffet, that aren't what you want as part of your meal. And sort of the the take away from that is we have to empower you, the audience, to find the ways to make the meal you love and avoid the things you don't want. Now, might other people sit at your table and eat and eat food you don't like? They might. I mean, you do have a lot of control over your who you want to play with it, if that's important to you. But one of the things I'm trying to</v>
+
+00:32:32.230 --> 00:33:02.010
+<v Mark Rosewater>to finally use my metaphor is that one of the great things about this game is that you can play with other people and you can learn what other people love. Maybe. Maybe that chili that you think is horrible. Maybe if you see someone else loving chili, maybe you'll give chili a second chance and you'll find out Chili's not as horrible as you thought it was. Maybe the chilla is actually good. And so that is a big thing. That's sort of the big picture that I'm talking about today is we're trying so hard to make a game</v>
+
+00:33:02.240 --> 00:33:32.340
+<v Mark Rosewater>with lovable by so many different people. And in order to do that, we we have to make a lot of decisions that might result in us making things as a component of the game that you would not make that you don't enjoy. But it is not there to upset you or annoy you. It is there so that somebody else who is not you, somebody who to them that is the thing that makes magic what it is like the way I like to think about it is think about what makes magic special for you. Think about what makes Magic the awesome game it is, Why</v>
+
+00:33:32.410 --> 00:33:33.490
+<v Mark Rosewater>you love Magic.</v>
+
+00:33:34.210 --> 00:33:39.120
+<v Mark Rosewater>Now imagine there are other things that you don't like, but are what give that feeling to somebody else.</v>
+
+00:33:40.250 --> 00:34:10.260
+<v Mark Rosewater>We don't want to not allow that other people to have those feelings to fall in love with the game the way they fall in love with it just because it's something that is not what you love about the game. And so hopefully the reason I wrote this article, the reason I'm doing this podcast is to make you realize kind of my metal lesson here. And this is a good life lesson beyond just magic and that understanding other people's understanding other viewpoints, other beliefs, other likes and dislikes, just understanding why somebody else</v>
+
+00:34:10.330 --> 00:34:32.180
+<v Mark Rosewater>might enjoy something in a way different than you enjoy it or that someone else might value something different than what you value. That understanding that and recognizing that will make you a better person make Magic a better game. You know that it is important to understand. Like one of the big things that I've learned from being a game designer is that</v>
+
+00:34:32.780 --> 00:34:58.670
+<v Mark Rosewater>there's so many other vantage points, and it's so easy to only see your own vantage point. But when you start to understand that other vantage points exist and you can start to see other people's vantage points, that opens up your world. And I honestly like right now, I bet there's something in Magic that you hate that you are just not exposed to that you just hate on principle that if you actually got exposed to and played with it, you might actually enjoy.</v>
+
+00:34:59.330 --> 00:35:23.620
+<v Mark Rosewater>And you might never know that because you're never exposed to cause you, you like, it's kind of like people who dislike of food. And then one day they tried the food and like, Oh my goodness, I, I like this food. I've not eaten this food for years because I thought I didn't like it, but I try it and now I do like it. But anyway, that that is my big lesson today is that magic is this the way it exists for an important reason and that</v>
+
+00:35:24.460 --> 00:35:54.610
+<v Mark Rosewater>the idea that there are things that that other people enjoy that might not be your cup of tea. It is. It's not a bad thing. It's a great thing. It's one of the the joyous things about the game. The fact that somebody else complained the exact same game you're playing and the game to them is something completely different. But you and they love it like it both comes to your heart. You both find a way to bring it and love it, even though what you're loving isn't quite the same. That is an amazing and cool thing and one of the great things about magic that I love. And anyway, that, that is why</v>
+
+00:35:54.710 --> 00:36:19.660
+<v Mark Rosewater>that is the big picture, that is why we make magic the way we do. So anyway, I hope this gave you some thoughts today. And like I said, a little more introspective and philosophical, maybe some of my podcasts. But that's the cool thing about Game of Magic. It can evoke really strong and interesting things in us. But anyway, I can see my desk, so we all know that means, means the end of my drive to magic. So instead of talking Magic, it's time for me to be making Magic. Hope I give you guys something think about and I'll see you all next time. Bye bye.</v>

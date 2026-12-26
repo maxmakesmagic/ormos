@@ -719,13 +719,11 @@ Until then, may the mechanic you wish for return.
 
 ##### #795: Matt Cavotta
 
-##### #795: Matt Cavotta
-
 32:48
 
 In this podcast, I interview Matt Cavotta, a man who has worn many *Magic* hats over the years.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork795_mattcavotta_wPs29yT7.mp3)
+[Listen and read the transcript](/podcasts/ef170a927f0fdeb0cfbe5d67b5bf2b0e8c0db83c5bb608a8bc4241c22acd0540) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork795_mattcavotta_wPs29yT7.mp3)
 
   
 
@@ -741,6 +739,6 @@ This is number ten in my ten-part series on the philosophies of two-color pairs.
 
 [Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork796_greenblue_s202Isp0.mp3)
 
-*   [**Episode 794**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork794_trivialargestcreatures_j3S9At21.mp3) Trivia – Big Creatures
-*   [**Episode 793**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork793_mikeelliott_JhU28Ds0.mp3) Mike Elliott
-*   [**Episode 792**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork792_georgefan_sjw82Dsu.mp3) George Fan
+*   [**Episode 794**](/podcasts/2d108818d114197c5a11007651475ab6fd1371503685752dd772f8ae085ed467) Trivia – Big Creatures · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork794_trivialargestcreatures_j3S9At21.mp3)
+*   [**Episode 793**](/podcasts/105cf0528418436032255be037116c0e0d46c1036534fd8b44f2253bfdaab14a) Mike Elliott · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork793_mikeelliott_JhU28Ds0.mp3)
+*   [**Episode 792**](/podcasts/29a39fd082f7acd50181aac3419eb4edafd18733a99b64fdac3ab46157c47f62) George Fan · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork792_georgefan_sjw82Dsu.mp3)

@@ -435,11 +435,9 @@ Until then, may you always look for the extra joke.
 
 ##### #915: New World Order with Matt Place
 
-##### #915: New World Order with Matt Place
-
 I sit down with Designer Matt Place to talk about the creation of New World Order, something he and I created many years ago to tackle a big problem the game was having.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork915_newworldorderwithmatt_N23usbdw.mp3)
+[Listen and read the transcript](/podcasts/251f0318703d3c691300a943e755e05f6731fe609b00d868d43a6f998982616c) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork915_newworldorderwithmatt_N23usbdw.mp3)
 
   
 
@@ -447,14 +445,12 @@ I sit down with Designer Matt Place to talk about the creation of New World Orde
 
 ##### #916: Card Frames
 
-##### #916: Card Frames
-
 29:53
 
 In this podcast, I talk about using different card frames as a design tool and get into the history of card frames that changed for mechanical reasons.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork916_cardframes_Mwuj3734.mp3)
+[Listen and read the transcript](/podcasts/f5e49d52dccbe159c13e7dcf0c81fc1fd9ca31bf052744e2391b8744bef66d92) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork916_cardframes_Mwuj3734.mp3)
 
-*   [**Episode 914**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork914_initialideation_3ww2uysh.mp3) Initial Ideation
-*   [**Episode 913**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork913_copywritingwithari_Nn27sbyw.mp3) Copywriting with Ari Zirulnik
-*   [**Episode 912**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork912_watermarks_27nbdyw1.mp3) Watermarks
+*   [**Episode 914**](/podcasts/28d92f06913cfa6fb2d234f817a05bae075ac064cb1c6b67e4206c519fdf5cb5) Initial Ideation · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork914_initialideation_3ww2uysh.mp3)
+*   [**Episode 913**](/podcasts/64bbcc3c1e7a5af1a920db320a27b0b6835468de7f8ec5dd8479825f1ad6a500) Copywriting with Ari Zirulnik · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork913_copywritingwithari_Nn27sbyw.mp3)
+*   [**Episode 912**](/podcasts/5ec30b54ebeb75b50f224dcc8dd081dab7242790c60eeec202bc896f613bfd53) Watermarks · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork912_watermarks_27nbdyw1.mp3)

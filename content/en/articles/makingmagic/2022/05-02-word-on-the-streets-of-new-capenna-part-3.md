@@ -349,3 +349,9 @@ I hope you all enjoyed hearing my stories about *Streets of New Capenna*'s card 
 Join me next week when I answer your questions about *Streets of New Capenna* in a mailbag column.
 
 Until then, may you create your own stories with all these cards.
+
+### Drive to Work
+
+*   [**Episode 926**](/podcasts/4b730c836b78681084eab99f07e7d4c9e0303b2d79df941b6b82deafb11737a7) Myr · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork926_myr_237sndye.mp3)
+*   [**Episode 925**](/podcasts/f6bf2d69186e7d919e4b31c51d6581cf159dabad2486f0e2e4f6d6367b118f93) Managing Teams with Brady Bell · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork925_managementwithbrady_D23nsyde.mp3)
+*   [**Episode 924**](/podcasts/4696cbefb69ef13c3942de049d3fc567ea6cdaea3da9c77239cffdbee1d91e9c) Making Magic Trivia · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork924_makingmagictrivia_2438hnsd.mp3)

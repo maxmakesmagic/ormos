@@ -198,11 +198,9 @@ Until then, take the time to listen and connect.
 
 ##### #611: Lorwyn Cards, Part 1
 
-##### #611: Lorwyn Cards, Part 1
-
 This podcast is the first in a four-part series about the card-by-card design stories of *Lorwyn*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork611_lorwyncardspart1_l0Pz14o1.mp3)
+[Listen and read the transcript](/podcasts/aa046e9992a8dffe8f8f5f66f45eb1a2d2bece983ca033e0697bfabaaa70b3f6) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork611_lorwyncardspart1_l0Pz14o1.mp3)
 
   
 
@@ -210,14 +208,12 @@ This podcast is the first in a four-part series about the card-by-card design st
 
 ##### #612: Lorwyn Cards, Part 2
 
-##### #612: Lorwyn Cards, Part 2
-
 36:39
 
 This podcast is the second in a four-part series about the card-by-card design stories of *Lorwyn*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork612_lorwyncardspart2_9iU20dD3.mp3)
+[Listen and read the transcript](/podcasts/ded9a64c88450e3dc3113bccb873c02c3af0405f893154dde06acbb75894a86c) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork612_lorwyncardspart2_9iU20dD3.mp3)
 
 *   [**Episode 610**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork610_bendsandbreaks_k4JeR340.mp3) Bends and Breaks
-*   [**Episode 609**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork609_designingdirectdamage_Poi7lMnY.mp3) Designing Direct Damage
-*   [**Episode 608**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork608_otherpeopleslessonspoetry_mU7gR4fo.mp3) Other People's Lessons – Poetry
+*   [**Episode 609**](/podcasts/6d6f3f5e54910e1305a5ddab66c80e2d0c339cb6f30cc1bd07025d251bdef143) Designing Direct Damage · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork609_designingdirectdamage_Poi7lMnY.mp3)
+*   [**Episode 608**](/podcasts/405bde91dd0b3e671ef9f513097b1d9491dfd48584b4c6dfb8b2bc4bb3c61fc7) Other People's Lessons – Poetry · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork608_otherpeopleslessonspoetry_mU7gR4fo.mp3)

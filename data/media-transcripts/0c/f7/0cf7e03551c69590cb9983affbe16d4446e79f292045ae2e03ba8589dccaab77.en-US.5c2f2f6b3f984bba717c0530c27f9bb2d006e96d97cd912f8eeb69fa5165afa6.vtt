@@ -1,0 +1,613 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:20.850
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know that means It's time for another Drive to Work, Coronavirus Edition. So what I've been doing for these, because I'm recording them at home, is I had the opportunity to have guests on, which are a little harder to do in my car. So today I have the VP of magic, Bill Rose. So, Bill, say hi.</v>
+
+00:00:21.920 --> 00:00:23.820
+<v Bill Rose>Hello Magic fans.</v>
+
+00:00:24.140 --> 00:00:40.530
+<v Mark Rosewater>So Bill and I have worked together a long time. You started 3 weeks, 3 weeks before me. Yeah, 25 years. OK, so we're going to go back to the very beginning because you start very early. You've been playing Magic longer than almost anybody, so.</v>
+
+00:00:41.320 --> 00:00:56.470
+<v Bill Rose>Yeah, I'll, I'll throw out a weird claim here. There's only a handful of people who started before me. I think I'm the the person who in the world who's played long magic the longest consistently. Like I've never taken a break from magic.</v>
+
+00:00:56.540 --> 00:00:56.890
+<v Mark Rosewater>Yeah,</v>
+
+00:00:58.040 --> 00:01:00.850
+<v Mark Rosewater>Yeah. I think that like quite might be true.</v>
+
+00:01:01.610 --> 00:01:02.460
+<v Mark Rosewater>OK, so</v>
+
+00:01:03.430 --> 00:01:08.840
+<v Mark Rosewater>go ahead, let's talk about you starting. So I mean, I, I, I know this, but the audience doesn't know this. So how did you start playing Magic?</v>
+
+00:01:09.830 --> 00:01:39.000
+<v Bill Rose>I started playing Magic because I was a friend of Richard Garfield. We played bridge together of all things. Richard came to Upenn and joined the bridge club that I was playing in, and he's a gamer and I'm a gamer and we just started playing with my friends and Richard's friends. We all just started playing games together, I think. I think like Robo Rally was one that we would test. Richard always had a game for us to test</v>
+
+00:01:39.690 --> 00:02:10.320
+<v Bill Rose>and then one day he came back and he had an early version of Magic. I mean, the first version of Magic was one deck of cards that both players drew from and it was 5 colors. Like it was miserable. You know, you could have a hand of black cards and you've drawn 20 land, but none of them are a swamp. It's just like, it was chaotic. But that only lasted a couple of weeks and before he got to each person having their own deck. So that's how I got in. I was like</v>
+
+00:02:10.390 --> 00:02:12.190
+<v Bill Rose>one of the original play testers.</v>
+
+00:02:12.260 --> 00:02:19.670
+<v Mark Rosewater>OK, So talk about that. Talk about like when we say alpha, we don't mean the published alpha, we mean the play test alpha. What was that like?</v>
+
+00:02:21.070 --> 00:02:24.780
+<v Bill Rose>So it was interesting, like we had these cards that were</v>
+
+00:02:26.450 --> 00:02:31.060
+<v Bill Rose>maybe 1/4 of the size of original cards that Richard handmade,</v>
+
+00:02:32.140 --> 00:02:32.730
+<v Bill Rose>so.</v>
+
+00:02:32.780 --> 00:02:33.800
+<v Mark Rosewater>They're cardboard, right? Would.</v>
+
+00:02:33.810 --> 00:03:03.200
+<v Bill Rose>Help them. They were there was in fact, he used I mean, he used art from D&amp;D. He used art from the Calvin and Hobbes comics, but he had these little handmade cards. And if you think the rules were complicated now, like back then, like Counterspell would just say, you know, spell fizzles and you'd be like, OK, we'll just kind of work around it. But cards were really limited then. Like even comments like you just, you know, if Richard printed up five</v>
+
+00:03:03.270 --> 00:03:12.090
+<v Bill Rose>100 cards for a play test, that's all the cards that existed in the world. So, you know, if you wanted another common grizzly bear, you had to go out and trade for it.</v>
+
+00:03:12.440 --> 00:03:15.990
+<v Mark Rosewater>So how many cards did you get when you like that? That first when he gave cards to you.</v>
+
+00:03:16.800 --> 00:03:24.360
+<v Bill Rose>A deck, I don't remember if it was 50 or 60, but like you had this deck of cards that was given to you. It was A5 color deck.</v>
+
+00:03:25.190 --> 00:03:29.660
+<v Bill Rose>It was like, it was like the original starter decks. Like you were given this deck of cards</v>
+
+00:03:30.510 --> 00:03:52.750
+<v Bill Rose>and you had to just trade. Like it was a mess. You you had a few extra cards, but you know, you just had to go out and and trade and, and, and like the original starter decks. Like you could be given a deck that had like a Sarah Angel or you could be given a deck that had a crawl worm and like you just hope you got the deck Sarah Angel.</v>
+
+00:03:52.790 --> 00:03:54.870
+<v Mark Rosewater>So do you remember what the first deck you built was?</v>
+
+00:03:56.330 --> 00:03:59.520
+<v Bill Rose>For me, like I've always, so</v>
+
+00:04:01.570 --> 00:04:07.430
+<v Bill Rose>not exactly there was, there was a lot of people that tended to blue</v>
+
+00:04:10.630 --> 00:04:15.530
+<v Bill Rose>just for sort of the illusion. So I I kind of never played a blue deck</v>
+
+00:04:16.470 --> 00:04:26.290
+<v Bill Rose>just because the cards were so much more valuable to trade. I typically would play either white or green mixed with black and red,</v>
+
+00:04:27.420 --> 00:04:57.180
+<v Bill Rose>right, Sort of like creatures and kill. OK. I mean, it was a more limited environment, right? So, you know, And it's hard like, though I do remember one guy, Dave Petty, building the land destruction deck back when, you know, he had sinkholes and I think stone rain and originally only cost three. Yeah, you just go sinkhole, sinkhole, stone rain of like, you're on turn 2-3 and four in game was over. But that's what got Stone Rain</v>
+
+00:04:57.270 --> 00:04:58.680
+<v Bill Rose>cost 4.</v>
+
+00:04:59.250 --> 00:05:01.340
+<v Mark Rosewater>Well, stone ran alpha cost 3.</v>
+
+00:05:01.590 --> 00:05:02.290
+<v Bill Rose>Or three.</v>
+
+00:05:02.350 --> 00:05:05.140
+<v Mark Rosewater>Right. It might have cost 2 and then they changed it to three.</v>
+
+00:05:05.190 --> 00:05:10.840
+<v Bill Rose>Yeah, yeah. No, we had some. Yeah. There were some crazy things. I mean look, originally</v>
+
+00:05:12.350 --> 00:05:16.460
+<v Bill Rose>all the boons which were like giant growth, healing salve, lightning bolts,</v>
+
+00:05:18.870 --> 00:05:20.920
+<v Bill Rose>brains. Well, what is the?</v>
+
+00:05:21.190 --> 00:05:25.200
+<v Mark Rosewater>Healing Savage Giant Growth, and should We Call?</v>
+
+00:05:25.350 --> 00:05:27.070
+<v Bill Rose>Ancestry. Yeah, that's common.</v>
+
+00:05:27.510 --> 00:05:28.260
+<v Mark Rosewater>Yeah.</v>
+
+00:05:28.370 --> 00:05:33.840
+<v Bill Rose>They were all common like it was like these booms and it was like gain 3 life for draw 3 cards.</v>
+
+00:05:36.190 --> 00:05:45.380
+<v Bill Rose>So you can imagine when you opened up your deck you were looking like which common bond did I get? Like for the love of God, don't give me healing, sav.</v>
+
+00:05:45.450 --> 00:05:52.430
+<v Mark Rosewater>Yeah. OK. So you guys, how long did you play test? Like how long did did the play test portion last?</v>
+
+00:05:53.060 --> 00:05:58.030
+<v Bill Rose>Play test Porsche. Well, it lasted probably a year,</v>
+
+00:05:59.650 --> 00:06:09.400
+<v Bill Rose>but then quickly, like after Richard sort of locked down alpha, half of the group went to play test</v>
+
+00:06:11.540 --> 00:06:23.820
+<v Bill Rose>Ice Age and the other half of the group build on playtest Ice Age, and the other half of the group went to build and play test Mirage. Yeah. So I sort of went from alpha playtest to Mirage playtest seamlessly.</v>
+
+00:06:24.440 --> 00:06:27.370
+<v Mark Rosewater>And and Rajan visions were kind of all one thing, right?</v>
+
+00:06:28.320 --> 00:06:32.460
+<v Bill Rose>Yes, whether I mean it was Mirage, Visions, Weatherlight and.</v>
+
+00:06:33.110 --> 00:06:37.240
+<v Mark Rosewater>But most of what they know is weather like you guys didn't that that was a separate team mostly, right?</v>
+
+00:06:37.630 --> 00:06:48.120
+<v Bill Rose>Yeah, I mean, it was right. I mean, you worked on the weather light. It was there. I mean, obviously I worked on the weather light. So there was this through line, but originally</v>
+
+00:06:49.830 --> 00:06:58.840
+<v Bill Rose>and and to be honest with you, at the very original concept, both Ice Age mirage were not concept with concepted with visions or alliance.</v>
+
+00:06:58.890 --> 00:06:59.780
+<v Mark Rosewater>OK, OK.</v>
+
+00:06:59.870 --> 00:07:00.520
+<v Bill Rose>It was</v>
+
+00:07:01.340 --> 00:07:14.470
+<v Bill Rose>but but you know, early, you know, halfway through the design, it was like, ohh, we'll do an expansion. So start thinking about how you do an expansion. But yeah, it was, you know, the whole thing of Mirage was</v>
+
+00:07:16.840 --> 00:07:42.230
+<v Bill Rose>it was an interesting, I mean, we we just started from scratch. Well, here, I'll tell you original idea. I'll tell you something I don't know if most people know. The idea behind Weatherlight and Mirage was that Magic would that Alpha would be retired and that Ice Age would become the only way that you played like you just throw away or put away your cards and that these sets would come out. And in that</v>
+
+00:07:43.320 --> 00:08:10.860
+<v Bill Rose>because of that, Ice Age had a lot of repeats from Alpha in its very early design because it was meant to replace Alpha. It was more like the way we used to do core sets like this one retires the other one. And Mirage never never really did that because we by the time we were into like the heavy designer for marriage, we had already realized that once you know, no Magic cards will ever get retired everywhere.</v>
+
+00:08:12.240 --> 00:08:16.710
+<v Mark Rosewater>Right, because really nice is gonna be different back originally, right then that world.</v>
+
+00:08:17.000 --> 00:08:20.770
+<v Bill Rose>Yes. Well, well, no. Yes and no</v>
+
+00:08:22.720 --> 00:08:33.660
+<v Bill Rose>Ice Age was really going to get into a different back and that we were deciding what to do with the sets between. You know, I've had well, you've been involved in this. We've talked about</v>
+
+00:08:34.710 --> 00:09:02.020
+<v Bill Rose>not necessarily different back, but updating and changing the back of Magic cards for for 25 years. Like what does Deckmaster mean? Yeah, like we could do, you know, it's like, you know, the deck, the back looks like it's 1995 in the front of the cards look so cool. But you know, I think I think the backs are here to stay forever, unless you're talking about digital. We have some really cool vaccine arena.</v>
+
+00:09:02.090 --> 00:09:05.010
+<v Mark Rosewater>Yeah. OK. So you were on the play</v>
+
+00:09:05.080 --> 00:09:10.480
+<v Mark Rosewater>best team win. When did you know that it was going to be made? At what point was it clearly being made?</v>
+
+00:09:11.960 --> 00:09:13.190
+<v Bill Rose>Are you talking about?</v>
+
+00:09:13.200 --> 00:09:15.670
+<v Mark Rosewater>Magic. Magic. Talking about magic.</v>
+
+00:09:18.790 --> 00:09:48.290
+<v Bill Rose>You know, Richard at one point had to go out and, you know, sort of recruit funds. I don't know that I was that involved. Like I just I'm I'm basically a a very positive person. So I just believed it was going to be made. I was not really, you know, involved in logistics thing like I am now. And then Richard one day just sort of, I mean, this is this, this is before before cell phones. So like, he, you know, had to find you and tell you.</v>
+
+00:09:48.720 --> 00:10:08.260
+<v Bill Rose>I've been told us that, you know, they had reached a contract with Cartamundi and they were gonna have a limited run. You know, we were wondering at first, like, could we, you know, could you sell the million boosters? Like, people just didn't know. Yeah, we really didn't know. And it just blew your mind. Like, you know, we're going to print a million cards. While that's a lot, I mean, well, it's actually.</v>
+
+00:10:08.270 --> 00:10:13.650
+<v Mark Rosewater>Not well, so talk about talk about it coming out so it magic is.</v>
+
+00:10:14.230 --> 00:10:19.180
+<v Bill Rose>Coming out, I mean, it came out in the stores and like it was just evaporated,</v>
+
+00:10:20.480 --> 00:10:25.490
+<v Bill Rose>but each of us on the Play Test team was sent a display of alpha.</v>
+
+00:10:27.070 --> 00:10:27.720
+<v Mark Rosewater>OK.</v>
+
+00:10:27.730 --> 00:10:28.200
+<v Bill Rose>And</v>
+
+00:10:29.190 --> 00:10:31.980
+<v Bill Rose>we just sat home one night and opened it up.</v>
+
+00:10:35.780 --> 00:10:40.250
+<v Bill Rose>OK, You know, it was fun because for us it was really seeing the cards like,</v>
+
+00:10:40.960 --> 00:10:48.180
+<v Bill Rose>I mean, it's like doing a plate test net. Well, it was more than a play test now because we had known a lot of the final names,</v>
+
+00:10:48.930 --> 00:11:12.400
+<v Bill Rose>right? Because because back then, even through Mirage, the designers named the cards. He did everything but the art. So the names were finalized. So it was just really cool to see these cards that you played with no art or alternate art, what they look like in their real form. It was just, it was just fun to play with the cards. But in some ways, like when Alpha came out,</v>
+
+00:11:13.150 --> 00:11:26.000
+<v Bill Rose>we were, we had been, we had been playing alpha for months because we had the the final playtest cards. Yeah. So that's pretty interesting. You know, it was just, it was like this crazy thing where we were wondering, well,</v>
+
+00:11:27.540 --> 00:11:57.720
+<v Bill Rose>wondering would Magic last long enough for us to publish Mirage? Like that was a question that we talked about in in the design team. Like, OK, like we talked to some of our design because we said like we're going to do a lot of work here to put the set together. And we just wanted everybody on the design team to know there's some chance that like we do all this work in the set never gets published because we don't know what's going to happen for Magic. So we</v>
+
+00:11:57.800 --> 00:12:06.670
+<v Bill Rose>when it let people know like you know, you may do 3 work, three years work of design work and the set never gets published cause magic's not here.</v>
+
+00:12:08.100 --> 00:12:08.490
+<v Mark Rosewater>So.</v>
+
+00:12:08.500 --> 00:12:12.450
+<v Bill Rose>Obviously you look back at that and you're like, that's just crazy talk.</v>
+
+00:12:13.120 --> 00:12:14.690
+<v Mark Rosewater>Well, we didn't know. We didn't know.</v>
+
+00:12:14.760 --> 00:12:32.230
+<v Bill Rose>You just didn't. I mean that, but that's just sort of goes you to your mindset. Like, you know, people were like, can we sell a million boosters? Well, magic be here in two years? Like, these were real conversations at the time, and you look at them back now and you're like, how? How naive were we?</v>
+
+00:12:32.780 --> 00:12:38.120
+<v Mark Rosewater>OK, So what is your what is the story of your first interaction with Seeing Magic</v>
+
+00:12:38.200 --> 00:12:45.670
+<v Mark Rosewater>being a hit like? What was your first sort of like interacting with people or player? Like what was your first kind of like? Oh my God, this is a hit story.</v>
+
+00:12:47.080 --> 00:12:49.870
+<v Bill Rose>I mean the first. To me, it was more,</v>
+
+00:12:52.560 --> 00:13:00.110
+<v Bill Rose>it was less about interaction and more about going to the store and trying to buy cards. And they're like, no, we're out.</v>
+
+00:13:02.020 --> 00:13:28.990
+<v Bill Rose>So you go to the because we already had a, we already had a display. So like you're playing with it. You're doing things. Yeah. You go to the store and you're like, we'd like to buy another display. And they're like, we're out. So you go to another store and like they're out. And then you talk to Richard and he's like, yeah, we're trying to do another print run. And then I know like it's, I didn't know it was going to be the mega hit that it is today, but like I knew, I knew at that stage that marriage would be published.</v>
+
+00:13:31.210 --> 00:13:36.560
+<v Mark Rosewater>OK, so how do you go from being a play tester to being a Wizards of the Coast employee?</v>
+
+00:13:38.530 --> 00:13:47.260
+<v Bill Rose>OK, so this so this if you want to go into crazy story time, this will give you crazy story. So one of the other way. So as it turns out,</v>
+
+00:13:49.250 --> 00:13:50.230
+<v Bill Rose>you know, I,</v>
+
+00:13:51.580 --> 00:13:54.980
+<v Bill Rose>I knew I was very good friends with Richard's first wife,</v>
+
+00:13:56.390 --> 00:14:19.470
+<v Bill Rose>Lily, right? So, and that's sort of how we got connected. And then I was also friends with and, and my design lead design partner with Joel Mick. And you know, Joel and I are, are, are really good friends and we were, we were friends from college. So I got a lot of Joel stories, but.</v>
+
+00:14:19.480 --> 00:14:20.110
+<v Mark Rosewater>This is the original.</v>
+
+00:14:20.120 --> 00:14:23.620
+<v Bill Rose>Story So anyway, Joel was</v>
+
+00:14:24.380 --> 00:14:42.740
+<v Bill Rose>Joel. Joel had already joined Wizards of the Coast, as well as Richard and Dave Scaff and Jim Lin. And I was friends with Scaff and and Jim, but I mean, not not the like I'm good friends with them now. Back then I wasn't, you know,</v>
+
+00:14:43.660 --> 00:14:45.670
+<v Bill Rose>we, we didn't know each other all that well.</v>
+
+00:14:46.810 --> 00:15:17.200
+<v Bill Rose>And anyway, Joel called me up and actually he called me up to take over, to come in and lead the design of Mirage, right. He just like come in and we were Wizards of the Coast had a lot of creativity back in the early 90s and not a lot of business sense, right? And I have a business degree and I have been managing a, you know, a multi $1,000,000 budget. So that's really why I hit came he he got me to come in. The interesting story is I fly in for my interview</v>
+
+00:15:17.810 --> 00:15:27.550
+<v Bill Rose>and like Joel supposed to lead the interview and he calls me the day before. He says I'm not going to be there that week. I'm not going to be there.</v>
+
+00:15:28.570 --> 00:15:40.910
+<v Bill Rose>So other people are going to interview you. I'm like, OK, so I come in on like a Wednesday night or Thursday night, I forget which one. And I'm there through the weekend. I spend, you know, two days at the office.</v>
+
+00:15:41.930 --> 00:15:45.360
+<v Bill Rose>I know people. I'm hanging out with my friends, going to dinner with them,</v>
+
+00:15:46.520 --> 00:15:53.230
+<v Bill Rose>fly back home. Joel calls me on Monday morning and says, how did the interviews go? And I said nobody interviewed me.</v>
+
+00:15:55.320 --> 00:16:24.590
+<v Bill Rose>So that just gives you the insight. So like a month later, I fly back. I actually have my interviews. They offer me a job and I come out and here I am. I originally came out, I was just going to stay for a year or two and you know, do Mirage and maybe a little bit more and go home. But you know, I like, I fell in love with Magic. I, you know, instantly when I played it, even though when I played my first game of Magic, it was miserable, like the lands didn't work.</v>
+
+00:16:24.710 --> 00:16:55.430
+<v Bill Rose>You were, you stumbled over the rules because you had rules interactions that Richard would go, I have no idea, but I loved it. Like I knew instantly like as clunky. I mean, it was almost like playing a digital game nowadays that crashes all the time. Like you play the game and it's crashing and you hate it for crashing, but you know, it's this wonderful game that you need to make better. And that's what Magic was to me. And when I came out to Wizards of the Coast after a year, I was like, I really like the people. I love</v>
+
+00:16:55.500 --> 00:17:06.500
+<v Bill Rose>the mission. I just wanna, you know, I just wanna stay. And like you, I'm, you know, I'm here. Like I, you know, I kind of, you know, dedicated a lot of my life to making Magic better.</v>
+
+00:17:06.750 --> 00:17:26.740
+<v Mark Rosewater>So, so real quickly filled the audience and then we'll go on. I often cause the second wave. So like R&amp;D had a bunch of people, mostly early playtesters and stuff you actually didn't come out with with Scaff and Jim and some of the projectors and a bunch of them decided they wanted to make other games. So they hired a bunch of people to be the people who do magic,</v>
+
+00:17:26.890 --> 00:17:32.000
+<v Mark Rosewater>and it was me and you and William Jockish and Mike Elliott.</v>
+
+00:17:33.540 --> 00:17:38.700
+<v Mark Rosewater>Yeah. And the four of us. Like there's a period of time where we were the development team that every set we did.</v>
+
+00:17:38.710 --> 00:17:43.740
+<v Bill Rose>We were, yeah, we were the design and development team, for good or bad.</v>
+
+00:17:43.750 --> 00:17:44.420
+<v Mark Rosewater>Yeah.</v>
+
+00:17:44.490 --> 00:17:46.410
+<v Bill Rose>Yeah. No, there's a lot of, you know,</v>
+
+00:17:48.320 --> 00:17:48.740
+<v Bill Rose>Yeah,</v>
+
+00:17:49.370 --> 00:18:02.360
+<v Bill Rose>it was a very interesting period and how we designed. I mean, nowadays, like, Mark, if you and I went back and, you know, just told all the new people in the office how we,</v>
+
+00:18:03.730 --> 00:18:08.640
+<v Bill Rose>you know, first developed Ravnica and some of these things like, they would just blow their mind.</v>
+
+00:18:08.770 --> 00:18:09.420
+<v Mark Rosewater>Yeah.</v>
+
+00:18:11.100 --> 00:18:11.700
+<v Bill Rose>You know.</v>
+
+00:18:11.770 --> 00:18:12.900
+<v Mark Rosewater>What just we did?</v>
+
+00:18:14.840 --> 00:18:16.090
+<v Bill Rose>Crazy stuff.</v>
+
+00:18:16.920 --> 00:18:26.790
+<v Mark Rosewater>Well, it's funny, I go back and I think about what I would have thought, right? Go back 25 years and just pitch things we actually did. And yeah, they would have sounded crazy, but.</v>
+
+00:18:27.340 --> 00:18:34.870
+<v Bill Rose>But who knows, Like maybe some of the crazy things we did in the first five years will come back. Some of the stuff keeps coming back.</v>
+
+00:18:34.920 --> 00:18:41.820
+<v Mark Rosewater>Yeah, things return. OK. So you and I get hired in the fall of 1995.</v>
+
+00:18:42.570 --> 00:18:43.110
+<v Bill Rose>October.</v>
+
+00:18:43.120 --> 00:18:47.470
+<v Mark Rosewater>95 yeah, October 95. You started early October. I started late October in 1990.</v>
+
+00:18:47.480 --> 00:18:48.500
+<v Bill Rose>Five. The last computer.</v>
+
+00:18:48.590 --> 00:18:52.930
+<v Mark Rosewater>You did I I had no desk or computer for awhile because Joel saves you your desk.</v>
+
+00:18:54.280 --> 00:18:54.810
+<v Bill Rose>They were.</v>
+
+00:18:55.500 --> 00:19:06.530
+<v Bill Rose>There was like this. November in December, because we were moving to the new building in January. Yeah, where you had no desk or computer and you had to, like, run around and borrow.</v>
+
+00:19:06.760 --> 00:19:10.450
+<v Mark Rosewater>Right, I had to use people's computers when they weren't using their computer. I.</v>
+
+00:19:10.460 --> 00:19:16.070
+<v Bill Rose>Mean, right. You think about it today, it's like you don't have your own computer. Like this is crazy.</v>
+
+00:19:19.020 --> 00:19:29.850
+<v Mark Rosewater>OK, So what when you think back to the early days to that, that that.. Me, you, William and and and Mike, what is your, what is your memory of that time period like? What do you remember?</v>
+
+00:19:31.950 --> 00:19:32.880
+<v Bill Rose>You know, I just</v>
+
+00:19:34.810 --> 00:19:40.100
+<v Bill Rose>all you, you, me and and this goes with Scaff and Joel and Jim.</v>
+
+00:19:40.970 --> 00:19:44.760
+<v Bill Rose>We argued a lot, but in a good way, like we</v>
+
+00:19:46.210 --> 00:19:48.600
+<v Bill Rose>all of us enjoyed arguing.</v>
+
+00:19:49.240 --> 00:20:19.010
+<v Bill Rose>So and I know like with scaff, like I could have screaming matches with Scaff and somebody would come by and think like these guys hated each other and this was his toxic work environment. And after the argument, like sketch and I just loved it. Like we just like it was and and we truly like we argue like we didn't like put the other person down. We just argued our ideas. So there was this very interesting environment where we just did these things and then the.</v>
+
+00:20:19.200 --> 00:20:20.740
+<v Bill Rose>The other thing I remember from arguments</v>
+
+00:20:21.840 --> 00:20:25.530
+<v Bill Rose>with cards and negotiations, I remember</v>
+
+00:20:27.830 --> 00:20:37.170
+<v Bill Rose>offering to buy William pizza for lunch if he voted for me on a topic in a design meeting. And staff is so annoying, like we</v>
+
+00:20:38.710 --> 00:20:47.040
+<v Bill Rose>that like we have a two to two tie, but William, if you change your vote and vote for me, I'll buy you pizza for lunch. And he was like done.</v>
+
+00:20:49.210 --> 00:21:03.760
+<v Bill Rose>I, I wish I could remember what I won in the cards that happened. The other interesting story I'll tell you is we would remember, we would go through before final editing, we would go through the card sets, card by card with the whole team.</v>
+
+00:21:04.230 --> 00:21:04.940
+<v Mark Rosewater>Yeah.</v>
+
+00:21:05.120 --> 00:21:07.200
+<v Bill Rose>And it would take us like 12 hours.</v>
+
+00:21:07.260 --> 00:21:07.710
+<v Mark Rosewater>Yes.</v>
+
+00:21:08.850 --> 00:21:36.300
+<v Bill Rose>I mean, it was just crazy and to make it to, and I thought, OK, one of the things I'll do to make it better, I'm like, you're only allowed three. You're only allowed to stop three times. You can have three complaints with the card set because this was after months and months of play testing. So I said to everybody, you've got three times where you can stop the group. We'll listen to you. We'll we'll, you know, like it's all going to be important</v>
+
+00:21:37.380 --> 00:21:47.610
+<v Bill Rose>and scaff and you know, we used to go through call. We do white, then we do blue, then you know, we go and Uber color and we do like white common, white on common, white, rare blue and so on.</v>
+
+00:21:48.990 --> 00:22:04.920
+<v Bill Rose>We didn't get through white common in scaff used all of his three and he was like, we got to wait. Uncommon in scouts, like I got a problem and I'm like, you used your three and then we argued about that for an hour. So anyway, it was pretty fun. Like it was, you know, it was,</v>
+
+00:22:05.660 --> 00:22:11.680
+<v Bill Rose>it was a good time. Like we really didn't know what we were doing. Everybody got along,</v>
+
+00:22:12.480 --> 00:22:21.490
+<v Bill Rose>you know, like we were. We like working, you know, working till 11:00 at night was not uncommon at all.</v>
+
+00:22:22.140 --> 00:22:42.190
+<v Bill Rose>Like in on some of these periods and like we hung out together. It was like, it was a really fun time. It was a really fun time. I, I, I looked back at those days very fondly. And I also looked back at those days and I'm like, good God, how did we not destroy this game? We had no clue of what we're doing when I look at it towards today's standards.</v>
+
+00:22:42.920 --> 00:22:55.160
+<v Mark Rosewater>Yeah, I mean, it's funny when you look back to me at the old times, it it we've learned a lot over the years, but back then we just didn't know because we hadn't done it. And there's a lot of us sort of figuring out as it went along.</v>
+
+00:22:55.860 --> 00:23:05.240
+<v Bill Rose>I'll say this, if you look at Magic in like 5 year periods, like take Alpha, take a set five years later, go five years, five years, five years,</v>
+
+00:23:06.150 --> 00:23:12.050
+<v Bill Rose>you see a giant step forward in the quality of the product,</v>
+
+00:23:13.650 --> 00:23:43.190
+<v Bill Rose>from the gameplay to the art, to the story, to the names to draft. Like every part of the, the, the game takes a leap forward. And like, that's one of the things I'm most proud of of. You know what, what the Wizards, you know, team has done over the years the and not just, you know, me or my direct team or R&amp;D, but it's like it is the entirety of Wizards that is just better.</v>
+
+00:23:43.720 --> 00:24:02.730
+<v Bill Rose>Even like from a production like every other TCG has its production based on what Magic pioneered in the early days. Yeah, like we are so and that and that makes me very, very proud of what Wizards is a family has accomplished.</v>
+
+00:24:03.140 --> 00:24:13.390
+<v Mark Rosewater>OK. So I'm going to go through your a little bit here. So at some point, so when you first got there, Joel was sort of a head designer, developer, it was 1 roll at the time and then Joel</v>
+
+00:24:13.530 --> 00:24:15.580
+<v Mark Rosewater>to become the brand manager of Magic, right?</v>
+
+00:24:15.930 --> 00:24:29.060
+<v Bill Rose>Yeah, like here's in some weird, like it was this weird thing where Joe was never in our and D he was always like this. He was always in the business marketing person. I mean, Joe's a lawyer by train, by training.</v>
+
+00:24:30.680 --> 00:24:34.990
+<v Bill Rose>And back then we really didn't have a lead designer position</v>
+
+00:24:37.060 --> 00:24:56.030
+<v Bill Rose>because we we we were so independent by set by set. Like nobody was really thinking about all of magic. People were thinking about marriage or Ice Age. Yeah. So when I came in, right. I probably, this is probably with you leading Tempest</v>
+
+00:24:57.210 --> 00:25:18.760
+<v Bill Rose>is when I would say the lead designer of magic really developed because back then I was leaving magic as a whole. But clearly you were leading that set like I was leading. How's Tempest going to plug into all of Magic? What are we going to do after Tempest?</v>
+
+00:25:18.920 --> 00:25:27.510
+<v Mark Rosewater>Right. So, so you spent some period of time as the head designer, head developer work side the condensed into one role in the early days and you you had that role.</v>
+
+00:25:27.620 --> 00:25:31.270
+<v Bill Rose>Probably to like 2002.</v>
+
+00:25:31.370 --> 00:25:33.320
+<v Mark Rosewater>2003 in December.</v>
+
+00:25:33.690 --> 00:25:39.660
+<v Bill Rose>OK, well, I think like my. I think like in.</v>
+
+00:25:39.830 --> 00:25:42.840
+<v Mark Rosewater>You became VP in like 2002 and you?</v>
+
+00:25:42.850 --> 00:25:44.740
+<v Bill Rose>Just became a VP.</v>
+
+00:25:45.330 --> 00:25:46.400
+<v Mark Rosewater>When you become VP.</v>
+
+00:25:47.290 --> 00:25:53.870
+<v Bill Rose>I became VP but I stayed in magic in like 97. OK, but in 2002 we had a major rework.</v>
+
+00:25:54.830 --> 00:25:55.380
+<v Mark Rosewater>OK.</v>
+
+00:25:55.610 --> 00:26:12.820
+<v Bill Rose>And I took over a lot of, I started I think 2002, I started taking over a lot of more business oriented ideas. And that's when like at the like in August of 2002 that happened and that's when we started to</v>
+
+00:26:13.470 --> 00:26:24.500
+<v Bill Rose>I'd say like for the next year was sort of redesign the the structure of R&amp;D and then part of that was to hand off the lead designer role.</v>
+
+00:26:25.500 --> 00:26:30.230
+<v Mark Rosewater>Right. I, I know there period of time you were trying to sort of do both things and it's just clear you couldn't do both things.</v>
+
+00:26:30.520 --> 00:26:56.190
+<v Bill Rose>Yeah. And it was just figuring out like, I mean, when we had a major reorg in August of 2002 and I didn't really have, I knew before the average person did, but I didn't like I didn't get to plan. So like 2003 was a lot of planning. So that's what and that's where then I turned the reins over to you. And at the time, I guess where was Randy</v>
+
+00:26:56.270 --> 00:26:57.140
+<v Bill Rose>all of this like?</v>
+
+00:26:57.150 --> 00:27:00.880
+<v Mark Rosewater>Randy was my boss at the time. He was the director of Magic, right?</v>
+
+00:27:01.410 --> 00:27:05.560
+<v Bill Rose>Yeah, yeah, yeah, yeah. Because I was taking, I took over Dungeons and Dragons.</v>
+
+00:27:06.530 --> 00:27:11.540
+<v Bill Rose>Yeah, like until in July of 2002,</v>
+
+00:27:12.270 --> 00:27:28.660
+<v Bill Rose>I the the only I I played Dungeons and Dragons in college and I enjoyed it, but like I was just some scrub player who played. And then in August of 2002, it's like, Billy, you, you have the, the Dungeons and Dragons team now. I mean,</v>
+
+00:27:29.410 --> 00:27:59.080
+<v Bill Rose>I never, I'm, I'm a Magic designer in my history. I'm not a D&amp;D designer. But yeah, you know, obviously, I guess by Dean, the, the, the accomplishment I'm most proud of of D&amp;D is while I never, I didn't, I don't take, I take 0 design credit for 5th edition, but I created the environment that we could do 5th edition. That's like, that was my business. And then DND went off to be on its own great studio. So</v>
+
+00:27:59.600 --> 00:28:02.420
+<v Bill Rose>that's my little D and excursion on the Magic Podcast.</v>
+
+00:28:02.430 --> 00:28:08.080
+<v Mark Rosewater>OK. So basically since then, I mean you've, you've been the VP of R&amp;D. So since</v>
+
+00:28:08.700 --> 00:28:10.370
+<v Mark Rosewater>you're saying 90.</v>
+
+00:28:10.680 --> 00:28:14.430
+<v Bill Rose>97 I I mean, I mean, keep in mind,</v>
+
+00:28:16.190 --> 00:28:19.210
+<v Bill Rose>you know, VP's back then we're time it does.</v>
+
+00:28:19.220 --> 00:28:20.000
+<v Mark Rosewater>Yeah, true.</v>
+
+00:28:20.130 --> 00:28:32.250
+<v Bill Rose>Like Peter was like, ohh, make you VP. I don't know what like it was crazy. But yeah. So really, where, where are you going? And it's sort of like connects my business. My, my,</v>
+
+00:28:33.350 --> 00:29:03.280
+<v Bill Rose>my pre Magic love. Like I, I, I understand design and I love design, but really where I look is like connecting the business and, you know, since you're, you know, the early aughts, I've been more focused on where magic's going to be 3 years from now than where it is now. Yeah, right. Like I would say like right now I am much more focused on the 2022 products that I am on the 2020 or 2021 products</v>
+
+00:29:03.420 --> 00:29:07.150
+<v Bill Rose>completely. Yeah. I mean, I mean, I mean like you and I partner on a lot of things, Mark.</v>
+
+00:29:07.160 --> 00:29:12.020
+<v Mark Rosewater>Yeah, well, one of the things interesting when people talk about sort of influence on magic,</v>
+
+00:29:12.860 --> 00:29:31.490
+<v Mark Rosewater>I'm the public face. So people know I've had a big influence on magic. But one thing I want to point out is I think you and I, the the two people that just have the largest influence, I mean, part of it, we've both been there for 25 years. But that I, I think one of the reasons is fun interview. I don't think people realize sort of how much you've done for magic behind the scenes.</v>
+
+00:29:33.090 --> 00:29:38.120
+<v Bill Rose>Some I have been referred to as like the Star, my Star Wars characters, the Emperor.</v>
+
+00:29:38.230 --> 00:29:38.860
+<v Mark Rosewater>Yeah.</v>
+
+00:29:41.110 --> 00:29:43.350
+<v Bill Rose>Yeah. I mean, yes, I mean, there's a lot.</v>
+
+00:29:44.060 --> 00:29:52.670
+<v Bill Rose>Um, yeah, I'm quietly behind the scenes. But you know, we're obviously there's nothing that Magic does every</v>
+
+00:29:54.500 --> 00:30:19.800
+<v Bill Rose>everything good that you've seen with Magic I've had my hand in and everything bad that's happened with Magic, I've also had my hand and so good or bad. But you know, as I said, like everything, you know, everything moves forward at the end of the day. Like I'm a gamer. I love all games. I really love card games and I really love Magic, and</v>
+
+00:30:20.530 --> 00:30:22.750
+<v Bill Rose>you know, my mission is to make magic better,</v>
+
+00:30:23.520 --> 00:30:25.210
+<v Bill Rose>whatever, whatever that means.</v>
+
+00:30:25.620 --> 00:30:37.760
+<v Mark Rosewater>So it looks I'm I'm about to get to my den. It looks like our time is up because I'm I'm almost there. But I want to thank you. Like I said, for people that don't really know there,</v>
+
+00:30:38.500 --> 00:30:55.370
+<v Mark Rosewater>Bill has had more influence on magic than than. I mean, I'm the only person that even rivals Bill of about of input on magic. So I might have been more front facing than Bill, but Bill's been behind the scenes doing a lot, a lot of stuff. 6th edition rules and all sorts of things you might not know that Bill had his hand in.</v>
+
+00:30:56.280 --> 00:31:09.380
+<v Bill Rose>That was a mess. Hey, I want to leave with one thing. The Easter egg for if you take a look at 2019 and 2018 Magic had a lot of positive surprises</v>
+
+00:31:09.460 --> 00:31:12.940
+<v Bill Rose>that our fans loved and things that people thought we would never do.</v>
+
+00:31:14.270 --> 00:31:29.540
+<v Bill Rose>So the puzzle for people to figure out is I think in, I think over the next 18 months there is as many cool new innovations as we've had in the last 18 months. So try to figure out what they are.</v>
+
+00:31:29.650 --> 00:31:31.400
+<v Mark Rosewater>There's a lot of cool stuff coming your way.</v>
+
+00:31:32.700 --> 00:31:47.700
+<v Bill Rose>I, I, I tell when I have the distributor conference, you know, and I sit there, I told the distributors, we're gonna blow your mind once again. The last two distributor conferences, we've blew your mind. The next two are going to blow your mind once again. So OK.</v>
+
+00:31:48.060 --> 00:31:50.910
+<v Mark Rosewater>Well, thank you. Thank you so much for being on the podcast.</v>
+
+00:31:50.980 --> 00:31:51.890
+<v Bill Rose>I enjoyed.</v>
+
+00:31:52.240 --> 00:32:03.010
+<v Mark Rosewater>But anyway, guys, I'm, I'm at my den, so we all know that means means this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you, Bill. Bye, bye, bye bye.</v>

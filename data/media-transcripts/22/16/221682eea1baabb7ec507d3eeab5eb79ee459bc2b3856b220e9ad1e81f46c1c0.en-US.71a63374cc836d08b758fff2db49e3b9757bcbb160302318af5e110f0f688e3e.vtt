@@ -1,0 +1,388 @@
+WEBVTT
+
+00:00:00.990 --> 00:00:31.220
+<v Mark Rosewater>I'm pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK, so today I'm talking one of my favorite stories. I'm going to talk about split cards. Now, I must preface this by saying one of the things about doing this podcast for so long, like I'm in the six hundreds now, is whenever I come up the topic, I'm like, have I done this shopping before? And I didn't know whether I had done this Flickr topic before. I looked and I looked and I couldn't find it. So maybe I did, maybe I didn't. If I did, I'll add new content. So it'll be it'll be new,</v>
+
+00:00:31.500 --> 00:00:46.130
+<v Mark Rosewater>but this is one of my favorite stories. So I've kind of surprised I couldn't find a podcast where I did it. And once again, maybe I did and just it didn't show up. But anyway, I'm telling it again, if I did. OK, so split cards. So for those who don't know what split cards are,</v>
+
+00:00:47.380 --> 00:01:04.840
+<v Mark Rosewater>imagine a Magic card turned on its side and instead of having one card, you have two cards on it, and then you can cast either card. I'm going to talk about how split cards came to be and sort of talk about how they've become a tool that we use in Magic. That is something that has become</v>
+
+00:01:06.390 --> 00:01:35.680
+<v Mark Rosewater>reoccurring, I guess is a good way to say it's a deciduous mechanic that we use when we want to use and it's showing up a bunch of times. OK, so let's go back to the very beginning of split cards, which is Unglued. So Unglued had a card in it called BFM Big Furry Monster, and it was carved so big 9999. That had to go into two cards. You had to have a left side and the right side. So in order to cast it, you have both sides in your hand.</v>
+
+00:01:36.720 --> 00:01:47.330
+<v Mark Rosewater>That according to all our market research was the most popular card in Unglued. Well, Unglued out of the gate was very, very popular so much so that we</v>
+
+00:01:48.310 --> 00:02:05.910
+<v Mark Rosewater>I was asked to design an unglued 2. Now in between me starting to design it, we overprinted it and ended up having some issues and then we unglue 2 never happened, but I was I did design on gluten. In fact, we got as far as getting art in. There's art for it and then</v>
+
+00:02:07.170 --> 00:02:36.960
+<v Mark Rosewater>it, uh, it got put on hiatus, never to be made. Now there's some of the art ended up in unhinged and some of the card designs ended up unhinge, but a lot of it never ended up anywhere. I've written a couple of different articles talking about it, posting art and cars and stuff from it. But anyway, the most important thing for this story is that in, so I was trying inspired by BFM. I'm like OK, how do I come up with something as cool as BFM?</v>
+
+00:02:37.160 --> 00:02:50.290
+<v Mark Rosewater>And so I said well let's work backwards. So BFM is a card so big that it fits onto it requires 2 Magic cards. What have we made a card so small that two of them fit on one card?</v>
+
+00:02:51.080 --> 00:03:11.890
+<v Mark Rosewater>And that's where I started from, the idea of, OK, why, you know, instead of having a half a half a card on a card, what if we had two cards? Then we had figured out if you turn it sideways, you can fit 2, I mean roughly 2 Magic cards. You know, the dimensions are such that if you turn it sideways, I mean, it's a little squat, but it looks very, very close to two Magic cards.</v>
+
+00:03:13.430 --> 00:03:42.920
+<v Mark Rosewater>And so the question was, well, what would you do? And so I just said, OK, if I opened up a pack and there was there was a card that had two cards on it, what do I think I could do with it? And I said, OK, well, my assumption is I could cast one of them. And that seemed to be the obvious answer is, OK, well, you have two choices and you can cast one of them. So that's how this first split card was made. The first split cards were just sort of an anti BFM made for unglued to, but then Unglue 2 got put on hiatus. It didn't get made</v>
+
+00:03:43.400 --> 00:03:56.670
+<v Mark Rosewater>and now it did not get made. It looked like it was never getting made. So it wasn't like it got pushed off. Like unstable got pushed back a few times, but every time unstable got pushed back, no one was saying we weren't making it. Just like, oh, we're going to wait longer to release it,</v>
+
+00:04:01.580 --> 00:04:10.880
+<v Mark Rosewater>but I'm blue 2 is pretty clear that it was not getting made. In fact, I didn't even think we were going to make another upset at that point. I mean, later we would make unhinged and unstable, but.</v>
+
+00:04:12.480 --> 00:04:22.260
+<v Mark Rosewater>And so I had what I thought was a pretty cool idea, but I didn't know where to use it or what to do with it. So flash forward a couple of years</v>
+
+00:04:23.570 --> 00:04:47.000
+<v Mark Rosewater>here at my dad's house in Tahoe. So I and Bill Rose and Mike Elliott were the design team for Invasion and we decided to go away for a week. My dad back in the early days, R&amp;D would go visit my dad as a getaway and anyway the three of us were there working and</v>
+
+00:04:48.110 --> 00:05:18.500
+<v Mark Rosewater>invasion. The basic idea of invasion was we wanted to do a gold set where the whole set was based around multicolor and it was loosely based on something called spectral Chaos, which Barry Reich, the first person ever playing Magic with Richard Garfield. He's one of the original playtesters. He different play test teams had went off and made their own sets. The East Coast play testers made Ice Age the the bridge club group made</v>
+
+00:05:18.570 --> 00:05:48.640
+<v Mark Rosewater>Mirage anyway, buried by himself made us that called spectral Chaos that we had never made. And so but we had the we had purchased it or whatever. So Bill decided that we would use it as a springboard. We loved the idea. And so invasion really was the start of Bill as head designer. And one of the things that Bill was very up on was having more themes. Invasion really is the start of what I call the third age where blocks started to have</v>
+
+00:05:48.720 --> 00:06:01.480
+<v Mark Rosewater>themes. They were about something. Before that it was like ohh every said had two mechanics. What are they? They were just two mechanics where invasion was the first block that said hey, it's about something. This is a multi color block</v>
+
+00:06:03.030 --> 00:06:30.820
+<v Mark Rosewater>and so because we were doing multicolor, it dawned on me that having the split cards the way I had made them originally were they were allied colors. So, you know, one was red and one was green and one was blue and one was black. So I made ally ones and I knew we were doing ally stuff in Invasion. So I said, OK, Bill, I got an idea for you. I know it's a little out there, but I think it's really cool and I think it fits the set really well. So I showed them the split cards</v>
+
+00:06:32.790 --> 00:07:03.120
+<v Mark Rosewater>and I drew them up and it was always my intention that there were two cars in one card. That was how I envisioned it. That's always how I wanted it. And I just thought it was very compelling that when you opened it up and just saw 2 mini cards, I thought it was clear what you needed to do, that people could figure out what you would do with it. That was intuitive and it just was, it was one of these cool things where you just didn't expect it. I'm saying it's something that was Magic going into place that maybe you wouldn't have expected Magic to go, but in a way that was clean and cool</v>
+
+00:07:03.190 --> 00:07:07.470
+<v Mark Rosewater>and flavorful and looked interesting. And so</v>
+
+00:07:08.360 --> 00:07:30.980
+<v Mark Rosewater>I, I was excited, but I was a little nervous. I mean, I made these cards for an unset, right? I made these cards because I, you know, the whole point of an unset is we wouldn't do them in a black border set. So I knew I was pitching something to, to Bill that was a little out there. So I remember, I think I had sketched them up a little bit so I can demonstrate them in any way. I showed them to Bill into Mike because it was at the desk.</v>
+
+00:07:32.490 --> 00:07:51.120
+<v Mark Rosewater>Mike hated them. MM Elliott Mike did not like them. Mike thought they were like, they didn't look like a Magic card. They weren't a Magic card. But Bill was intrigued. And so there were three of us. I clearly wanted them in the set. Bill liked them. Mike did not. But like, OK, 2:00 to 1:00 we put them in the set</v>
+
+00:07:52.340 --> 00:07:52.820
+<v Mark Rosewater>and</v>
+
+00:07:53.500 --> 00:07:54.220
+<v Mark Rosewater>um,</v>
+
+00:07:55.880 --> 00:07:59.980
+<v Mark Rosewater>so MM was not a fan and</v>
+
+00:08:01.300 --> 00:08:06.610
+<v Mark Rosewater>word got around that we had put these in the set because they were pretty out there. They were very different.</v>
+
+00:08:07.840 --> 00:08:19.290
+<v Mark Rosewater>And I mean, I was very open that I'd made them for an unset. I was very open that you'd made them as something a little more experimental. And So what happened was because these were kind of</v>
+
+00:08:21.060 --> 00:08:30.350
+<v Mark Rosewater>different and because Mike was not a fan, Mike was campaigning other places to sort of give, you know, convince other people we shouldn't be doing this.</v>
+
+00:08:31.490 --> 00:08:42.330
+<v Mark Rosewater>Ohh. When we began invasion, basically the news of these had spread throughout the the magic, different parts of the company that did magic.</v>
+
+00:08:43.750 --> 00:08:58.890
+<v Mark Rosewater>And the only person other than me and Bill who liked them was Richard Garfield. And Richard take on it was ohh, this is interesting. Yeah, this is an interesting idea. You know, Richard was definitely able to see like, oh, this is neat idea.</v>
+
+00:09:00.600 --> 00:09:12.970
+<v Mark Rosewater>Everybody else, I mean the rest of R&amp;D, brand marketing sale, like every, anybody who could possibly give us an opinion, their opinion was, yeah, we should not be doing this.</v>
+
+00:09:14.220 --> 00:09:44.390
+<v Mark Rosewater>And no, nobody liked them. I'm other than Bill and I, Bill and I liked them and really thought. And The funny thing was I think that Bill got emboldened by everybody telling him he shouldn't do it. Both Bill and I have a stubborn streak. I mean, I, I always believe as, as the creators of them, I always believed in them, but there was a lot of skepticism. In fact, the very first meeting. So Henry Stern was the lead developer for Invasion. And the very first meeting,</v>
+
+00:09:44.520 --> 00:10:06.020
+<v Mark Rosewater>very first things out of his mouth was, OK, can we just kill these? And I was like, whoa, whoa, whoa, whoa. Henry, Henry, could we play them for, you know, before we killed them? Let's see if there's any doubt. And I said to him, I know the way they're laid out is weird. You know, there's different ways to lay them out. They could look like a more traditional card. That's not what I wanted. That's not my plans. But I was trying to convince Henry not to kill them.</v>
+
+00:10:07.510 --> 00:10:37.740
+<v Mark Rosewater>And so I said to him, look, let's just play with them. Let's see how they play and then we'll decide from there. And eventually we've played with them. And I got Henry degree that they played well and they were fun. And you know, I got Henry degree that like, well, let's worry about I, I said, there's ways to lay them out that are much more like a normal looking Magic card. You know, my idea is a little more out there, but let's, let's see. And so little by little, I got Henry to agree that the cards played well. And then little by little, I got him in the team.</v>
+
+00:10:37.810 --> 00:10:53.850
+<v Mark Rosewater>You agree that the layout was intuitive and, you know, would be something the players would like. Meanwhile, Bill did the same stuff with the Brand team. Yeah. I mean, the interesting thing to me is the fact that we got them printed after</v>
+
+00:10:55.150 --> 00:11:25.380
+<v Mark Rosewater>I mean it was it was an uphill battle. Of all the the battles that I've had to win, it's one of the ones that was the hardest because it really was me and Bill against the world for quite a while. But little by little, I mean the mechanic was fun. The mechanic was cool. So we ended up doing them invasion. We did them on five cards. Ohh, early on, by the way, they were going to give them just I don't like just name them like the name any card like it's this and that it's like just two names. And I said, oh, but</v>
+
+00:11:25.450 --> 00:11:43.030
+<v Mark Rosewater>the, the idea that they're connected is important. We don't want just give them two names. So I proposed the naming convention of blank and blank. Meaning if you took the two cards and put and in between them, they would go together. So the idea is, Oh well, this card is</v>
+
+00:11:44.520 --> 00:11:53.260
+<v Mark Rosewater>salt and Battery and Assault did the thing that Assault would do in Battery did a thing of Battery would do. By the way, Assault and Battery, when I originally made them was called Hit and Run, by the way.</v>
+
+00:11:55.270 --> 00:12:01.000
+<v Mark Rosewater>OK, so I got the naming convention through. We put them in the pack. So I</v>
+
+00:12:02.220 --> 00:12:15.170
+<v Mark Rosewater>back back in the day, I don't always these days just because of my family and you know, I've, I, I've been through a lot of pre releases. I used to go to every single pre-release. Now I go, I tend to go to pre releases of sets that I'm majorly involved in.</v>
+
+00:12:16.590 --> 00:12:37.220
+<v Mark Rosewater>But anyway, I went for the invasion. I remember the invasion privilege really clearly, which was it was in the basement of for a while we had opened up stores which was the Coast Game stores and are like marquee store was in the University District by the University of Washington and it was 2 stories. And the basement was a place where tournaments were held.</v>
+
+00:12:37.950 --> 00:12:43.750
+<v Mark Rosewater>And I remember being in the basement during the pre release and what had happened was</v>
+
+00:12:44.440 --> 00:13:14.550
+<v Mark Rosewater>one of the sheets had leaked. So players ahead of time had seen on the card sheet the split cards, but they didn't know what to make of it. And they they rationalized away what it really was like. Ohh, it's, it's an incomplete sheet and they're not sure which card is going to go there. And this means one of the two cards will go that I don't know. They came up with lots of excuses. But anyway, I want you the pre release. Some people had her heard something about them. But I'm watching my favorite things. I'm watching somebody open up the cards and he's fanning through the cards and he gets to a split card and like</v>
+
+00:13:14.630 --> 00:13:45.410
+<v Mark Rosewater>the look on his face is like what? And then like you can see them turning it sideways and he's reading it. And then I'm gonna save a light bulb in his head like he figures out what it is and he's just giant smile. And that's the guy they just watching people interact with for the first time. Especially for a lot of people not knowing because while there was some stuff that got spoiled, not everybody's the spoilers and stuff. So it was so much fun seeing people because we purposely did not preview the cards the the split cards. We decided they were uncommons, that we weren't going to preview them</v>
+
+00:13:45.510 --> 00:13:52.540
+<v Mark Rosewater>and be a surprise for players just to discover them. You know, we previewed a lot of other stuff and not the split cards. OK, so we did</v>
+
+00:13:54.030 --> 00:14:04.640
+<v Mark Rosewater>Invasion had the Allied split cards. So I mean had five cards that uncommon. So white, blue, blue, black, black, red, red, green, green, white,</v>
+
+00:14:06.960 --> 00:14:11.880
+<v Mark Rosewater>and we use the and naming convention. Then they showed up next in</v>
+
+00:14:13.020 --> 00:14:36.310
+<v Mark Rosewater>in Apocalypse where we did the enemy 1. So we had done the alley ones. Now the enemy ones ended up becoming the they're a little bit more powerful. Fire and ice, which is probably the most powerful of the early ones was in Apocalypse. But anyway, we made so we had made the alley ones in the first set, made the enemy ones in the last set because the first two sets were Li. The last set was an enemy themed, so those showed up.</v>
+
+00:14:37.640 --> 00:15:04.950
+<v Mark Rosewater>So the next time they show up is in Dissension, so a bunch of years later. So Dissension is the third set in the original Ravnica block. So we had split things up. So there were 4 guilds in the first set, 3 girls in the second set, and three guilds in the third set. So we kind of wanted a way to give some of the early guilds a little bit more something, but we still wanted the third set to feel cleanly like it's about these three gills.</v>
+
+00:15:05.850 --> 00:15:19.720
+<v Mark Rosewater>So the solution to this problem was to bring back split cards. And the idea was that for all 10 guilds we would make split cards in which 1/2 was 1 Guild and 1/2 was another Guild, although the guilds always overlapped a color.</v>
+
+00:15:21.380 --> 00:15:49.990
+<v Mark Rosewater>And so that way it allowed us to make a few more cards for the the guilds that had shown up in early sets, but in a way that didn't take away from the third set being about the final three guilds, which I thought was a clever answer. So also this was our first multi color split cards because the original split cards, while the original split cards were multi colored in the sense that one card was one color, one card with another color. They were all the individual mini cards were always mono color</v>
+
+00:15:50.870 --> 00:15:59.580
+<v Mark Rosewater>dissensions. First time that we made split cards in which the mini cards were gold cards. In fact, in this particular execution, both sides were gold cards.</v>
+
+00:16:00.840 --> 00:16:10.320
+<v Mark Rosewater>OK, next time that's Flipkart show up was in Planar Chaos. In Planar Chaos we made some mono color split cards. In fact, they're all red.</v>
+
+00:16:11.830 --> 00:16:37.810
+<v Mark Rosewater>As a way to show a different execution of Red Chaos, we put split cards in red. So the idea is, ohh, you don't know what red is going to do. It might be this effect of that effect and it let red have a little bit we playing around. So playing Chaos was the ultimate reality present set where we were sort of messing around with stuff and doing things like we sort of took the color pie and reimagined it. And one of the things with Red is</v>
+
+00:16:38.940 --> 00:17:08.530
+<v Mark Rosewater>we are trying to show how Red could do chaos in a few different ways. And so Red was a little more unpredictable in that we let Red have more choice. So you just when you fought Red, you didn't quite know what was going to happen with the idea anyway. So I think it was a vertical cycle, meaning there was a common, uncommon and a rare. And in each case there were two cards, both Red and I think 1 was cheaper and one was more expensive is how most of them worked. So it's like 1 you could do more early game and one you can do more late game. Although</v>
+
+00:17:08.740 --> 00:17:10.320
+<v Mark Rosewater>in the late game you could do either, obviously</v>
+
+00:17:11.790 --> 00:17:13.780
+<v Mark Rosewater>then in unhinged,</v>
+
+00:17:15.500 --> 00:17:17.240
+<v Mark Rosewater>unhinged silver border stats</v>
+
+00:17:18.410 --> 00:17:43.780
+<v Mark Rosewater>always like to make fun of conventions of, you know, normal magic. And so we made a slit card that itself was a slit card, and then one of those slit cards was a slit card. And the reason we did that was it allowed us to make 5 cards, one of each color. And each one of the cards did a basic functionality. They tended to destroy something or counter something so</v>
+
+00:17:45.710 --> 00:17:58.820
+<v Mark Rosewater>I don't remember but my guess is about black must have done the creature and blue counter just instant or sorcery and registered to land and green destroyed an artifact and white destroy enchantments. I guess something like that.</v>
+
+00:18:00.460 --> 00:18:30.850
+<v Mark Rosewater>And anyway, we called it who, what, where, when and why. One of the challenges was there were five. We had to give it 5 names and we needed them to connect with an. And So what we were doing was looking for a set of five things and we came up with those words. We were able to sort of mix and match them to make them work. Anyway, that card, interestingly enough, has become a very, very popular cube card because while it's weird looking, it is a very functional card. It's like, hey, depending on your color, you can deal with the problem,</v>
+
+00:18:30.940 --> 00:18:39.110
+<v Mark Rosewater>and this lets you deal with whatever problem if you have the right color to deal with it. So it's a very flexible card and so it's become a very popular card for cubes.</v>
+
+00:18:40.070 --> 00:18:40.610
+<v Mark Rosewater>OK,</v>
+
+00:18:41.350 --> 00:18:43.200
+<v Mark Rosewater>next time we saw</v>
+
+00:18:44.630 --> 00:18:50.620
+<v Mark Rosewater>OHH split cards was in Dragons Maze. So Dragons Maze tried something a little bit different.</v>
+
+00:18:51.960 --> 00:18:53.290
+<v Mark Rosewater>So it</v>
+
+00:18:54.660 --> 00:19:21.520
+<v Mark Rosewater>it again did the split cards were Guild cards but this time we had a mechanic called fuse. So this is the first time we added a mechanic to split cards. So it fused did is fuse said if you pay the fuse costs or I'm sorry, sorry. Fuse said you are allowed to cast both cards. I think you had to pay the cost for both cards but you're allowed to cast. You could casts either card or both cards</v>
+
+00:19:23.050 --> 00:19:38.330
+<v Mark Rosewater>diffuse have a cost or was it? I remember where the fuse had a cost or whether it's just you were allowed to cast both sides. I don't remember. We did both in one of those problems when I was playing with around with it in design. We had tried it one way</v>
+
+00:19:39.280 --> 00:19:59.050
+<v Mark Rosewater>and then they try the other way and then they, I don't know how it finished up. Fuse allows you to cast both sides. I remember. Have you pay extra where there's a fuse cost? There might be. But anyway, that's the first time we did split cards where we added a mechanic to them. I don't know how often we're going to do stuff like that, but I did appreciate how.</v>
+
+00:20:00.610 --> 00:20:25.350
+<v Mark Rosewater>You know it, it allowed you to sort of treat them a little bit differently. I know there's people that want us to make every split card fuse. The problem by the way, is that fuse split cards are very hard to make because the way we design them is we make 2 effects that you might want to have together. So the idea is you can do A or you can do B, but A&amp;B together interact in some way because to do Airbnb don't mean anything. It's</v>
+
+00:20:26.190 --> 00:20:41.230
+<v Mark Rosewater>I mean, why not be like, why have the fuse to it? What makes fuse cool is that A+B can do something. So they're hard to design and slit cards are already difficult to design. The other thing, by the way, is because of the naming convention,</v>
+
+00:20:42.670 --> 00:21:12.580
+<v Mark Rosewater>one of the things that definitely influenced how we design split cards was we tended to front load names and think of names and then design cards knowing that those are the names we want them to do. So split cards really became this, the naming convention became a big part of how we designed them to make them a little bit more organically. While we do that and stuff like unseats, we don't normally design to names. That's not something black border does all that often. I mean, we do top down designs a lot, but as far as like it's going to be called this.</v>
+
+00:21:12.680 --> 00:21:23.470
+<v Mark Rosewater>So make sure the cards do these things because this is the name is not something you see very often in black border design. So that was definitely something that was really interesting in my mind of us trying to do something</v>
+
+00:21:24.690 --> 00:21:43.180
+<v Mark Rosewater>just the way we designed them was different than normal. OK, next time slot card show up and I'm not sure whether to come this one or not I'm going to I'm and cat had aftermath. So aftermath was not a normal spot card. In fact, they don't look like normal spot cards. In fact, they have a different frame, but</v>
+
+00:21:44.410 --> 00:21:51.780
+<v Mark Rosewater>essentially they are split cards in which card A you cast from your hand and card B you cast from the graveyard.</v>
+
+00:21:54.540 --> 00:22:12.600
+<v Mark Rosewater>We had talked about whether or not to do them A split cards like to make them look like split cards, but in the end we decided that it might be a little confusing since they don't work exactly like split cards, and so we gave them a slightly different frame. I'm not even sure whether to include them in today's podcast cuz</v>
+
+00:22:13.340 --> 00:22:23.550
+<v Mark Rosewater>in some way they are the cards, in some way they're not. I decided to include it just cause they're close enough that you know, I, I need to fill half an hour or so. I decided to talk about them.</v>
+
+00:22:24.780 --> 00:22:32.990
+<v Mark Rosewater>So not only do they, I mean they're different in the sense that you don't have a choice. The thing about split cards, you normally have a choice and these don't give you choice</v>
+
+00:22:34.380 --> 00:22:37.620
+<v Mark Rosewater>just give you like you can do a from your hand and from the from the grave.</v>
+
+00:22:39.200 --> 00:22:47.980
+<v Mark Rosewater>The naming convention instead of doing and since they are not normal split cards, is we did 2 blank, 2 blank because the idea is you have to do the first card, then do the second card.</v>
+
+00:22:49.090 --> 00:23:13.200
+<v Mark Rosewater>And once again, by the way, I, I'm not sure whether these are supposed to classify split cards. I, I put them down here because they're close enough that I thought I would talk about them. They are kind of their own thing. They did them the same naming convention. They don't play quite the same. The gameplay is different. So in some ways, I guess they're not really split cards. They're sort of split card adjacent. So I'll talk about them here, but they're not technically what cards I guess.</v>
+
+00:23:14.320 --> 00:23:34.270
+<v Mark Rosewater>OK last time we've used them so far was Guilds of Ravnica and Ravnica allegiance. So here we tried something a little different is these both sides are the same Guild. One side is a traditional gold card, meaning a traditional multi colored card and the other side is a hybrid. So let's</v>
+
+00:23:34.940 --> 00:24:05.700
+<v Mark Rosewater>take Golgari. So one side might be 1 green, one black green, meaning three man and one black, 1 green. And the other side might be or side maybe it's like, I know the traditional side tends to be more expensive. So 3 black green, I don't remember the actual card. And the other side might be 1 black or green black or green on the hybrid side. So because one side is hybrid, they follow the rules of hybrid. So a multicolor design, you have to care about both colors and you want to be something</v>
+
+00:24:05.780 --> 00:24:06.780
+<v Mark Rosewater>ideally that</v>
+
+00:24:07.540 --> 00:24:31.920
+<v Mark Rosewater>requires both colors. We've definitely shifted over the years a little bit and we're more willing to allow something that could go in one color but thematically makes sense in the Guild. But the hybrid side has to be something that each color can do individually. So the idea is if the card is 1 H, where H is let's say black green, that means mono black could do this effect and mono green could do this effect.</v>
+
+00:24:33.350 --> 00:24:42.590
+<v Mark Rosewater>And I think in general the hybrid cost for the cheaper cost and the traditional gold costs were the higher cost if I remember correctly. And I think what was going on was</v>
+
+00:24:44.040 --> 00:25:06.450
+<v Mark Rosewater>I think Eric was on, Eric was leaving set design. He's got made. I think the idea was that he wanted to do something that gives you flexibility within Guild rather than making you play guilds together. And he was kind of figure out where to use hybrid cars because that's a whole other podcast. But hybrid was something another tool that we tend to use. It works well in Ravnica and</v>
+
+00:25:08.080 --> 00:25:14.250
+<v Mark Rosewater>he was just trying to do something he had done before. We tend to do split cards in Ravnica sets are we often have done flip cards like we did</v>
+
+00:25:15.620 --> 00:25:33.970
+<v Mark Rosewater>ah, like Dissension had split cards. And so anyway, something we split cards are something we do in Ravnica sets. Hybrid is something we do in Ravnica sets. Fact. The first hybrid cards were in the original Ravnica, and so I think he thought mixing and matching them would just create something that was kind of fun.</v>
+
+00:25:34.840 --> 00:25:35.550
+<v Mark Rosewater>Um,</v>
+
+00:25:36.370 --> 00:26:06.310
+<v Mark Rosewater>and anyway, those cards, so those are the cards of Guilds of Replica. Now, one of the problems we ran into was every time we had made more split cards, we realized that the naming convention was limited. There's only so many blank and blank. Now there's a lot of them. The reason we picked them in the first place was there's a lot of blink and blink expressions, but not every blank and blank expression makes sense for a Magic card. Because remember, when you're naming it the card, the individual name has to match the color it's</v>
+
+00:26:06.380 --> 00:26:36.300
+<v Mark Rosewater>one. And then the overall expression has to kind of match the overall essence of the card. And so it was tricky and we were starting to paint ourselves into a corner O when we decided to do them for Guilds of Ravnica. The decision was made. Let's come up with a new naming convention and something we think we could do for a while. And the idea here, I mean, one of the things we realize is split cards have become a tool. Like I said, you're seeing right here, they show up from time to time. They are. They are</v>
+
+00:26:36.390 --> 00:26:38.580
+<v Mark Rosewater>200 toolbox inside the residues, which means</v>
+
+00:26:39.230 --> 00:26:44.980
+<v Mark Rosewater>any set is allowed to use them. They're free and open any sat. And really the question is</v>
+
+00:26:45.630 --> 00:26:50.960
+<v Mark Rosewater>the reason you use flip cards, is there some value to what you're doing this flip cards help you do something. And</v>
+
+00:26:52.140 --> 00:26:55.980
+<v Mark Rosewater>as today's podcast shows, there's a bunch of different ways and times that that can be.</v>
+
+00:26:56.800 --> 00:27:26.130
+<v Mark Rosewater>Um, because of that, we now accept the fact that we're going to be, we're going to keep doing split cards. The audience really likes them. Ohh. But I never talk about is we put them in invasion. So remember, by the way, I didn't finish the story. I told you about behind the scenes. I didn't tell about out in the public. So there was a lot of nervousness about the split cards and, and Bill and I worked really hard to slowly get everybody around on them, to get everybody internally excited by them and on board. We, we did that. It was a long, steep hill,</v>
+
+00:27:27.110 --> 00:27:52.780
+<v Mark Rosewater>but anyway, the cards come out and the audience goes ape. The audience loves them. They're really, really popular. They to this day, I think they're in the top ten of all time. Guild mechanics when players Guild mechanics, they're very popular. Players love them in general. A players love choice. If you look historically, choice mechanics tend to do very well and</v>
+
+00:27:53.620 --> 00:28:23.950
+<v Mark Rosewater>look, they're fun. The the the way they look is is really cute. It's funny. Like I said, I I had to have long, I had to talk to a lot of people over a lot of time. They convinced them that my original how we wanted to show them was the right way to show them. But once we actually made them, once we actually showed them to the public, the public, they were enduring to the public. And it's funny. It is funny, like as if something behind the scenes, how often you have something that is</v>
+
+00:28:24.350 --> 00:28:25.010
+<v Mark Rosewater>umm,</v>
+
+00:28:25.720 --> 00:28:31.110
+<v Mark Rosewater>like I was so sure the players would like them. I was so sure the players weren't like them. Like there was never a doubt in my mind,</v>
+
+00:28:32.740 --> 00:28:39.470
+<v Mark Rosewater>but sometimes, you know, the the nature of doing new things that are different is getting people to see</v>
+
+00:28:40.260 --> 00:29:10.130
+<v Mark Rosewater>like I I'm pretty good at seeing the thing that isn't there, seeing the future of saying, OK, how is this going to go over a lot of people? It's a lot harder. And so I know when I pitched new things, it becomes part of my job is to sell people on the coolness on the new thing. And anyways, but flickers was really the thing that put that on the map where it's the first time I had to fight really, really hard for something and I had to sort of go against the grain to get something made. So anyway, always will hold near and dear place in my heart.</v>
+
+00:29:10.440 --> 00:29:30.400
+<v Mark Rosewater>So anyway, Doug Beyer, who's doing the naming for the Guilds of Ravnica and Racial Allegiance, needed to come up with a new naming convention. And I know he tried a bunch of different things. So in the end, what he ended up doing was he did this sort of alliterative thing where the cards both start with the same 3 letters</v>
+
+00:29:31.810 --> 00:30:01.280
+<v Mark Rosewater>so that the cards when you read them that they sound similar. Now they deviate because passes the first 3 letters are, the other letters are different words. But it just makes them thematically they sound similar to each other. So it conveys this idea that Oh well, you know, in this Guild you could do this or this, but they, they, they have this similar sound to them. So that that is the new naming convention. My assumption is we'll do that until that becomes too hard for us to do,</v>
+
+00:30:01.370 --> 00:30:04.240
+<v Mark Rosewater>and then maybe one day, you know, make another naming convention.</v>
+
+00:30:05.570 --> 00:30:19.590
+<v Mark Rosewater>It's funny, if you had asked me when I made the naming convention for the original cards, the idea that one day we would run out of space because we made so many of them, I would not have guessed that. So that is definitely one of the</v>
+
+00:30:20.250 --> 00:30:21.380
+<v Mark Rosewater>one of the cool things,</v>
+
+00:30:24.070 --> 00:30:40.430
+<v Mark Rosewater>the my big take away. So one of the things, the reason I think that I like telling the story of, and I mean, if you pay attention to my media, I've definitely told the story before. I don't know if I've done on my podcast before, but I've definitely written. I know I've written an article about it, for example,</v>
+
+00:30:42.050 --> 00:30:45.600
+<v Mark Rosewater>and the reason I think I like to tell the story is, um,</v>
+
+00:30:46.380 --> 00:30:49.020
+<v Mark Rosewater>that one of the,</v>
+
+00:30:50.760 --> 00:30:54.960
+<v Mark Rosewater>one of the things about my job that I think is important is that</v>
+
+00:30:55.740 --> 00:30:58.130
+<v Mark Rosewater>I have to see the unseen, if you will,</v>
+
+00:30:59.360 --> 00:31:22.110
+<v Mark Rosewater>that part of being a blue sky guy, of being a vision guy, you know, is I have to see what isn't there. You know, I'm saying that it's very easy to say, Hey, here's something we've done, let's do it again. And I'm all for doing things again. I'm all for reusing resources we've created, but some of the time you got to come up with the new things. And that</v>
+
+00:31:22.820 --> 00:31:38.810
+<v Mark Rosewater>one of the challenging thing about doing new things is look, we're in the 26 year making Magic. Like my job is to keep reinventing things in a place where we've done nothing but reinvent things for years on end. And so</v>
+
+00:31:40.770 --> 00:31:45.500
+<v Mark Rosewater>because like one of the interesting things about the split cars from historical standpoint is</v>
+
+00:31:46.850 --> 00:32:04.800
+<v Mark Rosewater>at the time I had pitched the split cards, we had never deviated our frame. I mean, Unglued had made the full art lands, which I guess is the first, maybe the first time we had changed frames in any way. But up to that point, I mean, now we added goal to this,</v>
+
+00:32:06.520 --> 00:32:38.170
+<v Mark Rosewater>we timely tweaked frames, but we really hadn't made, we hadn't said I'm going to make a Magic card that just doesn't look like a normal Magic card. Now even then, split cards have the advantage of looking like 2 Magic cards. Even then they did have built into them some sense of looking like a Magic card. But it was historically speaking, the first time where especially in a black border project, we're like, OK, I want to do something. But in order to do that, I have to make the card not look like a normal Magic card.</v>
+
+00:32:38.250 --> 00:32:39.230
+<v Mark Rosewater>It has to look different</v>
+
+00:32:40.390 --> 00:32:46.270
+<v Mark Rosewater>and I think the resistance at the time is that's a big barrier. The idea that</v>
+
+00:32:46.990 --> 00:33:16.930
+<v Mark Rosewater>like one of the things I find when I'm trying to do stuff is at some point I say we've always done thing X. What if we didn't do thing X? And so for example, we've always used this frame. What if we didn't use that frame? That is a big, the first time you do something is the hardest. They always say that zero to 1 is the biggest change. One to two, not as big a change to zero to 1 and 2:00 to 3:00 to 4:45. It just diminishes over time, but zero to 1,</v>
+
+00:33:17.000 --> 00:33:47.690
+<v Mark Rosewater>that's the biggest change. And so usually the biggest fights I have is like for example, another major fight I had was over double faced cards and that's the same issue is every Magic card has a back. What if we didn't have a back? What now? Once The funny thing is once we broke through that once double faced cards were a thing. OK, now we found other ways to use double faced cards. I'm saying we what if there's a planeswalker and he's like just a creature and he's sparks and becomes a planeswalker or with these lands,</v>
+
+00:33:47.770 --> 00:34:17.910
+<v Mark Rosewater>like we've started to figure out other ways to make use of the technology. That's because once you introduce the technology and get people used to it, it makes other things. And so split cards, beyond just being cool unto themselves, split cards really were the thing that said, hey, Magic cards could look more than just like normal Magic cards. You know, it really opened up the gate for us saying, you know, we can really broaden like that. The card frame itself was a tool for innovation</v>
+
+00:34:18.010 --> 00:34:48.020
+<v Mark Rosewater>That was not something like I said, and I often talk about how the Unseats really are paving new ground. Unglued was the first set that did that and be a FM did that. The the the four land did that. You know, I definitely played around. You know, there was frames in which I had a larger text box or I had a lot more room for the name where the units really played around with the idea that we messed with the frame as a component. And that led me</v>
+
+00:34:48.120 --> 00:35:18.210
+<v Mark Rosewater>to the idea of what if in blackboard or what if that's something we could do. And split cards were that battleground split cards were coming to black border and saying, hey, we should be able to change the frames. And The funny thing is the offshoot of that is so many different things. Like in my mind, the success of split cards, while flip cards are a cool mechanic and we use them and people like them, it goes way beyond just the individual mechanic itself. It really was the fight to say kind of the</v>
+
+00:35:18.280 --> 00:35:24.210
+<v Mark Rosewater>the fight for frames. And if you know now look, we really embrace the idea that one of</v>
+
+00:35:24.980 --> 00:35:53.810
+<v Mark Rosewater>one of the components of game design is the frame and that using the frame as a tool, we can do things that convey things and execute things that we couldn't without the aid of that. Like we now have two people on staff in R&amp;D who do frames, who do graphic design so that we have the ability to manipulate and play with frames because that is now become such a valuable tool to us that we want that ability. And that ability wouldn't be there if not for</v>
+
+00:35:54.910 --> 00:36:25.760
+<v Mark Rosewater>the fight we had over split cards. So the story of split cards goes beyond just, hey, I like split cards and really was me fighting for something bigger. And so if you even if you don't like split cards, if you like hybrid cards or double faced cards, or I mean planeswalker card, pick a card in which we needed the frame to contain something and we went with a different frame. That was really the the thing that sort of broke down that barrier. So but anyway, that my friends is all the stuff I have to say</v>
+
+00:36:25.830 --> 00:36:36.460
+<v Mark Rosewater>food cards. So hope you guys enjoyed today's podcast. Anyway, I'm now at work so we all know that means the end of a drive to work. So instead of talking Magic, it's time for me to be making Magic. I'll see you guys next time.</v>

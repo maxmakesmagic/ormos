@@ -224,13 +224,11 @@ Until then, may you find the patience to wait for the things that you want.
 
 ##### #667: Full-Art Lands
 
-##### #667: Full-Art Lands
-
 39:27
 
 In this podcast, I talk about the history of full-art lands and talk about all the times we've used them.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork667_full-artlands_KLu1y8Ud.mp3)
+[Listen and read the transcript](/podcasts/0f8104387fdacbabb09778b64537ee8a7d1ab9065f5ce2c3f6b530b37ebbfa78) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork667_full-artlands_KLu1y8Ud.mp3)
 
   
 
@@ -238,14 +236,12 @@ In this podcast, I talk about the history of full-art lands and talk about all t
 
 ##### #668: Zones
 
-##### #668: Zones
-
 28:52
 
 *Magic* has six major zones plus a few others used in various formats. I talk all about them including examining the design space of zone changing.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork668_zones_jwu62jdo.mp3)
+[Listen and read the transcript](/podcasts/79b29a99611b6abb0664dbc9505db31e5242b03c55158958ba05d93e147f4c5e) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork668_zones_jwu62jdo.mp3)
 
-*   [**Episode 666**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork666_demons_jY38UuwE.mp3) Demons
-*   [**Episode 665**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork665_lessonslearnedunstable_Hw9U2oOl.mp3) Lessons Learned – *Unstable*
-*   [**Episode 664**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork664_milling_hGd32YuA.mp3) Milling
+*   [**Episode 666**](/podcasts/0dce1ba2facaff37632ca106a39976934bb6f4df794183648e84eddc3a6b5c62) Demons · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork666_demons_jY38UuwE.mp3)
+*   [**Episode 665**](/podcasts/14ab79b1c392105b287d9560da079b60968a5673e02cf3a76e381c8c6535cf65) Lessons Learned – *Unstable* · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork665_lessonslearnedunstable_Hw9U2oOl.mp3)
+*   [**Episode 664**](/podcasts/f336e1f276d0194704215fd8a9e16bb2d02c40980c45347f1966fb1c6bd78d7e) Milling · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork664_milling_hGd32YuA.mp3)

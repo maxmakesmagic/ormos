@@ -256,11 +256,9 @@ Until then, may you have many grand adventures as you play *Throne of Eldraine*.
 
 ##### #675: Bolas Arc
 
-##### #675: Bolas Arc
-
 In this podcast, I talk about us putting together the themes of three years' worth of sets that cover what we call the "Bolas Arc" (*Kaladesh* through *War of the Spark*).
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork675_bolasarc_DenYr8Ll.mp3)
+[Listen and read the transcript](/podcasts/0a696aa46547328978010b27ec08a7ff6188f201b7cee12bb0225b17e2addb72) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork675_bolasarc_DenYr8Ll.mp3)
 
   
 
@@ -268,14 +266,12 @@ In this podcast, I talk about us putting together the themes of three years' wor
 
 ##### #676: Lessons Learned – WAR
 
-##### #676: Lessons Learned – WAR
-
 45:56
 
 This is another podcast in my "Lessons Learned" series where I talk about lessons from sets that I led or co-led the design for. This time, I talk about what I learned leading the design for *War of the Spark*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork676_lessonslearnedwar_gjDeh93U.mp3)
+[Listen and read the transcript](/podcasts/0d69e497c5b1e84ce95f39289c2d486e268a349a6c4ff13ff11ff6229a61bcd0) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork676_lessonslearnedwar_gjDeh93U.mp3)
 
-*   [**Episode 674**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork674_sdcc2019_jYie03eD.mp3) SDCC 2019
-*   [**Episode 673**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork673_bannedrestrictedcardspart4_fjDe83Yd.mp3) Banned & Restricted, Part 4
-*   [**Episode 672**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork672_bannedrestrictedcardspart3_AHdwH38d.mp3) Banned & Restricted, Part 3
+*   [**Episode 674**](/podcasts/b01dbb42f51371e141b0ca476309e8a7e321c91b38adb6875eac8600683b936a) SDCC 2019 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork674_sdcc2019_jYie03eD.mp3)
+*   [**Episode 673**](/podcasts/5f29060469bd5cd1b2746da2f7e836d536840869c1d6e1600aadbc82ca7f7e15) Banned & Restricted, Part 4 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork673_bannedrestrictedcardspart4_fjDe83Yd.mp3)
+*   [**Episode 672**](/podcasts/232f582a0fac6da5dfc676b9d2aef6c2dc9217a7eb55e1bed75425ffe564ff7d) Banned & Restricted, Part 3 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork672_bannedrestrictedcardspart3_AHdwH38d.mp3)

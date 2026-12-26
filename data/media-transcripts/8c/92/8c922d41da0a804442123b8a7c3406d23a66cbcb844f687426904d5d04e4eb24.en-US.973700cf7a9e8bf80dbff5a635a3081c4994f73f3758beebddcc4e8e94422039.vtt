@@ -1,0 +1,325 @@
+WEBVTT
+
+00:00:01.380 --> 00:00:31.090
+<v Mark Rosewater>I'm pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK so today is another in my designing blank series where I talk about how we design a certain aspects of the game, basic effects that we do. My first one I did was called design encounter spells. That one as far as I'm concerned just came out my timeline and you guys seem to like it. So I'd already done a designing direct damage. So today I'm doing designing their struction.</v>
+
+00:00:31.300 --> 00:00:45.180
+<v Mark Rosewater>So the idea of today is is I'm going to talk about anything that destroys something. I will say one of the in general, divvying up magic mechanics gets complex because there's a lot of different ways you can divvy them up. So</v>
+
+00:00:46.150 --> 00:01:00.560
+<v Mark Rosewater>today I decided I'm just going to stick to the effects that destroy something. I'll touch upon some other things because when I talk about it, it's kind of hard not to hit some other things, but I'm going to try as much as I can to more focus on spells that destroy things.</v>
+
+00:01:02.050 --> 00:01:24.890
+<v Mark Rosewater>Literally the word destruction is in the spell name so that that's what I'm focusing on today. OK, so let's start with destroying creatures. OK, so the king of destroying creatures is black. Black is the color that just straight up gets destroyed target creature. So let's start by talking a little bit about the history of black and destruction because I like mixing my history and when I do these. So</v>
+
+00:01:25.740 --> 00:01:35.410
+<v Mark Rosewater>Alpha, the original version of magic had a spell called Terror and terror said destroy target non artifact, nonblack creature.</v>
+
+00:01:37.170 --> 00:02:05.500
+<v Mark Rosewater>And the reason behind it was the idea was you were scaring somebody to death. And well, if they, the idea was if they're a black creature, well, they're, they're used to this crazy stuff and it's hard to scare them. And if they're artifact creature, they have no emotions in theory. And so, you know, how do you, how do you scare an artificially made thing? So when Richard made Terror, the idea behind it was the restrictions were flavor based.</v>
+
+00:02:06.520 --> 00:02:09.090
+<v Mark Rosewater>But what happened was for quite a while</v>
+
+00:02:10.530 --> 00:02:40.490
+<v Mark Rosewater>the idea that block can't destroy non black, non artifact things carried over. Eventually we started weeding out the non artifact and we just did non black. And then eventually what we realized was what Richard was trying to do, and I think in the 1st place was just make a flavorful card in a vacuum. The idea that black couldn't destroy its own things, nothing inherently black about that. Black is all about doing whatever needs to do to get the job done. So the idea that black couldn't destroy its own things</v>
+
+00:02:40.560 --> 00:02:51.560
+<v Mark Rosewater>is antithetical to black. Didn't make any flavor sense. Would if black was black willing to kill its own things? Absolutely. And so we started realizing that the non black part just</v>
+
+00:02:52.460 --> 00:03:22.750
+<v Mark Rosewater>because what was happening was when we had non black on every black card, it was making the destruction that was not black stronger than the black creature destruction. And the the goal has always been that black is supposed to be king of killing creatures. The black harnesses death. You know, black both has the tools to kill creatures and the willingness to kill creatures. And so we made the choice to say, you know what, blacks should just be able to kill creatures. And so once you made that decision, destroy target creature just</v>
+
+00:03:22.820 --> 00:03:52.830
+<v Mark Rosewater>became a thing that black can do. Now we often put riders on black because it is it makes for fun game play, especially for limited for constructed, a little less so we find for constructed is just straight up look, you can destroy a creature is better for, you know, for constructed, but for limited, it's kind of cool to say, Oh, well, you know, there are different things that matter. You know, black have trouble with this area in this limited environment, which just makes can encourage people to do certain things that might</v>
+
+00:03:53.030 --> 00:03:56.460
+<v Mark Rosewater>may not normally. OK, so now we're going to look at</v>
+
+00:03:57.960 --> 00:04:28.000
+<v Mark Rosewater>black at common. Black usually has one straight up destruction spell, which is just something that says destroy target creature. Sometimes they have a little bit of a rider of OK in this environment can't destroy some. Like for example, we were making an Exelon. We were trying to make a flavorful pirate spell. And so we ended up making walk the plank. And from a flavor standpoint that is we'll destroy target creature. Well, non merfolk creature, you know, because walking the plank you're making merfolk walk the plank</v>
+
+00:04:28.070 --> 00:04:51.530
+<v Mark Rosewater>to do anything, and so allowed us to make a walk the plank that a little bit of flavor to it. And also it just made merfolk cats. You know, in that environment, merfolk have a little extra flexibility. So one of the reasons maybe they merfolk is ohh, well, the pirates main defense against them is a little weaker and blacks main defense is a little weaker. So that's a good example that now I'm mostly doing destruction effects today.</v>
+
+00:04:52.910 --> 00:05:22.790
+<v Mark Rosewater>The other thing we'll see, a common is usually black to something that's more limited in how it kills things. There's a bunch of different ways it can do it. Most of it isn't a destruction spell. It can drain something, which is more like a direct damage spell, which I covered my direct damage thing it can do minus X -, X. So it can reduce power and or toughness. And by reducing toughness, it can kill things, Things that works a little bit like direct damage in that like -2 -, 2 will kill any creature</v>
+
+00:05:22.920 --> 00:05:31.040
+<v Mark Rosewater>that has two toughness. You also combine it like direct damage with damage dealt by creatures so that the combined damage will be enough to kill something.</v>
+
+00:05:32.520 --> 00:06:03.350
+<v Mark Rosewater>Sometimes black will do restrictive kill. We're like destroy target creature with some larger limitation. For example, we've done black destroys tap creatures, which is like ohh, and sometimes white has done that in the past too. The idea being, Oh well, I can't just kill anything. I can kill anything that's a messed with me or attacked with me. In some ways we're starting into whites area. I'll get there in a second, but pretty much at common you will have a straight up just I destroy you. One of the things you'll notice that we do at common is</v>
+
+00:06:04.510 --> 00:06:14.740
+<v Mark Rosewater>we tend to price common cards for limited, where we tend to price uncommon and up more for constructed. So usually destruction spells meant for limited cost</v>
+
+00:06:15.650 --> 00:06:46.740
+<v Mark Rosewater>456 mana. The reason for that is destruction spells are just stronger and limited and limited a little slower. You're going to get to higher mana cost. So a very common thing we'll do, a common is we'll make our kill spell at comment a little bit more expensive. Usually have some sort of writer on it like destroy target creature, it's controller loses 3 life or something like that. And then that allows us to make it a little more expensive. In general what we found was limited is better if</v>
+
+00:06:46.820 --> 00:06:53.400
+<v Mark Rosewater>blacks destruction is not so cheap and easy. But for constructed we'd like to have very cheap powerful</v>
+
+00:06:54.820 --> 00:07:04.950
+<v Mark Rosewater>black destruction. So if you notice for example a common, it'll be 4 or more mana, where once you get uncommon you can see as little AS22 mana.</v>
+
+00:07:06.490 --> 00:07:09.670
+<v Mark Rosewater>Once again, it's just that's just a matter of balancing limited versus constructed.</v>
+
+00:07:11.480 --> 00:07:40.420
+<v Mark Rosewater>OK, so let's talk about other direct. I'm sorry, other damage spells shrink creatures. Sorry, other destruction spells. OK, so white is the one who white destroys creatures, but usually not straight up destroy target creature every once in a while and uncommon for like 5 man or sometimes you'll get destroy target creature or sometimes excel target creature. I'll get to exile in a bit. So black black will kill anything</v>
+
+00:07:40.490 --> 00:07:59.810
+<v Mark Rosewater>two once in a while and like I said every once in awhile give some like destroy target tap creature. The ones we tend to give it more normally and at lower rarities usually are things that play into whites main strategy which is white is white sees itself as the good guy. So white doesn't tend to destroy things without reason.</v>
+
+00:08:01.220 --> 00:08:14.180
+<v Mark Rosewater>You know, we give white, for example, stuff like passivism or arrest things that sort of put them in jail sort of feel where I've dealt with the thing. But it can still get out if it has a means to get out.</v>
+
+00:08:15.640 --> 00:08:45.430
+<v Mark Rosewater>The destruction spells that white tends to do. Usually there's a couple categories. The biggest category is destroying attackers or destroying attackers or blockers or every once in a while destroying a blocker. And the idea is, Oh well, are you messing with me in combat? Well, if you're messing with me in combat, OK, then you know, you're, you're interacting with me. Like 1 of the things that white likes to do is White seats itself as a good guy, meaning that white doesn't like to shoot first. You know White likes to believe like I</v>
+
+00:08:45.580 --> 00:09:00.880
+<v Mark Rosewater>I'm not firing at you or destroying you until it's proven that you're a danger to me. O attacking or blocking is like ohh well you're trying to either kill me or kill my creatures. OK, well now you're getting in a fight with me, so now I'm allowed to to destroy you if need be.</v>
+
+00:09:05.840 --> 00:09:10.110
+<v Mark Rosewater>So the most common thing we tend to see this at in common in white.</v>
+
+00:09:11.230 --> 00:09:25.630
+<v Mark Rosewater>For example, white will usually have one passes himself common and usually we'll have one like destroyed target attacking or blocking creature. It can vary. Sometimes it's just attacking creatures, sometimes it deals damage to them.</v>
+
+00:09:27.260 --> 00:09:48.650
+<v Mark Rosewater>Instead of straight on just destroying them, it'll deal damage to them. We tend to do the damaged version if they're larger things. We don't want to make it as easy for white to get rid of, but it'll vary. It depends on the environment and we'll shake it up just to make white feel a little bit different. The other instruction effects we tend to do, a common for white is white gets destroyed. Usually it's power 4 or greater.</v>
+
+00:09:50.650 --> 00:10:00.490
+<v Mark Rosewater>The white has this idea of it can it's the it's the color of the small creatures and it can, it can sort of fall the, the big creature. It can destroy the big creature</v>
+
+00:10:02.010 --> 00:10:05.340
+<v Mark Rosewater>and usually</v>
+
+00:10:06.790 --> 00:10:15.360
+<v Mark Rosewater>usually that's on a spell that's just on a destroyed target creature. Power 4 grader. We messed around a little bit with trying different powers and toughness.</v>
+
+00:10:17.050 --> 00:10:25.240
+<v Mark Rosewater>There is a period of time where white did did destroy some small things, but I think we moved away from white destroying small things. Our thought process is both red and black.</v>
+
+00:10:26.890 --> 00:10:52.170
+<v Mark Rosewater>Red does direct damage which kind of scales where the small side and blackened to minus X -, X which once again scale small side. So we black occasionally will destroy target creature with a low power or a low converted mana cost. Black will do that every once in a while but we moved that away from white. White now is I get rid of the big things, I get rid of things that mess with me or I get rid of big things. White doesn't.</v>
+
+00:10:53.610 --> 00:10:58.210
+<v Mark Rosewater>We're moving away from white destroying small things, although in the past it has done some of that.</v>
+
+00:11:00.850 --> 00:11:19.960
+<v Mark Rosewater>The one other thing that we will do so both destroy target creature for power, power 4 greater and destroy target attacking slash blocking creature. We both will do those at common in White. At uncommon we will give White a little more universal destruction, sometimes at a higher manner, often with exiling. Once again I'll get to exile in a SEC.</v>
+
+00:11:21.800 --> 00:11:29.230
+<v Mark Rosewater>Then at higher rarities white starts to get into the wrath of God effects which is destroy all creatures.</v>
+
+00:11:31.190 --> 00:11:39.200
+<v Mark Rosewater>Usually it's destroy all creatures it has done. Like pick a size and show everything of that size or just destroy all the big creatures.</v>
+
+00:11:40.940 --> 00:12:00.490
+<v Mark Rosewater>We have a lot of white a little bit when it's doing instruction facts. Sometimes we'll make the wrath of God. We're like I destroy bigger, destroy small. Once again, removing a little bit away from destroying small for white. So more when you see direction direct, sorry, wrath of God effects. It either will be everything which is normally what it does, or it will be large.</v>
+
+00:12:02.350 --> 00:12:08.710
+<v Mark Rosewater>The one that we sometimes do with wrath effects is we let White choose something to not just Troy.</v>
+
+00:12:10.200 --> 00:12:27.030
+<v Mark Rosewater>Everybody chooses a creature or sometimes destroy all non something but white sometimes will when killing everything will spare something or have a subset they get spared. We do allow black to do creature struction of everything.</v>
+
+00:12:28.490 --> 00:12:29.780
+<v Mark Rosewater>So for example,</v>
+
+00:12:31.180 --> 00:12:31.460
+<v Mark Rosewater>I mean,</v>
+
+00:12:32.230 --> 00:12:52.870
+<v Mark Rosewater>we mix it up with black. Sometimes it's draining, sometimes it's minus X -, X. You know, any effect that black can do to one creature, we let it do to all creatures. But black can destroy all creatures. Black can do straight up mass destruction effects. We don't do it a lot, but the times we've done it have been pretty high profile. So it is something that black can do.</v>
+
+00:12:54.220 --> 00:13:01.870
+<v Mark Rosewater>So you'll notice I'll talk about black and white so far. So the problem is red we don't really let destroy creatures because it has direct damage. So</v>
+
+00:13:02.870 --> 00:13:04.670
+<v Mark Rosewater>very very few exceptions.</v>
+
+00:13:06.140 --> 00:13:34.890
+<v Mark Rosewater>We try to avoid writing on red destroy target creature because black and red already have a lot of overlap. So having black be destroyed the creature and red be direct damage just makes them feel a little bit differently and they gives them black usually will have some restriction in common. Not always, but often. Well and regs restriction is built into the strike damage, which means high toughness is the problem for it. And so normally a common red is dealing damage. It's a locker number. It's up to 4, maybe</v>
+
+00:13:35.940 --> 00:13:39.540
+<v Mark Rosewater>higher rarities have expels and allow Reggie do a little bit more damage. So</v>
+
+00:13:40.970 --> 00:14:08.900
+<v Mark Rosewater>red limitation in some ways is toughness. So we allow black to do different stuff. But anyway, red doesn't tend to destroy target creature. Also blue. One of Blues weaknesses is it doesn't destroy permanence that it has lots of ways to deal with permanence and at common for example, we'll do like a lockdown card. So it's an aura that goes on a creature that doesn't let it untap. Often it'll tap it when it chance the creature</v>
+
+00:14:10.220 --> 00:14:32.090
+<v Mark Rosewater>and blue, like I said, I talked about Congress bells and you know, blue has bounce and putting things back in the opponents hand. But as far as straight up destruction, blue does not destroy things. That's kind of its weakness. On the one quirky exception, and this is more a templating thing really is blue is allowed to destroy something if it then replaces it with usually a token.</v>
+
+00:14:33.750 --> 00:15:03.380
+<v Mark Rosewater>I prefer when we do those effects that we exile them or we put the creature on bottom library or something only because it is weird to say this creature turns into this thing and then later you can reanimate the creature. Well, that thing still on the board, that's a little quirky. But anyway, blue in general does not destruction effect. So when I'm talking to destroy creature, neither brighter blue destroy target creature green. Let's get to green. Green does it a little bit. Green's weaknesses, it's not good at destroying creatures. Now we do allow green to fight,</v>
+
+00:15:04.490 --> 00:15:24.080
+<v Mark Rosewater>but that's not technically a destruction effect, that's more of a direct damage style effect. So green can fight and green can do what we call biting, which is sort of a one way fight where it does damage to a creature equal to creatures power that you control. So there's a bunch of stuff that falls into</v>
+
+00:15:25.630 --> 00:15:50.880
+<v Mark Rosewater>not destruction effects, but allow you to deal with creatures. So that is Green's main way to deal with creatures is fighting. It also has stuff. Sometimes we give it the way to learn things. So things must block it. We both do. Must be blocked, which means anything can block it, but you shoot the opponent chooses what blocks it and must be blocked by all creatures, meaning when it attacks, every creature that's able to block it must be blocked.</v>
+
+00:15:52.630 --> 00:16:09.310
+<v Mark Rosewater>And there's stuff like trample and there's different ways for green to sort of deal with creatures. As far as actual destruction effects, there's a couple. The biggest one is green is an anti flying color. Blue and white are the main flying colors. Green and red are the main anti flying colors,</v>
+
+00:16:10.600 --> 00:16:40.660
+<v Mark Rosewater>but green is #1IN anti flying. So much so that usually at common we will give it destroyed. Well, we'll give it an anti flying spell. That anti flying spell often is just destroyed target flying creature like plummet or something. Sometimes we let it do damage. We usually anyway that you can deal with creatures. We let green play around with some of that. Although green doesn't do much lockdown per se, but it does do it can damage Flyers, but the most</v>
+
+00:16:40.730 --> 00:16:53.420
+<v Mark Rosewater>common place we do flowers, just let it destroy Flyers. So the one destruction effect that you'll see green at common as far as creatures is destroyed target flying creature. The one other area that green can do, and we'll get to that in a second is</v>
+
+00:16:56.180 --> 00:17:24.730
+<v Mark Rosewater>artifacts enchantments. Green can destroy artifacts enchantments. I said got there in a minute. But we occasionally in the right environment will let green destroy an artifact creature or an enchantment creature. That is something that technically you can do. Those are pretty narrow and we only tend to do them in a strong artifact or enchantment environment. And even then, sometimes we just straight up let it destroy the enchantment, destroy artifacts, artifacts on Chapman. But it is a lot. Is that subset is something that greens allowed to do?</v>
+
+00:17:25.740 --> 00:17:28.110
+<v Mark Rosewater>OK, so that is destroyed target creature.</v>
+
+00:17:28.970 --> 00:17:44.540
+<v Mark Rosewater>Um, ohh, everyone's in a blue moon. We will allow something to destroy a creature type if that type really matters. It's not something we do very often, but it is a subset that occasionally, like for example in</v>
+
+00:17:46.110 --> 00:18:01.420
+<v Mark Rosewater>Kamigawa, for example, those are war between the humans and the spirits. And so we divided up the direct damage belt, cotton black common, so it's destroyed target spirit and destroyed target non spirit were two different things. So it's sort of helped reinforce the flavor of the sets. We do that occasionally.</v>
+
+00:18:02.240 --> 00:18:21.490
+<v Mark Rosewater>OK, that is creature struction, so let's get to artifact destruction. So um, red, white, and green have the ability to destroy artifacts. Red and white are the two colors that tend to get destroyed. Target artifact. I'll get to green a second green. Green gets into the naturalized space. Destroy either artifact channel within a second.</v>
+
+00:18:22.880 --> 00:18:53.340
+<v Mark Rosewater>So normally a common red gets it a short artifact and white gets a sorry, normally a common in a normal set, red gets straight artifact. A common normally uncommon. We let white destroy artifacts or if the sets about artifacts or the some strong flavor of artifacts. White does have a very destroy artifacts, although usually we'll we'll get into the naturalized space. We'll get there in a second. So normally a common red is the color of the destroy target artifact.</v>
+
+00:18:54.220 --> 00:19:23.770
+<v Mark Rosewater>Blue cannot destroy artifacts, black and that destroy artifacts. So only red, green or white candy stripe artifacts. Traditionally we'll put it on the spell, but sometimes a shake it up we'll we'll do it as an enter the battlefield effect or we'll do it on a creature as a sack effect or something. Normally a common. Ohh. This is true for all destruction facts I didn't mention for creatures normally common 10 destroy just one of something. And if we're ever going to destroy more than one of something, it's at higher rarity. So</v>
+
+00:19:23.870 --> 00:19:46.860
+<v Mark Rosewater>I'm gonna destroy just a single creature that tends to be common ministry, like 2 creatures. That usually is at least an uncommon. Also a creature that hasn't entered the battlefield effect that destroys a creature because that's a 2 for one. We traditionally do that only at uncommon or higher. So like a neutral creature that enters the battlefield, destroy target creature, we don't tend to do those in common, we tend to do those at uncommon</v>
+
+00:19:48.430 --> 00:19:56.260
+<v Mark Rosewater>artifacts. Same thing we destroy artifacts we will at common do a creature that enters battlefield strikes an artifact, we will do that. A common,</v>
+
+00:19:58.700 --> 00:20:28.290
+<v Mark Rosewater>uh, then destroy target enchantment tends to be something white and green can do. White at common normally has destroyed targeting Chapman normally like a demystify is the thing we do at white common then green is the green and white are both a lot of artifacts enchantments, sort of the naturalize effects as we call it. Green normally has a naturalized it common. Most often it's a spell. Every once in a while it's on the creature. White traditionally gets those kind of effects that uncommon.</v>
+
+00:20:28.670 --> 00:20:58.520
+<v Mark Rosewater>But in certain sets where it's needed, we sometimes let white get the white version is disenchant. But white, white gets it at common every once in a while. Normally green is better at it than white. So we talked about artifact construction, equipment instruction, and enchant instruction. Red usually has the best, I just destroyed artifacts and white has the best I just destroy enchantments. Green has the best, I destroy artifacts or enchantments. And so normally when a color is playing in that space,</v>
+
+00:20:58.820 --> 00:20:59.410
+<v Mark Rosewater>um,</v>
+
+00:21:00.690 --> 00:21:21.360
+<v Mark Rosewater>the one exception is green thematically hates artifacts more than red hats. Artifacts. Green does not like unnatural things. We're red just like blowing things up. So every once in a while in an artifact set, we will give green a really efficient artifact destruction spell. But more often than not, green is doing the naturalized type stuff</v>
+
+00:21:22.680 --> 00:21:53.450
+<v Mark Rosewater>as as I said with creatures, if you're destroying more than one thing that usually is not a common. A common will have red will have an artifact struction spelled white will have in champion instructions file. Green will have either artifact or in champ instructions bowel. That is the default usually a common. Then an uncommon white usually is doing a little bit more expensive destruction type stuff. It normally has some of the best champions artifacts at uncommon and it has some creature removal at uncommon. So White White's removal is a little more</v>
+
+00:21:53.520 --> 00:21:57.770
+<v Mark Rosewater>number defined, common and a little broader but more expensive at uncommon.</v>
+
+00:21:59.090 --> 00:22:20.700
+<v Mark Rosewater>OK, we get to planeswalkers. So black is the only color that's straight up gets to destroy a planeswalker. So if we want to make a car destroy target planeswalker, that would be a black card. We don't normally do it by itself because it's a pretty restrictive ability. Most traditionally will destroy target creature or planeswalker. That's usually how we combine them,</v>
+
+00:22:22.050 --> 00:22:25.010
+<v Mark Rosewater>and we tend not to destroy planeswalkers. That common?</v>
+
+00:22:26.430 --> 00:22:27.270
+<v Mark Rosewater>Yeah,</v>
+
+00:22:29.820 --> 00:22:44.070
+<v Mark Rosewater>any any of my rules, you know, environments can change sort of what we're doing, but usually destroying turn planeswalker is an uncommon or higher effect and normally it's on a rider of destroy target creature. So destroy target creature or planeswalker.</v>
+
+00:22:45.240 --> 00:22:59.510
+<v Mark Rosewater>That affect originally was only done at rare or above. I think we started doing an uncommon every once in a while depending on the environment, but we tend to do or planeswalker at higher rarities</v>
+
+00:23:01.110 --> 00:23:14.140
+<v Mark Rosewater>and black like I said most often combines preacher or planeswalker. Nobody else straight up destroys talking planeswalker. In fact, I don't think you even see the words destroy and planeswalker on a card that's not black.</v>
+
+00:23:15.170 --> 00:23:45.620
+<v Mark Rosewater>OK, land destruction. Land destruction is something we don't do a lot of just because we find not having access to your man and not particularly fun. The main color of land instruction is red. Red is the one color that usually a common there's something that's destroying the land. We don't push it anymore. Even stone rain, which costs three mana 2IN red we consider to be a little aggressive now. So most of our land instruction tends to start at 4 mana. It often get have a rider on it</v>
+
+00:23:45.720 --> 00:24:17.200
+<v Mark Rosewater>usually because 4 manual instructions kind of weak. It's doing something, it's doing some drug damage to the controller or something. Both black and green can destroy land. All three colors are are allowed to do so. And if you go back to alpha for example in early magic, black, red and green all did destroy land. In fact one of the problems in alpha I think was little too much land instruction earlier. The earliest land structure made actually black had the cheapest land instruction have BB for sinkhole and although red didn't require double</v>
+
+00:24:17.290 --> 00:24:47.240
+<v Mark Rosewater>double manner because it had stone rain. Red in theory was supposed to be the strongest instruction, but black hang A2 man land instruction still made it in the early days more more powerful. Nowadays red is the one that gets the most struction. Sometimes we'll combine artifacts with land. If we do that, that usually is a red spell because red is the color destroys land and destroys artifacts. I mean green, I guess green destroyed both, but we tend I'll get you green in a second. We we tend not to do normally. If it's</v>
+
+00:24:47.330 --> 00:24:57.680
+<v Mark Rosewater>in fact our land, that tends to be a red thing. Sometimes we'll do that at common. Usually it's where artifacts mean something in the set that having that as a rider on the land of structures all mean something.</v>
+
+00:25:01.210 --> 00:25:13.280
+<v Mark Rosewater>Usually a common. We tend to make a land instruction. We tend to do it on spells. When we do land structure on creatures, we tend to put that at usually uncommon or higher just because, once again,</v>
+
+00:25:14.940 --> 00:25:33.090
+<v Mark Rosewater>the in the sort of card advantage. While we let you destroy artifacts, enchantments because they're a little narrower land and creatures which you mostly construct all the time because you you sort of always net card advantage. We tend to make those things that uncommon and higher, and we put them on creatures that enter the battlefield effects or as Zach effects and such.</v>
+
+00:25:34.710 --> 00:25:43.100
+<v Mark Rosewater>OK, the one thing that Green occasionally gets, although we've been doing less of this is destroy target noncreature permanent.</v>
+
+00:25:44.710 --> 00:26:14.610
+<v Mark Rosewater>Green will do this on oozes and things where it can't destroy creatures, but it destroys any permanent knock creatures. And that is the one kind of spell that lets green destroy planeswalkers. Green never says it destroys planeswalkers so we don't get distracted plays Walker in green, but we occasionally get destroyed target noncreature permanent and that can that can destroy land that can destroy planeswalkers obviously destroy artifacts or enchantments. So we tend to do that effect at uncommon and higher tend not to do that</v>
+
+00:26:14.680 --> 00:26:15.370
+<v Mark Rosewater>common</v>
+
+00:26:16.900 --> 00:26:19.140
+<v Mark Rosewater>usually because of the versatility</v>
+
+00:26:20.550 --> 00:26:26.520
+<v Mark Rosewater>and even that we've been we've been doing less of this effect, although do it occasionally. I think we've been doing less of that effect.</v>
+
+00:26:28.030 --> 00:26:52.220
+<v Mark Rosewater>OK. And that brings us finally to destroy target permanent. So destroyed part target permanent is one of those effects that is not a monocolored effect. In the early, early days, I think the first card to ever do it, Desert Twister was mono green. But green can't destroy creatures or most creatures, extra Flyers in our creatures. So that affect there's no one color that can destroy all the card types. As I went through today,</v>
+
+00:26:53.750 --> 00:27:10.470
+<v Mark Rosewater>Green and blue for example, can't destroy creatures and red and black can't destroy enchantments, and black and blue and blue can't destroy enchantments and black and blue can't destroy artifacts. So there's no one color that destroys everything. White is the closest,</v>
+
+00:27:11.730 --> 00:27:27.880
+<v Mark Rosewater>but white doesn't destroy ohh in land destruction. The one thing we do let white do is when it's destroy all lands. Armageddon Sofex, we occasionally white do that. We don't really do that affect much anymore and we're just as likely to do in red as we are to do in white when you destroy all lands. So</v>
+
+00:27:29.290 --> 00:27:58.980
+<v Mark Rosewater>so white doesn't do pinpoint land destruction. So that's why destroy target noncreature permanent is a green spell and why destroy you can't get mono white to destroy destroy, why you can't do mono white to destroy target permanent. So the two color combinations we tend to do and destroy target permanent is white, black or black green. And the reason for that is black and destroy creatures land and planeswalkers. It's missing artifacts and enchantments and both white and green</v>
+
+00:27:59.270 --> 00:28:10.950
+<v Mark Rosewater>straight artifacts and enchantments. So mixing black along with white or green allows you to destroy any permanence. We tend to not do destroy target permanent common. Usually it's uncommon or higher.</v>
+
+00:28:12.770 --> 00:28:24.870
+<v Mark Rosewater>We in general, we lean toward that effect being rare. I think we've done it uncommon, but that is something that we restrict to just doing. We don't do in mono color. It's a multicolor effect.</v>
+
+00:28:25.530 --> 00:28:32.420
+<v Mark Rosewater>OK, The other thing to talk about is exiling. So today I'm talking about destruction when you can just destroy something.</v>
+
+00:28:34.620 --> 00:28:48.000
+<v Mark Rosewater>The the rule of excellence exiling means to remove from the game. So it's it's it's gone and mostly can't come back. We sometimes use X line as a as a limbo and there's a few small effects bring things back from exile, although I don't like those effects.</v>
+
+00:28:49.620 --> 00:29:19.310
+<v Mark Rosewater>Xiling Normally white is the color that exiles. So in a normal setting in which exiling isn't playing a larger role, white as the default color that tends to exile. So the stuff that I just talked about where it's destroying, attacking or blocking creature or it's extensively an uncommon destroying a creature, a lot of times white will do the exiling. White White is the color that naturally gets to exile things and that sometimes white is the answer to things because it exiles. The one rule we have though is</v>
+
+00:29:19.520 --> 00:29:24.100
+<v Mark Rosewater>any color is allowed exile in place of where it would destroy.</v>
+
+00:29:25.500 --> 00:29:55.590
+<v Mark Rosewater>So the idea is anytime something would destroy something we do allow to exile in the set that needs it. So for example while block normally will destroy a creature or some subset of creatures, black can exile them in the set where exile has some usage that we need to care about. A good example we in Battle for Zendikar when we exile mattered as a theme that went on the set. So we just put more Exxon effects in, and the way we did it is we just took normal destruction effects and changed them to exile.</v>
+
+00:29:56.120 --> 00:30:25.750
+<v Mark Rosewater>So any color can get access to exile and white more naturally does exile. But any color that can destroy can't exile blue because it doesn't do normal destruction effects. We put the exiling on the counter spelling, so that's where blue tends get exile and sets the exile red. Also, by the way, while it doesn't destroy things, we'll put Excel Rider on his direct damage bowel, which means if this creature we put in the graveyard instead, exile it. Disintegrate style. Things</v>
+
+00:30:25.820 --> 00:30:33.900
+<v Mark Rosewater>like I I I the flavor of they. I so scorched you that there's no remnants left to ever even reanimate. Occasionally we let Red do that.</v>
+
+00:30:35.560 --> 00:30:46.770
+<v Mark Rosewater>Also, the one other thing we do occasionally, um, usually in white is instead of going, instead of exiling something or</v>
+
+00:30:47.660 --> 00:31:18.310
+<v Mark Rosewater>destroying something, we put it into either we shuffle into the library or put it on the bottom of the library. Blue can put things on the top of library and go so many deep on the top of the library. We tend to consider that bouncing. We're shuffling something into the library, putting on the bottom of the library. We consider it essentially be destruction. That is something we let white do occasionally does sometimes effects where we want white to be able to get rid of something, but for some reason we don't want to do exiling. Shuffling it in is a lot</v>
+
+00:31:18.380 --> 00:31:24.730
+<v Mark Rosewater>like exiling, so white is the color that sort of doesn't destroy things when we want to get rid of it but not destroy it. So that's something we would do in white</v>
+
+00:31:26.750 --> 00:31:31.440
+<v Mark Rosewater>anyway. That, my friends, is all the destruction effect. So I'm</v>
+
+00:31:32.480 --> 00:31:49.110
+<v Mark Rosewater>one of the things that I'm trying to do with this series, like I said, it's a relatively new series is find large enough chunks to talk about and then sort of explain how and where and why we do them, what rarities and costs and stuff like that. Anyway the you guys seem to like the the counterspell 1 so I'm I'll keep at these.</v>
+
+00:31:50.320 --> 00:32:03.590
+<v Mark Rosewater>I know some people really enjoyed the nitty gritty of like why and how we choose to do 7 things. Anyway I hope you enjoyed it but I am now at work so we all know that means it means instead of talking Magic it's time for me to be making Magic. I'll see you guys next time. Bye, bye.</v>

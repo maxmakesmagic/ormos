@@ -272,13 +272,11 @@ Until then, may you find the family that best suits you.
 
 ##### #921: Non-tournament Design
 
-##### #921: Non-tournament Design
-
 32:10
 
 When *Unglued* was first concepted, the idea behind it was that we could design cards for non-tournament play. What exactly does that mean, and what does it entail? In this podcast, I explore the parameters of non-tournament design.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork921_nontournamentdesign_28hndYEw.mp3)
+[Listen and read the transcript](/podcasts/5b83cc0a27f8d61abb5286568c009bdfa0e79b34c9fbcfe3b6ec8531cbdf6080) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork921_nontournamentdesign_28hndYEw.mp3)
 
   
 
@@ -286,14 +284,12 @@ When *Unglued* was first concepted, the idea behind it was that we could design 
 
 ##### #922: Lesson Learned – Ikoria
 
-##### #922: Lesson Learned – Ikoria
-
 31:58
 
 This podcast is another in my "Lessons Learned" series where I explore what I learned during the making of sets for which I led or co-led design.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork922_lessonslearnedikoria_N2bdyw33.mp3)
+[Listen and read the transcript](/podcasts/685c549ecaf7fee9a211f95d0cca56d7f48cdc49a5c625ffd22cb36a4d1e3b0a) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork922_lessonslearnedikoria_N2bdyw33.mp3)
 
-*   [**Episode 920**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork920_rulesmanagingwithjess_MN237nsy.mp3) Managing the Rules with Jess Dunks
-*   [**Episode 919**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork919_ogwwithethan_M2n8dnwu.mp3) *Oath of the Gatewatch* with Ethan Fleischer
-*   [**Episode 918**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork918_storiesfromjapan_7snbdbyw.mp3) Stories from Japan
+*   [**Episode 920**](/podcasts/fa5b9b35ca9189df94d2fcf607f1f8f235e937ecbdb5ed5b00c4ab75bdefb773) Managing the Rules with Jess Dunks · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork920_rulesmanagingwithjess_MN237nsy.mp3)
+*   [**Episode 919**](/podcasts/328a405e47d2473f5f53c4bc2999c17f41a0a3f61b3a82cac70d10997ff1a956) *Oath of the Gatewatch* with Ethan Fleischer · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork919_ogwwithethan_M2n8dnwu.mp3)
+*   [**Episode 918**](/podcasts/836db4403648681f9ddb8baa76f0fde871e529a2cebd586b9d87fb547d6f1e7a) Stories from Japan · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork918_storiesfromjapan_7snbdbyw.mp3)

@@ -179,11 +179,9 @@ Until then, may you have the courage to ask yourself the tough questions.
 
 ##### #695: Core of Planes
 
-##### #695: Core of Planes
-
 In this podcast, I examine all of our major planes and talk about the most important part of the plane from a design and flavor perspective.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork695_coreofplanes_kmY2IldO.mp3)
+[Listen and read the transcript](/podcasts/dcb1d18e170d59540e59ce03585c08f2e5a79ca0f8ea339d4b8b1932d98b6f92) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork695_coreofplanes_kmY2IldO.mp3)
 
   
 
@@ -191,12 +189,10 @@ In this podcast, I examine all of our major planes and talk about the most impor
 
 ##### #696: When to Change
 
-##### #696: When to Change
-
 This podcast talks about when you have to change what you're doing in a design. I give numerous examples of designs where we ended up making big changes.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork696_whentochange_jsy63U8W.mp3)
+[Listen and read the transcript](/podcasts/c70f6a38188112b88f7dfaf0d60cc04f343d27c5b2af534aca3fe9b9fa648335) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork696_whentochange_jsy63U8W.mp3)
 
-*   [**Episode 694**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork694_triviatop50words_jDhe92y7.mp3) Trivia – Top 50 Words
-*   [**Episode 693**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork693_foodcluster_bv6Yd9Ud.mp3) Food Cluster
-*   [**Episode 692**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork692_eldcardspart4_HjdU97Ty.mp3) *Throne of Eldraine* Cards, Part 4
+*   [**Episode 694**](/podcasts/e4fa97351a28e801d4196f53ede82430f0ad8fa6dbab5b98177a51402b852984) Trivia – Top 50 Words · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork694_triviatop50words_jDhe92y7.mp3)
+*   [**Episode 693**](/podcasts/2efb9acd1261319a3c30ca1f1d2b42b5f6f827253301acfab33eae27d1f63d9b) Food Cluster · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork693_foodcluster_bv6Yd9Ud.mp3)
+*   [**Episode 692**](/podcasts/6d490d94f81af663431336b6c953d4b2c00c027ef6984e27e2c8337479db5ee0) *Throne of Eldraine* Cards, Part 4 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork692_eldcardspart4_HjdU97Ty.mp3)

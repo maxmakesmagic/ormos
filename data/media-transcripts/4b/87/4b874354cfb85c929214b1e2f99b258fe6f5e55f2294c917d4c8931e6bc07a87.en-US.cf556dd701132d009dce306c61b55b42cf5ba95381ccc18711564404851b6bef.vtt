@@ -1,0 +1,367 @@
+WEBVTT
+
+00:00:00.740 --> 00:00:21.610
+<v Mark Rosewater>I'm pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK, so today's podcast is based on a head-to-head that I did in December, which is recent for me, a little less recent for you guys, but it was all about possible changes to Commander.</v>
+
+00:00:22.360 --> 00:00:52.300
+<v Mark Rosewater>OK, So what I'm going to do is I'm going to, I think this is going to be two podcasts. I'm going to go over the 16 different possibilities. What I want to do is I want to examine Commander from the vantage point of a game designer. And so I'm going to talk a bit about Commander. Let me make a few caveats here before I begin, but the point of today's podcast is I'm going to go through the 16th changes that we're talking about in in the head to head and then give my opinion on them from my perspective. OK, so a couple of caveats,</v>
+
+00:00:52.370 --> 00:01:22.350
+<v Mark Rosewater>Corbin. Number one, Wizards of the Coast does not run the commander format. There's a whole team that's in charge of the rules and the band list and all that is not done by Wizards. So First off, anything I say today is my opinion and it's me talking about my thoughts on it. It is not really going to impact anything. I have zero say on this. So First off, just because I talk about something or I recommend something or I like something doesn't actually mean it's going to change.</v>
+
+00:01:22.440 --> 00:01:25.530
+<v Mark Rosewater>I have zero input on the changes.</v>
+
+00:01:27.340 --> 00:01:57.760
+<v Mark Rosewater>2 is I am not, I do not play a lot of command. I mean, I have played commander, I do not play a lot of commander. So a lot of this, as is true for most formats, the nature of my job so being the fact that I have a family when I'm not at work, I don't play a lot of magic. My son and I play with preconstructed decks every once in a while, but I don't play a lot of magic outside the office. I play a little bit on Magic: The Gathering Arena, but I don't play a lot outside the office and in the office</v>
+
+00:01:57.830 --> 00:02:27.850
+<v Mark Rosewater>to do my job I'm doing a lot more limited fields, drafts. I when I do play constructed for my job, it's more we're building a deck to test out a mechanic to make sure that it works. So more preconstructed type things. You know, when I'm working on a set, I'm making the blueprint so nothing is real yet. When I'm playing, it's more to sample things and see how mechanics work. The cards aren't real, let alone costed. So I'm not at the point of</v>
+
+00:02:27.930 --> 00:02:57.890
+<v Mark Rosewater>that, the point of the process that I work on, you know, we have a play design team, We have a set design team. Yeah. We have many people that play actual, the actual finished versions of the cards. That is just way past the point where I work on it. So that's not the thing I do. So I don't play tons of standard, I don't play tons of Pioneer, I don't play tons of modern. I don't play tons of commander, obviously. But it is my job to understand them because I want to make sure that I in building the blueprints that I and my team that we are taking to account things</v>
+
+00:02:57.960 --> 00:03:18.440
+<v Mark Rosewater>that will allow the set design team, the play design team to make crafted fun environments. So it is important that I understand the formats, even though I don't play them a tremendous amount. So when I say I don't play commander, I don't play a lot of the constructed formats just because of the nature of my job and you know, my, my life outside of work.</v>
+
+00:03:19.690 --> 00:03:38.140
+<v Mark Rosewater>So I spend a lot of time listening to Commander players. So I have a lot of input. And one of the reasons I did the head-to-head is I wanted to hear from Commander player. So one of the things I'll be talking about today when I talk about changes and stuff, I will be incorporating some of the messaging I'm hearing from Commander players.</v>
+
+00:03:40.160 --> 00:03:52.190
+<v Mark Rosewater>And once again, my third copy, I just refreshed this point. I am looking at this from a game designer perspective. I'm not looking at it from the player perspective, meaning</v>
+
+00:03:53.740 --> 00:04:23.710
+<v Mark Rosewater>I am trying to talk about like when you do whole systems from game design, there are a lot of things you're trying to do. And one of the biggest, and I'll get to this during today, is you are looking at what is best for the group rather than the individual. Very, very white oriented that I'm trying to make sure when I make a game that I'm making a game that makes the vast majority of the players happy. And as you'll see today, a lot of the excuses for whether to do or not do something can</v>
+
+00:04:23.780 --> 00:04:53.720
+<v Mark Rosewater>can really center on because this is how I play. I would like this. And a lot of making game design decisions is understanding all the small impacts in different ways people play. But making decisions, that has been next greatest effect. So when I'm reviewing this today, I'm not talking from the vantage of a player. I'm talking from the vantage of a game designer because it's what I am. And I thought that would be interesting for you guys to see to understand sort of my take on things.</v>
+
+00:04:54.480 --> 00:04:55.660
+<v Mark Rosewater>OK, so you got that.</v>
+
+00:04:56.950 --> 00:05:26.540
+<v Mark Rosewater>I think I say really matters because I'm not changing anything. This is not a format that I play a lot, although I there are a lot of other players that do play it and I've spent a huge amount of time talking to commander players. And three, this is vantage point from a game designer. I'm going to be making some of the decisions that I'm going to be reaching have to do with I think is better for the overall game. As you'll see, all this will come up at first few of them. OK, so let's start with #1</v>
+
+00:05:26.970 --> 00:05:56.780
+<v Mark Rosewater>are changing the hybrid mana rules. OK, so for those that don't play commander, I will assume that people listen, this might not play commander. So I will explain each of these changes for those that aren't as familiar with commander. So in commander there is what is called a color identity rule. I think it's the name of it. You have a commander and they are certain colors. And the way the colors are defined is any mana symbols that appear anywhere on the card with the exception of rules tax. That's right, exception of reminder text.</v>
+
+00:05:56.970 --> 00:06:03.960
+<v Mark Rosewater>So you look at the mana cost of the creature. So let's say the creature costs two mana, you know, red and</v>
+
+00:06:04.940 --> 00:06:19.950
+<v Mark Rosewater>red and green. Then it's a red and green creature. But let's say it's it's mana cost includes green, but it taps for red mana in its rules text. Well, there's a red Mandarin. Well, that's rules tax. So if anywhere on the card, anywhere on the card or other reminder text, if a man, a symbol appears,</v>
+
+00:06:21.550 --> 00:06:44.380
+<v Mark Rosewater>it is that color. And then you cannot play cards that aren't of the that. You can't play cards that are not of the color of your commander. So if my commander is red, green, I'm not allowed to play any cards that are white, blue, or black. That is the color identity role. That rule was created prior to the existence of hybrid. Hybrid did not exist when that rule was made.</v>
+
+00:06:45.590 --> 00:06:57.610
+<v Mark Rosewater>And what happened was there was a rule system set in place. Hybrid came out and they said, OK, do we need to change things for hybrid? And what they said is, well,</v>
+
+00:06:58.370 --> 00:07:27.500
+<v Mark Rosewater>it works within our system, but the way it works within the system is if you have a hybrid card and the hybrid card is half red, half green hybrid symbol, they go, oh, well, that is a red and green symbol. So it is a red card and it is a green card. And in the way the game is played, a hybrid card is both colors. It's on the battlefield. That is both colors. So a red green hybrid card is red and is green on the battlefield. So they said, oh, well, we have a caller identity rule. It has colors, OK,</v>
+
+00:07:28.470 --> 00:07:46.090
+<v Mark Rosewater>you know, so a red green hybrid is red and green. It can only be played in the deck that is red and green because if you are mono red, you're not a lot of green cards, you're mono green, you're not allowed have red cards. The biggest problem with this is that flies in the face of what hybrid is. The whole point of hybrid is not that it's and is that it's or</v>
+
+00:07:46.770 --> 00:08:16.780
+<v Mark Rosewater>now I understand that on the battlefield. I I admit that it is both colors from a what colors is this definitional rules thing? We actually, when we were making them talked about did we want like when you chose to make it red rather than make it green when you chose cast it with red mana, we thought, oh, maybe then it should be a red card. And if you casts with Green Man and then it's a green card. But it turned out the rules for that were just kind of clunky. I mean, we're just complicated for no real reason that it was just easier to go.</v>
+
+00:08:17.060 --> 00:08:25.580
+<v Mark Rosewater>It's red and green. Um, and so we left that, but the, the fact that it is a multi colored card is</v>
+
+00:08:26.470 --> 00:08:55.080
+<v Mark Rosewater>very minor to the larger identity of what hybrid is hybrid is about or, you know, hybrid cars are designed so that the way a hybrid works is we make, we take abilities that can be done in either color. So like, oh, it's a red green card. Well, mine are red could do this and mono green could do this. Now when we make hybrid, we'll bend a little bit. You know, we'll definitely do things that we maybe we don't always do in the minor color especially we're doing a whole bunch of them as we didn't show more and even Tide</v>
+
+00:08:56.440 --> 00:09:06.390
+<v Mark Rosewater>hybrid got introduced in Ravnica and then shouldn't even tied blew it out like half the cars were hybrid and because the volume was so high we did a little more bends. I will get back to that in a second,</v>
+
+00:09:07.720 --> 00:09:16.810
+<v Mark Rosewater>but the real issue I have with hybrid is if you look at the way Magic is played, one of the things that I care most about a couple of things. 1 is</v>
+
+00:09:17.430 --> 00:09:40.980
+<v Mark Rosewater>when I look at a format, I want things to be intuitive. And part of being intuitive is you want even though Magic has a lot of different formats, you want the card utilities to be the same. Then if I play a card in Modern or Pioneer or Standard, I want the card to function the same. I don't want the car to be different. I don't want to format to say, well, in this format this card just functions differently.</v>
+
+00:09:42.820 --> 00:09:48.970
+<v Mark Rosewater>So if all the changes that are being proposed, this is the one, the ones I actually maybe it's the one I care the most about because</v>
+
+00:09:49.700 --> 00:10:19.750
+<v Mark Rosewater>it is changing what hybrid is doing and and now we just what it's doing. It is negating the whole purpose for its existence. The reason hybrid exists is so a mono red deck can play the red green hybrid card or the mono green deck to play the red green hybrid card or a red deck that doesn't have green can play it or a green deck that doesn't have red that can play. That is the point of its existence. And in in commander, I think there are right now only two mechanics that don't don't work the way they're supposed to work. One</v>
+
+00:10:19.820 --> 00:10:23.120
+<v Mark Rosewater>is hybrid and the other is wishes.</v>
+
+00:10:23.980 --> 00:10:25.790
+<v Mark Rosewater>Wishes are another one. We'll get to that</v>
+
+00:10:27.380 --> 00:10:30.580
+<v Mark Rosewater>that that we wish boards are probably be the next podcast. But</v>
+
+00:10:31.840 --> 00:10:32.490
+<v Mark Rosewater>anyway</v>
+
+00:10:33.390 --> 00:11:05.060
+<v Mark Rosewater>one of the things about formats that I think are important is I like when a format can do lots of fun things that can shake U and change how you think of cards and how you. But what I don't like formats doing is changing the functionality of the card. Like I wouldn't want to make a format that just says oh all sorcerers are interested. So in our format these are instance. I think that runs into problem and the reason is we designed the game assuming the cards have the function they have. If your format starts changing the function of the cards</v>
+
+00:11:05.150 --> 00:11:35.940
+<v Mark Rosewater>you were altering like you were altering what we have set up. And one of the problems in general with hybrid is hybrid. I wouldn't say hybrid goes beyond just being a mechanic. I think it's a tool. It is something we use all the time. And a lot of times when we balance things, we treat hybrid as if it's mono color, as if a monocolor that can play it. So when we're making things, it isn't like we are very consciously acting in such a way that a hybrid card is an ore that that mono white</v>
+
+00:11:36.020 --> 00:11:57.710
+<v Mark Rosewater>and mono blue can play a white blue hybrid card or you know, whatever the hybrid is that both colors can play it. That's how we design it. And so when a format changes functionality, it causes problems. And when they change functionality of something that is a deciduous mechanic, a mechanic we use on some regularity,</v>
+
+00:11:58.520 --> 00:12:15.520
+<v Mark Rosewater>it is just long term asking for problems because we're going to keep making hybrid cards and we're going to design them assuming they do what hybrid does. And it's going to just I mean, right now it hasn't caused the problem right now is it is treating them like their traditional gold cards when they're not.</v>
+
+00:12:16.230 --> 00:12:30.940
+<v Mark Rosewater>That is frustrating in that we've made them to be certain things and people complain all the time, for example, about how, you know, mono white or mono red needs more tools, but you're excluding all these cars that could be there. So that that's a little frustrating the</v>
+
+00:12:31.700 --> 00:12:38.530
+<v Mark Rosewater>but nothing. I mean, for example, when we made extort, which was the orange off mechanical gate crash,</v>
+
+00:12:39.930 --> 00:12:46.700
+<v Mark Rosewater>in order to use the mechanic, you have to pay a hybrid, not hybrid man, you have to pay white or black, but you use hybrid represent it.</v>
+
+00:12:48.030 --> 00:13:18.520
+<v Mark Rosewater>Whenever someone, whenever you cast a stall, you can cast white or black to a store where you drain one from your opponent. We ended up keywording that. That went into the reminder text. So luckily, because of the way the rules work, the reminder text didn't. You can play the mono white card that stored in a mono white deck. But if that hadn't been Ravnica, have there been a place where we didn't quite need the keyword? That's very easy for us, Not the keyword. That and all of a sudden a mechanic that is not meant to be lost to two colors gets locked to two colors.</v>
+
+00:13:19.240 --> 00:13:38.110
+<v Mark Rosewater>The other thing I know is as I play around with with hybrid cards in the future, as we stretch what hybrid can do, we're going to get into we're going to get to the problem someday where we're trying to do something and that functionality just doesn't work in commander. So the reason I think this needs to change is</v>
+
+00:13:40.980 --> 00:13:49.060
+<v Mark Rosewater>it is just not my. You need to match functionality as much as possible. I, I get there's places where you run into trouble. I just think this is a place where,</v>
+
+00:13:49.900 --> 00:14:13.910
+<v Mark Rosewater>I mean, if hybrid existed before they made the rule, but if the format got created after hybrid's existence, they would have incorporated hybrid into, I firmly believe they would have corporate hybrid into it. I think what happened was they made rules, it would be complicated to change the rules. And so they said, well, it works, but it doesn't really work. It loses the actual functionality of the card. I think that's the problem. OK, so the two</v>
+
+00:14:15.330 --> 00:14:38.130
+<v Mark Rosewater>whenever I bring this up, the people that are against the change, here's the two things they give. Number one is ohh, well, Shadowmourne event. I definitely made some cards that probably should have been traditional gold. And so if you let this, you're messing with the color pie. OK, as the man who knows more about the color by than anybody on the face of the earth, let me say the following.</v>
+
+00:14:38.930 --> 00:15:09.300
+<v Mark Rosewater>When we do a set, we will bend the cards toward their theme. We're doing a graveyard set. We'll do some things in the graveyard and colors and I don't normally do much of the graveyard. We'll we'll bend toward what those are. When we made Shadowmoor and Eventide not even tied, yeah, even didn't even tide. We the bends we did were within the context of the there are no breaks there. I did the break in the car. There's no breaks in in the hybrid.</v>
+
+00:15:09.420 --> 00:15:40.230
+<v Mark Rosewater>There there are definitely some some bands for sure. I'm not saying there's not. There's not even a great number of bands comparatively, Meaning nobody's doing something that they can't they can't do within within reaching within a bend. I mean, no one is fundamentally breaking what supposed to be able to do. There's no breaks in in the cards. There are bands, but there's no brakes. Meanwhile, staples of the commander format, you know, Chaos warp and the green card that turns everything into a three three. There are things that are just breaks that are just break.</v>
+
+00:15:40.300 --> 00:16:10.420
+<v Mark Rosewater>They're staples of commanders that are breaks. Nobody is saying let's not play with those cards. So the idea that ohh, no, we can't let hybrid cause ohh, that will mess with the color pie When there's major staples that are not just bends, but actual breaks, hybrid or bends. There's no breaks in hybrid. Or maybe there's one, but I mean, there's no pretty much hybrids were designed so they were bends, OK? They're not messing with the color pie in a way that can't be messed with. They are cards that that, that they are bends. We can do bends there.</v>
+
+00:16:10.530 --> 00:16:28.520
+<v Mark Rosewater>If your answer is ohh the the integrity of the color pie, baloney I say. I say baloney to that. Monocolor cards are way worse for breaks than hybrid has ever been, and nobody is questioning whether or not those breaks should be played. Many of them that are staples of the format</v>
+
+00:16:30.930 --> 00:16:40.310
+<v Mark Rosewater>#2 is. But it's both colors. It is both colors. Yes, it's both colors. But if I make a green card that makes a white token</v>
+
+00:16:40.970 --> 00:17:10.700
+<v Mark Rosewater>that can go in a mono green deck and I now have a green and a white card on the battlefield, a white on the battlefield, but whites not my color identity. There are color, There are cards like Wild Mongrel that can change their color, but he's base green so he can go into green deck and you can make him not green. There are ways within the existing system to have other colors be there. That is not the whole point of the the whole entire point of a commander of color identity is so that it</v>
+
+00:17:11.240 --> 00:17:40.830
+<v Mark Rosewater>give some limitation to you. Now the third thing people say is ohh, but you know, restrictions, creativity marks. That's what you say. And my point is yes, you want limitations, but the whole idea of a red mages, I only do things that red mages do. I'm restricted to red magic hybrid is not violating that hybrid is saying, oh, this is for the red mage and this is also for the white mage, but it is not for the red and white mage. It's for the red mage. Stop for the white mage. So anyway,</v>
+
+00:17:40.960 --> 00:17:54.000
+<v Mark Rosewater>the recommendation I would make, which is there's more common. I, I have some more radical suggestions, But the simple suggestion I would make personally is the idea that when you talk about the color identity of hybrid cards for purposes of building your deck,</v>
+
+00:17:54.700 --> 00:18:24.410
+<v Mark Rosewater>just say that this card can be thought of as to say it's a red light hybrid card as a red card or a white card or a red and white card. So if you're choosing to make your deck and you're making a red a deck with red but not white, a hybrid card can be thought of as just red. The essentially the idea is when you look at the man and symbol, since it's half red and half white, you can go. I can count it as either for my deck when building in play. Yes, it's both colors, but that that I don't think that is a problem. There are plenty of cards that allow you to get other colors on the battlefield there,</v>
+
+00:18:24.640 --> 00:18:52.360
+<v Mark Rosewater>there's no problem with that. So anyway, that is my thoughts on changing hybrid rules. Next, no Mac deck size. So the idea here is Commander. You have 99. It's a Singleton format, meaning you only have one of every card minus basic lands. You have 99 cards plus one commander. Commander has to be legendary creature. The question here is this suggestion as well. Why limit to 99? Why not say 99 or more?</v>
+
+00:18:53.560 --> 00:19:04.220
+<v Mark Rosewater>And the support for this is ohh. You could play a card like battle of wits which is not impossible battle which is a card. It's an alt wind condition. If you have 250 more cards right now, you cannot make a battle of wits.</v>
+
+00:19:05.880 --> 00:19:35.690
+<v Mark Rosewater>I guess you can play it, but you'll never win with it. You can't make a battle which deck in commander right now. So let me, I talked to this earlier. I bring this back. The idea of the game designer thing is what is best for the group versus the individual. And so one of the things about any rules change is most rules changes will allow you to do something you can't do before. That's why it's a rule change. Yes. If we didn't cap you at 99, yeah, you could make a Battle for Witch. Maybe there's other decks you can make that are just impossible to make.</v>
+
+00:19:36.190 --> 00:19:53.160
+<v Mark Rosewater>The real issue is what's the cost of making the change? And that one of the nice things about commander. And let me stress by the way, I actually I should have said this up front. I am a big fan of commander as a format. I'm not me personally as a player, it is not something I play a lot. I,</v>
+
+00:19:53.900 --> 00:20:19.550
+<v Mark Rosewater>I, I'm not as much into multiplayer because it's very, it's very politics. I think that's a, one of the cool things about Commander is it brings a social aspect to the game. That's great. It's a very cool thing. People love it. I'm just saying, me personally, it's not the way I most prefer to play Magic. Maybe that has to do with how I play Magic for so long. And I mean, I do like politics games, just Magic is not the place I like to play politics. I'll play diplomacy or something up to politics.</v>
+
+00:20:20.850 --> 00:20:34.540
+<v Mark Rosewater>But I as a game designer, I'm a big fan of commander. Why? It makes a lot of people happy. It, you know, I think commander as a format does a lot of good whether I personally like it. I'm saying, like I said, I</v>
+
+00:20:35.540 --> 00:20:55.470
+<v Mark Rosewater>my job is not to like everything. My job is to respect and understand everything and make sure I enable the game to do that. Meaning I want to understand what part of the part of being a game designer is not just making what you like, is making what the game players like. And so I have to understand what players like and then I have to make it for them. Commander well liked,</v>
+
+00:20:57.080 --> 00:21:02.770
+<v Mark Rosewater>barring, you know, casual play with what I own cards. There's evidence right now that Commander might be the most played format.</v>
+
+00:21:06.240 --> 00:21:37.190
+<v Mark Rosewater>I'm a big fan of Commander as a game designer. And part of the thing I like about it is there's a lot that's very compelling about it. And one of the things that's compelling is the deck construction is pretty, pretty simple. And that one of the things is I like the idea you got 99 cards, that's what you got. That's what you get to play with. I think the cleanliness of it helps a little bit. And I feel like the changing the rule does not really add much to the format. Yeah, yeah, there's some decks you can play, you can play, you can play battle with whatever. But I, I think what it takes away,</v>
+
+00:21:37.320 --> 00:21:46.970
+<v Mark Rosewater>there's a nice clean, simple, elegant structure for what you need to build. It's 100 card deck. I think it's very clean. And so I don't think I would change that rule.</v>
+
+00:21:48.460 --> 00:22:18.050
+<v Mark Rosewater>Next Soul ring, man. So Sol Ring is a ubiquitously played card. I mean, one of the things people say is when you build your your 100 card deck, well really it's soul Ring plus 99 other cards is the joke. Why wouldn't you play Soul Ring? A They're not that hard to get just because we've made a lot of soul rings in a lot of commander products and it's just so good. My thoughts on Sol Ring is so commander is the pluses of commander. In my mind the greatest pluses</v>
+
+00:22:18.120 --> 00:22:49.380
+<v Mark Rosewater>is it is a casual game, meaning it doesn't fall victim. Like one of the problems with formats is when it's competitive people try to break the format and what happens is if it's imbalanced that comes up very quickly. The nice thing about a social slash multiplayer format is there's a lot in the system that balances things if they're unbalanced. Like if we had a pro tour with commander, like one-on-one commander, it would break it half. Like I don't believe commanders any less broken than other formats.</v>
+
+00:22:50.780 --> 00:23:20.050
+<v Mark Rosewater>I believe that there's not pressures in it to break it. And even when you're playing it, if I make a really dominant deck against lots of other people and I'm the threat, they're going to team up against me. So between the casual nature of people going, let's have a fun time. Hey, we're going to frown if you do things that aren't fun and then we might house band things. So meaning there's sort of a social contract to play a little nicer. And the dynamic nature of multiplayer means that if I really, if I get too scary to people,</v>
+
+00:23:20.140 --> 00:23:45.920
+<v Mark Rosewater>they just team up against me. So there's strategic reasons not to sort of just make them the craziest, most awful, kill you quick deck that you can, Although being you quickly is not something that commander does particularly well. So because of that, because there's lots of pressure to keep people from winning quickly. The biggest downside to me of Commander is it's playtime is it's long. I'm not saying</v>
+
+00:23:47.250 --> 00:24:06.150
+<v Mark Rosewater>I'm not saying that I the playtime might not be a necessary evil of lots of other things, But in general, if we can do things that don't lengthen the the playing time, that's probably to the advantage. Because like I said, I think the biggest plus of commander is the social aspect. And the biggest mind is to me is</v>
+
+00:24:07.440 --> 00:24:32.020
+<v Mark Rosewater>one of Magic's big boons, I think, is that you can play it quickly. The fact that two people can play a game in like 15 to 20 minutes is a big part, I think, of Magic success. I think it is fine that there are formats that take more time. Obviously Commander is 1. And I do think that social settings and the nature how you play OK, and that allows you to play a little longer. But my point is,</v>
+
+00:24:32.660 --> 00:24:59.010
+<v Mark Rosewater>as somebody who as a game designer, I guess if I can do things to speed up the format, I probably would. And the fast mana, it's probably better for the format than bad because it just makes games not take quite as long. It does mean one person can get ahead quicker, but the multiplayer nature of that should balance against that. Meaning if I get this ring and nobody else does and I get out faster. I'm not the thread and maybe, you know,</v>
+
+00:24:59.700 --> 00:25:16.590
+<v Mark Rosewater>maybe I I still have to be careful in general, I think the fast manner just makes the games take less long. I think that's overall good. So I don't I don't think I get rid of Sol ring. I mean there are by the way, when I say Sol Ring ban is we put here, there are a lot of cards that are very good. I mean, I think Sol Ring is the easiest to get</v>
+
+00:25:18.140 --> 00:25:48.390
+<v Mark Rosewater>something like Mana Crypt. I mean, you could argue is is also powerful, but it's hard to get your hands on manuscript. So that manuscript is not causing too many problems because not everything has a manuscript because not everybody can get their hands on Mana Crypt for Solomon's a lot easier to get your hands on. So anyway, I guess I'm not I'm not against the ban only because I think the fast mana is actually helping. It's helping you get from the early part of the game, which is not the most interesting part of commander to the middle part of the game to the end of the game, which is the</v>
+
+00:25:48.470 --> 00:26:18.530
+<v Mark Rosewater>the most fun with the commander. So kind of speeding up to get to the funner part I think is good. So I would say no to solving commander. Ban non creature legendaries as commander. Well, non creatures now plays walkers as commanders, planeswalkers, commanders comes later. So the idea is we have legendary creatures, like I said, we've learned planeswalkers, I'll get to that in a second. But we also have legendary enchantment, legendary artifact, legendary lands. Why can't those be commanders? The reason I think this isn't a good idea</v>
+
+00:26:18.600 --> 00:26:49.120
+<v Mark Rosewater>is another one of the things that I think makes Commander very compelling. I'll talk a little structure here. First off, I like the Singleton. I think high variance is good for as you get more casual, more social. For example, you'll notice like on cards are made to have a high variance factor on purpose, because high variance leads to more fun, leads to more variety. When you want the best player to win. When skill matters, variance causes your problem. But other than that,</v>
+
+00:26:49.250 --> 00:27:20.610
+<v Mark Rosewater>it just makes more fun. And so I really like that it's it's a solitaire. It just means and it's also 100 card deck. It's bigger than normal. So you're play variance is very high. But that is offset by the idea like how do I build a deck if I don't know what I'm going to get? 100 card deck with Singleton. It's very hard to build around. But the genius of the format is, oh, you have your commander and the commander a allows you to have some certainty of what's going on so that you can build your deck around something and have some consistency and it adds a personality to your deck.</v>
+
+00:27:20.690 --> 00:27:51.480
+<v Mark Rosewater>I think that I don't know how much that is appreciated, but I I think it's very important that the personality is very key. And so one of the reasons I'm not a big fan of sort of letting legendary artifactual legend enchantments, legendary lands. It's just like who leads your deck, this plot of land that that that is not compelling. Who leads your deck, this sword, You know that that is less compelling to me. And I think that one of the charms, one of the things you want to do when you sort of monitor format</v>
+
+00:27:51.590 --> 00:28:17.090
+<v Mark Rosewater>is understand the charms of the format, understand the strengths and the weaknesses. You wanna work to play up the strings, you wanna work to play down the weaknesses. I think that the the commander being a character is a huge upside. I believe it gives a lot of flavor and identity to the format and to the decks. And I think it's a good thing. So I don't think I would not make that change. I don't think that makes the format any better.</v>
+
+00:28:17.970 --> 00:28:19.100
+<v Mark Rosewater>OK next</v>
+
+00:28:20.470 --> 00:28:29.400
+<v Mark Rosewater>no commander damage. OK, so the way this works is in the game of commander, each person starts with 40 life rather than 20 as in most other forms of magic,</v>
+
+00:28:31.750 --> 00:29:01.450
+<v Mark Rosewater>and you lose when you go to 0. But there's a rule called commander damage, which is if my commander does 21 points of damage to any one player, they also lose. The reason this came about by the way, is before it was commander, it was originally elder, elder dragon Highlander, DH Elder Dragon Highlander. In the very very first version of the format, you could only choose an elder dragon, which there are five of them, they're from legends all. We later reprinted some of them, but</v>
+
+00:29:01.520 --> 00:29:18.340
+<v Mark Rosewater>at the time of the format got made, there were five of them. They were from legends, all of them were three color cards, and all of them were 7 sevens. So the reason the commander damage first existed is ohh well if I can hit you 3 times with my commander which is a giant 77 dragon, I can win the game.</v>
+
+00:29:19.840 --> 00:29:21.170
+<v Mark Rosewater>The fact that,</v>
+
+00:29:22.310 --> 00:29:53.520
+<v Mark Rosewater>you know, in a four person game, instead of tracking 4 numbers, I now have to track 12 numbers. And the fact that 21 is a very weird number if you like, without knowing the context of where it came from, without getting oh I hit you 3 times with my elder dragon. Like it once removed from that once Elder Dragons aren't what you build around once. It's not even called Elder Dragon Highlander. You know it. We've really moved far away from that. And so that number is an odd number. So like a, it's a lot of things to track and B, the number unto itself is not</v>
+
+00:29:53.590 --> 00:30:23.720
+<v Mark Rosewater>easy to understand, which just makes it more complicated. So one of the things that I always look at as a game designer is does how often does something matter? Is so there's a thing called cognitive load that we have to worry about. So what cognitive load says is I want players to care about things, but their brain can only handle so much. So what I want to do is maximize making them care about things that are fun and matter and lessen the amount of times have to care about things. They're just in that kind of matter most of the time.</v>
+
+00:30:24.410 --> 00:30:50.860
+<v Mark Rosewater>For example, one of the reasons we tend to have you put cards on the bottom of the deck randomly is if you get to choose like, Oh well, I should think about this because if I ever get to the end of my deck, it might matter. But the point is, in 99% of the games, it just doesn't matter. But because it could matter, you spend time and energy thinking about it. So like, don't think about it. It's not going to matter. Most games, we rather you not waste the time thinking about it. OK, we'll change it so you don't have to think about it.</v>
+
+00:30:52.770 --> 00:30:53.960
+<v Mark Rosewater>So for example,</v>
+
+00:30:55.490 --> 00:31:09.920
+<v Mark Rosewater>when Richard first made again, there's a game called Mana Burn. For those that may not know this manner, Burn was a complex rule that had to do about how you took damage. If you're managing your mana pool when phases ended, it was a complex thing.</v>
+
+00:31:10.780 --> 00:31:32.470
+<v Mark Rosewater>And because it mattered in mana, you tended to kind of had to teach people what early, but it didn't come up very often. And in the end, the reason we removed it was not that it wasn't an interesting rule, not that interesting gameplay didn't come out of it. You know, not not that there wasn't any positive from it, it just it didn't provide enough positive for the cognitive load it had to create.</v>
+
+00:31:33.150 --> 00:31:58.680
+<v Mark Rosewater>And that is the big question I have with commander damage is, is it worth the cognitive load? Now the people that argue for it say, hey, there's certain decks that you couldn't play without it. Voltrons one they tend to bring up. So oh, having it expands the format allows you to play more decks. The other thing is there's some things like life gain and that it's an answer to if I gain all sorts of life,</v>
+
+00:31:59.990 --> 00:32:30.090
+<v Mark Rosewater>you know, because decking can take a while in the form of 100 cards, because decking is the other answer for life. It's an alternate way to do that. So the real thing here, and I don't have the data for this, so my answer here is if I was in charge of the format, again, I'm not, I would go out and seek some data about a how often does commander damage matter? Like how often is the game decided because of commander damage? How often does that happen? And exactly what decks are being opened up by it existing?</v>
+
+00:32:30.950 --> 00:33:00.510
+<v Mark Rosewater>To explain earlier, I'm looking at the big picture. I will always do the thing that makes the format better, even if it's excludes some decks. And the answer for that is, once again, every rule will add decks, that adding a deck unto itself is not the reason to do something. It can be our reason if it's adding enough. You know, I'm saying like if I went under the evidence and like, Oh my goodness. Like there's a third of the decks in the format that just wouldn't work if you got rid of this rule. OK, That's a real issue. I don't think</v>
+
+00:33:00.580 --> 00:33:31.130
+<v Mark Rosewater>that's the issue. Like when I hear people, the fact that everybody keeps bringing up the same deck as the ones that matter says to me that it's more isolated. But once again, that that is anecdotal, not, you know, anecdotal data. But anyway, if we did the research and we found there really was only one or two decks that it made it happen and the things that you're fighting against it don't happen that much. You know, meaning if it didn't come up all that often and the, the sort of the boogeyman ANS that are saying you need it</v>
+
+00:33:31.230 --> 00:33:32.310
+<v Mark Rosewater>aren't that prevalent,</v>
+
+00:33:33.380 --> 00:34:03.000
+<v Mark Rosewater>I would lean on the side of getting rid of it and that it seems to be a heavy cognitive load. Now, it's possible the research it is worth it and that there's more than I understand about what it's doing from the arguments I've heard from people, My gut is there's not like my gut is if we did the research that the cognitive load, it wouldn't be worth the cognitive load. But once again, like if I was in charge, I would do, I would need to do some research on that. But that is my belief on it is it's a big cognitive load concern. It's a red flag to me at least.</v>
+
+00:34:03.810 --> 00:34:33.800
+<v Mark Rosewater>Next, fourth player advantage. So fourth player advantage. The most common way of commanders with four players going first. If you look at the data, person goes first will win more of the time, Second, second most time they're like what order you go in does have an impact. It's not a giant impact. It's a percentage point or two. It's not it's something it is not overwhelming. The point of four player advantage is do you want to do something that allows players that start</v>
+
+00:34:33.870 --> 00:34:35.810
+<v Mark Rosewater>later to have some advantage?</v>
+
+00:34:36.510 --> 00:34:37.080
+<v Mark Rosewater>Um,</v>
+
+00:34:38.370 --> 00:35:08.240
+<v Mark Rosewater>and my answer here is this is not a competitive format. Like I do think when you're talking about formats where everything's on the line, that a percentage point or two really does matter. When you're talking casual, where it's more about having fun and hanging with your friends and who wins is not quite as important. Like in competitive, it's all about skill and all about like I'm proving myself And you know, who wins is very fundamental to competitive. Who wins in casual</v>
+
+00:35:08.310 --> 00:35:38.490
+<v Mark Rosewater>social, It is not not important. People wanna win and it's fun to win. And I'm not saying winning doesn't matter, but does winning 1% less matter 2%, you know, saying it's not that big a thing. So my big thing is if there is a clean and simple rule that can be applied at the beginning of the game in a way that would help offset the problem in a way that matches like I would want to look at the data to figure out what the what are the percentages? How often does one win versus 2 verse 3 verse four? And then look at</v>
+
+00:35:38.560 --> 00:36:08.460
+<v Mark Rosewater>day, what could we do and how that offset it and where would it offset it? I would only want to make this change if a looking at the data, it's offset by enough and the answer could write it by enough that it's worth making people learn the rule. And then even then, I would only make the rule if it's clean and simple to understand. I wouldn't like if the rule is complicated or just adds a bunch of learning how to play. Like I said, it has to really do a lot to even the odds in a way that is clean and simple and Grock able,</v>
+
+00:36:08.610 --> 00:36:27.600
+<v Mark Rosewater>easy to understand for me to even consider it. So my gut is to say, ah, it's not that necessary, you know, have your play group just mix up who starts. The few percentage points that might matter in a social game isn't nearly as important. So my gut is that I wouldn't make that change. But</v>
+
+00:36:28.330 --> 00:36:39.090
+<v Mark Rosewater>if I change the format, I would do some research and I would look at some stuff and you know, if someone came up with a very elegant solution that happened beginning in the game that did a clean thing of helped people that came later, I would I would consider that.</v>
+
+00:36:40.170 --> 00:37:11.180
+<v Mark Rosewater>OK, next point, poison total change. So in the game of commander, when you have 40 life rather than 20 life, but the poison total is still 10 as it is in a normal two player game. One of the complaints is, well, why shouldn't poison be adjusted? Like life adjusted. But you know, if life is twice, shouldn't poison be twice? Why is poison less? And I'll admit early on I'm like, yeah, that's like not being a commander player without hearing the data. My initial response is, Oh yeah, why not? I mean, you know, like, why would you double poison you double life?</v>
+
+00:37:11.360 --> 00:37:41.180
+<v Mark Rosewater>Um, once I started sort of talking with people and hearing answers, I got a very compelling argument against it, which is aggro is very bad in commander. The fact that there's forty life, the fact that you have multiple opponents, there's a lot really working against you playing aggro in commander. So aggro as a format really is has lots of struggles in commander. Poison is one of the few ducks that at least has some chance</v>
+
+00:37:41.330 --> 00:37:57.400
+<v Mark Rosewater>of trying to do some sort of aggro strategy, and it's not particularly good. Poison decks are not causing problems, so the argument against making the changes look poison is already struggling. The poison dex have a giant uphill battle by the nature of the format</v>
+
+00:37:59.220 --> 00:38:10.610
+<v Mark Rosewater>that are already they already have a there's already challenges playing plays in that. Why make it harder? You know, it is not as if poison is just running over everything or causing a problem. And in general, I will say,</v>
+
+00:38:11.290 --> 00:38:11.520
+<v Mark Rosewater>if</v>
+
+00:38:12.220 --> 00:38:22.300
+<v Mark Rosewater>I'm not against making changes, unless the change, there's a reason for the change. If you're saying hey does exist in the format, it's not causing a problem that makes me go OK, well in the lake.</v>
+
+00:38:23.760 --> 00:38:31.620
+<v Mark Rosewater>I'm all for changing things when things need to change. I I'm not against changing things. I think change will bring about something good. But I'm not for change for the sake of change. Meaning,</v>
+
+00:38:32.880 --> 00:38:47.580
+<v Mark Rosewater>yes, I understand on the surface level, well, if you double life, why not double poison? But if the actual answer is poison as is functioning just fine and it's allowing something that normally is already problematic, at least have some opportunity. Yeah, I guess you don't mess with that. So,</v>
+
+00:38:48.240 --> 00:39:06.650
+<v Mark Rosewater>and once again, this is one of the things where I had opinions. One of the reasons I put things out there is to hear your opinions. And in some cases such as this, European is really sway. Like when I start hearing some data, it really makes me go, oh, OK, now that I understand that that does sway my opinion. So I would now be against changing the poison total.</v>
+
+00:39:07.510 --> 00:39:37.540
+<v Mark Rosewater>Ah, finally for today, the return of the tuck rule. So there was a so in, in the game of commander, when your commander leaves the battlefield, you are allowed to choose to instead have them go to the command zone so they can cast them again. It's in the command zone. You can cast them again. There's what's called the commander tax. So it costs two more to cast them, but you can cast them again. So the idea gets harder and harder to cast your commander, but you are allowed to keep casting them. The reason that's important is because it's a high variance</v>
+
+00:39:37.610 --> 00:40:03.210
+<v Mark Rosewater>Singleton format and it really is your commander that your deck is built around. They wanted to make sure you can get some access to your commander because you're getting more managed. The game goes along, there's attack, so it gets a little harder to get it out, but the idea is that you can get your commander out. So there was a rule for a while that said if it goes to any zone of the command zone, well, except the library goes to the library, it stays in the library. And that was what was called tucking.</v>
+
+00:40:04.560 --> 00:40:35.940
+<v Mark Rosewater>But it turns out that there are certain colors that tend to put things in the library, white and blue being that big 2. And so there's this weird dynamic that certain colors could answer planeswalkers and not planeswalkers, answer commanders in a way that like I'm not there. I mean, there were answers to the answers, you could tutor and stuff, but but the point is there was a subset of things that sort of permanently got permanently in quotes, meaning there was ways to get back but but got rid of commanders in a way that sort of was fundamentally against what the format was.</v>
+
+00:40:37.160 --> 00:41:06.180
+<v Mark Rosewater>And it was causing weirdness on our end from a design standpoint because we don't. If I take a car and I put it on the bottom of the library versus put it in your graveyard, there's not a lot of difference there. Yeah, in the graveyards. I mean, there's places that could matter, but one of the things we like to do is shake things up a little to make colors feel different. So the reason we put things on the bottom of the library is a lot of times is just a feel thing. And having strong structural changes in a format that's popular makes some weird pressures.</v>
+
+00:41:06.280 --> 00:41:36.440
+<v Mark Rosewater>They're like, ohh, do we should we not have light put things the bottom library, even if it's a nice clean way to make white feel different? So I was happy when the tuck rule went away. I feel like the essence of the commander thing is get rid of my commander. I get it back. Look, there's a tax built in to keep that from getting out of hand. So I'm not a fan of the tuck rule. I was happy with the tuck rule went away. I would not advocate bringing the tuck roll back. OK, anyway, guys, that is the first half of the changes. I will talk to my next podcast. I'll talk about</v>
+
+00:41:36.510 --> 00:42:07.110
+<v Mark Rosewater>half of the changes. Anyway, my whole point of today's podcast and next podcast is I'm just trying to get you to see a vantage point of thinking of Commander in a different context. And that is how I look at formats is from a game designer perspective. You're listening to me because it's a game design podcast. I'm going to talk about a popular format from the vantage point of game design. Like if you look at the changes today, like the one I'm most advocate, which is changing hybrid really causes problems from a game design standpoint</v>
+
+00:42:08.190 --> 00:42:11.880
+<v Mark Rosewater>where a lot of the other things I look at it go, ohh, well, what like</v>
+
+00:42:12.890 --> 00:42:19.180
+<v Mark Rosewater>most of these changes are more about what makes the format better or worse. And as I said in my podcast on,</v>
+
+00:42:20.520 --> 00:42:50.510
+<v Mark Rosewater>on success paralysis, you do have to be careful that just because something is successful, not to have a critical eye toward it. You know, if we make a set that's really successful that people love, I still want to look at and say, how could I have made that set better? How could I improve upon that? That even though magic is a wild success, I'm constantly saying, and how can I make it better? Not, hey, magic's good, let's just keep doing the same thing. So one of the reasons that I think is important and the reason I did head to head and the reason I'm doing these podcasts is I do think having a critical eye</v>
+
+00:42:50.590 --> 00:43:18.460
+<v Mark Rosewater>and thinking about these things, even though I'm not the one making changes, I do think having that out there and having conversations and having people think about the format in the context of how from as a game designer, I think is healthy and good for the format. Anyway, I hope you guys enjoyed this. And like I said, they'll be another podcast to come. But I am at work so we all know that means the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. I'll see you guys next time. Bye bye.</v>

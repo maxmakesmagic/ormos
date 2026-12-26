@@ -1,0 +1,583 @@
+WEBVTT
+
+00:00:00.780 --> 00:00:18.110
+<v Mark Rosewater>I'm pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK, so today is all about making changes. So from time to time, well, here's the conflict in action, which is</v>
+
+00:00:19.880 --> 00:00:20.550
+<v Mark Rosewater>magic.</v>
+
+00:00:21.530 --> 00:00:24.050
+<v Mark Rosewater>We, I believe magic is going to last for a long, long time.</v>
+
+00:00:24.920 --> 00:00:25.430
+<v Mark Rosewater>Um,</v>
+
+00:00:26.200 --> 00:00:31.700
+<v Mark Rosewater>so sometimes we figure out that something we've done is wrong and we should change it.</v>
+
+00:00:33.640 --> 00:01:04.570
+<v Mark Rosewater>And on the one side, it's like, well, if the game's gonna last a long time, then make all the changes we should make because, you know, let's say the game lasts hundreds of years. Well, OK, the 1st 20 saw, what does it matter? You want to make sure you have the right thing. On the flip side, there's sort of the inertia argument, which is, look, there's certain things that we've done that are so ingrained into the game that is it easy to change and maybe we shouldn't change it. Maybe people are used to being a certain way. And so whenever we want to change some fundamental element of the game,</v>
+
+00:01:04.670 --> 00:01:34.950
+<v Mark Rosewater>that is the conflict we have, which is, you know, are we supposed to make the change or not make the change? So I was gonna walk through today how we decide when to make a change and whether the decisions we have to go through. And then I was going to walk through a whole bunch of different changes and sort of explain sort of why we did or in some cases have not made those changes. So that's what today is all about, making changes. And what's that making changes? I mean, fundamentally changing something about the game. Obviously Magic is an ever evolving</v>
+
+00:01:35.020 --> 00:02:04.320
+<v Mark Rosewater>game. We make new mechanics. I mean the the games always changing smaller things, but I'm talking more of a changing something fundamental to the rules themselves and not just adding a new mechanic, which obviously we do all the time. OK, so let's say we decide we want to make a change. There's a couple of questions we have to ask ourselves. OK, so first question is how many cards are affected? So one of the things that makes that we're Magic difference from let's say a video game.</v>
+
+00:02:05.040 --> 00:02:36.030
+<v Mark Rosewater>And I understand that Magic has a video component, but a lot of Magic is printed on cards that if we have something like if we were a video game completely and we wanted to change how something worked, we just make a new update and all of a sudden that's how that card would work and then we would see it. But we don't have that luxury. And at least in the printing part here on the paper part of it, we print a card, people own it, that's it. That's never changing again. Now, there are times that we do change things. And the real question is when? When do we do that?</v>
+
+00:02:37.010 --> 00:02:46.220
+<v Mark Rosewater>OK, so first question we always ask ourselves is how many cards are affected so we make the change. What does that mean? How many cards are gonna be different than they are now?</v>
+
+00:02:48.010 --> 00:02:53.820
+<v Mark Rosewater>If we're going to make a change that's going to affect just a small number of things, that's a much easier thing to do,</v>
+
+00:02:54.940 --> 00:03:25.140
+<v Mark Rosewater>especially if the cars were changing, happened a long time ago. One of the things to keep in mind is Magic, it's growth has gone up over time. So if we're talking about cards that existed very early in Magic's life, there's not a lot of those companies speaking by how many people play the game. There's a very small number of those cards comparatively. But if we're also talking about something where it's like, oh, it's a lot of cards, especially in recent cards, that's a much bigger deal because the thing we have to worry about</v>
+
+00:03:25.210 --> 00:03:25.470
+<v Mark Rosewater>because</v>
+
+00:03:26.120 --> 00:03:48.190
+<v Mark Rosewater>we want the courage to do what they say, we're very careful about when and how we have cards does something different than what they say they do. Now we do things like Uplate templates and things that's a little bit different. One, I'm talking about sometimes an old card, it's written a certain way because that was the template at the time. And so,</v>
+
+00:03:49.150 --> 00:04:19.830
+<v Mark Rosewater>you know, we're conscious of the idea that things like there are things like templates that have to change. We're not going to not change the template because old cards have an old template. We will update things to the current template to make sure they work properly. But anyway, if we're going to make a change, one of the earliest things we do is we go and we look at how many cards are affected. Usually somebody on the editing team, for example, whenever we're about to make a change, we'll go sort of look through match and go, OK, how big a change is this? What is this affecting #2 how easy is the change to Grock?</v>
+
+00:04:21.040 --> 00:04:50.550
+<v Mark Rosewater>For example, when we introduce dinosaurs that was a creature type that hadn't existed before. But we had made a card that essentially were dinosaurs. Not a lot, but we had made a few. And the real question was, OK, well, if we said every card there was a dinosaur, said it was a dinosaur, how, how good or bad would that be? And the issue is not that bad. Like if you see a dinosaur on the card and we say, hey, if it looks like a dinosaur, it's a dinosaur. And,</v>
+
+00:04:50.680 --> 00:05:07.320
+<v Mark Rosewater>and there was like, I don't know, 5 or 6 cards, you know, or maybe a little bit more than that. But anyway, it, it was a change. But the point is we wanted to add dinosaurs to the game. We thought it would be something cool and exciting that people would really enjoy. And we said, OK, if we do that, we have to look back.</v>
+
+00:05:08.540 --> 00:05:32.400
+<v Mark Rosewater>There's not a lot of cards that need to change. And the ones that do change, most of them it's kind of obvious that are dinosaurs. You know, it's not like here's an example where we didn't make the change, but a similar one is Phyrexians. So we did not, we've never made Phyrexian on creature type. So it's come up like, oh, well, shouldn't fractions be a creature type Eldrazi or creature type? Why shouldn't be a creature type?</v>
+
+00:05:33.620 --> 00:05:44.870
+<v Mark Rosewater>OK, let's say we want to make corrections. Creature type. So First off, we look back. There are a lot of cards that are flexions in the first question, but the second one is actually the bigger problem, which is</v>
+
+00:05:45.640 --> 00:06:15.410
+<v Mark Rosewater>if I went through time and I plucked all the cards that are actually flexing from a story standpoint and I took let's say ten of those and then I took 10 whores, you know, things that just represent sort of scary things or whatever. I just, I took ten other cards that I thought maybe you might think of flexions and put them side by side. I don't think you can tell. Look, I think if I put the dinosaurs and dinosaurs, you mostly can tell. But if I put the flexions, there's no, it's not a</v>
+
+00:06:15.580 --> 00:06:37.360
+<v Mark Rosewater>actions are made-up by us, meaning there's no real world comparison. And one of the sort of defining traits of flexions is they kind of evolve based on the world that they're, you know, like depends on where they are. They sort of change the thing, but they grow to match the world they're in. So fractions keep looking different. So it's not even like there's just a distinctive flexion look.</v>
+
+00:06:38.040 --> 00:06:39.220
+<v Mark Rosewater>In contrast,</v>
+
+00:06:40.450 --> 00:06:45.880
+<v Mark Rosewater>let's take something like sliver. Slivers were introduced in Tempest and we had a team designed the slivers.</v>
+
+00:06:46.860 --> 00:07:18.310
+<v Mark Rosewater>No, I understand there was one course that where we again changed them and that didn't go over too well. But the basic sort of Talon sliver look, that's something we designed. So when we went to all the artists, we gave them a very concrete way to do that. So if you went back and looked at all the slivers minus the one corset, they all look the same. They all have a very similar look to them. Fractions. We didn't do that. You know, this was prior, you know, antiquities was pretty early magic. We just drew things that were flexing and put the word flexin on them and that, you know, the flexion showed up a bunch of different times, but we weren't</v>
+
+00:07:18.390 --> 00:07:32.130
+<v Mark Rosewater>super consistent in how they looked. So the problem is it's not as if the Phyrexians have a unique look that by looking at the card you have any chance to guess whether it's fixed or not. So when I talk about being easy to Grock, grock is a term from,</v>
+
+00:07:33.180 --> 00:08:03.190
+<v Mark Rosewater>I think Robert Highlands, Stranger in a Strange Land. And it's a word to mean to sort of absorb it, just get a natural sense of what it is. And I talk a lot about grokking because one of the things about design in general is I want you to get the idea of what is going on. I want you to go, I get it. So when I talk about it's easy, it's the idea easy to grok. Meaning if we make a change, how easy is it for that, for you to get that idea? How simple was it to get that idea? And that's simple, OK? We're more likely to want to make that change</v>
+
+00:08:03.260 --> 00:08:11.450
+<v Mark Rosewater>because the the real question is do you have to learn one universal rule or do you have to learn a lot of case by case rules?</v>
+
+00:08:12.080 --> 00:08:33.460
+<v Mark Rosewater>If you learn one universal rule, which like, OK, all dinosaurs are now dinosaur. OK. I mean, it's gotta look at me. I gotta figure out whether it's a dinosaur. But you know, I have a lot of real world stuff to draw off of. There's lots of movies that use dinosaurs. I mean, I I have things that I can work off of to go, oh, well, that looks like a dinosaur. OK, all dinosaurs are dinosaurs now</v>
+
+00:08:34.740 --> 00:08:43.830
+<v Mark Rosewater>where the flexion and contrast is like, oh, I don't how do you know? I almost on a case by case basis, have to figure out what what a fraction is because it's not consistent.</v>
+
+00:08:44.840 --> 00:09:08.610
+<v Mark Rosewater>OK. The third thing we look at is what is the emotional toll of the change? And what I mean by that is how much will the audience accept it? And then this gets in a little bit. I call this emotional inertia, which is one of the things about inertia is you get used to it. One of the reasons it's hard to change something because of inertia is it just gets ingrained.</v>
+
+00:09:10.110 --> 00:09:21.380
+<v Mark Rosewater>So inertia inertia is 2 things. One it people get used to it and the second is we also as designers tend to design around it. So that's another thing of</v>
+
+00:09:22.360 --> 00:09:33.330
+<v Mark Rosewater>one of the issues is sometimes with some of the stuff, we'll talk about it. It's not just a matter of that people got used to it, although it's part of it. It's also a matter of</v>
+
+00:09:34.040 --> 00:09:40.080
+<v Mark Rosewater>because it was there and it was the way things were. That's we, we took advantage of that.</v>
+
+00:09:41.330 --> 00:09:59.380
+<v Mark Rosewater>Some of the changes I'll get into, one of the biggest problems we had is because of the nature of the change, you know, because it was the way the rules worked. We designed with those rules in mind and in some ways made it a lot harder to extract them because of that. I'll get to some examples in a little bit.</v>
+
+00:10:00.690 --> 00:10:12.140
+<v Mark Rosewater>Now the emotion, the emotional thing is very interesting. There are changes that we've tried to make some of the like say we made and then we ended up undoing those changes because</v>
+
+00:10:13.290 --> 00:10:36.330
+<v Mark Rosewater>there was people inside of, of the building that recognized that. Like, you know what? I like people outside the building. We like this. My, so my classic example here is walls. So when Richard Garfield made the game in the beginning, he made wallet creature type wall of stone and stuff. And I think the idea was he liked the play of defenders, of things that could block but didn't really attack.</v>
+
+00:10:37.990 --> 00:10:45.700
+<v Mark Rosewater>He was doing a lot of top down stuff. He's like, ohh, what could block? What would an attack? OK, how about a wall? And so he made a bunch of walls and walls. Originally</v>
+
+00:10:47.170 --> 00:11:04.230
+<v Mark Rosewater>Defender didn't exist when the game started per se. Walls just had defender built in the wall creature type headed. We later extracted that from wall, made defender a thing, put defender on all walls and then we're able to make other defenders that weren't walls anyway. At one point</v>
+
+00:11:06.590 --> 00:11:36.420
+<v Mark Rosewater>I and I bring down with was the creative director of the time. Both were very anti wall in in the sense that creatively it makes no sense. We weren't against, you know, we weren't against like a 05 that could block and can't attack. It just was the idea that a wall is a living creature when like wall of stone is literally a wall of stone. There's not, I mean, I I wasn't getting sort of like living wall or something in which it was living, but you know, the idea of a wall being a creature, which is weird. So</v>
+
+00:11:37.630 --> 00:11:41.320
+<v Mark Rosewater>we took a walk out of the game. Wall was gone for awhile. We didn't make any walls,</v>
+
+00:11:42.840 --> 00:12:12.890
+<v Mark Rosewater>Same with merfolk. We didn't for a while. We didn't make merfolk because the thought was, Oh, there are water based is kind of weird. They're fighting in a land battle. And anyway, in each case, it's just like somebody inside of Rd. said, you know what, Ah, players like this, you know, Ah, more folk, whatever. You know, it's fun to have merfolk and whatever they how do they fight on the battlefield will give them legs more the times or whatever, We'll figure it out. And while I was like, Ohh, walls are fun night to wall deck, you know? And anyway,</v>
+
+00:12:13.050 --> 00:12:18.830
+<v Mark Rosewater>in each case we brought them back, we took them out of the game. We tried to make that change didn't stick because</v>
+
+00:12:20.100 --> 00:12:24.770
+<v Mark Rosewater>you know, once you do something, you really get people used to it and that really</v>
+
+00:12:26.630 --> 00:12:33.620
+<v Mark Rosewater>that it's easy for that to really affect how you make things. So, for example, let me let me deviate here.</v>
+
+00:12:35.580 --> 00:12:48.810
+<v Mark Rosewater>One of the things let me talk a little bit about tear the cart tear. So when Richard Garfield first made the game, he made a card called terror. Terror said destroy target non artifact nonblack creature</v>
+
+00:12:49.890 --> 00:12:55.200
+<v Mark Rosewater>and the idea was I'm scaring something to death. Well, artifacts don't have emotions.</v>
+
+00:12:56.720 --> 00:13:20.040
+<v Mark Rosewater>Heidi Stern artifact, What are they afraid of? And then a black Richards, they're used to seeing pretty awful stuff. You know, it's hard to scare a black trigger. So the idea of terror was, I'm going to eliminate some things from a flavor standpoint. Now, Richard kind of understood that, you know, having some restrictions on what you can kill, probably a good thing. But really he put it in mostly because of flavor. OK, flash forward</v>
+
+00:13:21.070 --> 00:13:24.830
+<v Mark Rosewater>not even that far a few years and we</v>
+
+00:13:25.500 --> 00:13:56.730
+<v Mark Rosewater>all of our kills fellows started having this restriction on them, not artifact non black and eventually we dropped the non artifact because of his wordy. But for many years we like ohh block just can't kill black things. That's just a weakness of black. Why? Why doesn't make any flavor sense like blacks not unwilling to kill black things, blacks willing to kill anything and the fact that we has restriction on it actually was making black bad at creature destruction. And finally we had ask yourself, OK, well why is this non black on these cards? And we're like</v>
+
+00:13:56.850 --> 00:13:57.510
+<v Mark Rosewater>inertia.</v>
+
+00:13:58.590 --> 00:14:12.680
+<v Mark Rosewater>It's just like Richard made a car. And we're like, oh, that's that's the way it works. And we just kept doing it. And eventually we sort of said, OK, it's causing, it's causing problems for the game. And like, do we need it? And we said, Oh, no, no, we don't need it.</v>
+
+00:14:14.870 --> 00:14:45.160
+<v Mark Rosewater>But it's very easy to get caught up in the inertia of going, well, it's a way things have been. It's what players expect. It's what we expect. And then not making those changes. But at some point you have to say, ohh, OK, early on we made changes, but that doesn't, you know, the decisions that got made in earlier and Magic that might not have been the right decision. And that, that's the big tension of figuring out. OK, well, yeah, we made that decision like another classic one is back when we used to have multiple sets draft together,</v>
+
+00:14:45.620 --> 00:15:11.700
+<v Mark Rosewater>also there are one set, the dress by itself. But back when we had multiple structures with large, small, small, in the olden days, the way we drafted the boosters was you would go and order the boosters came out. So let's say at the end of the cycle, the end of the block, you'd go large. First of all, set, second small set. The problem we were running into is that the second small set, and even to some extent the first small set, it was really hard to have themes in those that matter</v>
+
+00:15:12.420 --> 00:15:43.370
+<v Mark Rosewater>because let's say we put a set, a theme in the in the third small set. Well, you didn't get the cards to the third pack, but the third pack, you were pretty set on your way. You know, you couldn't build around anything went on the third pack because if you, if you tried, even if like, let's say we, the way we would make it work is we'd make those themes really loud. So the idea was, well, hey, be aware this is coming. Maybe if you could draft some cars that would set it up, really pay you off in the third pack. But it was, it was strategically not a good choice because you just didn't know you're going to get it or not.</v>
+
+00:15:43.500 --> 00:15:50.760
+<v Mark Rosewater>And to set yourself up for something you might not just get could be disastrous in a in the draft. So</v>
+
+00:15:51.570 --> 00:16:21.200
+<v Mark Rosewater>I remember one day Erik Lauer asked, why are we drafting in this order? Could we just draft backwards? Could you just wrap the latest release that go second small set, then first small set, then large set. And what happened was when you did that, all of a sudden things in the third set mattered way more. It was the very first thing you saw and it really changed things. And it's a good example of a change we made it. It wasn't as if the original decision making like</v>
+
+00:16:21.540 --> 00:16:28.730
+<v Mark Rosewater>once we sort of thought like, oh, this is just better. This just solves problems we've been having with the second and third packs that</v>
+
+00:16:30.040 --> 00:16:40.670
+<v Mark Rosewater>we just did it that way because we did it that way. You know, a lot of times you make decisions not because you clearly thought everything out, but it's just kind of what comes to mind. And once again, with inertia, you keep doing things</v>
+
+00:16:42.110 --> 00:16:46.600
+<v Mark Rosewater>OK. The fourth thing we ask is can the game work without it?</v>
+
+00:16:47.620 --> 00:17:17.890
+<v Mark Rosewater>And the reason I asked for this one is sometimes we change something fundamental about the game because we're adding new things to the game and the the new things won't work without changing the game. And as somebody who makes new things, look, we need to be able to change our game to make new things fit in. Now, a lot of the times we make something new, you know, it's like, OK, well can we fit it in in a way that doesn't really negate anything that exists before. But sometimes, you know, usually what happens when we make something,</v>
+
+00:17:18.830 --> 00:17:25.920
+<v Mark Rosewater>you know, really new is there requires us to rethink something that like the rules didn't take into account that weird thing would happen</v>
+
+00:17:27.360 --> 00:17:57.940
+<v Mark Rosewater>is a classic example would be split cards. So I want to do split cards I really like. I really thought the way that we laid them out was very intuitive. Here's 2 cards. They're both there. Oh, they could be either card. It seemed, you know, that layout made people understand how how to play the card and it looked cool. I mean, everything about split cards really grabbed attention and said this is a neat and interesting thing. OK, so the problem was there are cards that say,</v>
+
+00:17:58.030 --> 00:18:28.460
+<v Mark Rosewater>ohh, what's the mana cost? Well, you're often the converted mana cost of a car. Now, normally on a Magic card, there's only one cost. So what is it? Well, it's that the one cost it has. But all of a sudden we made something where two cars and each had a cost. What was that? And that meant that we had to make a new rule to understand that. Now that rule didn't affect too many things, but it did require us to sort of cement that down. Now, sometimes we have to figure something out and the ramifications of solving</v>
+
+00:18:28.530 --> 00:18:36.240
+<v Mark Rosewater>something has spillover. Remember I talked about how many cards are affected? That is something that often comes up when we're trying to do something new. OK,</v>
+
+00:18:37.370 --> 00:18:42.760
+<v Mark Rosewater>what do we have to do to make this work and what impact does it have? Now sometimes</v>
+
+00:18:44.250 --> 00:19:14.290
+<v Mark Rosewater>the impact as it has is big enough that we go, you know what, that's not worth doing. Classic example would be triple strike. So in I think it was Future Sight, I think it was Gotley, Mark Gottlieb came up with the idea of doing laugh strike and triple strike. The idea being last strike was the opposite of first strike, meaning it happens after normal damage. And the idea was, oh, we introduced last strike. So things that are super slow is the flavor and then we introduce</v>
+
+00:19:14.360 --> 00:19:19.140
+<v Mark Rosewater>triple strike. So the rules manager time, which initially I think was Gottlieb,</v>
+
+00:19:20.420 --> 00:19:32.550
+<v Mark Rosewater>looked and said, OK, well, what would I need to do to change the rules so that we can do this? And it turned out it needed like it was a major overhaul of the combat rules. And Mark was like, OK, well how many cards are we making if we do this?</v>
+
+00:19:33.420 --> 00:19:53.550
+<v Mark Rosewater>A couple, maybe one with laughtrack, one with triple strike, maybe we push it 3 or 4, but not a lot of cards. You know, it's for Future Sight he was making. We're making future shift to cards. We were kind of hinting at where we could go. It really wasn't adding a lot to the system and it was going to cause a major, major change. So the decision was, you know what, this isn't worth it.</v>
+
+00:19:54.340 --> 00:20:25.250
+<v Mark Rosewater>You know, this is going to cause enough problem with enough different things that you know what? We're not gonna do that. And silver border has definitely there's a fair share of cards, you know, trample on on on a direct damage spell or destroy target player or there's things I've tried to do in black border or like there's an effect that says, you know, until end of turn lasts forever. You know, there's things that I try to do in black border that just really cause problems. And so silver border.</v>
+
+00:20:25.340 --> 00:20:55.570
+<v Mark Rosewater>The reason I like them in Silver Border, by the way, is there are things in which the reason we don't do them is not that the audience can't understand it in vacuum, is that to make it work within the rules, you have to do a lot of changes that would affect other things. But in Silver Borders, just like it works, I'm allowed to go and it works. And as long as the thing I'm asking of the audience is pretty like Last Recon Triple Striker, not that hard to grok. You know, they're not that hard to put your brain around. It's just weird when you're trying to rewrite the rules to make it work.</v>
+
+00:20:55.640 --> 00:21:10.280
+<v Mark Rosewater>So that's what silver borders kind of shines is look, you know, the the the rules of silver border are are kind of gunky by the nature. But the idea is yeah, yeah, yeah, it works. Goblin bookie works Goblin bookie, the card where you get to reef flip a coin.</v>
+
+00:21:11.730 --> 00:21:41.810
+<v Mark Rosewater>But the idea is that we flipping a coin. Are we wrong? A die. It's tricky because it's a it's a resolving effect and it's really not the correct window to reply to it somewhere like you know, when you do it like it's not that the idea is hard to understand, but it is it doesn't quite work within the execution. So anyway, some of our changes that we aren't willing to make to black border it will make in silver border. So one of the nice things about Silver Border is it lets us do things that are kind of intuitive things that are</v>
+
+00:21:41.880 --> 00:22:03.740
+<v Mark Rosewater>knuckleball but problematic with the working within the rules. OK, so those are the things we look at. How many cards are affected? How easy has it changed to Grock? What does the emotional toll of the change and can the game work without it? Those are the four main things we ask. So let's talk a little bit about some of the changes we've made over the time and whether or not the change makes sense or not.</v>
+
+00:22:04.870 --> 00:22:11.720
+<v Mark Rosewater>OK, So I'm going to talk first about some early changes. Now the other thing that I, I'll bring up as we go along here is</v>
+
+00:22:12.910 --> 00:22:20.180
+<v Mark Rosewater>part of what the audience accepted, the emotional toll stuff has to do with time. Meaning some of these changes we made very early.</v>
+
+00:22:21.760 --> 00:22:28.650
+<v Mark Rosewater>And the earlier we made the change, the easier is to do because there's less expectation of something. So some of these early changes are very early.</v>
+
+00:22:30.020 --> 00:22:45.050
+<v Mark Rosewater>OK, let's start with auntie. OK, so when the game started, there was a rule, not an optional rule rule baked into the game. That said, draw 7 cards in. Your 8th card gets put aside, that's your auntie. The winner of the game gets the loser's auntie.</v>
+
+00:22:46.740 --> 00:23:06.900
+<v Mark Rosewater>So when Richard was first making the game, one of the problems he was trying to solve is he assumed that people would not buy a large amount of of cards. The idea being that, Oh well, the average play, you know, how much do you spend on the game? 20 bucks, 30 bucks, 40 bucks, You know, people would buy cards, but they people would have, you know, a shoe box of cards and that would be it.</v>
+
+00:23:07.690 --> 00:23:33.240
+<v Mark Rosewater>I Yeah, Richard understood that there was a world in which that wasn't true, but he figured, OK, in that world, the games are a rousing success and we'll solve any problems we come up with later. But anyway, in a world where people were buying 2040 bucks and that's it, that's all they ever bought, there was a flux problem where the game wasn't changing enough. So Richard solution to that sort of influenced by his days playing marbles as a kid,</v>
+
+00:23:34.630 --> 00:24:04.150
+<v Mark Rosewater>marbles is definitely game where you play and you can win other people's marbles as part of the nature of marbles. So he said, OK, well, what if I bake into the game this attribute where there's a flux that you as you play your friend, eventually, you know, sometimes you'll lose and you'll lose cards or sometimes you'll win, you'll gain cards and the that will change your collection, which will change what you do. And the idea was he thought it was a neat way to have a system of cards. You don't have a lot of cards, but there's change in the system.</v>
+
+00:24:04.960 --> 00:24:09.900
+<v Mark Rosewater>OK so the game comes out with Auntie and it is almost universally rejected.</v>
+
+00:24:11.110 --> 00:24:26.510
+<v Mark Rosewater>Like I remember the person who taught me how to play explained to me that this anti rule existed and that that we weren't going to do it. And in fact, when you used to do a pickup game back in the day in the early days of magic, you would always have a gun. No, auntie like that was just like</v>
+
+00:24:27.330 --> 00:24:47.980
+<v Mark Rosewater>they were. And in fact, at some point it became so ingrained that no one played for auntie that you would say auntie. Like if you wanted auntie, you would sort of ask what they have started with saying no ante saying assuming that you know, the game starts with answer. So let me make sure that we're not playing with Andy to the point where it's assumed you're not having Andy. And I'll just, if I want to play anti, got to check with you</v>
+
+00:24:49.340 --> 00:24:51.500
+<v Mark Rosewater>anyway. It was just universally hated.</v>
+
+00:24:53.040 --> 00:25:13.210
+<v Mark Rosewater>You know, Magic was very much a game about making a collection and building a deck and fine tuning your deck and kind of like randomly losing maybe the most important card to your deck in a game like this deck. And I spent all this time building and then oops, I just lost one of the key pieces. It was just really was not something the players liked.</v>
+
+00:25:14.730 --> 00:25:21.300
+<v Mark Rosewater>So we made the call in pretty early in to just at first we made anti optional,</v>
+
+00:25:22.600 --> 00:25:29.890
+<v Mark Rosewater>meaning we made it not the default way to play. Then eventually we just know. I mean, just so unliked, we just jettisoned it as even an optional thing.</v>
+
+00:25:31.300 --> 00:25:53.290
+<v Mark Rosewater>But it's one of the things like so how many cars were affected? Ah, in some level all the cards from some level, none of the cards. I mean it didn't. I mean, the really thing that affected is there were anti cards is what it really affected. There were I mean, there's been there were a handful of antique cars. Alpha had four and then a bunch of expansions had a few. So there may be</v>
+
+00:25:54.250 --> 00:26:02.860
+<v Mark Rosewater>10 most, you know, 8 to 10 antique cards. That's what was affected. And essentially it was saying you can't play with B. So that was the real cost.</v>
+
+00:26:04.370 --> 00:26:04.650
+<v Mark Rosewater>But</v>
+
+00:26:05.860 --> 00:26:36.170
+<v Mark Rosewater>you know how many cars affected 8 to 10 I think it was. How easy is it change to grock? Well, don't play these cards. Pretty easy to grok. We're not. This rule is gone. If it references rule, it's gone. Pretty straightforward. What does the emotional toll? Not a lot. People hated it. People hated Auntie So and in fact, almost the opposite of an emotional toll like a happiness like I think people were happy when we said we were officially doing it and can the game work without it? Yes, yes it could. I mean, auntie definitely played a role. But like I said, a lot of why Richard wanted</v>
+
+00:26:36.240 --> 00:26:57.540
+<v Mark Rosewater>empty in the game had to do with something that ended up not being true. Richard had sort of built the game assuming that it was played by a much smaller player base, using buying a lot less cards as Magic turned out, you know, players ended up buying a lot more. Well, a lot more people played and a lot more cards are bought per person, so that ended up not being necessary.</v>
+
+00:26:59.000 --> 00:27:02.050
+<v Mark Rosewater>So anyway, Auntie, should we change it? Yes, we should.</v>
+
+00:27:02.760 --> 00:27:04.050
+<v Mark Rosewater>OK, so let's talk about</v>
+
+00:27:04.770 --> 00:27:22.320
+<v Mark Rosewater>a few changes from the 6th edition rules. So when the game first got created, there were three different kinds of spells. There was there was instant sorcery and interrupt. So interrupt was the idea of interop was, if you know,</v>
+
+00:27:24.180 --> 00:27:27.370
+<v Mark Rosewater>uh, what's it called? Um, from Ice Age</v>
+
+00:27:29.740 --> 00:27:32.000
+<v Mark Rosewater>I'm like another message was from</v>
+
+00:27:32.860 --> 00:27:34.270
+<v Mark Rosewater>it was from times bro.</v>
+
+00:27:35.580 --> 00:27:35.840
+<v Mark Rosewater>So</v>
+
+00:27:38.550 --> 00:27:39.610
+<v Mark Rosewater>was it time</v>
+
+00:27:41.400 --> 00:27:53.200
+<v Mark Rosewater>I'm playing in the name of it? There's a mechanic that we use that says you can't respond to this. It goes on, It goes on spells that you're not allowed to put anything on the stack. When it's on the stack split second it's called split second.</v>
+
+00:27:53.960 --> 00:28:02.070
+<v Mark Rosewater>Um and interrupt worked a lot like split second, except that you could respond with interrupts. So the way it interrupts worked is if I have</v>
+
+00:28:03.470 --> 00:28:03.860
+<v Mark Rosewater>I</v>
+
+00:28:05.330 --> 00:28:15.940
+<v Mark Rosewater>actually the the stack itself didn't exist. I'll get to that in a second, but the idea was if I cast a spell, you can respond for example with an instant</v>
+
+00:28:17.250 --> 00:28:40.920
+<v Mark Rosewater>and or you could run with an interrupt. If you respond with an interrupt, the only thing you could respond to that interrupt was another interrupt. So for example, counter spells were interrupts one of the ways the game handles counter spells at the time. Now the reason that you couldn't respond was prior to the stacked existing things happen, what's called batches. Anyway, to make Congress work is how it had to work. Well, come 6th edition</v>
+
+00:28:42.460 --> 00:28:58.390
+<v Mark Rosewater>they figure out that we can make by using the stack. By making a stack we can make counterspells work as instance. We didn't need them to be a different card type. So the change was OK, let's not have interrupts anymore.</v>
+
+00:28:59.410 --> 00:29:04.590
+<v Mark Rosewater>OK, so how many cards affected some not not a huge number, but I I would say the time</v>
+
+00:29:05.710 --> 00:29:18.330
+<v Mark Rosewater>4050 cards maybe mostly counterspells how easy the change the rock. OK, it was a very universal change. Does it say interrupt on it? It's now an instant. All interrupts are now instance,</v>
+
+00:29:19.650 --> 00:29:23.420
+<v Mark Rosewater>so it was pretty easy to grok it was. Do you see this word? It's that word.</v>
+
+00:29:24.670 --> 00:29:25.940
+<v Mark Rosewater>What is the emotional toll?</v>
+
+00:29:28.600 --> 00:29:33.670
+<v Mark Rosewater>I mean, anytime we change anything, there is some I mean, but I think players,</v>
+
+00:29:34.430 --> 00:29:51.030
+<v Mark Rosewater>One of the reasons we changed to the stack in general in 6th edition was that nobody really understood how the patches worked. There's a famous article in the Dualist Magics magazine back in the day, the Tom Wiley who's rule manager of TIME, he made,</v>
+
+00:29:52.570 --> 00:30:04.940
+<v Mark Rosewater>he made a graph to show how the rules work and it was decorated as if it was a rat maze, which I think Tom thought was funny. But it kind of really, I mean,</v>
+
+00:30:05.890 --> 00:30:11.090
+<v Mark Rosewater>he had it let open some truth that was a little, little more truthy than I think maybe Tom was thinking, which is,</v>
+
+00:30:11.970 --> 00:30:20.740
+<v Mark Rosewater>you know, you know, a rat maze is, is a term meaning that nobody understands it because it's too complicated. And that was the original rule. Nobody understood the rules</v>
+
+00:30:22.720 --> 00:30:28.240
+<v Mark Rosewater>by the time, for example, was judging. I was judging prior to six edition and</v>
+
+00:30:29.010 --> 00:30:34.060
+<v Mark Rosewater>man, it was complicated. It was, it was not quite as straightforward and that the, the</v>
+
+00:30:35.280 --> 00:30:41.710
+<v Mark Rosewater>the stack really made things a lot simpler, a lot cleaner to understand. And so</v>
+
+00:30:43.730 --> 00:30:50.370
+<v Mark Rosewater>there are some tall it was a change, but it wasn't that much. I think people once they started playing with the stack, they found it was just</v>
+
+00:30:51.440 --> 00:30:52.430
+<v Mark Rosewater>easier to understand</v>
+
+00:30:53.360 --> 00:30:55.480
+<v Mark Rosewater>and they can the game work without it. Well, I mean,</v>
+
+00:30:56.360 --> 00:31:26.470
+<v Mark Rosewater>one of the things about making the change is, you know, we were saying that we were sort of shifting over to a different way to work. And this is a good example of a change where the game worked easier with the change than before. Batches were a lot more complicated and it was a system that wasn't adaptable. One of the things that the staff was very nicely is it's a rule set that you can click things in to make them work very easily. We're batches. There was a lot of one of the problems about the early rules. There's a lot we call band aiding where like you had to make a lot of 1 of exceptions</v>
+
+00:31:26.560 --> 00:31:37.920
+<v Mark Rosewater>and then here comes really, really hard to learn the rules because there's lots of well, normally it works like this, but, and the more exceptions you have, the more especially card by card exceptions, the harder it is to learn the rules.</v>
+
+00:31:38.710 --> 00:31:47.600
+<v Mark Rosewater>So anyway, we wanted to change interrupts. OK, we can change interrupts. And there were a few other changes in six edition. Obviously the stack was a big change</v>
+
+00:31:49.820 --> 00:31:58.100
+<v Mark Rosewater>the so there were a few small rules that we changed. Like one of the rules that used to happen was if an artifact has tapped it's turned off.</v>
+
+00:32:00.170 --> 00:32:11.480
+<v Mark Rosewater>And the idea being that ohh if I have a howling mine and I have a icy manipulator, I can tap my howling mine on my turn. So the beginning of your turn, it's not untapped and you don't get to draw the card.</v>
+
+00:32:13.570 --> 00:32:43.320
+<v Mark Rosewater>You know, I could tap a winter orb to shut it off. You know, there were there were definitely things that were designed that were kind of cute with Ohh, well, by I could shut off an artifact. The problem was that we are indeed time and time again had problems because we would make an artifact that did something, especially one that had any sort of situational that affected the environment and we would just always forget you turn it off and then all sorts of shenanigans. What happened? We could turn it off.</v>
+
+00:32:43.540 --> 00:33:05.330
+<v Mark Rosewater>Sands of Time from Visions is a classic example where it was called that did this weird thing and like we just forgot that you could just turn it off. And that it's very hard to make artifacts effect the environment when you just turn them off. Because what it means is you just use it essentially against the opponent and any kind of cost is supposed to balance it now doesn't matter because you've turned it off.</v>
+
+00:33:06.920 --> 00:33:28.990
+<v Mark Rosewater>Like, you know, when Winter Orb only affects your opponent, it's really, really, I mean, Winter Orb is already powerful, but when it doesn't affect you, you know, it just become kind of crazy. So we made a decision to change this. Now, how many cards did affect affected all artifacts, but it affected them in a way that didn't change what the card did. It affected them in a meta sense, if you will,</v>
+
+00:33:31.720 --> 00:33:45.740
+<v Mark Rosewater>and we did change a few individual cards that we liked the fact that you could turn them off to say if untapped have the effect they winner. Like I think we did do the winter, which was a mistake. But like howling mine stuff, we later figured out</v>
+
+00:33:46.970 --> 00:34:17.720
+<v Mark Rosewater>that it wasn't a plus to those cards they turned off. But we did make that change early on. Is that change easy to grock? Yeah, pretty much. We're saying this thing that happens that not even a lot of players knew happened doesn't happen anymore. This thing you can't do anymore, that changed it pretty easy change grade. What's the emotional toll? We got some grossing from sort of the the more established players that knew the rule and took advantage of the rule. You know, if you had a deck that, you know, a winner objective, you shut it off so that it didn't affect you. And that's how your deck worked.</v>
+
+00:34:17.830 --> 00:34:23.360
+<v Mark Rosewater>Look, we were taking, you know, we were essentially saying don't play that deck anymore. So there was, yes, there was some emotional toll to that,</v>
+
+00:34:24.450 --> 00:34:55.040
+<v Mark Rosewater>not tons, there weren't a lot of players doing that. But there was enough that, you know, when we changed, in fact, it was so disliked that even some of the players that did it when the science that usually a good change that even some players that did they go, you know, OK, that's you know, yeah, yeah, you could do that. But I'm not sure that was particularly fun. Even people who did do it, some of them were like, OK, I get it, I get it. That wasn't great magic or people that understood the sands of time thing like, OK, that was yeah, things kind of break when you can shut off artifacts. So there were players, even players who took advantage of that,</v>
+
+00:34:55.110 --> 00:35:01.630
+<v Mark Rosewater>but like sort of acknowledge they understood it and then we can the game work without it. Yeah, the game,</v>
+
+00:35:02.270 --> 00:35:31.520
+<v Mark Rosewater>the game can handle taking rules away a lot easier than it can sometimes adding things, but it depends what you're taking away. Certain things like you can't take away something that has to work because then you have to replace it. But a lot of things were like, oh, here's a weird thing that happens, OK, this weird thing doesn't happen anymore. You know, it's not as big a deal. The other change we need the same time was there used to be a rule that said of a blocker was tapped, it didn't deal damage and the idea there was you could use</v>
+
+00:35:32.500 --> 00:36:02.420
+<v Mark Rosewater>your icy manipulator again, they blocked my creature. If I tapped it with my manipulator, I would get to damage their creature, but they would not damage my creature. So it really made blocking hard to do when there was any sort of tapping effect, especially in IC. But Twitter, Twitter, Twitter or whatever. And that was one of those rules that very few people understood. It wasn't super intuitive. So how many cards did it affect on some level? All and none. I mean affected all creatures obviously, but it didn't change what the creature said. So it</v>
+
+00:36:02.490 --> 00:36:14.690
+<v Mark Rosewater>and it didn't affect the cards sort of outright. I mean affected them in a meta way, but not in a no one had to played the cards and say ohh my cards I can do this, but I can. How easy would it change the grock? Once again, it was taking away rule. Most people didn't know</v>
+
+00:36:15.950 --> 00:36:46.230
+<v Mark Rosewater>the emotional toll. Yeah, some players knew how to do it. And whenever we take a trip away from the established players, like ohh, but I like that. I knew to do that because I was smart and I knew to do that. And the answer we always give is, look, there's always going to be things baked in the game where the more experienced player knows to do things the less expected player doesn't know to do. But we have to be careful when and how we do those. This wasn't leading to good game play. It was preventing a lot of blocking. We want some amount of blocking, so we took it away. I can the game work without it. It's another example we're removing</v>
+
+00:36:46.300 --> 00:36:47.880
+<v Mark Rosewater>something. Game worked just fine without it.</v>
+
+00:36:49.330 --> 00:36:58.270
+<v Mark Rosewater>OK so let's talk about and change that. Bill tried to make in 6th edition that I stopped that years later I would lead the charge on which was mana burn.</v>
+
+00:36:59.050 --> 00:37:10.300
+<v Mark Rosewater>OK, so mana burn, for those that don't know this role, Once Upon a time when you tap mana, you add it to your mana pool and at the end of every Phase I think</v>
+
+00:37:11.740 --> 00:37:19.120
+<v Mark Rosewater>you would clear, you would clear the manna and any manner that was unspent would do a damage to you. And it's called mana burn.</v>
+
+00:37:20.400 --> 00:37:43.170
+<v Mark Rosewater>And the reason it existed is there were things like mana flare, you know, there were effects that would add more than one mana. And so it made you have to be careful about when you added extra mana because if you didn't do properly, it could hurt you if you didn't use it. I in fact had an entire magic puzzle based around understanding how to correctly use manifest burn to defeat your opponent. So anyway,</v>
+
+00:37:44.530 --> 00:38:08.460
+<v Mark Rosewater>Bill wanted to change it during six edition. It was a rule that not a lot of people understood that didn't come up all that often. And Bill wanted to change it. And I through the once again, the emotional like, ohh. But you know, I used to make a lot of mana flair dacs and I made a whole puzzle and I was like, oh, mana flare. It's it's, it's a it's a cool, quirky part of the game. And I defended it, and other people defended it too. But</v>
+
+00:38:09.780 --> 00:38:12.130
+<v Mark Rosewater>that first defended the bill ended up not taking it out.</v>
+
+00:38:13.010 --> 00:38:43.660
+<v Mark Rosewater>Years later I realized we were making Magic 2010 changes. I'm like, you know what? I know I fought this change but Wow was built right in the 1st place. How often does this matter? And so the classic story I tell is we decided to try taking away Mandarin for awhile in design and saying OK, just don't play with manna burn. And after a month we had a meeting to say OK, how to go not playing mana burn. And nobody did not come up in any games we played for a month. Now that said, it does come. I'm not, I'm not saying it never ever comes up,</v>
+
+00:38:43.790 --> 00:39:14.930
+<v Mark Rosewater>but and the point of the games we were playing at the time, it never came up sort of said to us, OK, how often does this happen? And manner is the kind of thing that you had to teach people early on anyway, and no one understood it. Like I, I remember my early days of trying to understand me, like until I saw mana flair, I didn't even get how you get more than like, why would you put me in your pool and not spend it? Because back in the day is like, well, I had to spell. I'll put exactly that in my manifold and I'll spend it. And anyway, so we looked at it. Look how many cards were affected.</v>
+
+00:39:15.070 --> 00:39:16.680
+<v Mark Rosewater>This is one of those things again, where</v>
+
+00:39:17.830 --> 00:39:47.840
+<v Mark Rosewater>not, I mean it affected manner, but as far as there were a few cars that took advantage of it. Like I said, we tend to build around systems. So because Manafort existed, there were few cars that sort of said I'll punish you for not spending your man out. But we knew that mana flair was there to keep you from like right now, if I said, you know, yeah, I'll punish you from any untapped lands. Well, you can just tap your lands. I mean, it keeps you from casting spells, but it there's no reason you can't tap lands if you want to avoid some punishment or something.</v>
+
+00:39:48.010 --> 00:39:51.730
+<v Mark Rosewater>So without that restriction, there's spells that really don't have much teeth.</v>
+
+00:39:52.980 --> 00:39:53.590
+<v Mark Rosewater>What is it?</v>
+
+00:39:55.410 --> 00:40:02.380
+<v Mark Rosewater>But is that there's a red card that damaged you from alpha? The damages for every spell, The side for every land you have untapped.</v>
+
+00:40:03.840 --> 00:40:04.460
+<v Mark Rosewater>Our</v>
+
+00:40:05.540 --> 00:40:06.370
+<v Mark Rosewater>power something</v>
+
+00:40:07.760 --> 00:40:25.030
+<v Mark Rosewater>anyway it was that spell without mana burn is kind of useless so it affects a few cards, not not a lot. How easy is the change to grock? Pretty easy I think majority of people don't know mana burn exists. It was something that most people didn't learn and you didn't really needed to play Magic.</v>
+
+00:40:26.920 --> 00:40:29.270
+<v Mark Rosewater>What's the emotional toll that sum?</v>
+
+00:40:32.060 --> 00:40:41.950
+<v Mark Rosewater>It was one of those things that, like, didn't matter a lot, but every once in a while mattered. And when it mattered, it really could matter. And there were games that every once in a while would hang on it, you know, so</v>
+
+00:40:43.020 --> 00:41:13.550
+<v Mark Rosewater>that it was an emotional toll. Even to this day, I'm not not too much anymore, but every once in a blue moon, I get a e-mail. Ohh, you have a random burn back, you know, And if something that at the time we did it, people like, Oh, what are you doing? And just the way that I've and had fought for it back to him 6th edition. There are people that really like, Oh, it, it means something to me and it stands for something. And, you know, now one of the things I explain is that magic is constantly adding things to it. We're constantly coming up with stuff. And some of the stuff like that's so good,</v>
+
+00:41:13.670 --> 00:41:43.570
+<v Mark Rosewater>we're gonna make it Evergreen or deciduous. So we're going to do it some amount of the time and make you learn it because it's something you're going to encounter a lot in magic. And if we want to add new things, it means occasionally got to take away old things. Otherwise the game just becomes unwieldy to learn. And mana burn is a good example of, look, it's complicated and just doesn't come up a lot. You know, would we rather have, you know, equipment and vehicles or have Manor burned like, oh, well, equipment, vehicles, more flavorful and, you know, do stuff that's a little more interesting. You know, manner burns doesn't come up that much</v>
+
+00:41:43.690 --> 00:41:55.060
+<v Mark Rosewater>and we don't really even make that many effects that make multiple manner these days. It's not something we do a lot of. So just, you know, the rules becoming more and more obscure, like OK fine, let's just not make people learn this rule</v>
+
+00:41:56.160 --> 00:41:59.520
+<v Mark Rosewater>and the king in the game work without it. Yes, the game can work easily without</v>
+
+00:42:00.460 --> 00:42:17.850
+<v Mark Rosewater>OK, so let me talk a little bit about some stuff that I've well, let me talk about a change where I want to make a change and we've made some changes, but not to change that I'm most interested in, and that is legendary. So originally,</v>
+
+00:42:19.350 --> 00:42:37.690
+<v Mark Rosewater>additionally, legend on creatures was a super was a creature type and not a super type. And then on every noncreature permanent, it was a super tight. So it legendary land and I think legendary artifact, but it was a creature-, legend or a summon legend, I guess back in</v>
+
+00:42:39.370 --> 00:42:40.820
+<v Mark Rosewater>back when it first appeared.</v>
+
+00:42:42.130 --> 00:43:12.080
+<v Mark Rosewater>We eventually turn them into legendary to clean them up. That's the first change we made. Once again, that was the kind of change where it didn't affect things too much. We had tried to strip out the we didn't want creature words that had rules text, creature subtypes that had rules text buried in them. So we turn legend to legendary. Yeah, there's nothing. It affected a bunch of cards for the change was pretty easy to crack. It says legend, it's legendary. It's not hard to understand. Motional Toll. It didn't really change how the cards works and not that big a deal. And the game</v>
+
+00:43:12.150 --> 00:43:42.150
+<v Mark Rosewater>actually worked with it. OK. But then we realized that legendary legendary didn't work all that great. And we have changed legendary a bunch of times. Early on, there's a rule that said you can have one of each legendary card in your deck. We changed that rule one point. If I have a legendary card out, I just nobody can play any future versions of that card. And then we change it to you can play it, but then one of them goes away, which allowed you to sort of refill things like I, I can, if I have a planeswalker</v>
+
+00:43:42.270 --> 00:44:12.660
+<v Mark Rosewater>and I play a second copy of them, I could. And then early one has less loyalty, I could let the left loyalty go away and keep the newer one. We eventually changed the rules so that you know, every other player can have a copy of that legend, not just you. So if I play a copy of legend, it lets me from playing other ones or it only cares when I play other ones. Other people can play 1. And each of those times we sort of said how many cards affected, how easy is the change to understand? What's the emotional toll? Does it help the game? Can the game handle it?</v>
+
+00:44:12.760 --> 00:44:23.300
+<v Mark Rosewater>And um, oh, that's another thing I said. Can the game work without it? Also doesn't make the game better. It's not just a matter of can the game handle it, but how does the game handle? How good is it for the game?</v>
+
+00:44:24.020 --> 00:44:43.430
+<v Mark Rosewater>In each of the Legendary changes, we decided that was a good enough change that we should make it. It made Legendary play better. The audience could understand it. It wasn't too different of a change. But one of the changes I thought wanted to make is just dripping off the negative ability altogether off off Legendary. It just causes a lot of pain.</v>
+
+00:44:44.790 --> 00:45:14.380
+<v Mark Rosewater>There are restrictions how many legends we can make. Partly because of the nature of legendary and it being a drawback. It makes it hard to make some cards that for people that don't care about legendary. Like if I wanna make a creature Lord the the players, the people play commander would love to make it a commander so they can make a deck around it. But people who don't care about commander want to play four of them if they stack. So like it makes tension they would just go away. The problem is the reason this change hasn't happened is how many cards affected OK, all the legends.</v>
+
+00:45:14.990 --> 00:45:45.060
+<v Mark Rosewater>How easy is it change to Grock? Not not too hard to grok in the sense that OK, just doesn't do anything anymore. What is the emotional to? Ohh. Well, the one thing is there are some things that are woven into the game that where because like I said, you design to the restrictions you have. So if we wanted, let's say we had a card that we didn't want to have two of them play at once, like Groot thumb, for example, being able to flip multiple coins got a little too good. So we just made a legendary.</v>
+
+00:45:45.150 --> 00:45:55.400
+<v Mark Rosewater>Now you can't have two crops them at one point. If we change it back, I checked for how we might need to make a unique, unique keyword, meaning the thing that drawback that</v>
+
+00:45:56.540 --> 00:45:57.710
+<v Mark Rosewater>the drawback that</v>
+
+00:45:59.180 --> 00:46:30.390
+<v Mark Rosewater>legendary has. My thought was we might want to disconnect them like we did with walls and defender. And then on the few things that needs it, we'd put it on it. But knowing what had and what didn't, even though most of it wouldn't have it, that would that that understands to Grock that that that's harder to rock. The emotional toll is huge. A lot of people really have been, they love Commander and love legends and playing for a long time. And the legend rule in in a sort of vacuum is flavorful. I mean, there's a lot of disconnect from it.</v>
+
+00:46:30.520 --> 00:47:00.460
+<v Mark Rosewater>If I have two different versions of the same character, I can have them out. I can have a copy of a character, you can have a copy of the character. There's a lot of, this is one guy, that one character that doesn't really hold true a lot of the times, but there's a lot of connections. There's a huge emotional toll. Every time I bring up on my blog, I people like no. So it has a big thing and can the game work without it? Yes. But there's a lot of things that we've woven around it. There's a lot of ways</v>
+
+00:47:00.530 --> 00:47:22.590
+<v Mark Rosewater>you've done it and 26 years in the inertia they extracting that becomes a little harder to do. It is not an easy thing to do and it's the kind of change that I don't know we'll make. I mean, I would like to make the change. I think long term for magic he would do some good, but it comes with all the different cost I'm talking about. And so I don't know if it's a change we're going to make.</v>
+
+00:47:23.480 --> 00:47:53.580
+<v Mark Rosewater>OK, so my, I'm almost at work. I'll talk about one last chance. We haven't made to walk through this again, why we haven't made it. So if people have ever read my articles about talking about what I would do, Magic started all over again. I talked about how I would prefer instant not be a card type. I refer instant be a super type. And the idea being that instead of having instant and sorceries, you'd have sorceries, normal sorceries, and then you have instant sorceries and instants. Sorceries would be what we now refer to as instance. But when I want to refer to instance sources as a singular thing, what you want to do a lot,</v>
+
+00:47:53.650 --> 00:48:09.850
+<v Mark Rosewater>you would just call them sorceries. Then flash as a creature type or flash as a mechanic would not exist. If I wanted to have a creature with flash, I'd have an instant creature or an instant artifact or an instant enchantment. So I wanted something to flash. I would just put instant on it.</v>
+
+00:48:11.400 --> 00:48:19.990
+<v Mark Rosewater>It does a lot of things that are really nice. It cleans things up. It makes it so I can refer to incident sorcery as a singular thing,</v>
+
+00:48:21.290 --> 00:48:44.190
+<v Mark Rosewater>not why? Why have we made that change? Well, there's a lot of, so let's go through it. How many cards affected a lot of cards? Because because instance and sorcerers have been something for the length of the game. We've made a lot of cards that care about them and a bunch of them care about them individually. A lot of them are like I can return it instant from your graveyard or I can</v>
+
+00:48:44.840 --> 00:48:52.890
+<v Mark Rosewater>or yeah, like I can regrow sources from graveyard, I can copy an instant. You know, there's there's things that care about one of them without caring about the other.</v>
+
+00:48:54.080 --> 00:49:04.710
+<v Mark Rosewater>And so there's a lot of things affected. How easy is it to grock? Well, that's probably one of the biggest problems. So if I say return target sorcery from the graveyard to your hand,</v>
+
+00:49:06.530 --> 00:49:35.200
+<v Mark Rosewater>that card exists. There's cards that say that. OK, well, what that means now is return a modern day sorcery to your hand. But if we made the change, that rules tax would mean returning modern day instant resource into your hand. But the point is that rules tax would make sense. Like if you picked up a card and printed on it was return target sorcery from a graveyard or to your hand, from your graveyard to your hand, you would go, oh, assuming we made the change, Oh, I can get</v>
+
+00:49:35.450 --> 00:50:05.180
+<v Mark Rosewater>and center sorcery, but the card actually means no, just sorcery. So there will be cards written one way that makes sense that work within the rules, but that's not what the card does. So that's the big change. Not only is it not easy to grok, like it's you'd have things in which you think you can grock in because it does make sense in the rules, but that's not actually the card does because we've changed the language in a way that changes the identity of what things mean. So old cards written in with old language</v>
+
+00:50:06.100 --> 00:50:15.350
+<v Mark Rosewater>makes sense in new language, but not the way it made sense in the old language. Emotional toll. That's another one. I think people have a lot of attachments to instant.</v>
+
+00:50:16.700 --> 00:50:47.150
+<v Mark Rosewater>Will say by the way, that I think the instant change, it would be easier from an emotional standpoint to make than the legendary change. Like when I talk about instant, I have more people going, yeah, do it than I do with legendary where I don't a lot of cheerleaders for my legendary change. There's people that are indifferent and there's a lot of people that don't want to do it. There's not a lot like, yeah, do it for the instant change. I have more people championing it than I do that. So I'm mostly speaking would be a little bit easier, but there still be people. There will be people that would not be happy if we made that change. And then</v>
+
+00:50:47.420 --> 00:50:51.770
+<v Mark Rosewater>can the game work? Yeah, yeah, the game can work with it. Does it make the game better?</v>
+
+00:50:53.110 --> 00:51:01.390
+<v Mark Rosewater>I think it does in some some subtle ways that I think are important but aren't aren't super obvious. So it's one of those changes where</v>
+
+00:51:02.020 --> 00:51:10.300
+<v Mark Rosewater>it is not. It affects a lot of cards. It has a big issue to do with how easy they are to Grock, especially pre printed versions of it. And</v>
+
+00:51:11.580 --> 00:51:22.020
+<v Mark Rosewater>he didn't have some emotional toll. I'm sure that's the thing stopping me. I I think the audience is a little more accepting of it than than some other changes I might talk about. And so it's one of the changes where</v>
+
+00:51:24.060 --> 00:51:30.970
+<v Mark Rosewater>it's hard enough change to make with enough inertia. That is not something I think we will easily do and it's not a change that currently expects us to make.</v>
+
+00:51:32.480 --> 00:52:02.920
+<v Mark Rosewater>It's one of the changes like back in 6th edition. Ohh, maybe I could have made that back in 6th edition. But I, I think we've definitely we're far enough now that I'm not sure whether we can make that change. So anyway, I'm now at work. I hope today shows you the idea of how we're willing to make changes. But there's a lot of things that take into account and then not everything is so obvious why we should or shouldn't make a change. But anyway, I hope you guys enjoyed it and give you a little insight into the process. But I'm now at work, so we all know that means means it's time to end my drive to work. So instead of talking,</v>
+
+00:52:03.340 --> 00:52:06.690
+<v Mark Rosewater>it's time for me to be making Magic. I'll see you next time. Bye bye.</v>

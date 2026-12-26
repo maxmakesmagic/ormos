@@ -259,13 +259,11 @@ Until then, I hope I don't burst before we reveal the rest of *Unfinity*.
 
 ##### #889: Secret Lair with Mark Heggen
 
-##### #889: Secret Lair with Mark Heggen
-
 33:41
 
 I sit down with Producer Mark Heggen to talk about the creation of the *Secret Lair* product line.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork889_secretlairwithheggen_Nj27dhyw.mp3)
+[Listen and read the transcript](/podcasts/b47700e9f441ea533ba3942a246d10584b51d26fec761bc28a61d59b440d28ff) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork889_secretlairwithheggen_Nj27dhyw.mp3)
 
   
 
@@ -273,14 +271,12 @@ I sit down with Producer Mark Heggen to talk about the creation of the *Secret L
 
 ##### #890: Ravnica & RTR Storm Scale
 
-##### #890: Ravnica & RTR Storm Scale
-
 33:17
 
 I go through all the guild mechanics from original *Ravnica* block and *Return to Ravnica* block to discuss what chance each has in returning to a premier set.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork890_ravnicaandrtrstormscale_Jj23sdhw.mp3)
+[Listen and read the transcript](/podcasts/2f876755e042d145d717c19434dfbda482908aef0fe550d746952ab4e11b695e) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork890_ravnicaandrtrstormscale_Jj23sdhw.mp3)
 
-*   [**Episode 888**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork888_vowdesign_sdw1weEd.mp3) *Crimson Vow* Design
-*   [**Episode 887**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork887_vowwithchris_K37bsYYW.mp3) *Crimson Vow* with Chris Mooney
+*   [**Episode 888**](/podcasts/0a95ff4e87575d524bfc0bc8148849e26d5454106cab9274deaae6577c35db7a) *Crimson Vow* Design · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork888_vowdesign_sdw1weEd.mp3)
+*   [**Episode 887**](/podcasts/98ee35457f411f5eb4bd80f14a1c6dc50d6c489cc3392422df538829b1dfc567) *Crimson Vow* with Chris Mooney · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork887_vowwithchris_K37bsYYW.mp3)
 *   [**Episode 886**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork886_setsizes_Jw83syyE.mp3) Set Sizes

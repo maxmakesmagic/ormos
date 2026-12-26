@@ -204,13 +204,11 @@ Until then, keep asking questions. They often will lead to interesting places.
 
 ##### #607: Unique Creature Types
 
-##### #607: Unique Creature Types
-
 43:13
 
 In this podcast, I examine the many creature types that are unique to the game of *Magic*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork607_uniquecreaturetypes_i1LOn98i.mp3)
+[Listen and read the transcript](/podcasts/0d62aba941af2a179fe9f84ec0c391949ca0363d0fcd733ebec96b7c4a01b292) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork607_uniquecreaturetypes_i1LOn98i.mp3)
 
   
 
@@ -218,14 +216,12 @@ In this podcast, I examine the many creature types that are unique to the game o
 
 ##### #608: Other People's Lessons – Poetry
 
-##### #608: Other People's Lessons – Poetry
-
 40:43
 
 This is a new series called "Other People's Lessons" where I look at lessons from other areas of art and examine how those lessons apply to *Magic* design. Today's lesson was by a poet named Kara Ziehl and talks about how to better write poetry.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork608_otherpeopleslessonspoetry_mU7gR4fo.mp3)
+[Listen and read the transcript](/podcasts/405bde91dd0b3e671ef9f513097b1d9491dfd48584b4c6dfb8b2bc4bb3c61fc7) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork608_otherpeopleslessonspoetry_mU7gR4fo.mp3)
 
-*   [**Episode 606**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork606_lessonslearneddominaria_lkL76t3U.mp3) Lessons Learned – *Dominaria*
-*   [**Episode 605**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork605_marketresearch_jkH4d3D3.mp3) Market Research
+*   [**Episode 606**](/podcasts/7a366b5560ac97b7e0658369b87580d12ea08317855930cb7e0193f795023a9f) Lessons Learned – *Dominaria* · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork606_lessonslearneddominaria_lkL76t3U.mp3)
+*   [**Episode 605**](/podcasts/077d449be57e12b219dadecad619583add7fbb2b0c71930f8b1adc8fa9a3a69f) Market Research · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork605_marketresearch_jkH4d3D3.mp3)
 *   [**Episode 604**](https://media.wizards.com/2019/podcasts/magic/drivetowork604_designingcounterspells_l4M2ji5d.mp3) Designing Counterspells

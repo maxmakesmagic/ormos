@@ -1,0 +1,301 @@
+WEBVTT
+
+00:00:01.080 --> 00:00:30.930
+<v Mark Rosewater>I'm not point on my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK guys. So last time I was talking about the history of the design of Ikoria. So this time I'm going to continue on. OK. So last time I talked about mutate and keyword counters, both which were in very, very early in the design. So next I want to talk about an element that is also in very early in the design, which was Wedge. So when we were planning</v>
+
+00:00:31.010 --> 00:01:01.230
+<v Mark Rosewater>World, one of the things that happened very early was we realized that there was an opportunity. One of the interesting things about third sets is they have the least amount of time before they rotate. And so it allows you to sort of play with themes that are usually either about to rotate or I mean, you can sometimes work ahead. But in this case we're talking looking backwards. So we knew that we had the Guilds of Ravnica, Year Kills of Ravnica, Ravnica</v>
+
+00:01:01.310 --> 00:01:31.880
+<v Mark Rosewater>Agents and War of the Spark, all of which had gold elements into it. And So what we realized was we had the manna and we had to set up that we could do some three color stuff and we ended up deciding to do wedge. So wedge was something. So anyway, very early on we decided that we wanted to have a wedge component. Now one of the things that from the very get go that we were about was this was monster world that had a little bit of a wedge theme and not wedge world that had a monster theme. And what I mean by that</v>
+
+00:01:31.950 --> 00:02:02.990
+<v Mark Rosewater>is when you do a three color centric world, concert Tarkir, Shards of Alara being previous examples, that's more of a faction thing, right? That's more where you're taking each one of the three color combinations and giving them a color identity, often giving them a mechanic and really sort of building the set around that definition. If you look at concert Tarkir, for example, the design is really like, oh, there's these three or sorry, there's five clans based on three color combinations. And really the set has</v>
+
+00:02:03.090 --> 00:02:33.300
+<v Mark Rosewater>it's very defined by those. Charge Laura is very similar. So what we were doing here was we wanted wedge to be a component for people for building their decks more for construction unlimited. It could show up in limited and we give you enough manner to let you be able to splash a third color. But the idea was the wedge was more of a of a play, a constructive play thing and a little bit of a of a limited thing. Not that not that we didn't want you to play unlimited, but I mean it was at higher rarities. So it show up</v>
+
+00:02:33.400 --> 00:02:47.820
+<v Mark Rosewater>little bit unlimited, but it wouldn't be definitional. Like if you look at Contra Tarkir, there's three cards that common. That's not true here. So the wedge thing was something we thought would be fun. Now, given the other thing to remember was</v>
+
+00:02:48.990 --> 00:03:19.940
+<v Mark Rosewater>one of the things I, I, I often try to do is pull themes throughout the course of the, when I say year, I mean the magic here. The, the fall. I mean, I'm using Northern hemisphere seasons, fall, winter, spring. And then of course, that's trying to sort of take those three sets, the non core sets and make sure there's not that they have to have necessarily the same mechanics, but at least things that overlap. So for example, two of the themes that we've been playing around with during the course of the year 1 was monocolor</v>
+
+00:03:20.140 --> 00:03:49.950
+<v Mark Rosewater>and the other was enchantments. So we wanted to make sure, for example, that if you were having fun with the monocolor deck, if you have you put adamant together with devotion and you had made a fun monocolored deck that we we could let you make monsters and go up within a single color. But we also wanted to play into that wedge thing. So we definitely sort of made sure that there was path to go one color and passes. It can go two to three color. And that was something like I said, one of the key things about it is</v>
+
+00:03:50.990 --> 00:04:21.140
+<v Mark Rosewater>it was meant, it was meant to be a smaller thing and a sort like we made a list in design of what could we do that we're cool that we could do on three color. And so we actually made a list of things that were three color that hadn't or there wedge that we hadn't done before. And so part of what you end up seeing us do was making some of that stuff. But I will say that the wedge theme, while it showed up very early, was not a very definitional theme in how it was structured. Like I said, it was</v>
+
+00:04:21.290 --> 00:04:34.340
+<v Mark Rosewater>sort of a flavoring and not a key component to how this that was built. And we did, like I said, Wedge was in there from day one very early on. And we always used it as a way to try to</v>
+
+00:04:35.450 --> 00:05:05.520
+<v Mark Rosewater>add flavor to the SAT. And we loved the idea, for example, of you were building giant monsters and one of the paths was to these giant three color monsters. Ohh. Another thing that we did that ended up staying in the set, but playing a different role. A originally what we did, if you, if you remember, back when mutate cared about creature types, there was a period in time where, oh, did I mention this last week last time? I don't know if I did early companion. I don't know if I mentioned actually</v>
+
+00:05:05.600 --> 00:05:29.020
+<v Mark Rosewater>early companion. Ohh, if I did I apologize. But early companion, you had a match, either the creature type or you had a match. What are the inheritable keywords on it? I don't think I did talk about this. So in in early design, if I want to mutate something, it either had to share a creature type with it or inheritable keyword with it. So it meant is. OK, let's say there was a mutant creature that was a</v>
+
+00:05:30.800 --> 00:06:00.390
+<v Mark Rosewater>cat nightmare that had lifelink. OK, well that meant I can mutate a cat, I can mutate a nightmare, or I can mutate a creature with life link or combinations there. That ended up being too restrictive and, and Dave rightfully loosened a lot of that stuff to make it easier to mutate. But early on we were trying to sort of, I think we were trying to sort of match creative a little bit. Like we wanted things to mutate in a way that felt natural for the mutation. That ended up being a little too restrictive for game.</v>
+
+00:06:00.460 --> 00:06:17.520
+<v Mark Rosewater>OK, so we pulled back on that. But anyway, one of the things we did do was each color had a a creature type that wove through the color and there was a primary and there was a secondary for each of the 5 minutes. So let's see, if I remember correctly the white one was Cat,</v>
+
+00:06:18.160 --> 00:06:27.240
+<v Mark Rosewater>the blue 1 was Illusion, the black one was Nightmare, the red one was Dinosaur and the green one was Beast.</v>
+
+00:06:28.600 --> 00:06:38.090
+<v Mark Rosewater>And you could see the. And then what happened was when they started weaving together in multi colors you started blending those together. So if you might see a</v>
+
+00:06:39.020 --> 00:06:44.690
+<v Mark Rosewater>a cat nightmare, for example, I think there are because we're doing Wedge</v>
+
+00:06:46.250 --> 00:07:15.640
+<v Mark Rosewater>and anyway, so the that. So anyway, we definitely wove in that flavor and had through lines in the color to what the creature types were that had a mechanical reasoning early on. It ended up staying more for flavor reasons. It's kind of cool that the the white cards were cats and you know, they had white into them. A lot of times they were cats. I don't remember off top my head. Each of those things had a secondary, like cats were primarily white, but they were secondary. Another color. I don't remember. I remember the primers. I'll stop my head. I don't remember the secondaries,</v>
+
+00:07:16.720 --> 00:07:39.320
+<v Mark Rosewater>but anyway, we definitely thought of Ledger Leon. We definitely made lists of things without be cool that wedge could do that that it hadn't done before. We definitely wove in the wedge themes into the mutation. Well, we made we definitely made paths that got you to the to the three colors. So that was done very early on. OK,</v>
+
+00:07:40.960 --> 00:07:44.720
+<v Mark Rosewater>next let's get into cycling.</v>
+
+00:07:45.490 --> 00:07:58.160
+<v Mark Rosewater>Um, or no, No, I'm sorry, I think, I think companion. Companion came next. Before cycling, let's talk about companion. So companion is another one. Remember I talked about the hackathon last time.</v>
+
+00:07:59.820 --> 00:08:25.390
+<v Mark Rosewater>Companion is another thing that I think have gotten the the earlier work was before the hackathon, but gotten worked on in the hackathon. And the idea was imagine if I gave you a deck building restriction and if I gave you a deck building restriction, then there was some payoff. I think when they were messing around with it in hackathon, there were different kinds of payoffs.</v>
+
+00:08:26.830 --> 00:08:38.760
+<v Mark Rosewater>I think for example, I the idea that they ended up with is you got this extra card. So if you, if you went through these hoops, you got this extra card. So you started with an eighth card essentially, and not just in the eighth card, but this eighth card</v>
+
+00:08:40.800 --> 00:08:43.670
+<v Mark Rosewater>when we brought it into</v>
+
+00:08:45.120 --> 00:09:15.690
+<v Mark Rosewater>I Korea. So one of the themes that we were playing, so the mutation theme very much plays into the idea of of of building a monster, right? You monster is growing and stuff. And and there's in the in the in the trope space we were playing in, there's a lot of making monsters that goes on as well where people are experimenting and it goes horribly wrong or things in which it's not necessarily on purpose. It's, you know, mutation or an asteroid or something. But you know, there's a lot of stories of things starting one wing growing into sort of a monster.</v>
+
+00:09:16.650 --> 00:09:47.760
+<v Mark Rosewater>A whole different realm of stories was the idea of bonding with monsters. Some of these tropes overlap, obviously. But, and so there's this trope space of I'm interacting with the giant monster, but rather than be afraid of the giant monster or have the giant monster harm me, I bond with the giant monster. And we really like that. There's a lot of fun, like in the trope space, there's a lot of fun bonding with monitors. So one of the things we did is we said, OK, how can we represent bonding with monsters?</v>
+
+00:09:48.990 --> 00:10:17.760
+<v Mark Rosewater>Now we had made a cycle like an uncommon cycle using keyword counters at like granted keyword encounter, then worked with that keyword, things that had that keyword counter or that ability. So we had tried a few other ways to represent bonding, but we really wanted one sort of big way. And what we realized early on was companion really did a nice job of selling bonding. It's sort of like, well, if I do the thing in the monitor likes I, you know, the, the monitor will be friends with me and I, I can play with the monster.</v>
+
+00:10:18.110 --> 00:10:48.230
+<v Mark Rosewater>So early on when we said was, OK, these are all going to be creatures, monster, not just creatures, all gonna be monsters. And the idea was that companion would be kind of the mechanical execution of bonding. And we had a few other ways to do it too, but that was the main way to do it. So I think early on, the rules for companion when we first started, it was meet this requirement, start with this card. And I think early on you could meet multiple requirements. You weren't if, if you could,</v>
+
+00:10:48.550 --> 00:10:59.480
+<v Mark Rosewater>if you could satisfy multiple things in all of those, you get these, all those cards. Um, playtesting, specially constructed play testing showed that was kind of broken. So we had to be careful about that.</v>
+
+00:11:00.550 --> 00:11:01.110
+<v Mark Rosewater>Um,</v>
+
+00:11:02.780 --> 00:11:04.130
+<v Mark Rosewater>but uh,</v>
+
+00:11:06.340 --> 00:11:23.770
+<v Mark Rosewater>ohh, so the, the, the tricky thing, the tricky thing making companions was that we needed to make a interesting deck building restrictions and B there ended up being this component of how do I know that my opponent is doing the thing that they're saying?</v>
+
+00:11:25.260 --> 00:11:51.110
+<v Mark Rosewater>I think in OK, so I think in vision, we were much more concerned with a than we were with BBB became Sean said design cared more about that than we did. I think early on, one of the things we were trying with companion was just make fun companions like what is a weird, interesting thing to build around? And so a lot of what we didn't vision was just trying to make weird quirky things. Now, one of the things that I'm well versed of because of</v>
+
+00:11:52.140 --> 00:11:58.040
+<v Mark Rosewater>working on onsets is there are certain things that you're allowed to care about and certain things you aren't allowed to care about.</v>
+
+00:11:59.400 --> 00:12:07.060
+<v Mark Rosewater>And so some of the stuff we made was kind of cool, but like, ohh, I'm not sure we can care about that, for example.</v>
+
+00:12:08.610 --> 00:12:39.590
+<v Mark Rosewater>And when you're going through saying, what can you care about? Let's say, for example, you might be fun if you had to build with the same artist, that might be fun. You know that that's a weird restriction. And one of the things that we liked about the companion mechanic was that it just made you build your deck in an interesting way that just a little bit different. That was like one of the things that we like to do from set to set is, you know, you're going to be building, you're going to be building decks all the time. And we want each new set to just make you maybe build a deck you've never built before. Now we can do that with a new mechanic.</v>
+
+00:12:39.750 --> 00:13:09.900
+<v Mark Rosewater>There's there's a bunch of ways we can do that. But one of the things that's nice about a mechanical companion is it just kind of forces your hand a little bit. It says there's going to be this weird thing you got to do this weird thing. And so we really went to town making weird things. A bunch of them fell into what I would call silver border space. I'll give an artist as a good example. Yeah, it sounds fun to build around. Artist. That sounds a lot of fun. Here's the problem. There is a rule that says that any version of a card</v>
+
+00:13:11.310 --> 00:13:40.300
+<v Mark Rosewater>needs to be the same on any version of the card with that name. They go by the English name. But so whatever that English name is, so all the car, all the cars that have that name specifically, and any car that's translated that goes to that name, all those cards with the same name, same English name have to work the same. So what that means is things that can change between printings of cards can't be. You can't care about them. For example,</v>
+
+00:13:40.620 --> 00:14:11.470
+<v Mark Rosewater>let's take the rarity symbol. Well, it's possible we have a common we reprint is an uncommon or an uncommon rewritten as a common. That means there now exists a versions of the card at common and versions that uncommon. So now that means we if the cards can't be identical, if there's a quality between them that we care about that is fundamentally different. So what that means is whenever there's a quality that two different cards with the same name have, we can't care about that quality. That is why we can't care about expansion symbol,</v>
+
+00:14:11.600 --> 00:14:19.980
+<v Mark Rosewater>why we can't care about artists, why we can't care about, you know, rarity, why we like anything that can differ that and</v>
+
+00:14:21.020 --> 00:14:52.110
+<v Mark Rosewater>that comes up from time to time. But anyway, we made a lot of weird and quirky things. What we found was it was harder to build restrictions that were interesting than you thought. And the second thing we had to do is not only do you have to come with restriction that's interesting, you then want to build a card that goes into that deck in a way that is fun, but not, you know, because because we can get because a companion is guaranteed in your hand.</v>
+
+00:14:52.910 --> 00:15:08.240
+<v Mark Rosewater>We need to be careful. We don't wanna have too much repetition to play right. We don't want every game to play out the same. So we need to sign those creatures in a way that that reinforces into what sort is going on with the theme, but not in a way that gets sort of overbearing.</v>
+
+00:15:09.790 --> 00:15:18.460
+<v Mark Rosewater>OK, so in in design and visual design, we made a whole bunch of companions. Like I said, we flavored them as as bonding monsters</v>
+
+00:15:20.120 --> 00:15:32.730
+<v Mark Rosewater>and then I think we hand it off to Dave mostly. I'm like mostly campaigns, we hand it off to Dave. I believe that you could play with multiple of them and I believe it was just meet the requirement you get the card</v>
+
+00:15:34.330 --> 00:15:35.720
+<v Mark Rosewater>in your opening hand.</v>
+
+00:15:36.950 --> 00:15:47.520
+<v Mark Rosewater>So in set design, the big issue they they ran into was some of the things were just not provable. Like for example, let's say I make one that says</v>
+
+00:15:50.190 --> 00:15:50.990
+<v Mark Rosewater>at least</v>
+
+00:15:51.880 --> 00:15:54.520
+<v Mark Rosewater>20 cards in your deck must be the same creature type.</v>
+
+00:15:56.760 --> 00:16:07.990
+<v Mark Rosewater>Now if I made one that said all your creatures must be the same creature type. OK, well that if I ever play creatures that's not then it's my dwarf back in the second I play a non dwarf, you're like, ohh, you broke you broke the rules of of that.</v>
+
+00:16:09.540 --> 00:16:21.830
+<v Mark Rosewater>But if I say I have to have at least twenty, well, I could play a bunch of cards that aren't that and and you don't really know. It's it's very, very hard to the point where you're aware of what's going on. And so we want to be careful about that,</v>
+
+00:16:23.140 --> 00:16:35.780
+<v Mark Rosewater>that we wanted to make sure that whatever it was they were doing that there's a general heuristic that you could watch and go, oh, wait a minute, you know, it's all supposed to be thing. Hey, you didn't do thing a OK, obviously that's your next not right</v>
+
+00:16:37.400 --> 00:16:41.870
+<v Mark Rosewater>and it's not The funny thing is the reason we did that was</v>
+
+00:16:43.600 --> 00:16:47.110
+<v Mark Rosewater>a level of comfort. Like one of the things that's really interesting is</v>
+
+00:16:49.320 --> 00:17:19.400
+<v Mark Rosewater>we want to make sure that when we build something that it can be played well in a team environment. Not everyone plays in turn errors. A lot of people playing casual environments. And in casual environments, there's a lot of things that people kind of, you know, there's a lot of more like, hey, I'm playing with people like no, you know, I'm not going to take the effort usually to like double check them. I'm not going to deck checks or something. But hey, I'm playing with people I know. And if it comes out that doing they shouldn't do, hey, maybe I don't play with him anymore. There's a social contract there internment</v>
+
+00:17:19.470 --> 00:17:49.530
+<v Mark Rosewater>way. You don't know that you're playing, you know, often playing people you don't know. And so it is careful to us and we make things we want to make sure that they are applicable to constructed play. And one of those things is making sure that your some ability to monitor what's going on that like a good example was when we made the morph mechanic. It was very important that OK, you playing this face down card. They have no idea what it is. You know, how do they know that it's a morph card? How do they know I just didn't play a land in my hand as a morph creature. Well, we made a rule that said at the end of the game, if you have a face on car,</v>
+
+00:17:49.600 --> 00:18:12.200
+<v Mark Rosewater>the game ends, you must reveal to your opponent in in a tournament play. And so we always look out for that. There's a nice balance between trying to make things fun and, you know, and but making sure that in a more competitive environment that's taken care of anyway. Anyway, so we turned over companion Dave changed the restriction through play testing. They learned that they had only let you have one. And then</v>
+
+00:18:14.130 --> 00:18:42.480
+<v Mark Rosewater>he also worked hard to try to find things that was more easy to track and understand if someone was playing it correctly. The other thing that Dave did that we didn't do, Dave did this in set design, I believe is he ended up making them hybrid creatures. I don't think we made them hybrid creatures. I think in our version, I think in our version they were monocolored. In the version we turned in, by the way, when Vision turned in companions, we had,</v>
+
+00:18:43.240 --> 00:18:44.010
+<v Mark Rosewater>um,</v>
+
+00:18:45.160 --> 00:19:07.010
+<v Mark Rosewater>how many do we have? We, we had a bunch of uncommons and we had a bunch of rares and then we had a bunch of mythic rares. We had more companions that ended up in the set. Like the set ended up having 10 companions. I think we had 15. I think we had, I think there were five cycles of monocolor cycles at uncommon, rare and mythic rare. And the idea was the uncommon ones were meant for limited,</v>
+
+00:19:08.590 --> 00:19:39.820
+<v Mark Rosewater>although you could play them outside limited, but they were designed so they would play, well, unlimited. The rares were designed so they, yeah, they they could work that. They're like the uncommons were look, if you get this, you really could draft around it. The rares were like, yeah, you know, it not that it won't work, but I mean it, it might take you in direction you're normally going to play. And the mythics were like, well, it's not really about limited. Let's just make a really cool constructor car, not worry so much about limited. In the end, what Dave ended up doing was he chopped it down from 15 to 10. I think he put them all rare</v>
+
+00:19:39.910 --> 00:20:09.940
+<v Mark Rosewater>and then he made him hybrid. So he made a 10 card hybrid cycle and that was to maximize how many people could play with him. So just to maximize the kind of decks you could build. One of the things we found is when they were monocolored, it just there was a deck you could build, but it was a little restrictive but making them sort of two colors. Now let's say it's you know, red green, you can make a mono red deck, mono green deck or a red green deck. Just gave you some options of how you want to build it. Ohh. Also if you made them hybrid it also let it just allowed you to have more cross splash and stuff.</v>
+
+00:20:10.030 --> 00:20:10.390
+<v Mark Rosewater>So</v>
+
+00:20:11.830 --> 00:20:28.000
+<v Mark Rosewater>Dave made that change and then he moved him out of uncommon because what he found was that there, even with the 10 rares, they showed up a lot in limited and an uncommon. It was just it was a little nutty, especially when you play multiples together in in in I think you can you still play, I'm not sure in limited whether</v>
+
+00:20:28.810 --> 00:20:35.660
+<v Mark Rosewater>when they replace testing limited you can play multiple at the same time. And I know they were stacking and causing problems. OK, anyway, that is companion</v>
+
+00:20:37.470 --> 00:20:57.270
+<v Mark Rosewater>at some point. I, I this is not the right venue for me to talk about the the later story of companion. I can talk about that another time. Just trying to the design story and that's post design. Do I wish we had done stuff a little different companion? Yes, yes, we we made some mistakes. I'll leave that for now. I would at some point I'd love to talk in more depth is interesting topic, but I want to get to the the design of Acoria.</v>
+
+00:20:59.490 --> 00:21:02.830
+<v Mark Rosewater>OK, next is cycling. So</v>
+
+00:21:03.870 --> 00:21:09.150
+<v Mark Rosewater>um, we had mutate, we had keyword counters, we had companion.</v>
+
+00:21:10.210 --> 00:21:16.560
+<v Mark Rosewater>All of those were pretty. I mean, all like 2 of them had come from the from the</v>
+
+00:21:17.460 --> 00:21:18.410
+<v Mark Rosewater>hackathon.</v>
+
+00:21:19.780 --> 00:21:49.870
+<v Mark Rosewater>And so both the keyword counters and the companion came from the hackathon, mutate it come from the team, but it was a weird mechanic and it only would get, you know, a weirder as it as it evolved. And so this the set had a lot going on. And there's, I mean, mutate plus companion plus keyword counters was a lot. Ohh, I should mention this. One of the experiments that we wanted to try when we made this set is it was the third set in the year in the magic year, meaning it's going to rotate out the quickest.</v>
+
+00:21:50.930 --> 00:22:08.300
+<v Mark Rosewater>We had been experiment. One of the things we're always figuring out is how much complexity is the right amount of complexity. And so we spent a few years where we dipped a little low like like an excellon and we were we were we wanted to experiment a little more. I liked the music mechanic. I'd liked the companion mechanic</v>
+
+00:22:10.120 --> 00:22:30.910
+<v Mark Rosewater>and so we talked a little bit whether we wanted to have both. I actually designed the set so we could strip our companion if we needed to. I mutate was pretty baked into how the set was made, but companion was designed in such a way that it could be stripped of he needed to strip it. That's that's I recognize envision that there was a lot going on. So I said, if we have too much complication, we could strip our companion.</v>
+
+00:22:33.460 --> 00:23:02.990
+<v Mark Rosewater>But anyway, we sort of knew that we wanted to do the experiment, just raising up a little more complexity, see how the audience would receive it. So there was an experiment we were doing on purpose here. But anyway, we had a lot going on. So I'm like, OK. And we had no return to mechanics at this point. So that, you know, I want, I want a nice simple returning mechanic that won't confuse anybody that plays into monster tribal. And so we looked at a bunch of different things. We talked about Monstrosity, for example, but there was a monstrosity variant</v>
+
+00:23:03.060 --> 00:23:05.930
+<v Mark Rosewater>in Ravnica Allegiance, I think in Simic.</v>
+
+00:23:07.040 --> 00:23:37.350
+<v Mark Rosewater>So that felt kind of off the table was in standard with it. We talked about a bunch of different things. One I ended up, I mean, the team ended up on was cycling, because one of the things that cycling lets you do is just have a little bit more large creatures and then it you know, you can it makes it easier to play them in your deck because if you can't use them, then we just cycle them away. But if like game, if you draw them, then you do get the big monster. So I like the fact that cycling would sort of play into our monster theme. Have you noticed all our mechanics mutate and companion</v>
+
+00:23:37.440 --> 00:23:55.470
+<v Mark Rosewater>and keyword counters and cycling all played into sort of getting that monster feel And that that was a big and important part of wanting to get the world is like you always want all your mechanics working in the same direction to create an overall sense of what's going on. And monitors clearly, clearly were the focus for us.</v>
+
+00:23:57.060 --> 00:23:59.180
+<v Mark Rosewater>So we</v>
+
+00:23:59.880 --> 00:24:30.260
+<v Mark Rosewater>vision, we whenever we bring a mechanic back, we'll mess around a little bit and then just sort of say, ohh, what can we do with mechanic? We haven't done before. We've done cycling a lot. I, I think cycling is mechanically brought back the most times. That's not an Evergreen mechanic. I think cycling wins that gets that award. So anyway, we've done a lot of variance of cycling. So we didn't also also there, there's so much going on. We're like, OK, we don't need to really like maybe this is where we needed a little more. Maybe cycling gets a new variant or something. But like, OK, we got mutate, we got companion, we got plenty going on.</v>
+
+00:24:30.380 --> 00:25:00.290
+<v Mark Rosewater>OK, we'll just do straight up cycling in set design. Dave did they? Definitely. One of the things they wove in is used like when you're making your deck archetypes, you tend to take the themes that you have in the set and build them into archetypes. So one of the archetypes they built was a cycling archetype where like cycling rewards and stuff. And that deck for those that haven't played a copy limited is quite good. So they might have pushed maybe a little a little stronger than needed to be, but they definitely took that. So that was</v>
+
+00:25:00.610 --> 00:25:18.390
+<v Mark Rosewater>um, we sort of envision just sort of add cycling. We didn't do a lot with it. We put it on large creatures and a few other spells, but set designer definitely to make it fit in the archetype played around with it a little bit more. And then so some of the cycling matter stuff more that got done in set design. OK,</v>
+
+00:25:19.380 --> 00:25:22.590
+<v Mark Rosewater>the other thing that popped up was</v>
+
+00:25:24.080 --> 00:25:53.410
+<v Mark Rosewater>human tribal. So one of the things that we were trying to do was we wanted to separate out the monsters from the humans, because one of the things that's important is in almost all of the tropes stuff we're talking about with monsters, there's a big separation between monsters and humans. And like I said, maybe the humans are bonding with the monitors or fighting the monitors or making the monitors or whatever they're doing. They're there's a we wanted the monstrous, like we made a conscious decision early on</v>
+
+00:25:54.230 --> 00:26:24.120
+<v Mark Rosewater>that we didn't want to mutate humans. Like early on you had to mutate off the creature keyboard, as I explained. But even when it got to set design, Dave changed it like he still kept the non human. I think there was like a little tiny period of time we communicate anything, but mutating the humans just felt kind of weird. Umm, one of the things, and I've talked about this before, I think I might try this last time. We really want to we like the Innistrad is monsters come from humans and that Akori is monstrous come from elsewhere. And that was a big dividing line we made</v>
+
+00:26:24.190 --> 00:26:39.110
+<v Mark Rosewater>between the two. So if you're going to do the stories of a person becomes a monster, well, that's an industry story. If you're going to do a person befriends a monster or bonds with a monster or makes a monster, I I guess a few of them making the monsters do show up in industry rod, but</v>
+
+00:26:40.680 --> 00:27:10.630
+<v Mark Rosewater>at least making a monstrance. The monster doesn't start to human. Is is is is a Courier. But anyway, so once we did that, once we started giving the monster some identity and we decided that nonhuman was the easiest way to sort in this set. Look, if you're not a human, you're mostly a monster on monster world. So it made a lot of sense. The other thing that we liked was once again, we were trying to find ways to get themes that we could draw into the year. Nonhuman had been a theme we had played with and throne of Eldraine. So that was another theme that we could pull through. So like</v>
+
+00:27:10.700 --> 00:27:22.800
+<v Mark Rosewater>whenever we can, we're trying to find threads of things we can connect. So we liked having the non human stuff, but we also wanted to give the human some identity. The humans were there</v>
+
+00:27:24.100 --> 00:27:26.800
+<v Mark Rosewater>AO. And the other thing that's tricky was, um,</v>
+
+00:27:27.720 --> 00:27:57.690
+<v Mark Rosewater>we liked making the monsters, the things you wanted to sort of mutate onto. And so having the creature abilities really was really good for the monsters. So it just put the humans in a slightly different space than they, they normally sit. And so the end result of that is doing some human tribal. I think interesting about human tribal is that's not something early on when it was envisioned, we were messing around of like cat tribe or not cat tribal, but like cat matters and beast matters.</v>
+
+00:27:57.770 --> 00:28:16.130
+<v Mark Rosewater>We were more playing into the monitor space. So we at that time weren't caring about the humans. But once they got consolidated into the not the non, the non human that it made sense to sort of play up the humans a little bit. And human tribal did a good job of really sort of selling like another part of the trope space is</v>
+
+00:28:17.680 --> 00:28:46.230
+<v Mark Rosewater>humans fighting monsters, right? Ohh, there's a monster terrorizing. Well, I gotta stop the monsters. So another whole swath of stories is humans versus monsters. And normally in that kind of story, the humans are at a big disadvantage in the sense that the monitors usually way more powerful than they are individually. But if they team up, you know that they might be able to stop it by well, sometimes they climb into giant robot mix, but other times there is a group have to come together to try to stop the monsters. And so</v>
+
+00:28:47.130 --> 00:29:07.310
+<v Mark Rosewater>that that was nice. I, I think that I was happy with where that ended up. And I thought the human tribal did a nice job of 8. It made, I think black white was the archetype, the human archetype in, in draft. So it gives a little bit of definition and it also helps separate them. And one of the things that it's just a truism about design is</v>
+
+00:29:08.070 --> 00:29:14.470
+<v Mark Rosewater>if I, if I don't have a mechanical way to explain some creative element, I can't mechanically care about it.</v>
+
+00:29:15.140 --> 00:29:44.140
+<v Mark Rosewater>So if I say I want to care about thing X, but thing X does not have a subset that there's a word or something that I can identify, a color, something I can identify, then then it becomes very hard to mechanically care about it. So one of the things that you'll notice is we're always looking for ways to have definitional qualities so that we can care about them. And in this case, for example, making humans something you care about, or I mean, humans are tribal, but it definitely made us, it helped us in that space.</v>
+
+00:29:45.110 --> 00:30:15.670
+<v Mark Rosewater>And so one of the things that that, and usually this starts in vision is trying to figure out what we can care about and then figure out where to play in that space and how to make that matter. And the interesting thing, for example, both frontal drain and acoria nonhuman, they meant very different things. You know, I'm saying the the non human internal drain was sort of the fairy folk, right? The the the the humans made-up most of the courts and it's sort of the more of the Wilds are represented by the not</v>
+
+00:30:15.740 --> 00:30:38.500
+<v Mark Rosewater>comments were here not, you know, not human meant monsters, right. So they're they're very different things like the what non human meant between the two sets were very different. But what makes magic so special is I say non human. It doesn't matter as long as it's not a human, doesn't matter whether it's a fairy or a beast. They're both not human. And so you can mix and match the themes in a fun way, even though thematically they represent very different things in the sets.</v>
+
+00:30:40.000 --> 00:30:47.890
+<v Mark Rosewater>OK, we're almost out of time. I hit all the major points of Vicoria. The thing that was really interesting about it was</v>
+
+00:30:49.420 --> 00:30:51.820
+<v Mark Rosewater>it had the, the, the monster theme</v>
+
+00:30:53.600 --> 00:31:22.410
+<v Mark Rosewater>was when we started with it and it was a very and ended up being a very powerful, very evocative, very resonant theme. There's lots of different kinds of stories with monsters. So there's a lot of different variety to play with and it tended to play in trope space. That makes sense as Magic cards like 1. The nice things about monsters is ohh, room monsters. Well, can magic make monstrous Magic makes monsters all the time. So I mean, there's a little bit of differentiating this between other sets, but</v>
+
+00:31:23.570 --> 00:31:53.430
+<v Mark Rosewater>you know, it's the themes I really enjoy sometimes is when the theme just leans into what magic wants to be, and this was definitely one of those themes that that did that. I also think the experimentation with complexity. I mean there was well, that's probably when I do lessons learned, my lessons learned for Acoria. We'll talk about that. There's goods and bad about the complexity. But anyway, that, my friends, is the story in two podcasts of Acorus design. So I hope you guys enjoyed that. But it looks like it looks like I'm</v>
+
+00:31:53.610 --> 00:32:21.020
+<v Mark Rosewater>I'm at work, so it's time for me to go. So we all know that we all know that means it's the end of my drive to work. So instead of making Magic, it's time for talking. I'm really messing up my in today. Instead of talking about magic, it's time for me to be making Magic. So anyway, I hope you guys enjoyed our our look at Acoria designs. It was a fun set to build and I'm glad so many people really had a lot of fun with it. But anyway, time for me to go. So I'll see you all next time. Bye bye.</v>

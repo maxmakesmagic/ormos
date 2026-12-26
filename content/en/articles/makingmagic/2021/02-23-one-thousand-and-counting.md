@@ -740,11 +740,9 @@ Until then, may you get to spend a thousand weeks doing something you love.
 
 ##### #809: Arabian Nights with Richard Garfield, Part 1
 
-##### #809: Arabian Nights with Richard Garfield, Part 1
-
 This is part one of a two-part podcast where I interview Richard Garfield about the design of *Arabian Nights*, *Magic*'s very first expansion.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork809_arabiannightswithrichardpart1_sh7stD9w.mp3)
+[Listen and read the transcript](/podcasts/a9c545e7cb6f3a339aacddfaf31479c33e6c31e7897107dcdf1ef5611cafde25) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork809_arabiannightswithrichardpart1_sh7stD9w.mp3)
 
   
 
@@ -752,14 +750,12 @@ This is part one of a two-part podcast where I interview Richard Garfield about 
 
 ##### #810: Arabian Nights with Richard Garfield, Part 2
 
-##### #810: Arabian Nights with Richard Garfield, Part 2
-
 35:33
 
 This is part two of a two-part podcast where I interview Richard Garfield about the design of *Arabian Nights*, *Magic*'s very first expansion.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork810_arabiannightswithrichardpart2_hsye63Ad.mp3)
+[Listen and read the transcript](/podcasts/ab0a4ae1ffe5c36fe1c9a3e204d6ee06b4b97c224406c25542bfb02d55d5c4a7) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork810_arabiannightswithrichardpart2_hsye63Ad.mp3)
 
-*   [**Episode 808**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork808_evanerwin_ys6tR67s.mp3) Evan Erwin
-*   [**Episode 807**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork807_angelspt2_8hdy652D.mp3) Angels, Part 2
-*   [**Episode 806**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork806_angelspart1_Udjw72yS.mp3) Angels, Part 1
+*   [**Episode 808**](/podcasts/aba5b747dd162ec541c1dfa7daf260ef398e800456be7d23867ab7e6bb696c99) Evan Erwin · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork808_evanerwin_ys6tR67s.mp3)
+*   [**Episode 807**](/podcasts/799ca1485a829e01b7da42305399717565e225f3007ebca003f45261132ac074) Angels, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork807_angelspt2_8hdy652D.mp3)
+*   [**Episode 806**](/podcasts/681b2421afe0cd45f80146aae8a4fdf244785cc86219648f9673cc0d209fb9be) Angels, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork806_angelspart1_Udjw72yS.mp3)

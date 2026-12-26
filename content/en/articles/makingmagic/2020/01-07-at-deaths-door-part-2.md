@@ -248,11 +248,9 @@ Until then, may your return to Theros be memorable.
 
 ##### #701: Collecting
 
-##### #701: Collecting
-
 In this podcast, I talk about an aspect of *Magic* that's core to trading card games and can influence how we design sets—collecting.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork701_collecting_Md92YrR2.mp3)
+[Listen and read the transcript](/podcasts/9a12beed3cce2a2e4e6ad8fccdfd336c64fff1fbdf6a97dcf55007a507e9df88) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork701_collecting_Md92YrR2.mp3)
 
   
 
@@ -266,6 +264,6 @@ This is the first in a series on the two-color pairs. I begin by examining white
 
 [Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork702_whiteblue_mdk92uUD.mp3)
 
-*   [**Episode 700**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork700_planediversity_hsUd21Yd.mp3) Plane Diversity
-*   [**Episode 699**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork699_mariaandmeghan_Djw3Ud1u.mp3) Maria & Meghan
-*   [**Episode 698**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork698_reusingthings_ghD93Ydu.mp3) Reusing Things
+*   [**Episode 700**](/podcasts/d0120850a74f1c151bc03cf33ca1a243097710893712cb8b14a8a56ce76488c6) Plane Diversity · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork700_planediversity_hsUd21Yd.mp3)
+*   [**Episode 699**](/podcasts/d640f4e4cf99f86370c1c97139ddebb95d1f7d3a84b64282746320c13185ed8b) Maria & Meghan · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork699_mariaandmeghan_Djw3Ud1u.mp3)
+*   [**Episode 698**](/podcasts/152515ca00488813f7479d8846e55cbed6dbbb790e4062fda2b614a0ecd8e712) Reusing Things · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork698_reusingthings_ghD93Ydu.mp3)

@@ -1,0 +1,712 @@
+WEBVTT
+
+00:00:00.880 --> 00:00:30.800
+<v Mark Rosewater>I'm pulling out of the parking lot. We all know what that means. It's time for another Drive to Work and my son got award at school today so I had to go to the award ceremony. Anyway, today I have a fun topic. I'm going to talk about how all of you can design silver border cards. So I've spent a lot of time about talking designing normal cards, but I spent very little time about I mean, I've I've done some behind the scenes stuff over designing how I designed them, but I've never really tried for help</v>
+
+00:00:30.870 --> 00:01:01.150
+<v Mark Rosewater>for you to design them. So I'm gonna walk through the common pitfalls today of silver border design. So let me start with the following. I think silver border design is one of the hardest things to design and Magic. I do know, for example, when I talk to experienced Magic designers and I say to them, Hey, would you like to be on a silver border design team? Usually the response, some of them are very eager to do it, but a lot of them are like, no way, you know, they're very hard to do. So even people that design Magic cards</v>
+
+00:01:01.220 --> 00:01:31.850
+<v Mark Rosewater>all the time recognize that it's a hard, it's a very disciplined skill. So let me walk you through what exactly what makes a good silver border card, you know, when you're trying to design them. So First off, let me walk through the major pitfalls and I'll go in depth on each of these pitfalls. So the number one pitfall, the number one mistake people make when they design on cards from the ones I've got to see. Now, given I see internal, the on cards I'm seeing are people who work for Wizards who are designing cards for an unset</v>
+
+00:01:31.930 --> 00:01:46.190
+<v Mark Rosewater>I get to see. So I this is not based on the public, I don't get to see the public's cards. But anyway, based on that, the number one mistake I see is too often they design things that can just be done in black border.</v>
+
+00:01:47.550 --> 00:01:53.780
+<v Mark Rosewater>One of the truisms of silver border is that you are making something that you wouldn't make in black border.</v>
+
+00:01:54.490 --> 00:02:19.020
+<v Mark Rosewater>Now, there's a couple of different areas for that to be true. So let me walk through what exactly makes something silver border not black. What makes it not black border. OK. The biggest category of things that aren't black border are things we just can't do in black border. We we're not allowed to do. And that those fall into two major camps #1 are what I will call rules issues,</v>
+
+00:02:19.680 --> 00:02:50.470
+<v Mark Rosewater>the black border rules. So the normal rules can handle certain things and other things that can't handle. So I'll give a good example. I try to make a card which you guys all know is staying power. There wasn't its name in black border, but the card basically is an enchantment that says anything that would end at end of turn doesn't. It's permanent. So the idea is it turns at end of turn until until the end of the game. So the idea is if you do Giant Growth and your creature gets plus 3 + 3 until under turn</v>
+
+00:02:50.650 --> 00:02:54.070
+<v Mark Rosewater>with staying power, it just is forever plus 3 + 3.</v>
+
+00:02:55.380 --> 00:03:25.510
+<v Mark Rosewater>I originally made that for a Magic set. And you know, we do permanent effects, we do text alteration. So you're like, OK, all the component pieces we do, right? So like for example, I'm allowed to give a creature plus 3 + 3 permanently. Now normally we would do that as 3 + 1 + 1 counters, but the game can handle a permanency of a permanency of a boost. And we do tech splicing, right? We will change things so on 1st</v>
+
+00:03:25.580 --> 00:03:33.700
+<v Mark Rosewater>wash this seems like OK. What could be the problem? Why? Why would this be problematic? The component pieces could be done. The problem is</v>
+
+00:03:35.660 --> 00:03:38.340
+<v Mark Rosewater>while there are things we can do permanently,</v>
+
+00:03:39.060 --> 00:03:44.020
+<v Mark Rosewater>there are things that are temporary that the game it's hard to make permanent.</v>
+
+00:03:45.370 --> 00:03:57.060
+<v Mark Rosewater>And so the the problem with like staying power is it just says, well, I'm going to make anything that says until end of turn permanent. And there are reasons sometimes that we do things until end of turn.</v>
+
+00:03:58.420 --> 00:04:01.170
+<v Mark Rosewater>There are some effects and some things that like</v>
+
+00:04:02.540 --> 00:04:17.070
+<v Mark Rosewater>the game does not handle well if there's not a duration tied to them. And so the problem we ran into was some effects are fine. I mean, there, there's there are memory issues as well. The other thing with staying power is there's a lot of memory issues, but</v>
+
+00:04:18.380 --> 00:04:41.180
+<v Mark Rosewater>that alone, I mean, that alone might dissuade us from black border. But the idea that I can just text splice anything of this kind, well, there are things we do directionally because we need to be durational because they care about the duration. And so it was one of those things that like it's a technical thing. Like a lot of the thing I find like there's cards I make all the time that are silver bordered.</v>
+
+00:04:42.540 --> 00:05:12.400
+<v Mark Rosewater>I act like I just do them all the time. But there are many cards that I've made in several border that I've got in the response from the audience of hey, why like super duper death ray, which is a direct damage spell with trample. It was in unstable and people are like, yeah, why can't game do that? That seems like a normal card. And once again, that's the example there is it's something I had done that originally did it on a called liquid fire, I think an Odyssey. And if you see a liquid fire, we kind of rode it out. But</v>
+
+00:05:12.480 --> 00:05:14.150
+<v Mark Rosewater>it's, it's very awkward</v>
+
+00:05:15.480 --> 00:05:38.150
+<v Mark Rosewater>if you just, if you say, you know, do three damage trample or do 5 damage trample, whatever super duper, I think that might be 4 damage. You kind of get the like one of the things that silver border does well is that the rules a lot of times get caught up on nuance. For example, in Future Sight, I think Mark Gottlieb suggested</v>
+
+00:05:39.630 --> 00:05:40.970
+<v Mark Rosewater>last strike and triple strike,</v>
+
+00:05:41.690 --> 00:05:55.440
+<v Mark Rosewater>or he or he might have, I forget whether recommended both on record on one of them once last night got submitted, then we knew we could do like if last track exists, you could do triple strike because triple strike is just last strike, normal strike, double strike.</v>
+
+00:05:57.000 --> 00:06:10.140
+<v Mark Rosewater>Now in a vacuum that doesn't seem that complicated. Like it's it's very obvious how a last strike would work, for example. The problem from a game standpoint is the rules are written in such a way that that step doesn't exist.</v>
+
+00:06:10.810 --> 00:06:40.450
+<v Mark Rosewater>And in order to make a last strike work, you have to sort of define the rules to make it happen. Now it is not that it couldn't be done, it is that it requires a lot of work and a lot of change. And sometimes when you change things, it requires rewording other things. And so one of the questions we always ask is what's the benefit for making the change? How hard is the change One of the benefit of making the change? Sometimes I make a brand new mechanic like split cards or something or double faced cards. You know</v>
+
+00:06:40.730 --> 00:06:54.770
+<v Mark Rosewater>a double faced cards was made by the originally was made by the dual master team. Tom was one the Tom LaPille suggested moving over. I I did make split cards, but I did not make double cards. I fought for double faced cards, but I was not the one in originated them.</v>
+
+00:06:56.080 --> 00:07:26.230
+<v Mark Rosewater>But anyway, the each one of those they brought with them rules baggage. They the rules did not quite work with them only cause they didn't exist yet and rules had to be made made for them. But we look at them like hybrid mana or split cards or double faced cards. There's a lot of utility. Each of those things we've done many times and they've been something that's added value to Magic and we said, OK, there's some how much we have to add. OK, it's manageable and</v>
+
+00:07:26.330 --> 00:07:56.230
+<v Mark Rosewater>there's a few corner cases to deal with but they don't come up so much. OK, that is worth it. The problem we ran in with Last Strike and Triple strike is how many cards are we making with Last strike? For example, in Future Sight we were planning to make one card with the last strike and one card with trouble strike. Well is completely rewriting the combat rules worth 2 cards? And the answer was no. So we didn't. And so the reason I stuck them in silver border was,</v>
+
+00:07:56.360 --> 00:08:04.250
+<v Mark Rosewater>hey, these are cool abilities. You generally understand the ability, you know, I'm saying you generally get the essence of how they work.</v>
+
+00:08:05.010 --> 00:08:07.280
+<v Mark Rosewater>Um, and so</v>
+
+00:08:08.130 --> 00:08:08.450
+<v Mark Rosewater>it,</v>
+
+00:08:11.520 --> 00:08:11.910
+<v Mark Rosewater>it's</v>
+
+00:08:12.770 --> 00:08:39.150
+<v Mark Rosewater>the thing that silver border does well is taking rules and things that the reason they don't work is not they, they're not Grock cable, It's not that they're easy to understand, It's that there's some technicality. Like one of the things about black border is we have tournaments, we have high level tournaments. We need rules that there's definitive answers. And a lot of the things that that on cards can do is play in space that</v>
+
+00:08:40.030 --> 00:08:46.980
+<v Mark Rosewater>it's not definitive enough to work in tournament play, but it's good enough that people get it.</v>
+
+00:08:48.380 --> 00:09:06.760
+<v Mark Rosewater>And I'll come back to this in a little bit later today. But anyway, so OK, the first big category of, of things that we can't do is things that just do not work within the black border space, meaning the rules cannot handle the thing we're asking.</v>
+
+00:09:07.580 --> 00:09:39.290
+<v Mark Rosewater>And once again, yes, rules can be changed, but it's not worth the change. Well, and once again, it's split hairs again, there are some rule changes that we could do but have a high cost to them. And there are some that we can't do in the sense that logistically, well, there's some that will justify problematic and there's some that are contradictory, like you can't really add the rule because it contradicts another rule and it causes paradoxical loops and things. So there are some things that aren't worth changing and so we don't do. And there's some things that we</v>
+
+00:09:39.370 --> 00:09:52.540
+<v Mark Rosewater>and change. Both of those though are fairground for silver borders as long as they make sense. The other thing that we can't do is on the creative side, there are things that we've decided that we</v>
+
+00:09:53.690 --> 00:09:58.080
+<v Mark Rosewater>to make off limits and once again, that's the creative team who makes that decision.</v>
+
+00:09:59.350 --> 00:10:02.530
+<v Mark Rosewater>For example, Squirrels, Beebles,</v>
+
+00:10:04.210 --> 00:10:23.460
+<v Mark Rosewater>you know, there's certain things that we do in silver Borders that we just have been deemed off border for. For black border, I will admit some of these I don't quite get. Squirrels to me, you should just be in Black Border as far as I'm concerned. Even Bibles. I think Peebles have a place in black Border, but it is not my call to make that decision.</v>
+
+00:10:25.010 --> 00:10:25.740
+<v Mark Rosewater>So</v>
+
+00:10:26.990 --> 00:10:27.570
+<v Mark Rosewater>anyway,</v>
+
+00:10:30.840 --> 00:10:51.610
+<v Mark Rosewater>OK, so that is the first batch of things. OK, now there are other things that we don't do in black border, not cause the rules can't handle them, but just we've, we've sort of deemed it off limits from a overall, I don't know, feel of the game. So the classic example this would be 6 sided dice rolling 6 sided dice usually.</v>
+
+00:10:54.520 --> 00:10:59.150
+<v Mark Rosewater>And the answer there is we, we allow a little bit of coin flipping.</v>
+
+00:11:00.570 --> 00:11:11.420
+<v Mark Rosewater>Richard puts some points within early and magic and we allow coin flipping every once in a while and not very often, but infrequently. And we tend not to put it on anything that's remotely close to terminate viable.</v>
+
+00:11:13.140 --> 00:11:24.470
+<v Mark Rosewater>One of the things that is easy to comprehend the rules can handle just fine is rolling A6 sided dye. There's in fact a lot of fun design space Unglued has played in an unstable is played in it.</v>
+
+00:11:26.370 --> 00:11:43.300
+<v Mark Rosewater>The unsanctioned plays a little bit in it. One of the things that is interesting about silver border upsides about silver 6 sided dice rolling is what it's just what we call high variance meaning Oh well, I don't know, it's going to happen. It's one out of 6.</v>
+
+00:11:44.630 --> 00:11:59.080
+<v Mark Rosewater>We've made a conscious decision in black border magic to be careful about our variance and be careful about things that are very high profile, high variance. And so we have decided to make</v>
+
+00:12:00.560 --> 00:12:01.720
+<v Mark Rosewater>silver border.</v>
+
+00:12:03.350 --> 00:12:26.660
+<v Mark Rosewater>I'm not evil, brother. Sorry. I keep thinking border when I mean excited. I we've decided to make dice rolling not a black border thing. Now that's good for me, the guy who makes silver border cards, mostly because there's a lot of fun space in dice. And that, like I said, one of the tricks of making silver bordered cards is not making something we do in black border.</v>
+
+00:12:28.290 --> 00:12:36.120
+<v Mark Rosewater>And so dice are nice. It's nice that dice exists. There's a lot of fun cards you can make with dice. OK, next,</v>
+
+00:12:37.590 --> 00:12:41.530
+<v Mark Rosewater>another thing that separates silver border from black border</v>
+
+00:12:42.790 --> 00:12:49.530
+<v Mark Rosewater>is the humor. And sometimes we'll do other things like for example,</v>
+
+00:12:51.240 --> 00:13:22.110
+<v Mark Rosewater>one of the things we did unstable, some of the comments is we did art variants and the art, the cards we did were simple cards. They were vanillas or French vanillas or one case. It had a stackability, but they were relatively simple cards. Those cards in a vacuum we could have done in a normal set, but we no longer do extensive art variants. We we did them back in like Fallen Empires. We do a little bit of art variance in that we do showcase cards. But the idea right now</v>
+
+00:13:22.180 --> 00:13:23.500
+<v Mark Rosewater>as when we make a set,</v>
+
+00:13:24.130 --> 00:13:25.750
+<v Mark Rosewater>there's a default piece of art</v>
+
+00:13:27.720 --> 00:13:30.970
+<v Mark Rosewater>that players know what the art is.</v>
+
+00:13:31.720 --> 00:13:32.730
+<v Mark Rosewater>And so</v>
+
+00:13:35.000 --> 00:13:48.790
+<v Mark Rosewater>we try to make sure that there's a default piece of art. So we try not to make a lot of our art variants in normal black border sets and silver border. We have some fun with it. I mean, obviously we did some things to make sure they were recognizable,</v>
+
+00:13:51.630 --> 00:14:05.580
+<v Mark Rosewater>but that's an example of cards that it just some aspect of it has to be something we won't do as long as there's one of the tricks is there's a bunch of things that we don't do in black border that,</v>
+
+00:14:06.980 --> 00:14:21.990
+<v Mark Rosewater>um, for example, in the past things we've done, we've done fractions. We've do things like outside assistance where you ask somebody outside the game for something. We put other people's cards in your hand. That's something we don't normally do.</v>
+
+00:14:23.140 --> 00:14:46.000
+<v Mark Rosewater>So there's a lot of like little things where we like anything that as long as something on the card or another thing that we don't do in black border is we don't do physical things, things that involve any kind of physicality. Obviously Once Upon a time there was Chaos Orb and Falling Star, which you had to throw. We don't do that. Those anymore throwing cards are all in black border.</v>
+
+00:14:47.340 --> 00:15:04.540
+<v Mark Rosewater>Things that have a verbal component. We have to talk black border. Sub games are now in black border. Sub gives extra hazard where you stop the magic and go play another game of magic and then come back. That's a little too logistically problematic for black border play, so we do those in silver border.</v>
+
+00:15:06.730 --> 00:15:16.640
+<v Mark Rosewater>So there's a bunch of things, like one of the things about making silver border is kind of knowing what is a silver bordered thing so that you have some flexibility when you're making things.</v>
+
+00:15:18.450 --> 00:15:25.700
+<v Mark Rosewater>The other thing we occasionally do in silver border, and I try to avoid this, is not ideal. We've done it a little bit on the holiday cards</v>
+
+00:15:27.160 --> 00:15:29.280
+<v Mark Rosewater>is something in which</v>
+
+00:15:30.520 --> 00:15:48.020
+<v Mark Rosewater>the flavor of the it's a top down design and the overall top down design is something we never do in black border Fruitcake Elemental is my example here where it's like we do elementals made out of weird things, but fruitcakes a little silly. We wouldn't normally do a fruitcake, but</v>
+
+00:15:49.370 --> 00:15:51.250
+<v Mark Rosewater>it is something that is.</v>
+
+00:15:56.430 --> 00:16:01.960
+<v Mark Rosewater>Was, I mean, it was from the holiday card, so it was kind of cute. It was, it was meant to be funny. The holiday cards are supported,</v>
+
+00:16:03.330 --> 00:16:07.700
+<v Mark Rosewater>but nothing about that card design couldn't be done in black border.</v>
+
+00:16:08.440 --> 00:16:38.270
+<v Mark Rosewater>But on the the idea behind it was the top, the design only really worked like the reason that the all the pieces of design held together is because it was a fruitcake. And the joke of fruitcakes is people pass it back and forth. And so it kind of had a design that was topped down based on a silly thing. And even though all the components could be done in black border, the combined combination of it is something we wouldn't do in black border. That's kind of subtle. We don't do that very often,</v>
+
+00:16:39.320 --> 00:16:41.610
+<v Mark Rosewater>but every once in a blue moon if we</v>
+
+00:16:42.770 --> 00:16:59.720
+<v Mark Rosewater>really really like the top down silliness of something. Normally though normally even in those cases, one of the tricks is if you add in some small element. If like 90% of the card is black border but 10% it's over border, it's silver border.</v>
+
+00:17:01.180 --> 00:17:12.960
+<v Mark Rosewater>That any amount of silver border makes the card silver border. It's not like, well, most of this is most of the screen done in magic in black border magic. And so when making silver border cards, being well versed.</v>
+
+00:17:14.690 --> 00:17:40.340
+<v Mark Rosewater>So see, let me run through the list one more time for you dice rolling the silver bordered caring about ohh, caring about inequality of of a card that is that could change between cards. What I mean by that is a card is a card that has the same English name is identical from a rule standpoint for normal black border tournaments. So for example,</v>
+
+00:17:42.280 --> 00:17:46.000
+<v Mark Rosewater>think about anything that you could reprint a card and something could be different,</v>
+
+00:17:46.890 --> 00:17:51.020
+<v Mark Rosewater>for example, or it could be in another language and something could be different.</v>
+
+00:17:52.370 --> 00:18:03.230
+<v Mark Rosewater>So although the language is a little bit weird because you, I guess you translate language cards is English. So think more about I'm reprinting a card in English. What are qualities of the card that could change?</v>
+
+00:18:03.860 --> 00:18:09.200
+<v Mark Rosewater>Number one, it could have different art, it could have different art, different art or different artists.</v>
+
+00:18:10.960 --> 00:18:12.030
+<v Mark Rosewater>It could have</v>
+
+00:18:12.830 --> 00:18:14.440
+<v Mark Rosewater>are different.</v>
+
+00:18:16.860 --> 00:18:17.990
+<v Mark Rosewater>It can have a different</v>
+
+00:18:20.710 --> 00:18:28.830
+<v Mark Rosewater>collector number. It could have different copyright. It could have a different number of lines of text. It could have different flavor texts,</v>
+
+00:18:29.470 --> 00:18:30.140
+<v Mark Rosewater>you know,</v>
+
+00:18:31.540 --> 00:18:48.390
+<v Mark Rosewater>so all those things are fair game. So anything that looks at the quality of a card and ask for something that might be something that might vary between two cards that are the same but reprinted that is off limits for black border expansion symbol as well. So right. So if the</v>
+
+00:18:49.190 --> 00:19:20.130
+<v Mark Rosewater>art caring about art, caring about artist carrying about expansion symbol, carrying about length of rule text, caring about collector number, caring about legal tax anything my flavor tax, all that is fair game. The other thing that we don't do in black border is we don't care about names by the the quality of the name. We might say, does it have this name that we can do black border? Like there could be a car that goes, oh, if this other card name is in play,</v>
+
+00:19:20.200 --> 00:19:28.160
+<v Mark Rosewater>you get a bonus. We can do that, but we can't do is look and say, hey, this is card have two words. This is card have a certain letter.</v>
+
+00:19:31.820 --> 00:19:33.880
+<v Mark Rosewater>All that is fair game for Silver Borgard.</v>
+
+00:19:34.670 --> 00:19:35.320
+<v Mark Rosewater>Um,</v>
+
+00:19:36.340 --> 00:19:37.530
+<v Mark Rosewater>OK, so silver border</v>
+
+00:19:39.210 --> 00:20:08.400
+<v Mark Rosewater>also you can, you can do physical things, you can do verbal things, you can interact with other people, you can interact with other games other the rule when you interact with other games is you can only act with other games in which you can see silver border cards being played in the other game. The idea is if you're playing silver border, then you can be involved in silver border shenanigans, but if you're not, you can. So you can't play a game next to a serious game and mess with the game with your silver border cards. You know, allowed to do that.</v>
+
+00:20:09.140 --> 00:20:09.650
+<v Mark Rosewater>Umm</v>
+
+00:20:11.350 --> 00:20:12.060
+<v Mark Rosewater>what else?</v>
+
+00:20:14.530 --> 00:20:18.920
+<v Mark Rosewater>If you have a sub game, if you</v>
+
+00:20:22.450 --> 00:20:30.030
+<v Mark Rosewater>yeah, put cards that you don't own in your hand. If the cards are face up in your library,</v>
+
+00:20:31.620 --> 00:20:45.030
+<v Mark Rosewater>right. If you're using any rules that aren't supported in the normal black border rules, although that it's a little fuzzy because sometimes you make a brand new thing that doesn't currently have rule support. Blackboard couldn't make a rule support. That's the trickiest ones. Where</v>
+
+00:20:46.970 --> 00:20:54.710
+<v Mark Rosewater>I've made some border cards before and then somebody makes the car to blackboard set that kind of does what I made and like ohh, I did them. You could do this, but apparently you can. So</v>
+
+00:20:55.760 --> 00:21:26.050
+<v Mark Rosewater>that is one of the hardest things at home making silver border cards is you don't have the rules rules manager, you know, several steps over that. You can go, hey, Eli became black water do this. And Eli will always say one of three things to me. He'll go, yes, black border can do that. He'll go, no, black border can't do that. Or he'll go maybe. And then maybe, as you know, well, we could make it work, but you know, here's how much energy it would take to do it and sort of gauge whether it's worth it. You know, one of the tricky things in general</v>
+
+00:21:26.120 --> 00:21:26.600
+<v Mark Rosewater>about</v>
+
+00:21:27.980 --> 00:21:29.860
+<v Mark Rosewater>silver bordered cards is trying to figure out</v>
+
+00:21:31.040 --> 00:21:55.390
+<v Mark Rosewater>the value of what makes things work anyway. OK, so number one problem people have in making silver border cars is they make black border cards that aren't silver bordered. So don't do that. OK #2 The number 2 mistake I see when people make civil border cards is they make cards that are funny to read but not funny to play. And what I mean by that is</v>
+
+00:21:58.700 --> 00:22:00.890
+<v Mark Rosewater>so one second let me a simple water.</v>
+
+00:22:04.570 --> 00:22:06.500
+<v Mark Rosewater>OK. So what I mean by that is</v>
+
+00:22:08.790 --> 00:22:38.560
+<v Mark Rosewater>you don't just the point of a silver border card. Yes, people are going to see it for the first time. Yes, you're trying to make it humorous. Yes, you want entertain them with what it does, you know, But you also want to make sure that what you're making is not just sort of entertaining in the sense that when you read it, you go, oh, that sounds. But when you actually play the card, that's interesting. And a big mistake I see with silver bordered cards are people that make humorous things that are funny, that tell a joke, but they aren't playable</v>
+
+00:22:38.660 --> 00:22:41.190
+<v Mark Rosewater>or aren't particularly fun to play.</v>
+
+00:22:46.280 --> 00:23:00.400
+<v Mark Rosewater>I use a real life good example, a mistake that I made. I would argue that gotcha, the mechanic from unhinge falls in this category after much soul searching. So what gotcha was is gotcha said</v>
+
+00:23:01.560 --> 00:23:23.210
+<v Mark Rosewater>if a certain action is taken while I'm in the graveyard, you can get me back from the graveyard. If you say, if the if your opponent does it and you say gotcha, then you get it back. And a lot of the things, for example, were verbal things. If they say a certain word, some of them had to do, did they laugh? Did they touch their face? Did they touch the table? Did they flick their cards?</v>
+
+00:23:24.710 --> 00:23:45.160
+<v Mark Rosewater>And the idea of gotcha was that, you know, ohh, I'd do something and you're aware to the graveyard. Now you've tried to work to not do that thing. But what we found out is the actual way to play it. If you're trying to win, and people usually try to, even in some border games, people are still trying to win. The correct strategy is just to be quiet,</v>
+
+00:23:46.170 --> 00:23:54.370
+<v Mark Rosewater>you know? Or just not do anything. Ohh, laughing might cause me problems in the game. Well, I guess I better not goof around because then I might laugh,</v>
+
+00:23:55.080 --> 00:24:07.930
+<v Mark Rosewater>you know? Ohh, saying a certain word might cause problems, but better stop talking because if I talk, maybe I'll say the word. And what it ended up doing was it made people sort of not interact. It made people sort of clam up and</v>
+
+00:24:08.710 --> 00:24:37.150
+<v Mark Rosewater>but the whole find a silver border with product is that you're that you're laughing and talking the social aspects very important. And so that we made something that made people sort of withdraw from the social part of it when that's a big part of what makes it fun was a good example of a mistake. You know, and I think when you read gotcha for the first time, they read, they read fun you. I'm saying like, oh, what's going to, you know, But when you actually played them, they didn't play out fun. And that that was a big mistake.</v>
+
+00:24:38.570 --> 00:24:42.320
+<v Mark Rosewater>So real quickly behind the scenes. So how did Gotcha get made?</v>
+
+00:24:43.520 --> 00:24:50.100
+<v Mark Rosewater>The problem we have with Gotcha was that the team that was play testing it, we were trying to have fun,</v>
+
+00:24:51.040 --> 00:25:21.290
+<v Mark Rosewater>meaning that we were we we weren't really playing with a spike effort as much as we were trying to. We were trying to have fun. And so when we get a gotcha card, the person who, you know, the the opponent wouldn't stop talking. They was just tried really hard not to say it, meaning they would they would lean into the mechanic. And when you did that, it was a fun mechanic, like when everyone sort of said, OK, you know, if you say certain words, it's a problem. So what I'm going to do is</v>
+
+00:25:21.370 --> 00:25:41.400
+<v Mark Rosewater>talk carefully. There was some fun there, you know, trying to have a normal game and enjoy yourself but not say the word. You know, there's something fun to that. But what we missed was we just didn't have any sort of spike players playing going oh, I want to win at all costs. What do I do? Ohh, talking is bad. I'll just not talk anymore. And</v>
+
+00:25:42.530 --> 00:26:12.080
+<v Mark Rosewater>I think we had one play test where one person did that. And, and my mistake was rather than recognize, Oh my gosh, Oh my gosh, that that is a real strategy. We should, we should think about that. I just said, Ohh, he's just not, you know, he's not in the spirit of of it. And I, I, I made a crucial mistake. Something, one of my big lessons in designing silver border is you want to have people play who are trying to win and watch what they do. Because one might like if you ever listened to my my 20 lessons from OG,</v>
+
+00:26:12.160 --> 00:26:15.630
+<v Mark Rosewater>be one of them. Talks about how you have to make them fun.</v>
+
+00:26:17.390 --> 00:26:21.550
+<v Mark Rosewater>You can't force them to hunt for the fun. You have to put the fun while they'll find it.</v>
+
+00:26:22.250 --> 00:26:34.500
+<v Mark Rosewater>You have to make the you have to make the fun something when they naturally do what they want to do in the game that they get to the fun part. It can't be like you. You make them hunt and find the fun because sometimes they're not going to find it and then the game won't be fun.</v>
+
+00:26:35.230 --> 00:26:35.890
+<v Mark Rosewater>And</v>
+
+00:26:37.460 --> 00:26:41.750
+<v Mark Rosewater>I think Gosh is a classic example where um</v>
+
+00:26:43.210 --> 00:26:44.770
+<v Mark Rosewater>made people have to hunt for the fun.</v>
+
+00:26:46.920 --> 00:27:16.640
+<v Mark Rosewater>It's interesting. Another life lesson real quick, I have a bunch of traffic, so I can add a few stories in. When I was in college, I had a play group, might have told the story before, but it's an important story for this point. I had a play group that played games. And so oftentimes on Saturday night, we get together and we often go to the store and we'd go to the game store together and we buy a game and we play it. And we had so much fun. All the games were so much fun. And then when we left college, we divvied up the games</v>
+
+00:27:19.040 --> 00:27:24.950
+<v Mark Rosewater>and one of the games with the game, I name it. But basically you, you look at</v>
+
+00:27:26.560 --> 00:27:38.870
+<v Mark Rosewater>at like ink blots and it's a game kind of like balderdash. It's a bluffing game where you say what you see in the in the ink blot and then</v>
+
+00:27:40.970 --> 00:27:59.060
+<v Mark Rosewater>you're trying to guess. The one person is the not the judge, but one person is the person who writes. Like they write what they think and then everybody else writes something trying to make you think. The person who is doing it, it's them. So you're trying to mimic what they're saying.</v>
+
+00:27:59.870 --> 00:28:16.820
+<v Mark Rosewater>And we used to have a blast with the game. It was so much fun. And then I took the game because that was one of the games I got and I played with all the people and it was miserable. And I'm like, what that this was such a fun game. What happened? And what I later came to realize was</v>
+
+00:28:17.880 --> 00:28:50.300
+<v Mark Rosewater>what I, the thing I had in college was this golden group of gamers that just really knew kind of how to make it game fun. Like we were really good at just taking any game and making it fun. And what I found was when I took this game and I pulled it out of this group to a group that had less experience doing that, the game itself wasn't inherently fun. Like we had made it fun. We didn't viewed fun in it. And that's something to be very careful with silver bordered cards. And then this is true with playtesting. It's so easy when you're play testing your own silver bordered cards</v>
+
+00:28:50.410 --> 00:29:07.560
+<v Mark Rosewater>that you sort of know what you want the fund to be so you make the fun happen. This is why, and this is not just for silver border, but like getting plays. Just the people that aren't familiar with you is important. You want to see what people do when they don't know any better. What do you think they do?</v>
+
+00:29:08.660 --> 00:29:10.580
+<v Mark Rosewater>And you know, I think that that's a valid,</v>
+
+00:29:12.700 --> 00:29:14.200
+<v Mark Rosewater>it's a valid thing to keep in mind.</v>
+
+00:29:15.830 --> 00:29:16.510
+<v Mark Rosewater>OK</v>
+
+00:29:18.870 --> 00:29:19.540
+<v Mark Rosewater>next.</v>
+
+00:29:20.930 --> 00:29:23.370
+<v Mark Rosewater>Ohh, so OK, I'm sorry, I was talking about</v>
+
+00:29:24.460 --> 00:29:54.750
+<v Mark Rosewater>the second problem is that people make cards that are fun to look at, not fun to play. There's an easy solution to this, and the easy solution is played the cards. Play the cards. If the cards are funny, funny, funny and you play them and they're not fun, play, sorry, no go. Now normally one of the things I will say is normally there's something funny about the card and you play test it. You know, you can kind of tweak it to keep the funding, but make it play better. That's something you can do. And like I just said, make sure you're play testing with people that don't already know the joke, that don't already know what the point of the card</v>
+
+00:29:54.820 --> 00:29:55.230
+<v Mark Rosewater>is.</v>
+
+00:29:56.790 --> 00:30:26.760
+<v Mark Rosewater>Like I like to say you wanna play testers that aren't emotionally invested in you. Meaning people that don't care, that they are willing to hurt your feelings because they'll be brutally honest. You need the honesty. And especially with silver border cards, you want people to play your cards so you see what they do with them. And by the way, there's 2 completely different reasons why it's valuable. 1 is you want to see are they doing things you don't think because maybe they're playing away. Those are fun. The second thing is sometimes they're doing things you never will. Think of it and it</v>
+
+00:30:26.860 --> 00:30:32.590
+<v Mark Rosewater>it inspires you to think about other things you might want to put in the sack. You think of synergies you might not normally normally thought of.</v>
+
+00:30:34.030 --> 00:30:42.950
+<v Mark Rosewater>OK, the third thing that people do when they make silver border cards that causes problems is they make cards that don't make sense.</v>
+
+00:30:43.650 --> 00:30:45.490
+<v Mark Rosewater>And what I mean by that is</v>
+
+00:30:49.790 --> 00:30:52.490
+<v Mark Rosewater>your cards have to be playable by humans.</v>
+
+00:30:53.390 --> 00:31:03.650
+<v Mark Rosewater>What that means is just because black border rules can't handle it, and sometimes even if they can't handle it, it's a matter of can humans handle it?</v>
+
+00:31:04.450 --> 00:31:13.650
+<v Mark Rosewater>The, the rule for silver border for me is not can the rules handle it? Because I, I, I don't particularly care in this case is can the humans playing the game handle it?</v>
+
+00:31:15.270 --> 00:31:27.760
+<v Mark Rosewater>And what I mean by that is something like last rector, first rig. Look, you're going to most likely, you know, if you, if you understand that last strike is opposite first, right? You're most likely going to play that correct, Especially if you give you a little, a little tiny bit of instruction.</v>
+
+00:31:29.300 --> 00:31:33.790
+<v Mark Rosewater>But sometimes people people make cards that don't have any internal consistency to them.</v>
+
+00:31:34.580 --> 00:31:53.240
+<v Mark Rosewater>It's like I'm doing a weird thing to do a weird thing. And like, OK, how does that work? And that sometimes you read a card that's kind of weird for the sake of weird. And it just the reason it's not a good on card is you don't know what it does. You don't understand it. And so one of the things that's important when you're making on cards is that you,</v>
+
+00:31:54.760 --> 00:31:59.820
+<v Mark Rosewater>and This is why play testing again, it's important that you, you want to understand what's going to happen.</v>
+
+00:32:01.770 --> 00:32:28.560
+<v Mark Rosewater>As a rule of thumb, I'm not worried about corner cases. I'm not worried about I do something weird and then, OK, what is this, this weird thing in that weird thing come together. The, the, the, the weird corner cases mostly can be figured out. What I care more about is when I have a card and you do a normal thing. It's not a corner corner case. It's something you would see in any magic sad. And you're like, I don't know what happens. OK, That's you start getting in trouble when you're just playing with basic effects and you don't know the response to them.</v>
+
+00:32:29.350 --> 00:32:42.180
+<v Mark Rosewater>Now one of two things can happen. Hey, you can just scrap it. Or B, you can spend more time and energy understanding what it is you want and what the intuitive things are so that you can start crafting it to be more leaning in that direction so that people are playing it correct.</v>
+
+00:32:46.280 --> 00:32:50.900
+<v Mark Rosewater>But it it is like I said, I, I get a surprising number of cards and I'm like, you know someone</v>
+
+00:32:52.130 --> 00:32:57.170
+<v Mark Rosewater>well, OK. And then the next one is 10 Gentle is where someone's messing with something</v>
+
+00:32:57.830 --> 00:33:06.640
+<v Mark Rosewater>to mess with it because it's never been messed with before, but not in a way that sort of feels organic. So one of the things about designing on cards</v>
+
+00:33:08.150 --> 00:33:24.170
+<v Mark Rosewater>is the idea of what I call organic. What I mean is that it is all the component pieces have to work together in a way that we don't do all that often. I mean sometimes in black border, but not nearly as much. Like my example here is shoe tree.</v>
+
+00:33:25.590 --> 00:33:43.430
+<v Mark Rosewater>Those shoe tree was a card in unhinged. It was a tree folk that had shoes hanging on it and that when it entered the battlefield you got to put some counters on it and those counters had to be your shoes. They were plus 1 + 1 counters, but only if represented by shoes.</v>
+
+00:33:44.800 --> 00:33:56.800
+<v Mark Rosewater>And so the idea was it was a card that uses counters, but use counters in an odd way because it like one of the things about shoe counters is you have to have a shoe. OK, well,</v>
+
+00:33:57.780 --> 00:34:15.100
+<v Mark Rosewater>2 shoes most likely you have, but the third shoe starts to become problematic. And the answer is did you bring extra shoes? Do you do you borrow shoes from other players? You know, it makes you have to start doing things. And that's a good example by the way. Well, I'll get to other people in a second,</v>
+
+00:34:16.500 --> 00:34:22.920
+<v Mark Rosewater>but um, shooter was kind of thing where in order for it to work, it had to be called Shoe Tree</v>
+
+00:34:23.900 --> 00:34:41.850
+<v Mark Rosewater>because the that name is what ties it all together. It had to be a tree folk because it had to be shoe tree. It had be a tree. It had to use counters that were shoe counter, you know, saying and all these component pieces that if you said to me, well, it can't be a Treefolk,</v>
+
+00:34:42.670 --> 00:34:55.130
+<v Mark Rosewater>well now like, well then I can't call it shoe tree then, you know, stops holding together. And there's a holistic quality that also is important in making its own border card. You want to feel like all those pieces come together to make something, which is, you know,</v>
+
+00:34:56.610 --> 00:35:03.550
+<v Mark Rosewater>the hole is larger than some of its parts. That's even more so in uncarved where you're really trying to make something that is something</v>
+
+00:35:05.690 --> 00:35:35.420
+<v Mark Rosewater>and a lot of like, I'll use a more recent example, which is circadian night owl. We started with a night owl, right? We knew we wanted a night owl, and that meant two things. One is it meant that he was literally going to be an owl. That was the night, the night because playing into the pond. And it also meant I wanted to care about things in a way that felt owlish. Well, one of the things about owls are nocturnal, so clearly this is desirable.</v>
+
+00:35:35.490 --> 00:36:05.670
+<v Mark Rosewater>What if I care about whether it's day or night, which you know, plays nicely into owls. And then when I'm name and then once I realize I want to care about day and night. I knew I needed an activation in black because of the nature of these were enemy legendaries we were doing. So I needed a black activation. I love the idea of the black activation is at night. And then there's how to parallel if we can, like when you got white activation, that's during the day. OK you get one or two abilities one into tonight</v>
+
+00:36:05.750 --> 00:36:11.230
+<v Mark Rosewater>one of his day figuring out what that is. We made it flying cause it's nocturnal and vigilance for today</v>
+
+00:36:12.710 --> 00:36:32.670
+<v Mark Rosewater>anyway. And we put all that all together. And then obviously we needed to name them because they needed a proper name. And then it says we serve something because it's night circadian because it's night day. But all those pieces have to come together. And a lot of the what makes a card sing is that it it has a cohesive whole.</v>
+
+00:36:34.280 --> 00:36:53.110
+<v Mark Rosewater>OK, so now we're getting away from problems in into things that you want to do. So number one of things you want to do is you want to be cohesive in your design. The name, the flavor text, the art card concept, all of it has to hang together. It has to be something that is a cohesive piece.</v>
+
+00:36:54.480 --> 00:37:06.320
+<v Mark Rosewater>Now I will say sometimes like very often, sometimes I'll design something that's in that just mechanically makes sense and then later figure out in the flavor of how it needs to function.</v>
+
+00:37:08.360 --> 00:37:12.690
+<v Mark Rosewater>But you always, as you build along and evolve your designs,</v>
+
+00:37:13.620 --> 00:37:23.910
+<v Mark Rosewater>you have you the the the perfect state of an undercard is it does something cool, but all the pieces tie together in a way that feels thematic. That that is very important</v>
+
+00:37:25.650 --> 00:37:40.840
+<v Mark Rosewater>in other aspects. Since there's a lot of humor in it is not only do you want to bring up the different aspects, but have something humorous about it that you know, like Circadian is example, a night owl. There's some comedy there. An owl is not normally a night. And so you get to play around some fun in space.</v>
+
+00:37:43.480 --> 00:37:54.110
+<v Mark Rosewater>OK, so you want it to be a whole. The other thing you want to do is I think silver border cards shine when they meet the following criteria.</v>
+
+00:37:54.750 --> 00:37:57.190
+<v Mark Rosewater>They make you tell stories about playing them.</v>
+
+00:37:57.990 --> 00:38:22.760
+<v Mark Rosewater>What that means is I have enough in experience in the act of playing them that I want to share that experience with other people. That is what prompting the story means is that it's something that I go, oh, I wanted, you know, it made something happen on such a level that I'm encouraged to sort of talk about it. And we try hard with on cards for some of our cards. They're really</v>
+
+00:38:23.910 --> 00:38:28.670
+<v Mark Rosewater>have an agenda and push something that they can make stories happen.</v>
+
+00:38:31.360 --> 00:38:50.290
+<v Mark Rosewater>The classic example of that is I think it was called Tick 5. There's a card in on stable where you have 30 seconds to high 5 as many people as possible, and then you gain life for every high 5. And anybody who's high 5 gains a life if they're playing into some border game.</v>
+
+00:38:52.090 --> 00:38:55.480
+<v Mark Rosewater>And the whole point of that card was,</v>
+
+00:38:56.690 --> 00:39:09.220
+<v Mark Rosewater>sorry, the whole part of that card was I wanted there to be moments, especially like in game stores where someone goes, OK, I'm playing this card. And then like people would line up and you know, you'd have giant</v>
+
+00:39:10.700 --> 00:39:11.710
+<v Mark Rosewater>like giant</v>
+
+00:39:13.250 --> 00:39:28.200
+<v Mark Rosewater>hand hand pumping, you know, high fives all around the room. And then I knew that it would it would make an experience, It would make a moment, you know, and that one of the things that super cards really shine is you want to make</v>
+
+00:39:29.970 --> 00:39:42.900
+<v Mark Rosewater>things that capture, you know, saying that there's something about them that really captures. OK. So that ties into the third thing, which is understanding the value of humor and understanding the value of sort of what I'll charm,</v>
+
+00:39:43.680 --> 00:39:48.070
+<v Mark Rosewater>which is we try to make on cards for the most part</v>
+
+00:39:48.900 --> 00:39:57.670
+<v Mark Rosewater>charming in the way that they're, they're goofy and silly and fun, but in a very charming way that it just makes you entertained by the idea.</v>
+
+00:39:58.600 --> 00:40:00.620
+<v Mark Rosewater>And that's an important quality.</v>
+
+00:40:02.040 --> 00:40:26.580
+<v Mark Rosewater>One of the things that when you're making your names and you're doing all that, the humor is like, for example, interestingly today engage a little bit. I did a poll today about would you prefer still border cards that just didn't have the humor? If we made a set that was a silver border sat that did exactly the border does, but just stripped the humor out of it, would you like it more or less? And a giant percentage, like last I saw</v>
+
+00:40:27.390 --> 00:40:28.550
+<v Mark Rosewater>close to like</v>
+
+00:40:29.740 --> 00:40:39.950
+<v Mark Rosewater>4/5 said they'd like it less. So what? The other thing when you're making your cards is you want to really think through how you can play up the humor, how you can make something that,</v>
+
+00:40:41.380 --> 00:40:46.750
+<v Mark Rosewater>like I said, you wanted to tell stories, but you also wanted to speak to people and you wanted to sort of, um,</v>
+
+00:40:47.360 --> 00:40:59.450
+<v Mark Rosewater>play with their heartstrings in some ways. You know, maybe it's a weird thing, it's a cute thing, It's a thing that messes in a space that was a meme or, I don't know. Be careful on memes. Memes are timely, timely.</v>
+
+00:41:02.930 --> 00:41:07.320
+<v Mark Rosewater>You know, when you're making this little border, you want to make sure that you're making something that</v>
+
+00:41:08.670 --> 00:41:17.680
+<v Mark Rosewater>the the goal of silver border is the number one goal is not to make the most competitive games. In fact, we do allow high variance. I'll get to that in a second. But</v>
+
+00:41:18.960 --> 00:41:48.880
+<v Mark Rosewater>the most important thing is we want people to have fun. We want people to interact and have socialness. And so another thing to consciously think about your cards is not only a matter of how much storage they tell, but how much is it prompting interaction and that interactions are good. One of the reasons I was really happy with Outside Assistance and Unstable was it just made you go interact with other people. And it was fun to bring other people into your game and they get to make a decision that means something. And so, you know, that dynamic I thought was really enjoyable.</v>
+
+00:41:50.150 --> 00:41:50.770
+<v Mark Rosewater>Um,</v>
+
+00:41:53.190 --> 00:41:53.790
+<v Mark Rosewater>OK,</v>
+
+00:41:55.250 --> 00:42:20.150
+<v Mark Rosewater>another thing that you want to do in making a silver border card, um, is make it as simple as it can be to do the thing you're doing. Another common mistake I see, I forgot to mention in my common mistakes is people really tend to make on card super wordy. They're like, oh, I have a weird thing and I got explained it all and I got to put as much on it. That also ties into it. The best on cards, and I would argue in some ways the best</v>
+
+00:42:20.850 --> 00:42:31.570
+<v Mark Rosewater>black border cards too, are ones that have a clarity of purpose, that know they are know what they do. It's simple, but it just is asking you to do something that is offbeat.</v>
+
+00:42:32.520 --> 00:42:45.770
+<v Mark Rosewater>That a lot to me of really fun on cards are ones that just ask you, the player, to care about something you don't normally care about, but in a way where there's some entertainment value to caring about it. You know, that is a big part of what</v>
+
+00:42:47.120 --> 00:42:52.190
+<v Mark Rosewater>will really make an uncared saying is that it</v>
+
+00:42:53.560 --> 00:43:20.510
+<v Mark Rosewater>it it speaks to you, right, that there's something darling about the card. And part of that, like I said, one of the reasons that Unkar design is so hard is there's a lot of nuance. I mean, all Magic design has nuance, but there are nuances upon nuances. Like one of things I find funny is how often I explain to joke in a previous unset and people who have played the onset go Yep never caught that, never saw that.</v>
+
+00:43:23.950 --> 00:43:26.580
+<v Mark Rosewater>And this is on cars where people are looking for the jokes,</v>
+
+00:43:28.160 --> 00:43:39.150
+<v Mark Rosewater>you know, and, and one of the things that I enjoy about on sets and then I recommend for you if you're making on cars, it's I love seeing where I can push boundaries and where I can just cram jokes in.</v>
+
+00:43:39.810 --> 00:43:55.010
+<v Mark Rosewater>I mean, I like to cram so many jokes into an uncarved, there's many as I can. And it's not just my jokes. The artist says jokes and the templates have jokes and you know, there's all sorts of things. There's all sorts of ways to make it funny. And like one thing that's interesting is like,</v>
+
+00:43:56.050 --> 00:43:56.970
+<v Mark Rosewater>you know,</v>
+
+00:43:58.030 --> 00:44:14.460
+<v Mark Rosewater>one of the things that I appreciate about on sets is that everybody who works on it, your life always use unstable as my example is OK, obviously my design team was really into trying to make it an unset, but the creative team really had fun with it. The artists really had fun with it.</v>
+
+00:44:15.900 --> 00:44:23.490
+<v Mark Rosewater>The the editors really had fun with it. They, they, for example, if you look at the reminder text, one of the things that's a lot of fun is</v>
+
+00:44:24.910 --> 00:44:33.320
+<v Mark Rosewater>the editing team has a lot of fun with reminder tax, which is just, we're going to remind you, but can remind you in a way that's entertaining. Can we make the reminder text funny?</v>
+
+00:44:34.180 --> 00:45:04.190
+<v Mark Rosewater>Um, you know, the packaging people had a lot of fun trying to add extra value in the marketing people. Like everybody at every level is like, this is the essence of what it is. How do we add to that? And that was really fun. And part of the neat thing about making silver border cards is trying to make things that like, if you are not making them by yourself or you're making with other people, really let your partners have a chance to shine too. And a lot of times by doing back and forth and, and playing on different kinds of humor.</v>
+
+00:45:05.090 --> 00:45:34.510
+<v Mark Rosewater>Ohh, that's another big one. I, I would recommend as well. Diversify your humor. You like. It's OK to have some cards that are subtle and dry, some kinds that are blunt in your face. You want to have a smattering of different kinds of humor just because your audience is gonna be different people and they have different kinds of humor. And you know, if you do exactly just what is your style of humor? Find people who would, who enjoy your style of humor will like it. But then a lot of people might not like the overall product because, oh, the kind of human employees, not their kind of humor.</v>
+
+00:45:34.770 --> 00:45:39.990
+<v Mark Rosewater>So we'd like to mix up the humor and make sure that we're doing a bunch of different kinds of things and doing the humor</v>
+
+00:45:43.730 --> 00:45:45.040
+<v Mark Rosewater>other things when doing</v>
+
+00:45:47.800 --> 00:46:00.140
+<v Mark Rosewater>like I said, yeah, OK. So keep it on, make sure the stories to tell, make sure it doesn't work black border, make sure there's super added it, make sure it's holistic and the pizzas all come together.</v>
+
+00:46:01.390 --> 00:46:11.340
+<v Mark Rosewater>And and like I said, try to keep it as short as possible. If you have one really cool idea that fits into on, it can often stand by itself. It doesn't need to be mixed with lots of other things.</v>
+
+00:46:12.810 --> 00:46:19.310
+<v Mark Rosewater>OK, so now I've given you a lot of basics on making the individual cards. So let me talk a little bit about making</v>
+
+00:46:20.650 --> 00:46:22.420
+<v Mark Rosewater>a set of cards or mechanic and stuff.</v>
+
+00:46:23.590 --> 00:46:28.140
+<v Mark Rosewater>One other thing that's important when making a mechanic for an unsat is,</v>
+
+00:46:30.030 --> 00:46:52.440
+<v Mark Rosewater>well, let me talk about variance, I guess as we get into mechanics. So one of the things we tried very hard in black border is we try to limit the variance so much. We want skill to matter in a black border game. We would like the skilled player, mean player that's the better skilled player to win the majority of the time. Not all the time, you know, we want the the lesser player to win some of the time, but we</v>
+
+00:46:53.130 --> 00:46:56.060
+<v Mark Rosewater>because of tournaments and all the stuff we do that's very serious with that,</v>
+
+00:46:57.610 --> 00:47:27.640
+<v Mark Rosewater>we want skill to be an important factor. And so the idea of variance in black Border is that skill is supposed to reign supreme that we, if we're going to make a design that's going to cause the better player to lose, you know, the majority of the time rather than win the majority of the time. That's problematic. In Silver Border, the idea is, is less about competition and it's more about the social emotional aspect of playing, right? It's about having fun and enjoying time with your friends. And So what we found there</v>
+
+00:47:27.720 --> 00:47:42.870
+<v Mark Rosewater>as variance makes games fun and dramatic. And if your attitude isn't I gotta win, I gotta win, I gotta win, and more like I'm going to do what the sets telling me doing. Have fun. The high variance is something that we really lean into to make,</v>
+
+00:47:46.100 --> 00:47:48.030
+<v Mark Rosewater>just to add some,</v>
+
+00:47:49.040 --> 00:48:19.160
+<v Mark Rosewater>I mean, it makes the games play differently. It makes a little bit more excitement, you know, and it allows for wild, like wild swings can be very fun. It's frustrating when you like when I'm playing a match in which, Oh my God, the outcome, it really matters whether I win or not. Having random factors determine things is very frustrating. But in a game where I, I walk in knowing, look, I'm going to have fun, we'll lose, I'm going to have fun and then crazy things happen. I can enjoy and get in on the crazy. I can be part of the crazy rather than sort of rail against the crazy.</v>
+
+00:48:19.460 --> 00:48:26.760
+<v Mark Rosewater>You know, I'm saying like if you're if you're at the world Championship and you know, it all comes down to,</v>
+
+00:48:27.420 --> 00:48:43.610
+<v Mark Rosewater>you know, can I do three card Monte with my opponent or or whatever I pick pick, pick a wacky UN thing. Can I toss the car from three feet? Or, you know, when it comes something that that's not what magic, you know, is at its core about that. That would really be unfulfilling.</v>
+
+00:48:44.380 --> 00:49:14.850
+<v Mark Rosewater>But if you're playing a game like one of my favorite Magic games, I was on game nights and I we were playing with unstable and I've playing Josh and Josh got out slaying Mantis and was like, OK, I got to throw this and I'm like, ohh, goodness. Like I could be in real trouble if he hits my especially hits multiple like creatures. And so there's this wonderful moment where I'm kind of sweating and I'm like, Oh no. And Josh lays off and there's all this lead up to it and he throws it and it misses the table. And we laughed so hard</v>
+
+00:49:14.930 --> 00:49:47.540
+<v Mark Rosewater>and it just was a great fun moment. You I'm saying it's something that I always remember that it's one of the hardest I've ever laughed and imagined game. And like, that is awesome thing, you know, I'm saying. And I ended up winning that game. Josh didn't win. But like Josh was like, oh, that was an awesome game, you know, because it was really fun because look, we're playing, we're playing silver border. Like the the experience of playing is more important than the winning. Yeah, yeah, yeah. You want to win. I'm not saying you don't try to win, but when you lose, it's not a sort of heart wrenching. You think if you're in the world championship and if you win, you're the world champion and you lose,</v>
+
+00:49:47.650 --> 00:49:48.960
+<v Mark Rosewater>it is devastating.</v>
+
+00:49:49.650 --> 00:50:08.640
+<v Mark Rosewater>I I've talked to many people in that situation. You know, it's being so close to something that really, really matters to you and missing you know it it can tear at you. You know, I'm saying, but playing a fun game where goofy things happens and you understand this variance. So when you're making your own card, do not be afraid of variance mean. Obviously you can use die rolling, but</v>
+
+00:50:09.910 --> 00:50:11.490
+<v Mark Rosewater>variance just means that</v>
+
+00:50:13.160 --> 00:50:17.970
+<v Mark Rosewater>if the same thing happens over many games, that many outcomes will happen. That's what variance is.</v>
+
+00:50:18.630 --> 00:50:25.990
+<v Mark Rosewater>For example, in something where there's not a lot of variance, if you play 100 games and this comes up, ohh, well, 90 times the same thing will happen.</v>
+
+00:50:26.760 --> 00:50:43.770
+<v Mark Rosewater>And if you say high variance like ohh, well, it's all over the board. You know, usually in high variance a there can be more options. So there doesn't have to be more options. And whether something will happen or not is more up to unknown. It's more coin flippy, for example, than determined by scale.</v>
+
+00:50:46.140 --> 00:51:04.450
+<v Mark Rosewater>Although I will say that variance can often depends on randomness, but doesn't have to depend on randomness. There's other ways to have high variance and part of that is just if you give somebody conscious choice, even if they have conscious choice and you make those choices,</v>
+
+00:51:06.940 --> 00:51:10.310
+<v Mark Rosewater>something where you know more all over the board,</v>
+
+00:51:11.600 --> 00:51:40.550
+<v Mark Rosewater>you can make something more different things can happen. Another good example might be host and augment. There's no, there's no randomness, I mean, other than I guess the card drawing, but you choose where to put things. And so opportunity costs will make you mix and match things differently. So even though I might have the same host and augment cards in my deck from game to game, they're just going to combined differently. And so the card is going to play out. There's variance there. So that's example of variance without randomness.</v>
+
+00:51:42.440 --> 00:52:00.600
+<v Mark Rosewater>So be aware of variance, be aware of synergies. One of the things I mean this is true in any design, but especially in summer border design. You want to think about when I'm doing things because you're caring about things you don't normally care about. Be conscious of thinking about those things on other cards, meaning if one card cares about,</v>
+
+00:52:01.230 --> 00:52:28.360
+<v Mark Rosewater>I don't know, whatever, you know, one cares about some weird thing you do want to think about. Oh, well, do I have weird things that it can care about? Like if you have a card that cares about something that no Magic cards ever cared about, we'll make sure other cards are set. Have that thing, you know, saying we don't want to do is I care about this weird thing. And then nothing in the side is even that thing does not lead to great experiences. But if I care about a thing and the set you're playing with has that thing, then you know it could be relevant.</v>
+
+00:52:31.530 --> 00:52:46.960
+<v Mark Rosewater>I also like to think how Civil War plays with Black Border. Not everybody will do that. Someone playing limited, which is stuck to silver Border. But I also like to think of Senator Jason, Black Border. I prioritize synergies within the set over outside of the set because a lot of limited we played. But I do look at both.</v>
+
+00:52:49.390 --> 00:53:18.590
+<v Mark Rosewater>The other thing that's fun sometimes for Civil War design is taking a card that you'd like to make that something about it doesn't quite work in black border, but because of a board is a little bit looser, you can make it work. There's definitely cars I've done that way as well where I'm like, oh, I just can't quite make the card I want to make in black border. But with the extra tools available to me, I can make in silver border and sometimes I will do that as well. So anyway, there was some rain today, so you guys got some extra content. So I hope you guys enjoyed it. Like I said,</v>
+
+00:53:19.380 --> 00:53:34.210
+<v Mark Rosewater>civil border design is very hard. It is very hard. Do not get discouraged, it is very difficult. You know, we've had a lot of whole fillings for silver border where we get back stuff and none of it's usable. That is how tricky silver border it is. So</v>
+
+00:53:35.450 --> 00:53:50.920
+<v Mark Rosewater>hope today starts walk through a lot of the issues of things to look out for and things you're trying to do and maybe tools you can help. So anyway, I hope for those that are enjoying it or even those that are never gonna make a silver border card, maybe make you appreciate a little more how hard it is for us to make this little border card. So either way</v>
+
+00:53:52.350 --> 00:54:08.970
+<v Mark Rosewater>anyway I hope you guys enjoyed today, hope you the extra content was good because traffic means more content for you. But I'm now at work so we all know what this means because at the end of my drive to work so instead of talking Magic, it's time for me to be making Magic. I'll see you guys next time. Bye, bye.</v>

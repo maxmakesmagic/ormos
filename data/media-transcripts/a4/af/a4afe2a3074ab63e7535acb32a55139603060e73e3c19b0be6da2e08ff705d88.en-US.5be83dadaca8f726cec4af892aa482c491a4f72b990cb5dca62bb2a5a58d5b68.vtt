@@ -1,0 +1,301 @@
+WEBVTT
+
+00:00:02.000 --> 00:00:29.930
+<v Mark Rosewater>I'm pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK, so back in December, I did a head-to-head where I took 16 possible changes, or 15, I guess technically 2 commander and I let people vote on them. And then I am doing 2 podcasts. This is the second one in which I'm talking about those changes</v>
+
+00:00:30.650 --> 00:00:36.860
+<v Mark Rosewater>from the vantage point of a game designer. So let me start with my caveats before I begin. So First off</v>
+
+00:00:38.150 --> 00:00:38.870
+<v Mark Rosewater>the</v>
+
+00:00:39.770 --> 00:00:44.400
+<v Mark Rosewater>I am looking at these a from a game design standpoint. I I do not,</v>
+
+00:00:45.140 --> 00:01:11.670
+<v Mark Rosewater>Wizards does not oversee the rules for commander. There's a whole separate group, the people that made Commander oversee Commander. We do not oversee commander. So nothing I'm saying today has no actual bearing on anything. I'm not changing anything. I don't have the power to change anything. I'm just trying to look at commander through the vantage point of somebody who designs games as a game designer. Like one of the things that's important to understand is</v>
+
+00:01:13.490 --> 00:01:45.060
+<v Mark Rosewater>it is my job to understand all the different ways to play Magic. I talk all the time about how Magic is not one format, but mini formats. And so it's my job to understand all those formats. I don't play all the formats, just way too many formats to play most of my play. The vast majority of my play for my job tends to be more limited, more sealed and draft because I tend to play with cards before they're balanced because we haven't got to the play design part yet. But anyway, I do a lot of time and energy paying attention to things, listening to people.</v>
+
+00:01:45.180 --> 00:01:46.930
+<v Mark Rosewater>And so, um,</v>
+
+00:01:48.070 --> 00:02:18.220
+<v Mark Rosewater>what a lot of what I'm trying to say here is taking into account when people have what a lot of my notes are as a game designer, sort of observing what people are saying and then acting accordingly with within certain principles, which we'll talk about. OK, so the first one to talk about today is wish boards. OK, so wishes are a game mechanic that we first made in judgment and has shown up a couple different times. So wishes allow you to go outside the game and get any</v>
+
+00:02:18.310 --> 00:02:48.370
+<v Mark Rosewater>or do you want within a certain constraint that that the wish lets you wish for a certain kind of card usually. So the original idea of wishes back when they were first made in judgment was they were made as a casual thing where you could go get anything. It's kind of tutor your collection and go get something. Once again, there's parameters what you can get, but the idea is go get whatever you want. Internet play, it ended up being changed over so you could go to your sideboard. So the idea is you could wish for</v>
+
+00:02:48.440 --> 00:03:05.160
+<v Mark Rosewater>any card there's in your sideboard. The rules later changed and added in exile, so now not only can you go get cards from your sideboard in turn, not just turn play, in all play you can also get things that have been exiled because those are not considered not in the game.</v>
+
+00:03:06.510 --> 00:03:11.770
+<v Mark Rosewater>Um, so in commander there is no</v>
+
+00:03:13.770 --> 00:03:44.640
+<v Mark Rosewater>there, there's no outside the game. You, the commander rules don't let you sort of go get something from our side of the game and bring it in. And there is no sideboard in commander. So right now the wishes kind of don't work. You can't use a wish. I mean, I guess technically, technically maybe if something's been exiled, you can use a wish to get it back, maybe because wishes let you get stuff from exile. But mostly there's not a lot of reason to play wishes. And So what a wish board is, is the idea that you have</v>
+
+00:03:44.710 --> 00:04:10.240
+<v Mark Rosewater>some number of cards, kind of like a sideboard, but the only purpose of of this sideboard is so that you can wish out of it. Now in my suggestions, I didn't really talk detail. So like how big A wish board would be can vary. I've heard wish boards is small is like 3 cards. I've heard them as big as 15 cards. The idea essentially being here's a way to make use of wish cards in your format.</v>
+
+00:04:11.200 --> 00:04:13.090
+<v Mark Rosewater>OK, My take on it</v>
+
+00:04:14.390 --> 00:04:18.720
+<v Mark Rosewater>as somebody who likes people being able to play their cards, um,</v>
+
+00:04:19.370 --> 00:04:25.970
+<v Mark Rosewater>I definitely am sympathetic to doing things that allow people to get access to the cards. Now, as I talked about in the last podcast,</v>
+
+00:04:27.680 --> 00:04:45.350
+<v Mark Rosewater>we were talking about the Max deck size and I talked about battle of Wits and battle Wits. You can't use battle. Let's have 250 cards or it doesn't mean anything. It's 250 cards. So battle of Wits needs to be in a giant deck. But if you don't allow decks to be above 100, you can't play battle wins. And I said, Oh, well, hey, you know,</v>
+
+00:04:46.430 --> 00:04:55.860
+<v Mark Rosewater>you know, we make a lot of cards. It's possible that anyone format doesn't allow access to some particular kind of car. And so I recognize that. OK, look,</v>
+
+00:04:57.080 --> 00:05:26.890
+<v Mark Rosewater>there are things that will fall by the wayside. Usually the way I from a game design standpoint, they care about is how many cards are we talking? Is it one card not a big deal? Is it a cycle of cards? Less of a deal? Is it a mechanic is a reoccurring mechanic? Is it a deciduous mechanic? Is it an Evergreen mechanic? You know, the more often something gets used, the more that I care. So for example, last time I talked about hybrid. Well, hybrids are decisions mechanic we use quite a bit. There's a lot of</v>
+
+00:05:27.040 --> 00:05:47.420
+<v Mark Rosewater>over the over the years, there's a lot of hybrid cars. That's a pretty big swath of things you're talking about where something like battle, which is the opposite end. It's a single car. I think wishes are not nearly at the end of the spectrum of hybrid. You know, we don't make that many wishes, but it's also not quite one card. It's a mechanic we've come back to numerous times. It is something that we do.</v>
+
+00:05:48.770 --> 00:05:54.060
+<v Mark Rosewater>My gut, let people have their wish boards, you know? I mean, like I said, if this was up to me,</v>
+
+00:05:55.550 --> 00:06:02.940
+<v Mark Rosewater>I think in general this is a a casual format. You want people to have fun, you know, let people have their fun. Let people</v>
+
+00:06:04.620 --> 00:06:34.670
+<v Mark Rosewater>ohh. The other big thing that I look at when evaluating something is how what I would call opt in is it meaning the person that wants to do it, how much is it their responsibility to do the thing and how much of it is it puts burden on other people? So for example, last time I talked about commander damage, one of things about commander damage is if you allow commander damage, everybody now has to care about commander damage. Not, you know, the person who is using the deck, they would care. You know,</v>
+
+00:06:34.760 --> 00:07:05.160
+<v Mark Rosewater>I know some people casually let make that person track the the damage. But since you know when you're playing, you want to know how close you are to losing, you do kind of want to track the damage on yourself. So you understand where I'm at in the game. The thing about wish boards is it's pretty opt in and it doesn't have too much impact anybody else. Meaning if I choose to play a wishes, then I have to have the wish for it. Yeah, I got to tell people getting the game. I have a wish for it, but there's very, there's, there's not a lot of upkeep on the on the other person,</v>
+
+00:07:05.260 --> 00:07:36.630
+<v Mark Rosewater>meaning the person who chooses the wishes is has the burden of doing the wish for it. So I, I think that is I, I care a lot about sort of where the burden is. The other thing I care about is sort of when you include something, how happy does it make the people that want it and how sad does it make the people that don't want it? I think for people who want wishes, wish works. It says, Hey, you can play wishes. I think wishes are fun. The negative side of wish sports, people that complain about wish boards usually is a matter of</v>
+
+00:07:37.610 --> 00:07:56.060
+<v Mark Rosewater>there's high variance in the game. You know, normally if I want to get a card, I gotta put in my deck and the chance of drawing it. There's 100 cards in my deck, the chance of drawing there, 99 plus the commander, you know, the chance of drawing is not so great. So I think some of the critics of which sports are like, ohh, it lets people get, you know, get too fine of a card.</v>
+
+00:07:57.520 --> 00:08:02.320
+<v Mark Rosewater>My answer to that is, well, yes, there's a lot of tutors that are banned in,</v>
+
+00:08:03.150 --> 00:08:32.960
+<v Mark Rosewater>in commander. Not all the tutors are banned. Like if you let a tutor in, you let a tutor in, you know, saying wishes are just basically tutors. So I don't know, I, I feel like the idea that, you know, all these let you get specific cards. Commander allows cards, you get specific cards. You know, I'm, this is a casual format. It's a lot of fun. People like wishes are very popular. So I lean on the side of it. Let people have their fun, let people play with they want to play with. I don't see the downside</v>
+
+00:08:33.040 --> 00:09:02.620
+<v Mark Rosewater>that bad. Like I said, it's opt in. So the people that don't want to play wishes don't have to play them. There's not a lot of burdens people that don't want to play them and the people choose to play them. It's on them to do the wish for it. So I guess I I would say I am pro wish more. OK, next change Mulligan rules. OK, believe the main rules for commander is you play the same rules as they have the same standard Mulligan, what we now call the London Mulligan.</v>
+
+00:09:03.190 --> 00:09:03.640
+<v Mark Rosewater>Um,</v>
+
+00:09:04.850 --> 00:09:10.100
+<v Mark Rosewater>now if your play group plays with other mulligans like like in general,</v>
+
+00:09:10.860 --> 00:09:22.610
+<v Mark Rosewater>my belief on Mulligan's is I care about the following. I care about how serious the format you're playing is and I care about the the game link. Those are the two big things I care about. So</v>
+
+00:09:23.640 --> 00:09:53.510
+<v Mark Rosewater>if you're playing a very competitive format, mulligan's are a big deal because what, how you build your deck will get warped around the rules of the mulligans. Mulligans very much impact how you make your back when you take mulligans. And you got to be very careful there because if you're, if you, if you give too liberal mulligans, you will, it will cause problems in the system because people will take advantage of that fact in how they build the Mulligan. In a more casual setting, I'm definitely much more free.</v>
+
+00:09:53.610 --> 00:10:03.130
+<v Mark Rosewater>You know, I have the attitude of I think casual formats can be a little more free for and they're mulligans, especially in the support for commander if you have a long game time.</v>
+
+00:10:04.290 --> 00:10:33.930
+<v Mark Rosewater>And the reason for that is, you know, most games in a more competitive setting are short. You know, they take 5/10/15 minutes in commander. They take, they can take, you know, well over an hour and sometimes multiple hours depending on your group and people were playing. And so getting bad man, has a much bigger impact on you if you're playing an hour plus then if you're playing 5 minutes, you know, if you have a bad Mulligan game. And to shorten, you know, in a, in a format that has quick games, like, whoa, I'll get to the next game</v>
+
+00:10:34.000 --> 00:11:04.320
+<v Mark Rosewater>very fast. If you have bad, you know, bad draws in a longer game that takes a long time, well, then you have the problem that I I had to sit through the longer getting him saying like bad man them matters more. So in general, I'm much more willing. I believe that looser mulligans are more acceptable. And if I say loser, I mean more willing to, you know, minimize the chance of having the bad distribution. I think in competitive you have to be careful, like I said, because we do things.</v>
+
+00:11:05.560 --> 00:11:25.130
+<v Mark Rosewater>I mean, I think mulligans are important. I like mulligans in competitive play, but I think have tighter mulligans and competitive play. And in casual play you can have looser Mulligan. So I'm all for if your group, I mean Indian group, just follows the normal magic ball against, yeah, do that. But if your group is already willing to have a little looser mulligans, yeah, I'm willing to entertain the idea of loser mulligan's</v>
+
+00:11:27.580 --> 00:11:56.920
+<v Mark Rosewater>when people who want to do that. OK, Next up was no change. So I'm not. I mean, this isn't really a change because it's no change. But one of the things I did in my poll is I let people pick not to change anything. It was interesting that no change did OK, but didn't make it to the finals. I thought that was interesting and that, you know, in it, but I don't really discuss no change life total change. OK, so in in commander, you start with</v>
+
+00:11:56.990 --> 00:12:23.130
+<v Mark Rosewater>40 life. So the question is once again, I I don't tuck parameters. Technically speaking, when you say life total change, it could go up or it could go down. The people that ask for life don't change tend not to ask for to go up. It's not like man, my commander games are they just take a little longer. We have 50 life. Please. Normally what people are asking for is a lower life total in the two major ones I've heard is a 30 is the most often one I hear. Sometimes it's 35.</v>
+
+00:12:24.700 --> 00:12:32.230
+<v Mark Rosewater>So this is my take on the life total change, which is whenever I look at a change, I look at sort of,</v>
+
+00:12:33.820 --> 00:13:03.420
+<v Mark Rosewater>is there a change I would make now or does it change if I had to do it all over again? I I would change it. I talk a lot of magic about how like, for example, the instant super tight. If I imagine to start all over again, I would make instant not a card type, but a super type. And what you now know is instance would nearly be instant sorceries creatures with flash would be instant creatures, for example. But the reason I don't change it, they're like, oh, that's why don't you change it now? It's like, well, we have 27 years of inertia,</v>
+
+00:13:03.670 --> 00:13:17.760
+<v Mark Rosewater>and it's one of those things where the change is problematic because it would use words that exist on current Magic cards for those words would mean different things. So for example, if I say return target Sourcery from your graveyard to your hand</v>
+
+00:13:19.580 --> 00:13:49.650
+<v Mark Rosewater>in in in the future when instant was a super type, let's say what that means is return any instant or sorcery to your hand. But there'll be cards in the past that say return target sorcery. And what they really mean in in the in the in the future would be return target non instant sorcery. And so the problem there is there would be words on cards that we printed on the cards that have a function that work under the rules at the moment, but don't match what it means. So for example, that's the kind of</v>
+
+00:13:49.720 --> 00:14:19.790
+<v Mark Rosewater>people where there's inertia into the rule and changing it would cause a lot of problems. I think life totals kind of like that. I believe from a from a game design standpoint, I talked with this last time. I think one of the weaknesses, I mean, in general, I think commanders a very good format. I'm just looking at strengths, weaknesses. One of the weaknesses of it is it's game length. It is long and it just makes it harder to play because, you know, it takes a lot of time to play. If I had to start all over again, once again, I didn't make</v>
+
+00:14:19.860 --> 00:14:41.490
+<v Mark Rosewater>performed. But if if we were remaking it, I would be tempted. I mean, I would do some testing. One of the things that you need to do when making rules changes is actually tested and understand the ramifications of them. But the idea of having a lower life total, like one of the things I know from talking a lot of people about Commander is aggro strategies are really almost impossible.</v>
+
+00:14:42.290 --> 00:15:12.330
+<v Mark Rosewater>Not completely impossible, but adverse strategy really curbed and game time length is long. So one of the things I would entertain if we were starting all over again is yes, I would entertain a life total change because maybe 30 or 35 would allow, you know, aggro strategies a little more of a foothold. Maybe it would allow, you know, games just to not take quite as long. Now, once again, the reason you would test that is, you know, maybe the secret sauce to commander is the fact that people have more time to get set up. And maybe if you change it, that would cause problems. So,</v>
+
+00:15:13.350 --> 00:15:44.250
+<v Mark Rosewater>but I will say, looking at the format and seeing how aggro is so weak and how games do, you know, game length is an issue, I would be tempted if starting over to look at that. That said, that's the kind of thing I would not change now. It is too ingrained in the nature of how the format works and how the format plays. I, I don't think it's something you can change now. So we're talking about what I would do is like, well, it is definitely something that I I have some sympathy for why people want to change it.</v>
+
+00:15:44.450 --> 00:16:14.650
+<v Mark Rosewater>Like I, I get I get why the people that want to lower want to lower it. There is things about the format that it being larger really plays into, but I, I think we passed the window where that's a change we can make within the current constraints. So I, I would say, yeah, I would change if we had it to do all over, but no, I would not change it now. Okay, planeswalker has commanders. OK, so from a game standpoint, from a design standpoint, one of the great</v>
+
+00:16:14.720 --> 00:16:44.740
+<v Mark Rosewater>things about commander, I think is the commanders themselves. The idea that you have a deck and that deck is built around a character is very strong. I've talked about this before. People relate to people, you know, characters are very powerful. One of the reasons that stories are so powerful is you see people and it's very easy to invest yourself in other people and in the game. Imagine we've learned this, that characters are quite powerful, you know, things. Having this identity,</v>
+
+00:16:44.880 --> 00:16:57.980
+<v Mark Rosewater>being somebody that you can connect your back to, I think is a big plus of the format. One of the secrets of the format and one of the the secret sauce of the format is this idea that my deck has identity and that identity is tied to a character is very cool.</v>
+
+00:16:58.850 --> 00:17:28.820
+<v Mark Rosewater>One of the problems, and this is where this request could this is one of the most popular requests when people ask, I mean, people don't realize that I don't I I can't change things, but when people talk to me and request changes because people request changes of all kinds to me, even things that there's many things I don't control that people ask me about. So this is nothing new. So one of the things that comes up a lot is the characters that we from the game standpoint push the most are the planeswalkers. We are a game about a multiverse, about seeing different planes and</v>
+
+00:17:28.950 --> 00:17:59.060
+<v Mark Rosewater>the story we want to tell wants to go across planes because we only stay in anyone plane for, you know, three or four months and we move on. OK, everyone while we stay for more than one set, But we often go to new worlds. And, you know, the the flux of world is a big part of what the game is about. And you, the players are playing walkers and the characters that sort of embody what what the ethos of the game is, is the planeswalkers, you know, the idea of we can export various worlds and that shaped their worldview, you know, is is up the plane</v>
+
+00:17:59.130 --> 00:18:03.910
+<v Mark Rosewater>doctor. So from an IP standpoint, we really the planeswalkers are major characters.</v>
+
+00:18:05.810 --> 00:18:36.450
+<v Mark Rosewater>There is sadness that here's a format that's the major one of the major ways to play Magic for sure. The biggest casual way to play Magic. It's character centric. It's all about characters and the characters that we we make players care the most about because the most central to what we do. Most of them can't be played as commanders. Yes, we made occasionally we make the double faced cards that go from creature, you know, they spark into the planeswalker. Those you can plays commanders</v>
+
+00:18:36.780 --> 00:18:44.450
+<v Mark Rosewater>twice we've been commander decks where we made commanders that can be your commander. But in general, there's a lot of very popular</v>
+
+00:18:45.700 --> 00:18:48.480
+<v Mark Rosewater>planeswalkers that just can't be commanders. And so</v>
+
+00:18:49.970 --> 00:19:06.190
+<v Mark Rosewater>being that's a casual format and being in something where I want as much as possible to let people dip into what's exciting for them, I do want people to revel in the characters and have fun with the characters. So I, it does sadden me that people can't,</v>
+
+00:19:07.080 --> 00:19:36.890
+<v Mark Rosewater>I mean, notice we made Brawl, we let you do it in Brawl. I mean, part of that was there was less choice of characters. But I also, we fundamentally understand you care about the characters and we want you to care about the characters. And so that, that is something like from a game design standpoint of, OK, one of the big selling things of our, of our game is our planeswalker characters. One of the things selling points of this format is the connectivity to characters. That is something that yes, I, I, I would, I</v>
+
+00:19:37.000 --> 00:19:53.920
+<v Mark Rosewater>from a game design standpoint, you want to connect those, those not connecting is a disconnect from a structural standpoint. You know, the fact that, you know, the the most popular format that revolves around characters doesn't let you use all the characters that we've really got you to fall in love with, you know, through the game.</v>
+
+00:19:55.640 --> 00:20:25.430
+<v Mark Rosewater>Now the negative of it. I have heard from a bunch of players, I've heard both sides and that it is true that that planeswalkers that aren't designed to be played as commanders are not ideal. Like I I get that the gameplay is not you know it is they don't tend to make the best commanders, but part of my saying of this is look, let people who want to do it do it. I don't think a lot of people will do it because there there are better choices from a gameplay standpoint, but if someone really.</v>
+
+00:20:25.500 --> 00:20:32.470
+<v Mark Rosewater>The interface with the character and really cares about the character. You know, I do want to give opportunity for those people</v>
+
+00:20:33.440 --> 00:20:38.790
+<v Mark Rosewater>one second, sorry, safety first, make sure I'm not anybody, but that's the car, OK.</v>
+
+00:20:40.810 --> 00:21:01.820
+<v Mark Rosewater>I want people to have that opportunity. I mean, I if I was in charge, I'm not. I do think that tapping into that is important. I want people to identify with the characters. And I guess if you say to me from a game design standpoint, oh, I love Elizabeth. I really want to play Elvis as my commander. I just want to go OK plays, but as your commander, I understand you probably have there's a few things you might have to ban, but</v>
+
+00:21:03.160 --> 00:21:12.480
+<v Mark Rosewater>I do think it just it makes happiness. Once again, the thing I look at is how happy does it make the people who want it and how sad it's big people that don't want it.</v>
+
+00:21:13.230 --> 00:21:27.340
+<v Mark Rosewater>The people that identify with characters. Like there's a lot of people. I get a lot of letters and stuff and like, oh, this is my favorite character because I really, they embody something that represents something to me. And Elsa, for example, I know people really connect with because when we killed her, I got the letter. So</v>
+
+00:21:28.800 --> 00:21:43.130
+<v Mark Rosewater>I really, I get the the emotional bonding and and the the importance of characters have to people. And our planeswalkers really do matter to a lot of players. And so yeah, I would let people play with their planeswalkers. That would bring a lot of happiness and mean a lot of things to people.</v>
+
+00:21:43.950 --> 00:22:14.180
+<v Mark Rosewater>There's a little bit of unhappiness. I get they're not optimized as as commanders, but I kind of feel like what's the point of the format? The point of the format is to let people sort of tap into their more casual side. And I think part of that is identification with characters. One of the reasons that I think commander so powerful is that it does that. OK, change to partner tax. So we made a mechanic called Partner in some of the commander decks. And what Partner says is I can choose two different characters,</v>
+
+00:22:14.270 --> 00:22:45.070
+<v Mark Rosewater>different legendary creatures that both have partner and then I can play them together. And they combined our my commander that I could have multiple characters. We did this originally because we were trying to find a way to get four color in four color. Commanders are tricky, but anyway, partners, something that players like. So the way partner works is with commander tax. And what we're talking about here is if I play my commander and then I choose and then it dies or whatever and I choose to play it again,</v>
+
+00:22:45.180 --> 00:22:59.940
+<v Mark Rosewater>I pay what's called the commander tax. I paid 2 more to play the same commander again. In the rules for partner, each partner has its own commander taxes, the way it works. And so, umm,</v>
+
+00:23:00.590 --> 00:23:08.630
+<v Mark Rosewater>the idea is that when you are playing partner and you say your partner and partner B and partner A dies and now I wanna play partner B,</v>
+
+00:23:10.330 --> 00:23:14.860
+<v Mark Rosewater>I have, I don't have to pay a tax like the first time I partner BI don't have to pay a tax.</v>
+
+00:23:16.470 --> 00:23:33.640
+<v Mark Rosewater>The suggestion here is, and I, I think I'm behind this one, the idea that the partner tax should apply to both characters. Meaning if I play A or B and then it dies when I go to play my commander again, regardless of his A or if it's BI would pay the commander tax. The reason for that is I think partner,</v>
+
+00:23:34.360 --> 00:23:49.290
+<v Mark Rosewater>it's already a mechanic that's kind of pushed a little bit, meaning it's combinatoric and it's something that definitely can get better as you make more of them. It's it's a, it's a mechanic that we have to be careful with. So I definitely understand the idea of</v>
+
+00:23:49.970 --> 00:23:52.620
+<v Mark Rosewater>trying to take some opportunities to</v>
+
+00:23:53.790 --> 00:23:58.320
+<v Mark Rosewater>keep it sort of help keep it in line. You know, I, I think that the more,</v>
+
+00:23:59.990 --> 00:24:13.640
+<v Mark Rosewater>the more that we don't, we aren't careful with partner, the more stressed puts on it, the harder it is to make more partner. And so I do think it's a rule that helps balance partner a little bit. It's already mechanic that's a little bit on the push side from a structural standpoint.</v>
+
+00:24:14.540 --> 00:24:19.730
+<v Mark Rosewater>OK, commander dies, triggers. OK, so</v>
+
+00:24:20.710 --> 00:24:46.680
+<v Mark Rosewater>in commander when your commander leaves the battlefield and goes to another zone, you are allowed to then send it to the command zone. But the way the rules work is if I have a commander with a death trigger means something happens when it dies, I cannot both have the death trigger happen and have to go back to the command zone. I have to choose if I want the death trigger that stranded in my graveyard where I now can't cast it again.</v>
+
+00:24:48.730 --> 00:25:19.260
+<v Mark Rosewater>This isn't so. My problem with this rule and the reason I would change it is I don't think people know it. Like it's not intuitive. It's not what you think happens. Leaves play effects work like other other zones. Change effects works just for very behind the scenes rules reasons it doesn't work. And I think that's a mistake. I don't think most people know that. And in fact, because most people don't know that because it's unintuitive, we in standard legal sets don't put death triggers on legendary creatures. Like if I design a really cool creature</v>
+
+00:25:19.350 --> 00:25:49.550
+<v Mark Rosewater>that has a death trigger, I specifically won't make it legendary because it's non intuitive. People don't understand what happens. Too many players don't play it right. And so when we catch the people aren't playing right, we have two options. One is we can change the rules so it plays correctly the way people into it, or we can make it so we don't make cards that do that. Well, we don't control the rules on this. So the only option available to us is not to make cards you know that that play on intuitively because that's not good. We don't want to make things that are unintuitive.</v>
+
+00:25:49.660 --> 00:26:10.730
+<v Mark Rosewater>So in commander products like Gerard does this, we have come up with wording that's kind of mucky wording that we were willing to do in a commander product. That's extra words that if you know it's a commander product, you hopefully you understand why the extra words are there. We won't use those words in the limited product, in a standard legal product. So</v>
+
+00:26:12.690 --> 00:26:42.080
+<v Mark Rosewater>the game designer me says behind the scenes, we could fix this. I've talked with Eli. Yeah, yeah, yeah. I get that We're Scotch taping some stuff behind the scenes and the rules end of it. But for 99.9%, like for most people, it just doesn't work or doesn't work. We go, yeah, it works and then they'll be happy and they'll do what they do. Yeah. The people that understand the rules behind the scenes, you know, we have to find some answers for it. I've heard some answers at work. I mean, there are answers that do work, yes. It revolves, you know, mucking up behind the scenes. But we do that all the time, you know, like</v>
+
+00:26:42.180 --> 00:27:12.330
+<v Mark Rosewater>it is much better for the people that understand the rules to go, OK, here's what we did to to justify it. So it works within the rules so that the actual people playing with it just does what you think it does. And my issue with the commander death is it doesn't do what people think it does. And that's generally not a good thing. Like of all the rules that I want to change, the two I care most about, which are hybrid and the commander death rolls is, is just, it's not the way people think they work. It's not the intuitive way. You're fighting intuition. I do not like to fight into it,</v>
+
+00:27:12.420 --> 00:27:32.640
+<v Mark Rosewater>never listen to my podcast. I do not like to fight intuition. Those are the two things that care most about. Also there are the things that impact how we design. Like I'm saying not having commander the death triggers means we don't make commander death triggers in standard legal sets because it's unintuitive. And so when things are unintuitive it we are forced on our side to then sort of design around it. And so</v>
+
+00:27:33.330 --> 00:27:34.800
+<v Mark Rosewater>from a, from a,</v>
+
+00:27:35.800 --> 00:28:05.840
+<v Mark Rosewater>and as I understand point, yes, I would like to fix things. I I don't like having designed cards around things if I can help it. I'd rather things just work the way people think they work, that it leads to much better game play. OK, the final thing on my list is allow silver border. OK, so silver border are not allowed in internment of the nature of silver border when unstable came out commander for I don't know, two months or so, let people pay with silver border. OK, here is what I would do if I was in charge</v>
+
+00:28:06.020 --> 00:28:36.570
+<v Mark Rosewater>once again, I'm not. I would make a second format, what I would call uncommanded her. And then I would make official list of here are the cards that are banned in on commander. And I would put it up on my website and say, hey, hey, casual players, if you enjoy this casual format, you know, casual set of cards, there's a way to play commanders. Not official commander, but it is an alternate. It's a variant to commander, but it's a variant that we want to support in a way that lets you see,</v>
+
+00:28:36.650 --> 00:29:06.920
+<v Mark Rosewater>like if you're going to play it All in all, uncommanded means it's commanders, you know it. The only difference is silver border cards are allowed. Here's the band list. Please don't play these. If you're playing on commander, don't play these cards. And this is a form that you can opt into. The reason I would make this more formal rather than informal thing is I've heard from a lot of people that really enjoy silver border cards and their play group wants to allow it. But it sort of feels like, oh, but the rules say we can't. And you know, and they write to me very sad saying please, please, please, can you do something?</v>
+
+00:29:07.000 --> 00:29:37.070
+<v Mark Rosewater>I unfortunately tell them I can't do something. But if there wasn't an official, official in quotes, official format that sort of said, hey, if you wanna do that, here's the rules for it. I think there's people that have play groups that like, if they're just rules existing with let them do that. And the reason I here's the reason I care about that. If you look at the spectrum from very serious tournament level play very, you know, competitive play to very casual social play, the uncarved on the all the way as far as you can get on the social side of things as formats go.</v>
+
+00:29:37.640 --> 00:30:07.510
+<v Mark Rosewater>I mean, there is a competitive commander, I get it, But most of the commanders lead toward the the social casual aspect. So the cards that are most made for that audience and the format that's most made for the audience. I love that there's opportunity to put that in. And I, I do get, I do get if you play with your group and your group will allow yourself border cards, great, you play yourself border cards. I just would love to see something that's a little bit more formal that says, Hey, if you want to play with silver border cards, here's a way to play commander, the most casual format,</v>
+
+00:30:07.610 --> 00:30:11.850
+<v Mark Rosewater>and uncared the most casual cards together. I would love to see that</v>
+
+00:30:12.960 --> 00:30:36.400
+<v Mark Rosewater>anyway. Ohh, I had a good day. I did not have a lot of traffic, so I definitely zoomed through here. So anyway, I hope the whole point of these two podcasts is my caveat. Again, I'm not I'm not the rules team. I'm not the person doing this. This is not my responsibility. I just want you to see like, I think it's fun sometimes to look at things from a designer standpoint of, you know,</v>
+
+00:30:37.490 --> 00:31:07.770
+<v Mark Rosewater>sort of how we think and let's let you see how we think about things. We think about things a little differently. And so it's interesting to take a format that like, I don't day in and day out, you know, this is not a format that we oversee. So it's not something we're having these meetings, but it it is. Anyway, I just thought I'd give you guys some input. I do want to say the following before I end. Some people think that I do not like commander. I'm a big fan of commander. I don't play a lot of commander. I don't play a lot of constructed formats. I have a family. I don't have a lot of like the time for me to play</v>
+
+00:31:07.890 --> 00:31:14.010
+<v Mark Rosewater>at work and for work I have to play more limited for what I do for my work. I I'm not,</v>
+
+00:31:14.900 --> 00:31:29.740
+<v Mark Rosewater>I mean commander, I mean I don't play a lot of constructed. And I admit that for my personal taste of how I play Magic, I don't play a lot of political stuff. This is my personal taste, but I don't dislike the format. I actually I'm a big fan of the format. I like casual Magic. I like,</v>
+
+00:31:30.740 --> 00:32:02.030
+<v Mark Rosewater>I love how it has been embraced by the audience. I love how many people get joy from it. I love how you know, it really has brought in the social aspect to the game. You know the I love like for example, I'm the guy behind the UN cards. I like Magic at its most social fun. That is where I really enjoy seeing Magic be. I get Magic competitive. I'm glad we have all the ways to be competitive and that's a really important part of the game. But I also like the fact that it can be casual and I I really do appreciate the commanders</v>
+
+00:32:02.130 --> 00:32:14.890
+<v Mark Rosewater>there. And as somebody who designs for the game, I spend a lot of time caring about commander. I know I know way more about Commander than I should for the amount of times I've played commander, which is a handful, but not a lot. Mostly on camera,</v>
+
+00:32:16.340 --> 00:32:46.570
+<v Mark Rosewater>but I commander is a really cool format. It does have a lot of very positive things. And the reason that I talk about it or I bring it up or anything is mostly because I do care about the format, you know, and I do a lot of people talk to me and that's a lot of where this came from was just conversations that I have with people. Almost everything on my list was because you, the audience said, hey, I would like to see this, that that's why I'm talking about it. My goal here is really not to, I'm not trying to</v>
+
+00:32:46.660 --> 00:33:16.710
+<v Mark Rosewater>ruffle feathers or upset anybody. I'm just trying to give my vantage point. That's really the whole point of these two podcasts. So I have great respect for the Rules Committee. I think they do an awesome job. I think they, you know, being someone who has, you know, has overseen other stuff, it is a thankless task. It is very, very hard to do. And so hats off to them. I think they, they do a great job and me talking through is not, is not trying to disperse them in any way. I have great respect for them.</v>
+
+00:33:16.790 --> 00:33:30.220
+<v Mark Rosewater>I'm just trying to give my vantage point, which is a different vantage point that that is all. So anyway, I'm now at work so we all know that means and this is and my drive to work. So instead of talking Magic, it's time for me to be making Magic. Thanks for listening guys, talk to you next time.</v>

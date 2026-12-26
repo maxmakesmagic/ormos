@@ -221,13 +221,11 @@ Until then, may you have fun playing with goodies from *Magic*'s past.
 
 ##### #749: Jimmy Wong & Josh Lee Kwai
 
-##### #749: Jimmy Wong & Josh Lee Kwai
-
 32:50
 
 In this podcast, I talk with Jimmy and Josh, hosts of *The Command Zone* and *Game Knights*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork749_joshandjimmy_Hw82oSud.mp3)
+[Listen and read the transcript](/podcasts/58786d772bb1c30973437d4ec1af93bf64d1b89a9d61c7aa7870e548e2f7306e) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork749_joshandjimmy_Hw82oSud.mp3)
 
   
 
@@ -235,12 +233,10 @@ In this podcast, I talk with Jimmy and Josh, hosts of *The Command Zone* and *Ga
 
 ##### #750: Skaff Elias
 
-##### #750: Skaff Elias
-
 This week's podcast is an interview with Skaff Elias, one of the original playtesters and a longtime Wizards employee.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork750_skaffelias_j12SdP20.mp3)
+[Listen and read the transcript](/podcasts/6e009c2422794e5d050804f38bd2d3bfc86a0dffa103311d5c6f5b314f6b186a) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork750_skaffelias_j12SdP20.mp3)
 
-*   [**Episode 748**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork748_blakerasmussen_gs62Yhs0.mp3) Blake Rasmussen
-*   [**Episode 747**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork747_dawnmurin_6Ydsn28H.mp3) Dawn Murin
-*   [**Episode 746**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork746_briantinsman_7Hdu82ju.mp3) Brian Tinsman
+*   [**Episode 748**](/podcasts/1492f9a48dfb2c63842b870edf58db7f631ffb295886826a9798aa50ca838d34) Blake Rasmussen · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork748_blakerasmussen_gs62Yhs0.mp3)
+*   [**Episode 747**](/podcasts/8f042b77f9cb18b652f3cedd422c08d305cfa2442cadcc2c1fe32aca71028226) Dawn Murin · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork747_dawnmurin_6Ydsn28H.mp3)
+*   [**Episode 746**](/podcasts/d1cc3930a2d53a8fd4b88357bb0252769e96f712ef71856b5d99a2c2df2267ad) Brian Tinsman · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork746_briantinsman_7Hdu82ju.mp3)

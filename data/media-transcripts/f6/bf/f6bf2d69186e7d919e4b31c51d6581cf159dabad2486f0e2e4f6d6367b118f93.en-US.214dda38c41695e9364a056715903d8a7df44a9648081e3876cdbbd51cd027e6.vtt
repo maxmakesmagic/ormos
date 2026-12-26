@@ -1,0 +1,379 @@
+WEBVTT
+
+00:00:00.990 --> 00:00:17.280
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK, so I'm using my at home time to interview people. And today I have Brady Bell, senior director of game design at Wizards of the Coast. So, hey, Brady.</v>
+
+00:00:17.670 --> 00:00:19.450
+<v Brady Bell>Hello, hello. Thanks for having me.</v>
+
+00:00:19.610 --> 00:00:30.420
+<v Mark Rosewater>So one of the things that I've been having fun interviewing people that are sort of not designers per se is I want the audience to understand that there's a lot that goes into making Magic beyond just the making of it.</v>
+
+00:00:30.510 --> 00:00:36.440
+<v Mark Rosewater>So I talk about the product a lot. So today we're going to talk about process and people.</v>
+
+00:00:39.100 --> 00:00:43.450
+<v Brady Bell>My favorite topic? Processing people. The magic behind the magic, yes.</v>
+
+00:00:43.520 --> 00:01:01.790
+<v Mark Rosewater>Well, and, and I mean, I think what the reason your job is so important is that there's all these designers that you have to make sure have everything they need. And you know, like you would, I worked to figure out who's on what team. Like there's a lot of work that put on from your end of like making sure that we have what we need and the people have what they need.</v>
+
+00:01:03.030 --> 00:01:34.090
+<v Brady Bell>Yeah, it's, it's kind of the fun part. My, my role is kind of like an air traffic controller for Magic. The so the I, I think I have the best job in the building, except maybe for you the, you know, I get to touch every product we make and all the people who make it. So it's kind of the best peanut butter and chocolate of, of having how Magic comes to be. All of it. I get to touch in a way that is super light and super fun, but I'm also not responsible for the hard part that you have and everyone else has that actually executes and makes sure every single one of the cards</v>
+
+00:01:34.170 --> 00:01:59.220
+<v Brady Bell>delightful and balanced and fun. I get to wave off long before those decisions have to be made. I get to share my stupid ideas with you and you humor me, but I get to work with all the wonderful, talented people we have and try to orchestrate the right people at the right times for the right sets to make sure we're we're, we're doing our best to put the most delightful magic in people's hands. Like what? What could be better than that job, right?</v>
+
+00:01:59.410 --> 00:02:04.970
+<v Mark Rosewater>OK, so I want to give people some sense of scope. Now obviously we're talking about the future, so we're not gonna mention specifics</v>
+
+00:02:05.050 --> 00:02:11.690
+<v Mark Rosewater>that how many Magic sets as of right now are in some form of design.</v>
+
+00:02:12.140 --> 00:02:14.510
+<v Brady Bell>Oh, that's a great question here, putting me on the spot.</v>
+
+00:02:14.700 --> 00:02:21.700
+<v Mark Rosewater>I mean rough roughly. I know you getting exact number will be hard but like to give the audience some idea because the numbers higher than the audience thinks. I know that.</v>
+
+00:02:22.080 --> 00:02:23.810
+<v Brady Bell>Yeah, I would say</v>
+
+00:02:24.560 --> 00:02:41.450
+<v Brady Bell>all large booster sets we'll probably actively working on close to 10. I would say our our in development, in flight at some stage of development right now with dedicated teams creating content. There are probably 10 large sets right now in production.</v>
+
+00:02:41.520 --> 00:02:43.370
+<v Mark Rosewater>OK, but how about supplemental sets</v>
+
+00:02:45.120 --> 00:02:55.150
+<v Mark Rosewater>like everything being designed? I'm not talking just about the the main things. Somebody, there's a team, they're designing it. It's it's magic product being made, any kind of magic.</v>
+
+00:02:55.160 --> 00:03:15.100
+<v Brady Bell>Product easily over two dozen of various sizes. You can get up over 30 probably when you get down into smaller secret Lair offerings. Things we're doing for charity, things we're doing specifically that are digital only you can, you can easily get over 30. Things that we're trying to 30 balls we're trying to juggle at any one time</v>
+
+00:03:15.180 --> 00:03:16.560
+<v Brady Bell>make awesome magic stuff.</v>
+
+00:03:17.340 --> 00:03:19.660
+<v Mark Rosewater>And from a process standpoint,</v>
+
+00:03:21.230 --> 00:03:26.670
+<v Mark Rosewater>how long? I mean like what is the longest in magic product can take and what's the shortest the magic product can take?</v>
+
+00:03:27.660 --> 00:03:58.240
+<v Brady Bell>V So let's start with the last one the the shortest we would put something together for is probably going to be in the Secret Lair category and the mileage will vary widely reverses, you know, if we're trying to hey, is there any original content? Are we doing new designs in this or not? But let let's take the most extreme example of something that we're just going to be trying to match really, really good reprints people are looking for with a specific IP, whether that's ours or universes. Beyond that, that would be,</v>
+
+00:03:58.370 --> 00:04:09.350
+<v Brady Bell>you know, probably soup the nuts. Nine months is probably the fastest something is going to is going to go through the machine that that is us. And then on the other end,</v>
+
+00:04:10.560 --> 00:04:40.970
+<v Brady Bell>boy, I would say there are things we would start talking about in real detail probably 4 years before it's actually gonna be in a player's hands. I mean, Mark, you and I in the past week have probably had three real, largely deep conversations about a set that people aren't going to be able to play for more than three years from now. That that's, that's how we're in front, in front of the trains. We need to be to be making smart decisions around people and being aligned on what we're aiming at for</v>
+
+00:04:41.060 --> 00:04:42.400
+<v Brady Bell>for a given product.</v>
+
+00:04:42.730 --> 00:04:44.880
+<v Mark Rosewater>OK, so let's say you're putting together a team.</v>
+
+00:04:46.320 --> 00:04:50.130
+<v Mark Rosewater>What are the qualities you look for when you're trying to assemble a design team?</v>
+
+00:04:50.530 --> 00:04:51.240
+<v Brady Bell>Ohh, boy.</v>
+
+00:04:52.850 --> 00:05:14.290
+<v Brady Bell>So let's see, let's let's take a, let's say it's going to be a standard legal set. You and I will start planning very, very early about having the right combination of people that are going to be operating an initial design or what we refer to as exploratory and, and initial and vision design. Excuse me, exploratory and vision design.</v>
+
+00:05:14.920 --> 00:05:32.690
+<v Brady Bell>So we're going to want to check the right boxes there. We wanna make sure we have the right designers who are in there, who aren't. They're not handcuffing themselves. They're not closing off doors in their brain in terms of is this something we're going to be able to execute on? What type of impact is this going to have on standard?</v>
+
+00:05:33.920 --> 00:06:03.840
+<v Brady Bell>They're much more focused on having people early on in the process who are just trying to understand the creative of the set to make sure something you're always driving home or what are the trips, what are people going to expect here and what does that mean inside of Magic? And then taking that, whether it's through theme or individual card or mechanical exploration, just try to find fun and interesting gameplay interactions. Absent largely absent of is this something we really feel like</v>
+
+00:06:03.930 --> 00:06:34.870
+<v Brady Bell>you can execute on downstream at the end. And every single month a a set goes along, we will be fine tuning adjustments, bringing different, different people in who have different skill sets and pulling other people off so they can focus on new unique things that they over deliver on. And so there's a real delicate balance of how a bill becomes a law or how we turn a puppet into a real boy by the end of the day that requires, you know, month to month</v>
+
+00:06:34.950 --> 00:06:42.360
+<v Brady Bell>sort of slight adjustments in terms of people, personalities and talents to to make a Magic set real at the end of the.</v>
+
+00:06:42.370 --> 00:07:05.430
+<v Mark Rosewater>Day so I want to jump in here. Two things I want to explain and then I want to walk through an actual vision design to show people how this works. The first thing is something that's really important that's underlying what you're saying, but I just want to say bluntly is different people have different skills that that there's not a uniform designer. Different designers do different things and part of your job is who are the best</v>
+
+00:07:05.500 --> 00:07:08.670
+<v Mark Rosewater>designers with the skills they have at this portion of the design.</v>
+
+00:07:09.870 --> 00:07:11.390
+<v Brady Bell>Yeah, That, that, that's right. That's</v>
+
+00:07:12.110 --> 00:07:42.150
+<v Brady Bell>the game that you and all the designers who work with you are making is 1 game. The game I play, it has more to do with the people who are making the game. So I'm, I'm trying to put the, you know, use a baseball analogy. I'm trying to make sure we have the right person playing first base and the right person playing shortstop at the right time for the given situation. What inning are we in? What is the score of this game? What is the opponent doing? These are all the things that I'm looking at just from a people level</v>
+
+00:07:42.260 --> 00:08:08.080
+<v Brady Bell>to make sure I'm setting all of our leads up for success by giving them the right card designer at the right time, the right person to come in and focus on a given environment, right? We have different people who are going to really over index and really help us shape limited versus the right people to come in who really want to nail down our constructed shots and feathering all of those things together is is sort of the people game that that that I get to play.</v>
+
+00:08:08.890 --> 00:08:31.660
+<v Mark Rosewater>And the second thing that you said that I want to reinforce here is it's an evolving thing that you know, we're talking, I'm gonna talk about a exploratory and vision in a second, but it's not as if it's just one thing. It's an evolving thing. People might be there for the first month, but not be for the second month. The team even in we're just talking exploratory, just talking vision. It can change over time.</v>
+
+00:08:32.500 --> 00:09:03.030
+<v Brady Bell>Yeah, absolutely. And it can change for a number of reasons. It can change because we're making adjustments. We're coming up with better ideas, right. Better ideas always come up as we're making something and we want to take advantage of of every single one of those. It can vary a little bit by who is actually a vision or a set lead on something and the amount of support they need or how they like to operate. So you can take on go off on one little tangent here. So</v>
+
+00:09:03.190 --> 00:09:16.560
+<v Brady Bell>can take Dave Humpherys as an example. Dave very much likes having a consistent team that sort of checks all the boxes in terms of the contribution he needs that the right people to.</v>
+
+00:09:16.630 --> 00:09:25.400
+<v Mark Rosewater>Go ahead. Just a gentleman. Dave Humpherys tends to lead set design just for the audience understands He he's he's one of our top set designers, right. So he he's a set designer late. OK.</v>
+
+00:09:25.570 --> 00:09:33.880
+<v Brady Bell>Yeah, that's right. So, so on. But then set design. Dave Humpherys largely likes a consistent set team of the right mix of personalities</v>
+
+00:09:33.970 --> 00:09:51.830
+<v Brady Bell>and talents to develop his sets versus Adam Prozac, for example, and another set lead. Adam really, really appreciates having a constant rotation of new perspective, new designers, new thoughts coming on to his teams when he's leading us at it, sort of.</v>
+
+00:09:52.560 --> 00:10:21.440
+<v Brady Bell>He uses it to sanity check his own perceptions and to make sure he doesn't have any blind spots on things. So it varies wildly depending on the set lead that their experience, their personalities. The same is probably true insight of vision design, but I think everybody probably knows most of vision design is is led by yourself. And there's pretty consistent pieces you like as well that the struggle is trying to have enough of them available available for you when when you like them.</v>
+
+00:10:21.450 --> 00:10:22.610
+<v Mark Rosewater>That's right. Another</v>
+
+00:10:22.680 --> 00:10:43.700
+<v Mark Rosewater>knowing that the, I mean, the reason I talked earlier about how many sets are going on at once is another big challenge which you have to deal with is it's not like every set gets some maximize what it wants in some level like those people and each person can only work on so many sets. So maybe I'd love to have Person X on my set, but they're working on three other sets so I can't have them on my set.</v>
+
+00:10:44.370 --> 00:11:09.740
+<v Brady Bell>Yeah, that's, that is the continual struggle that we have. And you know, as, as you would expect, the all of our best people are in very high demand, right. And so they're even in high demand beyond the Magic products that we're making, we make other products that Wizards of the Coast who often want our input, our assessment of things. And so balancing that, prioritizing, you know,</v>
+
+00:11:10.510 --> 00:11:32.690
+<v Brady Bell>what is going to make the largest impact to Magic in different formats for different players segments. It's a lot of plates to spin, but we have grown so much. I think we've done a pretty good job of trying to keep pace and, and keeping our eye on the ball to, to, to give us specifically all of our needs, all the pieces they need to, to make the wonderful soup again and again that it's Magic.</v>
+
+00:11:32.750 --> 00:11:41.400
+<v Mark Rosewater>It's funny, I was going to use a plate spinning metaphor, but you beat me to it. There is one of the things that's interesting. There's so much stuff going on. There's a lot of trying to keep</v>
+
+00:11:41.470 --> 00:12:04.800
+<v Mark Rosewater>all these things happening and they interrelate to one another. It's not as if these exist in a vacuum. Things we do in one set will affect another set and who like. Another thing that you plan, for example, is let's say 2 sets care about each other. We'll make sure to put one person on both teams so that there's someone watching both of them at the same time. There's a lot of nuance to to sort of who's on what team.</v>
+
+00:12:05.180 --> 00:12:11.490
+<v Brady Bell>Yeah, they're, they're, they're definitely is. And that's what I refer to as sort of the through line. And that is to make sure we</v>
+
+00:12:11.580 --> 00:12:36.480
+<v Brady Bell>they have good continuity in sort of thought and subtleties as as a set goes along from exploratory design into vision design into set design. And then, you know, landing the plane and play design is to make sure we have a through line as teams rotate. Somebody is always there who knows why we made a given decision 10 months earlier can can save us a lot of trouble.</v>
+
+00:12:37.820 --> 00:12:39.100
+<v Brady Bell>Yeah, that, that's definitely a big.</v>
+
+00:12:39.110 --> 00:13:08.030
+<v Mark Rosewater>Part so I'm gonna walk us through an example to sort of talk about I'm I'm gonna because streets of new Coopenna is the stuff that's coming out right now I'm going to use that as a sample just cause to be contemporary with what's going on right now and talk a little bit about the challenges of choosing an exploratory team or choosing a vision design team. OK, so this particular set, Mark Gotley was the person that came up with kind of the, the concept of what the world wanted to be. We had this very loose.</v>
+
+00:13:08.110 --> 00:13:33.800
+<v Mark Rosewater>They have demon mobsters. And then Mark in the meeting and I, I did an article where I literally posted his e-mail in the middle of the meeting. Mark has this idea. He emails it to Ken Troop and it became the foundation of what this that was. So when you and I were talking like, who should be leading the vision of this team? I'm like, Mark should be leading. It's his idea. We want Mark doing. I mean you, you agree with me 100% but like it was very clear we wanted him leading this.</v>
+
+00:13:36.210 --> 00:13:44.360
+<v Mark Rosewater>But one of the challenges for example, so Mark Gottlieb has led a few other sets. He and I Co LED gate crashed together.</v>
+
+00:13:45.880 --> 00:13:46.720
+<v Mark Rosewater>Mark led</v>
+
+00:13:49.240 --> 00:14:12.830
+<v Mark Rosewater>Mirrodin besieged, I believe was the first that he led. He he led a bunch of different Magic sets. But one of Mark's strengths, like Mark, to me, his greatest strength is he's the best top down guy We got. Like he's really, really good of taking something that's median flavorful and just finding ways to to seep that flavor into the set in a way that's like just darling and lovable.</v>
+
+00:14:14.220 --> 00:14:44.100
+<v Brady Bell>Yeah, Mark, Mark is the the The Dirty secret is Mark Gottlieb is my favorite Magic designer because of the things he focuses on specifically. He is he is just absolute world class at sort of doing top down design, as you mentioned, of taking a real resonant trope concept or idea and boiling it down into a very simple cart that that tons of different players can concept. He he makes the most smile inducing cards of of</v>
+
+00:14:44.180 --> 00:15:14.140
+<v Brady Bell>think of of any of our set leads. And what's unique there is you've you've hinted at unlike other designers Mark Gottlieb for that set specifically for streets of new Coopenna because it was his original idea. He was Someone Like You said Mark should lead vision design. And what I know about Mark Gotley is he can also continue leading sort of some portion of set design to make sure this set is going to resonate. And as</v>
+
+00:15:14.220 --> 00:15:22.560
+<v Brady Bell>the file starts to come together, he is still the right person to lead it through some portion of set design that's pretty unique. We don't often do.</v>
+
+00:15:22.570 --> 00:15:33.430
+<v Mark Rosewater>That right and so Mark strength very interestingly is he excels at the end of vision design and the beginning of that design. That's where his sweet spot of where he's strongest.</v>
+
+00:15:34.550 --> 00:15:43.200
+<v Brady Bell>That that that's correct. And it's, and it's very rare. That's that's that's the part that I, you know, I take for granted day-to-day, but to your point is very rare in how we make magic.</v>
+
+00:15:43.210 --> 00:16:04.980
+<v Mark Rosewater>Right, but my my point though is OK, we wanna make this set. He clearly like one of the big things about the vision is not only do I I want the person who truly has the true vision of the set to be the vision lead that that's the whole goal of vision is. I want the person who can picture what the end result is to be the people leading early on to set the bulls eyes and do all that. That was clearly Mark.</v>
+
+00:16:05.080 --> 00:16:29.010
+<v Mark Rosewater>But the interesting thing here is, and like I said, I'm not making any knock against Mark. Mark is he has certain skills in there. He's great at them. I think best in R&amp;D and certain things. But that means there's areas he's less good and that's not a strike against Mark at all. It's just people have strengths and weaknesses. I have strengths, weaknesses. I'm really good at beginning of the product. You don't want me to be leading play designer or anything, you know, so</v>
+
+00:16:30.170 --> 00:16:51.030
+<v Mark Rosewater>and so one of the things that was a challenge for this particular set was the early part, the sort of, there's a blank page and you make structure out of nothing. It's not something Mark is great at, to be, to be fair, few people here. I'm good at it, but it's not a skill that a lot of people are great. And it's a very, very weird skill set that I I have to be good at, but it's not something a lot of people are good at.</v>
+
+00:16:52.570 --> 00:16:55.740
+<v Brady Bell>Yeah, and and you weren't good at it, probably right from day one.</v>
+
+00:16:55.750 --> 00:16:56.620
+<v Mark Rosewater>Right. Ohh no, no.</v>
+
+00:16:56.630 --> 00:16:59.800
+<v Brady Bell>Doing this a long time and honed that skill that is very unique to you.</v>
+
+00:16:59.810 --> 00:17:23.100
+<v Mark Rosewater>Yes, I've I've LED 40 plus that. So it's not as if the first set out it was great at it. Like I, I right you, you work at things and you get better over time. So the challenge was streets of new competitive was I had somebody who had a great vision who I really loved, but I knew that there were some challenges. And so how we built the team was, OK, how do we support Mark in early parts of Vision so that he's supported,</v>
+
+00:17:23.280 --> 00:17:33.650
+<v Mark Rosewater>but that he has what he needs. And that meant, you know, we wanted A-Team early on that was stronger at that sort of structural aspect of of making, of making this.</v>
+
+00:17:34.690 --> 00:18:04.650
+<v Brady Bell>That that's right, all of our team composition is, is trying to make sure we have the right person at the right time, move over indexes on what a given set most needs, and then build enough scaffolding around them for where they have blind spots or things that just aren't in their wheelhouse. And that that that's that's what we do on every set month, month and on streets of new Coopenna, right. It was finding that right time through set design to sort of give Mark Gottlieb a partner as a lead</v>
+
+00:18:04.720 --> 00:18:10.540
+<v Brady Bell>and slowly hand the baton from one person to another as it goes. And that that person was was Jules Robins.</v>
+
+00:18:10.610 --> 00:18:13.200
+<v Mark Rosewater>Right. And Jules says and other of our set designers,</v>
+
+00:18:14.430 --> 00:18:35.000
+<v Mark Rosewater>so like the the the way this the so this particular set, we're like, OK, we knew that we would have to sort of give a little more support to Mark in the beginning, but Mark could handle, you know, vision and the beginning of set design. And then you transition to hand off to Joules. Joules would do set design and then probably Andrew did play design, I assume. But you know, at some point it would transition to play design.</v>
+
+00:18:35.280 --> 00:18:36.020
+<v Brady Bell>That's correct.</v>
+
+00:18:36.650 --> 00:18:44.320
+<v Mark Rosewater>Now, the interesting thing. So one of the things that's kind of neat about this and much like making Magic sets, making Magic teams has the same</v>
+
+00:18:44.390 --> 00:19:14.570
+<v Mark Rosewater>quality, which is everyone's different. So for example, exploratory for this set was different than a lot of sets. There's sometimes we start explorer. We have no idea. I mean, we have a germ of an idea, but we don't know exactly what it means. When I Coria started, it's like it's a monster set. What does that mean? Like it had a very open-ended idea where when we started this, that Mark had an idea. Like we had this concept of, you know, three color faction families. You know, like</v>
+
+00:19:14.870 --> 00:19:22.450
+<v Mark Rosewater>we started an exploratory way farther along than a lot of that starting exploratory. So that meant it was a different kind of exploratory team.</v>
+
+00:19:24.290 --> 00:19:30.280
+<v Brady Bell>Yeah. And, and one, one of the things that that allows me to do when there is, you know, in, in this example, when there's</v>
+
+00:19:31.020 --> 00:20:01.290
+<v Brady Bell>a lot of meat already on the bone versus, you know, other sets that are much more of a blank slate. We're also able to adjust things in terms of the caliber or experience level of the designers that we would put on that kind of team, their specific areas of focus. And the one that gives you the most crazy that I do, the amount of time we will spend in the given phase if we already have a lot of questions answered, That's when I'm not your best friend. And and I'm and I'm trying to sort of condense some of those time frames.</v>
+
+00:20:01.360 --> 00:20:03.500
+<v Brady Bell>And free up those people for for other teams.</v>
+
+00:20:03.590 --> 00:20:18.300
+<v Mark Rosewater>Yeah, so so the audience understands like pretty will often come into me and say, do you really need three months with two months work like and my the the the general rule, whenever someone says can you take less time supposed to go? No, I I need the time I have. That's the answer. I put the gift.</v>
+
+00:20:19.640 --> 00:20:22.170
+<v Brady Bell>I tried to be a good partner. I really, really do try.</v>
+
+00:20:22.300 --> 00:20:32.010
+<v Mark Rosewater>Yeah, and and the thing hopefully people understand, I mean pretty and I get along great and and the end goal of anything is we're trying to make the best product in trying to have the best team. And</v>
+
+00:20:32.760 --> 00:20:45.390
+<v Mark Rosewater>you know, part of the thing that we're trying to do and making anything is figure out what we need. Like exploratory for streets into was a lot different than exploratory from Neon Genesis, you know, Neon Dynasty or</v>
+
+00:20:46.870 --> 00:21:04.120
+<v Mark Rosewater>even Crimson Bowl. I mean, each set has its own kind of requirements of how you have to put it together. OK, So the interesting thing about this, that was one of the things that we did very early on is Mark and I came to an agreement that we would model this set after contact here.</v>
+
+00:21:04.880 --> 00:21:34.710
+<v Mark Rosewater>Um, cause concerted care was a three color faction set. It was wedge and not arcs, but you know, it was, it was similar in structure and that one of the things we did, and we don't always do this. This is not how all Magic sets work. Every Magic sets unique. We realize that there was a structure that existed that Mark could map off to start with. And that was very, very helpful for Mark because Mark is great once he has the structure, but the making of the structure is is complicated.</v>
+
+00:21:34.830 --> 00:21:39.470
+<v Mark Rosewater>And so him and I agreeing on the structure really let him sort of take off envision.</v>
+
+00:21:40.640 --> 00:22:10.970
+<v Brady Bell>Yeah, it it sure did. So you know, we kind of refer to that as, you know, you know, building on the bones of something we know works, something we know players really, really like. I would love nothing more if we had the ability to do that every time. It is surprisingly very, very rare when we're able to take an existing file and go, OK, here's our foundation now let's take our new ideas to creative of this and we will just build a top list and it'll work out fine. Magic is so,</v>
+
+00:22:11.070 --> 00:22:20.470
+<v Brady Bell>so complex and every set ends up being so, so unique that it's really, really rare when we're able to do what we did on streets of New Coopenna.</v>
+
+00:22:21.420 --> 00:22:28.750
+<v Mark Rosewater>Yeah, and like I said it, one of the interesting things on every set is each set is unique that we're talking streets in your pen about</v>
+
+00:22:29.420 --> 00:22:55.500
+<v Mark Rosewater>if we talked about, you know, Nian dynasty, that was just a completely different set of criteria, different needs had a different team, you know, and that it's cool on set by Sat, we sort of figure out what does this product need? What does this team need? What what people do we need? And one of the things that you're really strong at that I appreciate is kind of knowing what the right mix of skills is so that like you're putting together a team that will have all the component pieces we need.</v>
+
+00:22:56.680 --> 00:23:07.110
+<v Brady Bell>Yeah, you know, it's the it's the the secret is my job is actually really easy if I listen to our super smart, super talented leads. So</v>
+
+00:23:08.920 --> 00:23:38.590
+<v Brady Bell>Dave Humpherys, it's also use let's use Neocom Agawa as an example since that that just came out and and everybody seems to have really, really enjoyed it and it's one of the better recent examples of both creative and game design just blending together beautifully to deliver just a wonderful experience. OK, it it, it would suggest that we just made no mistakes and start to finish, we have the right people at the right time throughout. I will tell you 3 months into</v>
+
+00:23:38.810 --> 00:24:09.100
+<v Brady Bell>set design, like I think vision design was, was really strong. I was, I was a wallflower on a lot of early exploratory meetings you were having and, and through vision design. Three months into set design, I remember specifically having a conversation with Dave Humpherys who said, I just don't see it. I'm just not resonating and connecting with the conflict of, you know, modernity and you know, or whatever to it as and that was</v>
+
+00:24:09.170 --> 00:24:39.130
+<v Brady Bell>sort of a stopping point to go like, OK, let's let's regather all of the people who have been shepherding this to this point, even outside of game design and creative and world building. And can we align on this and and get our heads wrapped around it to where Dave is going? OK, I got it. Now I know how to build my set around those core principles and worked to to great effect. But it's just the highlight. You know, the best end result doesn't always doesn't always map to our</v>
+
+00:24:39.220 --> 00:24:41.340
+<v Brady Bell>our best execution day by day.</v>
+
+00:24:41.510 --> 00:24:50.440
+<v Mark Rosewater>And you bring up an interesting day. For example, as a set lead likes to be on the entire vision design team. So, for example,</v>
+
+00:24:52.240 --> 00:25:22.500
+<v Mark Rosewater>like Neon Dynasty I Korea were the spark. There have been a bunch of different teams that I I did the initial design and I handed off to Dave and Dave was with me in in, in on the vision team. And that is how Dave's most comfortable because Dave really enjoys during the, you know, the molding process early on to be able to hey, make comments or, or, you know, I always when I'm working with Dave, I, he gets very interesting insight because he understands down the stream really</v>
+
+00:25:22.570 --> 00:25:33.930
+<v Mark Rosewater>well. And so he will help me form and make sure that he's like, he's asking the questions that allow me and my team, of which he's part of to make the right decision. So we enable what we need to do down down Rd.</v>
+
+00:25:35.240 --> 00:25:49.930
+<v Brady Bell>It's a, it's a great example that I use with our sort of mid level or less experienced set leads who are we're, we're we're trying to grow and we're getting more opportunities. I hold up that as an example right of of hey,</v>
+
+00:25:50.680 --> 00:26:20.640
+<v Brady Bell>I would love to have you depart of the vision team. But what they what they struggle with is what Dave doesn't struggle with. And Dave will be part of every vision team. He's going to leave the set, but he's he, he won't be a throttle as any, as any vision team. He's not going to try to close off any part of of what's going on during vision design because he knows he has to execute on this. And some of these ideas seem wacky or crazy or how could I possibly possibly make that work? Unlimited Dave</v>
+
+00:26:20.820 --> 00:26:50.890
+<v Brady Bell>very deftly sort of help give feedback to guide to kind of keep things and arrange that he knows he will be able to execute on to to to lightful cards. Other designers without a lot of reps don't know how to do that quite quite as delicately. And so that could be disruptive right to the actual purpose of what vision design is. So we have a lot of examples of things we'd like to get to. We wish every single designer had the capability to do,</v>
+
+00:26:50.980 --> 00:27:03.820
+<v Brady Bell>but the truth is, every single one of them's unique, and so learning the dance of where to plug them in and how to guide them and keep them focused on the right things is something both you and I, you know, deal with it coming from different.</v>
+
+00:27:03.830 --> 00:27:21.120
+<v Mark Rosewater>Angles and just an example, so vision design is traditionally 4 months long day, for example, would be on four months of vision design, but other designers might be on one month or two months. Like it really does depend on how they function, where it's most useful to plug them in. And that</v>
+
+00:27:21.190 --> 00:27:51.330
+<v Mark Rosewater>Dave is very interesting in that he wants to be there from the very beginning, but that is not true. That's not how some set designers work. And that one of the things that's really interesting that I try to communicate to my vision designers is it matters who you're handing the set off to. I will design the set differently if I'm giving it to Dave or to Eric or to Yanni or to Jewels or to Adam, you're like depending on who I'm making this at for I will make the set differently because I'm trying to make sure that I'm making the tools that that designer</v>
+
+00:27:51.400 --> 00:27:53.530
+<v Mark Rosewater>and the way they work will make the best at.</v>
+
+00:27:54.530 --> 00:28:25.480
+<v Brady Bell>Yeah, there, there there's no shortage of people who inside the building who probably wish this could be a very much a cookie cutter operation, right? It's just something that we could scale and we could put anybody on. It's about the right people for the the right number of people for the right amount of time. And you couldn't be further from the truth and and what it actually takes to make to make Magic work right there. There's a reason why individual cards, you know, resonate with our players, why it feels so good, why this one means so much to an individual.</v>
+
+00:28:25.610 --> 00:28:50.160
+<v Brady Bell>And it's because everything we do is super, super bespoke and hand rolled. And we argue and we fought a lot about what we're doing card by card, color by color, format by format to make sure we're we're, we are doing our absolute best. And we don't always succeed, but we're always doing our absolute best to give every single player type cards that they can fall in love with and keep playing this game we love so much.</v>
+
+00:28:50.350 --> 00:28:55.650
+<v Mark Rosewater>And so just, I mean, like I said, my whole, my whole for the take away from the audience today is I spent</v>
+
+00:28:55.720 --> 00:29:14.290
+<v Mark Rosewater>a lot of time talking about the the the mechanics and the the the little making of the SAT. But the making of the team that makes the set has just as much nuance, just as much like there's just as much craft in making the team that makes the set as the making of the set itself.</v>
+
+00:29:15.150 --> 00:29:34.800
+<v Brady Bell>Yeah, people crafting. It's, it's it it. Fortunately, it's a really, really fun part and challenge for me. And I get to, you know, contribute. Like I said, all my bad ideas, all my bad card submissions. Everybody does a really nice job of humoring me and then dismissing my terrible ideas and not letting it turn into a card. Works out great.</v>
+
+00:29:34.970 --> 00:29:44.880
+<v Mark Rosewater>And so one of the things before we wrap up here, because I can see my desk, so we're not too far from work. I do want to say, Brady, that I've worked with a lot of managers. I've been at Wizards forever and</v>
+
+00:29:45.110 --> 00:30:05.830
+<v Mark Rosewater>you are my favorite manager. The, the, the thing that I love about you is you have such a passion for people like, like you look at every, every person and you always see like what, where does this person shine? What are they best at? And you are so good at figuring out how to like maximize everybody. Like that's the thing that I really enjoy working with you is</v>
+
+00:30:07.200 --> 00:30:07.470
+<v Mark Rosewater>like,</v>
+
+00:30:08.200 --> 00:30:33.080
+<v Mark Rosewater>I don't have to worry so much. You're gonna, I mean, I do you and I talk a lot, but you're gonna give me a good team. I know that I'm always get something's gonna help me make what I need to make. And, and the other thing that we even get into, like we have to train people and like part of making teams is this person doesn't have experience, but we need them to get experience and make sure that there's enough experience so this person can learn. But I have enough people that can get the work done if the person learning isn't quite up to speed yet. Stuff like that.</v>
+
+00:30:33.820 --> 00:31:03.390
+<v Brady Bell>Yeah, it, it, it, it, it certainly is tricky. But the, the, the real truth of it is that I get to spend all of my days working with people like yourself and Aaron Forsythe and all, all, all of our set leads and all of our individual designers. Folks who have been doing it for 20 plus years and folks who are brand new have been playing the game for a long time, but they're now just learning what it takes to actually make Magic cards. The mix of those experience levels and perspectives</v>
+
+00:31:03.790 --> 00:31:24.820
+<v Brady Bell>and attitudes and desires is, you know what? What a joy. I get the fun part because I get to work with all of you people who are smarter and more talented than I could ever hope to be, that I just get to hold on to your, hold on to your capes and and and try to help everybody in the best way I can. So yeah, and and and works pretty well for magic, so it's great.</v>
+
+00:31:25.310 --> 00:31:36.060
+<v Mark Rosewater>So anyway, I need to wrap this up. I do want to mention, by the way, that I talked in the beginning about processing people and we spent the whole time talking about people. So there's a whole other part of your process of scheduling all the stuff we even get into</v>
+
+00:31:36.270 --> 00:31:48.320
+<v Mark Rosewater>just so people are aware that not only are you balancing all the people and all the teams, but you know, there's infinite schedule. There's a lot of process stuff we didn't get into. So your job is very complicated and I didn't get into half the job so.</v>
+
+00:31:48.590 --> 00:31:52.800
+<v Brady Bell>We'll we'll come back and we'll do it again soon and talk about what everything we missed.</v>
+
+00:31:53.390 --> 00:32:04.180
+<v Mark Rosewater>Anyway guys, I can see my desk so we all know what that means. That means it's the end of my drive to work, so instead of talking Magic, it's time for me to be making Magic. I want to thank you Brady for being with us. This was so much fun.</v>
+
+00:32:04.510 --> 00:32:06.250
+<v Brady Bell>Thank you for having me. Thanks everybody.</v>
+
+00:32:06.320 --> 00:32:06.700
+<v Brady Bell>You're playing.</v>
+
+00:32:06.710 --> 00:32:10.390
+<v Mark Rosewater>Magic and all you I will see you next time. Bye bye.</v>

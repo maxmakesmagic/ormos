@@ -1,0 +1,346 @@
+WEBVTT
+
+00:00:00.950 --> 00:00:30.380
+<v Mark Rosewater>I'm pulling out of my driveway, actually pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK, let me explain what's going on, why I'm actually driving to work. So we finally have shifted from and at home to a hybrid. So we are going to be at home I think on Mondays and Fridays always for now and be in the office on Tuesdays and Thursdays for now. And then Wednesdays varies from from week to week. So we're kind of in the office</v>
+
+00:00:30.450 --> 00:00:53.610
+<v Mark Rosewater>2 1/2 days a week. But what that means for all of you is I'm actually driving to work at least two times a week. So my current plan is I will do some actual drive to works while I'm driving to work. But because I'm not driving enough and I know the interviews have been kind of popular, I think what I want to try to do is</v>
+
+00:00:54.810 --> 00:01:05.480
+<v Mark Rosewater>do my non interviews as my drive to works and my interviews as my, you know, drive from work from home. It's my current plan. But anyway, well, we shall see.</v>
+
+00:01:06.750 --> 00:01:37.280
+<v Mark Rosewater>But for now, for now, at least a couple days a week, I am in fact driving to work. So I will talk, I will do drive to work. We'll drive to work as it was meant to be. OK, so today I want to talk about card frames. So I want to talk a little bit about when and how and why we do card frames and then just talk about some stories of ones we've done, why we did them. So basically when the game began back in alpha, you know, yes, Premier Force,</v>
+
+00:01:37.350 --> 00:01:42.050
+<v Mark Rosewater>the 1st art director and Chris Rush, who's in charge of graphic design, initially</v>
+
+00:01:43.270 --> 00:02:13.440
+<v Mark Rosewater>decided that, you know, they figured out what a Magic heart would look like. And for quite awhile, I mean, there were little tiny tweaks here and there, but pretty much that's what a Magic card looked like. Now, obviously there have been a couple sort of changes to the base frame. In 8th edition, we made a change in M15, we made a second change. So there have been small changes to sort of the general look of the general frame. That's not really what I'm talking about today.</v>
+
+00:02:13.540 --> 00:02:27.100
+<v Mark Rosewater>When I'm talking about today is when we choose to make a frame that doesn't look like a normal Magic frame because there are game design reasons for it, that there's a reason we need to make a different frame. Now,</v>
+
+00:02:27.930 --> 00:02:49.900
+<v Mark Rosewater>I don't know if I have time to talk. I mean, there is a lot of like external frames, bonus frames, masterpieces, you know, there's a lot of frames for fun. Not really my topic today. My topic today is when we choose to make frames that are different for functionality reasons. OK, So what I believe is the very first sort of major frame change</v>
+
+00:02:50.960 --> 00:02:53.170
+<v Mark Rosewater>happen back in Invasion.</v>
+
+00:02:54.350 --> 00:02:56.990
+<v Mark Rosewater>So the, the quick version of the story was</v>
+
+00:02:58.850 --> 00:03:27.990
+<v Mark Rosewater>I'm I'm I'm unglued came out that that that I guess if you really want to say the very first frame change was an unglued. We had a card called BFM for big furry monster, and it was a card so big that it didn't fit on one card and so it had to have two cards. So I guess when you get right down to it, unglued the wacky, you know, the wacky. That was the first one that said, OK, I have a cool thing to do mechanically and I'm going to change the way the Magic cards</v>
+
+00:03:28.060 --> 00:03:29.840
+<v Mark Rosewater>look to accomplish this.</v>
+
+00:03:31.300 --> 00:04:01.830
+<v Mark Rosewater>And you know, I, I, it's so anyway, what happens is we I make that an unglued one, very popular. So in unglued 2, it's that that never ended up coming out. I decided to make the reverse of it. And so instead of having one card so big that two, it takes 2 cards to make it. What if cards were small so two cars could fit on one card was the idea. That was my sort of the visually the opposite. So that set got put on. Hey, this never got made, but I really thought the cards, the little split cards were really cool.</v>
+
+00:04:01.930 --> 00:04:34.140
+<v Mark Rosewater>And So what happened was when I was working on Invasion with Bill Rose and Mike Elliott, Bill, Bill was the lead of the set, the lead designer. I went to Bill and I said, Hey, Bill, we're making a multicolor sad. I had this really cool mechanic that I think would compliment it because my suggestion was the split cards are two allied color. So it's a red card and green card. Bill really thought of the cool idea and put it in the file. And for those, for those that know it, nobody else. I think Richard liked them, but pretty much no one other than Bill and I and and Richard</v>
+
+00:04:34.250 --> 00:04:41.140
+<v Mark Rosewater>were thought they were a good idea. And there was a giant fight to make them one of the big,</v>
+
+00:04:42.400 --> 00:05:12.680
+<v Mark Rosewater>one of the big strikes against it for people was from the very beginning, I had pitched it as it's two tiny cards on the card. That is how I envisioned it for Unglued 2. And the reason I wanted to do that once again, this is sort of today's topic, is I didn't want to do it just to do it. It wasn't for novelty sake. It's like if I show you a card with two little cards on it and I say, what do you think this does? I think that the answer is, ohh, I guess I can cast</v>
+
+00:05:12.750 --> 00:05:13.300
+<v Mark Rosewater>one of them.</v>
+
+00:05:14.520 --> 00:05:43.860
+<v Mark Rosewater>And so the reason we did flip cards the way we did was we thought it was visually a very compelling way to convey something. Now, could we have done a normal looking Magic card that said, you know, here's one of two costs and if you do this cost, it's that like, could we have that maybe. And maybe, I mean, there's there's ways to have done a split card that looked like a normal Magic card. It would have been weird in the templating bit odd. But I mean, it was it was doable. Yeah, it's possible to do, but</v>
+
+00:05:43.930 --> 00:06:14.070
+<v Mark Rosewater>why, why didn't we do that? Cause the, the frame we had just did such a better job of conveying to the audience what it was. You know, I mean, I'm not saying there's not novelty. I'm not saying they didn't look cool. They did. But a big reason for our frame is not just, oh, they look cool. You know, we get constantly changing frames. Oh, this looks cool. And I mean, on some level booster fan and you know, Secret Lair is us messing around with that.</v>
+
+00:06:14.260 --> 00:06:44.340
+<v Mark Rosewater>But that's not really what I'm talking about. I'm talking about is when design goes, you know what, changing the card frame allows us to do something that either we couldn't do normally or be very hard for the audience to play. You know, can we change the frame to make something that is easier to understand? And I think split cards, like one of the interesting things was we did in fact, figure out how to put cards would look without it and they're just looked way worse and was harder to understand, You know, like it,</v>
+
+00:06:45.770 --> 00:07:03.700
+<v Mark Rosewater>it not only did you lose sort of the novelty of the look of it, but you lost the functionality of it. And that when we did it in a normal thing, like it was very hard to remember. There was a second ability because we had to put one man across on the other hand corner and the second one had to be in the pool tag and it it just didn't have it didn't carry what it did.</v>
+
+00:07:04.640 --> 00:07:05.230
+<v Mark Rosewater>Um.</v>
+
+00:07:06.590 --> 00:07:07.590
+<v Mark Rosewater>OK, so</v>
+
+00:07:09.120 --> 00:07:17.610
+<v Mark Rosewater>there are umm. Once again, my goal today is to talk about frames that we change for mechanical reasons. There are frame changes</v>
+
+00:07:19.210 --> 00:07:21.240
+<v Mark Rosewater>that we, there are friends changes. We have done</v>
+
+00:07:22.740 --> 00:07:34.970
+<v Mark Rosewater>something like, you know, like legendary creatures. We've adapted them so people can recognize it. I mean, there's a little bit of functionality so you understand the legendary creature, but they're also the little panache in making them stand out.</v>
+
+00:07:36.440 --> 00:07:57.730
+<v Mark Rosewater>OK, so the next time we did a frame I think was planeswalkers. Now planeswalkers are a little bit different. They're new car type I guess, but we needed to accomplish something and the traditional looking magic frame as you think of it just didn't work.</v>
+
+00:07:58.680 --> 00:07:59.250
+<v Mark Rosewater>Umm.</v>
+
+00:07:59.880 --> 00:08:20.630
+<v Mark Rosewater>And so we said it's well, let's optimize for what the card is. What is the card want to do? Ohh. The card wants to have a certain number of loyalty abilities. And you have to know how much loyalty takes and you have to know how much loyalty the creature has. And so a lot of the planes were like stayed true to the sort of the heart of a Magic card. The name and the mana cost are the same place.</v>
+
+00:08:22.910 --> 00:08:52.280
+<v Mark Rosewater>We had to shift around a few things that sort of make it work. But in general, you know, we did keep the general ethos, you know, the general sense of what a magic art is and making the planeswalkers. But the other big thing we did in trying to figure that out was we said, you know what? These are different. And not only are there different in sort of layout, but like in art needs like these are grandiose characters. These are our big characters. What if we did full art, full length art of the character</v>
+
+00:08:52.530 --> 00:08:56.350
+<v Mark Rosewater>you know, And so we made the frame so as see through so that you could see that.</v>
+
+00:08:56.820 --> 00:08:57.470
+<v Mark Rosewater>Um.</v>
+
+00:08:57.870 --> 00:09:15.230
+<v Mark Rosewater>And that was something where it really helped sell. So sometimes the frame is purely mechanical, and there's a lot of other planes. Walker, that was mechanical. You know, we had to convey, you know, how you got your loyalty, how you spent your loyalty, you know, and if you notice, for example, there's little arrows that sort of go up and down subtly.</v>
+
+00:09:16.470 --> 00:09:17.120
+<v Mark Rosewater>And</v>
+
+00:09:19.200 --> 00:09:26.570
+<v Mark Rosewater>but we also wanted to convey a flavor of it, like the legendary change had a little bit of can you recognize this? But also,</v>
+
+00:09:28.140 --> 00:09:37.110
+<v Mark Rosewater>you know, we wanted to sort of seem grandiose planeswalkers. We wanted to sort of show off, you know, the idea that you can show them standing up. The fullness of the character felt kind of cool and different.</v>
+
+00:09:37.970 --> 00:09:38.650
+<v Mark Rosewater>Um.</v>
+
+00:09:39.640 --> 00:09:50.210
+<v Mark Rosewater>I'm not sure these are chronological. These I haven't written down. The next big frame that I remember was tackling is the colorless frame. So the Cullis frame was</v>
+
+00:09:52.040 --> 00:10:21.300
+<v Mark Rosewater>we had done, I think it's Rise of the Eldrazi. I'm not sure, but yeah. So anyway, we had something that wasn't a color and we wanted to make them feel different. So we ended up doing this thing where like the planeswalkers, they were full frame and that was something sort of to give them a different look. We want we didn't want colors to feel like a six color. I know a lot of times there's confusion of that anyway, so we wanted the frame to look different. So we did a similar thing. We did planeswalkers where</v>
+
+00:10:21.460 --> 00:10:24.730
+<v Mark Rosewater>you can see the image through the frame to give them a little sort of different.</v>
+
+00:10:24.740 --> 00:10:26.960
+<v Mark Rosewater>Feel, um and.</v>
+
+00:10:26.970 --> 00:10:40.000
+<v Mark Rosewater>It also allows us to sort of we want to make sure that like one of the functionalities is how do you tell that this is called US versus like being off white or something and and the see through frame just made it very different.</v>
+
+00:10:40.760 --> 00:10:41.340
+<v Mark Rosewater>Um.</v>
+
+00:10:43.070 --> 00:10:45.220
+<v Mark Rosewater>Now another thing that to keep in mind is.</v>
+
+00:10:45.270 --> 00:10:45.800
+<v Mark Rosewater>Um.</v>
+
+00:10:46.750 --> 00:11:16.620
+<v Mark Rosewater>When we make a frame like, OK, so by next example is devoid, so devoid example where we wanted to convey two different things to you. The cards were colorless and matter. They were colorless and it said that cared about colorless, but at the same time they had manna in them. They're that colored man that required you to cast them. And so that was interesting. Like how do we capture the how do we capture both things? How do we say, Hey, I am colored, hey, a red that you might want to put me in a red deck because I require a red mana, but</v>
+
+00:11:16.710 --> 00:11:36.600
+<v Mark Rosewater>I'm not a normal red card on the battlefield. You know, I am a colorist thing. And so like we played around with the, the, the, the text. I'm sorry, the, the card name box was more color than the text box was. So in your hand, the part you can see in your hand was a little more colored, but on the battlefield, majority of it is more washed out, so it reads more as colors.</v>
+
+00:11:37.630 --> 00:12:07.990
+<v Mark Rosewater>OK, Next up is miracles. So miracle was an example of here's something that we need you to notice when you're drawing it, right? We need the moment you draw, you've right away understand something because there's an like you had to do something before you put in your hand. So when you drew it, you had to notice something right away. So we did a different frame. And this is an example where we're just trying to you observe something like the the point of the frame is it's not that the magic frame has normal couldn't handle miracles.</v>
+
+00:12:08.060 --> 00:12:21.220
+<v Mark Rosewater>I mean, it it was more of a we're asking you to recognize something at a time that's unnormal. You know, at that time was not a normal thing you did. So that's example of using a frame as a way to sort.</v>
+
+00:12:21.230 --> 00:12:22.720
+<v Mark Rosewater>Of umm.</v>
+
+00:12:23.530 --> 00:12:32.830
+<v Mark Rosewater>As an aide to help the players sort of recognize something that, you know, the miracles look different when you draw them, like, oh, this is a miracle that you knew right away that it was a miracle.</v>
+
+00:12:33.630 --> 00:12:34.170
+<v Mark Rosewater>Um.</v>
+
+00:12:36.060 --> 00:13:06.360
+<v Mark Rosewater>OK, uh yeah. So this list is not chronological. I'm realizing as I'm going through it next, let's flip card. So flip cards were in camps, gonna block. We had this idea of cars with two states. And the way we're going to represent tools 2 states is that you can flip them in either direction. So so there there that you, there was a card in One Direction and then 180° you flip it upside down, there's a second card. And we did the art so that if you look at one way, you see</v>
+
+00:13:06.430 --> 00:13:36.410
+<v Mark Rosewater>one thing, another way you see another thing. And the idea there was we were trying to understand how to do a dual state card. And in order to do that, we needed to sort of have two cards on one card. Now we couldn't use the split card technology because you, you need to know what was the dominant card. And so we had you literally flip it by the cold flip cards. Now that's a good example by the way, of us having a new frame, Umm, I think both flip cards and aftermath, which was mechanic and almond.</v>
+
+00:13:36.480 --> 00:14:06.510
+<v Mark Rosewater>That is a good example where we changed the card frames from a functional, functional reason. Like we change flip cards because we wanted you to have a sense of what is where. And we wanted 2 states. We changed aftermath. Aftermath for basically is good cards, but the way they worked was one of them you casts from your hand and one of them you casts from your great. So they were like, I guess a cross between split cars and flashback cards. But we wanted you to be aware in your graveyard what was castable. So we all we altered one of them so in your graveyard</v>
+
+00:14:06.580 --> 00:14:13.870
+<v Mark Rosewater>then you can rotate them so that you can see this is what casts wanted graveyard and not cause confusion. But we're both flip cards and</v>
+
+00:14:17.120 --> 00:14:42.320
+<v Mark Rosewater>that I'm a cat Aftermath cards did why? And I'll add one more to that level up with surprise that they'll draws. I at the same time we did colors cards. We did a mechanic called level up, and in it you can spend mana to raise levels and at different levels, your power toughness changes and what abilities you have change. And so we made a text box that was sort of three layered so that there was three different.</v>
+
+00:14:42.590 --> 00:14:43.100
+<v Mark Rosewater>Umm.</v>
+
+00:14:43.710 --> 00:14:44.690
+<v Mark Rosewater>Xbox for you.</v>
+
+00:14:45.440 --> 00:14:52.270
+<v Mark Rosewater>Um, Andy, the well, interesting story for second, but miracles and miracles, sorry,</v>
+
+00:14:54.000 --> 00:15:24.690
+<v Mark Rosewater>flip a flip cards and aftermath cards and level up all had an interesting problem in that they were aesthetically unpleasing to the audience that the feedback we got was, yeah, I get what you're doing. I get why you're doing this, but man, it wasn't pleasing. And even the flipcards were functionally problematic. Like one of the big problems was if I tap it in attack, well, did I tap to the right? Did I tap to the left? Which state is that card in? Because players don't uniformly tap in the same direction. So it was hard to track.</v>
+
+00:15:26.390 --> 00:15:50.020
+<v Mark Rosewater>Now, in the case of flipcards, eventually we would get to um, double faced cards where you have two different phrases, one on the front and one in the back. And even there there were, I mean, those look more like a normal frame with obviously there's a, there's a cart on the back. But even then there there is symbology and little things we do to make you recognize that it's a double face card so that you know that you flip it over.</v>
+
+00:15:50.870 --> 00:15:51.400
+<v Mark Rosewater>Ohh.</v>
+
+00:15:51.750 --> 00:16:08.570
+<v Mark Rosewater>Ohh, a quick story on level objects is a fun story here. One of the challenges in making an alternate frame is making it to the audience will use it intuitively. So one of the interesting stories about level up was I think originally when we did level up, you leveled, you went</v>
+
+00:16:09.800 --> 00:16:13.010
+<v Mark Rosewater>was it when upper? I forget which order we ended up on level up.</v>
+
+00:16:14.680 --> 00:16:34.900
+<v Mark Rosewater>I think we did originally on level up is you went up. Is that right? Or is that how we ended up doing it? I forget how we did it. We did it One Direction and the and every time people were playing, they were doing the opposite direction. So we flipped it. So the example of like you need a play test your theme so the audience can play it and sort of get a sense of how it works.</v>
+
+00:16:35.820 --> 00:16:36.360
+<v Mark Rosewater>Umm.</v>
+
+00:16:37.040 --> 00:16:39.450
+<v Mark Rosewater>OK, another example of</v>
+
+00:16:40.690 --> 00:17:10.420
+<v Mark Rosewater>I changed it, not a big change, but it like kind of like miracles was enchanting creatures in Theros Block. And we since we used them in like Kamigawa Dynasty. So what we did there is we made sort of a Nix pattern. So it was important and chanting creatures mattered and shamans mattered. We wanted to recognize when something was enchanting creature. For example, sometimes an artifact creature, we in fact there's a there's an artifact frame. And when we made color artifacts, we made color</v>
+
+00:17:10.500 --> 00:17:19.320
+<v Mark Rosewater>artifact frames. Now those look a little more like normal magic, although clearly there's a texture into understand it's an artifact that is colorless. I'm not colorist and colored</v>
+
+00:17:20.840 --> 00:17:41.370
+<v Mark Rosewater>and chairman creatures. There really was nothing like enchantments. All looked the same. So we made this frame as a reminder, as a visual tool. And like I said, when we're trying to decide whether or not to do a frame, one of the things we always ask ourselves is, is there a functional need? Can we just do a normal frame?</v>
+
+00:17:41.520 --> 00:17:41.940
+<v Mark Rosewater>Umm.</v>
+
+00:17:42.300 --> 00:17:49.020
+<v Mark Rosewater>We we tend not to do new frames for novelty purposes. We tend to do them because there's a functional reason that you need the new frame.</v>
+
+00:17:50.180 --> 00:17:50.790
+<v Mark Rosewater>Um.</v>
+
+00:17:51.140 --> 00:18:19.750
+<v Mark Rosewater>And enchanted creatures are good example and that it's something you might not notice. You care about them. You know, it's a lot easier to notice a normal enchantment because they're not sort of in the middle of combat and tapping and have, you know, equipment or auras on them. We're a level of creatures a little harder to tell that. I mean, like for example, Pharaohs had bestow creatures specifically. So anyway, that is a good example of us trying to make something to recognize who you understand it. OK, Next up, sagas.</v>
+
+00:18:20.150 --> 00:18:50.090
+<v Mark Rosewater>So sagas were interesting case where we knew we wanted to do something new. We knew that it was a different kind of thing and the functionality. So the interesting thing about that. So when we first did sagas, I think the original idea that we've come across was that it would look kind of like a board game and there would be this track that ran through the card that you would advance on. And then there would be iconography that tells you what effect it was when you hit that. So it turned out that the idea that like, I think early on we're like</v>
+
+00:18:50.170 --> 00:19:20.720
+<v Mark Rosewater>there's six or seven and, you know, on the 2nd and 3rd and 5th turn, something happened. It turned out that we needed to condense it. And basically what we learned is, look, something just needs to happen every turn. It's not worth the tab turns where nothing happens. And so the interesting thing is, so James Arnold, the person who did the frames at the time had this challenge. OK, how do we do this? But one of the things we realized that that came from the iconography version of it was sometimes we wanted to do the same effect more than once. And what we found was</v>
+
+00:19:20.790 --> 00:19:30.750
+<v Mark Rosewater>usually they those were concurrent, meaning usually if you wanted to do something, you would do them on chapters next to each other. And so the idea that</v>
+
+00:19:32.240 --> 00:20:02.510
+<v Mark Rosewater>James came up with is, well, what if we do a vertical track and then the chat, there's little chapters and it gives numbers to represent the chapter. So if you want to do the same effect on two different turns, you just put two chapters there. So chapter 1 and 2 are this effect and that allow us to like one of the things we're always worried about when making frames is you have to think about where to put the text and how to fit the text on and can the car to communicate the things that needs to communicate. And so that's a good example where, you know, James found this neat technology and.</v>
+
+00:20:02.660 --> 00:20:32.620
+<v Mark Rosewater>The other nice thing about chapters, like one of the things about sagas was we were trying to convey storytelling, right? This represented a story. You're hearing a story. And so all of that sort of a lot of the, the texture that went into it reinforced that this was a story. Now, interestingly, once he went vertical, that meant we had an interesting art decision if, OK, well, what can we do with the vertical art? And then as a separate Group, One of the things that we've come up with in Dominaria, the main side does is this concept</v>
+
+00:20:32.690 --> 00:21:02.810
+<v Mark Rosewater>of, well, what of the art on the saga represents storytelling, but rather than normal magic art, what if we, and the reason we did this originally was caused Dominaria itself was about history. So I thought it was really cool if we showed you the history of Dominaria on sagas, which is why we made sagas through the way that Dominaria themselves would lead the story. So is it staying glass or you know, it was really neat to sort of see it like through the art of the world telling stories. And then that was so compelling.</v>
+
+00:21:02.930 --> 00:21:32.690
+<v Mark Rosewater>That's just become how we do it now, right? So when we do sagas, we really look into how in the source material that we're at like Neon Dynasty can do. How did the Japanese, you know, visually tell stories when we were in Kaldheim? How did the Norse do it? You know, when? So wherever we are, we can sort of look and say, oh, well, what look at the world we're doing the inspiration from our world and like, how can we tell stories in this regard? And so it's a lot of fun. You know, that saga sometimes have been</v>
+
+00:21:33.020 --> 00:21:47.040
+<v Mark Rosewater>blueprints or have been certain styles of art or sculpture or it's just been really neat. So it's a good example where we embodied what we wanted to be and the frame change not only let us functionally do something that would be hard to do not.</v>
+
+00:21:47.110 --> 00:21:48.100
+<v Mark Rosewater>But umm.</v>
+
+00:21:48.470 --> 00:22:00.930
+<v Mark Rosewater>And the other thing about, by the way, that's nice because of the sagas is if you have a counter, you know, die or, or, or a penny or whatever, you can sort of keep track of where you are. You can keep track of what chapter you're on. So there's like functionality to that.</v>
+
+00:22:01.670 --> 00:22:02.180
+<v Mark Rosewater>Umm.</v>
+
+00:22:03.490 --> 00:22:16.460
+<v Mark Rosewater>But the scientists are a great example of making a new friend that really carries a lot of weight and work and does a lot of cool things. OK, Next up, vehicles. So we invented vehicles in Calabash</v>
+
+00:22:17.710 --> 00:22:47.040
+<v Mark Rosewater>and the idea of vehicles was that we knew that so they were new, a new artifacts subtype, but we knew that they were they were going to be confusing and that they were kind of creatures and kind of not. So there artifacts that turn into creatures, but they're not always creatures. So if we just put a power toughness on them, they would just read like artifact creatures and you think that you can attack all the time. So the frame change there was like like we need to communicate that these aren't just creatures. And so, and then</v>
+
+00:22:47.940 --> 00:23:12.570
+<v Mark Rosewater>like the nice thing about the frame changes is when once you're saying, OK, we need to communicate something different. Also we have our dedicated, you know, artists that make the frames are then able to say, well, how can I communicate this quality? OK, what is the vehicle? Well, how can I communicate? Not just do I have, you know, not just is the frame different for the sake of recognizing it's different, but I also get to reinforce the theme. That's something it does really well.</v>
+
+00:23:14.170 --> 00:23:43.830
+<v Mark Rosewater>OK another example of sort of using frames to do something that would be hard otherwise was host and augment. I talked about on glue to the beginning of this and I really didn't get into the onsets, but the onsets really have messed around in different space. Like when I talk about DFC's, I didn't even talk about meld, which our DFC that on the back create a large cards you piece together, which essentially is sort of black border magic doing BFM and we figured out a way to do it. And so</v>
+
+00:23:44.870 --> 00:23:46.750
+<v Mark Rosewater>you know that that is a sense of, of</v>
+
+00:23:47.920 --> 00:24:18.040
+<v Mark Rosewater>frames doing something that has a coolness factor, but you know, something that's above and beyond two cars becoming 1. So host Augment was interesting in that I wanted this idea of a card, but then I can attach a separate card to it and it changes the nature of the card and by using the frame that we used. So the way it works is the host looks like a normal Magic card. Yeah, it's got a little metal bar. It's got a little something on it that tells you it's different. But it it does look more or less like</v>
+
+00:24:18.120 --> 00:24:47.900
+<v Mark Rosewater>from a Magic card, but then the augments sort of go on top of the host and overwrite half the card and they literally sit on the card and the stuff that they overlap, they overwrite. So that was one of the cool things of how a host and augment work was the visual Ness told you what the new card was. Then when things got covered up, it was no longer that thing. And when things were on top, that was part of that. And so that conveying that was something that really allowed the frame to sort of have a lot of functionality.</v>
+
+00:24:48.140 --> 00:24:48.740
+<v Mark Rosewater>Um.</v>
+
+00:24:50.020 --> 00:24:57.890
+<v Mark Rosewater>Likewise, for example, in the same set we did contraptions, right? And so contraptions, now contraptions were, you know,</v>
+
+00:24:58.900 --> 00:25:29.020
+<v Mark Rosewater>a very different Magic card that had a different back, you know, it was a sort of different deck, if you will. And so we were freer to do whatever we wanted with them. I think contraptions were artifacts, so we needed them to have an artifact niche to them. But we really were able to make a new frame. And, and because of what we're able to do, we did a full frame. And for those that don't realize, all the contraptions are three by three pieces of art. So for each of the factions, there's 9</v>
+
+00:25:29.110 --> 00:25:38.700
+<v Mark Rosewater>fractions, and if you put them together, they make a larger picture that each is a giant contraption that matches each of the five factions.</v>
+
+00:25:41.220 --> 00:26:11.810
+<v Mark Rosewater>So in Adventures in Forgotten Realms, we made classes. So classes took some of the technology from Saga as sort of flipped them the arts on the, I guess the left instead of the right, but use a similar saying, hey, we want to grow with time. How do we mark that? Ohh, sagas do that. Well, can we do a tweak on the Saga frame? So that's an example of using some iconography. That's something we also try to do. If we do something in the frame conveys something, If we're trying to do something new, we are aware of what technology we have</v>
+
+00:26:11.920 --> 00:26:24.390
+<v Mark Rosewater>to convey things. So like sagas really sort of set the bar for something that classes were able to then make use of, and that understanding how sailors work made it easier to understand how classes work.</v>
+
+00:26:25.310 --> 00:26:25.940
+<v Mark Rosewater>Umm.</v>
+
+00:26:27.500 --> 00:26:39.170
+<v Mark Rosewater>Other things we did, we snow. For example, snow is a lot like what we did with sort of enchantment creatures, and thoroughly we want you to recognize when something was snow. So we made a snow frame to reinforce that</v>
+
+00:26:41.250 --> 00:26:42.410
+<v Mark Rosewater>and then umm,</v>
+
+00:26:43.120 --> 00:26:57.750
+<v Mark Rosewater>the other big thing is tokens and emblems. Um, we started, like I said, unglued started making tokens and that we wanted to make sure that the tokens don't read as normal cards, but as tokens. And so</v>
+
+00:26:59.230 --> 00:27:02.500
+<v Mark Rosewater>tokens are done. So they have it. They, you know, we want them to look Magic card.</v>
+
+00:27:02.510 --> 00:27:03.100
+<v Mark Rosewater>Ish.</v>
+
+00:27:03.490 --> 00:27:23.330
+<v Mark Rosewater>But they definitely that they the art ratios are different specifically. So when you see it that you understand on the battlefield that it is a token, you know, at the end of your game, you know that this doesn't go in your deck and you know that tugs react differently to certain things like unsummon effect. So just making sure that you can differentiate. I think the key sort of lesson today is</v>
+
+00:27:24.480 --> 00:27:39.070
+<v Mark Rosewater>R&amp;D has become like in the early days, like when I try to do this like nobody saw me on glue because it was the wacky stuff. But when I was trying to do split cards early on, there was a lot of resistance. And I think over time when people come to realize is, look,</v>
+
+00:27:39.770 --> 00:28:10.170
+<v Mark Rosewater>we have a lot of cards to make and you know, sometimes there's neat things we can do that will fit on a card, but aren't easy to do with the normal card frame. And that we want to be careful when and how. Like we don't want to do, you know, we want card frames to be there because they need to be there and there's a function for them. But it is a tool that R&amp;D sort of accepts that Once Upon a time we were much more, maybe not me, I wasn't sensitive, but you know, as a whole was a little more hesitant about. And I really think that what has happened</v>
+
+00:28:10.240 --> 00:28:23.280
+<v Mark Rosewater>is that we've come to embrace it as an important sort of tool in our toolbox. And so today, hopefully just sort of running through things and talking about the, the general philosophy and how and why we do things.</v>
+
+00:28:24.800 --> 00:28:30.660
+<v Mark Rosewater>But I, I, I am now, by the way, I am actually at work. I am at Wizards of the Coast.</v>
+
+00:28:32.170 --> 00:28:34.030
+<v Mark Rosewater>So just so you guys understand that</v>
+
+00:28:36.340 --> 00:29:06.010
+<v Mark Rosewater>1st So for two years since since March, like March of 2020, we started working at home. I did swing by the office a couple times like pick up stuff that like, and you print up a file or something. And there was one day I came last year and I recorded a podcast where I, we, I needed a comment like set up my desk and move desks and stuff. Although I didn't actually move, but I had to set up my desk and I did. I was at a play test, but we are now back in the office</v>
+
+00:29:06.080 --> 00:29:06.760
+<v Mark Rosewater>and so</v>
+
+00:29:08.490 --> 00:29:21.140
+<v Mark Rosewater>it's weird. It's, you know, you get very used to things. So I got very used to working at home. I'm I'm, I assume I'll get used to back back to being in the office. But anyway, it is fun. It is fun to do a drive for work where I'm actually driving to work.</v>
+
+00:29:22.470 --> 00:29:52.740
+<v Mark Rosewater>You know, normally by the way, when I do it at home, I tend to stop like at 30 minutes, I stop and here like I realized like I got the office at 28 minutes and I'm like, wait, wait, it's under 30 minutes. Although I guess me explaining that will end up being 30 minutes. Anyway, guys, I hope you enjoyed today's talk. I really think frames are a cool thing and hopefully I don't know, illuminated some stuff for you today. But anyway, I am now at Wizards of the Coast, so we all know what that means. Means instead of talking Magic, it's time for me to be making Magic. OK, well, I'll see you all next time. Bye bye.</v>

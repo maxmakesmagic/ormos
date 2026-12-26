@@ -304,13 +304,11 @@ Until then, may you dream of an exciting future.
 
 ##### #763: Witney Williams
 
-##### #763: Witney Williams
-
 29:47
 
 In this podcast, I talk with Witney Williams, the director of global events. She and I talk about all the things that go into running large *Magic* events.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork763_witneywilliams_kD3s9oaA.mp3)
+[Listen and read the transcript](/podcasts/2e82a7b3df94000e9c1f9a52bb4b13c2e01142bc753f20d7961ffbd39f7dc342) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork763_witneywilliams_kD3s9oaA.mp3)
 
   
 
@@ -318,14 +316,12 @@ In this podcast, I talk with Witney Williams, the director of global events. She
 
 ##### #764: Brian Schneider
 
-##### #764: Brian Schneider
-
 28:38
 
 In this podcast, I talk with Brian Schneider, former *Magic* head developer. We talk about the many sets he worked on during his time at Wizards.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork764_brianschneider_sd2D8sdU.mp3)
+[Listen and read the transcript](/podcasts/c2ec2c0e4fff927bdc4d29a34c9a2197c56f4c28b9df9a260afabfd094594482) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork764_brianschneider_sd2D8sdU.mp3)
 
-*   [**Episode 762**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork762_miketurian_Js39DJs0.mp3) Mike Turian
-*   [**Episode 761**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork761_devinlow_aaDhw08D.mp3) Devin Low
-*   [**Episode 760**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork760_shivambhatt_jYw2sJd8.mp3) Shivam Bhatt
+*   [**Episode 762**](/podcasts/fc07a9ecd0388a89c55f2ca1f46f87035f7b5d1618666c1c4523f41fef93d6ec) Mike Turian · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork762_miketurian_Js39DJs0.mp3)
+*   [**Episode 761**](/podcasts/53bfd86b0e19cf67f09e451cfb94450399a3f926e02a6d5af255562826b94479) Devin Low · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork761_devinlow_aaDhw08D.mp3)
+*   [**Episode 760**](/podcasts/a3e803ad594158037b0db2e8b6eb0ed720695b45cb5729ec4f6c7de019a82ac9) Shivam Bhatt · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork760_shivambhatt_jYw2sJd8.mp3)

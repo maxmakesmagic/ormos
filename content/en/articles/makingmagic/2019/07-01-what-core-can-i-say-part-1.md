@@ -179,11 +179,9 @@ Until then, may one or more of these legendary cards find a way into one of your
 
 ##### #649: MagicFest London
 
-##### #649: MagicFest London
-
 So, I went to England for MagicFest London and Mythic Championship II. This podcast talks all about my trip.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork649_magicfestlondon_fjGH03Ui.mp3)
+[Listen and read the transcript](/podcasts/e7e1c123bc98578d5b772e82f9a7d435d99cfb0d37bf16dfc972263286cceecb) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork649_magicfestlondon_fjGH03Ui.mp3)
 
   
 
@@ -191,14 +189,12 @@ So, I went to England for MagicFest London and Mythic Championship II. This podc
 
 ##### #650: War of the Spark Cards, Part 1
 
-##### #650: War of the Spark Cards, Part 1
-
 36:49
 
 This is part one of a five-part series on card-by-card design stories from *War of the Spark*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork650_warofthesparkcardspart1_sjf39UUt.mp3)
+[Listen and read the transcript](/podcasts/8660f6c27c00b186dbcba9141fa31f6f3f81cb58bb525aa2b43c39b62a73741a) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork650_warofthesparkcardspart1_sjf39UUt.mp3)
 
-*   [**Episode 648**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork648_workingontheroad_Jag21UwI.mp3) Working on the Road
-*   [**Episode 647**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork647_designinglibraryeffects_neX3p0q2.mp3) Designing Library Effects
-*   [**Episode 646**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork646_seeingtheworld_gJr2Jsk4.mp3) Seeing the World
+*   [**Episode 648**](/podcasts/c7db0f54873b2de44490240f492b51e32811de702b4bfc9c8ea53581b8d56eeb) Working on the Road · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork648_workingontheroad_Jag21UwI.mp3)
+*   [**Episode 647**](/podcasts/25a96a41b25ba6f59aca7617d5aecd6c2224ae14a74b0df9324f3a5141c78c7c) Designing Library Effects · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork647_designinglibraryeffects_neX3p0q2.mp3)
+*   [**Episode 646**](/podcasts/acaeb0a7e570e45218bae8822b26b460c2100b2a27f659b05f1d0140ae866b49) Seeing the World · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork646_seeingtheworld_gJr2Jsk4.mp3)

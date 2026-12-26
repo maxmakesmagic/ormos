@@ -1,0 +1,475 @@
+WEBVTT
+
+00:00:01.050 --> 00:00:31.560
+<v Mark Rosewater>I'm pulling out of the driveway. We all know what that means. It's time for another Drive to Work. OK, so today, many years ago, we used to do these talks in R&amp;D where different designers would pick a topic and then give a speech to the rest of the designers on the topic. And at one point I took a thing called the 10 Principles for Good design by a designer named Dieter Rams who is industrial designer. And I talked about how his</v>
+
+00:00:31.640 --> 00:01:01.980
+<v Mark Rosewater>10 principles for designing things like lamps apply to designing magic. And then I ended up writing an article about that and it did a podcast about it. But anyway, that inspired me to try, I'm going to try a new series which I am calling other people's lessons. And the idea of this is I take people giving a top ten, usually top ten. It might not always be top ten, but giving lessons about something, some some design oriented thing, but</v>
+
+00:01:02.050 --> 00:01:29.620
+<v Mark Rosewater>God specifically magic. And what I'm going to do is derive magic lessons, Magic design lessons and game design lessons from those those lessons. So today I'm doing 10 poetry tips by a woman named Kara Zeal. So I think she was in a class, a poetry class and she wrote this for an assignment, I think. And the teacher liked it so much that he, he or she amateur.</v>
+
+00:01:32.040 --> 00:02:01.210
+<v Mark Rosewater>Anyway, they, they posted it and I thought it was really interesting. And so I'm going to use the it's 10 lessons about how to be a better poet. And I thought that would be a really interesting jumping off point. And one of the things I like about the series, the idea that series is that I'm going to show the universality of creation is the idea. OK, so lesson #1 know your goal. So what color is trying to say here is when you're writing a poem, you need to know what</v>
+
+00:02:01.290 --> 00:02:11.030
+<v Mark Rosewater>what are you trying to do? What's your subject matter? What are you trying to say? What's your message? You know that if you're going to sit down and write a good poem, you need to start by knowing what it is you're trying to do.</v>
+
+00:02:11.980 --> 00:02:41.790
+<v Mark Rosewater>Well, I don't need this one's pretty sure I don't have to. Some of these I have to find my version of it, but this one is pretty straightforward. Are you gonna make a Magic card? Are you are you gonna design where you're designing a game or specifically designing a Magic set? What are you trying to do? What? You know, if you're trying to design A game, what's the point of your game? What kind of game are you trying to make? Who is the game? For how long will the game take to play? Like, you have to have basic ideas of what you're aiming toward. It doesn't mean you need to know everything, but you need to know,</v>
+
+00:02:41.920 --> 00:03:11.620
+<v Mark Rosewater>OK, I'm trying to make a casual game that will take 20 to 30 minutes for four to six people. You know, you, you need to have a general gist of where you're going. You might also want to know what kind of not just the style of game, but your subject matter, like, oh, it's a, it's a casual game about hitchhiking zombies or something that's sort of gives you some general sense of where you're going. Now, when designing a Magic set, you want to understand the the what is this particular set trying to do?</v>
+
+00:03:12.060 --> 00:03:41.930
+<v Mark Rosewater>You know, when you're designing individual cards, you want to know who are those individual cards for? Am I making this for one of the psychographics? This is for Timmy and Tammy or Johnny and Jenny or Spike? Is this something that I'm doing for a certain format? Am I trying to make a cool commander card or something people will play in modern or something people will put into their cube? You know, what am I trying to make? Who is this for? And a really important part of of doing design is understanding. Like</v>
+
+00:03:42.010 --> 00:04:12.660
+<v Mark Rosewater>if you don't know what you're trying to do, you, you will wander aimlessly. There are a lot of the importance of having clean and clear design is starting with a target, a bullseye, a goal. Now note that doesn't mean the goal can't change. You could start doing one thing and while exploring discover something different and you can shift so that having a goal doesn't mean that you can't discover new things and change over time, but you at least need at any one moment.</v>
+
+00:04:12.790 --> 00:04:44.480
+<v Mark Rosewater>You need to be aiming towards something. You need to be making an effort. Ohh, I know what I'm trying to do and a lot I've talked about leading teams. A lot of what leading a design team is about is getting your team all moving in the same direction is providing sort of I call the bullseye design. We're like, okay, team, that's our bullseye. That's where we're going. And you want to get everybody in the same direction headed in the same way. Because if everybody sort of scattered and going in different directions, you could be working at odds with each other. Or if you're working together with a unified</v>
+
+00:04:44.560 --> 00:04:48.550
+<v Mark Rosewater>all, it allows you to sort of all move closer to that goal.</v>
+
+00:04:49.210 --> 00:05:03.740
+<v Mark Rosewater>So lesson #1 know your goal. Lesson #2 avoid cliches. So Car is talking about with this one is in poetry, you are trying to evoke something out of your audience and that</v>
+
+00:05:05.390 --> 00:05:14.640
+<v Mark Rosewater>cliches are using expressions that are sort of well worn, that, you know, they're used very, very often. And that</v>
+
+00:05:16.070 --> 00:05:46.100
+<v Mark Rosewater>if you say something in a way that people have heard before it people kind of gloss over like, ohh, yeah, yeah, I know that. And that it doesn't sort of pull them in. That what you want to do when you're writing is find a unique and cool way to say something, not just say it the way it's always been said. That a poem that you know, only uses sort of worn cliches, it's not going to pull at the at the reader's attention because it'll just be sort of things that</v>
+
+00:05:46.260 --> 00:05:56.530
+<v Mark Rosewater>seem like part of what a good poem does is it pulls you out. It makes you think about things in a different way. But part of doing that is presenting language in a way that is unique and different.</v>
+
+00:05:57.490 --> 00:06:26.220
+<v Mark Rosewater>OK, so for Magic, I'm going to talk about reprints. So one of the tools in making Magic is that we have 25 plus years of card right now 25, but we have 25 years of cards that have been made. Actually, technically I guess we have more than 25 since we work ahead. But so there's lots and lots of cards have been made. One of the things I say to designers is reprints are important tool, but you don't want to do is sort of,</v>
+
+00:06:27.010 --> 00:06:54.240
+<v Mark Rosewater>you know, the best reprints are the ones that feel very special to this that you're making. Like when I know we have a really good reprint, it's like this is not the card. We could just reprint anywhere. You know, that this this feels so organic to what we're doing. There's just a perfect fit. You know, maybe mechanically it's just playing in the space the set is doing. Maybe the name and flavor is just really resonates with the kind of world you're building that when you're working with reprints. I mean, obviously</v>
+
+00:06:55.790 --> 00:07:26.930
+<v Mark Rosewater>there are what I will call functional reprints, which are sort of basic effects. It's naturalized or plummet or cancel or things that just every set does. And there's no reason to reinvent the wheel. If the simplest form works best in the set, that's OK. But what I'm saying is when you are trying to sort of pull in reprints that are going to more draw the eye, you, you want to bring things that people aren't used to seeing. You want to sort of like one of the things I love is reprinting a card that's never been reprinted before and this is the perfect place to reprint it.</v>
+
+00:07:27.040 --> 00:07:36.410
+<v Mark Rosewater>And the people that might not even know the old game, it'll just feel like a cool new car. But for the old timers like, ohh, I remember that card and that I</v>
+
+00:07:37.370 --> 00:07:38.520
+<v Mark Rosewater>in general,</v>
+
+00:07:40.270 --> 00:07:42.960
+<v Mark Rosewater>and then this is sort of game design in general, which is,</v>
+
+00:07:44.510 --> 00:08:15.570
+<v Mark Rosewater>you know, you want to understand the basics of what games are. But when you're making your own game, you wanna make sure that you like in some way, the same way that making a poem of nothing but cliches, making a game of nothing but sort of just pieces from other games. It's not going to have its own identity that something about what you do needs to ring true as original. And that when you're designing a game, you want to make sure you have that original component in magic. I mean, one of the things you want to do in a Magic</v>
+
+00:08:15.640 --> 00:08:20.540
+<v Mark Rosewater>that is a make sure that you have new cards that are kind of doing things the way you haven't done before</v>
+
+00:08:21.760 --> 00:08:33.310
+<v Mark Rosewater>that are part of avoiding the cliche in car design is finding new tweaks and twists. It's like, OK, maybe I'm going to have a giant growth, but can I combine it in some way? Can I make this giant growth</v>
+
+00:08:34.850 --> 00:09:05.080
+<v Mark Rosewater>organic to the set that I'm making? You know, now if I need to, like I said, it's fine to reprint simple things if you need to, But when you're doing tweaks, try to find ways to make these effects unique to the what you're making. And that a lot of what this is talking about is, you know, it's not a bad thing to understand sort of what's come before, but you want to make sure the thing you're making stands out and has things that make people go, oh, I haven't seen that</v>
+
+00:09:05.150 --> 00:09:29.990
+<v Mark Rosewater>before. And so part of that is, you know, the importance of innovation, the importance of figuring out when and when and how to do things such that you're reinforcing what you are making in a way that, you know, giving a fresh eye to something, giving a fresh perspective really will make a set feel new and different or make your game feel new and different. And that, you know,</v>
+
+00:09:30.740 --> 00:09:38.300
+<v Mark Rosewater>it is not that you're game can't borrow from other things, but you can't borrow solely from other things that you sort of have to stand on your own.</v>
+
+00:09:39.510 --> 00:09:44.860
+<v Mark Rosewater>OK #3 avoid sentimentality. So it's talking about is, um,</v>
+
+00:09:46.800 --> 00:09:56.480
+<v Mark Rosewater>I'll use my standard day to talk with a little bit. There are things you can do when doing comedy that will make people laugh just because there's very base things that people will laugh at.</v>
+
+00:09:57.200 --> 00:10:01.950
+<v Mark Rosewater>The problem is they're what we sort of call cheap laughs, which is</v>
+
+00:10:02.620 --> 00:10:24.150
+<v Mark Rosewater>it's, it's a laugh. It's not really earned. It's kind of a laugh that like, well, you know, certain words and stuff you can get people to laugh at. But like, like a good comedian doesn't want to get laughed for the sake of laugh. They want the left to mean something. They want the person to appreciate what they're doing. I'm in poetry. That's the same thing. What what I think car saying here is sentimentality is</v>
+
+00:10:26.530 --> 00:10:29.530
+<v Mark Rosewater>it it is kind of a, a cheap and easy reaction.</v>
+
+00:10:30.100 --> 00:10:44.900
+<v Mark Rosewater>You know, I'm saying that there's certain things you can do that, you know, I can talk about puppies and you go, ohh, puppies, but that's not that's not quite as earned. And that one of the things she's talking about is when you lean on sentimentality, when you lean on sort of</v>
+
+00:10:45.680 --> 00:11:04.530
+<v Mark Rosewater>known low hanging fruit kind of emotional responses, in some ways, you're cheating. You're getting the easy laugh. You're not really earning the emotional response. You're trying to get out of your audience. You're reader. And so she said, you know, let's try to avoid that. Yeah. Yeah. People will respond to this stuff because it's, you know,</v>
+
+00:11:05.700 --> 00:11:13.640
+<v Mark Rosewater>the sentimental stuff. I mean, it's hard not to, you know, people have responses to babies and animals and, you know, you want to sort of</v>
+
+00:11:14.240 --> 00:11:44.390
+<v Mark Rosewater>figure out how best to use the things in which you're not over relying in screenwriters. The same sort of thing, which is, look, if I put innocent people in jeopardy, yeah, yeah, the audience is going to root for the innocent people. But you want to make sure that you, you know, there are easy ways to evoke emotion that aren't really digging deep or aren't really going to the core of, of what the person is. And you, you, you want to be careful about that. So my example in Magic is a power level,</v>
+
+00:11:45.240 --> 00:11:46.100
+<v Mark Rosewater>which is</v>
+
+00:11:46.920 --> 00:11:52.020
+<v Mark Rosewater>if I want to make somebody like a card, one of the ways I can do that is just make it really powerful</v>
+
+00:11:52.740 --> 00:12:05.680
+<v Mark Rosewater>and people will respond to power. But the problem is it's kind of an easy, I mean, a there, there's power level issues and then there's all sorts of reasons not to just make everything powerful. But from a design standpoint,</v>
+
+00:12:06.580 --> 00:12:12.380
+<v Mark Rosewater>if the only reason people like something you've done is because it's powerful, then they don't really like what you've done.</v>
+
+00:12:13.390 --> 00:12:15.630
+<v Mark Rosewater>Um, anybody can cost something too cheap.</v>
+
+00:12:16.400 --> 00:12:47.350
+<v Mark Rosewater>I could take any spell and say, ohh, instead of four, which is what's supposed to cost, I'll cost into two. OK, It's powerful. People like overpowered things, but you as a, as a designer are cheating. You are not really, you know, saying you are not earning the the response that you're getting and that that that is a similar thing to What Car saying much sentimentality, which is I want you as a designer, whether a general game designer or Magic designer, to earn what you were doing and be careful not to sort of</v>
+
+00:12:47.470 --> 00:13:18.440
+<v Mark Rosewater>tap into means and ways to get a response out of people that aren't earning that response fairly. And Magic cards power level to me is a perfect example, which is one of the things I notice. I mean, I don't get to see naval design all that much, but every once in a while we'll do things like you make the car or something where I can. And the number one thing I see is new players tend to just overpower their cards. Now part of that might be from a poor ability to cost things, but part of it is just as exciting if it's really broken.</v>
+
+00:13:18.650 --> 00:13:34.320
+<v Mark Rosewater>Ohh OK, yeah, there's some excitement to things being broken, but that really you are not earning your stripes as as a imagine designer. If the way you make people like something is it just it doesn't cost what it's supposed to cost, that is a cheap and easy</v>
+
+00:13:35.660 --> 00:13:49.890
+<v Mark Rosewater>that it's not earning it. And, and I think as a designer, you want to make sure that what you're making is something the audience truly respects for its own merits, not because you use some, some easy out or, you know, you,</v>
+
+00:13:52.100 --> 00:13:56.050
+<v Mark Rosewater>not because you, you sort of took advantage of something that is</v>
+
+00:13:57.210 --> 00:13:59.440
+<v Mark Rosewater>basic in the way people will respond.</v>
+
+00:14:00.430 --> 00:14:02.540
+<v Mark Rosewater>OK #4 use images.</v>
+
+00:14:03.360 --> 00:14:11.270
+<v Mark Rosewater>So what she's talking about is we making poetry. You are trying to evoke something out of your reader. You want them. You want them to</v>
+
+00:14:12.720 --> 00:14:18.010
+<v Mark Rosewater>get invested in your poem. Well, one of the ways to do that is poems are words</v>
+
+00:14:18.690 --> 00:14:20.900
+<v Mark Rosewater>that one of the things that's very powerful is</v>
+
+00:14:22.100 --> 00:14:44.870
+<v Mark Rosewater>the audience brings to the words their own visuals. And what she is saying is when you sort of build images into your poetry, you bring vision, you bring visuals to the reader that you help them make it an experience larger than a larger experience than just the words and images are very powerful. And the reason images are powerful is</v>
+
+00:14:46.160 --> 00:14:50.150
+<v Mark Rosewater>people come to media, come to art</v>
+
+00:14:51.120 --> 00:15:07.270
+<v Mark Rosewater>already with emotional investments and things. This taps into a lesson. I talk all the time about resonance, that if I'm going to make something, if I use something that the audience already knows. So my example is an industrywide doing a gothic horror set.</v>
+
+00:15:08.240 --> 00:15:27.180
+<v Mark Rosewater>I really wanted to make zombies that had a unique feel that that, you know, magic uses zombies all the time, but I wanted to get a very horror feel to my zombies. So I said OK, when you see zombies in pop culture, what do you see about them? And the thing that I really liked was the idea that,</v>
+
+00:15:27.880 --> 00:15:57.610
+<v Mark Rosewater>yeah, we, the individual zombie is not in hand with that scary in the sense that they're slow, they're dumb, you know, that, you know, an individual person in a post apocalyptic zombie world can deal with a zombie usually. But where zombies become dangerous is not that there's one zombie, is that there's a horde of zombies that no matter how much you can deal with one zombie, at some point you tire, at some point you can't, you know,</v>
+
+00:15:57.770 --> 00:16:13.790
+<v Mark Rosewater>can't look every direction and that the zombies will get you. And I worked really hard in Innistrad to sort of build that into how the zombies felt and how the zombies played. And that gave the zombies in that set a different feel than a lot of the ways we play zombies.</v>
+
+00:16:16.160 --> 00:16:30.470
+<v Mark Rosewater>And that's the kind of thing is when you're building. I mean, if you're just building a general game, not necessarily magic, you want to figure out your flavor and figure out where am I playing in spaces the audience knows and recognizes and it'll be excited by.</v>
+
+00:16:31.790 --> 00:16:33.750
+<v Mark Rosewater>Now the interesting thing is I just said,</v>
+
+00:16:35.500 --> 00:16:59.840
+<v Mark Rosewater>you know, in avoiding cliches, you wanna make sure you take your own take on things, but using images. So also talking about playing into resonance. The key there is there's a happy marriage between making use of things that are known and that shortcut, I call this piggybacking where I use a known thing to help communicate game components to players.</v>
+
+00:17:00.740 --> 00:17:20.910
+<v Mark Rosewater>Ohh, well I, I know, I know that zombies are slow and overwhelm you. Ohh, well if I build my zombies to be like that, it's just helping you understand how the game play works. Oh, I get it. I'm going to slowly build up a hard zombies. This archetype is a slow buildup archetype, not a fast one. And you get part of that by going, oh, I see what they're going for.</v>
+
+00:17:22.280 --> 00:17:44.850
+<v Mark Rosewater>And so, you know, resonance is very powerful because if you're trying to evoke something, the audience, you can tie into something that they know. Now, the key is it's not just enough to go, oh, I'm that thing. You want your game play to reinforce it in a way that feels fresh but feels endemic to what that thing is. You know,</v>
+
+00:17:46.180 --> 00:17:50.030
+<v Mark Rosewater>lot of resonance and piggybacking. A lot of the reason they keep talking about that is</v>
+
+00:17:50.700 --> 00:18:08.470
+<v Mark Rosewater>my audience comes invested with feelings and emotions, and if I'm trying to make them feel something, using things they already know can help that. But the key to it is you then have to put your own spin on it. You have to make something in which you're making it part of your game in a very organic way that makes it part of the experience.</v>
+
+00:18:09.760 --> 00:18:14.770
+<v Mark Rosewater>OK, lesson #5 use metaphor and simile. So in poetry,</v>
+
+00:18:15.970 --> 00:18:46.020
+<v Mark Rosewater>metaphors and simile are comparisons is saying this thing is like that thing on the reason the metaphors and similes are very powerful is it allows you to take something that might be a little bit more unfamiliar and make it more familiar. Anybody listen to my podcast knows I love metaphor. Like a lot of times what I'm trying to explain something, I use metaphors a teaching tool because oh, the new thing you don't know, but this old thing that I'm comparing to you do know. Oh, it's like that. Oh, I see.</v>
+
+00:18:46.170 --> 00:18:56.670
+<v Mark Rosewater>And that one of the powerful things of using metaphors and similes is, um, it just does a really good job of pulling people in and helping them understand and helping them see what you're trying to do.</v>
+
+00:18:59.640 --> 00:19:00.340
+<v Mark Rosewater>So</v>
+
+00:19:01.210 --> 00:19:05.470
+<v Mark Rosewater>my my parallel here in magic and game design is</v>
+
+00:19:06.660 --> 00:19:11.890
+<v Mark Rosewater>you need to understand the tools that your disposal. So what she's talking about cars talking about is</v>
+
+00:19:13.190 --> 00:19:18.120
+<v Mark Rosewater>here are powerful tools that you can use to make good poems. Make sure to use these tools are really good.</v>
+
+00:19:19.900 --> 00:19:22.560
+<v Mark Rosewater>What I say to to imagine designer is</v>
+
+00:19:23.240 --> 00:19:26.230
+<v Mark Rosewater>if you want to be a good Magic designer, you also have to be a good</v>
+
+00:19:27.300 --> 00:19:28.320
+<v Mark Rosewater>Magic historian,</v>
+
+00:19:28.940 --> 00:19:54.690
+<v Mark Rosewater>that you need to go back and look at all the sets that you haven't played and see what we did, what went on. And one of the things that I think is really valuable for a young Magic designer is to go to any database gatherer we have, there's other databases, any Magic database and pick up, pick sets, go in order and say, OK, let me look at Alpha. What are the cards in Alpha? What do they do</v>
+
+00:19:55.690 --> 00:20:26.210
+<v Mark Rosewater>that was Richard up to and you can both look at the original printing and then look at the Oracle printing, which also will tell you a little bit about how things have evolved over time and go through the sets and say, oh, what did Alpha do? What did Arabian Nights do? What did antiquities do? What did the legends do? What did the dark do? And that really get a sense of what magic has done and what tools are available to us because a lot of what this lesson is to me is know your tools, know what you have access to. Like for example, if you're making a Magic set, one of the things we try to do is.</v>
+
+00:20:26.280 --> 00:20:27.290
+<v Mark Rosewater>He tried to bring back</v>
+
+00:20:28.640 --> 00:20:51.540
+<v Mark Rosewater>at least one mechanic every set. There's a few steps. We don't for reasons that make sense, but we do try to bring back mechanics. In fact, we we try to consciously bring back mechanics. Sometime we'll bring back two or three. Mechanics usually want something new. So not every mechanic is a reprint because we are being brought back. But one of the things I say to people who are making Magic sets is</v>
+
+00:20:52.700 --> 00:20:56.090
+<v Mark Rosewater>you need to know what tools your disposal and then be feel free to use them.</v>
+
+00:20:57.360 --> 00:21:27.870
+<v Mark Rosewater>If there's a perfect mechanic that just 100% fits what you're trying to do, you don't got to reinvent the wheel. You can use that mechanic and that a lot of good design is understanding the tools available. Now in general, game design, you need to understand what genre are you playing in? What are you making? What I would say is be familiar with other games in the genre you're working in. For example, if I'm making a card game, we'll have a good understanding of card games. There are a lot of components to card</v>
+
+00:21:27.950 --> 00:21:30.960
+<v Mark Rosewater>teams that overlap. You want to understand what makes it</v>
+
+00:21:31.740 --> 00:21:32.670
+<v Mark Rosewater>a card game tech.</v>
+
+00:21:33.420 --> 00:21:45.810
+<v Mark Rosewater>You know, let's say you're making a board game or, or even more specific, I'm making a, a party game or even a certain style of party game. Go and see other people that are close to you and, you know, understand you.</v>
+
+00:21:46.860 --> 00:22:01.010
+<v Mark Rosewater>I'm going to make your game. You want to understand what exists in the marketplace and what people have previously done in the area you're playing around in. A, because you don't want to just recreate a game that's already there, and B, there's a lot of lessons to be learned of understanding</v>
+
+00:22:02.500 --> 00:22:19.570
+<v Mark Rosewater>what hasn't hasn't worked. And if you find tools that work, I mean, make sure you add your own components to it. If you just take all the mechanics from somebody else's game, you've just made somebody else's game. But if you find components from different games that you think really will be an enhancement to what you're doing, that's OK.</v>
+
+00:22:21.270 --> 00:22:31.090
+<v Mark Rosewater>The part of good design is not necessarily making everything from scratch. It's doing the work and understanding what tools exist and involving some of those tools and what you're doing.</v>
+
+00:22:32.170 --> 00:22:35.210
+<v Mark Rosewater>OK number six, use concrete words instead of abstract words.</v>
+
+00:22:35.930 --> 00:22:38.390
+<v Mark Rosewater>OK, so the lesson the car is talking about here is</v>
+
+00:22:39.940 --> 00:22:43.270
+<v Mark Rosewater>concrete. Words are like Apple, Cat,</v>
+
+00:22:44.890 --> 00:22:47.600
+<v Mark Rosewater>Joe, or I don't know if you know who Joe is.</v>
+
+00:22:48.850 --> 00:23:09.000
+<v Mark Rosewater>Abstract words are like happiness, liberty, love. And what she's saying here is that the problem with abstract words is a there's someone ambiguous. If you're trying to get your audience to understand something, if you get too vague in your words,</v>
+
+00:23:10.250 --> 00:23:12.540
+<v Mark Rosewater>people might might go too many different directions.</v>
+
+00:23:14.060 --> 00:23:25.970
+<v Mark Rosewater>So what she's saying is the more concrete your words can be, the more that it's exact thing that someone can picture versus a sort of larger concept that's somewhat abstract.</v>
+
+00:23:27.520 --> 00:23:54.780
+<v Mark Rosewater>But you'll just help your audience be able to have a better understanding of what it is you're trying to get them to picture with your words in your poems. And there's a good example of her saying, look, you are playing with words. Words are what you are doing to build your art. You need to understand the impact of your words. And her point is, concrete things are received very differently than abstract things.</v>
+
+00:23:56.200 --> 00:24:03.070
+<v Mark Rosewater>And not that there can't be a time and place to be abstract, but you want to do it very carefully and you want to do it infrequently.</v>
+
+00:24:04.320 --> 00:24:07.600
+<v Mark Rosewater>OK, so my parallel here. Imagine design is templating.</v>
+
+00:24:08.980 --> 00:24:25.750
+<v Mark Rosewater>So when templating is is there's a way we word things, there's a way that the rules work. So another thing you need to do if you want to come image designer is you need to have some familiarity with templating, you know to be a templating expert. But what I recommend is when you write a card,</v>
+
+00:24:27.130 --> 00:24:34.530
+<v Mark Rosewater>go look up a card similar to what you're making and look at how we word it and then look at the latest Oracle wordings since wordings change overtime.</v>
+
+00:24:35.820 --> 00:25:05.640
+<v Mark Rosewater>The reason this is important is part of designing stuff for Magic is understanding what exactly your card will do and how it will look. Sometimes you have a great idea, but once you actually template it, you realize like it's points out flaws or points out how it's more complicated than the things. Like one of the things the template always teaches me is, oh, this is a lot more complicated of an idea than I thought. I thought it was very simple. But once I write it out, suspend, for example, from Time spiral block, suspend basically said,</v>
+
+00:25:06.270 --> 00:25:09.100
+<v Mark Rosewater>I can cast this still cheaper, but it takes so many turns</v>
+
+00:25:10.320 --> 00:25:41.010
+<v Mark Rosewater>before it happens. So it's to spend 3 is OK every turn, you know, I'll I exile it and then in three turns it sort of happens. And suspend seemed like on the surface such a simple instead of casting, I get this filled cheaper, but I have to wait some number of turns to cast it. But when you actually write it out, when you actually explain what has to happen for you to do that, it was a mouthful. It really was overwhelming for newer players or less experienced players and it caused some problems. It was not that popular.</v>
+
+00:25:41.090 --> 00:26:06.320
+<v Mark Rosewater>They're just a little bit hard to wrap your brain around. And a lot of that had to do with just seeing the words. So when you're making your cards, you need to template them. At least get a rough template because you have to understand sometimes what you want to do can't be done. Because when I say templating, I also mean the rules that sometimes to do with the thing you want to do is like, oh, I can't do that. You know, there's a lot of rules like layers and things that sometimes prevent certain effects from working.</v>
+
+00:26:07.020 --> 00:26:07.870
+<v Mark Rosewater>You know, I,</v>
+
+00:26:08.590 --> 00:26:13.180
+<v Mark Rosewater>I can't give every, I can't make every flying creature blue for exam</v>
+
+00:26:14.540 --> 00:26:15.760
+<v Mark Rosewater>just cause of the layers work.</v>
+
+00:26:17.440 --> 00:26:48.090
+<v Mark Rosewater>Ohh. But anyway, there's a technical side to game making and you have to understand your technical side and magic that rules and templating is a big part of that. In other game design, it depends on what kind of game you're trying to make, but you need to understand sort of the larger structure and rule set that you are working with that you can't be ignorant of how you have to build the things and how they have to work together. So the lesson there is really be aware of things like templating and rules, understand the underlying rule system to what you are building.</v>
+
+00:26:49.480 --> 00:27:08.690
+<v Mark Rosewater>OK #7 communicate theme. So she's trying to say is a poem wants to be about something. I would argue a Magic set wants to be about something. A game wants to be about something that you know, I, I did a whole podcast about my wife and I like throwing parties. And one of the biggest lessons we learned about throwing parties is you need a theme.</v>
+
+00:27:09.540 --> 00:27:18.990
+<v Mark Rosewater>If you have a theme, everything comes together. You have this thing that ties your stuff in, it inspires you, but you have no theme and things become immense</v>
+
+00:27:20.910 --> 00:27:50.710
+<v Mark Rosewater>and mentally harder or measurably, measurably her. So what I'm saying is, if you are making something, it is very important. And this ties into knowing your goal. But in particularly, what exactly is the theme, the world you're building? What kind of world is it? What's the flavor of the world? If you're building a general game, what's the flavor of the game? What am I trying to do? What? What exactly is this game about? And what you will find is once you hook on the theme and center on a theme, you will make it</v>
+
+00:27:50.780 --> 00:28:21.030
+<v Mark Rosewater>so much easier to sort of build on that because once again, you have direction. The biggest thing though, get in your way of doing any kind of design is a lack of direction. The ability to do anything and go anywhere is very paralyzing. And then when you start, OK, I'm about this, like one of the first things I do in any Magic set is what is the take on the set that's different from what we've done before? You know, oh, we're doing that gothic horror set. We're doing a set where the middle sets not drafted</v>
+
+00:28:21.100 --> 00:28:50.300
+<v Mark Rosewater>the first and third fat, we're doing a set where lands matter. You know, I, I've started from all sorts of different places, but each time I'm like, OK, I've never started from this place before. And that theme really helps you sort of do that. Oh, we're doing a blah world, we're doing a blah set. You know, having that focus really helps you build around it. And if you're just building a general game, part of what you have to do is you want your game to really hold together tightly.</v>
+
+00:28:51.270 --> 00:28:59.440
+<v Mark Rosewater>And part of the some of the best games I've seen is because they understand what they're about, they understand their theme, and then they really hammer home what they're doing.</v>
+
+00:29:01.060 --> 00:29:03.560
+<v Mark Rosewater>OK #8 subvert the ordinary.</v>
+
+00:29:04.650 --> 00:29:07.540
+<v Mark Rosewater>What this talks about is, um,</v>
+
+00:29:09.820 --> 00:29:39.690
+<v Mark Rosewater>part of being an artist is if you ever talk to me, talk about the communication theory. Communication theory is about comfort, surprise and completion. I, I've done podcasts on this surprise in the middle. One surprise. What it means is the audience doesn't want to know everything coming their way. The audience wants to be caught off guard. They just wants to go. I didn't expect that. So one of the things you need to do is you need to make sure that somewhere in what you're making, you're taking something and doing it different than you normally do it.</v>
+
+00:29:39.920 --> 00:30:05.560
+<v Mark Rosewater>Especially with Magic where, you know, we've made 100 expansions, you want to make sure that you are pushing somewhere in some place that is a little different than you've done before. Hey, that allows you to sort of make new cards and new content, but it also allows you to surprise your audience. Like I love, for example, taking tweaks of cards and doing something that's really indebted to the set. I'm doing an end, but in a way that we've never would do that in a normal set. Why would you do that?</v>
+
+00:30:06.740 --> 00:30:36.850
+<v Mark Rosewater>Like for example, I remember Brian Tinsman made us at the Cardwell converted mana cost. So he made a morph creature that had converted mana cost of eight. It was a one one that cost 8 men in a cast. And the idea was it was a more creature you could turn up and then it had a converted out of eight and it set the caregiver converted mana cost. But it really was a thing that's like the first time you saw like what is going on and it really made people sit up and look at it. And that that's an important part of any, whether it's a Magic set or game in general, you want your audience. You want to do</v>
+
+00:30:36.920 --> 00:30:47.730
+<v Mark Rosewater>something where you're not doing quite what they're expecting, where you're you're having fun pushing in a neat place, but you're doing so in a way that draws them into the game. That that sense of surprise is very important.</v>
+
+00:30:48.820 --> 00:30:54.080
+<v Mark Rosewater>OK #9 rhyme with extreme caution. OK's talking about hair is</v>
+
+00:30:55.560 --> 00:31:01.430
+<v Mark Rosewater>Rhyming is very difficult to do right. And The funny thing is that you need to rhyme</v>
+
+00:31:02.900 --> 00:31:08.840
+<v Mark Rosewater>the rhyme to I mean, a lot of poems have rhymes. You know, rhyming is a very</v>
+
+00:31:10.230 --> 00:31:35.320
+<v Mark Rosewater>basic part of a lot of poems. But what she's saying is if you if you're not good at your rhyme, you're not good at your scansion, you're not good at making your rhymes work. You can. You're rhyming can be a distraction that actually pulls away from the effectiveness of your Polygon. That if you make something too sing songy instead of instead of, it sort of pulls away from the seriousness of your problem. That the singsong tone makes it less</v>
+
+00:31:37.150 --> 00:31:41.950
+<v Mark Rosewater>pulls the audience out of it. And my example here is the color pie</v>
+
+00:31:42.650 --> 00:31:43.140
+<v Mark Rosewater>arm.</v>
+
+00:31:44.120 --> 00:32:10.690
+<v Mark Rosewater>A good set will make use of the color pie, and we'll even bend the color pie in directions that enhance the set. Every Magic set has some color bends. Color by bends aren't necessarily bad. The idea is, hey, this sets about thing X, we're going to push. It's a graveyard set. OK, certain colors don't normally do all that much in the graveyard, but for a graveyard, that will push more toward it so that all the colors get a plate into the theme of the sack.</v>
+
+00:32:12.540 --> 00:32:37.410
+<v Mark Rosewater>But the thing about color pie bends is if done well, they enhance the set. If you do a rhyme well, it enhances the following. But if you do it poorly, it really, really detracts a if you break the color pie, you're fundamentally you're not supposed to do. And if you're bending the color pie, but not in a way that serves the set that it's in, you are doing a disservice to both the color pie and your set</v>
+
+00:32:38.050 --> 00:32:50.150
+<v Mark Rosewater>that the idea is you use copied bends judiciously. And to reinforce what you've said is about not to just do something you want to do. If it's not organic to what you're doing, it is it's, it's a negative to what you're making.</v>
+
+00:32:50.930 --> 00:32:55.830
+<v Mark Rosewater>And for game design in general, you know, one of the things to think about is</v>
+
+00:32:58.260 --> 00:33:10.390
+<v Mark Rosewater>you want to make sure that if you're playing into a certain game space, that you want to understand the natural elements of that game, of that kind of game, and make use of the more makes sense. But</v>
+
+00:33:11.040 --> 00:33:15.590
+<v Mark Rosewater>you have to use it correctly. You have to use it in a way that is organic to what you're doing. And it's really</v>
+
+00:33:17.070 --> 00:33:20.940
+<v Mark Rosewater>reinforcing what you're doing and enhancing what you're doing</v>
+
+00:33:22.250 --> 00:33:23.530
+<v Mark Rosewater>that, you know, you,</v>
+
+00:33:24.950 --> 00:33:36.120
+<v Mark Rosewater>if I'm making a card game, let's say, there's certain elements that go into card games and I want to make sure that I'm using them correctly in a way that's reinforcing what I'm doing.</v>
+
+00:33:37.420 --> 00:33:38.110
+<v Mark Rosewater>And that</v>
+
+00:33:39.910 --> 00:34:09.850
+<v Mark Rosewater>if you don't understand how something works, you shouldn't do something without understanding the underlying workings of how it works and why it works so that you're making something that's reinforcing what you're doing. I think I said that we're reinforcing like 4 times. OK #10 revise, revise, revise. So this one is another one that I don't need to change at all. In poetry, what she's saying is your first poem is far from your final version of the poem. You're going to write your poem, you're going to put it away. You want to come back with fresh eyes. And that you</v>
+
+00:34:09.920 --> 00:34:31.820
+<v Mark Rosewater>really want to approach your poem numerous times and allow yourself the ability to slowly inch up and improve each time. And that can't be more true for game design. Game design, as in the artistic thing, to be honest, is what iteration You're going to make something, you're going to get some feedback, you're going to make changes on that feedback, and then you're going to continue that loop</v>
+
+00:34:33.300 --> 00:34:37.370
+<v Mark Rosewater>a number of times to the point where you get something happy enough that you want to put out.</v>
+
+00:34:38.230 --> 00:34:38.850
+<v Mark Rosewater>Um,</v>
+
+00:34:39.810 --> 00:34:47.350
+<v Mark Rosewater>you know, if you're going to make a Magic set, I can't, I can't stress enough, you have to play that set. You have to,</v>
+
+00:34:48.620 --> 00:35:04.430
+<v Mark Rosewater>you have to play test, you have to take notes on the play test, you got to get feedback from the play test, you've got to make changes on the play test, and then you got to play again with the changes. And that what makes a good game is that it plays well. How do you know if it plays well? You play it</v>
+
+00:35:05.330 --> 00:35:30.090
+<v Mark Rosewater>and you get feedback from. As always, make sure when you do your play testing, it is best to play this with people that do not have emotional investment in you, the designer. What you want is very honest, blunt opinions and people who care about you sometimes will not be quite as blunt as they need to be. And so play testing with people that don't inherently know you at least aren't invested emotionally invested in you. It's for the best.</v>
+
+00:35:30.930 --> 00:35:39.300
+<v Mark Rosewater>OK, so I'm almost at work, so hopefully today the I mean, I'm sort of what you guys think of this serious idea. It's something you like,</v>
+
+00:35:41.480 --> 00:36:10.040
+<v Mark Rosewater>I like a lot the idea of approaching lessons from somebody else's discipline because in some ways it just makes you think about like one of the things I had to do when doing this is I had to sit down with each of these lessons and go, OK, what's the, what's the magic or game design lesson here? Because some of them are, some of these are very specific to poetry. But if you back up a second, understand the larger framework of what's being said, it's all pretty universal. That's one of the things I like about design lessons in general, is they tend to be pretty universal.</v>
+
+00:36:11.140 --> 00:36:12.670
+<v Mark Rosewater>So let me wrap up.</v>
+
+00:36:13.650 --> 00:36:32.100
+<v Mark Rosewater>Number one, know your goal. If you wanna make something be a game or a Magic set, specifically Magic expansion, you have to know what you're trying to do. You have to be you. And if you have a team all be moving in the same direction to avoid cliches, understand</v>
+
+00:36:32.890 --> 00:36:38.460
+<v Mark Rosewater>what has come before and you know you want Don't don't</v>
+
+00:36:39.890 --> 00:37:10.440
+<v Mark Rosewater>wanna be well versed in the things that are part of what you are making. And you want to make sure that you are not getting the you're not necessarily getting the easy, the easy laugh #3 avoid sentimentality. Avoid are the same in a larger context of you want to be doing something that takes advantage and understands what came before you, that uses the tools and things that are pre-existing, but not in a way that sort of not getting an honest response from your audience.</v>
+
+00:37:10.540 --> 00:37:18.580
+<v Mark Rosewater>You want to make sure that what you're doing is evocative because it itself is pulling what it needs from the audience #4 use images and or resonance.</v>
+
+00:37:20.100 --> 00:37:50.650
+<v Mark Rosewater>You want your audience to feel invested and to have an emotional connection. Be aware that part of doing that is making them make connections to other things, which ties into #5 using metaphor and simile. You want your audience connected to the thing you're doing. You want them to understand and you want to be evocative. Well, they come to they come to your game or Magic set with experiences. Take advantage of that and within magic, understand what you're doing that magic has done before and be very knowledgeable</v>
+
+00:37:50.720 --> 00:38:00.190
+<v Mark Rosewater>that know your tools, know the things that you have access to and don't be afraid to use the tools we're they're helpful to you, but don't over rely on the tools.</v>
+
+00:38:00.870 --> 00:38:30.420
+<v Mark Rosewater>Number six, use concrete words instead of abstract words. This is talking a lot about understanding the technicality of the art form you're working in. Understand the rule set, understand the pitfalls and the dangers you can have so that when you're making something, you're working within the system in a way that will enhance what you're doing, not detract from it #7 communicate theme. Your game and or Magic expansion is going to be better if it's about something, if everything about it is.</v>
+
+00:38:30.810 --> 00:39:00.690
+<v Mark Rosewater>Once again, this ties into having a goal, but if your component pieces have something to work off of, it'll be more thematic, it'll be more resonant, it'll tie together better. So you want to have a theme and you want to make sure you're communicating that clearly #8 subvert the ordinary. You want to surprise your audience. You want to do things they don't see coming. Yes, you want to build comfort. Yes, you want, you know there's a lot of things you also want to do, but one of the things that's important is you want to have some innovation and you want to do things in a way that people don't necessarily see coming. That one of the things that</v>
+
+00:39:00.820 --> 00:39:10.680
+<v Mark Rosewater>really makes people fall in love with their game and or imagine expansion is that you're doing something that they haven't seen before. Something about it is unique to what you are doing</v>
+
+00:39:11.370 --> 00:39:41.240
+<v Mark Rosewater>#9 rhyme with extreme caution. This is about understanding the technicalities of what you're doing and using them in a way that enhances things. I use the color pie as a good example in Magic, which is understanding your resources in a way that are reinforcing what you're doing. Lesson sort of tie together and that don't break the system. You're using that. It's very easy to take the component tools and do things with them that are not</v>
+
+00:39:41.340 --> 00:39:48.000
+<v Mark Rosewater>supposed to be used, that you can take advantage of your tools and use them wrong. So you need to understand and work. So you're making something that is</v>
+
+00:39:48.830 --> 00:40:19.260
+<v Mark Rosewater>pulling your game together and number of 10 revised, revised, revised. Iteration is important. Play testing is important. You wanna make a game, you wanna make it Magic expansion. That's gonna come from you sitting down and playing and watching other people play and getting notes and getting feedback and making changes and then repeating the process. That is how you make great Magic sets. It's how you make great games is an iterative process. And so don't be afraid to be iterative. Things are going to change over time. You've got to accept that part of making the best you can make it is things that you make.</v>
+
+00:40:19.330 --> 00:40:22.660
+<v Mark Rosewater>The baby sometimes will change and grow and you gotta let them.</v>
+
+00:40:23.410 --> 00:40:42.970
+<v Mark Rosewater>OK guys, once again I hope you guys enjoyed this idea of other people's lessons and this is a serious idea you like. I will try to do more of them. I'll get some feedback from all of you. But anyway, I'm now at work so we all know that means means the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. I'll see you guys next time.</v>

@@ -1,0 +1,673 @@
+WEBVTT
+
+00:00:00.950 --> 00:00:15.160
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so this week I have a very good interview with April King. Some of you might know where is Cube April online. So say hello, April.</v>
+
+00:00:15.370 --> 00:00:19.840
+<v April King>Hi everybody and thank you for having me on your on your podcast, Mark, It's great to be here.</v>
+
+00:00:19.890 --> 00:00:24.310
+<v Mark Rosewater>OK, so the question I've been asking everybody to start with is how did you start playing Magic?</v>
+
+00:00:24.950 --> 00:00:36.160
+<v April King>How did I start playing Magic? Well, I haven't playing Magic for a very long time because I am very old. So I started playing Magic back in early 1994</v>
+
+00:00:37.130 --> 00:00:50.230
+<v April King>just a little bit too. Like just in time to like go to my game stores and see all these amazing boxes of legends in Arabian Nights and Antiquities on the top shelves where I could not afford them as a teenager,</v>
+
+00:00:51.970 --> 00:01:13.630
+<v April King>but plenty of like revised and fallen empires and 4th edition and stuff. So that's when I that's when I I got started. I was introduced to it by some friends of mine were like April, you have to see this game. It's so cool. And then they pulled out their, their revised, I think it was revised like starter deck back when they had little starter decks and I was like, this is awesome. I got to play this game.</v>
+
+00:01:14.350 --> 00:01:15.180
+<v Mark Rosewater>OK, so you</v>
+
+00:01:16.620 --> 00:01:22.600
+<v Mark Rosewater>did you play continuously or did you stop? Like what? How long? Like how, how, how was your mat early magic life? How did that happen?</v>
+
+00:01:23.190 --> 00:01:46.920
+<v April King>Yeah. So like, I played a lot, like, a lot as a teenager. I played a ton with my friends. I played at school. I played. So at the time I was like, in junior high and high school. And most people, I assume most of the podcasts are too young to know about what Magic was like these days when you wanted to play Magic at schools. But there are a lot of schools</v>
+
+00:01:47.190 --> 00:02:12.000
+<v April King>that were like, ohh, magic is there? Look at all this imagery. We can't have this in our school. Same with Dungeons and Dragons at the time. And so it was kind of clandestine magic at my school. And then eventually, because I was a super nerd and my teachers really liked me, we got special dispensation to have a special secret room where we could all play Magic, which was really fun.</v>
+
+00:02:12.270 --> 00:02:13.880
+<v Mark Rosewater>That's cool. OK, so.</v>
+
+00:02:13.950 --> 00:02:17.100
+<v April King>I played, I played continuously up through</v>
+
+00:02:17.260 --> 00:02:22.020
+<v April King>or is this block OK? I played through a lot of horses black and then I was like, I,</v>
+
+00:02:22.740 --> 00:02:41.570
+<v April King>I don't know what magic is anymore. It was very weird time of fire magic and I was going off to college and so I kind of put it down and then I picked it back up around pretty big gap. It picked it back up around Innistrad. So OK, which is a great time to come back. It was amazing.</v>
+
+00:02:42.970 --> 00:02:56.010
+<v Mark Rosewater>Goldenrod OK, So what? So you get back into magic. So your early life was more face to face, but as you got back, you started becoming a part of a larger Magic community, right? When How did you start getting the Internet presence? How did that happen?</v>
+
+00:02:56.320 --> 00:03:04.710
+<v April King>Yeah, it's really weird because like I I was never, I always poopoo. Social media was like, oh, I don't like Facebook. This is just not for me. I just,</v>
+
+00:03:05.590 --> 00:03:09.480
+<v April King>it's just bad for your mental health and maybe it is, I don't know. But</v>
+
+00:03:10.770 --> 00:03:19.420
+<v April King>I was doing a lot of cute stuff because I've gotten introduced to cube from some of the early magic online cubes by</v>
+
+00:03:21.700 --> 00:03:38.760
+<v April King>a town PA and and I saw videos by LSV I think on YouTube. So I was like, ohh, I have to have a cube. So I started building my own cube and inviting my friends. And one of the friends that I invited, one does Meghan and Maria from</v>
+
+00:03:40.070 --> 00:04:10.040
+<v April King>Magic. At the time, it was Magic the amateur in. Yeah, right. And they're like April, you have to come on and do videos and talk about Cube because nobody knows anything about Cube and this will be so interesting to people. So I was like, sure, I'll do that. And I made-up a little bunch of episodes and they had me on and it was super fun. And they were like, you're just strange Twitter and talk about it. And I was like, OK, so I joined Twitter and I started following you because I've known about you for a long time, like all the way back from</v>
+
+00:04:10.160 --> 00:04:24.350
+<v April King>Usenet posts when used post on Usenet, it'd be like, hey, anybody want any of these boxes of legends that are like 80 bucks or whatever, come and just just send me a, just give me a call and I'll get him to you. And so knowing about you for a long time with her following you on Twitter. And I was like, oh,</v>
+
+00:04:25.130 --> 00:04:31.370
+<v April King>ohh, man, this is a great guy to to dunk on. This would be great. I'll just, I'll just be evil. Morrow. That sounds like a lot of fun.</v>
+
+00:04:32.070 --> 00:04:33.120
+<v Mark Rosewater>OK, so</v>
+
+00:04:34.430 --> 00:04:45.610
+<v Mark Rosewater>the thing that I'm most fascinated, I mean you, you do a lot online and you have a whole persona, which is very cool. The thing, the thing that you do that I find the most fascinating is sort of</v>
+
+00:04:46.590 --> 00:04:48.540
+<v Mark Rosewater>Skyfall. Can we talk a little about Skyfall?</v>
+
+00:04:48.870 --> 00:04:51.020
+<v April King>Absolutely. So,</v>
+
+00:04:51.810 --> 00:05:04.170
+<v April King>you know, it's really weird because like I've, I've been active with Skyfall since the royalists the very beginning, because I'm close friends from my work with people who have, you know, people who built scribble at the.</v>
+
+00:05:04.180 --> 00:05:04.700
+<v Mark Rosewater>Very beginning</v>
+
+00:05:06.390 --> 00:05:15.610
+<v Mark Rosewater>I when I introduced things I should say that make sure the audience knows because you and I are talking. We know it's cry fall is ohh sorry. Skyfall is a database for Magic cards.</v>
+
+00:05:17.200 --> 00:05:19.600
+<v Mark Rosewater>I mean, you did what you did. How do you describe subscribe all?</v>
+
+00:05:20.160 --> 00:05:39.140
+<v April King>It that that is exactly what it is. It's like a very, very incredibly complicated database with a thin veneer of queries on top of it. Luckily for us, we have one of the smartest database people I've ever met in my entire life who manages to tie it all together because I sure as heck could not do it myself.</v>
+
+00:05:39.150 --> 00:05:41.810
+<v Mark Rosewater>So how does Skyfall start? Do you know the the origins of Skyfall?</v>
+
+00:05:42.560 --> 00:05:47.330
+<v April King>Yeah. I mean, it was started going back four or five years ago. I want to say</v>
+
+00:05:47.450 --> 00:06:17.880
+<v April King>run back when there was the the previous site, which was slipping my mind right now. There was another Magic search engine that everybody used and it hadn't been. Why can't I think of the name? Anyways, I'll think of it later. Everybody used it and just didn't get updated, right? Like people used it because it had good query syntax and stuff. And you could do, it was easy to find cards, but like there were points where we get two or three sets out of date. And it's really hard to use the Magic search engine if you don't,</v>
+
+00:06:17.950 --> 00:06:19.900
+<v April King>you know, for example, what cards are in standard.</v>
+
+00:06:21.030 --> 00:06:31.520
+<v April King>So a bunch of my friends decided that they could do better. And the Magic community really needed this because, you know, at the time I think Magic had like</v>
+
+00:06:32.240 --> 00:06:37.350
+<v April King>12,000 cards, 11,000 cards, and now it's getting close to 20,000 unique cards.</v>
+
+00:06:37.360 --> 00:06:39.180
+<v Mark Rosewater>I think it's over 20 past 20 a little.</v>
+
+00:06:39.190 --> 00:06:46.510
+<v April King>While is it, it might be over 20,000 year cards, it's certainly over 20,000 unique printings of comments, yeah and so.</v>
+
+00:06:46.660 --> 00:06:48.040
+<v Mark Rosewater>It's well, well over that.</v>
+
+00:06:48.360 --> 00:06:50.310
+<v April King>Yeah, Well, well over that.</v>
+
+00:06:51.540 --> 00:06:58.710
+<v April King>They were like, we gotta make it better. We gotta make it easy for people to find stuff. And so we kind of did. We we structured ourself</v>
+
+00:07:00.580 --> 00:07:05.710
+<v April King>based on the existing website and kind of have grown from there. So,</v>
+
+00:07:06.770 --> 00:07:07.180
+<v April King>OK, so.</v>
+
+00:07:07.190 --> 00:07:11.000
+<v Mark Rosewater>What? Go ahead. What? What? What do you do? What's your job?</v>
+
+00:07:12.240 --> 00:07:41.610
+<v April King>Yeah, so I actually like we, we have a Slack where we talk about the future Skyfall and things that we should work on. So I have a lot of impact and feedback there, but I actually don't code on it very much. I do so much programming and stuff in my real life job that at the end of the day, I'm like, I it's not like you mark where you're like, oh, I play magic all day and then I get done with the day and I want to do podcasts. I don't want to, I want to go on Tumblr and talk more about magic. Like I want to just be done with this stuff.</v>
+
+00:07:42.950 --> 00:08:04.540
+<v April King>So I actually don't code that much on Skyfall. I like to think of my, they, they kind of think of me as a pain in their butts and like their chief evangelist. So whenever there's like a new scribal feature, I like to talk about it. And then I help people out. I do a lot, I answer a lot of questions on Twitter. People send messages on Twitter to Skyfall. We all get to see them and we get to respond. So.</v>
+
+00:08:04.610 --> 00:08:12.090
+<v Mark Rosewater>You're what I heard a little bit just because one of the things I'm fascinated by and one fun reasons have guests on is get experts in other areas.</v>
+
+00:08:12.260 --> 00:08:22.860
+<v Mark Rosewater>Um, I wanna talk a little bit about a database because we have our own database that we do that has, you know, cards you guys haven't seen because we're working on the cards right? So we have our own database, but</v>
+
+00:08:23.540 --> 00:08:32.940
+<v Mark Rosewater>the databases I want talk a little bit about magic databases because let's talk what is the challenge of a magic database? Why? Why is the magic database so hard?</v>
+
+00:08:33.810 --> 00:08:36.920
+<v April King>Yeah. Well, I think the big problem is that</v>
+
+00:08:37.850 --> 00:08:58.660
+<v April King>first of all, like Magic cards like the Oracle text at the very least has a very strong templating language, which is really nice. Like, was this in a very good job of making sure that every card ever made follows the correct templating for how it should be? And that's great. But everything else on the card is kind of like,</v>
+
+00:08:59.900 --> 00:09:29.770
+<v April King>we don't we're gonna kiss, keep experimenting, we'll keep pushing in new directions. And most of and it it's as a player, that's great. However, as somebody who maintains a database, that gets really, really, really hard. So, for example, we have a lot of things that you just know to be true, right? OK, so a Magic card has one name, right? Has one name and it has one side. Until someday it comes along and that's not true anymore. And all of a sudden Magic cards have faces,</v>
+
+00:09:29.860 --> 00:09:35.840
+<v April King>right? Umm, I can have two sides. Or for example, a Magic card</v>
+
+00:09:36.550 --> 00:09:50.680
+<v April King>with a certain name has just one Oracle text, right? There's a direct mapping of card name to Oracle text all the way up until the point where that's not true anymore, like an unstable. And so</v>
+
+00:09:52.030 --> 00:09:53.630
+<v April King>you build these databases</v>
+
+00:09:54.700 --> 00:10:17.350
+<v April King>around these rules, these laws of how Wizards creates cards. And then every so often Wizards just comes out and just drops a bomb on us and we're like, ohh, no, this is really terrible. And like, I think, you know, Wizards has their own database and gatherer for people who don't know and gatherer,</v>
+
+00:10:18.550 --> 00:10:23.520
+<v April King>you know, it's, it's been around for a long time. So it has some shortcomings that are just, that's just inherently.</v>
+
+00:10:23.600 --> 00:10:36.200
+<v Mark Rosewater>I was not talking about Gather, by the way, we do have Gather. We in our behind the scenes, we have a database, your own database because we have to have a database of cards that aren't out yet. And so we have our own data that's I was talking about behind the scenes.</v>
+
+00:10:37.710 --> 00:10:39.530
+<v April King>Public the public databases gatherer.</v>
+
+00:10:39.540 --> 00:10:40.800
+<v Mark Rosewater>Yes, public data is together.</v>
+
+00:10:40.810 --> 00:10:41.730
+<v April King>Gather,</v>
+
+00:10:42.990 --> 00:10:55.490
+<v April King>you know what it's trying to do is a lot more focused. It's just like here is every card in a set, but it's not trying to organize like you're all the different necessarily. Like here all the different arts for it, you're all the different. There's lots and lots of things that cards do.</v>
+
+00:10:55.700 --> 00:10:56.040
+<v Mark Rosewater>That.</v>
+
+00:10:56.910 --> 00:11:02.740
+<v April King>If you're, if you are just trying to have a, a way to like find all the cards that exist by like their name, yeah,</v>
+
+00:11:03.380 --> 00:11:23.800
+<v April King>that's one thing. But if you're trying to have a comprehensive database of every printing of every Magic card ever made, yeah. And you want it to be something you want it to be easily searchable, then you have a lot more problems When Wizards keeps innovating. I I'm I'm like living in dread of like for the first like triple sided card or like, I don't even know what's going to happen.</v>
+
+00:11:23.810 --> 00:11:29.940
+<v Mark Rosewater>Next, but I mean in the in the quarter for example, we just introduced the idea of a card that has two names that was a brand new one.</v>
+
+00:11:30.370 --> 00:11:32.310
+<v April King>Yeah, yeah. No, it's, it's,</v>
+
+00:11:34.300 --> 00:11:42.530
+<v April King>it's very, very tricky because it's just that one card. Yeah. And it has yeah, that, that was also. Thank you. Thank you for doing that that.</v>
+
+00:11:42.540 --> 00:11:42.710
+<v Mark Rosewater>Was.</v>
+
+00:11:44.230 --> 00:11:53.360
+<v April King>For me, I I just get to watch the people who work on this stuff suffer, so I get to enjoy the pain that they go through. But it can definitely be a challenge at.</v>
+
+00:11:53.370 --> 00:11:55.770
+<v Mark Rosewater>Times. Yeah, I mean, what? The other thing is that that</v>
+
+00:11:56.610 --> 00:12:14.200
+<v Mark Rosewater>there's two different things. I think in a database, 1 is just having the information and the other is making it such that people can find what they want. Because the way I explained it is, let's say I have a pile of shoes and let's say I have 20,000 shoes and I just put them in a giant pile on the floor.</v>
+
+00:12:15.100 --> 00:12:45.590
+<v Mark Rosewater>That doesn't mean you can find what you like. Just because the database has it doesn't mean that you can easily find it. And another thing that that you guys do really well is I want to build a deck. So I'm looking for a particular thing. Like I want to not only do I just want to find stuff, but I want to find stuff from my deck. So I want to search for something I care about, but I might care about something nobody else cares about or few people care about. And the flexibility of the way that scrapple works is very fascinating to me because no matter what you want, in fact you guys have been doing, I don't know what to call it.</v>
+
+00:12:45.670 --> 00:12:51.600
+<v Mark Rosewater>Were you? You look for something, people code it, and then I can look for people looking left or whatever, whatever the.</v>
+
+00:12:52.290 --> 00:13:16.320
+<v April King>Yeah, yeah. So, so there's actually, so Skyfall is actually 2 databases and someday we hope to get them integrated into one database. So we have the main Skyfall search engine, which is what most people are familiar with when they think of Skyfall. We also have Tagger. Tagger is is it's a it's a database of the arts that appear on Magic cards.</v>
+
+00:13:16.480 --> 00:13:25.230
+<v April King>So like with a Magic card, everything on it is easily categorizable right outside of the art. Right. You have a name? Yeah. The man A.</v>
+
+00:13:25.240 --> 00:13:26.370
+<v Mark Rosewater>Copy. It's all.</v>
+
+00:13:26.380 --> 00:13:39.750
+<v April King>Text. Yeah, it's all text, right? Yeah. Arts. However, there's nothing I can't see. Our database can't look at a tiny piece of card, be like, there's a sword, there's a woman looking left, there's a tree and like,</v>
+
+00:13:40.370 --> 00:13:57.320
+<v April King>so it can't know that. But people, especially people who play commander, yeah, really, really, really care about that sort of stuff, right? Like they want to have their their, their, their deck of women enhance, right? They want to have their database of dogs who are</v>
+
+00:13:58.720 --> 00:14:25.990
+<v April King>who are white dogs or whatever, right? Yeah, they want to have their database of specific, very specific visual things and that's great, but that's very hard to do in a database, right, Tagger, we enlist the entire community who like new set comes out, look at all of these cards, tag all of the attributes in them so that people can search for cars with those attributes in the arts. Yeah, now that is pretty complete when it comes to newer cards, right? But when you get to like,</v>
+
+00:14:26.680 --> 00:14:27.780
+<v April King>you know, there's been</v>
+
+00:14:28.520 --> 00:14:32.770
+<v April King>20,000 cards or whatever, but there's way more hearts than that, right, Right. Many cards.</v>
+
+00:14:32.780 --> 00:14:34.190
+<v Mark Rosewater>Have multiple art? Yeah.</v>
+
+00:14:34.240 --> 00:14:40.790
+<v April King>Yeah. And like, because it is entirely people powered, Yeah. It's not powered by an algorithm, right.</v>
+
+00:14:42.350 --> 00:15:02.100
+<v April King>Some of those older cards are slower to get tagged completely. But someday, yeah, the hope is to be able to have the two databases integrated. So for example, you could search for women looking left who have first strike. Yeah. And I think that would be super cool. So that's the future someday, but we're still working on that one, so.</v>
+
+00:15:02.710 --> 00:15:13.110
+<v Mark Rosewater>OK, so something that I think you do, I lose at least sometimes do. So there's always cards on the front of of it, and it takes a while to realize that the cards are themed.</v>
+
+00:15:14.000 --> 00:15:16.890
+<v Mark Rosewater>Do you always, do you always do the themes or different people do the themes?</v>
+
+00:15:17.060 --> 00:15:24.140
+<v April King>Different people do the themes. So like we have a little group, we have the Skripal core team, yeah. And we usually will discuss what the themes are going to be.</v>
+
+00:15:24.280 --> 00:15:25.310
+<v Mark Rosewater>How often is the theme up?</v>
+
+00:15:26.580 --> 00:15:43.240
+<v April King>It varies a lot. We've had things that are up for just like one day because they're like little because we, we actually have people who check the Skyfall themes every single day. Yeah, right. Whenever we change the theme, we will get notices on Twitter like, well, have your theme. That's so cool. And yeah, so have some.</v>
+
+00:15:43.250 --> 00:15:50.990
+<v Mark Rosewater>Better the themes are sometimes complex other themes like sometimes they're easy, but sometimes they're like, what is this theme? You have to figure out the theme.</v>
+
+00:15:51.280 --> 00:15:54.540
+<v April King>Right. Yeah, exactly. And some of them are really obscure too. So like,</v>
+
+00:15:55.810 --> 00:16:09.100
+<v April King>we, we, we could put like a, a Mark Rosewater birthday theme up on the home page, right. And the very small subset of people who follow you and know your birthday, yeah, get the theme. But like most people be like I, I don't get these cards.</v>
+
+00:16:09.110 --> 00:16:10.570
+<v Mark Rosewater>At all. Yeah. So this.</v>
+
+00:16:10.580 --> 00:16:10.980
+<v April King>Year.</v>
+
+00:16:11.610 --> 00:16:22.290
+<v Mark Rosewater>I know I sent you, I sent you a little thank you. This year is my birthday, May 25th. Those are my birthday and on the site for the day, they just the themes I like,</v>
+
+00:16:23.340 --> 00:16:38.210
+<v Mark Rosewater>which I mean, most of the cards I also made, but that's because I I made cards. I made cards that I like. But anyways, the kind of thing that I saw and like, oh, I don't know how people, I mean, some of my fans might know obviously, but it was very touching me like, ohh, they remember their birthday so.</v>
+
+00:16:38.680 --> 00:16:52.890
+<v April King>I like Skyfall. Like the people who work on Skyfall are like pretty progressive people. We've got a very diverse group of people who work on Skyfall, and so a lot of our themes are based around things like Black Lives Matter or,</v>
+
+00:16:53.050 --> 00:17:06.840
+<v April King>you know, whatever, you know, we feel like it's important to send a message to the Magic community that like we care and we support about these issues that people also care about. And it's hard because you know, it's, it's just six cards on the bottom.</v>
+
+00:17:06.850 --> 00:17:08.560
+<v Mark Rosewater>Of the right, but it's only 6 cards.</v>
+
+00:17:09.230 --> 00:17:11.400
+<v April King>I think it's just is it? I always forget if it's six or.</v>
+
+00:17:11.410 --> 00:17:15.560
+<v Mark Rosewater>Seven, I think 6 is right. No, it's seven. It's 7. OK.</v>
+
+00:17:15.650 --> 00:17:17.270
+<v April King>It's 4 on the top and three on the.</v>
+
+00:17:17.280 --> 00:17:21.080
+<v Mark Rosewater>Bottom So sometimes you have to themes. There's at least 7 cards, right?</v>
+
+00:17:21.470 --> 00:17:22.260
+<v April King>Yes, that's also.</v>
+
+00:17:22.270 --> 00:17:22.600
+<v Mark Rosewater>Tricky</v>
+
+00:17:23.050 --> 00:17:24.710
+<v Mark Rosewater>the thieves like ohh, there's six cards</v>
+
+00:17:26.220 --> 00:17:26.950
+<v Mark Rosewater>like it's funny I.</v>
+
+00:17:26.960 --> 00:17:35.670
+<v April King>Mean, yeah, we, we, we want you to complete 7 card cycles. We don't care about 5 card cycles, right? Don't care about it. Don't care about vertical cycles, horizontal cycles. We want 7.</v>
+
+00:17:35.680 --> 00:17:40.330
+<v Mark Rosewater>Cards you should text me Go. We we need one more dog looking left. He had another dog looking left. Please.</v>
+
+00:17:41.710 --> 00:17:43.430
+<v April King>So I alright, I'll make sure I do that.</v>
+
+00:17:43.440 --> 00:17:46.490
+<v Mark Rosewater>For sure. OK, so the</v>
+
+00:17:47.870 --> 00:18:07.740
+<v Mark Rosewater>let's let's move on a little bit. Another thing that I have a lot of fun, like one of the things that I find very interesting is watching the Magic community. So like Magic Twitter, for example, is its own entity. Like, like one of the things I found is that communities congregate around where they can communicate.</v>
+
+00:18:08.420 --> 00:18:17.570
+<v Mark Rosewater>So for example, I have a blog on Tumblr. So there's like a Tumblr community, there is a Reddit community, There is, you know, name, name your</v>
+
+00:18:18.890 --> 00:18:27.850
+<v Mark Rosewater>thing of choice, you know, Facebook name. However you, whatever social media you do Snapchat, you know, like I'm, I'm on TikTok, you know, there's a, there's a magic TikTok room.</v>
+
+00:18:28.800 --> 00:18:33.520
+<v April King>So I, I, I just have to say that personally that like just blows my mind. Like</v>
+
+00:18:34.430 --> 00:18:34.760
+<v April King>like</v>
+
+00:18:36.060 --> 00:18:44.510
+<v April King>Mark Rosewater, who is a touch typist, also is on TikTok. Like these things are like these. They're just, they're just so hard.</v>
+
+00:18:44.520 --> 00:19:05.970
+<v Mark Rosewater>To hold here's why I went TikTok. Here's why. I mean, not that I post a lot of TikTok is I have a I33 kids. One of my daughters, Sarah is 16 and she's on TikTok all the time. And one of the things I tried to do is I, I, I'm trying, I try to be on a bunch of different platforms. So I wanted to reach different audiences. And I've been on Twitter forever. I've been on Tumblr forever.</v>
+
+00:19:06.090 --> 00:19:23.890
+<v Mark Rosewater>I've been on Instagram for quite a while. I was on Google Plus for a while before that went away. And so I was looking for what to do and I, I looked at Snapchat, but the nature of Snapchat is not super conducive because it goes away right away. I want to post things that people can go like I I want to post things people can talk about and go back and look at.</v>
+
+00:19:24.120 --> 00:19:24.770
+<v April King>You want to build a.</v>
+
+00:19:24.780 --> 00:19:36.450
+<v Mark Rosewater>Little community. I want to build community and so my daughter encouraged me to do TikTok and I'm like OK I need your help. She's my advisor. And so Tick tock's been a combination of things she suggested and things I suggested.</v>
+
+00:19:36.520 --> 00:19:57.600
+<v Mark Rosewater>You probably can tell them apart. Everything she suggested if you don't know TikTok is like what is going on because I post my TikTok in other places and some of the stuff is mine. Like I've done some puzzles and things. I did a little a little mini comedy video. But when I'm like dancing or something for like 30 seconds, that's my daughter. But I do, I do try to mix it up. So.</v>
+
+00:19:57.710 --> 00:19:59.810
+<v April King>I had a hunch that was the case, so it's good to hear some.</v>
+
+00:19:59.820 --> 00:20:06.600
+<v Mark Rosewater>Conference, yeah, the one in the car where we'll do a little dance moves that we were waiting for pizza and she's like, can we do a little thing? So she told me to dance move so.</v>
+
+00:20:06.880 --> 00:20:14.010
+<v Mark Rosewater>If you want to see me do dance with my daughter, you can you can go to tick tock. So. But anyway, you magic Twitter is sort of your realm.</v>
+
+00:20:14.660 --> 00:20:24.890
+<v April King>Is my realm yeah I've I've. I have like I have a Tumblr that's just, it is just an evil version of Mark Rosewater Tumblr. Yeah, but like I'm not on there that often. I mostly</v>
+
+00:20:26.230 --> 00:20:34.270
+<v April King>I actually have no idea how you do what you do. You have, you must have way more, you obviously have way more energy than I do. But I have like 2 little kids</v>
+
+00:20:35.700 --> 00:20:36.680
+<v April King>and</v>
+
+00:20:37.710 --> 00:20:55.720
+<v April King>it's just really, really hard to find the time Yeah to like do more than just Twitter for me. Like I would love to be active on other places and yeah, I stream like I wanna stream a lot on Twitch, but it's just like I like my kids get to bed at 10:00 and I'm like I it's hard an hour past my bedtime. I don't stream so.</v>
+
+00:20:55.810 --> 00:21:01.820
+<v Mark Rosewater>Yeah, it is. I don't know. I have. I like doing it, so who knows where comes from.</v>
+
+00:21:02.370 --> 00:21:07.720
+<v April King>Twitter, Twitter. Twitter is my room. I really, really enjoyed the Twitter platform. There's a few things I don't like about it,</v>
+
+00:21:07.810 --> 00:21:08.590
+<v April King>yeah.</v>
+
+00:21:09.320 --> 00:21:12.230
+<v April King>Namely that I can't have pulse of five options that really.</v>
+
+00:21:12.300 --> 00:21:13.370
+<v Mark Rosewater>I know, I know that.</v>
+
+00:21:13.500 --> 00:21:14.670
+<v April King>That really hurts so.</v>
+
+00:21:14.680 --> 00:21:23.490
+<v Mark Rosewater>Much. Here's my toothpick Twitter Here's my two things about polls. You and I can share our our cause. You and I do a lot of polls. Between us, we might do the vast majority of magic polls on the.</v>
+
+00:21:23.820 --> 00:21:25.400
+<v April King>Probably 95% between.</v>
+
+00:21:25.410 --> 00:21:39.600
+<v Mark Rosewater>The two of us, yeah. So this my two, my 2 pet peeves. That's one of them is sometimes I just want more than four options. And the second thing is it doesn't give me my results. Like just tell me what the percentages are. Just tell me like, I have to have people look in the code.</v>
+
+00:21:39.670 --> 00:21:46.590
+<v Mark Rosewater>Tell me. I mean, you probably look at yourself, but it's like, could you just tell me my percentages, please? I posted it. Tell me, tell me how many people said this and that.</v>
+
+00:21:46.680 --> 00:21:51.370
+<v April King>Like that's the numbers if if you vote in the poll, I think it gives you a notification I think or.</v>
+
+00:21:51.380 --> 00:22:00.040
+<v Mark Rosewater>What I mean, what I want is not I I can see the final percentages. I guess what I want is how many people voted for this. I want actual numbers because.</v>
+
+00:22:00.050 --> 00:22:03.480
+<v April King>Right. Like how hard would it be for them to have like a little thing you just hover your mouse over the?</v>
+
+00:22:03.490 --> 00:22:04.810
+<v Mark Rosewater>Percentage and shows the number.</v>
+
+00:22:04.820 --> 00:22:09.580
+<v April King>Actual number, yeah, like I find it very frustrating when I'm like, I don't know, like</v>
+
+00:22:09.810 --> 00:22:18.770
+<v April King>it gets 3000 votes. I it doesn't, in the end it doesn't matter. But like, I really want to know if it was separated by one vote. Yeah, by like 30 votes like.</v>
+
+00:22:19.180 --> 00:22:24.180
+<v Mark Rosewater>When it's 5050, if it's 5050, this person wins and go, but by how much they want to know</v>
+
+00:22:25.420 --> 00:22:55.720
+<v Mark Rosewater>what was it 12? I mean, the other thing is funny for me is I mean, we can talk a little bit about talk about doing polls. So I started doing head-to-head. I originally wanted to do on the website. And for years I tried to get him on the website and they just wouldn't do it for whatever they they couldn't do it or whatever. They didn't have the software or something. And then the second I realized that Twitter started doing the polling options, like I'm just going to do it myself. And I started doing my head to heads. And then you, you really, let's talk about your polls. You love going off.</v>
+
+00:22:55.810 --> 00:22:56.430
+<v Mark Rosewater>I mean, I</v>
+
+00:22:57.410 --> 00:23:02.200
+<v Mark Rosewater>you, you, you seem to love. I'll do a poll and then you'll do like your warped version of my poll.</v>
+
+00:23:03.130 --> 00:23:05.140
+<v April King>Yeah, I, so, you know, it's interesting.</v>
+
+00:23:07.610 --> 00:23:24.780
+<v April King>I, I first started really doing polls on Twitter when you like, I was like, ohh, Mark, Mark is doing head-to-head polls on Twitter. So I should also do evil. I should do evil head-to-head polls on Twitter. And like I've done things like I'm kind of looking at my stack here because I've got a bunch of them here, but like</v>
+
+00:23:26.220 --> 00:23:42.060
+<v April King>head-to-head fun things with this one that you have, which I think we've now gotten like 75% of them by now, including things like squirrels and standard Great Designer Search 3 Jaya Ballard. Like they were all on this list at one point and I'm gonna claim all the credit for them appearing that.</v>
+
+00:23:42.070 --> 00:23:44.090
+<v Mark Rosewater>Was the reason we did all of those things was your?</v>
+
+00:23:44.100 --> 00:23:45.950
+<v April King>Poll was my poll. I know</v>
+
+00:23:47.420 --> 00:23:53.970
+<v April King>greatest villains of all time, which is not like based on magic villains, but things on like the like</v>
+
+00:23:55.300 --> 00:24:07.400
+<v April King>like game store bathrooms or the shuffler yeah classic, classic tropes of or like Dryad Arbor where it looks like a forest like yeah, funny things like that. So I started doing these poles and</v>
+
+00:24:09.620 --> 00:24:39.870
+<v April King>what's fat? What I found is that people are really, really interactive polls. Like you can make a post, you make a comment, Yeah. And you know, you'll get some responses and stuff, and that's great. But like, if you do a poll where people have to pick something, they love to talk about why they made their decision and why their decision is the right one. Yeah. And that to me is, is what it really, really enjoy. Like, I don't go to Twitter to just post into the void. I think that's actually the least interesting part of Twitter. I I like going to Twitter because I want to talk to people like it's my, it's my</v>
+
+00:24:39.980 --> 00:24:57.450
+<v April King>yeah, I'm a stay at home mom, you know, works from home. Now there's COVID-19. Twitter is my social interaction with people and like, I want to talk to people. So that's why I love pull so much. I don't know if you found the same thing with your polls. We're like people really get invested on them. I.</v>
+
+00:24:57.600 --> 00:25:11.470
+<v Mark Rosewater>I think so. The one thing Twitter will do also, I don't know if Twitter is for everybody, but I, I got my little blue check, my little verified thing. They'll give you data on sort of what what how you're doing, so you can see impressions and everything.</v>
+
+00:25:11.600 --> 00:25:16.230
+<v Mark Rosewater>So my impressions tripled when I started doing head-to-head. It was insane.</v>
+
+00:25:16.340 --> 00:25:21.450
+<v April King>Yeah, it's really crazy like this. Just yeah, it's just so much better for like, getting people to open up.</v>
+
+00:25:21.520 --> 00:25:22.330
+<v Mark Rosewater>Yeah.</v>
+
+00:25:22.580 --> 00:25:28.590
+<v April King>And, and like they're really fun. Like I remember, I think my favorite pole you ever did was I was like,</v>
+
+00:25:29.320 --> 00:25:35.720
+<v April King>people you want to return. I forget, I forget what it was, but at one point it was like Erza versus was it Jaya?</v>
+
+00:25:35.730 --> 00:25:37.790
+<v Mark Rosewater>I think it was. I think Erza Jaya was the finals. Yeah, I think.</v>
+
+00:25:37.800 --> 00:25:47.130
+<v April King>That's it versus Jaya was the finals and I'm like, this cannot stand. I find Urza to be a detective like he's a hero, sort of. He's a kind of an even know.</v>
+
+00:25:47.140 --> 00:25:50.210
+<v Mark Rosewater>He's, yeah, he's morally Gray, morally.</v>
+
+00:25:50.220 --> 00:25:59.590
+<v April King>Gray character and like I love Jayla. She's my favorite. And yeah, I I went, I went to bat and I was like, I only have fake. I mean, at the time we had like 15,000 flowers or whatever</v>
+
+00:25:59.660 --> 00:26:09.200
+<v April King>and I'm like, I just needed. It was so close. I was like, I just need to move the needle. Just just 1% to score the moral victory and like 181 by like 1/10 of a percent. It just felt so good.</v>
+
+00:26:09.350 --> 00:26:10.330
+<v Mark Rosewater>Yeah, yeah. No, it's</v>
+
+00:26:11.080 --> 00:26:23.620
+<v Mark Rosewater>it is fine. So one thing about the Twitter like for those that don't know, so those that aren't on Twitter, what give me a I mean not give me sort of a take on what Matthew Twitter is. How does matter Twitter? How does it function you think?</v>
+
+00:26:24.000 --> 00:26:31.150
+<v April King>Oh golly, Oh my. Geez, that's a that's a deep? I asked you to send me questions to prepare if they were going to be hard ones.</v>
+
+00:26:32.500 --> 00:26:34.350
+<v April King>Magic Twitter is</v>
+
+00:26:35.090 --> 00:26:47.580
+<v April King>you know, it's it's there's people like to think of it as like monolithic thing, but I I've definitely found that there are definite subgroups of people that folks tend to follow. Like there are there are there are the Wizards like you</v>
+
+00:26:48.540 --> 00:26:59.360
+<v April King>sharp like the various people who are like very visible on Twitter. Yeah, Ethan Gavin and so on. They're the pros. Make some people just follow pros like they just follow people who.</v>
+
+00:26:59.370 --> 00:27:01.150
+<v Mark Rosewater>Are who are very good at magic and play MPR.</v>
+
+00:27:01.460 --> 00:27:09.920
+<v April King>Magic, right? Like then there are people who just follow like the commander, people like Shivam and whatnot, people like on the commander committee. And then there's like people who just like follow</v>
+
+00:27:10.900 --> 00:27:33.000
+<v April King>comedians, right? Like people who just like, at least if they think they think I'm funny as much as my children don't agree, but like people who just do like weird stuff, who just post about funny things on magic, who, who are just very interactive. So that's kind of, that's kind of the little circle that I like to fall into, but it's definitely not like except for you, I think you and maybe the professor are followed by</v>
+
+00:27:33.900 --> 00:27:38.330
+<v April King>maybe the magic Twitter community at large. But most people tend to follow certain subgroups, I think.</v>
+
+00:27:38.340 --> 00:28:03.710
+<v Mark Rosewater>But one of the fun things about Twitter for those who have on Twitter is you pick and choose what you wanna see. So you find the people that you find interesting and then you follow those people and then you can interact with them and, and independently. For example, one of the fun things about Twitter is someone could say something and I can, I'll respond. I respond to Twitter just because I'm busy. But I mean, if someone ask a quick question, I know the answer, I'll just answer on Twitter or something comes up.</v>
+
+00:28:03.840 --> 00:28:32.440
+<v Mark Rosewater>They, I, I use Twitter a lot, just communicate with people because it's very interesting and very fast. And if you've never been on Twitter and your Magic player, there isn't, there are so many people, I mean, such a choice of people, you know, whether it's people who work on magic, people who, you know, do magic as, as a, you know, the press or people that sort of, I don't know, call them the contributors that sort of talk about magic. There's people like you that are sort of just, you know, making commentary and stuff.</v>
+
+00:28:32.670 --> 00:28:33.380
+<v April King>Terrible people.</v>
+
+00:28:33.390 --> 00:28:34.150
+<v Mark Rosewater>Yeah,</v>
+
+00:28:34.230 --> 00:28:53.840
+<v Mark Rosewater>but anyway, it's one of the things that I enjoy about it is you pick and choose what you want. You get to follow people and you get into you'll get into heated discussions about all sorts of things. In fact, one of the things I find funny is at Wizards in the Pit, we will go off on random tangents like I do comics about it where we're just arguing about how good a basketball team the Lord of the.</v>
+
+00:28:53.850 --> 00:28:55.240
+<v April King>Rings would be love. Tales from the Pits.</v>
+
+00:28:55.250 --> 00:29:04.120
+<v Mark Rosewater>They're great. And anyway, so it's interesting how I enjoy that. And Twitter has the same kind of quality where like, for example, I'll make a comic about something</v>
+
+00:29:04.230 --> 00:29:23.170
+<v Mark Rosewater>and then just people will go off or whatever, you know, you know, and it's just funny to watch people. Like I had a comic yesterday where I was talking about if Magic Spell said Yelp reviews. And then people are like, what are Yelp reviews from Magic Spells and going off, you know, and I think there was a whole thread. It was fun so.</v>
+
+00:29:23.240 --> 00:29:25.860
+<v April King>You know, one thing I've always wondered is that like, I have never,</v>
+
+00:29:26.630 --> 00:29:36.130
+<v April King>I, I've never gotten a chance to ask you this question because it's so weird, but it's related to Twitter. OK? I don't think I've ever seen you like a Twitter post, have you? Do you ever like Twitter posts?</v>
+
+00:29:36.140 --> 00:29:41.370
+<v Mark Rosewater>I don't like, I don't like. I mean, well, I enjoy Twitter posts. I don't. I don't hit the little heart. I don't tend to.</v>
+
+00:29:41.380 --> 00:29:41.900
+<v April King>Hit the little.</v>
+
+00:29:41.910 --> 00:29:56.040
+<v Mark Rosewater>Button yeah, I I've never gotten the habit of it yeah. So yes, I've never gotten I literally like not I mean not that I haven't actually enjoyed things, but I've never hit the like for anything, for whatever it is. I never, I don't know, I just never got into the style of doing that so.</v>
+
+00:29:56.530 --> 00:29:58.750
+<v April King>It's totally fair, I was just curious as to how that happened.</v>
+
+00:29:58.760 --> 00:30:00.080
+<v Mark Rosewater>So yeah, I also.</v>
+
+00:30:00.090 --> 00:30:04.190
+<v April King>Like when I like do blue check mark people get the option to like hide all of their likes or something?</v>
+
+00:30:04.420 --> 00:30:16.300
+<v Mark Rosewater>Ohh, no, no, no, I by the I was so excited when I got my blue check. I was I was crazy excited and I went to my I went to my family like I got a blue check and then like we have no idea which talking about, but you seem especially.</v>
+
+00:30:16.310 --> 00:30:19.490
+<v April King>Because I work in tech literally, I mean</v>
+
+00:30:20.240 --> 00:30:35.870
+<v April King>like 5 blocks away from the Twitter headquarters. I know friends. I have coworkers, ex coworkers who work at Twitter. I'm like go just give. Just give me that book check. That's all. I just give it to me. I just wanna like, no April, we're not. I think at this point it's almost like half out of spite. They're like you're just never you're.</v>
+
+00:30:35.880 --> 00:30:50.570
+<v Mark Rosewater>Never gonna. The thing is weird is there's people that just decide at some point that you're worthy of a Blue Jack. And it's not, there's no rules or anything. It's just like at some point you get 1 and I just got one. At one point I got it. So I, I just was so excited</v>
+
+00:30:50.640 --> 00:30:52.500
+<v Mark Rosewater>kind of kind. It's very. Anyway it was.</v>
+
+00:30:52.510 --> 00:30:55.670
+<v April King>Like it used to be that there was a page you could go to and you could be like,</v>
+
+00:30:56.450 --> 00:31:06.310
+<v April King>please verify my profile. Here's a bunch of evidence or whatever. They're like, you have to show that you're a significant person for whatever reason. Yeah. And you could go to this page and submit evidence and then they would give you a ruling. And then they're like,</v>
+
+00:31:07.210 --> 00:31:10.610
+<v April King>we don't want to do this, this is just too much work. So now it's just essentially appears at random.</v>
+
+00:31:10.620 --> 00:31:12.550
+<v Mark Rosewater>Well, there's a secret cabal or something they did.</v>
+
+00:31:12.560 --> 00:31:15.980
+<v April King>There, there there is a secret cabal yes of of blue check mark.</v>
+
+00:31:15.990 --> 00:31:36.920
+<v Mark Rosewater>Or game. So so the one the one thing I'm trying to do with a lot of my interviews is I'm trying to encourage people to expand their magic awareness a little bit. So the two big things from today for you one is check out Twitter magic Twitter's a lot of fun. There's a lot of people to follow and you can pick and choose like you can customize, like you watch the professional videos, you can follow me watch Megan Maria. Both of them are, you know,</v>
+
+00:31:37.130 --> 00:32:05.610
+<v Mark Rosewater>everybody, every magic celebrity you can think of probably is on Twitter or the vast, vast majority of them is, including not just me, but a lot of people that work wizard. A lot of people work Wizards at Twitters. And so anyway, a there's Matthew Twitter, so you never do matter. That's fun to do. The second thing is Skyfall is a really good database. It's I I do use Skyfall from time to time and it's, you know, when I want to find, especially when I want to find a weird obscure things. You guys have the best at finding very weird and offbeat things to look for.</v>
+
+00:32:07.090 --> 00:32:12.320
+<v April King>I get a lot of questions from from various Wizards like how do I do this one thing on?</v>
+
+00:32:12.460 --> 00:32:12.880
+<v Mark Rosewater>Yeah.</v>
+
+00:32:13.160 --> 00:32:13.850
+<v April King>Could you please help me?</v>
+
+00:32:13.860 --> 00:32:20.920
+<v Mark Rosewater>Out yeah, it's funny, I messaged you all the time like I want to find this thing how do I find this thing? And you'll see little code and I'm like I don't know I would.</v>
+
+00:32:20.930 --> 00:32:21.970
+<v April King>Have you know what it means? But.</v>
+
+00:32:23.520 --> 00:32:33.060
+<v Mark Rosewater>So I am learning by the way, that you could cause you can, there's a page you can go to, but you can if you know the code, you can just type it in the bar. So I'm a little bit learning, learning the code of how to type in the bar. So I'm.</v>
+
+00:32:33.070 --> 00:32:41.870
+<v April King>The vast majority of people, I think eventually we're in the special syntax because it makes their searching much much faster. Like color equals blue CMC greater than.</v>
+
+00:32:41.880 --> 00:32:45.430
+<v Mark Rosewater>Three, Yeah, I'm learning text page. I'm learning. Getting better. I'm getting better.</v>
+
+00:32:45.440 --> 00:32:46.470
+<v April King>Remember when you first started?</v>
+
+00:32:46.480 --> 00:32:47.160
+<v Mark Rosewater>I was thinking.</v>
+
+00:32:47.500 --> 00:32:48.320
+<v April King>You just do like</v>
+
+00:32:49.100 --> 00:32:50.690
+<v April King>color equals blue. That's how you do it.</v>
+
+00:32:50.700 --> 00:33:08.200
+<v Mark Rosewater>Mark Yeah. OK. Anyway, I am approaching my desk, so I I've made it to my workspace. So I need to wrap up. So when I come to this, we all know that means that means at the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. But I want to thank April for being with us. Thank you, April, so much.</v>
+
+00:33:08.300 --> 00:33:11.110
+<v April King>Thank you so much Mark for having me and it's been a really fun time.</v>
+
+00:33:11.370 --> 00:33:17.050
+<v Mark Rosewater>And so it was quite enjoyable. So everyone, thanks for joining us and we will see you next time. Bye bye.</v>

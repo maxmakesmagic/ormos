@@ -1,0 +1,382 @@
+WEBVTT
+
+00:00:00.870 --> 00:00:17.960
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so as you know, I've been using my time at home to do interviews, which are hard to do in the car. And so today I got Glenn Jones, and he and I are going to talk about unstable. Hey, Gun.</v>
+
+00:00:19.080 --> 00:00:20.290
+<v Glenn Jones>Hey, Mark, how's it going?</v>
+
+00:00:20.540 --> 00:00:27.750
+<v Mark Rosewater>So nowadays you you do a lot of game design, but back in the day, which we're going to talk about today, you were an editor, correct?</v>
+
+00:00:28.340 --> 00:00:30.160
+<v Glenn Jones>Yeah, that was how I got my start at Wizards.</v>
+
+00:00:31.510 --> 00:00:50.400
+<v Mark Rosewater>So a lot of the talk today and and I had another podcast with Matt Tabak. So you're my second editor. But one of the things I've been trying to do with these interviews is just show different facets of Magic design, because there are a lot of moving pieces that I don't think the audience quite realizes until you start interviewing all the people that do all the different jobs.</v>
+
+00:00:52.520 --> 00:01:07.940
+<v Glenn Jones>Yeah, I agree. Certainly as a former editor, I know that there are just skills and knowledge that I bring to the the role that not everyone necessarily has. And that's true of everyone who came from a different background, which we have a super diverse set of professional backgrounds among our designers.</v>
+
+00:01:09.030 --> 00:01:20.020
+<v Mark Rosewater>OK, so let's dive in. So Unstable is a really weird thing to edit. So what? Let's just jump into like, what was the biggest challenge for you as the editor of Unstable?</v>
+
+00:01:21.740 --> 00:01:43.810
+<v Glenn Jones>Well, one of the interesting things about it was it was, if I recall correctly, the second set that I was the lead editor of it wouldn't went Conspiracy 2 and then unstable, which are themselves both like different sets from conventional magic as well. So I was kind of like learning the learning on the job, but also, you know, learning with some instruction manuals that didn't quite match up with what we might be doing.</v>
+
+00:01:45.290 --> 00:01:46.230
+<v Glenn Jones>So for me</v>
+
+00:01:46.850 --> 00:02:17.610
+<v Glenn Jones>it was a lot of, you know, how much are we supposed to kind of like hand wave through and just be like, yeah, that's how it works or people will get this. And how much of it do we need to try and find like clean Magic language that we can lean on to communicate with the rules more cleanly? Which I think we wound up going a little harder, harder into like this is a Magic card. It reads mechanically and functionally like a Magic card then the previous sunsets had done with Unstable. And I think part of that maybe was just a symptom of my</v>
+
+00:02:17.680 --> 00:02:20.250
+<v Glenn Jones>trying to be like more precise as a newer editor as well.</v>
+
+00:02:21.610 --> 00:02:31.500
+<v Mark Rosewater>And also a lot of time. I mean the other big thing is 13 years had passed since we had had an unset before and just how we made Magic sets and radically changed.</v>
+
+00:02:33.540 --> 00:02:59.040
+<v Glenn Jones>And one of the things I also brought to this experience was I played a lot with those sunsets, like the first one Unglued I played with when I was in like 6th grade. I remember buying those packs and playing them at school and then Unhinged when I was in college. I play with my roommates at the kitchen table. So I had a lot of like experience drawing on like what were the things that confused me or what were the things that, you know, were clear enough and that that guided some of my decision making as well.</v>
+
+00:03:00.000 --> 00:03:20.330
+<v Mark Rosewater>So why don't we start talking about the main mechanics? So let's start with contraptions. So a contraptions obviously assemble, you had to assemble the contraptions, then contraptions where their own deck and then you you you built this contraption that sort of went off and every turn different things happen. What were the what were the biggest challenges for you with contraptions?</v>
+
+00:03:22.110 --> 00:03:32.220
+<v Glenn Jones>Well, we had to do First off with it and I'm sure you, probably you and Ben at least certainly would remember this well was a figure out exactly what we wanted them to do and what we didn't want them to do,</v>
+
+00:03:33.320 --> 00:03:55.130
+<v Glenn Jones>which is pretty common for an editor when something's like really tricky is you just ask for like, what's the list? You know, what does it have to do? What does it have to not do? And then try and work backwards to find a solution that fits. And in the case of contraptions, I think I even think this was from vision with the idea of using the card back to communicate this. I think that that was something you had originally.</v>
+
+00:03:55.140 --> 00:03:56.690
+<v Mark Rosewater>Yeah, that was from pretty early on.</v>
+
+00:03:57.180 --> 00:04:03.330
+<v Glenn Jones>Yeah. So once we had that kind of like inline, I actually worked a lot with Liz Leo,</v>
+
+00:04:04.050 --> 00:04:12.140
+<v Glenn Jones>who was at Wizards as a graphic designer back then and is now back to work as a producer in a different team. And</v>
+
+00:04:12.870 --> 00:04:38.230
+<v Glenn Jones>we really wanted to figure out what kind, how much information could we fit on the back? How could we organize it so that it communicates the actual mechanisms of contraptions? And also like, you know, would it, how could we match it to like what contraptions were? Which I'm pretty happy with the final results. I think it's just a really cool and innovative kind of take. It even has Magic: The Gathering on the back of a Magic card, which was something we weren't 100% sure we'd be able to do the whole time.</v>
+
+00:04:38.970 --> 00:05:00.170
+<v Glenn Jones>So that was the biggest challenge was just working with with Liz and figuring out how can templating and creative kind of align together to create this frame that has a ton of in game functionality, but also needs to look good and and be enjoyable and resident for the set. Once we got the the back of the card kind of put together,</v>
+
+00:05:01.230 --> 00:05:04.170
+<v Glenn Jones>contraptions themselves weren't really that tricky. Like the rules</v>
+
+00:05:04.940 --> 00:05:19.210
+<v Glenn Jones>are relatively straightforward. We had to, you know, like make some relatively short text for the back of the card so that it would fit. But the actual functionality is like pretty similar, pretty simple. You know, you flip it over, you trigger it. Lots of people are familiar with triggering Magic cards, so that part wasn't very hard.</v>
+
+00:05:20.190 --> 00:05:48.510
+<v Mark Rosewater>Right, I think, I think the hard part for contraptions that for us to communicate two things. One is it was an another deck and just the idea of what does that mean? What does another deck mean? And the second thing is the that there were three, what we call them sprockets. I think, you know, the idea that you would rotate between these three options of things happening and trying to get people to understand that like, you know, you're building this thing that not everything happened every turn was something that was a little confusing. Once people got it, they seemed to get it.</v>
+
+00:05:49.770 --> 00:06:22.320
+<v Glenn Jones>Yeah, it was definitely like the fact that you have a separate deck was something that was tricky to communicate. Like it takes a lot of words to say that kind of thing. So we wound up being, you know, kind of kind of careful about it. We put it in the reminder text of the cards in the set so that we didn't have to put it on the back of the deck itself, with the logic being, you know, if you if you have to have a contraption to assemble it, something has to say that there's a separate deck already on the battlefield. So we don't need to clarify that on the contraption cards themselves because you would never be looking at them unless you already had the reminder text in front of you</v>
+
+00:06:22.390 --> 00:06:23.110
+<v Glenn Jones>essentially.</v>
+
+00:06:24.710 --> 00:06:47.930
+<v Glenn Jones>So we're, we're pretty happy with that solvent. We did have to do some like kind of odd cut corners and stuff like the reminder text of Sprocket 1 follows Sprocket 3 on the back of the card was something that we arrived at when we just couldn't figure out a graphic design solution that was clear enough. We tried, you know, like little looping arrows and stuff like that among the gears. But in the end, we're just like, let's just make sure that people don't mess this up and just know exactly how it goes.</v>
+
+00:06:48.920 --> 00:07:06.840
+<v Mark Rosewater>And there was one other thing that I think through a wrinkle into things. So the entire contraption mechanic came about because of Steamflogger Boss, a card from a Future Shifted card from Future Sight. And we were trying very hard to make everything that Steam Fungus was true.</v>
+
+00:07:07.660 --> 00:07:14.170
+<v Mark Rosewater>So for example, I knew that like the creatures had to assemble rather than you the player assemble.</v>
+
+00:07:15.810 --> 00:07:30.120
+<v Mark Rosewater>Yep. And that I think if we had like it would just making the mechanic anew, probably you would have assembled. But because like the way Steamflogger boss was templated, the creatures had to assemble. So like we I know we spent some time making sure that was true.</v>
+
+00:07:31.290 --> 00:07:39.080
+<v Glenn Jones>Yeah, we mostly just templated all the creatures to be like. It assembles instead of assemble, which is a relatively small give,</v>
+
+00:07:39.830 --> 00:08:09.840
+<v Glenn Jones>obviously, like if a spell were to assemble it, it just says, you know, like assembles or could normally. I do think Steamflogger Boss is actually kind of an interesting kind of case study in that throw forward because, you know, obviously we did wind up being constrained a little bit by the rigor you control element, as you said, but also as a throw forward, like, you know, it's a card that doesn't need reminder text on it since it can't do the thing itself anyway. And that was I think kind of a clever little gimmick. They actually gave us obviously a ton of leeway to like make the mechanic</v>
+
+00:08:09.910 --> 00:08:14.950
+<v Glenn Jones>what we want since I think you, you know, you didn't really know exactly what it was when we steamfloggery in the first place.</v>
+
+00:08:15.020 --> 00:08:23.570
+<v Mark Rosewater>Well, not that when we made it, we had no intention of doing it. The problem was Aaron. Aaron used to write a weekly article and Aaron like</v>
+
+00:08:24.240 --> 00:08:32.790
+<v Mark Rosewater>just said in his article, we have no intention of ever doing this, which you should never say to the magic playing public because then it's like, oh, now we need you to do this.</v>
+
+00:08:34.010 --> 00:08:38.750
+<v Mark Rosewater>And we did look at places in non unseats to try to do contraptions, but</v>
+
+00:08:39.630 --> 00:08:42.140
+<v Mark Rosewater>the one we found was there was no way to sort of</v>
+
+00:08:42.990 --> 00:08:52.230
+<v Mark Rosewater>to like be fulfill the promise of it in a way that black border worked really cleanly with. And so silver border kind of just let us do things that we would be hard to do in a normal set</v>
+
+00:08:54.590 --> 00:08:55.640
+<v Mark Rosewater>like have another deck for.</v>
+
+00:08:55.650 --> 00:09:16.940
+<v Glenn Jones>Example. Yeah, I mean, I agree with that, although we've obviously like, you know, in recent time come a lot closer to that than maybe we used to be. Like the Dungeon is not super distant from having a separate deck in a sense. And actually, you know, when we were in a Fr, we did play versions of the Dungeon that did involve multiple cards, which was a little closer. Contraptions too.</v>
+
+00:09:17.150 --> 00:09:24.460
+<v Mark Rosewater>Right. I mean, I I do think the onsets are kind of future testing, like anything you see in an onset one day maybe we can do it.</v>
+
+00:09:24.530 --> 00:09:41.430
+<v Mark Rosewater>You know, there are a lot of things that have time. We'd like it's funny to go back and look at unglued and unhinged their cards there that like, why are these even in like, couldn't these just be done? Like nowadays they could be done, but at the time, you know, at the time, you know, mentioning teammate, we could never do that on it, you know, a black border guard.</v>
+
+00:09:42.230 --> 00:09:56.990
+<v Glenn Jones>Yeah, I mean, when I was leading Adventures in the Forgotten Realms Commander, obviously we added die rolling with Adventures in Forgotten Realms. And one of the first things I did on that team was go back to unhinged and unglued and unstable</v>
+
+00:09:57.980 --> 00:10:07.340
+<v Glenn Jones>and like just review the die rolling cards and see like what did we do that seems like it transfers what? What didn't transfer, etcetera, etcetera.</v>
+
+00:10:08.840 --> 00:10:14.530
+<v Mark Rosewater>OK. So the other mechanic which actually I think was a little more problematic was augmented host and augment.</v>
+
+00:10:15.180 --> 00:10:18.280
+<v Mark Rosewater>So let's talk with that one. Yeah, that's how the challenges of hosting augment.</v>
+
+00:10:19.980 --> 00:10:29.830
+<v Glenn Jones>Yeah, ohh, Host and augment. That 1 was definitely a bear in a way that contraptions weren't because it was just a pretty dramatic shift both in</v>
+
+00:10:30.900 --> 00:10:58.470
+<v Glenn Jones>like what we expect a Magic card to do and also just our process. Like a contraption is kind of simple in a way. Like the front side is just a Magic card. The backside is like a new back, but you can just print text. Not not too tricky, but Augment Host is in this space where it's like, it definitely is supposed to be a Magic card. Like it should look very much like one, but we need to offset text in some really peculiar ways, which are process is not generally designed to do in the 1st place. So there was a lot of work with typesetting, which is a different team</v>
+
+00:10:59.470 --> 00:11:07.090
+<v Glenn Jones>to figure out what were the, you know, actual possibilities here, Like how long could an ability be? Like, where could we put it?</v>
+
+00:11:07.830 --> 00:11:16.860
+<v Glenn Jones>How long, how, how wide can things be? Like, you know, there's got to be some overlap between the cards. What's the correct amount of overlap? What can we do that gets repeated over and</v>
+
+00:11:17.810 --> 00:11:47.780
+<v Glenn Jones>over, which wound up kind of being defined by the card type since the length of like, you know, creature—is basically consistent on every card. But of course, that's not 100% true since we also had the the hosts that are artifacts and we had to figure out a sale for like, OK, how does a host artifact creature and a host creature work? Because they have different sized pipelines, which we wound up kind of leaning in for all of these to the idea that these are this like Doctor Moreau type slap dashed together creature vibe. Like</v>
+
+00:11:47.850 --> 00:12:04.450
+<v Glenn Jones>let's lean into that with the typesetting and frame design. Like it's going to look a little weird and maybe a little awkward. And let's pretend that that's how it's supposed to look, right? Like we've got the graph paper nailed on to the card. Like that's, that doesn't, that's just, you know, a hokey kind of. Yeah, this is, you know, somebody put this together right now.</v>
+
+00:12:05.680 --> 00:12:06.790
+<v Glenn Jones>We've got the artifact</v>
+
+00:12:07.460 --> 00:12:37.390
+<v Glenn Jones>kind of broken off of the type bar and slapped into the rules text box so that it's always visible whenever your host or augmented. So those were kind of the tricky things that we worked again with typesetting and Liz Leo to figure out, like how how do we make sure that all of the information people need to know is always communicated? And then the art directors had a whole different thing that they had to work through, which was that large metal bar representing where the creatures are merged together. Like, how do you write</v>
+
+00:12:37.460 --> 00:12:55.300
+<v Glenn Jones>art descriptions and get art that's going to make sure all of these creatures are combining in ways that are, like, visually compelling? And I don't want to say not ridiculous because obviously they're all ridiculous, but we wanted to kind of like, make sense. Like when you merge 2 together, even though it's crazy, you're like, OK, yeah, now I have this thing. It looks like what it is.</v>
+
+00:12:55.370 --> 00:13:07.460
+<v Mark Rosewater>Yeah, the part. So Don Don Meehan was our art director and she is the one that came up with the bar because what happened was when we originally made the card, we we drew a little sketch of it. It was like a</v>
+
+00:13:07.530 --> 00:13:36.170
+<v Mark Rosewater>like a merfolk ninja or something like the front was a merfolk for the ninja, I think or show there was a shark ninja. The front was a shark that was a ninja. And I sort of showed that to Dawn. And she's like, well, that only works because you drew it that way. You're like every every left side and every right side have to go together. And then she came back said, OK, well, what if we do this little bar and then, you know, the far right side of every card has the bar on the far left side of every augment has a bar. And then you just put the bars together and like that was her solve and it worked really well.</v>
+
+00:13:36.890 --> 00:13:53.160
+<v Glenn Jones>Yeah. And it kind of it's philosophically owes something to like that tradition in stage magic too, right? Where like you just have two incredible things and then like a small curtain or something, and there's something in there. You don't know what it is, but that's where everything's happening. And that's the bar. The bar is where the magic happens here.</v>
+
+00:13:54.490 --> 00:14:04.620
+<v Mark Rosewater>Yeah, The other interesting thing about trying to make host and augment work was, um, the combinatorics of it were very complicated in that, umm,</v>
+
+00:14:05.570 --> 00:14:18.510
+<v Mark Rosewater>like any left side had to go with any right side. And I remember the big breakthrough we hadn't design was the idea that we do inputs and outputs so that the left side is always an input and right side is always an output. So any input could go with any output.</v>
+
+00:14:19.430 --> 00:14:40.280
+<v Glenn Jones>Yeah, I think that was a really charming execution that also kept the story of each side intact because it's not too difficult to do outputs that, you know, feel like a dog or a cat or whatever in the context of the set and that that helps the flavor a lot. We are also coming kind of recent, relatively recently at the time off of Pharaohs when we were</v>
+
+00:14:41.020 --> 00:15:12.720
+<v Glenn Jones>in the design. Here, it was like, I don't know, 2, two years after something when we were working on the sets. I mean, I know it was in development for like a long time, so predated theorist in the sense as well. But I know when I was working with with Ben Hayes in development, there was a lot of talk about, you know, like how do we want to make these work in in kind of a way that Bestow had had similar issues where it's like, you know, we want to make sure that if you're trying to augment on to something like it's not super easy for your opponent to just two for one, you constantly you're disrupt you in these weird ways. We wanted to make sure you were getting to do the thing</v>
+
+00:15:13.410 --> 00:15:17.060
+<v Glenn Jones>since it's a pretty fun thing and and it's a mainstay of the set, so we wanted to encourage it.</v>
+
+00:15:17.710 --> 00:15:36.700
+<v Mark Rosewater>Yeah, and there are a lot of like as fan concerns, like if you look at the set, there's a lot more hosts that low rarities and augments at higher rarities. Because if you get a host by itself, it's just a creature with an into the battlefield effect. But if you get an augment by yourself, it's unplayable. And so we did a lot, we had it supported and, and make sure that like you're going to get a host way more than you get augment.</v>
+
+00:15:38.700 --> 00:15:59.160
+<v Mark Rosewater>But yeah, it definitely, it turned out really well. And like I said, it's, it's, it's one of the kinds of people always ask me to sort of put in a normal Magic set. And I'm like, the problem, the biggest problem is that the, it requires something like the art thing, which is really weird and silly. And it works. Works in in an onset, but I don't know if we get away with that in in a normal set in quite the same way.</v>
+
+00:16:00.110 --> 00:16:13.540
+<v Glenn Jones>I mean, with the, we came pretty close. Obviously it was pretty different with mutate in Acoria, it's definitely very different. But like I, I see a lot, I see a decent amount of posts in augment in the aspirations of mutate at least.</v>
+
+00:16:13.630 --> 00:16:29.680
+<v Mark Rosewater>Yeah, definitely. And the other interesting thing about host and Augment is the fact, I mean, we had milk mill technology so that the rules, I think the mild, mild predated this, the idea that you have two cards that represent one thing. I mean, Unglued obviously had FM, but</v>
+
+00:16:30.040 --> 00:16:40.300
+<v Mark Rosewater>I'm just having a lot of rule support for like, what does it mean when you know, two things are one thing, but we had melted existed I think before this. So like we had to hammer out a lot of that and plus BFM existed long ago so.</v>
+
+00:16:41.150 --> 00:16:41.810
+<v Glenn Jones>Yeah.</v>
+
+00:16:42.480 --> 00:16:58.640
+<v Mark Rosewater>OK, so let's talk about a few other smaller mechanics in the set. So outside assistance with something where we involved other people. So I will talk a little bit about templating and writing cards where you're involving people not playing the game.</v>
+
+00:16:59.490 --> 00:16:59.850
+<v Glenn Jones>Yeah,</v>
+
+00:17:01.210 --> 00:17:19.010
+<v Glenn Jones>uh, there was an oddly significant concern that we make sure to template the card so that participation wasn't necessarily capable of becoming involuntary or skewing violence. I think my my favorite one of these is the I think it's Gimme 5</v>
+
+00:17:19.950 --> 00:17:52.420
+<v Glenn Jones>where you get what you get one life. Each person who high fives you in the next 30 seconds. That's really specifically templated. So you have to hold your hand up and be like, come on, everybody, you know, like give it, give it to me as opposed to like each person you high 5 where you might be inclined to try and like run around the room slapping people on their hands, which is not the desired intent. So we we reviewed kind of carefully the outside assistant cards to make sure that, you know, people could get involved if they wanted to and and not if they didn't. There was a pretty enjoyable moment when we were doing some play testing. I remember with Kind Slaver, where Tim Aton</v>
+
+00:17:52.490 --> 00:17:57.790
+<v Glenn Jones>it was, was another editor was requested to come and play out a turn for somebody.</v>
+
+00:17:57.800 --> 00:17:58.310
+<v Mark Rosewater>For Ben.</v>
+
+00:17:59.080 --> 00:18:08.330
+<v Glenn Jones>Yeah for Ben. Yeah, and just savagely alpha attack Benz creatures into a suicidal swing and told Ben to never do that again.</v>
+
+00:18:09.680 --> 00:18:11.910
+<v Mark Rosewater>Yeah, it's like, don't ask him to do this.</v>
+
+00:18:12.580 --> 00:18:20.230
+<v Glenn Jones>Yeah, but you know, Tim did have to be asked and did consent. So that was the in the in keeping with the spirit of what we were trying to do.</v>
+
+00:18:22.040 --> 00:18:42.050
+<v Mark Rosewater>So, OK, so here's another thing. One of the things that's fun is as an editor, you get to have a lot of sort of influence in things. And and I don't think the average person even realizes how much influence in editor actually has on it. They have a huge amount of influence. So I just want to talk about some cards really where you were able to put, you know, a little bit of Glen on the card.</v>
+
+00:18:43.450 --> 00:18:43.830
+<v Glenn Jones>Sure.</v>
+
+00:18:44.180 --> 00:18:49.950
+<v Mark Rosewater>So let's start with one of my favorite extremely slow zombie this was This was a very clever little editing touch.</v>
+
+00:18:50.950 --> 00:19:13.200
+<v Glenn Jones>Yeah, Kelly Digges and I worked together a lot on this set. Kelly was the creative lead. And so the reminder that normally, like, you know, there's a pretty simple process of, you know, the creative sends creative text to the editor, they review it, make some markups, debate some stuff, and it kind of just goes back and forth until we're done. But with Unstable there was a much more</v>
+
+00:19:14.480 --> 00:19:44.890
+<v Glenn Jones>like in concert approach of like, you know, what can we what can we do with each thing? Like what can be the IT was almost like we were top lining flavor texts in a way, like with art, you know, we top line. This is kind of what the card should be like. You know, developmental is supposed to be like a flying book, like that's the gag, but also like how does the reminder text reflect the story of novellamental with which we leaned into the variable card text as opposed to variable card art, which is another another thing. And developmental is actually cool because I got to write. I wrote the novella for novella mental,</v>
+
+00:19:45.340 --> 00:20:17.360
+<v Glenn Jones>I think because if I recall correctly, we had like, you know, flavor text writers who were submitting various things and I think nobody had submitted for novellamental. And so I told Kelly that I would take a swing at it. And then we wound up pretty pretty much just printing that and then extremely slow zombie returning to that. The Burans gag across all four cards. Like I think that was Kelly's idea was the the slow speech indicating like it's it talks so slow. It barely moves from piece to piece with like it just takes, you know, a year for it to reach up towards you.</v>
+
+00:20:18.550 --> 00:20:42.540
+<v Glenn Jones>But I do have the kind of amusing regret every editor has, regrets that nobody else probably even knows or thinks about because they know something that nobody else does in general cases. And for me, one of my like, more nuanced editorial regrets in Magic is that we didn't start with winter. So the winter zombie could be Burr, which is just like that. Slight miss on we got to like 99% of the best joke.</v>
+
+00:20:43.830 --> 00:21:14.240
+<v Mark Rosewater>So you also worked. I know it's amateur auteur's. One of the things we did in this that is we did a bunch of alternate versions of cards real quickly behind the scenes of that is when we were first, when we were first trying to get this set done, one of the things we had negotiated was because unset sort of paved new ground, there's new digital printing. And so they, we designed the set originally to play into some new digital printing. And so we had a lot of variance based on what we could do with digital printing.</v>
+
+00:21:14.360 --> 00:21:46.020
+<v Mark Rosewater>And then by the time it got time to make this at digital printing hadn't yet got there. And so we sort of had a jettison a bunch of our ideas from that. And so that ended up being some of these alternate variants of things, like some have different rules, some have different art. Amateur Officer had different art, obviously. And so Kelly came up this very clever thing where it was a kid performing in a play and then each play was from a different famous plane of magic. I think it was like Ravnica and Pharos and Industry</v>
+
+00:21:46.280 --> 00:21:55.690
+<v Mark Rosewater>and and Zendikar, I believe. Yeah. And then there's a little poem that was written for each one, like a song like from the from the play that's being performed.</v>
+
+00:21:57.980 --> 00:22:28.090
+<v Glenn Jones>Yeah, I know that Kelly, I don't know for sure that Kelly wrote the plays. I I think he did, but it's possible that those, some of those came from the flavor text writers as well. I'm not 100% sure there. I know I didn't write the poems that were used in the flavor text, but I did work with Kelly on them because I actually went to school for English and history that that was, those were my majors and specifically like creative writing in English. So I actually had taken some poetry classes. I wouldn't</v>
+
+00:22:28.180 --> 00:22:58.450
+<v Glenn Jones>consider myself a poet, but like, I'm academically like aware kind of how they're supposed to work and the general flow and stuff like that. So it was amusing to me that, you know, I would get for the first time in my life, I was using my a part of my English degree, which is already kind of hard to use in general. And this time, and it was the poetry meter to work out like how could these these flavor texts feel like they were from a musical and also feel different from each other because right, it's important that they're not the same musical. Like the whole gag is that it's</v>
+
+00:22:58.520 --> 00:23:17.360
+<v Glenn Jones>four different plays with different names, so there are little variations in their meter or the tone. You know, Like some of them are really silly and goofy, and then some other ones maybe seem a little bit more dramatic at times. But all musicals have like a little bit of a lighthearted element to them in general, so we made sure to incorporate that.</v>
+
+00:23:18.800 --> 00:23:20.790
+<v Mark Rosewater>So another interesting thing, I think</v>
+
+00:23:22.320 --> 00:23:52.680
+<v Mark Rosewater>sunsets have some tools that the editors don't really have access to normally. And one of the interesting tools, we talked a little bit about the frame, but the art that when we make an uncarved, we sort of have the, the art can be a component of the card in a way that in normal sort of black border magic, we don't necessarily get. I mean, it clearly shows what's going on, but it's a usable piece of property at times. And I know that one, one of the cards I know you were trying to fix was Baron Von Count. And you, you had a clever solution</v>
+
+00:23:52.750 --> 00:23:55.670
+<v Mark Rosewater>using the art. So I'm here. I'm interested to hear how that came about.</v>
+
+00:23:56.680 --> 00:24:26.390
+<v Glenn Jones>Yeah, Baron One count was tricky. We wanted to do kind of a countdown stick, which we've since done a little bit in some other cards like sagas are actually, you know, kind of like a countdown he type thing. But for the specifics of Baron Von Count, we didn't really have anything like that in the tank or any any ideas. But one of the things Kelly had recognized was as one of the things we were allowing ourselves to kind of do in the set was to put, you know, language and characters in some of the art where we might normally</v>
+
+00:24:26.620 --> 00:24:49.880
+<v Glenn Jones>not have, since we weren't localizing the set in a bunch of languages. And so that gave me the idea for Baron von Count of to actually use the art as a game play aide where we could create these like larger numbers somewhere in the art and people could slide like a small bead or whatever across the card to kind of get the vibe of of counting down.</v>
+
+00:24:50.690 --> 00:25:14.870
+<v Glenn Jones>And Kelly and Don were game to to give it a go. And I was really happy with how it came out. I think it's like, I don't even think people honestly like use it that much because dice are so available. But it was a novel exploration and I think adds to kind of the silver border charm of the Baron himself. And then we also get to reference it later on the the the clock card as well.</v>
+
+00:25:15.580 --> 00:25:25.330
+<v Mark Rosewater>Yeah, actually I think I from from the data I've seen, Baron is one of the more popular unstable commanders, might be the most popular unstable. He's up there.</v>
+
+00:25:25.370 --> 00:25:29.800
+<v Glenn Jones>They're all pretty cool, though. I've seen a decent number of them at various commander tables.</v>
+
+00:25:32.380 --> 00:25:37.230
+<v Mark Rosewater>So the another interesting thing that happened in the set was</v>
+
+00:25:38.530 --> 00:25:59.700
+<v Mark Rosewater>2 cards in the set reference IP's outside of Magic. And this was at the time we did it, no one had done it yet. I think the Hasbro cards have has common cards came out before us, but we actually did it before before anybody else, just they didn't come out necessarily first. So I want to talk a little bit about the sort of Dungeon Dragons and go to jail.</v>
+
+00:26:01.700 --> 00:26:28.450
+<v Glenn Jones>Yeah, I know that the sort of tensions and Dragons was pretty easy to get done. And we were pretty stoked to be able to include it in the Hazcom thing, too. It was mostly just, you know, we had a meeting with some DND art directors and magic art directors. I think just Don and Kelly and myself and maybe a few other people about like, you know, what should this look like? What are the gags that we can do that, like, tie it in? Like the gold dragon was a particularly delightful one to us was, you know, we didn't want to</v>
+
+00:26:29.260 --> 00:26:40.220
+<v Glenn Jones>say, oh, like red and white or whatever we were thinking about doing at the time, but like, just a gold dragon, Like what? That's the thing in DND. It's not really a thing in magic. But there's nothing saying we couldn't do that.</v>
+
+00:26:41.190 --> 00:26:51.270
+<v Glenn Jones>So we decided to take that, that angle with it. And I really enjoyed also having the art for the token be like it's, you know, tearing right out of the page of a Dungeons and Dragons book. I thought that was really cool.</v>
+
+00:26:52.160 --> 00:27:02.540
+<v Mark Rosewater>The the other note that changed the card when we talked to them was we originally had you roll 36 sided dice and they changed it to a 20. They asked us to change it to 20 sided die.</v>
+
+00:27:03.280 --> 00:27:08.710
+<v Glenn Jones>Yeah, Yeah, We were happy about that and happy about getting to say a D20 as well. Yeah,</v>
+
+00:27:10.230 --> 00:27:18.810
+<v Glenn Jones>so that card, you know, we could just go next kind of next door almost and ask them, hey, can we do this? But go to jail was like a whole different thing because that's, you know, like a Hasbro property. So we wanna,</v>
+
+00:27:19.570 --> 00:27:49.660
+<v Glenn Jones>yeah, we have to talk to a lot of different teams and people that we don't necessarily communicate as often with about, you know, like, hey, what would you like this to do? What would you not like it to do? What can we call it? And in the end, I think, you know, we got to a pretty happy spot where the card is like immediately recognizable as a backwards shot at Monopoly, if you're familiar with Monopoly at all. Even the pose of the ogre is like reminiscent of the board, the spot on the game board. And then</v>
+
+00:27:49.760 --> 00:28:03.380
+<v Glenn Jones>technically the double s or like spot on. So yeah, I'm pretty happy with those. And and they are really kind of the first universes beyond cards in a sense, which is pretty cool. Again, another way that Silver border takes a step ahead of Black Porter.</v>
+
+00:28:03.470 --> 00:28:16.540
+<v Mark Rosewater>Yeah, One of the things that I think is really important is how much like kind of not having the rules everybody else has lets us try things and then down the road people go, oh, you know, it paves ground for things, which I think is pretty cool.</v>
+
+00:28:18.410 --> 00:28:21.940
+<v Mark Rosewater>So I, I can see my desk. So we're we're I'm almost to work here.</v>
+
+00:28:23.250 --> 00:28:27.080
+<v Mark Rosewater>Any final thoughts? Any final unstable thoughts? The things we didn't, I didn't bring up.</v>
+
+00:28:29.150 --> 00:28:41.120
+<v Glenn Jones>Uh, no. I mean, it was a super cool set to work on. Like I said, you know, it's pretty early in my career, it Wizards and I considered it like a huge opportunity and a privilege because it was just such an unusual thing.</v>
+
+00:28:42.530 --> 00:28:50.210
+<v Glenn Jones>And it's kind of fascinating how much of looking back on it, like little bits and pieces of it have shown up in other sets, like, you know, as we talked about mutate and</v>
+
+00:28:50.880 --> 00:29:00.150
+<v Glenn Jones>various things like that. So, yeah, super glad that we got to work together on it. I think this was like the first time that we really worked together on anything, actually Was, yes, unstable, yeah.</v>
+
+00:29:00.230 --> 00:29:20.830
+<v Mark Rosewater>Yeah. And yeah, it's funny cuz the other big thing about sort of the designer editor relationship is there's a lot of give and take. Like the editor very much is trying to figure how to execute, but they, you know, the intent is important. So there's a lot of discussions of, OK, what exactly do you want this card to do? Yeah, that happens all the time.</v>
+
+00:29:21.060 --> 00:29:50.970
+<v Mark Rosewater>You know, the editor says what what are you trying to do with this card? And then, you know, and you walk through and then a lot of times editor will come up with like clever executions in ways you hadn't thought about. And like, oh, I like that. It wasn't how I intended it. But yes, that's that's a cool way we can execute on it. And on cards more so than normal, because whenever you're trying to do something we've never done before, you know, there's no template, there's no previous card to look at. And so on cards more so than the average. I think the the designing, editing</v>
+
+00:29:51.040 --> 00:29:55.290
+<v Mark Rosewater>this job is even more important just because you're paving a lot more new ground.</v>
+
+00:29:56.340 --> 00:30:12.880
+<v Glenn Jones>Yeah. And I also think there's a kind the ratio of like importance of destination to importance of execution is kind of different. Like the destination is much more important in silver border world. Whereas yeah, in black border world we have to pay a lot more attention to the specifics of the execution to make sure it matches everything around it.</v>
+
+00:30:15.120 --> 00:30:36.650
+<v Mark Rosewater>Yeah, that's one. I don't know. I mean, I obviously picked fan of on sets, but it's one of the things that's really, really fun for me is that the unseats will lean a little more into what's the fun version of this version? What's the technically cleanest, clearest version of it that I, I think black border really have to kind of follow? And it's nice sometimes to go, you know what,</v>
+
+00:30:37.290 --> 00:30:40.800
+<v Mark Rosewater>people don't want to do this, let's lean in that direction. And that's kind of fun to do.</v>
+
+00:30:41.660 --> 00:30:42.530
+<v Glenn Jones>Yeah, I agree.</v>
+
+00:30:43.100 --> 00:30:54.420
+<v Mark Rosewater>Well anyway, I'm now at my desk, so we all know what that means. Means at the end of my drive to work, instead of talking Magic, it's time for me to be making Magic. But I want to thank you, Glenn, for being with us.</v>
+
+00:30:55.410 --> 00:30:56.340
+<v Glenn Jones>Yeah, happy to do.</v>
+
+00:30:56.350 --> 00:31:00.460
+<v Mark Rosewater>It and as always, it's always fun to talk unset. So thank you very much for joining us.</v>
+
+00:31:01.760 --> 00:31:02.550
+<v Glenn Jones>Anytime.</v>
+
+00:31:02.640 --> 00:31:09.650
+<v Mark Rosewater>OK guys that ohh sorry. OK guys that's it for this week and I will see you all next week. Bye bye.</v>

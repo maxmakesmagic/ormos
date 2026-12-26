@@ -1,0 +1,226 @@
+WEBVTT
+
+00:00:00.890 --> 00:00:30.620
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means It's time for another Drive to Work, Coronavirus Edition. OK, so today I'm going to be talking about an A recent article. So every year I read an article called Nuts and Bolts where I explained it's geared at amateur Magic designer sort of giving them tips and tricks about how to design Magic cards and Magic sets. And meanwhile, for everybody else, it's sort of like just giving you some behind the scenes of, you know, more technical advice of how we do things. Anyway, this year's</v>
+
+00:00:30.690 --> 00:00:57.760
+<v Mark Rosewater>Oracle was in something called initial ideation. So how you get your ideas and how do you turn the ideas into something more concrete? And So what I thought I would do today is talk about that and then give some examples of sets I worked on to sort of walk through sort of how that happened in the past. My article didn't give a lot of examples. I thought my podcast, I would give some more examples. OK, so</v>
+
+00:00:58.460 --> 00:01:20.270
+<v Mark Rosewater>the idea of ideation is that when you start designing really anything, but I'm talking Magic, so Magic design, you need to start with an idea. You need to have some, something you're working towards, something you're building around that you need to have some direction. Now here's the important part, and this is one of the main things that will stress, I stress the article, I stress on the podcast today.</v>
+
+00:01:21.690 --> 00:01:50.300
+<v Mark Rosewater>What you start with isn't necessarily where you end. You know, a lot of the way ideation works is you have an idea, you push toward it, you learn from it, and often it steers you in a new direction. So I'm going to talk about some of my past designs to sort of walk you through this idea. OK, so I'm going to start with Ravnica, original Ravnica. So what happened was the initial idea was I wanted to do a gold SATA gold block</v>
+
+00:01:51.580 --> 00:02:21.870
+<v Mark Rosewater>because invasion block had been very popular and but because we had done a gold block in invasion, I just wanted to be as different from invasion as it could be. Well, invasion was all about playing four and five colors. So I'm like, OK, how about you play as few colors as possible to still be multi colored? That meant too. So my first idea when I first started was OK, I want to make a set about the 10 two color pairs. Also, at the time, just a little history in early Magic, we did not treat the ally color pairs,</v>
+
+00:02:21.950 --> 00:02:29.800
+<v Mark Rosewater>the enemy color pairs the same. We we printed more ally cards. We printed ally card stronger in general. We may we we were</v>
+
+00:02:30.460 --> 00:03:01.990
+<v Mark Rosewater>we were trying to play up the idea that the allies like each other more. And so for a while and mechanically we just made it more prevalent and pop more powerful. We later kind of learned that look, magic is just better if you can play any color combination and you know, pushing you toward 5 and away from other five just didn't make magic better. So one of the ideas on Ravnica, which at the time was a, you know, a new idea was let's do the 10 two car repairs all of this and treat them all the same. So that was the first idea. That's why I walked in and said, OK,</v>
+
+00:03:02.120 --> 00:03:32.510
+<v Mark Rosewater>what is this that going to be about? It's going to be about caring about the two color pairs in a way in which all 10 are treated equally. So interestingly, when so the idea, so in initial ideation, what you want to do is grab onto something, pick something. And the reason that something is so important is the way you're going to advance, the way you're going to improve your design is doing something, you know is iterating is making a design, playing with it and then learning from it and adapting.</v>
+
+00:03:32.600 --> 00:04:02.590
+<v Mark Rosewater>But in order to design something, it is very hard to design in sort of in empty space. Make cards is very hard. But if I say, OK, I want to care about thing X, well, then you start moving toward they start designing toward that. And even if thing X isn't what you ultimately do or maybe some tweak on that, it's important early on that you commit to an idea so that you're pushing in some direction that you have some like a big part of ideation is</v>
+
+00:04:02.790 --> 00:04:27.020
+<v Mark Rosewater>there's something I'm trying to do. It's not that I can't change that idea. It's not that I can't adapt that idea, but that it really pushes me in a certain direction. So for example, OK, I want to play all 10 two color pairs. So thinking about that led me to making hybrid mana because I was trying to think of different ways to express to cholera and the idea of or rather than and was really interesting to me.</v>
+
+00:04:28.450 --> 00:04:45.510
+<v Mark Rosewater>And then the very first play or one the early play tests we had, it had all 10102 color pairs in it and it a hybrid. And I remember after the playtest, Henry Stern came up to me, a long time member of R&amp;D and Henry's like Mark,</v>
+
+00:04:46.840 --> 00:05:17.130
+<v Mark Rosewater>I, I'm a pro player. I have, you know, I, I've done well on, on the, on the pro tour. I, I'm 1, you know, I'm in the top probably 1% of Magic players. I could not handle this play test. It was too much. And the reason was like that. I remember Henry saying like he had like 40 plus piles, like there's just, there's so much, it just was too much information. So the interesting thing about that is one of the things I learned very early on because I was pushing</v>
+
+00:05:17.200 --> 00:05:48.040
+<v Mark Rosewater>very hard toward all 10 colors, was it was creating problems. Oh, well, it's hard for players to deal with all that all at once. And it was that information along with other factors, but really started pushing down the idea of, well, what if not all the colored pairs are in every set, right? Remember at the time when we were making Ravnica, the idea that we're going to do the Tendulkar pairs and four are on the first set and three on the second set and three are on the third set.</v>
+
+00:05:48.130 --> 00:06:19.480
+<v Mark Rosewater>It was pretty radical. You know, it wasn't like I remember when I first told people that their, their initial thought was, well, that you can't do that. And sort of what I said was, well, it's, it's by exploring this option of taking something and pushing it that I learned from it. And the other big thing was one of the things I realized as I was doing this is the need for the, the color pairs to have an identity. And I worked very closely with</v>
+
+00:06:19.550 --> 00:06:49.610
+<v Mark Rosewater>the creative team. Brady, dammit, ran the creative team at the time. And there were, there was the whole team. And Brady, from listening to me sort of explain my needs, came back with the idea of the Guild. He's like, how do we give identity to them? And he, he came up with the idea of it's a city world and they represent these 10 guilds. And that once I Brady sort of created that, I really latched on to it and said, OK, well, what if the whole thing is structured around the guilds and then we could chop it up,</v>
+
+00:06:49.680 --> 00:07:11.710
+<v Mark Rosewater>stuff like that. But a lot of the things that the sort of today's lesson is I didn't start Ravnica saying it's about the guilds. There weren't guilds, that that wasn't at all what it was. It was much more saying, I'm trying this thing. And then as you get feedback, it's slowly changes. So let me give you another example of that Cons of Tark here.</v>
+
+00:07:12.990 --> 00:07:42.450
+<v Mark Rosewater>So on a constant Tarkir started. My initial idea was I wanted to do a draft. So I knew the block was going to large, small, large and I knew that the last set the way we had done it up till that point was large set. You know, in in the magic here starting in the fall N hemisphere after seasons starting in the fall, you would have a sat a large sat, then you'd have a small set. And then in the past, even like large small, you drop them all together. Then we started doing a large set as the third set</v>
+
+00:07:42.560 --> 00:08:11.930
+<v Mark Rosewater>every other year and the large that will be drafted separately from from the first two sets. So just trying to shake things up, do something a little bit different. I said what if what if we have large, small, large and the small set is drafted with the first set and drafted with the second set. So the large set would come out in the fall. You draft that. Then the small set would come in the winter, you draft the large and small set. Then when the large set came out in the spring, you wouldn't draft the fall large that just the</v>
+
+00:08:12.560 --> 00:08:21.750
+<v Mark Rosewater>spring large set with the small set. So that's where I started. I'm like, OK, And I literally remember like an exploratory. In fact, I think Castro was the very first exploratory design team.</v>
+
+00:08:23.120 --> 00:08:54.570
+<v Mark Rosewater>Ethan Fleischer had just won in the second grade design research and Sean Maynard come in second. Both of them had been brought into R&amp;D and I was trying to help flex their muscles and stuff. So we exploratory originally was just a means by which to let them sort of explore and then ended up being so, so useful that we we adapted it as something that we do anyway. And I remember I said to them, OK guys, I want to do large, small, large in which the small set is with each thing. What does that mean? You know, that's where we started that, that was the idea that we started with.</v>
+
+00:08:54.640 --> 00:09:23.840
+<v Mark Rosewater>And you know, what if you were traveling from A to B in large set is A&amp;B and then maybe the small set is the means by which you travel to the boat or whatever, you know. And so the, the boat is at the 1st place and the boats at the 2nd place. We, we, we took a lot of different ideas of what this could be. In the end, we came up this idea of a time travel story where there are two timelines, that there's a timeline. You go back in the past, and the past is the past for both timelines. Something changes in the past and then now,</v>
+
+00:09:25.180 --> 00:09:42.490
+<v Mark Rosewater>now there's a different timeline. And as we start embracing that, that's when we start getting into the idea of, OK, well, what's a cool place to change? What can we change? How can we change it? And that's when the idea of, well, what if it was this</v>
+
+00:09:43.510 --> 00:10:13.000
+<v Mark Rosewater>sort of warlord torn world? Well, so I think, I think once again, I think I think this was Brady suggestion, the idea of it being a Sarkin home world, because we knew Sarkin idealized Dragons. But what if he came from a world where the Dragons had been killed off? And what if Sarkin decided that that was a bad thing and he wanted to change that. So he went back in time and change it. So now that he saved the Dragons and now the Dragons have taken over timeline.</v>
+
+00:10:14.620 --> 00:10:38.590
+<v Mark Rosewater>But once we got there, once we said OK, it's cons into Dragons. OK, well how do you represent cons? And that got us down the path to having in order to conjugate, we want different leaders. So what that got us into started to do factioning. And originally I think there were 4 factions and then the creative team said we have a 5th faction in real life because the factions were all based on different elements of like Asia,</v>
+
+00:10:40.020 --> 00:10:57.490
+<v Mark Rosewater>different parts of Asia. And anyway, they came back and said 5:00. And then once we had five, I'm like, ohh, well you know, we're going to want to color balance in five with four. We did color balancing, but 4 is always weird where the way we originally did it was there were two threes and two twos. Kind of what we ended up using Exelon,</v>
+
+00:10:57.840 --> 00:11:09.890
+<v Mark Rosewater>um, anyway, but when we got to five and I was like, OK, we need a color balance. That's when I'm like, ohh, you know what? Something we've never done before is Wedge. We had done Shards of Alara, had done</v>
+
+00:11:11.990 --> 00:11:28.520
+<v Mark Rosewater>all I'm sorry, yeah, have done showers, have done arcs, had done a color and its two allies. But we had never done a set with factions with the color ends, 2 enemies. And as we were trying to build it, we're like it. We were kind of halfway there. I'm like, oh, this could work. And so that started becoming a wedge set.</v>
+
+00:11:29.930 --> 00:11:43.290
+<v Mark Rosewater>And the reason I bring towards, I bring up, sorry, cons of Turkey or up is it's a really good example of where I started and where I ended. It changed a lot. There was a lot of variance in what happened</v>
+
+00:11:44.790 --> 00:11:49.530
+<v Mark Rosewater>and then that's that's a big part on ideation. I wanted to sort of stress today is that,</v>
+
+00:11:51.420 --> 00:12:20.990
+<v Mark Rosewater>you know, it's only by exploring each thing that we got to the next thing. It's only by making it a time travel set that we needed to come up with a cool world that we could swap. And only, you know, that got us the cons and Dragons and cons and Dragons got us the factions and factions got us to wedges. So like each decision led to the next decision, But that wasn't, you know, like one of the things when you're making a Magic set is you, you want to sort of let the set sort of become</v>
+
+00:12:21.080 --> 00:12:51.690
+<v Mark Rosewater>that wants to be, if that makes sense. And so it's important that you have a direction in a drive, but it's also equally important that as you learn things and pick up things that you adapt to those things that you say, OK, I'm learning something new. Like it's very easy. For example, in my Ravener example where we have this play test and I'm giving the feedback that it's too much. You know, I, there's other directions that could have gone, but I was like, OK, well, let me take that into account and say, how can I do what I want</v>
+
+00:12:51.760 --> 00:12:56.260
+<v Mark Rosewater>do but adopted, you know, adapt to that issue at hand.</v>
+
+00:12:57.190 --> 00:13:20.310
+<v Mark Rosewater>Um, so other times, you know, when you're doing ideation it, there's a lot of different ways to go about it. So let me talk about a different set. Let me talk about Acoria. So Acoria, we very much were interested in capturing sort of some trope space. I think the initial pitch was monster island. And for those that don't know, like</v>
+
+00:13:21.560 --> 00:13:51.870
+<v Mark Rosewater>there's a bunch of different movies like Skull Island and stuff that where there's a bunch of monsters on an island and the monsters fight and, you know, there are isolated from abuse. They're sitting on an island. But we said, OK, well, what if we make our version of that, which is just, it's a plane. We don't need an island. The whole plane. Is it a plane of monsters? Could we play up monster tropes? And we, we, we spent some time. And so one of the things that I, I talk about in my article is an important part of ideation usually is what I call the white</v>
+
+00:13:51.940 --> 00:14:13.840
+<v Mark Rosewater>forward moment. You don't actually have to have a white board. I just in meetings we use whiteboards. But what I mean by that is some brainstorming where everybody is putting up their ideas and you all could see each other's ideas. So for example, with Acoria, we said, OK, we want to do monsters. OK, well, let's write up</v>
+
+00:14:14.550 --> 00:14:45.980
+<v Mark Rosewater>all the source material. What what does everything we've seen in pop culture, what are what are all the tropes you expect? Like what if I tell you some monsters that what do you expect? And what we did on the white board, we really filled it up and wrote lots of different ideas of sort of what that could be. And then from that, we sort of picked something that we thought would be, you know, with what was exciting to us. And the idea that really excited me was the idea of evolution. Like a big part of monsters is not only are they monsters, but they change</v>
+
+00:14:46.070 --> 00:15:17.660
+<v Mark Rosewater>and we're like, OK, could we make a world in which, you know, we were the, I guess the two big things. One was evolution. And the other big thing was the idea of there's some bonding between sort of humans and monsters. And so we we really sort of like a big part of what made I chorea Korea was saying, OK, we want this idea. What does this represent? You do your white board and then go, OK, all of this idea. Here's what I'm drawn toward. Here's the thing that I think is interesting</v>
+
+00:15:17.800 --> 00:15:37.750
+<v Mark Rosewater>and like Evolution for example, Magic is a very creature centric game. The idea of things changing with time is compelling. Magic is a game, you know, that adapts overtime, that things change over time. So the idea of what have I got creatures that over time sort of adapted to the, you know, involved, then became different was really exciting. And so</v>
+
+00:15:39.070 --> 00:15:46.750
+<v Mark Rosewater>we started with monsters, but monsters LED us into the idea of evolution and into, you know, bonding. And so,</v>
+
+00:15:47.440 --> 00:16:17.360
+<v Mark Rosewater>you know, that's another big part of ideation is start with your big picture. Do some of your general brainstorming to figure out well within this scope, Like a lot of part of early ideation is saying, OK, if I said to players, it is thing a, you know, we're doing a monster set, what would they expect? And part of that is looking at, you know, tropes and pop culture references and maybe some of historical references and stuff like, you know, what do people know? You know, I, I talk about residents all the time, but like a big</v>
+
+00:16:17.430 --> 00:16:47.510
+<v Mark Rosewater>thing of when you make a set is you're always looking at what is the resonance in the SAT and what is the nostalgia in this at that. I'm I, you know, I want to emotionally connect with my audience. And so anyway, probably a topic for a different podcast. But so with Acoria, it's like, what, where do we think the fund is? Where do we think the cool moment is? And then we have to both find that for the mechanics and find that for the creative and ideally for doing her job correctly. We're overlapping that, you know,</v>
+
+00:16:47.570 --> 00:17:07.490
+<v Mark Rosewater>with Hickory. It's like, OK, we want evolution, be cool. So we talked with the creative team and they spent a lot of time going, how did things evolve? What does it look like? And so there was a lot of talk back and forth about, well, let's figure out mechanically how to evolve. Let's figure out sort of visually how to evolve and creatively how to evolve. And that really sort of sets the the set down on a certain path.</v>
+
+00:17:08.380 --> 00:17:10.730
+<v Mark Rosewater>OK, so let me use a different example</v>
+
+00:17:12.400 --> 00:17:29.650
+<v Mark Rosewater>of another sort of top down thing. So let's talk about industry Rod. So Innistrad was we really started by saying we want to capture our genre trope. We want to capture, you know, gothic horror. What did that mean? We have our whiteboard moment. We write all the things up. And that was a good example where</v>
+
+00:17:30.880 --> 00:18:00.730
+<v Mark Rosewater>we, we, we found 3 pillars. And, and this is a really common thing that happened sometime in ideation is you wanna have, you want to, you can have multiple ideas. It's not, it's not that you can only have one idea, but the ideas need to be connective and the ideas need to be ordered. And what I mean by that is you have to understand what idea is the most important idea, because when you, your ideas run into each other, one of them have to trump the other. So, for example,</v>
+
+00:18:00.800 --> 00:18:31.180
+<v Mark Rosewater>and in industry rod, we can't the the sort of the the tentpole or the, or the tripod, I guess the three, the three things that really we realized one was we wanted to care about monsters that, you know, a big part of horror is the monster. So the idea of, you know, vampires and zombies and werewolves and ghosts, like we really the idea of monsters being a thing and that you could warp and build a deck around and that there there's a play pattern that matched to monsters. And this is how zombies attack and this is how werewolves</v>
+
+00:18:31.260 --> 00:19:00.560
+<v Mark Rosewater>back. That was important. The second thing was this concept of dark transformation that a lot of what makes horror horror is something might start innocent, but become something less innocent or something could be horrific and become more horrific. That we really the idea of of transformation was a big part of horror. And the third part was sort of the role death plays that that that there is a very, you know, a key part of death mattering. And we wanted that to matter.</v>
+
+00:19:01.280 --> 00:19:31.210
+<v Mark Rosewater>And then a big part, by the way, that that led to is as I started getting all the component pieces, I also realized that there was a feeling that I wanted, that there was an emotion that I wanted. And this is another big part of the ideation process is what am I trying to evoke out of my audience when they play? If I want to capture something, what what play experience I'm trying to capture? And so, for example, for Industry Rod, I love this idea that it sort of invoked fear</v>
+
+00:19:31.370 --> 00:20:01.360
+<v Mark Rosewater>that things would happen and you, the opponent would get kind of nervous. Like one of the reasons, for example, that morbid was really interesting was let's say my opponent attacks with the creature. Well, I could block and kill the creature, but ohh, is that is that what they want? You know, Ohh, you like every time something dies, you're kind of afraid it, it could mean bad things for you. Or likewise, you know, take like the the werewolves where you play them and you know, under certain circumstances they get worse and you're like, OHH, that circumstance going to happen and you have to worry about.</v>
+
+00:20:01.430 --> 00:20:31.970
+<v Mark Rosewater>That and so there's a lot, a lot of what shape sort of where industrial went was sort of an evolution. Like it started with, OK, it's about gothic horror, but then that had to mean something. And that's why the reason I keep bringing back whiteboarding is there's a couple of important parts of sort of early iteration ideation. 1 is that you need to understand the idea space you're thinking about. You need to explore that idea space, sort of prioritize</v>
+
+00:20:32.040 --> 00:21:02.800
+<v Mark Rosewater>that seems interesting to you, generates cards that do that and play test it. So for example, let's say dark transformation matters. OK, well how are we doing that? And we have to figure out what that means and how we represent it. And then we got to try it and play it. A good example early on in Innistrad was I really wanted the werewolves to be the cornerstone of our direct transformation. I mean, werewolves, that's the essence of a werewolf. Half the time they're human and half the are not half the time, but some of the time they're human and some the time they're werewolf.</v>
+
+00:21:02.880 --> 00:21:32.880
+<v Mark Rosewater>And it's kind of scary that the humans become the werewolves. Like, you know, vampires are always vampires, but werewolves have this dual state to them. And so we wanted to capture that dual state and we tried a whole bunch of different things and we double faced cards is what won. But we had an early version of day night. We had, we had a bunch of different versions of things we were trying and but that all came about because we were trying to execute on on the idea that we had. And that's why it is important early on, you know,</v>
+
+00:21:32.960 --> 00:21:49.940
+<v Mark Rosewater>the, the steps that I I recommend is have an idea, map out the idea, brainstorm the idea, clump things that you think are interesting, order them, then make cards out of them, then play them, then get feedback and then loop around. That is the that's the iterative loop early on when you're trying to make something.</v>
+
+00:21:50.720 --> 00:22:21.170
+<v Mark Rosewater>OK, so now let me tell you a story where things go horribly astray to talk about how, hey, sometimes your ideas don't necessarily work. And that's that is Scars of Mirrodin. OK, so the original idea of Scars of Mirrodin was when we had first visited mirrored in we had a plan. The flexions are a big villain part of magic from very early on. And they had sort of been wiped out in the invasion in the Weatherlight saga. They had been sort of destroyed,</v>
+
+00:22:21.270 --> 00:22:51.580
+<v Mark Rosewater>but we wanted to bring them back. I mean, they're awesome villains. And so we came up with a cool way and we planted the seeds in Mirrodin. In fact, if you really like the book, in the first like 2 pages of the book, you see the main bad guy like find oil and it goes into his fingers like like we are really early on we're setting up the, the, the fractions being there subtly, but we sort of set it up and we knew when we came back that we wanted mirroring become new for Exia. So the original plan when we started</v>
+
+00:22:51.670 --> 00:23:21.410
+<v Mark Rosewater>was the set, the, the fall set was new for Exia. And then all your, the whole block was said new freccia. And then at the end of the SAT there was going to be like a Planet of the Apes moment where you're like new friends. Oh, wait a minute, this is Mirrodin Bom Bom Bom. And so I spent a lot of time early on trying to understand what the flexions were. And you know, what does it mean to be a fraction? And we did all our whiteboard work and they're toxic and they're viral and they're adaptive and they're relentless and get the essence of it.</v>
+
+00:23:22.330 --> 00:23:34.640
+<v Mark Rosewater>But one of the things I was having real trouble with is sort of wrapping my brain around what was the black about? You know, it's sort of like, I mean, it's about infighting of the, of the frequency. Like what? What is it about?</v>
+
+00:23:35.930 --> 00:23:43.970
+<v Mark Rosewater>And So what happened was basically I, I was spinning my wheels and having a real trouble. And for the only time ever in my 20 plus years,</v>
+
+00:23:45.640 --> 00:24:12.980
+<v Mark Rosewater>Bill, Bill Rose, the VP of R&amp;D was unhappy with the progress and actually said to me, I will give you, you know, one more month. But if I don't see progress, I'm going to take you off the set and I'll put somebody else on. And it's the only, that's the only time that had ever been, I've ever been threatened with that. And I really was spinning and having trouble. And so finally I had to take a step back and said, let's stop assuming things I assume are true.</v>
+
+00:24:14.320 --> 00:24:38.610
+<v Mark Rosewater>And I said, OK, what is the coolest part of this idea? And my realize is the coolest part was mirrored in falling to Freccia. Like we had kind of skipped over the best part. And so I came back and sort of said to Bill, I go Bill, I I think we're telling the wrong story. Instead of telling the story of new Freccia, why don't we tell the story of mirrored in becoming New Phyrexia?</v>
+
+00:24:39.870 --> 00:25:10.610
+<v Mark Rosewater>And so you know, that was a a lot. So I pitched that to him. And then what I basically said is the first sat the fractions are there, but just, you know, a smaller percentage. The middle sets is giant war where this half and half and the last set they've won and now it's new for Exia. And then Bill is the one that came up with the idea of what if we didn't know what the ending was? What if we advertise two different sets and it wasn't until the set came out, you knew whether Merin one or the fraction is 1? And then like for example, the middle set Miriam receives became this thing where at the pre release you got to pick up</v>
+
+00:25:10.710 --> 00:25:33.280
+<v Mark Rosewater>died and you gotta fight. You know, what you what, what, what you want it to be. But anyway, it's a good example where we started down a path and then came to a dead end. Like sometimes when you're ideating, not everything will work out. Not everything has something, you know, sometimes you try it on a path and it's a dead end and you have to realize, I need to back up. I need to look at a different path.</v>
+
+00:25:34.040 --> 00:26:00.150
+<v Mark Rosewater>Um, and so let me, let me sort of my, my, my major theme of ideation is one of the things I discover I notice when I work with younger designers or less experienced designers is that they really have a fear of making decisions and going down the wrong path. Like a lot of times, like they'll come to a fork in the road and they're like make decisions. So it'll, it'll work for either way</v>
+
+00:26:01.670 --> 00:26:07.890
+<v Mark Rosewater>and the sort of on the fence like they won't commit to a path. And what I, I say to them is, guys,</v>
+
+00:26:08.610 --> 00:26:09.440
+<v Mark Rosewater>pick a path,</v>
+
+00:26:10.180 --> 00:26:40.950
+<v Mark Rosewater>you know, picking no path, you're not going to find the solution. Pick a path. Maybe it's the wrong path, but you're not going to know that to you go down the path. So pick a path, try it, you know, go full throttle trying to make it work. And then if it doesn't work, well, least you learn that's not the right path. Now go do the other path. But if you spend all your time sort of straddling and never picking a path, you don't learn those things. You sort of like, you end up in this weird middle ground. And, and and so a lot of sort of my ideation article in today's podcast is stressing</v>
+
+00:26:42.390 --> 00:26:53.140
+<v Mark Rosewater>the value of the idea is not that it's necessarily the right idea, but it is something that pushes you in a direction and teaches you. Like one of the things I always say is</v>
+
+00:26:54.260 --> 00:27:24.670
+<v Mark Rosewater>there's three outcomes of a play test. Things go amazingly well. That's relatively good. That's a good play test. Things go horribly wrong. That's also a very good place that you learn a lot from that things go, OK, not great, not bad. That is the worst play test. You know, I'm saying if things go really, really well, you can learn like for what's succeeding, why people are joining it. If things go horribly wrong, you can learn where mistakes are and you can figure out what's going on. It's when things sort of don't really commit in a direction that becomes the hardest.</v>
+
+00:27:24.810 --> 00:27:54.690
+<v Mark Rosewater>And So what I like to do is push toward things like for example, my Ravnica story, was it the right thing to have 10 colors, you know, 10 color pairs all-in-one set. Well, I'm like, let's go, let's go, let's do it. I would not have learned the lesson I had had I not really pushed it. You know, I'm saying had I sort of just done it a little bit, had I made it so it's, you know, it's mostly not multi color, just a little sampling multi color. We want to learn much. And that would have been something that's exciting. But really pushing and making it the theme made you go, OK, if I want to do this</v>
+
+00:27:54.760 --> 00:28:10.700
+<v Mark Rosewater>theme, I learned something, you know, I learned I gotta break them up. I get the 10 is a little bit too much all at once. And it got me down the path like, and The funny thing is that lesson, the idea of breaking things up is something that helped pay off in other places. You know, like there's good lessons that you learn.</v>
+
+00:28:12.130 --> 00:28:42.240
+<v Mark Rosewater>And so I think really what I'm trying to explain today is ideation is a great tool to take an idea, make it something workable. But there's a lot of work and iteration that comes into that. But as somebody who is making us at, it is ever crucial that you find ideas that you commit to and go for it, you know, and and see, and that it is so much better to try something and fail and learn from it than never learn anything.</v>
+
+00:28:42.970 --> 00:29:07.570
+<v Mark Rosewater>And I think a lot of people when they first start designing are hesitant, you know, and the thing I like to say is, look, you gotta break some eggs, you know, on some level, if you never cross the line in your design, if you never do something you're not supposed to do, how do you know where the line is? You know, like if you're always playing things safe and never trying anything, you know that it's very funny because one of the things I've learned is</v>
+
+00:29:09.080 --> 00:29:39.530
+<v Mark Rosewater>you never really know where the line is. Still you test where the line is. Like if you had said to me double faced cards before Innistrad, I might have got ohh, I'd cards with, you know, the stuff on the back like that might have sounded crazy to me. But in the moment when I was trying to solve the problem, we were trying to do werewolves. It was the perfect solution. And like, you know it, it's much easier to embrace things when they solve problems. And so that is what I, I like when I'm in the ideation process is be bold, try things.</v>
+
+00:29:39.850 --> 00:30:00.170
+<v Mark Rosewater>You know, it is much better to try something and fail and learn from that and learn why it doesn't work. Then never push boundaries, never try things. And so if you're at home making your own set, look, be bold, try things. That doesn't mean it'll work. It doesn't mean in the end it's the right decision, but it will teach you and it'll be something that really helps you find what it is you need to do.</v>
+
+00:30:01.630 --> 00:30:31.120
+<v Mark Rosewater>Anyway, guys, so that is all about ideation. So there's an article I wrote on it. So if you want more detail, once again, there's things in the article. The article is a little more. I lay things out a little bit clearer. If you want recipe sort of how to do things. But anyway, that is on the website. You can go take and read that. But anyway, guys, I can see my desk. So we all know that means means at the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. See you guys next time.</v>

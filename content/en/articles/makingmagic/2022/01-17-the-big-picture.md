@@ -188,13 +188,11 @@ Until then, may you have an awesome meal.
 
 ##### #897: ROE with Brian Tinsman
 
-##### #897: ROE with Brian Tinsman
-
 33:39
 
 In this podcast, I sit down with Designer Brian Tinsman to talk about the design of *Rise of the Eldrazi*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork897_riseoftheeldraziwithbrian_n2sdy23D.mp3)
+[Listen and read the transcript](/podcasts/791eaddc54d516240e9a88cbe7ab737a68f1937bcdbaf19e5b77a8c6eb71a2a2) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork897_riseoftheeldraziwithbrian_n2sdy23D.mp3)
 
   
 
@@ -202,14 +200,12 @@ In this podcast, I sit down with Designer Brian Tinsman to talk about the design
 
 ##### #898: 2017
 
-##### #898: 2017
-
 30:11
 
 In this podcast, I talk about the year of *Magic* in 2017.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork898_2017_J23hnsuy.mp3)
+[Listen and read the transcript](/podcasts/33733cac5c38b75752faf69418b5dc551ab3ab619a16c9b76cfe948fb9aa80d6) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork898_2017_J23hnsuy.mp3)
 
-*   [**Episode 896**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork896_urzascards_n27usdyw.mp3) Urza's Cards
-*   [**Episode 895**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork895_miragewithbill_237shywe.mp3) *Mirage* with Bill Rose
-*   [**Episode 894**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork894_maroteasers_n238sdhy.mp3) Maro Teasers
+*   [**Episode 896**](/podcasts/2071d4e19645b26e0299c18642670931d2be852c04be20db740b7627809ae0e2) Urza's Cards · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork896_urzascards_n27usdyw.mp3)
+*   [**Episode 895**](/podcasts/3a930cd36b5fc6f4d5db5ebbe746c05a729f5f0798c13c7ba1b39db6e55c9e7e) *Mirage* with Bill Rose · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork895_miragewithbill_237shywe.mp3)
+*   [**Episode 894**](/podcasts/d8983949ae6b487807ffd99c89ee2425a1f9c7c50fb3f82519e95be75649df63) Maro Teasers · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork894_maroteasers_n238sdhy.mp3)

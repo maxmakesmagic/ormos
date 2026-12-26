@@ -1,0 +1,607 @@
+WEBVTT
+
+00:00:01.090 --> 00:00:19.490
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another edition of Drive to Work, Coronavirus Edition. So I've been using this to talk to people, people that make magic and connected to magic. So today I have a special guest, Matt Tabak. So say hi, say hi.</v>
+
+00:00:20.740 --> 00:00:22.700
+<v Mark Rosewater>So, Matt, say hi one more time.</v>
+
+00:00:23.610 --> 00:00:24.500
+<v Matt Tabak>Hey, Mark, how's it going?</v>
+
+00:00:24.510 --> 00:00:43.220
+<v Mark Rosewater>Sorry, I talked over you. OK, So I want to do today is I want to talk about sort of how you got into Magic, how you came to Wizards and what it is you do it Wizards because I want, I'm hoping all these interviews can help people see the breadth of all the people who make the game because there's a lot that goes into it.</v>
+
+00:00:43.970 --> 00:00:58.460
+<v Matt Tabak>Well, absolutely, Mark, First off, thank you for having me. Out of all the people who make magic, I am certainly one of them. So I don't know if you're this is the bottom of the barrel for you. I don't know who you have, who haven't you interviewed yet, but you finally got to me and I appreciate.</v>
+
+00:00:58.470 --> 00:01:01.250
+<v Mark Rosewater>That well, no one else returned my phone call and so,</v>
+
+00:01:02.760 --> 00:01:07.530
+<v Mark Rosewater>OK, so let me start from the beginning. The question I'm asking everybody, which is how did you get into magic?</v>
+
+00:01:08.420 --> 00:01:38.410
+<v Matt Tabak>OK, picture it Sicily, 1994, except for it's not Sicily. That's a Golden Girls joke, which no one listening to you will understand. I actually got started. It was 1994. I was in college and instead of going to classes, I mostly went to an old laser tag place called Ultra Zone. Shout out to anyone who remembers Ultra Zone. One of the guys who works there was like, hey, I'm there's this card game that it's been out. You know, it's pretty fun, but I'm</v>
+
+00:01:38.480 --> 00:02:09.380
+<v Matt Tabak>getting out of it. Do you wanna buy all my cards? It's 20 bucks. And I was like, sure. So I bought his like, shoebox of cards. And this was my first kind of foray into the game and it blew my mind. Like this game was awesome. It was unlike anything I've seen before. Like I played DND a little bit, played a lot of the old Marvel role-playing game, you know, like board games, that kind of thing. But man, Magic was sweet. So that was how we got started. Guy at Ultra Zone kind of looped me into it.</v>
+
+00:02:09.510 --> 00:02:23.540
+<v Matt Tabak>Started hanging out at friends houses, played a bunch. Finally found now it's like 95. Found a store. I lived in Vegas at the time by the way. I found a a local store that was playing and never looked back.</v>
+
+00:02:24.250 --> 00:02:24.870
+<v Mark Rosewater>OK, so.</v>
+
+00:02:25.290 --> 00:02:27.600
+<v Matt Tabak>How went to class every once in a while after that?</v>
+
+00:02:27.650 --> 00:02:30.760
+<v Mark Rosewater>OK, So you played Matt. Did you play continuously or did you take breaks?</v>
+
+00:02:31.230 --> 00:02:54.260
+<v Matt Tabak>No, I took a break around Mercadian masks. Just sort of life got in the way as it does. I'm really thankful that I got a job after college with Wizards where, I mean, I'm skipping ahead a little bit, but I'm thankful that now life getting in the way is magic, and that doesn't stop magic. But yeah, as I went through college, things got a little busy and it took</v>
+
+00:02:54.330 --> 00:02:55.580
+<v Matt Tabak>breaks here and there.</v>
+
+00:02:55.760 --> 00:02:57.850
+<v Mark Rosewater>So how did you end up at Wizards? How did that happen?</v>
+
+00:02:58.810 --> 00:03:16.580
+<v Matt Tabak>Oh man, funny story I hope. Otherwise why am I here talking to you about it? So I was hired by a small independent game company who shall remain nameless to come up and work for them and basically kind of be their rules guy.</v>
+
+00:03:17.840 --> 00:03:47.770
+<v Matt Tabak>I had been a reasonably high level Magic judge for a while, Like I judge Pro Tours. I showed up at Grand Prix, I showed up at nationals, things like that. So it was kind of like known who I was. Wasn't super high level, but I was up there and this kind of fledgling trading card game company needed someone to work on their rules and maybe like train judges and things like that. So I was living in Vegas at the time. This was after I graduated, obviously, and so they hired me and got me to move</v>
+
+00:03:47.850 --> 00:03:48.640
+<v Matt Tabak>to Seattle.</v>
+
+00:03:49.970 --> 00:04:02.530
+<v Matt Tabak>So I'm living in Seattle and I've never like, I've lived in Las Vegas since I was four years old. This is my first time I'd ever lived in a different city as what I will jokingly call an adult.</v>
+
+00:04:04.200 --> 00:04:16.010
+<v Matt Tabak>Things are going great. We found a place to rent. Traveling downtown everyday, seeing cool new stuff, working on this game. Everything's awesome. Six months later they go bankrupt.</v>
+
+00:04:16.700 --> 00:04:31.690
+<v Matt Tabak>Ohh, well, I just moved my then girlfriend, now wife, same person moved up and now I don't have a job and she doesn't have a job and we're in a city we haven't been in before and this is not good.</v>
+
+00:04:32.960 --> 00:05:03.070
+<v Matt Tabak>Like I said, having been a magic judge for a while, I kind of went, well, let's see if Wizards is hiring. And I was really willing to take any position they had available. So they had a spot open in their game support department. And I knew some of the people at Wizards just from like judging Magic tournaments, like I knew Scott Larabee from the pro tour and a lot of people in what was then called organized play. So they, you know, they, they helped me out. They hooked me up with the right people. I went through a job interview. My, my job interview with Wizards was kind of funny because when I walked into the interview panel,</v>
+
+00:05:03.140 --> 00:05:33.700
+<v Matt Tabak>there's like 5 people from that department waiting to interview me. And all due respect to those people, but I have been a pretty high level magic judge for awhile. I knew way more about magic than any of the five interviewing me. And they're like, how would you explain what trample is to somebody? And I'm like, OK, and I explained what trample was and how, you know, how would you explain how combat works And just really like kind of basic level questions. So they hired me and I went to, I went to work in the game support department where people would call up and ask me rules questions. And I got to work</v>
+
+00:05:33.770 --> 00:05:48.050
+<v Matt Tabak>Magic and D&amp;D, which I knew very little about, and other card games, which I knew even less about. And I kind of made my way through there. And eventually I fell almost literally through the floor into our and D.</v>
+
+00:05:49.330 --> 00:05:54.210
+<v Mark Rosewater>R&amp;D isn't below them. It's above them in in the floors, right on the 2nd floor, on the third floor.</v>
+
+00:05:54.650 --> 00:05:55.780
+<v Matt Tabak>Well, there were four floor at the.</v>
+
+00:05:55.790 --> 00:05:57.180
+<v Mark Rosewater>Time. Ohh, I'd time. OK.</v>
+
+00:05:57.220 --> 00:06:19.430
+<v Matt Tabak>So I I fell downward. OK, the corporate ladder kind of goes down. It's my ultimate goal at Wizards. Like I started on the 4th floor. Now I work on the 3rd floor in what used to be called RDN, now Studio X. My ultimate goal is to work in the Cafe on the 1st floor and get like free food. I'm slowly making my way there. I don't know what anyone on the second floor</v>
+
+00:06:19.500 --> 00:06:23.000
+<v Matt Tabak>does. I'm hoping I qualify for a job there somewhere.</v>
+
+00:06:23.070 --> 00:06:25.460
+<v Mark Rosewater>OK. So you get an R and what was your first job in R&amp;D?</v>
+
+00:06:26.530 --> 00:06:38.320
+<v Matt Tabak>So I got into Rd. almost entirely by accident. The rules manager at the time was Mark Gottlieb and I. I've been at Wizards for like a year or so</v>
+
+00:06:38.990 --> 00:06:39.670
+<v Matt Tabak>and</v>
+
+00:06:40.400 --> 00:06:42.580
+<v Matt Tabak>I kind of just let him know, Hey,</v>
+
+00:06:44.380 --> 00:07:14.670
+<v Matt Tabak>you know, I got all this judge experience. I've read like a million FAQ S. It's my favorite thing in the world. If you ever need help with like I could, you know, you know, proofread it for you or read it for you or something. Like I can help out if you, if you need me. And Wizards is awesome because you can work on things outside of your like core job responsibility a lot. There's so many opportunities like I want to help out with magic. You can help out with magic.</v>
+
+00:07:14.950 --> 00:07:19.340
+<v Matt Tabak>So this is the way I thought I could help out. So I, I told Gottlieb about this. So</v>
+
+00:07:20.320 --> 00:07:43.080
+<v Matt Tabak>somehow this, because this, this story got back to Mark Globus, who I don't remember what he was doing specifically at the time, but he was in charge of everything. I still don't know who's in charge of everything. I just know that there are people that are Globus heard this and thought, oh, Matt has editing experience. Matt is a qualified, trained professional editor.</v>
+
+00:07:44.020 --> 00:07:56.510
+<v Matt Tabak>R&amp;D needs a qualified, trained professional editor. Let's get him in on a six month kind of swapper tunity and Rd. can borrow him for six months, try them out and see if he's good. Here's the thing.</v>
+
+00:07:57.410 --> 00:08:18.690
+<v Matt Tabak>I was not a qualified, trained professional anything at that point. Definitely not an editor. I had no experience. I had no like I'm I was a math major. I like words bad. No, but I did it and I came over for six months and they gave me jobs and I guess I did OK because they kept me and didn't let me go back to game support.</v>
+
+00:08:20.690 --> 00:08:29.310
+<v Mark Rosewater>So, OK, so you so you started as an editor, right? Yes. OK. And then when did you become rules manager? Because I know that's.</v>
+
+00:08:30.640 --> 00:08:34.910
+<v Matt Tabak>I became rules manager ahead of Innistrad cause the big</v>
+
+00:08:36.070 --> 00:09:05.560
+<v Matt Tabak>rules managers are kind of a unique position that Wizards has and a really unique, but it's, it's uncommon. It's some parts like technical editing. It's some parts coding, it's some parts game theory. There's a lot that goes into it. So Mark Olive was the rules manager and he just wanted to do something else, right? He was just like rules manager is kind of a grueling position. No one does it for super long. Eventually you want to move on to their opportunities and</v>
+
+00:09:05.650 --> 00:09:07.840
+<v Matt Tabak>Mark wanted to move more into the design side,</v>
+
+00:09:08.540 --> 00:09:15.560
+<v Matt Tabak>so he was looking for a replacement. And I given my experience and background, I was just sort of the natural choice of people in R&amp;D at the time.</v>
+
+00:09:16.850 --> 00:09:26.530
+<v Matt Tabak>So he handed off to me ahead of Innistrad because I remember double faced cards were like the big thing that like the big project I was worked on 1st.</v>
+
+00:09:28.300 --> 00:09:29.370
+<v Matt Tabak>So ever since</v>
+
+00:09:31.010 --> 00:09:35.320
+<v Matt Tabak>I was real manager for somewhere north of four years.</v>
+
+00:09:35.360 --> 00:09:37.540
+<v Mark Rosewater>What was your last set as Rose Manager?</v>
+
+00:09:37.830 --> 00:10:01.080
+<v Matt Tabak>Ohh golly, I wish I remembered this. Here's the problem with these coronavirus inspired interviews. Time no longer has meaning. I don't know what day it is. I don't know what month it is. I'm pretty sure it's still March. In fact, people are going to be listening to this in the future and I don't know if there is a future. What was my last set? I don't know. It was a couple years ago,</v>
+
+00:10:03.360 --> 00:10:23.330
+<v Matt Tabak>like Mark, it was ready to move on from roles management. Unfortunately, I didn't really move forward. I moved kind of back to what I was doing back into the editing role, mostly because R&amp;D just needed more editors. The number of sets we were working on had increased and there was just more work to do.</v>
+
+00:10:24.760 --> 00:10:29.890
+<v Matt Tabak>This was like when Arena was starting to become a reality and there was some work to be done there.</v>
+
+00:10:29.940 --> 00:10:38.070
+<v Mark Rosewater>So let's I want to talk about editing a little bit because I think one of my goals, like I said, is to get people more in tune with all the people that work on a set so.</v>
+
+00:10:38.080 --> 00:10:42.020
+<v Matt Tabak>OK. Thank goodness. If you ask me more like when did this happen? Questions. I'm just going to look.</v>
+
+00:10:42.240 --> 00:10:50.280
+<v Mark Rosewater>So, OK, so let's explain what does editing do? Let's give the audience sort of a brief overview of what the editors do in Magic.</v>
+
+00:10:51.200 --> 00:11:05.230
+<v Matt Tabak>Shoot, man, not much. Don't tell anybody. We mostly just sit over there and hope nobody notices. Editing is responsible for a lot of things. So we're basically responsible for, as far as cards go,</v>
+
+00:11:06.040 --> 00:11:11.180
+<v Matt Tabak>everything you see printed on the card, right? We're from a technical standpoint.</v>
+
+00:11:11.970 --> 00:11:20.780
+<v Matt Tabak>We edit rules, tax like designers design cards. We make sure that not only do they work within the framework of the game and like they don't break any rules,</v>
+
+00:11:21.460 --> 00:11:35.980
+<v Matt Tabak>their templates, like the words we picked to go on cards, are compliant with our rule system and consistent with other cards, so they're understandable. We're like, responsible for making everything as approachable as it can be.</v>
+
+00:11:36.980 --> 00:11:38.440
+<v Matt Tabak>Magic is a game with like</v>
+
+00:11:39.450 --> 00:11:44.440
+<v Matt Tabak>something like 19,000 pieces. I don't know how many there are now there are.</v>
+
+00:11:44.450 --> 00:11:45.980
+<v Mark Rosewater>Over 20, I think we're over 20,000.</v>
+
+00:11:46.350 --> 00:11:51.050
+<v Matt Tabak>Over 20,000 OK, I lose track of like what's been released everything when they hear.</v>
+
+00:11:51.060 --> 00:11:52.570
+<v Mark Rosewater>You think it's still March so.</v>
+
+00:11:53.460 --> 00:12:23.310
+<v Matt Tabak>It's well, and we're coming up to 2017, and I think within 2017 is gonna be a big year for us. Yeah. So. So we're responsible for kind of looking at the cards that designers have designed and make sure, making sure that the words on them make sense, that they're clear that they're if if they do something the same as another card, that they read the same. And they're. These are rules with a million exceptions. If someone's going to read that and be like, hey, there's eight ways to say this, and there are one second</v>
+
+00:12:23.460 --> 00:12:23.760
+<v Matt Tabak>better.</v>
+
+00:12:26.590 --> 00:12:26.970
+<v Matt Tabak>Who</v>
+
+00:12:28.830 --> 00:12:58.940
+<v Matt Tabak>so we're responsible for as far as rules text, creative text. We also edit the names and flavor text on the cards. So we get those from our creative teams that they oversee and work with external contractor writers and they provide all of the flavor texts and names and it's our job to. This is where more traditional editing happens. You know, there's copy editing, but there's also a lot of Magic specific things like making sure that</v>
+
+00:12:59.020 --> 00:13:29.170
+<v Matt Tabak>from the simplest case, the names we put on cards we haven't used before. That would be bad if, you know, there was a new counterspell called counterspell, but it did something different. Making sure that all the flavor texts make sense within the world. And if it's in a world that we've been to before, make sure we're not contradicting things that we've said years ago. It's a new world. Make sure that we're setting it up the way that creative intends. So when we go back to it, we have, you know, a fruitful</v>
+
+00:13:29.250 --> 00:13:52.890
+<v Matt Tabak>world from which to draw a text. So we're just kind of responsible for all of that. That's just cards. Turns out Wizards makes a lot more stuff. We put those cards in packaging. That packaging needs to be designed and edited, and editing is making sure that all of the text that is on the packaging is correct and clear and meets legal requirements. And</v>
+
+00:13:53.990 --> 00:14:23.280
+<v Matt Tabak>visual appeal is not really our bailiwick. We have designers for that, but we just make sure everything looks good. And we see all that in some of those packages with cards. There are also inserts. Putting together all that text on the inserts, making sure everything is copy edited and make sure that it makes sense to readers thinking about who's going to be reading these inserts, Who are they for? They for new players? Are they for established players? But maybe they're new to Commander. What do they need to know?</v>
+
+00:14:24.220 --> 00:14:30.850
+<v Matt Tabak>So there's a lot that goes into that, too. Packaging, inserts, cards. What else do we do?</v>
+
+00:14:31.550 --> 00:14:37.470
+<v Matt Tabak>Basically, if we print it, editing, looks at it, approves it, works on it, that kind of.</v>
+
+00:14:37.480 --> 00:14:40.620
+<v Mark Rosewater>Thing. So for example, what is the last that you edited that is out?</v>
+
+00:14:41.980 --> 00:14:44.510
+<v Matt Tabak>I was the lead editor for Acoria.</v>
+
+00:14:44.580 --> 00:14:46.750
+<v Mark Rosewater>OK. So let's talk to Corey a little bit. OK, so.</v>
+
+00:14:46.860 --> 00:14:47.990
+<v Matt Tabak>Let's talk Acoria.</v>
+
+00:14:48.040 --> 00:14:56.170
+<v Mark Rosewater>So, OK, so I do the vision design. I hand it off to Dave Humpherys who does the set design. Where do you get involved?</v>
+
+00:14:56.930 --> 00:15:10.960
+<v Matt Tabak>I start looking at the set as the set kind of enters probably a couple weeks into set design. Once that there are card records that we have enough confidence in that like these are going to be real cards, let's start shaping them,</v>
+
+00:15:12.130 --> 00:15:28.590
+<v Matt Tabak>especially as we start looking at like keyword mechanics. So we get involved with keywords real early because they're important. I mean every card it's important, but keywords are really important, especially in a set like Aquaria that had some major swings, right? Like mutate,</v>
+
+00:15:29.470 --> 00:15:31.540
+<v Matt Tabak>that's that needs a lot of</v>
+
+00:15:32.210 --> 00:15:41.110
+<v Matt Tabak>work, not only with editing and design, but also like frame design. What are these cards going to look like? The art director. So we we get involved pretty early.</v>
+
+00:15:43.040 --> 00:15:45.670
+<v Mark Rosewater>OK, so you get involved. So what</v>
+
+00:15:46.830 --> 00:15:56.880
+<v Mark Rosewater>I mean at some point that the file gets handed over to you. So yeah. So their job before that is advising what do you what do you do before the 2nd gets actually handed over to you?</v>
+
+00:15:57.310 --> 00:16:17.670
+<v Matt Tabak>So advising is a big thing. I talk with Dave or whoever the lead designer is. Throughout the process they're going to ask me about certain designs, does a card fit? Does this card work? Does this card look like, what are the this is the effect we want? What are the words to achieve that?</v>
+
+00:16:17.760 --> 00:16:32.480
+<v Matt Tabak>Sometimes those words are great, sometimes they're not great, and design goes and and thinks about that. Basically, as a set moves through set design, I'm in constant communication with the lead, working on just a variety of topics, the cards that come up.</v>
+
+00:16:34.910 --> 00:16:48.780
+<v Mark Rosewater>OK. And OK at some point the set designer says OK, we we have we meet a deadline, then play play at some point played. Does play design happened before you start working on editing or is it it's a concurrent?</v>
+
+00:16:49.530 --> 00:17:19.060
+<v Matt Tabak>So I get involved in this set actually before play design does. The set has a good way through its life cycle before play design gets involved. But once they do, they're a bunch of changes. So at some point, like it goes through play design focus and they hammer on those cards and things get changed and everything happens like that. At some point, editing takes ownership of the file. Dave's like, OK, I'm done for now. He's not really done. That's a lie. Don't buy it. And editing takes the set. OK, it's not my set.</v>
+
+00:17:19.480 --> 00:17:28.050
+<v Matt Tabak>What that means? Basically it it doesn't mean anyone stops working, it doesn't mean anyone can't change cards. It just means from that point forward, all changes go through me.</v>
+
+00:17:28.850 --> 00:17:29.530
+<v Matt Tabak>Um,</v>
+
+00:17:30.230 --> 00:17:45.940
+<v Matt Tabak>and we can work out deals like I tell Dave, I've worked with Dave on and offsets that like, hey, if you want to change power toughness, if you want to change your mana cost, just do it. I don't need to know about it. Whatever. If you're changing words and you want my help, let me know. But if you feel comfortable, go on to your own thing.</v>
+
+00:17:46.640 --> 00:17:58.940
+<v Matt Tabak>So there will be a period where basically the editors are focused on game text. We're just looking at rules text. That's our focus. And then at some point, creative text drops from the sky.</v>
+
+00:17:59.520 --> 00:18:10.970
+<v Mark Rosewater>And that happened later, just so people know that you guys first get the rules tax and later get the creative tax because, yeah, the creative team wants to lock down the rules so they can finalize and figure out the flavor.</v>
+
+00:18:11.810 --> 00:18:42.200
+<v Matt Tabak>Yeah, and it's sort of a chicken and egg problem. Sometimes the creative treatment of a card will inform the rules tax. This happens a lot like with legendary creatures and planeswalkers. Like we're making a planeswalker. This planeswalker has a creative bent. Like we know what kind of planeswalker Chandra is. The rules tax goes around that. Or if there's a new legendary character, you know, creative is like, OK, we're making the leader of the humans and he's old and angry.</v>
+
+00:18:42.830 --> 00:18:47.760
+<v Matt Tabak>OK, well design will make a card that fits a an old angry human.</v>
+
+00:18:48.970 --> 00:18:49.910
+<v Matt Tabak>You know, like us.</v>
+
+00:18:51.120 --> 00:18:59.200
+<v Mark Rosewater>OK, so you get the rules tax, you you make sure the rules tax is correct, you get the creative tax, make sure the creative tax is correct. What's the next step after that?</v>
+
+00:19:00.040 --> 00:19:17.330
+<v Matt Tabak>Once the file is correct, like I'm happy with all the text, this is it. The file gets sent to a typesetter. Now, parallel to this happening kind of at the same time, but not really underneath my, you know, watch, there's frame design</v>
+
+00:19:18.000 --> 00:19:45.250
+<v Matt Tabak>where especially if there's a set with new for like mutate had new frames. We did a cool thing. We put mutate in the kind of elongated art box. It kind of dips into the text box. So frame design is doing their thing. And eventually they're going to get all the frames designed and all the art comes in and they're going to put all the art in the frames into a something that we call, wait for it, art in frames AIF those AIF's go over to the typesetter.</v>
+
+00:19:46.370 --> 00:19:59.600
+<v Matt Tabak>At some point I send all the text to the typesetter. The typesetter, who's a really a technical artist, puts that all together and then makes.</v>
+
+00:20:00.310 --> 00:20:08.090
+<v Matt Tabak>What I see as a PDF of complete Magic cards, huh? Great. All the names, all the tax, everything's work. Should be.</v>
+
+00:20:09.530 --> 00:20:14.920
+<v Matt Tabak>There are no mistakes whatsoever and there's no review necessary. No, wait, it's the other thing.</v>
+
+00:20:15.740 --> 00:20:17.460
+<v Matt Tabak>Type typesetting does their deal.</v>
+
+00:20:18.200 --> 00:20:22.870
+<v Matt Tabak>Gives me a set. I look at that set. I have many comments,</v>
+
+00:20:24.440 --> 00:20:47.240
+<v Matt Tabak>everything from the shape of the rules text. Maybe I will ask them to make it bigger or smaller. Maybe the line breaks aren't flowing the way I want them to. Sometimes crazy things happen and like mana symbols show up or it's the wrong man. A symbol or something isn't where it's supposed to be. Expansion symbols go crazy. Any number of things can go wrong. But</v>
+
+00:20:48.060 --> 00:20:59.050
+<v Matt Tabak>remarkably, the the the typesetting team we have are fantastic, and they handle dozens and dozens of weird things, each set flawlessly. But</v>
+
+00:20:59.770 --> 00:21:06.280
+<v Matt Tabak>like all things, there's going to be some like human adjustments that the script cannot do automatically.</v>
+
+00:21:06.880 --> 00:21:13.040
+<v Mark Rosewater>When you say a script, I just want to explain that there is some automation that happens so that they don't have to manually do each one.</v>
+
+00:21:13.820 --> 00:21:29.280
+<v Matt Tabak>Yes, the the technical artists will do a lot of scripting beforehand, so it kind of automatically places text where it's supposed to go. It makes a very good guess as to how big it should be to fit within the constraints that it's, you know, set up.</v>
+
+00:21:30.080 --> 00:21:46.260
+<v Matt Tabak>Uh, and at the end of that you'll get Magic cards, right? So editing will get what we call V1, the, the first version of these completed Magic cards. And I'll go through them completely, a painstaking process, looking at every detail of every card. And I'll make a bunch of notes,</v>
+
+00:21:46.970 --> 00:21:49.500
+<v Matt Tabak>things I'd like to see, questions I have,</v>
+
+00:21:51.030 --> 00:22:13.900
+<v Matt Tabak>you name it. Throughout this process, play testing continues. And there may, even though we tell them pencils down, some of them don't know what a pencil is, They'll still request changes very late into the process. This is fine. It produces a small amount of work for other departments, but we're happy to do this work if it saves, you know,</v>
+
+00:22:14.610 --> 00:22:17.280
+<v Matt Tabak>a card from going out. Not the way they want to</v>
+
+00:22:18.220 --> 00:22:19.070
+<v Matt Tabak>time out water.</v>
+
+00:22:23.070 --> 00:22:35.880
+<v Matt Tabak>Speaking of these other departments, Oh, Mark, a question I meant to ask you at the beginning of this interview. And now we're going to be talking about other departments. It's probably a good time to ask in this podcast, how much profanity am I allowed?</v>
+
+00:22:35.970 --> 00:22:37.680
+<v Mark Rosewater>You were allowed no profanity.</v>
+
+00:22:38.210 --> 00:22:43.000
+<v Matt Tabak>OK, so this is not a PG13. OK. I'm going to be talking about other departments.</v>
+
+00:22:44.500 --> 00:22:45.500
+<v Mark Rosewater>Keep podcast.</v>
+
+00:22:45.650 --> 00:22:50.480
+<v Matt Tabak>OK, often when I talk about other departments, there's profanity and I just want to be clear.</v>
+
+00:22:50.550 --> 00:22:52.640
+<v Mark Rosewater>That we're not committed are all awesome.</v>
+
+00:22:53.150 --> 00:22:59.040
+<v Matt Tabak>We're not gonna do that this time. That's what I say. That, that's the profanity is in emphatically.</v>
+
+00:23:00.410 --> 00:23:02.580
+<v Mark Rosewater>Job. That's the kind of profanity you.</v>
+
+00:23:02.800 --> 00:23:08.310
+<v Matt Tabak>Yeah, yeah. No, that's exactly what I meant. That's what I was asking about. I don't know what other conclusion one could come to.</v>
+
+00:23:08.780 --> 00:23:13.820
+<v Mark Rosewater>OK, so you you gotta step back and you look at it. Meanwhile, now there's.</v>
+
+00:23:14.180 --> 00:23:20.950
+<v Matt Tabak>There's a series of back and forth between editing and the technical artists. We make some changes,</v>
+
+00:23:22.370 --> 00:23:33.700
+<v Matt Tabak>request some changes, they'll make some changes, we'll look at it. Maybe they'll be some fine tuning. Ohh wait, we we came up with a different ability for this card. Can you change this text to this?</v>
+
+00:23:34.440 --> 00:23:35.470
+<v Matt Tabak>This process goes</v>
+
+00:23:37.310 --> 00:23:38.190
+<v Matt Tabak>about</v>
+
+00:23:39.370 --> 00:23:46.250
+<v Matt Tabak>sometimes a week, a week, if we're lucky into this process, we will have what is known as the slideshow.</v>
+
+00:23:47.210 --> 00:24:16.700
+<v Matt Tabak>The slideshow is I take the kind of current state of where we are. Here's the set as it exists right now. And we show it in a, a presentation, a big meeting with everyone in the studio. And some select people from outside the studio that are like involved and want to see the cards. And it's a big like celebration. Check out these cards. And one at a time, we'll show the card and people will ask questions.</v>
+
+00:24:17.140 --> 00:24:35.390
+<v Matt Tabak>The creative lead for the set, we'll talk a little bit about here's the world, here's the story, here's what's going on. The design lead will introduce each of the new mechanics and talk about like how this world, how this set is playing, what are the draft archetypes, things like that. So it's a big thing</v>
+
+00:24:36.300 --> 00:24:45.200
+<v Matt Tabak>at the slideshow, everyone has notes and suggestions and questions. So for the next end days, where end is, you know, like 3</v>
+
+00:24:45.880 --> 00:25:11.630
+<v Matt Tabak>everyone emails the editor or it's either the design lead, the editor, the art lead with just a million comments, questions and suggestions. And this sparks a lot of rapid conversation like this card was confusing. Can we change the template? I had no idea what this does. This art doesn't really fit. Like art takes so much time that art comments at the slideshow rarely cause action, but every once in a while.</v>
+
+00:25:13.060 --> 00:25:31.200
+<v Matt Tabak>So the the week of the the slideshow in the week after is just furious activity. Things are changing rapidly and we're going back and forth between the designer and me and the typesetter and play design and you name it. Million changes happen at the slideshow. Most of them are</v>
+
+00:25:31.990 --> 00:25:41.960
+<v Matt Tabak>not super impactful on play. Like there's a lot of flavor text changes during this time. Maybe things will change, power, toughness. There's not a huge like</v>
+
+00:25:43.220 --> 00:25:47.370
+<v Matt Tabak>amount of redesigning, but it happens every once in a while. Something like,</v>
+
+00:25:48.490 --> 00:26:05.080
+<v Matt Tabak>The thing is, there's so many Magic sets in progress at any one time. The slideshow is really an opportunity for everyone to sit down and focus on that set, which isn't something we all have time to do. Like I'm working on six sets today. I don't have super, you know, a lot of time to focus on any one thing.</v>
+
+00:26:06.620 --> 00:26:18.350
+<v Matt Tabak>And for some people, like the people outside of the studio, this is the first time they've seen the cards. So we're getting their raw reactions to it, which is really valuable because that's what the players are going to see in a few months or whatever.</v>
+
+00:26:18.680 --> 00:26:36.250
+<v Mark Rosewater>There's a lot of people inside the studio that haven't seen the cards. Like one of the things is different people work on different teams. So there's certain blind spots a lot of people have where, oh, I never, I was never associated with this. And yeah, maybe you played it during a game day or maybe you were pulled into a play test, but there's a lot of stuff</v>
+
+00:26:36.320 --> 00:26:47.790
+<v Mark Rosewater>that person might not have seen. So that it's really I, I love the slideshows just because it's and it's the final version of the cards that even if I have done and played with it, to see everything come together is really cool.</v>
+
+00:26:48.410 --> 00:27:18.440
+<v Matt Tabak>Yeah, it's really the first opportunity for a lot of us to see the cards looking like Magic cards as opposed to playtest cards. For most of us, it's the first time we're going to see the art. This actually happened to me with Theros Beyond Death because I was the Throne of Eldrine lean editor and I was also the Aquaria lead editor. So I was like those two, even though they're not consecutive from the players point of view like those are, that's back-to-back. It is unusual for one person to be lead of two sets include that close proximity. Don't ask why it happened, it's a weird question,</v>
+
+00:27:19.160 --> 00:27:28.110
+<v Matt Tabak>but I did both those sets so thorough, who Greg Lubin was the lead editor for was. I didn't see any of that set hardly before the slideshow.</v>
+
+00:27:28.160 --> 00:27:31.060
+<v Mark Rosewater>So you mentioned Greg real quick. So how many magic editors are there?</v>
+
+00:27:31.790 --> 00:27:36.260
+<v Matt Tabak>Too many, if you ask me. You got me. I don't really don't know what else.</v>
+
+00:27:36.330 --> 00:27:37.540
+<v Mark Rosewater>You wanna do all this?</v>
+
+00:27:38.130 --> 00:27:51.200
+<v Matt Tabak>There are 5 full-time editors. The principal editor, kind of like the leader of our group, is Delagol. She is amazing. She's worked on Wizard, worked at Wizards longer than I have.</v>
+
+00:27:51.610 --> 00:27:54.600
+<v Mark Rosewater>19 years, I believe 1920.</v>
+
+00:27:55.550 --> 00:28:00.290
+<v Matt Tabak>19/20 she santastic then me.</v>
+
+00:28:01.160 --> 00:28:08.810
+<v Matt Tabak>I've been at Wizard since 2007, which if my math is correct, was 16 years ago.</v>
+
+00:28:11.390 --> 00:28:15.030
+<v Matt Tabak>Someone could listen to this in 2023. Don't look at me like that. Yeah,</v>
+
+00:28:16.690 --> 00:28:25.190
+<v Matt Tabak>then Greg Lubin, who worked for Hasbro proper before moving. He, he lived in Rhode Island, I believe</v>
+
+00:28:26.220 --> 00:28:31.370
+<v Matt Tabak>he worked for Hasbro as an editor and then took a job with us and moved across the country.</v>
+
+00:28:32.280 --> 00:28:38.620
+<v Matt Tabak>Uh, relatively recent hire, although wow, he's been here like coming in between one and two years, I'm pretty sure.</v>
+
+00:28:40.570 --> 00:28:44.500
+<v Matt Tabak>I think when did I don't even know Hans.</v>
+
+00:28:44.830 --> 00:28:47.040
+<v Mark Rosewater>Yeah, Ziggler year 2 years I think.</v>
+
+00:28:47.370 --> 00:28:55.420
+<v Matt Tabak>Yeah, he's a relatively new, also a very good letter. He is in charge of</v>
+
+00:28:56.130 --> 00:28:57.860
+<v Matt Tabak>a set I cannot talk about right.</v>
+
+00:28:57.870 --> 00:28:59.640
+<v Mark Rosewater>Now, yeah.</v>
+
+00:28:59.830 --> 00:29:02.940
+<v Matt Tabak>He was the lead editor for</v>
+
+00:29:04.620 --> 00:29:06.850
+<v Matt Tabak>Equestrian. Do they know what Equestrian?</v>
+
+00:29:06.860 --> 00:29:09.870
+<v Mark Rosewater>Is no. No they don't. They do not. They know that the code name, they don't know what it is</v>
+
+00:29:10.530 --> 00:29:11.020
+<v Mark Rosewater>OK.</v>
+
+00:29:11.090 --> 00:29:11.440
+<v Matt Tabak>OK,</v>
+
+00:29:13.030 --> 00:29:16.220
+<v Matt Tabak>yeah, they know code names up until. What's the last code name They know I'll?</v>
+
+00:29:16.230 --> 00:29:17.680
+<v Mark Rosewater>Let you. I think they know kayaking.</v>
+
+00:29:18.490 --> 00:29:19.210
+<v Matt Tabak>Well, if they don't.</v>
+
+00:29:19.220 --> 00:29:30.300
+<v Mark Rosewater>They don't. They do now, OK, kayaking is currently an exploratory design. So normally I tell people once it's exploratory design. So OK, I think if they don't know it, we're learning right here. It's called</v>
+
+00:29:31.850 --> 00:29:34.840
+<v Mark Rosewater>so. And then we did the 5th editor. You said 5 editors. Who's the 5th?</v>
+
+00:29:34.850 --> 00:29:47.530
+<v Matt Tabak>Editor, I did say 5 We recently hired a very cool guy named Jeremiah Gode. He works, He doesn't do card sets. He actually works exclusively on packaging and inserts and things that aren't card set. So that's his specialty.</v>
+
+00:29:47.660 --> 00:29:52.890
+<v Mark Rosewater>OK, so I'm almost, I'm almost home earth at home. I'm always at work. I'm almost</v>
+
+00:29:54.050 --> 00:29:57.680
+<v Mark Rosewater>there has been work is home. I'm always I'm. I'm almost to work.</v>
+
+00:29:57.910 --> 00:29:59.760
+<v Matt Tabak>Supposed to be in a car or something.</v>
+
+00:29:59.870 --> 00:30:11.600
+<v Mark Rosewater>Well, no, I'm at home. I'm, I'm being honest and I'm at home. So I wonder, we need to wrap this up. So is there any final thing you would like the audience to know about what you do that they might not know? Like what? What? What is?</v>
+
+00:30:12.470 --> 00:30:17.290
+<v Mark Rosewater>How does the editors? I don't know anything about editing. You wanna give a final shout out about?</v>
+
+00:30:18.200 --> 00:30:28.650
+<v Matt Tabak>I would like to give a final shout out to the following 22 things that your listeners may not realize that I do.</v>
+
+00:30:29.900 --> 00:30:30.560
+<v Matt Tabak>Our</v>
+
+00:30:31.400 --> 00:30:34.340
+<v Matt Tabak>Each of the editors kind of has their own</v>
+
+00:30:35.790 --> 00:30:36.690
+<v Matt Tabak>Kingdom,</v>
+
+00:30:37.360 --> 00:30:38.040
+<v Matt Tabak>I guess.</v>
+
+00:30:38.090 --> 00:30:40.010
+<v Mark Rosewater>Specialty especially, yeah.</v>
+
+00:30:40.240 --> 00:30:41.680
+<v Matt Tabak>Area of expertise.</v>
+
+00:30:43.090 --> 00:31:00.580
+<v Matt Tabak>Mine is by far the weirdest. I get involved, I get myself involved in a lot of side projects. Every set that comes out to the new mechanics, we we put together a video. That kind of spot puts the spotlight on new mechanics I write, and I'm the voice of those.</v>
+
+00:31:01.410 --> 00:31:05.710
+<v Matt Tabak>I'm also involved with our new game, Spellslingers,</v>
+
+00:31:06.520 --> 00:31:14.510
+<v Matt Tabak>uh, which is a magic inspired digital game. So I'm the lead editor and I do a lot of rules work on that game.</v>
+
+00:31:15.930 --> 00:31:34.960
+<v Matt Tabak>Of all the Wizards employees, I am the tallest, so I will often reach in the kitchen. Sometimes people need dishes or a replacement for iced tea and I will reach and up and get those. That's a true story. That is a service I provide. If at any point we are back in the office, I will show you this.</v>
+
+00:31:36.790 --> 00:31:40.060
+<v Matt Tabak>No, I don't know what else do I do. I do things.</v>
+
+00:31:40.150 --> 00:31:51.520
+<v Mark Rosewater>I mean, even that Matt does that is outside his editing purview is you do a lot of outreach with the public and back when we had events, you would go to events and be boisterous and.</v>
+
+00:31:51.810 --> 00:32:06.200
+<v Matt Tabak>Yeah, I mean entertaining that that's kind of a coming from my judge background. I really like live events. I think Magic tournaments are awesome, and I kind of like going and putting on a show and entertaining</v>
+
+00:32:06.270 --> 00:32:06.990
+<v Matt Tabak>people.</v>
+
+00:32:08.320 --> 00:32:22.330
+<v Matt Tabak>I have an incredibly massive ego and what's what's that like? Going out and feeling the love that just, that's very exciting for me.</v>
+
+00:32:23.680 --> 00:32:26.710
+<v Matt Tabak>Magic events are awesome. That's really good time. I like</v>
+
+00:32:28.120 --> 00:32:35.520
+<v Matt Tabak>hosting events, I like sitting on panels, I like being on podcasts. If anyone out there has a podcast</v>
+
+00:32:36.320 --> 00:32:37.550
+<v Matt Tabak>you 2 can get in on?</v>
+
+00:32:37.560 --> 00:32:39.950
+<v Mark Rosewater>This right here, You're on my podcast.</v>
+
+00:32:42.430 --> 00:32:45.820
+<v Matt Tabak>We have not a couple blog lives.</v>
+
+00:32:45.830 --> 00:32:47.020
+<v Mark Rosewater>We have. We have, yes.</v>
+
+00:32:47.110 --> 00:32:48.420
+<v Matt Tabak>Those are always fun.</v>
+
+00:32:48.810 --> 00:32:55.200
+<v Mark Rosewater>We do those they conventions where we do blog talk, but it's from an audience and usually we'll have a fake steering wheel and whatever so.</v>
+
+00:32:55.940 --> 00:33:01.730
+<v Matt Tabak>Yeah, yeah. Imagine having some sort of like event or podcast where you fake being in a car.</v>
+
+00:33:01.740 --> 00:33:25.980
+<v Mark Rosewater>Imagine, imagine that. But hey, it looks like I'm approaching my desk. What do you know? Wow, I'm I'm in my den, right little we went a little over 3 minutes, so we had a little traffic in the kitchen. Yeah. So anyway, I'm now at my desk. I'm not in my den, so we don't know that means means the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So I want to thank you being with me, Matt. I appreciate your</v>
+
+00:33:26.050 --> 00:33:26.360
+<v Mark Rosewater>time.</v>
+
+00:33:27.280 --> 00:33:36.730
+<v Matt Tabak>It is not time for me to go make magic. It is Friday afternoon as we record this. It is time for me to, I don't know, check turnip prices something.</v>
+
+00:33:37.480 --> 00:33:42.400
+<v Mark Rosewater>There anyway, thanks for joining me Matt and guys I will see you all next time bye bye.</v>

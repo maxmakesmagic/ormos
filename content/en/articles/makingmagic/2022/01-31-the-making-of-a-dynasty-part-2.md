@@ -288,11 +288,9 @@ Until then, may you discover the part of *Kamigawa: Neon Dynasty* that most spea
 
 ##### #901: Casual Play with Melissa DeTora
 
-##### #901: Casual Play with Melissa DeTora
-
 I sit down with Designer Melissa DeTora to talk about the new casual play design group she's leading.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork901_casualplaywithmelissa_Mn23sndy.mp3)
+[Listen and read the transcript](/podcasts/8e1431777fa4e656aa30ec6afda342f3ff95c3198eea2baad6a3f0d3a0851224) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork901_casualplaywithmelissa_Mn23sndy.mp3)
 
   
 
@@ -300,12 +298,10 @@ I sit down with Designer Melissa DeTora to talk about the new casual play design
 
 ##### #902: Champions of Kamigawa Block Mechanics
 
-##### #902: Champions of Kamigawa Block Mechanics
-
 In this podcast, I take a look at all the named mechanics from the *Champions of Kamigawa* block.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork902_chkmechanics_nweu72se.mp3)
+[Listen and read the transcript](/podcasts/4000bdd5a17d3cc1acc0b63515567331fb22d9e731d974a186910fe29cb55c70) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork902_chkmechanics_nweu72se.mp3)
 
-*   [**Episode 900**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork900_randdvocabularypart4_234unsdu.mp3) R&D Vocabulary, Part 4
-*   [**Episode 899**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork899_templatingwithmatt_238sndu1.mp3) Templating with Matt Tabak
-*   [**Episode 898**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork898_2017_J23hnsuy.mp3) 2017
+*   [**Episode 900**](/podcasts/fd587b9dd30c436ccc6e6914e9ebfca6405392db516bdea570db03a583f76fd4) R&D Vocabulary, Part 4 · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork900_randdvocabularypart4_234unsdu.mp3)
+*   [**Episode 899**](/podcasts/5655ff2b470de81b043a4081fe12a07167324ebedb18e05b035072972ca3e63f) Templating with Matt Tabak · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork899_templatingwithmatt_238sndu1.mp3)
+*   [**Episode 898**](/podcasts/33733cac5c38b75752faf69418b5dc551ab3ab619a16c9b76cfe948fb9aa80d6) 2017 · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork898_2017_J23hnsuy.mp3)

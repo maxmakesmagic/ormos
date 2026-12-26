@@ -220,13 +220,11 @@ Until then, may you have fun exploring *Innistrad: Crimson Vow*.
 
 ##### #893: Shadowmoor with Devin Low
 
-##### #893: Shadowmoor with Devin Low
-
 36:16
 
 I sit down with Designer Devin Low to talk about the design of *Shadowmoor*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork893_shadowmoorwithdevin_N27sdbgw.mp3)
+[Listen and read the transcript](/podcasts/534b61ad681c43fe137dd25186c10bfb8d4fcbc6ca54993210e63d620466f66a) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork893_shadowmoorwithdevin_N27sdbgw.mp3)
 
   
 
@@ -234,14 +232,12 @@ I sit down with Designer Devin Low to talk about the design of *Shadowmoor*.
 
 ##### #894: Maro Teasers
 
-##### #894: Maro Teasers
-
 30:10
 
 I talk about the history of my set teasers and talk about how I make them.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork894_maroteasers_n238sdhy.mp3)
+[Listen and read the transcript](/podcasts/d8983949ae6b487807ffd99c89ee2425a1f9c7c50fb3f82519e95be75649df63) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork894_maroteasers_n238sdhy.mp3)
 
-*   [**Episode 892**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork892_lessonslearnedeld_nU237hdw.mp3) Lessons Learned – *Throne of Eldraine*
-*   [**Episode 891**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork891_tempestwithrichard_N238DHhw.mp3) *Tempest* with Richard Garfield
-*   [**Episode 890**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork890_ravnicaandrtrstormscale_Jj23sdhw.mp3) *Ravnica* & RTR Storm Scale
+*   [**Episode 892**](/podcasts/78028d4d9a13508b04f669f7152f66ca08ab9f838acfd4aab3618cca74d25861) Lessons Learned – *Throne of Eldraine* · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork892_lessonslearnedeld_nU237hdw.mp3)
+*   [**Episode 891**](/podcasts/69e8bc375999e3e25bdf03f0754a25fc7ab186357b53c2b36e8d3585d29c9c7f) *Tempest* with Richard Garfield · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork891_tempestwithrichard_N238DHhw.mp3)
+*   [**Episode 890**](/podcasts/2f876755e042d145d717c19434dfbda482908aef0fe550d746952ab4e11b695e) *Ravnica* & RTR Storm Scale · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork890_ravnicaandrtrstormscale_Jj23sdhw.mp3)

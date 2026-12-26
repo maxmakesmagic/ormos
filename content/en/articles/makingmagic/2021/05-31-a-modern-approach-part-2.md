@@ -303,13 +303,11 @@ Until then, may you dream of cool mechanics coming together.
 
 ##### #837: Ikoria with Dave Humpherys
 
-##### #837: Ikoria with Dave Humpherys
-
 31:27
 
 I sit down with Dave Humpherys, set design lead for *Ikoria: Lair of Behemoths*, and talk about the design of the set.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork837_ikowithdave_37DHweyb.mp3)
+[Listen and read the transcript](/podcasts/104ed13fc22d3b4c7a0359ca2b59eb567d28037558e802845362a0ab0398ad35) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork837_ikowithdave_37DHweyb.mp3)
 
   
 
@@ -317,14 +315,12 @@ I sit down with Dave Humpherys, set design lead for *Ikoria: Lair of Behemoths*,
 
 ##### #838: Unglued, Part 3
 
-##### #838: Unglued, Part 3
-
 31:47
 
 This podcast is the final of a three-part series where I discuss the design of every card in *Unglued*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork838_uglcardspt3_J3sdh6sdg.mp3)
+[Listen and read the transcript](/podcasts/78339203f07a23f0671dda21fe42f642befef98f671f3240a34833712c324715) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork838_uglcardspt3_J3sdh6sdg.mp3)
 
-*   [**Episode 836**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork836_uglcardspart2_8wndwe23.mp3) *Unglued*, Part 2
-*   [**Episode 835**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork835_undwithmatt_U237sdhW.mp3) *Unsanctioned* with Matt Tabak
-*   [**Episode 834**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork834_uglcardspt1_en248sd7.mp3) *Unglued*, Part 1
+*   [**Episode 836**](/podcasts/3bb27a391d4b183ed1931f50ce7ac1e608da45c98ad344a6f2dbc69bc900ce0b) *Unglued*, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork836_uglcardspart2_8wndwe23.mp3)
+*   [**Episode 835**](/podcasts/8566f7f64c1fa64fe2d768a05b71cf28ea09a65d598e2f6972b95d656795696e) *Unsanctioned* with Matt Tabak · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork835_undwithmatt_U237sdhW.mp3)
+*   [**Episode 834**](/podcasts/b5cebc7601b36c6601d17f203dee2dc347e948e0fe28e93e942b5d1337b45bf7) *Unglued*, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork834_uglcardspt1_en248sd7.mp3)

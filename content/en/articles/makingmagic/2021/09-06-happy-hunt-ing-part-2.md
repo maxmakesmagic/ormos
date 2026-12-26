@@ -276,6 +276,8 @@ Join me next week for card-by-card design stories from *Innistrad: Midnight Hunt
 
 Until then, may you find the element of Innistrad that you most enjoy.
 
-*   [**Episode 864**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork864_equipmentpart1_djfwuehE.mp3) Equipment, Part 1
-*   [**Episode 863**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork863_shardsofalarawithdevin_jwue77sd.mp3) *Shards of Alara* with Devin Low
-*   [**Episode 862**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork862_obsoletedthings_Jsuu28jf.mp3) Obsoleted Things
+*   [**Episode 866**](/podcasts/2042f5467e041b8cc95f49b5513b22e84aed1ea9c1d862b004ee9805edbd7ca0) Equipment, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork866_equipmentpart2_237hsdge.mp3)
+*   [**Episode 865**](/podcasts/4d0703d077680ff3279827b7135a6c6f2a41494cb9e7eeed3df8f24367fcd740) Strixhaven with Taylor Ingvarsson · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork865_stxwithtaylor_j23hdhwy.mp3)
+*   [**Episode 864**](/podcasts/9d686ee468367d17fe6244db26a33cf358e4f1e3076f198f17cac29b83e79ec8) Equipment, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork864_equipmentpart1_djfwuehE.mp3)
+*   [**Episode 863**](/podcasts/2faf94db4b51b371a03a5c60af2bad0e5b95ec8e4b2b16956be27fbe13d15b28) *Shards of Alara* with Devin Low · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork863_shardsofalarawithdevin_jwue77sd.mp3)
+*   [**Episode 862**](/podcasts/d15373af6dffae54687ebb3e34302a04370d4a987c185eff1eb586005c2a54ad) Obsoleted Things · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork862_obsoletedthings_Jsuu28jf.mp3)

@@ -1,0 +1,580 @@
+WEBVTT
+
+00:00:00.720 --> 00:00:14.910
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, I'm having lots of fun talking with people about Magic's past. So today I've Ethan Fleischer. We're going to talk about Amen. Catch. Hey, Ethan.</v>
+
+00:00:15.530 --> 00:00:16.680
+<v Ethan Fleischer>Hi. How's it going, Mark?</v>
+
+00:00:16.750 --> 00:00:29.640
+<v Mark Rosewater>It's going good. I'm gonna get so so this was a set where you and I Co led the set. So I sort of led the first half of of designs back when it was design development and I did the second-half so.</v>
+
+00:00:29.970 --> 00:00:30.660
+<v Ethan Fleischer>That's right.</v>
+
+00:00:31.710 --> 00:00:35.800
+<v Mark Rosewater>And we were both on it for the whole time, just we sort of handed the reins halfway through.</v>
+
+00:00:35.810 --> 00:00:43.460
+<v Ethan Fleischer>Switched. Switched. Who was responsible for making decisions and and maintaining the file and writing documents?</v>
+
+00:00:43.470 --> 00:00:48.240
+<v Mark Rosewater>OK, So what is your memory of Amonkhet? When you think back to Amman Cat, what first jumps to mind?</v>
+
+00:00:49.140 --> 00:00:51.010
+<v Ethan Fleischer>Oh, I just remember</v>
+
+00:00:51.800 --> 00:01:19.530
+<v Ethan Fleischer>this is a lot of visual memories, right. I feel like ancient Egypt, which was based on is a is a very sort of visually splendiferous setting. And because a lot of what we know about it is from from ancient artifacts and ancient buildings. And so a lot of the illustrations that we that we made pop to mind for Almond kept windblown sand and the pyramids and the costumes.</v>
+
+00:01:19.710 --> 00:01:22.200
+<v Mark Rosewater>I remember very early on, Jeremy Jarvis</v>
+
+00:01:22.300 --> 00:01:35.560
+<v Mark Rosewater>was the creative director at the time, and he was like, no, dusty Egypt. It's it's gotta be bright, sunny Egypt. And like, there's a lot of tropes just because so much of Egypt is through archaeology and stuff that doesn't. Yeah.</v>
+
+00:01:35.570 --> 00:01:53.020
+<v Ethan Fleischer>Because there's kind of there's, there are two Egypts, right? There's Egypt as it was it, you know, in ancient times. And then there is the Egypt of like 1920s British archaeologists discovering Egyptian artifacts. And Jeremy was very much</v>
+
+00:01:53.090 --> 00:02:04.970
+<v Ethan Fleischer>interested in the first thing and not at all interested in the second thing. And so we really focused in on Egypt as a as a living, vibrant culture rather than a collection of dusty artifacts.</v>
+
+00:02:05.420 --> 00:02:14.250
+<v Mark Rosewater>Yeah, I remember one of the things we did early on. So this was part of what we call the Bola Saga, which was a three-year Bola story that ended up with War of the Spark.</v>
+
+00:02:15.390 --> 00:02:29.940
+<v Mark Rosewater>And so one of the things I know that came really, really early on was the idea that this was like 1 of boluses, like home, I'm not home world, he's from Dominaria, but like, he was up to something, you know, this is a world in which it reflected his influence.</v>
+
+00:02:30.050 --> 00:02:45.610
+<v Ethan Fleischer>Right. We didn't think that there was quite enough meat on the bone of just ancient Egypt to base two entire sets around that. And so we wanted what's the what's the other angle here that will, you know, make this uniquely Magic</v>
+
+00:02:45.680 --> 00:02:55.410
+<v Ethan Fleischer>Gathering? And we thought nickel bowl losses influence here. What if there was an entire society that he had dominated here? And what would that look like?</v>
+
+00:02:56.270 --> 00:03:25.440
+<v Mark Rosewater>Yeah, I know pretty early on we, one of the things that I, I think this came out of exploratory is the idea of that there was a dissonance and that the people of the world weren't unhappy, but that the, the, the Gatewatch show up obviously in the story and like to them, everything seems horribly wrong. But the people who live there, they're absolutely fine with it. And that it's this weird society that like, it runs the way it runs and they're very happy with it, even though from an outside perspective it seems weird.</v>
+
+00:03:25.630 --> 00:03:26.010
+<v Ethan Fleischer>Right.</v>
+
+00:03:26.090 --> 00:03:55.630
+<v Ethan Fleischer>It was a, it was supposed to be a dystopia where everybody was sort of artificially happy with the status quo in a way that was creepy. And to me, that was one of the most satisfying things about Amonkhet was that idea of creative dissonance where like horrible things would be happening, but they would be named something very nice, which you often see in totalitarian states, right? Democracy square in the middle of an oppressive dictatorship, things like that.</v>
+
+00:03:55.700 --> 00:03:56.660
+<v Mark Rosewater>Yeah. And so one of the big</v>
+
+00:03:56.730 --> 00:04:12.630
+<v Mark Rosewater>things mechanically was what we wanted was we want the mechanics to feel as mean as possible and the creative and feel nice, right, So that that it has this plague dissonance. Like the set didn't play like it was a nice place, but all the names and the art was saying it was a nice place.</v>
+
+00:04:13.490 --> 00:04:43.160
+<v Ethan Fleischer>Right and so I was very excited when I found a reprint for Almond Cat when we were working on it and it was a card from I believe it was from Onslaught called Unburden. And as the discard spell makes you discard 2 cards, makes the player discard 2 cards and head cycling. And like cycling, we put cycling in the set and like the idea that unburdened that sounds good right? I want to unburden but unburdened you of your mind right like</v>
+
+00:04:43.430 --> 00:04:52.870
+<v Ethan Fleischer>that. The picture has a a minute tar being, you know, having brain surgery put on him or something and he's kind of looking a little dumb.</v>
+
+00:04:53.300 --> 00:05:12.010
+<v Mark Rosewater>So, so the way we thought about this app when we were designing it was we did kind of divide it into two. We said there's the Egypt part of the SAT, that's all the top down, you know, ancient Egypt. And then there's kind of the bull as part of the set of the sort of, you know, the, the meanness of of sort of like, you know, feeling like a, a world that bulls had influenced.</v>
+
+00:05:12.120 --> 00:05:14.450
+<v Ethan Fleischer>Right. In fact, we made a Venn diagram</v>
+
+00:05:14.540 --> 00:05:24.490
+<v Ethan Fleischer>with like Ebola circle and an Egypt circle and like all the items that were sort of, you know, one or the other or things that felt like they overlapped.</v>
+
+00:05:25.160 --> 00:05:34.240
+<v Mark Rosewater>OK. So why don't I just as a structural thing I've gone, why don't we start with each part first and talk about sort of capturing Egypt. So what? What part of Egypt we like to start with?</v>
+
+00:05:36.750 --> 00:05:59.620
+<v Ethan Fleischer>I feel like mummies is a great place to start, right? Sure, that's a that's a a monster that is uniquely Egyptian themed. Now the idea of mummies that roam around in the fight people obviously belongs much more to that 1920s British explorer trope space. You know the the universal monster movies and such. But</v>
+
+00:06:01.130 --> 00:06:30.260
+<v Ethan Fleischer>we, we, you know, we, we went that far, we're like, yes, we're gonna have, we're gonna have mummies walking around. And so we made a whole keyword mechanic around that, which was Embalm that would allow you to make a token copy of a creature from your graveyard. So you could pay some mana, exile the creature from your graveyard to make a token that's a copy of it, except it's a White Zombie in addition to its other colors if it's other types. And they're the reason</v>
+
+00:06:31.470 --> 00:07:02.180
+<v Ethan Fleischer>that we wanted to do that instead of like Unearth was because we got to show the before and after, like here, before this person is alive afterwards now they have been wrapped in bandages and their mummy now. So it was, it was a fun way. We made bespoke tokens for each of the embalmed cards, which at the time felt like a big ask. I was like, oh man, can we get like 12 new token arts or whatever? Is that even possible? And, and, but Jeremy loved the idea. He was the art director</v>
+
+00:07:02.250 --> 00:07:14.850
+<v Ethan Fleischer>for the for the set and he was very excited about the idea and it was happy to devote the extra resources at time when when we didn't have as many resources as we do now.</v>
+
+00:07:15.120 --> 00:07:32.730
+<v Mark Rosewater>I just want to point this out is important for the so the audience understand we have to make a Magic set like there are real world restrictions. You know you have so many pieces of art and like even for tokens, normally you only have so much token art. So when we were asking for was more than we were allotted. So that required us to go get permission and say,</v>
+
+00:07:32.840 --> 00:07:40.090
+<v Mark Rosewater>hey, here's a cool idea, can we get this extra resource? And we were told yes, but that that's not always the case, you know?</v>
+
+00:07:40.590 --> 00:08:02.970
+<v Ethan Fleischer>Sometimes it's just a matter of budgetary constraint and sometimes it's just a matter of like bandwidth, like are there enough people to write the art descriptions and enough artists with time available who can illustrate the cards? There's not a not an infinite supply of anything in the world. So fortunately it was they were able to do that and I was very happy with how</v>
+
+00:08:03.040 --> 00:08:04.600
+<v Ethan Fleischer>they embalm cards turned out.</v>
+
+00:08:04.690 --> 00:08:18.270
+<v Mark Rosewater>Yeah, the tokens were really cool too. And the other thing we did, we did the creative team did was they concepted all of them, so each one had a different shape to it. So like so there was no repeats, like everyone was a cool something. Yeah.</v>
+
+00:08:18.280 --> 00:08:30.520
+<v Ethan Fleischer>Someone in bandages, they look a lot like someone else in bandages. So they definitely found ways to mix it up, like this one. And this one is an Angel with big wings, right? Things like that.</v>
+
+00:08:31.070 --> 00:08:33.040
+<v Mark Rosewater>So real quickly since we're talking about</v>
+
+00:08:33.110 --> 00:08:56.740
+<v Mark Rosewater>season, you mentioned cats. So zombies was our one main tribal thing in the SAT. Normally in sets that aren't tribally focused, we tend to have like 1 tribal thing players like tribals and zombies. One of the cool things about zombies was the story made sense for white zombies because in the story, the zombies or the the the zombies in the city are servants, you know, they, they.</v>
+
+00:08:56.750 --> 00:09:03.270
+<v Ethan Fleischer>Sanctified, dead, they elaborate. Religious rituals had been performed upon them, and they were wholly</v>
+
+00:09:03.340 --> 00:09:04.480
+<v Ethan Fleischer>in some sense right.</v>
+
+00:09:04.860 --> 00:09:14.060
+<v Mark Rosewater>Right. And then also there were there were black zombies that were outside the city that were like kind of wild, you know, more vicious kind of zombies.</v>
+
+00:09:14.120 --> 00:09:17.750
+<v Ethan Fleischer>Yeah, they were. They were evil monsters that hungered for human flesh.</v>
+
+00:09:17.990 --> 00:09:33.420
+<v Mark Rosewater>But one of the cool things, and this is one things we think about is we had white and black zombies with some zombie tribal and then in the stride was in standard with us and they had blue and black zombies. So, you know, it's sort of like we could add to zombies. But here's a new thing, it's white zombies. We hadn't done white zombies before,</v>
+
+00:09:34.150 --> 00:09:45.350
+<v Mark Rosewater>and it's not easy. Like certain concepts are hard to find. Like zombies as a white concept is weird. Like, we found one and it worked, but you know, there's not a lot of worlds where white zombies make a lot of sense.</v>
+
+00:09:46.080 --> 00:09:56.210
+<v Ethan Fleischer>Yeah. And we, you know, we didn't set out to say is there some way to do white zombies? Was more like, what? What should mommies be? Well, why not? White zombies make sense here.</v>
+
+00:09:56.420 --> 00:10:04.530
+<v Mark Rosewater>Ohh there gonna say the one other thing we did do tribal because you mentioned it is we did have a little cat theme we ran through the set which was another Egyptian thing.</v>
+
+00:10:04.840 --> 00:10:08.510
+<v Ethan Fleischer>Right, because the ancient Egyptians worshipped cats, so</v>
+
+00:10:09.920 --> 00:10:15.970
+<v Ethan Fleischer>it might have been the first cat tribal reward that we've ever printed in magic.</v>
+
+00:10:16.040 --> 00:10:17.300
+<v Mark Rosewater>I think it was.</v>
+
+00:10:18.190 --> 00:10:24.080
+<v Ethan Fleischer>If it wasn't the only one, it was certainly one of very few. When when we we made that cat Lord.</v>
+
+00:10:24.090 --> 00:10:31.820
+<v Mark Rosewater>And is the most powerful if one existed. It was nowhere as powerful as that one. But that was made. We made it to go OK cat lovers, we go build the cat deck.</v>
+
+00:10:32.070 --> 00:10:48.840
+<v Ethan Fleischer>The players loved it and like since then we've had a cat themed commander, dad had like cat themed jumpstart boosters. Like cats have taken off in a big way and I'm, I'm glad that we were able to embrace</v>
+
+00:10:49.160 --> 00:10:56.570
+<v Ethan Fleischer>people's love of cats cause lots of people like cats, not just ancient Egyptians, but people alive today who like to buy Magic cards.</v>
+
+00:10:56.640 --> 00:11:07.190
+<v Mark Rosewater>But one of the things Amonkhet added to the world of magic is a focus on cats, which was, Yeah, I mean, cats existed before that, obviously, but more of a tribal focus. OK, what else did we do? What? What other Egyptian things did we do?</v>
+
+00:11:08.370 --> 00:11:30.880
+<v Ethan Fleischer>Well, a lot of things that we that people associate with Egypt are artifacts, you know, costumes and tools and you know, Canopic jars, the pyramids, the Sphinx statue. So there are quite a lot of artifacts in Inked actually, even though it wasn't an artifact themed set.</v>
+
+00:11:32.500 --> 00:11:33.430
+<v Ethan Fleischer>So 1,</v>
+
+00:11:34.620 --> 00:11:48.990
+<v Ethan Fleischer>one type of artifact that we made a few of were these sort of work in progress artifacts were they would start out partially built and you would have to add brick counters to them, various ways to complete them.</v>
+
+00:11:49.960 --> 00:12:05.430
+<v Ethan Fleischer>And this was kind of inspired by the Civilization video games where you you would build great monuments and they would they would give you some special power if if you managed to complete them before the other players complete their version of it. So,</v>
+
+00:12:06.710 --> 00:12:08.370
+<v Ethan Fleischer>so we had a few cards like that</v>
+
+00:12:09.490 --> 00:12:36.490
+<v Ethan Fleischer>and we also had the monuments each each color was kind of headed up by a God. There was a pantheon of five gods, one for each color. And then there were various other cards associated with each of the gods, including this big monument that was like the temple to that God. And each one would was a legendary artifact that did something cool when you cast a creature spell of the appropriate color.</v>
+
+00:12:37.170 --> 00:12:45.400
+<v Mark Rosewater>Yeah, actually each color had a little bit of a theme that ran through it with they had the God, and then there's a bunch of different components that all sort of tied together.</v>
+
+00:12:46.030 --> 00:12:57.590
+<v Ethan Fleischer>Right. There was like the God and the trial and the cartouche and the monument, and if if you put all four of those things together in a deck, they would kind of have a strategic direction to them.</v>
+
+00:12:59.130 --> 00:13:22.320
+<v Mark Rosewater>Yeah, so this was the second set that had got. I mean, we had had gods in Theros, obviously. And I know one of the challenges of Speaking of Egyptian things, one of the challenges was, OK, how do you not do ancient Egypt? You got to do gods and and you know, how how how do we capture gods in a way because we didn't have devotion? Like how do we capture gods in a way that felt like gods but also felt like Egypt?</v>
+
+00:13:23.160 --> 00:13:31.170
+<v Ethan Fleischer>Yeah, we didn't wanna do devotion again, and we didn't wanna do enchantment creatures again. We wanted to make these gods feel pretty different from the ones and zeros,</v>
+
+00:13:33.510 --> 00:13:34.180
+<v Ethan Fleischer>and</v>
+
+00:13:34.890 --> 00:13:41.390
+<v Ethan Fleischer>ultimately we decide devotion wasn't appropriate. These gods were were here whether people worshipped them or not,</v>
+
+00:13:43.510 --> 00:13:44.380
+<v Ethan Fleischer>and</v>
+
+00:13:45.820 --> 00:13:53.730
+<v Ethan Fleischer>we had to find a different mechanic to represent their immortality rather than just indestructibility. We wanted to, we didn't want to kind of</v>
+
+00:13:54.590 --> 00:14:20.120
+<v Ethan Fleischer>paint ourselves into a corner because we knew eventually we were going to to go to Kaldheim and do Norse mythology. And so we wanted to make sure that there were like some elements in common between the Amonkhet gods and the Theros gods. But we didn't want so many elements in common that that players would think it was weird when we did something a little farther afield when we went to Kaldheim. So it was important to mix it up a little bit</v>
+
+00:14:22.260 --> 00:14:28.220
+<v Ethan Fleischer>so each each God had more of a thing that it cared about rather than each carrying about devotion.</v>
+
+00:14:29.610 --> 00:14:32.230
+<v Mark Rosewater>OK. Also you mentioned the cartouches. Talk about the cartouches.</v>
+
+00:14:33.350 --> 00:14:38.390
+<v Ethan Fleischer>Right, The cartouches were special auras.</v>
+
+00:14:39.040 --> 00:14:46.150
+<v Ethan Fleischer>They even had a special subtype because the these were represented the sort of metals that would be awarded when</v>
+
+00:14:47.500 --> 00:15:00.520
+<v Ethan Fleischer>and somebody completed one of the five trials that they had to had to go through in order to go into the the happy afterlife that was supposedly awaiting them.</v>
+
+00:15:01.810 --> 00:15:04.390
+<v Ethan Fleischer>So each of the trials I believe would</v>
+
+00:15:07.040 --> 00:15:08.990
+<v Ethan Fleischer>one of the cartouches, is that right?</v>
+
+00:15:09.520 --> 00:15:09.910
+<v Mark Rosewater>Yeah.</v>
+
+00:15:09.920 --> 00:15:28.330
+<v Ethan Fleischer>Whatever cartouche entered the battlefield, you would. Each of the trials had an ability that triggered and entered the battlefield, and then whenever you played a cartouche, you could return the trial from the battlefield to your hand so you could play it again and get that under the battlefield trigger again.</v>
+
+00:15:28.760 --> 00:15:37.170
+<v Mark Rosewater>Right, a big part, just so people understand the story, was there were five trials that they, the whole idea behind this world, the city,</v>
+
+00:15:37.310 --> 00:15:54.510
+<v Mark Rosewater>was that you went through these five trials and that along the way you often died and that if you made it all the way through, then you would be like gloriously killed and and get a great reward. And, and they, you know, they hereafter secretly behind the scenes, Bolas is building a zombie army, so.</v>
+
+00:15:55.240 --> 00:16:07.410
+<v Ethan Fleischer>In fact, this was just a giant. The entire city was a machine designed to sort people out into not very good warriors and good warriors, and a good warriors would be turned into members of</v>
+
+00:16:07.550 --> 00:16:11.740
+<v Ethan Fleischer>of his eternal army that he used to invade Ravnica later in the story.</v>
+
+00:16:13.220 --> 00:16:18.570
+<v Mark Rosewater>But they're so each color, each color had a God associated with it. And there was a trial and there was,</v>
+
+00:16:19.490 --> 00:16:25.800
+<v Mark Rosewater>and I don't remember that each color had a word associated. They can't remember all this because it's so long ago, but there was like.</v>
+
+00:16:26.150 --> 00:16:26.800
+<v Ethan Fleischer>There was</v>
+
+00:16:28.610 --> 00:16:40.360
+<v Ethan Fleischer>right. There was the trial of solidarity for white, the trial of knowledge for blue, the trial of ambition for black, the trial of zeal for red, and the trial of strength for green, though they weren't gone through in that.</v>
+
+00:16:40.370 --> 00:16:48.260
+<v Mark Rosewater>Order No, I think it was you started with white, then I think you did green, then blue, then black, then red. Is that right?</v>
+
+00:16:49.380 --> 00:16:50.370
+<v Mark Rosewater>I know you ended in red.</v>
+
+00:16:50.380 --> 00:16:51.350
+<v Ethan Fleischer>Remember, red was.</v>
+
+00:16:51.360 --> 00:16:53.730
+<v Mark Rosewater>Last. Yeah, red was last and I think white was first,</v>
+
+00:16:56.260 --> 00:16:58.820
+<v Mark Rosewater>but yeah, each one of them that they're just different kind of tasks, like.</v>
+
+00:17:00.070 --> 00:17:04.790
+<v Mark Rosewater>And the red one was a fight that you fought at the end, and then if you were the last one standing, then</v>
+
+00:17:05.990 --> 00:17:08.140
+<v Mark Rosewater>bulls killed you or one of God's killed you like.</v>
+
+00:17:08.190 --> 00:17:09.140
+<v Ethan Fleischer>Has hazard.</v>
+
+00:17:09.350 --> 00:17:10.920
+<v Mark Rosewater>Or Hazard, the Red God killed you. Yeah.</v>
+
+00:17:10.930 --> 00:17:11.500
+<v Ethan Fleischer>Personally, right,</v>
+
+00:17:12.780 --> 00:17:18.530
+<v Ethan Fleischer>the sort of final Egyptian element that we put in aside from, you know,</v>
+
+00:17:19.350 --> 00:17:21.760
+<v Ethan Fleischer>visual design stuff, which was considerable, but.</v>
+
+00:17:21.770 --> 00:17:24.220
+<v Mark Rosewater>From the top down, there's lots of one of top downs.</v>
+
+00:17:24.230 --> 00:17:49.180
+<v Ethan Fleischer>We had we had deserts. So there was a card from Arabian Nights called Desert that had the subtype Desert, and that was the only card with the subtype desert for most of Magic's history. But we decided to make several new deserts in Amman Kat and in our devastation, the second set of the block and some cards that cared about deserts.</v>
+
+00:17:49.680 --> 00:17:53.310
+<v Mark Rosewater>OK, you said that was the last Egyptian thing. What do you consider aftermath?</v>
+
+00:17:55.700 --> 00:17:56.340
+<v Ethan Fleischer>Ohh</v>
+
+00:17:57.050 --> 00:17:58.100
+<v Ethan Fleischer>aftermath.</v>
+
+00:17:58.170 --> 00:18:00.780
+<v Mark Rosewater>Is that Egyptian or is that more Bolas? I'm not sure.</v>
+
+00:18:01.700 --> 00:18:05.770
+<v Ethan Fleischer>Yeah, after Aftermath I think is more of a</v>
+
+00:18:07.610 --> 00:18:13.200
+<v Ethan Fleischer>feels. Doesn't feel especially flavorful as far as I know.</v>
+
+00:18:14.790 --> 00:18:18.560
+<v Mark Rosewater>OK, maybe that's more on the bull side. So, OK, we talked to Egypt,</v>
+
+00:18:19.360 --> 00:18:22.850
+<v Mark Rosewater>so let's let's get to the Bola side. So,</v>
+
+00:18:23.900 --> 00:18:27.520
+<v Mark Rosewater>OK, so while we start by talking about -1 -, 1 counters.</v>
+
+00:18:29.040 --> 00:18:30.380
+<v Ethan Fleischer>Right, so</v>
+
+00:18:31.350 --> 00:18:32.220
+<v Ethan Fleischer>we try.</v>
+
+00:18:33.280 --> 00:18:33.680
+<v Ethan Fleischer>Hmm,</v>
+
+00:18:35.680 --> 00:18:37.450
+<v Ethan Fleischer>I am losing my connection.</v>
+
+00:18:37.980 --> 00:18:43.580
+<v Mark Rosewater>Well, I, I will start. So one of the things we knew early on is we wanted it to be,</v>
+
+00:18:44.530 --> 00:19:14.560
+<v Mark Rosewater>we wanted it to have a very harsh feel to it. And one of the ways we have known from when we had been on in Shadow Moore was that -1 -. 1 Congress feel very mean. You know, it definitely has a very sort of odd feel to it. And so that was one of the ways that we thought we could, we could add this, this mean quality, if you will. And there's, there's a lot of controversy at the time. I've talked with my on my podcast and that podcast on my</v>
+
+00:19:14.920 --> 00:19:23.050
+<v Mark Rosewater>articles a little bit and that -1 minus hundreds are kind of hard to, to, to use. Normally when you</v>
+
+00:19:23.900 --> 00:19:30.560
+<v Mark Rosewater>use plus 1 + 1 counters, you're building things up, you're making things stronger. You're sort of things are growing in strength. But when you use mine as well.</v>
+
+00:19:31.180 --> 00:19:32.100
+<v Ethan Fleischer>That helps the game to.</v>
+
+00:19:32.110 --> 00:19:33.710
+<v Mark Rosewater>Advance right helps the games to advance right.</v>
+
+00:19:33.720 --> 00:19:39.910
+<v Ethan Fleischer>Hopefully the goal of a Magic game is for one of the players to be reduced to zero life points.</v>
+
+00:19:40.580 --> 00:19:52.070
+<v Mark Rosewater>Right. And the problem we run into in a -, 1 -, 1 world is that it sort of makes things go away rather than get bigger. Like it doesn't make the game end. It slows the game down.</v>
+
+00:19:53.700 --> 00:20:07.030
+<v Mark Rosewater>Um, but we were very, I mean, I was, I was very, I really wanted to use -1 -, 1 counters. I thought like, if we're going to capture the sense of this being a harsh world, that -1 -, 1 did a really good job of feeling harsh.</v>
+
+00:20:10.790 --> 00:20:15.780
+<v Ethan Fleischer>Yeah, I agree. It made it feel like a dangerous place with a hostile environment.</v>
+
+00:20:17.690 --> 00:20:18.230
+<v Mark Rosewater>Umm,</v>
+
+00:20:19.700 --> 00:20:24.390
+<v Mark Rosewater>OK, So what else? Let's talk the Bolas side of things. Let's talk about exert.</v>
+
+00:20:24.960 --> 00:20:25.440
+<v Ethan Fleischer>Right.</v>
+
+00:20:26.280 --> 00:20:53.130
+<v Ethan Fleischer>Exert with something that felt a little more unique to the specifics of this setting. Like there were all of these essentially warrior athletes who were trying to outdo each other in these various trials and exert kind of represented them striving for excellence. So exert was an ability that allowed you to</v>
+
+00:20:54.090 --> 00:21:05.540
+<v Ethan Fleischer>tap a creature and make it so that it didn't untap during its controllers next untap step. So it was kind of double tapping it where it took two untap steps for it to untap</v>
+
+00:21:06.660 --> 00:21:11.200
+<v Ethan Fleischer>and that would give you some some special ability. They were, they were different from car to car</v>
+
+00:21:12.740 --> 00:21:23.930
+<v Ethan Fleischer>and those happens, I guess that happened when they attacked, right. So they when they attacked you could do something and then if you did they wouldn't untap.</v>
+
+00:21:24.280 --> 00:21:26.870
+<v Mark Rosewater>Yeah, I thought it was a pretty cool mechanic. I thought it was,</v>
+
+00:21:27.670 --> 00:21:38.880
+<v Mark Rosewater>it's a neat resource. Like it's in one of the things always looking for is what else, what are the costs could you pay? And this was kind of like, ohh, well, maybe the cost you pay is untapping, right? That's a different kind of cost.</v>
+
+00:21:40.520 --> 00:22:09.970
+<v Ethan Fleischer>Yeah, and it was it was a mechanic that encouraged aggressive play and a lot of the rest of the set, you know, cycling and aftermath of kind of reward slower play where where you want the game to drag out. And we wanted a mechanic that for something for aggressive decks. As it turned out, the Fervor cards were a little stronger than in the real world than they were in our play tests just due to</v>
+
+00:22:10.470 --> 00:22:23.290
+<v Ethan Fleischer>a large number of players being able to optimize how the set was drafted. And turned out that further carts were a little too strong and kind of pushed out some of those slower strategies once the draft format matured.</v>
+
+00:22:24.550 --> 00:22:27.970
+<v Mark Rosewater>OK, so you mentioned Aftermath. What do you remember the origin of Aftermath?</v>
+
+00:22:30.060 --> 00:22:33.860
+<v Ethan Fleischer>I remember we were excited about</v>
+
+00:22:34.880 --> 00:22:43.060
+<v Ethan Fleischer>cards that had two different card types on them because there was the Delirium mechanic and Shadows Over Innistrad, right?</v>
+
+00:22:44.730 --> 00:22:47.120
+<v Ethan Fleischer>This is just intolerable.</v>
+
+00:22:48.940 --> 00:22:49.880
+<v Ethan Fleischer>Sorry about that.</v>
+
+00:22:50.100 --> 00:22:53.010
+<v Mark Rosewater>No, no, no. I'm having a little audio issues here, but.</v>
+
+00:22:53.790 --> 00:23:20.600
+<v Ethan Fleischer>That's right. And so we wanted we wanted to have split cards that could have two types on them. That was that was how we originally came to aftermath was like, we want we want instant on one side and sorcery on the other. And eventually we came to the idea of like, what if we kind of fused split cards and flashback where you could get one effect the first time you cast a spell from your hand and a different effect when you cast it from the graveyard.</v>
+
+00:23:21.900 --> 00:23:25.340
+<v Mark Rosewater>Yeah, we and we tried a lot of visual ways to represent that.</v>
+
+00:23:27.500 --> 00:23:33.120
+<v Mark Rosewater>Like the one we finally ended up with was they were oriented differently. So like in your graveyard, it could sort of Orient them so you could see them.</v>
+
+00:23:34.300 --> 00:23:43.650
+<v Ethan Fleischer>Right, yeah. The idea was that you could kind of arrange them in such a way that you could easily see the aftermath cards sticking out and see what they were,</v>
+
+00:23:44.920 --> 00:23:46.750
+<v Ethan Fleischer>but I'm not sure that</v>
+
+00:23:47.520 --> 00:23:55.230
+<v Ethan Fleischer>it was entirely satisfactory implementation overall. But the cards are pretty fun to play with.</v>
+
+00:23:55.360 --> 00:24:04.800
+<v Mark Rosewater>Yeah, the mechanically the cards are a lot of fun. The the frame layout, probably there are other executions we could have done. We tried a lot of the time.</v>
+
+00:24:04.940 --> 00:24:17.170
+<v Ethan Fleischer>Yeah, we did try a lot of things and ultimately they ended up looking a little weird. We did end up with some interesting art pieces though, because one of the card halves had like a super wide screen,</v>
+
+00:24:18.360 --> 00:24:25.150
+<v Ethan Fleischer>uh, very, very wide aspect ratio to the art, which was to get some unusual illustrations in there.</v>
+
+00:24:25.990 --> 00:24:35.960
+<v Mark Rosewater>OK, so the one other mechanic that I don't think we've talked about yet is cycling. We mentioned in passing, do you remember where cycling? Like why cycling? Why? Why did cycling? Why did cycling into this cycle?</v>
+
+00:24:37.060 --> 00:25:07.250
+<v Ethan Fleischer>Cycling was something that Erik Lauer, who was in charge of the the sort of late design, you know, we call set design now, we call it development. At the time he was very keen for us to put cycling into the set. He thought that there were a lot of opportunities to make constructed cards by using the cycling mechanic, and ultimately it felt like it. It interacted pretty well with what the rest of the set was doing, so</v>
+
+00:25:07.320 --> 00:25:09.710
+<v Ethan Fleischer>that was happy to accommodate him.</v>
+
+00:25:10.560 --> 00:25:14.920
+<v Mark Rosewater>I mean, the one thing about cycling is there's really no set that you can't make cycling work in.</v>
+
+00:25:17.160 --> 00:25:23.610
+<v Ethan Fleischer>Cycling is a is a flavor neutral mechanic. It doesn't really imply anything about this story.</v>
+
+00:25:25.150 --> 00:25:45.960
+<v Ethan Fleischer>So it was, it was definitely more there for for standard constructed reasons that it was for sort of internally self consistent limited reasons. But it's, yes, it's something that is is very easy to make work in a set because it's a, it's a very solid mechanic.</v>
+
+00:25:47.450 --> 00:26:03.620
+<v Mark Rosewater>OK, so this that was pretty full. I do want to mention one other fact. So between -1 and -1 counters and exerting and brick counters and all sorts of things. So Dave Humpherys, who led the development of the set,</v>
+
+00:26:04.980 --> 00:26:09.240
+<v Mark Rosewater>decided to make punch out cards, which are the first time Magic has done punch out cards.</v>
+
+00:26:09.510 --> 00:26:34.670
+<v Ethan Fleischer>Yeah, it was. So they, they were like a large shaped object with perforations in it. And so you could punch out various little counters and things. So there were -1 -, 1 counters you could punch out. They were rich brick counters. There was a little rectangle that said exerted, so you could use these as play aids while you were playing with the cards and the players like them, I think.</v>
+
+00:26:35.040 --> 00:26:42.490
+<v Mark Rosewater>No, I actually, I actually think that's, I mean, we, we've gone back and used them again because they're they're useful. And so</v>
+
+00:26:43.500 --> 00:26:50.530
+<v Mark Rosewater>as as someone looking for future designs, the punch out card really has has interesting potentials for for future possibilities. So.</v>
+
+00:26:50.610 --> 00:27:05.830
+<v Ethan Fleischer>Yes, and anything that you can put into a booster pack is exciting to us because that's how we sell Magic cards and like, wow, here's a different thing we can put into booster packs that is exciting, that fires the imagination of people like us.</v>
+
+00:27:05.960 --> 00:27:13.420
+<v Mark Rosewater>And also it's pretty flexible, like there's a lot of things you can do. We had a, we had a hackathon one time. We were looking at</v>
+
+00:27:13.500 --> 00:27:30.100
+<v Mark Rosewater>future things and my team, one of things we're looking at was like other components. And so we did a brainstorm on punch out cards. And there's a lot of things you could do with punch out cards just because it's like you can put whatever you want and punch it out. So it's, I'm glad we introduced. I think that was a cool thing to set introduced.</v>
+
+00:27:31.620 --> 00:27:32.720
+<v Mark Rosewater>OK, so looking back</v>
+
+00:27:33.680 --> 00:27:45.330
+<v Mark Rosewater>there is a lot. There is cartouches in and brick counters and flip cards and aftermath and cycling and embalm and exert and deserts and zombies and lots of stuff going on.</v>
+
+00:27:46.750 --> 00:27:49.050
+<v Mark Rosewater>You think in retrospect there is too much going on.</v>
+
+00:27:50.250 --> 00:28:11.300
+<v Ethan Fleischer>Uh, I think there is or or at least I think that there is more going on than is necessary. The set, the set fell a little too complex to me. And also, like, I wasn't especially happy with where we ended up with the Aftermath frame design. So,</v>
+
+00:28:13.310 --> 00:28:34.850
+<v Ethan Fleischer>and I, I don't mean that as a knock against the designer who designed the frame. I don't have a better idea. I'm not like, if only we've done it this way, I think there may not, just may not have been a great solution to Aftermath. And I probably, you know, if I could go back in time, I probably would not have made the Aftermath cards in the final version of the set.</v>
+
+00:28:36.330 --> 00:28:48.570
+<v Mark Rosewater>Yeah, I mean this, this, that was a, the, the, the very experienced rafters actually really liked this, that just because sometimes the complexity gives you so much sort of things you can do with it when you're drafting.</v>
+
+00:28:51.370 --> 00:28:51.880
+<v Mark Rosewater>But uh.</v>
+
+00:28:51.890 --> 00:29:17.220
+<v Ethan Fleischer>Yeah, it's just, it's a, it's just because of some of the, the sort of speed issues it some of the the things like, you know, large creatures with cycling and stuff, we're kind of forced out of playability and draft often just because there were some decks that just kind of were so fast that they made it hard to for slow decks to compete.</v>
+
+00:29:17.430 --> 00:29:22.140
+<v Mark Rosewater>Yeah, I know when our devastation came out, it helped it a little bit. Help slow it down a little bit because there was more answers.</v>
+
+00:29:22.210 --> 00:29:41.810
+<v Ethan Fleischer>Yeah, No, I, my, my impression was that the full block draft with our demonstration devastation was very well regarded and that kind of course corrected this the speed problems to where the the speed was at the right level again. But since then, I feel like we've, we've kind of learned that we need to, to build in</v>
+
+00:29:43.370 --> 00:29:53.280
+<v Ethan Fleischer>safety valves so that like if the, if the format is faster or slower than than our internal testing suggests, than there are enough things to do.</v>
+
+00:29:54.830 --> 00:30:02.740
+<v Ethan Fleischer>That's, that's something that, uh, that we have to focus on in the when we're refining the design of sets for limited.</v>
+
+00:30:03.350 --> 00:30:21.300
+<v Mark Rosewater>So I'm I, I can see my desk here. So we're, I'm almost to work. So my final question to you, Ethan, is looking back, what is your big take away sort of like with some time looking because this is one of your earliest, not your first step, but one of the earliest that you worked on. What is your take away looking back on Amonkhet?</v>
+
+00:30:21.730 --> 00:30:23.900
+<v Ethan Fleischer>My big take away actually</v>
+
+00:30:24.090 --> 00:30:25.760
+<v Ethan Fleischer>is has has</v>
+
+00:30:26.450 --> 00:30:33.500
+<v Ethan Fleischer>little to do with like the mechanics of the set or or the complexity of the set. And it's more about</v>
+
+00:30:34.900 --> 00:30:40.380
+<v Ethan Fleischer>remembering that every Magic set is somebody's first Magic set. And</v>
+
+00:30:41.090 --> 00:31:08.420
+<v Ethan Fleischer>Amonkhet Block situated as it was right in the middle of the large story, didn't feel like it stood on its own well enough. It felt like it required too much context of knowing what had been happening in the story before this and too much of its appeal kind of rested on that knowledge. And so I think that it wasn't quite as</v>
+
+00:31:10.040 --> 00:31:14.720
+<v Ethan Fleischer>accessible to people who are coming into Magic for the first time as I would have wanted it to be.</v>
+
+00:31:15.510 --> 00:31:24.240
+<v Mark Rosewater>No, nothing. Yeah, no, it's, it is hard, right? Anyone said is somebody's first set and you have to sort of keep that in mind.</v>
+
+00:31:24.880 --> 00:31:42.700
+<v Mark Rosewater>The thing I did love is we had wanted to do Egyptian top down for, you know, Egyptian set forever. Like we had talked about doing a different sets like back in the late, late, late 90s, like for a long, long time. And it was fun to finally do it. And like, there's a lot of just really cool evocative things that I that I'm so happy we got to do.</v>
+
+00:31:43.610 --> 00:32:01.570
+<v Ethan Fleischer>Yeah, absolutely. I think we really nailed a lot of the Egyptian themes. I was very happy with the the creative dissonance of the the creepy story we were trying to tell there. I felt like it definitely felt like it succeeded on an artistic level in a way that really satisfied me.</v>
+
+00:32:02.160 --> 00:32:14.450
+<v Mark Rosewater>And the other thing I I enjoyed was not only obviously we did a lot of Egyptian influences, but also we created a world that had its own sense to it. Like like, wow, clearly we were influenced by</v>
+
+00:32:14.530 --> 00:32:34.840
+<v Mark Rosewater>Egypt. No doubt that the world of Almond had had a very distinctive, like almond cat feel. That wasn't just it wasn't just like, oh, this is exactly like ancient Egypt. It was sort of we made our own world and I liked all the the gods and the and the trials and how the world had a very sort of living element to it that the gameplay did a really good job of demonstrating.</v>
+
+00:32:36.980 --> 00:32:41.270
+<v Ethan Fleischer>Absolutely. Well, I've got to go now, Mark. I've got another meeting.</v>
+
+00:32:41.400 --> 00:32:46.280
+<v Mark Rosewater>OK, well, I'm I'm at my desk, so I guess we got we gotta call this rap. So thanks, Ethan. Thanks for being with us.</v>
+
+00:32:47.630 --> 00:32:49.340
+<v Ethan Fleischer>I'm happy to be here.</v>
+
+00:32:49.510 --> 00:32:58.760
+<v Mark Rosewater>And so I'm at my desk. We all know that means means instead of talking Magic, it's time for me to be making Magic. So I made it to work. So I'll see you. I'll see you next time, guys. Bye. Bye.</v>

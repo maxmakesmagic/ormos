@@ -1,0 +1,427 @@
+WEBVTT
+
+00:00:00.750 --> 00:00:14.300
+<v Mark Rosewater>I'm pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK so I do a series called Lessons Learn where I talk about all the lessons I had designing or or Co designing a set.</v>
+
+00:00:16.020 --> 00:00:46.030
+<v Mark Rosewater>Last the last one I did I talked about guilds of Ravnica and I realized I actually missed 1. So I'm going to go back and do a set that I have not talked about. So that is unstable. Now I've done podcasts on unstable but I've never done a lessons learned on unstable. So I thought today I would talk about all the things I learned about doing the third unset. Now for starters this set was a very different experience from almost any other thing I've worked on. The biggest reason is</v>
+
+00:00:46.120 --> 00:01:15.710
+<v Mark Rosewater>it took place over 7 years. For example, we were in design for multiple years and then we were in development for quite a while as well. And then there was a big gap between the set being done and it coming out because it got delayed a couple times. So and more more so than that, it's also one of the few sats, at least in modern time where I was with it all the way through.</v>
+
+00:01:16.610 --> 00:01:46.360
+<v Mark Rosewater>It's not often that I run a set in vision that I'm on the set design team or this is actually back when we had design development. But it's not often that I do both it way back when I used to be on design teams and development teams back when we when everybody was on the development team, we didn't have a lot of developers. But I haven't really done that in a long time. And while I have been on some development teams, usually I would be on development teams that I wasn't on the design team. And so the idea of</v>
+
+00:01:46.480 --> 00:01:57.030
+<v Mark Rosewater>and then I did of me leading the design team and being on the development team is almost unheard of. Usually the person leading the design would not be on the development team, but</v>
+
+00:01:58.330 --> 00:02:18.950
+<v Mark Rosewater>the sunsets are near and dear to my heart. This was definitely a passion project of mine, and like I said, it required a lot of will to get it through the system. So I was very involved from the very start of the product to the very end. You know, I was actually talking with the editor, I was talking with the people doing flavor text and naming. I was talking with</v>
+
+00:02:20.270 --> 00:02:30.040
+<v Mark Rosewater>I am, I am the rules manager for on. So I had to talk rules manager stuff and templating and organized play and the</v>
+
+00:02:31.030 --> 00:02:50.680
+<v Mark Rosewater>the commander people that run commander made the onsets, the UN cards available for a couple of months to play and commander. So it was, there was a lot of communication I had all through the process. And so it is definitely a set that I've done more on than most sets. And so when I talk about lessons learned,</v>
+
+00:02:52.090 --> 00:03:22.010
+<v Mark Rosewater>even years, multiple teams, I, there was much to learn. So that's what today's topic is, is me talking all about what I learned from unstable. So First off, let's talk a little bit about getting the product made. Because most of the time when I'm trying to make a Magic set, it's a done deal by the time I work on it, right? By the time I'm working on it, it's a known quantity that, oh, we're making this. It is rare that I start working on something that at the time I start on,</v>
+
+00:03:22.130 --> 00:03:52.560
+<v Mark Rosewater>we don't know if we're going to make it. That is not something that that is. That is a weird experience for me. But the thing about Unstable was that we knew that part of the way to get it made was to make it a good value proposition behind the scenes. And part of that was Magic the hungry monster. It's always looking for new things. We knew a lot easier to say, look, we've made this, it exists. Why don't we put this out versus, hey,</v>
+
+00:03:52.660 --> 00:04:00.730
+<v Mark Rosewater>this doesn't exist yet. You know, it was just an easier fight to win. And so luckily, R&amp;D made the decision to</v>
+
+00:04:02.270 --> 00:04:17.780
+<v Mark Rosewater>let us work on a project that had not yet been greenlit. That is not something we do all that often. I mean, we do it sometimes. Usually it's with more experimental stuff. But I think R&amp;D in general had faith that we ultimately can get this done. There have been two previous sunsets</v>
+
+00:04:22.160 --> 00:04:42.830
+<v Mark Rosewater>and pretty much R&amp;D had had our back on this one that a lot of the convincing wasn't convincing R&amp;D. R&amp;D was happy to make it. It was more about the brand team and you know sort of like did it make business sense. So the first interesting lesson I got from the set was</v>
+
+00:04:45.020 --> 00:05:12.870
+<v Mark Rosewater>just learning a little bit more about sort of selling it internally. Um, that part of my job as the head designer is I have to convince people that things are good ideas. And usually what I'm trying to convince them is here's the thing that doesn't exist, that I think if it existed, people would like. This was not that at all. This was, this has existed and I think our take on it is wrong.</v>
+
+00:05:13.690 --> 00:05:30.640
+<v Mark Rosewater>Um, and so a lot of what getting unstable made was, well, it was 2 parts. 1 was trying to make the business case, trying to say, here's how we can use the data of information we already have to demonstrate that there's an audience for this product.</v>
+
+00:05:32.040 --> 00:05:42.120
+<v Mark Rosewater>And then the second part was trying to convince them that the audience had changed in a way that would increase the opportunity that this would be something people would like.</v>
+
+00:05:43.660 --> 00:06:12.990
+<v Mark Rosewater>So the the first part was interestingly us just crunching numbers. And one of the things we found was when you looked at the numbers, the numbers were the numbers did a lot of weird things that only made sense if the audience won the product. And a lot of what we had to present, a lot of kind of the business plan is look, here's all the data we have on it. And</v>
+
+00:06:13.080 --> 00:06:35.030
+<v Mark Rosewater>this data you only can interpret. You only could interpret the data like the only way the data made sense is if there's desire for the product. Because there wasn't desire, the data just wouldn't make any sense. So we, we did that. And then I haven't had to do a lot of analytical cells now Mark Purvis of of the Council of Marks, Mark Purvis, who was my one of my</v>
+
+00:06:36.790 --> 00:07:06.280
+<v Mark Rosewater>so so me purpose and Mark Mark globes were the three that really pushed to get this made what I call the control of marks. And Purvis did a lot of the work on the business end of sort of convincing everybody that there was an audience. And I think when you look at the numbers, the thing that was interesting about it is unglued and unhinged predate us doing supplemental sets, meaning we didn't really understand supplemental sets. It wasn't something we did. Now we do them all the time, but back in the day,</v>
+
+00:07:06.370 --> 00:07:35.060
+<v Mark Rosewater>it was like especially Unglued, we had never done anything like this. So all we had to go off of was the sets we put out. And basically we put out main sets, big large main sets, small main sets and corsets. That's what we put out back then. And so they're like, well, what's, what's it the closest to, I guess a small set. And they treated it like it was a small set. But look, it's just a different animal and you know, supplemental sets, a little more nichy, therefore a subset of the audience.</v>
+
+00:07:37.170 --> 00:08:07.600
+<v Mark Rosewater>And we just made too much. We overprinted because we didn't understand it. And that was the whole sales which we had to make internally of here's what went wrong. It wasn't a lack of desire on the audience part. It wasn't the audience it was aimed for didn't enjoy it. You know, the main problem was we misunderstood the need and thus made too much. And the the big point of of printing is anything, no matter how successful it is, if you just print too much, we'll stop being successful. I'm saying because the second you have to,</v>
+
+00:08:07.720 --> 00:08:37.790
+<v Mark Rosewater>you're not selling something but destroying it. So what happens if you have too much stuff is at some point you destroy it to get it off the books. And so we had to destroy a bunch of the unset because we had made too much. But the idea there was sort of convincing them of that. So there was a lot of that. The other thing that's interesting is trying to sort of show evidence that the magic audience has changed over time and that the audience has has has got bigger, has broadened some and that there is a more casual base</v>
+
+00:08:38.010 --> 00:08:52.580
+<v Mark Rosewater>and that yes, there's a competitor. And yes, we have a lot of people that, you know, enjoy the competitive side of things. But the evidence also pointed that there was a lot more players that were playing a more casual level and something like an unset definitely aimed at a more casual audience.</v>
+
+00:08:53.490 --> 00:09:18.780
+<v Mark Rosewater>Um, anyway, all that was going on while we were making the set. So let's talk about making the set and my lessons make that. I just want to point out that there's some interesting lessons to have that were business related that weren't actually Quintas designery as normal. Although I will say that part of being a designer selling your set, especially internally, usually the things I'm selling is individual mechanics, but pay sometimes you got to sell the concept as a whole.</v>
+
+00:09:20.290 --> 00:09:50.020
+<v Mark Rosewater>So the place we started Will be Made Unstable was that it was many years later from Unhinged and I wanted us. Whenever we do a new onset, I like us to use the latest technology because what happens is magic keeps evolving. You know, magic keeps coming up with new tools and stuff. And that what I wanted was I wanted the Unset to kind of take advantage of the new technology to do things</v>
+
+00:09:50.100 --> 00:09:51.050
+<v Mark Rosewater>he hadn't done before.</v>
+
+00:09:51.690 --> 00:10:21.620
+<v Mark Rosewater>And the biggest one of that was I wanted the set to have a setting. I wanted it to be set somewhere and I wanted to build the set in a way that took advantage of that. So one of the things I decided to come up with was I wanted to do a I wanted to have a world and I really wanted to have a a concept push to build the world that it was that it wasn't just random cards that were ever the previous onsets kind were just like, here's jokes from wherever we need them to be. They acted more like a corset</v>
+
+00:10:21.690 --> 00:10:52.330
+<v Mark Rosewater>kind of where where it needed to be that that's where it was. And this time we decided that we wanted it to be set on a world. Now, given there's a few individual cards, you know, I don't think spike tournament grinder is on that Glovia. So there, there are a few cars that are just like we're we're doing fun things in a vacuum. And yeah, it, it doesn't connect necessarily to the creative overall, but the majority of stuff did. So I was interested in making use of a, of a world of a cohesive creative and I was interested in factions.</v>
+
+00:10:52.710 --> 00:11:12.340
+<v Mark Rosewater>Um, so factions are something I did a whole podcast on factioning. Ravnica is really what put it on the map. I mean, I would argue we had done some factions before that, but Ravnica is the one where I think we really did factions and turned it up to 11 where we really pushed factions. The whole concept. And what we found is</v>
+
+00:11:13.200 --> 00:11:38.540
+<v Mark Rosewater>factions are pretty popular than we do factions. The audience really seems to get into faction. So I was excited by the idea of doing factions originally. By the way, and this will sound like a a, a story that I keep telling, I was interested originally in doing enemy factions and not allied factions. That was the original plan. But Steamflogger boss, as you will see, kind of undermined me. OK, so</v>
+
+00:11:40.470 --> 00:11:56.600
+<v Mark Rosewater>the jumping off point was really trying to get something that I thought was something different. So The funny thing is when we were trying to build the world. Now remember this was, you know, 70 years before it came out. So it came out in 2017, 2010.</v>
+
+00:11:57.980 --> 00:12:05.180
+<v Mark Rosewater>So one of the things I said is, is there something that we haven't done yet that we don't expect to do anytime soon?</v>
+
+00:12:05.840 --> 00:12:07.930
+<v Mark Rosewater>And I was told steampunk</v>
+
+00:12:10.150 --> 00:12:14.730
+<v Mark Rosewater>and so like, OK, and and at the time the thought is, ohh, we don't think we're doing steampunk</v>
+
+00:12:15.490 --> 00:12:30.860
+<v Mark Rosewater>now, as you will find out, obviously we we did, but we thought at the time we weren't doing this. I was given the go ahead to steam punk. So I definitely was trying to do kind of a wacky version of steampunk and that got us to kind of mad inventors world.</v>
+
+00:12:31.740 --> 00:12:39.850
+<v Mark Rosewater>Um, and we like the idea. So the one of the things that I wanted to do is like, I'm a big believer that</v>
+
+00:12:41.340 --> 00:12:46.750
+<v Mark Rosewater>you tend to do better designs when you just have a very bold idea of what you want.</v>
+
+00:12:47.760 --> 00:12:48.780
+<v Mark Rosewater>And so</v>
+
+00:12:49.520 --> 00:13:12.300
+<v Mark Rosewater>when we started with steam punk and I said, OK, what is the wacky version? I want to build a world that's fun and different that I can make a lot of jokes in and stuff that I can. You know, I if we're going to build a world for silver borders that there's got to be humor built into it because, you know, that's kind of one of the things that the sunsets do is there's comedy that allows us to do world building that is sillier than.</v>
+
+00:13:14.030 --> 00:13:16.810
+<v Mark Rosewater>And so the idea was that I</v>
+
+00:13:18.410 --> 00:13:22.080
+<v Mark Rosewater>embrace the idea of mad scientists. I like the idea of</v>
+
+00:13:23.680 --> 00:13:26.710
+<v Mark Rosewater>imagine a world where just people are doing crazy experiments.</v>
+
+00:13:27.990 --> 00:13:32.900
+<v Mark Rosewater>Umm. And then once I did that,</v>
+
+00:13:35.780 --> 00:13:45.850
+<v Mark Rosewater>my thought process was we do Enemy because, for example, both Is It and Simic both have kind of a mad scientist vibe to them</v>
+
+00:13:47.190 --> 00:13:58.440
+<v Mark Rosewater>in different ways. And I thought, ohh, well maybe maybe Enemy really plays up this idea of opposites coming together, that there's some inherent conflict or something. I thought, I thought maybe there was a route to go,</v>
+
+00:13:59.800 --> 00:14:30.530
+<v Mark Rosewater>but what happened was once we got to mad scientist world, contraptions came up. So contraptions are something we had done in future sight. Well, we made a card in future sight from future shift card, meaning a a card from a potential future that referenced contraptions. It's called Steamflogger Boss and it's like all riders get plus 1 + O. And whenever you assemble it, whenever a rigor assembles a contraption, instead assemble to contraptions.</v>
+
+00:14:32.240 --> 00:14:58.780
+<v Mark Rosewater>We had no idea what it meant to be assembled contraptions that that we just made-up words. I think originally, by the way, was a rectum monument. And then we decided that that might be taken wrong by the audience. So we, we change it to assemble a contraption. Now, at the time we made it, we had no idea what a contraption was. In fact, the idea of the card was we thought it was funny that we were just referencing something that didn't mean anything. And so, umm,</v>
+
+00:14:59.250 --> 00:15:02.040
+<v Mark Rosewater>it really was just meant to be kind of a funny joke where,</v>
+
+00:15:03.590 --> 00:15:14.500
+<v Mark Rosewater>you know, it was like a lot of the teachership cards were hinting at real things we thought we do. We thought it'd be fun to hit one thing and they just look like out of the left field, like you didn't understand the terminology of the car.</v>
+
+00:15:15.410 --> 00:15:39.350
+<v Mark Rosewater>It's like all rigors get plus one blow. There are no change, like there are no rigors. And whenever some contraption sample twice, right, What's the simple contraption? And so we'd like to just have this wacky sort of like what thought, you know, and we thought it was fun to have one car that just was out there. And at the time we had no intention necessarily of making contraption. It was just, it was kind of a high level joke that we thought was funny.</v>
+
+00:15:40.720 --> 00:15:46.260
+<v Mark Rosewater>But then Aaron Forsythe, my boss at the time, had a calm. He wrote the development</v>
+
+00:15:47.030 --> 00:15:58.620
+<v Mark Rosewater>and he admitted that it was just a joke, that we had no intention for someone. Contraptions, whether I've learned with Magic players and you never tell them that you're not going to do something because that only makes them really want that thing.</v>
+
+00:15:59.260 --> 00:16:05.870
+<v Mark Rosewater>So it became an ongoing thing of how can you do contraptions? And so I,</v>
+
+00:16:06.840 --> 00:16:11.840
+<v Mark Rosewater>I started like at first I'm like, ohh, haha. But eventually like, OK, there seems to be this</v>
+
+00:16:13.420 --> 00:16:17.970
+<v Mark Rosewater>groundswell of people that want contractions. So I started toying around what a contraption could be.</v>
+
+00:16:18.780 --> 00:16:23.450
+<v Mark Rosewater>Umm. And the problem I ran into was either</v>
+
+00:16:24.470 --> 00:16:26.040
+<v Mark Rosewater>it got too complicated</v>
+
+00:16:26.890 --> 00:16:30.000
+<v Mark Rosewater>and sort of got outside their of the what black border would do,</v>
+
+00:16:30.780 --> 00:16:52.850
+<v Mark Rosewater>or we could do it in black border, but it just wasn't that resonant. It wasn't it sort of like, ohh, OK. I mean, I could call it a contraption and you assembled it. But like like, you know, and I felt like contraptions had such a build up that if you weren't going to do them right, they like just to say you did them and do something was kind of what what was not going to make people happy. In fact, I thought to make them more unhappy.</v>
+
+00:16:53.520 --> 00:17:14.990
+<v Mark Rosewater>And finally we're finally doing contraption. And it's like, you know, look at the top part of your library. It's an artifact. Putting your hand like something that's like, OK, functional. And I guess with a straight face, you could call it a contraption, but it, it didn't, it doesn't seem right. So one of the things I realized was we were doing mad scientist world. And</v>
+
+00:17:17.170 --> 00:17:27.110
+<v Mark Rosewater>I mean, it just was an opportunity, but I, I sort of had come to the conclusion that I didn't know whether I can make I, I wasn't sure whether I can make contraptions in a way that would both</v>
+
+00:17:27.850 --> 00:17:37.670
+<v Mark Rosewater>kind of make people happy that we finally did them and make them feel like contraptions. Like, could I have the payoff and make it all work? And I, I was dubious. I experimented with it</v>
+
+00:17:38.510 --> 00:17:40.690
+<v Mark Rosewater>and I hadn't found a solution I really liked.</v>
+
+00:17:42.190 --> 00:17:49.790
+<v Mark Rosewater>But then when Silver Border was doing Mad Scientist World, he just felt like, OK, here's an opportunity.</v>
+
+00:17:50.870 --> 00:17:54.340
+<v Mark Rosewater>And what I said to my team is, look, let's try to do this.</v>
+
+00:17:56.650 --> 00:18:06.700
+<v Mark Rosewater>Let's give it a best shot. You know, we we the nice thing, but silver border is just have more access to things than you do in black border. So I'm like, OK, let's just make this and make it something that we think would be cool.</v>
+
+00:18:07.760 --> 00:18:14.530
+<v Mark Rosewater>Interestingly, I based the the the basic design was actually based off a game I had made before coming to Wizards</v>
+
+00:18:16.370 --> 00:18:20.000
+<v Mark Rosewater>and the original version of it. Um,</v>
+
+00:18:20.850 --> 00:18:51.530
+<v Mark Rosewater>there was, so imagine the card, there's an upper right down in the upside, there's an up or right down in the left. Originally it used the car. There was a car that you would start with. That was kind of the, the thing. And I think the idea was it would be the back of the, the deck. And the idea is you would just build around the, the deck itself. And the way it originally worked was that anyone card had connectors to it and you can connect it to any place there was a connector.</v>
+
+00:18:52.670 --> 00:18:56.320
+<v Mark Rosewater>And then there were some rewards for like closing off things and stuff.</v>
+
+00:18:57.970 --> 00:19:01.300
+<v Mark Rosewater>Like I said, it's based a lot on this, this game I had made. And</v>
+
+00:19:02.600 --> 00:19:32.420
+<v Mark Rosewater>what we found was that it was complicated and a lot of times what happened is you would draw a card, but if it didn't happen to fit, you didn't get it. And so it's it's very unsatisfying thing. It wasn't that often you got assemble contraption. If in fact you assembled in, you didn't get to actually assembled. That felt like this was unhappy times. And when it went around the car because it was up right, down left, it took four turns. So it just took, it took a turn longer to go through it,</v>
+
+00:19:32.520 --> 00:19:34.660
+<v Mark Rosewater>just things weren't quite happening enough.</v>
+
+00:19:36.060 --> 00:20:00.250
+<v Mark Rosewater>And so we realized that we needed to rejigger it. And so instead of going around the card, we decided that we'd we'd put a side by side and do three things. And then we would we would use the back of the card to sort of be a thing. So you can note where like you could mark on the back of the deck, it showed you where the lanes were and that we changed it. So the lesson there, which is really interesting is.</v>
+
+00:20:02.530 --> 00:20:07.760
+<v Mark Rosewater>We went down a path and the path showed a lot of promise. Like I really liked the idea that</v>
+
+00:20:08.450 --> 00:20:15.740
+<v Mark Rosewater>you had a separate deck. It had components that were contraptions and that you were making a larger device that used all of them.</v>
+
+00:20:17.960 --> 00:20:30.050
+<v Mark Rosewater>That really to me, it's the sorry, it scratched the itch of the idea that I'm building a contractor. That contractor wasn't just one thing, it was kind of interconnectedness of things.</v>
+
+00:20:31.540 --> 00:20:39.870
+<v Mark Rosewater>The the lesson there, which is really interesting, is that I got part way there and I really LED components of it, but I was able to recognize that</v>
+
+00:20:41.100 --> 00:21:11.140
+<v Mark Rosewater>it wasn't all the way there, that while while it satisfied some of the needs, it didn't satisfy all the needs. And a lot of times one of the things that happens in design is when you see some success, you keep wanting to go down the path of the success. But part of good design sometimes is saying, even though there's things I liked about this, this isn't quite what I need. And you really have to be willing to design to give up on something and start a new. And that doesn't mean you have to give up on everything that the old thing was,</v>
+
+00:21:11.280 --> 00:21:22.090
+<v Mark Rosewater>but you have to be able to start from scratch and go, OK, let's start this over with no assumptions. What will we do? And what was neat in contraptions is we were able to take something and say,</v>
+
+00:21:24.190 --> 00:21:48.480
+<v Mark Rosewater>ohh, I like elements of this, but it's not working. We have to pull back from scratch. And we really said, OK, what do we like about? We sort of pulled back, then what do we like? But let's assume nothing. What do we like? And we listen to things we like. And they've started piercing together. We started to find the opportunity to make a new version of it that kept a lot of the successful parts of the old version, but really revamped a whole bunch of things that really bring it to life and make it work.</v>
+
+00:21:49.390 --> 00:21:50.010
+<v Mark Rosewater>Umm,</v>
+
+00:21:52.590 --> 00:21:56.740
+<v Mark Rosewater>the other thing that was really interesting and something that I, I'm continually learning,</v>
+
+00:21:58.600 --> 00:22:03.180
+<v Mark Rosewater>but onsets especially helped teach me this, which is, umm,</v>
+
+00:22:03.780 --> 00:22:05.740
+<v Mark Rosewater>this idea of</v>
+
+00:22:06.500 --> 00:22:09.700
+<v Mark Rosewater>be careful that you don't pre constrain yourself.</v>
+
+00:22:10.480 --> 00:22:18.120
+<v Mark Rosewater>That one of the things that's very early is to assume things that you know because of what you've done with the game. And then not</v>
+
+00:22:19.830 --> 00:22:49.620
+<v Mark Rosewater>because something starts out of bounds, you don't investigate it. And that one of the things I've learned time and again and really unstable hit home in a big way was look, try the crazy thing, even if you don't do the crazy thing. Well, hey, sometimes the crazy thing isn't as crazy as you think. And B, sometimes the crazy version of it gets you to a slightly less crazy version that that keeps the same element of what you want, but can work. And part of doing the crazy thing is you really have to explore and figure out where the fun is</v>
+
+00:22:49.710 --> 00:22:51.160
+<v Mark Rosewater>and don't worry so much about</v>
+
+00:22:52.420 --> 00:23:22.430
+<v Mark Rosewater>what can and cannot be done. There's so many things in Magic where I just said, ohh, Magic doesn't do that. I wouldn't have done it. You know, things like split cars or like hybrid mana or like double faced cards, The things in which we hadn't quite done that before, that wasn't something we had done. But, you know, saying, OK, just as we hadn't done doesn't mean we can't explore that. And you know what might seem daunting at first? Like the split cards really does seem kind of out there if you've never, ever made a Magic card that isn't the normal frame.</v>
+
+00:23:23.330 --> 00:23:34.040
+<v Mark Rosewater>But once you go down that path and do it, it paves way in many ways. Like I did a podcast with Flipkart. I think it really paved the way to the idea of we have more flexible with frames than we originally thought.</v>
+
+00:23:35.640 --> 00:23:40.370
+<v Mark Rosewater>So unstable really got me there. The other thing that unstable taught me was</v>
+
+00:23:41.870 --> 00:24:12.030
+<v Mark Rosewater>how when you plan things that things don't quite go though, like you have to sort of be willing to to not stick to your preconceived notions. I really want an enemy coward faction set. But what I found was so one of the things is once we added contraptions in meant I thought it meant we had to add steam floater boss. I felt like we had said this is from the future. OK, the future silver bordered, but still I wanted to sort of keep alive</v>
+
+00:24:12.100 --> 00:24:27.010
+<v Mark Rosewater>that and everything about the Steamflogger boss from a creative standpoint made sense in the world we were trying to build. So one of the things I said is look, we're going to do a faction world and we're going to do a faction world. One of the factions has to be the the steam flogging faction.</v>
+
+00:24:27.740 --> 00:24:44.120
+<v Mark Rosewater>You know that that that that the goblins have to be a faction. Now we were doing comedy, we were doing that scientist like that all it all made sense. But the problem I realized was if I wanted to do 2 car factions, OK, if I'm doing any call, that means it's either red white or red blue.</v>
+
+00:24:45.040 --> 00:25:11.590
+<v Mark Rosewater>And the whole essence of the scene flogger was chaos. And I didn't feel with either red blue or red white that I quite got the chaos that I wanted. I mean, red and white is very, very hard to do chaos since white is the antithesis of chaos. Red blue. I felt that I was just I was not trying to recreate is it? My goal was not just to do isn't do Simic straight up. I want to do something a little bit different.</v>
+
+00:25:13.270 --> 00:25:14.350
+<v Mark Rosewater>And so</v>
+
+00:25:15.120 --> 00:25:30.590
+<v Mark Rosewater>I just felt that if I went down the Steamflogger boss in red blue, I was going to end up with an is it? And I, I didn't want to be is it. I wanted to be something different. And So what I realized was when I looked at it, I realized that red Green made the most sense for the same floggers.</v>
+
+00:25:31.940 --> 00:25:46.220
+<v Mark Rosewater>He hadn't done a lot of goblins Agree. We've done a little bit in China more so I felt like is the place to stretch albums a little bit. And then as I started mapping out other things that I wanted, like I really wanted a Cyborg. I really wanted a Cyborg.</v>
+
+00:25:47.610 --> 00:25:54.950
+<v Mark Rosewater>The faction and the cyborgs made a lot of sense in White Blue. Um, and we</v>
+
+00:25:56.580 --> 00:26:26.280
+<v Mark Rosewater>originally we were going to have ninjas. We ended up pulling back a little bit into making spies of which ninjas were part of it. Yeah, originally black Red was going to be clowns and black blue was going to be ninjas. And then we sort of pull back. So black people got pulled back into spies of which ninjas were part and black, Green, black red got pulled back into super villains. For a while we had a clown super villain, but we ended up going away, so</v>
+
+00:26:26.950 --> 00:26:28.740
+<v Mark Rosewater>it the only clown ended up with Jeff Desserts</v>
+
+00:26:30.810 --> 00:26:37.900
+<v Mark Rosewater>and then Green White. The thing I was really fascinated by in a mad scientist world was I liked the idea of</v>
+
+00:26:39.120 --> 00:27:09.270
+<v Mark Rosewater>animal hybrids that were just weird mixes and matches of animals. But because we're going to go to white green rather than green blue instead of being the subjects, I like the idea that they were they that they that they were the ones running the experiments, that it wasn't people doing it to them. It was them doing it to themselves. And once they got into white green, I really kind of embraced the idea of this is a commune where people who wanted to do this could live together. And we end up with a crossbreed labs. But I</v>
+
+00:27:10.850 --> 00:27:41.010
+<v Mark Rosewater>but the lesson there was that I really I really had a vision of doing something different and I knew, like I know that players want an enemy power sat. We will eventually get there. It's ironic that the few times that I try to make one, how how does multiple times it gets morphed into an ally car set for different reasons, like Dragons are supposed to be in color, but wedge made you draft enemy color. So it was too similar. So we ended up having to go out like color. I promise you guys, I, I'm aware that you guys want.</v>
+
+00:27:41.110 --> 00:27:44.490
+<v Mark Rosewater>He knows that it will eventually happen. It is on our radar.</v>
+
+00:27:45.990 --> 00:27:58.350
+<v Mark Rosewater>But anyway, like it's important to understand like a lot of making Unstable, and especially because we had the time to do this was really kind of going all in on something and then letting</v>
+
+00:27:58.990 --> 00:28:07.760
+<v Mark Rosewater>what you learned really guide where you were going. And I think Unstable did that more than some other stuff that I've done where it really, sort of</v>
+
+00:28:11.200 --> 00:28:17.190
+<v Mark Rosewater>it really, as it started getting life on its own, it really started pulling in certain directions.</v>
+
+00:28:18.640 --> 00:28:48.840
+<v Mark Rosewater>And the thing that I liked about this table was it was kind of the set that as we as we sort of explored it, it really had it. It kind of had a form it wanted to like Michelangelo had this sort of theory that when he was sculpting, that the thing he was sculpting was trapped inside the stone and he was merely freeing it as if it existed in the whole entirety there. All he was doing was cutting away all the bits of the stone around it that weren't supposed to be there.</v>
+
+00:28:49.940 --> 00:29:00.980
+<v Mark Rosewater>And I feel that Unstable had a little bit of that sort of vibe to it about that. A lot of it was just us making some choices and then following where those choices lead.</v>
+
+00:29:01.810 --> 00:29:05.640
+<v Mark Rosewater>Umm, for example, Host and Augment</v>
+
+00:29:07.010 --> 00:29:23.680
+<v Mark Rosewater>very much came out of we're doing a mad scientist world, what would we expect to see? And we had toyed around in black border with a mechanic where you had a left side and the right side. We've been playing around with that forever and we can never quite make it work.</v>
+
+00:29:25.660 --> 00:29:50.580
+<v Mark Rosewater>And the sort of the breakout which silver border lets us to is the idea of overlapping them. That there was a dotted line that you would overlap them. And that way the solution that one one piece could stand on its own and the other piece sort of went on top of it. And that and, and the idea that we could literally cover part of the card was something that</v>
+
+00:29:51.230 --> 00:30:11.870
+<v Mark Rosewater>maybe one day Black Ward, are we ready for that? But not yet. And so I, the, the visual really got it got created by the visual. I, I had this idea and I pitched it to Dan Evans, who then illustrated it sort of drew brought to life what I had been pitching. And I showed this to my article and it was like</v>
+
+00:30:12.640 --> 00:30:14.690
+<v Mark Rosewater>part shark, part ninja, I think.</v>
+
+00:30:16.230 --> 00:30:37.330
+<v Mark Rosewater>And anyway, I, I think that it really ended up coming out. I mean, it really was driven by this idea of this, this visual quality to it. That's another thing that I, the unseth have started to teach me is the importance of the visual and the importance of when you're trying to ask people to do something that's kind of weird and different.</v>
+
+00:30:38.270 --> 00:31:08.060
+<v Mark Rosewater>If you can find visual ways to be intuitive. Like the thing I like about host and augment is if I just show you the cards and it's all I do, the cards, the the visuality of the cards do so much to getting you to figure out what's going on. You know, it really is this, ohh, I'd do this. And I am saying, and you have this moment that you know, once you see it, it's very it's very strong and connecting. And oh, and the big the big issue we had with</v>
+
+00:31:08.200 --> 00:31:16.390
+<v Mark Rosewater>so the place we've always tried to do the host augment had better, sorry, the pre it being host augment, what I think we call it link</v>
+
+00:31:17.500 --> 00:31:30.510
+<v Mark Rosewater>was the place we started with used to be the left side, the Tutu flyer and the right side is a 22 menace or three 3 minutes, you know, or that menace. That's another version is 3/3</v>
+
+00:31:33.070 --> 00:31:58.970
+<v Mark Rosewater>1st right? And the idea is if you link them together, ohh, now it's a 55 flying first strike. Or you know that the idea is that each side brought with it its own components and we just got endless problems there. So the thing we tried with host augment is the idea of I want the left side and the right side. Can I is there a different way to divide them up? What if a left side all did one thing on the right side all did it different thing.</v>
+
+00:32:00.390 --> 00:32:20.870
+<v Mark Rosewater>And that's when we realized the idea of triggers, of the idea of a trigger condition and an output, an input and an output. And the idea that is very compelling there was if you put things together and there's always a left side and the right side, ohh, then you could always have an input and you could always have an output. And that seemed very, very strong.</v>
+
+00:32:22.840 --> 00:32:51.880
+<v Mark Rosewater>And that one of the things we realized was once we understood, because the big question was where to put the input, the output. And what I realized was if you put the output on the host, then you could just make an enter the battlefield effect. And then you essentially like, one thing I'm always looking for in Unseats is how to do cards that are just not that complex, but they make sense in an unset. And the cool thing about the hosts were, look, it just was a creature with an the battlefield effect. We do those all the time now. It had a dotted line down the center and</v>
+
+00:32:51.960 --> 00:33:02.800
+<v Mark Rosewater>and it was part of a mechanic, so it made sense in the silver board set. But it allowed us to make a lot of nice simple cards that normally would be a little bit more complex and allowed us to make those. And so</v>
+
+00:33:04.870 --> 00:33:19.620
+<v Mark Rosewater>and anyway, it ended up making a lot of sense to make those input. But now. But once we knew that, that meant that they augment had to go on the left side of things because the input had to be to the left of the output. And then like once we started realizing that, that started like,</v>
+
+00:33:20.410 --> 00:33:23.740
+<v Mark Rosewater>it just started us down the path of figuring out how to,</v>
+
+00:33:25.120 --> 00:33:56.170
+<v Mark Rosewater>how to sort of make that thing work. And then it's fun that when we got to concepting, we really played around a lot with was what are fun things to mix and match, what are cool front things, what are cool back things? And we spent a lot of time sort of figuring out where the, the, the fun was. Oh, one of my lessons, by the way, I think I mentioned this before the half kitten, which is a whole, a very funny joke. The only thing I would do to change the joke is I would have made the back half the kitten. Same illustrator, same everything. I just wanted to change the color.</v>
+
+00:33:56.270 --> 00:33:57.820
+<v Mark Rosewater>So the idea if you make</v>
+
+00:33:58.900 --> 00:34:04.670
+<v Mark Rosewater>that half kitten, half kitten, that it's two different kittens put together, I think that would be funny, right?</v>
+
+00:34:07.600 --> 00:34:08.920
+<v Mark Rosewater>But anyway, uh,</v>
+
+00:34:10.590 --> 00:34:12.160
+<v Mark Rosewater>yeah, that was another thing where</v>
+
+00:34:14.000 --> 00:34:36.210
+<v Mark Rosewater>the idea of allowing the needs of the structure to sort of dictate what you like a lot of the way we solve the problem was, OK, what are we playing with? And it was really left and right come together. You know, the idea of that you're sort of stitching animals or something onto another thing. You're you're stitching things together.</v>
+
+00:34:38.030 --> 00:34:45.720
+<v Mark Rosewater>Originally it was called suture. I think the final product was Augment, but it was called Suture for awhile.</v>
+
+00:34:47.240 --> 00:35:17.150
+<v Mark Rosewater>And like I said, there were a lot of cool things they had to get figured out, like the art, figuring out of that, the tube so the artist something they could draw that and then it always would connect together. Figuring that out took a while. Oh, that was another big lesson. By the way, one of the things that I really appreciated, so Don Mirren was my art director, is there are a lot of really creative solutions to things like Don figured out how to make the host augment work. She's the one that came up with the idea have of having the contraptions be 3 by 3.</v>
+
+00:35:17.220 --> 00:35:23.810
+<v Mark Rosewater>That made a larger picture that was not Don's idea and that there was a lot of.</v>
+
+00:35:24.540 --> 00:35:27.760
+<v Mark Rosewater>One of the things that I really enjoy about Unset is</v>
+
+00:35:29.570 --> 00:35:31.470
+<v Mark Rosewater>there is a freedom that comes with,</v>
+
+00:35:33.020 --> 00:36:02.850
+<v Mark Rosewater>I mean, I, I say all the time that restriction creativity, they do, but it's also sometimes, sometimes to say, OK, I don't have to follow the rules. What can I do? You know, I can, I can break the rules that I don't have to follow them. That it's fun sometimes to sort of push in different directions. And one of the reasons I really enjoy doing onsets is as a designer, it just lets me sort of try things. I never get to try and push the directions. I don't get to push. And there's something really fun about that. There's something really fun about,</v>
+
+00:36:03.410 --> 00:36:33.510
+<v Mark Rosewater>you know, getting to the, the heart of what, what makes something tick and being able to say, hey, to make this work, let's do that. And I love like host augment is a great example of I started with this idea of I want to solve this problem. I have tools I don't have before. Oh, what if there's a dotted line? You physically put them together. And that was really compelling. And that drove me to and my whole team obviously, to how do we make this work? What does it mean? You know, and we let the visuals of it drive</v>
+
+00:36:33.590 --> 00:36:37.090
+<v Mark Rosewater>a lot of the essence of what it did,</v>
+
+00:36:39.720 --> 00:37:00.160
+<v Mark Rosewater>you know, and that that's one of the big things about Unstable in general was I was really happy how we had wacky ideas and themes and things, but then we were able to follow the set and let it go where it wanted to go. And because it was Silver border, because we just had flexibility that we don't always have in other sets, we really could push to some fun and interesting places.</v>
+
+00:37:01.120 --> 00:37:25.890
+<v Mark Rosewater>Anyway, I hope you guys, that was fun. It's fun talking about. I always enjoy talking unstable. So anyway, those are many of the lessons that I learned doing unstable. Maybe one day like this is one of the sets that I could talk at infant. Umm, there's a lot more lessons to learn. Maybe one day I'll do Part 2. But anyway, I'm now at work, so we all know that means at the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. I'll see you guys next time.</v>

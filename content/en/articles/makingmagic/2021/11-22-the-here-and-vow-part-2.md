@@ -326,11 +326,9 @@ Until then, may you enjoy the festivities of *Innistrad: Crimson Vow*.
 
 ##### #887: Crimson Vow with Chris Mooney
 
-##### #887: Crimson Vow with Chris Mooney
-
 I sit down with Designer Chris Mooney, and we talk about the design of *Innistrad: Crimson Vow*, especially some of the top-down card designs for Vampires and weddings.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork887_vowwithchris_K37bsYYW.mp3)
+[Listen and read the transcript](/podcasts/98ee35457f411f5eb4bd80f14a1c6dc50d6c489cc3392422df538829b1dfc567) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork887_vowwithchris_K37bsYYW.mp3)
 
   
 
@@ -338,12 +336,10 @@ I sit down with Designer Chris Mooney, and we talk about the design of *Innistra
 
 ##### #888: Crimson Vow Design
 
-##### #888: Crimson Vow Design
-
 I walk through the larger design story of *Innistrad: Crimson Vow*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork888_vowdesign_sdw1weEd.mp3)
+[Listen and read the transcript](/podcasts/0a95ff4e87575d524bfc0bc8148849e26d5454106cab9274deaae6577c35db7a) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork888_vowdesign_sdw1weEd.mp3)
 
 *   [**Episode 886**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork886_setsizes_Jw83syyE.mp3) Set Sizes
-*   [**Episode 885**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork885_amonkhetwithethan_su237shd.mp3) *Amonkhet* with Ethan Fleischer
-*   [**Episode 884**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork884_colorpiechangespart2_J28sdhwy.mp3) Color Pie Changes 2021, Part 2
+*   [**Episode 885**](/podcasts/99a96d76be5250ccbce5acdbf4e8687241712dd9304bc2384a6a4eca4c5ed90a) *Amonkhet* with Ethan Fleischer · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork885_amonkhetwithethan_su237shd.mp3)
+*   [**Episode 884**](/podcasts/2928f4e868e5ae2fe8cfd75cae7c7ef612350b5a5ef45bb5f2e5901386559118) Color Pie Changes 2021, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork884_colorpiechangespart2_J28sdhwy.mp3)

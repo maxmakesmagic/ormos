@@ -224,13 +224,11 @@ Until then, may you find the amount of variance that makes you happiest.
 
 ##### #717: Making Un- Cards
 
-##### #717: Making Un- Cards
-
 54:10
 
 In this podcast, I talk about the challenges of making silver-bordered cards.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork717_makinguncards_Hu39sDoA.mp3)
+[Listen and read the transcript](/podcasts/61bd4d8f16a192e45a5846aa3af55cf05bc1e4db0fd2d9925ab21b02896f2b24) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork717_makinguncards_Hu39sDoA.mp3)
 
   
 
@@ -246,6 +244,6 @@ This is part five in my ten-part series on two-color philosophies. In this podca
 
 [Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork718_greenwhite_ksUd39Ud.mp3)
 
-*   [**Episode 716**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork716_undp2_Md92HDus.mp3) *Unsanctioned*, Part 2
-*   [**Episode 715**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork715_undp1_m3jD9kOP.mp3) *Unsanctioned*, Part 1
+*   [**Episode 716**](/podcasts/93ba375b87dd32bf7ad1acb063b3665998466223b6ac80c56ebbabdf2aa984c2) *Unsanctioned*, Part 2 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork716_undp2_Md92HDus.mp3)
+*   [**Episode 715**](/podcasts/6fa0a42ed76a65a59d1bcd5fdcac4d3c295b063cd93e190b95dcbbd76f07b732) *Unsanctioned*, Part 1 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork715_undp1_m3jD9kOP.mp3)
 *   [**Episode 714**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork714_redgreen_dJ1j3D0A.mp3) Red-Green

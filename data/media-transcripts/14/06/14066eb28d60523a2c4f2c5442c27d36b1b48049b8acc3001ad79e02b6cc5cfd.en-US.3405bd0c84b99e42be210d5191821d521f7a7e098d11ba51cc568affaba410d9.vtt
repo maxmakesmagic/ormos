@@ -1,0 +1,667 @@
+WEBVTT
+
+00:00:00.820 --> 00:00:20.090
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've started doing this thing where I talk with R&amp;D members about sets that we worked on together. And so today I've brought in Erik Lauer to talk about original industrywide. Hey, Eric.</v>
+
+00:00:21.060 --> 00:00:22.570
+<v Erik Lauer>Hello Mark, how are you doing?</v>
+
+00:00:22.920 --> 00:00:51.130
+<v Mark Rosewater>OK, so this is an interesting set where I led the design of the set and you led the development of the set. So I'm going to pick up the story. I mean, I've told the story of my part of, of making industry. So I'm gonna pick up the story. There was a period we used to have this. In between design and development that we called divine where development started giving feedback. So I'm going to pick up our story on OK, I've I've made this set based on gothic horror and you're brought in. So let's start</v>
+
+00:00:51.200 --> 00:00:53.180
+<v Mark Rosewater>that divine. What do you remember from Divine?</v>
+
+00:00:53.470 --> 00:00:57.780
+<v Erik Lauer>So my very first game, I actually died before I got a fifth turn.</v>
+
+00:00:59.830 --> 00:01:05.220
+<v Erik Lauer>And so Aaron asked me what I learned and I said not much. I only had four turns and then I died</v>
+
+00:01:06.910 --> 00:01:17.950
+<v Erik Lauer>so but but I did get to see double faced cards in action and we were actually playing sealed the first time. So it's kind of rough when playing sealed and just dive that fast. And</v>
+
+00:01:18.930 --> 00:01:41.800
+<v Erik Lauer>initially when what was interesting about Divine was there were more black cards than any other color, but not by a lot. But we were playing seal. So the way sealed worked at the time, you didn't get a lot of extra cards. So if you tried to build your deck using two colors that weren't black, it never worked out. So basically everyone played black if they're playing in two color deck. So I decided, OK,</v>
+
+00:01:42.920 --> 00:01:53.450
+<v Erik Lauer>we're gonna, it's gonna feel more black, but it's not actually gonna have more black cards. If that's how sealed's gonna work. You can't have a Grand Prix where it's everyone shows up and every single person's playing black, basically.</v>
+
+00:01:53.520 --> 00:02:05.480
+<v Mark Rosewater>Let me just explain to the audience real quick, you and I know this, but one of the ideas we are playing around with that the world was so black that we opted the black, but not a lot, but by by a little bit, but enough obviously that impacted limited.</v>
+
+00:02:06.700 --> 00:02:19.830
+<v Erik Lauer>Yes. Ohh well especially sealed. Sealed more than draft because you only get so many guards and in draft if someone else isn't someone drafting black that means more cards for you if you're not drafting black. But SEAL doesn't work that way.</v>
+
+00:02:21.350 --> 00:02:46.430
+<v Erik Lauer>So this was my WE development was really young at the time because Mike Terrain and Matt Place had just left. So I was the only developer in all of our D who had LED a set to completion. Tom LaPille was leading his first set and no other developer let us set so so we really were starting over with processes and how to get things done.</v>
+
+00:02:47.600 --> 00:02:52.780
+<v Erik Lauer>And there was some concern that there wasn't enough new stuff,</v>
+
+00:02:53.490 --> 00:03:07.810
+<v Erik Lauer>not from the developers, but from people that we would have played with the set. And there was some concern that the double faced cards were just too big a change. And what bothered me was some people gave both complaints like.</v>
+
+00:03:07.820 --> 00:03:09.240
+<v Mark Rosewater>Pick a wave isn't.</v>
+
+00:03:09.250 --> 00:03:23.320
+<v Erik Lauer>Too new or is it too? Is it too new and different or is it too much the same old stuff like a corset? How is it unless you just think like that? This transformation flipping thing is just dumb. How could it be both at the same time?</v>
+
+00:03:23.500 --> 00:03:24.200
+<v Erik Lauer>And</v>
+
+00:03:24.980 --> 00:03:28.650
+<v Erik Lauer>so we talked about what was in the set and I really thought</v>
+
+00:03:29.420 --> 00:03:41.000
+<v Erik Lauer>so I added the idea that we've been portraying around with a green needed more creature removal and making fight into a thing that green always got. But other than that, I just thought there was enough new stuff in this set.</v>
+
+00:03:42.240 --> 00:03:56.890
+<v Mark Rosewater>So for the audience to understand when we handed over the set, Transform was in the set and flashback was in the set and Morbid was in the set, and that the werewolf mechanic was in this life. So most of the mechanics you think of as being that were there when we hand it.</v>
+
+00:03:56.900 --> 00:04:04.260
+<v Erik Lauer>Off right. So change them a little bit. Flashback was all on color and we change it have some off color.</v>
+
+00:04:05.730 --> 00:04:23.090
+<v Erik Lauer>The werewolves transform. There was a little bit of a timing glitch where if you cast the way it worked, if you cast spells during the end step, they never were counted. So we we tweaked things a little bit, but that's basically just finding out tiny glitches that you always discuss.</v>
+
+00:04:23.100 --> 00:04:34.400
+<v Mark Rosewater>Because another thing you changed by the way, is you brought that up. I think the way we had it originally was it just required 2 spells cast by any player to make it switch and you change it to one player had a cast both spells.</v>
+
+00:04:34.710 --> 00:04:35.790
+<v Erik Lauer>Ohh, that's right.</v>
+
+00:04:35.870 --> 00:04:54.940
+<v Erik Lauer>Yes, I remember that. Yeah. It was like spell cancel. OK, It's daytime and people wouldn't know it's daytime. Yeah, it's like usually I'm like, well, it must not be very intuitive if the rules say it works this way. You still don't think it does? I'm just gonna write. You should have just to yourself,</v>
+
+00:04:56.200 --> 00:04:56.840
+<v Erik Lauer>um,</v>
+
+00:04:58.060 --> 00:05:05.570
+<v Erik Lauer>and the Sky hub could eat cards for each each creature from either person's graveyard.</v>
+
+00:05:06.510 --> 00:05:28.780
+<v Erik Lauer>And I didn't. I thought that that so one of the things they traded avoid is what I call rock, paper, scissors, where this deck beats that deck beats another deck, even though some people think that's how game should work. I think it's more fun if we do different things, but every mashup is fair and it's about us playing a game, not the rock defeating the scissor. It's about Mark and Eric playing a game of Magic.</v>
+
+00:05:29.490 --> 00:05:35.820
+<v Erik Lauer>So that led to blue and black needing a lot more self mill.</v>
+
+00:05:36.510 --> 00:05:48.800
+<v Erik Lauer>So there's a 1/4 that ETB's and bills you. And this was actually a really contentious card at the time. People would come up to me and insist we take this card out of this and how could you have a 1/4 that mills you? And what</v>
+
+00:05:50.230 --> 00:06:19.580
+<v Erik Lauer>so I've I've seen like that people could discover which colors are for them and which colors are not for them. It picked the stuff they really love and not just have everything be what we call it vanilla toast, I think, but right, it's all flavorful and some of them are for you and some of them aren't. You don't like milling yourself. Don't play this color because that's how this deck is going to work. But some other colors have to not act that way and have to act more normal. And</v>
+
+00:06:21.670 --> 00:06:25.320
+<v Erik Lauer>so that was a large part of it. But the other outgrowth was</v>
+
+00:06:26.040 --> 00:06:33.680
+<v Erik Lauer>because some members of R&amp;D just wouldn't drop the the hatchet when it came to trying to get double faced cards out,</v>
+
+00:06:34.400 --> 00:06:47.030
+<v Erik Lauer>just had fewer drafts because their feedback you, you run drafts to get feedback on the draft environment. When half the feedback is I can't believe you're doing double Feast cards, it kind of makes it a not very</v>
+
+00:06:47.910 --> 00:06:57.020
+<v Erik Lauer>useful experience. So we moved on with a lot of flavor and Tom LaPille was working on Kaijudo at the time. Was a Kaijudo no?</v>
+
+00:06:58.380 --> 00:06:58.970
+<v Erik Lauer>What's the other?</v>
+
+00:06:58.980 --> 00:07:02.350
+<v Mark Rosewater>One dark ascension? No no no. Ohh. Dual Masters. Duel Masters.</v>
+
+00:07:02.490 --> 00:07:05.230
+<v Erik Lauer>2 masters yeah, which also was doing double faced.</v>
+
+00:07:05.240 --> 00:07:30.050
+<v Mark Rosewater>Cards. Well, that's that's where the idea came from, by the way, we were trying to make werewolves work. Tom LaPille had been working on Dual Masters and said, hey, dual Masters has this double face technology, maybe we could use that. And we tried it. We really liked it. And I want to tell one story that that fits in here just because it. So you came to me early on and you said to me, I'm getting a lot of comments on the double face cards.</v>
+
+00:07:30.220 --> 00:07:41.130
+<v Mark Rosewater>How much confidence do you have? And I said, 100%, Eric, we 100% be doing this. It is the right call. And you said, OK, we'll make it happen. And I always remember that conversation.</v>
+
+00:07:42.170 --> 00:07:55.610
+<v Erik Lauer>Ohh, that's interesting. That is a blur to me because it kind of blurred out all these conversations because some of them were not with you but with other people. Yeah, really negative. There were people who would play and would,</v>
+
+00:07:57.720 --> 00:08:06.330
+<v Erik Lauer>they wouldn't use sleeves and they wouldn't use the equivalent of a checklist card. They would just put in a double faced card into their deck where you.</v>
+
+00:08:06.340 --> 00:08:07.410
+<v Mark Rosewater>Can see it, yeah.</v>
+
+00:08:07.460 --> 00:08:27.190
+<v Erik Lauer>It's like what? Why are you doing that? They're like, this is what I think I would do in the real world. No you wouldn't. So that they would discussions what led to is interesting. I believe that we only drafted in all of development 8 times the entire set. So a lot of it was just theory craft and some of it was,</v>
+
+00:08:28.630 --> 00:08:31.060
+<v Erik Lauer>well, what are these colors supposed to do?</v>
+
+00:08:32.110 --> 00:08:49.430
+<v Erik Lauer>And we couldn't deal with blue-green was supposed to do. So I just kind of doodled out of debt with all these flashback cards. Try drafting it once. It was like, oh, it needs life gain and put in knots the bone. It became the spider spotting deck. But I</v>
+
+00:08:50.250 --> 00:09:01.200
+<v Erik Lauer>only drafted at there was only drafted one time in all of development. It was just like, ohh, OK, it needs a few more cards and it I put in a card that I didn't realize</v>
+
+00:09:02.140 --> 00:09:02.960
+<v Erik Lauer>was</v>
+
+00:09:04.330 --> 00:09:08.450
+<v Erik Lauer>questionable to put in that could get a flashback card back from exile.</v>
+
+00:09:09.960 --> 00:09:10.980
+<v Erik Lauer>You remember this card?</v>
+
+00:09:11.040 --> 00:09:24.690
+<v Mark Rosewater>Yeah, well, I mean I do not like getting things back from exile that I believe if a card puts itself in exile it get back or if a card puts another card in exile, he can get that card back. But other than that, I don't like getting things back from exile.</v>
+
+00:09:25.500 --> 00:09:41.920
+<v Erik Lauer>Right. Whereas I thought, well, I was just thinking myself, OK, flashbacks and mechanic, if you can get your flashback cards back, it's sort of like sort of like a tutor. And so I wasn't thinking that this would bother anyone. So I remember that, but that was part of my idea of how to put this</v>
+
+00:09:42.660 --> 00:09:46.940
+<v Erik Lauer>deck together, which I think added a lot of flavor to it.</v>
+
+00:09:48.200 --> 00:10:05.260
+<v Erik Lauer>Another thing that was going on was we had five tribes, but after Lorwyn, there was some view. A lot of people had. Rd. did not think we should do another tribal set. But this was supposed to be lightly tribal, and I actually wanted it to be more tribal than design and hand it off. So I asked Mark about that,</v>
+
+00:10:05.980 --> 00:10:14.130
+<v Erik Lauer>who basically said, well, if you think you could do it, do it. But you know, be careful. This didn't work out well last the last time.</v>
+
+00:10:14.180 --> 00:10:30.880
+<v Mark Rosewater>Right. The, the, what happened was I sensed that Rd. was very cautious about tribal. So I purposely made it lower because I thought the tribal problem is important. But I'm like, well, I can scale it back. And then when you came to me, I'm like, look, if you can add more tribal, I have no problem with that. I just was worried about our's reaction to it.</v>
+
+00:10:32.280 --> 00:10:38.810
+<v Erik Lauer>Right, so I my view is it's fine to draft tribal. You need to make a set though, where</v>
+
+00:10:40.380 --> 00:11:04.050
+<v Erik Lauer>if if I'm drafting zombies, someone who's not drafting the zombies deck will still want some of my cards. Not just that, everyone just goes down their own lake. And so that's why part of the reason there's a flashback deck is the zombies have the self milling. The self milling plays into the flashback kind of. Everyone has all the cards, have multiple people who want them for different reasons.</v>
+
+00:11:05.530 --> 00:11:05.920
+<v Erik Lauer>And</v>
+
+00:11:07.330 --> 00:11:17.140
+<v Erik Lauer>so, so that was so it was interesting to see how different people we had a we had two creative people on the team who worked on</v>
+
+00:11:18.630 --> 00:11:20.560
+<v Erik Lauer>spirits and vampires</v>
+
+00:11:21.260 --> 00:11:27.950
+<v Erik Lauer>and of course werewolves. Their mechanic was built in and zombies had scab</v>
+
+00:11:28.580 --> 00:11:30.020
+<v Erik Lauer>and humans</v>
+
+00:11:30.720 --> 00:11:39.310
+<v Erik Lauer>tied into spirits. So we we tied together the tribes a little bit more mechanically into what the cards look like, what they what they would be doing.</v>
+
+00:11:39.360 --> 00:11:42.510
+<v Mark Rosewater>So one of the biggest changes you made, we talk a little bit about the vampires.</v>
+
+00:11:43.220 --> 00:11:48.850
+<v Erik Lauer>Yeah, so I think the vampires were always supposed to be</v>
+
+00:11:49.780 --> 00:11:51.550
+<v Erik Lauer>a kind of aggressive deck.</v>
+
+00:11:51.620 --> 00:11:54.510
+<v Mark Rosewater>Yes, they were supposed to be that, that, that. That was my intent.</v>
+
+00:11:54.960 --> 00:11:57.150
+<v Erik Lauer>That was the and what I noticed was</v>
+
+00:11:57.980 --> 00:12:25.770
+<v Erik Lauer>and so the thing with some of the designers thought, ohh, if you just put black and red cards together leans towards aggression. No and limited black and red. Typically you're high draft books are all removal cards. So if you're draft goes really well, the natural thing to do is to buy a lot of removal cards, which gives you fewer creatures. So then you just want your creatures to be threats that are hard to remove. So you get that a little bit of damage. You just remove something hit your opponent over for a few times in the game ends</v>
+
+00:12:26.820 --> 00:12:41.750
+<v Erik Lauer>and so but the idea was the vampires would be more aggressive and so Doug Byers very excellent combining flavor and mechanics. So I asked him to be the person who worked on the vampire tribe and figure out</v>
+
+00:12:42.540 --> 00:12:46.760
+<v Erik Lauer>what would be something that would feel like vampire but would</v>
+
+00:12:47.530 --> 00:12:58.580
+<v Erik Lauer>tell you, yes, I'm trying to focus more on reducing your life total than just attriting your board. And so that's where the idea that</v>
+
+00:13:00.090 --> 00:13:04.490
+<v Erik Lauer>from another creature dot, or when a creature dies, your opponent loses life came from Doug</v>
+
+00:13:06.850 --> 00:13:09.090
+<v Erik Lauer>because I thought they were this to me.</v>
+
+00:13:09.990 --> 00:13:18.270
+<v Erik Lauer>And werewolves are clearly the most important. Try He actually, a lot of them were important for different reasons. This was, I believe, the first time we were doing human tribal.</v>
+
+00:13:19.070 --> 00:13:21.140
+<v Mark Rosewater>Ohh yes it was first time doing human tribal.</v>
+
+00:13:21.330 --> 00:13:39.660
+<v Erik Lauer>So humans, my thought was we should focus on making sure humans is a constructed deck. There are a lot of human cards that exist in the past and they have no nothing to put them together. So we should make sure that that is you can use all your human guards and play this human. What's, what's going on, Mark?</v>
+
+00:13:39.960 --> 00:13:46.560
+<v Mark Rosewater>I just, it's, it's funny, like Once Upon a time human tribal was hard to do, and now human tribal is a lot easier to do.</v>
+
+00:13:48.130 --> 00:14:05.770
+<v Erik Lauer>Yes, so I thought by thought human tribal should mostly be constructed. Ohh well are you would blade in limited, but our efforts should be more focused to construct than for other tribes where wolves because they were contentious. I had this idea in draft of</v>
+
+00:14:07.170 --> 00:14:25.100
+<v Erik Lauer>I don't want werewolves to be the deck you draft because you're only focus is on winning the draft. I want the person who really loves the the mechanic and the flavor of it to draft the werewolves. The person who hates that stuff to not feel pressure to draft the werewolf. So that was the way of.</v>
+
+00:14:28.550 --> 00:14:29.450
+<v Mark Rosewater>That was the way.</v>
+
+00:14:33.200 --> 00:14:37.010
+<v Mark Rosewater>Ohh no. Although we lost Eric, we will get him back in a second.</v>
+
+00:14:39.190 --> 00:14:41.860
+<v Mark Rosewater>So the the one thing what we're waiting for. Eric, are you back?</v>
+
+00:14:43.710 --> 00:14:44.140
+<v Erik Lauer>AM.</v>
+
+00:14:44.150 --> 00:14:45.370
+<v Mark Rosewater>I yeah, you're back now,</v>
+
+00:14:46.170 --> 00:14:46.740
+<v Mark Rosewater>OK.</v>
+
+00:14:46.790 --> 00:15:06.230
+<v Erik Lauer>OK, so we're werewolves. What I was saying was some people love them, some people hate them. By way of dealing with that in limited is to make them not quite the strongest tribe. That way the people who love them blactually get to play them more often and the people who hate them rarely feel pressured to draft werewolves.</v>
+
+00:15:07.320 --> 00:15:28.510
+<v Erik Lauer>But then we had so many discussions and eventually Aaron just had had to take this cause I said it's too much I'm leading this that I can't deal with this discussion anymore. What do you do about the double faced cards during draft? Are you supposed to cover them up? Are you supposed to show them to people? Is just lazy fare rules where whatever you want to do, you do.</v>
+
+00:15:29.270 --> 00:15:30.140
+<v Erik Lauer>And</v>
+
+00:15:31.330 --> 00:15:39.420
+<v Erik Lauer>I like do whatever you wanna do, but it really is bothered the tournament Group A lot</v>
+
+00:15:40.120 --> 00:15:40.730
+<v Erik Lauer>that</v>
+
+00:15:41.440 --> 00:15:42.700
+<v Erik Lauer>play. It was it was</v>
+
+00:15:44.030 --> 00:15:54.510
+<v Erik Lauer>ideologically they don't like it. To me. It was a another sub game. Well, if you think it's good to reveal that you have aware wolf, go ahead and reveal it. And if you don't try and hide it. But they said no, no, no.</v>
+
+00:15:55.610 --> 00:16:20.370
+<v Erik Lauer>Then it depends on where you're sitting at the table, which is a fairpoint. And we can't have tournaments come down to where you sit in the table. So either everyone knows every card in every pack or you're obligated to keep it hidden. And to me, well, fine then I would rather show them then have a judge deal with penalizing someone who didn't sufficiently well hide their card. Yeah, though it's different for on digital.</v>
+
+00:16:22.780 --> 00:16:23.920
+<v Erik Lauer>So those were,</v>
+
+00:16:24.580 --> 00:16:29.380
+<v Erik Lauer>that was a lot of it. Then a lot of the rest was actually developing a lot of flashback cards</v>
+
+00:16:30.660 --> 00:16:31.540
+<v Erik Lauer>and</v>
+
+00:16:32.620 --> 00:16:43.950
+<v Erik Lauer>because so if you look at it, there's where flashback is the card advantage of the set, which was another discussion. Some of the designers did not seem flashback his car driving</v>
+
+00:16:44.720 --> 00:17:03.040
+<v Erik Lauer>to me. Flashback is you cast the spell, you draw a card. The card you draw is the one that's in your graveyard. Actually the reason you draw cards so you can play them later. You can play this later. It just happens to be in your graveyard not your hand. Which was a little abstract for some of the non developers on my team to say well</v>
+
+00:17:03.850 --> 00:17:10.600
+<v Erik Lauer>what drew a card but it's in my graveyard. Yes. The reason you draw a card is you can play it and it's in your graveyard.</v>
+
+00:17:12.640 --> 00:17:13.550
+<v Erik Lauer>So</v>
+
+00:17:14.800 --> 00:17:20.350
+<v Erik Lauer>I'm not sure that they're not. Is there anything else you want to talk about? That was what I know remember.</v>
+
+00:17:20.400 --> 00:17:44.880
+<v Mark Rosewater>Yeah, The thing about vampires that was interesting to me was it always was out. We wanted vampires to be the aggressive tribe, but we just didn't do a good job of making that true. Like one of the things about, you know, development, set design, play design, is a lot of times it's realizing things like understand what the vision is, but making it actually happen. Like we'd wanted vampires to be fast, but we hadn't made them fast. And you</v>
+
+00:17:44.950 --> 00:17:48.030
+<v Mark Rosewater>they did a really good job of figuring out, OK, how do I make that true?</v>
+
+00:17:48.790 --> 00:17:50.200
+<v Erik Lauer>Yes. So sometimes</v>
+
+00:17:51.110 --> 00:17:56.030
+<v Erik Lauer>I can watch a designers. Designers are having fun, the developers are not having fun.</v>
+
+00:17:56.980 --> 00:18:11.290
+<v Erik Lauer>And one thing I've noticed symptoms you gotta have to get the designers to play again and watch them and see why they're having fun. Sometimes it's not the the strongest line. The developers will always focus on the strongest line, even if it's not a particularly fun game.</v>
+
+00:18:12.090 --> 00:18:35.460
+<v Erik Lauer>So I think that in design it was working, but when developers were playing with the set, they were just killing everything. Insight was all they ever did with Black Red. So it was make their remove a little weaker, make the creatures a little more aggressive. At the flavorful creature dies, they lose life. To add to say, look at your opponent low and you finish them off with these things. But I think that's common.</v>
+
+00:18:35.830 --> 00:18:41.960
+<v Mark Rosewater>Ohh, yeah. So, so we've talked about, you talked a little bit about how you tweaked transform and</v>
+
+00:18:42.040 --> 00:18:50.100
+<v Mark Rosewater>the wearable mechanic and you talked about how you added an off color stuff for Flashback. Do you wanna talk about Morbid a little bit? What did you do with Morbid?</v>
+
+00:18:50.850 --> 00:18:59.150
+<v Erik Lauer>Ohh, well one more thing about transform. What I noticed was the number of transform cards led to</v>
+
+00:19:00.120 --> 00:19:12.770
+<v Erik Lauer>the rarities and the math not lining up, and Mark really didn't like it when I cut some cards to make the numbers line up. I think Mark thought I was just cutting cards to cut them. Would really? I was just making the algebra work out.</v>
+
+00:19:14.140 --> 00:19:15.120
+<v Erik Lauer>Remember this?</v>
+
+00:19:15.510 --> 00:19:22.340
+<v Mark Rosewater>I mean, I, I'm sure at the time it's like that's a good car. Why you cutting that card? It's a good card, but I.</v>
+
+00:19:23.310 --> 00:19:26.700
+<v Erik Lauer>Say which ones he thought were the best ones? Which were the same ones.</v>
+
+00:19:28.600 --> 00:19:30.510
+<v Erik Lauer>So, so morbid.</v>
+
+00:19:32.020 --> 00:19:33.400
+<v Erik Lauer>So in the end,</v>
+
+00:19:35.100 --> 00:19:38.930
+<v Erik Lauer>I don't remember changing. I remember talking about which colors should do morbid.</v>
+
+00:19:39.060 --> 00:19:39.630
+<v Mark Rosewater>Hmm.</v>
+
+00:19:39.970 --> 00:19:44.130
+<v Erik Lauer>I don't remember a large changes to it wasn't always of a creature died you get a reward.</v>
+
+00:19:44.180 --> 00:19:57.270
+<v Mark Rosewater>Yeah, yeah, I'm just, I'm just wondering, I mean, we're going through mechanics. I'm like, I'm trying to remember what else you changed. Like one of my memories of this whole set was I was very happy with the design, but I felt like you did a really good job of just taking the vision and making it better.</v>
+
+00:19:59.480 --> 00:20:06.310
+<v Erik Lauer>Yeah, I thought Morbid worked a lot of the development well, so some of it was just figuring out where.</v>
+
+00:20:08.330 --> 00:20:17.550
+<v Erik Lauer>Where the sets, the ideas were good, the execution didn't always work. Yeah, right. I think, let's think the biggest one in terms of limited was just saying</v>
+
+00:20:18.750 --> 00:20:49.060
+<v Erik Lauer>I can only my scabs only eat creatures for my graveyard, not yours. Therefore, we need to put a bunch of self milling on the creatures to make that work, which played into a loopy flashback deck, which then you're loopy flashback decks has creatures in it. So cards that count your creatures. So it was gonna be blue-green, but that you would put spider spawning in and which was topped down. And then it was, oh, we can stretch this out into a three color deck. There were really three color decks in the design handoff,</v>
+
+00:20:49.200 --> 00:21:07.510
+<v Erik Lauer>but there was a blue, red black flashback deck and a black, red, green spider spawning deck that we made during development. Just to add a little bit. I like adding a little bit of three color, though usually I do it with green in particular because green of course can fix the colors and make it all work.</v>
+
+00:21:09.010 --> 00:21:21.660
+<v Erik Lauer>But I don't think there was that much change. There was a we had a refinement. Would find the art came back because it's a very flavorful set. So then we had a pass of just making little tweaks</v>
+
+00:21:23.770 --> 00:21:32.180
+<v Erik Lauer>and I think we one of the mistakes in Limited, which we called the Invisible Man was the Invisible Stalker in the end. Yeah.</v>
+
+00:21:32.930 --> 00:21:38.560
+<v Erik Lauer>So a couple of mistakes in this at that. And there's a lifeline equipment when it's equipped to humans.</v>
+
+00:21:40.180 --> 00:21:43.110
+<v Erik Lauer>Most of the mistakes actually are.</v>
+
+00:21:43.970 --> 00:21:46.730
+<v Erik Lauer>We were trying really hard to tie into the flavor</v>
+
+00:21:47.350 --> 00:21:56.080
+<v Erik Lauer>and going a little too far with the power and some of those cards, although the main one was completely tangential to this. There was a</v>
+
+00:21:56.800 --> 00:21:58.760
+<v Erik Lauer>Pro Tour player card,</v>
+
+00:21:59.530 --> 00:22:02.280
+<v Erik Lauer>which is might be the most famous card from the whole set.</v>
+
+00:22:02.940 --> 00:22:12.210
+<v Erik Lauer>We just snap Caster Mage. That was kind of tangential to the whole thing. Yeah, originally that card was going to be a land that was also a counterspell.</v>
+
+00:22:13.140 --> 00:22:27.100
+<v Erik Lauer>And instead of land, it's a counterspell. If that's the environment is you just text with tons of counter spells is the opportunity cost is too low. It's like, ohh, I don't have enough lands. I'll just play this counterspell. It's a land this game,</v>
+
+00:22:27.780 --> 00:22:31.300
+<v Erik Lauer>umm, just let you squeeze more counterspells into your deck. So</v>
+
+00:22:32.740 --> 00:22:52.020
+<v Erik Lauer>Zach Hill had not let any sense yet. So I made a classic mistake. I said you just make this one card and I'll trust you, not realizing the psychology of this situation where if you give someone just one card, it's probably not going to be at the appropriate power level. They're probably gonna push it too far</v>
+
+00:22:52.690 --> 00:22:57.380
+<v Erik Lauer>and never checked. Just like, OK, Zach made a card, let's throw it in.</v>
+
+00:22:58.810 --> 00:23:01.770
+<v Erik Lauer>Yep. And so there was that and</v>
+
+00:23:02.460 --> 00:23:03.950
+<v Erik Lauer>OHH and the card.</v>
+
+00:23:04.900 --> 00:23:09.710
+<v Erik Lauer>They killed me the game which I lost on turn before I got my fifth turn.</v>
+
+00:23:11.330 --> 00:23:13.460
+<v Erik Lauer>Ohh boy the name is not coming to me.</v>
+
+00:23:16.360 --> 00:23:17.490
+<v Erik Lauer>It was the 1 based on the.</v>
+
+00:23:17.500 --> 00:23:22.530
+<v Mark Rosewater>Fly. Ohh yes it was. What's the name of that one?</v>
+
+00:23:25.000 --> 00:23:26.710
+<v Mark Rosewater>It's a the common blue card.</v>
+
+00:23:28.350 --> 00:23:30.320
+<v Mark Rosewater>Uh, there were secrets.</v>
+
+00:23:30.810 --> 00:23:44.160
+<v Erik Lauer>Delver of Secrets, yes. Yeah, it actually. That was the card actually that killed me the first game ever played. My opponent casts a turn 1 Delver of Secrets and flipped it on his second upkeep so that by itself did 9 damage.</v>
+
+00:23:46.120 --> 00:24:01.080
+<v Erik Lauer>But interestingly Delver Secrets when it was handed off from design to development flipped on creatures, not instants and sorceries. Well why would the blue card flip that way? And Mark said, well, I really like the the the fly,</v>
+
+00:24:01.720 --> 00:24:02.270
+<v Erik Lauer>but</v>
+
+00:24:03.590 --> 00:24:07.720
+<v Erik Lauer>I'm worried if it's sorceries it won't see play. That said, don't worry.</v>
+
+00:24:10.820 --> 00:24:15.000
+<v Erik Lauer>So that's where legacy All-Star Delver of Secrets came.</v>
+
+00:24:15.010 --> 00:24:28.140
+<v Mark Rosewater>From yeah, it's funny that I I base it on the percentages of of you being able to flip it. That's why did creature just so it flip more often. But you were right, that flavor was much better being a spell. I just was worried that I did a spell. It wouldn't happen, but it did.</v>
+
+00:24:29.800 --> 00:24:39.570
+<v Erik Lauer>So it's a limited card, you might say, well, you only have 15 creatures and technically 14 creatures out of 39. If you have one Delver of Secrets in your deck, that's on the table yeah.</v>
+
+00:24:40.620 --> 00:24:58.130
+<v Erik Lauer>So so in that sense, yes, you have all these lands and all these creatures, so you can't possibly have many instant sorceries, but it is a constructed card that to build around, which tells you to load your deck up with those yeah, Order Blade and Legacy, where Brainstorm just is 4 right off the bat and probably force of will also.</v>
+
+00:24:58.640 --> 00:25:10.610
+<v Mark Rosewater>That's true. So you have what other where I'm not super far away from my desk, so we have a another way 5 minutes. What are your favorite stories of making of making</v>
+
+00:25:10.690 --> 00:25:11.240
+<v Mark Rosewater>industrial?</v>
+
+00:25:12.750 --> 00:25:14.380
+<v Erik Lauer>My favorite stories?</v>
+
+00:25:14.570 --> 00:25:20.990
+<v Mark Rosewater>Yeah, give us you have a memory of industry, you remember of some, I don't know when we think back to industry, what are you most remember?</v>
+
+00:25:22.640 --> 00:25:31.290
+<v Erik Lauer>What I most remember isn't about industry, it's about the situation in R&amp;D where I was the only one who would let us set so.</v>
+
+00:25:31.860 --> 00:25:42.720
+<v Mark Rosewater>So, so by the way, let's tell that you kind of did the setup to there was a lot of people unhappy with the double faced cards. Do you remember? I remember the resolution. Remember the resolution of the story.</v>
+
+00:25:44.230 --> 00:25:44.660
+<v Erik Lauer>Well.</v>
+
+00:25:46.370 --> 00:25:48.210
+<v Mark Rosewater>What happened? How did they end up in this act?</v>
+
+00:25:48.840 --> 00:25:58.710
+<v Erik Lauer>Erin, just what I remember mostly was Aaron was just told people if they doubted that we should have double faced cards to go to him instead of me.</v>
+
+00:25:59.690 --> 00:26:01.920
+<v Mark Rosewater>Yeah, so. So what happened eventually?</v>
+
+00:26:02.600 --> 00:26:24.070
+<v Mark Rosewater>What? So here, here's the story as I remember it is you were very flustered just because everybody, I mean, a bunch of people were going to you like emphatically, this can't happen. You came to me. I said, no, Eric, it's the right thing to do, we should do it. And you were getting very flustered because so many people were just yelling at you. And so I went to Aaron and I said, Aaron, look,</v>
+
+00:26:25.120 --> 00:26:41.790
+<v Mark Rosewater>this should happen. It's the right thing to do. It plays well. And please, you have to help Eric because this is driving him Batty cause he just wants to make a set and people won't shut up about don't do this. And Aaron just put his foot down is what happened. Aaron just said we're doing this. No more arguments. We're doing this.</v>
+
+00:26:43.810 --> 00:26:44.810
+<v Mark Rosewater>Do you remember that?</v>
+
+00:26:45.280 --> 00:26:48.650
+<v Erik Lauer>I missed I missed this story because the call dropped.</v>
+
+00:26:48.700 --> 00:26:55.600
+<v Mark Rosewater>Ohh, sorry. So, you know, I'm just explaining how how Aaron basically put his foot down the way it ended is Aaron just said we're doing this, no more arguments. We're doing this.</v>
+
+00:26:57.330 --> 00:26:59.720
+<v Erik Lauer>Yes, that was very helpful.</v>
+
+00:26:59.790 --> 00:27:01.920
+<v Mark Rosewater>Yes, I you thought I.</v>
+
+00:27:01.930 --> 00:27:05.380
+<v Erik Lauer>Was I wanted to cut it, I just wanted the arguments to go away.</v>
+
+00:27:05.430 --> 00:27:23.920
+<v Mark Rosewater>Ohh, no, I mean, I, I think at the time you were just very flustered. I, I was just like, it should be in the sad and I, I, I was afraid you were going to cut it. I'm like, look, it really should be sad and, and you seem to want to keep it in the sad. It was just, you know, you were getting flushed by the fact everyone was yelling at you, but so.</v>
+
+00:27:24.310 --> 00:27:27.240
+<v Erik Lauer>I never made any moves or explored removing it</v>
+
+00:27:27.310 --> 00:27:28.210
+<v Erik Lauer>from the set.</v>
+
+00:27:28.390 --> 00:27:28.670
+<v Mark Rosewater>Yeah.</v>
+
+00:27:29.860 --> 00:27:30.840
+<v Erik Lauer>I did have to</v>
+
+00:27:31.540 --> 00:27:32.710
+<v Erik Lauer>tell A-Team member.</v>
+
+00:27:32.720 --> 00:27:33.090
+<v Mark Rosewater>Just.</v>
+
+00:27:33.140 --> 00:27:36.330
+<v Erik Lauer>You can't bring this up anymore. You just have to just.</v>
+
+00:27:38.100 --> 00:28:06.830
+<v Mark Rosewater>I it is funny. So the guy that now like one of the guys in charge of magic, a guy named Ken Troupe, who was really, really against him at the time, after the set came out, Ken came up to me and apologized. I don't know if he apologized to you. He apologized to me and he said I was, I was, I really didn't think was the right thing to do. I thought we were doing the wrong thing. And now the sets come out and I see the reaction. I see the audience. He goes, man, oh man, you were correct. I'm so sorry</v>
+
+00:28:07.160 --> 00:28:08.330
+<v Mark Rosewater>you. You did the right thing.</v>
+
+00:28:09.860 --> 00:28:10.460
+<v Mark Rosewater>So</v>
+
+00:28:11.500 --> 00:28:19.850
+<v Mark Rosewater>alright, that meant a lot to me. I mean, I mean, cause people oftentimes will argue with things. It's not often that they come back later and go, I was wrong, I'm sorry. That doesn't happen all that often.</v>
+
+00:28:21.290 --> 00:28:22.820
+<v Erik Lauer>All interesting.</v>
+
+00:28:22.910 --> 00:28:23.480
+<v Mark Rosewater>So.</v>
+
+00:28:24.690 --> 00:28:32.300
+<v Erik Lauer>I don't know, because normally what I disagree with you, I go after I, I change it to what I want. So I I don't have any stories like that with you.</v>
+
+00:28:32.470 --> 00:28:39.210
+<v Mark Rosewater>Well, I mean, one of the things that's important, but kind of the relationship between between you and I is</v>
+
+00:28:40.440 --> 00:29:09.650
+<v Mark Rosewater>I make something or I or my team, whatever, make something and we have a vision for it. And hey, we want to pass it along to you guys and you and your team make the best that you can. And I respect that things have to change. And so most of the time it's like, oh, OK, that makes it better. And every once in a while, but I think something really important, I'll talk to you about it. But I mean, you, you listen to me when I say something's important and, and I'm very respectful of if you want to change something, I think it makes it better. I'm, you know, I'm very respectful of you guys do need to change things. And so</v>
+
+00:29:10.360 --> 00:29:19.760
+<v Mark Rosewater>you and I have a pretty good barely, I mean you and I don't fight about much because when something matters, I bring it up and I don't do that often. So you listen to me when I do it, and I don't know actually we have a good report.</v>
+
+00:29:20.190 --> 00:29:27.370
+<v Erik Lauer>I just don't remember really much of this thing happening where we're like, you really wanted something and I cut it. I just don't remember.</v>
+
+00:29:27.380 --> 00:29:33.040
+<v Mark Rosewater>That no, no, I mean usually if I say it's important, you keep it so it doesn't and I think.</v>
+
+00:29:33.290 --> 00:29:40.350
+<v Erik Lauer>The biggest debate we had actually was in Khans over morph, where it wasn’t, “Is this cool or not?”</v>
+
+00:29:40.420 --> 00:29:45.420
+<v Erik Lauer>From my perspective, it was, “Should we have 6 mechanics or five mechanics?”</v>
+
+00:29:46.270 --> 00:30:03.960
+<v Mark Rosewater>Right, right. I mean a little off topic for today. The problem you run into is I built the whole set around morph and then we added in the wedge thing that came later and more morphs. So kind of like in the center of everything, which is hard to take out. And you were correct, it should have 5 mechanics, not 6. But the way you got built, there was no way to take more out of the time we needed to take it out.</v>
+
+00:30:04.030 --> 00:30:16.140
+<v Erik Lauer>Right. But that's the only thing that occurs to me where I really was like, I don't know, like I'll do it, but but it doesn't seem, it doesn't seem correct. That was the only one that comes to my mind where it wasn't like Morph</v>
+
+00:30:16.210 --> 00:30:22.600
+<v Erik Lauer>bad there even. And that's my only example. Yeah, which is like seems like unnecessary complication. So I don't really</v>
+
+00:30:23.320 --> 00:30:32.550
+<v Erik Lauer>I I actually really like the double faced cards the whole time other than they were put together with Scotch tape and it cut my hand one.</v>
+
+00:30:32.560 --> 00:30:33.170
+<v Mark Rosewater>Ohh yeah.</v>
+
+00:30:33.220 --> 00:30:35.090
+<v Erik Lauer>That was my one complaint about.</v>
+
+00:30:35.100 --> 00:30:45.770
+<v Mark Rosewater>It maybe I should explain this to the audience. Literally what we did is we would print up the cards, we have stickers and they would just tape the double. The double date cards are just cards taped together so that it was actually double sided.</v>
+
+00:30:46.000 --> 00:30:52.970
+<v Erik Lauer>Right. So after I cut, I cut the bridge of my hand between my thumb and my index finger on one of my hands. Yeah, it was really painful.</v>
+
+00:30:53.230 --> 00:30:58.220
+<v Erik Lauer>And then Peter had an idea of just taking one card and stickering.</v>
+
+00:30:58.230 --> 00:31:00.580
+<v Mark Rosewater>Both sides, yes, that's that was the upgrade.</v>
+
+00:31:00.650 --> 00:31:07.650
+<v Erik Lauer>Let's we're by the cut your hand on the tapes thing. I like them from then on. That was my one time of really not liking.</v>
+
+00:31:08.680 --> 00:31:09.610
+<v Mark Rosewater>So so anyway.</v>
+
+00:31:09.620 --> 00:31:12.630
+<v Erik Lauer>But just that didn't apply to the real world, of course. You just.</v>
+
+00:31:13.690 --> 00:31:19.980
+<v Mark Rosewater>So anyway, Eric, I'm, I'm almost to work here. So do you have any final thoughts on on industrywide on original industrial?</v>
+
+00:31:21.670 --> 00:31:27.300
+<v Erik Lauer>Uh, I'm just have really fond memories of both making it in, playing with it, and</v>
+
+00:31:28.000 --> 00:31:30.590
+<v Erik Lauer>obviously a lot of other people do too because we made it again.</v>
+
+00:31:30.720 --> 00:31:40.830
+<v Mark Rosewater>Yeah, I mean, it's possible. People ask me what's the best set I ever made, and it's hard to pick. I've made so many sets, but like, one of the leading contenders is industry. Rod, I'm really happy. I thought industry turned out amazingly well.</v>
+
+00:31:41.890 --> 00:31:45.600
+<v Erik Lauer>Yeah, I agree. I don't, I don't have a favorite but that certainly high on my.</v>
+
+00:31:45.610 --> 00:31:57.920
+<v Mark Rosewater>List, I mean, it's I've made so many. I have so many sets I made. I have a bunch I like, but it is definitely one of my favorites. Like as far as the end result was this really, really good? It is one of the home runs in my mind of upsets that I did.</v>
+
+00:31:58.390 --> 00:32:01.430
+<v Erik Lauer>I feel confident I'd made the second most sets of anyone.</v>
+
+00:32:02.490 --> 00:32:06.640
+<v Mark Rosewater>That is quite possible. I do think you've taken taken.</v>
+
+00:32:06.650 --> 00:32:09.080
+<v Erik Lauer>That and I don't know who else there would be there.</v>
+
+00:32:09.090 --> 00:32:16.720
+<v Mark Rosewater>Was yeah, I I think, I think you, I think you do have, you're in the numbers. You ain't gonna catch up to me anytime soon, but you clearly have the number two slot.</v>
+
+00:32:17.070 --> 00:32:17.860
+<v Erik Lauer>Yes.</v>
+
+00:32:18.190 --> 00:32:30.420
+<v Mark Rosewater>OK, OK, well, thanks, Eric. So guys, I'm now at my desk, so we all know what that means. I mean, this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So, Eric, thank you so much for joining us today.</v>
+
+00:32:31.130 --> 00:32:32.460
+<v Erik Lauer>Thank you for the ride.</v>
+
+00:32:33.150 --> 00:32:35.990
+<v Mark Rosewater>And guys, I'll see all of you next time. Bye bye.</v>

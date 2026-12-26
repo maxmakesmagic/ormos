@@ -232,13 +232,11 @@ Until then, may you make unique fairy tales all your own.
 
 ##### #681: Math in Magic
 
-##### #681: Math in Magic
-
 36:14
 
 In this podcast, I talk about how *Magic* design involves a lot of math.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork681_mathinmagic_Juc57Y7D.mp3)
+[Listen and read the transcript](/podcasts/77c697df888a750a67a430d6712fdc81f115e36fcf9258557664e850d2b28d7d) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork681_mathinmagic_Juc57Y7D.mp3)
 
   
 
@@ -246,12 +244,10 @@ In this podcast, I talk about how *Magic* design involves a lot of math.
 
 ##### #682: Connecting Set & Story
 
-##### #682: Connecting Set & Story
-
 In this podcast, I talk about what we have to do in design to make sure that the set and story align.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork682_connectingsetandstory_mg3tTdsS.mp3)
+[Listen and read the transcript](/podcasts/c99669749fae26dc973a77bff63b69cc02f554ba73a7b869732e0ef672137f30) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork682_connectingsetandstory_mg3tTdsS.mp3)
 
-*   [**Episode 680**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork680_diversityingamedesign_KmD2eeUT.mp3) Diversity in Game Design
+*   [**Episode 680**](/podcasts/75cd288648016ba7ba76a30268217a0b8ad26dd001f21c41440bdd3603b55f7a) Diversity in Game Design · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork680_diversityingamedesign_KmD2eeUT.mp3)
 *   [**Episode 679**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork679_changingthecolorpie_Hd83Uds1.mp3) Changing the Color Pie
-*   [**Episode 678**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork678_smalltalkwithsarah_MDeow39D.mp3) Small Talk with Sarah
+*   [**Episode 678**](/podcasts/321c3597bd2eef2053f1d1823a26dfd3acfd971083ec8f74dc45d9f1ede47c56) Small Talk with Sarah · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork678_smalltalkwithsarah_MDeow39D.mp3)

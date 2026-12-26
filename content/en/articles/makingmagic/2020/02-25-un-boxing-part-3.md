@@ -210,13 +210,11 @@ Until then, may you have *Un-*, *Un-*, *Un-*, 'til your daddy takes the T-bird a
 
 ##### #715: Unsanctioned, Part 1
 
-##### #715: Unsanctioned, Part 1
-
 49:01
 
 This is part one of a two-part series on the design of *Unsanctioned*. In it, I walk through the designs of all sixteen of the new cards.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork715_undp1_m3jD9kOP.mp3)
+[Listen and read the transcript](/podcasts/6fa0a42ed76a65a59d1bcd5fdcac4d3c295b063cd93e190b95dcbbd76f07b732) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork715_undp1_m3jD9kOP.mp3)
 
   
 
@@ -224,14 +222,12 @@ This is part one of a two-part series on the design of *Unsanctioned*. In it, I 
 
 ##### #716: Unsanctioned, Part 2
 
-##### #716: Unsanctioned, Part 2
-
 44:06
 
 This is part two of a two-part series on the design of *Unsanctioned*. In it, I walk through the designs of all sixteen of the new cards.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork716_undp2_Md92HDus.mp3)
+[Listen and read the transcript](/podcasts/93ba375b87dd32bf7ad1acb063b3665998466223b6ac80c56ebbabdf2aa984c2) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork716_undp2_Md92HDus.mp3)
 
 *   [**Episode 714**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork714_redgreen_dJ1j3D0A.mp3) Red-Green
-*   [**Episode 713**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork713_h2hcommanderpart2_Ko12Djs9.mp3) Head-to-Head – Commander, Part 2
-*   [**Episode 712**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork712_thb_akDje92U.mp3) *Theros Beyond Death*
+*   [**Episode 713**](/podcasts/a4afe2a3074ab63e7535acb32a55139603060e73e3c19b0be6da2e08ff705d88) Head-to-Head – Commander, Part 2 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork713_h2hcommanderpart2_Ko12Djs9.mp3)
+*   [**Episode 712**](/podcasts/2c4963561bd5c8a1887a150165d75a6f7a1f2a15556e2425a7c206b504aa7f1d) *Theros Beyond Death* · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork712_thb_akDje92U.mp3)

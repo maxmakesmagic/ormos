@@ -240,13 +240,11 @@ Until then, may you have much fun exploring the ten realms of *Kaldheim*.
 
 ##### #801: Graham Stark
 
-##### #801: Graham Stark
-
 35:23
 
 In this podcast, I interview Graham Stark of Loading Ready Run. We talk about his and LRR's interactions with *Magic*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork801_grahamstark_Ksne732u.mp3)
+[Listen and read the transcript](/podcasts/6b0467fd3b2e5f98eeefb84c569d1c76b987ea1f00c1b86c504e07422e2227a6) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork801_grahamstark_Ksne732u.mp3)
 
   
 
@@ -254,14 +252,12 @@ In this podcast, I interview Graham Stark of Loading Ready Run. We talk about hi
 
 ##### #802: Kaldheim, Part 1
 
-##### #802: Kaldheim, Part 1
-
 31:31
 
 This is part one of a two-part series on the design of *Kaldheim*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork802_khmpart1_38Dye89s.mp3)
+[Listen and read the transcript](/podcasts/5a5d56577ba8147c8e434cdd6fe08c8514c7d4f369e9e72b24034bfc8cad487d) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork802_khmpart1_38Dye89s.mp3)
 
-*   [**Episode 800**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork800_charliecatino_Juwn837D.mp3) Charlie Catino
-*   [**Episode 799**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork799_planarchaoscolorshiftedcardspart2_Uj82uSso.mp3) Planar Chaos Colorshifted Cards, Part 2
-*   [**Episode 798**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork798_planarchaoscolorshiftedcardspart1_j37suAsd.mp3) *Planar Chaos* Colorshifted Cards, Part 1
+*   [**Episode 800**](/podcasts/e7c4857d65e9cb6e98b27b6c05df74a88803d09188bbc71d6d0d1357ad4fd9cf) Charlie Catino · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork800_charliecatino_Juwn837D.mp3)
+*   [**Episode 799**](/podcasts/a738444497c54f443d61e4fafd083b454abd08a8dca0fb050d998433b574cf5c) Planar Chaos Colorshifted Cards, Part 2 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork799_planarchaoscolorshiftedcardspart2_Uj82uSso.mp3)
+*   [**Episode 798**](/podcasts/73118c9c31e44026aefa013962e0581929bdda27b6aaf90815edb428e46dc313) *Planar Chaos* Colorshifted Cards, Part 1 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork798_planarchaoscolorshiftedcardspart1_j37suAsd.mp3)

@@ -206,11 +206,9 @@ Until then, may you play more *Modern Horizons 2* so you can come up with even m
 
 ##### #845: Modern Horizons with Mark Globus
 
-##### #845: Modern Horizons with Mark Globus
-
 I sit down with former R&D member Mark Globus to talk about the making of the original *Modern Horizons*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork845_mh1withmarkglobus_7Hey23ee.mp3)
+[Listen and read the transcript](/podcasts/bc510bd672987235c1bb6de1bf3c43715b1feb635f4e1c55527f8d972e8e603e) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork845_mh1withmarkglobus_7Hey23ee.mp3)
 
   
 
@@ -218,14 +216,12 @@ I sit down with former R&D member Mark Globus to talk about the making of the or
 
 ##### #846: Planeswalkers, Part 3
 
-##### #846: Planeswalkers, Part 3
-
 30:47
 
 This podcast is part three of a three-part series where I discuss every Planeswalker ever made into a planeswalker card.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork846_planeswalkerspart3_wnfy8sdy.mp3)
+[Listen and read the transcript](/podcasts/aaee3a4186c9f9b4b8b58973a963387f001809cafb524d51ca356332127b4715) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork846_planeswalkerspart3_wnfy8sdy.mp3)
 
-*   [**Episode 844**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork844_tmpstorypart2_3nYeh237.mp3) *Tempest* Story, Part 2
-*   [**Episode 843**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork843_tmpstorypart1_237dhwwe.mp3) *Tempest* Story, Part 1
-*   [**Episode 842**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork842_pwspart2_Jwu48HFd.mp3) Planeswalkers, Part 2
+*   [**Episode 844**](/podcasts/69de9f13ebd985cedb10c688f1dde0d9fc02bcfd3b15b5c6906d4ffb6215caf1) *Tempest* Story, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork844_tmpstorypart2_3nYeh237.mp3)
+*   [**Episode 843**](/podcasts/b5f298ae59a6207ce5ca84d126632e879c2ac1a754ab201f3e4d32048d535886) *Tempest* Story, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork843_tmpstorypart1_237dhwwe.mp3)
+*   [**Episode 842**](/podcasts/845cc12c951cb81f304b827d1c383e31974bd44a384b3ef87e518be20cc5e096) Planeswalkers, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork842_pwspart2_Jwu48HFd.mp3)

@@ -342,11 +342,9 @@ Until then, may you have fun making your own play stories with these cards to co
 
 ##### #907: NEO with Daniel Holt
 
-##### #907: NEO with Daniel Holt
-
 There's no one in R&D that's a bigger fan of Kamigawa than Daniel Holt. He worked on more *Kamigawa:* *Neon Dynasty* teams than any other person at Wizards, so I sat down with him to talk about how we made sure Kamigawa was well represented in the...
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork907_neowithdaniel_n23dnywe.mp3)
+[Listen and read the transcript](/podcasts/36735d45db83a014bb2e870aa55a2872786df4733ed887e364b0995c234b538e) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork907_neowithdaniel_n23dnywe.mp3)
 
   
 
@@ -354,12 +352,10 @@ There's no one in R&D that's a bigger fan of Kamigawa than Daniel Holt. He worke
 
 ##### #908: Gods
 
-##### #908: Gods
-
 I walk through the history of the God creature type and share stories about how we designed the different incarnations of them.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork908_gods_Mn237bsd.mp3)
+[Listen and read the transcript](/podcasts/f3a84b39ed52c82e272abe3f2b5c7972e8c49dae93dbc3f63a5efb6e39b4bf64) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork908_gods_Mn237bsd.mp3)
 
-*   [**Episode 906**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork906_randdvocabularypart5_nw7ndywe.mp3) R&D Vocabulary, Part 5
-*   [**Episode 905**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork905_necwithcorey_3Nq7bdty.mp3) *Kamigawa: Neon Dynasty* Commander
-*   [**Episode 904**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork904_neowithdave_nu237snb.mp3) NEO with Dave Humpherys
+*   [**Episode 906**](/podcasts/65d85848804ce34b7f6282b24958abd234d982df8617759c192f7fbed11f08d4) R&D Vocabulary, Part 5 · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork906_randdvocabularypart5_nw7ndywe.mp3)
+*   [**Episode 905**](/podcasts/fd08c4f8b1d256c63721f12be2693cf6d8841e47ea098a86b178064caab64292) *Kamigawa: Neon Dynasty* Commander · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork905_necwithcorey_3Nq7bdty.mp3)
+*   [**Episode 904**](/podcasts/9c30ae716ac6206706cdfb38ff00ed9ce59838cbe813c5d16a4af4ad9f36e3df) NEO with Dave Humpherys · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork904_neowithdave_nu237snb.mp3)

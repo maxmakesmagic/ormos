@@ -1,0 +1,316 @@
+WEBVTT
+
+00:00:01.290 --> 00:00:31.260
+<v Mark Rosewater>I'm pulling out of my driveway. No, I'm actually pulling out of my driveway. So we all know what this means. It's another episode of Drive to Work. OK, so today is the first day that I'm going back in the office. Now I'm not regularly back in the office yet. I'm just going in for a play test. The office did open a couple weeks ago, but sort of we're slowly transitioning back. Some people going in the office every day, some people aren't. I've been not going in the office everyday,</v>
+
+00:00:31.580 --> 00:01:01.210
+<v Mark Rosewater>but there's a place that's today. So I am in fact going into the office for the very first time. So I thought I could do an actual drive to work in which I'm driving to work. I know it's kind of a novel idea. So for today, I've actually been saving something like one of the things I was trying to do with my time at home. And I should stress by the way, today's that actual drive to work. I will have future drive to work that are still at home just because I'm mostly at home. But while I have the opportunity, I'm doing actual an actual drive, driving to work, drive to work.</v>
+
+00:01:01.990 --> 00:01:31.420
+<v Mark Rosewater>So I did some things at home that were herded in the car, like interviews and stuff. But there's a few things that I think works really well in the car that I didn't do during the pandemic. My ones at home. One of those is lessons learned. So lessons learned the series where I look at a set that I worked on and I talk about all the things I learned from working on that set. So usually it's a set that I let her collared. So last time we had done a lessons learned, I talked about war of the spark. So that means I'm</v>
+
+00:01:31.490 --> 00:01:33.110
+<v Mark Rosewater>how up to throne of Eldrine.</v>
+
+00:01:34.290 --> 00:02:03.740
+<v Mark Rosewater>So throne of Eldraine is a very interesting set in that I had the idea for a fairy tale sat long, long ago. In fact, after we did Lorwyn, I realized that like Lorwyn kind of like dipped its toe into a fairy tale set. It was built around a Celtic mythology, but but there was just like a little bit, you know, like fairies and giants and there's just a little bit of and the softer sort of feel. Laura when</v>
+
+00:02:03.850 --> 00:02:33.920
+<v Mark Rosewater>had a little bit of a storybook feel. Not it wasn't really top down fairy tales because it wasn't, but it was the kind of set that sort of showed what we could do. And in the shroud had been so successful that I I, I really was a big fan of genre top down stuff. And after horror, the next genres made a lot of sense to me was fairy tales. And the reason for that was fairy tales are,</v>
+
+00:02:35.030 --> 00:03:03.850
+<v Mark Rosewater>I mean, based in fantasy, right? You have Princess and princesses and kings and Queens and you have, you know, Dragons and fairies and magic And it it is really squarely in the fantasy genre. And so one of the things that magic does eat your best is things that are very adjacent to fantasy. Obviously, you know, we're stretching and stuff, but but fantasy genres are the easiest for us to do. And like I said, it's fairy tales were squarely there.</v>
+
+00:03:04.010 --> 00:03:33.950
+<v Mark Rosewater>So I've got the idea during Lorwyn that I wanted to do a fairy tale set, but it took, it took a long time. In fact, Laura would happen and I got the idea of fairy tales. And then In the Shroud happened and I really realized the power of top down like we had done obviously like Arabian Nights with top down, although it wasn't us inventing our own world. Kamigawa, Champions of Kamigawa was top down, but it had a lot of issues. And industrial was the first time we'd really done a top down that I think had been sort of</v>
+
+00:03:34.020 --> 00:04:03.920
+<v Mark Rosewater>that was that was our own thing. That was kind of a a a slam dunk success. And it was the first time we had really done genres as a top down. Yeah. You know, So anyway, I was very excited. I guess you could argue that Arabian Nights genre. But anyway, I was very excited for the idea, but it was not something that I could, I could convince anybody else they wanted. So the first lesson, which was interesting is the way that I ended up getting fairy tales into magic</v>
+
+00:04:04.040 --> 00:04:33.830
+<v Mark Rosewater>was actually not through the green light of a fairy tale set. The way it actually happened was they greenlit A Camelot set. And then I saw the opportunity. Basically what happened was they green light Camelot. And then I go to Aaron Forsythe, my boss, and I sort of said, Aaron, go Aaron, I don't think there's enough stuff in Camelot. Like I don't think Camelot can fill out a whole set. But you know, what's adjacent to Camelot, You know, Camelot in a lot of ways is just English fairy tales.</v>
+
+00:04:34.930 --> 00:05:04.600
+<v Mark Rosewater>And, and in fact, if you read sort of some of the, of the camel stuff, they're even like crossovers with like Jack and the Giant. Like there are in some ways a lot of the camel stuff is sort of the English version of fairy tales, their version of fairy tales. And I'm like, look, it the overlap. Like in order for fairy tales to work, we need kingdoms and kings and Queens. You know, we need, we need the things that show up in Camelot. It makes sense. So the way I originally got the fairy tales into it</v>
+
+00:05:04.750 --> 00:05:13.010
+<v Mark Rosewater>was sort of like sneaking it on. Just not sneaking it, but combining with something else. And there was a very important lesson there, which is</v>
+
+00:05:15.210 --> 00:05:40.900
+<v Mark Rosewater>one of the things when you want to do something from a design, from you know, design standpoint, if at first you don't succeed, really the idea is don't keep trying the same thing. Approach it from different ways. So the idea there was OK, I tried to get a fairy tales at me, didn't I was unsuccessful multiple times. But when I saw an opportunity to say, OK, well, what if I can combine it with something that people are happier with</v>
+
+00:05:42.300 --> 00:05:45.580
+<v Mark Rosewater>that. And that was a really important lesson, is that</v>
+
+00:05:47.380 --> 00:06:08.390
+<v Mark Rosewater>if you want people to do something that they're not, you know, at first blush they're not excited by what you want to do is find something they are excited by and join it with that. Because if if the core core idea is not something you sort of can get traction on, you need to do something else to sort of get traction. And that was the real important lesson there was</v>
+
+00:06:11.060 --> 00:06:15.240
+<v Mark Rosewater>using something like the the the big lesson I think for me was</v>
+
+00:06:16.560 --> 00:06:17.210
+<v Mark Rosewater>that</v>
+
+00:06:18.850 --> 00:06:37.920
+<v Mark Rosewater>I really was successful when I didn't approach it from a place that was something that I that had no traction. I pushed her place that had tractions like you like this. Hey, let me explain how the thing I want to do enhances the thing you want to do. And that was a really important lesson of understanding of,</v>
+
+00:06:39.420 --> 00:07:10.530
+<v Mark Rosewater>you know, I think sometimes you get a you get an idea that you really want, but it it doesn't, people really aren't getting it or aren't it just not connecting to them. And so it's important. And this is a really good skill in life, but a good skill in in Magic design is sort of figuring out when you can take things that people do have excitement for and maybe combine it with some stuff that you have excitement for. OK. The second big lesson of Throne of Eldraine, interestingly, was about the Camelot part. So when we made the SAT,</v>
+
+00:07:10.710 --> 00:07:27.740
+<v Mark Rosewater>the original idea was half was gonna be Camelot and half was gonna be fairy tales. That that was the idea. But as we started working on fairy tales, a non fairy tale, sorry on the Camelot part, I ran into a couple of problems. So first is that Camelot just isn't that well known.</v>
+
+00:07:28.470 --> 00:07:58.300
+<v Mark Rosewater>Um, for example, there's a character in the Camelot called the green knight factors the movie. They either, I'm not sure whether the movies come out yet or is coming out soon, but they're making a movie of the green night. The green knight is a pretty big character if you know the story of Camelot 3 nights decently. I mean, it's, it's a pretty, I mean, I don't know major, but it's, it's a well known character from that. So we had made a character of the Green Knight and we showed it around and nobody got it because very few people knew</v>
+
+00:07:58.410 --> 00:08:06.370
+<v Mark Rosewater>the story of the Green Knight. And what we found was as we did more sort of research at Wizards, is that</v>
+
+00:08:07.850 --> 00:08:24.410
+<v Mark Rosewater>you need it. You need to sort of understand what your audience doesn't doesn't know. So let me talk a little bit about resonance. This is important thing when you're doing top down. The reason that top down kind of works is the audience has some knowledge of the thing you're doing</v>
+
+00:08:25.160 --> 00:08:54.520
+<v Mark Rosewater>now. It's not that you can't do top down or something people don't know, but you're sort of you have to, you have to treat it like it's a brand new thing, even though it's existing on something. But when you're trying to do sort of more resonant stuff, you're like a lot of what top down is, is top down is saying, I want to tap into the emotional excitement that the audience already has for something else that has kind of the secret sauce of residence, right? Is you see something and the audience</v>
+
+00:08:55.120 --> 00:08:59.470
+<v Mark Rosewater>walks into his expectations already because it's something that they have experienced with.</v>
+
+00:09:00.210 --> 00:09:16.710
+<v Mark Rosewater>So when you're doing top down design, you wanna make sure that your audience has some understanding of what it is. Now I, I will stress this again, it is possible to do design of things people don't know, but then you're not really doing top down design. You're sort of doing,</v>
+
+00:09:18.240 --> 00:09:44.360
+<v Mark Rosewater>you're sort of doing design that I mean, you have to treat a non resident top down design kind of not like a top down design. When you do a top down design, you get to lean into things. You get to not say things, you get to connect things that normally don't make sense because the flavor ties them together. But when the thing isn't resonant, you don't get that. And so you, you, you have to treat it like a non resident car, like a non top down car.</v>
+
+00:09:45.820 --> 00:09:47.730
+<v Mark Rosewater>What I found with Camelot was</v>
+
+00:09:49.250 --> 00:09:54.560
+<v Mark Rosewater>there is a lot in Camelot that that hold on a second. Let me take a second water.</v>
+
+00:09:58.390 --> 00:09:59.350
+<v Mark Rosewater>When you're doing</v>
+
+00:10:00.730 --> 00:10:08.170
+<v Mark Rosewater>top down, you gotta figure out what the audience doesn't know. Camelot, there's a lot they didn't know. I mean, there, there was some stuff like for example,</v>
+
+00:10:09.630 --> 00:10:39.470
+<v Mark Rosewater>there are two different swords in Camelot. There's the sword in the stone. It's what Arthur pulls out of the stone to prove that he's king of Arthur. And then there's Excalibur, which was given to Arthur. I think a lot of people think the sword in the stone is Excalibur, but it's not. From a storytelling standpoint, it should be like the fact that Arthur is two different swords in his life that are important. It's weird, but it is how the story is told. But what we found was like the audience, like it was weird to make two swords</v>
+
+00:10:39.540 --> 00:10:41.300
+<v Mark Rosewater>and the audience thought there was one sword.</v>
+
+00:10:44.460 --> 00:10:49.900
+<v Mark Rosewater>The things like that, like a lot of a lot of top down design is</v>
+
+00:10:51.140 --> 00:10:53.190
+<v Mark Rosewater>figuring out how</v>
+
+00:10:54.500 --> 00:11:24.740
+<v Mark Rosewater>how to create something that you couldn't create without that knowledge that that. So that is a big difference between a top down design and sort of a normal bottom up design. Normally when you make a design that's not top down, all the component pieces have to hold together by themselves, mean in a vacuum, they have to make sense. Someone has to look at the card and go I see why these things are together. When you do top down, one of the things that you get to do is you get to say thing anything B that don't normally make</v>
+
+00:11:24.810 --> 00:11:29.600
+<v Mark Rosewater>any sense together, make sense together because the flavor ties them together.</v>
+
+00:11:30.390 --> 00:12:00.450
+<v Mark Rosewater>And so when you're making top down, you get to lean into that. And one of the cool things about top down is you can make cards that you kind of can't make in a vacuum, cards that would wouldn't sort of hold together, that wouldn't be aesthetic. Because if you make a card with thing A and thing B and think anything be of nothing to do with each other, the artist goes wishing everything B. Now we have a very good creative team. A lot of time the creative team does such a good job of concept in the card that they find the proper flavor to make them connect.</v>
+
+00:12:00.580 --> 00:12:32.130
+<v Mark Rosewater>Um, but normally when you're making a card and you're not making a top down card, you try hard not to make the disconnects. We occasionally have to do it for mechanical reasons, like the card needs to have two functions. They don't make a lot of sense together, but that is the minority. We don't do that very often. Normally when you're making cars, you want to make some cookies together. So when you're doing top down, one of the freedoms of top down is that you get to do things that normally you couldn't make that That's like one of the things as head designer, I always have to think about is, look, I want to make sure that we're maximizing</v>
+
+00:12:32.610 --> 00:13:04.350
+<v Mark Rosewater>card design. And so whenever we can do something in the set that we couldn't do another set, I would rather do those things there first, because if any that can do a card, well, let's wait until it makes sense in the right set. But if only this set can do a card, let's do it in this set. Let's make use of that. So anyway, one of the big lessons of Camelot. Well, there a couple lessons. Number one is it wasn't as resonant as I thought. You know, and once again, when you do top down, there's there's two types of things. There is direct, like we're referencing an actual</v>
+
+00:13:04.450 --> 00:13:33.480
+<v Mark Rosewater>or a reference an actual character. And then there is a sort of general like ohh, we're referencing Knights in general. And then you can play maybe into a little historical things or you can play into pop culture tropes or whatever. But we've we struggled a bit with Camelot. It was not one one of the reasons, for example, that we tied all the monocolor structure into Camelot. The reason that the courts and Adamant and all the sort of monocolor play was tied was</v>
+
+00:13:34.150 --> 00:14:04.880
+<v Mark Rosewater>it was like the most compelling thing about Camelot was that we could use the courts, that they had a bridging system to tie things together. That would make sense for some bottom up design, like, oh, it's a core. All the cords have a similar element to them. We can mirror the courts, we can cycle the courts. We can do things that use the courts as a bridging system to make what's more traditional top or bottom up design. So a lot of Camelot was done bottom up, not top down. There was some top down, there was Excalibur,</v>
+
+00:14:04.970 --> 00:14:35.300
+<v Mark Rosewater>our version of caliber. There was a lady in the lake. I mean, we did some of that, but it wasn't, it was not nearly as deep. And and so one of the interesting things is you need to do research when you're doing sets, not just so you understand the source material, which is important, but also that you understand how the audience knows the source material because how you treat the source material has a lot to do with whether or not it's resident or not. It's not that you can't use non resident material. You tend to use it at higher rarities and you tend to build the cards</v>
+
+00:14:35.380 --> 00:14:36.850
+<v Mark Rosewater>if they work top down</v>
+
+00:14:38.760 --> 00:14:55.050
+<v Mark Rosewater>or you have to lean. I mean sometimes you can do what we call it deep cuts mean top down. That is a little more narrow and what you do with it is you make the audience. You kind of make it self-explanatory. 100 handed 1 is a good example from Pharaohs.</v>
+
+00:14:56.500 --> 00:14:58.440
+<v Mark Rosewater>It's called the 100 handed 1 and it can block</v>
+
+00:14:59.980 --> 00:15:30.840
+<v Mark Rosewater>99. You know, it can block up to 99 features. I think her up up up to 100 features, 90 other features. And The thing is, if you don't know the 100 handed one is well, the name says it has 100 hands. OK, welcome back 100 things like that in a vacuum makes sense If you actually have mythology. The hunter hand is something, but it's sort of like we made it such that it's a deep cut that exists for the audience knows it, but there was enough surface material that you OK, you kind of understand even though you don't know the source material itself. It it makes sense. So when you're doing non resident</v>
+
+00:15:30.910 --> 00:15:47.430
+<v Mark Rosewater>things, you either have to design them as they're completely non top down, or you have to make the top down self-explanatory enough that people who don't know it get it if you will. And that is tricky. That's not easy to do. The other thing we learned by doing the Camelot part is</v>
+
+00:15:49.060 --> 00:16:19.610
+<v Mark Rosewater>one of the challenges of doing something that in some level we've leaned on so much already. For example, the idea of Knights and chivalry, like like all the stuff that Camelots are entered into the pop culture lexicon, if you will, magics tapped into a lot. You know, Dominaria uses a lot of that tropes. Alara uses a lot of that tropes. You know, we, we've gone to worlds that have said, you know what? We're already pretty influenced by Camelot.</v>
+
+00:16:19.840 --> 00:16:49.740
+<v Mark Rosewater>So one of the problems when we started doing Camelot stuff is it kind of melted into the background because the audience was already familiar with it as kind of general magic noise, if you will. So for one of the classic stories I always tell is we did a play test and I always talked to the people have to play to get notes to see what they. And so I talked to somebody who hadn't seen the set before. It's the first time they've ever seen the set for this play test and they have made</v>
+
+00:16:49.850 --> 00:17:20.070
+<v Mark Rosewater>goodnight tribal deck. They drafted a knight tribal deck. And so I said to them, what do you think of the set? They go, ohh, so fun. I love all the fairy tales. It's great. And I said to him, what do you think of the Camelot part of this act? And he's like, what are you talking about? Well, the Camelot part, what do you think of that? Because I have no idea what you're talking about. And he was playing a night tribal duck. Like he was playing as squarely in the Camelot theme as was possible. But the problem was the idea of Knights and</v>
+
+00:17:20.170 --> 00:17:35.990
+<v Mark Rosewater>and quests and all the trappings of the of of sort of the Knights of the Round table view. Well, magic is tapped in so much that it just it didn't read his new or different. It just read his magic as normal. And so that was another important lesson is</v>
+
+00:17:37.330 --> 00:18:07.260
+<v Mark Rosewater>like really when we first started in it, I actually thought it was going to be 5050 all the way that the set was going to be half this, half that. And what if, I mean, not that the site wasn't half half, I guess, but what I found was that the Camelot half. So if you ever heard me talk about the cake and the icing, the idea is that you're such the cake in your sets need icing. Cake is the kind of thing that is a cohesive structure of it, and icing is the exciting part that, you know, gets to focus.</v>
+
+00:18:07.490 --> 00:18:33.550
+<v Mark Rosewater>So we look at a cake. Look, a lot of the cake is cake. That's what holds the cake together is the cake. But the icing and the decorating is what gives it its pizzazz. I realized early on that Camelot really couldn't be icing. I mean, maybe a few key cards, maybe Excalibur, whatever, Ember Cleave, but very little of it could be icing. Most of Camelot was going to have to be cake. What I found with fairy Tales is some could be cake and some could be</v>
+
+00:18:34.620 --> 00:18:43.060
+<v Mark Rosewater>icing. So let me, let me, I'll get to that in a second. That was not the big lesson. But anyway, the big lesson of Camelot to me is understanding sort of</v>
+
+00:18:44.110 --> 00:18:46.950
+<v Mark Rosewater>how to use resonance, how to do top down. And</v>
+
+00:18:48.060 --> 00:18:53.600
+<v Mark Rosewater>did you have to research not just the source material, but the audience is familiarity with the source material?</v>
+
+00:18:54.470 --> 00:19:17.660
+<v Mark Rosewater>OK, next, let me get to my big lesson from understanding Fairdale. So when I went into fairy tales, I thought I was going to treat it a lot like I treat industrial or, or or the way we treated Theros was OK. There's a lot of stories people know. We know people are familiar with them. We'll do a lot of tropes that hit all the top time story stuff</v>
+
+00:19:18.750 --> 00:19:47.190
+<v Mark Rosewater>and somebody when I first thought was like, ohh, well, let's just write down the stories. Let's write down all the things into Magic cards and we'll make some of them into Magic cards. That's actually how we did the early design was we said, OK, we're doing Cinderella. What are all the things that are in Cinderella? That could be a card, you know, it could be glass slipper, it could be mean stepsister, it could mean stroke of midnight, it could mean it fits, you know, like there's what every possible things we can do. And one of the things about the fairy tale stories that we found like kind of the opposite.</v>
+
+00:19:47.950 --> 00:19:48.940
+<v Mark Rosewater>We had an interesting</v>
+
+00:19:50.240 --> 00:20:20.750
+<v Mark Rosewater>the Camelot stories what I discovered was they were far less known than I thought they were and the fairy tales. What I thought if they were even more familiar than I thought and I thought they were pretty familiar. What we found is there's just beats that go to the story they and I use this that before, but it's an important staff that really cemented my head. If you are an American for I know not American listeners, but the stats based on Americans for Americans when they die they will have seen.</v>
+
+00:20:21.030 --> 00:20:28.840
+<v Mark Rosewater>On average, 10 movies with the plot of Cinderella. 10 movies in which it's Cinderella</v>
+
+00:20:30.320 --> 00:20:41.310
+<v Mark Rosewater>and there's actually a site you can look up that just lists every Cinderella movie and I and I've seen 14. So I'm above average and I'm sure we'll see some more before having kids. By the way, way, up your Cinderella movies.</v>
+
+00:20:42.860 --> 00:20:56.300
+<v Mark Rosewater>But anyway, one of the things I realized was how familiar it was. There's so like in a lot of ways, for example, we do Greek mythology, you know, let's say we're doing the story of Icarus, for example,</v>
+
+00:20:57.010 --> 00:21:27.720
+<v Mark Rosewater>Mostly what people know is he put on wings, melted in the sun, filters down. Like that's that, that's about all they know. They don't know. Most people don't know that the, the, the little details of the story of Icarus. They, they, they know the highlights of it. But when you get to fairy tales, people actually know, like you could do stroke of midnight as a car and people get that people understand stroke of midnight. That is, you know, that is a fine point of the story, but it is something people know and that there, there was a higher percentage of people knowing that stuff. The thing I didn't realize</v>
+
+00:21:27.790 --> 00:21:35.770
+<v Mark Rosewater>until I started working with that is one of the things about fairy tales when we sort of study fairy tales is that</v>
+
+00:21:37.370 --> 00:22:07.230
+<v Mark Rosewater>a lot of fairy tales are taking the same component pieces and just telling a slightly different story. So there is a lot of in fairy tales, for example, there's a lot of borrowing from other stories. The class example I'll give is the glass coffin, which people associate with Snow White because it was in the movie, you know, Walt Disney put it in the in the in the snow time doors. It's actually it's own fairy tale. There's a fairy tale about the glass coffin, but what happened was, and this is a common</v>
+
+00:22:07.300 --> 00:22:34.380
+<v Mark Rosewater>playing, you know, Walt Disney's making the Snow White story and he sees this component from another fairy tale goes that's a cool component. I'm gonna put that in my story. So there's a lot of cross pollination between stories. And one of the things we realized as we started working with it is that there's a lot of archetypes and fairy tales. For example, take the big bad wolf. Well, the big bad wolf shows up in more than one story. You know, the big bad wolf is the one that chases Little Red Riding Hood,</v>
+
+00:22:35.170 --> 00:23:05.480
+<v Mark Rosewater>but the big bad wolf is also the one that chases the Three Little Pigs that the idea of a wolf is being this evil thing carries across. And so it shows up in multiple stories. And So what we realized was the idea of a Prince Charming, the idea of a fairy godmother. You know that the things that you take as when you at first blush, you're like, oh, well, fairy godmother, that's clearly Cinderella. But then you get into Pinocchio and like a fairy shows up in Grand. So like, how different is the Blue Fairy</v>
+
+00:23:05.610 --> 00:23:37.280
+<v Mark Rosewater>and Pinocchio from the Fairy Godmother in Cinderella? Not, not that different. And So what you realize is there's a lot of these tropes that get repeated. And so one of the things as I was building the set is I started to realize that there was a mix and match quality to it that one of the fun. So a combination of the audience knowing all the beats really well and across pollination of sort of archetypes and tropes meant that one of the real fun things to do with fairy tales</v>
+
+00:23:37.390 --> 00:24:07.780
+<v Mark Rosewater>was the mix and match was to say, Ohh, it's really fun that I'm taking this thing and putting it in this place both because I can make I can, I can take my big bad wolf and play it with my little Red Riding Hood card, which I think was rolling and that's it. Or I could play it with my little pigs card, little green card that made pigs like. Either way, I if that was in the deck together, I made this connection or I say you, it's real fun. What if a little the big bad wolf is the one riding in</v>
+
+00:24:08.740 --> 00:24:12.170
+<v Mark Rosewater>the pumpkin carriage, right? That you could do something where</v>
+
+00:24:13.550 --> 00:24:43.740
+<v Mark Rosewater>you could connect things in a slightly different way and there's something really compelling and fun about that. That was, you know, that really like one of the things that one of the jobs when you're making a set is is you want to do what I call find the fun, right? You want to figure out where, where can people have have joy in playing? So what I found with with Eldran, especially on the fairy tale part, is a just recognition, top down recognition. Oh, it's, it's Goldilocks,</v>
+
+00:24:43.810 --> 00:25:12.170
+<v Mark Rosewater>but she hunts bears. That's awesome. That's magic stick Goldilocks. The second thing is, ohh, you know, I have my big bad wolf and I'm going to put it with the pigs. So the three pigs are with the big bad wolf. There's that connectivity of known connectivity. And then there was the connectivity of mix and match where I'm putting things together that are supposed to be together. You know, my Pinocchio can carry Excalibur. You can mix and match things and that there's a lot of fun there. And so a lot of umm,</v>
+
+00:25:12.920 --> 00:25:42.990
+<v Mark Rosewater>a lot of what made front of Eldridge shine from a set was realizing that the space we were playing in, the familiarity that came with it and the way we could build it, let us build a very modular system. That is not like one of the things that's interesting is when I say, Oh, we're making a top down set, I think people think like, oh, well, making industry is the same as making Thoros, which is the same as making almond cat, which is the same as making throne of Eldraine. Those are all top down sets. And the answer is</v>
+
+00:25:43.060 --> 00:26:14.020
+<v Mark Rosewater>no. How you build your top down set is completely based on the kind of top down you're using. For example, Almond cat, we were doing Greek mythology, we were doing Egyptian, but most people don't know Egyptian mythology. The stories like in in in Pharaohs, we could lean on the stories because the people knew of Icarus, but it was harder to do that. And so, for example, Amen Cat had to lean more on some historical stuff and visuals and leaned more into sort of</v>
+
+00:26:14.190 --> 00:26:45.720
+<v Mark Rosewater>pop culture tropes of that then we could on the actual historical mythology stories where the Greek mythology stories were just better known and the fairy tales were even better known than that. Like fairy tales allowed us a freedom in a modularity that is harder to do, like it harder to do with Greek mythology. And so a big lesson of terrorist for me was really realizing how the higher resonance you have, the more resistant material you're working with</v>
+
+00:26:45.950 --> 00:26:50.940
+<v Mark Rosewater>on some level, the more freedom you have in your structure and the more</v>
+
+00:26:52.230 --> 00:27:03.170
+<v Mark Rosewater>the more the modular modularity of it becomes a big a big selling point of what you're doing now. And that was a really important point of storm L drain is understanding that like</v>
+
+00:27:03.820 --> 00:27:04.190
+<v Mark Rosewater>that.</v>
+
+00:27:06.190 --> 00:27:18.600
+<v Mark Rosewater>I think that the the when you first think a top down, like I said, there's that 3 levels. The first level is the the directness. This is that thing. And while we got that and that's fair and it's fun,</v>
+
+00:27:20.080 --> 00:27:41.930
+<v Mark Rosewater>it wasn't, it wasn't all that the top one had to offer and that we we got to interconnect between, you know, archetypes and we got to do mix and match and all that came together in a way that really gave Fernald Brain a slightly different feel. And I will know it's not, for example, like it's not like you can't do some of that and say industry. I think by the way,</v>
+
+00:27:43.200 --> 00:28:02.200
+<v Mark Rosewater>the more genres, the more is based on genres, meaning is more is based on pop culture awareness, the easier is to do mix and match. And the more it's based upon sort of history and historical awareness, meaning kind of like did you learn it in school? The harder it is to do that and the the less crossover that you have.</v>
+
+00:28:04.550 --> 00:28:33.960
+<v Mark Rosewater>And the good example there is just like with mythology, which is people knew Greek mythology more than they knew Egyptian mythology. But even Greek mythology, there were more limits than there was with sort of pop culture. Pop culture is has the farthest reach that when you talk about like, you know, classic movies, that has more reach, believe it or not, than sort of classic tales, even mythology. Now, The funny thing is some mythologies, one of the reasons that mythologies get</v>
+
+00:28:34.130 --> 00:29:02.640
+<v Mark Rosewater>brought awareness is through their trope use in movies. So fairy tales, by the nature of how they work, just it's much easier to make movies out of fairy tales than it is out of Greek mythology, for example. And so there's just a lot more movies that use that structure. So the audience has better understanding of that structure. The tropes are more familiar. And so the more pop culture you are, the, the, the higher the awareness and easier it is to use the resonance. And</v>
+
+00:29:03.820 --> 00:29:18.850
+<v Mark Rosewater>as well as I get into my lessons of running, when I get to Strixhaven, there's a corollary that's talking about real life, but that that wasn't for Aldi's lesson. So I promise you when we get to Strixhaven lessons learned, I, I will talk a little bit about real world residence, which is another big lesson that we've got into recently.</v>
+
+00:29:20.410 --> 00:29:22.150
+<v Mark Rosewater>So anyway, the other things are</v>
+
+00:29:23.450 --> 00:29:52.720
+<v Mark Rosewater>actually I'm I'm almost to work, but really normally them into work. And I have to joke that I can see my desk, but now I'm actually almost to work. I will say by the way, that actually driving to work and do my podcast in the car while driving is I miss it. It is something that I got quite used to doing. And one of the weird things of the pandemic is there's things that you dislike you haven't done for a while. You sort of the habit, but it's like riding a bicycle. You get back in. So hopefully, hopefully this flows cleanly,</v>
+
+00:29:52.940 --> 00:30:21.090
+<v Mark Rosewater>but anyway, let me wrap up here. So the biggest lessons I learned from throne of Eldraine, like I said, had to do with understanding how to get it made. And then OHH 111 other important lesson. OK, so one of the things that I figured out going in is I I share the story about the night tribal and the plate after couldn't see the Camelot. One of the things that's really important is once I understood that lesson. Once I understood that like,</v>
+
+00:30:21.810 --> 00:30:51.840
+<v Mark Rosewater>um, that the icing of the set was gonna lie on the fairy tales that the Camelot was, was cake and it made the structure work. And, and I should stress, it's not that people couldn't enjoy the Camelot part. It's not that people didn't enjoy the Camelot part. It's not that we didn't spend a lot of time and energy on it. We did. It just wasn't the thing that pulled people's eyes. And one of the things that you have to do when you are doing design vision design especially is understand like what's going to make your set?</v>
+
+00:30:51.920 --> 00:31:07.290
+<v Mark Rosewater>Well, what's gonna make your set play like what are the component like? Like there, there's two big pieces is Part 1 is you want to excite your audience and make them want to play the sad. And then you want when they do play the sad that it's fun for them.</v>
+
+00:31:09.370 --> 00:31:39.580
+<v Mark Rosewater>And I'd realized through making it like I understood where the fun was the modularity and how do you use the Camelot stuff? And you know, like, how do you use the courts? I mean, another big thing was we used the courts to be the bridge, to be the connective tissue. So it's because one of the things that magic does really well is you want to figure out how to put your colors into your environment and the course for the perfect marry marrying of the magic color wheel, you know, the color pie and the essence of what we wanted the environment to be. So Camelot did a very good job of being the foundation,</v>
+
+00:31:39.740 --> 00:31:58.490
+<v Mark Rosewater>being something we could cycle through, a being how we meshed with the colors. So the Camelot was a very, very important part of the set, but it was a foundational structural part of the sad. It was not sort of the eye-catching part of the set. So an important part after I made this at was I really learned, hey,</v>
+
+00:31:59.600 --> 00:32:21.670
+<v Mark Rosewater>part of what makes the set what it is is I wanted to make sure that the the people who were selling the set, the people that were marketing this at sort of understood it that I and not just that everybody died. Everybody downstream of me understood sort of, you know, talked with the creative team, talked with set design, play design, sort of understood of</v>
+
+00:32:22.680 --> 00:32:26.550
+<v Mark Rosewater>what does that was and where the focus was going to be and that</v>
+
+00:32:28.060 --> 00:33:00.290
+<v Mark Rosewater>people are going to get their eyes drawn to the fairy tale stuff because it was not Magic hadn't really done that. It was it was the new thing that Magic was doing. And the Camelot part could be the foundational part that was fun and resonant that people could build around. You know, people did make night decks. People did have a lot of fun with the Camelot part of the SAT, but it was it was because it was a foundational part. And we could build that in and we did a lot to build themes. Like if you enjoyed the Camelot part and wanted to build decks around it, we wove those themes in. We recognize that there be people that really did enjoy that</v>
+
+00:33:00.360 --> 00:33:31.260
+<v Mark Rosewater>aspect and wanted to sort of dive in and have fun with that. So we built the structure there. Just how we built the structure for the Camelot part was different from how we built the structure for the fairy tale part. And then another important thing was weaving the two components into each other. Like, just like we built the modularity system for the fairy tales when possible, we wanted the at least high resin components of the Camelot stuff to, to, to interconnect as well. It was fun when Pinocchio had, you know, Excalibur that that was fun. And so we wanted to make sure</v>
+
+00:33:31.340 --> 00:34:01.970
+<v Mark Rosewater>those things interconnected. But there was a big lesson basically of that set is that my job is vision designer is not just make the thing, it is making sure that everybody downstream of me understands the strengths and weaknesses of what we're making. And and you know, in general, you one of the things about marketing is you market the strengths, right? You market what strongs about this act sets will have strengths and weaknesses and weaknesses exist. It's the nature of whatever you do, but you don't market to your weakness, you market to your strength.</v>
+
+00:34:02.250 --> 00:34:30.740
+<v Mark Rosewater>They say This is why the setting is cool. This is why you want to set. And so a big part of of doing from out is really realizing more so than I had. I mean, I always had done that, but it made me realize even more so how important that was. And I had a really long talk with the marketing people about about that. And like, hey, the, the, the trailer that sold us at played into the fairy tales. The key marketing played into the fairy tales. And once again, it wasn't that we didn't show the Camelot stuff, but it was more that it was something,</v>
+
+00:34:32.510 --> 00:34:42.580
+<v Mark Rosewater>it was something secondary in the marketing and not primary that it was there. And when we showed off the set, he was there so people could have fun with that aspect of the set. But it wasn't,</v>
+
+00:34:44.680 --> 00:34:52.930
+<v Mark Rosewater>it was sort of the second tier, not the first tier from from marketing standpoint anyway. Guys, I have pulled into the parking lot</v>
+
+00:34:54.470 --> 00:34:56.140
+<v Mark Rosewater>just real quickly as I'm parking here</v>
+
+00:34:57.390 --> 00:35:26.760
+<v Mark Rosewater>during the pandemic, I did come in a couple times to like pick something up, pick up some working stuff in there, but usually it was not something that I, I don't know, I, I felt like at the time that I just didn't want to do drive to work when work wasn't open, even if I was driving in, it just felt sort of weird and I don't know. But anyway, I felt like today is the first time I'm driving to work. There's people here. So I I want to do an old old fashioned drive to work</v>
+
+00:35:27.290 --> 00:35:58.570
+<v Mark Rosewater>full stress. Again, I'm not completely at work yet. There will still be some drive it works that were from home a bunch more. Ohh. Another question for the audience, just something I'm curious to get feedback on is I've enjoyed doing the interviews. It is almost impossible to do or it's very hard to do introduce my car every once in a while. You have a guest star. But my big question for the audience is are you enjoying the interviews? Is that something from time to time I should do even if I'm not driving to work? Is that OK? Or once I can drive to work, I should be driving to work and just doing drive to work.</v>
+
+00:35:58.660 --> 00:36:16.740
+<v Mark Rosewater>I'm trying to figure that out. But anyway, guys, I hope you enjoyed lessons learned of Throne of Eldrine. Yeah, it was a fun set to work on and hopefully it was a fun set to hear me talk about. Anyway, guys, I'm actually at work. So we all know that means instead of talking Magic, it's time for me to be making Magic. I'll see you guys next time. Bye. Bye.</v>

@@ -309,13 +309,11 @@ Until then, may you learn much from *Strixhaven*.
 
 ##### #821: Kaladesh with Shawn Main
 
-##### #821: Kaladesh with Shawn Main
-
 31:10
 
 I sit down with former *Magic* designer Shawn Main to talk about the design of *Kaladesh*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork821_kldwshawn_7dDHesjD.mp3)
+[Listen and read the transcript](/podcasts/326f8f3f8e04d417ffefa609b7d84b8e5d11b772ad8655e8c00b01dfc5e453d4) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork821_kldwshawn_7dDHesjD.mp3)
 
   
 
@@ -323,14 +321,12 @@ I sit down with former *Magic* designer Shawn Main to talk about the design of *
 
 ##### #822: Strixhaven Design, Part 1
 
-##### #822: Strixhaven Design, Part 1
-
 30:23
 
 This is part one of a two-part series on the design of *Strixhaven*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork822_stxdesignpart1_37DwgeEd.mp3)
+[Listen and read the transcript](/podcasts/a6ebba63016fa6c6e48c2777f2c6d7caf1c512683bf5eec988854b203135a3a1) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork822_stxdesignpart1_37DwgeEd.mp3)
 
-*   [**Episode 820**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork820_legendaryartifactspt1_d27dHweu.mp3) Legendary Artifacts, Part 1
-*   [**Episode 819**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork819_chkwithbrian_Js37dhwy.mp3) Champions of Kamigawa with Brian Tinsman
-*   [**Episode 818**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork818_fromthevault_Jsu73yDh.mp3) *From the Vault*
+*   [**Episode 820**](/podcasts/765703b3bf20734af311b609e2a001886a2086a28747d8ad7e8eb361c6d01082) Legendary Artifacts, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork820_legendaryartifactspt1_d27dHweu.mp3)
+*   [**Episode 819**](/podcasts/3db4513e0007a4487e8b6a379959d9871a29a92b057cd77a4e130dbf7feb4c0b) Champions of Kamigawa with Brian Tinsman · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork819_chkwithbrian_Js37dhwy.mp3)
+*   [**Episode 818**](/podcasts/7db34020f91159ef7058921e6767d32eefa6223cb6de2492759f1cd21fd34604) *From the Vault* · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork818_fromthevault_Jsu73yDh.mp3)

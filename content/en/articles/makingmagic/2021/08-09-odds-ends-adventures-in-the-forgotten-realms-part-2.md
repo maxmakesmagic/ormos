@@ -208,13 +208,11 @@ Until then, may you play *Adventures in the Forgotten Realms* and generate more 
 
 ##### #857: AFR with Jules Robins
 
-##### #857: AFR with Jules Robins
-
 32:14
 
 I sit down with Designer Jules Robins to talk about the design of *Adventures in the Forgotten Realms.*
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork857_afrwithjules_j2u37fhw.mp3)
+[Listen and read the transcript](/podcasts/83bbfe6463433ad3cd9d4b776941587f37ac1eec3f98eb2ea6b467b3f74665b6) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork857_afrwithjules_j2u37fhw.mp3)
 
   
 
@@ -222,14 +220,12 @@ I sit down with Designer Jules Robins to talk about the design of *Adventures in
 
 ##### #858: Vanity Cards
 
-##### #858: Vanity Cards
-
 29:54
 
 In this podcast, I talk about what a vanity card is and walk through all the ones, that I could remember, in *Magic*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork858_vanitycards_Jsd77whf.mp3)
+[Listen and read the transcript](/podcasts/bcb87bd7128ff7c965ab0b710a17ab37475c38500e83f698ae72b4a6c2d1f550) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork858_vanitycards_Jsd77whf.mp3)
 
-*   [**Episode 856**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork856_parasitism_jwu37ysf.mp3) Parasitism
-*   [**Episode 855**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork855_iceagewithchris_J237sdfh.mp3) *Ice Age* with Chris Page
-*   [**Episode 854**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork854_creaturetokenspart2_DKj23hfh.mp3) Creature Tokens, Part 2
+*   [**Episode 856**](/podcasts/e5e8fbf7820dce6fddfdf49cf9f125951c517197f6f76d7c3afeea5065543b78) Parasitism · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork856_parasitism_jwu37ysf.mp3)
+*   [**Episode 855**](/podcasts/c5a5ebb3daed609a9e94377fdfe94e3a6ba298bad4bee24eb3f1d1580c139804) *Ice Age* with Chris Page · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork855_iceagewithchris_J237sdfh.mp3)
+*   [**Episode 854**](/podcasts/e5ea362f4649c1d35fc8cb421a13ea329f368c378294bf04a19dff0c3accb26f) Creature Tokens, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork854_creaturetokenspart2_DKj23hfh.mp3)

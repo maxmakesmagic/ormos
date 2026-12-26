@@ -239,14 +239,12 @@ This is another in my two-color philosophy series. This time I talk black-red.
 
 ##### #710: Success Paralysis
 
-##### #710: Success Paralysis
-
 53:38
 
 In this podcast, I talk about a phenomenon known as success paralysis where being successful can discourage you from embracing change.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork710_successparalysis_L3Ido9Os.mp3)
+[Listen and read the transcript](/podcasts/8a2fa319452260da5bbcf16c0d97115fffed6b1331dacbd8b1fac82c59447431) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork710_successparalysis_L3Ido9Os.mp3)
 
-*   [**Episode 708**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork708_tempestcardspart4_JhT39OlI.mp3) *Tempest* Cards, Part 4
-*   [**Episode 707**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork707_tempestcardspart3_kLd2UdsE.mp3) *Tempest* Cards, Part 3
+*   [**Episode 708**](/podcasts/782933d65bd09cd097f855cf02da30b8851e952d0bff16e1b59b1b9da37d1e41) *Tempest* Cards, Part 4 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork708_tempestcardspart4_JhT39OlI.mp3)
+*   [**Episode 707**](/podcasts/ec6aabdf057dea7273c80fe80a4df501dcf1f8320aad7eb0d018b094112d4bad) *Tempest* Cards, Part 3 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork707_tempestcardspart3_kLd2UdsE.mp3)
 *   [**Episode 706**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork706_blueblack_lsk73Ud9.mp3) Blue-Black

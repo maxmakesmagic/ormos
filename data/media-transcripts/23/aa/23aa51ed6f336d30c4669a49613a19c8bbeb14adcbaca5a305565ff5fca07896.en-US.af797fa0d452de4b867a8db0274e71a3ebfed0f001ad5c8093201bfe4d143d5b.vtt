@@ -1,0 +1,553 @@
+WEBVTT
+
+00:00:01.030 --> 00:00:12.110
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been doing fun interviews and I will continue today with Jim Lin. Say hi, Jim.</v>
+
+00:00:13.350 --> 00:00:14.260
+<v Jim Lin>Hi everyone.</v>
+
+00:00:14.630 --> 00:00:22.400
+<v Mark Rosewater>OK, so the question I always ask everybody is how did you learn to play Magic? And yours is a very interesting story. So how did you learn to play Magic?</v>
+
+00:00:23.210 --> 00:00:26.260
+<v Jim Lin>So I learned to play from Skaff Elias.</v>
+
+00:00:27.820 --> 00:00:48.600
+<v Jim Lin>Can't remember if this was December of 1991 or January of 1992 anymore, but Scaff and I were working to. We were going to be running a miniatures game at a local gaming convention in Philadelphia. So we were getting together to kind of plan what we were going to do as part of that game. And</v>
+
+00:00:49.280 --> 00:01:07.130
+<v Jim Lin>at the end of what kind of our planning, he's like, hey, I've got this cool thing to show you. And he pulled out these two small sets of cards. They were, I don't know, I think maybe one by two or something, like they were tiny. I mean, you know, And he said, this is a game that a friend of mine isn't invented. I think you'd like it. You should play it.</v>
+
+00:01:07.760 --> 00:01:12.910
+<v Jim Lin>And so we played together. And so that was my introduction to Magic. So.</v>
+
+00:01:13.670 --> 00:01:21.040
+<v Mark Rosewater>So this is the Magic came out in August of 1993. So this is December of 1991,</v>
+
+00:01:21.680 --> 00:01:30.530
+<v Mark Rosewater>So this is pretty early on, right, Richard, early playtest cards, what you're talking about was he photocopied stuff, right, and then just cut them out?</v>
+
+00:01:31.660 --> 00:01:36.890
+<v Jim Lin>Yeah. I don't know if he photocopied, if he printed. I mean, all I know was they were on, you know, essentially</v>
+
+00:01:37.780 --> 00:01:58.450
+<v Jim Lin>construction paper, you know, printed black and white, you know, with I was never involved in making the actual card, so I don't know how they did it exactly. I would just get cards. I mean, but yeah, there was, there was just, you know, there are these little teeny cards about, you know,</v>
+
+00:01:59.680 --> 00:02:18.060
+<v Jim Lin>because, you know, that had a little bit of text on them. And like, usually to make it easier to tell remember what the card was, there was some piece of, you know, like cartoon art or, you know, image that Richard found somewhere that he put on them. I think in some cases he'd sketched something, you know, that kind of thing. Or someone gets something. I don't know. Like I said, I never was,</v>
+
+00:02:19.790 --> 00:02:32.100
+<v Jim Lin>I wasn't, you know, living down at Upenn, you know, Richard and staff at the time. So I mean, I never did. So as as a result, you know, I wasn't really involved in the guts of making it basically the, the, the playtest cards. So.</v>
+
+00:02:32.190 --> 00:02:37.070
+<v Mark Rosewater>OK, So what was early magic plays like? What was magic like in December of 1991?</v>
+
+00:02:37.780 --> 00:02:42.060
+<v Jim Lin>So early magic play testing is was really funny. I mean,</v>
+
+00:02:42.680 --> 00:02:45.150
+<v Jim Lin>the way it essentially worked was</v>
+
+00:02:46.520 --> 00:02:51.860
+<v Jim Lin>you got given your starter thing, which was,</v>
+
+00:02:53.740 --> 00:03:24.440
+<v Jim Lin>I don't even remember what it was, whether it was like a starter deck plus some them or bushes, but it was all it was. Essentially you got this big pile of cardboard cards given to you and then you made your own deck and you started playing people and we played for auntie and then you could trade. And so, you know, over time, you know, you started with like this really random collection of cards you tried to build a deck from. And then as you played up people and traded with them, your deck got stronger and we would just get together, you know, you know, either you get agree with one person or there be nights where a group would get together. You just play with each other</v>
+
+00:03:24.580 --> 00:03:30.960
+<v Jim Lin>and play for anti and then trade, you know, and so and then build decks basically. And so they talk about the game afterwards, so.</v>
+
+00:03:31.280 --> 00:03:36.570
+<v Mark Rosewater>How did you give feedback? Obviously part of this was for Richard to gather feedback. So how was the feedback given to Richard?</v>
+
+00:03:37.240 --> 00:03:39.830
+<v Jim Lin>I mean, someone was in person, but some of it was</v>
+
+00:03:40.930 --> 00:03:41.540
+<v Jim Lin>um,</v>
+
+00:03:42.810 --> 00:03:48.960
+<v Jim Lin>trying to remember if it was via e-mail or some kind of like wreck, you know, list, you know, I mean like like,</v>
+
+00:03:50.510 --> 00:03:53.850
+<v Jim Lin>so I mean, I, I think it was some kind of Lister that we would</v>
+
+00:03:54.530 --> 00:04:01.700
+<v Jim Lin>e-mail into if I remember right, but I could be wrong on that. It could be just, we had like, you know, we just e-mail each other. I don't remember anymore so.</v>
+
+00:04:02.350 --> 00:04:02.990
+<v Mark Rosewater>You would have.</v>
+
+00:04:03.000 --> 00:04:06.670
+<v Jim Lin>Noticed there were there were some, you know, some get together show where we talk about stuff so.</v>
+
+00:04:08.470 --> 00:04:13.000
+<v Mark Rosewater>OK, so how did early Magic differ from what got released in 1993?</v>
+
+00:04:14.700 --> 00:04:15.880
+<v Jim Lin>Ohh, I mean</v>
+
+00:04:16.930 --> 00:04:23.480
+<v Jim Lin>in terms of the rules, you know, it was pretty close. You know, the cards that changed quite a bit as we play tested obviously.</v>
+
+00:04:24.750 --> 00:04:26.720
+<v Jim Lin>And I mean, you know,</v>
+
+00:04:27.830 --> 00:04:34.030
+<v Jim Lin>before Magic came out, I think no one had any sense of how big it was going to be. So we were effective playing with much smaller</v>
+
+00:04:34.860 --> 00:04:53.270
+<v Jim Lin>carpools then, you know, actually happened in reality, right? You know, like, I mean, you know, so I don't remember exact numbers. Let's just say though, you know, for arguments sake, this wouldn't be too far off that we gave everyone in the Group 1 starter deck and 10 boosters.</v>
+
+00:04:54.290 --> 00:05:14.720
+<v Jim Lin>But like we never added cards to the pool at the beginning for a long time, right? And so that was like essentially, you know, if there were 30 this playing, you know, the universe of cards that were being played was 300 boosters plus 30 starter decks, right? So I mean, it was a very small set of cards that were available to the world, right? You know, like, so you know, there was,</v>
+
+00:05:16.190 --> 00:05:28.060
+<v Jim Lin>you know, so common cards, there's tons of, you know, you could build, you get lots of them. But you know, some of the rare cards, there was probably like one copy of it amongst everyone playing the game, right? You know, And so</v>
+
+00:05:28.770 --> 00:05:39.100
+<v Jim Lin>so, you know, we just, you know, later on when we were kind of getting ready for the final release of Magic, you know, we knew some cards were too powerful. But, you know, at the time, people's mindset was, well,</v>
+
+00:05:39.750 --> 00:05:43.020
+<v Jim Lin>you know, no one's gonna buy that many boosters. And so, you know,</v>
+
+00:05:43.650 --> 00:06:13.630
+<v Jim Lin>you know, they're going to be a few time walks out there. It's not like, you know, someone's ever gonna get a bunch, you know, more than one in their deck. It's probably fine, right? And then, you know, as soon as the product actually hit the streets and we're like, oh, that was a bad assumption, right? You know, like we just totally underestimated how much people would be into Magic. And we had kind of completely play test at the wrong environment, right? You know, we were essentially play testing something much closer to seal deck play than constructive play when we play tested Magic.</v>
+
+00:06:13.840 --> 00:06:44.010
+<v Jim Lin>So I mean, we like I said, we did do trading. And so it wasn't like it wasn't, you know, as limited as seal deck play, but it was, you know, not very close to true constructive play where people were just like, OK, I'm gonna go out and get these this exact set of cards and make a deck from it, right. And I'm going to ignore how rare those cards are. If I have to, you know, open a billion boosters or do a ton of trading or, you know, buy singles, that's going to happen. Like we just weren't thinking about it in that way. And so, you know, the decks were really different. I mean, like, I think</v>
+
+00:06:44.480 --> 00:06:47.580
+<v Jim Lin>my clearest example of how crazy the decks were</v>
+
+00:06:48.310 --> 00:06:49.410
+<v Jim Lin>is, um,</v>
+
+00:06:51.550 --> 00:07:15.200
+<v Jim Lin>there's a couple of them. Like, you know, I remember having a conversation with Bill Rose or he was talking about his deck and he was like, I only play things that fly or, you know, our creature kill spells. Everything else is garbage. And then because essentially, you know, this, we had a good extent of, of either temple or character manage. I pulled out a deck that was basically a bunch of</v>
+
+00:07:15.840 --> 00:07:21.090
+<v Jim Lin>low and medium cheap creatures, but that's all I've been able to assemble and crushed his deck</v>
+
+00:07:21.730 --> 00:07:43.430
+<v Jim Lin>because essentially, you know, the flying things were too slow to keep up with me. His creatures kills all things like terror, which was, you know, more expensive than creatures that I was, you know, or the same cost as creatures I was playing. And there's no card advantage, right? And so, you know, and then the other really funny example is in an attempt to show everyone how broken Ancestral Recall was,</v>
+
+00:07:44.060 --> 00:07:48.380
+<v Jim Lin>Charlie Catino assembled a deck that was nothing but islands, Merfolk,</v>
+
+00:07:49.030 --> 00:07:53.950
+<v Jim Lin>and Ancestral Recalls. And it was pretty good. It beat a lot of people's decks.</v>
+
+00:07:54.680 --> 00:08:00.260
+<v Jim Lin>Now, obviously, if you have like, I mean, he had at that time in such a recall was a common card. So I think he'd gotten</v>
+
+00:08:01.060 --> 00:08:15.400
+<v Jim Lin>I, I think he'd gotten something like 20 or 30 ancestral recalls, right? You know, by trading and, you know, people didn't realize how good it was at the time at first, you know, and by playing, playing for auntie. And so obviously you have 2030 ancestral recall, you don't really want to pair it with</v>
+
+00:08:16.320 --> 00:08:46.510
+<v Jim Lin>a bunch of 11 creatures. But that was what Charlie did, you know, because that was the easiest thing for him to do was like, what else can I put with my ancestral recalls is I don't want to put too much land in. Alright, I gotta play some cheap creatures. You know, I think at one point he experimented with maybe he got a bunch of dual lands or got some and put some, some Savannah lions in, you know, the two, one creature. So you'd have a 21 creature instead of 1 creature you try to beat you down with. And just, I mean, he was just trying to show just, you know, I'm drawing a crazy number of cards. It doesn't matter that my other card is not very good.</v>
+
+00:08:46.600 --> 00:08:56.570
+<v Jim Lin>You just can't handle the fact that I've drawn 3 times as many cards as you have. Literally right, You know. And so I mean it was just, I mean the decks you look back on, they were laughable. I mean so.</v>
+
+00:08:56.800 --> 00:09:12.890
+<v Mark Rosewater>The other thing I've heard about stories about the play testing is because people were trading that you someone would start hoarding something and you hear rumors that someone like and that the value that would start going up because people like I know so and so wants it, so I'm going to trade it for more because I know there's more value toward it.</v>
+
+00:09:13.200 --> 00:09:16.890
+<v Jim Lin>Yeah. I mean, there's a lot of, I mean, I was involved in less trading</v>
+
+00:09:16.960 --> 00:09:27.980
+<v Jim Lin>just because, you know, most of the play testers either were students, mostly grad students or worked at or live near Upenn. That was not the case for me. Like I,</v>
+
+00:09:28.890 --> 00:09:58.740
+<v Jim Lin>I was going to Upenn part time, but I had a full time job and I didn't live near you Penn like I, I would, I'd have to come down, especially in the evenings or on the weekends to be there. And so, you know, my training centers are much lower, just as it was, it had to be when we had big group to get get together. And I mostly, you know, so like my decks tend to be lower powered because I, I just didn't have as much access to cards as people. And I was mostly, you know, getting cards by playing for ante, right, you know, and that kind of thing. I mean, and, you know, like I described the bill,</v>
+
+00:09:58.810 --> 00:10:00.400
+<v Jim Lin>that's one of the advantages of that deck was</v>
+
+00:10:01.560 --> 00:10:31.330
+<v Jim Lin>it was if I lost a card from it, it was actually I had another car that was almost as good or was the same card, right? You know? Yeah. So like, like my tech never really got worse. I mean, eventually I started winning some randomly some good cards, right? And so then, yeah, I could build more interesting decks. But it was like this weird deck that like I could never get worse no matter how many games I lost because, you know, I'm losing like, you know, like essentially bears, right? I keep losing my bears, but then I have more bears. And so, you know, another bear goes in there, right? You know, and it just, you know, that kind of thing.</v>
+
+00:10:31.400 --> 00:10:39.460
+<v Jim Lin>So, so I mean, my experience was pretty different than a lot of the other playtesters because of the fact that I was effectively remote in some ways, so.</v>
+
+00:10:39.590 --> 00:10:44.110
+<v Mark Rosewater>OK, so let's flash forward a little bit. Were you at Gen. Con when Magic premiered?</v>
+
+00:10:46.000 --> 00:10:46.650
+<v Jim Lin>Umm</v>
+
+00:10:48.250 --> 00:10:52.640
+<v Jim Lin>I am trying to remember which is the first Gen. con I went to.</v>
+
+00:10:53.460 --> 00:10:58.900
+<v Mark Rosewater>I mean, do you remember being at at any of the events when magic first started showing up? Were you at any of those events?</v>
+
+00:10:59.470 --> 00:11:03.840
+<v Jim Lin>I mean I was at a really early Gen. con, I'm just trying to remember if it was the first one.</v>
+
+00:11:05.400 --> 00:11:10.310
+<v Mark Rosewater>94 had the first World Championships. 93 was the introduction of magic. I know that helps you.</v>
+
+00:11:10.540 --> 00:11:11.850
+<v Jim Lin>Yeah, I mean,</v>
+
+00:11:12.750 --> 00:11:26.980
+<v Jim Lin>and I'm like, is this thing I'm trying to remember? A lot of these things have gotten fuzzy in my mind. I kind of believe that I was at the 93 Chan Chan, but there's some chance I'm getting it confused with 94, right? I mean, I know for sure both of them involved crazy. Like</v>
+
+00:11:27.640 --> 00:11:38.830
+<v Jim Lin>this is an issue. The fire marshals are getting involved, you know, lines near the Wizards, the Wizards of Coast booth, you know, for people standing in line trying to buy magic right. You know, and I mean,</v>
+
+00:11:39.600 --> 00:11:40.390
+<v Jim Lin>you know,</v>
+
+00:11:43.490 --> 00:11:44.320
+<v Jim Lin>you know and</v>
+
+00:11:45.610 --> 00:11:55.630
+<v Jim Lin>well, sorry, I I must have been out there 93 right, because I guess by 94 Jan Con, I actually worked full time at Wizards. Yeah, so and I definitely want to that one. I I definitely went to one</v>
+
+00:11:56.370 --> 00:12:00.160
+<v Jim Lin>as a non full time employee. So I was there in 93.</v>
+
+00:12:00.230 --> 00:12:09.230
+<v Mark Rosewater>OK, So what? What was it like taking this game that you wouldn't play, testing that right, with this little tiny game that started just blowing up into this big thing, this phenomenon? What was that like?</v>
+
+00:12:10.010 --> 00:12:39.880
+<v Jim Lin>I mean, it was pretty crazy, right? I mean, it was funny. It was one of those things where, you know, because I don't, I don't think people understand how, you know, little money we raised to print magic. I mean, literally it was a like, I mean, I pitched my college roommates on did they want to put a little money into magic? They all said no. And then of course, like 5 years. They were like, man, we should have totally listened to you when you said, when you said we should put some money into magic, right? You know, I put,</v>
+
+00:12:40.280 --> 00:12:53.480
+<v Jim Lin>I put a few $1000, which I mean, looking back on it now, I definitely could have put more. But at the time it seemed like an enormous sum of money to me to put into something speculative, right? You know, you know, of my own money. And it was like literally,</v>
+
+00:12:54.620 --> 00:13:18.990
+<v Jim Lin>you know, we raised just enough money to print alpha and then when we sold alpha, we use that money to print beta. And then when we you know, and so like there's just kind of like pay as you go thing that happened, right? And so it was pretty crazy, right? You know, the, the net result of that was there were massive shortages where it was like, you know, no one can find alpha because we didn't print very much of it, right? And people really wanted it, right? So.</v>
+
+00:13:19.440 --> 00:13:24.440
+<v Mark Rosewater>OK, so you go from being a play tester, so how did you transition to working at Wizards? How did that happen?</v>
+
+00:13:25.470 --> 00:13:26.380
+<v Jim Lin>So I mean,</v>
+
+00:13:27.370 --> 00:13:31.410
+<v Jim Lin>after Magic came out, you know,</v>
+
+00:13:33.110 --> 00:13:35.500
+<v Jim Lin>Wizards approached a group of us,</v>
+
+00:13:36.950 --> 00:13:42.190
+<v Jim Lin>most of the Ice Age design group, which is me, Scalpelexis, Dave Petty and Chris Page</v>
+
+00:13:43.180 --> 00:13:45.830
+<v Jim Lin>to work on Magic, you know,</v>
+
+00:13:47.120 --> 00:14:16.950
+<v Jim Lin>part time, essentially, right. So we were also living in Philadelphia Scaff Dave and cursed with both grad students. I was both a grad student and had a full time job. And so we would get together on weekends and do it over e-mail, you know, and, you know, comment on stuff that was coming out, you know, whether it was, you know, updating the rule book or the next card set or, you know, fixing errors that, you know, we're in alpha, you know, you know, trying to make what was supposed to be on the card for real, right, you know, that kind of stuff. And so,</v>
+
+00:14:17.060 --> 00:14:17.680
+<v Jim Lin>you know,</v>
+
+00:14:18.700 --> 00:14:25.820
+<v Jim Lin>and pretty quickly it became pretty obvious that this wasn't really working out for either group, right? I mean, like,</v>
+
+00:14:26.920 --> 00:14:36.650
+<v Jim Lin>you know, Wizards understandably wasn't very happy about the fact that, you know, we really weren't spending that much time on it because we didn't have the time, right? You know, So it was like, you know,</v>
+
+00:14:37.410 --> 00:14:46.830
+<v Jim Lin>like in my situation, you know, I'm working a full time job, I'm going to grad school and, you know, at the same time I'm trying to work on magic, right? And so,</v>
+
+00:14:47.570 --> 00:14:55.260
+<v Jim Lin>you know, I was young, so I probably wasn't getting very much sleep, but I probably still wasn't spending more than 10 hours a week on magic, right? And, you know,</v>
+
+00:14:57.290 --> 00:15:08.730
+<v Jim Lin>so it was the kind of thing where, you know, Wizards was kind of frustrated about, you know, I mean, it wasn't like they didn't understand, but they just became very obvious to both sides that like this whole part time thing wasn't going to get it done</v>
+
+00:15:09.400 --> 00:15:11.270
+<v Jim Lin>right. And so eventually</v>
+
+00:15:12.160 --> 00:15:18.170
+<v Jim Lin>Wizards approached the four of us, and three of us have decided to do it. Chris decided he didn't want to do it</v>
+
+00:15:19.510 --> 00:15:42.700
+<v Jim Lin>to come out of to move the Seattle and work on magic full time. Is that that's the only thing is we were all living in Philadelphia, which the cost obviously in Seattle. So, you know, there was not just that we weren't working full time. It was a three hour time difference. You know, it's all over, you know, e-mail. And we're talking about 1993 e-mail, right? You know, And so, like, I mean, it's, I don't want to say the Internet wasn't</v>
+
+00:15:43.630 --> 00:15:51.200
+<v Jim Lin>a thing. Yeah, but it kind of wasn't a thing, right? Like you didn't go to websites in 1993, right? Like you went to like listservs and stuff like that, right?</v>
+
+00:15:51.210 --> 00:15:52.540
+<v Mark Rosewater>Right like that back then.</v>
+
+00:15:52.750 --> 00:16:04.060
+<v Jim Lin>Yeah, I mean, like it, you know, it was just nothing like the thing that is now where, you know, you can imagine having an important group working remotely. Isn't that crazy, man. At the time it was just basically completely insane.</v>
+
+00:16:05.720 --> 00:16:14.230
+<v Jim Lin>So, you know, in the spring of 1994, you know, three of us moved out to Seattle and to work on magic full time essentially so.</v>
+
+00:16:14.960 --> 00:16:22.360
+<v Mark Rosewater>OK. So prior to moving out, you guys actually had started working on a design, right? So Ice Age was the first design you guys worked on, is that correct?</v>
+
+00:16:23.300 --> 00:16:29.850
+<v Jim Lin>Yes, I mean and we had, we had actually been working on Ice Age from before when Magic released.</v>
+
+00:16:31.980 --> 00:16:43.130
+<v Jim Lin>I have a picture that someone sent me. They had found it in their garage and scanned it from like this big summit we did at Upenn.</v>
+
+00:16:43.930 --> 00:16:46.300
+<v Jim Lin>I think it must have been in</v>
+
+00:16:47.060 --> 00:16:49.420
+<v Jim Lin>like early 1993.</v>
+
+00:16:50.610 --> 00:16:57.220
+<v Jim Lin>And so there's a bunch of us, you know, it's, there's all the like sensually all the Philadelphia play testers, plus Peter</v>
+
+00:16:57.850 --> 00:17:05.540
+<v Jim Lin>and Lisa Stevens and a few other people from Seattle in this big classroom in at Upenn.</v>
+
+00:17:05.610 --> 00:17:11.780
+<v Mark Rosewater>Right, we published that picture in The Dualist, The Dualist 5th Anniversary have that picture in it and the article about magic.</v>
+
+00:17:12.270 --> 00:17:19.650
+<v Jim Lin>Yeah. And so, you know, and at that thing we agreed to like, you know, our plan for magic, you know, which</v>
+
+00:17:20.540 --> 00:17:27.360
+<v Jim Lin>is laughing when you look at it back, you know, when you look at it now. But we had this, you know, idea of, you know,</v>
+
+00:17:28.220 --> 00:17:35.500
+<v Jim Lin>the, the, the first release would come out, it would last for a while and then we would do a second release. And at the time, we were really thinking that,</v>
+
+00:17:36.310 --> 00:17:54.960
+<v Jim Lin>you know, that would be kind of like a sequel as opposed to an expansion, right? Like there was gonna be the first set and then like the second set, which was at that time we agreed it was going to be the Ice Age groups that would basically replace all those cards, right? You know, and like, and you wouldn't play the two of them together. You played them separately, right? You know and.</v>
+
+00:17:55.790 --> 00:18:04.640
+<v Mark Rosewater>And it's going to be called Magic: The Gathering Ice Age, right? Like, like, yeah, the first, that was Magic: The Gathering. Sorry. The first was Magic: The Gathering, the second would be Magic Ice Age, right? Is that how it's going?</v>
+
+00:18:04.650 --> 00:18:07.220
+<v Jim Lin>Right. And I'm not even sure if this was,</v>
+
+00:18:08.640 --> 00:18:34.250
+<v Jim Lin>this might have been before we had figured out that we're going to call it Magic: The Gathering. Even I don't remember anymore, right? Because that was like kind of a little relatively like, oh, crap, well, we can't trademark Magic. That's that's an issue. So what are we going to do, right? You know, to give ourselves the trademarkable name we can protect, right? You know, like that was like, I remember that being a late scramble, like, oh, crap, what are we going to do? We got to redesign the card backs because, you know, we can't trademark Magic.</v>
+
+00:18:34.680 --> 00:18:36.360
+<v Mark Rosewater>Do you know where the gathering came from?</v>
+
+00:18:38.490 --> 00:18:47.720
+<v Jim Lin>I think it was some idea of both, like the idea of gathering manna and also Gary Mann cards. It was some kind of, there was some kind of brainstorming on it</v>
+
+00:18:48.380 --> 00:18:57.210
+<v Jim Lin>and I, you know, but e-mail brainstorming on it. And I think a bunch of he's got thrown back and forth and people kind of like the double meaning of the gathering in our minds at the time, I think.</v>
+
+00:18:58.680 --> 00:19:02.200
+<v Jim Lin>But uh, but that one's really fuzzy to me. It was like, it was definitely one of the like,</v>
+
+00:19:03.080 --> 00:19:17.570
+<v Jim Lin>Oh my God, this is something we need to resolve in like the next 48 hours because you know, we're supposed to send stuff to the printer, you know, next week. But this is we have to redo all the card backs, right? You know, because the and and and and,</v>
+
+00:19:18.210 --> 00:19:18.700
+<v Jim Lin>you know,</v>
+
+00:19:19.510 --> 00:19:49.590
+<v Jim Lin>this is kind of funny now to think about it because I mean, I'm sure right now, you know, I mean, I don't know, but I'm I assume that, you know the way, which is that the card back is they have a file for the car back. They have not changed in ages. That just keeps getting reused, right. But I mean, at the time, like every card had its own backfile, right? I mean like, like there was a big grid of fronts and backs and like, you know, you know, because you know, at the time people were short like I did, I actually did some like I'm in a</v>
+
+00:19:49.670 --> 00:19:58.970
+<v Jim Lin>not for Magic, but for Netrunner. I'm in a file and I'm copying pasting elements from one card to the other. Cards are supposed to be the same in an effort to make them this.</v>
+
+00:19:58.980 --> 00:19:59.450
+<v Mark Rosewater>Game.</v>
+
+00:20:00.870 --> 00:20:14.550
+<v Jim Lin>I'm sure that was what we had. The backs were done too. It was like they had the copy and paste the, the back file, you know, the back image, you know, across the grid, you know, 121 times. And so it was. It was this big panic.</v>
+
+00:20:14.740 --> 00:20:17.980
+<v Mark Rosewater>So OK, so I say it was meant to be magic</v>
+
+00:20:18.780 --> 00:20:24.650
+<v Mark Rosewater>Part 2. You know that the next evolution of of magic. So how did that come about? What was the</v>
+
+00:20:25.390 --> 00:20:26.970
+<v Mark Rosewater>how? How did Ice Age come to be?</v>
+
+00:20:28.090 --> 00:20:30.140
+<v Jim Lin>I mean, I think, you know,</v>
+
+00:20:32.710 --> 00:20:48.640
+<v Jim Lin>I mean, the playtest group had kind of broken up into in a couple different ways. It was partially based on who knew who before the play testing started because like Richard was kind of the Nexus of this and, you know, he knew people through a lot of different ways. Like, you know, the Ice Age group was mostly,</v>
+
+00:20:49.910 --> 00:21:17.860
+<v Jim Lin>uh, people he knew from his PhD math program. Plus I knew scab from college. And so I kind of got lumped in with them. Like there's another group that was more people that Richard knew from his from participating in EU Penn Bridge club. And then there was, I think there's a couple other groups like, you know, where Richard had met people and discovered they like gaming just like he did. And, and so, so the groups that kind of group broken up, you know, based on kind of who knew who beforehand. And also</v>
+
+00:21:19.070 --> 00:21:27.870
+<v Jim Lin>because a lot of times, you know, the way we play this match, it would be like, you know, the group that knew each other would get together, you know, because again, this is before cell phones, too. So, you know, it's</v>
+
+00:21:28.620 --> 00:21:56.080
+<v Jim Lin>organizing. Like, you know, 35 people who don't know that way each other very well to get together is actually kind of a big pain in the butt, right? You know, back then, Yeah. And so it was mostly like, you know, the four of us will get together a lot as we all knew each other and we're socializing anyway. And so then we would just play magic, right? You know, so each of those groups kind of developed their own philosophy on what they thought made a good Magic set and what was fun and magic and what wasn't fun. And so, you know, we, you know,</v>
+
+00:21:56.810 --> 00:22:02.520
+<v Jim Lin>so we kind of formed this group and, you know, we kind of had some ideas what would make, you know, a good second set.</v>
+
+00:22:04.170 --> 00:22:25.100
+<v Jim Lin>You know, I think one of the things we had talked about in the big Summit was wanting to have the sets feel pretty different flavor wise, right? You know, and so I forget now where Ice Age came from, but I know it's pretty early on. We were like, oh, we want to do like a cool winner, like, you know, snow set with a lot of very different, you know, feeling heart because of that. So.</v>
+
+00:22:26.680 --> 00:22:33.930
+<v Mark Rosewater>OK. So and then you you worked on ice, how long, how long from the beginning of Ice Age to the end of Ice Age? How long did you guys work on that?</v>
+
+00:22:35.710 --> 00:22:41.140
+<v Jim Lin>I mean it was years I think. I mean so Ice Age got published when like 90?</v>
+
+00:22:41.740 --> 00:22:43.790
+<v Mark Rosewater>5 or 95. Summer of 95.</v>
+
+00:22:44.580 --> 00:22:49.320
+<v Jim Lin>I mean, I am certain that we started working on ACE age informally</v>
+
+00:22:49.960 --> 00:22:55.000
+<v Jim Lin>as early as 92. We probably didn't really formally call it Ice Age,</v>
+
+00:22:55.880 --> 00:23:13.920
+<v Jim Lin>umm, and you know, really get serious about it until, you know, after that Summit 93. So it was at least a couple years we were working on it. But I mean, but you know, we had been meeting as a group and talking about what we thought was good and you know, exchanging card ideas for probably 6 months to a year before that, you know, so.</v>
+
+00:23:15.510 --> 00:23:19.650
+<v Mark Rosewater>So do you have any any favorite stories or just of the making of Ice Age?</v>
+
+00:23:20.640 --> 00:23:21.310
+<v Jim Lin>Umm,</v>
+
+00:23:22.790 --> 00:23:23.630
+<v Jim Lin>I mean,</v>
+
+00:23:27.320 --> 00:23:31.080
+<v Jim Lin>I'm trying to remember making advice age. I mean, it's funny.</v>
+
+00:23:33.670 --> 00:23:57.370
+<v Jim Lin>I mean, I have mostly stories that are funny because they because we we did a bad job, right. Like, I mean, I think the couple and then I guess have one funny story. Like I remember that. I mean, this kind of shows you how tired we were and how young we were and how, you know, giddy we were in these late night sessions. Like one of my definitely fun stories, just remembering the night where we're like</v>
+
+00:23:58.640 --> 00:24:17.580
+<v Jim Lin>we came up with a large away and like there was like a good 20 or 30 minutes of occasions run. It's little arguing when we thought of that flavor text, right, You know, just going back and forth with each other and coming with crazier and ways of saying that and just, you know, being like. But then I remember like we spent all this time designing that terrible card that</v>
+
+00:24:18.330 --> 00:24:29.170
+<v Jim Lin>I mean, basically the mechanics didn't fit on the card. And so I don't think the card ever really worked. Was a this was kind of probably one of my pet projects. So I definitely need to take most of the blame for this. The</v>
+
+00:24:30.430 --> 00:24:33.820
+<v Jim Lin>although I don't remember this, I ended up being an Ice Age or in</v>
+
+00:24:35.320 --> 00:24:39.070
+<v Jim Lin>alliances the which one? The the</v>
+
+00:24:39.670 --> 00:24:43.890
+<v Jim Lin>I'm trying to remember what the card finally got caught. It might have just been called Ice Cauldron when it got released. I.</v>
+
+00:24:44.140 --> 00:24:45.870
+<v Mark Rosewater>Much more complicated Cauldron, yes.</v>
+
+00:24:45.940 --> 00:24:49.730
+<v Jim Lin>We have much work. We had some much more complicated name for it based on like</v>
+
+00:24:50.670 --> 00:24:52.270
+<v Jim Lin>like that was based on some</v>
+
+00:24:53.540 --> 00:25:19.690
+<v Jim Lin>mythology we found, right, I think, and then like what the ice witch and stuff like that. But then so we we had something much longer as the name, but then it didn't fit. And also, you know, by the time I said came out, you know, the kind of the brand team or what was going the brand team, but the the group in charge of naming and flavor text was trying to, you know, strip out references to earth essentially, right. And so some of the stuff that we name things on just got removed, right? So.</v>
+
+00:25:19.740 --> 00:25:23.330
+<v Mark Rosewater>How much were you influenced by? Like Scandinavian,</v>
+
+00:25:23.610 --> 00:25:28.120
+<v Mark Rosewater>and it seems like there's some Norse and Scandinavian and some of that was was well.</v>
+
+00:25:28.130 --> 00:25:45.050
+<v Jim Lin>Yeah, I mean, I mean, you know, we definitely, some of us were pretty into that stuff. And so we definitely were looking into that area, right, You know, and for inspiration on, you know, card ideas, you know, just like, you know, for Rabian Nights, Richard obviously had looked up, you know, at the actual Arabian Nights, right. You know, we we definitely and there's a lot of,</v>
+
+00:25:45.730 --> 00:25:46.270
+<v Jim Lin>you know,</v>
+
+00:25:48.010 --> 00:25:58.220
+<v Jim Lin>classic mythology in in the original magic, right, You know, so we definitely were looking into that area. I mean, so large if I kind of feel like that name is,</v>
+
+00:26:00.000 --> 00:26:11.730
+<v Jim Lin>is either like a an actual like Scandinavian monster or like we took an actual Scandinavian myth and modified it slightly. I mean, like, but it was inspired by something, you know, like like</v>
+
+00:26:13.240 --> 00:26:20.090
+<v Jim Lin>some Grendel like thing up there basically, you know, So yeah, like there and, you know, there's, there was,</v>
+
+00:26:22.090 --> 00:26:27.480
+<v Jim Lin>you know, there was, you know, quite a bit of that, you know, in, in terms of designing early Magic sets.</v>
+
+00:26:29.130 --> 00:26:43.630
+<v Mark Rosewater>So real quickly, we don't a lot of time left, but I want to hit there's a few other sets that you worked on. So one of my favorite sets of all time you guys designed, which was Antiquities. So I want to talk a little bit about making of Antiquity. How did Antiquities come about?</v>
+
+00:26:45.670 --> 00:26:55.110
+<v Jim Lin>I mean, I think Antiquities came about because, I mean, essentially early on we kept underestimating how much demand there would be for Magic and how many new sets we did.</v>
+
+00:26:55.810 --> 00:27:00.100
+<v Jim Lin>So, you know, the original set came out. There were some reprints, Richard, Arabian Nights</v>
+
+00:27:00.770 --> 00:27:04.280
+<v Jim Lin>and that thing flew off the shelves. Some people were like, we need another set.</v>
+
+00:27:05.010 --> 00:27:05.540
+<v Jim Lin>And so</v>
+
+00:27:06.310 --> 00:27:36.800
+<v Jim Lin>I, I mean, maybe I remember wrong, but I think we designed antiquities and something really crazy short, like across 2 weekends because it was like we need another set designed by X day. And you know, and so like, I think we like, I think the four was pulled like 2 all nighters across two or three weekends and, and you know, came up with the outline for antiquities and we had a little more time to kind of flush it out into actual cards. I mean, and so we really like the idea of, you know, doing something centered around artifacts,</v>
+
+00:27:36.890 --> 00:27:50.930
+<v Jim Lin>matter, facts, you know, seemed really popular to us in terms of what people liked. You know, there weren't that many in Alpha, right? You know, so we kind of felt like this is a cool space to explore in. We created some pretty fun story stuff with</v>
+
+00:27:52.000 --> 00:27:55.480
+<v Jim Lin>pizza and Mishra and the the Brothers War and stuff like that.</v>
+
+00:27:57.130 --> 00:27:58.360
+<v Jim Lin>So I mean like.</v>
+
+00:28:00.090 --> 00:28:02.730
+<v Mark Rosewater>How did that come about? How did you guys come up? The Brothers War? How did that?</v>
+
+00:28:03.850 --> 00:28:06.550
+<v Jim Lin>I mean, it was one of those weird things where</v>
+
+00:28:07.700 --> 00:28:11.370
+<v Jim Lin>like, you know, there was there was an Urza card and Amisha card in,</v>
+
+00:28:12.600 --> 00:28:29.370
+<v Jim Lin>in AA and we noticed some weird patterns. I mean, like eventually, like, you know, Erza had two sets of glasses and Misha had nothing, right, You know. And so we eventually had this running joke, which never really made it into the flavor text, but we put some oblique references, and I think that essentially they were like,</v>
+
+00:28:30.380 --> 00:28:49.590
+<v Jim Lin>you know, twins, except Erza got both heads and Misha had no head, was our running joke. And right. And so you see, like these things were like, Erza keeps having two sets of headgear and Misha never has any headgear, right? You know, So that was like our silly running joke was like, you know, Eartha got both heads, right? So.</v>
+
+00:28:51.060 --> 00:29:02.100
+<v Mark Rosewater>And one of the cool things about about it was you did this archaeology thing where it wasn't that the story was happening is that you were digging up things, learning about the story that happened long ago where how that idea come about.</v>
+
+00:29:03.320 --> 00:29:16.810
+<v Jim Lin>I mean, I think that was, you know, inspired by the idea of artifacts themselves. I mean, the name itself implies that these things are kind of from a lost age. They're not new, right? You know, And so we, I think we really leaned into that idea of,</v>
+
+00:29:17.630 --> 00:29:32.560
+<v Jim Lin>I mean, I, and I think maybe I'm attaching something afterwards, after the fact, but I think that was Richard's original vision for artifacts was these were kind of like lost relics, you know, and that's why there were so few of them in the original set, right? You know,</v>
+
+00:29:33.270 --> 00:29:47.360
+<v Jim Lin>and so I mean, there's some balance reasons you don't want to go too crazy with artifacts, obviously, just because since they're colorless, you know, they go into any deck in some ways. And so you have to be a little careful about, you know, how many of them you do. But so I think we really were just trying to lean into that whole,</v>
+
+00:29:48.680 --> 00:30:02.130
+<v Jim Lin>you know, discovering large lost relics. I'm sure in the back of our minds we had some, you know, Indiana Jones getting through the temple, you know, getting the, you know, discovering all the cool stuff thing in our minds, right, you know, so.</v>
+
+00:30:03.500 --> 00:30:16.150
+<v Mark Rosewater>Well, that's cool. So I I'm almost almost to my desk here, so we have to wrap up. So is there any last thoughts as looking back on your timeline magic, any final thoughts about sort of what you remember of of that time?</v>
+
+00:30:17.060 --> 00:30:17.980
+<v Jim Lin>Ohh I mean,</v>
+
+00:30:19.700 --> 00:30:22.750
+<v Jim Lin>I mean, obviously I'm really proud of what we created with magic. I mean</v>
+
+00:30:23.590 --> 00:30:39.540
+<v Jim Lin>it still amazes me how much we got wrong, but it was fine because we got the most important things right. You know? I think, you know, I don't think we can take full credit for that. Some of that a little bit that is luck, but I think there is quite a bit of design in there. Like I think</v>
+
+00:30:40.390 --> 00:30:56.080
+<v Jim Lin>at the heart of it we did kind of understand what made Magic great game of preserved that part of it. You know, even if we got lots of the details wrong, whether it was the timing rules or, you know, how we worked the cards originally and stuff like that, right, You know, so.</v>
+
+00:30:57.740 --> 00:31:18.520
+<v Mark Rosewater>OK, well, that's it's one of the things I enjoy talking to people that from way back when is just, I mean, I've been involved with for a long time, but you, you predate me. So here hearing some of the Super early stuff is always fun for me. So anyway, I'm now at my desk. So we all know that means means the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you, Jim, for joining us.</v>
+
+00:31:20.550 --> 00:31:22.080
+<v Jim Lin>It was great being here. Thank you.</v>
+
+00:31:22.170 --> 00:31:24.880
+<v Mark Rosewater>And guys, I'll see all of you next time. Bye bye.</v>

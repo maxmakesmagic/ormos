@@ -212,13 +212,11 @@ Until then, may you enjoy exploring the Forgotten Realms.
 
 ##### #855: Ice Age with Chris Page
 
-##### #855: Ice Age with Chris Page
-
 30:18
 
 I sit down with designer Chris page to talk about the design of *Ice Age.*
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork855_iceagewithchris_J237sdfh.mp3)
+[Listen and read the transcript](/podcasts/c5a5ebb3daed609a9e94377fdfe94e3a6ba298bad4bee24eb3f1d1580c139804) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork855_iceagewithchris_J237sdfh.mp3)
 
   
 
@@ -226,14 +224,12 @@ I sit down with designer Chris page to talk about the design of *Ice Age.*
 
 ##### #856: Parasitism
 
-##### #856: Parasitism
-
 30:39
 
 In this podcast, I talk about what the term "parasitism" means in *Magic* design and then look at the mechanics in Standard and talk about how parasitic they are.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork856_parasitism_jwu37ysf.mp3)
+[Listen and read the transcript](/podcasts/e5e8fbf7820dce6fddfdf49cf9f125951c517197f6f76d7c3afeea5065543b78) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork856_parasitism_jwu37ysf.mp3)
 
-*   [**Episode 854**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork854_creaturetokenspart2_DKj23hfh.mp3) Creature Tokens, Part 2
-*   [**Episode 853**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork853_odywithrandybuehler_DJj237fh.mp3) *Odyssey* with Randy Buehler
-*   [**Episode 852**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork852_tokenspart1_2377sdhd.mp3) Creature Tokens, Part 1
+*   [**Episode 854**](/podcasts/e5ea362f4649c1d35fc8cb421a13ea329f368c378294bf04a19dff0c3accb26f) Creature Tokens, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork854_creaturetokenspart2_DKj23hfh.mp3)
+*   [**Episode 853**](/podcasts/3c9629f711db59ab25b3bf7a83e283b108ec84d27f97820902e5059fbc541344) *Odyssey* with Randy Buehler · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork853_odywithrandybuehler_DJj237fh.mp3)
+*   [**Episode 852**](/podcasts/2a8e179d0d29a2da1c42177b2a818f5b2731fd5e6d2a6701b3d9912bfbe9e3dd) Creature Tokens, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork852_tokenspart1_2377sdhd.mp3)

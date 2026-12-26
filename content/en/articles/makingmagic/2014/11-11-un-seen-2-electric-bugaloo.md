@@ -559,7 +559,7 @@ Last podcast, I continued a series I called "Lessons Learned," where I talked ab
 This podcast starts a new ten-part series about two-color pairs. I start with white-blue.
 
 *   [**Episode 173**](http://media.wizards.com/2014/podcasts/magic/drivetowork173_whiteblue.mp3) : White-Blue (14.2 MB)
-*   [**Episode 172**](https://web.archive.org/web/20141111000000/http://media.wizards.com/2014/podcasts/magic/drivetowork172_lessonslearnedpart6.mp3%20%20) : Lessons Learned, Part 6 (17.0 MB)
+*   [**Episode 172**](/podcasts/7a8acd27e93c8510df9f01c333bcb0aa7dd36a4c88c7ab6a0c687c305f5d7ecd) : Lessons Learned, Part 6 (17.0 MB) · [MP3](https://media.wizards.com/2014/podcasts/magic/drivetowork172_lessonslearnedpart6.mp3)
 *   [**Episode 171**](http://media.wizards.com/2014/podcasts/magic/drivetowork171_lessonslearnedpart5.mp3) : Lessons Learned, Part 5 (13.1 MB)
 *   [**Episode 170**](http://media.wizards.com/2014/podcasts/magic/drivetowork170_2004.mp3) : 2004 (16.1 MB)
 *   [**Episode 169**](http://media.wizards.com/2014/podcasts/magic/drivetowork169_onslaughtpart6.mp3) : *Onslaught,* Part 6 (15.6 MB)  

@@ -1,0 +1,766 @@
+WEBVTT
+
+00:00:01.300 --> 00:00:24.610
+<v Mark Rosewater>I'm pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK so today I have an interesting topic. It is what is known as success paralysis. So I'm going to explain what it is and explain how it applies to magic and Magic design. OK, so explain that. Let me first talk about how it came up. So</v>
+
+00:00:25.920 --> 00:00:55.760
+<v Mark Rosewater>I as I'm recording this, I am starting up after my, after my holiday break. Over the holiday break, I ran a head-to-head that was about possible changes to commander. And one of the feedbacks I got from a bunch of people was commanders in such a good place. Why are we talking about changing it? Why are we even having conversations about, you know, it's, it's not broke, don't fix it. You know, it's it's</v>
+
+00:00:55.830 --> 00:00:57.440
+<v Mark Rosewater>it's in a good place, so leave it alone.</v>
+
+00:00:58.850 --> 00:01:17.580
+<v Mark Rosewater>And what I made me realize is that I think it might be falling victim to something known as success paralysis. So I wanted to talk about that and talk about how it's impacted magic and something that it is a concern that we've had been worried about in Magic design. So let me explain what success paralysis is.</v>
+
+00:01:18.190 --> 00:01:38.660
+<v Mark Rosewater>So the idea is you make something and it is successful. OK, So what happens is if you've ever heard me, I always talk about how restrictions breed creativity. But I have another saying that I say a lot, which is success breeds repetition. And what I mean by that is when you</v>
+
+00:01:40.410 --> 00:01:56.920
+<v Mark Rosewater>when you do something and it is successful, there's a lot of encouragement to repeat those things because they were successful. And one of the biggest things that happens when you are successful for the first time is</v>
+
+00:01:58.760 --> 00:02:06.690
+<v Mark Rosewater>the the pressure to do what you've done is very high because doing what you've done got you to where you are.</v>
+
+00:02:08.590 --> 00:02:14.760
+<v Mark Rosewater>But one of the the dangers of that is if you look at the things that have truly been</v>
+
+00:02:16.540 --> 00:02:20.530
+<v Mark Rosewater>long term successful and Magic in my mind is a good example.</v>
+
+00:02:21.880 --> 00:02:36.950
+<v Mark Rosewater>You know, one of the things that magic really had to worry about early on was this exact problem. So part of what I wanted to do today is go back and look at early magic and talk a little bit about one of the things that is very important for us is</v>
+
+00:02:38.620 --> 00:03:00.950
+<v Mark Rosewater>so like when you do something and you are successful, you don't necessarily know what it is that causes your success. You don't, I mean, you might have some ideas and you might have some guesses. What you know is this thing as a whole was successful and so you're hesitant to change anything.</v>
+
+00:03:02.360 --> 00:03:10.270
+<v Mark Rosewater>So my, my example here, I wanted to start with I'm talking a bunch of examples today, but my, my first example is a card from Alpha called Terror.</v>
+
+00:03:11.760 --> 00:03:24.180
+<v Mark Rosewater>Um, so Terror Richard Garfield obviously made the card and Terror says I think it's destroyed target, non artifact, nonblack creature and it can't be regenerated.</v>
+
+00:03:25.120 --> 00:03:30.410
+<v Mark Rosewater>And the idea is that I was killing somebody with fright.</v>
+
+00:03:31.370 --> 00:03:51.040
+<v Mark Rosewater>You know that the flavor of the card is I'm I'm scaring you to death. And the reason that the card said none artifact is well, like artifacts don't emotions. How do you scare artifacts? And black preachers? They're used to scary things. It's hard to scare a black creature to death. I'm not even sure why he put the anti regeneration clause on there.</v>
+
+00:03:52.210 --> 00:03:57.220
+<v Mark Rosewater>My guess is that there was some regeneration and he wanted to make sure there were answers for it.</v>
+
+00:03:58.520 --> 00:04:10.210
+<v Mark Rosewater>I'm not sure why Tear was the place. I mean, from a flavour standpoint, I don't know why you're so. I mean, maybe if you're so afraid that regeneration won't help you, I'm I'm I'm not sure. But anyway, Richard</v>
+
+00:04:11.110 --> 00:04:24.040
+<v Mark Rosewater>tear, that was tear and tear when when the game first came out, terror was a popular card and it it definitely, you know, was Uber flavorful and stuff. So for many years, for a while,</v>
+
+00:04:25.240 --> 00:04:25.880
+<v Mark Rosewater>be</v>
+
+00:04:27.300 --> 00:04:28.150
+<v Mark Rosewater>destroyed.</v>
+
+00:04:29.670 --> 00:04:49.380
+<v Mark Rosewater>Yeah. Black cars couldn't destroy artifacts or black preachers because that's what terror, you know, like alpha had come out. Magic was very successful. This was the main Black Hills Bell and it didn't kill artifact creatures or black creatures. And we're like, well, OK. Well, you know, I guess that's that's what black kill spells do.</v>
+
+00:04:51.050 --> 00:04:58.180
+<v Mark Rosewater>And eventually we got to the point of saying, ohh. Well, I think the reason it doesn't kill artifacts is more of a</v>
+
+00:04:58.990 --> 00:05:28.900
+<v Mark Rosewater>a flavour thing. And I mean I don't think black is supposed to. I mean black wasn't what black wasn't able to kill artifacts. But artifact creatures black and kill things and things that are killable should be killable. And so eventually we took off the non artifact part, but we kept making cards and cards would kill non black things and usually prevented regeneration. And then at some point we're like why are we always housing regeneration? We even, we did it</v>
+
+00:05:28.970 --> 00:05:59.050
+<v Mark Rosewater>so much, we even at one point middle of vocabulary word. So rather than say destroy a creature can't be regenerated, we had a term called Berry. Like we did it so often we, we made-up a, a vocabulary word to say, ohh, well, this means you can't regenerate from it. And at some point we have to ask ourselves, man, regeneration sucks. Why does regeneration suck? Cuz all our best kill spells just don't let you regenerate. And we're like, well, why is that? And like, I don't know. I mean, that's what terror did and what disintegrated. Like there were cars in Alpha,</v>
+
+00:05:59.120 --> 00:06:26.920
+<v Mark Rosewater>we did that and we just started repeated it. But it's like, well, why? Why are we doing that? And we finally came to the conclusion of one of the ways to make regeneration matter is to not everybody. Like the whole point regeneration is if normally you would die instead, you won't die. So having every spell kind of hose regeneration really undermined regeneration. So at some point like, oh, OK, we can just kill things. We don't have to, you know, occasionally we could say they can't regenerate, but that doesn't have to be a normal thing.</v>
+
+00:06:28.460 --> 00:06:30.800
+<v Mark Rosewater>And then at some point we asked ourselves and said,</v>
+
+00:06:31.470 --> 00:06:42.120
+<v Mark Rosewater>well, why non black? Like why can't black hill black things? You know, like, OK, we get in tear. If I'm going to scare you to death, maybe it's hard to scare a black thing to death. But if I'm just going to,</v>
+
+00:06:43.240 --> 00:06:43.820
+<v Mark Rosewater>you know,</v>
+
+00:06:44.690 --> 00:07:09.920
+<v Mark Rosewater>do I'm gonna harm you to to death, Why? Why wouldn't black? Black has no qualms killing other black creatures. In fact, it was kind of antithetical. Like, like there are colors that might go out of like white might go out of his way does not harm white, but black doesn't like black is black only whatever it wants to do to get the job done. Black doesn't have any quality. So it was kind of weird. So we like the idea that there were</v>
+
+00:07:10.600 --> 00:07:14.630
+<v Mark Rosewater>that black, that black kills both had some restrictions. They didn't kill anything,</v>
+
+00:07:15.440 --> 00:07:39.690
+<v Mark Rosewater>but we finally came to conclusion that they didn't always have to be black. It didn't have to be. Well, you're like for a while, Black Hills still wasn't that good because it just never killed black things. And that was a that was a natural problem that black was splashing other colors to kill things because the Black Hill spills weren't efficient enough. And one of the major reasons was because it had this gaping hole of black things. OK, the reason I use terror as my example here is</v>
+
+00:07:41.130 --> 00:07:43.040
+<v Mark Rosewater>when Richard made Alpha,</v>
+
+00:07:44.150 --> 00:07:54.250
+<v Mark Rosewater>it was amazing. Magic was amazing. Obviously magic hit the ground running and it's obviously going for. We're on to what is that? 2020 is 27 years,</v>
+
+00:07:56.170 --> 00:08:10.560
+<v Mark Rosewater>but the, I think early on we, we had a little bit of, of the success paralysis problem where we, Richard would make decisions that were made for individual reasons on individual cards. Like</v>
+
+00:08:11.430 --> 00:08:13.360
+<v Mark Rosewater>the reason I use terrorist example is</v>
+
+00:08:14.890 --> 00:08:23.800
+<v Mark Rosewater>Richard made choices and did things because in the moment it served what he needed. Like he was trying to make a cool spell in terror.</v>
+
+00:08:24.550 --> 00:08:32.740
+<v Mark Rosewater>It wasn't necessary as an intention to say this is how all things should be for all times. It was. This makes sense here in this way</v>
+
+00:08:34.200 --> 00:08:37.440
+<v Mark Rosewater>and that. One of the things that is very hard is</v>
+
+00:08:38.860 --> 00:09:08.850
+<v Mark Rosewater>because you don't necessarily know why something is successful. There is a lot of pressure to go, well, everything. Well, it's a success because of everything. It's everything. It's everything we've done. And the reality is when you actually sit back and look at something, I mean, Alpha was amazing. I talk all the time about the golden trifecta. It invented the trading card game, it had the manna system, it had the color pie. Each of those things were really amazing things, but even those things,</v>
+
+00:09:09.620 --> 00:09:40.320
+<v Mark Rosewater>you know, there was room for improvement. You know, it's, it's not that they weren't amazing things. They were amazing things, but we learned things about them. For example, early on, you know, we did not maximize sort of how trading card games can work. You know, I'm saying it was other trading card game, for example, that had more than three rarities. Like when we find in mythic rare, it wasn't because we decided to do it first. Other people have been doing it and we realize, hey, it's kind of exciting to have something that doesn't show up.</v>
+
+00:09:40.390 --> 00:09:41.570
+<v Mark Rosewater>Free booster pack</v>
+
+00:09:42.880 --> 00:10:13.270
+<v Mark Rosewater>or you know, stuff like booster Fan, which we've done last year, which is adding in some extra value of here cards that exist in this ad, but an extra special versions and those extra special versions show up at a lower frequency, which has been very popular. There's a lot of things that we've been able to do with the trading card game to improve upon it as a trading card game. That's not to take away from alpha, not to take away from Richard did. And we never would have gotten to any of these improvements on the system without the original system.</v>
+
+00:10:13.360 --> 00:10:34.750
+<v Mark Rosewater>But the trading card game of it can be improved. And it's not just that the idea of doing premium versions, the idea of having collector numbers that you know, there's a lot of the idea of having, you know, there's a lot of things that original Magic didn't do that we have since done that just makes it a more tradable collectible thing.</v>
+
+00:10:35.710 --> 00:10:54.920
+<v Mark Rosewater>Likewise with the mandate system. You know, yes, the core media system is really cool, but there are a lot of incremental changes we've made to help it. You know, there are a lot of things we have done through mulligans, through different choices and how we make mana that has allowed us to help adjust with the, with the,</v>
+
+00:10:55.840 --> 00:11:09.530
+<v Mark Rosewater>the Manor system in a way that makes the Manor system play better. You know, we, we learned a lot of things about how what a set wants to have depending on its theme so that you can play the theme and the color pie.</v>
+
+00:11:11.050 --> 00:11:29.510
+<v Mark Rosewater>Somebody who's a a big proponent of the color pie. Look, the the basic essence was there in alpha, but there was a lot of fine tuning that we've done. There's a lot of, you know, there were choices Richard made. Like for example, one of the things that's very true about alpha early on was Richard wasn't trying to make,</v>
+
+00:11:30.270 --> 00:11:41.050
+<v Mark Rosewater>he was trying to do a proof of concept of his original game. And so a lot of what he did is he just made cool cards. Yes, there was a color pie, but it wasn't quite as</v>
+
+00:11:41.710 --> 00:12:02.480
+<v Mark Rosewater>he was a little looser with the color pie because look, he was just trying to make a handful of cards, you know, And that if one blue card did damage or two of them did damage, well, it was flavorful. But as you start sort of carving out space and you're like, well, I, I get how Prodigal Sorcerer is flavorful in a vacuum. I can see why</v>
+
+00:12:03.460 --> 00:12:05.230
+<v Mark Rosewater>there's a card where you</v>
+
+00:12:06.260 --> 00:12:36.630
+<v Mark Rosewater>you did damage Psychic. What's it called? There's a blue car that does damage, but it harms you. That is a zionic blast. The idea is it harms you, but it allows you to do damage. But eventually we're like, ohh, well, these are cool flavorful cards, but we could capture that flavor. Oh, if we want, if we want to source or that's able to sort of do small type direct damage effects. Well, red can do that. That's, you know, like one of the things we realize is that one of the things</v>
+
+00:12:36.710 --> 00:12:57.650
+<v Mark Rosewater>of, of trying to make a game long term is being a little crisper and clear in the in the color pie of saying that when you just do a lot of one of that, it, it's very hard to say this doesn't do that when there's a card that does that. And so one of the things over time is we understand the delineation and how to,</v>
+
+00:12:59.110 --> 00:12:59.550
+<v Mark Rosewater>you know,</v>
+
+00:13:00.300 --> 00:13:06.980
+<v Mark Rosewater>a lot of early Magic was made on a card by card decision. And to be fair, I mean,</v>
+
+00:13:08.410 --> 00:13:19.070
+<v Mark Rosewater>this is not, I'm not really trying to knock Richard. What I'm trying to say is that when Richard made Magic, he had no idea what Magic would become.</v>
+
+00:13:19.680 --> 00:13:29.350
+<v Mark Rosewater>For example, he didn't know how many cards people would buy. He, you know, limited, it wasn't really a thing. So he wasn't really designing with limited in mind.</v>
+
+00:13:30.430 --> 00:13:37.600
+<v Mark Rosewater>There were 4 mats that wouldn't yet to be discovered. You know, there there's a lot of of what magic has become that magic wasn't.</v>
+
+00:13:38.930 --> 00:13:39.350
+<v Mark Rosewater>And</v>
+
+00:13:40.100 --> 00:13:56.420
+<v Mark Rosewater>Richard did an amazing job of sort of bringing to life a thing. But in doing so, because he, I mean, it's not like he shouldn't have known where the game was going or you know, I'm saying he was just making something cool unto itself. And because of that,</v>
+
+00:13:57.110 --> 00:14:06.860
+<v Mark Rosewater>because of the nature of what he was making, Richard prioritized optimizing the flavor on a carbon card basis. He didn't optimize the like</v>
+
+00:14:07.520 --> 00:14:14.170
+<v Mark Rosewater>because magic was small and he was, you know, it was the first time we've ever done it. He was just trying to capture people's imaginations. And</v>
+
+00:14:15.050 --> 00:14:26.490
+<v Mark Rosewater>the other thing is, I'm not saying alpha should have been any different. If I was a time traveler, I don't know if I would change alpha. You change alpha, maybe the game doesn't become the hit and then it just dies and it doesn't at the time to evolve into what it becomes.</v>
+
+00:14:27.140 --> 00:14:37.650
+<v Mark Rosewater>But my, my, my point here is that when Richard made alpha, he made decisions based on what he needed to do at the time he was making alpha. And it's interesting</v>
+
+00:14:39.320 --> 00:14:43.270
+<v Mark Rosewater>as someone who's designed magic for 25 years, this year</v>
+
+00:14:44.800 --> 00:15:08.220
+<v Mark Rosewater>can look back and lot of ways I like to think of Alpha as kind of like being like the Model T, right? That if you look at modern cars, well, the Model T seems it's very quaint old thing, but it's like it was the first car. There's a lot of leaps that it made and a lot of things that it did that were 4 inch day amazing because no one had done that before.</v>
+
+00:15:09.460 --> 00:15:40.040
+<v Mark Rosewater>And that one of the things that I'm trying to say, and this is one of the things about success paralysis is that anything you make can be improved. Not because you're not you didn't do a good job, not because it's not an amazing thing. Magic is an amazing thing. It's an amazing game. But the, the, and this is sort of my, my lesson of the day here. The true thing is that things will evolve and that you have to let things evolve. That you have to</v>
+
+00:15:40.140 --> 00:15:49.070
+<v Mark Rosewater>say OK this thing is good, but how can I make it better? And that one of magic successes, I truly believe is</v>
+
+00:15:50.920 --> 00:16:16.680
+<v Mark Rosewater>while we were trying to honor what came before and, and very much that's been important to us, we didn't want to, not to be afraid to, to do something bold and make it better. And one of the interesting things is when I look back at a lot of the things I did that at the time were very carving out new space, one of the resistance I would get was that's not what Magic is.</v>
+
+00:16:17.280 --> 00:16:21.410
+<v Mark Rosewater>For example, I remember when I first made the split cards</v>
+
+00:16:22.150 --> 00:16:37.220
+<v Mark Rosewater>that Magic had a frame and a Magic frame looked a certain way. And when I said, well, how about this car that just does something a little different? There's not one car, but two cards. There are people like, but that's that's not what Magic is that not that's not how Magic looks.</v>
+
+00:16:38.600 --> 00:16:56.570
+<v Mark Rosewater>Or when I was doing industry, they were trying to do the double faced cards like no, no, no Magic cards have a back. That's the defining quality Magic cards. You are changing something fundamental that shouldn't be changed. Likewise, I know for example, when we were doing pitch cards in original alliances like Force of Will,</v>
+
+00:16:57.890 --> 00:17:00.380
+<v Mark Rosewater>OHH, the the</v>
+
+00:17:01.560 --> 00:17:14.360
+<v Mark Rosewater>customer service wrote a letter to the president and part of one of the things they really disliked was the pitch cards. Because before the pitch cards, if you were tapped out, you, if your opponent was tapped out, you knew they couldn't do anything.</v>
+
+00:17:15.050 --> 00:17:33.470
+<v Mark Rosewater>And you know, there's this moment in game play, we're like, oh, they're tapped out Foo, OK, I know they can't do anything. Let me do something. And all of a sudden we're introducing this idea that, well, even though they're tapped out, something still can be done. And it's like, no, no, no, that's, that's the essence of Magic is that you can you, you know, when your opponent tapped out, they can't do anything.</v>
+
+00:17:34.190 --> 00:17:34.800
+<v Mark Rosewater>Um,</v>
+
+00:17:36.120 --> 00:17:38.920
+<v Mark Rosewater>and that is something that is very interesting to me of</v>
+
+00:17:40.500 --> 00:17:41.040
+<v Mark Rosewater>there.</v>
+
+00:17:41.850 --> 00:17:46.140
+<v Mark Rosewater>They're really, and This is why success paralysis is so important to understand</v>
+
+00:17:48.960 --> 00:17:51.700
+<v Mark Rosewater>there. When you are successful,</v>
+
+00:17:52.460 --> 00:17:53.060
+<v Mark Rosewater>um,</v>
+
+00:17:53.770 --> 00:18:03.100
+<v Mark Rosewater>there is this inherent fear that changing something about what you've done, like you'll undo the thing that made it successful.</v>
+
+00:18:04.380 --> 00:18:24.860
+<v Mark Rosewater>You know, that everything is going great. I don't want to mess with anything. I mean, and a lot of like superstitions, for example, like I know in sports, the idea that, you know, a player does something and then has great luck and like, oh, I got to keep doing that thing. Oh, I gotta wear these socks or I have to, you know, that there's something that</v>
+
+00:18:26.310 --> 00:18:45.220
+<v Mark Rosewater>it is human, human nature to be superstitious and to sort of lock on to what has been done. But one of the things that I'm trying to stress today, and this really applies to more than just game design, but I talk about game design, which is you gotta love your darlings, but</v>
+
+00:18:46.680 --> 00:19:04.030
+<v Mark Rosewater>you have to be willing to push beyond what you've done. You have to be willing to say, yes, I did this and yes, this was successful. But you know you one of the things that I I really think has been a big part of Magic's long term success is</v>
+
+00:19:05.770 --> 00:19:18.070
+<v Mark Rosewater>we didn't just sit on alpha and say this is amazing, we will change nothing. What we said is this is amazing. How can we make it more amazing that one of the things that</v>
+
+00:19:18.880 --> 00:19:28.360
+<v Mark Rosewater>I think that R&amp;D has been very good about is never assuming that because we've done something certain way that that's necessarily the best way we've done it.</v>
+
+00:19:29.630 --> 00:19:38.140
+<v Mark Rosewater>One of the things that comes up all the time is there are a lot of decisions that we've made that we kind of made. And then that's that's what we did.</v>
+
+00:19:39.500 --> 00:20:09.790
+<v Mark Rosewater>So our example, something that I mean, I'm just giving you some examples from work. So one of the things that they like to do at work is take a known thing and say, why do we do it that way? And I'll give a couple of examples. So Erik Lauer shortly after he started, this is back when we were doing blocks. So we would do a block, we would have a large set, then a small set, then a small set, sometimes a large set. And the way we drafted was you would, let's say it was the third sets come out. So you would have large, small, small. We would open up a large.</v>
+
+00:20:09.860 --> 00:20:14.170
+<v Mark Rosewater>Didn't draft the first set, then open up the second set and draft it, then open up the third set and draft it.</v>
+
+00:20:15.000 --> 00:20:34.400
+<v Mark Rosewater>And one of the problems we were having was ohh, man, it was really hard to put themes in the third set that would matter and limited that. We had to make them so loud so that you know you would go, ohh, I know I'm going to open the third pack and man, it delivers this theme. Well, maybe I should think about it so that if I get there, I'm prepared for it.</v>
+
+00:20:36.030 --> 00:20:46.110
+<v Mark Rosewater>And shortly after Eric started, Eric said, hey, I'm curious, why do we draft in the order that the boosters came out?</v>
+
+00:20:46.870 --> 00:20:48.550
+<v Mark Rosewater>And we said, what do you mean he goes, well,</v>
+
+00:20:49.480 --> 00:20:59.010
+<v Mark Rosewater>we always do large, small, small when there's three sets out. Why why don't we do small, small, large? Why don't we go backwards? Why don't we open U the newest set first?</v>
+
+00:21:00.260 --> 00:21:02.230
+<v Mark Rosewater>And what we said is ohh,</v>
+
+00:21:03.420 --> 00:21:12.010
+<v Mark Rosewater>we it's not that we did largest balls molecules. We hadn't thought about it. It's just the it's sort of like it was the way that seemed. I don't know the</v>
+
+00:21:12.940 --> 00:21:43.400
+<v Mark Rosewater>it's just no one thought about it. And so we just opened them like I opened up a large set, then comes the small set. OK, I'll open the two large first, then open the small and then like it, it wasn't something we thought about. And once Eric proposed it and said, look, if we open up the last set first, we don't have to make the theme so loud that it's the first thing you open up. Oh, now you have, you know, you can change that dynamic of it. And so we said, oh, that's an interesting idea. And so</v>
+
+00:21:43.480 --> 00:21:46.680
+<v Mark Rosewater>we went back and we tried drafting that way</v>
+
+00:21:48.030 --> 00:21:49.280
+<v Mark Rosewater>and it was better,</v>
+
+00:21:49.920 --> 00:22:03.710
+<v Mark Rosewater>you know, and it really changed what we needed to do to make the third set, to some extent, the second set work better, make the themes work better. And it really was an improvement. And it just came from us saying, because sometimes you make decisions</v>
+
+00:22:05.990 --> 00:22:11.140
+<v Mark Rosewater>like one of the things, this is a writing thing that I, I, I sense all the time, which is</v>
+
+00:22:13.120 --> 00:22:21.440
+<v Mark Rosewater>sometimes when you get stuck in writing and you don't know where to go, you have to take your premises and question, does this have to be?</v>
+
+00:22:22.930 --> 00:22:24.630
+<v Mark Rosewater>And when you when you ask yourself</v>
+
+00:22:25.590 --> 00:22:36.810
+<v Mark Rosewater>why am I doing something, one of the things you'll often find is you're doing it for a larger reason. But that larger wheezing could be addressed making smaller, different, smaller choices.</v>
+
+00:22:37.700 --> 00:22:46.660
+<v Mark Rosewater>Um, like, ohh. Well, the reason I needed this character in the story was I needed someone who was a nurse.</v>
+
+00:22:47.430 --> 00:23:07.410
+<v Mark Rosewater>And so maybe the lowest hanging fruit was you meet the character at the hospital. But if the hospital doesn't work in your script, well, maybe you meet someone who's a nurse, but they're not in hospital. They're not when you first meet them, they're not in the situation, you know, like obviously if they're a nurse, the most likely place you'd find a nurse is in a hospital. But what if</v>
+
+00:23:08.090 --> 00:23:15.900
+<v Mark Rosewater>you meet the nurse at the drive-in movie? You know, what if you meet the nurse at the hardware store? Like there's other places the nurse could be.</v>
+
+00:23:17.420 --> 00:23:33.650
+<v Mark Rosewater>And so one of the things about writing is the idea of like, why did I go to the hospital? I needed a nurse. Ohh, I didn't need the hospital, I needed the nurse. And design is similar in that sometimes you have to go back and say why do we do that?</v>
+
+00:23:35.200 --> 00:23:37.140
+<v Mark Rosewater>Now, the interesting thing is sometimes.</v>
+
+00:23:38.180 --> 00:23:45.510
+<v Mark Rosewater>So here's a question that we get asked and I don't even know the answer. This is something we've been discussing, which is why 15 cards in a pack.</v>
+
+00:23:46.640 --> 00:24:00.110
+<v Mark Rosewater>When Magic started, it was 15 cards. And we, we spent some time going back and looking at it and trying to understand the nature of why. I mean, we talked to Richard like why we think 15 cards. The funny thing is</v>
+
+00:24:01.770 --> 00:24:22.520
+<v Mark Rosewater>I think the number one reason to why cards came in packs of 15 is that the printer who made other trading card games. Other or not trading card games are other trading cards. I think 15 was the default for our printer of just when they made training cards. This is what they put in the pack, I think.</v>
+
+00:24:23.980 --> 00:24:45.230
+<v Mark Rosewater>And one of the things we definitely asked is now one of the interesting things about decisions you make is you make decisions and then those decisions are what is and you build around them. So another reason for success paralysis can also be OK, Well, choices were made. I accept those choices were made. I build around those choices</v>
+
+00:24:46.100 --> 00:24:53.410
+<v Mark Rosewater>and now those choices become very ingrained because we built around those choices. And the 15 car packs is a good example where</v>
+
+00:24:54.450 --> 00:25:06.920
+<v Mark Rosewater>while there are a lot of reasons why we might have started at 15, because we were at 15, a lot of our technology of how to do things has evolved along with being 15. Like one of the</v>
+
+00:25:08.140 --> 00:25:14.590
+<v Mark Rosewater>interesting thing is whenever we change something, you start to learn about</v>
+
+00:25:15.660 --> 00:25:33.110
+<v Mark Rosewater>how previous things, like for example, we used to do design and development, now we do vision design, set design, lay design. Now there's a lot of overlap. It's not as if the previous system didn't do a lot of the things done in the current system.</v>
+
+00:25:34.020 --> 00:25:58.370
+<v Mark Rosewater>But by the nature of what it is, whenever you change over your systems, it requires you to sort of question how and why you're doing things. Because sometimes you are doing things to meet the old system, not necessary because it's the best thing, but that it matched the system that you were working with. And so one of the things that I think is very important when you are working on your systems and stuff is</v>
+
+00:26:02.960 --> 00:26:06.940
+<v Mark Rosewater>being willing to look and ask why is something the way it is.</v>
+
+00:26:09.700 --> 00:26:11.150
+<v Mark Rosewater>And like I said, the</v>
+
+00:26:13.650 --> 00:26:20.580
+<v Mark Rosewater>IT is not. You are not dismissing what came before because you are trying to find ways to make it better.</v>
+
+00:26:21.720 --> 00:26:27.260
+<v Mark Rosewater>Us improving upon alpha is not us saying Alpha was bad. Alpha was amazing,</v>
+
+00:26:28.020 --> 00:26:30.100
+<v Mark Rosewater>but it's also us saying,</v>
+
+00:26:30.780 --> 00:26:36.160
+<v Mark Rosewater>OK, well can we take something that is truly amazing and make it better?</v>
+
+00:26:37.110 --> 00:26:46.230
+<v Mark Rosewater>And that, like I said, that is one of the things that I think one of the causes of success, success paralysis, is</v>
+
+00:26:47.370 --> 00:26:48.330
+<v Mark Rosewater>on some level</v>
+
+00:26:49.850 --> 00:26:55.850
+<v Mark Rosewater>you don't always know what. Classic success, like magic, is a very complex game. There are a lot of moving pieces</v>
+
+00:26:56.610 --> 00:27:15.240
+<v Mark Rosewater>and one of the things, so I'm going to use my metaphor here, of Jenga. So Jenga, for those that don't know, is the game where you have thin pieces of wood and they go three by three, but they alternate the direction they go in and you build a tower. And the idea is</v>
+
+00:27:17.630 --> 00:27:26.210
+<v Mark Rosewater>you pull out a piece of wood and then stack it on top. And the idea is you keep going to someone knocks over the tower. So the reason I'm used Jenga here is my thing is</v>
+
+00:27:28.030 --> 00:27:44.990
+<v Mark Rosewater>I think, I think when you make something, it is like a Jenga tower. And what that means is what is supporting the tower, what is holding it up. The answer is it's not every piece of wood. There are things in the Jenga tower that there's no weight being put upon them,</v>
+
+00:27:45.650 --> 00:27:47.480
+<v Mark Rosewater>that if I take that piece of wood out,</v>
+
+00:27:48.160 --> 00:27:50.900
+<v Mark Rosewater>the integrity of the tower will not be harmed.</v>
+
+00:27:51.850 --> 00:27:59.110
+<v Mark Rosewater>But there's pieces that when I take it out, Oh my goodness, there's a lot leaning on that piece. And that piece could be what tumbles the tower.</v>
+
+00:27:59.980 --> 00:28:08.260
+<v Mark Rosewater>So part of what working with something that is successful is kind of like dealing with a Jenga tower.</v>
+
+00:28:09.160 --> 00:28:16.050
+<v Mark Rosewater>And what I mean by that is you have to figure out what are the pieces that are holding it up and what pieces aren't.</v>
+
+00:28:17.750 --> 00:28:19.030
+<v Mark Rosewater>Because if you</v>
+
+00:28:20.730 --> 00:28:33.140
+<v Mark Rosewater>a lot of what magic had been, if you go back and look at the history of magic is us saying what are what are the pieces holding magic up? What are the things that are crucial and important?</v>
+
+00:28:35.360 --> 00:28:53.300
+<v Mark Rosewater>And some things like for example, I mean, the one thing that's very interesting, if you look at early Magic I, I did a whole article about this, which is there are a lot of things that people take as essential, crucial parts of Magic that simply were not there when the game began that were something that got added along the way.</v>
+
+00:28:55.450 --> 00:28:58.080
+<v Mark Rosewater>A good example might be formats.</v>
+
+00:28:58.750 --> 00:29:00.220
+<v Mark Rosewater>When Magic first came out.</v>
+
+00:29:01.450 --> 00:29:11.380
+<v Mark Rosewater>You just I mean for example, imagine first came out, there was no card restrictions. You could play as many cards as you wanted. The deck restrictions was 40 cards, not 60 cards</v>
+
+00:29:12.030 --> 00:29:20.380
+<v Mark Rosewater>and you just played any, you play whatever card you owned. There was no, there was no structure saying well like the idea of formats didn't exist yet,</v>
+
+00:29:22.620 --> 00:29:24.800
+<v Mark Rosewater>the idea of limited didn't. I mean</v>
+
+00:29:26.940 --> 00:29:36.720
+<v Mark Rosewater>the play testers in alpha did goof around a little bit with doing some some limited stuff and they didn't really build it in alpha wasn't designed for limited. That is really something that came later.</v>
+
+00:29:37.510 --> 00:29:38.140
+<v Mark Rosewater>Um,</v>
+
+00:29:38.810 --> 00:29:41.630
+<v Mark Rosewater>and there are a lot of just even basic rule concepts,</v>
+
+00:29:42.990 --> 00:29:51.030
+<v Mark Rosewater>the idea of last in first out or, or the, the stack that Maggie didn't start with the stack didn't start with last in first out.</v>
+
+00:29:52.670 --> 00:30:12.500
+<v Mark Rosewater>You know, there are a lot of things that you might think of as being integral to what the game is that didn't start there. Likewise, there were things that were part of the game, For example, when magic first began, anti was not just an optional part of the game. I mean, was</v>
+
+00:30:13.670 --> 00:30:44.430
+<v Mark Rosewater>it was basically a mandatory thing that I don't know if the rule book said, well, you can opt out of this if you want to. Although Richard was very big from early, early on on house rules. I think the idea was the game you were supposed to play the game for Anti, but you know, people could use house rules and not play for Andy, but Andy was a big part of the game in the game started. Now, once again, I've explained this before, but real quickly, the reason Richard built anti into the game had a lot to do with what he expected of the game.</v>
+
+00:30:44.600 --> 00:31:16.130
+<v Mark Rosewater>One of his big concerns was he did not expect people to spend lots of money on the game. He thought people would spend as much money as they spend on a board game. And then that's what they own. And the problem is that you only spent 2030 bucks on magic and then that's all you ever owned. Well, at some point we start getting stale because you playing the same things. And that one of the things that was cool about the game was that it could it could it could ebb and flow. So he put he, the reason that he put in Auntie was when he was a kid, he used to play marbles</v>
+
+00:31:16.250 --> 00:31:22.120
+<v Mark Rosewater>and he really liked the idea that the that you could lose your piece, that you could trade your pieces just</v>
+
+00:31:23.010 --> 00:31:50.930
+<v Mark Rosewater>kept the game being dynamic. And so Richard for anti originally as a means to well, if people are not going to spend a lot of money, this is something built into the system. They'll make sure that there's a variety of change. The decks will change by nature, not because I'm buying new cards, but because I'm playing with my friends and we're training cards amongst ourselves. Also, in Richard's first imagination of what Magic was, because it was a smaller game, it was something you played with your friends.</v>
+
+00:31:52.240 --> 00:32:08.720
+<v Mark Rosewater>Like another thing they added to Magic that wasn't originally the idea of tournaments. The idea that I'm going to go to a store and play with people I don't know. Or maybe I do know, but not necessarily my friends, but people I know from the store that I can go play with people I don't know. And that sort of sense.</v>
+
+00:32:10.130 --> 00:32:34.080
+<v Mark Rosewater>Well, playing ante with my friends where these are people I play all the time. Well, hey, my cards are in the system. If I lose it to my friend Bobby or or Sue, well, maybe next time I went back from them. But if I lose it to a stranger, then that's the only time I've ever going to see them. Then it's gone forever. It's for it's out of my system. So a lot of anti assumed things based upon where magic Richard could imagined magic being because on some level</v>
+
+00:32:35.040 --> 00:32:43.550
+<v Mark Rosewater>Magic what magic became happening is such a crazy out there possibility that it just didn't make sense to plan for it.</v>
+
+00:32:45.140 --> 00:33:15.070
+<v Mark Rosewater>And one of the things Richard said was he understood, for example, that there were broken cards at higher rarities, but because people wouldn't have that many, it's like, well, you're just not going to have that many broken cards. It's not a problem. And he said, well, it will be a problem if this is a runaway hit and people have lots of cards, but OK, we'll solve that problem. We get there. And that problem, you know, ended up abandoned restrictions, lists and formats. And, you know, there are a lot of things that came along later</v>
+
+00:33:15.170 --> 00:33:32.500
+<v Mark Rosewater>that dress some of the inequality of power. But for early Magic, when I'm like, hey, look, people are only going to have so many cards, I want exciting things to happen. You know, in that system it was OK to have some more powerful stuff because any one person wouldn't have that much power, was the idea.</v>
+
+00:33:33.340 --> 00:33:34.000
+<v Mark Rosewater>Um,</v>
+
+00:33:35.370 --> 00:33:37.240
+<v Mark Rosewater>but anyway, back to my Jenga.</v>
+
+00:33:38.630 --> 00:33:44.350
+<v Mark Rosewater>Part of working with something is figuring out where do the important things lie.</v>
+
+00:33:45.150 --> 00:33:54.890
+<v Mark Rosewater>And a lot of magic, looking back on magic is we recognize, for example, we recognize the golden trifecta. We recognize that, you know,</v>
+
+00:33:55.520 --> 00:34:07.500
+<v Mark Rosewater>the, the color pie and the Manor system and just the, the nature of a trading card game. We're all doing very important things now. Even those there was a there was room to improve upon them, but we didn't</v>
+
+00:34:09.160 --> 00:34:20.480
+<v Mark Rosewater>from very early on. If anything, like at some level we tighten things up. We said OK, like what? OK, let me talk about the rules. That's another thing that changed when Richard first made the game.</v>
+
+00:34:21.290 --> 00:34:39.620
+<v Mark Rosewater>The assumption was I'm playing with my friends. This is something that, you know, like any normal game, I'm going to sit down with my friends and play. And Richard said, you know what the nature of a trading card game means. New combination of things are going to happen. Now remember, this is really early</v>
+
+00:34:40.920 --> 00:34:47.500
+<v Mark Rosewater>when Magic first came out. Like I said, the the Internet as we know it wasn't really that mean. The Usenet was there, but it wasn't the</v>
+
+00:34:48.140 --> 00:35:13.470
+<v Mark Rosewater>like the worldwide web hadn't existed yet, you know? And so the idea of having information at your fingertips, the idea that I have a question, there's a place to go to answer it, especially about very narrow niche things like this game wasn't something that existed yet, right? So when Richard first made, he's like, OK, what's going to happen is weird interactions are going to happen, and then the group can decide what they think is going to happen.</v>
+
+00:35:14.120 --> 00:35:24.430
+<v Mark Rosewater>And so Richard really embraced the idea that one of the features of the game was because of the there's so many combinations interactions is you know what, people will figure it out.</v>
+
+00:35:25.710 --> 00:35:30.860
+<v Mark Rosewater>One of one of the the fun particle playing the game is ohh, weird things will happen in the union group have to figure out what goes on.</v>
+
+00:35:31.670 --> 00:36:01.480
+<v Mark Rosewater>But that assumes the game is small and you know, kitchen table that you're playing with your friends. As soon as it starts becoming a larger game where there's tournaments and you're playing against people you don't know that that's not a good system. And once again, it was a fine system for what he meant the most likely scenario of what the game would have been. But because that didn't end up being, you know, the, the rules were designed early on</v>
+
+00:36:01.610 --> 00:36:07.500
+<v Mark Rosewater>to be to make sense on a card by card basis and to maximize the flavor on a card by card basis.</v>
+
+00:36:08.320 --> 00:36:38.690
+<v Mark Rosewater>Once Magic started getting big, one of the things we realized was we needed a more concrete rule system. So 6 edition rules were, I mean, we have had small rule changes, but the 6th edition rule change was a pretty large rule change. Where the stack comes from. It really said we have because I don't know. There was an early issue of The Dualist where Tom Wiley was a rule manager at the time, made a chart to explain how all the rules</v>
+
+00:36:38.760 --> 00:36:43.220
+<v Mark Rosewater>Europe. And it was literally done as a rat maze</v>
+
+00:36:43.970 --> 00:37:14.440
+<v Mark Rosewater>because we were kind of making fun of the fact of how complicated and ornate the rules were at the time. And the point of 6th edition rules were to say in order for the game to be with the game wants to be, we need to have a universal system rules so that you don't have to learn on a card by card basis how things worked. A lot of early Magic was like, wow, this card does that, but this other card which is similar doesn't do that. You know, like, that's not a good thing.</v>
+
+00:37:14.510 --> 00:37:22.830
+<v Mark Rosewater>And what magic became that we needed a way for someone to learn the rules and then be able to apply it and figure out most of what's going on, what's happening.</v>
+
+00:37:23.620 --> 00:37:24.780
+<v Mark Rosewater>And that required us</v>
+
+00:37:25.460 --> 00:37:35.450
+<v Mark Rosewater>instead of building the rules carved by car, instead of band aiding things, we needed to build the rules from a structural standpoint and then make the cards match the structure.</v>
+
+00:37:36.550 --> 00:37:41.860
+<v Mark Rosewater>The same is true for the color pie where early on where there was just a small subset of cards,</v>
+
+00:37:43.350 --> 00:38:13.970
+<v Mark Rosewater>you could bleed things a little more there, even some breaks. But once we're like, look, we're gonna make 600 plus cards a year, actually more than that now. And we need to maintain like we need to have design space and we need to, you know, even though there might be thousands and thousands of cards, we want colors to feel consistent. And in order to do that, it required us sort of tightening the color pie and once again making some structural changes and then having card design</v>
+
+00:38:14.180 --> 00:38:17.150
+<v Mark Rosewater>match the larger structural changes. That's one of the big things,</v>
+
+00:38:18.930 --> 00:38:48.830
+<v Mark Rosewater>one of the pieces of the Jenga puzzle that we are multiple pieces that we, we, we slid out early on is saying that we have to move away from a system where every decision is made to maximize making the card better to something that's maximized making the game better. Because if you make too many decisions on card by card basis and you make enough cards, it gets too complicated and too hard to remember and follow. And so once we had a larger thing, we then had to sort of figure out how to make those</v>
+
+00:38:48.900 --> 00:38:50.240
+<v Mark Rosewater>systems work to allow it.</v>
+
+00:38:51.810 --> 00:38:52.360
+<v Mark Rosewater>Um,</v>
+
+00:38:54.510 --> 00:38:58.900
+<v Mark Rosewater>the other thing that is important when discussing success paralysis is</v>
+
+00:39:00.920 --> 00:39:05.160
+<v Mark Rosewater>question whenever you say to yourself, but that's the way we do it.</v>
+
+00:39:05.870 --> 00:39:19.160
+<v Mark Rosewater>Now, that's not to say that there aren't things that can't stay the same. You know, when I say question why you do something, I'm not saying that everything should be open to change. There are rules and Magic that we have not broken,</v>
+
+00:39:19.980 --> 00:39:31.820
+<v Mark Rosewater>but and, and Magic's Magic. Interesting case here. Magic, the game that breaks its own rules, right? That is kind of the nature of it that Richard said, OK, well I have rules and then individual cards might break those rules.</v>
+
+00:39:32.580 --> 00:39:34.450
+<v Mark Rosewater>Now, a there are</v>
+
+00:39:35.370 --> 00:39:46.560
+<v Mark Rosewater>one of the things you have to figure out is how these Majengo analogy again, which of the rules are pieces that really things rely on and which are ones that you can pull out.</v>
+
+00:39:47.280 --> 00:39:53.720
+<v Mark Rosewater>And the thing that is interesting is there are a lot of things. So let's say you do something for some amount of time,</v>
+
+00:39:54.320 --> 00:39:57.380
+<v Mark Rosewater>like for example, when Industry Rod came out, magic was I don't</v>
+
+00:39:58.820 --> 00:39:59.370
+<v Mark Rosewater>money.</v>
+
+00:40:00.100 --> 00:40:03.960
+<v Mark Rosewater>I wanted to come out and Magic was over 15 years, between 15 and 20 years old.</v>
+
+00:40:04.610 --> 00:40:33.900
+<v Mark Rosewater>And the point is, at that time, every Magic card had a back. So it's very easy to say, oh, well, I mean, that has to be important. For 15 years we've never not had a back. So clearly that must be an important part of the game. But one of the things we found when we started investigating is First off, we looked into how many people play with sleeves. Sleeves were not a thing that, you know, in the first beginning of Magic. Sleeves were on the thing. I mean, real quickly for people care</v>
+
+00:40:34.850 --> 00:40:44.090
+<v Mark Rosewater>sleeves existed prior to Magic because trading cards existed and there were protective sleeves for things like baseball cards.</v>
+
+00:40:44.940 --> 00:40:46.930
+<v Mark Rosewater>But the protective sleeves</v>
+
+00:40:48.920 --> 00:41:02.550
+<v Mark Rosewater>prior to Magic weren't made to be played. They were made to be displayed, right? That if I have a baseball card that I'm very proud of and I want to protect it,</v>
+
+00:41:03.630 --> 00:41:14.640
+<v Mark Rosewater>I'm not. It's not as if I I need to protect it while I'm using it. I just want to protect it. So a lot of the tools and things to protect your baseball card wasn't really practical.</v>
+
+00:41:16.310 --> 00:41:27.980
+<v Mark Rosewater>And So what happened was as Magic started, you know, sort of blossoming and you saw a need, there were companies that started saying, ohh, we can fill that need.</v>
+
+00:41:29.250 --> 00:41:40.670
+<v Mark Rosewater>And the idea of the modern sleep, like for example, the sleeves that existed prior to Magic, I think we're clear and thin.</v>
+
+00:41:42.550 --> 00:41:49.770
+<v Mark Rosewater>What Magic did is said we need thicker sleeves because we need to put up to the wear and tear of play, and we need backs on them</v>
+
+00:41:51.110 --> 00:42:21.740
+<v Mark Rosewater>because even when we just had Magic backs, there was wear and tear on the Magic backs. And that if you could, and not only printing was the exact same darkness, there were issues with seeing the back of your card. So eventually they said, OK, well, let's make opaque sleeve cards where you can see out of one side, you can't see out of the other side. And sleeves eventually sort of evolved. And I mean, now it wasn't just mad. The other thing that went on is because Magic was so successful</v>
+
+00:42:21.900 --> 00:42:29.150
+<v Mark Rosewater>it provided other trading card games. So not only did sleeves evolve because Magic existed, but other like Magic,</v>
+
+00:42:30.030 --> 00:42:32.510
+<v Mark Rosewater>Magic created other turn</v>
+
+00:42:33.170 --> 00:42:43.600
+<v Mark Rosewater>imagine it's existence propagated other trading card games. And so not only did Magic sort of build a need for itself, but it built a larger need for the</v>
+
+00:42:44.220 --> 00:42:46.430
+<v Mark Rosewater>the whole swath of trading card games.</v>
+
+00:42:48.240 --> 00:42:50.920
+<v Mark Rosewater>And what we found was that</v>
+
+00:42:51.730 --> 00:43:10.320
+<v Mark Rosewater>sleeves are very popular, so much so that the vast majority of people who play, especially in constructed, we're using sleeves like sleeves were, I forget what it was, but at the time of industry, when we did the research, and this is of industry, so this is years ago, it was over 90% / 90% of players when playing constructed used sleeves.</v>
+
+00:43:11.150 --> 00:43:38.650
+<v Mark Rosewater>And what we said is, OK, we're at a point now where the back not being the same, like that's another thing to remember is your game evolves. And so things that might not be true at one point aren't always necessarily not true. It is possible that early magic that the backs were one of those Jenga pieces that things were relying on. But as time went on and and other factors about to change, that was not the case.</v>
+
+00:43:39.990 --> 00:43:58.400
+<v Mark Rosewater>So one of the reasons you wanna ask thing and you wanna keep asking. So the point of this story is it's not just enough that you ask because because things can change. You want to be re asking. Like one of the things we do all the time is we'll constantly say this element of magic.</v>
+
+00:43:59.100 --> 00:44:01.590
+<v Mark Rosewater>Like one of the things that's very interesting when you ask yourself,</v>
+
+00:44:04.190 --> 00:44:15.510
+<v Mark Rosewater>why are these the rarities? Why are there that many boosters in the pack? Why do we draft in this way? We can like, like when you start getting the nitty gritty, you start opening up some very interesting questions. Now sometimes</v>
+
+00:44:16.350 --> 00:44:24.450
+<v Mark Rosewater>there are there are pieces of the Jenga puzzle that you don't want to pull out. There are things that the game does rely on. So it is not</v>
+
+00:44:25.500 --> 00:44:46.290
+<v Mark Rosewater>for as a good example, one of the things that I get asked all the time is yeah, yeah, yeah, the color pie exists. But would it be so bad if if you just let red destroy enchantment or, you know, it would be so bad if just, hey, could we just make one car, You know, if red normally doesn't do it, but well, one car does it. How bad is that?</v>
+
+00:44:47.140 --> 00:45:01.150
+<v Mark Rosewater>And the answer is especially in a game that has, you know, legacy formats, has games where you can play any card you want. Look, Commander is very popular and commander lets you play whatever card you want or mostly</v>
+
+00:45:02.830 --> 00:45:23.650
+<v Mark Rosewater>and like one of one of from a game design standpoint is a designer. One of my biggest problems commander is there's mistakes that we made cards that I wish we'd never printed that are just part of the game and warp things and, you know, definitely cause problems. And the idea that, well, can't we just make one card? Can you just make one break,</v>
+
+00:45:24.310 --> 00:45:29.040
+<v Mark Rosewater>know that really does cause problems and that you have to be careful? You know,</v>
+
+00:45:30.300 --> 00:45:35.970
+<v Mark Rosewater>there are things, there are rules that you should and can break, but there are also rules that you've got to be careful with.</v>
+
+00:45:37.330 --> 00:45:52.060
+<v Mark Rosewater>And so when I'm saying, when I'm talking about success paralysis and saying don't be paralyzed, I also want to be careful of I'm not saying that nothing is the cause of your success. I'm not saying that everything should change. I am saying that</v>
+
+00:45:52.950 --> 00:45:59.390
+<v Mark Rosewater>you need to be aware why and how your game is functioning and you need to constantly be asking yourself about it.</v>
+
+00:46:00.670 --> 00:46:03.410
+<v Mark Rosewater>That if you are too worried. Like</v>
+
+00:46:04.060 --> 00:46:08.860
+<v Mark Rosewater>my job essentially is head designer, is magic, is an ever evolving game.</v>
+
+00:46:09.600 --> 00:46:11.700
+<v Mark Rosewater>Yes, we're going to repeat things we've done,</v>
+
+00:46:12.520 --> 00:46:20.650
+<v Mark Rosewater>but we also have to go into brave new territory. So for example, let me talk a little bit about the onset could the onsets are interesting tool here.</v>
+
+00:46:21.290 --> 00:46:30.520
+<v Mark Rosewater>One of the things that I really appreciate about about silver bordered sats is it lets me experiment in a place that's a little safer to experiment.</v>
+
+00:46:31.220 --> 00:46:37.440
+<v Mark Rosewater>I'll take Unstable as my example. I don't know whether a black border wants, for example, to do another deck,</v>
+
+00:46:38.110 --> 00:46:55.010
+<v Mark Rosewater>but in order for me to really understand the dynamics of it, hey, I want to build, I want to build something with another deck. I want, I mean, the reason I made contraption A, I want to make contraptions, but I was really interested in how does it feel? What is it like? What does that kind of design space? And</v>
+
+00:46:55.800 --> 00:46:58.020
+<v Mark Rosewater>it is very hard to,</v>
+
+00:46:59.740 --> 00:47:11.510
+<v Mark Rosewater>there are things that that maybe we should or shouldn't do. And it is nice to have this space where I can sort of play and push boundaries a little bit with less consequences for the pushing of boundaries.</v>
+
+00:47:13.510 --> 00:47:43.380
+<v Mark Rosewater>Like one of the reasons, for example, that we have to be careful about where we push Magic is because of a larger structure. We support tournaments, we support competitive play. I have to be careful of the kind of things they do. So the fact that I have a resource like silver border, which is never being played in competitive play, there is No Fear that some world championship is going to hinge upon a silver border card, which means I can take some risks and try things with the silver border cards that I couldn't normally do. And because of that</v>
+
+00:47:43.480 --> 00:47:45.100
+<v Mark Rosewater>it left me test some things out.</v>
+
+00:47:46.460 --> 00:47:51.230
+<v Mark Rosewater>Host augments. Another good example where I was doing something a little bit out there with Host Augment,</v>
+
+00:47:52.450 --> 00:47:56.020
+<v Mark Rosewater>but I will say, having done it and having seen how it played,</v>
+
+00:47:57.120 --> 00:48:20.730
+<v Mark Rosewater>I believe that us doing it in Unstable has taken that and at least shifted it closer to maybe one day being something the black border could do. Now there are decisions made in Host Augment that I'm not sure Blackwater would make. Like one of the things I did because it was a silver border set is I really played up the goofiness of the premise. It's going to be half squirrel, half ninja</v>
+
+00:48:21.330 --> 00:48:22.370
+<v Mark Rosewater>from a from A</v>
+
+00:48:23.210 --> 00:48:49.320
+<v Mark Rosewater>non silly space. That is, you know, one of the things we would have to figure out if we I mean, once again, me saying this doesn't mean necessarily that tomorrow host augment is gonna be in black border, but it is saying that having done it in unstable, seeing the player reaction, understanding, it says, oh, there's elements of that. Maybe we could get there, but there's other elements, kind of like the silliness that I'm not sure the creative necessarily wants to be.</v>
+
+00:48:50.460 --> 00:48:55.170
+<v Mark Rosewater>It is definitely silly to have, you know, 1/2 squirrel, half ninja, whatever</v>
+
+00:48:56.680 --> 00:49:01.070
+<v Mark Rosewater>that brings with it a lot of other baggage. So you gotta be careful.</v>
+
+00:49:04.040 --> 00:49:24.070
+<v Mark Rosewater>But the, the, the, the take away, I mean, the sort of funny, I attracted it because it's raining. So this has gone a little longer than I anticipated as the case. Really, the thing that I'm trying to hammer home today is that one of the things that makes magic what it is, is</v>
+
+00:49:26.030 --> 00:49:36.370
+<v Mark Rosewater>there's a saying. So my favorite books, The whack on the side of the head about creative thinking might Doctor Roger Van Eck. And in that is a quote which is sacred. Cows make great steaks</v>
+
+00:49:38.320 --> 00:49:40.290
+<v Mark Rosewater>and what it means is</v>
+
+00:49:42.150 --> 00:49:46.560
+<v Mark Rosewater>you tend. There's a lot of equity that gets built up and doing something a certain way.</v>
+
+00:49:47.730 --> 00:49:53.060
+<v Mark Rosewater>One of the things that made the double faced cards exciting was it was very transgressive.</v>
+
+00:49:53.730 --> 00:50:23.980
+<v Mark Rosewater>We had never printed on the back of a Magic card. So all of a sudden to do that is, I understand it's disorienting for some people and some people like, oh, don't do that. But other people are like, ohh, you can do that. Like one of the challenges of my job is I want to surprise the players. I want to do things that make them go. I didn't know the game could do that. Well, in order for me to have the ability to do that, I need to play in spaces like I need into things we've never done before. And so by the very nature,</v>
+
+00:50:24.840 --> 00:50:41.270
+<v Mark Rosewater>on some level, a trading card game itself is half to fight this idea of success paralysis, we have to the my very job is saying, hey, we can keep reinventing what we do. We can keep finding new ways</v>
+
+00:50:43.110 --> 00:50:44.570
+<v Mark Rosewater>to break our rules.</v>
+
+00:50:46.390 --> 00:50:49.130
+<v Mark Rosewater>And you know, the,</v>
+
+00:50:49.870 --> 00:50:55.910
+<v Mark Rosewater>I don't think I have, I mean, I don't think any game or anything really has the luxury of success paralysis. I mean,</v>
+
+00:50:56.870 --> 00:51:17.210
+<v Mark Rosewater>I guess there are games that you make the game and you're done, you never touch it again. But any kind of game that has evolution or has, you know, additional pieces or extra addons, you don't really have the luxury of just never changing anything. And the key to it is really digging down deep and understanding</v>
+
+00:51:18.290 --> 00:51:35.470
+<v Mark Rosewater>what is doing the work that it needs to be done. And that a lot of great sort of strides in magic, like have come from someone like Erik Lauer going, well, we did this, but why did we do that? And have us look and go, Oh, well, here's why we did it, but we don't have to do that.</v>
+
+00:51:36.800 --> 00:51:49.730
+<v Mark Rosewater>And that, that is something I'm always, always striving to, is I like to question why things are and why we do things to understand of what is going on that isn't</v>
+
+00:51:50.820 --> 00:51:59.260
+<v Mark Rosewater>seeing that necessarily everything I question I should be breaking some things when I study and understand them, I'm like, oh, this is doing something important. There's a reason this is the way it is.</v>
+
+00:52:00.430 --> 00:52:14.450
+<v Mark Rosewater>Is a a Jenga piece that's holding up the Jenga tower. This is a bearing wall that's holding up the house. This is an important thing. OK? I gotta be careful not to mess with this, or at least have to understand if I mess with it what element of it I can't mess with.</v>
+
+00:52:16.730 --> 00:52:22.370
+<v Mark Rosewater>But anyway, the, the real point of today is just an understanding of</v>
+
+00:52:23.420 --> 00:52:32.510
+<v Mark Rosewater>success is good, but success brings with it its own share of problems. And one of those problems is a,</v>
+
+00:52:34.120 --> 00:53:04.600
+<v Mark Rosewater>a fear that if you change something right, the whole, the whole generator is going to be tumbling down. But what I'm saying is if you want to be successful in the long run, not just in the short run, but if you want to be something that is going to go on for years and years and years, you have to be willing to question the premises of what you're doing and continually, because things can change. And you have to be saying, I want to make the best thing I'm going to make. And part of doing that is questioning what has come before. And if you just use Magic,</v>
+
+00:53:04.680 --> 00:53:25.870
+<v Mark Rosewater>perfect example, I don't think Magic in his 27th year would be as good as it is if we weren't willing to to question things and say, hey, yes, this is amazing. Magic is a wonderful, terrific game, but can we make it better? OK guys, I'm now at work. So you got an extra long recording today thanks to</v>
+
+00:53:27.080 --> 00:53:37.130
+<v Mark Rosewater>traffic and rain. But anyway, I'm now here so we know what that means. This is the end of my drive to work. Instead of talking Magic, it's time for me to be making Magic. I'll see you guys next time. Bye bye.</v>

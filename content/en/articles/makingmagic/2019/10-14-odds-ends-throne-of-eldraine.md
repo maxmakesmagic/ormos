@@ -254,14 +254,12 @@ In this podcast, I discuss when, how, and why we make changes to the color pie.
 
 ##### #680: Diversity in Game Design
 
-##### #680: Diversity in Game Design
-
 32:58
 
 In August, I wrote an article about why [diversity matters in game design](/en/articles/makingmagic/2019/08-19-why-diversity-matters-in-game-design). This is my podcast version of that topic.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork680_diversityingamedesign_KmD2eeUT.mp3)
+[Listen and read the transcript](/podcasts/75cd288648016ba7ba76a30268217a0b8ad26dd001f21c41440bdd3603b55f7a) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork680_diversityingamedesign_KmD2eeUT.mp3)
 
-*   [**Episode 678**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork678_smalltalkwithsarah_MDeow39D.mp3) Small Talk with Sarah
-*   [**Episode 677**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork677_lifelessons_MDdwUDs2.mp3) Other People's Lessons – Lessons Learned
-*   [**Episode 676**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork676_lessonslearnedwar_gjDeh93U.mp3) Lessons Learned – *War of the Spark*
+*   [**Episode 678**](/podcasts/321c3597bd2eef2053f1d1823a26dfd3acfd971083ec8f74dc45d9f1ede47c56) Small Talk with Sarah · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork678_smalltalkwithsarah_MDeow39D.mp3)
+*   [**Episode 677**](/podcasts/32e0c21baf91fc3cf640b12f693ed6705986558e76fdb51b87bf994c5f077337) Other People's Lessons – Lessons Learned · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork677_lifelessons_MDdwUDs2.mp3)
+*   [**Episode 676**](/podcasts/0d69e497c5b1e84ce95f39289c2d486e268a349a6c4ff13ff11ff6229a61bcd0) Lessons Learned – *War of the Spark* · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork676_lessonslearnedwar_gjDeh93U.mp3)

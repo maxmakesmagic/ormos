@@ -317,13 +317,11 @@ Until then, may you let your thoughts be heard.
 
 ##### #917: Lorwyn with Aaron Forsythe
 
-##### #917: Lorwyn with Aaron Forsythe
-
 37:23
 
 I sit down with Designer Aaron Forsythe to talk about the design of *Lorwyn*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork917_lorwynwithaaron_dn28ndw1.mp3)
+[Listen and read the transcript](/podcasts/88e0a810709e84f50c212547c90453f2569d651ae7bd200d516f19545e31afeb) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork917_lorwynwithaaron_dn28ndw1.mp3)
 
   
 
@@ -331,14 +329,12 @@ I sit down with Designer Aaron Forsythe to talk about the design of *Lorwyn*.
 
 ##### #918: Stories from Japan
 
-##### #918: Stories from Japan
-
 30:56
 
 One of the cool perks of my job is that I've had a lot of opportunity to travel to other countries. The country I've visited the most is Japan. In this podcast, I share three stories from three different visits to the Land of the Rising Sun.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork918_storiesfromjapan_7snbdbyw.mp3)
+[Listen and read the transcript](/podcasts/836db4403648681f9ddb8baa76f0fde871e529a2cebd586b9d87fb547d6f1e7a) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork918_storiesfromjapan_7snbdbyw.mp3)
 
-*   [**Episode 916**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork916_cardframes_Mwuj3734.mp3) Card Frames
-*   [**Episode 915**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork915_newworldorderwithmatt_N23usbdw.mp3) New World Order with Matt Place
-*   [**Episode 914**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork914_initialideation_3ww2uysh.mp3) Initial Ideation
+*   [**Episode 916**](/podcasts/f5e49d52dccbe159c13e7dcf0c81fc1fd9ca31bf052744e2391b8744bef66d92) Card Frames · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork916_cardframes_Mwuj3734.mp3)
+*   [**Episode 915**](/podcasts/251f0318703d3c691300a943e755e05f6731fe609b00d868d43a6f998982616c) New World Order with Matt Place · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork915_newworldorderwithmatt_N23usbdw.mp3)
+*   [**Episode 914**](/podcasts/28d92f06913cfa6fb2d234f817a05bae075ac064cb1c6b67e4206c519fdf5cb5) Initial Ideation · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork914_initialideation_3ww2uysh.mp3)

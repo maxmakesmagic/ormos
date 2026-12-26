@@ -1,0 +1,295 @@
+WEBVTT
+
+00:00:00.750 --> 00:00:09.930
+<v Mark Rosewater>I'm pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK, so today</v>
+
+00:00:10.840 --> 00:00:36.420
+<v Mark Rosewater>I'm going to be talking about portal, Portal Second Age and Portal 3 Kingdom. So what we refer to as the portal sets is the topic of today. I'm going to talk about sort of why we did them, what happened with them, some sakes made. I'm going to talk all about everything portal today. OK, so let's go back in the Way Back machine, back to the 90s OK, so</v>
+
+00:00:38.390 --> 00:01:07.190
+<v Mark Rosewater>the time was like 1996. So one of the big challenges of magic has always been, in fact, what I claim to be its greatest weakness is what we call its barrier to entry, which means it's just a hard game to learn that magic has a lot going on. It's fun, it's really fun, but it's complex and it is hard to learn. And so one of the things we've always struggled with over the years is how do we get people to learn how to play eventually?</v>
+
+00:01:07.290 --> 00:01:36.760
+<v Mark Rosewater>For those that know more modern times, I think Duel of the Planeswalkers has really been our salvation and that video games do a very, very good job of introducing ideas to people. They're very patient. They let people play by themselves so they're not embarrassed. They play whatever speed they want to play and like in the computer will just let them learn at the rate they want to learn. And so do the planes. Walkers has proved to be very effective, but that's much more recently. So let's go back to 1996.</v>
+
+00:01:37.300 --> 00:01:37.630
+<v Mark Rosewater>Ohh,</v>
+
+00:01:38.550 --> 00:02:09.180
+<v Mark Rosewater>in fact, actually maybe this even 1995. So what happened was when I first got away was I got there 95. One of the things they were trying to figure out was how to teach people how to play. So they came up with something called the arc system. So the arc system was was a really, really simplified version of Magic where instead of five colors, you had three colors. You just had red, blue and green. And it was a very, very scaled down version of a trading card game. And we put out three versions.</v>
+
+00:02:09.250 --> 00:02:38.990
+<v Mark Rosewater>We put our version with Hercules, which was a popular TV show at the time, show called Xena Princess Warrior, which was related to Hercules and also popular TV show at the time. And see 23, which was a comic book made especially for this product. Jim Lee made it. And yeah, my favorite thing for 23. So C 23, I think represents the number of chromosomes I see 23, I think. Anyway, my favorite bit about it is the main character is friends with the guy</v>
+
+00:02:39.270 --> 00:03:09.380
+<v Mark Rosewater>and Nemesis, and then his best friend betrays him and goes on to become the villain of the story. But I'm like, really? You have a friend, a guy named Nemesis, Nemesis like that. When he betrayed you, you were shocked by that. I mean, you sure saw that coming. Anyway, so we had Hercules, Xena, C23, and the arc system was a dismal failure. It just didn't work. It didn't do what we wanted to do. People just if they were interested, we'll play Magic and they would avoid the arc system.</v>
+
+00:03:09.530 --> 00:03:23.000
+<v Mark Rosewater>So anyway, go forward about a year. So that that's like we were planning them. 95 came out 96. So now it's 96 like, oh, the system doesn't seem like it's working. What else can we do? So our next idea is today's topic was Portal.</v>
+
+00:03:23.660 --> 00:03:41.660
+<v Mark Rosewater>So the idea of Portal was that it would be Magic light. It had a magic back and the card mostly looked like Magic cards. But there will be a few changes. So let's walk through those changes. So number one, it was much, much simplifying what was available in the game.</v>
+
+00:03:45.020 --> 00:03:50.110
+<v Mark Rosewater>The game had land, had creatures, and had sorceries. That's it.</v>
+
+00:03:50.850 --> 00:03:53.580
+<v Mark Rosewater>No artifacts, no enchantments,</v>
+
+00:03:55.420 --> 00:04:19.290
+<v Mark Rosewater>no instance exactly, although they did cheat a little bit. There were some cards that were labeled sorcery, but then were only usable at times that for all intents and purposes you could use an instant, but it would label when you could use it. Like I could make my creature bigger, but only when they are in the middle of attacking or something attacking or blocking. So there are some cards that later in Oracle got a rotted instance. So</v>
+
+00:04:20.590 --> 00:04:45.360
+<v Mark Rosewater>I guess that's that pseudo kind of cheating. He had some incidents, but pretty much it was land creatures and sorceries. Also, the frame was changed. It looks similar but a little different. The power and toughness. The power has soared by it and the toughness has shield by it. There was a thick bar separating the rules tax from the flavor tax. I think all the rules text was also a little darker.</v>
+
+00:04:46.610 --> 00:05:16.950
+<v Mark Rosewater>There are some terminology changes. So for example, we didn't say library or graveyard. We said your deck or your discard pile. Also, instead of saying block, you didn't block in the game you intercepted. I'll get to that. Well, I'll get to it now. So what happened was, so one of the things that goes on in R&amp;D is there always at any one time is one or two and members who is assigned to the beginners. What that means is</v>
+
+00:05:17.050 --> 00:05:47.320
+<v Mark Rosewater>there's somebody in the the the person rotates over time, but there's always somebody Rd. who's kind of focused on what exactly do beginners need to be able to learn how to play. And at the time, that man was a guy named Jonathan Tweet. So by the way, I should have mentioned Jonathan when I did my second wave of R&amp;D podcast, I forgot. I realized later he was the one person I forgot. So Jonathan history is he was a role-playing game guy. He had invented a bunch of role-playing games. He got hired by Wizards of the Coast. He made a game called EverQuest for Wizards of the Coast.</v>
+
+00:05:47.390 --> 00:05:48.330
+<v Mark Rosewater>This was a role-playing game,</v>
+
+00:05:50.180 --> 00:06:19.630
+<v Mark Rosewater>so Jonathan was very, very into role-playing. But on Black Wednesday, Wizards did away with role-playing. We were no longer doing any role-playing, but we really let Jonathan. So Jonathan came over to the trading card game side of R&amp;D since the role-playing side went away. And so for a number of years back before eventually we would buy TFR and get Dungeon Dragons and then Jonathan were Dragons. But before that happened, he spent some years working on trading card games. And so during this period of time when Portal</v>
+
+00:06:19.720 --> 00:06:49.610
+<v Mark Rosewater>is being made, he was the beginning, the beginner guy, the guy that. So one of the things the beginner guy does is we do focus groups where we go and watch people who have never learned how to play before and we give them the stuff and we watch them read it and you like you're watching throw two way mirror and like watching people try to learn how to play the game. There are few things that are more frustrating. I focus groups in general are frustrating, but they're valuable. You learn stuff because you can't say anything. You can't help them. You just have to watch them struggle to try to learn your game and</v>
+
+00:06:49.740 --> 00:06:53.470
+<v Mark Rosewater>I think it's a hard game to learn. So anyway, from all this,</v>
+
+00:06:54.390 --> 00:07:01.340
+<v Mark Rosewater>Jonathan had it in his head that players got confused by the term blocking, so he changed it. That's why it got changed</v>
+
+00:07:02.750 --> 00:07:03.210
+<v Mark Rosewater>anyway.</v>
+
+00:07:04.590 --> 00:07:34.660
+<v Mark Rosewater>So portal is put together. Bill Rose. So at the time magic was being done by 5 people back in 97, which were myself, Bill Rose, Mike Elliott, William Jockusch and Henry Stern. There are other people in R&amp;D and from time to time they would peek their head into magic. But we were the five who are primary responsibility was working on Magic and that was it. We were the five. You know there weren't. I talk about development teams. Who's on the development team back then? We all were on the development team.</v>
+
+00:07:34.760 --> 00:08:04.830
+<v Mark Rosewater>Every every development team was the five of us because we were the only people working on Magic at the time or full time on Magic. There were other people, you know, like Richard Garfield or Scaffold Eyes or Jim Lin who did a little bit of work on Magic, you know, but we're not making the cards. That's nearly as directly as the five of us. So anyway, during that time period, wherever we had side projects, one person would be assigned the side project. So for example, I was being given Unglued, Unglued with my baby. I worked on it. I had other people contribute, but there's no team.</v>
+
+00:08:04.930 --> 00:08:35.420
+<v Mark Rosewater>It's just other people contributed designs. I use some of them. You know, I would ask people for stuff, but there was no team portal. Same ways there was no team portal was put together by Bill Rose. And Bill was really at the time an advocate of trying to figure out how to simplify magic. Bill would later go on to be the person who spearheaded 6th, 6th edition rules. For those who don't know what that is, during the 6th edition, the course that called 6th edition, we did a major rewrite of the rules. It's the biggest change in rules we've ever done.</v>
+
+00:08:35.500 --> 00:08:43.130
+<v Mark Rosewater>It introduces Stack. It did a whole bunch of different things, and a lot of what you know is modern magic rules. A bunch of that happened during that time.</v>
+
+00:08:43.840 --> 00:08:57.620
+<v Mark Rosewater>OK, so Bill set out to make a intro level product. So Portal had, I believe the English version had 228 cards. It went down to its lowest 221 and some other languages.</v>
+
+00:08:59.800 --> 00:09:12.950
+<v Mark Rosewater>So it came out May 1st 1997. So to give you a little bit of context, fall of 1996 was Mirage. Fall of 1997 was Tempest.</v>
+
+00:09:13.910 --> 00:09:43.830
+<v Mark Rosewater>And so this came portal came out in between um, mirage coming out. Is that right? 96 was Mirage yes, 96 mirage 97 were steps in 98 would be or the saga, right? So in between mirage coming out and temp is coming out portal came out and portal. So the other thing that we did was not only did we simplify some of the the rules, but the we were</v>
+
+00:09:43.880 --> 00:10:14.590
+<v Mark Rosewater>trying to go for a little more simple flavor. The magics kind of the violence was turn a little bit down. The art was made a little more just generally friendly with the idea that Portal might appeal to a larger group. So the idea behind Portal was some people would play Portal and that's it. They would never leave the portal ecosystem. They would just have fun. They would play Portal, but the people who wanted more that they could transition to Magic, this is the idea. And so</v>
+
+00:10:14.810 --> 00:10:30.140
+<v Mark Rosewater>the people that really got into it and portal wasn't enough for them, well, now there's a place they could go. They could go into Magic. So the idea was Portal was twofold. First, it would be someplace that people that might not ever play Magic could play because it's simpler and it would be a stepping stone for people to learn magic as a way in.</v>
+
+00:10:34.340 --> 00:10:35.660
+<v Mark Rosewater>OK, so a year later,</v>
+
+00:10:36.920 --> 00:10:57.560
+<v Mark Rosewater>so in between portal and portal, second age, um, Tempest happen. And then really what happened is the weather light saga happened. So for those that don't know, I and A man named Mike Bryan, who was the editor of the time, went to the brand managers and pitched the idea of a a story that would span multiple blocks. But what would be known as the Weatherlight Saga,</v>
+
+00:10:58.840 --> 00:11:01.510
+<v Mark Rosewater>the story that Mike and I pitched got,</v>
+
+00:11:02.390 --> 00:11:32.760
+<v Mark Rosewater>it sort of got taken over about a year end. So The Tempest part of the story was our story, but all the stuff based that really changed radically from what we originally had done. But so anyway, when we first pitched the Weatherlight Saga, Rick Aaron's was the brand manager at the time. He was all excited by the idea and he went and he hired a whole team. So before this point, before we had done this, there was what we called the continuity team, which was the people that were in charge</v>
+
+00:11:33.730 --> 00:11:37.710
+<v Mark Rosewater>of names and flavor text and made sure that Magic kind of, UM,</v>
+
+00:11:39.230 --> 00:11:40.540
+<v Mark Rosewater>did what</v>
+
+00:11:41.960 --> 00:12:00.150
+<v Mark Rosewater>that was, it was consistent. Now be aware of that at the time, our design was done freelance and most of our designers would make a stab at names and sometimes even a stab at flavor text. So that's why there are a lot of in jokes and names because the design team have made a lot of name,</v>
+
+00:12:01.550 --> 00:12:03.200
+<v Mark Rosewater>you know, So like if you know the</v>
+
+00:12:03.880 --> 00:12:19.290
+<v Mark Rosewater>anyway, like Telim Tor, which is from Mirage is the anagram from Mr. Toilet, which was a nickname for Elliott, which is one of the designers of Mirage. The reason they could do stuff like that was the designers did do a lot of the naming of the sets. But when we got to Tempest, it moved over and we started having a more dedicated,</v>
+
+00:12:21.670 --> 00:12:38.500
+<v Mark Rosewater>I would say it's the first almost creative team. I mean, the continuity did a lot of some of the creative work, but there's a team of artists and the first time we did any real world building, if you will, Wrath was built there. There was Wrath was a defined place that had a certain look and feel to it, which worlds before that,</v>
+
+00:12:39.700 --> 00:13:09.490
+<v Mark Rosewater>it was more before that. It was more like we're doing an icy world, we're doing a tropical world. And so they would pick sort of a climate or some a general sense, but there wasn't actual world building done. You know, Tarsier or Jamora didn't have a distinctive look other than mimicking real-world influences. So anyway, this team got put together and this team, now Mike and I were not working on the this project, but this team decided that for Portal, they were going to</v>
+
+00:13:09.660 --> 00:13:17.790
+<v Mark Rosewater>give it a a look and a feel, give it a world. So Portal Second Age had a defined world to it. It was definitely a world that was,</v>
+
+00:13:20.240 --> 00:13:50.250
+<v Mark Rosewater>I would call it Camalote. It had definitely influence in high fantasy. There were nights and you know, Dragons and such. Portal Second Age is also a famous, it's the first set that really ever used guns. The technology they said the time is kind of Flint lock, flintlock rifles and so there were a lot of rifles and stuff in it. We tend to shy away from guns and magic. 2 main reasons 1 is that we try to keep a technology in order to feel like fantasy. We try to go back far enough</v>
+
+00:13:50.320 --> 00:14:20.880
+<v Mark Rosewater>technologically that if you get too modern and starts feeling more science fiction and less fantasy. So we tend to shy away from I use more modern technology in quotes in that we go back a couple centuries. The second thing is that in our game, magic is very much the weapon of choice that our, you know, our our planeswalkers are dueling with magic and having weapons that are too powerful, especially range weapons like a gun. It's like, well, why would I fight with magic? I could shoot him with my gun. And so we tend to</v>
+
+00:14:20.990 --> 00:14:50.970
+<v Mark Rosewater>they tend to steer away from guns. But if you like guns, Portal Second Age is your set because it's one of the few Magic sets. Well, I mean, there might be individual cases of things that kind of look something, but this is the case where it was built into the world. There were Flint like Flint lock rifles. It's just part of of the world. So portals the Kingdom as I portal Second Age came out June 24th, 1998, so about a year later. So one of the things that was different is it had 165 cards, a few less cards or more than a few previous one at 2:20</v>
+
+00:14:51.040 --> 00:15:05.860
+<v Mark Rosewater>going down 165 and the terminology went back instead of saying deck, it says saying deck in discard pile and intercept, it said library and graveyard and block. So it went back to normal magic terminology</v>
+
+00:15:07.260 --> 00:15:38.450
+<v Mark Rosewater>and I think portal second age, they were willing, they pushed the envelope a little bit more and what they were willing to do mechanically, Although still remember, by the way, when I say land creatures and sorceries, what I mean is land, obviously basic land, nothing but basic land creatures were vanilla creatures, a few French vanilla creatures, but even that many and a few creatures that have either come into play effects or league play effects or actually they might be death trigger hectically, but things that really worked mostly in play, they just</v>
+
+00:15:38.520 --> 00:15:50.900
+<v Mark Rosewater>were either a Manila creature or a very simple French vanilla creature. And as I said, there was flying. I think there's first strike. There weren't a lot of the abilities, you know, it didn't use trample or protection or things that were slightly more complicated</v>
+
+00:15:53.010 --> 00:15:58.840
+<v Mark Rosewater>and it it didn't have a lot of triggers. There were some rares I guess that had attack triggers, but it was very simple and what they did.</v>
+
+00:16:00.500 --> 00:16:26.610
+<v Mark Rosewater>OK, so then in 1999, so you know, after that, July 6th, 1999 was released, Portal 3 Kingdoms. So Portal 3 Kingdoms, what happened? It's funny, you can see portals kind of reflect what's going on. The time, what happened at the time was we started opening up into the vote called the APAC region Asia, including China and Japan and Australia.</v>
+
+00:16:28.080 --> 00:16:47.310
+<v Mark Rosewater>The game had come to Japan a little earlier and I guess Australia because it was in English. And then we had started to get into the Chinese market, which is obviously a very big market. And so one of our at the time all the offices that dealt with the foreign, the foreign things were positioned in Wizards. This is before we got bought by Hasbro.</v>
+
+00:16:48.560 --> 00:17:12.670
+<v Mark Rosewater>And so there was a man named Jackson, I believe I remember correctly, I forget Jackson's last name, but he believed that if we were going to make inroads in China, we needed to bring Portal to China. And to do that, he wanted us to talk in the language that they understood. And so he suggested there's a Chinese</v>
+
+00:17:14.300 --> 00:17:16.230
+<v Mark Rosewater>mythology called</v>
+
+00:17:17.700 --> 00:17:46.710
+<v Mark Rosewater>the what's it called? It's called the Romance of the Three Kingdoms. Well, the IT was a mythology and there was a book written by a guy named Luan Guanzhong called the Romance of Three Kingdoms. And it was very, very popular, very well known in China. And so he wanted to base the portal on that. He also had a very interesting idea of having all the art done by Chinese artists. And so if you ever take a look at it, it has a very distinctive look to. And the idea was that we were present the game</v>
+
+00:17:47.710 --> 00:18:17.260
+<v Mark Rosewater>using stories that people were familiar with and using art, an art style they'd be familiar with. And so Portal 3 kingdoms memorized explained that back in the day, one person being would do stuff Henry Stern did Portal 3 kingdoms. Ohh. By the way, Portal 3 Kingdoms wasn't called Portal 3 kingdoms because it's the third one. Three kingdoms was the thing they were trying to resonate. So it was just portal 3 kingdoms. But ironically, it's kind of like portal portal second age portal for Kingdom. So it does feel like 123, even though the name actually was just referring to that.</v>
+
+00:18:19.420 --> 00:18:20.770
+<v Mark Rosewater>So Henry worked on it,</v>
+
+00:18:22.300 --> 00:18:37.500
+<v Mark Rosewater>only made one change, because when he was trying to do the story, what he realized was there just weren't a lot of flying creatures in the story. But magic needs evasion. So he changed flying to something called horsemanship. And when horsemanship is essentially flying, except it only cares about horsemanship. So</v>
+
+00:18:39.410 --> 00:19:05.590
+<v Mark Rosewater>you know, so a horse, a creature, a horsemanship creature can block anything. Well, can block a normal creature or block a creature on horsemanship, but a creature that doesn't enforcement ship can't block a horsemanship creature. So that's essentially flying. Although once horsemanship got added to real magic, flying horsemanship can't see each other. So a flyer can't block a horsemanship creature and a horsemanship can't block a flying creature.</v>
+
+00:19:06.420 --> 00:19:36.430
+<v Mark Rosewater>Um, we talked a little bit about about I'll get to in a second. When we, we brought it in, we thought about just eroding horsewhip to flying, but it just didn't make a lot of flavor sense and we decided it would hurt vintage. So I'll get there in a minute. Anyway, so portal 3 kingdoms was made in Chinese, two different Chinese traditional and Chinese simplified. We actually printed two different Chinese versions, Japanese and just little tiny bit in English. And the reason there was a little bit of English was because of the Australian</v>
+
+00:19:36.500 --> 00:20:07.650
+<v Mark Rosewater>and New Zealand market. Notice that Portal for Kingdoms was not sold anywhere except the APAC region, which means it is very, very hard to come by. In fact, there are a bunch of cards, the most famous one being Imperial Seal that went on. So what happened was in October of 2005, I talked about this during my 20 and 25 Casts podcast. We made the decision that, you know, here's this Magic cards, they have a magic back. We there was nowhere they were allowed to be played.</v>
+
+00:20:07.720 --> 00:20:24.530
+<v Mark Rosewater>And we said, you know what, you know what, we should let people play them. Fine, you can play them in Vintage. And once we did that, it really created a rekindling. So the thing I need to explain is Portal was a failure. Portal Second Age was a failure. Portal 3 Kingdoms, little more successful, but still not particularly successful</v>
+
+00:20:25.650 --> 00:20:28.060
+<v Mark Rosewater>enough obviously, that we stopped doing portal after these three.</v>
+
+00:20:29.320 --> 00:20:36.550
+<v Mark Rosewater>After we brought them back and we said you can use them, there was a bunch of rekindling, especially a Portal 3 Kingdoms, which is just super, super rare.</v>
+
+00:20:37.250 --> 00:20:48.570
+<v Mark Rosewater>OK, so let's talk about why do they fail. So I believe there was a couple of major problems. So here's the first problem. So there's something in game design, and that is game design. Actually, there's something</v>
+
+00:20:50.050 --> 00:21:20.820
+<v Mark Rosewater>that when you make anything, I guess it doesn't even necessarily need to be game. This is true of TV and entertainment, I know, and other properties as well is you have to be careful of making what you call exit points. So what an exit point is, is the point where somebody can go, oh, I'm not interested. This would be a good time for me to bow out. So for example, I'm going to use my example TV as an example of this. So let's say you're doing a TV show. It's a brand new TV show. Well, there's a really good chance of people not to watch their brand new</v>
+
+00:21:20.900 --> 00:21:29.300
+<v Mark Rosewater>show. So he, how do you get people to watch it? He I mean, you do a lot of marketing and stuff, but here's one of the tricks you also do. You put it right after a popular show</v>
+
+00:21:29.990 --> 00:22:00.560
+<v Mark Rosewater>and then the end of the show is what they call A tag, which is usually a little tiny clip at the end. If it's a sitcom, it's a little joke. If it's a drama, maybe it's a something that will hint at some future thing or a little capper to the story. And at the end of the tag, normally you would have commercials and then you would start the new show. And the new show has what's called the teaser, which is the beginning of the show, which is the the part that goes before the credit said the little sort of get you in the story. So one of the brand new show, what they'll do is they'll run the tag for the popular show and then run the teaser</v>
+
+00:22:00.650 --> 00:22:29.370
+<v Mark Rosewater>immediately that they won't run a commercial. And the reason is that commercial is, is an exit point that there's an opportunity to go, yeah, OK, it's done, I'm going to leave. And one of the important things you'd be very careful with with new things, and this is very true with games as well, is you can't, you have to minimize the exit points that when you make an opportunity for someone to go, wow, that is a good chance for me to leave. That's how you get people to leave. So the problem with Portal is Portal had a gaping wide</v>
+
+00:22:30.130 --> 00:22:57.010
+<v Mark Rosewater>exit. And let me explain. The thought process was we made this little thing that you could play in some people would never leave that ecosystem. But then people who wanted to would go to Magic. But we made the Portal cards, not Magic legal, not tournament legal. So that meant is and remember, Portal came in, you would buy a starter and then you buy boosters. It was just like Magic, but you know, a little simpler, but you spent time and energy in that ecosystem,</v>
+
+00:22:57.930 --> 00:23:27.960
+<v Mark Rosewater>you know, and all of a sudden it's like all that time you spent all the value, everything you've collected like worthless. I mean, there there's one that wasn't worthless, which was there were three types of cards in the product. Type number one were cards that were actual Magic cards that have the same name. We would just usually do new art, but those cards were usable because if you have the same name as a normal Magic card, you have magic back. Those are legal. So those were legal. And one of the reasons Portal was that all popular with the established player base was there were some cars like Wrath of God and Armageddon</v>
+
+00:23:28.060 --> 00:23:30.970
+<v Mark Rosewater>that had fun art that people wanted to get that version of it.</v>
+
+00:23:33.860 --> 00:23:41.350
+<v Mark Rosewater>Second, there were cars that were identical to cards in Magic, but we thought the flavor did not fit that that what we wanted to do with with Portal. So we changed the name</v>
+
+00:23:42.090 --> 00:24:12.140
+<v Mark Rosewater>3rd there were brand new cards for Portal. So the second and third category you could not play in Magic. So if you had your deck and you went to play, you say, oh, I'm going to play at Friday night at the local store, you judgment calls and you had an illegal deck and you weren't allowed to play those cards. So we made this crazy exit strategy where like people would go, oh, I want to play more and they have this horrible experience and go, I have to start all over again. All the all the equity have built up, you know, none of it, none of my cars</v>
+
+00:24:12.210 --> 00:24:16.430
+<v Mark Rosewater>youthful anymore. And that was really, that was a big, big problem</v>
+
+00:24:17.310 --> 00:24:48.560
+<v Mark Rosewater>#2 and this was worse with Portal. We tried to correct as we went along, was the disconnect between the two, that the terminology was different there little subtle things about the rules that were different, that it wasn't quite exactly magic, you know, that. And this led into the third problem, which was there created a schism that the experienced players looked at Portal as kind of, you know, baby magic. And so it started getting a stigma. Like, you know, why do you just play magic? What do you know?</v>
+
+00:24:48.650 --> 00:25:01.630
+<v Mark Rosewater>So someone will come the portal and rather than have what you want when a new player comes in is you want the experienced players to bond with them to help them. Because experience players are the teachers they need. And the problem with Portal is</v>
+
+00:25:02.900 --> 00:25:32.660
+<v Mark Rosewater>because the way it sort of played out and it was, it was, it was viewed more as rather than just being part of magic is viewed as being separate from magic and some players look down on it. And so because that problem also we made this decision to sort of change the general flavor that like, for example, in Magic you had grizzly bears. Well, in Portal for Kingdom, you had Bear cub and Ron Spencer, by the way, the artist who did terror and not inspector and early artist Magic.</v>
+
+00:25:33.040 --> 00:26:02.190
+<v Mark Rosewater>His background actually was doing, I think like more stuff for like greeting cards or maybe children's books. And he had an article that he could do, which was very cute. And so I ever saw bear Cobbs. It was just this cute little bear cub. And so the portal was kind of like full of that is like this really beautiful art, but it wasn't I mean, magic had a little more edge to it. And so a lot of the edge got taken off. So a lot of the the the visceral feel of magic had changed quite a bit. We changed the names and, and kind of what we did is we,</v>
+
+00:26:04.070 --> 00:26:33.440
+<v Mark Rosewater>we took magic and kind of we, we made it less magic. And so that created a more of a schism between the experienced players. It made it a little bit harder transition. And generally the biggest problem with portal was it was meant to be the stepping stone, but we didn't make like, it was like, OK, we'll give you a little time to step. And then there's this big step in between the game you learned and this game we want you to play. Now. Some people played portal and never left the ecosystem a portal, but most people who were interested</v>
+
+00:26:33.590 --> 00:27:03.440
+<v Mark Rosewater>like what's quickly learned that Magic existed and then they wanted to make this step, but we did not make it easy to make this app. So portal, I mean, it fails on a multiple levels. It didn't end up being the greatest of stepping stones. It kind of got somewhat rejected by the players. I mean, it's funny, once we made the cards tournament legal, all of a sudden in Vintage, there's all these cars, especially in parts of kingdoms that like become sought after, became these really valuable cards because people people wanted them. You know,</v>
+
+00:27:04.660 --> 00:27:17.070
+<v Mark Rosewater>and like I said, the the the only really overlap between portal and experiences early on is there's a few high profile cards that just had different versions that people discuss. Magic players like having different versions of things, what we sought after. And so</v>
+
+00:27:18.380 --> 00:27:48.490
+<v Mark Rosewater>so I mean, I I think so, yeah. So to recap here, we made we made transitioning from portal to Magic have a huge exit. We made some fundamental changes between the two that really put a schism between the two, both making it harder to transition and making experience players think less of it, which was a big problem. One of the things that's crucial to getting players to play. One of the things we've learned is that the best asset we have, I mean, the number one way that player</v>
+
+00:27:48.570 --> 00:28:17.960
+<v Mark Rosewater>doesn't know how to play, learn how to play. It's through an existing player and that we need the players to be allies to help us get new players playing because new players playing is good for everybody. It gets new blood in the game. It, it ensures that magic is, is growing, which ensures we have the resources we need, which allows us to not only have extra people for the quality of the game, but just do extra things and make supplemental products. And you know, the more people playing, the more we're able to to do.</v>
+
+00:28:20.220 --> 00:28:30.810
+<v Mark Rosewater>And the portal really made that schism, which was a problem portal also, like I said, like I said, the the final problem was that it really kind of,</v>
+
+00:28:32.280 --> 00:28:50.890
+<v Mark Rosewater>I think if you look back in early magic, we were a little, I'll be blunt, we were a little ashamed. I, I think that we don't know that ashame might be the wrong word. We were worried that what we were presenting might be perceived badly by some subsection of the audience. And</v>
+
+00:28:52.640 --> 00:29:13.590
+<v Mark Rosewater>I, for example, remember I did an article about this, about why demons went away from magic for a while there. Just this concern that like we upset people. And I think over time we find that, you know, this is what we are. People accept us what we are, you know, and that I think Portal took away a lot of the edge that that is one of the things that really makes Magic the game it is. And that</v>
+
+00:29:15.120 --> 00:29:43.200
+<v Mark Rosewater>portal was us kind of going, ohh, maybe new players might not like what we are and maybe we should, maybe we should pretty ourselves up a little bit in the end, like, no, no, we are what we are. Look, if you're going to play Magic, this is what Magic is. And and look, the players that really play the game enjoy what we are and that, you know, I think we had to stop being embarrassed by what we were and brace it and say it's awesome. What we are what we are is awesome. And stop worrying about, you know, look, if people don't like what we are, then they don't have to play. But you know, Magic should be what it should be.</v>
+
+00:29:44.380 --> 00:29:47.370
+<v Mark Rosewater>So, I mean, I, I look back at Portal as being a very</v>
+
+00:29:48.890 --> 00:29:53.390
+<v Mark Rosewater>important step in that we learned a lot from it. One of the things I like to say is that</v>
+
+00:29:54.700 --> 00:30:04.820
+<v Mark Rosewater>of failure breeds change, that when you do something and it doesn't work, it makes you be introspective and figure out what you were doing wrong. And Portal really was that for us, that</v>
+
+00:30:06.560 --> 00:30:20.770
+<v Mark Rosewater>I mean it Portal, Portal didn't directly lead into double planeswalkers, but it LED down the path that eventually got us there. And that with each thing we tried, we learned a new thing about what we needed to do for our audience. And so</v>
+
+00:30:22.410 --> 00:30:26.460
+<v Mark Rosewater>anyway, I, I, I think I look at portal as being an important,</v>
+
+00:30:28.100 --> 00:30:31.830
+<v Mark Rosewater>an important learning lesson for us, important stepping stone to getting where we need to get.</v>
+
+00:30:33.220 --> 00:30:34.620
+<v Mark Rosewater>So, but anyway,</v>
+
+00:30:35.970 --> 00:30:42.160
+<v Mark Rosewater>I am now at work and I am as we speak, parking my car. So we all know what that means guys,</v>
+
+00:30:43.820 --> 00:30:56.410
+<v Mark Rosewater>means it's time for me to end my drive to work. So I hope you like learning about portal today. Quick aside, which is I really believe that one of the roles of this podcast, one of the roles is being</v>
+
+00:30:57.940 --> 00:31:19.150
+<v Mark Rosewater>as being I'm one of the historians of the game. And so I I think it's important from time to time to learn the history of the game, our successes, and as of today, some of our failures. But anyway, I hope you enjoyed learning about all about portal. So anyway, guys, thank you so much for joining me and it's time for me to be making Magic. Talk to you next time.</v>

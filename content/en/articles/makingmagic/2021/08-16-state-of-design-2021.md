@@ -389,13 +389,11 @@ Until then, may you get feedback that allows you to better yourself.
 
 ##### #859: Replies with Rachel #6
 
-##### #859: Replies with Rachel #6
-
 37:04
 
 From time to time, I sit down and answer reader questions with my eldest daughter Rachel.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork859_replieswithrachel6_sh77hdfh.mp3)
+[Listen and read the transcript](/podcasts/5aeb52445ad1b290926313aca0996a8a3bae2f00958e581680d4d7d31c493cb5) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork859_replieswithrachel6_sh77hdfh.mp3)
 
   
 
@@ -403,14 +401,12 @@ From time to time, I sit down and answer reader questions with my eldest daughte
 
 ##### #860: Sagas
 
-##### #860: Sagas
-
 30:56
 
 In this podcast, I explore the history of the popular enchantment subtype Sagas.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork860_sagas_su28sdhf.mp3)
+[Listen and read the transcript](/podcasts/43d44600b84c47586976653b90fa456cc815ace9829536bc7a9e5fee616d894d) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork860_sagas_su28sdhf.mp3)
 
-*   [**Episode 858**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork858_vanitycards_Jsd77whf.mp3) Vanity Cards
-*   [**Episode 857**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork857_afrwithjules_j2u37fhw.mp3) *Adventures in the Forgotten Realms* with Jules Robins
-*   [**Episode 856**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork856_parasitism_jwu37ysf.mp3) Parasitism
+*   [**Episode 858**](/podcasts/bcb87bd7128ff7c965ab0b710a17ab37475c38500e83f698ae72b4a6c2d1f550) Vanity Cards · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork858_vanitycards_Jsd77whf.mp3)
+*   [**Episode 857**](/podcasts/83bbfe6463433ad3cd9d4b776941587f37ac1eec3f98eb2ea6b467b3f74665b6) *Adventures in the Forgotten Realms* with Jules Robins · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork857_afrwithjules_j2u37fhw.mp3)
+*   [**Episode 856**](/podcasts/e5e8fbf7820dce6fddfdf49cf9f125951c517197f6f76d7c3afeea5065543b78) Parasitism · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork856_parasitism_jwu37ysf.mp3)

@@ -202,13 +202,11 @@ Until then, may you enjoy the return to Kamigawa.
 
 ##### #899: Templating with Matt Tabak
 
-##### #899: Templating with Matt Tabak
-
 37:15
 
 I sit down with Editor Matt Tabak to talk about the importance of templating.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork899_templatingwithmatt_238sndu1.mp3)
+[Listen and read the transcript](/podcasts/5655ff2b470de81b043a4081fe12a07167324ebedb18e05b035072972ca3e63f) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork899_templatingwithmatt_238sndu1.mp3)
 
   
 
@@ -216,14 +214,12 @@ I sit down with Editor Matt Tabak to talk about the importance of templating.
 
 ##### #900: R&D Vocabulary, Part 4
 
-##### #900: R&D Vocabulary, Part 4
-
 31:26
 
 This podcast is another in my series on R&D lingo.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork900_randdvocabularypart4_234unsdu.mp3)
+[Listen and read the transcript](/podcasts/fd587b9dd30c436ccc6e6914e9ebfca6405392db516bdea570db03a583f76fd4) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork900_randdvocabularypart4_234unsdu.mp3)
 
-*   [**Episode 898**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork898_2017_J23hnsuy.mp3) 2017
-*   [**Episode 897**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork897_riseoftheeldraziwithbrian_n2sdy23D.mp3) *Rise of Eldrazi* with Brian Tinsman
-*   [**Episode 896**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork896_urzascards_n27usdyw.mp3) Urza's Cards
+*   [**Episode 898**](/podcasts/33733cac5c38b75752faf69418b5dc551ab3ab619a16c9b76cfe948fb9aa80d6) 2017 · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork898_2017_J23hnsuy.mp3)
+*   [**Episode 897**](/podcasts/791eaddc54d516240e9a88cbe7ab737a68f1937bcdbaf19e5b77a8c6eb71a2a2) *Rise of Eldrazi* with Brian Tinsman · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork897_riseoftheeldraziwithbrian_n2sdy23D.mp3)
+*   [**Episode 896**](/podcasts/2071d4e19645b26e0299c18642670931d2be852c04be20db740b7627809ae0e2) Urza's Cards · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork896_urzascards_n27usdyw.mp3)

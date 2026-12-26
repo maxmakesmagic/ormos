@@ -216,13 +216,11 @@ Until then, may you keep asking questions.
 
 ##### #829: Dark Ascension with Tom LaPille
 
-##### #829: Dark Ascension with Tom LaPille
-
 30:09
 
 I sit down with former *Magic* designer Tom LaPille to talk about the design of *Dark Ascension*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork829_dkawithtom_wey364sd.mp3)
+[Listen and read the transcript](/podcasts/15d0e43e64c401b671ab565239add7c75c54c8dc9cce45fe91d5c9fc39a25dc2) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork829_dkawithtom_wey364sd.mp3)
 
   
 
@@ -230,14 +228,12 @@ I sit down with former *Magic* designer Tom LaPille to talk about the design of 
 
 ##### #830: 2016
 
-##### #830: 2016
-
 30:04
 
 This podcast is another in my "Twenty Years, Twenty Podcasts" series (which has become more and more misnamed as I've done more of them) that walks through each year of *Magic* in detail. In this podcast, I talk about the year 2016 in *Magic*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork830_mtg2016_Jtw3723d.mp3)
+[Listen and read the transcript](/podcasts/5d29a78d6a1284840e076b76c4dff2d00c6240b76199610a1f452b22adbc2d51) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork830_mtg2016_Jtw3723d.mp3)
 
-*   [**Episode 828**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork828_whatsmorelikely_wu38dsed.mp3) What's More Likely?
-*   [**Episode 827**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork827_zendikarwithmatt_Iuwe83sd.mp3) *Zendikar* with Matt Place
-*   [**Episode 826**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork826_legendaryartifactspt2_su37Dhsy.mp3) Legendary Artifacts, Part 2
+*   [**Episode 828**](/podcasts/33903868d5deaf943bb21c2d783b3010c4bab6971bbd0081af87a248aa210c84) What's More Likely? · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork828_whatsmorelikely_wu38dsed.mp3)
+*   [**Episode 827**](/podcasts/dfac6ec804b97435d68203dc959100ae333db1677d49556014059f76d4a8b4c6) *Zendikar* with Matt Place · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork827_zendikarwithmatt_Iuwe83sd.mp3)
+*   [**Episode 826**](/podcasts/433d1bf522f552c123209955acd20db6db356106babaf322ab436167318a682a) Legendary Artifacts, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork826_legendaryartifactspt2_su37Dhsy.mp3)

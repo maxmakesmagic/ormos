@@ -655,13 +655,11 @@ Until then, may you have fun making your own *Magic* sets.
 
 ##### #817: Invasion with Bill Rose
 
-##### #817: Invasion with Bill Rose
-
 32:45
 
 I sit down with the senior vice president of tabletop *Magic*, Bill Rose, to talk about the design of *Invasion*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork817_invasionwithbill_su76f6sD.mp3)
+[Listen and read the transcript](/podcasts/6ea39c26eafe8d80c1aefdd14d9e62ab46d8a77b68617c914bdc045c5ffe593c) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork817_invasionwithbill_su76f6sD.mp3)
 
   
 
@@ -669,14 +667,12 @@ I sit down with the senior vice president of tabletop *Magic*, Bill Rose, to tal
 
 ##### #818: From the Vault
 
-##### #818: From the Vault
-
 32:04
 
 In this podcast, I talk about the *From the Vault* product line.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork818_fromthevault_Jsu73yDh.mp3)
+[Listen and read the transcript](/podcasts/7db34020f91159ef7058921e6767d32eefa6223cb6de2492759f1cd21fd34604) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork818_fromthevault_Jsu73yDh.mp3)
 
-*   [**Episode 816**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork816_innsitradwitherik_sh36dSse.mp3) *Innistrad* with Erik Lauer
-*   [**Episode 815**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork815_trivialongestnames_Dseu3DsD.mp3) Trivia – Longest Names
-*   [**Episode 814**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork814_triviashortestnames_us32AsdD.mp3) Trivia – Shortest Names
+*   [**Episode 816**](/podcasts/14066eb28d60523a2c4f2c5442c27d36b1b48049b8acc3001ad79e02b6cc5cfd) *Innistrad* with Erik Lauer · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork816_innsitradwitherik_sh36dSse.mp3)
+*   [**Episode 815**](/podcasts/72bcf88f6dddce37867de6b7827c3ea3f5780fcac32069adfd6dc0aaf4747c80) Trivia – Longest Names · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork815_trivialongestnames_Dseu3DsD.mp3)
+*   [**Episode 814**](/podcasts/f9a33015549d6e1a52250c1a86d64c79f6a5b393cef1d05bf84b290027515f2c) Trivia – Shortest Names · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork814_triviashortestnames_us32AsdD.mp3)

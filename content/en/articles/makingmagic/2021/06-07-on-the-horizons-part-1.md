@@ -270,13 +270,11 @@ Until then, may you discover more fondly remembered references as you play with 
 
 ##### #839: WAR with Doug Beyer
 
-##### #839: WAR with Doug Beyer
-
 30:51
 
 I sit down with Creative team member Doug Beyer to talk about the creation of *War of the Spark*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork839_warwithdoug_723Fyweg.mp3)
+[Listen and read the transcript](/podcasts/6dc57f14fa59e3d76dd395c32ff2f1afcee3fc149e9b6caa6f03623de1bdb141) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork839_warwithdoug_723Fyweg.mp3)
 
   
 
@@ -284,14 +282,12 @@ I sit down with Creative team member Doug Beyer to talk about the creation of *W
 
 ##### #840: Planeswalkers, Part 1
 
-##### #840: Planeswalkers, Part 1
-
 37:26
 
 This podcast is part one of a three-part podcast walking through every Planeswalker that's ever gotten a card.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork840_pwspt1_sjwehFYE.mp3)
+[Listen and read the transcript](/podcasts/dce99bd6b140c1d13632f5775c28d8efef64666a5507f3b2281ea63b3bdc06c3) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork840_pwspt1_sjwehFYE.mp3)
 
-*   [**Episode 838**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork838_uglcardspt3_J3sdh6sdg.mp3) *Unglued*, Part 3
-*   [**Episode 837**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork837_ikowithdave_37DHweyb.mp3) *Ikoria* with Dave Humpherys
-*   [**Episode 836**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork836_uglcardspart2_8wndwe23.mp3) *Unglued*, Part 2
+*   [**Episode 838**](/podcasts/78339203f07a23f0671dda21fe42f642befef98f671f3240a34833712c324715) *Unglued*, Part 3 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork838_uglcardspt3_J3sdh6sdg.mp3)
+*   [**Episode 837**](/podcasts/104ed13fc22d3b4c7a0359ca2b59eb567d28037558e802845362a0ab0398ad35) *Ikoria* with Dave Humpherys · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork837_ikowithdave_37DHweyb.mp3)
+*   [**Episode 836**](/podcasts/3bb27a391d4b183ed1931f50ce7ac1e608da45c98ad344a6f2dbc69bc900ce0b) *Unglued*, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork836_uglcardspart2_8wndwe23.mp3)

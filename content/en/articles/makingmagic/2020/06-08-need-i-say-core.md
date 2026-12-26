@@ -178,11 +178,9 @@ Until then, may there be cards I showed you today that you're eager to play.
 
 ##### #745: Matt Tabak
 
-##### #745: Matt Tabak
-
 I talk with editor Matt Tabak.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork745_matttabak_pjwj99Ed.mp3)
+[Listen and read the transcript](/podcasts/542da04c56fc5ca4908afd20d02d05ac2c2a20de02a0113bcd5687024416d58b) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork745_matttabak_pjwj99Ed.mp3)
 
   
 
@@ -190,14 +188,12 @@ I talk with editor Matt Tabak.
 
 ##### #746: Brian Tinsman
 
-##### #746: Brian Tinsman
-
 34:23
 
 Brian Tinsman spent many years designing *Magic* cards and led sets like *Rise of the Eldrazi* and *Time Spiral*. He and I chat.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork746_briantinsman_7Hdu82ju.mp3)
+[Listen and read the transcript](/podcasts/d1cc3930a2d53a8fd4b88357bb0252769e96f712ef71856b5d99a2c2df2267ad) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork746_briantinsman_7Hdu82ju.mp3)
 
-*   [**Episode 744**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork744_eriklauer_Ke3u8eUd.mp3) Erik Lauer
-*   [**Episode 743**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork743_markheggen_4Ysh9YdW.mp3) Mark Heggen
-*   [**Episode 742**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork742_brianweissman_weUd28HH.mp3) Brian Weissman
+*   [**Episode 744**](/podcasts/6af5e5d625632bb90edfe62feb6f620bde1172ae8bf93c94f5cedc8ee8f8938f) Erik Lauer · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork744_eriklauer_Ke3u8eUd.mp3)
+*   [**Episode 743**](/podcasts/f1324ade5586f87d8a6e227def52b3e987ce1b607979031a4f84b0ffc9bc02b4) Mark Heggen · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork743_markheggen_4Ysh9YdW.mp3)
+*   [**Episode 742**](/podcasts/cf76ab2203ce33252b4cdacefa57992dd271ffe03b89c1d2dfa95532d4d4d03e) Brian Weissman · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork742_brianweissman_weUd28HH.mp3)

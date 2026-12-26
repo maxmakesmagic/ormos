@@ -1,0 +1,946 @@
+WEBVTT
+
+00:00:01.160 --> 00:00:11.630
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been bringing really fun interviews and I have another fun one. It is Chris Pikula.</v>
+
+00:00:13.760 --> 00:00:14.370
+<v Chris Pikula>Hi.</v>
+
+00:00:16.550 --> 00:00:21.540
+<v Mark Rosewater>OK, so Chris, I'm going to start with the question I've been asking everybody, which is how did you start playing Magic?</v>
+
+00:00:22.870 --> 00:00:27.520
+<v Chris Pikula>I started playing Magic when I went home</v>
+
+00:00:28.200 --> 00:00:33.180
+<v Chris Pikula>for summer vacation after my freshman year of college.</v>
+
+00:00:34.540 --> 00:00:42.390
+<v Chris Pikula>And one of my friends came home from One of my high school friends came home from like a weekend lark, I think.</v>
+
+00:00:43.410 --> 00:00:46.180
+<v Chris Pikula>And people at that event</v>
+
+00:00:46.870 --> 00:00:50.570
+<v Chris Pikula>had introduced him to Magic. So he came home with like,</v>
+
+00:00:51.880 --> 00:01:03.170
+<v Chris Pikula>you know, a handful of revised cards that someone had given him and said, this game is pretty cool. People taught me how to play. We should buy some cards and play. So you know, me and</v>
+
+00:01:04.900 --> 00:01:10.550
+<v Chris Pikula>seven or eight of my high school friends that summer started playing Magic with Revised.</v>
+
+00:01:10.720 --> 00:01:16.090
+<v Mark Rosewater>OK, so this is like 94, yeah. OK, OK, so</v>
+
+00:01:16.760 --> 00:01:21.040
+<v Mark Rosewater>how do you go from that to becoming a pro Tour player? How? How did that transition happen?</v>
+
+00:01:22.100 --> 00:01:24.220
+<v Chris Pikula>Ohh, wow. So</v>
+
+00:01:25.900 --> 00:01:28.010
+<v Chris Pikula>that first summer, obviously like,</v>
+
+00:01:30.660 --> 00:01:39.430
+<v Chris Pikula>you know, learning magic. I don't know how, I don't really, it's really hard to understand what it's like to learn to play Magic now because there's just so many resources and and</v>
+
+00:01:40.120 --> 00:01:46.570
+<v Chris Pikula>so many ways to just learn about the game. And back then, obviously there wasn't. So think things took a while,</v>
+
+00:01:48.570 --> 00:01:51.420
+<v Chris Pikula>but I think, I think I won</v>
+
+00:01:52.460 --> 00:01:57.550
+<v Chris Pikula>a tournament at the end of that first summer at like a local store or something.</v>
+
+00:01:58.520 --> 00:01:59.210
+<v Chris Pikula>Um,</v>
+
+00:02:01.660 --> 00:02:10.640
+<v Chris Pikula>and then when I got back to Cornell, like a small, obviously a tiny local store tournament 1984 preparatory. And this is been,</v>
+
+00:02:13.070 --> 00:02:16.260
+<v Chris Pikula>and you know, I, I could go on more into</v>
+
+00:02:17.630 --> 00:02:41.820
+<v Chris Pikula>how I feel like I like what, how I developed and like getting good at magic, if you want to talk about that. Or if you want to talk about like, you know, the I went back to Cornell and then instead of going to like the role-playing section of Cornell has a Friday night gaming club. I don't know how long that had been going on before I got to Cornell for always been a Friday night gaming club there. As far as I know, I'm probably going back to the early 80s</v>
+
+00:02:43.890 --> 00:02:45.220
+<v Chris Pikula>least. And</v>
+
+00:02:46.130 --> 00:02:57.660
+<v Chris Pikula>you know, when I got back from that first summer vacation, I started going to like the magic room instead of the like role-playing room. And that's when I learned, really started to learn about everything. Like at the end of that first summer,</v>
+
+00:02:59.250 --> 00:03:03.070
+<v Chris Pikula>my friends and I still had not really figured out the difference between like</v>
+
+00:03:04.200 --> 00:03:08.420
+<v Chris Pikula>alpha and beta and revise. We're still kind of confused as to like</v>
+
+00:03:10.420 --> 00:03:14.280
+<v Chris Pikula>why some cards are rare and when why we never got Moxie's in packs.</v>
+
+00:03:15.000 --> 00:03:21.540
+<v Chris Pikula>And I had to learn all that when I got back Cornell from like these people who had these like binders full of like, you know,</v>
+
+00:03:22.230 --> 00:03:24.680
+<v Chris Pikula>all these old cards that I've never seen.</v>
+
+00:03:27.680 --> 00:03:30.880
+<v Chris Pikula>You know what, I, when I think about those days, I really what,</v>
+
+00:03:31.850 --> 00:03:34.750
+<v Chris Pikula>what is so different about magic now that magic then,</v>
+
+00:03:35.780 --> 00:03:41.510
+<v Chris Pikula>is that rares are just kind of good now. They're either complicated or good.</v>
+
+00:03:41.620 --> 00:03:42.270
+<v Mark Rosewater>OK.</v>
+
+00:03:42.320 --> 00:03:43.680
+<v Chris Pikula>But back then</v>
+
+00:03:44.940 --> 00:03:47.100
+<v Chris Pikula>I I was actually frequently</v>
+
+00:03:47.930 --> 00:04:02.250
+<v Chris Pikula>confused because I would think something, but because a card was like a rare but it seemed terrible to me. I would think I must be bad, I must be bad the game, because this card is rare, so it must be usable,</v>
+
+00:04:02.950 --> 00:04:07.320
+<v Chris Pikula>so I must not really get it. But in fact, I was just often right. I just was</v>
+
+00:04:08.440 --> 00:04:11.480
+<v Chris Pikula>kind of unwilling to accept the idea that I had was like</v>
+
+00:04:12.510 --> 00:04:19.960
+<v Chris Pikula>smarter than the game, if that makes sense. And then they were like cards that were kind of expensive, but also confused me like I don't know if I'm sure you</v>
+
+00:04:22.090 --> 00:04:28.930
+<v Chris Pikula>it was like hard to get like killer bees and and I saw that cars like why would anyone want this car? I don't understand, but it's like hard to get, but we're</v>
+
+00:04:29.710 --> 00:04:30.700
+<v Chris Pikula>really trading for it.</v>
+
+00:04:32.630 --> 00:04:37.500
+<v Chris Pikula>So it took a while to really understand the whole ecosystem,</v>
+
+00:04:40.070 --> 00:04:43.650
+<v Chris Pikula>but then when Turn has started, people organized and I guess</v>
+
+00:04:44.630 --> 00:04:45.770
+<v Chris Pikula>they rolled out,</v>
+
+00:04:46.800 --> 00:04:50.150
+<v Chris Pikula>they pull out Type 2 just before the first Pro.</v>
+
+00:04:50.160 --> 00:05:02.430
+<v Mark Rosewater>Tour type 2 is the summer I think before the pro tour right? Pro tour started in early 96 in summer of 95 I believe was the introduction of. They called it type 2 at the time but standard.</v>
+
+00:05:02.800 --> 00:05:09.830
+<v Chris Pikula>Right. So when someone type 2 came out standard and there's there's type 1, type 1.5 came in there somewhere, which is.</v>
+
+00:05:09.840 --> 00:05:13.220
+<v Mark Rosewater>Like happened later, but yeah, it became extended and.</v>
+
+00:05:13.780 --> 00:05:14.330
+<v Chris Pikula>Right, right.</v>
+
+00:05:15.630 --> 00:05:23.900
+<v Chris Pikula>So that's when it became more competitive, I think is when we started to get like more serious about tournaments and such. And then of course, Pro 201</v>
+
+00:05:24.760 --> 00:05:30.020
+<v Chris Pikula>was literally just a friend of mine called and registered us. So then we were all just in the Pro Tour because</v>
+
+00:05:30.880 --> 00:05:33.350
+<v Chris Pikula>one of us found out about it and made a phone call.</v>
+
+00:05:33.400 --> 00:05:45.290
+<v Mark Rosewater>Yeah, yeah. So that people they don't know PT1 we there was a small list of people we invited. But other than that small people list, people invited, you had a call on the phone to get in. That's how you got into PT1.</v>
+
+00:05:47.110 --> 00:05:48.100
+<v Chris Pikula>Yeah, and.</v>
+
+00:05:48.150 --> 00:05:49.310
+<v Mark Rosewater>So what was PT1 like?</v>
+
+00:05:50.360 --> 00:05:54.090
+<v Chris Pikula>What was PT1 line? Yeah, PT 1 was</v>
+
+00:05:56.850 --> 00:06:01.710
+<v Chris Pikula>pizza. The coolest moment of approach where one the the one thing I remember the thing that really</v>
+
+00:06:02.390 --> 00:06:09.490
+<v Chris Pikula>hooked me I competitive magic. So it was that the Puck building in New York, which is now an REI and,</v>
+
+00:06:10.990 --> 00:06:13.640
+<v Chris Pikula>and there was like a big like sort of like</v>
+
+00:06:15.790 --> 00:06:18.380
+<v Chris Pikula>spectator room outside the tournament room.</v>
+
+00:06:19.100 --> 00:06:24.110
+<v Chris Pikula>And there was a big screen where you could like watch the feature match. And of course, that was all very new. Yeah,</v>
+
+00:06:25.650 --> 00:06:27.790
+<v Chris Pikula>And I just very distinctly remember</v>
+
+00:06:28.580 --> 00:06:33.150
+<v Chris Pikula>watching Dave Humpherys use his Sylvan Library</v>
+
+00:06:34.820 --> 00:06:58.310
+<v Chris Pikula>on the big screen in his feature match. And I don't know, it was just so cool watching Dave Humpherys play. He was just like, had Sylvan Library and Sinbad in his back. And then somehow he still just got totally ruined because his opponent cast Autumn Willow before he casts his Autumn Willow. So he couldn't test it because the old legend rule. And I don't know, there was something that seemed so.</v>
+
+00:06:58.360 --> 00:07:00.310
+<v Mark Rosewater>So he was saying tennis Bentley, by the way.</v>
+
+00:07:01.680 --> 00:07:23.320
+<v Chris Pikula>That I did not realize it. So there was something so like intellectually just cool about watching Dave use his Sylvan library on the big screen. And I just really, really struck me as as just what I wanted to do. I wanted to like be involved in this like weird intellectual battle on that could potentially be on the big screen in front of</v>
+
+00:07:24.280 --> 00:07:25.080
+<v Chris Pikula>and.</v>
+
+00:07:27.170 --> 00:07:34.570
+<v Chris Pikula>And yeah, I I really did get hooked. I mean, besides that, obviously by modern standards, the tournament had a lot of problems. The other judges were</v>
+
+00:07:35.840 --> 00:07:37.670
+<v Chris Pikula>extremely inexperienced.</v>
+
+00:07:38.200 --> 00:07:39.570
+<v Mark Rosewater>It was the first prototype.</v>
+
+00:07:41.770 --> 00:07:43.420
+<v Mark Rosewater>It was the first Pro tour.</v>
+
+00:07:43.550 --> 00:07:46.360
+<v Chris Pikula>I, I know, I know. Just saying, you know. Yeah, but.</v>
+
+00:07:46.750 --> 00:07:49.680
+<v Mark Rosewater>Did judge every pro tour that existed after that point?</v>
+
+00:07:51.960 --> 00:07:56.880
+<v Chris Pikula>By modern standards, yes people, we would. We would not be satisfied with the level of</v>
+
+00:07:58.270 --> 00:08:04.260
+<v Chris Pikula>how much sloppiness was allowed for what the players and the judges, but it was a cool event for sure that we got to do a quest.</v>
+
+00:08:05.220 --> 00:08:15.890
+<v Mark Rosewater>So let's talk a little bit about early magic, cause one of the things that I like doing is using this as a chance to talk a little bit of history. And you and I go way back to to early, early Magic history.</v>
+
+00:08:17.980 --> 00:08:28.380
+<v Mark Rosewater>What what, what, what was the early the early pro tour like? I mean, I think that people think of, you know, modern sort of pro tour and they don't realize that, yeah, it was a different time.</v>
+
+00:08:29.840 --> 00:08:35.730
+<v Chris Pikula>Uh, sure. I mean, the big one big difference is how young everyone was for sure.</v>
+
+00:08:38.320 --> 00:08:39.970
+<v Chris Pikula>You know, I was</v>
+
+00:08:41.430 --> 00:08:42.360
+<v Chris Pikula>21</v>
+
+00:08:44.580 --> 00:08:45.550
+<v Chris Pikula>for Pro 2 or one</v>
+
+00:08:46.280 --> 00:08:49.370
+<v Chris Pikula>OK. And I remember being thought of as like old</v>
+
+00:08:51.350 --> 00:08:53.200
+<v Chris Pikula>and there were a few people older</v>
+
+00:08:55.330 --> 00:08:58.630
+<v Chris Pikula>and even like a very tiny handful of people who are over 30.</v>
+
+00:09:00.840 --> 00:09:16.000
+<v Chris Pikula>But it was really much younger than if you go to like competitive event now, if you go to a pro Tour now or Mythic championship or even to look at the top tables that you know, I guess I don't.</v>
+
+00:09:17.160 --> 00:09:19.640
+<v Chris Pikula>Yeah, I want to talk about grand prize. I don't even know if they are.</v>
+
+00:09:20.060 --> 00:09:25.030
+<v Mark Rosewater>Well, I mean, we're in pandemic normal. Normally people gather and play magic. This is This is a weird time.</v>
+
+00:09:25.040 --> 00:09:30.390
+<v Chris Pikula>Pretty two years ago and looked at the top tables. At the end, you know, the average age is definitely over 25</v>
+
+00:09:31.250 --> 00:09:31.620
+<v Chris Pikula>of</v>
+
+00:09:32.350 --> 00:09:34.140
+<v Chris Pikula>and that just obviously wasn't the case</v>
+
+00:09:35.550 --> 00:09:49.540
+<v Chris Pikula>and get one that was one because magic was so new. So there just wasn't a group of people who've been playing since they were 12, obviously because it just wasn't the thing, but also because I you know, because the game got so much bigger, the price got bigger. It just, you know, attracted a more</v>
+
+00:09:52.610 --> 00:09:57.050
+<v Chris Pikula>older crowd, I guess, a wider, wider crowd.</v>
+
+00:09:58.420 --> 00:10:01.600
+<v Chris Pikula>So yeah, people are definitely a lot younger and that of course</v>
+
+00:10:03.420 --> 00:10:05.050
+<v Chris Pikula>had both positives and negatives.</v>
+
+00:10:06.750 --> 00:10:08.830
+<v Chris Pikula>You know, I think the young, the age</v>
+
+00:10:09.830 --> 00:10:12.890
+<v Chris Pikula>obviously my, my I have a very big reputation for</v>
+
+00:10:14.110 --> 00:10:16.200
+<v Chris Pikula>fighting against cheating in early magic.</v>
+
+00:10:18.740 --> 00:10:19.550
+<v Chris Pikula>And,</v>
+
+00:10:21.470 --> 00:10:27.010
+<v Chris Pikula>and I do think that the age of the people involved with the kind of magic did play a very large part in</v>
+
+00:10:28.080 --> 00:10:31.780
+<v Chris Pikula>how much cheating there was in magic back then. Like it wasn't.</v>
+
+00:10:32.800 --> 00:10:33.520
+<v Chris Pikula>It wasn't</v>
+
+00:10:34.360 --> 00:10:36.570
+<v Chris Pikula>just that the judges weren't as good at</v>
+
+00:10:37.880 --> 00:10:39.830
+<v Chris Pikula>looking for it or, or that,</v>
+
+00:10:41.360 --> 00:10:44.650
+<v Chris Pikula>or that somehow the people running the tournaments for more permissive,</v>
+
+00:10:45.980 --> 00:10:50.080
+<v Chris Pikula>I mean, those those things were true to some extent, but it's just that</v>
+
+00:10:52.360 --> 00:11:00.750
+<v Chris Pikula>it's just people who are young make bad decisions sometimes. And I think that really contributed to a lot of that. So that that was a big part of it, just how young everyone was.</v>
+
+00:11:01.020 --> 00:11:13.940
+<v Mark Rosewater>Yeah, you, you always had this quality about you that you felt like everybody could do better. Like, you know, if people weren't doing like it could be better than it is. Come on people, we could be better that that's a fruit line.</v>
+
+00:11:14.720 --> 00:11:21.950
+<v Chris Pikula>Yeah, but it's funny because even even when so everyone felt someone will show me like a Usenet post from me from like 1997.</v>
+
+00:11:22.000 --> 00:11:22.450
+<v Mark Rosewater>Yeah.</v>
+
+00:11:23.350 --> 00:11:33.280
+<v Chris Pikula>And I'm very obviously young in these because I'm I'm saying the same. The things I'm saying have the same ideas I might use now. I say them very differently.</v>
+
+00:11:34.970 --> 00:11:35.570
+<v Chris Pikula>Um,</v>
+
+00:11:37.140 --> 00:11:38.750
+<v Chris Pikula>you know, it was also,</v>
+
+00:11:41.460 --> 00:11:44.050
+<v Chris Pikula>you know, magic was different back then because there wasn't this,</v>
+
+00:11:46.700 --> 00:11:51.710
+<v Chris Pikula>Yeah. There wasn't nearly as much sort of hive mind about what was good and what was bad. So people could take,</v>
+
+00:11:53.770 --> 00:11:54.960
+<v Chris Pikula>you know, today</v>
+
+00:11:57.180 --> 00:11:58.860
+<v Chris Pikula>there are players who sort of</v>
+
+00:12:00.160 --> 00:12:08.770
+<v Chris Pikula>get credit for kind of maybe doing things a little bit differently. Like, Sam Black is a recent, you know, very successful player who I think has a reputation for,</v>
+
+00:12:09.430 --> 00:12:12.310
+<v Chris Pikula>you know, playing different decks that other people might.</v>
+
+00:12:13.900 --> 00:12:14.970
+<v Chris Pikula>But back then,</v>
+
+00:12:16.340 --> 00:12:20.820
+<v Chris Pikula>almost everybody in some sense kind of did their own thing. It wasn't nearly as much,</v>
+
+00:12:25.430 --> 00:12:29.750
+<v Chris Pikula>you know, homogeneous sort of approach to the game where</v>
+
+00:12:30.900 --> 00:12:36.300
+<v Chris Pikula>now today is like, you know, most of the players just kind of like play the best deck. And then there's these kind of like,</v>
+
+00:12:37.150 --> 00:12:37.940
+<v Chris Pikula>you know,</v>
+
+00:12:40.840 --> 00:12:54.450
+<v Chris Pikula>I don't wanna, I don't wanna use for outcast. I don't know why they're not outcasts. They're just, they're just different who, who kind of do their own thing more maybe more often than they should. Sometimes their detriment, sometimes not. Back then,</v>
+
+00:12:56.330 --> 00:13:00.070
+<v Chris Pikula>I feel like everyone sort of did their own thing more.</v>
+
+00:13:01.810 --> 00:13:05.540
+<v Chris Pikula>It's just harder to know as well. I mean, of course, the structure of how the tournaments work</v>
+
+00:13:06.370 --> 00:13:11.830
+<v Chris Pikula>and what I mean by that is different because the timing is different. It used to be</v>
+
+00:13:13.930 --> 00:13:26.110
+<v Chris Pikula>there was no real way to test for a pro tour except with your friends. There wasn't like a week of Magic online before the Pro tour or even something like that where you could really play a lot</v>
+
+00:13:27.260 --> 00:13:31.500
+<v Chris Pikula>and because everyone was younger and the prizes were smaller,</v>
+
+00:13:33.120 --> 00:13:46.240
+<v Chris Pikula>but mostly I would say because everyone was younger. So people just didn't have as much money. People weren't flying and and living together for two weeks before tournament either. So everything was just much less explored and</v>
+
+00:13:49.730 --> 00:13:53.790
+<v Chris Pikula>you were more likely to show up the tournament and not really know how good your deck was or</v>
+
+00:13:55.440 --> 00:14:01.210
+<v Chris Pikula>be more surprised by what you saw. You know, obviously today people still show up turn into bad decks,</v>
+
+00:14:02.510 --> 00:14:06.880
+<v Chris Pikula>but I feel like probably the last five years especially,</v>
+
+00:14:09.850 --> 00:14:12.080
+<v Chris Pikula>I feel like the pro Tour decks have become</v>
+
+00:14:12.970 --> 00:14:15.540
+<v Chris Pikula>a little bit quite a bit more predictable.</v>
+
+00:14:17.210 --> 00:14:20.400
+<v Chris Pikula>We're back then you would often show up and and someone would</v>
+
+00:14:21.190 --> 00:14:25.950
+<v Chris Pikula>but have a deck that really blew you away. You're like, we just didn't even know this was a deck.</v>
+
+00:14:26.820 --> 00:14:28.370
+<v Mark Rosewater>So I'm gonna segue into</v>
+
+00:14:29.090 --> 00:14:35.440
+<v Mark Rosewater>I'm gonna check into into a tournament that talk about not knowing what was coming. I wanna I wanna jump to PT Atlanta.</v>
+
+00:14:36.260 --> 00:14:36.890
+<v Chris Pikula>OK.</v>
+
+00:14:37.560 --> 00:15:00.700
+<v Mark Rosewater>So for those, let me set the stage, you, you know, PT Lance, let me set the stage for the audience. So PT Atlanta was the pro tour where we introduced the players to a set that wasn't out yet was Mirage, and it was a pre release tournament pro tour. Like you opened up the package the very first time. You've never seen anything in like you're seeing the cards for the very first time and now you're playing a pro tour. So what, what? What was that like?</v>
+
+00:15:01.610 --> 00:15:06.650
+<v Chris Pikula>So one thing I want to say about. So yes, you're playing a pre-release Pro tour, which is obviously</v>
+
+00:15:07.350 --> 00:15:08.080
+<v Chris Pikula>pretty nuts,</v>
+
+00:15:09.100 --> 00:15:13.260
+<v Chris Pikula>especially because it's early in the days of Magic where</v>
+
+00:15:14.210 --> 00:15:14.780
+<v Chris Pikula>you know,</v>
+
+00:15:15.480 --> 00:15:15.680
+<v Chris Pikula>it.</v>
+
+00:15:17.100 --> 00:15:26.090
+<v Chris Pikula>Wizards had not had, you know, they just, they hadn't really gone through this like what they have this modern idea of like building sets for limited didn't really exist, so.</v>
+
+00:15:27.570 --> 00:15:29.600
+<v Mark Rosewater>Well, Miraj was the first that we built for Limited.</v>
+
+00:15:29.830 --> 00:15:31.430
+<v Chris Pikula>Right. Yeah. So, so</v>
+
+00:15:32.880 --> 00:15:35.790
+<v Chris Pikula>the other thing was is, and and this is related to that, is that</v>
+
+00:15:36.650 --> 00:15:44.230
+<v Chris Pikula>I think a large number of the people in that tournament had never played in a sealed deck tournament before. Like it wasn't just that</v>
+
+00:15:44.900 --> 00:15:45.740
+<v Chris Pikula>it was</v>
+
+00:15:46.680 --> 00:16:04.430
+<v Chris Pikula>pre release. A lot of people just didn't play limited. Yeah, people just played, you know, whatever their I guess type 1 or whatever we were calling it when you could just play with all your cards and type 2. So even sealed deck was was pretty new to a lot of people. You know, obviously some people have played the</v>
+
+00:16:05.530 --> 00:16:11.420
+<v Chris Pikula>Ice Age pre-release. Hmm. And then I guess was there a pre release for?</v>
+
+00:16:13.350 --> 00:16:16.240
+<v Mark Rosewater>Alliances have a privilege that was held in like a couple cities.</v>
+
+00:16:16.770 --> 00:16:17.770
+<v Chris Pikula>Including.</v>
+
+00:16:17.820 --> 00:16:22.280
+<v Mark Rosewater>Including in LA at the boat because it was it coincided with a PT on the boat.</v>
+
+00:16:23.690 --> 00:16:26.220
+<v Chris Pikula>Right. So there wasn't widespread</v>
+
+00:16:27.860 --> 00:16:41.570
+<v Chris Pikula>sealed deck experience either. People hadn't weren't used to just going to the pre release every three months and building seal debts. Yeah. So it was very challenging. And I, I would say that I, I would, it would be incredible to be able to go back and look at those decks because the deck building mistakes.</v>
+
+00:16:42.190 --> 00:16:49.160
+<v Chris Pikula>I mean, I'm, I made top 8 and I built my, that terribly, but my deck is just very good. So I could sort of</v>
+
+00:16:49.900 --> 00:16:59.590
+<v Chris Pikula>I just had bad Nana essentially like if I, you know, if I drew my man on my neck was going to be very good. I I didn't need to build it the right. But that was just terrible decision. But yeah, but I mean people made</v>
+
+00:17:01.100 --> 00:17:12.340
+<v Chris Pikula>and that is number. Dave Price just made terrible decisions and Brian Weissman horrific. I mean, I just remember very people were concerned. We very good Magic players who were already like</v>
+
+00:17:13.010 --> 00:17:14.260
+<v Chris Pikula>considered to be like</v>
+
+00:17:15.510 --> 00:17:16.750
+<v Chris Pikula>up to your pros.</v>
+
+00:17:17.420 --> 00:17:23.950
+<v Chris Pikula>We're just totally just flummoxed by this because new cards, new new approach that again, like there were just a lot of</v>
+
+00:17:24.950 --> 00:17:26.580
+<v Chris Pikula>a lot of a lot of mistakes.</v>
+
+00:17:26.590 --> 00:17:28.350
+<v Mark Rosewater>In that, was that your first top 8?</v>
+
+00:17:30.600 --> 00:17:32.170
+<v Mark Rosewater>Yeah, cause Dallas would later Dallas the.</v>
+
+00:17:32.180 --> 00:17:33.110
+<v Chris Pikula>Next Dallas later.</v>
+
+00:17:33.120 --> 00:17:37.500
+<v Mark Rosewater>Right. Yeah, Dallas, the next event. OK. So that's your first top aide</v>
+
+00:17:38.270 --> 00:18:03.790
+<v Mark Rosewater>and then the very next, very next protocol, right. Dallas was your next update, right? Yes, back-to-back top aides. That's right. So because I remember this funny the, the when you first came on the scene, you were well known for being kind of an entertainer, you know, that you could, you could spin a yarn and stuff. But I think back-to-back top aides finally said, oh, hey, Chris is a player now. You know, this is what was that like sort of finally making top aides and.</v>
+
+00:18:04.810 --> 00:18:05.530
+<v Chris Pikula>Ohh,</v>
+
+00:18:07.840 --> 00:18:12.240
+<v Chris Pikula>I don't think it felt quite like that just because,</v>
+
+00:18:14.410 --> 00:18:15.050
+<v Chris Pikula>um,</v>
+
+00:18:19.410 --> 00:18:24.220
+<v Chris Pikula>it's because, you know, they're only, I mean, my second type, the 5th pro tour.</v>
+
+00:18:24.290 --> 00:18:24.920
+<v Mark Rosewater>Yeah.</v>
+
+00:18:25.190 --> 00:18:28.280
+<v Chris Pikula>So it's not like I have some,</v>
+
+00:18:29.300 --> 00:18:32.270
+<v Chris Pikula>I mean, they're just only been 5 proteins. Sure, sure. And</v>
+
+00:18:33.040 --> 00:18:37.170
+<v Chris Pikula>and the first one I obviously just kind of like showed up and didn't really realize</v>
+
+00:18:37.770 --> 00:18:43.980
+<v Chris Pikula>ourselves into and you know, they didn't have as many rounds back then, so they felt a little more random. Yeah,</v>
+
+00:18:45.410 --> 00:18:46.270
+<v Chris Pikula>and</v>
+
+00:18:47.540 --> 00:18:54.030
+<v Chris Pikula>so it didn't feel that way to me. It definitely didn't feel like, ohh, I finally made it because like I, I maybe it's just sort of like the,</v>
+
+00:18:54.710 --> 00:19:02.820
+<v Chris Pikula>you know, traitor gambler in me who let's talk about small sample size or whatever, But it just, it didn't feel like anything had was</v>
+
+00:19:03.930 --> 00:19:09.770
+<v Chris Pikula>had already been determined. I mean, I, I knew I wasn't. I probably already knew that I was not as good as John Finkel at this point.</v>
+
+00:19:10.840 --> 00:19:12.520
+<v Mark Rosewater>But who is this good at? John Finkel there.</v>
+
+00:19:12.830 --> 00:19:17.470
+<v Chris Pikula>Right, exactly. Yeah, Player very. It's very clear very early that we weren't as good as him</v>
+
+00:19:19.230 --> 00:19:22.940
+<v Chris Pikula>and we knew that we were playing catch up somewhat with the people who would just been</v>
+
+00:19:25.120 --> 00:19:26.330
+<v Chris Pikula>kind of playing Magic</v>
+
+00:19:27.110 --> 00:19:34.240
+<v Chris Pikula>50% longer. I mean, we competed probably Magic of thinking about it, like competitively, like quite a bit longer than us. So</v>
+
+00:19:35.620 --> 00:19:41.950
+<v Chris Pikula>there just weren't that many years back then. So if someone had been playing three years, you've been playing two. It felt like a lot, yeah.</v>
+
+00:19:43.700 --> 00:19:46.090
+<v Chris Pikula>But I don't, I don't think it felt.</v>
+
+00:19:47.050 --> 00:19:54.690
+<v Chris Pikula>I mean, it felt good to do well, but I was used to just doing well at local tournaments and doing well at, at, you know, the tournaments that</v>
+
+00:19:56.880 --> 00:20:04.530
+<v Chris Pikula>that like neutral ground ran or pre pre neutral ground Gray matter turns or they're called or whatever. Some is used to doing well in tournaments and.</v>
+
+00:20:05.270 --> 00:20:14.550
+<v Chris Pikula>And I think the pro Tour was so new that I, I didn't feel like I had been stumbling on the pro tour and I got sure I did well, you know, I got top 32</v>
+
+00:20:15.420 --> 00:20:17.540
+<v Chris Pikula>approach where one and three, I think.</v>
+
+00:20:17.640 --> 00:20:18.250
+<v Mark Rosewater>OK.</v>
+
+00:20:18.290 --> 00:20:18.730
+<v Chris Pikula>Just</v>
+
+00:20:19.730 --> 00:20:26.600
+<v Chris Pikula>so yeah, I, I mean, obviously it was great to do well, but I don't, I don't think it hit me the top. They didn't have the steak it has now.</v>
+
+00:20:26.690 --> 00:20:32.820
+<v Mark Rosewater>OK, so let let's flash forward about a year. So it is a PT Tempest</v>
+
+00:20:33.770 --> 00:20:37.900
+<v Mark Rosewater>um and I tag you to do commentary for the first time.</v>
+
+00:20:38.820 --> 00:20:39.790
+<v Mark Rosewater>Do you remember this?</v>
+
+00:20:40.910 --> 00:20:42.360
+<v Chris Pikula>Just for the top 8, right?</v>
+
+00:20:42.510 --> 00:20:45.960
+<v Mark Rosewater>I I think, well, we only did commentary on the top eight in those.</v>
+
+00:20:45.970 --> 00:20:46.980
+<v Chris Pikula>Days, right? Right.</v>
+
+00:20:46.990 --> 00:20:53.800
+<v Mark Rosewater>Right. And Dave Price, so a good friend of yours would go into win the tournament.</v>
+
+00:20:55.140 --> 00:21:08.000
+<v Mark Rosewater>And anyway, I one of the things I had done back in the day was I would ask different pros to sort of do color and I asked you to do color on, on The Tempest. Why I think did you do it with Brian or with Brian later?</v>
+
+00:21:09.360 --> 00:21:11.340
+<v Chris Pikula>At that tournament, yeah.</v>
+
+00:21:11.540 --> 00:21:12.280
+<v Mark Rosewater>I don't remember.</v>
+
+00:21:13.830 --> 00:21:15.570
+<v Chris Pikula>At that tournament, it might have been</v>
+
+00:21:18.310 --> 00:21:19.540
+<v Chris Pikula>Brian Hacker.</v>
+
+00:21:19.590 --> 00:21:32.340
+<v Mark Rosewater>Maybe, maybe hacker. But anyway, so I put you for the very first time, I have you do commentary and you did it really, really well. You were you were excellent in commentary. You were, I mean, you always been very entertaining, but you did a really good job.</v>
+
+00:21:33.070 --> 00:21:38.800
+<v Mark Rosewater>And then I started using you all the time doing commentary. So was that was like doing commentary like back in the day?</v>
+
+00:21:40.100 --> 00:21:41.810
+<v Chris Pikula>Always really enjoyed commentary.</v>
+
+00:21:43.300 --> 00:21:44.610
+<v Chris Pikula>I think that</v>
+
+00:21:46.510 --> 00:21:48.530
+<v Chris Pikula>I got lucky or early in my career</v>
+
+00:21:49.270 --> 00:21:52.960
+<v Chris Pikula>you put me in a couple spots where I was really biased and people enjoyed that.</v>
+
+00:21:53.030 --> 00:21:53.780
+<v Mark Rosewater>Yeah.</v>
+
+00:21:56.530 --> 00:21:59.210
+<v Chris Pikula>Like it was clear who I want to win. And I, I,</v>
+
+00:21:59.960 --> 00:22:01.310
+<v Chris Pikula>I somehow</v>
+
+00:22:03.800 --> 00:22:15.110
+<v Chris Pikula>I managed to do that in a way that endeared me to people rather than make people not like me. Because obviously you could imagine a situation where being biased in the booth is gonna turn people off. Yeah, maybe my, you know,</v>
+
+00:22:16.390 --> 00:22:19.180
+<v Chris Pikula>the opponents in some cases may have worked in my favor as well.</v>
+
+00:22:19.250 --> 00:22:20.180
+<v Mark Rosewater>Yeah.</v>
+
+00:22:21.550 --> 00:22:22.100
+<v Chris Pikula>Um,</v>
+
+00:22:24.310 --> 00:22:25.780
+<v Chris Pikula>yeah. And I will say that</v>
+
+00:22:28.210 --> 00:22:29.500
+<v Chris Pikula>I also, you know, I, I</v>
+
+00:22:32.820 --> 00:22:39.590
+<v Chris Pikula>compared to today for sure. I mean, I was just ahead of the curve and understanding Magic back then as well. And</v>
+
+00:22:41.240 --> 00:23:00.060
+<v Chris Pikula>the longer I did involved in Magic and you know, I've done some sort of commentary lately, like with the Super Leagues and regular ran and I covered the Magic Online Championship and we did it online a couple years ago. So I still occasionally do commentary now and I watch a lot of Magic coverage.</v>
+
+00:23:01.320 --> 00:23:04.070
+<v Chris Pikula>And the one thing that I have realized now is</v>
+
+00:23:05.300 --> 00:23:15.400
+<v Chris Pikula>being good at magic and, and being on top of your game. In many ways, this is still the most important thing to being good at commentary. And and it's not because</v>
+
+00:23:17.380 --> 00:23:29.950
+<v Chris Pikula>it's not because that's what people necessarily want from commentary, but because when you when you always understand what's happening, it just frees you up to be a better partner. Be entertaining</v>
+
+00:23:31.830 --> 00:23:37.100
+<v Chris Pikula>when you don't have to think of as hard about the magic, where you can say intelligent things about the game as it's happening</v>
+
+00:23:38.640 --> 00:23:42.010
+<v Chris Pikula>and still have enough brainpower left to be a good,</v>
+
+00:23:43.390 --> 00:23:47.650
+<v Chris Pikula>you know, sort of entertainer. Or entertainer science journalists.</v>
+
+00:23:48.890 --> 00:23:51.840
+<v Chris Pikula>I think that's just worth a lot. I'm and I've just been constantly</v>
+
+00:23:53.360 --> 00:23:54.650
+<v Chris Pikula>blown away by</v>
+
+00:23:55.580 --> 00:23:58.040
+<v Chris Pikula>almost every really good Magic player.</v>
+
+00:23:59.810 --> 00:24:12.180
+<v Chris Pikula>I've always like, wow, this person's way better commentary than I would have expected them to be based on their personality. Yeah, and it's because they're just really good at Magic. And that makes the commentary and, and obviously that I'm sure I'm biased because that</v>
+
+00:24:13.160 --> 00:24:18.610
+<v Chris Pikula>that kind of like spiky player commentary appeals to my sensibility. So as, as a, as a</v>
+
+00:24:19.290 --> 00:24:31.260
+<v Chris Pikula>consumer of Magic content, I'm sure I'm biased towards liking those kind of commentators, but I still think it's really important. And back then it was just, you know, I was on the Magic plays back then. So I think that I I probably stood out the Group A little bit more.</v>
+
+00:24:32.020 --> 00:24:35.730
+<v Mark Rosewater>OK, I want to jump ahead because before we run out, I I definitely want to talk about Kuala Lumpur.</v>
+
+00:24:36.420 --> 00:24:49.890
+<v Mark Rosewater>OK, so, so you had been to a couple invites. So this is the Magic Invitational Kuala Lumpur. You had been to a number of magic invitations before that. You were a frequent. The fans used to vote you in all the time to go.</v>
+
+00:24:51.170 --> 00:24:57.650
+<v Mark Rosewater>Yeah. And see if you remember this. I would use to tell you you were invited. And then by the end of the Proctor, you tell me whether you were going or not.</v>
+
+00:24:58.310 --> 00:25:06.550
+<v Mark Rosewater>And for Kuala Lumpur, I went back to you and you said I'm not gonna go, I'm out. Do you remember this? Really. Yes. And I talk you into going. Do you remember this?</v>
+
+00:25:07.370 --> 00:25:08.260
+<v Chris Pikula>No.</v>
+
+00:25:08.350 --> 00:25:15.520
+<v Mark Rosewater>Yeah, you're like, I've done it. I don't need to do it anymore. And like, oh, come on, Chris, you enjoy it. And I had to talk to you into saying yes. Wish I did.</v>
+
+00:25:15.530 --> 00:25:17.740
+<v Chris Pikula>Obviously, Kuala Lumpur is so far.</v>
+
+00:25:18.960 --> 00:25:26.900
+<v Mark Rosewater>Anyway, you are anyway, Yeah, I got you to say yes, you did say yes. So let's talk about So what happened to Kanpur. So this is</v>
+
+00:25:28.290 --> 00:25:30.970
+<v Mark Rosewater>people, they don't know the invitation you won. So this is obviously a.</v>
+
+00:25:31.710 --> 00:25:36.720
+<v Chris Pikula>Right. So obviously, like I mean it seems like 1. I beat John Ficklin the finals which.</v>
+
+00:25:36.790 --> 00:25:37.440
+<v Mark Rosewater>Yeah.</v>
+
+00:25:37.870 --> 00:25:44.920
+<v Chris Pikula>Pretty big moment for me. Each of us had like a colossal misplay which is interesting. Where?</v>
+
+00:25:47.070 --> 00:25:54.070
+<v Mark Rosewater>Oh, and the real quick does notice the finals in the Invitational is there were 5 formats and you played each of the five formats</v>
+
+00:25:54.970 --> 00:26:01.740
+<v Mark Rosewater>and one of the formats was Solomon. I was right Salmon draft, but you you're not very good at.</v>
+
+00:26:03.070 --> 00:26:29.980
+<v Chris Pikula>Here. Well, I I I famously lost to you in it once. So famous to me. It's a famous event to me. So I'm really bad Asama graph. So really I had to win three out of four. Yeah. Is also like many people considered to be like the real skill testing format, which is why it's so embarrassing that I lost to you and also why there was just no chance I could be done. So really it went three of the four other formats is how I viewed it. Yeah, that that is how it played out.</v>
+
+00:26:32.240 --> 00:26:37.380
+<v Chris Pikula>I'm so, yeah, beating John in the finals, that's obviously amazing, but that's a big</v>
+
+00:26:39.540 --> 00:26:48.790
+<v Chris Pikula>thing from that tournament. The other big thing besides, you know, we winning and Meddling Mage and yeah, is that I showed up at that tournament and I was very unhappy with our decks.</v>
+
+00:26:49.570 --> 00:26:58.310
+<v Chris Pikula>I was like, I I don't like the Dixie belt. I don't think they're good. I don't know what I'm going to play. So I went to Dave Humpherys and I said, hey,</v>
+
+00:26:59.310 --> 00:27:02.200
+<v Chris Pikula>are you guys willing to share technology? I mean, I'll be honest,</v>
+
+00:27:02.860 --> 00:27:06.770
+<v Chris Pikula>I don't think our decks are great, which is why I'm coming to you. But</v>
+
+00:27:10.330 --> 00:27:17.100
+<v Chris Pikula>but what do you think? Like I, you know, do you wanna share like work together? And this is like the day before, and I don't know,</v>
+
+00:27:17.890 --> 00:27:24.670
+<v Chris Pikula>I assume he proposed it, but because that's the sound, I don't know who proposed it, but I know that he was like, whatever, It's not,</v>
+
+00:27:25.350 --> 00:27:37.200
+<v Chris Pikula>it's not a pro tour, you know, it's over deal. But he said to me, I'll show you what I'm playing. But if you win this tournament, you have to fly me to wherever the tournament is next year because there was always a Grand Prix,</v>
+
+00:27:38.720 --> 00:27:45.690
+<v Chris Pikula>there was always a Grand Prix on site associated with the potential. So he said, OK, fine, you can see my text. If you win the tournament,</v>
+
+00:27:47.270 --> 00:27:56.340
+<v Chris Pikula>you need to find me to the Grand Prix where the invitation was next year. And I was like, yeah, OK, fine. So that so that actually happened and I had to fly Dave to Australia.</v>
+
+00:27:56.450 --> 00:27:57.600
+<v Mark Rosewater>Right in Sydney.</v>
+
+00:27:59.010 --> 00:28:00.000
+<v Chris Pikula>Altitude flight.</v>
+
+00:28:00.650 --> 00:28:11.920
+<v Mark Rosewater>Yeah. So, yeah, the thing I remember calling poor, we were at some like amusement park or something. It was something like some half water park, half amusement park thing. You remember that?</v>
+
+00:28:13.020 --> 00:28:14.910
+<v Chris Pikula>I remember we went bowling.</v>
+
+00:28:14.980 --> 00:28:17.390
+<v Mark Rosewater>Yeah, we went to the night market.</v>
+
+00:28:18.150 --> 00:28:21.940
+<v Chris Pikula>Remember the night market? I remember bowling. I don't remember the amusement park.</v>
+
+00:28:21.950 --> 00:28:25.580
+<v Mark Rosewater>Thing where we were staying at the place we were staying at with some like resort.</v>
+
+00:28:25.590 --> 00:28:27.100
+<v Chris Pikula>Ohh, right.</v>
+
+00:28:27.110 --> 00:28:29.490
+<v Mark Rosewater>I mean, we didn't really go to it, but it was just so.</v>
+
+00:28:29.790 --> 00:28:30.590
+<v Chris Pikula>Yes.</v>
+
+00:28:30.910 --> 00:28:34.800
+<v Mark Rosewater>It was this big Kuala Lumpur resort that we had no idea what it was so.</v>
+
+00:28:35.060 --> 00:28:35.520
+<v Chris Pikula>Yeah,</v>
+
+00:28:36.760 --> 00:28:39.070
+<v Chris Pikula>yeah, that was a cool trip. It's so long ago.</v>
+
+00:28:39.240 --> 00:28:45.300
+<v Mark Rosewater>Yeah. So what? What did that? Since we're almost out of time, I wanna hear a little bit about winning the card. What is it like winning an Invitational card?</v>
+
+00:28:46.260 --> 00:28:49.910
+<v Chris Pikula>Uh, it's amazing. Having the card is amazing, especially because</v>
+
+00:28:50.810 --> 00:28:51.840
+<v Chris Pikula>it really,</v>
+
+00:28:53.190 --> 00:29:03.280
+<v Chris Pikula>it's not what I submitted, but it's it's first of all, it's better than what I submitted and and which obviously makes it cooler. Yeah, they they changed the card, but it's very, very much</v>
+
+00:29:04.100 --> 00:29:08.130
+<v Chris Pikula>in the spirit of what I wanted, which is the most important thing.</v>
+
+00:29:08.140 --> 00:29:09.350
+<v Mark Rosewater>Yeah, we worked with you.</v>
+
+00:29:09.840 --> 00:29:14.430
+<v Chris Pikula>Right, Yeah, right. You working me to get you something I would be happy with. I I think that I happen to</v>
+
+00:29:15.240 --> 00:29:20.290
+<v Chris Pikula>when the invitation all the time where we're Magic design was changing a lot. So it was very difficult for me to, like,</v>
+
+00:29:21.490 --> 00:29:23.160
+<v Chris Pikula>design a card that was,</v>
+
+00:29:24.610 --> 00:29:48.500
+<v Chris Pikula>you know, gonna fit perfectly with, with the direction that you guys were taking Magic design. Yeah. So it made more sense for me in many ways. It made more sense for me to give you the gist of what I wanted and for you to come with the specifics. And it worked out amazing. It was really exactly. Of course, now it's sort of underpowered by modern standards. I don't know if you saw the thing going around on Twitter about the card I submitted in 2002.</v>
+
+00:29:49.610 --> 00:29:50.370
+<v Mark Rosewater>That but.</v>
+
+00:29:52.000 --> 00:29:53.310
+<v Chris Pikula>Which is a which is a much</v>
+
+00:29:54.450 --> 00:30:02.230
+<v Chris Pikula>which which was a much fancier design that ended up sort of like being ahead of the Magic design curve. Yeah, right. I designed AA22 Goblin</v>
+
+00:30:03.440 --> 00:30:13.970
+<v Chris Pikula>that you could tap to reveal you remove top card of your library from a game from the game, and if it was a goblin, A sorcery or a mountain you could play it, which is basically like a red card now.</v>
+
+00:30:15.330 --> 00:30:18.570
+<v Chris Pikula>About 18 years ago. Yeah, but Meddling Mage,</v>
+
+00:30:20.570 --> 00:30:23.420
+<v Chris Pikula>there wasn't really a card like it, so I I wasn't sure</v>
+
+00:30:24.500 --> 00:30:27.510
+<v Chris Pikula>exactly how to design it. I think I actually submitted a Spiketail.</v>
+
+00:30:27.520 --> 00:30:33.530
+<v Mark Rosewater>Creature, you sacked it to counter the crew you named a card and you could sack it to counter the card that you named, I believe is what it was.</v>
+
+00:30:34.430 --> 00:30:34.960
+<v Chris Pikula>Um,</v>
+
+00:30:36.790 --> 00:30:48.200
+<v Chris Pikula>anyway, it worked out amazing because it was exactly really 100% in the spirit of what I wanted and a really powerful card. It's been a four of and two decks at one pro, two or three decks. It's been 4 and 3 decks at one pro tour.</v>
+
+00:30:48.330 --> 00:30:48.870
+<v Mark Rosewater>Yeah.</v>
+
+00:30:49.370 --> 00:30:53.940
+<v Chris Pikula>And obviously no, no other Invitational card has done that. So pretty.</v>
+
+00:30:54.850 --> 00:31:06.750
+<v Mark Rosewater>Yeah. And one of the the intent when I came up with the prize was to give somebody something that would mean a little more to them than, you know, just winning some cash at the tournament that it, it sort of puts you as part of Magic in a way that was just very.</v>
+
+00:31:06.760 --> 00:31:09.750
+<v Chris Pikula>Different. It's incredible. I wish you still did it.</v>
+
+00:31:10.410 --> 00:31:18.880
+<v Mark Rosewater>What we started the the world champions were starting to work with them on a card, so that we're kind of redoing it a little bit with world champions now, so.</v>
+
+00:31:19.150 --> 00:31:19.890
+<v Chris Pikula>That's a great idea.</v>
+
+00:31:19.950 --> 00:31:24.650
+<v Mark Rosewater>Yeah, so, but anyway, Chris, I realize I'm a I'm approaching my desk so I'm almost to work.</v>
+
+00:31:25.310 --> 00:31:29.160
+<v Mark Rosewater>So do you have any last thoughts before we we wrap up today?</v>
+
+00:31:29.810 --> 00:31:30.840
+<v Mark Rosewater>Thoughts on thoughts?</v>
+
+00:31:30.850 --> 00:31:37.300
+<v Chris Pikula>Yeah, people always ask people where they asked me last thoughts. Like I No, I did not prepare any clothes in your box.</v>
+
+00:31:39.990 --> 00:31:41.940
+<v Chris Pikula>Yeah, I don't know. You know, I hope magic.</v>
+
+00:31:43.470 --> 00:31:44.760
+<v Chris Pikula>You know, post</v>
+
+00:31:45.550 --> 00:31:49.470
+<v Chris Pikula>quarantine we figure out how to make in person magic</v>
+
+00:31:50.120 --> 00:31:55.440
+<v Chris Pikula>happen again and feel as as exciting as it used to feel. That's I guess that's my only closing thought.</v>
+
+00:31:55.480 --> 00:32:03.430
+<v Mark Rosewater>We will, but we let me get some sort of the proper medicine to we'll get there. Magic will return so.</v>
+
+00:32:04.140 --> 00:32:12.510
+<v Mark Rosewater>But anyway, I'm at my desk so we all know that means means at the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So, Chris, thank you for being with us.</v>
+
+00:32:13.140 --> 00:32:13.870
+<v Chris Pikula>Thank you for having.</v>
+
+00:32:13.880 --> 00:32:16.910
+<v Mark Rosewater>Me and the guys, I will see you next time. Bye bye.</v>

@@ -241,13 +241,11 @@ Until then, may you make your own plans for the future.
 
 ##### #683: Throne of Eldraine Stream
 
-##### #683: Throne of Eldraine Stream
-
 38:27
 
 In this podcast, I take listeners behind the scenes into the making of the *Throne of Eldraine* announcement stream.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork683_throneofeldrainestream_GheE35Ue.mp3)
+[Listen and read the transcript](/podcasts/cdfab78a85d16335a00336702f1058f409a3c7731771f9644bab0affeba16692) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork683_throneofeldrainestream_GheE35Ue.mp3)
 
   
 
@@ -255,14 +253,12 @@ In this podcast, I take listeners behind the scenes into the making of the *Thro
 
 ##### #684: Throne of Eldraine
 
-##### #684: Throne of Eldraine
-
 40:32
 
 In this podcast, I talk about the design of *Throne of Eldraine*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork684_throneofeldraine_Kd7Ey4Tt.mp3)
+[Listen and read the transcript](/podcasts/eb6b6f346e1414cb20b38ae6429eb852d8f4620a550544f754db1fb9dcbd5642) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork684_throneofeldraine_Kd7Ey4Tt.mp3)
 
-*   [**Episode 682**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork682_connectingsetandstory_mg3tTdsS.mp3) Connecting Set & Story
-*   [**Episode 681**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork681_mathinmagic_Juc57Y7D.mp3) Math in *Magic*
-*   [**Episode 680**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork680_diversityingamedesign_KmD2eeUT.mp3) Diversity in Game Design
+*   [**Episode 682**](/podcasts/c99669749fae26dc973a77bff63b69cc02f554ba73a7b869732e0ef672137f30) Connecting Set & Story · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork682_connectingsetandstory_mg3tTdsS.mp3)
+*   [**Episode 681**](/podcasts/77c697df888a750a67a430d6712fdc81f115e36fcf9258557664e850d2b28d7d) Math in *Magic* · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork681_mathinmagic_Juc57Y7D.mp3)
+*   [**Episode 680**](/podcasts/75cd288648016ba7ba76a30268217a0b8ad26dd001f21c41440bdd3603b55f7a) Diversity in Game Design · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork680_diversityingamedesign_KmD2eeUT.mp3)

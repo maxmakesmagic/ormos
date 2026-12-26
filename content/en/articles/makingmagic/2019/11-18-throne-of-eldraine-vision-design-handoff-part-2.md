@@ -498,3 +498,11 @@ That's it. That's all 7,000-plus words of the *Throne of Eldraine* vision design
 Join me next week when I talk about facing the scariest thing in design.
 
 Until then, may you enjoy playing *Throne of Eldraine* as much as I enjoyed making it.
+
+### Drive to Work
+
+*   [**Episode 690**](/podcasts/f18e83d0bf5b21193e147c1fa06db53a58ee8ca50b74b379946d56bca557bee0) The Priority Problem · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork690_thepriorityproblem_Ihfy74De.mp3)
+*   [**Episode 689**](/podcasts/8ba829362f4bce9944cb9686c8e2c5591c2c4ab8f4fa3ba011836431768dd618) Artifacts & Enchantements · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork689_artifactsandenchantments_jgFhW28U.mp3)
+*   [**Episode 688**](/podcasts/2bd394c93d1e0070d1bdc39916922fc848fb05f3dfb01e5c258ebb5afff0ab59) Subtypes · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork688_subtypes_DhdY28U5.mp3)
+*   [**Episode 687**](/podcasts/7a3c4be432a29aee5bc47eeb32301c15d2b90b7738b919ba695368b0d509905f) Throne of Eldraine Cards, Part 2 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork687_eldcardspart2_dhYe91Ud.mp3)
+*   [**Episode 686**](/podcasts/c0dda9a2956dc03a67b7b3d2343637b300e92a6131aab01b2ae42f2e4579412c) Throne of Eldraine Cards, Part 1 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork686_throneofeldrainecardspart1_mjDs33U7.mp3)

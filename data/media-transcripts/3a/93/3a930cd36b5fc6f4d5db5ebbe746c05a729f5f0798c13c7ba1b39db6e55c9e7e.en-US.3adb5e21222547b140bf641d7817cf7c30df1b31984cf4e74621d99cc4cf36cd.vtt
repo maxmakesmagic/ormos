@@ -1,0 +1,745 @@
+WEBVTT
+
+00:00:00.840 --> 00:00:22.850
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So using my time at home to do interviews with people past and present. And I have someone today that is both past and present. I Bill Rose, currently the VP of R&amp;D, but way back in time, the head designer and head developer of Mirage. Hey, Bill.</v>
+
+00:00:24.040 --> 00:00:25.230
+<v Bill Rose>Hello how are?</v>
+
+00:00:25.240 --> 00:00:31.240
+<v Mark Rosewater>You there's not a lot of sense and magic, by the way, that the same person led the the first part of that and led the second part of it.</v>
+
+00:00:32.880 --> 00:00:59.630
+<v Bill Rose>That it, that is true. I mean, it's actually a vision of Richards and one that I had adopted pretty early. We, we separate, we, we force people who have designed not to lead the set or vice versa. But we, you know, back in the day, Mark, when they're only like 4 of us doing everything, you know, we, we all worked on all products back. That was 95.</v>
+
+00:00:59.700 --> 00:01:02.810
+<v Mark Rosewater>Yeah, yeah. When we first you and I first</v>
+
+00:01:02.880 --> 00:01:03.410
+<v Mark Rosewater>started like</v>
+
+00:01:04.070 --> 00:01:17.070
+<v Mark Rosewater>there are four of us in every development team was us. We were every there was no who's this development team? It was us. So let's so mirages origins predate predate you being a wizard. So let's go back to the very beginning of How did marriage start?</v>
+
+00:01:18.460 --> 00:01:47.390
+<v Bill Rose>We started working on Mirage before Magic was officially released in 93. OK, so we're, we were original play testers with Richard Garfield and working on the game and Richard had this idea of expansions and I, I had a group who worked on Mirage while there was another group that worked on Ice Age. They were both basically designed</v>
+
+00:01:48.570 --> 00:01:59.140
+<v Bill Rose>nearly similar times, though the Ice Age Mirage, the Ice Age designers and The Mirage designers sort of strategically went in different directions.</v>
+
+00:02:00.540 --> 00:02:04.230
+<v Bill Rose>But yeah, the, I mean, we were 93. We started, I think.</v>
+
+00:02:04.300 --> 00:02:08.390
+<v Mark Rosewater>OK, so your team, so I believe Menagerie, right? Was its code name at the.</v>
+
+00:02:08.400 --> 00:02:12.220
+<v Bill Rose>Time. I say 93. I think it was 92 when we started</v>
+
+00:02:12.980 --> 00:02:19.050
+<v Bill Rose>OK actually working on the set like we started before Magic was published.</v>
+
+00:02:20.260 --> 00:02:28.210
+<v Mark Rosewater>And I believe so your the your team was Richard had met you guys at a bridge club, right? Is that your team met Richard?</v>
+
+00:02:29.730 --> 00:02:38.670
+<v Bill Rose>Yeah, uh, yes. Well, we met, we had, we had friends that were connected, but Richard played</v>
+
+00:02:39.340 --> 00:02:53.840
+<v Bill Rose>The first time I met Richard is I had a good friend who was also a good friend of Richards. And I didn't know Richard and Richard came to a bridge club that I was playing and that's like the first time that I met Richard. So that would be our connection, yes.</v>
+
+00:02:54.660 --> 00:02:59.810
+<v Bill Rose>OK, so then we just started playing game. Like then we started blowing off school and playing games.</v>
+
+00:03:02.600 --> 00:03:05.270
+<v Mark Rosewater>Who's that playing games can't help you with in a career so.</v>
+
+00:03:06.090 --> 00:03:09.800
+<v Bill Rose>Yeah, it did not help me with my GPA, but it helped me with my career.</v>
+
+00:03:10.330 --> 00:03:17.930
+<v Mark Rosewater>OK, so let's go to early, early days of Menagerie. So what where'd you guys start from? Like what was your starting point for making this at?</v>
+
+00:03:18.900 --> 00:03:49.120
+<v Bill Rose>Well, back then I'm so the original vision was Richard would come out with what was alpha and then that whole set would be retired and we would come out with another set. And that the idea was that the the next set would be like 50% new and 50% old, kind of like what we used to do with corsets. Like so people would just throw, you know, Richard office was like, well, people just throw away their old</v>
+
+00:03:49.190 --> 00:04:19.450
+<v Bill Rose>guards. It won't do the new cards. And so Ice Age really, it embraced, embraced that 5050 model when they were in design and the menagerie was a little bit different. Well, of course, after magic was released very quickly, Richard and Peter came back and said, nobody's throwing away any cards. Just it's going to be all new. But it was really started there where we had this, you know, we, we would, we would keep older cards and then that influence like we always had giant growth in lightning</v>
+
+00:04:19.520 --> 00:04:49.720
+<v Bill Rose>gold and there are a lot of, you know, sort of those staple cards. So this the set like started out, it was like half alpha and half new. And then over time just morphed more and more and more new, more and more and more new. The, the one thing I would say that we did that was differently. And you could tell like now if somebody who's new, newer to Magic goes back and plays Mirage, it's, it's, it's not a draft experience to today's</v>
+
+00:04:49.790 --> 00:04:58.620
+<v Bill Rose>standards. But when Mirage came out, it was like the best draft experience. That's what we like. We were more creature heavy. We we really designed</v>
+
+00:05:00.370 --> 00:05:08.060
+<v Bill Rose>Mirage when Menagerie, what was called at the time to be a great set to draft. Yeah, that's love, Loved, love drafting.</v>
+
+00:05:08.110 --> 00:05:25.280
+<v Mark Rosewater>Right. Historically speaking, one, I mean, Mirage did a bunch of things, but one of the things The Mirage really put on the map was the idea of limited as an important part of the game. Before that, like we didn't really design the set to be played limited. If anyone's ever played Ice Age Limited, it was not designed to be played limited.</v>
+
+00:05:27.470 --> 00:05:40.930
+<v Bill Rose>Right now, no. I mean, you had a collection of cards, therefore you could play it limited. But you know, every now and then a one one went the distance and it was like, OK, how'd you die? Well, he played one one. I didn't have any creatures so I lost.</v>
+
+00:05:41.640 --> 00:05:46.810
+<v Mark Rosewater>OK. So how early the sort of African theme, Was that earlier or did that come later?</v>
+
+00:05:46.880 --> 00:05:48.870
+<v Bill Rose>No, that was later</v>
+
+00:05:50.790 --> 00:05:54.760
+<v Bill Rose>and and an art director, Suzanne Harkey.</v>
+
+00:05:55.520 --> 00:05:56.470
+<v Bill Rose>I hope I got the name.</v>
+
+00:05:56.480 --> 00:05:58.170
+<v Mark Rosewater>Right. Yeah, She had her kids. That's right.</v>
+
+00:05:58.470 --> 00:06:10.650
+<v Bill Rose>Came right, remember? And yeah, she remember back and then like now we design where the theme of the set in the design sort of happened at the same time and they're melded together.</v>
+
+00:06:11.290 --> 00:06:33.410
+<v Bill Rose>But but I mean, you know this part back in the day, like we designed a set and then we were like, let's choose a setting in an art, right? And Sue, I remember Suzanne coming and saying like, I wanna do this theme. And we were like, OK, seems cool. And then we move forward with it. So when in Azure he came in, it was, it was like generic D&amp;D ish</v>
+
+00:06:34.790 --> 00:06:35.710
+<v Bill Rose>alpha art.</v>
+
+00:06:36.730 --> 00:06:42.340
+<v Bill Rose>So we, we, we did not we, we, we, we. That was something that was added and then we just embraced.</v>
+
+00:06:42.650 --> 00:06:51.690
+<v Mark Rosewater>OK, so let's talk mechanics then. So the set had two named mechanics, flanking and phasing. So what do you want to start with? With flanking or start with phasing?</v>
+
+00:06:54.060 --> 00:06:56.550
+<v Mark Rosewater>Which came first? Which came first? I don't know.</v>
+
+00:06:57.080 --> 00:07:16.570
+<v Bill Rose>Anything had the hard, the hard, ohh, I'm not sure which came first. Flanking came like we were doing more creature oriented and we wanted to add, you know, a creature mechanic. And there was a point where I think we're frank flanking came about.</v>
+
+00:07:17.230 --> 00:07:22.620
+<v Bill Rose>There is a point in design where we we had a lot of 3/3 creatures</v>
+
+00:07:23.690 --> 00:07:30.030
+<v Bill Rose>and the games weren't really fast. So what would happen was like it just,</v>
+
+00:07:30.820 --> 00:08:00.640
+<v Bill Rose>there was no real reason to play with anything smaller than 3/3. Just you the, the, the, the, the small, the small creature strategy just didn't work. And we were like, OK, how do we, how do we balance it out? And this is where we sort of came flanking. It came from from my experience with war gaming of just like, you know, you just kind of, you know, you imagine these like medieval armies in the medieval Knights and the you know, the Calgary sort of went around the side and it and it</v>
+
+00:08:00.710 --> 00:08:12.970
+<v Bill Rose>really it started balancing our experience because now these two twos could both defend again. You know, Tutus could gang up and defend against the three three and they could also go off and attack.</v>
+
+00:08:13.040 --> 00:08:26.000
+<v Mark Rosewater>Real quickly for the audience that doesn't flanking it, I realize we're talking about old mechanics here. Flanking was mechanic. That said, when you attacked for the flanker, if you were blocked by any creature that itself didn't have flanking, it got -1 -, 1.</v>
+
+00:08:27.410 --> 00:08:27.780
+<v Bill Rose>Right.</v>
+
+00:08:28.750 --> 00:08:29.170
+<v Mark Rosewater>And.</v>
+
+00:08:29.180 --> 00:08:47.480
+<v Bill Rose>How did it work? Like like like conceptually it was like, ohh, like I have this creature on horseback and if you're blocking with another creature in on horseback, that's fine. But if you're blocking with like your giant ogre, they're going to be slow. And, and you know, it's more of like a mini. I mean, it's almost like a mini game type of thing.</v>
+
+00:08:47.750 --> 00:08:56.900
+<v Mark Rosewater>Yeah, and the flavor, the flavor was they were on horseback, which not everybody got. I bring that up from time to time. They're like, oh, I didn't realize that, but go look at I mean they're always on horse or</v>
+
+00:08:57.130 --> 00:08:59.530
+<v Mark Rosewater>what is 1 Centaur who is a horse, I guess, but.</v>
+
+00:09:00.020 --> 00:09:10.590
+<v Bill Rose>Yes, yes, yeah, right. So it was like, you know, like, right, it was your mobile army of the small army. And then with with phasing, like phasing was like.</v>
+
+00:09:11.900 --> 00:09:14.290
+<v Mark Rosewater>Let me explain faces. Let me explain facing and then explain we're facing.</v>
+
+00:09:14.300 --> 00:09:15.310
+<v Bill Rose>Came from.</v>
+
+00:09:15.870 --> 00:09:33.010
+<v Mark Rosewater>So phasing phase. The idea of phasing is, at least originally is a creature with phasing would be in turn one turn and then be out of it would be in exile for the other turn. So it would go back and forth between being on the battlefield and not being on the battlefield for the turn, and it would phase in and out at the beginning of your turn.</v>
+
+00:09:34.410 --> 00:09:36.400
+<v Bill Rose>Right. And it was a way to bring in</v>
+
+00:09:37.470 --> 00:09:39.270
+<v Bill Rose>big creatures without big mess.</v>
+
+00:09:40.340 --> 00:09:54.260
+<v Bill Rose>He was kind of interesting in in also in game play. It's like, ohh, I know my opponent is going to have their 88 this turn and two turns, but they're not going to have it in the middle. And what can I kind of do? But then</v>
+
+00:09:55.530 --> 00:10:03.730
+<v Bill Rose>it didn't work. Like as we were developing phasing, we were also playing around with more</v>
+
+00:10:04.700 --> 00:10:06.460
+<v Bill Rose>spiders, the battlefield effects,</v>
+
+00:10:07.320 --> 00:10:19.470
+<v Bill Rose>like enters the battlefield effects. And then these really hit a high point in visions right with default. Like we were just it wasn't. It wasn't the first set that had enters the battlefield.</v>
+
+00:10:19.520 --> 00:10:33.650
+<v Mark Rosewater>It what the bill it was it was it was the first set that battlefield yes visions. So the audience knows you said something the audience doesn't know I should fill in here. Mirage envisions were basically Menagerie was kind of both of them put together, right? If they were designed together.</v>
+
+00:10:34.320 --> 00:10:37.030
+<v Bill Rose>Yes they were. They were. Yes, they they were.</v>
+
+00:10:37.240 --> 00:10:52.520
+<v Bill Rose>Hello. The weather light. It's Mirage Visions Weatherlight and weather light was designed after the fact, Right. But Mirage infusions were were designed to get like Ice Age. Well, yeah, Mirage envisions were designed together.</v>
+
+00:10:52.970 --> 00:10:55.720
+<v Mark Rosewater>Yeah, What happened was this might be confusing. You.</v>
+
+00:10:56.870 --> 00:11:08.570
+<v Mark Rosewater>Tempest independently did come in, comes into battle without realizing you guys had done it and had done it independently, but you guys had done it got released before we released ours, and you guys made it before we made it. You made it earlier than we did, so we just didn't know you had.</v>
+
+00:11:08.580 --> 00:11:19.180
+<v Bill Rose>Done it. Yeah. I mean, it was a pretty and really there was there was no cards earlier than that that just didn't randomly have a win comes into play trigger.</v>
+
+00:11:19.350 --> 00:11:26.710
+<v Mark Rosewater>I don't believe so. There's 4 envisions and I believe those are the, those are the four that put the time. It's called now,</v>
+
+00:11:26.780 --> 00:11:39.920
+<v Mark Rosewater>it's called into the battlefield. Time is called comes into play. CIP was the name back then, but that's what put that on the map that I mean, maybe technically there was something that had did something, but as far as generating a magic effect, essentially those were the first ones that did it.</v>
+
+00:11:41.500 --> 00:11:48.880
+<v Bill Rose>Yeah, and the the big thing with phasing is it just, I mean, back then the magic rules weren't logical.</v>
+
+00:11:49.680 --> 00:11:55.650
+<v Bill Rose>And when you combine phasing in these theological rules, it was a nightmare.</v>
+
+00:11:56.990 --> 00:11:57.570
+<v Mark Rosewater>Yeah, it's true.</v>
+
+00:11:57.580 --> 00:11:58.320
+<v Bill Rose>Because I've never.</v>
+
+00:11:59.830 --> 00:12:02.370
+<v Mark Rosewater>Yeah Mirage is pre 6th edition so.</v>
+
+00:12:03.150 --> 00:12:33.610
+<v Bill Rose>Right. Yes, yeah. And we, you know, we, we would, we would have a Rules Committee, we'd make a ruling and it would seem really right. And then like 3 weeks later, we have another issue. We have a Rules Committee. And it seemed right. And then you'd look and you're like, wow, both these rulings seem correct, but when you put them next to each other, they're the opposite of what they. And he just didn't work. It was, it was, yeah, it was kind of crazy. But anyway, those were the, you know, it was an early set.</v>
+
+00:12:33.700 --> 00:12:34.490
+<v Bill Rose>Um,</v>
+
+00:12:35.950 --> 00:12:46.200
+<v Bill Rose>we, we, we we wanted just creature. We we were very creature focused because Ice Age was so lacking of creatures and creatures are so important playing limited,</v>
+
+00:12:46.980 --> 00:13:03.790
+<v Bill Rose>you know, and it was really like, I think it's you know, it had a lot of first, he said, like visions had the first comes into comes into play creatures and mirage was the first true block, right, like Ice Age later added alliances and I think they.</v>
+
+00:13:03.840 --> 00:13:17.190
+<v Mark Rosewater>But alliances wasn't made to be part of Ice Age. Just for the audience, understand we at Wizards did that it the designers had no plan for that to be true. We later said, oh, this is a continuation, but Mirage was the first, right? Mirage</v>
+
+00:13:17.300 --> 00:13:31.920
+<v Mark Rosewater>for the first block I, I've, I've, I do this thing I call the ages of magic and it's the second age to me cause Mirage introduced blocks introduced limited and you know, Mirage really was a big stepping up of a lot of technology behind the scenes.</v>
+
+00:13:33.630 --> 00:13:43.120
+<v Bill Rose>Yes. I mean, it was, it was innovative for its time. But now, like in prep for this, I looked back through some of the guard files and I'm like, ohh,</v>
+
+00:13:45.120 --> 00:13:47.520
+<v Bill Rose>we have come a long way, Mark. We've come a long.</v>
+
+00:13:47.530 --> 00:14:13.250
+<v Mark Rosewater>Way so here's one of my favorite ohh actually the one thing is funny when we look back is we were trying to make small incremental changes which at the time were a big deal right. Let me joke about Ice Age, but one of ice agents problems was there was just no creatures and you literally won the game sometimes because you just had a creature and they didn't have a creature. And Miraja said, Hey, you know what the game is about creatures. We should have lots of creatures. And you know, Mirage really sort of</v>
+
+00:14:14.520 --> 00:14:28.660
+<v Mark Rosewater>it's neat looking back. I mean, it's I know that the Model T issue like we look back at Model T and like look at a Ferrari. It feels like while the Model T seems pretty ancient, but you, you don't get to the Model T, you don't get to the Ferrari without the Model T being there first to sort of pave the way.</v>
+
+00:14:29.910 --> 00:14:31.290
+<v Mark Rosewater>OK, so we are.</v>
+
+00:14:31.870 --> 00:14:32.480
+<v Bill Rose>Model team.</v>
+
+00:14:32.530 --> 00:14:45.550
+<v Mark Rosewater>Yeah. So let me ask the next question is you guys did. So back in the day, the people who made this act did come up with a story. Later on, the creative team would make the story. But you guys did have a rough idea for a story, didn't you?</v>
+
+00:14:47.040 --> 00:14:48.180
+<v Bill Rose>We did.</v>
+
+00:14:48.560 --> 00:14:51.650
+<v Mark Rosewater>Do you? I know it probably better than you do it sounds like.</v>
+
+00:14:51.920 --> 00:14:54.590
+<v Bill Rose>You should tell. You should. You should. You should tell.</v>
+
+00:14:54.600 --> 00:14:55.190
+<v Mark Rosewater>It so.</v>
+
+00:14:55.440 --> 00:14:58.460
+<v Bill Rose>I remember like Mangara, right?</v>
+
+00:15:00.040 --> 00:15:10.290
+<v Mark Rosewater>So the the main core of the story, I'll just get the high points here, is that there were these different Wizards. There were three Wizards that had basically a big fight between them</v>
+
+00:15:10.950 --> 00:15:17.430
+<v Mark Rosewater>and there's Mangara, there was Jarrell, and there was who's the bad one?</v>
+
+00:15:18.970 --> 00:15:20.840
+<v Mark Rosewater>Like maybe he's the he's the black</v>
+
+00:15:22.910 --> 00:15:23.980
+<v Mark Rosewater>is a Cavac</v>
+
+00:15:25.050 --> 00:15:52.220
+<v Mark Rosewater>for my care about character. So caravat Jerrell and Mangar, I think, and then Teferi has like plays a role in it, but doesn't want to get anything to do with them. But there's basically a war between three different factions is kind of how where it started. And there's this big story and then basically Kirovac portrays them because he's the he's the bad guy. And then Mangara gets imprisoned and the Amber prison and Joel and and and the company the way the light have to break out Mangara.</v>
+
+00:15:53.630 --> 00:15:54.880
+<v Bill Rose>We were told</v>
+
+00:15:55.610 --> 00:16:08.790
+<v Bill Rose>by the editors that there were no designers used to do anagrams of their names. Yeah, but in the set and we were told under no circumstances are you to put in it in an anagram.</v>
+
+00:16:09.430 --> 00:16:12.760
+<v Bill Rose>So we so many. Mongar is an anagram anagram.</v>
+
+00:16:12.970 --> 00:16:20.730
+<v Mark Rosewater>Yeah, that was our thing. You guys did by like you did get Nanogram for all you don't put an anagram in, you did get Nanogram in. So let's talk about the history of Telim Tor.</v>
+
+00:16:22.760 --> 00:16:23.390
+<v Bill Rose>Ohh</v>
+
+00:16:26.310 --> 00:16:29.320
+<v Bill Rose>oh this is this is idle. I'll tell a little bit of the.</v>
+
+00:16:29.330 --> 00:16:31.500
+<v Mark Rosewater>Story tell tell the the PG version of the.</v>
+
+00:16:31.510 --> 00:16:37.030
+<v Bill Rose>Story telling for Tellem Tour is an anagram of Mr. Toilet</v>
+
+00:16:38.130 --> 00:16:47.400
+<v Bill Rose>And that's because there was a great football player nicknamed The Fridge played on on Chicago.</v>
+
+00:16:47.410 --> 00:16:49.140
+<v Mark Rosewater>Perry. What's his last name?</v>
+
+00:16:49.450 --> 00:17:06.260
+<v Bill Rose>Yeah, William Perry, he was nicknamed the Fridge. So one of the so one of our designers said that's cool. We should also, we should all have a nickname after an appliance. And I said, OK, Mr. Toilet. And here's like he was the only one nicknamed</v>
+
+00:17:07.750 --> 00:17:33.410
+<v Bill Rose>anyway, we put it in. So I was just like, it was kind of it was goofy times. I mean, it was more it what we weren't we weren't very professional. So I could say, but you know, the you know, it was back in the time, like we didn't really know. We were just we designed Mirage when we weren't even sure that magic would be around when it came time to get the set published. Like he had no idea. We had no idea.</v>
+
+00:17:34.730 --> 00:17:38.710
+<v Bill Rose>Now you look back at it, you're just like, it seems absurd. Why wouldn't?</v>
+
+00:17:38.720 --> 00:17:44.660
+<v Mark Rosewater>You magic wasn't even out yet. Like no one. It's hard to predict what happened with magic, right?</v>
+
+00:17:45.420 --> 00:17:51.890
+<v Bill Rose>That's playing right now. You guys have been released and you're gonna produce a set that's going to come out two years later. Who knows?</v>
+
+00:17:52.570 --> 00:17:53.110
+<v Bill Rose>Who knows?</v>
+
+00:17:54.190 --> 00:18:01.680
+<v Mark Rosewater>So do you have any other memories of Mirage thinking of like elements of marriage that you you were proud of individual cards or anything? Something that stands in mine.</v>
+
+00:18:03.960 --> 00:18:12.730
+<v Bill Rose>Yeah, well, I have. It's a weird card. I don't even I'm bad with names and I'm especially bad when the play test name. But we had like we had this</v>
+
+00:18:13.680 --> 00:18:22.610
+<v Bill Rose>44, You'll know the card. It's like it's a red and blue 4/4 that does as much damage to you as it</v>
+
+00:18:23.350 --> 00:18:23.930
+<v Bill Rose>deals.</v>
+
+00:18:25.410 --> 00:18:28.540
+<v Mark Rosewater>Yeah, hold on. I'm pulling the card up so that I can read it to the audience.</v>
+
+00:18:30.260 --> 00:18:30.940
+<v Mark Rosewater>Hold on,</v>
+
+00:18:32.740 --> 00:18:34.660
+<v Mark Rosewater>it is a 4/4.</v>
+
+00:18:35.650 --> 00:18:38.040
+<v Mark Rosewater>Let's see, I'm looking at the file right now.</v>
+
+00:18:39.780 --> 00:18:43.390
+<v Mark Rosewater>Blue and red. If not, no, not frenetic free. That's the 21.</v>
+
+00:18:46.060 --> 00:18:47.470
+<v Mark Rosewater>What is that 44?</v>
+
+00:18:48.760 --> 00:18:51.230
+<v Mark Rosewater>Sorry, I'm I'm searching through trying to find the card</v>
+
+00:18:54.960 --> 00:18:57.540
+<v Mark Rosewater>even got OK, we'll talk about it. I'll find what you talk about.</v>
+
+00:18:58.580 --> 00:19:26.680
+<v Bill Rose>When you fight about, it was like, it's this for for flyer that does as much damage. And people thought it was, I mean, it's not a good card. It was just a goofy card. And the story I remember is we convinced people in the office that weren't great Magic players, that it was like all the pro tour players were going like we're loving this card. It was like the card to victory and they all would come back and like I have no idea how this card works.</v>
+
+00:19:29.660 --> 00:19:33.660
+<v Mark Rosewater>OK, so let's see. Uh ohh. OK, it's embro. Embro Wild Caliph</v>
+
+00:19:34.360 --> 00:19:46.030
+<v Mark Rosewater>So Emberwilde Caliph 2 Blue Red 44 Summon Gin Flying Trample Embryo Caliphate Packs each turn of fable for each one damage Emerald successfully deals. Lose one life.</v>
+
+00:19:48.410 --> 00:19:49.530
+<v Mark Rosewater>Yeah, that is the card.</v>
+
+00:19:51.330 --> 00:19:58.480
+<v Bill Rose>I mean, I to be honest with you, Mark, I mean, this is like 25 years ago. I I just remember</v>
+
+00:19:59.520 --> 00:20:06.010
+<v Bill Rose>the dress and the creature about like to me the fun part of we would draft Mirage like every night.</v>
+
+00:20:07.360 --> 00:20:10.970
+<v Bill Rose>We just go in, we draft and we change cards and we draft again.</v>
+
+00:20:10.980 --> 00:20:12.940
+<v Mark Rosewater>How did you draft draft? Did you guys use?</v>
+
+00:20:14.420 --> 00:20:17.330
+<v Mark Rosewater>Did you use Rochester? What, how, how, How did you draft?</v>
+
+00:20:17.340 --> 00:20:18.520
+<v Bill Rose>It No, we did.</v>
+
+00:20:19.100 --> 00:20:20.310
+<v Mark Rosewater>We did booster draft, OK.</v>
+
+00:20:21.260 --> 00:20:27.770
+<v Bill Rose>Like, yes, before Magic, because Richard and Scaff had thought about this booster draft.</v>
+
+00:20:27.860 --> 00:20:28.410
+<v Mark Rosewater>Umm.</v>
+
+00:20:28.780 --> 00:20:34.660
+<v Bill Rose>Before Magic was released and they showed us booster draft and we just loved it.</v>
+
+00:20:35.990 --> 00:20:41.960
+<v Bill Rose>So we were. Yes we were. We were booster drafting mirage cards before Magic was released.</v>
+
+00:20:42.370 --> 00:20:50.920
+<v Mark Rosewater>Yeah, people ask a lot about Limited and like it. It was part of Magic, the idea for Magic very early on, right before it was released, obviously.</v>
+
+00:20:52.020 --> 00:21:06.320
+<v Bill Rose>Yeah, not so much. I mean, I don't think so much with Alpha, but like with like that's really where Mirage put its focus. And then I think after like kind of put a stake in the ground and every set since</v>
+
+00:21:06.390 --> 00:21:08.630
+<v Bill Rose>garage has just been better it limited.</v>
+
+00:21:09.610 --> 00:21:15.130
+<v Mark Rosewater>Well, we keep, we keep iterating, right? So each that learns from the Sephora and improves upon it. So.</v>
+
+00:21:15.220 --> 00:21:18.490
+<v Bill Rose>Right, but everything, every set has been committed to limited.</v>
+
+00:21:19.080 --> 00:21:19.730
+<v Mark Rosewater>Ohh yes, yes.</v>
+
+00:21:19.740 --> 00:21:25.550
+<v Bill Rose>Like before before mirage. Like try to play limited with legends.</v>
+
+00:21:28.180 --> 00:21:36.740
+<v Mark Rosewater>Yeah, if if you get out and shaman out and it's not an enchant world, you have to go to rare to get rid of it. You can bounce it with boomerang I guess, but so.</v>
+
+00:21:37.400 --> 00:21:47.330
+<v Bill Rose>Yeah, so I mean, you know, for us it was like like a lot of what we did with design was focus on limited tech. You know it, It was really an</v>
+
+00:21:49.230 --> 00:21:49.620
+<v Bill Rose>I.</v>
+
+00:21:51.270 --> 00:22:02.080
+<v Bill Rose>We were trying to produce the best repeatable fund, limited experience that we could like. That was really the effort of the set.</v>
+
+00:22:03.260 --> 00:22:03.890
+<v Mark Rosewater>So you had.</v>
+
+00:22:03.900 --> 00:22:04.670
+<v Bill Rose>The time.</v>
+
+00:22:06.230 --> 00:22:13.320
+<v Mark Rosewater>You are the unique perspective that you worked on it before you came to Wizards and then you also worked on it once you got to Wizards, so.</v>
+
+00:22:13.590 --> 00:22:16.240
+<v Bill Rose>Right. In fact, I was recruited</v>
+
+00:22:17.000 --> 00:22:35.270
+<v Bill Rose>by our good mutual friend Joel Mick to come and work on it at Wizards after I worked with Joel. Joel. Joel was my partner the the, the the second lead designer of Mirage when we were in Philadelphia and then had joined Wizards as</v>
+
+00:22:36.550 --> 00:22:47.830
+<v Bill Rose>I guess he was lead designer at the time. They became, you know, vice president of marketing and Joel recruited me to come and, and lead the development of the set. I mean, we were,</v>
+
+00:22:49.420 --> 00:22:51.520
+<v Bill Rose>I mean the boring stuff, but like we like</v>
+
+00:22:52.980 --> 00:22:58.630
+<v Bill Rose>we were all smart people, but like nobody knew how to like actual work, real work in right.</v>
+
+00:23:00.150 --> 00:23:06.850
+<v Bill Rose>So there were some struggles. I mean there's a reason why the year before we only were able to get out like 2 sets.</v>
+
+00:23:08.730 --> 00:23:13.660
+<v Bill Rose>Ice Age and and a lot and alliances took forever to publish.</v>
+
+00:23:13.890 --> 00:23:17.600
+<v Mark Rosewater>And alliances didn't come until the next year. Homelands can't. I guess</v>
+
+00:23:18.400 --> 00:23:21.800
+<v Mark Rosewater>there was an Ice Age. Homelands came out of alliances. Took a little while.</v>
+
+00:23:23.480 --> 00:23:26.760
+<v Bill Rose>Yeah, I was brought in as much for business as I was for design.</v>
+
+00:23:27.600 --> 00:23:28.090
+<v Mark Rosewater>Yeah, so.</v>
+
+00:23:28.100 --> 00:23:42.050
+<v Bill Rose>Everybody's, yeah. Like we won as a player. It really like, you know, I remember talking with Joel, we were like, as a player who wants to wait nine months for the next set, I mean, that's like that's torture.</v>
+
+00:23:43.080 --> 00:23:59.670
+<v Bill Rose>So we were able to come in and then with Mirage and Visions, we set up the block. It was really fun to draft. And then, you know, Tempest came on. It was another unique experience which was really fun and had a block and it it, you know, it really launched magic</v>
+
+00:24:01.270 --> 00:24:04.760
+<v Bill Rose>moving forward right when you you call it like 2.0.</v>
+
+00:24:04.950 --> 00:24:24.560
+<v Mark Rosewater>Yeah, the the sorry mirage, it's the second wave is what I call it. Sort of like the the, you know, that it was the set that said, you know what, we're gonna start doing things. We're going to have limited matter. We're going to blocks matter. Like it really Magic started coming into its own as a little bit more organized in the early days of sort of all over the place.</v>
+
+00:24:26.070 --> 00:24:38.310
+<v Bill Rose>And I would say like with the outside influences, like with up till then, like the designer really LED, like the designers and the developers just did the same set. And while I LED both</v>
+
+00:24:39.910 --> 00:24:54.290
+<v Bill Rose>people like you and Mike Elliott and William Jockish and Henry Stern, we really had two separate teams. So you had this second voice come in. And I think marriage is probably the first set</v>
+
+00:24:55.740 --> 00:25:02.420
+<v Bill Rose>that had significant changes from design to publication because we brought in that second team.</v>
+
+00:25:03.130 --> 00:25:17.150
+<v Mark Rosewater>Yeah. I mean, in some ways it was the first set that had kind of a full development. I mean, there, there was some development before that, but it's the first set that had when we think of a kind of a modern development, Mirage is probably the first step that had a modern development.</v>
+
+00:25:18.640 --> 00:25:41.650
+<v Bill Rose>Right. Because the card had to be liked by both hands. Like before we used to get cards that would come in that were only liked by, I mean, if a designer liked it, they put their card through. So, yeah, I mean, it's it's something that, you know, I look back on very finely and I'm very proud of it, even though when I look at it, I'm like, wow, it is the Model T.</v>
+
+00:25:42.980 --> 00:25:51.620
+<v Mark Rosewater>Look, it's not. For example, I did a, I did a podcast last week with with Richard about Tempest and Tempest has a lot of the same qualities of</v>
+
+00:25:52.410 --> 00:26:01.700
+<v Mark Rosewater>hey, and this time it was very innovative and did things that we hadn't done before. But you know, you look back now and like, OK, well, you know, it is a Model T It's it's, it's old and but.</v>
+
+00:26:01.850 --> 00:26:03.900
+<v Bill Rose>The other thing we can see at the time is</v>
+
+00:26:05.050 --> 00:26:08.560
+<v Bill Rose>Ice Age alliances. At the time, we're sort of pushing</v>
+
+00:26:10.050 --> 00:26:11.800
+<v Bill Rose>constructed play</v>
+
+00:26:13.810 --> 00:26:29.450
+<v Bill Rose>a little bit unhealthy and then Mirage over corrected and then tipped over corrected. Yeah. So back then we were doing the cycle like you would have one set that was a little too strong for constructed, followed by the next set which was a little too weak.</v>
+
+00:26:30.680 --> 00:26:33.350
+<v Bill Rose>Guys got the wash, got the short end of the stick.</v>
+
+00:26:33.360 --> 00:26:37.480
+<v Mark Rosewater>There So what Wave 3 is Invasion. That's when we started getting real development in, SO</v>
+
+00:26:38.810 --> 00:26:41.710
+<v Mark Rosewater>a little more like pro pro tour development stuff started.</v>
+
+00:26:43.120 --> 00:26:44.070
+<v Bill Rose>He worked on invasive.</v>
+
+00:26:44.240 --> 00:26:50.930
+<v Mark Rosewater>You did. You did. You were. One of the things I've always talked about is I think Invasion was the first time you were head designer, I believe.</v>
+
+00:26:52.890 --> 00:27:06.760
+<v Bill Rose>And then with your I I have it's funny, Um, some of it by choice and some of it by luck, But you know, I, I do you do you have is way is shards of Alara another way for you?</v>
+
+00:27:07.050 --> 00:27:12.020
+<v Mark Rosewater>I have to look at, I remember there's like 7 waves now there's a whole bunch of them, but.</v>
+
+00:27:12.750 --> 00:27:18.680
+<v Bill Rose>Yeah, because I did Mirage, then I did Invasion, then I did Shards of Alara. So a lot of times there's like this,</v>
+
+00:27:20.680 --> 00:27:29.320
+<v Bill Rose>you know, we're we're gonna we're gonna magic needs a change. So I'm like, go back, but I'm not designing anymore. Sense. Yeah, Alara was my</v>
+
+00:27:30.030 --> 00:27:32.840
+<v Bill Rose>last big one. Yeah, yeah. So yeah.</v>
+
+00:27:33.330 --> 00:27:46.580
+<v Mark Rosewater>Yeah, one of the things is fun looking back at Marah. I mean, I, I have fond memories of us sitting around, you know, like developing marriage. In fact, my nickname comes from Mirage. That we can tell that story, that we're.</v>
+
+00:27:48.030 --> 00:27:49.760
+<v Bill Rose>Yes, the yes.</v>
+
+00:27:49.930 --> 00:27:53.700
+<v Mark Rosewater>So you want to tell how how how Maro can't? How the the name Maro came to be</v>
+
+00:27:56.060 --> 00:27:56.640
+<v Mark Rosewater>do you remember?</v>
+
+00:27:56.650 --> 00:27:57.460
+<v Bill Rose>This I mean</v>
+
+00:27:59.060 --> 00:28:03.710
+<v Bill Rose>no, Isn't it just from how we short names on the on the server?</v>
+
+00:28:03.770 --> 00:28:08.780
+<v Mark Rosewater>Yeah, you figured out the shortest number of letters you had to type so you could e-mail somebody</v>
+
+00:28:09.930 --> 00:28:28.230
+<v Mark Rosewater>cause and and MRO is the shortest you needed to get my name. That's what you had learned to build type to get my name. So when I'm in the middle of we killed a card and I came up with the card and so you just wrote moral on it cuz like I made it and I don't think anybody thought that the name would stick, but that you put it on and then somebody name kind of stuck. So,</v>
+
+00:28:29.310 --> 00:28:30.360
+<v Mark Rosewater>but we have we've.</v>
+
+00:28:30.430 --> 00:28:34.380
+<v Bill Rose>I think of Here's another thing, and I don't even know what it was, but</v>
+
+00:28:35.360 --> 00:28:38.990
+<v Bill Rose>any one word piece of flavor text likely came from me.</v>
+
+00:28:39.730 --> 00:28:41.350
+<v Mark Rosewater>Ohh is it was catch you?</v>
+
+00:28:42.790 --> 00:28:57.040
+<v Bill Rose>A lot of, I mean, so, and I can't even say on this, but yeah, you know, I would sit around and remember with Mike Ryan and, yeah, do a play test. And I'm not a great writer, but every now and then I would like you for one word. He'd be like, yeah, we're gonna use that.</v>
+
+00:28:57.090 --> 00:29:01.780
+<v Mark Rosewater>Yeah, we did. We had a theme for a while where every set had a one word piece of flavor text for a couple years.</v>
+
+00:29:03.840 --> 00:29:05.760
+<v Mark Rosewater>So you were you were very involved in that theme.</v>
+
+00:29:08.360 --> 00:29:18.460
+<v Mark Rosewater>So any I'm, I'm, I'm almost to my desk here. So we need to wrap up soon, but any final thoughts on marriage looking back 25 plus years to your very first set?</v>
+
+00:29:20.300 --> 00:29:39.250
+<v Bill Rose>No, I I said it had fond memories working with the developers. I I wanna you know, and you know, maybe when I when I thought about the set, just sort of the the early people and I mentioned, you know, Mike Elliott, Henry Stern, William Jockish. Course you would me,</v>
+
+00:29:40.590 --> 00:29:46.100
+<v Bill Rose>Jim Lin, Joel Mick Staff, a lot of good times.</v>
+
+00:29:46.280 --> 00:29:48.880
+<v Mark Rosewater>Hmm, scaff? What scaff?</v>
+
+00:29:48.930 --> 00:29:49.540
+<v Bill Rose>Scaff.</v>
+
+00:29:49.550 --> 00:29:49.940
+<v Mark Rosewater>Yeah.</v>
+
+00:29:50.010 --> 00:30:04.980
+<v Bill Rose>Scaff was there. No Scaff was going off doing other things. I guess Jim was too. But you know, you know, I really look at the the, the fun times we had developing this cards and just how we would,</v>
+
+00:30:05.720 --> 00:30:06.560
+<v Bill Rose>you know, we,</v>
+
+00:30:07.230 --> 00:30:10.060
+<v Bill Rose>we would just like spend nights. I mean, we just.</v>
+
+00:30:10.130 --> 00:30:10.570
+<v Mark Rosewater>Yeah, we were.</v>
+
+00:30:10.580 --> 00:30:13.300
+<v Bill Rose>There, we just worked with those sets non-stop,</v>
+
+00:30:14.020 --> 00:30:22.910
+<v Bill Rose>you know, back, you know, we have four people. Yeah, remember we had four people and they they said like, do you think we have too many designers at one point? I was like, what are you talking?</v>
+
+00:30:22.920 --> 00:30:28.810
+<v Mark Rosewater>About yeah, funny you mentioned Henry. And Henry didn't startle Tempest, so Henry wasn't even on Mirage. Mirage was me, you, William, and Mike.</v>
+
+00:30:30.650 --> 00:30:33.120
+<v Bill Rose>Ohh, I thought Henry joined in early 96.</v>
+
+00:30:33.250 --> 00:30:36.430
+<v Mark Rosewater>Henry's first thing I think was Tempest. I don't think Henry worked on Mirage.</v>
+
+00:30:37.990 --> 00:30:38.400
+<v Mark Rosewater>Umm,</v>
+
+00:30:39.740 --> 00:30:40.290
+<v Mark Rosewater>but.</v>
+
+00:30:40.440 --> 00:30:41.070
+<v Bill Rose>He was a.</v>
+
+00:30:41.500 --> 00:30:45.890
+<v Mark Rosewater>Yeah, he was. He was. Yeah, he was early, but not quite as early as you and I.</v>
+
+00:30:47.340 --> 00:30:47.830
+<v Bill Rose>OK.</v>
+
+00:30:47.900 --> 00:30:50.890
+<v Mark Rosewater>The other thing, I think it's hilarious. A quick story before we wrap.</v>
+
+00:30:50.900 --> 00:30:58.140
+<v Bill Rose>Up like we there was an into very great. It was very interesting time because like we were all hired within three months.</v>
+
+00:30:58.850 --> 00:31:10.200
+<v Mark Rosewater>Ohh yeah, yeah, you right, you iron William Started within a month of each other, I think. And then, uh, Mike started like in December. So we started October and Mike started in December. But right, it was all within a very short time.</v>
+
+00:31:10.270 --> 00:31:13.260
+<v Bill Rose>I started a week before you, so I got the computer.</v>
+
+00:31:13.310 --> 00:31:22.520
+<v Mark Rosewater>You did well, I, Joel saved the desk for you. So I didn't. I when I started Wizards, I didn't get a desk because we were moving soon. So they're like just use other people's desks that we move.</v>
+
+00:31:23.790 --> 00:31:26.050
+<v Mark Rosewater>You got a desk? I did not the.</v>
+
+00:31:27.530 --> 00:31:30.720
+<v Bill Rose>Joe and I were buddies from before, so he looked out for me.</v>
+
+00:31:31.070 --> 00:31:37.080
+<v Mark Rosewater>Yeah. I think by the way, you technically started three weeks before I did because you started early October. I started the end of October.</v>
+
+00:31:37.160 --> 00:31:39.120
+<v Bill Rose>I I started October 4th.</v>
+
+00:31:39.190 --> 00:31:56.440
+<v Mark Rosewater>Right. I started October 30th. So it was you were the beginning of the month. I was the end of the month. So you keep, by the way, this funny story for the people on this Bill has a little thing, everybody who works at Wizards and it was like a phone list from around that time and whenever someone left, Bill would cross them off. What?</v>
+
+00:31:57.650 --> 00:32:02.120
+<v Bill Rose>Warren Wyman kept it, and when he left, he gave it to me.</v>
+
+00:32:02.210 --> 00:32:16.230
+<v Mark Rosewater>Where mine was the head of security wait wait way back when but anyway the list that he crosses off whenever people are leave and I I got crossed off because I started three weeks after him so I'm not I'm not before Bill so I got crossed off early on so.</v>
+
+00:32:17.410 --> 00:32:18.920
+<v Bill Rose>There's only one person left.</v>
+
+00:32:19.580 --> 00:32:21.100
+<v Mark Rosewater>Is Charlie the only one ahead of you?</v>
+
+00:32:22.000 --> 00:32:23.800
+<v Bill Rose>Charlie's Charlie's still ahead of me.</v>
+
+00:32:24.420 --> 00:32:42.490
+<v Mark Rosewater>So that my, my claim to fame is because when I when I got started, one of my conditions for hiring was I wanted them to backdate my start date for all benefits. So on the computer, I started January 1st, which is ahead of Charlie started in February. I mean, not really obviously starting October, but on the books, on the on the record I started.</v>
+
+00:32:42.500 --> 00:32:42.910
+<v Bill Rose>There</v>
+
+00:32:43.990 --> 00:32:51.380
+<v Bill Rose>on the books, you've been you've been with Wizards and magic longer than me, but on my list, yeah, I pulled out my black.</v>
+
+00:32:51.390 --> 00:33:02.060
+<v Mark Rosewater>Pen and you're gone. I'm gone. That's true. Anyway, it was great talking with you. This fun. I really, really enjoyed talking old sessions cuz it's really fun to sort of go way back. So this was fun, Bill.</v>
+
+00:33:03.720 --> 00:33:04.970
+<v Bill Rose>Yeah. Thank you.</v>
+
+00:33:05.060 --> 00:33:05.880
+<v Mark Rosewater>So anyway guys.</v>
+
+00:33:05.890 --> 00:33:06.450
+<v Bill Rose>Thank you.</v>
+
+00:33:07.660 --> 00:33:15.890
+<v Mark Rosewater>I can see my desk, so we all know that this means this means it's the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So again, thank you, Bill.</v>
+
+00:33:17.090 --> 00:33:18.130
+<v Bill Rose>Thank you.</v>
+
+00:33:18.190 --> 00:33:21.420
+<v Mark Rosewater>And I'll see all of you. I'll see all of you next time. Bye. Bye.</v>

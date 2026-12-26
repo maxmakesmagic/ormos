@@ -1,0 +1,907 @@
+WEBVTT
+
+00:00:00.940 --> 00:00:22.950
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been doing lots of interviews while I've been stuck at home, but I've not interviewed a lot of artists. I technically did interview Matt Cavotta, but here's my first artist who is just an artist and doesn't do other stuff, is an artist. So Mark Tedin is with us. So welcome, Mark Tedin.</v>
+
+00:00:23.220 --> 00:00:24.040
+<v Mark Tedin>Good morning, or afternoon.</v>
+
+00:00:26.950 --> 00:00:31.880
+<v Mark Rosewater>OK, so I wanted to start from the very beginning, which is how did you first learn about magic?</v>
+
+00:00:32.650 --> 00:00:47.400
+<v Mark Tedin>Well, I first learned about Magic from, it was actually Anson Maddox. I was working, I had just moved to Seattle and we had been working on the role-playing game for Wizards of the Coast, which was Talislanta,</v>
+
+00:00:48.240 --> 00:01:04.720
+<v Mark Tedin>and it was one of the first things I was working on commercially. In fact, I had done a sketch or two for the then art director while I was still going to school in Saint Louis, or I should say after I was going to school</v>
+
+00:01:05.550 --> 00:01:06.070
+<v Mark Tedin>and</v>
+
+00:01:06.860 --> 00:01:21.090
+<v Mark Tedin>I had just moved to Seattle, started doing, you know, some work for that role-playing game. And only a couple of months later in either November or December, did the Magic project come down the come down the pipeline.</v>
+
+00:01:21.180 --> 00:01:22.760
+<v Mark Rosewater>What year is this? What year are you talking?</v>
+
+00:01:22.770 --> 00:01:25.130
+<v Mark Tedin>About This was in 1992.</v>
+
+00:01:25.180 --> 00:01:26.050
+<v Mark Rosewater>92 OK.</v>
+
+00:01:26.260 --> 00:01:31.550
+<v Mark Tedin>Yeah, November or December of 1992 is when we first got the pitch from</v>
+
+00:01:32.820 --> 00:01:33.300
+<v Mark Tedin>for us.</v>
+
+00:01:33.570 --> 00:01:37.690
+<v Mark Rosewater>So what did you tell me? The pitch? What did you ask for? Tell you? What were you doing?</v>
+
+00:01:38.670 --> 00:01:55.260
+<v Mark Tedin>Well, Jasper was, you know, of course he's, he's very excited about like, you know, the, the, the project in general. We had done a few things for Talislanta up until that point. And then he said, you know, this is, you know, this is a pretty incredible game. And he showed me like, you know, probably at that point</v>
+
+00:01:55.890 --> 00:02:20.030
+<v Mark Tedin>some prototypes using some copy paper and cartoons just, you know, grabbed from all over the place, like Calvin and Hobbs, some fantasy artwork. And he said, isn't this just the most incredible thing? You like you, you play against each other and you know, you've got these small little bits of artwork and it's a very interactive game and very fast, very,</v>
+
+00:02:23.360 --> 00:02:30.660
+<v Mark Tedin>if I can say the word, maybe Twitch, you know, compared to like role-playing games, which is, which are by their nature very</v>
+
+00:02:32.180 --> 00:02:35.830
+<v Mark Tedin>slow, deliberate. But Magic: The Gathering</v>
+
+00:02:37.900 --> 00:02:40.830
+<v Mark Tedin>sort of requires a more fast-paced approach.</v>
+
+00:02:42.200 --> 00:02:45.530
+<v Mark Rosewater>And well, from an art standpoint, what were you told? Like what? What did they need?</v>
+
+00:02:46.390 --> 00:02:57.350
+<v Mark Tedin>Well, the at the very beginning, when at least when Jester was assigning the artwork, they were generally just one word art descriptions,</v>
+
+00:02:58.010 --> 00:02:59.170
+<v Mark Tedin>just the title of the card</v>
+
+00:02:59.950 --> 00:03:03.510
+<v Mark Tedin>and beyond. Like you know the colour and the basic mechanic of that card.</v>
+
+00:03:04.590 --> 00:03:07.020
+<v Mark Tedin>It would just be,</v>
+
+00:03:08.470 --> 00:03:11.600
+<v Mark Tedin>you know, whatever the title was was implying.</v>
+
+00:03:13.080 --> 00:03:21.370
+<v Mark Tedin>So there wasn't actually a a lot of like, you know, specific description like there is nowadays when you can, you know, receive an entire style guide or</v>
+
+00:03:22.710 --> 00:03:23.670
+<v Mark Tedin>a description</v>
+
+00:03:24.750 --> 00:03:26.690
+<v Mark Tedin>that was, you know, paragraphs long.</v>
+
+00:03:27.630 --> 00:03:31.290
+<v Mark Tedin>Often it was just the title, you know, I'd receive, you know,</v>
+
+00:03:32.450 --> 00:03:51.980
+<v Mark Tedin>sphere of annihilation, for example, which was actually, you know, based on another property. So of course it was renamed, but it was the the flavor of the idea that would just sort of spark an image. And the image was done rather relatively simply. Often it was one object with one simple background.</v>
+
+00:03:52.030 --> 00:03:53.820
+<v Mark Rosewater>So are you talking about several disk?</v>
+
+00:03:55.650 --> 00:03:58.500
+<v Mark Tedin>No, Sphere of Annihilation was renamed to Chaos Orb.</v>
+
+00:03:58.670 --> 00:03:59.680
+<v Mark Rosewater>KSR Chaos Orb.</v>
+
+00:03:59.690 --> 00:04:08.080
+<v Mark Tedin>OK, so all the sketches that I have just say sphere of annihilation, OK? And I didn't realize it was actually another property, Sphere of Annihilation, until it was listening to Will Wheaton's</v>
+
+00:04:09.510 --> 00:04:12.260
+<v Mark Tedin>reading of Ready Player 1, and he</v>
+
+00:04:12.960 --> 00:04:21.780
+<v Mark Tedin>casually brought up on a sphere of annihilation in regards to, I think it was a video game of some kind. And I was like, wait, what? What did he say? Did he say Sphere of Annihilation?</v>
+
+00:04:22.530 --> 00:04:31.150
+<v Mark Tedin>And then I realized it was from it was from something else. The same thing went with the with Lord of the Pit was originally just nicknamed Balrog.</v>
+
+00:04:31.850 --> 00:04:33.640
+<v Mark Tedin>So I gave across something that was</v>
+
+00:04:35.150 --> 00:04:36.770
+<v Mark Tedin>very loosely based on</v>
+
+00:04:37.650 --> 00:04:38.810
+<v Mark Tedin>Tolkien, but</v>
+
+00:04:40.570 --> 00:04:45.270
+<v Mark Tedin>it wasn't the, you know, the same look, but it had the same as atmosphere.</v>
+
+00:04:46.220 --> 00:05:15.420
+<v Mark Rosewater>So real quickly, just so for the audience, so you were one of 25 original artists. So Alpha had 25 artists on it. And you did, by my account, 16 cards from Alpha. So Circuit Protection, Red Wall of Swords, Braingeyser, Time Twister, Lower the Pit, Fireball, Wall of wood, Chaos Orb, Helm of Chatzuk, Jamie, Tom, Man of Alt, Never All Disc, Soul Ring, Time Vault, Winter Orb and Wooden Sphere.</v>
+
+00:05:16.220 --> 00:05:19.270
+<v Mark Rosewater>So what was your favorite? Right? What was your favorite of your Alpha cards?</v>
+
+00:05:20.770 --> 00:05:23.130
+<v Mark Tedin>The favor of the Alpha cards, like at least early on</v>
+
+00:05:24.200 --> 00:05:25.710
+<v Mark Tedin>perhaps, was</v>
+
+00:05:26.380 --> 00:05:28.840
+<v Mark Tedin>Chaos Orb and Lord the Pit. I think Lord of the Pit</v>
+
+00:05:29.850 --> 00:05:32.160
+<v Mark Tedin>may have or or Helm of Chazak</v>
+
+00:05:32.930 --> 00:05:41.810
+<v Mark Tedin>may have. Either one have been like the first Magic card that I worked on. I'm not sure which one I worked on the sketch first or which one was the one that I finished painting.</v>
+
+00:05:42.910 --> 00:05:54.430
+<v Mark Tedin>Laura Pitt was a little bit of a visual holdover from Talislanta because and people are always asking about what that little symbol in the corner was. And I I just tell people I don't know. It was meant to look like a</v>
+
+00:05:55.170 --> 00:05:56.730
+<v Mark Tedin>like a like a chapter head</v>
+
+00:05:57.400 --> 00:06:03.010
+<v Mark Tedin>of some sort of arcane book. And perhaps this is like, you know, this creatures family Crest</v>
+
+00:06:04.090 --> 00:06:08.610
+<v Mark Tedin>and I had done that with a, with a role-playing game and it just was one of those things that carried over.</v>
+
+00:06:10.140 --> 00:06:19.150
+<v Mark Rosewater>So I'm gonna ask you about a few other of your cards, just because of a few. Some of your cards are very, very iconic Magic cards. So never else disk. You remember anything about doing never rolls disk?</v>
+
+00:06:20.470 --> 00:06:26.530
+<v Mark Tedin>Yes, I do. And I remember getting like, you know, the art descriptions or I should just say the titles of the cards</v>
+
+00:06:27.480 --> 00:06:32.440
+<v Mark Tedin>over the phone with you guys from Air Force. And he would just go down the line of all the cards,</v>
+
+00:06:33.450 --> 00:06:43.910
+<v Mark Tedin>at least all the cards that had been grabbed by somebody else he had talked to previously. And I would just go, oh, that sounds interesting. Check. Check me out for that one and we'll come back to it</v>
+
+00:06:44.670 --> 00:06:55.090
+<v Mark Tedin>and to the process of elimination. We actually settled on, you know, a couple of cards that generally like lean towards red and black. I think early on</v>
+
+00:06:56.020 --> 00:06:57.260
+<v Mark Tedin>a lot of artifacts</v>
+
+00:06:58.410 --> 00:07:01.050
+<v Mark Tedin>just because they sounded sounded interesting.</v>
+
+00:07:01.960 --> 00:07:06.480
+<v Mark Tedin>So that that was pretty much like, you know, the, the way I had picked those, those early ones.</v>
+
+00:07:09.690 --> 00:07:13.700
+<v Mark Rosewater>And did you remember the drawing and overall just remember what inspired that that that art?</v>
+
+00:07:14.030 --> 00:07:19.390
+<v Mark Tedin>Ohh sorry. Yeah, the nevertheless disk he had just said the name never draws disk,</v>
+
+00:07:20.830 --> 00:07:26.260
+<v Mark Tedin>and I didn't know what he was talking about. He said it was something that was like, you know, summoning a creature.</v>
+
+00:07:27.050 --> 00:07:29.940
+<v Mark Tedin>So I had appended with like, you know, little creature coming out of it.</v>
+
+00:07:30.720 --> 00:07:39.530
+<v Mark Tedin>What I actually saw the the card printed either someone told me I realized that it was an anagram of Larry Niven</v>
+
+00:07:40.290 --> 00:07:42.120
+<v Mark Tedin>and learn Evan was in science fiction author</v>
+
+00:07:42.960 --> 00:07:45.900
+<v Mark Tedin>of like Ringworld and and all those properties</v>
+
+00:07:46.750 --> 00:07:47.650
+<v Mark Tedin>and</v>
+
+00:07:48.860 --> 00:08:01.610
+<v Mark Tedin>and I realized that I'd missed it a little bit of an opportunity to do something that was teleportation based because Larry Nivens disks would have probably been like close to</v>
+
+00:08:02.880 --> 00:08:05.440
+<v Mark Tedin>like transporters like in in the far future.</v>
+
+00:08:06.180 --> 00:08:18.550
+<v Mark Tedin>And I could have done something that that could have looked like that. But you know, it is what it is. And I was very pleased to see that Larry Niven had actually signed to some of those those cards themselves at conventions,</v>
+
+00:08:19.270 --> 00:08:20.520
+<v Mark Tedin>and I was just thrilled.</v>
+
+00:08:21.720 --> 00:08:28.370
+<v Mark Rosewater>OK, another card, another very famous card of yours, Soul Ring. Do you remember the The Making of Sol Ring?</v>
+
+00:08:28.500 --> 00:08:28.850
+<v Mark Tedin>Yes,</v>
+
+00:08:31.220 --> 00:08:37.060
+<v Mark Tedin>I'm trying to think if that one was actually named something else. I, I think it may just have been soldering. So,</v>
+
+00:08:37.690 --> 00:08:42.390
+<v Mark Tedin>so I, I was probably coming up with like, you know, a good page and a half of sketches</v>
+
+00:08:43.120 --> 00:08:49.280
+<v Mark Tedin>and I wanted to come up with something that was very, very much tied to</v>
+
+00:08:49.840 --> 00:08:52.400
+<v Mark Tedin>the sun itself and not so much like a hard</v>
+
+00:08:54.600 --> 00:08:59.160
+<v Mark Tedin>artifact. Like, you know, I think a lot of like, you know, soul rings have been reinterpreted</v>
+
+00:09:00.130 --> 00:09:03.110
+<v Mark Tedin>as like, you know, these things he can either hold or</v>
+
+00:09:04.000 --> 00:09:09.970
+<v Mark Tedin>have in front of you. But I thought an interesting idea for an artifact would just be something stellar in size.</v>
+
+00:09:10.830 --> 00:09:11.580
+<v Mark Tedin>So</v>
+
+00:09:12.230 --> 00:09:13.380
+<v Mark Tedin>if you've ever seen</v>
+
+00:09:14.750 --> 00:09:16.330
+<v Mark Tedin>scientific like, you know,</v>
+
+00:09:17.510 --> 00:09:21.480
+<v Mark Tedin>images of the sun, usually there's a loop coming off of it,</v>
+
+00:09:22.480 --> 00:09:28.800
+<v Mark Tedin>a prominence, as they call it. And would it be interesting if, like, you know, that Loop had disconnected and actually formed a ring</v>
+
+00:09:29.570 --> 00:09:34.240
+<v Mark Tedin>and just had become its own, its own self-sustaining</v>
+
+00:09:35.520 --> 00:09:36.430
+<v Mark Tedin>magical effect?</v>
+
+00:09:37.330 --> 00:09:42.030
+<v Mark Tedin>And if that could be considered an artifact, well then all the better.</v>
+
+00:09:43.540 --> 00:09:47.620
+<v Mark Tedin>I had done it with them, you know, pretty fast. It was just done with like</v>
+
+00:09:48.240 --> 00:09:50.750
+<v Mark Tedin>probably 3 colors of watercolor,</v>
+
+00:09:51.710 --> 00:09:52.560
+<v Mark Tedin>you know,</v>
+
+00:09:53.630 --> 00:10:10.290
+<v Mark Tedin>with the canvas that was, you know, very, very damp. So I was getting all these sort of random effects in watercolor and it was playing with it and it was a very fast, but I thought it was very effective. And the original itself was actually rather luminous looking.</v>
+
+00:10:11.190 --> 00:10:15.620
+<v Mark Rosewater>How? How big? How big were the some people understand? How big were these illustrations?</v>
+
+00:10:16.170 --> 00:10:17.590
+<v Mark Tedin>These were all 5 by 7</v>
+
+00:10:18.750 --> 00:10:27.760
+<v Mark Tedin>5 inches by 7 inches approximately. Now there was many reasons for that. The first of all, First off being that I think</v>
+
+00:10:29.040 --> 00:10:33.730
+<v Mark Tedin>it was much simpler to scan and not tile together in Photoshop.</v>
+
+00:10:35.470 --> 00:10:37.580
+<v Mark Tedin>So it was a lot easier for the art director to</v>
+
+00:10:38.370 --> 00:10:41.270
+<v Mark Tedin>either scan it or store it or</v>
+
+00:10:42.910 --> 00:10:48.740
+<v Mark Tedin>reduce it to another size when it was being processed afterwards. So all those originals are relatively served as small.</v>
+
+00:10:49.650 --> 00:10:57.510
+<v Mark Rosewater>Yeah, a lot of people don't realize that, that, that, that, that the pictures are actually a lot of them are much more, much smaller. They think that the original the originals of them.</v>
+
+00:10:58.250 --> 00:11:00.230
+<v Mark Tedin>Yeah, nowadays, I mean,</v>
+
+00:11:00.980 --> 00:11:03.120
+<v Mark Tedin>there's a lot of them that have like this</v>
+
+00:11:03.850 --> 00:11:09.070
+<v Mark Tedin>complied detail. But if you saw the original, you could probably spot where things are</v>
+
+00:11:10.650 --> 00:11:29.670
+<v Mark Tedin>starting to like, you know, breakdown, Which is why like some of those original pieces, anytime I see them, I'm like blown up into a large size. I wince a little bit because you can see like the pencil marks, you can see where there is lack of detail because again, this is only 5 by 7. So if you've got somebody in the background with like a hand,</v>
+
+00:11:31.010 --> 00:11:33.110
+<v Mark Tedin>you know, maybe they're missing fingers, maybe they're not.</v>
+
+00:11:34.280 --> 00:11:37.050
+<v Mark Tedin>I think one example would probably be</v>
+
+00:11:39.100 --> 00:11:45.800
+<v Mark Tedin>Time Twister. Time Twister, I thought like the the main character's face was</v>
+
+00:11:47.210 --> 00:11:56.530
+<v Mark Tedin>a little on the undetailed side, but if you're, you know, scaled down to a a card which is 1/3 the size of the original,</v>
+
+00:11:57.400 --> 00:12:02.180
+<v Mark Tedin>uh, it's not really noticeable. But if you blow it up to poster size, it's very noticeable.</v>
+
+00:12:03.180 --> 00:12:07.510
+<v Mark Rosewater>So what inspired Time Twitter? What that art, What what got you to do that? That pose that that.</v>
+
+00:12:09.510 --> 00:12:16.580
+<v Mark Tedin>I have probably done, you know, again, a number of sketches and I was having a hard time thinking of how to get across</v>
+
+00:12:17.320 --> 00:12:19.900
+<v Mark Tedin>the idea of, of</v>
+
+00:12:20.650 --> 00:12:22.080
+<v Mark Tedin>time being distorted.</v>
+
+00:12:24.080 --> 00:12:33.990
+<v Mark Tedin>So I just kind of fell back onto, you know, having 2 characters, you know, into place reacting to some sort of time twisting event.</v>
+
+00:12:36.900 --> 00:12:43.490
+<v Mark Tedin>On the right, there is somebody casting the spell, probably drawing power from something that looks like a timepiece</v>
+
+00:12:44.170 --> 00:12:45.520
+<v Mark Tedin>and the effect</v>
+
+00:12:48.150 --> 00:12:54.090
+<v Mark Tedin>which is this person's armor, you know, being aged and, and like, and starting to disintegrate.</v>
+
+00:12:55.950 --> 00:12:56.730
+<v Mark Tedin>So</v>
+
+00:12:57.540 --> 00:13:10.150
+<v Mark Tedin>if it was, if it was a little more abstract, I think it would have been more difficult to to get it across. But I wanted to sort of tell the story that someone was being adversely affected by something called the Time Twister.</v>
+
+00:13:11.500 --> 00:13:18.780
+<v Mark Rosewater>OK so the one last alpha card I want to ask about just cause this another very iconic image from you winter orb. What? What inspired Winter Orb?</v>
+
+00:13:19.870 --> 00:13:32.820
+<v Mark Tedin>Yes, uh, again, that was another another case where I could have just had one object, you know, in the middle. A wooden sphere is a little bit like that. Of course, Chaos Orb is also a spherical</v>
+
+00:13:33.650 --> 00:13:42.090
+<v Mark Tedin>object. I did the same with dark Sphere as well, but I didn't want it to be as much of the focus. I wanted the effect of like the winter sphere,</v>
+
+00:13:43.620 --> 00:13:44.650
+<v Mark Tedin>sorry, the winter orb</v>
+
+00:13:46.520 --> 00:13:50.510
+<v Mark Tedin>to be in the in the center. And so that is probably why people think that</v>
+
+00:13:51.430 --> 00:14:05.940
+<v Mark Tedin>that the the polar bear, the polar polar bear in the middle is the the central to the story. But I just did it for compositional purposes. The winter orb is something that causes a lot of destruction,</v>
+
+00:14:06.940 --> 00:14:15.940
+<v Mark Tedin>you know, as the corpses of these poor, poor polar bears. I seem to have like this thing against polar bears in the first couple of sets, but that's just by accident.</v>
+
+00:14:18.520 --> 00:14:29.700
+<v Mark Tedin>So it's a, it's a bit mysterious. You know why this winter orb is so destructive? But I have done alternate like, you know, takes on the object itself actually sort of popping claws like Wolverine,</v>
+
+00:14:30.560 --> 00:14:34.340
+<v Mark Tedin>you know, out of its side a little bit like, you know the</v>
+
+00:14:35.150 --> 00:14:38.190
+<v Mark Tedin>the drone that has like, you know, claws like coming out of it as well.</v>
+
+00:14:40.810 --> 00:14:54.100
+<v Mark Rosewater>OK, so I'm going to move on to some other iconic art you've done later on, so I'm going chronologically here. But so the next piece is from Arabian Nights. So this is another super iconic piece of yours. Jews them gin. What inspired Jews Them Gin? Yeah.</v>
+
+00:14:55.550 --> 00:15:08.600
+<v Mark Tedin>Well, I, I hadn't thought of the sketch that I had done that I sort of gravitated towards was just a simple genie that had massive horns coming out of his out of his head.</v>
+
+00:15:10.370 --> 00:15:21.440
+<v Mark Tedin>And I think that originally, because I didn't want to look too much like darkness from the movie legend, that I would remove his nose. So he actually had like a little bit of a</v>
+
+00:15:22.250 --> 00:15:25.340
+<v Mark Tedin>a nose that resemble Voldemorts. And</v>
+
+00:15:26.250 --> 00:15:28.960
+<v Mark Tedin>first, he was holding someone who had summoned him</v>
+
+00:15:30.110 --> 00:15:35.660
+<v Mark Tedin>by the scruff of his neck. And he was like, you know, having a very intimidating conversation, you know, with the</v>
+
+00:15:36.580 --> 00:15:56.630
+<v Mark Tedin>with him. By the way, that is also a card that if you focus on that little guy's hand, it just totally breaks apart. So if it if you scale that piece of artwork up, I would kind of go, oh, no, no, that doesn't really work. But it's, it's one of my favorite cards. It's</v>
+
+00:15:58.020 --> 00:16:03.750
+<v Mark Tedin>people seem to like think it's an early iconic image. I think one of the early</v>
+
+00:16:04.580 --> 00:16:07.390
+<v Mark Tedin>video games actually headed on the its cover.</v>
+
+00:16:08.130 --> 00:16:16.620
+<v Mark Rosewater>Yeah, yeah, I did. OK. Next we'll jump to Legends Mana Drain, another very famous car that you illustrated.</v>
+
+00:16:16.850 --> 00:16:19.440
+<v Mark Tedin>Yes, Medrano. Was that from the dark or was?</v>
+
+00:16:19.450 --> 00:16:21.130
+<v Mark Rosewater>That from Legends? It was from Legends.</v>
+
+00:16:21.140 --> 00:16:22.300
+<v Mark Tedin>That was from Legends, OK.</v>
+
+00:16:22.630 --> 00:16:30.460
+<v Mark Rosewater>Yeah, and then you also you in Time Spiral, you had a card that you sort of made a mage to it.</v>
+
+00:16:31.410 --> 00:16:33.980
+<v Mark Tedin>Yeah, the little shrimp.</v>
+
+00:16:34.030 --> 00:16:37.890
+<v Mark Rosewater>Yeah, So what inspired mandatory and how do you?</v>
+
+00:16:39.330 --> 00:16:45.470
+<v Mark Tedin>Well, that was another card that it was going to be very difficult because, you know, early on the</v>
+
+00:16:46.550 --> 00:17:01.500
+<v Mark Tedin>idea of mana like had been sort of hashed out what that would look like beyond like, you know, just like the five colors. So instead I tried to pull in some of the aspects of like the lands to,</v>
+
+00:17:05.490 --> 00:17:09.860
+<v Mark Tedin>I don't know, to imply that something was</v>
+
+00:17:10.780 --> 00:17:33.900
+<v Mark Tedin>pulling power from another, another color. So it had something that was like red that was also pulling something out of something that was red, which in this case could have been an undersea mountain or volcano, hence the lava. And by the way, he's got 5 chemicals poking in, which could perhaps imply that, or at least refer to like the,</v>
+
+00:17:34.710 --> 00:17:46.120
+<v Mark Tedin>the, the pente, the, the five colors. Yeah, head underwater, which was Blues and greens, I guess not so much of green, but you've also got like a white light coming from above.</v>
+
+00:17:46.800 --> 00:17:56.890
+<v Mark Tedin>So I was trying to include like the colors of the mana, but the specific one kind of specific manner wasn't really there. So</v>
+
+00:17:59.290 --> 00:18:07.800
+<v Mark Tedin>it's not so much about the creature, but rather than what it is drawing from, or what sort of like, you know, land it is drawing from.</v>
+
+00:18:09.920 --> 00:18:18.290
+<v Mark Rosewater>So one of the things interesting for artists is how you don't know when you draw, like what what's going to end up being the popular cards, right? Because it has a lot to do without the card is versus what the art is,</v>
+
+00:18:19.970 --> 00:18:26.700
+<v Mark Rosewater>is it, I mean just time Jim, for example, you like the art a lot and went on to be a really big card. That's nice when those two overlap.</v>
+
+00:18:27.450 --> 00:18:33.400
+<v Mark Tedin>Well, I'm trying to remember, does do some gin have like a particular power that made the card sort of attractive to the players?</v>
+
+00:18:33.410 --> 00:18:42.900
+<v Mark Rosewater>Yeah, yeah. At the time, it was a very powerful creature. We made creatures much more powerful. It's nowhere near as powerful as it once was, but in its day it was a very powerful card.</v>
+
+00:18:44.280 --> 00:18:51.710
+<v Mark Rosewater>OK, so now I want to jump ahead to Ice Age. So by the way, you've illustrated by my account, 189 cards. Is that close to right?</v>
+
+00:18:52.140 --> 00:19:00.250
+<v Mark Tedin>It could be actually I I'm not sure like which ones are repeats, but I thought it was at somewhere upwards of almost or around 200 but.</v>
+
+00:19:00.810 --> 00:19:04.590
+<v Mark Rosewater>Also this is only stuff that's out so you also might have done stuff that isn't public ad so.</v>
+
+00:19:04.640 --> 00:19:05.390
+<v Mark Tedin>Right, that's true.</v>
+
+00:19:06.180 --> 00:19:10.330
+<v Mark Rosewater>OK, so next one we'll talk about is another super iconic piece of yours, Necropotence.</v>
+
+00:19:10.700 --> 00:19:11.750
+<v Mark Tedin>Necropotence, yes.</v>
+
+00:19:11.920 --> 00:19:13.600
+<v Mark Rosewater>So what? How did you end up</v>
+
+00:19:14.170 --> 00:19:15.440
+<v Mark Rosewater>inspired Necropotence?</v>
+
+00:19:15.670 --> 00:19:19.850
+<v Mark Tedin>Well, I remember when I received like, you know, the,</v>
+
+00:19:21.220 --> 00:19:32.030
+<v Mark Tedin>the, the assignment or assignments for Ice Age, it was, you know, I, I had done like, you know, quite a few cars, like in, you know, some of those early sets. But Ice Age was one that</v>
+
+00:19:33.240 --> 00:19:38.900
+<v Mark Tedin>that I had done at least was 191111 cards for. So besides, like, you know, Alpha,</v>
+
+00:19:40.030 --> 00:19:43.540
+<v Mark Tedin>it was one of those sets that I had done a lot more</v>
+
+00:19:45.600 --> 00:19:51.040
+<v Mark Tedin>and part of the assignment had sort of overlapped into,</v>
+
+00:19:51.810 --> 00:20:01.240
+<v Mark Tedin>I think a trip that many people who are working at Wizards were going to the first Toy Fair in New York City.</v>
+
+00:20:02.670 --> 00:20:06.080
+<v Mark Tedin>I think it was called the New York Toy Fair. Yeah. New York Toy Fair. Yeah.</v>
+
+00:20:07.290 --> 00:20:13.620
+<v Mark Tedin>And I was, I was really excited to go, but I, you know, I had deadlines, so I had to like stick A to those deadlines.</v>
+
+00:20:14.710 --> 00:20:15.600
+<v Mark Tedin>And I remember</v>
+
+00:20:16.360 --> 00:20:21.930
+<v Mark Tedin>taking at least a batch of cards to finish, you know, relatively fast.</v>
+
+00:20:22.850 --> 00:20:29.510
+<v Mark Tedin>And I think it was Necropotence, Naked Singularity, and Necrotic Nature Talisman if I'm pronouncing that correctly.</v>
+
+00:20:30.910 --> 00:20:31.930
+<v Mark Tedin>And I had.</v>
+
+00:20:33.290 --> 00:20:34.430
+<v Mark Tedin>I had to finish that</v>
+
+00:20:35.240 --> 00:20:37.050
+<v Mark Tedin>in the hotel</v>
+
+00:20:37.920 --> 00:20:49.190
+<v Mark Tedin>when I first arrived in New York. It was my first trip to New York City and I was excited to get out there and and go see things. But I had this deadline, so I think for a good 48 hours</v>
+
+00:20:50.490 --> 00:20:55.710
+<v Mark Tedin>I was trying to fiercely finish, finish painting those those 3 cards.</v>
+
+00:20:56.600 --> 00:20:58.750
+<v Mark Tedin>So Necropotence was</v>
+
+00:21:00.430 --> 00:21:03.050
+<v Mark Tedin>was done as simply as I could do.</v>
+
+00:21:03.810 --> 00:21:06.880
+<v Mark Tedin>It was, you know, again, a relatively small image, 5 by 7.</v>
+
+00:21:08.080 --> 00:21:15.090
+<v Mark Tedin>But I think I ended up doing it with a with watercolor, a little bit of wash and there's even a little bit of ballpoint pen in there.</v>
+
+00:21:16.050 --> 00:21:18.920
+<v Mark Tedin>Interesting. You could probably see it when it's blown up, like</v>
+
+00:21:19.860 --> 00:21:29.250
+<v Mark Tedin>fairly large. I wouldn't recommend like, you know, doing something like that again, but I was actually pretty pleased to have the final turned out</v>
+
+00:21:30.410 --> 00:21:36.350
+<v Mark Tedin>because I was able to put specific tones and details in with the with the medium. That was</v>
+
+00:21:37.180 --> 00:21:38.130
+<v Mark Tedin>probably,</v>
+
+00:21:38.810 --> 00:21:40.980
+<v Mark Tedin>you know, I probably wouldn't do it the same way</v>
+
+00:21:42.360 --> 00:21:48.920
+<v Mark Tedin>nowadays, but there was a sketch, you know, in the sketch phase before I come to New York,</v>
+
+00:21:49.600 --> 00:21:55.910
+<v Mark Tedin>I was having a hard time coming up with an idea that would sort of encapsulate the idea of</v>
+
+00:21:57.050 --> 00:22:00.120
+<v Mark Tedin>a powerful death, which the name implies.</v>
+
+00:22:01.080 --> 00:22:03.590
+<v Mark Tedin>So I ended up at first</v>
+
+00:22:04.520 --> 00:22:14.650
+<v Mark Tedin>having what would be considered make maybe a reverse wake. There are all these like sort of Harry Potter like candles floating in mid air and what looked like these zombies</v>
+
+00:22:16.530 --> 00:22:18.460
+<v Mark Tedin>raising the dead from with this script.</v>
+
+00:22:20.150 --> 00:22:30.520
+<v Mark Tedin>I didn't think it was sort of like sold the idea well enough, faster enough. So this this case, I just put a skull with like some power emanating from his hand.</v>
+
+00:22:32.390 --> 00:22:37.320
+<v Mark Tedin>And I thought that sort of got the idea across a little faster, a little better.</v>
+
+00:22:39.210 --> 00:22:53.500
+<v Mark Rosewater>Yeah, also that's another card where where you you got to do another version of it. In Unhinged, we had Necro Impotence and we had, we had. Do you like doing parodies of your own stuff? Is that fun for you or?</v>
+
+00:22:53.570 --> 00:22:57.100
+<v Mark Tedin>I love it. That was a that was a fun one to work on.</v>
+
+00:22:58.030 --> 00:23:01.980
+<v Mark Tedin>The unhinged in some of the sunsets were were fun because you get to sort of,</v>
+
+00:23:03.920 --> 00:23:10.420
+<v Mark Tedin>yeah, you parody like you're your own work because, you know, I don't take my work extremely seriously.</v>
+
+00:23:11.160 --> 00:23:11.680
+<v Mark Tedin>Uh,</v>
+
+00:23:13.140 --> 00:23:22.090
+<v Mark Tedin>so in that case, I just had like, you know, the, the sense that like, you know, his power was failing and I could put like a symbol on his forehead that</v>
+
+00:23:22.800 --> 00:23:24.350
+<v Mark Tedin>that had a,</v>
+
+00:23:25.360 --> 00:23:26.250
+<v Mark Tedin>like a, a</v>
+
+00:23:27.520 --> 00:23:35.370
+<v Mark Tedin>was like the, the, the symbol for male and in, in Greek. OK, I had sort of like bending down. So I, I don't want to make it, you know, too</v>
+
+00:23:36.710 --> 00:23:44.400
+<v Mark Tedin>two offensive to like people of all of all ages. But I I thought it got across the the idea of the</v>
+
+00:23:45.210 --> 00:23:47.880
+<v Mark Tedin>the power of death, but it was failing a little bit.</v>
+
+00:23:48.970 --> 00:24:18.900
+<v Mark Rosewater>So at this point, it's a little background for the audience. You and I actually worked together because you came to working for Wizards for a little while. So let's let's talk about that. So you joined basically Michael Ryan and I had pitched the Weatherlight saga and they put together A-Team, our very first world building team essentially, and you, you and Anthony and all, everybody. But anyway, you guys came in and you guys were often Siberia, I think what we called the room.</v>
+
+00:24:19.100 --> 00:24:27.540
+<v Mark Rosewater>And you guys were designed. You designed. It was for Tempest Block, right? That's the word. You guys sort of built the world of Wrath.</v>
+
+00:24:27.880 --> 00:24:38.240
+<v Mark Tedin>Yeah, yeah. Then it started like in 97, yeah, right after weather lights. I don't think that homelands was included with that concepting,</v>
+
+00:24:38.890 --> 00:24:43.550
+<v Mark Tedin>but you know, starting with like, you know, Urza's Saga, I think it was Urza Saga. Well, Tempest.</v>
+
+00:24:43.560 --> 00:24:52.170
+<v Mark Rosewater>Was the first set, I think you guys came in and you built Wrath, which was in Tempest and then you were, you were around through first one, right? He was Tempest and then you were there through versus Saga block.</v>
+
+00:24:53.600 --> 00:24:56.580
+<v Mark Rosewater>So what was that like? We're getting working at Wizards.</v>
+
+00:24:58.050 --> 00:25:06.010
+<v Mark Tedin>Well, it was like the first time that I had done, you know, a concepting push. In this case, it was a concepting push that had</v>
+
+00:25:06.970 --> 00:25:16.150
+<v Mark Tedin>that stuck around for like a for a few years. I had to sort of scale back the number of cards that I had that I had done for the sets. But at the same time I got to</v>
+
+00:25:17.400 --> 00:25:29.660
+<v Mark Tedin>formalize a lot of the world building. And so I worked with and semantics, my good friend Anthony Waters, a fabulous visual designer.</v>
+
+00:25:31.040 --> 00:25:34.760
+<v Mark Tedin>It came on a little bit later, but we had started with like the core group</v>
+
+00:25:36.210 --> 00:25:40.750
+<v Mark Tedin>under Jasper with the, with Matt Wilson Anson myself,</v>
+
+00:25:41.520 --> 00:26:07.110
+<v Mark Tedin>um, letter. They brought on David Shippey, who is Brian Dugan and Dave Alsip for a lot of the Phyrexian designs because they had sort of for the first time tried to nail down what for Axia was, even though there were a few references before even like my, what was it? Frickin priest. There really wasn't a</v>
+
+00:26:09.310 --> 00:26:13.020
+<v Mark Tedin>sort of a lockdown vision of like, you know, what</v>
+
+00:26:13.820 --> 00:26:26.050
+<v Mark Tedin>machine and and like flesh was supposed to look like. So they did a great job of of hammering that out. Sam Wood, Matt Cabato. A little bit later, Todd Lockwood</v>
+
+00:26:28.900 --> 00:26:30.730
+<v Mark Tedin>and and a few other people</v>
+
+00:26:32.060 --> 00:26:40.290
+<v Mark Tedin>came on like, you know, in the ensuing years at what they had originally called spine design, almost like a sort of a design group within</v>
+
+00:26:41.140 --> 00:26:41.730
+<v Mark Tedin>Wizards of the</v>
+
+00:26:42.430 --> 00:26:48.560
+<v Mark Tedin>Coast. And yeah, we worked in an area called like Siberia after we quickly realized that</v>
+
+00:26:49.250 --> 00:26:54.450
+<v Mark Tedin>that working in the cubicles with a lot of the other people was just going to be too distracting.</v>
+
+00:26:56.340 --> 00:26:56.910
+<v Mark Tedin>We,</v>
+
+00:26:57.710 --> 00:27:03.060
+<v Mark Tedin>you know, it was good to like put us in a room where we could just feed off of each other's ideas</v>
+
+00:27:04.230 --> 00:27:08.610
+<v Mark Tedin>and take a look at like what each of us was doing. So we put together style guides,</v>
+
+00:27:09.310 --> 00:27:19.160
+<v Mark Tedin>um, trying to formalize like, you know, what the look and feel of magic was, you know, at least from that point on. It's a lot more streamlined nowadays.</v>
+
+00:27:20.870 --> 00:27:25.030
+<v Mark Tedin>The, the style guides don't ramble on as much as we probably had done early on.</v>
+
+00:27:25.900 --> 00:27:26.230
+<v Mark Tedin>But</v>
+
+00:27:28.130 --> 00:27:40.870
+<v Mark Tedin>you know, we went into, you know, all the, the story meetings with, with you guys. We tried to hammer out ways of converting like a, a storyline into visual ideas and making them recognizable,</v>
+
+00:27:41.950 --> 00:27:43.550
+<v Mark Tedin>you know, base through color,</v>
+
+00:27:44.370 --> 00:27:49.460
+<v Mark Tedin>the colors of magic, you know, the creature types. Um, I think earlier like</v>
+
+00:27:52.150 --> 00:27:58.430
+<v Mark Tedin>the, the look and feel of like, you know, certain creatures like goblins needed to be sort of</v>
+
+00:27:59.300 --> 00:28:00.750
+<v Mark Tedin>sort of hammer down.</v>
+
+00:28:02.960 --> 00:28:03.630
+<v Mark Tedin>So</v>
+
+00:28:04.940 --> 00:28:19.580
+<v Mark Tedin>there were, you know, it was, it was all over the place, but it was a lot of fun because the end result was that magic had been, you know, sort of transformed visually into something that was more amenable to a consistent storyline.</v>
+
+00:28:20.670 --> 00:28:32.700
+<v Mark Rosewater>Yeah, I mean that is the first time that we really had a consistent look and feel like one of the things you guys did also is you did all the character work, right? The the weather like crew had a cast and and you guys said like did you design Karen? Was that your design?</v>
+
+00:28:33.490 --> 00:28:35.760
+<v Mark Tedin>Carr was by design, Yeah. So</v>
+
+00:28:37.000 --> 00:29:02.130
+<v Mark Tedin>when they got all the, uh, the, the teasing for like the way that I had done Karn for one of the more recent sets, I think it was double masters of last year. I was, I was thinking, well, hold on. I, I actually like you did the first version of him out. Maybe I brought too much of his early look into the into the artwork, but he was like a fairly mopey character,</v>
+
+00:29:03.600 --> 00:29:12.890
+<v Mark Tedin>the sort of the error of the group. And so having him like express any sort of like emotion, I guess was a little too shocking for some people.</v>
+
+00:29:13.100 --> 00:29:13.500
+<v Mark Rosewater>Yeah.</v>
+
+00:29:14.960 --> 00:29:19.290
+<v Mark Rosewater>So we're almost, we're almost out of time here. I'm almost almost to my desk, if you will.</v>
+
+00:29:21.160 --> 00:29:32.710
+<v Mark Rosewater>So looking back, you've done over 200 Magic cards. So earlier on you said one of your favorites was do you them gin? Is that your all time favorite illustration you've done, or is there another one that's your favorite Magic illustration?</v>
+
+00:29:33.120 --> 00:29:39.710
+<v Mark Tedin>The all time, I'm not sure. I mean, there's a lot of them that I found it was.</v>
+
+00:29:41.170 --> 00:29:47.270
+<v Mark Tedin>There's a lot more fun to paint it. Leviathan was also a good one, just because it came out.</v>
+
+00:29:48.410 --> 00:29:50.700
+<v Mark Tedin>You know how I'd I, I'd sort of pictured it,</v>
+
+00:29:52.410 --> 00:29:52.800
+<v Mark Tedin>but</v>
+
+00:29:54.090 --> 00:29:56.920
+<v Mark Tedin>I don't know. Ercole was was an early favorite because I had,</v>
+
+00:29:57.860 --> 00:29:59.370
+<v Mark Tedin>He was one of the first pieces I</v>
+
+00:30:00.360 --> 00:30:03.370
+<v Mark Tedin>done that was that was sort of on the larger side.</v>
+
+00:30:04.270 --> 00:30:06.030
+<v Mark Rosewater>How big? How big was the illustration?</v>
+
+00:30:06.370 --> 00:30:10.220
+<v Mark Tedin>I think it was like a 11 by 17 or 11 by 14.</v>
+
+00:30:10.390 --> 00:30:11.820
+<v Mark Rosewater>Ohh wow, that's editable.</v>
+
+00:30:12.150 --> 00:30:13.830
+<v Mark Tedin>Well, at the time, like it was</v>
+
+00:30:15.070 --> 00:30:20.010
+<v Mark Tedin>me scaling up the work because like I said, I was doing all those like 5 by 7 images and</v>
+
+00:30:20.770 --> 00:30:22.460
+<v Mark Tedin>probably like some 8 by 10s.</v>
+
+00:30:23.120 --> 00:30:27.710
+<v Mark Tedin>But during the larger piece was was something that I hadn't really tackled before.</v>
+
+00:30:28.910 --> 00:30:34.190
+<v Mark Rosewater>So 1 less card I like just cause it's a very beautiful card. There's a lot of detail in it. The Antiquities War.</v>
+
+00:30:35.970 --> 00:30:37.190
+<v Mark Tedin>Sorry, the the antiquities.</v>
+
+00:30:37.200 --> 00:30:40.020
+<v Mark Rosewater>Were yeah, it's the it's the saga that's vertical.</v>
+
+00:30:40.670 --> 00:30:44.700
+<v Mark Tedin>Ohh, the sorry, sorry. Yeah, actually I've, I've, I've, I've gotta here in the studio.</v>
+
+00:30:46.410 --> 00:30:52.980
+<v Mark Rosewater>So how did that one come about? Could that that that is there's a lot in it. There's, if you really look closely, it's there's a lot going on.</v>
+
+00:30:53.270 --> 00:31:09.980
+<v Mark Tedin>Yeah, yeah. The the art director wanted me to sort of return back to the to the design sort of feel of like the Ursa Saga and I was pulling, I designed Urza in some of his early accoutrements. Although it is in has been updated sort of.</v>
+
+00:31:11.320 --> 00:31:16.190
+<v Mark Tedin>Some of the updates have are sort of showing up as the as the</v>
+
+00:31:17.740 --> 00:31:20.270
+<v Mark Tedin>automaton like at the bottom of the screen.</v>
+
+00:31:21.380 --> 00:31:22.890
+<v Mark Tedin>But I got to sort of</v>
+
+00:31:24.780 --> 00:31:38.910
+<v Mark Tedin>have a depiction between like, you know, the two brothers, all their mechanisms that they commonly use and also to depict the soulstone. I think it was the soulstone started the week stone in the.</v>
+
+00:31:39.220 --> 00:31:40.020
+<v Mark Rosewater>Stone Yeah.</v>
+
+00:31:40.060 --> 00:31:55.030
+<v Mark Tedin>Yeah, the Whitestone being that first singular look, I don't think have been depicted consistently. It always sort of varied, kind of like Sorens ranging from something you hold in your hand to the size of a skull. So in this case,</v>
+
+00:31:55.370 --> 00:32:00.570
+<v Mark Tedin>it's just them you know about to pry it off using like these, these different</v>
+
+00:32:01.210 --> 00:32:04.660
+<v Mark Tedin>mechanisms that sort of show the style of both Urza and Mishra.</v>
+
+00:32:06.770 --> 00:32:15.580
+<v Mark Rosewater>So any final memories? I mean, you've worked like, like you and I are actually, you've worked on magic longer than I worked on magic because I've only worked on magic for 25 years.</v>
+
+00:32:17.040 --> 00:32:24.110
+<v Mark Rosewater>What what do you have any favorite memory? What did you think when you think back to your many, many years of working on magic? What What is your favorite memory?</v>
+
+00:32:24.960 --> 00:32:35.610
+<v Mark Tedin>Favorite memory, of course, is just meeting a lot of like the other artists who I admire tremendously. Not everybody like lived in the same area, but</v>
+
+00:32:36.440 --> 00:32:47.390
+<v Mark Tedin>quite a few did, quite a few who had gone to school at Cornish. Julie Barrow, Corus and getting to work with my best friend since childhood, Anson Maddocks,</v>
+
+00:32:49.240 --> 00:33:08.060
+<v Mark Tedin>when the game had just started, arted, you know, even before it had come out. I have a fond memory of painting on Anson's apartment floor, trying to, like, crank out as many images as we could within the deadline given to us.</v>
+
+00:33:09.910 --> 00:33:38.670
+<v Mark Tedin>You said that I had done 16 pieces for Alpha. Yeah. Anson had actually done 30. Wow. One reason was that I think there were some cancellations or changes at the last minute. And usually, yes, Premier Force would give those to those last minute changes to Anson, and he would just knock him out of the park. And it was a very hit the time, you know, our first, one of our first sort of commercial jobs for a role-playing game.</v>
+
+00:33:38.750 --> 00:33:39.110
+<v Mark Tedin>Alright,</v>
+
+00:33:39.860 --> 00:33:40.270
+<v Mark Tedin>um,</v>
+
+00:33:41.060 --> 00:33:41.900
+<v Mark Tedin>and</v>
+
+00:33:42.810 --> 00:33:45.070
+<v Mark Tedin>it was just a, it's been a wild ride since then</v>
+
+00:33:46.030 --> 00:33:47.990
+<v Mark Tedin>and it never, it never fails to amaze</v>
+
+00:33:49.050 --> 00:33:50.010
+<v Mark Tedin>and uh,</v>
+
+00:33:51.230 --> 00:33:52.040
+<v Mark Tedin>and</v>
+
+00:33:52.920 --> 00:33:54.190
+<v Mark Tedin>no, that's, that's it.</v>
+
+00:33:54.260 --> 00:34:06.750
+<v Mark Rosewater>Yeah, I mean, one of the things interesting. So according to my research here, there's only three artists, you Ron Spencer and Rob Alexander that worked at the beginning of Magic that still now, you know, do do art. And so</v>
+
+00:34:07.890 --> 00:34:17.440
+<v Mark Rosewater>you, you, I mean, it's funny that you really are one of the sort of the, the, the, the marathon runners of magic art that have that have gone the distance for a long, long time.</v>
+
+00:34:17.830 --> 00:34:26.420
+<v Mark Tedin>Yeah, I think that Mark Poole is also like one of those really early artists that still do some really nice work.</v>
+
+00:34:26.490 --> 00:34:27.110
+<v Mark Rosewater>That is true that.</v>
+
+00:34:27.120 --> 00:34:31.840
+<v Mark Tedin>Is true. I had taken sort of a break for a few years.</v>
+
+00:34:32.840 --> 00:34:35.410
+<v Mark Tedin>I didn't get the call like for a while, but</v>
+
+00:34:37.100 --> 00:34:42.710
+<v Mark Tedin>over the past, like, you know, a few years, you know, doing either some reboots of old art work,</v>
+
+00:34:44.680 --> 00:34:50.890
+<v Mark Tedin>you know, redoing like the Sol Ring in a way that sort of harkened back to the original card and doing it in a new way.</v>
+
+00:34:52.390 --> 00:34:58.760
+<v Mark Tedin>It just, it gives you like a, a chance to grow. And I'm very, I'm very thankful for that.</v>
+
+00:34:59.450 --> 00:35:14.940
+<v Mark Rosewater>Well, I want to thank you for being with us. This has been very fun and I like the interviews showing off lots of different parts of magic. So it's really fun to show off the art, the art side of it cuz that's a big, big part of the game. And, and you know, you've been part of the art for since the beginning. So thank you for being with us.</v>
+
+00:35:15.130 --> 00:35:18.920
+<v Mark Tedin>Thank you, Mark. Thank you for having me on and everybody stay safe.</v>
+
+00:35:18.930 --> 00:35:22.160
+<v Mark Rosewater>Out there. So guys, I'm at my desk so we all know what that means.</v>
+
+00:35:22.250 --> 00:35:31.200
+<v Mark Rosewater>That means is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you so much Mark and everybody. I'll see you all next time.</v>

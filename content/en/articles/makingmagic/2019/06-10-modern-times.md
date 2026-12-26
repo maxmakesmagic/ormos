@@ -357,13 +357,11 @@ Until then, may you make your own stories with *Modern Horizons*.
 
 ##### #643: Breaking Rules
 
-##### #643: Breaking Rules
-
 29:34
 
 In this podcast, I discuss when rules should and shouldn't be broken in *Magic* design. It involves a bunch of talking about planeswalking and puppies.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork643_breakingrules_Jk35Ue22.mp3)
+[Listen and read the transcript](/podcasts/094dff74b4644b66bfabde5b81f2b3c946e111bced956f7e9eca4490d691d603) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork643_breakingrules_Jk35Ue22.mp3)
 
   
 
@@ -371,14 +369,12 @@ In this podcast, I discuss when rules should and shouldn't be broken in *Magic* 
 
 ##### #644: Ajani's Pridemate
 
-##### #644: Ajani's Pridemate
-
 29:38
 
 This podcast is all about us adding two words to the rules text of one card and all the hullabaloo that followed. I explain why we did it and walk through the timeline of what happened (it's a little convoluted).
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork644_ajanispridemate_gEu83I44.mp3)
+[Listen and read the transcript](/podcasts/bc32e2798967e0830397577fcf196fa236ecab786d8af6740b4601c5e372145c) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork644_ajanispridemate_gEu83I44.mp3)
 
-*   [**Episode 642**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork642_retiredmechanics_fHOk9j64.mp3) Retired Mechanics
-*   [**Episode 641**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork641_boosterpacks_Kwo043Yt.mp3) Booster Packs
-*   [**Episode 640**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork640_planeswalkerwhoswho_ghf49Jji.mp3) Planeswalker Who's Who
+*   [**Episode 642**](/podcasts/ddf8e892a9fb7d8a3462518da028bf7374f506c0b7c57d12ae2ffe125ce179c0) Retired Mechanics · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork642_retiredmechanics_fHOk9j64.mp3)
+*   [**Episode 641**](/podcasts/3432c4a5b84021e125d500bca70f39ede590d5b1c91751c2ebbe432958aa51f9) Booster Packs · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork641_boosterpacks_Kwo043Yt.mp3)
+*   [**Episode 640**](/podcasts/ee87f9339bb9e0ee711332ac8c4acfcb5f0af04e8e6187fcc54c2602839f430c) Planeswalker Who's Who · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork640_planeswalkerwhoswho_ghf49Jji.mp3)

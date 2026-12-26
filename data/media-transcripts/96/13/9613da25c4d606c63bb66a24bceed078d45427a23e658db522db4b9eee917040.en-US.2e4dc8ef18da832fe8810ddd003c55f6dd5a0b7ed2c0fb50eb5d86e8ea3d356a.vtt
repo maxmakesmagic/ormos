@@ -1,0 +1,538 @@
+WEBVTT
+
+00:00:01.330 --> 00:00:29.680
+<v Mark Rosewater>Well, I'm not pulling out of the driveway. We all know that means It's time for another Drive to Work, Coronavirus Edition. So one of the cool things I'm trying to do since I'm not actually in my car is do some stuff that I can't normally do. And one of those is have guests call me on the phone, which is surprisingly actually hard to do on the in the car. So today's guest is Michael Ryan. So he was my Co creator of the Weatherlight saga. So, Michael, hello.</v>
+
+00:00:30.180 --> 00:00:31.960
+<v Michael Ryan>Good morning. How's it going Mark?</v>
+
+00:00:32.580 --> 00:00:34.810
+<v Michael Ryan>You're you're drive seems like it's going well this morning.</v>
+
+00:00:34.860 --> 00:00:50.910
+<v Mark Rosewater>Yes, yes, I made it to work. So, OK, So what I want to do today is talk a little bit about sort of introduce the audience to who you are and sort of how you got involved. And then I want to talk Weatherlight Saga. So tell a little bit, how did you come to Wizards? How did you end up at Wizards?</v>
+
+00:00:52.110 --> 00:01:02.410
+<v Michael Ryan>Wizards in early 95, like just I think right before you did because I had been an editor at the National Council of Teachers of English, but I was</v>
+
+00:01:02.540 --> 00:01:32.620
+<v Michael Ryan>huge Magic player and the duelist, y'all may remember the duelist was coming out on a somewhat irregular basis. So I wrote a fan letter and said, love your game, love your magazine. Everything's great. Why you always so late? If you need a freelancer to work on the magazine, I work at the National Council of Teachers of English. They make us be on time and watch. He reached out and said, you know, instead of freelancer, how would you like to come in and work on magic? So I moved cross country from the Midwest and settled in Seattle</v>
+
+00:01:32.710 --> 00:01:35.200
+<v Michael Ryan>as one of the Magic editors at Which is the Coast.</v>
+
+00:01:35.670 --> 00:01:41.140
+<v Mark Rosewater>So I first met you actually, umm, you were the editor of my puzzle book. That's, I think, how we met.</v>
+
+00:01:41.650 --> 00:01:53.400
+<v Michael Ryan>Yes, yeah. My my favorite story from from that era was that you and I were working on your puzzle book and working on flavor texts for an expansion at the same time in the middle of the night. It was 3:00 in the morning.</v>
+
+00:01:53.450 --> 00:01:54.620
+<v Mark Rosewater>Mirage, by the way.</v>
+
+00:01:56.320 --> 00:02:12.550
+<v Michael Ryan>And we were both absolutely exhausted that there was a a designer there named Kim. Kim was working on printouts of the puzzling book. And she come over and give us proofs. We proof them, send them back. But we were also writing flavor texts and we had we had the dwarven.</v>
+
+00:02:13.010 --> 00:02:14.570
+<v Mark Rosewater>Dwarven miner was, yeah.</v>
+
+00:02:14.640 --> 00:02:21.670
+<v Michael Ryan>Dwarven miner and we didn't have any text. We have a flavor text in Punch Drunk, Exhausted, you said. Oh, I got an idea,</v>
+
+00:02:23.070 --> 00:02:30.010
+<v Michael Ryan>Strataca. We've got doors, rutabagas. And we laughed for an easy 20 minutes and said, sure, that's final flavor text, let's put it on.</v>
+
+00:02:30.020 --> 00:02:51.360
+<v Mark Rosewater>The card. I also vote reparations that night. That's the sorry, burn down your village. Here's some gold. So we were quite tired. OK, so you were an editor. I was in R&amp;D. We became friends. And you and I, we both have a writing background. And so we thought it was kind of weird that Magic didn't have an ongoing story.</v>
+
+00:02:51.990 --> 00:02:53.840
+<v Mark Rosewater>So what? What do we, what do we do?</v>
+
+00:02:54.370 --> 00:02:56.410
+<v Michael Ryan>We make a story</v>
+
+00:02:57.370 --> 00:03:00.210
+<v Michael Ryan>and it was an epic story. I want to say epic.</v>
+
+00:03:00.270 --> 00:03:00.940
+<v Mark Rosewater>Asada.</v>
+
+00:03:01.030 --> 00:03:25.420
+<v Michael Ryan>Room, We called the board and said here's how we should go across 9 expansions. At that time Magic was releasing 2 small expansions and one big expansion as a block. And so we planned it out into 3X structure and said this is what will happen to the first block, this will be second blocks, be third block. We're going to need a whole host of characters. We're going to all kinds of weird settings. We have to have a big culmination. It was spectacular with Epic.</v>
+
+00:03:25.550 --> 00:03:27.380
+<v Mark Rosewater>Yeah. So basically what happened was</v>
+
+00:03:27.520 --> 00:03:43.180
+<v Mark Rosewater>we put together a presentation, like we just made a story on our own and then we went to the brand team and we pitched it. We said we think you should have a story. Here's why. We had a whole PowerPoint, I believe, and we then we pitched our story and</v>
+
+00:03:44.140 --> 00:03:57.470
+<v Mark Rosewater>they said yes, that, that, that was, uh, they're like, ohh, this sounds like an awesome idea and they, they signed us up. So I want to talk a little bit today or mostly I want to talk today about sort of the making of the Weatherlight saga. So</v>
+
+00:03:59.220 --> 00:04:01.530
+<v Mark Rosewater>what came first? You remember what came first.</v>
+
+00:04:01.580 --> 00:04:05.680
+<v Michael Ryan>Sure, sure. I, I remember distinctly coming out of that meeting and they were</v>
+
+00:04:06.390 --> 00:04:34.640
+<v Michael Ryan>the upper echelon. We're really excited about the story idea, but they were in our, in our scheme a little too overly excited because the weather line expansion was, I don't know, two weeks away, 3 weeks away from going to print. It wasn't long. And they said, well, start it now. And we said, well, you know, you kind of have it plotted out this way. And they said, no, no, start it now. We want the story to start with the expansion that's going to print in three weeks. And we went back and looked at those cards.</v>
+
+00:04:36.140 --> 00:04:49.310
+<v Mark Rosewater>Before 3 weeks because they are all the art hadn't been commissioned yet, but but it was late. It was late in the process like we were. A lot of the art had been commissioned and so we we sort of fitted in late in the process. That is true.</v>
+
+00:04:49.510 --> 00:05:06.210
+<v Michael Ryan>There was a serious retrofitting that went on saying, well, we're not going to get a whole lot of story into these cards, but we can get some. So where should we put it? And that presented us with a whole new situation, which was we had, we had Sisay as the captain of the weather like this flavor tax. And there,</v>
+
+00:05:06.730 --> 00:05:13.280
+<v Michael Ryan>there was material associated with that. And we said, well, we weren't quite ready for her. Now what do we do?</v>
+
+00:05:14.120 --> 00:05:44.550
+<v Mark Rosewater>Yeah, so, OK, so let's talk a little bit. So the weather light and Cisse, you and I did not create the flying ship weather light nor the character of Sisay, Correct. That was part it played a small role in the sorry, in The Mirage story. I believe that she transported one of the characters. I remember the story of The Mirage start. Anyway, they played a tiny role, but we like the idea of having a regular set of characters</v>
+
+00:05:44.630 --> 00:06:05.370
+<v Mark Rosewater>that we said we're gonna tell a story overtime. We want you to be able to relate to somebody. So we need a normal set of characters. And we thought that all flying ship might be a perfect setting. So we sort of took the weather light and Sissay, which what we didn't make. And then we added a lot to it. We we made the crew the crew. There was no named crew just wants to say.</v>
+
+00:06:06.450 --> 00:06:14.590
+<v Michael Ryan>What I distinctly recall talking about two was sitting in a meeting and saying with just the two of us and saying, what are the, are the archetypes here? We have,</v>
+
+00:06:14.950 --> 00:06:44.820
+<v Michael Ryan>we have the weather like which kind of like, you know, the Starship Enterprise is kind of like Battlestar Galactica. It's kind of we there are a lot of it's the Odyssey. There's all of these stories that have been around forever and ever never. What are the archetypes? What do people expect to see? What are the popular ones that people will be able to gravitate to? And let's remember in the, in the same context we have, we have multiple arenas in which to put specific kinds of characters. We need somebody to be, you know, for, for white magic and for black</v>
+
+00:06:44.900 --> 00:06:51.250
+<v Michael Ryan>I think and we, we got a lot of work to do to make sure we that everybody has somebody that they can link up with.</v>
+
+00:06:51.340 --> 00:07:03.870
+<v Mark Rosewater>And we wanted to do a whole bunch of different creature types. We wanted to show off the breadth of what magic could do. So we didn't want the crew to be just human, for example. We wanted, I mean obviously a decent number human, but we wanted some other characters beyond just humans.</v>
+
+00:07:04.890 --> 00:07:17.080
+<v Michael Ryan>Right, right. Which is how we ended up. I seem to recall that one of the very first characters that we came up with was the Minotaur Tahngarth. I remember him being really early in the process, however, squeezing really early in the process too.</v>
+
+00:07:17.450 --> 00:07:35.000
+<v Mark Rosewater>Yeah, I think we wanted we wanted a minotaur. We wanted a goblin. We said, well, what would the minotaur do and what would the goblin do? And the minotaur, I think the idea was we liked the idea of one of the archetypes is what's called proud warrior. We so Joseph Campbell wrote a book called In the Book.</v>
+
+00:07:36.080 --> 00:07:36.800
+<v Michael Ryan>Power of myth.</v>
+
+00:07:36.810 --> 00:07:47.650
+<v Mark Rosewater>Power of myth and he talks all about sort of there's certain story structures and so we took one of the structures which is the the epic hero right the.</v>
+
+00:07:48.040 --> 00:07:51.220
+<v Michael Ryan>Right. And his legacy and his history and.</v>
+
+00:07:52.400 --> 00:08:05.140
+<v Mark Rosewater>We use that as a structure and then we use a lot of all the characters we based on character archetypes. So Tangrowth was the proud warrior and you've seen the you've seen this character like the archetype is very</v>
+
+00:08:05.210 --> 00:08:13.260
+<v Mark Rosewater>popular, which is, is somebody that are war, but they're very proud and you know, they they have great care of what they do and they take their job very seriously.</v>
+
+00:08:13.420 --> 00:08:30.270
+<v Michael Ryan>And they're and they're very, very loyal Congress character was was loyal to to say had been first made with Sisay. So you know you've got that commitment, that devotion, and you know that if the new captain who will get to the new captain ever earns Tongari's loyalty, to have it forever.</v>
+
+00:08:32.350 --> 00:08:34.000
+<v Mark Rosewater>OK, so, and then Squee,</v>
+
+00:08:35.350 --> 00:09:06.130
+<v Mark Rosewater>we knew we want we knew we wanted a goblin. I think we said, look, it's gotta be Comic Relief. Like what? You know, like how we felt that you couldn't have a goblin be too serious because it wouldn't like the fun part of a goblins are funny. At least I I felt that the fun part was so funny. So we decided early on that screen was going to be like the cabin boy, like just the Comic Relief. And I named Squee after I had written a piece of flavor text for Relentless Assault, which was a someone had written the the first version was like a goblin childhood rhyme, but I didn't</v>
+
+00:09:06.200 --> 00:09:34.320
+<v Mark Rosewater>they get. So in the meeting, I rewrote it because they said, like, if you wanted, you have to change, you got to change it now because we got we have to be done with this. So it was like flogging Squeeze in a tree. See something? Flee, flee, flee or something. Anyway, yeah. So Flog and Squee I named Squee. Claire rhymed with tree. But I thought it was a funny name. And so when we were naming it, I said, let's name him Squee. And you were like, OK.</v>
+
+00:09:34.730 --> 00:09:36.260
+<v Michael Ryan>I also remember saying we should</v>
+
+00:09:36.330 --> 00:09:38.730
+<v Michael Ryan>this logger log at some point. Yeah, think we ever got back?</v>
+
+00:09:38.740 --> 00:09:44.560
+<v Mark Rosewater>To it. We never got back to flog. I like to think that flag would squeeze brother. And we never heard the story of Flog, so</v>
+
+00:09:45.990 --> 00:09:53.920
+<v Mark Rosewater>OK, so yeah, I think time, Garth and Right, Tahngarth and Squee were super early. Gerrard was also pretty early I think.</v>
+
+00:09:53.970 --> 00:09:55.280
+<v Michael Ryan>Gerard was early, yes.</v>
+
+00:09:55.470 --> 00:09:58.700
+<v Mark Rosewater>So tell us, where did Gerard come from?</v>
+
+00:09:58.770 --> 00:10:01.800
+<v Michael Ryan>Gerard. Gerard was easy. Gerard was.</v>
+
+00:10:03.220 --> 00:10:06.970
+<v Michael Ryan>I don't know if you remember the conversation, but I'm a huge Harrison Ford fan.</v>
+
+00:10:07.080 --> 00:10:08.310
+<v Mark Rosewater>I didn't know that.</v>
+
+00:10:08.380 --> 00:10:33.950
+<v Michael Ryan>Yeah, yeah, yeah. He's kind of, Gerard was sort of like Harrison Ford's Han Solo and Indiana Jones combined with Errol Flynn's characters from, you know, the old movies of the Seahawk or eventually to Robin Hood or Captain Blood. He was, he was a Swash buckler, but he had this, this flaw, this secret, this history that he had denied the that he now had to step up</v>
+
+00:10:34.020 --> 00:10:50.500
+<v Michael Ryan>more because people were looking to him. He couldn't go off and and be on solo anymore. He couldn't go off and say, I'm gonna do whatever I want now There were people looking to him saying you're the only one we can count on. You got to step up. You can't just be this swashbuckler anymore. And.</v>
+
+00:10:50.560 --> 00:11:04.260
+<v Mark Rosewater>The archetype he was is what's called the reluctant hero in the Justin Campbell stuff that we were following the person, the main story, the main character has a destiny, but at first they won't. They won't.</v>
+
+00:11:04.350 --> 00:11:05.820
+<v Mark Rosewater>Like they try to walk away from it.</v>
+
+00:11:07.100 --> 00:11:26.680
+<v Michael Ryan>And circumstances keep bringing them back until they finally feel the the pressure of moral responsibility to step into the role. And even then, they're periodically looking for ways to get out of it. Can I abandon this? But the people around them keep the pressure on to say, this is you. You must acknowledge who you are.</v>
+
+00:11:29.100 --> 00:11:43.720
+<v Mark Rosewater>Right. So, yeah, so Gerard was right. Kind of normally you see that kind of character, the the roguish kind of character as a secondary character. And we thought it was kind of cool to making the protagonist, which is something that we hadn't really seen in that, you know, like</v>
+
+00:11:44.650 --> 00:11:47.970
+<v Mark Rosewater>Han Solo is not the main character. Han Solo is kind of the the side.</v>
+
+00:11:47.980 --> 00:11:48.760
+<v Michael Ryan>Character Character.</v>
+
+00:11:48.770 --> 00:12:01.400
+<v Mark Rosewater>Right. Yeah. If we thought it was cool to put that person, we thought it was neat to take the rogue character and the the hero sort of in denial and put them together. We thought that was a cool combination.</v>
+
+00:12:01.630 --> 00:12:15.180
+<v Michael Ryan>Which gives an enormous amount of clout when you do that to your other characters who might be considered secondary, because they all have reactions to that, and suddenly they come to the forefront when you're reluctant, Hero says. I don't think I want to do this. But the other characters,</v>
+
+00:12:15.270 --> 00:12:27.040
+<v Michael Ryan>what's right, it should be done. You get that, use that immediate conflict. There's loyalty combined with the conflict of why aren't you doing what we expect you to do? It's it lends itself to great storytelling.</v>
+
+00:12:27.090 --> 00:12:32.080
+<v Mark Rosewater>So I OK, so I think the next tell me if I'm right, my member, the next character that we did was Hannah.</v>
+
+00:12:32.530 --> 00:12:33.100
+<v Michael Ryan>Hannah, that's.</v>
+
+00:12:33.110 --> 00:12:45.380
+<v Mark Rosewater>Right. So remember Michael and I were involved in the story in the early part. We would not be involved in the later part. So in our original story, Urza was not</v>
+
+00:12:45.450 --> 00:13:15.730
+<v Mark Rosewater>heard of the story as if it later become a big part of the story. So when we wanted to connect to the older story, and so we did that through Hannah. So we, we knew that the ship, we when we thought of the ship, we thought of stuff like Star Trek, like what are the roles you need on the ship? And we knew we needed somebody who was the mechanic. Basically we needed somebody that made the ship run. And I liked the idea of it being a female character. And I love the idea that since it was a magic ship, that this person would have training in magic.</v>
+
+00:13:16.030 --> 00:13:36.770
+<v Mark Rosewater>And so we the idea we came up with was that she was barren and Raines daughter Baron being sort of the right hand man of Urza. And that she trained at the Magilla Telaria, she trained at Tolarian Academy. But instead of wanting to be a wizard, she she got involved with artifacts and that that would be like a big disappointment to her dad.</v>
+
+00:13:37.690 --> 00:13:52.150
+<v Michael Ryan>Right, right and hit and her dad, if I remember correctly, feeling disappointed about the direction she had gone. They had a conflict that that was never acknowledged He then he didn't train somebody else. He trained another character. He.</v>
+
+00:13:52.160 --> 00:13:53.370
+<v Mark Rosewater>Trained. He trained.</v>
+
+00:13:54.930 --> 00:14:22.510
+<v Michael Ryan>Right. So the, so when we put ertai, who was our sort of apprentice mage, we put him on the ship as well. There's a new conflict there because Hannah knows about or TIE and her relationship with her father. Yeah. So, you know, because you're always looking for places where characters can either interact or conflict directly to get a more interesting story out of it. How they going to work this out? What is the connection here? And once you understand the connection, how's that going to impact the long term story?</v>
+
+00:14:22.820 --> 00:14:24.910
+<v Mark Rosewater>Yeah, and so the Hannah was our</v>
+
+00:14:24.980 --> 00:14:35.820
+<v Mark Rosewater>Hannah. And then ertai where are linked to the past because they tied Italian Academy. They had interesting relations between each other because one was Baron's actual child and one was kind of Barron's protege.</v>
+
+00:14:37.400 --> 00:14:45.220
+<v Mark Rosewater>And that, you know ertai, in some ways he had, he, he trained ertai because Hannah rejected, you know, sort of what he wanted to teach her.</v>
+
+00:14:46.420 --> 00:15:04.720
+<v Mark Rosewater>But the fact that she got really into magical objects meant that she made a lot of sense as our engineer, essentially our mechanic. And then I think we decided early on it was important to us to set up the story that Gerard was with the crew and then left</v>
+
+00:15:05.450 --> 00:15:06.220
+<v Mark Rosewater>and so.</v>
+
+00:15:06.230 --> 00:15:08.790
+<v Michael Ryan>We had known this day right? He didn't first made Once Upon a.</v>
+
+00:15:08.800 --> 00:15:25.240
+<v Mark Rosewater>Time right, right, right. And that was important that the reason when they come get him is not they have no idea who he is, but they he had been part of the crew. And so we created a relationship. We wanted a relationship for Gerard and ended up being Hannah because we wanted somebody who felt really abandoned when he left.</v>
+
+00:15:25.970 --> 00:15:42.490
+<v Mark Rosewater>And so there will be this interesting tension between them. But like they had a relationship, but he he had he when he left, he left for his own reasons, but she felt very abandoned when when he laughed. I thought there was once again, we were trying to make we wanted to tell a story for many years. So we wanted to make a lot of interesting relationships between the characters.</v>
+
+00:15:42.640 --> 00:15:47.410
+<v Michael Ryan>Right. And this is where you get into the things that Hannah know that</v>
+
+00:15:48.120 --> 00:16:20.170
+<v Michael Ryan>that Gerard didn't entirely. He knew that that that there was a pass, but there was this thing called the legacy, which was all these artifacts. Yeah. We were starting to come up with a story. Not just the characters now they interacted, but what they were doing. Why is this? They had been kidnapped. But this was all about this legacy, a bunch of artifacts that had to all be brought together to accomplish a greater goal. And we had to have a villain who was after it, which accounts for kidnapping. And Gerard had to had to own it, had to go get it, had to find the pieces. That creates A long-term quest.</v>
+
+00:16:20.650 --> 00:16:48.080
+<v Mark Rosewater>Right. Well, so, so the we made the villain. So Vollrath, the main villain, we made very early because in Joseph Campbell, your villain and your hero have to have a relationship. They're there. They're not just they're not just like strangers that just meet, that there's something they they tie together. And so one of the real common things to do is making them related. And so we had them be adopted brothers rather than Blood Brothers.</v>
+
+00:16:49.530 --> 00:17:12.120
+<v Michael Ryan>It's not, I like, it's interesting because I, when I first saw the Marvel Cinematic Universe coming out and there was a whole line between 4:00 and some of the other characters saying, this is your brother. And he and he said, you can't do that because he's my brother. And somebody said, yeah, this is what he did. And he says, well, he's adopted. And I thought, oh, that's kind of what we did. We had a guy named Sidar Kondo. I remember coming up.</v>
+
+00:17:12.130 --> 00:17:13.500
+<v Mark Rosewater>With our condo was.</v>
+
+00:17:13.950 --> 00:17:19.600
+<v Michael Ryan>And he had been sort of Gerard and and Vollrath, who was at that,</v>
+
+00:17:19.820 --> 00:17:33.910
+<v Michael Ryan>Yeah, rule, rule had raised both of them. And then they went in different directions. And so that was sort of our connection. There is that hero directly opposite from villain. And they know each other, so they know enough to act on each.</v>
+
+00:17:33.920 --> 00:17:50.110
+<v Mark Rosewater>Other yeah and part of this the story that we built in Gerard was he has a baby he's given to us at our condo with the along with the legacy and karma will get you in a second and said you need to protect him. You know, he's destined to do something important and evil forces will</v>
+
+00:17:50.180 --> 00:18:13.460
+<v Mark Rosewater>try to get him. So we're hiding him away with you. You need to raise him. And then Vool is jealous of said our condo's relationship with Gerard. Because Bull is the actual, you know, blood son of, of Condo, said our Condo. But Sharknado has this very creates this very strong bond with Gerard, and that's some of the sources of the conflict between the two of them.</v>
+
+00:18:14.170 --> 00:18:14.520
+<v Michael Ryan>Right</v>
+
+00:18:16.100 --> 00:18:17.460
+<v Michael Ryan>prices 2 carne.</v>
+
+00:18:17.690 --> 00:18:18.080
+<v Mark Rosewater>Carne.</v>
+
+00:18:18.090 --> 00:18:23.340
+<v Michael Ryan>Yes, of the legacy, yeah, let's talk about Cardi. Gather has really gained momentum over the years.</v>
+
+00:18:23.390 --> 00:18:46.440
+<v Mark Rosewater>Yes, yes, it's funny. Cartoon Squeeze are the 2 crew members that are still still in the game. They have you haven't died or whatever. So Karen, I wanted, I really, really wanted an artifact creature. And I think I said Gollum, I think I, I think we, you and I talked, we said we want artifact creature and I think we decided a golem made a lot of sense. Oh, and so the archetype</v>
+
+00:18:46.530 --> 00:19:15.000
+<v Mark Rosewater>wanted for him, there's an archetype known as what's the name of the archetype? It is the gentle giant. And the idea is it's a character that's the most powerful character, but they're the the sweetest, kindest sort of character that while they seem really gruff, they're actually very kind. And we came up with this interesting story for Karn that he had accidentally killed somebody and he had vowed a life of pacifism. They have a passive.</v>
+
+00:19:15.500 --> 00:19:16.760
+<v Michael Ryan>And at the time he</v>
+
+00:19:16.940 --> 00:19:39.480
+<v Michael Ryan>he killed a human being, he was protecting Gerard, yes. So that we end up with an interesting relationship between the two of them. And so when he rejoins Gerard on the weather light, he comes with this passivity, but this ability to be very, very powerful if he would set aside that passivity, which is not willing to do.</v>
+
+00:19:40.700 --> 00:19:50.240
+<v Mark Rosewater>And so one of the things that happens in the story is Vool is jealous of Gerard. And so Vool sets up</v>
+
+00:19:52.060 --> 00:20:20.750
+<v Mark Rosewater>these criminals come and rob and steal Gerard of all the legacy, including Karn. And that is all orchestrated. The directors know at the time, but was orchestrated by Vol and Karen and all the legacy get taken away. And the reason that's important is Sissay gets enlisted to go track down all the legacy that that is Sissy's actual like major job. That's what the Weather Light is doing is it's trying to find all the pieces of the legacy and it spends years doing that.</v>
+
+00:20:22.930 --> 00:20:26.620
+<v Mark Rosewater>So here's the question for you. Do you remember where Karn got his name? Because you came up with it?</v>
+
+00:20:27.960 --> 00:20:29.440
+<v Michael Ryan>Where did Carmen get his name?</v>
+
+00:20:30.750 --> 00:20:46.990
+<v Michael Ryan>No, I don't remember. I do remember which should be passed hand. I just want to mention yeah, Hannah. Hannah was named. We dropped the H off the I don't remember why, but Hannah was named after he D character that my then</v>
+
+00:20:47.690 --> 00:21:00.600
+<v Michael Ryan>wife was playing, as did Salinia later on. Yeah, an Angel also named for DND character that that melody was playing at the time. I don't remember where Carmen's name came.</v>
+
+00:21:00.610 --> 00:21:03.560
+<v Mark Rosewater>From it came from the word carne Cairn.</v>
+
+00:21:03.610 --> 00:21:07.250
+<v Michael Ryan>Ohh, right, right now I remember.</v>
+
+00:21:07.310 --> 00:21:08.560
+<v Mark Rosewater>So that is so</v>
+
+00:21:09.520 --> 00:21:11.850
+<v Mark Rosewater>is a bunch of rocks. That's like.</v>
+
+00:21:13.060 --> 00:21:13.910
+<v Michael Ryan>A funeral.</v>
+
+00:21:13.920 --> 00:21:27.750
+<v Mark Rosewater>Yeah, like a, it's a, it's a, it's an in memory of something. And because he was Karn was made out of silver, made a rock, but I guess it was silver. But anyway, so we we did a riff on that, on that word.</v>
+
+00:21:29.360 --> 00:21:37.170
+<v Mark Rosewater>I don't remember where all the names came from. I remember Karen. I remember like Tom Garth. I have no idea where time Garth came or Gerard came from.</v>
+
+00:21:38.890 --> 00:21:47.840
+<v Michael Ryan>Gerard. Gerard came from something that I had read someplace like a sci-fi book somewhere years and years ago, but I don't remember very many.</v>
+
+00:21:49.300 --> 00:21:56.260
+<v Michael Ryan>I mean, there's a few that I know where they came from. There were some characters later on that were references to, Oh yeah, your mom and my parents.</v>
+
+00:21:56.270 --> 00:21:57.230
+<v Mark Rosewater>Yeah, yeah, true.</v>
+
+00:21:57.420 --> 00:22:04.630
+<v Michael Ryan>But some of the some of the early ones I don't remember well. I remember talking about Crovax at great lengths because</v>
+
+00:22:05.660 --> 00:22:19.950
+<v Michael Ryan>you know the V fab and the X value, you know, you know, it's the Vollrath has that hard V sound, right? the V and the X is hard sound. And we wanted Crovax to be to seem simultaneously heroic and villainous.</v>
+
+00:22:20.590 --> 00:22:50.980
+<v Mark Rosewater>Yeah, So what? So Crovax came about because we wanted a vampire on the crew. We so we wanted all the colors to get represented. We needed someone from black. So for example, Gerard was kind of white, red tying, Garf was red, Hannah was white blue Karen was an artifact, her tight was blue. We needed black. And we loved the idea of having a vampire on board. But we like, it's fun like, well, no one's going to just let a vampire be on board. So we like, well, he won't start a vampire and it's part of the story</v>
+
+00:22:51.090 --> 00:22:56.730
+<v Mark Rosewater>will make him a vampire. So, but by the time he becomes a vampire, they're not going to throw him off the boat or anything.</v>
+
+00:22:56.910 --> 00:23:10.200
+<v Michael Ryan>Right. And he had joined them. And I mentioned that Angel Sweetie a little while ago. Selenia was in Wrath, was on the plane of Wrath, and that was his strongest motivation. His family had been protected by Selenia</v>
+
+00:23:11.490 --> 00:23:14.800
+<v Michael Ryan>and dumped his whole family and so he wanted to go</v>
+
+00:23:15.470 --> 00:23:18.230
+<v Michael Ryan>and find this Angel and bring her back.</v>
+
+00:23:18.360 --> 00:23:19.750
+<v Mark Rosewater>He was in love with her, right?</v>
+
+00:23:19.840 --> 00:23:21.330
+<v Michael Ryan>Yeah, he loved her, yes. And he?</v>
+
+00:23:21.510 --> 00:23:23.400
+<v Mark Rosewater>Yeah, there's a cursed artifact.</v>
+
+00:23:23.410 --> 00:23:24.030
+<v Michael Ryan>Himself.</v>
+
+00:23:24.090 --> 00:23:40.430
+<v Mark Rosewater>There's a cursed artifact that produced Selena and he fell in love with her, but that was part of the curse, I believe. And he he let her go and then she laughed like he, he freed her because he loved her and then she just laughed. But she had gone to Wrath and so</v>
+
+00:23:41.700 --> 00:23:54.630
+<v Mark Rosewater>start, which we'll get to in a second, knew they were in Wrath but only Crovax knew how to get to Wrath which was why they needed Crovax to help and that was through his bond with Celina I believe is how he knew were Wrath was or how.</v>
+
+00:23:54.640 --> 00:23:58.560
+<v Michael Ryan>To get since you mentioned Stark, let's talk about Stark.</v>
+
+00:23:58.840 --> 00:24:11.820
+<v Mark Rosewater>OK, so we knew since they got kidnapped, we needed somehow to how did they know who kidnapped her? And so we decided that somebody who worked for Volrath would have reasons to comment,</v>
+
+00:24:11.890 --> 00:24:12.500
+<v Mark Rosewater>ask for help.</v>
+
+00:24:13.220 --> 00:24:19.540
+<v Mark Rosewater>And the help was that Volrath had not only kidnapped this A but had taken Starks daughter Takara.</v>
+
+00:24:20.300 --> 00:24:38.060
+<v Mark Rosewater>Right. And so the reason Star comes to them is he's like, I'll help you get your person if you help me get mine. I need to rescue my daughter. But Stark is really untrustful. We like the idea of having somebody you couldn't trust. That was, you know, like they needed him, but they he wasn't something you really could trust. We thought that was a new character.</v>
+
+00:24:38.910 --> 00:24:44.640
+<v Michael Ryan>And I, I remember thinking at the time about Stark as if he were,</v>
+
+00:24:45.340 --> 00:25:04.290
+<v Michael Ryan>um, the sort of Kaiser Soze character is if he knew all kinds of things and wouldn't tell anybody and doled it out a little bit at a time to get what he wanted to, to advance that he was very duplicitous. He didn't want to ever turn your back on him, but they needed there.</v>
+
+00:25:04.580 --> 00:25:08.080
+<v Mark Rosewater>We like the idea of a character they didn't trust. We thought that was a neat a neat character.</v>
+
+00:25:09.430 --> 00:25:11.910
+<v Mark Rosewater>Yeah. OK. How about? OK, so.</v>
+
+00:25:11.920 --> 00:25:14.470
+<v Michael Ryan>I I happen to know where his name came from by the way.</v>
+
+00:25:14.480 --> 00:25:15.080
+<v Mark Rosewater>Where star comes.</v>
+
+00:25:15.090 --> 00:25:17.640
+<v Michael Ryan>From I had read about</v>
+
+00:25:18.700 --> 00:25:47.360
+<v Michael Ryan>Charles Starkweather, he was a serial killer and I thought the name Stark was such a good name. Stark weather seemed a little too much that that there's only one stock weather that anybody would recognize thought Stark Stark is harsh name. It's got that hard K sound in it and it you know, it's a word unto itself if you take the E off of it. And I thought that's a good name. That's a really good thing. We should do some and then this character as we were developing, as we're developing and seemed to fit perfectly with that kind of name.</v>
+
+00:25:48.640 --> 00:26:15.710
+<v Mark Rosewater>OK, next Miri. So I talked about how we had white, we had blue, we had red, we had black, but we had green, no green. We needed a green character. So Mary came about because we wanted a character which was Gerard's friend, best friend. And I'd like, I don't remember. I like the like the idea that was a female character, but there was no relation. There was no, they were just friends. There was no nothing romantic about them at all. They were just friends</v>
+
+00:26:17.160 --> 00:26:19.640
+<v Mark Rosewater>under another character, Multani.</v>
+
+00:26:19.990 --> 00:26:23.140
+<v Michael Ryan>Multani and and that was their background that they knew each.</v>
+
+00:26:23.150 --> 00:26:26.040
+<v Mark Rosewater>Other well and it was them in Rofellos trained.</v>
+
+00:26:26.550 --> 00:26:48.020
+<v Michael Ryan>Right, right. Yeah. It gave. It gave a character to whom Gerard could both air his personal fears or his worries about what was going on and who could offer criticism of him that could be out in the open to say, you know, somebody who didn't wasn't beholden to him because he was, you know,</v>
+
+00:26:48.090 --> 00:27:06.640
+<v Michael Ryan>the captain of the ship who could say, yeah, you're the captain and you're also a jerk. Stop doing this. So we needed a some an offset, somebody who could course correct the character without having to do in front of the whole crew so he could maintain his his persona of leadership. And Miri was blunt. She's very blunt.</v>
+
+00:27:07.700 --> 00:27:18.210
+<v Mark Rosewater>And we made her, we made her a cat warrior because I think Mirage had a bunch of cat warriors and we thought they were cool and we just wanted some more non humans. So I like the idea that Miri</v>
+
+00:27:18.280 --> 00:27:34.140
+<v Mark Rosewater>was was, yeah, not human, was a cat. So she was, by the way, Mary was designed to be a really, really good fighter. And then weirdly in the story, the few times you saw her in the early story, she like, she got beat up and like that. And then anyway, so</v>
+
+00:27:35.860 --> 00:28:07.490
+<v Mark Rosewater>that the marriage story is a sad one in the larger picture, but yeah, it's serious. The other crew member we haven't talked about yet is Orem Orem. So we we really have this model of thinking of it like, like, like Star Trek or like that kind of show. And one of things we realized is we needed a doctor. That was one thing they always had always a doctor. And so, well, who better to be our doctor than us? Samite healer. We felt like, like what? What was more applicable for magic than a samite healer? And so she was designed as a more minor character,</v>
+
+00:28:07.630 --> 00:28:12.440
+<v Mark Rosewater>um, and then she ended up ended up having a much bigger role than we had originally intended for her.</v>
+
+00:28:13.110 --> 00:28:25.520
+<v Michael Ryan>And, and if I hear correctly, she, she had a bit of background. She was connected to Hannah, she was educated in the same university as Hannah. They they sort of had a passing acquaintance with one another.</v>
+
+00:28:27.630 --> 00:28:28.870
+<v Mark Rosewater>Yeah, I think they were friends.</v>
+
+00:28:28.880 --> 00:28:29.970
+<v Michael Ryan>Right, I know somebody.</v>
+
+00:28:30.040 --> 00:28:34.710
+<v Mark Rosewater>Hannah brought Orma board? Yes I believe that's correct. Remember where Orim got got her name?</v>
+
+00:28:35.080 --> 00:28:36.550
+<v Michael Ryan>No idea, no recollection at.</v>
+
+00:28:36.560 --> 00:28:57.210
+<v Mark Rosewater>All so Orem was originally O RAM, which is just Morrow backwards backwards because she's a minor character. We just gave her like a filler name and then we just said it enough times. They sort of grew on us and then we changed it to I am just so it would be a little easier to pronounce because AM there's like is it AM or arm or, you know, so we changed. So we changed it.</v>
+
+00:28:57.280 --> 00:28:59.870
+<v Mark Rosewater>I am, but that's where I got got got her name.</v>
+
+00:29:01.690 --> 00:29:03.580
+<v Mark Rosewater>OK, so let's see we're.</v>
+
+00:29:04.740 --> 00:29:07.630
+<v Michael Ryan>Villain at that time too. Outside of Volrath, we had a</v>
+
+00:29:08.370 --> 00:29:10.280
+<v Michael Ryan>what was what was miraculous.</v>
+
+00:29:10.290 --> 00:29:23.870
+<v Mark Rosewater>Miraculous what we needed a villain in the story in the Weatherlight story so that we we like the idea that Gerard had a safe start from somebody that Stark was just constantly getting himself in trouble. But Maraxus, I think was a one in like</v>
+
+00:29:24.640 --> 00:29:45.730
+<v Mark Rosewater>I think we took a character already in the weather, like we took a character already in the weather like story and then made made that character relevant. Like we took a card and said, Ohh, well, we'll make this character relevant. And then because that character it was based on how big the creature was around it. So like Gerard had send everybody away to be able to beat him, I think was the the the story.</v>
+
+00:29:45.740 --> 00:29:46.250
+<v Michael Ryan>Beat.</v>
+
+00:29:48.040 --> 00:29:49.130
+<v Mark Rosewater>Ohh, another.</v>
+
+00:29:49.200 --> 00:29:50.110
+<v Michael Ryan>OK, go ahead, go ahead.</v>
+
+00:29:50.650 --> 00:29:55.850
+<v Mark Rosewater>Another important character? Rafael's. Well, Rafael's SO</v>
+
+00:29:57.080 --> 00:30:27.460
+<v Mark Rosewater>merry and Gerard and Rafaella study under Multani Multani. So we wanted a what they called mentor character, another part of the of the Joseph Joseph Campbell and I really wanted to get a Morrow into the story. So we ended up making Multani, which was a Maro sorcerer, be that sort of the Yoda, you know, of story and he trained them. And the reason that that was important was the three of them joined the weather light and then Raphael was gets killed</v>
+
+00:30:27.530 --> 00:30:32.050
+<v Mark Rosewater>by, I think Barack this and Maractus by one of the,</v>
+
+00:30:32.860 --> 00:30:41.590
+<v Mark Rosewater>I'm sorry, uh, one of the, from from where Crovax is from a gallop, Morton, Fenn, Galbraith, one of them, one of them kills were fellows.</v>
+
+00:30:41.600 --> 00:30:42.320
+<v Michael Ryan>Right, right, right.</v>
+
+00:30:42.380 --> 00:31:03.030
+<v Mark Rosewater>And it's the death of Rofellos that makes Gerard and Miri leave the ship because when the story starts, they're not on the ship. And we needed a reason that they left. And Rafael us we we had realized after we had made the initial crew that we didn't, we hadn't made an elf. And I really wanted a Lanta where elf. And so we ended up making Rofellos Orlando where elf. And we made Celine your Angel.</v>
+
+00:31:03.350 --> 00:31:08.090
+<v Mark Rosewater>We made the crew like, wait, there's no elf, no Angel. And then we added them in so the story would have an elephant, an Angel.</v>
+
+00:31:10.440 --> 00:31:27.430
+<v Michael Ryan>See, now under normal circumstances, there probably wouldn't be this wide of a variety, but you have to bear in mind, everybody, that we were writing a story for Magic: The Gathering, and there are archetypes within Magic that had to be incorporated to fit the archetypes of the story too. We didn't want anybody to feel left out.</v>
+
+00:31:27.810 --> 00:31:34.690
+<v Mark Rosewater>All the colors and yeah, and we were trying to make something that would feel very magically. We wanted to get as many races as we could. And</v>
+
+00:31:36.120 --> 00:31:56.070
+<v Mark Rosewater>so anyway, I got we got to wrap up because I'm I'm almost to work, but so yeah, manage to my dad. So anyway, I definitely will invite you back to some future time. Michael. We got we got the major crew, but there's all sorts of characters we didn't talk about and we didn't we didn't even get to the story itself. We spent most time with the characters.</v>
+
+00:31:56.420 --> 00:31:59.750
+<v Michael Ryan>Story to be told so let you know. Yeah, I'd love to come back.</v>
+
+00:31:59.840 --> 00:32:06.410
+<v Mark Rosewater>OK, So I will definitely invite you back. So we have to wrap up for now because I am trying to keep my podcast to roughly how long it takes to drive to work.</v>
+
+00:32:06.510 --> 00:32:27.670
+<v Mark Rosewater>So thank you Michael so much. It was great having you here and I definitely want to have you back on. And we'll talk more all about the Weather Light saga. So anyway, I'm in my den. So we all know that means this is the end of my drive to work, drive to work. So instead of talking Magic with Michael, it's time for me to be making Magic. So I'll see you guys next time. Bye bye.</v>

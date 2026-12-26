@@ -1,0 +1,577 @@
+WEBVTT
+
+00:00:00.960 --> 00:00:17.400
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so I've been doing this thing where I've been sitting down with different designers and talking about sets that we made. So today I have Ethan Fleischer talking about Kaldheim.</v>
+
+00:00:18.250 --> 00:00:19.410
+<v Ethan Fleischer>Thanks for having me, Mark.</v>
+
+00:00:20.170 --> 00:00:25.170
+<v Mark Rosewater>So I'm excited. Kaldheim was a fun set, so let's go back to the very beginning.</v>
+
+00:00:26.070 --> 00:00:38.140
+<v Mark Rosewater>Um, so here's a little bit of trivia here that you and I know, but the audience doesn't know. Originally I was gonna leave Kaldheim because originally Kaldheim was gonna be where Zendikar Rising came out, was going the full set</v>
+
+00:00:39.530 --> 00:00:40.030
+<v Mark Rosewater>and.</v>
+
+00:00:40.170 --> 00:00:45.470
+<v Ethan Fleischer>This time you were the only person leading fall sets because you are magic head designer.</v>
+
+00:00:47.090 --> 00:01:10.670
+<v Mark Rosewater>Usually they have me leave the faucets. That's traditionally how I've done it, but I don't always, but often I do. But anyway, then they moved it. They moved it to be to coming out the next set. And so I I couldn't do it because I was doing the fall set. So I was doing Zeneca Rising. So I tagged you. So let's talk a little bit about you because you were very eager to do this. So let's talk about you and your</v>
+
+00:01:11.620 --> 00:01:13.670
+<v Mark Rosewater>your desire to do the to do the set.</v>
+
+00:01:14.370 --> 00:01:35.490
+<v Ethan Fleischer>Yeah, I I just love top down sets and culturally inspired sets. I've, I've worked on all of the thorough sets that we've made and digging into a Viking and Norse mythology steam set was very exciting to me. There's lots of fun stories, lots of cool monsters, and lots of</v>
+
+00:01:36.530 --> 00:01:38.970
+<v Ethan Fleischer>interesting history to dig into there.</v>
+
+00:01:40.030 --> 00:01:52.040
+<v Mark Rosewater>So where did you start? So OK, we're we're you're, you're, you've been tasked with doing, you know, find because we've been talking about doing this set forever in the North that like literally for 20 years we talked about doing the set. So finally, finally, we're doing it.</v>
+
+00:01:53.370 --> 00:02:10.920
+<v Ethan Fleischer>Well, I am. I'm started by thinking about similar things that we've done in the past. We did Theros, which I mentioned, which is the Greek mythology theme set, and we did Amonkhet, which was an Egyptian theme set that was focused much more on historical Egypt than it was on Egyptian mythology</v>
+
+00:02:12.150 --> 00:02:41.740
+<v Ethan Fleischer>because Egyptian mythology isn't terribly well known. I felt like Viking stuff nor stuff was kind of right in the middle there where like the mythology is pretty well known but not quite as well known as Greek mythology. And the historical stuff is also actually quite recognizable in popular. There have been lots of Viking themed TV shows and books and other kinds of media over the years that have nothing to do with mythology but are nevertheless very popular and recognizable. So my thinking</v>
+
+00:02:41.810 --> 00:02:50.480
+<v Ethan Fleischer>was let's just do both. Let's get historical Vikings and Norse mythology and put it all together into one setting.</v>
+
+00:02:52.560 --> 00:02:56.200
+<v Mark Rosewater>So what what? What was the first piece that sort of came together in making this at?</v>
+
+00:02:58.110 --> 00:03:13.860
+<v Ethan Fleischer>Um, the first piece I think was the idea that we should have different Viking clans that had different specialties. Like how do, how does each color of magic map onto the concept of a Viking?</v>
+
+00:03:15.240 --> 00:03:28.880
+<v Ethan Fleischer>And so we, we kind of thought about like, ohh, Vikings are explorers, Vikings are Raiders, Vikings have a, you know, religious history. And there are sort of different, different angles that we could approach it from.</v>
+
+00:03:29.720 --> 00:03:59.570
+<v Ethan Fleischer>But pretty quickly we we hit on this very exciting concept that comes from their mythology and their cosmology, which is the idea of the 9 realms of the universe, right? They have 9 worlds. One of them is Middenheim, which is Earth where humans live. But there are all these other realms where different kinds of elves live and the gods live and dwarves live.</v>
+
+00:04:00.470 --> 00:04:01.230
+<v Ethan Fleischer>And so</v>
+
+00:04:02.190 --> 00:04:13.300
+<v Ethan Fleischer>as we continue to work on the Senate, we're like, ohh, man, it would be really cool if we could find a way to incorporate this idea of of multiple worlds into this setting.</v>
+
+00:04:14.950 --> 00:04:17.160
+<v Mark Rosewater>So let's talk a little bit about that. So.</v>
+
+00:04:18.160 --> 00:04:22.360
+<v Mark Rosewater>So I believe early on we were talking 5 worlds, right?</v>
+
+00:04:25.360 --> 00:04:54.010
+<v Ethan Fleischer>I mean, we, we discussed various things. I think we landed on 10 worlds pretty quickly because there were more races, I think, I think we wanted a world for a race for each world. And when we started adding up all the races that we wanted to show, that felt very distinctively Norse. There were more than five, there were fewer than 10. So we did have to stretch for a few of them. Like we have a world of shapeshifters in Kaldheim. And the reason, of course, that we went to 10 instead of 9</v>
+
+00:04:54.110 --> 00:05:24.080
+<v Ethan Fleischer>is because Magic really loves multiples of five. So things that, you know, 10 of things, five of things, 15 of things. Because we can kind of when we're building the set, we can put what we call cycles in where we have a whole bunch of cards that are very similar to each other but differ on one axis. And we can use those to kind of compare similar elements that belong to different factions or things like that, or in this case live on different.</v>
+
+00:05:26.790 --> 00:05:32.350
+<v Mark Rosewater>So I, yeah, I know we like the idea early on of so by the way,</v>
+
+00:05:33.090 --> 00:05:51.300
+<v Mark Rosewater>Ethan ran the team. I was on the design, he Ethan ran the team, I was on the team. We talked a lot about, right. Once we had the idea of the different worlds, we liked the idea of each world having sort of iconic creature and then and then also like we were, we were matching them up to the existing ones sort of as we could.</v>
+
+00:05:52.400 --> 00:06:15.700
+<v Ethan Fleischer>Right. I remember there was a while when we were like, ohh, we'll only show a few of the world's, but we'll, you know, refer to some of the other ones because, you know, I was, we were all a little concerned the the world building team and the design team. We were also concerned about giving the world building team too much to build out when they were making the</v>
+
+00:06:16.330 --> 00:06:24.330
+<v Ethan Fleischer>doing the concept push. But eventually, you know, we ran it up the chain and got permission to sort of</v>
+
+00:06:25.350 --> 00:06:43.890
+<v Ethan Fleischer>put more resources into the concept push than we normally would have. And so call times world guide is much larger than I think any other world guide except for Dominaria's. And so we we did a huge amount of world building there. So there's plenty left to see if we ever go back to Kaldheim.</v>
+
+00:06:44.880 --> 00:06:51.010
+<v Mark Rosewater>OK, So what was the first mechanic? So so the the world existed first. What was the first mechanic you remember being in this set?</v>
+
+00:06:51.340 --> 00:07:15.310
+<v Ethan Fleischer>Ohh, gosh, I knew sagas were going to be here before we even started. So day zero, I thought, oh, we have to have sagas. That was the mechanic that we designed for Dominaria. But it the name of the mechanic saga is from Old Norse. It's an Old Norse word. And so it was like, it would be criminally negligent not to put sagas in this set. And they play really well.</v>
+
+00:07:15.380 --> 00:07:34.240
+<v Ethan Fleischer>They're hard to design. But so the the twist we did on sagas this time was to do multicolor sagas, which are a little easier to design because you can kind of get some effects from each color. And so it makes it easier to get a card that plays fun and tells a story well.</v>
+
+00:07:34.390 --> 00:07:41.900
+<v Mark Rosewater>And it also played into our world, right, that one of the cool things about dividing your set into 10 worlds is, ohh, the saga is you can do 10 sagas, right?</v>
+
+00:07:41.950 --> 00:07:45.780
+<v Ethan Fleischer>Right. The way we the way we structured the set is that we focused each world</v>
+
+00:07:45.850 --> 00:08:05.890
+<v Ethan Fleischer>into two colors. So it's kind of like a Ravnica set where there are all these two color things that you know, can represent denizens or stories or spells from different worlds. And I don't think the final product had in exactly 1 for one correspondence between worlds and sagas.</v>
+
+00:08:05.980 --> 00:08:09.850
+<v Mark Rosewater>It didn't. I think they they, they cheated a little bit, but yeah, yeah.</v>
+
+00:08:10.040 --> 00:08:15.650
+<v Ethan Fleischer>It's not not all the not all the cycles that we built in initially made it all the way through, which is</v>
+
+00:08:15.870 --> 00:08:27.120
+<v Ethan Fleischer>not uncommon. And part of that is just because sagas are super difficult to design and they require a lot of iteration, so not all constraints can always.</v>
+
+00:08:27.130 --> 00:08:30.280
+<v Mark Rosewater>Be met. OK. So signals weren't in super early?</v>
+
+00:08:31.610 --> 00:08:32.590
+<v Ethan Fleischer>Absolutely.</v>
+
+00:08:32.650 --> 00:08:35.400
+<v Mark Rosewater>I mean, I know that the tribal component came very early, right?</v>
+
+00:08:36.300 --> 00:08:45.050
+<v Ethan Fleischer>Yeah, I thought that this was a great opportunity to give Tribal fans some love, just because there are so many</v>
+
+00:08:46.350 --> 00:08:55.480
+<v Ethan Fleischer>creature types that just feel very resonant with with Norse mythology. You've got your elves, you've got your dwarves, you've got your trolls,</v>
+
+00:08:57.230 --> 00:09:23.860
+<v Ethan Fleischer>gods. And so it seemed like a natural place to deploy not only more of the tribal archetypes that we build into sets for limited, but also just some tools that players could use for any tribal tech. There's a lot of cards that allow you to choose a creature type and then give give that creature type of bonus. And also of course we have some change links in the set which are all creature types.</v>
+
+00:09:24.030 --> 00:09:26.200
+<v Mark Rosewater>So one of the things I remember, this is a</v>
+
+00:09:26.280 --> 00:09:52.600
+<v Mark Rosewater>it was very early in in vision, I believe. So we tend to do this exercise in top down sats where we just write down what would the audience expect of a blossom, you know, OK, what would they expect? And so we made a giant list of what we thought people would expect. And there were just a lot of creature types in it that I remember. One of our takeaways is, Oh, well, maybe this that wants to have a trial component because when you write it up on the wall, like how do you not have, you know, dwarves and elves and all of this stuff?</v>
+
+00:09:52.820 --> 00:09:58.470
+<v Ethan Fleischer>Absolutely. Another thing that we knew going into this set was that we were going to have modal double faced</v>
+
+00:09:58.540 --> 00:10:09.120
+<v Ethan Fleischer>cards. You had set up a a directive that OK, the sets this year are all going to have modal double faced cards. And this was a thing that</v>
+
+00:10:10.610 --> 00:10:26.480
+<v Ethan Fleischer>originally we had planned for Strixhaven. Yeah. It was like, OK, Strixhaven, we're gonna build a world based on these modal double faced cards. And that was Strixhaven. And then we thought, well, let's not just let's, let's, let's let the let the rest of the year</v>
+
+00:10:27.100 --> 00:10:57.880
+<v Ethan Fleischer>use these cards and let the different sets use them in their own way. So we found some different ways for each set to use modal double face cards the way we, you know, so for, for Zendikar rising, it was cards that were a land on one side and something on the other side. And then for called Heim the we had, we continued the the one rare dual land cycle, but all of the other modal double faced cards and called Heim were a God on one side</v>
+
+00:10:57.990 --> 00:11:04.760
+<v Ethan Fleischer>and something associated with that God on the other. So you got the God of Thunder on one side and his hammer on the other side, right?</v>
+
+00:11:05.310 --> 00:11:10.730
+<v Mark Rosewater>Yeah, it's here's my memory of the story. We had a meeting where we were talking about how to do the gods</v>
+
+00:11:11.430 --> 00:11:25.120
+<v Mark Rosewater>and we were talking about Thor and like we have to have Thor and we have to have Thors hammer something in our version of it. And it was like what if they were on the same card? They have been very. We were very enamored by that idea.</v>
+
+00:11:25.240 --> 00:11:41.150
+<v Ethan Fleischer>Yeah, because gods are, you know, along with sagas, gods are other hard thing to design. You know, we've we've done God's a few times and they've always been very challenging to get the mechanics right. One of the challenges associated with them is that gods are immortal</v>
+
+00:11:41.380 --> 00:11:54.140
+<v Ethan Fleischer>most mythologies, and so we always have to put some mechanic on them that makes them very hard to destroy, which can be challenging for the play design team to get everything balanced. Fortunately,</v>
+
+00:11:56.250 --> 00:12:19.440
+<v Ethan Fleischer>Norse mythology has the Ragnarok prophecy in which all the gods get killed. It's part of the story, it's Canon, these gods are gonna die. So we didn't have to worry about it anymore. Mortality mechanic. And then we just found there were so many gods that had some iconic item or creature or or other thing that that felt associated with them strongly. They had this sort of</v>
+
+00:12:20.330 --> 00:12:26.380
+<v Ethan Fleischer>special item or, you know, Odins Raven or the Rainbow Bridge. And so</v>
+
+00:12:27.630 --> 00:12:29.700
+<v Ethan Fleischer>we kind of combine those two things together.</v>
+
+00:12:30.550 --> 00:12:38.750
+<v Ethan Fleischer>Having these modal double faced cards on the other side of Legends was great for two reasons. One in Standard</v>
+
+00:12:39.480 --> 00:13:09.170
+<v Ethan Fleischer>legendary creatures can be a little challenging, right? You don't want to have four of a legendary creature in your deck always because sometimes it gets stuck in your hand. You have one on the battlefield and here it is stuck. Well, for these ones, you can just cast the other side and we design the cards such that the front and the back would kind of combo with each other if they were on the battlefield on the same time. And then for commander, these gods gave players an exciting opportunity. Like guess what, you're</v>
+
+00:13:09.460 --> 00:13:22.610
+<v Ethan Fleischer>commander can be Thors Hammer. This time you can cast it as Thors hammer and you can build your deck in such a way that having an equipment be your commander is the way you build your deck. So it was really, it was really nice</v>
+
+00:13:23.920 --> 00:13:26.600
+<v Ethan Fleischer>base combination of things for different formats.</v>
+
+00:13:28.510 --> 00:13:46.350
+<v Mark Rosewater>Yeah, I mean the it's funny that that one meeting where we talked about like the idea of Thor and Thor's hammer, I think like half of the gods got me. I mean, not the final design of them, but just like the front is owed in the back is his Ravens. Like that meeting. I think half of our designs, the concept came from that one meeting.</v>
+
+00:13:46.670 --> 00:13:59.280
+<v Ethan Fleischer>Yeah, we just had a we just made a list of the Norse gods and then wrote the thing next to them. I think we also, there was a while when we were like thinking that the gods were going to, instead of their portfolio being</v>
+
+00:13:59.550 --> 00:14:20.300
+<v Ethan Fleischer>quite so aligned to the Norse thing, it was like going to be about a character trait or something. We ended up abandoning that line by the end. But yeah, we we did. We just made a chart of all the characters and all of the things that would be on the other side. And yeah, almost all of them made it to the the finish line, I would say.</v>
+
+00:14:20.760 --> 00:14:26.070
+<v Mark Rosewater>Yeah, I remember when we came up there at the meeting, we came up the idea of being on the back of Loki.</v>
+
+00:14:26.200 --> 00:14:29.920
+<v Ethan Fleischer>Right. It was super fun because Loki's always disguising</v>
+
+00:14:29.990 --> 00:14:33.440
+<v Ethan Fleischer>himself as different things, and Loki and Tibble have this sort of</v>
+
+00:14:34.410 --> 00:15:04.760
+<v Ethan Fleischer>very similar personality where they just can't help themselves. They just have to be a jerk. They just have to stab somebody or they just have to do some awful thing. It's just in their nature. And so finding a way to make Tibble into our Loki was super fun. I think originally he was going to disguise him. Temple was going to disguise himself as somebody who's very much his opposite, like some really nice God who helps people or something. But in the end, it was it was a little more thematically</v>
+
+00:15:04.830 --> 00:15:09.540
+<v Ethan Fleischer>cohesive to have him disguise himself as the Loki analog of called time.</v>
+
+00:15:10.890 --> 00:15:17.380
+<v Mark Rosewater>OK, so Next up let's talk. I think the next mechanic, tell me if I'm wrong. I think next mechanic was Fertel that we made.</v>
+
+00:15:18.140 --> 00:15:18.550
+<v Ethan Fleischer>Yeah,</v>
+
+00:15:19.550 --> 00:15:20.880
+<v Ethan Fleischer>believe that's right.</v>
+
+00:15:21.550 --> 00:15:25.720
+<v Mark Rosewater>So let's so let's tell the story for tell cause you and I probably have different stories that story for tell.</v>
+
+00:15:26.340 --> 00:15:28.760
+<v Ethan Fleischer>Right. So foretell,</v>
+
+00:15:29.810 --> 00:15:32.580
+<v Ethan Fleischer>there's a, there's a foretell kind of</v>
+
+00:15:33.240 --> 00:16:02.830
+<v Ethan Fleischer>combines a couple of different concepts together for me. And then when you tell your story, you'll have a totally different angle on it. But for me, I, I was really interested in the fact that Norse mythology is both backward looking creation mythology, which which almost every mythology has, and we use sagas to represent looking to the past. That's been a consistent through line with sagas, but Norse mythology also has this very prominent,</v>
+
+00:16:03.250 --> 00:16:14.720
+<v Ethan Fleischer>uh, prophetic angle, uh, what's going to happen at the end of time and the Ragnarok myth. And so I wanted some sort of mechanic that felt like it was looking into the future.</v>
+
+00:16:15.960 --> 00:16:32.470
+<v Ethan Fleischer>This also kind of combined with an idea that we've been knocking around with the world building team, which was that these 10 realms were on a world tree and that every once in a while they would bump into each other and people could pass between them.</v>
+
+00:16:33.340 --> 00:17:01.990
+<v Ethan Fleischer>And this would cause a little mini Ragnarok, a war to happen. Because inevitably all these people are a bunch of aggressive acts wielding maniacs. And so when they go from one realm to another, conflict inevitably erupts. And this is something we always need in Magic World. We need what we call a conflict engine, which is an excuse for anybody to fight anybody else, because that is what Magic Magics game mechanics are all about, is about creatures fighting, right.</v>
+
+00:17:03.430 --> 00:17:04.210
+<v Ethan Fleischer>And so</v>
+
+00:17:04.970 --> 00:17:22.650
+<v Ethan Fleischer>I thought that maybe foretell cards could represent things from one world passing into another. So that was one of the reasons that I wanted the cards to go into exile and then come into the onto the stack from exile. So sort of imply that they're coming in from outside.</v>
+
+00:17:23.800 --> 00:17:27.750
+<v Ethan Fleischer>Alright, now you tell your version about how Foretell came about.</v>
+
+00:17:27.760 --> 00:17:30.830
+<v Mark Rosewater>OK, so 15 years ago</v>
+
+00:17:32.090 --> 00:18:02.110
+<v Mark Rosewater>we were we made, I worked with Richard Garfield on Star Wars, the trading card game. Hasbro had gotten the license for Star Wars. They came to us and said we want a trading card game. And so Richard, I was on the team with Richard designing like the structure of it. And then I LED like the very first set. I led the the first corset or whatever you want to call it. And so one of the concepts that in that Richard was really enraptured with trying to take a miniatures game and</v>
+
+00:18:02.210 --> 00:18:24.320
+<v Mark Rosewater>and make a card game that acted a lot like a miniatures game. And so there was dice rolling and there's a lot of stuff. And one of the components of the game is you would have pieces that you would bring out, but you only have so many sort of units to spend on them. So in order to have larger units, because Star Wars has, you know, giant ships and things, you would put them in sort of this build zone and then you could build them over time.</v>
+
+00:18:24.960 --> 00:18:25.720
+<v Mark Rosewater>So</v>
+
+00:18:26.550 --> 00:18:36.070
+<v Mark Rosewater>one day I'm not too long after I worked on that. I, I, I said, well, what if magic did this? And so we made a mechanically called layaway. And the idea of layaway was.</v>
+
+00:18:36.080 --> 00:18:38.520
+<v Ethan Fleischer>Gonna need to explain what layaway is for the.</v>
+
+00:18:38.530 --> 00:18:56.720
+<v Mark Rosewater>Young ohh so audience for those of you know the constant delay away if you can't afford to buy something at a store, something they I guess this still exists, but it used to exist more back in the past. But you could pay money over time and then once you had paid for all of it, then you got it. But the idea was they would save it for you and you could pay it off</v>
+
+00:18:56.790 --> 00:19:01.030
+<v Mark Rosewater>overtime and then once you're done paying for it, you would get it, but they wouldn't sell it. It was yours.</v>
+
+00:19:01.820 --> 00:19:02.570
+<v Ethan Fleischer>Pulled it behind the.</v>
+
+00:19:02.580 --> 00:19:25.710
+<v Mark Rosewater>Counter, right. They pulled behind the counter so that it was yours. You had bought it, but you couldn't actually get it until you finished paying it off. And so the idea was that these were spells that you could pay for overtime and then when you finished them, you could you could cast the spell. So the very first time you sort of pitched this, I remember this meeting where you sort of pitched this idea and I go, oh, you mean layaway</v>
+
+00:19:27.380 --> 00:19:29.850
+<v Mark Rosewater>and you had never heard it. You've never seen the mechanic before.</v>
+
+00:19:32.030 --> 00:20:01.660
+<v Mark Rosewater>One thing happens all the time, by the way, is, and I, I'm kind of bad at this and someone will pitch a new mechanic and I'm like, ohh, yeah, we tried that. Cause I've been working on the game forever. Like almost anything we tried at one point, you know, some version of it just cause you know, in 25 years, we've tried a lot of things. So often when something like, Oh yeah, here's what we tried. We tried that as well, you know. And so this is one of those you came up with independent, like you had nothing, You didn't know of layaway, but I'm like, Oh yeah, this is layaway. So anyway, yeah.</v>
+
+00:20:01.990 --> 00:20:09.910
+<v Ethan Fleischer>And you know, there are all sorts of reasons why mechanics don't make it, and a lot of them have nothing to do with the individual merits of the mechanic. It's just like it doesn't.</v>
+
+00:20:09.990 --> 00:20:10.350
+<v Mark Rosewater>It doesn't.</v>
+
+00:20:10.440 --> 00:20:24.220
+<v Ethan Fleischer>Yeah, this other one is doing something similar or, or what have you. But you know, when there's a situation where there's a thematic reason to use a mechanic, you know, it can work out really well. I do remember</v>
+
+00:20:24.860 --> 00:20:25.950
+<v Ethan Fleischer>we, we had a</v>
+
+00:20:26.630 --> 00:20:34.270
+<v Ethan Fleischer>early version of Foretell that wasn't quite right and we got feedback from the play design team that</v>
+
+00:20:35.190 --> 00:20:39.780
+<v Ethan Fleischer>we course corrected once and then after that it was exactly as it.</v>
+
+00:20:39.790 --> 00:20:42.140
+<v Mark Rosewater>Well, remember the course correction? What was the original version?</v>
+
+00:20:42.840 --> 00:20:46.150
+<v Ethan Fleischer>Ohh man I can't remember now.</v>
+
+00:20:46.200 --> 00:20:49.480
+<v Mark Rosewater>I do know that we started with two and it never changed.</v>
+
+00:20:50.230 --> 00:20:57.660
+<v Ethan Fleischer>Yeah, it was always two. We knew 2 was right. We were like if more costs three, this has to cost 2.</v>
+
+00:20:57.730 --> 00:21:05.960
+<v Mark Rosewater>Yeah, we definitely would have. I mean, more, more influenced us quite a bit. I mean, we learned from a bunch of other mechanics and kind of crafting this mechanic.</v>
+
+00:21:07.600 --> 00:21:23.270
+<v Mark Rosewater>And yeah, I know we got some feedback. Like one of the things we always do is envision we will go to play design and say, hey, what do you think this mechanic and they'll give us feedback so we can adjust it because, you know, we have to make a mechanic that they can balance and they can make. So they usually give us very good notes about if there's problems there.</v>
+
+00:21:23.360 --> 00:21:35.080
+<v Ethan Fleischer>Yeah, this, this one was a big guy. We got particularly good feedback from them because like Fortel is very much a spike mechanic. It's like a resource optimization and mind game mechanic and so</v>
+
+00:21:35.890 --> 00:21:45.000
+<v Ethan Fleischer>the the play designers knew exactly where to where to move it slightly to make it the best spike mechanic that it could be.</v>
+
+00:21:46.120 --> 00:22:01.970
+<v Mark Rosewater>OK, so Next up boast. So we didn't actually make boats. I think boasts got officially made in set design, but we we we did have a but we knew we wanted a combat mechanic because like, how do you have Vikings and not have a combat mechanic? Right, that that seemed</v>
+
+00:22:03.410 --> 00:22:06.420
+<v Mark Rosewater>they tried a bunch of stuff. Remember we we tried a lot of different.</v>
+
+00:22:06.430 --> 00:22:33.710
+<v Ethan Fleischer>Stuff. One that I really remember was was one that was called Pier. We were, we were interested in the concept of the Viking funeral where you would put the body on a boat and light the boat on fire and push it out into the water. So we had some kind of funeral themed mechanic that would kind of encourage you to risk your creatures or trade them in combat because you could get some value out of them from the graveyard.</v>
+
+00:22:34.520 --> 00:22:41.010
+<v Ethan Fleischer>And certainly raid was something that was always on the table for this set, right? Raid is the the mechanic that</v>
+
+00:22:41.770 --> 00:22:47.830
+<v Ethan Fleischer>would would have felt great here and but we didn't want to have too many repeat mechanics. So</v>
+
+00:22:48.660 --> 00:22:51.290
+<v Ethan Fleischer>we tried a bunch of different things. But yeah, the the</v>
+
+00:22:51.950 --> 00:23:00.400
+<v Ethan Fleischer>the set design team came up with boast and this was activated abilities that you can only activate while the creatures attacking I believe, and only once.</v>
+
+00:23:00.610 --> 00:23:12.460
+<v Mark Rosewater>Yeah, we we did have a bunch of combat oriented individual car designs and I don't know if any of those inspired boats, but they when we hand over the set very much like combat matter. They had a combat matter sort of quality to.</v>
+
+00:23:12.470 --> 00:23:21.860
+<v Ethan Fleischer>It yeah, we we definitely emphasize that in the handoff and I feel like boast is definitely something that I would have been happy to put in the set if</v>
+
+00:23:22.120 --> 00:23:23.350
+<v Ethan Fleischer>I thought of it myself.</v>
+
+00:23:24.610 --> 00:23:33.490
+<v Mark Rosewater>OK. So next talk a little bit about snow. So so we we did not, we did not hand over this that would know what.</v>
+
+00:23:34.320 --> 00:23:36.890
+<v Ethan Fleischer>Snow. The snow mechanic has a crazy history.</v>
+
+00:23:36.940 --> 00:23:37.710
+<v Mark Rosewater>It does.</v>
+
+00:23:37.960 --> 00:23:54.170
+<v Ethan Fleischer>In the original Ice Age set from 1995, there were new basic lands, snow covered plains, snow covered island, snow covered swamp, snow covered mountain, snow covered forest, and there were some cars that cared about it in various ways.</v>
+
+00:23:56.100 --> 00:23:59.360
+<v Ethan Fleischer>And then alliances had some more cards that.</v>
+
+00:23:59.370 --> 00:24:05.690
+<v Mark Rosewater>Cared about right So real quickly the problem and Ice Age was they made more negative things and positive things.</v>
+
+00:24:05.920 --> 00:24:07.550
+<v Ethan Fleischer>Right, they made more hosers.</v>
+
+00:24:07.560 --> 00:24:08.470
+<v Mark Rosewater>Right, so.</v>
+
+00:24:08.560 --> 00:24:10.330
+<v Ethan Fleischer>They did reasons to play with.</v>
+
+00:24:10.340 --> 00:24:26.010
+<v Mark Rosewater>Snow, right. So limited wasn't really big at the time that I mean there was a little bit of limited, but so in construction just no one or there are a few snow decks that were very, very narrow, but there wasn't a lot of snow played because you got punished more. They got rewarded for it. So snow when it first came out wasn't</v>
+
+00:24:26.080 --> 00:24:28.480
+<v Mark Rosewater>and popular, right and then?</v>
+
+00:24:28.850 --> 00:24:29.250
+<v Ethan Fleischer>When you</v>
+
+00:24:29.960 --> 00:24:36.110
+<v Ethan Fleischer>made the the famous Third Ice Age.</v>
+
+00:24:36.120 --> 00:24:37.430
+<v Mark Rosewater>Set Yes. Cottage.</v>
+
+00:24:37.440 --> 00:24:40.630
+<v Ethan Fleischer>Block years later. When was that like 2000?</v>
+
+00:24:40.640 --> 00:24:44.530
+<v Mark Rosewater>And it was right before Ravnica. Original Ravnica?</v>
+
+00:24:45.940 --> 00:24:47.470
+<v Mark Rosewater>Yes, right before Michael Robbins in.</v>
+
+00:24:47.580 --> 00:24:48.260
+<v Ethan Fleischer>Right after.</v>
+
+00:24:48.270 --> 00:24:52.430
+<v Mark Rosewater>Rapping. Ohh, sorry. Right after. Yeah, right after. Right before Time Spiral. In between rapping and Time Spiral.</v>
+
+00:24:54.230 --> 00:25:19.660
+<v Ethan Fleischer>Y'all on the cold snap design team rationalized snow. You came up with a whole new manna symbol that was shaped like a snowflake and said, OK, this is this is you can pay this with mana that comes from a snow source and that could be one of these snow cover basic lands or these new snow cover dual lands or even this mana elf boreal that can tap for colorless snowman.</v>
+
+00:25:19.670 --> 00:25:23.410
+<v Mark Rosewater>Right there isn't snow even exists, but just real quickly is we were trying to make,</v>
+
+00:25:23.490 --> 00:25:49.700
+<v Mark Rosewater>you know, the third set, but every mechanic from from Ice Age and alliances either was so cool, we had just made an Evergreen thing out of it or not that good a mechanic. Like there wasn't a lot to like. So we were really stretching like how can we take something? And so we decided to make snow covered into something more. And snow came about because we were just like we had to do something from original Ice Age that like wasn't something already become Evergreen.</v>
+
+00:25:49.890 --> 00:25:53.640
+<v Ethan Fleischer>Yeah, to me, I was like, I, I got it. I was like, I was fully,</v>
+
+00:25:53.720 --> 00:26:15.650
+<v Ethan Fleischer>you know, this before I started working at Wizards, but as a, as a Magic player, I was like, ohh, this is cool. They, they're, they're making the third, third Ice Age block set and they've, they've kind of turned snow into this resource system that actually fits in with, with the rest of how magic works. I really appreciated it as a as a someone who's interested in Magic design.</v>
+
+00:26:15.700 --> 00:26:23.770
+<v Mark Rosewater>So but what happened was cold snap was not particularly well received. It didn't do that well. So snows first two appearances for various reasons,</v>
+
+00:26:23.840 --> 00:26:30.490
+<v Mark Rosewater>both didn't go well, right. And so when the reason we didn't had snow was like, there wasn't like, ohh, people love snow.</v>
+
+00:26:30.500 --> 00:26:33.460
+<v Ethan Fleischer>Not about you. Forgot about the other time we did snow.</v>
+
+00:26:33.810 --> 00:26:34.840
+<v Mark Rosewater>Ohh, OK, go ahead.</v>
+
+00:26:34.890 --> 00:26:36.960
+<v Ethan Fleischer>Which was in Modern Horizons.</v>
+
+00:26:37.010 --> 00:26:43.340
+<v Mark Rosewater>No, no, wait. Also, Modern Horizons didn't exist yet, Meaning when we were envisioned, modern horizons hadn't happened yet.</v>
+
+00:26:45.030 --> 00:26:48.110
+<v Ethan Fleischer>No, I designed Modern Horizons before I designed.</v>
+
+00:26:48.120 --> 00:26:50.750
+<v Mark Rosewater>This. No, I mean to the public. The public hadn't seen it yet.</v>
+
+00:26:50.820 --> 00:27:15.450
+<v Ethan Fleischer>I'm just saying that there's a major snow theme in Modern Horizons. And the reason was most of the mechanics that we went deep on in Modern Horizons and had multiple cards of were ones that we thought we would be unlikely to use in a standard set again. And so I was like, ohh, snow that that's a mechanic that made a lot of sense in Cold Snap, but to me</v>
+
+00:27:15.540 --> 00:27:28.280
+<v Ethan Fleischer>it didn't seem like it would make sense in very many other sets. And so I was like, alright, we can use this in Modern Horizons until we put full art snow basics in Modern Horizons to give people something cool to collect and.</v>
+
+00:27:28.970 --> 00:27:31.900
+<v Mark Rosewater>But the remember correctly, the timing of this</v>
+
+00:27:32.590 --> 00:27:34.020
+<v Mark Rosewater>is, um,</v>
+
+00:27:35.880 --> 00:27:42.160
+<v Mark Rosewater>some somewhere in between us finishing and Dave taking over the SAT modern horizons. I don't know if it came out or it</v>
+
+00:27:43.240 --> 00:28:02.130
+<v Mark Rosewater>like there was some talk about whether there supposed to be snow in the David asked like, should there be snow in the said or not? And and I'm saying to him, I go thematically it makes sense. But like how popular snow and that it it it was modern horizons that really made Dave go, Oh, OK, sure. I should add snow like.</v>
+
+00:28:02.140 --> 00:28:13.190
+<v Ethan Fleischer>It's the players loved the snow stuff in Modern Horizons and I had totally because snow hadn't done very well the first, you know, the sets that that had snow and it didn't really do very well</v>
+
+00:28:13.260 --> 00:28:42.480
+<v Ethan Fleischer>before. I was like, ohh, snow is a disposable mechanic. Nobody likes it. It's just a joke mechanic. And then it was like, wow, we really want more snow. I was like, ohh, well, and so, yeah, Dave, Dave took that information to heart and added snow to the set. And it was something that like people have been asking about it. You know, people in Wizards like, hey, is there going to be snow here? And I was like, no, we're not going to do it. But then what's once we got the data, the players really like snow now. Dave put it in and and more power to.</v>
+
+00:28:42.490 --> 00:28:42.940
+<v Mark Rosewater>Him</v>
+
+00:28:43.270 --> 00:28:57.610
+<v Mark Rosewater>one we're almost out of time, but there's one file mechanic to just talk real quickly changing. We mentioned this earlier so early in the set we actually had mechanic. We had a tribal mechanic very early called Clan, right it was.</v>
+
+00:28:57.620 --> 00:29:01.830
+<v Ethan Fleischer>A mechanic that asked you to choose a creature type, if I recall correctly.</v>
+
+00:29:01.900 --> 00:29:12.010
+<v Mark Rosewater>Right, the way it worked is whenever you played a clan card you chose the creature type. But if you played the second clan card you could change the creature type but it would be the same. All clan cards looked at the same thing so.</v>
+
+00:29:12.020 --> 00:29:13.670
+<v Ethan Fleischer>Only ever have one</v>
+
+00:29:13.810 --> 00:29:21.340
+<v Ethan Fleischer>clan chosen. Yeah, variable that you could clear and replace with a different one. But you could never have two. You couldn't have elves and dwarves at the same time.</v>
+
+00:29:21.410 --> 00:29:33.040
+<v Mark Rosewater>And they're the reason we liked it was because this is a set that had so many different creature types in it. We're like well pick whatever 1 you care about in the moment and it constructed you know you could build decks around. Then just use it for whatever you wanted.</v>
+
+00:29:34.160 --> 00:29:40.370
+<v Ethan Fleischer>Yeah. And it was a it was a worthwhile experiment, but I do think that ultimately</v>
+
+00:29:42.050 --> 00:29:43.790
+<v Ethan Fleischer>the the mechanic that</v>
+
+00:29:44.710 --> 00:29:51.960
+<v Ethan Fleischer>the, the, the the sort of variable clearing thing turned out not to be nearly as useful as we initially thought it might be.</v>
+
+00:29:52.050 --> 00:29:55.440
+<v Mark Rosewater>Yeah, it made complex decisions, more so than we usually limited.</v>
+
+00:29:55.650 --> 00:30:14.490
+<v Ethan Fleischer>Yeah, it just required too much forethought and limited that play testing kind of revealed that like, God, people are really sweating over like I have 3 elves in my deck and two dwarves, but one of the elves in my hand, one of the odds. And like, so it turned out, it turned out to just be a little too decision intensive</v>
+
+00:30:14.670 --> 00:30:24.910
+<v Ethan Fleischer>or a tribal mechanic, which like ultimately tribal stuff is something we try to put it to sense to make them more accessible to players who have a lower skill level.</v>
+
+00:30:24.920 --> 00:30:43.390
+<v Mark Rosewater>Right. And the problem was there was a lot of tribal matter stuff because of all like we, we want, we had, you know, all the things you wanted from the north, the dwarf, the elves, the giants, all that stuff. And so when clan came out, there needed to be some glue to kind of make it work. And there's no better tribal glue</v>
+
+00:30:44.590 --> 00:30:45.820
+<v Mark Rosewater>then then change them.</v>
+
+00:30:45.830 --> 00:30:53.020
+<v Ethan Fleischer>Change like like any Anytime you have a heavy tribal theme, changeling is something that you seriously want to consider.</v>
+
+00:30:53.090 --> 00:30:57.720
+<v Mark Rosewater>And change things have also been in modern horizons and had also been popular. So</v>
+
+00:30:59.260 --> 00:31:00.730
+<v Mark Rosewater>I think both changing in snow.</v>
+
+00:31:00.740 --> 00:31:03.490
+<v Ethan Fleischer>Definitely there to make modern horizons work though that was.</v>
+
+00:31:03.580 --> 00:31:04.880
+<v Mark Rosewater>Ohh, no, no, yes.</v>
+
+00:31:04.890 --> 00:31:16.350
+<v Ethan Fleischer>Complete faith in the changeling mechanic, but yeah, I knew that a sort of good way to position new cards for modern was to put some some tribal rewards for various underserved tribes.</v>
+
+00:31:16.440 --> 00:31:24.970
+<v Mark Rosewater>Right. We didn't have changed things because we have planned and then once clan left, they needed something. And then I think Dave's like, we know this works, this throne and changelings.</v>
+
+00:31:26.370 --> 00:31:28.430
+<v Ethan Fleischer>Supported by the world building by that point we already.</v>
+
+00:31:28.440 --> 00:31:29.630
+<v Mark Rosewater>Had right, we had to work on.</v>
+
+00:31:29.900 --> 00:31:40.250
+<v Ethan Fleischer>A world, entire realm full of shapeshifters. So it was like, OK, we even have the concept art for these guys. So yeah, it was. It was pretty easy to implement.</v>
+
+00:31:40.700 --> 00:31:45.360
+<v Mark Rosewater>So anyway, we're almost out of time. Any final stories you want to tell before we wrap up for today?</v>
+
+00:31:46.830 --> 00:31:47.800
+<v Ethan Fleischer>Ohh man.</v>
+
+00:31:48.110 --> 00:31:49.960
+<v Mark Rosewater>Any final thoughts on Cold Time?</v>
+
+00:31:50.650 --> 00:32:05.240
+<v Ethan Fleischer>I I'm very happy with cold time and I'm very happy with the reception they got. It's it was the first set where I was the the solo vision lead on a new plane and I'm extremely happy with how it turned out. So I hope we get to go back there again sometime.</v>
+
+00:32:05.650 --> 00:32:08.770
+<v Mark Rosewater>Well, the sets doing very, very well, so ads are high.</v>
+
+00:32:11.740 --> 00:32:22.530
+<v Mark Rosewater>So anyway, I'm now at my desk. So we all know that means means this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you, Ethan. Thank you for being with us.</v>
+
+00:32:22.640 --> 00:32:24.110
+<v Ethan Fleischer>Thanks for having me, this is fun.</v>
+
+00:32:24.540 --> 00:32:32.040
+<v Mark Rosewater>And I hope you all enjoyed learning all about Kaldheim. So bye bye Ethan and all you. We will see you next time.</v>

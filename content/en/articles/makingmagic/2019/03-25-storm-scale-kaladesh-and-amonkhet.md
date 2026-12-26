@@ -684,14 +684,12 @@ This podcast is the tenth and final in my Ravnica guild series. In this podcast,
 
 ##### #622: Brian David-Marshall
 
-##### #622: Brian David-Marshall
-
 29:07
 
 Brian retired from doing coverage, so I decided to dedicate a podcast to his long *Magic* career.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork622_briandavidmarshall_1yOdji30.mp3)
+[Listen and read the transcript](/podcasts/c042c4850953be71851e192294b5369acdc13ac75dfd0b0d85a031945257c6fc) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork622_briandavidmarshall_1yOdji30.mp3)
 
 *   [**Episode 620**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork620_orzhov_b34Fd0aD.mp3) Orzhov
-*   [**Episode 619**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork619_broadwayconpart2_d8xEhL2i.mp3) Broadwaycon, Part 2
-*   [**Episode 618**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork618_broadwayconpart1_uSn26Dji.mp3) Broadwaycon, Part 1
+*   [**Episode 619**](/podcasts/77fd692b85a671e8c39142bfe7822ddbe6c80b58c23ac2f04934967ed8b20c5b) Broadwaycon, Part 2 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork619_broadwayconpart2_d8xEhL2i.mp3)
+*   [**Episode 618**](/podcasts/366c99d06cf8801faf95744c24bc6197d2f9ff52d2809a07a67b18ec20b3585c) Broadwaycon, Part 1 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork618_broadwayconpart1_uSn26Dji.mp3)

@@ -585,3 +585,11 @@ Whew! As I explained above, there was too much to fit into one column, so I'll b
 Join me next week for part 2.
 
 Until then, may you find a use for work you did years ago.
+
+### Drive to Work
+
+*   [**Episode 688**](/podcasts/2bd394c93d1e0070d1bdc39916922fc848fb05f3dfb01e5c258ebb5afff0ab59) Subtypes · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork688_subtypes_DhdY28U5.mp3)
+*   [**Episode 687**](/podcasts/7a3c4be432a29aee5bc47eeb32301c15d2b90b7738b919ba695368b0d509905f) Throne of Eldraine Cards, Part 2 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork687_eldcardspart2_dhYe91Ud.mp3)
+*   [**Episode 686**](/podcasts/c0dda9a2956dc03a67b7b3d2343637b300e92a6131aab01b2ae42f2e4579412c) Throne of Eldraine Cards, Part 1 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork686_throneofeldrainecardspart1_mjDs33U7.mp3)
+*   [**Episode 685**](/podcasts/011698a169e68e0f7946b97fc535f6001a6b2887202f357a5bb502fdbb7fa384) Things Not Going According to Plan · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork685_thingsnotgoingtoplan_aJhDu10Y.mp3)
+*   [**Episode 684**](/podcasts/eb6b6f346e1414cb20b38ae6429eb852d8f4620a550544f754db1fb9dcbd5642) Throne of Eldraine · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork684_throneofeldraine_Kd7Ey4Tt.mp3)

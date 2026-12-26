@@ -1,0 +1,484 @@
+WEBVTT
+
+00:00:01.280 --> 00:00:13.110
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so I've been lining up fun interviews and I have another blast from the past, so I want to introduce Devin Low.</v>
+
+00:00:13.940 --> 00:00:15.250
+<v Devin Low>Hey Mark, thanks for having me on.</v>
+
+00:00:15.360 --> 00:00:23.910
+<v Mark Rosewater>OK, Devin, so before we get to all your time at Wizards, I wanna ask the question I've been asking all my people on the interviews is how did you start playing Magic?</v>
+
+00:00:25.260 --> 00:00:43.460
+<v Devin Low>I used to go to gaming conventions with my dad who was playing a lot of miniature war games, and I won some random event at some convention. They gave me like a $10.00 gift certificate to spend at some vendor there, so I went there. Whatever. Under $10. Not a board game, not a major game. Those two expensive. Heading out of respect soon called Magic. I can buy two or three of those.</v>
+
+00:00:44.830 --> 00:00:54.660
+<v Devin Low>So the price was right and and there it was. So I didn't have a rule book. I just had some packs that had like Grizzly bears and guys Legion Forest and Mox Emerald and that was enough to to get me hooked.</v>
+
+00:00:54.730 --> 00:00:56.580
+<v Mark Rosewater>So how about this was alpha? How far back was?</v>
+
+00:00:56.590 --> 00:00:58.260
+<v Devin Low>This 93 SO alpha.</v>
+
+00:00:58.270 --> 00:00:59.260
+<v Mark Rosewater>Yeah, Alpha, OK.</v>
+
+00:00:59.270 --> 00:01:00.700
+<v Devin Low>With the weird corners and everything.</v>
+
+00:01:00.830 --> 00:01:04.040
+<v Mark Rosewater>OK, so how old were you when that when you started playing?</v>
+
+00:01:04.680 --> 00:01:05.830
+<v Devin Low>I wanna say 14.</v>
+
+00:01:06.300 --> 00:01:10.050
+<v Mark Rosewater>OK, so did you continue playing the how? How did you get into the game?</v>
+
+00:01:10.100 --> 00:01:34.810
+<v Devin Low>Yeah, I, I, I had a very small amount of cards. They're very, very long time. Some of my friends that I was playing with had like bought bought boxes and I was like totally important to me. I bought like a few packs here and there like per year. And so I had a small class magic hard enough for like 3 decks or something. It was like a big deal that I could make a deck of all black cars. Does the color have the most of I couldn't make a deck of all of any other single color, but I do</v>
+
+00:01:34.890 --> 00:02:04.750
+<v Devin Low>actually took these with me and taught kids to play at summer camps at school. And I would like, you know, play this giant spider deck against this hypnotic specter deck. That's a match where I like the spider and just kind of see, you know, this is played out and looking back in those days, I can sort of still imagine those alpha artworks in my head. And it seems like a different game entirely than one I ended up working on. Right? Has like a mystical aura of like, remember there's holy armor in that weird guy with the armored horns and a big flail and, you know, casts unholy strength on your</v>
+
+00:02:05.090 --> 00:02:06.920
+<v Devin Low>vampire bats and how cool that was.</v>
+
+00:02:07.270 --> 00:02:10.640
+<v Mark Rosewater>So did did you play continuously from when you started or did you take a break?</v>
+
+00:02:10.800 --> 00:02:35.160
+<v Devin Low>I never took any breaks. Not really. It really kicked into high gear after I got to Harvard and some of the guys there were playing a ton of tournaments and trying in the Pro Tour. And we're very excited about that and trying to figure out how to win the game, how to get inside the the physics of it. And so I started hanging out with those guys and your move games was a big influence on that group. Obviously has a bunch of Prichard champions</v>
+
+00:02:35.270 --> 00:02:36.230
+<v Devin Low>coming out of there</v>
+
+00:02:37.530 --> 00:02:45.580
+<v Devin Low>and we started playing cues and I won a few of them and I went through three Pro Tours in 2000 and then that eventually was instrumental in me. Get it, Wizards.</v>
+
+00:02:45.710 --> 00:02:47.960
+<v Mark Rosewater>So, OK, how did you get to Wizards? How'd that happen?</v>
+
+00:02:48.590 --> 00:03:07.460
+<v Devin Low>So my mom let me know that she knew I loved the game, and she told me that my cousin was the nanny of Richard Garfield. It's pretty weird. She was like, you should go and meet him sometime. Like, you know, see if you can go say hi. I was like, oh, mom, like, that was so embarrassing. I can't just like, go say hi to him, like what I say. And I was like, too cool and too embarrassed to do it. She's like, no, you should do this.</v>
+
+00:03:07.550 --> 00:03:19.970
+<v Devin Low>Like, OK, fine. So I went to meet Richard. He's amazing. He's very smart. He had already changed my life for the better by the time I met him. And that was before he changed my life 10 more times the better by, you know,</v>
+
+00:03:21.670 --> 00:03:33.340
+<v Devin Low>being the the grandfather of something that that shame whole career. But he was very nice and welcoming and he offered to like play. We're giving me some time, his friends. But did that a couple of times. And then eventually</v>
+
+00:03:35.130 --> 00:03:51.760
+<v Devin Low>I sort of harbored a secret thought of applying the wizard someday, but I kept putting it off, right. It's easy to give yourself reasons not to take the leap and put yourself out there to sort of get judged and probably rejected. But I was reading the latest developments columns written by Randy Buehler, a column that I would eventually someday write. And</v>
+
+00:03:53.980 --> 00:04:23.790
+<v Devin Low>he was showing the vapor off test of what they showed perspective Wizards applicants to sort of get a sense of how good they were analyzing the game. And he published his in his column and encourage people to sort of like send in their answers. And I thought, ohh, geez, this is going to prompt 10 million people to actually apply because they'll be interested in the process. They'll think pretty good answers and they want to send them in and try to get indoors. So I thought I missed my chance. What was me? I'm terrible person for not applying before now because now the huge wave is going to come in. But the least I can do is to try to</v>
+
+00:04:24.160 --> 00:04:30.610
+<v Devin Low>pitch myself now that this moment is arrived, at least kind of like try to like get in at the front of this wave of applicants that's never really gonna gonna gonna</v>
+
+00:04:32.040 --> 00:04:38.590
+<v Devin Low>show up. And so I took the test, try to do a good job and sort of put together a packet of why I thought I could add value to</v>
+
+00:04:39.710 --> 00:04:43.190
+<v Devin Low>could the company making Magic sets. And I sent it to Garfield</v>
+
+00:04:44.680 --> 00:04:56.080
+<v Devin Low>and he gave it to a buddy of his Wizards who was Bill Rose. And then a few months later a slot opened up and he gave me a call and we had an interview and he said, OK, come up for six months</v>
+
+00:04:56.800 --> 00:05:25.550
+<v Devin Low>and then six months have actually turned to full time in five years and eventually became the the head developer of magic at a time when rose water was out to the headliner magic. And so it was great to collaborate and we're too much magic has worked much non non Magic sets sort of warming up to magic. I worked a bunch of other Wizards games that would sort of be the more more be list stuff, but I had a great time there. It was a big part of my life and I said I know when I'm working another hobby, games and other card games and so is is instrumental big deal.</v>
+
+00:05:26.190 --> 00:05:33.040
+<v Mark Rosewater>OK, let's go back a little bit. Let's spend a little more time walking through the time of Wizards. OK, so you get hired at Wizards.</v>
+
+00:05:34.570 --> 00:05:37.530
+<v Mark Rosewater>OK, So what is the first thing's first magic thing you worked on?</v>
+
+00:05:38.300 --> 00:06:08.330
+<v Devin Low>Yeah, I mean like like the very first thing that we're kind of like Neopets and Bill Masters, always domestic games, but very good work on Magic, as many people are. And so they had a slot on the 5th on development team. They were really close to the end, but I hopped on there with Brian Schneider, I think leading it and, you know, got a couple of cards that filed through whole filling. And it's kind of thing where people have been there five years, the whole filling comes up like, Oh yeah, it's one more thing to do, list 12 things to do. But for a new person, there whole filling is like most exciting in the universe. You might make a Magic card. And so I would put a lot of</v>
+
+00:06:08.400 --> 00:06:13.730
+<v Devin Low>energy and trying to make really good hole fills and try to impress people, get them the file and I've got some in and that was like already mind blowing.</v>
+
+00:06:14.510 --> 00:06:30.140
+<v Mark Rosewater>Yeah, it's very fine. We see even today we still do a whole filling. And you're you're right, like the the old times like not more whole file they get the new they're like I get a Big Magic cards, they pick a lot of cards. So it's very funny. OK, so 5th on. So then we moved into Kamigawa block. Did you work on anything in Kamigawa block?</v>
+
+00:06:30.230 --> 00:06:37.340
+<v Devin Low>Yeah, I was a tester only for Champions, still working mostly in other games, but I was a developer on Betrayers and I was a Co designer on Saviors.</v>
+
+00:06:39.740 --> 00:06:41.770
+<v Devin Low>And it wasn't time when</v>
+
+00:06:43.050 --> 00:07:13.070
+<v Devin Low>you were just starting to realize that Mirrodin was gonna have a bunch of like power level problems and a bunch of Wizards resources that have been historically using play testing have been sort of like diverted during that time period to work on like Transformers and Star Wars, CCG's kind of stuff, I guess, not Transformers and Star Wars. And so that was part of why Meridon had some power level mistakes in it, to put it lightly. And I eventually became the first sort of wave of new developer designers that they hired to sort of come and fix that,</v>
+
+00:07:13.140 --> 00:07:29.300
+<v Devin Low>to make our resource bench stronger so that we could find more of those power problems and fix them before they got out of hand. And so sort of during the Kamigawa year, I think we ended up hiring myself, Mike Turian and that place and Paul said Isanti</v>
+
+00:07:32.550 --> 00:07:38.590
+<v Devin Low>Aaron came over from the website eventually, you know, sort of a a second wave of folks</v>
+
+00:07:39.390 --> 00:07:44.780
+<v Devin Low>after that, but a bunch of people came into that time more than Rd. in in the years previous.</v>
+
+00:07:45.050 --> 00:07:52.530
+<v Mark Rosewater>OK, so after Kamigawa block was Ravnica block. So did you work on anything in the original Ravnica block? Did work anything?</v>
+
+00:07:53.070 --> 00:08:09.480
+<v Devin Low>I would say Code designer on Gil Pact and the idea of the guilds are something that the game had really had since then, but it was hugely influential because so many sets since then have essentially had gills of varying kinds where it's been returned to Ravager or whether it's been shards or whether it's been cons or something. And</v>
+
+00:08:09.570 --> 00:08:24.950
+<v Devin Low>you sort of see that idea of let's take a subculture in this world and give them grow mechanic and give their own color identity and give an ethos that will help players find the Guild they identify with and feel kinship to the game through their expression in the guilt.</v>
+
+00:08:24.990 --> 00:08:27.700
+<v Mark Rosewater>So here's the question you were around at the time.</v>
+
+00:08:28.980 --> 00:08:38.290
+<v Mark Rosewater>What do you remember about When I first pitched the guilds? It was not universally taken as a positive thing. Do you remember your take on the guilds? Your first impression?</v>
+
+00:08:38.580 --> 00:08:58.840
+<v Devin Low>I mean, I don't think I I don't remember being being anti it or for it. I don't the iconic Mark Rosewater story to say I could this cool idea and Rd. told me no, they're just sticks in the bud. But then I kept persisting and then I went out. Then the players loved it. Victory Mark rosewater. And it is true that has happened many times, but it is it is a funny, iconic part of our story. And this is probably one of those too, but I don't remember being.</v>
+
+00:08:59.680 --> 00:09:24.800
+<v Mark Rosewater>I think the thing that it wasn't the the thing that threw people in R&amp;D was that we had to make a draft for all three sets. And the I think the real worry was we we couldn't have these colors here, these colors here, these colors here and make a draft that would possibly work. I think that was the biggest worry. It was also weird to them that this set, like this set had a red blue car and no other set had the red blue card. That was weird, but.</v>
+
+00:09:26.090 --> 00:09:56.320
+<v Devin Low>And judgment had come before this and torment had more black cards and they were the magic said judgment in more white and green cards Magic set and those have been like pretty popular, at least by understanding. And so that's sort of there a little bit. Just have color imbalance, right and say like, it's not, it's not totally insane. Have with all the colors on balance. It is funny to me how the brand and marketing folks the time were like, well, what if what if players don't realize that there are any guilds in the set and and Arby's like, guys, this is this is not a problem. That's one thing they're going to realize that they're guilty said like no, no, we think some people might just like not even pick up</v>
+
+00:09:56.390 --> 00:10:11.870
+<v Devin Low>their guilt. And so they insisted we add Ravnica city of guilds to be the the set name and not just ravaged because they really wanna feel no, they're guilt there and by time set came out, it seems preposterous that it would possibly not know the skills there. There's they're all over. The art names, the flavor text, the abilities, everything.</v>
+
+00:10:11.920 --> 00:10:24.090
+<v Mark Rosewater>Yeah, it's funny. So the the two people, so I and Brady Dummermuth, who was the kind of the creative team at the time, we and I were fighting against that. And then he and I went on vacation on the same week, and that's when they changed.</v>
+
+00:10:24.100 --> 00:10:25.230
+<v Devin Low>It that's fine.</v>
+
+00:10:26.400 --> 00:10:36.840
+<v Devin Low>It's also a classic wizard thing of if there's some card that only one person on the team likes and they go on vacation, the cards never gonna be killed by other guy. Like it's very Danish. Go on vacation like all the things you like will be toast.</v>
+
+00:10:36.950 --> 00:10:43.180
+<v Mark Rosewater>OK, so the next set after the next block after that was time spiral block. So this is the first time you led something correct?</v>
+
+00:10:43.490 --> 00:10:45.800
+<v Devin Low>Yes, I remember.</v>
+
+00:10:46.330 --> 00:10:48.300
+<v Mark Rosewater>But what did you lead since we, you and I know.</v>
+
+00:10:48.310 --> 00:10:48.600
+<v Devin Low>But</v>
+
+00:10:49.990 --> 00:10:54.650
+<v Devin Low>I think that Paul said he was on the design team for possible lead of and.</v>
+
+00:10:54.780 --> 00:10:58.210
+<v Mark Rosewater>I the lead was I was Bill Rose, but Paul was on it.</v>
+
+00:10:58.320 --> 00:11:20.640
+<v Devin Low>OK, and so I was, I was going to lunch and Paul in the car or talk about playing chaos and how like, ohh, it's gonna look crazy stuff. And we're a little worried about it. And I literally said something like like, I feel bad the person going to leave that development team and then Paul is like Devin, they're saying that it might be you leave that shelter, which I hadn't heard before. And I was like, oh, in that case, in that case, we'll be fine. It'll workout no problem. But it was scary</v>
+
+00:11:20.710 --> 00:11:24.470
+<v Devin Low>the time to think about breaking the color wheel in</v>
+
+00:11:25.110 --> 00:11:32.220
+<v Devin Low>dramatic ways, and Planar Chaos was gonna fool around with having all the colors do different things. The structure was</v>
+
+00:11:32.900 --> 00:11:56.810
+<v Devin Low>the pass an alternate present and the future. And so part of the alternate present was what if you used the same colour philosophies but expressed those two different mechanics. And so red is all of us are short term gain and who cares what the consequences of the future? And So what if you gave red some ability to return creatures their owners hand on the basis that that was a short term solution that sort of didn't think about the future as features of this come right back next turn. And so red got some bounce spells and</v>
+
+00:11:59.050 --> 00:12:01.530
+<v Devin Low>there are a bunch of other color pie shifts that</v>
+
+00:12:02.530 --> 00:12:11.840
+<v Devin Low>we're not typical. We're sort of things you would never do, and we were gonna do them all. And they're also talking about maybe doing purple in that set, a six color, which was very terrifying to me, and I'm very glad we didn't.</v>
+
+00:12:11.850 --> 00:12:25.860
+<v Mark Rosewater>Do we did explore that in the design. We ended up sort of not going that path, but we did. We didn't really, really explore. That's the one that we're like, maybe we'll do this. It's a brand new color pie. It's an altered reality. What if it had six colors? So we we did explore it, but we didn't end up doing it.</v>
+
+00:12:27.330 --> 00:12:40.700
+<v Mark Rosewater>Yeah, the planar chaos to this day is one of the things I'm like, I'm not sure we should have done that. I, I get people all the time defending things by showing me planar chaos cards as as proof that the color should do it. And I'm like OK guys, please stop using planar chaos as the.</v>
+
+00:12:40.950 --> 00:12:57.410
+<v Devin Low>I can also remember arguing with some guy named Mark Rosewater where he kept saying that the structure block was passed alternate present future, which plays a nice kind of like, you know, rhyme to it right? Like it, it makes sense in your head as as the cryptic and I would say things like look, Mark, this is bonus</v>
+
+00:12:57.590 --> 00:13:28.040
+<v Devin Low>and planar chaos and has has this color shifted versions of old cards where you're used to seeing a black knife from Alpha and now it's a red version. Still 2 color banner for 2/2 first strike pro white, but now it's red instead. It's called 9. So this is really a alternate version of the past. All these are passes cards working on. They're not really alternate cards of the present. So in a way, it's past, alternate past, future. And I was like, you know, trying to try to convince Mark that there's something wrong with the past present future modeling. And Mark trying to convince me,</v>
+
+00:13:28.120 --> 00:13:42.420
+<v Devin Low>trying to help me get it. I'm like not getting it. He's like getting more frustrated. And eventually he's like, Devin, what's gonna sell better past, present, future or past over the past future. And I was like, I was present future. He's like, exactly. And it's like, OK, Mark, you and passes Alton present future. And you were right.</v>
+
+00:13:42.770 --> 00:13:43.480
+<v Mark Rosewater>So.</v>
+
+00:13:44.330 --> 00:13:52.170
+<v Devin Low>And so that that is a version of by the way, because there's you say something and then you convince me triumphant. So there.</v>
+
+00:13:52.180 --> 00:13:58.060
+<v Mark Rosewater>You go, there's one. There's a lot of stories, by the way, where I was wrong. I tell the story. I was right. So</v>
+
+00:14:00.200 --> 00:14:05.510
+<v Mark Rosewater>they they say that people who write the history have lots of control of what happened. So.</v>
+
+00:14:06.000 --> 00:14:09.490
+<v Devin Low>That's one reason to do a few 700 podcasts and articles.</v>
+
+00:14:10.020 --> 00:14:21.390
+<v Mark Rosewater>OK, so the next block was Lorwyn Block, so Lorwyn, Morningtide, Shadowmoor, Eventide. So let's talk about that. So you led, what's that? Did you leave?</v>
+
+00:14:22.870 --> 00:14:52.550
+<v Devin Low>And it has a very dear place in my heart. I, I really have a lot of affection for it. We worked so much on it. And the things we care about the most were just having all the tribes have a very strong mechanical identity and having them feel a certain way and play a certain way. And that when you played giants or tree folk or kitchen or merfolk, you would really feel like you were doing that. And also to sort of fix some of the problems that Onslaught Block had had as the tribal focus block in the past that had been popular, but had some problems in it, like it had</v>
+
+00:14:52.970 --> 00:15:25.160
+<v Devin Low>sparks Smith is a common that said one or one one goblin katial X damage to target creature and X damage to you, where X number of goblins you control. And so if you play 2 sparks at your opponents, like, OK, here we go. I'll play some kind of two more for three. You're like, well, play a second goblin on turn 3 pastors deal 2 your creature 2 To me, if the rest of the game you have this like common, the taps to kill your opponents creatures. And the game was just just just just over that point and unlock constructed had like a ton of very powerful rats like slice and dice and chromas vengeance.</v>
+
+00:15:25.390 --> 00:15:44.710
+<v Devin Low>And that made the sort of tribal matters theme kind of problematic because it's not fun to play a bunch of clerics in the board and then a million powerful rats destroy them all the time. And so the tribe is sort of like was able to overcome that were the goblins because they were hasty and get all the rats and everything else and that sacred spectator on the rats, but the other tribes all kind of got crushed.</v>
+
+00:15:44.720 --> 00:15:47.430
+<v Mark Rosewater>By that, yeah, The other big thing. I'm sorry. Go ahead.</v>
+
+00:15:48.560 --> 00:15:49.330
+<v Devin Low>No, you.</v>
+
+00:15:49.400 --> 00:16:11.550
+<v Mark Rosewater>Please. Well, the other big thing I know that I was a big proponent of was getting them out of one color. Like one of the problems in Onslaught is if you want to play goblins, they were red. That's what they were. And it made less diversity of deck building because your only choice was red. So you just play the best red cards. And so all of the tribes were at least two colors. I believe in law, and a few of them are more than two.</v>
+
+00:16:13.750 --> 00:16:14.560
+<v Devin Low>And</v>
+
+00:16:16.100 --> 00:16:44.790
+<v Devin Low>Laura was also the very first set interviews planeswalkers, and that was a very hard project and a lot of things could have gone wrong. And it's kind of blows my mind that the fundamental plays watcher structure, we basically got it in Lorwyn the first time out. I mean, the first time we publish it, not the first time we iterated on it internally. And it has held since then where they have loyalty, they offer three abilities, they often have an ultimate, they often have a possibility and sort of moderate minus ability. I know we've done some variations on it since then, but</v>
+
+00:16:46.420 --> 00:16:51.930
+<v Devin Low>fundamentally that structure was good. And of the original 5, Garruk, Liliana,</v>
+
+00:16:52.710 --> 00:16:59.080
+<v Devin Low>Johnny, Chandra, Jace, all those first five got into constructed. They were all like good and limited</v>
+
+00:17:00.610 --> 00:17:09.490
+<v Devin Low>and none of them were like overpowered or insane. And so like we really delivered on a very hard ask. Make the planeswalkers good first time out.</v>
+
+00:17:09.660 --> 00:17:14.850
+<v Mark Rosewater>Yeah, I've, I've talked with Aaron about that too that like it's kind of mind blowing how correct we were like.</v>
+
+00:17:15.840 --> 00:17:17.860
+<v Devin Low>Yeah, kind of like printable now. Like they're all pretty.</v>
+
+00:17:17.870 --> 00:17:23.010
+<v Mark Rosewater>Close. Yeah. No, we, I mean, we did spend a bunch of time as the people who know the history</v>
+
+00:17:24.650 --> 00:17:31.650
+<v Mark Rosewater>originally going to do them and then we didn't think we had them right. So we spent more time and then we, Laura, when we thought we had it, obviously we did, but</v>
+
+00:17:33.040 --> 00:17:35.950
+<v Mark Rosewater>OK. So did you work on anything else in that block?</v>
+
+00:17:37.080 --> 00:17:41.620
+<v Devin Low>I let's see I was the Co designer and developer on Shadowmoor.</v>
+
+00:17:44.590 --> 00:18:15.240
+<v Devin Low>I I remember that one of the issues with Lauren also is that it was trying to deliver on a QT fairy tale world that would set up the horror of the world turning evil in Shadowmoor happened right? Lorwyn is bubbling brooks beautiful meadows, pretty happy campers. The terrors. That's names like pie in the face that were just like that's as close you get to violence. It's like a pie in the face and it was overly cutesy in order to have a horrific reveal. When Shadowmoor</v>
+
+00:18:15.380 --> 00:18:29.770
+<v Devin Low>flip the world on its head, some sort of clips happens. All the good creatures are evil, all the pleasant things become sinister, and now The World's End. Nice and creepy. And so much like many horror movies that start with an idyllic start in order to sort of deliver a</v>
+
+00:18:30.560 --> 00:19:00.590
+<v Devin Low>terrifying reveal, that was what is going for on the creative side. But the problem is that in a movie that the horrifying reveal happened 20 minutes in. And in Lauren's case, you had to wait six months to get the real Shadowmoor. And that was too long. It was too cutesy and too pacifistic to be what magic was for three months, six months. And so that creative was a little bit problematic. It was nice that like Shadow could finally like, deliver the ghastly horror. But I thought that</v>
+
+00:19:01.810 --> 00:19:16.670
+<v Devin Low>in terms of delivering a cool storybook world that the throne of Eldrine did a better job at like delivering storybook tropes and also got to do actual human Grimms fairy tale storybook tropes. Whereas Lauren had no humans and you can't do humans fairy tales like Goldilocks and no human.</v>
+
+00:19:17.780 --> 00:19:24.130
+<v Mark Rosewater>OK, so on Shamar, so Shamaa played around with hybrid, you get much any stories of messing with hybrid?</v>
+
+00:19:25.230 --> 00:19:42.670
+<v Devin Low>I thought it was fun that it enabled A monocolor decks. In some ways you could sort of say I've got all these RG, RG like like gruel, gruel, gruel, hyper manic arts and some Raptors, Raptors, Reactos, hyper manic hearts. I can play them both in monitored or I can play them in their own respective color pairs.</v>
+
+00:19:44.670 --> 00:20:14.740
+<v Devin Low>I thought that chroma is a good example of something that was not well liked when it was presented because the flavor was nothing and having it come back as devotion in Theros was a lot more popular because the flavor delivered. Why multimedia symbols in the card were helping you. Like on the notion of why would help you to have a bunch of cards on the board that have red, green hybrid costs in their upper right corner of the card. Like why would that help you? The chroma answer was I don't know.</v>
+
+00:20:14.810 --> 00:20:43.210
+<v Devin Low>The way we did it and in through is the idea that Fasa is pleased that she has many worshippers that love blue. And the more Blue Man symbols they have in their corner, the more devoted the Arctic blue. Obviously they won't come the battlefield. They don't have double around, so they must love blue. And so she'll be really impressed when you have a bunch of, you know, Lord Volantis or equivalent double blue cards around that really delivered the flavor much better. And so the mechanic that was basically shunned and even tied became popular in there.</v>
+
+00:20:43.440 --> 00:20:46.360
+<v Mark Rosewater>So there's another reason, by the way. I mean, you're correct. I think the flavor was a big.</v>
+
+00:20:46.820 --> 00:20:50.850
+<v Mark Rosewater>The other problem is chromo chroma didn't have a consistent place that looked</v>
+
+00:20:51.780 --> 00:21:12.350
+<v Mark Rosewater>like this chroma cart cared about pips in the graveyard. This cared about pips on the onboard like so there wasn't a consistent devotion said, Hey, I'm just caring about this one thing and it allowed you to make a deck about it because all the cards cared about the same thing and that. So anyway, there's a mechanical I think mistake made with Chrome as well as the the flavor would agree was kind of unfocused as well. So,</v>
+
+00:21:13.460 --> 00:21:31.520
+<v Mark Rosewater>but anyway, it's a good, it's a great example of how we try something and it didn't work. And we sort of said, OK, why didn't this work and figured out how to make it work. You can't always do that. But if promo was a good example. OK so next after Lorwyn and Shadowmoor was Shards of Alara.</v>
+
+00:21:32.390 --> 00:21:34.340
+<v Mark Rosewater>So what's your memory of Shards of Alara?</v>
+
+00:21:34.570 --> 00:21:54.060
+<v Devin Low>Yeah, I was the lead final designer, developer of Chazara and it so now it said this year my heart, it sort of took the Guild structure from Ravnica and sentenced to three colors. And one thing that I sort of tried to get Brady on board with from a creative standpoint was</v>
+
+00:21:55.410 --> 00:22:14.070
+<v Devin Low>that with three colors, we have an opportunity to not say that each three color chart is defined by the three colors that it is, but it could be defined by the two colors that it isn't. And so if Bant is the white, blue-green triad, then what would it mean to have a world where there was no chaos and there was no death?</v>
+
+00:22:14.990 --> 00:22:44.950
+<v Devin Low>And so in Band's case, what that led to was they don't fight to kill each other. They fight for honor and in tournaments and to have these sort of like honorable duels. And so that ended up feeding into exalted that Tinsman sort of pitched and his sort of mini team delivered in that you're just going to have a tournament or dual. That means you pick your best fighter, lie behind him, chairman, and then send him out the battlefield, the hill, just the other guy. It's not going to be a sort of raucous melee, a bunch of guys hacking each other with axes. It's going to be 2 noble</v>
+
+00:22:45.050 --> 00:22:57.840
+<v Devin Low>lawyers with a bunch of signals on them and they're going to fight each other. And so that's a cool example of like how to do some creative and have the creative eventually affect the the world building.</v>
+
+00:22:58.200 --> 00:23:01.110
+<v Mark Rosewater>OK. So question for you, were you on any of the mini teams?</v>
+
+00:23:02.020 --> 00:23:02.840
+<v Devin Low>Uh,</v>
+
+00:23:03.890 --> 00:23:05.860
+<v Devin Low>I'm trying to remember. It has been many years.</v>
+
+00:23:05.930 --> 00:23:13.400
+<v Mark Rosewater>Well, I'll say this, I I know the three minute teams I was on. I don't think you and I are on the same mini team. So I ran Esper, I was on Naya, I was on Band.</v>
+
+00:23:13.890 --> 00:23:20.590
+<v Devin Low>It's possible that I was like a big customer for the mini teams and so I was not on them so that I could like critique their work more aggressively.</v>
+
+00:23:20.600 --> 00:23:22.700
+<v Mark Rosewater>You know, I mean, that might have been true, OK.</v>
+
+00:23:24.260 --> 00:23:28.710
+<v Devin Low>I do remember that the black red green triad AK Jund</v>
+
+00:23:31.600 --> 00:23:33.380
+<v Devin Low>came back and wanted to do</v>
+
+00:23:34.230 --> 00:23:36.290
+<v Devin Low>pray or devour I guess it's called</v>
+
+00:23:37.120 --> 00:23:46.570
+<v Devin Low>and I and some other helpers said no no no it's not gonna work. Well, have a bunch of cards in the same Shard that</v>
+
+00:23:47.910 --> 00:24:03.240
+<v Devin Low>all wanted tacos. A bunch of creatures like devour, devour something. It's something like devour 2. When this comes into play and the creature comes into play, you may sacrifice any number of creatures. For each creature you sacrifice this way, put 2 + 1 + 1 counters on the create you just cast right? So you gonna play dragon, It's going to eat a bunch of other little goblin</v>
+
+00:24:05.000 --> 00:24:30.340
+<v Devin Low>tokens and he's gonna become a huge drag. And sometimes they also said after you do a sacrifice saying do damage equals creatures power to to some target. And so to give you some further benefit for sacrificing guys or something based on the power that makes it worth a lot of security guys. And but it was true then and it's true now that it's not good to like have your deck have 12 guys and that say sacrifice 3 creatures puts into play because where are these creatures sacrifice? And we did do things in the Shard to</v>
+
+00:24:30.960 --> 00:24:31.940
+<v Devin Low>give you,</v>
+
+00:24:33.090 --> 00:25:03.760
+<v Devin Low>you know, make 2 goblin tokens and have some guys make cyclists and they die and have make a bunch of ones you can sacrifice and ways to get them food to eat. And that was a big part of sort of like food chain identity of Jund. But we just knew that a million things like that wouldn't be good. And so we were trying to say, well the keyword should be death triggers. And whenever guy dies you get a benefit. And that way it works in combat, it works nipple up your dudes, it works when you sacrifice things, you still have 3 or 4 big creatures that scrunchies come playing benefits and they can tickle the death triggers. That'll work out,</v>
+
+00:25:04.460 --> 00:25:04.960
+<v Devin Low>but</v>
+
+00:25:07.610 --> 00:25:31.450
+<v Devin Low>Bill Rose and others were emphatic that it's this cooler to eat a bunch of goblins giant dragon than to like get little incy wincy triggers on guys dying. And so we should headline giant creative hours, get big and have the quiet part be a bunch of creatures care about death triggers. That would support staff, but they are not keyword or ability to work. And I think that was wise and that Devour is</v>
+
+00:25:32.130 --> 00:25:36.470
+<v Devin Low>a more splashing mechanic, even it's not something that like spikes, are big fans of.</v>
+
+00:25:37.520 --> 00:25:46.330
+<v Mark Rosewater>Yeah, so the the the team I LED, as I said, I've gone through many teams was Asper team. And so the big thing we did is just made all of our creatures, artifact creatures, right?</v>
+
+00:25:46.800 --> 00:25:47.870
+<v Devin Low>They colored artifacts also.</v>
+
+00:25:47.880 --> 00:25:49.360
+<v Mark Rosewater>Yeah, colored. They were colored.</v>
+
+00:25:50.300 --> 00:25:54.130
+<v Devin Low>Game just become Evergreen whereas that was once a weird one off set theme.</v>
+
+00:25:54.270 --> 00:25:57.300
+<v Mark Rosewater>Yeah, that was the first time we had done colored artifacts, I think.</v>
+
+00:25:58.650 --> 00:26:00.320
+<v Devin Low>If you just, I had one, I think to sort of say.</v>
+
+00:26:00.330 --> 00:26:13.570
+<v Mark Rosewater>Alright, future say had does the throne thrown forward for it, but right, right. In fact, The funny thing is the future side card was meant to be a throw forward for New Phyrexia, not for here. But we needed it. So I put it. I did it here.</v>
+
+00:26:14.850 --> 00:26:23.030
+<v Mark Rosewater>Remember, that was when we first pitched that it was just people thought it was, It was fun, but quirky and so.</v>
+
+00:26:23.300 --> 00:26:35.920
+<v Devin Low>But it turns out have a nice mechanical play value to like have our backs are going in some decks and makes it less likely broken etcetera, etcetera. So I think it is good to have you know which calls are kind of stuff that is color identified.</v>
+
+00:26:36.570 --> 00:26:46.480
+<v Mark Rosewater>OK, so I'm I'm I'm not too far from my work. So the last thing I know you worked on was the Zendikar block worked on Zendikar. So it was like working on Zendikar.</v>
+
+00:26:47.190 --> 00:26:48.600
+<v Devin Low>Yeah, I can remember,</v>
+
+00:26:50.180 --> 00:27:21.310
+<v Devin Low>I can remember Mark relentlessly pitching his vision for the set and try and get her on board cause he kept saying, you know, it's all about lands, right? He wanted to land, but for years no one ever let him do it. This is another example. Everyone being sick in the Bible or Mark passionately pursues an excellent idea and triumphs. But one day he started saying land of Palooza instead of saying lands matter. And that made it like more exciting and still somehow and people got more interested and then they started saying the sets of maps, chats and traps and maps were a thing you must follow that eventually gets you to a treasure if you do it right. And</v>
+
+00:27:21.440 --> 00:27:41.400
+<v Devin Low>she became the quest mechanic inside the car does enchantments that are, you know, search for such and such vintage cars on them. And then once it gets some counters because the actions you took it, it explodes and does Moss right? Like it says something like whenever you attack the creature, put a quest token on this quest and when he gets 7 quest tokens on it, it flips into something awesome, explodes to someone else. The maps and then the chaps where the allies.</v>
+
+00:27:42.060 --> 00:28:04.200
+<v Devin Low>We just sort of a modified sliver mechanic of a bunch of juice and five colors that work together to make Austin Clyde reflects. And then the traps were things like mindbreak trap that say when your opponent does the wrong thing, you can play this reduced cost and and suddenly screw them. And so all those things did did go the distance and in in modified form did make it the set. So matchups and traps became reality as well as Linda plays them.</v>
+
+00:28:04.270 --> 00:28:12.270
+<v Mark Rosewater>Well, what happened was once we started with lands and then we added the adventure world, and so is all the land mechanics plus the adventure world mechanics, right? So yeah,</v>
+
+00:28:12.430 --> 00:28:14.840
+<v Mark Rosewater>the map shaft and traps where the adventure world part.</v>
+
+00:28:15.030 --> 00:28:31.410
+<v Devin Low>And like, honestly, like if you had said like quest allies and traps, I think it would have gotten less traction. But like literally making things rhyme. God feels head made it fun, made it silly. And it's like Mark communication background strikes again. And that you found a way to sort of pitched the idea to make it make it more catchy. And that did pay.</v>
+
+00:28:31.420 --> 00:28:37.680
+<v Mark Rosewater>Off, yeah. One of the things I don't think people realize is how much of the internal selling is important. There's a lot of pitching.</v>
+
+00:28:37.690 --> 00:28:42.210
+<v Devin Low>A lot of the job is designer and designer too. That's a lot of the jobs. Like convincing people this will work.</v>
+
+00:28:43.260 --> 00:28:50.810
+<v Mark Rosewater>OK so we're I'm not too far from from work so any final memories of working on magic? Any last thoughts?</v>
+
+00:28:50.880 --> 00:28:54.610
+<v Devin Low>It was a dream come true. When I was a kid.</v>
+
+00:28:55.350 --> 00:28:59.620
+<v Devin Low>I had a There's a board game Dragon Magazine called File for Team. It's all about</v>
+
+00:29:01.110 --> 00:29:18.250
+<v Devin Low>making board games. And the joke of the game was that as you try to push these board games through different departments, like, you know, concept and design and art direction and editing, there's a million chances that the the the games will get diverted to file 13 just the garment. And so your games cancelled all the time and like hardly ever comes out. And that that's that's the joke, that father game</v>
+
+00:29:18.910 --> 00:29:49.180
+<v Devin Low>and that game has a, a stage of the game evolution called play testing. And it says something like play testers are paid, but again, the name on the back of your credits, but you can't eat the back of the credits. And so they usually end up starving to death in a cardboard box. And that has stuck in my head is like, if you work on games, you will starve to death in cardboard box. And I was sure that you could not like, you know, feed yourself or definitely not feed a family or send your kids to college if you work on games. And so when I went out to his is at first I thought this, this can't be a career, but it'll be like a fun sort of like after grad school</v>
+
+00:29:49.440 --> 00:29:50.250
+<v Devin Low>job to take.</v>
+
+00:29:50.920 --> 00:29:54.080
+<v Devin Low>And when I got there, I saw that no</v>
+
+00:29:55.030 --> 00:30:25.310
+<v Devin Low>people had kids there. They were raising them. They like were functioning adults in normal society. It's not about feeling Garber boxes. And this is like a thing that is plausible to sort of have a career in. And so that helped me realize that I could do that too. And I met you sort of like become a full-time game designer and tabletop and video games. And so it was, it was weird that it had never crossed my mind like pursue game designer career until the whole offered thing came up. And so it's wild how many coincidences,</v>
+
+00:30:25.390 --> 00:30:36.220
+<v Devin Low>hard life, how many opportunities there are, like, you know, all the, all the, all the all the bridges, villages and luck I've had is just astounding. But I'm very grateful I got to spend some time there. So anyway, five years there.</v>
+
+00:30:36.600 --> 00:30:48.450
+<v Mark Rosewater>Yeah, it was, it was, I mean, like I said, I one of the fun things of doing these interviews is getting talked with people that I worked with for a long time that I don't get to work with currently. So. Right. So I miss you, Devin. It was, it was it's a I do.</v>
+
+00:30:49.270 --> 00:30:51.160
+<v Mark Rosewater>It was I I did enjoy working with you.</v>
+
+00:30:51.210 --> 00:30:52.490
+<v Devin Low>Yeah, it was fun. Good times. We didn't.</v>
+
+00:30:53.390 --> 00:31:04.330
+<v Mark Rosewater>OK, so I apparently I'm at my desk so we all know that means means at the end of my drive to work. So instead of talking about magic, it's time for me to be making Magic. So, Devin, I want to thank you for being with us.</v>
+
+00:31:04.940 --> 00:31:05.920
+<v Devin Low>Thank you for having me, appreciate.</v>
+
+00:31:05.930 --> 00:31:09.420
+<v Mark Rosewater>It and everyone, I will see you next time. Bye bye.</v>

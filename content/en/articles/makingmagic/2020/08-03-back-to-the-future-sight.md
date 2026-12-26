@@ -288,13 +288,11 @@ Until then, may you enjoy predicting where your life is headed.
 
 ##### #761: Devin Low
 
-##### #761: Devin Low
-
 31:09
 
 In this podcast, I talk with Devin Low, former *Magic* head developer, about his time working on *Magic*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork761_devinlow_aaDhw08D.mp3)
+[Listen and read the transcript](/podcasts/53bfd86b0e19cf67f09e451cfb94450399a3f926e02a6d5af255562826b94479) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork761_devinlow_aaDhw08D.mp3)
 
   
 
@@ -302,14 +300,12 @@ In this podcast, I talk with Devin Low, former *Magic* head developer, about his
 
 ##### #762: Mike Turian
 
-##### #762: Mike Turian
-
 35:19
 
 In this podcast, I talk with Mike Turian, Pro Tour Hall of Famer and coworker. I talk with him about his time working as a *Magic* developer and his current job as principal product designer. What is that? Listen and learn.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork762_miketurian_Js39DJs0.mp3)
+[Listen and read the transcript](/podcasts/fc07a9ecd0388a89c55f2ca1f46f87035f7b5d1618666c1c4523f41fef93d6ec) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork762_miketurian_Js39DJs0.mp3)
 
-*   [**Episode 760**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork760_shivambhatt_jYw2sJd8.mp3) Shivam Bhatt
-*   [**Episode 759**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork759_sheldonmenery_27dhyGs7.mp3) Sheldon Menery
-*   [**Episode 758**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork758_dougbeyer_83ndsuUD.mp3) Doug Beyer
+*   [**Episode 760**](/podcasts/a3e803ad594158037b0db2e8b6eb0ed720695b45cb5729ec4f6c7de019a82ac9) Shivam Bhatt · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork760_shivambhatt_jYw2sJd8.mp3)
+*   [**Episode 759**](/podcasts/f0d41744202ca426d1e7001fecac8b8c2d0c1bb17bcf84492dc2d540124c6c3c) Sheldon Menery · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork759_sheldonmenery_27dhyGs7.mp3)
+*   [**Episode 758**](/podcasts/4df7fd0a0509eb20b4f1f93d4c819b6a5265a25a02b87cd756c8b2d4ead112f0) Doug Beyer · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork758_dougbeyer_83ndsuUD.mp3)

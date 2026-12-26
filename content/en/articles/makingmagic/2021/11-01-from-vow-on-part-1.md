@@ -212,13 +212,11 @@ Until then, may you get all the Blood you need.
 
 ##### #881: Strixhaven with Yoni Skolnik
 
-##### #881: Strixhaven with Yoni Skolnik
-
 34:33
 
 I sit down with Designer Yoni Skolnik, and we talk about the design of *Strixhaven: School of Mages*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork881_stxwithyoni_Mwusdy23.mp3)
+[Listen and read the transcript](/podcasts/28be3647b969f7458781876671942e55a4564d8ca5117bc11591ff440e079ed3) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork881_stxwithyoni_Mwusdy23.mp3)
 
   
 
@@ -226,14 +224,12 @@ I sit down with Designer Yoni Skolnik, and we talk about the design of *Strixhav
 
 ##### #882: Color Pie Changes 2021, Part 1
 
-##### #882: Color Pie Changes 2021, Part 1
-
 30:10
 
 I recently posted an update to my Mechanical Color Pie article. This is part one of a two-part series where I talk about the changes.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork882_colorpiechanges2021part1_Mwu23snw.mp3)
+[Listen and read the transcript](/podcasts/6eb210469cfdbc122db279cd4888eb5ed8f5032e13684bc7c0cf25dee896804f) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork882_colorpiechanges2021part1_Mwu23snw.mp3)
 
-*   [**Episode 880**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork880_cardsstartingwithx_js7dhswy.mp3) Cards Starting with X
-*   [**Episode 879**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork879_magic2010withaaron_23sydgwE.mp3) *Magic 2010* with Aaron Forsythe
-*   [**Episode 878**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork878_planarchaoscolorpie_7hYwrrED.mp3) Planar Chaos Color Pie
+*   [**Episode 880**](/podcasts/34096e39dfe88578ee1aa1ae76d8b7acc5baf1f92975ffe534536eb529ce15a1) Cards Starting with X · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork880_cardsstartingwithx_js7dhswy.mp3)
+*   [**Episode 879**](/podcasts/6eabff48425c9f6197353d239570e1920ccb5bf998beb06c0c6003423ee8313c) *Magic 2010* with Aaron Forsythe · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork879_magic2010withaaron_23sydgwE.mp3)
+*   [**Episode 878**](/podcasts/a2981ec36e90cd3d393b3137f0c50c666db4a4dc49a3d876cc98ea0cd5dfcbf8) Planar Chaos Color Pie · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork878_planarchaoscolorpie_7hYwrrED.mp3)

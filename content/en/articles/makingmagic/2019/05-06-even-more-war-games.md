@@ -240,13 +240,11 @@ Until then, may you play with a lot of planeswalkers.
 
 ##### #633: Morningtide, Part 3
 
-##### #633: Morningtide, Part 3
-
 41:54
 
 This is part three of my three-part series on card-by-card design stories from *Morningtide*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork633_morningtidepart3_J4hT1ifT.mp3)
+[Listen and read the transcript](/podcasts/cc7244ac7dbd426b3f9569ef64a6a71d9d28bbe882b02e0ceab1676a73ec27ac) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork633_morningtidepart3_J4hT1ifT.mp3)
 
   
 
@@ -254,14 +252,12 @@ This is part three of my three-part series on card-by-card design stories from *
 
 ##### #634: Rabiah Scale, Part 1
 
-##### #634: Rabiah Scale, Part 1
-
 39:34
 
 This is part one of a two-part series exploring the Rabiah Scale, a scale talking about how likely we are to visit or revisit certain planes in a Standard-legal set.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork634_rabiahscalepart1_asUwe45T.mp3)
+[Listen and read the transcript](/podcasts/08ec3ef1ac23c1fd63468be68518aac14e319a618cffac18c06ff12f5e5c348a) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork634_rabiahscalepart1_asUwe45T.mp3)
 
-*   [**Episode 632**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork632_morningtidepart2_fjDe93Ii.mp3) *Morningtide*, Part 2
-*   [**Episode 631**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork631_morningtidepart1_weU34YIL.mp3) *Morningtide*, Part 1
-*   [**Episode 630**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork630_fiverequestsiignore_fj7U8IiL.mp3) Five Requests I Ignore
+*   [**Episode 632**](/podcasts/c8c05d56e3fbf068716f9db293dec286e3589c929a97548a80b2395e6c581f5d) *Morningtide*, Part 2 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork632_morningtidepart2_fjDe93Ii.mp3)
+*   [**Episode 631**](/podcasts/30554f72f2edafc5bf5ad8f38ca4310440f1179a60166f5294e0d1ea652de858) *Morningtide*, Part 1 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork631_morningtidepart1_weU34YIL.mp3)
+*   [**Episode 630**](/podcasts/1dfb1e9bd51d5dd298ab57ba73f704124f2bc471cbdce032ec6eb99acfc3ba96) Five Requests I Ignore · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork630_fiverequestsiignore_fj7U8IiL.mp3)

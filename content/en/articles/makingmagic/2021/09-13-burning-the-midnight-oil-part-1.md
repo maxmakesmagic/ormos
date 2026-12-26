@@ -264,6 +264,8 @@ Join me next week when I continue sharing *Innistrad: Midnight Hunt* card-by-car
 
 Until then, may you have fun in or out of the full moon.
 
-*   [**Episode 866**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork866_equipmentpart2_237hsdge.mp3) Equipment, Part 2
-*   [**Episode 865**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork865_stxwithtaylor_j23hdhwy.mp3) *Strixhaven* with Taylor Ingvarsson
-*   [**Episode 864**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork864_equipmentpart1_djfwuehE.mp3) Equipment, Part 1
+*   [**Episode 868**](/podcasts/a33139e3caa44eca3b4a69b1d1c25d7c483e8c5669fac56b7d5583077f86fff0) Magic Showcase 2021 Video · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork868_mtgshowcase2021video_Ju237sfh.mp3)
+*   [**Episode 867**](/podcasts/dfd8649d6fb8eb43bfc7cdb8c94d68c6227ff605a355e3e574201a5f9bf53deb) Unstable with Glenn Jones · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork867_unstablewithglenn_238sdjwy.mp3)
+*   [**Episode 866**](/podcasts/2042f5467e041b8cc95f49b5513b22e84aed1ea9c1d862b004ee9805edbd7ca0) Equipment, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork866_equipmentpart2_237hsdge.mp3)
+*   [**Episode 865**](/podcasts/4d0703d077680ff3279827b7135a6c6f2a41494cb9e7eeed3df8f24367fcd740) *Strixhaven* with Taylor Ingvarsson · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork865_stxwithtaylor_j23hdhwy.mp3)
+*   [**Episode 864**](/podcasts/9d686ee468367d17fe6244db26a33cf358e4f1e3076f198f17cac29b83e79ec8) Equipment, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork864_equipmentpart1_djfwuehE.mp3)

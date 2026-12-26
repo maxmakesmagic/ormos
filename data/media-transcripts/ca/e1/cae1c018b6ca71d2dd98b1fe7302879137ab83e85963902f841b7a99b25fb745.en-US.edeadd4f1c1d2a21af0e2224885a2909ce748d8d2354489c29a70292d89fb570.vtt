@@ -1,0 +1,466 @@
+WEBVTT
+
+00:00:01.360 --> 00:00:14.940
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work at home edition. So I'm using my home time to talk with people. So today I've Andrew Brown and we're going to talk about Zendikar Rising. Hey, Andrew.</v>
+
+00:00:15.530 --> 00:00:16.660
+<v Andrew Brown>How's it going, Mark?</v>
+
+00:00:16.890 --> 00:00:28.660
+<v Mark Rosewater>OK, so I talk a lot about the very beginning of design, but today we're going to talk about the end of design. So talk all about play design. So so you you are in charge of play design.</v>
+
+00:00:29.880 --> 00:00:45.130
+<v Andrew Brown>Yeah, I'm the technical leader of play design. So basically what that means is I'll make all of the final decisions on numbers designs just to make sure that we're making the best thing we can possibly make.</v>
+
+00:00:46.100 --> 00:00:56.550
+<v Mark Rosewater>OK. So just also to be clear, I had Melissa on not super long ago and she we talked a lot about the casual and you're the more the competitive interplay design, correct?</v>
+
+00:00:57.310 --> 00:01:11.120
+<v Andrew Brown>Uh, yeah, it's competitive and it's also just limited balance as well. So we we also ensure that, you know, all the colors are relatively close together for limited as well, which is kind of another dimension to work.</v>
+
+00:01:11.750 --> 00:01:28.140
+<v Mark Rosewater>OK. So we're going to use today, we're going to use IndyCar Rising as our example of what we're going to talk about. But I'm hoping to you today as an example for people understand like all what play design does, because there's a lot, a lot, a lot to play design does. So I want to hit as much as we can of that today, at least in that we can hit in half an hour.</v>
+
+00:01:28.340 --> 00:01:38.360
+<v Mark Rosewater>OK, so Zendikar Rising, I did the initial vision design. I handed it off to Erik Lauer. Did Eric hand it off or did Eric take it all the way through?</v>
+
+00:01:39.670 --> 00:01:48.000
+<v Andrew Brown>It was kind of Eric started working a lot more on another project, OK. And we were like, Oh, well, I guess</v>
+
+00:01:48.640 --> 00:01:56.210
+<v Andrew Brown>we should have somebody else be in charge. So I took over for about the last 2 1/2 months of set design.</v>
+
+00:01:56.620 --> 00:02:05.050
+<v Mark Rosewater>OK, so when you took the file over, where were things? Where was Zendikar rising at the point where you first started working on it? He took it over at least.</v>
+
+00:02:06.120 --> 00:02:10.690
+<v Andrew Brown>Yeah. I mean, I'd, I drafted it and, you know, thought about a lot of the</v>
+
+00:02:11.550 --> 00:02:30.080
+<v Andrew Brown>packages of cards for a while, but when Eric handed over to me, it was roughly in about the shape you see it now. Maybe some numbers were different, maybe we had some rares that didn't show up, but it was pretty close to the final product. I would say it was like 70 to 75% done.</v>
+
+00:02:30.390 --> 00:02:41.780
+<v Mark Rosewater>And OK, so I just want to run through the main things in this ad and I think these were all there when you took over. So for example, landfall got brought back. It had the party mechanic. There were the modal double faced</v>
+
+00:02:41.850 --> 00:02:43.650
+<v Mark Rosewater>cars with the lands on the back.</v>
+
+00:02:44.880 --> 00:02:49.430
+<v Mark Rosewater>There was, uh, the equipment attached. All that was there, right?</v>
+
+00:02:49.620 --> 00:02:51.290
+<v Andrew Brown>Right. Yes, all of that was there.</v>
+
+00:02:51.360 --> 00:03:01.140
+<v Mark Rosewater>OK. So a lot of what play design doing, it's not determining what's in the set from a larger meta sense, but more in the the fine-tuned granular sense, correct?</v>
+
+00:03:01.820 --> 00:03:24.930
+<v Andrew Brown>Right. Like we knew that we wanted five mythic DFC lands that could come in untapped if you paid 3 life. So a lot of what play design did there was actually come up with the designs of what the spell side does. So for example, America's Call was the we came up with oh</v>
+
+00:03:25.730 --> 00:03:29.730
+<v Andrew Brown>sure it's a white landed on the other side. It's 2 angels that give your team indestructible.</v>
+
+00:03:30.950 --> 00:03:35.440
+<v Andrew Brown>So we don't, we don't necessarily come up with a lot of the concepts. We just kind of fill in the blanks.</v>
+
+00:03:36.430 --> 00:03:49.040
+<v Mark Rosewater>Right. And, and, and the other thing that that people need to understand is when we talk about knobs, I think people really tend to think of numbers as knobs, like changing the manicotti. But there are actually a whole bunch of different jobs that we can change.</v>
+
+00:03:50.270 --> 00:04:03.720
+<v Andrew Brown>Yeah, there's, yeah. One of the best things about Magic design for me is that you can change the power level of a card by doing so many different things. Like each color has so many different,</v>
+
+00:04:04.430 --> 00:04:22.480
+<v Andrew Brown>you know, keywords. There are changing ETB effects to attack triggers to dyes, triggers to upkeep triggers to end step triggers, where like you can really move around so many effects to different timings that it gets really interesting when you're trying to hit that really small landing strip of the right power level.</v>
+
+00:04:22.730 --> 00:04:26.750
+<v Mark Rosewater>Yeah, one of the big challenges, like one of the things that I find interesting is</v>
+
+00:04:27.460 --> 00:04:57.390
+<v Mark Rosewater>Magic, like you have to cost things in whole numbers, right? And that like one of the like there's a huge difference between, you know, one and a blue in two and a blue. Those are there's a big gap there. And that I know one of the challenges for you guys is you're trying to really, especially on competitive cards, you know, you're trying to really Max out like, hey, you're getting everything you're paying for. It's trying to find ways to fill in the gap because the man on there's only so much you can do with the man. Like the increments are are somewhat far apart in a fine tuning</v>
+
+00:04:57.460 --> 00:04:57.740
+<v Mark Rosewater>alright.</v>
+
+00:04:59.630 --> 00:05:05.880
+<v Andrew Brown>Yeah, definitely. Although I will say in sunsets I do love half mana a lot.</v>
+
+00:05:07.530 --> 00:05:08.410
+<v Andrew Brown>Super fun.</v>
+
+00:05:10.670 --> 00:05:30.820
+<v Andrew Brown>But yeah, it's definitely one of the the largest struggles for our group in terms of coming up with the right costs for the right effects. Sometimes things just don't work out and we just have to kind of maybe move it higher up the curve than we want it to. And then sometimes things actually do work out and we get that super sweet parallel spot.</v>
+
+00:05:31.250 --> 00:05:36.070
+<v Mark Rosewater>OK, so let's take the land, the rare lands as an example since you brought them up. OK, so</v>
+
+00:05:36.790 --> 00:05:42.630
+<v Mark Rosewater>you guys get the land. So like what, what happens? How how do you figure out what the right thing to do with the lands are? How do you figure that out?</v>
+
+00:05:44.130 --> 00:06:15.100
+<v Andrew Brown>So the first thing that we do generally is we look what set design has given us and we say, huh, is this the rate that we would want to try this out at in terms of playing it in a constructed format? So we look at it, we'd say, OK, looks about right, maybe down Amanda, maybe up Amana. And then we play tests from there. Sometimes it would be like oh we look at the card and we're like oh that rare is too similar to something that we already have.</v>
+
+00:06:15.220 --> 00:06:23.980
+<v Andrew Brown>We'll ask the set design team to redesign it to something else that doesn't overlap with the card we already like from something maybe 2 sets ago.</v>
+
+00:06:24.920 --> 00:06:41.180
+<v Andrew Brown>So there's a lot of different outcomes that happen. But normally what would happen is we see the lands and we're like, OK, we'll try this, maybe plus a power. And then we'll go through our normal process where we play it, iterate on it, maybe move some numbers around, and then end up on the final card.</v>
+
+00:06:42.520 --> 00:07:04.020
+<v Mark Rosewater>And I mean, I know the lands were tricky cause like for example, they don't have a mana cost. And you know, at some level the one thing that's neat about the MDC is the modal double faced lands where you had to land on one side is that there's a lot of people underestimate the value of choice, right? That choice, it's really powerful.</v>
+
+00:07:05.260 --> 00:07:05.890
+<v Mark Rosewater>And so</v>
+
+00:07:06.740 --> 00:07:25.220
+<v Mark Rosewater>the the the key to the land for you guys was trying to figure out like, well, we know what this like we the land was always the same at some level that it's going to be either it was a tap land for everything at uncommon below and then it was untapped. Pay three life. Oh, was it always pay three life? Was it ever? Do you guys try two life or four life?</v>
+
+00:07:25.270 --> 00:07:35.870
+<v Andrew Brown>It was always three life. We always went for three life and we wanted the one thing that we wanted to make sure on the backsides is that they were bigger and splashier effects because the</v>
+
+00:07:36.730 --> 00:07:41.800
+<v Andrew Brown>the lands below mythic were more like, you know, cheaper mana cost, less impactful cards.</v>
+
+00:07:43.380 --> 00:08:12.950
+<v Andrew Brown>One of the one of the ways I like to think about balancing choice is let's take a card like Cryptic Command. That's a card most people know. If you look at the modes of Cryptic command, if we were to cost some of them individually, they would generally be about two mana. So essentially Cryptic Command is a format, a card because there are two two random notes stapled to it. So one of the heuristics we had for making some of the Strixhaven charms is we</v>
+
+00:08:13.260 --> 00:08:22.080
+<v Andrew Brown>take the Manticos, let's say it's three mana and then we would pick four things that we think are about costed it 1 1/2 mana.</v>
+
+00:08:23.330 --> 00:08:39.520
+<v Mark Rosewater>So real quickly for my audience just because they don't always know the cards off the top of their head. Cryptic Command is 1 blue, blue, blue SO4 mana 3 which is blue. Choose to instant. Choose two. Counter target spell. Return target permit to its owners. Hand tap all creatures your opponents control. Draw card.</v>
+
+00:08:40.300 --> 00:08:40.560
+<v Andrew Brown>Yep.</v>
+
+00:08:41.490 --> 00:08:45.660
+<v Mark Rosewater>And none of those, I mean those are all those effects are worth about how much?</v>
+
+00:08:46.540 --> 00:08:47.990
+<v Andrew Brown>Yeah, about about</v>
+
+00:08:50.050 --> 00:09:08.670
+<v Andrew Brown>about two men. Each counterspell is generally 2 1/2 men. A draw a card is generally 1 1/2 mana, so that's the difference there. But Balance and Tap All Your Creatures both are about Tumana. So that's why I think the heuristics are good with Cryptic Command. In terms of all of them, each of the mode costs two.</v>
+
+00:09:10.400 --> 00:09:29.500
+<v Mark Rosewater>Yeah. And it's interesting how the other thing that I'm always fascinated watching play design is how much you have to draft of what has happened before. Like how much the knowledge you guys have is, well we did think a thing before and this is kind of like that and trying to use old things to figure out what new things are.</v>
+
+00:09:30.810 --> 00:10:00.660
+<v Andrew Brown>Yeah, that's a huge part of our work. It's really important to have like a large library of cards in your head in terms of how they were played in their time. So yeah, it is definitely a lot of memorization. But it's a lot of fun too, cuz I got to remember the times I was at my local store, like drafting new for Axia. And then we make a card similar to that. And then it's like, oh, hey, I remember that card</v>
+
+00:10:00.750 --> 00:10:09.110
+<v Andrew Brown>was about at that power level. And then I use my reference point there to kind of make a quick judgment on what I think the power level would be.</v>
+
+00:10:09.150 --> 00:10:22.370
+<v Mark Rosewater>OK, so I'm going to take a mechanic from the set, and then you're gonna tell me what in the past you looked at to try to figure out how to make it work. OK, so the party mechanic, for those who might not know it, it cared about. There were four different creature types,</v>
+
+00:10:23.880 --> 00:10:27.440
+<v Mark Rosewater>Warrior, Wizard, Cleric and</v>
+
+00:10:29.190 --> 00:10:47.110
+<v Mark Rosewater>rogue. And OK, so it wanted you to have one of each of those is representing sort of like an adventuring party that you would see in games like Dungeon Dragons. Right, right, right. OK, so we give you party that that's we've never quite done that before. So what do you look at to figure out how to make party work?</v>
+
+00:10:48.590 --> 00:11:18.460
+<v Andrew Brown>Umm. So the first thing I think about is it is requiring, it's a pretty difficult deck building quest to send a person on in terms of fitting in four different types that you're gonna have at different times. There really isn't a good one for one analog. But one of the things that I used to think about is Modern Affinity, because that deck is generally comprised of three different things,</v>
+
+00:11:18.530 --> 00:11:25.330
+<v Andrew Brown>which is like your cheap things, your mana producers, and then your haymakers like Arcbound Ravager. So</v>
+
+00:11:26.190 --> 00:11:38.080
+<v Andrew Brown>in a sense, I think that was the closest parallel to me in terms of thinking about the deck building is like juggling a bunch of different pieces together in my head in order to create something cohesive.</v>
+
+00:11:39.750 --> 00:12:09.620
+<v Andrew Brown>So that's the first thing that I would think of. But yeah, I mean, developing party was definitely difficult because, you know, having one or two creatures in play reliably is already hard enough. And, you know, once you get up to four, it's like, well, geez, I don't know. So it was really fun. In terms of coming up, I think my favorite thing about making party cards was coming up with the top end of the rewards. Like we get to write really crazy stuff,</v>
+
+00:12:09.710 --> 00:12:13.260
+<v Andrew Brown>um for like having each of the types.</v>
+
+00:12:15.170 --> 00:12:18.040
+<v Andrew Brown>So I guess that would be my answer.</v>
+
+00:12:18.550 --> 00:12:45.240
+<v Mark Rosewater>Yeah. So one of the things that is interesting because I worked very much in the early and you work on later and and we do interconnect. One of the things for example is there's always a play designer usually Dan on my VIN design teams. And the whole reason to have that person there is to look ahead to all the work you guys do and like catch problems before we got there. Like, you know, and we have check INS, for example, during vision where</v>
+
+00:12:45.320 --> 00:13:03.020
+<v Mark Rosewater>we will come and your team will look at stuff and you'll look at all the mechanics, you'll play with it. And then we have a meeting where you guys go through and say, yeah, we think we can do this. This we're not sure of. And so I think people sometimes think like there's there's no interaction between the parts, but there's actually a lot of interaction between.</v>
+
+00:13:03.030 --> 00:13:07.030
+<v Andrew Brown>The yeah, there's definitely a lot of check-ins and we have to have a lot of</v>
+
+00:13:08.280 --> 00:13:18.480
+<v Andrew Brown>communication to make sure everybody's on the same page. And yeah, I think over the years our cross team communication has improved constantly. And</v>
+
+00:13:19.260 --> 00:13:27.230
+<v Andrew Brown>yeah, it's definitely fun to draft a lot of the early sets because some of the cards I look at and I'm like, ohh, I wouldn't do that.</v>
+
+00:13:28.740 --> 00:13:38.930
+<v Andrew Brown>So it's a nice break from my normal do I make this two or three? And then I see this five and I'm like, oh, that should be two.</v>
+
+00:13:39.890 --> 00:13:42.960
+<v Andrew Brown>So it's a lot of fun for sure.</v>
+
+00:13:43.520 --> 00:13:44.390
+<v Mark Rosewater>OK, so</v>
+
+00:13:46.030 --> 00:14:16.060
+<v Mark Rosewater>OK, so party you you the one thing I found interesting by your answer about party is it's not that you look at something that works exactly the same. Like your answer wasn't let's go look at tribal. It was how does this work in a meta sense? What else works like that so that you can you can get a general sense of it. And I'm always intrigued. Like part of my job is to throw new things into the game and then your team is like, OK, how do we make sure that this is fun and fair and that, you know, this balanced? So in,</v>
+
+00:14:16.160 --> 00:14:21.390
+<v Mark Rosewater>um, in Zendikar rising, what, what was the biggest challenge for you guys to think is Indica rising?</v>
+
+00:14:23.330 --> 00:14:38.140
+<v Andrew Brown>I, I do think party was our biggest challenge. Like I was saying, just like when everybody gets to build their deck with any card they want, you know, keeping a lot of creatures around is really difficult. So coming up with</v>
+
+00:14:39.420 --> 00:14:44.870
+<v Andrew Brown>the creatures and the rewards for party was I think probably the toughest part.</v>
+
+00:14:46.370 --> 00:15:13.400
+<v Andrew Brown>One of the things we did to kind of mitigate the difficulty of, you know, putting a bunch of different creature types in your deck is we would give a lot of the creatures spell effects so that you would be more happy to put them in your deck so that they wouldn't have to take up a spell slot. And then another thing we did was I think we printed 1 rare that had every single party type. So it was kind of, we called it the party glue, the glue of the party, I think.</v>
+
+00:15:13.410 --> 00:15:16.070
+<v Mark Rosewater>There were three of them, but only one was meant for constructed right.</v>
+
+00:15:16.080 --> 00:15:16.550
+<v Andrew Brown>Right, right.</v>
+
+00:15:16.630 --> 00:15:20.940
+<v Andrew Brown>I think the the green rare the elf I'm forgetting.</v>
+
+00:15:22.140 --> 00:15:25.710
+<v Andrew Brown>Yeah, yeah. Tajura Paragon. Yeah, that was the one elf that we</v>
+
+00:15:27.060 --> 00:15:45.050
+<v Andrew Brown>that we wanted to position for constructed. Funnily enough too, that card gets cards of its type and it's also an elf. So we are also thinking about that card for Kaldheim elves as well. So it was kind of serving party and elves at the same time.</v>
+
+00:15:45.090 --> 00:15:52.930
+<v Mark Rosewater>So that's interesting question. How much? When you're working on a particular set, do you have to think about the sets around? Like how much does that influence what you're doing?</v>
+
+00:15:54.500 --> 00:15:57.350
+<v Andrew Brown>It influences us a lot like,</v>
+
+00:15:58.560 --> 00:16:29.070
+<v Andrew Brown>you know, a lot of the, a lot of the set teams sometimes get a little siloed and all of the set leads are different people and they all like different cards. And sometimes they kind of come with, they come up with the same idea of like, oh, I wanna make a hasty formatted green creature, right? But realistically for us, like we would only want one of those every, you know, 3 or 4 sets. So if there's like if there's two super strong</v>
+
+00:16:29.140 --> 00:16:41.160
+<v Andrew Brown>green hasty creatures, 2 sets in a row, we would say, OK, you know, you should probably move that one to maybe your next set or give it to another set lead because it would be too close together. And we want to make sure that there's enough variety of rare.</v>
+
+00:16:41.980 --> 00:16:49.730
+<v Mark Rosewater>Yeah. Something else I just realized, you and I are somewhat unique in R&amp;D in that we actually see every premier set</v>
+
+00:16:50.370 --> 00:17:09.470
+<v Mark Rosewater>like I, I am on every single team at the beginning of the product and you're, you, you oversee every team at the end of the product. And so correct for most people in our D, there's gaps like they don't work on every sack, so they work on, you know, maybe they worked on Neon Dynasty, but they didn't touch streets of new companies. But you and I actually have to look at every single set these all the premier sets.</v>
+
+00:17:10.120 --> 00:17:27.650
+<v Andrew Brown>Yeah, Yeah, I guess that is definitely exclusive to only us because you're there for every exploratory team, every vision team and I'm on the set team for every three months before we lock it down. So yeah, I guess that's true. That's really interesting. I never thought about it that.</v>
+
+00:17:27.660 --> 00:17:30.950
+<v Mark Rosewater>Way so you share my pain of having to remember every set.</v>
+
+00:17:31.640 --> 00:17:32.370
+<v Andrew Brown>I</v>
+
+00:17:33.690 --> 00:17:38.780
+<v Andrew Brown>I don't even care call cards by their name anymore, I just call them by their effect that I remember.</v>
+
+00:17:39.510 --> 00:17:52.580
+<v Mark Rosewater>Yeah, it is. The thing that's interesting is magic. Once Upon a time, like back when we had blocks, I mean, we had sets, but like it was easier to think the block. It's one cohesive thing. And now like, you know, it's just it's</v>
+
+00:17:53.280 --> 00:17:56.330
+<v Mark Rosewater>it's amazing how many things we have to keep track of. I always.</v>
+
+00:17:56.840 --> 00:18:06.240
+<v Andrew Brown>Yeah, especially one of the one of the days I dread every three months. It happens twice every three months, but all of the card names</v>
+
+00:18:06.890 --> 00:18:29.160
+<v Andrew Brown>change in the in the file. So as we're playing them, you're just like, oh, I play this card and then I look at it and I'm like, oh, that's a different name. So when we talk about it with everybody in the room as a team, it's just like, OK, do we know the new card name? OK, let's call it that. Somebody calls it by the old name. It gets kind of confusing sometimes.</v>
+
+00:18:29.250 --> 00:18:37.190
+<v Mark Rosewater>Yeah, one of my problems is sometimes I'll play stuff near the end of completion, like I'll be in a place test or something and I will play a card as I remember it being</v>
+
+00:18:37.260 --> 00:18:38.520
+<v Mark Rosewater>not what it is.</v>
+
+00:18:38.630 --> 00:18:42.430
+<v Andrew Brown>Ohh yeah, that that happens to everybody. Don't worry.</v>
+
+00:18:43.700 --> 00:19:04.670
+<v Mark Rosewater>OK, so I'm gonna talk a little bit more about MSC's because I, I, it was something that I was, I was very excited because it's a very cool concept. But one of the things I knew when I, when we first got presented is there's a lot of challenges to it. And so I want to talk a little bit about</v>
+
+00:19:06.210 --> 00:19:27.890
+<v Mark Rosewater>something brand new like so NBA, I mean, we had double faced cards obviously before it, but transforming double face cards are really a different animal than modal double faced cards that they really, I mean from a plate design standpoint, they're very different things than how they function. So when we introduced it, we were saying to you guys, OK, here's a brand new thing, you really haven't done this before. So how did you approach MDC's?</v>
+
+00:19:29.180 --> 00:19:29.650
+<v Andrew Brown>Umm.</v>
+
+00:19:30.620 --> 00:19:36.080
+<v Andrew Brown>So I guess I'll start with the the pathway lands. OK, so.</v>
+
+00:19:37.310 --> 00:19:37.710
+<v Mark Rosewater>It's.</v>
+
+00:19:37.720 --> 00:19:38.140
+<v Andrew Brown>Pretty.</v>
+
+00:19:38.210 --> 00:19:49.040
+<v Mark Rosewater>Let's explain what the to the audience. The pathway lands are the ones in which they're dual lands. They, they're, they're, you know, green on one side, red on the other side. And so you can choose which to play it, but once you choose it, that's what it is.</v>
+
+00:19:49.330 --> 00:19:53.120
+<v Andrew Brown>Yeah, it's, it's very rare that we</v>
+
+00:19:54.000 --> 00:19:58.530
+<v Andrew Brown>test a totally new dual land cycle just because they're very difficult to come up with</v>
+
+00:19:59.960 --> 00:20:05.360
+<v Andrew Brown>that. My favorite thing about the pathways is just like, I think they're just perfect.</v>
+
+00:20:06.670 --> 00:20:19.750
+<v Andrew Brown>Out of the gates, like I, I, I, I love, I love the choice, I love that I love the exact power level they they're at. And I think totally, it was an awesome home run and we didn't change a single thing about them.</v>
+
+00:20:21.060 --> 00:20:50.990
+<v Mark Rosewater>So it's interesting early on when I first pitched them to Aaron, like it was one of the very first things we ever came up with. Like we were making NBC in the very beginning. We're like, ohh, the land don't do land. Like it was one of the first things we came up with. And then there's a big conversation of could they come and play untapped? That was a giant conversation because we, we, we try not to like make better than basic lands. And, you know, sort of like, is this just strictly better than a forest since you can make it a forest or you can make it, you know, and we talked a lot about like, what if they don't have the basic land type? Like those</v>
+
+00:20:51.090 --> 00:21:09.140
+<v Mark Rosewater>a lot of discussions. And it's funny, like by the time it got to you, like we've hashed all those discussions out, but I just remember a lot of them like, you know, doesn't have to come like tap not it could have basic land or not. And I I think we finally settled on the basic land means something. And that was enough to let us get away with coming to play untapped. Yeah, Yeah.</v>
+
+00:21:10.620 --> 00:21:13.100
+<v Andrew Brown>Um, and yeah, for the,</v>
+
+00:21:13.780 --> 00:21:21.150
+<v Andrew Brown>for the other MDC lands, I really enjoyed, um, developing a lot of those because</v>
+
+00:21:22.150 --> 00:21:52.170
+<v Andrew Brown>it definitely allowed us to add more, I would say niche or narrow effects that you wouldn't put in your deck because it's on the back of a land. So like the cost of playing something more narrow isn't as high because you can't just put it onto the battlefield as a land. So for play design, it really opened us up to put more unique effects onto cards instead of just, you know, kind of like the normal, just generic playable stuff we have to do. So it was really cool,</v>
+
+00:21:52.250 --> 00:22:01.120
+<v Andrew Brown>kind of like think about, you know, what wouldn't players play in in their everyday decks and staple that onto the lands? So that was a fun experience.</v>
+
+00:22:01.250 --> 00:22:22.340
+<v Mark Rosewater>Yeah, I talked about earlier of how the increment of manna causes problems at times and you're hitting a very interesting things that cost less than a mana, like things that aren't worth the manna. And it's funny, there's a lot of innovations. Like I, I just, I wrote a whole article about charms and like charms came about in the 1st place because like, what do we do with all these effects that they're not worth a man? Like, well,</v>
+
+00:22:22.450 --> 00:22:37.310
+<v Mark Rosewater>what are three of them on the card? Is that worth it? You know, so it's fun. I always, I get a big kick out of seeing like what we can do with OK at the freedom now to not worry about being a full man. What, what effects can I make? I enjoyed that a lot in the Zendikar. You know, the way that lands were made.</v>
+
+00:22:38.050 --> 00:22:55.080
+<v Andrew Brown>Yeah, yeah, it's definitely, It's really cool when you get more of that freedom in terms of, you know, choosing effects that you normally wouldn't put in your deck or aren't worth that mana cost. So it was definitely a fun puzzle to try and solve.</v>
+
+00:22:56.160 --> 00:23:13.280
+<v Mark Rosewater>OK, now we're the comment. So the common lands come and play tapped and they have some simple effect for less than one man on the other side. And then the Riverlands we talked about were they come and play or the mythic lands? They come and play. You pay three life and they have more the more powerful effects on the other side. Which were harder to make, the Commons or the mythics?</v>
+
+00:23:14.530 --> 00:23:15.840
+<v Andrew Brown>Definitely the mythics,</v>
+
+00:23:18.210 --> 00:23:32.370
+<v Andrew Brown>it's a lot harder to gauge well, like we have to assume. We started with the assumption that people would play as many of these as possible because the opportunity cost is lower. So with that in mind, we had to</v>
+
+00:23:33.230 --> 00:23:34.600
+<v Andrew Brown>essentially come up with</v>
+
+00:23:35.670 --> 00:23:55.680
+<v Andrew Brown>affects that look very splashy but don't actually have a ton of impact. So for example the Marius call land that I talked about which is taps for white on one side and you can pay through life have to come in untap and the other side is 4 triple white.</v>
+
+00:23:56.710 --> 00:24:06.320
+<v Andrew Brown>Create 4 quadruple wide. Sorry, make 4, make 244 angels your creature, your non angels get indestructible until end of turn.</v>
+
+00:24:07.760 --> 00:24:23.570
+<v Andrew Brown>So we had to come up with things that looked mythic but didn't actually have a ton of impact in terms of the game. So that last line of text which is like your non angels get indestructible is that add to give it that extra boost while not actually having the punch.</v>
+
+00:24:24.810 --> 00:24:40.880
+<v Mark Rosewater>Yeah, that and that's a very interesting thing of how you want things to have a certain feel but yet be a certain power. And there always is a big, there's there's a big differential between how powerful things actually are and how they're perceived to be. And I know that something you guys play around with a lot.</v>
+
+00:24:42.340 --> 00:24:52.190
+<v Andrew Brown>Yeah, Yeah, definitely. That's a, the, the perception versus reality argument is it's something that we have to deal with every day and</v>
+
+00:24:55.120 --> 00:24:56.860
+<v Andrew Brown>baseline is it's difficult. Like,</v>
+
+00:24:57.560 --> 00:24:58.150
+<v Andrew Brown>um,</v>
+
+00:24:58.980 --> 00:25:01.900
+<v Andrew Brown>we always want our cards to feel rare like, you know,</v>
+
+00:25:03.310 --> 00:25:33.160
+<v Andrew Brown>but sometimes they might feel more uncommon. Like I think a good example is let's just say a four man A77, right? Like that's kind of rare. I guess it's rare on size, but it doesn't have that pizzazz to it other than it's just big. But let's say I had a four mana 6/6 with like can't be countered damage can't be prevented. When it goes to your graveyard, put it on the bottom of your library right? Like</v>
+
+00:25:33.270 --> 00:25:45.990
+<v Andrew Brown>all of those lines read cool but don't have that much of an effect on the game. So the four man is 6/6 with all that looks more appealing, but the seven seven is actually way stronger. So</v>
+
+00:25:47.270 --> 00:25:51.930
+<v Andrew Brown>there's a lot of juggling between like, what actually looks cool and what actually is powerful.</v>
+
+00:25:53.390 --> 00:25:57.980
+<v Mark Rosewater>So, OK, so we talked, I'm gonna talk a little bit about landfall since we're.</v>
+
+00:25:58.650 --> 00:26:08.520
+<v Mark Rosewater>So that's an example of oftentimes especially when we do returns, we bring back mechanics. So what are the challenges of reusing mechanic mechanic you've already used before?</v>
+
+00:26:09.670 --> 00:26:13.780
+<v Andrew Brown>Yeah, I think one of the main dangers we try to stay away from is,</v>
+
+00:26:14.630 --> 00:26:44.810
+<v Andrew Brown>uh, just basically copy pasting what it did previously. So one of the things we tried to really avoid with Landfall and Zendikar Rising was that it was all about aggression. Because when people think back to the old Zendikar, they think of Landfall, they think of plus 2 + 2, they think of, you know, winning the game super fast. So what we tried to do is have some of that in green and red, But with our other Landfall cards we tried to vary up the effects more so it still felt like something</v>
+
+00:26:44.880 --> 00:26:47.850
+<v Andrew Brown>that you were used to, but it had a different spin on it.</v>
+
+00:26:48.880 --> 00:27:06.890
+<v Mark Rosewater>Yeah. Another challenge of bringing back mechanics is often we messed up with something before we made a card that we probably shouldn't have made. But when people think of the mechanic, they think of probably the most powerful car that had that mechanic, and we can't often bring that back. We can't repeat that necessarily. And how do you deal with that?</v>
+
+00:27:08.420 --> 00:27:34.310
+<v Andrew Brown>That's an interesting question because I think one of the things we've been trying to do is kind of skirt the line and like give you a taste of what that old card was like, but not actually be as overbearing as that previously was. So again, that's kind of the perception reality thing. We want you to feel like you're doing the bad thing again, but in reality, it's not actually that bad.</v>
+
+00:27:35.380 --> 00:27:53.500
+<v Mark Rosewater>So a taste without like being quite. Yeah, that's that's funny. That's interesting. Yeah. OK, so I can see my desk here, so I'm not too far from work. OK, So my last question for you is of all the stuff you did in Sankar Rising, what are you? What are you, from a plate design standpoint, in the most proud of?</v>
+
+00:27:54.640 --> 00:27:57.770
+<v Andrew Brown>Oh this is this is an easy 1. So</v>
+
+00:27:58.860 --> 00:27:59.750
+<v Andrew Brown>basically</v>
+
+00:28:01.430 --> 00:28:14.040
+<v Andrew Brown>at the end, nearing the end of every set, there's a thing called the contingency art wave where we get to ask for a new art piece a lot later than we would basically have to rush one out out the door.</v>
+
+00:28:15.570 --> 00:28:24.120
+<v Andrew Brown>So in play design we were like, ohh, we really want a creature that can exile another creature until it leaves the battlefield. So Fiend hunter or Banisher Priest</v>
+
+00:28:25.580 --> 00:28:26.260
+<v Andrew Brown>and</v>
+
+00:28:26.970 --> 00:28:57.260
+<v Andrew Brown>we wanted it to also lose abilities, which is, you know, kind of difficult. So the idea that we came up with was based on the token available that we had in the set, which was from one of the inscriptions that made an X. So basically what we did is we merged the X token into the white creature that could exile something. And then we got the card Skyclad Evaporation, which happened to be a multi format All Star</v>
+
+00:28:57.400 --> 00:29:21.620
+<v Andrew Brown>and we made it kind of like at the last second and I thought that was really sweet. So sky clave apparition is A1 white white 22 core spirit. When it enters the battlefield, exile target, non land, non token permanent. You don't control with men of value for or less when it leaves the battlefield. It's that excelled cards owner creates an X where X is the man of value of the exiled card.</v>
+
+00:29:22.620 --> 00:29:34.730
+<v Andrew Brown>So it was basically the last card we made, the last card out the door, the last art we made, and it turned out to be super popular. So that would be my answer for most proud moment of Zendikar Rising.</v>
+
+00:29:34.800 --> 00:29:52.970
+<v Mark Rosewater>Yeah, one of the things that's also really interesting is at the end of the process so much is sort of it's already already in semantic, like already hardened and that it's like great, you had to use token art that already existed. You had like you had to. And a lot of the interesting things to me is the problem solving where</v>
+
+00:29:53.070 --> 00:30:23.870
+<v Mark Rosewater>like on my end, when I have to solve a problem, hey, cart blanche, no ones done anything yet. I can I can make sweeping changes, but when you guys make changes like, well, here's the limitations we have to do. And some of my favorite stories are back in the day when I did more development. These days I do a lot more just vision. But like I remember us having to like fix the card, but it was locked in the collector number. So like, we had a name in it, you know, we had to redesign it, but here's the art and the name had to be in this little window and something that's always fun when you can pull that off.</v>
+
+00:30:24.250 --> 00:30:29.560
+<v Andrew Brown>Yeah, it's definitely the most satisfying when you find that perfect solve and it's</v>
+
+00:30:30.790 --> 00:30:36.000
+<v Andrew Brown>from all these Frankenstein parts that you had access to. So yeah, totally agree.</v>
+
+00:30:36.410 --> 00:30:46.720
+<v Mark Rosewater>So anyway, I want to thank you for joining us. There's been a lot of fun and like I said, the I hope the audience, one of the things I really wanted to sort of oneself excited to have you on today is</v>
+
+00:30:48.140 --> 00:31:17.510
+<v Mark Rosewater>I if you listen to my podcast, you hear me talk all the time about sort of the idea making the, you know, the formation of things and none of that would matter. None of that. Like without the team downstream that makes it a reality, that turns it the play test is it that balances it. You know, I don't think I I feel sometimes the audience doesn't realize how much work that is and how much of what they enjoy comes from all that work. And so I just wanted to thank you in that. You make my sense look good. Sometimes very happy though.</v>
+
+00:31:18.150 --> 00:31:27.390
+<v Andrew Brown>Well, hey, thank, thank you. I mean, I, I, I definitely couldn't come up with some of the stuff that you come up with. So I think it's a, it's a good marriage of our talents.</v>
+
+00:31:28.570 --> 00:31:43.100
+<v Mark Rosewater>So anyway, with that, thank you very much. And guys, I can see my desk. So we all know what that means. And this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you for joining us, Andrew, and thanks for being here.</v>
+
+00:31:43.230 --> 00:31:43.420
+<v Andrew Brown>No.</v>
+
+00:31:43.430 --> 00:31:46.990
+<v Mark Rosewater>Problem and for all you, I will see you next time. Bye bye.</v>

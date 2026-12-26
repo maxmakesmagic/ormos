@@ -1,0 +1,832 @@
+WEBVTT
+
+00:00:01.210 --> 00:00:14.860
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. Why be doing some fun interviews while being stuck at home? So today is no exception. No exception. So Sheldon Menery is here to join us. Hey, Sheldon.</v>
+
+00:00:15.150 --> 00:00:16.640
+<v Sheldon Menery>Hey Mark, thanks for having me.</v>
+
+00:00:16.910 --> 00:00:22.860
+<v Mark Rosewater>OK, so I've been, I'll start with the question I've been asking everybody, which is how did you learn to play Magic? How did you start playing Magic?</v>
+
+00:00:23.940 --> 00:00:27.820
+<v Sheldon Menery>I was at Gen. Con in 1993,</v>
+
+00:00:28.540 --> 00:00:33.510
+<v Sheldon Menery>and I knew Wizards of the Coast has a small, very good role-playing game company.</v>
+
+00:00:34.510 --> 00:00:40.490
+<v Sheldon Menery>I was heavily involved in the PGA back then and I was at that Gen. Con to run DND games.</v>
+
+00:00:40.590 --> 00:00:43.410
+<v Mark Rosewater>It's explain what the PGA is, you and I know, but.</v>
+
+00:00:43.470 --> 00:00:56.360
+<v Sheldon Menery>The role-playing Game Association and it was basically the sanctioning body for playing DND at conventions and you could you could level up. It wasn't like Living City yet.</v>
+
+00:00:57.710 --> 00:01:20.180
+<v Sheldon Menery>That didn't come for a couple years I think. But yeah, I mean, it was, it was they wrote the adventures and gave you the characters to play in 4 hour blocks when you would go to when you go to conventions, whether it was Gen. Con or your small convention or whatever. And the RPG would, you know it was a network, so they would send you the adventures if you wanted to run them.</v>
+
+00:01:20.430 --> 00:01:25.780
+<v Mark Rosewater>OK, so you're at Gen. Con 93. So OK, So what? What is that like?</v>
+
+00:01:26.830 --> 00:01:29.730
+<v Sheldon Menery>Back then it was still in Milwaukee and</v>
+
+00:01:31.460 --> 00:01:53.010
+<v Sheldon Menery>it was the genkan was divided into 4 hour time slots back then. So block one, block 2, block 3, so forth and so on. And I think there were 13 blocks and I was scheduled to GM 10 games. So I had I only had one block open to go to the dealers room</v>
+
+00:01:54.670 --> 00:02:08.290
+<v Sheldon Menery>when I was when the deal was room was open. So I had I just had one chance to to get to the dealers room. And if you've never been to a Gen. Con, the dealers room is the thing. Even in 1993 when it was comparatively small.</v>
+
+00:02:09.590 --> 00:02:29.150
+<v Sheldon Menery>So today it was a you know, it was a site that that every nerd needed to see. And my ex-wife and I were walking through the hall. And as I said, I knew I knew Wizards of coast as a small RPG company. The I think the primal order was to supplement to they release. It was just like</v>
+
+00:02:30.110 --> 00:02:38.740
+<v Sheldon Menery>system agnostic and they were just, it was well written and it was like, ohh man, I'm gonna support this company. So I saw their booth and there was a crowd around the booth.</v>
+
+00:02:39.760 --> 00:02:53.070
+<v Sheldon Menery>It's like, well, what's going on? So I wandered over there and they were playing this. They were playing this card game. OK, OK, some new game on the market. There weren't, obviously. There weren't really card games at that point.</v>
+
+00:02:54.440 --> 00:02:56.250
+<v Sheldon Menery>The closest thing was probably</v>
+
+00:02:57.390 --> 00:03:11.750
+<v Sheldon Menery>no, there were no real card games at that point. And was like, oh, it looks cool though, Art looks cool. So we grabbed a starter and a booster. Yeah, after getting the nickel tour of what the game was like. Ohh, seems inexpensive. We'll grab it. Got a starter and a booster</v>
+
+00:03:12.470 --> 00:03:16.450
+<v Sheldon Menery>and open the booster as we were walking away from the table</v>
+
+00:03:17.210 --> 00:03:21.300
+<v Sheldon Menery>and the first Magic card I ever looked at was time walk.</v>
+
+00:03:21.370 --> 00:03:24.140
+<v Mark Rosewater>No setting the bar high.</v>
+
+00:03:25.500 --> 00:03:30.910
+<v Sheldon Menery>And, and I said, I said I don't know what the game is.</v>
+
+00:03:31.600 --> 00:03:34.720
+<v Sheldon Menery>You know, I don't anything about the game yet, but I'm willing to bet this is a good card.</v>
+
+00:03:35.810 --> 00:03:51.740
+<v Sheldon Menery>And we had driven, I was stationed at the Pentagon at the time and we had driven out with two of our friends from DC to Milwaukee. So it's like a 2 day drive stop in Indiana or something on the way.</v>
+
+00:03:53.220 --> 00:04:20.980
+<v Sheldon Menery>And again, again, our schedules already booked for Gen. Con. So we put the Magic cards in the in the loop bag and move on. And I remember Lisa and that, my, our friend Tom sitting in the back seat as we were driving back to DC trying to figure out how to play Magic. They, they cracked open the starters and a couple more boosters and we're trying to figure out. So it's probably not</v>
+
+00:04:22.150 --> 00:04:41.280
+<v Sheldon Menery>a month before I try the game because you know, we get back, you go back to work, you got stuff to catch up on you, you're doing your other nerd things and like, ohh, yeah, let's let's try to play that. And the first game I of Magic I ever played, I was hooked from the get go. Like veteran bodyguard</v>
+
+00:04:42.090 --> 00:04:50.190
+<v Sheldon Menery>got me. I'm like, wow, better bodyguard. How can you lose? And then. And then for the Prodigal Sorcerer, Yeah,</v>
+
+00:04:50.940 --> 00:04:52.650
+<v Sheldon Menery>they're on a 20 turn clock.</v>
+
+00:04:54.590 --> 00:04:55.440
+<v Sheldon Menery>So we,</v>
+
+00:04:56.750 --> 00:05:04.540
+<v Sheldon Menery>we started, we had a group, we had a, a, a gaming society there in the DC area, DC, Northern Virginia. And</v>
+
+00:05:05.740 --> 00:05:31.150
+<v Sheldon Menery>people in that community started playing the game and we were already running conventions and organizing other things. So it was just a natural, it was as a natural continuation from what we were already doing to start running things. You know, first tournament I ever ran was in the house and then we moved to the game shop and so forth and so on. So I started getting involved relatively early in running things. But then</v>
+
+00:05:32.760 --> 00:05:35.530
+<v Sheldon Menery>I was transferred to Belgium in 1994,</v>
+
+00:05:36.600 --> 00:05:38.350
+<v Sheldon Menery>so we took our Magic cards with us</v>
+
+00:05:39.190 --> 00:05:40.970
+<v Sheldon Menery>and met a whole new</v>
+
+00:05:41.750 --> 00:05:51.450
+<v Sheldon Menery>Society of Magic players from there and once again got involved, got involved with running events. And the 1st,</v>
+
+00:05:52.350 --> 00:05:55.480
+<v Sheldon Menery>the first big event I went to was the first big</v>
+
+00:05:56.710 --> 00:05:58.850
+<v Sheldon Menery>GP in Amsterdam</v>
+
+00:06:00.300 --> 00:06:00.970
+<v Sheldon Menery>and.</v>
+
+00:06:03.050 --> 00:06:05.900
+<v Mark Rosewater>Which was that the first GP? Was Amsterdam the first GP?</v>
+
+00:06:06.170 --> 00:06:08.090
+<v Sheldon Menery>I think Amsterdam was the first GP. Yeah,</v>
+
+00:06:10.060 --> 00:06:11.350
+<v Sheldon Menery>Brian, David Marshall could probably</v>
+
+00:06:11.990 --> 00:06:14.700
+<v Sheldon Menery>correct me if I'm wrong, but I think it.</v>
+
+00:06:14.710 --> 00:06:22.300
+<v Mark Rosewater>Was I'm pretty sure it was because it was supposed to be in Japan and and for different reasons it didn't happen turn into something else. So I think Amsterdam was the 1st.</v>
+
+00:06:23.430 --> 00:06:32.180
+<v Sheldon Menery>And it was a, it was like 3 hour drive from where we lived in Belgium. So it was, you know, convenient. We had friends there already. So what's that? That was 1996 or so.</v>
+
+00:06:32.310 --> 00:06:32.840
+<v Mark Rosewater>Around.</v>
+
+00:06:32.850 --> 00:06:36.910
+<v Sheldon Menery>59596 So we drove up and I and</v>
+
+00:06:37.580 --> 00:06:53.100
+<v Sheldon Menery>I didn't make day 2 and I was wandering around looking for something to do because it's not, you know, it's a magic sheep. It's not Gen. Con, it's not a giant dealers hall or anything. There's pickup games going on and stuff. But I walked past the Wizards of the Coast booth</v>
+
+00:06:53.780 --> 00:06:58.270
+<v Sheldon Menery>and whoever was behind the booth like, hey, do you know the rules of magic?</v>
+
+00:06:58.970 --> 00:07:09.640
+<v Sheldon Menery>And I said why I think I do. He said would you like to be a judge? I said, what does that entail? Explained He said, Well, I'm kind of already doing that, Like, well then let's just</v>
+
+00:07:10.580 --> 00:07:18.890
+<v Sheldon Menery>why don't you take the test and see? And back then you're judge level was set by how well you scored on the test.</v>
+
+00:07:20.230 --> 00:07:27.000
+<v Mark Rosewater>Yes. Well, I mean the right, the, the, the, the, the judge structural change over the year. I mean, a couple different ways, yeah.</v>
+
+00:07:27.720 --> 00:07:31.650
+<v Sheldon Menery>So so I tested in the level 2 and this Level 3 by two points</v>
+
+00:07:32.380 --> 00:07:36.350
+<v Sheldon Menery>and I texted into level 2. So I actually never spent anytime as a level 1 judge.</v>
+
+00:07:37.780 --> 00:07:38.190
+<v Sheldon Menery>Um,</v>
+
+00:07:38.850 --> 00:07:43.710
+<v Sheldon Menery>and then then of course I got involved in the judge program and</v>
+
+00:07:44.620 --> 00:07:45.540
+<v Sheldon Menery>that became a thing.</v>
+
+00:07:46.720 --> 00:07:54.530
+<v Mark Rosewater>So when one of the first time I remember interacting with you was at a pro tour because you started judging, how did you start judging pro tours?</v>
+
+00:07:55.720 --> 00:08:09.750
+<v Sheldon Menery>The I started judging the major events in in Western Europe. So in Germany, Belgium, France, the Netherlands and the Netherlands was kind of the the hotspot of the earliest days of European magic.</v>
+
+00:08:11.220 --> 00:08:23.340
+<v Mark Rosewater>Yeah, in fact France and Belgium, I believe in the early days France and Belgium were the two real hot spots and if you look at the very first World Championship, there were two to think, 2 Belgians and a Frenchman in the top 4.</v>
+
+00:08:24.530 --> 00:08:28.050
+<v Sheldon Menery>That was one of them because he won the Belgian nationals twice.</v>
+
+00:08:30.080 --> 00:08:49.030
+<v Sheldon Menery>Yeah. But yeah, Belgium. Belgium was really like an early adopter and they were very, very good. So I was doing events there and I got to know the the folks that were the organizers from the Watson Europe office, Ken Botnick and Misha Donders. And</v>
+
+00:08:49.710 --> 00:08:51.370
+<v Sheldon Menery>then they were like,</v>
+
+00:08:52.460 --> 00:08:59.940
+<v Sheldon Menery>so you've been doing events and we'd like to recommend you for Level 3, but you have to go to a pro tour</v>
+
+00:09:00.620 --> 00:09:02.370
+<v Sheldon Menery>to test for Level 3.</v>
+
+00:09:04.150 --> 00:09:08.400
+<v Sheldon Menery>OK, sure. And there was a preacher in months in Germany.</v>
+
+00:09:08.410 --> 00:09:09.310
+<v Mark Rosewater>OK. Yeah, yes,</v>
+
+00:09:10.310 --> 00:09:17.950
+<v Mark Rosewater>that place. I'm that place on the show earlier and so we talked all about him winning it, right. So that's the castle one. For those that that's not there isn't a castle.</v>
+
+00:09:18.160 --> 00:09:22.410
+<v Sheldon Menery>Right. Yeah, it was a castle during a transportation strike</v>
+
+00:09:24.370 --> 00:09:29.930
+<v Sheldon Menery>and the hotel, the staff hotel had been over, had been double booked there. There was</v>
+
+00:09:32.100 --> 00:09:43.260
+<v Sheldon Menery>airline something, something airline thing happened. And anyway, so so they invited me to to minds to test for Level 3 at the pro tour. And</v>
+
+00:09:43.930 --> 00:09:49.390
+<v Sheldon Menery>you know, the process was not as as structured as it is today.</v>
+
+00:09:49.940 --> 00:09:50.650
+<v Mark Rosewater>Very playing.</v>
+
+00:09:52.270 --> 00:09:55.740
+<v Sheldon Menery>They took me, Ken, Misha,</v>
+
+00:09:56.860 --> 00:09:59.250
+<v Sheldon Menery>Carl Crook, and</v>
+
+00:09:59.980 --> 00:10:01.840
+<v Sheldon Menery>4th person who I don't remember,</v>
+
+00:10:02.520 --> 00:10:12.610
+<v Sheldon Menery>took me into a room at midnight the day after my first full day on a pro tour. And that was, you know, you work from 8:00 AM until you're done.</v>
+
+00:10:13.400 --> 00:10:31.570
+<v Sheldon Menery>So 16 hours in, I, I tested for level three the first time. Yeah. And they stood on me, on my head and told me everything that I didn't know about running high level magic. So they're like, you're not quite ready yet, but you will be.</v>
+
+00:10:32.920 --> 00:10:40.700
+<v Sheldon Menery>And it was a little while later that was 97. So the next big event I went to was GP Antwerp</v>
+
+00:10:41.890 --> 00:10:59.150
+<v Sheldon Menery>and tested and passed Level 3, which was a bellwether day for the Magic Judge program because that day not only me but Yacht Brauer and Geese Hogan Bike also made Level 3 and of course all of us eventually made level 5.</v>
+
+00:11:00.510 --> 00:11:08.560
+<v Mark Rosewater>OK, so how do you go from being a like a Level 3 judge to at some point you're actually the head judge of Pro Tours? What's that transition?</v>
+
+00:11:11.460 --> 00:11:17.000
+<v Sheldon Menery>Well, it was, it was a pretty bloodless coup. I mean, I if you bump anybody off.</v>
+
+00:11:18.370 --> 00:11:26.060
+<v Sheldon Menery>So I mean the we were, we were really at that point I started regularly judging Pro Tours. So</v>
+
+00:11:27.340 --> 00:11:35.460
+<v Sheldon Menery>while I was still in Europe, I was doing the European ones, European and the big European Championships. And then I came back to the States in 2000.</v>
+
+00:11:36.630 --> 00:11:36.900
+<v Sheldon Menery>Uh,</v>
+
+00:11:37.770 --> 00:11:47.750
+<v Sheldon Menery>I came back to the States in April of 2000, then turned around and went back to Belgium where I was living previously just months earlier to do World.</v>
+
+00:11:47.760 --> 00:11:48.640
+<v Mark Rosewater>The World Championship.</v>
+
+00:11:49.150 --> 00:11:50.440
+<v Sheldon Menery>To do the World Championships.</v>
+
+00:11:51.230 --> 00:11:57.280
+<v Mark Rosewater>That's the one that about John Finkel defeats Bob Maher in the final. Like one of the classic all time World Championships.</v>
+
+00:11:59.170 --> 00:12:28.980
+<v Sheldon Menery>Ohh, man, those were, those were days. Anyway, So, you know, like anything, when you get involved and you have a, you have the right skill set and the right desires to, to get promoted to, to study, to do the things you need to do. I did. I mean, being being a military and Co, I already had all the leadership skills that I needed. I, you know, the judge program didn't need to teach me those, it just needed to</v>
+
+00:12:29.170 --> 00:12:40.460
+<v Sheldon Menery>teach me how to use them in the context of the program. And we were really, we were inventing the judge prayer program as we went along at that point. I mean, we have been doing pro tours for</v>
+
+00:12:41.240 --> 00:13:07.290
+<v Sheldon Menery>you know, by the time world's 2000, we've been doing pro tours for four or five years, but it was still everyone was different there. You know, there wasn't consistent structure. And I think Mike Guptill and that Fairbanks sort of led the charge to standardize how we ran pro tours from at least the judge staff perspective. So I got involved with them and that and then</v>
+
+00:13:08.020 --> 00:13:14.790
+<v Sheldon Menery>got promoted to the level 4 a couple years later, which is an additional set of responsibilities.</v>
+
+00:13:16.170 --> 00:13:36.290
+<v Sheldon Menery>By then I was one of the, I was one of the level threes because back then, like Jeff Donahue, just head judge the pro tours. Yeah, Yeah, it was, it was Jeff that nobody else did. And there was a list you had to be a level 4 to head, but judge GP. And there was a list of level threes that were allowed to head judge GP.</v>
+
+00:13:37.270 --> 00:13:38.830
+<v Sheldon Menery>And I think the list was me.</v>
+
+00:13:41.180 --> 00:13:43.370
+<v Sheldon Menery>Yeah, that was, I think the list was me. You're.</v>
+
+00:13:43.380 --> 00:13:43.770
+<v Mark Rosewater>Really.</v>
+
+00:13:44.780 --> 00:13:45.590
+<v Sheldon Menery>And</v>
+
+00:13:46.830 --> 00:13:59.480
+<v Sheldon Menery>you know, at some point Andy Hector was running, it was the, you know, Jed project program manager. So it's like, you know, you probably want to interview for level 4. So my Level 4 interview was I think in San Diego, I want to say</v>
+
+00:14:01.190 --> 00:14:02.760
+<v Sheldon Menery>with Andy and Colin Jackson.</v>
+
+00:14:04.420 --> 00:14:07.240
+<v Sheldon Menery>And then</v>
+
+00:14:08.810 --> 00:14:22.740
+<v Sheldon Menery>we haven't we, we had the new world order after World San Francisco in 2004 where Jeff was gone. And we needed to, we needed to do something different. You know, we need to not rely on,</v>
+
+00:14:23.710 --> 00:14:47.400
+<v Sheldon Menery>you know, there's a single, single failure point and that right there, you know, what happens if the one person who does your thing gets sick, yeah, or burns out or whatever it is. So as part of the New World Order, there were six of us promoted the level 5 and the the basically that meant there were six people that could hedge prosource now so and.</v>
+
+00:14:48.360 --> 00:14:49.130
+<v Mark Rosewater>Sorry, go ahead.</v>
+
+00:14:49.240 --> 00:14:50.150
+<v Sheldon Menery>Go no, go ahead.</v>
+
+00:14:51.240 --> 00:15:09.260
+<v Mark Rosewater>One of the things that I've been trying to do with this podcast is introduce Magic players, a lot of different areas of Magic. And we're talking about the judge program. So I just could you give maybe just a minute to talk about if someone out there might be interested in the judge program? What, what, how does one do that? How does one get in? How does 1 become a judge?</v>
+
+00:15:10.660 --> 00:15:11.260
+<v Sheldon Menery>To tell you,</v>
+
+00:15:12.780 --> 00:15:23.570
+<v Sheldon Menery>remember that I retired from the judge program in 2011. OK, so my, my retirement from the judge program is approaching, is approaching being old enough to drink.</v>
+
+00:15:25.780 --> 00:15:35.580
+<v Sheldon Menery>So the the judge Academy now runs things. So you would have to get in contact with them. I'm actually not sure what the process is anymore.</v>
+
+00:15:35.650 --> 00:15:45.640
+<v Mark Rosewater>I I'm I'm I'm a little less concerned about the actual how do you do it, I guess, and more of why would someone want to do this? What, what what? Why is judging fun? Why? Why someone looking to judging?</v>
+
+00:15:45.930 --> 00:15:54.060
+<v Sheldon Menery>For me, it was about it was about being a valuable member of the community. It was about giving back to the community that was giving me fun. And you know,</v>
+
+00:15:54.930 --> 00:16:06.970
+<v Sheldon Menery>the same reason I got involved in in jamming DND games for the LPGA is somebody needs to do it. You know it. One out of seven people had to be GM</v>
+
+00:16:08.030 --> 00:16:38.040
+<v Sheldon Menery>in order for events to happen. So some people have to step up. And there are there are those of us who like stepping up. So I did and the judging was pretty much the same that, you know, it, it becomes giving back to the community that you're involved in. And I mean, it's pretty good job helping other people to have fun and you get to meet more people. You get to travel, you know there there are certain there were certainly side benefits,</v>
+
+00:16:38.140 --> 00:16:53.940
+<v Sheldon Menery>but even if you're just a level 1 judge at your own, at your local store, you're involved in the community and communities build and communities are better when people want to be in them. You know you don't want hostages, you want participants. And the judge program</v>
+
+00:16:56.170 --> 00:16:57.290
+<v Sheldon Menery>teaches skills,</v>
+
+00:16:58.550 --> 00:17:08.680
+<v Sheldon Menery>get you involved in the community and helps you do the thing that you love. So that's the reason that get to be a judge, is that you get to do more of something that you like to do.</v>
+
+00:17:09.340 --> 00:17:17.830
+<v Mark Rosewater>OK, so we're going to segue here because we've been talking a lot about what I'll call the first half of your sort of magic life. Let's get into the second-half of your magic life. So</v>
+
+00:17:18.640 --> 00:17:21.430
+<v Mark Rosewater>let's talk about the origins of Commander.</v>
+
+00:17:22.620 --> 00:17:26.430
+<v Sheldon Menery>Well, you know, I've never talked about this on the podcast before, so I'll have to.</v>
+
+00:17:27.450 --> 00:17:28.700
+<v Sheldon Menery>I have to check my notes.</v>
+
+00:17:30.150 --> 00:17:32.360
+<v Sheldon Menery>I was stationed. I was stationed in Alaska</v>
+
+00:17:33.760 --> 00:17:42.920
+<v Sheldon Menery>at Elmendorf Air Force Base, and I had a really good group of nerd friends and we would get together at my friend David's apartment every Monday night,</v>
+
+00:17:44.060 --> 00:17:47.360
+<v Sheldon Menery>the place to be, he called it. And we would do</v>
+
+00:17:48.390 --> 00:18:12.950
+<v Sheldon Menery>nerd core things. We would play video games, Hot shots, golf I think was on the on the PlayStation One was, you know, like was was the fun game. We watched films, we played board games. Everybody was by then, everybody was already deeply involved in Magic. You know, one of our group owned a coffee shop in the mall and that's where we played Friday Night Magic.</v>
+
+00:18:13.580 --> 00:18:17.310
+<v Sheldon Menery>So we go down there and Aaron Martin store to to play Fortnite Magic</v>
+
+00:18:19.360 --> 00:18:23.770
+<v Sheldon Menery>because I was the I was the organ. I was the organizer in Alaska.</v>
+
+00:18:27.550 --> 00:18:33.600
+<v Sheldon Menery>So one of the one time we I went over to David's and they were playing some magic</v>
+
+00:18:34.590 --> 00:18:44.500
+<v Sheldon Menery>and like, what's going on? Like, ohh, we're playing this format that that Staley Adam Stanley came up with, although Adam might have cribbed it from something else.</v>
+
+00:18:46.220 --> 00:18:49.210
+<v Sheldon Menery>And it's called Eldest Dragon Highlander. And</v>
+
+00:18:50.330 --> 00:18:54.780
+<v Sheldon Menery>you have one of the elder Dragons is your is your general and.</v>
+
+00:18:54.790 --> 00:18:59.460
+<v Mark Rosewater>They'll drag us on the 5 elder Dragons from legends, That's all. The ones that existed at the time, yes.</v>
+
+00:19:00.470 --> 00:19:03.240
+<v Sheldon Menery>Nicol Bolas being the most famous bill</v>
+
+00:19:06.050 --> 00:19:30.540
+<v Sheldon Menery>and they they're like there really aren't too many rules except you can only have cards that are in the colors of your general. So everybody was playing a wedge or Shard I guess. And there was an agreement. There wasn't a rule, but there was an agreement to play. No non basic land hate because of everything was Singleton. Then there was even basic lands were Singleton.</v>
+
+00:19:30.910 --> 00:19:31.390
+<v Mark Rosewater>OK.</v>
+
+00:19:31.790 --> 00:19:35.050
+<v Sheldon Menery>And in you know, this is 2002.</v>
+
+00:19:36.080 --> 00:19:47.410
+<v Sheldon Menery>There weren't a lot of great non basic lands right to fill out to fill out 3738 that lands in a deck. It was hard. So everybody should agreed no non basic land hate.</v>
+
+00:19:48.910 --> 00:19:55.530
+<v Sheldon Menery>And I looked at it once, I'm like OK, seems fun ish. And then</v>
+
+00:19:56.280 --> 00:20:02.900
+<v Sheldon Menery>the following week they were there playing it again, and they took a deeper look like, alright, alright, let me look at this.</v>
+
+00:20:04.540 --> 00:20:29.510
+<v Sheldon Menery>Let me think about the possible. So I, I, I went back home, I thought about the possibilities like, OK, here are some things that have to, would have to change to make this a viable format. But again, these are, you know, my friends were pretty casual Magic players for the most part, right? They didn't have the 10,000 foot view about how things operate and how formats work. They just, you know, to them a format was you're allowed to play these cards.</v>
+
+00:20:30.680 --> 00:20:41.540
+<v Sheldon Menery>So there were a couple of changes that I insisted that we make right away. And one was you had to let more than five people play because at the time</v>
+
+00:20:42.510 --> 00:20:53.810
+<v Sheldon Menery>everybody had one of the Elder Dragons. And that was it, right? It was 5 people. We expanded that, but you still had to reserve your general at that point. So if I</v>
+
+00:20:54.550 --> 00:21:04.690
+<v Sheldon Menery>you know, if I picked up Marton Stromgald as mine, not only could nobody else play Marton Stromgald as their as their general, but nobody else could have Marton Stromgald in their deck.</v>
+
+00:21:05.780 --> 00:21:08.970
+<v Mark Rosewater>So when did it go from just elder Dragons to any legend?</v>
+
+00:21:10.810 --> 00:21:16.380
+<v Sheldon Menery>In theory, early 2000, late 2002, or early 2003.</v>
+
+00:21:17.140 --> 00:21:35.080
+<v Sheldon Menery>But the real the real acceleration point came after I left the Laska. So I, I left Alaska in March 2003 to go to Langley Air Force Base in Virginia. And by then it was already a recently popular writer, OnStar City Games. And</v>
+
+00:21:36.020 --> 00:21:56.300
+<v Sheldon Menery>a couple of folks who have read my stuff that live, you know, near where I was going, contacted me, said, Hey, we have a, we have a gaming group. If you wanna come play Magic with us, come on by. We draft and we, you know, we play standard and so forth and so on. We play board games. And I was like, oh, I'm just, you know, going to go into another group of cool people just like, I don't know.</v>
+
+00:21:57.350 --> 00:22:06.620
+<v Sheldon Menery>So he went and got involved with them, played with them a couple of times. And then one, one time I said, so next week there's this format</v>
+
+00:22:07.370 --> 00:22:09.960
+<v Sheldon Menery>that I brought with me from Alaska and</v>
+
+00:22:11.600 --> 00:22:15.720
+<v Sheldon Menery>I described it like you, you want to give that a try. Everybody said sure.</v>
+
+00:22:16.410 --> 00:22:18.450
+<v Sheldon Menery>So everybody went home and built a deck that week</v>
+
+00:22:19.200 --> 00:22:23.040
+<v Sheldon Menery>and came back the following Sunday and we played</v>
+
+00:22:24.020 --> 00:22:35.720
+<v Sheldon Menery>and had fun. And then, you know, the next week we played some other format and, you know, and it's a couple of weeks and somebody suggested, I think it was Justin Norris said, hey, that dragon thing, can we play that again?</v>
+
+00:22:36.500 --> 00:22:44.070
+<v Sheldon Menery>Like, yeah, sure. So we started playing it more regularly and within I'd say six weeks or two months, it was all anybody wanted to play.</v>
+
+00:22:45.450 --> 00:22:46.080
+<v Sheldon Menery>So</v>
+
+00:22:47.390 --> 00:22:51.120
+<v Sheldon Menery>then I realized, OK, this might be something more than just</v>
+
+00:22:51.780 --> 00:22:56.490
+<v Sheldon Menery>for us. Let me think about bringing it to a broader audience.</v>
+
+00:22:56.560 --> 00:22:57.010
+<v Mark Rosewater>OK.</v>
+
+00:22:57.690 --> 00:23:01.040
+<v Sheldon Menery>So I wrote an article about it</v>
+
+00:23:01.980 --> 00:23:04.970
+<v Sheldon Menery>in April 2004. OK,</v>
+
+00:23:05.850 --> 00:23:22.250
+<v Sheldon Menery>which got quite some good feedback. Now, by this time, by this time I changed the number of things the the concept of actually banning cards was. One is the original. The original elastic group had the same basically everybody had the same strategy.</v>
+
+00:23:23.870 --> 00:23:26.200
+<v Sheldon Menery>Play biorhythm and win. Sure,</v>
+
+00:23:27.810 --> 00:23:31.460
+<v Sheldon Menery>at the time your your general was starting in your deck.</v>
+
+00:23:31.710 --> 00:23:32.180
+<v Mark Rosewater>OK.</v>
+
+00:23:32.880 --> 00:23:35.910
+<v Sheldon Menery>And which made no sense. OK. Ohh.</v>
+
+00:23:35.920 --> 00:23:38.670
+<v Mark Rosewater>So this was in your decade. We didn't start out of play.</v>
+
+00:23:38.740 --> 00:23:53.010
+<v Sheldon Menery>No, OK, you seen your deck, you had to draw it, OK, or two or two to for it or whatever, right? The only rule that the only rule, actual rule that was in place was the color, you know, the color of your card rule and the 21 damage. So three hits from.</v>
+
+00:23:53.360 --> 00:23:54.930
+<v Mark Rosewater>The command commander damage.</v>
+
+00:23:55.060 --> 00:24:03.090
+<v Sheldon Menery>Commander damage, right? Those were basically the only rules I realized. Obviously we need more. The first thing is we got to get rid of the</v>
+
+00:24:03.280 --> 00:24:07.590
+<v Sheldon Menery>Singleton on the basic lands, otherwise nobody's ever gonna be able to play it. Sure</v>
+
+00:24:09.130 --> 00:24:15.340
+<v Sheldon Menery>you know, Fast forward Fast forward 17 years. Most commander decks are full of non basic lands. Sure, but</v>
+
+00:24:16.650 --> 00:24:18.100
+<v Sheldon Menery>different argument, right? Yeah,</v>
+
+00:24:19.280 --> 00:24:22.710
+<v Sheldon Menery>so change the the non basic land thing</v>
+
+00:24:23.710 --> 00:24:26.650
+<v Sheldon Menery>bans some cards. And</v>
+
+00:24:27.310 --> 00:24:52.290
+<v Sheldon Menery>I thought that the first thing I, you know, had said for a couple of years, for many years, that's the first change I ever made was the the non basic land or the basic land thing. But it was really getting the commander out of the deck. Yeah. Like it makes no sense for the commander to start in the deck if he's if it's your thing. So that's when we started working on OK, how do we how do we make that work work?</v>
+
+00:24:53.920 --> 00:24:54.540
+<v Sheldon Menery>So</v>
+
+00:24:56.040 --> 00:25:11.500
+<v Sheldon Menery>so once the the good, good response came from the start city article, then I was like, I'm taking this the pro tour. I'm taking it to my judge friends, the pro tour. And you know, because some of them were the were the respondents.</v>
+
+00:25:12.720 --> 00:25:32.100
+<v Sheldon Menery>So we I took it to pro tour and it was touching tinger to touching a message, right Tinder and the judge community adopted it really, really quickly. And by that world's in San Francisco in 2004, we did a</v>
+
+00:25:33.510 --> 00:25:36.200
+<v Sheldon Menery>11 or 12 player free for all,</v>
+
+00:25:37.030 --> 00:25:46.720
+<v Sheldon Menery>which also taught me a thing or two about cars that needed to get rid, we needed to get rid of in the format. Yeah, Power, the Power 9 being one of them.</v>
+
+00:25:48.290 --> 00:25:57.310
+<v Sheldon Menery>So by, you know, by by the end of that year, but by the end of that same year, it's already starting to catch fire across the judge program.</v>
+
+00:25:57.910 --> 00:25:58.680
+<v Mark Rosewater>This is 2000.</v>
+
+00:25:58.690 --> 00:26:04.360
+<v Sheldon Menery>Judges, right? 2004 Judges being the primary evangelist of magic,</v>
+
+00:26:05.860 --> 00:26:09.150
+<v Sheldon Menery>not just, you know, not just commander, but magic in general.</v>
+
+00:26:10.350 --> 00:26:13.830
+<v Sheldon Menery>They're they're infusing things into their communities.</v>
+
+00:26:15.460 --> 00:26:17.730
+<v Sheldon Menery>And then</v>
+
+00:26:19.950 --> 00:26:27.520
+<v Sheldon Menery>I think the next significant event is probably again at a pro tour and after after the day,</v>
+
+00:26:28.950 --> 00:26:39.490
+<v Sheldon Menery>rearranging some tables to place some to play some media age and Scott, Scott Larabee, dear friend of mine and now fellow RC member.</v>
+
+00:26:39.550 --> 00:26:42.680
+<v Mark Rosewater>Yeah, long time, long time Wizards employee who?</v>
+
+00:26:42.750 --> 00:26:47.880
+<v Sheldon Menery>Who isn't he? Like he's like 4th or 5th on the 10 year list at the company now.</v>
+
+00:26:47.990 --> 00:26:50.000
+<v Mark Rosewater>He's high up. I'm not sure the number</v>
+
+00:26:51.510 --> 00:26:53.530
+<v Mark Rosewater>I need Bill and Charlie. I know that so.</v>
+
+00:26:57.080 --> 00:27:04.790
+<v Sheldon Menery>And and, you know, yeah, I mean, he's the pro tour manager and comes by, he's like, let's go get something to eat. And I'm like, we're, we're just about to start a game.</v>
+
+00:27:05.610 --> 00:27:06.520
+<v Sheldon Menery>Game of what?</v>
+
+00:27:07.180 --> 00:27:10.220
+<v Sheldon Menery>So I explain like, ohh, OK.</v>
+
+00:27:11.520 --> 00:27:20.530
+<v Sheldon Menery>And then the next show I think was Pro Tour Atlanta and basically the same thing happening. Hey, let's go get some of these like</v>
+
+00:27:21.490 --> 00:27:35.750
+<v Sheldon Menery>let's put. And we're starting to play a game like OK, give me a deck. So I handed him my Lord of Tresserhorn deck, hmm. And he sat down and played with us. He's like, ohh, he can play this card. Ohh, you can play that card or you can play that card and</v>
+
+00:27:36.460 --> 00:27:48.110
+<v Sheldon Menery>he got hooked and he then brought it back to the offices and infected a few notable people. I think the the primary, the primary one being in Forsyth</v>
+
+00:27:49.300 --> 00:27:54.060
+<v Sheldon Menery>and it started spreading inside the company like it was spreading outside the company.</v>
+
+00:27:54.110 --> 00:27:59.800
+<v Mark Rosewater>Yeah. So 2005, I think it's when we made the first command, is that right? When we released the first commander.</v>
+
+00:27:59.810 --> 00:28:04.150
+<v Sheldon Menery>No, the product, yeah, not much. The commander ARC didn't</v>
+
+00:28:04.910 --> 00:28:06.190
+<v Sheldon Menery>didn't form until.</v>
+
+00:28:06.990 --> 00:28:10.940
+<v Mark Rosewater>2000 2008 When was the first when we first do it when Wizards first make.</v>
+
+00:28:10.990 --> 00:28:11.360
+<v Sheldon Menery>10.</v>
+
+00:28:12.130 --> 00:28:13.020
+<v Mark Rosewater>2010.</v>
+
+00:28:14.450 --> 00:28:18.500
+<v Sheldon Menery>I think he started making it in 2009. I think it was released 2011.</v>
+
+00:28:18.600 --> 00:28:19.280
+<v Mark Rosewater>OK, OK,</v>
+
+00:28:20.330 --> 00:28:24.880
+<v Mark Rosewater>OK. Yeah, it went on for a while before we, we, we, we started making a product.</v>
+
+00:28:24.930 --> 00:28:30.490
+<v Sheldon Menery>Yeah, well, I remember, I remember being at the at an event and Scott</v>
+
+00:28:31.480 --> 00:28:34.570
+<v Sheldon Menery>taking me and Gavin aside and saying</v>
+
+00:28:35.530 --> 00:28:38.380
+<v Sheldon Menery>so I think they want to make products</v>
+
+00:28:39.310 --> 00:28:39.910
+<v Sheldon Menery>and</v>
+
+00:28:40.790 --> 00:28:43.690
+<v Sheldon Menery>like for us, yes.</v>
+
+00:28:43.740 --> 00:29:11.610
+<v Mark Rosewater>Well, I mean, originally, so for the audience, we have what's called an innovation slot, you know, Conspiracy, Battle, Bond, the Unseats, just like we're trying something new and different. And one year we said, let's try Commander is our innovation product. And the idea was it was a one of, you know, we just do different things. And it was so popular that we just said, why don't we just make one of these every year? I mean, we it took we worked two years ahead. So</v>
+
+00:29:11.720 --> 00:29:28.970
+<v Mark Rosewater>we had a gap year where we made a quick reprint thing, but two years after that product, we just started doing it every year. Yeah. So what does that like? So talk about the transition from, you know, Elder Dragon Highlander to Commander. We had We had to give it another name for a bunch of reasons, but.</v>
+
+00:29:30.570 --> 00:29:33.850
+<v Sheldon Menery>Reasons. So the, I mean the</v>
+
+00:29:36.160 --> 00:29:36.580
+<v Sheldon Menery>the</v>
+
+00:29:37.970 --> 00:29:42.490
+<v Sheldon Menery>point that certainly the idea of producing the product is a</v>
+
+00:29:43.330 --> 00:29:45.340
+<v Sheldon Menery>is another acceleration point,</v>
+
+00:29:46.770 --> 00:29:58.430
+<v Sheldon Menery>he informed. Gavin Duggan had come to me and it was a Level 3 judge and a net Rep. Canadian regional coordinator came, came to me and said</v>
+
+00:29:59.720 --> 00:30:14.270
+<v Sheldon Menery>we, you know, we, we should probably formalize this. You know, you're, we're doing a lot of things in events. Why don't we make a Rules Committee and blah, blah, blah, you know, and publish things officially. It was actually Gavin's idea to form the RC and.</v>
+
+00:30:14.780 --> 00:30:15.950
+<v Mark Rosewater>The RC is.</v>
+
+00:30:15.960 --> 00:30:26.370
+<v Sheldon Menery>The commander, the Rules Committee, is the is the administrative body for the format. We're the ones who decide what cards to get banned and unbanned and managed and manage the format</v>
+
+00:30:28.050 --> 00:30:30.370
+<v Sheldon Menery>outside of any internal</v>
+
+00:30:32.120 --> 00:30:32.790
+<v Sheldon Menery>influence.</v>
+
+00:30:33.880 --> 00:30:34.490
+<v Sheldon Menery>So,</v>
+
+00:30:35.900 --> 00:30:43.890
+<v Sheldon Menery>you know, we, we remain an independent body. I mean, we were just a group of fans back then. Now we're just a group of big fans.</v>
+
+00:30:46.420 --> 00:30:53.570
+<v Sheldon Menery>So we formalized in 2006. And to make a relatively long story kind of short,</v>
+
+00:30:54.830 --> 00:31:03.010
+<v Sheldon Menery>one of the original, the original third member, Gab Duncan McGregor went on to do other things like, ohh, OK, we probably need somebody else</v>
+
+00:31:04.110 --> 00:31:07.400
+<v Sheldon Menery>eventually. Scott and Toby Elliott, one of my</v>
+
+00:31:08.110 --> 00:31:12.230
+<v Sheldon Menery>Level 5 compatriots and pretty rosy person</v>
+
+00:31:12.910 --> 00:31:29.400
+<v Sheldon Menery>I joined. So that's the the four of us. The four of us have been together on the Commander Rules Committee. There have been some on some other folks on it and have left you other things. Kevin Duprey being probably the most notable since I think, I think we Scott was the last one we added in 2008</v>
+
+00:31:31.060 --> 00:31:54.470
+<v Sheldon Menery>and the four of us have been together ever since managing the format and bringing it, sort of shepherding it into the new eras, each successive new era of popularity, like the the first part was, the first part was, oh, well, they're going to make products. We must be a thing. But I'm like, come on, it's this is a niche format. It's never going to be.</v>
+
+00:31:55.270 --> 00:31:57.040
+<v Sheldon Menery>It's never gonna be any, you know,</v>
+
+00:31:59.450 --> 00:32:05.690
+<v Sheldon Menery>like standard, nobody's gonna, you know, there aren't, there aren't that many people. And then once the product came out,</v>
+
+00:32:06.530 --> 00:32:08.940
+<v Sheldon Menery>I think we hit a pretty serious knee in the curve,</v>
+
+00:32:11.170 --> 00:32:11.670
+<v Sheldon Menery>which</v>
+
+00:32:13.770 --> 00:32:19.440
+<v Sheldon Menery>which I had to kind of an epiphanous moment on doing a search on one of the engines,</v>
+
+00:32:22.590 --> 00:32:25.160
+<v Sheldon Menery>whatever, whatever Skyfall used to be.</v>
+
+00:32:27.060 --> 00:32:31.880
+<v Sheldon Menery>And they and Commander color identity was one of the clickable</v>
+
+00:32:32.610 --> 00:32:38.340
+<v Sheldon Menery>search parameters. Yeah. And I kind of threw up my hands. It's like, OK, we've arrived.</v>
+
+00:32:40.380 --> 00:32:44.760
+<v Sheldon Menery>And I mean, and again, the, the acceleration has continued</v>
+
+00:32:45.430 --> 00:32:46.110
+<v Sheldon Menery>for the last,</v>
+
+00:32:47.480 --> 00:32:49.130
+<v Sheldon Menery>you know, seven or eight years</v>
+
+00:32:51.250 --> 00:32:53.800
+<v Sheldon Menery>to see, to see something that you,</v>
+
+00:32:54.750 --> 00:32:58.340
+<v Sheldon Menery>that you created and shepherded and nurtured</v>
+
+00:32:59.180 --> 00:33:01.260
+<v Sheldon Menery>become wildly popular.</v>
+
+00:33:02.930 --> 00:33:06.440
+<v Sheldon Menery>I mean, I think, I think you understand the same thing that,</v>
+
+00:33:07.180 --> 00:33:13.970
+<v Sheldon Menery>that, you know, that I that I feel right, something, something small because magic was pretty small in the beginning. Yeah,</v>
+
+00:33:15.240 --> 00:33:16.170
+<v Sheldon Menery>become,</v>
+
+00:33:17.150 --> 00:33:26.070
+<v Sheldon Menery>become so big and so beloved by so many people. It's a, it's a pretty humbling moment. It's, it's something, it's like, man,</v>
+
+00:33:27.020 --> 00:33:30.020
+<v Sheldon Menery>what, how cool is it that I get to help</v>
+
+00:33:30.830 --> 00:33:31.650
+<v Sheldon Menery>a lot of people</v>
+
+00:33:32.640 --> 00:33:33.870
+<v Sheldon Menery>have some enjoyment in their life?</v>
+
+00:33:35.980 --> 00:33:36.920
+<v Mark Rosewater>It's pretty cool.</v>
+
+00:33:37.830 --> 00:33:40.840
+<v Sheldon Menery>Pretty cool as jobs as jobs go.</v>
+
+00:33:41.370 --> 00:33:44.140
+<v Mark Rosewater>So I realized I'm almost. I'm almost to work.</v>
+
+00:33:44.240 --> 00:33:45.300
+<v Sheldon Menery>Ohh, my goodness.</v>
+
+00:33:45.410 --> 00:33:56.760
+<v Mark Rosewater>I know it's my my my travel to my desk. So as we wrap up here, I just want to, like I said, maybe for someone who's never played commander before,</v>
+
+00:33:58.400 --> 00:34:02.470
+<v Mark Rosewater>what this a little final picture of what? What is it? Have something to give it a try?</v>
+
+00:34:02.880 --> 00:34:21.200
+<v Sheldon Menery>Commander unlike Unlike any other Magic format, Commander is about making sure that that you help sculpt the resident experience for everybody at the table. Commander is the closest to an RPG that we get to when we play Magic.</v>
+
+00:34:22.570 --> 00:34:52.560
+<v Sheldon Menery>I think that that it's not about the competition, it's about the community. You know, Magic is about the gathering. Well, at a commander table, the gathering is always present and the it's it's the format where you can express yourself artistically and not have to worry about playing the best deck or the best meta game matchup or, you know, any of the things that come along with competitive Magic. It was intended from the beginning. One of my</v>
+
+00:34:52.690 --> 00:35:03.450
+<v Sheldon Menery>one of my hopes and dreams was that that commander would be arrested from competitive magic. I love competitive magic. I made my bones in competitive magic and</v>
+
+00:35:04.560 --> 00:35:08.630
+<v Sheldon Menery>there there was a market and a way bigger market than I ever expected.</v>
+
+00:35:10.100 --> 00:35:13.250
+<v Sheldon Menery>For people who want that same kind of resident experience,</v>
+
+00:35:14.620 --> 00:35:15.970
+<v Sheldon Menery>who wins doesn't matter.</v>
+
+00:35:16.980 --> 00:35:28.590
+<v Sheldon Menery>Something awesome happening is what matters. And those are the kind of games that we that we encourage, that we help foster, that we try to create. And, you know, for commanders, the only format that has a philosophy</v>
+
+00:35:30.190 --> 00:35:35.670
+<v Sheldon Menery>and you, I, I think that that's the, the, the elevator pitch is</v>
+
+00:35:36.370 --> 00:35:39.010
+<v Sheldon Menery>you're going to sit down and you're gonna play the game that you love</v>
+
+00:35:39.900 --> 00:35:43.160
+<v Sheldon Menery>in a fashion with other people who love it the same way.</v>
+
+00:35:44.640 --> 00:35:45.120
+<v Sheldon Menery>And,</v>
+
+00:35:46.100 --> 00:35:53.820
+<v Sheldon Menery>you know, we're going to create memories and people don't, people don't remember. Ohh. You know, I played Armageddon and won.</v>
+
+00:35:54.770 --> 00:35:59.200
+<v Sheldon Menery>People remember something stupid happening and you know</v>
+
+00:36:00.580 --> 00:36:13.710
+<v Sheldon Menery>when somebody played tooth and nail and entwined and somebody else mirror weaved every creature on the battlefield into a suture priest, right? That's those are the things that we remember.</v>
+
+00:36:14.920 --> 00:36:19.810
+<v Sheldon Menery>So Commander creates memorable games and it creates games that you can remember for a long time.</v>
+
+00:36:21.100 --> 00:36:47.250
+<v Mark Rosewater>OK. Well, I think that's a great pitch. So for everybody out there who's never had a chance, obviously there's lots of places we sell a lot of product that are commander product. It is not a format you've really been familiar with. It's something to check out. And like I said, it's it is been growing like wildfire for years. So it is, I believe right now according to our research of the people we can monitor. So there's a lot we can't monitor. But of the people that we can monitor, we believe right now it's the most played format.</v>
+
+00:36:49.140 --> 00:37:19.890
+<v Mark Rosewater>I mean, other than kitchen, what I'll call kitchen table magic or play with what you own magic, which is kind of probably the actual most popular way to play. But beyond that, you're playing an actual structured format. We, we do believe it's the most popular way to play right now. So, so thank you, Sheldon. Thank you for for all you've done both in judging and in helping shepherd this format to a large audience. But I've gotten to my desk. So we all know that means means this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you for joining us so much.</v>
+
+00:37:21.120 --> 00:37:22.550
+<v Sheldon Menery>Thanks for having me, I really appreciate.</v>
+
+00:37:22.560 --> 00:37:25.450
+<v Mark Rosewater>It OK guys, I will see you next time. Bye bye.</v>

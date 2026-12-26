@@ -1,0 +1,424 @@
+WEBVTT
+
+00:00:01.350 --> 00:00:17.810
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been doing lots of interviews with magic people past and present. So today I have Kelly Digges with us to talk about the making of Dominaria. Hey, Kelly.</v>
+
+00:00:18.480 --> 00:00:19.690
+<v Kelly Digges>Hey, Mark, it's great to be here.</v>
+
+00:00:20.350 --> 00:00:21.100
+<v Mark Rosewater>So</v>
+
+00:00:21.970 --> 00:00:28.620
+<v Mark Rosewater>let's start from the beginning. Well, what's your earliest memory of making Dominaria? What's your memory let's of us making this?</v>
+
+00:00:28.870 --> 00:00:52.060
+<v Kelly Digges>So my earliest memory making Dominaria was, boy, it must have been, I mean, six years ago now or something. It was. It was before I was actually even on the creative team. I was just kind of confirming with them about some stuff in my role as a rules editor. But I got into a conversation with them about worlds that we could revisit. And Dominaria</v>
+
+00:00:52.130 --> 00:01:17.630
+<v Kelly Digges>just, you know, was on my personal list of things I'd want to see. And I, I had this image that I think I've mentioned in a podcast before of like, it's a world of castles and Dragons and all the, you know, fantasy stuff you expect from alpha, but you dig 6 feet down and you hit rusted metal that like it's, it's there was also this giant science fiction war on Dominaria. And so showing those two things interacting, that's my very first memory. That was before Dominaria was even on the schedule.</v>
+
+00:01:19.460 --> 00:01:19.850
+<v Mark Rosewater>Yeah, me.</v>
+
+00:01:19.860 --> 00:01:20.550
+<v Kelly Digges>And then?</v>
+
+00:01:20.680 --> 00:01:21.030
+<v Mark Rosewater>Right.</v>
+
+00:01:21.910 --> 00:01:28.940
+<v Kelly Digges>And then, and then, and then it was only much later when it was actually on the schedule that I, you know, my hand shot up in the air was like, can I, can I, can I have that one? Can I take it?</v>
+
+00:01:29.370 --> 00:01:37.120
+<v Mark Rosewater>So just for the audience, a little history. I believe there was a 13 year gap between the last time we had been on Dominaria, which was,</v>
+
+00:01:38.630 --> 00:02:06.160
+<v Mark Rosewater>which was is time spiral block. Yeah, that's right. And so there was a huge gap and early magic for the first, I don't know, 10 or so years of magic. Almost all of magic was on Dominaria. There was a few exceptions, but the vast majority for some reason, we didn't seem to move around though we had a multiverse and then we started to move around and and then we sort of left Dominaria in the Dustin went to other places. And the challenge of Dominaria had always been it's it was so many different things. It wasn't one thing.</v>
+
+00:02:06.510 --> 00:02:08.330
+<v Kelly Digges>Right, right. It was</v>
+
+00:02:08.640 --> 00:02:24.760
+<v Kelly Digges>was obviously blocked with all the graveyard stuff. It was on slot block with all the tribal stuff. It was, it was, yeah, it was Mirage block. It was Ice Age block with all the snow. It was everything. And so, yeah, the the central challenge both creatively and mechanically going back was like, So what is it? What is it?</v>
+
+00:02:25.550 --> 00:02:38.760
+<v Mark Rosewater>Right. I mean, and we had changed how we treated planes. I mean, one of the things you were very involved in is we made a very big creative team and we, you know, we did all this world building and like modern magic planes are just very different than what early magic</v>
+
+00:02:38.830 --> 00:02:51.530
+<v Mark Rosewater>they been. And so it was like, how do we take this thing that the players love? It's it's a very beloved place. It was magic sort of birthplace in some level, but how do we bring that to a modern age? And that was the the big challenge.</v>
+
+00:02:51.800 --> 00:03:08.920
+<v Kelly Digges>Right. And we, we on, you know, and I was on the, I was on the exploratory design team. So we looked at some things like geography. The Dominaria has locations in a way that most of our planes don't, you know, places that are on a map and we know their relations to each other. That didn't turn out to be that fruitful,</v>
+
+00:03:09.130 --> 00:03:34.460
+<v Kelly Digges>but the the word that I locked in on really early was history. That what Dominaria has, that none of our other worlds have the first time we go to them is this deep history, both in the game and in the world. And you know, when I said history, people kept thinking of dusty libraries. And so a lot of a lot of the refinement of the creative pitch and even the mechanical pitch that they came from Mr., which I know I was not the only one who walked in on, was</v>
+
+00:03:35.260 --> 00:03:42.790
+<v Kelly Digges>how do you make that history idea exciting and and vibrant and present in, in in the modern world?</v>
+
+00:03:43.160 --> 00:03:47.170
+<v Mark Rosewater>So just so the audience understands, you were the creative liaison for this project and.</v>
+
+00:03:47.180 --> 00:03:57.490
+<v Kelly Digges>Yeah. So yeah, I was, I was the overall creative lead. So it was kind of my my baby. And then I was also the Creative Liaison 2 design. So I was on</v>
+
+00:03:58.340 --> 00:04:27.670
+<v Kelly Digges>exploratory design, vision design and set design for the set. I only made a few actual cards. I made Multani, I remember, or a card that was very, very close to what what Multani turned into. But but yeah. And and then, you know, on the art side, Mark Winters was the art director and he had also had a tremendous impact on the creative of the set. And I, I cannot, I cannot ever discuss the making of the set without without discussing him. And he and I very much just put our heads together and kind of became one entity to the extent that we could and,</v>
+
+00:04:28.320 --> 00:04:44.960
+<v Kelly Digges>and had this vision that honestly, it felt like at times, nobody else really understood that. Like, we, we knew what we were trying to do. We knew what we wanted out of it. And and many people, many people in the rest of the company didn't quite get it, but let us develop it until we could work with concept artists and show them what we were doing.</v>
+
+00:04:45.190 --> 00:04:53.960
+<v Mark Rosewater>Yeah, one of the interesting things was I think we walked out of exploratory with the idea of, okay, histories. Our thing like that was what we left exploratory with.</v>
+
+00:04:55.210 --> 00:05:11.100
+<v Mark Rosewater>And a lot of what I was trying to do on the mechanical side was what does the what does it mean? What if the the set is history? What does that mean? And you and I worked very closely trying to like, OK, how do we convey the flavor and the mechanics saying this is Dominaria is the history world. That's what Dominaria is.</v>
+
+00:05:11.530 --> 00:05:25.050
+<v Kelly Digges>Right. And, you know, I was interested in the possibility of an optimistic graveyard set, because whenever we've done graveyard sets, they've always kind of keyed in on the death and spooky parts of it. But we had had Shadows of Ernest</v>
+
+00:05:25.210 --> 00:05:45.810
+<v Kelly Digges>and then I'm in Cat. So there it was just too close on the heels of all that to do another graveyard set. And Richard Garfield, who was on the set design or on the vision design team, was never real keen on the idea of the graveyard as histories. Like that's, that's what happened 2 minutes ago. Like that's not history, you know? Which is what led him to develop what would become Sagas,</v>
+
+00:05:47.530 --> 00:06:18.210
+<v Kelly Digges>you know. But yeah, what does history mean? And I, I remember in a handoff document that I made at the start of Vision design, you know, I had put in a little paragraph about about legends, about legendary creatures. And because that was something Mark Winters had pressed for. And, you know, he's he's on the like most people on the art side. He's a little less, you know, connected to the mechanical parts of the game then it's the writers job to be. So he, you know, he was like legendary creatures seem really right. It's like, yeah, you know, but kind of go and there's difficulties</v>
+
+00:06:18.310 --> 00:06:27.910
+<v Kelly Digges>about designing around legendary creatures and all that. And, you know, so I put it in I'm like got a light legendary theme or more or even just more legends than usual. You know, the word legend,</v>
+
+00:06:28.830 --> 00:06:43.320
+<v Kelly Digges>it sounds, you know, like it connects to history, but also it lets us talk about these extraordinary people from Dominaria's past and present. Some of the ones from the past are immortal and therefore still alive. And so that was, that was something I put in the handoff, you know, and then</v>
+
+00:06:44.210 --> 00:07:02.550
+<v Kelly Digges>design looped its way back around to that much, much later on their own. I think, you know, with that handoff document having been long, long forgotten. But it did make sense. And I was, I was very happy when that happened and even happier when the decision was made to make planeswalkers legendary because that tide that tied everything together.</v>
+
+00:07:02.610 --> 00:07:14.840
+<v Mark Rosewater>Right. So one of the things that I know we did was we did this brainstorming session. I'm not sure if exploratory or vision, but what we said, OK, what represent in the game? What represents history? What possibly could be history</v>
+
+00:07:14.950 --> 00:07:40.190
+<v Mark Rosewater>or could be the graveyard artifacts are obviously, you know, the very name of artifacts is objects of old, right? Legendary people, you know, famous things. We we talked about stories. That's something we wrote down. So let's actually real quick, let's I want to jump into signs a little bit just because you brought brought up. So we had written, so here's the here's the origin of sagas is we had written on the board. We wanted stories</v>
+
+00:07:41.130 --> 00:07:45.440
+<v Mark Rosewater>and we were like, OK, how exactly does one bring a story to life?</v>
+
+00:07:47.230 --> 00:08:16.220
+<v Mark Rosewater>And the earliest? So when we had made planeswalkers, our early attempt at planeswalkers had this. The way it worked was turn 1 they did the first thing and turn 2 they did the second thing and turn 3 they did the third thing and turn 4 they go and do the first thing again. And they would just rotate through those three things. But the problem we ran into was it made them feel very dumb at times, like Garruk. The early Garruk was like</v>
+
+00:08:16.300 --> 00:08:24.450
+<v Mark Rosewater>make a beast and then double the number of beasts and then all your beasts get like plus 3 + 3 so if turn 1 you.</v>
+
+00:08:24.460 --> 00:08:28.370
+<v Kelly Digges>Made someone killed that first beast. You were very sad and Garruk would not very smart.</v>
+
+00:08:28.440 --> 00:08:46.240
+<v Mark Rosewater>Right. Just like he spent two years doing nothing because it didn't mean anything and it just, it made one of the complaints we got is it made him feel stupid. And so we ended up changing to give them a little more agency in what, you know, it felt like they were choosing to do things. But I remembered the game play was interesting that it just didn't fit</v>
+
+00:08:46.310 --> 00:09:16.530
+<v Mark Rosewater>planeswalkers. So I pitched the group. I said, can we make use of of this? Because the one thing about a story is if things go in order, OK, That's that's what his story is. So at least it didn't feel like they were dumb. It's like that's just the story, the story this and I I gave to the group the idea of what can we do with this? And that's what Richard went off and brought back his. I think we posted this in some articles where Richard like envisioned like this a board that ran like, you know, a board that ran through the card and that</v>
+
+00:09:16.810 --> 00:09:23.380
+<v Mark Rosewater>the idea of icons on on spaces and stuff like you, you'd advance your guy and then when you hit an icon in effect went off.</v>
+
+00:09:23.890 --> 00:09:35.120
+<v Kelly Digges>Yeah, yeah. And some of them had branch points and stuff, which some of the things that Richard came up with for Saga, some of them were out there, things I sort of see in the in the dungeons of adventures in the Forgotten Realms.</v>
+
+00:09:35.200 --> 00:09:36.260
+<v Mark Rosewater>Yes, yes, yes.</v>
+
+00:09:36.380 --> 00:09:46.640
+<v Kelly Digges>You know that it was necessarily directly inspired, but some of the same sorts of ideas of like you're moving through this space, sometimes you're picking a path or whatever. Saga has ended up very much the simpler version. And, you know,</v>
+
+00:09:46.790 --> 00:10:10.760
+<v Kelly Digges>in Richard's original design, you know, think of it as a whole card. He, he had put it into the art because of our process. You know, that was something when I showed it to Mark wonders, he was like, I don't know, you know, what if, what if we're most of the way through the process and they decided that actually it needs one more node. Like that's going to be really, really, really challenging. So that was 1 feedback from our side was like, maybe not in the art. Can we figure out something else?</v>
+
+00:10:11.000 --> 00:10:14.390
+<v Mark Rosewater>The how how things get to where they got. That's interesting story.</v>
+
+00:10:15.380 --> 00:10:16.390
+<v Kelly Digges>So</v>
+
+00:10:17.030 --> 00:10:18.030
+<v Kelly Digges>so</v>
+
+00:10:19.380 --> 00:10:20.890
+<v Kelly Digges>do you mean, do you mean in terms of art?</v>
+
+00:10:20.960 --> 00:10:22.800
+<v Mark Rosewater>Yeah, visually, visually. How did they end up? Visually where?</v>
+
+00:10:22.810 --> 00:10:41.800
+<v Kelly Digges>They so so the frame was made by James Arnold with, you know, with Mark Winters working closely with him, you know, getting this kind of chapter, they feel to it more about the frame in a second. There's an interesting thing about the frame that I think even now a lot of people don't don't realize, but but the art,</v>
+
+00:10:42.520 --> 00:11:00.550
+<v Kelly Digges>I do not remember whose idea it was that they should be in world art object. I think it was mine, but I I don't remember. And I know that obviously if Mark Winters had said no, that's that doesn't sound right, it would not have happened. But Mark and I really, really dove into.</v>
+
+00:11:00.560 --> 00:11:04.270
+<v Mark Rosewater>That here's my memory of how I think it happens. I'll give you my my</v>
+
+00:11:05.120 --> 00:11:17.520
+<v Mark Rosewater>I had really liked the idea of since there was a history set of having art that showed actual history on the cards. Right? You made the connection of what if the sagas did that.</v>
+
+00:11:17.860 --> 00:11:19.500
+<v Kelly Digges>OK, OK. Yeah, yeah.</v>
+
+00:11:19.510 --> 00:11:28.960
+<v Mark Rosewater>That sounds I just was enamored by the idea but I didn't connect it to what? What if that was the saga thing? You were the one that said ohh hey what if the saga thing did that?</v>
+
+00:11:29.600 --> 00:11:35.290
+<v Kelly Digges>Yeah, yeah. And you know, and the sagas for Dominaria especially, I was really, really keen that creatively</v>
+
+00:11:35.360 --> 00:11:38.190
+<v Kelly Digges>the sagas would all represent in world</v>
+
+00:11:38.840 --> 00:11:59.850
+<v Kelly Digges>documents or or objects whose job is to convey history. And some of them like the Antiquities war, their name actually comes from previously established in world documents. Other ones we made-up. But but again, then we quoted them. You know, the eldest were born about Nicol Bolas is one that we made-up but then quoted.</v>
+
+00:12:01.360 --> 00:12:31.680
+<v Kelly Digges>So the implication that they'll in Word documents and these are illustrations or or performances or whatever, or even, you know, sort of visual representations of these of these stories. We came up with as many different ones as we could. You know, there were 14 sagas and you know, I think all ultimately there were 14 different treatments of them. We really let the artists lose on them. I was so thrilled that in called Heim. Well, I've been thrilled to see sagas continue, and I was so thrilled that didn't call</v>
+
+00:12:31.770 --> 00:12:36.330
+<v Kelly Digges>and we finally got to the point where one of the sagas was literally actually a wood carving.</v>
+
+00:12:37.230 --> 00:12:39.610
+<v Kelly Digges>I think it was Victor. I think it was Victor Adame,</v>
+
+00:12:40.920 --> 00:13:08.380
+<v Kelly Digges>literally a wood carving that he carved and then took a picture of instead of a painting. But but yeah, so and then the vertical orientation was really interesting. That was the thing where it came up during the frame thing. And we were we were very skeptical of it at first because that is a that that is a really unusual aspect ratio for a Magic card. But it ended up interacting with this idea of visual art and letting us do things like statues, like that statue of Girard and that we don't usually get to do.</v>
+
+00:13:09.650 --> 00:13:15.650
+<v Kelly Digges>So it just it resulted in art that we would never have made otherwise. And there was a lot of skepticism until, So we, we,</v>
+
+00:13:16.970 --> 00:13:18.240
+<v Kelly Digges>we commissioned</v>
+
+00:13:20.080 --> 00:13:30.230
+<v Kelly Digges>the history of Benalia first because that was when we're like, this is gonna be a sweet, sweet stained glass window. We know what it's gonna look like. We know what it's gonna feel like. And we brought that to Mark, to Mark Globus.</v>
+
+00:13:31.640 --> 00:13:46.550
+<v Kelly Digges>No, I don't remember what his title was at the time. He was a product architect, product architect. So he, he just wanted to make sure everything was good coming together, right. And we brought it to him. He's like, ohh, OK, got it. Makes total sense. So that was that was kind of our proof of concept. And we're like, OK, now we got to come up with 13 more.</v>
+
+00:13:47.960 --> 00:14:14.800
+<v Mark Rosewater>I wouldn't jump in real quick of why the frame is that way because there there is a mechanical or structural reason why there why the frame had to be that way. When Richard had first made it, there was like a track, right? And you said that the track just didn't work. But we knew that we wanted to repeat things like one of the the, the thing that Richard came up with that really helped us was oh, what if we have little icons so that we can repeat effects so we don't have to write it twice. And so when we were making.</v>
+
+00:14:14.810 --> 00:14:18.420
+<v Kelly Digges>It chapter 1 and chapter 2 next to the same</v>
+
+00:14:18.740 --> 00:14:19.910
+<v Kelly Digges>Yeah, when appropriate.</v>
+
+00:14:19.960 --> 00:14:45.490
+<v Mark Rosewater>Right. And and so that the the vertical Ness allowed us like the whole idea was chapters could repeat things so that we could get a whole bunch of texts, but shorten it. So well, if chapters 1 and 2 are the same thing, we have to write it twice. And I think James Arnold, when he made it, was like trying to get the sense of how can I visually allow us to do that And the vertical slice let him do that, that that's why it ended up being a vertical slice.</v>
+
+00:14:45.740 --> 00:14:48.410
+<v Kelly Digges>That's right, that's right. And then and then the question was, can we make</v>
+
+00:14:48.510 --> 00:14:58.780
+<v Kelly Digges>like that? And the answer was very much yes. We can make some really cool and interesting art like that. So the frames, the other interesting thing about the frames that I think flew under a lot of people's radars in Dominaria is</v>
+
+00:15:00.350 --> 00:15:13.970
+<v Kelly Digges>there's different kind of watermark sort of things underneath the text of the different sagas. But it's not one style per color, it's one style per Dominarian culture.</v>
+
+00:15:15.100 --> 00:15:25.000
+<v Kelly Digges>So the idea is that each of these things represents A cultural artifact from a different actual culture on Dominaria, whose culture we know and the details of it we know.</v>
+
+00:15:26.520 --> 00:15:32.910
+<v Kelly Digges>And so, you know, the Antiquities War has a, has a Tolarian,</v>
+
+00:15:34.240 --> 00:16:03.970
+<v Kelly Digges>the Talarian background, and the Fall of the Thran has a Thran background. And then Triumph of Gerrard has a, a Benellis background, even though it's also white, just like Fall of the Thran, but it's from a different culture. So that was something that James Arnold did for us. There's like 8 different watermarks total or something 8 or 9. And I thought that was a really neat way of emphasizing that these are in world artifacts, that these are how these people tell their stories.</v>
+
+00:16:05.050 --> 00:16:25.980
+<v Mark Rosewater>The other really interesting thing that I'm sure people realize or not is the cool part about it is we're telling the story through that cultures take on the story. Yes. Like one thing that's really neat is it's we're not trying to tell the truth. We're like, well, what does Banalia think happened? Like what does the Banalia version of the story?</v>
+
+00:16:26.630 --> 00:16:30.080
+<v Kelly Digges>Right. And like, and there were there were some interesting things about that where like</v>
+
+00:16:32.120 --> 00:17:01.420
+<v Kelly Digges>the Mending of Dominaria is a wooden carving that shows like like Karn and Lord Windgrace and frailties as three planeswalkers who gave up something gave up a great deal to help save Dominaria. And when it came out, people were like, well, hold on, what about to ferry to ferry? Also like very gave up his planeswalker spark to help save Dominaria is like, well, the mending of Dominaria is a wood carving made in a place called Femara. Femara</v>
+
+00:17:01.540 --> 00:17:31.290
+<v Kelly Digges>was the sister culture to Jafar, which is to various home culture, which he could not save. And something that they dug into into the stories about it is that's very is not well remembered in femur. If in fact, in in one of Martha well stories, Ephemer Fe guy Quinde tries to kill Teferi because of that. So yeah, Teferi's Moat on that session, not because Teferi did not aid with the mending of Dominaria, but because the people of Femara would rather not remember that he</v>
+
+00:17:31.500 --> 00:17:36.130
+<v Kelly Digges>that's with that. And that was a fun thing. That was something we didn't play with.</v>
+
+00:17:36.720 --> 00:17:44.860
+<v Kelly Digges>We didn't play with a lot. We were originally going to play with it more. Actually, at one point when we thought there would be more sagas in the set, there was a cycle of common sagas</v>
+
+00:17:46.290 --> 00:17:52.300
+<v Kelly Digges>where each of them was how a prominent culture in that color remembers Orza.</v>
+
+00:17:53.070 --> 00:17:54.320
+<v Mark Rosewater>Ohh yeah, yeah, I remember that.</v>
+
+00:17:54.990 --> 00:18:11.640
+<v Kelly Digges>So, so White was going to be the Bennish remembering him as like Gerard's wise mentor. Blue is going to be the Tyrians remembering him as the greatest genius ever. Black was going to be the Cabal remembering him as the fool who died to the Friar Axians.</v>
+
+00:18:12.980 --> 00:18:37.980
+<v Kelly Digges>And I don't remember, I don't remember what Red was going to be, but Green was of course going to be, was going to be the people of Yavimaya remembering him as the great Destroyer, the guy who ruined everything. Just the worst dude. I really, really wanted to do that. And I'm sorry we didn't get to that. That would have been great. But we definitely did play with the fact that this is how this is how people remember their history. It is not necessarily what exactly what really happened.</v>
+
+00:18:38.200 --> 00:18:43.100
+<v Mark Rosewater>OK, so now I want to get into another story talking something else mechanical the set. But it</v>
+
+00:18:43.190 --> 00:18:47.280
+<v Mark Rosewater>yeah, you and I went through a lot with it, so I want to talk about a little bit so.</v>
+
+00:18:47.350 --> 00:18:47.850
+<v Kelly Digges>We knew.</v>
+
+00:18:48.250 --> 00:19:13.920
+<v Mark Rosewater>Yeah, great story. Yeah. So we knew we wanted sagas. We thought those were awesome. We knew we wanted legendaries because we have a theme we did want. We also thought artifacts mattered just because artifacts, we like it had some sense of history, especially especially on Dominaria, where even the story of Urza's about him digging up things from the past at the time of of that story, Right. So Domino has a lot of this like digging up things from the past</v>
+
+00:19:14.000 --> 00:19:23.030
+<v Mark Rosewater>artifacts like not just as objects, but objects from the past were pretty big. So how we going to make all these things like how we can make all these things come together?</v>
+
+00:19:23.080 --> 00:19:44.150
+<v Kelly Digges>Right. We knew that they were all part of this same idea of historicity. And you know, so the first place we went, the first place you go is an ability word. And so originally all of those, you know, so you know, we just, we started writing artifacts, legendaries and historics on things and people didn't get it. And then we were OK, the ability</v>
+
+00:19:44.260 --> 00:20:07.120
+<v Kelly Digges>they're like historic dash. Whenever you cast an artifact, legendary or saga spell, do this. And, and people are like, I don't get it. What what's the same about these three things? They're just three different things. We're like, well, they're historic. They're like, I guess, but it just, it just was not working. And there was a point where we were, I remember we were, we were given the mandate like.</v>
+
+00:20:07.800 --> 00:20:29.850
+<v Kelly Digges>This is good, but if people don't get it, it's there's, there's no point to it. Make it work, make people get it or it will be cut from the set and you will have to replace it. And we, we liked it enough and we were late enough in the process. We're like, we really don't want to cut it. So it's funny. I think you get Flack, Flack sometimes, Mark, for sort of telling the stories where you saved the day</v>
+
+00:20:30.960 --> 00:21:00.960
+<v Kelly Digges>and you've explained before, like those are the stories, you know, those are the stories you remember and those are the easiest stories for you to tell. But this is 1 where I saw, I saw it happen. We were struggling with this. We had no idea what to do. You know, I was the creative one and a person with a background in templating. So I felt a lot of pressure to try to figure this out. And you just ran over to my desk one morning having, you know, figured out in the shower or something and plunged the something very close to what would be the historic reminder text on my desk, you know, And it's like</v>
+
+00:21:01.320 --> 00:21:06.330
+<v Kelly Digges>that. That's it. You, you solve this, you did it. That's it.</v>
+
+00:21:06.400 --> 00:21:31.320
+<v Mark Rosewater>The, The funny thing is that the, the interesting, like so real quickly, so people know a little background. So Bill Rose is the VP of R&amp;D. Bill like just not of people were getting it. And Bill was like, OK, we're, we're taking it out is what Bills like we're removing it. And like Bill, Bill, Bill like it holds everything together. It's the glue. They like we have all these themes that don't make any sense together. It's the one thing that holds it all together. And and so Bill, it gave me time, but he, yeah, he gave me a deadline</v>
+
+00:21:31.390 --> 00:21:43.740
+<v Mark Rosewater>if you have a month or whatever. And so I'm supposed to, I had to make cards that proved the concept. And then I was working with you because you and Mark, because like I literally had to make cards and get art for them. Like I had to like show Bill finished.</v>
+
+00:21:43.750 --> 00:21:50.590
+<v Kelly Digges>Cards. That's right, we were mocking up. We were mocking up cards with historic abilities on them with the art we had from the concept.</v>
+
+00:21:50.600 --> 00:22:01.390
+<v Mark Rosewater>Push, right, That's right. And we were trying all sorts of different things. And the solution I finally came up with, which was funny, is what's throwing people is they're seeing</v>
+
+00:22:01.460 --> 00:22:12.080
+<v Mark Rosewater>list. And I go, what have we bury the list? What have we? Just what? Where's Barry? We're just just call them their historic cards. And people like, what does that mean? I go keep reading, keep reading.</v>
+
+00:22:12.090 --> 00:22:31.620
+<v Kelly Digges>It'll tell you. It's like, ohh, well, that's what historic cards are. And yeah, it was seeing the list. Even if we put the word near it, people could not bundle list together. But once we bundled it together for them and after that, it was immediate. I mean, I remember it was everybody got it, everyone. We then showed it to new people who hadn't seen it before, and we were like, do you get it? They're like, yeah, absolutely. Those are historic.</v>
+
+00:22:31.870 --> 00:22:36.620
+<v Kelly Digges>Like yeah, those are all practically synonyms for history of it makes.</v>
+
+00:22:36.630 --> 00:22:49.430
+<v Mark Rosewater>Sense. Yeah, it was. It was Makes sense. It is funny sometimes. One of the things I find interesting about the iteration of making sense is how you will try something and people just don't get it. And then you just do it slightly differently in all people. Oh, that makes total sense, you know.</v>
+
+00:22:49.440 --> 00:22:58.240
+<v Kelly Digges>Makes total sense. Yeah, No, that was wild. That was that was, that was wild. And I'm very glad we figured it out because I do think it's really important to finish that and how it comes.</v>
+
+00:22:58.250 --> 00:22:58.640
+<v Mark Rosewater>Together</v>
+
+00:23:00.180 --> 00:23:21.360
+<v Mark Rosewater>a lot of times I talk about design, what I would say glue. What I mean is sometimes ancestors is something that makes all the component pieces make sense together and that when you pull out the glue it is it it seems like hodgepodge. It doesn't make any sense and that right, right. We have said this, the history, it's all about history. I I needed to convey history like it. If you didn't convey history, all of it fell apart. And that's why I was like.</v>
+
+00:23:21.370 --> 00:23:25.820
+<v Kelly Digges>Yes, sagas. Sagas tell his story, but what do they have to do with legendary creatures? And like</v>
+
+00:23:26.650 --> 00:23:57.720
+<v Kelly Digges>historic answered that question and the other another thing that we did to help historic and this was actually this is something to build demanded I remember for historic to kind of meet his needs. It was like we had just come off of Kaladesh where a lot of the artifacts, despite the meaning of the word artifact, were inventions. And we had the Kaladesh inventions as a group of artifacts, but they were they were wondrous devices that had just been created. And so there was some concern over that. It's like artifacts maybe don't feel historical anymore. So one of the things that we that we agreed to do on our side</v>
+
+00:23:57.820 --> 00:24:20.020
+<v Kelly Digges>and wanted to do anyway, it was like, we're really gonna focus on artifacts as you know, old things you dig out of the ground, which the first story that took place really on Dominaria is the antiquity story, which is about digging artifacts out of the ground. So Dominaria was about artifacts as part of history from the very beginning. So that was a natural thing to focus on, but that also helped historic,</v>
+
+00:24:20.680 --> 00:24:24.240
+<v Kelly Digges>helped historic hang together. Like, yeah, artifacts as a whole in Magic</v>
+
+00:24:24.930 --> 00:24:29.310
+<v Kelly Digges>can be a number of different things, but here the word artifact is about</v>
+
+00:24:30.140 --> 00:24:34.980
+<v Kelly Digges>artifacts. It's about relics of the past. And we and we tried to hit that pretty hard.</v>
+
+00:24:35.060 --> 00:24:55.650
+<v Mark Rosewater>And the reason, by the way, interesting, the reason we were mocking up cards was we wanted people to see everything altogether to see if they understand when all the pieces were together. Because a lot of Dominaria, like, I mean, all sets lean on artist like it's not super important all the time, but I feel like Dominaria more so than some, like more so than the average SAT like</v>
+
+00:24:56.980 --> 00:25:12.390
+<v Mark Rosewater>a lot of what the like. I remember seeing some early stuff that Mark had done about the world and one of the cool things about it was you just saw the past literally in the landscape. Like it's a crash for Xian war machine that's now like become part of the village, you know?</v>
+
+00:25:12.560 --> 00:25:22.950
+<v Kelly Digges>Yeah, yeah, yeah. And yeah. And that's, that's something I mentioned my initial idea of like idyllic Knights and castles, and then you dig down and you hit metal. I said that to Mark Winters at some point. He's like, OK,</v>
+
+00:25:23.920 --> 00:25:54.390
+<v Kelly Digges>well, I can't paint, I can't paint what's 6 feet underground. So how do we, how do we pull those layers apart? And like, so we ended up at the castles with crashed spaceships behind them aesthetic and you know, Thran relics and all this stuff. And, and I do think, I do think that for Dominaria, more than most, showing that history in the art and letting that breathe and letting a lot of the Easter eggs be things that we're in the literal background of the card, that you could get them if you got them and ignore them if you didn't. That if you were coming to it,</v>
+
+00:25:54.470 --> 00:26:14.100
+<v Kelly Digges>actually, it was just a beautiful place. But if you if you knew, you knew. I think that that was really important. And and yeah, I agree that that there were some cards in Dominaria where what made them remarkable was their creative treatment. And yeah, again, that's true in any set, but the Dominaria really, really relied on that to a great degree to hang together.</v>
+
+00:26:14.390 --> 00:26:24.430
+<v Mark Rosewater>Yeah, you bring up something really interesting, which is always a challenge we have is this was a set that we knew the enfranchise old time players would like they they would</v>
+
+00:26:24.500 --> 00:26:54.600
+<v Mark Rosewater>just leaving going back to Dominaria. We have them be excited for going back to Dominaria. But for new players, right, 13 years have gone by. The average Magic player had never played when Dominaria was a a place you visited. And to those people, it had to be cool. It couldn't just be remember that because they they don't remember that. And there was a duality to the set of right. We need to just top down resonant, cool high fantasy stuff and we needed all these callbacks. So for the people that knew what it was, it was like we wanted that sort of I</v>
+
+00:26:54.700 --> 00:27:00.470
+<v Mark Rosewater>in design, I called lenticular, but it's sort of lenticular from a creative standpoint. Like it both looks cool, but</v>
+
+00:27:01.240 --> 00:27:03.680
+<v Mark Rosewater>you know, meant something for those that knew.</v>
+
+00:27:03.950 --> 00:27:11.360
+<v Kelly Digges>Yep. And there were a lot of things like that. There are a lot of things like that in the set. We took a great deal of care, you know, and part of it was we were approaching the whole creative in terms of</v>
+
+00:27:12.070 --> 00:27:43.100
+<v Kelly Digges>renewal and rebirth. And so we wanted it to look fresh and beautiful that, you know, time spiral was post apocalypse was apocalyptic, really not even post apocalyptic. It was gross. And we were like, OK, since 60 years to spring back, let's let it spring back. And in fact, spring, springtime Dominaria in springtime was one of our guidelines. There's little wildflowers even in the, the Kelden Mountains, there's little, little Alpine Alpine spring wildflowers, you know, and that was important. Another thing that was important to me was that we called the set Dominaria not return to Dominaria,</v>
+
+00:27:43.820 --> 00:27:53.830
+<v Kelly Digges>John Menard because we were calling it return to Dominaria in internally. But that was at a time when Iceland was just called Exelon and Zendikar was just called Zendikar. The first time we went there and all that, I was like</v>
+
+00:27:54.780 --> 00:27:59.360
+<v Kelly Digges>we've said a lot of sets on Dominaria, but this is the first time that we're going to</v>
+
+00:28:00.130 --> 00:28:14.820
+<v Kelly Digges>Dominaria as a whole and making that the focus. Not one part of it, not 1 theme of it, not one area, but Dominaria, let's just call it that and not make newer players feel like they missed something. Another thing that Dave Humpherys did was</v>
+
+00:28:16.220 --> 00:28:44.230
+<v Kelly Digges>push for the reprints in there that like, even if you've never played with Dominaria, if you've had much, if you've had much interaction with Magic, with older Magic players, whatever, you've probably heard of Llanowar Elves. And so getting Manawar elves in there was A and a number of other lawyers, Sarah Angel cards like that that have been reprinted a number of times that are classic in some sense was another part of saying like, we're home, we're back. And even if you don't know Dominaria, you know these, you know that these are important.</v>
+
+00:28:44.470 --> 00:28:46.390
+<v Mark Rosewater>So Dave Humphrey, by the way, was the set</v>
+
+00:28:46.480 --> 00:28:55.970
+<v Mark Rosewater>sadly just for Yeah, yeah, exactly. So I'm almost at my desk here. So I just any final thoughts? Any when you think back a Dominaria, what do you think?</v>
+
+00:28:56.980 --> 00:29:17.670
+<v Kelly Digges>I'm, I'm just so proud to have worked on it. You know, I, I started playing magic when I was 11, you know, during revised edition and like I knew who Urza and Mishra were. You know, that was that was that was, that was, that was such an important thing for me was all those old stories. And to get to revisit that and</v>
+
+00:29:18.470 --> 00:29:48.780
+<v Kelly Digges>bring it into our modern sensibilities, bring it up to our modern up to and into our modern aesthetic sensibilities was just a tremendous joy and an honor. And I'm so happy with the set when all of sudden done. I'm so proud of the work that I did and that you did and that everybody working on it did. I think that we we really fired on all cylinders there. And I'm, I'm just tremendously proud of of the set that came together and, and, and really, really happy with the response to it. Well, I think as as well, I think</v>
+
+00:29:48.850 --> 00:29:54.120
+<v Kelly Digges>people, people got what we were doing and liked it and that was that was a really nice feeling.</v>
+
+00:29:54.790 --> 00:29:58.640
+<v Mark Rosewater>Yeah, One of my favorite sort of magic moments is</v>
+
+00:30:00.270 --> 00:30:31.910
+<v Mark Rosewater>we were in a meeting and they showed us a video, and it was the video of the audience at the panel where they announced that we were going to Dominaria. Yeah. And there's people, like, crying and hugging each other. Like, they were just so excited they were going back to Dominaria. And I just really like, rings true, like how, like, the game means a lot to people and there's a lot of memories built in the game. And it was just, it was kind of fun to just see how, like, how excited people got. Like they really Dominaria just really, really meant something to so many players.</v>
+
+00:30:32.200 --> 00:30:44.100
+<v Kelly Digges>Yeah. And I, I, I hope and I believe that we, we delivered on that. We delivered on what that meant and, and gave people what they wanted. And I, I, I will always be, I will always be proud of Dominaria.</v>
+
+00:30:44.780 --> 00:30:47.530
+<v Mark Rosewater>Me too. I, I, I think we did. We did good. It was a good.</v>
+
+00:30:47.540 --> 00:30:48.510
+<v Kelly Digges>Set we did good.</v>
+
+00:30:49.120 --> 00:30:59.150
+<v Mark Rosewater>OK, well, I, I, I'm at my desk. So we all know that means it's time to, instead of making, instead talking Magic, time for me making Magic. So, Kelly, thank you for being with us.</v>
+
+00:30:59.580 --> 00:31:01.220
+<v Kelly Digges>Thank you so much for having me, Mark.</v>
+
+00:31:01.660 --> 00:31:05.720
+<v Mark Rosewater>And for all you, I will see all of you next time. Bye bye.</v>

@@ -1,0 +1,598 @@
+WEBVTT
+
+00:00:01.010 --> 00:00:17.110
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so last time I had Richard Garfield and we were talking about Arabian Nights, but 30 minutes was not enough. So it's Part 2. So welcome Richard.</v>
+
+00:00:17.110 --> 00:00:17.500
+<v Richard Garfield>Hi.</v>
+
+00:00:18.010 --> 00:00:19.150
+<v Mark Rosewater>OK, so…</v>
+
+00:00:19.160 --> 00:00:20.150
+<v Richard Garfield>Good to be back.</v>
+
+00:00:20.150 --> 00:00:30.400
+<v Mark Rosewater>Last we left we started talking about some cards. So I think we'll, I might ask you a few questions about the said in general, but I I definitely want to get to some individual card stories because it's fun to talk about</v>
+
+00:00:30.660 --> 00:00:31.790
+<v Mark Rosewater>individual cards got made.</v>
+
+00:00:33.360 --> 00:01:02.150
+<v Mark Rosewater>So I'm going to start with one that has always fascinated me, jeweled birds. Let me let me read it and then we can talk about how how jeweled bird got made. So it's an artifact, a mono artifact as an as is written on the card. It costs one generic mana. Draw a card and exchange jeweled bird for your contribution to the ante. Your former contribution goes to your graveyard. Remove this card from your deck before playing if you're not playing for Auntie. So</v>
+
+00:01:02.380 --> 00:01:07.190
+<v Mark Rosewater>you you have to 1st explain to our audience what Auntie is, since for a lot of them they have no idea what that is.</v>
+
+00:01:07.960 --> 00:01:13.890
+<v Richard Garfield>Yeah, Auntie is is is a pretty interesting stage in Magic of</v>
+
+00:01:15.200 --> 00:01:16.530
+<v Richard Garfield>when Magic first came out,</v>
+
+00:01:18.040 --> 00:01:47.620
+<v Richard Garfield>an official part of the rules was that you would cut your opponents deck and and flip up the top card. And that was the stakes of the battle. And I fully expected players to not play that way when they didn't want to. But, but having grown up playing things like marbles where it was more exciting to play marbles for keeps, that it was something I also expected a lot of players to like, do it add a little spice to their game.</v>
+
+00:01:48.630 --> 00:02:08.080
+<v Richard Garfield>The other reason why I liked Anti was that I I figured that a lot of players wouldn't feel comfortable trading cards. It was something that, that, that that's the sort of interaction which sometimes makes players uncomfortable and,</v>
+
+00:02:09.050 --> 00:02:09.770
+<v Richard Garfield>and,</v>
+
+00:02:11.300 --> 00:02:42.090
+<v Richard Garfield>but at the same time, I wanted to make sure that card circulated in the environment. I didn't want the same person to be stuck with the same deck forever, even if they didn't want to engage with trading. And, and so Auntie was a way to to change that, where they would lose some cars and have to adapt to that and gain some cards. And this was before Magic was such a huge success that, that that really wasn't an issue.</v>
+
+00:02:42.160 --> 00:03:11.880
+<v Richard Garfield>It was just so many cards floating around that people that, that that building new decks out of the collection was generally not a problem. And even the lowest top, the the person with the lowest tolerance for engagement with other people didn't mind trading in the sense that other people would give them all their common guards, that sort of thing. So it became less important. And that's one of the reasons it disappeared. It disappeared really because my estimation of how much people liked it was, was</v>
+
+00:03:12.180 --> 00:03:20.310
+<v Richard Garfield>way out of kilter and most people really hated it. And and that's, that's certainly understandable because we had trouble</v>
+
+00:03:21.400 --> 00:03:46.890
+<v Richard Garfield>keeping up with the printing at the beginning. And so cards were were much, much more valuable than I expected. They were much, it was hard. It was so hard to get cards that of course you didn't want to lose them just to random card flips. And so I think I think it was the wrong decision even if we could have kept up with demand. But as it was, it was doomed from the start. Anyway. That brings us to Jeweled.</v>
+
+00:03:46.900 --> 00:03:47.630
+<v Mark Rosewater>Bird, yes.</v>
+
+00:03:48.920 --> 00:03:50.330
+<v Richard Garfield>And so jeweled bird</v>
+
+00:03:51.180 --> 00:03:57.760
+<v Richard Garfield>allows you to have some power to manipulate what the anti was.</v>
+
+00:03:58.970 --> 00:04:04.720
+<v Richard Garfield>And I, I forget, does this this replaces the ante with the jeweled bird. Is that correct?</v>
+
+00:04:05.090 --> 00:04:11.560
+<v Mark Rosewater>Yeah, exchange Jeweled Bird for your contribution. So instead of the normal copy of Ante, you've now entered up the jewel Burdens dead.</v>
+
+00:04:11.890 --> 00:04:17.680
+<v Richard Garfield>Yeah, so, so clearly this was done before we had killed the concept of of anti</v>
+
+00:04:18.480 --> 00:04:28.170
+<v Richard Garfield>and. But I still liked the idea of playing with that as a mechanic of even though I think I could probably see the writing on the wall and</v>
+
+00:04:28.930 --> 00:04:46.340
+<v Richard Garfield>and the jeweled bird. I honestly forget whether it comes from a specific story or it's a general thing that appears a bunch in Arabian Nights. But but there were definitely, I think there might have been a bunch of birds floating around, but there might have been a story I was thinking about the same time. But it's this,</v>
+
+00:04:48.650 --> 00:04:56.180
+<v Richard Garfield>it's it's basically a treasure. And this idea that you give up this treasure in exchange for another treasure that might have come up in one of my stories, I don't remember.</v>
+
+00:04:57.540 --> 00:05:02.110
+<v Richard Garfield>One of the interesting things about it though, was I remember I wanted to make this card</v>
+
+00:05:03.580 --> 00:05:06.800
+<v Richard Garfield>in some sense free. And</v>
+
+00:05:08.400 --> 00:05:24.990
+<v Richard Garfield>at the in those days what it meant to be a free card was still evolving. There were a lot of players who felt that if it costs zero, it's free. And when Ornithopter was published, which was a 00 post card for 02 I think.</v>
+
+00:05:25.300 --> 00:05:26.390
+<v Mark Rosewater>Yeah, 02 flyer.</v>
+
+00:05:26.460 --> 00:05:37.990
+<v Richard Garfield>Yeah, people thought that was just, it was a broken car. It was like dividing by zero because they didn't recognize that the major cost was the card itself. And,</v>
+
+00:05:38.330 --> 00:05:49.200
+<v Richard Garfield>uh, and, and jeweled Bird sidestepped that in different way because when you played the cards, you drew a card to replace it. So there was no cost in some sense to it other than</v>
+
+00:05:50.350 --> 00:06:09.160
+<v Richard Garfield>it's a it's it's mana cost. And and so some people cite that as being the first can trip, even though it wasn't until later that we began to think of cantrip of cantrip in the same way as a sort of standard way to make make a cost adjustment.</v>
+
+00:06:09.550 --> 00:06:16.820
+<v Mark Rosewater>Right, Ice Ice Age would introduce cantrips and that that was I mean, I guess Ice Age existed at the time in your mind because if something had been worked on, but.</v>
+
+00:06:17.210 --> 00:06:18.560
+<v Richard Garfield>Yeah, I might have.</v>
+
+00:06:20.000 --> 00:06:25.610
+<v Richard Garfield>It's possible the term cantrip was around back then, but I don't think so. I think that really started to</v>
+
+00:06:27.000 --> 00:06:28.130
+<v Richard Garfield>that thought</v>
+
+00:06:29.530 --> 00:06:30.780
+<v Richard Garfield>really started to</v>
+
+00:06:32.330 --> 00:07:01.910
+<v Richard Garfield>evolve when we were arguing that one, I thought it was not the most broken card in Magic and, and and so there's 2 possibilities. 1 is that after that hit we began to think of that as a that term separately and possibly was at that point that Arabian Night started to add cantrips proper because Arabia, sorry Ice Age started might have started to add them that way later. Or I could have</v>
+
+00:07:01.980 --> 00:07:04.800
+<v Richard Garfield>that just the timeline wrong and that might have been there already.</v>
+
+00:07:06.730 --> 00:07:08.580
+<v Richard Garfield>So. So yeah, I don't really remember.</v>
+
+00:07:08.930 --> 00:07:12.780
+<v Mark Rosewater>OK. Next thing I like to ask you about is the gins in Afritz.</v>
+
+00:07:13.520 --> 00:07:19.450
+<v Mark Rosewater>So every color but but white had a gin and had in her feet.</v>
+
+00:07:20.290 --> 00:07:35.340
+<v Mark Rosewater>Um, probably Jews them gin and earn earn Murphree earning Jen are probably the two most famous. So that's of that cycle. What what prompted the gin in Afreet site? I'll call it a cycle. It's missing in white, but it's it's in the other four colors.</v>
+
+00:07:35.630 --> 00:07:36.020
+<v Richard Garfield>Yeah,</v>
+
+00:07:37.700 --> 00:07:38.050
+<v Richard Garfield>well,</v>
+
+00:07:38.860 --> 00:07:39.080
+<v Richard Garfield>it</v>
+
+00:07:39.870 --> 00:07:40.820
+<v Richard Garfield>it was there because</v>
+
+00:07:42.910 --> 00:08:13.320
+<v Richard Garfield>gems and a priests are just such common elements of the Arabian Nights that it felt like they were a generic element like the like the jackals and the and the ASPs and the whatever the desert storms and the nomads that they should be part of the common background. And and so that's why I wanted to have a lot of them and and being is that they I wanted them to be generic rather than specific. That's why they've all got,</v>
+
+00:08:13.960 --> 00:08:27.370
+<v Richard Garfield>I think all of them. No, no, some of them have genuine Arabian names. But, but, but a lot of them as, as, as we mentioned before, are Easter eggs named for family members and,</v>
+
+00:08:28.680 --> 00:08:30.230
+<v Richard Garfield>and friends and,</v>
+
+00:08:31.990 --> 00:08:39.070
+<v Richard Garfield>and so that's, that's why they are there. And the reason why it's a partial cycle is, is because,</v>
+
+00:08:39.750 --> 00:08:42.920
+<v Richard Garfield>uh, there's some conflict</v>
+
+00:08:43.970 --> 00:09:14.640
+<v Richard Garfield>to me, white mana at the time had this religious sense to it in addition to whatever place it had in the context of magic. And that seemed to be even within the context of Arabian Nights, sort of there seemed to be something where these, this whole lot of guys was, was there was something that opposed it that didn't have gyms in a freeze. And and so I wanted to maintain</v>
+
+00:09:14.710 --> 00:09:17.930
+<v Richard Garfield>that a little bit. And so that's why it was a partial simple.</v>
+
+00:09:18.150 --> 00:09:25.510
+<v Mark Rosewater>Yeah, the the, the the set did have King Suleiman in white, by the way, which was a 11 creature that you could tap to destroy a gin or free.</v>
+
+00:09:25.720 --> 00:09:34.580
+<v Richard Garfield>Yeah, yeah, yeah. So so was that sort of thing where it was sort of the there was, it felt to me like white should be the anti gun and anti aprite color. I forgot about Solomon. Yeah.</v>
+
+00:09:35.630 --> 00:10:04.200
+<v Mark Rosewater>OK, so something we touched upon last time, but we didn't get in depth. One of the things that intrigues me as I started history of historian of Magic design is you really started exploring lands in a way that, like I said, alpha really just tapped for mana. And here, so there's bizarre Baghdad, desert, Diamond Valley, Elephant graveyard, I want to walk, walk Library of Alexandria. There's also the City of Brass, but that was that just produces mana and Oasis.</v>
+
+00:10:05.320 --> 00:10:10.640
+<v Mark Rosewater>What? What sort I want? What walked you down? What guy? You just start doing other things with lands like. Where did that come from?</v>
+
+00:10:10.920 --> 00:10:19.330
+<v Richard Garfield>Well, it's certainly a natural thing and, and I think I mentioned last time that I wasn't sure whether this was brewing in my head</v>
+
+00:10:20.770 --> 00:10:22.150
+<v Richard Garfield>at the end of</v>
+
+00:10:24.810 --> 00:10:55.660
+<v Richard Garfield>Magic: The Gathering development or not. But, but now that you list those, uh, those cards, I, I'm thinking that that this is a consequence of the top down design that I had all these things that I really wanted to have in the game. And many of them sounded like lands. And that's almost certainly where I came from. And so that's, that really made me expand what I what I was doing with the labs, because once you, you have, for instance, the island of walk walk,</v>
+
+00:10:56.320 --> 00:11:13.340
+<v Richard Garfield>you wanna put that in the game. You can't make it a creature. It's kind of lame to make it an artifact. So it's an island. And then, and then how are we gonna make a whole bunch of islands that reflect what they do in the stories? As best I can tell, you're going to begin sort of expanding your toolkits on.</v>
+
+00:11:14.630 --> 00:11:22.940
+<v Mark Rosewater>So it's interesting that some of the lands you still have produced mana, and some of them don't produce mana. How do you decide which ones produce man and which ones didn't produce manna?</v>
+
+00:11:24.920 --> 00:11:30.860
+<v Richard Garfield>I I would have to see them case by case. I'm sure that if they had, I'm sure the ones that didn't,</v>
+
+00:11:32.550 --> 00:11:34.700
+<v Richard Garfield>I had a specific</v>
+
+00:11:35.620 --> 00:11:43.940
+<v Richard Garfield>I, I was trying to reflect that place as I saw it within the mythos that I was designing for. So</v>
+
+00:11:44.880 --> 00:11:50.190
+<v Richard Garfield>easy is Library of Alexandria. Having that be not for</v>
+
+00:11:52.270 --> 00:11:56.400
+<v Richard Garfield>manna, but having it be for cards is next because it's a library.</v>
+
+00:11:56.410 --> 00:12:12.560
+<v Mark Rosewater>It does tap for mana. So does it. Yeah. So City of Brass, Desert, Elephant Graveyard, and Library of Alexandra and the Mountain all tapped for mana. Bizarre. Baghdad, Diamond Valley. I want to walk. Walking Oasis didn't tap for mana.</v>
+
+00:12:13.830 --> 00:12:16.740
+<v Richard Garfield>OK, so let's go through these so, but but.</v>
+
+00:12:19.110 --> 00:12:19.520
+<v Mark Rosewater>So hit.</v>
+
+00:12:19.530 --> 00:12:21.400
+<v Richard Garfield>Library did tap the cards as well.</v>
+
+00:12:21.410 --> 00:12:39.550
+<v Mark Rosewater>Correct. So let me read these that some people may. I know the cartridge Richard Libro Alexandra is Once again I'm reading the original Arabian Nights version because it's fun to read that. Tap to add 1 Colorist Manager Manipol or draw a card from your library. You may only use the card drawing ability if you have exactly 7 cards in your hand.</v>
+
+00:12:40.900 --> 00:12:41.490
+<v Richard Garfield>That sounds right.</v>
+
+00:12:42.670 --> 00:12:47.340
+<v Mark Rosewater>And so that obviously that was capturing like, like, like there's a place of knowledge, right?</v>
+
+00:12:47.590 --> 00:13:10.880
+<v Richard Garfield>Right, right. This place of knowledge and and we we had had yeah, a lot having a library be card draw very natural from the base set and and you wouldn't expect that in fact to be out of place in Magic today as a as a connection. The, the reason why I've got the mana there is probably because I was</v>
+
+00:13:13.520 --> 00:13:13.910
+<v Richard Garfield>not</v>
+
+00:13:15.260 --> 00:13:44.950
+<v Richard Garfield>it's it's a little hard for me to get into my head back then, but I imagine that that I did not want to completely disassociate the two because because you're gonna still need some manner in your deck. And it might be difficult if you've got a lot of cool abilities on these cards that you want to play with, to put them in your deck because they're taking the slot of your mana production. So it could end up posing you so that that could have been my my head with</v>
+
+00:13:45.690 --> 00:13:49.560
+<v Richard Garfield>trying to put on manner where it was natural as often as possible.</v>
+
+00:13:50.010 --> 00:13:50.610
+<v Mark Rosewater>OK, so let's.</v>
+
+00:13:50.690 --> 00:14:06.510
+<v Richard Garfield>Like there, like there, the ability is so simple, it's easy to tackle man on. Yeah, unlike something like we talked about Drop of Honey reflecting that story on a card. You know, I don't think it quite moves you to microtext, but it's, you know, it's getting close.</v>
+
+00:14:07.860 --> 00:14:29.110
+<v Mark Rosewater>OK, so let's let's talk about Bizarre Baghdad's probably the most famous of the non the ones that don't have for for Ramana. So Bizarre Baghdad says tap to take 2 cards from your library, after which you must immediately discard 3 from your hand to your graveyard. If you don't have three or more cards in your hand, discard your whole hand. No spells may be casts between drawing and discarding cards.</v>
+
+00:14:29.660 --> 00:14:37.650
+<v Richard Garfield>OK, boy. So yeah, it's all speculation, but but my guess is that, I mean, that sounds like a bizarre ability. So it's definitely</v>
+
+00:14:37.780 --> 00:14:42.540
+<v Richard Garfield>because you're, you're drawing and exchanging. And so definitely top down design.</v>
+
+00:14:43.790 --> 00:14:49.760
+<v Richard Garfield>I was trying to reflect the bazaar and it's it's quite likely that that was a matter of of of of</v>
+
+00:14:50.790 --> 00:15:01.340
+<v Richard Garfield>if I had my brothers, it would tap for a copy of this man as well. But just just was didn't feel like it was necessary that it was desirable. But it's starting to get a little bit wordy.</v>
+
+00:15:02.550 --> 00:15:33.540
+<v Mark Rosewater>OK, one one more land I want to talk about then we'll move some some non lands. Desert desert was a really interesting card and and it was the one card that I think is the land that showed up the most. It was the lowest rarity land I believe, other than I'm sure mountain was at. But desert showed up multiple times in the past and multiple there were multiple on the sheet. So desert has the lowest rarity of lands. What what what did desert come from? Remember the design of desert? Oh the audience real quick. Desert says tap to add 1 colorist manager Manipol or do one damage to attacking creature after it deals it's</v>
+
+00:15:33.590 --> 00:15:33.850
+<v Mark Rosewater>damage.</v>
+
+00:15:35.610 --> 00:15:36.520
+<v Richard Garfield>Yeah,</v>
+
+00:15:37.910 --> 00:15:50.110
+<v Richard Garfield>well, I mean, clearly having a bunch of deserts in Arabian Nights felt felt like a like like something we should aim to do. And I,</v>
+
+00:15:51.060 --> 00:16:11.590
+<v Richard Garfield>I and anything you want, a lot of you wanted to generate manner because it's taking up a drop. So, so I think that was my compromise. I wanted to have a lot of debt deserts. I didn't want to pin it to a particular colored mana so it's colorless. So give a little bonus ability to do damage to creatures seems pretty reasonable.</v>
+
+00:16:13.870 --> 00:16:14.500
+<v Richard Garfield>I don't,</v>
+
+00:16:16.490 --> 00:16:25.680
+<v Richard Garfield>yeah. I, I, I, I, I, I think, I think what I you know what? What I really wanted was to for desert to be as prominent apart</v>
+
+00:16:26.340 --> 00:16:28.610
+<v Richard Garfield>of that environment as</v>
+
+00:16:29.520 --> 00:16:55.970
+<v Richard Garfield>mountains and islands and swamps and so forth were just because deserts feel like, I mean, they're not like a bizarre Baghdad or Library of Alexandria would feel like a very special thing. Deserts are super generic on the same level as islands for and, and so I wanted it to be reflected. So I wanted it to be ultra common and I was trying to do an ultra common card that people might play with a bunch of.</v>
+
+00:16:57.270 --> 00:17:11.690
+<v Mark Rosewater>So one of the interesting things about desert is there's a car called camel in the SAD, which is it's A1 white man of for 01. It has it says bans all creatures attacking in a band with camel are immune to damage done by deserts.</v>
+
+00:17:12.390 --> 00:17:13.730
+<v Richard Garfield>Wow, yeah.</v>
+
+00:17:15.010 --> 00:17:15.450
+<v Mark Rosewater>Did.</v>
+
+00:17:15.460 --> 00:17:16.490
+<v Richard Garfield>Terry, top down.</v>
+
+00:17:17.120 --> 00:17:21.570
+<v Mark Rosewater>Did you did you make when you made deserts? How long was the gap between making desserts and making camel?</v>
+
+00:17:23.360 --> 00:17:49.550
+<v Richard Garfield>It's probably pretty close, probably pretty close. I, I probably, you know, you know, the design process, the way I did it where I was reading Arabian Nights and taking down notes about what elements I saw in it. I probably just had this huge list of things, deserts and camels and you know, ASPs and and so forth and and and and so there were probably pretty close to one another.</v>
+
+00:17:51.630 --> 00:18:21.900
+<v Mark Rosewater>OK so next I'm gonna ask about one of one of my favorite cars from the sad old man of the sea. So old man of the sea costs one blue blue. So three men in total 2 which is blue summon married. I'm reading the original Arabian nights guard. Tapped to gain control of creature with power no greater than old man's power. If old man becomes untapped you lose control of this creature. You may choose not to untap old man as normal. You also lose control of the creature of old man dies or if the creatures power becomes greater than old man and it's a 23 creature.</v>
+
+00:18:22.660 --> 00:18:26.210
+<v Richard Garfield>Yeah, that that one certainly has has a story. As with</v>
+
+00:18:26.970 --> 00:18:47.740
+<v Richard Garfield>a lot of these more elaborate and almost all the rare cards, they have a specific story in mind. Old Man of the Sea, the story was, I think it was a Sinbad story. He goes to this island and some old dude is there and gets him to bend over</v>
+
+00:18:49.040 --> 00:19:19.360
+<v Richard Garfield>to help him or something. And then he jumps on his back and squeezes his neck between his thighs and his thighs. They're strong. They're like nutcrackers. And and so basically he rides around Sinbad for weeks because now he's Sinbad. Sinbad's his horse and Sinbad event eventually manages to fool him in some way and and and and and get him off and the brain them and get go on his merry</v>
+
+00:19:19.450 --> 00:19:26.060
+<v Richard Garfield>Sinbad adventure ways. And so that's why Old Man of the Sea takes control of something.</v>
+
+00:19:27.410 --> 00:19:36.130
+<v Richard Garfield>And another interesting aspect of that story is Old Man of the Sea. If you look into it, actually, I think it means orangutan.</v>
+
+00:19:36.820 --> 00:19:52.490
+<v Richard Garfield>So a orangutan, the roots of that word are old man, man or something like that. And so the, the supposition I think is that he rang into ran into an orangutan. That's the orangutan is doing that, that, that stuff.</v>
+
+00:19:54.630 --> 00:20:01.800
+<v Richard Garfield>And so that, that, that, that's pretty cool. I mean the the, the whole Arabian Nights is filled with all this interesting stuff, but.</v>
+
+00:20:03.760 --> 00:20:11.810
+<v Richard Garfield>The connection between Old Man of the Sea and Orangutang has has helped me in a number of trivia competitions.</v>
+
+00:20:12.140 --> 00:20:17.990
+<v Mark Rosewater>I think by the way, this might be the first card that you tap and can choose not to untap it to continue its effect.</v>
+
+00:20:18.720 --> 00:20:20.310
+<v Richard Garfield>I I don't know, it might.</v>
+
+00:20:20.320 --> 00:20:51.250
+<v Mark Rosewater>Be I don't remember I don't remember. I know very entities does some but I don't know if ever alpha had any. OK, so this reminded me there's a called Sinbad in the SAT. So 1 blue 11 summon Sinbad tapped to draw a card from your library, but discard that card if it's not a land. I'm more we can talk about the card in specific, but I'm more interested in the general question is you had a lot of named like Sinbad is specifically this one character from the story. Did you ever toy around with the idea of legendary? Is that something that you even thought of at the time?</v>
+
+00:20:53.570 --> 00:20:56.070
+<v Richard Garfield>I thought about it. Yes, I thought about</v>
+
+00:20:58.310 --> 00:21:07.480
+<v Richard Garfield>it, but I, but I think, I think I never seriously entertained restricting you to have one of these guys. And</v>
+
+00:21:09.130 --> 00:21:17.200
+<v Richard Garfield>I, I really and and and I really don't like the whole rule of limiting you to 1</v>
+
+00:21:18.400 --> 00:21:22.020
+<v Richard Garfield>one of a creature in magic. I thought it sort of</v>
+
+00:21:22.710 --> 00:21:47.080
+<v Richard Garfield>having the story drive the gameplay, and I think the gameplay is generally weakened by your inability to get more than one to play and at least to all sorts of awkward situations, like if they're legendaries and you put out a legend and it kills another one. Anyway, you and I have been on design teams. You know that I've got a lot of of negative feelings about about the legend mechanic.</v>
+
+00:21:47.650 --> 00:21:52.440
+<v Mark Rosewater>Just so you know, which I'm sure you're aware of this, I at work for years. I mean, years and years and years</v>
+
+00:21:52.650 --> 00:22:06.230
+<v Mark Rosewater>I've been pitching them to take legendary and making a marker, but take off the the negative writer on it and just say it's just a mark of things. We care about it, but it doesn't come with a necessary back, you know, a negative to it. But I've not won that fight. So and.</v>
+
+00:22:06.240 --> 00:22:22.670
+<v Richard Garfield>Of course I would love that. You know, it's like, I have no problem with legend as a keyword that is important. I just don't like the mechanical interpretation. I think that once you start caring about whether there's two Sinbad ads in your deck, that</v>
+
+00:22:22.760 --> 00:22:24.940
+<v Richard Garfield>you've got a whole lot of more important</v>
+
+00:22:26.500 --> 00:22:52.410
+<v Richard Garfield>inconsistencies in the world to worry about. Like, yeah, we won't go into it, but there's just a lot there's is like once you start worrying about it, you just, you're gonna end up hurting game play by the end of it. So, yeah, I did not really seriously think of limiting, limiting Sibanda. What I did have misgivings about having a named character. And I'm sure that that that that, that that I thought</v>
+
+00:22:53.050 --> 00:23:02.600
+<v Richard Garfield>will make that have us in that in the in the game because of that. But in the end I decided to go with it, obviously because I thought that the flavor was just too good.</v>
+
+00:23:03.670 --> 00:23:21.260
+<v Mark Rosewater>OK Speaking of name characters, here's another one of my my favorite cards from the Peppers came out. Ali from Cairo. So 2 red red summon Ali from Cairo. It's 01 creature. When Ollie is in play, Damage that reduce you to less than one life lowers you to one life. All further damage is prevented.</v>
+
+00:23:23.470 --> 00:23:30.790
+<v Richard Garfield>I, I, I cannot remember what it's a specific, obviously a specific story. I forget what he is, I think.</v>
+
+00:23:31.480 --> 00:23:39.310
+<v Richard Garfield>I seem to remember him being a really likeable guy. But I, I, I, I really can't remember what his what his stick is. I'd have to go back and read the original stories.</v>
+
+00:23:39.760 --> 00:23:59.710
+<v Mark Rosewater>And one of the things that you did in Arabian Nights, I mean, you did someone in alpha, but really Arabian Nights is really pushing boundaries. Like Shahrazad is another good example where it's really kind of like like I remember when I read this card for the first time, I just couldn't believe you. It got printed like I can't lose while this player in the scriptures out. I just really shocked me in a fun way so.</v>
+
+00:24:00.340 --> 00:24:01.170
+<v Richard Garfield>So</v>
+
+00:24:01.420 --> 00:24:10.740
+<v Richard Garfield>yeah, I wanna bring up one other thing which came to mind when you brought up a old Man of the Sea, and that is Sarah and Dib. A freeze.</v>
+
+00:24:10.850 --> 00:24:11.260
+<v Mark Rosewater>OK.</v>
+
+00:24:11.270 --> 00:24:29.830
+<v Richard Garfield>Sarah with Jim and it's because of the language thing again. Orangutan literally means old man or old man of the sea, I forget which. But Sarah and Dib also has a similar sort of thing. Sarah and Dib literally means a salon</v>
+
+00:24:31.570 --> 00:24:36.340
+<v Richard Garfield>and at Ceylon Salon and</v>
+
+00:24:38.030 --> 00:24:45.370
+<v Richard Garfield>and this is a. This is pretty interesting because then that begs the question, is this related to serendipity?</v>
+
+00:24:46.700 --> 00:24:53.190
+<v Richard Garfield>And, and weirdly it is and that word of comes about from this</v>
+
+00:24:55.360 --> 00:25:24.740
+<v Richard Garfield>a novel, I think it was French and it was super popular, I wanna say in the 1800s maybe. And and it had this person with going through all these adventures. The, the book itself might have been called Serendib, I'm not sure. But in any case, he was going through that. He was going through Sarah Davis Salon and he kept on getting out of problems</v>
+
+00:25:24.860 --> 00:25:38.670
+<v Richard Garfield>just by strange coincidences and happenstance. It was like a sort of sloppy novel writing where whereas like ohh. And then he stumbled upon the answer to whatever was the problem was. And so people began to refer to that as serendipity. So</v>
+
+00:25:39.890 --> 00:25:52.370
+<v Richard Garfield>it's a, it's a complete aside for magic, but it's so cool that you look at Serendib Efreet and that's Salon and you look at Serendib and that's the same root as Serendipity for this really super weird reason.</v>
+
+00:25:53.340 --> 00:26:13.670
+<v Mark Rosewater>Well, see you come for the Magic history and you learn all about word, uh, something extra things. OK, so the next card I was curious about karate. So it's a red mana single red mana for an ape summon ape 11 Curtis gets plus 1 + 2 if you have any forest in play. This was another card that saw a lot of play because it was.</v>
+
+00:26:13.680 --> 00:26:14.930
+<v Richard Garfield>Yeah, it was super good.</v>
+
+00:26:15.100 --> 00:26:16.110
+<v Mark Rosewater>It was very good.</v>
+
+00:26:17.440 --> 00:26:48.780
+<v Richard Garfield>That is of course one of the issues with, you know, the we began out with by being really reluctant to put my stamp of approval on this game because it did not have the same play testing. Almost all this stuff was like straight out of my head, straight to the table and it was played tested, but it was play tested not by my usual players. They were generally I have no idea how much time they were able to put into it because they were really busy with other things magic related and I don't I have no idea how good they were.</v>
+
+00:26:48.890 --> 00:26:49.880
+<v Richard Garfield>But in any case,</v>
+
+00:26:50.980 --> 00:26:53.090
+<v Richard Garfield>because of that, there were things that</v>
+
+00:26:55.230 --> 00:26:56.220
+<v Richard Garfield>we're overpowered</v>
+
+00:26:57.740 --> 00:27:07.480
+<v Richard Garfield>even more so than than I intended. And anyway, yeah, that was one of the one of the powerful ones. What? What? What was specifically your question about it?</v>
+
+00:27:07.550 --> 00:27:11.720
+<v Mark Rosewater>I was curious, was it just a top down making ape? Is that tested working from you think?</v>
+
+00:27:11.950 --> 00:27:20.380
+<v Richard Garfield>No, that was a comment I believe in. So I think, I think Kird Ape was just there are apes in Arabian Nights. And then Kurd was one of the</v>
+
+00:27:21.850 --> 00:27:23.200
+<v Richard Garfield>terms which,</v>
+
+00:27:23.940 --> 00:27:33.590
+<v Richard Garfield>which, which, which, which was from Arabian. And who knows, it might have been desert. I I forget. I'd have to look it up. I've looked up a bunch of these things, and a lot of them Google doesn't recognize.</v>
+
+00:27:34.930 --> 00:27:51.750
+<v Richard Garfield>I pulled them out of the back of some really old tones, so again, they might have been heavily anglicized, but they are all all at some level authentic, even if they've been filtered through several levels of unreliable translators, which includes me.</v>
+
+00:27:54.260 --> 00:27:56.110
+<v Mark Rosewater>OK, so next card that, uh,</v>
+
+00:27:57.310 --> 00:28:08.600
+<v Mark Rosewater>a lot of this, I assume they came from top down, but here's, here's a card that has caused me some, a lot of arguments that R&amp;D. So it's called Desert Twister 4 green green sorcery destroy any card in play.</v>
+
+00:28:10.070 --> 00:28:11.590
+<v Mark Rosewater>Well, this just top down,</v>
+
+00:28:12.320 --> 00:28:14.070
+<v Mark Rosewater>top down, Desert Twister.</v>
+
+00:28:17.890 --> 00:28:22.940
+<v Richard Garfield>Well, I I believe that that that was, that's probably a common. Is that a common?</v>
+
+00:28:24.510 --> 00:28:26.900
+<v Mark Rosewater>I can look. I don't think Desert Twister is a common.</v>
+
+00:28:27.680 --> 00:28:29.070
+<v Mark Rosewater>Hold on a second, I'm I'm looking</v>
+
+00:28:31.770 --> 00:28:33.940
+<v Mark Rosewater>it is an uncommon.</v>
+
+00:28:34.050 --> 00:28:34.880
+<v Richard Garfield>Here's an uncommon</v>
+
+00:28:36.490 --> 00:28:59.260
+<v Richard Garfield>Yeah, my theory is that the in general, the I believe that the Commons were less likely to be topped down. They were just generic elements that I built, that I built as flavorful as I could. But. But the desert twister being uncommon may have come from a particular story that I forget,</v>
+
+00:29:02.000 --> 00:29:07.800
+<v Richard Garfield>but it sure sounds like a generic term that I just wanted to see in the game as well.</v>
+
+00:29:08.790 --> 00:29:10.130
+<v Richard Garfield>I forget how it was designed.</v>
+
+00:29:10.360 --> 00:29:11.650
+<v Mark Rosewater>And it was probably green cause</v>
+
+00:29:12.410 --> 00:29:14.500
+<v Mark Rosewater>it's nature is that way like.</v>
+
+00:29:14.570 --> 00:29:17.160
+<v Richard Garfield>Ohh yeah, yeah, yeah. OK. As far as the color pie,</v>
+
+00:29:18.750 --> 00:29:19.500
+<v Richard Garfield>I was</v>
+
+00:29:24.010 --> 00:29:32.450
+<v Richard Garfield>I you know, the color pie has changed a lot over the years for a number of reasons. The the</v>
+
+00:29:33.760 --> 00:29:52.250
+<v Richard Garfield>bones of it are certainly there from the start, but but it was not something which I felt had to be adhered to as strictly as it does these days, and it did back then. Soon. The reason for that is because I viewed</v>
+
+00:29:52.860 --> 00:30:23.110
+<v Richard Garfield>the cards is being more limited than they were. So for example, if you only buy a few decks of cards and you trade with your local playgroup, it's perfectly fine having whatever things which are out of your color pie in a particular color. Because generally red does what it's supposed to do, does it direct damage and if green has a little bit that's OK. As it turns out, with the amount of cards that people were getting and the,</v>
+
+00:30:23.370 --> 00:30:41.610
+<v Richard Garfield>the, the, you know how enthusiastic the trading market was, everything else, it meant that that you could have a single common card or uncommon card or rare card, it didn't matter. You could completely disrupt the color pie and you could make it so that whatever made that color special wasn't special.</v>
+
+00:30:42.210 --> 00:30:52.720
+<v Richard Garfield>And that wasn't something that I really anticipated. And I don't think I really fully appreciated that for, you know, for for a while. Certainly not, not here. And so</v>
+
+00:30:53.980 --> 00:31:10.700
+<v Richard Garfield>all my color decisions were sort of guidelines, not rules. And that's why, for example, you know, you've got psychic blast in in the original magic, it was direct damage in blue. Yeah, but it wasn't very common. So who cares? I mean it was common, but it wasn't like a common</v>
+
+00:31:12.210 --> 00:31:17.510
+<v Richard Garfield>hand of the cards that wasn't all that much of it. So blue in general was not the direct damage color.</v>
+
+00:31:18.980 --> 00:31:25.200
+<v Richard Garfield>These players have so much control over that. I can't do that. You know, we couldn't do that as much as I wanted.</v>
+
+00:31:25.470 --> 00:31:48.820
+<v Mark Rosewater>Yeah. And one of the things you bring up, which is really interesting, is how you can't predict what magic became. Like, there's no way you can design it and know where it was going. It was not something that was predictable, really. And so a lot of early decisions were based on, yeah, people spend, you know, 20 bucks and, you know, buy a starter and two boosters or something. Like what? What is that game experience? Everybody has a handful of cars. What's that game experience?</v>
+
+00:31:48.990 --> 00:32:19.600
+<v Richard Garfield>Right. And that's a, I mean, for me, that was an incredibly ambitious vision, right? Because that's already everybody paying $20 to play a game, which you would imagine normally one person would buy for $20 to entertain their group with. So, so that's already whatever four times more, more than somebody has a right to hope for. And the fact that was, you know, orders of magnitude off was was, you know, was was just something</v>
+
+00:32:19.680 --> 00:32:22.180
+<v Richard Garfield>on my prediction way beyond.</v>
+
+00:32:23.650 --> 00:32:34.450
+<v Mark Rosewater>So anyway, I, I, I can see my desk here from in in the distance. Is there anything about Ray Nice we didn't touch upon since this is our our wrap up here. Any anything you wanted to touch upon that we didn't talk about Arabian Nights?</v>
+
+00:32:36.110 --> 00:32:41.520
+<v Richard Garfield>Maybe. Ohh boy there was one thing with Island with with with</v>
+
+00:32:42.520 --> 00:32:48.120
+<v Richard Garfield>where? Gosh, there was 1 land where you tapped it and sacrificed a creature and you got something?</v>
+
+00:32:48.130 --> 00:32:49.350
+<v Mark Rosewater>Ohh yeah, Diamond Valley.</v>
+
+00:32:49.400 --> 00:33:01.110
+<v Richard Garfield>Diamond Dolly. Yeah, the story behind Diamond Valley is just another another one, which is pretty cool. You. I mean, every one of these ones you can like Arabian Nights is just just good reading. It's a lot of fun.</v>
+
+00:33:02.520 --> 00:33:16.560
+<v Mark Rosewater>Get the card before you explain the story the card so the audience knows the card. Diamond Valley. It's land tapped to sacrifice one of your creatures in exchange for a number of life points equal to its toughness. Note that this ability may be used after blocking has been declared. That's the original Arabian Nights sporting.</v>
+
+00:33:16.790 --> 00:33:33.010
+<v Richard Garfield>Yeah, so I think this was another Sinbad card. Wouldn't, wouldn't swear to that, but some adventurer ended up on this island with a bunch of merchants and there was this valley that they were all standing on the edge of with</v>
+
+00:33:33.090 --> 00:33:48.320
+<v Richard Garfield>slips and, and the valley was filled with diamonds. There was just diamonds everywhere down there, but it was so treacherous down there because of the poisonous snakes that were there that you couldn't go down.</v>
+
+00:33:48.960 --> 00:33:56.850
+<v Richard Garfield>And So what they would do is I forget exactly, but it was something like they would be killing their</v>
+
+00:33:57.650 --> 00:33:58.420
+<v Richard Garfield>there</v>
+
+00:33:59.820 --> 00:34:29.050
+<v Richard Garfield>camels and tying ropes to them and throwing them off the edge and then pulling them up and pulling the pulling the the diamonds from the corpses. For some reason that that was the best source of sticky material they had. And and so anyway, that is the story behind this really sort of weird card. Anyway, they all have stories like that is pretty cool. And Raven Knights is just as a as a mythos, a lot of fun.</v>
+
+00:34:29.470 --> 00:34:35.580
+<v Mark Rosewater>So so the take away from from these two podcasts is Go Reba, Arabian Nights and Sandman #50.</v>
+
+00:34:36.290 --> 00:34:47.610
+<v Richard Garfield>Yeah, I may have that number wrong. I haven't looked it up. But yeah, it's a if you, if you look up Sandman City in the bottle, that's that's the name of that might be the name of the the issue. It's really good.</v>
+
+00:34:47.830 --> 00:34:51.290
+<v Mark Rosewater>Well, anyway, Richard, I want to thank you. This has been a lot of fun and</v>
+
+00:34:52.160 --> 00:35:07.580
+<v Mark Rosewater>it's very funny. I tend to do all these podcasts. I talk about stuff that I did. So it's really fun to talk to somebody else about what they did. So it's as a historian, this I, I, I eat this stuff. It's really fun to me to hear how individual stuff got made and stuff like that. So I can be the fanboy for this episode. So that's.</v>
+
+00:35:07.590 --> 00:35:07.890
+<v Richard Garfield>Fun.</v>
+
+00:35:09.330 --> 00:35:12.780
+<v Richard Garfield>Thank you. I hope. I hope it finds some resonance with the people who listen to you.</v>
+
+00:35:13.170 --> 00:35:26.320
+<v Mark Rosewater>So guys, I'm at my desk, so we all know what that means. It means at the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So Richard, thank you so much for being on both these episodes. I have to have you back in the future. We'll talk about other stuff you've done so.</v>
+
+00:35:26.480 --> 00:35:27.930
+<v Richard Garfield>That would be great. Look forward to it.</v>
+
+00:35:28.250 --> 00:35:31.330
+<v Mark Rosewater>OK guys, I will see you all next time. Bye bye.</v>

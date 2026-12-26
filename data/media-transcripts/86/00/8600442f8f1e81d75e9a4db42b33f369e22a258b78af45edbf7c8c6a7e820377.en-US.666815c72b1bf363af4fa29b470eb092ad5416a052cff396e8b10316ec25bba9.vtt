@@ -1,0 +1,841 @@
+WEBVTT
+
+00:00:01.540 --> 00:00:15.950
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, guys, I've been lining up lots of fun interviews. And the fun continues today with Adam Prosak. So, Adam, welcome.</v>
+
+00:00:17.110 --> 00:00:19.320
+<v Adam Prosak>Happy to be here, thanks for having me.</v>
+
+00:00:19.370 --> 00:00:24.600
+<v Mark Rosewater>OK, so Adam, we're gonna start by asking the question I've been asking everybody, which is how did you get into magic?</v>
+
+00:00:25.520 --> 00:00:29.870
+<v Adam Prosak>Yeah, so I actually have a awesome interest story. So</v>
+
+00:00:31.350 --> 00:00:32.320
+<v Adam Prosak>during my,</v>
+
+00:00:33.530 --> 00:00:36.390
+<v Adam Prosak>my grandparents 50th and our wedding anniversary,</v>
+
+00:00:37.620 --> 00:00:38.340
+<v Adam Prosak>um,</v>
+
+00:00:39.060 --> 00:01:06.310
+<v Adam Prosak>my cousins, I were just like bored with the like festivities or whatever. And one of my cousins was like, Hey, I got this new game. I want you to try. And so I actually have the, and there's all sorts of pictures taken at this event. And one of these pictures is like me and five of my cousins sitting around in a circle playing, playing a game of magic. And it was our first game of magic. It was crazy. Like each one of us had like a different, picked a different color at random basically.</v>
+
+00:01:06.960 --> 00:01:25.470
+<v Adam Prosak>I think I got stuck with red. I don't know. But like, that's how we thought. We played Magic for a long time. And then my early, early Magic playing was just with that same group of my, you know, for my family members just sitting around the circle. And we thought Magic had to be played with five players.</v>
+
+00:01:26.470 --> 00:01:34.380
+<v Adam Prosak>So that was a lot of my introduction to Magic. The green deck was so strong because they had all the big creatures.</v>
+
+00:01:35.490 --> 00:01:38.540
+<v Mark Rosewater>So when was this? Well, like what set roughly? What's that? Was this?</v>
+
+00:01:38.590 --> 00:01:45.440
+<v Adam Prosak>So hard hard for me to say. I think most of them were with. I had a lot of revised and 4th edition cards.</v>
+
+00:01:45.530 --> 00:01:45.940
+<v Mark Rosewater>OK.</v>
+
+00:01:47.870 --> 00:01:53.180
+<v Adam Prosak>But a lot of my early early magic playing</v>
+
+00:01:53.910 --> 00:02:05.270
+<v Adam Prosak>like when I started to get cards of my own, ended up being like Ice Age at home wins. OK. I remember having a a lot of fond memories of like those early homelands cards.</v>
+
+00:02:06.030 --> 00:02:07.900
+<v Mark Rosewater>So many, many, many years ago.</v>
+
+00:02:08.270 --> 00:02:12.840
+<v Adam Prosak>Ohh yeah I've been. I've been playing Magic for almost 2/3 of my life now.</v>
+
+00:02:13.230 --> 00:02:15.980
+<v Mark Rosewater>Star Magic is how you got introduced to magic. That's quite funny.</v>
+
+00:02:17.900 --> 00:02:19.150
+<v Mark Rosewater>OK, so</v>
+
+00:02:20.350 --> 00:02:27.640
+<v Mark Rosewater>let's walk. So you started playing Magic. So how did you transition from playing Magic kind of fun with your family members to playing more competitively? How did that happen?</v>
+
+00:02:27.690 --> 00:02:43.620
+<v Adam Prosak>Yeah, so before I started at Wizards, I was heavily involved in tournament play. I played all sorts of different sanction Magic from you know, I love, I still love playing FM 1. You know, we're allowed to and</v>
+
+00:02:45.040 --> 00:02:49.730
+<v Adam Prosak>but yeah, I basically when I went away to to college,</v>
+
+00:02:51.180 --> 00:03:02.380
+<v Adam Prosak>I was on an Internet relay chat where someone that was based around Magic, because this is a game I like and somebody from the area. I went to school in Cincinnati,</v>
+
+00:03:03.050 --> 00:03:14.320
+<v Adam Prosak>Ohio, something from the areas like, hey, I'm looking for somebody to go to Magic tournaments with, you know, anybody from the area. And then we became fast friends. We, you know, and that's how we kind of started. I,</v>
+
+00:03:14.970 --> 00:03:21.820
+<v Adam Prosak>I haven't really played in too many Magic tournaments before then. Like, I mean, I spent a lot of,</v>
+
+00:03:22.670 --> 00:03:26.080
+<v Adam Prosak>a lot of my early years playing Imagine not even knowing that Magic tournaments existed.</v>
+
+00:03:26.930 --> 00:03:27.710
+<v Adam Prosak>Uh,</v>
+
+00:03:29.200 --> 00:03:35.680
+<v Adam Prosak>so yeah, just like being seeing this like thing as a competitive outlet, because I'm a pretty competitive person</v>
+
+00:03:37.840 --> 00:03:43.460
+<v Adam Prosak>and seeing Magic has like that competitive outlet, something I can focus at six, you know,</v>
+
+00:03:44.360 --> 00:03:47.020
+<v Adam Prosak>work out, get better at. And</v>
+
+00:03:48.090 --> 00:03:50.150
+<v Adam Prosak>it was just like the best thing,</v>
+
+00:03:50.980 --> 00:03:55.010
+<v Adam Prosak>uh, at that time for me. So I yeah, I love to</v>
+
+00:03:55.810 --> 00:03:58.260
+<v Adam Prosak>the early exploration of Magic tournaments.</v>
+
+00:03:58.310 --> 00:04:00.960
+<v Mark Rosewater>So what was your best finish? What was your best finish?</v>
+
+00:04:02.490 --> 00:04:03.610
+<v Adam Prosak>So I</v>
+
+00:04:05.600 --> 00:04:11.050
+<v Adam Prosak>probably played in around 6, I think 6 pro tours maybe, yeah.</v>
+
+00:04:13.350 --> 00:04:19.180
+<v Adam Prosak>And then I had saw every once in a while I qualified for a handful, handful more.</v>
+
+00:04:20.810 --> 00:04:25.460
+<v Adam Prosak>Probably like my, my best finishes were at the Star City Games Invitationals.</v>
+
+00:04:26.890 --> 00:04:34.920
+<v Adam Prosak>I mean the top eight of three of them, which I'm very happy with. And I, I want two of the opens as well. So a lot of my</v>
+
+00:04:35.580 --> 00:04:46.570
+<v Adam Prosak>best tournament success came like kind of later in my career because like when I started playing tournament Magic, like there wasn't anything like that. It was just perfect qualifiers and departure and Gregory.</v>
+
+00:04:47.040 --> 00:04:51.870
+<v Mark Rosewater>OK, so how did you go from, you know, playing, playing Magic sort of</v>
+
+00:04:53.180 --> 00:04:56.190
+<v Mark Rosewater>competitively to get into Wizards? What was the transition to Wizards?</v>
+
+00:04:57.040 --> 00:05:02.970
+<v Adam Prosak>Yeah. So over over the course of my playing career, I</v>
+
+00:05:05.280 --> 00:05:09.050
+<v Adam Prosak>I met a lot of people in the community. A lot of those people</v>
+
+00:05:10.830 --> 00:05:16.850
+<v Adam Prosak>ended up working at Wizards. One of those people is my first manager, Dave Humpherys.</v>
+
+00:05:17.680 --> 00:05:21.060
+<v Adam Prosak>I actually played a another card game where Dave worked at</v>
+
+00:05:22.140 --> 00:05:29.330
+<v Adam Prosak>and I was one of those, you know, best players in that. So we had some sort of, he knew who I was when my name came up for,</v>
+
+00:05:30.010 --> 00:05:30.630
+<v Adam Prosak>um,</v>
+
+00:05:31.480 --> 00:05:55.360
+<v Adam Prosak>coming to work at Wizards. And then also at the time I had done a variety of writing streaming in the early days of Twitch during some commentary. So I was well known in a lot of my a lot of my articles and content was about kind of magic theory and how magic works instead of just like</v>
+
+00:05:56.270 --> 00:06:00.540
+<v Adam Prosak>that was after deck was or how to solve this particular environment but thinking about magic.</v>
+
+00:06:02.800 --> 00:06:14.690
+<v Mark Rosewater>As a whole, yeah, I should look real quick. I just want to say something to people out there who are like, like have dreams of one day working at Wizards. What you did writing articles where you demonstrate that you understand the game,</v>
+
+00:06:16.710 --> 00:06:46.700
+<v Mark Rosewater>the competitive articles or the decklist articles, I mean, there's lots of readers for those. Those are great. But the thing we always kind of look at is does this person understand the fundamentals of what's going on? And so articles that really show us that you get it, you understand how it works. Or from an Rd. standpoint of the ones we're most interested in as far as looking for, you know, new candidates because we, it's important to us, we find people to get it. I mean, Magic is a very complex game, lots of moving parts. And one of the things we always look for when looking for external people, you know,</v>
+
+00:06:46.770 --> 00:06:54.190
+<v Mark Rosewater>two people is do do they get, get the fundamentals? Because there's a lot to learn. And so you you walking in the door, knowing a decent amount of it helps a lot.</v>
+
+00:06:54.520 --> 00:06:56.560
+<v Adam Prosak>Yeah, absolutely. And</v>
+
+00:06:58.310 --> 00:06:59.080
+<v Adam Prosak>yeah, I think.</v>
+
+00:07:04.100 --> 00:07:05.300
+<v Adam Prosak>Yeah, I just think like</v>
+
+00:07:06.030 --> 00:07:07.470
+<v Adam Prosak>Magic has a lot of theory</v>
+
+00:07:08.160 --> 00:07:15.030
+<v Adam Prosak>behind it, especially if you know, competitive theory, like what are the strongest things</v>
+
+00:07:16.540 --> 00:07:20.050
+<v Adam Prosak>have like certain types of cards are end up being</v>
+
+00:07:22.450 --> 00:07:25.920
+<v Adam Prosak>have like natural advantages in terms of</v>
+
+00:07:27.260 --> 00:07:29.880
+<v Adam Prosak>I like one of the things I</v>
+
+00:07:30.660 --> 00:07:40.300
+<v Adam Prosak>I kind of harp on in a lot of my design made is like, well, we have to be really careful with the cards that don't cost a lot of mana. They're so like</v>
+
+00:07:41.380 --> 00:07:42.330
+<v Adam Prosak>I often say, like</v>
+
+00:07:43.230 --> 00:07:46.290
+<v Adam Prosak>four mana is way more than twice as much as two men, Huh?</v>
+
+00:07:47.980 --> 00:07:52.830
+<v Adam Prosak>Just that's like an example of how like the Manna system in Magic works</v>
+
+00:07:54.580 --> 00:07:58.190
+<v Adam Prosak>in ways that might not be obvious when to to a lot of players.</v>
+
+00:07:58.300 --> 00:08:03.670
+<v Mark Rosewater>So when you were first brought in, umm, So what we what year? What year did you join Wizards?</v>
+
+00:08:03.740 --> 00:08:14.110
+<v Adam Prosak>I myself next month, September, is going to be my seven-year anniversary. So seven years ago I started right before the terrorist pre-release.</v>
+
+00:08:14.520 --> 00:08:24.290
+<v Mark Rosewater>OK. So when you were first brought in, the one of the things that I know you were known for when we brought you originally was you were really good deck builder, you know, and that one of one of the challenges</v>
+
+00:08:24.490 --> 00:08:37.200
+<v Mark Rosewater>in Magic is we're making brand new cards all the time and we want to figure out like what what what's going to cause problems, right? Because we're trying to balance things. And you originally brought in, what was it development at the time?</v>
+
+00:08:38.720 --> 00:08:41.830
+<v Adam Prosak>Back when we had development before before Play design.</v>
+
+00:08:42.700 --> 00:08:54.490
+<v Mark Rosewater>And so I know that one of the reasons we brought originally was that having the ability to look at new things and break them down quickly is really valuable when we're trying to figure out like what's what might cause us problems.</v>
+
+00:08:55.410 --> 00:09:01.650
+<v Adam Prosak>Yeah, one of the one of the things I I still find very jarring is like</v>
+
+00:09:02.560 --> 00:09:07.350
+<v Adam Prosak>you sit down and you build a deck, you play like a game, maybe a game and a half, and you're just like,</v>
+
+00:09:08.190 --> 00:09:16.700
+<v Adam Prosak>OK, so this deck in the trash, there's something either it's like not fun, things aren't right. It's too strong, It's not strong enough. Like</v>
+
+00:09:17.450 --> 00:09:19.950
+<v Adam Prosak>the amount I will play</v>
+
+00:09:20.880 --> 00:09:34.160
+<v Adam Prosak>after building a deck it just so small when the cards can change rapidly. Whereas like if I sit down and build a deck for like Magic Arena, I'll play dozens and dozens of games</v>
+
+00:09:34.820 --> 00:09:43.070
+<v Adam Prosak>with that debt because I just like find something I enjoy and play it a lot. So it's really jarring like the the difference between like working</v>
+
+00:09:44.010 --> 00:09:47.180
+<v Adam Prosak>deck building went while working and then deck building wall, you know,</v>
+
+00:09:48.830 --> 00:09:49.860
+<v Adam Prosak>playing and having fun.</v>
+
+00:09:49.910 --> 00:09:58.020
+<v Mark Rosewater>Yeah. The thing that the audience is, it's interesting, is that to the audience, it's static, right? Cards are cards. If they exist, that is what they are.</v>
+
+00:09:59.700 --> 00:10:00.690
+<v Adam Prosak>That's the reality.</v>
+
+00:10:00.700 --> 00:10:16.860
+<v Mark Rosewater>Yeah, but behind the scenes like right one of the hard parts about working on the game is nothing is permanent. You know like everything can change and so right like you, you build a deck and all of a sudden it's too strong. Well, cards didn't will change and then now the deck doesn't work necessarily or not the.</v>
+
+00:10:16.870 --> 00:10:29.100
+<v Adam Prosak>Same. Yeah, lot of times, like, you know, playing card is like, OK, this doesn't do anything. Let's you know, I'm gonna go. I'll even pull a card out of a deck and just put it on my desk as a note,</v>
+
+00:10:29.290 --> 00:10:33.140
+<v Adam Prosak>just like I don't need to this card for anything else, but I do need the notes.</v>
+
+00:10:34.670 --> 00:10:42.140
+<v Mark Rosewater>OK, so you started doing development, so I want to get a little bit. One of the things that I like talking about people is stuff</v>
+
+00:10:42.810 --> 00:10:44.960
+<v Mark Rosewater>they led just cause interesting to get. Like</v>
+
+00:10:46.110 --> 00:11:10.310
+<v Mark Rosewater>obviously the way it works at Wizards is you're on a bunch of teams and then you work your way up And so there was a lot of things along the way and you've been there for seven years. So you've been on lots and lots of teams, but I wanna focus a little bit on stuff that you were more in charge of just cause it's interesting. I like hearing all the decision making and hearing stuff you in charge of usually gets us that the best insight there. So the first thing that I have you leading here or major thing a leading was eternal masters. Is that correct?</v>
+
+00:11:10.520 --> 00:11:12.660
+<v Adam Prosak>Yeah. So,</v>
+
+00:11:13.470 --> 00:11:23.620
+<v Adam Prosak>and when I started, I kind of in addition to the deck building thing, you know, you noted like one of, I think one of my strengths is that like I know a lot of Magic cards,</v>
+
+00:11:24.510 --> 00:11:27.420
+<v Adam Prosak>like some people are, you know, really</v>
+
+00:11:28.780 --> 00:11:29.330
+<v Adam Prosak>just like</v>
+
+00:11:30.320 --> 00:11:38.550
+<v Adam Prosak>trivia buffs, like good at magic trivia or like know all the cards, know all the thing. And that's, that's absolutely one of my strengths.</v>
+
+00:11:39.230 --> 00:11:40.800
+<v Adam Prosak>Um, so</v>
+
+00:11:41.620 --> 00:11:45.630
+<v Adam Prosak>when it comes to reprint products like the master sets,</v>
+
+00:11:48.030 --> 00:11:51.620
+<v Adam Prosak>I was a good person to go to. So like giving me</v>
+
+00:11:53.630 --> 00:11:54.170
+<v Adam Prosak>kind of,</v>
+
+00:11:54.840 --> 00:11:58.860
+<v Adam Prosak>I won't say they're easier because they're they're not easier, but they're like more restrictive.</v>
+
+00:11:59.840 --> 00:12:07.920
+<v Adam Prosak>There's there's fewer possibilities when with reprint stuff. So I thought those were good sets for me to lead.</v>
+
+00:12:09.400 --> 00:12:39.170
+<v Mark Rosewater>Just to start with as a way to get make sure like one of the things behind the scenes real quickly is we have lots of people and what we want to do is make a trajectory so that the people can learn and get better and train and stuff. And so magic makes a lot of products. And so one of the things really important is like the very first thing you you lead is not the hardest thing in the world to do. It's something that has some parameters on it. For example, in my end, if you're leaving vision, I have you leave a return.</v>
+
+00:12:39.260 --> 00:12:48.310
+<v Mark Rosewater>Usually before I had to leave in a new set because the new world has a lot more issues to solve than a world we're going back to because we've already solved some of those issues because we were there before.</v>
+
+00:12:48.360 --> 00:12:50.610
+<v Adam Prosak>Yeah, and it's not just that, but like</v>
+
+00:12:51.810 --> 00:12:54.350
+<v Adam Prosak>give give people something that'd be good at</v>
+
+00:12:55.220 --> 00:12:58.260
+<v Adam Prosak>to start. So make sure like, for example,</v>
+
+00:12:59.630 --> 00:13:07.700
+<v Adam Prosak>it would not make a lot of sense for like me to lead a vision set while you lead the master sets. That's not a good use of our respective skill.</v>
+
+00:13:07.710 --> 00:13:08.940
+<v Mark Rosewater>Sets. That is very true.</v>
+
+00:13:10.760 --> 00:13:17.380
+<v Adam Prosak>So but that's just that's are within my skill set. So that was a very good like, ohh, this is something,</v>
+
+00:13:18.400 --> 00:13:25.150
+<v Adam Prosak>you know, I'm naturally good at doing so yeah. One of the reasons that master sets are really interesting because, like, sometimes</v>
+
+00:13:26.900 --> 00:13:42.700
+<v Adam Prosak>the thing about master sets is like, sometimes there's a card you almost wanna use. It just has like, just this little weird old rule, like templating quirk from, you know, sometime in Magic history. Like a lot of times where, like,</v>
+
+00:13:43.870 --> 00:14:03.460
+<v Adam Prosak>old cards are symmetrical, they affect all players. Yeah. And that just doesn't work for, like, the limited environment. Just like, it's like, oh, no, I would love to just make a new card and do that. But you can't do that with the master set. So it all often ends up being really, really challenging.</v>
+
+00:14:04.090 --> 00:14:15.440
+<v Mark Rosewater>I mean, the other thing that is important for people to understand is just like we're in any new set we built with new cards, you still have all the same things you're trying to do. You're trying to build a limit environment. You're trying to build</v>
+
+00:14:15.540 --> 00:14:21.680
+<v Mark Rosewater>archetypes like you're trying to build something. So you just have like less paint colors to use and something you know.</v>
+
+00:14:21.730 --> 00:14:43.720
+<v Adam Prosak>Right, right. Yeah. It's like, instead of just like a broad, you know, canvas, which you could do whatever you want. You get a lot of numbers, but you still have to paint by numbers. Yeah. So it's a lot. It's very restrictive. And sometimes that's easy is like, that's the best I can do. Or sometimes it's really frustrating because like I really, really need this, but it doesn't exist.</v>
+
+00:14:44.950 --> 00:14:48.460
+<v Adam Prosak>Is like, hey time Machine, can we go back in print this, you know,</v>
+
+00:14:50.050 --> 00:14:53.860
+<v Adam Prosak>random three drop with this creature type that does, you know, like.</v>
+
+00:14:56.720 --> 00:15:00.470
+<v Mark Rosewater>So so turtle Matt, what was the theme of Turtle Masters? Do you remember?</v>
+
+00:15:00.520 --> 00:15:05.190
+<v Adam Prosak>So yeah, Eternal Masters was one of the earlier Master sets.</v>
+
+00:15:06.800 --> 00:15:18.010
+<v Adam Prosak>I think it was the third Master set, so Modern Masters, the original 1 and then Modern Masters 2015 and then Eternal Masters and that was the first one that had</v>
+
+00:15:19.870 --> 00:15:24.030
+<v Adam Prosak>cards that weren't modern legal on it. So they had legacy and vintage cards. So like</v>
+
+00:15:25.040 --> 00:15:35.910
+<v Adam Prosak>Force of Will and Wasteland where that like kind of the headline cards at the time and it was super exciting to, you know, finally reprint those cards after 15 years or whatever it was.</v>
+
+00:15:36.830 --> 00:15:37.420
+<v Adam Prosak>Um,</v>
+
+00:15:38.270 --> 00:15:42.880
+<v Adam Prosak>so that was the thing. And then there's yeah, just kind of limited themes</v>
+
+00:15:43.570 --> 00:15:44.320
+<v Adam Prosak>that the said,</v>
+
+00:15:46.770 --> 00:15:58.430
+<v Adam Prosak>yeah, like my favorite was like green and white enchantments was is really cool. And then to go deep and find all these like weird green enchantments that kind of kind of aren't colorful appropriate,</v>
+
+00:15:59.840 --> 00:16:00.400
+<v Adam Prosak>uh.</v>
+
+00:16:01.810 --> 00:16:02.580
+<v Mark Rosewater>Assist</v>
+
+00:16:03.700 --> 00:16:08.770
+<v Mark Rosewater>OK, so you did Eternal Masters and then the next big thing you did was Modern Masters 2017?</v>
+
+00:16:08.940 --> 00:16:10.560
+<v Adam Prosak>Yeah. And so that was</v>
+
+00:16:11.880 --> 00:16:12.650
+<v Adam Prosak>the</v>
+
+00:16:13.530 --> 00:16:15.810
+<v Adam Prosak>the theme of that one was there was a multi color</v>
+
+00:16:16.820 --> 00:16:29.970
+<v Adam Prosak>because at the time masters were masters sets were based on kind of blocks that were introduced. And one of the big blocks that we had access to for the first time for that was Return to Ravnica.</v>
+
+00:16:30.770 --> 00:16:33.150
+<v Adam Prosak>So it was like ohh let's make this a multi color set.</v>
+
+00:16:33.990 --> 00:16:37.420
+<v Adam Prosak>Umm, and for those</v>
+
+00:16:38.540 --> 00:16:40.900
+<v Adam Prosak>magic historians, that was the</v>
+
+00:16:41.620 --> 00:16:47.370
+<v Adam Prosak>that was the about the time when the Internet thought we would never reprint Damnation.</v>
+
+00:16:48.760 --> 00:16:52.200
+<v Adam Prosak>So maybe, maybe made sure that Damnation was in that</v>
+
+00:16:52.980 --> 00:16:54.120
+<v Adam Prosak>and that one too.</v>
+
+00:16:55.920 --> 00:17:17.330
+<v Mark Rosewater>Oh, something you brought up. I don't know. The audience is aware of when we make master sets, usually there's some sort of gap between when the sets come out and they show up in the master. So we want, we want to go back and get sort of older stuff and bring back older stuff. And So what you're saying is sometimes you're making a master like, oh, this sets not available and not have access where before we wouldn't have put in after set and that.</v>
+
+00:17:18.590 --> 00:17:32.330
+<v Adam Prosak>And we wanted to kind of like each, each masters that had a few more sets of like either they hadn't come out in the real world or we want them to like rotate out of standard before we put them in a a master set.</v>
+
+00:17:33.790 --> 00:17:41.620
+<v Adam Prosak>Now we now our master sets are mostly kind of themes. Like the recent double masters has an artifact theme.</v>
+
+00:17:43.650 --> 00:17:49.000
+<v Adam Prosak>Back with Modern Master 17, it was wasn't necessarily based on a like</v>
+
+00:17:49.660 --> 00:17:56.430
+<v Adam Prosak>ohka overarching theme like a lot most of our main sets are, but like mostly based on what's</v>
+
+00:17:57.700 --> 00:18:01.960
+<v Adam Prosak>what we want to put in the set, like what sets we want to draw from.</v>
+
+00:18:02.710 --> 00:18:14.890
+<v Mark Rosewater>So before we move off masters, what what is your what is the thing that people most misunderstand about masters? Like what is the thing that's as the guy who makes lots of master sets? What is the thing you think people know about it?</v>
+
+00:18:17.500 --> 00:18:18.050
+<v Adam Prosak>Are</v>
+
+00:18:19.370 --> 00:18:21.240
+<v Adam Prosak>do I guess</v>
+
+00:18:22.800 --> 00:18:23.530
+<v Adam Prosak>we</v>
+
+00:18:25.260 --> 00:18:29.690
+<v Adam Prosak>the different like how difficult it is to fit the right themes like</v>
+
+00:18:31.080 --> 00:18:37.270
+<v Adam Prosak>giving at least making the master sets actually I find very challenging like</v>
+
+00:18:38.680 --> 00:18:49.590
+<v Adam Prosak>yeah, kind of what I explained about the like ohh, there's not always the card you wanna make. Sometimes it's really really skewed. Like one of my big regrets about</v>
+
+00:18:50.980 --> 00:18:54.110
+<v Adam Prosak>Masters 2017</v>
+
+00:18:54.880 --> 00:18:57.410
+<v Adam Prosak>was that there weren't enough Dimir cards</v>
+
+00:18:58.440 --> 00:18:59.880
+<v Adam Prosak>that were good candidates.</v>
+
+00:19:00.480 --> 00:19:03.430
+<v Adam Prosak>Signed it up using one that I very much regret</v>
+
+00:19:04.290 --> 00:19:11.340
+<v Adam Prosak>just because the options weren't that great. Like I I regret putting Dinrova Horror in the set. That was really unbalancing,</v>
+
+00:19:12.720 --> 00:19:17.970
+<v Adam Prosak>but like the other options were not, They're much, much weaker and didn't do</v>
+
+00:19:18.790 --> 00:19:23.480
+<v Adam Prosak>that much. So sometimes you just have to stretch and sometimes that backfires.</v>
+
+00:19:24.430 --> 00:19:35.660
+<v Mark Rosewater>OK, so now let's transition away from sets without new cards. So the next we're going to talk about is a combination. It had some reprints, but it had a lot of new cards. Modern Horizons.</v>
+
+00:19:37.400 --> 00:19:40.170
+<v Adam Prosak>So this horizons is so fascinating.</v>
+
+00:19:41.590 --> 00:19:45.950
+<v Adam Prosak>I absolutely, to this day it remains my favorite</v>
+
+00:19:47.640 --> 00:19:48.350
+<v Adam Prosak>project,</v>
+
+00:19:49.840 --> 00:19:53.290
+<v Adam Prosak>not just because of like the final product, which I absolutely love,</v>
+
+00:19:55.280 --> 00:20:12.630
+<v Adam Prosak>but I also just love the journey that we went on. Like just as like a whole, even a whole company like just like what it started at and what it be, you know, morph into over time how we had to go through each of the different like, OK, what is this like what are we doing like?</v>
+
+00:20:13.310 --> 00:20:17.060
+<v Adam Prosak>What are we allowing ourselves to do? What's the goal here?</v>
+
+00:20:19.140 --> 00:20:20.810
+<v Adam Prosak>I know you had a lot of,</v>
+
+00:20:22.190 --> 00:20:27.580
+<v Adam Prosak>you had a lot of work involved in like kind of the genesis of it like you did a like</v>
+
+00:20:28.940 --> 00:20:30.790
+<v Adam Prosak>we, we call them hackathons.</v>
+
+00:20:30.860 --> 00:20:53.710
+<v Mark Rosewater>Yeah, yeah. The basically the story is Ethan and I each individually went in and pitched a very. I mean, they were similar enough that Mark Lopez, who was in charge of time, said why don't you guys just put this together? You seem to basically want the same thing. And so, yeah, we, we had a week to sort of prove ourselves and then we got picked and then a year later it came out so.</v>
+
+00:20:55.440 --> 00:21:05.260
+<v Adam Prosak>And then not only like the thing that kind of like got picked was very different from what we ended up, but like the spiritual like</v>
+
+00:21:06.260 --> 00:21:06.950
+<v Adam Prosak>are</v>
+
+00:21:08.230 --> 00:21:10.350
+<v Adam Prosak>like the the idea is the same,</v>
+
+00:21:11.140 --> 00:21:11.740
+<v Adam Prosak>but like,</v>
+
+00:21:12.710 --> 00:21:16.920
+<v Adam Prosak>ohh, are we gonna like, what are we gonna do with these reprints? Like what kind of</v>
+
+00:21:18.320 --> 00:21:24.820
+<v Adam Prosak>stuff we want? Like how are we going to position this? You know, like when are we gonna release it?</v>
+
+00:21:25.630 --> 00:21:29.990
+<v Mark Rosewater>Well, our our original pitch. Our original pitch didn't involve modern at all.</v>
+
+00:21:31.170 --> 00:21:50.680
+<v Mark Rosewater>We were just like, let's do another time spiral, you know, let's do another nostalgia driven, you know, and, and and franchise player, but a supplemental set rather than a main, a premiere set. And then it sort of took on this once it became modern, like it took on this whole other life once that, that aspect.</v>
+
+00:21:53.560 --> 00:21:58.480
+<v Adam Prosak>Is there like Bill Rose, one of our vice presidents, was like,</v>
+
+00:21:59.470 --> 00:22:06.190
+<v Adam Prosak>ohh, hey, like, you know, like what kind of audience would like this? And then eventually came around like, well,</v>
+
+00:22:06.930 --> 00:22:08.730
+<v Adam Prosak>people that really like</v>
+
+00:22:09.490 --> 00:22:13.280
+<v Adam Prosak>modern would like this is like, OK, well</v>
+
+00:22:15.490 --> 00:22:20.110
+<v Adam Prosak>and then yeah, just like the kind of I don't the whole like.</v>
+
+00:22:21.830 --> 00:22:27.060
+<v Adam Prosak>But from that to that. And then like the whole product kind of like picked up a lot of steam</v>
+
+00:22:28.440 --> 00:22:30.810
+<v Adam Prosak>as we kept working on it. Like</v>
+
+00:22:33.190 --> 00:22:46.000
+<v Adam Prosak>the more, the more we were able to like internally, the more we're able to spread the word around, like, hey, come check this product, the more people got excited about it just internally. And that's how we knew it was going to be like</v>
+
+00:22:47.030 --> 00:22:48.280
+<v Adam Prosak>a really big hit.</v>
+
+00:22:48.350 --> 00:22:55.160
+<v Mark Rosewater>Yeah, it is funny to watch it from like skeptical early beginnings to like everyone was so excited, like.</v>
+
+00:22:55.410 --> 00:23:04.460
+<v Adam Prosak>Yeah, a lot of things like will people even want this? And then as we made it, cancer were just so clearly like, yeah, I kind of want this.</v>
+
+00:23:06.380 --> 00:23:21.150
+<v Mark Rosewater>OK, so I'm not too far from getting to work here, so let I want to get on to your your entry into a making a premiere set. So the first time a core 2021 was your baby. So let's talk about what was that like making making Cork 2021.</v>
+
+00:23:21.400 --> 00:23:23.670
+<v Adam Prosak>Yeah, I so</v>
+
+00:23:24.500 --> 00:23:26.510
+<v Adam Prosak>the big difference between</v>
+
+00:23:28.040 --> 00:23:31.090
+<v Adam Prosak>modern Horizons in core 2021 was</v>
+
+00:23:32.480 --> 00:23:40.330
+<v Adam Prosak>kind of having to fully integrate with the play design team at the end of the process. So for all you know, our other sets,</v>
+
+00:23:41.870 --> 00:23:47.110
+<v Adam Prosak>there's still a set design team like product reviews. You still interact, there's still, you know, like</v>
+
+00:23:47.920 --> 00:23:52.830
+<v Adam Prosak>creative, you know, art directors and card concepts that you work with.</v>
+
+00:23:53.570 --> 00:23:54.220
+<v Adam Prosak>Um,</v>
+
+00:23:55.050 --> 00:24:02.740
+<v Adam Prosak>but the big difference between a standard legal set is the presence of the play design team and specifically the</v>
+
+00:24:03.550 --> 00:24:04.970
+<v Adam Prosak>the grind that is</v>
+
+00:24:05.730 --> 00:24:14.900
+<v Adam Prosak>getting your set through the FFL process. That's a ton of work. We have a ton of talented people on play design.</v>
+
+00:24:17.120 --> 00:24:18.770
+<v Mark Rosewater>Adam, can you explain FL Yes.</v>
+
+00:24:19.080 --> 00:24:22.190
+<v Adam Prosak>So FL is our internal,</v>
+
+00:24:23.170 --> 00:24:33.930
+<v Adam Prosak>I don't like to play tests. It's called future, future League. That doesn't really mean too much to us. FL is our internal play testing process for standard legal sets.</v>
+
+00:24:34.650 --> 00:24:43.680
+<v Mark Rosewater>So that you can play ahead, so that you guys are playing the environment of the future, so that we can make changes based on what we learn about that environment.</v>
+
+00:24:43.840 --> 00:24:49.940
+<v Adam Prosak>Right. And we try and use a little combination of stuff that's already been released and stuff that's new,</v>
+
+00:24:51.110 --> 00:24:55.860
+<v Adam Prosak>so we can kind of see how the new stuff interacts with the old stuff that we have some good data on.</v>
+
+00:24:58.030 --> 00:25:02.150
+<v Adam Prosak>But sometimes that yeah, like I think when we're working on</v>
+
+00:25:03.490 --> 00:25:09.760
+<v Adam Prosak>and 21 Throne of Eldrine was just released. So we got the whole like</v>
+
+00:25:10.740 --> 00:25:12.080
+<v Adam Prosak>the whole Ravnica year</v>
+
+00:25:13.050 --> 00:25:18.690
+<v Adam Prosak>plus throwing of other in, but we didn't have any information on like Pharaohs or Acoria</v>
+
+00:25:19.470 --> 00:25:26.560
+<v Adam Prosak>to. So we had some some stuff that was new and we were quite testing and some stuff that had already been released.</v>
+
+00:25:27.370 --> 00:25:38.990
+<v Mark Rosewater>OK, so I'm gonna ask you about a few things in in Core 2021 just. OK, so the thing that I got the most positive buzz on was the dog theme. So how did the dog theme come about?</v>
+
+00:25:39.830 --> 00:25:41.270
+<v Adam Prosak>Yeah, so I love</v>
+
+00:25:42.950 --> 00:25:43.420
+<v Adam Prosak>and I'm</v>
+
+00:25:44.210 --> 00:25:49.600
+<v Adam Prosak>like my, my favorite madness stuff is just like the whimsical stuff. I like all the like meme cards.</v>
+
+00:25:51.680 --> 00:25:54.950
+<v Adam Prosak>I like making jokes about cars. I love giving nicknames to cards</v>
+
+00:25:56.660 --> 00:25:57.430
+<v Adam Prosak>and so</v>
+
+00:25:58.430 --> 00:26:07.220
+<v Adam Prosak>some point like it just started calling at anything that's like a hound or anything like, you know, a good doggo. I love dogs. I have, you know, my,</v>
+
+00:26:08.150 --> 00:26:09.460
+<v Adam Prosak>my Shih Tzu</v>
+
+00:26:10.680 --> 00:26:11.080
+<v Adam Prosak>is,</v>
+
+00:26:12.440 --> 00:26:21.810
+<v Adam Prosak>you know, my favorite. So I love dogs. And like, yeah, we just kind of got around talking and it's like we're kind of lamenting. It's like, why? Why don't we have</v>
+
+00:26:23.110 --> 00:26:27.160
+<v Adam Prosak>why, why Why do we still have these hounds and not these dogs? Dogs are way cooler.</v>
+
+00:26:28.700 --> 00:26:29.280
+<v Adam Prosak>And then</v>
+
+00:26:30.020 --> 00:26:36.490
+<v Adam Prosak>as hockey with like a bunch of people that like could actually change this stuff is like, OK, I want to change this. What do I have to do?</v>
+
+00:26:37.970 --> 00:26:38.860
+<v Adam Prosak>And then</v>
+
+00:26:39.640 --> 00:26:41.890
+<v Adam Prosak>go around talking to people is like,</v>
+
+00:26:42.990 --> 00:26:44.510
+<v Adam Prosak>OK, nobody has an objection.</v>
+
+00:26:45.350 --> 00:26:54.250
+<v Adam Prosak>It's like, ohh, why don't we do this? So internally, I know you had some frustration at various points, but like, I guess the, you know, with the, the people we</v>
+
+00:26:55.170 --> 00:26:57.090
+<v Adam Prosak>have that, you know, the,</v>
+
+00:26:57.940 --> 00:27:02.070
+<v Adam Prosak>they kind of, you know, the way magic is going a little bit more lighthearted</v>
+
+00:27:02.990 --> 00:27:06.920
+<v Adam Prosak>than it has historically. It's yeah, I think it's just an easy change.</v>
+
+00:27:06.970 --> 00:27:22.140
+<v Mark Rosewater>Yeah, it's funny that the behind the scenes for that is I spent years trying to make this change. I mean, like 15 years. And then I, I finally got resigned, resigned to like, OK, I guess it's never going to change. And then you like completely unaware, just get it changed. I'm like, what? So,</v>
+
+00:27:24.780 --> 00:27:27.110
+<v Mark Rosewater>but I'm happy. I'm happy to see it happen.</v>
+
+00:27:27.800 --> 00:27:28.790
+<v Adam Prosak>Yeah, me too.</v>
+
+00:27:30.170 --> 00:27:38.680
+<v Adam Prosak>And that part of it was. And then the other interesting thing about Core 20, working on Core 2021, Core 2021</v>
+
+00:27:39.380 --> 00:27:43.030
+<v Adam Prosak>is important, yeah, is jump start.</v>
+
+00:27:44.310 --> 00:27:49.590
+<v Adam Prosak>So we had to figure out like how these two products, how much they're intertwined.</v>
+
+00:27:51.040 --> 00:27:51.770
+<v Adam Prosak>Um,</v>
+
+00:27:52.930 --> 00:28:08.310
+<v Adam Prosak>we decided that they wanted to use a lot of things that overlapped in the sets. Like they're, they're planeswalker themes for each of the five planeswalkers, The themes for each of like the limited archetypes that overlap. Jumpstart uses a lot of for 2021, but like</v>
+
+00:28:09.100 --> 00:28:10.740
+<v Adam Prosak>at some point it's its own product.</v>
+
+00:28:11.550 --> 00:28:12.860
+<v Adam Prosak>It's different. It has</v>
+
+00:28:13.950 --> 00:28:19.730
+<v Adam Prosak>it had we decided that it needed the flexibility to do what it wanted, but it be</v>
+
+00:28:21.230 --> 00:28:26.780
+<v Adam Prosak>that tied at the hip with the domain set and I think Jumpstart is super cool.</v>
+
+00:28:26.930 --> 00:28:27.200
+<v Mark Rosewater>Yeah.</v>
+
+00:28:27.210 --> 00:28:29.840
+<v Adam Prosak>So I just started, ended up amazing.</v>
+
+00:28:29.910 --> 00:28:50.940
+<v Mark Rosewater>Some of the audience doesn't know, just there was a point in time where Core 2021 in Jumpstart were like kind of the same thing. Like it started on the and then they started, drifted apart a little bit as they realized that they were, they could overlap, but they were kind of separate products. But there's definitely a point in time where Court 2021 is penciled as</v>
+
+00:28:51.150 --> 00:29:01.970
+<v Mark Rosewater>the dog had been trying to jumpstart forever. And like, OK, this is the place we do it. We're gonna we're gonna corporate it into the corset. And then I know they got extracted over time. They ended up being being not the same thing.</v>
+
+00:29:03.330 --> 00:29:14.150
+<v Adam Prosak>But yeah, so the the lead of Jumpstart Dog Fire and I worked a ton early on in the in the process, just like how are we aligning things? How are we, you know,</v>
+
+00:29:15.150 --> 00:29:21.580
+<v Adam Prosak>how are we going to set both of these things up for success? And even super early on,</v>
+
+00:29:22.230 --> 00:29:26.720
+<v Adam Prosak>it was pitched that like, ohh, maybe I am in charge of both products,</v>
+
+00:29:27.720 --> 00:29:30.670
+<v Adam Prosak>maybe they're that close together that I can do both of them.</v>
+
+00:29:32.410 --> 00:29:37.180
+<v Adam Prosak>But that was quickly by the time we started design, that was not the case.</v>
+
+00:29:38.790 --> 00:29:42.210
+<v Adam Prosak>And Doug was an awesome person. He had worked so much on the initial,</v>
+
+00:29:43.230 --> 00:29:43.800
+<v Adam Prosak>um,</v>
+
+00:29:44.810 --> 00:29:48.700
+<v Adam Prosak>kind of thing that ended the design that became Jumpstart.</v>
+
+00:29:48.710 --> 00:29:50.240
+<v Mark Rosewater>That got Yeah, I needed some design.</v>
+
+00:29:51.390 --> 00:29:52.000
+<v Adam Prosak>Done.</v>
+
+00:29:52.070 --> 00:29:57.100
+<v Mark Rosewater>Ohh, Doug did say no. I mean did Doug do the set design as well as the vision? How he did? He did OK.</v>
+
+00:29:57.110 --> 00:30:01.420
+<v Adam Prosak>Yeah, yeah, Yanni was on the team and did a lot of the game balance.</v>
+
+00:30:01.430 --> 00:30:02.160
+<v Mark Rosewater>OK, OK.</v>
+
+00:30:02.410 --> 00:30:07.540
+<v Adam Prosak>Stop for it. But yeah, Doug was the lead on Jumpstart.</v>
+
+00:30:08.510 --> 00:30:15.150
+<v Adam Prosak>And yeah, Doug, Doug's great because he's his main job is that as a creative person, a card conceptor,</v>
+
+00:30:16.010 --> 00:30:24.660
+<v Adam Prosak>but he's so just so talented that he, he's got some game that, you know, he led a couple products as well.</v>
+
+00:30:25.310 --> 00:30:28.380
+<v Mark Rosewater>And jump start with says maybe Jumpstart was his idea.</v>
+
+00:30:28.810 --> 00:30:30.000
+<v Adam Prosak>Yeah, absolutely.</v>
+
+00:30:30.640 --> 00:30:37.140
+<v Mark Rosewater>It's interesting, in the same hackathon, the same hackathon that we did Modern Horizons is when we did that.</v>
+
+00:30:37.990 --> 00:30:40.100
+<v Adam Prosak>But remember playing both of them.</v>
+
+00:30:40.170 --> 00:30:54.600
+<v Mark Rosewater>Because because of printing issues, it ended up taking longer. Like what the audience doesn't always realize is we had to invent new printing processes to be able to even make Jumpstart. And behind the scenes, it's a very complex product from a production standpoint,</v>
+
+00:30:55.380 --> 00:31:06.010
+<v Mark Rosewater>and I'm not sure the audience on the end necessarily understands that. But it took us a lot longer to figure out how to make it on like just I don't, I don't mean design it, I I mean physically print the product.</v>
+
+00:31:06.020 --> 00:31:18.070
+<v Adam Prosak>Physics, yeah, right. And a lot of times that that kind of stuff is challenging and sometimes frustrating as game designers is like, we want to do so many things, but you know, we're limited by like a cards have to be,</v>
+
+00:31:19.190 --> 00:31:22.810
+<v Adam Prosak>we have pieces of cardboard that have to be physically made.</v>
+
+00:31:23.890 --> 00:31:25.540
+<v Mark Rosewater>Yeah, collation or yeah.</v>
+
+00:31:25.550 --> 00:31:26.070
+<v Adam Prosak>There's.</v>
+
+00:31:26.080 --> 00:31:29.380
+<v Mark Rosewater>Yeah, there's all sorts of things we have to work under.</v>
+
+00:31:32.430 --> 00:31:41.080
+<v Mark Rosewater>So anyway, I, I am almost at my desk. So anything you want to sum up, anything that's sort of your, your time at Wizards that you that you want hit upon that we haven't yet.</v>
+
+00:31:42.140 --> 00:31:48.700
+<v Adam Prosak>No, working at Wizards is still, seven years in, still my dream job. I love</v>
+
+00:31:49.970 --> 00:31:53.380
+<v Adam Prosak>coming into my other room to work everyday</v>
+
+00:31:55.490 --> 00:32:07.650
+<v Adam Prosak>and I can't wait to. I really miss going back to the office and seeing everybody. But yeah, working at Wizards is literally a dream come true, and even after all these years</v>
+
+00:32:08.750 --> 00:32:09.500
+<v Adam Prosak>and.</v>
+
+00:32:09.910 --> 00:32:21.720
+<v Mark Rosewater>Yeah, well, thank you. Thank you, Adam. So guys, looks like I'm at my desk. So we all know that means means this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So, Adam, thanks so much for being here today.</v>
+
+00:32:22.390 --> 00:32:24.280
+<v Adam Prosak>Thanks for having me, it's a pleasure.</v>
+
+00:32:24.390 --> 00:32:27.590
+<v Mark Rosewater>And guys, I'll see all of you next time. Bye bye.</v>

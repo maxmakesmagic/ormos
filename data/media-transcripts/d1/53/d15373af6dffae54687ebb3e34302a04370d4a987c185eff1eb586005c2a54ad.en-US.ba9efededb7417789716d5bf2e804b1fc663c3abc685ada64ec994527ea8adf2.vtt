@@ -1,0 +1,268 @@
+WEBVTT
+
+00:00:01.110 --> 00:00:31.060
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so today I'm going to be talking all about obsoleted terms. Well, different things have been obsoleted in the game. So one of the things about Magic is it celebrated his 28th birthday this year. And there are a lot of things that Magic has done that it no longer does. So I'm going to walk through today and talk about them. OK, so first up, card types. OK, so when alpha first</v>
+
+00:00:31.130 --> 00:01:01.210
+<v Mark Rosewater>happen, there are a few car types that didn't work the way we now use them. For example, enchantments. If you were a local enchantment, meaning you are an aura that goes on something, originally it would say enchant what you enchanted. So an alpha there wasn't chant artifact, there was enchant creature, there wasn't chant dead creature, there's enchant land and there's enchant wall. So the interesting thing was early on in magic, if I said destroy target enchantment</v>
+
+00:01:01.330 --> 00:01:25.810
+<v Mark Rosewater>and you had something that said enchant creature, you just had to know that that meant it was an enchantment. I guess there were enchant was in it. So I think come 6th edition, we just said, you know what things should be labeled for what they are. Enchantment should be labeled enchantments. So we made that enchantment and introduce aura as a term and then enchant creature, for example, became a keyword on the card rather than built into the the subtype</v>
+
+00:01:26.690 --> 00:01:27.980
+<v Mark Rosewater>or do the card type.</v>
+
+00:01:29.170 --> 00:01:59.170
+<v Mark Rosewater>OK, next, another thing that was a little bit different in alpha was creatures originally didn't say creature on them. They said summon. So if you were a goblin, it was a summon goblin or summon merfolk or summon elf. And once again, if you're going to destroy a creature, OK, I'm gonna destroy target creature, the creature card wouldn't even say creature on it, right? How do you, if you're a beginner, how do you know that that's a creature? I mean, you can look at and go it looks like a creature. But once again we decided we would change the terminology.</v>
+
+00:01:59.240 --> 00:02:29.240
+<v Mark Rosewater>Instead of saying summon we just made it say creature. So creature with subtypes. Instead of summon goblin it's creature subtype goblin. Another thing that was an alpha that was a little different from how it works now is artifacts. Originally were monopoly and continuous. What a mono artifact meant is that you had to tap it to use it. So instead of having a tap symbol or tap symbol is an alphabet. Instead of saying you tapped it, just being mono implied that it had to be tapped. Policy meant you can do it as many times as you want</v>
+
+00:02:29.310 --> 00:02:33.970
+<v Mark Rosewater>and the continuous was it wasn't. There was no activation, just it did something.</v>
+
+00:02:35.130 --> 00:03:05.880
+<v Mark Rosewater>Those terms did not last very long. They quickly went away and just just they became artifacts. Another card type that's since gone away that was an alpha was interrupt. So the rules that the the way the rules were to change a bit. I'll get to that a little later. But in the early game before 6th edition, if I wanted to do something and have you not be able to respond to me doing it. The way interrupts worked is that like instance, but you can only respond to an interrupt with another interrupt. So if you do something</v>
+
+00:03:05.950 --> 00:03:21.470
+<v Mark Rosewater>like have to counterspell, which would be an interrupt, you could use an interrupt, which would be another counterspell to interact with mine. But you couldn't use just plain instant. You had to use an interrupt. When 6th edition got done that, we sort of cleaned it up and changed all the system work, and that system basically allowed</v>
+
+00:03:22.990 --> 00:03:43.630
+<v Mark Rosewater>instance to function the way we needed them to. So interrupts went away. Another thing, so just just to point out, in Alpha, enchantments weren't called enchantments. Creatures weren't called or sorry, local entrants were called chants, Creatures were not called creatures, artifacts had additional words on to them, and there's a whole car type called interrupt that went away. OK.</v>
+
+00:03:44.500 --> 00:03:47.260
+<v Mark Rosewater>The one other thing that is two other things have since gone away</v>
+
+00:03:48.360 --> 00:04:06.490
+<v Mark Rosewater>car type wise. For a while we had a thing called a mana source. It would go on things like dark ritual or spell that produced mana. It was that was one of the problems we had sometimes is you wanted to be able to cast your spells to get the man out to cast your spell. And so mana source was kind of this</v>
+
+00:04:07.810 --> 00:04:38.120
+<v Mark Rosewater>thing we put on things that generate mana as a way in the rules to allow you to get the manna that that's went away when we sort of cleaned things up. But for a short period of time there were certain cards that were mansurs. Also in Legends, which was the third expansion, we introduced something called Enchant World. The way Enchant Worlds worked is they were enchantments and when you cast them, they represented sort of you taking the battle to a certain plane. So when somebody casts another enchant world, any player though it would, anyone that was there would go away.</v>
+
+00:04:38.230 --> 00:05:09.400
+<v Mark Rosewater>So the idea was there only could be one enchant world ever. We ended up making those. We took world from being a part of the card to being a super type. So instead of enchant world, they became world enchantments. So once again, just like enchant went away with enchant artifact Jack Reacher, enchant world went away. It worked a little bit differently, but we ended up making world into a super type. So now enchant worlds become world enchantments. We actually did them for a while. I think Mirage might be the last set</v>
+
+00:05:09.520 --> 00:05:23.440
+<v Mark Rosewater>slash block might be lost that hadn't worlds in it. Um, but anyway, they they changed over. OK, Next up, things that got obsoleted a lot of creature types. I'm not going to read them all here, but there are,</v>
+
+00:05:24.780 --> 00:05:51.180
+<v Mark Rosewater>I don't know, maybe 100 or so a creature types. I'm just going to talk a little bit about why some of them changed in, in general, what, what, what, why do creature types get obsoleted? A couple things can happen. 1 is sometimes what happens is you do something like in the original magic, you know, early magic, there were like different kinds of birds. There was a Falcon or there was a chicken. And</v>
+
+00:05:52.090 --> 00:06:16.260
+<v Mark Rosewater>what we realized was that it was hard for us to, for example, make a bird Lord because I I could make a, a Falcon Lord, but then it doesn't have the other birds. So we realized was early magic. We went a little too broad in some things. And so I said, you want, let's consolidate down a little bit, OK, Instead of having every individual bird, what if we just make bird a creature type? And then if I want to have something affect birds, it can affect all birds.</v>
+
+00:06:17.730 --> 00:06:47.970
+<v Mark Rosewater>Sometimes early Magic also would get creature types that were very specific that were either match the name of the card or like like for example, early magic actually had a dinosaur and we stopped making it a dinosaur at the time, we didn't support dinosaur. So normally what happens with those go away is if it falls into something we have already, maybe we just make it a beast. Maybe we make it a horror, make it there's some catch balls that we can use. And so a lot of times when things get sort of obsoleted, it's because</v>
+
+00:06:48.060 --> 00:07:06.630
+<v Mark Rosewater>we sort of consolidated them for something. Now sometimes, as with Dinosaur, something could be used, then obsoleted, then come back. Like when we introduce Dinosaur and Exelon, we went back to the few cards that had had originally been dinosaurs and a few that sort of weren't called dinosaur essentially were dinosaurs and put that in</v>
+
+00:07:08.510 --> 00:07:28.280
+<v Mark Rosewater>another category. Sometimes is unglued and unhinged and unstable have introduced creature types. And for a while the ruling was anything in an unset is sort of an official black bordered creature type. And then at some point we decided that there's some silly stuff, like,</v>
+
+00:07:29.770 --> 00:07:33.650
+<v Mark Rosewater>what is it? Like the biggest, baddest, nastiest, scariest creature you ever see.</v>
+
+00:07:34.880 --> 00:07:55.980
+<v Mark Rosewater>There's just some silly stuff is in there. So they we made a ruling and said that those aren't official from if I'm playing a blackboard or card and after name a creature type I I can't necessarily name that. But anyway, there's a lot of different things over the over the years have been sort of absorbed into other things or or change to be something slightly different, but there are a lot of those. OK, Next up,</v>
+
+00:07:56.770 --> 00:08:26.460
+<v Mark Rosewater>obsoleted keywords. OK, so I'm going to talk. So I'm first going to talk about obsolete in the sense that we don't support them anymore. They don't say that. And then I want to talk about obsolete in that we support them. They're still in the rules. You still if you have a card, they have this this mechanic, it still can be played as this mechanic, but we don't make any more of them. OK, so first the two opposite keyboards. So land home. So in alpha there are Richard made</v>
+
+00:08:27.220 --> 00:08:57.110
+<v Mark Rosewater>a like a Big Blue common creature. Um, see serpent blank on the name of it. Anyway, the idea was it, it lived in the water. So Richard said it's OK if you if you don't have islands, you have to sacrifice the creature. And if your opponent doesn't have islands, you can't attack with the creature. And the idea was Richard is really trying to capture the sense of flavor, right? Like, well, how do you live in the water? You know, like that's how you represented. Well, if you violins, you have water. If your opponent is islands, they have water and you know,</v>
+
+00:08:57.270 --> 00:09:20.130
+<v Mark Rosewater>if long as you have water and survive, as long as they have water, you can attack. And we ended up calling this ability to land home or the island home first islands there was a forest home At one point we finally decided a we didn't really need to support that and that we just didn't need to term even if we had it, that we didn't need the term. So land home and and the you know, the sub categories of island home, forest home went away.</v>
+
+00:09:21.260 --> 00:09:51.140
+<v Mark Rosewater>OK, Next up substance. OK, so there is a cycle of cards that are auras in mirage and the way they work is if you cast them sort of when you could normally cast a sorcery during your main phase, their orders that stick around, but you can cast them basically with flash. But if you do, then they only stick around the end of turn. So essentially like these spells can be a permanent aura or kind of like</v>
+
+00:09:51.210 --> 00:10:00.630
+<v Mark Rosewater>a temporary spell. I mean technically or stands around for the turn. Anyway, Mark Gotley back when he was the rules manager was trying to make this work and the rules were causing problem.</v>
+
+00:10:01.730 --> 00:10:20.190
+<v Mark Rosewater>So Mark came up with a very novel solution which is he granted all the all five of these cards Billy called substance that did nothing but it allowed him to refer to it and by having it allowed him to make it work. We later figured out Marinaro was marked, but some rules manager figured how to do it without substance, and so substance went away.</v>
+
+00:10:21.110 --> 00:10:23.110
+<v Mark Rosewater>OK, let's talk about</v>
+
+00:10:24.270 --> 00:10:42.730
+<v Mark Rosewater>some keywords now that are obsolete in the sense that we don't make new ones or super infrequently. I'll talk about that in a second. But these are keywords that really we don't make anymore. So first up is banding. So banding is a keyword that allows your creatures to sort of</v>
+
+00:10:44.010 --> 00:11:13.800
+<v Mark Rosewater>band together, if you will in in combat. And what that means is it gives you some control as a person who has the banded creature sort. It allows you to sort of make your creatures all team up and on offense, it makes it harder for them to, you know, it scared to block them and our defense. It makes it easier for you to sort of figure out like you could team up your small guy with your bigger guy and let your smaller guy go. The big thing about banning essentially is you get to a side where damage</v>
+
+00:11:13.910 --> 00:11:44.790
+<v Mark Rosewater>pose and so for example, if you have a small bander, instead of the, the damage killing your big creature, you could put it all towards your little creature banding went away. I, I think the reason I described this best is I was a judge at the 1994 World Championships in 959595 World Championships, which was in Seattle, was at like the Red Lion Hotel by the airport. But anyway, the number one question we got</v>
+
+00:11:45.150 --> 00:12:16.000
+<v Mark Rosewater>at the World Championship, like the thing that the most people need to ask about that they didn't understand was banding. And we're like, if the best of the best, if the the top tier players don't understand how banning works, how do we expect the average person? And The funny thing is, every once in a while, somebody on social media goes, why I understand and I'll talk with them. And about 90% of the time when I talk with them, they don't understand how it works just because banding it works differently on attack than it does on defense. And just how it interacts with other keywords and stuff is is</v>
+
+00:12:16.070 --> 00:12:16.690
+<v Mark Rosewater>complicated.</v>
+
+00:12:18.120 --> 00:12:34.810
+<v Mark Rosewater>And we have done other stuff like soul bond and exalted and we have done other things that were sort of similar that, you know, have a similar flavor space, although they work slightly differently. Next up is fading. So fading showed up. Where was fading? Fading was in.</v>
+
+00:12:36.380 --> 00:12:38.640
+<v Mark Rosewater>Was it an Urza's legacy? Is that right?</v>
+
+00:12:39.470 --> 00:13:09.880
+<v Mark Rosewater>No, no, that was a little later. A fading showed up. It was in a middle set. Anyway, fading was an ability that said when I entered the battlefield, put so many counters on me fading in. And then when you couldn't remove a counter, it went away. But that the couldn't move a counterpart through people because basically when you you would take off the last counter and then one more turn would stick around. But everybody thought when you took the last counter went away. So in planned chaos</v>
+
+00:13:09.980 --> 00:13:21.230
+<v Mark Rosewater>we changed up fading into vanishing and it was basically fading except it worked the way that it, you know, people thought it worked and so we we fixed that. Ohh, I think fading was in</v>
+
+00:13:22.070 --> 00:13:50.170
+<v Mark Rosewater>Nemesis. I think David with Nemesis. Next up, fear and intimidate. So fear, so the unlabeled essentially there's a card called fear in Alpha and there's a creature that had that basically had the fear ability, which means I can't be blocked except by black and artifact creatures. The idea being I'm so scary that, you know, black ridges are used to it. So they're not afraid and artifact creatures, they have no feelings, although some do. But anyway,</v>
+
+00:13:52.090 --> 00:14:21.880
+<v Mark Rosewater>the we ended up keywording it and so fear meant can only black with black artifact creature. It really only went on black creatures because it didn't make a lot of sense that non black creatures would have it. Eventually we and also fear was weird by the way, because the creatures with fear were not fearful, they were fear inducing. And so fear kind of applies like they were afraid. So at some point we changed it over. We made fear into intimidate. So intimidate we're just like fear. Except what it said is I can only be black</v>
+
+00:14:22.000 --> 00:14:25.350
+<v Mark Rosewater>pictures that share my color or are are colorists.</v>
+
+00:14:26.680 --> 00:14:42.970
+<v Mark Rosewater>And so that was a better version allowed us to put it on more cards. In the end what we realized was your opponent didn't have a lot to say. Meaning if I, if I have a card that has intimidate on a red creature and you are not playing red</v>
+
+00:14:43.800 --> 00:15:13.950
+<v Mark Rosewater>and not playing any, you know, artifacts or colored creatures, you just can't stop me. There's nothing you can do. And we realize is we like to have a mechanic where, hey, it helped getting through, but your opponent could do things to stop it. And menace ended up being what we changed it. So, so fear intimidate both sort of went to menace and it ended up in the same colors and stuff like intimidate was in black and red mostly and menaces in black and red mostly. Next up, land walk. That's another mechanic starting an alpha land walk said,</v>
+
+00:15:14.040 --> 00:15:44.070
+<v Mark Rosewater>um, if my opponent controls a certain color, so I forced walk. If my opponent controls the forest, this creature can't be blocked. So this is kind of like intimidate, but reverse a little bit. Meaning if I'm playing my opponent, I have island walk creature, my front has an island. There's nothing they can do about it. I mean, they could maybe destroy their own island if they have a way to destroy lands and only have one island out. But it really was not interactive and so it went away because we didn't like that. I will point out that I think</v>
+
+00:15:44.140 --> 00:15:47.380
+<v Mark Rosewater>there was a land walk card in Modern Horizons 2.</v>
+
+00:15:48.690 --> 00:16:05.860
+<v Mark Rosewater>One of the things we realized with Modern Horizons, because it's sort of having fun that we, we, we've been letting my horizons be a little more about pulling things from the past. So, you know, you do see like tribal the car type showed up there. Um, ohh, I should bring that up. I guess tribal the card type once again, we support it</v>
+
+00:16:07.150 --> 00:16:37.930
+<v Mark Rosewater>in the sense that tribal cards are tribal and if you care about tribal, I mean it that does have it, but we really don't make much new tribal. And as a sort of pointing out, modernizer 2 had one new tribal card and a landwalk card. So we only modern horizon said a dip that tone in a little bit. But for most, like in normal premiere sets, we just all these mechanics, you know, and tribal we're talking about. We don't we don't use. Next up is shroud. Shroud is introduced in future sight. It says nobody can target me, but the problem was people played it as if nobody</v>
+
+00:16:38.020 --> 00:16:45.580
+<v Mark Rosewater>but me can target my creature. And so we ended up changing shroud hexproof because hexproof is what a lot of people thought shroud was.</v>
+
+00:16:46.360 --> 00:16:59.540
+<v Mark Rosewater>Um, Next up, regenerate. So regenerate is mechanic goes all the way back to alpha. Regenerate is about it said well, originally regenerate was when you went to the graveyard.</v>
+
+00:17:01.760 --> 00:17:31.620
+<v Mark Rosewater>If you had regenerate, then you could pay a certain amount of mana and bring it back. But there was 6 addition rules that ended up being well instead of happened when you die, you can spend manage to sort of put up like a a shield if you will, or generation shield and then if you would die instead of comes back. But it's a little weird. It didn't really flex them. It didn't really match the flavor of regeneration. And so we ended up having regeneration go away and mostly we've replaced it with indestructible to enter turn. It gets most of the function of what we're generate did, which is all about</v>
+
+00:17:31.690 --> 00:17:41.050
+<v Mark Rosewater>die. Ohh, I can spend the mana, make myself indestructible and now I wouldn't die where I I would have before. And so indestructible in filling a lot of that role.</v>
+
+00:17:42.370 --> 00:17:53.350
+<v Mark Rosewater>Also Auntie. Auntie was in fact Andy. Andy was a part of the game when Magic first came out. The way Auntie works is when you draw your original hand of seven cards,</v>
+
+00:17:54.820 --> 00:18:14.580
+<v Mark Rosewater>you take an eighth card and that card, the winner of the game permanently gets the the 8th card from the other player. That was, it was never very popular. In fact, when I first started playing Magic, like one thing you said to go no Auntie. So Andy was not very popular and then it became an optional rule and then it's got removed from the rule. So now Auntie's gone.</v>
+
+00:18:15.800 --> 00:18:20.940
+<v Mark Rosewater>So I guess Anti is Trulia Auntie is truly obsoleted because there is no</v>
+
+00:18:21.980 --> 00:18:51.770
+<v Mark Rosewater>there's no more anti. Some other things I'm talking about. Another thing we did obsolete was a bunch of counters. The following counters all got obsoleted. Plus OHH plus 1 + 1 + 2 + 1 + O + 1 + 2 + 2 + o + 2 + 2 - 0 - 1 - 0 - 2 - 1 - 0 - 2 - 1 - 2 - 2. Early Magic had a lot more individual counters. Now we only do plus 1 + 1 and -1 - 1. We, other than a few things like Modern Horizons, we tend not to put them in the same set, but we sort of</v>
+
+00:18:52.070 --> 00:19:02.730
+<v Mark Rosewater>console dot just having so many. We like it. When you're playing the game and you look and you see a counter on the scripture, you know a counter it is, and so you can figure out the stats of the creature. When there's all this stuff rolling around, it was hard to do.</v>
+
+00:19:03.580 --> 00:19:33.630
+<v Mark Rosewater>Okay, obsolete the rules, the plans, the planeswalker redirection rule. Originally the way it worked was if I wanted to to say I had a lightning bolt or a shock or something and I wanted to hit your planeswalker, I had to hit you, the player, and then I had to redirect from the player to the planeswalker. Eventually he said, you know what, just let's just say the cards can, you know, like, let's just change things and say, OK, this can hit target creature or player or planeswalker. And so we just list planeswalker as an option now. Also the planeswalker uniqueness role.</v>
+
+00:19:33.720 --> 00:19:44.870
+<v Mark Rosewater>There used to be a rule that said if I have a particular planeswalker out, I can't have a second on the same planeswalker out. When we made planeswalkers legendary, it got folded into the legendary roles and legendary rules say that. So we were, we were able to do that.</v>
+
+00:19:45.760 --> 00:20:15.330
+<v Mark Rosewater>OK, next, obsoleted concepts batches. So in 6th edition, we replace batches with what's called a stack. Batches were very complicated. It had to do the order you did things and how the effects got resolved. And I don't even want to try. I don't even truly understand. I I know bits of it, but it's just, it was a really, really complicated. We once made a thing in the duelist where we represented, but with a Nats rest to show how complicated it was. OK, Barry. So Barry meant destroy a creature.</v>
+
+00:20:15.540 --> 00:20:17.400
+<v Mark Rosewater>And then it can't be regenerated</v>
+
+00:20:18.750 --> 00:20:49.060
+<v Mark Rosewater>and so we don't really use regenerate anymore. And even then we decided that we just wanted like early on for some reason we kept posing regenerators like hey, the whole point of regenerating you regenerate. So we stopped using that ability and so we stopped using Barry. I still get people from time to time asking us to bring back Barry, although we don't have regenerate. So I don't know why that is. Instead of using Barry now we'll use destroy your sacrifices. We know each other stuff, OK damage on the stack. So when 6 addition rules came around damaged like other things like spells would go on the stack. So I could</v>
+
+00:20:49.160 --> 00:21:12.020
+<v Mark Rosewater>for example block your creature, put damage on the steps of the creature would damage and then I can sacrifice my creature for something and now it's like ohh no like you know if you want to do damage the creature has to be there do damage. So damage does gonna stack anymore Mana burn so many burn. When alpha came out, there's a rule that said if I have extra mana at the end of any phase, it gets cleared and I lose 1 life for every man to clear this or take one damage from He manipulated in this way.</v>
+
+00:21:13.400 --> 00:21:33.020
+<v Mark Rosewater>Anyway, it was it was one of those rules that you had to learn that just didn't come up much. The story I always tell is my design team, we decided to test to see if we could get rid of mana burn a month later, like OK, how did the games go? And it hadn't come up in any of the games. So that was a big sign that maybe it doesn't happen enough to make people learn it.</v>
+
+00:21:34.160 --> 00:21:36.790
+<v Mark Rosewater>Next Karen manner over to another Phase.</v>
+
+00:21:38.160 --> 00:21:44.230
+<v Mark Rosewater>I, I some point that we let you do that between phases, but that's not how it works anymore.</v>
+
+00:21:45.660 --> 00:22:16.210
+<v Mark Rosewater>And then, uh, we used to have text that said during this phase do something and that got replaced with a beginning of phase or the end of phase. Like there's now a trigger time that it happens. A phase out zone always used to be when you got phasing, when something phased out, you went to a whole new zone called the phased out zone. Now you stay on the battlefield, but you are sort of ignored by certain effects. So you're treated as you're not there, but you are still there. And then indestructible used to be a word</v>
+
+00:22:16.310 --> 00:22:35.660
+<v Mark Rosewater>that just meant cannot be destroyed and became a creature. I became a car. Oh, sorry. Became a keyword that keeps things being destroyed. That's a very subtle thing. But what happened was people were playing as if indestructible was a keyword and it wasn't. And a few interesting weird cases, it mattered. So we just made it into what people thought it was</v>
+
+00:22:36.530 --> 00:23:06.580
+<v Mark Rosewater>OK. Next, obsolete terminology. Castor became controller early on if we cared about who the capture of the card was. But he got weird because if I took control from you, I was the caster even though I didn't cast it. So we changed the controller, casting cost changed over to mana cost, and then converted mana cost change over to mana value. So casting cost became mana cost when we got rid of casts. It's funny, we got rid of casting, made it play and then later casting came back.</v>
+
+00:23:06.680 --> 00:23:36.570
+<v Mark Rosewater>But during that time period when casting went away, caster went away and casting caster went away. And then very recently we took, we took converted mana cost, which nobody understood. It always confused everybody and we changed it into man of value. So the idea that mana cost and value are related, but the man in their name, but they're different. By the way, for those who get mana cost is like shock cost 1 red mana. The mana cost is 1 red mana. The men of value is 1. You know</v>
+
+00:23:36.700 --> 00:24:07.410
+<v Mark Rosewater>it. The the spell has only cost 1 Manadu like it used to be. Now is mana value accounts as we used to do this thing where because we there's a time period of time, we only put one creature type one on a creature. And so if you want to be more than one creature type, we had to say counts as now we just sort of put it there. We don't really use counts as anymore. The in play zone became the battlefield. That's happened with the 2010 rules, Magic 2010 and then because of that</v>
+
+00:24:07.660 --> 00:24:38.380
+<v Mark Rosewater>comes into play became enters the battlefield. So it used to be you had CIP effects for comes into play and they're starting to do ETB effects or enter the battlefield and also leaves play became leaves the battlefield. So once we became battlefield, a bunch of terms fall back also is put into the graveyard from the battlefield became die. Basically what we found was people were just using the term die and it like was easy to understand and was way shorter. And so we just converted over and no one seems to have a problem with it.</v>
+
+00:24:38.510 --> 00:24:48.990
+<v Mark Rosewater>I will note that only it only goes on creatures only if you have an artifact or enchantment. If those trigger, I'm going the graveyard. We spell it out. But for creatures we say die just cause creatures die or other things don't die.</v>
+
+00:24:50.370 --> 00:24:52.060
+<v Mark Rosewater>OK, next,</v>
+
+00:24:54.600 --> 00:25:24.670
+<v Mark Rosewater>put a token onto the battlefield got replaced by create a token. We do a lot of token token creation and we decided to just be cleaner to just make a a word that described what that meant and create ended up being the word. And it's definitely been something that's been much like dies like whenever we can change terminology and it doesn't throw people, people just like it does what they assume for to do. That's usually a good upgrade and that you're adding you're chopping out words, but you're not really adding vocabulary because the card just does what it feels like it does those stuff</v>
+
+00:25:24.740 --> 00:25:35.720
+<v Mark Rosewater>great. Next up, remove from the game got replaced by exile. So, so here's here, here's the challenge with that particular 1 is</v>
+
+00:25:37.330 --> 00:26:07.320
+<v Mark Rosewater>originally you could, you could be removed from the game, but there are effects that are sometimes bring you back. And so it's kind of a, it was confusing people like, well, am I really removed from the game? If I, I can come back? Am I, am I not, am I not, not removed from the game if I can come back from that? And so we decided during 2010, that's 2010, when we were updating like, you know, play the battlefield, we came up with a term for this called Exile, which is funny, by the way. There is a card called Exile</v>
+
+00:26:07.400 --> 00:26:14.500
+<v Mark Rosewater>removed the creature from the game. It said that in, I think, alliances. So in a way, I think that's where we got that name from.</v>
+
+00:26:15.350 --> 00:26:45.800
+<v Mark Rosewater>OK, Next up, unblockable got replaced by can't be blocked. OK, so here's an interesting story. So back when we change indestructible into a keyword. So indestructible was just an English word and but it was confusing people, so we decided to turn it into a keyword. So we made indestructible into the keyword indestructible. We wanted to do the same with unblockable because people really read it as a keyword. But what we found was there's enough different ways, like the whole idea of a keyword is you want things to be said the same</v>
+
+00:26:45.910 --> 00:27:16.470
+<v Mark Rosewater>so that you you you have to replace the same text ability words. It doesn't exactly the same, exactly the kind of the same. And you can use an ability word, but for keywords, it's literally a substitution instead of saying thing XI mean this. Now you can do things with keyword like keyword and where there's a number and then OK, it changes based on that number is. And there are keywords that sort of have some variables built into the naming. But essentially, if you don't work the same, you can't be keyworded. So we try the keyword unblockable. It just couldn't be keyworded. And so we decided,</v>
+
+00:27:16.540 --> 00:27:43.940
+<v Mark Rosewater>well, since people read it as a keyword and we can't make it a keyword, let's change it so it doesn't feel like a keyword. So unblockable became can't be blocked for the wondering why that, by the way, that's one of the the rare situations where we took something and made it more words. We don't do that very often. Luckily, the cards that tend to be on blackboard, I mean, it's not a lot of work changes and it's the kind of cards didn't have it. Don't don't really need to be super short</v>
+
+00:27:44.830 --> 00:28:15.810
+<v Mark Rosewater>OK next unaffected by summoning sickness became haste Yeah one of the funny things is is it's not that it's funny summoning sickness is a term that we used to use in the game and we don't use it on cards anymore We really haven't replaced the concept with other words so it's not really like to replace the word. We just decided that the word shouldn't go on cards. And so when we and we also realized at some point early on that distaste was a really good</v>
+
+00:28:15.910 --> 00:28:32.390
+<v Mark Rosewater>body, we wanted to put in a lot of cards. And so it allowed us to get some sickness off the cards. I think that's the only time we used it and it allowed us to sort of give it a name. So like one of the reasons you want to make keywords is you think there's gonna be a lot of repeatable in this going on and you want to be able to do that</v>
+
+00:28:33.940 --> 00:28:38.800
+<v Mark Rosewater>anyway, guys, I think that is all the obsoleted and retired terms.</v>
+
+00:28:40.690 --> 00:28:43.970
+<v Mark Rosewater>Like one of the things that's very fun as they wrap up today is</v>
+
+00:28:45.020 --> 00:28:50.210
+<v Mark Rosewater>it's really neat when you go back and look at the history of Magic, that magic has gone through a lot of changes.</v>
+
+00:28:51.720 --> 00:29:22.060
+<v Mark Rosewater>I, I think these changes were for the good. I think the game keeps improving, getting better. I mean, I think one of the reasons magic is so amazing is it started as an amazing game and we've had 28 years of iteration of just constantly improving upon it to make it even better. But one of the reasons I want to do today's podcast is just sort of explain to you like, hey, you know, part of the history of magic is yes, we've had successes. Yes, things have been added to the game that didn't start as part of the game. But likewise, there some things that were part of the game and that has slowly gone away because I mean, sometimes</v>
+
+00:29:22.130 --> 00:29:52.050
+<v Mark Rosewater>the terminology changes, sometimes the whole concept goes away. Sometimes, you know, we consolidate into something in a larger collection. But there's a lot of reasons. But you know, that that is a big part of magic, that magic as it grows, not only is it gaining things because there are a lot of things that are part of magic that did not start part of magic, but it's also losing things along the way. And when I say losing things, sometimes, you know, it's it's changing. It's not always a loss. Sometimes it's a change. But anyway, that was the point of today's episode, to sort of talk about all the various things that we've obsoleted</v>
+
+00:29:52.140 --> 00:29:57.560
+<v Mark Rosewater>for the year. So I hope this was interesting to you. I'm always fascinated on kind of,</v>
+
+00:29:59.150 --> 00:30:13.430
+<v Mark Rosewater>you know, watching how the game changed, especially mechanically. So anyway, this was a lot of fun for me. But I can see my desk, so we all know what that means. This is the end of my drive to work, so instead of talking Magic, it's time for me to be making Magic. I'll see you next time. Bye bye.</v>

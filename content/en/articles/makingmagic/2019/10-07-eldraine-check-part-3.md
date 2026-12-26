@@ -248,11 +248,9 @@ Until then, may your games of *Throne of Eldraine* be charmed.
 
 ##### #677: Other People's Lessons – Lessons Learned
 
-##### #677: Other People's Lessons – Lessons Learned
-
 This podcast is another in my "Other People's Lessons" series where I talk top ten lists of lessons for something else and apply them to *Magic* design. Today is life lessons.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork677_lifelessons_MDdwUDs2.mp3)
+[Listen and read the transcript](/podcasts/32e0c21baf91fc3cf640b12f693ed6705986558e76fdb51b87bf994c5f077337) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork677_lifelessons_MDdwUDs2.mp3)
 
   
 
@@ -260,12 +258,10 @@ This podcast is another in my "Other People's Lessons" series where I talk top t
 
 ##### #678: Small Talk with Sarah
 
-##### #678: Small Talk with Sarah
-
 This is another of my mailbag podcasts where I answer all your questions. I do these with a carpool guest. Instead of "Mailbag with Matt" or "Replies with Rachel," we get the first-ever "Small Talk with Sarah" where my guest is my youngest...
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork678_smalltalkwithsarah_MDeow39D.mp3)
+[Listen and read the transcript](/podcasts/321c3597bd2eef2053f1d1823a26dfd3acfd971083ec8f74dc45d9f1ede47c56) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork678_smalltalkwithsarah_MDeow39D.mp3)
 
-*   [**Episode 676**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork676_lessonslearnedwar_gjDeh93U.mp3) Lessons Learned – *War of the Spark*
-*   [**Episode 675**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork675_bolasarc_DenYr8Ll.mp3) Bolas Arc
-*   [**Episode 674**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork674_sdcc2019_jYie03eD.mp3) SDCC 2019
+*   [**Episode 676**](/podcasts/0d69e497c5b1e84ce95f39289c2d486e268a349a6c4ff13ff11ff6229a61bcd0) Lessons Learned – *War of the Spark* · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork676_lessonslearnedwar_gjDeh93U.mp3)
+*   [**Episode 675**](/podcasts/0a696aa46547328978010b27ec08a7ff6188f201b7cee12bb0225b17e2addb72) Bolas Arc · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork675_bolasarc_DenYr8Ll.mp3)
+*   [**Episode 674**](/podcasts/b01dbb42f51371e141b0ca476309e8a7e321c91b38adb6875eac8600683b936a) SDCC 2019 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork674_sdcc2019_jYie03eD.mp3)

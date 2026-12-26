@@ -1,0 +1,475 @@
+WEBVTT
+
+00:00:00.940 --> 00:00:14.320
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so I've been doing lots of fun interviews. So I've dug back in the in The Time Machine to go back into the bath. And I'm talking today with Brian Hacker.</v>
+
+00:00:16.290 --> 00:00:18.860
+<v Brian Hacker>Hey, how's it going, Mark? How are you? Good to be here.</v>
+
+00:00:19.150 --> 00:00:24.440
+<v Mark Rosewater>OK, so I'm gonna ask you the question I ask everybody to start with, which is how did you get into magic?</v>
+
+00:00:26.420 --> 00:00:56.860
+<v Brian Hacker>Yeah, how I got into Magic was kind of odd. There was a there was like a virtual world, which is like this mech fighting game. And it was it was a, it was right next to it game store. And I used to play this mech fighting game once in a while and I would walk by the game store and I saw like all these people playing this game and just kind of didn't think anything of it. And my girlfriend at the time really like card games. And so I like put two and two together and I was like,</v>
+
+00:00:56.930 --> 00:01:24.750
+<v Brian Hacker>ohh, you know, hey, why don't I go see if this card game is she might like it. So kind of popped in and ohh, it's something called Magic: The Gathering was like, what, what is it? Magic, you know, doing tricks or something and didn't understand it all. But I bought some cards and like taught, taught both of us how to how to play. And then I just got very into it and like kind of ruined it for her and got way too competitive about it. Started going to,</v>
+
+00:01:26.020 --> 00:01:37.630
+<v Brian Hacker>you know, little tournaments around town. And then, yeah. And then she, she, she broke up with me kind of because of it, because. And so I lost the girlfriend, but I gained a great thing in my life. So it was. It was kind of funny.</v>
+
+00:01:38.300 --> 00:01:42.150
+<v Mark Rosewater>OK, so when was this? When did you start playing What? What was your first set?</v>
+
+00:01:42.600 --> 00:01:56.180
+<v Brian Hacker>My first set was, I suppose it was like Revised Slash Phone Empires was out and I think actually like Revised had sold out at the time. It was waiting on another reprint or more cards to come in. So like</v>
+
+00:01:56.250 --> 00:02:01.770
+<v Brian Hacker>the only thing I could buy at the time was Foreign Empire or yeah, playing Empires I think. Is that what it's called?</v>
+
+00:02:01.780 --> 00:02:08.330
+<v Mark Rosewater>Yeah, there's like a phone empires, I don't know if you've been following, is that right? I'm trying to get the timing is that's right. OK. But you're going by firefighters?</v>
+
+00:02:09.060 --> 00:02:35.810
+<v Brian Hacker>Yeah. And so it was weird because, you know, I, I wanted to buy cards. It was like, and buy packs and I was kind of exciting. But that step was kind of known for being weak, at least in that type of environment. So I kind of didn't really know what to do. You know, I was like, I've gotten into it, but I just was like hungry to find cards. And it was kind of an adventure finding it back then. Didn't like the Internet, you know, things like that. To be able to easily find, easily find places to buy more, buy more packs.</v>
+
+00:02:35.860 --> 00:02:39.230
+<v Mark Rosewater>Yeah, it's funny. I tell stories on my podcast a lot about</v>
+
+00:02:39.320 --> 00:02:52.120
+<v Mark Rosewater>how in the early days, like right now, it's like, I wanna play Magic. There's not an obstacle, which is you have to find the cards, right? Yeah. And like back in the day. So like, I wanna play. It's like, ohh, now I have to. First half is go find Magic cards.</v>
+
+00:02:52.490 --> 00:03:12.960
+<v Brian Hacker>Yeah, Yeah, exactly. Yeah, yeah. It's weird to me to even imagine how even like my pro tour days, Yeah, even just finding cards or, you know, you, you would, you would still like a big deal. Like you still had to, you know, if you had like a couple decks, you actually had to have the cards or had to know somebody to have the cards. And</v>
+
+00:03:14.300 --> 00:03:29.030
+<v Brian Hacker>yeah, and I never had like a massive, you know, some of my friends, like now they'll have like these collections, you know, but I, I never, I never really did. I was kind of like poor at the time. And so it was always having the cards from my deck. So it's kind of a big thing.</v>
+
+00:03:29.080 --> 00:03:36.090
+<v Mark Rosewater>So let's let's jump back. So you're playing competitively at local stores. So yeah. So the Pro Tour gets announced,</v>
+
+00:03:36.840 --> 00:03:37.410
+<v Mark Rosewater>Yeah.</v>
+
+00:03:37.460 --> 00:03:40.930
+<v Brian Hacker>OK. Yeah, yeah. So this was basically</v>
+
+00:03:42.240 --> 00:03:56.330
+<v Brian Hacker>back in Orange County, which I think right around this time, right, sort of the start of the procedure right before the pro tour and certainly right after, I think Orange County, the Women's Club San Diego or Women's Club was like.</v>
+
+00:03:56.760 --> 00:03:57.850
+<v Mark Rosewater>Costa Mesa Women's Club</v>
+
+00:03:59.740 --> 00:04:00.740
+<v Mark Rosewater>and I was a regular.</v>
+
+00:04:00.750 --> 00:04:29.150
+<v Brian Hacker>There yeah yeah and like that was sort of I think like magic Mecca for for a little while there where you had people coming as far north from like Santa Barbara that would come in like Joe Longer or Brian Weissman. Yeah, people from LA, obviously tons of great players from LA, the Orange County people and then from San Diego, you know, an hour and a half S UW people coming. So it just grabbed everyone in Southern California. And,</v>
+
+00:04:29.860 --> 00:04:43.590
+<v Brian Hacker>you know, even though the prizes weren't great, that the competition was incredible. And so it was, it was, it was a really great time, you know, to be part of that. And that's kind of what really got me into it, was the competition and camaraderie.</v>
+
+00:04:44.090 --> 00:04:59.960
+<v Mark Rosewater>Happy one second. Before we move on, I just want to talk about Costa Mesa Women Center for a second. I think it has a place in sort of Magic history and I just want to give a little scope to it that alot of people understand. So in LA at the time and close to Mesa is about, I don't know, 45 minutes</v>
+
+00:05:00.030 --> 00:05:01.350
+<v Mark Rosewater>South of LA, maybe</v>
+
+00:05:03.170 --> 00:05:31.010
+<v Mark Rosewater>Scott Larabee and several others. They rented out. It literally was the Costa Mesa's women center, I think is what was called. And it was, it was a place where you could rent it out and have weddings or have whatever you wanted. And they every Saturday night they rent for for years and years and years, they rented it out. And it was like the in the early days of magic, the in the LA larger area, the place to be.</v>
+
+00:05:32.270 --> 00:06:01.760
+<v Brian Hacker>Yeah, yeah, absolutely. Back then we would have, I mean, this is the before, like you, when you could play qualifiers as a pro, we would have four slot qualifiers where the 9th place person or 10th place person would sometimes make make it to the pro tour. They wouldn't even, you know, they wouldn't even make the top 8 and they would qualify because so many people had already qualified that were playing those tournaments. They were really, really great, great training, like amazing tournaments back then.</v>
+
+00:06:01.920 --> 00:06:08.670
+<v Brian Hacker>Definitely the height and and then a little while after that truck and I kind of organized a Wednesday.</v>
+
+00:06:08.680 --> 00:06:10.370
+<v Mark Rosewater>We say truck, truck, truck.</v>
+
+00:06:11.290 --> 00:06:33.350
+<v Brian Hacker>Yeah, truck boy. Yeah, he, he was another like he was a teammate of mine, great player. And he and I would sort of organize this Wednesday event also in Costa Mesa. And that was more like just draft and more kind of informal. But we would often get, you know, 162432 people all playing drafts, very, very high level competition. And that's kind of</v>
+
+00:06:33.500 --> 00:06:48.930
+<v Brian Hacker>why I think we have a leg up on drafting for a little while. And like, you know, maybe the first like 2 years of the pro tour, I'd say there was like, you know, a lot of people from Southern California did really well in limited just because you know that that experience playing.</v>
+
+00:06:49.980 --> 00:07:20.630
+<v Mark Rosewater>Yeah, so the little in another context, I feel like today's history lessons, yeah, sure. We Wizards introduced drafting because we thought it was very fun. And right now drafting is people drafted all the time. But in the early days there was a lot of resistance to doing it. Like that's when we first introduced just limited in general playing seal, playing draft. The audience was kind of like, I don't especially draft like draft took a while. Like there's a period where Europe just, they didn't run drafts at all</v>
+
+00:07:20.700 --> 00:07:48.600
+<v Mark Rosewater>in their in their organized play system and in even in the US, local people like stores. I'm just gonna constructive stuff. I'm not going to unlimited stuff. And yeah, one of the things that, yeah, you kind of made a name for yourself. And the early days of LA especially, like there are people who said we're going to draft and we're going to get good at it. And the differential in the early days between the people that knew what they were doing and didn't at the Pro Tour was huge.</v>
+
+00:07:48.890 --> 00:07:51.470
+<v Brian Hacker>Yeah, yeah. Well, that that brings me to the first,</v>
+
+00:07:51.540 --> 00:08:21.630
+<v Brian Hacker>whoever played, which was the second preacher ever, I believe, which was on the Queen Mary. Yeah. And and at that time, even though there was a draft somewhat, it was a growing draft culture, but not it still hadn't really taken off as its own thing. People were still only playing constructive in terms and things like that. At that tournament. I didn't I had no idea what I was doing. I was terrible. I was like absolutely atrocious and draft compared to like how you know, good I would get and and and I was</v>
+
+00:08:21.700 --> 00:08:26.830
+<v Brian Hacker>also atrocious in a way that probably some of your listeners now, like younger ones can't even fathom because like</v>
+
+00:08:27.460 --> 00:08:52.730
+<v Brian Hacker>the the at that time, there was no it was it was actually tech to to be able to think of like I'm drafting a deck, I'm drafting towards a particular deck and and ex card might be better than Y card in the abstract, But in this case, in this, you know, in the deck that I'm going to draft, why card would be better than that? And so like, and that actually was I think at Pro Tour 3, which I believe was like Columbus.</v>
+
+00:08:54.230 --> 00:09:01.220
+<v Brian Hacker>I was I actually Shawn Hammer Regnier, who is like the first person you want the the the pro Tour, right?</v>
+
+00:09:01.490 --> 00:09:05.960
+<v Mark Rosewater>He was, he was. He won the second Pro Tour. He's the first one, the limited. He first to win a limited.</v>
+
+00:09:05.970 --> 00:09:24.180
+<v Brian Hacker>Pro Tour. Yeah, sorry. Yeah. First one limited event. And he and I remember kind of seeking him out and we just like started talking and, and I watched him play somebody in like a one-on-one draft or might have been two on two. And I remember just watching and I was so, so amazed because</v>
+
+00:09:24.280 --> 00:09:54.110
+<v Brian Hacker>it, it was like learning going from, you know, not like you first get into college and you take it and you take like a one-on-one biology course. And it just blows your mind that like, ohh, that's how that works. Because it was, I watched him taking like, you know, these like O7 walls and like, and like weird control cards that just were, you know, I thought were bad. But then at the end of it, it was like he had a deck and the deck was good, even if the cards that he sometimes were drafting into it weren't as good as other cards in the abstract.</v>
+
+00:09:54.650 --> 00:10:05.200
+<v Brian Hacker>And and and and that that became tech and that and then that, you know, obviously went on from there with like what you know, truck and and John and I and and some of the other people were able to figure out but.</v>
+
+00:10:05.210 --> 00:10:07.130
+<v Mark Rosewater>That John is John you, by the way, just.</v>
+
+00:10:07.330 --> 00:10:13.080
+<v Brian Hacker>John, you Yeah. And that was, that was a big thing to actually figure out, Like, oh, we're drifting towards something. We're not just taking a bunch of cards.</v>
+
+00:10:14.120 --> 00:10:43.900
+<v Mark Rosewater>Yet one of the things that it's hard to sometimes for modern people like because Magic is this is the 27th year, I believe a Magic, like so many things are unknown thing that when you learn how to play or you learn how to draft, there's just basics that are taught for you the moment you learn how to do it. But when people don't realize is in the beginning, no one knew that someone had to figure that out. And yeah, a lot of the early deck tech was like, for example, the level 1 strategy of a draft is just take the best card, right? That's the level 1 strategy,</v>
+
+00:10:43.970 --> 00:11:06.150
+<v Mark Rosewater>like, oh, this is the best part of the pack. I'll take the best card, or maybe I take the best card in my collar or whatever. Yeah. And what you're saying is kind of the next level you learn is, ohh, I'm I wanna make the best deck I can make. And this card might be worse than the other card, but it's better in my deck. And so it's the best choice because it'll make a better deck overall. And that that had to be learned. That was not something that like,</v>
+
+00:11:06.830 --> 00:11:26.340
+<v Mark Rosewater>I mean, one of the things that's fun talking with you is you are one of the I mean, there are many, many early pioneers, but you were one of the real early pioneers on the pro tour of saying, look, this is how draft, this is how really draft works. And I think a lot of just successes right was from understanding this before a lot of people understood the nature of really what what was drafting.</v>
+
+00:11:26.910 --> 00:11:28.200
+<v Brian Hacker>Yeah. And and I think</v>
+
+00:11:29.660 --> 00:12:00.660
+<v Brian Hacker>a lot of that actually was like some of these things like really truck Dewey was like very, very instrumental. And I feel like figuring out he would not necessarily he would be more intuitive. So you couldn't actually pick trucks brain that well about it because I'd go, why did you take that over this? Why did you take this or that? You have some explanation that wasn't it didn't make sense to me and it didn't it actually didn't make sense. But what he able to figure out intuitively was he would basically was the first person I saw that figured out what is the best deck even possible</v>
+
+00:12:00.760 --> 00:12:30.750
+<v Brian Hacker>in this draft? Ohh, it's black red and it kind of looks like this. And as creatures like this, and you would reverse it and go, well, if I force my, you know, my opponents to deal with the fact that I'm going to take that, what happens psychologically? And how do you how do you you know what cards are going to be cards that people are going to want? You know, to that would that would that would fight you for. And so like he would force these situations where like he'd go, OK, I'm drafting. This is the best, the best back. And then because he was able to figure that out and I was often drafting against him,</v>
+
+00:12:31.970 --> 00:13:01.160
+<v Brian Hacker>I then kind of a source to figure out, well, OK, well, what's the counter to this strategy? OK, well, if you, if you take like maybe with the second best deck that beats the best deck, you often are in an even better spot, You know, and then and then we we were, and then, you know, from there, we had a good enough amount of people and in Southern California that were pros to be able to, you know, work on like, you know, have drafts that were at that level at that time, which may sound crazy because that's probably like a very, it's still pretty rudimentary level now. But at the time it was huge. And,</v>
+
+00:13:01.320 --> 00:13:05.870
+<v Brian Hacker>and it was enough to like, you know, land you in top eights and stuff if you're able to think at that level.</v>
+
+00:13:06.380 --> 00:13:28.490
+<v Mark Rosewater>Yeah, a lot of the fun for me of going back to the early pro tour is that I mean, both the pro tour was trying to figure out what the pro tour was and the players were sort of like this is the first time the preacher was the first time we got the best minds of magic from across the globe and brought them all together, you know, and it was it was fun. So talk about walking on the boat. So</v>
+
+00:13:29.760 --> 00:13:44.050
+<v Mark Rosewater>we are all pro tours in Los Angeles in the early days were on the Queen Mary, which was a literal cruise ship that was docked, like permanently docked that was like a hotel. So talk about like walking in approach for the first time. What was that like?</v>
+
+00:13:46.040 --> 00:14:16.130
+<v Brian Hacker>It was honestly kind of intimidating weirdly, because I, I had, I don't know, it just, I never played in a tournament that had like 250 people there, all these people from all over the world. And, and at first I was a little intimidated because it was just, it's just kind of overwhelming. Like I, I, I didn't feel intimidated in terms of like the people I played against in, in our, in our, you know, at the Costa Mesa women's club, because, and even though some of them had like finished in the top eight, I think in New York and stuff. And I just kind of thought,</v>
+
+00:14:16.340 --> 00:14:46.370
+<v Brian Hacker>you know, I could beat that guy, but I just thought, wow, there's so many people. And but then you just kind of settle in and when you actually play and it just becomes just another tournament in that sense. Like you just gotta beat the person in front of you. You just, you know, you got to do your thing. And then I kind of like the jitters and stuff went away. But it was, it was, it was, it was, it was very exciting, though. And then the idea of like, especially as a young man, when you, when you think, Ohh, you know, there's prize money here and, and, you know, have I might not have to get a job, you know, just goes well and</v>
+
+00:14:46.820 --> 00:15:17.300
+<v Brian Hacker>which is very tantalizing always. And so, yeah, it's, it's the, it's great. It was great competition, but it wasn't, I wasn't as close with other people as I would be. So at that, you know, so some of the friendships that came, you know, from future pro tours would be the things that also stuck out to me. Like, obviously my friendships with with truck and John, you truck range on you and and and like some of the guys in the East Coast and different things like and and the cool part of you know, there when you're able to see the same people over and over</v>
+
+00:15:17.430 --> 00:15:33.860
+<v Brian Hacker>and how they you know that they become like someone significant in your life. So that was that was something to come later. But at first it was mainly just like just kind of jitters and and being a little bit intimidated by by just sheer size. But the tournament itself make great players were.</v>
+
+00:15:33.930 --> 00:15:35.660
+<v Mark Rosewater>How did you finish your first Pro Tour?</v>
+
+00:15:36.790 --> 00:16:06.490
+<v Brian Hacker>I missed the cut. It was kind of weird. I think the way the cut worked. It was like games won and I think this might be the only time I've I've actually ever cheated in an event was there was I I played Bertram astray and we and it was like we were we, I think we had you had to like win out. And so basically we were like, he just kind of like looked at me and then and when it was like, well, if if you know, whoever wins this,</v>
+
+00:16:06.580 --> 00:16:33.810
+<v Brian Hacker>you know, whoever wins, you know, the 2, two of three should win three of three, right? Or something like that. And I was kind of like, OK, yeah, I guess. Yeah, sure. And I kind of thought would you know, I understood what he meant. He beat me two to one, but I I gave him 30. So that was my that was my one time cheating is I actually gave him a game result that wasn't totally fair. But yeah, it was like, so I think I missed the the the cut there and and then just kind of like</v>
+
+00:16:34.650 --> 00:16:36.200
+<v Brian Hacker>that was yeah, that was the end of it.</v>
+
+00:16:37.840 --> 00:16:52.090
+<v Mark Rosewater>So the first part is a little bit of trivia for everybody. The first Limited Pro tour was actually not a booster draft. It was what we called a Rochester draft, which is another way to draft that we've since we don't really do much anymore.</v>
+
+00:16:53.800 --> 00:17:05.520
+<v Mark Rosewater>And you you lay all the cards out and pick them. It's a different animal not in your hand. OK, so the next so next proto, he went to Columbus. So what's the first pro you did well at? What's what's? What's your first?</v>
+
+00:17:05.530 --> 00:17:14.130
+<v Brian Hacker>That was Dallas, which was, I mean Columbus, I made top 64 and then Dallas was.</v>
+
+00:17:15.530 --> 00:17:18.830
+<v Mark Rosewater>So you have been invited to, right? And then was Atlanta. Do you play Atlanta?</v>
+
+00:17:19.700 --> 00:17:21.590
+<v Brian Hacker>Yeah, it was kind of weird because</v>
+
+00:17:22.780 --> 00:17:25.590
+<v Brian Hacker>ohh yeah yeah, played Atlanta.</v>
+
+00:17:26.220 --> 00:17:27.520
+<v Mark Rosewater>Dallas, your first eight.</v>
+
+00:17:28.470 --> 00:17:38.770
+<v Brian Hacker>And yeah, Atlanta, I, I finished, I think I did better there, maybe top 32 and I, and then I was off to, yeah, Dallas is where the first time I kind of like, just</v>
+
+00:17:39.510 --> 00:18:06.570
+<v Brian Hacker>like felt like that was probably the first time. Weirdly, I felt like I had an advantage on the field. I was playing just a very fast black like necropotence stack. It wasn't even Necropolis. It was basically just like black meanings. But it was for the metagame that would be pretty strong because people weren't expecting to go as fast as it was. And so I kind of raced out to the number one seed and then and then made the made the top 8 pretty easily. It was kind of weird. I think in those days it was,</v>
+
+00:18:08.510 --> 00:18:24.260
+<v Brian Hacker>I think it was almost like a 2 day event or something. I think we just played like just or, or it was I, I feel like I, I didn't have to win that many rounds to then make the top 8 was like 91199012 or something like that. Some intentional drawing like,</v>
+
+00:18:25.390 --> 00:18:47.500
+<v Brian Hacker>but I don't remember exactly how it went, but yeah, I made the top 8 and then I, I played Orade in the top 8, which is very fun because he had won previously and yeah, yeah, in Columbus, him he was like, yeah, obviously a great player and it was fun to beat him and it was really, that was a very strange thing because we were like sequestered in this room and</v>
+
+00:18:48.760 --> 00:19:18.740
+<v Brian Hacker>I remember that like he played a card that I was like winning the game, but he played a card and it kind of made him switched into like he was now winning. And I remember I heard because it was on closed circuit TV, all of a sudden I heard this roar people going wow. And even though we were like sequestered, you could hear it through the walls. Yeah. And then I don't think they're showing hands. And so then when I played my card, it switched it back to my to me winning and I don't remember it was like bomb bomb and. And when I played that I heard every</v>
+
+00:19:18.810 --> 00:19:19.690
+<v Brian Hacker>ohh.</v>
+
+00:19:21.060 --> 00:19:30.150
+<v Brian Hacker>So it was like, ohh, I guess it's weird to be like actually I'm, you know, I'm used to just like couple of people watching my games, you know, it was like here I got crowd was pretty wild.</v>
+
+00:19:31.020 --> 00:19:32.570
+<v Mark Rosewater>OK, so you beat Ole?</v>
+
+00:19:34.300 --> 00:19:57.320
+<v Brian Hacker>Yeah. And then I played Paul McCabe ended up winning and I actually just got mad and screwed in and every game. So that was kind of unfortunate, but I was I was running what would be now in if you were playing like now I think would be like probably, you know, one or two fewer lands than I should have been. And and you know, it kind of caught up with me there. Where has it been? I probably had gotten lucky the other direction previously.</v>
+
+00:19:57.570 --> 00:19:59.360
+<v Mark Rosewater>What format was that was Dallas?</v>
+
+00:20:00.010 --> 00:20:04.180
+<v Brian Hacker>That was. It was basically a type 2 constructed I guess.</v>
+
+00:20:04.680 --> 00:20:06.290
+<v Mark Rosewater>Tattoo stand but would not call standards.</v>
+
+00:20:06.300 --> 00:20:08.570
+<v Brian Hacker>Standard. OK, yeah, I'm so out of it I.</v>
+
+00:20:08.580 --> 00:20:34.270
+<v Mark Rosewater>Don't even know. Well, yeah, back in the days for the the the audience magic used to be just have one format which was play all the cards. And then we introduced the format which was just the last two years worth of cards. And at the time we called it type 1 and type 2. We were, we were very good at naming back in the day. And so type 2 is what we now call standard and type 1 is what we now call vintage. But so some of the old timers will if someone say type one or type 2,</v>
+
+00:20:34.420 --> 00:20:39.090
+<v Mark Rosewater>that's what referring to. And then type 1.5 was extended it was called for a little while</v>
+
+00:20:39.820 --> 00:20:46.730
+<v Mark Rosewater>and extended to format we're not that doesn't isn't played anymore. So a lot of history lessons today. So, OK, so you do well in Dallas,</v>
+
+00:20:48.520 --> 00:20:52.110
+<v Mark Rosewater>so I'm gonna talk a little bit about the formation of a team. You had a team.</v>
+
+00:20:52.220 --> 00:20:53.030
+<v Brian Hacker>I did have a team.</v>
+
+00:20:53.040 --> 00:21:07.320
+<v Mark Rosewater>Yeah. So let me set it up and you explain your team. So back in the day, one of the things that happened is different pros would gather together and they would sort of form a team. And so you were well known for your team. So let's talk about the creation of your team.</v>
+
+00:21:07.690 --> 00:21:19.530
+<v Brian Hacker>Sure. So yeah, basically it was it was it was actually when I was in Dallas, like I didn't know like that many people, even though I've been a few pro tours and stuff, I didn't really know that many people. And so</v>
+
+00:21:19.600 --> 00:21:49.740
+<v Brian Hacker>when I saw truck Billy and John, you like just wait like the night before, I there just like friendly faces and we just were like, hey, you know, let's talk tech and what we're, you know, thinking of playing and we just started playing. And it was like the first time that I had actually had other pros that I thought were at a high level and I was and you know, it was like just playing with them towards an event rather than, you know, playing just a regular event. It was like actual practice for an event, weirdly.</v>
+
+00:21:49.860 --> 00:21:51.410
+<v Brian Hacker>And so</v>
+
+00:21:53.180 --> 00:21:56.490
+<v Brian Hacker>that day, like we, I don't know, it was like</v>
+
+00:21:57.200 --> 00:22:27.440
+<v Brian Hacker>they were probably feeling the same way. I was just like, ohh, you know, us at least, at least, you know, I might compete against you on the weekend every time, but now we're competing against everyone else. So let's band together kind of thing. And so, and we also had a bit of a chip on her shoulder because at that time there was like a team called PCL, so specific Coast legends, which was like the first, the first team that had, you know, Mark Challis and Mark Justice and these guys. And we were like we and we kind of thought of ourselves as like we played those guys because they were they were all from,</v>
+
+00:22:27.540 --> 00:22:54.520
+<v Brian Hacker>you know, except from our justice, But yeah, they're all from Southern California. And we, we felt like we were better than they were. And so we were kind of like we had a little bit of children are sort of like, hey, man, let's form a team This the three of us. And and, and we ended up grabbing Jason Zilla and we're gonna be like, you know, we'll we'll have our own flair to it. And that kind of, and I say the name of the team or is that is that kosher on this podcast or or should I go by the second team name?</v>
+
+00:22:54.530 --> 00:22:55.950
+<v Mark Rosewater>How would the second team name?</v>
+
+00:22:56.390 --> 00:22:57.470
+<v Brian Hacker>OK, the second team,</v>
+
+00:22:57.560 --> 00:23:27.530
+<v Brian Hacker>it was DKA. And for those of you out there who remember our first name, yeah, you'll know why it's it's abbreviated there. And so so, yeah, so our our team basically. And it came out, I think from the tournament reports that like Truck and I would write that we had a kind of different take on what was interesting about the game and what was interesting about the Pro Tour. Then I think a lot of people were thinking at that time. And so</v>
+
+00:23:27.640 --> 00:23:30.120
+<v Brian Hacker>at the time there was, there was a very like,</v>
+
+00:23:31.010 --> 00:23:55.750
+<v Brian Hacker>let's talk about just the games that we played. And, and in these turn reports, to me, they always read as like super boring. They were like so boring because it was, it was just how how interesting is it to read, you know, a very narrow recap of the game? Well, I, I played, you know, these two white Knights and then the guy, you know, played, you know, necropotence and I was like, oh God, you know, I just can't read this. And So what I thought was interesting was that</v>
+
+00:23:57.210 --> 00:24:00.710
+<v Brian Hacker>there was a whole other life to it of</v>
+
+00:24:01.740 --> 00:24:12.950
+<v Brian Hacker>the, the, the, the personalities and what you do afterwards or before and the stories of camaraderie that you had with your friends. And especially like as a young man, that's kind of, I feel like it's kind of a big thing and</v>
+
+00:24:13.700 --> 00:24:34.140
+<v Brian Hacker>to have those friendships and be doing those, you know, And when I would write about it, it kind of got a little bit of popular response, I guess, because like it was tapping into something people aren't tapping into at that time and weren't talking about as much, which wasn't the game itself, but everything around the game, like the, the, the, the fun times that you have with your friends and all that stuff. And so,</v>
+
+00:24:35.710 --> 00:24:38.680
+<v Brian Hacker>and and also with that was</v>
+
+00:24:40.630 --> 00:24:41.560
+<v Brian Hacker>can't like</v>
+
+00:24:42.960 --> 00:25:12.670
+<v Brian Hacker>truck at that time thought magic was kind of like he he he sort of loved it and loved playing it, loved the game, but he also thought it was like this very like nerdy activity. And so he had a little bit of like kind of like, I don't know if self loathing the right word or whatever, but he just thought like, oh, this is nerdy niche activity. You know, a part of them wanted to always be I want to be in the club, you know, hitting on girls and and and and and having a good time. But there's part of him was also like,</v>
+
+00:25:12.770 --> 00:25:25.900
+<v Brian Hacker>you know, I, I'm drawn to this other thing and I can't. I don't really, I think it's, it's maybe a little too nerdy for what I should be doing for me. I thought like there isn't there isn't an inherently anything nerdy about it. It was like to me, I kind of thought,</v>
+
+00:25:26.900 --> 00:25:56.650
+<v Brian Hacker>I thought there was like a bit of a of a war for the soul of magic at that time, because it was so new and the pro tour was even newer that what it was like, what was this thing like, what, what were we doing? Was it going to be something like like this sort of nerdy kind of niche activity that people thought of more like DND? Or was it going to be this other thing that was like maybe a little more glamour to it or sexiness where hey, you're going in you're visiting these exotic cities and, and traveling and seeing all your friends and that kind of thing. And so for me,</v>
+
+00:25:56.850 --> 00:26:26.800
+<v Brian Hacker>I partially, I think my, my writing and stuff was about my turn. Reports were about trying to show that side and trying to push it towards what I thought magic could be, which was like, more like looking at it almost as like a lifestyle of like, you know, you're playing this game. You might, you know, if you're a high level, you might win some money from the pro church is great. And also you, you have this great camaraderie and friendship with, with, you know, your friends and stuff. And and so,</v>
+
+00:26:26.900 --> 00:26:32.340
+<v Brian Hacker>so my efforts there to write articles were in a sense like trying to do should to show that side of it.</v>
+
+00:26:33.430 --> 00:26:41.340
+<v Brian Hacker>And so that led to things like like when we got to be on MTV and and stuff like that, like something that would just probably never happen now, you know?</v>
+
+00:26:41.350 --> 00:26:44.660
+<v Mark Rosewater>The beach have talked talked about being on the beach house. This is great.</v>
+
+00:26:46.150 --> 00:26:52.350
+<v Brian Hacker>So this is actually one of the more surreal things of my entire life was so I there have been a</v>
+
+00:26:53.210 --> 00:27:23.230
+<v Brian Hacker>there had been a invite for me to go to the TV channels. We have three other Magic players and do these skits and other Magic players were like very famous of time, like like Hammer, Mark Justice and Mike Long. And when we went like I was at least from Southern California. So I knew I kind of and I also dressed a little bit, I don't know, more more like stylishly or whatever. And but like Mark Justice and like long and Hammer like from colder weather places. And so they all came in like black jeans and black T-shirts</v>
+
+00:27:23.300 --> 00:27:53.460
+<v Brian Hacker>and, and kind of weren't really addressed the TV shows. There were more like dressed for a tournament. But, but it was funny where we, so we go to this MTV beach house, we're shooting these skits. And of course, the first thing was we had to figure out in the skits like who won, who would win these games? Because in these mock games, they, they had written up were, were a like very unrealistic. But also they, they had like me winning two games and Mike winning 9 or something. And Mike is no, no, we all have to each win one game. It has to be fair, this kind of thing.</v>
+
+00:27:53.820 --> 00:28:05.090
+<v Brian Hacker>So, so then we, we we filmed these sort of skits and, and then it led to 22 quick story I'll tell, which was like why it was the most surreal thing in my entire life was</v>
+
+00:28:07.750 --> 00:28:33.040
+<v Brian Hacker>the, the conversation I actually had with the producer because I was very curious, like, how did this happen? Like, because this is to me was like, this was where I should be going. We should be on MTV. We should, it should be cool. Like. And so I and I, and she told me that this story that it still strikes me as something that's like isn't true, but like, this is what she told me. And, and it blew my mind was she said that the,</v>
+
+00:28:34.270 --> 00:28:34.700
+<v Brian Hacker>that</v>
+
+00:28:35.560 --> 00:29:05.510
+<v Brian Hacker>her brother read my tournament reports and thought they were funny and like he and he played magic. So he's, he told her as a producer at MTV, Hey, you should check this out. This guy is actually pretty funny. And you, you could, you know, maybe do something with it. So she wrote the turn with reports, thought we were funny. And actually originally, I guess had it wanted to invite just DLA as the four people. So Jason, Seela and John, you and I guess like Wizards, you, you, you, you, you, you, you guys over there. Stop this</v>
+
+00:29:05.580 --> 00:29:35.700
+<v Brian Hacker>definitely no, no, no, we're not listening. We're not letting before them be the base of that. It's unfortunate for you guys dad decision, but you know you guys can't about 100% and instead you replaced it with just me and three other people. But this was like so surreal to me when she told me that like I was the impetus for this and I and and like and I was like just dumbfounded because it was like to me, it was like that anyone anyone liked my turn reports beyond the like, you know, 10 or 20 people I was writing for. It was crazy and that and that actually got us invited to do</v>
+
+00:29:35.770 --> 00:29:41.830
+<v Brian Hacker>this thing was kind of crazy. And you can watch, if you haven't heard of these or seniors before, you can see some pretty embarrassing skits.</v>
+
+00:29:41.840 --> 00:29:43.750
+<v Mark Rosewater>Yeah, they're on YouTube, I believe. Yeah.</v>
+
+00:29:43.840 --> 00:29:55.680
+<v Brian Hacker>Yeah, yeah. And then the second quick story was they edited it like very fast and that I think it was the next evening, I was out of bar and there was a guy who</v>
+
+00:29:56.320 --> 00:30:25.740
+<v Brian Hacker>like I see him looking a bit like behind me. And then he he like goes, Hey, man, is that you? And I went what? And I like, it's kind of a strange question to hear. Is that you? What does that mean? Does that mean by turn around? There's a TV like right over my head and it was the skit and the volume was like turned off because it was at a bar. But I could see like this, you know, action happening with like, I think it was me and hammer playing. And I was like, it was just very bizarre thing because you don't ever think like I'm actually going to be on television or something like that. And so that was very cool, very fun experience.</v>
+
+00:30:26.260 --> 00:30:56.680
+<v Mark Rosewater>OK, before we wrap up, because I'm almost at my desk, there's one story that I wanted to tell that is a is a story that it means a lot to me. This is one of my favorite stories from back in the pro tour that has to do with me and you. I don't know if you remember this or not. We'll see. So one of the things that's interesting is I would see the cards ahead of time because I was making the cards and sometimes I would go to a pro when the card first came out and I go, what do you think of it? And normally if something I thought was up there alley, like you were known for being very aggressive, especially limited.</v>
+
+00:30:56.770 --> 00:30:59.210
+<v Mark Rosewater>And I showed you the card goblin bombardment</v>
+
+00:31:00.130 --> 00:31:15.970
+<v Mark Rosewater>and your first take on it was you didn't think it was any good. And I played a game like let's play limited game and I'll I'll count how much damage I do with my command bombardment. And in one game I did 13 damage to you. And then you said, OK, you're right. I think this is better than I thought.</v>
+
+00:31:17.690 --> 00:31:19.960
+<v Brian Hacker>Yeah, I I don't remember that well.</v>
+
+00:31:21.130 --> 00:31:26.600
+<v Mark Rosewater>I mean, The thing is so funny. Is that such your kind of card and it's such so, yeah, yeah. But.</v>
+
+00:31:26.670 --> 00:31:42.380
+<v Brian Hacker>You know, that's funny though. Yeah, I don't. I don't remember at all. I do believe it though, because a lot of times, like I remembered some invitations. I don't know if you guys do these anymore, but Invitational like All Star games, yeah, you would get to play like some cards that we were before they came out and.</v>
+
+00:31:42.390 --> 00:31:43.600
+<v Mark Rosewater>I would make them up.</v>
+
+00:31:44.070 --> 00:31:46.560
+<v Brian Hacker>Or yeah, or they're made-up ones. And</v>
+
+00:31:47.700 --> 00:31:55.170
+<v Brian Hacker>I remember that even, you know, this is like the basically, you know, 16 of the best, you know, probably 30 players in the world. Yeah. And</v>
+
+00:31:56.900 --> 00:32:12.070
+<v Brian Hacker>there would often be very large disagreements that would get resolved over the board, like very clearly if one person's favor or the other, because, you know, it was like, ohh, those cards really bad was really good or vice versa. And so sometimes it's hard to tell him. So you play. It's definitely true.</v>
+
+00:32:12.140 --> 00:32:26.810
+<v Mark Rosewater>Yeah. One of the things for just a little background on this is in the invitationals, I used to often either make brand new cards or I take existing cards. They would change their cost or something about them. And they're part of it was I was trying to test them. And like you, you don't know this already.</v>
+
+00:32:26.920 --> 00:32:46.820
+<v Mark Rosewater>OK, what's your thoughts on this? And some of the pros were very, very good at that. And some of the pros were not good at it because some of the pros were very intuitive and some were more like I practice a lot. And so the ones that were intuitive tended to quicker figure out what was good. And the ones that needed to practice a lot were a little slow, right? Because I was the first time they had a chance to play with them.</v>
+
+00:32:46.860 --> 00:32:56.840
+<v Brian Hacker>So, yeah, another is definitely a difference and I would assume it's probably true even till now about people that can kind of figure things out over the board versus</v>
+
+00:32:56.930 --> 00:32:58.930
+<v Brian Hacker>like people that would</v>
+
+00:32:59.690 --> 00:33:27.620
+<v Brian Hacker>they could just drill themselves over and over and over again. Like like definitely truck was the type that was like very like he could intuit it. John was the person that would have to like get it drilled into him. But once it was drilled into me was like scary how good he was. And so like, and it was a big thing like back then, like, like someone like Erik Lauer versus Randy Bueller, where like, you know, Randy would play at a better level if he knew the cards, but if you didn't know the cards back then, you'd play the worst level, you know, compared to Erik Lauer, you know, his teammates.</v>
+
+00:33:27.670 --> 00:33:28.050
+<v Mark Rosewater>Yeah,</v>
+
+00:33:28.920 --> 00:33:32.830
+<v Mark Rosewater>yeah, it's actually, it's funny. Randy played at one of the invitationals and</v>
+
+00:33:33.490 --> 00:33:46.420
+<v Mark Rosewater>like Randy was well known for the way he got good is he would study something and that when you threw brand new things that he had no chance with, it would take him a little while, you know, And he struggled a little bit with that because it didn't play to his strengths as a player.</v>
+
+00:33:46.650 --> 00:33:47.580
+<v Brian Hacker>Yeah, for sure.</v>
+
+00:33:47.770 --> 00:33:49.210
+<v Mark Rosewater>Which Invitational did you go to?</v>
+
+00:33:49.930 --> 00:33:51.350
+<v Brian Hacker>I went to a couple actually.</v>
+
+00:33:51.360 --> 00:33:52.060
+<v Mark Rosewater>OK.</v>
+
+00:33:52.570 --> 00:33:55.020
+<v Brian Hacker>I went to the first one was actually Brazil.</v>
+
+00:33:55.070 --> 00:33:55.800
+<v Mark Rosewater>And really?</v>
+
+00:33:56.330 --> 00:33:59.920
+<v Brian Hacker>Funny one where a quick story with that like so</v>
+
+00:34:01.150 --> 00:34:19.280
+<v Brian Hacker>Jason Zilla was supposed to be to my teammate and he was going to be my birthday, you know, at the event. And then he ended up like having an issue with his family and couldn't go. And so they I guess there was very little hotel space. And so they actually said, OK, well, this guy Skaff Elias is going to be staying with you. I didn't. I didn't know who scoliosis was and.</v>
+
+00:34:19.590 --> 00:34:21.660
+<v Mark Rosewater>I interviewed a few weeks ago, so.</v>
+
+00:34:21.750 --> 00:34:30.640
+<v Brian Hacker>Yeah, and and then scaff like it was funny because I knew all these sort of sordid stories about</v>
+
+00:34:31.100 --> 00:34:50.530
+<v Brian Hacker>the players that he didn't know about and he knew all the sort of behind the scenes stories of Wizards of the Coast people. And so literally we had just met. And that night, I think I got like an hour or two of sleep because we were up till like, you know, 6:00 in the morning, just literally telling stories back and forth about all these people that we kind of knew a little bit about that we didn't get to know this sort of behind the scenes stuff.</v>
+
+00:34:50.540 --> 00:34:53.030
+<v Mark Rosewater>So yeah, it's a cool guy. So</v>
+
+00:34:54.380 --> 00:35:02.690
+<v Mark Rosewater>anyway, I noticed that I'm I'm arriving at my desk so we need to wrap up. Any final thoughts before I I, I get to my get to work?</v>
+
+00:35:04.020 --> 00:35:10.150
+<v Brian Hacker>No, it was fun. It was fun. There's so much to talk about. This old game stuff could go on for quite a while, But no, it was fun to be on. Thanks for having.</v>
+
+00:35:10.160 --> 00:35:20.080
+<v Mark Rosewater>Me. So anyway, guys, I'm at my desk, so we all know that means means the end of my end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So I want to thank you, Brian, for being on the show.</v>
+
+00:35:21.180 --> 00:35:22.270
+<v Brian Hacker>Thanks for having me, Mark.</v>
+
+00:35:22.320 --> 00:35:25.140
+<v Mark Rosewater>And guys, I will see you all next time. Bye bye.</v>

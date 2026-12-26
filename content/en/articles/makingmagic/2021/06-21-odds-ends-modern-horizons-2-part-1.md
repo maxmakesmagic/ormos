@@ -207,13 +207,11 @@ Until then, may you enjoy the fun chaos that is *Modern Horizons 2*.
 
 ##### #843: Tempest Story, Part 1
 
-##### #843: Tempest Story, Part 1
-
 30:13
 
 This podcast is part one of a two-part series where I sit down with Michael Ryan to talk about creating the story for *Tempest* and integrating it with the set.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork843_tmpstorypart1_237dhwwe.mp3)
+[Listen and read the transcript](/podcasts/b5f298ae59a6207ce5ca84d126632e879c2ac1a754ab201f3e4d32048d535886) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork843_tmpstorypart1_237dhwwe.mp3)
 
   
 
@@ -221,14 +219,12 @@ This podcast is part one of a two-part series where I sit down with Michael Ryan
 
 ##### #844: Tempest Story, Part 2
 
-##### #844: Tempest Story, Part 2
-
 33:44
 
 This podcast is part two of a two-part series where I sit down with Michael Ryan to talk about creating the story for *Tempest* and integrating it with the set.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork844_tmpstorypart2_3nYeh237.mp3)
+[Listen and read the transcript](/podcasts/69de9f13ebd985cedb10c688f1dde0d9fc02bcfd3b15b5c6906d4ffb6215caf1) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork844_tmpstorypart2_3nYeh237.mp3)
 
-*   [**Episode 842**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork842_pwspart2_Jwu48HFd.mp3) Planeswalkers, Part 2
-*   [**Episode 841**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork841_shmwithsean_3jFHweye.mp3) Shadowmoor with Sean Fletcher
-*   [**Episode 840**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork840_pwspt1_sjwehFYE.mp3) Planeswalkers, Part 1
+*   [**Episode 842**](/podcasts/845cc12c951cb81f304b827d1c383e31974bd44a384b3ef87e518be20cc5e096) Planeswalkers, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork842_pwspart2_Jwu48HFd.mp3)
+*   [**Episode 841**](/podcasts/0b1e89ddc8061f6b4bdba78ad1b4ce0f6cd669ebadbd6fa00dd51fdebe4551cc) Shadowmoor with Sean Fletcher · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork841_shmwithsean_3jFHweye.mp3)
+*   [**Episode 840**](/podcasts/dce99bd6b140c1d13632f5775c28d8efef64666a5507f3b2281ea63b3bdc06c3) Planeswalkers, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork840_pwspt1_sjwehFYE.mp3)

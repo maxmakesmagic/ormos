@@ -1,0 +1,403 @@
+WEBVTT
+
+00:00:01.050 --> 00:00:30.890
+<v Mark Rosewater>I'm pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK, so I have another interactive podcast for you. So there's been a lot of fun with some of the trivial ones. So this podcast is called Did it start in Alpha? So I'm going to talk about different aspects of the game and the question is, did it start at alpha? So I will name it to you and then you have to figure out whether or not it started an elf or not. I will then tell you whether or not it's</v>
+
+00:00:30.960 --> 00:00:36.320
+<v Mark Rosewater>started an alpha, and then I will I'll give you extra information just because that's what I do.</v>
+
+00:00:37.000 --> 00:00:41.090
+<v Mark Rosewater>OK, so we'll start with the five colors of Magic.</v>
+
+00:00:41.770 --> 00:00:45.060
+<v Mark Rosewater>Did the five colors of Magic start in alpha?</v>
+
+00:00:45.870 --> 00:01:17.180
+<v Mark Rosewater>And the answer is yes, they did. Now, here's a more interesting question. Did the five colors of magic, were they ever more than five colors? Obviously when the game released in alpha was five colors. But before the game released, when it was in play testing ahead of time, were there more than five colors? And the answer is no, there were not. So the story goes, Richard Garfield and his friend Mike Davis traveled to, I guess they traveled to Portland actually now that I know the story a little better</v>
+
+00:01:17.430 --> 00:01:46.970
+<v Mark Rosewater>to pitch to Peter Adkison, who was the CEO of Wizards at the time, they're game Robo Rally, but it had too many component parts. So Peter said to Richard what he could make was something that was on cards because he could print cards. Richard had the idea of a trading card game and what he did is he took an existing game he had that he called 5 colors and he adapted it from a more traditional card game into a trading card game.</v>
+
+00:01:47.270 --> 00:02:17.450
+<v Mark Rosewater>Go from the best I understand the five colors were the five colors, you know is Magic. So from the very beginning of him sort of making Magic, I believe it was 5 caller. I know it was 5 colors. I believe it was those five colors. So I don't think the colors ever change. I think from the very beginning, it's possible early, early on when he was making five colors before Magic everything, maybe he experimented with different colors. But as far As for Magic's whole life, including the very beginning,</v>
+
+00:02:17.560 --> 00:02:19.270
+<v Mark Rosewater>those were the five colors that it used.</v>
+
+00:02:20.350 --> 00:02:25.110
+<v Mark Rosewater>OK, next the mana symbols. Do the mana symbols go all the way back to alpha?</v>
+
+00:02:25.900 --> 00:02:56.170
+<v Mark Rosewater>And this one is yes, with a little* All five men, the symbols showed up in alpha, but one of them had has been changed since alpha. In fact it got changed right before Ice Age, so back in 94. So one of the symbols and just got cleaned up. It didn't, it still was what it was. Which man? The symbol of the five actually changed a little tiny bit since alpha. And the answer is the white man, a symbol. So it always was the son, just they cleaned it up</v>
+
+00:02:56.250 --> 00:03:26.580
+<v Mark Rosewater>changed a little bit. So the man, the thimbles were made by Chris Rush and yes, Premier Force. Yes, there was the original art director and Chris did a lot of the initial graphic design. And so the symbols were always symbols. The manual symbols go all the way to the beginning of the game. But like I said, we they cleaned up the white man symbol. OK. The mana cost is, we know it. The idea that it's generic mana cost than colored mana cost,</v>
+
+00:03:26.770 --> 00:03:29.530
+<v Mark Rosewater>was that always the way that it's been written?</v>
+
+00:03:30.950 --> 00:03:50.560
+<v Mark Rosewater>Yes, since alpha, but no, not all the time since the game has been made. So yes, it wasn't alpha. So she said yes for alpha. That's correct, but in play testing prior to alpha, the mana cost was actually written differently. OK so let's take the prodigal sorcerer. So prodigal sorcerer costs two generic mana and 1 blue mana in</v>
+
+00:03:52.040 --> 00:04:22.150
+<v Mark Rosewater>like pre play testing and when they were before the game came out the way the mana symbols or sorry the mana cost originally worked was there would be a number. So let's say prodigal sorcerer it would say 3 and then would say a blue. And what that meant was this costs three mano, one of which must be blue. So for example Craw worm which costs 4 green green would have said 6 green green. It must cost 6 mana total, two of which had to be green.</v>
+
+00:04:22.780 --> 00:04:53.770
+<v Mark Rosewater>What they found was it was a little confusing because it kind of double counted things and so they realized it was easier if they just told you how much generic manner and how much colored mana. Now another interesting thing is I think if we had to do it all over again, we would put the color man the 1st and the generic man a second. It is how most people talk about it. I spent a lot of time trying to get people to talk about mana cost in the order that we write them, and they just don't want to. Which tells me that intuitively,</v>
+
+00:04:53.850 --> 00:04:56.700
+<v Mark Rosewater>because the coward man is more important, it wants to come first.</v>
+
+00:04:58.000 --> 00:05:17.070
+<v Mark Rosewater>And really the issue there is that I think because the way he wrote it originally when he changed it, because originally was colored man, meaning all of the mana. So I think when he changed it like that's why the generic manner comes first, just because of the nature of how it used to be written. But anyway, if we had to do it again, I think we would do the colored mana first.</v>
+
+00:05:17.920 --> 00:05:21.260
+<v Mark Rosewater>OK, the font in the name</v>
+
+00:05:22.450 --> 00:05:24.960
+<v Mark Rosewater>of the cards does that go back to alpha?</v>
+
+00:05:25.970 --> 00:05:38.330
+<v Mark Rosewater>It does not. The current font we use in names is called Bellerin, named after Jace Beleren and Jace Beleren didn't show up till Laura win. So that should be a clue that this doesn't go back to alpha.</v>
+
+00:05:39.780 --> 00:05:57.420
+<v Mark Rosewater>Believe the original font was called Medieval Gowdy. I think it's what it was called. It was hard to read. And so we actually commissioned, we, we, we made our own alphabet to make something that's a little more magically, which is why it's called Blair. And we made it, but that did not exist until</v>
+
+00:05:59.180 --> 00:06:01.110
+<v Mark Rosewater>I'm sure when it started about 10 years ago.</v>
+
+00:06:02.490 --> 00:06:19.210
+<v Mark Rosewater>Well, actually what happened is we redid well, a couple of things. We, we redid the in 8th edition. Well, sorry, I'm jumping ahead. I will explain this later on cause I don't wanna give away some future stuff. OK, The frame is the frame the same as the game back in alpha?</v>
+
+00:06:20.050 --> 00:06:48.340
+<v Mark Rosewater>It is not. The frame has been through numerous changes. The first big change was during 8th edition, what we refer to as the 8th edition frame. And then in Magic 2015 we changed again. The 8th edition frame was the biggest change. If you know old Magic, it's where we may we change across how that we change the whole frame itself. If you go back to alpha, the color</v>
+
+00:06:48.410 --> 00:06:51.850
+<v Mark Rosewater>they used to have text boxes that were</v>
+
+00:06:52.990 --> 00:07:17.800
+<v Mark Rosewater>the the green one was wood, the red one I think was meat, the white one with lace, black one with some sort of bubbling thing, and blue was water I believe. But anyway, we revamped in 8th edition, changed the frame, change the backgrounds and redid like the size of the art box and redid the lines the text goes on. It used to be, for example,</v>
+
+00:07:19.540 --> 00:07:22.530
+<v Mark Rosewater>create Edition that the words were written in white</v>
+
+00:07:23.730 --> 00:07:54.460
+<v Mark Rosewater>and now we write them in black. Against the lighter background. There's now bars. I mean, there were rough, there were similar spots, but the the positioning is similar. Where things lie hasn't fundamentally changed the names, the upper left hand corner, the Manna classes, upper right hand corner. I mean the, the, the orientation of stuff, but the size of things and what it looked like has changed over over the years. The Magic 2015 changed. The biggest thing about that was it added the black bar,</v>
+
+00:07:54.530 --> 00:08:00.490
+<v Mark Rosewater>the bottom that has the information, the written information and it also we added the</v>
+
+00:08:01.120 --> 00:08:05.990
+<v Mark Rosewater>the security stamp for rare and mythic rares that that got added during March 2015 change.</v>
+
+00:08:07.720 --> 00:08:34.370
+<v Mark Rosewater>OK the card types so magic is Stephen card types. Do those go back to alpha? And the answer is no. Well the answer is 6 of them do, one of them does not. So what is the what is the car type that does not go back to Alpha? And the answer is planeswalker. So land, creature, artifact, enchantment, instant, and sorcery all go back to Alpha.</v>
+
+00:08:35.880 --> 00:08:39.510
+<v Mark Rosewater>Alpha did have 7 card types, one of which went away.</v>
+
+00:08:40.700 --> 00:08:48.970
+<v Mark Rosewater>OK So what? What was the card type that? I mean Planeswalker didn't exist till Laura when we hinted at it in Future Sight but it didn't exist to lower win.</v>
+
+00:08:50.500 --> 00:09:18.690
+<v Mark Rosewater>What was the 7th car type when the game began? And that was interrupt. So interrupt before 6 edition rule changes. The stack did not exist. And the way the early rules worked was you could respond to instances with other instance but you couldn't respond to an interrupt with an instant. You could only find interrupts with interrupts, and counterspells usually were interrupts, so it allowed you to counter something without them being able to play other spells in response other than other counterspells.</v>
+
+00:09:19.800 --> 00:09:20.490
+<v Mark Rosewater>Um,</v>
+
+00:09:21.350 --> 00:09:24.840
+<v Mark Rosewater>yeah, so the interop went away with the 6th edition rules.</v>
+
+00:09:26.290 --> 00:09:56.240
+<v Mark Rosewater>OK, power and toughness. Does power and toughness go all the way back to alpha written on the card? And the answer is it does, yes. Power toughness goes all the way back. We've definitely messed around a lot with how we show it and how we represent variables and stuff that has changed over the time. But the actual just having power toughness, that goes all the way back. OK, so let's get into some into the text box. Now I'm going to talk about some Evergreen abilities.</v>
+
+00:09:56.330 --> 00:10:07.760
+<v Mark Rosewater>Can you tell me whether so this is a 2 parter. I will say the ability and you have to say whether the keyword goes back to alpha and whether the ability goes back to alpha. OK, we'll start with flying.</v>
+
+00:10:08.530 --> 00:10:19.360
+<v Mark Rosewater>Does the keyboard go back to alpha? Does the ability to go back to alpha? So yes, the keyboard goes back to alpha, which inherently means, of course, the ability went back to alpha. Yes, flying was in Alpha.</v>
+
+00:10:20.060 --> 00:10:50.230
+<v Mark Rosewater>OK, life link does life link, that's the keyword, go back to Alpha and does the ability to go back to Alpha. And the answer is no and no. So the first thing that had a life link likability was the article El Hajj in Arabian Nights, which was the first expansion. So it goes back quite a ways if the black card by the way, interestingly. And then in Legends there's a car called Spirit Link, which is kind of what got this ability</v>
+
+00:10:50.350 --> 00:10:54.650
+<v Mark Rosewater>popular. Now Spirit Link is not 100% Life Link, it's a little bit different.</v>
+
+00:10:55.940 --> 00:11:07.000
+<v Mark Rosewater>For example, if you put spirit link on your opponents creature, you gained the life, they didn't gain the life. Or if I put lifelink on my opponents creature, they would gain the life. But it was similar in the sense that it turned damage into life,</v>
+
+00:11:08.840 --> 00:11:36.370
+<v Mark Rosewater>but that ability did not exist until I think Future Sight premiered premiered that. OK, Vigilance. Does the keyboard go back to Alpha? Does the ability to go back to Alpha? OK, so no, the keyword does not go back to Alpha. I think the keyword started in Champions become Agawa. I think the ability though, does go back to Alpha. Sarah Angel, which was an alpha had had basically written out the ability Vigilance</v>
+
+00:11:37.840 --> 00:12:08.630
+<v Mark Rosewater>and for a long time we just called it the Sara ability because it was on Sarah Angel. OK death touch. Does death touch go back to alpha? Well does the keyboard go back to alpha? Does the ability to go back to alpha? OK so no, the keyword does not go back to alpha. It premiered in Future Sight same time that Lifelink did. Does the ability to go back to alpha? I would say yes. Technically, technically doesn't, but there was Cockatrice and Thicket Basilisk which if you blocked it, it would kill the creature.</v>
+
+00:12:08.740 --> 00:12:25.920
+<v Mark Rosewater>So it didn't deal. It didn't kill things based on doing damage, which is what death touch does. But it was the precursor to it. It definitely was the idea of you getting a fight with me and you die. It was the the the general premise. So I I would say yes with an Astrid the ability, but the keyword did not.</v>
+
+00:12:26.920 --> 00:12:56.770
+<v Mark Rosewater>OK, first strike. Does first strike the keyword and the ability? Yes, The keyword, obviously yes. The ability first strike was in alpha. There were I think it was mostly in white though. There was 1 rare green card that had first strike and black Knights. It was also black. It was in white and black originally. Now it's a white or red building, but OK, double strike. Does double strike go back to alpha? First off, the name and the ability? No</v>
+
+00:12:56.850 --> 00:13:26.160
+<v Mark Rosewater>and no. So double strike came about when the very first you make the card, Mr. Babycakes Forgotten Ancient. What's his actual name? Mr. Baby Cakes was his design name. When we asked people to submit abilities for it, one of the abilities submitted was Double Strike. It might have even been called Double strike. And the problem was it was a green card and green doesn't really do first strike, so it didn't make sense into double Strike. But we really liked the ability and so we added it in.</v>
+
+00:13:26.990 --> 00:13:43.310
+<v Mark Rosewater>I think at first appeared, I wanna say Legion. That's a guess though. But I think it was Legion. Legion, not Legends, by the way, Legions, which is the the middle set in the Onslaught block. OK, next haste,</v>
+
+00:13:43.980 --> 00:13:55.550
+<v Mark Rosewater>does the keyboard go back to alpha and does the ability to go back to alpha? No and yes. So the I don't remember when we first keyword it.</v>
+
+00:13:57.110 --> 00:14:10.650
+<v Mark Rosewater>It was in some false that I think I remember where keyboard haste haste was not keyworded. Fact R&amp;D for a while in internally we called it solarity, which was a term from a vampire, the eternal struggle, I think, which is just super fast.</v>
+
+00:14:12.320 --> 00:14:31.470
+<v Mark Rosewater>So the ability was in Alpha, interestingly, but not on a red card. It was on nether shadow, which is a creature that came back from the graveyard and you could attack with it right when it came back from the graveyard. So hey, did exist as a concept in Alpha, although later would go on to be a core red thing. That was not true in Alpha. Okay, menace</v>
+
+00:14:32.270 --> 00:14:47.520
+<v Mark Rosewater>I did the ability exist? Did the what? Did that keyboard exist? Did the ability exist? No and no. So men's first showed up in Fallen Empires on the card called Goblin War Drums. So it was first in red</v>
+
+00:14:48.800 --> 00:14:57.280
+<v Mark Rosewater>and the ability did not show up until relatively recently until a couple of years ago. It's one of the newer editions to Evergreen.</v>
+
+00:14:58.150 --> 00:15:11.880
+<v Mark Rosewater>Okay, trample. Did the keyboard go back to alpha and did the ability to go back to alpha? And the answer there is yes and yes. Trample was one of the keywords in original alpha. It has gone through a bunch of</v>
+
+00:15:12.590 --> 00:15:29.040
+<v Mark Rosewater>rule changes over the years. Exactly how it works. But yes, trample goes all the way back. OK, how about defender? Does defender go back to alpha and once again the keyword and the ability? So the answer is no and yes. So</v>
+
+00:15:29.790 --> 00:15:55.630
+<v Mark Rosewater>all the walls and alpha wall of stone there a bunch of walls, all the walls of swords, all the walls and alpha had creature type wall. And when the game began, the creature type wall just meant that it couldn't attack. That being criticized wall meant that you essentially had defender. We didn't name it at the time. It just was a quality of walls. And so one of the things that we did was we,</v>
+
+00:15:57.330 --> 00:15:58.170
+<v Mark Rosewater>we,</v>
+
+00:16:00.480 --> 00:16:28.130
+<v Mark Rosewater>we eventually decided that it wasn't a good idea to have creature type support rule text. And the reason we decided that was there were cards that let you change things, change creature types, and we didn't want you to be able to grant defender to things by changing the creature type. So we took that off. And then in order to do that, what we did was we made a creature keyword. And then one for one, all walls have</v>
+
+00:16:29.150 --> 00:16:36.680
+<v Mark Rosewater>defender, but we had to put that on. So we did. We did put that on. So defender itself, the ability does go back to alpha, but the the keyword does not.</v>
+
+00:16:37.400 --> 00:16:39.170
+<v Mark Rosewater>OK, how about reach?</v>
+
+00:16:39.890 --> 00:16:48.940
+<v Mark Rosewater>I just the keyboard go back to alpha. Does the ability to go back to alpha? So no, the keyboard does not. Yes the ability does. So giant Spider, for example, had reached back in alpha.</v>
+
+00:16:50.410 --> 00:17:19.120
+<v Mark Rosewater>The keyword, I think also started in future sight. The funny thing is that reason we keyworded it, I was behind the push in Future Sight to keyword to give names to abilities we use all the time. And the reason that we did reach was the rules manager at the time said, if we name this, it'll make it a lot easier to write text on flying, what flying does, because you just say you can be back by creatures with flying and reach. And so for the rules manager we made reach a keyword.</v>
+
+00:17:20.020 --> 00:17:21.800
+<v Mark Rosewater>OK, how about hex proof?</v>
+
+00:17:22.720 --> 00:17:41.120
+<v Mark Rosewater>Does the keyword go back to alpha and does the name go back to alpha? No and no hexproof. In Future Sight we created what was called Shroud, which was like hexproof, but nobody could target, not even you. People played it wrong. So we eventually shifted Shroud over to Hexproof.</v>
+
+00:17:42.370 --> 00:18:11.980
+<v Mark Rosewater>How about protection? Does the name go back to Alpha? Does the ability to go back to Alpha? And the answer is yes and yes. So the reason, So back in early Magic, protection, I think when we started just protection from colors, we later would do protection from other things. But you go back to Alpha. The only thing in alpha is protection from various colors. It was mostly a white thing, but there were rewards, for example, in Alpha that protection from each of the five colors. So protection from each of the five colors existed all the way back in Alpha.</v>
+
+00:18:12.790 --> 00:18:19.880
+<v Mark Rosewater>OK, how about indestructible, the ability and the keyword And the answer is no and no.</v>
+
+00:18:20.750 --> 00:18:23.040
+<v Mark Rosewater>Distractible first showed up in</v>
+
+00:18:26.230 --> 00:18:37.670
+<v Mark Rosewater>Dark Steel. It was an ability in Darksteel, later became Evergreen, but it was not. And the idea of being indestructible, right? Didn't wasn't a thing until Dark Steel was a set. So</v>
+
+00:18:42.300 --> 00:18:47.650
+<v Mark Rosewater>hold on one second, guys. Safety first here. Somebody's not letting me in, but I got it. OK,</v>
+
+00:18:49.300 --> 00:18:57.970
+<v Mark Rosewater>Next fight, the term fight. Does the term go back to alpha? Does the concept go back to alpha? And the answer is no and no,</v>
+
+00:18:59.220 --> 00:19:10.630
+<v Mark Rosewater>the term does not. The term is, I don't know, 10 years old came in one of the corsets we first. I think it came in one of the courses. The first car that did fighting</v>
+
+00:19:13.140 --> 00:19:15.860
+<v Mark Rosewater>I think was lurker. That's</v>
+
+00:19:16.620 --> 00:19:21.490
+<v Mark Rosewater>see this from Legends of the dark. It was a car called Lurker I think, source card that did any kind of fighting.</v>
+
+00:19:22.930 --> 00:19:24.780
+<v Mark Rosewater>But anyway, no, it doesn't go back to alpha.</v>
+
+00:19:25.510 --> 00:19:41.600
+<v Mark Rosewater>How about dyes? The both the term and the concept The term does not die is actually is relatively recent and the concept yes, there were there were things there were things that cared about things dying in alpha.</v>
+
+00:19:43.090 --> 00:19:48.800
+<v Mark Rosewater>For example like scavenging ghoul you gotta counter when things died for example. That's alpha.</v>
+
+00:19:50.250 --> 00:19:51.670
+<v Mark Rosewater>How about Scrye,</v>
+
+00:19:53.350 --> 00:20:11.330
+<v Mark Rosewater>both the concept and the and the keyword and the ability? No and no. Both showed up for the first time in Fifth Dawn, created by Aaron Forsythe, and it came back a couple of times, came back and Pharaohs and a corset, and then eventually we made it Evergreen.</v>
+
+00:20:12.580 --> 00:20:14.510
+<v Mark Rosewater>OK, how about the battlefield?</v>
+
+00:20:15.740 --> 00:20:34.720
+<v Mark Rosewater>The term and the concept? No to the term, yes to the concept we called. It was called display in play. So when it used to be when so and so comes into play instead of enter the battlefield. So it used to be CIP rather ETB. How about exile</v>
+
+00:20:35.750 --> 00:20:40.030
+<v Mark Rosewater>The concept and the name? So the name, no, The concept, yes,</v>
+
+00:20:41.530 --> 00:20:46.230
+<v Mark Rosewater>source to Plowshares was in alpha and that I think in the beginning we just said removed from the game,</v>
+
+00:20:47.330 --> 00:20:50.190
+<v Mark Rosewater>but because there's ways to interact with it, it's kind of</v>
+
+00:20:50.830 --> 00:21:00.310
+<v Mark Rosewater>Ruth. The game was kind of weird because the ways to interact with things that are exiled. And so it was sort of like removed from the game, but not quite. And so we ended up giving it a term, I think in</v>
+
+00:21:01.290 --> 00:21:03.930
+<v Mark Rosewater>I think the same time we did Battlefield, but we did Exile, which</v>
+
+00:21:04.800 --> 00:21:35.250
+<v Mark Rosewater>I think it's Magic 2015. I think that's a guess though. OK, how about the tap symbol? Does the tap symbol go all the way back to Alpha? And the answer is, well, the tap symbol itself in the concept. So the tap symbol itself. No, the concept, yes. So there were things in alpha that you had to tap, but it just would write out tap to it would just tell you to tap it. Eventually we made a symbol. Originally was at and then we realized we had languages that we translated into where tap</v>
+
+00:21:35.370 --> 00:21:41.780
+<v Mark Rosewater>wasn't a tea. So it then changed to a symbol that had a little card on it, and then eventually it changed to the arrow that we have now.</v>
+
+00:21:42.700 --> 00:22:13.820
+<v Mark Rosewater>How about expansion symbols? Do those go back to alpha? They do not expansion symbols. Well, OK, to be fair, Alpha, the first expansion did have an expansion. So technically did not go back to alpha. That's only alpha wasn't an expansion. So did an expansion symbol. So that's a tricky 1. I did. You said yes, the very first expansion, Arabian Nights did have an expansion symbol originally, by the way, they were instead of having an expansion symbol, they were going to change the back. And if you ever seen it, there was a different like purple</v>
+
+00:22:13.890 --> 00:22:40.000
+<v Mark Rosewater>black for maybe nights. And that that's how they were gonna tell the difference originally was each expansion have its own back. They realized that was a bad idea of a last minute. They changed it. So the solution to tell you that this was from an expansion was to make a symbol. There's a little scimitar on Arabian Nights. OK, how about rarity? Rarity symbols. The the black, silver, gold. And then I know flame color, whatever liquor is. OK, so</v>
+
+00:22:41.810 --> 00:22:45.130
+<v Mark Rosewater>no rarity symbols started in.</v>
+
+00:22:46.230 --> 00:22:48.490
+<v Mark Rosewater>OK, I wanna say</v>
+
+00:22:49.300 --> 00:22:50.810
+<v Mark Rosewater>weather like it's either</v>
+
+00:22:52.360 --> 00:23:04.130
+<v Mark Rosewater>it was weather like it was either Tempest block or Izaga block. I think it was Tempest block, the end of Tempest block. I think it's where our rarity symbol started. OK, how about the four rarities? Do the four rarities start in alpha?</v>
+
+00:23:05.120 --> 00:23:12.720
+<v Mark Rosewater>No, they did not. Three of the rarities did. Common, uncommon and rare did, but mythic Rare did not start Until</v>
+
+00:23:14.970 --> 00:23:18.690
+<v Mark Rosewater>when did it start? Shards with Lara, I want to say I think it's shards of Alara.</v>
+
+00:23:19.720 --> 00:23:36.890
+<v Mark Rosewater>Yeah, I believe it, Sharon. OK. How about collector numbers? The collector number start in alpha. They did not collect. The numbers started in I think the same time that rarity started. I'm thinking in Tempest block. I think by the Light might there's a cycle block, but right around there.</v>
+
+00:23:37.650 --> 00:23:53.300
+<v Mark Rosewater>OK, Did flavor texts exist in alpha? It did. It did. One of the things we used to do with flavor taxes. Sometimes we use real world flavor texts. We've sort of moved away from that. All our flavor texts now is in the world, but we flavor text does go back to alpha. How about legal texts?</v>
+
+00:23:54.000 --> 00:24:06.930
+<v Mark Rosewater>I technically, yes, we have copyright type stuff there, although we've expanded a lot on how we do our legal tax. But yes, technically there's a little bit of legal text. Funny thing on the back of the Magic card, I think it has a trademark on the back.</v>
+
+00:24:08.420 --> 00:24:36.350
+<v Mark Rosewater>Ohk. OK, so the card back, just the card, that's the card back. Go back to alpha. It does it does. So let me explain this story. There's a trademark on the back of a TM trademark, which is like the simplest trademark. We now have a registered trademark, but at the time we made the game, that was what we had. So that's we put on the back of the card and we have since updated it. So you'll see the registered mark on the front of the card for the back of the card, which doesn't change has the the old trademark.</v>
+
+00:24:37.330 --> 00:24:53.920
+<v Mark Rosewater>OK so now we get into go beyond just the elements of a card. Does the idea of a 60 card deck go back to alpha? It does not. Originally the rules of Alpha were you had a 40 card deck,</v>
+
+00:24:54.580 --> 00:24:56.050
+<v Mark Rosewater>not a 60 card deck.</v>
+
+00:24:57.580 --> 00:24:59.450
+<v Mark Rosewater>How about the four of card restriction?</v>
+
+00:25:00.650 --> 00:25:29.520
+<v Mark Rosewater>No original alpha. You could put as many cards as you want in your deck. It's why Plague Rats doesn't say you can have as many as you want, because at the time you could have as many as you want. It would have said that had we had the rules at the time. It was Richard's intent. You could play as many as you want, but the time you made it, you could just do that. So both the 60 card deck construction and the four of instruction came about when the DCI was first formed. Originally the Duelists Convocation International and the DCI</v>
+
+00:25:31.160 --> 00:25:53.150
+<v Mark Rosewater>solidified some stuff. And one of the things that did was it made a OHH. So here's another thing. Does ban restricted? Let's go back to alpha? It does not. It started the same time here. The band relationship started with TCI started. So they made 60 card deck, the norm for constructed, 40 card for limited. Obviously the other formats like commander that have more than 60</v>
+
+00:25:54.500 --> 00:26:00.610
+<v Mark Rosewater>and they made the four overrule for how many you could have a card on the basic land and they made the very first band restricted list.</v>
+
+00:26:02.080 --> 00:26:06.620
+<v Mark Rosewater>How about standard? Does standard go back to alpha? It does not.</v>
+
+00:26:07.390 --> 00:26:11.180
+<v Mark Rosewater>How about limited? How about like sealed? Does it go about to alpha?</v>
+
+00:26:12.000 --> 00:26:42.430
+<v Mark Rosewater>I it was not I would say no in the sense that wizard did not push it all. Yes the people that that made magic the plates afters were playing with limited formats before magic came out. So the idea was there but Wizards did not push it at the time of alpha. It was not really till around Ice Age that Wizards started pushing the concept of of sealed and the idea of draft didn't really happen until the pro tour. Once again people informally did drafts like the playtesters had done some drafts. But as far as Wizards pushing as a thing or us designed,</v>
+
+00:26:42.510 --> 00:27:13.130
+<v Mark Rosewater>the first act designed to be drafted was Mirage for example. So anyway, formats did not exist when Alpha came out. When alpha came out you just could play the card. There was the format of Magic, you could just play all the cards. And then what happened was about a year and a half in, they decided that they would start rotating cards and made 2 formats. 1, which they call type 1, which was kind of the existing format, what we now call vintage. Play whatever you want. And then Type 2 was essentially what we now call Standard,</v>
+
+00:27:13.240 --> 00:27:19.310
+<v Mark Rosewater>which is roughly the last two years what the cards. So Standard started relatively early, I think it started back in</v>
+
+00:27:20.640 --> 00:27:23.950
+<v Mark Rosewater>9495, but it did not start in Alpha.</v>
+
+00:27:25.160 --> 00:27:48.150
+<v Mark Rosewater>OK, 15 card boosters. Does that go back to Alpha? It does. Alpha was a 15 card booster, but small sets used to be 8 card boosters and then eventually we decided they just all Magic product work for 15 card boosters. We've had many exceptions over the years, but now the default is a 15 card booster, but Alpha was a 15 card booster. So that does go back to Alpha.</v>
+
+00:27:48.950 --> 00:27:51.130
+<v Mark Rosewater>OK, how about add cards?</v>
+
+00:27:52.230 --> 00:28:23.020
+<v Mark Rosewater>No, add cards were relatively new. How about token cards? Well, if you listen to my token podcast, you know no token cards. The very first token cards, well the first ones we made showed up in Unglued. There were some external sources that had made stuff that kind of inspired Unglued to do it, but it was not till the ad cards were a thing that we started regularly putting token cards into boosters. We had put token cards into some boxed product before, but as far as putting in boosters, that didn't happen to add cards were a thing.</v>
+
+00:28:23.770 --> 00:28:53.940
+<v Mark Rosewater>OK, how about basic lambs in boosters having a basic land in every booster? Ah, so that is kind of, but not exactly. Alpha did not guarantee you lands and boosters, but they put lands on the sheets at a high enough rarity on all streets too common, uncommon and rare that you tended to get land. In fact, you tended to get a number of land in your booster. It was not guaranteed. You could in fact open a booster in Alpha and not get a land, but you often, most often</v>
+
+00:28:54.010 --> 00:29:04.530
+<v Mark Rosewater>out of land, often more than more than most of the time you got multiple lands and you even in your rare slack. Again, I ran. It was an island if you got that, which was kind of sucky, but that could happen.</v>
+
+00:29:06.420 --> 00:29:09.870
+<v Mark Rosewater>How about having a rare per booster? Does that go back to alpha?</v>
+
+00:29:10.870 --> 00:29:35.970
+<v Mark Rosewater>It does. It does. Even back in Alpha you always had a rare per booster original alpha because the lands were mixed into the things you got. I think the way it worked was you got 11. I think you got 11 Commons, 3 uncommons and a mythic rare and a rare. Mythic rare didn't exist yet. Mythic rare didn't exist, but in Alpha you did get a rare in every pack.</v>
+
+00:29:36.790 --> 00:29:55.340
+<v Mark Rosewater>OK, how about multicolor? Does multicolor go all the way back to alpha? It does not. It does not. Multicolor goes back to legends. Legends was the first set to have multi color. Before that there was not</v>
+
+00:29:57.900 --> 00:29:58.530
+<v Mark Rosewater>OK</v>
+
+00:30:00.060 --> 00:30:30.300
+<v Mark Rosewater>were there? Doesn't legendary go back to alpha? No it does not. It was also premiered in legends and at the time when it premiered, interestingly legendary was used on permanence, on enchantments and lands and soft. But on creatures it was a creature type and not a super type. So remember I talked about how walls had baggage? Legend also had baggage. If you were a creature type legend you followed all the legend rules, which at the time I think</v>
+
+00:30:30.370 --> 00:31:00.540
+<v Mark Rosewater>or that you once a legend was played no one else could play that legend and you could only have one legend per deck, only one copy. It sort of self restricted in the original rules but that does goes all the way back. How about dual lands? Dual lands go all the way back to Alpha. They knew the original dual lands run alpha. Interestingly though the original lands in alpha which were the basic lands in the dual lands all they did was tap for mana. Yes, the dual and tap for two different colored mana basically on tap for one</v>
+
+00:31:00.640 --> 00:31:11.240
+<v Mark Rosewater>Germanna, but all they did is have permana. It was not until Rabian Nights, the first expansion that lands even did something other than tap for mana. That, as a concept, did not show up until then.</v>
+
+00:31:11.980 --> 00:31:12.560
+<v Mark Rosewater>Um,</v>
+
+00:31:13.900 --> 00:31:16.620
+<v Mark Rosewater>how about plus 1 + 1 counters?</v>
+
+00:31:17.620 --> 00:31:47.840
+<v Mark Rosewater>Once again, I just did a podcast on this. If you, if you heard my podcast, yes, plus 1 + 1 counters go all the way back to alpha fungus or for example, use plus 1 + 1 counters. There also was plus 1 + 0 counters, which are on clockwork beast. There are in fact, as I just did a podcast encounters. He listened to it. There are a whole bunch of counters that actually first showed up in alpha. So and token cards as I guess the token cards show up. I'm not talking cards, sorry. Did token show up in alpha? And if you listen my podcast,</v>
+
+00:31:47.920 --> 00:32:06.740
+<v Mark Rosewater>ohh, yes, they did. It was on the Hive. There was a wasp token in alpha, but that was the only one. There was just one token. So, so one of the things I'm almost at work, but one of the points of today's is to sort of show off how much of what you think of as being staple, staple magic does not go back to alpha.</v>
+
+00:32:08.200 --> 00:32:24.090
+<v Mark Rosewater>You know, things like the stack that you think of being. Oh, well, that's just the way Magic is played. Like, well, yeah, as the 6th edition, that's the way Magic was played. Ohh. The other thing that I didn't get into, here's a final trivia question for you is a little trickier one. OK, so let's take all the card types.</v>
+
+00:32:24.750 --> 00:32:28.350
+<v Mark Rosewater>How many of the car types in alpha showed up</v>
+
+00:32:29.900 --> 00:32:59.190
+<v Mark Rosewater>with just the car type on their car type line? Meaning of the six car types that are still in the game that we're in alpha, how many of them just said the car type- and then maybe a subtype of it had a subtype? OK, so let's go through them. How about creature? Did creature exist in alpha on the concept of creatures dead. But no, they said summon so a goblin will be summoned. Goblin creature did not show up until I can't</v>
+
+00:32:59.470 --> 00:33:29.860
+<v Mark Rosewater>I think 6 edition. Chris, you're so creature- showing up on creatures did not show up in the beginning. OK, how about land? Yes, land said land in alpha. How about artifacts? Well technically there were a few cars that just said artifacts. Most of the artifacts there were mono artifacts and Poly artifacts and continuous artifacts and artifact creatures. Artifacts had another type with it that described what it did. For example, mono artifact meant it tapped. It didn't have a tap symbol on it, it just told you you can only use it once.</v>
+
+00:33:30.980 --> 00:34:00.960
+<v Mark Rosewater>How about enchantments? Kind of global enchantments just said enchantments. But if it was a local enchantment was an aura of some kind, it's that enchant whatever it was enchanting, enchant creature, enchant land. So it didn't say enchantment on it. How about instance? Yes, they said instant on it. How about sorceries? Yes, they said sorcerer on it. So only land instant and sorcery just said they're type artifacts and champions and creatures. All were a little different from how we ended up doing them later. So anyway,</v>
+
+00:34:01.060 --> 00:34:31.110
+<v Mark Rosewater>I hope you guys enjoyed today's podcast. It was definitely trying to demonstrate how a lot has changed in magic over the last 27 years. It is not. I mean, there were things that were there from the beginning. A bunch of things I said today were there from the very beginning, but a lot of stuff wasn't. And the other interesting thing is some things were conceptually there but weren't named for a while. So anyway, I hope you guys found today's sort of history podcast interesting. And what I found from my top 50 is you guys like the interactive 1. So I'm trying to do more interactive podcasts, so</v>
+
+00:34:31.240 --> 00:34:40.900
+<v Mark Rosewater>hopefully you enjoyed that. But anyway, I'm now at work so we all know what that means. Means the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. I'll see you guys next time.</v>

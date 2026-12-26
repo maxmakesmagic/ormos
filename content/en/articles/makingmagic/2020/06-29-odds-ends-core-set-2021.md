@@ -231,13 +231,11 @@ Until then, may you play some *Core Set 2021* and come up with some new question
 
 ##### #751: Christine Sprankle
 
-##### #751: Christine Sprankle
-
 32:12
 
 In this podcast, I talk with Christine Sprankle, one of the best-known *Magic* cosplayers.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork751_christinesprankle_s29UshaA.mp3)
+[Listen and read the transcript](/podcasts/7fa4c2b79c53bcc4fcc698aae9314a44efa4251ba14d3a6482e4d2872bdec0bb) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork751_christinesprankle_s29UshaA.mp3)
 
   
 
@@ -245,14 +243,12 @@ In this podcast, I talk with Christine Sprankle, one of the best-known *Magic* c
 
 ##### #752: April King
 
-##### #752: April King
-
 33:17
 
 In this podcast, I talk with April King about the challenges of keeping a *Magic* database and about the community of *Magic* Twitter.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork752_aprilking_ksYw82uY.mp3)
+[Listen and read the transcript](/podcasts/c86b5cadbe7091dfd0e8cd60c719ec69930d2ec65fb24001dcaadb8c272a588a) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork752_aprilking_ksYw82uY.mp3)
 
-*   [**Episode 750**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork750_skaffelias_j12SdP20.mp3) Skaff Elias
-*   [**Episode 749**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork749_joshandjimmy_Hw82oSud.mp3) Jimmy Wong & Josh Lee Kwai
-*   [**Episode 748**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork748_blakerasmussen_gs62Yhs0.mp3) Blake Rasmussen
+*   [**Episode 750**](/podcasts/6e009c2422794e5d050804f38bd2d3bfc86a0dffa103311d5c6f5b314f6b186a) Skaff Elias · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork750_skaffelias_j12SdP20.mp3)
+*   [**Episode 749**](/podcasts/58786d772bb1c30973437d4ec1af93bf64d1b89a9d61c7aa7870e548e2f7306e) Jimmy Wong & Josh Lee Kwai · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork749_joshandjimmy_Hw82oSud.mp3)
+*   [**Episode 748**](/podcasts/1492f9a48dfb2c63842b870edf58db7f631ffb295886826a9798aa50ca838d34) Blake Rasmussen · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork748_blakerasmussen_gs62Yhs0.mp3)

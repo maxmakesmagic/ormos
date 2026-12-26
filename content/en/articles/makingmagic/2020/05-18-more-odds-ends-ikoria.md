@@ -178,13 +178,11 @@ Until then, may you bond with, fight, or run away from many monsters.
 
 ##### #739: The Professor
 
-##### #739: The Professor
-
 31:35
 
 In this podcast, I talk to Brian Lewis (aka The Professor) of Tolarian Community College.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork739_theprofessor_Low73bdi.mp3)
+[Listen and read the transcript](/podcasts/5f08cb1db12cd1d4bd52ec5eab6a7991fd983faf2593004635188859ee08fc05) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork739_theprofessor_Low73bdi.mp3)
 
   
 
@@ -192,14 +190,12 @@ In this podcast, I talk to Brian Lewis (aka The Professor) of Tolarian Community
 
 ##### #740: Meghan and Maria
 
-##### #740: Meghan and Maria
-
 31:44
 
 In this podcast, I talk to Meghan Wolf and Maria Bartholdi of Good Luck, High Five.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork740_meghaandmaria_nj62yTds.mp3)
+[Listen and read the transcript](/podcasts/2ae4f4c342f0af442c40b63bcafd40f3ed1c408d73944a79805990edc9e33009) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork740_meghaandmaria_nj62yTds.mp3)
 
-*   [**Episode 738**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork738_donaldsmith_Hu28Yhd8.mp3) Donald Smith
-*   [**Episode 737**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork737_richardgarfield_Y83uI3oO.mp3) Richard Garfield
-*   [**Episode 736**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork736_mattplacept2_jOud28IS.mp3) Matt Place, Part 2
+*   [**Episode 738**](/podcasts/2e1abd3520d3816ffe7f6ab129de85291ea70ae19fe83899dac79c856fc057cb) Donald Smith · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork738_donaldsmith_Hu28Yhd8.mp3)
+*   [**Episode 737**](/podcasts/692bb3f64205118381178227b8304514ebd783f2dbdafe84c3ea0f941602d051) Richard Garfield · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork737_richardgarfield_Y83uI3oO.mp3)
+*   [**Episode 736**](/podcasts/635932495b9fc61c60733197df19345460b5c72d788fc38c3fda75f2445f34e8) Matt Place, Part 2 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork736_mattplacept2_jOud28IS.mp3)

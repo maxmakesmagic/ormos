@@ -186,11 +186,9 @@ Until then, may you run an experiment or two of your own.
 
 ##### #741: Bill Rose
 
-##### #741: Bill Rose
-
 In this podcast, I talk to Bill Rose, the vice president of Tabletop *Magic*. Bill and I have worked together for 25 years.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork741_billrose_Jduw237D.mp3)
+[Listen and read the transcript](/podcasts/0cf7e03551c69590cb9983affbe16d4446e79f292045ae2e03ba8589dccaab77) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork741_billrose_Jduw237D.mp3)
 
   
 
@@ -198,14 +196,12 @@ In this podcast, I talk to Bill Rose, the vice president of Tabletop *Magic*. Bi
 
 ##### #742: Brian Weissman
 
-##### #742: Brian Weissman
-
 38:37
 
 In this podcast, I talk to Brian Weissman, an old-school pro player. He and I talk about the early days of the game as well as how he created the first *Magic* deck to ever get a name.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork742_brianweissman_weUd28HH.mp3)
+[Listen and read the transcript](/podcasts/cf76ab2203ce33252b4cdacefa57992dd271ffe03b89c1d2dfa95532d4d4d03e) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork742_brianweissman_weUd28HH.mp3)
 
-*   [**Episode 740**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork740_meghaandmaria_nj62yTds.mp3) Meghan & Maria
-*   [**Episode 739**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork739_theprofessor_Low73bdi.mp3) The Professor
-*   [**Episode 738**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork738_donaldsmith_Hu28Yhd8.mp3) Donald Smith
+*   [**Episode 740**](/podcasts/2ae4f4c342f0af442c40b63bcafd40f3ed1c408d73944a79805990edc9e33009) Meghan & Maria · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork740_meghaandmaria_nj62yTds.mp3)
+*   [**Episode 739**](/podcasts/5f08cb1db12cd1d4bd52ec5eab6a7991fd983faf2593004635188859ee08fc05) The Professor · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork739_theprofessor_Low73bdi.mp3)
+*   [**Episode 738**](/podcasts/2e1abd3520d3816ffe7f6ab129de85291ea70ae19fe83899dac79c856fc057cb) Donald Smith · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork738_donaldsmith_Hu28Yhd8.mp3)

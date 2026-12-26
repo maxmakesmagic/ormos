@@ -221,11 +221,9 @@ Until then, may you have fun creating your own stories with *Core Set* *2020*.
 
 ##### #651: War of the Spark Cards, Part 2
 
-##### #651: War of the Spark Cards, Part 2
-
 This is part two of a five-part series on card-by-card design stories from *War of the Spark*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork651_warofthesparkcardspart2_ure73UeS.mp3)
+[Listen and read the transcript](/podcasts/bb3a8b15a1dfcc1fab98237fe275a4e1241d191edb8b8b9cf13007c83cd406a8) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork651_warofthesparkcardspart2_ure73UeS.mp3)
 
   
 
@@ -233,14 +231,12 @@ This is part two of a five-part series on card-by-card design stories from *War 
 
 ##### #652: War of the Spark Cards, Part 3
 
-##### #652: War of the Spark Cards, Part 3
-
 44:41
 
 This is part three of a five-part series on card-by-card design stories from *War of the Spark*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork652_warofthesparkcardspart3_fajU73Ye.mp3)
+[Listen and read the transcript](/podcasts/89a3670a6f02fe0fb6e6205e7c400f4d794f62787095d16be68479b7dbabe4d5) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork652_warofthesparkcardspart3_fajU73Ye.mp3)
 
-*   [**Episode 650**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork650_warofthesparkcardspart1_sjf39UUt.mp3) *War of the Spark* Cards, Part 1
-*   [**Episode 649**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork649_magicfestlondon_fjGH03Ui.mp3) MagicFest London
-*   [**Episode 648**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork648_workingontheroad_Jag21UwI.mp3) Working on the Road
+*   [**Episode 650**](/podcasts/8660f6c27c00b186dbcba9141fa31f6f3f81cb58bb525aa2b43c39b62a73741a) *War of the Spark* Cards, Part 1 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork650_warofthesparkcardspart1_sjf39UUt.mp3)
+*   [**Episode 649**](/podcasts/e7e1c123bc98578d5b772e82f9a7d435d99cfb0d37bf16dfc972263286cceecb) MagicFest London · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork649_magicfestlondon_fjGH03Ui.mp3)
+*   [**Episode 648**](/podcasts/c7db0f54873b2de44490240f492b51e32811de702b4bfc9c8ea53581b8d56eeb) Working on the Road · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork648_workingontheroad_Jag21UwI.mp3)

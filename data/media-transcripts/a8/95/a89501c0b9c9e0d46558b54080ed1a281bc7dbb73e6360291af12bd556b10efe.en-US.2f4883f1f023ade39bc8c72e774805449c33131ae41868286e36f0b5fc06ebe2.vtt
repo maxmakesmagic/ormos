@@ -1,0 +1,613 @@
+WEBVTT
+
+00:00:01.020 --> 00:00:23.400
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so one of the things I've done while at home is doing interviews with lots of people who work on magic and or community people on magic. But today I have someone who's worked on magic for quite a while now, Ken Nagle. So, Ken, welcome.</v>
+
+00:00:24.370 --> 00:00:28.740
+<v Ken Nagle>Thanks for having me Mark and this Not Drive to Work podcast.</v>
+
+00:00:28.910 --> 00:00:36.470
+<v Mark Rosewater>Yes, on the drive to my den. OK, so I'm gonna start with the question I've been asking everybody. How did you get into magic?</v>
+
+00:00:37.720 --> 00:00:39.730
+<v Ken Nagle>Well, I was</v>
+
+00:00:40.630 --> 00:00:46.000
+<v Ken Nagle>14 or so. This is right in the time between middle school and high school</v>
+
+00:00:46.870 --> 00:00:50.230
+<v Ken Nagle>and the summer classes offered where drivers Ed</v>
+
+00:00:51.340 --> 00:01:06.800
+<v Ken Nagle>and PE. And so for drivers Ed, we kind of sat around on the floor watching videos. But some people were playing cards on the floor. And when I took a closer look, they weren't, you know, Jackson Kings.</v>
+
+00:01:07.800 --> 00:01:15.120
+<v Ken Nagle>They were angels and demons, things like that. And I'm pretty sure the first card ever picked up was a valid</v>
+
+00:01:15.790 --> 00:01:17.330
+<v Ken Nagle>from Fallen Empires.</v>
+
+00:01:18.480 --> 00:01:27.980
+<v Ken Nagle>So I looked and said this isn't a Jack of hearts. What? What is this crazy thing? And every single card was something else equally crazy.</v>
+
+00:01:28.750 --> 00:01:38.510
+<v Ken Nagle>So from there we passed the time in the Super boring drivers Ed class by playing with someone elses Magic cards. And this is a time when</v>
+
+00:01:39.370 --> 00:01:47.550
+<v Ken Nagle>every deck was just all the forests and all the green cards, that's a deck. All the red cards and all the mountains, that's a different deck.</v>
+
+00:01:47.770 --> 00:01:51.540
+<v Mark Rosewater>So for the give people some sense, what set was out what Robin Wynn was this?</v>
+
+00:01:51.610 --> 00:01:59.200
+<v Ken Nagle>Fallen Empires I'm pretty sure was the latest set and it was before Ice Age. OK, so.</v>
+
+00:02:00.210 --> 00:02:01.680
+<v Mark Rosewater>OK, so we're talking 90.</v>
+
+00:02:01.720 --> 00:02:03.340
+<v Ken Nagle>The first booster pack I ever.</v>
+
+00:02:03.350 --> 00:02:04.350
+<v Mark Rosewater>Purchased 94.</v>
+
+00:02:04.360 --> 00:02:05.420
+<v Ken Nagle>Stage booster pack.</v>
+
+00:02:05.460 --> 00:02:06.200
+<v Mark Rosewater>Right, this is 90.</v>
+
+00:02:06.210 --> 00:02:07.310
+<v Ken Nagle>494 OK.</v>
+
+00:02:08.650 --> 00:02:20.890
+<v Mark Rosewater>OK, so how did you go from from learning in in your drivers drivers Ed class to how, how, what's the gap between that and the first Great Designer Search?</v>
+
+00:02:22.260 --> 00:02:23.010
+<v Ken Nagle>So</v>
+
+00:02:23.680 --> 00:02:42.010
+<v Ken Nagle>that was from 94 to 2007, two thousand and 6:00-ish. So that was a pretty deep rabbit hole to pick up that foul in and look at it right. And then to be making, you know, more green cards and more salads because the game needs more and more.</v>
+
+00:02:43.440 --> 00:02:48.850
+<v Ken Nagle>That was high school plus college plus grad school, plus</v>
+
+00:02:50.430 --> 00:02:55.360
+<v Ken Nagle>a programming job for the Navy. A different programming job for the Army</v>
+
+00:02:56.110 --> 00:03:06.500
+<v Ken Nagle>and then the Great Designer Search happened in 2006 and concluded around December 2006. My first day at Wizards was January 15th, 2007.</v>
+
+00:03:07.270 --> 00:03:11.930
+<v Mark Rosewater>So. So what got you to try at the very first grade designer search? Why did you even enter it?</v>
+
+00:03:12.980 --> 00:03:13.600
+<v Ken Nagle>Well</v>
+
+00:03:14.570 --> 00:03:22.050
+<v Ken Nagle>my friends were playing cards like just for funsies right? Because we had our normal day jobs and played at night and I said,</v>
+
+00:03:22.990 --> 00:03:30.910
+<v Ken Nagle>hey, here's a job thing on the Internet. Mark Rosewater is gonna run something like The Apprentice, an online interview,</v>
+
+00:03:32.360 --> 00:03:39.630
+<v Ken Nagle>and I had played enough of the game through osmosis to potentially learn how to design new Magic cards.</v>
+
+00:03:40.980 --> 00:03:53.680
+<v Ken Nagle>I wasn't like most of the people in the Great Designer Search where I had like sets and sets of stuff that I'd come up with. You know, I had an entire like 20 cards I'd come up with or something. So</v>
+
+00:03:55.440 --> 00:04:09.750
+<v Ken Nagle>I did the work to get past the first few questions while my friends did not. It's crazy how if you make them write 500 words about the color pie, they're like, I don't know, and then they stop. But</v>
+
+00:04:10.960 --> 00:04:20.240
+<v Ken Nagle>through all the hurdles, I answered the questions and did did all the exercises and was barely hanging on up until the final three.</v>
+
+00:04:20.310 --> 00:04:40.660
+<v Mark Rosewater>So, so here's a story that the audience knows, but it's one of my favorite behind the scenes stories of you is. So the first you do the essays, then you take the multiple choice tests. And the third test is a card design test where we give you like we give you constraints and you have to design some number of cards so we can test your, your card design skills.</v>
+
+00:04:40.980 --> 00:05:11.850
+<v Mark Rosewater>And so I send everybody who would pass the multiple choice test. I sent out the car design test. And then I said, you have to turn it in during this 24 hour window starting at like midnight to midnight. You know, you have 24 hours to turn this in and you turned it in at like 12:01 AM, like the, the first minute you could turn it in, you turned it in and everybody else like took time because you know, like they wanted to get extra time for the designs or whatever, but you turned it in immediately. And I always remember that you were</v>
+
+00:05:12.090 --> 00:05:17.380
+<v Mark Rosewater>like, you turned in like 1201 and the next person turned it in 12 hours later or something. It was.</v>
+
+00:05:18.470 --> 00:05:34.460
+<v Ken Nagle>Right. So my thinking there was, hey, here's the test. I probably, I'm not gonna pass anyway, but what I can be is the fastest person to turn it in, that's for sure. And the test was bizarre because you sort of needed</v>
+
+00:05:35.230 --> 00:05:48.340
+<v Ken Nagle>6 cards that were five colors, and like in all the card types, it just didn't match up. So I turned in a bunch of cards that actually became real cards like Dryad Arbor became a real card.</v>
+
+00:05:49.600 --> 00:06:08.070
+<v Ken Nagle>The align, the Hedrons hedron alignment is a card I submitted back then that became a real card. So it was more or less. I used three or so cards from the 28 already made and then just filled in the rest of the blanks to fill the colors, card types, and converted mana costs that were missing</v>
+
+00:06:08.770 --> 00:06:15.190
+<v Ken Nagle>and then just hit send because I could sit there and roll it over. Or I could be the first one and make an impression that way.</v>
+
+00:06:15.260 --> 00:06:23.630
+<v Mark Rosewater>Yeah, it's funny because I was a little frustrated when I saw that you turned in. I'm like, ohh, come on. He didn't maximize his time. And then I looked at and that is pretty good.</v>
+
+00:06:25.600 --> 00:06:41.430
+<v Mark Rosewater>So in any way. So you obviously did well, the Great Designer Search coming in second, basically, but you, you you got offered internships. So coming in second, you still got an internship. So what was that like being an intern at Wizard? What was that experience?</v>
+
+00:06:43.010 --> 00:06:53.330
+<v Ken Nagle>Work. Most people think that making games, designing games, playing games, testing games, producing them, it's all fun, you know,</v>
+
+00:06:54.190 --> 00:07:13.940
+<v Ken Nagle>there's no drama, there's no busy work, there's no grinding. But it definitely, it's a company with cubicles and paperwork and all that jazz. So, but I definitely wanted to learn as much as I could because, you know, I'm operating under the assumption that I'm not going to</v>
+
+00:07:14.720 --> 00:07:22.130
+<v Ken Nagle>get far in this Great Designer Search. So I'm still operating on the assumption I'm not gonna get very far in this internship either, right? So</v>
+
+00:07:23.890 --> 00:07:36.410
+<v Ken Nagle>I had assumed I would eventually have to move back, but I had a dual internship with both magic and dual masters and I've LED 3 dual master sets</v>
+
+00:07:38.360 --> 00:08:08.010
+<v Ken Nagle>between that internship and now. So I had to do multiple games, multiple like resource systems and just try to keep up to speed. Because once you hit inside the doors, it's, it's not like there's a set, it's three months working on that. Like the real world. It's no, there's like 6 sets all in flight, the various completionists, right? So you have to absorb everything</v>
+
+00:08:08.910 --> 00:08:20.920
+<v Ken Nagle>and everything's moving as far as what the cards are, mechanics are, themes are artwork swaps and everything. So it's definitely a gigantic bigger puzzle</v>
+
+00:08:21.580 --> 00:08:27.710
+<v Ken Nagle>of these different ilk when you're inside trying to make a game than when you're outside just trying to play the game when the game.</v>
+
+00:08:28.590 --> 00:08:30.940
+<v Mark Rosewater>OK. So you obviously you're,</v>
+
+00:08:31.750 --> 00:08:34.860
+<v Mark Rosewater>was it a six month interest? I think it was a six month internship, yeah.</v>
+
+00:08:34.870 --> 00:08:40.610
+<v Ken Nagle>Six and then it got extended to around 8:00. So it was around August. I had a</v>
+
+00:08:41.410 --> 00:08:43.610
+<v Ken Nagle>offer letter that I still have upstairs.</v>
+
+00:08:43.670 --> 00:09:00.830
+<v Mark Rosewater>So anyway, turns into a full time job. So over the years you've had the chance to work on a lot of different magic stuff. I'm gonna talk a little bit about some of the stuff that you led. So we'll start with the very first set that you LED, which was Worldwake. So let's talk a little bit about leading your very first set.</v>
+
+00:09:01.480 --> 00:09:13.690
+<v Ken Nagle>Right. So I remember that being brought into the office and you were there and they're saying, Ken, we're gonna have you leave this set. It's a small set. It's a little early for you to leave a set, but</v>
+
+00:09:14.420 --> 00:09:15.000
+<v Ken Nagle>I</v>
+
+00:09:15.670 --> 00:09:33.620
+<v Ken Nagle>here you go, right. Because I play test. I've been on Zendikar and I actually play tested the early version of Zendikar when it was called Landa Palooza. Yeah, right. So I had a grasp on that. And so World Wake was my first lead. I got to make a bunch of cards that I've always wanted to make.</v>
+
+00:09:35.130 --> 00:09:36.820
+<v Ken Nagle>Emulative vigor is 1,</v>
+
+00:09:37.530 --> 00:09:50.720
+<v Ken Nagle>Karastan is another. So I had a lot of, I've been given reins of stuff I wasn't used to having the reins for. And I specifically remember early design play tests of Worldwake.</v>
+
+00:09:51.550 --> 00:10:01.170
+<v Ken Nagle>The lands mattered, like way too much, right? We had landfall mattering. We had when you play a forest that would matter to where it would matter most.</v>
+
+00:10:01.990 --> 00:10:13.770
+<v Ken Nagle>On your 6th or 7th turn, you actually just wanted to draw more basic lands off the top of your deck and all the spells were way worse than just playing another land. That's what we call Uber theming, right? So</v>
+
+00:10:15.160 --> 00:10:23.120
+<v Ken Nagle>Worldwide continues to be my favorite set that I've ever done. It has a very special place in my heart.</v>
+
+00:10:24.860 --> 00:10:27.090
+<v Mark Rosewater>It was your first set. You always remember your first set.</v>
+
+00:10:27.100 --> 00:10:27.870
+<v Ken Nagle>Set is it's world.</v>
+
+00:10:27.880 --> 00:10:32.470
+<v Mark Rosewater>Week yeah, my first that was Tempest and I have a warm spot for Tempest as I was my first said</v>
+
+00:10:33.900 --> 00:10:42.610
+<v Mark Rosewater>OK so we make world awake. So the next thing you did was actually not a premiere set, but was a</v>
+
+00:10:42.720 --> 00:10:45.850
+<v Mark Rosewater>supplemental sat Arch Enemy is talking about making Arch Enemy.</v>
+
+00:10:46.600 --> 00:11:10.920
+<v Ken Nagle>Yeah, So Arch Enemy is the sort of many versus 1 multiplayer format I had at some point in RDR. I I had the most multiplayer experience of anyone that had been there because most people were hired off of having pro tour experience. But I've only had one literal 1 pro tour I've been to, and I played tons of multiplayer during those college years. So,</v>
+
+00:11:11.930 --> 00:11:12.300
+<v Ken Nagle>uh,</v>
+
+00:11:12.950 --> 00:11:23.360
+<v Ken Nagle>we had the notion that could a different kind of multiplayer be where one person is the big bad and something like 2-3 or four other people can sort of gang up on them.</v>
+
+00:11:24.370 --> 00:11:25.990
+<v Ken Nagle>So you have to sort of power up</v>
+
+00:11:26.870 --> 00:11:43.830
+<v Ken Nagle>the the arch enemy to where they can handle it. So arch enemies, the many versus 1 multiplayer format. And it's I like doing stuff like that because you get to make lots of greasy things happen, right? It's fun to feel very overpowered.</v>
+
+00:11:44.170 --> 00:11:53.990
+<v Mark Rosewater>If those that don't know real quick I can can is the the griefer of R&amp;D. He he loved griefer, meaning you enjoy sort of the pain of other players.</v>
+
+00:11:54.710 --> 00:12:03.540
+<v Ken Nagle>Right. We could be playing the game, but it's more fun if I play the game and then you sort of like suffer watching me play the game. That's</v>
+
+00:12:04.950 --> 00:12:13.070
+<v Ken Nagle>but that's I've taken me a long time to come to terms to admit that. By the way, I agree for Timmy.</v>
+
+00:12:14.350 --> 00:12:37.840
+<v Mark Rosewater>Yeah. So I mean, I assume was was very interesting in that like one of the things I like about. So this is one of our innovative products, innovation SKU, which is just here's a different way to play Magic. Here's something different from the norm. And I love the flavor of Arch Enemy, just the there's the giant cards at the Arch Enemy used and that they just, they really had this like crazy supervillain sort of feel to them.</v>
+
+00:12:38.980 --> 00:12:58.190
+<v Ken Nagle>Yeah, the balance is the most difficult thing, which is not my strong suit right to and get maybe 75% of the way there. But getting the Arch enemy to be balanced and we did slightly different stuff in Arch Enemy Nickel Bowl. That's right. Some of the schemes they actually like level up and stuff later in the game. So</v>
+
+00:12:58.910 --> 00:13:04.990
+<v Ken Nagle>uh, it's find different format, but again, the balance is difficult to get under control.</v>
+
+00:13:05.670 --> 00:13:11.130
+<v Mark Rosewater>OK. Next up was new for Exia, which was definitely a</v>
+
+00:13:12.010 --> 00:13:17.220
+<v Mark Rosewater>I guess World records, a small set I'll call new Freccia medium set.</v>
+
+00:13:18.070 --> 00:13:24.300
+<v Ken Nagle>Right. So I was specifically asked by VP Bill Rose to make new for Exia feel</v>
+
+00:13:25.400 --> 00:13:37.730
+<v Ken Nagle>not like a third set, right? Because it was the third in a line Scars of Mirrodin, Mirrodin Embassy Sniffex. They wanted to feel like ohh, this is sort of one step away from being a third set. So</v>
+
+00:13:38.590 --> 00:13:47.110
+<v Ken Nagle>definitely wanted it to feel like the bad guys have won, the fractions are taking their victory lap and evil abounds. So</v>
+
+00:13:47.990 --> 00:13:55.540
+<v Ken Nagle>some of that griefer tendencies leaked in there. There's lots of bleedy things, lots of</v>
+
+00:13:56.500 --> 00:14:03.050
+<v Ken Nagle>stuff to make opponents lose life, lots of color pie, bendy things that make all the colors feel evil.</v>
+
+00:14:04.470 --> 00:14:05.030
+<v Ken Nagle>So</v>
+
+00:14:06.060 --> 00:14:08.460
+<v Ken Nagle>that's probably the the most,</v>
+
+00:14:09.150 --> 00:14:14.080
+<v Ken Nagle>you know, evil feeling I could I could make something feel in a Magic set</v>
+
+00:14:15.480 --> 00:14:16.990
+<v Ken Nagle>that's new for Exia.</v>
+
+00:14:17.140 --> 00:14:45.970
+<v Mark Rosewater>Yeah, one for the audience that might not have played during that time. We did this thing where we went back to Mirrored, in which we had visited before, and then you learned that, Oh my God, the Forex Xians were there. And then in the second set, there was a war in which like the fractions were like 10% of the first set, and then they were at 50% of the second set. And we told the audience, depending on the outcome of the war, the third set would either be New Freccia or Mirrored and Pure. And we didn't let them know the name of this act</v>
+
+00:14:46.080 --> 00:14:47.450
+<v Mark Rosewater>like right before the set release.</v>
+
+00:14:49.550 --> 00:14:50.880
+<v Ken Nagle>Right. So</v>
+
+00:14:51.680 --> 00:14:56.660
+<v Ken Nagle>I definitely wanted to feel 90% for XY and Z1. Right? 10%</v>
+
+00:14:57.380 --> 00:14:58.210
+<v Ken Nagle>nearing stuff</v>
+
+00:14:58.900 --> 00:15:03.330
+<v Ken Nagle>so I think the players mostly figured that out but.</v>
+
+00:15:03.380 --> 00:15:05.050
+<v Mark Rosewater>The the the smart the smart ones.</v>
+
+00:15:05.060 --> 00:15:06.300
+<v Ken Nagle>Figured out they wanted.</v>
+
+00:15:07.610 --> 00:15:21.610
+<v Mark Rosewater>There's a lot of debate, but the smart ones, the people that sort of kind of understand our systems figure it out because we made it so that when the block was done, half the cards were flexion and half the cards were mirror in. And if you crunch the numbers, you could figure that out. But</v>
+
+00:15:24.230 --> 00:15:25.260
+<v Mark Rosewater>OK, so let's go.</v>
+
+00:15:26.710 --> 00:15:37.380
+<v Mark Rosewater>So then your next big project was another innovation, Innovation SKU Commander decks. There's this format that was kind of popular, so we made decks for it.</v>
+
+00:15:38.870 --> 00:15:41.560
+<v Ken Nagle>Yeah, Commander Grassroots format</v>
+
+00:15:42.300 --> 00:15:53.450
+<v Ken Nagle>was getting a bunch of play by R&amp;D internally as well. And I made a bunch of decks. Godo Bandit Warlord was my favorite one, but I had a handful of others. So</v>
+
+00:15:54.820 --> 00:16:01.480
+<v Ken Nagle>at the time it wasn't commander, it was just an innovation multiplayer SKU.</v>
+
+00:16:02.360 --> 00:16:26.220
+<v Ken Nagle>So think of something like you could play it 2 headed giant. You could play it free for all. Something like that, which actually became different products later about all behind writing conspiracy. But eventually it was settled on hey, if we take this format, we call it commander. We make specific cards for it and maybe clean up the rules and</v>
+
+00:16:26.880 --> 00:16:31.080
+<v Ken Nagle>stuff like that. We could make a product specifically geared towards it.</v>
+
+00:16:31.770 --> 00:16:40.850
+<v Ken Nagle>And so that became 5 commander decks with lots of new cards and new three color commanders. These are wedges because they had the least amount of support.</v>
+
+00:16:41.550 --> 00:16:55.660
+<v Ken Nagle>You could play like Roche Hunter or something, but we gave you The Mimeoplasm, right? So that's why we chose the wedges. They needed the most love and we made a bunch of multiplayer skewing new cards.</v>
+
+00:16:56.750 --> 00:17:00.810
+<v Mark Rosewater>And that product was so popular it became a yearly staple.</v>
+
+00:17:01.560 --> 00:17:17.150
+<v Ken Nagle>Yeah, it almost became annual. It was too slow to get annualized in the beginning. So we had a Commanders arsenal to fill the interim and then it became like Commander 2012131415, right. And we've actually expanded it to be,</v>
+
+00:17:18.570 --> 00:17:25.910
+<v Ken Nagle>you know, try to give people commander wherever they can, including our normal sets too, right? So the formats of that popular?</v>
+
+00:17:27.410 --> 00:17:33.560
+<v Mark Rosewater>OK. So the next set you did we're back to a premier set is you did return to Ravnica. What was that like?</v>
+
+00:17:33.570 --> 00:17:41.900
+<v Ken Nagle>Right. So so that was pretty cool because we knew that Ravnica was beloved. It was actually my favorite set</v>
+
+00:17:42.670 --> 00:17:45.560
+<v Ken Nagle>leading up to being inside RND. So</v>
+
+00:17:46.820 --> 00:17:53.860
+<v Ken Nagle>the thing about original Ravnica, there were three. There was 4 girls, 3 girls, 3 guilds, and that was a three set model, right?</v>
+
+00:17:55.020 --> 00:18:17.250
+<v Ken Nagle>This time we did it different. There were five and then 5, right? And Dragons Maze was the last set with all of them. So we needed to fit 5 yields in one set and five in the other. So we had to do a little puzzle of maybe some fast ones, maybe some slow ones, right? You want your speed to be there, balance between both sets.</v>
+
+00:18:18.950 --> 00:18:23.400
+<v Ken Nagle>And so we had to come up with new mechanics for the five guilds, Yeah,</v>
+
+00:18:24.560 --> 00:18:39.770
+<v Ken Nagle>that were similar, but not the same, right. So it's a Golgari needed a graveyard mechanic, right? Azorius kind of wanted a slow controlly mechanic, but.</v>
+
+00:18:39.780 --> 00:18:42.930
+<v Mark Rosewater>So what was the first Azorius mechanic we did?</v>
+
+00:18:45.670 --> 00:18:48.190
+<v Ken Nagle>That's where you reveal it on your upkeep.</v>
+
+00:18:48.240 --> 00:18:59.520
+<v Mark Rosewater>And no, no, no, not no, I don't. I don't mean the one we did originally. I mean, in this Indesign for Return to Ravnica, we started with a different mechanic that we later printed in a different set.</v>
+
+00:19:00.810 --> 00:19:05.740
+<v Mark Rosewater>What, what, what what, what? Mechanic first was here, but we took it out and then it ended up showing up in the later set.</v>
+
+00:19:05.750 --> 00:19:07.780
+<v Ken Nagle>Well, we we printed detain.</v>
+
+00:19:08.490 --> 00:19:13.030
+<v Ken Nagle>I know we tried a couple things that we cut that we cut because they were too lame.</v>
+
+00:19:14.520 --> 00:19:17.210
+<v Ken Nagle>Which ones are you specifically thinking of?</v>
+
+00:19:17.280 --> 00:19:19.410
+<v Mark Rosewater>Consolation was first for Azorius.</v>
+
+00:19:20.020 --> 00:19:20.560
+<v Ken Nagle>Ohh.</v>
+
+00:19:21.740 --> 00:19:33.530
+<v Mark Rosewater>But it did. It wasn't. The problem was it's hard to do things that are very synergistic, very like theme to something for the things around it don't have that theme. And so it's hard to care about things sometimes like that, so.</v>
+
+00:19:33.820 --> 00:19:43.450
+<v Ken Nagle>Yeah, we cut that pretty quick. Like card type stuff is a hard sell and a set with guilds and you're trying to wiggle people around and draft</v>
+
+00:19:44.910 --> 00:19:57.520
+<v Ken Nagle>tried a lot of stuff for all the guilds to end up where we ended up. So overload is a mechanic that I had actually in my Great Designer Search again, yeah, my original submission. So</v>
+
+00:19:59.070 --> 00:20:06.990
+<v Ken Nagle>you can kind of tell I like to make you can. If it doesn't get printed once, it's a secret of being an R&amp;D. You can keep trying it until it sticks.</v>
+
+00:20:07.680 --> 00:20:09.870
+<v Mark Rosewater>You're telling me I'm the master of that?</v>
+
+00:20:10.060 --> 00:20:10.760
+<v Ken Nagle>Yeah,</v>
+
+00:20:12.350 --> 00:20:17.630
+<v Ken Nagle>assistant and keep trying. Eventually they'll overload. We'll stick. Hedron alignment will stick</v>
+
+00:20:18.710 --> 00:20:19.160
+<v Ken Nagle>so.</v>
+
+00:20:21.110 --> 00:20:27.460
+<v Mark Rosewater>OK, so after returning to Ravnica the next day you led was a middle set born of the gods.</v>
+
+00:20:28.190 --> 00:20:44.020
+<v Ken Nagle>Right. So Born of the Gods had a bunch of structure to it being a middle set. So we knew what the first set had. It had theros with God's heroes and monsters. And then we knew that we needed some more God, some more heroes, some more monsters.</v>
+
+00:20:44.880 --> 00:20:56.930
+<v Ken Nagle>So the gods for sets 2 and 3, journeying the next morning, the guys, we did the multicolor ones, right? So we had some of those to fill. We did a different monster mechanic and tribute</v>
+
+00:20:58.820 --> 00:21:10.040
+<v Ken Nagle>and then we had a we had a story thing trying to make a creatures feeling inspired, at least when we were play testing it. We called it like dreaming</v>
+
+00:21:11.510 --> 00:21:13.130
+<v Ken Nagle>because the storyline is</v>
+
+00:21:14.140 --> 00:21:22.160
+<v Ken Nagle>if you have enough followers thinking about you, worshipping you, believing in you, in your God, and you actually become real, right? So</v>
+
+00:21:23.170 --> 00:21:27.370
+<v Ken Nagle>that was the inspiration for the inspired mechanic throughout Born of the Gods.</v>
+
+00:21:28.900 --> 00:21:35.250
+<v Mark Rosewater>Yeah, there was a behind the scenes are the a lot of the story shifted a bit as as we were making it and</v>
+
+00:21:36.050 --> 00:21:44.810
+<v Mark Rosewater>like originally it was going to be a big war in the third set between the mortals and the and the and the creatures made by the gods. And none of that actually ended up happening.</v>
+
+00:21:46.080 --> 00:21:47.930
+<v Ken Nagle>Right. We, we were trying to build up</v>
+
+00:21:48.550 --> 00:21:53.100
+<v Ken Nagle>some kind of, you know, bigger sale conflict of, you know, choose a side, right.</v>
+
+00:21:53.210 --> 00:21:53.650
+<v Mark Rosewater>Yeah,</v>
+
+00:21:55.230 --> 00:21:59.400
+<v Mark Rosewater>yeah. So yeah, Born of the guys is interesting and it definitely</v>
+
+00:22:00.960 --> 00:22:13.250
+<v Mark Rosewater>we we kind of knew where he wanted to start and we kind of knew where we wanted to end because we we wanted to save some stuff for the third set because third sets are kind of hard. But born just kind of straddling between the two things. And it definitely was a tricky was a tricky set.</v>
+
+00:22:13.320 --> 00:22:31.370
+<v Ken Nagle>Right, Yeah, We wanted to save all the constellation that you mentioned earlier lineages for the third set, because yeah, usually the problem is the third set has to get difficulty, which is, you know, the thought that new for Axio was having when I was told by the VP to,</v>
+
+00:22:31.450 --> 00:22:42.120
+<v Ken Nagle>you know, try to try to be bigger slash more main seti, right. So, but I think we stopped three set models for a little while after that.</v>
+
+00:22:42.210 --> 00:22:51.400
+<v Mark Rosewater>Yeah, yeah, we did. OK, so your next set was another middle set, Fate Reforge, talking about a set living in between two other sets.</v>
+
+00:22:52.600 --> 00:22:56.700
+<v Ken Nagle>Right. So favor force is the middle small set between</v>
+
+00:22:57.910 --> 00:23:01.240
+<v Ken Nagle>two large sets, right? Yep, it's</v>
+
+00:23:02.270 --> 00:23:18.080
+<v Ken Nagle>the it's a time travel story. So the cons of Tarkir have won the day and the first set, and in the third set the Dragons of Tongue Tarkir have won the day. But in Fate Reforged it's thousand years in the past</v>
+
+00:23:18.860 --> 00:23:21.470
+<v Ken Nagle>and Sir Sir Sark and Wall is the</v>
+
+00:23:22.270 --> 00:23:30.780
+<v Ken Nagle>POV character and so both Dragons and cons can win the day. So it's up in the air.</v>
+
+00:23:31.740 --> 00:23:46.830
+<v Mark Rosewater>Yeah, the way we drafted, the way the way we drafted the set was you drafted the cons came out and then Paper Forge, you drafted them together and then when Dragons came out, you just drafted just Dragons and fate. You didn't draft cons because they represent the two different versions of the timeline basically.</v>
+
+00:23:47.180 --> 00:24:02.190
+<v Ken Nagle>Right. They were supposed to not coexist, right? Yeah. Time travel trope, Right? Two things. They're mutually exclusive. So there's a bunch of gimmicks and Fate reforged trying to hint that hey, you know, this inventor</v>
+
+00:24:02.260 --> 00:24:13.160
+<v Ken Nagle>created a, a vial in this timeline and a bow and that timeline because you gotta shoot Dragons in one timeline or shoot or blow up humans in the other, right? So it's a</v>
+
+00:24:14.550 --> 00:24:28.960
+<v Ken Nagle>it had a bunch of gimmicks, I'll say to try, and it was hard. It was easy to do the things pointing at cons of Turkey here, and way harder to do the ones pointing at Dragons of Tarkir, because that said was still being made, being in flux.</v>
+
+00:24:30.010 --> 00:24:34.870
+<v Mark Rosewater>Yeah. And, and the fact that you had it, had it worked with both sets. I mean,</v>
+
+00:24:35.620 --> 00:24:43.570
+<v Mark Rosewater>I know when I stuck you on and I, and I picked you to be the leader of it, I'm like, I knew it was a very complicated set. So I I had faith for you to try to figure that all out.</v>
+
+00:24:45.110 --> 00:24:55.580
+<v Ken Nagle>Yeah, that's that's why there's a bunch of like hybrid mythics like Catholic Passenger and and those rares that have one color hybrid mana of the other two</v>
+
+00:24:56.240 --> 00:25:07.710
+<v Ken Nagle>is so you could play them in your cons deck that's wedge pillars, or you could play it in your Dragons of Tarkir deck. That's only two colors here. So we had to straddle a bunch of lines like that.</v>
+
+00:25:09.480 --> 00:25:15.290
+<v Mark Rosewater>OK, so let's just jump in the next time. I'm trying to throw your sets here. So the next thing you did was Eldritch Moon.</v>
+
+00:25:16.790 --> 00:25:18.100
+<v Ken Nagle>Very creepy.</v>
+
+00:25:19.840 --> 00:25:21.360
+<v Ken Nagle>So Algeria? Cameroon is</v>
+
+00:25:22.060 --> 00:25:24.250
+<v Ken Nagle>the cosmic horror</v>
+
+00:25:25.570 --> 00:25:47.400
+<v Ken Nagle>only hinted at, right? Yeah, and Chef in stride. But now a full blown El Draws defied werewolves, Eldrazi, Ified humans going crazy everywhere. So more transform cards. This time they become Colossal Drazi. That's a thing we did on the backsides of a lot of the cards,</v>
+
+00:25:49.880 --> 00:25:57.960
+<v Ken Nagle>and we tried to play up a sense of dread, right? So the werewolves actually flip in a different way, and that's it.</v>
+
+00:25:59.070 --> 00:26:00.990
+<v Ken Nagle>There's some anticipation to it.</v>
+
+00:26:03.070 --> 00:26:31.940
+<v Ken Nagle>Your creatures could spring forth from other ones, right? So we, we tried to get the evolved theme big and loud and the top that all off at a pretty crazy PowerPoint slide that got a lot of Wows that would show the 2 angels that would form Bruzella, right? They would Bruna and Gisela could flip over and meld into Bruzella, right?</v>
+
+00:26:32.150 --> 00:26:38.170
+<v Ken Nagle>Voice of nightmares. So I had animated on the slide. It wasn't real yet you but.</v>
+
+00:26:39.620 --> 00:26:56.600
+<v Mark Rosewater>Behind here's behind the scenes thing for the audience. You have been trying to figure out how to make some sort of mechanic where things came together like in new for Exia. That was one in mechanics that ended up getting caught, but it was a it was a passion of yours to try to figure out. And then you realize that double faced cards could could get you there.</v>
+
+00:26:57.430 --> 00:27:13.630
+<v Ken Nagle>Right. Yeah, I just something fun that cards could do in general. She could, you know, smash them together and get something bigger and better. So tried it multiple times and needed the transform, the backside of two different transform cards to get there</v>
+
+00:27:14.630 --> 00:27:22.410
+<v Ken Nagle>for the, you know, 3 meld pairs in Eldrick Moon. OK, so that was BFM inspired right? Yeah, the first time that was.</v>
+
+00:27:22.420 --> 00:27:33.140
+<v Mark Rosewater>Done. Yeah, BFM in Unglued was the our first smashing cards together. OK, so the last premiere set that you led was Exelon, which you and I actually called together.</v>
+
+00:27:34.430 --> 00:27:45.260
+<v Ken Nagle>Right. Epsilon, the exploring plane where it's a new plane, so we had to fill it in with all the denizens, right? So we had</v>
+
+00:27:45.980 --> 00:27:59.040
+<v Ken Nagle>a couple sort of explorers, they were the pirates, they were the vampires, and then a couple sort of people that were already there. So we got merfolk, right?</v>
+
+00:28:00.800 --> 00:28:05.160
+<v Ken Nagle>They're they're defending the temple. There's a secret right to defend.</v>
+
+00:28:07.040 --> 00:28:24.930
+<v Ken Nagle>So we we tried to put a bunch. There's the explorer mechanic in general that's supposed to get a feeling of going on an adventure, right. And I, we started with a bunch of crazy grids for how the colors would work. I specifically remember dinosaurs being blue-green</v>
+
+00:28:26.370 --> 00:28:41.820
+<v Ken Nagle>because you could have big stompy monsters on the battlefield. But some, I guess, pleasing your swords in the ocean, right? Yeah, a Mosasaurus or two. However, after playing with iterations that were like that, we decided hey,</v>
+
+00:28:42.700 --> 00:28:43.330
+<v Ken Nagle>umm,</v>
+
+00:28:44.240 --> 00:28:53.260
+<v Ken Nagle>we need more. I think people are gonna want more dinosaurs than this. So we swapped them Anaya and sort of decided, hey, maybe the</v>
+
+00:28:54.120 --> 00:28:54.800
+<v Ken Nagle>the big</v>
+
+00:28:55.490 --> 00:28:59.330
+<v Ken Nagle>plant eaters and maybe the terror Saurs would be white, right?</v>
+
+00:28:59.340 --> 00:29:14.850
+<v Mark Rosewater>Yeah, the problem we had the the problem we had when they were blue-green was they were just one archetype. And so many people wanted to drop dinosaurs that everyone was fighting over blue-green. And we're like, oh, dinosaurs are cool. Let's let's let's look in more colors so more people can draft them.</v>
+
+00:29:15.810 --> 00:29:26.900
+<v Ken Nagle>Right. So eventually, wiggling a a wiggling things around, we decided that people would like the pirates and the dinosaurs the most. So they got three different colors</v>
+
+00:29:27.600 --> 00:29:46.010
+<v Ken Nagle>and then the smaller tribes got to be vampires and merfolk. So and we we gave them as fresh color, right? Merfolk a green and Ben Paris get white. So I mean, we tried to be fresh all around because that's what a new plate needs to be, needs to have, you know, self identity, something that hasn't been done before.</v>
+
+00:29:47.300 --> 00:30:00.530
+<v Mark Rosewater>Yeah, man, it wasn't that we thought people wouldn't like vampires or merfolk, just we had done a lot of merfolk and vampires and Magic history and dinosaurs and pirates were mostly new. I mean, we had touched on a little bit, but mostly we're new tribes that you could build.</v>
+
+00:30:03.230 --> 00:30:15.160
+<v Ken Nagle>Yeah, so we felt that there's a bunch of stuff or, you know, pent up rage or pent up emotion or pent up wants to actually give Ramirez the patrio, right? The true calling</v>
+
+00:30:16.470 --> 00:30:20.590
+<v Ken Nagle>and to not accidentally make dinosaurs like Allosaurus Writer</v>
+
+00:30:22.200 --> 00:30:23.650
+<v Ken Nagle>right to do them justice.</v>
+
+00:30:24.520 --> 00:30:32.190
+<v Mark Rosewater>So, Ken, I'm almost at my desk here, So I'm just curious looking back. I mean, you've been a wizard for how many years now?</v>
+
+00:30:33.740 --> 00:30:39.830
+<v Ken Nagle>Since January 15, 2007. So that's 13 years plus coronavirus rate.</v>
+
+00:30:40.040 --> 00:30:49.130
+<v Mark Rosewater>So what? So sort of a sum up sort of your your time working on magic. What if you had to give a a parting thought on it?</v>
+
+00:30:51.370 --> 00:31:05.670
+<v Ken Nagle>What I like to say is Magic's a big game, but it's only getting bigger and it's a very voracious and hungry beast and it will always want new cards, and that's what I'm here for.</v>
+
+00:31:06.870 --> 00:31:17.640
+<v Mark Rosewater>But anyway, it's been a, it's always a pleasure to Ken and I have been in many, many, many teams together. In fact, we're on, we're on a team now doing cool stuff in the future that you guys can't know about yet, but it's always fun to work with you, Ken,</v>
+
+00:31:19.860 --> 00:31:21.520
+<v Mark Rosewater>but go ahead.</v>
+
+00:31:22.380 --> 00:31:29.690
+<v Ken Nagle>Yeah, thanks everyone. Enjoy the interview and hopefully we'll have longer track to works.</v>
+
+00:31:30.860 --> 00:31:40.900
+<v Mark Rosewater>But anyway, guys, I now see my desk, so we all know that means this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thanks, Ken, for joining us.</v>
+
+00:31:42.690 --> 00:31:43.600
+<v Ken Nagle>Thank you, Mark.</v>
+
+00:31:43.690 --> 00:31:46.760
+<v Mark Rosewater>And you guys, I'll see you all next time. Bye bye.</v>

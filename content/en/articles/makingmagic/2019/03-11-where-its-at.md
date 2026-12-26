@@ -364,14 +364,12 @@ This podcast is the eighth in my Ravnica guild series. In this podcast, I talk a
 
 ##### #618: Broadwaycon, Part 1
 
-##### #618: Broadwaycon, Part 1
-
 37:46
 
 My eldest daughter, Rachel, and I traveled to New York to go to a convention about New York theater. This is part one of a two-part series about that trip.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork618_broadwayconpart1_uSn26Dji.mp3)
+[Listen and read the transcript](/podcasts/366c99d06cf8801faf95744c24bc6197d2f9ff52d2809a07a67b18ec20b3585c) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork618_broadwayconpart1_uSn26Dji.mp3)
 
 *   [**Episode 616**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork616_rakdos_vH84Yudi.mp3) Rakdos
 *   [**Episode 615**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork615_azorius_klQ43Iu5.mp3) Azorius
-*   [**Episode 614**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork614_lorwyncardspart4_h1nA43yA.mp3) *Lorwyn* Cards, Part 4
+*   [**Episode 614**](/podcasts/0ae98ca9b00a667460f57e2aafbd75f62f486402384739d7016ab12a0642c633) *Lorwyn* Cards, Part 4 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork614_lorwyncardspart4_h1nA43yA.mp3)

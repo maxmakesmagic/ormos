@@ -214,13 +214,11 @@ Until then, may you proliferate with a battlefield full of counters.
 
 ##### #625: Lessons Learned – GRN & RNA
 
-##### #625: Lessons Learned – GRN & RNA
-
 31:04
 
 This is another in my "Lessons Learned" series where I talk about the lessons I've picked up from sets I've led or co-led. In this podcast, I talk about *Guilds of Ravnica* and *Ravnica Allegiance* (as the vision design for them was done together).
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork625_lessonslearned_grnrna_0opL43Ur.mp3)
+[Listen and read the transcript](/podcasts/c84348ec159cce11f1e7791263a5d93f9f8aca3fb1da2f7b7fb82135ea846020) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork625_lessonslearned_grnrna_0opL43Ur.mp3)
 
   
 
@@ -228,14 +226,12 @@ This is another in my "Lessons Learned" series where I talk about the lessons I'
 
 ##### #626: Magic Golden Rules
 
-##### #626: Magic Golden Rules
-
 30:22
 
 *Magic* has a number of golden rules, and today, I talk about what they are and why they're so important to design.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork626_magicgoldenrules_u2U5gSjI.mp3)
+[Listen and read the transcript](/podcasts/844b05c398c28c8b7e95ef2a21888e09e712c9abcc703e730aa8ef61e8ffb4bf) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork626_magicgoldenrules_u2U5gSjI.mp3)
 
-*   [**Episode 624**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork624_playdays_yh0y1AF3.mp3) Play Days
-*   [**Episode 623**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork623_mailbagcolumns_8Id1LdP2.mp3) Mailbag Columns
-*   [**Episode 622**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork622_briandavidmarshall_1yOdji30.mp3) Brian David-Marshall
+*   [**Episode 624**](/podcasts/895589a3d9c40ff4cb9ad9ecb5eb1aa57cdc0d5b3f9adc3d25853d8f03b0aed4) Play Days · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork624_playdays_yh0y1AF3.mp3)
+*   [**Episode 623**](/podcasts/6c55c21fc0d0e2d567436bfcf2b83865ab951e50da17dc742e7c0d53a76ac515) Mailbag Columns · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork623_mailbagcolumns_8Id1LdP2.mp3)
+*   [**Episode 622**](/podcasts/c042c4850953be71851e192294b5369acdc13ac75dfd0b0d85a031945257c6fc) Brian David-Marshall · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork622_briandavidmarshall_1yOdji30.mp3)

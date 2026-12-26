@@ -299,3 +299,11 @@ We've hit our word count for today. Next week, you'll see the second half of the
 Join me next week for part two.
 
 Until then, I hope you enjoy this peek behind the curtain.
+
+### Drive to Work
+
+*   [**Episode 826**](/podcasts/433d1bf522f552c123209955acd20db6db356106babaf322ab436167318a682a) Legendary Artifacts, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork826_legendaryartifactspt2_su37Dhsy.mp3)
+*   [**Episode 825**](/podcasts/7579ccc05f28f42f1877064f0d90e0c22f8a25fafda2cbe6fdb413955c688f84) Strixhaven with Ari Nieh · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork825_stxwithari_Jw37dy33.mp3)
+*   [**Episode 824**](/podcasts/3bc88612223bbc953a52d098351c2457f83e259d087ce632352450332f57ccf2) Kaldheim with Ethan Fleischer · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork824_khmwithethan_asdehydh.mp3)
+*   [**Episode 823**](/podcasts/228003719eae9abdb3b4d90cfd9bbaf98cf790e3bd0bbc602965da56fc549b01) Strixhaven Design, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork823_stxdesignpart2_6Dhweydf.mp3)
+*   [**Episode 822**](/podcasts/a6ebba63016fa6c6e48c2777f2c6d7caf1c512683bf5eec988854b203135a3a1) Strixhaven Design, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork822_stxdesignpart1_37DwgeEd.mp3)

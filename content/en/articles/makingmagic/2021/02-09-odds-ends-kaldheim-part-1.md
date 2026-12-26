@@ -185,13 +185,11 @@ Until then, may you keep asking questions.
 
 ##### #805: Olivia Gobert-Hicks
 
-##### #805: Olivia Gobert-Hicks
-
 32:33
 
 In this podcast, I interview Olivia Gobert-Hicks to talk about Commander, cosplaying, and the *Magic* community.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork805_oliviagoberthicks_UhwG827D.mp3)
+[Listen and read the transcript](/podcasts/4c9f6754c1b4c0bac7cb3c44b15ef85db3a378c390af35526f8c428cba3b86ad) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork805_oliviagoberthicks_UhwG827D.mp3)
 
   
 
@@ -199,14 +197,12 @@ In this podcast, I interview Olivia Gobert-Hicks to talk about Commander, cospla
 
 ##### #806: Angels, Part 1
 
-##### #806: Angels, Part 1
-
 31:37
 
 In this podcast, I begin from *Alpha* and start talking about Angel cards and their design.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork806_angelspart1_Udjw72yS.mp3)
+[Listen and read the transcript](/podcasts/681b2421afe0cd45f80146aae8a4fdf244785cc86219648f9673cc0d209fb9be) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork806_angelspart1_Udjw72yS.mp3)
 
-*   [**Episode 804**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork804_luisscottvargas_H3Ts83Ds.mp3) Luis Scott-Vargas
-*   [**Episode 803**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork803_khmpart2_eEyds8uD.mp3) *Kaldheim*, Part 2
-*   [**Episode 802**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork802_khmpart1_38Dye89s.mp3) *Kaldheim*, Part 1
+*   [**Episode 804**](/podcasts/a0831b5bdfa9ee72ebcaa087b429bad98bff757239f34342ea030dbb63771218) Luis Scott-Vargas · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork804_luisscottvargas_H3Ts83Ds.mp3)
+*   [**Episode 803**](/podcasts/c773328bc8bdff75f310b4657791542be08b077e4d3f0ff7556e82e7c1621e33) *Kaldheim*, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork803_khmpart2_eEyds8uD.mp3)
+*   [**Episode 802**](/podcasts/5a5d56577ba8147c8e434cdd6fe08c8514c7d4f369e9e72b24034bfc8cad487d) *Kaldheim*, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork802_khmpart1_38Dye89s.mp3)

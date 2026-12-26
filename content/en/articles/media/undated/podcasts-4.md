@@ -69,17 +69,13 @@ Nov 6 2020
 
 ##### #790: Antiquities, Part 1
 
-##### #790: Antiquities, Part 1
-
 33:44
 
 This is part one of a two-part series on the design of *Antiquities*, *Magic*'s second-ever expansion, where I talk about how the set got made and then go through the design of every card.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork790_antiquitiespart1_Yus83Ydo.mp3) 
+[Listen and read the transcript](/podcasts/fd46be6ad3512e5d6fdb690e1fd2854fbbb59833b1c4aedf32eb35e747a27a5e) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork790_antiquitiespart1_Yus83Ydo.mp3)
 
 Nov 6 2020 
-
-##### #789: Brian David-Marshall
 
 ##### #789: Brian David-Marshall
 
@@ -87,11 +83,9 @@ Nov 6 2020
 
 In this podcast, I interview Brian David-Marshall on the many roles he's played in *Magic*, from tournament organizer and store owner to commentator and *Magic* historian.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork789_briandavidmarshall_7TwU6sDd.mp3) 
+[Listen and read the transcript](/podcasts/22646ed92bb7c037a037a8ac18a4795faf2012559bb217d166ea27ce747c9bec) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork789_briandavidmarshall_7TwU6sDd.mp3)
 
 Oct 30 2020 
-
-##### #788: 25 Years
 
 ##### #788: 25 Years
 
@@ -99,11 +93,9 @@ Oct 30 2020
 
 October 30, 2020 was my 25th anniversary of working at Wizards. In this podcast, I talk about the many things I've done in those 25 years.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork788_25years_J2dUs09D.mp3) 
+[Listen and read the transcript](/podcasts/3a423b3a2e554eee091fbc782a8bf9781046e440874c60e5b3df5ec8616b872b) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork788_25years_J2dUs09D.mp3)
 
 Oct 30 2020 
-
-##### #787: Henry Stern
 
 ##### #787: Henry Stern
 
@@ -111,11 +103,9 @@ Oct 30 2020
 
 In this podcast, I interview Henry Stern, a longtime member of R&D and former pro player.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork787_henrystern_Uw3Due9w.mp3) 
+[Listen and read the transcript](/podcasts/1dabfb0cd017ffdbb49748a128e9cc31e40efeacbd3e769a8ccafeb8d77a96f6) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork787_henrystern_Uw3Due9w.mp3)
 
 Oct 23 2020 
-
-##### #786: Oozes
 
 ##### #786: Oozes
 
@@ -123,11 +113,9 @@ Oct 23 2020
 
 *Magic* has 32 Oozes. (I'm not talking about you, Changelings.) I talk about them all.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork786_oozes_Si93Usd0.mp3) 
+[Listen and read the transcript](/podcasts/151c6a0b941e6361a7a24d04bb83cfc6da347959527de34169b8f367250118df) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork786_oozes_Si93Usd0.mp3)
 
 Oct 23 2020 
-
-##### #785: Scott Larabee
 
 ##### #785: Scott Larabee
 
@@ -135,11 +123,9 @@ Oct 23 2020
 
 In this podcast, I interview Scott Larabee, the esports senior league operations manager. We talk about his many years of running tournaments.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork785_scottlarabee_js39Aasi.mp3) 
+[Listen and read the transcript](/podcasts/b4319bda198696d6f0df33d7d14d4160c607a2683e80bcd72bd7e7fa980c138d) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork785_scottlarabee_js39Aasi.mp3)
 
 Oct 16 2020 
-
-##### #784: It's All Magic
 
 ##### #784: It's All Magic
 
@@ -147,11 +133,9 @@ Oct 16 2020
 
 I talk about an issue that's near and dear to my heart: how to make the *Magic* community even better.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork784_itsallmagic_M2Sds8iU.mp3) 
+[Listen and read the transcript](/podcasts/7464682e8a46b403481d454704fb00a3615da4db14173d2c6e10a0efe0665343) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork784_itsallmagic_M2Sds8iU.mp3)
 
 Oct 16 2020 
-
-##### #783: Jules Robins
 
 ##### #783: Jules Robins
 
@@ -159,7 +143,7 @@ Oct 16 2020
 
 In this podcast, I interview Jules Robins, an R&D designer who's worked on numerous products and is the lead set designer of both *Commander Legends* and *Dungeons & Dragons: Adventures in the Forgotten Realms*. (We only talk a little about his two set leads, as neither is out yet.)
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork783_julesrobins_Us23ShdD.mp3) 
+[Listen and read the transcript](/podcasts/83efa09da9da4d63f24fb579eb648dc898522024cadceb48ed1e162ac1017029) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork783_julesrobins_Us23ShdD.mp3)
 
 Oct 9 2020 
 
@@ -177,17 +161,13 @@ Oct 9 2020
 
 ##### #781: Ken Nagle
 
-##### #781: Ken Nagle
-
 31:47
 
 In this podcast, I interview Ken Nagle, runner-up of the first *Great Designer Search* and longtime R&D member.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork781_kennagle_Ouw86Ds0.mp3) 
+[Listen and read the transcript](/podcasts/a89501c0b9c9e0d46558b54080ed1a281bc7dbb73e6360291af12bd556b10efe) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork781_kennagle_Ouw86Ds0.mp3)
 
 Oct 2 2020 
-
-##### #780: Four-Color Factions
 
 ##### #780: Four-Color Factions
 
@@ -195,11 +175,9 @@ Oct 2 2020
 
 This topic started from a question on my blog talking about the difficulty in designing four-color faction worlds and sets.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork780_fourcolorfactions_28Ysh8Ds.mp3) 
+[Listen and read the transcript](/podcasts/9d7613ec1572dba92e480e13a539906f665f61f3967fbf2d36b9d3dd882119de) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork780_fourcolorfactions_28Ysh8Ds.mp3)
 
 Oct 2 2020 
-
-##### #779: Worth Wollpert
 
 ##### #779: Worth Wollpert
 
@@ -207,7 +185,7 @@ Oct 2 2020
 
 In this podcast, I interview Worth Wollpert and talk about his time in *Magic* R&D and running *Magic Online*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork779_worthwollpert_snw823nD.mp3) 
+[Listen and read the transcript](/podcasts/f29e1b7308b442703d23e8417a3c1ce139d4147c0ea480e6333ac23605120ba3) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork779_worthwollpert_snw823nD.mp3)
 
 Oct 2 2020 
 
@@ -221,23 +199,19 @@ Sep 24 2020
 
 ##### #778: Evergreen Origins
 
-##### #778: Evergreen Origins
-
 30:43
 
 This is another of my trivia podcasts. This time I look at all the current evergreen keywords (all 35 of them) and have you guess whether they were used and named in *Alpha*, started but not named in *Alpha*, or started and named after *Alpha*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork778_evergreenorigins_Idks23DS.mp3) 
+[Listen and read the transcript](/podcasts/3e3691775300b7367d5bd7ce3d7b565bde4a7fc49348df365f44e8ffc28a63e7) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork778_evergreenorigins_Idks23DS.mp3)
 
 Sep 24 2020 
 
 ##### #777: Elaine Chase
 
-##### #777: Elaine Chase
-
 In this podcast, I interview Elaine Chase who has held many jobs with *Magic* over the years, including working in R&D, brand, and esports.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork777_elainechase_js8Dw92D.mp3) 
+[Listen and read the transcript](/podcasts/1f0fa49248053421bb8f4bca22c91752009dc39ab8cbd70fab95ff7850381701) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork777_elainechase_js8Dw92D.mp3)
 
 Sep 18 2020 
 
@@ -253,17 +227,13 @@ Sep 18 2020
 
 ##### #776: Zendikar Rising
 
-##### #776: Zendikar Rising
-
 34:57
 
 I tell the story of *Zendikar Rising*'s design.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork776_zendikarrising_olDw82oS.mp3) 
+[Listen and read the transcript](/podcasts/973d2d420967dbc599211d12a2f3031c794ca4dc95a70fcc3163bc7d70040a66) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork776_zendikarrising_olDw82oS.mp3)
 
 Sep 18 2020 
-
-##### #775: Rachel Agnes
 
 ##### #775: Rachel Agnes
 
@@ -271,21 +241,17 @@ Sep 18 2020
 
 In this podcast, I interview Rachel Agnes, *Magic* brand manager. What does she do and how did she come to do it? Listen in and find out.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork775_rachelagnes_8Ds9sSWa.mp3) 
+[Listen and read the transcript](/podcasts/bd35398d9607d2c0f54038c3c8f2650638bbbd0332a2f5d033d515b6db36f401) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork775_rachelagnes_8Ds9sSWa.mp3)
 
 Sep 11 2020 
-
-##### #773: Adam Prosak
 
 ##### #773: Adam Prosak
 
 In this podcast, I interview Adam Prosak, a *Magic* designer who most recently led the set design for *Core Set 2021*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork773_adamprosak_Kw4O32Pd.mp3) 
+[Listen and read the transcript](/podcasts/8600442f8f1e81d75e9a4db42b33f369e22a258b78af45edbf7c8c6a7e820377) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork773_adamprosak_Kw4O32Pd.mp3)
 
 Sep 11 2020 
-
-##### #774: Replies with Rachel #5
 
 ##### #774: Replies with Rachel #5
 
@@ -293,6 +259,6 @@ Sep 11 2020
 
 Before Rachel heads back to college, I thought it would be fun to do another mailbag podcast with her.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork774_replieswithrachel5_su23S9dD.mp3) 
+[Listen and read the transcript](/podcasts/a2d4a59e9f7618ddedcd9020b15f488e35bcabf0321ffe0ed732053e4779566d) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork774_replieswithrachel5_su23S9dD.mp3)
 
 Load more Podcasts

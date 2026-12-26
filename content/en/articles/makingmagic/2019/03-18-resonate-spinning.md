@@ -196,13 +196,11 @@ Until then, may you bond with the game in ways that bring you joy.
 
 ##### #619: Broadwaycon, Part 2
 
-##### #619: Broadwaycon, Part 2
-
 32:31
 
 My eldest daughter, Rachel, and I traveled to New York to go to a convention about New York theater. This is part two of a two-part series about that trip.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork619_broadwayconpart2_d8xEhL2i.mp3)
+[Listen and read the transcript](/podcasts/77fd692b85a671e8c39142bfe7822ddbe6c80b58c23ac2f04934967ed8b20c5b) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork619_broadwayconpart2_d8xEhL2i.mp3)
 
   
 
@@ -218,6 +216,6 @@ This podcast is the ninth in my Ravnica guild series. In this podcast, I talk ab
 
 [Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork620_orzhov_b34Fd0aD.mp3)
 
-*   [**Episode 618**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork618_broadwayconpart1_uSn26Dji.mp3) Broadwaycon, Part 1
+*   [**Episode 618**](/podcasts/366c99d06cf8801faf95744c24bc6197d2f9ff52d2809a07a67b18ec20b3585c) Broadwaycon, Part 1 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork618_broadwayconpart1_uSn26Dji.mp3)
 *   [**Episode 617**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork617_gruul_lUr9dIus.mp3) Gruul
 *   [**Episode 616**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork616_rakdos_vH84Yudi.mp3) Rakdos

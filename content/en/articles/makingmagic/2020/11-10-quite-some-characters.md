@@ -227,13 +227,11 @@ Until then, may you have as much fun playing with the characters as we had makin
 
 ##### #789: Brian David-Marshall
 
-##### #789: Brian David-Marshall
-
 32:06
 
 In this podcast, I interview Brian David-Marshall on the many roles he's played in *Magic*, from tournament organizer and store owner to commentator and *Magic* historian.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork789_briandavidmarshall_7TwU6sDd.mp3)
+[Listen and read the transcript](/podcasts/22646ed92bb7c037a037a8ac18a4795faf2012559bb217d166ea27ce747c9bec) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork789_briandavidmarshall_7TwU6sDd.mp3)
 
   
 
@@ -241,14 +239,12 @@ In this podcast, I interview Brian David-Marshall on the many roles he's played 
 
 ##### #790: Antiquities, Part 1
 
-##### #790: Antiquities, Part 1
-
 33:44
 
 This is part one of a two-part series on the design of *Antiquities*, *Magic*'s second-ever expansion, where I talk about how the set got made and then go through the design of every card.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork790_antiquitiespart1_Yus83Ydo.mp3)
+[Listen and read the transcript](/podcasts/fd46be6ad3512e5d6fdb690e1fd2854fbbb59833b1c4aedf32eb35e747a27a5e) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork790_antiquitiespart1_Yus83Ydo.mp3)
 
-*   [**Episode 788**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork788_25years_J2dUs09D.mp3) 25 Years
-*   [**Episode 787**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork787_henrystern_Uw3Due9w.mp3) Henry Stern
-*   [**Episode 786**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork786_oozes_Si93Usd0.mp3) Oozes
+*   [**Episode 788**](/podcasts/3a423b3a2e554eee091fbc782a8bf9781046e440874c60e5b3df5ec8616b872b) 25 Years · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork788_25years_J2dUs09D.mp3)
+*   [**Episode 787**](/podcasts/1dabfb0cd017ffdbb49748a128e9cc31e40efeacbd3e769a8ccafeb8d77a96f6) Henry Stern · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork787_henrystern_Uw3Due9w.mp3)
+*   [**Episode 786**](/podcasts/151c6a0b941e6361a7a24d04bb83cfc6da347959527de34169b8f367250118df) Oozes · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork786_oozes_Si93Usd0.mp3)

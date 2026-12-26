@@ -69,27 +69,21 @@ Sep 17 2021
 
 ##### #870: Innistrad: Midnight Hunt Design
 
-##### #870: Innistrad: Midnight Hunt Design
-
 31:18
 
 I talk about the design of *Innistrad: Midnight Hunt*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork870_middesign_237sdywe.mp3) 
+[Listen and read the transcript](/podcasts/15763a0f356d981e372d662bd2512995c98f56e0cc8b6a8245ac25888ebe05c2) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork870_middesign_237sdywe.mp3)
 
 Sep 17 2021 
 
 ##### #869: Midnight Hunt Commander with Corey Bowen
 
-##### #869: Midnight Hunt Commander with Corey Bowen
-
 I sit down with Designer Corey Bowen to talk about how the Commander decks for *Innistrad: Midnight Hunt* were created.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork869_midcommanderdecks_37hsdywe.mp3) 
+[Listen and read the transcript](/podcasts/ce302cfa435afac8c3cb168efafa7739d64d5d57640d803812de521490bfc5c0) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork869_midcommanderdecks_37hsdywe.mp3)
 
 Sep 10 2021 
-
-##### #867: Unstable with Glenn Jones
 
 ##### #867: Unstable with Glenn Jones
 
@@ -97,11 +91,9 @@ Sep 10 2021
 
 I sit down with former Editor (and now Game Designer) Glenn Jones to talk about the editing of *Unstable*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork867_unstablewithglenn_238sdjwy.mp3) 
+[Listen and read the transcript](/podcasts/dfd8649d6fb8eb43bfc7cdb8c94d68c6227ff605a355e3e574201a5f9bf53deb) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork867_unstablewithglenn_238sdjwy.mp3)
 
 Sep 10 2021 
-
-##### #868: Magic Showcase 2021 Video
 
 ##### #868: Magic Showcase 2021 Video
 
@@ -109,11 +101,9 @@ Sep 10 2021
 
 I went to Los Angeles to shoot the video announcing the products of 2022. This podcast tells the story of my trip.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork868_mtgshowcase2021video_Ju237sfh.mp3) 
+[Listen and read the transcript](/podcasts/a33139e3caa44eca3b4a69b1d1c25d7c483e8c5669fac56b7d5583077f86fff0) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork868_mtgshowcase2021video_Ju237sfh.mp3)
 
 Sep 3 2021 
-
-##### #866: Equipment, Part 2
 
 ##### #866: Equipment, Part 2
 
@@ -121,21 +111,17 @@ Sep 3 2021
 
 In this podcast, I continue talking about the history of the Equipment subtype and share some card-by-card design stories.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork866_equipmentpart2_237hsdge.mp3) 
+[Listen and read the transcript](/podcasts/2042f5467e041b8cc95f49b5513b22e84aed1ea9c1d862b004ee9805edbd7ca0) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork866_equipmentpart2_237hsdge.mp3)
 
 Sep 3 2021 
 
 ##### #865: Strixhaven with Taylor Ingvarsson
 
-##### #865: Strixhaven with Taylor Ingvarsson
-
 I sit down with Art Director Taylor Ingvarsson to talk about the art design of *Strixhaven*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork865_stxwithtaylor_j23hdhwy.mp3) 
+[Listen and read the transcript](/podcasts/4d0703d077680ff3279827b7135a6c6f2a41494cb9e7eeed3df8f24367fcd740) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork865_stxwithtaylor_j23hdhwy.mp3)
 
 Aug 27 2021 
-
-##### #864: Equipment, Part 1
 
 ##### #864: Equipment, Part 1
 
@@ -143,11 +129,9 @@ Aug 27 2021
 
 In this podcast, I start talking about the history of the Equipment subtype and share some card-by-card design stories.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork864_equipmentpart1_djfwuehE.mp3) 
+[Listen and read the transcript](/podcasts/9d686ee468367d17fe6244db26a33cf358e4f1e3076f198f17cac29b83e79ec8) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork864_equipmentpart1_djfwuehE.mp3)
 
 Aug 27 2021 
-
-##### #863: Shards of Alara with Devin Low
 
 ##### #863: Shards of Alara with Devin Low
 
@@ -155,11 +139,9 @@ Aug 27 2021
 
 I sit down with former R&D member Devin Low to talk about the design of *Shards of Alara*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork863_shardsofalarawithdevin_jwue77sd.mp3) 
+[Listen and read the transcript](/podcasts/2faf94db4b51b371a03a5c60af2bad0e5b95ec8e4b2b16956be27fbe13d15b28) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork863_shardsofalarawithdevin_jwue77sd.mp3)
 
 Aug 20 2021 
-
-##### #862: Obsoleted Things
 
 ##### #862: Obsoleted Things
 
@@ -167,11 +149,9 @@ Aug 20 2021
 
 In this podcast, I explore the history of the many things *Magic* has stopped using.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork862_obsoletedthings_Jsuu28jf.mp3) 
+[Listen and read the transcript](/podcasts/d15373af6dffae54687ebb3e34302a04370d4a987c185eff1eb586005c2a54ad) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork862_obsoletedthings_Jsuu28jf.mp3)
 
 Aug 20 2021 
-
-##### #861: Antiquities with Skaff Elias
 
 ##### #861: Antiquities with Skaff Elias
 
@@ -179,7 +159,7 @@ Aug 20 2021
 
 I sit down with former R&D member Skaff Elias to talk about the design of *Antiquities*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork861_atqwithskaff_Kwi8fhyy.mp3) 
+[Listen and read the transcript](/podcasts/b8ac4325027dc657089c6e8a57ab975ad22d04430dae7b5767697259303a2457) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork861_atqwithskaff_Kwi8fhyy.mp3)
 
 Aug 19 2021 
 
@@ -193,17 +173,13 @@ Aug 13 2021
 
 ##### #860: Sagas
 
-##### #860: Sagas
-
 30:56
 
 In this podcast, I explore the history of the popular enchantment subtype Sagas.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork860_sagas_su28sdhf.mp3) 
+[Listen and read the transcript](/podcasts/43d44600b84c47586976653b90fa456cc815ace9829536bc7a9e5fee616d894d) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork860_sagas_su28sdhf.mp3)
 
 Aug 13 2021 
-
-##### #859: Replies with Rachel #6
 
 ##### #859: Replies with Rachel #6
 
@@ -211,7 +187,7 @@ Aug 13 2021
 
 From time to time, I sit down and answer reader questions with my eldest daughter Rachel.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork859_replieswithrachel6_sh77hdfh.mp3) 
+[Listen and read the transcript](/podcasts/5aeb52445ad1b290926313aca0996a8a3bae2f00958e581680d4d7d31c493cb5) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork859_replieswithrachel6_sh77hdfh.mp3)
 
 Aug 6 2021 
 
@@ -227,17 +203,13 @@ Aug 6 2021
 
 ##### #858: Vanity Cards
 
-##### #858: Vanity Cards
-
 29:54
 
 In this podcast, I talk about what a vanity card is and walk through all the ones, that I could remember, in *Magic*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork858_vanitycards_Jsd77whf.mp3) 
+[Listen and read the transcript](/podcasts/bcb87bd7128ff7c965ab0b710a17ab37475c38500e83f698ae72b4a6c2d1f550) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork858_vanitycards_Jsd77whf.mp3)
 
 Aug 6 2021 
-
-##### #857: AFR with Jules Robins
 
 ##### #857: AFR with Jules Robins
 
@@ -245,11 +217,9 @@ Aug 6 2021
 
 I sit down with Designer Jules Robins to talk about the design of *Adventures in the Forgotten Realms.*
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork857_afrwithjules_j2u37fhw.mp3) 
+[Listen and read the transcript](/podcasts/83bbfe6463433ad3cd9d4b776941587f37ac1eec3f98eb2ea6b467b3f74665b6) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork857_afrwithjules_j2u37fhw.mp3)
 
 Jul 30 2021 
-
-##### #856: Parasitism
 
 ##### #856: Parasitism
 
@@ -257,11 +227,9 @@ Jul 30 2021
 
 In this podcast, I talk about what the term "parasitism" means in *Magic* design and then look at the mechanics in Standard and talk about how parasitic they are.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork856_parasitism_jwu37ysf.mp3) 
+[Listen and read the transcript](/podcasts/e5e8fbf7820dce6fddfdf49cf9f125951c517197f6f76d7c3afeea5065543b78) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork856_parasitism_jwu37ysf.mp3)
 
 Jul 30 2021 
-
-##### #855: Ice Age with Chris Page
 
 ##### #855: Ice Age with Chris Page
 
@@ -269,7 +237,7 @@ Jul 30 2021
 
 I sit down with designer Chris page to talk about the design of *Ice Age.*
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork855_iceagewithchris_J237sdfh.mp3) 
+[Listen and read the transcript](/podcasts/c5a5ebb3daed609a9e94377fdfe94e3a6ba298bad4bee24eb3f1d1580c139804) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork855_iceagewithchris_J237sdfh.mp3)
 
 Jul 30 2021 
 
@@ -283,12 +251,10 @@ Jul 23 2021
 
 ##### #854: Creature Tokens, Part 2
 
-##### #854: Creature Tokens, Part 2
-
 33:12
 
 In this podcast, I continue to talk about the history of creature tokens in *Magic*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork854_creaturetokenspart2_DKj23hfh.mp3) 
+[Listen and read the transcript](/podcasts/e5ea362f4649c1d35fc8cb421a13ea329f368c378294bf04a19dff0c3accb26f) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork854_creaturetokenspart2_DKj23hfh.mp3)
 
 Load more Podcasts

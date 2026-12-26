@@ -246,11 +246,9 @@ Until then, may your games end happily ever after.
 
 ##### #673: Banned & Restricted, Part 4
 
-##### #673: Banned & Restricted, Part 4
-
 This is part four of a four-part series on all the banned or restricted cards I had a hand in designing.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork673_bannedrestrictedcardspart4_fjDe83Yd.mp3)
+[Listen and read the transcript](/podcasts/5f29060469bd5cd1b2746da2f7e836d536840869c1d6e1600aadbc82ca7f7e15) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork673_bannedrestrictedcardspart4_fjDe83Yd.mp3)
 
   
 
@@ -258,14 +256,12 @@ This is part four of a four-part series on all the banned or restricted cards I 
 
 ##### #674: SDCC 2019
 
-##### #674: SDCC 2019
-
 33:39
 
 As is normal, I went to San Diego Comic-Con, but this year, I got to reveal *Throne of Eldraine* to the world. It was quite fun. In this podcast, I fill you in on my entire trip.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork674_sdcc2019_jYie03eD.mp3)
+[Listen and read the transcript](/podcasts/b01dbb42f51371e141b0ca476309e8a7e321c91b38adb6875eac8600683b936a) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork674_sdcc2019_jYie03eD.mp3)
 
-*   [**Episode 672**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork672_bannedrestrictedcardspart3_AHdwH38d.mp3) Banned & Restricted, Part 3
-*   [**Episode 671**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork671_bannedrestrictedcardspart2_wDeILt23.mp3) Banned & Restricted, Part 2
-*   [**Episode 670**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork670_bannedrestrictedcardspart1_hD3uIL21.mp3) Banned & Restricted, Part 1
+*   [**Episode 672**](/podcasts/232f582a0fac6da5dfc676b9d2aef6c2dc9217a7eb55e1bed75425ffe564ff7d) Banned & Restricted, Part 3 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork672_bannedrestrictedcardspart3_AHdwH38d.mp3)
+*   [**Episode 671**](/podcasts/2efe8d0eb0613b842a41c39ce02af4e7ce2257b7d506eb16cfa50a5ae07b1555) Banned & Restricted, Part 2 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork671_bannedrestrictedcardspart2_wDeILt23.mp3)
+*   [**Episode 670**](/podcasts/7dbe880acb5dbd994553016e062d9190ba65a2e02a1edb991076084ded3760e8) Banned & Restricted, Part 1 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork670_bannedrestrictedcardspart1_hD3uIL21.mp3)

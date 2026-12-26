@@ -1,0 +1,565 @@
+WEBVTT
+
+00:00:00.630 --> 00:00:21.160
+<v Mark Rosewater>I'm pulling out of my driveway, we don't know what that means. It's time for another Drive to Work. OK, well last time I started talking about the design of legions and I only got to be which means that I'm not done yet. So today we will continue on talking all about the All Creature set.</v>
+
+00:00:22.550 --> 00:00:27.010
+<v Mark Rosewater>OK, so where did I leave off? Let's see, I left off with</v>
+
+00:00:27.880 --> 00:00:37.690
+<v Mark Rosewater>ohh, Caller of the Claw. This was a very good car. OK so Caller of the Claw was two in the green for a 22 elf.</v>
+
+00:00:38.510 --> 00:00:54.880
+<v Mark Rosewater>I had flash although it was written out cause flash did not exist yet as a keyword and when he came into play, for each creature of for each non non token creature that had gone to the graveyard of this turn you got a 22 bear token.</v>
+
+00:00:55.610 --> 00:00:57.330
+<v Mark Rosewater>And so the idea of this was</v>
+
+00:00:58.900 --> 00:01:28.770
+<v Mark Rosewater>we were trying to give green some answers to math, to mass removal. So the idea is I play a whole bunch of green creatures with green does plays lots of creatures, Your opponent somehow wipes the board. What do you as a green player do? And so we're like, so one of the things that's always fun is when you try to solve the problem in the color that you are doing, there's a lot of tendency to want to solve the color by having to do something it doesn't normally do. And like, oh, could it counter</v>
+
+00:01:28.860 --> 00:01:59.070
+<v Mark Rosewater>the, the mass removal spells? You know, it's like, no, that's not a green dyes. So we're saying, well, green does is green makes lots of creatures. That's what green does. Green overwhelms you with creatures or makes giant creatures. It does both. So the trick to doing that was, OK, well, what if green had a way to recoup its losses? You wipe away all bunch of creatures, green goes, bam, I got them all back. Maybe not exactly the ones that you got rid of, but at least, you know, if I have a whole bunch of creatures, I could turn them into something that is, you know, pretty potent</v>
+
+00:01:59.160 --> 00:01:59.890
+<v Mark Rosewater>as a response.</v>
+
+00:02:00.980 --> 00:02:17.910
+<v Mark Rosewater>Also, at the time, Green also was king of making 11 tokens. So there also was a chance where you could make 11 tokens, sacrificing some means, and then use this to replace all the sacrifices you just made with two, two creatures. This guy was pretty good. It saw tournament play.</v>
+
+00:02:19.210 --> 00:02:31.830
+<v Mark Rosewater>Yeah, it was definitely made with tournaments in mind. It was made as a green answer, and it was interesting in that, like it was proactive in that it both served as an answer, but also there were decks that that could proactively use it. And so it was a pretty fun card.</v>
+
+00:02:32.810 --> 00:03:02.880
+<v Mark Rosewater>Next, canopy crawler. So Canopy crawler was a for three in green, SO34 mana at 22 beasts with amplify one and tap plus 1 + 1 to target creature for each plus 1 + 1 counter. So the idea with this is the bigger you made a bunch of amplified creatures worth this way, which is you put into play, you amplify it and then based on how much you amplify it, it affects how strong it's activated ability is. And the way this one worked and a bunch of them worked, was you had to amplify</v>
+
+00:03:02.950 --> 00:03:28.330
+<v Mark Rosewater>is once or else you couldn't use the ability. So now notice that the creature costs four mana. Hopefully by the time you get this out, you still have an elf in your hand. And now the other thing would amplify is if you had an amplified card in your hand. Sometimes you play things in a different order to make sure that you had the correct creatures in your hand when you played the amplified creature. In general, we tried to make most amplified creatures a little on the cheaper side so that you'd have cards in your hand.</v>
+
+00:03:29.580 --> 00:03:39.960
+<v Mark Rosewater>And this is a good example of 1 where you know if you can get the number of high enough, this thing gets really potent. And so in a deck that's concentrated on</v>
+
+00:03:40.590 --> 00:03:48.570
+<v Mark Rosewater>fees, for example, this thing can be pretty potent. And remember, bees tend to be a little bigger, so at 4 mana you probably still have some beef sit in your hand.</v>
+
+00:03:50.130 --> 00:03:55.550
+<v Mark Rosewater>Next, Celestial Gatekeeper. Hold on one second. I did. I need to drink some water.</v>
+
+00:03:58.830 --> 00:04:05.600
+<v Mark Rosewater>Ah, OK. Celestial gatekeeper 3 White white SO5 Manafort 22 Bird cleric.</v>
+
+00:04:06.920 --> 00:04:17.130
+<v Mark Rosewater>I'll get back to burn Clark in a second. It's flying and when it dies, you exile it and return 2 target birds and or clerics to play.</v>
+
+00:04:18.250 --> 00:04:33.740
+<v Mark Rosewater>Bunch of things going on here. So First off, bird Clark, we talk about that. So I mentioned that Mirrodin is where we started doing race class. Well, one of the things you can see is we messed around a lot and this set with like a lot of the precursor to race classes sitting here.</v>
+
+00:04:36.330 --> 00:05:04.840
+<v Mark Rosewater>For example, this card, we wanted to affect birds and clerics. So what we did is thematically we decided to make it both a bird and a cleric. The set had avens, which were like bird like people, humanoid bird ash people. And the default was all through Odyssey, the Avon were bird soldiers. But in this that we started having some bird clerics actually might have been one or two bird clerics on Odyssey, but the idea was the admin actually kind of had</v>
+
+00:05:05.010 --> 00:05:08.700
+<v Mark Rosewater>he represented my both their race, which was bird and their class, which was soldier.</v>
+
+00:05:10.680 --> 00:05:38.950
+<v Mark Rosewater>So this car is interesting. So why is always sort of messed around a bit in the graveyard. I mean, if you go back to Alpha, it has resurrection, which got a car out of the graveyard. We took a little time trying to figure out what we wanted white to do. Finally, the spot we came up with, which this actually isn't quite what we came up with. Well, nowadays what white does is white gets back a little creatures and the idea is it constantly needs to fuel its army. And so it has some</v>
+
+00:05:39.900 --> 00:06:09.480
+<v Mark Rosewater>as it can usually get them back to hand, but sometimes it gets them back to play. Actually, it gets them back to play as much as the hand. Now think about it. But anyway, white sort of its reanimation is more strategy to keep building its army. And so it can funnel and get little things because that's what white is more about. Now this card and you can only get birds or clerics, which by definition aren't particularly big. They're not a lot of giant clerics and giant birds. So this kind of stays true to that general sense since birth clients aren't that big,</v>
+
+00:06:10.580 --> 00:06:39.710
+<v Mark Rosewater>but definitely you could see us if you go back in earlier such you get a sense of us trying to feel around and get a sense of what exactly certain color should be doing. And it took us a little while to find her feet on white reanimation. But I'm happy where we ended up. I feel like it does a good job of feeling white. The other big thing that you want to do is we try hard to make sure that different colors feel different and that we didn't mind having a second color that did a little bit of reanimation, but we didn't want it stepping on black toes. And black is the big reanimation caller. So the idea was, well, why</v>
+
+00:06:39.920 --> 00:06:46.150
+<v Mark Rosewater>you can't do it quite as well as black and only do small things where black and just do big things. So it gives a little bit of separation.</v>
+
+00:06:47.490 --> 00:06:55.660
+<v Mark Rosewater>OK Chrome shell crab 4U33 beasts for more for you exchange control of two creatures.</v>
+
+00:06:56.530 --> 00:07:25.180
+<v Mark Rosewater>OK I'm pretty sure this is my card only cause I happen to know my past. So when I before I came to Wizards I used I'm a Johnny. I used to build crazy decks. Two of my favorite cards were the card called Gauntlets of chaos and a card called juxtapose gals. The chaos was an artifact, Juxtapose was a blue sorcery I think. And both of them allowed you to exchange one of your cards with one of your opponents cards.</v>
+
+00:07:26.340 --> 00:07:28.910
+<v Mark Rosewater>Juxtapose took the controller hand somewhat,</v>
+
+00:07:30.860 --> 00:07:59.330
+<v Mark Rosewater>but the idea essentially was I have something, you something we change, exchange them. Then when I got into Tempest, I made Ledger Domain, which is just like you can just not like you can just choose. You get to choose your creature, you get a creature, you just get to choose. And I had a lot of fun building decks where the point of my deck was I was going to get something that I wanted to give to you. In fact, the car donate, which shows up in Urza's Legacy, I think Psycho Block</v>
+
+00:08:00.730 --> 00:08:08.370
+<v Mark Rosewater>was the card that I had made because I had some. I had so many decks where the whole point of the deck was to give my opponent something they didn't want anyway.</v>
+
+00:08:09.850 --> 00:08:12.150
+<v Mark Rosewater>The Chrome shop crab is falling into that camp</v>
+
+00:08:13.120 --> 00:08:13.760
+<v Mark Rosewater>next.</v>
+
+00:08:14.560 --> 00:08:29.660
+<v Mark Rosewater>OK, of all the things I try to stop in the set, of all the things I try to stop, this next card was the 1 I actually tried the hardest to stop. Now The funny thing is, it wasn't the card I was trying to stop, it was the name.</v>
+
+00:08:30.480 --> 00:08:33.610
+<v Mark Rosewater>OK my next card is called Click Slither.</v>
+
+00:08:34.540 --> 00:08:43.870
+<v Mark Rosewater>It's A1R so one and three red SO4 mana 33 insect. You sack a goblin to give it plus 2 + 2 and trample to under turn.</v>
+
+00:08:44.540 --> 00:09:14.610
+<v Mark Rosewater>OK everything mechanically but I was fine with my problem was the name Clickslither. So it turns out in the set we have a cycle or three cycles of slither of slivers. See even talk about this. We have 3 cycles of slivers. One of the slivers is named Quick sliver. So in the same set we had quick sliver, Quick sliver and click Slither has hard to say. And so I went to creative team and now the time I was not</v>
+
+00:09:14.700 --> 00:09:45.290
+<v Mark Rosewater>part of the creative team. What had happened was for Odyssey, the creative team that was there had left. Bill had asked me to step in. And so I did the naming for Odyssey and I did. I trained a guy named Ray Nakazawa was one to replace me doing naming on the creative team. And then I was so by time honestly happened, I wasn't doing directly in creative anymore. And so I went to them and I said, guys, guys, guys, this is come on, come on. The there's two names can't be so close</v>
+
+00:09:45.390 --> 00:10:15.990
+<v Mark Rosewater>and they're like ones are red goblin ones. I think it was a green sliver. They're not going to be the same deck. What does it matter? I'm like, no, no, no, no, no, they're just too close. You just can't be that close. And I I argue with them and argued with them and I just I could knock him in some flash forward. We're on we're doing coverage for pro tour. It was at the time I was producing, I think it was Randy Buehler and Crystal Paula. And anyway, they were watching the board state and one of them said</v>
+
+00:10:16.130 --> 00:10:17.620
+<v Mark Rosewater>oh, I think he has a</v>
+
+00:10:18.390 --> 00:10:41.770
+<v Mark Rosewater>click slither. And the other one thought he said quick sliver. And so they're talking for like 2 minutes on screen in which one of them assumes he had a click slither and one of them assumes he had a quick sliver cause he had like a red green deck. They just had a limited deck where both of them could be in the deck or maybe he had both the deck, I don't know. But anyway, it was like my nightmare scenario where there's miscommunication because two names were just too close.</v>
+
+00:10:42.410 --> 00:10:59.900
+<v Mark Rosewater>So anyway, and like I talked about last time, I also had an issue with the Lesions Legends problem where we already had a set called Legends and I felt that Lesions was too close. At least that wasn't in the same limited environment. At least she had to be talking about magic in general. And the confusion between legions and Legends is a little less.</v>
+
+00:11:01.350 --> 00:11:12.130
+<v Mark Rosewater>You're my favorite set. Legends. What? Lesions. Yeah. But anyway, the clickslither I I believe I should have. I mean, it didn't need to be called click slither. There were plenty of other names for this insect.</v>
+
+00:11:13.330 --> 00:11:28.350
+<v Mark Rosewater>OK next cloud reaches Calvary. So Cloudreach cavalry is one in a white 2 mana for A11 soldier and it has plus 2 + 2 and flying if you control a bird. And in the picture you see a soldier riding a bird.</v>
+
+00:11:31.880 --> 00:11:34.300
+<v Mark Rosewater>So I will talk about the mount problem.</v>
+
+00:11:35.190 --> 00:11:42.860
+<v Mark Rosewater>OK, so one of the problems we had forever in magic is often in in magic, you see a creature on a mount, often</v>
+
+00:11:44.370 --> 00:12:15.480
+<v Mark Rosewater>a horse, but we're a fantasy properties. So sometimes riding a tiger, riding a moose or riding a bird, you know, all sorts of things. Often, for example, if we want to do in white, a lot of times we want to say we want have a soldier that flies. You'll see a soldier mounted on some kind of flying creature, you know, a bird, a drakes, something that flies. So one of the questions we always have is when you're doing the stats for a creature and you see the mount in the picture, are the stats for the creature</v>
+
+00:12:15.560 --> 00:12:45.540
+<v Mark Rosewater>and the mount, the creature not counting the mount. And what we realize is usually we kind of mean the mount. For example, if you have some sort of night thing that's on a Drake or a bird that's flying and clearly it's flying because the bird is there and the card is flying. Well then you're clearly implying the bird accounts because the thing has flying. So anyway, so this card is interesting and says, oh, I don't have a bird unless you got a bird like the pictures like this is what pictured here is what you could be doing</v>
+
+00:12:45.640 --> 00:12:54.480
+<v Mark Rosewater>if you had a bird. OK, so this card by the way, for a little design terminology, this is what we called a threshold one card. So</v>
+
+00:12:55.730 --> 00:12:56.740
+<v Mark Rosewater>when we talk about,</v>
+
+00:12:58.180 --> 00:13:05.870
+<v Mark Rosewater>we talk a lot about tribal, but it's actually more than tribal. When you're talking about anything linear in which one card requires other cards. There's a spectrum.</v>
+
+00:13:06.640 --> 00:13:09.190
+<v Mark Rosewater>On one end of the spectrum is what we</v>
+
+00:13:11.160 --> 00:13:21.740
+<v Mark Rosewater>what do we recall it? It's sort of you count, count me, I guess what we call them where like imagine you're a creature that I get plus 1 + 1 for every birdie you control</v>
+
+00:13:22.620 --> 00:13:28.160
+<v Mark Rosewater>and like, OK, well, you want a lot of birds. This this guy says play a deck of nothing but birds and then he's huge.</v>
+
+00:13:30.530 --> 00:13:58.830
+<v Mark Rosewater>You or the other spectrum is what called threshold one, which is if you have a bird, a single word, all you need is 1 bird, then I have my ability, you have two birds. Doesn't matter that you pass the threshold. You need one. You have a threshold of one. If you have one, you're good to go. And the reason threshold ones are good is it requires a lot less dedication. For example, let's say I have this card, I opened this card up. Should I play this card? OK, well the question is, do I have bird? Because this card is really not worth it without birds.</v>
+
+00:13:59.910 --> 00:14:30.810
+<v Mark Rosewater>A1W11 creature is, you know, below curve, but a 33 flying creature for one W is really good. So we have to say to yourself is do I have enough birds? Now if this creature was like star star equal to the number of birds, that's just like, well, either I'm playing tons and tons of birds. I don't play it, but a threshold 1 is like, OK, how many do I need 67 You know where to the point where I'm like, I'm pretty confident that I will get it. Now this card is a little cheaper threshold. The ones that are cheaper are a little you want a little more because you want</v>
+
+00:14:30.910 --> 00:14:40.010
+<v Mark Rosewater>you need to get this earlier where something that might be a six man, a car that needs to have something like well, but time you get it out, there's a much better chance if your deck has a few.</v>
+
+00:14:44.960 --> 00:15:07.110
+<v Mark Rosewater>But anyway, that's example of a little card that has a lot of little nooks and crannies in them. OK, next corpse Harvester. So by the way, just a little note for you who are listening for you that to everybody. It is raining today. So I predict in fact, I'm sitting in traffic. So you might get an extra long podcast today. I'm in the 15 minute mark and I'm not halfway to work, so</v>
+
+00:15:07.810 --> 00:15:20.990
+<v Mark Rosewater>a little a little tease that you might get a longer podcast. Hopefully I printed enough cards. But anyway, we're on page 2 so OK. Corpse Harvester. Corpse Harvester is 3 black and black for 3/3 Zombie Wizard</v>
+
+00:15:22.420 --> 00:15:31.240
+<v Mark Rosewater>for one black tap sack attack creature for so one and a black 2 mana tap sacred creature. You can search your library for a zombie and a swamp.</v>
+
+00:15:32.060 --> 00:15:53.710
+<v Mark Rosewater>OK I have a bunch things with this card. So First off zombie wizard. I don't know what a zombie wizard is. Is a zombie wizard a wizard that died and is a zombie wizard? Is it a zombie with some special wizard like properties? Is it a wizard that specializes in zombies? Add he wouldn't be a zombie then. OK, so he says you have to secretary just to search for a zombie and as well.</v>
+
+00:15:54.620 --> 00:16:14.230
+<v Mark Rosewater>Now this does a few things we don't tend to do anymore. One is it searches your library, so it allows you to sort of upgrade creatures into zombies from your deck. Although I think the zombies went I didn't write this down. I think the zombies went to your hand, not not into play. So you still had a cast them, but it allowed you to upgrade zombies and you had to play them.</v>
+
+00:16:15.880 --> 00:16:46.080
+<v Mark Rosewater>Really what we've done is 2 things. One is we've stopped doing a lot of tutoring, especially a lot of repeatable tutoring. One of the things we find is that what makes Magic such a fun game is you shuffle your library and there's randomness in each game is different. And then if you have too many tutoring abilities, what happens is game system becoming more similar. Like I'll get my tutor and I go get the thing I always get and then the gameplay just plays out more the same. So in general, we've been down on Tudors, which means we've got</v>
+
+00:16:46.160 --> 00:16:49.130
+<v Mark Rosewater>basically been down on repeatable tutors, which this card is.</v>
+
+00:16:52.220 --> 00:17:17.940
+<v Mark Rosewater>The other thing that's different is we've really shifted zombies and said, you know what zombies are brought the graveyard. They're not above the library and all about your hand. The zombies, about the graveyard zombies, they're dead creatures. And so really with zombies, a lot of the space we worked with them for cards is either they interact with things in the graveyard, they require things from the graveyard, they get things back from the graveyard. The zombies tend to mess with gravy. That's pretty much a zombie thing.</v>
+
+00:17:21.330 --> 00:17:32.180
+<v Mark Rosewater>OK next crested craghorn. So crested craghorn is 4R so 4 to red for 4/1 beast. It has haste and provoke.</v>
+
+00:17:33.870 --> 00:17:51.620
+<v Mark Rosewater>So this is a good example. So provoke is a mechanic to just remind you from last time in which when you attack with this creature, you untapped creature of your opponents and then that creature must block this creature. So really what provoke is, like I said, the precursor to fight is kind of like my creature creature to get in the fight.</v>
+
+00:17:53.310 --> 00:18:23.350
+<v Mark Rosewater>The thing about Christian Craglorn is because it has haste in many ways, it's it's kind of a clever kill spell. You don't see it coming and you know it's a four one creature. There's a not a lot you're going to survive it. And because it has A1 toughness, it really kind of doesn't survive. I mean, barring some shenanigans in your part, pretty much I'm going to play this thing. You're not going to expect it and it's going to kill on your creatures and it's going to die. So in a lot of ways, it's a good example of the car to use in a way</v>
+
+00:18:23.690 --> 00:18:39.230
+<v Mark Rosewater>really kind of make it kills foul on some level of this car kind of does 4 damage to target creature. I mean, it's not completely that you get a block if you first, right? I mean, you get an interaction with in combat. So it's not exactly before the creature, but it has a lot of that quality in a lot of ways.</v>
+
+00:18:40.460 --> 00:18:59.340
+<v Mark Rosewater>Here's an example of using Provoke to make a card that more functions like Creature Gale than a functions like a creature. Which once again remember we were in the set of all creatures, so it was important to find ways to have things that on the surface are straight up creatures but functionally fit a role that other spells in the game might fit.</v>
+
+00:19:00.660 --> 00:19:06.840
+<v Mark Rosewater>OK, next crook claw elder 5 blue for a three 2 bird wizard has flying.</v>
+
+00:19:07.670 --> 00:19:09.510
+<v Mark Rosewater>Tap 2 untapped birds, draw card.</v>
+
+00:19:10.150 --> 00:19:13.060
+<v Mark Rosewater>Top 2 untapped Wizards target creature gains flying.</v>
+
+00:19:14.780 --> 00:19:25.870
+<v Mark Rosewater>OK, the first thing about this if you look at it is something seems out of whack. OK, I'm tapping birds to draw cards to gain knowledge and I'm tapping Wizards to fly.</v>
+
+00:19:26.560 --> 00:19:38.450
+<v Mark Rosewater>Shouldn't take that Birds fly and Wizards again the knowledge. I'm pretty sure what happened is when this card first got made, that is what it did. That you tapped the birds to make something fly and you tapped the Wizards to draw a card.</v>
+
+00:19:39.540 --> 00:19:46.730
+<v Mark Rosewater>My best guess of why it didn't stay that way was Wizards were getting a little out of control. I do know when we made</v>
+
+00:19:48.180 --> 00:20:18.230
+<v Mark Rosewater>Onslaught that we were we were concerned about Wizards. The reason I know that is that Kai Buddha's card I believe was in an on flat void mage prodigy. And the reason that didn't really see as much tournament play was although that card actually was pretty good, we tend to push the Invitational cards. We had nerfed Wizards quite a bit, nerf being slang for made weaker. And so we had, because we were worried about Wizards, we sort of kept Wizards at a lower power level.</v>
+
+00:20:18.670 --> 00:20:24.500
+<v Mark Rosewater>Because we were concerned about them because there were some powerful Wizards pre coming into this environment</v>
+
+00:20:26.020 --> 00:20:30.860
+<v Mark Rosewater>and so we were extra careful. So my guess is this card started the way you would expect it to be.</v>
+
+00:20:31.720 --> 00:20:46.070
+<v Mark Rosewater>It was too good tap into Wizards draw card because Wizards were Wizards just better than birds in general. They're just more powerful Wizards and those Wizards also in other colors where I guess there's birds in the birds aren't both blue and white and sometimes in black. So</v>
+
+00:20:47.290 --> 00:20:50.770
+<v Mark Rosewater>very occasionally in red and sometimes in green. So birds show up everywhere.</v>
+
+00:20:52.450 --> 00:21:10.470
+<v Mark Rosewater>So I believe that it was swapped for power level, but it it's a little quirky I admit. Some of the things we're like ohh 2 abilities, they kind of fit with the other one. Also notice that this was a bird wizard that the Avan essentially got to be race class. So you could be a bird soldier, a bird cleric, a bird wizard.</v>
+
+00:21:12.630 --> 00:21:12.970
+<v Mark Rosewater>Anyway,</v>
+
+00:21:13.850 --> 00:21:15.560
+<v Mark Rosewater>next dark supplicant.</v>
+
+00:21:16.960 --> 00:21:23.030
+<v Mark Rosewater>So for black you got a 11 cleric. So one black mana, one cleric, tap sack 3 clerics.</v>
+
+00:21:23.720 --> 00:21:27.680
+<v Mark Rosewater>You search your grave hand or library first. Cyan of darkness.</v>
+
+00:21:28.700 --> 00:21:58.790
+<v Mark Rosewater>So when I get to Esses, we'll talk about cyanide. All you need to know now is it's a big mean black creature. So the idea here was so one of the things we were trying to do is give identity to each of the creature types. And the thing we really liked for clerics was that clerics were about sort of doing rituals and that they used their black magic and that they tended to. The clerics themselves weren't really powerful. They were small, they were 1/2 twos. But through their black magic they could do dark and evil things. They could raise the dead,</v>
+
+00:21:58.860 --> 00:22:03.810
+<v Mark Rosewater>they could summon demons, they could do all sorts of of, you know, nasty things.</v>
+
+00:22:05.570 --> 00:22:10.750
+<v Mark Rosewater>Also, one of the things that we were always very conscious of is we always try to make sure</v>
+
+00:22:11.430 --> 00:22:36.740
+<v Mark Rosewater>or most of the time that if a card cares about creature types, usually itself is the creature type. So notice dark supplicants, A cleric, you have to sack 3 clerics. Well, he's a cleric. So what he's saying is you either need to get 3 clerics that are not him or, or just get 2 clerics and then he's not going to do this more than once. But hey, you know, how many tokens do you need? How many signatures does he need</v>
+
+00:22:38.230 --> 00:22:39.770
+<v Mark Rosewater>anyway? That's made to work together.</v>
+
+00:22:41.330 --> 00:22:57.860
+<v Mark Rosewater>Next Death death mark prelit 3 in a black for A23 cleric for 2B Taft Sacca zombie destroy target non zombie and play as a sorcery. So this card allows you to turn your zombies into weapons. Although it didn't work on zombies.</v>
+
+00:22:59.310 --> 00:23:05.050
+<v Mark Rosewater>Not sure how you weaponize zombies. That someone the death mark. Figure out how to do that.</v>
+
+00:23:07.390 --> 00:23:08.880
+<v Mark Rosewater>There's another thing where</v>
+
+00:23:10.540 --> 00:23:19.190
+<v Mark Rosewater>we do a lot less now is repeatable creature kill. We do a little bit. We tend to do it mostly. It rarely these days. This card actually can be pretty brutal</v>
+
+00:23:20.530 --> 00:23:24.030
+<v Mark Rosewater>because if you put this in a zombie deck, it's like most of my cards are zombies,</v>
+
+00:23:24.800 --> 00:23:25.220
+<v Mark Rosewater>and</v>
+
+00:23:26.700 --> 00:23:31.830
+<v Mark Rosewater>if I for one, for one can trade my worser creatures for your better creatures, it can be pretty daunting.</v>
+
+00:23:33.240 --> 00:23:42.990
+<v Mark Rosewater>But there's another example by the way of a cleric, sort of that clerics do a lot of powerful things, but a lot of it's through sacrifice. So if you're playing a black deck that has clerics, a lot of it requires sacrifice</v>
+
+00:23:44.040 --> 00:23:49.360
+<v Mark Rosewater>OK next to find elf. So for one green mana, it's a 11 elf with trample.</v>
+
+00:23:50.100 --> 00:24:20.260
+<v Mark Rosewater>Now The funny thing is we like to do this from time to time, which is make a card that on its surface just seems like, huh, what one on trample. How do you trample if you're 11? Now The funny thing is this card nowadays when we tend to do a card like this, it's like, oh, we'll make a card like this during Pharaohs block because Pharaohs block is all about building up creatures and we have lots of auras and plus 1 + 1 counters and lots of ways to to take a little creature, build them up to a big giant creature. So that tramp all</v>
+
+00:24:20.360 --> 00:24:29.800
+<v Mark Rosewater>comes importance if you're one round trampler. Ohh, well building it up, trample comes relevant or lifelink or whatever you want to do on a small creature. I think at the time we made this,</v>
+
+00:24:32.160 --> 00:25:01.960
+<v Mark Rosewater>we were just having fun. I don't think that this particular set was all about because most of the ways to beef things up like amplify, the creature has to have amplify and morph can make things go from 2:00 to a bigger creature, but it's got to have morph. So this is an example where we're kind of goofing around and having fun, but not in a set. I think we like the idea of occasionally having the one Trampler SQL What but we want to do is go what? And then within that set, you figure out how to use it, where this was more like, hey, magic could make you use it, go figure it out.</v>
+
+00:25:02.490 --> 00:25:08.300
+<v Mark Rosewater>But it tends to confuse players when they can't in the more immediate sense, figure out why it's there. At least it common.</v>
+
+00:25:09.550 --> 00:25:17.900
+<v Mark Rosewater>OK, next Dermoplast M So dermoplasm is 2 in a blue of three mana. For one one shapeshifter it is flying</v>
+
+00:25:18.540 --> 00:25:28.430
+<v Mark Rosewater>and for morph it's 2 blue blue for mana. And when you reveal face up, you were allowed to swap it with a morph card in your hand and put that face up.</v>
+
+00:25:29.820 --> 00:25:55.410
+<v Mark Rosewater>So the idea of the dermal plasm is when this thing's a morph, it can be, who knows what it could be that when you play it, it's like, at some point I might get something in my hand and then for four mana I can turn into whatever. So a allowed to do some shenanigans, right? Got things out faster and quicker that I might not get. They're more expensive morphs. And also let me sort of, let's say, add multiple morphs in my hand. I could play this. Oh, I have some options. I can make it turn to whatever I need to turn depending on what the situation might be.</v>
+
+00:25:56.980 --> 00:26:01.400
+<v Mark Rosewater>It's another card that has me written all over it. I do love my cloning.</v>
+
+00:26:02.260 --> 00:26:12.790
+<v Mark Rosewater>OK next Dreamborn muse so 2 blue blue for Tutu spirit. At the beginning of each player's upkeep, that player mills ex cards were X to the number of cards in their hand.</v>
+
+00:26:13.830 --> 00:26:19.720
+<v Mark Rosewater>So there is a cycle I talked about this last time of muses. They were all I think they're all 2 spirits at rare and they all had</v>
+
+00:26:21.040 --> 00:26:23.500
+<v Mark Rosewater>and chairman. In fact, I think all of them triggered upkeep</v>
+
+00:26:24.360 --> 00:26:37.050
+<v Mark Rosewater>that I'm not 100% of the two of them talk about today did so. And this was interesting because normally blue likes drawing cards, but this kind of punishes you for having too many cards.</v>
+
+00:26:41.110 --> 00:26:42.780
+<v Mark Rosewater>So the idea here is, I think that</v>
+
+00:26:43.970 --> 00:26:53.230
+<v Mark Rosewater>one of the things that blue does is Blues and the major milling colour, which is, you know, putting cards from your opponents like so real quickly for those who don't realize, so built into the game</v>
+
+00:26:54.430 --> 00:27:04.900
+<v Mark Rosewater>is you lose if you get to 0 life. But also Richard needed a backup just in case the game went long. And the answer was if you can't draw card, you lose the game. So one of the strategies</v>
+
+00:27:06.880 --> 00:27:16.250
+<v Mark Rosewater>in the Antiquities with a car called Millstone, which is where the milk comes from, which was an artifact that tapped to put the tactic of Plato's library into the graveyard.</v>
+
+00:27:17.600 --> 00:27:28.010
+<v Mark Rosewater>And so it's interesting that we make a lot of different milling cards and blue, blue and artifact have most of the milling. Black over the years, black is a little by little gaining a little bit of milling.</v>
+
+00:27:29.460 --> 00:27:58.500
+<v Mark Rosewater>But anyway, this is definitely a milling deck, which is just a little bit different. Like I want a mill you out, but I'm gonna mail you out because of cards in your hands. Well, how do I do that? What do I do where I get cards in your hand? And anyway, this card saw a bit of play and it's a fun card. It definitely makes you rethink things. The muses were all meant to be kind of enchantmentize creatures that sort of you built around was the idea that you got this and like, ooh, what kind of deck can I build with this and do more music? I think did that really very well.</v>
+
+00:27:59.390 --> 00:28:09.240
+<v Mark Rosewater>Dripping dad. So 4 black black for 4/1 zombie can't block and essentially has death touch. You know, we deal comment damage to a creature, destroy it.</v>
+
+00:28:12.200 --> 00:28:14.000
+<v Mark Rosewater>So this is um,</v>
+
+00:28:15.380 --> 00:28:18.850
+<v Mark Rosewater>it's interesting card we look at and trying to understand what it's doing</v>
+
+00:28:20.470 --> 00:28:25.140
+<v Mark Rosewater>because essentially, once you get into play a four one creature, your 4 damages a lot,</v>
+
+00:28:25.780 --> 00:28:26.230
+<v Mark Rosewater>but</v>
+
+00:28:27.100 --> 00:28:30.850
+<v Mark Rosewater>anything can block it and kill it, but it kills anything that blocks.</v>
+
+00:28:33.060 --> 00:29:03.540
+<v Mark Rosewater>Now there's a couple of things design wise. This is already for one. So he kills most things anyway. I'm not quite sure why it had to be. I think we wanted to make it a little bit more expensive. Now the thing that's going on here is it's a zombie and one of the things zombies can do. It wasn't as focused as it would later be, but was you couldn't get zombies back from the dead. And so the idea here is here's a creature that will kill whatever stops it, and then I can get it back from the dead. Not sure why they made it so big since it's a little repetitive. That A4 power creature kills a lot of things and adjust touch kills everything.</v>
+
+00:29:03.610 --> 00:29:08.450
+<v Mark Rosewater>Problem with everything. So putting them on the same creature. I'm not quite sure I understand why why that, but</v>
+
+00:29:09.390 --> 00:29:32.420
+<v Mark Rosewater>but it is definitely a car that sort of plays in as a tool for the zombie player. That the reason it's it's it's for example, if I don't have a means by which to get zombies back from the graveyard, this card is OK. I mean 6 Manor for a four one, they're probably going to jump lock and die. That particularly great something you can get back multiple times has a little bit more value.</v>
+
+00:29:34.110 --> 00:29:38.230
+<v Mark Rosewater>But anyway, I think that's what it was doing instead. OK, Embalmed brawler.</v>
+
+00:29:38.870 --> 00:30:05.060
+<v Mark Rosewater>OK, 2 black for 2/2. I was it a zombie? Yeah. As a zombie amplify 1 and when it attacks or blocks you lose 1 life for every counter on it. So this is an example of an amplified creature in black. That's kind of a double edged sword. The idea is it uses zombies and you very well on a zombie that could be have a handful of zombies cost three men. So you definitely could amplify quite a bit. Comes out early. It's already a 22,</v>
+
+00:30:05.690 --> 00:30:07.390
+<v Mark Rosewater>so every application is pretty good,</v>
+
+00:30:08.110 --> 00:30:10.390
+<v Mark Rosewater>but it's not all upside.</v>
+
+00:30:11.990 --> 00:30:33.900
+<v Mark Rosewater>So one of the things we like to do with mechanics in general is most of the time we like to make things upside. Players in general like upside. But every once in a while we they do a little bit of downside. And this is a good example of where we are more likely to downside, which is it's not all downside. It is more upside than downside. You're probably going to want to amplify this thing,</v>
+
+00:30:35.280 --> 00:30:36.700
+<v Mark Rosewater>but it's definitely something where</v>
+
+00:30:37.420 --> 00:30:42.200
+<v Mark Rosewater>late in the game you can get a situation where it's it, it can't attack or block because you have too little life.</v>
+
+00:30:44.150 --> 00:30:55.620
+<v Mark Rosewater>But I mean, I, I do think it's kind of an interesting way. I mean, if we're going through Mike Elliott, who's the lead designer I know did most of the amplified cards and you can tell there's a lot of kind of just</v>
+
+00:30:56.460 --> 00:31:16.020
+<v Mark Rosewater>making use of mechanic. One of things Michael is really, really good at was finding lots of ways to optimize on a new mechanic that you would give a new mechanic. It's like, how about this way, how about this way? How about this way? You find a lot of neat ways and about brother is a good sort of interesting where it does this cool thing with with Amplify, but in a way they are different than other amplified cards. We talked about</v>
+
+00:31:16.900 --> 00:31:31.600
+<v Mark Rosewater>next feral throwback. So I mentioned last time that this was the previous card, but I didn't say what it did so for. If you're wondering what it did, I will tell you now. So it's the 6th Manhart 4 green, green for 3/3 beasts has amplified 2 and provoke.</v>
+
+00:31:32.410 --> 00:31:37.070
+<v Mark Rosewater>OK, so I've talked about before. So one of the things about Amplify,</v>
+
+00:31:37.860 --> 00:31:55.340
+<v Mark Rosewater>I'll say one thing that's interesting about Provoke is that if the creature gets big enough, it starts turning into what our even called the Abyss, which is a car from legend that just kills the creature every turn. And so you got this thing big enough and they can't stop it. You know, it can be pretty devastating. And so</v>
+
+00:31:56.630 --> 00:32:19.240
+<v Mark Rosewater>this is this. So what's going on here is this was 2 new mechanics introducing the set, which will amplify and provoke on the same card, kind of meeting at rare and a big splash of green card. And this is the kind of thing, if you can amplify it and remember it's a beast, you should have a bunch of big beasts in your hand. You know, even amplifying it 2 times. Let's say I show this card at six men I play and I can I can amplify just two times.</v>
+
+00:32:20.750 --> 00:32:44.100
+<v Mark Rosewater>That means I have a 7/7 that every turn gets revoked, which is pretty much an abyss. Like every turn I'm gonna kill something. I mean, maybe, maybe, maybe even enough preachers you can gang all together, maybe, you know, take them all out, kill killing my guy, but it's going to devastate your side. And so this card, we, we gave it as the previous card because we thought it was a lot of fun and it showed off 2 of the new mechanics so.</v>
+
+00:32:49.580 --> 00:32:56.430
+<v Mark Rosewater>Next is flame wave invoker. So flamewave invoker is 2R22 and then for seven and a red.</v>
+
+00:32:57.700 --> 00:33:17.470
+<v Mark Rosewater>Oh, I just made a mistake last time. Last time I talked about how all the invokers activated for seven. No, they actually did is activated for 8/7, which was colorless and one which was colored. So it actually all of them were eight men and not seven men. And so I I correct my previous podcast anyway for eight man 07 and 1 red you can do 5 damage to a player.</v>
+
+00:33:18.730 --> 00:33:39.960
+<v Mark Rosewater>So you can see this car is pretty potent, which is one of red's problems in general is finishing. What I mean by that is Red has a lot of resources that are fast and brutal and hit you quickly. But red tends to run out of steam that it doesn't have as many components that belong game doesn't have a lot of card advantage, at least in card drawing. It kills things.</v>
+
+00:33:41.430 --> 00:34:13.050
+<v Mark Rosewater>And so one of the things red could really use is I'll finish it a finisher like I got them closed and they clogged up the ground and I can't get through well, this is a nice finisher that you get in mana. Bam, it doesn't take too many fives to the head before your dad. So this thing lava axes. Now a lot of people complain because lava axe costs what format? And this costs eight mana. It costs twice as much. Actually a lot of acts might cost 5 minutes anyway, it costs a lot more than love acts. But once again, as I explained, the reason that this is valuable is</v>
+
+00:34:13.150 --> 00:34:43.560
+<v Mark Rosewater>you are not playing the card that you get this for free. Now, I will admit on some of the the invokers, we had a body that was worth playing regardless. And this is not that. This is a great ogre. So it's three men for Tutu. Obviously, you know, you play more the three men and 22, but they have potential turn into something and your opponent has to play around them because they can be something else. Two or two. 2A grey ogre is not particularly strong. It's the kind of thing that unless you really need it,</v>
+
+00:34:43.640 --> 00:34:53.550
+<v Mark Rosewater>like tribal reason or something, you probably would not play it. But this ability is so good that you play it because it's like if you can get 8 mana, it's going to help you win the game</v>
+
+00:34:55.390 --> 00:35:05.660
+<v Mark Rosewater>next Gen. Paul gem palm Avengers I I've talked about two gem palms just kind of slightly different ways them to work. So Jim Paul Avenger is A5 white for 3/5 soldier</v>
+
+00:35:06.440 --> 00:35:16.350
+<v Mark Rosewater>UMM and for cycling 2 W you can discard and draw card and all your or sorry, all soldiers give plus 1 + 1 and 1st right?</v>
+
+00:35:17.220 --> 00:35:37.610
+<v Mark Rosewater>So another thing is going on the set is we were still living in a time where we counted everything rather than yours. So like if you gave a boost to soldiers, you also gave a boost to your opponent soldiers. And so sometimes that's annoying. We're like, oh, now I got to count how many soldiers I have versus my opponent soldiers. Like is it beneficial to be sacrificed to be cycling this?</v>
+
+00:35:39.810 --> 00:35:43.160
+<v Mark Rosewater>So we would later change that? So the tribals have just affect your things.</v>
+
+00:35:46.510 --> 00:36:11.680
+<v Mark Rosewater>The other thing I want to talk the difference between them is notice that just Jim Palm, it affects all all soldiers. So the more soldiers you have, the more more effects you get because the more things that are affected. Now to contrast Gem Palm polluter 5 in a black for 4/3 zombie in a cycling black black. And when you cycle, you draw card and target player loses one life for zombie.</v>
+
+00:36:14.380 --> 00:36:37.690
+<v Mark Rosewater>Once again, this is not your zombies, but all zombies. Now this one is a count me where it counts the number zombies. The other one affected them. So those are different ways to both make them scale based on the number, but in a different context. One effects 1 counts. And so I wanted to point that out that there's some slightly different ways to use the Gempol, but then that's kind of cool about them. Is that</v>
+
+00:36:38.880 --> 00:36:43.130
+<v Mark Rosewater>their leg cards? That could be a big beater, but also they essentially could be a spell</v>
+
+00:36:43.930 --> 00:36:45.990
+<v Mark Rosewater>and the cantrip spell that. So</v>
+
+00:36:47.200 --> 00:36:53.660
+<v Mark Rosewater>this is kind of neat. I like how the gym himself played out that sort of gave you some choices and how you wanted to play things.</v>
+
+00:36:54.530 --> 00:37:11.040
+<v Mark Rosewater>Checking on timer. Oh, so I'm not even off the freeway yet. And we're 36, so an extra special rainy rainy day edition of of Drive to Work. Luckily I'm talking about cards. I have plenty to talk about. So next goblin clearcutter.</v>
+
+00:37:13.340 --> 00:37:16.050
+<v Mark Rosewater>So gallon clear cutters 3 and black</v>
+
+00:37:16.720 --> 00:37:27.810
+<v Mark Rosewater>alright inside 3 and are red so it's four mana for 3/3 goblin tap Sack of forest. Add 3 mana of any combination of red or green. Mandatory mandible.</v>
+
+00:37:28.660 --> 00:37:29.590
+<v Mark Rosewater>OK,</v>
+
+00:37:30.390 --> 00:37:38.260
+<v Mark Rosewater>a little trivia. Flash in this card was inspired by a previous card. What was the previous card clue? It was in</v>
+
+00:37:39.010 --> 00:37:40.250
+<v Mark Rosewater>legends, I believe.</v>
+
+00:37:41.330 --> 00:38:11.120
+<v Mark Rosewater>Ohh, no, no, no, it was an Ice Age. It was an Ice Age. And the answer is Orkish lumberjack. So Orcish Lumberjack was this card, except I think it was a was it a one man or one one? I think it was a one man or one one. But anyway, that car was just too powerful, too much ram. But we did believe that something that red and green could do red does get temporary manner. And so we decided to sort of give red a new orchid lumberjack. We made it a little more expensive, so it was fair.</v>
+
+00:38:11.270 --> 00:38:41.430
+<v Mark Rosewater>You mean the goblin cause goblin tribal? What was going on in the set? And so orcish lumberjack 2.0 AKA goblin clear cutter. The other thing we liked about this, and you'll notice something we're doing more is we're trying to one of the ways we help in drafting is make cards that really point towards certain strategies. And this card says, oh, well, you draft me play red and green. And so you'll notice we're doing a lot more of stuff where there's either off color activations or there's things that look at certain land types or</v>
+
+00:38:41.490 --> 00:39:00.600
+<v Mark Rosewater>things in which it says, ohh, I'm a red card, but you I'm better in green deck. I mean, this card doesn't have to have green in it. You can play this. Well, I take it back, you force you do have to play green. So this card says, hey, play me in a red green deck. I'm really good. But you have to be playing a red green deck, which if you have this card, you're tempted because it is very good.</v>
+
+00:39:01.680 --> 00:39:14.170
+<v Mark Rosewater>OK, next Goblin Dynamo. You see I got you the geese. I talk a bunch of goblins. So Goblin Dynamo is 5 red red, 7 mana for 4/4 Goblin mutant. You'll notice, by the way, one of the things in the story is</v>
+
+00:39:15.330 --> 00:39:23.600
+<v Mark Rosewater>things start getting mutated in the story. I remember why has something to do with all the craziness with the chroma and phage and but you'll see a lot of mutants.</v>
+
+00:39:25.110 --> 00:39:36.310
+<v Mark Rosewater>One of the problems that we had was the Odyssey story. I got rid of all the normal creature types because I was trying to just do some different creature types and then on plot a block or a set later</v>
+
+00:39:37.640 --> 00:39:53.600
+<v Mark Rosewater>decide that we're gonna do a tribal. Sad. But the previous set didn't have all the tribes that you would want and do tribal set. You want goblins and elephants up. So we had this problem with the previous year really didn't OfferUp a lot of stuff. It did, by the way, OfferUp Wizards, which is one of the reasons Wizards was a bit overpowered was it was one of the few things that did have the previous year.</v>
+
+00:39:55.090 --> 00:39:56.440
+<v Mark Rosewater>But anyway, um,</v>
+
+00:39:57.510 --> 00:40:27.600
+<v Mark Rosewater>we the the problem was the story took place in the same continent, Otaria. And so like, well, why on Ataria this block not have any goblins or elves in this block has lots of goblins and elves. And so we moved to a different part of the continent and there was a lot of shenanigans going on. So a whole bunch of mutants is showing up some of the story behind the scenes of things going crazy. Anyway, goblin Dynamo can tap to deal one damage to a creature player. So it's a team choosing nickname or.</v>
+
+00:40:27.670 --> 00:40:46.780
+<v Mark Rosewater>XR tap sack, so spend X mana plus one red tap and sacrifice the goblin Dynamo. Do eggs damage, turn creature player. So the idea was it was a little prodigal pyromancer that could upgrade into a fireball if need be, although you had to stack it to use it. And so that car is very, very big.</v>
+
+00:40:47.990 --> 00:41:11.840
+<v Mark Rosewater>Next goblin goon SO3R4 Manafort 66 goblin mutant. But it can't attack unless the defending player has less creatures in you, and it can't block unless the attacking player has less creatures than you. So in order to play this card, you had to have more creatures. But it's a goblin. And guess what goblins do. In fact, we used to joke that the</v>
+
+00:41:13.120 --> 00:41:43.170
+<v Mark Rosewater>the number one strength of goblins, like the competitive advantage of goblins is that they breed fast, that there's just a lot of goblins and we have a lot of goblins. You can take a lot more risks that one of the things we talk about the goblins is the way they advance through their sciences. They try crazy things and often it blows up, but it doesn't always. And when it doesn't, they discover something new. And because they just breathe so fast, they have lots of goblins to sort of experiment with. And so</v>
+
+00:41:43.750 --> 00:41:48.600
+<v Mark Rosewater>one of their competitive advantages basically is they're they're breathing,</v>
+
+00:41:49.920 --> 00:42:11.770
+<v Mark Rosewater>which also means that in a gallon deck that you have a lot of little creatures. So goblin gun was made that if you play a goblin deck, you should spill out a lot of goblin creatures and hopefully you'll be ahead of your opponent on creatures. Next, goblin grappler. So goblin grapplers are 11 goblin for red single red mana that has provoke. So here's an example. I've been trying to use Provoke</v>
+
+00:42:12.890 --> 00:42:42.420
+<v Mark Rosewater>as a good example of just different ways that you can use a mechanic. And Elliot did a really good job and Elliot and donate did a good job in the set and taking the mechanics and finding a lot of clever different ways to use them. So this is a good idea of another way to use provoke. Well, it's a 11 creature with provoke. Well, how many one toughness creatures are there? Not a lot. The point of this creature is not to kill something. I mean, it can with help sometimes or if it's really small. The reason this preacher's here is it's really good at</v>
+
+00:42:43.600 --> 00:43:12.880
+<v Mark Rosewater>sort of luring away the real threat. So let's say I want to attack with a bunch of creatures, but you have one scary creature. Well, I attack and I use the goblin grappler to sort of grapple the big creature. And then, yeah, yeah, he's going to die for the cause. But it lets everything else get through. And so it's a clever way in red to have sort of like target creature can't block, essentially because I'm forced to block this creature. And so it's a neat way to sort of get an effect that allows you to get through the other features, but on a creature</v>
+
+00:43:13.690 --> 00:43:14.860
+<v Mark Rosewater>and and using Provoke</v>
+
+00:43:15.900 --> 00:43:27.230
+<v Mark Rosewater>next goblin turncoat. So one in a black, this is a black goblin for one, one goblin mercenary and you could sack a goblin to regenerate it. So one of the things that we started messing around with, so</v>
+
+00:43:29.690 --> 00:43:59.840
+<v Mark Rosewater>modern thought about tribal sets is whenever we have a tribe, we try to make sure the tribe is in more than one color. So you'll notice in Pharaohs, what was the tribal was minotaurs. Well, they were black and red right now in contact here. What's the tribal warriors? We made sure it's in white and black and a few others show up in other colors as well. In industrial, we had a bunch of tribal in every monster and in humans showed up not in one color, but two colors. And that what we've learned,</v>
+
+00:44:00.660 --> 00:44:03.050
+<v Mark Rosewater>tribal is just more interesting if we give you a second color.</v>
+
+00:44:04.350 --> 00:44:19.240
+<v Mark Rosewater>Now that is not exactly what we believed at the time we were doing on plot. And you'll notice that most creature types are concentrated in a single color. There are a few exceptions and that had to do with things that were naturally like cleric happened to be in white and black that showed up in white and black.</v>
+
+00:44:20.650 --> 00:44:38.360
+<v Mark Rosewater>But one of things we were trying to do is we were definitely trying to sort of push certain strategies and certain colors. And so this is a good example of it's a black card that wants to go into a goblin back. Well, OK, if I get this card, I go this one goblin deck, which is mostly red. So maybe I'll make a black red deck and this is the precursor</v>
+
+00:44:39.750 --> 00:44:44.730
+<v Mark Rosewater>when you start seeing a few Black Goblin show up because we want to get a little bit of a black red Goblin deck as a possibility.</v>
+
+00:44:45.940 --> 00:44:56.810
+<v Mark Rosewater>OK, one more card and then we will call it a I'm almost to work and I'm ohh, wow, 44 minutes. It's a long. See my rain, my pain, your gain,</v>
+
+00:44:57.590 --> 00:45:27.540
+<v Mark Rosewater>umm, my my new strap, my new slogan. So last time to talk about today is Graveborn muse. So 2 black black for 3/3 zombie spirit beginning your upkeep. You draw X cards and lose X life where X is the number of zombies you control. So a bunch of things going on this card. First off, it's another one uses oddly, it's a zombie news. I mean, the reason it's a zombie muse is mechanics, although flavor wise I'm not quite sure what zombie musher is. I'm dead zombie</v>
+
+00:45:27.620 --> 00:45:57.390
+<v Mark Rosewater>and I'm a spirit. I'm is there any spirit? I have no idea what that means. But one of the things that's really cool about this card is I mean the reason it is zombie is it needs to count itself. So by itself it lets you draw one car and pay one life and pick how many zombies you can have. You can get more. This was like I said, the muses were some of the best cards in the set. Graveyard Muse for sure showed up in constructed play. It's interesting that also this comes your zombies and that all zombies a little mean. We did this for mechanics for this specific card</v>
+
+00:45:57.670 --> 00:46:27.760
+<v Mark Rosewater>because it got too little, too out of control of all zombies. And we're trying to make it a constructor car, they believe. But it's interesting that we kind of sort of the place we first went is not for sense of understanding, but of just making your car slightly more powerful. And then it's like, oh, this plays a little bit better and like, maybe we should be doing this all the time. But anyway, Graveyard music was definitely a very, very popular card and I've gotten up to G, so that means that G, I'm not done yet. So obviously I will continue doing more.</v>
+
+00:46:27.830 --> 00:46:50.110
+<v Mark Rosewater>I'm on slot on the next podcast. We'll see how far I get. I'm not sure I'll have rain every day, but today you guys got extra long podcast. But finally after 46 minutes, I have parked my car. So we all know that means yes, it's the end of my drive to work and it's time for me to be making Magic. So talk to you guys next time. Bye.</v>

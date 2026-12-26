@@ -1,0 +1,598 @@
+WEBVTT
+
+00:00:00.940 --> 00:00:18.330
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I'm using my time at home to talk to people past and present about making Magic. So today I have Devin Low and we're going to talk about the making of Shards of Alara. Welcome, Devin.</v>
+
+00:00:18.760 --> 00:00:20.190
+<v Devin Low>Hi, Mark. How's it going going?</v>
+
+00:00:20.200 --> 00:00:30.390
+<v Mark Rosewater>Great. So I'm excited. I have I have not talked about Shards of Alara in quite a while. So this is this is exciting for me. This is like some sets I talk about a lot. This one, the set that I haven't talked about as much,</v>
+
+00:00:30.810 --> 00:00:34.620
+<v Mark Rosewater>I'm excited for you and I to dig in deep into into the making of Shards of Alara.</v>
+
+00:00:34.910 --> 00:00:42.680
+<v Devin Low>Yeah, definitely blast in the past. It's been many years since the set came out, but some of the things that it did can still be felt today. So in some ways the the the shadow of the shark is still with.</v>
+
+00:00:42.690 --> 00:00:45.550
+<v Mark Rosewater>Us, right? So the set came out in October of 2008.</v>
+
+00:00:46.370 --> 00:01:16.560
+<v Mark Rosewater>Um, so here real quickly I'll do the setup of what the point of it was and you led the development. So I'm going to do a little setup and we'll talk about development. By the way, Bill Rose, who is currently the VP of R&amp;D and at time was the VP of R&amp;D led the design for the set. OK. So the idea of the set was we had done a gold set with Invasion that was kind of like plays as many colors as you can. And then we did Ravnica where we tried to go the opposite direction, which is played</v>
+
+00:01:16.640 --> 00:01:26.070
+<v Mark Rosewater>colors. And so we wanted to do another gold set. So Bill's like, well, we've done 2, We've done play four or five. I got it. How about 3?</v>
+
+00:01:26.440 --> 00:01:46.630
+<v Devin Low>Yeah, and people definitely have played three colored X over the years, but it isn't something that said to really emphasize. There's like a little dash of three colored play in Apocalypse in the original Invasion block with the first multi colored block after Legends, because there was like an enemy color theme in Apocalypse and they were like, oh, if you have both enemy colors, you know</v>
+
+00:01:46.700 --> 00:01:56.860
+<v Devin Low>they're blue and you love red and you love green and that's a three colored pair. So I like a handful of a three color cycles of in Apocalypse. Never really been emphasis on the regular play until now. They just scattered regular.</v>
+
+00:01:56.870 --> 00:02:16.920
+<v Mark Rosewater>Cards Now the interesting thing about 3 I mean it's very thematic, but something that the audience may or may not be aware of is it's really hard making free corsets. So we're going to talk about that today because there's a lot of challenges to making them. So what what do you remember? So you you were the development leads. What's your first memory of seeing</v>
+
+00:02:16.990 --> 00:02:17.890
+<v Mark Rosewater>guards Valara?</v>
+
+00:02:19.030 --> 00:02:22.620
+<v Devin Low>I remember that one of the big challenges was that</v>
+
+00:02:24.020 --> 00:02:39.290
+<v Devin Low>what does it mean to have three colors mechanically and flavorfully is a tougher challenge than two colors. Not just the three is higher than two, but because with two colors there's like a cogent overlap you can identify between what they do and how they feel. And so you can say that,</v>
+
+00:02:40.410 --> 00:03:10.140
+<v Devin Low>you know, green and red overlap, It's, it's, they both have big monsters and comments. You can sort of emphasize that. You could say that with white and blue overlap, they're both defensive, they both fly, they have good walls and you can emphasize that. And so famously all the two programs and Magic have mechanical elements that are similar. You can emphasize, but would take 3 cards, three colors together. You say, what do red and green and blue all have in common mechanically? It's like, well, that is a Venn diagram that is very tight, right? It's very hard to name a keyword that red and green and blue all have in common.</v>
+
+00:03:10.350 --> 00:03:12.090
+<v Devin Low>They have a great keywords and so.</v>
+
+00:03:12.100 --> 00:03:24.250
+<v Mark Rosewater>So be aware, be aware this set was not. So we have Wedge, which is a colorless 2 enemies and we have arcs or shards colors to allies. This that was about a color into allies.</v>
+
+00:03:24.440 --> 00:03:39.590
+<v Devin Low>True. So I should have said red, green, blue. I should have said red, green, black. But even red, green, black, it's hard to name a a kind of recurrent magic effect that is common to Rigby Black or any other color arcs. And so the approach that was taken again instead was to</v>
+
+00:03:40.370 --> 00:03:49.860
+<v Devin Low>identify these worlds that were three color worlds and give them a mechanic that they could emphasize and have that mechanically resident of Reddit green and black, and then lean into what that mechanic meant. So.</v>
+
+00:03:49.870 --> 00:04:10.340
+<v Mark Rosewater>So, so let me bring that real quickly. This happened during design. So Brady Dahmer Ruth was the creative director at the time and Bill just wanted three color to matter. And I think Brady was one of the pitched, what if we had a world where something happened and it broke into 5 components and each sub world or Shard only had three</v>
+
+00:04:10.410 --> 00:04:33.050
+<v Mark Rosewater>colors? Like what would the world look like if only white, blue and black were the colors and red and green didn't exist, What would that look like? And so every color sort of had a world where it was it, it and its allies. And then we glommed onto that. I'm like, oh, that's kind of cool. And what you're talking about, we, we gave each sort of Shard its own identity, literally its own world.</v>
+
+00:04:34.110 --> 00:04:42.860
+<v Devin Low>Yeah, Brady might come to this independently. Maybe he already had, but but in in pondering this and talking to Brady, I remember saying something like, hey, for the</v>
+
+00:04:43.860 --> 00:05:12.750
+<v Devin Low>green, white blue worlds, which is Bant instead of emphasizing what what would the world look like that a tons of green and white and blue energy and men are sort of spilling out of it. What if we'd said said what does the word mean? That has no death and has no like violent aggression, right. There is no black and red mana influence. Then what if that is to take on the world the absence of black and red more than the presence of green, white and blue, because that sort of gives you fewer elements to focus on instead of trying to incorporate 3 at once. And so</v>
+
+00:05:13.870 --> 00:05:18.140
+<v Devin Low>that approach is part of what drove Bant to be a world of</v>
+
+00:05:19.500 --> 00:05:49.030
+<v Devin Low>honourable dualists where instead of killing each other in combat, they would just have an awesome duel with these brave champions and joust or something and then go home and have dinner and they wouldn't actually kill each other. And so band is a world of these single champions that are excellent, sort of one-on-one honorable duelist, but they are not all about wiping other person out in giant 6 on 6 preacher battles. And so that's part of why they're keyword exalted says whatever a single creature attacks on your side, it gets a bunch of</v>
+
+00:05:49.130 --> 00:06:07.020
+<v Devin Low>Bob said benefits and stat increases, because the emphasis is sort of that goes with the the honor roll. Set out your champion. You know, let's let's let's have a a jolly dual on a picnic and and then go home. And so how does that fighting style then contrast with the other worlds that are into violence and death and decay? And that's sort of part of how the shards.</v>
+
+00:06:07.030 --> 00:06:19.580
+<v Mark Rosewater>Interact, right? Another important thing is when you take away the enemy colors. Like for example take band. Band is kind of a white world. Like if white drove everything, what kind of world would it be?</v>
+
+00:06:19.670 --> 00:06:50.390
+<v Mark Rosewater>Because it's allies are there and its enemies are absent. And so we looked at each world by what's the center color? What's the color that you know, it's, it's 2 allies. And like Bant is very much a white driven world, right? We're honor matters. We're like it, it has qualities where it's a very white centric sort of thing. Oh, and I should mention another thing that happened during the later part of design is we made many teams where there were three person teams for each world.</v>
+
+00:06:50.600 --> 00:06:52.270
+<v Mark Rosewater>Were you on any of the mini teams?</v>
+
+00:06:53.570 --> 00:07:06.230
+<v Devin Low>I don't remember. I think, no, I think I'm supposed to be judging their output to some extent. And so I don't think that I was on the mini teams, but I remember that it was like three person squads that went out and tried to look at each Shard and make it feel more</v>
+
+00:07:08.020 --> 00:07:17.150
+<v Devin Low>awesome in its presentation of a coherent beam. And I think that the the the Shard keywords I don't think existed at the design handoff and the Shard keywords came out of the nineteens.</v>
+
+00:07:17.220 --> 00:07:27.060
+<v Mark Rosewater>Right the, the, the right the mini teams, right is where we got the, I think the mini teams happen and their design beginning developments are in that divine. If you will.</v>
+
+00:07:28.230 --> 00:07:44.310
+<v Mark Rosewater>And I was I, I led the esper team and I was on the Bant and Naya teams. And then because I've I've had designer I, I peaked my head in the other teams, but I wasn't technically on the other teams, although I did come up with the keyword for the black center team.</v>
+
+00:07:44.740 --> 00:07:45.230
+<v Devin Low>Right.</v>
+
+00:07:46.700 --> 00:07:47.520
+<v Mark Rosewater>That was my baby.</v>
+
+00:07:48.950 --> 00:08:03.440
+<v Mark Rosewater>OK, so how do you OK, so magic nowadays, like what? We have lots of words that you're saying. We we do a lot of worlds in a year, but this was kind of different for us at some level. Shards of Alara isn't one world, it's five different worlds.</v>
+
+00:08:04.200 --> 00:08:10.110
+<v Devin Low>Right. And that put a lot of pressure in the world building team to come up with five different planes that had different art styles and different,</v>
+
+00:08:11.360 --> 00:08:40.830
+<v Devin Low>you know, costumes and different sub regions in those worlds. Because a lot of the magic worlds have like a couple of green regions and a couple of red regions, a couple blue regions and the style, the world, the guides do dictate cultures that live in those different regions, right? So there are like subtypes of the planes that we visit. But in Shards of Alara, there were five different planes that were very different from each other that the charge of the plane. And then they each had regions within them, right? Like there are cultures within banned cultures within Esper that had their own things going on. And so it was a lot of work to do from the costuming and</v>
+
+00:08:41.320 --> 00:08:51.400
+<v Devin Low>world building side. But I think that they did a good job of keeping certain artists attached to each Shard and not using them in any other shards. And so you feel a certain.</v>
+
+00:08:51.450 --> 00:08:58.520
+<v Mark Rosewater>I think most of the artists, I think that's how I think the way they did it is every artist was put in a Shard and only did that Shard.</v>
+
+00:08:58.610 --> 00:09:05.100
+<v Devin Low>There's no cross pollination and so of the black cards in the set, some of them are from Grixis and some of them are from</v>
+
+00:09:06.380 --> 00:09:18.160
+<v Devin Low>the other, you know, Esper, the other whatever the other charge is jaunt. And you can tell from looking at the cards, even when they're monocolor cards, they're not gold cards which are supposed to come.</v>
+
+00:09:20.170 --> 00:09:26.380
+<v Mark Rosewater>OK, so let's talk a little bit about each. So let's start with band. That's what you talk about band. I remember.</v>
+
+00:09:27.100 --> 00:09:35.730
+<v Mark Rosewater>So I the band Mini Teams was me. It was run by Brian Tinsman and I think Ken Nagle was the 3rd on it</v>
+
+00:09:36.860 --> 00:09:39.210
+<v Mark Rosewater>and I remember Brian came up with Exalted</v>
+
+00:09:40.020 --> 00:09:49.890
+<v Mark Rosewater>and I was actually very negative. At first I thought it was too narrow hoop to jump through, but then we played with it and it just took me one plate. That's go get. You're right, this is a cool mechanic.</v>
+
+00:09:50.640 --> 00:10:08.830
+<v Devin Low>Yeah, and it's like a exalted seems like it's sort of like a, a, a dumb guy mechanic that's gonna be easily thwarted because attacking one creature a turn to get all your rewards turned on seems like it's going to fall through when you hit one regenerator, which was a thing that existed at the time, or one token maker or</v>
+
+00:10:10.120 --> 00:10:12.480
+<v Devin Low>you know what, one, one bit Dan French or something.</v>
+
+00:10:13.170 --> 00:10:14.400
+<v Devin Low>And, uh,</v>
+
+00:10:15.190 --> 00:10:23.600
+<v Devin Low>indeed, it is possible to sort of like stymie exalted with like something going wrong with the one guy. But we were able to make cards that</v>
+
+00:10:24.980 --> 00:10:55.070
+<v Devin Low>worked around that by saying, Hey, we're just gonna fewer powerful generators in the set than usual. We're gonna fewer token makers that can make you return that can jump your results guy or a lot of cards that can give your exalted guy evasion. We're gonna lot invasion guys that are good guys to make your altitude. And you do get to sort of feel smart and feel like you're doing something when you say, hey, I've got my one unblockable guy. I've got the other guy says whenever a single creature attacks, give it plus one plus one. Another guy says whatever single creature attacks gives it life line plus one other guy says whatever your tax gives plus 1 + 1</v>
+
+00:10:55.140 --> 00:10:57.460
+<v Devin Low>the histamine draw card. And so you can sort of like</v>
+
+00:10:58.270 --> 00:11:28.110
+<v Devin Low>have all these guys cheerleading for this brave unblockable dude who goes forward and even though it's one of paper, he ends up hitting his forward, draws your card and gives you for life. And you feel like you're you're really doing it. And all the steps along the way, when you're gradually playing at your team and putting each of those components in place, you see your guy getting more awesome, awesome, awesome, awesome. And if they kill the unblockable guy, it's like, alright, well, one of these cheerleader guys can now now be the guy who steps for getting the bonuses and can do some of the work. And so it did a good job of kind of like scaling up gradually, giving you big dreams, letting you taste those dreams along the way,</v>
+
+00:11:28.190 --> 00:11:34.270
+<v Devin Low>and then delivering a big payoff at the end. And as long as we kept some of those things that foil the strategy out of</v>
+
+00:11:35.920 --> 00:11:44.110
+<v Devin Low>the format, it was pretty effective. And it was it was happy to see it came back in the later course. That's like a signal that it, you know, people liked him not to see it again.</v>
+
+00:11:44.120 --> 00:11:48.400
+<v Mark Rosewater>Yeah, that's a good sign. When mechanics come back, it means that it was a successful mechanic.</v>
+
+00:11:48.740 --> 00:12:05.770
+<v Devin Low>Yeah, and even sort of like hit and constructed a little bit with the triple colored card that says when you attack alone, search effort or put him the guy for free and you can like put the Eldrazi plus a + 8 and annihilator enchantment on the guy that talked alone and really, really messed them up. So so that was that was a</v>
+
+00:12:05.930 --> 00:12:07.480
+<v Devin Low>hot combo for a for a hot 2nd.</v>
+
+00:12:07.950 --> 00:12:20.320
+<v Mark Rosewater>OK, so next we'll talk, but I was gonna go around the around the color wheel. So Esper. So this is the team I LED. So this was the team of Marks. It was me, Mark Gottlieb and Mark Globis.</v>
+
+00:12:22.130 --> 00:12:52.420
+<v Mark Rosewater>And so the whole the stick of Esper was because it was blue centered that they were they were kept trying to improve themselves. Blues all about perfection and so and blue likes artifacts and so it's sort of like they were constantly it's almost like the Cyborg society where like we can be better by using technology to improve ourselves. And then Gottlieb came up with the idea of well, what if they were just all artifact creatures? Because in the Future Sight I had made</v>
+
+00:12:52.520 --> 00:13:22.600
+<v Mark Rosewater>are colored artifact creature, which was supposed to be a throw forward to we're going back to mirrored in for new fraction. New Francia took over Mirrodin that that was the originally planned for that. But then Gottlieb said, well, what if we do it? You do it here? And I'm like, well, OK, if it makes sense in the world. And so we really leaned into Esper kind of being this artifact themed set that cared about artifacts and all its creatures were artifacts. So what kind of what kind of trouble did I give you doing that?</v>
+
+00:13:22.830 --> 00:13:52.810
+<v Devin Low>Yeah, I mean, actually colored artifacts were new then. As you said, they had a preview Future Sight. But as the first, they really did a lot of color artifacts. And it turns out that it makes it like easier to develop the regular artifacts because you can lean into the color wheel more easily. You can more aggressively give them things that are truly restricted colors. And obviously Magic has since then embraced colored artifacts a lot more and seeing the sovereignty of the problems that artifacts and artifacts often have. And so all the recent metrics have had colored artifact that has played pretty well and</v>
+
+00:13:52.890 --> 00:14:22.800
+<v Devin Low>now they seem pretty natural and abusing A artifact with color mana makes sense and plays totally fine. And so that that is a case where a lot of the elbow was about where do you want to sort of scale with card to say every artifact you have makes this better. And to Max this out, you want 40 or 60 artifacts if you can get them. And the Sky's the limit versus card to say you only need one artifact to make this really good because it pumps up 1 artifact guy you have or regrows 1 artifact her graveyard. You don't need 6 yard</v>
+
+00:14:22.900 --> 00:14:42.830
+<v Devin Low>space is good. It's enough to have like 6 artifacts or something. And so having a spectrum of cards that say you need a threshold of one to make this good versus its scales to a maximum of as many as you want. It's important to making it feel like you can get some value out of this when you're drafting or playing constructed from only a sprinkling of cards with mechanic versus really committing and and and going nuts.</v>
+
+00:14:42.980 --> 00:14:52.450
+<v Mark Rosewater>So by the way, just a little behind the scenes here, I believe this was the development where the term threshold 1 is something that and uses all the time came from.</v>
+
+00:14:52.600 --> 00:14:52.900
+<v Devin Low>Well</v>
+
+00:14:52.990 --> 00:15:00.760
+<v Devin Low>I think honestly I would I'd rollback to Lorwyn cause I worked on Lauren as well and we used a lot there talking about tribal matters.</v>
+
+00:15:00.830 --> 00:15:03.320
+<v Mark Rosewater>OK, maybe it predated this then. OK.</v>
+
+00:15:03.390 --> 00:15:07.400
+<v Devin Low>That's where we started, but we did carry forward to hear. And like I also remember with with Esper,</v>
+
+00:15:08.960 --> 00:15:39.460
+<v Devin Low>writing the word artifact on the timeline is kind of like a nice invisible way to make something relevant. I love it Magic how you can write the word elf on a timeline and it doesn't take any rules complexity, but it makes the card more relevant. People care about elves. Likewise, writing the word artifact on the timeline doesn't make the card anymore rules complex, but it gives it a cool identity that some players get really excited about. And so you can have cards that are like relatively simple, but because they're artifacts, people care about them more than normally would. And it gives you a nice way to kind of cross over the themes to make a single card relevant to multiple archetypes</v>
+
+00:15:40.090 --> 00:16:10.040
+<v Devin Low>where there's like A4 beta flying 23 artifact creature that regrows an artifact from the graveyard when you play it. And that card is great in the artifact for getting back to your artifacts. Why artifacts and sacrifice themselves to give you ways to regrow them. But you might also want that you're exalted deck because of flying guys. Great to layer your exalted bonuses on to be the guy who carries forward on the plus one plus ones in the air while you guys are kind of like cheering him on the ground. And so that's very common in Magic sets these days And and in in my era back then also</v>
+
+00:16:10.140 --> 00:16:25.890
+<v Devin Low>of try to say, Hey, what are ways we can take a single card, make answering the multiple archetypes and then have people kind of like, you know, value in different ways in the draft. Maybe pivot from concerting assaulted to concerning artifacts or have a little bit of both. And, you know, just sort of getting more mileage on square.</v>
+
+00:16:28.400 --> 00:16:36.180
+<v Mark Rosewater>OK, so the other thing I should point out before we move on from Esper wise, there definitely was some</v>
+
+00:16:36.870 --> 00:16:55.560
+<v Mark Rosewater>like it's very funny when we said let's do all artifacts, the mini team thought it was a great idea. There are people are neither a little skeptical. I mean, we obviously by the time we got to development, everyone was on board, but it was it was not this idea of let's just make code artifacts and everyone was on board. It didn't quite happen. It required a little bit of convincing people. So.</v>
+
+00:16:55.850 --> 00:17:01.860
+<v Devin Low>Yeah, that makes sense to me. And there was a lot of questions asked about sort of breaking rules that you've had in the past,</v>
+
+00:17:03.080 --> 00:17:07.760
+<v Devin Low>but if it's worth it, you should break them. And certainly when the set theme demands it, it's great time to break it.</v>
+
+00:17:09.280 --> 00:17:22.250
+<v Devin Low>I have enjoyed playing the Forgotten Realm set and for a long time, like rolling dice and magic was like sort of a taboo. But they didn't. He sets a great time for the 20s. It makes a lot of sense, that theme. And so that's a great reason to break the rule.</v>
+
+00:17:22.660 --> 00:17:24.490
+<v Mark Rosewater>OK, so let's get on to Grixis.</v>
+
+00:17:25.670 --> 00:17:28.800
+<v Mark Rosewater>I'm I'm trying to remember who the Greeks is team was.</v>
+
+00:17:30.270 --> 00:17:34.920
+<v Mark Rosewater>One of my problems is I'm on too many teams for too many years that it it it's very easy to blur.</v>
+
+00:17:35.460 --> 00:17:41.050
+<v Devin Low>The internal team members from 13 years ago, it's quite an ask and I'm not sure the audience even like needs to know like.</v>
+
+00:17:42.090 --> 00:17:45.520
+<v Mark Rosewater>I mean only because I like, I just like giving reference to people. You do stuff.</v>
+
+00:17:45.530 --> 00:17:46.900
+<v Devin Low>Like that you called about it if we.</v>
+
+00:17:46.910 --> 00:17:47.190
+<v Mark Rosewater>Can</v>
+
+00:17:48.960 --> 00:17:58.200
+<v Mark Rosewater>OK, So what happened was I mean what happened there is my memory of what happened in the team was OHH here to here I found the list. So</v>
+
+00:17:59.730 --> 00:18:02.640
+<v Mark Rosewater>Grixis, you were the lead of Grixis?</v>
+
+00:18:03.900 --> 00:18:04.850
+<v Devin Low>Jacques.</v>
+
+00:18:05.890 --> 00:18:11.610
+<v Mark Rosewater>So you are the leader. Grixis Time and Erik Lauer and Brian Tinsman are on your team.</v>
+
+00:18:12.390 --> 00:18:14.250
+<v Mark Rosewater>Does this is it is coming back?</v>
+
+00:18:15.700 --> 00:18:45.460
+<v Devin Low>It is kind of coming back, yes. So the keyword is unearth, which is kind of like a flashback for creatures. You could play the creature, it could fight, it could die, and then you could pay a different unearth matic cost to return that creature to the graveyard from the greater to play for one turn. It gains haste and then it is exiled at the end of the turn if it would otherwise lead plays. You can sort of get a, a almost like a token version of the card for one more attack on the turn you unearth it. And you can make the unearth cost way lower than the cards cost</v>
+
+00:18:45.530 --> 00:19:15.510
+<v Devin Low>play. You could make it higher the cards cost to play. You could have a bunch of tricks where when you unearth the creature, it has a entitled effect or a leaves the battlefield effect to sort of give you even more value than the than the card. You know, just coming back from a more tack. They could have sacrifice effects that let you kill the guys who on earth them. You sacrifice the tokens and there's lots of tricks you can do with unearth. And one of things I love about magic mechanics is when they're open-ended and they can plays a lot of opportunity for creativity about how to use them.</v>
+
+00:19:15.620 --> 00:19:21.480
+<v Devin Low>And on Earth certainly is that because they're just so many tricks you can do to get extra value at the creature you're unearthing</v>
+
+00:19:22.160 --> 00:19:51.990
+<v Devin Low>or to throw guys in the graveyard so that they're there you can unearth and from the graveyard. And so it's really very versatile. And it's a good evocation of the charts theme of Grixis being a place where it's full of necromantic energy, it's full of undead, it's full of guys that are always coming back. You know, life energy is always sort of recycled again and again and animating guys again and again. And it's a place where there is no white manna and there is no green mana. So there's no like actual sort of like circle,</v>
+
+00:19:52.120 --> 00:19:58.680
+<v Devin Low>There's no like vitality. It's just endless necromancers getting the same guys back together again.</v>
+
+00:19:58.830 --> 00:20:09.190
+<v Mark Rosewater>OK, so 2 trivia questions for you. See how good your memory is. OK, OK, number one is do you remember when I first made on Earth the silly name I gave it when I first made it?</v>
+
+00:20:10.110 --> 00:20:12.060
+<v Devin Low>It's probably like a flashback reference.</v>
+
+00:20:12.070 --> 00:20:12.780
+<v Mark Rosewater>It is.</v>
+
+00:20:15.000 --> 00:20:17.270
+<v Devin Low>It might be a corpse dance reference also.</v>
+
+00:20:17.320 --> 00:20:20.690
+<v Mark Rosewater>Close. It was flash dance of the dead.</v>
+
+00:20:21.200 --> 00:20:30.730
+<v Devin Low>Yeah, yeah I I kind of was getting there. If you give me the second would have gotten cause I said flashback then it said Corp dance. Between flashback and corpse dance and Mark Rosewater I would have gotten the flash.</v>
+
+00:20:30.740 --> 00:20:37.530
+<v Mark Rosewater>Dance, Yes, so, and here's another trivia question. You guys had a different mechanic before we ended up replacing with Unearth</v>
+
+00:20:38.180 --> 00:20:42.760
+<v Mark Rosewater>and that mechanic we cut, we ended up doing a variant of it later on in another set.</v>
+
+00:20:42.770 --> 00:20:45.010
+<v Devin Low>Yeah, I know it was. It was. Whatever creature dies, get a.</v>
+
+00:20:45.020 --> 00:20:46.310
+<v Mark Rosewater>Benefit. Yes, yes.</v>
+
+00:20:46.600 --> 00:20:47.690
+<v Devin Low>Right. And so</v>
+
+00:20:48.890 --> 00:20:52.820
+<v Devin Low>we never could you guys get a benefit. You could also do lots of synergies and combos with</v>
+
+00:20:54.180 --> 00:21:03.550
+<v Devin Low>because lots of ways like you know, make make tokens have been die or if a guy died, he comes back and because bricks is a is a realm of death, then whatever. Could you guys get a benefit? Seems like it matches that.</v>
+
+00:21:05.290 --> 00:21:06.290
+<v Devin Low>Eventually</v>
+
+00:21:07.000 --> 00:21:25.010
+<v Devin Low>we move that into Jund Moore and it was sort of like a fight between I I think, I think I kept, I came out of the mini team pitching whatever countries get a benefit. Yeah. And then you probably pitched on Earth and then eventually we said, OK, let's do unearth for Grixis and we'll make whatever guy dies get a benefit in Jund.</v>
+
+00:21:26.640 --> 00:21:41.960
+<v Devin Low>And this got us spilling over the topic. But John does like a world of carnivores and dinosaurs and savagery and giant monsters that are constantly eating each other. And it's like a predator prey world of of things eating other things. And so</v>
+
+00:21:42.850 --> 00:22:13.400
+<v Devin Low>the gun team said, hey, we want to devour, which is when you play this creature, sacrifice any number of other creatures every 20 sacrifice but X + 1 encounters on this guy. So you could play a dragon as devour 3 playing with any number of little goblins. And the dragon gets 3 + 1 + 1 counters every goblin you sacrifice. And it's like the a good example of giant thing devours little things, gets benefit and it is a carnivore and it's the prey. And you sort of want to make next have some prey in them that our little guys that are easy to play or make tokens or when they die, you get a benefit and then the giant dragon</v>
+
+00:22:13.470 --> 00:22:16.110
+<v Devin Low>that gives them all and it gets paid off. And so</v>
+
+00:22:17.990 --> 00:22:47.580
+<v Devin Low>my concern with devour was you could build a deck that has a cool moment where you have like little little prey guys that are cheap and give you benefits to die and a giant thing that eats them. But you don't want to put like a ton of devour guys in your deck because when the first carnivore eats a little prey and gets a bunch of bonuses and you got a second carnivore in your hand that wants to eat a bunch of prey, get bunch of bonuses, What's he going to do? Right? Like your second carnivore doesn't have a lot to do if all you have on the board is 1 giant carnivore already ate everything and more things to eat. And so it's tough to make it this like</v>
+
+00:22:47.650 --> 00:22:52.170
+<v Devin Low>11 guys that devour on it because it's not that fun to draw your like 11th devour.</v>
+
+00:22:52.180 --> 00:23:02.590
+<v Mark Rosewater>Guy right some mechanics feed on the same resource like Delve has a similar issue where like like the the second one is is limited because the first one used the resource.</v>
+
+00:23:02.700 --> 00:23:16.790
+<v Devin Low>Exactly. Yeah. And so, yeah, it's still the same thing. You want to put a bunch of cars graveyard, the delve to exotic cars graveyard to get a benefit, but then you already exiled them all, so it's tough to do it again unless you jumped all the hoops to feed it again. And I often had this criticism back in the day of like I remember</v>
+
+00:23:17.670 --> 00:23:21.460
+<v Devin Low>the Lorwyn elemental mechanic was like, um,</v>
+
+00:23:22.490 --> 00:23:23.590
+<v Devin Low>activated abilities,</v>
+
+00:23:24.400 --> 00:23:51.330
+<v Devin Low>all the elements that had men activated abilities, they said, spend 5 mana: do something awesome. Then another elemental says Ben Forman: do some awesome. Another elemental said 60s something awesome. And my complaint was my concern was, hey, you only have so much Vanna having three elementals on the board and they each have different activated ability uses. 4-5 or six banana isn't good because you can't spend your and feed all three of these guys. It's like worse than a deck. We just had one of them. And then you 2 guys spend their PowerPoints on being a guy that had no credibility.</v>
+
+00:23:52.310 --> 00:24:16.550
+<v Devin Low>Eventually we did do that for thematic reasons. We just sort of like tried to find enough ways to give you triggers on whatever you spent many activities that you know paid you off for it and other ways to give you manage to make it worthwhile. But in this case, also concerned have a lot of parts deck would not be good. Whereas having a lot of When a guy dies triggers in a deck is good because you put seven guys on the board that say when a guy dies, get a benefit, have one guy died, they all go.</v>
+
+00:24:16.560 --> 00:24:21.900
+<v Mark Rosewater>Off so John did, by the way, so that we the the cards and John do have a bunch of</v>
+
+00:24:22.150 --> 00:24:23.550
+<v Mark Rosewater>death triggers, correct?</v>
+
+00:24:23.560 --> 00:24:52.290
+<v Devin Low>System we kept we kept like three to five of them as single cards on keyworded and we did ultimately keep devour after many debates on the grounds that it's just so thematically awesome and fun to have a giant dragon that eats a bunch of things and you tell people hey here's what John's about a giant beast that eats a bunch of things and gets huge and some of them also said hey get a reward based on happening by power is so there's a big fungus guy that's sort of like a a force a verdant force that says</v>
+
+00:24:52.430 --> 00:25:04.470
+<v Devin Low>when I come to play devour 3 eat much tokens get a bunch of possible super counters and then every upkeep free possible counter on me like make another valid or something so he gives you more food for the next card. We're trying to sort of solve the problem alluded to.</v>
+
+00:25:04.520 --> 00:25:11.080
+<v Mark Rosewater>Yeah, I think the problem just flavorful. I mean, I, I think we knew that we couldn't do tons of devour, but that we thought it was super flavorful is what we ended up.</v>
+
+00:25:11.090 --> 00:25:20.550
+<v Devin Low>With right and so so so so we kept it because great at communicating that it's irrelevant carnivores. We just didn't put on that many cards. Like I'm pretty sure it's on fewer cards and set the end. You have keywords from the.</v>
+
+00:25:20.560 --> 00:25:21.670
+<v Mark Rosewater>Shards. Yeah, I'm pretty sure.</v>
+
+00:25:22.080 --> 00:25:22.460
+<v Devin Low>That's</v>
+
+00:25:22.540 --> 00:25:32.150
+<v Devin Low>it's sort of like get people out of the trap of putting 2 days of our cars to decay just aren't of your cards. And the ones we kept with the like splashy fun ones and they're pretty high rarity. We don't have any common to our guys</v>
+
+00:25:33.390 --> 00:25:39.460
+<v Devin Low>and so that's the way we solved and the death for guys who still there. So we're sort of doing the Workman like job of of triggering things.</v>
+
+00:25:39.470 --> 00:25:43.960
+<v Mark Rosewater>And it worked. It worked with Devour right? When you devoured your guys then it triggered the death triggers.</v>
+
+00:25:44.030 --> 00:25:54.000
+<v Devin Low>Right. And so you can make your Devour deck that has some prey guys, some tokens, some death trigger guys, and then a few Devour guys and had that a few moments, Devour guy eating it and all the triggers go off.</v>
+
+00:25:54.530 --> 00:25:59.600
+<v Mark Rosewater>We had a lot of death triggers, right? We had a lot of death triggers so that things dying made things happen so.</v>
+
+00:25:59.750 --> 00:26:03.220
+<v Devin Low>Yeah, the death figures are also good with sacrifice effects and the</v>
+
+00:26:03.350 --> 00:26:05.550
+<v Devin Low>other stuff, so that that works.</v>
+
+00:26:05.560 --> 00:26:13.830
+<v Mark Rosewater>Well, so before we move off, John, real quickly. So John, Bill Rose was the leader of the mini team and Mark Globus and Mike Turian that that was the red, the red team.</v>
+
+00:26:14.580 --> 00:26:15.310
+<v Mark Rosewater>So not.</v>
+
+00:26:15.370 --> 00:26:19.800
+<v Devin Low>Like I can remember talking about like devour with with Bill and all that.</v>
+
+00:26:19.810 --> 00:26:28.790
+<v Mark Rosewater>Stuff. OK, so let's move on to the last team, Naya, the green center team. So Ken Nagle was the lead because Ken loves green and I and Mike Turian were the rest of the team.</v>
+
+00:26:29.180 --> 00:26:41.510
+<v Devin Low>Yeah, can they go off? And also famously loves like giant, giant creatures. And that is indeed the theme of Five Power Matters, rewarding you for creatures that have power and giving you a lot of guys about 5 power. And so</v>
+
+00:26:42.410 --> 00:27:13.200
+<v Devin Low>that is a good theme that Wizards has used like 10,000 times since then in like 4 power matters and five power matters and your team has 6 power matters incarnations and they all play pretty well. And it's nice that much like artifact, they rely on making a part of the card that is like kind of free in terms of rules complexity, have a mechanical synergy. That is cool, right? And so having card to say, hey, I care about elves means you suddenly care all cards that have to be elves. Having cards say I reward you for power creative power 5 or greater,</v>
+
+00:27:13.290 --> 00:27:36.050
+<v Devin Low>that makes you suddenly care more about random idiots that have power 5 or greater. And that's a nice way to make you say, ooh, I've got three of these this this five paramedic card really good. I've got three. I've got four. I've got 7 greatest power 5 grader without needing to write words on cards saying whatever could your dies, do this effect right? And so I love opportunities to get players interested in cards that</v>
+
+00:27:37.590 --> 00:27:41.390
+<v Devin Low>have a certain trait without having to have rules complexity to make them care about it.</v>
+
+00:27:42.900 --> 00:27:52.660
+<v Devin Low>The five Power Rangers theme is also a great opportunity to like have a bunch of giant dudes at common. That A5 power including in colors that don't really have them like white is very</v>
+
+00:27:53.770 --> 00:28:00.200
+<v Devin Low>does not is simply does not have power producer comment right. Like I think there was like 1 common that had five five power.</v>
+
+00:28:00.210 --> 00:28:03.700
+<v Mark Rosewater>Greater Yeah, white, white, White doesn't have that big creatures in common usually.</v>
+
+00:28:03.750 --> 00:28:20.610
+<v Devin Low>Right, exactly. And so Naya was like an A thematic based time to break the rules once again and give white some Commons of five power greater because it's not it's a lot of giant dinosaurs, monsters, and of course it would have a giant creatures in a way that's sort of like unusual. So.</v>
+
+00:28:21.250 --> 00:28:24.780
+<v Mark Rosewater>So we're we're talking about some criticisms. I'm gonna throw some criticism at Naya.</v>
+
+00:28:26.070 --> 00:28:45.710
+<v Mark Rosewater>So if you look at the team or clan of cons of Tarkir, you can see that we we did the same theme again, but we made two changes. Yeah, 1 is that we made it four and greater rather than 5 or greater because 5 is just it was a little hard, especially common to get to the five.</v>
+
+00:28:45.720 --> 00:28:47.480
+<v Devin Low>It's audaciously high.</v>
+
+00:28:47.670 --> 00:28:56.280
+<v Mark Rosewater>And the second thing we did is we named it. We made an ability word which looking back, it was really our, I mean, I guess Esper also kind of</v>
+
+00:28:56.350 --> 00:29:07.070
+<v Mark Rosewater>kind of a name. But it was kind of weird that three of them had clear names and that nine I kind of like was a theme, but it wasn't named. We should have named it.</v>
+
+00:29:07.440 --> 00:29:18.390
+<v Devin Low>Yeah, I don't, I don't remember we had ability words in the game yet back then. It might have been that this is one of the sets of sort of like told us we should have ability words. We got tons of people saying why didn't I get a mechanic? Grixis is unearthed.</v>
+
+00:29:18.440 --> 00:29:21.660
+<v Mark Rosewater>No, we had, we had ability works. Threshold was ability where it's Odyssey.</v>
+
+00:29:23.620 --> 00:29:34.240
+<v Devin Low>I guess that's right. But threshold, like it was like threshold, do something. It was like threshold: This guy gets plus 4 + 4. Yeah, and threshold meant something, right? Like you didn't just say.</v>
+
+00:29:35.500 --> 00:29:44.230
+<v Mark Rosewater>Yeah, that's a good question. When we when do we do just a straight ability word? I mean, I guess threshold later was labeled in ability word, but maybe it wasn't thought of it that way when we made it.</v>
+
+00:29:44.280 --> 00:29:45.740
+<v Devin Low>Yeah, like at the time</v>
+
+00:29:49.180 --> 00:29:51.090
+<v Devin Low>the original printing of of where Bear.</v>
+
+00:29:52.890 --> 00:29:54.500
+<v Devin Low>I'm looking at it now I.</v>
+
+00:29:54.510 --> 00:29:55.820
+<v Mark Rosewater>Know but anyways.</v>
+
+00:29:56.110 --> 00:30:22.940
+<v Devin Low>OK, so so where it says threshold- or dash, whereas plus three and then in parentheses it says you have threshold as long as seven more cars under graveyard. So threshold did mean something and the reminder text told you what it was. But I think the magic had not yet discovered the technology of an ability word that meant nothing except to give you flavor information. And that is good technology. It's super good to communicate. Here's what we're going for this supposed to be in this. I love that the Forgotten Realms that has, you know, tons of</v>
+
+00:30:23.010 --> 00:30:24.350
+<v Devin Low>these flavor words labeling</v>
+
+00:30:25.540 --> 00:30:44.780
+<v Devin Low>what the abilities are supposed to do in saying this is, you know, cure wounds and this is gentle repose and stuff on it definitely helps you feel the D theme bear and and and nowadays with the 9 theme, we would certainly say ferocious or whatever. And I guess obviously construct here did that, as you said. So it is smart to tell people, hey, this is what we're doing here, even it's not a mechanical.</v>
+
+00:30:44.790 --> 00:30:55.110
+<v Mark Rosewater>Relevance so I my desk isn't too far away. So I we have to wrap up here. What are your final thoughts sort of on Shards of Alara? Just like looking back,</v>
+
+00:30:55.460 --> 00:30:57.430
+<v Mark Rosewater>what do, what do you think of sort of the set as a whole?</v>
+
+00:30:58.220 --> 00:31:28.790
+<v Devin Low>It was the first time that we did three colors, and I think that pulled off the theme of three different worlds pretty well. I think that's saying the absence of black and red is what makes the banned worldwide meaning is a cool way to approach it. It was also like the big resurgence of Nicol Bolas as a big villain because he was the villain of the Shards Solara storyline, and he was the one that sort of like united all the planes and sort of tried to seize the power of the conflicts. And there's an awesome Nicol Bolas planeswalker in that block. It was the second</v>
+
+00:31:28.860 --> 00:31:51.180
+<v Devin Low>block that ever had planeswalkers, and I think those went pretty well. Like Elspeth, the first white formatted one was there, the first Tezzeret was there first, Nicol Bolas there, Laura was the first plays Walker block, and this was the second plays Walker block. And the planeswalkers, like for such a new mechanic that's so hard to balance, went pretty well and they were good in limited and constructed pretty much right off.</v>
+
+00:31:51.190 --> 00:31:54.960
+<v Mark Rosewater>The bat. It was the first multicolor, the first multicolor planeswalkers. That's also.</v>
+
+00:31:54.970 --> 00:31:59.000
+<v Devin Low>True, but even just like the second block of plays, walk is still pretty early and they</v>
+
+00:31:59.070 --> 00:32:29.210
+<v Devin Low>they were pretty good, pretty good hits. Looking back in the set. There are many things in Magic just has learned as as a overall game since then, right? It's been 13 years, but there it used to be part of our dogma that you had to have like a bunch of bad cards. I know you've read many articles the topic of bad cards and there's many kinds of bad cards, but back then part of the dogma was you have to have a bunch of just like junkie stat cards at common and many doesn't do that anymore. That's definitely a positive element. Like there's definitely a bunch of blatantly awful</v>
+
+00:32:29.290 --> 00:32:33.660
+<v Devin Low>static creatures for the Sanders of the day. Where</v>
+
+00:32:36.330 --> 00:32:38.010
+<v Devin Low>this guy is like a</v>
+
+00:32:39.070 --> 00:32:50.910
+<v Devin Low>what's this guy saying? There's a guy who's like a, a four man of black creature. I I guess it's it's a four man of red creature that is 2/1. So if you choose skeleton, it's a format of 21</v>
+
+00:32:51.600 --> 00:33:21.970
+<v Devin Low>for this price, you get the ability 2 anti, discard a card: regenerate. The issue of skeleton and regeneration is like this guy. If you would die instead, he doesn't die and taps, but that is just a a terror bad rate. Even for the the the the weaker creature curves of time. It's like this guy is just just abysmally terrible. And the time that was like you had to at least one like very bad static creature in common. The rationale I think was like, uh, beginning players need to learn that some parts better than others and they just like feel smart about cutting cards in their deck that are bad. So put these bad cards in</v>
+
+00:33:22.070 --> 00:33:52.080
+<v Devin Low>and we want to have certain number of playables limited access. So we'll give them some some clunkers to be bad and and not make their decks. But in retrospect, I think that was that that was a bad part of the dogma. It's good. The magic has ejected that and there are no magic creatures printed these days that are like routinely as terrible as he's like terribly stated guys that we put in the sets back then. We we only did occasionally. It was only a few part of the reason we had them. Also you could like feel smart if you use the bad card</v>
+
+00:33:52.150 --> 00:34:10.390
+<v Devin Low>he still won the game against someone you could like kind of humiliate them. But being with the issue of skeleton. Or he tells the story of friends at the time you the issue of skeleton and say ohh in this case the issue skeleton is actually good. Or make your skeleton deck. Or be the guy that collects 300 fish skeletons getting more friends don't want to skeleton. There are things that it did right, but it wasn't worth it in retrospect.</v>
+
+00:34:10.720 --> 00:34:13.130
+<v Mark Rosewater>I mean, the one thing when I looked back at Shards of Alara</v>
+
+00:34:14.390 --> 00:34:35.760
+<v Mark Rosewater>that really put like the idea of making a three color set work, the idea of we can push kind of in a direction we hadn't pushed before. Like one of the famous lessons of Shards of Alara is we just didn't put enough color fixing in. Let me put more. We put more than we've ever had, but it just was. It still wasn't enough.</v>
+
+00:34:37.000 --> 00:34:57.300
+<v Devin Low>Here is that the the rate on the color fixing wasn't good enough. Like famously Ravnica, the first Ravnica block had tons of awesome color fixing because it had cycle of common carews in every color, meaning a land that said come into play tapped. When you play this you must return another land. You control your hand and it taps your</v>
+
+00:34:57.960 --> 00:35:03.390
+<v Devin Low>two colors of mana from that Guild. So attached are black and green.</v>
+
+00:35:04.190 --> 00:35:34.660
+<v Devin Low>So I don't know the lines or not, but basically it's like it's like a land that is worth 2 lands. You, you play a plays in turn 1 and turn 2 you play this tap land that creates white and blue 2 mana. Then you turn the place your hand on your next turn, you play the planes again. And so this card this, this, this, this land of describing is like a very powerful land because it produces Tumana. You got, you know, do some work to get it online, but it raises to mana and it's two colors of mana for your Guild. And so there's just like getting extraordinarily powerful color fixer.</v>
+
+00:35:35.300 --> 00:35:52.200
+<v Devin Low>If you're if you're opening hand is like 1 land, one of these career lands, you're in great shape and it's a very high power land. So much that they don't really make these anymore. And the artifact man they had back then was a cycle of common signets that said Tumana Dimir signet</v>
+
+00:35:53.870 --> 00:35:54.750
+<v Devin Low>come into play</v>
+
+00:35:55.570 --> 00:36:25.570
+<v Devin Low>untapped, I believe, and pay 1, tap this artifact and make black blue. And so it it it it it washed her mana and created manna in a very efficient way. I'm not describing this very well, but but deer seen it ultimately taps make Amana and watches your man to make black and blue. And this is like very, very powerful. And in contrast, the glory manufacturers for these obelisks that cost 3 to play and say tap create white, blue or black. And that's the whole text and a three man artifact manufacturers like wait, wait, wait, wait. Worse than A2 mana artifact manifester because</v>
+
+00:36:25.650 --> 00:36:54.100
+<v Devin Low>timer 3 lands you kind of like needed to have your colors online already and a time of three lands. You don't really want to be like tapping your lands to play more cards just like Nana. It's kind of like too late for all that, you know what I mean? And so the obelisks are just like so much worse than the overpowered signets and the panoramas were pretty good, but so much worse than crews that even having the same number of slots on manifesting as Ravnica, the overall power of manifesting was way worse. He didn't even want to play obelisks, whereas they were dying to play signals so.</v>
+
+00:36:55.210 --> 00:36:55.510
+<v Mark Rosewater>In it.</v>
+
+00:36:55.520 --> 00:36:56.470
+<v Devin Low>Is a long winded but.</v>
+
+00:36:56.480 --> 00:37:10.310
+<v Mark Rosewater>It definitely it definitely taught us. I mean, one of the things now is, I mean, I think I'll start with Laura really paved the way for three color sets And and obviously, you know, like concerted care learned a lot from what looking at shards of Alara and I, I think</v>
+
+00:37:10.950 --> 00:37:31.880
+<v Mark Rosewater>whenever I look back at old sets, I always sort of say like, what were the lessons we learned? You know what, what new ground did it pave? And I think the shards Allara was pretty bold and did a lot of cool things. Like it was, it was, for example, us doing factions, you know, like pushing, like we had had done Ravnica, but this was us trying to do, you know, a different kind of functioning. And so</v>
+
+00:37:33.000 --> 00:37:52.730
+<v Mark Rosewater>people always ask, will we ever go back to Alara? And I think there's a better chance we will than we never will. So I I hope one day to go back to I like Alara, I like the shards. My, my, my biggest problem with the block is we we took away what means the world awesome, which was the shards. And like in the story, the sharks started coming together. So.</v>
+
+00:37:53.960 --> 00:38:14.510
+<v Devin Low>Yeah, and like it is a fun moment, the story to think of like these different stars encountering each other and just have their minds blown. Where if you're from band and used to world of honorable combat never dies and you get shoved into Grixis where it's like a world of necromancy where everything is dead, everyone killing each other, all this bullish horrors that would like rip your head off. It's like, that would be quite a shock. And to the</v>
+
+00:38:15.200 --> 00:38:29.190
+<v Devin Low>John, the guys have never encountered, like logic and knowledge and smart people. And they suddenly run into Esper and these people are like, you know, running circles around them with all their tricks and blue cards. That would be pretty mindblowing, too. So it's fun to think of those worlds colliding.</v>
+
+00:38:29.240 --> 00:38:45.670
+<v Mark Rosewater>I mean, it made sense in the story just so. But anyway, we got it. We gotta wrap this up because I'm at my desk, but it was, it was fun to look back at. There's a lot of cool things. There's cool things we tried. There's things maybe we could have a little better, but that's true of anything. When you look back in time</v>
+
+00:38:45.740 --> 00:38:52.980
+<v Mark Rosewater>like you know it, it paved the way for what came after it. But you know, there were successes and failures and you learned from both those so.</v>
+
+00:38:53.050 --> 00:38:56.160
+<v Devin Low>Yeah, it's all, it's all, it's all stepping stones to to where we're going.</v>
+
+00:38:56.350 --> 00:39:02.140
+<v Mark Rosewater>So anyway, I want to thank you for being with us, Devin. There's a lot of fun. I like reminiscing with you looking back,</v>
+
+00:39:02.930 --> 00:39:04.230
+<v Mark Rosewater>so thank you for being with us.</v>
+
+00:39:05.280 --> 00:39:10.330
+<v Devin Low>My pleasure, I love the podcast and we have to be on again sometime. Thanks for having.</v>
+
+00:39:10.340 --> 00:39:25.210
+<v Mark Rosewater>Me so to everybody else, I, I can see my desk. So we all know what that means. I mean, this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So once again, thanks to Devin for joining us and I'll see all of you guys next week. Bye bye.</v>

@@ -256,13 +256,11 @@ Until then, may your pictures bring smiles.
 
 ##### #609: Designing Direct Damage
 
-##### #609: Designing Direct Damage
-
 48:53
 
 This is another podcast in my "Designing \_\_\_\_\_\_\_\_\_ " series where I discuss how we design basic *Magic* effects. In this podcast, I talk about designing direct damage.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork609_designingdirectdamage_Poi7lMnY.mp3)
+[Listen and read the transcript](/podcasts/6d6f3f5e54910e1305a5ddab66c80e2d0c339cb6f30cc1bd07025d251bdef143) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork609_designingdirectdamage_Poi7lMnY.mp3)
 
   
 
@@ -278,6 +276,6 @@ Often on my blog and social media accounts, I talk about things being "bends" an
 
 [Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork610_bendsandbreaks_k4JeR340.mp3)
 
-*   [**Episode 608**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork608_otherpeopleslessonspoetry_mU7gR4fo.mp3) Other People's Lessons – Poetry
-*   [**Episode 607**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork607_uniquecreaturetypes_i1LOn98i.mp3) Unique Creature Types
-*   [**Episode 606**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork606_lessonslearneddominaria_lkL76t3U.mp3) Lessons Learned – *Dominaria*
+*   [**Episode 608**](/podcasts/405bde91dd0b3e671ef9f513097b1d9491dfd48584b4c6dfb8b2bc4bb3c61fc7) Other People's Lessons – Poetry · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork608_otherpeopleslessonspoetry_mU7gR4fo.mp3)
+*   [**Episode 607**](/podcasts/0d62aba941af2a179fe9f84ec0c391949ca0363d0fcd733ebec96b7c4a01b292) Unique Creature Types · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork607_uniquecreaturetypes_i1LOn98i.mp3)
+*   [**Episode 606**](/podcasts/7a366b5560ac97b7e0658369b87580d12ea08317855930cb7e0193f795023a9f) Lessons Learned – *Dominaria* · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork606_lessonslearneddominaria_lkL76t3U.mp3)

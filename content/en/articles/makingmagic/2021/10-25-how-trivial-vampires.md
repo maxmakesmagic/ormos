@@ -662,13 +662,11 @@ Until then, may you play many *Magic* games to strengthen your *Magic* knowledge
 
 ##### #879: Magic 2010 with Aaron Forsythe
 
-##### #879: Magic 2010 with Aaron Forsythe
-
 33:29
 
 I sit down with Designer Aaron Forsythe, and we talk about the design of *Magic 2010*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork879_magic2010withaaron_23sydgwE.mp3)
+[Listen and read the transcript](/podcasts/6eabff48425c9f6197353d239570e1920ccb5bf998beb06c0c6003423ee8313c) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork879_magic2010withaaron_23sydgwE.mp3)
 
   
 
@@ -676,14 +674,12 @@ I sit down with Designer Aaron Forsythe, and we talk about the design of *Magic 
 
 ##### #880: Card Starting with X
 
-##### #880: Card Starting with X
-
 31:04
 
 There are eighteen cards in *Magic* that start (in English) with the letter X. I talk about them all in this podcast.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork880_cardsstartingwithx_js7dhswy.mp3)
+[Listen and read the transcript](/podcasts/34096e39dfe88578ee1aa1ae76d8b7acc5baf1f92975ffe534536eb529ce15a1) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork880_cardsstartingwithx_js7dhswy.mp3)
 
-*   [**Episode 878**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork878_planarchaoscolorpie_7hYwrrED.mp3) Planar Chaos Color Pie
-*   [**Episode 877**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork877_mostinfluentialmagicexpansions_DN237sdE.mp3) Most Influential *Magic* Sets with Matt Place
-*   [**Episode 876**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork876_worldenchantments_j2sddhyw.mp3) World Enchantments
+*   [**Episode 878**](/podcasts/a2981ec36e90cd3d393b3137f0c50c666db4a4dc49a3d876cc98ea0cd5dfcbf8) Planar Chaos Color Pie · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork878_planarchaoscolorpie_7hYwrrED.mp3)
+*   [**Episode 877**](/podcasts/8043c63fbd95ace368ec0cd288dadbd0eea3bd55870593a3696ac8d93a4b6a9a) Most Influential *Magic* Sets with Matt Place · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork877_mostinfluentialmagicexpansions_DN237sdE.mp3)
+*   [**Episode 876**](/podcasts/1c40d6bc9e7339f91764ab6f9c1aee23a7876ac3988d5a1a4e7711d112b8fb4f) World Enchantments · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork876_worldenchantments_j2sddhyw.mp3)

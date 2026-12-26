@@ -1,0 +1,568 @@
+WEBVTT
+
+00:00:00.820 --> 00:00:17.680
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so I've been interviewing people from the past and present who I worked with on Magic sets. So today I have from working on Shadowmoor Sean Fletcher. Hey, Sean.</v>
+
+00:00:18.220 --> 00:00:19.190
+<v Sean Fletcher>Hey, how are you?</v>
+
+00:00:19.580 --> 00:00:24.730
+<v Mark Rosewater>So I'm going to start with a little trivia about Sean. SO</v>
+
+00:00:25.910 --> 00:00:55.920
+<v Mark Rosewater>ever since Magic sets were made at Wizard, so like 10 puts forward, there's only ever been one person who was on a magic sat who never before or after that worked at Wizards and that is Sean working on Shadow. More technically Greg Marks did work on a set before he worked at Wizards, but he later worked at Wizard. So from a privacy standpoint you were the only non Wizards employee to work on a Wizards made Magic to be in a Magic team within the halls of Wizards.</v>
+
+00:00:56.220 --> 00:00:57.470
+<v Sean Fletcher>That is correct.</v>
+
+00:00:57.520 --> 00:01:01.650
+<v Mark Rosewater>So how, how did that happen, John? How exactly did you end up on a team without working at Wizards?</v>
+
+00:01:01.960 --> 00:01:07.170
+<v Sean Fletcher>Ohh boy persistence and some some renegade tactics</v>
+
+00:01:08.300 --> 00:01:09.330
+<v Sean Fletcher>I</v>
+
+00:01:10.150 --> 00:01:22.950
+<v Sean Fletcher>years prior to. I say years prior but boy it there probably weren't that many years before. 3 or 4 years before I worked on Shadow War, I decided I wanted to do some work with Wizards of the Coast and Magic</v>
+
+00:01:23.700 --> 00:01:42.880
+<v Sean Fletcher>and I was a graphic designer. So I started sending some portfolio pieces to Wizards and had to kind of work sideways to figure out who to send the portfolio pieces to and eventually got some some artwork under the nose of I think Brady Domer mouth at the time.</v>
+
+00:01:43.200 --> 00:01:44.350
+<v Mark Rosewater>Yeah, the creative director. Yeah.</v>
+
+00:01:45.280 --> 00:01:57.110
+<v Sean Fletcher>And interviewed for a position with I think the dungeons and Dragons team and tanked the interview horribly. It was. It was one of the worst job interviews I've I've ever had.</v>
+
+00:01:58.250 --> 00:02:06.980
+<v Sean Fletcher>And then a few years after that, I sent you and a number of other folks at Wizards a book of puzzles</v>
+
+00:02:07.710 --> 00:02:29.780
+<v Sean Fletcher>that I I put together just trying to, to show off that, boy, I can kind of think in these abstract, circuitous ways that you guys think about games and puzzles. And I'd like to introduce myself to you to try to eventually leverage another job interview. And it's sort of worked.</v>
+
+00:02:30.150 --> 00:02:37.560
+<v Mark Rosewater>Most of it's for my, for my, what happened was, yeah. So I get this in the mail now. From time to time, people will send me things. They're trying to get a job</v>
+
+00:02:37.630 --> 00:02:54.450
+<v Mark Rosewater>that that is you're the only person ever do that, but you are the person who I was most like really impressed by your your attempt to get hired. Just the whole, the way all the puzzles were made is really, really cleverly done. And I think at the time</v>
+
+00:02:55.750 --> 00:03:01.900
+<v Mark Rosewater>I was, I was really intrigued by you, and so I asked to get permission to have you on a team, even though you didn't work it. Wizards,</v>
+
+00:03:03.430 --> 00:03:14.120
+<v Mark Rosewater>I was actually trying to get you hired, but that didn't quite end up happening. But but I did bring you on to be on this team and so you lived. You lived in the area right at the time.</v>
+
+00:03:14.270 --> 00:03:15.720
+<v Sean Fletcher>No, I lived in new.</v>
+
+00:03:15.730 --> 00:03:16.790
+<v Mark Rosewater>Hampshire, Oh, you lived in New?</v>
+
+00:03:16.800 --> 00:03:18.100
+<v Sean Fletcher>Hampshire, OK the country.</v>
+
+00:03:18.170 --> 00:03:21.440
+<v Mark Rosewater>Right. So this is long distance you visited at one point, right?</v>
+
+00:03:21.650 --> 00:03:34.540
+<v Sean Fletcher>I had visited once, the first time I sent you the the portfolio puzzles. I had let you know that I was visiting friends in the Seattle area, and we made arrangements and got</v>
+
+00:03:34.660 --> 00:03:43.090
+<v Sean Fletcher>pizza for lunch and just hung out and talked for the afternoon. And then I went back to my apartment in New Hampshire with my wife.</v>
+
+00:03:43.800 --> 00:03:45.880
+<v Sean Fletcher>And a few weeks, if not</v>
+
+00:03:46.750 --> 00:03:49.750
+<v Sean Fletcher>brief months later, you called me one evening</v>
+
+00:03:50.370 --> 00:03:58.670
+<v Sean Fletcher>and I was surprised to hear you and you very quickly went into. So I've got a project that I think you might be interested in participating in.</v>
+
+00:03:59.320 --> 00:04:08.810
+<v Sean Fletcher>And of course, I was. You don't, you don't as a Magic fan, you don't turn down someone at R&amp;D that says, hey, I think we've got something you might have fun with.</v>
+
+00:04:10.480 --> 00:04:25.850
+<v Sean Fletcher>And I did the first couple of weeks of of Shadow War design from the apartment in New Hampshire. But as soon as we saw an opportunity that that something cool could happen for us in Seattle, we packed up the apartment and moved corner to corner, coast to coast</v>
+
+00:04:27.250 --> 00:04:34.560
+<v Sean Fletcher>and and restarted our lives in Seattle because we didn't have a whole lot going on in New Hampshire. So you might as well try something new.</v>
+
+00:04:35.010 --> 00:04:41.580
+<v Mark Rosewater>OK, so let's let's talk about Shamar. So what is your earliest memories of Shadowmoor? What do you remember?</v>
+
+00:04:42.350 --> 00:04:43.420
+<v Mark Rosewater>Where did it start?</v>
+
+00:04:43.890 --> 00:04:52.980
+<v Sean Fletcher>I remember on that phone call you explained the four set, 2 block structure of the sets.</v>
+
+00:04:53.640 --> 00:05:05.170
+<v Sean Fletcher>And I think you explained to me that the first set or the first block, the 2 two sets in the lower one block, we're gonna be creature type based tribal</v>
+
+00:05:06.050 --> 00:05:36.040
+<v Sean Fletcher>and that the second-half was going to be all color based. And then you sprung it on me that it would be hybrid primarily. And hybrid was something really, really new because Ravnica was was fresh at the time. It had just been been published. And the hybrid cards in Ravnica block were really exciting because it was something completely new. And to hear that I would be working on a set that was primarily hybrid was kind of mind blowing because it's</v>
+
+00:05:36.260 --> 00:05:40.210
+<v Sean Fletcher>here's the here's the new hotness and I'm being thrown right into the middle of it.</v>
+
+00:05:41.440 --> 00:06:11.530
+<v Mark Rosewater>Yeah, the the the real quick, sure behind hybrid is when I made it an original Ravnica, it had taken a bigger footprint, but having gold cards and hybrid car, it just got very confusing. So it got pulled from the set and then late in development Brian Schneider, who was leading the development said, oh, we need something, we're missing something. He goes, would you mind if we put hybrid back and I go fine, but hybrid back in. We've actually had been we were planning to use it in Time Spiral, but but I said, OK, fine, you can use it there.</v>
+
+00:06:11.600 --> 00:06:22.440
+<v Mark Rosewater>So but he did it and I think there is a vertical cycle. So it was a a common and uncommon and rare. So there there weren't a lot of hybrid cards made. And so when we were plotting out the, the,</v>
+
+00:06:23.030 --> 00:06:29.280
+<v Mark Rosewater>I don't want to call the Black Valoran chatter more mega block that came about because,</v>
+
+00:06:30.000 --> 00:07:00.710
+<v Mark Rosewater>uh, we had made cold snap two years earlier as kind of the fourth set, if you will, and it didn't really go over that well. And so I said to Bill, like, look, if you want to do a fourth set, let me know. I'll plan it. You know, I'm saying I'll, I'll weave it in to the larger, you know, I'll make the force that seem like like a cohesive thing, not an afterthought. And so I then pitched the large, small, large small that you're talking about, like, OK, there's too many blocks. And so,</v>
+
+00:07:00.810 --> 00:07:28.520
+<v Mark Rosewater>you know, and the important part for me was I want the mini blocks to overlap with each other. And so I said, well, each one is about a game component that the other one has. So if, if, if Lorelei's about creature types, well, we can make sure that Channel more has those creature types and shadows about color. Well, loans going have colors in it. So you know, it's that was the idea. And so I think I started with the how much hybrid could we have? That was the question. So when you started, had that question been answered yet?</v>
+
+00:07:28.850 --> 00:07:31.130
+<v Sean Fletcher>You asked us, and I think the first meeting</v>
+
+00:07:31.210 --> 00:07:32.320
+<v Sean Fletcher>I attended at</v>
+
+00:07:33.730 --> 00:07:47.790
+<v Sean Fletcher>the Wizards of the Coast headquarters, what percentage we felt that a set could support. And I think everyone around the table sort of came to the same between 40 and 60%. Let's just call it 50.</v>
+
+00:07:48.990 --> 00:07:56.060
+<v Mark Rosewater>Yeah, I think we ended up pretty close to 50. Yeah, it's funny, in retrospect, looking back, I think 50 was too high. But</v>
+
+00:07:57.150 --> 00:08:03.660
+<v Mark Rosewater>like I I think we would have been happier if had been like 30, you know, 30, maybe a third, maybe 1/3 of this. That was with hybrid.</v>
+
+00:08:05.040 --> 00:08:12.700
+<v Sean Fletcher>I remember part of the way in, we realized that some of the color pairings were going to be harder to design hybrid for than others.</v>
+
+00:08:13.750 --> 00:08:19.080
+<v Sean Fletcher>And I think that that's where we might have started kicking ourselves for aiming for that 50% mark.</v>
+
+00:08:19.890 --> 00:08:42.360
+<v Mark Rosewater>Yeah, the the the real troubled child is blue black and blue red are the two that have the biggest overlap issues. Now we didn't do enemy till the 2nd set, right? Even typed it enemy but blue black like we were trying to do blue black right away. And it's funny, since then we've done a bunch to overlap them a little more. Like there's things that now bloom like overlap with that They didn't the time we made Shadowmoor,</v>
+
+00:08:44.300 --> 00:08:48.810
+<v Mark Rosewater>but it was a there were some challenges there and and and making making that many hybrid cards.</v>
+
+00:08:50.110 --> 00:08:51.530
+<v Mark Rosewater>OK, so let's talk mechanics.</v>
+
+00:08:53.420 --> 00:08:56.350
+<v Mark Rosewater>OK. So we're going to start with Wither.</v>
+
+00:08:57.100 --> 00:09:00.020
+<v Mark Rosewater>So what is? What is your earliest memories of Wither?</v>
+
+00:09:00.380 --> 00:09:03.730
+<v Sean Fletcher>Ohh, well I will admit I I kind of cheated a little bit.</v>
+
+00:09:03.920 --> 00:09:12.630
+<v Mark Rosewater>And I ohh, I'm sorry. Sorry. Not with I I start with the wrong one. I apologize. We need to, we need to start with persist, not weather persists. Yeah, persist. So persist.</v>
+
+00:09:12.640 --> 00:09:17.990
+<v Sean Fletcher>Actually happened after I was on the design team. I believe that one happened in development.</v>
+
+00:09:19.380 --> 00:09:26.500
+<v Mark Rosewater>That is not true, no, no. So Persist actually happened originally in Lorwyn.</v>
+
+00:09:28.130 --> 00:09:50.640
+<v Mark Rosewater>So made by Made, made by designer named Nate Heights was who designed Persist. I know. Yeah. So what happened was OK, so the idea was Lauren was going to be sort of that it was a world that was going to change, right? Yeah. The stick of the mega block was we meet a world and then something fundamentally changes about the world, and we see the world through a different lens, like the world, you know,</v>
+
+00:09:51.470 --> 00:10:21.560
+<v Mark Rosewater>changes into a different version. And so the idea was we'd like the idea of light and dark, right? The first set is kind of the light, the light fun, you know, set. And then the second set, the creepy dark set. And so one of the ideas we had was, well, if this is the nice set, what if instead of killing creatures, we merely hurt them? And so we put -1 -, 1 counters into Lorwyn originally on the idea that, OK, well, instead of killing somebody, you know, I'll give him two counters or something.</v>
+
+00:10:21.670 --> 00:10:23.670
+<v Mark Rosewater>And that's not as bad as killing them.</v>
+
+00:10:25.380 --> 00:10:55.650
+<v Mark Rosewater>And and persists was made during that time period where we had -1 -, 1 counters because I said to my team, OK, let's come up with cool things. We have minus -1 comes let's do cool things with minus minus counters. And Nate may persist saying, well, here's a cool thing. What if this creature, when they die, they come back, but they come back with the counter minus minus Connor. And that tells you that ohh, they, they've used their one comeback. And so they're a little weaker. But you know, you get sort 11 reuse of the creatures. But what happened was</v>
+
+00:10:55.750 --> 00:11:05.980
+<v Mark Rosewater>we found that minus of -1 counters had the exact opposite effect. Like it felt meaner. Like somehow you know, like it's one thing to kill creature, but like maybe the creature just felt mean and meaner.</v>
+
+00:11:05.990 --> 00:11:09.780
+<v Sean Fletcher>You're rubbing salt in the wound and letting him sit there feeling bad about themselves.</v>
+
+00:11:10.310 --> 00:11:26.020
+<v Mark Rosewater>So what happened was we pulled the -1 -, 1 I said, OK, well, well you if the if it feels dark, we'll just use that in the dark set. So we ended up pushing that to the second set and I, I persist was enduring vision of during. I mean, design wasn't vision back then.</v>
+
+00:11:26.460 --> 00:11:40.070
+<v Mark Rosewater>We did have persistent during design because we liked it in Lorwyn. So that's what happens. Once we put -1 counters, we ended up sticking it in. Maybe it wasn't there right in the very beginning, but it was there long before we hand it over.</v>
+
+00:11:40.120 --> 00:11:56.110
+<v Sean Fletcher>I don't. I don't actually remember working with any any persist design concepts, So it's possible you already had a slate of working models from before that just didn't come up much when we were</v>
+
+00:11:56.180 --> 00:12:00.680
+<v Sean Fletcher>talking about things like the the wither mechanic and the color matters and.</v>
+
+00:12:00.890 --> 00:12:05.040
+<v Mark Rosewater>There's let's get into wither. Now that I can persist other way, let's talk with her.</v>
+
+00:12:05.270 --> 00:12:26.660
+<v Sean Fletcher>So yeah, I was saying just a minute ago I sort of cheated and I went back and read a whole bunch of articles just in the last couple of days about Shadowmoor Design because it's been 15 years. It's it's a little hazy to me sometimes. OK. And, and I remember that I think we started it with a different name</v>
+
+00:12:26.730 --> 00:12:29.650
+<v Sean Fletcher>and it was slightly different in how it worked in that</v>
+
+00:12:31.320 --> 00:12:31.790
+<v Sean Fletcher>it</v>
+
+00:12:34.190 --> 00:12:40.170
+<v Sean Fletcher>a creature with wither might have a different wither value than its actual power.</v>
+
+00:12:40.960 --> 00:12:57.670
+<v Sean Fletcher>So something could be a three three that had wither 1 and it would put 1 -, 1 -, 1 counter out there after the fact. It was convoluted. It did all kinds of crazy rules things and and one of the things that stuck out for me was that you could have</v>
+
+00:12:58.410 --> 00:13:02.110
+<v Sean Fletcher>a black creature with Wither</v>
+
+00:13:02.970 --> 00:13:11.250
+<v Sean Fletcher>get blocked by a white creature with pro black and the white creature with pro black after combat would still get the -1 -, 1 counters from Wither</v>
+
+00:13:11.950 --> 00:13:15.290
+<v Sean Fletcher>because it was a triggered effect rather than a damage effect.</v>
+
+00:13:18.790 --> 00:13:20.090
+<v Mark Rosewater>Yeah, it it was.</v>
+
+00:13:20.830 --> 00:13:25.260
+<v Mark Rosewater>I remember what you're saying. Originally we had the number being different, yes.</v>
+
+00:13:28.100 --> 00:13:58.160
+<v Mark Rosewater>And I think the the problem was that it was, it was very mentally hard to wrap your brain around it. Yes, because if I had three three wither one, really what I was was a 4/4. That one damage became -1 -, 1. But when you saw three three attack, you just, your brain didn't say it was a 44. Like like it just didn't do what you thought it did. And that that definitely was, it was kind of mind melting. And so he said, OK, let's like people</v>
+
+00:13:58.260 --> 00:14:03.720
+<v Mark Rosewater>understood if it was all all made sense, but part, part didn't make sense. So then we we, we changed.</v>
+
+00:14:03.730 --> 00:14:08.680
+<v Sean Fletcher>It another aspect of that was that it wound up dealing a different amount of,</v>
+
+00:14:09.410 --> 00:14:26.880
+<v Sean Fletcher>let's call it, you know, functional damage to a creature than it would to a player because the weather didn't matter If you let the damage through and you took the the damage yourself, it didn't it wasn't going to put -1 -, 1 counters on a player. So you would just take that three damage and ignore the -1 -, 1 that would have put.</v>
+
+00:14:26.890 --> 00:14:33.710
+<v Mark Rosewater>On ohh right right right so A33 with either one if it hits the opponent only does 3 damage to them because whether only applies to creatures and it.</v>
+
+00:14:33.720 --> 00:14:39.710
+<v Sean Fletcher>Created some interesting dynamics because some of the creatures we designed with that ability were the kinds of things</v>
+
+00:14:39.780 --> 00:14:46.270
+<v Sean Fletcher>where it was like when it attacks, maybe you just let it through because it's not gonna hurt me as much as it would hurt the creatures that I block with.</v>
+
+00:14:48.200 --> 00:15:18.340
+<v Mark Rosewater>Yeah. The other thing that also happens a lot is I think sometimes we start doing a mechanic, we tend to be, we we put as many knobs on it as we can under the idea that it'll be easier to work with if there's lots of knobs. But what you find when you play sometimes is ohh, sometimes knobs are helpful, but sometimes they just, they cause more confusion. And this was a case where, right A33 with with or 1 was just a much, much more complex thing to understand than, you know, 3/3 with wither or 4/4 with wither.</v>
+
+00:15:21.190 --> 00:15:25.490
+<v Mark Rosewater>OK, let's talk about the untapped symbol.</v>
+
+00:15:26.720 --> 00:15:29.290
+<v Mark Rosewater>What do you What do you remember about the untapped symbol?</v>
+
+00:15:29.740 --> 00:15:39.840
+<v Sean Fletcher>I remember we we talked about the potential power level for it and I don't think I had a complete grasp on how strong the mechanic could be.</v>
+
+00:15:43.210 --> 00:15:43.830
+<v Sean Fletcher>It felt,</v>
+
+00:15:44.480 --> 00:15:54.610
+<v Sean Fletcher>it felt like a great way to sort of turn the world upside down, which was something that was was going to be thematic through all of Lorwyn into Shadow War.</v>
+
+00:15:56.140 --> 00:15:56.630
+<v Sean Fletcher>But</v>
+
+00:15:58.500 --> 00:16:04.470
+<v Sean Fletcher>I yeah, I don't, I don't think I had a a full appre appreciation of what could mechanically be done with that.</v>
+
+00:16:05.730 --> 00:16:10.290
+<v Mark Rosewater>So so the untap symbol was the the creation of Mark Gottlieb.</v>
+
+00:16:11.310 --> 00:16:14.890
+<v Mark Rosewater>Um, I forgot what it got made for Market made it.</v>
+
+00:16:16.500 --> 00:16:18.430
+<v Mark Rosewater>I don't think it was for this that</v>
+
+00:16:19.750 --> 00:16:45.770
+<v Mark Rosewater>maybe we maybe wise Mark was on the set. Maybe he didn't make it for the set. One of the things I said to the team was I really liked the idea of mirror imaging. Like I'd like the idea that the things you saw in the Lorwyn version had their mirror versions in the Shadowmoor version. And I think Mark was like, oh, how do we how do we make a shadow version of something? And he's like, oh, what if we take that the untapped the tap symbol and, and mirror it and make the untap symbol.</v>
+
+00:16:47.970 --> 00:17:18.040
+<v Mark Rosewater>And so the so untaps a really good case study of something that seems very simple on its face and ends up being very complex in play. We just talked about with her. So the problem we went into, we had a couple problems with untap. One was if you look at the untapped symbol, it was literally the tap symbol, I think rotated 180°. And then everything that was white was black. Everything was black was white. It was a, you know, negative image on it,</v>
+
+00:17:19.160 --> 00:17:25.210
+<v Mark Rosewater>but even though it was upside down in the negative image of it, people just saw it as the tap symbol.</v>
+
+00:17:26.130 --> 00:17:29.060
+<v Mark Rosewater>Like that was one of our ongoing problems is that</v>
+
+00:17:29.910 --> 00:17:43.370
+<v Mark Rosewater>people just, if you look at them, if you took the tap symbol and the untapped table next to each other, clearly you can tell them apart. But in a vacuum, when you're not really paying attention, it just kind of looks like the tap symbol. And so people would play it wrong.</v>
+
+00:17:44.400 --> 00:17:46.930
+<v Mark Rosewater>And then the second problem we ran into is</v>
+
+00:17:50.510 --> 00:18:12.200
+<v Mark Rosewater>I, I talk a lot about grokking things that the, the players like, do you make a mechanic the players can understand and, and not just understand, but like get the how it plays. And for some reason the untapped symbol was just really uncrackable. Like just the mind state of knowing that this thing that's tapped could become untapped was really hard People wrap their brains around.</v>
+
+00:18:12.510 --> 00:18:18.140
+<v Sean Fletcher>Well, I think it was. It ran so counterintuitive to to 15 years of playing the game where</v>
+
+00:18:19.020 --> 00:18:49.710
+<v Sean Fletcher>untapping things with something you usually had to twiddle to get something untapped you you had to twiddle. Going way back to to alpha era there. I don't know if if folks remember that card, it's sold, but you would have to play a speller and affect to untap something. And now to have so many creatures that could just do it themselves in the middle of combat, you'd forget that. Wait a minute, he doesn't have one blocker. He has potentially 3 blockers</v>
+
+00:18:50.360 --> 00:18:58.150
+<v Sean Fletcher>because those things will not only untap, but they'll do something else as they untap and it created some pretty complex board states.</v>
+
+00:18:58.950 --> 00:19:28.920
+<v Mark Rosewater>Yeah, I mean, it was both, it was both complex and the fact that right here's the things that can untap and do things. And on top of that, it had the one of the things we tried to avoid is, well, you want some stuff on the board in play doing things right. You want some stuff on the battlefield that are interacting it. Magic obviously has some give and take, but you you don't want you, you know, people feeling dumb. We're like, I attack and just forget something and it wrecks me because I just forgot it.</v>
+
+00:19:29.190 --> 00:19:39.090
+<v Mark Rosewater>And people were not just were not like taking into account the untapped symbol for for some reason, it just was something that people really had a hard time remembering. And</v>
+
+00:19:39.860 --> 00:19:43.330
+<v Mark Rosewater>it was really neat and concept, but it man, it didn't play well.</v>
+
+00:19:43.420 --> 00:19:50.170
+<v Sean Fletcher>Yeah, I also remember being a little harder to use in in practice than I think we wanted it to be because</v>
+
+00:19:50.810 --> 00:20:06.820
+<v Sean Fletcher>it's not as easy as just tapping a creature so that it's tapped so that then later it can use the untapped. You have to be able to find the opportunity to attack with that creature. Knowing that, either I'm OK with that creature dying in combat so that I can untap it to get its effect before it dies.</v>
+
+00:20:07.540 --> 00:20:20.310
+<v Sean Fletcher>Or you have to fabricate some other system that allows you to start tapping that creature, which I think might get you into another mechanic on your list you wanna talk about. So I'll.</v>
+
+00:20:20.320 --> 00:20:22.290
+<v Mark Rosewater>Go ahead, Segway in please.</v>
+
+00:20:23.100 --> 00:20:38.160
+<v Sean Fletcher>The conspire mechanic Conspire was a mechanic that allowed you to tap creatures to get the extra copy of the spell, which was in my recollection that was like the really feel good like you you you made something crazy</v>
+
+00:20:38.230 --> 00:20:42.640
+<v Sean Fletcher>happened combo was to conspire using an untapable creature</v>
+
+00:20:43.350 --> 00:20:46.750
+<v Sean Fletcher>and then untap that creature to get the effect after the conspire.</v>
+
+00:20:47.930 --> 00:21:00.880
+<v Mark Rosewater>Yeah. So this is my memory or tell me if you remember if you had, I think we had put a bunch of things in that used TAP as a resource, but I think the mechanic itself is the mechanic got made in development.</v>
+
+00:21:02.030 --> 00:21:04.380
+<v Mark Rosewater>Yes. So</v>
+
+00:21:05.430 --> 00:21:25.230
+<v Mark Rosewater>100 Forsyth was the the the development lead. And so we had we had had a whole bunch of individual cards that kind of let you tap things as cost. And Aaron said, well, why don't we just consolidate? Doesn't make him a mechanic out of it. And then conspire also had this. You wanted to have two things at the same color. So it not only played with the untapped stuff, but it also played with the.</v>
+
+00:21:25.240 --> 00:21:26.830
+<v Sean Fletcher>Color theme matters, yeah.</v>
+
+00:21:26.900 --> 00:21:27.590
+<v Mark Rosewater>So let's let's.</v>
+
+00:21:28.320 --> 00:21:36.910
+<v Sean Fletcher>We had, we had cards like Elemental Mastery and Presence of Gond, and I'm still curious who this God character is,</v>
+
+00:21:37.800 --> 00:21:45.470
+<v Sean Fletcher>but they were they were enchantments that you could put on creatures that let them tap to do a thing. I think Elemental mastery</v>
+
+00:21:46.800 --> 00:22:14.180
+<v Sean Fletcher>made a whole bunch of little hasty tokens. Presence of Gond made one elf. There was a white blue enchantment that at the beginning of your turn would tap a creature, which if you used it proactively against your opponent, it was a great way to lock their their creatures down because as soon as it untapped it tapped again. But then you could also put it on your own creature so that at the start of your turn it would be tapped so that you could use its untapped ability.</v>
+
+00:22:17.170 --> 00:22:21.080
+<v Mark Rosewater>Yeah, there's a lot, I mean there's a lot of combos were were were woven in.</v>
+
+00:22:23.040 --> 00:22:27.390
+<v Mark Rosewater>OK. So I wanna segue to another theme that we just talked about was Color matters.</v>
+
+00:22:28.880 --> 00:22:30.040
+<v Sean Fletcher>Which that in the set.</v>
+
+00:22:30.110 --> 00:22:48.830
+<v Mark Rosewater>Yeah, One of the things that was when you're going hybrid, one of the things you have to say is, OK, well, what what's the strength of hybrid? How do you lean into hybrid? And the reason that the set was color matters was that hybrid does a really good job. Like my mono red deck could have black cards in it even though I don't have swamps in, you know, any swamps.</v>
+
+00:22:53.270 --> 00:22:54.220
+<v Sean Fletcher>And go ahead, I'm.</v>
+
+00:22:54.230 --> 00:23:08.240
+<v Mark Rosewater>Sorry. Well, yeah, so, well, I was really intrigued by the idea of a of a draft format where you could draft monocolor car. Like you got a monocolor draft, meaning I'm pulling playing basic lands with one color but yet I can have a lot of colors in my neck.</v>
+
+00:23:09.170 --> 00:23:16.020
+<v Sean Fletcher>Yeah. And, and by the end of that cycle, you could play A5 color deck on a single set of manna, a single, a single type of manna.</v>
+
+00:23:17.480 --> 00:23:23.830
+<v Sean Fletcher>I remember playing a lot of two color decks, like intentionally 2 color decks that turned into four color decks</v>
+
+00:23:25.020 --> 00:23:39.290
+<v Sean Fletcher>because of all the hybrid mana. And it was interesting to to have to make some really fine line decisions about. Is it worth putting in a couple of manna of this extra color to to be able to do this activation</v>
+
+00:23:40.420 --> 00:23:46.350
+<v Sean Fletcher>on something that wasn't quite in your colors that you were intentionally playing?</v>
+
+00:23:47.270 --> 00:23:53.190
+<v Sean Fletcher>You almost had access to things sometimes, and you had to make the decision whether you wanted to commit to having access to it.</v>
+
+00:23:54.230 --> 00:23:56.540
+<v Mark Rosewater>Yeah, it's an interesting set in that it really</v>
+
+00:23:57.210 --> 00:24:05.420
+<v Mark Rosewater>you viably could play one color and you could, right. You could play mini mini colors if you really have a lot of options, especially when that you had Shadowmoor even tied together.</v>
+
+00:24:06.250 --> 00:24:06.600
+<v Sean Fletcher>Yeah.</v>
+
+00:24:08.310 --> 00:24:11.890
+<v Mark Rosewater>So what do you remember of the color matters Of the Color Matter theme, which was a pretty big theme.</v>
+
+00:24:13.180 --> 00:24:24.950
+<v Sean Fletcher>Ohh, well, I think one of the things that stands out for me was I remember writing a little think piece in the middle of of design where I realized that</v>
+
+00:24:26.910 --> 00:24:47.680
+<v Sean Fletcher>color density was something that that the hybrid man. It was really going to to make matter where all of a sudden it wasn't really all that scary to have a card that had 4 colored or three colored mana symbols in them because it could be red or green or it could be white or blue.</v>
+
+00:24:48.850 --> 00:25:06.470
+<v Sean Fletcher>So all of a sudden we went from something that was like 2 white and one other from being OK commit to white to something that was, you know, too white, blue and and one other being very flexible in how you could use it.</v>
+
+00:25:08.120 --> 00:25:18.600
+<v Mark Rosewater>Yeah, it's funny. The color density, it wasn't in the chair was an even tide, but we did. Chroma ended up showing up later on the block, which was sort of the precursor to devotion, if you will. Yeah.</v>
+
+00:25:18.650 --> 00:25:20.940
+<v Sean Fletcher>Something something that came back years and years later.</v>
+
+00:25:22.930 --> 00:25:31.100
+<v Mark Rosewater>So there's a story I want to tell, just because this is one of my favorite stories of yours. So can we talk a little bit about the making of Kitchen Finks?</v>
+
+00:25:31.610 --> 00:25:32.540
+<v Sean Fletcher>Heather's Chipmunk.</v>
+
+00:25:32.550 --> 00:25:39.760
+<v Mark Rosewater>Heather Chipmunk Yes. So talk about the how did that card start? Hard to start, but why is it Heather Chipmunk?</v>
+
+00:25:40.010 --> 00:25:50.280
+<v Sean Fletcher>It is Heather's chipmunk because when, when we were back in New Hampshire, we had a chipmunk that lived in a hole in our yard.</v>
+
+00:25:50.990 --> 00:26:00.500
+<v Sean Fletcher>And at one point, Heather says to me, Heather, Heather's my wife, she says, will you make a card for me if you're gonna make all these cards? And I said I could probably sneak 1 into the set.</v>
+
+00:26:01.760 --> 00:26:03.820
+<v Sean Fletcher>She says I want one</v>
+
+00:26:04.440 --> 00:26:12.240
+<v Sean Fletcher>based on that chipmunk in the yard. She liked watching the chipmunk pop out and run away and then run back and hide in the hole in the ground again.</v>
+
+00:26:13.000 --> 00:26:17.470
+<v Sean Fletcher>So I started with AA11 for one green white hybrid mana</v>
+
+00:26:19.290 --> 00:26:32.170
+<v Sean Fletcher>and it would give you one life when it entered play and it would give you one life when it died or left the battlefield. I think it was just when it left the battlefield and we put that in the design file</v>
+
+00:26:32.790 --> 00:26:41.340
+<v Sean Fletcher>and I think the decision was made that it wasn't quite impactful enough. So it became A22 and it was still a a chipmunk or a squirrel or something in the design file.</v>
+
+00:26:42.020 --> 00:26:45.240
+<v Sean Fletcher>And I think it went through all of design with the name Heather's Chipmunk</v>
+
+00:26:46.820 --> 00:26:56.720
+<v Sean Fletcher>because I remember it kept getting kind of funny side eyes when when people that weren't familiar with the back story would see this card called Heather's Chipmunk. Who is this Heather and why does she have a chipmunk?</v>
+
+00:26:57.590 --> 00:27:07.890
+<v Sean Fletcher>And I remember at one point I sat down for a play test and and Mark Gottlieb warned me that it was now a three, three for three that gave you three life coming and going.</v>
+
+00:27:08.630 --> 00:27:22.840
+<v Sean Fletcher>And he proceeded to beat me mercilessly with it. It was it was almost embarrassing to be beaten by a squirrel that was initially designed to be something, ohh, just, you know, light and happy. And now it was just this powerhouse of the set.</v>
+
+00:27:25.260 --> 00:27:27.300
+<v Mark Rosewater>Yeah, you remember when it got persist?</v>
+
+00:27:28.170 --> 00:27:30.440
+<v Sean Fletcher>I think that happened after I was done.</v>
+
+00:27:30.570 --> 00:27:31.570
+<v Mark Rosewater>OK, they have been development.</v>
+
+00:27:32.210 --> 00:27:32.590
+<v Sean Fletcher>Yeah.</v>
+
+00:27:33.920 --> 00:27:46.400
+<v Mark Rosewater>Yeah, I think you're right. It was Heather Chipmunk throughout the we handed it over to Heather Chip. We we didn't change that name. I mean, not that I thought that's the real name, but that was the design name. And then I think what happened in development was</v>
+
+00:27:47.170 --> 00:28:16.460
+<v Mark Rosewater>they realized that it played night. Like we realized that ETB effects played well with persist, you know, because like you enter battlefield, you get a fact and then when it dies, persist brings back a second time. And so it just it was a it they comboed really well together. So my assumption is they said, OK, well, this let's look at all our entry battlefield effects and maybe some of them will make persist. And so this card ended up becoming a persist then was too powerful as a three 3, So it got knocked down to a three, two and two life,</v>
+
+00:28:17.280 --> 00:28:19.010
+<v Mark Rosewater>but it's still very good so.</v>
+
+00:28:20.350 --> 00:28:21.460
+<v Sean Fletcher>I I hear it's playable.</v>
+
+00:28:22.670 --> 00:28:32.280
+<v Mark Rosewater>Oh, so here's the great it's so I drink. So you want to share the story about you playing in your local store and when the Shadowmoor came out with the card kitchen things?</v>
+
+00:28:34.560 --> 00:28:51.150
+<v Sean Fletcher>Well, I, I, I remember explaining to people that that it was actually Heather's Chipmunk and I've had a few people ask me to sign the card since then and, and whenever I do, they have me scratch out the name and write Heather's chipmunk on the card to to boot.</v>
+
+00:28:51.920 --> 00:28:55.390
+<v Mark Rosewater>This still I remember you can you can tell the details of this is you're.</v>
+
+00:28:55.400 --> 00:28:56.570
+<v Sean Fletcher>Playing them.</v>
+
+00:28:56.670 --> 00:29:03.670
+<v Mark Rosewater>Well, here's my story. You remember the story. You're playing somebody at your local game store and kitchen. You're playing Shadowmoor and kitchen kitchen things</v>
+
+00:29:03.740 --> 00:29:24.900
+<v Mark Rosewater>comes out. I think they had the kitchen finks and you're like, ohh, I designed that card and they didn't believe you. Like they thought you were lying to them and like the the store owner knew you had worked or something, like somebody there was was able to vouch for you or something, or you went online for my article or whatever. And like like, you know, no, really, I'm not making this up. I actually made this car.</v>
+
+00:29:25.370 --> 00:29:34.600
+<v Sean Fletcher>It happened a few times. It happened a few times having to to find proof or evidence that no, really, I, I did. Yeah, but you're not a pro tour player. You're</v>
+
+00:29:35.160 --> 00:29:50.190
+<v Sean Fletcher>no, I'm not. And yet somehow I still stumbled into this and and you know, by, you know, Mark, Mark Rosewater and everyone else's graces, I just this average Magic player somehow got to make some cards and now you've got them in front of you.</v>
+
+00:29:50.970 --> 00:30:01.000
+<v Mark Rosewater>So we're, we're almost wrapping up here. I I can see my desk, but I just want to ask one final question for you, which is as the only person really only outsider to be on a Magic set,</v>
+
+00:30:02.780 --> 00:30:04.670
+<v Mark Rosewater>what was that like? What was it like to be sort of?</v>
+
+00:30:05.900 --> 00:30:36.290
+<v Sean Fletcher>Surreal. It was very strange. You know, for years after that experience, I was sort of in the circle of friends of, of all of the, the Wizards folks. So I got to know Mike Turian really well. I got to know Nate Heist and his wife, who's now at at Wizards. Bree, I got to know you. I got to know Randy. Aaron Forsythe is a great friend. So it was, it was very interesting to sort of play on the</v>
+
+00:30:36.360 --> 00:30:39.300
+<v Sean Fletcher>the edges of that internal community.</v>
+
+00:30:40.420 --> 00:30:42.420
+<v Sean Fletcher>And it was, it was fun to,</v>
+
+00:30:43.150 --> 00:30:57.250
+<v Sean Fletcher>for the year or so that that the set had not come out yet, know that I had this little secret. I'm, I'm, I'm doing the, the evil villain, you know, tapping with my fingers together here. I had a I had a secret that I I couldn't share with folks.</v>
+
+00:30:57.960 --> 00:31:15.340
+<v Sean Fletcher>And it was fun to to go through the stretches where people were speculating about what was gonna come that come next, in the next set. And I would sit there and kind of go, yeah, well, I guess that's possible. It it could be something like that, knowing that they were either completely off base or they had a little bit of the story right, but not quite.</v>
+
+00:31:17.010 --> 00:31:18.840
+<v Mark Rosewater>Well, he was finding that one of the things that</v>
+
+00:31:19.570 --> 00:31:24.960
+<v Mark Rosewater>one of my it was I'm glad I was able to get you on the side. It was a lot of fun working with you and</v>
+
+00:31:26.360 --> 00:31:55.990
+<v Mark Rosewater>the, the Santa with a lot of fun. I it definitely like it's, it's one of those sets I look back on and there's things that would change, you know, like the, the designer moves, like ohh, man, the untapped symbol didn't quite work the way I thought. And you know, like the the hybrid. I would probably have a little hybrid, the things I look back at, but I really, really enjoy Shamar. It's one of my favorite sets to draft. I love I love drafting Shadowmoor just because somehow I love drafting mono colored decks and it's like the set made so you can draft mono colored decks.</v>
+
+00:31:56.310 --> 00:32:09.640
+<v Sean Fletcher>I think I still have a few unopened starter decks. Ohh God remember starter decks back in the day After have a few unopened ones down in in my garage somewhere. So if you're ever in Southern California, we'll do some sealed.</v>
+
+00:32:09.770 --> 00:32:10.840
+<v Mark Rosewater>Ohh, that sounds good.</v>
+
+00:32:12.020 --> 00:32:23.130
+<v Mark Rosewater>So anyway, guys, I can see my desk so we all know what that means. Means is the end of my drive to work. So set a talk and magic. It's time for me to be making Magic. So thank you, Sean. Thank you so much for being with us.</v>
+
+00:32:23.180 --> 00:32:24.760
+<v Sean Fletcher>Thanks for hosting.</v>
+
+00:32:25.280 --> 00:32:29.200
+<v Mark Rosewater>And for all the rest of you, I will see you next time. Bye bye.</v>

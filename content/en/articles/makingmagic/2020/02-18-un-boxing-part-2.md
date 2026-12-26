@@ -214,13 +214,11 @@ Until then, may you create your own fun stories with *Unsanctioned*.
 
 ##### #713: Head-to-Head – Commander, Part 2
 
-##### #713: Head-to-Head – Commander, Part 2
-
 33:31
 
 This podcast is part two of a two-part series on a Head-to-Head I did on Twitter about possible changes to the Commander format.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork713_h2hcommanderpart2_Ko12Djs9.mp3)
+[Listen and read the transcript](/podcasts/a4afe2a3074ab63e7535acb32a55139603060e73e3c19b0be6da2e08ff705d88) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork713_h2hcommanderpart2_Ko12Djs9.mp3)
 
   
 
@@ -236,6 +234,6 @@ This podcast is another in my two-color philosophy series.
 
 [Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork714_redgreen_dJ1j3D0A.mp3)
 
-*   [**Episode 712**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork712_thb_akDje92U.mp3) *Theros Beyond Death*
-*   [**Episode 711**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork711_h2hcommanderpart1_AbwUd243.mp3) Head-to-Head – Commander, Part 1
-*   [**Episode 710**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork710_successparalysis_L3Ido9Os.mp3) Success Paralysis
+*   [**Episode 712**](/podcasts/2c4963561bd5c8a1887a150165d75a6f7a1f2a15556e2425a7c206b504aa7f1d) *Theros Beyond Death* · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork712_thb_akDje92U.mp3)
+*   [**Episode 711**](/podcasts/4b874354cfb85c929214b1e2f99b258fe6f5e55f2294c917d4c8931e6bc07a87) Head-to-Head – Commander, Part 1 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork711_h2hcommanderpart1_AbwUd243.mp3)
+*   [**Episode 710**](/podcasts/8a2fa319452260da5bbcf16c0d97115fffed6b1331dacbd8b1fac82c59447431) Success Paralysis · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork710_successparalysis_L3Ido9Os.mp3)

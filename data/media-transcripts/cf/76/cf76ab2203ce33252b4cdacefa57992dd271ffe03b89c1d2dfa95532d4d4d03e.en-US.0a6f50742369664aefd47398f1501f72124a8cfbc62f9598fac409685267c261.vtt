@@ -1,0 +1,616 @@
+WEBVTT
+
+00:00:01.140 --> 00:00:17.050
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So as I've been doing, I've been interviewing people. So I went way back to get somebody from Early Magic. So I want you guys to introduce you to Brian Weissman.</v>
+
+00:00:18.280 --> 00:00:19.300
+<v Brian Weissman>Guys, how are you all doing?</v>
+
+00:00:19.670 --> 00:00:26.540
+<v Mark Rosewater>So I thought it'd be fun today to talk a little bit about about early magic since you and I both go way back.</v>
+
+00:00:27.440 --> 00:00:32.380
+<v Mark Rosewater>So here's the question I've been asking all my guests is how did you get into magic?</v>
+
+00:00:33.740 --> 00:00:46.260
+<v Brian Weissman>How did I get into magic? Alright, very simple answer. In January I believe I can actually trace my magic origins down to a single day because it correlated to a friend of mine's birthday. It was OK January 14th, 1994.</v>
+
+00:00:47.080 --> 00:00:47.530
+<v Mark Rosewater>90.</v>
+
+00:00:47.540 --> 00:01:13.850
+<v Brian Weissman>Four OK, I was attending a friend's birthday party. We had a bunch of activities planned during the day and one of my friends bought 2 Unlimited starter decks for my friend for his birthday. I think he was turning 21. And they opened up the started X and the friend that brought the started X as a gift actually brought some of his own cards. So they kind of puzzled through the rules for about 1520 minutes. And then they played a group game on the floor while I kind of watched from the sidelines.</v>
+
+00:01:14.590 --> 00:01:44.280
+<v Brian Weissman>And I thought it would. They told me to only take 15 or 20 minutes. Half an hour went by, then an hour, then two hours. And I'm dizzy sort of tapping my foot and saying, guys, when are we gonna go? And do you know the birthday activities? And before I knew knew it, an entire half a day had gone by. They weren't anywhere close to finishing. And I decided that maybe I should give the game a try as well. So I went down and I played my first game of Magic on my friend's literal kitchen table. The birthday boy's kitchen table. Won it with a flying crawl room</v>
+
+00:01:44.900 --> 00:02:14.830
+<v Brian Weissman>and was hooked ever since. In the the local game store, which is one of the few places pretty much on the West Coast of California as far as I knew that actually still had cards because cards were incredibly scarce back in January of 1994. They just had unlimited edition for some reason. I went over there and I bought 2 started X for myself, opened them up and brought them back to UC Santa Cruz where I was living and got started. Introduced it to a friend of mine who was an avid Street Fighter Two competitor.</v>
+
+00:02:15.140 --> 00:02:45.660
+<v Mark Rosewater>So real quick, let me let me just for the people that might not know magic of 1994, I just want to set the set the set the scene a little bit. So magic comes out in August of 1993. They print alpha and what they thought was going to be enough for a six month supply, they sell out of it in a week or so. They make beta. But no, really what they thought would be a six month supply, they sell out of that in a week. And then in December of that year is when unlimited comes out or starts coming out</v>
+
+00:02:46.080 --> 00:03:08.860
+<v Mark Rosewater>and then it sells into early 1994, which is when you got in at the time whenever magic product would come out, it would just evaporate almost overnight. And you really in the early days, if you wanted to buy Magic product, you had to know when it was coming out and you had to be camped out at the at the store the day they got it.</v>
+
+00:03:08.940 --> 00:03:09.690
+<v Brian Weissman>Yes.</v>
+
+00:03:11.220 --> 00:03:14.690
+<v Mark Rosewater>OK. So you, you lived in San Francisco at the time, correct?</v>
+
+00:03:14.860 --> 00:03:25.490
+<v Brian Weissman>I'm actually, I was going to UC Santa Cruz, OK, originally from Palo Alto, CA, so sort of midway between San Francisco and Santa Cruz, but I was actually in my sophomore year of college at Santa Cruz.</v>
+
+00:03:25.860 --> 00:03:26.380
+<v Mark Rosewater>OK,</v>
+
+00:03:27.200 --> 00:03:57.950
+<v Mark Rosewater>so one of the things I want to talk about today a little bit is so Brian obviously is is one of the old school players and we'll get to his his one of his major claims to fame into second. But one of the things I want to talk about today is that the nature of what magic was in the early days of magic was a very different thing. And one of the biggest changes to me was I lived on in LA at the time, Los Angeles. You lived a little more north and the mini games of where we were just radically different</v>
+
+00:03:58.040 --> 00:04:05.650
+<v Mark Rosewater>because there's no and the Internet existed on some loose ends, but not people weren't sharing deck tech or anything yet. That wasn't going on yet.</v>
+
+00:04:07.300 --> 00:04:38.070
+<v Brian Weissman>Yeah, it's, it's almost impossible, I think, for someone, anyone who's come along and started playing Magic in the last 15 years to have any conception of what the game was like. And not just because of card scarcity, as you pointed out, which was I think the sort of over arching factor that everybody who was playing the game and collecting it had to contend with. But obviously also the free flow of information. There was no modern Internet. There was a semblance of Internet, a thing called the Usenet for these very convoluted news groups. You basically had to know, I don't know what was it wrecked</v>
+
+00:04:38.150 --> 00:04:43.420
+<v Brian Weissman>games dot deckmaster dot trading cards dot marketplace or something like that. If you're interested in.</v>
+
+00:04:44.270 --> 00:04:53.140
+<v Mark Rosewater>A bulletin board. I mean, you could, people could post something and then you could, there could be threads, but it was very and right, you had to know where to look. You had to go and find.</v>
+
+00:04:53.150 --> 00:05:08.630
+<v Brian Weissman>It totally inaccessible to the average person. And as a result of that, not only was there there was no free flow of information about deck tech, there was there was no free flow of information even really about the rules or the restricted list, none of that stuff. It was all kind of just rumor.</v>
+
+00:05:08.700 --> 00:05:29.330
+<v Brian Weissman>Never rumors would sort of percolate through the community that Voices on High had ordained that one particular card was restricted or banned. You go to a gaming place and people would have their own idea based on their own personal predilections about the cards that they liked and didn't like, about what was banned and restricted. And you kind of just had to take their word for it because there was no official list. There was.</v>
+
+00:05:29.340 --> 00:05:39.730
+<v Mark Rosewater>Know that in the early days, Wizards of the Coast original policy for a couple years actually was They wanted to share no information about the cards because they wanted the audience to experience it</v>
+
+00:05:39.800 --> 00:05:52.070
+<v Mark Rosewater>for themselves. So in the early days, they didn't share decklists, they didn't tell you what rarities of cards were. They didn't even put on a deck list. Like you want to know what was in a set? Go talk to your friends and look around.</v>
+
+00:05:52.990 --> 00:06:14.120
+<v Brian Weissman>But conversely, the mystery that surrounded the release of new sets was so profound as a result of that. Right. I remember when I remember when I I missed the introduction of Arabian Nights by think about maybe maybe a couple weeks or a month. It was in stores for sale. No beta but unlimited in Arabian Nights for the two boosters you could buy when I first started to play.</v>
+
+00:06:14.130 --> 00:06:18.900
+<v Mark Rosewater>Right, Rabian Nights. It came out in December in a few places and mostly in January of 94.</v>
+
+00:06:19.030 --> 00:06:22.920
+<v Brian Weissman>Yeah. So it must have just been released, although of course, due to scarcity, there was</v>
+
+00:06:22.990 --> 00:06:25.690
+<v Brian Weissman>nothing available. Yeah, at the store that I played at.</v>
+
+00:06:27.680 --> 00:06:44.690
+<v Brian Weissman>But on subsequent releases, certainly Antiquities and Legends again, because Wizards wasn't releasing anything related to rarity at all. Everyone had to just sort of speculate what was rare. There was no way to really know that in the past they they made that further complicated that by making antibodies packs only what 8 cards to.</v>
+
+00:06:44.740 --> 00:06:46.210
+<v Mark Rosewater>Yeah, yeah, really nice and.</v>
+
+00:06:46.220 --> 00:06:57.790
+<v Brian Weissman>No idea. No idea about commonality, no idea what anything should be worth in trade, and there's just no way to even know at all what you're the scarcity of anything, relatively speaking. And then of course there was the other things where Legends came out</v>
+
+00:06:57.860 --> 00:07:00.860
+<v Brian Weissman>and some of the boxes were just missing cards you could get entire.</v>
+
+00:07:00.930 --> 00:07:14.480
+<v Mark Rosewater>We're right. The uncommon we actually talked about this with Matt, I think is that the uncommons, either you were in a box or a B box and half the uncommons were in one box and half the uncommons were in a different box and they didn't overlap.</v>
+
+00:07:14.530 --> 00:07:28.000
+<v Brian Weissman>Yeah, and one of them, yeah, one of the boxes had Mana Drain, the other one didn't. So we were utterly convinced that Mana Drain, for example, was a rare card. It had to because nobody got any. Yeah, 1 store down in downtown Santa Cruz where they were rationing Legends packs</v>
+
+00:07:28.130 --> 00:07:36.430
+<v Brian Weissman>to two per person. People lined up down the block, around the block waited for three or four hours to buy 2 booster packs of Legends.</v>
+
+00:07:36.440 --> 00:07:38.890
+<v Mark Rosewater>So the day that Legends came out, do you know how much I bought?</v>
+
+00:07:39.540 --> 00:07:40.690
+<v Brian Weissman>I I would love to know.</v>
+
+00:07:40.740 --> 00:07:41.230
+<v Mark Rosewater>4.</v>
+
+00:07:41.240 --> 00:07:42.850
+<v Brian Weissman>Boxes. Ohh, you.</v>
+
+00:07:44.140 --> 00:08:06.280
+<v Mark Rosewater>What happened was I had a friend like that. I mean, there's a, there's a game store in Westwood, which is where you say is, Yeah. And he just went all in on booster boxes. And so that was my store. And he, he, he bought a lot, so much so that on the Usenet is a post for me saying, hey, do you want legend boxes? We got some and I I gave this information.</v>
+
+00:08:07.000 --> 00:08:08.920
+<v Brian Weissman>And when you said he went all in, how many did you?</v>
+
+00:08:08.930 --> 00:08:10.520
+<v Mark Rosewater>Buy like 400 or something.</v>
+
+00:08:10.710 --> 00:08:11.040
+<v Brian Weissman>4.</v>
+
+00:08:11.050 --> 00:08:12.090
+<v Mark Rosewater>100, yes.</v>
+
+00:08:12.870 --> 00:08:14.620
+<v Brian Weissman>Who had that kind of resources in 19?</v>
+
+00:08:14.630 --> 00:08:44.280
+<v Mark Rosewater>90 he dedicated his I mean, he he did it, he went all in. So luckily for him, he sold them all. So yeah, but but anyway, OK, so part of I want to get to is I want to build the kind of your initial claim to fame, which is back in the day, there was no such thing as deck tech, right? There wasn't, no one shared decklists. So. So I want to talk a little bit about the deck. So share, share it with the audience.</v>
+
+00:08:44.410 --> 00:08:46.830
+<v Mark Rosewater>What that is, some some of might know what it is, but some might not.</v>
+
+00:08:47.180 --> 00:08:47.870
+<v Brian Weissman>All right, well,</v>
+
+00:08:49.000 --> 00:09:19.230
+<v Brian Weissman>it actually relates a little bit. I, I mentioned that when I, the first thing I did when I, after buying my first few started actually go back to Santa Cruz and introduced the game to a really good friend of mine who was a fellow Street Fighter two competitor of mine, a guy named Matt Wallace. And that's really just brilliant guy, very gaming oriented. And the first thing I did was show him the game and said, hey, this game is amazing. Let's play some games. You're going to love it. And let's sort of put our heads together and figure out how to how to get good at it. And so we spent the next couple of weeks just going over everything</v>
+
+00:09:19.300 --> 00:09:51.910
+<v Brian Weissman>keep Matt had more resources than me. More importantly, he had a car which allowed us to travel around around the Santa Cruz area. And like you mentioned before, whenever cards would show up for sale, people would descend like vultures. They find out within a decade, maybe if you got lucky, they'd be completely exhausted. So we were able to go around and find little pockets of product here and there and get enough cards so that we could start actually deck building. And so we went through a million different iterations of all trying out all sorts of different ideas over the next two or three months. First, we obviously had the introductory. We were trying to actually figure out how to play the game</v>
+
+00:09:51.980 --> 00:09:59.790
+<v Brian Weissman>in the 1st place when she took some time figuring out the rules, talking other people kind of getting assemblance of how the rules work, and then gradually</v>
+
+00:10:00.540 --> 00:10:30.610
+<v Brian Weissman>moving on to actual constructed deck strategies. And it was around the time of Antiquities actually, when we started to build decks that felt more cohesive. I built this gigantic deck that had a million Urza lands in it because I reasoned it because they were lands, they shouldn't be restricted to a four of rule. And I remember like going through these mental contortions, like, why would they make these lands that are clearly you're designed to put as many of them as possible into a deck if they're meant to be restricted? That makes no sense. So eventually my deck was just bloated 300 card monstrosity with, I don't know, 28 versus towers</v>
+
+00:10:30.680 --> 00:10:59.680
+<v Brian Weissman>and so on. And it meanwhile, Matt had built this blue deck that his his theme of his deck was basically just I'm gonna put every card that draws cards into one deck and see how it goes. And we would play these insane monolithic games. We also played. We had decided early on that 20 life was too little. So we were playing with 40 life, which completely skewed our entire understanding of the games balance and made all the sort of fast things that you can do in magic somewhat obsolete. So we played these epic.</v>
+
+00:11:00.110 --> 00:11:00.540
+<v Mark Rosewater>Explained</v>
+
+00:11:00.690 --> 00:11:01.610
+<v Mark Rosewater>Lunch Bryant.</v>
+
+00:11:01.740 --> 00:11:30.640
+<v Brian Weissman>Yes, it does actually. Seriously, the decision to play 40 live completely informed all of my deck construction designs for the next five years or so. And match blue deck was incredibly strong. And we noticed that consistently game after game after game, we would get into a place where he was just drawing all tons of cards are returned. We didn't really understand the full impact of what the value of the card really was at that time, but we knew something very important, very palpable, and obviously conducive to winning was going on. And</v>
+
+00:11:31.300 --> 00:12:02.190
+<v Brian Weissman>so after Matt built his blue deck, we tried a bunch of different decks. We built the permission deck, we built the direct damage deck, we built the land destruction deck, we built the protection deck. We were trying out all of these sort of different ideas that were focused around 1 particular theme. And then we touched on the card Mind Twist, which at the time this was free summer 1994. I would say it was probably May Mine. Twist was unrestricted at the time. You could play with four copies of it in your deck. Yeah. And on top of that, crazily, the card Library of Alexandria.</v>
+
+00:12:02.860 --> 00:12:32.550
+<v Brian Weissman>I would I would say it's probably the third most insane land ever printed behind Tolarian Academy and probably Bazaar of Baghdad. But I would say a Library of Alexandria overall the third most powerful card ever printed. For people who don't know what the card does new off the top of their head, it's a land that taps for one generic manner, but if you have exactly 7 cards in your hand, you can tap it to draw a card. And as an unrestricted card. And the fact that you start with 7 cards in your hand and back in that format, the Mulligan rule is different. Basically you play a Library of Alexandria on turn 1, tap it, draw</v>
+
+00:12:32.630 --> 00:13:03.410
+<v Brian Weissman>card next turn and play a Mox or something. Following turn you play another library. Now you draw 2 cards at turn. So we had a deck that had 4 copies of Mind Twist, 4 Libraries of Alexandria, 4 manifolds as well the mock set which was restricted Black Lotus and it didn't really matter. After that we built this deck, started playing it against everything that we had designed up to that point, and it just annihilated everything that we had. And lacking a a real way to easily describe it, we thought of calling it the Mind Twist because that was primarily what it did, but it also</v>
+
+00:13:03.630 --> 00:13:14.060
+<v Brian Weissman>Library Alexandria too, so that we couldn't call the Library of Alexandria Mind Twist deck. And we eventually settled on let's just call it the Deck. That just seems like the perfect name for it. This thing beats everything.</v>
+
+00:13:14.110 --> 00:13:27.000
+<v Mark Rosewater>So be aware. I just, I want to make sure they understand the idea of naming a deck was not a thing really at the time. People tend to just right, they pick the card that mattered the most, and that's my stasis decorating or whatever.</v>
+
+00:13:27.050 --> 00:13:31.590
+<v Brian Weissman>Yeah, no, I agree with you. It would be built around like a pet card and later on people would build</v>
+
+00:13:32.210 --> 00:13:50.830
+<v Brian Weissman>there would be decks would generally be associated with the name of a person that became sort of the the standard nomenclature was that a deck would be like the slide deck, for example, is named after apparently Paul Sly. And there was the Handleman deck. There was the Maisonette deck. These decks were named after their designers rather than having just a sort of intimidating</v>
+
+00:13:52.130 --> 00:13:55.890
+<v Brian Weissman>a non pronoun type name. Although I guess the deck did become a pronoun eventually,</v>
+
+00:13:56.520 --> 00:14:05.090
+<v Brian Weissman>but a tournament came up maybe a month after we had sort of built this original design and it was a a tournament called Manifest in San Francisco.</v>
+
+00:14:05.140 --> 00:14:06.370
+<v Mark Rosewater>Ohh, I'd never manifest.</v>
+
+00:14:06.420 --> 00:14:07.870
+<v Brian Weissman>Yeah, you probably, you probably went there.</v>
+
+00:14:07.880 --> 00:14:09.270
+<v Mark Rosewater>I went I went to a couple of manifest.</v>
+
+00:14:09.280 --> 00:14:15.090
+<v Brian Weissman>Gaming community, it wouldn't be. It wouldn't surprise me if you were actually at this tournament. This is 1994. I think</v>
+
+00:14:16.670 --> 00:14:20.960
+<v Brian Weissman>I would say it was around a little bit before the summer time. I would say May and.</v>
+
+00:14:21.610 --> 00:14:25.960
+<v Mark Rosewater>Ohh so. So this might have been where I met Richard Garfield for the first time.</v>
+
+00:14:26.030 --> 00:14:26.960
+<v Brian Weissman>Really a manifest?</v>
+
+00:14:26.970 --> 00:14:28.600
+<v Mark Rosewater>And I met him in manifest for the first time.</v>
+
+00:14:28.670 --> 00:14:29.860
+<v Brian Weissman>94 you think?</v>
+
+00:14:29.970 --> 00:14:37.440
+<v Mark Rosewater>Is there a 9495? Must have been 94 though because my puzzles came out in. Yeah, it was 94 because my puzzles had just started coming out.</v>
+
+00:14:38.460 --> 00:15:09.030
+<v Brian Weissman>Well anyway, I'm going into Manifest. Matt and I knew that we wanted to go and we wanted to attend the tournament to sort of represent our brain trust. And we knew that we had this deck that was just absolutely unbeatable. The problem was, is that between Matt and me, we only had I think 5 copies of Library of Alexandria, which is obviously a nice problem to have in modern context. And we had we, I think we have plenty of mind twist, but the point was we didn't have enough cards to assemble 2 versions of the deck. And so we rolled A20 sided die to determine who would go. And Matt won the die roll, so he went to Manifest</v>
+
+00:15:09.250 --> 00:15:34.300
+<v Brian Weissman>with our modern version of the deck, which still obviously needed tuning, but it's fundamental core was so degenerate and ridiculous that it was pretty much untouchable. And he cruised to the entire tournament. And, and actually the guy that he played in the finals of the event, I learned many, many years later when I heard this anecdotal, this story anecdotally told to me from the opposite end of the table. Yeah, none other than Andrew Finch.</v>
+
+00:15:34.430 --> 00:15:39.280
+<v Mark Rosewater>Andrew So Andrew Finch ran the DCI for a while. For those that may not know,</v>
+
+00:15:39.360 --> 00:15:39.970
+<v Mark Rosewater>name.</v>
+
+00:15:40.100 --> 00:15:46.590
+<v Brian Weissman>Yeah, I mean, he was the guy that was caught. They would call the drafts and stuff in the early days of the pro tour. He's they got the microphone. Yeah, booster counting.</v>
+
+00:15:46.600 --> 00:15:47.300
+<v Mark Rosewater>Yeah, he was the turn.</v>
+
+00:15:47.800 --> 00:16:01.460
+<v Brian Weissman>Intervention. Matt played in the finals of the event and Andrew Finch was playing a really streamlined wicked land destruction deck and Matt somehow convinced Andrew, and this is back before the play or draw rule was in effect. You both played Andrew. Andrew</v>
+
+00:16:02.150 --> 00:16:32.330
+<v Brian Weissman>and Matt convinced Andrew to let him go 1st, and Matt mine twisted Andrew for five on turn 1 of game one and for seven on turn 1 of game three after Andrew beat him in the middle game and won the event. And that sort of catapulted this design into the public consciousness. Although it wasn't until it wasn't until the release of the Dark, a couple of weeks after the release of the Dark when I won a big event called Thundercon. And there were a couple of Wizards employees who actually attended that. They interviewed me after</v>
+
+00:16:32.410 --> 00:16:39.150
+<v Brian Weissman>they won that event when I think that the name the deck really stuck and began to kind of propagate across the Usenet.</v>
+
+00:16:40.380 --> 00:17:00.320
+<v Mark Rosewater>So here's I'll tell you my story of sort of interacting with the deck for the first time. So I lived in Los Angeles at the time and there was a Los Angeles Magic community and it's like Henry Stern and Frank Gilson and Mario Robina and anyway, people that would go on.</v>
+
+00:17:00.330 --> 00:17:01.200
+<v Brian Weissman>To Douglas.</v>
+
+00:17:01.320 --> 00:17:10.550
+<v Mark Rosewater>Yeah, let's Douglas. So anyway, there was a big tournament being held up in I think San Francisco. And so we, we all drove up,</v>
+
+00:17:10.620 --> 00:17:22.300
+<v Mark Rosewater>drove up in like two or three cars to go play in the tournament. And before we left some Mario or somebody said to me goes bring all your moats. They'll they'll make crazy trades for moats.</v>
+
+00:17:23.950 --> 00:17:45.520
+<v Mark Rosewater>You know, anyway, you guys would do with the modes, but like they, you know, because LA was very, very aggro, you know, like back in the day that a lot of the decks were, were very sort of aggressive and fast and control really hadn't taken off yet in in Los Angeles. So like the idea of moats meaning something is just that that's what it was. Bring your boats. They trade really well.</v>
+
+00:17:45.610 --> 00:17:54.060
+<v Brian Weissman>Yeah, that's hilarious. I remember playing against, I think I actually, I certainly met that contingent of Los Angeles players when they came up.</v>
+
+00:17:54.220 --> 00:17:56.500
+<v Brian Weissman>Different event, this crazy sealed event,</v>
+
+00:17:57.450 --> 00:18:07.990
+<v Brian Weissman>the the best sealed sealed deck tournament I've ever played in my life, run by this crazy guy named Anton, where I could go into the details of it. It's not terribly important. I'll tell you in another time. But.</v>
+
+00:18:08.680 --> 00:18:39.160
+<v Brian Weissman>But I ran into Less Douglas and Brian Pugmire, who were sitting around kind of looking very sour and unhappy because they had believed that they had come up to attend a sanctioned event. But because it was Antonio's crazy madhouse sealed event, it wasn't actually sanctioned. So they were looking for things to do. And when I played against Less, he was playing what I believe. I know that aggro was very popular, right? That was sort of Mario's thing. But apparently the other side of the meta game back then was a deck involving unrestricted balance. Balance was unrestricted. Yeah. And so they were running Jade Statue. And</v>
+
+00:18:39.240 --> 00:18:57.830
+<v Brian Weissman>which factor is there ways to win? Yeah. And naturally, if you're ways to win are Factory and Statue, then Moat is the worst card you could ever have. So Moat had no value in that meta game at all. Right. And probably related to why they said you. Dude, go up north. Everyone plays with mode. It's worth 20 times as much up there. Yeah, that makes perfect sense.</v>
+
+00:18:58.960 --> 00:19:29.910
+<v Mark Rosewater>So yeah, it is it wasn't really interesting to me looking back because one of the things I like to think of is that this podcast gets to do some Magic history is there's so many things that sort of like just the idea of the meta game and like all this shared info. Like you can go on right now and you can find infinite decks and people telling you how to play those decks and all sorts of deck tacks. And back in the day, like you just heard whisper, you know, like, like I remember the first time I saw the deck, like if someone like,</v>
+
+00:19:29.990 --> 00:19:37.330
+<v Mark Rosewater>ohh, I, I have a copy of the deck on my my friend showed you whatever. You know, it's like, it was like 2/3 of they didn't have all the cards.</v>
+
+00:19:38.870 --> 00:19:53.440
+<v Mark Rosewater>Yeah, really heard some of it. So but it's really interesting because early on the deck really had this legend of being this like famous deck, but the deck list wasn't out there. So you had heard like whisper stuff. It was very a different time.</v>
+
+00:19:53.730 --> 00:20:08.490
+<v Brian Weissman>Yeah, when we were certainly we had an incentive to do that, of course, mainly because at the time this is this is another thing that I think it's very hard for people to relate to. But Richard's original vision of playing Magic, of course, was playing for anti. The anti.</v>
+
+00:20:08.610 --> 00:20:10.230
+<v Brian Weissman>Written into the rules.</v>
+
+00:20:10.860 --> 00:20:12.550
+<v Mark Rosewater>In AA had actually.</v>
+
+00:20:12.560 --> 00:20:19.590
+<v Brian Weissman>Relate to out to anti right even in Arabian nights are anti cars and yeah, when was the last time anti cards were printed was that are they have all the way.</v>
+
+00:20:19.600 --> 00:20:22.230
+<v Mark Rosewater>Through homelands. I think that's the last anti card.</v>
+
+00:20:22.280 --> 00:20:38.410
+<v Brian Weissman>Yeah, so Auntie was a theme in the game, right? And clearly it was intended. And obviously Aunties place if you ever play with it. Getting back to Antons tournament, we actually played for anti in that event, which is kind of cool, like actual permanent anti revolutionary. But the original vision of the game was for that. You have a small pocket of players,</v>
+
+00:20:38.630 --> 00:20:46.360
+<v Brian Weissman>play sealed decks. You build your constructed, actually play for Auntie. If there's a Black Lotus, it kind of passes around between the players. It doesn't cause problems. You know, there's scarcity</v>
+
+00:20:47.050 --> 00:21:16.950
+<v Brian Weissman>and we were looking for a way to kind of preserve that. Obviously, we understood that anti didn't make a great deal of sense when you're actually building your deck, particularly the restricted list, too. And you. Yeah, You know, anyone who knows the deck knows that it didn't have a lot of wind conditions that ran. That was one of the things that really differentiated it from a lot of decks at the time was that it only really ran two to three ways to win, usually in the form of a pair of Sarah Angels and Braingeyser and then later Mirror Universe. Yeah, but if you're playing for ante and you're anti up one of your win conditions or you</v>
+
+00:21:17.040 --> 00:21:37.680
+<v Brian Weissman>into your ancestral recall, it dramatically changes how your deck runs. So we determined, OK, well we can't play for auntie, but we kind of want to preserve the spirit of this idea. And so we would actually, everybody carried around an anti binder that they would before you played a game against somebody, you would actually go and pick a card from their binder, from their anti binder and they would pick one from yours. And you would that would essentially.</v>
+
+00:21:37.760 --> 00:21:38.420
+<v Mark Rosewater>Be the anti.</v>
+
+00:21:38.550 --> 00:21:40.650
+<v Brian Weissman>The stakes that the match was played on. So it was,</v>
+
+00:21:41.410 --> 00:21:42.580
+<v Brian Weissman>that was something that was,</v>
+
+00:21:44.190 --> 00:21:51.730
+<v Brian Weissman>it was just part of sort of the original aesthetic that I don't think a lot of modern players would ever understand that we were actually playing for stakes back then, too, yeah.</v>
+
+00:21:53.140 --> 00:22:03.820
+<v Mark Rosewater>OK, so so I want to OK, so let's get to probably the other thing you are famous for is playing on the Pro Tour. So how did you first learn about the Pro Tour?</v>
+
+00:22:04.950 --> 00:22:35.100
+<v Brian Weissman>I learned about the approach we're actually right after I had just taken a hiatus from from college. I was going to UC Santa Cruz when the game came out and Magic completely interrupted that. I I just wanted to say one other thing. The reason why I was mentioning playing for anti actually, and this related to the publishing of decklists is that if your livelihood is sort of based around how well you play a game of Magic, then then having your decklist publicly shared sort of weakens your ability to defeat others. If you make some changes and stuff</v>
+
+00:22:35.170 --> 00:23:05.270
+<v Brian Weissman>or if you do innovative things that can affect your ability to win anti games, which can ultimately affect the bottom line. So that was, I think part of the reason why a lot of people were very secretive about the their decklist back in the day. I just wanted to add that as an addendum to what I was saying before. But anyway, yeah, approach were. So I just gotten through about a 7th or 8th month hiatus that I've taken to play quote UN quote professional magic. That started I think around I think it was early 1995. I was going to Santa Cruz at the time in my</v>
+
+00:23:05.370 --> 00:23:20.040
+<v Brian Weissman>beginning of my junior year there, but found that playing Magic for probably 10 to 12 hours a day and thinking about it for the remaining 12 hours a day was not conducive to a college education. So I took some time off, lived in</v>
+
+00:23:21.150 --> 00:23:32.090
+<v Brian Weissman>an apartment in, I think it was in Cupertino, and I played basically every day for again, 10 to 12 hours. And then after the store closed, we go to Denny's and play until late at night.</v>
+
+00:23:32.800 --> 00:23:36.420
+<v Brian Weissman>Magic was entirely my life and was for like about 7 or 8 months straight</v>
+
+00:23:37.040 --> 00:23:50.690
+<v Brian Weissman>and then my with pressure from my my dad and and my grandfather decided that I needed to go back to school and I didn't really want to go to Santa Cruz anymore. So I went down to UC Santa Barbara, started up school there again, and literally within,</v>
+
+00:23:51.510 --> 00:24:21.820
+<v Brian Weissman>I don't know, like a week after I started school there, they announced the inaugural pro tour in New York City. OK. And I was, I mean, this was like the ultimate event, right? This is the, this is the ultimate opportunity to sort of put all of these. Well, at that point, I guess two years of work that I had invested in in learning to play magic really, really well to the, to the true test and and for actual, real monetary reward. Yeah. So I was super excited about it. The problem was, is that I had absolutely no resources at the time. I had no ability to actually</v>
+
+00:24:21.890 --> 00:24:52.020
+<v Brian Weissman>go out to New York to play, and my parents were unable to subsidize this mad endeavor. Yeah. So instead of doing that, I helped people prepare. And in fact, the the necropotence deck that Graham to Tomer used to win juniors, Yeah, was a deck that I had helped play testing code develop in Santa Barbara. I would certainly won't take credit for the design. His credit his the deputy ultimately played with his own design. But I was helping to play test neck redex in Sandara. Graham was from Santa Barbara and remember reading about him.</v>
+
+00:24:52.100 --> 00:25:04.320
+<v Brian Weissman>I'm so excited about it. And I resolved because once I found out that the the Pro Tour, the second stop was going to be a lot in Long Beach, Yeah, that I would absolutely have to qualify for that and plan it. So that was the first approach where I actually played and I didn't get to play in the inaugural 1.</v>
+
+00:25:04.670 --> 00:25:07.740
+<v Mark Rosewater>But you played you played them on the Queen Mary, which was where the.</v>
+
+00:25:07.800 --> 00:25:22.720
+<v Brian Weissman>Yes, and my very first match on the Queen Mary was against Bertron Westray. Ohh, French flair that you had written about in the very first, the very first whisper I'd ever, ever heard of Marco as well as Waters existence because he the I guess prosaic</v>
+
+00:25:23.120 --> 00:25:42.370
+<v Brian Weissman>retelling of the match between Zach Dolan and Bertrand Lustre at 1994 World Championships. Yeah. And lo and behold, my first round opponent and my very first Pro Tour, which was which was the craziest format that I think ever existed on the Pro Tour except for maybe the The Mirage pre-release at Pro.</v>
+
+00:25:42.380 --> 00:25:44.610
+<v Mark Rosewater>Tour What's the format of?</v>
+
+00:25:45.930 --> 00:25:46.450
+<v Brian Weissman>What was that?</v>
+
+00:25:46.460 --> 00:25:48.490
+<v Mark Rosewater>What was the format of Los Angeles?</v>
+
+00:25:48.660 --> 00:26:15.830
+<v Brian Weissman>Los Angeles was 4th edition homelands booster draft, yes yes. Not Rochester. Not we did Rochester drive. It was booster draft with two sets that were probably just about the closest to most discordant power level that you could ever find. You had 4th edition which contains like absolutely insane stuff, including ridiculous creatures cards like mine Twist and balance, Swords to Plowshares,</v>
+
+00:26:15.900 --> 00:26:28.520
+<v Brian Weissman>fireball and disintegrate his comments. Pestilence is common. These completely ludicrous cards juxtaposed with homelands where like all 11 flyer for two manas A powerhouse. So that was the format that we drafted on the Queen.</v>
+
+00:26:28.530 --> 00:26:33.590
+<v Mark Rosewater>Mary, right? This was so in the early days of the Pro Tour. Each Pro Tour was a single format.</v>
+
+00:26:34.370 --> 00:26:49.220
+<v Mark Rosewater>I later on there would be like constructed and limited, but it was just either we alternated, it was constructed format. Next pro tour was a limited pro tour, then the constructed pro tour. So New York. The first pro tour that Brian had missed was a constructed pro tour. So this was a very forced, limited pro tour.</v>
+
+00:26:49.390 --> 00:27:04.940
+<v Brian Weissman>Yep, and it was. It was the Wild West. Not only that too, but it was you. Every match was three games. Draws were worth 2 points instead of 1. You weren't allowed to intentionally draw, however, but you had to play every match, three games, regardless of whether or not you won the 1st 2:00</v>
+
+00:27:05.010 --> 00:27:05.210
+<v Brian Weissman>game.</v>
+
+00:27:05.870 --> 00:27:29.670
+<v Brian Weissman>And so tiebreakers going tiebreakers for the cut of day one were based on games one rather than matches. I mean, obviously there's somewhat correlated, but you could go, you could go undefeated and get a lot of lost games and be in a different position from other people who had also gone gone undefeated. Yeah, but had lost fewer actual total games. Yeah. And yeah, I mean, obviously a lot of history has been told about that format. It's</v>
+
+00:27:30.490 --> 00:27:31.450
+<v Brian Weissman>it's quite hilarious.</v>
+
+00:27:31.460 --> 00:27:57.440
+<v Mark Rosewater>So here, here, I love you if you know this or not. So that was the very first limited. We had done limited, limited pro tour. And at the time we had been pushing limited play. And so in America we were doing a lot of limited play, but the European office didn't like it and refused to run limited tournaments. So what happened was none of the the European players had any practice limited. They just never played it and so</v>
+
+00:27:58.750 --> 00:28:04.620
+<v Mark Rosewater>and the top 64. How many Europeans made made day 2 because it cut to 64? How many made day 2?</v>
+
+00:28:04.930 --> 00:28:06.040
+<v Brian Weissman>I'm going to guess 0.</v>
+
+00:28:06.090 --> 00:28:06.780
+<v Mark Rosewater>1.</v>
+
+00:28:06.870 --> 00:28:07.500
+<v Brian Weissman>1.</v>
+
+00:28:08.830 --> 00:28:17.540
+<v Mark Rosewater>Why I don't remember who was one European, 2 Japanese and 61 Americans by 61 North America they were Canadians but 61 N Americans.</v>
+
+00:28:17.550 --> 00:28:27.060
+<v Brian Weissman>Working as intended, clearly. That's hilarious. I didn't realize that. I know that I beat Bertron quite easily. He seemed like he had not done his preparation. He was very bitter.</v>
+
+00:28:27.110 --> 00:28:34.960
+<v Mark Rosewater>Yeah, I mean, it's funny because at the time they just wasn't something they did in Europe, so they just had no familiarity with drafting, right, so.</v>
+
+00:28:35.460 --> 00:28:37.280
+<v Brian Weissman>How can they be expected to understand?</v>
+
+00:28:37.890 --> 00:28:38.420
+<v Mark Rosewater>Drafting</v>
+
+00:28:38.820 --> 00:28:47.990
+<v Mark Rosewater>if you've never done it before. Yeah. OK. OK, so you play L So what was your first topic? How many top aides did you have? Two. What was your first top?</v>
+
+00:28:48.000 --> 00:28:49.750
+<v Brian Weissman>Eight, my first top eight came at</v>
+
+00:28:51.180 --> 00:29:08.740
+<v Brian Weissman>it was at pro tour. Well, I guess it was Pro Tour Columbus. The thing is, it's a little bit a little bit funny because it was held, It was a preacher that was held simultaneously with US nationals in Columbus, OH. I actually Rd. tripped out there with two friends of mine. We drove all the way from the Bay Area all the way out to Columbus, OH</v>
+
+00:29:09.390 --> 00:29:19.090
+<v Brian Weissman>and I played a mostly black splash white necropotence deck. This was an Ice Age Alliances constructed format where the best card was</v>
+
+00:29:20.770 --> 00:29:35.250
+<v Brian Weissman>were the best card was. Thawing Glaciers and Force a whale was in the format and mana bases were hilarious to say the least. This is the format the tournament that Ulcerate won with his famous Red Green Spider Day</v>
+
+00:29:36.340 --> 00:29:37.030
+<v Brian Weissman>and.</v>
+
+00:29:37.340 --> 00:29:40.070
+<v Mark Rosewater>And what what was the format for Columbus was?</v>
+
+00:29:40.880 --> 00:29:43.130
+<v Brian Weissman>US Nationals was Type 2.</v>
+
+00:29:43.200 --> 00:29:47.730
+<v Mark Rosewater>Yeah, use Nationals was standard and then Columbus was like Ice Age.</v>
+
+00:29:47.780 --> 00:29:49.030
+<v Brian Weissman>Ice Age alliances constructed.</v>
+
+00:29:49.040 --> 00:29:50.150
+<v Mark Rosewater>Ice Age Alliances is great, I say.</v>
+
+00:29:50.160 --> 00:29:56.870
+<v Brian Weissman>Alliances have been released quite, quite recently, I think within just a few weeks before the events. We didn't have a lot of time to practice with it.</v>
+
+00:29:57.630 --> 00:29:58.230
+<v Brian Weissman>And</v>
+
+00:29:59.040 --> 00:30:28.790
+<v Brian Weissman>we had. We certainly had not made the determination. We hadn't realized how good Find Glaciers was. I have. No. The irony, too, is that there are two other people who played with me on my team. Yeah. We were called Team Amnesia. One of them was John Immordino, another big player from way back in the day who you might want to talk to if you can track him down. Yeah, but John played. He and I played basically identical Black, white, Necro. Dex And Matt Place was the third team member of Team Amnesia, as we were called, and Matt was the only person who decided to put Find Glaciers into his deck,</v>
+
+00:30:29.820 --> 00:30:45.110
+<v Brian Weissman>and ironically, we teased him about this for years afterward. Matt did not make day 2, and John and I both made the top 8. And then. And then of course, everyone was in an uproar about how insane Thawing Glaciers was, and it became kind of the defining card in the format. I don't know if it ever got restricted or not.</v>
+
+00:30:45.120 --> 00:30:48.270
+<v Mark Rosewater>But but Matt isn't that. That's the year Matt made the national team, right?</v>
+
+00:30:48.400 --> 00:30:50.750
+<v Brian Weissman>It is cause Matt went on and played turtle stasis.</v>
+
+00:30:50.760 --> 00:30:51.460
+<v Mark Rosewater>Right turbo state.</v>
+
+00:30:51.470 --> 00:30:53.210
+<v Brian Weissman>No, he played turbo stasis, he played on.</v>
+
+00:30:53.600 --> 00:30:59.940
+<v Mark Rosewater>He did play Turbo Stasis, yeah, real quickly for those histories out there on the National</v>
+
+00:31:00.010 --> 00:31:06.170
+<v Mark Rosewater>side of things. There was a breakout deck at that event called Turbo Stasis that I'm almost positive Matt played.</v>
+
+00:31:06.960 --> 00:31:12.530
+<v Brian Weissman>I think you're right, yes. In retrospect, I think he played green white up to that point, but he did learn about the Turbo Stacy staff and it was.</v>
+
+00:31:12.540 --> 00:31:23.570
+<v Mark Rosewater>Basically, and Matt would go on to make the national team and they would win. So that anyway, so Matt, well, Matt didn't make the top 8 on this side. Ohh. The other weird thing about this event was because they were held together</v>
+
+00:31:25.100 --> 00:31:26.740
+<v Mark Rosewater>like top four and top 4 or.</v>
+
+00:31:26.750 --> 00:31:28.180
+<v Brian Weissman>Something I was gonna get to that.</v>
+
+00:31:28.190 --> 00:31:29.020
+<v Mark Rosewater>OK, good.</v>
+
+00:31:29.030 --> 00:31:54.700
+<v Brian Weissman>When was your first topic? Yes, I I'm still a little salty about this whatever 25 years later because, well, I guess it was 24 years later. Yes, the first top eight that I make is the only top 8IN pro tour history that doesn't have a top eight playoff. Yeah, ridiculous. I was, I think in I believe I was in 5th place after the Swiss on day two of the pro tour. I was in 5th place and they cut to top 4.</v>
+
+00:31:54.750 --> 00:31:54.980
+<v Mark Rosewater>Right,</v>
+
+00:31:55.110 --> 00:32:02.540
+<v Mark Rosewater>because we had to play both the US Nationals and the Pro Tour on the same day, so we couldn't do top 8. So we did top 4 for each.</v>
+
+00:32:02.880 --> 00:32:25.510
+<v Brian Weissman>Totally ridiculous. However, the only the only silver lining to this, of course, is that I I played all of the matches, all the permutations that existed among the decks from the top 8, just to see, just to find out. I think I probably played every deck, every deck that was in the top eight against my own deck. If times at least. There was no way I could have won that event objectively. Lay rod stack</v>
+
+00:32:25.580 --> 00:32:37.720
+<v Brian Weissman>crushes my deck. Yeah, utterly Provided that he draws manner of course. Right, but but my deck has no chance against the spread out. There's no way I could have won. I feel like I had reasonable chances against the other decks. The other 3 decks in the top.</v>
+
+00:32:37.730 --> 00:32:46.680
+<v Mark Rosewater>Four. OK, so I'm almost still work here, so I wanna wrap because you have one more pro tour. So tell me about your second the top 8 where you get to play in the top 8?</v>
+
+00:32:48.040 --> 00:32:54.140
+<v Brian Weissman>OK, so the other one was Mirage Visions Rochester draft, one of I think the last tournaments.</v>
+
+00:32:54.150 --> 00:32:54.920
+<v Mark Rosewater>Where was it?</v>
+
+00:32:55.850 --> 00:32:57.010
+<v Brian Weissman>Do you wanna explain what it is?</v>
+
+00:32:57.820 --> 00:33:18.270
+<v Mark Rosewater>Ohh, Rochester draft real quickly. People don't know what that is. Rochester draft is you opened up a booster pack, you layout all 15 cards and then if you start from player 1 to player 81 takes the car, 2 takes the car all the way to 8, then 8 takes a second car and then 765432. So it's but it's all open everything. Everybody gets to see what everybody.</v>
+
+00:33:18.280 --> 00:33:28.070
+<v Brian Weissman>Drafts, yes. So there's crazy politics. It's pandemonium, honestly, particularly because the drafts are always held at whatever 8:00 in the morning. And people have been up, People have been up drafting and playing,</v>
+
+00:33:28.140 --> 00:33:43.590
+<v Brian Weissman>being unable to sleep until 4:30, people falling asleep in the middle of the event when it's their turn to pick, and so on. And and having to just pick a random card at the table. And there's crazy politicking going on and all this interesting signaling out. I think it's a fascinating format. It would be neat to see it revived at some point.</v>
+
+00:33:43.600 --> 00:33:49.440
+<v Mark Rosewater>Although we early on Wizards thought that that was going to be the draft format and that booster was like just a backup.</v>
+
+00:33:49.610 --> 00:33:55.300
+<v Brian Weissman>Yeah, no, it did definitely switched the other way. It's it's its own animal and I've done it a few times since.</v>
+
+00:33:56.810 --> 00:34:01.050
+<v Mark Rosewater>The format, but it's very intense because you have to track so much information.</v>
+
+00:34:01.140 --> 00:34:25.900
+<v Brian Weissman>Yes. So this event was Mirage Visions Rochester Draft, and I had prepared, I think, more for that event than I did for just about anything else. And while most of the top players had concluded that super aggro decks were the best, usually because flanking had just been released in The Mirage set. And flanking really pushed aggressive decks forward, particularly in limited formats because you could just get past all the big blockers that usually stop the tutus.</v>
+
+00:34:26.570 --> 00:34:42.120
+<v Brian Weissman>And so because everybody was chasing after all the aggressive flankers, my my team, team Amnesia developed a three color draft strategy that was based around getting all the leftovers. And we found that we could build these own banding results around back then, our deck,</v>
+
+00:34:42.760 --> 00:34:49.600
+<v Brian Weissman>our deck took advantage of banding, which was still being printed. And Visions has Vision Mirage, Visions Weatherlight has amazing banding cards.</v>
+
+00:34:49.610 --> 00:34:52.100
+<v Mark Rosewater>In it does have a lot. That's the last block, that banding in it.</v>
+
+00:34:52.180 --> 00:35:10.830
+<v Brian Weissman>Yeah, well, it went out with the bang because we we definitely utilized banning to the fullest. So this blue, white, green strategy that we employed in pretty much every round utilized banding big green fatties to stick to, white banners to and then Flyers to win with just through evasion or as good blockers. And</v>
+
+00:35:11.700 --> 00:35:20.450
+<v Brian Weissman>yeah, the the strategy performed incredibly well. John Martino, who drafted the same strategy as me, also made top eight in the same event.</v>
+
+00:35:20.460 --> 00:35:21.490
+<v Mark Rosewater>So how did you end up doing?</v>
+
+00:35:23.060 --> 00:35:52.070
+<v Brian Weissman>Well, I went all the way to I don't think I went. I don't remember if I went undefeated. I think went undefeated day one and even played the last round instead of drawing when I could have drawn just to go 60. I'm not sure why I think I didn't understand the math or something, but I wound up playing and having everybody walk up to me at the end and saying like, dude, why did you play the last round? You didn't need to, right? That was pretty baller. I said, I don't know, It just seemed like my deck was good and then did very, very well on day 2, drafted on table number one at the end and had</v>
+
+00:35:52.150 --> 00:36:22.980
+<v Brian Weissman>these crazy matches, including a match against the infamous Mike Long in the first round of the final table. That, that includes some stories that I would be happy to relate maybe in another podcast. But people have always asked me what it was like to play against Mike Long. And I have a, an anecdotal story of what it was like to play against him in his prime from that match that I, I still to this day, honestly, it's just an incredible match. So after I beat Mike Long, remember I played around you and then I had the most intense match that I've ever played in my life</v>
+
+00:36:23.050 --> 00:36:30.290
+<v Brian Weissman>against Igor Freeman, playing for top eight with just this unbelievable every single turn.</v>
+
+00:36:31.100 --> 00:37:01.000
+<v Brian Weissman>Just have the amount of thought that went into every single turn and how that game was sort of hanging on this knife edge. Knowing that he had a Carrabba's torch in his hand and knowing that I had exactly 2 turns left to kill him. Figuring out exactly how to how to do it and top decking the exact right card on the last turn, which was in Yaro bee sting, the green direct damage 2 damage burn spell. Yeah, I know. I mean, you have an iconic card in mirage, right? Marrow itself. Yeah, I do. I said so I'm sure it's very near and dear to you. But anyway, so I top tech.</v>
+
+00:37:01.070 --> 00:37:30.870
+<v Brian Weissman>There are these things to make the top 8. On the final day we did Rochester draft again in front of the camera so that all the commentators could of course scrutinize and criticize every single person's pick. And I straight away from my game plan. I got lulled away by a volcanic dragon early on when I should have taken a ray of command, and that came back to haunt me. I wound up basically with a kind of clunky 3 color monstrosity. And I played against Tommy Hovey, the first two time Pro Tour winner, the great finish player</v>
+
+00:37:31.080 --> 00:37:57.450
+<v Brian Weissman>in the first round, in the quarterfinals. And I was playing blue and Tommi Hovi had three river bows in his deck and they were impossible for me to deal with and I lost very quickly in two games. So that was the last topic I made. I think I made another. I made top 16 ones, was definitely in contention for top eight in a bunch of other events, at least three other events. I was in top eight contention up until the very end and fell a little bit short. But my preacher career kind of petered out on mid to late 1999</v>
+
+00:37:58.160 --> 00:38:11.790
+<v Brian Weissman>in the last event that I actually played in was the Team Pro Tour at Pro Tour 911, the one at Madison Square Garden the weekend before the September 11th attacks, which is going like crazy story in and of itself.</v>
+
+00:38:11.840 --> 00:38:19.910
+<v Mark Rosewater>Well, unfortunately, we're out of time because I've made it to my den. So I want to thank you for joining me, Brian. So.</v>
+
+00:38:20.560 --> 00:38:21.110
+<v Brian Weissman>Later on.</v>
+
+00:38:21.180 --> 00:38:28.010
+<v Mark Rosewater>When I make it right, then we know what that means. This is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So, Brian,</v>
+
+00:38:28.100 --> 00:38:31.360
+<v Mark Rosewater>thank you so much for being here and it was a blast.</v>
+
+00:38:31.680 --> 00:38:34.690
+<v Brian Weissman>Alright, thanks for inviting me my real mark. It's a real pleasure.</v>
+
+00:38:34.700 --> 00:38:35.600
+<v Mark Rosewater>Thank you. Bye. Bye.</v>

@@ -268,13 +268,11 @@ Until then, may this set help you fulfill a wish of your own.
 
 ##### #669: Meet Sarah
 
-##### #669: Meet Sarah
-
 28:35
 
 In past podcasts, you've met my dad, my mom, and my eldest daughter, Rachel. Today, you get to meet my youngest daughter, Sarah.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork669_meetsarah_JeU34Hnw.mp3)
+[Listen and read the transcript](/podcasts/160dcef7d49c25b5c93cdfcaf2d0aaae9593fd0ba6e8857b9c8ced04915ddd15) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork669_meetsarah_JeU34Hnw.mp3)
 
   
 
@@ -282,14 +280,12 @@ In past podcasts, you've met my dad, my mom, and my eldest daughter, Rachel. Tod
 
 ##### #670: Banned & Restricted, Part 1
 
-##### #670: Banned & Restricted, Part 1
-
 32:03
 
 Not that I'm proud of this, but I have the honor of having had a hand in creating more cards that have been banned or restricted than any other designer. In this podcast, I walk through the many cards I've helped design from this list and talk...
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork670_bannedrestrictedcardspart1_hD3uIL21.mp3)
+[Listen and read the transcript](/podcasts/7dbe880acb5dbd994553016e062d9190ba65a2e02a1edb991076084ded3760e8) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork670_bannedrestrictedcardspart1_hD3uIL21.mp3)
 
-*   [**Episode 668**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork668_zones_jwu62jdo.mp3) Zones
-*   [**Episode 667**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork667_full-artlands_KLu1y8Ud.mp3) Full-Art Lands
-*   [**Episode 666**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork666_demons_jY38UuwE.mp3) Demons
+*   [**Episode 668**](/podcasts/79b29a99611b6abb0664dbc9505db31e5242b03c55158958ba05d93e147f4c5e) Zones · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork668_zones_jwu62jdo.mp3)
+*   [**Episode 667**](/podcasts/0f8104387fdacbabb09778b64537ee8a7d1ab9065f5ce2c3f6b530b37ebbfa78) Full-Art Lands · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork667_full-artlands_KLu1y8Ud.mp3)
+*   [**Episode 666**](/podcasts/0dce1ba2facaff37632ca106a39976934bb6f4df794183648e84eddc3a6b5c62) Demons · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork666_demons_jY38UuwE.mp3)

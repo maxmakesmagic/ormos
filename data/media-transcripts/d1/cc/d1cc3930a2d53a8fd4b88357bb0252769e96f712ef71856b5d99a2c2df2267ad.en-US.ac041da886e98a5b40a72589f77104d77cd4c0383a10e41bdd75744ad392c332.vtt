@@ -1,0 +1,847 @@
+WEBVTT
+
+00:00:01.410 --> 00:00:15.490
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been doing lots of fun interviews and today I got a blast from the past, so I want to welcome Brian Tinsman.</v>
+
+00:00:16.460 --> 00:00:19.790
+<v Brian Tinsman>Hi Mark. Hi everyone in Marks podcast land.</v>
+
+00:00:20.460 --> 00:00:29.220
+<v Mark Rosewater>OK, so Brian worked on matchup for quite a while, so we're going to go back. Let's go back to their beginning, which I've been asking everybody, which is how did you get into Magic?</v>
+
+00:00:31.550 --> 00:00:38.910
+<v Brian Tinsman>I was on a date with my soon to be wife and we went to a game store and a clerk at the game store</v>
+
+00:00:39.900 --> 00:00:54.800
+<v Brian Tinsman>showed us and I had kind of been avoiding it because I had fun too played and I knew that I'd probably get sucked in and didn't really want to spend the money. And but you know, I was, I was with my girl and wanted to show off, so I pulled out the wallet.</v>
+
+00:00:55.490 --> 00:00:56.300
+<v Mark Rosewater>OK.</v>
+
+00:00:57.150 --> 00:01:06.020
+<v Brian Tinsman>I don't know if it earned me any points or not, but we had fun playing and eventually she became a brand manager of Magic anyway, so I guess it worked out.</v>
+
+00:01:06.290 --> 00:01:09.790
+<v Mark Rosewater>OK. So let's talk a little bit about you and and working at Wizards because</v>
+
+00:01:09.860 --> 00:01:17.440
+<v Mark Rosewater>you have a an interesting path that gets R&amp;D. You do not have a traditional path. So how did you start working at Wizards?</v>
+
+00:01:19.350 --> 00:01:40.740
+<v Brian Tinsman>Alright, I was in Business School getting an MBA, and I kind of have a mind that's always turning on something. And it had been turning on Magic cards for more than a year. And I had in mind I was at the University of Washington. And then I had in mind, Oh my God, Wizards is in the area. I must target them. I must</v>
+
+00:01:42.050 --> 00:01:54.780
+<v Brian Tinsman>find some inroads there and ended up getting into marketing research there. And this was around the time when they had acquired Pokémon CCG</v>
+
+00:01:55.440 --> 00:02:25.430
+<v Brian Tinsman>and they went from something like 0 to a billion dollars in sales in like 18 months or something like that, like 9899 I think. And all of a sudden they had all kind of money for marketing research and the project I was working on and, and those kinds of things. And so we did a whole bunch of projects sitting behind the two year watching people trying to learn the rules to play magic from the from the inserts</v>
+
+00:02:25.550 --> 00:02:36.440
+<v Brian Tinsman>and also DMD and board games. And it was a really fascinating study in like how humans operate and what they get out of games</v>
+
+00:02:37.830 --> 00:02:51.120
+<v Brian Tinsman>watching, you know, some people they they open the rule. But we we had an intro D product we were looking at and one group of like 5 or 6 people came in. Guy opens the rulebook and he says Oh my God, this is rulebook is 80 pages</v>
+
+00:02:51.810 --> 00:03:13.790
+<v Brian Tinsman>what's going on here and they hated it. Next group came in almost the exact same words except they're like Oh my God this will be just 80 pages. Look they're spells and and monsters in here. Wow this is amazing. Like that's our people which we need to build for people who are in, enjoy what we have to bring and not try to build for everyone.</v>
+
+00:03:13.970 --> 00:03:19.820
+<v Mark Rosewater>OK. So you're doing market research, OK. How do you get from market research to R&amp;D?</v>
+
+00:03:21.750 --> 00:03:32.280
+<v Brian Tinsman>So I was just designing cards because I was fascinated by it and eventually just designed a 300 card set or something like that</v>
+
+00:03:33.030 --> 00:03:39.820
+<v Brian Tinsman>and just walked into the office of Bill Rose was the head of R&amp;D at the time and said.</v>
+
+00:03:39.830 --> 00:03:41.250
+<v Mark Rosewater>Hey, I'm still. I'm still is.</v>
+
+00:03:41.680 --> 00:03:42.620
+<v Brian Tinsman>Yeah.</v>
+
+00:03:44.220 --> 00:03:50.430
+<v Brian Tinsman>And I said, hey, I designed a set. Do you want to publish it? Here it is. And, you know, he was sort of like</v>
+
+00:03:51.980 --> 00:04:09.530
+<v Brian Tinsman>politely dismissed, dismissive, like, come on, come on, man. You know, we, we got stuff to do here. And I was, I was about to like turn and walk out of the room with my head down, But instead I turned around. I said, hey, tell me why. And I sort of like</v>
+
+00:04:10.490 --> 00:04:16.860
+<v Brian Tinsman>slapped it on his table and said, I really appreciate it, give me some feedback. And so</v>
+
+00:04:18.040 --> 00:04:34.050
+<v Brian Tinsman>lo and behold, a little while later, it came back to me with like all marked up with a red pen, like a teacher with his feedback telling me that my comments were too complicated and my, you know, set didn't hold together. And this, this was like in,</v>
+
+00:04:35.130 --> 00:04:35.720
+<v Brian Tinsman>you know,</v>
+
+00:04:36.450 --> 00:04:47.350
+<v Brian Tinsman>01 or O2 or something like that. Like we the, the level of sophistication of the design wasn't as high back then as it is now. And but it was like</v>
+
+00:04:48.490 --> 00:05:15.000
+<v Brian Tinsman>Bill and you and Mike Elliott were sort of like the elite of the design people who understood this knowledge and here was getting feedback at the highest level. And so it it fueled me and I went and designed another 300 cards and another 300 cards and kept slapping them down on his desk until finally they needed someone for asset. And they're like, OK, well, this guy is relentless. Put him on a set.</v>
+
+00:05:15.050 --> 00:05:16.000
+<v Mark Rosewater>So what was this set?</v>
+
+00:05:16.410 --> 00:05:17.420
+<v Brian Tinsman>Was judgment.</v>
+
+00:05:17.480 --> 00:05:18.640
+<v Mark Rosewater>Judgment. OK.</v>
+
+00:05:18.720 --> 00:05:24.910
+<v Brian Tinsman>Yeah, yeah. And and the team was the Bill Rose. Richard Garfield, you.</v>
+
+00:05:24.970 --> 00:05:25.970
+<v Mark Rosewater>Yeah, me and.</v>
+
+00:05:25.980 --> 00:05:26.570
+<v Brian Tinsman>Me</v>
+
+00:05:28.510 --> 00:05:40.180
+<v Brian Tinsman>like the three high highest power in in design talent let's me we're sitting down for design meetings and and then shortly after that,</v>
+
+00:05:41.550 --> 00:05:56.410
+<v Brian Tinsman>all three of you got largely pulled onto other projects and I was left to be the design lead, although you stayed quite a bit and mentored me quite a bit. But, you know,</v>
+
+00:05:57.100 --> 00:06:04.110
+<v Brian Tinsman>suddenly I found myself as design lead on a Magic set with Bill, Richard and Mark.</v>
+
+00:06:06.530 --> 00:06:26.760
+<v Brian Tinsman>And I apparently I was kind of fearless and just plowed through and was churning out ideas. And I kind of had this attitude that like, you know, I may not have the most experience or, or knowledge, but no one will beat me in amount of creative output. And I I just churned out ideas and</v>
+
+00:06:28.270 --> 00:06:35.040
+<v Brian Tinsman>I think you did beat me in creative output as you did everyone, but I did pretty well for myself anyway.</v>
+
+00:06:35.150 --> 00:06:38.130
+<v Mark Rosewater>OK. So you did judgment. So what was the next thing you worked on?</v>
+
+00:06:39.600 --> 00:06:41.840
+<v Mark Rosewater>Say again, what was the next thing you worked on after judgment?</v>
+
+00:06:46.490 --> 00:06:51.400
+<v Brian Tinsman>They I got put that lead designer again and that was scourge. Yep. And.</v>
+
+00:06:54.610 --> 00:06:55.700
+<v Mark Rosewater>What do you remember of?</v>
+
+00:06:55.710 --> 00:07:15.700
+<v Brian Tinsman>Course it didn't. It didn't get the the Dragons theme. I mean, I mean the whole the whole block was kind of like the first tribal theme matters set. And Scourge was trying to wrap up some of those loose ends and and develop some of the cool things that have been started in</v>
+
+00:07:16.770 --> 00:07:27.490
+<v Brian Tinsman>in the first in the first two sets and ended up with a dragon matter steam that that was kind of shoehorned in late, but ultimately</v>
+
+00:07:28.950 --> 00:07:31.880
+<v Brian Tinsman>with some awesome new stuff in it. So.</v>
+
+00:07:31.930 --> 00:07:39.630
+<v Mark Rosewater>Yeah, the one of the interesting things is like you didn't the the when you handed over the design that it wasn't the dragon team wasn't really there, right.</v>
+
+00:07:41.170 --> 00:07:52.500
+<v Brian Tinsman>Yeah, right. It it had a couple of really great dragon cards in it, but it was more during the the development and tuning phase when it really became the theme of the set.</v>
+
+00:07:53.430 --> 00:07:54.950
+<v Mark Rosewater>Anything else you remember Scourge?</v>
+
+00:07:56.880 --> 00:07:58.000
+<v Brian Tinsman>Umm,</v>
+
+00:07:59.640 --> 00:08:02.410
+<v Brian Tinsman>I don't know. Do you have any memories of it?</v>
+
+00:08:02.520 --> 00:08:14.150
+<v Mark Rosewater>I'm trying to think I wasn't, I wasn't on Scourge. I remember it. It had a weird development cause right, they added in the dragon theme. No, let's move on. So OK, you did Scourge. So what was the next that you did?</v>
+
+00:08:16.430 --> 00:08:17.980
+<v Brian Tinsman>I was in the Mirrodin team</v>
+
+00:08:19.470 --> 00:08:28.950
+<v Brian Tinsman>and what a what an awesome set that was. I remember that one real well. That was you, me and Tyler Bielman and Mike Elliott.</v>
+
+00:08:29.960 --> 00:08:32.080
+<v Mark Rosewater>OK, we'll talk about talk about being on the Mirrodin.</v>
+
+00:08:33.110 --> 00:08:33.990
+<v Mark Rosewater>What does your memories of?</v>
+
+00:08:34.000 --> 00:08:34.700
+<v Brian Tinsman>Mirror was</v>
+
+00:08:36.430 --> 00:08:37.280
+<v Brian Tinsman>that was</v>
+
+00:08:38.750 --> 00:08:57.390
+<v Brian Tinsman>we knew we were going to do an artifact themed set and we had decided to really go all in on it and we knew a lot more than Antiquities was sort of the artifact set that had been done before, which was like so early that it was, you know,</v>
+
+00:08:58.640 --> 00:08:59.830
+<v Brian Tinsman>didn't really hold together.</v>
+
+00:09:01.840 --> 00:09:25.860
+<v Brian Tinsman>And at I, I remember very well our our meetings about how to do equipment and it was pretty controversial. We went back and forth on a few ones and I remember you were AFK for a version of equipment early on where you could equip and move it around as an instance during combat. And I was advocating for</v>
+
+00:09:26.740 --> 00:09:43.310
+<v Brian Tinsman>equip A sorcery and we, we finally figured out that it would make combat too complicated to have multiple equipments out there that could be like bounced around and and you know, in order to make it play well, the cost would have to be pretty high. And so</v>
+
+00:09:44.280 --> 00:09:51.670
+<v Brian Tinsman>you're, you're a fierce arguer, but I remember silently congratulating myself for being on the winning side of that.</v>
+
+00:09:51.740 --> 00:09:52.410
+<v Mark Rosewater>Yeah, yeah.</v>
+
+00:09:52.420 --> 00:09:56.470
+<v Brian Tinsman>And eventually we you get your way in in dark steel too, right?</v>
+
+00:09:56.540 --> 00:10:12.750
+<v Mark Rosewater>Well, we ended up making some. They wanted dark steel. They were in the final set. 5th Dawn had a cycle that you could in instant speed change them but and one of them was horribly broken. But I just like the idea of somebody tossing somebody sword made combat. Maybe that was a bad idea.</v>
+
+00:10:13.960 --> 00:10:16.260
+<v Brian Tinsman>Remember, Remember the the discussion was</v>
+
+00:10:17.780 --> 00:10:24.410
+<v Brian Tinsman>when every day it just drops on the ground and someone else can pick it up And yeah, somebody was like, yeah, yeah, that's how.</v>
+
+00:10:25.890 --> 00:10:36.450
+<v Mark Rosewater>Yeah, We went through a lot of different. I remember on equipment, we went through a whole, we knew we wanted to do equipment like that. We from day one we wanted to do equipment, but we went through a lot of different versions of equipment.</v>
+
+00:10:37.540 --> 00:10:55.920
+<v Brian Tinsman>Yeah. And there haven't been like early artifacts that are, you know, sort of champions or whatever where you could, you know, tap to give him any giant growth to something or things like that. And yeah, none of them work quite right. They were seemed as art as equipment, but it was not a mechanic. And they were.</v>
+
+00:10:55.930 --> 00:11:00.630
+<v Mark Rosewater>All awkward. OK, OK, that's equipment. What do you what do you remember? Anything else from Mirrodin</v>
+
+00:11:03.460 --> 00:11:05.990
+<v Mark Rosewater>affinity or</v>
+
+00:11:06.510 --> 00:11:13.750
+<v Mark Rosewater>and Twine or imprint? Ohh imprint. You and I have a lot to do with Imprint. Do you remember this?</v>
+
+00:11:13.760 --> 00:11:14.580
+<v Brian Tinsman>Yeah, that's right.</v>
+
+00:11:15.490 --> 00:11:16.700
+<v Brian Tinsman>I mean, we are going over.</v>
+
+00:11:16.710 --> 00:11:31.090
+<v Mark Rosewater>Imprint no. So here's the origin of imprint is I had made a car basically what ended up being soul Foundry for a sat and the rules manager. Like what are you doing? This is crazy. And then you made a card in</v>
+
+00:11:32.090 --> 00:12:01.970
+<v Mark Rosewater>Scourge, I guess that had this had the same stick of pick a card and then you care about the card. And when I saw you made that card, I'm like, I made a card. I'm like, wait a minute, maybe we can make this a mechanic. And so we did it. We did it in, we did it in Mirrodin, but it was based on you and I individually made a card that we're just completely separate cards. But both of them required you to set a card aside. And it just, it just dawned on me that we could make that a thing. And I thought that was kind of neat for our</v>
+
+00:12:02.040 --> 00:12:05.130
+<v Mark Rosewater>customizable equipment, you know, customizable artifacts.</v>
+
+00:12:05.140 --> 00:12:23.390
+<v Brian Tinsman>Yeah, that's awesome. I had forgotten about that. And yeah, I remember and I, I think we didn't have all that many imprint cards in the set, so we kind of had to fight for it because it was a weird rules. Yeah, we didn't have a lot, you know, we had permission to to do it, but it turned out I was glad we did.</v>
+
+00:12:24.710 --> 00:12:27.300
+<v Mark Rosewater>OK, so after Mirrodin, what was the set you did after Mirrodin?</v>
+
+00:12:28.780 --> 00:12:48.620
+<v Brian Tinsman>So I was lead on Champions of Kamigawa, which was supposed to be sort of like a, a theme or world in Stories Matters set. And it was the first time since Legends that we really wanted to pack a set with a lot of legends.</v>
+
+00:12:49.370 --> 00:12:49.770
+<v Brian Tinsman>Uh,</v>
+
+00:12:50.560 --> 00:13:05.310
+<v Brian Tinsman>and it was fun to work on, but ended up being really weird. I, I, I, I thought Brady drumming music did a ton of research on world building and worked with me really well</v>
+
+00:13:06.210 --> 00:13:06.420
+<v Brian Tinsman>to</v>
+
+00:13:07.170 --> 00:13:20.680
+<v Brian Tinsman>put the, the commie and and all these strange themes together. And we had a Spirits Matters theme, which like you would normally go there for game play, but because it was like a,</v>
+
+00:13:21.840 --> 00:13:27.700
+<v Brian Tinsman>an IP, a story world theme set, that's where we went with it. And, you know,</v>
+
+00:13:29.160 --> 00:13:31.620
+<v Brian Tinsman>and then I was also on</v>
+
+00:13:32.550 --> 00:13:36.060
+<v Brian Tinsman>Savers Will Come and Go too. And then Mike Elliott was on Betrayers.</v>
+
+00:13:36.280 --> 00:13:40.500
+<v Mark Rosewater>And yeah, and he had two sacks in the block. Not a lot of people have done that.</v>
+
+00:13:40.850 --> 00:13:45.200
+<v Brian Tinsman>Yeah, and it was kind of a strange place because</v>
+
+00:13:46.270 --> 00:14:00.600
+<v Brian Tinsman>I don't think anyone on the Magic Indeed side was really comfortable with we're just going to go all in and make build on mechanics around the themed story characters. And it went through a lot of revisions.</v>
+
+00:14:02.510 --> 00:14:08.000
+<v Brian Tinsman>It kind of I think, I think social shifts are got added in late.</v>
+
+00:14:09.750 --> 00:14:11.320
+<v Mark Rosewater>Yeah, I'm trying to remember.</v>
+
+00:14:12.490 --> 00:14:42.660
+<v Mark Rosewater>Well, I mean, I know a bunch of a bunch of champions, guy happened in development because I I was on the development team. I wasn't on the design team, but splice and the flip cards, those are both in development. Those weren't from design one. One of the challenges just to people, I don't know people know this Bill Rose. It was Bill Rose's idea to do a top down sat and we had a lot of arguments about what the top down set should be and we ended up</v>
+
+00:14:42.920 --> 00:14:45.450
+<v Mark Rosewater>choose in Japan. Do you remember the runner up?</v>
+
+00:14:48.690 --> 00:14:49.400
+<v Brian Tinsman>Was it Egypt?</v>
+
+00:14:49.410 --> 00:14:50.780
+<v Mark Rosewater>Yeah, Egypt was runner up.</v>
+
+00:14:50.830 --> 00:14:56.700
+<v Brian Tinsman>Yeah, in fact, that that very first set that I slept down on Bill Rosa set was Egypt theme.</v>
+
+00:14:56.710 --> 00:14:58.420
+<v Mark Rosewater>How is it so? What happened?</v>
+
+00:15:00.100 --> 00:15:30.490
+<v Mark Rosewater>But Bill, the dictum that Bill put at the time was that he wanted to build the world first and do the mechanic second. So instead of like now when we do a top down set, they're very integrated. Like we work with the creative team to make sure that the choices that are making allow us to make interesting mechanical choices. But you got put in a weird thing where the the world got billed first and then you had to make mechanics. And one of the challenges is mechanics just are not as flexible as as creative. And I know that one of the challenges of.</v>
+
+00:15:30.560 --> 00:15:31.180
+<v Brian Tinsman>That's a</v>
+
+00:15:32.070 --> 00:15:41.950
+<v Brian Tinsman>it's a great lesson to take away and, and for a while I sort of felt like I had some regrets because it was not regarded as very successful set. But on the other hand,</v>
+
+00:15:42.660 --> 00:15:54.090
+<v Brian Tinsman>it was so distinctive and and had so much probably in charm and it's not the kind of thing that we would ever do again for a long time or maybe really captured that kind of flavor.</v>
+
+00:15:54.140 --> 00:16:05.230
+<v Mark Rosewater>Ever. So just so you're aware, on my blog, the number one request, my blog by far is people want to go back to Kamigawa. It is the number one request in my blog.</v>
+
+00:16:05.930 --> 00:16:08.090
+<v Brian Tinsman>You're my people out there. I love you.</v>
+
+00:16:08.180 --> 00:16:12.750
+<v Mark Rosewater>So, OK, so you did send Saviors you really kind of want, you veered left,</v>
+
+00:16:12.830 --> 00:16:16.280
+<v Mark Rosewater>but we do that a lot of the third set. But you remember the theme of Saviors.</v>
+
+00:16:17.560 --> 00:16:18.810
+<v Brian Tinsman>Yeah, I was. Hand size matters.</v>
+
+00:16:18.820 --> 00:16:20.710
+<v Mark Rosewater>Yes, hand size matters. Exactly.</v>
+
+00:16:21.400 --> 00:16:48.270
+<v Brian Tinsman>Yeah, and I was really attracted by the the novelty of it. And like, let's play in a different way to care about here. You know, here's here's a feature of the game, a number that you don't know normally care about at all. Let's really explore the design space there and see what we can do with it. And then I think ultimately, I mean, there was some fun to be had there, but it made you do a thing</v>
+
+00:16:48.340 --> 00:17:00.790
+<v Brian Tinsman>that you don't normally want to do, which is don't play or spells and in your cards, right, Just save them up. So it was kind of pulling in two directions. Yeah,</v>
+
+00:17:01.590 --> 00:17:06.810
+<v Brian Tinsman>it was a it was an experiment that I feel like didn't quite work.</v>
+
+00:17:06.820 --> 00:17:17.230
+<v Mark Rosewater>Out, yeah, one of the things about, I mean that I, I think of like your designs is you were very committed. You were going to do something and you were very committed to that thing</v>
+
+00:17:18.610 --> 00:17:28.930
+<v Mark Rosewater>as as we see as we go along. But you definitely that that's the the when I remember your designs like you were passionate, you wanted to do the thing you wanted to do and you would do it and you would fight tooth and nail for that thing.</v>
+
+00:17:30.030 --> 00:17:40.480
+<v Brian Tinsman>Yeah, my I, I kind of naturally I, I really played a lot of I probably overvalued novelty and doing something that's never been done before.</v>
+
+00:17:41.600 --> 00:17:49.150
+<v Brian Tinsman>You remember the Bortle scale with a, you know, yeah, Socializer killer. I'm like way, way out there. I'll explorer.</v>
+
+00:17:49.220 --> 00:17:52.610
+<v Mark Rosewater>Yeah, but you love doing things we hadn't done get.</v>
+
+00:17:53.330 --> 00:18:00.650
+<v Brian Tinsman>Yeah, yeah. Ideas. I've never been done before and I want to prove that it's possible. Like like, yeah.</v>
+
+00:18:00.820 --> 00:18:02.620
+<v Mark Rosewater>OK, let's keep going.</v>
+
+00:18:03.900 --> 00:18:10.000
+<v Brian Tinsman>The biggest one in my career is is draw triggers which ultimately happened.</v>
+
+00:18:10.010 --> 00:18:15.080
+<v Mark Rosewater>We'll we'll get there. We'll get there. OK. So we're gonna order. So, OK, after Saviors come Agawa, what's your next set?</v>
+
+00:18:17.950 --> 00:18:20.620
+<v Brian Tinsman>That is gonna be Time Spiral.</v>
+
+00:18:20.670 --> 00:18:22.840
+<v Mark Rosewater>Time Spiral. OK, let's let's talk Time Spiral.</v>
+
+00:18:22.910 --> 00:18:27.660
+<v Brian Tinsman>They gave they gave me another lead after that. Yeah, on on a on a super.</v>
+
+00:18:27.670 --> 00:18:37.280
+<v Mark Rosewater>Cool. And I I give you, I mean, this is times problems. I'm once we get into like wrapping stuff. Now I'm head designer. So I I'm the one that gave you Time Spiral?</v>
+
+00:18:37.550 --> 00:18:47.060
+<v Brian Tinsman>Yeah, Thank you. And you were on the set. Yeah, Forsyth contributed to it too. He was. He was on there doing fantastic</v>
+
+00:18:47.130 --> 00:18:56.340
+<v Brian Tinsman>work. Yeah, as he does. Yeah, it I remember it was, it was his. He was really pushing for having the time shifted cards in there.</v>
+
+00:18:56.420 --> 00:19:01.310
+<v Mark Rosewater>Well, the timesheet was my idea, but he was the person that we put in charge of it.</v>
+
+00:19:02.100 --> 00:19:04.150
+<v Brian Tinsman>Yeah, yeah, he he built out the list.</v>
+
+00:19:04.160 --> 00:19:13.170
+<v Mark Rosewater>Right. I mean, it was, it was my idea to have the timeshifted sheet, but once we knew we were going to do it, we assign Aaron to be responsible for it. So Aaron was responsible for the time trip to cheat.</v>
+
+00:19:13.480 --> 00:19:15.490
+<v Brian Tinsman>Yeah, and it was your</v>
+
+00:19:16.240 --> 00:19:20.740
+<v Brian Tinsman>your framework to do past, present, future. Yeah, have to alternate.</v>
+
+00:19:20.750 --> 00:19:23.940
+<v Mark Rosewater>President. Yeah, yeah, That was my. That was my</v>
+
+00:19:25.240 --> 00:19:25.510
+<v Mark Rosewater>OK.</v>
+
+00:19:25.520 --> 00:19:42.550
+<v Brian Tinsman>So, so like what, what, what a fun set to go through like and start to collect the, the best, the best mechanics and keywords from from Magic history. And again, that was at a point when we didn't repeat past keywords a lot, right? Like.</v>
+
+00:19:42.620 --> 00:19:43.060
+<v Mark Rosewater>Yeah,</v>
+
+00:19:43.870 --> 00:19:45.480
+<v Mark Rosewater>we've done a few, but not a lot.</v>
+
+00:19:47.340 --> 00:19:53.880
+<v Brian Tinsman>Ohh, crap. We yeah, we did. We, we did Storm. Man, that's something I should have said from from from Scourge.</v>
+
+00:19:53.890 --> 00:19:55.860
+<v Mark Rosewater>Right Ohh yeah yeah storm yeah storms your.</v>
+
+00:19:55.870 --> 00:19:58.970
+<v Brian Tinsman>Baby dude, I, I yeah, I should, I should call that out.</v>
+
+00:19:58.980 --> 00:20:03.050
+<v Mark Rosewater>OK, talk. Talk about the making of Storm. How'd you make Storm the dubious?</v>
+
+00:20:03.060 --> 00:20:17.670
+<v Brian Tinsman>Honor of of one of the most ever again. Again, paying attention to some number that happens in the game that you don't normally pay attention to. And you know, early on when we were</v>
+
+00:20:17.890 --> 00:20:38.140
+<v Brian Tinsman>well now you've got a little mini quest here, which is how he spells can I play in one turn? And of course when you haven't played with it a whole lot you're thinking of three or four maybe, right? Yeah. So we're designing for that and then in development,</v>
+
+00:20:39.960 --> 00:20:40.500
+<v Brian Tinsman>hey,</v>
+
+00:20:42.180 --> 00:20:51.650
+<v Brian Tinsman>I am realized like what a big deal it would be to have it be on play trigger instead of on resolution trigger. Yeah, I</v>
+
+00:20:53.100 --> 00:21:01.440
+<v Brian Tinsman>I should have gone back and like raised a red flag there, but my my mind was on to the next thing I think. Yeah.</v>
+
+00:21:01.760 --> 00:21:02.910
+<v Mark Rosewater>OK, we've got.</v>
+
+00:21:02.920 --> 00:21:04.060
+<v Brian Tinsman>Development teams too.</v>
+
+00:21:04.100 --> 00:21:11.740
+<v Mark Rosewater>Well, do you know I have a scale called the Storm scale that talks about how likely something is to come back to a standard legal set? Yeah.</v>
+
+00:21:11.800 --> 00:21:14.020
+<v Brian Tinsman>So yeah, where's companions?</v>
+
+00:21:17.050 --> 00:21:21.140
+<v Mark Rosewater>OK, so we're in Time Spiral. Is any other things about Time Spiral before we move on?</v>
+
+00:21:23.960 --> 00:21:27.490
+<v Brian Tinsman>Like yeah, the the untapped her lands cards.</v>
+
+00:21:27.700 --> 00:21:29.030
+<v Mark Rosewater>Yeah, the freestyle stuff.</v>
+
+00:21:29.080 --> 00:21:30.170
+<v Brian Tinsman>Yeah.</v>
+
+00:21:32.020 --> 00:21:34.480
+<v Brian Tinsman>How did that get through? Yeah, we were.</v>
+
+00:21:35.000 --> 00:21:45.350
+<v Mark Rosewater>Yeah, I mean, if you knew the mechanics, Time Spiral was a blast. It's just if you didn't know the mechanics is like, hey, new player, here's 20 mechanics.</v>
+
+00:21:47.390 --> 00:21:52.340
+<v Mark Rosewater>It was a little overwhelming. Yeah. OK, so after time spot was the next set you did.</v>
+
+00:21:53.520 --> 00:22:00.110
+<v Brian Tinsman>Umm, let's see, I was on a number of other sets. Kind of.</v>
+
+00:22:00.180 --> 00:22:04.530
+<v Mark Rosewater>So like next is lower one block we have Lauren Block. Yeah, yeah, you are shadows.</v>
+
+00:22:04.820 --> 00:22:10.010
+<v Brian Tinsman>I was doing, I was even tied a little bit. I think I did, yeah. Bunch of.</v>
+
+00:22:11.460 --> 00:22:13.650
+<v Mark Rosewater>Or even real channel. Or just even Tide.</v>
+
+00:22:15.630 --> 00:22:20.180
+<v Brian Tinsman>I think it was just even tired. I did. I did retrace.</v>
+
+00:22:20.270 --> 00:22:20.740
+<v Mark Rosewater>Yeah.</v>
+
+00:22:21.550 --> 00:22:24.580
+<v Brian Tinsman>And quite a quite a few cards.</v>
+
+00:22:24.650 --> 00:22:27.880
+<v Mark Rosewater>For that you made What's the white red guy? You made</v>
+
+00:22:29.370 --> 00:22:30.420
+<v Mark Rosewater>the upgrade, guy.</v>
+
+00:22:31.840 --> 00:22:34.950
+<v Mark Rosewater>Oh yeah, that would inspire a whole mechanical down the road.</v>
+
+00:22:35.930 --> 00:22:36.450
+<v Brian Tinsman>Yeah.</v>
+
+00:22:37.240 --> 00:22:39.270
+<v Mark Rosewater>I'm blanking on his name but the audience knows.</v>
+
+00:22:40.750 --> 00:22:43.770
+<v Mark Rosewater>OK. So after Eventide then</v>
+
+00:22:44.410 --> 00:22:47.120
+<v Mark Rosewater>what are we getting into? We're getting into.</v>
+
+00:22:49.540 --> 00:22:50.250
+<v Brian Tinsman>Let me see.</v>
+
+00:22:50.260 --> 00:22:55.370
+<v Mark Rosewater>Cars. The mirror. Did you? I'm not scarred, sorry. Shards of Lara. Did you work in the insurance? Lara blocks.</v>
+
+00:22:56.110 --> 00:22:59.500
+<v Brian Tinsman>Yeah, it shows have Allah was broken into.</v>
+
+00:22:59.580 --> 00:23:01.390
+<v Mark Rosewater>Alright, you on the band team. You led the band.</v>
+
+00:23:02.070 --> 00:23:04.720
+<v Brian Tinsman>Yeah, I was. I was leading the band team. Yeah. And.</v>
+
+00:23:04.830 --> 00:23:07.260
+<v Mark Rosewater>Extended your baby. I'm not extended exalted your baby.</v>
+
+00:23:08.230 --> 00:23:14.180
+<v Brian Tinsman>Yeah, Exalted was when I was pushing for it. It was. It was pretty clean, pretty simple.</v>
+
+00:23:14.470 --> 00:23:18.790
+<v Mark Rosewater>I was skeptical. I didn't like it at first, but once I played it, I came around. But.</v>
+
+00:23:19.010 --> 00:23:26.520
+<v Brian Tinsman>Yeah, that, that was a great example of something where once people played it, they were like, alright, this plays well,</v>
+
+00:23:28.110 --> 00:23:28.680
+<v Brian Tinsman>getting a lot of.</v>
+
+00:23:28.690 --> 00:23:36.600
+<v Mark Rosewater>Support. Yep. OK, so you're after that. Did you work anything else on the block?</v>
+
+00:23:38.060 --> 00:23:40.920
+<v Mark Rosewater>You're a lowborn team. OK? Aaron led that, right?</v>
+
+00:23:43.260 --> 00:23:44.420
+<v Mark Rosewater>I'm pretty sure Aaron LED that</v>
+
+00:23:46.100 --> 00:23:47.430
+<v Mark Rosewater>I'm almost positive here and let that.</v>
+
+00:23:48.700 --> 00:23:50.030
+<v Brian Tinsman>Yeah, yeah, you're right.</v>
+
+00:23:50.380 --> 00:23:56.350
+<v Mark Rosewater>OK, so after that we get into Scars of Mirrodin. Did you do any of the scars Mirrodin block?</v>
+
+00:23:57.760 --> 00:24:01.750
+<v Brian Tinsman>No, I don't think it was OK. I was on</v>
+
+00:24:03.280 --> 00:24:04.790
+<v Brian Tinsman>OHH. I'd likely 10.</v>
+
+00:24:04.880 --> 00:24:05.200
+<v Mark Rosewater>What?</v>
+
+00:24:05.990 --> 00:24:07.160
+<v Brian Tinsman>Magic, 2010 M.</v>
+
+00:24:07.170 --> 00:24:08.630
+<v Mark Rosewater>1020 by 2010.</v>
+
+00:24:08.870 --> 00:24:14.920
+<v Brian Tinsman>Yeah, M10, yeah, that, that was, that was kind of a watershed, watershed based set too.</v>
+
+00:24:14.930 --> 00:24:16.200
+<v Mark Rosewater>Yeah, definitely.</v>
+
+00:24:16.790 --> 00:24:26.420
+<v Brian Tinsman>We we really reinvisioned what base sets we're going to be and kind of went back to Magic's roots and started reprinting</v>
+
+00:24:28.340 --> 00:24:30.130
+<v Brian Tinsman>standalone set keywords.</v>
+
+00:24:30.200 --> 00:24:32.050
+<v Mark Rosewater>Yeah, yeah. No, that was, that was a big set.</v>
+
+00:24:34.050 --> 00:24:35.500
+<v Mark Rosewater>I was. I was on that too.</v>
+
+00:24:37.860 --> 00:24:39.790
+<v Mark Rosewater>OK, So after after March 2010</v>
+
+00:24:41.650 --> 00:24:47.170
+<v Mark Rosewater>then we get to Zendikar block. Did you, did you work in the early?</v>
+
+00:24:48.010 --> 00:24:50.190
+<v Brian Tinsman>The first plane plane chase in between there too.</v>
+
+00:24:50.240 --> 00:24:51.910
+<v Mark Rosewater>Ohh yeah, ohh. You did the first plane chase.</v>
+
+00:24:52.500 --> 00:24:57.170
+<v Brian Tinsman>Chase Yeah, yeah, that was when we were starting to do these kind of</v>
+
+00:24:58.560 --> 00:25:01.670
+<v Brian Tinsman>side dish sets. I don't know what you want to call them, but</v>
+
+00:25:02.980 --> 00:25:06.500
+<v Brian Tinsman>there's there were regular thing and we were experimenting with different ones.</v>
+
+00:25:08.410 --> 00:25:14.980
+<v Mark Rosewater>Yeah, there's a lot of playing chase fans out there. We've made two play chases so far. There's a lot of call for a third one, so maybe one day.</v>
+
+00:25:15.290 --> 00:25:20.220
+<v Brian Tinsman>Yeah, and and I was, I was the one who came up with the the role of die idea and.</v>
+
+00:25:22.090 --> 00:25:25.890
+<v Mark Rosewater>The the the the planner die. That's yours. That's.</v>
+
+00:25:25.900 --> 00:25:33.210
+<v Brian Tinsman>Cool, have every every card have a both a trigger and an ongoing effect.</v>
+
+00:25:33.280 --> 00:25:40.260
+<v Mark Rosewater>Oh, that's cool. OK, so in Zendikar I know that you led the last set, but were you involved in Zendikar Worldwake?</v>
+
+00:25:41.810 --> 00:25:47.220
+<v Brian Tinsman>No, I really on the design teams there, although I was OK play testing and contributing cards here and.</v>
+
+00:25:47.230 --> 00:25:50.800
+<v Mark Rosewater>There, let's talk Rise of the Eldrazi, because that I know that's your baby.</v>
+
+00:25:51.170 --> 00:25:54.320
+<v Brian Tinsman>Oh my.</v>
+
+00:25:54.330 --> 00:25:57.660
+<v Mark Rosewater>God, I love that it was. Fantastic. So let's talk about what happened there, how that happened come to be.</v>
+
+00:25:57.670 --> 00:26:09.690
+<v Brian Tinsman>So, so we started, we knew that we were going to have this theme of giant monsters that rise up and try to destroy the planet. And</v>
+
+00:26:10.410 --> 00:26:40.610
+<v Brian Tinsman>I believe it was Ken Nagle who was telling the stories about how he used to play StarCraft. And him and all his friends were just sit back and turtle up and then build battle cruisers and make all the battle cruisers smashed together in the middle of the map. And so from that I came the the phrase battlecruiser magic. And we said, OK, this is going to be a new way to play magic again, the novelty, right? We're going to allow people to turtle up and put out</v>
+
+00:26:40.750 --> 00:27:08.470
+<v Brian Tinsman>huge stuff and smash them together. And it had never really been reasonable like in draft or sealed to be putting out 8 eighths and having them battle in the middle, middle of the board. And what happened in places like the the the first time we had to set all put together and people were dropping 88 comments and then smash them together. It was like I was cheering people. The design team were like cruisers are happening</v>
+
+00:27:09.210 --> 00:27:14.100
+<v Brian Tinsman>and and and we made sure that there were multiple routes to make it happen right you.</v>
+
+00:27:14.110 --> 00:27:16.950
+<v Mark Rosewater>Had Yeah, there, there was Level up and there was.</v>
+
+00:27:17.000 --> 00:27:39.010
+<v Brian Tinsman>Level up and you had sort of like an aura theme to it. So you could get like the little Voltron guys that would build up to be able to take on an 88 and then you would just get L draws these that would drop on the board. And like normally you're not playing it drops in in almost limited environments, but like you've got little</v>
+
+00:27:39.090 --> 00:28:09.190
+<v Brian Tinsman>little spawn that you can sacrifice to get extra mana. And we had a whole bunch of extra, you know, mana, mana boosting and, and really a lot of it was about the comments. We have a lot of 1/3 and two fours and things like that that would just stop the the early combat from happening. But then those little guys crumble when the big boys come out. So and it took a while to make it all work well, but I was I was so happy that it worked so well. And then and then the giant, the the Titans just really caught people's</v>
+
+00:28:09.260 --> 00:28:11.380
+<v Brian Tinsman>imagination, too. I was so happy with that.</v>
+
+00:28:11.630 --> 00:28:26.700
+<v Mark Rosewater>OK, so then actually I realized I got things out of order then with scars and mirrored in black, but you weren't involved in that. But following that was industrial block, which I know you were involved then. I don't think you did in the Strat or dark dark ascension, right? But you right after they destroyed was your baby.</v>
+
+00:28:27.030 --> 00:28:28.700
+<v Brian Tinsman>Yeah, they were giving me third sets.</v>
+
+00:28:28.990 --> 00:28:30.440
+<v Mark Rosewater>Yeah, that was your specialty.</v>
+
+00:28:30.670 --> 00:28:35.880
+<v Brian Tinsman>Yeah, and Allison restored was.</v>
+
+00:28:36.540 --> 00:28:38.370
+<v Brian Tinsman>It's also super fun to work with.</v>
+
+00:28:39.740 --> 00:28:40.900
+<v Brian Tinsman>That was</v>
+
+00:28:42.400 --> 00:28:51.750
+<v Brian Tinsman>Soul Bond. Again, that was another mechanic where that people were sort of skeptical of, but then they played it and they caught on quite a bit in</v>
+
+00:28:52.510 --> 00:28:58.750
+<v Brian Tinsman>within the development team. But the big one was miracles. And for</v>
+
+00:28:59.720 --> 00:29:05.110
+<v Brian Tinsman>years, I don't know, on other sets I had trying to get through</v>
+
+00:29:06.470 --> 00:29:12.450
+<v Brian Tinsman>some kind of something happens when you draw this card and</v>
+
+00:29:14.040 --> 00:29:17.690
+<v Brian Tinsman>there were all kinds of rules problems with it. There are all kinds of.</v>
+
+00:29:17.730 --> 00:29:20.600
+<v Mark Rosewater>Objections to you know Tempest tried it do we were that.</v>
+
+00:29:20.720 --> 00:29:22.590
+<v Brian Tinsman>Yeah, yeah, yeah, yeah. You you told that?</v>
+
+00:29:22.650 --> 00:29:26.430
+<v Mark Rosewater>Yeah, we we tried in Tempest and like I can't work. We gave up on it.</v>
+
+00:29:27.720 --> 00:29:37.820
+<v Brian Tinsman>He told me, you know, Brian, you're, you're, you're, you're gonna have a tough battle here if you, if you keep fighting this. But you didn't give up twice</v>
+
+00:29:40.320 --> 00:29:58.970
+<v Brian Tinsman>and, and miracles ended up being sort of on the edge, you know, and some of the objections that the development team had ended up being true. Like, you know, if you, if you draw this and don't show it first and put it in your hand, there's going to be a dispute and it's going to be trouble.</v>
+
+00:29:59.790 --> 00:30:00.360
+<v Mark Rosewater>Yeah.</v>
+
+00:30:00.670 --> 00:30:06.760
+<v Brian Tinsman>Should I talk about the the the power up, power up mechanic, power up your deck mechanic that the.</v>
+
+00:30:07.700 --> 00:30:09.780
+<v Mark Rosewater>Sure, sure that was from happened.</v>
+
+00:30:09.980 --> 00:30:13.110
+<v Brian Tinsman>Yeah, OK. I don't think, I don't think it's actually ever gonna get used.</v>
+
+00:30:13.120 --> 00:30:15.290
+<v Mark Rosewater>OK so but what was the power up mechanic?</v>
+
+00:30:15.740 --> 00:30:23.670
+<v Brian Tinsman>So this is a mechanic that says you have cards that that sit outside your game.</v>
+
+00:30:23.680 --> 00:30:27.510
+<v Mark Rosewater>And that, yeah, we, we called it the forbidden mechanic. Yeah.</v>
+
+00:30:27.520 --> 00:30:27.990
+<v Brian Tinsman>Forbidden.</v>
+
+00:30:28.000 --> 00:30:29.510
+<v Mark Rosewater>Yeah, yeah, yeah.</v>
+
+00:30:29.580 --> 00:30:37.610
+<v Brian Tinsman>Yeah, for forbidden cards, you may not put this card in your deck and then other card would say when you play this</v>
+
+00:30:37.720 --> 00:30:47.100
+<v Brian Tinsman>shuffle of forbidden card of, you know, such and such characteristic shuffle into your deck. So as the game goes on, now you've got.</v>
+
+00:30:47.170 --> 00:30:50.160
+<v Mark Rosewater>And they were crazy cards. The forbidden cards were crazy cards.</v>
+
+00:30:50.450 --> 00:30:53.320
+<v Brian Tinsman>Yeah, right. The stuff that would never be.</v>
+
+00:30:53.330 --> 00:31:01.600
+<v Mark Rosewater>Printable right joke like it's double lightning bolt our do six. Yeah, this is crazy. Things that we never could actually make.</v>
+
+00:31:02.670 --> 00:31:33.210
+<v Brian Tinsman>Thing that I loved about that was like, once your deck gets powered up, like ohh, every much more exciting. You're just like, come on, come on, I want this and, and miracle sort into that too. So I was happy that miracle ultimately played that role. But of course, forbidden ended up being forbidden, you know, and, and just in play testing, we had terrible trouble with it because of course you forget that those cards in your deck and you don't take them out and you're going to get dequeued</v>
+
+00:31:33.520 --> 00:31:40.760
+<v Brian Tinsman>and it's just a, it's a nightmare. It it might work in like a online Magic or something like.</v>
+
+00:31:40.770 --> 00:31:42.310
+<v Mark Rosewater>That, yeah, yeah, it might.</v>
+
+00:31:42.360 --> 00:31:44.250
+<v Brian Tinsman>Automatically. But</v>
+
+00:31:45.370 --> 00:31:46.650
+<v Brian Tinsman>yeah, so</v>
+
+00:31:48.220 --> 00:31:49.200
+<v Brian Tinsman>that was that was a brick.</v>
+
+00:31:49.210 --> 00:31:51.120
+<v Mark Rosewater>Wall So Avington short, was that your last set?</v>
+
+00:31:51.920 --> 00:31:52.770
+<v Brian Tinsman>Yeah, that was my last.</v>
+
+00:31:52.780 --> 00:31:58.590
+<v Mark Rosewater>Hour last so we we we so like I said I'm almost to work here so we managed to get for your whole set so.</v>
+
+00:31:59.070 --> 00:32:13.230
+<v Brian Tinsman>They had like a dozen other CCG sets on dual Masters too. You know what I did point out? Duel Masters was kind of a testing ground for us to do crazy stuff. That was the first place where we did a double sided cards and melt cards.</v>
+
+00:32:13.240 --> 00:32:13.810
+<v Mark Rosewater>That.</v>
+
+00:32:13.960 --> 00:32:17.650
+<v Brian Tinsman>Were considered way too crazy and then eventually did find their way.</v>
+
+00:32:17.660 --> 00:32:21.890
+<v Mark Rosewater>Into Magic sets? No, no. So, I mean, obviously I'm talking about,</v>
+
+00:32:21.960 --> 00:32:36.860
+<v Mark Rosewater>I think you did a lot of other stuff too, just. But this, this a magic podcast, which we talk magic. Yeah. Well, so is there anything? I'm almost to my den. Is there anything else you want to say? Anything to wrap up your time on magic when you think back to your magic days?</v>
+
+00:32:38.290 --> 00:32:53.730
+<v Brian Tinsman>So I probably left in 2011 or something like that, and man do I miss it. It was great. I was there for 10 years and it was, it was fun just about every single day. The best thing about it was</v>
+
+00:32:54.590 --> 00:33:10.110
+<v Brian Tinsman>working with a bunch of people who were so interested and excited and just energized to be there and be doing what they're doing every day and, and coming up with new ideas. You know, I talked about how I love novelty and it was always new, always interesting.</v>
+
+00:33:10.890 --> 00:33:11.760
+<v Brian Tinsman>So</v>
+
+00:33:13.050 --> 00:33:15.580
+<v Brian Tinsman>I really, I look fondly on my on my time there.</v>
+
+00:33:15.640 --> 00:33:16.120
+<v Mark Rosewater>Yeah.</v>
+
+00:33:16.130 --> 00:33:17.210
+<v Brian Tinsman>No, for the privilege.</v>
+
+00:33:17.490 --> 00:33:22.980
+<v Mark Rosewater>We we miss. Yeah, it was I I liked having you around, so yeah.</v>
+
+00:33:23.840 --> 00:33:27.550
+<v Brian Tinsman>Yeah, I got to be the. I got to be the boss of Ken Eagle and</v>
+
+00:33:29.000 --> 00:33:30.710
+<v Brian Tinsman>few other Magic designer.</v>
+
+00:33:30.720 --> 00:33:31.250
+<v Mark Rosewater>Yeah.</v>
+
+00:33:31.260 --> 00:33:39.430
+<v Brian Tinsman>Yeah, and and help, help them. Help them, you know, succeed the the way you you mentored me and you helped me succeed early on too.</v>
+
+00:33:39.440 --> 00:33:41.970
+<v Mark Rosewater>So Ken found veterans, so you might feel old.</v>
+
+00:33:42.700 --> 00:33:55.410
+<v Brian Tinsman>Yeah, yeah, I I wanna say I really appreciate the the mentorship you gave me and the and a lot of the opportunities I got were because you advocated for me and help me live up to my potential so.</v>
+
+00:33:55.790 --> 00:33:59.020
+<v Mark Rosewater>I was glad to do it. You were, you were, you were a fun and passionate</v>
+
+00:33:59.090 --> 00:34:14.530
+<v Mark Rosewater>sign or so. But anyway, I, I'm, I'm approaching my den, it looks like. So we gotta, we gotta wrap this up. We all know that means means this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you, Brian, for joining us.</v>
+
+00:34:15.560 --> 00:34:19.180
+<v Brian Tinsman>Thanks everyone, thanks all the fans out there, I love.</v>
+
+00:34:19.190 --> 00:34:22.640
+<v Mark Rosewater>You OK? And I'll see you guys all next time. Bye. Bye.</v>

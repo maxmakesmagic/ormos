@@ -311,13 +311,11 @@ Until then, may you find the realm you feel most at home in.
 
 ##### #797: Randy Buehler
 
-##### #797: Randy Buehler
-
 31:42
 
 In this podcast, I interview Randy Buehler, member of the Pro Tur Hall of Fame and former R&D member.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork797_randybuehler_L48Dsd0D.mp3)
+[Listen and read the transcript](/podcasts/c61f064976169d7f4e19f144156008d2bfa3f161276a4bf40c4adcada1b2845e) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork797_randybuehler_L48Dsd0D.mp3)
 
   
 
@@ -325,14 +323,12 @@ In this podcast, I interview Randy Buehler, member of the Pro Tur Hall of Fame a
 
 ##### #798: Planar Chaos Colorshifted Cards, Part 1
 
-##### #798: Planar Chaos Colorshifted Cards, Part 1
-
 28:02
 
 This is the first of a two-part series talking about the 45 colorshifted cards in *Planar Chaos*. I talk about which cards they were colorshifted from and why they were in the set. I also talk about which ones were us testing changes for the future.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork798_planarchaoscolorshiftedcardspart1_j37suAsd.mp3)
+[Listen and read the transcript](/podcasts/73118c9c31e44026aefa013962e0581929bdda27b6aaf90815edb428e46dc313) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork798_planarchaoscolorshiftedcardspart1_j37suAsd.mp3)
 
 *   [**Episode 796**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork796_greenblue_s202Isp0.mp3) Green-Blue Philosophy
-*   [**Episode 795**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork795_mattcavotta_wPs29yT7.mp3) Matt Cavotta
-*   [**Episode 794**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork794_trivialargestcreatures_j3S9At21.mp3) Trivia – Big Creatures
+*   [**Episode 795**](/podcasts/ef170a927f0fdeb0cfbe5d67b5bf2b0e8c0db83c5bb608a8bc4241c22acd0540) Matt Cavotta · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork795_mattcavotta_wPs29yT7.mp3)
+*   [**Episode 794**](/podcasts/2d108818d114197c5a11007651475ab6fd1371503685752dd772f8ae085ed467) Trivia – Big Creatures · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork794_trivialargestcreatures_j3S9At21.mp3)
