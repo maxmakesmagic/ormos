@@ -1,5 +1,6 @@
 ---
 date: November/December 1997
+cover: https://i.ormos.uk/a5/c3/a5c39ad104766cfb086ebaa6512f5520f0e323c68d41d30884f04098567f462e.jpg
 source:
   url: http://www.wizards.com/Duelist_Online/Issue_20/Welcome.html
   wayback_url: https://web.archive.org/web/19990505061201id_/http://www.wizards.com/Duelist_Online/Issue_20/Welcome.html

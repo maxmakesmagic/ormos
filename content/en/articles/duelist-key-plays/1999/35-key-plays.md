@@ -8,6 +8,7 @@ published: '1999'
 column_slug: duelist-key-plays
 column: 'The Duelist: Key Plays'
 duelist_issue: 35
+duelist_online: true
 authors:
 - slug: brian-weissman-a7a4724f
   name: Brian Weissman

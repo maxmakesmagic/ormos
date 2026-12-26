@@ -52,6 +52,7 @@ title: Circles of Protection
 published: '1994'
 duelist_issue: 1
 duelist_page: 18
+encyclopedia_slug: circles-of-protection
 column_slug: duelist-features
 column: 'The Duelist: Features'
 authors:
@@ -69,6 +70,25 @@ source_aliases:
     assert expected_path(record) == article.relative_to(content)
     assert record.document.day is None
     assert SearchIndex.document_filters(record.document)["year"] == {"1994": "1994"}
+    report = "/en/articles/duelist-features/1994/01-report"
+    write_new(
+        content / f"{report[1:]}.md",
+        f"""---
+id: report
+kind: article
+path: {report}
+title: A tournament report
+published: '1994'
+duelist_issue: 1
+duelist_online: true
+column_slug: duelist-features
+column: 'The Duelist: Features'
+source:
+  url: {ORIGIN}/Issue_1/Report.html
+---
+Tournament coverage.
+""",
+    )
     ArchiveBuilder(source, data, output, 1).build()
 
     def page(path: str) -> str:
@@ -86,11 +106,18 @@ source_aliases:
     assert "The original contents." in first
     assert "p. 18" in first
     assert 'href="/en/authors/chris-page"' in first
+    magazine, online = first.split('<h2 id="online">Online features</h2>')
+    assert ARTICLE in magazine and report not in magazine
+    assert report in online and ARTICLE not in online
+    assert 'href="/the-duelist/issue-1#online"' in page(report)
+    assert 'href="/the-duelist/issue-1#online"' in page("/columns/duelist-features")
+    assert "The Duelist Online" in page(report)
     second = page("/the-duelist/issue-2")
     assert 'rel="prev" href="/the-duelist/issue-1"' in second
     assert 'rel="next"' not in second
     assert "The original contents." in second
     assert "Magic articles" not in second
+    assert "Online features" not in second
     for path in (
         "/the-duelist/issue-1",
         "/columns/duelist-features",
@@ -100,6 +127,8 @@ source_aliases:
     ):
         assert f'href="{ARTICLE}"' in page(path)
     text = page(ARTICLE)
+    assert 'href="https://encyclopedia.ormos.uk/library/circles-of-protection/"' in text
+    assert "encyclopedia.ormos.uk" not in page(report)
     assert 'href="/the-duelist/issue-1">Contents</a>' in text
     assert 'href="/the-duelist/issue-1">Issue 1</a>' in text
     assert "article:published_time" not in text
@@ -129,3 +158,17 @@ def test_year_without_issue() -> None:
     )
     assert doc.year is None
     assert SearchIndex.document_filters(doc)["year"] == {"undated": "Undated"}
+
+
+@pytest.mark.parametrize(
+    "fields",
+    [
+        {"duelist_online": True},
+        {"duelist_online": "false", "duelist_issue": 1},
+        {"duelist_online": True, "duelist_issue": 1, "duelist_page": 18},
+    ],
+)
+def test_online_feature_metadata(fields: dict) -> None:
+    """Online features belong to an issue and have no printed page number."""
+    with pytest.raises(ValueError, match="Invalid Duelist"):
+        Document.read({"id": "report", "path": ARTICLE, "kind": "article", **fields})

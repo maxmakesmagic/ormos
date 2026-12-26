@@ -11,6 +11,7 @@ duelist_issue: 36
 authors:
 - slug: randybuehler
   name: Randy Buehler
+encyclopedia_slug: humble-humble-hippo
 source:
   url: http://www.wizards.com/duelist/columns/36-inthecards.asp
   wayback_url: https://web.archive.org/web/20000229222807id_/http://www.wizards.com/duelist/columns/36-inthecards.asp

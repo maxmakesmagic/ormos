@@ -8,6 +8,10 @@ Wizards put selected articles from *The Duelist* on the web. A [December 1996 ca
 
 Wizards later served articles under `/duelist/Issue_*` and grouped them in directories such as `/duelist/columns/`. Ormos links these addresses to the same article. The [back issues directory](https://archive.ormos.uk/the-duelist) uses the date from each issue when it differs from the directory. For example, [issue 14](https://archive.ormos.uk/the-duelist/issue-14) says December 1996, while the directory says November.
 
+Wizards also published web features such as [Will McDermott’s Barcelona Diary](https://archive.ormos.uk/columns/duelist-barcelona-diary). Some captures return an error page even with HTTP status 200. For the diary, the original HTML for part two and later ASP captures for the other entries preserve the text.
+
+The covers for issues 18, 20, 23–27, 31 and 35 come from [scans of the magazine](https://www.mtghistory.info/Docs/TheDuelist/TheDuelist.html). The other covers come from Wizards. The image URLs in [the media list](../data/media-urls.jsonl) identify each source.
+
 ## `www.wizards.com/default.asp` - January 1, 2002
 
 The original magicthegathering.com site served articles through `default.asp`. The `x` query parameter specified the article. For example, `default.asp?x=mtgcom/daily/aa1` took you to Anthony Alongi’s [“On Your Mark... Get Set... Radiate!”](https://archive.ormos.uk/en/articles/seriousfun/2002/01-01-on-your-mark-get-set-radiate).

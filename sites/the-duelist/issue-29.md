@@ -1,5 +1,6 @@
 ---
 date: September 1998
+cover: https://i.ormos.uk/8c/4a/8c4a277a60e7995c901a02edf8caa3f8ad7ed4a9fe804f5a67048dd48643157f.gif
 source:
   url: http://www.wizards.com/Duelist_Online/Issue_29/Welcome.html
   wayback_url: https://web.archive.org/web/19990423095533id_/http://www.wizards.com/Duelist_Online/Issue_29/Welcome.html

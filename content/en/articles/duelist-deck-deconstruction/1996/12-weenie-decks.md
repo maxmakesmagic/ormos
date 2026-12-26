@@ -12,6 +12,7 @@ duelist_page: 42
 authors:
 - slug: bethmoursund
   name: Beth Moursund
+encyclopedia_slug: weenie-and-necro-decks
 source:
   url: http://www.wizards.com/Duelist_Online/Issue_12/Deck_Deconstruction.html
   wayback_url: https://web.archive.org/web/19990422183352id_/http://www.wizards.com/Duelist_Online/Issue_12/Deck_Deconstruction.html

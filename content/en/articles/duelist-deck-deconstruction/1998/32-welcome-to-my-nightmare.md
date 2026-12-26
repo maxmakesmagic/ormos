@@ -12,6 +12,7 @@ authors:
 - slug: bethmoursund
   name: Beth Moursund
   byline: Beth "BethMo" Moursund
+encyclopedia_slug: nightmare-survival
 source:
   url: http://www.wizards.com/Duelist_Online/Issue_32/DeckDeconstruction.html
   wayback_url: https://web.archive.org/web/19990508080027id_/http://www.wizards.com/Duelist_Online/Issue_32/DeckDeconstruction.html

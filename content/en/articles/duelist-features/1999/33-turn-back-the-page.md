@@ -8,6 +8,7 @@ published: '1999'
 column_slug: duelist-features
 column: 'The Duelist: Features'
 duelist_issue: 33
+duelist_online: true
 authors:
 - slug: rob-dalton
   name: Rob Dalton

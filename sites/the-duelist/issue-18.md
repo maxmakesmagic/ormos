@@ -1,5 +1,6 @@
 ---
 date: August 1997
+cover: https://i.ormos.uk/7c/12/7c1208dc7ab2f1309820234e8bd713a917681e3f0af546229e6a45d00ffe8e31.jpg
 source:
   url: http://www.wizards.com/Duelist_Online/Issue_18/Welcome.html
   wayback_url: https://web.archive.org/web/19990427060150id_/http://www.wizards.com/Duelist_Online/Issue_18/Welcome.html

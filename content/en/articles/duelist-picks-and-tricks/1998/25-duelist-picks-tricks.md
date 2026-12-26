@@ -21,6 +21,7 @@ source:
 source_aliases:
 - http://www.wizards.com/duelist/Issue_25/PicksTricks.html
 - http://wizards.com/duelist/Issue_25/PicksTricks.html
+- http://www.wizards.com/duelist/compendium/15-PicksTricks.asp
 ---
 So, you've had a month to poke around *Stronghold*. You're probably getting comfortable, putting your feet up on Volrath's coffee table (watch out, that's flowstone!), and smoking some of his famous Rathan cigars. Now you need to think about how to smuggle some of Volrath's secrets back to Dominaria. Well, a few of the planeswalkers here on the coast have already brought spells back from Rath and paired them with some of Dominaria's finest (and a couple found in Rath). Take a look.
 

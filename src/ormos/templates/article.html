@@ -41,7 +41,7 @@
 {% endif -%}
 <h1 data-pagefind-meta="title">{{ document.rendered_title }}</h1>
 {% if document.duelist_issue %}
-<p class="record-meta"><a href="/the-duelist">The Duelist</a> · <a href="/the-duelist/issue-{{ document.duelist_issue }}">Issue {{ document.duelist_issue }}</a>{% if document.duelist_page %} · Page {{ document.duelist_page }}{% endif %} · {{ document.year }}</p>
+<p class="record-meta"><a href="/the-duelist">The Duelist{% if document.duelist_online %} Online{% endif %}</a> · <a href="/the-duelist/issue-{{ document.duelist_issue }}{% if document.duelist_online %}#online{% endif %}">Issue {{ document.duelist_issue }}</a>{% if document.duelist_page %} · Page {{ document.duelist_page }}{% endif %} · {{ document.year }}</p>
 {% endif %}
 {% if document.authors or document.translated_by or day or capture_day or document.column_slug or event_path %}<div class="byline">
 {%- if document.authors %}<span>{{ document.byline_prefix | escape_html }} <span data-pagefind-meta="author">
